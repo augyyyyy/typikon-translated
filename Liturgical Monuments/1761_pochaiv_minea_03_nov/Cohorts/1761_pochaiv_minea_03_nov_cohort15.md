@@ -27,7 +27,7 @@ Reflecting upon the fiery flame of Gehenna, and the burning, the weeping therein
 
 ...having as an unashamed advocate the pure Mother of God; for on her account remission of transgressions is granted unto those who orthodoxly glorify her as Birthgiver of God.
 
-*Ode 4, Tone 8. Heirmos:*[^559]
+*Ode 4, Tone 8. Irmos:*[^559]
 I have heard, O Lord, the mystery of Thy dispensation, I understood Thy works, and I glorified Thy Divinity.
 
 *Troparion:*
@@ -45,7 +45,7 @@ Unto me who lie upon the bed of my sickness and infirmity, do thou, O Birthgiver
 *Troparion:*
 Having thee as hope and confirmation, and an immovable wall of salvation, O all-lauded one, we are delivered from every distress!
 
-*Another Heirmos:*[^560]
+*Another Irmos:*[^560]
 Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my joy, Who, without leaving the bosom of the Father, hast visited our poverty. Therefore, with the Prophet Habakkuk, I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
 *Troparion:*
@@ -67,7 +67,7 @@ After God...
 
 ...we have acquired thee as an advocate, for thou, O all-immaculate one, wast the Mother of God the Creator and Maker, Who took our form, and saved it from corruption and death, and glorified it with divine glory.
 
-*Ode 5, Tone 8. Heirmos:*[^561]
+*Ode 5, Tone 8. Irmos:*[^561]
 Enlighten us by Thy commandments, O Lord, and by Thy high arm grant Thy peace unto us, O Lover of mankind!
 
 *Troparion:*
@@ -82,7 +82,7 @@ Disperse the gloom of my transgressions, O Bride of God, by the illumination of 
 *Troparion:*
 Heal the infirmity of my soul, O pure one, having vouchsafed it thy visitation, and grant me health by thy prayers!
 
-*Another Heirmos:*[^562]
+*Another Irmos:*[^562]
 Why hast Thou cast me off from Thy face, O unwaning Light, and an alien darkness hath covered me, the wretched one? But turn me back, and guide my paths unto the light of Thy commandments, I pray!
 
 *Troparion:*
@@ -97,7 +97,7 @@ Thy cheeks are filled like bowls of divine aromatics, and gladden the universe w
 *Theotokion:*
 Having conceived God the Creator, Maker, and Lord, all human generations call thee blessed, O pure one, and the intelligent hierarchies of the bodiless hosts glorify thee as the Mother of God!
 
-*Ode 6, Tone 8. Heirmos:*[^563]
+*Ode 6, Tone 8. Irmos:*[^563]
 I will pour out my supplication unto the Lord, and unto Him will I proclaim my griefs; for my soul is filled with evils, and my life hath drawn near unto Hades; and I pray like Jonah: Raise me up from corruption, O God!
 
 *Troparion:*
@@ -117,7 +117,7 @@ We have acquired thee as a wall of refuge, and the all-perfect salvation of soul
 *Troparion:*
 I lie now infirm upon my bed, and there is no healing for my flesh; but having given birth unto God and the Savior of the world, and the Deliverer from infirmities, I pray unto thee who art good: Raise me up from the corruption of sicknesses!
 
-*Another Heirmos:*[^564]
+*Another Irmos:*[^564]
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation!
 
 *Troparion:*
@@ -142,7 +142,7 @@ Unto the Creator of all I bow the knee, unto the Pre-Eternal Word I stretch fort
 
 ...trading well with that which was entrusted unto him, he brought it unto the King. Therefore also the Pre-Essential One highly exalted him. Of his grace do I, the unworthy one, ask, worthily to hymn his discourse; for he is a guide unto the ends of the earth, revealing divine things.
 
-*Ode 7, Tone 8. Heirmos:*[^567]
+*Ode 7, Tone 8. Irmos:*[^567]
 The Children that came down from Judea in Babylon of old trod down the flame of the furnace by their faith in the Trinity, singing: O God of our fathers, blessed art Thou!
 
 *Troparion:*
@@ -157,7 +157,7 @@ A treasury of salvation and fountain of incorruption hast Thou shown forth her t
 *Troparion:*
 Vouchsafe to heal bodily weaknesses and spiritual infirmities, O Birthgiver of God, in those who approach thy shelter with love, O Virgin, who didst give birth unto Christ our Savior!
 
-*Another Heirmos:*[^568]
+*Another Irmos:*[^568]
 The fire was abashed at God's condescension in Babylon of old; therefore the Children in the furnace, dancing with joyful foot as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -174,7 +174,7 @@ Thou didst conceive, O most pure one, God and the Lord Who is over all, Who was 
 
 === LEAF p146 ===
 
-*Ode 8, Tone 8. Heirmos:*[^569]
+*Ode 8, Tone 8. Irmos:*[^569]
 The King of heaven, Whom the angelic hosts hymn: praise and supremely exalt Him unto all ages!
 
 *Troparion:*
@@ -189,7 +189,7 @@ Thou pourest forth the wealth of healings unto them that faithfully hymn thee, O
 *Troparion:*
 Thou drivest away the assaults of temptations and the onslaughts of passions, O Virgin; therefore we hymn thee unto all ages!
 
-*Another Heirmos:*[^570]
+*Another Irmos:*[^570]
 Sevenfold did the Chaldean tormentor furiously kindle the furnace for the godly; but seeing them saved by a greater power, he cried unto the Creator and Deliverer: Ye Children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
 *Troparion:*
@@ -204,7 +204,7 @@ Thou didst rebuke the youthful resistance and unbending pride of the rulers' inj
 *Theotokion:*
 By bodily types, and various enigmas, and symbolic and significant prefigurations, the divinely-speaking prophets proclaimed beforehand thy supernatural and marvelous birthgiving, O Virgin; therefore, rejoicing, we piously hymn thee, supremely exalting Christ unto all ages!
 
-*Ode 9, Tone 8. Heirmos:*[^571]
+*Ode 9, Tone 8. Irmos:*[^571]
 Truly we confess thee to be the Birthgiver of God, who through thee are saved, O pure Virgin, magnifying thee with the bodiless choirs!
 
 *Troparion:*
@@ -222,7 +222,7 @@ Enlighten with the rays of thy light, O Virgin, driving away the darkness of ign
 *Troparion:*
 Heal him that is brought low in the place of affliction and infirmity, O Virgin, turning him from ill-health unto health!
 
-*Another Heirmos:*[^572]
+*Another Irmos:*[^572]
 Heaven was stricken with awe at this, and the ends of the earth were amazed, that God hath appeared unto men in the flesh, and thy womb became more spacious than the heavens. Therefore the hierarchies of angels and men magnify thee as the Birthgiver of God!
 
 *Troparion:*

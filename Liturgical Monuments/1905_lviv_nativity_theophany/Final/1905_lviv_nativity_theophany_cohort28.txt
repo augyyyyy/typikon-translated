@@ -71,7 +71,7 @@ Come, O faithful, let us behold where Christ was baptized; let us now follow unt
 *From my youth... (see p. 101).[^931]*
 
 **Priest:** Let us attend!
-*And the Prokimenon, Tone 4:*
+*And the Prokeimenon, Tone 4:*
 *The sea saw it and fled; Jordan was driven back.*
 *Verse: What ailed thee, O sea, that thou didst flee, and thou, Jordan, that thou wast driven back?*
 
@@ -89,15 +89,15 @@ God the Word appeared in the flesh unto the human race; He stood to be baptized 
 —though Thou art an Infant from Mary, yet I know Thee to be the pre-eternal God; Thou walkest upon earth Who art hymned by the Seraphim, and I, a servant, have not learned to baptize the Master. Incomprehensible Lord, glory to Thee.[^935]
 
 *Canon.*
-*There are two Canons: the Heirmoi of both canons twice, the Troparia to 12. And afterwards, the first choir chants the Heirmos of the first Canon, and the second choir chants the Heirmos of the second Canon.*
+*There are two Canons: the Irmoi of both canons twice, the Troparia to 12. And afterwards, the first choir chants the Irmos of the first Canon, and the second choir chants the Irmos of the second Canon.*
 
-*Tone 2. Ode 1. Heirmos:*
+*Tone 2. Ode 1. Irmos:*
 The Lord, mighty in battles, has laid bare the bottom of the deep, and leads His own across dry land, having covered the adversaries therein: for He has been glorified.[^936]
 By the streams of the Jordan the Lord, the King of ages, renews fallen Adam, and crushes the heads of the dragons nesting therein: for He has been glorified.[^937]
 Clothed in material flesh with the immaterial fire of the Godhead, the Lord Who was incarnate of the Virgin is enveloped in the Jordan's water: for He has been glorified.[^938]
 Washing away the defilement of men, the Lord, Who enlightens those who are in darkness, is cleansed in the Jordan for their sakes, having willed to be made like unto them, while remaining what He was: for He has been glorified.[^939]
 
-*Second Canon, Tone 2. Heirmos:*
+*Second Canon, Tone 2. Irmos:*
 Israel traverses the surging tempest of the sea, suddenly revealed as dry land; while the Red Sea completely submerged the Egyptian captains, a watery grave, by the mighty strength of the Master's right hand.[^940]
 
 === LEAF p277 ===
@@ -105,14 +105,14 @@ When the light-bearing dawn appeared unto men, coming now from the wilderness un
 
 Co-buried with Thee in the streams, O unoriginate Word, Thou bringest him who was corrupted by deception made new again, receiving this mighty voice ineffably from the Father: This is My beloved Child, and equal unto Me in nature.[^942]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The Lord Who gives strength unto our kings, and exalts the horn of His anointed, is born of the Virgin, and comes unto baptism; unto Him, O faithful, let us cry aloud: There is none holy as our God.[^943]
 
 Rejoice today, O Church of Christ, who aforetime wast barren and grievously childless; for through water and the Spirit sons have been born unto thee, crying aloud in faith: There is none holy as our God.[^944]
 
 With a loud voice the Forerunner cries aloud in the wilderness: Prepare the ways of Christ, and make straight the paths for our God, crying aloud in faith: There is none holy as our God.[^945]
 
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 As many as have been released from the ancient snares of the lions whose teeth are broken, let us rejoice and open wide our mouth, weaving words of sweet singing from words [of praise], whereby He takes delight in the gifts granted unto us.[^946]
 
 === LEAF p278 ===
@@ -123,7 +123,7 @@ The tyrant's belly draws unto itself the nature fashioned by God, buried within 
 *Hypakoe, Tone 5:*
 When Thou didst enlighten all things by Thine Epiphany, then the salty sea of unbelief fled, and Jordan flowing downward turned back, raising us up unto heaven; but by the height of Thy divine commandments preserve us, O Christ God, through the prayers of the Theotokos, and have mercy on us.[^949]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, Thy voice which Thou didst speak, the voice of one crying in the wilderness, when Thou didst thunder over many waters, bearing witness unto Thy Son; being filled with the Spirit Who descended, he cried aloud: Thou art Christ, the wisdom and the power of God.[^950]
 
 Who has seen the sun, which is most radiant by nature, being cleansed? the preacher cries aloud. Shall I wash Thee with waters, the Radiance of glory, the Image of the ever-existing Father? And shall I, who am grass, touch the fire of Thy Godhead? For Thou art Christ, the wisdom and the power of God.[^951]
@@ -135,7 +135,7 @@ Moses manifested the divine reverence which he possessed when he drew near unto 
 
 Accomplishing what is of the soul wisely, and honored with reason, I am put to shame by things inanimate; for if I baptize Thee, the mountain smoking with fire will accuse me, as will the sea divided in two, and this Jordan which turned back: for Thou art Christ, the wisdom and the power of God.[^954]
 
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 Cleansed by the fire of mystical contemplation, the prophet, singing the renewal of mankind, utters a voice inspired by the Spirit, declaring the incarnation of the ineffable Word, by Whom the dominions of the mighty have been shattered.[^955]
 
 Sent forth from the Father, O all-radiant Word, Thou comest to drive away the dark and evil surge of night, and to uproot the sins of men; and by Thy baptism, O Good One, to draw forth radiant sons from the streams of the Jordan.[^956]
@@ -145,14 +145,14 @@ Foreseeing the very Word foretold, the preacher cries aloud clearly unto creatio
 Bearing in Himself life-giving pasture, God the Word captures the nests of dragons, rushing upon them with many snares and casting them down; He trips up him who wounded the race of all the world, and having destroyed him, delivers creation.[^958]
 
 === LEAF p280 ===
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Jesus, the Prince of life, comes to loose the condemnation of Adam the first-formed; and though as God He needs no cleansing, He cleanses fallen [man] in the Jordan, wherein having slain the enmity, He grants the peace that passes all understanding.[^959]
 
 When countless people came together to be baptized by John, He Himself stood in their midst; and he proclaimed aloud unto those who were present: Who has shown you, O disobedient ones, to avoid the wrath to come? Bring forth fruits worthy for Christ; for He Who stands present now grants peace.[^960]
 
 The Husbandman and Creator, standing in their midst as one of all, searches the hearts; and taking into His hand the winnowing fan, He all-wisely separates the threshing floor of the whole world, burning up the unfruitful, and granting eternal life unto the fruitful.[^961]
 
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 Washed clean by the purification of the Spirit from the dark and defiled poison of the enemy, we have attained unto a new, unerring path, leading unto unapproachable joy, accessible only unto those with whom God has been reconciled.[^962]
 
 Seeing him whom He formed from the dust bound with inescapable cords in the gloom of transgressions, the Creator lifts him up and places him upon both shoulders; for now in the abundant flowing waters He washes away the ancient shame of Adam's wicked disposition.[^963]

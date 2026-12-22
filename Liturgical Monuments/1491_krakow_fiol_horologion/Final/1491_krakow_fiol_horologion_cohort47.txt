@@ -11,7 +11,7 @@ When the glorious disciples at the washing of the Supper were enlightened, then 
 === LEAF p462 ===
 ...judges surrenders Thee, the righteous Judge. Behold, thou lover of possessions, him who on their account hanged himself! Flee the insatiable soul which dared such things against the Teacher! O Lord Who art good towards all, glory to Thee!
 
-*Then Psalm 50, and the prayer: "O God, save Thy people..."; and we begin the Canon in Tone 6, composed by Cosmas:*[^593] *the heirmos twice, and the troparia on 12; and again the heirmos once together. After Ode 3... After Ode 6, Kontakion, Tone 2, Automelon: "Seeking the highest...":*
+*Then Psalm 50, and the prayer: "O God, save Thy people..."; and we begin the Canon in Tone 6, composed by Cosmas:*[^593] *the irmos twice, and the troparia on 12; and again the irmos once together. After Ode 3... After Ode 6, Kontakion, Tone 2, Automelon: "Seeking the highest...":*
 
 *Kontakion of Great Thursday [Tone 2]:*
 Taking the Bread into his hands, the betrayer stretches them forth secretly; he receives the price of Him Who fashioned man with His own hands, and remained uncorrected: Judas, the slave and deceiver.
@@ -35,7 +35,7 @@ Taking the Bread into his hands, the betrayer stretches them forth secretly; he 
 === LEAF p465 ===
 *"Lord, have mercy" (thrice). Then the Deacon: "Wisdom. Stand upright." Then the [First] Gospel according to John [13:31–18:1]: The Lord said: "Now is the Son of man glorified..."; and we begin the Antiphons: 3 Antiphons are sung by the chanters standing in the midst of the church;*[^597] *Glory, both now, the canonarch sings the conclusion of these; and at the Sessional hymns we do not sit down. Then the [Second] Gospel [John 18:1–28]; likewise also the remaining Antiphons, Sessional hymns, and Gospels: after the 15th Antiphon and after the 6th Gospel [Mark 15:16–32], immediately the Beatitudes on 8.*[^598] *Then the Prokeimenon in Tone 4: "They parted My garments among them, [and upon My vesture did they cast lots]" [Ps. 21:18]; Verse: "O God, My God, look upon Me: why hast Thou forsaken Me?" [Ps. 21:1]; the 7th Gospel [Matt. 27:33–54], then read; and immediately Psalm 50; then the 8th Gospel [Luke 23:32–49].*
 
-*After this, the Three-Ode Canon [by St. Cosmas of Maiuma]:*[^599] *the heirmos twice, and the troparia on 12; and again the heirmos once together. After Ode 5, Kontakion, Tone 8, Automelon: "Come, let us all sing of Him Who was crucified for our sake...":*
+*After this, the Three-Ode Canon [by St. Cosmas of Maiuma]:*[^599] *the irmos twice, and the troparia on 12; and again the irmos once together. After Ode 5, Kontakion, Tone 8, Automelon: "Come, let us all sing of Him Who was crucified for our sake...":*
 
 *Kontakion of Great Friday [Tone 8]:*
 Come, let us all sing of Him Who was crucified for our sake; Whom when Mary beheld upon the Wood, she said: Although Thou endurest the Cross, Thou art my Son and my God!
@@ -72,7 +72,7 @@ Only was the Tree of Thy Cross planted, O Christ, and the foundations of death w
 *On Holy and Great Saturday: at the 7th hour of the night, we strike the iron semantron, and begin Matins: "God is the Lord" in Tone 2, and we chant Troparion, Tone 2, thrice: "The noble Joseph..."; Glory: "When Thou didst descend unto death, O Life Immortal..."; Both now: "Unto the Myrrh-bearing women, the Angel standing by the tomb cried..."; Stichologia: "Blessed are the undefiled in the way" [Psalm 118], in tone...*
 
 === LEAF p469 ===
-*...with refrains [Lamentations at the Tomb], in 3 Stases:*[^604] *after the 1st Stasis, the priest censes; and after the 3rd Stasis, there are sung the Resurrectional Troparia, Tone 5: "The angelic council was amazed..." Little Litany; then Sessional hymns of this day; after the reading, "Having beheld the Resurrection of Christ" is NOT said, but immediately Psalm 50. Canon in Tone 6: "By a wave of the sea...":*[^605] *the heirmos twice, and the troparia on 4; and again the heirmos once together. After Ode 3, Sessional hymn, Tone 1: "Thy tomb, O Savior..."; Glory, both now, the same. After Ode 6, Kontakion, Tone 2, Automelon: "He Who did not seek handwriting...":*
+*...with refrains [Lamentations at the Tomb], in 3 Stases:*[^604] *after the 1st Stasis, the priest censes; and after the 3rd Stasis, there are sung the Resurrectional Troparia, Tone 5: "The angelic council was amazed..." Little Litany; then Sessional hymns of this day; after the reading, "Having beheld the Resurrection of Christ" is NOT said, but immediately Psalm 50. Canon in Tone 6: "By a wave of the sea...":*[^605] *the irmos twice, and the troparia on 4; and again the irmos once together. After Ode 3, Sessional hymn, Tone 1: "Thy tomb, O Savior..."; Glory, both now, the same. After Ode 6, Kontakion, Tone 2, Automelon: "He Who did not seek handwriting...":*
 
 *Kontakion of Holy Saturday [Tone 2]:*[^606]
 He Who shut up the abyss is beheld dead; and wrapped in myrrh and fine linen [the Holy Shroud], the Immortal One is laid in a tomb as one dead. And the women came to anoint Him with myrrh, weeping bitterly and crying: This is the most blessed Sabbath, on which Christ, having fallen asleep, shall rise on the third day!

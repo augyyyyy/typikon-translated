@@ -1,7 +1,7 @@
 === LEAF p491 ===
-*Heirmos: "The Prophet heard":* The Prophet heard of Thy coming, O Lord, and was afraid, that Thou wast to be born of a Virgin and appear unto men, and he said: "I heard Thy report and was afraid; glory to Thy power, O Lord!" (Hab. 3:2 LXX).[^1315]
+*Irmos: "The Prophet heard":* The Prophet heard of Thy coming, O Lord, and was afraid, that Thou wast to be born of a Virgin and appear unto men, and he said: "I heard Thy report and was afraid; glory to Thy power, O Lord!" (Hab. 3:2 LXX).[^1315]
 
-*Ode 8, Tone 6. Heirmos: "From the flame for the saints" (Из пламене святым):*[^1316]
+*Ode 8, Tone 6. Irmos: "From the flame for the saints" (Из пламене святым):*[^1316]
 
 *Troparion:* Fasting showed forth Moses as a beholder of God (Ex. 24:18; 34:28), and Elijah it took up in a chariot of fire (4 Kgs. 2:11 LXX [2 Kgs. 2:11]); let us be zealous, let us restrain harmful thoughts, so that, O my soul, being delivered from deception that drags downward, thou mayest be saved!
 
@@ -11,7 +11,7 @@
 
 *Theotokion:* Generations of generations call thee blessed, O God-blessed one, even as thou didst foretell of old (Luke 1:48); for alone among men, thou didst ineffably give birth unto the blessed Word incarnate of thee!
 
-*Another Heirmos, of Kyr Theodore. The same Tone [Tone 6], Heirmos: "Thy singing children" (Пѣнии твои отроци):*[^1317]
+*Another Irmos, of Kyr Theodore. The same Tone [Tone 6], Irmos: "Thy singing children" (Пѣнии твои отроци):*[^1317]
 
 *Troparion:* Having caught with the simplicity of faith those swimming in the abyss of deceit, O Apostles, ye brought them unto the Lord, blessing, praising, and supremely exalting the Lord unto all ages!
 
@@ -32,9 +32,9 @@ Pray continually unto Him Whom thou didst ineffably bear, O Virgin, as the Lover
 
 *We praise, bless, and worship the Lord.*
 
-*Heirmos:* Thy children singing in the furnace, being made like unto the Cherubim, crying aloud the thrice-holy hymn: bless, praise, and supremely exalt the Lord unto all ages!
+*Irmos:* Thy children singing in the furnace, being made like unto the Cherubim, crying aloud the thrice-holy hymn: bless, praise, and supremely exalt the Lord unto all ages!
 
-*Ode 9, Tone 6. Heirmos: "God cannot be seen of men" (Бога человѣком):*[^1318]
+*Ode 9, Tone 6. Irmos: "God cannot be seen of men" (Бога человѣком):*[^1318]
 
 *Troparion:* O God and Lord, abundant in mercy, cleanse the wounds of my heart, applying unto me the remedies of repentance! I have sinned, I have sinned against Thee; have compassion and save me through the prayers of Thine Apostles, for Thou art abundant in mercy!
 
@@ -44,7 +44,7 @@ Pray continually unto Him Whom thou didst ineffably bear, O Virgin, as the Lover
 
 *Theotokion:* Enlighten me with divine light, O Virgin Mother of God, mother of the Light, and drive away the gloom of my soul, that I may call thee blessed, whom all generations truly call blessed, even as thou didst foretell (Luke 1:48)!
 
-*Another Heirmos, of Kyr Theodore. The same Tone [Tone 6], Heirmos: "Conception without seed" (Безсѣменна зачатіа):*[^1319]
+*Another Irmos, of Kyr Theodore. The same Tone [Tone 6], Irmos: "Conception without seed" (Безсѣменна зачатіа):*[^1319]
 
 *Troparion:* Rude in speech, ye were shown forth as most wise in understanding (2 Cor. 11:6),
 
@@ -61,7 +61,7 @@ having broken the cords of the words of the wise, the foolishness of rhetorician
 
 *Troparion:* May we all be vouchsafed to behold and to venerate the precious Cross, the sacred Tree, which blossomed forth salvation unto the world, with precious lips and soul, through the prayers of all you holy Apostles of Christ!
 
-*Heirmos:* Conception without seed, childbearing ineffable, a mother without a husband, reception without corruption! For the birth of God renews nature; therefore all generations, as the Mother and Bride of God, orthodoxly magnify thee!
+*Irmos:* Conception without seed, childbearing ineffable, a mother without a husband, reception without corruption! For the birth of God renews nature; therefore all generations, as the Mother and Bride of God, orthodoxly magnify thee!
 
 *Then: "It is truly meet to bless thee." Exapostilarion of the Tone.*
 

@@ -7,7 +7,7 @@ Prepare yourselves, O divine angels, to hymn Him Who is born upon earth! Guided 
 
 O unespoused cloud of Light, how dost thou wrap in swaddling-bands Him Who with unutterable gesture clothes the heavens with clouds? How dost thou recline in a manger of dumb beasts the Master Who in His boundless mercy delivers men from irrationality, before Whom all creation bows down in fear, hymning Him unto all ages?
 
-*Another Heirmos:*[^1031]
+*Another Irmos:*[^1031]
 Praise the Lord as God, all ye works, Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew, and exalt Him above all forever![^1032]
 
 *Troparia:*
@@ -20,7 +20,7 @@ Strengthened by the power of Christ, O all-wise passion-bearers, ye vanquished t
 *Theotokion:*
 He Who is in the bosom of the Father, having been born, rested in a cave upon thy motherly palms, O Birthgiver of God; and unto all who faithfully hymn thee, He opens the kingdom in the heavens!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Marvel not now, O Mother, seeing as an infant Him Whom the Father begat from the womb before the morning star: for I have come manifestly to raise up and glorify together fallen human nature, which magnifies thee in faith and love![^1033]
 
 
@@ -31,7 +31,7 @@ All ye souls of the righteous, and ye subterranean ones together, rejoice! For, 
 
 We hymn thee as another heaven, O Virgin, who art about to cause the morning Sun of righteousness to shine forth unto us from thy most pure womb, enlightening those who are in the darkness of death and corruption: therefore as is due, with praises do we magnify thee!
 
-*Another Heirmos:*[^1034]
+*Another Irmos:*[^1034]
 With one mind, O ye faithful, let us magnify with hymns God the Word, Who through ineffable wisdom came to renew Adam who had fallen grievously into corruption through eating, and Who was ineffably incarnate for our sake of the holy Virgin![^1035]
 
 *Troparia:*
@@ -136,8 +136,8 @@ Triumph, O Zion; rejoice, O Jerusalem, city of Christ God: receive the Creator W
 Once Mary, being with child of a seedless conception, was enrolled with aged Joseph in Bethlehem, as being of the seed of David: and the time of childbearing arrived, and there was no place for lodging; but as a delightful palace, the cave was shown unto the Queen! Christ is born, that He may raise up the image that of old was fallen!
 
 *At Compline, the Canon, whose acrostic is: "Today I sing of the Great Sabbath."*[^1061]
-*The heirmoi are sung twice, and the troparia on 6. Tone 6.*
-*Ode 1. Heirmos:*
+*The irmoi are sung twice, and the troparia on 6. Tone 6.*
+*Ode 1. Irmos:*
 Of old Herod seeks to kill Him Who was hidden in a manger, Who covered the persecuting tyrant beneath the wave of the sea: but with the Magi let us sing: Let us sing unto the Lord, for He is gloriously magnified![^1062]
 
 *Troparia:*
@@ -147,8 +147,8 @@ Understanding Thee on high upon the throne, and below in the manger, O my Savior
 
 That Thou mightest fill all things with Thy glory, having bowed the heavens, Thou camest down upon earth; for as rain upon the fleece didst Thou descend, of whom now Thou comest two-fold to be born, both God and man!
 
-*Then both choirs sing the heirmos together.*
-*Ode 3. Heirmos:*
+*Then both choirs sing the irmos together.*
+*Ode 3. Irmos:*
 All creation, seeing Thee born in a cave, Who hungest all the earth upon the waters without restraint, was shaken with trembling, crying: There is none holy save Thee, O Lord![^1063]
 
 *Troparia:*
@@ -161,7 +161,7 @@ The earth spread forth its shoulders, and receives the Creator Who receives prai
 ...knowledge!
 The prognostications of Balaam the soothsayer are now fulfilled: for a star hath shone forth out of Jacob, and guided the kings, the Magi bringing gifts from Persia, unto the Sun of glory!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Foreseeing Thy coming from the Virgin, Habakkuk cried out in awe: Incarnate from the south, Thou art come, O Deliverer, to call back banished Adam![^1064]
 
 *Troparia:*
@@ -171,7 +171,7 @@ By the strength of the Godhead Thou wast mingled with men in unconfused union: i
 
 The Word having become flesh is clothed, and dwells among us by ineffable providence: come, ye faithful, let us behold His glory as of the Only-begotten of God the Father!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Isaiah, having seen the unwaning Light of Thy divine manifestation, O Christ, which mercifully came to pass unto us, rising early out of the night cried aloud: Behold, the Virgin shall conceive in her womb, and shall bear the incarnate Word, and all the earthborn shall rejoice![^1065]
 
 *Troparia:*
@@ -181,7 +181,7 @@ By myrrh the kings of the nations signify death, by gold royal dominion, and by 
 
 Having come forth from the unwedded one, O Word co-eternal with the Father, Thou didst dwell in the flesh in a cave, counting the manger as a throne: and by Thy fearful dispensation Thou fillest the Magi and the shepherds with wonder, and the angels with awe: glory to Thy dominion!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Jonah was held in the belly of the sea monster, but was not retained; for bearing the image of Thee Who wast born and appeared in the flesh, he came forth from the beast as from a bridal chamber: for having now been born in the flesh, Thou didst choose to enter the grave and death, and to rise again on the third day![^1066]
 
 
@@ -193,7 +193,7 @@ Hades reigns with sin from Adam until Thee: but their inescapable tyranny perish
 
 A slayer of children, but not a slayer of Christ, was fierce Herod shown to be: for though he bitterly mowed down the infants as grass, yet he was not able to seize and slay the Ear of life; for being the Giver of life, He was concealed as God by divine power from the persecutor!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Ineffable wonder! He Who delivered the venerable youths from the flame in the furnace reclines as an infant in a poor manger, for the salvation of us who sing: Blessed art Thou, O God our Deliverer![^1067]
 
 *Troparia:*
@@ -203,7 +203,7 @@ Blessed is the manger: for having received the Creator as an infant within itsel
 
 According to human law Thou receivest placement in swaddling-bands, having appeared as an infant: whereby Thou loosest the bonds of our transgressions, granting freedom unto those who cry aloud: Blessed art Thou, O God our Deliverer!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Be astonished in fear, O heaven, and let the foundations of the earth be shaken! For, lo, He Who bears all things in the palm of His hand is wrapped in swaddling-bands, and is received as a stranger in a small manger: Whom ye children bless, ye priests praise, and ye people exalt above all forever![^1068]
 
 *Troparia:*
@@ -217,7 +217,7 @@ The Persian delusion hath ceased: for the eastern kings, stargazers, bring gifts
 
 O novel wonders! O goodness! O ineffable patience! For, lo, He Who lives in the highest is accounted as an infant: and God voluntarily flees from Herod: Whom ye children bless, ye priests praise, and ye people exalt above all forever!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Marvel not now, O Mother, seeing as an infant Him Whom the Father begat from the womb before the morning star: for I have come manifestly to raise up and glorify together fallen human nature, which magnifies thee in faith and love![^1069]
 
 *Troparia:*
@@ -236,5 +236,5 @@ The prophetic sayings are now fulfilled: for our God is born tomorrow of the Vir
 Silencing the songs of the shepherds' pipes, the angelic host cried aloud, saying unto them: "Cease piping, ye overseers of the flocks; cry aloud, singing: For Christ the Lord is born, Who as God was well pleased to save the human race!"
 *Glory, both now, the same.*
 
-*Canon of the Forefeast with the heirmos on 8, and of the Saint on 4.*
+*Canon of the Forefeast with the irmos on 8, and of the Saint on 4.*
 *The Canon of the Forefeast, whose acrostic is...*[^1072]

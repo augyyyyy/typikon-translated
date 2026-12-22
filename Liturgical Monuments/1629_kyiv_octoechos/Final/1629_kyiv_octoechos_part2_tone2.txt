@@ -56,7 +56,7 @@ All beyond thought, all all-glorious are thy...
 
 *Ode 1:*
 
-*Heirmos:* Of old, the all-armed power drowned the whole host of Pharaoh in the deep; and the Incarnate Word consumed all-wicked sin: the all-glorious Lord, for gloriously hath He been glorified.[^37]
+*Irmos:* Of old, the all-armed power drowned the whole host of Pharaoh in the deep; and the Incarnate Word consumed all-wicked sin: the all-glorious Lord, for gloriously hath He been glorified.[^37]
 
 *Troparia:*
 
@@ -72,7 +72,7 @@ The ancient flow of our nature, having suffered unworthily and slid into corrupt
 
 *Ode 3:*
 
-*Heirmos:* Establish me upon the rock of faith...
+*Irmos:* Establish me upon the rock of faith...
 
 *Troparia:*
 
@@ -96,7 +96,7 @@ Filled with many wounds, thy servants, by the invisible arrows of the destroyer,
 
 *Ode 4:*
 
-*Heirmos:* Covered by the report...
+*Irmos:* Covered by the report...
 
 *Troparia:*
 
@@ -112,7 +112,7 @@ A pure and all-pure temple did the Creator find thee alone clearly from the ages
 
 *Ode 5:*
 
-*Heirmos:* Thou Who art the Enlightenment...
+*Irmos:* Thou Who art the Enlightenment...
 
 *Troparia:*
 
@@ -128,7 +128,7 @@ Being by essence the Upholder of all ages, O Virgin Mother, God the Word was ine
 
 [f. 32vA] *Ode 6:*
 
-*Heirmos:* Held fast in the abyss of sins...
+*Irmos:* Held fast in the abyss of sins...
 
 *Troparia:*
 
@@ -152,7 +152,7 @@ O pure Virgin, have mercy on thy servants, and deliver from fire and all torment
 
 *Ode 7:*
 
-*Heirmos:* From the golden image...
+*Irmos:* From the golden image...
 
 *Troparia:*
 
@@ -168,7 +168,7 @@ Guiding us and lifting us up unto the heavens unerringly who love thee, He Who f
 
 *Ode 8:*
 
-*Heirmos:* Of the image...
+*Irmos:* Of the image...
 
 *Troparia:*
 
@@ -184,7 +184,7 @@ Righteousness and Wisdom, guiding all things, loved thee worthily, O all-honored
 
 *Ode 9:*
 
-*Heirmos:* Him Who before the sun...
+*Irmos:* Him Who before the sun...
 
 *Troparia:*
 
@@ -250,7 +250,7 @@ In iniquities let not those who live divinely stretch forth their hands:
 
 Through the Holy Spirit gushes forth all wisdom, thence grace unto the Apostles; and through sufferings the Martyrs are crowned, and the Prophets behold mysteries.
 
-*Prokimenon, Tone 2:* Arise, O Lord my God, in the commandment which Thou hast commanded, and the congregation of the peoples shall surround Thee.
+*Prokeimenon, Tone 2:* Arise, O Lord my God, in the commandment which Thou hast commanded, and the congregation of the peoples shall surround Thee.
 
 *Verse: O Lord my God, in Thee have I put my hope, save me.*
 
@@ -260,7 +260,7 @@ Through the Holy Spirit gushes forth all wisdom, thence grace unto the Apostles;
 
 *Ode 1:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:*[^43]
+*Canon of the Resurrection, Tone 2. Irmos:*[^43]
 
 Of old, the all-armed power drowned the whole host of Pharaoh in the deep; and the Incarnate Word consumed all-wicked sin: the all-glorious Lord, for gloriously hath He been glorified.
 
@@ -280,7 +280,7 @@ Thou hast appeared higher than all visible and invisible creation, O pure, ever-
 
 *Ode 1:*
 
-*Heirmos:* Traversing an untrodden, unaccustomed, pathless sea without wetting foot, chosen Israel cried aloud: Let us sing unto the Lord, for gloriously hath He been glorified!
+*Irmos:* Traversing an untrodden, unaccustomed, pathless sea without wetting foot, chosen Israel cried aloud: Let us sing unto the Lord, for gloriously hath He been glorified!
 
 *Troparia:*
 
@@ -296,7 +296,7 @@ The angelic ranks minister with rejoicing unto thy childbirth beyond nature, O p
 
 *Ode 1:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 
 The immaterial ladder of old, and the strange solidifying of the pathway of the sea, foreshadowed thy childbirth, O pure one, which we hymn, O Lady, for gloriously hath He been glorified!
 
@@ -306,7 +306,7 @@ The Power of the Most High, the perfect Essence, the Wisdom of God, having becom
 
 *Ode 3:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:*
+*Canon of the Resurrection, Tone 2. Irmos:*
 
 The desert of the barren church of the Gentiles hath blossomed as a lily at Thy coming, O Lord; wherein my heart hath been established!
 
@@ -324,7 +324,7 @@ The angelic ranks were amazed, O all-pure one, and human hearts were terrified [
 
 *Ode 3:*
 
-*Heirmos:*
+*Irmos:*
 
 The bow of the mighty has been broken by Thy strength, O Christ, and the weak have girded themselves with power.
 
@@ -340,7 +340,7 @@ Accounted dead among the lawless, shining forth upon the women, fair in beauty, 
 
 *Ode 3:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 
 He Who is higher than all times, as the Creator of times, from thee, O Virgin, of His own will was fashioned an Infant.
 
@@ -350,7 +350,7 @@ Let us hymn the womb more spacious than the heavens, through which Adam lives re
 
 *Ode 4:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:[^45]*
+*Canon of the Resurrection, Tone 2. Irmos:[^45]*
 
 Neither mediator nor an angel, [f. 39rA] but Thou Thyself, the Lord incarnate, didst come from the Virgin and saved me, the whole man; therefore I cry unto Thee: Glory to Thy power!
 
@@ -368,7 +368,7 @@ We all know thee, O Theotokos and Lady, as a haven of salvation and an immovable
 
 *Ode 4:*
 
-*Heirmos:*
+*Irmos:*
 
 I heard, O Lord, Thy glorious dispensation, and glorified Thine incomprehensible power, O merciful One.
 
@@ -382,7 +382,7 @@ Death was conquered; dead, He despoils the gates of Hades; for the all-devourer 
 
 *Ode 4:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 
 Behold, the divine mountain is exalted: the temple of the Lord, manifestly the Mother of God, higher than the powers.
 
@@ -392,7 +392,7 @@ Apart from the laws of nature, having alone given birth as a virgin to the Ruler
 
 *Ode 5:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:*
+*Canon of the Resurrection, Tone 2. Irmos:*
 
 Thou hast become a mediator between God and men, O Christ God; for through Thee, O Master, we have found access from the night of ignorance unto Thine original Light, Thy Father.
 
@@ -410,7 +410,7 @@ Entreat thy Son and Lord, O pure Virgin, to grant deliverance from opposing assa
 
 *Ode 5:*
 
-*Heirmos:*
+*Irmos:*
 
 The Coal foreshadowed to Isaiah, the Sun, shone forth from the virginal womb, bestowing the illumination of divine knowledge upon those wandering in darkness.
 
@@ -424,7 +424,7 @@ In human nature Thou wast subject to suffering and death, Who art passionless in
 
 *Ode 5:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 
 O clouds of gladness, drop sweetness upon those on earth: for a Child is given, He Who is before the ages, our God incarnate from the Virgin.
 
@@ -434,7 +434,7 @@ Light has shone forth upon my life and my flesh, and dissolved the gloom of sin,
 
 *Ode 6:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:*
+*Canon of the Resurrection, Tone 2. Irmos:*
 
 Held fast in the abyss of sins, I call upon the unfathomable abyss of Thy tender mercy: lead me up from corruption, O my God!
 
@@ -452,7 +452,7 @@ Knowing not man, O Virgin, thou didst give birth, and remainest a virgin forever
 
 *Ode 6:*
 
-*Heirmos:*
+*Irmos:*
 
 Having heard the voice of the words of supplication from a soul in pain, O Master, deliver me from grievous evils; for Thou alone art the cause of our salvation.
 
@@ -466,7 +466,7 @@ Hades wails and is overthrown by the death of the One; for that which had gather
 
 *Ode 6:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 
 Human nature, enslaved to sin, O pure Lady, through thee obtained freedom; for thy Son, as a lamb, is slain for all.
 
@@ -476,7 +476,7 @@ We all cry unto thee, the true Mother of God: deliver thy servants who have prov
 
 *Ode 7:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:[^48]*
+*Canon of the Resurrection, Tone 2. Irmos:[^48]*
 
 The godless command of the lawless tyrant raised a high flame; but Christ spread a spiritual dew upon the pious children, He Who is blessed and supremely praised, the God of our fathers.
 
@@ -494,7 +494,7 @@ We know thee to be holier than the holy, as having alone given birth to the immu
 
 *Ode 7:*
 
-*Heirmos:*
+*Irmos:*
 
 The all-wise youths appeared as luminaries of old; for from the fiery furnace, theologizing from their soul, they sang: Blessed art Thou, O God, supremely divine God of our fathers.
 
@@ -510,7 +510,7 @@ Walking in the shadow of death, Thou didst call me unto the light, having cast t
 
 *Ode 7:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 
 Jacob indeed beheld God by night as in an enigma; but incarnate from thee, He appeared in brightness unto those who sing: Blessed art Thou, O God, supremely divine God of our fathers.
 
@@ -524,7 +524,7 @@ Abominable is he who proclaims not the one Son of the Virgin, [f. 43rA] One of t
 
 *Ode 8:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:*
+*Canon of the Resurrection, Tone 2. Irmos:*
 
 The fiery furnace of old in Babylon divided its operation by the divine command, burning the Chaldeans, but refreshing the faithful who sang: Bless the Lord, all ye works of the Lord!
 
@@ -542,7 +542,7 @@ Having conceived in thy womb without seed Him Who is inseparable from the Father
 
 *Ode 8:*
 
-*Heirmos:[^49]*
+*Irmos:[^49]*
 
 The thrice-blessed youths worshiped not the golden image, but seeing the unchanging, living image of God, in the midst of the flame they sang: Let all creation hymn the Lord Who has taken substance, and exalt Him above all forever!
 
@@ -556,7 +556,7 @@ He Who is rich in mercy was seen nailed upon the Cross; of His own will He was b
 
 *Ode 8:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 
 He appeared on earth for thy sake, and dwelt among men by ineffable grace and power; unto Whom we all, the faithful, sing, crying: Let all creation hymn the Lord Who has taken substance, and exalt Him above all forever!
 
@@ -566,7 +566,7 @@ Truly proclaiming thee, O pure one, we glorify thee as the Theotokos; for thou d
 
 [f. 44vA] *Ode 9:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:*
+*Canon of the Resurrection, Tone 2. Irmos:*
 
 The Son of the unoriginate Begetter, God and Lord, incarnate from the Virgin has appeared unto us, to enlighten the darkened and gather the scattered: therefore we magnify the all-praised Theotokos.
 
@@ -584,7 +584,7 @@ Singing in orthodox manner, we the faithful glorify the Unity in three Hypostase
 
 *Ode 9:*
 
-*Heirmos:*
+*Irmos:*
 
 Thou art all desire, Thou art all sweetness, O Son of the Virgin, God of gods, O Lord, Holy of holies; therefore all of us magnify Thee with her who bore Thee.
 
@@ -598,7 +598,7 @@ As Thou didst snatch from the hand of the gates of Hades the souls of those boun
 
 *Ode 9:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 
 A rod of strength was given unto corrupt nature: the Word of God in thy womb, O pure one, and raised it up when it had slipped down unto Hades: therefore we all magnify thee as the Theotokos.
 
@@ -719,13 +719,13 @@ Rejoice, O Mary, Mother of God, impregnable temple, yet more holy, even as the p
 [^40]: Sunday Matins Sessional Hymns of the Resurrection, Tone 2, after the First Kathisma: *Blagoobraznyi Iosif* ("The noble Joseph..."), the classic troparion of Great and Holy Saturday (commemorating Joseph of Arimathea taking down Christ's Body, wrapping it in a clean winding sheet, and placing it in a new rock-hewn sepulcher; Matthew 27:57–60, Mark 15:43–46), used here in the Sunday Resurrection cycle to proclaim the Lord's third-day rising.
 [^41]: Hypakoe of Tone 2 (*Po strasti shedshe na grob* / "After the Passion, the women having gone unto the tomb"): The Hypakoe (from the Greek *hypakoe*, "obedience" or "listening attentively") recounts the holy Myrrh-bearing women who went at early dawn to anoint the Lord's sacred Body with aromatic spices, beholding the angelic messengers who declared that Christ is not among the dead (Mark 16:1–8, Luke 24:1–10).
 [^42]: The Gradual Hymns (*Anavathmoi*) of Tone 2: Structured into three antiphons inspired by the Old Testament Psalms of Ascents (Psalms 119–133 [LXX 118–132]) sung by Hebrew pilgrims journeying up to Jerusalem. Each antiphon concludes with a pneumatological troparion (*Svyatomu Dukhu...*) extolling the Holy Spirit as the sovereign Principle of life, wisdom, and sanctification alongside the Father and the Son.
-[^43]: Canons of Sunday Matins, Tone 2: The classic Byzantine-Ruthenian tri-canon structure prescribed for the Resurrection Matins in the Octoechos: (1) The Canon of the Resurrection by St. John of Damascus (*Vo glubine potopi drevle* / "Of old, the all-armed power drowned..."); (2) The Canon of the Cross (*Netrennuyu neobychuyu* / "Traversing an untrodden, unaccustomed path..."); and (3) The Canon of the Most Holy Theotokos to the same heirmos model.
+[^43]: Canons of Sunday Matins, Tone 2: The classic Byzantine-Ruthenian tri-canon structure prescribed for the Resurrection Matins in the Octoechos: (1) The Canon of the Resurrection by St. John of Damascus (*Vo glubine potopi drevle* / "Of old, the all-armed power drowned..."); (2) The Canon of the Cross (*Netrennuyu neobychuyu* / "Traversing an untrodden, unaccustomed path..."); and (3) The Canon of the Most Holy Theotokos to the same irmos model.
 [^44]: Codicological Rubric Anomaly in the Canon of the Cross, Tone 2, Ode 3: The rubric printed in red cinnabar reads *Бгородиченъ* (*Theotokion*), but the liturgical hymn text itself (*Mertv sobezakonnymi vmenisya, siyaya zhenam krasen dobrotoyu, Khriste yavisya voskreseniyem*) is a Christological Resurrectional/Stavro-resurrectional troparion celebrating Christ being numbered among the lawless (Isaiah 53:12) and appearing in transcendent beauty to the holy Myrrh-bearing women upon His third-day rising.
-[^45]: The Resurrection Heirmos of Ode 4, Tone 2 (*Prishestvoval ot Devy, ni khodatai ni angel*): Composed by St. John of Damascus, grounded in the Septuagint of Isaiah 63:9 ("Not an ambassador, nor an angel, but the Lord Himself saved them...") and the prophetic vision of Habakkuk (Habakkuk 3:2–3). The hymn exalts the unmediated, personal condescension of the Divine Logos in taking upon Himself true human nature from the Virgin Mother of God.
+[^45]: The Resurrection Irmos of Ode 4, Tone 2 (*Prishestvoval ot Devy, ni khodatai ni angel*): Composed by St. John of Damascus, grounded in the Septuagint of Isaiah 63:9 ("Not an ambassador, nor an angel, but the Lord Himself saved them...") and the prophetic vision of Habakkuk (Habakkuk 3:2–3). The hymn exalts the unmediated, personal condescension of the Divine Logos in taking upon Himself true human nature from the Virgin Mother of God.
 [^46]: Typology of the Tripartite Wood of the Holy Cross in Ode 5 (*Yako kedry Khriste*): The troparion evokes Christ's voluntary crucifixion upon the cypress, the pine, and the cedar (*na kyparise, i na pevge i kedre*). This draws directly from the Septuagint prophecy of Isaiah 60:13 ("The glory of Lebanon shall come unto thee, with the cypress tree, the pine tree, and the cedar together, to beautify the place of My sanctuary"), a primary patristic and hymnographic type for the construction of the Venerable Cross.
 [^47]: The Cherubim and the Reopening of Paradise in Ode 6 (*Blistitelya polozhil yesi padshemu kheruvim*): Direct scriptural allusion to Genesis 3:24, where the Cherubim and the turning, flashing sword of fire guarded the way to the tree of life after Adam's expulsion. Upon the Lord's crucifixion and triumph over death, the gates of Eden swung open to welcome the repentant thief (Luke 23:43), manifesting the royal highway to eternal communion.
-[^48]: The Heirmos of Ode 7, Tone 2 (*Bogoprotivnoye veleniye, bezakonuyushchago muchitelya*): Typology of the Three Holy Youths in the Babylonian furnace (Daniel 3:19–28). While the tyrannical decree of King Nebuchadnezzar raised the flame forty-nine cubits high, Christ manifested spiritual dew (*khlad dukhovnyi*) amidst the inferno to preserve His confessors, prefiguring His victorious descent into Hades to deliver the righteous souls held captive from the beginning of the world.
-[^49]: Heirmos of the Canon of the Cross, Ode 8 (*Telu zlatomu nepoklonishasya tribogatyya yunosha*): Commemorating the steadfast refusal of the three holy youths (Ananias, Azarias, and Misael) to bow down before the golden colossus on the plain of Dura (Daniel 3:1–18). Gazing upon the true, living image of God, they prefigured the mystery of the Incarnation. The technical theological term *osushchestvivyisya* ("having taken substance" / Greek *ousiotheis*) confirms the orthodox dogma of the true hypostatic enfleshment of the Divine Logos.
+[^48]: The Irmos of Ode 7, Tone 2 (*Bogoprotivnoye veleniye, bezakonuyushchago muchitelya*): Typology of the Three Holy Youths in the Babylonian furnace (Daniel 3:19–28). While the tyrannical decree of King Nebuchadnezzar raised the flame forty-nine cubits high, Christ manifested spiritual dew (*khlad dukhovnyi*) amidst the inferno to preserve His confessors, prefiguring His victorious descent into Hades to deliver the righteous souls held captive from the beginning of the world.
+[^49]: Irmos of the Canon of the Cross, Ode 8 (*Telu zlatomu nepoklonishasya tribogatyya yunosha*): Commemorating the steadfast refusal of the three holy youths (Ananias, Azarias, and Misael) to bow down before the golden colossus on the plain of Dura (Daniel 3:1–18). Gazing upon the true, living image of God, they prefigured the mystery of the Incarnation. The technical theological term *osushchestvivyisya* ("having taken substance" / Greek *ousiotheis*) confirms the orthodox dogma of the true hypostatic enfleshment of the Divine Logos.
 [^50]: Typology of the Thrice-Rich Tree of the Cross on Golgotha in Ode 9 (*Yako vrai nasazhdenno vo kraniyevi Spase*): The Venerable Cross planted upon Golgotha (*Kranion* / the Place of the Skull) is hailed as the new tree of life, far surpassing the tree of life in the Garden of Eden (Genesis 2:9). Irrigated by the water and the blood that flowed from the pierced side of the Savior (John 19:34), it buds forth incorruptible life for the whole world.
 [^51]: Polemical Paschal Apologetic at the Praises (*Da rekut iyudeye*): This celebrated Resurrection sticheron at the Praises directly refutes the guard deception concocted by the chief priests (Matthew 27:62–66, 28:11–15). Employing dramatic rhetorical irony, the hymn demands of the guards: if they were asleep, how could they know the disciples stole Him; and why would grave-robbers take a naked corpse while leaving the linen cloths and face veil carefully rolled up in place (John 20:5–7)?
 [^52]: The Sunday Beatitudes (*Blazheny* / *Makarismoi*) of Tone 2 at the Divine Liturgy: In the Byzantine-Ruthenian liturgical tradition, the Beatitudes from the Sermon on the Mount (Matthew 5:3–12) are sung at the Little Entrance, interpolated with troparia from the Octoechos commemorating the penitent thief, the harrowing of Hades, the empty sepulcher, and the angelic greeting to the Myrrh-bearing women.

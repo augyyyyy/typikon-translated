@@ -11,7 +11,7 @@
 *Both now...*  
 *Theotokion:* Speedily accept our supplications, O Sovereign Lady, and offer them unto Thy Son and God, O all-immaculate Mistress; deliver from distress those who flee unto thee; crush plots, and cast down the audacity of those who impiously arm themselves against thy servants, O all-pure one.
 
-*Ode 4. Heirmos: Christ is my power, the Lord and God, the venerable Church chants in a manner befitting God, crying out from a pure mind, keeping festival in the Lord.*[^52]  
+*Ode 4. Irmos: Christ is my power, the Lord and God, the venerable Church chants in a manner befitting God, crying out from a pure mind, keeping festival in the Lord.*[^52]  
 *Troparion:* The Word, having humbled Himself even unto the form of a servant,[^53] showed forth an excellent way of exaltation: humility. Emulating Him, everyone that humbles himself is exalted.
 
 *Troparion:* The Righteous One was exalted, and the Pharisee fell down; but the Publican, weighed down by a multitude of evils, humbled himself, and was exalted, being unexpectedly justified.
@@ -30,7 +30,7 @@
 
 *Sunday.*
 
-*Ode 5. Heirmos: By Thy divine light, O Good One, illumine, I pray Thee, the souls of those who lovingly wake early unto Thee, that they may know Thee, O Word of God, as the true God, Who callest them from the darkness of sins.*[^56]  
+*Ode 5. Irmos: By Thy divine light, O Good One, illumine, I pray Thee, the souls of those who lovingly wake early unto Thee, that they may know Thee, O Word of God, as the true God, Who callest them from the darkness of sins.*[^56]  
 *Troparion:* Let us strive to emulate the virtues of the Pharisee, and to rival the humility of the Publican, hating in both the improper conceit and the ruin of fallings.
 
 *Troparion:* The vain course of righteousness was reproved when the Pharisee yoked pride therein; but immediately the burden of unrighteousness was made void when the Publican acquired humility as a traveling companion in high-making virtue.
@@ -45,7 +45,7 @@
 *Both now...*  
 *Theotokion:* O Good Lady, send forth the rod of power unto all of us who flee unto thee,[^58] granting us to hold dominion in the midst of all enemies, and delivering us from every harm.
 
-*Ode 6. Heirmos: Beholding the sea of life surging with the storm of temptations, and fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Greatly Merciful One!*[^59]  
+*Ode 6. Irmos: Beholding the sea of life surging with the storm of temptations, and fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Greatly Merciful One!*[^59]  
 *Troparion:* The Publican and the Pharisee ran together the course of life; but the one, held fast by haughty pride, was shamefully drowned; while the other was saved by humility.
 
 *Troparion:* The Pharisee passed through life in virtues, and the Publican in sins; but the one fell away from humility through intellectual puffing up; while the other is exalted, having shown himself humble-minded.
@@ -109,7 +109,7 @@ On this present day, with God, we begin the Triodion. Which Book, in truth, many
 
 ...fulfilling them; but always to abase and humble oneself, and to pray with the whole soul unto the Lord God, even if one be encompassed by the extreme of evils, being assured of this, that salvation is not far off. A Publican, in truth, is one who receives tolls from princes, and buys them through extreme injustice, and from thence acquires gains.[^71] A Pharisee, on the other hand, is as one set apart, and surpassing others in knowledge. A Sadducee is from a certain Zadok, which is interpreted "righteous": for *Tsedek* is righteousness. There were also three sects among the Hebrews: Essenes, Pharisees, and Sadducees; which latter acknowledged and believed that there is neither resurrection, nor Angel, nor Spirit.[^72] Through the prayers of all Thy holy Hymnographers, O Christ our God, have mercy on us. Amen.
 
-*Ode 7. Heirmos: The God-fashioned furnace was once prefigured as an image of the virgin birthgiving; for it consumed not the holy youths who were singing: Blessed art Thou, O God of our fathers!*[^73]  
+*Ode 7. Irmos: The God-fashioned furnace was once prefigured as an image of the virgin birthgiving; for it consumed not the holy youths who were singing: Blessed art Thou, O God of our fathers!*[^73]  
 *Troparion:* Exalted by works of justification, the Pharisee was grievously puffed up by the snares of vainglory, boasting immeasurably; but the Publican, soaring on the light wing of humility, drew near unto God.
 
 *Troparion:* Having used humility after the manner of a ladder, the Publican was exalted unto heavenly height; but the wretched Pharisee, having exalted himself with corrupt pride and folly, descended unto the lowest nethermost hell.
@@ -128,7 +128,7 @@ On this present day, with God, we begin the Triodion. Which Book, in truth, many
 *Both now...*  
 *Theotokion:* O pure Lady, we know thee as Jacob's beauty and the divine ladder which he beheld stretched out from below unto the height,[^75] bringing down the incarnate God from on high, and leading earthly men immediately upward.
 
-*Ode 8. Heirmos: From the flame Thou didst pour out dew upon the holy ones, and didst consume with water the sacrifice of the righteous one; for Thou dost accomplish all things, O Christ, only by willing: Thee do we exalt unto all ages!*[^76]  
+*Ode 8. Irmos: From the flame Thou didst pour out dew upon the holy ones, and didst consume with water the sacrifice of the righteous one; for Thou dost accomplish all things, O Christ, only by willing: Thee do we exalt unto all ages!*[^76]  
 *Troparion:* By a humble-minded disposition, sighing, the Publican found the Lord merciful and was saved; but by the cruel pattern of a boastful tongue, the Pharisee fell away from righteousness.
 
 *Troparion:* Let us flee, O ye faithful, from the perversity of the Pharisee's boastfulness, and from the naming of purity; emulating well the Publican's pardoned humility and disposition.
@@ -143,7 +143,7 @@ On this present day, with God, we begin the Triodion. Which Book, in truth, many
 *Both now...*  
 *Theotokion:* I know no other protection than thee: I offer thee as an intercessor, O pure and all-immaculate Lady; I stir thee up as a mediatress unto Him Who was born of thee: show me free from all that afflict me!
 
-*Ode 9. Heirmos: It is not possible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O All-Pure One, the Incarnate Word appeared unto mortals: Whom magnifying, with the heavenly hosts we call thee blessed.*[^77]  
+*Ode 9. Irmos: It is not possible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O All-Pure One, the Incarnate Word appeared unto mortals: Whom magnifying, with the heavenly hosts we call thee blessed.*[^77]  
 *Troparion:* Having received from Christ humility as the way of exaltation and the pattern of salvation, let us emulate the disposition of the Publican...
 
 === LEAF p29 ===

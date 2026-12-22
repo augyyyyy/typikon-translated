@@ -10,7 +10,7 @@ By the illumination of the Holy Spirit, thou didst dispel the darkness of polyth
 
 *Glory... Both now... of the Feast.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *From the overshadowed mountain, O Word, the prophet divinely foresaw Thee about to become incarnate of the only Birthgiver of God, and with fear glorified Thy power.[^155]*
 
 *Troparion:*
@@ -25,7 +25,7 @@ O Simon, disciple of incorruptible life, mortify our living sin by the life-bear
 *Theotokion:*
 Being equal unto Thy Father in essence, Thou didst become equal unto men in nature, O Master, taking our flesh from the all-pure Virgin.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Having enlightened the ends of the earth from the night of ignorance by the knowledge of God, enlighten me with the morning of Thy love for mankind, O Lord!*
 
 *Troparion:*
@@ -37,7 +37,7 @@ Being exalted, dwelling in the highest mansions, thou didst bring us lofty and g
 *Theotokion:*
 The first law ceased by thy childbearing, O Virgin, and grace blossomed forth, and righteousness shone forth.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Grant me a radiant robe, O Thou Who clothest Thyself with light as with a garment, O greatly merciful Christ our God![^156]*
 
 *Troparion:*
@@ -59,7 +59,7 @@ Him who securely placed the teachings of wisdom in the souls of the pious, let u
 *Ikos:*
 Let us all now praise the apostle's memory as a saving day, and bless it piously; for he shines forth unto the whole universe like the sun, dispelling all mist by the rays of light, and enlightens those who celebrate his memory with love and honor him affectionately. Therefore let us zealously assemble, singing of him; for he stands before Christ, praying unceasingly for us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The Hebrew children in the furnace boldly trod down the flame and changed the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages![^157]*
 
 *Troparion:*
@@ -71,7 +71,7 @@ Dancing in chorus together with the Word, and having become His companion in dis
 *Theotokion:*
 By deceit of old the serpent drove out our forebears from the bowels of mercy, but thou, O Mother of God, hast recalled them: Blessed is the fruit of thy womb, O all-pure one!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *When the musical instruments sounded in unison and countless peoples worshipped the image in Dura, the three children refused to obey, but hymned the Lord and glorified Him throughout all ages![^158]*
 
 *Troparion:*
@@ -84,7 +84,7 @@ Adorned with radiant beauties and sending forth the splendors of wonders, thou w
 *Theotokion:*
 The mind cannot declare thy childbearing, O Birthgiver of God, and the tongue is powerless to speak; for having conceived God, thou didst give birth, O Virgin, unto Him Whom we exalt throughout all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Let us people gloriously honor the pure Birthgiver of God, who received the fire of the Godhead into her womb without being consumed, and let us magnify her with songs!*
 
 *Troparion:*
@@ -148,7 +148,7 @@ Having become a sharer of the way and a successor on the thrones of the apostles
 
 *Glory... Both now... of the Feast.*
 
-*Canon, Tone 4. Ode 1. Heirmos:*
+*Canon, Tone 4. Ode 1. Irmos:*
 *I will open my mouth, and it shall be filled with the Spirit, and I will utter a word unto the Queen Mother, and I will be seen keeping radiant festival, and will sing rejoicing of her wonders.[^164]*
 
 *Troparion:*
@@ -166,7 +166,7 @@ Scraped with iron and afflicted by fire, thou didst become brighter than gold, O
 *Theotokion:*
 Thou hast appeared unto us as the mediatress of joy, O all-immaculate one, having received the fullness of all the Godhead; therefore we all concordantly cry unto thee, as did the angel: Rejoice, O thou who art full of grace!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Not in wisdom, and power, and riches do we boast, but in Thee, the hypostatic Wisdom of the Father, O Christ; for none is holy more than Thee, O Lover of mankind![^165]*
 
 *Troparion:*
@@ -187,7 +187,7 @@ Let the renowned passion-bearer of all, who humbled the enemy unto the end and s
 
 *Glory... Both now... of the Feast.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Sitting in glory upon the throne of the Godhead on a light cloud, Jesus the transcendent in divinity came by an incorrupt hand, and saved those who cry: Glory to Thy power, O Christ![^166]*
 
 *Troparion:*
@@ -202,7 +202,7 @@ The abyss of godlessness in no wise submerged thee, for the Creator saved thee w
 *Theotokion:*
 He Who created all things by His will and desire formed flesh for Himself from thy blood; and in two natures, He comes forth as One, O Mother and Virgin, saving us by His goodness.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou, my Lord, hast come into the world as a Light, a holy Light, turning those who sing of Thee in faith from the darkness of ignorance.[^167]*
 
 *Troparion:*
@@ -217,7 +217,7 @@ Possessing radiant and precious pearls in her adornment, the honorable Church is
 *Theotokion:*
 Thou didst bear in time the Timeless Light, the Effulgence of the Father, Who became [flesh] through the wealth of His goodness, O all-immaculate one.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the demonic blood by the blood that flowed for mercy's sake from Thy side.[^168]*
 
 *Troparion:*
@@ -241,7 +241,7 @@ Armed with the shield of faith, thou didst crush the hosts of the impious, O hie
 *Ikos:*
 Having a defiled soul and a body [stained] by countless stumbling-blocks, and being grievously submerged by a tempest, I dare not speak, nor am I able, of thy praises, O blessed hieromartyr. But as thou art a fountain of abundant mercy, pray that a word may be given to open my mouth [against] stumbling-blocks; for thou prayest unceasingly for us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Thou Who didst save Thy children of Abraham in the fire and didst slay the Chaldeans whom justice righteously snared: O supremely praised Lord God of our fathers, blessed art Thou![^169]*
 
 *Troparion:*
@@ -257,7 +257,7 @@ With the streams of thy blood thou didst extinguish the flame of delusion, and b
 Thee, who alone didst pour forth for us the Water of forgiveness from the immortal Wellspring, Christ Jesus, O Ever-Virgin, we hymn, crying aloud: O God of our fathers, blessed art Thou!
 
 === LEAF p108 === (Fol. 54v)
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The Nativity of the Birthgiver of God saved the pious children in the furnace; prefigured then, but now actualized, it stirs the whole universe to sing unto Thee: Sing unto the Lord, O ye works, and exalt Him throughout all ages![^170]*
 
 *Troparion:*
@@ -272,7 +272,7 @@ Having prepared a chariot by the blood of thy suffering, O God-wise one, to be t
 *Theotokion:*
 In thee were seen the goings of the Son of the great King, O heavenly gate, maiden unwedded, who didst bring men's nature into heavenly citizenship; therefore we sing of thee as Virgin, and exalt thee throughout the ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Eve indeed brought in the curse through the disease of disobedience; but thou, O Virgin Birthgiver of God, didst cause blessing to blossom forth for the world through the bud of thy gestation; therefore we all magnify thee.[^171]*
 
 *Troparion:*
@@ -324,7 +324,7 @@ O God of our fathers, Who dealest ever with us according to Thy meekness, withdr
 *Glory... Both now... of the Feast.*
 
 *Canon of Saint Epiphanius, the work of John the Monk.*
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 *Thy victorious right hand hath been glorified in power in a manner befitting God; for it, O Immortal One, being all-powerful, shattered the adversaries, fashioning a new path through the deep for the Israelites.[^178]*
 
 *Troparion:*
@@ -339,4 +339,4 @@ A God-beholding man became for thee a healer of flesh and soul; through thy gift
 *Theotokion:*
 Having taken on my whole form, He Who was formerly beheld in the form of God renewed it entirely, having dwelt in thy womb in a manner befitting God, O honorable one; therefore in faith we all glorify thee as Birthgiver of God.
 
-*Another Canon, of Saint Germanus, the work of Theophanes. Tone 4. Ode 1. The same Heirmos.*
+*Another Canon, of Saint Germanus, the work of Theophanes. Tone 4. Ode 1. The same Irmos.*

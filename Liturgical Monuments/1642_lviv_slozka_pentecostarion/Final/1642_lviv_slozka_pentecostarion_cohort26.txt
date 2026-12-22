@@ -2,7 +2,7 @@
 *On Tuesday of the Third Week after Pascha:*  
 *Ode 8. Troparion [O]:* Thou didst appear, O Merciful One, unto Thy disciples in many signs during forty days, and being confirmed by them, we proclaim unto all the world God Who is risen!  
 *Troparion [S]:* Thou art the Life of all, Thou art consolation unto the dead and the living, O Word, joy and enlightenment unto those who cry from the depths, and Who didst arise from the tomb on the third day, God in glory!  
-*Ode 9. Heirmos: What earthborn man hath heard such a thing...*  
+*Ode 9. Irmos: What earthborn man hath heard such a thing...*  
 *Troparion [O]:* On the third day Thou didst arise from the tomb, even as Thou didst say before, and didst raise the dead, and didst raise the world by Thy Resurrection; unto the Myrrh-bearing women Thou didst first appear, and didst proclaim unto them to rejoice, bestowing the joy of all upon those who love Thee, O greatly Merciful One!  
 *Troparion [N]:* The day of the destruction of corruption hath come, for Christ is incorruption and life, and the Raiser of the dead; He abides with His Apostles, teaching them the higher and divine things, and commanding them not to depart from Jerusalem! *Glory:*  
 *Troparion [M]:* Unto the women who of old brought tears in the morning, the Angel said: Why seek ye today the Living among the dead? As He said before, He is risen, He is not here; but He empties the tombs, and breathed immortality into the dead, as the Lover of mankind! *Both now: Theotokion:*  
@@ -55,17 +55,17 @@ The disciples of the Most High God, buried on earth as a dead man, strive to ano
 *Glory... Both now... Tone 5: Thou Who clothest Thyself with light: (see fol. 122).*[^587]  
 *Then: Troparion of the Feast: First Hour: And the Dismissal.*  
 *On that same Wednesday, at the Beatitudes, the Triodion [Triodes], bearing the acrostic: "Igegon sosotne", that is: "Arisen, O Savior":*[^588]  
-*Tone 2. Ode 3. Heirmos: The barren has blossomed...*  
+*Tone 2. Ode 3. Irmos: The barren has blossomed...*  
 *Troparion [I]:* All creation, seeing Thee upon the Cross suffering willingly, O Lord, was altered and troubled, and the dead arose from the tombs!  
 *Troparion [G]:* When Thou wast in hades, O Giver of life and Lord, with Thy soul, all-destructive death seeing Thee was terrified, shaking out the prisoners whom it had swallowed!  
 *Troparion [E]:* All creation was filled with joy, O Merciful Lord, and by Thy raising of the dead Thou didst overthrow the realm of death, leaving us all behind in peace!  
 *Theotokion [R]:* A sword pierced through thy soul, O pure and all-immaculate one, when thou sawest Christ crucified; but thou didst rejoice, beholding Him risen from the tomb!  
-*Ode 8. Heirmos: The fiery furnace...*  
+*Ode 8. Irmos: The fiery furnace...*  
 *Troparion [O]:* Thou diest upon the Cross, being the Life of all, and as a dead man without breath Thou wast laid in the tomb, O Long-suffering One, and on the third day Thou didst arise unto the resurrection of the world: therefore, O Giver of life, with gladness do we glorify Thee!  
 *Troparion [N]:* Zion heard of the Lord's rising, and was now filled with gladness; and the daughters thereof openly rejoiced, and preached unto the disciples, saying: Grieve ye not, the Giver of life is risen!  
 *Troparion [O]:* Early in the morning with haste the women came unto the tomb, and looking in with trembling, they saw the Angels in white apparel, and being seized with fear, they heard: Fear ye not, the Giver of life is risen!  
 *Theotokion [S]:* Glorifying thee in song as the radiant cloud of the spiritual Sun, O full of divine grace, we cry: Enlighten our hearts, driving away all the darkness of despondency and passions, O Bride of God!  
-*Ode 9. Heirmos: The Father without beginning...*  
+*Ode 9. Irmos: The Father without beginning...*  
 *Troparion [O]:* When the sun saw Thee, the Sun of Righteousness, stretched out upon the Cross, it hid its light, the stones split, and hades speedily sent forth the dead, who praise Thy power, O all-powerful Giver of life!  
 *Troparion [T]:* He Who was in the insatiable belly, pre-eminently and gloriously emptied it as almighty, and immediately arising in glory...  
 
@@ -123,17 +123,17 @@ The unapproachable Light hath appeared unto us, Christ the Lord, beautiful from 
 Why do ye pour out myrrh with tears, O women disciples? The stone is rolled away, the tomb is emptied: behold corruption trampled down by Life, the seals bearing witness clearly, the fiercely sleeping guards of the disobedient, the mortal race saved by the Flesh of God, hades lamenting! Run ye with joy, say unto the Apostles: Christ Who put death to death, the Firstborn from the dead, goes before you into Galilee!  
 *Then: Troparion (see fol. 134).[^591] First Hour, and the Dismissal.*  
 *On that same Thursday, at the Beatitudes, the Triodion [Triodes], bearing the acrostic: "Asmado to Theo", that is: "Singing a song unto God":*[^592]  
-*Tone 2. Ode 4. Heirmos: I heard, O Lord, Thy report...*  
+*Tone 2. Ode 4. Irmos: I heard, O Lord, Thy report...*  
 *Troparion [A]:* Thou didst ascend the Cross willingly, O Lord, girded with power, O Merciful One; descending with Thy soul into hades, Thou didst loose the strong bonds of hades, and didst raise the dead with Thyself, O Compassionate One!  
 *Troparion [S]:* Terribly didst Thou shatter the bars and gates of hades by Thy might, O Master, and didst despoil his wealth: therefore do we glorify Thy manifold condescension and Thy honorable Resurrection!  
 *Troparion [M]:* To anoint Thy most pure Body, the women came unto the tomb; and finding the Angel sitting upon the stone, O Christ, they were amazed with fear, with whom we hymn Thy rising!  
 *Theotokion [A]:* O holy one of the Holy, beyond mind didst thou bear the Theotokos, Who grants cleansing, deliverance, and forgiveness of sins unto the faithful through thy mediation, who glorify His Resurrection!  
-*Ode 8. Heirmos: The commandment of the tyrant...*  
+*Ode 8. Irmos: The commandment of the tyrant...*  
 *Troparion [D]:* Thou didst exalt human nature, O Christ, by Thy being lifted up upon the Cross, and didst cast down the enemy who fell from on high into the abyss; and after burial Thou didst arise, despoiling death!  
 *Troparion [O]:* Thou didst shatter the bars of hades, O Christ, and in courage didst lead forth the bound captives, who glorify Thy power and Thy third-day rising from the tomb!  
 *Troparion [T]:* When of old the choir of holy Apostles saw Thee risen from the tomb in glory, O Christ, being filled with gladness, they cried: Glory to Thy rising!  
 *Theotokion [O]:* Thy weeping, O most pure and holy one, was turned into joy when thou didst behold Thine own Son and God, Christ, risen from the dead on the third day in glory, and having enlightened the world!  
-*Ode 9. Heirmos: Him Who was before the sun...*  
+*Ode 9. Irmos: Him Who was before the sun...*  
 *Troparion [O]:* Thou didst appear crucified between two thieves, O greatly Merciful One, and wast laid in the lowest pit, and didst raise those who were in darkness and the shadow of death: therefore loving Thy third-day Resurrection, O Compassionate One!  
 *Troparion [Th]:* Death no longer rules over men, even as it is written, since Christ the Immortal arose, having despoiled the insatiable realms of hades: let the whole universe celebrate and rejoice! *Glory:*  
 *Troparion [E]:* The Angel shining before the tomb said unto the Myrrh-bearing women: Why seek ye with weeping Him Who is free among the dead? As He said before, He is already risen; go ye, crying aloud with joy! *Both now: Theotokion:*  
@@ -169,7 +169,7 @@ Not having forbidden the tomb-stone to be sealed, Thou didst arise and grant unt
 ...then they received crowns of victory from on high, and they pray for our souls! *Glory... Both now... Theotokion:*  
 *Theotokion:* Beholding Thee dead and stretched upon the Tree, O Christ, the Virgin and Thy Mother, weeping bitterly, said, O my Son: What is this fearful mystery! O Thou Who bestowest eternal life upon all, how willingly upon the Cross dost Thou suffer a reproachful death?  
 *After the Second Stichologia, Sessional Hymn, Tone 2, Podoben: "Seeking the highest" (Вы́шнихъ и҆щя̀):*  
-The women warmly bring myrrh unto the tomb, O Savior, the brightness of the Angel informing their souls; and they proclaimed Thee as God unto all, and cried unto the disciples: Truly from the tomb is risen the Life of all! *Glory... Both now... That same hymn. "Having seen the Resurrection of Christ": Psalm 50: Canon of the Feast with the Heirmos on 6, and from the Menaion on 4. And the Photogogikon of the Feast.*  
+The women warmly bring myrrh unto the tomb, O Savior, the brightness of the Angel informing their souls; and they proclaimed Thee as God unto all, and cried unto the disciples: Truly from the tomb is risen the Life of all! *Glory... Both now... That same hymn. "Having seen the Resurrection of Christ": Psalm 50: Canon of the Feast with the Irmos on 6, and from the Menaion on 4. And the Photogogikon of the Feast.*  
 *At the Praises, Stichera on 4, Tone 2:*  
 We worship the Tree of Thy Cross, O Christ God: Thou didst show us the tree of life, as we faithfully believe in Thee; and thereby having abolished the dominion of him that had the power of death, Thou didst make alive us who were deadened by sin: therefore we cry aloud unto Thee: O Benefactor of all, Lord, glory to Thee! *(Twice).*  
 Every breath and all creation glorifies Thee, O Lord, for by the Cross Thou didst abolish death, that Thou mightest show unto the people Thy Resurrection from the dead, as the only Lover of mankind!  
@@ -185,7 +185,7 @@ Bestowing unceasing and divine joy upon the divine and holy disciples, the women
 *Glory... Both now... Tone 4: With fear the women came: (see fol. 144).*[^593]  
 *Then: Troparion: And the Dismissal. And the First Hour.*  
 *On that same Friday, at the Beatitudes, the Triodion [Triodes], bearing the acrostic: "Doxa Theo amin", that is: "Glory to God, amen". A work of Joseph:*[^594]  
-*Tone 2. Ode 5. Heirmos: The enlightenment of those in darkness...*  
+*Tone 2. Ode 5. Irmos: The enlightenment of those in darkness...*  
 
 === LEAF p259 ===
 *On Friday of the Third Week after Pascha:*  
@@ -193,12 +193,12 @@ Bestowing unceasing and divine joy upon the divine and holy disciples, the women
 *Troparion [O]:* When Thou didst renew the immortality of all from corruption, then in courage didst Thou lead forth all the bound, and didst arise from the tomb, O Giver of life, having destroyed death, and having enlightened us by Thy rising!  
 *Troparion [X]:* Seeing the Angel of old shining in strange apparel upon the tomb, the women were amazed, and he cried unto them: Fear ye not; Christ is risen, go ye, announce unto His friends!  
 *Theotokion [A]:* Thou wast shown forth, O Virgin, as the Orient of the Sun of Righteousness: seeing Him arisen as He said and having raised the dead, and having enlightened the whole world, thou didst rejoice, singing praise, O pure one, as unto the Lover of mankind!  
-*Ode 8. Heirmos: Unto the image of gold...*  
+*Ode 8. Irmos: Unto the image of gold...*  
 *Troparion [Th]:* Being God, O Good One, Thou didst deign to become man, and willingly endured crucifixion upon the Tree, for the salvation of those who ever cry in faith: Let all creation together sing unto the Lord, and pre-exalt Him unto the ages!  
 *Troparion [E]:* In the lowest pit Joseph laid Thee, having wrapped Thee in winding-sheets and with myrrh and aloes; but Thou didst arise, O Savior, and of those who faithfully cry: Let all creation together sing unto the Lord, and pre-exalt Him unto the ages!  
 *Troparion [O]:* Having arisen, O Almighty One, Thou didst appear unto the disciples, and didst say unto them: Go into the world, proclaim My dispensation, singing: Let all creation together sing unto the Lord, and pre-exalt Him unto the ages!  
 *Theotokion [A]:* Cleanse our hearts, O Virgin Bride of God on high, who sawest the all-holy God the Word arisen, and in gladness crying: Let all creation together sing unto the Lord, and pre-exalt Him unto the ages!  
-*Ode 9. Heirmos: Every tongue is at a loss...*  
+*Ode 9. Irmos: Every tongue is at a loss...*  
 *Troparion [M]:* Only was Thy Cross lifted up at the place of the skull, O Savior, and the dwelling of death was shaken from the depths, and those sitting in the shadow of death were immediately loosed indeed from unlooseable bonds, crying: Glory to the power of Thy might!  
 *Troparion [I]:* The earth was shaken, and the stones split through fear, all the mountains and hills were moved, and the sun was darkened, seeing Thee hanging upon the Cross, O Christ: the bars of hades and the gates of iron were crushed, when by Thy rising from among the dead Thou didst raise the world together with Thyself! *Glory:*  
 *Troparion [N]:* Seeing Thee dead of old upon the Cross, O Master, the noble Arimathean took Thee down from the Tree, and having wrapped Thee in linen cloths, with much fear laid Thee in a new tomb with haste: therefore as Thou didst foretell, Thou didst arise on the third day, O Word! *Both now: Theotokion:*  

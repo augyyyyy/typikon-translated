@@ -217,7 +217,7 @@ Furthermore let us pray that this monastery may be preserved...
 
 *Look: If the 1st day of August falls on a Sunday:[^40] On Friday evening, at Small Vespers, the resurrection Stichera and of the Theotokos, as is customary. At Great Vespers, after the Kathisma, at "Lord, I have cried," the resurrection Stichera, 3; and the Anatolian Sticheron, 1; and of the Cross, 3; and of the Martyrs, 3; Glory: of the Cross; Both now: the first Theotokion of the Tone. At the Litiya, the Sticheron of the Temple, and the Praises Stichera of the Martyrs; Glory: of the Martyrs; Both now: of the Theotokos. At the Aposticha, the Octoechos resurrection Stichera; Glory: of the Martyrs; Both now: of the Cross. At the Blessing of the Loaves, the Troparion: "O Virgin Theotokos," twice; and of the Cross, 1. Then: "Blessed be the name of the Lord," and the rest.*
 
-*Look: If there is no Vigil, after "Now lettest Thou Thy servant depart," the resurrection Troparion; Glory: of the Saints; Both now: of the Cross. At Compline, after "It is truly meet," the Kontakion of the Cross. At Matins, at "God is the Lord," the resurrection Troparion, twice; Glory: of the Martyrs; Both now: of the Cross. The Resurrection Canon with the Heirmos on 4; and of the Theotokos on 2; and of the Cross on 4; and of the Martyrs on 4. Katavasia: "Having traced the Cross." After Ode 3, the Kontakion of the Martyrs, and the Sessional Hymn; Glory... Both now... of the Cross. After Ode 6, the Kontakion of the Cross, and the Ikos. The Resurrection Exapostilarion; Glory: of the Martyrs; Both now: of the Cross. At the Praises, the resurrection Stichera, 4; and of the Cross, with its Glory, 4, with their own verses...*
+*Look: If there is no Vigil, after "Now lettest Thou Thy servant depart," the resurrection Troparion; Glory: of the Saints; Both now: of the Cross. At Compline, after "It is truly meet," the Kontakion of the Cross. At Matins, at "God is the Lord," the resurrection Troparion, twice; Glory: of the Martyrs; Both now: of the Cross. The Resurrection Canon with the Irmos on 4; and of the Theotokos on 2; and of the Cross on 4; and of the Martyrs on 4. Katavasia: "Having traced the Cross." After Ode 3, the Kontakion of the Martyrs, and the Sessional Hymn; Glory... Both now... of the Cross. After Ode 6, the Kontakion of the Cross, and the Ikos. The Resurrection Exapostilarion; Glory: of the Martyrs; Both now: of the Cross. At the Praises, the resurrection Stichera, 4; and of the Cross, with its Glory, 4, with their own verses...*
 
 
 === LEAF p27 ===
@@ -270,12 +270,12 @@ With a royal crown was thy head crowned from the sufferings which thou didst end
 
 *Look: After the dismissal of Vespers, the honorable Cross is carried back in, the priest being vested in phelonion, and the deacon in sticharion, with tapers and censer, singing the Troparion: "Save, O Lord, Thy people," and the Kontakion. And it is placed upon the Holy Table.*[^44]
 
-*At Matins, both Canons of the Octoechos, on 8, without the Martyrs; and of the Saint, on 4. The acrostic whereof is: "With hymns I crown the protomartyr. Theophanes."[^45] Tone 8. Ode 1. Heirmos:*
+*At Matins, both Canons of the Octoechos, on 8, without the Martyrs; and of the Saint, on 4. The acrostic whereof is: "With hymns I crown the protomartyr. Theophanes."[^45] Tone 8. Ode 1. Irmos:*
 
 *The charioteer Pharaoh...*
 
 === LEAF p29 ===
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 The rod of Moses, performing wonders of old, striking crosswise and dividing the sea, submerged the charioteer Pharaoh; and it saved Israel the fugitive, the wayfarer, singing a song unto God.
 
@@ -293,7 +293,7 @@ Radiantly illuminated with angel-like brightness, and celebrated with angelic so
 
 O all-immaculate one, thou didst give birth for our sake to the incarnate, formerly bodiless, transcendent Word of the Father, O dwelling of virginity, and vessel of purity, and temple of sanctification, Lady of the world, Bride of God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 O Lord Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters: establish me upon the rock of Thy commandments, O Christ, for there is none holy save Thee, O only Lover of mankind.
 
@@ -326,7 +326,7 @@ Hope of Christians, O all-holy Virgin, Whom thou didst bear as God beyond mind a
 
 The spotless Ewe, beholding the Lamb and Shepherd suspended dead upon the Tree, weeping cried out, exclaiming like a mother: "How shall I endure Thy descent which is beyond words, O my Son, and Thy voluntary sufferings, O all-good God?"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing, Who leaving not the bosom of the Father, hast visited our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind![^47]
 

@@ -1,5 +1,5 @@
 === LEAF p41 === (Fol. 20r)
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 The birthgiving of the Ever-Virgin, prefigured on the mountain unto the Lawgiver in the fire and the bush for the salvation of us the faithful, with unceasing hymns we magnify.
 
@@ -15,7 +15,7 @@ Keeping thy traditions unharmed, O father, and honoring thy suffering, in godly 
 
 Crush the arms of those waging war against Thy Church, O Christ, for the sake of the Theotokos, and establish our faithful king,[^33] that we may unceasingly magnify Thee.
 
-*Another [Canon of the Venerable One]. Ode 9. Heirmos:*
+*Another [Canon of the Venerable One]. Ode 9. Irmos:*
 
 Heaven was astonished at this, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens. Therefore the Theotokos do the hierarchies of angels and men magnify.
 
@@ -118,7 +118,7 @@ Unto the height of the virtues didst thou ascend, O prophet Moses; and for this 
 
 *At Matins, one Canon of the Octoechos, and two of the Saints. By John the Monk, Tone 6:*[^44]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Traversing the deep on foot as if on dry land, Israel, seeing the persecutor Pharaoh drowned, cried out: Let us sing a triumphal song unto God!
 
@@ -136,7 +136,7 @@ Having received thine own Creator, as He Himself willed, incarnate above underst
 
 *Another Canon, of the Prophet, whose Acrostic is:* Moses, first of the prophets, let him be praised with words. *And in the Theotokia, by Clement.*[^45] *Tone 4.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Traversing the Red Sea's depth with dry feet, ancient Israel of old, by the cross-shaped hands of Moses, conquered the power of Amalek in the wilderness.
 
@@ -153,7 +153,7 @@ The virtues of thy kin found thee, a treasure of wisdom, hidden by the knowledge
 
 Moses was terrified, beholding the most glorious early vision, the strange mingling of the bush and the flame, which prefigured the Incorrupt One coming from the Virgin Mother; Whom having passed through times, he beheld in the flesh.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
@@ -169,7 +169,7 @@ The strength of the devil hath wholly failed, O Christ; for by innocent children
 
 The marvel of thy divine childbirth, O pure one, surpasses every order of nature; for above nature thou didst conceive God in thy womb, and having given birth thou remainest Ever-Virgin.
 
-*Another [Canon of the Prophet]. Ode 3. Heirmos:*
+*Another [Canon of the Prophet]. Ode 3. Irmos:*
 
 The bow of the mighty hath grown weak, and the feeble have girded themselves with strength; therefore my heart is established in the Lord.
 
@@ -209,7 +209,7 @@ Having stretched forth thy most pure hands, O Virgin Mother, shelter those who h
 
 Beholding Thee lifted up upon the Wood, O all-immaculate one, her maternal heart torn asunder, piteously cried out: Woe is me! How hast Thou set, O my ageless Light?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Christ is my power, God and Lord, the venerable Church in godly fashion sings, crying out from a pure mind, keeping festival in the Lord.
 
@@ -225,7 +225,7 @@ Having nourished the tender understanding of the children with spiritual milk as
 
 Truly immaterial and incomprehensible, O Theotokos, unto those on earth and in heaven are the mysteries of thy magnificent childbirth, O Ever-Virgin.
 
-*Another [Canon of the Prophet]. Ode 4. Heirmos:*
+*Another [Canon of the Prophet]. Ode 4. Irmos:*
 
 Beholding Thee lifted up upon the Cross, O Sun of righteousness, the Church stood in her station, worthily crying out: Glory to Thy power, O Lord!
 
@@ -242,7 +242,7 @@ Thou didst strike every firstborn of Egypt, even as Christ put to death the domi
 
 "Draw not nigh hither," heard Moses, the voice of God crying from the flame of the bush; for that place prefigured in beauty that Christ was to be born in the flesh of the pure one.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 With Thy divine light, O Good One, illumine with love the souls of those who dawn early unto Thee, I pray, that they may know Thee, O Word of God, as the true God, recalling them from the darkness of sins.
 
@@ -258,7 +258,7 @@ Marked by Thy divine election, the hieromartyr Babylas, to shepherd Thy rational
 
 Save those who confess thee from the soul as the Theotokos, O good Lady of the world; for we have thee as an invincible protectress, who art truly the Parent of God.
 
-*Another [Canon of the Prophet]. Ode 5. Heirmos:*
+*Another [Canon of the Prophet]. Ode 5. Irmos:*
 
 Thou, O my Lord, didst come as a light into the world, a holy light turning those who hymn Thee in faith from the dark gloom of ignorance.
 
@@ -277,7 +277,7 @@ Sensibly thou didst go into the gloom, and didst learn ineffable things, O God-s
 === LEAF p49 === (Fol. 24r)
 God the Savior was to be born of the Virgin in the flesh.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Most Merciful One!
 
@@ -293,7 +293,7 @@ The wavering mind of the children did Babylas, the ever-memorable sufferer, wise
 
 O all-immaculate Theotokos, who didst bear the Helmsman and Lord unto mortals, calm the wavering and fierce turbulence of my passions, and grant stillness unto my heart.
 
-*Another [Canon of the Prophet]. Ode 6. Heirmos:*
+*Another [Canon of the Prophet]. Ode 6. Irmos:*
 
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side.
 
@@ -321,7 +321,7 @@ Meditating manifestly upon heavenly radiance, being estranged from the world, an
 === LEAF p50 === (Fol. 24v)
 thou didst put to death the carnal passions, and having taken up thy cross, thou didst follow after thy Creator, O martyr. And abiding with Him now, pray for those who honor thee in truth, O much-suffering one.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The angel made the furnace a source of dew for the venerable youths, while the command of God burning the Chaldeans persuaded the tyrant to cry: Blessed art Thou, O God of our Fathers!
 
@@ -337,7 +337,7 @@ The perplexed design of the tormentors was to help non-existent gods; but unto t
 
 Through thee, O Virgin Mother, light has shone forth brightly upon the universe; for thou didst bear God, the Creator of all; Whom pray, O all-pure one, to send down great mercy upon us the faithful.
 
-*Another [Canon of the Prophet]. Ode 7. Heirmos:*
+*Another [Canon of the Prophet]. Ode 7. Irmos:*
 
 In the Persian furnace the Abrahamic youths, burned by love of piety rather than by the flame, cried out: Blessed art Thou in the temple of Thy glory, O Lord!
 
@@ -353,6 +353,6 @@ Unto thee as deliverer of the Judean nation of old, O Moses, Michael the leader 
 
 Aaron's divine rod showed thee forth budded, O Theotokos, remission of sins unto all;[^56] for thou wast an estrangement unto earthly ones, even as that dreadful threat was unto those who murmured against God.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 From the flame for the venerable ones didst Thou pour forth dew

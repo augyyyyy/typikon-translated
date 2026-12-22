@@ -137,11 +137,11 @@ This day Christ enters into the town of Bethany, sitting upon a foal, destroying
 
 *Then: "Have mercy on me, O God." Sticheron, Tone 6: "Today the grace of the Holy Spirit hath gathered us together." Thereafter the prayer: "O God, save Thy people;" "Lord, have mercy," 12 times; and after the exclamation.*
 
-*The Canon, the heirmoi twice; the troparia unto 12. Katavasia: the heirmos by both choirs together:*
+*The Canon, the irmoi twice; the troparia unto 12. Katavasia: the irmos by both choirs together:*
 
 *The composition of lord Cosmas, the acrostic whereof is: Hosanna, Christ is blessed God (Ὡσαννὰ Χριστὸς εὐλογημένος Θεός):*[^42]
 
-*Ode 1, Tone 4. Heirmos:*
+*Ode 1, Tone 4. Irmos:*
 The fountains of the deep were seen, devoid of moisture, and the tempest-tossed foundations of the surging sea were uncovered; for by Thy nod Thou didst rebuke it, and didst save the chosen people who sing a song of victory unto Thee, O Lord!
 
 *Troparion [Acrostic: (*Ѡ*)]:*
@@ -152,7 +152,7 @@ The Church of the righteous offers praise unto Thee, O Christ, Who dwellest in Z
 
 *Katavasia: "The fountains of the deep were seen."*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The people of Israel, by Thy command, sucked water flowing from the precipitous sharp rock; but Thou art the Rock, O Christ, and the Life, whereon the Church is established, crying aloud: Hosanna! Blessed art Thou that comest!
 
 *Troparion [Acrostic: (*А*)]:*
@@ -166,7 +166,7 @@ Having sung praises first with branches, the ungrateful Jews afterwards took hol
 
 *And a reading of the feast.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Christ Who comes is manifestly our God; He shall come and shall not delay, from the mountain overshadowed and densely wooded, from the Maiden who gave birth without knowing a man, as the Prophet said of old; therefore we all cry aloud: Glory to Thy power, O Lord!
 
 *Troparion [Acrostic: (*Н*)]:*
@@ -181,7 +181,7 @@ The Lord, Who by His might reigns over the ages, shall come clothed with majesty
 *Troparion [Acrostic: (*Х*)]:*
 He Who hath measured the heaven with a span and the earth with the palm of His hand, the Lord, is come; for He hath chosen Zion, wherein He hath been pleased to dwell and reign, and He hath loved the people who faithfully cry aloud: Glory to Thy power, O Lord!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Get thee up into the high mountain of Zion, thou that bringest good tidings, and thou that preachest to Jerusalem, lift up thy voice with strength: Glorious things are spoken of thee, O city of God! Peace be upon Israel, and salvation unto the Gentiles!
 
 *Troparion [Acrostic: (*Р*)]:*
@@ -190,7 +190,7 @@ God, Who sittest on high upon the Cherubim and lookest down upon the humble, He 
 *Troparion [Acrostic: (*І*)]:*
 O Zion of God, holy mountain, and Jerusalem, lift up thine eyes round about, and see thy children gathered together within thee; for behold, they are come from afar to worship thy King: Peace be upon Israel, and salvation unto the Gentiles!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The souls of the righteous cried aloud with gladness: Now is a New Covenant ordained for the world, and let the people be renewed by the sprinkling of divine Blood!
 
 *Troparion [Acrostic: (*С*)]:*
@@ -218,7 +218,7 @@ On this day, the glorious and all-radiant feast of the celebration of palms is c
 
 ...victory by palms, that is, branches; for among the Hebrews a tender branch is called *vaia*. For it was the custom to honor those who achieved victories or certain kings with branches of evergreen trees in triumphal processions, and they surrounded the assembly. More enigmatically, the foal prefigured us, the people from among the Gentiles, upon whom Christ mounted and, having sojourned, became Victor and Conqueror, and was proclaimed King of the whole earth. Concerning this feast the Prophet Zechariah also spoke: Rejoice greatly, O daughter of Zion; behold, thy King comes unto thee, meek, and sitting upon a beast of burden and a young colt, the foal of an ass. And David again concerning the children: Out of the mouth of babes and sucklings hast Thou perfected praise. But when Christ entered, He says, all Jerusalem was shaken; and the multitudes in turmoil, having been incited by the chief priests, sought to kill Him; but He concealed Himself, hiding and appearing, and spoke unto them in parables. By Thine ineffable compassion, O Christ our God, make us victors over irrational passions, and make us worthy to behold Thy radiant victory over death and Thine illuminated and life-bearing Resurrection, and have mercy on us, both now and for ever and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thou Who didst save in the fire Thy children of Abraham, and didst slay the Chaldeans whom justice righteously ensnared: O all-hymned Lord, the God of our fathers, blessed art Thou!
 
 *Troparion [Acrostic: (*О*)]:*
@@ -230,7 +230,7 @@ The innocent multitude, nature yet in infancy, hymned Thee in a manner befitting
 *Troparion [Acrostic: (*Е*)]:*
 With palms and branches the multitudes praised Thee, O Christ, crying aloud: Blessed is He that is come, the King of the ages! O all-hymned Lord, God of our fathers, blessed art Thou!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Be glad, O Jerusalem! Keep feast, ye that love Zion! For the Lord of hosts, Who reigns unto the ages, is come; let all the earth stand in awe before His face, and cry aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparion [Acrostic: (*Ѵ*)]:*
@@ -244,7 +244,7 @@ The law-transgressing congregation of the disobedient is deprived of divine ramp
 
 *"More honorable than the Cherubim" is not sung.*[^45]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 God is the Lord, and hath appeared unto us; assemble the feast, and coming with gladness let us magnify Christ, crying with palms and branches in hymns: Blessed is He that comes in the name of the Lord, our Savior!
 
 *Troparion [Acrostic: (*Г*)]:*

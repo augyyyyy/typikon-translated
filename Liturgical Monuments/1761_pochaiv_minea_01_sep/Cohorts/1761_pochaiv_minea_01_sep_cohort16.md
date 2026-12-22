@@ -8,7 +8,7 @@ The Church of the Lord is adorned not by the law, nor by the stretching forth of
 Without seed, by the Father's will, from the Divine Spirit thou didst conceive the Son of God, and didst bear Him in the flesh: Him Who from the Father is without mother, and for our sake from thee without father.[^950]
 
 *Another Canon of the Forefeast, alphabetical, without Theotokia, the composition of Joseph, the same Tone:*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 O Thou Who wast born of the Virgin, drown the three parts of my soul in the deep of passionlessness, I pray Thee, like the mighty captains, that unto Thee as on a timbrel, in the mortification of the body, I may sing a triumphal hymn.[^951]
 
 *Troparion:*
@@ -24,7 +24,7 @@ Having become known unto the Creator through thee, O all-honorable Cross, with h
 O City of God the Universal King, honorable treasure acceptable unto God, O all-immaculate Mother of God: preserve thine inheritance that ever praises thee and honors thy nativity with faith.[^955]
 
 *Another Canon to the Saint, the acrostic whereof is: "I sing the glory of thy wonders, O blessed one." The composition of Joseph. Tone 2:*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Christ, Who shatters wars with a high arm, shook off horse and rider into the Red Sea, and He saved Israel, as they sang a song of victory.[^956]
 
 *Troparion:*
@@ -44,7 +44,7 @@ Thou dost inflame the hearts of the faithful ever to glorify thee with insatiabl
 
 *Katavasia: Having traced a cross...*[^961]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying: Thou art my strength, O Lord, and refuge, and establishment![^962]
 
 *Troparion:*
@@ -59,7 +59,7 @@ Having Thee, O Christ, as an indestructible foundation, the Church is crowned wi
 *Theotokion:*
 Thou alone on earth, O Mother of God, hast been the mediatress of blessings that transcend nature; therefore we offer unto thee: Rejoice![^966]
 
-*Another [Canon of the Forefeast]. Heirmos:*
+*Another [Canon of the Forefeast]. Irmos:*
 Not in wisdom, nor in power, nor in riches do we boast, but in Thee, the Father's hypostatic Wisdom, O Christ: for there is none holy besides Thee, O Lover of mankind.[^967]
 
 *Troparion:*
@@ -74,7 +74,7 @@ Jesus, Who is Life, was suspended and put to death upon the tree of the Cross; e
 *Theotokion:*
 Drive away outer darkness from my soul, break the bonds of sin, O pure Virgin, and save me, who didst bear the All-Merciful One.[^971]
 
-*Another [Canon of the Saint]. Heirmos:*
+*Another [Canon of the Saint]. Irmos:*
 Thou Who didst establish the earth upon nothing by Thy command, and didst suspend what was uncontrollably heavy, establish Thy Church upon the immovable rock of Thy commandments, O Christ, Who alone art good and the Lover of mankind.[^972]
 
 === LEAF p153 === (Fol. 76r)
@@ -102,7 +102,7 @@ The holy Church received thee as firstfruits from the Gentiles, enlightening her
 *Both now, of the Forefeast, the same Tone, Podoben: "Joseph was amazed" (Оу҆дивле́нїе І҆ѡ́сифъ):*
 Moses stretched forth his hands unto the height of heaven, prefiguring the Cross, the divine weapon of the faithful, whereon Christ nailed sins. Therefore the enemy wept in suffering, painfully crying with his senses: The wooden spear pierced me in the midst of my heart; Christ looses all from the bonds of hades![^980]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Beholding Thee, the Sun of Righteousness, lifted up upon the Cross, the Church stood in her order, worthily
 
 === LEAF p154 === (Fol. 76v)
@@ -120,7 +120,7 @@ Prefiguring the anointing of Thy chosen people, the Church is anointed today wit
 *Theotokion:*
 Without experience of wedlock thou didst give birth, O Virgin, and after childbirth thou didst appear still a virgin; therefore with unceasing voices we cry unto thee with undoubted faith, O Lady: Rejoice![^985]
 
-*Another [Canon of the Forefeast]. Heirmos:*
+*Another [Canon of the Forefeast]. Irmos:*
 For the sake of love of Thine image, O Merciful One, Thou didst stand upon Thy Cross, and the nations melted away: for Thou, O Lover of mankind, art my strength and praise.[^986]
 
 *Troparion:*
@@ -135,7 +135,7 @@ Grant unto us cleansing and remission of sins, O Word of God, who faithfully wor
 *Theotokion:*
 Without leaving the Father's bosom, the Word reclined in thy bosom as an infant, O Maiden, wishing to renew me who was subject to corruption.[^990]
 
-*Another [Canon of the Saint]. Heirmos:*
+*Another [Canon of the Saint]. Irmos:*
 Perceiving with foresight Thy divine emptying, Habakkuk cried unto Thee with trembling, O Christ: Thou art come for the salvation of Thy people, to save Thine anointed.[^991]
 
 *Troparion:*
@@ -153,7 +153,7 @@ Having become dead unto the whole world, for the sake of Him Who was put to deat
 *Theotokion:*
 O pure Virgin, thou wast supernaturally the pure dwelling-place of the Father's Wisdom, through whom we are now delivered from the malice of the crafty one.[^995]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, my Lord, art come as light into the world, a holy light turning those that hymn Thee with faith from gloomy ignorance.[^996]
 
 *Troparion:*
@@ -168,7 +168,7 @@ We know Thee, O Lord, as the fountain of life: Thou, O Holy One, having come, ha
 *Theotokion:*
 We set thee forth as a firm weapon against enemies; we have acquired thee as the strength and hope of our salvation, O Bride of God.[^1000]
 
-*Another [Canon of the Forefeast]. Heirmos:*
+*Another [Canon of the Forefeast]. Irmos:*
 Send down Thine illumination upon us, O Lord, and loose us from the gloom of transgressions, O Good One, granting Thy peace.[^1001]
 
 *Troparion:*
@@ -183,7 +183,7 @@ Sweetening of old the waters of Marah, Moses prefigured thee, O precious Cross, 
 *Theotokion:*
 Pray for us unto Christ, Who from thy pure blood was clothed in material flesh, O all-pure Maiden, and Who renewed earthly beings.[^1005]
 
-*Another [Canon of the Saint]. Heirmos:*
+*Another [Canon of the Saint]. Irmos:*
 O Thou Who clothest Thyself with light as with a garment, unto Thee I rise early and unto Thee I cry: Enlighten my darkened soul, O Christ, for Thou alone art compassionate.[^1006]
 
 *Troparion:*
@@ -201,7 +201,7 @@ Keeping the commandments of the Almighty, thou didst endure bonds in prison, and
 *Theotokion:*
 Rain down upon me remission of sins, O all-pure one; visit me who am infirm and tempest-tossed by worldly temptations and bodily passions.[^1010]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed from Thy side for mercy's sake.[^1011]
 
 *Troparion:*
@@ -216,7 +216,7 @@ Having not sand, but Christ as foundation, the Church from the Gentiles is crown
 *Theotokion:*
 O wonder newer than all wonders! For the Virgin, having conceived without knowledge of man Him Who contains all things, did not constrain Him in her womb.[^1015]
 
-*Another [Canon of the Forefeast]. Heirmos:*
+*Another [Canon of the Forefeast]. Irmos:*
 I am come into the depths of the sea, and the tempest of many sins hath overwhelmed me; but as God, lead up my life from the abyss, O Most Merciful One.[^1016]
 
 *Troparion:*
@@ -231,7 +231,7 @@ Thou hast been shown unto us as a mighty weapon whereby we conquer all the assau
 *Theotokion:*
 Thou wast the holy temple of Him Who rests in the saints, O Birthgiver of God; therefore thou dost sanctify us that faithfully hymn thee, O Virgin Mother.[^1020]
 
-*Another [Canon of the Saint]. Heirmos:*
+*Another [Canon of the Saint]. Irmos:*
 By the raging, soul-corrupting tempest, O Master Christ, calm the sea of passions, and lead me up from corruption, for Thou art compassionate.[^1021]
 
 *Troparion:*
@@ -255,7 +255,7 @@ Grant the renewal of the Spirit in hearts, and illumination unto the inner man, 
 *Ikos:*
 Celebrating the memory of the dedication of old unto God, wisest Solomon offered whole burnt-offerings and sacrifices of irrational beasts; but now when truth and grace came upon the earth, He immediately transformed the sacrifices, offering a sacrifice for our salvation in Himself, as Lover of mankind. Sanctify the Church and show her forth unshakable, O Thou Who alone art glorified in the saints.[^1027]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace, the children of Abraham, burned more by the love of piety than by the flame, cried: Blessed art Thou in the temple of Thy glory, O Lord![^1028]
 
 *Troparion:*
@@ -270,7 +270,7 @@ Wounded with sweetest divine desire, come, in this royal bridal chamber let us b
 *Theotokion:*
 Rejoice, sanctified divine dwelling-place of the Most High: for through thee joy was given, O Mother of God, unto those that cry: Blessed art thou among women, O all-immaculate Lady![^1032]
 
-*Another [Canon of the Forefeast]. Heirmos:*
+*Another [Canon of the Forefeast]. Irmos:*
 The three youths in Babylon, having turned the tyrant's command into foolishness, cried out in the midst of the flame: Blessed art Thou...
 
 === LEAF p158 === (Fol. 78v)
@@ -288,7 +288,7 @@ Embracing thee now with lips and heart, O all-honorable Cross, we ever draw sanc
 *Theotokion:*
 O blessed Virgin, pray for us that pray unto thee, for in thee we all place our hope, and unto thee we cry: O Mother of God, despise not thy servants![^1037]
 
-*Another [Canon of the Saint]. Heirmos:*
+*Another [Canon of the Saint]. Irmos:*
 The supremely exalted Lord of the fathers extinguished the flame and bedewed the children who sang with one accord: Blessed art Thou, O God![^1038]
 
 *Troparion:*
@@ -309,7 +309,7 @@ Let us glorify this three-hypostatic Unity: the Father without beginning, the co
 *Theotokion:*
 Thou didst appear, having deified the commingling of man by thy divine childbirth, O all-immaculate Virgin; therefore as is due, we, the faithful, glorify thee.[^1044]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Daniel stretched forth his hands and shut the mouths of the lions in the pit; and the children, lovers of piety, girded with virtue, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord![^1045]
 
 *Troparion:*
@@ -327,7 +327,7 @@ Honoring Thee, the Father without beginning, the Son, and the Holy Spirit, one G
 *Theotokion:*
 Thou alone in all generations, O all-pure Virgin, wast shown forth as the Mother of God; thou wast the dwelling-place of the Godhead, O all-immaculate one, not burned by the fire of unapproachable Light. Therefore we all bless thee, O Mother, Bride of God.[^1049]
 
-*Another [Canon of the Forefeast]. Heirmos:*
+*Another [Canon of the Forefeast]. Irmos:*
 O Almighty Deliverer of all, having descended, Thou didst bedew those that lived piously in the midst of the flame, and didst teach them to sing: All ye works, bless and hymn the Lord![^1050]
 
 *Troparion:*
@@ -342,7 +342,7 @@ Thou art the illumination of our souls, O light-giving and all-honorable Cross: 
 *Theotokion:*
 Let us honor the pure Virgin who supernaturally gave birth unto the unoriginate and uncreated Word for our salvation, crying in song: O Virgin, we bless thy childbirth![^1054]
 
-*Another [Canon of the Saint]. Heirmos:*
+*Another [Canon of the Saint]. Irmos:*
 Unto Thee, Creator of all, the children in the furnace, having woven a universal choir, sang: All ye works, hymn the Lord, and supremely exalt Him unto all ages![^1055]
 
 *Troparion:*
@@ -363,7 +363,7 @@ Holy Father, Holy Word, All-Holy Uncreated Spirit, Indivisible Trinity: save tho
 *Theotokion:*
 Pour out upon us thy customary mercies, O Mother and Maiden, and entreat for us, O pure one, forgiveness of all transgressions, both in knowledge and in ignorance, and that have happened unto us through heedlessness.[^1060]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 A cornerstone was cut out without hands from thee, the unhewn mountain, O Virgin, even Christ, Who united the separated natures. Therefore rejoicing, we magnify thee, O Mother of God.[^1061]
 
 *Troparion:*
@@ -378,7 +378,7 @@ Grant from on high Thy protection unto Thy Church, O Savior: for she knows no ot
 *Theotokion:*
 Rejoice, thou who art full of grace, bride of the Great King: for through thee, O pure one, we were all delivered from the curse of Eve, and found life in thy childbirth, O unwedded one.[^1065]
 
-*Another [Canon of the Forefeast]. Heirmos:*
+*Another [Canon of the Forefeast]. Irmos:*
 Thy childbirth was shown forth incorrupt: God came forth from thy womb, appearing on earth as a bearer of flesh, and dwelt among men. Therefore we all magnify thee, O Mother of God.[^1066]
 
 *Troparion:*

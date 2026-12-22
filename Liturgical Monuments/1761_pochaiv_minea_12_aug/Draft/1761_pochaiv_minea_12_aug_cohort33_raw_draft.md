@@ -7,7 +7,7 @@ The deposition of thy precious sash thy temple celebrates today, O all-pure one,
 *Ikos:*
 Enlighten me with thy light, O Virgin Theotokos, and disperse my darkness lying grievously upon my mind, that I may purely come to honor thee who hast deified mortals,[^928] and praise thy divine sash, O all-undefiled and spotless one, brighter than the sun; which this world has as a firm protection and hope, overcoming the counsels of lawless enemies, scattering their wiles, and ever preserving thy servants: Rejoice, O Virgin, boast of Christians!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 At the condescension of God, the fire was ashamed of old in Babylon; therefore the youths in the furnace, dancing with joyful step as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers.[^929]
 
 *Troparion:*
@@ -22,7 +22,7 @@ Praise the Lord, all heavenly hosts, and all human nations glorify her who bore 
 *Troparion:*
 Let the clouds drop down righteousness from above today at the deposition of thy sash, O cloud full of divine grace,[^932] and let every soul sing sweetly, rejoicing: Blessed is the God of our fathers!
 
-*Another Canon. Ode 7. Heirmos:*
+*Another Canon. Ode 7. Irmos:*
 In the Persian furnace, the youths of Abraham's seed, inflamed by love of piety rather than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord![^933]
 
 *Troparion:*
@@ -40,7 +40,7 @@ Thy grace, O pure Maiden, truly pours forth marvels as a chalice unto the faithf
 *Troparion:*
 Draw near now with rejoicing, all ye upon earth; come, the reliquary mystically proclaims, saying: Embrace the all-glorious one, who has treasured her sash within me!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Sevenfold did the Chaldean tyrant frantically kindle the furnace for the godly ones; but seeing them saved by a higher power, he cried aloud to the Creator and Redeemer: Youths, bless; priests, praise; peoples, supremely exalt Him unto all ages![^938]
 
 *Troparion:*
@@ -55,7 +55,7 @@ Healing of the ailing, support of the stumbled, and divine encouragement of the 
 *Troparion:*
 Celebrating today the sacred festival of the holy deposition of thy divine sash, we thy servants honor it, and with joy cry aloud to thee: Rejoice, O Theotokos, joy of angels and of all men who sing in faith: Youths, bless; priests, praise; peoples, supremely exalt Him unto all ages!
 
-*Another Canon. Ode 8. Heirmos:*
+*Another Canon. Ode 8. Irmos:*
 Daniel, stretching out his hands, shut the gaping mouths of the lions in the pit;[^940] and the youths, lovers of piety, girded with virtue, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord![^941]
 
 *Troparion:*
@@ -73,7 +73,7 @@ O rod that budded forth the Flower of life,[^944] thou art the joy of all: price
 *Troparion:*
 The noetic hosts sing of thy greatness, O all-pure, pure one; all patriarchs and prophets proclaim it clearly, with apostles, the sacred ranks, and choirs of martyrs; with whom we worship thee.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Heaven was dismayed at this, and the ends of the earth were astonished, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the hierarchies of angels and men magnify thee as the Theotokos.[^945]
 
 *Troparion:*
@@ -91,7 +91,7 @@ Thou art all-holy through thy childbirth, O most holy Virgin, and now thou hast 
 *Troparion:*
 From deceitful love of passions, and from the enemy who ever tempts with the heaviness of sins, and from the grievous abduction of despondency, and captivity and sin, quickly deliver me who flee unto thy prayer, O merciful and pure one.
 
-*Another Canon. Ode 9. Heirmos:*
+*Another Canon. Ode 9. Irmos:*
 
 
 === LEAF p324 ===

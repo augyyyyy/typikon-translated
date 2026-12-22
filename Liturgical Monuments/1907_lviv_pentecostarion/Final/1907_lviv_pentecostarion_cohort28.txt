@@ -25,7 +25,7 @@ Beholding My ribs, do not disbelieve Me, O impetuous one,[^482] cried the Word u
 
 *Glory... Both now and for ever and unto ages of ages. Amen. The same.*
 *Having seen the Resurrection of Christ... Psalm 50.*
-*Canon of the feast, with the heirmoi to 8, and of the Menaion to 4.*
+*Canon of the feast, with the irmoi to 8, and of the Menaion to 4.*
 *After Ode 3, Sessional Hymn of the Menaion. Kontakion and Exapostilarion of the feast.*
 
 === LEAF p272 ===
@@ -68,7 +68,7 @@ After eight days from Thy Resurrection, O Jesus the King, Only-begotten Word of 
 *On Thursday of Thomas Week, Triodion,*
 *Whose acrostic is: Ὑμνῳδία Ἰωσήφ, that is:*
 *The Hymnody of Joseph:*[^485]
-*Tone 1. Ode 4. Heirmos:*
+*Tone 1. Ode 4. Irmos:*
 
 Let the prophet Habakkuk, crying aloud of God, stand with us upon the divine watch, and show forth a radiant Angel clearly saying: Today is salvation come unto the world, for Christ is risen, as almighty!
 
@@ -84,7 +84,7 @@ Hades was slain by the descent of Christ; utterly despoiled, it gave up all the 
 *Both now and for ever and unto ages of ages. Amen. Theotokion (Ω):*
 As into a most beautiful temple, Jesus the King of all took up His abode in thee, O pure Virgin; yet by His descent He brought to naught the murky dwelling of hades, and arose, raising mankind up with Himself, as almighty!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 This chosen and holy day is the first of Sabbaths, the king and lord of feasts, and the triumph of triumphs, on which we bless Christ unto the ages!
 
@@ -102,7 +102,7 @@ Hades was embittered, meeting Thee below, O Word, being unable to draw near unto
 
 Thou didst behold Him Who is risen from the dead, O Virgin, the Word Whom thou didst ineffably bear in the flesh, and thou didst fill thy soul with joy, hymning His descent, O pure Lady, unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Shine, shine, O new Jerusalem, for the glory of the Lord is risen upon thee! Dance now and be glad, O Zion, and thou, O pure Mother of God, rejoice in the rising of Thy Child!
 
@@ -190,7 +190,7 @@ Blessed art thou, who didst feel the wounds of the exalted rib; this greatest wo
 === LEAF p277 ===
 *Glory... Both now and for ever and unto ages of ages. Amen. The same.*
 *Then: Having seen the Resurrection of Christ... Psalm 50.*
-*Canon of the feast, with the heirmoi, to 8;*
+*Canon of the feast, with the irmoi, to 8;*
 *And of the Menaion to 4.*
 *After Ode 3, Sessional Hymn of the Menaion.*
 *Kontakion and Exapostilarion of the feast.*
@@ -235,7 +235,7 @@ Touch My ribs with thy hand, says Christ, and come, feel the marks of the nails;
 *On Friday of Thomas Week, Triodion,*
 *Whose acrostic is: Δόξα τῷ Θεῷ ἀμήν, that is:*
 *Glory to God, Amen:*[^490]
-*Tone 1. Ode 5. Heirmos:*
+*Tone 1. Ode 5. Irmos:*
 
 Shine forth upon us Thy bright and ever-existing light, who rise early unto the judgments of Thy commandments, as Lover of mankind, O Christ our God!
 
@@ -251,7 +251,7 @@ Beholding in strange manner the bodiless one shining divinely, the women were af
 *Both now and for ever and unto ages of ages. Amen. Theotokion (Α):*
 The all-pure Virgin bore the Father's Lord of hosts, Who emptied the kingdoms of hades, and arose, and raised up with Himself the mortal race of mankind!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Him Who in the furnace saved the singing children, and turned the thundering flame into dew, Christ God, hymn ye and supreme exalt unto all ages!
 
@@ -271,7 +271,7 @@ Having risen, Thou didst say unto the disciples: Make haste to proclaim My power
 *Both now and for ever and unto ages of ages. Amen. Theotokion (Ω):*
 As higher than all, and better and more honorable than the Cherubim, O all-holy Virgin, of all creation: pray for those who ever glorify thee in faith!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 The life-receiving, ever-flowing fountain, the light-bearing lamp of grace, the ensouled temple, the all-pure tabernacle, more spacious than heaven and earth, the Mother of God, let us, the faithful, magnify!
 

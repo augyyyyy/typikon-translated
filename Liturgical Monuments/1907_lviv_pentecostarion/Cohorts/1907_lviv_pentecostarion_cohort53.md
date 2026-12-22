@@ -1,5 +1,5 @@
 === LEAF p521 ===
-*Psalm 50. Canon of the feast with the heirmos to 10; and of the Menaion to 4. Kontakion and exapostilarion of the feast. At the aposticha, stichera.*[^2090]
+*Psalm 50. Canon of the feast with the irmos to 10; and of the Menaion to 4. Kontakion and exapostilarion of the feast. At the aposticha, stichera.*[^2090]
 
 *Tone 2, Podoben: "O House of Ephratha" (До́ме Є҆ѵфра́ѳовъ):*  
 I will not leave you orphans, whom I have gathered, the Lord spake unto His friends, but I will send you the Holy Spirit.[^2091]
@@ -14,7 +14,7 @@ Thy Disciples, O Word, came down with joy from the Mount of Olives, glorifying a
 When Thou didst ascend in glory, O Christ God, while the Disciples beheld, clouds took Thee up with the flesh; the heavenly gates were lifted up; the choir of Angels rejoiced with gladness; the higher Powers cried aloud, saying: Lift up your gates, ye princes, and the King of glory shall enter in! And the Disciples, marveling, said: Depart not from us, O Good Shepherd, but send unto us Thy most Holy Spirit, guiding, confirming, enlightening, and sanctifying our souls.[^2094]
 
 *On Tuesday after the Sunday of the Holy Fathers, the Three-Ode Canon [Tripesnets],*  
-*Tone 2. Ode 2. Heirmos:*  
+*Tone 2. Ode 2. Irmos:*  
 See, see that I am He that saved in the sea, and satisfied the Israelite people in the wilderness, and brought forth water from the rock for men: that taking upon Me him who had fallen of old, I might draw him unto Myself through ineffable mercy.[^2095]
 
 *Troparion:*  
@@ -31,7 +31,7 @@ He that makes darkness His secret place, God Who walks upon the wings of the win
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 O untilled Earth, who didst sprout the Nourisher of all, Who opens His hand and by His favor satisfies every living thing with divine strength: establish with the living Bread our hearts enfeebled by the vain malice of our fallings into sin.[^2098]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Disregarding the golden image, the thrice-blessed youths, beholding the unchanging and living image of God, cried aloud in the midst of the fire: Let all substantial creation hymn the Lord, and supremely exalt Him unto all ages!
 
 *Troparion:*  
@@ -47,7 +47,7 @@ Praise God, shout, ye nations, clap your hands, sing together in harmony: with g
 *Both now and for ever and unto ages of ages. Amen. Triadicon:*  
 Let us all glorify the Father, and the Son, and the co-unoriginate Spirit, the uncreated Trinity, united in essence, yet distinguished in three Persons, singing: Let all substantial creation hymn the Lord, and supremely exalt Him unto all ages![^2100]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Every tongue is at a loss to praise thee according to thy worth, and every mind, even of the world above, is dazed to hymn thee, O Theotokos; yet being good, accept our faith, for thou knowest our divine love: for thou art the intercessor of Christians; thee do we magnify.[^2101]
 
 *Troparion:*  
@@ -109,7 +109,7 @@ Beholding the glorious adornment of the divine Minds, the Lord of glory manifest
 
 *Glory to the Father, and to the Son, and to the Holy Spirit, both now and for ever and unto ages of ages. Amen. The same.*[^2109]
 
-*And Psalm 50. Canon of the feast of the Ascension, with heirmos to 10; and of the Menaion to 4. Kontakion, and exapostilarion of the feast. At the aposticha, stichera.*[^2110]  
+*And Psalm 50. Canon of the feast of the Ascension, with irmos to 10; and of the Menaion to 4. Kontakion, and exapostilarion of the feast. At the aposticha, stichera.*[^2110]  
 *Tone 6, Podoben: "Having risen on the third day" (Тридне́венъ воскре́слъ є҆сѝ):*  
 For the sake of Thine extreme loving-kindness, O Christ, Thou wast born in the flesh of the Virgin; and having willingly endured the Cross, on the third day Thou didst rise from the tomb, O all-compassionate One, raising us up together with Thyself and giving us life.
 
@@ -124,7 +124,7 @@ The multitude of Angels marvels at Thy strange and dread Ascension, O Jesus, Kin
 Without departing from the Father's bosom, O sweetest Jesus, and having lived among earthly mortals as man, today Thou didst ascend in glory from the Mount of Olives, and having mercifully lifted up our fallen nature, Thou didst seat it together with the Father. Therefore the heavenly Ranks of the Bodiless Ones, marveling at the miracle, were filled with awe, and seized with trembling, they magnified Thy love for mankind; with whom also we earthborn, glorifying Thy condescension toward us and Thine Ascension from us, pray, saying: O Thou Who at Thine Ascension didst fill the Disciples and the Theotokos who bore Thee with boundless joy, vouchsafe also unto us the joy of Thine elect through their supplications, for the sake of Thy great mercy![^2112]
 
 *On Wednesday after the Sunday of the Holy Fathers, the Three-Ode Canon [Tripesnets].*  
-*Tone 3. Ode 3. Heirmos:*  
+*Tone 3. Ode 3. Irmos:*  
 O Thou Who art the confirmation of them that hope in Thee, confirm, O Lord, the Church which Thou hast purchased with Thy precious Blood.
 
 *Troparion:*  
@@ -140,7 +140,7 @@ Having ascended into the heavens, O all-good Master, Thou didst send unto Thy Di
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 The Word, taking flesh from thee, O pure one, came forth, righting the fall of the first-created, through the tender mercy of His compassions.[^2113]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 United with the unbearable fire, the youths championing piety, unhurt by the flame, sang the divine hymn: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages!
 
 *Troparion:*  
@@ -157,7 +157,7 @@ The right Spirit, the divine Spirit, the Spirit Who is inseparable from Thee, as
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 Divine Wisdom, having built for Herself a house from thee, became incarnate through ineffable descent, O Maiden unwedded: for thou alone among all generations wast chosen to be the dwelling of Christ God.[^2115]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 A new and God-befitting wonder! For through the shut virginal gate the Lord manifestly passes; bodiless at the entrance, and God became flesh-bearer at the exit, while the gate remains shut: this Maiden do we ineffably magnify as Mother of God![^2116]
 
 *Troparion:*  
@@ -221,7 +221,7 @@ Having gone up upon the Mount of Olives, O merciful Jesus, Thou wast taken up th
 
 *Glory to the Father, and to the Son, and to the Holy Spirit, both now and for ever and unto ages of ages. Amen. The same.*
 
-*And Psalm 50. Canon of the feast, with heirmos to 10; and of the Menaion to 4. Kontakion, and exapostilarion of the feast. At the aposticha, stichera.*  
+*And Psalm 50. Canon of the feast, with irmos to 10; and of the Menaion to 4. Kontakion, and exapostilarion of the feast. At the aposticha, stichera.*  
 *Tone 2, Podoben: "O House of Ephratha" (До́ме Є҆ѵфра́ѳовъ):*  
 Having fulfilled the Father's good pleasure, O Good One, and having united things on high with things below, Thou didst ascend in glory unto those who were first.
 
@@ -236,7 +236,7 @@ Thou camest unto the Mount of Olives, O Thou Who hast mercy upon the human race,
 
 === LEAF p529 ===
 *On Thursday after the Sunday of the Holy Fathers, the Three-Ode Canon [Tripesnets].*  
-*Tone 4. Ode 4. Heirmos:*  
+*Tone 4. Ode 4. Irmos:*  
 Sitting in glory upon the Throne of the Godhead, upon a light cloud, came Jesus the most divine, with His incorrupt hand, and saved them that cry: Glory to Thy power, O Christ![^2128]
 
 *Troparion:*  
@@ -252,7 +252,7 @@ As the Disciples gazed upon the dread taking up, and marveled, the divine Angels
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 Having renewed human nature, O all-pure one, which was crushed and bowed down under corruption, by taking flesh of God, and having given birth beyond nature, O unwedded Maiden, unto Him we cry: Glory to Thy power, O Christ![^2129]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The Childbearing of the Theotokos saved the pious children in the furnace, then indeed prefigured, but now in actuality, it stirs up the whole world to sing unto Thee: Hymn the Lord, ye works, and supremely exalt Him unto all ages!
 
 *Troparion:*  
@@ -268,7 +268,7 @@ Having manifestly taught things beyond words unto the Theologians, O Word, and h
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 O shut gate of God, through which the Most High alone passed, direct me unto the divine paths, and open unto me the gates of salvation, O full of God's grace: for unto thee do I flee, O Virgin, the only protectress of the human race.[^2130]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 The cornerstone, Christ, was cut out without hands from the unhewn mountain, from thee, O Virgin, uniting the natures that were separated: therefore rejoicing, we magnify thee, O Theotokos.[^2131]
 
 *Troparion:*  
@@ -297,7 +297,7 @@ Spare me, O Christ, when Thou comest to judge the world with glory, dispersing t
 *The service of the Menaion we chant at Compline.*
 
 *On Friday of the Seventh Week after Pascha, the Three-Ode Canon [Tripesnets].*  
-*Tone 6. Ode 5. Heirmos:*  
+*Tone 6. Ode 5. Irmos:*  
 Early in the morning do I rise unto Thee Who for Thy mercy's sake didst empty Thyself without change, and didst impassibly submit unto the passions, O Word of God: grant peace unto me who am fallen, O Lover of mankind![^2136]
 
 *Troparion:*  

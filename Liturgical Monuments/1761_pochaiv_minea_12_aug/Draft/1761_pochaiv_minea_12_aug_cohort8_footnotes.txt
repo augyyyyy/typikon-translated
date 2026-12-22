@@ -1,6 +1,6 @@
 [^168]: *Megalynarion of the Transfiguration:* Sung at Ode 9 instead of "More honorable than the Cherubim".
-[^169]: *Heirmos of Ode 9 (Canon 1):* Tone 4.
-[^170]: *Heirmos of Ode 9 (Canon 2):* Tone 8.
+[^169]: *Irmos of Ode 9 (Canon 1):* Tone 4.
+[^170]: *Irmos of Ode 9 (Canon 2):* Tone 8.
 [^171]: *Exapostilarion of the Transfiguration:* Tone 3.
 [^172]: *Stichera at the Praises:* Tone 4, Podoben: "Called from on High" (Званный свыше / Ὁ ἐξ ὑψίστου κληθείς).
 [^173]: *Doxastikon at the Praises:* Tone 8, by Byzantios; cf. Matthew 17:1–5; Mark 9:2–7; Luke 9:28–35.
@@ -25,14 +25,14 @@
 [^192]: *Troparion of the Transfiguration:* Tone 7.
 [^193]: *Sessional Hymn after the 1st Stichology:* Tone 4, Podoben: "Thou hast appeared today" (Явился еси днесь / Ἐπεφάνης σήμερον).
 [^194]: *Sessional Hymn after the 2nd Stichology:* Tone 4, Podoben: "Joseph marveled" (Оудивися іѡсифъ / Κατεπλάγη Ἰωσήφ).
-[^195]: *First Canon of the Transfiguration:* Tone 4, by St. Cosmas of Maiuma. Heirmos of Ode 1: cf. Exodus 14:21–15:1.
-[^196]: *Canon of the Venerable-martyr Dometius:* Tone 6, by St. Theophanes the Branded (acrostic in Greek: *Δομέτιον μέλπω σε, θεῖον ὁπλίτην*). Heirmos of Ode 1: cf. Exodus 14:21–22.
-[^197]: *Heirmos of Ode 3 (Canon of the Feast):* Tone 4; cf. 1 Kings 2:4 (LXX) [1 Samuel 2:4 MT].
-[^198]: *Heirmos of Ode 3 (Canon of the Saint):* Tone 6; cf. 1 Kings 2:2 (LXX) [1 Samuel 2:2 MT].
+[^195]: *First Canon of the Transfiguration:* Tone 4, by St. Cosmas of Maiuma. Irmos of Ode 1: cf. Exodus 14:21–15:1.
+[^196]: *Canon of the Venerable-martyr Dometius:* Tone 6, by St. Theophanes the Branded (acrostic in Greek: *Δομέτιον μέλπω σε, θεῖον ὁπλίτην*). Irmos of Ode 1: cf. Exodus 14:21–22.
+[^197]: *Irmos of Ode 3 (Canon of the Feast):* Tone 4; cf. 1 Kings 2:4 (LXX) [1 Samuel 2:4 MT].
+[^198]: *Irmos of Ode 3 (Canon of the Saint):* Tone 6; cf. 1 Kings 2:2 (LXX) [1 Samuel 2:2 MT].
 [^199]: *Kontakion of the Venerable-martyr Dometius:* Tone 6; cf. Psalm 117:6 (LXX) [118:6 MT]; Romans 8:31.
 [^200]: *Sessional Hymn of the Saint after Ode 3:* Tone 8, Podoben: "Of Wisdom" (Премудрости / Τὴν Σοφίαν καὶ Λόγον).
 [^201]: *Theotokion [Sessional Hymn of the Feast]:* Tone 8, Podoben: "That which was commanded" (Повеленное / Τὸ προσταχθὲν).
-[^202]: *Heirmos of Ode 4 (Canon of the Feast):* Tone 4; cf. Habakkuk 3:2.
-[^203]: *Heirmos of Ode 4 (Canon of the Saint):* Tone 6; cf. Habakkuk 3:2; 1 Corinthians 1:24.
-[^204]: *Heirmos of Ode 5 (Canon of the Feast):* Tone 4; cf. Genesis 1:3; Isaiah 26:9.
-[^205]: *Heirmos of Ode 5 (Canon of the Saint):* Tone 6; cf. Isaiah 26:9.
+[^202]: *Irmos of Ode 4 (Canon of the Feast):* Tone 4; cf. Habakkuk 3:2.
+[^203]: *Irmos of Ode 4 (Canon of the Saint):* Tone 6; cf. Habakkuk 3:2; 1 Corinthians 1:24.
+[^204]: *Irmos of Ode 5 (Canon of the Feast):* Tone 4; cf. Genesis 1:3; Isaiah 26:9.
+[^205]: *Irmos of Ode 5 (Canon of the Saint):* Tone 6; cf. Isaiah 26:9.

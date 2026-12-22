@@ -23,9 +23,9 @@
 
 *We praise, bless, and worship the Lord.*
 
-*Heirmos [Katavasia]:* Born of the unoriginate Father, God before the ages, and in the last days clothed in flesh from the Mother of God, as perfect Man and God of God: praise, bless, and supremely exalt Him [unto all ages]!
+*Irmos [Katavasia]:* Born of the unoriginate Father, God before the ages, and in the last days clothed in flesh from the Mother of God, as perfect Man and God of God: praise, bless, and supremely exalt Him [unto all ages]!
 
-*Tone 8. Ode 9. Heirmos:* Thou hast surpassed the boundaries of nature...
+*Tone 8. Ode 9. Irmos:* Thou hast surpassed the boundaries of nature...
 
 === LEAF p432 ===
 *Troparion:* Ye were filled with divine fire like coals, O godly ones, burning up the evil substance of godlessness, and with the sword cutting down the demon hosts, O valiant passion-bearers, illuminators of our souls!
@@ -36,7 +36,7 @@
 
 *Theotokion:* Be revealed, O pure Mother of God, as a divine helper unto thy unprofitable servants during this time of self-control, offering our prayers unto the Lord, the Eternal King!
 
-*Another Heirmos, by Kyr Theodore. Tone 3:* Thee, the font of immortality...
+*Another Irmos, by Kyr Theodore. Tone 3:* Thee, the font of immortality...
 
 *Troparion:* Placed by God in the earth like fire, ye burned up every idolatrous deceit, kindling the lamp of piety unto the ends [of the earth], O Martyrs of Christ!
 
@@ -61,7 +61,7 @@
 === LEAF p433 ===
 *Troparion for the Departed:* O Thou Who rulest over the dead and the living as God, Who didst put death to death and through Thy rising grantest life unto all, O Christ: give rest also unto Thy servants whom Thou hast translated!
 
-*Heirmos [Katavasia]:* Thee, the immortal font that with holy healings ever gushes forth salvation unto the human race, do we magnify, for thou savest our souls!
+*Irmos [Katavasia]:* Thee, the immortal font that with holy healings ever gushes forth salvation unto the human race, do we magnify, for thou savest our souls!
 
 *Exapostilarion [Photogogicon]:*  
 O Thou Who hast adorned the heaven with stars as God, and through Thy saints hast enlightened the whole earth: O Creator of all, save them that sing unto Thee!
@@ -123,9 +123,9 @@ O sweetness of the Angels, joy of the sorrowing, Protectress of Christians, O Vi
 
 *The usual Psalter readings: The Kathismata. The Amomos [Kathisma 17]. Troparia: Blessed art Thou, O Lord: The Angelic Council: Polyeleos: Reading from the Hexaemeron. The Graduals [Anavathmoi] of the Tone. And the Prokeimenon: Let every breath: Resurrection Gospel. "Having beheld the Resurrection of Christ": Psalm 50. Glory: Open unto me the doors of repentance: And all the rest, right up to the Canon: (see fol. 154)[^1224].*
 
-*Canons: The Resurrection Canon with the Heirmos and Theotokion, on 4; and in the Triodion, on 4; and of the Saint, on 6.*
+*Canons: The Resurrection Canon with the Irmos and Theotokion, on 4; and in the Triodion, on 4; and of the Saint, on 6.*
 
-*Canon [from the Triodion], whose acrostic is in alphabetical order; but in the Theotokia, by Theophanes. Tone 6. Ode 1. Heirmos: As on dry land:* [Another Heirmos:] *The armed Pharaoh:*
+*Canon [from the Triodion], whose acrostic is in alphabetical order; but in the Theotokia, by Theophanes. Tone 6. Ode 1. Irmos: As on dry land:* [Another Irmos:] *The armed Pharaoh:*
 
 *Troparion:* Having lamented with warm tears, uttering the cry of the Prodigal, we fall down before Thee, the Father of all and God, crying out: We have sinned, having departed far from Thee, and having served fornication; accept our repentance! (Luke 15:11–32).
 
@@ -138,7 +138,7 @@ O sweetness of the Angels, joy of the sorrowing, Protectress of Christians, O Vi
 === LEAF p437 ===
 ...between God and men: therefore, as the Birthgiver of God, we all worthily glorify thee!
 
-*Another Canon, to the Saint. Tone 4. Heirmos:* I will open my mouth:
+*Another Canon, to the Saint. Tone 4. Irmos:* I will open my mouth:
 
 *Troparion:* Godly orators, most distinguished theologians, and God-proclaiming tongues, come, gather yourselves together in unity, worthily to hymn the divine Gregory, breathing of the Spirit!
 
@@ -148,7 +148,7 @@ O sweetness of the Angels, joy of the sorrowing, Protectress of Christians, O Vi
 
 *Theotokion:* Be thou unto me, O all-immaculate one, the path of life, directing me unto the divine habitations; for I was deceived, and slipped into the abyss of evil: lead me up from thence by thine intercession!
 
-*Tone 6. Ode 3. Heirmos:* O Lord, Maker of the celestial vault...
+*Tone 6. Ode 3. Irmos:* O Lord, Maker of the celestial vault...
 
 *Troparion:* I was afraid of my deeds, and of my distant departure, and of Thy squandered wealth, which I consumed in prodigal impulses; in repentance I cry unto Thee, my Father and my God: I have sinned, save me!
 
@@ -161,7 +161,7 @@ O sweetness of the Angels, joy of the sorrowing, Protectress of Christians, O Vi
 
 *Theotokion:* Embracing Adam's compound nature, O Virgin, for out of thy womb God appeared bearing flesh, we who were called back from the ancient condemnation were united through the hope of former deification![^1226]
 
-*Another Heirmos, to the Saint. Tone 4:* O Mother of God, thy singers...
+*Another Irmos, to the Saint. Tone 4:* O Mother of God, thy singers...
 
 *Troparion:* Preserving the streams of thy divine teachings, we escape all the snares of the heretics, and with thy sacred writings we overthrow their hosts, O Gregory!
 
@@ -180,7 +180,7 @@ O sweetness of the Angels, joy of the sorrowing, Protectress of Christians, O Vi
 *Both now... Theotokion:* Speedily accept our supplications, O Lady, and offer them unto thy Son and God, O all-immaculate Mistress; quench the assaults of the ill-speaking adversaries of tongues; subdue the plots and cast down the audacity of the godless who arm themselves against thy servants, O immaculate one!
 
 === LEAF p439 ===
-*Tone 6. Ode 4. Heirmos:* Thou art my strength, O Lord...
+*Tone 6. Ode 4. Irmos:* Thou art my strength, O Lord...
 
 *Troparion:* Casting aside the commands of my Father, the wealth which Thou gavest unto me I consumed in sensual pleasure; I became wretched and destitute of divine gifts: therefore, since I repent with confession, abhor me not, O Master and Lord!
 
@@ -190,7 +190,7 @@ O sweetness of the Angels, joy of the sorrowing, Protectress of Christians, O Vi
 
 *Theotokion:* The Word, co-unoriginate with the Father and the Spirit, is born without law from the Virgin who knew not man. Remaining what He was, He also remained what He took for our sake; for in two natures He is one Son, preserving in both what is natural! (Chalcedonian dogma).
 
-*Another Heirmos, to the Saint. Tone 4:* Perceiving the unsearchable divine counsel...
+*Another Irmos, to the Saint. Tone 4:* Perceiving the unsearchable divine counsel...
 
 *Troparion:* Having opened thy mouth, O most wise father, thou didst preach the divine wisdom whereon thou didst meditate in thy heart continually, and thou didst show forth Barlaam the vain-minded as a madman and fool![^1228]
 
@@ -203,7 +203,7 @@ O sweetness of the Angels, joy of the sorrowing, Protectress of Christians, O Vi
 
 *Theotokion:* Open mine ears of the soul, O Mother of God, who didst bear Him Who formerly opened the ears of the deaf, and vouchsafe me to attend unto the divine words and to fulfill them! (Mark 7:32–37).
 
-*Tone 6. Ode 5. Heirmos:* Why hast Thou cast me off...
+*Tone 6. Ode 5. Irmos:* Why hast Thou cast me off...
 
 *Troparion:* I was deprived of wealth and divine gifts, and came into a far country, melting away with hunger for the good things of life; but do thou, O Father, since thou art good, fill me with former glory and sweetness for the sake of thy tender heart!
 
@@ -213,7 +213,7 @@ O sweetness of the Angels, joy of the sorrowing, Protectress of Christians, O Vi
 
 *Theotokion:* We know thee to be a bright cloud carrying the Sun of Righteousness carried within thee, O all-immaculate Virgin: drive away the idolatrous darkness of foolishness, and enlighten us with true understanding! (Mal. 4:2).
 
-*Another Heirmos, to the Saint. Tone 4:* All things were amazed at thy divine glory...
+*Another Irmos, to the Saint. Tone 4:* All things were amazed at thy divine glory...
 
 *Troparion:* With the sickle of thy words and thy sacred writings, thou didst cut down the thorny heresies and the evil-born sproutings of tares; and thou didst sow the pious seeds of Orthodoxy, O sacred hierarch Gregory!
 

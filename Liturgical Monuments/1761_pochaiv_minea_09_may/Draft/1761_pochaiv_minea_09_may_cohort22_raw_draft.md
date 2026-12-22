@@ -22,7 +22,7 @@ Unclean are my thoughts and deceitful my lips, and all my deeds are defiled, and
 *Stavrotheotokion:*
 I cannot bear, O Child, to see Thee fallen asleep upon the Tree, Who grantest vigilance unto all, that unto those who of old by the fruit of transgression fell asleep in a destructive sleep, Thou mightest grant divine and saving vigilance! the Virgin said, weeping, whom we magnify.
 
-*Canon, the composition of Joseph.[^402] Tone 6. Ode 1. Heirmos:*
+*Canon, the composition of Joseph.[^402] Tone 6. Ode 1. Irmos:*
 Traversing the deep on foot as on dry land, Israel, seeing the pursuer Pharaoh drowned, cried aloud: Let us sing a song of victory unto God!
 
 *Troparion:*
@@ -38,7 +38,7 @@ Having shown thee as a hospitable star,[^403] the noetic Sun enlightens the fait
 *Theotokion:*
 The sacred prophetic choir foretold from afar that thou, O pure one, wouldst be the Birthgiver of God, higher than the Cherubim and all creation.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
 *Troparion:*
@@ -62,7 +62,7 @@ Guide us into the way of repentance, who have ever turned aside unto the pathles
 *Stavrotheotokion:*
 Beholding Thee dead, stretched upon the Cross, O Christ, the all-spotless Mother cried aloud: O my Son, co-unoriginate with the Father and the Spirit, what is this Thine ineffable dispensation, by which Thou hast saved the creation of Thine all-pure hands, O Bountiful One?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Christ is my power, God and Lord, the honorable Church divinely...
 
 === LEAF p213 === (Fol. 107r)
@@ -80,7 +80,7 @@ Having first shepherded the people with grace, having sacredly consecrated them 
 *Theotokion:*
 As a gate leading unto the divine entrance, as a divine paradise, as a spiritual place of sanctification, as the beauty of Jacob, let us bless the Virgin!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 With Thy divine light, O Good One, illumine, I pray, the souls of those who rise early unto Thee with love, that they may know Thee, O Word of God, the true God, Who callest them forth from the gloom of sin.
 
 *Troparion:*
@@ -95,7 +95,7 @@ Having poured out a most fair cup of confession in truth, by thy steadfast suffe
 *Theotokion:*
 After thy fearful childbirth thou didst remain a virgin as before; for God was He Who was born, Who arranges all things by His will, O unwedded Mary, full of God's grace!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Greatly Merciful One!
 
 *Troparion:*
@@ -113,7 +113,7 @@ Thy temple has been shown forth as a sacred infirmary, relieving...
 *Theotokion:*
 For the Word in thy womb took on coarse flesh without seed, and appeared as perfect man, renewing nature in a God-befitting manner, as He alone knows, O door that contained God, all-spotless one!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 An angel made the furnace shed dew for the venerable youths, while the command of God, consuming the Chaldeans, persuaded the tyrant to cry: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -128,7 +128,7 @@ By the streams of thy blood thou didst drown the enemy's hosts, and by the radia
 *Theotokion:*
 He Who sits uncircumscribed in the bosom of the Begetter, O pure one, now sits circumscribed in thy bosom, clothed in thy form, in order to save Adam, having become the new Adam.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 From the flame Thou didst pour forth dew for the venerable youths, and the sacrifice of the righteous one Thou didst consume with water; for Thou, O Christ, doest all things merely by willing them: Thee do we supremely exalt unto all ages!
 
 *Troparion:*
@@ -146,7 +146,7 @@ Having been delivered from the first curse through thy childbearing, O all-bless
 === LEAF p215 === (Fol. 108r)
 ...full of God's joy, we send up unto thee Gabriel's voice: Rejoice, the cause of the salvation of all!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 It is impossible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the Word incarnate appeared unto men: Whom magnifying, together with the heavenly hosts, we bless thee!
 
 *Troparion:*
@@ -203,7 +203,7 @@ A rule...
 === LEAF p217 === (Fol. 109r)
 ...of faith and model of meekness, a teacher of temperance has the truth of things shown thee unto thy flock; therefore thou didst acquire high things by humility, and riches by poverty, O father Nicetas: entreat Christ God that our souls may be saved!
 
-*Canon, Tone 4. Ode 1. Heirmos:*
+*Canon, Tone 4. Ode 1. Irmos:*
 Traversing the Red Sea's deep with unwetted feet, ancient Israel of old, by the cross-form hands of Moses, conquered Amalek's might in the wilderness.
 
 *Troparion:*
@@ -218,7 +218,7 @@ Thou dost shine forth gifts of miracles unto those who ever approach thy sacred 
 *Theotokion:*
 Without seed, by the Father's will, from the Divine Spirit thou didst conceive the Son of God, and didst bear Him in the flesh: from the Father without a mother, and for our sake from thee without a father.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and refuge and establishment!
 
 *Troparion:*
@@ -244,7 +244,7 @@ O pure, all-spotless, and unwedded one, who alone didst bear in time the timeles
 *Stavrotheotokion:*
 Beholding Thee lifted up upon the Cross, O Word of God, Thine all-pure Mother wept as a mother and said: What is this new and strange wonder, O my Son? How dost Thou, the Life of all, taste death, wishing to give life unto the dead, as the Compassionate One?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Beholding Thee lifted up upon the Cross, O Sun of righteousness, the Church stood in her station, worthily crying: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -259,7 +259,7 @@ Strengthened by divine power, O hierarch, thou didst conquer all the demonic hos
 *Theotokion:*
 Thou wast adorned with spiritual beauties, having conceived the Word co-unoriginate with the Father, and having born Him in the flesh, O all-spotless Virgin: pray unto Him for the world!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, O my Lord, hast come into the world as a light, a holy light turning from gloomy ignorance those who hymn Thee with faith.
 
 *Troparion:*
@@ -274,7 +274,7 @@ Thy life, shining with the light of virtues as with precious adornment, was beau
 *Theotokion:*
 Thee do we set forth as an unconquerable weapon against enemies; thee have we acquired as establishment and the hope of our salvation, O Bride of God!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side.
 
 *Troparion:*
@@ -295,7 +295,7 @@ O door through which the Most High alone passed, open unto me the doors of repen
 *Kontakion, Tone 4, Podoben: "To Thee, the Champion Leader" (Взбра́нной воево́дѣ):*
 Thou didst shine forth by the brightness of thy deeds, O venerable one; thou wast an heir of the apostolic throne, O Nicetas; and like a sun thou didst shine upon thy flock, O father, being filled with all divine teachings: therefore we cry unto thee: Rejoice, adornment of Chalcedon!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace the Abrahamic youths, consumed more by love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
 *Troparion:*
@@ -313,7 +313,7 @@ Having adorned thy life by confession, O father, thou didst receive the true gra
 *Theotokion:*
 That He might deify humanity, the Redeemer appeared as man, O Maiden, having borrowed flesh of His own will from thy womb: Blessed art thou among women, O all-spotless Sovereign Lady!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Spreading out his hands, Daniel shut the lions' mouths in the pit; and the youths, lovers of piety, girded with virtue, quenched the power of fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
 === LEAF p220 === (Fol. 110v)
@@ -334,7 +334,7 @@ Able to do all things in Christ, and having now been united more clearly and pur
 *Theotokion:*
 Christ, the Lord of all, dwelt in thy womb as He willed, and showed thee to be higher than the angels, O Virgin Mother: He granted sanctification and enlightenment unto us who cry: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 A cornerstone was cut out without hands from thee, an unhewn mountain, O Virgin, even Christ, Who joined together separated natures: therefore rejoicing, we magnify thee, O Birthgiver of God!
 
 *Troparion:*

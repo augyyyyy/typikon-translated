@@ -46,10 +46,10 @@ Having squandered the wealth of the fatherly gift, I pastured with senseless bea
 
 *The customary two Psalms; and unto these we also append the third Psalm: "By the waters of Babylon,"*[^21] *with the fair Alleluia. The Anavathmoi, and the Prokeimenon of the Tone. "Let every breath praise the Lord:" The Matins Gospel. Then, Glory, Tone 8: "Open unto me the doors of repentance:" Now and ever, Theotokion. Model: "Guide me on the paths of salvation:" Then, Tone 6: "Have mercy on me, O God:" "When I think upon the multitude of my dread deeds:" (see fol. 2).*[^22]
 
-*The Resurrectional Canon, with the Heirmos to 4; and the Cross-Resurrectional to 2; and of the Theotokos to 2; and of the Triodion to 6.*
+*The Resurrectional Canon, with the Irmos to 4; and the Cross-Resurrectional to 2; and of the Theotokos to 2; and of the Triodion to 6.*
 *The sequence of the Menaion is sung at Compline on Friday evening. The Canon is the work of Lord Joseph.*[^23]
 
-*Ode 1, Tone 2. Heirmos: "A Song of Moses:"*
+*Ode 1, Tone 2. Irmos: "A Song of Moses:"*
 
 O Jesus God, receive now me also as the prodigal son as I repent, who have lived my whole life in sloth, and have provoked Thee to wrath.
 
@@ -63,10 +63,10 @@ Stretching out Thy fatherly embrace now, O Lord, receive me also as the prodigal
 
 Having shown forth all Thy goodness upon me, O God, overlook the multitude of my transgressions as the Benefactor, through the divine entreaties of Thy Mother.
 
-*And for the Katavasia we sing the Heirmoi of the Canon:*
+*And for the Katavasia we sing the Irmoi of the Canon:*
 *Taking up a song of Moses, cry aloud, O soul: He was unto me a Helper and Protector unto salvation; this is my God, and I will glorify Him.*
 
-*Ode 3. Heirmos: "My barren mind:"*
+*Ode 3. Irmos: "My barren mind:"*
 
 Being wholly outside of myself, with a darkened mind I cleaved unto the inventors of passions; but receive me, O Christ, as the prodigal.
 
@@ -80,7 +80,7 @@ Stretching out Thine arms, O Christ, mercifully receive me as I return from the 
 
 O thou who art good among women, enrich me also with forms of virtues, who have been impoverished by many sins, O pure one, that I may glorify thee.
 
-*Heirmos:*
+*Irmos:*
 *Show my barren mind to be fruitful, O God, Farmer of good things and Planter of blessings, through Thy tender compassion.*
 
 *Sessional Hymn, Tone 1. Model: "Thy tomb:"*
@@ -92,7 +92,7 @@ Make haste to open unto me Thy fatherly embrace; prodigally have I spent my life
 
 O unwedded, pure Virgin Theotokos, only mediatress and shelter of the faithful: deliver all who place their hope in thee, O Maiden, from misfortunes, sorrows, and cruel distresses; and save our souls through thy divine prayers.
 
-*Ode 4. Heirmos: "Thy Nativity from the Virgin:"*
+*Ode 4. Irmos: "Thy Nativity from the Virgin:"*
 
 The wealth of good things which Thou gavest me, O heavenly Father, I squandered evilly, enslaved unto strange citizens; therefore I cry unto Thee: I have sinned against Thee; receive me as the prodigal of old, stretching out Thine arms unto me.
 
@@ -106,10 +106,10 @@ I am filled with all shame, not daring to gaze up to the heavenly height; for ha
 
 O help of men, firm hope of all Christians, pure refuge of the saved: save me, O Virgin, by thy motherly prayers, and account me worthy of the life to come.
 
-*Heirmos:*
+*Irmos:*
 *Foreseeing Thy Nativity from the Virgin, the Prophet proclaimed, crying aloud: I heard Thy report and was afraid; for from Teman and from the holy overshadowed mountain Thou hast come, O Christ.*[^25]
 
-*Ode 5. Heirmos: "The night having passed:"*
+*Ode 5. Irmos: "The night having passed:"*
 
 I was enslaved to strange citizens, and went away into a corrupting country, and was filled with shame; but now returning, I call unto Thee, O compassionate One: I have sinned.
 
@@ -123,10 +123,10 @@ I dare not look up on high, having provoked Thee to wrath without number, O Chri
 
 O most holy Virgin full of grace, who didst bear the cleansing for all: lighten the heavy burden of my transgressions by thy prayers.
 
-*Heirmos:*
+*Irmos:*
 *The night having passed, the day has drawn near, and the light has shone forth upon the world; therefore the angelic ranks praise Thee, and all creation glorifies Thee.*
 
-*Ode 6. Heirmos: "In the depth of sin:"*
+*Ode 6. Irmos: "In the depth of sin:"*
 
 The depth of transgressions holds me fast continually, and the tempest of sins drowns me; pilot me to the haven of life, O Christ God, and save me, O King of glory.
 
@@ -140,7 +140,7 @@ Wasting away with hunger for all good things, and having estranged myself from T
 
 Having given birth to Christ the Savior and Redeemer, account me worthy of salvation, O Maiden, who am impoverished of all good things, O pure Virgin, that I may sing of thy marvelous deeds.
 
-*Heirmos:*
+*Irmos:*
 
 === LEAF p14 ===
 I am held fast in the depth of sin, O Savior, and am storm-tossed in the tempest of life; but as Jonah from the whale, lead me up also from the passions, and save me.
@@ -161,7 +161,7 @@ As our Savior daily teaches us with His own voice, let us hear the Scriptures co
 
 *On this day we celebrate the return of the prodigal son,*[^27] *which our divine fathers instituted second in the Triodion, for the following reason: Because there are certain men who, conscious in themselves of many terrible deeds, and having lived very prodigally from youth, spending their time in drunkenness and impurities, and having thus fallen into the depth of evils, fall into despair (which is the offspring of pride); and hence they are by no means willing to come unto the care of virtue, and proposing evil deeds, they fall headlong into yet worse evils. The holy Fathers, having a loving and fatherly disposition toward such men, and desiring to rescue them from despair, instituted this parable here after the first, uprooting the passion of despair from the very root and raising them up to the acquisition of virtue, showing forth the loving and all-good compassions of God unto those who have sinned greatly and lived prodigally; demonstrating from this parable of Christ that there is no sin that can overcome His love for mankind. For the two sons of the man (that is, of the God-Man, the Word) are the righteous and the sinners. The elder is he who abides continually in the commandments of God and in His goodness, never departing from Him. The younger is he who loved sin, and by shameful deeds of self-will broke away from fellowship under the yoke; and in him the love of God for mankind was revealed, though he had lived prodigally: for he did not preserve whole that which was according to the image, but followed the wicked demon, and was enslaved through pleasures to the will of the evil one, yet was unable to satisfy his desire; for sin is an insatiable thing, tempting by custom for the sake of temporary enjoyment. This the parable likens unto husks, which are the food of swine: for husks at first offer something sweet, but afterward become something harsh and like chaff, which is very much the nature of shame and sin. Scarcely therefore recovering himself, the prodigal, perishing as it were from hunger for virtue, comes to the Father, saying: Father, I have sinned against heaven and before Thee, and am no more worthy to be called Thy son. And He receives him repenting, not reproaching him, but spreading forth His arms and embracing him, showing forth His divine and fatherly tender compassions. And He gives him a robe, that is, Holy Baptism; and a ring and pledge, the grace of the All-Holy Spirit; and unto these also sandals, that his steps toward God may no more be wounded by serpents and scorpions, but that he may rather be able to crush their heads. Afterward, with exceeding great joy, the Father slays the fatted calf for his sake, His Only-begotten Son, and gives him to partake of His Flesh and Blood. And though the elder son marveled at His overflowing mercy, saying whatever he said, the Lover of mankind silences him also, entering in with quiet, meek, and affectionate words: "Thou art ever with Me," saying, "and it was fitting to rejoice and celebrate with the Father, for this my son was dead in sin before, and is alive again, having repented of the irrational things he did; and he was lost, having been far from Me by custom of pleasures, and is found by Me Who suffered through My tender compassion and called him with a merciful disposition." This parable may also be applied to the Jewish people and to us. For this reason therefore this parable was instituted here by the Holy Fathers: uprooting, as was said, despair and fear of repenting by good deeds, and instructing unto repentance and compunction those who have sinned like the prodigal; which is indeed the greatest weapon for driving away the arrows of the adversary, and a mighty help. Through Thine ineffable love for mankind, O Christ our God, have mercy on us. Amen.*
 
-*Ode 7. Heirmos: "Emulating the Cherubim:"*
+*Ode 7. Irmos: "Emulating the Cherubim:"*
 
 I bowed down unto bodily pleasures in utter wretchedness, and was completely enslaved to passionate inventions, and became estranged from Thee, O Lover of mankind; but now I cry with the voice of the prodigal: I have sinned, O Christ, despise me not, as Thou alone art merciful.
 
@@ -176,10 +176,10 @@ By the supplications of the Apostles, O Lord, and of the Prophets, and of the Ve
 
 Shown forth higher than the Cherubim and Seraphim, and more radiant than all the heavenly hosts: with them entreat the divine Word of the unoriginate Father, Whom thou didst incarnate, O all-immaculate one, that we all may be accounted worthy of the eternal good things.
 
-*Heirmos:*
+*Irmos:*
 *Emulating the Cherubim, the Children in the furnace danced, crying aloud: Blessed art Thou, O God, for in truth and in judgment Thou hast brought all these things upon us because of our sins; Thou Who art exceedingly praised and glorified unto all ages.*
 
-*Ode 8. Heirmos: "In the bush unto Moses:"*
+*Ode 8. Irmos: "In the bush unto Moses:"*
 
 O Thou Who camest down to earth to save the world through voluntary poverty out of much tender compassion: save me, who am now impoverished of every good deed, as Thou art merciful.
 
@@ -193,10 +193,10 @@ By corrupting thoughts I became completely darkened, and departed far from Thee,
 
 O pure Parent of God, sole restoration of the fallen: restore me also, who am crushed by all kinds of sins, and humbled.
 
-*Heirmos:*
+*Irmos:*
 *Praise, bless, and supreme exalt Him unto all ages, Who of old prefigured the miracle of the Virgin unto Moses in the bush on Mount Sinai.*
 
-*Ode 9. Heirmos: "Who of the earthborn has heard such a thing:"*
+*Ode 9. Irmos: "Who of the earthborn has heard such a thing:"*
 
 Behold, O Christ, the sorrow of my heart; behold my return; behold my tears, O Savior, and despise me not; but embrace me again for Thy compassion's sake, numbering me with the multitude of the saved, that I may thankfully sing of Thy mercies.
 
@@ -212,7 +212,7 @@ The rejoicing which Thou didst once make at the willing return of the prodigal, 
 
 By thy radiant prayers, O Virgin, enlighten my spiritual eyes, which are darkened by evil, I pray thee, and lead me into the paths of repentance, that I may worthily hymn thee, who didst bear in the flesh the Word beyond all word.
 
-*Heirmos:*
+*Irmos:*
 *Who of the earthborn has heard such a thing, or who has ever seen that a Virgin was found with child in the womb, and without travail gave birth to an infant? Such is thy wonder, and thee, O pure Theotokos, do we magnify.*
 
 *The Resurrectional Exapostilarion of the Octoechos; then the following of the Triodion.*
@@ -353,7 +353,7 @@ O Christ God Who didst shine forth unto the world from the Virgin, and through h
 *And we sing the Canon of the patron saint of the monastery to 6, and of the Triodion to 8. The Second Ode is also sung without the Canticle versification. And again of the Psalter. The Canon is the work of the Studite;*[^42] *in the Triadica and Theotokia troparia the acrostic is:*
 *Of unworthy Theodore.*[^43]
 
-*Tone 8. Ode 1. Heirmos: "Let us send up a song, O people:"*
+*Tone 8. Ode 1. Irmos: "Let us send up a song, O people:"*
 
 Let us all pray unto Christ, making memory today of the dead from the ages, that He may deliver from the eternal fire those who have fallen asleep in faith and in the hope of eternal life.
 
@@ -376,7 +376,7 @@ Overlooking all our bodily debts, O our Savior, at every age of all the human ra
 *Katavasia:*
 *Let us send up a song, O people, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying aloud: Let us sing unto Thee, the only Master.*
 
-*Ode 2. Heirmos:*
+*Ode 2. Irmos:*
 *See, see, that I am your God, begotten before the ages of the Father, and from the Virgin in these latter days conceived without a man, and having loosed the sin of forefather Adam, as the Lover of mankind.*
 
 See, see, that I am your God, Who by righteous judgment hast fixed the bounds of life, receiving into incorruption from corruption all who have fallen asleep in hope of the eternal resurrection.
@@ -400,7 +400,7 @@ Oh, of Thy dread Second Coming, O Lord! For coming upon earth as in the form of 
 
 *Katavasia: "See, see, that I am:"*
 
-*Ode 3. Heirmos: "Thou Who hast established with Thy hand:"*
+*Ode 3. Irmos: "Thou Who hast established with Thy hand:"*
 
 Account those who have passed the course of life worthy, O God, to be clothed in the pious glory of the crowns of the righteous, and to enjoy eternal good things.
 
@@ -429,7 +429,7 @@ O Thou Who for our sake didst endure the Cross and death, and didst put Hades to
 
 Show forth thy swift protection, help, and mercy upon thy servants, and calm the waves of vain thoughts, O pure one; and raise up my fallen soul, O Theotokos: for I know, yea, I know, O Virgin, that thou canst do whatsoever thou dost will.
 
-*Ode 4. Heirmos: "From the overshadowed mountain:"*
+*Ode 4. Irmos: "From the overshadowed mountain:"*
 
 Fathers and forefathers, grandfathers and great-grandfathers, from the first even unto the last, who have died in righteousness and in the right faith: remember them all, O our Savior.
 
@@ -450,6 +450,6 @@ Those whom the sword slew, and the horse dragged away, whom hail, snow, and torr
 *Katavasia:*
 *From the overshadowed mountain, O Word, the prophet divinely foresaw thee, the only Theotokos, about to become incarnate, and with fear he glorified Thy power.*
 
-*Ode 5. Heirmos: "My spirit rises early:"*
+*Ode 5. Irmos: "My spirit rises early:"*
 
 Making memory today of each of the dead who have lived piously from the ages, O Lord, we earnestly cry unto Thee: Give rest unto them all with Thy Saints.

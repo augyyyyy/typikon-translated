@@ -273,7 +273,7 @@ We chant the Sunday Midnight Office, at which is the Triadic Canon of the cycle 
 At Matins on Sunday: At **"God is the Lord"** (*Бо́гъ Го́сподь*): the Resurrection Troparion twice; **"Glory to the Father, and to the Son, and to the Holy Spirit:"** the Troparion of the Saint; **"Now and forever, and unto the ages of ages. Amen:"** the Resurrection Theotokion according to the Tone of the Troparion of the Saint.  
 After the Kathismas, the Sessional Hymns of the Octoechos.  
 After the Blameless (Psalm 118), that is, after Kathisma 17, immediately: **"The Angelic Counsel was amazed..."** (*А҆́ггельскїй собо́ръ оу҆диви́ся...*).  
-(*Behold:** From the first Sunday after the Apodosis of the Feast of the Exaltation of the Precious Cross until December 20, and likewise from January 14 until Cheesefare Sunday, there is chanted the Polyeleos or *Many-Merciful*, that is, two psalms from the 19th Kathisma: 1st: **"Praise the name of the Lord..."** (*Хвали́те и҆́мя Госпо́дне...*); 2nd: **"Give thanks unto the Lord, for He is good; for His mercy endures forever..."** (*И҆сповѣ́дайтеся Го́сподеви, я҆́ко бла́гъ...*); customary Bulgarian refrains from the *Heirmologion* are also appended: **"Glory to the Father, and to the Son, and to the Holy Spirit; Glory to Thee, O Holy Trinity; Now and forever, and unto the ages of ages. Amen: Rejoice, thou that art full of grace. Alleluia, alleluia, alleluia, glory to Thee, O God: O Most Pure Bearer of God, Mary:"*)[^89]
+(*Behold:** From the first Sunday after the Apodosis of the Feast of the Exaltation of the Precious Cross until December 20, and likewise from January 14 until Cheesefare Sunday, there is chanted the Polyeleos or *Many-Merciful*, that is, two psalms from the 19th Kathisma: 1st: **"Praise the name of the Lord..."** (*Хвали́те и҆́мя Госпо́дне...*); 2nd: **"Give thanks unto the Lord, for He is good; for His mercy endures forever..."** (*И҆сповѣ́дайтеся Го́сподеви, я҆́ко бла́гъ...*); customary Bulgarian refrains from the *Irmologion* are also appended: **"Glory to the Father, and to the Son, and to the Holy Spirit; Glory to Thee, O Holy Trinity; Now and forever, and unto the ages of ages. Amen: Rejoice, thou that art full of grace. Alleluia, alleluia, alleluia, glory to Thee, O God: O Most Pure Bearer of God, Mary:"*)[^89]
 
 === LEAF p40 ===
 
@@ -281,7 +281,7 @@ After the Blameless (Psalm 118), that is, after Kathisma 17, immediately: **"The
 
 and immediately: **"The Angelic Counsel was amazed..."** [Concerning the rest of the Polyeleos, see at the end of this book].  
 Thereafter: Little Litany, the Hypakoe of the Tone, and the rest. The Resurrection Gospel.*)  
-The Resurrection Canon of the Octoechos with its Heirmos to 4; of the Cross and Resurrection to 2, of the Theotokos to 2, and of the Saint to 4. [To the troparia of the Canon of the Saint we say: **"Holy (Name),"** or **"Venerable Father (Name), pray to God for us."**]  
+The Resurrection Canon of the Octoechos with its Irmos to 4; of the Cross and Resurrection to 2, of the Theotokos to 2, and of the Saint to 4. [To the troparia of the Canon of the Saint we say: **"Holy (Name),"** or **"Venerable Father (Name), pray to God for us."**]  
 The Katavasia of the cycle; see at the end.  
 After Ode 3, and after the Litany: the Kontakion, Ikos, and Sessional Hymn of the Saint; **"Glory to the Father, and to the Son, and to the Holy Spirit, now and forever, and unto the ages of ages. Amen:"** Theotokion.  
 After Ode 6: the Resurrection Kontakion and Ikos.  

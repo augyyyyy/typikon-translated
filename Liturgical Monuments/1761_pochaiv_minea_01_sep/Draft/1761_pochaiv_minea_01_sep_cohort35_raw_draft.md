@@ -73,11 +73,11 @@ Under thy divine and good protection, O Mother of God, I the humble one flee, fa
 
 Venerable father, into all the earth went out the sound of thy achievements; therefore in the heavens thou hast found the reward of thy labors. Thou didst destroy the hosts of demons and didst attain unto the ranks of angels, whose life thou didst blamelessly emulate. Having boldness toward Christ God, entreat peace for our souls.
 
-*Canon of the Theotokos, with the Heirmos, to 6; and of the Venerable One to 8.*
+*Canon of the Theotokos, with the Irmos, to 6; and of the Venerable One to 8.*
 
 *Canon of the Theotokos, whose acrostic is: "I sing praise unto the life-bearing Maiden."[^2220] Tone 2.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Traversing the untrodden, unaccustomed sea-path with unwetted feet, the chosen Israel cried aloud: Let us sing unto the Lord, for He is glorified.
 
@@ -93,7 +93,7 @@ The Sun of righteousness, O pure one, passed through the impassable door of thy 
 
 *A composition of John the Monk.*
 
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 
 Having traversed the deep of the Red Sea on foot with unwetted steps, Israel of old conquered the power of Amalek in the wilderness through the hands of Moses stretched out crosswise.
 
@@ -113,7 +113,7 @@ Seedlessly, by the Father's will, from the Divine Spirit thou didst conceive the
 
 
 === LEAF p344 ===
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 The bow of the mighty is broken by Thy strength, O Christ, and the weak are girded with power.
 
@@ -123,7 +123,7 @@ He Who is beyond all time, as Creator of the times, was voluntarily fashioned as
 
 Let us hymn the womb more spacious than the heavens, through which Adam rejoices and dwells in the heavens.
 
-*Another Heirmos [Saint's Canon]:*
+*Another Irmos [Saint's Canon]:*
 
 Thy Church rejoices in Thee, O Christ, crying out: Thou art my strength, O Lord, and my refuge and establishment.
 
@@ -147,7 +147,7 @@ Having been tested by the pains of suffering, and established by the trials of f
 
 Falling into manifold temptations from enemies visible and invisible, and held fast by the tempest of my countless sins, unto thy goodness do I run, O pure one, as unto my fervent protection and shelter. Therefore, O most pure one, pray diligently unto Him Who was incarnate from thee without seed on behalf of all thy servants who unceasingly pray unto thee, O most pure Mother of God: beseeching Him ever to grant remission of sins unto those who worthily sing thy glory.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I have heard, O Lord, of Thy glorious dispensation, and I have glorified, O Lover of mankind, Thine incomprehensible...
 
@@ -160,7 +160,7 @@ Lo, the divine mountain of the house of the Lord is exalted higher than the powe
 
 Outside the laws of nature, thou alone, O Virgin, didst give birth unto Him Who rules over creation: thou wast vouchsafed the divine calling.
 
-*Another Heirmos [Saint's Canon]:*
+*Another Irmos [Saint's Canon]:*
 
 For the sake of love of Thine image, O Compassionate One, Thou didst stand upon Thy Cross, and the nations melted away; for Thou, O Lover of mankind, art my strength and my praise.
 
@@ -176,7 +176,7 @@ Teaching before thy repose, O Chariton, having put pleasures to death by the pai
 
 Ineffably was thy birthgiving shown forth, O Mother of God, sole pure and blessed one; therefore falling down before thee, we cry aloud: Rejoice!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 The live coal shown unto Isaiah shone forth as a sun from the virginal womb, granting the illumination of divine knowledge unto those wandering in darkness.[^2222]
 
@@ -186,7 +186,7 @@ O clouds, drop down the sweetness of gladness unto those upon earth; for a child
 
 A light has shone forth unto my life and flesh, and has destroyed the infirmity of sin: the Most High has become incarnate at last from the Virgin without seed.
 
-*Another Heirmos [Saint's Canon]:*
+*Another Irmos [Saint's Canon]:*
 
 Thou, O Lord, hast come into the world as my Light: a holy Light turning from the gloom of ignorance those who hymn Thee in faith.
 
@@ -205,7 +205,7 @@ Thee do we set forth as an invincible weapon against the enemies; thee
 === LEAF p346 ===
 ...as the defense and hope of our salvation have we acquired thee, O Bride of God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Having heard the voice of suppliant words from an afflicted soul, O Master, deliver me from evil things; for Thou alone art the Author of our salvation.
 
@@ -215,7 +215,7 @@ Human nature, which was enslaved to sin, obtained freedom through thee, O pure S
 
 We all cry aloud unto thee, the true Mother of God: Deliver thy servants who have angered God; for thou alone hast boldness toward thy Son.
 
-*Another Heirmos [Saint's Canon]:*
+*Another Irmos [Saint's Canon]:*
 
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries out unto Thee, having been cleansed from demonic blood by the blood which flowed for mercy's sake from Thy side.
 
@@ -239,7 +239,7 @@ Delighting in abstinence, O godly-wise one, and having bridled the lusts of thy 
 
 Open my mouth, O blessed servant of the Trinity, by thy acceptable prayers, standing before God, O all-glorious venerable-martyr, that I may sing of thy divine life and worthily proclaim thy virtues, which thou didst accomplish on earth with fervent love. For thou wast a most valiant confessor, and didst direct thy abstinence by faith, having loved vigilance and purity, O all-blessed and most sacred Chariton.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 In the furnace the Abrahamic youths of old, being most wise in philosophy, for possessing acceptable souls, theologizing with their lips, sang...
 
@@ -255,7 +255,7 @@ Foreshowing the signs of the ineffable union in thee, He wrestled with Jacob, th
 
 Abominable is he who does not proclaim Thee, the Son of the Virgin, to be of the one Godhead of the Trinity, crying aloud with unwavering mind and tongue: O pre-divine God of our fathers, Thou art supremely praised!
 
-*Another Heirmos [Saint's Canon]:*
+*Another Irmos [Saint's Canon]:*
 
 In the Persian furnace the Abrahamic youths, consumed more by love of piety than by flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord.
 
@@ -271,7 +271,7 @@ As one wounded with the divine love of the Trinity, thou didst offer unto It spi
 
 Rejoice, O consecrated and divine dwelling of the Most High; for through thee joy was given, O Mother of God, unto those who cry: Blessed art thou among women, O all-immaculate Sovereign Lady!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Disregarding the golden image, the thrice-blessed youths, having beheld the immutable and living image of God, sang in the midst of the fire: Let all creation, having been brought into being, hymn the Lord, and exalt Him supremely unto all ages.[^2229]
 
@@ -284,7 +284,7 @@ Truly proclaiming thee pure, we glorify thee, O Mother of God; for thou didst be
 === LEAF p348 ===
 ...Let all creation hymn the Lord, and exalt Him supremely unto all ages.
 
-*Another Heirmos [Saint's Canon]:*
+*Another Irmos [Saint's Canon]:*
 
 Stretching out his hands, Daniel shut the mouths of the lions in the pit; and the youths, lovers of piety, girded with virtue, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord![^2230]
 
@@ -300,7 +300,7 @@ Having truly been a disciple of Paul, O Chariton, thou didst follow his footstep
 
 Thou alone in all generations wast shown to be the pure Virgin Mother of God; thou wast the all-immaculate dwelling-place of the Godhead, unburned by the fire of the unapproachable Light: therefore we all bless thee, O Mary, Bride of God.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Thou art all desire, Thou art all sweetness, O Word of God, Son of the Virgin, God of gods, Lord, most holy of the saints: therefore with her who bore Thee we all magnify Thee.
 
@@ -310,7 +310,7 @@ A rod of strength was given unto corruptible nature: the Word of God within thy 
 
 Receive mercifully, O Master, her whom Thou didst choose as an intercessor on our behalf, Thine own Mother, and all things shall be filled with Thy goodness: that we all may magnify Thee as our Benefactor.
 
-*Another Heirmos [Saint's Canon]:*
+*Another Irmos [Saint's Canon]:*
 
 A cornerstone was cut out from thee, an uncut mountain, O Virgin, without hands: Christ, Who joined together the parted natures; therefore rejoicing, we magnify thee, O Mother of God.[^2233]
 

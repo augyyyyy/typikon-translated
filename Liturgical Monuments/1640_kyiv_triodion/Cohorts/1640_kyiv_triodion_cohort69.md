@@ -30,7 +30,7 @@ with all fervor and love thou didst run unto Christ, having turned aside from th
 *Theotokion:*
 *Troparion:* Pure Lady, Birth-giver of God, hope of them that flee unto thee, and haven in tempest: pray the merciful Creator and thy Son, to have mercy upon me also, by thy prayers!
 
-*Ode 3. Heirmos:*[^1897]
+*Ode 3. Irmos:*[^1897]
 On the unshaken rock of Thy commandments, O Christ, establish Thy Church; for Thou alone art holy and upright!
 
 *Troparion:* The Lord rained fire from the Lord of old, burning up the land of Sodom in ancient times!
@@ -55,7 +55,7 @@ On the unshaken rock of Thy commandments, O Christ, establish Thy Church; for Th
 *Theotokion:*
 *Troparion:* Rejoice, womb that received God! Rejoice, throne of the Lord! Rejoice, Mother of our Life!
 
-*Ode 3. Another Heirmos:*[^1899]
+*Ode 3. Another Irmos:*[^1899]
 Establish, O Lord, upon the rock of Thy commandments, my shaken heart; for Thou alone art holy and righteous!
 
 *Troparion:* I have acquired Thee as the fountain of life, the overthrower of death; and I cry unto Thee from my heart before the end: I have sinned, cleanse and save me!
@@ -125,7 +125,7 @@ The incomprehensible Son of God and Word, ineffably born of thee beyond understa
 
 === LEAF p686 ===
 *(fol. 672)*
-*Ode 4, Tone 8. Heirmos:*[^1914]
+*Ode 4, Tone 8. Irmos:*[^1914]
 I heard, O Lord, the mystery of Thy dispensation, and I understood Thy works, and I glorified Thy Divinity!
 
 *Troparion:* Having lived in abstinence, the enlightened Apostles of Christ soothe for us the time of abstinence by their divine intercessions!
@@ -137,7 +137,7 @@ I heard, O Lord, the mystery of Thy dispensation, and I understood Thy works, an
 *Theotokion:*
 Save me who am humbled, who have lived high-mindedly, O all-pure Virgin, who didst bear Him that exalted our humble nature!
 
-*Another [Canon], Tone 8. Heirmos: I heard, O Lord:*[^1916]
+*Another [Canon], Tone 8. Irmos: I heard, O Lord:*[^1916]
 O all-honorable assembly of the Apostles: implore the Creator of all to have mercy upon us who praise you!
 
 *Troparion:* As laborers who are the Apostles of Christ, having cultivated the whole world by the divine Word, ye ever bring forth fruits unto Him!
@@ -150,11 +150,11 @@ O all-honorable assembly of the Apostles: implore the Creator of all to have mer
 *Theotokion:*
 Rejoice, fiery-radiant throne! Rejoice, light-bearing lampstand! Rejoice, mountain of salvation, ark of life, tabernacle of the Holy of holies!
 
-*Another, of the Great Canon. Heirmos:*
+*Another, of the Great Canon. Irmos:*
 
 === LEAF p687 ===
 *(fol. 675)*[^1917]
-*Heirmos:*[^1918]
+*Irmos:*[^1918]
 The Prophet heard of Thy coming, O Lord, and was afraid, that Thou wast to be born of a Virgin and appear unto men, and he said: I heard the report of Thee and was afraid: glory to Thy power, O Lord!
 
 *Troparion:* Despise not Thy works, forsake not Thy creation, O righteous Judge! Though I alone have sinned as a man, more than any man, O Lover of mankind, yet hast Thou, as Lord of all, power to forgive sins!

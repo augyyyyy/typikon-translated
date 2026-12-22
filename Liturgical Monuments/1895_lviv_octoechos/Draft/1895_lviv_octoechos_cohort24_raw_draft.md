@@ -5,7 +5,7 @@
 
 *Troparion 4:* Having spent my life in slothfulness, and having defiled my heart with passions, I come unto thee, O Sovereign Lady, with compunction of soul, and I pray: Have compassion and save me, establishing me in the ways of repentance.
 
-*Ode 4. Heirmos:* Thou hast come from the Virgin, not an intercessor, nor an angel, but Thou Thyself, O Lord, incarnate, and hast saved me, the whole man. Therefore do I cry unto Thee: Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Thou hast come from the Virgin, not an intercessor, nor an angel, but Thou Thyself, O Lord, incarnate, and hast saved me, the whole man. Therefore do I cry unto Thee: Glory to Thy power, O Lord!
 
 *Troparion 1:* Thou wast suspended upon the Tree, O Almighty One, Who didst suspend the earth upon the waters; and pierced in the side with a spear, Thou didst pour forth blood with water unto the redemption of all.
 
@@ -17,7 +17,7 @@
 
 *Theotokion [Stavrotheotokion]:* The Most High took flesh from thy most pure blood; and beholding Him unjustly lifted up upon the Tree, O Most Pure Lady, thou didst groan in tears and magnify His loving-kindness.
 
-*Another [Canon], Heirmos:* I sing to Thee; for by hearing, O Lord, have I heard and was afraid; for Thou comest unto me, seeking me who am lost. Therefore do I glorify Thy great condescension toward me, O Many-Merciful One.
+*Another [Canon], Irmos:* I sing to Thee; for by hearing, O Lord, have I heard and was afraid; for Thou comest unto me, seeking me who am lost. Therefore do I glorify Thy great condescension toward me, O Many-Merciful One.
 
 *Troparion 1:* Truly do I praise thee, O All-Lauded Lady, who beyond nature didst give birth unto the All-Praised God the Word; and I pray: Heal the sicknesses of my humble soul, and deliver me from grievous condemnation.
 
@@ -32,7 +32,7 @@
 
 *Troparion 4:* Enlighten my mind, O most pure Sovereign Lady, I pray thee; calm the waves of my passion-tossed heart, destroying carnal desires, and bringing me unto the divine haven.
 
-*Ode 5. Heirmos:* The Coal revealed unto Isaiah, the Sun, shone forth from the virginal womb, granting the enlightenment of the knowledge of God unto them that were lost in darkness.
+*Ode 5. Irmos:* The Coal revealed unto Isaiah, the Sun, shone forth from the virginal womb, granting the enlightenment of the knowledge of God unto them that were lost in darkness.
 
 *Troparion 1:* For the sake of mercy Thou didst partake of the Cross, O Master, and from the depth of evils Thou didst pluck me, and didst honor me by seating me together with the Father, having willingly undergone dishonor.
 
@@ -44,7 +44,7 @@
 
 *Theotokion [Stavrotheotokion]:* He Who in a manner befitting God is borne upon the shoulders of the cherubim in the heavens, truly seated upon thy hands, O Most Pure Lady, was crucified and delivered all from corruption.
 
-*Another [Canon], Heirmos:* O Enlightenment of them that lie in darkness, Salvation of the despairing, O Christ my Savior, unto Thee I rise early, O King of peace; enlighten me with Thy brightness, for I know no other God save Thee.
+*Another [Canon], Irmos:* O Enlightenment of them that lie in darkness, Salvation of the despairing, O Christ my Savior, unto Thee I rise early, O King of peace; enlighten me with Thy brightness, for I know no other God save Thee.
 
 *Troparion 1:* Quicken me who have been slain by the snares and traps of the deceitful one, O all-immaculate Sovereign Lady Theotokos, who didst bear the hypostatic Life of all, that in godliness I may sing to thee, the all-lauded one.
 
@@ -57,7 +57,7 @@
 
 *Troparion 4:* O Bride of God, into whom the one Divine Word entered, enlightening all the inhabited earth, make the dawn of true repentance to shine upon me; illuminate me with saving rays, dispersing the darkness of my passions by thy supplications, I pray.
 
-*Ode 6. Heirmos:* Having heard the voice of suppliant words from an afflicted soul, O Master, deliver me from grievous things; for Thou alone art the Cause of our salvation.
+*Ode 6. Irmos:* Having heard the voice of suppliant words from an afflicted soul, O Master, deliver me from grievous things; for Thou alone art the Cause of our salvation.
 
 *Troparion 1:* Having given Thy back to stripes, and Thy cheeks to blows, and Thy face, O Savior, to spitting, Thou didst save me who have sinned greatly against Thee, in knowledge and in ignorance.
 
@@ -69,7 +69,7 @@
 
 *Theotokion [Stavrotheotokion]:* That He might deify man, God is born of thee, O Virgin, and is crucified, and tastes death, slaying by the Cross him that of old had slain me.
 
-*Another [Canon], Heirmos:* Rolling in the abyss of sin, I call upon the unfathomable abyss of Thy mercy: From corruption, O God, bring me up.
+*Another [Canon], Irmos:* Rolling in the abyss of sin, I call upon the unfathomable abyss of Thy mercy: From corruption, O God, bring me up.
 
 *Troparion 1:* Now do I flee unto thee, O All-Lauded Lady, save me by thy prayers and preserve me; for whatsoever thou desirest, thou canst do, as the Mother of Him Who strengthens all things.
 
@@ -82,7 +82,7 @@
 === LEAF p234 ===
 *On Friday at Matins, Tone 2.*
 
-*Ode 7. Heirmos:* The God-opposing command of the lawless tyrant lifted up a high flame, but Christ spread spiritual dew over the godly youths, He Who is blessed and supremely praised.
+*Ode 7. Irmos:* The God-opposing command of the lawless tyrant lifted up a high flame, but Christ spread spiritual dew over the godly youths, He Who is blessed and supremely praised.
 
 *Troparion 1:* Having been lifted up upon the Cross, O Word, Who art the Resurrection and Co-elevation of all, Thou didst raise me up who was fallen through transgression, and didst cast down the adversary who cast us down, showing him to be utterly impotent and dead: Glory to Thy dominion!
 
@@ -94,7 +94,7 @@
 
 *Theotokion [Stavrotheotokion]:* Thou hast shown thyself to be the animate palace of the King, O Virgin, and His fiery-formed throne, sitting upon which He raised up all men from their first fall, and honored them by seating them together with the Father.
 
-*Another [Canon], the Heirmos the same.*
+*Another [Canon], the Irmos the same.*
 *Troparion 1:* O thou that didst give birth unto the hypostatic Life for us, Who by death visibly abolished death, put to death the passions of my heart, and grant me a fountain of tears, O Pure Lady, that I may ever glorify thee.
 
 *Troparion 2:* O hope that puts not to shame, sure expectation and unassailable rampart, be thou a protection and helper unto me, O All-Immaculate One, who hope in thee; and guide me, O Pure Lady, unto the light of repentance and compunction.
@@ -108,7 +108,7 @@
 
 *Troparion 4 (continued):* ...unto the salvation and redemption of the faithful.
 
-*Ode 8. Heirmos:* Disregarding the golden image, the thrice-blessed youths, beholding the immutable and living image of God, sang in the midst of the fire: Let all creation that has been brought into being praise the Lord, and supremely exalt Him unto all ages!
+*Ode 8. Irmos:* Disregarding the golden image, the thrice-blessed youths, beholding the immutable and living image of God, sang in the midst of the fire: Let all creation that has been brought into being praise the Lord, and supremely exalt Him unto all ages!
 
 *Troparion 1:* A disobedient people, performing all lawless deeds without fear, lifted Thee up and crucified Thee upon the Tree between two lawless ones, O Compassionate One, Who justifiest the lawless; yet all creation glorifies Thee as Lord and Master, singing of Thy longsuffering.
 
@@ -120,7 +120,7 @@
 
 *Theotokion [Stavrotheotokion]:* The Spotless Ewe-Lamb, the adornment of the prophets and martyrs, beholding Thee, the Lamb, lifted up upon the Tree, O Unoriginate Word, wept bitterly and said: Let all creation that has been brought into being praise the Lord, and supremely exalt Him unto the ages!
 
-*Another [Canon], Heirmos:* Unto God Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew, sing, ye works, as unto the Lord, and supremely exalt Him unto all ages!
+*Another [Canon], Irmos:* Unto God Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew, sing, ye works, as unto the Lord, and supremely exalt Him unto all ages!
 
 *Troparion 1:* O refuge and helper of Christians, despise me not who am held in grievous things, O most pure Virgin, compassed about ever by tribulations, and by many assaults of the wicked demons.
 
@@ -135,7 +135,7 @@
 
 *Troparion 4:* From the furnace of temptations, from the flame of sins, and from the fire of passions and Gehenna, and from demonic assault at the hour of my end, snatch me away, O sole Parent of God, Protectress of the faithful.
 
-*Ode 9. Heirmos:* Every tongue is at a loss to praise thee as is meet, and an intellect even of the transcendent world is dazed to sing to thee, O Theotokos; yet since thou art good, accept our faith, for thou knowest our divine love; for thou art the Protectress of Christians: thee do we magnify.
+*Ode 9. Irmos:* Every tongue is at a loss to praise thee as is meet, and an intellect even of the transcendent world is dazed to sing to thee, O Theotokos; yet since thou art good, accept our faith, for thou knowest our divine love; for thou art the Protectress of Christians: thee do we magnify.
 
 *Troparion 1:* That Isaac might prefigure of old Thy Passion, he was bound, O Word! But the bound ram in the same figure in the bush of Sabek was untied for remission, and an involuntary sacrifice was truly dismissed; for when Thou wast willingly sacrificed, we were loosed from evils.
 
@@ -147,12 +147,12 @@
 
 *Theotokion [Stavrotheotokion]:* The beauty of the luminaries gave way from its customary course when they beheld Thee, the Sun of Righteousness, willingly lifted up upon the Cross; and the Virgin with the Virgin Disciple cried out with weeping: Woe is me! exclaiming: What is this strange sight?
 
-*Another [Canon], Heirmos:* The Son of the Unoriginate Parent, God and Lord, incarnate of the Virgin, hath appeared unto us...
+*Another [Canon], Irmos:* The Son of the Unoriginate Parent, God and Lord, incarnate of the Virgin, hath appeared unto us...
 
 === LEAF p237 ===
 *On Friday at Matins, Tone 2.*
 
-*Heirmos (continued):* ...to enlighten them that were darkened, and to gather together them that were scattered: Therefore the all-lauded Theotokos do we magnify.
+*Irmos (continued):* ...to enlighten them that were darkened, and to gather together them that were scattered: Therefore the all-lauded Theotokos do we magnify.
 
 *Troparion 1:* Beyond mind and word didst thou give birth unto the Lover of mankind, the only many-merciful Lord; Him entreat, O Virgin, at the dread hour of judgment, to deliver thy servant from the eternal fire.
 
@@ -251,7 +251,7 @@ Save thy servants from perils, O Virgin Theotokos; for next to God we all flee u
 *On Friday at Compline.*
 *Supplicatory Canon to the Most Holy Theotokos.*
 
-*Tone 2. Ode 1. Heirmos:* Come, O ye peoples, let us sing a song unto Christ God, Who divided the sea, and guided the people whom He brought out of the bondage of Egypt; for He is glorified.
+*Tone 2. Ode 1. Irmos:* Come, O ye peoples, let us sing a song unto Christ God, Who divided the sea, and guided the people whom He brought out of the bondage of Egypt; for He is glorified.
 
 *Refrain:* Most Holy Lady Theotokos, save us.
 
@@ -265,7 +265,7 @@ Save thy servants from perils, O Virgin Theotokos; for next to God we all flee u
 *Both now...*
 *Troparion 4:* O refuge of the faithful, Ever-Virgin, and mighty help of them that flee unto thee, save us from every necessity and harm of the adversary.
 
-*Ode 3. Heirmos:* Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who sing to Thee.
+*Ode 3. Irmos:* Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who sing to Thee.
 
 *Troparion 1:* Truly as the golden censer, and the jar of manna, and the divine mountain, and the exceedingly fair palace of God, do we name thee, O Virgin.
 

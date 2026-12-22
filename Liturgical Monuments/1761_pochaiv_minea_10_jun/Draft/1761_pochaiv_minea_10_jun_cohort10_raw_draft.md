@@ -12,7 +12,7 @@ Thou didst withdraw thyself, O venerable one, and manifestly settled in the wild
 *Glory... Both now... Theotokion:*
 Direct us unto the way of repentance, who have ever turned aside unto the pathless ways of evils, and have angered the all-good Lord, O unwedded, blessed Mary, refuge of despairing men, dwelling-place of God!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I heard, O God, report of Thee, and I was afraid; I understood Thy works, and was filled with dread, O Lord, for the earth is full of Thy praise![^354]*
 
 *Troparion:*
@@ -27,7 +27,7 @@ Having walked the narrow and sorrowful path on earth, O God-wise one, thou didst
 *Theotokion:*
 Thee do I call upon at every time and in every place as my salvation: despise me not, O all-immaculate one, who gavest birth unto God, my Redeemer and Savior!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Shine forth upon me, O Lord, the light of Thy commandments, for unto Thee my spirit wakes at dawn and hymns Thee; for Thou art our God, and unto Thee do I flee, O King of peace![^356]*
 
 *Troparion:*
@@ -45,7 +45,7 @@ As thou didst well proclaim, O blessed Onuphrius, that it is good to cleave unto
 *Theotokion:*
 Shine forth upon me the dawn of thy mercy, O Lady, while I am in the darkness of my transgressions, O Virgin; and direct me who pray unto the light of repentance and the salvation of life!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *The tempest of thoughts having overtaken me, pulls me down into the depth of immeasurable sins; but Thou, O good Helmsman, anticipate and steer me, as Thou didst the Prophet, and save me![^358]*
 
 *Troparion:*
@@ -67,7 +67,7 @@ Enlightened by the radiance of the All-Holy Spirit, O God-wise one, thou didst l
 *Ikos:*
 Who can recount thine ascetical struggles, O all-blessed one? Or who among earthborn men can worthily praise thy life, O Father Onuphrius? For thou didst live as one bodiless, fed upon herbs; and thou hadst Christ God as food, in Whom thou didst place thy hope, walking naked in the wilderness, enduring cold and frost as one bodiless: therefore He, the great Bestower of gifts, showed thee forth as a luminary, O blessed one!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Thou Who didst speak on the mountain with Moses, and didst reveal the type of virginity in the bush: Blessed art Thou...*
 
 === LEAF p93 === (Fol. 46r)
@@ -85,7 +85,7 @@ Expanding in contemplation, O Father, thou wast fed by the labors of abstinence;
 *Theotokion:*
 He Who dwelt in the womb of the Virgin, and showed it forth broader than the heavens: Blessed art Thou, O Lord God of our Fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The earth, and all that is upon it, the sea, and all springs, the heavens of heavens, light, and darkness, frost and heat, ye sons of men, ye priests, bless the Lord, and exalt Him above all unto the ages![^363]*
 
 *Troparion:*
@@ -100,7 +100,7 @@ Emulating the life of the angels by unceasing prayers, Christ showed thee forth,
 *Theotokion:*
 Holy earth, from which Christ blossomed as an Ear of Life,[^366] and renewed the human nature that had wasted away through the famine of ancient wickedness, O all-immaculate Mother of God: therefore do we hymn thee unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *For the Mighty One has done great things unto me, and holy is His name, and His mercy is from generation to generation unto them that fear Him![^367]*
 
 *Troparion:*
@@ -186,7 +186,7 @@ The truth of things revealed thee unto thy flock as a rule of faith, an icon of 
 
 *Canon from the Octoechos, one; and of the Saints, two, on 8.*
 *Canon of the Saint [Aquilina]. A creation of Joseph. The acrostic whereof is: Receive the song, O beneficent Aquilina.*
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 *The severed sea parted for him that was not cut, and the sun saw land which it had not seen; the water drowned the fierce enemy, and Israel traversed the impassable deep; and a song was sung: Let us sing unto the Lord, for He is gloriously glorified![^380]*
 
 *Troparion:*
@@ -202,7 +202,7 @@ When a fierce winter filled the ends of the earth of old, being filled with the 
 He Who is co-eternal with the unoriginate Father entered into thy womb, having become man, and saved us who were bowed down by malice and enslaved by the deceit of the enemy, O Mary, Bride of God; therefore do we call thee blessed with faith and love!
 
 *Another Canon, of the Holy Hierarch Triphyllius.*
-*Tone 2. Ode 1. Heirmos:*
+*Tone 2. Ode 1. Irmos:*
 *Come, ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He led forth from the bondage of Egypt, for He is glorified![^381]*
 
 *Troparion:*
@@ -220,7 +220,7 @@ Thou didst manifestly appear fragrant with understanding, O venerable one; for t
 *Theotokion:*
 Thou wast the wellspring of life, O pure Virgin Mother, having given birth unto the Prince and Lord, the Life of all, who intercedest for them that glorify thee with faith!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thou art the establishment of them that flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee![^383]*
 
 *Troparion:*
@@ -235,7 +235,7 @@ The Savior and honorable Lord consecrated thee, O honorable Aquilina, who loveds
 *Theotokion:*
 Thee, an unwedded bride, and pure, clean dwelling-place of Jesus, we know to be holier than the cherubim!
 
-*Another Heirmos [Canon of St. Triphyllius]:*
+*Another Irmos [Canon of St. Triphyllius]:*
 *Establish us in Thee, O Lord, Who by the Tree didst put sin to death; and plant Thy fear in the hearts of us who hymn Thee![^384]*
 
 *Troparion:*
@@ -270,7 +270,7 @@ Thou wast the divine tabernacle of the Word, O only all-pure Virgin Mother, who 
 *Stavrotheotokion:*
 The undefiled ewe-lamb of the Word, the incorrupt Virgin Mother, beholding Him Who sprouted from her without pain hanging upon the Cross, wailing maternally as was fitting, cried out: Woe is me, my Child! How dost Thou suffer willingly, desiring to deliver man from the passions of dishonor?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I heard, O Lord, the mystery of Thy dispensation; I considered Thy works, and glorified Thy Godhead![^386]*
 
 *Troparion:*
@@ -285,7 +285,7 @@ The streams of thy blood quenched the fire of polytheism, and the currents of th
 *Theotokion:*
 The slumber of despondency and the sleep of sin have overtaken me, O Maiden; by thy vigilant prayer, raise me up unto repentance!
 
-*Another Heirmos [Canon of St. Triphyllius]:*
+*Another Irmos [Canon of St. Triphyllius]:*
 *I heard, O Lord, the report of Thy dispensation, and I glorified Thee, O only Lover of mankind![^387]*
 
 === LEAF p100 === (Fol. 49v)
@@ -301,7 +301,7 @@ Like lambs thou didst shepherd thy noetic sheep, O all-blessed one, and didst br
 *Theotokion:*
 Thee as an invincible wall and a mighty hope, O Mother of God, have we faithful acquired in afflictions ever!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *O Thou Who from the night of ignorance hast enlightened the ends of the world with the knowledge of God: enlighten me with the morning dawn of Thy love for mankind, O Lord![^388]*
 
 *Troparion:*
@@ -316,7 +316,7 @@ Thou didst adorn thyself with radiance, amazing the adversaries themselves with 
 *Theotokion:*
 All we who have been delivered from the ancestral condemnation by thy childbearing, cry unto thee: Rejoice, O full of grace, all-hymned one!
 
-*Another Heirmos [Canon of St. Triphyllius]:*
+*Another Irmos [Canon of St. Triphyllius]:*
 *O Giver of light and Creator of the ages, O Lord: guide us in the light of Thy commandments, for we know no other God save Thee![^389]*
 
 *Troparion:*
@@ -331,5 +331,5 @@ Having taken up the whole armor of God, O sacredly revealed one, Thou didst open
 *Theotokion:*
 We faithful have known the Son, born of thee without seed, to be incarnate from thee, O Mother of God: true God and man by nature; therefore do we glorify thee!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Thou Who alone didst settle Jonah in the sea-monster, O Lord: me who am bound with the nets of the enemy, save as Thou didst him from corruption![^390]*

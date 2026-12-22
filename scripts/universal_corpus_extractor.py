@@ -1041,6 +1041,14 @@ def _split_inline_slavonic_stanza_markers(blk: Dict[str, Any]) -> List[Dict[str,
         cand_parts = re.split(r"(?<=:~|:-|:\u2013)\s+(?=[А-ЯІЇЄҐѢѴѠꙊѦѪѮѰѲ\*])", txt)
         if len(cand_parts) >= 2 and all(len(cp.strip()) >= 22 for cp in cand_parts):
             parts = cand_parts
+    if len(parts) == 1 and len(txt) >= 95:
+        # 3. 1491 Krakow incunabula inline rubric/stanza markers without fragmenting short body clauses
+        cand_inc = re.split(
+            r"(?<=[\.:;])\s+(?=(?:ТРОИЧНА|СТ[ІИ]ХЪ|СЛАВА\s+И\s+НЫН[ѢЕ]|БОГОРОДИЧЕНЪ|П[ѢЕ]СНЬ\s+[А-ЯІЇ])(?:\s|\.|:))",
+            txt,
+        )
+        if len(cand_inc) >= 2 and all(len(cp.strip()) >= 18 for cp in cand_inc):
+            parts = cand_inc
 
     if len(parts) <= 1:
         return [blk]
@@ -1870,10 +1878,45 @@ def collect_cohort_blocks(
     return stitched_blocks
 
 
-def classify_alignment_anchor(txt: str, is_slavonic: bool) -> Dict[str, Any]:
+from scripts.universal_v51_aligner import (
+    align_section_anchored_v51 as _align_section_anchored_v51_impl,
+    build_universal_unit_id_migration_map as _build_universal_unit_id_migration_map_impl,
+    calibrate_greek_facing_page_map,
+    compute_alignment_quality_summary,
+    normalize_universal_source_text,
+    parse_greek_numeral,
+    parse_roman_numeral,
+    repair_monument_level_s4_runs,
+)
+
+
+def align_section_anchored_v51(
+    s_blocks: List[Dict[str, Any]],
+    e_blocks: List[Dict[str, Any]],
+    leaf_num: int,
+    source_language: str = "cu",
+    monument_type: str = "",
+    monument_id: str = "",
+) -> List[Optional[Dict[str, Any]]]:
+    """Generalized 5-language v5.1.0 section-anchored barrier LCS + bilingual DP aligner."""
+    return _align_section_anchored_v51_impl(
+        s_blocks=s_blocks,
+        e_blocks=e_blocks,
+        leaf_num=leaf_num,
+        source_language=source_language,
+        classify_anchor_fn=classify_alignment_anchor,
+        monument_id=monument_id,
+    )
+
+
+def classify_alignment_anchor(
+    txt: str,
+    is_slavonic: bool = True,
+    source_language: Optional[str] = None,
+) -> Dict[str, Any]:
     """
     Extracts structural alignment anchors and block kind (EDITORIAL_SKIP, APPARATUS, RUBRIC, BODY)
-    for Needleman-Wunsch bilingual leaf alignment (T-1).
+    across all 5 corpus languages (`cu`, `uk`, `ru`, `grc`/`el`, `la`) and English.
     """
     clean = re.sub(
         r"(?:\s*\[\^\d+\]|\s*\*?\((?:cont\.?|continued)\s+(?:on|from)\b[^)]*\)\*?)+",
@@ -1890,7 +1933,7 @@ def classify_alignment_anchor(txt: str, is_slavonic: bool) -> Dict[str, Any]:
         or clean.startswith("*(")
         or clean.startswith("(*")
         or re.match(
-            r"^\*?\[?(?:Note:|Editorial\s+Note:|Translator'?s?\s+Note:|Примѣчаніе:|Примітка:|Кустод:|Catchword:|Vacat\b)",
+            r"^\*?\[?(?:Note:|Editorial\s+Note:|Translator'?s?\s+Note:|Примѣчаніе:|Примітка:|Примечание:|Кустод:|Catchword:|Vacat\b)",
             clean,
             re.IGNORECASE,
         )
@@ -1926,30 +1969,83 @@ def classify_alignment_anchor(txt: str, is_slavonic: bool) -> Dict[str, Any]:
     is_stichos = False
     is_podoben = False
     role_tag: Optional[str] = None
+    lang_l = (source_language or "cu").lower().strip()
 
-    if is_slavonic:
-        m_ode = re.search(r"\bпѣснь\s+([^\s\.,:;*]+)", plain)
-        if m_ode and not plain.startswith("по "):
-            ode_num = parse_slavonic_numeral(m_ode.group(1))
-        m_tone = re.search(r"\b(?:гласъ|гл\s*[:\.]?)\s+([^\s\.,:;*]+)", plain)
+    if is_slavonic and lang_l in ("grc", "el", "greek"):
+        g_norm = normalize_universal_source_text(first_ln, "grc")
+        m_ode = re.search(r"\bωδη\s+([α-θ\d]+)", g_norm)
+        if m_ode:
+            ode_num = int(m_ode.group(1)) if m_ode.group(1).isdigit() else parse_greek_numeral(m_ode.group(1))
+        m_tone = re.search(r"\bηχος\s+(?:πλ\.?\s*)?([α-θ\d]+)", g_norm)
         if m_tone:
-            t_v = parse_slavonic_numeral(m_tone.group(1))
+            tv = int(m_tone.group(1)) if m_tone.group(1).isdigit() else parse_greek_numeral(m_tone.group(1))
+            if tv and 1 <= tv <= 8:
+                tone_num = tv
+        if re.match(r"^\*?δοξα\s*[:,.]?\s*και\s+νυν\b", g_norm):
+            doxology = "GLORY_BOTH"
+        elif re.match(r"^\*?δοξα\b", g_norm):
+            doxology = "GLORY"
+        elif re.match(r"^\*?και\s+νυν\b", g_norm):
+            doxology = "NOW"
+        if re.match(r"^\*?στιχ", g_norm):
+            is_stichos = True
+        if "προσομοι" in g_norm or "αυτομελ" in g_norm:
+            is_podoben = True
+        if "ειρμος" in g_norm or "ειρμ" in g_norm:
+            role_tag = "HEIRMOS"
+        elif "θεοτοκ" in g_norm:
+            role_tag = "THEOTOKION"
+        elif "κοντακ" in g_norm:
+            role_tag = "KONTAKION"
+        elif "οικος" in g_norm:
+            role_tag = "IKOS"
+        elif "καθισμ" in g_norm:
+            role_tag = "SESSIONAL"
+        elif "εξαποστειλ" in g_norm or "φωταγωγ" in g_norm:
+            role_tag = "EXAPOSTILARION"
+        is_grc_rubric = (
+            clean.startswith("#")
+            or (len(clean) < 120 and (ode_num is not None or tone_num is not None or "κεφαλαι" in g_norm or "τυπικ" in g_norm or clean.endswith(":")))
+        )
+        kind = "RUBRIC" if is_grc_rubric else "BODY"
+    elif is_slavonic and lang_l in ("la", "lat", "latin"):
+        l_norm = normalize_universal_source_text(first_ln, "la")
+        if re.match(r"^\*?gloria\b", l_norm):
+            doxology = "GLORY"
+        if re.match(r"^\*?psalmus\b|\bv\.\s", l_norm):
+            is_stichos = True
+        is_lat_rubric = (
+            clean.startswith("#")
+            or bool(re.match(r"^(?:caput|capitulum|titulus|articulus|canon|decretum|sessio|appendix|nota|§)\b", l_norm))
+            or (len(clean) < 100 and (clean.isupper() or clean.endswith(":")))
+        )
+        kind = "RUBRIC" if is_lat_rubric else "BODY"
+    elif is_slavonic:
+        m_ode = re.search(r"\b(?:пѣснь|пісня|песнь)\s+([^\s\.,:;*]+)", plain)
+        if m_ode and not plain.startswith("по "):
+            tok_o = m_ode.group(1)
+            ode_num = int(tok_o) if tok_o.isdigit() else parse_slavonic_numeral(tok_o)
+        m_tone = re.search(r"\b(?:гласъ|глас|гл\s*[:\.]?)\s+([^\s\.,:;*]+)", plain)
+        if m_tone:
+            tok_t = m_tone.group(1)
+            t_v = int(tok_t) if tok_t.isdigit() else parse_slavonic_numeral(tok_t)
             if t_v and 1 <= t_v <= 8:
                 tone_num = t_v
-        if re.match(r"^\*?(?:слава\s*[:,\.]?\s*и\s+(?:нынѣ|ннѣ)|слава\s+и\s+(?:нынѣ|ннѣ))\b", plain):
+        if re.match(r"^\*?(?:слава\s*[:,\.]?\s*(?:и|і)\s+(?:нынѣ|ннѣ|нині|ныне)|слава\s+(?:и|і)\s+(?:нынѣ|ннѣ|нині|ныне))\b", plain):
             doxology = "GLORY_BOTH"
         elif re.match(r"^\*?слава\b", plain):
             doxology = "GLORY"
-        elif re.match(r"^\*?и\s+(?:нынѣ|ннѣ)\b", plain):
+        elif re.match(r"^\*?(?:и|і)\s+(?:нынѣ|ннѣ|нині|ныне)\b", plain):
             doxology = "NOW"
-        if re.match(r"^\*?(?:стихъ?|стіхъ?|припѣвъ?)\b", plain):
+        if re.match(r"^\*?(?:стихъ?|стіхъ?|припѣвъ?|припів)\b", plain):
             is_stichos = True
-        if "подоб" in plain or "подо:" in plain or "под:" in plain or "самоглас" in plain:
+        if "подоб" in plain or "подіб" in plain or "подо:" in plain or "под:" in plain or "самоглас" in plain:
             is_podoben = True
         if "їрмос" in plain or "ірмос" in plain or "ирмос" in plain:
             role_tag = "HEIRMOS"
         elif (
             "богородичен" in plain
+            or "богородичн" in plain
             or "богор:" in plain
             or "бгородичен" in plain
             or "бго:" in plain
@@ -1963,16 +2059,16 @@ def classify_alignment_anchor(txt: str, is_slavonic: bool) -> Dict[str, Any]:
             role_tag = "KONTAKION"
         elif "икос" in plain or "ікос" in plain:
             role_tag = "IKOS"
-        elif "ірмос" in plain or "ирмос" in plain:
-            role_tag = "HEIRMOS"
         elif "сѣдал" in plain or "седал" in plain or "сідальн" in plain:
             role_tag = "SESSIONAL"
-        elif "свѣтил" in plain or "светил" in plain or "ексапостілар" in plain or "ексапостилар" in plain:
+        elif "свѣтил" in plain or "светил" in plain or "світильн" in plain or "ексапостілар" in plain or "ексапостилар" in plain:
             role_tag = "EXAPOSTILARION"
 
         is_slav_rubric = is_slavonic_rubric_line(clean, plain) or (
             is_podoben and len(clean) < 160 and ":" in clean[-10:]
-        ) or (ode_num is not None and len(clean) < 80 and role_tag is None)
+        ) or (ode_num is not None and len(clean) < 80 and role_tag is None) or bool(
+            re.match(r"^(?:глава|часть|частина|розділ|раздел|отдел|§)\s+", plain) and len(clean) < 110
+        )
         kind = "RUBRIC" if is_slav_rubric else "BODY"
     else:
         m_ode = re.match(r"^\*{0,2}(?:Ode|Canticle)\s+([1-9])\b", first_ln, re.IGNORECASE)
@@ -4194,12 +4290,30 @@ def extract_monument_atomic_corpus(
     total_pages = int(mon_info.get("total_physical_pages", 0) or 0)
     source_language = str(mon_info.get("source_language") or "cu")
 
+    # Snapshot prior on-disk atomic corpus & migration map before overwriting (universal v5.1.0 migration)
+    prior_corpus_snap: Optional[Dict[str, Any]] = None
+    prior_mig_snap: Optional[Dict[str, Any]] = None
+    if write_outputs and monument_id != "2010_lviv_typikon":
+        existing_ac = final_md_dir / f"{monument_id}_atomic_corpus.json"
+        if existing_ac.is_file():
+            try:
+                prior_corpus_snap = json.loads(existing_ac.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError):
+                prior_corpus_snap = None
+        existing_mig = final_md_dir / "unit_id_migration_map.json"
+        if existing_mig.is_file():
+            try:
+                prior_mig_snap = json.loads(existing_mig.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError):
+                prior_mig_snap = None
+
     pod_catalog, stichoi_catalog = load_primitives_data()
     blocks = collect_cohort_blocks(ws_dir, folio_offset=folio_offset)
 
     # Greek/English column separation for bilingual facing-page editions (1888_violakis_typikon)
     greek_col_by_leaf: Dict[int, List[Dict[str, Any]]] = {}
-    if source_language == "el" or "violakis" in monument_id:
+    is_greek_facing = source_language in ("grc", "el") or "violakis" in monument_id
+    if is_greek_facing:
         filtered_blocks: List[Dict[str, Any]] = []
         for blk in blocks:
             if _is_greek_dominant_block(blk["text"]):
@@ -4214,24 +4328,28 @@ def extract_monument_atomic_corpus(
         ws_dir,
         english_cross_leaf_starts=eng_cross_leaf_starts,
     )
-    if greek_col_by_leaf:
-        for g_lf, g_blks in greek_col_by_leaf.items():
-            target_lf = g_lf + 1 if (g_lf + 1) not in slavonic_blocks_by_leaf and g_lf not in slavonic_blocks_by_leaf else g_lf
-            if target_lf not in slavonic_blocks_by_leaf:
-                slavonic_blocks_by_leaf[target_lf] = g_blks
 
-    # Pre-align unit-emitting English blocks with source blocks on each physical leaf (T-1)
+    # Pre-align unit-emitting English blocks with source blocks on each physical leaf (v5.1.0)
     eng_units_by_leaf: Dict[int, List[Dict[str, Any]]] = {}
-    pending_mon0_hdrs: Dict[int, List[str]] = {}
+    pending_hdrs: Dict[int, List[str]] = {}
     for blk in blocks:
         lf_b = blk["leaf"]
         if blk["text"].strip().startswith("#"):
-            if monument_id == "2010_lviv_typikon":
-                pending_mon0_hdrs.setdefault(lf_b, []).append(blk["text"].strip())
+            pending_hdrs.setdefault(lf_b, []).append(blk["text"].strip())
         else:
+            hdr_joined = "\n".join(pending_hdrs.pop(lf_b, []))
+            blk["preceding_headers"] = hdr_joined
             if monument_id == "2010_lviv_typikon":
-                blk["mon0_preceding_headers"] = "\n".join(pending_mon0_hdrs.pop(lf_b, []))
+                blk["mon0_preceding_headers"] = hdr_joined
             eng_units_by_leaf.setdefault(lf_b, []).append(blk)
+
+    if is_greek_facing:
+        slavonic_blocks_by_leaf = calibrate_greek_facing_page_map(
+            eng_units_by_leaf=eng_units_by_leaf,
+            slavonic_blocks_by_leaf=slavonic_blocks_by_leaf,
+            greek_col_by_leaf=greek_col_by_leaf,
+            is_greek_dominant_fn=_is_greek_dominant_block,
+        )
 
     aligned_s_ids_by_leaf: Dict[int, Set[int]] = {}
     for lf_num, e_leaf_list in eng_units_by_leaf.items():
@@ -4246,41 +4364,47 @@ def extract_monument_atomic_corpus(
                     e_b["aligned_slavonic_block"] = s_b
                     if s_b is not None:
                         aligned_s_ids_by_leaf.setdefault(lf_num, set()).add(id(s_b))
-        elif len(e_leaf_list) > 60 and len(s_leaf_list) > 30:
-            # Windowed proportional alignment for large synthetic part-leaves
-            win_e = 28
-            n_e = len(e_leaf_list)
-            n_s = len(s_leaf_list)
-            used_s_global = 0
-            for start_e in range(0, n_e, win_e):
-                end_e = min(n_e, start_e + win_e)
-                exp_s_start = max(used_s_global, int((start_e / n_e) * n_s) - 6)
-                exp_s_end = min(n_s, max(exp_s_start + 12, int((end_e / n_e) * n_s) + 8))
-                sub_e = e_leaf_list[start_e:end_e]
-                sub_s = s_leaf_list[exp_s_start:exp_s_end]
-                aligned_sub = align_bilingual_leaf_blocks(sub_s, sub_e) if sub_s else [None] * len(sub_e)
-                max_matched_offset = 0
-                for e_b, s_b in zip(sub_e, aligned_sub):
-                    e_b["aligned_slavonic_block"] = s_b
-                    if s_b is not None:
-                        aligned_s_ids_by_leaf.setdefault(lf_num, set()).add(id(s_b))
-                        try:
-                            rel_idx = sub_s.index(s_b)
-                            if rel_idx + 1 > max_matched_offset:
-                                max_matched_offset = rel_idx + 1
-                        except ValueError:
-                            pass
-                used_s_global = max(used_s_global, exp_s_start + max_matched_offset)
         else:
-            aligned_s = align_bilingual_leaf_blocks(s_leaf_list, e_leaf_list)
-            for e_b, s_b in zip(e_leaf_list, aligned_s):
+            aligned_v51 = align_section_anchored_v51(
+                s_blocks=s_leaf_list,
+                e_blocks=e_leaf_list,
+                leaf_num=lf_num,
+                source_language=source_language,
+                monument_type=mon_type,
+                monument_id=monument_id,
+            )
+            for e_b, s_b in zip(e_leaf_list, aligned_v51):
                 e_b["aligned_slavonic_block"] = s_b
                 if s_b is not None:
                     aligned_s_ids_by_leaf.setdefault(lf_num, set()).add(id(s_b))
 
-    # 2-up cross-leaf seam alignment pass for unaligned edge BODY blocks
+    # 2-up cross-leaf seam & empty-source-leaf alignment pass for unaligned BODY blocks
     for lf_num, e_leaf_list in eng_units_by_leaf.items():
         if not e_leaf_list:
+            continue
+        if not slavonic_blocks_by_leaf.get(lf_num) and monument_id != "2010_lviv_typikon":
+            # Empty-source leaf: check adjacent ±1 leaves for spillover source witnesses
+            adj_pool: List[Dict[str, Any]] = []
+            for adj_lf in (lf_num - 1, lf_num + 1):
+                adj_s = slavonic_blocks_by_leaf.get(adj_lf, [])
+                if adj_s:
+                    adj_pool.extend(adj_s[-3:] if adj_lf < lf_num else adj_s[:3])
+            if adj_pool:
+                unaligned_e = [eb for eb in e_leaf_list if eb.get("aligned_slavonic_block") is None]
+                if unaligned_e:
+                    seam_aligned = align_section_anchored_v51(
+                        s_blocks=adj_pool,
+                        e_blocks=unaligned_e,
+                        leaf_num=lf_num,
+                        source_language=source_language,
+                        monument_type=mon_type,
+                        monument_id=monument_id,
+                    )
+                    for eb, sb in zip(unaligned_e, seam_aligned):
+                        if sb is not None:
+                            if sb.get("alignment_method") not in ("VACAT_OR_TITLE", "EDITORIAL_PARATEXT"):
+                                sb = {**sb, "alignment_method": "CROSS_LEAF_SEAM"}
+                            eb["aligned_slavonic_block"] = sb
             continue
         for edge_idx, adj_lf, take_first in ((0, lf_num - 1, False), (len(e_leaf_list) - 1, lf_num + 1, True)):
             e_b = e_leaf_list[edge_idx]
@@ -4296,7 +4420,7 @@ def extract_monument_atomic_corpus(
             cand_s = adj_s_list[0] if take_first else adj_s_list[-1]
             if id(cand_s) in used_adj or cand_s.get("is_marginalia"):
                 continue
-            s_info = classify_alignment_anchor(cand_s["text"], is_slavonic=True)
+            s_info = classify_alignment_anchor(cand_s["text"], is_slavonic=True, source_language=source_language)
             if s_info["kind"] != "BODY" or s_info["is_stichos"]:
                 continue
             ratio = s_info["length"] / max(1, e_info["length"])
@@ -5487,7 +5611,7 @@ def extract_monument_atomic_corpus(
             "cohort_provenance": blk["provenance"],
             "provenance": blk["provenance"],
         }
-        if monument_id == "2010_lviv_typikon" and slav_block and slav_block.get("alignment_anchor_key"):
+        if slav_block and slav_block.get("alignment_anchor_key"):
             unit_record["alignment_anchor_key"] = slav_block["alignment_anchor_key"]
         if table_metadata is not None:
             unit_record["table_metadata"] = table_metadata
@@ -5690,17 +5814,31 @@ def extract_monument_atomic_corpus(
             pass
 
     is_mon0_v51 = monument_id == "2010_lviv_typikon"
-    corpus_schema_ver = "5.1.0" if is_mon0_v51 else "5.0.0"
-    mon0_quality_summary: Optional[Dict[str, Any]] = None
-    mon0_migration_map: Optional[Dict[str, Any]] = None
+    corpus_schema_ver = "5.1.0"
+    if not is_mon0_v51:
+        repair_monument_level_s4_runs(atomic_units, source_language=source_language)
+    quality_summary: Dict[str, Any]
+    migration_map: Optional[Dict[str, Any]] = None
     if is_mon0_v51:
         model_epoch_meta = {
             "epoch_stratum": "PURE_NEON_SEAM1_REMEDIATION",
             "model_family": "Gemini 4 Neon",
             "remediation_track": "SEAM1_TRACK_A",
         }
-        mon0_quality_summary = compute_mon0_alignment_quality_summary(atomic_units)
-        mon0_migration_map = _build_mon0_unit_id_migration_map(ws_dir, atomic_units)
+        quality_summary = compute_mon0_alignment_quality_summary(atomic_units)
+        migration_map = _build_mon0_unit_id_migration_map(ws_dir, atomic_units)
+    else:
+        quality_summary = compute_alignment_quality_summary(atomic_units, source_language=source_language)
+        if write_outputs:
+            migration_map = _build_universal_unit_id_migration_map_impl(
+                monument_id=monument_id,
+                book_prefix=book_prefix,
+                ws_dir=ws_dir,
+                project_root=PROJECT_ROOT,
+                new_units=atomic_units,
+                prior_corpus_data=prior_corpus_snap,
+                prior_migration_map=prior_mig_snap,
+            )
 
     atomic_payload = {
         "monument_id": monument_id,
@@ -5721,6 +5859,7 @@ def extract_monument_atomic_corpus(
         "verification_tier": verification_tier,
         "ready_for_ingest": not has_unresolved_argon,
         "corpus_schema": corpus_schema_ver,
+        "alignment_engine": "mon0_section_anchored_v2" if is_mon0_v51 else "universal_section_anchored_v51",
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "source_provenance": {
             "workspace_dir": ws_rel,
@@ -5734,18 +5873,16 @@ def extract_monument_atomic_corpus(
             "counts_by_unit_class": counts_by_class,
             "counts_by_target_shard": counts_by_shard,
             "counts_by_subtype": dict(sorted(counts_by_subtype.items(), key=lambda kv: -kv[1])),
+            "alignment_quality_summary": quality_summary,
         },
         "units": atomic_units,
     }
-    if is_mon0_v51:
-        atomic_payload["alignment_engine"] = "mon0_section_anchored_v2"
-        atomic_payload["summary"]["alignment_quality_summary"] = mon0_quality_summary
-        if mon0_migration_map is not None:
-            atomic_payload["summary"]["unit_id_migration_summary"] = {
-                "archive_v50_units_mapped": mon0_migration_map["archive_v50_units_mapped"],
-                "ceremonial_02l_ids_total": mon0_migration_map["ceremonial_02l_ids_total"],
-                "ceremonial_02l_ids_mapped": mon0_migration_map["ceremonial_02l_ids_mapped"],
-            }
+    if migration_map is not None:
+        atomic_payload["summary"]["unit_id_migration_summary"] = {
+            "archive_v50_units_mapped": migration_map.get("archive_v50_units_mapped", migration_map.get("prior_v50_units_mapped", 0)),
+            "ceremonial_02l_ids_total": migration_map["ceremonial_02l_ids_total"],
+            "ceremonial_02l_ids_mapped": migration_map["ceremonial_02l_ids_mapped"],
+        }
 
     propers_payload: Optional[Dict[str, Any]] = None
     if propers_items:
@@ -5790,7 +5927,7 @@ def extract_monument_atomic_corpus(
         in_memory_result["_propers_payload"] = propers_payload or {
             "monument_id": monument_id,
             "google_model_epoch": model_epoch_meta,
-            "corpus_schema": "5.0.0",
+            "corpus_schema": "5.1.0",
             "corpus_type": f"{mon_type.upper()}_PROPERS_BILINGUAL_COMPLETE",
             "source_provenance": {
                 "source_dir": f"{ws_rel}/Source Text",
@@ -5819,12 +5956,12 @@ def extract_monument_atomic_corpus(
 
     atomic_path = final_md_dir / f"{monument_id}_atomic_corpus.json"
     _atomic_json_write(atomic_path, atomic_payload)
-    if is_mon0_v51 and mon0_migration_map is not None:
+    if migration_map is not None:
         mig_path = final_md_dir / "unit_id_migration_map.json"
-        _atomic_json_write(mig_path, mon0_migration_map)
+        _atomic_json_write(mig_path, migration_map)
         print(
             f"  [Migration Map] Emitted {mig_path.relative_to(PROJECT_ROOT)} "
-            f"(02l mapped: {mon0_migration_map['ceremonial_02l_ids_mapped']}/{mon0_migration_map['ceremonial_02l_ids_total']})"
+            f"(02l mapped: {migration_map['ceremonial_02l_ids_mapped']}/{migration_map['ceremonial_02l_ids_total']})"
         )
     print(
         f"  [Atomic Corpus] Emitted {atomic_path.relative_to(PROJECT_ROOT)} "
@@ -5866,6 +6003,7 @@ def extract_monument_atomic_corpus(
                 f"{monument_id}_primitives_review.md",
                 f"{monument_id}_drift_ledger.json",
                 f"{monument_id}_drift_report.md",
+                "unit_id_migration_map.json",
             ):
                 src_f = final_md_dir / comp_name
                 if src_f.exists():
@@ -5900,7 +6038,7 @@ def extract_monument_atomic_corpus(
             counts_by_class=counts_by_class,
             dot_alias_parity=dot_parity,
             schema_version=corpus_schema_ver,
-            alignment_quality_summary=mon0_quality_summary,
+            alignment_quality_summary=quality_summary,
         )
         if is_mon0_v51:
             # Update 2010_lviv_typikon entry in ATOMIC_CORPUS_LEDGER.json and translation_corpus_manifest.ready.json without re-extracting Monuments 1-40
@@ -5915,7 +6053,7 @@ def extract_monument_atomic_corpus(
                 "FIXED_ORDINARY_OR_LECTION": counts_by_class.get("FIXED_ORDINARY_OR_LECTION", 0),
                 "RUBRIC_OR_STATUTE": counts_by_class.get("RUBRIC_OR_STATUTE", 0),
                 "FOOTNOTE_CRITICAL_APPARATUS": counts_by_class.get("FOOTNOTE_CRITICAL_APPARATUS", 0),
-                "alignment_quality_summary": mon0_quality_summary,
+                "alignment_quality_summary": quality_summary,
             }
             for target_manifest in (
                 PROJECT_ROOT / "reports" / "ATOMIC_CORPUS_LEDGER.json",
@@ -6030,7 +6168,7 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
 
     ledger = {
         "generated_at": now_iso,
-        "corpus_schema": "5.0.0",
+        "corpus_schema": "5.1.0",
         "canonical_recension_witness_id": CANONICAL_RECENSION_WITNESS_ID,
         "canonical_recension_title": CANONICAL_RECENSION_TITLE,
         "total_monuments_extracted": len(summaries),
@@ -6055,7 +6193,7 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
         manifest_path = events_dir / "translation_corpus_manifest.ready.json"
         manifest_payload = {
             "event_type": "TRANSLATION_CORPUS_MANIFEST_READY",
-            "schema_version": "5.0.0",
+            "schema_version": "5.1.0",
             "producer_spoke": "Translation",
             "canonical_recension_witness_id": CANONICAL_RECENSION_WITNESS_ID,
             "canonical_recension_title": CANONICAL_RECENSION_TITLE,
@@ -6079,7 +6217,7 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
         "# Universal Atomic Liturgical Corpus Ledger (Propers + Non-Propers + Apparatus)",
         "",
         f"- **Generated At**: `{ledger['generated_at']}`",
-        "- **Corpus Schema**: `5.0.0`",
+        "- **Corpus Schema**: `5.1.0`",
         f"- **Total Monuments Extracted**: `{len(summaries)}`",
         f"- **Total Atomic Units Extracted**: `{total_units_all:,}`",
         "",

@@ -4,19 +4,19 @@
 [^4]: Folio 2 begins on the right-hand leaf of this spread, numbered *в҃* in the upper right margin.
 [^5]: Folio 3 begins on the facing leaf, numbered *г҃* in the upper right margin.
 [^6]: Folio 4 begins on the facing leaf, numbered *д҃* in the upper right margin.
-[^7]: The manuscript records only the opening incipit of the Heirmos (*Твоя побѣдителная десница. бголѣпно*).
-[^8]: The scribe recorded the incipit of the Heirmos (*Единъ съвѣдый члвческаго сꙋщества немощь*).
+[^7]: The manuscript records only the opening incipit of the Irmos (*Твоя побѣдителная десница. бголѣпно*).
+[^8]: The scribe recorded the incipit of the Irmos (*Единъ съвѣдый члвческаго сꙋщества немощь*).
 [^9]: Folio 5 begins on the facing leaf, numbered *є҃* in the upper right margin. The sessional hymn is set to the model melody of Tone 1, *Гро́бъ тво́й, Спа́се*.
-[^10]: Incipit of Ode 4 Heirmos (*Горꙋ тя блгодáтїю Бжїю присѣнъ*).
-[^11]: Incipit of Ode 5 Heirmos (*Просвѣщенїемъ сїянїемъ пришествїя твоего*).
+[^10]: Incipit of Ode 4 Irmos (*Горꙋ тя блгодáтїю Бжїю присѣнъ*).
+[^11]: Incipit of Ode 5 Irmos (*Просвѣщенїемъ сїянїемъ пришествїя твоего*).
 [^12]: Folio 6 begins on the facing leaf, numbered *ѕ҃* in the upper right margin.
-[^13]: Incipit of Ode 6 Heirmos (*Ѡбыйде насъ послѣдняя беꙁдна*).
+[^13]: Incipit of Ode 6 Irmos (*Ѡбыйде насъ послѣдняя беꙁдна*).
 
 [^14]: Folio 7 begins on the facing leaf, numbered *з҃* in the upper right margin.
-[^15]: Incipit of the Ode 7 Heirmos of the Sunday Midnight Office Trinity Canon (*Тебе мысленную, Богородице, пещь разсматриваемъ, вѣрнїи*); the manuscript copyist wrote *Бде* in error for *Бце*.
-[^16]: Incipit of the Ode 8 Heirmos of the Trinity Canon (*Чудо превелїе, росодательную во образѣ пещь*).
+[^15]: Incipit of the Ode 7 Irmos of the Sunday Midnight Office Trinity Canon (*Тебе мысленную, Богородице, пещь разсматриваемъ, вѣрнїи*); the manuscript copyist wrote *Бде* in error for *Бце*.
+[^16]: Incipit of the Ode 8 Irmos of the Trinity Canon (*Чудо превелїе, росодательную во образѣ пещь*).
 [^17]: Folio 8 begins on the facing leaf, numbered *и҃* in the upper right margin.
-[^18]: Incipit of the Ode 9 Heirmos of the Trinity Canon (*Образъ чистаго рождества твоего*).
+[^18]: Incipit of the Ode 9 Irmos of the Trinity Canon (*Образъ чистаго рождества твоего*).
 [^19]: The manuscript reads *ракомъ* by an orthographic slip for *рабомъ* ("unto Thy servants").
 [^20]: Folio 9 begins on the facing leaf, numbered *ѳ҃* in the upper right margin.
 [^21]: Folio 10 begins on the facing leaf, numbered *і҃* in the upper right margin.
@@ -72,7 +72,7 @@
 [^67]: Folio 49 begins on the facing leaf, containing the Kontakion, Ikos, and Ode 7 of the Tone 3 Sunday Matins Canons.
 [^68]: Folio 50 begins on the facing leaf, containing Odes 7–8 of the Tone 3 Sunday Matins Canons.
 [^69]: Folio 51 begins on the facing leaf, containing Odes 8–9 of the Tone 3 Sunday Matins Canons.
-[^70]: Folio 52 begins on the facing leaf, containing the Tone 3 Sunday Matins Praises (Lauds / Stichera on the Praises).
+[^70]: Folio 52 begins on the facing leaf, containing the Tone 3 Sunday Matins Praises (Praises / Stichera on the Praises).
 [^71]: Folio 53 begins on the facing leaf, containing the Tone 3 Sunday Beatitudes at the Liturgy; lower right corner of leaf exhibits historical paper loss.
 [^72]: Folio 54 begins on the facing leaf, bearing an ornate woodcut/illumination floral headpiece with Christogram medallion marking the opening of Tone 4 at Great Vespers.
 [^73]: Folio 55 begins on the facing leaf, containing the Tone 4 Stichera on "Lord, I have cried" and Aposticha at Saturday Great Vespers.
@@ -91,7 +91,7 @@
 
 [^85]: Folio 67 begins on the facing leaf, containing the continuation of Ode 7, Ode 8, and the opening of Ode 9 of the Tone 4 Sunday Matins Canons.
 [^86]: Folio 68 begins on the facing leaf, containing the continuation of Ode 8 and Ode 9 of the Tone 4 Sunday Matins Canons.
-[^87]: Folio 69 begins on the facing leaf, containing the conclusion of Ode 9 of the Tone 4 Sunday Matins Canons, and the opening Stichera of the Praises (Lauds) in Tone 4.
+[^87]: Folio 69 begins on the facing leaf, containing the conclusion of Ode 9 of the Tone 4 Sunday Matins Canons, and the opening Stichera of the Praises (Praises) in Tone 4.
 [^88]: Folio 70 begins on the facing leaf, containing the continuation of the Stichera at the Praises (Anatolian / Eastern) in Tone 4.
 [^89]: Folio 71 begins on the facing leaf, containing the Beatitudes (Makarismoi) at the Liturgy for Tone 4.
 [^90]: Folio 72 begins on the facing leaf, marked by an illuminated decorative headpiece opening Tone 5, containing the Stichera of Great Vespers on Saturday evening on "Lord, I have cried".
@@ -129,7 +129,7 @@
 [^119]: Folio 101 begins on the facing leaf, containing the Tone 6 Sunday Resurrectional Kontakion and Ikos, and Ode 7 of the Matins Canons.
 [^120]: Folio 102 begins on the facing leaf, containing Ode 8 of the Tone 6 Sunday Matins Canons.
 [^121]: Folio 103 begins on the facing leaf, containing Ode 9 of the Tone 6 Sunday Matins Canons.
-[^122]: Folio 104 begins on the facing leaf, containing the conclusion of Ode 9 of the Matins Canons and the opening Sunday Resurrection Stichera at the Praises (Lauds) in Tone 6.
+[^122]: Folio 104 begins on the facing leaf, containing the conclusion of Ode 9 of the Matins Canons and the opening Sunday Resurrection Stichera at the Praises (Praises) in Tone 6.
 [^123]: Folio 105 begins on the facing leaf, containing the conclusion of the Sunday Praises and the opening Beatitudes at the Divine Liturgy in Tone 6; the bottom outer corner bears an early paper repair patch covering portions of the fourth troparion of the Beatitudes, with lacunae marked in square brackets.
 [^124]: Folio 106 begins on the facing leaf with an illuminated woodcut headpiece of floral foliage, marking the canonical beginning of Tone 7 (Great Vespers on Saturday evening).
 
@@ -142,13 +142,13 @@
 [^131]: Folio 113 begins on the facing leaf, containing the conclusion of the Hymns of Degrees, the Matins Prokeimenon, and the opening of the Sunday Matins Canons (Ode 1 of the Resurrection, Cross-Resurrection, and Theotokos Canons) in Tone 7.
 [^132]: Folio 114 begins on the facing leaf, containing Ode 3 of the Tone 7 Sunday Matins Canons.
 [^133]: Folio 115 begins on the facing leaf, containing Ode 4 of the Tone 7 Sunday Matins Canons.
-[^134]: Folio 116 begins on the facing leaf, containing Ode 5 and the opening Heirmos of Ode 6 of the Tone 7 Sunday Matins Canons.
+[^134]: Folio 116 begins on the facing leaf, containing Ode 5 and the opening Irmos of Ode 6 of the Tone 7 Sunday Matins Canons.
 
 [^135]: Folio 117 begins on the facing leaf, containing the continuation of the Tone 7 Sunday Matins Canons (Ode 6, Kontakion, and Ikos).
 [^136]: Folio 118 begins on the facing leaf, containing the continuation of the Tone 7 Sunday Matins Canons (Ode 7).
 [^137]: Folio 119 begins on the facing leaf, containing the continuation of the Tone 7 Sunday Matins Canons (Ode 8).
 [^138]: Folio 120 begins on the facing leaf, containing the continuation of the Tone 7 Sunday Matins Canons (Ode 9).
-[^139]: Folio 121 begins on the facing leaf, containing the Sunday Resurrection Stichera at the Praises (Lauds) in Tone 7.
+[^139]: Folio 121 begins on the facing leaf, containing the Sunday Resurrection Stichera at the Praises (Praises) in Tone 7.
 [^140]: Folio 122 begins on the facing leaf, containing the Sunday Beatitudes at the Liturgy in Tone 7.
 [^141]: Folio 123 begins on the facing leaf, containing the Sunday Resurrection Stichera and Dogmatikon Theotokion on "Lord, I have cried" in Tone 8.
 [^142]: Folio 124 begins on the facing leaf, containing the conclusion of the Sunday Aposticha, the Troparion, and Theotokion in Tone 8.

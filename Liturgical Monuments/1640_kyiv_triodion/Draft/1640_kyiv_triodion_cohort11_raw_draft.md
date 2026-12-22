@@ -6,9 +6,9 @@
 
 *After the 1st Kathisma: Sessional hymns in the Octoechos in the Tone. After the 2nd Kathisma: Sessional hymns in the Triodion, twice; Glory... Both now... Theotokion.*
 
-*Canon of the Forefeast with the Heirmos, on 6; and in the Menaion to the Saint, on 4; and in the Triodion, on 4.*
+*Canon of the Forefeast with the Irmos, on 6; and in the Menaion to the Saint, on 4; and in the Triodion, on 4.*
 
-*When the Tri-ode arrives: We sing the Canon of the Forefeast with the Heirmos, on 4; and to the Saint in the Menaion, on 2; and in the Triodion, on 8.*
+*When the Tri-ode arrives: We sing the Canon of the Forefeast with the Irmos, on 4; and to the Saint in the Menaion, on 2; and in the Triodion, on 8.*
 
 *After Ode 3: Kontakion to the Saint, and Sessional hymn, twice; Glory... to the Saint; Both now... of the Forefeast.*
 
@@ -30,7 +30,7 @@
 
 *And there is eating once in the day on Cheesefare Wednesday and Friday, even if this Feast [or another of the great feasts] should fall upon them.*
 
-*And Vespers is celebrated according to the day, in its own time. After the customary Psalm: Kathisma 11 [Ps. 77–84]. But if an All-Night Vigil was celebrated anywhere, then the Kathisma is not said, but after the customary Psalm: At "Lord, I have cried," Stichera of the Feast, 3; and to the Saint who is appointed, 3. Glory... Both now... of the Feast; if he have none: Glory... Both now... of the Feast. Prokimenon of the day, and the Prophecy. Then Prokimenon, Tone 6: "Let Israel hope in the Lord" (Ps. 129:7 [LXX / MT 130:7]). At the Aposticha: In the Triodion, Idiomelon of the day, twice; and For the Martyrs. Glory... to the Saint; Both now... of the Feast; if he have none: Glory... Both now... of the Feast. Troparion to the Saint, if he have one; Glory... Both now... of the Feast, and the Dismissal.*
+*And Vespers is celebrated according to the day, in its own time. After the customary Psalm: Kathisma 11 [Ps. 77–84]. But if an All-Night Vigil was celebrated anywhere, then the Kathisma is not said, but after the customary Psalm: At "Lord, I have cried," Stichera of the Feast, 3; and to the Saint who is appointed, 3. Glory... Both now... of the Feast; if he have none: Glory... Both now... of the Feast. Prokeimenon of the day, and the Prophecy. Then Prokeimenon, Tone 6: "Let Israel hope in the Lord" (Ps. 129:7 [LXX / MT 130:7]). At the Aposticha: In the Triodion, Idiomelon of the day, twice; and For the Martyrs. Glory... to the Saint; Both now... of the Feast; if he have none: Glory... Both now... of the Feast. Troparion to the Saint, if he have one; Glory... Both now... of the Feast, and the Dismissal.*
 
 *On the Afterfeast of the Meeting of the Lord:*
 
@@ -38,7 +38,7 @@
 
 *(see fol. 73)[^267] The entire service is sung without change, even as was indicated on Cheesefare Monday.*
 
-*At Matins: After the 9th Kathisma [or After the Kathismata], [Canon of the Feast] with the Heirmos, on 6; and in the Menaion, on 4; and in the Triodion, on 4.*
+*At Matins: After the 9th Kathisma [or After the Kathismata], [Canon of the Feast] with the Irmos, on 6; and in the Menaion, on 4; and in the Triodion, on 4.*
 
 *When the Tri-ode arrives: We sing the Canon of the Feast, on 4; and in the Menaion, on 4; and in the Triodion...*
 
@@ -46,19 +46,19 @@
 
 *...on 8. And the rest as on Friday. And at the end of every singing and Hour: At the end of Vespers, at Compline, at Matins, at the end of the First Hour, and at the other Hours, and at every singing, only at the end as was said: three great prostrations (see fol. 84)[^268].*
 
-*And on Wednesday at Vespers: Stichera to the Feast, and in the Menaion as usual. Glory... Both now... of the Feast. Then the Prokimenon and Prophecy of the day. At the Aposticha: In the Triodion, Idiomelon of the day, twice; and For the Martyrs. Glory... Both now... to the Feast.*
+*And on Wednesday at Vespers: Stichera to the Feast, and in the Menaion as usual. Glory... Both now... of the Feast. Then the Prokeimenon and Prophecy of the day. At the Aposticha: In the Triodion, Idiomelon of the day, twice; and For the Martyrs. Glory... Both now... to the Feast.*
 
 *On the Finding of the Head of the Forerunner, Chapter 54, in the middle:*[^269]
 
 *If the Finding of the Precious Head of John the Forerunner falls on Cheesefare Wednesday or on Friday:*
 
-*(see fol. 74)[^270] His service is sung even as was indicated on Cheesefare Friday, only in the evening: The Prokimenon and Prophecy of the day; then Prokimenon, Tone 6: "Let Israel hope in the Lord" (Ps. 129:7 [LXX / MT 130:7]); then the Prophecies of the Forerunner. At the end of Vespers: 3 great prostrations, and the Dismissal, and the customary procession into the Narthex.*
+*(see fol. 74)[^270] His service is sung even as was indicated on Cheesefare Friday, only in the evening: The Prokeimenon and Prophecy of the day; then Prokeimenon, Tone 6: "Let Israel hope in the Lord" (Ps. 129:7 [LXX / MT 130:7]); then the Prophecies of the Forerunner. At the end of Vespers: 3 great prostrations, and the Dismissal, and the customary procession into the Narthex.*
 
-*Likewise also, at Compline, at the Midnight Office, and at Matins, at the Hours, and at the end of every service: three great prostrations [as aforesaid]. At Matins: Canon of the Mother of God with the Heirmos, on 4; and in the Triodion, on 4; and to the Forerunner, on 6. Katavasia: "I shall open my mouth."*
+*Likewise also, at Compline, at the Midnight Office, and at Matins, at the Hours, and at the end of every service: three great prostrations [as aforesaid]. At Matins: Canon of the Mother of God with the Irmos, on 4; and in the Triodion, on 4; and to the Forerunner, on 6. Katavasia: "I shall open my mouth."*
 
-*When the Tri-ode arrives, we omit the Canon of the Mother of God, and we sing the Canon of the Forerunner with the Heirmos, on 6, and in the Triodion in its own order (see fol. 74)[^271].*
+*When the Tri-ode arrives, we omit the Canon of the Mother of God, and we sing the Canon of the Forerunner with the Irmos, on 6, and in the Triodion in its own order (see fol. 74)[^271].*
 
-*And all the rest as on Friday. At the end of every singing and Hour: 3 great prostrations, even as was aforesaid. At the Hours: Troparion and Kontakion of the Forerunner. At the Sixth Hour: Troparion of the Prophecy, and the Prophecy of the day is read. The Liturgy of Saint John Chrysostom. Beatitudes of the Forerunner, Odes 3 and 6. Prokimenon, Epistle, Alleluia, Gospel, and Communion Verse of the Forerunner.*
+*And all the rest as on Friday. At the end of every singing and Hour: 3 great prostrations, even as was aforesaid. At the Hours: Troparion and Kontakion of the Forerunner. At the Sixth Hour: Troparion of the Prophecy, and the Prophecy of the day is read. The Liturgy of Saint John Chrysostom. Beatitudes of the Forerunner, Odes 3 and 6. Prokeimenon, Epistle, Alleluia, Gospel, and Communion Verse of the Forerunner.*
 
 ## Wednesday of Cheesefare
 
@@ -88,19 +88,19 @@ Standing by Thy Cross, she that bare Thee without seed, unable to endure beholdi
 
 *Then: Psalm 50. We do not say the Canticles.*
 
-*CANON: In the Octoechos, to the Cross with the Heirmos, on 6; and in the Menaion to the Saint, on 4; and in the Triodion, on 4.*
+*CANON: In the Octoechos, to the Cross with the Irmos, on 6; and in the Menaion to the Saint, on 4; and in the Triodion, on 4.*
 
 *The second Canon to the Mother of God in the Octoechos is omitted entirely.*
 
 *In whichever Odes the Triodion is sung, it omits those same Odes in the Octoechos of the Cross.*
 
-*And we sing first the Canon to the Saint in the Menaion with the Heirmos, on 6; and in the Triodion, on 8.*
+*And we sing first the Canon to the Saint in the Menaion with the Irmos, on 6; and in the Triodion, on 8.*
 
-*And at the end, the Heirmos that is in the Triodion. But since the Tri-ode has two Heirmoi, in the Menaion also we omit those same Odes, and sing them off in the preceding Odes, omitting also there the Odes in the Octoechos of the Cross.*
+*And at the end, the Irmos that is in the Triodion. But since the Tri-ode has two Irmoi, in the Menaion also we omit those same Odes, and sing them off in the preceding Odes, omitting also there the Odes in the Octoechos of the Cross.*
 
 *Canon, Tone 4. Ode 1. The Work of Lord Andrew of Crete:*
 
-*Ode 1. Heirmos:* Sing we unto the Lord my God, Who led forth the people from the bondage of Egypt, and covered the chariots of Pharaoh and his power! (Exod. 15:1–4, 19).
+*Ode 1. Irmos:* Sing we unto the Lord my God, Who led forth the people from the bondage of Egypt, and covered the chariots of Pharaoh and his power! (Exod. 15:1–4, 19).
 
 *Troparion:* He gave Himself unto those that hunger for our instruction, overcoming the tempter, showing forth our victory, and establishing the bounds of our labor![^274] (Matt. 4:2–4).
 
@@ -112,7 +112,7 @@ Standing by Thy Cross, she that bare Thee without seed, unable to endure beholdi
 
 *Theotokion:* Unto thee do we all flee, O Virgin Mother of God, as unto a steadfast champion, moving thee unto prayer to deliver thy flock from every affliction!
 
-*Ode 3. Heirmos:* My heart is established in the Lord my God; therefore the weak are girded with strength! (1 Kings 2:1, 4 [MT 1 Sam. 2:1, 4]).
+*Ode 3. Irmos:* My heart is established in the Lord my God; therefore the weak are girded with strength! (1 Kings 2:1, 4 [MT 1 Sam. 2:1, 4]).
 
 *Troparion:* Marvelous Enoch by abstinence was translated from the earth: emulating his example, let us translate our life from corruption! (Gen. 5:24; Heb. 11:5).
 
@@ -124,7 +124,7 @@ Standing by Thy Cross, she that bare Thee without seed, unable to endure beholdi
 
 *Then the Tri-ode. Ode 3, Tone 2.*
 
-*Heirmos: Upon the rock of faith... By Joseph.*
+*Irmos: Upon the rock of faith... By Joseph.*
 
 *Troparion:* Thou didst stretch out Thy hands upon Thy Cross; Thou didst by Thy deadness slay the curse; Thou didst by Thy Passion make mankind alive: therefore we sing Thy divine Crucifixion, O Jesus, Lover of mankind, our God!
 
@@ -144,7 +144,7 @@ Standing by Thy Cross, she that bare Thee without seed, unable to endure beholdi
 
 *Theotokion:* Calm the tempest of my passions; heal the wounds of my soul; raise me up from the sleep of despondency by thy mediation and protection, O all-pure Sovereign Lady, Virgin Mother!
 
-*Another Heirmos, in the same Tone: My barren mind...*
+*Another Irmos, in the same Tone: My barren mind...*
 
 *Troparion:* When Thou, O Savior, wast willingly lifted up, all earthly creation was shaken, and the veil of the Temple was rent in twain! (Matt. 27:51).
 
@@ -160,11 +160,11 @@ Standing by Thy Cross, she that bare Thee without seed, unable to endure beholdi
 
 === LEAF p106 ===
 
-*Heirmos:* Show my barren mind to be fruitful in virtues, O good Cultivator and Planter of good things, by Thy compassion!
+*Irmos:* Show my barren mind to be fruitful in virtues, O good Cultivator and Planter of good things, by Thy compassion!
 
 *Sessional hymn, in the Menaion to the Saint. Glory... Both now... Stavrotheotokion.*
 
-*Ode 4. Heirmos:* I heard Thy report and was afraid; I considered Thy works and was amazed, O Lord! (Hab. 3:2 [LXX]).
+*Ode 4. Irmos:* I heard Thy report and was afraid; I considered Thy works and was amazed, O Lord! (Hab. 3:2 [LXX]).
 
 *Troparion:* Abraham, by virtues and hospitality, received the Trinity when the Angels came! (Gen. 18:1–8).
 
@@ -174,7 +174,7 @@ Standing by Thy Cross, she that bare Thee without seed, unable to endure beholdi
 
 *Both now... Theotokion:* O Mother without blemish, blessed and pure Virgin: pray unto Thy Son and our God for the whole world!
 
-*Ode 5. Heirmos:* Thou Who didst make light to dawn, and didst illumine the morning, and didst display the day: Glory to Thee, glory to Thee, O Jesus, Son of God!
+*Ode 5. Irmos:* Thou Who didst make light to dawn, and didst illumine the morning, and didst display the day: Glory to Thee, glory to Thee, O Jesus, Son of God!
 
 *Troparion:* Moses of old, having fasted upon Mount Sinai, was shown to be a beholder of God; and Elijah was taken up upon a fiery chariot! (Exod. 34:28; 4 Kings 2:11 [MT 2 Kings 2:11]).
 
@@ -184,11 +184,11 @@ Standing by Thy Cross, she that bare Thee without seed, unable to endure beholdi
 
 *Both now... Theotokion:* O pure Birthgiver of God, who didst bear God incorruptibly in thy womb: preserve thy flock and keep it uncondemned!
 
-*Ode 6. Heirmos:* As...
+*Ode 6. Irmos:* As...
 
 === LEAF p107 ===
 
-*Heirmos (continued):* ...Thou didst deliver the Prophet Jonah, O Christ God, so also lead me up from the depth of transgressions, and save me, O Thou Who alone lovest mankind! (Jonah 2:1–10).
+*Irmos (continued):* ...Thou didst deliver the Prophet Jonah, O Christ God, so also lead me up from the depth of transgressions, and save me, O Thou Who alone lovest mankind! (Jonah 2:1–10).
 
 *Troparia:*
 
@@ -202,7 +202,7 @@ Standing by Thy Cross, she that bare Thee without seed, unable to endure beholdi
 
 *Kontakion of the Martyrs, Tone 2:* O Thou Who from the net...[^275]
 
-*Ode 7. Heirmos:* O God of the fathers, put us not to shame, we pray Thee, O Lover of mankind; but deal with us in Thy meekness unto ages! (Dan. 3:34, 42 [LXX]).
+*Ode 7. Irmos:* O God of the fathers, put us not to shame, we pray Thee, O Lover of mankind; but deal with us in Thy meekness unto ages! (Dan. 3:34, 42 [LXX]).
 
 *Troparion:* Let us also be as that Daniel of old, who by fasting once tamed the roaring lions in the den! (Dan. 6:16–22).
 
@@ -212,7 +212,7 @@ Standing by Thy Cross, she that bare Thee without seed, unable to endure beholdi
 
 *Both now... Theotokion:* O Virgin, pure Mother, cease not to pray unto the Pre-eternal Word incarnate of thee, that our souls may be saved!
 
-*Ode 8. Heirmos:* Christ the King, Whom the captive youths confessed in the furnace, saying with a great voice: All ye works of the Lord, sing the Lord, and supreme-exalt Him unto ages! (Dan. 3:57 [LXX]).
+*Ode 8. Irmos:* Christ the King, Whom the captive youths confessed in the furnace, saying with a great voice: All ye works of the Lord, sing the Lord, and supreme-exalt Him unto ages! (Dan. 3:57 [LXX]).
 
 *Troparion:* Joseph, having fasted first, fled from mingling with the lawless woman and attained the kingdom: therefore let us also quench by fasting the inflamed darts of the enemy Belial! (Gen. 39:7–12; Eph. 6:16).
 
@@ -224,7 +224,7 @@ Standing by Thy Cross, she that bare Thee without seed, unable to endure beholdi
 
 *Both now... Theotokion:* Christ the King, Whom the Virgin Mary bore for us, and after childbirth remained a pure virgin: all ye works of the Lord, sing the Lord, and supreme-exalt Him unto ages!
 
-*Tri-ode. Another Heirmos:* Unto God, Who descended into the fiery furnace unto the Hebrew children, and turned the flame into dew: Sing, ye works, and supreme-exalt Him unto all ages! (Dan. 3:49–50, 57 [LXX]).
+*Tri-ode. Another Irmos:* Unto God, Who descended into the fiery furnace unto the Hebrew children, and turned the flame into dew: Sing, ye works, and supreme-exalt Him unto all ages! (Dan. 3:49–50, 57 [LXX]).
 
 *Troparion:* Cross-revealingly, Moses, lifting up his hands upon the mountain, conquered the enemies; but Thou, O Savior, having stretched out Thy hands upon the Cross, didst slay the all-destructive torment of Hades! (Exod. 17:11–12).
 
@@ -242,7 +242,7 @@ Standing by Thy Cross, she that bare Thee without seed, unable to endure beholdi
 
 *Theotokion:* Open unto us that knock and call upon thy mercy, O speedy refuge of men, and steadfast helper in afflictions, O Virgin, and certain protectress of those in sorrows!
 
-*Another Heirmos: In the Bush unto Moses...*
+*Another Irmos: In the Bush unto Moses...*
 
 *Troparion:* Lifted up upon the Cross, O Master of all, Thou didst raise up Adam and Eve again, and didst lead them into Paradise, O Christ the Savior, who praise Thee unto all ages!
 
@@ -260,9 +260,9 @@ Standing by Thy Cross, she that bare Thee without seed, unable to endure beholdi
 
 *We praise, we bless, we worship the Lord, singing and supreme-exalting Him unto all ages!*
 
-*Heirmos:* In the Bush unto Moses the wonder of the Virgin on Mount Sinai Who prefigured of old: Sing, bless, and supreme-exalt Him unto all ages! (Exod. 3:2).
+*Irmos:* In the Bush unto Moses the wonder of the Virgin on Mount Sinai Who prefigured of old: Sing, bless, and supreme-exalt Him unto all ages! (Exod. 3:2).
 
-*And we sing the "More honorable." Ode 9. Heirmos:* We all magnify Thy love toward mankind, O Christ our Savior, the glory of Thy servants and crown of the faithful, Who hast magnified the memory of her that bare Thee!
+*And we sing the "More honorable." Ode 9. Irmos:* We all magnify Thy love toward mankind, O Christ our Savior, the glory of Thy servants and crown of the faithful, Who hast magnified the memory of her that bare Thee!
 
 *Troparia:*
 
@@ -276,7 +276,7 @@ Standing by Thy Cross, she that bare Thee without seed, unable to endure beholdi
 
 *Theotokion:* Rejoice, all-honorable, pure boast of virginity, foundation of Angels and helper of men, joy of the world, Mary and Mother and handmaid of our God!
 
-*Then the Tri-ode. Heirmos:* Unto God the Word, Who by ineffable wisdom came to renew Adam who had fallen grievously through the food of corruption, and for our sake was ineffably incarnate of the Holy Virgin: With one mind, ye faithful, let us magnify in songs!
+*Then the Tri-ode. Irmos:* Unto God the Word, Who by ineffable wisdom came to renew Adam who had fallen grievously through the food of corruption, and for our sake was ineffably incarnate of the Holy Virgin: With one mind, ye faithful, let us magnify in songs!
 
 *Troparia:*
 

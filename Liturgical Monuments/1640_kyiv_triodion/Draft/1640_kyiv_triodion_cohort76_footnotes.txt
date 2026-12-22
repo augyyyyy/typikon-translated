@@ -15,7 +15,7 @@
 [^2292]: A critical codicological marginal gloss printed in the 1640 Kyiv Triodion explaining that seven synaxaria across the Triodion were translated from Church Slavonic into Early Modern Ruthenian (*prosta mova* / *ру́сскїй дїале́ктъ*) for pastoral comprehension, defending the vernacular idiom against accusations of liturgical impropriety (*аще и не свойствено славенску... разумъ ничтоже есть противно*).
 [^2293]: Rubric prescribing Psalm 50 without the usual poetic stichology of the Kathismata (*Не Стїхосло́вимъ*), reflecting the extended festal length of the Akathist Matins.
 [^2294]: Rule for combining canons at the Akathist Matins when celebrated in a church dedicated to a saint: 6 troparia for the patron saint and 8 troparia for the Akathist Canon.
-[^2295]: Alternative rule when celebrated in a church dedicated to the Mother of God: 4 troparia for the Menaion saint and 10 for the Akathist Canon (Heirmos repeated twice, troparia counted to 8).
+[^2295]: Alternative rule when celebrated in a church dedicated to the Mother of God: 4 troparia for the Menaion saint and 10 for the Akathist Canon (Irmos repeated twice, troparia counted to 8).
 [^2296]: The acrostic of the Akathist Canon composed by St. Joseph the Hymnographer (c. 816–886): in Greek, *Χαρᾶς δοχεῖον, σοὶ πρέπει χαίρειν μόνῃ. Ἰωσήφ* ("Receptacle of joy, it befitteth thee alone to rejoice. Joseph").
 [^2297]: Tone 4, Heirmos of Ode 1 (*Ἀνοίξω τὸ στόμα μου* / *Ѿве́рзꙋ оу҆ста̀ моѧ̀*), derived from Ps. 44:2 LXX.
 [^2298]: Gabriel's address to the Virgin as the animate Book (*Кни́гꙋ ѡ҆дꙋшевле́ннꙋю* / *βίβλον ἔμψυχον*), sealed by the Holy Spirit (cf. Isa. 29:11; Rev. 5:1).

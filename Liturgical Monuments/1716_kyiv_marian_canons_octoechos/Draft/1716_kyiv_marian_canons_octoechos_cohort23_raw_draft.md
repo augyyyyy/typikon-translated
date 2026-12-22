@@ -16,7 +16,7 @@ Thou hast given birth beyond nature unto Him Who is inseparable from the Father'
 *Sessional Hymn, Tone 8:*
 The Word of the Father came down upon earth, and a radiant Angel said unto the Theotokos: Rejoice, blessed one, who alone hast preserved the Bridal Chamber, having received the conception of the Pre-eternal God and Lord, that as God He might save the human race from deception.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Hebrew children in the furnace boldly trampled upon the flame, and changing the fire into dew, they chanted: Blessed art Thou, O Lord God, unto the ages.[^366]
 
 *Troparion:*
@@ -35,7 +35,7 @@ Behold my affliction, O Virgin, which the multitude of mine evils hath brought o
 *Theotokion:*
 The flame of the passions of my heart quench with thy dew, O Virgin, and snatch me, O Maiden, from the fearful fire, and from eternal judgment, and from demonic torment.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Bless the Creator Father, O children equal in number to the Trinity; praise God, the Word Who descended and transformed the fire into dew; and highly exalt throughout the ages the All-Holy Spirit Who gives life unto all.[^367]
 
 *Troparion:*
@@ -56,7 +56,7 @@ O full of grace, be revealed as my Helper in the distress of evils, delivering m
 *Theotokion:*
 O Most Pure Maiden, Boast of the Apostles, Glory of the Martyrs: make me a partaker of eternal glory as I cry: Bless the All-Holy Spirit unto all the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thou hast surpassed the ordinances of nature, having conceived the Creator and Lord, and hast become the door of salvation unto the world; therefore, O Theotokos, we unceasingly magnify thee.[^369]
 
 *Troparion:*

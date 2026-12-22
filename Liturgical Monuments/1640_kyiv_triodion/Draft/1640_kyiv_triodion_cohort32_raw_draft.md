@@ -14,7 +14,7 @@ Having immediately risen up, therefore, and declared unto the multitude of the p
 
 *Katavasia: "The three God-wise children worshipped not the creation rather than the Creator, but having manfully trampled down the threat of fire, they rejoiced, singing: Blessed art Thou, the all-hymned Lord and God of our fathers!"*  
 
-*Ode 8. Heirmos: "The Redeemer of all":*[^826]  
+*Ode 8. Irmos: "The Redeemer of all":*[^826]  
 *Troparion:* She who by her birthgiving filled heavenly and earthly things with joy, through her heavy carrying gives timely joy unto the mortal man, shining forth brightly in festive celebration!  
 
 *Troparion:* Let us keep the Sabbath today, O men, resting from yesterday's labors; let us find rest on the present day from what went astray,[^827] and in the present triumph of the Martyr!  
@@ -23,7 +23,7 @@ Having immediately risen up, therefore, and declared unto the multitude of the p
 
 *Troparion:* Honoring God the King with honorable foods, the honorable one abolished the defilements of the lawless empire, and in a most glorious manner of wonder-working sanctified the holy Week!  
 
-*Another Heirmos: "Out of the flame for the holy ones":*[^828]  
+*Another Irmos: "Out of the flame for the holy ones":*[^828]  
 
 === LEAF p313 ===
 *Troparion:* As thou wast delivered out of the flame by divine power, O Martyr Theodore, so even now hast thou saved us through thine own intercession from the most lawless and malicious counsel!  
@@ -38,7 +38,7 @@ Having immediately risen up, therefore, and declared unto the multitude of the p
 
 *Katavasia: "The birthgiving of the Mother of God saved the pious children in the furnace: then prefigured, but now in truth fulfilled, it moves the whole universe to sing: Praise ye the Lord, all His works, and exalt Him above all unto all ages!"*  
 
-*Ode 9. Heirmos: "Thy birthgiving was incorrupt":*[^830]  
+*Ode 9. Irmos: "Thy birthgiving was incorrupt":*[^830]  
 *Troparion:* The multitude from every quarter is comforted in the tabernacle of testimony, and having shown forth life-giving grace in the glory of all, we magnify the Martyr together with the Sovereign Lady of all!  
 
 *Troparion:* Take courage, O Church of Christ, and reign in joy; for the friends of Christ who are near Thee and surround Thee care for Thee as noble champions, unto Whom thou dost offer thanksgiving!  
@@ -50,7 +50,7 @@ Having immediately risen up, therefore, and declared unto the multitude of the p
 === LEAF p314 ===
 *Theotokion:* Bearing thee as a divine seal in hymns, a sealed Book of God, and gathering praises unto thee, O Virgin, in like manner I greatly glorify thy Martyr!  
 
-*Another Heirmos: "It is not possible for men to behold God":*[^831]  
+*Another Irmos: "It is not possible for men to behold God":*[^831]  
 *Troparion:* Rightly hast thou appeared as a most glorious champion and mighty defense unto those who now honor thy venerable and eternal memory, and the achievements of thy sufferings, and the divine defense which came upon us!  
 
 *Troparion:* Thy wonder, O all-blessed Theodore, perfected by holy rains, is carried forth unto the whole world, O blessed one: therefore, gathering year by year, we send up glory unto Christ Who glorified thee!  

@@ -8,7 +8,7 @@
 *Theotokion:* Thou wast shown forth as the only Virgin even after childbirth: for thou didst bear the Creator incarnate for the world; therefore, "Rejoice!" we all cry unto thee.
 
 *Other Canon, to the Most Holy Mother of God.*
-*Tone 7. Ode 1. Heirmos:*
+*Tone 7. Ode 1. Irmos:*
 *By Thy nod to the earthly:*
 *Refrain: Most Holy Lady Mother of God, save us.*
 *Troparion 1:* O Virgin who didst bear an abyss of tender-heartedness, illumine my soul with thy light-bearing radiance, that I may worthily sing of the abyss of thy wonders.
@@ -19,7 +19,7 @@
 
 *Katavasia: I will open my mouth:*
 
-*Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee.
+*Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee.
 
 *Troparion 1:* Having ascended upon the Tree, Thou of Thine own will didst suffer for our sake, O tender-hearted Savior: and Thou didst endure the wound that mediates reconciliation and salvation for the faithful, whereby we all, O Merciful One, have been reconciled unto Thy Father.
 
@@ -28,7 +28,7 @@
 *Theotokion:* By the supplications of Thy Mother who knew not man, grant peace unto the world, O Savior, and grant victory unto the Emperor (Name) over barbarian enemies; and vouchsafe those who glorify Thee partakers of Thine ineffable glory.
 
 === LEAF p762 ===
-*Canon of the Cross and Resurrection. Ode 3. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 3. Irmos:*
 O Thou Who didst establish the heavens by Thy word, and didst strengthen the foundation of the earth: establish my mind in Thy will, O Lover of mankind.
 
 *Troparion 1:* O Thou Who didst endure passions upon the Cross, and didst open Paradise unto the thief, as Benefactor and God: establish my mind in Thy will, O only Lover of mankind.
@@ -37,7 +37,7 @@ O Thou Who didst establish the heavens by Thy word, and didst strengthen the fou
 
 *Theotokion:* O Mary, Virgin Mother, who didst seedlessly conceive God, and didst deliver Eve from the curse: pray God Who was incarnate of thee, to save thy flock.
 
-*Canon to the Mother of God. Ode 3. Heirmos:*
+*Canon to the Mother of God. Ode 3. Irmos:*
 *In the beginning the heavens:*
 
 *Troparion 1:* The serpent crawling out of Eden, having deceived me with the desire for deification, cast me down unto the earth; but He Who is merciful and tender-hearted by nature, having had compassion, made me divine, having made His abode in thy womb, and become like unto me, O Mother-Virgin.
@@ -46,7 +46,7 @@ O Thou Who didst establish the heavens by Thy word, and didst strengthen the fou
 
 *Troparion 3:* Thou didst bear eternal Life, and Light, and Peace for us, O Virgin Parent of God, assuaging the ancient warfare of men against the Father and God, through faith and the confession of grace.
 
-*Ode 4. Heirmos:* Leaving not the Father's bosom, and having descended to earth, O Christ God: I have heard the mystery of Thy dispensation, and I have glorified Thee, O only Lover of mankind.
+*Ode 4. Irmos:* Leaving not the Father's bosom, and having descended to earth, O Christ God: I have heard the mystery of Thy dispensation, and I have glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* Giving His back unto wounds, He Who was incarnate of the Virgin—when the servant had sinned, the innocent Master was beaten, loosing my transgressions.
 
@@ -57,7 +57,7 @@ O Thou Who didst establish the heavens by Thy word, and didst strengthen the fou
 === LEAF p763 ===
 ...haven, O All-blameless One, of His glorious will.
 
-*Canon of the Cross and Resurrection. Ode 4. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 4. Irmos:*
 Beholding Thy coming in the last times, O Christ, the Prophet cried aloud: I have heard Thy power, O Lord, that Thou art come to save all Thine anointed ones.
 
 *Troparion 1:* Knowing not sin, yet for its sake having become, O Lord, what Thou wast not, Thou art fashioned, taking what is foreign, that Thou mightest save the world, and having deceived the tormentor, mightest slay him.
@@ -66,7 +66,7 @@ Beholding Thy coming in the last times, O Christ, the Prophet cried aloud: I hav
 
 *Theotokion:* Born of the Virgin, Thou diest, and dost make alive Adam who had strayed in thought; for death was afraid of Thy power, that Thou art come to save all Thine anointed ones.
 
-*Canon to the Mother of God. Ode 4. Heirmos:*
+*Canon to the Mother of God. Ode 4. Irmos:*
 *Leaving not the Father's bosom:*
 
 *Troparion 1:* Shown forth unto God before creation as all-elect and fair in radiant brightness, O All-lauded One: by thy outpouring of light enlighten those who hymn thee.
@@ -75,7 +75,7 @@ Beholding Thy coming in the last times, O Christ, the Prophet cried aloud: I hav
 
 *Troparion 3:* Rational nature ministers sacerdotally unto Him Who shone forth from thee, O All-lauded One: having now learned the ineffable mystery of thy childbirth, O most blessed one.
 
-*Ode 5. Heirmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
+*Ode 5. Irmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
 
 *Troparion 1:* For the sake of Thy servants Thou art sold, O Christ, and Thou endurest a blow upon the cheek, mediating freedom unto those who sing unto Thee: Early at dawn I rise unto Thee, and hymn Thy Divinity.
 
@@ -84,7 +84,7 @@ Beholding Thy coming in the last times, O Christ, the Prophet cried aloud: I hav
 *Theotokion:* Thou didst bear God, O pure Mother, incarnate of thee in a God-befitting manner, O All-lauded One: for thou knewest not male seed, but givest birth from the Holy Spirit.
 
 === LEAF p764 ===
-*Canon of the Cross and Resurrection. Ode 5. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 5. Irmos:*
 O Lord my God, rising early at dawn from the night unto Thee, I pray: Grant me remission of my transgressions, and direct my ways unto the light of Thy commandments, I pray.
 
 *Troparion 1:* When Thou wast numbered with the lawless, and wast lifted up upon Golgotha, the luminaries hid themselves, and the earth was shaken, and the temple veil was rent in twain, making manifest the falling away of the Jews.
@@ -93,7 +93,7 @@ O Lord my God, rising early at dawn from the night unto Thee, I pray: Grant me r
 
 *Theotokion:* O Mother of the King and God, all-lauded Mother of God, unto those who ever praise thee with songs in faith and love, send down the cleansing of transgressions by thy supplications.
 
-*Canon to the Mother of God. Ode 5. Heirmos:*
+*Canon to the Mother of God. Ode 5. Irmos:*
 *Night without light is unto the unbelieving:*
 
 *Troparion 1:* Jacob, beholding a ladder established on high, learned the image of thy virginity; for through thee God had communion with men, O all-pure Sovereign Lady.
@@ -104,7 +104,7 @@ O Lord my God, rising early at dawn from the night unto Thee, I pray: Grant me r
 
 *Troparion 3:* Finding thee alone as a lily in the midst of thorns, O Virgin, shining with the brightness of purity and with the light of virginity, O All-blameless One, the Bridegroom received thee as His bride.
 
-*Ode 6. Heirmos:* Sailing in the surge of worldly cares, engulfed with my ship by sins, and cast forth unto the soul-corrupting beast, as Jonah, O Christ, I cry aloud unto Thee: From the deadly depth lead me up.
+*Ode 6. Irmos:* Sailing in the surge of worldly cares, engulfed with my ship by sins, and cast forth unto the soul-corrupting beast, as Jonah, O Christ, I cry aloud unto Thee: From the deadly depth lead me up.
 
 *Troparion 1:* The souls shut up in hades, and the remnants of the righteous, remembered Thee, and prayed for salvation from Thee, which Thou, O Christ, didst grant by the Cross unto those in the nether regions, having come as Thou art tender-hearted.
 
@@ -115,7 +115,7 @@ O Lord my God, rising early at dawn from the night unto Thee, I pray: Grant me r
 === LEAF p765 ===
 ...who among men is able to recount? For God the Word, being ineffably united unto thee, became flesh from thee.
 
-*Canon of the Cross and Resurrection. Ode 6. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 6. Irmos:*
 I cried unto Thee, O Lord, in my affliction; and Thou hast led up my life, O Plenteous in mercy.
 
 *Troparion 1:* The Master, being crucified, shook all the earth, and as Good He healed its grievous shatterings.
@@ -124,7 +124,7 @@ I cried unto Thee, O Lord, in my affliction; and Thou hast led up my life, O Ple
 
 *Theotokion:* O all-pure Sovereign Lady, sure Hope: preserve those who love and hymn thee as the true Mother of God.
 
-*Canon to the Mother of God. Ode 6. Heirmos:*
+*Canon to the Mother of God. Ode 6. Irmos:*
 *Sailing in the surge of worldly cares:*
 
 *Troparion 1:* The figures of the Law and the prophetic proclamations clearly foretold thee, who wast to bear the Benefactor of all creation, O Pure One, Who in sundry times and divers manners hath done good unto those who faithfully hymn thee.
@@ -142,7 +142,7 @@ No longer shall the dominion of death be able to hold men fast; for Christ desce
 The nethermost depths below trembled this day, hades and death, before One of the Trinity; the earth was shaken, and the gatekeepers of hades seeing Thee were terrified; and all creation rejoicing with the Prophets sings unto Thee a song of victory, unto our Redeemer and God, Who hath now destroyed the power of death. Let us exclaim and cry aloud unto Adam, and unto those descended from Adam: The Tree hath brought him back again; come forth, ye faithful, into the resurrection!
 
 === LEAF p766 ===
-*Ode 7. Heirmos:* Of old the Children showed forth the fiery furnace as dropping dew, singing unto the one God and saying: The supremely exalted and supremely glorified God of our fathers.
+*Ode 7. Irmos:* Of old the Children showed forth the fiery furnace as dropping dew, singing unto the one God and saying: The supremely exalted and supremely glorified God of our fathers.
 
 *Troparion 1:* By a tree was Adam put to death, having of his own will wrought disobedience; but by the obedience of Christ he is renewed again: for for my sake is the supremely glorified Son of God crucified.
 
@@ -150,7 +150,7 @@ The nethermost depths below trembled this day, hades and death, before One of th
 
 *Theotokion:* Rejoice, daughter of corrupt Adam! Rejoice, only Bride of God! Rejoice, through whom corruption was driven out, who didst bear God: Whom pray, O Pure One, that we all may be saved.
 
-*Canon of the Cross and Resurrection. Ode 7. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 7. Irmos:*
 Cast into the fiery furnace, the venerable Children turned the fire into dew, crying aloud thus with singing: Blessed art Thou, O Lord God of our fathers.
 
 *Troparion 1:* Having blunted the sting of sin upon the Tree of the Cross, and destroyed the handwriting of Adam's transgression by the spear of Thy side...
@@ -161,7 +161,7 @@ Cast into the fiery furnace, the venerable Children turned the fire into dew, cr
 
 *Triadikon:* In orthodox manner we theologically confess the undivided Nature: God the Father unoriginate, the Word of equal authority, and the Spirit, crying: Blessed art Thou, O consubstantial Trinity.
 
-*Canon to the Mother of God. Ode 7. Heirmos:*
+*Canon to the Mother of God. Ode 7. Irmos:*
 *Of old the Children showed forth the fiery furnace:*
 
 *Troparion 1:* Having thee as a vesture variously adorned and gilded, thy Creator and Lord loved thee, O Virgin: the supremely exalted and supremely glorified God of our fathers.
@@ -173,7 +173,7 @@ Cast into the fiery furnace, the venerable Children turned the fire into dew, cr
 === LEAF p767 ===
 ...aloud: The supremely exalted and supremely glorified God of our fathers.
 
-*Ode 8. Heirmos:* The bush unconsumed by fire that had communion on Sinai revealed God unto Moses slow of speech and stammering; and zeal for God showed forth the three invincible Children as singers in the fire: All ye works of the Lord, sing the Lord, and supremely exalt Him unto all ages.
+*Ode 8. Irmos:* The bush unconsumed by fire that had communion on Sinai revealed God unto Moses slow of speech and stammering; and zeal for God showed forth the three invincible Children as singers in the fire: All ye works of the Lord, sing the Lord, and supremely exalt Him unto all ages.
 
 *Troparion 1:* The all-pure noetic Lamb, being slain for the world, brought an end unto the sacrifices offered according to the Law, cleansing it from transgressions as God, who ever cry aloud: All ye works of the Lord, sing the Lord, and supremely exalt Him unto all ages.
 
@@ -181,7 +181,7 @@ Cast into the fiery furnace, the venerable Children turned the fire into dew, cr
 
 *Theotokion:* Thy pure and all-blameless state, O Virgin, cleansed the foul and abominable uncleanness of the world; and thou wast the cause of our reconciliation unto God, O Most Pure One: therefore, O Virgin, we bless thee and supremely exalt thee unto all ages.
 
-*Canon of the Cross and Resurrection. Ode 8. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 8. Irmos:*
 Him Who alone is the unoriginate King of glory, Whom the heavenly Powers bless, and the ranks of the Angels tremble before: ye priests, sing; ye people, supremely exalt Him unto all ages.
 
 *Troparion 1:* Him Who endured passions of His own will, and was nailed unto the Cross by His own volition, and destroyed the powers of hades: ye priests, sing; ye people, supremely exalt Him unto all ages.
@@ -190,7 +190,7 @@ Him Who alone is the unoriginate King of glory, Whom the heavenly Powers bless, 
 
 *Theotokion:* The one tender-hearted, pre-eternal Word, born of the Virgin in the last times, and Who loosed the ancient curse: ye priests, sing; ye people, supremely exalt Him unto all ages.
 
-*Canon to the Mother of God. Ode 8. Heirmos:*
+*Canon to the Mother of God. Ode 8. Irmos:*
 *The bush unconsumed by fire that had communion on Sinai:*
 
 *Troparion 1:* With the light of thy childbirth thou hast marvelously enlightened the universe, O Foster-mother of God: for in truth thou bearest God in thine arms, Who enlightens the faithful that ever cry aloud: All ye works of the Lord, sing the Lord,...
@@ -204,7 +204,7 @@ Him Who alone is the unoriginate King of glory, Whom the heavenly Powers bless, 
 
 *Canticle of the Mother of God: My soul doth magnify the Lord: with the refrain: More honorable than the Cherubim:*
 
-*Ode 9. Heirmos:* Mother who knewest not man, O Virgin Mother of God, who didst bear without experience of corruption, and didst lend flesh unto the Word, the Artificer of all, receptacle of the Uncontainable, dwelling-place of Thine uncontainable Creator: thee do we magnify.
+*Ode 9. Irmos:* Mother who knewest not man, O Virgin Mother of God, who didst bear without experience of corruption, and didst lend flesh unto the Word, the Artificer of all, receptacle of the Uncontainable, dwelling-place of Thine uncontainable Creator: thee do we magnify.
 
 *Troparion 1:* Ye who ascribe suffering unto the Divinity, be muzzled, all ye alien-minded! For the Lord of glory was crucified in the flesh, but was not crucified according to the Divine nature, as we magnify the One in two natures.
 
@@ -212,7 +212,7 @@ Him Who alone is the unoriginate King of glory, Whom the heavenly Powers bless, 
 
 *Triadikon:* Venerating not a Trinity of Godheads, but of Hypostases, neither a unity of Persons, but of Godhead: we cut down those who divide It, and we confound those who dare to confuse It, Whom we magnify.
 
-*Canon of the Cross and Resurrection. Ode 9. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 9. Irmos:*
 Mother of God and Virgin, who gavest birth and yet remainest virgin: this is not a work of nature, but of God's condescension; therefore, as her who alone was accounted worthy of God's wonders, we magnify thee ever.
 
 *Troparion 1:* Light from Light, the radiance of the Father's glory shining timelessly, Christ shone forth as in darkness upon human life, and drove away the pursuing darkness: Whom we the faithful unceasingly magnify.
@@ -224,7 +224,7 @@ Mother of God and Virgin, who gavest birth and yet remainest virgin: this is not
 
 *Theotokion:* "I know no other God besides Thee," the Church cries unto Thee: "Thou Who didst choose me from among the unbelieving nations as Thy bride, grant salvation unto the faithful, O Word, through the prayers of her who bare Thee, as Thou art tender-hearted."
 
-*Canon to the Mother of God. Ode 9. The same Heirmos.*
+*Canon to the Mother of God. Ode 9. The same Irmos.*
 
 *Troparion 1:* Thou wast shown forth as the mediatress of eternal joy and gladness for us, O Ever-Virgin Maiden: having borne the Redeemer, Who in truth and in divine spirit delivers those who honor Him as God.
 

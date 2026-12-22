@@ -6,8 +6,8 @@
 
 *Canon of the Feast.*  
 *The composition of Stephen.*  
-*The Heirmos twice, and the troparia to 4, Tone 2.*  
-*Ode 1. Heirmos:*  
+*The Irmos twice, and the troparia to 4, Tone 2.*  
+*Ode 1. Irmos:*  
 Come, O ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He brought forth from the bondage of Egypt, for He hath been glorified.
 
 *Troparion:*  
@@ -17,7 +17,7 @@ Bearing the image of the future age, the octave of days is illumined and sanctif
 Christ accepts circumcision on the eighth day from His Nativity, and today He folds up the shadow, causing the light of the new grace to shine forth.
 
 *Another Canon of the Saint, to 8. The composition of John of Damascus.*  
-*Tone and Heirmos the same.*  
+*Tone and Irmos the same.*  
 *Troparion:*  
 Thy voice was fitting, O Basil, for those who desire to begin thy praises; but receiving our supplication, O father, grant us grace unstintingly.
 
@@ -36,9 +36,9 @@ Having become an initiate of ineffable mysteries, O Basil, thou didst mystically
 *Theotokion:*  
 Who can worthily recount thy conception which is beyond word? For thou, O all-pure one, didst give birth in the flesh unto God, Who hath appeared unto us as Savior and Lord.
 
-*Katavasia, the first choir sings the Heirmos:*  
+*Katavasia, the first choir sings the Irmos:*  
 He uncovered the bottom of the deep, and on dry land leads His own; therein covering the adversaries, the Lord strong in battle, for He hath been glorified.  
-*The other choir, Heirmos:*  
+*The other choir, Irmos:*  
 Israel passes through the surging storm of the sea, which straightway appeared as dry land; but the dark deep, a watery grave, completely covered the captains of Egypt...
 
 === LEAF p12 ===
@@ -47,7 +47,7 @@ Israel passes through the surging storm of the sea, which straightway appeared a
 
 ...completely covered the captains of Egypt by the mighty power of the Master's right hand.
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who sing unto Thee.
 
 *Troparion:*  
@@ -91,7 +91,7 @@ Having learned the words of wisdom, and laid aside the writing of the Law, thou 
 *Glory, and both now, of the Feast, Tone 4, Podoben: "Thou hast appeared today" (Ꙗ҆ви́лся є҆сѝ дне́сь):*  
 As Thou art an abyss of love for mankind, Thou didst clothe Thyself, O Master, in the form of a servant, and wast circumcised in the flesh, granting Thy great mercy unto all men.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 I have heard, O Lord, the report of Thy dispensation, and I glorified Thee, O Thou Who alone art the Lover of mankind.
 
 *Troparion:*  
@@ -121,7 +121,7 @@ I have heard, O Lord, Thy voice which Thou didst utter, the voice of one crying 
 *The other choir:*  
 Cleansed by the fire of mystical contemplation, the prophet sings the renewal of mankind; he lifts up his voice, clapping in the Spirit, revealing the incarnation of the ineffable Word, by Whom the dominions of the mighty have been shattered.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 O Lord, Giver of light and Maker of the ages, guide us in the light of Thy commandments; for other than Thee we know no other God...
 
 
@@ -158,7 +158,7 @@ Jesus, the Prince of Life, comes to loose the condemnation of Adam the first-for
 *The other choir:*  
 Washed by the Spirit's cleansing from the poison of the dark and polluted enemy, we have anchored at a new, unerring path that leads to inaccessible joy, accessible only unto those with whom God is reconciled.
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 A vast abyss of sins encompasses me, and imitating the prophet I cry unto Thee: Bring me up from corruption, O Lord![^29]
 
 *Troparion:*  
@@ -200,7 +200,7 @@ Thou wast shown as an unshakable foundation of the Church, distributing an invio
 *Ikos:*  
 A cup of chastity, the mouth of wisdom, and the pedestal of teachings, Basil the Great, mentally shines upon all. Come therefore, and let us stand in the house of God, fervently gazing upon him, adorned by his wonders, enlightened as by a ray of his life, refreshed by the pure Spirit, imitating his faith, warmth, and humility, whereby he was shown to be a house of God's nature; crying unto him, let us sing: O heaven-revealed, venerable Basil!
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 At the golden image served in the plain of Dura, Thy three youths disregarded the ungodly decree; but cast into the midst of the fire, being bedewed they sang: Blessed art Thou, O God of our fathers![^33]
 
 *Troparion:*  
@@ -239,7 +239,7 @@ The young men of piety who partook of the fiery furnace, a whistling wind of dew
 *The other choir:*  
 He Who quenched the high furnace flame that held the pious youths, burned the heads of the dragons with the stream, and washes away all the intolerable gloom of sin with the dew of the Spirit.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 God the Word, Who by ineffable wisdom established all things, and brought them from non-existence into being: bless as the Lord, ye works, and exalt Him...
 
 
@@ -278,9 +278,9 @@ Creation is known to be free, and those who were formerly darkened are now sons 
 
 *At Ode 9 we do not sing "More honorable," but we sing the Refrains of the Circumcision:*  
 *Magnify, O my soul, the Lord Who was circumcised in the flesh according to the Law.*  
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 He Who before the sun was shone forth as God the Illuminator, Who came unto us bodily from a virginal womb, having ineffably become incarnate: O blessed all-pure one, thee, O Birthgiver of God, do we magnify.  
-*Then the second choir sings the same Refrain and Heirmos.*  
+*Then the second choir sings the same Refrain and Irmos.*  
 *The remaining three we sing as refrains to the troparia:*  
 *Magnify, O my soul, Him Who on the eighth day receives circumcision. (Twice)*  
 *Today the Master is circumcised in the flesh as an infant, fulfilling the Law. (Once)*  
@@ -319,13 +319,13 @@ Thou wast counted worthy of the seat of the Apostles, the choir of Christ's pass
 *Theotokion:*  
 The only Lord, Who covers His upper chambers with waters, Who bounds the sea and dries up the deeps,[^37] having received flesh from thee, O pure one, hastens from Bethlehem to the Jordan to be baptized in the flesh.
 
-*Then both choirs coming together sing the first Refrain of the Feast and the Heirmos:*  
+*Then both choirs coming together sing the first Refrain of the Feast and the Irmos:*  
 *First Refrain:* Magnify, O my soul, the Lord Who was circumcised in the flesh according to the Law.  
-*Heirmos:*  
+*Irmos:*  
 Every tongue is at a loss to praise thee worthily, and even an intellect beyond the world is dazed to sing unto thee, O Birthgiver of God; nevertheless, as thou art good, accept our faith, for thou knowest our divine longing: for thou art the protectress of Christians; thee do we magnify.  
 *Then Refrain:*  
 *Refrain:* Magnify, O my soul, the Virgin, the most pure Birthgiver of God, more honorable than the heavenly hosts.  
-*And the Heirmos:*  
+*And the Irmos:*  
 O marvels of thy birthgiving that are beyond understanding! O all-pure Bride, blessed Mother...
 
 === LEAF p19 ===

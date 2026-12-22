@@ -54,9 +54,9 @@ When the pure Lady beheld Thee hanging upon the Cross, weeping maternally, she c
 
 *Troparion, Tone 4:* Arch-strategist of the heavenly hosts, we the unworthy do ever entreat thee, that by thy prayers thou mayest surround us with the shelter of the wings of thine immaterial glory, preserving us who fall down diligently and cry aloud: Deliver us from perils, as leader of the ranks of the hosts on high!
 
-*At Matins, one canon from the Octoechos, with the heirmos to 4; and of the Archangel to 6. A Work of Joseph, whereof the acrostic is: "Gabriel the all-honorable I praise."[^330] Tone 4.*
+*At Matins, one canon from the Octoechos, with the irmos to 4; and of the Archangel to 6. A Work of Joseph, whereof the acrostic is: "Gabriel the all-honorable I praise."[^330] Tone 4.*
 
-*Ode 1. Heirmos:* I shall open my mouth, and it will be filled with the Spirit, and I shall utter a word unto the Queen and Mother, and I shall appear brightly celebrating, and sing rejoicing of her wonders.
+*Ode 1. Irmos:* I shall open my mouth, and it will be filled with the Spirit, and I shall utter a word unto the Queen and Mother, and I shall appear brightly celebrating, and sing rejoicing of her wonders.
 
 *Troparion 1:* Being of light, through immaterial partakings of the divine and immaterial light, I pray thee, O archangel of the Lord: enlighten my mind by thy prayers, that I may hymn thee.
 
@@ -66,7 +66,7 @@ When the pure Lady beheld Thee hanging upon the Cross, weeping maternally, she c
 
 *Theotokion:* When Gabriel beheld thee pure and all-undefiled, he brightly cried aloud to thee, O Lady: "Rejoice, O unwedded one, salvation of men, praise of angels, and veneration!"
 
-*Another Canon, of the Venerable Father, to 4. Tone 2. Ode 1. Heirmos:* Of old, the overwhelmingly armed power laid Pharaoh's whole army in the deep; and the Word incarnate hath blotted out all-wicked sin, the most glorified Lord, for gloriously is He glorified.
+*Another Canon, of the Venerable Father, to 4. Tone 2. Ode 1. Irmos:* Of old, the overwhelmingly armed power laid Pharaoh's whole army in the deep; and the Word incarnate hath blotted out all-wicked sin, the most glorified Lord, for gloriously is He glorified.
 
 *Troparion 1:* Bringing to thee, O most blessed one, the debt of thy teaching, we extend recompense, weaving a crown of praises; but do thou show thyself merciful, O exceedingly rich one, by thy
 
@@ -83,7 +83,7 @@ When the pure Lady beheld Thee hanging upon the Cross, weeping maternally, she c
 
 *Theotokion:* Thou wast revealed, O pure one, higher than all creatures visible and invisible, O all-undefiled; for thou didst give birth to the Creator, as He was well-pleased to become incarnate in thy womb. Whom entreat with boldness to save those who hymn thee.
 
-*Canon of the Archangel, Ode 3. Heirmos:* Establish thy hymnographers, O Birthgiver of God, living and bountiful fountain, who have formed a spiritual choir, and in thy divine glory account them worthy of crowns of glory.
+*Canon of the Archangel, Ode 3. Irmos:* Establish thy hymnographers, O Birthgiver of God, living and bountiful fountain, who have formed a spiritual choir, and in thy divine glory account them worthy of crowns of glory.
 
 *Troparion 1:* By partaking of the immaterial light, being truly immaterial, O Gabriel, immaterially enlightened, thou wast seen as a second light, ever enlightening material men who hymn thee.
 
@@ -93,7 +93,7 @@ When the pure Lady beheld Thee hanging upon the Cross, weeping maternally, she c
 
 *Theotokion:* Telling the mystery hidden of old, of old Gabriel cried aloud unto thee, O Maiden: "Rejoice, O palace of God, wherein having dwelt, as merciful He hath deified all men!"
 
-*Another Canon [of the Venerable Father], Ode 3. Heirmos:* The wilderness hath blossomed like a lily, O Lord, the barren church of the nations, by Thy coming, wherein my heart hath been established.
+*Another Canon [of the Venerable Father], Ode 3. Irmos:* The wilderness hath blossomed like a lily, O Lord, the barren church of the nations, by Thy coming, wherein my heart hath been established.
 
 *Troparion 1:* Thy life shone forth, O God-bearing Stephen, all-brightly like the sun in the world, and enlightened those who come unto thee with faith and love.
 
@@ -125,7 +125,7 @@ As an uncultivated vine, O Virgin, thou didst sprout the fairest Cluster, pourin
 
 Thy unwedded pure Mother, O Christ, seeing Thee dead hanging upon the Cross, weeping maternally, said: "What hath the Jewish lawless and ungrateful assembly rendered unto Thee, which enjoyed Thy many and great gifts, O my Son? I hymn Thy divine condescension."
 
-*Canon of the Archangel, Ode 4. Heirmos:* Perceiving the unsearchable divine counsel of Thine incarnation from the Virgin, O Thou Most High, the Prophet Habakkuk cried aloud: "Glory to Thy power, O Lord!"
+*Canon of the Archangel, Ode 4. Irmos:* Perceiving the unsearchable divine counsel of Thine incarnation from the Virgin, O Thou Most High, the Prophet Habakkuk cried aloud: "Glory to Thy power, O Lord!"
 
 *Troparion 1:* Thou didst grow radiant by partaking of the Source of Godhead of old, O Gabriel worthy of marvel, enlightening the Prophet Daniel, and expounding the vision of things uncomprehended
 
@@ -139,7 +139,7 @@ Thy unwedded pure Mother, O Christ, seeing Thee dead hanging upon the Cross, wee
 
 *Theotokion:* Perceiving thee by the Spirit wholly pre-purified, O all-undefiled, Gabriel cried aloud unto thee effectively: "Rejoice, deliverance from the curse and restoration of the forefathers!"
 
-*Another Canon [of the Venerable Father], Ode 4. Heirmos:* Thou didst come from the Virgin, neither an intercessor nor an angel, but Thyself incarnate, O Lord, and hast saved me, whole man. Therefore I cry unto Thee: "Glory to Thy power, O Lord!"
+*Another Canon [of the Venerable Father], Ode 4. Irmos:* Thou didst come from the Virgin, neither an intercessor nor an angel, but Thyself incarnate, O Lord, and hast saved me, whole man. Therefore I cry unto Thee: "Glory to Thy power, O Lord!"
 
 *Troparion 1:* Thou, O Stephen, wast a crown of monastics, set about with virtues as with precious stones; for thou wast revealed, O blessed one, truly as a God-gladdened adornment.
 
@@ -149,7 +149,7 @@ Thy unwedded pure Mother, O Christ, seeing Thee dead hanging upon the Cross, wee
 
 *Theotokion:* Eve brought unto me the fruit of deadening; but thou, O all-pure one, having given birth to the hypostatic Life, hast set it right again. Therefore I cry unto thee: "Rejoice ever, O Virgin!"
 
-*Canon of the Archangel, Ode 5. Heirmos:* All things were amazed at thy divine glory; for thou, O unwedded Virgin, didst hold in thy womb God Who is over all, and didst give birth to the timeless Son, bestowing peace upon all who hymn thee.
+*Canon of the Archangel, Ode 5. Irmos:* All things were amazed at thy divine glory; for thou, O unwedded Virgin, didst hold in thy womb God Who is over all, and didst give birth to the timeless Son, bestowing peace upon all who hymn thee.
 
 *Troparion 1:* Enlightened by partaking of the First Mind, thou wast seen as a second light, crying with the countless ranks of angels: "Holy is the Father, the All-Doer; the Son, co-beginningless; and the Spirit, enthroned together!"
 
@@ -164,7 +164,7 @@ Thy unwedded pure Mother, O Christ, seeing Thee dead hanging upon the Cross, wee
 
 *Theotokion (continued):* Being a temple of radiance, O all-undefiled one, at the voice of Gabriel the archangel thou didst give birth to the All-Holy God Who rests in the saints, Who sanctifies all and delivers from grievous things.
 
-*Another Canon [of the Venerable Father], Ode 5. Heirmos:* Thou hast become a mediator between God and men, O Christ God; for through Thee, O Master, we have access from the night of ignorance unto Thy Father, the Source of Light.[^333]
+*Another Canon [of the Venerable Father], Ode 5. Irmos:* Thou hast become a mediator between God and men, O Christ God; for through Thee, O Master, we have access from the night of ignorance unto Thy Father, the Source of Light.[^333]
 
 *Troparion 1:* By desire for dispassion thou didst quench the rushes of passions, O God-bearing Stephen; and by contemplation and action thou didst enlighten the disposition of thy soul, O father.
 
@@ -174,7 +174,7 @@ Thy unwedded pure Mother, O Christ, seeing Thee dead hanging upon the Cross, wee
 
 *Theotokion:* Behold, in thy womb, O all-pure Birthgiver of God, thou didst have Christ God beyond word, even as Isaiah proclaimed; above nature, O Birthgiver of God, hast thou given birth to Him.
 
-*Canon of the Archangel, Ode 6. Heirmos:* Celebrating this divine and all-honorable feast of the Mother of God, come, ye divinely-wise, let us clap our hands and glorify God Who was born of her.
+*Canon of the Archangel, Ode 6. Irmos:* Celebrating this divine and all-honorable feast of the Mother of God, come, ye divinely-wise, let us clap our hands and glorify God Who was born of her.
 
 *Troparion 1:* Earthly tongues cannot honor thee, the radiant and clear mind, most brightly enlightened, above mind and word, by divine splendors.
 
@@ -184,7 +184,7 @@ Thy unwedded pure Mother, O Christ, seeing Thee dead hanging upon the Cross, wee
 
 *Theotokion:* Thou wast obedient, O pure one, unto the voice of Gabriel's divine words, and in the flesh didst give birth to the Pre-beginningless Word, Who hath delivered the world from irrationality.
 
-*Another Canon [of the Venerable Father], Ode 6. Heirmos:* Wallowing in the abyss of sins, I call upon the unsearchable abyss of Thy tender mercy: lead me up from corruption, O God!
+*Another Canon [of the Venerable Father], Ode 6. Irmos:* Wallowing in the abyss of sins, I call upon the unsearchable abyss of Thy tender mercy: lead me up from corruption, O God!
 
 *Troparion 1:* A most bright beacon unto the universe wast thou revealed, O father Stephen, enlightening by the brightness of thy words those who flee unto thee with faith and love.
 
@@ -202,7 +202,7 @@ Arch-strategist of God, minister of divine glory, leader of angels, and guide of
 
 *Ikos:* Thou hast said, O Lover of mankind, in Thy Scriptures, that a multitude of angels in heaven rejoice over one man that repents, O immortal One.[^334] Therefore we who are in iniquities, O only sinless Knower of hearts, ever dare to entreat Thee as tenderhearted, to have compassion, and to send down compunction upon us unworthy ones, O Master, granting us forgiveness; for on behalf of us all, the arch-strategist of the bodiless hosts prays unto Thee.
 
-*Canon of the Archangel, Ode 7. Heirmos:* The divinely-wise ones worshipped not the creature rather than the Creator, but valiantly trampling down the threat of fire, they rejoiced, singing: "O all-hymned Lord and God of our fathers, blessed art Thou!"
+*Canon of the Archangel, Ode 7. Irmos:* The divinely-wise ones worshipped not the creature rather than the Creator, but valiantly trampling down the threat of fire, they rejoiced, singing: "O all-hymned Lord and God of our fathers, blessed art Thou!"
 
 *Troparion 1:* Gloriously didst thou announce the birth of John of old unto Zechariah within the divine temple, as he stood and sang unto the Redeemer and God: "O all-hymned Lord and God of our fathers, blessed art Thou!"
 
@@ -212,11 +212,11 @@ Arch-strategist of God, minister of divine glory, leader of angels, and guide of
 
 *Theotokion:* Gabriel the arch-strategist was sent, announcing joy unto thee, O Virgin, pure Mother; through whom grief ceased, and the curse truly became unfruitful, and blessing blossomed forth for the faithful unto the ages.
 
-*Another Canon [of the Venerable Father], Ode 7. Heirmos:* The God-opposing command of the lawless tyrant
+*Another Canon [of the Venerable Father], Ode 7. Irmos:* The God-opposing command of the lawless tyrant
 
 === LEAF p129 ===
 
-*Heirmos 7 (continued):* raised up a high flame; but Christ spread out spiritual dew unto the pious children, He Who is blessed and supremely glorified.
+*Irmos 7 (continued):* raised up a high flame; but Christ spread out spiritual dew unto the pious children, He Who is blessed and supremely glorified.
 
 *Troparion 1:* The words of thy teachings, O venerable one, are sweet-smelling, shining with the grace of the Spirit; for thou didst honor one Godhead in three Persons; and singing the incarnation of the Word, thou makest us fragrant, O exceedingly rich one.
 
@@ -226,7 +226,7 @@ Arch-strategist of God, minister of divine glory, leader of angels, and guide of
 
 *Theotokion:* Guiding my life, O all-pure one, direct it unto thy all-tranquil haven, having given birth to God, the Fountain of good things, Who bestows upon all the faithful an abundance of goodness.
 
-*Canon of the Archangel, Ode 8. Heirmos:* The birthgiving of the Birthgiver of God saved the pious children in the furnace: then indeed prefigured, but now in actuality, it moves the whole universe to sing unto Thee: "Hymn the Lord, ye works, and supreme-exalt Him unto all ages!"
+*Canon of the Archangel, Ode 8. Irmos:* The birthgiving of the Birthgiver of God saved the pious children in the furnace: then indeed prefigured, but now in actuality, it moves the whole universe to sing unto Thee: "Hymn the Lord, ye works, and supreme-exalt Him unto all ages!"
 
 *Troparion 1:* With sacred words, sacred people hymn thee rejoicing; for thou, O archangel, dost announce to the Virgin the divine Word incarnate after our nature, which is for our sake, above mind and word. Therefore do we honor thee unto all ages.
 
@@ -242,7 +242,7 @@ Arch-strategist of God, minister of divine glory, leader of angels, and guide of
 
 *Theotokion (continued):* of the ineffable and strange birthgiving, let us hymn the blessed Virgin.
 
-*Another Canon [of the Venerable Father], Ode 8. Heirmos:* The fiery furnace of old in Babylon divided its actions by God's command, consuming the Chaldeans, but bedewing the faithful who sang: "Bless the Lord, all ye works of the Lord!"
+*Another Canon [of the Venerable Father], Ode 8. Irmos:* The fiery furnace of old in Babylon divided its actions by God's command, consuming the Chaldeans, but bedewing the faithful who sang: "Bless the Lord, all ye works of the Lord!"
 
 *Troparion 1:* Christ the Life-Giver hath placed a goodly crown upon thy head, O namesake Stephen;[^335] for by actions and contemplations thou didst shine forth, and wast revealed crying: "Bless the Lord, all ye works of the Lord!"
 
@@ -252,7 +252,7 @@ Arch-strategist of God, minister of divine glory, leader of angels, and guide of
 
 *Theotokion:* The dispassionate Mind in thy womb is united unto the human mind, O all-pure one; and by the grossness of the flesh He came to be under time, Who is above time. Therefore, O Birthgiver of God, in faith and love do we glorify thee.
 
-*Canon of the Archangel, Ode 9. Heirmos:* Let every earthborn mortal leap for joy, enlightened by the Spirit; and let the nature of the bodiless minds celebrate, honoring the sacred festival of the Mother of God, and let it cry aloud: "Rejoice, O all-blessed Birthgiver of God, pure Ever-Virgin!"
+*Canon of the Archangel, Ode 9. Irmos:* Let every earthborn mortal leap for joy, enlightened by the Spirit; and let the nature of the bodiless minds celebrate, honoring the sacred festival of the Mother of God, and let it cry aloud: "Rejoice, O all-blessed Birthgiver of God, pure Ever-Virgin!"
 
 *Troparion 1:* Awesomely dost thou stand before the throne of grace, ministering and irradiated by the outpourings of light which are beyond the mind, and holily deified; and seen as a light, enlightening those who honor thee with faith, O sacred Gabriel, arch-strategist.
 

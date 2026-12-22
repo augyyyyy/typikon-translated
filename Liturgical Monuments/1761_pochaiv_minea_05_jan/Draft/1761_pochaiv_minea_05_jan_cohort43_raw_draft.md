@@ -51,7 +51,7 @@ Today Christ is brought into the sanctuary as an infant; today He Who gave the L
 
 *Canon, Tone 4. By John the Monk.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The One mighty in battle cast the chariots of Pharaoh and his power into the sea; let us sing a new song, for He is glorified!
 
 *Troparion:*
@@ -69,7 +69,7 @@ Having been consecrated by divine command, O Hippolytus, and anointed with the o
 *Theotokion:*
 Beholding on Mount Sinai the unconsumed bush which prefigured thee, O Virgin, Moses saw that it was unconsumed by the radiance of the divine fire, for thou hast given birth unto God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The bow of the mighty hath grown weak, and the feeble have girded themselves with strength; therefore my heart is established in the Lord [LXX 1 Kings 2:4].
 
 *Troparion:*
@@ -84,7 +84,7 @@ Leading assemblies of passion-bearers, thou didst receive suffering for piety, g
 *Theotokion:*
 Rejoice, O Mother unwedded, who didst contain God the Word in thy womb, and didst give birth unto Him incarnate as both God and man!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Proclaiming the advent of Thine appearance upon earth, O Christ God, the prophet cried aloud with joy: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -99,7 +99,7 @@ Having conquered by the Spirit the blasphemous malice of the heretics, O blessed
 *Theotokion:*
 When the angels beheld the Son of God coming forth from thy womb, O pure Virgin, they cried aloud with joy: Glory to thy childbearing, O blessed one!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, O my Lord, hast come as a light into the world, a holy light turning from gloomy ignorance those who hymn Thee in faith.
 
 *Troparion:*
@@ -117,7 +117,7 @@ Piously didst thou refute Hellenic myths, O most distinguished among martyrs, an
 *Theotokion:*
 Thee do we set forth as an unconquerable weapon against enemies; thee have we acquired as the hope and anchor of our salvation, O Bride of God!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries aloud unto Thee, having been cleansed from the blood of demons by the blood which flowed for mercy's sake from Thy side [LXX Jonah 2:10].
 
 *Troparion:*
@@ -135,7 +135,7 @@ O wonder, newest of all wonders! For having conceived without knowing man, a Vir
 *Sessional Hymn, Tone 1. Podoben: "While the soldiers were guarding Thy tomb" (Гро́бъ тво́й Сп҃се):*
 An ever-radiant luminary hast thou appeared unto the world, illuminating the minds of the faithful with the lightnings of thy divine words, O Hierarch Hippolytus. Therefore do we all joyfully celebrate today thy sacred and divine memory, and honor it with faith.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thou Who didst save Thy children of Abraham in the fire, and didst slay the Chaldeans whom justice righteously snared: all-praised Lord God of our fathers, blessed art Thou!
 
 *Troparion:*
@@ -150,7 +150,7 @@ Having endured wounds of torment from ardent love, patiently with boldness Hippo
 *Theotokion:*
 Praise the unchanging God, Who for His compassion toward men came and was conceived in thy womb seedlessly and supernaturally: All-praised Lord God of our fathers, blessed art Thou!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Hymn Christ God, Who in the form of an angel appeared in the fiery furnace unto the singers, O ye children; bless Him, ye priests; and exalt Him above all, ye people, unto all ages!
 
 *Troparion:*
@@ -165,7 +165,7 @@ Under the menacing sentence of death, Christ's passion-bearer Hippolytus cried a
 *Theotokion:*
 Hymn Christ God, Who was ineffably and seedlessly conceived, and brought forth joy unto the universe, O ye children; bless Him, ye priests; and exalt Him above all, ye people, unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thy childbearing was shown to be incorrupt: God came forth from thy womb, as a flesh-bearer He appeared upon earth and dwelt among men. Therefore, O Birthgiver of God, we all magnify thee!
 
 *Troparion:*
@@ -252,9 +252,9 @@ Unassailable protectress of the afflicted, and fervent intercessor of them that 
 *After Psalm 50, Sticheron, Tone 6:*
 Grace was poured forth upon your lips, O venerable fathers, and ye became shepherds of the Church of Christ, teaching the rational sheep to believe in the consubstantial Trinity in one Godhead!
 
-*Canon of the Birthgiver of God with the heirmos on 6, Tone 6; and of the Saints, two canons on 8. By John of Euchaita.[^2988]*
+*Canon of the Birthgiver of God with the irmos on 6, Tone 6; and of the Saints, two canons on 8. By John of Euchaita.[^2988]*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Come, ye people, let us sing a song unto Christ God, Who divided the sea and guided the people whom He brought out of Egyptian bondage, for He is glorified!
 
 *Troparion:*
@@ -271,7 +271,7 @@ Pray for us who hymn thee, O all-pure one, unto Him Who was incarnate from thy m
 
 *Another Canon of the Saints, whose Acrostic is: I praise the three rays of the Tri-sunned light.[^2989] The composition of the same John.*
 
-*Ode 1, Tone and Heirmos the same:*
+*Ode 1, Tone and Irmos the same:*
 
 *Troparion:*
 What thanksgiving, what recompense worthy of our benefactors, O men, shall be offered by us, through whom we are guided unto well-being?
@@ -285,7 +285,7 @@ The heavenly-minded ones did not seek to possess anything of their own upon the 
 *Theotokion:*
 As the common honor of our nature, O all-spotless one, we all glorify thee, having become one mouth and forming a single harmony.
 
-*Second Canon of the Saints. By the same author. Tone 8. Heirmos:*
+*Second Canon of the Saints. By the same author. Tone 8. Irmos:*
 The rod of Moses, performing wonders in ancient times, smote and divided the sea in the form of a cross, and submerged Pharaoh who drove the chariots; and it saved Israel as a fugitive, who journeyed on foot, singing a hymn unto God!
 
 *Troparion:*
@@ -305,7 +305,7 @@ The divinely wise choir celebrates the memory of the righteous with praises; and
 
 *Katavasia: The sun once traversed the dry depth-bearing land...[^2990]*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who hymn Thee!
 
 *Troparion:*
@@ -317,7 +317,7 @@ Direct this my life, O Virgin, my hope and protectress, delivering me from cruel
 *Troparion:*
 As thou didst bear the hypostatic Wisdom of God in thine embrace, O Birthgiver of God: pray that those who hymn thee may be delivered from ignorance and delusion!
 
-*Another Heirmos:*
+*Another Irmos:*
 Establishing me upon the rock of faith, Thou hast enlarged my mouth against mine enemies, for my spirit rejoiced in singing: There is none holy like our God, and none righteous besides Thee, O Lord! [LXX 1 Kings 2:1–2].
 
 *Troparion:*
@@ -332,7 +332,7 @@ Behold, the light of the world shines upon the world! Behold, the salt of the ea
 *Theotokion:*
 He Who brought all things from non-being into being, and gave nature to each of existing things: He also knows how to alter the given laws of nature as He wills. Whence it is heard that a Virgin gave birth: who will not marvel!
 
-*Another Heirmos:*
+*Another Irmos:*
 Thou Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters: establish me, O Christ, upon the rock of Thy commandments, for there is none holy...
 
 === LEAF p430 ===

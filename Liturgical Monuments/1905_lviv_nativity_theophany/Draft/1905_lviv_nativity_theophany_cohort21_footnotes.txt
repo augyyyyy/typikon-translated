@@ -1,5 +1,5 @@
-[^683]: Katavasia after Ode 8: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus. Physical Leaf p201 = Printed Page 196.
-[^684]: Heirmos of Ode 9 of the Canon of the Circumcision, Tone 2, with the First Refrain of the feast. Physical Leaf p201 = Printed Page 196.
+[^683]: Katavasia after Ode 8: Irmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus. Physical Leaf p201 = Printed Page 196.
+[^684]: Irmos of Ode 9 of the Canon of the Circumcision, Tone 2, with the First Refrain of the feast. Physical Leaf p201 = Printed Page 196.
 [^685]: Additional Refrains appointed to be chanted with the Troparia of Ode 9 of the Circumcision. Physical Leaf p201 = Printed Page 196.
 [^686]: First Troparion of the Circumcision in Ode 9. Physical Leaf p201 = Printed Page 196.
 [^687]: Second Troparion of the Circumcision in Ode 9. In the 1905 printed text, the final words at the foot of page 196 ("съ си́ми же и҆ па́мѧт[ь ст҃и́телѧ вели]ча́емъ") are partially trimmed in the lower margin. Physical Leaf p201 = Printed Page 196.
@@ -8,11 +8,11 @@
 [^690]: Second Troparion of the Canon of St. Basil in Ode 9, referring to the confrontation between St. Basil and the Emperor Valens / the prefect Modestus. Physical Leaf p202 = Printed Page 197.
 [^691]: Third Troparion of the Canon of St. Basil in Ode 9. Physical Leaf p202 = Printed Page 197.
 [^692]: Theotokion of the Canon of St. Basil in Ode 9 (Psalm 103:3 LXX / MT Psalm 104:3). Physical Leaf p202 = Printed Page 197.
-[^693]: Katavasia after Ode 9: Heirmos of the First Canon of Theophany, Tone 2, composed by St. Cosmas of Maiuma, with the First Refrain of the feast. Physical Leaf p203 = Printed Page 198.
-[^694]: Katavasia after Ode 9: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus, preceded by the Marian refrain. Physical Leaf p203 = Printed Page 198.
+[^693]: Katavasia after Ode 9: Irmos of the First Canon of Theophany, Tone 2, composed by St. Cosmas of Maiuma, with the First Refrain of the feast. Physical Leaf p203 = Printed Page 198.
+[^694]: Katavasia after Ode 9: Irmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus, preceded by the Marian refrain. Physical Leaf p203 = Printed Page 198.
 [^695]: Exapostilarion of St. Basil the Great, Tone 3; model melody (Podoben) "By the Spirit in the sanctuary" (Дх҃омъ во ст҃и́лищѣ). Appointed to be sung twice ("в҃."). Physical Leaf p203 = Printed Page 198.
 [^696]: Exapostilarion of the Circumcision at "Glory; Both now", Tone 3. Physical Leaf p203 = Printed Page 198.
-[^697]: First Sticheron at the Praises (Lauds), of the Circumcision, Tone 5; model melody (Podoben) "Rejoice, life-bearing Cross" (Ра́дꙋйсѧ, живодáвный Крéсте / Χαίροις ἀσκητικῶν). Appointed to be sung twice ("в҃.") to complete 6 stichera at the Praises. Physical Leaf p204 = Printed Page 199.
+[^697]: First Sticheron at the Praises (Praises), of the Circumcision, Tone 5; model melody (Podoben) "Rejoice, life-bearing Cross" (Ра́дꙋйсѧ, живодáвный Крéсте / Χαίροις ἀσκητικῶν). Appointed to be sung twice ("в҃.") to complete 6 stichera at the Praises. Physical Leaf p204 = Printed Page 199.
 [^698]: Second Sticheron at the Praises, of St. Basil the Great, Tone 5; model melody (Podoben) "Rejoice". Physical Leaf p204 = Printed Page 199.
 [^699]: Third Sticheron at the Praises, of St. Basil the Great, Tone 5; model melody (Podoben) "Rejoice". Physical Leaf p204 = Printed Page 199.
 [^700]: Fourth Sticheron at the Praises, of St. Basil the Great, Tone 5; model melody (Podoben) "Rejoice" (conclusion from leaf p204). Physical Leaves p204–p205 = Printed Pages 199–200.
@@ -32,7 +32,7 @@
 [^714]: Gospel of the Circumcision: Luke 2:20–21, 40–52 (Pericope 6) (conclusion from leaf p207). Physical Leaves p207–p208 = Printed Pages 202–203.
 [^715]: Gospel of St. Basil the Great: Luke 6:17–23 (Pericope 24) (conclusion from leaf p208). Physical Leaves p208–p209 = Printed Pages 203–204.
 [^716]: Megalynarion (Zadostoinik) at the Liturgy of St. Basil: "In thee all creation rejoices" (composed by St. John of Damascus), replacing "It is truly meet". Physical Leaf p209 = Printed Page 204.
-[^717]: Alternative Megalynarion (Zadostoinik) appointed for the feast: the First Refrain of the Circumcision and the Refrain of St. Basil, followed by the Heirmos of Ode 9 of the Circumcision ("Thee Who ineffably didst incarnate God the Luminary"). Physical Leaf p209 = Printed Page 204.
+[^717]: Alternative Megalynarion (Zadostoinik) appointed for the feast: the First Refrain of the Circumcision and the Refrain of St. Basil, followed by the Irmos of Ode 9 of the Circumcision ("Thee Who ineffably didst incarnate God the Luminary"). Physical Leaf p209 = Printed Page 204.
 [^718]: Communion Hymn (Koinonikon) of the Circumcision (Psalm 148:1 LXX / MT Psalm 148:1). Physical Leaf p210 = Printed Page 205.
 [^719]: Communion Hymn (Koinonikon) of St. Basil the Great (Psalm 111:6 LXX / MT Psalm 112:6). Physical Leaf p210 = Printed Page 205.
-[^720]: Typikon rubrics governing the liturgical order when the feast of the Circumcision and St. Basil the Great falls on a Sunday. The rubric notes that in the second canon, the Heirmos incipit is printed with a typographical error ("Ше́ствꙋетъ мꙋ́рдꙋю..." for "Ше́ствꙋетъ бꙋ́рнꙋю..." / "мꙋ́тнꙋю..."). Physical Leaf p210 = Printed Page 205.
+[^720]: Typikon rubrics governing the liturgical order when the feast of the Circumcision and St. Basil the Great falls on a Sunday. The rubric notes that in the second canon, the Irmos incipit is printed with a typographical error ("Ше́ствꙋетъ мꙋ́рдꙋю..." for "Ше́ствꙋетъ бꙋ́рнꙋю..." / "мꙋ́тнꙋю..."). Physical Leaf p210 = Printed Page 205.

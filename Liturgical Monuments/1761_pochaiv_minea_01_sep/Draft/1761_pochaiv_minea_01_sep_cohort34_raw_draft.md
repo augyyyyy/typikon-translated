@@ -60,7 +60,7 @@ Thy martyrs, O Lord, in their sufferings received incorruptible crowns from Thee
 === LEAF p334 ===
 ...for possessing Thy strength, they cast down the tormentors, and crushed the powerless insolence of demons: by their prayers, save our souls.
 
-*At Matins, both canons of the Octoechos; and the canon of the saints on 4. By Joseph. Tone 8. Ode 1. Heirmos:*
+*At Matins, both canons of the Octoechos; and the canon of the saints on 4. By Joseph. Tone 8. Ode 1. Irmos:*
 Let us send up a song, ye people, unto our marvelous God, Who delivered Israel from bondage, singing a song of victory and crying: Let us sing unto Thee, the only Master.
 
 *Troparion 1:*
@@ -78,7 +78,7 @@ A coal of the divine Spirit, the sacred Gymnasius was shown forth inflamed by fi
 *Theotokion:*
 Alone among women thou dost bear One of the Trinity, supernaturally, O all-immaculate one, having known no man; therefore we glorify thee, for He Who was born of thee is beyond all cause and reason.[^2208]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou Who by Thy word didst establish the heavens, and didst found the earth upon many waters: establish me unto the singing of Thy praise, O Lord.
 
 *Troparion 1:*
@@ -108,7 +108,7 @@ Quickly heal the grievous passions of my soul and the infirmities of my flesh, s
 *Stavrotheotokion:*
 Beholding Thee, O Christ, hanging willingly upon the Cross between thieves, Thy Mother, tearing her maternal heart, cried aloud: O sinless Son, how art Thou unjustly crucified upon the Cross as an evildoer, desiring as the All-Good One to bring the human race to life?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and I glorified Thy Godhead.
 
 *Troparion 1:*
@@ -126,7 +126,7 @@ Having ripened like a vine, O martyr Gymnasius, through the word of thy sufferin
 *Theotokion:*
 Purify my heart, defiled by passions, O Maiden, and make it a receptacle of pure and divine illuminations.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou Who from the night of ignorance didst enlighten the ends of the earth with the knowledge of God: enlighten me with the dawn of Thy love for mankind, O Lord.
 
 *Troparion 1:*
@@ -144,7 +144,7 @@ Adorned with the glory of the martyrs' brightness, O Gymnasius, rejoicing thou h
 *Theotokion:*
 Thou wast shown forth as the orient of the Sun of righteousness, O all-immaculate one: entreat Him to save those who in purity glorify thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation.
 
 *Troparion 1:*
@@ -167,7 +167,7 @@ Beholding the shrine of thy relics, O Callistratus, I sing and magnify the pains
 
 
 === LEAF p337 ===
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The children coming from Judea in Babylon of old, by faith in the Trinity trampled down the furnace flame, singing: Blessed art Thou, O God of our fathers.
 
 *Troparion 1:*
@@ -185,7 +185,7 @@ Having loved Christ with a firm mind, O martyr Gymnasius, thou wast slaughtered 
 *Theotokion:*
 Entreat Him Who was incarnate of thee beyond mind and word, O woman full of divine grace, that they may be saved who honor thee with love and cry in harmony: Blessed art Thou, O God of our fathers.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The God-proclaiming children in the furnace, trampling down the flame together with the fire, sang: Bless the Lord, all ye works of the Lord.
 
 *Troparion 1:*
@@ -200,7 +200,7 @@ Having acquired healing from thy temple, those who come with piety are delivered
 *Theotokion:*
 As thou art higher than all creatures, O Maiden full of divine grace, make my mind higher than the scandals of the deceiver, O all-immaculate one.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Every ear was terrified at the ineffable condescension of God: how the Most High of His own will came down even unto the flesh, having become man from the virginal womb. Therefore we, the faithful, magnify the all-pure Birthgiver of God.
 
 *Troparion 1:*

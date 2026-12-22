@@ -21,7 +21,7 @@ Having cleansed our flesh through abstinence, and having enlightened our souls i
 Beholding the Lamb suspended upon the Tree with thieves, O longsuffering Word, and pierced in the ribs with a Spear, the Ewe-lamb wailed, crying aloud maternally: "What is this strange and terrible mystery, O my Jesus? And how is the uncircumscribed God covered by a tomb? Ineffable is that which is wrought! Leave me not alone who bare Thee, O my sweetest Jesus!"
 
 *Triode, of Kyr Joseph. Tone 5.*[^1331]
-*Ode 5. Heirmos: "Thou Who coverest Thyself with light" (Ѡдѣ́ѧйсѧ свѣ́томъ):*[^1332]
+*Ode 5. Irmos: "Thou Who coverest Thyself with light" (Ѡдѣ́ѧйсѧ свѣ́томъ):*[^1332]
 
 *Troparion:* Heal me, O Lord, and let my soul be healed by Thy wound, having cleansed my wounds, O Christ Who in the flesh didst receive the Passions!
 
@@ -31,8 +31,8 @@ Beholding the Lamb suspended upon the Tree with thieves, O longsuffering Word, a
 
 *Theotokion:* In a new manner hast thou borne as an Infant my Creator, O pure Lady; pray Him, O Sovereign Lady, to renew me who have grown old in manifold wickedness!
 
-*Another Heirmos, of Kyr Theodore. Tone 4.*
-*Heirmos: "Rising early from the night" (Ѿ но́щи ѹ҆́треннююще):*[^1333]
+*Another Irmos, of Kyr Theodore. Tone 4.*
+*Irmos: "Rising early from the night" (Ѿ но́щи ѹ҆́треннююще):*[^1333]
 
 *Troparion:* In the Place of the Skull, the Jews crucified Thee, O Christ, shaking their heads, mocking and scoffing; but Thou didst endure, desiring to save us! (Matt. 27:33, 39).
 
@@ -47,9 +47,9 @@ Beholding the Lamb suspended upon the Tree with thieves, O longsuffering Word, a
 
 *Troparion of the Cross:* O all-honorable Cross, saving guardian of the world, preserve me as I fast, and show me worthy of thine honorable veneration!
 
-*Katavasia Heirmos:* Rising early from the night, we hymn Thee, O Christ God, Who for our sake didst become poor (2 Cor. 8:9), and didst endure the Cross and death in Thy flesh!
+*Katavasia Irmos:* Rising early from the night, we hymn Thee, O Christ God, Who for our sake didst become poor (2 Cor. 8:9), and didst endure the Cross and death in Thy flesh!
 
-*Ode 8. Heirmos: "Thee, the Creator of all" (Тебѐ вседѣ́телю):*[^1334]
+*Ode 8. Irmos: "Thee, the Creator of all" (Тебѐ вседѣ́телю):*[^1334]
 
 *Troparion:* Thou didst stretch out Thy palms upon the Cross, O Christ, abolishing the incontinence of the forefather's hands; and by the Tree Thou didst heal the curse of the tree; therefore we hymn Thee unto all ages!
 
@@ -59,7 +59,7 @@ Beholding the Lamb suspended upon the Tree with thieves, O longsuffering Word, a
 
 *Theotokion:* Put an end to my manifold-painful, all-heartfelt malice, O Mary, Mother of Christ; crush the arrows and bows of the demons who wage war against my humble soul!
 
-*Another Heirmos. Tone 4, Heirmos: "The hymn-singers in the furnace" (Пѣсносло́вца въ пе́щи):*[^1335]
+*Another Irmos. Tone 4, Irmos: "The hymn-singers in the furnace" (Пѣсносло́вца въ пе́щи):*[^1335]
 
 *Troparion:* What shall we, the wretched ones, offer unto Thee Who didst suffer, O Master of all? For for our sake Thou didst accept the Cross, O Christ; we hymn the goodness of Thy boundless mercy!
 
@@ -78,9 +78,9 @@ Beholding the Lamb suspended upon the Tree with thieves, O longsuffering Word, a
 
 *We praise, we bless, we worship the Lord:*
 
-*Katavasia Heirmos:* Singing praise unto Christ God, Who saved the children in the furnace, and changed the burning furnace into dew: hymn and supremely exalt Him unto the ages!
+*Katavasia Irmos:* Singing praise unto Christ God, Who saved the children in the furnace, and changed the burning furnace into dew: hymn and supremely exalt Him unto the ages!
 
-*Ode 9. Heirmos: "O Isaiah, dance!" (И҆са́їа ликꙋ́й):*[^1336]
+*Ode 9. Irmos: "O Isaiah, dance!" (И҆са́їа ликꙋ́й):*[^1336]
 
 *Troparion:* Soften the petrified hardness of my soul, O Christ, and grant me a fountain of divine compunction, O good One, Who from Thy ribs didst pour forth life for me, consuming the torrents of my lawlessness!
 
@@ -93,7 +93,7 @@ Beholding the Lamb suspended upon the Tree with thieves, O longsuffering Word, a
 === LEAF p505 ===
 O all-immaculate Sovereign Lady, my hope and refuge: heal the wounds of my soul, bring peace unto my mind, that I also, rejoicing, may hymn thy great deeds, O Theotokos, Ever-Virgin!
 
-*Another Heirmos. Tone 4, Heirmos: "Thee Whom Moses beheld" (Тѧ̀ ю́же ви́дѣ):*[^1337]
+*Another Irmos. Tone 4, Irmos: "Thee Whom Moses beheld" (Тѧ̀ ю́же ви́дѣ):*[^1337]
 
 *Troparion:* Thee Whom the lawless, O Christ, mockingly clothed in purple and a crown, mocking Thee as King, striking Thy head with a reed, crucifying Thee out of envy, and giving Thee gall to drink: with hymns all we the faithful magnify! (Matt. 27:28–30, 34).
 
@@ -107,7 +107,7 @@ O all-immaculate Sovereign Lady, my hope and refuge: heal the wounds of my soul,
 
 *Troparion of the Cross:* Vouchsafe us, O Lord, who run by abstinence, to anticipate, kiss, and venerate Thy saving Cross, the enlightener of the faithful, unto our sanctification, that for its sake we may magnify Thee!
 
-*Katavasia Heirmos:* Thee Whom Moses beheld as the unburnt Bush (Ex. 3:2), and the animate Ladder which Jacob saw (Gen. 28:12), and the impassable Gate through which Christ passed (Ezek. 44:2): with hymns, O pure Mother, we magnify!
+*Katavasia Irmos:* Thee Whom Moses beheld as the unburnt Bush (Ex. 3:2), and the animate Ladder which Jacob saw (Gen. 28:12), and the impassable Gate through which Christ passed (Ezek. 44:2): with hymns, O pure Mother, we magnify!
 
 *It is truly meet:*
 

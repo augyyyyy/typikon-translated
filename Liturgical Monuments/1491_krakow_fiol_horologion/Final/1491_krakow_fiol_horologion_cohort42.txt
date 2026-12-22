@@ -13,7 +13,7 @@ In prayers the sleepless Mother of God, and in intercessions an unfailing hope, 
 *Troparion of the Holy Mandylion:*
 We venerate Thy most pure Icon, O Good One, asking forgiveness of our transgressions, O Christ God; for of Thine own will Thou wast pleased to ascend the Cross in the flesh, to deliver them whom Thou hadst created from the bondage of the enemy. Therefore thankfully we cry unto Thee: Having filled all things with joy, O our tender-hearted Savior, Who didst come to save the world!
 
-*Glory, and now, of the feast. At Matins: Troparion of the feast twice; Glory, to the Mandylion; And now, of the feast. Sessional hymn of the feast. Canon to the Icon with the heirmos on 6, of the feast on 4, and of the Saint on 4. After Ode 3, Kontakion of the feast; after Ode 6, Kontakion to the Mandylion, Tone 2:*[^484]
+*Glory, and now, of the feast. At Matins: Troparion of the feast twice; Glory, to the Mandylion; And now, of the feast. Sessional hymn of the feast. Canon to the Icon with the irmos on 6, of the feast on 4, and of the Saint on 4. After Ode 3, Kontakion of the feast; after Ode 6, Kontakion to the Mandylion, Tone 2:*[^484]
 
 *Kontakion of the Holy Mandylion:*
 He Who descended from heaven for the compassions of mercy, O tender-hearted Savior, Thou hast today given the honorable image of Thy most pure flesh unto the city that honors Thee and unto the Christian people as a treasure...
@@ -39,10 +39,10 @@ Having acquired a noble calling, O divinely-wise one, thou didst turn deceitful 
 *Then Sessional hymn of the Saint; Glory, and now, of the feast; after Ode 6, Kontakion and Ikos [of the feast]; on the Aposticha, all of the feast.*
 *The Holy Martyr Lupus; on that day is the Apodosis of the feast [August 23]:*[^489]
 *At Vespers: ordinary psalmody [Kathisma]. On "Lord, I have cried," Stichera of the feast on 6, Tone 1: "O marvelous wonder!"; Glory, and now: "By the divine command"; if it be Friday evening: And now, Dogmatic Theotokion of Tone 1, of the current tone; Prokeimenon of the day; without entrance and without readings; on the Aposticha, of the feast, Tone 4; Glory, and now: "When Thou wentest forth, O Mother of God..."*
-*At Matins: Troparion of the feast thrice; Sessional hymns of the feast; two canons of the feast, one with the heirmos on 8, and the other with the heirmos on 6.*
+*At Matins: Troparion of the feast thrice; Sessional hymns of the feast; two canons of the feast, one with the irmos on 8, and the other with the irmos on 6.*
 
 === LEAF p415 ===
-*Katabasia: "I shall open my mouth," both choirs together. After Ode 3, Sessional hymn of the feast; after Ode 6, Kontakion and Ikos. At Ode 9, "More honorable" we do not recite in psalmody. Exapostilarion of the feast twice. On the Praises, we sing 3 of the feast, Tone 4, on 4; Glory, and now, Tone 6: "On Thine immortal..." Great Doxology. Troparion of the feast; litany, catechetical instruction, dismissal. At the Liturgy: of the feast, from both canons both 9th Odes with heirmoi on 8; Troparion of the feast; Glory, and now, Kontakion of the feast; Prokeimenon, Alleluia, Communion Hymn of the feast; and Epistle and Gospel of the day.*
+*Katabasia: "I shall open my mouth," both choirs together. After Ode 3, Sessional hymn of the feast; after Ode 6, Kontakion and Ikos. At Ode 9, "More honorable" we do not recite in psalmody. Exapostilarion of the feast twice. On the Praises, we sing 3 of the feast, Tone 4, on 4; Glory, and now, Tone 6: "On Thine immortal..." Great Doxology. Troparion of the feast; litany, catechetical instruction, dismissal. At the Liturgy: of the feast, from both canons both 9th Odes with irmoi on 8; Troparion of the feast; Glory, and now, Kontakion of the feast; Prokeimenon, Alleluia, Communion Hymn of the feast; and Epistle and Gospel of the day.*
 *The Holy Apostle Eutyches, disciple of St. John the Theologian [August 24]:*[^490]
 *Troparion and Prokeimenon... Tone 3; Glory, and now, Kontakion, Tone 3:*
 

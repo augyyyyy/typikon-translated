@@ -51,12 +51,12 @@ Standing in the temple, as the honorable feast of Pentecost was halfway through,
 
 *Glory... both now and for ever and unto ages of ages. Amen. The same.*
 *Then: Having beheld the Resurrection of Christ... and Psalm 50.*
-*Two canons of the feast of Mid-Pentecost, with heirmoi to 14: the first with heirmoi to 8, and the second to 6.*
-*Afterwards the Katavasia, the heirmos of the second canon, both choirs together.*
+*Two canons of the feast of Mid-Pentecost, with irmoi to 14: the first with irmoi to 8, and the second to 6.*
+*Afterwards the Katavasia, the irmos of the second canon, both choirs together.*
 
 === LEAF p363 ===
 *The Canon of Lord Theophanes, whose acrostic is: Mésin eortōn tōn megistōn ainesō, that is: I will praise the midpoint of the greatest feasts.*[^615]
-*Tone 4. Ode 1. Heirmos:*[^616]
+*Tone 4. Ode 1. Irmos:*[^616]
 
 Having traversed on foot with dryshod steps the deep of the Red Sea, ancient Israel conquered the might of Amalek in the wilderness by the hands of Moses stretched out crosswise.
 
@@ -73,7 +73,7 @@ Thou wast made unto us from God wisdom, righteousness, and redemption, O Lord, l
 Thy flesh saw no corruption in the grave, O Master, but as it was composed without seed, so it received no corruption, not having been subject to the succession of nature in a supersubstantial manner.
 
 *Another Canon, the work of Lord Andrew of Crete.*
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 Thou didst thicken the sea...
 
 *Troparion 1:*
@@ -98,7 +98,7 @@ Thou alone, O Mother of God, didst contain thy Creator in thy womb, and in the f
 Thou didst thicken the sea, drowning proud Pharaoh with his arms; and Thou didst save the people dryshod, O Lord, and didst lead them into the mountain of sanctuary, who cry: Let us sing a song of victory unto Thee, our God, for He has been glorified!
 
 === LEAF p364 ===
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying: Thou art my strength, O Lord, and refuge, and confirmation!
 
 *N. Troparion:*
@@ -110,7 +110,7 @@ Manifestly Thou didst declare that Thou wouldst ascend from earth unto heaven, a
 *O. Troparion:*
 He that by nature is life-creating, the Lord Who was born of the Virgin, granted immortality unto all the faithful, as being tenderly compassionate.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 My heart is established in the Lord...
 
 *Troparion 1:*
@@ -143,7 +143,7 @@ Pouring forth the water of wisdom and life unto the world, Thou callest all men,
 === LEAF p365 ===
 whence he shall never thirst for ever, nor cease from Thy satisfaction, O Master, most heavenly King: therefore we glorify Thy dominion, Christ our God, asking that remission of transgressions be richly sent down upon Thy servants.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Beholding Thee lifted up upon the Cross, O Sun of righteousness, the Church stood in her order, worthily crying aloud: Glory to Thy power, O Lord!
 
 *P. Troparion:*
@@ -158,7 +158,7 @@ As God, having dominion over all, as the Mighty One having cast down the power o
 *N. Theotokion:*
 Thou givest grace richly unto them that hymn thee and the pre-eternal Word born of thee, O unwedded Mother, asking for them remission of transgressions, O Most-pure One.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 The Prophet Habakkuk...
 
 *Troparion 1:*
@@ -183,10 +183,10 @@ O indivisible Trinity, Monad, unoriginate Father, Son, and Holy Spirit; Trinity 
 Thou that didst contain in thy womb the uncontainable God, O Bride of God, pure Virgin-Mother, cease not to pray for us, that through thee we may be delivered from tribulations; for unto thee do we ever have recourse.
 
 === LEAF p366 ===
-*Katavasia. Heirmos:*[^617]
+*Katavasia. Irmos:*[^617]
 With noetic eyes the Prophet Habakkuk foresaw Thy coming, O Lord; therefore he cried: God shall come from Theman! Glory to Thy power, glory to Thy condescension!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, O my Lord, didst come into the world as Light, Holy Light turning from dark ignorance those who praise Thee in faith.
 
 *T. Troparion:*
@@ -198,7 +198,7 @@ Truly radiant is the present solemn festival of the midpoint, for it is the root
 *N. Theotokion:*
 The mind of the archangels cannot comprehend Thine ineffable and most-pure Nativity from the Virgin, O most merciful Savior.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 O Lord our God, give us peace...
 
 *Troparion 1:*
@@ -219,7 +219,7 @@ Thy womb became a holy table, having the Bread of heaven: of Which everyone that
 *Katavasia:*
 O Lord our God, give us peace; O Lord our God, acquire us: O Lord, besides Thee we know no other, we call upon Thy Name![^618]
 
-*Ode 6. Heirmos:*[^619]
+*Ode 6. Irmos:*[^619]
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries aloud unto Thee, having been cleansed from the blood of demons by the Blood that flowed through tender mercy from Thy side.
 
 *M. Troparion:*
@@ -232,7 +232,7 @@ Standing in the temple, O Christ, Thou didst speak, revealing Thy glory unto the
 *G. Theotokion:*
 Be thou my protector and an indestructible wall, delivering me from worldly scandals, O only Mother of God, and enlightening me with the Divine pouring-forth of light.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 As the waters of the sea...
 
 *Troparion 1:*
@@ -271,7 +271,7 @@ My soul, made barren through the iniquities of transgressions, water with the st
 
 On Wednesday of the Paralytic, we celebrate the feast of Mid-Pentecost, on account of the honor of the two great feasts: of Pascha, I say, and of Pentecost, as connecting and uniting both. And this came to pass thus: after Christ had wrought the supernatural wonder upon the paralytic, the Jews, being scandalized concerning the paralytic because it was done on the Sabbath, sought to kill Him. He therefore departed into Galilee, and staying in the mountains there, He worked a miracle with five loaves and two fish, feeding five thousand men besides women and children. Afterwards, when the feast of Tabernacles was at hand—and that also was a great feast among the Jews—He went up to Jerusalem and walked secretly. And in the midst of this feast, entering into the sanctuary, He taught. [Now the sanctuary is a sacred place for God alone, wherein love and peace, wherein faith and chastity dwell. Therefore also the bishop, doing good unto God, ought to be peaceful and meek, not contentious, not deceitful, not a lover of money, that first he may cause God to dwell in his own soul, and afterwards may unite the people after his own manner and path. And the soul of every faithful person may likewise be called a sanctuary, having been exceedingly purified: for I will dwell in you and walk in you, says the Lord.][^621] And all marveled at His teaching, and envying Him they said: How does this man know letters, having never learned? For being the New Adam, He knew even as the first Adam, and was filled with all wisdom, and as God. Again, all murmured, and were all intent on murdering Him. But Christ, employing refutations against them, as they were contending concerning the Sabbath, said: Why seek ye to kill Me? And they said: Hast thou a demon? Who seeks to kill thee? But He again addresses what went before, saying: If ye contend concerning the Law, why are ye angry with Me, because I made an entire man whole on the Sabbath? If Moses gave this commandment, he bids you to break the Sabbath for the sake of circumcision. Having spoken many things unto them concerning this, He showed Himself to be the Giver of the Law and equal unto the Father. And especially on the last great day of the feast, He had stones cast at Him by them, but the stone touched Him not at all; and passing by from thence, He found a man blind from his birth, and granted him sight. Now it is to be known that the Jews had three very great feasts: The first is the Passover, which is celebrated in the first month, having a commemoration of the crossing of the Red Sea. The second is Pentecost, commemorating the sojourn in the wilderness after the passing through of the Red Sea: for they spent fifty days in the wilderness until they received the Law of Moses; and also in honor of the number seven, which was held in honor among them. And the third feast was the veneration of the tents and tabernacles, making commemoration of the Tabernacle which Moses saw in the cloud on the mountain, and commanded Bezaleel, the chief craftsman, to construct; which was celebrated for seven days, having a remembrance of the ingathering of the fruits and of the resting in the wilderness. When that feast was celebrated, Jesus stood and cried with a loud voice: If any man thirst, let him come unto Me and drink! Thus in His teaching Christ the Messiah showed Himself so great, being our Mediator and Reconciler with His eternal Father. Therefore, having this present celebration and naming it Mid-Pentecost, we hymn Christ the Messiah, and set forth the honor which comes from both of the two great feasts. For this reason also, I believe, the feast of the Samaritan Woman is celebrated after it, because there also many things were spoken concerning Christ the Messiah, and concerning water and concerning thirst, as here in John the Evangelist; and the Blind Man stands before the Samaritan Woman.[^622] By Thine immeasurable mercy, Christ our God, have mercy on us. Amen.
 
-*Ode 7. Heirmos:*[^623]
+*Ode 7. Irmos:*[^623]
 In the Persian furnace the Abrahamic youths, burning with love of piety rather than with flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
 *I. Troparion:*
@@ -283,7 +283,7 @@ Beholding Thee bearing flesh, the assemblies of the Hebrews knew Thee not to be 
 *T. Theotokion:*
 Rejoice, O consecrated Divine habitation of the Most High! For through thee joy was given, O Theotokos, unto those who cry: Blessed art thou among women, O all-immaculate Lady!
 
-*Another. Heirmos:*
+*Another. Irmos:*
 The Chaldean furnace...
 
 *Troparion 1:*
@@ -317,7 +317,7 @@ In thy womb thou didst contain the uncontainable Word, from thy breasts thou did
 *Katavasia:*
 The Chaldean furnace, kindled with fire, was bedewed by the Spirit at God's presence; the youths sang: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*[^625]
+*Ode 8. Irmos:*[^625]
 Daniel, having stretched forth his hands, shut the gaping mouths of lions in the pit; and the youths, lovers of piety, girded with virtue, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord!
 
 *Ō. Troparion:*
@@ -333,7 +333,7 @@ Having shone forth as rays, like the Sun of righteousness, O Christ, Thou didst 
 Behold, now a prince and ruler has manifestly ceased from the tribe of Judah; for thou, O all-immaculate one, didst give birth to Christ God, the previously promised Expectation of the nations, unto Whom we sing: Bless the Lord, all ye works of the Lord![^626]
 
 === LEAF p370 ===
-*Another. Heirmos:*
+*Another. Irmos:*
 Angels and heavens, upon the throne of glory...
 
 *Troparion 1:*
@@ -369,7 +369,7 @@ Tell us, how didst thou give birth unto Him Who timelessly shone forth from the 
 Angels and heavens, bless, sing, and exalt above all unto all ages Him Who sits upon the throne of glory and is unceasingly glorified as God!
 
 *More honorable than the Cherubim is not sung.*
-*Ode 9. Heirmos:*[^627]
+*Ode 9. Irmos:*[^627]
 A cornerstone was cut out from thee, O Virgin, the uncut mountain, not by the hand of man: Christ, Who joined together the sundered natures: therefore rejoicing, we magnify thee, O Theotokos!
 
 *N. Troparion:*

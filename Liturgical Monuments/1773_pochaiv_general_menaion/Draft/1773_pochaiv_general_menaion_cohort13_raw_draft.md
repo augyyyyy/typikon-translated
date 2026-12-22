@@ -57,7 +57,7 @@ The mystery of the marvelous Virgin was shown forth as salvation to all the worl
 *After Psalm 50, Sticheron, Tone 1:*
 The light-bearing, holy, and noble all-festal memory of the martyrs, [Names], which enlightens all the earth, driving away the gloom of sin, pours forth the grace of healing!
 *If thou celebratest with the Polyeleos: Canon of the Mother of God on 4, and of the Unmercenaries on 8.*
-*Tone 8, Ode 1. Heirmos:*
+*Tone 8, Ode 1. Irmos:*
 Unto Him Who shook off the tyranny of Pharaoh in the sea, and led Israel through dry land, let us sing unto Christ: for He is glorified unto ages of ages!*[^627]
 *Troparion 1:*
 Unto Him Who revealed unmercenaries and physicians in all the world, [Names], and who heal the diseases of all by grace, let us sing unto the Deliverer, Christ the Savior: for He is glorified unto ages of ages!
@@ -67,7 +67,7 @@ From spiritual treasures, the saints pour forth rivers of wonders and heal disea
 Offer prayers unto God, O Unmercenary physicians, that He may deliver us from temptations, and many afflictions, and from the trembling and fearful torment of that day!
 *Theotokion:*
 Ever-present protectress of the afflicted, salvation and hope of the despairing, all-praised Mother of God, pray ever unto Christ, that we may be delivered from dangers!
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over mine enemies, I have rejoiced in Thy salvation!*[^628]
 *Troparion 1:*
 Thou hast revealed mystical rays unto earthly beings, O Lord: Thy saints, [Names], who enlighten all the world: show forth also upon us Thy mercy...
@@ -91,7 +91,7 @@ Having trampled upon downward-dragging pleasures, O sufferers, ye were brightly 
 Thou art an unconquerable rampart for us Christians, O Virgin Mother of God; for fleeing unto thee, we remain unharmed, and having sinned again, we have thee as intercessor. Therefore giving thanks we cry unto thee: Rejoice, full of grace, the Lord is with thee!
 *Stavrotheotokion:*
 O Virgin all-immaculate, Mother of Christ God, a sword passed through thine all-holy soul when thou didst behold Thy Son and God voluntarily crucified: Whom, O blessed one, pray thou unceasingly to grant us forgiveness of transgressions!
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Mystically foreseeing Thee, O Word, incarnate of the Virgin, the prophet sang, crying out: Glory to Thy power, O Lord!*[^630]
 *Troparion 1:*
 Marvelous is the Savior, our God, for in the graves lie...
@@ -105,7 +105,7 @@ Having left earthly things as corruptible, ye became heirs of Zion, and worthy c
 Worthily are ye praised upon earth, O unmercenary healers of the sick, [Names]; for even after your departure ye deliver all from diseases!
 *Theotokion:*
 Rejoice, tabernacle of the glory of God! Rejoice, fiery weapon and throne! Rejoice, overshadowing mountain, from which the Stone was cut, Christ!
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Rising early, we cry unto Thee: O Lord, save us, for Thou art our God, besides Thee we know no other!*[^631]
 *Troparion 1:*
 Having received power from God, O Unmercenaries, [Names], ye heal the illnesses of all the sick!
@@ -115,7 +115,7 @@ Having been counted worthy of the great gifts of the Lord, O holy ministers, fre
 Through the prayers of the holy ministers, [Names], Thou, O our Savior, grant Thy mercies unto all the world, as Thou art compassionate!
 *Theotokion:*
 A Virgin after giving birth we praise thee, O Mother of God: for unto the world thou didst give birth in the flesh unto the Word of God!
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 As Thou didst deliver the prophet from the nethermost deep, O Christ God, so deliver me from my sins, as Thou art the Lover of mankind, and direct my life, I pray!*[^632]
 *Troparion 1:*
 As having traversed the abyss without tempest in the sea of life, O Unmercenaries, piously did ye arrive at the saving haven into the heavenly Kingdom!
@@ -137,7 +137,7 @@ Higher than the cherubim and all creation, let us praise her who alone gave birt
 Having received the grace of healings, ye extend health unto those in necessities, O physicians, all-glorious wonderworkers; but by your visitation cast down the audacity of warriors, healing the world with wonders!
 *Ikos:*
 The word of the wise physicians surpasses all understanding and wisdom, and bestows understanding unto all; for having received grace from the Most High, invisibly they grant health unto all. Whence unto my narrative also grace was granted to sing of the God-bearing servants and ministers of Christ, who bestow a multitude of healings; for they deliver all from illnesses, healing the world with wonders!
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thou Who in the beginning didst establish the earth, and by the Word didst confirm the heavens, blessed art Thou unto ages, O Lord, God of our fathers!*[^634]
 *Troparion 1:*
 Thou Who didst gloriously magnify the memory of the all-wise Unmercenaries upon earth: blessed art Thou, O Lord, God of our fathers!
@@ -151,7 +151,7 @@ Celebrating the honorable memory of the Unmercenaries, with joy we cry...
 ...unto Thee, O Merciful One: blessed art Thou, O Lord, God of our fathers!
 *Theotokion:*
 Thou Who didst take up Thine abode in the womb of the Virgin, and therein didst renew Adam: blessed art Thou, O Lord, God of our fathers!
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Who was glorified on the holy mountain, and by fire in the bush revealed the mystery of the Ever-Virgin unto Moses, praise the Lord and supremely exalt Him unto all ages!*[^635]
 *Troparion 1:*
 Unto Him Who from on high gave the gifts of healings unto His Unmercenaries, freely to heal diseases: praise the Lord, and supremely exalt Him unto all ages!
@@ -161,7 +161,7 @@ Unto Him Who gave grace unto the saints to heal the infirmities of the sick, and
 What man will not praise the life of the Unmercenaries, surpassing man, and their virtuous life? For great wonders did they ever work upon earth: praise the Lord, and supremely exalt Him unto all ages!
 *Theotokion:*
 Unto Him Who took up His abode in the womb of the Virgin, of whom He awesomely and beyond speech renewed the ancient Adam: praise the Lord, and supremely exalt Him unto all ages!
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The birthgiving of the Ever-Virgin, prefigured on the mountain unto the Lawgiver in fire and the bush, for the salvation of us the faithful, with unceasing hymns we magnify!*[^636]
 *Troparion 1:*
 A universal clinic hath been opened: your reliquary, O holy Unmercenaries, [Names], unto which the faithful running as is due, all receive healing!
@@ -282,7 +282,7 @@ O man of God, marvelous [Name], having ascended the ladder of virtues, whereby t
 *Common Service to Fools for Christ's Sake*
 ...thou didst exchange for immortal life. And unceasingly pray for us, that peace and great mercy may be granted unto our souls!
 *If thou celebratest with the Polyeleos: Canon of the Mother of God on 4, and of the Fool-for-Christ on 8.*
-*Tone 4, Ode 1. Heirmos:*
+*Tone 4, Ode 1. Irmos:*
 Having traversed the red deep of the sea with unwetted feet, ancient Israel of old, by the cross-like hands of Moses, conquered the power of Amalek in the wilderness.*[^661]
 *Troparion 1:*
 By communion with God, O venerable one, thou wast light, and having attained unto Him, O blessed [Name], by extreme desire, thou didst receive the fulfillment of thy good hopes, O father!
@@ -292,7 +292,7 @@ Enkindled with desire for God, thou didst forsake the world, having found Christ
 Desiring to be enriched with things in no way exhaustible, O wise one, thou didst valiantly cast away temporary wealth and glory, passing food, and worldly dignity!
 *Theotokion:*
 Knowing thee to be fair and chosen and all-honorable, O all-immaculate one, the Son of God became thy Son: make sons through grace, O Mother of God, of those who honor thee!
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and my refuge and confirmation!*[^662]
 *Troparion 1:*
 Diligently thou didst strip thyself for spiritual actions, conquering the enemy hosts with the help of the Holy Spirit!
@@ -311,7 +311,7 @@ Illumined by divine harmony, in the path of the trackless abyss thou didst walk 
 All-pure Mother of God, city of Christians, deliver thy people who diligently call upon thee from dangers, and resist proud noetic enemies, that we may cry unto thee: Rejoice, blessed one!
 *Stavrotheotokion:*
 By the Cross of Thy Son, O woman full of the grace of God, all idolatrous deceit was abolished, and demonic power was trampled down; therefore we the faithful duly hymn thee ever and bless thee, and confessing thee truly as Mother of God, we magnify thee!
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her place, worthily crying aloud: Glory to Thy power, O Lord!*[^664]
 *Troparion 1:*
 Having united thyself unto the path of righteousness, thou didst enter into the God-protected divine city, O venerable [Name], enriched with saving radiance!
@@ -327,7 +327,7 @@ Finding thy heart a purified tablet, the grace of the Holy Spirit...
 ...having found thy heart a purified tablet, the grace of the Holy Spirit, O father [Name], inscribed perfect dispassion, faith, and unhypocritical love!
 *Theotokion:*
 He Who sits upon the exalted cherubic throne, having thee as a throne, O Mary, Bride of God, rested upon thy hands, our all-glorified God!
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, O my Lord, didst come into the world as Light, a holy Light turning from gloomy ignorance those who sing of Thee in faith!*[^665]
 *Troparion 1:*
 Having received a most radiant dawn, [Name], thou wast shown forth like the sun, and didst drive away demonic darkness, O worthy of glory!
@@ -337,7 +337,7 @@ By desire for Thee, O Christ, the all-venerable [Name] rejected carnal desire, s
 Having strengthened thy soul with divine power, thou didst take up thine abode in the world, putting away passions, O God-wise father, [Name]!
 *Theotokion:*
 Corrupt passion hath ceased, for the Virgin incorruptibly gave birth unto God the Word; beyond nature and speech she remains a Virgin!
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the demonic blood by the blood that flowed through mercy from Thy side!*[^666]
 *Troparion 1:*
 Stretching forth all thy mind unto God with unceasing meditations, thou didst not spare carnal love, mediating for thyself adoption unto good things, [Name]!
@@ -361,7 +361,7 @@ How shall I, a sinner, defiled in soul together with body, be able to search out
 **[Left Page — Fol. 129v]**
 *Common Service to Fools for Christ's Sake*
 ...and protector for those in perils and temptations! Rejoice, thou who swiftly anticipatest those who invoke thee everywhere! Rejoice, God-wise [Name]!
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace the Abrahamite children, enkindled rather by love of piety than by flame, cried out: Blessed art Thou in the temple of Thy glory, O Lord!*[^668]
 *Troparion 1:*
 Possessed, O father [Name], by Christ-like divine love to save others, joyfully, crying aloud, thou didst give over thine entire self: Blessed art Thou in the temple of Thy glory, O Lord!
@@ -371,7 +371,7 @@ Having received food given unto thee from heaven, O father [Name], therewith tho
 Having followed patristic traditions, O wise father [Name], thou didst command those crying aloud: "Blessed art Thou in the temple of Thy glory, O Lord!" to flee the pernicious impieties of Origen![^669]
 *Theotokion:*
 Rejoice, sanctified divine dwelling-place of the Most High! For through thee joy was given, O Mother of God, unto those who cry: Blessed art thou among women, O all-immaculate Sovereign Lady!
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Stretching out his hands, Daniel stopped the mouths of the lions in the pit, and the young men, lovers of piety, girded about with virtue, quenched the power of fire, crying aloud: Bless the Lord, all ye works of the Lord!*[^670]
 *Troparion 1:*
 An all-radiant star wast thou, leading unto life those that are in the mire of passions: for thou makest unclean women to live chastely, and drivest away fierce diseases, crying aloud: Bless the Lord, all ye works of the Lord!
@@ -385,7 +385,7 @@ Being sound in mind in the concealment of wise wonders, O venerable one, thou di
 The Lord alone is perfect, Who glorifies His own worthily, Who at thy carrying forth and sending unto the grave, O blessed one, honors thee with angelic glorious praises, as thou criest: Bless the Lord, all ye works of the Lord!
 *Theotokion:*
 The Lord Who delivers us shone forth from thee, O pure Virgin: Whom entreat, O Sovereign Lady, to enlighten those who hymn thee, and to deliver us from afflictions, who cry aloud: Bless the Lord, all ye works of the Lord!
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 A cornerstone was cut without hands from the uncut mountain, from thee, O Virgin, Christ, Who united separated natures: therefore rejoicing, we magnify thee, O Mother of God!*[^671]
 *Troparion 1:*
 With all thy heart, [Name], having eagerly offered thyself unto the Trinity, and having virtuously received rays therefrom, thou wast light-like, and dancest with the angels!

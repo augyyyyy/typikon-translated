@@ -4,7 +4,7 @@
 *Theotokion:*
 From the defilement of passionate thoughts cleanse my soul, O Bride of God, and by thy prayers present me pure unto God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and hear me, O God of my salvation!
 
 *Troparion:*
@@ -25,7 +25,7 @@ Thou hast appeared as a fellow-sufferer and armed companion of the martyrs, thou
 *Ikos:*
 Let us all now sing in hymns and praises, and piously laud the valiant servant of Christ's truth, as a steadfast sufferer and preacher of the faith, who cast down the enemy's snare and exposed all the soul-destroying fury of the idols; for as a lamb standing in the midst of lawless wolves, he proclaims piously the law of the Lord; doing which with one mind, we sing of the honored memory of the all-wise Thalelaeus.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The youth who came from Judea in Babylon once by the faith of the Trinity trampled down the furnace flame, singing: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -44,7 +44,7 @@ O Thou Who art marvelous in all Thy saints, O only Lover of mankind, show forth 
 *Theotokion:*
 That He might draw all unto heavenly glory, the Creator of all things was well pleased to be born of thee, O Birthgiver of God, and as Lover of mankind and Benefactor God, to be joined in the flesh with us.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Chaldean tyrant furiously kindled the furnace sevenfold for the godly; but seeing them saved by a greater power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, sing; ye people, supremely exalt Him unto all ages!
 
 *Troparion:*
@@ -59,7 +59,7 @@ Having dyed thy garment with martyr's blood, O Thalelaeus, thou didst spirituall
 *Theotokion:*
 He Who by a word composed all things out of nothing took human flesh from thee, the only Immortal One, through tender compassion, O pure one, that as God the Benefactor He might renew all that sing: Ye youths, bless; ye priests, sing; ye people, supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Every hearing was affrighted at the ineffable condescension of God, how the Most High of His own will came down even unto the flesh, from a virginal womb,[^308]
 
 === LEAF p163 === (Fol. 82r)
@@ -219,7 +219,7 @@ Have mercy on me, O God, according to Thy great mercy...
 
 *Canon of the Feast on 6, and of the Saints on 8:*
 
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 Having traversed the water as dry land and escaped the evil of Egypt, the Israelite cried aloud: Unto our Deliverer and God let us sing!
 
 *Troparion:*
@@ -236,7 +236,7 @@ O Gate of the Divine Orient, open unto me the gates of repentance, and from the 
 
 *Katavasia of the Feast.*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Lord, Fabricator of the vault of heaven and Builder of the Church,
 
 === LEAF p170 === (Fol. 85v)
@@ -262,7 +262,7 @@ Having stretched thy senses toward heaven, and having learned the beauty of the 
 *Glory... Now and ever... of the Feast; or Theotokion:*
 Having conceived Wisdom and the Word in thy womb without being consumed, O Mother of God, thou didst bear into the world Him that upholds the world, and in thine arms didst carry Him that carries all things, the Nourisher of all and Creator of creation. Therefore I pray thee, O all-holy Virgin, and in faith I glorify thee: that I may be delivered from transgressions, and on the Day of Judgment when I shall stand before the face of my Creator, O Lady, pure Virgin, grant me then thy help; for thou canst do all whatsoever thou desirest, O all-immaculate one!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.
 
 *Troparion:*

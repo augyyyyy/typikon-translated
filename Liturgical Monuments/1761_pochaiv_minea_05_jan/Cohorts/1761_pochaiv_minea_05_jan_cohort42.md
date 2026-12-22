@@ -9,7 +9,7 @@ And being a sharer in ways, and successor to the thrones of the Apostles, thou d
 *The acrostic whereof:*
 I sing in hymns Ignatius, the star of the East: Theophanes.[^2962]
 
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 *Traversing the watery deep of the Red Sea with unwetted feet, ancient Israel of old, by the cross-shaped hands of Moses, vanquished the power of Amalek in the wilderness.*
 
 *Troparion:*
@@ -27,7 +27,7 @@ I sing in hymns Ignatius, the star of the East: Theophanes.[^2962]
 *Theotokion:*
 *Thou didst bear One of the transcendent Trinity, O all-immaculate one, Who appeared in flesh from thee like unto us, by the good pleasure of the Father and the cooperation of the All-Holy Spirit, O Bride of God.*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thy Church rejoices in Thee, O Christ, crying: Thou art my strength, O Lord, and my refuge and affirmation.*
 
 *Troparion:*
@@ -54,7 +54,7 @@ Not parting from the Divine Essence, though becoming flesh in thy womb, yet God 
 *Stavrotheotokion:*
 The undefiled ewe-lamb of the Word, the incorrupt Virgin Mother, beholding Him Who sprang forth from her without pain suspended upon the Cross, lamenting maternally, cried out: Woe is me, my Child! How dost Thou suffer willingly, desiring to deliver man from the passions of dishonor?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her order, worthily crying out: Glory to Thy power, O Lord.*
 
 *Troparion:*
@@ -72,7 +72,7 @@ The undefiled ewe-lamb of the Word, the incorrupt Virgin Mother, beholding Him W
 *Theotokion:*
 *He Who by divine power fashioned all things out of nothing was born of thee, O Mother of God, enlightening the world with the radiant beams of the Godhead and with the brilliance of the knowledge of God.*
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou, my Lord, art come as a light into the world, a holy light turning from gloomy ignorance those who sing Thy praise in faith.*
 
 *Troparion:*
@@ -90,7 +90,7 @@ The undefiled ewe-lamb of the Word, the incorrupt Virgin Mother, beholding Him W
 *Theotokion:*
 *From on high the angel cried aloud the voice of joy unto thee, O Mother of God, unutterably announcing unto thee the conception of the Master.*
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will sacrifice to Thee with a voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side.*
 
 *Troparion:*
@@ -111,7 +111,7 @@ From the East thou didst shine forth today, and having enlightened all creation 
 *Ikos:*
 God, having sanctified Jeremiah from the womb, and knowing him before he was born as a foreseer that he would be a vessel of that Holy Spirit, fills him forthwith from his youthful life, and sends him as a prophet and preacher unto all to foretell in the streets His coming upon earth; so also God Himself, born of the Virgin, having come unto preaching, found from infancy a disciple worthy of His grace, the God-bearing and divine Ignatius.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *In the Persian furnace the Abrahamic youths, burning with love of piety rather than with flame, cried out: Blessed art Thou in the temple of Thy glory, O Lord.*
 
 *Troparion:*
@@ -135,7 +135,7 @@ God, having sanctified Jeremiah from the womb, and knowing him before he was bor
 *Theotokion:*
 *O consecrated divine tabernacle of the Most High, rejoice; for through thee joy was given, O Mother of God, unto those who cry: Blessed art thou among women, O all-immaculate Lady.*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Stretching out his hands, Daniel shut the lions' gaping mouths in the pit; and girded with virtue, the youths, lovers of piety, quenched the power of fire, crying aloud: Bless the Lord, all ye works of the Lord.*
 
 *Troparion:*
@@ -156,7 +156,7 @@ God, having sanctified Jeremiah from the womb, and knowing him before he was bor
 === LEAF p415 ===
 *January 29 (Fol. 207r).*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *A cornerstone was cut out from thee, the unhewn mountain, O Virgin, even Christ, Who hath joined together the separated natures; therefore, rejoicing, we magnify thee, O Mother of God.*
 
 *Troparion:*

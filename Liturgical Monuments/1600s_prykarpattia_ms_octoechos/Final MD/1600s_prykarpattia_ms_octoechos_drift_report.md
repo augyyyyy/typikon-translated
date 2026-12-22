@@ -3,7 +3,7 @@
 - **Monument ID**: `1600s_prykarpattia_ms_octoechos`
 - **Total 2-Up Mid-Sentence Seams Stitched**: 157 boundaries (`30` sub-clause seam overlaps deduplicated)
 - **Inline Locus Milestones Inserted**: `[f. XvA]`, `[f. XrA]` across all 222 leaves
-- **Total Primitive Normalization & Drift Events**: 141 (`20` Podobens/Pokoin, `39` Psalm Stichoi, `52` Weekday Heirmoi, `30` Seam Deduplications)
+- **Total Primitive Normalization & Drift Events**: 141 (`20` Podobens/Pokoin, `39` Psalm Stichoi, `52` Weekday Irmoi, `30` Seam Deduplications)
 - **True Pre-Normalization AI Translation Drift Unified**: 112 occurrences
 - **Source-Text (1630 Slavonic) Scribal Truncations & Tier 3 Variations Classified**: 18 events
 

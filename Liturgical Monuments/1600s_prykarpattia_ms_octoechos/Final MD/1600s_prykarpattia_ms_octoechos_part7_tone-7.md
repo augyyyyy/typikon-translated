@@ -74,7 +74,7 @@ As the treasure of our Resurrection, O all-hymned one, lead up from the pit and 
 
 *On Sunday at the Midnight Office, Canon to the Holy and Life-Originating Trinity.*
 
-*Ode 1, Tone 7. Heirmos: By Thy nodding upon earth, the form was transformed...*
+*Ode 1, Tone 7. Irmos: By Thy nodding upon earth, the form was transformed...*
 
 *Troparion:*
 
@@ -92,7 +92,7 @@ The unoriginate Father having begotten the co-everlasting Word, and the co-unori
 
 Thou didst appear unto Moses at the bush, O Word of God, as a cleansing fire that consumed it not at all, prefiguring Thy fleshly incarnation from the Virgin, wherewith Thou didst re-fashion mankind!
 
-*Ode 3. Heirmos: In the beginning, the heavens by Thine almighty word...*
+*Ode 3. Irmos: In the beginning, the heavens by Thine almighty word...*
 
 *Troparion:*
 
@@ -118,7 +118,7 @@ Have mercy upon Thy servants who have sinned, O Holy Trinity, and receive those 
 
 Assuage our souls afflicted with sins, O all-holy Mother of God; deliver from transgressions those who hymn thee, O Bride of God!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 All-holding, thrice-radiant Unity, divine Principle and Savior of all: protect now Thy singers, and save them from sorrow, passions, and every affliction!
 
@@ -134,7 +134,7 @@ On earth as in heaven, together with the bodiless choirs, O Unity and Trinity, w
 
 Without departing from the Father's glory, Thou didst willingly descend unto our lowliness: incarnate, O supersubstantial One, Thou didst raise us up unto divine glory, as Thou art compassionate!
 
-*Ode 5. Heirmos: Night is without light unto the unbelieving, O...*
+*Ode 5. Irmos: Night is without light unto the unbelieving, O...*
 
 *Troparion:*
 
@@ -148,7 +148,7 @@ Glorifying the Mind, the Word, and the Spirit, one divine-principled and thrice-
 
 Taking form in human nature from the holy Virgin, O Word of God, Thou didst teach us to hymn the Trinity in Unity, of one form and co-enthroned!
 
-*Ode 6. Heirmos: Sailing in the surge of the billows of...*
+*Ode 6. Irmos: Sailing in the surge of the billows of...*
 
 *Troparion:*
 
@@ -170,7 +170,7 @@ O consubstantial Trinity, three-hypostatic Unity: have mercy upon those whom Tho
 
 Brighter than fire, more efficacious than light is the mercy of thy goodness, O Lady, burning up the sins of mankind, and bedewing the thoughts of those who praise thy wonders, O most immaculate Mother of God!
 
-*Ode 7. Heirmos: The Children of old showed the fiery furnace...*
+*Ode 7. Irmos: The Children of old showed the fiery furnace...*
 
 [f. 110A] *Troparion:* [^128]
 
@@ -188,7 +188,7 @@ With earthen lips together with the immaterial ranks we sing hymns unto Thee, O 
 
 That He Who fashioned Adam might renew him again, He openly became man from thee, bringing mankind to life, who cry thus: Blessed, O all-pure one, is the fruit of thy womb!
 
-*Ode 8. Heirmos: Unconsumed by fire, communicating at Sinai...*
+*Ode 8. Irmos: Unconsumed by fire, communicating at Sinai...*
 
 *Troparion:*
 
@@ -206,7 +206,7 @@ By Thy grace make me a temple of Thy thrice-radiant dawn, O Lover of mankind; an
 
 The divine-principled Light, shining forth from thy womb, O most pure Mother of God, illumined the whole world with thrice-solar light, and revealed the earth as another heaven, singing: Bless the Lord, all ye works of the Lord; hymn and supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos: A Mother unto God and a Virgin, giving birth and remaining a virgin...*
+*Ode 9. Irmos: A Mother unto God and a Virgin, giving birth and remaining a virgin...*
 
 *Troparion:*
 
@@ -304,7 +304,7 @@ Through the Holy Spirit is a great depth of gifts, the wealth of glory, a great 
 
 *Resurrection Canon, Tone 7.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 By Thy nodding upon earth, the form was transformed, the nature of water which formerly flowed freely, O Lord; whence Israel passed dry-shod, and sings a song of victory unto Thee!
 
@@ -322,7 +322,7 @@ The sorrows of our foremother Eve were loosed; for having escaped pangs, without
 
 *Another Canon, of the Cross and Resurrection, Same Tone.*
 
-*Ode 1. Heirmos: In the deep He overwhelmed Pharaoh...*
+*Ode 1. Irmos: In the deep He overwhelmed Pharaoh...*
 
 *Troparion:*
 
@@ -338,7 +338,7 @@ Thou didst appear as the only Virgin even after childbirth; for thou didst bear 
 
 *Another Canon to the Mother of God.*
 
-*Ode 1. Heirmos: By Thy nod upon earth is fashioned the...*
+*Ode 1. Irmos: By Thy nod upon earth is fashioned the...*
 
 *Troparion:*
 
@@ -352,7 +352,7 @@ Beholding those wounded by the arrow of sin, the Word [f. 113A] beholding them, 
 
 Mankind's nature became subject unto death, corruptible and mortal, O Lady; but having conceived Life, thou didst lead it up from corruption unto life!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 In the beginning having established the heavens by Thine almighty Word, O Lord Savior, and all their host by the all-creating and divine Spirit: establish me upon the immovable rock of Thy confession!
 
@@ -368,7 +368,7 @@ Cleansing me from the wound, who was wounded in soul by the serpent's bite, O Ch
 
 By the prayers of Thy Mother who knew not man, grant peace unto the world [^132] [f. 114A] O Savior, and give victory unto the king over opposing enemies, and vouchsafe those who glorify Thee to partake of Thine ineffable glory!
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 The flaming sword Thou didst quench with the blood that flowed from Thy side, O Lord, when lawless people nailed Thee to the tree of the Cross; whereby the Thief found Paradise, and I boast in hope of the Cross, that receiving remission of sins for its sake, O Christ, I may hymn Thee!
 
@@ -380,7 +380,7 @@ Risen from Thy tomb, O Christ, Thou didst first appear unto the women, and didst
 
 The Lord Whom thou didst receive in a virginal womb, and Whom thou didst bear in the flesh, O pure one: through thy maternal prayers grant Him to be propitious unto us, His servants, as we know thee alone as a haven of compassion towards God!
 
-*Another Canon to the Mother of God. Heirmos: The serpent creeping out of Eden...*
+*Another Canon to the Mother of God. Irmos: The serpent creeping out of Eden...*
 
 *Troparion:*
 
@@ -394,7 +394,7 @@ Blessed is the fruit of thy womb, O Virgin Mother of God, joy of all; for thou d
 
 Thou didst bear eternal Life and Light and Peace unto us, O Mother of God, Virgin, calming through faith and confession of thy grace the ancient warfare of men towards God and the Godhead!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Without leaving the Father's bosom, and descending unto earth, O Christ God, I have heard the mystery of Thy dispensation, and I have glorified Thee, O only Lover of mankind!
 
@@ -410,7 +410,7 @@ Before the judgment seat, the lawless judge holds Him guilty as the condemned; a
 
 As truly the Mother of God, pray Thy Creator and Son [^133] [f. 115A] O all-immaculate one, to direct me unto the saving haven of His glorious will!
 
-*Another Canon. Heirmos: The Prophet, beholding the last things...*
+*Another Canon. Irmos: The Prophet, beholding the last things...*
 
 *Troparion:*
 
@@ -424,7 +424,7 @@ Thou wast lifted up upon the Cross, and didst loose the sin of Forefather Adam; 
 
 Proceeding from the mountain of the Pharan division, the Virgin was enrolled with the servants, delivering all from slavery, ruling unto the ages: therefore we glorify thee who gavest birth!
 
-*Another Canon to the Mother of God. Heirmos: Without leaving the Father's bosom...*
+*Another Canon to the Mother of God. Irmos: Without leaving the Father's bosom...*
 
 *Troparion:*
 
@@ -438,7 +438,7 @@ Thou didst bear God for mankind, O pure one, incarnate of thy pure blood, delive
 
 The rational nature celebrates a sacred ministry: shining [f. 115A] forth from thee, O all-hymned one, having now learned the ineffable mystery of thy childbirth, O most blessed one!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Night without light unto the faithless, O Christ, but unto the faithful enlightenment in enjoyment of Thy words; therefore early in the morning do I rise unto Thee, and hymn Thy Godhead!
 
@@ -454,7 +454,7 @@ By Thy divine power, O Christ, through fleshly weakness Thou didst cast down the
 
 Thou didst bear God, O pure Mother, divinely incarnate from thee, O all-hymned one; since thou knewest not male seed, but didst give birth from the Holy Spirit!
 
-*Another Canon. Heirmos: O Lord my God, from the night I rise early unto Thee...*
+*Another Canon. Irmos: O Lord my God, from the night I rise early unto Thee...*
 
 *Troparion:*
 
@@ -468,7 +468,7 @@ Thee Who didst destroy all the power of the tyrant by the might of Thine incompr
 
 O Mother of the King and God, all-hymned Mother of God: through thy prayers send down cleansing of transgressions unto those who ever praise thee in faith and love with hymns!
 
-*Another Canon to the Mother of God. Heirmos: Night without light unto the faithless...*
+*Another Canon to the Mother of God. Irmos: Night without light unto the faithless...*
 
 *Troparion:*
 
@@ -482,7 +482,7 @@ Having now found eternal deliverance through thee, O Virgin, fervently we cry un
 
 Finding thee alone as a lily among thorns, shining with the brightness of purity and with the lights of virginity, O all-hymned one, the Bridegroom brought thee as a bride!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Sailing in the surge of worldly cares, sinking with the ship through sins, and cast before the soul-destroying beast, like Jonah I cry unto Thee, O Christ: Lead me up from the deadly deep!
 
@@ -498,7 +498,7 @@ Looking upon Thy living and not-made-with-hands temple, which was destroyed by s
 
 Who among men can declare the image of thine ineffable childbirth, O all-immaculate Virgin, Bride of God, for our sake? For God the uncircumscribed Word was united unto me, and became flesh from thee!
 
-*Another Canon. Heirmos: I cried unto the Lord in my affliction...*
+*Another Canon. Irmos: I cried unto the Lord in my affliction...*
 
 *Troparion:*
 
@@ -512,7 +512,7 @@ Death was destroyed, and Hades was despoiled; for Christ is risen, making a path
 
 O most pure Lady, certain Hope: preserve those who in love hymn thee as the true Mother of God!
 
-*Another Canon to the Mother of God. Heirmos: Sailing in the surge...*
+*Another Canon to the Mother of God. Irmos: Sailing in the surge...*
 
 *Troparion:*
 
@@ -534,7 +534,7 @@ No longer can the dominion of death hold mankind; for Christ came down, shatteri
 
 The nethermost parts below trembled today, Hades and death, before the One of the Trinity; the earth shook, and the gatekeepers of Hades, seeing Thee [f. 117A] were terrified! And all creation, rejoicing with the Prophets, sings unto Thee a song of victory, unto our Deliverer God, Who hath now destroyed the power of death! Let us shout aloud and cry out unto Adam and unto those born of Adam: The Tree hath led him in again; come forth, ye faithful, unto the Resurrection!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 Of old the Children showed the fiery furnace dew-bearing, hymning the one God and saying: O God of our fathers, supremely exalted, blessed art Thou!
 
@@ -550,7 +550,7 @@ All creation hymns Thee, O Christ, risen from the tomb; for Thou, the supremely 
 
 Rejoice, daughter of corruptible Adam; rejoice, only Bride of God; rejoice, through whom corruption was driven away, for thou didst bear God, Whom implore [^136] [f. 118A] O pure one, that we all may be saved!
 
-*Another Canon. Heirmos: The Children of old showed the fiery furnace...*
+*Another Canon. Irmos: The Children of old showed the fiery furnace...*
 
 *Troparion:*
 
@@ -564,7 +564,7 @@ O Thou Who wast pierced in the side, and by the sprinkling of divine blood didst
 
 Orthodoxly we theologize the indivisible Nature: God the unoriginate Father, and the Word and Spirit of the same dominion, crying: Blessed art Thou, O consubstantial Trinity!
 
-*Another Canon to the Mother of God. Heirmos: The Children did not burn in the furnace...*
+*Another Canon to the Mother of God. Irmos: The Children did not burn in the furnace...*
 
 *Troparion:*
 
@@ -578,7 +578,7 @@ Isaiah of old was cleansed, O Maiden, having received the coal, seeing in figure
 
 Symbolic types of old [f. 118A] of thy divine childbirth beholding, the divine Prophets, joyfully singing, cried aloud: O God of our fathers, supremely exalted and supremely glorified!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Communing with the fire on Sinai without burning, the bush revealed God unto slow-tongued and heavy-voiced Moses; and the zeal of God showed the three Children unharmed singers in the fire: All ye works of the Lord, bless the Lord, and supremely exalt Him unto the ages!
 
@@ -594,7 +594,7 @@ Our flesh, which was assumed by the Creator, being incorruptible before the Pass
 
 Thy precious and all-immaculate [giving birth], O Virgin, cleansed the foul and abominable defilement of the world, and became the cause of our reconciliation unto God, O all-pure one; therefore [^137] [f. 119A] thee, O Virgin, do we supremely exalt unto all ages!
 
-*Another Canon. Heirmos: The only unoriginate...*
+*Another Canon. Irmos: The only unoriginate...*
 
 *Troparion:*
 
@@ -608,7 +608,7 @@ Him Who abolished the dominion of death, and rose with glory from the tomb, and 
 
 The only Tender-hearted, the pre-eternal Word, Who in the last times was born of a Virgin, and loosed the ancient curse: praise Him, ye priests; supremely exalt Him, ye people, unto the ages!
 
-*Another Canon to the Mother of God. Heirmos: Communing with the fire without burning...*
+*Another Canon to the Mother of God. Irmos: Communing with the fire without burning...*
 
 *Troparion:*
 
@@ -620,7 +620,7 @@ Piously thy womb hymns thee, O pure one, which held God ineffably incarnate, Who
 
 [f. 119A] By the flashings of thy light, make those who hymn thee light-bearing, O Mother Virgin who gavest birth to the Light; for thou wast shown to be the dwelling of Light, shining with light upon those who cry: All ye works of the Lord, bless the Lord, and supremely exalt Him unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Having given birth without experience of corruption, and having lent flesh unto the all-craftsman Word, O Mother who knewest not man, Virgin Mother of God, vessel of the Uncontainable, dwelling-place of thine uncircumscribed Creator: thee do we magnify!
 
@@ -636,7 +636,7 @@ Let those who do not believe in the resurrection of bodies go unto the tomb of C
 
 Honoring the Trinity not in Godhead, but in Persons; nor the Unity in Persons, but in Godhead: we cut off those who divide It, and we refute again those who dare [^138] [f. 120A] confusion concerning It: Whom we magnify!
 
-*Another Canon. Heirmos: A Mother unto God and a Virgin, giving birth...*
+*Another Canon. Irmos: A Mother unto God and a Virgin, giving birth...*
 
 *Troparion:*
 
@@ -654,7 +654,7 @@ Light from Light, the Father's radiance of glory, shone forth ineffably; as in d
 
 I know no other God beside Thee, the Church cries unto Thee, Who hast chosen Thy Bride from the unbelieving nations; grant therefore salvation unto the faithful, O Word, through the prayers of her who bore Thee, as Thou art tender-hearted!
 
-*Another Canon to the Mother of God. Same Heirmos.*
+*Another Canon to the Mother of God. Same Irmos.*
 
 *Troparion:*
 
@@ -758,10 +758,10 @@ Thou didst bear the Son and the Father's Word in the flesh for our sake, as He H
 [^131]: Folio 113 begins on the facing leaf, containing the conclusion of the Hymns of Degrees, the Matins Prokeimenon, and the opening of the Sunday Matins Canons (Ode 1 of the Resurrection, Cross-Resurrection, and Theotokos Canons) in Tone 7.
 [^132]: Folio 114 begins on the facing leaf, containing Ode 3 of the Tone 7 Sunday Matins Canons.
 [^133]: Folio 115 begins on the facing leaf, containing Ode 4 of the Tone 7 Sunday Matins Canons.
-[^134]: Folio 116 begins on the facing leaf, containing Ode 5 and the opening Heirmos of Ode 6 of the Tone 7 Sunday Matins Canons.
+[^134]: Folio 116 begins on the facing leaf, containing Ode 5 and the opening Irmos of Ode 6 of the Tone 7 Sunday Matins Canons.
 [^135]: Folio 117 begins on the facing leaf, containing the continuation of the Tone 7 Sunday Matins Canons (Ode 6, Kontakion, and Ikos).
 [^136]: Folio 118 begins on the facing leaf, containing the continuation of the Tone 7 Sunday Matins Canons (Ode 7).
 [^137]: Folio 119 begins on the facing leaf, containing the continuation of the Tone 7 Sunday Matins Canons (Ode 8).
 [^138]: Folio 120 begins on the facing leaf, containing the continuation of the Tone 7 Sunday Matins Canons (Ode 9).
-[^139]: Folio 121 begins on the facing leaf, containing the Sunday Resurrection Stichera at the Praises (Lauds) in Tone 7.
+[^139]: Folio 121 begins on the facing leaf, containing the Sunday Resurrection Stichera at the Praises (Praises) in Tone 7.
 [^140]: Folio 122 begins on the facing leaf, containing the Sunday Beatitudes at the Liturgy in Tone 7.

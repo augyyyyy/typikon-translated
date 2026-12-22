@@ -10,7 +10,7 @@ Christ the Savior showed the apostles to be clouds of voluntary rain, drowning t
 *Theotokion:*
 Pure of blemishes and defilements, and a temple of every holiness, thou didst give birth unto the all-sacred Word of God, co-unoriginate with the Father; therefore we hymn thee, O Virgin, and exalt thee above all unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 A cornerstone was cut out from thee, the unhewn mountain, O Virgin, even Christ, Who joined together the sundered natures; therefore rejoicing, we magnify thee, O Theotokos![^157]
 
 *Troparion:*
@@ -102,7 +102,7 @@ O adornment of the passion-bearers of Christ, and eyes of the Church of Christ, 
 
 *At Matins, the Canon of the Saints on 6, whereof the Acrostic is: "I sing of Sergius the passion-bearer, and of the ever-memorable Bacchus. By Theophanes, Tone 4."*[^166]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Thy victorious right hand has been glorified in strength in a manner befitting God; for it, O Immortal One, as all-powerful, shattered the adversaries...
 
 === LEAF p75 ===
@@ -123,7 +123,7 @@ Stripped for Christ's sake of noble birth, homeland, and honor, ye rejoiced; and
 *Theotokion:*
 Entreat the Word Whom thou didst bear, Who came unto us in the flesh, to be merciful and kindly unto the faithful, O Mother of Him; for we have acquired thee as our protectress and salvation.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein: gird me with power from on high, that I may cry unto Thee, O Holy One: The animate temple of Thine ineffable glory, O Lover of mankind![^168]
 
 *Troparion:*
@@ -149,7 +149,7 @@ Falling into many-woven tribulations from enemies visible and invisible, held fa
 *Stavrotheotokion:*
 The Ewe-lamb, beholding the Lamb, Shepherd, and Deliverer upon the Cross, cried aloud weeping, and bitterly lamenting, cried: The world indeed rejoices, receiving deliverance through Thee, but my womb burns, beholding Thy Crucifixion, which Thou endurest for the tender mercy of compassion, O long-suffering Lord, abyss of mercy, inexhaustible fountain! Be compassionate, and grant remission of transgressions unto those who with faith chant Thy divine Sufferings!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Habakkuk, with foresighted eyes looking upon thee as the mountain overshadowed by the grace of God, foretold that from thee should come forth the Holy One of Israel, for our salvation and renewal![^169]
 
 *Troparion:*
@@ -171,7 +171,7 @@ Divine Bacchus and most excellent Sergius, by the yearly...
 *Theotokion:*
 The sword that guards the gates of Eden now yields unto the faithful; and beholding them marked by the precious blood of Him that was born of thy womb, O all-immaculate one, and by grace, it joyfully receives them.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O Christ Who didst enlighten the ends of the world with the brightness of Thy coming, and didst illumine them with Thy Cross: enlighten with the light of Thy divine knowledge the hearts of those who orthodoxly hymn Thee!
 
 *Troparion:*
@@ -186,7 +186,7 @@ By endurance, and courage of soul, and fortitude of thought, the glorious pair o
 *Theotokion:*
 Thou didst shine forth, O Mother of Him, as the dawn, bearing upon thy hands the unsetting Sun of true righteousness, united in flesh according to hypostasis; therefore we all glorify thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The deepest abyss has surrounded us, and there is none to deliver; we are counted as sheep for the slaughter; save Thy people, O our God, for Thou art the strength and restoration of the weak![^170]
 
 *Troparion:*
@@ -210,7 +210,7 @@ Having manfully armed your mind against the enemies, ye destroyed all their dece
 *Ikos:*
 Living in the heavens, O Christ, Sergius and Bacchus, and being filled with divine light from Thee: hasten quickly to forestall me who walk in the darkness of ignorance, and rescue me from passions, O Thou Who alone art immortal; having sent down upon me the garment of repentance, that with a radiant mind I may sing of their light-bearing feast, and cry aloud rejoicing: Good and pleasant it is to be with God!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 We the faithful behold thee as a spiritual furnace, O Theotokos; for as the exalted One saved the three youths, so He wholly renewed the world in thy womb, the praised and most glorious God of our fathers![^172]
 
 *Troparion:*
@@ -225,7 +225,7 @@ Having become living animate temples of God, and living as sufferers, being trul
 *Theotokion:*
 Thou wast a most pure temple and a spiritual ark, having received the uncontainable and incomprehensible Creator in thy womb, the only-begotten God the Word, O blessed, all-immaculate Theotokos!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 In the furnace the children of Israel, as in a crucible, shone more purely than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord, chant and exalt Him above all unto all ages![^173]
 
 *Troparion:*
@@ -246,7 +246,7 @@ Direct my path of virtues, O Master Christ, by the prayers of the martyrs, and d
 *Theotokion:*
 I bless thee as the true Mother of our God, and with the angel I bring unto thee: Rejoice, O pure, all-immaculate Theotokos; for unceasingly all the works of the Lord sing of thee and exalt thee above all unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The fiery bush that burned yet was unconsumed showed forth a type of thy pure birthgiving; and now we pray thee to quench the furnace of temptations raging against us, that we may unceasingly magnify thee, O Theotokos![^174]
 
 *Troparion:*

@@ -139,7 +139,7 @@ Using the apostate tyrant as his tool, the enemy full of hatred sought by an evi
 
 *Tone 8.*
 
-*Ode 1. Heirmos:* Having passed through the water as upon dry land, and having escaped the evil of Egypt, the Israelite cried aloud: "Unto our Redeemer and God let us sing!" (Exod. 14:21–31)
+*Ode 1. Irmos:* Having passed through the water as upon dry land, and having escaped the evil of Egypt, the Israelite cried aloud: "Unto our Redeemer and God let us sing!" (Exod. 14:21–31)
 
 *Troparion:* Knowing thee as a lover of God, O Theodore, and held fast by thine inevitable love, I dedicate soul, body, and words of praise unto thee!
 
@@ -151,7 +151,7 @@ Using the apostate tyrant as his tool, the enemy full of hatred sought by an evi
 *Both now...*  
 *Theotokion:* The ranks of Angels and of men unceasingly praise thee, O Bride of God and Mother; for in thine embrace thou didst carry their Creator as an infant!
 
-*Ode 3. Heirmos:* Thou art the firm foundation of those that flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee!
+*Ode 3. Irmos:* Thou art the firm foundation of those that flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee!
 
 *Troparion:* A song from my lips and a prayer from an aching soul do I offer: have compassion on it, O passion-bearer Theodore!
 
@@ -163,7 +163,7 @@ Using the apostate tyrant as his tool, the enemy full of hatred sought by an evi
 *Both now...*  
 *Theotokion:* Thee have all we Christians acquired as a refuge and a wall; thee do we unceasingly glorify in song, O unwedded Bride!
 
-*Ode 4. Heirmos:* I have heard, O Lord, the mystery of Thy dispensation; I have considered Thy works, and have glorified Thy Divinity!
+*Ode 4. Irmos:* I have heard, O Lord, the mystery of Thy dispensation; I have considered Thy works, and have glorified Thy Divinity!
 
 === LEAF p297 ===
 *Troparion:* As a knower of divine mysteries in understanding, O blessed Theodore, thou didst confess the shameless proclamation of the Divine Nativity!
@@ -175,7 +175,7 @@ Using the apostate tyrant as his tool, the enemy full of hatred sought by an evi
 
 *Theotokion:* O unplowed field that didst grow the life-creating ear of corn which gives life unto the world: O Mother of God, save those who hymn thee!
 
-*Ode 5. Heirmos:* Rising early, we cry unto Thee: "Lord, save us, for Thou art our God, and beside Thee we know none other!"
+*Ode 5. Irmos:* Rising early, we cry unto Thee: "Lord, save us, for Thou art our God, and beside Thee we know none other!"
 
 *Troparion:* "Love God Who hath loved you!" didst thou cry aloud, O athlete Theodore, unto the martyrs suffering together with thee!
 
@@ -187,7 +187,7 @@ Using the apostate tyrant as his tool, the enemy full of hatred sought by an evi
 *Both now...*  
 *Theotokion:* As a Virgin after childbearing do we hymn thee, O Mother of God; for thou didst bear God the Word unto the world!
 
-*Ode 6. Heirmos:* Cleanse me, O Savior, for many are my transgressions, and lead me up from the abyss of evils, I pray Thee; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation!
+*Ode 6. Irmos:* Cleanse me, O Savior, for many are my transgressions, and lead me up from the abyss of evils, I pray Thee; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation!
 
 *Troparion:* How weak, how powerless is the haughtiness of vain gods! Pleading with men for their own avenging, defeated in the contest by true martyrs who proclaim the truth!
 
@@ -202,7 +202,7 @@ Using the apostate tyrant as his tool, the enemy full of hatred sought by an evi
 *Glory... Both now... Kontakion, Tone 8:*  
 Having received the faith of Christ into thy heart as a shield, thou didst trample down the opposing powers, O much-suffering athlete; and thou hast been crowned forever with a heavenly crown, O Theodore, as unconquered!
 
-*Ode 7. Heirmos:* The Children of Judea who of old came down to Babylon trampled underfoot the flame of the furnace by faith in the Trinity, chanting: "O God of our fathers, blessed art Thou!" (Dan. 3:23–26)
+*Ode 7. Irmos:* The Children of Judea who of old came down to Babylon trampled underfoot the flame of the furnace by faith in the Trinity, chanting: "O God of our fathers, blessed art Thou!" (Dan. 3:23–26)
 
 *Troparion:* Thou wast wounded in body for the sake of the Word Who was wounded in the flesh for our sake; and rejoicing nobly therein, thou didst cry aloud, O passion-bearer Theodore: "O God of our fathers, blessed art Thou!"
 
@@ -217,7 +217,7 @@ Having received the faith of Christ into thy heart as a shield, thou didst tramp
 *Theotokion:* As Thou didst desire to accomplish our salvation, O Savior, Thou didst dwell in the womb of the Virgin, whom Thou hast shown forth unto the world as a protectress: O God of our fathers, blessed art Thou!
 
 === LEAF p299 ===
-*Ode 8. Heirmos:* Sevenfold the tyrant in his rage did heat the furnace for the God-fearing ones; but beholding them saved by a greater power, he cried unto the Creator and Redeemer: "Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!" (Dan. 3:19–57)
+*Ode 8. Irmos:* Sevenfold the tyrant in his rage did heat the furnace for the God-fearing ones; but beholding them saved by a greater power, he cried unto the Creator and Redeemer: "Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!" (Dan. 3:19–57)
 
 *Troparion:* Blinded in mind, the leader of the lawless impiously threatened thee who worshippest God, saying: "Why hast thou senselessly placed thy hope in a mere man who died by violence?" But thou didst cry aloud: "Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!"
 
@@ -229,7 +229,7 @@ Having received the faith of Christ into thy heart as a shield, thou didst tramp
 *Both now...*  
 *Theotokion:* By bodily prefigurations, diverse riddles, and signifying prophetic utterances, the God-inspired prophets foretold thy supernatural and marvelous childbearing, O Virgin; therefore, rejoicing, we piously praise thee, supremely exalting Christ unto all ages!
 
-*Ode 9. Heirmos:* Thee who art unwedded, Mother and Virgin of God, who didst bear the divine Word beyond understanding, truly God, higher than the most pure powers: with unceasing glorification do we magnify!
+*Ode 9. Irmos:* Thee who art unwedded, Mother and Virgin of God, who didst bear the divine Word beyond understanding, truly God, higher than the most pure powers: with unceasing glorification do we magnify!
 
 *Troparion:* The fuel of thy martyrdom, O Theodore, was the divine desire; therefore fuel did thy body become unto the material fire, through which, rejoicing, thou didst go forth unto the divine fire, O passion-bearer, favorite of God, Theodore!
 
@@ -244,7 +244,7 @@ Having received the faith of Christ into thy heart as a shield, thou didst tramp
 *Both now...*  
 *Theotokion:* Thee who didst hold in thine arms the invisible God Who is hymned in the heavens by all the angelic Powers, and through whom salvation is ever granted unto us in tribulation: we magnify!
 
-*Heirmos (repeated):* Thee who art unwedded, Mother and Virgin of God, who didst bear the divine Word beyond understanding, truly God, higher than the most pure powers: with unceasing glorification do we magnify!
+*Irmos (repeated):* Thee who art unwedded, Mother and Virgin of God, who didst bear the divine Word beyond understanding, truly God, higher than the most pure powers: with unceasing glorification do we magnify!
 
 *Then: Trisagion. Troparion: "Great are the achievements of faith" (see fol. 281).*[^790] *Glory... Kontakion of the holy Martyr Theodore: "Having received the faith of Christ into thy heart as a shield" (see fol. 284).*[^791] *Both now... Theotokion:*  
 *Theotokion:* As a protectress of all and a mighty defense have we sinners acquired thee, O all-pure one: thy fervent help, O Virgin Mother Mary, the salvation of Christians! Therefore cease not to entreat the Savior on our behalf, that He may grant us forgiveness!
@@ -258,4 +258,4 @@ Having received the faith of Christ into thy heart as a shield, thou didst tramp
 *And at "Lord, I have cried," we sing 6 Stichera: Martyrika from the Octoechos, 3, in the Tone of the week; and unto Saint Theodore, 3. Glory... unto Theodore: "Employing the apostate tyrant as his tool..." Both now... Tone 2: of the week. "O Gladsome Light," without entrance. The Readings.*  
 *At the Aposticha: Idiomelon of the day, twice; and Martyrikon, Tone 5: "Blessed is the army of the King of heaven..." Glory... unto Theodore, Tone 2: "I honor thee, the namesake of divine gifts..." (it was written among the Stichera at "Lord, I have cried"). Both now... Theotokion: "All my hope..."*  
 *"Now lettest Thou Thy servant depart." Trisagion. After "Our Father," Troparion: "Great are the achievements of faith." Glory... Both now... Theotokion: "All thy mysteries are beyond comprehension." Then the Litany: "Have mercy on us, O God."*  
-*And the Priest vests in a purple phelonion, and begins: "Blessed is our God." And we say Psalm 142: "O Lord, hear my prayer." And the rest, as indicated above. The Canon on 4. And after the completion of the Canon, instead of "It is truly meet," we sing the Heirmos of Ode 9: "Thee who art unwedded..."*
+*And the Priest vests in a purple phelonion, and begins: "Blessed is our God." And we say Psalm 142: "O Lord, hear my prayer." And the rest, as indicated above. The Canon on 4. And after the completion of the Canon, instead of "It is truly meet," we sing the Irmos of Ode 9: "Thee who art unwedded..."*

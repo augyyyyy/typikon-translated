@@ -157,7 +157,7 @@ From on high didst Thou descend, O Compassionate One; Thou didst accept three da
 
 *Glory... both now... Theotokion:* O Good One, Who for our sake wast born of a Virgin, and didst endure crucifixion, who by death didst despoil death, and didst manifest the Resurrection as God: despise not those whom Thou hast fashioned with Thy hand; show forth Thy love for mankind, O Merciful One; accept the Theotokos who bore Thee, who prays for us; and save, O our Savior, a despairing people.
 
-*On Saturday at Compline. Supplicatory Canon to the Most Holy Theotokos. Tone 8. Ode 1. Heirmos:*
+*On Saturday at Compline. Supplicatory Canon to the Most Holy Theotokos. Tone 8. Ode 1. Irmos:*
 Let us sing unto the Lord, Who led His people through the Red Sea: for He alone is gloriously glorified.
 
 *Refrain:* Most Holy Sovereign Lady Theotokos, save us.
@@ -173,7 +173,7 @@ Let us sing unto the Lord, Who led His people through the Red Sea: for He alone 
 === LEAF p869 ===
 ...the shadow of thy countenance, and with honor and love venerate thee in fear: hear my supplicatory voice.
 
-*Ode 3. Heirmos:* Thou art the confirmation of those that hasten unto Thee, O Lord; Thou art the light of the darkened, and my spirit praises Thee.
+*Ode 3. Irmos:* Thou art the confirmation of those that hasten unto Thee, O Lord; Thou art the light of the darkened, and my spirit praises Thee.
 
 *Troparion 1:* Anciently the Patriarch's ladder prefigured thee, O all-immaculate one; for the descent of Angels manifested the divine descent of God unto us, coming down into thy womb.
 
@@ -183,7 +183,7 @@ Let us sing unto the Lord, Who led His people through the Red Sea: for He alone 
 
 *Both now:* I have thee as one who art close unto the Master, O all-glorious Sovereign Lady: the book of my deeds have I laid upon thee in faith; keep not silence to have compassion on me.
 
-*Ode 4. Heirmos:* From the overshadowed mountain, O Word, the prophet in a divine manner perceived that Thou wast to be incarnate of the only Theotokos, and with fear he glorified Thy power.
+*Ode 4. Irmos:* From the overshadowed mountain, O Word, the prophet in a divine manner perceived that Thou wast to be incarnate of the only Theotokos, and with fear he glorified Thy power.
 
 *Troparion 1:* Arrayed as with golden necklaces, O Bride of the Father, having received grace and been adorned with the comeliness of virginity, thou wast shown forth as the Mother of the Son of God.
 
@@ -193,7 +193,7 @@ Let us sing unto the Lord, Who led His people through the Red Sea: for He alone 
 
 *Both now:* They withdraw from God and therefore perish, who reject the icons of thy Son, O Mother of God, Virgin Theotokos, through which they that honor thee are saved.
 
-*Ode 5. Heirmos:* Dispel the darkness of my soul, O Christ God, Giver of light, having driven away the primeval darkness of the abyss; and grant me the light of Thy commandments, O Word, that waking early I may glorify Thee.
+*Ode 5. Irmos:* Dispel the darkness of my soul, O Christ God, Giver of light, having driven away the primeval darkness of the abyss; and grant me the light of Thy commandments, O Word, that waking early I may glorify Thee.
 
 *Troparion 1:* Having assembled together with the divine Gabriel, let us faithfully cry aloud unto the Theotokos: Rejoice, O holy Virgin, full of grace, the Lord is with thee, Who for thy sake consumed sorrow and granted joy.
 
@@ -204,7 +204,7 @@ Let us sing unto the Lord, Who led His people through the Red Sea: for He alone 
 
 *Both now:* Without seed didst thou bud forth Him Who before all creation was the Offshoot of the Father, ageless and without beginning, through the Divine Spirit, O pure Mother of God: the likeness of Whose form we all revere.
 
-*Ode 6. Heirmos:* Accept me, held fast by many sins, O Lover of mankind, who fall down before Thy compassions, as Thou didst the Prophet, O Lord, and save me.
+*Ode 6. Irmos:* Accept me, held fast by many sins, O Lover of mankind, who fall down before Thy compassions, as Thou didst the Prophet, O Lord, and save me.
 
 *Troparion 1:* As the mirror of virginity and the pure receptacle of the Godhead, we praise thee with hymns, O unwedded Virgin.
 
@@ -218,6 +218,6 @@ Let us sing unto the Lord, Who led His people through the Red Sea: for He alone 
 *Sessional Hymn. Tone 8:*
 To thee, the Champion Leader, do we, thy servants, dedicate a thank-offering of victory, having been delivered from evils, O Theotokos: but as thou hast invincible might, free us from all dangers, that we may cry unto thee: Rejoice, O Bride Unwedded!
 
-*Ode 7. Heirmos:* The fire in Babylon was once put to shame by God's condescension; therefore the children in the furnace, dancing with joyful step as in a flowery garden, sang: Blessed art Thou, O God of our fathers.
+*Ode 7. Irmos:* The fire in Babylon was once put to shame by God's condescension; therefore the children in the furnace, dancing with joyful step as in a flowery garden, sang: Blessed art Thou, O God of our fathers.
 
 *Troparion 1:* Thou wast shown forth as the mediatress of our joy, O Virgin, and of grace...

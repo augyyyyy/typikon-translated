@@ -62,9 +62,9 @@ Filled from on high with rays and enlightened with divine brightness, O Apostle 
 *Thou followedst Christ:*
 *It is written at the Aposticha Glory.*
 
-*Canon of the feast, with the heirmos, on 6; and of the Apostle, on 8, Tone 8.*
+*Canon of the feast, with the irmos, on 6; and of the Apostle, on 8, Tone 8.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The wonderworking rod of Moses of old, striking crosswise and dividing the sea, drowned Pharaoh the charioteer; but it saved fugitive Israel, fleeing on foot, who sang a song unto God.
 
 *Troparion:*
@@ -79,7 +79,7 @@ God the Foreknower perceived the nobility of thy soul, O disciple, and the stead
 *Theotokion:*
 The Angel of Great Counsel of the Father appeared unto the world from the Virgin Mother, having taken flesh; He shows thee forth as a disciple adorned with virtues, O God-proclaiming James, who eloquently preachest His words. Katavasia of the feast.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou Who in the beginning established the heavens with understanding, and founded the earth upon the waters...
 
 === LEAF p185 ===
@@ -110,7 +110,7 @@ Having caught the nations, the glorious Apostle taught the ends of the earth to 
 *Or Theotokion:*
 Having conceived Wisdom and the Word in thy womb without being consumed, O Mother of God, thou didst give birth unto the world to Him Who holds the world, and heldest in thine embrace Him Who upholds all, the Nourisher of all and Creator of creation. Therefore I pray thee, O all-holy Virgin, and with faith I glorify thee, that I may be delivered from transgressions; and in the day of judgment, when I am to stand before the face of my Creator, O Sovereign Lady, pure Virgin, grant me then thy help: for thou canst do all things whatsoever thou desirest, O all-hymned one.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing, Who leftest not the bosom of the Father, and visitedst our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind.
 
 *Troparion:*
@@ -131,7 +131,7 @@ Having given thyself wholly over to the Master's nod, O God-radiant disciple, th
 *Theotokion:*
 Thou art the boast of the faithful, O unwedded one; thou art the protectress, thou also the refuge of Christians, a rampart and a haven; for thou bearest supplications unto thy Son, O all-immaculate one, and savest from perils those who with faith and love know thee as the pure Mother of God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Why hast Thou cast me away from Thy face, O Light never-setting, and alien darkness hath covered me, wretch that I am? But turn me, and direct my paths toward the light of Thy commandments, I pray Thee.
 
 *Troparion:*
@@ -148,7 +148,7 @@ The bright cloud of the Word, shining with the glory of deification, overshadowe
 
 
 === LEAF p187 ===
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The abyss of sins and the tempest of transgressions trouble me, and drag me into the depth of violent despair; but stretch forth unto me Thy strong hand, as unto Peter, O Helmsman, and save me.
 
 *Troparion:*
@@ -169,7 +169,7 @@ Having heard the divine voice calling thee, thou neglectedst paternal love, and 
 *Ikos:*
 Being together with thy brother in the heavenly mansions, by your divine prayers drive away the Hagarenes who now trample holy places, walking with defiled and unclean feet, cutting off the devices of the tormentors; and those who are now held captive by them because of the multitude of our sins, vouchsafe deliverance:[^211] so that gathered together into one we may behold the divine Transfiguration of the Lord.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The fire in Babylon of old was ashamed before the condescension of God; therefore the youths in the furnace, dancing with rejoicing feet as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers.
 
 *Troparion:*
@@ -187,7 +187,7 @@ In thee the Great Giver fulfilled the promises, when thou wast borne up unto Him
 *Theotokion:*
 In two natures indeed, but not in two persons, we preach Him Who was incarnate of thee, O Mother; Whom we depict in the flesh and worship the depiction of His form, having through thee been reconciled unto God, O pure one.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Sevenfold the Chaldean tyrant frantically kindled the furnace for the pious; but having seen them saved by a higher power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye people, supremely exalt [Him] unto all ages.
 
 *Troparion:*
@@ -202,7 +202,7 @@ Thou wast marvelous, O glorious one, by the brightness of martyrdom and the true
 *Theotokion:*
 The tongues of orators cannot praise thee, O Parent of God, Mary, Bride of God; for thou gavest birth to God Who is over all, O pure Maiden, the Creator and Deliverer; unto Whom we cry: Ye youths, bless; ye priests, hymn; ye people, supremely exalt [Him] unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Heaven was amazed at this, and the ends of the earth were astonished, that God appeared in the flesh unto men, and thy womb became more spacious than the heavens; therefore the ranks of angels and men magnify thee, O Theotokos.
 
 *Troparion:*

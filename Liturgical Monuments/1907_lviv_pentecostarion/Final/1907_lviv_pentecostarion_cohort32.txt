@@ -35,7 +35,7 @@ With fear did the women come unto the tomb, hastening to anoint Thy Body with sw
 
 *On Tuesday of the Myrrh-bearing Women, the Three-Ode Canon, whose acrostic is: ΧΡΙΣΤΕ ΣΩΣΟΝ ΜΕ, that is: Christ, save me.*[^540]
 
-*Tone 2. Ode 2. Heirmos:*
+*Tone 2. Ode 2. Irmos:*
 Give ear, O my people, unto my law: incline your ear unto the words of my mouth; for I have called upon Thy Name, O Lord!
 
 *Troparion [Χ]:*
@@ -53,7 +53,7 @@ Groaning and shedding tears, the divine women reached the holy tomb, and became 
 *Both now and for ever and unto ages of ages. Amen. Theotokion [τ]:*
 Thou didst receive the Ruler of all, O all-immaculate Sovereign Lady, Who crushed the gates of hades and arose, as He said, on the third day!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Unto Him Who of old on Mount Sinai prefigured the wonder of the Virgin unto Moses in the bush: chant, bless, and supremely exalt Him unto all ages!
 
 *Troparion [ε]:*
@@ -71,7 +71,7 @@ Thou didst appear, O Merciful One, unto Thy disciples in many signs during forty
 *Troparion [σ]:*
 Thou art the life of all, Thou art the consolation of the dead and the living, O Word, both joy and enlightenment, Who didst shine forth from the Virgin, and didst arise from the tomb on the third day in glory!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Who among the earthborn ever heard of such a thing? Or who hath ever seen that a Virgin was found to have conceived in her womb, and without travail gave birth unto an Infant? Such is thy wonder, and thee, O pure Mother of God, do we magnify!
 
 *Troparion [ω]:*
@@ -157,7 +157,7 @@ Having come unto Thy tomb, O Savior, the venerable Myrrh-bearing women, anointin
 *Then: "Having beheld the Resurrection of Christ..." Psalm 50.*
 
 === LEAF p316 ===
-*The Canon of the feast with the heirmoi to 8; and the Menaion to 4.*
+*The Canon of the feast with the irmoi to 8; and the Menaion to 4.*
 
 *The Kontakion and Exapostilarion of the feast.*
 
@@ -197,7 +197,7 @@ is me, O most sweet Jesus! Whom a little while ago the sun, seeing hanging upon 
 
 *On Wednesday of the Myrrh-bearing Women, the Three-Ode Canon, whose acrostic is: Ἠγέρθη ὁ Σωτήρ, that is: The Savior is risen.*[^545]
 
-*Tone 2. Ode 3. Heirmos:*
+*Tone 2. Ode 3. Irmos:*
 The wilderness hath blossomed as a lily, O Lord, the barren church of the Gentiles, by Thy coming, wherein my heart hath been established!
 
 *Troparion [Η]:*
@@ -212,7 +212,7 @@ All creation was filled with joy, O Merciful Lord, by Thy Rising from the dead; 
 *Both now and for ever and unto ages of ages. Amen. Theotokion [ρ]:*
 A sword pierced thy soul, O Pure and all-immaculate Lady, when thou didst behold Christ being crucified; but thou didst rejoice, seeing Him risen from the tomb!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The fiery furnace of old in Babylon divided its operation by the command of God, consuming the Chaldeans, but moistening with dew the faithful who chant: Bless the Lord, all ye works of the Lord!
 
 *Troparion [θ]:*
@@ -228,7 +228,7 @@ When the morning came, the women came with haste unto the tomb, and stooping dow
 *Both now and for ever and unto ages of ages. Amen. Theotokion [σ]:*
 Hymning thee, the radiant Cloud of the noetic Sun, O full of the grace of God, we glorify thee: enlighten our hearts, driving away all the darkness of despondency and passions, O Bride of God!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The Son of the Unoriginate Begetter, God and Lord, incarnate of the Virgin, hath appeared unto us, to enlighten those in darkness, and to gather the dispersed: therefore do we magnify the all-hymned Mother of God!
 
 *Troparion [ω]:*

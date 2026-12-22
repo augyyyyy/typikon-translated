@@ -20,7 +20,7 @@ Thy martyr, O Lord, Hermias, in his suffering received an incorrupt crown from T
 
 *Canon, the composition of Joseph.[^422] Tone 8.*
 
-*Ode 1, Heirmos:* Having traversed the water as dry land, and escaped the evil of Egypt, the Israelite cried out: Let us sing unto our Deliverer and God!
+*Ode 1, Irmos:* Having traversed the water as dry land, and escaped the evil of Egypt, the Israelite cried out: Let us sing unto our Deliverer and God!
 
 *Troparion 1:* A star shining with divine light, thou wast recognized by the radiance of martyrdom, brightly illuminating all who honor thee purely in faith, O Hermias.
 
@@ -36,7 +36,7 @@ Thy martyr, O Lord, Hermias, in his suffering received an incorrupt crown from T
 
 To have compassion and save thy servants.
 
-*Ode 3, Heirmos:* Thou art the confirmation of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.
+*Ode 3, Irmos:* Thou art the confirmation of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.
 
 *Troparion 1:* Thou wast the adornment of sufferers, O wise one, by God-illumined grace; therefore we in the world piously honor thee.
 
@@ -58,7 +58,7 @@ For after God, O Theotokos, I, humble, flee unto thy divine protection, falling 
 
 She who in the end gave birth in the flesh unto Thee Who wast begotten of the unoriginate Father, seeing Thee hanging upon the Cross, O Christ, cried out: "Woe is me, most beloved Jesus! How is it that Thou, Who art glorified as God by the angels, art now willingly crucified by lawless men, O Son? I hymn Thee, O longsuffering One!"
 
-*Ode 4, Heirmos:* I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.
+*Ode 4, Irmos:* I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.
 
 *Troparion 1:* The streams of thy blood quenched the fire of polytheism; and unto the faithful they appeared as dew, O passion-bearing martyr worthy of wonder.
 
@@ -72,7 +72,7 @@ She who in the end gave birth in the flesh unto Thee Who wast begotten of the un
 
 Therefore with hymns we honor thee.
 
-*Ode 5, Heirmos:* Why hast Thou cast me away from Thy presence, O Never-setting Light? And alien darkness hath covered me, wretched one; but turn me back, and direct my ways toward the light of Thy commandments, I pray Thee.
+*Ode 5, Irmos:* Why hast Thou cast me away from Thy presence, O Never-setting Light? And alien darkness hath covered me, wretched one; but turn me back, and direct my ways toward the light of Thy commandments, I pray Thee.
 
 *Troparion 1:* Crushed in body by many tortures, O all-glorious martyr, by grace thou didst bring about the shattering and destruction of the carved idols; therefore, by divine grace, thou healest the spiritual afflictions of all the pious.
 
@@ -82,7 +82,7 @@ Therefore with hymns we honor thee.
 
 *Theotokion:* As a spiritual lampstand did the Prophet of old behold thee in the Spirit, O Maiden, bearing the lamp, Christ the Lord, Who with ineffable light enlightens all of us who honor thee in faith, O all-immaculate one.
 
-*Ode 6, Heirmos:* Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou hear me, O God of my salvation!
+*Ode 6, Irmos:* Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou hear me, O God of my salvation!
 
 *Troparion 1:* Having an earnest desire toward God, O all-blessed one, thou didst endure with joy the pains and tearings of thy divine body, as though another were suffering, beholding the crowns.
 
@@ -101,7 +101,7 @@ He that zealously struggled for Christ, and acquired courage in valiant gray hai
 
 Hermias: having trampled underfoot the malicious plotting of the lawless by the power of Christ, He remained unharmed by the venomous drinks, crying aloud: "God is with me, and no one is against me!"
 
-*Ode 7, Heirmos:* The Children having arrived from Judea in Babylon of old, by faith in the Trinity trampled down the flame of the furnace, singing: O God of our fathers, blessed art Thou!
+*Ode 7, Irmos:* The Children having arrived from Judea in Babylon of old, by faith in the Trinity trampled down the flame of the furnace, singing: O God of our fathers, blessed art Thou!
 
 *Troparion 1:* Looking with uprightness of mind unto God Who is able to save, thou didst endure the pains of thy valiant body, O Hermias, singing: O God of our fathers, blessed art Thou!
 
@@ -111,7 +111,7 @@ Hermias: having trampled underfoot the malicious plotting of the lawless by the 
 
 *Theotokion:* Thou wast adorned with beauty, O Virgin, having given birth unto the beautiful Christ, Who likened Himself unto us and led all the broken up unto life; therefore in faith we ever glorify thee in hymns.
 
-*Ode 8, Heirmos:* Having become victors over the tyrant and the flame by Thy grace, clinging closely unto Thy commandments, the Children cried out: Bless the Lord, all ye works of the Lord!
+*Ode 8, Irmos:* Having become victors over the tyrant and the flame by Thy grace, clinging closely unto Thy commandments, the Children cried out: Bless the Lord, all ye works of the Lord!
 
 *Troparion 1:* Strengthened by the true law, O sufferer Hermias, rejoicing thou didst despise the command of the lawless; and through great struggles, O blessed one, thou didst fervently receive the dwellings in the highest unto the ages.
 
@@ -121,7 +121,7 @@ Hermias: having trampled underfoot the malicious plotting of the lawless by the 
 
 *Theotokion:* Thou wast revealed to be wider than the heavens, having contained God in thy womb; pray Him unceasingly, O Virgin, to deliver me from the sin that now constrains me, that having expanded in works of piety, I may bless thee in faith.
 
-*Ode 9, Heirmos:* Heaven was dismayed thereat, and the ends of the earth were amazed, that
+*Ode 9, Irmos:* Heaven was dismayed thereat, and the ends of the earth were amazed, that
 
 === LEAF p235 === (Fol. 118r)
 

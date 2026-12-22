@@ -3,9 +3,9 @@
 
 "Magnify, O my soul, the Lord Who was transfigured on Tabor."
 
-*Then the Heirmos: "Thy childbearing was revealed incorrupt..." After this, the second choir sings the same refrain and the Heirmos; and to the second canon they sing the same refrain.*
+*Then the Irmos: "Thy childbearing was revealed incorrupt..." After this, the second choir sings the same refrain and the Irmos; and to the second canon they sing the same refrain.*
 
-*Ode 9. Heirmos [Canon 1, Tone 4]:*[^169]
+*Ode 9. Irmos [Canon 1, Tone 4]:*[^169]
 
 Thy childbearing was revealed incorrupt: God came forth from thy womb, and as One bearing flesh appeared upon the earth, and dwelt with men; therefore, O Theotokos, all we magnify thee.
 
@@ -19,7 +19,7 @@ Having seen things new and most glorious, and having heard the Father's voice, t
 
 O unchangeable Image of Him Who is, immovable, immutable Seal, O Son, Word, Wisdom, and Arm, Right Hand, and Power of the Most High, Thee do we hymn together with the Father and the Spirit.
 
-*Another Heirmos [Canon 2, Tone 8]:*[^170]
+*Another Irmos [Canon 2, Tone 8]:*[^170]
 
 Every hearing was struck with awe at the ineffable condescension of God, how the Most High willingly came down even unto the flesh, being made man from the virginal womb; therefore, O all-pure Theotokos, we the faithful magnify thee.
 
@@ -107,7 +107,7 @@ Christ took Peter, James, and John into a high mountain apart, and was transfigu
 
 *Gospel of Matthew, pericope 70 [Matthew 17:1–9].*[^182]
 
-*Instead of "It is truly meet," the Heirmos:* "Thy childbearing was revealed incorrupt..." *And until the Apodosis.*
+*Instead of "It is truly meet," the Irmos:* "Thy childbearing was revealed incorrupt..." *And until the Apodosis.*
 
 *Communion Verse:* O Lord, in the light of Thy face shall we walk, and in Thy Name shall we rejoice forever.[^183]
 
@@ -201,9 +201,9 @@ Upon Mount Tabor wast Thou transfigured, O God, in the midst of the most wise El
 
 *Glory... Both now... the same.*
 
-*Canon of the Feast with the Heirmos to 8, by Kyr Cosmas, Tone 4:*[^195]
+*Canon of the Feast with the Irmos to 8, by Kyr Cosmas, Tone 4:*[^195]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 The choruses of Israel with undrenched feet, having passed through the Red Sea and the watery deep, seeing the chariot-commanding enemies drowned therein, sang with rejoicing: Let us sing unto our God, for He hath been glorified!
 
@@ -218,7 +218,7 @@ Today Christ on Mount Tabor, having shone clearly with divine radiance as He pro
 
 *Canon of the Saint, to 4. The work of Theophanes, Tone 6:*[^196]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 As Israel journeyed on foot through the deep as on dry land, seeing the pursuer Pharaoh drowned, he cried aloud: Let us sing unto God a song of victory!
 
@@ -234,7 +234,7 @@ Skillfully didst thou observe that the created sun is not God; but from visible 
 
 Thee, O all-holy Virgin, who didst bear the Son of God, Who became like unto us for our sake: we the faithful proclaim as the pure Mother of God, and we bless thee.
 
-*Ode 3. Heirmos [Canon of the Feast, Tone 4]:*[^197]
+*Ode 3. Irmos [Canon of the Feast, Tone 4]:*[^197]
 
 The bow of the mighty hath grown weak, and the weak have girded themselves with strength; therefore my heart is established in the Lord.
 
@@ -244,7 +244,7 @@ Having clothed Thyself with whole Adam, O Christ, changing the nature that was d
 
 Of old leading Israel in the wilderness by a pillar of fire and a cloud, today on Mount Tabor Christ hath shone ineffably in the light.
 
-*Another Heirmos [Canon of the Saint, Tone 6]:*[^198]
+*Another Irmos [Canon of the Saint, Tone 6]:*[^198]
 
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
@@ -275,7 +275,7 @@ Having left the Persian service, thou didst come unto the Good One, O glorious o
 
 The hidden lightning of Thine essence, O Christ, and of divine majesty beneath the flesh, didst Thou show upon the holy mountain, O Benefactor, shining upon the disciples who were with Thee. And understanding Thy glory to be unbearable, they cried out: "Holy art Thou, for being unapproachable, Thou hast been seen in the flesh unto the world, O only Lover of mankind!"
 
-*Ode 4. Heirmos [Canon of the Feast, Tone 4]:*[^202]
+*Ode 4. Irmos [Canon of the Feast, Tone 4]:*[^202]
 
 I heard of Thy glorious dispensation, O Christ God, that Thou wast born of the Virgin, that Thou mightest deliver from deception those who cry: Glory to Thy power, O Lord!
 
@@ -290,7 +290,7 @@ Talking together, they stood before Thee in a servantlike manner, O Master Chris
 === LEAF p80 ===
 Those who came upon Tabor proclaimed the glorious things for the sake of Thy Cross: Moses who of old foresaw Thee in the fire and the bush, and Elijah who was taken up in the chariot of fire, O Christ.
 
-*Another Heirmos [Canon of the Saint, Tone 6]:*[^203]
+*Another Irmos [Canon of the Saint, Tone 6]:*[^203]
 
 Christ is my power, God and Lord, the venerable Church sings in a manner befitting God, crying aloud from a pure mind, keeping festival in the Lord.
 
@@ -306,7 +306,7 @@ Easily did thy divinely-wise desire loose the bonds of nature, and quench the fu
 
 My strength is God and the Lord, O Virgin Theotokos; the Word Who ran before, being incarnate from thine incorrupt womb, hath granted us life.
 
-*Ode 5. Heirmos [Canon of the Feast, Tone 4]:*[^204]
+*Ode 5. Irmos [Canon of the Feast, Tone 4]:*[^204]
 
 O Christ the Creator, in Whose light the works sing of Thee as in light, the everlasting, first-created Light: guide our paths in Thy light!
 
@@ -320,7 +320,7 @@ The immutable nature, mingled with the human, having abundantly laid bare the li
 
 When Thy disciples beheld Thee, the everlasting Radiance, shining in the Father's glory, O Christ, they cried unto Thee: In Thy light guide our paths!
 
-*Another Heirmos [Canon of the Saint, Tone 6]:*[^205]
+*Another Irmos [Canon of the Saint, Tone 6]:*[^205]
 
 With Thy divine light, O Good One, illuminate the souls of those who lovingly rise early unto Thee, I pray, to know Thee, O Word of God, the true God, calling us forth from the darkness of sin.
 

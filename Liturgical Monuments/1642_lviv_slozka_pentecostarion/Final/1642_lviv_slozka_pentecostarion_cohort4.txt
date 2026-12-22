@@ -25,7 +25,7 @@ This came to pass as the Holy Spirit moved their tongues unto the glory and high
 
 He Himself, hiding, concealed Himself, and at other times spoke unto them in parables. Through Thine ineffable compassion, O Christ our God, make us victors over irrational passions, and vouchsafe us to behold Thy radiant victory over death and Thy joyful and life-bearing Resurrection, and have mercy on us, now and ever and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thou Who didst save Thy children of Abraham in the fire, and didst slay the Chaldeans who unjustly ensnared the righteous: O Lord God of the fathers, praised above all, blessed art Thou![^125]
 
 *Troparion 1:*
@@ -38,7 +38,7 @@ The innocent throng, an age yet in infancy, in a manner worthy of God praised Th
 With branches the multitudes lauded Thee, O Christ, crying: "Blessed is the King of the ages Who comes!" O Lord God of the fathers, praised above all, blessed art Thou!
 *Katavasia: Thou Who didst save Thy children of Abraham in the fire...*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Be glad, O Jerusalem; keep festival, ye that love Zion! For the Lord of hosts, reigning unto the ages, is come: let all the earth stand in awe before His face, and let it cry aloud: All ye works, praise the Lord![^126]
 
 *Troparion 1:*
@@ -52,7 +52,7 @@ The transgressing assembly of the disobedient is deprived of divine gifts, for t
 *Katavasia: Be glad, O Jerusalem...*
 *Magnify, O Jerusalem... The "More honorable" is not sung.*[^129]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 God is the Lord, and hath appeared unto us: make ready the feast, and rejoicing come, let us magnify Christ with palms and branches, crying in hymns: Blessed is He that comes in the name of the Lord our Savior![^130]
 
 *Troparion 1:*
@@ -178,7 +178,7 @@ O deceitful and adulterous assembly, which kept not faith with its husband, why 
 
 === LEAF p36 ===
 
-*At Matins: At "God is the Lord," Troparion of the feast (3 times). After the 1st Kathisma and after the 2nd: Sessional Hymns and Reading of the day. After the 3rd Kathisma: Sessional Hymn of the feast and Reading of the feast. Polyeleos, and Sessional Hymn of the feast and Reading. Songs of Ascents: 1st Antiphon of Tone 4. Prokeimenon: "Proclaim from day to day the salvation of our God" (Psalm 95:2 LXX). "Let every breath..." Gospel of the feast. Psalm 50. Sticheron of the feast. Canon of the feast with the Heirmos on 6, and the Triode on 8. Katavasia: the Heirmos in the Triodion, both choirs together. And where there is no Triode, we chant the Canon of the feast with the Heirmos on 12. Katavasia of the feast. After Ode 3: Kontakion of the day, and Reading of the feast: "Joy again..." After Ode 6: Kontakion of the feast and Ikos, and Reading in the Prologue. At Ode 9: the "More honorable" is not sung. Exapostilarion of the feast. Glory... of the day. Both now... of the feast. At the Praises: Stichera of the feast on 4. Glory... of the feast, Tone 6: "The mystery hidden from the ages..." Both now... of the day, Tone 8: "Unto the withered fig tree..." At the Aposticha: idiomela of the day with their usual verses: "We were filled in the morning..." Verse 2: "And let the brightness..." Glory... of the day, Tone 8: "A second Eve..." Both now... of the feast, in the same Tone: "Let the heavens rejoice..." Troparion of the feast. Litany, and 3 great Prostrations. "Come, let us worship..." (3 times), and the First Hour. And at its conclusion, 3 great prostrations with the prayer; and the Catechesis of Saint Theodore the Studite, and the Dismissal. And the usual exit into the Narthex.*
+*At Matins: At "God is the Lord," Troparion of the feast (3 times). After the 1st Kathisma and after the 2nd: Sessional Hymns and Reading of the day. After the 3rd Kathisma: Sessional Hymn of the feast and Reading of the feast. Polyeleos, and Sessional Hymn of the feast and Reading. Songs of Ascents: 1st Antiphon of Tone 4. Prokeimenon: "Proclaim from day to day the salvation of our God" (Psalm 95:2 LXX). "Let every breath..." Gospel of the feast. Psalm 50. Sticheron of the feast. Canon of the feast with the Irmos on 6, and the Triode on 8. Katavasia: the Irmos in the Triodion, both choirs together. And where there is no Triode, we chant the Canon of the feast with the Irmos on 12. Katavasia of the feast. After Ode 3: Kontakion of the day, and Reading of the feast: "Joy again..." After Ode 6: Kontakion of the feast and Ikos, and Reading in the Prologue. At Ode 9: the "More honorable" is not sung. Exapostilarion of the feast. Glory... of the day. Both now... of the feast. At the Praises: Stichera of the feast on 4. Glory... of the feast, Tone 6: "The mystery hidden from the ages..." Both now... of the day, Tone 8: "Unto the withered fig tree..." At the Aposticha: idiomela of the day with their usual verses: "We were filled in the morning..." Verse 2: "And let the brightness..." Glory... of the day, Tone 8: "A second Eve..." Both now... of the feast, in the same Tone: "Let the heavens rejoice..." Troparion of the feast. Litany, and 3 great Prostrations. "Come, let us worship..." (3 times), and the First Hour. And at its conclusion, 3 great prostrations with the prayer; and the Catechesis of Saint Theodore the Studite, and the Dismissal. And the usual exit into the Narthex.*
 
 *At the third hour of the day, the klepalo is sounded, and there is a Litiya outside the monastery. And having returned, we chant the Third Hour, and the Sixth with Kathisma and with Reading; and we read the Tetra-Evangelion. And in them are said the Troparion and Kontakion of the feast. Likewise also the Ninth Hour with all its order. And we chant the Beatitudes simply without singing, and the rest. After Our Father: Kontakion of the feast; "Lord, have mercy" (40 times), and 3 great prostrations, and the prayer: "O All-Holy Trinity..." and the Dismissal. And immediately: "Come, let us worship..." (3 times). And we begin Vespers from prostrations, and without Kathisma. At "Lord, I have cried," idiomela Stichera of the day, 4; and of the feast, 3; and to the Archangel, Prosomoia, 3. Glory... of the day, Tone 8: "Unto the withered fig tree..." Both now... of the feast, Tone 6: "The Archangel was sent..." Entrance with the Gospel. "O Gladsome Light..." Prokeimenon and Reading of the day, and of the feast (4 times). Then: "Let my prayer be set forth..." and 3 prostrations. Then the Little Litany, and the Trisagion. Prokeimenon, Epistle, Alleluia of the feast. Gospel of the feast and of the day, and the rest. The Divine Liturgy of Saint John Chrysostom. Communion Hymn of the feast.*
 
@@ -189,7 +189,7 @@ O deceitful and adulterous assembly, which kept not faith with its husband, why 
 *It is necessary to know this also: that throughout all Passion Week there is no Apodosis of the Annunciation of the Theotokos, and we do not chant her Canon at Compline. Likewise also to the Archangel: we chant his Canon at Compline, except on Great Friday.* [Mark this well][^151]
 
 *If the Annunciation of the All-Holy Theotokos falls on Great Monday, and if it is her temple or the temple of the Archangel Gabriel,*
-*then we celebrate with an Apodosis. On Sunday evening, we celebrate according to the Typikon: likewise also on Monday. On Great Tuesday at Matins: Troparion: "Behold, the Bridegroom comes..." (3 times). After the 2nd Kathisma: Sessional Hymn in the Triodion. Canon of the feast with the Heirmos on 8; Heirmos twice, Troparia on 6, and to the Archangel on 6. Katavasia of the Theotokos. Where there is a Triode in the Triodion, we chant the Canon of the Theotokos with the Heirmos on 4, and to the Archangel on 2 (two for one), and in the Triodion on 8. Katavasia: in the Triodion the Heirmos, both choirs together. After Ode 3: Kontakion of the Theotokos and her Sessional Hymn. After Ode 6: Kontakion in the Triodion. If it is the temple of the Archangel Gabriel, then after Ode 3, Kontakion in the Triodion; after Ode 6, Kontakion to the Archangel. At Ode 9: the "More honorable" is not sung. Exapostilarion of the day. Glory... Both now... of the Theotokos. At the Praises: Stichera in the Triodion, 3; and to the Archangel, 3. Glory... in the Triodion. Both now... of the Theotokos. At the Aposticha: Stichera in the Triodion. Glory... in the Triodion. Both now... of the Theotokos. And the rest of the service of the day and of the Theotokos. Or if the Superior decides, let it be sung on the remaining days of this week.* [Mark this well]
+*then we celebrate with an Apodosis. On Sunday evening, we celebrate according to the Typikon: likewise also on Monday. On Great Tuesday at Matins: Troparion: "Behold, the Bridegroom comes..." (3 times). After the 2nd Kathisma: Sessional Hymn in the Triodion. Canon of the feast with the Irmos on 8; Irmos twice, Troparia on 6, and to the Archangel on 6. Katavasia of the Theotokos. Where there is a Triode in the Triodion, we chant the Canon of the Theotokos with the Irmos on 4, and to the Archangel on 2 (two for one), and in the Triodion on 8. Katavasia: in the Triodion the Irmos, both choirs together. After Ode 3: Kontakion of the Theotokos and her Sessional Hymn. After Ode 6: Kontakion in the Triodion. If it is the temple of the Archangel Gabriel, then after Ode 3, Kontakion in the Triodion; after Ode 6, Kontakion to the Archangel. At Ode 9: the "More honorable" is not sung. Exapostilarion of the day. Glory... Both now... of the Theotokos. At the Praises: Stichera in the Triodion, 3; and to the Archangel, 3. Glory... in the Triodion. Both now... of the Theotokos. At the Aposticha: Stichera in the Triodion. Glory... in the Triodion. Both now... of the Theotokos. And the rest of the service of the day and of the Theotokos. Or if the Superior decides, let it be sung on the remaining days of this week.* [Mark this well]
 
 *Be it clearly known that in this holy and great week we complete the Psalter once:*[^152]
 *On Saturday at Vespers: 1 Kathisma. On Palm Sunday at Matins: 2 Kathismata. On Great Monday at Matins: 3 Kathismata. And at the Third Hour: 2 Kathismata; and 2 Kathismata [at the Sixth Hour]. At the Ninth Hour there is no Kathisma; and at "In my distress I cried..." (Psalm 119 LXX) at Vespers. On Great Tuesday at Matins: 3 Kathismata; and at the Hours: 2 Kathismata. On Great Wednesday: at Matins: 3 Kathismata; and at the Hours: 2 Kathismata. And we finish here. For at Compline and the Great [Services] the Psalter is not read. On Great Saturday: "Blessed are the undefiled..." (Psalm 118 LXX) at the Tomb.* [Mark this well]
@@ -198,7 +198,7 @@ O deceitful and adulterous assembly, which kept not faith with its husband, why 
 
 *Compline on the Same Palm Sunday*[^153]
 *At Compline we chant the Triode of Great Monday, the composition of Lord Andrew of Crete. We do likewise on the remaining evenings of Great Week at Compline.*
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 Unto Him Who broke wars with His arm, and led Israel through the Red Sea: let us sing unto Him as unto our Redeemer, for He is glorified![^154]
 
 *Troparion 1:*
@@ -231,7 +231,7 @@ The rod of Moses and the rod of Aaron had a strange transformation and a dispens
 *Sessional Hymn, Tone 4, Podoben: "Thou hast appeared today" (Яви́лся есѝ днесь):*
 Let not the condemnation of the fig tree overtake thee; but hasten to render good fruits of the heart, like clusters of grapes, unto thy Creator Christ, bringing them unto Him in repentance![^159]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Unto Him Who was manifested on the holy mountain, and in the fiery bush revealed the mystery of the Virgin unto Moses: praise ye the Lord, and supremely exalt Him unto the ages![^160]
 
 *Troparion 1:*
@@ -262,9 +262,9 @@ As a Unity in essence I hymn Thee, as a Trinity in Persons I honor Thee: O Fathe
 The Theotokos entreats Thee, O Christ; the choir of Thine Apostles entreats Thee: to grant Thy peace unto Thy world, and to bestow Thy compassions richly upon us unto the ages!
 
 *We praise, we bless, we worship the Lord, singing and supremely exalting Him unto the ages.*
-*Heirmos: Unto Him Who was manifested on the mountain...*
+*Irmos: Unto Him Who was manifested on the mountain...*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Virginity is alien unto mothers, and childbearing is strange unto virgins: yet in thee, O Theotokos, both were accomplished. Therefore all the generations of the earth unceasingly magnify thee![^166]
 
 *Troparion 1:*
@@ -299,7 +299,7 @@ It is alien unto lawless ones to glorify Thee, the unoriginate Essence, Father, 
 *Both now... Theotokion:*
 We bring unto Thee the Theotokos in intercession: through her prayers and those of Thine Apostles, make us partakers of Thy good things, O Good One, and vouchsafe us the radiance of Thy Resurrection, O Savior!
 
-*And again the Heirmos: Virginity is alien unto mothers... Then the rest as usual, and the Dismissal.*
+*And again the Irmos: Virginity is alien unto mothers... Then the rest as usual, and the Dismissal.*
 
 ## Great and Holy Monday: Matins[^173]
 
@@ -332,7 +332,7 @@ The present day brings brightly the beginnings of the Lord's Passions. Come ther
 === LEAF p40 ===
 
 *The Triode: The composition of Lord Cosmas.*[^178]
-*Bearing the acrostic: ΤΗ ΔΕΥΤΕΡΑ ("On the second day", that is, Monday: for Sunday is called the first day among Greeks and Latins). Heirmos chanted twice; Troparia on 12; afterward both choirs sing the Heirmos together. Tone 2. Ode 1. Heirmos:*
+*Bearing the acrostic: ΤΗ ΔΕΥΤΕΡΑ ("On the second day", that is, Monday: for Sunday is called the first day among Greeks and Latins). Irmos chanted twice; Troparia on 12; afterward both choirs sing the Irmos together. Tone 2. Ode 1. Irmos:*
 Unto Him Who by His divine command dried up the untraversed, billowing sea, and guided the people of Israel to pass through: let us sing unto the Lord, for He is gloriously glorified![^179]
 
 *Troparion 1 (Acrostic: T):*

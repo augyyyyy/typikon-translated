@@ -11,7 +11,7 @@ Showing forth unto the people the image of the Creator, Who of His own will was 
 *Theotokion:*
 As rain Christ came down into Thy womb, and truly gave drink unto all creation, drying up the turbid rivers of idol frenzy, as the only Benefactor.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The life-receiving, ever-flowing fountain; the light-bearing lampstand of grace; the animate temple; the all-pure tabernacle, more spacious than heaven and earth: as the Mother of God do we the faithful magnify thee![^232]
 
 *Troparion:*
@@ -54,7 +54,7 @@ Thy martyrs, O Lord, in their sufferings received incorruptible crowns from Thee
 
 *Canon, whose acrostic is: "I sing the God-crowned company of martyrs." Tone 5.*[^236]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Unto God the Savior, Who guided the people through the sea with dry feet, and drowned Pharaoh with all his host: unto Him alone let us sing, for He is glorified![^237]
 
 *Troparion:*
@@ -69,7 +69,7 @@ Faithfully bound together in oneness of soul, ye turned away from deceit, and we
 *Theotokion:*
 O all-pure Mother of God, unceasingly pray unto God Who was incarnate of thee and not separated from the paternal bosom, to save from every distress those whom He created!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 By the power of Thy Cross, O Christ, establish my mind, that I may hymn and glorify Thy saving ascension![^238]
 
 *Troparion:*
@@ -96,7 +96,7 @@ He Who sits upon the throne of the Cherubim, and in the paternal...
 *Stavrotheotokion:*
 Seeing Thee hanging upon the Cross, O Christ, she who in the end gave birth unto Thee in the flesh, Who wast begotten of the Unoriginate Father, cried aloud: Woe is me, O my most beloved Jesus! How art Thou, Who art glorified as God by the angels, now willingly crucified by lawless men, O Son? I hymn Thee, O Long-suffering One!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard the report of the power of the Cross, how Paradise was opened thereby, and I cried aloud: Glory to Thy power, O Lord![^239]
 
 *Troparion:*
@@ -111,7 +111,7 @@ Having beheld the Unapproachable Light, the passion-bearers sitting in prison de
 *Theotokion:*
 The power of the Only One made thee to dwell, and made thee a paradise, having the Tree of Life in the midst, the Mediatress and Lord.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Rising early at dawn we cry aloud unto Thee: O Lord, save us, for Thou art our God; for other than Thee we know none else![^240]
 
 *Troparion:*
@@ -126,7 +126,7 @@ Ye were revealed as the field of the Most High, O all-praised holy ones, reaped 
 *Theotokion:*
 Cease not, O Mother of God, praying unto Him Whom thou didst bear, to save our souls, who diligently hymn thee!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The abyss encompassed me, the sea-monster became my grave; but I cried aloud unto Thee, the Lover of mankind, and Thy right hand saved me, O Lord![^241]
 
 *Troparion:*
@@ -147,7 +147,7 @@ What word can declare the wonder of thy seedless conception, O all-spotless one?
 *Kontakion, Tone 2, Podoben: "The First-Fruits" (Ꙗ҆́кѡ нача́тки):*
 For the sake of Christ, O martyrs, ye endured many torments, and cast down all the polytheism of idols, and destroyed the godlessness of every deceit, having trampled these down by the power of Christ; ye teach us all faithfully to cry aloud: Alleluia![^242]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thou Who in the fiery furnace didst save the hymn-singing youths: Blessed is the God of our fathers![^243]
 
 *Troparion:*
@@ -162,7 +162,7 @@ Standing before God, O crowned sufferers, with joy pray unto Him for us!
 *Theotokion:*
 As our salvation we beseech thee, O Mother of God: pray for us unto Him Who was incarnate of thee!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Who was begotten of the Father before the ages, the Son and God, and in these latter times was incarnate of the Virgin Mother: sing, ye priests; supremely exalt Him, ye people, unto all ages![^244]
 
 *Troparion:*
@@ -177,7 +177,7 @@ Having dyed yourselves with the streams of your blood, O praiseworthy ones, ye r
 *Theotokion:*
 Thou wast revealed as higher than the Cherubim, O pure Mother of God, having carried in thy womb Him Who sits upon them; Whom with the bodiless hosts we mortals glorify and supremely exalt unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thee, who beyond mind and word didst ineffably give birth in time unto the Timeless One, the Mother of God: we the faithful in oneness of mind magnify![^245]
 
 *Troparion:*

@@ -9,7 +9,7 @@ The undefiled Virgin of old, beholding upon the Tree God, Whom she bare from a s
 
 *At Matins, both canons of the Octoechos, without the martyria; and of the saint on 6; whose acrostic is: "The Persian martyr James do I hymn with songs." A work of Joseph. Tone 2.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Come, ye people, let us sing a song unto Christ God, Who divided the sea and guided the people whom He brought out of the bondage of Egypt; for He hath been glorified.
 
 *Troparia:*
@@ -22,7 +22,7 @@ Having shown youthful resistance, as a victor thou wast accounted worthy of hono
 *Theotokion:*
 The prophetic trumpets proclaimed thee, preaching the mystery concerning thee, O Virgin Theotokos, and beholding thy wonders from afar.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Establish us in Thee, O Lord, Who by the Tree didst slay sin, and plant Thy fear in the hearts of us who sing of Thee.
 
 *Troparia:*
@@ -47,7 +47,7 @@ Having fallen into the mire of sins, and having no firm standing, the tempest of
 *Staurotheotokion:*
 The Virgin and Mother of the Redeemer, standing beside the Cross in pain, weeping with tears, cried out maternally: "What is this strange and most glorious thing, O Son? Thou Who pourest forth dispassion unto all men art crucified upon the Cross between condemned ones,[^1116] pierced in the side, and given gall to drink by him whose hands Thou didst fashion![^1117] But arise, and grant remission of transgressions unto those who sing in faith of Thy divine sufferings."
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the report of Thy dispensation, and I glorified Thee, O only Lover of mankind.
 
 *Troparia:*
@@ -63,7 +63,7 @@ quenched.
 *Theotokion:*
 Direct my thoughts, O all-pure one, unto the calm harbor of thy dispassion and purity.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O Giver of light and Maker of the ages, O Lord, guide us in the light of Thy commandments; for besides Thee, no other God do we know.
 
 *Troparia:*
@@ -78,7 +78,7 @@ Thy sufferings grant cleansing from my spiritual defilements, O glorious martyr[
 *Theotokion:*
 Offering with heart and tongue a voice that witnesses unto thy honorable and awe-inspiring childbearing, we now name thee the pure Theotokos.[^1121]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Floating in the abyss of sins,[^1122] I call upon the unfathomable abyss of Thy tender mercy: lead me up from corruption, O God.
 
 *Troparia:*
@@ -103,7 +103,7 @@ command and threat, O James, thou didst despise, and didst appear as an honored 
 *Ikos:*
 From the soul let us all groan, shedding tears, as we behold the martyr bitterly dismembered. Like roaring dogs they came together and tore in pieces the limbs of the marvelous and valiant martyr among witnesses. What then is this? Let me tell it, if ye will, wait a little while, and I shall recount all unto you with diligence: how in one single day death came to pass, as James in body was pruned like a vine-branch.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 When the golden image was worshiped on the plain of Dura, Thy three youths despised the godless decree: cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -116,7 +116,7 @@ Blessed art thou, and well is it with thee now, O most blessed one, having conqu
 *Theotokion:*
 Thou hast appeared as a golden-shining lampstand of the unwaning Light and torch of divine radiance, illuminating the whole world with the beam of honorable virginity, and saving those who sing: Blessed art thou who bare God in the flesh!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Unto God Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew: sing, ye works, as unto the Lord, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -134,7 +134,7 @@ With great assault the author of evil, the soul-destroying foe, attacked thee, s
 *Theotokion:*
 We know thee, O Theotokos, as the clear well-spring of immortality, as having borne the Word of the immortal Father, Who delivered from death all those who supremely exalt Him unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 God the Word of God, Who by ineffable wisdom came to renew Adam who had fallen grievously into corruption through eating, and for our sake was ineffably incarnate of the holy Virgin: Him do we the faithful magnify with songs in oneness of mind.
 
 *Troparia:*
@@ -206,7 +206,7 @@ Having trained beforehand in ascetical life upon the mountain, thou didst destro
 *The service of the holy martyr Irenarchus is sung at Compline.*
 *Canon, whose acrostic is: "Grant me peaceful grace, O martyr." Tone 6.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Traversing the deep on foot as on dry land, Israel, beholding the pursuer Pharaoh drowned, cried out: Let us sing a song of victory unto God!
 
 *Troparia:*
@@ -221,7 +221,7 @@ Having received sacred victorious crowns as a sufferer, O Irenarchus, thou hast 
 *Theotokion:*
 Having borne within thy womb the uncontainable Word contained, O tent that contained God: deliver me, O pure one, from the surging tempest of grievous evils that constrain me.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 There is none holy like unto Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession.
 
 *Troparia:*
@@ -234,7 +234,7 @@ The choir of saints, having suffered valiantly and endured wounds and bonds by t
 *Theotokion:*
 Let us hymn Mary the pure, the Palace of the Master, whom Jacob of old clearly beheld as a divine ladder reaching from earth unto heavenly height.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Christ is my power, God and Lord: the venerable Church divinely sings, crying out from a pure mind, keeping feast in the Lord.
 
 *Troparia:*
@@ -252,7 +252,7 @@ and burned on every side with fire, ye did not deny Christ, O marvelous passion-
 *Theotokion:*
 A Virgin didst thou remain after childbirth, even as thou wast before childbearing, for thou didst bear God the Word, Who delivered us through thine intercession, O all-immaculate one.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 With Thy divine light, O Good One, illumine in love, I pray Thee, the souls of those who awake early unto Thee, that they may know Thee, O Word of God, as the true God, Who callest them from the darkness of sin.
 
 *Troparia:*
@@ -265,7 +265,7 @@ Having appeared guileless and simple, O martyr Irenarchus, thou didst cast away 
 *Theotokion:*
 The divinely-radiant choir of the prophets, understanding from afar in mystery the ineffable depth of thy divine childbirth, O Virgin Bride of God, prefigured thee with sacred types.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven I cry aloud unto Thee: Lead up my life from corruption, O Greatly Merciful One!
 
 *Troparia:*

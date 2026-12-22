@@ -1,5 +1,5 @@
 === LEAF p551 ===
-*Ode 9. Heirmos:* Rejoice, O Isaiah, a Virgin had in womb and bare a Son, Emmanuel, both God and man, Orient is His name; whom magnifying, we call the Virgin blessed.
+*Ode 9. Irmos:* Rejoice, O Isaiah, a Virgin had in womb and bare a Son, Emmanuel, both God and man, Orient is His name; whom magnifying, we call the Virgin blessed.
 
 *Troparion 1:* God, whom thou didst ineffably bear, O pure Sovereign Lady, beseech diligently to deliver us from necessities and afflictions, and from the fearful judgment that is to come, and vouchsafe unto us the radiance of His Saints.
 
@@ -48,7 +48,7 @@
 *Penitential Canon.*
 *(Whose acrostic is: Grant us cleansing of transgressions, O Christ.)*
 *A composition of Joseph.*
-*Tone 5. Ode 1. Heirmos:* Earth upon which the sun never shone nor looked; the deep which the wide expanse of heaven never saw naked: Israel traversed dryshod, O Lord; and Thou leddest him into the mountain of Thy sanctuary, as he praised and sang a song of victory.
+*Tone 5. Ode 1. Irmos:* Earth upon which the sun never shone nor looked; the deep which the wide expanse of heaven never saw naked: Israel traversed dryshod, O Lord; and Thou leddest him into the mountain of Thy sanctuary, as he praised and sang a song of victory.
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
 
@@ -66,7 +66,7 @@
 *Second Canon, to John the Forerunner.*
 *(Whose acrostic is: O Baptist, accept this supplication.)*
 *A composition of Joseph.*
-*Tone 5. Ode 1. Heirmos:* Horse and rider into the Red Sea, He who crushes wars with a high arm, Christ did shake off; and Israel He saved, as they sang a song of victory.
+*Tone 5. Ode 1. Irmos:* Horse and rider into the Red Sea, He who crushes wars with a high arm, Christ did shake off; and Israel He saved, as they sang a song of victory.
 
 *Troparion 1:* A cleansed manner of life and an immaterial life didst thou show forth, O Forerunner, in a material body. Therefore we pray thee: make those who bless thee in faith imitators of thyself.
 
@@ -79,7 +79,7 @@
 
 *Theotokion:* Ineffably without pain didst thou bear Him whom the Father begat incorruptibly before the ages, O all-hymned Sovereign Lady; entreat Him to save from every harm those who flee unto thee.
 
-*Ode 3. Heirmos:* My heart that is tossed by the waves of this life, O Lord, do Thou establish, guiding it into a quiet haven as God.
+*Ode 3. Irmos:* My heart that is tossed by the waves of this life, O Lord, do Thou establish, guiding it into a quiet haven as God.
 
 *Troparion 1:* Promising to repent unto Thee, O God, and sinning again, what shall become of me? How shall I appear when Thou judgest the earth?
 
@@ -92,7 +92,7 @@
 *Theotokion:* Open now unto me the gates of repentance, O Virgin, gate of light: and close the entrances of passions of my humble soul.
 
 *Canon to the Forerunner.*
-*Ode 3. Heirmos:* He who established the earth upon nothing by Thy command, and suspended it without restraint, though weighed down: upon the immovable rock of Thy commandments, O Christ, establish Thy Church, O only Good and Lover of mankind.
+*Ode 3. Irmos:* He who established the earth upon nothing by Thy command, and suspended it without restraint, though weighed down: upon the immovable rock of Thy commandments, O Christ, establish Thy Church, O only Good and Lover of mankind.
 
 *Troparion 1:* Ever pouring forth healings unto those who draw near in faith unto thy temple, O marvelous Forerunner: heal the passions of my heart, I pray thee, which have all-wretchedly grown within me through heedlessness, O all-wealthy one.
 
@@ -105,7 +105,7 @@
 === LEAF p555 ===
 ...thought, sanctify our hearts, and deliver us all from everlasting condemnation, we pray.
 
-*Ode 4. Heirmos:* I heard, O Lord, the report of Thee, and I was afraid; I understood Thy dispensation, and I glorified Thee, O only Lover of mankind.
+*Ode 4. Irmos:* I heard, O Lord, the report of Thee, and I was afraid; I understood Thy dispensation, and I glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* Having disregarded Thy words that enlighten, O Lord, I have done dark deeds; and I dread Thy fearful judgment there.
 
@@ -118,7 +118,7 @@
 *Theotokion:* The Most Pure Sovereign Lady, advocate of sinners, divine restoration of the fallen, as having given birth unto God, is glorified.
 
 *Canon to the Forerunner.*
-*Ode 4. Heirmos:* Having perceived Thy divine emptying, Habakkuk cried with trembling unto Thee, O Christ: Thou art come for the salvation of Thy people, to save Thine anointed.
+*Ode 4. Irmos:* Having perceived Thy divine emptying, Habakkuk cried with trembling unto Thee, O Christ: Thou art come for the salvation of Thy people, to save Thine anointed.
 
 *Troparion 1:* Thou hast taken up thy dwelling in the kingdom on high, as a true soldier of Christ the King, O Baptist: beseech Him incessantly to have compassion on the people that honor thee.
 
@@ -128,7 +128,7 @@
 
 *Theotokion:* Have mercy on me, O only All-immaculate One, who through exceedingly great goodness didst ineffably give birth unto the merciful God; and deliver me from eternal torment.
 
-*Ode 5. Heirmos:* My wretched soul, that battles in the night against the darkness of passions, anticipate and have compassion upon; and shine forth, O Sun of righteousness, day-bright rays within me, so as to divide the night from the light.
+*Ode 5. Irmos:* My wretched soul, that battles in the night against the darkness of passions, anticipate and have compassion upon; and shine forth, O Sun of righteousness, day-bright rays within me, so as to divide the night from the light.
 
 === LEAF p556 ===
 *Troparion 1:* From works there is no salvation for me; for much upon earth have I sinned, wretched one, and I tremble at Thy fearful judgment-seat, when Thou art about to judge the transgressors of Thy commandments, O God.
@@ -142,7 +142,7 @@
 *Theotokion:* God by an ineffable Word hast thou borne unto us, O Virgin Mother, who grants repentance unto all that have sinned much, through thy good intercession, O refuge and haven of the faithful.
 
 *Canon to the Forerunner.*
-*Ode 5. Heirmos:* Clothed with light as with a garment, unto Thee I rise early, and unto Thee I cry: enlighten my darkened soul, O Christ, as the only tenderhearted One.
+*Ode 5. Irmos:* Clothed with light as with a garment, unto Thee I rise early, and unto Thee I cry: enlighten my darkened soul, O Christ, as the only tenderhearted One.
 
 *Troparion 1:* A barren womb brought thee forth, O Forerunner, who showest hearts that are barren of good deeds to be fruitful in children, through thy fruitful words; therefore we call thee blessed.
 
@@ -152,7 +152,7 @@
 
 *Theotokion:* Inpassable gate of glory, O Most Pure Lady, open unto me the gates of repentance, mediating for me divine entrances and the resting-place there.
 
-*Ode 6. Heirmos:* As Thou didst deliver the prophet from the beast, O Lord, so also lead me up from the depth of uncontrollable passions, I pray, that I may look again toward Thy holy temple.
+*Ode 6. Irmos:* As Thou didst deliver the prophet from the beast, O Lord, so also lead me up from the depth of uncontrollable passions, I pray, that I may look again toward Thy holy temple.
 
 === LEAF p557 ===
 *Troparion 1:* Behold the time of turning, and I lie prostrate ever backward, held fast continually by much insensibility; loose the darkening of my heart, O Word, and have compassion on me.
@@ -166,7 +166,7 @@
 *Theotokion:* Tabernacle of sanctification that received the greeting "Rejoice", honorable ark, lampstand of divine light, Table of the Bread of Life, living Palace of the Word: show me to be a temple of the Spirit.
 
 *Canon to the Forerunner.*
-*Ode 6. Heirmos:* Raging with a soul-corrupting tempest, O Master Christ, calm the sea of passions, and bring me up from corruption, for Thou art tenderhearted.
+*Ode 6. Irmos:* Raging with a soul-corrupting tempest, O Master Christ, calm the sea of passions, and bring me up from corruption, for Thou art tenderhearted.
 
 *Troparion 1:* Shining with ineffable rays, O Forerunner of Christ, by thine active prayer enlighten the hearts of those that praise thee with piety.
 
@@ -176,7 +176,7 @@
 
 *Theotokion:* A tempest of sin troubles me, O Most Pure Theotokos! Make haste to deliver me, guiding me unto the haven of repentance, O All-immaculate One.
 
-*Ode 7. Heirmos:* The prayer of the youths quenched the fire, bedewing the furnace, proclaiming the miracle, neither burning nor consuming the hymn-singers of the God of our fathers.
+*Ode 7. Irmos:* The prayer of the youths quenched the fire, bedewing the furnace, proclaiming the miracle, neither burning nor consuming the hymn-singers of the God of our fathers.
 
 *Troparion 1:* My lawless deeds and mine unrighteousnesses, my countless transgressions, O Christ, forgive, and deliver me from the torment that is...
 
@@ -192,7 +192,7 @@
 *Theotokion:* A saving haven hast thou appeared unto all, O Pure Lady, calming the storm of passions, and leading all the humble on earth unto quietness, O pure Mother of God.
 
 *Canon to the Forerunner.*
-*Ode 7. Heirmos:* The supremely exalted Lord of the fathers quenched the flame and bedewed the children as they sang in unison: Blessed art Thou, O God.
+*Ode 7. Irmos:* The supremely exalted Lord of the fathers quenched the flame and bedewed the children as they sang in unison: Blessed art Thou, O God.
 
 *Troparion 1:* In words we pray thee, O Forerunner of the Word: as thou didst loose thy father's voice at thy birth, loose the snares of our transgressions.
 
@@ -204,7 +204,7 @@
 
 *Theotokion:* A young Child hast thou borne, O All-immaculate One, Christ who effects our renewal, who were grown old through the ancient transgression.
 
-*Ode 8. Heirmos:* The assembly of Angels, the congregation of men, the King and Creator of all, ye priests sing, ye Levites bless, ye peoples supremely exalt unto all ages.
+*Ode 8. Irmos:* The assembly of Angels, the congregation of men, the King and Creator of all, ye priests sing, ye Levites bless, ye peoples supremely exalt unto all ages.
 
 *Troparion 1:* Behold, the wounds of my soul have become foul and corrupted, O Christ, and I have suffered and been brought completely low; by the remedies of repentance, O Savior, heal me.
 
@@ -218,7 +218,7 @@
 *Theotokion:* Praise of Angels, and salvation of men, and surety be thou unto me, O Mother of God: that I may turn and receive forgiveness of the sins previously committed in knowledge and in ignorance.
 
 *Canon to the Forerunner.*
-*Ode 8. Heirmos:* Unto Thee, the Almighty Creator, the youths in the furnace, weaving a universal choir, sang: All ye works, bless the Lord, and supremely exalt Him unto all ages.
+*Ode 8. Irmos:* Unto Thee, the Almighty Creator, the youths in the furnace, weaving a universal choir, sang: All ye works, bless the Lord, and supremely exalt Him unto all ages.
 
 *Troparion 1:* With the streams of the Jordan thou washest the assembly of the people, preaching repentance, O great Forerunner. Therefore I cry unto thee: Dry up the flow of my passions, sending me fountains of tears.
 
@@ -232,7 +232,7 @@
 
 *Then we sing: "My soul magnifies the Lord:"*
 
-*Ode 9. Heirmos:* For He that is mighty has done great things to thee, having shown thee a pure Virgin after childbearing, as having given birth without seed unto her Creator; therefore, O Theotokos, we magnify thee.
+*Ode 9. Irmos:* For He that is mighty has done great things to thee, having shown thee a pure Virgin after childbearing, as having given birth without seed unto her Creator; therefore, O Theotokos, we magnify thee.
 
 === LEAF p560 ===
 *Troparion 1:* That I may magnify Thy long-suffering, O Jesus, be long-suffering yet toward me, and cut me not down as the barren fig tree, I cry unto Thee, that I may bring Thee fruits of repentance.
@@ -246,7 +246,7 @@
 *Theotokion:* A light-resembling cloud leading the new people unto the land of promise hast thou truly been revealed, O one full of God's grace, and the gate that leads unto life; therefore, O Theotokos, we magnify thee.
 
 *Canon to the Forerunner.*
-*Ode 9. Heirmos:* Rejoice, O Isaiah, a Virgin had in womb and bare a Son, Emmanuel, both God and man, Orient is His name; whom magnifying, we call the Virgin blessed.
+*Ode 9. Irmos:* Rejoice, O Isaiah, a Virgin had in womb and bare a Son, Emmanuel, both God and man, Orient is His name; whom magnifying, we call the Virgin blessed.
 
 *Troparion 1:* Behold, the beauty of thy temple is known as heaven upon earth, O Forerunner of Christ; coming into which, thou enlightenest with divine rays those that now call thee blessed in it throughout all days.
 

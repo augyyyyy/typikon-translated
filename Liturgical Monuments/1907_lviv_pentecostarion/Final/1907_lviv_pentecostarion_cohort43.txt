@@ -9,7 +9,7 @@ As unto the faithful Samaritan woman, O Lord, Thou didst open the fountain of Th
 
 *Having beheld the Resurrection of Christ... Psalm 50.*[^1016]
 
-*Canon of the Samaritan Woman with the Heirmoi to 8; and of the Menaion to 4.*[^1017]
+*Canon of the Samaritan Woman with the Irmoi to 8; and of the Menaion to 4.*[^1017]
 
 *Kontakion and Ikos of the Samaritan Woman, and Exapostilarion of the Samaritan Woman.*[^1018]
 
@@ -45,7 +45,7 @@ Let heaven and earth rejoice brightly today, for Christ hath appeared, being inc
 *On Thursday of the Samaritan Woman, the Three-Ode Canon,*  
 *whose acrostic is: Ode Theo prepei [ᾨΔΗ ΘΕΩ ΠΡΕΠΕΙ], that is: A song befits God.*[^1029]
 
-*Tone 4. Ode 4. Heirmos:*  
+*Tone 4. Ode 4. Irmos:*  
 For the sake of the love of Thine image, O Compassionate One, Thou didst stand upon Thy Cross, and the nations melted away: for Thou, O Lover of mankind, art my strength and my praise.[^1030]
 
 *Troparion [Acrostic letter O]:*  
@@ -62,7 +62,7 @@ The senseless Jewish assembly, beholding Thee, O Compassionate One, giving eyes 
 Beholding Thy Son arisen from the tomb, O Virgin, with the Apostles thou didst rejoice in Him, O Pure One: with them do we glorify thee.[^1034]
 
 === LEAF p423 ===
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 All ye works of God, and all creation, bless the Lord: for unto men from the earth hath light shone forth, and hath enlightened the whole universe, and granted eternal life unto the world; hymn, ye people, and exalt Him above all for ever![^1035]
 
 *Troparion [Acrostic letter E]:*  
@@ -78,7 +78,7 @@ Even as of old Thou didst grant light unto the man blind from birth, O Giver of 
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter R]:*  
 Deliver me from the fire of Gehenna and eternal condemnation, O Pure One; calm the fierce storm of my thoughts, and direct me unto the quiet harbor of life.[^1039]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 A cornerstone cut without hand from an unhewn mountain, even from thee, O Virgin, was cut: Christ, Who joined together the sundered natures; therefore rejoicing, we magnify thee, O Theotokos![^1040]
 
 *Troparion [Acrostic letter E]:*  
@@ -148,7 +148,7 @@ Having come to draw water customarily from the earthly and corruptible well, the
 
 *Then, Having beheld the Resurrection of Christ... and Psalm 50.*[^1063]
 
-*Canon of the Samaritan Woman with the Heirmos to 8; and of the Menaion to 4.*[^1064]
+*Canon of the Samaritan Woman with the Irmos to 8; and of the Menaion to 4.*[^1064]
 
 === LEAF p426 ===
 *At the Praises, stichera of the Octoechos.*  
@@ -181,7 +181,7 @@ When Thou didst appear in the flesh, O Christ God, for Thine ineffable dispensat
 *On Friday of the Samaritan Woman, the Three-Ode Canon,*  
 *whose acrostic is: Doxa to Theo, amin [ΔΟΞΑ ΤΩ ΘΕΩ ΑΜΗΝ], that is: Glory to God, Amen.*[^1075]
 
-*Tone 4. Ode 5. Heirmos:*  
+*Tone 4. Ode 5. Irmos:*  
 All things were amazed at thy Divine glory: for thou, O Virgin who hast not known wedlock, didst hold in thy womb the God over all, and didst bear the timeless Son, granting peace unto all who hymn thee.[^1076]
 
 *Troparion [Acrostic letter D]:*  
@@ -197,7 +197,7 @@ Marvelously an Angel appears unto the women, sitting within the tomb, and cried 
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter A]:*  
 O holy All-immaculate One, who didst bear the Holy One Who rests among the saints: when thou didst behold Him shining forth from the tomb as a bridegroom from a chamber, with hymns didst thou magnify His condescension.[^1080]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The Offspring of the Theotokos saved the pious youths in the furnace: then indeed being prefigured, but now being realized, He stirs up the whole universe to sing unto Thee: Hymn the Lord, all ye works, and exalt Him above all for ever![^1081]
 
 *Troparion [Acrostic letter T]:*  
@@ -217,7 +217,7 @@ Thee do I glorify as One in Essence, and I proclaim Thee a Trinity in Persons, o
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter O]:*  
 Even as God appeared from thee, O Virgin, without violating in any way the tokens of virginity, so did He arise, leaving the seals of the stone undisturbed: Whom beholding, thou wast filled with joy, blessing His Divine power for ever![^1086]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Let every earth-born mortal leap for joy, enlightened by the Spirit; and let the nature of the bodiless minds keep festival, honoring the sacred festival of the Mother of God, and let it cry aloud: Rejoice, O most blessed Theotokos, Pure Ever-Virgin![^1087]
 
 *Troparion [Acrostic letter A]:*  

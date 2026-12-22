@@ -13,7 +13,7 @@ Today the young disciples of Babylas the priest and martyr, crowned with the eld
 
 Thou didst bear in the flesh God, Who holds all things in His hand, and in thy embraces, O Virgin, didst thou carry Him; Whom we praise as the works of the Lord, and highly exalt unto all ages.
 
-*Another [Canon of the Prophet]. Ode 8. Heirmos:*
+*Another [Canon of the Prophet]. Ode 8. Irmos:*
 
 Daniel, having stretched forth his hands, shut the lions' mouths in the pit; and the youths, lovers of piety, girded with virtue, quenched the power of fire, crying out: Bless the Lord, all ye works of the Lord!
 
@@ -29,7 +29,7 @@ By the word of prophecy and the commands of the Law didst thou faithfully instru
 
 None heard beforehand prior to thee, O glorious God-seer Moses, servant of Christ, because thou didst utter all things, prefiguring the mysteries of the divine economy of that divine childbearing; for in the flame of the bush thou didst behold the invisible aspect.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 It is impossible for men to see God, upon Whom the ranks of angels dare not
 
@@ -49,7 +49,7 @@ Let us draw forth healing of passions, fleeing unto the glorious church of the s
 
 Thou, O pure Mother of God, Virgin most holy, having conceived in thy womb ineffably, didst bear the Son Who shone forth without beginning from the Father; pray Him for thy servants, the only Lover of mankind, to save our race.
 
-*Another [Canon of the Prophet]. Ode 9. Heirmos:*
+*Another [Canon of the Prophet]. Ode 9. Irmos:*
 
 A cornerstone uncut by hands was cut out from thee, O Virgin, from an unhewn mountain, Christ, Who united the divided natures: therefore rejoicing, we magnify thee, O Theotokos.
 
@@ -130,7 +130,7 @@ Robed with the garment of priesthood, O all-wise one, according to the Law of Go
 === LEAF p55 === (Fol. 27r)
 and that of the saint on 6. Composition of Theophanes, Tone 8.
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Having traversed the water as dry land, and having escaped the evil of Egypt, the Israelite cried out: Let us sing unto our Deliverer and God!
 
@@ -146,7 +146,7 @@ Having adorned thy head with the legal crown, O Zacharias, thou didst appear div
 
 Clad in the garment of the robe of the ephod like Aaron,[^69] thou didst receive the Maiden who budded from the root of Jesse, who bare the Deliverer in her womb.[^70]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou art the establishment of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.
 
@@ -175,7 +175,7 @@ O thou who didst bear the Unchangeable God, establish my heart, which is ever al
 === LEAF p56 === (Fol. 27v)
 Preserved ever by the Cross of thy Son and God, O Virgin, we conquer the assaults and cunning of demons. Hymning thee truly and properly as the Theotokos, with love all generations call thee blessed, O pure one, even as thou didst foretell; therefore grant us remission of sins by thy prayers.[^75]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and I glorified Thy Divinity.
 
@@ -191,7 +191,7 @@ The divine Gabriel, standing before God, clearly announced unto thee, O blessed 
 
 The Creator of creation, finding thee a pure dwelling, took up His abode in thee, O Virgin, Who loosed the barrenness of Elizabeth.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Dawning early we cry unto Thee, O Lord, save us: for Thou art our God, besides Thee we know none other.
 
@@ -207,7 +207,7 @@ Adorned with holiness was thy life, for thou didst fulfill all the commandments 
 
 Thy tongue is directed unto song, O divinely speaking one; for thou didst behold the unwedded one carrying God in her womb.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Grant me a robe of light, Thou Who clothest Thyself with light as with a garment, O Most Merciful Christ our God!
 
@@ -236,7 +236,7 @@ Today the prophet and priest of the Most High, Zacharias, the parent of the Fore
 
 Bound by the silence of the Law at the voice of the angel, the hierarch received an angel, the prophet and mystic of Christ's coming, with barren and chaste Elizabeth; and by his birth grace and redemption and our universal reconciliation were renewed. He proclaimed Him as the Lamb and Creator, and the renewer of nature, Who grants fruit from a barren womb, and as the Son Who appeared from the Virgin, as a divine mystic of God's grace.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Hebrew youths in the furnace boldly trampled upon the flame, and turned the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages!
 
@@ -252,7 +252,7 @@ Thou wast wholly a divine instrument of the Spirit, O thrice-blessed Zacharias; 
 
 Beholding thee, O Maiden, as the fulfillment of the Law and the sum of all prophecy, Zacharias recognized thee, crying: Blessed, O all-pure one, is the fruit of thy womb!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Hymn the Lord Who was glorified on the holy mountain, and Who revealed in the bush by fire the mystery of the Ever-Virgin unto Moses, and highly exalt Him unto all ages!
 
@@ -272,7 +272,7 @@ who hymns the Lord and highly exalts Him unto all ages.[^83]
 
 Both a hierarch and a proclaimer of God, Zacharias, bowed down crying "Rejoice!" unto the Virgin and Mother bearing the Lord of creation, whom we highly exalt unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Truly do we confess thee to be the Theotokos, saved through thee, O pure Virgin, with the bodiless choirs magnifying thee.
 
@@ -353,7 +353,7 @@ Archistrategos of the heavenly hosts, we the unworthy ever entreat thee that by 
 
 *The service of the Martyr Eudoxius is sung at Compline. Canon of the Martyr, Tone 8.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Having traversed the water as dry land, and having escaped the evil of Egypt, the Israelite cried out: Let us sing unto our Deliverer and God!
 

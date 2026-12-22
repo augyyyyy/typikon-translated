@@ -7,7 +7,7 @@ Wash, be clean, Isaiah says, put away your wickedness before the Lord;[^1301] ye
 *Troparion of the Feast:*
 We the faithful are preserved by grace and by the seal; for as the Hebrews of old escaped the destroyer when the threshold was stained with blood, so also for us this divine exodus, the laver of regeneration, shall be: and thence shall we behold the unwaning light of the Trinity.
 
-*Another Canon of Saint Gregory. Ode 9. Heirmos:*
+*Another Canon of Saint Gregory. Ode 9. Irmos:*
 Rejoice, O Isaiah! The Virgin had in her womb and brought forth a Son, Emmanuel, God and man; the Dayspring is His name;[^1302] Whom magnifying, we call the Virgin blessed.
 
 *Troparion:*
@@ -22,7 +22,7 @@ Look down from on high, O protector, hierarch of the Church of Christ, granting 
 *Theotokion:*
 As having given birth unto the Creator of creation, O all-pure one, thou dost bear in all things the beginning of Him that is begotten, possessing uncreated and supernatural majesty; therefore, bowing down before thy childbearing, we glorify thee.
 
-*Another Canon of Saint Dometian. Ode 9. Heirmos:*
+*Another Canon of Saint Dometian. Ode 9. Irmos:*
 The fiery bush revealed unburnt showed forth the image of thy pure childbearing;[^1304] and we now pray thee to quench the furnace of temptations raging against us, that we may unceasingly magnify thee, O Mother of God.
 
 *Troparion:*
@@ -64,7 +64,7 @@ O valiant ascetic of the true faith, who didst suffer together as a good soldier
 O Lord, desiring to fulfill what Thou didst establish from the ages, Thou didst receive ministers of Thy mystery from all creation: from the angels, Gabriel; from men, the Virgin; from the heavens, the star; and from the waters, the Jordan; wherein Thou didst destroy the lawlessness of the world: O our Savior, glory to Thee!
 
 === LEAF p213 ===
-*At the Liturgy, the Beatitudes from the Canon of the Feast, Ode 5, with the heirmos on 4; and of the Saint, Ode 6, on 4. Prokeimenon:*
+*At the Liturgy, the Beatitudes from the Canon of the Feast, Ode 5, with the irmos on 4; and of the Saint, Ode 6, on 4. Prokeimenon:*
 *Precious in the sight of the Lord is the death of His venerable ones.*[^1307]
 
 *Verse:* What shall I render unto the Lord for all that He hath rendered unto me?[^1308]
@@ -177,7 +177,7 @@ Today the Master came unto the Jordan, being baptized in the waters by the divin
 *After Psalm 50, Sticheron, Tone 6:*
 O venerable father, into all the earth went forth the sound of thine achievements;[^1319] therefore in the heavens thou hast found the reward of thy labors; thou didst destroy the ranks of demons, and didst attain unto the choirs of angels, whose blameless life thou didst zealously emulate; having boldness toward Christ God, ask peace for our souls.
 
-*Canon of the Feast with the heirmos on 8, Tone 2. Ode 1. Heirmos:*
+*Canon of the Feast with the irmos on 8, Tone 2. Ode 1. Irmos:*
 Israel walks through the billowing tempest of the sea, which was shown forth as dry land; but the black deep, a grave spread over with water, covered all together the Egyptian captains, by the mighty power of the Master's right hand.[^1320]
 
 *Troparion of the Feast:*
@@ -189,7 +189,7 @@ O Word without beginning, when Thou wast buried together with the streams, Thou 
 === LEAF p218 ===
 ...him who was corrupted by deceit; having ineffably received for him the sovereign voice from the Father: "This is My beloved Son; yet as a servant is the Child unto Me by nature."
 
-*Canon of the Saint on 6, Tone 2. By Theophanes. Ode 1. Heirmos:*
+*Canon of the Saint on 6, Tone 2. By Theophanes. Ode 1. Irmos:*
 In the deep of old, an overwhelmingly armed power laid low the whole host of Pharaoh; but the incarnate Word destroyed all-wicked sin, the most glorious Lord, for He hath been gloriously glorified.[^1321]
 
 *Troparion:*
@@ -210,7 +210,7 @@ The divine choir of maidens most divinely names thee good among women, O Lady Mo
 *Katavasia:*
 He uncovered the bottom of the deep...[^1322]
 
-*Canon of the Feast. Ode 3. Heirmos:*
+*Canon of the Feast. Ode 3. Irmos:*
 As many of us as have been loosed from the ancient snares, being crushed in jaws as the food of lions, let us rejoice and open our mouth wide, weaving a word from words of sweet melody, wherein He delights in gifts bestowed upon us.[^1323]
 
 *Troparion of the Feast:*
@@ -219,7 +219,7 @@ He who formerly planted mortification in creation, having fashioned himself into
 *Troparion of the Feast:*
 The belly of the tormentor draws unto itself the God-created nature, buried within its boundaries; the renovation of the earthborn is born again, as the Master sovereignly accomplishes the deed; for He came desiring to cleanse it.
 
-*Another Canon of the Saint. Ode 3. Heirmos:*
+*Another Canon of the Saint. Ode 3. Irmos:*
 The wilderness hath blossomed as a lily, O Lord, the barren Church of the Gentiles, by Thy...
 
 === LEAF p219 ===
@@ -258,7 +258,7 @@ The Jordan serves with streams, and John stretches forth a corruptible hand, whe
 === LEAF p220 ===
 ...for baptism; yet the one indeed was turned back by fear, while the other straightway held Thee, the Incorruptible One, with trembling: truly the Lamb of God, the fountain of overflowing life, Who hast sanctified the fountains, the seas, and men. For the Trinity shone forth: from on high the Parent names Thee Son, and the Holy Spirit descends.
 
-*Canon of the Feast. Ode 4. Heirmos:*
+*Canon of the Feast. Ode 4. Irmos:*
 Cleansed by the fire of a mystic vision, the Prophet, singing of the renovation of men, utters a voice clapping through the Spirit, revealing the incarnation of the ineffable Word, by Whom the dominions of the mighty have been shattered.[^1331]
 
 *Troparion of the Feast:*
@@ -270,7 +270,7 @@ Having foreseen the very Word designated, the herald clearly cries out unto crea
 *Troparion of the Feast:*
 Carrying in Himself life-giving pasture, God the Word catches the nests of serpents, rushing upon them with many snares, casting them down; and He trips up him who wounded the universal race: having destroyed him, He delivers creation.
 
-*Another Canon of the Saint. Ode 4. Heirmos:*
+*Another Canon of the Saint. Ode 4. Irmos:*
 Thou hast come from the Virgin, not an intercessor nor an angel, but Thyself incarnate, O Lord, and hast saved me, the whole man; therefore I cry unto Thee: Glory to Thy power, O Lord![^1332]
 
 *Troparion:*

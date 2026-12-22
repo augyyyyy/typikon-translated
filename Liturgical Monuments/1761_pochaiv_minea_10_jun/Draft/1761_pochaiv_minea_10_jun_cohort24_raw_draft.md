@@ -6,7 +6,7 @@ Rhetoricians of many words, and musical eloquent tongues, cannot praise or hymn 
 
 *Another Canon of the Twelve Apostles, to 6.[^939] Whose acrostic is: "I honor the wise Apostles of Christ."[^940] By Theophanes. The same Tone.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Traversing the Red Sea's deep on foot with unwetted steps of old, Israel, by Moses' hands stretched out crosswise, conquered the power of Amalek in the wilderness.
 
 *Troparia:*
@@ -23,7 +23,7 @@ O all-pure Virgin Mother, by the good pleasure of Him Who begot Him, and by the 
 
 *Katavasia: I shall open my mouth...*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Birthgiver of God, living and unstinting fountainhead: spiritually establish those united in choir who sing thy praises; and in thy divine glory, vouchsafe them crowns of glory.
 
 *Troparia:*
@@ -39,7 +39,7 @@ Name instead of weapons, and through faith they destroyed the deceitful warfare,
 *Theotokion:*
 Through your divine preaching, O all-praised Peter and Paul, all the earth was filled with the knowledge of the Lord Who shone forth from the Virgin and renewed the world.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and my refuge and foundation.
 
 *Troparia:*
@@ -62,7 +62,7 @@ Let us praise Peter, the great and radiant luminary, and the all-wise Paul, who 
 As a Virgin and alone among women, who without seed hast borne God in the flesh, all we generations of men call thee blessed; for the fire of the Godhead took up its abode in thee, and as an Infant with milk thou feedest the Creator and Lord. Therefore, we of angelic and human race worthily glorify thy most holy childbearing, and with one accord cry aloud unto thee: Entreat Christ God to grant remission of sins unto those who with faith bow down before thy most holy childbearing!
 
 === LEAF p233 ===
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Perceiving the unsearchable divine counsel of the Incarnation from the Virgin of Thee, the Most High, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord!
 
 *Troparia:*
@@ -75,7 +75,7 @@ Though the fisherman and the orator possessed unlearned speech, yet seasoned wit
 *Theotokion:*
 With God-inspired eyes of old, the divine Habakkuk called thee a pure and shaded mountain, clearly foretelling Him Who comes from the south and was incarnate through thee, O Lady.[^945]
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Beholding Thee, the Sun of Righteousness, lifted up upon the Cross, the Church stood in her order, worthily crying aloud: Glory to Thy power, O Lord!
 
 *Troparia:*
@@ -90,7 +90,7 @@ Having the Cross, Thy rod of strength, Thy glorious eyewitnesses, O Word, cut th
 *Theotokion:*
 The animate heaven, adorned with diverse radiance, the most pure Maiden, is now glorified as Birthgiver of God unto Thee, O Christ, the King of kings.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 All things were amazed at thy divine glory; for thou, O Virgin who knewest not wedlock, didst hold in thy womb the God Who is over all, and didst give birth to the timeless Son, granting peace unto all who praise thee.
 
 
@@ -104,7 +104,7 @@ Peter, with Paul, found a renowned calling and ever-existing glory from Christ: 
 *Theotokion:*
 Isaiah, filled with the divine Spirit, foretold the childbearing without a father of Emmanuel born of thee, O Virgin, Who is "God with us," Whom thou, O pure one, didst bear. Therefore we all hymn thee.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Thou hast come into the world, O my Lord, a Light, a holy Light, turning back from dark ignorance those who hymn Thee in faith.
 
 *Troparia:*
@@ -117,7 +117,7 @@ The Apostles have shown forth unto us the Trinity's radiance in the unity of the
 *Theotokion:*
 We set thee forth as an invincible weapon against enemies; thee have we acquired as the foundation and hope of our salvation, O Bride of God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Celebrating this divine and all-honorable feast of the Mother of God, come, O ye wise in God, let us clap our hands, and glorify God Who was born of her!
 
 *Troparia:*
@@ -133,7 +133,7 @@ We are bound to hymn thee, but in truth we cannot do so worthily; therefore we h
 === LEAF p235 ===
 mystery accomplished in thee, O Virgin.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 I will sacrifice unto Thee with a voice of praise, O Lord, the Church cries unto Thee, having been cleansed from demonic blood by the blood that flowed for mercy's sake from Thy side.
 
 *Troparia:*
@@ -152,7 +152,7 @@ Christ the Rock glorifies radiantly the rock of faith, the pre-eminent of the di
 *Ikos:*
 Celebrating now your all-honorable and all-blessed memory, in songs we fervently cry aloud unto you: O all-radiant and God-beaming luminaries of the world, beloved Twelve disciples of Christ, as having boldness before Him to pray for us—for unto you was given the grace of healings and forgiveness of sins—fervently entreat that we may be delivered from sins and tribulations, that we may glorify the only Lover of mankind Who glorified you!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The God-wise ones did not worship creation rather than the Creator; but having manfully trampled underfoot the threat of fire, they rejoiced, singing: Blessed art Thou, O Lord and God of our fathers, praised above all!
 
 *Troparia:*
@@ -168,7 +168,7 @@ and Paul became a divine teacher of the Church, crying: Blessed art Thou, O God 
 *Theotokion:*
 O all-immaculate Mary, eminent in thy standing, who didst bear God in the flesh, O Virgin pure and unwedded: entreat Him to deliver us from every assault and sin.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 In the Persian furnace, Abraham's Children, burning with love of piety rather than with flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
 *Troparia:*
@@ -181,7 +181,7 @@ The Apostles appeared as clouds of God's light, raining down life-creating water
 *Theotokion:*
 Thou hast appeared adorned with divine glory, O all-pure one, who alone throughout the ages didst conceive the Word of God, O Virgin Mother: blessed art thou among women, O all-immaculate Lady!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The childbearing of the Birthgiver of God saved the pious Children in the furnace, then prefigured, but now in act, it raises up all the universe to sing unto Thee: Hymn the works of the Lord, and exalt Him above all unto all ages!
 
 *Troparia:*
@@ -197,7 +197,7 @@ Deliver [us] from all-destructive passions, and tear asunder now the cords of tr
 === LEAF p237 ===
 wherewith each is burdened. For we all have sinned, and ask for cleansing, being guilty; which do thou grant, O Birthgiver of God, by thy supplications, unto those who exalt Christ above all unto the ages!
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Stretching forth his hands, Daniel shut the lions' mouths in the pit; and having girded themselves with virtue, the Children, lovers of piety, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparia:*
@@ -210,7 +210,7 @@ Let us honor the all-honorable and receptive vessels of virtues, the firstfruits
 *Theotokion:*
 The Son Who is full empties Himself for our sake, that we may partake of His fullness; for having entered into thy most pure womb, the Uncircumscribed One, not departing from the Father's heavens, was incarnate. Therefore we all bless thee, O Mary, Bride of God.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Let every earthborn mortal leap for joy in spirit, being enlightened; and let the nature of the bodiless minds celebrate, honoring the sacred festival of the Mother of God, and crying aloud: Rejoice, O all-blessed Birthgiver of God, pure Ever-Virgin!
 
 *Troparia:*
@@ -226,7 +226,7 @@ present [us] unto Christ, O chief Apostles!
 *Theotokion:*
 O Good Savior, Who by nature art Lover of mankind and plenteous in mercy: by the divine supplications of Thine all-hymned Virgin Mother, and by the prayers of Peter and Paul Thine Apostles, send down upon us Thy mercy and help from heaven!
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 A cornerstone was cut out from the unhewn mountain, from thee, O Virgin, without hands of man, even Christ, Who joined together the parted natures. Therefore, rejoicing, we magnify thee, O Birthgiver of God!
 
 *Troparia:*

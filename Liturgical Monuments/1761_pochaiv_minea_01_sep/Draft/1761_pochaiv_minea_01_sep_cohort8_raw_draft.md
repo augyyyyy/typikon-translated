@@ -61,7 +61,7 @@ Having been born marvelously from a barren womb, from virginal loins thou didst 
 
 All heavenly things now rejoice, and the human race now keeps festival with them, and the prophets mystically make merry together; for she whom they foresaw in types in ancient generations—the bush, and the jar, and the rod, the cloud, the gate, and the throne, and the great mountain—is born today.[^183]
 
-*Glory, now and ever, the same. Canon of the Forefeast with the Heirmos on 8, whose acrostic is: "I sing the Nativity of the Maiden of God, the Virgin. Joseph." Tone 4. Ode 1. Heirmos:*
+*Glory, now and ever, the same. Canon of the Forefeast with the Irmos on 8, whose acrostic is: "I sing the Nativity of the Maiden of God, the Virgin. Joseph." Tone 4. Ode 1. Irmos:*
 
 I will open my mouth, and it will be filled with the Spirit, and I will pour forth a word unto the Queen Mother, and I will appear radiantly keeping festival, and I will joyfully sing her wonders.
 
@@ -77,7 +77,7 @@ The most comely bridal chamber, the highest throne of God, comes forth from a ba
 === LEAF p74 === (Fol. 36v)
 for by His goodness He raises up unto the knowledge of the light those who sit in the darkness of destruction.[^187]
 
-*Another Canon, of the Saint, on 4, in the Same Tone. By Theophanes. Ode 1. Heirmos:*
+*Another Canon, of the Saint, on 4, in the Same Tone. By Theophanes. Ode 1. Irmos:*
 
 Having traversed the deep of the Red Sea with dryshod feet, ancient Israel of old, by the cruciform hands of Moses, conquered the power of Amalek in the wilderness.
 
@@ -93,7 +93,7 @@ Having troubled the sea of impiety like the Lord's steed, O martyr, by the delug
 
 Seedlessly by the Father's will from the Divine Spirit, thou didst conceive the Son of God, and didst bear in the flesh Him Who is from the Father without a mother, and for our sake from thee without a father.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 As the barren church from among the nations bare, and the congregation that was manifold in children languished, unto our marvelous God let us cry aloud: Holy art Thou, O Lord!
 
@@ -107,7 +107,7 @@ Behold, the uncut mountain, hewn from the barren rock, brings forth the Noetic S
 
 The foreshadowings of the Law foretold thee, O Maiden; for outside the things of the Law, thou carriest in thy womb the Lawgiver, Who preserves thee beyond words, incorrupt and spotless.[^194]
 
-*Another. Heirmos:*
+*Another. Irmos:*
 
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and my refuge and confirmation!
 
@@ -140,7 +140,7 @@ Having been saved by faith, O much-suffering Sozon, by the providence of Christ 
 
 Let heaven rejoice, and let the earth be glad! For the heaven of God is born on earth, this Bride of God from the promise; the barren woman nurses the infant Mary, and Joachim rejoices at her birth, saying: A rod is born unto me, from which Christ blossomed forth as a flower from the root of David: truly a most marvelous wonder![^201]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 He Who sits in glory upon the throne of the Godhead, Jesus the most divine, came upon a light cloud, and with an incorruptible hand saved those who cry: Glory to Thy power, O Christ!
 
@@ -155,7 +155,7 @@ Now the malicious darkness begins to be destroyed; for the ensouled cloud of the
 
 Like a fruitful olive tree that has sprouted from the root of Jesse, O Virgin, Anna causes thee to blossom forth, sprouting the good grace of the Word, before Whom mercy and truth ever go.[^205]
 
-*Another. Heirmos:*
+*Another. Irmos:*
 
 Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her order, worthily crying aloud: Glory to Thy power, O Lord!
 
@@ -171,7 +171,7 @@ Thy sacred temple was shown forth as a medicine for every disease unto those who
 
 In unwedded state thou didst bear the Lord, O Virgin, and after childbirth thou wast shown forth still virgin; therefore with unceasing voices, with unhesitating faith we cry aloud unto thee, O Sovereign Lady: Rejoice!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 All things were amazed at thy divine glory; for thou, O unwedded Virgin, didst hold in thy womb the God Who is over all, and didst bear the timeless Son, Who grants peace unto all who hymn thee.
 
@@ -187,7 +187,7 @@ Leap for joy, ye people, making merry with the angels; today, the Virgin having 
 
 The divine prophet most clearly prefigured thee as a new scroll, wherein by the Father's finger the Word shall be written, O Virgin, inscribing in the book of life all who through His goodness submit unto His dominion.[^212]
 
-*Another. Heirmos:*
+*Another. Irmos:*
 
 Thou, my Lord, hast come into the world as a light, a holy light turning those who hymn Thee in faith from dark ignorance.
 
@@ -203,7 +203,7 @@ Being a noetic cluster of the vine of Christ, thou didst gush forth the sweetly-
 
 We put thee forward as an invincible weapon against the enemies; thee we have as the foundation and hope of our salvation, O Bride of God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Celebrating this divine and all-honorable feast of the Mother of God, O ye divinely wise: come, let us clap our hands, glorifying God Who was born of her.
 
@@ -217,7 +217,7 @@ The fountain has burst forth now from a little drop, O all-immaculate one, who h
 
 From a barren root thou didst sprout, and by thy divine springing forth beyond nature thou didst cut down the thorns from the root of malice, O Virgin parent of God, ever-blessed one.[^219]
 
-*Another. Heirmos:*
+*Another. Irmos:*
 
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries aloud
 
@@ -244,7 +244,7 @@ Today the Virgin and Birthgiver of God Mary, the unending bridal chamber of the 
 
 The fruit that was given from a barren woman, the Maiden of God Mary, whom the divine prophets of old foresaw by the Spirit: seeing her today playing in Anna's bosom, with faithful Joachim let us noetically hasten unto the feast, and summon those afar off, saying: The restoration of this world has come today; for from a barren womb has sprouted the divine gate and Mother of the true Life![^224]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The divinely wise served not creation rather than the Creator, but valiantly trampling upon the threat of fire, they rejoiced, singing: O all-hymned Lord and God of our fathers, blessed art Thou!
 
@@ -261,7 +261,7 @@ Leap for joy, adorn thy voice, O divinely inspired David, and make merry:
 === LEAF p79 === (Fol. 39r)
 for behold, the ark which of old thou didst announce beforehand has come forth from a barren womb, preserved for the King of creation and God.[^228]
 
-*Another. Heirmos:*
+*Another. Irmos:*
 
 In the Persian furnace the Children of Abraham, burning with the love of piety rather than with flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
@@ -277,7 +277,7 @@ The Great Shepherd united thee, who wast a shepherd of sheep, O martyr, unto His
 
 Rejoice, sanctified divine dwelling of the Most High; for through thee joy was given, O Birthgiver of God, unto those who cry aloud: Blessed art thou among women, O all-immaculate Sovereign Lady!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The birthgiving of the Mother of God saved the pious Children in the furnace: then indeed prefigured, but now in deed accomplished, it raises up the whole universe to sing unto Thee: Hymn the Lord, ye works, and exalt Him above all unto all ages!
 
@@ -295,7 +295,7 @@ above all unto all ages.[^235]
 
 The barren human nature was today gladdened with the venerable gifts of the Divine Spirit, having seen the Maiden of God born from a barren woman, and it cried aloud: Hymn the Lord, ye works, and exalt Him above all unto all ages![^236]
 
-*Another. Heirmos:*
+*Another. Irmos:*
 
 Daniel, having stretched forth his hands, shut the lions' mouths in the pit; and the Children, lovers of piety, girded with virtue, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
@@ -311,7 +311,7 @@ Opening thy mouth, thou didst fill it with the Spirit, O all-praised Sozon; and 
 
 Thou alone among all generations, O pure Virgin, wast shown forth as the Mother of God; thou wast the receptacle of the Godhead, O all-immaculate one, not having been burned by the fire of the unapproachable Light; therefore we all bless thee, O Mary, Bride of God.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Let every earthborn mortal leap for joy in spirit, being enlightened, and let the nature of the bodiless minds keep festival, honoring the sacred solemnity of the Mother of God, and let it cry aloud: Rejoice, O all-blessed Birthgiver of God, pure Ever-Virgin!
 

@@ -36,10 +36,10 @@ By the Holy Spirit comes the wealth of the knowledge of God, of the vision of Go
 
 *Then "Let every breath praise the Lord." Verse: Praise God in His saints... [LXX 150:1]. The Resurrection Gospel: see the cyclical cycle, Pericope 103 [Luke §113].*[^666] *Then "Having seen the Resurrection of Christ..." Psalm 50 [LXX 50]. And the rest according to custom.*
 
-*Then the Canons: of Pascha with the Heirmos and Theotokia, for 4 (see fol. 109v)[^667]; and of Mid-Pentecost, for 4 (see fol. 176v)[^668]; and of the Samaritan Woman, for 6. For the Katavasia, we sing the Heirmos of the present Canon; or as in the Greek, of Pascha: "The Day of Resurrection," both choirs together.*[^669]
+*Then the Canons: of Pascha with the Irmos and Theotokia, for 4 (see fol. 109v)[^667]; and of Mid-Pentecost, for 4 (see fol. 176v)[^668]; and of the Samaritan Woman, for 6. For the Katavasia, we sing the Irmos of the present Canon; or as in the Greek, of Pascha: "The Day of Resurrection," both choirs together.*[^669]
 
-*Canon of the Samaritan Woman, Tone 4. Ode 1. Heirmos. The composition of Joseph:*[^670]
-*Heirmos:* Having struck Egypt and drowned the tyrant Pharaoh in the sea, Thou didst save the people from bondage, as in the manner of Moses they sang a song of victory: "For He is glorified!"
+*Canon of the Samaritan Woman, Tone 4. Ode 1. Irmos. The composition of Joseph:*[^670]
+*Irmos:* Having struck Egypt and drowned the tyrant Pharaoh in the sea, Thou didst save the people from bondage, as in the manner of Moses they sang a song of victory: "For He is glorified!"
 
 *Troparion:*
 He that was buried has risen, and has raised up the human race in Himself: let all creation rejoice, and let the spiritual clouds drop down righteousness upon us today!
@@ -60,7 +60,7 @@ O Father, Son, and Spirit, we that honor and glorify Thee with faith cry aloud: 
 Rejoice, O fiery Throne! Rejoice, O all-golden Lampstand! Rejoice, O Cloud of light! Rejoice, O spiritual Palace of the Word, O Table that hast decently brought forth Christ, the Bread of life!
 
 === LEAF p302 ===
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 My heart is established in the Lord, Who grants prayer unto him that prays: for the bow of the mighty has become weak, and the feeble have girded themselves with strength!
 
 *Troparion:*
@@ -86,7 +86,7 @@ Having ineffably conceived in thy womb the God of all, O Virgin Mother, beyond m
 *Sessional Hymn. Tone 4, Podoben: "Thou Who wast lifted up upon the Cross" (Възнесы́йся):*
 Let Heaven rejoice and let the earthly things exult, for Christ appeared from the Virgin as man, and delivered all mankind from corruption by His death; and with wonders Thou didst shine forth unto the Samaritan woman who asked water, granting the Fountain of healing, as Thou art immortal! *Glory... both now and ever... the same.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard, O Lord, Thy glory, and I was afraid; I considered Thy works, and I was amazed: for the earth was filled with Thy praise!
 
 *Troparion:*
@@ -110,7 +110,7 @@ O transcendent Trinity, Father, Word, and Divine Spirit, co-essential and co-uno
 *Both now and ever... Theotokion:*
 The Lawgiver beheld thee of old as the unconsumed bush, and Daniel contemplated thee as the Holy Mountain, O only pious Virgin Mother!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Make the light of Thy commandments shine upon me, O Lord, for my spirit awakes early unto Thee and cries aloud unto Thee: for Thou art our God, and unto Thee have I fled for refuge, O King of peace!
 
 *Troparion:*
@@ -133,7 +133,7 @@ The Trinity co-essential, the Father, the Word, and the Holy Spirit, One God und
 *Both now and ever... Theotokion:*
 Thee do we name, O pure one: the impassable Gate, the untilled Field, the Ark that carries the Manna, the Golden Urn,[^672] the Lampstand, and the Censer of the immaterial Coal!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Let not the tempest of water drown me, neither let the deep swallow me up; for I have descended into the depths of the sea of my evils: therefore I cry unto Thee as Jonah: "Let my life be brought up from corruption unto Thee, O God!"
 
 *Troparion:*
@@ -176,7 +176,7 @@ The woman answers, naming Him a Prophet; then she also questions Him concerning 
 === LEAF p305 ===
 ...healing weekly, especially them that are afflicted with fevers who touch it, and them that are sick with the ague; and it cleanses away fires and sorceries that occur. By the prayers of Thy martyr Photina, O Christ God, have mercy on us, now and ever, and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:* Deliver us not up utterly for Thy name's sake, neither break Thou Thy covenant, and take not Thy mercy away from us, O Lord God of our fathers, Who art praised above all unto the ages!
+*Ode 7. Irmos:* Deliver us not up utterly for Thy name's sake, neither break Thou Thy covenant, and take not Thy mercy away from us, O Lord God of our fathers, Who art praised above all unto the ages!
 
 *Troparion:*
 Willingly Thou wast numbered among the lawless, O Compassionate Christ, at the time of Thy divine Passion; and seeing this, all the earth was shaken, and the stones split at the Creator's nod, and the dead from the ages were set free without hindrance!
@@ -199,7 +199,7 @@ After thy childbearing in fearful manner, thou wast preserved a pure Virgin, O h
 *Fol. 201r / 201*
 and all the generations of men praise thee with unceasing voices, as the pure dwelling-place of Him Whom nothing can contain!
 
-*Ode 8. Heirmos:* By Thy might, O Master, Thou hast ordered all things, and Thou hast established the earth again as Thou knowest, fixing its foundation upon the waters: therefore all of us cry aloud, singing: "Bless the Lord, all ye works of the Lord, unceasingly!"
+*Ode 8. Irmos:* By Thy might, O Master, Thou hast ordered all things, and Thou hast established the earth again as Thou knowest, fixing its foundation upon the waters: therefore all of us cry aloud, singing: "Bless the Lord, all ye works of the Lord, unceasingly!"
 
 *Troparion:*
 Willingly Thou didst endure death, O only Immortal One; and having plundered hades, Thou didst shatter the brazen gates, O Heavenly King, and didst snatch away the prisoners who were there from the ages, who unceasingly sing of the dominion of Thy goodness!
@@ -222,10 +222,10 @@ Isaiah was cleansed by a coal, proclaiming the spiritual Coal, Who is incarnate 
 === LEAF p306 ===
 understanding, burning away all the material sins of men and deifying our nature through mercy, O all-immaculate one!
 
-*Then: "We praise, we bless, and we worship the Lord." Heirmos: "By Thy might, O Master..."*
+*Then: "We praise, we bless, and we worship the Lord." Irmos: "By Thy might, O Master..."*
 *Or as in the Greek, this is said: We do not sing "More honorable than the Cherubim."*[^676]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 He has shown strength with His arm, for He has cast down the mighty from their thrones, and exalted the humble, the God of Israel, wherein the Dayspring from on high has visited us, and has guided us into the way of peace!
 
 *Troparion:*
@@ -296,7 +296,7 @@ Behold, it is early and dark; and why standest thou at the Tomb, O Mary, having 
 
 *At the Liturgy. The Beatitudes from the Canon of the Samaritan Woman, Ode 3; and of Mid-Pentecost, Ode 6. Prokeimenon, Tone 3: Sing praises unto our God, sing praises! [LXX 46:6]. Verse: All ye nations, clap your hands... [LXX 46:1].*
 
-*The Apostle in the Acts, Pericope 28 [Acts 11:19–26, 29–30]. Alleluia, Tone 4: Bend Thy bow and prosper... [LXX 44:5]. Verse: Thou hast loved righteousness... [LXX 44:8]. The Gospel from John, Pericope 12 [John 4:5–42].*[^679] *Instead of "It is truly right," we sing the Heirmos: "He that is wise..." Communion Verse: "The Body of Christ..." Another: "Praise the Lord..."*
+*The Apostle in the Acts, Pericope 28 [Acts 11:19–26, 29–30]. Alleluia, Tone 4: Bend Thy bow and prosper... [LXX 44:5]. Verse: Thou hast loved righteousness... [LXX 44:8]. The Gospel from John, Pericope 12 [John 4:5–42].*[^679] *Instead of "It is truly right," we sing the Irmos: "He that is wise..." Communion Verse: "The Body of Christ..." Another: "Praise the Lord..."*
 
 *Be it known: that the Service of the Samaritan Woman is sung for four days: on Sunday, Thursday, Friday, and Saturday. On Monday, Tuesday, and Wednesday, the Service of Mid-Pentecost is sung; on Wednesday is its Apodosis. We sing it also on the feast itself, without entrance and readings.*[^680]
 
@@ -375,7 +375,7 @@ Let us cleanse the treasuries of our thoughts, and let us enlighten the possessi
 *Fol. 205r / 205*
 and let us behold Christ the Life, Who has come into the sanctuary, rich in wisdom, that He may conquer the enemy through the Passion of the Cross and the Resurrection, and may save our race; unto Whom let us cry aloud: O Incomprehensible Lord, glory to Thee!
 
-*At the Beatitudes, the Triodion Canon, whose acrostic is: DOXA TO THEO IMON, that is: "Glory to our God." Tone 4. Ode 1. Heirmos: "The captains of three..."*[^684]
+*At the Beatitudes, the Triodion Canon, whose acrostic is: DOXA TO THEO IMON, that is: "Glory to our God." Tone 4. Ode 1. Irmos: "The captains of three..."*[^684]
 Having bound the enemy's destructive dominion with bonds which Thou didst endure upon the Tree, O Lover of mankind, by Thy Cross Thou didst assemble them that were scattered, O Lord, and didst break down the middle wall of enmity: therefore we sing praises unto Thee!
 
 As He said before the Passion, the Lord has risen with dominion, having plundered the kingdom of hades as God, and raised up all that slept from the ages, who magnify Him!
@@ -385,7 +385,7 @@ Having the appearance of visions of a sacrificial minister, the choir of the Myr
 *Theotokion:*
 Without stars, O pure one, as a radiant Bridegroom, He Who was incarnate from thy womb beyond understanding of goodness arose from the dead: therefore seeing Him with the Apostles, thou didst glorify His three-day rising!
 
-*Ode 8. Heirmos: "Unto the Redeemer of all..."*
+*Ode 8. Irmos: "Unto the Redeemer of all..."*
 Willingly stretching forth Thy palms upon the Tree, O Long-suffering One, Thou didst embrace all, and didst deliver them from the hand of the stranger: therefore with fear we glorify Thee!
 
 When Thou wast laid willingly in the Tomb, they that slept of old in the graves arose with Thine arising from the dead, crying aloud in fear: "Bless the Lord, all ye works of the Lord!"
@@ -398,7 +398,7 @@ During forty days dwelling with the honored and pure Apostles, O Christ, Thou di
 *Theotokion:*
 How awesome is thy childbearing, O Immaculate one, whereby we all were delivered from the fearful fall, crying aloud: Rejoice, O Protectress of all men! Rejoice, O restoration of the fallen world!
 
-*Ode 9. Heirmos: "Eve indeed through the disease..."*
+*Ode 9. Irmos: "Eve indeed through the disease..."*
 Willingly Thou wast stretched upon the Cross; beholding Thee, O Transcendent Good One, the sun hid its rays in fear, the foundations of the earth were shaken, the rocks split, O Master, and the veil of the Temple was rent in twain!
 
 Joseph of old having anointed Thee and wrapped Thee with the Shroud, laid Thee in a new Tomb, Who art the Life of all; and Thou didst rise on the third day, having despoiled the kingdom of hades by divine power, O Almighty One! *Glory...*

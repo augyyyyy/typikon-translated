@@ -6,7 +6,7 @@
 
 *Theotokion:* Foreseeing thee as a radiant lampstand, the prophet saw thee, O Virgin Mother, bearing the Light that shone forth from Light,[^346] Who richly enlightens those who were formerly darkened, with the beams of His ineffable Godhead, O all-undefiled one.
 
-*Another Canon [of the Martyrs], Ode 9. Heirmos:* Every ear was struck with awe at the ineffable condescension of God, that the Most High voluntarily descended even unto the flesh, from the virginal womb, having become man; therefore do we the faithful magnify the most pure Birthgiver of God.
+*Another Canon [of the Martyrs], Ode 9. Irmos:* Every ear was struck with awe at the ineffable condescension of God, that the Most High voluntarily descended even unto the flesh, from the virginal womb, having become man; therefore do we the faithful magnify the most pure Birthgiver of God.
 
 *Troparion 1:* The shrine of the glorious sufferers offers healing, being watered by the grace of the divine Spirit: come, draw forth, and sanctify your souls, and be cleansed from diseases, ye lovers of the martyrs, magnifying the Giver of good things.
 
@@ -188,9 +188,9 @@ We have known the Father's Word, Christ our God, Who was incarnate of thee, O Vi
 
 Having assembled, let us praise the emulator of the apostles, Volodymyr, the all-blessed father and teacher, through whom we have known Christ God; and drawing near from darkness unto light, we enlighten our eyes and hearts, dancing for joy at his memory and rejoicing together, having found him as an Orthodox guide into the heavenly kingdom!
 
-*Canon of the Birthgiver of God with the Heirmos, on 6 (written on the 5th day of this month); and of the Saint two Canons, on 8.*
+*Canon of the Birthgiver of God with the Irmos, on 6 (written on the 5th day of this month); and of the Saint two Canons, on 8.*
 
-*Canon of the Saint, Tone 8. Ode 1. Heirmos:* The cleaved severed the unsevered, and the sun saw the land which it had not seen; the water drowned the fierce enemy, and Israel traversed the impassable; and the hymn was sung: Let us sing unto the Lord, for He is gloriously glorified!
+*Canon of the Saint, Tone 8. Ode 1. Irmos:* The cleaved severed the unsevered, and the sun saw the land which it had not seen; the water drowned the fierce enemy, and Israel traversed the impassable; and the hymn was sung: Let us sing unto the Lord, for He is gloriously glorified!
 
 *Troparion 1:* O co-unoriginate Word of God, Who of old wast the Creator of the four elements, and by them didst make the whole world: loose my soul bound by passions, that I may sing dancing for joy of the glorious Prince Basil!
 
@@ -198,7 +198,7 @@ Having assembled, let us praise the emulator of the apostles, Volodymyr, the all
 
 *Theotokion:* Thou art the boast of mothers and virgins, O Lady, who didst give birth unto the Life and Creator of the world, yet didst not experience motherly pangs; but thou didst remain both Mother and Virgin; therefore praising thee, we cry unto thee: Rejoice!
 
-*Another Canon [of the Saint], Tone 6. Ode 1. Heirmos:* Israel, having traversed the deep on foot as upon dry land, seeing Pharaoh the pursuer drowned, cried aloud: Let us sing a song of victory unto God!
+*Another Canon [of the Saint], Tone 6. Ode 1. Irmos:* Israel, having traversed the deep on foot as upon dry land, seeing Pharaoh the pursuer drowned, cried aloud: Let us sing a song of victory unto God!
 
 *Troparion 1:* Come, ye faithful, let us cry aloud a spiritual song, and let us glorify Christ, Who hath radiantly glorified the honorable Volodymyr, the great prince!
 
@@ -212,7 +212,7 @@ Having assembled, let us praise the emulator of the apostles, Volodymyr, the all
 
 *Katavasia: I will open my mouth (Tone 4).*
 
-*Canon 1, Ode 3. Heirmos:* My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over mine enemies, I have rejoiced in Thy salvation!
+*Canon 1, Ode 3. Irmos:* My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over mine enemies, I have rejoiced in Thy salvation!
 
 *Troparion 1:* Like a divinely-sounding trumpet did thy spiritual tongue sound forth, O blessed one, proclaiming unto all the ends of the Rus’ land the Orthodox baptism of Christ; by which having been enlightened, thou hast enlightened the whole world!
 
@@ -220,7 +220,7 @@ Having assembled, let us praise the emulator of the apostles, Volodymyr, the all
 
 *Theotokion:* The shadow of the law passed away by thy birthgiving, O Birthgiver of God, when grace came, even the Word, Christ our God; Whom having known, the glorious prince radiantly adorned thy church!
 
-*Another Canon [of the Saint, Canon 2], Ode 3. Heirmos:* There is none holy like Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession!
+*Another Canon [of the Saint, Canon 2], Ode 3. Irmos:* There is none holy like Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession!
 
 *Troparion 1:* O Thou Who didst enlighten Paul and make him chosen: so also now hast Thou cast off the disease of the eyes from Basil, the Rus’ father, at prayer, through Thy baptism![^361]
 

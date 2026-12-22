@@ -5,7 +5,7 @@
 
 *Theotokion:* The Word of God in thee, O Virgin, formed human nature by transcendent goodness, and renewed it and saved it; therefore, saved through thee, we glorify thee unto all ages!
 
-*Ode 9. Heirmos: Be thou amazed now at this (Оудивися убо о сем):*
+*Ode 9. Irmos: Be thou amazed now at this (Оудивися убо о сем):*
 *Troparion:* By Thy calf slain for my sake, fill now with joy and gladness my soul that looks for this from Thee, O God! (Luke 15:23). Receive me who have gone astray, and lead me who was dead back unto life (Luke 15:24, 32), and clothe me in the divine garment of salvation, in incorruption!
 
 *Troparion:* O souls who have strayed far from God and are deprived of divine gifts, come fervently, and taking up the repentance of the prodigal, let us cry: O good Father Who art in the heavens, we all have sinned against Thee; cleanse and save them that flee unto Thy mercy!
@@ -15,7 +15,7 @@
 === LEAF p452 ===
 *Theotokion:* A haven and guidance and protectress of salvation have I, thy servant, obtained thee, that by thy prayers unto God, as thou art good, O Sovereign Lady, I may be delivered from all grievous hindrances; for upon thee have I placed all my hope with love, that in faith I may magnify thee!
 
-*Another Heirmos, to the Saint. Tone 4: Every earthborn mortal (Всякъ земнородный):*
+*Another Irmos, to the Saint. Tone 4: Every earthborn mortal (Всякъ земнородный):*
 *Troparion:* A divine mirror wast thou, O Gregory, who didst preserve undefiled that which is according to the image; and having manly set the mind as master over carnal passions, thou didst receive that which is according to the likeness, whence thou becamest the most luminous dwelling of the Holy Trinity! (Gen. 1:26).
 
 *Troparion:* The pious Emperor[^1254] manifests thee as a winged voyager of the air, aiding him as one entirely filled with the Divine Spirit against the vainly wise and raving Barlaam,[^1255] who spoke unrighteous things on high against God (Ps. 72:3, 8 LXX [73:3, 8]); and this heretic didst thou righteously conquer!
@@ -82,7 +82,7 @@ With the fire of abstinence, let us burn up all the material uprising of the pas
 *Theotokion:* O Protectress of the faithful, Mother of God, joy of the afflicted, and great consolation of the mourning: pray unceasingly with the Angels and Principalities unto Him Who was supernaturally born of thy most holy womb, O Virgin, that we may be saved in the hour of trial from cruel condemnation!
 
 *And we sing the Canon in the Menaion, and the present Triode Canon by Kyr Joseph, and the Biblical Ode is stichologized.*
-*Ode 1. Heirmos. Tone 8: Let us send up a song, O ye peoples (Песнь возслем людие):*
+*Ode 1. Irmos. Tone 8: Let us send up a song, O ye peoples (Песнь возслем людие):*
 *Troparion:* Having as God compassionate love,[^1267] receive me who repent, who have prodigally squandered my life, crying unto Thee: I have sinned! I need no accusers, for I bring the shame of mine own deeds!
 
 *Troparion:* Having forsaken the angelic food, I have made myself like unto the beasts, feeding upon defiled malice; yet receive me as I turn back, as one of Thy hired servants, O Heavenly Father! (Luke 15:19).
@@ -94,7 +94,7 @@ With the fire of abstinence, let us burn up all the material uprising of the pas
 
 *Theotokion:* Rejoice, all-holy temple, dew-bearing fleece, sealed fountain of immortal labors; preserve thy flock, O Sovereign Lady, unconquered by any warfare!
 
-*Another Heirmos [Canon], by Kyr Theodore, Tone the same [Tone 8]: Let us sing a song unto God (Поем песнь Богу):*
+*Another Irmos [Canon], by Kyr Theodore, Tone the same [Tone 8]: Let us sing a song unto God (Поем песнь Богу):*
 *Troparion:* Now in these three weeks, having cleansed ourselves, O brethren, as of old Israel for three days,[^1268] let us attain unto the boundaries of prayers, and hearing the Divine Voice thence, let us hymn Christ! (Exod. 19:10–11).
 
 *Troparion:* Come, having strengthened ourselves by fasting like Samson (Judg. 13:5, 14:6), let us strike down the crimson demon as another wild beast, O ye peoples, so that the Delilah of passions may not mock and beguile us! (Judg. 16:4–21).
@@ -106,9 +106,9 @@ With the fire of abstinence, let us burn up all the material uprising of the pas
 *Glory to Thee, our God, glory to Thee.*
 *Troparion:* Armed in faith with humility of mind like David, having cast down the proud mind of another Goliath (1 Kings 17 LXX [1 Sam. 17]), let us together conquer the darkness of passions!
 
-*Heirmos:* Let us sing a song unto God, Who delivered Israel from the bitter bondage of Pharaoh, and guided him in a pillar of fire and a bright cloud; for He is glorified! (Exod. 13:21).
+*Irmos:* Let us sing a song unto God, Who delivered Israel from the bitter bondage of Pharaoh, and guided him in a pillar of fire and a bright cloud; for He is glorified! (Exod. 13:21).
 
-*Ode 8. Heirmos: The God-proclaiming (Богоглаголивыя):*
+*Ode 8. Irmos: The God-proclaiming (Богоглаголивыя):*
 *Troparion:* Having squandered the Father's wealth with harlots...
 
 === LEAF p458 ===
@@ -120,7 +120,7 @@ With the fire of abstinence, let us burn up all the material uprising of the pas
 
 *Theotokion:* O thou who didst conceive the uncultivated cluster of grapes, chasten me who am darkened by the drunkenness of sin, O Virgin Mother of God, hope of our souls!
 
-*Another Heirmos [Canon], by Kyr Theodore. Tone 8: He Who covers His chambers with waters (Покрываяй водами):*
+*Another Irmos [Canon], by Kyr Theodore. Tone 8: He Who covers His chambers with waters (Покрываяй водами):*
 *Troparion:* Come, O brethren, let us enjoy the fast—the treasury of the Father, the marvelous possession, the mother of all that have ministered unto the grace of Christ; for this fast strengthens the body and enlightens the mind and the heart!
 
 *Troparion:* Imitating marvelous Gideon, O my soul, bearing the virtues—the Faith, Hope, and Love of Christ—go forth slaying the alien passions, even as he with three hundred destroyed the Midianite nation![^1269] (Judg. 7:7, 19–22).
@@ -134,9 +134,9 @@ With the fire of abstinence, let us burn up all the material uprising of the pas
 *Troparion:* When Thou shalt come in Thy glory to judge the whole earth, with myriad myriads of the Powers, then spare me, O Lord, loose and deliver from condemnation; neither put me to shame, nor condemn me unto the eternal fire! (Matt. 25:31, 41).
 
 *We praise, we bless, we worship the Lord.*
-*Heirmos:* He Who covers His chambers with waters, Who sets the sand as a boundary for the sea, and Who upholds all things: Thee the sun hymns, Thee the moon glorifies, unto Thee all creation brings a song, as Maker and Creator unto all ages! (Ps. 103:2–3, Jer. 5:22).
+*Irmos:* He Who covers His chambers with waters, Who sets the sand as a boundary for the sea, and Who upholds all things: Thee the sun hymns, Thee the moon glorifies, unto Thee all creation brings a song, as Maker and Creator unto all ages! (Ps. 103:2–3, Jer. 5:22).
 
-*Ode 9. Heirmos: Of the manifested (Проявленнаго):*
+*Ode 9. Irmos: Of the manifested (Проявленнаго):*
 *Troparion:* Having strayed from Thy love, O Father, and having been enslaved by voluntary rushes of pleasures, receive me as I turn back like the prodigal, for Thou alone art plenteous in mercy!
 
 *Troparion:* A barren fig tree have I appeared (Luke 13:6–9), producing only wickedness, wretched that I am, which hath procured fire for me; do Thou, therefore, O Lord, show me forth fruitful, bringing forth good deeds unto Thee!
@@ -145,7 +145,7 @@ With the fire of abstinence, let us burn up all the material uprising of the pas
 
 *Theotokion:* Thou art our weapon and wall, O Mother of God; thou art protection unto them that flee unto thee; thee do we now stir up unto prayer, that we may be delivered from our enemies!
 
-*Another Heirmos [Canon], by Kyr Theodore. Tone 8: We magnify thee (Величаем тя):*
+*Another Irmos [Canon], by Kyr Theodore. Tone 8: We magnify thee (Величаем тя):*
 *Troparion:* Let us offer pure fasting, the laying aside of evils, as acceptable gifts unto Christ our God!
 
 *Troparion:* Having learned how of old Elisha fed the prophets,[^1270] O my soul, be thou sweetly fed, giving thanks unto Christ! (4 Kings 4:38–44 LXX [2 Kings 4]).
@@ -160,7 +160,7 @@ With the fire of abstinence, let us burn up all the material uprising of the pas
 *Glory to Thee, our God, glory to Thee.*
 *Troparion:* Daniel tamed the wild beasts in the den (Dan. 6:16–23); fasting with the bridle of abstinence, let us also subdue the passions!
 
-*Heirmos:* We magnify thee, the all-undefiled Mother of Christ God, upon whom the All-Holy Spirit overshadowed! (Luke 1:35).
+*Irmos:* We magnify thee, the all-undefiled Mother of Christ God, upon whom the All-Holy Spirit overshadowed! (Luke 1:35).
 
 *Exapostilarion of the Tone.*
 

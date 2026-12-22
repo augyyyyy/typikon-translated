@@ -13,7 +13,7 @@ By thy divine childbearing, O pure one, thou hast renewed the mortal nature of e
 *Staurotheotokion:*
 When Thine all-pure Mother beheld Thee lifted up upon the Cross, O Word of God, weeping maternally she spoke: What is this new and strange wonder, O my Son? How dost Thou, the Life of all, taste of death, desiring to give life unto the dead, as Thou art merciful?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 The prophet, discerning with divine vision that from the shadowed mountain, the only Theotokos, Thou, O Word, wast to become incarnate, with fear gave glory to Thy power.
 
 *Troparion:*
@@ -28,7 +28,7 @@ Having been strengthened by divine power, thou wast able to plunder the vessels 
 *Theotokion:*
 Thee, O Virgin Theotokos, all we the faithful ever praise in unison, as our steadfast and champion intercession, and the salvation of our souls.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou Who hast enlightened the ends of the world from the night of ignorance by the knowledge of God...
 
 === LEAF p142 === (Fol. 71v)
@@ -46,7 +46,7 @@ Blessed Paul proclaims you in the Church, O blessed ones, as notable among the a
 *Theotokion:*
 The choir of the prophets prefigured thee, O all-holy Maiden, by sacred types, to be the Bearer of the Lord.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Grant me a radiant robe, Thou Who deckest Thyself with light as with a garment, O greatly merciful Christ our God.
 
 *Troparion:*
@@ -63,7 +63,7 @@ The divine goings were made known in thee, O Sovereign Lady, of Him Who became p
 
 *Kontakion and Ikos of the feast.*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thou Who in the beginning didst lay the foundation of the earth and establish the heavens by Thy Word: Blessed art Thou unto the ages, O Lord God of our fathers.
 
 *Troparion:*
@@ -78,7 +78,7 @@ Having cast down the rhetoric of philosophers by the simplicity of thy teachings
 *Theotokion:*
 Thou Who didst dwell within the womb of the Virgin and re-create Adam in her: Blessed art Thou, O Lord God of our fathers.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Who was glorified on the holy mountain and by fire in the bush revealed unto Moses the mystery of the Ever-Virgin: Praise ye the Lord, and exalt Him above all...
 
 === LEAF p143 === (Fol. 72r)
@@ -96,7 +96,7 @@ A divine preacher and God-beholding apostle, a destroyer of pernicious carved id
 *Theotokion:*
 As with tongs in thy hands thou bearest the Coal, O Virgin, Who pours forth divine dew for those who are distressed in the flame of deception, and burns away the passions of those who hymn His kingdom.[^285]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The birthgiving of the Ever-Virgin revealed of old to the lawgiver on the mountain in the fire and the bush, unto the salvation of us the faithful, we magnify with unceasing hymns.
 
 *Troparion:*
@@ -144,7 +144,7 @@ With your blood, O blessed ones, ye purchased the unshakable kingdom of God, and
 *Canon of the Martyr and the Holy Women, Tone 4.*
 
 === LEAF p145 === (Fol. 73r)
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us sing unto the Lord, Who marvelously drowned Pharaoh in the sea, a song of victory, for He hath been glorified.
 
 *Troparion:*
@@ -161,7 +161,7 @@ By thy childbearing, O Theotokos, we have all become partakers of divine glory, 
 
 *Another Canon of the Holy Martyrs, the same Tone.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 With a song I will sing unto Thee,[^287] O Lord my God, for Thou hast brought out the people from the bondage of Egypt, and hast covered the chariots of Pharaoh and his power.
 
 *Troparion:*
@@ -179,7 +179,7 @@ Strengthened by the divine law, O wise ones, ye brought to naught the counsels o
 *Theotokion:*
 As the throne of the King, O Virgin, upon which He sat and prepared a heavenly seat for the faithful, we honor thee and glorify thee with love.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 My heart is established in the Lord my God; therefore the weak have girded themselves with strength.
 
 *Troparion:*
@@ -195,7 +195,7 @@ Not inclining your ear to the flatteries of the enemies, ye suffered lawfully, h
 *Theotokion:*
 Established upon the rock of hope in thee, O Virgin, we shall in no wise be shaken by the surging tempest of temptations.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The bow of the mighty is weakened, and the weak have girded themselves with strength; therefore my heart is established in the Lord.
 
 *Troparion:*
@@ -225,7 +225,7 @@ O all-immaculate Virgin who gavest birth to God the Most High, with the bodiless
 *Staurotheotokion:*
 When Thine all-pure Mother beheld Thee lifted up upon the Cross, O Word of God, weeping maternally she spoke: What is this new and strange wonder, O my Son? How dost Thou, the Life of all, taste of death, desiring to give life unto the dead, as Thou art merciful?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard the report of Thy dispensation, that Thou wast born of a Virgin...
 
 === LEAF p147 === (Fol. 74r)
@@ -240,7 +240,7 @@ The well-praised choir of passion-bearers shone forth: having lit brightly-shini
 *Theotokion:*
 Having thee as a spiritual crown, O Virgin, the virgin passion-bearers boast in thee, singing of thy Son and God, their Bridegroom and Master.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 For the sake of love of Thine image, O Compassionate One, Thou didst stand upon Thy Cross, and the nations melted away; for Thou, O Lover of mankind, art my strength and praise.
 
 *Troparion:*
@@ -258,7 +258,7 @@ Having despised earthly things through divine longing and endured bodily pains v
 *Theotokion:*
 O all-hymned Virgin, Birthgiver of God, save those who praise thee and place their hope in thee from every distress, tribulation, and sorrow.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou Who hast shone forth light, enlightened the morning, and shown the day: Glory to Thee, glory to Thee, O Jesus, Son of God!
 
 *Troparion:*
@@ -273,7 +273,7 @@ Accounting bodily sufferings as delight for the sake of the love of the future l
 *Theotokion:*
 Having been delivered from the deception of idol-madness by thy divine childbearing, we praise thee, O pure one, the cause and mediatress of good things.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Send down Thy light unto us, O Lord, and loose us from the gloom of transgressions, O Good One, granting us Thy peace...
 
 === LEAF p148 === (Fol. 74v)
@@ -289,7 +289,7 @@ Those who frantically lusted after thy body, O martyr Christina, bound to the de
 *Theotokion:*
 O unwedded Bride of God, through whom, having been loosed from the ancient debt, we have been shown forth as sons of the Heavenly Father by grace: preserve those who sing of thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 As Thou didst deliver the prophet Jonah from the whale, O Christ God: lead me up also from the depth of transgressions, and save me, O only Lover of mankind.
 
 *Troparion:*
@@ -304,7 +304,7 @@ Having lit lamps equal in number unto the sevenfold-radiant candlestick,[^291] y
 *Theotokion:*
 The earth was delivered from the ancient curse with those who dwell upon it by thy childbearing, O Virgin; therefore we ever glorify thee as the cause of blessing.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Prefiguring the three-day burial, the prophet Jonah cried aloud, praying in the whale: Deliver me from corruption, O Jesus, King of hosts!
 
 *Troparion:*
@@ -326,7 +326,7 @@ As a fertile field, O Theotokos, thou hast sprouted the living Ear of corn Who n
 *Kontakion, Tone 2, Podoben: "Seeking the Highest" (Вы́шнихъ и҆щѧ̀):*
 Having contested well as a martyr with thy fellow sufferers, O Theodotus, ye received crowns of honor together with the venerable virgin passion-bearers; therefore unceasingly pray Christ God for us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thou Who didst speak with Moses on the mountain and show forth the type of virginity in the bush: Blessed art Thou, O God of our fathers.
 
 *Troparion:*
@@ -341,7 +341,7 @@ In no wise yielding to the deception of the author of malice, O passion-bearers,
 *Theotokion:*
 To behold the glory of Him Who was born of thee, and to enjoy it with the martyrs,[^293] ever entreat Him for those who sing of thee, O all-pure one.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Of old in Babylon the Abrahamite children trampled down the flame of the furnace, crying aloud with songs: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -359,7 +359,7 @@ Strengthened by the words of the divine martyrs,[^294] O Paulinus, thou didst ch
 *Theotokion:*
 The ark of God, the jar of divine manna, the golden candlestick and table, the holy mountain, the Theotokos, let all we the faithful praise with songs.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Christ the King, Whom the captive children confessed in the furnace...
 
 === LEAF p150 === (Fol. 75v)
@@ -377,7 +377,7 @@ O Creator of all things, Thou, O Word, didst strengthen the weakness of the fema
 *Theotokion:*
 The Renewer of human nature came forth from thee, O pure one; for having taken on humanity, as the God and Creator Who loves mankind, He formed our nature anew, who confess thee to be truly the Theotokos.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 O almighty Deliverer of all, having descended into the midst of the flame, Thou didst refresh those who lived piously, and didst teach them to sing: Bless the Lord, all ye works, and praise Him!
 
 *Troparion:*
@@ -392,7 +392,7 @@ Ye appeared as beautiful clusters of grapes of the spiritual vine, O blessed one
 *Theotokion:*
 Thou hast become a spiritual place of propitiation, receiving the prayers of all, and offering them up unto thy Son, O all-pure one, for the redemption of those who sing: Bless the Lord, all ye works, and praise Him!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thy seedless childbearing, O pure Theotokos, Christ our God, we magnify with unceasing hymns.
 
 *Troparion:*

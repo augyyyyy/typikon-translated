@@ -10,7 +10,7 @@ As an uncultivated vine, O Virgin, thou didst bud forth the most fair cluster, g
 *Stavrotheotokion:*
 Thy pure Mother who knew not wedlock, O Christ, seeing Thee hanging dead upon the Cross, maternally weeping said: What has the lawless and ungrateful Jewish assembly repaid Thee, having enjoyed Thy many and great gifts, O my Son? I hymn Thy divine condescension.[^1681]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Mystically foreseeing Thee, O Word, incarnate of the Virgin, the Prophet cried in song: Glory to Thy power, O Lord.[^1682]
 
 *Troparion:*
@@ -25,7 +25,7 @@ By the rod of thy virtuous life, as wild beasts thou didst drive away the passio
 *Theotokion:*
 A mystical purple robe was woven from thy pure blood for the God of all, wherewith being clothed, O Birthgiver of God, He united us unto God and the Father.[^1686]
 
-*Another [Canon of Saint John]. Ode 4. Heirmos:*
+*Another [Canon of Saint John]. Ode 4. Irmos:*
 Thou didst come from the Virgin, not an intercessor nor an angel, but Thyself, O Lord, having become incarnate, and hast saved me, the whole man. Therefore I cry unto Thee: Glory to Thy power, O Lord.[^1687]
 
 *Troparion:*
@@ -43,7 +43,7 @@ Thou didst endure in a most narrow cell, O marvelous one, becoming poor in sickn
 *Theotokion:*
 Direct the movements of my soul, O all-immaculate one, toward the divine commandments of Him Who shone forth from thy womb, delivering me from the tempest of worldly stumbling blocks by thine intercession.[^1692]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Rising early at dawn, we cry unto Thee: O Lord, save us, for Thou art our God, besides Thee we know none other.[^1693]
 
 *Troparion:*
@@ -58,7 +58,7 @@ Having completed the course of fasting, O venerable one, thou wast a converser w
 *Theotokion:*
 We hymn thee as Virgin after childbirth, O Birthgiver of God, for thou didst bear God the Word in the flesh unto the world.[^1697]
 
-*Another [Canon of Saint John]. Ode 5. Heirmos:*
+*Another [Canon of Saint John]. Ode 5. Irmos:*
 O Enlightenment of those lying in darkness, Salvation of the despairing, O Christ my Savior: early at dawn I rise unto Thee, O King of peace; enlighten me with Thy radiance, for besides Thee I know no other God.[^1698]
 
 *Troparion:*
@@ -73,7 +73,7 @@ Thou didst appear as a fulfiller of the law of God, having preferred nothing abo
 *Theotokion:*
 Having incorruptibly given birth to Emmanuel, the Master of all, thou didst remain a virgin even after childbirth, O Virgin Mother. Him do thou unceasingly beseech to deliver from the temptations of the enemy those who flee under thy protection.[^1702]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Grant me a radiant robe, Thou Who deckest Thyself with light[^1703]
 
 === LEAF p263 ===
@@ -91,7 +91,7 @@ Having fled the tempest of passions by the sail of extreme fasting, O venerable 
 *Theotokion:*
 O only one who by the word didst bear the Word in the flesh, deliver our souls from the snares of the enemy, we pray.[^1708]
 
-*Another [Canon of Saint John]. Ode 6. Heirmos:*
+*Another [Canon of Saint John]. Ode 6. Irmos:*
 Wallowing in the abyss of sins, I call upon the unfathomable abyss of Thy tender mercy: lead me up from corruption, O God.[^1709]
 
 *Troparion:*
@@ -112,7 +112,7 @@ Having loved unstealable poverty, O all-wise one, thou didst hate the wealth of 
 *Ikos:*
 Who is able to hymn thy labors and sicknesses, and manifold deeds, and glory and greatness? But by thy prayers well-pleasing unto God, grant me now the grace of the Spirit, that I may faithfully recount thy struggles beyond nature, and sing of thine endurance beyond words and the patience of thy conscience, O all-blessed one, whereby thou didst put to shame the deceitful enemy, unceasingly praying for us all.[^1715]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thou Who in the beginning didst establish the earth, and by the Word didst confirm the heavens: blessed art Thou unto the ages, O Lord God of our fathers.[^1716]
 
 
@@ -129,7 +129,7 @@ Having burned away the entire flame of passions ascetically, the venerable one c
 *Theotokion:*
 He Who fashioned the Virgin, and shone forth from her like the sun: Blessed art Thou unto the ages, O Lord God of our fathers.[^1720]
 
-*Another [Canon of Saint John]. Ode 7. Heirmos:*
+*Another [Canon of Saint John]. Ode 7. Irmos:*
 The God-opposing command of the lawless tyrant raised a high flame; but Christ spread a spiritual dew upon the pious youths: He Who is blessed and supremely glorified.[^1721]
 
 *Troparion:*
@@ -144,7 +144,7 @@ The left-hand paths that lead away from divine rest thou didst avoid by the snar
 *Theotokion:*
 We sing of thy childbirth, O blessed one, whereby we were delivered from the ancient condemnation; and we bless thee, O divinely-blessed one, the only one whom He loved Who is blessed and supremely glorified.[^1725]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The beginningless King of glory, Whom the heavenly hosts tremble before: ye priests, sing; ye people, supremely exalt Him unto all ages.[^1726]
 
 *Troparion:*
@@ -162,7 +162,7 @@ As having boldness toward God, O all-hymned Mother of God, beseech Him to delive
 === LEAF p265 ===
 those who hymn thee in faith.[^1731]
 
-*Another [Canon of Saint John]. Ode 8. Heirmos:*
+*Another [Canon of Saint John]. Ode 8. Irmos:*
 God Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew: sing unto Him as the Lord, all ye works, and supremely exalt Him unto all ages.[^1732]
 
 *Troparion:*
@@ -177,7 +177,7 @@ Manifestly thou didst follow the Gospel which thou didst receive in thy hands, a
 *Theotokion:*
 Thou pourest forth an ever-flowing stream unto us who flee unto thee, O pure one; drawing abundant grace therefrom, we sing of thy childbirth, O most pure one, and supremely exalt it unto the ages.[^1736]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Receiving the Invisible One in divine form, O unwedded Virgin and Mother, in songs we magnify thy childbirth.[^1737]
 
 *Troparion:*
@@ -192,7 +192,7 @@ As having obtained boldness toward God, pray for those who on earth celebrate th
 *Theotokion:*
 Having conceived Christ, co-beginningless with the Father and the Holy Spirit, and having given birth ineffably, O Virgin, pray that we may be saved.[^1741]
 
-*Another [Canon of Saint John]. Ode 9. Heirmos:*
+*Another [Canon of Saint John]. Ode 9. Irmos:*
 The Son of the unoriginate Father, God and Lord, incarnate of the Virgin appeared unto us, to enlighten those in darkness, to gather the dispersed: therefore we magnify the all-hymned Birthgiver of God.[^1742]
 
 *Troparion:*
@@ -260,7 +260,7 @@ Without leaving Rome thou didst come unto us, by the precious chains which thou 
 *Canon of the Apostle.*
 *The acrostic whereof is: I honor Peter, the foundation of dogmas. A composition of Joseph.*
 *Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The choirs of Israel having traversed the Red Sea and the watery deep with unwetted feet, seeing the enemy captains submerged therein, with gladness sang: Let us sing unto our God, for He has been glorified.[^1764]
 
 *Troparion:*
@@ -278,7 +278,7 @@ and the chains which thou didst bear.[^1768]
 *Theotokion:*
 All the weapons of the deceitful enemy utterly failed, O most pure Virgin, when the Word Who dwelt in thy blameless womb was wounded by the spear: Whom I beseech thee, may my heart now be wounded with His sweetest desire.[^1769]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The bow of the mighty has become weak, and the feeble have girded themselves with strength: therefore my heart has been established in the Lord.[^1770]
 
 *Troparion:*
@@ -308,7 +308,7 @@ She who bare Thee in the flesh at the end of times, Who wast begotten of the beg
 === LEAF p270 ===
 cried: Woe is me, most beloved Jesus! How art Thou, Who art glorified as God by the angels, now willingly crucified by lawless men, O my Son? I hymn Thee, O Long-suffering One.[^1779]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 For the sake of love of Thine image, O Compassionate One, Thou didst stand upon Thy Cross, and the nations melted away: for Thou, O Lover of mankind, art my strength and praise.[^1780]
 
 *Troparion:*
@@ -323,7 +323,7 @@ Having a remedy for diverse diseases in thy divine chains, O blessed one: these 
 *Theotokion:*
 As into a spacious palace the King of all entered into thy holy womb, revealing thee incarnate, O all-immaculate Birthgiver of God.[^1784]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Send down Thy light upon us, O Lord, and loose us from the gloom of transgressions, O Good One, granting Thy peace.[^1785]
 
 *Troparion:*
@@ -338,7 +338,7 @@ Thou didst proclaim Christ Who was dead for three days, for Whose sake thou dids
 *Theotokion:*
 Weighed down with the burden of many sins, O most pure one, lighten me now, strengthening me to bear the most light yoke of Christ.[^1789]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Prefiguring the three-day burial, the Prophet Jonah cried, praying in the sea-monster: Deliver me from corruption, O Jesus, King of powers.[^1790]
 
 *Troparion:*

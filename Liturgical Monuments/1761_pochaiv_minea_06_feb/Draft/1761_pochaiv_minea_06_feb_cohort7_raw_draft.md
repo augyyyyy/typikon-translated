@@ -6,7 +6,7 @@ Thou wast adorned, O most blessed one, with the beauty of thy words; for thou di
 *Theotokion:*
 Unto thy protection do I flee, O all-immaculate one, and thee do I now set forth as the protectress of my life, who beyond understanding didst bear God the Word: Whom we exalt above all unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 In the shadow of the law and the scriptures, we the faithful behold an image: Every male child that opens the womb is holy unto God.[^162] Therefore the firstborn Word of the unoriginate Father, the Son Who is the firstborn of an unwedded Mother, do we magnify.
 
 *Troparia of the Feast:*
@@ -16,7 +16,7 @@ Thou hast given back unto me, cried Symeon, the joy of Thy salvation, O Christ;[
 
 Anna the prophetess made confession in holy manner, chaste and venerable, and an aged woman of good repute, fitly in the temple; and preaching the Birthgiver of God unto all present, she magnified her.[^165]
 
-*Another Heirmos:*
+*Another Irmos:*
 It is impossible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the Word incarnate became visible unto mortals: Whom magnifying, together with the heavenly hosts, we call thee blessed.[^166]
 
 *Troparia of the Saint:*
@@ -113,7 +113,7 @@ Thou wast born upon earth, Who art co-unoriginate with the Father; Thou wast bro
 
 *Canon of the Feast, with 8 troparia; and of the Saint, with 4.*
 
-*Canon of the Feast, Tone 3. Ode 1. Heirmos:*
+*Canon of the Feast, Tone 3. Ode 1. Irmos:*
 The sun of old traversed the dry land that had brought forth the deep; for the water grew firm on both sides like a wall,[^186] while the people traversed the sea on foot and sang in a manner pleasing unto God: Let us sing unto the Lord, for He is gloriously glorified!
 
 *Troparia of the Feast:*
@@ -125,7 +125,7 @@ Rejoice, ye heavens stretched out with understanding, and be glad, O earth:[^188
 
 *Canon of the Saint.*
 *Whose Acrostic is: With good hymns I will sing of the good.*
-*By Theophanes, Tone 6. Ode 1. Heirmos:*
+*By Theophanes, Tone 6. Ode 1. Irmos:*
 Come, ye people, let us sing a song unto Christ God, Who divided the sea and guided the people whom He brought out of the bondage of Egypt; for He is glorified![^189]
 
 *Troparia of the Saint:*
@@ -139,7 +139,7 @@ As a bride of Christ, Thou wast adorned with divine goodness and with the beauti
 *Theotokion:*
 Thou wast a dwelling fit for God, O pure one, more spacious than the heavens and most pure, O Virgin Birthgiver of God; and now the choir of virgins rejoices in thee.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Lord, the Confirmation of those who hope in Thee, confirm the Church which Thou hast purchased with Thy precious Blood![^192]
 
 *Troparia of the Feast:*
@@ -149,7 +149,7 @@ God the Word, Who restores the first-created man who had become foolish through 
 
 The Creator, having unchangeably manifested Himself as an infant, hath made the offspring of the earth that had returned unto it[^195] into a nature conformed unto the Godhead.
 
-*Another Heirmos:*
+*Another Irmos:*
 Confirm us in Thee, O Lord, Who by the Tree didst put sin to death; and plant Thy fear in the hearts of us who praise Thee![^196]
 
 *Troparia of the Saint:*
@@ -176,7 +176,7 @@ Adorned with the glory of faith and piety, with singing, virginity, and the ferv
 
 *If there is a fast: Glory..., both now...: Theotokion. If Wednesday or Friday: Stavrotheotokion, written on the 18th day of this month.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thy virtue hath covered the heavens, O Christ; for coming forth from the ark of Thy sanctification, from Thine incorrupt Mother, Thou didst appear in the temple of Thy glory as an infant carried in arms: and all things were filled with Thy praise![^199]
 
 *Troparia of the Feast:*
@@ -186,7 +186,7 @@ Take up Christ rejoicingly in the age of childhood, O Symeon, upon Whom thou did
 
 Seeing the unoriginate Word carried in the flesh by the Virgin as upon a cherubic throne, the Cause of the existence of all things, Symeon marveled at Him as an infant and cried unto Him: All things are filled with Thy praise!
 
-*Another Heirmos:*
+*Another Irmos:*
 I sing to Thee, for I have heard Thy report, O Lord, and was afraid; for Thou comest unto me, seeking me who had gone astray:[^202] therefore I glorify Thy great condescension toward me, O greatly merciful One![^203]
 
 *Troparia of the Saint:*
@@ -202,7 +202,7 @@ Immeasurably didst thou surpass the angelic splendors, O all-pure one,
 === LEAF p68 ===
 ...having ineffably given birth to Christ, the intelligible Sun, Who illumines the minds of the faithful with the rays of the Godhead.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 When Isaiah saw God typically exalted upon a throne, escorted by angels of glory, he cried: Woe is me, wretched man![^205] For I have foreseen God becoming incarnate, the unwaning Light, Who rules over the world in peace.[^206]
 
 *Troparia of the Feast:*
@@ -212,7 +212,7 @@ The elder bowed down and divinely touched the footsteps of the unwedded Mother o
 
 Isaiah was cleansed when he received the coal from the seraph;[^207] and the elder cried unto the Mother of God: Thou, as with tongs, dost enlighten me with thy hands, handing over Him Whom thou bearest, the unwaning Light, Who rules over the world in peace!
 
-*Another Heirmos:*
+*Another Irmos:*
 O Giver of light and Creator of the ages, Lord: guide us in the light of Thy commandments,[^208] for we know no other God beside Thee![^209]
 
 *Troparia of the Saint:*
@@ -225,7 +225,7 @@ That thou mightest be accounted worthy, O glorious one, to see the ineffable lif
 *Theotokion:*
 Unto thee who didst bear Christ the Creator of all, we cry: Rejoice, O pure one! Rejoice, thou who hast caused the Light to shine upon us! Rejoice, thou who didst contain the uncontainable God!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The elder cried unto Thee when he saw with his eyes the salvation that came from God unto the people: Christ, Thou art my God![^211]
 
 *Troparia of the Feast:*
@@ -236,7 +236,7 @@ Bearing manifestly the express Image of Him Who begot Thee before the ages,[^213
 === LEAF p69 ===
 ...Unto the Son of the Most High, the Son of the Virgin, God Who hath become an infant: release now in peace him who has bowed down before Thee.[^214]
 
-*Another Heirmos:*
+*Another Irmos:*
 Wallowing in the abyss of sin, I invoke the unfathomable abyss of Thy compassion: from corruption, O God, raise me up![^215]
 
 *Troparia of the Saint:*
@@ -255,7 +255,7 @@ Thou Who didst sanctify the virginal womb by Thy birth, and didst bless the hand
 *Ikos:*
 Let us run unto the Birthgiver of God, wishing to see her Son borne unto Symeon; Whom seeing from heaven, the bodiless hosts were amazed, saying: We see now marvelous and most glorious things, incomprehensible and ineffable! For He Who created Adam is carried as an infant; the Uncontainable is contained in the hands of an elder; He Who is in the uncircumscribed bosom of His Father is willingly circumscribed in the flesh, not in the Godhead: the only Lover of mankind.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Let us hymn God the Word, Who in the fire bedewed the youths who theologized,[^219] and dwelt in the incorrupt Virgin, singing piously: Blessed is the God of our fathers![^220]
 
 *Troparia of the Feast:*
@@ -266,7 +266,7 @@ God, Who delivers the earthly race, shall come even down unto hades; and unto al
 === LEAF p70 ===
 ...And a sword shall pierce through thine own heart, O incorrupt one,[^222] Symeon proclaimed unto the Birthgiver of God, when thou seest thy Son upon the Cross, unto Whom we cry: Blessed is the God of our fathers!
 
-*Another Heirmos:*
+*Another Irmos:*
 When the golden image was worshipped on the plain of Dura, Thy three youths disregarded the godless decree;[^223] and cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers![^224]
 
 *Troparia of the Saint:*
@@ -279,7 +279,7 @@ Christ's disciple [Peter] stood radiantly before thee in the prison, healing thy
 *Theotokion:*
 Adam was put to death when he transgressed the commandment of the Almighty;[^226] but thou, O all-immaculate Virgin, having given birth to eternal Life, didst deliver him from death, as he cries unto thy Son: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Standing together for piety in unendurable fire, yet unhurt by the flame, the youths sang a divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages![^227]
 
 *Troparia of the Feast:*
@@ -289,4 +289,4 @@ Behold, Symeon cried aloud, this Child, being God and an infant, shall be a sign
 
 Being Life, this God the Word, having become an infant, shall be the fall of the disobedient, and the resurrection of all who sing in faith: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages!
 
-*Another Heirmos:*
+*Another Irmos:*

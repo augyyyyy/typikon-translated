@@ -30,7 +30,7 @@ Having the sixth week of the fast, let us offer unto Christ a forefeast hymn of 
 *Glory: again the same. Both now: Theotokion:*
 Having divinely stretched forth thy hands, with which thou didst carry the Creator, O all-pure Virgin, implore the incarnate Goodness to deliver us from temptations, passions, and perils, who praise thee with love and cry aloud unto thee: Glory to Him that made His abode in thee! Glory to Him that came forth from thee! Glory to Him that hath freed us by thy childbearing![^2581]
 
-*Ode 1, Tone 1. Heirmos: "A song of victory" (Пѣ́снь побѣ́дную):*[^2582]
+*Ode 1, Tone 1. Irmos: "A song of victory" (Пѣ́снь побѣ́дную):*[^2582]
 
 *Troparion:* Let us slay our passions by abstinence, and let us revive the spirit by divine deeds, that with pure mind we may behold the all-honorable Passion of Christ![^2583]
 
@@ -43,7 +43,7 @@ Having divinely stretched forth thy hands, with which thou didst carry the Creat
 
 *Theotokion:* O all-pure Sovereign Lady, who didst bear the all-compassionate Judge: save me and have pity on me who am condemned in judgment, cast down by my deeds![^2586]
 
-*Another Canon. Ode 1, Tone 1. Heirmos: "Unto God Who helped" (Помо́гшому Бг҃у):*[^2587]
+*Another Canon. Ode 1, Tone 1. Irmos: "Unto God Who helped" (Помо́гшому Бг҃у):*[^2587]
 
 *Troparion:* O faithful, who await the flowery feast, celebrating its forefeast brightly from today, let us be vouchsafed to see the Life-bearing Passion![^2588]
 
@@ -56,9 +56,9 @@ Having divinely stretched forth thy hands, with which thou didst carry the Creat
 *Refrain: Glory to Thee, our God, glory to Thee.*
 *Troparion:* Behold, Christ comes to the town of Bethphage; rejoice, Bethany, fatherland of Lazarus! For unto thee He shall show forth a great wonder, raising Lazarus from the dead![^2592]
 
-*Katavasia (Heirmos):* Unto God Who helped Moses in Egypt, and thereby drowned Pharaoh with all his host: let us sing a song of victory, for He is glorified![^2593]
+*Katavasia (Irmos):* Unto God Who helped Moses in Egypt, and thereby drowned Pharaoh with all his host: let us sing a song of victory, for He is glorified![^2593]
 
-*Ode 8, Tone 1. Heirmos: "Him Whom the Angels fear" (Е҆го́же ᲂу҆жаса́ютсѧ):*[^2594]
+*Ode 8, Tone 1. Irmos: "Him Whom the Angels fear" (Е҆го́же ᲂу҆жаса́ютсѧ):*[^2594]
 
 *Troparion:* Wretched that I am, I have become rich in barren thoughts, I have defiled my soul with unclean pleasures, and the darkness of despair encompasses me; shine forth upon me the radiance of repentance, O my God![^2595]
 
@@ -69,7 +69,7 @@ Having divinely stretched forth thy hands, with which thou didst carry the Creat
 
 *Theotokion:* As a living vine thou hast blossomed forth for us a ripe cluster, pouring out for us, O pure Virgin, the wine of forgiveness, which dries up the drunkenness of sin![^2598]
 
-*Another Canon. Ode 8, Tone 1. Heirmos: "A hymn we offer Thee" (Пѣ́снь ти прино́симъ):*[^2599]
+*Another Canon. Ode 8, Tone 1. Irmos: "A hymn we offer Thee" (Пѣ́снь ти прино́симъ):*[^2599]
 
 *Troparion:* The vestibule of Lazarus' revitalization has opened, for Christ comes to raise the dead one as if from sleep, and by life to conquer death![^2600]
 
@@ -84,10 +84,10 @@ Having divinely stretched forth thy hands, with which thou didst carry the Creat
 *Troparion:* A hymn we offer Thee, who ridest upon a foal, riding in the highest upon the Cherubim, that Thou mayest subdue all unto Thy dominion, O Christ![^2604]
 
 *Refrain: We praise, we bless, and we worship the Lord.*
-*Katavasia (Heirmos):* A hymn we offer Thee of the bodiless hosts, as did the Children in the furnace, and singing we say: Bless and supremely exalt Christ unto the ages![^2605]
+*Katavasia (Irmos):* A hymn we offer Thee of the bodiless hosts, as did the Children in the furnace, and singing we say: Bless and supremely exalt Christ unto the ages![^2605]
 
 === LEAF p795 ===
-*Ode 9, Tone 1. Heirmos: "The Life-bearing Spring" (Живоно́сный и҆сто́чникъ):*[^2606]
+*Ode 9, Tone 1. Irmos: "The Life-bearing Spring" (Живоно́сный и҆сто́чникъ):*[^2606]
 
 *Troparion:* Slain by many transgressions of negligence, I am held fast in the tomb, having the stone of despair lying upon me; rolling it away by Thy mercy, O Christ, as Thou didst Lazarus of old, do Thou now raise me up![^2607]
 
@@ -97,7 +97,7 @@ Having divinely stretched forth thy hands, with which thou didst carry the Creat
 
 *Theotokion:* Divine vessel of virginity, the only restoration of our Forefathers, spring pouring forth an abyss of loving-kindness, Beauty of Jacob: O Mother of God, saved through thee, we praise thee![^2610]
 
-*Another Canon. Ode 9, Tone 1. Heirmos: "Thee, the gate seen" (Тебѐ ви́дѣнїи):*[^2611]
+*Another Canon. Ode 9, Tone 1. Irmos: "Thee, the gate seen" (Тебѐ ви́дѣнїи):*[^2611]
 
 *Troparion:* Today Christ, walking on the other side of the Jordan, is told of the sickness of Lazarus, and as a seer He says: "This sickness is not unto death now!"[^2612]
 
@@ -113,7 +113,7 @@ Having divinely stretched forth thy hands, with which thou didst carry the Creat
 *Refrain: Glory to Thee, our God, glory to Thee.*
 *Troparion:* With branches of good works, and bearing palms of purity, let us all make ready to meet Christ, Who comes unto Jerusalem as our God![^2616]
 
-*Katavasia (Heirmos):* Thee, the gate seen by Ezekiel the Prophet, through which no one has passed save God alone: O Virgin Theotokos, we magnify with hymns![^2617]
+*Katavasia (Irmos):* Thee, the gate seen by Ezekiel the Prophet, through which no one has passed save God alone: O Virgin Theotokos, we magnify with hymns![^2617]
 
 *It is truly meet: Then, the Exapostilarion.*
 

@@ -51,7 +51,7 @@ When the feast of Pascha reached its midpoint... (see fol. 188)[^688].
 
 *At the Beatitudes, Triodion, with this acrostic: NOETICALLY BY JOSEPH, that is, Song of Joseph.*[^689]
 
-*Tone 4. Ode 2. Heirmos: "See, see..."*
+*Tone 4. Ode 2. Irmos: "See, see..."*
 
 *Troparion:* Moses lifted up the serpent, prefiguring of old Thy Crucifixion in the Sinai desert; and by being crucified upon the Tree, Thou didst deliver men from the serpentine enmity and assault, and didst crush the destructive head!
 
@@ -61,7 +61,7 @@ The Hebrew people condemned the Word to die—He that heals diseases by a word, 
 
 *Theotokion:* He that is transcendent God appeared incarnate, O all-immaculate one, ineffably from thy blood; and having become man, He Who is Life was numbered among the dead, and arose with dominion: seeing Him, thou wast filled with joy, magnifying Him!
 
-*Ode 8. Heirmos: "Into the blazing fire..."*
+*Ode 8. Irmos: "Into the blazing fire..."*
 
 *Troparion:* Having torn asunder the handwriting of Adam by the Cross, O Lord, Thou didst pour forth salvation unto us, having willingly become a curse, O Christ: therefore we bless Thee continually unto the ages!
 
@@ -71,7 +71,7 @@ We sing Thy precious Crucifixion, O Jesus Tender-hearted; we glorify Thy Burial 
 
 *Theotokion:* Seeing Him Whom thou didst bear beyond word, O pure and Blessed one, risen from the dead, thou didst cry aloud: "How fair is Thy beauty, O my Son, for the sake of which Adam has now ascended unto his primal beauty!"
 
-*Ode 9. Heirmos: "For He that is mighty has done..."*
+*Ode 9. Irmos: "For He that is mighty has done..."*
 
 When Thou wast lifted up upon the Tree, being nailed unto the Cross, the luminaries hid their light, the earth quaked, and those in the bonds of hades were delivered, O Savior!
 
@@ -162,7 +162,7 @@ Let heaven and earth rejoice today... at the Liturgy (see fol. 202)[^693].
 
 *At the Beatitudes, Triodion, Tone 4.*
 
-*Ode 4. Heirmos: "For the sake of love, O Tender-hearted One..."*
+*Ode 4. Irmos: "For the sake of love, O Tender-hearted One..."*
 
 *Troparion:* When Thou wast lifted up willingly upon the Tree, both the earth, and the mountains and hills shook with trembling, seeing Thee suffering, O Tender-hearted and Long-suffering One!
 
@@ -172,7 +172,7 @@ The senseless assembly of the Hebrews, seeing Him that opened the blind eyes, pu
 
 *Theotokion:* Seeing Thy Son risen from the Tomb, O Virgin, with His Apostles thou didst rejoice, O pure one, with whom we glorify thee!
 
-*Ode 8. Heirmos: "All ye works of God..."*
+*Ode 8. Irmos: "All ye works of God..."*
 
 Seeing Thee upon the Cross, the wise thief cried aloud: "Remember me, O Master!" marveling at Thy power and at Thy fearful Dispensation which is beyond understanding!
 
@@ -182,7 +182,7 @@ Of old Thou didst grant light unto the man blind from birth, O Jesus Giver of li
 
 *Theotokion:* Deliver me from the fire of Gehenna and from eternal condemnation, O pure one, having quieted the bestial surge of my thoughts, and guide me unto the quiet haven of life!
 
-*Ode 9. Heirmos: "A stone cut without hands..."*
+*Ode 9. Irmos: "A stone cut without hands..."*
 
 Thou didst stretch forth Thy palms upon the Tree, healing the soul-corrupting harm of those who first stretched forth their hand for the sake of the tree, O Master: therefore we glorify Thy incomprehensible dispensation!
 
@@ -260,7 +260,7 @@ When Thou didst appear in the flesh, O Christ God... (see fol. 295)[^695].
 
 *At the Beatitudes, Triodion, with this Acrostic: GLORY TO GOD, AMEN (ДО́ХА ТѠ ѲЕѠ А҆МИ́Н).*[^696]
 
-*Tone 4. Ode 5. Heirmos: "All things marvelled..."*
+*Tone 4. Ode 5. Irmos: "All things marvelled..."*
 
 *Troparion:* Bound, O Master, and nailed unto the Tree, Thou hast loosed me from the bonds of sin, and hast nailed me unto Thy love: therefore thankfully I sing of Thy majesty and ineffable power!
 
@@ -270,7 +270,7 @@ Clearly the Angel appears as a woman, sitting inside the tomb, and cried aloud: 
 
 *Theotokion:* O all-immaculate one, who didst bear the pre-eternal Holy One resting in the saints: seeing Him risen from the tomb as a bridegroom from his bridal chamber, thou didst magnify His descent with songs!
 
-*Ode 8. Heirmos: "The pious youths in the furnace..."*
+*Ode 8. Irmos: "The pious youths in the furnace..."*
 
 === LEAF p318 ===
 *Troparion:* For our sake, O Lover of mankind, Thou didst stretch forth Thy palms upon the Tree, being nailed, and pierced in Thy most pure side, healing the nature darkened in Adam: therefore praise His great tender-heartedness unto all ages!
@@ -284,7 +284,7 @@ Unto the weeping Myrrh-bearing women, the Angel sitting upon the stone cried alo
 *Both now and ever... Theotokion:*
 As God appeared from thee, O Virgin, without breaking the signs of virginity, so He arose, leaving the seals of the stone unshaken: seeing Him, thou wast filled with joy, glorifying His divine power unto all ages!
 
-*Ode 9. Heirmos: "Without seed..."*
+*Ode 9. Irmos: "Without seed..."*
 
 Ascending on high unto the height of the Cross, willingly, O Long-suffering One, Thou didst draw man from the pit of destruction unto the light; and having been laid in the tomb, our Life, O Christ, Thou didst raise up those sleeping in the tombs by Thy precious and glorious rising!
 

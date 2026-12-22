@@ -300,7 +300,7 @@ O sole spotless Ewe-lamb, Virgin Theotokos, beholding Him that was incarnate of 
 
 *The work of Symeon the Logothete.*[^2917]
 
-*Tone 6. Ode 1. Heirmos:*
+*Tone 6. Ode 1. Irmos:*
 Having walked as on dry land with their footsteps through the deep, Israel, beholding the pursuer Pharaoh drowned, cried aloud: Let us sing a song of victory unto God!
 
 *Refrain: Most Holy Theotokos, save us.*
@@ -321,7 +321,7 @@ Now am I bereft of my hope, joy, and gladness, my Son and Lord: woe is me, griev
 *Katavasia:*[^2918]
 I shall open my mouth, and it shall be filled with the Spirit, and I shall utter a word unto the Queen and Mother, and I shall be seen radiantly keeping festival, and rejoicing I shall hymn her wonders.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
 *Troparion 1:*

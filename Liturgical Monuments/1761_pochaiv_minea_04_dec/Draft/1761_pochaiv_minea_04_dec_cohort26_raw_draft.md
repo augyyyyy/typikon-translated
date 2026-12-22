@@ -58,8 +58,8 @@ Thy martyrs, O Lord, in their sufferings received incorruptible crowns from Thee
 *Glory..., both now..., of the Forefeast, in the same Tone:*
 Make ready, O Bethlehem; Eden is opened unto all; adorn thyself, O Ephratha, for the Tree of Life has blossomed in the cave from the Virgin! For her womb was shown to be a spiritual paradise, wherein is the divine Garden, eating from which we shall live, and not die as did Adam! Christ is born, to raise up the image that fell of old!
 
-*At Compline, the tri-ode canon, whose acrostic is: "The Forefeast." The heirmos twice; troparia to 6; the last heirmos by both choirs together. Tone 6.*[^255]
-*Ode 5. Heirmos:*
+*At Compline, the tri-ode canon, whose acrostic is: "The Forefeast." The irmos twice; troparia to 6; the last irmos by both choirs together. Tone 6.*[^255]
+*Ode 5. Irmos:*
 Unto Thee I rise early, Who through tender mercy didst immutably empty Thyself and didst bear the form of a servant from the Virgin, O Word of God: grant peace unto me who am fallen, O Lover of mankind!
 
 === LEAF p254 ===
@@ -69,7 +69,7 @@ Having washed our thoughts and cleansed ourselves beforehand through communion i
 *Troparion:*
 Behold, O friends, and fear not; for senseless Herod still rages, seeking to slay the born Creator; but He, holding life and death, lives and shall save the world as the Lover of mankind!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The pillar of godless malice the godly children exposed; but Herod raging against Christ grows fierce, taking counsel in vain, plotting to slay Him Who holds life in His palm: Whom all creation blesses, glorifying Him unto ages![^256]
 
 *Troparion:*
@@ -84,7 +84,7 @@ Let us the faithful forbid the defilement of words to go forth from our lips; an
 *Troparion:*
 Let us make haste to cleanse ourselves of fleshly passions and the beauties of the world, and let us hold fast unto spiritual concerns, O divinely-wise ones, presenting ourselves worthy through deeds unto the Master Who is born: Whom all creation blesses, glorifying Him unto ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 More honorable than the cherubim, and beyond compare more glorious than the seraphim, who without corruption gavest birth unto God the Word, very Theotokos, thee do we magnify!
 
 *Troparion:*
@@ -102,7 +102,7 @@ Unto the nations the gate of Eden was opened, when the Redeemer was born in the 
 *Troparion:*
 The angels surrounded the manger as a cherubic throne; for they beheld the cave as heaven, while the Master lay within it; and they cried aloud: Glory to God in the highest!
 
-*Then the heirmos. And a prostration.*
+*Then the irmos. And a prostration.*
 *At Matins, on "God is the Lord," Troparion of the Forefeast, twice; Glory..., of the Martyrs; Both now..., of the Forefeast.*
 *After the 1st Kathisma, Sessional Hymn, Tone 4:*
 *Tone 4, Podoben: "The divine faith" (Бж҃е́ственныя вѣ́ры):*
@@ -114,10 +114,10 @@ Today the Church rejoices, sings, is adorned, and truly celebrates beforehand th
 From the bosom of the Father Thou didst descend, and through ineffable emptying didst take upon Thyself our poverty beyond nature, O Lover of mankind! In a cave Thou wast well pleased to dwell, O Lord, and as an infant art nourished at the breast, O Creator and Lord! Therefore the Magi, guided by a star, bring gifts unto Thee as Master of creation; the shepherds and angels were astonished, crying aloud: Glory to God in the highest, Who comes to be born on earth as man!
 
 *Glory..., both now..., the same.*
-*Canon of the Forefeast with the heirmos to 8; and of the Saints to 6.*
+*Canon of the Forefeast with the irmos to 8; and of the Saints to 6.*
 *Canon of the Forefeast:*
 *Whose acrostic is: According to the Alphabet. By Joseph.*[^257]
-*Tone 6. Ode 1. Heirmos:*
+*Tone 6. Ode 1. Irmos:*
 Him Who of old covered the persecuting tormentor beneath the wave of the sea, Herod seeks to slay as He is hidden in the manger; but with the Magi we sing: Let us sing unto the Lord, for He is gloriously glorified!
 
 *Troparion:*
@@ -132,7 +132,7 @@ Desiring to save the human race, the All-good One dwelt within the womb of the V
 
 *Another Canon, of the Saints:*
 *Whose acrostic in the Theotokia is: "Of George." Tone 2.*[^259]
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Come, ye peoples, let us sing a hymn unto Christ God, Who divided the sea and guided the people whom He brought forth out of the bondage of Egypt, for He is glorified!
 
 *Troparion:*
@@ -150,7 +150,7 @@ The martyrs, being of one mind, destroyed the hostile battle-lines, and ineffabl
 *Theotokion:*
 The human race brings unto thee a forefeast praise, O Bride of God; for they glorify the Lover of mankind born of thee as the Mediator and Author of common joy!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Beholding Thee Who didst suspend all the earth upon the waters without restraint, being born in a cave, creation, trembling in astonishment, cried aloud: There is none holy save Thee, O Lord!
 
 *Troparion:*
@@ -162,7 +162,7 @@ The Virgin comes to give birth unto the Lord in the cave! Come beforehand, ye Ma
 *Troparion:*
 Seeking me who had gone astray, O Lover of mankind, who through unfruitful deeds was shown to be a den of thieves, Thou hast now come into a cave, O Master, to be born of the Virgin today: Glory, O Word, unto Thy coming!
 
-*Another [Canon]. Ode 3. Heirmos:*
+*Another [Canon]. Ode 3. Irmos:*
 Establish us in Thee, O Lord, Who by the tree didst put sin to death; and plant Thy fear in the hearts of us who sing unto Thee!
 
 === LEAF p257 ===
@@ -189,7 +189,7 @@ The radiant and honorable governors of Crete, having suffered steadfastly, by fa
 *Glory..., both now..., of the Forefeast, in the same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже):*
 Rejoice, O Zion; adorn thyself, O Bethlehem: the Sustainer of all, having sent a star beforehand, has announced His immeasurable descent; for He Whom the heavenly powers tremble before, is born of the Virgin without change, our only God!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Foreseeing Thy coming from the Virgin, Habakkuk was astonished and cried aloud: Incarnate from the south, Thou art come, O Redeemer, to call back Adam who was cast away![^261]
 
 *Troparion:*
@@ -202,7 +202,7 @@ God was seen like unto men, and becomes poor in the flesh, that He may enrich us
 *Troparion:*
 Lo, Christ is born in the city of Bethlehem, that He may open Eden unto us, which was closed of old through disobedience by the deception of the serpent; let us feast in a godly manner!
 
-*Another [Canon]. Ode 4. Heirmos:*
+*Another [Canon]. Ode 4. Irmos:*
 I have heard Thy report, O Lord, and was afraid; I considered Thy works, and was astonished, and cried aloud: Glory to Thy power, O Lord![^262]
 
 *Troparion:*
@@ -217,7 +217,7 @@ The coming of Christ divinely exalted the valiant martyrs unto heaven through th
 *Theotokion:*
 As common joy, O Theotokos, all creation honors thee with hymns, celebrating beforehand!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Unto Thee I rise early, Who through tender mercy didst immutably empty Thyself and didst bear the form of a servant from the Virgin, O Word of God: grant peace unto me who am fallen, O Lover of mankind!
 
 *Troparion:*
@@ -229,7 +229,7 @@ Ye people who sat of old in the shadow of death, behold the Light that has shone
 *Troparion:*
 In a small cave Thou comest to be contained, Who art uncontainable by nature, that Thou mayest magnify me who was diminished through transgression, for the sake of Thine immeasurable mercy: I worship Thy tender mercy, O long-suffering One!
 
-*Another [Canon]. Ode 5. Heirmos:*
+*Another [Canon]. Ode 5. Irmos:*
 O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments: for besides Thee we know no other God![^264]
 
 *Troparion:*
@@ -247,7 +247,7 @@ cast away fleshly love; therefore for the sake of His love they also suffered!
 *Theotokion:*
 Having been delivered from idolatrous deceit, O pure one, through thee we have known the Creator and only Savior; therefore at His Nativity we honor thee with love, O all-pure one!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The uttermost abyss of sins has surrounded me, and no longer able to endure its tempest, like Jonah I cry unto Thee, O Master: Lead me up from corruption![^265]
 
 *Troparion:*
@@ -259,7 +259,7 @@ Unto me who was estranged from God through transgressions, the supremely divine 
 *Troparion:*
 Be glad, ye mountains and hills and valleys: for the Lord is born in the flesh, renewing creation that was corrupted by evil transgressions!
 
-*Another [Canon]. Ode 6. Heirmos:*
+*Another [Canon]. Ode 6. Irmos:*
 Wallowing in the abyss of sin, I call upon the unsearchable abyss of Thy tender mercy: Lead me up from corruption, O God!
 
 *Troparion:*
@@ -284,7 +284,7 @@ The warriors, loving Christ the Life-giver, born of the Virgin in a cave for our
 === LEAF p260 ===
 Christ our God: for a star indeed stood beforehand before the Magi, leading the way unto Bethlehem, the city of Judah; while these men proclaim Him unto us through their torments: Whom the Virgin seedlessly brought forth!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The children in Babylon feared not the flame of the furnace, but cast into the midst of the flame, being bedewed, they sang: Blessed art Thou, O Lord God of our fathers![^266]
 
 *Troparion:*
@@ -296,7 +296,7 @@ The shepherds, having heard strange words, made haste to see Bethlehem, and Him 
 *Troparion:*
 With lips and heart let us make haste to hymn Christ Who comes to be born in the flesh in the cave of the Virgin Maiden, and let us faithfully worship Him!
 
-*Another [Canon]. Ode 7. Heirmos:*
+*Another [Canon]. Ode 7. Irmos:*
 Unto the golden image worshipped in the plain of Dura, Thy three children took no heed of the godless command; but cast into the midst of the fire, being bedewed, they sang: Blessed art Thou, O God of our fathers![^267]
 
 *Troparion:*
@@ -311,5 +311,5 @@ Ye were shown forth as a forefeast sacrifice unto Christ, O wise ones; ye brough
 *Theotokion:*
 By thy prayer grant unto us who faithfully hymn thee, with pure eyes of the mind to behold the divine glory and splendor of our God born of thee in the flesh in the cave, O all-pure one!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 In Babylon the blessed youths, contending for the ancestral laws, spat upon the senseless decree of the king; and joined together in the fire wherein they were not consumed, they sang unto the Sovereign Lord:

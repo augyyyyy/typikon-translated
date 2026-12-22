@@ -15,8 +15,8 @@ O honorable multitude of martyrs, entreat Christ, as we in peace complete the co
 *For the departed:*  
 As God Who didst put death to death and Who by Thy Resurrection bestowest life upon all, O Christ: give rest also unto Thy servants whom Thou hast translated.
 
-*Katavasia (Heirmos):*  
-*Heirmos:*  
+*Katavasia (Irmos):*  
+*Irmos:*  
 Thee, the immortal Fountain, Who bestowest healings of the saints upon the human race, do we ever magnify: for Thou savest our souls.
 
 *Exapostilarion:*  
@@ -62,7 +62,7 @@ O sweetness of the angels, joy of the afflicted, protectress of Christians, O Vi
 *"Let every breath": Morning Gospel. "Having beheld the Resurrection of Christ": Psalm 50. Glory: "Open unto me the doors of repentance": Both now and ever, Podoben: "Guide me onto the paths of salvation" (На спасе́нїѧ стєзѝ): Then, in Tone 6: "Have mercy on me, O God": Then: "The multitude of evil things committed by me":*  
 *Canons: Resurrectional of the Octoechos, with the Theotokion to 6; and of the Triodion to 4; and of the occurring Saint to 4.*[^543]  
 
-*Ode 1, Tone 8. Heirmos: "The chariot-driver Pharaoh" (Колесницегони́телѧ фараѡ́на):*[^544]  
+*Ode 1, Tone 8. Irmos: "The chariot-driver Pharaoh" (Колесницегони́телѧ фараѡ́на):*[^544]  
 **"The chariot-driver Pharaoh..."**
 
 *Troparia:*  
@@ -76,7 +76,7 @@ Unto me who fall upon my knees, even as formerly did the prodigal, O Master and 
 *Theotokion:*  
 Through thee, O full of God's grace, human nature was vouchsafed a divine manifestation; for thou alone, O Virgin, hast been an intercessor between God and men; therefore, as the Mother of God do all of us worthily glorify thee.
 
-*Ode 3. Heirmos: "The vault of heaven" (Нбⷭ҇нагѡ крꙋ́га):*[^546]  
+*Ode 3. Irmos: "The vault of heaven" (Нбⷭ҇нагѡ крꙋ́га):*[^546]  
 **"The vault of heaven..."**
 
 *Troparia:*  
@@ -91,7 +91,7 @@ Adam's compound nature was deified, O Virgin; for from thy womb God appeared bea
 
 *Resurrectional Kontakion and Ikos. And for the occurring Saint, Glory: Sessional Hymn; Both now and ever: Theotokion.*
 
-*Ode 4. Heirmos: "Thou art my strength, O Lord" (Ты̀ моѧ̀ крѣ́пость Гдⷭ҇и):*[^547]  
+*Ode 4. Irmos: "Thou art my strength, O Lord" (Ты̀ моѧ̀ крѣ́пость Гдⷭ҇и):*[^547]  
 **"Thou art my strength, O Lord..."**
 
 *Troparia:*  
@@ -105,7 +105,7 @@ That with unceasing tears we may be delivered afar from eternal torments, which 
 The Word Who is co-unoriginate with the Father and the Spirit is born of the Virgin who knew not man, beyond the laws of nature: remaining that which He was, and taking upon Himself that which He received from us; for in two natures He is one Son, preserving in both that which is natural.
 
 === LEAF p215 ===
-*Ode 5. Heirmos: "Why hast Thou cast me off" (Вскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ):*[^548]  
+*Ode 5. Irmos: "Why hast Thou cast me off" (Вскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ):*[^548]  
 **"Why hast Thou cast me off..."**
 
 *Troparia:*  
@@ -118,7 +118,7 @@ Linger not, O my soul, dwelling in a far country, but run quickly, confessing un
 *Theotokion:*  
 We know thee, O all-immaculate Virgin, as a radiant Cloud bearing the Sun of righteousness, borne within thee, putting to flight the darkness of idolatrous ignorance, and enlightening with true knowledge.
 
-*Ode 6. Heirmos: "I will pour out my supplication" (Моли́твꙋ пролїю̀):*[^549]  
+*Ode 6. Irmos: "I will pour out my supplication" (Моли́твꙋ пролїю̀):*[^549]  
 **"I will pour out my supplication..."**
 
 *Troparia:*  
@@ -138,7 +138,7 @@ Now the time for action has appeared, judgment is at the doors; let us arise, th
 I loved earthly and temporal things, and was deprived of eternal good things, O Christ Jesus, sole Lover of mankind, inexhaustible hope of sinners, Who hast poured out mercy upon the repentant; and despise me not who repent, O Jesus, for I know that the thief was saved by confession, the publican was cleansed by mercy, and I consider the harlot weeping: for in all these Thou didst set forth images of repentance; for Thou dost reprove mercifully, and art tenderly compassionate, Thou foreseest the repentant, and runnest forward as a Father: if Thou wilt, Thou art able to forgive also my sins, wherewith after baptism I defiled myself, and after the promise of an undefiled life; but pardon us, O Creator of all, that we may receive incorruptible crowns!
 
 === LEAF p216 ===
-*Ode 7. Heirmos: "The youths who arrived from Judea" (Ѿ І҆ꙋде́и доше́дше):*[^551]  
+*Ode 7. Irmos: "The youths who arrived from Judea" (Ѿ І҆ꙋде́и доше́дше):*[^551]  
 **"The youths who arrived from Judea..."**
 
 *Troparia:*  
@@ -151,7 +151,7 @@ A harsh citizen was he to whom I, wretched one, was condemned to work; and the f
 *Theotokion:*  
 Thou hast quickened deadened nature, O Virgin Mother of God, who alone didst bear Life; therefore, we faithful know thee as salvation, who didst bear in the flesh the God of our fathers.
 
-*Ode 8. Heirmos: "Sevenfold the furnace" (Седмери́цею пе́щь):*[^552]  
+*Ode 8. Irmos: "Sevenfold the furnace" (Седмери́цею пе́щь):*[^552]  
 **"Sevenfold the furnace..."**
 
 *Troparia:*  
@@ -167,7 +167,7 @@ Not three gods do we glorify, but one Godhead; yet three Hypostases do we truly 
 *Theotokion:*  
 Bent down under many assaults, O all-immaculate one, and submerged by the tempest of sorrows, deliver me through thy prayer unto the haven of salvation, O all-pure one, and snatching me from all things, save me: that worthily, as a fervent protectress, I may glorify thee, the Mother of God, unto all ages.
 
-*Ode 9. Heirmos: "Heaven was dismayed at this" (Оу҆жасе́сѧ ѡ҆ се́мъ нб҃о):*[^553]  
+*Ode 9. Irmos: "Heaven was dismayed at this" (Оу҆жасе́сѧ ѡ҆ се́мъ нб҃о):*[^553]  
 **"Heaven was dismayed at this..."**
 
 *Troparia:*  
@@ -253,7 +253,7 @@ O protection of the faithful, Mother of God, joy of the sorrowful, and great con
 
 *Canon from the Menaion, and the present triodion, by Lord Joseph.*  
 *And the biblical ode is chanted.*  
-*Tone 8. Ode 1. Heirmos: "Let us send up a hymn, ye peoples" (Пѣ́снь возсле́мъ лю́дїе):*[^561]  
+*Tone 8. Ode 1. Irmos: "Let us send up a hymn, ye peoples" (Пѣ́снь возсле́мъ лю́дїе):*[^561]  
 **"Let us send up a hymn, ye peoples..."**
 
 *Troparia:*  
@@ -267,7 +267,7 @@ Having abandoned the night of passions which increases from food, let all of us,
 *Theotokion:*  
 Rejoice, O most holy Temple, Dew-covered Fleece, sealed Fountain of the immortal stream: preserve thy flock unravaged from all adversaries, O Sovereign Lady!
 
-*Another canon by Lord Theodore, the same Tone. Ode 1. Heirmos: "Let us sing unto God" (Пои́мъ Бг҃ꙋ):*[^562]  
+*Another canon by Lord Theodore, the same Tone. Ode 1. Irmos: "Let us sing unto God" (Пои́мъ Бг҃ꙋ):*[^562]  
 **"Let us sing unto God..."**
 
 *Troparia:*  
@@ -285,11 +285,11 @@ Rejoice, O joy of Eve, for by thy childbearing her grief ceased, O pure one; rej
 *Troparion:*  
 By faith as David, let us also, having armed ourselves with humility of mind, cast down proud thought as another Goliath, and let us together cut down also the darkness of passions!
 
-*Katavasia (Heirmos):*  
-*Heirmos:*  
+*Katavasia (Irmos):*  
+*Irmos:*  
 Let us sing unto God, Who delivered Israel from the bitter bondage of Pharaoh, and guided them with a pillar of fire and a bright cloud: for He hath been glorified![^563]
 
-*Ode 8. Heirmos: "Divinely-speaking [youths]" (Бг҃оглаго́ливи):*[^564]  
+*Ode 8. Irmos: "Divinely-speaking [youths]" (Бг҃оглаго́ливи):*[^564]  
 **"Divinely-speaking [youths]..."**
 
 *Troparia:*  

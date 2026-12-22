@@ -8,7 +8,7 @@ Before Thy Cross and Resurrection, O Compassionate One, as Thou wast going on th
 
 *Glory to the Father, and to the Son, and to the Holy Spirit, both now and for ever and unto ages of ages. Amen. The same.*[^1348]  
 *Having beheld the Resurrection of Christ... Psalm 50.*[^1349]  
-*And after this, the Canon of the Blind Man with the Heirmos to 8; and of the Menaion to 6.*[^1350]  
+*And after this, the Canon of the Blind Man with the Irmos to 8; and of the Menaion to 6.*[^1350]  
 *Kontakion and Exapostilarion of the Blind Man.*[^1351]
 
 *At the Praises, we set 6 verses.*[^1352]  
@@ -42,7 +42,7 @@ O Lord, as Thou wast passing by along the way, Thou didst find a man blind from 
 === LEAF p453 ===
 *On Monday of the Blind Man, the Three-Ode Canon, whose acrostic is: Δόξα Θεῷ πρέπει, that is: Glory is fitting unto God.*[^1364]
 
-*Tone 5. Ode 1. Heirmos:*  
+*Tone 5. Ode 1. Irmos:*  
 Let us sing unto the Lord, Who hath wrought marvelous wonders in the Red Sea, a song of victory: for He hath been glorified.[^1365]
 
 *Troparion [D]:*  
@@ -57,7 +57,7 @@ Having beheld the strange sight of the gleaming Angel, and considering the divin
 *Both now and for ever and unto ages of ages. Amen. Theotokion [A]:*  
 Thou wast the East, O all-pure Virgin, of the Sun of righteousness, whereby we were delivered from the darkness of ignorance.[^1369]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The Creator of creation, of Whom the Angels stand in awe, hymn, ye peoples, and supremely exalt unto all ages![^1370]
 
 *Troparion [Th]:*  
@@ -75,7 +75,7 @@ The all-holy Father, the Word co-eternal, and the uncreated divine Spirit, the T
 *Both now and for ever and unto ages of ages. Amen. Theotokion [R]:*  
 Deliver from torment and eternal condemnation us that hymn thee, O pure Birthgiver of God![^1375]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Thee, blessed among women and blessed by God, we, the human race, magnify with hymns.[^1376]
 
 *Troparion [E]:*  
@@ -143,7 +143,7 @@ O all-holy Mother of God, wall of Christians: deliver thy people as is thy wont,
 Having received sight through the spittle of Him Who fashioned the human composition, he that was previously blind, who from birth saw not the great sun, is beheld; therefore from his soul he sends up thanksgiving unto God, seeing His image, the image fashioned according to the likeness of Him Who fashioned it.[^1403]
 
 *Glory to the Father, and to the Son, and to the Holy Spirit, both now and for ever and unto ages of ages. Amen. The same.*[^1404]  
-*We sing the Canon of the Blind Man with the Heirmos to 8; and of the Menaion to 6.*[^1405]  
+*We sing the Canon of the Blind Man with the Irmos to 8; and of the Menaion to 6.*[^1405]  
 *Kontakion and Exapostilarion of the Blind Man.*[^1406]
 
 *At the Praises, stichera of the Oktoechos.*  
@@ -176,7 +176,7 @@ O Christ God, noetic Sun of righteousness, Who by Thy most pure touch didst on b
 === LEAF p458 ===
 *On Tuesday of the Blind Man, the Three-Ode Canon, work of Joseph, whose acrostic is: ᾨδὴ αὕτη Ἰωσήφ, that is: This hymn is of Joseph.*[^1418]
 
-*Tone 5. Ode 2. Heirmos:*  
+*Tone 5. Ode 2. Irmos:*  
 See, see that I am God, Who clothed Myself in flesh of Mine own will, that I might save Adam who fell through transgression by the deceit of the serpent![^1419]
 
 *Troparion [O]:*  
@@ -191,7 +191,7 @@ Behold, the Giver of life is risen from the dead! cried the gleaming Angel of ol
 *Both now and for ever and unto ages of ages. Amen. Theotokion [A]:*  
 O holy Lord, Who wast born of the pure Virgin, and wast crucified of Thine own will, and buried, and didst rise from the dead: by her supplications send down Thy mercy upon all![^1423]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The Creator of creation, of Whom the Angels stand in awe, hymn, ye peoples, and supremely exalt unto all ages![^1424]
 
 *Troparion [Y]:*  
@@ -206,7 +206,7 @@ O Christ, unwaning Sun, Who wast buried and didst rise from the dead: enlighten 
 *Both now and for ever and unto ages of ages. Amen. Theotokion [I]:*  
 Offer supplication unto the Word incarnate of thee, O Virgin Theotokos, that He may have compassion upon us humble ones![^1428]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 We magnify Thee, O Christ, and Thy most blameless, pure Mother, for she supernaturally brought Thee forth in the flesh, Who deliverest us from all deceit and corruption![^1429]
 
 === LEAF p459 ===

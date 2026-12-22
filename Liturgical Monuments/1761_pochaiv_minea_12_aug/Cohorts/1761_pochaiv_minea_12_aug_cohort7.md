@@ -85,10 +85,10 @@ The lightning concealed beneath the flesh of Thy nature and Thy divine majesty, 
 
 Having uncovered a little ray of Thy Godhead, O Savior, unto those who went up with Thee into the mountain, Thou hast made them lovers of Thy transcendent glory; therefore they cried out in awe: "It is good for us to be here!" With them we also sing unto Thee, the transfigured Savior Christ, unto the ages!
 
-*Two Canons: by Lord Cosmas, Tone 4; and by Lord John, Tone 8. The heirmoi of both canons twice; all the troparia we sing on 12.*[^148]
+*Two Canons: by Lord Cosmas, Tone 4; and by Lord John, Tone 8. The irmoi of both canons twice; all the troparia we sing on 12.*[^148]
 
 *Canon [by Cosmas], Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 The choirs of Israel, having traversed the Red Sea and the watery deep with dryshod feet, seeing the horsemen and captains, the enemies, submerged therein, sang with joy: Let us sing unto our God, for He is glorified![^149]
 
@@ -101,7 +101,7 @@ Christ, speaking words of life unto His friends, and teaching concerning the div
 Today Christ on Mount Tabor, having shone clearly with divine radiance as He promised, uncovered His form unto the disciples; and being filled with the light-bearing divine radiance, they sang in joy: Let us sing unto our God, for He is glorified!
 
 *Another Canon [by John of Damascus], Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Traversing the water as on dry land, and having escaped Egyptian wickedness, the Israelite cried aloud: Let us sing unto our Deliverer and God![^150]
 
@@ -116,7 +116,7 @@ Thou wast seen of old by Moses in darkness on the mountain of the Law, and on Ta
 
 *Katavasia: Moses, having traced out a Cross...*[^151]
 
-*Ode 3. Heirmos [Canon 1, Tone 4]:*
+*Ode 3. Irmos [Canon 1, Tone 4]:*
 
 The bow of the mighty is become weak, and the weak have girded themselves with strength; therefore my heart is established in the Lord.[^152]
 
@@ -126,7 +126,7 @@ Having clothed Thyself in the whole Adam, O Christ, changing our nature which wa
 
 He Who of old guided Israel in the wilderness by a pillar looking like fire and by a cloud, today on Mount Tabor, Christ hath ineffably shone forth in light.
 
-*Another Heirmos [Canon 2, Tone 8]:*
+*Another Irmos [Canon 2, Tone 8]:*
 
 O Lord, Creator of the celestial vault and Builder of the Church: do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind.[^153]
 
@@ -144,7 +144,7 @@ Upon Mount Tabor Thou wast transfigured, O Jesus, in the midst of the most wise 
 
 *Glory... Both now... the same.*
 
-*Ode 4. Heirmos [Canon 1, Tone 4]:*
+*Ode 4. Irmos [Canon 1, Tone 4]:*
 
 I heard of the glorious dispensation, O Christ God, how Thou wast born of the Virgin, that Thou mightest deliver from deception those who cry: Glory to Thy power, O Lord![^155]
 
@@ -159,7 +159,7 @@ Speaking together, they stood before Thee as servants, Master Christ, with whom 
 
 Coming unto Tabor, Moses who of old foresaw Thee in the fire and the bush, and Elijah who was taken up in a chariot of fire, proclaimed the glorious dispensation of Thy Cross, O Christ.
 
-*Another Heirmos [Canon 2, Tone 8]:*
+*Another Irmos [Canon 2, Tone 8]:*
 
 Rays of Godhead proceeded from Thy flesh unto Prophets and Apostles; therefore their chiefs sang, crying: Glory to Thy power, O Lord![^156]
 
@@ -171,7 +171,7 @@ The physical sun was hidden by the radiance of the Godhead, as on Mount Tabor it
 
 A fire not burning bodily matter was seen, being immaterial; as Thou, O Master, wast revealed unto Moses and Elijah and the Apostles, one of two, in two perfect natures.
 
-*Ode 5. Heirmos [Canon 1, Tone 4]:*
+*Ode 5. Irmos [Canon 1, Tone 4]:*
 
 Dividing the first-created light from darkness, so that in light Thy works hymn Thee, Christ the Creator: in Thy light, direct our paths![^157]
 
@@ -185,7 +185,7 @@ The unchanging nature, being united with the human, by the abundance of the imma
 
 When the disciples beheld Thee, the ever-existing Radiance, shining forth in the Father's glory, O Christ, they cried unto Thee: In Thy light, direct our paths!
 
-*Another Heirmos [Canon 2, Tone 8]:*
+*Another Irmos [Canon 2, Tone 8]:*
 
 Why hast Thou cast me away from Thy presence, O unwaning Light, and an alien darkness hath covered me, wretched as I am? But turn me back, and unto the light of Thy commandments direct my ways, I pray Thee.[^158]
 
@@ -196,7 +196,7 @@ O Christ, Who with invisible hands didst fashion man according to Thine image, T
 
 Being mingled without confusion, Thou hast shown us a burning coal of Godhead upon Mount Tabor, burning up sins, and illuminating souls: Thou didst fill Moses with Elijah, and the foremost of the disciples, with wonder.
 
-*Ode 6. Heirmos [Canon 1, Tone 4]:*
+*Ode 6. Irmos [Canon 1, Tone 4]:*
 
 When I was afflicted, I cried unto the Lord, and the God of my salvation heard me.[^159]
 
@@ -208,7 +208,7 @@ Having ascended Mount Tabor, Thou wast transfigured, O Christ, and having darken
 
 Having recognized Thee as God on Tabor, O Christ, the glorious Apostles, being amazed, bowed their knees.
 
-*Another Heirmos [Canon 2, Tone 8]:*
+*Another Irmos [Canon 2, Tone 8]:*
 
 Cleanse me, O Savior, for many are my iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and hear me, O God of my salvation![^160]
 
@@ -231,7 +231,7 @@ Arise, ye sluggish thoughts of my soul, that ever incline downward into the eart
 === LEAF p69 ===
 ...let us reach Mount Tabor, that we may see with them the glory of our God; and let us hear the voice which they heard from above, and proclaimed the Father's Radiance!
 
-*Ode 7. Heirmos [Canon 1, Tone 4]:*
+*Ode 7. Irmos [Canon 1, Tone 4]:*
 
 The Abrahamic youths of old in Babylon trampled down the furnace flame, crying aloud in hymns: Blessed art Thou, O God of our fathers![^163]
 
@@ -245,7 +245,7 @@ When Peter beheld Thee flashing in unapproachable light on Mount Tabor, O Christ
 
 Being with Christ the Author of life, as the light of His form shone forth, the children of Zebedee thundered: Blessed art Thou, O God of our fathers!
 
-*Another Heirmos [Canon 2, Tone 8]:*
+*Another Irmos [Canon 2, Tone 8]:*
 
 The Hebrew youths in the furnace boldly trampled upon the flame, and turned the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages![^164]
 
@@ -259,7 +259,7 @@ Now that which was never heard was heard: for the Son of the Virgin without a fa
 
 Not by adoption wast Thou the Son of the Most High, but being by essence the beloved Son, existing before, Thou hast drawn nigh unto us without change: Blessed art Thou, O Lord God, unto the ages!
 
-*Ode 8. Heirmos [Canon 1, Tone 4]:*
+*Ode 8. Irmos [Canon 1, Tone 4]:*
 
 The youths in Babylon, inflamed with divine zeal, manfully trampled down the threat of the tormentor and the flame; and cast into the midst of the fire, being bedewed, they sang: Bless the Lord, all ye works of the Lord![^165]
 
@@ -276,7 +276,7 @@ The face of Moses was of old glorified by the vision of the divine manifestation
 
 Beholding Christ overshadowed by the light-bearing cloud on Tabor, and falling prone upon the earth, their mind being enlightened, the disciples sang unto Him with the Father and the Spirit: Bless the Lord, all ye works of the Lord!
 
-*Another Heirmos [Canon 2, Tone 8]:*
+*Another Irmos [Canon 2, Tone 8]:*
 
 The Chaldean tormentor furiously heated the furnace sevenfold for the godly; but seeing them saved by a better power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye people, supremely exalt Him unto all the ages![^166]
 

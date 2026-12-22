@@ -6,9 +6,9 @@
 
 *Both now... Theotokion:* O holy Lady, who didst open the gates of Paradise unto all the faithful, which Adam once locked by his transgression: open unto me the doors of mercy!
 
-*Katavasia. Heirmos: "Christ is my power, God and Lord, the venerable Church chants in God-pleasing manner, crying aloud from a pure mind, keeping festival in the Lord!" (Hab. 3:2).*
+*Katavasia. Irmos: "Christ is my power, God and Lord, the venerable Church chants in God-pleasing manner, crying aloud from a pure mind, keeping festival in the Lord!" (Hab. 3:2).*
 
-*Ode 5. Heirmos: "By Thy divine light, O Good One, enlighten with love, I pray Thee, the souls of those who dawn early unto Thee, that they may behold Thee, O Word of God, the true God, Who recallest us from the gloom of sins!" (Isa. 26:9).*
+*Ode 5. Irmos: "By Thy divine light, O Good One, enlighten with love, I pray Thee, the souls of those who dawn early unto Thee, that they may behold Thee, O Word of God, the true God, Who recallest us from the gloom of sins!" (Isa. 26:9).*
 
 *Troparion 1:* Envying my blessed life in Paradise of old, the enemy, the hater of mankind, tripped me up in the guise of a serpent, and showed me forth estranged from everlasting glory!
 
@@ -18,11 +18,11 @@
 
 *Both now... Theotokion:* As the mystical Bridal Chamber of glory do all we, the faithful, proclaim thee, O all-immaculate Mother of God! Therefore do I pray thee, O pure one: make me, who am fallen, an inheritor of the bridal chamber of Paradise!
 
-*Katavasia. Heirmos: "By Thy divine light, O Good One, enlighten with love, I pray Thee, the souls of those who dawn early unto Thee, that they may behold Thee, O Word of God, the true God, Who recallest us from the gloom of sins!" (Isa. 26:9).*
+*Katavasia. Irmos: "By Thy divine light, O Good One, enlighten with love, I pray Thee, the souls of those who dawn early unto Thee, that they may behold Thee, O Word of God, the true God, Who recallest us from the gloom of sins!" (Isa. 26:9).*
 
 === LEAF p172 ===
 
-*Ode 6. Heirmos: "The sea of life, surging with the tempest of temptations, beholding, and running unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Greatly-merciful One!" (Jonah 2:2–3).*
+*Ode 6. Irmos: "The sea of life, surging with the tempest of temptations, beholding, and running unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Greatly-merciful One!" (Jonah 2:2–3).*
 
 *Troparion 1:* With a God-woven garment didst Thou clothe me, O Savior, in Eden as compassionate; but I transgressed Thy commandment, believing the deceiver, and was seen naked, wretched that I am! (Gen. 3:7, 21).
 
@@ -32,7 +32,7 @@
 
 *Both now... Theotokion:* O Mary called of God, Lady of all, who didst bear the Lord, the King of all and Deliverer: recall me, who am held captive, unto the glory of Paradise!
 
-*Katavasia. Heirmos: "Beholding the sea of life surging with the tempest of temptations, running unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Greatly-merciful One!" (Jonah 2:2–3).*
+*Katavasia. Irmos: "Beholding the sea of life surging with the tempest of temptations, running unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Greatly-merciful One!" (Jonah 2:2–3).*
 
 *Kontakion, Idiomelon, Tone 6:*[^461] O Master, Guide of wisdom, Giver of prudence, Instructor of the foolish, and Defender of the poor: strengthen and give understanding unto my heart! Do Thou, the Word of the Father, give me speech, for behold, I shall not forbid my lips to cry unto Thee: "O Merciful One, have mercy upon me who am fallen!"
 
@@ -92,7 +92,7 @@ Yet especially and above all ought we to honor the Forty Days, because of the Ho
 
 By Thine ineffable compassion, O Christ our God, make us worthy of the delight of Paradise, and have mercy upon us, as Thou art alone good and the Lover of mankind. Unto Whom belong honor and glory, unto ages of ages. Amen.
 
-*Ode 7. Heirmos: "The Angel made the furnace pour down dew for the holy Children, but the command of God consumed the Chaldeans, persuading the tyrant to cry: 'Blessed art Thou, O God of our fathers!'" (Dan. 3:49–50).*
+*Ode 7. Irmos: "The Angel made the furnace pour down dew for the holy Children, but the command of God consumed the Chaldeans, persuading the tyrant to cry: 'Blessed art Thou, O God of our fathers!'" (Dan. 3:49–50).*
 
 *Troparion 1:* O Lord Who rulest over all the ages and didst fashion me by Thy will: disdain me not, O God, whom the deceitful serpent once envied and who provoked Thee to anger, O Savior, but call me back!
 
@@ -102,9 +102,9 @@ By Thine ineffable compassion, O Christ our God, make us worthy of the delight o
 
 *Both now... Theotokion:* Receive my slavish supplication, O all-immaculate Lady, through thine intercession, and grant me forgiveness of transgressions, O pure one, as I cry aloud earnestly in lamentations: Disdain me not, O Good Lady, but call me back!
 
-*Katavasia. Heirmos: "The Angel made the furnace pour down dew for the holy Children, but the command of God consumed the Chaldeans, persuading the tyrant to cry: 'Blessed art Thou, O God of our fathers!'" (Dan. 3:49–50).*
+*Katavasia. Irmos: "The Angel made the furnace pour down dew for the holy Children, but the command of God consumed the Chaldeans, persuading the tyrant to cry: 'Blessed art Thou, O God of our fathers!'" (Dan. 3:49–50).*
 
-*Ode 8. Heirmos: "From the flame Thou didst pour forth dew for the holy ones, and the sacrifice of the righteous one Thou didst consume with water; for Thou doest all things, O Christ, whatsoever Thou willest: Thee do we exalt supremely unto all ages!" (Dan. 3:49–50; 3 Kgs. 18:38).*
+*Ode 8. Irmos: "From the flame Thou didst pour forth dew for the holy ones, and the sacrifice of the righteous one Thou didst consume with water; for Thou doest all things, O Christ, whatsoever Thou willest: Thee do we exalt supremely unto all ages!" (Dan. 3:49–50; 3 Kgs. 18:38).*
 
 *Troparion 1:* With manifold gifts of old didst Thou honor the work of Thy hands, O only Lover of mankind; but the fierce serpent deceived him by envy—woe is me!—stripping him of the hoped-for good things!
 
@@ -120,9 +120,9 @@ By Thine ineffable compassion, O Christ our God, make us worthy of the delight o
 
 *We praise, we bless, and we worship the Lord.*
 
-*Katavasia. Heirmos: "From the flame Thou didst pour forth dew for the holy ones, and the sacrifice of the righteous one Thou didst consume with water; for Thou doest all things, O Christ, whatsoever Thou willest: Thee do we exalt supremely unto all ages!" (Dan. 3:49–50; 3 Kgs. 18:38).*
+*Katavasia. Irmos: "From the flame Thou didst pour forth dew for the holy ones, and the sacrifice of the righteous one Thou didst consume with water; for Thou doest all things, O Christ, whatsoever Thou willest: Thee do we exalt supremely unto all ages!" (Dan. 3:49–50; 3 Kgs. 18:38).*
 
-*Ode 9. Heirmos: "It is not possible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O all-pure one, the incarnate Word was seen of men, Whom magnifying, together with the heavenly hosts we call thee blessed!" (1 Tim. 6:16; Luke 1:28).*
+*Ode 9. Irmos: "It is not possible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O all-pure one, the incarnate Word was seen of men, Whom magnifying, together with the heavenly hosts we call thee blessed!" (1 Tim. 6:16; Luke 1:28).*
 
 *Troparion 1:* Sweet seemed unto me the fruit of knowledge in Eden, when I took my fill of food; but bitter gall was the end thereof! Woe is me, passionate soul: how intemperance has made thee estranged from the food of Paradise! (Gen. 2:17; 3:6).
 
@@ -136,7 +136,7 @@ By Thine ineffable compassion, O Christ our God, make us worthy of the delight o
 
 *Both now... Theotokion:* O impassable, spiritual gate of life, Virgin Mother of God unwedded: the gates of Paradise which were previously locked unto me, open by thy prayers, that after God I may glorify thee, my helper and mighty refuge!
 
-*Katavasia. Heirmos: "It is not possible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O all-pure one, the incarnate Word was seen of men, Whom magnifying, together with the heavenly hosts we call thee blessed!" (1 Tim. 6:16; Luke 1:28).*
+*Katavasia. Irmos: "It is not possible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O all-pure one, the incarnate Word was seen of men, Whom magnifying, together with the heavenly hosts we call thee blessed!" (1 Tim. 6:16; Luke 1:28).*
 
 *Resurrectional Exapostilarion. And the present [Exapostilarion]. Tone 2, Podoben: "Give ear, ye women" (Же́ны внꙋ́шите):*[^478]
 

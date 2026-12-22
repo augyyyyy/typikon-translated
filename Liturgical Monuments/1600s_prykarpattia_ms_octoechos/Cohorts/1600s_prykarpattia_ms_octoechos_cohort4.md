@@ -1,6 +1,6 @@
 === LEAF p31 ===
 [Sunday.]
-*Ode 9. Heirmos: God, the Luminary prior to the sun...*
+*Ode 9. Irmos: God, the Luminary prior to the sun...*
 From the Unoriginate Light, the co-unoriginate Son, Light, shone forth, and the consubstantial Light, the Spirit, proceeded: ineffably, in God-befitting manner, confirming the incorruptible birth together with the ineffable procession.
 
 *Troparion:*
@@ -67,13 +67,13 @@ Let not those who live godly stretch forth their hands unto iniquities; for Chri
 *Glory, both now:*
 Through the Holy Spirit all wisdom flows forth: from Him is grace unto the Apostles, and through suffering the Martyrs are crowned, and the Prophets behold [mysteries].
 
-*Prokimenon, Tone 2:* Arise, O Lord my God, in the decree...
+*Prokeimenon, Tone 2:* Arise, O Lord my God, in the decree...
 
 === LEAF p33 ===
 [Sunday.]
 ...which Thou hast commanded; and the congregation of the peoples shall surround Thee. Verse: O Lord my God, in Thee have I hoped. Let every breath. The Matins Gospel: "Having beheld the Resurrection of Christ." Psalm 50.
 
-*Resurrection Canon. Ode 1, Tone 2. Heirmos:*
+*Resurrection Canon. Ode 1, Tone 2. Irmos:*
 In the deep of old, the all-armed power of Pharaoh's host was drowned; and the incarnate Word destroyed prevailing sin: exceedingly glorious is the Lord, for gloriously hath He been glorified!
 
 *Troparion:*
@@ -85,7 +85,7 @@ The Deliverer of the human race and Prince of incorruptible life, having come in
 *Theotokion:*
 Thou hast shown thyself higher than all visible and invisible creation, O Pure Ever-Virgin; for thou didst bear the Creator, as He was well pleased to become incarnate (fol. 29)[^46] in thy womb: Whom do thou boldly entreat to save our souls.
 
-*Another Canon (Cross-Resurrection). Ode 1, same Tone. Heirmos:*
+*Another Canon (Cross-Resurrection). Ode 1, same Tone. Irmos:*
 Walking untrodden, unaccustomed, unwetted paths through the sea, the chosen Israel cried aloud: Unto the Lord let us sing, for gloriously hath He been glorified!
 
 *Troparion:*
@@ -97,7 +97,7 @@ Having had compassion on the fallen image, and raised up the shattered one, God 
 *Theotokion:*
 The angelic ranks, rejoicing, minister unto thy supernatural childbearing, O Pure Lady; for thou didst bear their God and Lord.
 
-*Another Canon (Theotokos). Same Tone. Heirmos:*
+*Another Canon (Theotokos). Same Tone. Irmos:*
 The immaterial ladder of old and the marvelous congealed path of the sea declared thy childbearing, O Pure Lady, which we all hymn, O Sovereign Lady, for gloriously hath He been glorified!
 
 *Troparion:*
@@ -107,7 +107,7 @@ The Power of the Most High, the Perfect Hypostasis, Divine Wisdom, having become
 [Sunday.]
 The Sun of righteousness passed through the impassable, shut gate of thy womb, O Pure Lady, and shone forth unto the world; for gloriously hath He been glorified!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The wilderness, the barren Church of the Gentiles, hath blossomed as a lily at Thy coming, O Lord; wherein my heart is established.
 
 *Troparion:*
@@ -119,19 +119,19 @@ With Thine own hand Thou didst fashion me from the dust according to Thine image
 *Theotokion:*
 The angelic ranks were amazed, O Most Pure Lady, and human hearts were terrified at thy childbearing; therefore with faith we honor thee as Mother of God.
 
-*Another Heirmos (Cross-Resurrection):*
+*Another Irmos (Cross-Resurrection):*
 The bow of the mighty is broken by Thy strength, O Christ, and the weak are girded with power.
 
 *Troparion:*
 Christ, Who art higher than all, was made a little lower than the angelic nature by the passion of the flesh, being numbered among the dead with the lawless (fol. 30),[^47] shining forth [a sacrifice] in the crowns of glory of Thy Resurrection, O Christ.[^48]
 
-*Another Heirmos (Theotokos):*
+*Another Irmos (Theotokos):*
 He Who is higher than all time, as Creator of time, was willingly fashioned as an infant from thee, O Virgin.
 
 *Troparion:*
 Let us hymn the womb more spacious than the heavens, through which Adam dwells rejoicing in the heavens.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Neither an intercessor nor an Angel, but Thou Thyself, O Lord, didst come forth from the Virgin incarnate, and didst save all of me, man; therefore I cry unto Thee: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -143,7 +143,7 @@ By Thy Passion, O Christ, the weapons of the enemy have failed; and by Thy desce
 *Theotokion:*
 We, all the faithful, know thee as a haven of salvation and an immovable wall, O Sovereign Lady, Mother of God; for by thy prayers thou deliverest our souls from afflictions.
 
-*Another Heirmos (Cross-Resurrection):*
+*Another Irmos (Cross-Resurrection):*
 [I heard, O Lord...] Having heard of Thy glorious dispensation, O Lord, [the prophet] glorified Thine incomprehensible power, O Merciful One!
 
 === LEAF p35 ===
@@ -153,13 +153,13 @@ Beholding Thee nailed unto the Tree, O Christ, she who as a Virgin gave birth un
 *Troparion:*
 Death was conquered, the captive Adam [was freed], and the gates of the all-devouring Hades were shattered; He grants all things unto me beyond nature.
 
-*Another Heirmos (Theotokos):*
+*Another Irmos (Theotokos):*
 Behold, the divine mountain of the house of the Lord is manifestly exalted above the powers, being the Mother of God.
 
 *Troparion:*
 Apart from natural laws, thou alone, O Virgin, having given birth unto the Master of creation, wast deemed worthy of a divine calling.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou didst become a Mediator between God and men, O Christ God; for through Thee, O Master, from the night of ignorance we have found access unto Thy Father, the Primal Light.
 
 *Troparion:*
@@ -171,7 +171,7 @@ They laid Thee, breathless and dead, in the lowest pit, O Christ; but by Thy wou
 *Theotokion:*
 Entreat Thy Son and Lord, O Pure Virgin, to grant peace unto those who hope in thee, and deliverance unto captives from the assaults of adversaries.
 
-*Another Heirmos (Cross-Resurrection):*
+*Another Irmos (Cross-Resurrection):*
 The Live Coal shown forth unto Isaiah, the Sun, shone forth from the virginal womb, bestowing the illumination of divine knowledge upon those who stray in darkness.
 
 *Troparion:*
@@ -180,7 +180,7 @@ Adam, having rejected fasting, tasted of old the death-bearing tree; but the sec
 *Troparion:*
 Thou wast passible and mortal in human nature, Who art impassible and immaterial in Godhead; Thou didst strip corruption from that which was dead, O Christ, and didst raise it from the nethermost parts of Hades.
 
-*Another Heirmos (Theotokos):*
+*Another Irmos (Theotokos):*
 Ye clouds, drop down the sweetness of rejoicing unto those upon earth; for a Child is given, Who is before the ages: our God, incarnate of the Virgin.
 
 *Troparion:*
@@ -188,7 +188,7 @@ Light shone forth unto my life and flesh, and the burden of sin was loosed, when
 
 === LEAF p36 ===
 [Sunday.]
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Held fast in the abyss of sins, I call upon the unsearchable abyss of Thy compassions: from corruption, O my God, raise me up!
 
 *Troparion:*
@@ -200,7 +200,7 @@ For the sake of one man, the first Adam, death entered the world of old; and for
 *Theotokion:*
 Without knowing man, O Virgin, thou didst give birth, and thou remainest eternally a Virgin, being shown forth as true images of the Godhead of thy Son and God.
 
-*Another Heirmos (Cross-Resurrection):*
+*Another Irmos (Cross-Resurrection):*
 Having heard the voice of the words of supplication from a suffering soul, O Master, deliver me from grievous things; for Thou alone art the Cause of our salvation.
 
 *Troparion:*
@@ -209,7 +209,7 @@ Thou didst place a Cherub to guard the Tree of life from the fallen; but beholdi
 *Troparion:*
 Hades was emptied and overthrown by the death of the One; for the great riches which it gathered into itself, Christ, the One above all, emptied.
 
-*Another Heirmos (Theotokos):* (fol. 32)[^50]
+*Another Irmos (Theotokos):* (fol. 32)[^50]
 Human nature, which was enslaved unto sin, O Pure Sovereign Lady, through thee hath obtained freedom; for thy Son, as a Lamb, is slain for all.
 
 *Troparion:*
@@ -223,7 +223,7 @@ Thou art the Light of the darkened, Thou art the Resurrection of all, and Life u
 
 === LEAF p37 ===
 [Sunday.]
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The godless decree of the lawless tyrant raised a high flame; but Christ spread a spiritual dew for the pious children: blessed and exceedingly glorified is He, the God of our fathers!
 
 *Troparion:*
@@ -235,7 +235,7 @@ Beholding Thee clothed in the garments of vengeance, O Christ, the gatekeepers o
 *Theotokion:*
 We understand thee to be holier than the holy, as having alone given birth unto the immutable God, O Undefiled Virgin, Unwedded Mother; for unto all the faithful thou didst pour forth incorruption through thy divine childbearing.
 
-*Another Heirmos (Cross-Resurrection): The children were shown forth as orators...*
+*Another Irmos (Cross-Resurrection): The children were shown forth as orators...*
 Disobedience in Eden condemned the forefather of old; but He was willingly judged, loosing the transgressions of the transgressors: the Supremely Divine God of our fathers, and exceedingly glorified!
 
 *Troparion:*
@@ -244,7 +244,7 @@ Thou didst save him who was wounded by the tongue through the envy of the mansla
 *Theotokion:*
 Thou didst call me who walked in the shadow of death unto light, having encompassed dark Hades with the radiance of Godhead: the Supremely Divine God of our fathers, and exceedingly glorified!
 
-*Another Heirmos (Theotokos):*
+*Another Irmos (Theotokos):*
 Jacob beheld in the night, as in an enigma, God incarnate; and He appeared from thee in brightness unto those who sing: The Supremely Divine God of our fathers, and exceedingly glorified!
 
 *Troparion:*
@@ -253,7 +253,7 @@ The signs in thee showed forth the ineffable union: He wrestled with Jacob, wher
 *Troparion:*
 Abominable is he who does not proclaim Thee, the One Son of the Virgin, of the All-Hymned Trinity, with unhesitating faith and with the tongue crying aloud: The Supremely Divine God of our fathers, and exceedingly glorified!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The fiery furnace of old in Babylon divided its action by divine command, burning the Chaldeans...
 
 === LEAF p38 ===
@@ -269,7 +269,7 @@ By Thy rising Thou didst clothe my mortality in immortality, O Merciful One; the
 *Theotokion:*
 Having conceived in thy womb without seed Him Who is inseparable from the Father, and having lived as God-man, thou didst ineffably give birth unto Him, O Most Pure Mother of God; therefore we sing of thee as salvation unto us all.
 
-*Another Heirmos (Cross-Resurrection): Unto the golden body they did not bow...*
+*Another Irmos (Cross-Resurrection): Unto the golden body they did not bow...*
 
 *Troparion:*
 He Who is rich in mercy was seen nailed unto the Cross, and was willingly buried, and arose on the third day; and Thou didst deliver all earthly beings, O Lover of mankind, who sing with faith: Let every creature sing to the Lord, and exceedingly exalt Him unto all ages!
@@ -280,10 +280,10 @@ Descending into the nethermost parts to deliver from corruption him whom Thou di
 *Theotokion:*
 Through thee He was seen upon earth and lived among men, Who is ineffable in grace and power; unto Whom all of us, the faithful, sing, crying aloud: Let hypostatized creation sing to the Lord, and exceedingly exalt Him unto all ages!
 
-*Another Heirmos (Theotokos):*
+*Another Irmos (Theotokos):*
 Proclaiming thee in truth as the Mother of God, O Pure Lady, we glorify thee; for thou didst bear the One of the Trinity incarnate, unto Whom with the Father and the Spirit we all sing: Let every creature sing to the Lord, and exceedingly exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The Son of the Unoriginate Begetter, God and Lord, incarnate of the Virgin, hath appeared unto us, to illuminate the darkened and to gather together the scattered: therefore we magnify the All-Hymned Mother of God!
 
 *Troparion:*
@@ -299,7 +299,7 @@ Being crucified as Almighty, Thou didst cast down the mighty; and having raised 
 *Trinity Troparion:*
 Singing in orthodox manner, we, the faithful, glorify the Tri-numbered Monad, the Consubstantial Trinity, the undivided, Supremely Divine Nature: the Tri-radiant, unwaning Dawn, which hath shone forth upon us as the One Incorruptible Light.
 
-*Another Heirmos (Cross-Resurrection):*
+*Another Irmos (Cross-Resurrection):*
 Thou art all desire, Thou art all sweetness, O Word of God, Son of the Virgin, God of gods, Holy Lord of saints; therefore we all magnify Thee together with her who bore Thee!
 
 *Troparion:*
@@ -308,7 +308,7 @@ The knees of those in heaven, and on earth, and under the earth bend before Jesu
 *Troparion:*
 Even as Thou didst snatch from the hands of Hades the bound souls of the mighty, O Master, so now deliver us from the violent hand of the tormentor, that, being delivered, we all may magnify Thee.
 
-*Another Heirmos (Theotokos):* (fol. 35)[^53]
+*Another Irmos (Theotokos):* (fol. 35)[^53]
 A rod of strength was given unto corruptible nature, the Word of God in thy womb, O Pure Lady, and Thou didst raise up that which had slipped down unto Hades; therefore we magnify thee, O All-Pure Lady, as Mother of God!
 
 *Troparion:*

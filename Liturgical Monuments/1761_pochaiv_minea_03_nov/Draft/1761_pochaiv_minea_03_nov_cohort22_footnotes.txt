@@ -1,4 +1,4 @@
-[^840]: Tone 8, Ode 9 Heirmos of the Canon.
+[^840]: Tone 8, Ode 9 Irmos of the Canon.
 [^841]: Psalm 63:11 [LXX 63:10].
 [^842]: Psalm 63:2 [LXX 63:1].
 [^843]: Psalm 33:18 [LXX 33:17].
@@ -10,17 +10,17 @@
 [^849]: Psalm 131:9 [LXX 131:9].
 [^850]: Reference to Saint John Chrysostom ("radiant with gold" / *златозарный*), whose sacred relics were translated back to Constantinople in 438 under Saint Proclus.
 [^851]: Tone 4 Sessional Podoben: *Удивися Іосифъ* (Joseph marveled).
-[^852]: Tone 4, Ode 1 Heirmos of the Forefeast Canon.
-[^853]: Tone 8, Ode 1 Heirmos of the Canon of the Venerable Gregory.
-[^854]: Tone 4, Ode 1 Heirmos of the Canon of Saint Proclus.
+[^852]: Tone 4, Ode 1 Irmos of the Forefeast Canon.
+[^853]: Tone 8, Ode 1 Irmos of the Canon of the Venerable Gregory.
+[^854]: Tone 4, Ode 1 Irmos of the Canon of Saint Proclus.
 [^855]: Saint John Chrysostom (Slavonic *златобитый* / *златоустый*), whom Saint Proclus served as disciple and secretary.
-[^856]: Tone 4, Ode 3 Heirmos of the Forefeast Canon.
-[^857]: Tone 8, Ode 3 Heirmos of the Canon of the Venerable Gregory.
-[^858]: Tone 4, Ode 3 Heirmos of the Canon of Saint Proclus.
+[^856]: Tone 4, Ode 3 Irmos of the Forefeast Canon.
+[^857]: Tone 8, Ode 3 Irmos of the Canon of the Venerable Gregory.
+[^858]: Tone 4, Ode 3 Irmos of the Canon of Saint Proclus.
 [^859]: Tone 4 Kontakion Podoben: *Явился еси* (Thou hast appeared).
 [^860]: Tone 4 Sessional Podoben: *Скоро предвари* (Thou didst quickly anticipate).
 [^861]: Tone 3 Sessional Podoben: *Божественныя веры* (Of the divine faith).
 [^862]: Tone 1 Sessional Podoben: *Камени запечатану* (The stone having been sealed).
-[^863]: Tone 4, Ode 4 Heirmos of the Forefeast Canon.
-[^864]: Tone 8, Ode 4 Heirmos of the Canon of the Venerable Gregory.
-[^865]: Tone 4, Ode 4 Heirmos of the Canon of Saint Proclus.
+[^863]: Tone 4, Ode 4 Irmos of the Forefeast Canon.
+[^864]: Tone 8, Ode 4 Irmos of the Canon of the Venerable Gregory.
+[^865]: Tone 4, Ode 4 Irmos of the Canon of Saint Proclus.

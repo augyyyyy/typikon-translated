@@ -11,7 +11,7 @@
 
 *Refrain:* Magnify, O my soul, Christ the Giver of life, Who ascended from earth to heaven.
 
-*Ode 9, Tone 5. Heirmos:* Thee, the Mother of God beyond mind and word, who in time ineffably gavest birth unto the Timeless One, we the faithful magnify with one accord.[^1690]
+*Ode 9, Tone 5. Irmos:* Thee, the Mother of God beyond mind and word, who in time ineffably gavest birth unto the Timeless One, we the faithful magnify with one accord.[^1690]
 
 *Troparion:* Beholding Thee, Christ God, the Redeemer of the world, divinely exalted, the Angels leaped with awe and magnified Thee.[^1691]
 
@@ -25,7 +25,7 @@
 
 *Second refrain:* The Angels, beholding the ascension of the Master, were in awe, seeing how He was taken up with glory from earth unto the heights.[^1696]
 
-*Second Canon, Tone 4. Another Heirmos:* Let every earthborn mortal leap for joy, enlightened by the Spirit; and let the nature of the bodiless Minds feast, honoring the sacred festival of the Mother of God, and crying aloud: Rejoice, all-blessed Theotokos, pure Ever-Virgin.[^1697]
+*Second Canon, Tone 4. Another Irmos:* Let every earthborn mortal leap for joy, enlightened by the Spirit; and let the nature of the bodiless Minds feast, honoring the sacred festival of the Mother of God, and crying aloud: Rejoice, all-blessed Theotokos, pure Ever-Virgin.[^1697]
 
 *Troparion:* O gifts beyond comprehension! O fearful mystery! For He Who rules over all, departing from earth unto the heavenly realms, sent the Holy Spirit unto the Disciples, Who enlightened their mind and made them fiery by grace.[^1698]
 
@@ -136,7 +136,7 @@
 
 *Verse:* Clap your hands, all ye nations; shout unto God with the voice of rejoicing.
 
-*Gospel of Luke, pericope 121 (Lk. 24:36–53):* Jesus, having risen from the dead, stood in the midst of His disciples... *In place of "It is truly right", until the Apodosis we sing the Heirmos: Thee, the Mother of God beyond mind...*[^1734]
+*Gospel of Luke, pericope 121 (Lk. 24:36–53):* Jesus, having risen from the dead, stood in the midst of His disciples... *In place of "It is truly right", until the Apodosis we sing the Irmos: Thee, the Mother of God beyond mind...*[^1734]
 
 *Communion Verse:* God is gone up with a shout, the Lord with the sound of a trumpet. Alleluia, thrice.[^1735]
 
@@ -215,7 +215,7 @@ Having ascended upon the clouds of heaven, leaving peace unto those upon earth, 
 
 *Glory... Both now... the same.*
 
-*And Psalm 50. The Canon of the Feast of the Ascension: the heirmos twice; the troparia to 6, alternating one by one on each day; and of the Menaion to 4. After Ode 3, the Kontakion of the Saint, and the Ikos, and his Sessional Hymn. Glory... Both now... of the Feast. After Ode 6, the Kontakion of the Feast and the Ikos. After Ode 9, the Exapostilarion of the Feast. Glory... of the Saint, if there be one, and Both now... of the Feast. But if not, Glory... Both now... of the Feast.*[^1758]
+*And Psalm 50. The Canon of the Feast of the Ascension: the irmos twice; the troparia to 6, alternating one by one on each day; and of the Menaion to 4. After Ode 3, the Kontakion of the Saint, and the Ikos, and his Sessional Hymn. Glory... Both now... of the Feast. After Ode 6, the Kontakion of the Feast and the Ikos. After Ode 9, the Exapostilarion of the Feast. Glory... of the Saint, if there be one, and Both now... of the Feast. But if not, Glory... Both now... of the Feast.*[^1758]
 
 *At the Aposticha, stichera of the feast: Tone 2, Podoben: "O House of Ephratha" (До́ме Е҆ѵфра́ѳовъ):*[^1759]
 
@@ -238,7 +238,7 @@ Having ascended upon the clouds of heaven, leaving peace unto those upon earth, 
 
 *On Friday after the Ascension, the Three-Ode Canon, Tone 4:*[^1767]
 
-*Ode 5. Heirmos:* The ungodly shall not see Thy glory, O Christ; but we, waking early out of the night, hymn Thee, O Only-begotten, the Radiance of the Father's glory of the Godhead, O Lover of mankind.[^1768]
+*Ode 5. Irmos:* The ungodly shall not see Thy glory, O Christ; but we, waking early out of the night, hymn Thee, O Only-begotten, the Radiance of the Father's glory of the Godhead, O Lover of mankind.[^1768]
 
 *Troparion:* Ascending from earth unto heaven, Thou wast not separated from the Father, and united as Spirit, Whom Thou didst send from heaven unto the Disciples as Comforter.[^1769]
 
@@ -252,7 +252,7 @@ Having ascended upon the clouds of heaven, leaving peace unto those upon earth, 
 
 *Theotokion:* Let us mentally honor the pure and all-immaculate one, the beauty of Jacob, and adorn her with divine deeds, singing piously, as the Mother of our God.[^1772]
 
-*Ode 8. Heirmos:* O Redeemer of all, Almighty One, having descended into the midst of the flame, Thou didst bedew the pious youths, and didst teach them to sing: All ye works, bless and praise the Lord.[^1773]
+*Ode 8. Irmos:* O Redeemer of all, Almighty One, having descended into the midst of the flame, Thou didst bedew the pious youths, and didst teach them to sing: All ye works, bless and praise the Lord.[^1773]
 
 *Troparion:* Borne upon the Cherubic shoulders, Thou didst ascend in glory while Thy Disciples beheld Thee, O Lord, and cried unceasingly: All ye works of the Lord, praise the Lord and exalt Him above all unto the ages.[^1774]
 
@@ -267,7 +267,7 @@ Having ascended upon the clouds of heaven, leaving peace unto those upon earth, 
 
 *Theotokion:* The common Propitiation of the faithful, the ready Help for mankind, and the Bridge unto the Creator leading all unto salvation, the Mother of God, we glorify.[^1777]
 
-*Ode 9. Heirmos:* Eve indeed, through the affliction of disobedience, brought in the curse; but thou, O Virgin Theotokos, through the sprout of thy childbearing, didst cause blessing to blossom for the world; therefore we all magnify thee.[^1778]
+*Ode 9. Irmos:* Eve indeed, through the affliction of disobedience, brought in the curse; but thou, O Virgin Theotokos, through the sprout of thy childbearing, didst cause blessing to blossom for the world; therefore we all magnify thee.[^1778]
 
 *Troparion:* From the Mount of Olives, O Christ, a cloud received Thee as a throne, while all Thy divine Disciples beheld, and in trembling cried unto Thee: Leave not orphans those whom Thou hast loved in Thine ineffable compassion.[^1779]
 

@@ -78,7 +78,7 @@ Holy unmercenaries and wonderworkers, Cosmas and Damian, visit our infirmities: 
 
 === LEAF p5 ===
 *And of the saints on 6, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 O Thou Who wast born of the Virgin, drown, I pray Thee, the tripartite power of my soul in the depth of dispassion, even as Thou didst the mighty captains of old, that unto Thee as on a timbrel, through the mortification of the body, I may sing a triumphal hymn.
 
 *Troparion:*
@@ -93,7 +93,7 @@ Having acquired an unsleeping eye of the soul toward the divine fulfillment of G
 *Theotokion:*
 From thy pure blood, O pure one, thou didst incarnate the Savior and God, Who through the Spirit showed forth unto us the honored unmercenaries as physicians for our souls, O most pure one, and as saving and fervent protectors.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Not in wisdom, nor in power, nor in riches do we boast, but in Thee, the hypostatic Wisdom of the Father, O Christ: for none is holy save Thee, O Lover of mankind.
 
 *Troparion:*
@@ -124,7 +124,7 @@ As the Virgin and the only one among women who without seed bare God in the fles
 *Stavrotheotokion:*
 Beholding her Lamb and Shepherd and Deliverer upon the Cross, the ewe-lamb cried out weeping, and bitterly lamenting she exclaimed: "The world indeed rejoices, having received deliverance through Thee, but my womb burns within me as I behold Thy crucifixion, which Thou endurest through the tender compassion of Thy mercy, O longsuffering Lord. O abyss of mercy and inexhaustible fountain, have compassion and grant remission of transgressions unto those who in faith hymn Thy divine passions!"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 He Who sits in glory upon the throne of the Godhead, on a swift cloud, Jesus the most divine, is come with an incorruptible palm, and saved those who cry: Glory to Thy power, O Christ!
 
 *Troparion:*
@@ -142,7 +142,7 @@ Your temple has been shown forth as a hospital, O holy ones, a tempest-free and 
 === LEAF p7 ===
 Vouchsafe me, O Virgin, the mercy that is in thee, for thou didst bear the Word, the only truly merciful One, Who showed forth the holy ones as merciful healers and wonderworkers unto the ends of the earth.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 All things were amazed at thy divine glory: for thou, O Virgin unwedded, didst hold in thy womb the God of all, and didst bear the timeless Son, granting peace unto all who hymn thee.
 
 *Troparion:*
@@ -157,7 +157,7 @@ Bestowing healing upon the sick and deliverance from passions freely, you have a
 *Theotokion:*
 Thou didst give birth to the hypostatic Wisdom of God, O most pure Virgin Mother of God, Who showed forth the saints as all-wise, through whom the raging insolence and cruel contrivances of the evil-minded one were brought low.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side.
 
 *Troparion:*
@@ -181,7 +181,7 @@ Having received the grace of healings, you extend health unto those in needs, O 
 *Ikos:*
 The word of the wise physicians surpasses all understanding and wisdom, and they impart understanding unto all; for having received grace from the Most High, they invisibly bestow health upon all. Whence unto me also grace was granted to recount and hymn them as God-bearing pleased ones of Christ and His servants, who bestow a multitude of healings; for they deliver all from diseases, healing the world with wonders.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace the Abrahamic youths, inflamed by the love of piety rather than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
 *Troparion:*
@@ -196,7 +196,7 @@ Thou alone art holy, Who glorifiest Thy saints; for for their sake Thou delivere
 *Theotokion:*
 Thou didst bud forth as a rod from the root of Jesse, O Mary, having blossomed forth the Flower, Christ, Who as flowers adorned His pleasing servants, the unmercenaries, with wonders.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Daniel, having stretched forth his hands, stopped the open mouths of the lions in the pit; and the youths, lovers of piety, having girded themselves with virtue, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -218,7 +218,7 @@ Like lilies, like spiritual flowers, like roses adorned by the Spirit, you have 
 *Theotokion:*
 Death is put to death through thee, for thou didst bear the hypostatic Life, Christ God, O most pure one, Who showed forth the unmercenary physicians as protectors of our life, as we cry: Blessed, O most pure one, is the fruit of thy womb!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Eve through the disease of disobedience brought in the curse; but thou, O Virgin Mother of God, through the shoot of thy gestation, didst blossom forth blessing unto the world. Therefore we all magnify thee.
 
 *Troparion:*

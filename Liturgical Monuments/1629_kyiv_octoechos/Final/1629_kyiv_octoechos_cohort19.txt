@@ -4,7 +4,7 @@
 
 terrible condemnation in the hour of trial, that we, Thy servants, may not be put to shame.
 
-*Ode 7. Heirmos: The descent of God:*
+*Ode 7. Irmos: The descent of God:*
 
 O Thou Who art most simple in Thine ineffable and boundless abyss of goodness, show me, Thy servant, to be pitied from the depths; and now, as of old, rescue and deliver me, O Trinity, Unity, and God, from sins and passions. *(Twice.)*
 
@@ -16,7 +16,7 @@ I have been slain, O all-immaculate one, drenched with the venom of sin, and I f
 
 **[Right Page — Fol. 179r]**
 
-*Ode 8. Heirmos: Sevenfold:*
+*Ode 8. Irmos: Sevenfold:*
 
 Being unwaning Light, tri-radiant and tri-personal, sole-ruling and sole-governing,[^184] most simple God, incomprehensible and almighty Lord: now enlighten my dark and clouded heart, and show it forth radiant and light-bearing, to hymn and praise Thee faithfully unto all ages!
 
@@ -34,7 +34,7 @@ indivisible, ever blameless, creative, co-eternal, providential, and saving all;
 
 Upon earth hath shone the unwaning Sun, Who from thy virginal childbearing, O all-pure Sovereign Lady, was pleased to dwell among men and changed our earthly and deceitful dark wrath; therefore now also illumine me with the divine rays of His Godhead, and preserve thy servant!
 
-*Ode 9. Heirmos: Heaven was astonished:*
+*Ode 9. Irmos: Heaven was astonished:*
 
 King of all and Creator, Transcendent Nature, all-hymned Principle of life, compassionate, loving, and beneficent: O primordial Trinity, we sinners now hymn Thee, asking forgiveness, peace for the world, and concord for the Churches. *(Twice.) Glory.*
 
@@ -116,7 +116,7 @@ Unto the Holy Spirit, in Whom every abiding hath its being: for He is the peace-
 
 *Let every breath. Verse: Praise God in His saints. Gospel.*
 
-*Sunday Canon, Tone 8. Ode 1. Heirmos:*
+*Sunday Canon, Tone 8. Ode 1. Irmos:*
 
 He who wonder-worked of old with the staff of Moses,
 
@@ -136,7 +136,7 @@ Most glorious things have been spoken of thee in generations of generations, O p
 
 therefore do we all honor thee, our true protection before God.[^188]
 
-*Another Canon, Cross-Resurrection, Tone 8. Heirmos: Having passed through the water:*
+*Another Canon, Cross-Resurrection, Tone 8. Irmos: Having passed through the water:*
 
 The gates of sorrow were lifted up, and the infernal gatekeepers were terrified, beholding the Most High in the nethermost regions, Who in the highest is above all created nature.
 
@@ -144,7 +144,7 @@ The angelic ranks were amazed, beholding the fallen nature of man, which had bee
 
 The angelic and human ranks unceasingly praise thee, O unwedded Mother; for their Creator hast thou borne as an infant in thine arms!
 
-*Another Canon to the Most Holy Theotokos, Tone 8. Heirmos: Let us sing unto the Lord:*
+*Another Canon to the Most Holy Theotokos, Tone 8. Irmos: Let us sing unto the Lord:*
 
 O all-immaculate Theotokos, who didst bear the incarnate, everlasting
 
@@ -158,7 +158,7 @@ The Virgin hath brought Thee forth, O Christ, as the life-bearing and all-fair C
 
 The race of Adam, which hath been led up by thee, O Theotokos, unto a blessedness surpassing the mind, worthily glorifies thee.
 
-*Ode 3. Heirmos: Thou Who didst establish the heavens in the beginning:*
+*Ode 3. Irmos: Thou Who didst establish the heavens in the beginning:*
 
 Thou Who didst establish the heavens in the beginning by understanding, and didst found the earth upon the waters: establish me, O Christ, upon the rock of the Church, for none is holy save Thee, O Lover of mankind!
 
@@ -172,7 +172,7 @@ and shadow of death (Luke 1:79), O my God; and by His Godhead He bound the stron
 
 Thou hast appeared higher than the Cherubim and Seraphim, O Theotokos; for thou alone, O undefiled one, didst receive the uncontainable God in thy womb; therefore do all we the faithful bless thee with hymns, O pure one!
 
-*Another Heirmos [Cross-Resurrection]: To the heavenly circle:*
+*Another Irmos [Cross-Resurrection]: To the heavenly circle:*
 
 Him who was previously disobedient unto Thy commandment, O Lord, didst Thou cast off from Thee, his Maker; taking on his form in ineffable obedience in Thine own person, Thou didst renew him by Thy crucifixion.
 
@@ -186,7 +186,7 @@ Thou didst dwell in the Virgin bodily, O Lord, and didst appear
 
 unto men as it was fitting for God to be seen, and Thou hast shown her forth as the true Theotokos, a helper unto the faithful, O Thou Who alone art the Lover of mankind.
 
-*Another Heirmos [Theotokos]: Thou art the establishment:*
+*Another Irmos [Theotokos]: Thou art the establishment:*
 
 Grant us help by thy supplications, O all-pure one, turning away the assaults of grievous afflictions.
 
@@ -194,7 +194,7 @@ Thou wast the setting-aright of our foremother Eve, O Theotokos, having brought 
 
 Gird me with strength from on high, O all-venerable one, who didst truly bear in the flesh God, the Father's personal Power!
 
-*Ode 4. Heirmos: Thou art my Lord, O Christ:*
+*Ode 4. Irmos: Thou art my Lord, O Christ:*
 
 Thou art my Lord, O Christ, Thou art also my strength, Thou art my God, Thou art my rejoicing; Who, without leaving the bosom of the Father, hast in Thy mercy visited our poverty; therefore with the prophet Habakkuk I cry: Glory to Thy power, O Lover of mankind!
 
@@ -206,7 +206,7 @@ Who that sees, O Master, doth not now marvel? Death destroyed by Thy passion, co
 
 Thou art the boast of the faithful, O unwedded one; thou art the advocate, thou art the refuge of Christians, a rampart and a harbor; for unto thy Son thou bearest supplications, O all-immaculate one, and dost save from perils those who in faith and love acknowledge thee to be the pure Theotokos.
 
-*Another Heirmos [Theotokos]: The same:*
+*Another Irmos [Theotokos]: The same:*
 
 === LEAF p188 ===
 
@@ -218,7 +218,7 @@ As a dawn do all we the enlightened proclaim thee, O all-venerable one, for thou
 
 Grant cleansing unto our ignorances, as Thou art sinless, and give peace unto Thy world, O God, by the prayers of her who bore Thee.
 
-*Ode 5. Heirmos: Why hast Thou cast me off:*
+*Ode 5. Irmos: Why hast Thou cast me off:*
 
 Why hast Thou cast me off from Thy countenance, O unwaning Light, and an alien darkness hath covered me, wretched one? But turn me back unto the light of Thy commandments, and guide my paths, I pray Thee!
 
@@ -232,7 +232,7 @@ From the dust of death Thou didst reconstruct my fallen nature by rising, and di
 
 Possessing maternal boldness toward thy Son, O all-immaculate one, disdain not the providential care of our kindred, we beseech thee; for thee alone do Christians mercifully offer unto the Master as propitiation.[^191]
 
-*Another Heirmos [Cross-Resurrection]: Enlighten us:*
+*Another Irmos [Cross-Resurrection]: Enlighten us:*
 
 Guide us unto the light by the power of Thy Cross, O Christ; therefore do we fall down before Thee: grant us Thy peace, O Lover of mankind!
 
@@ -244,7 +244,7 @@ Pilot our life, as Thou art all-good, O Christ our God, as we hymn Thy rising, a
 
 Earnestly pray unto thy Son and our God, O unwedded, pure Mary, to send down great mercy upon us the faithful.
 
-*Another Heirmos [Theotokos]: Rising early at dawn we cry unto Thee:*
+*Another Irmos [Theotokos]: Rising early at dawn we cry unto Thee:*
 
 Calm the unstable tempest of our passions, O Virgin, who didst bear God, our Pilot and Lord.
 
@@ -252,7 +252,7 @@ Unto thy childbearing, O all-immaculate Theotokos, do the angelic ranks and eart
 
 O Mary, unwedded Theotokos, make vain the hopes of the enemy, and gladden those who hymn thee!
 
-*Ode 6. Heirmos: Cleanse me, O Savior:*
+*Ode 6. Irmos: Cleanse me, O Savior:*
 
 Cleanse me, O Savior, for manifold are mine iniquities, and lead me up from the abyss of evils, I pray Thee; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation (Jonah 2:2 LXX)!
 
@@ -264,7 +264,7 @@ Having had compassion on Zion, shining forth from the tomb, Thou hast made it ne
 
 May we be delivered from grievous transgressions by thy supplications, O pure Mother of God, and may we attain, O all-pure one, the divine radiance of the Son of God Who was ineffably incarnate from thee.
 
-*Another Heirmos [Cross-Resurrection]: I will pour out my prayer:*
+*Another Irmos [Cross-Resurrection]: I will pour out my prayer:*
 
 He stretched out His hands upon the Cross, healing the intemperate outstretched hand of the first-fashioned man in Eden; and of His own will He tasted gall, O Christ, and saved, as He is mighty, those who hymn Thy rising, O Savior!
 
@@ -276,7 +276,7 @@ Having become the Deliverer from death, and having descended into the nethermost
 
 Cease not praying for us, O all-immaculate Virgin Theotokos, for thou art the establishment of the faithful, and in thy hope are we strengthened; therefore with love do we unceasingly glorify thee, and God Who was incarnate from thee.
 
-*Another Heirmos [Theotokos]: Grant me a robe of light:*
+*Another Irmos [Theotokos]: Grant me a robe of light:*
 
 As the living temple of God, the ark, and the bridal chamber, and the heavenly gate, O Theotokos, do we the faithful confess thee.
 
@@ -284,7 +284,7 @@ Thy childbearing, O Mary, Bride of God, which destroyed pagan shrines, is worshi
 
 The Word of God showed Thee forth unto mortals as a heavenly ladder, for for thy sake He descended unto us.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 **[Right Page — Fol. 188r]**
 

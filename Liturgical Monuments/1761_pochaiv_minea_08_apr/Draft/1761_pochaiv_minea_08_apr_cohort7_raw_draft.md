@@ -7,7 +7,7 @@
 
 *Canon, Tone 8:*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Having traversed the water as dry land, and having escaped the Egyptian evil, the Israelite cried: Let us sing unto our Deliverer and God!
 
@@ -23,7 +23,7 @@ Having suffered lawfully, and having kept the priesthood pure unto the end, thou
 
 Having united Himself hypostatically unto flesh which He took from thee, the Creator of all came forth ineffably, O Mother of God, and was pleased to draw near unto men.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou art the establishment of those who flee unto Thee, O Lord; Thou art the Light of the darkened, and my spirit hymns Thee.
 
@@ -54,7 +54,7 @@ Thou wast the divine tabernacle of the Word, O only most pure Virgin Mother, who
 
 The undefiled Ewe Lamb of the Word, the incorrupt Virgin Mother, seeing Him Who without pain budded forth from her hanging upon the Cross, maternally lamenting cried out: "Woe is me, my Child! How dost Thou suffer willingly, wishing to deliver man from the passions of dishonor?"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and have glorified Thy Divinity.
 
@@ -70,7 +70,7 @@ For the sake of the traditions kept by the Church of God, thou didst endure bani
 
 Entreat God, Whom thou didst bear, O pure Virgin, to grant remission of transgressions unto thy servants.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Rising early at dawn we cry unto Thee: Save us, O Lord! For Thou art our God, besides Thee we know none other.
 
@@ -86,7 +86,7 @@ Having accomplished thy life soberly and righteously, O God-wise one, Thou didst
 
 The cleansed, most holy temple, the fountain of dispassion thou didst bear, O all-immaculate Virgin Mother.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Cleanse me, O Savior, for many are my transgressions; and lead me up from the depth of evils, I pray, for unto Thee have I cried, and give ear unto me, O God of my salvation!
 
@@ -107,7 +107,7 @@ Mankind was delivered from mortality and corruption, for ineffably thou didst be
 
 Illumined with the light of the Highest, O blessed one, thou dost enlighten all who with love honor thy venerable suffering, O father Basil, sacred sufferer: pray unceasingly unto Christ God for us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Hebrew youths in the furnace boldly trampled upon the flame, and turned the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages!
 
@@ -123,7 +123,7 @@ Being an initiate of the Trinity, a minister of heavenly mysteries, make the Mas
 
 The ancient curse thou didst turn into blessing, O pure one, having borne the Son of God, unto Whom we all cry: Blessed art Thou unto all ages!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Victors over the tyrant and the flame, having become such by Thy grace, strictly keeping Thy commandments, the youths cried: Bless the Lord, all ye works of the Lord!
 
@@ -141,7 +141,7 @@ How fair is the place wherein thou hast settled, O sacredly revealed one; how fa
 
 All we faithful have acquired thee as protectress, O most pure one, and being delivered from cruel afflictions by thy prayers, we cry unto Christ: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Truly we confess thee as the Birthgiver of God, saved through thee, O pure Virgin, magnifying thee with the bodiless choirs.
 
@@ -180,7 +180,7 @@ Standing by the Cross of thy Son and God, and beholding His long-suffering, the 
 
 *Canon, whose acrostic is: Alphabetical:*[^39]
 
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 
 Having traversed the water as dry land, and having escaped the Egyptian evil, the Israelite cried: Let us sing unto our Deliverer and God!
 
@@ -196,7 +196,7 @@ Stooping diligently over the Scriptures, O Artemon, from the divine depth thou d
 
 By thy childbirth, we earthborn have truly been lifted up from earth to the heavenly height, O pure Birthgiver of God, and have been numbered with the angelic choirs.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou art the establishment of those who flee unto Thee, O Lord; Thou art the Light of the darkened, and my spirit hymns Thee.
 
@@ -227,7 +227,7 @@ By thy divine childbirth, O pure one, thou didst renew the mortal nature of eart
 
 When thy most pure Mother beheld Thee lifted up upon the Cross, O Word of God, maternally lamenting she cried: "What is this new and strange wonder, O my Son? How dost Thou, the Life of all, taste death, wishing to give life unto the dead, as Thou art tender-hearted?"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and have glorified Thy Divinity.
 
@@ -243,7 +243,7 @@ Held fast upon the immovable rock of the Creator's love, O venerable one, thou w
 
 Possessing thee, O Sovereign Lady, as an inexhaustible treasure of gifts, we all receive from thee the unstinting gifts of wonders.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Enlighten us by Thy commandments, O Lord, and by Thy high arm grant us Thy peace, O Lover of mankind!
 
@@ -261,7 +261,7 @@ Cleansing me from the defilement and foulness of passions, O Bride of God, by th
 
 
 === LEAF p67 === (Fol. 33r)
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Cleanse me, O Savior, for many are my transgressions; and lead me up from the depth of evils, I pray, for unto Thee have I cried, and give ear unto me, O God of my salvation!
 
@@ -277,7 +277,7 @@ Having armed thy mind against the contending serpent, O glorious one, by a noble
 
 We mortals have become immortal by the divine grace of thy childbirth, and from the first corruption we have been delivered, O pure Birthgiver of God, and we have been adorned with the garment of incorruption.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The youths who went down from Judea to Babylon in days of old trampled upon the flame of the furnace by their faith in the Trinity, singing: O God of our fathers, blessed art Thou!
 
@@ -293,7 +293,7 @@ Having adorned thy life with chastity and thy body with purity, thou didst purel
 
 That He might draw all unto heavenly glory, the Creator of all was pleased to be born of thee, O Birthgiver of God, and as Lover of mankind and Benefactor God, to live in the flesh with us.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The King of Heaven, Whom the hosts of angels hymn, praise and supremely exalt unto all ages!
 
@@ -310,7 +310,7 @@ Enlightened by the flashes of divine light, O passion-bearer, having entered int
 
 The One Who took human nature from thee beyond mind and word, O Birthgiver of God, made the sons of men His own.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Truly we confess thee as the Birthgiver of God, saved through thee, O pure Virgin, magnifying thee with the bodiless choirs.
 
@@ -348,7 +348,7 @@ When the Ewe Lamb beheld her Lamb willingly stretched out upon the Wood of the C
 
 *Canon, the work of Joseph:*[^43]
 
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 
 The cleaving rod cleaved the deep that was not cleaved, and the sun beheld land which it had not seen; the water drowned the cruel enemy, and Israel traversed the impassable deep; and the song was chanted: Let us sing unto the Lord, for gloriously has He been glorified!
 
@@ -365,7 +365,7 @@ Those who foolishly and irrationally fell sick with heresy, minding one will in 
 He Who is invisible according to divine nature was seen as an Infant from thee, having become Man, bearing in truth dual wills and operations in one Hypostasis; entreat Him, O all-immaculate one, to save all of us who sing of thee with love.
 
 === LEAF p70 === (Fol. 34v)
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Plant Thy fear, O Lord, in the hearts of Thy servants, and be Thou an establishment unto us who in truth call upon Thee!
 
@@ -393,7 +393,7 @@ After God I flee unto thy divine protection, lowly as I am, and falling down I p
 
 She who in the last times bore Thee in the flesh, Who wast begotten of the unoriginate Father, seeing Thee hanging upon the Cross, O Christ, cried: "Woe is me, my most beloved Jesus! How art Thou, Who art glorified as God by angels, now willingly crucified by lawless men, O Son? I hymn Thee, O Long-suffering One!"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Thou didst mount upon horses, Thine Apostles, O Lord, and didst take their reins in Thy hands; and Thy riding became salvation unto those who faithfully sing: Glory to Thy power, O Lord!
 

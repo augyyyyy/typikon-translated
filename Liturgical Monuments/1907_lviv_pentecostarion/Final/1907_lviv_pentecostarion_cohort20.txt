@@ -217,11 +217,11 @@ Behold, the prophecy of Isaiah is fulfilled: for a Virgin hast thou given birth,
 
 *On the Bodily Burial of the Lord God and our Savior Jesus Christ, and on the Lamentation of the Most Holy Theotokos.*
 
-*The work of Symeon the Logothete, with the Heirmos to 6.*
+*The work of Symeon the Logothete, with the Irmos to 6.*
 
 *Tone 6:*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 He Who in ancient times concealed the pursuer and tyrant with the billows of the sea, the children of the saved have hidden beneath the earth: but let us, as the maidens, sing unto the Lord: for He hath been gloriously glorified!
 
@@ -245,7 +245,7 @@ The Mother, desiring secretly to approach the secret disciple Joseph, and weepin
 
 Approach Pilate, doubt not in hope, ask for the most pure Body of Christ God; and having taken It down from the Tree, hide It in thy tomb, lest the unmerciful pierce His Side again.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thee Who didst hang the whole earth unsupported upon the waters, creation beholding hanging upon the Place of the Skull was seized with great trembling, crying aloud: None is holy save Thee, O Lord!
 
@@ -265,6 +265,6 @@ Joseph, when he beheld Thy weeping Mother, O my Christ, hearing her words of gri
 
 Looking with favor upon Thy greatness, Pilate grants Thy divine Body: and Joseph, having taken It down from the Tree with Nicodemus, laid It in the earth, and the earth trembled, and hades surrendered the dead with haste.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Foreseeing Thy divine emptying upon the Cross, Habakkuk cried out in terror: Thou hast cut short the power of the mighty, O Good One, joining Thyself unto them that were in hades, as the Almighty!

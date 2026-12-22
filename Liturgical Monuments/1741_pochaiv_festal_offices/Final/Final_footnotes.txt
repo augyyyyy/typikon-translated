@@ -7,7 +7,7 @@
 [^7]: 18th-century Polish manuscript provenance inscription indicating the book's contents and origin: *"This is the Book of Services... issued [by the authority of] the Synod of Zamość..."*
 [^8]: Feast of the Most Holy Mystery of the Eucharist (Corpus Christi / *Боже Тѣло*), observed on the Thursday following All Saints Sunday (the octave of Pentecost) in the Ruthenian liturgical calendar, as mandated by the Synod of Zamość.
 [^9]: The festal hymnography for Corpus Christi was newly composed for the Ruthenian Church in the 18th century, drawing upon the Latin office of St. Thomas Aquinas while adapting it to Byzantine hymnographic meters and the Eight Tones.
-[^10]: The hymnography of the festal canon for the Most Holy Mystery of the Eucharist was composed following the Nine Odes structure of Byzantine hymnody, using the Heirmoi of Tone 2 from the Octoechos with the Katavasia of the Theotokos ("I shall open my mouth").
+[^10]: The hymnography of the festal canon for the Most Holy Mystery of the Eucharist was composed following the Nine Odes structure of Byzantine hymnody, using the Irmoi of Tone 2 from the Octoechos with the Katavasia of the Theotokos ("I shall open my mouth").
 [^11]: Folio 5r (physical leaf p8 of the codex).
 [^12]: The festal pericope from 1 Corinthians 11 is the classic Pauline account of the institution of the Holy Eucharist at the Mystical Supper, read at the Divine Liturgy on Holy Thursday and on the Feast of Corpus Christi.
 [^13]: The evening service on the day of the feast continues the festal cycle of Corpus Christi, featuring newly composed idiomela celebrating Christ as the High Priest after the order of Melchizedek (Hebrews 7:17; Psalm 109:4).
@@ -33,7 +33,7 @@
 [^32]: The festal Matins Gospel for the Compassion of the Mother of God is the Johannine account of the Mother of God at the foot of the Cross (John 19:25–27).
 [^33]: Sessional hymn alluding to Psalm 82:17 (LXX: "Fill their faces with dishonor; and they shall seek Thy Name, O Lord").
 [^34]: The Ikos of the festal canon of the Compassion of the Most Holy Theotokos directly incorporates the dramatic poetic dialogue from the ancient Kontakion of St. Romanos the Melodist (*On Mary at the Cross*), drawing a striking contrast between Christ's first miracle at Cana in Galilee (turning water into wine) and His swift course to the Cross.
-[^35]: Ode 9 concludes the body of the festal canon with double heirmoi and refrains, anticipating the concluding Exapostilarion (*Свѣтиленъ*), Praises, and Divine Liturgy of the Compassion of the Mother of God.
+[^35]: Ode 9 concludes the body of the festal canon with double irmoi and refrains, anticipating the concluding Exapostilarion (*Свѣтиленъ*), Praises, and Divine Liturgy of the Compassion of the Mother of God.
 
 [^36]: Folio 14r (physical leaf p16 of the codex), containing the festal Troparion of the Compassion of the Most Holy Theotokos (*Со оученико́мъ Дѣ́вственникомъ* / *With the virgin disciple*).
 [^37]: Judith 13:17–20 (LXX / Ruthenian Vulgate), appointed as the solemn Festal Epistle Reading (*Вмѣсто Апостола*) for the Feast of the Compassion of the Most Holy Theotokos, typologically applying Judith's deliverance of Bethulia to the Virgin Mother crushing the power of the adversary.

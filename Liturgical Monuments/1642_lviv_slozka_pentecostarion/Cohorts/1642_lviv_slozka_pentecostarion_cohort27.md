@@ -21,22 +21,22 @@ Joseph asked...
 ...Joseph asked for the Body of Jesus, and laid It in his new tomb; for it was fitting for Him to go forth from the tomb as from a bridal chamber: O Thou Who hast shattered the dominion of death, and opened the gates of Paradise unto men, glory to Thee!  
 *Then: It is good to give praise [LXX Ps. 91:2]: Trisagion: Dismissal Troparion: First Hour. And the Dismissal.*  
 *On the Same Saturday: At the Beatitudes, a Four-Ode Canon (Tetraodion)*  
-*Tone 2. Ode 6. Heirmos: From the depths of sins...*  
+*Tone 2. Ode 6. Irmos: From the depths of sins...*  
 *Troparion:* The Myrrh-bearing women reached Thy tomb weeping, and the Angel announced joy unto them, crying aloud: Christ is risen, proclaim it unto the world!  
 *Troparion:* At Thy betrayal the sun concealed its radiance; but Israel recognized not Thee, the God and Creator, Who willingly laid down Thy life for all.  
 *Troparion:* Let all creation rejoice, for Christ is risen from the tomb, having despoiled all the treasure-houses of hades; and let it celebrate the common feast of gladness! *Theotokion:*  
 *Theotokion:* Though thou hast borne an Infant, yet didst thou remain a Virgin, even as thou wast before childbearing, O pure Virgin Theotokos; for He Who was born renewed nature as God!  
-*Ode 7. Heirmos: The furnace of old bubbling up...*  
+*Ode 7. Irmos: The furnace of old bubbling up...*  
 *Troparion:* The senseless people of the Jewish assembly, in place of the good deeds which Thou didst bestow upon them, nailed Thee to the Cross, O Christ.  
 *Troparion:* A fountain of mercy didst Thou place Thyself for all, that having loosed the cause of the debt of death, we might hymn Thee, O Lover of mankind.  
 *Troparion:* By Thy three-day death and life-bearing burial, Thou hast granted eternal life unto those in the tombs, who faithfully hymn Thee, O Savior. *Theotokion:*  
 *Theotokion:* Unto thee alone, the mediatress of joy, befitts the "Rejoice!" from the Angel, which we the faithful cry unto thee: O Virgin, all-immaculate Maiden!  
-*Ode 8. Heirmos: The furnace of the children was dismayed...*  
+*Ode 8. Irmos: The furnace of the children was dismayed...*  
 *Troparion:* The godless decree was abolished, and the seals became an illusion unto the Jews: He that was buried arose, striking awe into all; for God willingly desires to suffer, but by His own will orders all things as He wills; therefore as Lord we hymn Him unceasingly, and pre-exalt Him unto the ages!  
 *Troparion:* Go, he said unto the women, with countenance like lightning: Christ is risen; proclaim henceforth His Resurrection unto the world therein, and weep not, for it is not a time for tears; for death no longer reigns, hades no longer domineers, the sin of gluttony shall no longer conquer!  
 *Troparion:* Hidden, O Master Christ, is our life in Thee, Who didst suffer in the flesh and arise from among the dead, O Word, and Who livest ever; in Whom we Christians hope to have part at Thy fearful Second Coming, faithfully and worthily hymning Thy divine passions and Thy Resurrection from among the dead. *Theotokion:*  
 *Theotokion:* Our Fore-mother received through thee release from the ancient condemnation; for no longer in sorrow doth she bear children, because thou, O Birthgiver of God, hast borne Christ: therefore worthily do we bless thee, hymning Him that is truly born without seed, and pre-exalting Him unto the ages!  
-*Ode 9. Heirmos: Thou hast magnified, O Christ...*  
+*Ode 9. Irmos: Thou hast magnified, O Christ...*  
 *Troparion:* Hear the voice of thy Bridegroom, O Church, cries the divine David: for unto thee from His ribs was granted water...  
 
 === LEAF p263 ===
@@ -128,8 +128,8 @@ Blessed are they that fear the Lord, that walk in the paths of His commandments;
 Be glad around thy table, beholding thy sons, O chief Shepherd, bearing children of good deeds!  
 Unto the Holy Spirit belongs all wealth of glory, from Whom grace and life come unto every creature; for He is hymned together with the Father and with the Word!  
 *Then the Prokeimenon, Psalm 95 [LXX Ps. 95:10], Tone 3: Say among the nations that the Lord is King, for He hath established the world, which shall not be moved. Verse: Sing unto the Lord a new song, sing unto the Lord, all the earth [LXX Ps. 95:1]. Let every breath. Gospel from Luke, pericope 115 [Luke 24:12-35]. Having beheld the Resurrection of Christ. Then: Having beheld the Resurrection of Christ, thrice. After Psalm 50, the rest as usual.*  
-*Then the Canon of Pascha with its Theotokia, on 8, written on the Sunday of the Holy Myrrh-bearing Women (see fol. 232);[^603] and of the Paralytic, on 6. And at the end, the Heirmos of the present Canon, again as in the Greek editions, and in certain Slavonic ones. Katavasia: "Resurrection Day": both choirs together.*  
-*Canon, Tone 3. Ode 1. Heirmos: Marvelous art Thou, Who workest glorious wonders, Thou art God, Who didst dry up the deep, and drown the armed force, and save the people who sing unto Thee as our Redeemer God, for He is glorified!*  
+*Then the Canon of Pascha with its Theotokia, on 8, written on the Sunday of the Holy Myrrh-bearing Women (see fol. 232);[^603] and of the Paralytic, on 6. And at the end, the Irmos of the present Canon, again as in the Greek editions, and in certain Slavonic ones. Katavasia: "Resurrection Day": both choirs together.*  
+*Canon, Tone 3. Ode 1. Irmos: Marvelous art Thou, Who workest glorious wonders, Thou art God, Who didst dry up the deep, and drown the armed force, and save the people who sing unto Thee as our Redeemer God, for He is glorified!*  
 *Troparion:* Performing signs, working wonders, O only King, Thou didst willingly endure crucifixion as compassionate, and by death hast Thou made us alive!  
 *Troparion:* In Thy rising, O people, let us faithfully celebrate today: hades was despoiled, and with haste gave up the prisoners whom it held, who hymn the majesty of God!  
 *Troparion:* By divine power, O Word of God Christ, having of old strengthened the Paralytic and commanded him to take up his bed, heal my soul, grievously sick for a long time!  
@@ -140,7 +140,7 @@ Unto the Holy Spirit belongs all wealth of glory, from Whom grace and life come 
 *Troparion:* In three Persons, yet one essence, do we unceasingly hymn the unoriginate God with the bodiless hosts, glorifying the Father and the Spirit, Who possess an undivided kingdom and dominion!  
 *Theotokion:*  
 *Troparion:* Deliver thy city always, O all-pure one, which faithfully confesses thee, from barbarian captivity, civil war, the sword, and all other threats!  
-*Katavasia: Resurrection Day. Ode 3. Heirmos: My barren and childless soul, acquire fruitful praise, and rejoicing cry aloud: My heart is established, there is none holy, and there is none righteous beside Thee, O Lord!*  
+*Katavasia: Resurrection Day. Ode 3. Irmos: My barren and childless soul, acquire fruitful praise, and rejoicing cry aloud: My heart is established, there is none holy, and there is none righteous beside Thee, O Lord!*  
 
 === LEAF p268 ===
 *Troparion:* Beholding Thee of old hanging upon the Tree, O Word, the sun hid its light, and all the earth shook, and the dead arose when Thou becamest dead, O Almighty One!  
@@ -155,7 +155,7 @@ Unto the Holy Spirit belongs all wealth of glory, from Whom grace and life come 
 *Katavasia: Come, let us drink a new drink. Kontakion of Pascha: Though Thou didst descend into the grave; and the Ikos. In the Greek Typikon these are not appointed here, but later.[^604]*  
 *Sessional Hymn, Tone 3:*  
 Thy voice alone strengthened the Paralytic, as the cosmic Word Who appeared on earth for our sake alone out of compassion: therefore carrying his bed he walked by, even though the Scribes, seized with the envy of malice, endured not to behold what was done, paralyzing their souls! *Glory... Both now... Theotokion: "At the beauty of thy virginity" (see fol. 162).[^605]*  
-*Ode 4. Heirmos: Habakkuk foresaw the overshadowing mountain, even thy most pure womb, O pure one: therefore he cried: God shall come from Theman, and the Holy One from the mountain of the overshadowing forest!*  
+*Ode 4. Irmos: Habakkuk foresaw the overshadowing mountain, even thy most pure womb, O pure one: therefore he cried: God shall come from Theman, and the Holy One from the mountain of the overshadowing forest!*  
 *Troparion:* The Jewish assembly, inflamed with envy, crucified Thee upon the Tree, O Lord; and having abolished the sentence of death, as the Mighty One Thou didst arise, raising the world together with Thyself!  
 *Troparion:* O women with myrrh, why seek ye the unemptied Myrrh? He is risen, said the one clothed in white garments unto the Myrrh-bearing women, after Whom the world was filled with spiritual fragrance!  
 *Troparion:* Bearing the form of a servant, out of great compassion Thou didst come walking, and didst make whole him that lay in infirmity for many years, commanding him also to carry his bed!  
@@ -166,7 +166,7 @@ Thy voice alone strengthened the Paralytic, as the cosmic Word Who appeared on e
 *Troparion:* United in essence and divided in Persons is the Holy Trinity: the Father unoriginate, the Son co-eternal, and the Holy and one almighty Spirit!  
 *Theotokion:*  
 *Troparion:* How thou sucklest is concealed: how didst thou bear an Infant older than Adam? How dost thou carry upon thine arms the Son Who sits upon the shoulders of the Cherubim? Even as He knows, Who hath joined Himself unto all!  
-*Ode 5. Heirmos: With Thy light that knows no evening, O Christ, enlighten my humble soul, and guide me in Thy fear; for Thy commandments are light!*  
+*Ode 5. Irmos: With Thy light that knows no evening, O Christ, enlighten my humble soul, and guide me in Thy fear; for Thy commandments are light!*  
 *Troparion:* Lifted up upon the Tree of the Cross, and having raised up the whole world, and being among the dead, O God, Thou didst raise up the dead of the ages!  
 
 === LEAF p269 ===
@@ -179,7 +179,7 @@ Thy voice alone strengthened the Paralytic, as the cosmic Word Who appeared on e
 *Troparion:* Equally revered Tri-hypostatic Unity, faithfully divided indeed in hypostases, yet united in essence: Father, Son, and divine Spirit! *Both now:*  
 *Theotokion:*  
 *Troparion:* Thy seedless childbearing, O pure one, Thine incomprehensible birthgiving do we hymn, blessing thee as Mother of the Creator of all and our Lady!  
-*Katavasia: Rising early at dawn. Ode 6. Heirmos: The deep of passions hath risen against me, and the tempest of contrary winds: but anticipate me Thou, O Savior, and save me, even as Thou didst save the Prophet from the beast!*  
+*Katavasia: Rising early at dawn. Ode 6. Irmos: The deep of passions hath risen against me, and the tempest of contrary winds: but anticipate me Thou, O Savior, and save me, even as Thou didst save the Prophet from the beast!*  
 *Troparion:* Willingly lifted up upon the Tree, Thou wast laid as dead in the tomb, and together didst make alive the dead in hades, O Christ, arisen by divine power!  
 *Troparion:* Hades, meeting Thee below, O Compassionate One, was embittered, swiftly giving up the bound who hymn Thy fearful Resurrection, O Savior, in unceasing voices!  
 *Troparion:* The divine disciples, beholding Christ the Life of all arisen from the tomb, with great love and upright spirit, and spiritual gladness, bowed down before Him!  
@@ -204,7 +204,7 @@ O Jesus God, Who holdest the ends of the earth in the hollow of Thy hand, Who ar
 
 === LEAF p270 ===
 ...which Solomon built, which also was called the Sheep Pool; for in the washing-place they washed the entrails of the sheep slaughtered for sacrifice, or because the first one entering therein when the water was troubled once a year by an Angel appeared whole. There He finds a man thirty-eight years in infirmity, and being at a loss who might cast him into the water as he lay; from whom also we are instructed how good a thing is waiting and patience, and that because Baptism was to be given for the cleansing of every sin, God provided in the Old Covenant that good should be wrought through miracles, so that when the former should come, it might be easily received. Unto this Paralytic therefore Jesus comes, in some such manner also for my sake, and questions him; and he sets forth his lack of anyone to assist him; and Christ, knowing how to cleanse and heal him of his disease, says: "Take up thy bed and walk." And straightway he appears whole, and taking his bed upon his shoulders, that the deed might not seem an apparition, he carried it to his house. But it being the Sabbath, he was forbidden by the Jews to walk; yet he set forth Him that healed him, as having said to walk on the Sabbath, not knowing Who He was; for Jesus, it is said, had turned aside and hidden Himself, a multitude being gathered there. Afterward Jesus found him in the temple, and says unto him: "Behold, thou art made whole; sin no more, lest a worse thing come unto thee." Now some have said that Christ said this—speaking unjustly—because that man was later to give Jesus a blow when He stood before the high priest Caiaphas, and thereby to inherit a worse trial than paralysis in eternal fire, not to be tormented for thirty-eight years only, but everlastingly. But rather did Christ show that the disease of paralysis had befallen him because of sins. Not every disease however is from sins, but also from natural infirmity, and from overeating, and senseless carelessness, and many other causes it comes. Having understood therefore that it was Jesus Who had made that man whole, the holy Paralytic made it known unto the Jews. And they, being moved to wrath, sought to slay Christ because He broke the Sabbath; but He said many things unto them, proving that it is lawful to do good even on the Sabbath, and that He Himself is the One Who commanded to keep the Sabbath, that He is equal to the Father, and even as the Father still works, so also doth He. Be it known also that this Paralytic is different from the one in Matthew; for the latter took place in a house, with men serving him, and hearing "Thy sins are forgiven thee"; but this one took place in the Porch, having no man, even as the holy Gospel says, and taking up his bed, even as the other. Now it is celebrated at this time because this also occurred during Pentecost, even as the events of the Samaritan Woman and the Blind Man; for Thomas and the Myrrh-bearers we celebrate in confirmation of Christ's Resurrection from among the dead; and the rest until the Ascension because these things took place at the time of the Hebrew Pentecost, which occurred among the Jews at various times, and as John thus briefly recorded them. Through Thine ineffable compassion, O Christ our God, have mercy on us: Now and ever and unto ages of ages. Amen.  
-*Ode 7. Heirmos: He Who bedewed the flame in the furnace and saved the children unburnt: Blessed art Thou unto the ages, O Lord God of our fathers!*  
+*Ode 7. Irmos: He Who bedewed the flame in the furnace and saved the children unburnt: Blessed art Thou unto the ages, O Lord God of our fathers!*  
 *Troparion:* Beholding Thee stretched upon the Tree, the sun hid its light, unable to shine upon the world when Thou, O King of all, didst willingly set for the enlightenment of all the nations!  
 *Troparion:* Thou didst empty the tombs and take hades captive by Thine all-powerful might; therefore do we hymn Thy precious and divine Resurrection, O Christ!  
 *Troparion:* Why seek ye the Living as dead? He is arisen, He is not in the tomb! cried of old the divine Angel, shining with radiance unto the Myrrh-bearing women.  

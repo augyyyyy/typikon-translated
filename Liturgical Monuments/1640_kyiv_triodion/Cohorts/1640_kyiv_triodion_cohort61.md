@@ -8,7 +8,7 @@
 *Theotokion:*
 *Theotokion:* O thou who alone didst give birth to the hypostatic Wisdom of God: make me wise by thy prayers to escape the counsels, snares, and wiles of the crafty one, O Bride unwedded, Virgin Theotokos, firm refuge of the faithful!
 
-*Another Heirmos: "Without seed was the conception" (Безсѣ́менно Рождество̀):*[^1613]
+*Another Irmos: "Without seed was the conception" (Безсѣ́менно Рождество̀):*[^1613]
 *Troparion:* The precious Cross, which the Angelic hosts embrace, we also, bowing down, do magnify!
 
 *Troparion:* The all-precious Tree, whereby we who were formerly dead have partaken of life, the Cross of the Savior, do we magnify!
@@ -22,7 +22,7 @@
 *Troparion:* Having vouchsafed us to behold thee and to bow down before thee, grant us to pass through the remainder of the Passion,[^1614] O Cross of Christ!
 
 === LEAF p602 ===
-*Heirmos:* Without seed was thy birth-giving, O pure Theotokos, of Christ our God; with unceasing hymns we magnify thee!
+*Irmos:* Without seed was thy birth-giving, O pure Theotokos, of Christ our God; with unceasing hymns we magnify thee!
 
 *Then: "It is truly meet:" The Photagogicon, Tone 4.*
 
@@ -99,7 +99,7 @@ but a deceitful man kindles lies. In the fear of the Lord is strong confidence, 
 
 *THE FOUR-ODE CANON, BY KYR JOSEPH. TONE 4.*
 *The Acrostic is thus: "A Song unto the Martyrs."*[^1638]
-*Ode 6, Tone 4. Heirmos: "In the surge of the sea of life" (Въ пꙋчи́нѣ жите́йстѣй):*[^1639]
+*Ode 6, Tone 4. Irmos: "In the surge of the sea of life" (Въ пꙋчи́нѣ жите́йстѣй):*[^1639]
 *For the Martyrs:*
 *Troparion:* Ye passed beyond the bounds of the flesh, O Passion-bearers, by much endurance, having endured torments and afflictions; therefore do ye lighten every disease and affliction of those that praise you!
 
@@ -114,7 +114,7 @@ but a deceitful man kindles lies. In the fear of the Lord is strong confidence, 
 *Theotokion:*
 *Theotokion:* God the Word of God, Who desires to bring man to life, is incarnate of thee, O pure one, and is seen as earthly; unceasingly pray Him that we may find mercy at the time of the answer!
 
-*Another Canon, by Kyr Theodore. Tone 4, Ode 6. Heirmos: "Tossed by the tempest of sins" (Согрѣше́нїй бꙋ́рею):*[^1640]
+*Another Canon, by Kyr Theodore. Tone 4, Ode 6. Irmos: "Tossed by the tempest of sins" (Согрѣше́нїй бꙋ́рею):*[^1640]
 *For the Martyrs:*
 *Troparion:* Having beheld the triumph of the Martyrs, let us be enlightened by deeds, and let us cry out with divinely inspired hymns: "Ye are truly the dayspring upon earth, O Martyrs of Christ!"
 
@@ -135,12 +135,12 @@ but a deceitful man kindles lies. In the fear of the Lord is strong confidence, 
 *For the Departed:*
 *Troparion:* O Thou Who didst fashion me from the earth, and didst give me life, and didst say unto me that I should return again unto the earth: grant rest unto Thy servants whom Thou hast taken, and deliver them from the corruption of death, O Lord!
 
-*Heirmos: "Tossed by the tempest of sins" (Согрѣше́нїй бꙋ́рею):*
+*Irmos: "Tossed by the tempest of sins" (Согрѣше́нїй бꙋ́рею):*
 Tossed by the tempest of transgressions, as in the belly of the sea monster I am held fast; with the Prophet I cry unto Thee: Bring up my life from corruption, O Lord, and have mercy on me!
 
 *Kontakion of the Temple.*
 
-*Ode 7, Tone 4. Heirmos: "When the golden image was worshipped" (Ѻ҆́бразꙋ зла́томꙋ):*[^1643]
+*Ode 7, Tone 4. Irmos: "When the golden image was worshipped" (Ѻ҆́бразꙋ зла́томꙋ):*[^1643]
 *For the Martyrs:*
 *Troparion:* Having clothed yourselves in divine incorruption by the stripping off of corruptible flesh, O Passion-bearers, ye now stand radiant before Him Who for our sake received flesh from an incorrupt woman; therefore clothe me in a pure garment, who have been stripped bare by malice!
 
@@ -152,7 +152,7 @@ Tossed by the tempest of transgressions, as in the belly of the sea monster I am
 *Theotokion:*
 *Theotokion:* Thee alone, the good one, do we pray, O Virgin: bless us who are afflicted, and diligently pray Christ, Who is good by nature, that we may complete the time of abstinence doing good deeds, as we sing unto Him: Blessed art Thou, O God of our fathers!
 
-*Another Canon, by Kyr Theodore. Ode 7, Tone 4. Heirmos: "Thou Who didst speak on the Mountain" (Гла́сый на Горѣ̀):*[^1644]
+*Another Canon, by Kyr Theodore. Ode 7, Tone 4. Irmos: "Thou Who didst speak on the Mountain" (Гла́сый на Горѣ̀):*[^1644]
 *For the Martyrs:*
 *Troparion:* Thou Who hast magnified all Thy saints, having made them marvelous with signs in the world: blessed art Thou unto the ages, O Lord God of our fathers!
 
@@ -172,10 +172,10 @@ Tossed by the tempest of transgressions, as in the belly of the sea monster I am
 *For the Departed:*
 *Troparion:* Rank the souls of those whom Thou hast taken with the righteous, O compassionate and merciful One; and unto those that have sinned, grant forgiveness, O God!
 
-*Heirmos: "Thou Who didst speak on the Mountain" (Гла́вый на Горѣ̀):*[^1648]
+*Irmos: "Thou Who didst speak on the Mountain" (Гла́вый на Горѣ̀):*[^1648]
 Thou Who didst speak on the Mountain with Moses, and didst show forth the bush as a type of the Virgin: blessed art Thou unto the ages, O Lord God of our fathers!
 
-*Ode 8, Tone 4. Heirmos: "In the flaming fire" (Въ ѻ҆́гни пла́меннѣ):*[^1649]
+*Ode 8, Tone 4. Irmos: "In the flaming fire" (Въ ѻ҆́гни пла́меннѣ):*[^1649]
 *For the Martyrs:*
 *Troparion:* O renowned Passion-bearers of Christ, and honored in God: from great transgressions and from the torments yonder, deliver all of us who celebrate your memory, by your great prayers unto Him!
 

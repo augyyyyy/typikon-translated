@@ -23,7 +23,7 @@ The multitudes of monastics in thy memory, O venerable one, having formed a choi
 *Troparion, Tone 1:*
 O venerable and wonderworking father Prokhor, who in famine didst feed the hungry with bread from weeds, and with salt from ashes: feed us also with spiritual food, praying unto Christ God for our souls.
 
-*Canon, Tone 8. Ode 1. Heirmos:*[^129]
+*Canon, Tone 8. Ode 1. Irmos:*[^129]
 He who threw down the chariot-driving Pharaoh, the wonderworking staff of Moses of old, striking crosswise and dividing the sea, saved Israel a fugitive, walking on foot, chanting a song unto God.
 
 *Service to the Venerable Father*
@@ -40,7 +40,7 @@ Taking upon thyself the good yoke of abstinence, thou didst acquire the hard lif
 *Both now: Theotokion:*
 Unto us that walk in the broad way and flow by pleasure into the abyss of hades, guide us, O Mother of God, unto the narrow way leading unto the blessed life: that with thy chosen servants on this present day we may fall down before thee, sending forth supplications.
 
-*Ode 3. Heirmos:*[^130]
+*Ode 3. Irmos:*[^130]
 Thou Who in the beginning didst establish the heavens with understanding, and founded the earth upon the waters, establish me, O Christ, upon the rock of Thy commandments: for there is none holy beside Thee, O only Lover of mankind.
 
 *Troparia:*
@@ -63,7 +63,7 @@ Emulating the great fathers, extreme fasting thou didst earnestly desire: for be
 *Glory, both now: Theotokion:*
 With choirs of them that bless thee, the human race, and having surpassed every creature with glory, in hymns we honor thy seedless conception and thine ineffable childbirth, O Mary, pure Virgin Mother.
 
-*Ode 4. Heirmos:*[^131]
+*Ode 4. Irmos:*[^131]
 Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing, Who didst not leave the bosom of the Father, and didst visit our poverty: therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
 *Troparia:*
@@ -81,7 +81,7 @@ Who that flees unto thee departs from thee confounded, O pure Virgin! Or who tha
 
 *Service to the Venerable Father*
 
-*Ode 5. Heirmos:*[^132]
+*Ode 5. Irmos:*[^132]
 Why hast Thou cast me off from Thy countenance, O unwaning Light, and a strange darkness has covered me, the wretched one? But convert me, and direct my ways unto the light of Thy commandments, I pray.
 
 *Troparia:*
@@ -97,7 +97,7 @@ Many that hate us, enemies have risen up against us, striving to deprive us of s
 *Both now: Theotokion:*
 The adversary enemy, envying thy flock, continually stirs up war against us; but do thou, O all-pure one, as the Mother of the mighty King, turn him back, and direct our ways unto the commandments of the Lord, as our intercessor.
 
-*Ode 6. Heirmos:*[^133]
+*Ode 6. Irmos:*[^133]
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depths of evils, I pray: for unto Thee have I cried, and give ear unto me, O God of my salvation.
 
 *Troparia:*
@@ -118,7 +118,7 @@ Having mortified thy flesh with extreme abstinence, O father, being deprived of 
 
 *To Prokhor the Wonderworker of the Caves*
 
-*Ode 7. Heirmos:*[^134]
+*Ode 7. Irmos:*[^134]
 The fire was ashamed before the condescension of God in Babylon of old; therefore the children, dancing in the furnace with joyful step, as in a meadow, sang: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -134,7 +134,7 @@ Having lived in holiness and directed thy life, thou didst attain unto a blessed
 *Both now: Theotokion:*
 I have not emulated them that lived in holiness, but in slothfulness have spent my life, unto the end approaching the end, unto whom dost thou flee, O my soul? Having only the Mother of God as hope, cry aloud: O Full of grace, help, and deliver me from eternal condemnation.
 
-*Ode 8. Heirmos:*[^135]
+*Ode 8. Irmos:*[^135]
 The Chaldean tyrant furiously kindled sevenfold the furnace for them that honored God; but seeing them saved by a higher power, he cried aloud unto the Creator and Deliverer: Ye youths, bless; ye priests, sing; ye people, supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -150,7 +150,7 @@ Thy sorrowless departure unto the heavenly habitations filled all with joyful we
 *Both now: Theotokion:*
 Thou that didst bear the Joy of all the venerable, eternal joy, by thine intercession vouchsafe me, O Mother of God, and vouchsafe me to glorify thy loving-kindness unto ages.
 
-*Ode 9. Heirmos:*[^136]
+*Ode 9. Irmos:*[^136]
 Heaven was struck with awe at this, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the ranks of angels and men magnify thee, O Mother of God.
 
 *Troparia:*
@@ -208,7 +208,7 @@ Desiring to enjoy the radiance of the saints, thou didst settle in a dark cave, 
 
 *Glory, both now: Theotokion.*
 
-*Canon to the Venerable, Tone 4. Ode 1. Heirmos:*[^141]
+*Canon to the Venerable, Tone 4. Ode 1. Irmos:*[^141]
 O Thou Who wast born of the Virgin, drown, I pray Thee, the three parts of my soul in the depth of dispassion, even as Thou didst drown the mighty captains; that unto Thee, as upon a timbrel, in the mortification of the body I may sing a song of victory.
 
 *Troparia:*
@@ -226,7 +226,7 @@ Thou didst distribute thy possessions unto the poor, O blessed one, and didst no
 *Both now: Theotokion:*
 Burdened with the yoke of sin, unto thee I come, O Mother of God, praying: take away my passionate torment, that at least from now on I may correct myself through repentance, and bring unto thee, O Lady, my fervent prayers, a contrite hymn.
 
-*Ode 3. Heirmos:*[^142]
+*Ode 3. Irmos:*[^142]
 From on high Thou didst come down willingly upon the earth, O Thou Who art above every principality, and hast exalted the humble human nature, which was from the lowest hell: for there is none holy save Thee, O Lover of mankind.
 
 *Troparia:*
@@ -250,7 +250,7 @@ Mortifying thy flesh by abstinence, thou didst neglect corruptible food, but sat
 *Glory, both now: Theotokion:*
 Darkened by the sleep of slothfulness, my soul I stretch out unto thee, O pure one: by thy vigilant prayer and measureless goodness raise me up unto hymnody, and grant me help as I am in battle.
 
-*Ode 4. Heirmos:*[^144]
+*Ode 4. Irmos:*[^144]
 For the sake of the love of Thine image, O Compassionate One, Thou didst stand upon Thy Cross, and the nations melted away: for Thou, O Lover of mankind, art my strength and my praise.
 
 *Troparia:*
@@ -266,7 +266,7 @@ Having my mind darkened with passions, I am held fast by many sins; but unto the
 
 *Service to the Venerable Father*
 
-*Ode 5. Heirmos:*[^145]
+*Ode 5. Irmos:*[^145]
 Shine forth upon me, O Lord, the light of Thy commandments, for unto Thee my spirit wakes early, and sings of Thee: for Thou art our God, and unto Thee do I flee, O King of peace.
 
 *Troparia:*
@@ -282,7 +282,7 @@ Seeing thee wounded by the enemy, speechless, only barely breathing, the venerab
 *Both now: Theotokion:*
 Having my heart wounded by the darkness of demonic assaults, unto thee I pray, O Lady: apply to it the good plaster of mercy, and save my darkened soul from falling; for thee alone do I have as a speedy visitation, O Queen of light.
 
-*Ode 6. Heirmos:*[^146]
+*Ode 6. Irmos:*[^146]
 Submerged by the tempest of sin, as though held fast in the whale's belly, in holiness I call aloud unto Thee: Lead up my life from corruption, O Lord, and save me.
 
 *Troparia:*
@@ -303,7 +303,7 @@ Glory to thee, O Mother of God, refuge of the faithful: for through thee the fal
 *Kontakion, Tone 5:*
 Having overthrown the enemy's deception, and shone brightly in fasting, come, ye faithful, let us praise victorious Isaac, who passed through temptations like gold, and enlightens the hearts of them that faithfully run unto him, praying unceasingly unto the Lord for our souls.
 
-*Ode 7. Heirmos:*[^147]
+*Ode 7. Irmos:*[^147]
 Deliver us not up unto the end for Thy name's sake, and break not Thy covenant, and take not Thy mercy away from us, O Lord, God of our fathers, supremely praised unto the ages.
 
 *Troparia:*
@@ -322,7 +322,7 @@ Double grace before natural deception thou didst again attain, O father, which t
 
 ...Darkened by holy folly through demonic delusions, and not having kept the commandments of my Lord, I transgress; but do thou, O pure Mother, grant me understanding, that I may perceive the right path, and having escaped the hand of Belial who hunts me, I may praise thee unto ages.
 
-*Ode 8. Heirmos:*[^148]
+*Ode 8. Irmos:*[^148]
 Unto Him Who was nailed in the flesh upon the Cross, and showed us a weapon unto salvation, ye youths, supremely exalt Christ our God unto all ages.
 
 *Troparia:*
@@ -336,7 +336,7 @@ Many times the demons assaulted thee, O father, calling thee their own, because 
 *Both now: Theotokion:*
 Tried by the onslaught of grievous passions, unto thy protection do I flee, O all-immaculate Virgin: for the sake of thy venerable Isaac, cover me, and save me from these assaults, that in orthodox manner I may glorify thee with Christ unto ages.
 
-*Ode 9. Heirmos:*[^149]
+*Ode 9. Irmos:*[^149]
 Thy childbirth was shown forth incorrupt: God came forth from thy side, and appeared upon earth as a bearer of flesh, and dwelt with men; therefore, O Mother of God, we all magnify thee.
 
 *Troparia:*
@@ -385,26 +385,26 @@ Save from perils thy servants, O all-pure Mother of God.
 
 [^127]: Historical feast day of our Venerable Father Prokhor the Wonderworker of the Caves on February 12 (O.S.). In modern general calendars commemorated on February 10 or 12 and on the Synaxis of the Near Caves (September 28).
 [^128]: Podoben model incipit: Slavonic 'Да́лъ є҆сѝ ꙁна́менїе' (Tone 4), canonical Byzantine Greek 'Ἔδωκας σημείωσιν'.
-[^129]: Heirmos of Ode 1: Exodus 15:1–19 (The Song of Moses at the Red Sea).
-[^130]: Heirmos of Ode 3: 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah) and Psalm 103:2 / 135:5–6 (LXX).
-[^131]: Heirmos of Ode 4: Habakkuk 3:1–19 (The Prayer of Habakkuk).
-[^132]: Heirmos of Ode 5: Psalm 42:2 / 87:14; Isaiah 26:9.
-[^133]: Heirmos of Ode 6: Jonah 2:1–10 (The Prayer of Jonah).
-[^134]: Heirmos of Ode 7: Daniel 3:26–56 (The Three Holy Children in the Babylonian Furnace).
-[^135]: Heirmos of Ode 8 (Canon to St. Prokhor): Daniel 3:57–88 (The Song of the Three Holy Children in the Furnace).
-[^136]: Heirmos of Ode 9 (Canon to St. Prokhor): Luke 1:46–55 (The Magnificat).
+[^129]: Irmos of Ode 1: Exodus 15:1–19 (The Song of Moses at the Red Sea).
+[^130]: Irmos of Ode 3: 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah) and Psalm 103:2 / 135:5–6 (LXX).
+[^131]: Irmos of Ode 4: Habakkuk 3:1–19 (The Prayer of Habakkuk).
+[^132]: Irmos of Ode 5: Psalm 42:2 / 87:14; Isaiah 26:9.
+[^133]: Irmos of Ode 6: Jonah 2:1–10 (The Prayer of Jonah).
+[^134]: Irmos of Ode 7: Daniel 3:26–56 (The Three Holy Children in the Babylonian Furnace).
+[^135]: Irmos of Ode 8 (Canon to St. Prokhor): Daniel 3:57–88 (The Song of the Three Holy Children in the Furnace).
+[^136]: Irmos of Ode 9 (Canon to St. Prokhor): Luke 1:46–55 (The Magnificat).
 [^137]: Psalm 149:5 (LXX).
 [^138]: Woodcut engraving of Saint Isaac the Recluse of the Caves (*Прпⷣ: І҆са́кїй Пече́рскїй*), Discourse 36 of the Kyiv-Pechersk Paterikon. A wealthy merchant from Toropets named Chern, he gave away his entire fortune to the poor and monasteries, arrived at the Kyiv Caves, and was tonsured by St. Anthony. Entering into strict reclusion in a narrow cave cell for seven years, he was severely deceived by demons who manifested themselves in radiant glory, falsely proclaiming one of their number to be Christ. Falling down and worshipping the apparition, Isaac was overwhelmed by demonic mockery and dancing, being left comatose and near death. Nursed back to physical and mental health over two years by St. Anthony and St. Theodosius, he subsequently embraced the asceticism of holy folly (*yurodstvo*), endured extreme cold and bodily mortification, and gained complete spiritual mastery over demonic assaults, becoming a wonderworker.
 [^139]: Feast of our Venerable Father Isaac the Recluse of the Caves, commemorated on February 14 (O.S.). In modern general usage commemorated on February 14 and on the Synaxis of the Near Caves (September 28).
 [^140]: Podoben model incipit: Slavonic 'Ѡ҆ пресла́внагѡ чꙋдесѐ' (Tone 8), canonical Byzantine Greek 'Ὢ τοῦ παραδόξου θαύματος'.
-[^141]: Heirmos of Ode 1 (Canon to St. Isaac): Exodus 15:4, 15:1–19 (The Song of Moses at the Red Sea).
-[^142]: Heirmos of Ode 3 (Canon to St. Isaac): 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah) and Habakkuk 3:3.
+[^141]: Irmos of Ode 1 (Canon to St. Isaac): Exodus 15:4, 15:1–19 (The Song of Moses at the Red Sea).
+[^142]: Irmos of Ode 3 (Canon to St. Isaac): 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah) and Habakkuk 3:3.
 [^143]: Sessional Hymn to St. Isaac, Tone 8.
-[^144]: Heirmos of Ode 4 (Canon to St. Isaac): Habakkuk 3:1–19 (The Prayer of Habakkuk).
-[^145]: Heirmos of Ode 5 (Canon to St. Isaac): Isaiah 26:9.
-[^146]: Heirmos of Ode 6 (Canon to St. Isaac): Jonah 2:1–10.
-[^147]: Heirmos of Ode 7 (Canon to St. Isaac): Daniel 3:34–35, 3:26–56.
-[^148]: Heirmos of Ode 8 (Canon to St. Isaac): Daniel 3:57–88.
-[^149]: Heirmos of Ode 9 (Canon to St. Isaac): Luke 1:46–55.
+[^144]: Irmos of Ode 4 (Canon to St. Isaac): Habakkuk 3:1–19 (The Prayer of Habakkuk).
+[^145]: Irmos of Ode 5 (Canon to St. Isaac): Isaiah 26:9.
+[^146]: Irmos of Ode 6 (Canon to St. Isaac): Jonah 2:1–10.
+[^147]: Irmos of Ode 7 (Canon to St. Isaac): Daniel 3:34–35, 3:26–56.
+[^148]: Irmos of Ode 8 (Canon to St. Isaac): Daniel 3:57–88.
+[^149]: Irmos of Ode 9 (Canon to St. Isaac): Luke 1:46–55.
 [^150]: Psalm 67:36 (Psalm 68:35 LXX).
 [^151]: Woodcut engraving of Saint Eustratius the Venerable-Martyr of the Caves (*Пр: Єѵстратїй Печерскій*), Discourse 29 of the Kyiv-Pechersk Paterikon. A wealthy Kievan who gave away his wealth and took monastic tonsure at the Caves, Eustratius was taken captive during the Polovtsian raid on Kyiv in 1096 and sold into slavery with fifty other Christians to a Jewish merchant in Chersonesus (Korsun). When the master attempted to force the captives to renounce Christ, Eustratius exhorted them to endure starvation rather than apostatize; all fifty captives died of hunger over fourteen days, while Eustratius survived through prayer. Enraged by the loss of his captives and money, the master crucified St. Eustratius on Pascha, mocking him as his ancestors mocked Christ. Pierced through the ribs with a spear from which his soul ascended to heaven in a fiery chariot, his holy relics were cast into the Black Sea, miraculously washed ashore, and translated to the Near Caves of the Lavra.

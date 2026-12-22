@@ -26,7 +26,7 @@ O Lord, Who didst help the meek David to conquer the alien: assist our faithful 
 *Small Vespers as customary.*
 *At Great Vespers, after the Kathisma: At "Lord, I have cried": Stichera: Resurrectional, 3; and of the Cross, 4; and of the Forerunner, 3. Glory: of the Cross. Now and ever: Dogmatic Theotokion of the Tone. Prokeimenon of the day. And the Old Testament Readings of the Forerunner. At the Litiya, Stichera of the Saint of the Temple, and of the Forerunner, 3, which are at the Aposticha and at the Praises. Glory: of the Forerunner. Now and ever: of the Cross: "All creation, seeing Thee." At the Aposticha: Resurrectional. Glory: of the Forerunner: "A divine treasure." Now and ever: of the Cross: "O Lord, Who didst help." At the Blessing of the Loaves: Troparion: "O Theotokos Virgin," twice; and of the Cross, once.*
 
-*At Matins. At "God is the Lord": Troparion: Resurrectional, twice; Glory: of the Forerunner; Now and ever: of the Cross. After the Kathismata: Sessional Hymns: Resurrectional, and their Theotokia; and a reading from the Commentary on the Gospel. The Blameless (Kathisma 17). Hypakoe of the Tone. Polyeleos of the Forerunner, and the Sessional Hymns all once; Glory, and now and ever: Theotokion; and a reading of the Forerunner. Gradual Antiphons of the Tone. Prokeimenon and Resurrection Gospel. "Having beheld the Resurrection of Christ." Psalm 50. Sticheron: "Open unto me the gates of repentance" (see fol. 154).[^1378] Canon: Resurrectional with the Heirmos, on 4; and of the Forerunner on 4; and of the Cross on 6. Katavasia of the Cross, both choirs together: "In divine type of old." After Ode 3: Kontakion of the Forerunner and Ikos, and his Sessional Hymns, 2;*
+*At Matins. At "God is the Lord": Troparion: Resurrectional, twice; Glory: of the Forerunner; Now and ever: of the Cross. After the Kathismata: Sessional Hymns: Resurrectional, and their Theotokia; and a reading from the Commentary on the Gospel. The Blameless (Kathisma 17). Hypakoe of the Tone. Polyeleos of the Forerunner, and the Sessional Hymns all once; Glory, and now and ever: Theotokion; and a reading of the Forerunner. Gradual Antiphons of the Tone. Prokeimenon and Resurrection Gospel. "Having beheld the Resurrection of Christ." Psalm 50. Sticheron: "Open unto me the gates of repentance" (see fol. 154).[^1378] Canon: Resurrectional with the Irmos, on 4; and of the Forerunner on 4; and of the Cross on 6. Katavasia of the Cross, both choirs together: "In divine type of old." After Ode 3: Kontakion of the Forerunner and Ikos, and his Sessional Hymns, 2;*
 
 === LEAF p523 ===
 *Glory, and now and ever: of the Cross: "Today the prophetic word." And a reading of the Forerunner. After Ode 6: Kontakion of the Cross and Ikos. At Ode 9: we sing: "More honorable than the Cherubim."*
@@ -46,7 +46,7 @@ O Lord, Who didst help the meek David to conquer the alien: assist our faithful 
 *At Matins. At "God is the Lord": Troparion: Resurrectional, twice; Glory: of the Cross; Now and ever: of the Feast. After the Kathismata: Sessional Hymns: Resurrectional, with their Theotokia; and a reading from the Commentary on the Gospel.*
 
 === LEAF p524 ===
-*The Blameless (Kathisma 17). Hypakoe of the Tone, and a reading from the Gospel. Polyeleos, and the Sessional Hymns of the Feast all once; Glory, and now and ever: of the Feast, and reading 1. Gradual Antiphons of the Tone. Prokeimenon, and Gospel of the Feast. "Having beheld the Resurrection of Christ." Psalm 50. Sticheron of the Feast. Canon: Resurrectional on 4; and of the Cross on 4; and of the Feast on 6. But if the Canon of the Cross has a Resurrectional Troparion in every Ode, then the Resurrectional Canon of the Tone is omitted; and the Heirmos of the Canon of the Cross is sung twice, and the Resurrectional Troparion twice that is in the Canon of the Cross, and the remaining Troparia of the Cross on 4, and of the Feast on 6. Katavasia of the Feast: Heirmos: "I shall open my mouth," both choirs together. After Ode 3: Kontakion of the Cross, and Ikos, and Sessional Hymn of the Cross; Glory, and now and ever: of the Feast; Reading of the Feast. After Ode 6: Kontakion of the Feast, and Ikos, and the Prologue. At Ode 9: we sing: "More honorable than the Cherubim." Exapostilarion: Resurrectional; Glory: of the Cross; Now and ever: of the Feast. At the Praises: Stichera: Resurrectional, 4; and of the Feast, 5, Tone 1, Podoben: "Joy of the celestial ranks" (Нб҃нымъ чи́нѡмъ); and idiomela, Tone 2: "The mystery hidden from the ages," with their verses: Verse 1: "Proclaim from day to day"; Verse 2: "Sing unto the Lord a new song." Then the verse: "Arise, O Lord my God" (of David); and we sing the idiomelon Sticheron of the day; Glory: the same; Now and ever: "Most blessed art thou." Great Doxology. And the service of the Veneration of the Cross as customary, as shall be told in course. And after the prayers of the Cross: Resurrectional Prokeimenon of the Tone, and Resurrection Gospel. And we chant the Litanies: "Let us all say," and "Let us complete our prayer unto the Lord," and the Dismissal. Procession into the Narthex: Glory, and now and ever: Gospel Sticheron; Studite Catechesis. First Hour. At the First Hour: Troparion: Resurrectional; Glory: of the Cross; Now and ever: Theotokion of the Hours. After "Our Father": Kontakion of the Cross. And complete Dismissal.*
+*The Blameless (Kathisma 17). Hypakoe of the Tone, and a reading from the Gospel. Polyeleos, and the Sessional Hymns of the Feast all once; Glory, and now and ever: of the Feast, and reading 1. Gradual Antiphons of the Tone. Prokeimenon, and Gospel of the Feast. "Having beheld the Resurrection of Christ." Psalm 50. Sticheron of the Feast. Canon: Resurrectional on 4; and of the Cross on 4; and of the Feast on 6. But if the Canon of the Cross has a Resurrectional Troparion in every Ode, then the Resurrectional Canon of the Tone is omitted; and the Irmos of the Canon of the Cross is sung twice, and the Resurrectional Troparion twice that is in the Canon of the Cross, and the remaining Troparia of the Cross on 4, and of the Feast on 6. Katavasia of the Feast: Irmos: "I shall open my mouth," both choirs together. After Ode 3: Kontakion of the Cross, and Ikos, and Sessional Hymn of the Cross; Glory, and now and ever: of the Feast; Reading of the Feast. After Ode 6: Kontakion of the Feast, and Ikos, and the Prologue. At Ode 9: we sing: "More honorable than the Cherubim." Exapostilarion: Resurrectional; Glory: of the Cross; Now and ever: of the Feast. At the Praises: Stichera: Resurrectional, 4; and of the Feast, 5, Tone 1, Podoben: "Joy of the celestial ranks" (Нб҃нымъ чи́нѡмъ); and idiomela, Tone 2: "The mystery hidden from the ages," with their verses: Verse 1: "Proclaim from day to day"; Verse 2: "Sing unto the Lord a new song." Then the verse: "Arise, O Lord my God" (of David); and we sing the idiomelon Sticheron of the day; Glory: the same; Now and ever: "Most blessed art thou." Great Doxology. And the service of the Veneration of the Cross as customary, as shall be told in course. And after the prayers of the Cross: Resurrectional Prokeimenon of the Tone, and Resurrection Gospel. And we chant the Litanies: "Let us all say," and "Let us complete our prayer unto the Lord," and the Dismissal. Procession into the Narthex: Glory, and now and ever: Gospel Sticheron; Studite Catechesis. First Hour. At the First Hour: Troparion: Resurrectional; Glory: of the Cross; Now and ever: Theotokion of the Hours. After "Our Father": Kontakion of the Cross. And complete Dismissal.*
 
 *And at the second hour of the day, we go outside the Monastery; and having returned, we sing the Hours. At the Third Hour: Troparion: Resurrectional; Glory: of the Feast; Now and ever: Theotokion of the Hours. After "Our Father": Kontakion of the Feast. At the Sixth Hour: Troparion: Resurrectional; Glory: of the Cross; Now and ever: Theotokion of the Hours. After "Our Father": Kontakion of the Cross.*
 
@@ -63,7 +63,7 @@ O Lord, Who didst help the meek David to conquer the alien: assist our faithful 
 
 *Gradual Antiphons of the Tone. Matins Gospel. Psalm 50. "Having beheld the Resurrection of Christ." Glory: Tone 8: "Open unto me the gates of repentance." And the rest: see fol. 154.[^1383]*
 
-*Canon: Resurrectional, and of the Theotokos, on 6; and the present Canon on 8. Tone 1. Ode 1. Heirmos. By Kyr Theodore the Studite: "It is the day of Resurrection" (Въскр҃нїѧ дн҃ь):*[^1384]
+*Canon: Resurrectional, and of the Theotokos, on 6; and the present Canon on 8. Tone 1. Ode 1. Irmos. By Kyr Theodore the Studite: "It is the day of Resurrection" (Въскр҃нїѧ дн҃ь):*[^1384]
 
 *Troparion:* It is the day of celebration! By the Resurrection of Christ death is shown to be vanished, the dawn of life hath shone forth, Adam arisen dances for joy; therefore let us cry aloud, singing the song of victory!
 
@@ -82,7 +82,7 @@ for thy praise; for as unto one animate I cry out unto thee and fall down before
 
 *Katavasia:* In divine type of old Moses, leading Israel through the Red Sea, by Thy Cross did divide the water with his staff, chanting an exodus song unto Thee, O Christ God![^1385]
 
-*Ode 3. Heirmos: "Come, let us drink a new drink" (Прїиди́те пи́во пїемъ):*
+*Ode 3. Irmos: "Come, let us drink a new drink" (Прїиди́те пи́во пїемъ):*
 *Troparion:* Come, let us sing a new song, celebrating the destruction of Hades, for Christ arose from the tomb, taking death captive, and saved all things!
 
 *Troparion:* Come, O faithful, let us draw, not corruptible water pouring forth from wells, but the fountain of enlightenment through the veneration of the Cross of Christ, wherein we also boast!
@@ -96,7 +96,7 @@ for thy praise; for as unto one animate I cry out unto thee and fall down before
 
 *Now and ever: Theotokion:* In the bush Moses of old beheld in figure Thy mystery, O Pure One; for as its flame burned not, so the fire of the Godhead consumed not Thy womb!
 
-*Heirmos (Katavasia):* Establish, O Master Christ, upon the rock of the faith of Thy Cross, my mind not to be shaken by the assaults of the enemy; for Thou alone art holy![^1386]
+*Irmos (Katavasia):* Establish, O Master Christ, upon the rock of the faith of Thy Cross, my mind not to be shaken by the assaults of the enemy; for Thou alone art holy![^1386]
 
 *Resurrectional Sessional Hymn from the Oktoechos, Tone 6:*
 Thy Cross, O Lord, is sanctified, for thereby healings are wrought for them that are sick in sins. Therefore we fall down before Thee: have mercy upon us!
@@ -110,7 +110,7 @@ No sooner was the Tree of Thy Cross planted, O Christ, than the foundations of d
 *Now and ever: Theotokion:*
 O Virgin Theotokos, implore Thy Son Who was nailed upon the Cross, and arose from the dead, Christ our God, that our souls may be saved!
 
-*Ode 4. Heirmos: "Upon the divine watch" (На бж҃їи стра́жи):*
+*Ode 4. Irmos: "Upon the divine watch" (На бж҃їи стра́жи):*
 *Troparion:* "Behold, Christ is risen!" the Angel said unto the Myrrh-bearing women: "Wail not, but go and tell the Disciples: Rejoice! Today is the salvation of the world, and the tyranny of the enemy hath been destroyed by Death!"
 
 *Troparion:* Setting forth today the venerated joy of Thy life-bearing Cross, O Christ, we most radiantly celebrate the festival of Thy Resurrection; for Thou hast wrought salvation for the world, O Savior, for Thou art almighty!
@@ -126,7 +126,7 @@ O Virgin Theotokos, implore Thy Son Who was nailed upon the Cross, and arose fro
 
 *Katavasia:* Seeing Thee upon the Cross, O Mighty One, the great luminary was seized with trembling, and hid its rays; and all creation sang of Thy long-suffering in Thy Passion: for the earth was filled with Thy praise![^1388]
 
-*Ode 5. Heirmos: "Let us rise early in the morning" (ᲊтреннюемъ ᲂу҆́трꙋ):*
+*Ode 5. Irmos: "Let us rise early in the morning" (ᲊтреннюемъ ᲂу҆́трꙋ):*
 *Troparion:* Thou hast shone forth from the tomb, O unwaning Light, flashing forth incorruption upon the world; Thou hast consumed mortal mourning, O Lord, from the ends of the earth, as Thou art merciful!
 
 *Troparion:* Let us draw near, purified by abstinence, warmly embracing with praise the most holy Tree whereon Christ was crucified, saving the world, for He is compassionate!
@@ -142,7 +142,7 @@ O Virgin Theotokos, implore Thy Son Who was nailed upon the Cross, and arose fro
 
 *Katavasia:* Rising early, we hymn Thee, O only Compassionate One, having found peace through Thy Cross, whereby Thou hast renewed the human race, leading us unto the never-waning light![^1389]
 
-*Ode 6. Heirmos: "Thou didst descend into the deepest parts of the earth" (Соше́лъ є҆сѝ въ преиспо́днѧѧ):*
+*Ode 6. Irmos: "Thou didst descend into the deepest parts of the earth" (Соше́лъ є҆сѝ въ преиспо́днѧѧ):*
 *Troparion:* Thou hast arisen, trampling down death, O Christ, like a great King; from the treasure-vaults of Hades Thou hast summoned us into the rest of the Heavenly Kingdom, into the land of immortality!
 
 *Troparion:* Clapping our hands with divine hymns, O ye faithful, let us cry aloud unto God, kissing the Cross of the Lord; for it pours forth a fountain of salvation unto all that are in the world!

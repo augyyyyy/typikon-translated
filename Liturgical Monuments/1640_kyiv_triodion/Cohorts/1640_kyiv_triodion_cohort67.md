@@ -2,7 +2,7 @@
 *(fol. 648)*
 ...and to cleanse the purulent sores of sin, pouring forth fountains from the side of thy Childbearing,[^1813] and cleansing with streams from them; for unto thee I cry aloud, unto thee I flee for refuge, and thee I entreat, O full of grace!
 
-*Another Heirmos [Tone 2]: "In voices of angels" (Въ гла́сѣхъ А҆́гг҃лскихъ):*[^1814]
+*Another Irmos [Tone 2]: "In voices of angels" (Въ гла́сѣхъ А҆́гг҃лскихъ):*[^1814]
 *Troparion:* Praise ye Jesus, Who was crucified in the flesh and suffered not in His Godhead, ye angels and earthborn, unto all ages!
 
 *Troparion:* In Thy Crucifixion, O Christ, having accepted a shameful death, Thou hast saved me, wretched one, delivering me from corruption.
@@ -17,9 +17,9 @@ With praises all generations radiantly honor thee, O pure one, for thou didst be
 *Troparion:* Thou didst endure all things willingly, desiring to save me, O Christ; I hymn Thy Crucifixion, the nails and the slaughter, unto all ages!
 
 *We praise, we bless, we worship the Lord.*
-*Katavasia. Heirmos: "Let us, all the earthborn, praise unto all ages Him Who is glorified in voices of angels in the heavens!"*[^1816]
+*Katavasia. Irmos: "Let us, all the earthborn, praise unto all ages Him Who is glorified in voices of angels in the heavens!"*[^1816]
 
-*Ode 9. Heirmos: "The heaven was amazed" (У҆диви́сѧ ꙋ҆́бѡ):*[^1817]
+*Ode 9. Irmos: "The heaven was amazed" (У҆диви́сѧ ꙋ҆́бѡ):*[^1817]
 *Troparion:* Beholding Thee stretched out upon the Cross, O King of all, a dark glow covered the sun, and the whole earth bowed down in trembling, seeing Thee willingly suffering, Who art by nature impassible: Therefore I pray Thee: Heal the passions of my soul, as a physician, O Christ!
 
 *Troparion:* I have abandoned the ways of salvation, and have walked in those leading unto Hades, having bitter darkness round about me, the sweetness
@@ -33,7 +33,7 @@ and slipping of passions, and a tempest of thoughts: Therefore I pray Thee: By T
 *Theotokion:*
 Thou didst conceive without seed, O Virgin, the Word of God Who fashioned all things, without fleshly desire, and without corruption thou didst bear Him without a mother's pangs: Therefore, confessing thee in tongue and heart as the Theotokos, we magnify thee!
 
-*Another Heirmos [Tone 2]: "Thy virginity, O Theotokos" (Дѣ́тво твоѐ Бцⷣе):*[^1818]
+*Another Irmos [Tone 2]: "Thy virginity, O Theotokos" (Дѣ́тво твоѐ Бцⷣе):*[^1818]
 *Troparion:* Willingly Thou didst endure to be crucified, O our Savior, that Thou mightest grant life unto all, delivering them from death.
 
 *Troparion:* By the tree I was put to death, and by the Tree of the Cross I have been made alive, upon which Thou, my Christ, having been nailed, didst slay my enemy.
@@ -46,7 +46,7 @@ A most glorious wonder, an awesome hearing! How, even as a Mother, dost thou bea
 *Glory to Thee, our God, glory to Thee.*
 *Troparion:* I hymn Thy spear, I sing of Thy nails, the sponge and the reed with the Cross, whereby Thou hast saved me, O Jesus God!
 
-*Katavasia. Heirmos: "Thy spotless virginity, O Theotokos, which the fire of the Godhead did not burn, with unceasing hymns we magnify."*[^1819]
+*Katavasia. Irmos: "Thy spotless virginity, O Theotokos, which the fire of the Godhead did not burn, with unceasing hymns we magnify."*[^1819]
 
 *Then, "It is truly meet". Exapostilarion, Tone...*
 

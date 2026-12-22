@@ -43,7 +43,7 @@ A fearful and most glorious, and great mystery! He who cannot be contained was c
 
 *On Sunday at Small Compline:*
 *Canon to the Most Holy Theotokos.*
-*Tone 5. Ode 1. Heirmos:*
+*Tone 5. Ode 1. Irmos:*
 Horse and rider in the Red Sea, He who crushes wars with a high arm, Christ did shake off; and Israel He saved, as they sang a song of victory.
 
 *Refrain:* Most Holy Lady Theotokos, save us.
@@ -56,7 +56,7 @@ Horse and rider in the Red Sea, He who crushes wars with a high arm, Christ did 
 
 *Both now...* All desire and the sweetness of life is He who shone forth from thee according to His exceedingly great goodness, O all-immaculate Virgin: pray Him to save me, who incessantly glorify thee.
 
-*Ode 3. Heirmos:* He who established the earth upon nothing by Thy command, and suspended it without restraint, though weighed down: upon the immovable rock of Thy commandments, O Christ, establish Thy Church, O only Good and Lover of mankind.
+*Ode 3. Irmos:* He who established the earth upon nothing by Thy command, and suspended it without restraint, though weighed down: upon the immovable rock of Thy commandments, O Christ, establish Thy Church, O only Good and Lover of mankind.
 
 *Troparion 1:* The things ordained in shadow have passed away; for thou didst bear Christ the Lawgiver, O Most Pure Lady, who established for us the grace of purification and illumination, and delivered us from the curse, O all-immaculate Virgin.
 
@@ -69,7 +69,7 @@ Horse and rider in the Red Sea, He who crushes wars with a high arm, Christ did 
 
 *Both now...* Having the divine Gabriel as marshal of ranks, reverently in faith and unison we bring the "Rejoice!" faithfully unto the unwedded Mother and Theotokos, through whom we are delivered from dangers, afflictions, and diseases.
 
-*Ode 4. Heirmos:* Having perceived Thy divine emptying, Habakkuk cried with trembling unto Thee, O Christ: Thou art come for the salvation of Thy people, to save Thine anointed.
+*Ode 4. Irmos:* Having perceived Thy divine emptying, Habakkuk cried with trembling unto Thee, O Christ: Thou art come for the salvation of Thy people, to save Thine anointed.
 
 *Troparion 1:* O Virgin who didst inwardly weave from thy virginal blood the garment of flesh for Him who arrays heaven with clouds: clothe me with the robe of incorruption, who was of old stripped naked by deceit.
 
@@ -79,7 +79,7 @@ Horse and rider in the Red Sea, He who crushes wars with a high arm, Christ did 
 
 *Both now...* As the scepter of an incorruptible kingdom hast thou shone forth from the root of Jesse, and without a husband thou barest a Child, O Pure Lady, being daughter of Adam and of David: God, and Creator, and Lord together.
 
-*Ode 5. Heirmos:* Clothed with light as with a garment, unto Thee I rise early, and unto Thee I cry: enlighten my darkened soul, O Christ, as the only compassionate One.
+*Ode 5. Irmos:* Clothed with light as with a garment, unto Thee I rise early, and unto Thee I cry: enlighten my darkened soul, O Christ, as the only compassionate One.
 
 *Troparion 1:* Remaining an incorrupt virgin after giving birth, thou leadest unto life all men who had corrupted, and illuminest them with incorruption, O All-immaculate.
 
@@ -89,7 +89,7 @@ Horse and rider in the Red Sea, He who crushes wars with a high arm, Christ did 
 
 *Both now...* "Thou art all fair, my companion, and immaculate from Lebanon," O Virgin Bride of God: by the Holy Spirit was the Incarnation of the Son of God foreknown in thee.
 
-*Ode 6. Heirmos:* Raging with a soul-corrupting tempest, O Master Christ, calm the sea of passions, and bring me up from corruption, for Thou art compassionate.
+*Ode 6. Irmos:* Raging with a soul-corrupting tempest, O Master Christ, calm the sea of passions, and bring me up from corruption, for Thou art compassionate.
 
 === LEAF p535 ===
 *Troparion 1:* Knowing not a man, thou didst bear Emmanuel, O Theotokos, who had compassion on our lowliness; therefore as is ever due, we glorify thee.
@@ -104,7 +104,7 @@ Horse and rider in the Red Sea, He who crushes wars with a high arm, Christ did 
 *Sessional Hymn, Tone 5:*
 I now weep for myself before the judgment, considering my wicked and grievous deeds, and the deep of transgressions that holds me from youth and oppresses my mind; but through thine intercession, O Pure Lady, grant me remission, and vouchsafe me to attain salvation.
 
-*Ode 7. Heirmos:* The supremely exalted Lord of the fathers quenched the flame and bedewed the children as they sang in unison: Blessed art Thou, O God.
+*Ode 7. Irmos:* The supremely exalted Lord of the fathers quenched the flame and bedewed the children as they sang in unison: Blessed art Thou, O God.
 
 *Troparion 1:* Deliver me, O Most Pure Lady, from evil despondency, and from the darkening of passions, and from everlasting condemnation, that in faith I may glorify thee.
 
@@ -114,7 +114,7 @@ I now weep for myself before the judgment, considering my wicked and grievous de
 
 *Both now...* Having found thy pure prayer as a gratuitous healing, O Virgin, we ask singing: transformation for the soul and health for the body.
 
-*Ode 8. Heirmos:* Unto Thee, the Almighty Creator, the youths in the furnace, weaving a universal choir, sang: All ye works, bless the Lord, and supremely exalt Him unto all ages.
+*Ode 8. Irmos:* Unto Thee, the Almighty Creator, the youths in the furnace, weaving a universal choir, sang: All ye works, bless the Lord, and supremely exalt Him unto all ages.
 
 *Troparion 1:* O door of light, open unto me the light-bearing doors of repentance, showing every upright path of righteousness that leads into the portals of the divine will.
 
@@ -127,7 +127,7 @@ I now weep for myself before the judgment, considering my wicked and grievous de
 
 *Both now...* "All pure and filled with divine glory is my companion," said the Spirit of God, foretelling thee, O Most Pure Lady; whom in songs we hymn, singing: It is fitting for thee to rejoice, who barest the God-man.
 
-*Ode 9. Heirmos:* Rejoice, O Isaiah, a Virgin had in womb and bare a Son, Emmanuel, both God and man, Orient is His name; whom magnifying, we call the Virgin blessed.
+*Ode 9. Irmos:* Rejoice, O Isaiah, a Virgin had in womb and bare a Son, Emmanuel, both God and man, Orient is His name; whom magnifying, we call the Virgin blessed.
 
 *Troparion 1:* Reject not now the sighings of those who flee unto thee, O All-pure Lady, but look upon us who are in afflictions; turn weeping into joy, and compunction into gladness, for us who praise thee in songs.
 
@@ -179,7 +179,7 @@ Fervent and invincible Protectress, certain and unashamed hope, wall and shelter
 
 *Canon.*
 *(Whose acrostic is: Have compassion, O Word, on him who hath sinned much against Thee). A creation of kyr Joseph.*
-*Tone 5. Ode 1. Heirmos:*
+*Tone 5. Ode 1. Irmos:*
 Let us sing unto the Lord, who wrought marvelous wonders in the Red Sea, a song of victory: for He is glorified.
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -196,7 +196,7 @@ Let us sing unto the Lord, who wrought marvelous wonders in the Red Sea, a song 
 
 *Second Canon, to the Bodiless Powers.*
 *(Whose acrostic is: A fifth song to the Angels). A creation of Theophanes.*
-*Tone 5. Ode 1. Heirmos:*
+*Tone 5. Ode 1. Irmos:*
 Horse and rider in the Red Sea, He who crushes wars with a high arm, Christ did shake off; and Israel He saved, as they sang a song of victory.
 
 *Refrain:* Holy Archangels and Angels, pray God for us.
@@ -210,7 +210,7 @@ Horse and rider in the Red Sea, He who crushes wars with a high arm, Christ did 
 === LEAF p539 ===
 ...and Grace-endowed one hath shone forth joy unto the faithful, blossoming Christ, the blessing for all ends of the earth.
 
-*Ode 3. Heirmos:* God is King over the nations; God sits upon His holy throne; and let us sing unto Him with understanding as to King and God.
+*Ode 3. Irmos:* God is King over the nations; God sits upon His holy throne; and let us sing unto Him with understanding as to King and God.
 
 *Troparion 1:* Thou who willest not that anyone should perish, O good Lord: have compassion on me who am perishing, and save me by the nod of Thy mercy, O All-compassionate One.
 
@@ -223,7 +223,7 @@ Horse and rider in the Red Sea, He who crushes wars with a high arm, Christ did 
 *Theotokion:* O Virgin Mother, who didst give flesh to God: receive the voices of those who ever cry unto thee, and deliver us from diverse circumstances.
 
 *Second Canon, to the Bodiless Powers.*
-*Ode 3. Heirmos:* He who established the earth upon nothing by Thy command, and suspended it without restraint, though weighed down: upon the immovable rock of Thy commandments, O Christ, establish Thy Church, O only Good and Lover of mankind.
+*Ode 3. Irmos:* He who established the earth upon nothing by Thy command, and suspended it without restraint, though weighed down: upon the immovable rock of Thy commandments, O Christ, establish Thy Church, O only Good and Lover of mankind.
 
 *Troparion 1 (twice):* Thou who by a word didst most wisely establish the choirs for the celestial powers, demonstrating Thy goodness of boundless might: through their intercessions establish Thy Church, O only Good and Lover of mankind.
 
@@ -231,7 +231,7 @@ Horse and rider in the Red Sea, He who crushes wars with a high arm, Christ did 
 
 *Theotokion:* Thou wast unwedded Mother of God who enlightens the bodiless choirs to sing incessantly the one Godhead in three Hierarchies and Lordships, O most pure and all-praised Virgin.
 
-*Ode 4. Heirmos:* The works of Thy dispensation, O Lord, struck terror into the prophet Habakkuk; for Thou didst go forth for the salvation of Thy people; Thou art come to save Thine anointed.
+*Ode 4. Irmos:* The works of Thy dispensation, O Lord, struck terror into the prophet Habakkuk; for Thou didst go forth for the salvation of Thy people; Thou art come to save Thine anointed.
 
 === LEAF p540 ===
 *Troparion 1:* The deeds which I have committed in life are wicked and grievous; from them, O Christ my God, deliver me, granting me sincere repentance.
@@ -245,7 +245,7 @@ Horse and rider in the Red Sea, He who crushes wars with a high arm, Christ did 
 *Theotokion:* The Lord takes flesh from thy pure blood, granting repentance unto those who honor thee, O All-praised Lady, through thy good intercession, since He is compassionate and the only Lover of mankind.
 
 *Second Canon, to the Bodiless Powers.*
-*Ode 4. Heirmos:* Having perceived Thy divine emptying, Habakkuk cried with trembling unto Thee, O Christ: Thou art come for the salvation of Thy people, to save Thine anointed.
+*Ode 4. Irmos:* Having perceived Thy divine emptying, Habakkuk cried with trembling unto Thee, O Christ: Thou art come for the salvation of Thy people, to save Thine anointed.
 
 *Troparion 1 (twice):* Thou hast established the angelic brightnesses, graciously illuminating them with deifying beams, as mighty in strength, fulfilling Thy word, O Lover of mankind.
 
@@ -253,7 +253,7 @@ Horse and rider in the Red Sea, He who crushes wars with a high arm, Christ did 
 
 *Theotokion:* Be thou a protectress unto me, O All-immaculate, a refuge and haven, driving away the tempest of passions, who didst surpass the angelic choirs in beauty beyond compare.
 
-*Ode 5. Heirmos:* O true Light, Christ God, unto Thee my spirit rises early from the night: show Thy face upon me.
+*Ode 5. Irmos:* O true Light, Christ God, unto Thee my spirit rises early from the night: show Thy face upon me.
 
 *Troparion 1:* Awake, O soul, awake from heavy sleep, from my grievous sin, and be illuminated by the light of repentance.
 

@@ -10,18 +10,18 @@
 [^308]: Matins Prokeimenon: Psalm 115:6 (LXX 115:6; MT 116:15), with Verse from Psalm 115:3 (LXX 115:3; MT 116:12).
 [^309]: Matins Gospel lection: Luke pericope 67 (Luke 12:32–40).
 [^310]: Rubric for Matins canon when celebrated with Polyeleos: Canon of the Theotokos on 4, and Canon of the Hieromartyr on 8.
-[^311]: Tone 2, Ode 1 Heirmos: *Грѧди́те лю́дїе* (*Griadite liudie* / *Deute laoi*).
-[^312]: Tone 2, Ode 3 Heirmos: *Оу҆тверди́ на́съ въ тебѣ̀ гдⷭ҇и* (*Utverdi nas v tebѣ Gospodi* / *Stereōson hēmas en soi Kyrie*).
+[^311]: Tone 2, Ode 1 Irmos: *Грѧди́те лю́дїе* (*Griadite liudie* / *Deute laoi*).
+[^312]: Tone 2, Ode 3 Irmos: *Оу҆тверди́ на́съ въ тебѣ̀ гдⷭ҇и* (*Utverdi nas v tebѣ Gospodi* / *Stereōson hēmas en soi Kyrie*).
 [^313]: Stavrotheotokion (Cross-Theotokion) for Tone 2.
-[^314]: Tone 2, Ode 4 Heirmos: *Оу҆слы́шахъ гдⷭ҇и сла́вное твоѐ смотре́нїе* (*Uslyshakh Gospodi slavnoe tvoe smotrenie* / *Eisakēkoa Kyrie tēn akoēn*).
-[^315]: Tone 2, Ode 5 Heirmos: *Свѣ́та пода́телю* (*Svѣta podateliu* / *Ho tou phōtos chorēgos*).
-[^316]: Tone 2, Ode 6 Heirmos: *Въ бе́зднѣ грѣхо́внѣй валя́ѧсѧ* (*V bezdnѣ grѣkhovnѣi valiaiasia* / *En abyssō ptaismatōn kykloumenos*).
+[^314]: Tone 2, Ode 4 Irmos: *Оу҆слы́шахъ гдⷭ҇и сла́вное твоѐ смотре́нїе* (*Uslyshakh Gospodi slavnoe tvoe smotrenie* / *Eisakēkoa Kyrie tēn akoēn*).
+[^315]: Tone 2, Ode 5 Irmos: *Свѣ́та пода́телю* (*Svѣta podateliu* / *Ho tou phōtos chorēgos*).
+[^316]: Tone 2, Ode 6 Irmos: *Въ бе́зднѣ грѣхо́внѣй валя́ѧсѧ* (*V bezdnѣ grѣkhovnѣi valiaiasia* / *En abyssō ptaismatōn kykloumenos*).
 [^317]: Rubric deferring to the proper Kontakion in the Typikon/Ustav.
 [^318]: General Common Kontakion for a Single Hieromartyr, Tone 4: *Во ст҃и́телехъ бл҃гоче́стнѡ пожи́въ* (*Vo sviatitelekh blagochestno pozhiv*).
 [^319]: Melodic model witness: Slavonic *Вознесы́йсѧ на крⷭ҇тъ* (*Voznesyisia na krest*), Tone 4; Greek: Ὁ ὑψωθεὶς ἐν τῷ Σταυρῷ (*Ho hypsōtheis en tō Staurō*).
-[^320]: Tone 2, Ode 7 Heirmos: *Ѡ҆́бразꙋ злато́мꙋ* (*Obrazu zlatomu* / *Eikoni chrysē*).
-[^321]: Tone 2, Ode 8 Heirmos: *Въ пе́щь ѻ҆́гненнꙋю* (*V peshch ognennuiu* / *Ton en kaminō tou pyros*).
-[^322]: Tone 2, Ode 9 Heirmos: *Бг҃а бг҃а сло́ва* (*Boga Boga Slova* / *Ton ek Theou Theon Logon*).
+[^320]: Tone 2, Ode 7 Irmos: *Ѡ҆́бразꙋ злато́мꙋ* (*Obrazu zlatomu* / *Eikoni chrysē*).
+[^321]: Tone 2, Ode 8 Irmos: *Въ пе́щь ѻ҆́гненнꙋю* (*V peshch ognennuiu* / *Ton en kaminō tou pyros*).
+[^322]: Tone 2, Ode 9 Irmos: *Бг҃а бг҃а сло́ва* (*Boga Boga Slova* / *Ton ek Theou Theon Logon*).
 [^323]: Melodic model witness: Slavonic *Не́бо ѕвѣзда́ми* (*Nebo zvѣzdami*), corresponding to the Greek Exapostilarion model Ὁ οὐρανὸν τοῖς ἄστροις (*Ho ouranon tois astrois*).
 [^324]: Melodic model witness: Slavonic *Да́лъ є҆сѝ зна́менїе* (*Dal esi znamenïe*), Tone 4; Greek: Ἔδωκας σημείωσιν (*Edōkas sēmeiōsin*).
 [^325]: Liturgy Prokeimenon: Psalm 149:5 (LXX 149:5), with Verse from Psalm 149:1 (LXX 149:1).
@@ -49,16 +49,16 @@
 [^347]: Matins Gospel lection: Luke pericope 67 (Luke 12:32–40).
 [^348]: Sticheron Idiomelon (*стіхи́ра самогла́сна*) after Psalm 50, Tone 1.
 [^349]: Rubric for Matins canon when celebrated with Polyeleos: Canon of the Theotokos on 4, and Canon of the Hieromartyrs on 8.
-[^350]: Tone 4, Ode 1 Heirmos: *Мо́рѧ чермнꙋ́ю пꙋчи́нꙋ* (*Moria chermnuiu puchinu* / *Thalassēs to erythraion pelagos*).
-[^351]: Tone 4, Ode 3 Heirmos: *Весели́тсѧ ѡ҆ тебѣ̀ цр҃ковь твоѧ̀ Хрⷭ҇тѐ* (*Veselitsia o tebѣ tserkov tvoia Khriste* / *Euphrainetai epi soi hē Ekklēsia sou Christe*).
+[^350]: Tone 4, Ode 1 Irmos: *Мо́рѧ чермнꙋ́ю пꙋчи́нꙋ* (*Moria chermnuiu puchinu* / *Thalassēs to erythraion pelagos*).
+[^351]: Tone 4, Ode 3 Irmos: *Весели́тсѧ ѡ҆ тебѣ̀ цр҃ковь твоѧ̀ Хрⷭ҇тѐ* (*Veselitsia o tebѣ tserkov tvoia Khriste* / *Euphrainetai epi soi hē Ekklēsia sou Christe*).
 [^352]: Melodic model witness: Slavonic *Бж҃е́ственныѧ вѣ́ры* (*Bozhestvennyia vѣry*), Tone 3; Greek: Θείας πίστεως (*Theias pisteōs*).
 [^353]: Stavrotheotokion (Cross-Theotokion) for Tone 3.
-[^354]: Tone 4, Ode 4 Heirmos: *Вознесе́на тѧ̀ ви́дѣвши цр҃ковь на крⷭ҇тѣ̀* (*Voznesena tia vidѣvshi tserkov na krestѣ* / *Eparthenta se idousa hē Ekklēsia*).
-[^355]: Tone 4, Ode 5 Heirmos: *Ты̀ гдⷭ҇и мо́й свѣ́тъ въ мі́ръ прише́лъ є҆сѝ* (*Ty Gospodi moy svѣt v mir prishel esi* / *Sy Kyrie mou phōs eis ton kosmon elēlythas*).
-[^356]: Tone 4, Ode 6 Heirmos: *Пожрꙋ́ ти со гла́сомъ хвале́нїѧ гдⷭ҇и* (*Pozhru ti so glasom khvalenïia Gospodi* / *Thysō soi meta phōnēs aineseōs Kyrie*).
+[^354]: Tone 4, Ode 4 Irmos: *Вознесе́на тѧ̀ ви́дѣвши цр҃ковь на крⷭ҇тѣ̀* (*Voznesena tia vidѣvshi tserkov na krestѣ* / *Eparthenta se idousa hē Ekklēsia*).
+[^355]: Tone 4, Ode 5 Irmos: *Ты̀ гдⷭ҇и мо́й свѣ́тъ въ мі́ръ прише́лъ є҆сѝ* (*Ty Gospodi moy svѣt v mir prishel esi* / *Sy Kyrie mou phōs eis ton kosmon elēlythas*).
+[^356]: Tone 4, Ode 6 Irmos: *Пожрꙋ́ ти со гла́сомъ хвале́нїѧ гдⷭ҇и* (*Pozhru ti so glasom khvalenïia Gospodi* / *Thysō soi meta phōnēs aineseōs Kyrie*).
 [^357]: Rubric deferring to the proper Kontakion in the Typikon/Ustav.
 [^358]: General Common Kontakion for Multiple Hieromartyrs, Tone 3: *Ꙗ҆́кѡ свѣти́лницы незаходи́мїи* (*Iako svѣtilnitsy nezakhodimïi*).
 [^359]: Melodic model witness: Slavonic *Дѣ́ва дне́сь* (*Dѣva dnes*), Tone 3; Greek: Ἡ Παρθένος σήμερον (*Hē Parthenos sēmeron*).
-[^360]: Tone 4, Ode 7 Heirmos: *Въ пещи́ а҆враа́мстїи ѻ҆́троцы* (*V peshchi avraamstïi otrotsy* / *En tē kaminō Avraamiaioi paides*).
-[^361]: Tone 4, Ode 8 Heirmos: *Рꙋ́цѣ распросте́ръ Данїи́лъ* (*Rutse rasproster Danïil* / *Cheiras ekpetasas Daniēl*).
-[^362]: Tone 4, Ode 9 Heirmos: *Ка́мень нерꙋкосѣ́чный* (*Kamen nerukosѣchnyi* / *Lithos acheirotmētos*).
+[^360]: Tone 4, Ode 7 Irmos: *Въ пещи́ а҆враа́мстїи ѻ҆́троцы* (*V peshchi avraamstïi otrotsy* / *En tē kaminō Avraamiaioi paides*).
+[^361]: Tone 4, Ode 8 Irmos: *Рꙋ́цѣ распросте́ръ Данїи́лъ* (*Rutse rasproster Danïil* / *Cheiras ekpetasas Daniēl*).
+[^362]: Tone 4, Ode 9 Irmos: *Ка́мень нерꙋкосѣ́чный* (*Kamen nerukosѣchnyi* / *Lithos acheirotmētos*).

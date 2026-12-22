@@ -17,7 +17,7 @@ Standing of old by the Tree at the time of the Crucifixion, the Virgin, with the
 Thy martyr, O Lord, Julian, in his suffering received an incorruptible crown from Thee, our God; for possessing Thy strength, he cast down the tyrants and shattered the powerless insolence of demons: by his supplications, save our souls![^578]
 
 *Canon, the work of John the Monk. Whose Acrostic is: "I crown the martyr Julian with songs." Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Unto that God, Who led His people through the Red Sea, as the only One, let us sing, for He hath been gloriously glorified![^579]*
 
 *Troparion:*
@@ -32,7 +32,7 @@ By stumbling thou didst not fall, striving as a martyr, O soldier of Christ, in 
 *Theotokion:*
 O pure Birthgiver of God, who above nature gavest birth unto the incarnate, ever-existing, and pre-eternal Word: we hymn thee!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thou art the establishment of them that run unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee![^581]*
 
 *Troparion:*
@@ -57,7 +57,7 @@ Guide us into the path of repentance, who have ever turned aside unto paths of e
 *Stavrotheotokion:*
 Beholding Thee dead, stretched out upon the Cross, O Christ, Thine all-unblemished Mother cried aloud: O my Son, co-unoriginate with the Father and the Spirit, what is this Thine ineffable dispensation, whereby Thou hast saved the creation of Thine all-pure hands, O Tender-hearted One?[^583]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I have heard, O Lord, the mystery of Thy dispensation, I have understood Thy works, and I have glorified Thy Godhead![^584]*
 
 *Troparion:*
@@ -74,7 +74,7 @@ Not bodily strength, O most wealthy one, but unconquerable longing for Christ's 
 === LEAF p153 ===
 ...Grant cleansing unto our negligences, as Thou art without sin, and pacify Thy world, O God, through the prayers of her that bare Thee![^585]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Rising early, we cry unto Thee, O Lord, save us: for Thou art our God, and beside Thee we know no other![^586]*
 
 *Troparion:*
@@ -89,7 +89,7 @@ Neither earthly lineage nor rank didst thou esteem higher than thy Christ-bearin
 *Theotokion:*
 O Mary, unwedded Birthgiver of God, make vain the hope of enemies, and make glad them that hymn thee!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Grant me a radiant robe, O Thou Who clothest Thyself with light as with a garment, O plenteous in mercy, Christ our God![^587]*
 
 *Troparion:*
@@ -111,7 +111,7 @@ An unconquerable soldier of piety, and a harmonizer and armor-bearer of truth, l
 *Ikos:*
 In the path of the Lord didst thou walk from infancy, O thrice-blessed one, and didst piously desire His testimonies; and having taken the Cross upon thy shoulder with zeal, O God-wise Julian, thou didst destroy the cruel deceit of idol-frenzy, shattering the temples of the enemy, and their snares and flatteries: therefore with faith we run unto thy protection, crying aloud, O most wealthy one: Pray unto Christ God for us all![^589]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The Hebrew children in the furnace boldly trampled down the flame, and changed the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages![^590]*
 
 
@@ -127,7 +127,7 @@ Not obeying the word of the torturer, thou didst not serve creation, O unconquer
 *Theotokion:*
 Thou didst loose Eve's curse, having taken up Thy dwelling in the all-unblemished Virgin, O Spring of blessing, who didst bud forth unto them that cry: Blessed is the fruit of thy womb, O Lady![^592]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *When the musical instruments sounded in harmony, and innumerable people bowed down unto the image in Dura, the three children, not obeying, hymned and glorified the Lord unto all ages![^593]*
 
 *Troparion:*
@@ -142,7 +142,7 @@ The fury of the fire shall not separate me, nor shall the cutting of the sword t
 *Theotokion:*
 As her that bare the Lord of all, and who remained a virgin after childbearing, O Mary, the faithful worthily hymn: Rejoice! we cry unto thee, and supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Let us people gloriously honor the pure Birthgiver of God, who received the fire of the Godhead in her womb without being consumed: let us magnify her with songs![^595]*
 
 *Troparion:*
@@ -208,7 +208,7 @@ Having given birth unto the unendurable Fire that burns up sins and bedews the f
 When the Ewe-lamb beheld her Lamb stretched out voluntarily upon the Tree of the Cross, maternally crying aloud, she wept in anguish: O my Son, what is this strange sight? Thou Who as Lord givest life unto all, how dost Thou die, O Long-suffering One, granting resurrection unto the earthborn? I glorify Thy great condescension, O my God![^609]
 
 *Canon, whose Acrostic is: "I honor the namesake of piety." The work of Joseph. Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *That which was cut severed the uncut [sea], and the sun beheld the earth which it had not seen; the water drowned the cruel enemy, and Israel passed through the impassable: and a song was sung: Let us sing unto the Lord, for He hath been gloriously glorified![^610]*
 
 *Troparion:*
@@ -224,7 +224,7 @@ Sweetly enkindled from youth with longing for Christ, thou didst subject the fle
 *Theotokion:*
 O blessed one who gavest birth unto God, bless them that now bless thee, O all-pure one, and guide [us] unto good entrances; and fill [us] with divine good things, strengthening [us] to sing: Let us sing unto the Lord, for He hath been gloriously glorified!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Plant Thy fear, O Lord, in the hearts of Thy servants, and be Thou our establishment, who in truth call upon Thee![^612]*
 
 *Troparion:*
@@ -249,7 +249,7 @@ O pure, all-unblemished, and unwedded one, who alone in time gavest birth unto t
 *Stavrotheotokion:*
 When Thine all-pure Mother beheld Thee lifted up upon the Cross, O Word of God, maternally lamenting she said: What is this new and strange wonder, O my Son? How dost Thou, the Life of all, taste of death, willing as Compassionate One to give life unto the dead?[^615]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *From the overshadowing mountain, the Prophet foresaw Thee, the Word, intending to become incarnate of the only Birthgiver of God...*
 
 === LEAF p158 ===
@@ -267,7 +267,7 @@ A bright star didst thou shine forth in the world with sacred radiance, enlighte
 *Theotokion:*
 With pure lips, tongue, and heart, I confess thee as the Mother of the Creator, and I pray thee: enlighten my soul, darkened by transgressions!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou Who hast enlightened the ends [of the world] from the night of ignorance by the knowledge of God: enlighten me with the morning of Thy love for mankind, O Lord![^617]*
 
 *Troparion:*
@@ -282,7 +282,7 @@ Confirming the lawless by divine ordinances, O Eusebius, thou didst endure an un
 *Theotokion:*
 A radiant candlestick, O Birthgiver of God, bearing the Divine Candle that enlightens all the ends [of the earth], wast thou known to be!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will pour out my prayer unto the Lord, and unto Him will I declare my griefs; for my soul is full of evils, and my life has drawn nigh unto hades; and like Jonah I pray: Lead me up from corruption, O God![^620]*
 
 *Troparion:*
@@ -305,7 +305,7 @@ Perceiving the immeasurable depth of thy mystery, the God-proclaiming prophets c
 *Tone 4, Podoben: "Thou hast appeared today" (Ꙗ҆ви́лсѧ є҆сѝ дне́сь):*
 Having piously lived in hierarchal ministry and completed the course of martyrdom, thou didst extinguish idol sacrifices, O hierarch Eusebius; but as thou hast boldness toward Christ God, pray that our souls may be saved![^622]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The Hebrew children in the furnace boldly trampled down the flame, and changed the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages![^623]*
 
 *Troparion:*
@@ -320,7 +320,7 @@ Thou didst shine forth as the morning, proclaiming Christ Who shone forth from t
 *Theotokion:*
 Thou renewest the laws of nature most gloriously by thy childbearing, O Virgin, and cleansest us who were corrupted by evil transgression; therefore as is meet do we praise thee!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The God-proclaiming children in the furnace, trampling upon the flame with the fire, sang: Bless the Lord, all ye works of the Lord![^625]*
 
 *Troparion:*
@@ -336,7 +336,7 @@ All them that were weighed down with the drunkenness of deceit, the heretics, th
 As higher than the heavenly powers, thou didst bear the most high Word, Who lifted up from the earth the fallen nature of mankind, O all-hymned one!
 
 === LEAF p160 ===
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Truly we confess thee to be the Mother of God, who are saved through thee, O pure Virgin, magnifying thee with the bodiless choirs![^627]*
 
 *Troparion:*

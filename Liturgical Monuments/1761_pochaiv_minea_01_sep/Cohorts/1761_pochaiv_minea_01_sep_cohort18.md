@@ -71,7 +71,7 @@ All the ends of the earth have seen the salvation of our God.[^1146]
 *And the Sticheron, Tone 6:*
 O Cross of Christ, hope of Christians, guide of the erring, haven of the storm-tossed, victory in battles, confirmation of the universe, physician of the sick, resurrection of the dead: have mercy on us![^1148]
 
-*The Canon of the Cross, whose acrostic is: Relying upon the Cross, I utter song. A work of Lord Cosmas. The Heirmoi twice, and the Troparia to 12. Tone 8. Ode 1. Heirmos:*
+*The Canon of the Cross, whose acrostic is: Relying upon the Cross, I utter song. A work of Lord Cosmas. The Irmoi twice, and the Troparia to 12. Tone 8. Ode 1. Irmos:*
 Tracing the Cross with his rod, Moses directly divided the Red Sea for Israel who went on foot; and striking it transversely, brought it together again over Pharaoh's chariots, writing the invincible weapon. Therefore let us sing unto Christ our God, for He is glorified![^1149]
 
 *Troparion:*
@@ -86,7 +86,7 @@ The heavens showed the victory of the Cross unto the ruler of piety and God-wise
 
 *Katavasia, both choirs together:* Tracing the Cross with his rod...
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The rod is taken as a figure of the mystery, for by budding it designates the priest; and for the Church that formerly was barren, now the Tree of the Cross has blossomed forth, for her strength and confirmation.[^1153]
 
 *Troparion:*
@@ -100,7 +100,7 @@ In thee, O thrice-blessed and life-giving Cross, the people rejoicing keep festi
 
 *Glory, Both now, the same.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and I glorified Thy Divinity.[^1157]
 
 *Troparion:*
@@ -118,7 +118,7 @@ Marvelously stretched out, the Cross emitted sunbeams...
 === LEAF p175 === (Fol. 87r)
 ...and the heavens declared the glory of our God.[^1161]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O thrice-blessed Tree, whereon Christ was crucified, the King and Lord: through which he who deceived by the tree has fallen, being deceived by thee, when God was nailed in the flesh, Who grants peace unto our souls![^1162]
 
 *Troparion:*
@@ -130,7 +130,7 @@ The opposing powers of the nether regions are terrified of the Cross, the sign t
 *Troparion:*
 Appearing with incorruptible rays, the divine Cross, having shone forth divine light upon the darkened Gentiles who had strayed into error, unites them unto Christ Who was nailed upon it, Who grants peace unto our souls![^1165]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Stretching out his hands in the form of a cross in the belly of the aquatic beast, Jonah clearly prefigured the saving Passion; therefore coming forth after three days, he portrayed the transcendent Resurrection of Christ God Who was nailed in the flesh, and by His three-day Resurrection enlightened the world.[^1166]
 
 *Troparion:*
@@ -146,7 +146,7 @@ Thou Who wast lifted up upon the Cross of Thine own will, O Christ God, bestow T
 *Ikos:*
 He who was caught up unto the third heaven into Paradise, and heard unutterable and divine words, which it is not lawful for (human) tongues to speak: what writes he unto the Galatians, which ye, lovers of the Scriptures, have read and known? "Far be it from me," he says, "to glory, save only in the Cross of the Lord, whereon having suffered He slew the passions." Him therefore let us also steadfastly hold, the Cross of the Lord, as our boast, all of us; for unto us this saving Tree is a weapon of peace, an invincible victory.[^1170]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The senseless decree of the impious tyrant, breathing forth threat and God-hateful blasphemy, shook the people; yet the three youths were terrified neither by the bestial fury nor by the consuming fire; but when the dew-bearing Spirit blew against it, being with the fire, they sang: Blessed art Thou, O God of our fathers and our God, praised above all![^1171]
 
 *Troparion:*
@@ -158,7 +158,7 @@ Disobedience dissolved the commandment of God, and the tree brought death unto m
 *Troparion:*
 Israel, beholding things to come, grasped the tip of Joseph's staff, signifying the sovereign power of the kingdom: prefiguring the most glorious Cross; for this is the victorious boast of kings, and light unto them that cry with faith: Blessed art Thou, O God of our fathers and our God, praised above all![^1174]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Bless, ye children, equal in number unto the Trinity, God the Father, the Creator; praise ye the Word Who descended and changed the fire into dew; and highly exalt for ever the All-Holy Spirit, Who gives life unto all, unto the ages![^1175]
 
 *Troparion:*
@@ -177,13 +177,13 @@ Rejoice, ye Christian faithful kings, forechosen by divine judgment, boast in th
 *At Ode 9, we do not sing "More honorable", but we sing the Refrain of the Feast:*
 Magnify, O my soul, the most precious Cross of the Lord.[^1179]
 
-*Then, the Heirmos of the 1st Canon:*
+*Then, the Irmos of the 1st Canon:*
 Thou art a mystical Paradise, O Birthgiver of God...
 
-*And the other choir likewise the refrain, and the heirmos.*
+*And the other choir likewise the refrain, and the irmos.*
 *And unto the remaining 6 verses we sing the same refrain.*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thou art a mystical Paradise, O Birthgiver of God, which untilled didst sprout forth Christ, by Whom the life-bearing Tree of the Cross was planted upon earth. Therefore, worshipping Him as it is lifted up now, we magnify thee![^1180]
 
 *Troparion:*
@@ -194,9 +194,9 @@ The sacred horn has arisen, and the Cross is head unto all the God-wise; whereby
 
 *Second Refrain:* Magnify, O my soul, the elevation of the life-creating Cross of the Lord.[^1183]
 
-*And the Heirmos:* Through the eating of the tree... *And the other choir likewise, the refrain and the heirmos. And 6 troparia with this refrain.*
+*And the Irmos:* Through the eating of the tree... *And the other choir likewise, the refrain and the irmos. And 6 troparia with this refrain.*
 
-*Another Heirmos:*
+*Another Irmos:*
 Death, which came upon the race through the eating of the tree, has been brought to nought today by the Cross; for the universal curse of the ancestral mother was dissolved by the offshoot of the pure Mother of God, whom all the heavenly hosts magnify![^1184]
 
 *Troparion:*

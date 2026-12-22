@@ -86,7 +86,7 @@ In those days, Jeremiah wept over Jerusalem, and said: Let us search out our way
 
 *After the Gospel, Sticheron, Tone 6:* O only undefiled Ewe-lamb, Virgin Birthgiver of God, beholding Him Who was incarnate of thy pure blood hanging upon the Cross of His own will, the Maiden cried aloud with bitter tears: O my guileless Son, I hymn Thy passionless dispensation.
 
-*Canon to the Birthgiver of God, Tone 8. Ode 1. Heirmos: Tracing a cross, Moses with his rod: Refrain: Most Holy Birthgiver of God, save us.*
+*Canon to the Birthgiver of God, Tone 8. Ode 1. Irmos: Tracing a cross, Moses with his rod: Refrain: Most Holy Birthgiver of God, save us.*
 
 When she saw her Son and Lord nailed upon the Cross, the pure Virgin, tearing herself, cried out bitterly, groaning with the other women, and said:
 
@@ -98,7 +98,7 @@ Now am I bereft of my hope, my joy and gladness, my Son and Lord! Woe is me! wit
 
 *Katavasia: I shall open my mouth:*
 
-*Ode 3. Heirmos: As a figure of the mystery:*
+*Ode 3. Irmos: As a figure of the mystery:*
 
 For fear of the Jews Peter hid himself, and all the faithful fled, forsaking Christ, the Virgin lamenting said.
 
@@ -114,7 +114,7 @@ Behold, my sweet light, my good hope and life, my God is extinguished upon the C
 
 *Glory... Now and ever... The same.*
 
-*Ode 4. Heirmos: I have heard, O Lord, the mystery of Thy dispensation:*
+*Ode 4. Irmos: I have heard, O Lord, the mystery of Thy dispensation:*
 
 O unwaning Sun, pre-eternal God and Creator of all creatures, O Lord, how dost Thou endure suffering upon the Cross? the pure one weeping said.
 
@@ -126,7 +126,7 @@ Seeing Thee wounded and without glory, naked upon the Tree, O my Child, I am con
 
 *Katavasia: He Who sits in glory:*
 
-*Ode 5. Heirmos: O thrice-blessed Tree:*
+*Ode 5. Irmos: O thrice-blessed Tree:*
 
 Joseph was torn with grief and wept, and wondering together with Nicodemus took Him down, and having kissed the all-pure Body, wept and groaned, and sang unto Him as God.
 
@@ -138,7 +138,7 @@ Sorrows, afflictions, and groanings have overtaken me, woe is me! the pure one b
 
 *Katavasia: All creation was astonished:*
 
-*Ode 6. Heirmos: In the belly of the aquatic beast:*
+*Ode 6. Irmos: In the belly of the aquatic beast:*
 
 I behold Thee as a corpse, O Lover of mankind, Who didst vivify the dead; sorely grieving, I am wounded in my womb: I would fain die with Thee, the all-pure one said: for I cannot bear in my soul to see Thee dead.
 
@@ -154,7 +154,7 @@ I consider, O Master, that no more shall I hear Thy sweet voice, nor see the bea
 
 *Ikos:* Beholding her Lamb dragged unto slaughter, Mary followed with disheveled hair with the other women, crying thus: Whither goest Thou, Child? For what cause dost Thou accomplish this swift course? Is there perhaps another wedding again in Cana of Galilee, and dost Thou now make haste thither, to make wine for them from water? Shall I go with Thee, Child, or shall I rather wait for Thee? Give me a word, O Word, pass me not by in silence, Who didst keep me pure: for Thou art my Son and my God.
 
-*Ode 7. Heirmos: The mindless decree of the ungodly tyrant:*
+*Ode 7. Irmos: The mindless decree of the ungodly tyrant:*
 
 Where, O my Son and God, is the former annunciation, which Gabriel spoke unto me, naming Thee King and Son of the Most High God? But now I behold Thee, my sweet light, naked and wounded as a corpse.
 
@@ -166,7 +166,7 @@ Fainting and lamenting, the blameless one said unto the myrrh-bearing women: Lam
 
 *Katavasia: The godly-minded worshiped not creation:*
 
-*Ode 8. Heirmos: Bless the Lord, ye children equal in number to the Trinity:*
+*Ode 8. Irmos: Bless the Lord, ye children equal in number to the Trinity:*
 
 Seeing the Virgin weeping, Joseph was wholly torn with grief, and cried out bitterly: How shall I, Thy servant, now bury Thee, my God! In what manner of winding-sheets shall I wrap Thy Body?
 
@@ -180,15 +180,15 @@ I will not depart from Thy tomb, my Child, nor will I, Thy handmaid, cease shedd
 
 *Katavasia: The godly youth in the furnace:*
 
-*Ode 9. Before the Heirmos we sing the Refrain:*
+*Ode 9. Before the Irmos we sing the Refrain:*
 
 *Magnify, O my soul, the Virgin Mary who suffered together with the Lord at His Cross.*
 
-*Heirmos: A mystery art thou, O Birthgiver of God:*
+*Irmos: A mystery art thou, O Birthgiver of God:*
 
 *Another Refrain: The Angels seeing the sorrow of the all-pure one were astonished, how the Virgin suffers in tears.*
 
-*Another Heirmos: Because of the eating from the tree:*
+*Another Irmos: Because of the eating from the tree:*
 
 Joy shall never henceforth touch me, (the blameless one said weeping:) my light and my joy hath set into the tomb; but I will not leave Him alone, here will I die and be buried with Him.
 

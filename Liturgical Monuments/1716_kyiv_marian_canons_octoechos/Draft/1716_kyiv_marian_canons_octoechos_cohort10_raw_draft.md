@@ -14,7 +14,7 @@ I have stripped off the garment of health, and have put on a sorrowful robe in s
 *Theotokion:*
 As the sacred beauty of Martyrs and Apostles, and the protection of the faithful, O Theotokos, we all worthily glorify thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Bring me up from corruption, O Lord my God, Jonah cried, and I cry unto Thee: deliver me, O Savior, from the depth of my many evils, and guide me unto the light of Thy commandments.
 
 *Troparion:*
@@ -40,7 +40,7 @@ As the Furrow that sprouted the Divine Ear of Grain, whereby the hearts of the f
 *Sessional Hymn, Tone 3:*[^47]
 Having become flesh from thy womb, unsearchable of eternal nature, yet God became man and remained [God], He Who after childbirth preserved thee as Virgin Mother all-immaculate, even as before childbirth, the only Lord: Him do thou diligently implore to grant us great mercy.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thou Who of old didst refresh the three pious youths in the Chaldean flame, with the light-bearing fire of Godhead illumine us also, who cry: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -63,7 +63,7 @@ Having enriched the ends [of the earth] with thy Divine Childbirth by the sweetn
 *Theotokion:*
 He Who prepared thee as His mystical gate and a marvelous protectress unto those on earth, through thee, O Pure One, has granted unto men a door that leads all up unto eternal life, as King and God of all.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Babylonian furnace did not burn the youths, nor did the divine fire consume their spirit; therefore with the children we cry in faith: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -84,7 +84,7 @@ Thou who remained incorrupt after childbirth, O All-Immaculate One: by thy praye
 
 **[Right Page — Fol. 82r]**
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Moses saw thee in the bush upon Mount Sinai, who didst unburnt conceive the Divine Fire in thy womb; and Daniel saw thee as the Uncut Mountain, [and] the Budded Rod, cried Isaiah, from the root of David.
 
 *Troparion:*
@@ -120,7 +120,7 @@ Thou art the joy of Angels, thou art the beauty of the Righteous, thou art the h
 *On Saturday at Compline,*[^48]  
 *Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 4. Heirmos:*
+*Ode 1, Tone 4. Irmos:*
 Israel of old traversed the abyss of the Red Sea with unwetted feet; and by Moses' arms outstretched in the likeness of the Cross, he conquered the power of Amalek in the wilderness.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -145,7 +145,7 @@ Beholding me with thy maternal and gentle eye, O Mother of God, held fast in tri
 *Theotokion:*
 Unto me who am grievously bowed down by distressing sorrows, O Sovereign Lady: as the only merciful, Good Protectress of thy servants, stretch forth a hand of supplication, and deliver me from fierce calamities.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The bow of the mighty has grown weak, and the feeble have girded themselves with strength; therefore my heart has been established in the Lord.
 
 *Troparion:*
@@ -166,7 +166,7 @@ The torment of the multitude of transgressions has come upon us, bearing ruinous
 
 **[Right Page — Fol. 84r]**
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Beholding Thee lifted up upon the Cross, O Sun of righteousness, the Church stood in her order, worthily crying: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -185,7 +185,7 @@ Knowing thee as a painless Healer, I, feeble one, call in spirit and with lips: 
 *Theotokion:*
 Leave me not to be betrayed unto temptations, O Mother of our God: but from every sorrow and human malice preserve me unharmed. For thou art a Helper unto us all.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, my Lord, hast come into the world as Light, the Holy Light Who turnest back from the gloom of ignorance those who praise Thee in faith.
 
 *Troparion:*
@@ -208,7 +208,7 @@ Thou art my protection and continual praise, O Sovereign Lady Theotokos: for tho
 *Theotokion:*
 Have mercy, O Pure One, upon those that honor thy Childbirth, and deliver [us] from torment and human bitterness: for thou hast the power so to do.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from demonic blood by the Blood that mercifully flowed from Thy side.
 
 *Troparion:*
@@ -234,7 +234,7 @@ Overcome the raging wave of my soul: for a multitude of transgressions, temptati
 *Sessional Hymn, Tone 4:*[^49]
 Having darkened my prodigal mind with many transgressions, I cry unto thy mighty protection, O Theotokos: enlighten the pupils of my soul, make the radiant dawn of repentance shine upon me, and clothe me in the armor of light, O Pure Mother of God.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the furnace the fire slew the Chaldeans, but the God of righteousness gave rest unto the righteous Abrahamic children; exceedingly praised Lord and God of our fathers, blessed art Thou!
 
 *Troparion:*
@@ -259,7 +259,7 @@ O Mother of God, Mary, swiftly anticipate thy servant, who is submerged in the t
 *Theotokion:*
 Dispel now human reasonings, O Good Theotokos, since they are the cause of sins, through thy divine prayers; and deliver thy servants from grievous temptation and from every harm.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 O Redeemer of all, Almighty One, having descended into the midst of the flame, Thou didst bedew those who acted piously, and didst teach them to sing: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -280,7 +280,7 @@ Have tenderhearted compassion now upon my supplication, and grant me joy instead
 
 **[Right Page — Fol. 86r]**
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Eve through the disease of disobedience brought in the curse, but thou, O Virgin Theotokos, through the blossoming of thy bearing in the womb didst make blessing bud forth unto the world: therefore we all magnify thee.
 
 *Troparion:*
@@ -311,7 +311,7 @@ Unto me who am oppressed by many sins and calamities, despise me not now, O All-
 *On Sunday at Compline,*[^52]  
 *Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 4. Heirmos:*
+*Ode 1, Tone 4. Irmos:*
 Israel of old traversed the abyss of the Red Sea with unwetted feet; and by Moses' arms outstretched in the likeness of the Cross, he conquered the power of Amalek in the wilderness.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -334,7 +334,7 @@ Submerged by the waves of the sea of life, and held fast by fierce temptations, 
 *Theotokion:*
 Look down upon thy servant with thy tenderhearted and quiet eye, and make haste to hear, O Good One, fulfilling the supplication of thy servant, O Most Pure One, and destroying deceitful counsels.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thy Church makes glad in Thee, O Christ, crying: Thou art my strength, O Lord, my refuge, and my establishment.
 
 *Troparion:*
@@ -353,7 +353,7 @@ Look down mercifully upon our lowliness, O Sovereign Lady: that we thy servants 
 *Theotokion:*
 Being ever saved by thy protection from all sorrows, O Good Sovereign Lady, we offer praise unto thy Son.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard report of Thee, O God, and was afraid; I understood Thy works, and was filled with wonder, O Lord: for the earth was full of Thy praise.
 
 *Troparion:*
@@ -378,7 +378,7 @@ Accept Thy most glorious Mother, O Christ, praying for the world, crying mercifu
 *Theotokion:*
 I fall down before thee, O Theotokos, and pray from the depth of my heart: turn away the present temptation from me, that having been delivered from fierce evils, I may offer a hymn unto thy brightness.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 The ungodly shall not see Thy glory, O Christ; but we, rising early from the night, sing of Thee, O Only-Begotten, the Radiance of the Father's glory of the Godhead, O Merciful One.
 
 *Troparion:*
@@ -399,7 +399,7 @@ Who ever praise the hope that we have in thee, O Most Pure One, may we not be pu
 *Theotokion:*
 With thy most pure hand, O All-Lauded One, scatter the enemies that rise up against us: that the wretched ones may understand that we have placed our hope in thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Prefiguring the three-day burial, the Prophet Jonah cried, praying in the sea-monster: From corruption save me, O Jesus, King of powers!
 
 *Troparion:*
@@ -427,7 +427,7 @@ Thou Who didst turn water into wine in Cana of Galilee, O Christ, transform my s
 *Sessional Hymn, Tone 4:*[^53]
 Having darkened my prodigal mind with many transgressions, I cry unto thy mighty protection, O Theotokos: enlighten the pupils of my soul, make the radiant dawn of repentance shine upon me, and clothe me in the armor of light, O Pure Mother of God.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Deliver us not up utterly for Thy Name's sake, neither break Thou Thy covenant, and take not Thy mercy away from us, O Lord God of our fathers, praised above all unto the ages.
 
 *Troparion:*
@@ -448,7 +448,7 @@ O Most Glorious and Pure Mary, praise of the earthly, grant thy help unto us who
 *Theotokion:*
 Having borne God beyond understanding and beyond all nature, O Mary unwedded, Protectress of the faithful: deliver those that honor thee pure and unharmed from sudden temptations, and from human enemies, both visible and invisible.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Stretching forth his hands, Daniel shut the yawning mouths of the lions in the pit; and the youths, lovers of piety, girded with virtue, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -473,7 +473,7 @@ The joy of the Annunciation did Gabriel once bring unto thee, O Pure Virgin, and
 
 ...was dissolved by thy Childbirth. Therefore, having cleansed the despondency of my soul, do thou thyself show me unashamed through thy prayers.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 A cornerstone was cut out without hands from an unquarried mountain, even from thee, O Virgin: Christ, Who joined together the sundered natures. Therefore, rejoicing, we magnify thee, O Theotokos.
 
 *Troparion:*
@@ -501,7 +501,7 @@ Dispel all the counsels of those armed against us, O Mother of God the Most High
 *On Monday at Compline,*[^54]  
 *Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 4. Heirmos:*
+*Ode 1, Tone 4. Irmos:*
 Israel of old traversed the abyss of the Red Sea with unwetted feet; and by Moses' arms outstretched in the likeness of the Cross, he conquered the power of Amalek in the wilderness.
 
 *Verse: Most Holy Lady Theotokos, save us.*

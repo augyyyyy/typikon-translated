@@ -6,7 +6,7 @@
 *Theotokion:* Higher than the Cherubim and Seraphim hast thou been shown to be, O Theotokos; for thou alone didst receive the uncontainable God in thy womb, O Undefiled One; therefore do all we, the faithful, ever bless thee with hymns.
 
 *Canon of the Cross and Resurrection.*
-*Tone 8. Ode 3. Heirmos:* O Lord, Maker of the vault of heaven and Builder of the Church: do Thou establish me in Thy love, O summit of desires, firm support of the faithful, O only Lover of mankind.
+*Tone 8. Ode 3. Irmos:* O Lord, Maker of the vault of heaven and Builder of the Church: do Thou establish me in Thy love, O summit of desires, firm support of the faithful, O only Lover of mankind.
 
 *Troparion 1:* Having alienated myself from the commandment of Him Who truly made me, O Lord, Thou, having fashioned Thyself into my form and taught obedience through Thyself, didst renew me by Thy crucifixion.
 
@@ -15,7 +15,7 @@
 *Theotokion:* Having bodily made Thy dwelling in the Virgin, O Lord, Thou didst appear unto mankind as it was fitting to see Thee; and her hast Thou revealed as truly the Theotokos, and helper of the faithful, O only Lover of mankind.
 
 *Canon to the Most Holy Theotokos.*
-*Tone 8. Ode 3. Heirmos:* Thou art the firm foundation of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee.
+*Tone 8. Ode 3. Irmos:* Thou art the firm foundation of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee.
 
 *Troparion 1:* Grant us help by thy prayers, O All-Pure One, repelling the assaults of grievous tribulations.
 
@@ -24,7 +24,7 @@
 *Troparion 3:* Gird me with power, O All-Pure One, who didst truly bear God in the flesh, the hypostatic Power of the Father.
 
 *Resurrectional Canon.*
-*Tone 8. Ode 4. Heirmos:* Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing; Who, without leaving the bosom of the Father, didst visit our po-...
+*Tone 8. Ode 4. Irmos:* Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing; Who, without leaving the bosom of the Father, didst visit our po-...
 
 === LEAF p882 ===
 ...verty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind.
@@ -36,7 +36,7 @@
 *Theotokion:* Thou art the praise of the faithful, O Unwedded One; thou art the protectress, thou art the refuge of Christians, a wall and a haven; for thou bearest petitions unto thy Son, O All-Blameless One, and dost save from perils those who with faith and love know thee as the pure Theotokos.
 
 *Canon of the Cross and Resurrection.*
-*Tone 8. Ode 4. Heirmos:* I have heard, O Lord, the mystery of Thy dispensation; I considered Thy works, and glorified Thy Godhead.
+*Tone 8. Ode 4. Irmos:* I have heard, O Lord, the mystery of Thy dispensation; I considered Thy works, and glorified Thy Godhead.
 
 *Troparion 1:* The children of the lawless nailed Thee upon the Cross, O Christ God; by which, as Compassionate, Thou didst save those who glorify Thy sufferings.
 
@@ -45,7 +45,7 @@
 *Theotokion:* Pray unto God, Whom thou didst bear, O most pure Mary, to grant unto thy servants the forgiveness of sins.
 
 *Canon to the Most Holy Theotokos.*
-*Tone 8. Ode 4. Same Heirmos.*
+*Tone 8. Ode 4. Same Irmos.*
 *Troparion 1:* O untilled field, who didst bring forth the life-creating ear of corn that gives life unto the world, O Theotokos: save those who sing of thee.
 
 *Troparion 2:* Having been enlightened, we all proclaim thee to be the Theotokos, O All-Pure One; for thou didst bear the Sun of righteousness, O Ever-Virgin.
@@ -53,7 +53,7 @@
 *Troparion 3:* Grant cleansing unto our ignorances, as Thou art sinless, and give peace unto Thy world, O God, through the prayers of her who gave Thee birth.
 
 *Resurrectional Canon.*
-*Tone 8. Ode 5. Heirmos:* Why hast Thou cast me off from Thy presence, O Never-Setting Light, and alien darkness hath covered me, the wretched one? But convert me, and direct my paths unto the light of Thy commandments, I pray.
+*Tone 8. Ode 5. Irmos:* Why hast Thou cast me off from Thy presence, O Never-Setting Light, and alien darkness hath covered me, the wretched one? But convert me, and direct my paths unto the light of Thy commandments, I pray.
 
 === LEAF p883 ===
 *Troparion 1:* Mocked before Thy passion, O Savior, Thou didst endure to be clothed in purple, covering the shapeless nakedness of the first-fashioned; and naked in the flesh wast Thou nailed upon the Cross, stripping off, O Christ, the garment of deadness.
@@ -63,7 +63,7 @@
 *Theotokion:* Having motherly boldness toward thy Son, O All-Pure One, despise not, we pray, the kindred providence for us; for thee alone do Christians mercifully offer unto the Master as propitiation.
 
 *Canon of the Cross and Resurrection.*
-*Tone 8. Ode 5. Heirmos:* Enlighten us by Thy commandments, O Lord, and by Thine arm on high grant us Thy peace, O Lover of mankind.
+*Tone 8. Ode 5. Irmos:* Enlighten us by Thy commandments, O Lord, and by Thine arm on high grant us Thy peace, O Lover of mankind.
 
 *Troparion 1:* Guide us by the power of Thy Cross, O Christ, for by it we fall down before Thee; grant us peace, O Lover of mankind.
 
@@ -72,7 +72,7 @@
 *Theotokion:* Beseech thy Son and our God, O pure and unwedded Mary, most pure one, to send down great mercy upon us, the faithful.
 
 *Canon to the Most Holy Theotokos.*
-*Tone 8. Ode 5. Heirmos:* Rising early from the night, we cry unto Thee: O Lord, save us; for Thou art our God, and we know none other beside Thee.
+*Tone 8. Ode 5. Irmos:* Rising early from the night, we cry unto Thee: O Lord, save us; for Thou art our God, and we know none other beside Thee.
 
 *Troparion 1:* Still the unbearable tempest of my passions, O thou who didst bear God, the Helmsman and Lord.
 
@@ -81,7 +81,7 @@
 *Troparion 3:* O Mary Theotokos, unwedded one: bring to naught the hopes of the enemies, and gladden those who sing of thee.
 
 *Resurrectional Canon.*
-*Tone 8. Ode 6. Heirmos:* Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray; for unto Thee have I cried, and hear me, O God of my salvation.
+*Tone 8. Ode 6. Irmos:* Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray; for unto Thee have I cried, and hear me, O God of my salvation.
 
 *Troparion 1:* By a tree did the author of evil mightily cast me down; but Thou, O Christ, having been lifted up upon the Cross, didst more mightily cast him down, putting him to shame, and didst raise up him who had fallen.
 
@@ -91,7 +91,7 @@
 *Theotokion:* May we be delivered from grievous transgressions by thy petitions, O pure Mother of God; and may we obtain the divine radiance of the Son of God, ineffably incarnate of thee, O Most Pure One.
 
 *Canon of the Cross and Resurrection.*
-*Tone 8. Ode 6. Heirmos:* I will pour out my prayer unto the Lord, and unto Him will I declare my griefs; for my soul is filled with evils, and my life hath drawn near unto hades; and like Jonah I pray: Lead me up from corruption, O God.
+*Tone 8. Ode 6. Irmos:* I will pour out my prayer unto the Lord, and unto Him will I declare my griefs; for my soul is filled with evils, and my life hath drawn near unto hades; and like Jonah I pray: Lead me up from corruption, O God.
 
 *Troparion 1:* Thou didst stretch out Thine hands upon the Cross, healing the hand of the first-fashioned incontinently stretched out in Eden; and having of Thine own will tasted gall, Thou didst save, as Mighty, those who glorify Thy sufferings, O Christ.
 
@@ -100,7 +100,7 @@
 *Theotokion:* Cease not to pray for us, O most pure Theotokos and Virgin, for thou art the firm foundation of the faithful; by hope in thee and love for thee are we strengthened, and Him Who was ineffably incarnate of thee do we glorify.
 
 *Canon to the Most Holy Theotokos.*
-*Tone 8. Ode 6. Heirmos:* Grant me a robe of light, Thou Who deckest Thyself with light as with a garment, O greatly merciful Christ our God.
+*Tone 8. Ode 6. Irmos:* Grant me a robe of light, Thou Who deckest Thyself with light as with a garment, O greatly merciful Christ our God.
 
 *Troparion 1:* A temple of God and an ark, an animate bridal chamber and a heavenly portal, do we, the faithful, proclaim thee to be, O Theotokos.
 
@@ -117,7 +117,7 @@ Having risen from the tomb, Thou didst raise up the dead and didst resurrect Ada
 Having despoiled the kingdoms of hades and resurrected the dead, O Long-Suffering One, Thou didst meet the Myrrh-bearing women, bringing joy instead of sorrow; and unto Thine Apostles Thou didst announce the tokens of victory, O my Savior, Giver of life, and Thou dost enlighten creation, O Lover of mankind! Therefore the world also rejoices together at Thine arising from the dead, O Greatly Merciful One.
 
 *Resurrectional Canon.*
-*Tone 8. Ode 7. Heirmos:* The fire was put to shame before God's condescension in Babylon of old; therefore the Children in the furnace, dancing with joyful foot as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers.
+*Tone 8. Ode 7. Irmos:* The fire was put to shame before God's condescension in Babylon of old; therefore the Children in the furnace, dancing with joyful foot as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers.
 
 *Troparion 1:* The glorious emptying, the divine wealth of Thy poverty, O Christ, amazes the Angels, as they behold Thee nailed upon the Cross to save those who cry with faith: Blessed art Thou, O God of our fathers.
 
@@ -126,7 +126,7 @@ Having despoiled the kingdoms of hades and resurrected the dead, O Long-Sufferin
 *Triadicon:* Proclaiming Thee in orthodox manner as Lord of all, and as the only Father unto the only Only-begotten Son, we bless Thee, and we acknowledge the one upright Spirit proceeding from Thee, co-natural and co-eternal.
 
 *Canon of the Cross and Resurrection.*
-*Tone 8. Ode 7. Heirmos:* The Children having arrived from Judea in Babylon of old, by faith in the Trinity trampled down the flame of the furnace, singing: O God of our fathers, blessed art Thou.
+*Tone 8. Ode 7. Irmos:* The Children having arrived from Judea in Babylon of old, by faith in the Trinity trampled down the flame of the furnace, singing: O God of our fathers, blessed art Thou.
 
 *Troparion 1:* Thou didst work salvation in the midst of the earth, as was prophesied, O God; for having been lifted up upon the Tree, Thou didst call all who cry with faith: O God of our fathers, blessed art Thou.
 
@@ -135,7 +135,7 @@ Having despoiled the kingdoms of hades and resurrected the dead, O Long-Sufferin
 *Triadicon:* We worship the Father, and honor the Son, and the Holy Spirit, confessing three consubstantial Hypostases, and one God and Lord, crying aloud: O God of our fathers, blessed art Thou.
 
 *Canon to the Most Holy Theotokos.*
-*Tone 8. Ode 7. Same Heirmos.*
+*Tone 8. Ode 7. Same Irmos.*
 *Troparion 1:* Having become incarnate from virginal loins, Thou didst appear for our salva-...
 
 === LEAF p886 ===
@@ -146,7 +146,7 @@ Having despoiled the kingdoms of hades and resurrected the dead, O Long-Sufferin
 *Troparion 2:* Fill all with wisdom and divine power, O hypostatic Wisdom of the Most High, through the Theotokos, who sing unto Thee with faith: O God of our fathers, blessed art Thou.
 
 *Resurrectional Canon.*
-*Tone 8. Ode 8. Heirmos:* Sevenfold did the Chaldean tormentor furiously heat the furnace for the godly ones; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, sing; ye people, supremely exalt Him unto all the ages.
+*Tone 8. Ode 8. Irmos:* Sevenfold did the Chaldean tormentor furiously heat the furnace for the godly ones; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, sing; ye people, supremely exalt Him unto all the ages.
 
 *Troparion 1:* The supremely divine power of Jesus' Godhead hath divinely shone forth in us; for having tasted death on the Cross in the flesh for all, He destroyed the power of hades: Whom unceasingly, ye children, bless; ye priests, sing; ye people, supremely exalt Him unto all the ages.
 
@@ -155,7 +155,7 @@ Having despoiled the kingdoms of hades and resurrected the dead, O Long-Sufferin
 *Triadicon:* The thrice-radiant Godhead, shining forth one radiance from one three-hypostatic essence—the unoriginate Begetter, the Word consubstantial with the Father, and the co-reigning, consubstantial Spirit—ye children, bless; ye priests, sing; ye people, supremely exalt Him unto all the ages.
 
 *Canon of the Cross and Resurrection.*
-*Tone 8. Ode 8. Heirmos:* Having become victors over the tormentor and the flame by Thy grace, cleaving earnestly unto Thy commandments, the Children cried: Bless the Lord, all ye works of the Lord.
+*Tone 8. Ode 8. Irmos:* Having become victors over the tormentor and the flame by Thy grace, cleaving earnestly unto Thy commandments, the Children cried: Bless the Lord, all ye works of the Lord.
 
 *Troparion 1:* Him Who stretched out His hands upon the Tree unto me who was naked, and calls me to be warmed by His comely nakedness: bless the Lord, all ye works of the Lord, and supremely exalt Him unto all the ages.
 
@@ -165,7 +165,7 @@ Having despoiled the kingdoms of hades and resurrected the dead, O Long-Sufferin
 *Triadicon:* The indivisible three-hypostatic Godhead depicted in three Persons, in one essence and glory: bless the Lord, all ye works of the Lord, sing and supremely exalt Him unto all the ages.
 
 *Canon to the Most Holy Theotokos.*
-*Tone 8. Ode 8. Heirmos:* The King of heaven, Whom the angelic hosts hymn: praise and supremely exalt Him unto all the ages.
+*Tone 8. Ode 8. Irmos:* The King of heaven, Whom the angelic hosts hymn: praise and supremely exalt Him unto all the ages.
 
 *Troparion 1:* Quench the fiery and flaming arrows of the adversaries directed against us, that we may sing of thee unto all the ages.
 
@@ -176,7 +176,7 @@ Having despoiled the kingdoms of hades and resurrected the dead, O Long-Sufferin
 *My soul magnifies the Lord:*
 
 *Resurrectional Canon.*
-*Tone 8. Ode 9. Heirmos:* Heaven was amazed thereat, and the ends of the earth were astonished, that God appeared bodily unto mankind, and thy womb became more spacious than the heavens; therefore the hierarchies of angels and men magnify thee as Theotokos.
+*Tone 8. Ode 9. Irmos:* Heaven was amazed thereat, and the ends of the earth were astonished, that God appeared bodily unto mankind, and thy womb became more spacious than the heavens; therefore the hierarchies of angels and men magnify thee as Theotokos.
 
 *Troparion 1:* Being simple by Thy divine and unoriginate nature, Thou didst become composite by the assumption of the flesh, having hypostasized it within Thyself, O Word of God; and having suffered as man, Thou didst remain beyond passions as God; therefore in two natures, indivisibly and without confusion, we magnify Thee.
 
@@ -185,7 +185,7 @@ Having despoiled the kingdoms of hades and resurrected the dead, O Long-Sufferin
 *Theotokion:* Thou wast revealed, O Virgin Mother of God, having beyond nature borne in the flesh God the Word, Whom the Father belched forth from His heart before all ages as Good; Whom we now understand to be higher than bodily forms, even though He clothed Himself in a body.
 
 *Canon of the Cross and Resurrection.*
-*Tone 8. Ode 9. Heirmos:* Every hearing was affrighted at the ineffable condescension of God, that the Most High willingly came down even unto the flesh from the Virgin's womb, having become man; therefore, we the faithful magnify the most pure Theotokos.
+*Tone 8. Ode 9. Irmos:* Every hearing was affrighted at the ineffable condescension of God, that the Most High willingly came down even unto the flesh from the Virgin's womb, having become man; therefore, we the faithful magnify the most pure Theotokos.
 
 *Troparion 1:* We know Thee, O Son, to be God by nature, conceived in the womb of the Mother of God, and having become...
 
@@ -197,7 +197,7 @@ Having despoiled the kingdoms of hades and resurrected the dead, O Long-Sufferin
 *Theotokion:* Direct, and prosper, and reign, O Son of the Mother of God, subduing the Ishmaelite people that war against us, granting unto our pious Emperor (Name) the Cross together with the spear as an invincible weapon, when he comes unto Thee.
 
 *Canon to the Most Holy Theotokos.*
-*Tone 8. Ode 9. Heirmos:* Confessing thee to be truly the Theotokos, having been saved through thee, O pure Virgin: with the bodiless choirs we magnify thee.
+*Tone 8. Ode 9. Irmos:* Confessing thee to be truly the Theotokos, having been saved through thee, O pure Virgin: with the bodiless choirs we magnify thee.
 
 *Troparion 1:* Thy memory is full of joy and gladness, pouring forth healings unto those who draw near, who piously proclaim thee to be the Theotokos.
 

@@ -44,7 +44,7 @@
 
 ## SUNDAY MIDNIGHT OFFICE (TONE 8)
 
-*Canon to the Holy Trinity, Tone 8. Ode 1. Heirmos: Arming... (Въоружена):*[^213] Unto the Thrice-radiant King and Builder and Provider of all, and unto the one God in one Godhead existing, offering single and common divine glory unto the One Beginning, singing the Thrice-Holy hymn:
+*Canon to the Holy Trinity, Tone 8. Ode 1. Irmos: Arming... (Въоружена):*[^213] Unto the Thrice-radiant King and Builder and Provider of all, and unto the one God in one Godhead existing, offering single and common divine glory unto the One Beginning, singing the Thrice-Holy hymn:
 
 *Troparion:* Having directed our journey on high by river-like divine revelations, let us glorify the God-originating Essence in the unity of co-eternal, unoriginate glory in Three Persons: Father, and Son, and Holy Spirit, all-effecting and all-powerful!
 
@@ -52,7 +52,7 @@
 
 *Theotokion:* O unwedded one, having given birth unto Christ, Who assumed our nature, O most pure one [p192LA] and remained without change both [natures]: entreat Him unceasingly to grant remission of my sins!
 
-*Ode 3. Heirmos: The Affirmation...* Thee, the unapproachable God and King of glory, high upon the throne the heavenly [powers] beheld, Whom Cherubim and Seraphim glorify with unceasing hymns, the One Principle and Three-Hypostatic!
+*Ode 3. Irmos: The Affirmation...* Thee, the unapproachable God and King of glory, high upon the throne the heavenly [powers] beheld, Whom Cherubim and Seraphim glorify with unceasing hymns, the One Principle and Three-Hypostatic!
 
 *Troparion:* The Word, Who from the Father alone was born as from Mind, and the Spirit proceeding incomprehensibly by all human thoughts: receiving through scriptural teachings, we revere the One God, Thrice-radiant!
 
@@ -64,7 +64,7 @@
 
 *Glory... Both now... Theotokion:* Having given birth unto the ineffable and changeless God, Who ever delivers from sins and falls [p193LA] indolence, transform the sorrows of my heart, O good one, by thy maternal supplications, that I also with thanksgiving may cry unto thee, O Mary, Birthgiver of God: have mercy on thine own flock which thou hast acquired, O most immaculate one!
 
-*Ode 4. Heirmos: Thou art Christ God, Thou art...*[^215]
+*Ode 4. Irmos: Thou art Christ God, Thou art...*[^215]
 
 *Troparion:* The Dawns of the Godhead Thou didst manifest unto those in darkness, brightly dispersing all the soul's night, and the Sun of righteousness shone forth: simple indeed in Essence, but thrice-radiant in Persons, Whom we hymn in everlasting glory!
 
@@ -74,7 +74,7 @@
 
 *Theotokion:* Fair alone did the all-effecting and God-originating Word find thee from the ages, loving thy beauty, and dwelt within thee, renewing all human nature: Whom entreat unceasingly to deliver us from every torment!
 
-*Ode 5. Heirmos: Why hast Thou cast me off...*[^216]
+*Ode 5. Irmos: Why hast Thou cast me off...*[^216]
 
 *Troparion:* The co-eternal Three Persons of glory, the divine Essence dividing and uniting Thee as the One God, we faithfully cry: O One-Principle Holy Trinity, deliver Thy servants [p194LA] from every affliction and sorrow!
 
@@ -84,7 +84,7 @@
 
 *Theotokion:* O Mother of God, Maiden Virgin most pure and immaculate, graced of God: by thy prayers entreat thy Son and God, O all-honorable one, swiftly to deliver thy servants now from passions!
 
-*Ode 6. Heirmos: Cleanse me, O Savior...*[^217]
+*Ode 6. Irmos: Cleanse me, O Savior...*[^217]
 
 *Troparion:* Imitating the ranks of heavenly minds, O all-ruling Trinity, supersubstantial unto all, we glorify Thee with thrice-holy hymns with our faithful lips!
 
@@ -98,7 +98,7 @@
 
 *Theotokion:* We ever give thanks unto God for thee, we magnify [thee] faithfully and worship, unceasingly hymning thy childbirth, O thou full of grace; we unceasingly hymn thee, saved, O all-merciful Virgin: that by God [thou mayest deliver us] from the snatching of demons and from the trial of the dread Day of Judgment, that we thy servants may not be put to shame!
 
-*Ode 7. Heirmos: The condescension of God...*[^219]
+*Ode 7. Irmos: The condescension of God...*[^219]
 
 *Troparion:* By Thine ineffable wisdom, show forth the order of goodness, that Thy servant may freely be shown mercy; look upon my prayer, and ever free and deliver [me], O Trinity-Unity God, granting deliverance from sins and passions!
 
@@ -108,7 +108,7 @@
 
 *Theotokion:* Fallen into mortification through sins, O most pure one, I flee unto thee with faith, O Most Pure, Originator of life: by thy prayers make thy servant alive, and deliver from all temptations and passions!
 
-*Ode 8. Heirmos: Sevenfold...*[^220]
+*Ode 8. Irmos: Sevenfold...*[^220]
 
 *Troparion:* Being the unwaning Light, thrice-shining and thrice-radiant, One Principle, One Dominion [p196LA] simple, incomprehensible God: enlighten now my dark-figured heart, make it radiant and light-bearing to hymn Thee!
 
@@ -118,7 +118,7 @@
 
 *Theotokion:* The unwaning Sun shone upon earth, for Whose sake, from thy virginal birth, O most pure Lady, He delivered mankind from idolatrous darkness: therefore enlighten with light and preserve thy servants who hymn thee!
 
-*Ode 9. Heirmos: Thee, unwedded...*[^221]
+*Ode 9. Irmos: Thee, unwedded...*[^221]
 
 *Troparion:* O King of glory and All-Holder of all, primordial Essence, from the beginning and Life-originating, Who wast well-pleased to bring [us] forth from non-being, compassionate, loving mankind: we sinners now glorify Thee, the unoriginate Trinity, asking remission, profound humility, and oneness of mind for the Churches!
 
@@ -204,7 +204,7 @@
 
 *And the Prayer: "Save, O God, Thy people..." and the rest.*
 
-*Canon of the Resurrection, Tone 8. Ode 1. Heirmos:*[^227] The weapon-bearing Pharaoh did the wonderworking rod of Moses of old submerge, striking crosswise and dividing the sea, and saving fleeing Israel, walking on foot, sending up a hymn unto God!
+*Canon of the Resurrection, Tone 8. Ode 1. Irmos:*[^227] The weapon-bearing Pharaoh did the wonderworking rod of Moses of old submerge, striking crosswise and dividing the sea, and saving fleeing Israel, walking on foot, sending up a hymn unto God!
 
 *Troparion:* How shall we not marvel at the almighty Godhead of Christ? For from the passion He pours forth dispassion and incorruption unto all, and from His holy rib a fountain dripping immortality, and life from the tomb, co-essential!
 
@@ -212,7 +212,7 @@
 
 *Theotokion:* Most glorious things were spoken concerning thee throughout generations of generations, who didst receive the Word of God in thy womb, yet remaining pure, O Theotokos Mary: therefore we glorify thee, our true protectress after God!
 
-*Another Heirmos: Having traversed the water as upon dry land...*[^228]
+*Another Irmos: Having traversed the water as upon dry land...*[^228]
 
 *Troparion:* The painful gates were lifted up, and the gatekeepers of Hades were terrified, beholding the Most High of all nature [descending] unto the nethermost parts!
 
@@ -222,7 +222,7 @@
 
 *Theotokion:* Thee all we Christians have as our refuge and wall, and thee do we glorify unceasingly, O Unwedded One!
 
-*Another, to the Theotokos, Heirmos, of the same Tone:*
+*Another, to the Theotokos, Irmos, of the same Tone:*
 
 *Troparion:* Grant us help by thy prayers, all-venerable one, repelling the onslaught of bitter griefs!
 
@@ -230,7 +230,7 @@
 
 *Theotokion:* Gird me with power, O all-pure one, who didst give birth from the womb in the flesh to the true God, the hypostatic Power!
 
-*Ode 4. Heirmos:*[^230] Thou art my Lord, O Christ, Thou art also my power, Thou art my God, Thou art my rejoicing, Who leaving not the Father's bosom, hast visited our poverty in mercy; therefore with the Prophet Habakkuk I cry: Glory to Thy power, O Lover of mankind!
+*Ode 4. Irmos:*[^230] Thou art my Lord, O Christ, Thou art also my power, Thou art my God, Thou art my rejoicing, Who leaving not the Father's bosom, hast visited our poverty in mercy; therefore with the Prophet Habakkuk I cry: Glory to Thy power, O Lover of mankind!
 
 *Troparion:* Loving me that was hostile, Thou in marvelous condescension didst come down to earth, O Savior,[^231] not rejecting the reproach of my extreme poverty; and remaining in the height of Thine all-pure glory, Thou didst glorify him that was dishonored before!
 
@@ -238,7 +238,7 @@
 
 *Theotokion:* Thou art the boast of the faithful, O unwedded Virgin; thou art our protection and shelter; thou art the refuge of Christians, a wall and a ha [p203LA] ven; for unto thy Son thou dost bear prayers, O spotless one, saving from perils those who with faith and love know thee as pure Theotokos!
 
-*Another Canon, of the Cross. Heirmos: I have heard...*[^232]
+*Another Canon, of the Cross. Irmos: I have heard...*[^232]
 
 *Troparion:* The lawless children nailed Thee to the Cross, O Christ, whereby, O Merciful Savior, Thou didst save those who glorify Thy marvelous deeds!
 
@@ -246,13 +246,13 @@
 
 *Theotokion:* Pray to thy strong God, O all-pure one, to save His flock from affliction and sorrows, and from every harm of the adversary!
 
-*Another, to the Theotokos. Heirmos: Having brought forth the lifegiving ear of corn, O untilled field, which gives life to the world, O Theotokos, save those who praise thee!*
+*Another, to the Theotokos. Irmos: Having brought forth the lifegiving ear of corn, O untilled field, which gives life to the world, O Theotokos, save those who praise thee!*
 
 *Troparion:* All proclaim thee, all-pure Theotokos, as enlightenment; for thou, ever-Virgin, hast given birth to the Sun of Righteousness!
 
 *Theotokion:* Grant us cleansing of our ignorances, as Sinless One, God of all the world, by the prayers of her who gave birth to Thee!
 
-*Ode 5. Heirmos:*[^233] Why hast Thou cast me away from Thy face, O Never-setting Light, and an alien darkness has covered me, the wretched one? But turn me unto the light of Thy commandments, and direct my ways, I pray Thee!
+*Ode 5. Irmos:*[^233] Why hast Thou cast me away from Thy face, O Never-setting Light, and an alien darkness has covered me, the wretched one? But turn me unto the light of Thy commandments, and direct my ways, I pray Thee!
 
 *Troparion:* Enduring to be clothed in the purple robe of reproach, covering the ill-formed blessedness of the first-fashioned, Thou wast nailed naked upon the Cross, O Christ, stripping off the garment of mortality!
 
@@ -260,7 +260,7 @@
 
 *Theotokion:* Having maternal boldness toward thy Son, O all-pure one, despise not our race, we pray thee; for thee alone do we offer unto the Master as prayerful propitiation!
 
-*Another Canon, of the Cross. Heirmos: Enlighten us by Thy commandments...*[^234]
+*Another Canon, of the Cross. Irmos: Enlighten us by Thy commandments...*[^234]
 
 *Troparion:* Guide us by the power of Thy Cross, O Lord, Lover of mankind; for unto Thee do we fall down: grant us Thy peace, O only Plenteous-in-mercy!
 
@@ -268,7 +268,7 @@
 
 *Theotokion:* Pray to thy Son and our God, O unwedded Bride, pure Mother, to send down great mercy upon the faithful!
 
-*Another, to the Theotokos, of the same Heirmos:*
+*Another, to the Theotokos, of the same Irmos:*
 
 *Troparion:* Quench the uncontrollable surging of my passions, for thou didst give birth to the Helmsman and Lord!
 
@@ -276,7 +276,7 @@
 
 *Theotokion:* O Mary, Bride of God, destroy the armies of the enemy, and make those who hymn thee to rejoice!
 
-*Ode 6. Heirmos:*[^235] Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and hear me, O God of my salvation!
+*Ode 6. Irmos:*[^235] Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and hear me, O God of my salvation!
 
 *Troparion:* By a tree did the ancient evil one mightily cast me down; but Thou Thyself, being hanged, O Christ, didst mightily cast him down by the Cross, and didst raise up the fallen, [created in Thine] image!
 
@@ -284,7 +284,7 @@
 
 *Theotokion:* May we be delivered through thee from bitter transgressions, prayer of mercy, O pure Theotokos; and may we obtain, O all-pure one, divine illumination through the Son of God ineffably incarnate of thee!
 
-*Another Canon, of the Cross. Heirmos: I will pour out my prayer unto the Lord...*[^236]
+*Another Canon, of the Cross. Irmos: I will pour out my prayer unto the Lord...*[^236]
 
 *Troparion:* Stretching out Thy palms upon the Cross, Thou didst heal the unrestrainedly outstretched hand of the first-fashioned in Eden; and of Thine own will Thou didst taste gall, O Christ, and didst save from corruption, as Good One, those who praise Thee, O Lord!
 
@@ -292,7 +292,7 @@
 
 *Theotokion:* Cease not to pray for us, O all-pure Theotokos Virgin, for thou art the confirmation of the faithful, and by hope in thee are we strengthened; therefore do we glorify God Who was incarnate of thee!
 
-*Another, to the Theotokos. Heirmos: Grant me a robe...*
+*Another, to the Theotokos. Irmos: Grant me a robe...*
 
 *Troparion:* The faithful proclaim thee as the Church and Ark of God, the ensouled bridal chamber, and the Heavenly Gate, O Theotokos!
 
@@ -300,7 +300,7 @@
 
 *Theotokion:* The Word of God showed thee, O Virgin, unto men as Queen of barren virgins; for through thee the Most High came down unto us, as Protectress!
 
-*Ode 7. Heirmos:*[^237] At God's condescension the fire was ashamed in Babylon of old; therefore the Children in the furnace, dancing with joyful foot [p206LA] as in light, sang: Blessed [art Thou, O God of our Fathers]!
+*Ode 7. Irmos:*[^237] At God's condescension the fire was ashamed in Babylon of old; therefore the Children in the furnace, dancing with joyful foot [p206LA] as in light, sang: Blessed [art Thou, O God of our Fathers]!
 
 *Troparion:* At the glorious condescension of the divine wealth, at Thy poverty, O Christ, the angelic ranks are amazed, beholding Thee nailed upon the Cross, that Thou mightest save those crying in faith: Blessed is the God of our Fathers!
 
@@ -308,7 +308,7 @@
 
 *Troparion:* Proclaiming orthodoxly from the Father the Lord of all, the Only-begotten Son from the One Father, we have beheld the one upright Spirit proceeding from Thee, co-natural and co-eternal!
 
-*Another Canon, of the Cross. Heirmos: He Who from the Father...*[^238]
+*Another Canon, of the Cross. Irmos: He Who from the Father...*[^238]
 
 *Troparion:* Spreading out upon the Tree like a fruitful vine, O Master, pouring forth the wine of immortality, O Christ, gladdening the hearts of those crying in spirit: Blessed art Thou, O God of our Fathers!
 
@@ -316,7 +316,7 @@
 
 *Theotokion:* Incarnate from the virginal womb, Thou didst appear for our salvation; therefore, entering by Thy Trinity, we cry orthodoxly to the Theotokos: Blessed art Thou, O God of our Fathers!
 
-*Another, to the Most Holy Theotokos, of the same Heirmos:*
+*Another, to the Most Holy Theotokos, of the same Irmos:*
 
 *Troparion:* Incarnate of the virginal womb, Thou didst appear for our salvation; therefore, knowing Thy Mother to be the Theotokos, we cry thankfully: [Blessed art Thou], O God of our Fathers!
 
@@ -324,7 +324,7 @@
 
 *Theotokion:* The hypostatic Wisdom of the Most High filled all the divine powers with wisdom, for the sake of the Theotokos, of those crying in faith: Blessed art Thou, O God of our Fathers!
 
-*Ode 8. Heirmos:*[^239] Sevenfold did the Chaldean tyrant fiercely heat the furnace for the pious children; but beholding them saved by a better power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Christ unto the ages!
+*Ode 8. Irmos:*[^239] Sevenfold did the Chaldean tyrant fiercely heat the furnace for the pious children; but beholding them saved by a better power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Christ unto the ages!
 
 *Troparion:* The co-essential Godhead, the all-divine power, has divinely shone upon us; for having manifestly tasted death in the flesh, by the Crucifixion He destroyed the strength of Hades; Whom we unceasingly hymn: Ye children, bless; ye priests, hymn; ye people, supremely exalt!
 
@@ -332,7 +332,7 @@
 
 *Troparion:* The Thrice-radiant Godhead, shining in one ray from the one three-hypostatic nature: the unoriginate Father, the Word consubstantial with the Father, and the reigning consubstantial Spirit, we hymn: Ye children, bless; ye priests...
 
-*Another Canon, of the Cross. Heirmos: Unto the Victor...*[^240]
+*Another Canon, of the Cross. Irmos: Unto the Victor...*[^240]
 
 *Troparion:* Having stretched out His hands upon the Tree, naked, calling [all] to be warmed by His noble nakedness: Bless and supremely exalt...
 
@@ -340,7 +340,7 @@
 
 [p208LA] *Theotokion:* Thou didst appear, O Virgin, as daughter of fallen Adam; for thou art the divine [mother] of Him Who renewed our nature, Whom we hymn: Bless...
 
-*Another, to the Most Holy Theotokos. Heirmos: The King of Heaven, Whom...*
+*Another, to the Most Holy Theotokos. Irmos: The King of Heaven, Whom...*
 
 *Troparion:* Quench the assault of the adversaries and the fiery burning arrows, that we may hymn thee, pure one, unto the ages!
 
@@ -348,7 +348,7 @@
 
 *Theotokion:* With radiant splendor, He Who is unapproachable Light, dwelling within thee, O Virgin, showed thee forth as light unto all ages!
 
-*Ode 9. Heirmos:*[^241] Thee, unwedded Mother of God the Most High; thee, who beyond mind didst give birth by the Word to the truly existing God, higher than the all-pure Hosts, in unceasing doxologies do we magnify!
+*Ode 9. Irmos:*[^241] Thee, unwedded Mother of God the Most High; thee, who beyond mind didst give birth by the Word to the truly existing God, higher than the all-pure Hosts, in unceasing doxologies do we magnify!
 
 *Troparion:* Thee, Who didst raise up fallen Adam, glorifying him with Thyself in the heavens, O Christ, as King of all and Lord, in unceasing hymns do we magnify!
 
@@ -356,7 +356,7 @@
 
 *Theotokion:* Thee, who didst bear in thine arms the invisible God, Who is hymned on high by the Hosts, and through thee ever granting us salvation in the resurrection, do we magnify!
 
-*Another Canon, of the Cross. Heirmos: In truth [Theotokos]...*[^242]
+*Another Canon, of the Cross. Irmos: In truth [Theotokos]...*[^242]
 
 *Troparion:* The Tree of Thy Cross was revealed, O Christ, upon which stretching out Thy divine palms, Thou didst plant righteousness in the world, O Christ!
 
@@ -364,7 +364,7 @@
 
 [p209LA] *Theotokion:* Receptacle of Light, O blessed of God, for the sake of the Radiance enlighten my heart, driving away the cloud of despondency, and chasing away the darkness of sin, O thou who didst give birth to the Sinless One!
 
-*Another, to the Theotokos, of the same Heirmos:*
+*Another, to the Theotokos, of the same Irmos:*
 
 *Troparion:* Thy memory fills with joy and gladness those who draw near, pouring forth healings, who piously confess thee as Theotokos!
 
@@ -435,7 +435,7 @@
 [^210]: CS rubric: 'въсто : ~'. Abbreviation for 'Восточны' (Stichera Anatolika / Eastern Stichera).
 [^211]: CS rubric: 'інь по а́ꙁбȣдѣ ·'. The assigned Aposticha Stichera of Tone 8 form an alphabetical acrostic in Byzantine Greek (κατ' ἀλφάβητον: Χριστὸν δοξολογήσωμεν... / Ψαλμοῖς καὶ ὕμνοις... / Ὦ Δέσποτα τῶν ἁπάντων...).
 [^212]: Fiol records this Dismissal Theotokion of Tone 8 (*Воскресный Богородиченъ отпустительный*) with the abbreviated rubric `в с ла и҃ ·` (*Воскресный, слава и нынѣ, гласъ 8*). In the liturgical tradition, it functions as the Saturday Vespers dismissory Theotokion following the Resurrection Troparion *С высоты снизшелъ еси*.
-[^213]: The Sunday Midnight Office Canon to the Holy Trinity (*Канонъ Троиченъ на полунощницѣ, гласъ 8*), attributed to St. Metrophanes of Smyrna or St. John of Damascus. Fiol provides the heirmos model incipit *Въоружена* (referring to the classic Ode 1 heirmos *Въоружена фараона погрузи*) followed immediately by the full text of the Triadikos heirmos (Greek: *Τρισφαεῖ καὶ παντουργῷ Βασιλεῖ...*).
+[^213]: The Sunday Midnight Office Canon to the Holy Trinity (*Канонъ Троиченъ на полунощницѣ, гласъ 8*), attributed to St. Metrophanes of Smyrna or St. John of Damascus. Fiol provides the irmos model incipit *Въоружена* (referring to the classic Ode 1 irmos *Въоружена фараона погрузи*) followed immediately by the full text of the Triadikos heirmos (Greek: *Τρισφαεῖ καὶ παντουργῷ Βασιλεῖ...*).
 [^214]: Fiol designates this hymn with the concise rubric `т҃ъ гла и҃` (*Троиченъ, гласъ 8*), reflecting the ancient Studite-Jerusalem hybrid usage where the Triadikon kathisma of the Midnight Office is sung following Ode 3 of the canon prior to the Theotokion.
 [^215]: The printed incipit *Ты еси Х[ристе] Б[о]гъ ты* corresponds to the Greek heirmos *Σὺ μου ἰσχύς, Κύριε, σὺ μου καὶ δύναμις* (Slavonic: *Ты моя крѣпость, Господи, Ты моя и сила*). In accordance with Statutory Mandate 16, printed incipits are preserved as inked without unwritten liturgical interpolation.
 [^216]: Printed incipit *Въскоую м[ѧ] ѿрину* corresponds to the Greek heirmos *Ἵνα τί με ἀπώσω ἀπὸ τοῦ προσώπου σου* (Slavonic: *Вскую мя отринулъ еси отъ лица Твоего*).
@@ -450,21 +450,21 @@
 [^225]: The Hymns of Degrees (*Степенна* / Anabathmoi) of Tone 8 comprise four antiphons based on Psalms 119–132 [LXX]. Fiol's 1491 edition preserves the archaic South Slavic textual witness.
 [^226]: Versification per the Septuagint (LXX Ps. 131:8, 1; Masoretic Ps. 132:8, 1). This is followed by the rubrics for the Sunday Matins Gospel cycle: *Let every breath... Verse: Praise God in His saints (LXX Ps. 150:1)*, *Resurrection Gospel, Reading 1*, *Having beheld the Resurrection of Christ*, and *Psalm 50*.
 [^227]: The Sunday Matins Canon of the Resurrection, Tone 8 (*Канонъ Воскресенъ, гласъ 8*), composed by St. John of Damascus. Heirmos 1: Greek *Ἁρματηλάτην Φαραὼ ἐβύθισε, τερατουργοῦσα ποτέ, Μωσαϊκὴ ῥάβδος σταυροτύπως πλήξασα* (Slavonic: *Вооруженнаго фараона погрузи чудотворяй древле Моисейскїй жезлъ крестообразно поразивъ*).
-[^228]: Greek: *Ὑγρὰν διοδεύσας ὡσεὶ ξηράν* (Slavonic: *Воду прошедъ яко сушу*), the heirmos model for the second canon of Sunday Matins (the Canon of the Cross and Resurrection).
+[^228]: Greek: *Ὑγρὰν διοδεύσας ὡσεὶ ξηράν* (Slavonic: *Воду прошедъ яко сушу*), the irmos model for the second canon of Sunday Matins (the Canon of the Cross and Resurrection).
 [^229]: Physical leaf p201 is missing in this surviving printed exemplar, as indicated by the modern archival binder's notice inserted into the facsimile (*ЭТОГО ЛИСТА В КНИГЕ НЕТ*). The missing leaf encompasses the conclusion of the second canon of Sunday Matins (Tone 8, Ode 1) and Ode 3 with its sessional hymns and Theotokia leading into Ode 4.
-[^230]: Heirmos of Ode 4, Tone 8: *Ты ми, Христе, Господь, Ты же ми и сила, Ты ми Богъ, Ты ми и радованіе...* (Greek: *Σύ μου ἰσχύς, Κύριε, σύ μου καὶ δύναμις, σὺ Θεός μου, σύ μου ἀγαλλίαμα...* / Habakkuk 3:2).
+[^230]: Irmos of Ode 4, Tone 8: *Ты ми, Христе, Господь, Ты же ми и сила, Ты ми Богъ, Ты ми и радованіе...* (Greek: *Σύ μου ἰσχύς, Κύριε, σύ μου καὶ δύναμις, σὺ Θεός μου, σύ μου ἀγαλλίαμα...* / Habakkuk 3:2).
 [^231]: Epigraphic witness: Fiol's text reads `др̃де` in the first troparion (*сниде на землю др̃де Спасе*), an archaic or corrupt Slavonic rendering for Greek *εὔσπλαγχνε* (Compassionate One / Merciful One; standard later Church Slavonic: *милосерде*).
-[^232]: Printed incipit of the Ode 4 heirmos of the Canon of the Cross: *Услыша* (Greek: *Εἰσακήκοα Κύριε τὴν ἀκοὴν τῆς σῆς οἰκονομίας...* / Slavonic: *Услышахъ, Господи, слухъ Твоего смотренія...*).
-[^233]: Heirmos of Ode 5, Tone 8: *Вскую мя отринулъ еси отъ лица Твоего, Свѣте незаходимый...* (Greek: *Ἵνα τί με ἀπώσω ἀπὸ τοῦ προσώπου σου, τὸ φῶς τὸ ἄδυτον...*).
-[^234]: Printed incipit of the Ode 5 heirmos of the Canon of the Cross: *Просвѣти насъ повелѣньми Твоими, Господи...* (Greek: *Φώτισον ἡμᾶς τοῖς προστάγμασί σου, Κύριε...*).
-[^235]: Heirmos of Ode 6, Tone 8: *Очисти мя, Спасе, многа бо беззаконїя моя...* (Greek: *Ἱλάσθητί μοι Σωτήρ, πολλαὶ γὰρ αἱ ἀνομίαι μου...*).
-[^236]: Printed incipits of Ode 6 heirmoi: Canon of the Cross (*Молитву пролїю ко Господу...* / Greek: *Τὴν δέησιν ἐκχεῶ πρὸς Κύριον...*) and Theotokion (*Ризою мя одѣй свѣтлою...* / Greek: *Χιτῶνά μοι παράσχου φωτεινόν...*).
-[^237]: Heirmos of Ode 7, Tone 8: *Божїя снисхожденїя огнь устыдеся въ Вавилонѣ иногда...* (Greek: *Θεοῦ συγκατάβασιν πῦρ ᾐδέσθη ἐν Βαβυλῶνι ποτέ...*).
-[^238]: Printed incipit of Ode 7 heirmos of the Canon of the Cross: *Иже отъ Отца...*
-[^239]: Heirmos of Ode 8, Tone 8: *Седмерицею пещь халдейскїй мучитель...* (Greek: *Ἑπταπλασίως κάμινον τῶν Χαλδαίων ὁ τύραννος...*).
-[^240]: Printed incipit of Ode 8 heirmos of the Canon of the Cross: *Побѣдителю...* (*Христосъ пропятый на древѣ...* / Greek: *Νικητὴν τυράννου...*).
-[^241]: Heirmos of Ode 9, Tone 8: *Тя, безневѣстную Матерь Бога Вышняго...* (Greek: *Τὴν ἀπειρόγαμον Θεοῦ Μητέρα τοῦ Ὑψίστου...*).
-[^242]: Printed incipit of Ode 9 heirmos of the Canon of the Cross: *Воистинну Богородицу Тя исповѣдуемъ...* (Greek: *Κυρίως Θεοτόκον, σὲ ὁμολογοῦμεν...*).
+[^232]: Printed incipit of the Ode 4 irmos of the Canon of the Cross: *Услыша* (Greek: *Εἰσακήκοα Κύριε τὴν ἀκοὴν τῆς σῆς οἰκονομίας...* / Slavonic: *Услышахъ, Господи, слухъ Твоего смотренія...*).
+[^233]: Irmos of Ode 5, Tone 8: *Вскую мя отринулъ еси отъ лица Твоего, Свѣте незаходимый...* (Greek: *Ἵνα τί με ἀπώσω ἀπὸ τοῦ προσώπου σου, τὸ φῶς τὸ ἄδυτον...*).
+[^234]: Printed incipit of the Ode 5 irmos of the Canon of the Cross: *Просвѣти насъ повелѣньми Твоими, Господи...* (Greek: *Φώτισον ἡμᾶς τοῖς προστάγμασί σου, Κύριε...*).
+[^235]: Irmos of Ode 6, Tone 8: *Очисти мя, Спасе, многа бо беззаконїя моя...* (Greek: *Ἱλάσθητί μοι Σωτήρ, πολλαὶ γὰρ αἱ ἀνομίαι μου...*).
+[^236]: Printed incipits of Ode 6 irmoi: Canon of the Cross (*Молитву пролїю ко Господу...* / Greek: *Τὴν δέησιν ἐκχεῶ πρὸς Κύριον...*) and Theotokion (*Ризою мя одѣй свѣтлою...* / Greek: *Χιτῶνά μοι παράσχου φωτεινόν...*).
+[^237]: Irmos of Ode 7, Tone 8: *Божїя снисхожденїя огнь устыдеся въ Вавилонѣ иногда...* (Greek: *Θεοῦ συγκατάβασιν πῦρ ᾐδέσθη ἐν Βαβυλῶνι ποτέ...*).
+[^238]: Printed incipit of Ode 7 irmos of the Canon of the Cross: *Иже отъ Отца...*
+[^239]: Irmos of Ode 8, Tone 8: *Седмерицею пещь халдейскїй мучитель...* (Greek: *Ἑπταπλασίως κάμινον τῶν Χαλδαίων ὁ τύραννος...*).
+[^240]: Printed incipit of Ode 8 irmos of the Canon of the Cross: *Побѣдителю...* (*Христосъ пропятый на древѣ...* / Greek: *Νικητὴν τυράννου...*).
+[^241]: Irmos of Ode 9, Tone 8: *Тя, безневѣстную Матерь Бога Вышняго...* (Greek: *Τὴν ἀπειρόγαμον Θεοῦ Μητέρα τοῦ Ὑψίστου...*).
+[^242]: Printed incipit of Ode 9 irmos of the Canon of the Cross: *Воистинну Богородицу Тя исповѣдуемъ...* (Greek: *Κυρίως Θεοτόκον, σὲ ὁμολογοῦμεν...*).
 [^243]: Sunday Matins Praises (*На хвалитехъ*) of Tone 8, beginning with the Resurrection Stichera (*Господи, аще на судищи предсталъ еси...*).
 [^244]: Anatolian Stichera (*Восточны*) of the Praises in Tone 8, concluding with the rubrics for the 1st Evangelical Sticheron (*Евангельская стихира, гласъ 1*), *Both now... Most blessed art thou*, and the Liturgy Beatitudes (*Блаженны*) of Tone 8. The bottom of leaf p210 bears the quire signature `мг` (Quire 43).
 [^245]: Sunday Liturgy Beatitudes of Tone 8, concluding the cycle with the Trinitarian troparion and Theotokion. Note Fiol's epigraphic witness in the second troparion: *ѡбразы іра въ селеніе*, an archaic abbreviated rendering corresponding to standard Church Slavonic *еже по образу, райское селение* ("that which was in His image unto the habitation of Paradise").

@@ -20,7 +20,7 @@
 
 [^9]: The festal hymnography for Corpus Christi was newly composed for the Ruthenian Church in the 18th century, drawing upon the Latin office of St. Thomas Aquinas while adapting it to Byzantine hymnographic meters and the Eight Tones.
 
-[^10]: The hymnography of the festal canon for the Most Holy Mystery of the Eucharist was composed following the Nine Odes structure of Byzantine hymnody, using the Heirmoi of Tone 2 from the Octoechos with the Katavasia of the Theotokos ("I shall open my mouth").
+[^10]: The hymnography of the festal canon for the Most Holy Mystery of the Eucharist was composed following the Nine Odes structure of Byzantine hymnody, using the Irmoi of Tone 2 from the Octoechos with the Katavasia of the Theotokos ("I shall open my mouth").
 
 [^11]: Folio 5r (physical leaf p8 of the codex).
 
@@ -70,7 +70,7 @@
 
 [^34]: The Ikos of the festal canon of the Compassion of the Most Holy Theotokos directly incorporates the dramatic poetic dialogue from the ancient Kontakion of St. Romanos the Melodist (*On Mary at the Cross*), drawing a striking contrast between Christ's first miracle at Cana in Galilee (turning water into wine) and His swift course to the Cross.
 
-[^35]: Ode 9 concludes the body of the festal canon with double heirmoi and refrains, anticipating the concluding Exapostilarion (*Свѣтиленъ*), Praises, and Divine Liturgy of the Compassion of the Mother of God.
+[^35]: Ode 9 concludes the body of the festal canon with double irmoi and refrains, anticipating the concluding Exapostilarion (*Свѣтиленъ*), Praises, and Divine Liturgy of the Compassion of the Mother of God.
 
 [^36]: Folio 14r (physical leaf p16 of the codex), containing the festal Troparion of the Compassion of the Most Holy Theotokos (*Со оученико́мъ Дѣ́вственникомъ* / *With the virgin disciple*).
 

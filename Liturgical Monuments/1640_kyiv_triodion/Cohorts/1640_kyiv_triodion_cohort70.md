@@ -14,7 +14,7 @@
 *Theotokion:*
 *Troparion:* Both bringing forth and keeping virginity, thou remainest in both respects a Virgin by nature: by thy childbearing the laws of nature are renewed, and a womb that bare not gives birth; for where God wills, the order of nature is overcome, for He does whatever He pleases![^1934]
 
-*Ode 5. Heirmos:*[^1935]
+*Ode 5. Irmos:*[^1935]
 From night rising early, O Lover of mankind, enlighten me, I pray Thee, and guide me also in Thy commandments, and teach me, O Savior, to do Thy will!
 
 *Troparion:* In night have I passed my life continually, for night was it, and a deep mist unto me, the night of sin; but show me, O Savior, as a son of the day![^1936]
@@ -83,7 +83,7 @@ that I may wash therewith the pupils of my heart, and behold Thee with understan
 *Theotokion:*
 *Troparion:* From thee did God Who created the ages clothe Himself in my clay, O undefiled, unwedded Mother and Virgin, and united human nature unto Himself![^1961]
 
-*Ode 6. Heirmos:*[^1962]
+*Ode 6. Irmos:*[^1962]
 I cried with all my heart unto the merciful God, and He heard me from the lowest hell, and brought up my life from corruption!
 
 *Troparion:* The tears of mine eyes, O Savior, and the sighs from the depth I offer purely, while my heart cries: O God, I have sinned against Thee, cleanse me![^1963]

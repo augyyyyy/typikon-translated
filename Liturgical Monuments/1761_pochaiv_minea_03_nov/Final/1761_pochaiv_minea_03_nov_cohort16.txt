@@ -53,8 +53,8 @@ O most wise hunter, holy disciple, laborer of the Savior, and teller of His pass
 
 === LEAF p153 ===
 
-*Canon of the Theotokos with the Heirmos to 6, and of the Apostle to 8. Whose acrostic is: "I sing glorious Philip becomingly. Theophanes." Tone 6.*[^605]
-*Ode 1, Tone 6. Heirmos:*[^606]
+*Canon of the Theotokos with the Irmos to 6, and of the Apostle to 8. Whose acrostic is: "I sing glorious Philip becomingly. Theophanes." Tone 6.*[^605]
+*Ode 1, Tone 6. Irmos:*[^606]
 *Traversing the deep on foot as on dry land, Israel, seeing Pharaoh the pursuer drowned, cried aloud: Let us sing unto God a song of victory!*
 
 *Troparion:*
@@ -70,7 +70,7 @@ Now not in enigmas dost thou behold, nor in shadows, nor in mirrors, O most wise
 When the rulers from the tribe of Judah had failed, O most pure one, thy Son and God, coming as the Leader unto the ends of the earth, truly was made King now!
 
 *Katavasia: I will open my mouth...*[^607]
-*Ode 3, Tone 6. Heirmos:*[^608]
+*Ode 3, Tone 6. Irmos:*[^608]
 *There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.*
 
 *Troparion:*
@@ -99,7 +99,7 @@ Thou didst cast down the deception of idols, having desired the passions of the 
 *Now and ever... Theotokion:*[^611]
 Having fallen into multifaceted perils from enemies visible and invisible, held fast by the tempest of mine unnumbered transgressions, and running unto the harbor of thy goodness, O pure one, as unto my fervent intercession and shelter: therefore, O most pure one, entreat Him Who was seedlessly incarnate of thee, fervently for all thy servants, who unceasingly pray unto thee, O most pure Mother of God, entreating Him ever, to grant the remission of sins unto those who worthily hymn thy glory!
 
-*Ode 4, Tone 6. Heirmos:*[^612]
+*Ode 4, Tone 6. Irmos:*[^612]
 *Christ is my power, God and Lord, the honorable Church divinely sings, crying aloud from a pure mind, keeping festival in the Lord.*
 
 *Troparion:*
@@ -114,7 +114,7 @@ Strengthened by the power of Christ, O Philip, thou didst appear mightier than t
 *Theotokion:*
 A calm harbor art thou unto Christians who with faith and love proclaim thee to be the true, all-immaculate Mother of God from a pure conscience!
 
-*Ode 5, Tone 6. Heirmos:*[^613]
+*Ode 5, Tone 6. Irmos:*[^613]
 *With Thy divine light, O Good One, illumine, I pray Thee, the souls of those who dawn early unto Thee with love, to know Thee, O Word of God, the true God, Who callest them from the gloom of sins.*
 
 *Troparion:*
@@ -133,7 +133,7 @@ A bath wast thou of Christ, unceasingly receiving the beams granted unto thee, e
 *Theotokion:*
 Working all things by His Word, and guiding by wise providence alone as He wills, the Lord is formed from thee for His tender mercy's sake, and ineffably becomes flesh, O most pure one!
 
-*Ode 6, Tone 6. Heirmos:*[^614]
+*Ode 6, Tone 6. Irmos:*[^614]
 *Jonah was swallowed, yet was not held fast in the whale's belly; for bearing the figure of Thee, Who didst suffer and wast given over to burial, he came forth from the monster as from a bridal chamber, and called unto the watch: Ye that observe vain and false things have forsaken your own mercy!*
 
 *Troparion:*
@@ -158,7 +158,7 @@ Grant me a stream of speech, O Lord, Who didst make the watery nature...
 
 ...Who didst establish the earth by Thy word, strengthen my heart, O Compassionate One! And enlighten my contemplation, O Thou Who clothest Thyself with light as with a garment: that I may speak and chant what is fitting, and worthily praise Thine attendant, O greatly merciful One!
 
-*Ode 7, Tone 6. Heirmos:*[^617]
+*Ode 7, Tone 6. Irmos:*[^617]
 *The Children in Babylon feared not the flame of the furnace, but cast into the midst of the flame, being bedewed, they sang: Blessed art Thou, O Lord, God of our fathers!*
 
 *Troparion:*
@@ -173,7 +173,7 @@ Having conquered the babbling of Athens and all the fierceness of worldly words 
 *Theotokion:*
 In two natures, superessentially united without confusion, didst thou, O pure one, give birth unto Christ; unto Whom we cry aloud: Blessed art Thou, O Lord, God of our fathers!
 
-*Ode 8, Tone 6. Heirmos:*[^619]
+*Ode 8, Tone 6. Irmos:*[^619]
 *Braving danger for the ancestral laws, the blessed youths in Babylon spat upon the God-defying decree of the king; and joined together by the fire wherein they were not burned, they sang a worthy song unto the Ruler of all: Bless the Lord, all ye works, and exalt Him above all unto all ages!*
 
 *Troparion:*
@@ -193,7 +193,7 @@ With all love didst thou cleave unto the incarnate Word of God, O Apostle, havin
 *Theotokion:*
 The All-divine One was wholly united beyond comprehension, immutably with all humanity in thy womb, O all-holy Virgin! Therefore is Christ known in two natures, being one and the other; unto Whom we chant, crying aloud: Bless the Lord, all ye works, and exalt Him above all unto all ages!
 
-*Ode 9, Tone 6. Heirmos:*[^620]
+*Ode 9, Tone 6. Irmos:*[^620]
 *It is impossible for men to see God, upon Whom the angelic ranks dare not gaze; but through thee, O all-immaculate one, the incarnate Word appeared unto men: Whom magnifying, together with the heavenly hosts, we call thee blessed!*
 
 *Troparion:*

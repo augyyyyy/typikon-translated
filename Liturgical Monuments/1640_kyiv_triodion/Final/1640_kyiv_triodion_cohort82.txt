@@ -99,7 +99,7 @@ The way of righteousness and mercy finds life and glory.[^2787]
 
 *Stavrotheotokion:* The unwedded pure One and Thy Mother, O Christ, beholding Thee hanging dead upon the Tree, weeping maternally, cried aloud: What hath the lawless, ungrateful synagogue of the Hebrews rendered unto Thee in return for Thy many and great gifts, O my Son and Delight? I hymn Thy divine condescension![^2796]
 
-*Triodion Canon of Sir Joseph, Tone 2. Ode 3. Heirmos:* By the power of Thy Cross, establish my mind, which hath grown weak through the assaults of the crafty one, and direct it unto Thy will, O Lord![^2797]
+*Triodion Canon of Sir Joseph, Tone 2. Ode 3. Irmos:* By the power of Thy Cross, establish my mind, which hath grown weak through the assaults of the crafty one, and direct it unto Thy will, O Lord![^2797]
 
 *Troparion:* Awaken me, O Lord, who sleep with the slumber of despondency upon the bed of passions, and show me forth a worshipper of Thy Sufferings![^2798]
 
@@ -109,7 +109,7 @@ The way of righteousness and mercy finds life and glory.[^2787]
 
 *Theotokion:* O pure Lady who was not burned by the fire of the Godhead, consume the material impulses of my passions, that with faith I may glorify thee, O Maiden![^2801]
 
-*Another Canon of Sir Theodore, Tone 3. Ode 3. Heirmos: "O barren soul" (Непло́дная душѐ):*[^2802]
+*Another Canon of Sir Theodore, Tone 3. Ode 3. Irmos: "O barren soul" (Непло́дная душѐ):*[^2802]
 
 *Troparion:* Today Lazarus having died hath not been hidden from the all-seeing eye of Jesus: therefore He declares this unto the Disciples, crying: Lazarus our friend is fallen asleep, I go to raise him up![^2803]
 
@@ -123,9 +123,9 @@ The way of righteousness and mercy finds life and glory.[^2787]
 *Glory to Thee, our God, glory to Thee!*
 *Troparion:* Rejoice now, O Zion: thy King comes meek, as the Prophet cried aloud; and a colt carries Him in the flesh Who holds all things in His hand: we hymn His dominion![^2807]
 
-*Katavasia Heirmos of Sir Theodore, Tone 3:* O barren and childless soul, acquire blessed fruit, and rejoicing cry aloud: I have been established by Thee, O God, there is none holy, and there is none righteous beside Thee, O Lord![^2808]
+*Katavasia Irmos of Sir Theodore, Tone 3:* O barren and childless soul, acquire blessed fruit, and rejoicing cry aloud: I have been established by Thee, O God, there is none holy, and there is none righteous beside Thee, O Lord![^2808]
 
-*Triodion Canon of Sir Joseph, Tone 2. Ode 8. Heirmos: "In the bush" (Въ купинѣ̀):*[^2809]
+*Triodion Canon of Sir Joseph, Tone 2. Ode 8. Irmos: "In the bush" (Въ купинѣ̀):*[^2809]
 
 *Troparion:* Roll away from my humble soul the heavy stone of grievous despondency, O Christ, and raise me up from the tomb of insensibility unto Thy glory, O Word![^2810]
 
@@ -138,7 +138,7 @@ The way of righteousness and mercy finds life and glory.[^2787]
 === LEAF p817 ===
 ...the footsteps of God, Who preserved Thy purity after childbearing sealed unto all ages.
 
-*Another Canon of Sir Theodore, Tone 3. Ode 8. Heirmos: "From the Father without mother" (И҆з̾ Ѻ҆тца̀ без̾ ма́тере):*[^2814]
+*Another Canon of Sir Theodore, Tone 3. Ode 8. Irmos: "From the Father without mother" (И҆з̾ Ѻ҆тца̀ без̾ ма́тере):*[^2814]
 
 *Troparion:* Lazarus, having died today, is carried out, the friend of Christ; and all that are with Mary and Martha weep: but Christ with joy comes unto him to show unto men that He is the Life of all.[^2815]
 
@@ -152,9 +152,9 @@ The way of righteousness and mercy finds life and glory.[^2787]
 *Glory to Thee, our God, glory to Thee!*
 *Troparion:* With the Children let us also go forth to meet Christ God, offering alms instead of palm branches, in contrite heart, crying Hosanna with branches: Bless and supremely exalt Him![^2819]
 
-*Katavasia Heirmos of Sir Theodore, Tone 3:* We praise, we bless, we worship the Lord. God begotten before the ages from the unoriginate Father, and in the latter times clothed in flesh from the Virgin, as perfect man and true God, we sing, bless, and supremely exalt Him unto the ages![^2820]
+*Katavasia Irmos of Sir Theodore, Tone 3:* We praise, we bless, we worship the Lord. God begotten before the ages from the unoriginate Father, and in the latter times clothed in flesh from the Virgin, as perfect man and true God, we sing, bless, and supremely exalt Him unto the ages![^2820]
 
-*Triodion Canon of Sir Joseph, Tone 2. Ode 9. Heirmos: "What earthborn man" (Земноро́дный кто̀):*[^2821]
+*Triodion Canon of Sir Joseph, Tone 2. Ode 9. Irmos: "What earthborn man" (Земноро́дный кто̀):*[^2821]
 
 *Troparion:* Daniel, hedged about by fasting, shut the mouths...[^2822]
 
@@ -167,7 +167,7 @@ The way of righteousness and mercy finds life and glory.[^2787]
 
 *Theotokion:* Among women thou alone wast adorned, O all-marvelous pure Lady, having brought forth the most beauteous Word, Who appeared fairer than all the sons of men: pray Him therefore, O Maiden, to cleanse the filth of my heart![^2825]
 
-*Another Canon of Sir Theodore, Tone 3. Ode 9. Heirmos: "Upon Mount Sinai" (На Сїна́йстѣй горѣ̀):*[^2826]
+*Another Canon of Sir Theodore, Tone 3. Ode 9. Irmos: "Upon Mount Sinai" (На Сїна́йстѣй горѣ̀):*[^2826]
 
 *Troparion:* The sisters of Lazarus pour out tears over his tomb, beholding their kinsman today under the bitter stone: but my Christ, declaring this from afar, said unto His Apostles: I rejoice for your sake that I was not there in the flesh.[^2827]
 
@@ -183,7 +183,7 @@ The way of righteousness and mercy finds life and glory.[^2787]
 *Glory to Thee, our God, glory to Thee!*
 *Troparion:* Having spiritually woven branches of palm, let us in sensory manner make a meeting for the Master Who comes unto us: for blessed is He that comes in the Name of the Lord, and of the Father as the true Son![^2831]
 
-*Katavasia Heirmos of Sir Theodore, Tone 3:* Upon Mount Sinai, Moses saw thee in the bush, having conceived without being consumed the fire of the Godhead in thy womb; and Daniel saw thee as the uncut Mountain; Isaiah cried aloud: A Rod sprouted from the root of David![^2832]
+*Katavasia Irmos of Sir Theodore, Tone 3:* Upon Mount Sinai, Moses saw thee in the bush, having conceived without being consumed the fire of the Godhead in thy womb; and Daniel saw thee as the uncut Mountain; Isaiah cried aloud: A Rod sprouted from the root of David![^2832]
 
 *Then: "It is truly meet." Exapostilarion of the Tone.*[^2833]
 

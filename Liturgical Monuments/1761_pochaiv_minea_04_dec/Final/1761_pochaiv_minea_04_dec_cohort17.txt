@@ -8,7 +8,7 @@ Great in truth shall be the renown of the Church, beyond the former congregation
 *Theotokion:*
 O blessed and all-glorified Mother who knewest not man, quicken my soul which is slain by sins and buried by the passions of intemperance.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Jonah cried aloud from the belly of hades: Lead up my life from corruption! And we cry aloud unto Thee: O almighty Savior, have mercy upon us!
 
 *Troparion:*
@@ -23,7 +23,7 @@ Rejoicing in the rays of the Spirit, O prophet, thou didst utter words of deeds,
 *Theotokion:*
 Having fallen by his own will, Adam was cast out of paradise; but the Word, having taken flesh from the Virgin, calls him back and leads him up to celestial sweetness.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Cast into the fiery furnace, the venerable youths changed the fire into dew, singing and crying aloud thus: Blessed art Thou, O Lord God of our fathers!
 
 *Troparion:*
@@ -35,7 +35,7 @@ Seeing thee leading a holy life, God appointed thee as a prophet of His coming, 
 *Theotokion:*
 He Who saved the three youths in the fiery furnace, O Virgin, dwelt within thy womb; He saves those who put their trust in Him, who cry aloud: Blessed is the fruit of thy womb, O all-immaculate one!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Who alone is the unoriginate King of glory, Whom the heavenly hosts bless and the angelic ranks tremble before: praise Him, O priests; let the people exalt Him above all unto all ages!
 
 *Troparion:*
@@ -50,7 +50,7 @@ That the unoriginate Word should appear in the latter times, O prophet and God-s
 *Theotokion:*
 He Who before was invisible and uncontainable by nature, being contained within thy womb became visible, O all-immaculate one, unto Whom we cry aloud with faith: Praise Him, O priests; let the people exalt Him above all unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 O radiant one, higher than the heavens, who didst conceive without seed the unoriginate Word, and didst bear the incarnate God for men, therefore we all magnify thee.
 
 *Troparion:*
@@ -101,7 +101,7 @@ Daniel, a man of desires, having seen Thee, O Lord, as a stone cut out without h
 Great are the achievements of faith! In the fountain of the flame, as upon the waters of rest, the three holy children rejoiced; and the prophet Daniel was shown forth as a shepherd unto the lions, as though unto sheep. By their prayers, O Christ God, save our souls!
 
 *At Matins, one canon from the Oktoechos, and two of the saints. Canon of the Prophet, whose acrostic is: "With songs I crown the wise Daniel." The composition of Theophanes. Tone 8.*[^166]
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us send up a song, O ye people, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying aloud: We sing unto Thee, the only Master!
 
 *Troparion:*
@@ -120,7 +120,7 @@ A noetic mountain didst thou behold, O most holy Daniel: the one all-immaculate 
 of the adversary entirely.
 
 *Another Canon of the Three Holy Children, whose acrostic is: "I sing the three children, and the great Daniel." The composition of Theophanes. The same tone [Tone 8].*[^167]
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having passed through the water as through dry land, and escaped the Egyptian malice, the Israelite cried aloud: Let us sing unto our Deliverer and God!
 
 *Troparion:*
@@ -135,7 +135,7 @@ They were fed spiritually by the word, and bodily with wild pulse; and they appe
 *Theotokion:*
 Thou, O Maiden who didst sprout forth from David, dost heal the poison of the serpent that was bitterly poured into the ears of Eve, having given birth to the Deliverer.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou art the affirmation of those who run unto Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee.
 
 *Troparion:*
@@ -147,7 +147,7 @@ Thou didst put to death the visible serpent, casting food unto it, O glorious on
 *Theotokion:*
 Enlightened by the dawn, in a vision thou dost behold the blessed mountain of God, O glorious one, the adornment of men.
 
-*Ode 3 (Canon 2). Heirmos [The same]:*
+*Ode 3 (Canon 2). Irmos [The same]:*
 *Troparion:*
 Having acquired a God-inspired understanding, O Master, the Davidic youths wisely observed the laws of their fathers.
 
@@ -185,7 +185,7 @@ The ewe-lamb, beholding the Lamb and Shepherd and Deliverer upon the Cross, crie
 === LEAF p167 ===
 The world rejoices, receiving redemption through Thee; but my womb burns, beholding Thy Crucifixion, which Thou dost endure in Thy merciful compassion, O longsuffering Lord, Abyss of mercy and inexhaustible Fountain! Have compassion, and grant remission of transgressions unto those who chant with faith of Thy divine Passions!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 From the overshadowed mountain, O Word, even from the only Birthgiver of God, the prophet with divine vision perceived that Thou wouldst become incarnate, and with fear he glorified Thy power.
 
 *Troparion:*
@@ -200,7 +200,7 @@ The grace of the Comforter which made its dwelling in thee, O Daniel, shows thee
 *Theotokion:*
 As a stone cut out without hands from the mountain, from the Virgin Birthgiver of God, did the prophet Daniel behold Thee, O Word, crying aloud and hymning Thy divinity.
 
-*Ode 4 (Canon 2). Heirmos:*
+*Ode 4 (Canon 2). Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation; I have considered Thy works, and glorified Thy divinity.
 
 *Troparion:*
@@ -215,7 +215,7 @@ Instruments of harmony and all-musical songs drew not the valiant ones, and they
 *Theotokion:*
 With hymns, O all-hymned one, the children in Babylon honor Thy most divine Son, Whom they recognized in the furnace.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Out of the night of ignorance, having enlightened the ends of the earth with the knowledge of God, enlighten me in the morning of Thy love for mankind, O Lord!
 
 *Troparion:*
@@ -227,7 +227,7 @@ Thou wast shown to be all-wise, O blessed one, by the radiances of wisdom which 
 *Theotokion:*
 The glorious prophet Daniel mystically guided the images of the ineffable incarnation of Him Who came forth from thee, O pure one.
 
-*Ode 5 (Canon 2). Heirmos:*
+*Ode 5 (Canon 2). Irmos:*
 Why hast Thou cast me off from Thy face, O unwaning Light, and an alien darkness has covered me, the wretched one? But turn me back, and direct my paths toward the light of Thy commandments, I pray Thee!
 
 *Troparion:*
@@ -242,7 +242,7 @@ Adorned, O children, beyond the sapphire stone was your gathering; for enkindled
 *Theotokion:*
 Daniel clearly depicted thee beforehand as the divine mountain, O Virgin; and the three children, seeing the flame become dew, praise in song thy divine childbirth, as of the Savior, Creator, and Lord.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 As Thou didst deliver the prophet out of the lowest depths, O Christ God, deliver me also from my sins, as Lover of mankind, and direct my life, I pray Thee!
 
 *Troparion:*
@@ -254,7 +254,7 @@ Proclaiming the saving coming of the Word, thou didst foretell also the destruct
 *Theotokion:*
 Behold, the Virgin clearly conceives in her womb Christ God, having been overshadowed by the Spirit, whose prefiguration the glorious Daniel foresaw.
 
-*Ode 6 (Canon 2). Heirmos:*
+*Ode 6 (Canon 2). Irmos:*
 The abyss of sins and the tempest of transgressions troubles me, and drags me into the deep of grievous despair; but stretch forth Thy strong hand unto me, as unto Peter, O Pilot, and
 
 === LEAF p169 ===
@@ -275,7 +275,7 @@ Not honoring an image made by hands, but shielded by the uncircumscribed Essence
 *Ikos:*
 Stretch forth Thy hand, wherewith the contending Egyptians and the battling Hebrews received trial of old; forsake us not, lest death which thirsts after us and Satan who hates us swallow us up; but draw near unto us and spare our souls, even as Thou didst spare of old Thy youths who were in Babylon, who unceasingly glorified Thee, and who were cast for Thy sake into the furnace, and cried unto Thee from it: Make haste, O Compassionate One, and speed to our help as Thou art merciful, for Thou art able, if Thou wilt!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Hebrew children in the furnace boldly trampled on the flame, and changed the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto all ages!
 
 *Troparion:*
@@ -293,7 +293,7 @@ Thou pourest forth an unstinting stream of healings, O Virgin Mother of God!
 === LEAF p170 ===
 for Daniel clearly beheld thee as a mountain, from which shone forth the Savior, the God of our fathers!
 
-*Ode 7 (Canon 2). Heirmos:*
+*Ode 7 (Canon 2). Irmos:*
 The pious children in Babylon bowed not down unto the golden image, but bedewed in the midst of the fiery furnace, they sang a hymn, saying: Blessed art Thou, O supremely exalted God of our fathers and our God!
 
 *Troparion:*
@@ -308,7 +308,7 @@ Seeing three cast into the furnace, when the king beheld the form of a fourth, h
 *Theotokion:*
 Having a mind enlightened with divine radiance, O divinely blessed Daniel, thou didst clearly foresee the Virgin's childbirth figured by mystical images, crying aloud: Blessed is the God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The God-proclaiming children in the furnace, trampling the flame together with the fire, sang: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -320,7 +320,7 @@ Thee, O all-blessed one, do we all praise with blessings, and in thy venerable f
 *Theotokion:*
 Having perceived the most marvelous Maiden through prefigurative types, O God-proclaimer, thou didst cry aloud: Bless the Lord, all ye works of the Lord!
 
-*Ode 8 (Canon 2). Heirmos:*
+*Ode 8 (Canon 2). Irmos:*
 The Chaldean tyrant furiously kindled the furnace sevenfold for the godly ones; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
 *Troparion:*

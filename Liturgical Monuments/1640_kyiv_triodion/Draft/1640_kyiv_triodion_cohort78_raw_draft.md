@@ -1,5 +1,5 @@
 === LEAF p771 ===
-*Another Heirmos, Tone 6. The Creator of creation:*[^2401]
+*Another Irmos, Tone 6. The Creator of creation:*[^2401]
 
 *Troparion:* O holy choirs of Martyrs, remember in love those who praise you, and who supremely exalt Christ unto the ages![^2402]
 
@@ -19,7 +19,7 @@
 *Verse: We praise, bless, and worship the Lord, singing:*[^2411]
 *Katavasia:* *The Creator of creation, before Whom the Angels tremble, praise, O ye peoples, and supremely exalt Him unto all ages!*[^2412]
 
-*Ode 9. Heirmos: Let every earthborn mortal leap for joy in spirit, bearing his torch; and let the nature of the bodiless minds celebrate with honor the sacred festival of the Mother of God, and cry aloud: Rejoice, all-blessed Theotokos, pure Ever-Virgin!*[^2413]
+*Ode 9. Irmos: Let every earthborn mortal leap for joy in spirit, bearing his torch; and let the nature of the bodiless minds celebrate with honor the sacred festival of the Mother of God, and cry aloud: Rejoice, all-blessed Theotokos, pure Ever-Virgin!*[^2413]
 
 *Troparion:* That we the faithful may cry unto thee: "Rejoice!", having through thee become partakers of everlasting joy: deliver us from the assaults of barbarian captivity, and from every other plague, O Maiden, which comes upon sinful men on account of the multitude of transgressions![^2414]
 
@@ -32,7 +32,7 @@
 
 *Troparion:* Spare Thy heritage, O God, overlooking all our sins now, having Her to intercede with Thee Who on earth bore Thee without seed, O Christ, Who because of Thy great mercy didst desire to take human form![^2418]
 
-*Another Heirmos, Tone 6. It is not possible for man to see God:*[^2419]
+*Another Irmos, Tone 6. It is not possible for man to see God:*[^2419]
 
 *Troparion:* Having shone forth like light and like the sun, the Martyrs enlightened all the earth with the rays of piety and with the beacons of wonders, and dispersed the darkness of polytheism; by their prayers, O our God, have mercy upon us![^2420]
 
@@ -45,7 +45,7 @@
 === LEAF p773 ===
 ...which we offer in this time of the Fast, and present them unto God as incense![^2423]
 
-*Another Heirmos, Tone 5. Rejoice, O Isaiah:*[^2424]
+*Another Irmos, Tone 5. Rejoice, O Isaiah:*[^2424]
 
 *Troparion:* Celebrating the feast of the Martyrs, today, O ye people, let us cry aloud in songs, praising Christ the Bestower of the contest, Who granted them victory over their enemies, Whom in hymns we magnify![^2425]
 
@@ -156,7 +156,7 @@ The snaring of the soul and the passions of the flesh thou didst cut down with t
 *Canons, 3: The Resurrectional Canon with its Theotokion on 6; the present Triodion on 4; and of the Venerable Mother on 4.*[^2466]
 
 *Canon on the Rich Man and Lazarus. Ode 1, Tone 8.*
-*Heirmos: Having crossed the water as if it were dry land, and having escaped the wickedness of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!*[^2467]
+*Irmos: Having crossed the water as if it were dry land, and having escaped the wickedness of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!*[^2467]
 
 *Troparion:* The wealth of pleasures hath forsaken me, who rejoiced each day in wanton pleasure like the rich man; therefore I pray Thee, O Savior: deliver me from the fire, even as Thou didst Lazarus![^2468]
 
@@ -169,7 +169,7 @@ The snaring of the soul and the passions of the flesh thou didst cut down with t
 === LEAF p779 ===
 ...praise Thee unceasingly; for Thou didst carry in Thine arms their Creator as a Babe![^2471]
 
-*Second Canon of the Venerable Mother. Tone 6. Heirmos: By a wave of the sea:*[^2472]
+*Second Canon of the Venerable Mother. Tone 6. Irmos: By a wave of the sea:*[^2472]
 
 *Troparion:* Send down light unto me who celebrate with love thy light-bearing and divine memory, O venerable one standing before Christ the unapproachable Light, delivering me from all temptations of life![^2473]
 
@@ -179,7 +179,7 @@ The snaring of the soul and the passions of the flesh thou didst cut down with t
 
 *Theotokion:* O the multitude of Thy tender mercy, O my God, and Thine ineffable condescension: how through the consolations of Thy Mother, Thou didst liken her who was formerly a harlot unto the Angels, as pure and undefiled![^2476]
 
-*Ode 3. Heirmos: Thou art the confirmation of those that run unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee!*[^2477]
+*Ode 3. Irmos: Thou art the confirmation of those that run unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee!*[^2477]
 
 *Troparion:* Even as Thou didst save Lazarus from the flame, O Christ, so deliver me, Thine unworthy servant, from the fire of Gehenna![^2478]
 
@@ -189,7 +189,7 @@ The snaring of the soul and the passions of the flesh thou didst cut down with t
 
 *Theotokion:* Grant me help by Thy prayers, O All-Pure One, repelling the assaults of grievous adversities![^2481]
 
-*Another Heirmos, Tone 6. Upon the waters:*[^2482]
+*Another Irmos, Tone 6. Upon the waters:*[^2482]
 
 === LEAF p780 ===
 *Troparion:* Unto thee who hadst drawn near unto the gates of destruction by unfitting deeds, He Who of old broke down the gates of Hades by the power of His Divinity opens the gates of repentance, O all-honored one, being Himself the Gate of Life![^2483]
@@ -206,4 +206,4 @@ Having bridled all wanton fleshly stirrings by ascetic labors, thou didst show f
 *Glory... Both now... Theotokion, Podoben (Подо́бенъ):*
 The Heavenly Gate and the Ark, the All-Holy Mountain, the radiant Cloud let us hymn, the Unburnt Bush, the spiritual Paradise, the recall of Eve, the great treasure of all the universe; for in Her salvation was wrought for the world, and remission of ancient transgressions. Therefore also we cry unto Her: Pray Thou unto Thy Son and God to grant remission of sins unto those who piously worship Thy all-holy childbearing![^2488]
 
-*Ode 4. Heirmos: I have heard, O Lord, the mystery of Thy dispensation; I have considered Thy works, and have glorified Thy Divinity!*[^2489]
+*Ode 4. Irmos: I have heard, O Lord, the mystery of Thy dispensation; I have considered Thy works, and have glorified Thy Divinity!*[^2489]

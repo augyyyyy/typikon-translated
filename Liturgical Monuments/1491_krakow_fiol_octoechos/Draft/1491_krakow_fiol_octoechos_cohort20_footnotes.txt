@@ -1,6 +1,6 @@
 [^212]: Fiol records this Dismissal Theotokion of Tone 8 (*Воскресный Богородиченъ отпустительный*) with the abbreviated rubric `в с ла и҃ ·` (*Воскресный, слава и нынѣ, гласъ 8*). In the liturgical tradition, it functions as the Saturday Vespers dismissory Theotokion following the Resurrection Troparion *С высоты снизшелъ еси*.
 
-[^213]: The Sunday Midnight Office Canon to the Holy Trinity (*Канонъ Троиченъ на полунощницѣ, гласъ 8*), attributed to St. Metrophanes of Smyrna or St. John of Damascus. Fiol provides the heirmos model incipit *Въоружена* (referring to the classic Ode 1 heirmos *Въоружена фараона погрузи*) followed immediately by the full text of the Triadikos heirmos (Greek: *Τρισφαεῖ καὶ παντουργῷ Βασιλεῖ...*).
+[^213]: The Sunday Midnight Office Canon to the Holy Trinity (*Канонъ Троиченъ на полунощницѣ, гласъ 8*), attributed to St. Metrophanes of Smyrna or St. John of Damascus. Fiol provides the irmos model incipit *Въоружена* (referring to the classic Ode 1 irmos *Въоружена фараона погрузи*) followed immediately by the full text of the Triadikos heirmos (Greek: *Τρισφαεῖ καὶ παντουργῷ Βασιλεῖ...*).
 
 [^214]: Fiol designates this hymn with the concise rubric `т҃ъ гла и҃` (*Троиченъ, гласъ 8*), reflecting the ancient Studite-Jerusalem hybrid usage where the Triadikon kathisma of the Midnight Office is sung following Ode 3 of the canon prior to the Theotokion.
 
@@ -30,4 +30,4 @@
 
 [^227]: The Sunday Matins Canon of the Resurrection, Tone 8 (*Канонъ Воскресенъ, гласъ 8*), composed by St. John of Damascus. Heirmos 1: Greek *Ἁρματηλάτην Φαραὼ ἐβύθισε, τερατουργοῦσα ποτέ, Μωσαϊκὴ ῥάβδος σταυροτύπως πλήξασα* (Slavonic: *Вооруженнаго фараона погрузи чудотворяй древле Моисейскїй жезлъ крестообразно поразивъ*).
 
-[^228]: Greek: *Ὑγρὰν διοδεύσας ὡσεὶ ξηράν* (Slavonic: *Воду прошедъ яко сушу*), the heirmos model for the second canon of Sunday Matins (the Canon of the Cross and Resurrection).
+[^228]: Greek: *Ὑγρὰν διοδεύσας ὡσεὶ ξηράν* (Slavonic: *Воду прошедъ яко сушу*), the irmos model for the second canon of Sunday Matins (the Canon of the Cross and Resurrection).

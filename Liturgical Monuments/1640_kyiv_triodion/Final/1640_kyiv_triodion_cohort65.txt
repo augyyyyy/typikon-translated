@@ -100,7 +100,7 @@ All-blessed is the grace of the all-honorable fast! For by it Elijah the Prophet
 *Glory... Both now... Theotokion:*
 Having acquired thine invincible intercession in tribulations, being delivered from them that afflict me beyond hope marvelously, O Mother of God; for thou ever hastenest unto them that entreat thee with faith, and loosest the besetting temptations. Therefore gratefully I cry unto thee: Receive, O Sovereign Lady, my brief thanksgiving, in return for thy being unto me an helper in all things, O Virgin!
 
-*Triodion [Joseph], Tone 3. Ode 2. Heirmos:*[^1767]
+*Triodion [Joseph], Tone 3. Ode 2. Irmos:*[^1767]
 *"Give ear, O heaven and earth, and listen unto my voice: for I proclaim unto them that are upon earth the marvelous works of God!"*
 
 *Troparion:* With unceasing prayers, with abstinence and vigilance, let us lend wings to our souls toward divine desire!
@@ -114,7 +114,7 @@ Christ rested in thee, the only blessed one, and took His flesh from thee!
 
 === LEAF p648 ===
 *(fol. 635)*
-*Another Canon [Theodore], Tone 2. Ode 2. Heirmos: "Give ear, O people" (Внемли́те лю́дїе):*[^1768]
+*Another Canon [Theodore], Tone 2. Ode 2. Irmos: "Give ear, O people" (Внемли́те лю́дїе):*[^1768]
 *Troparion:* Having united pure fasting, prayers, tears, meditation on the divine Scriptures, and every other virtue, let us now offer them unto the Master Christ!
 
 *Troparion:* Eve was cast out through tasting of the fruit: Take heed, O my soul, be not deceived, if the serpent ever draw near to counsel thee to eat the pleasurable fruits!
@@ -128,7 +128,7 @@ Christ rested in thee, the only blessed one, and took His flesh from thee!
 
 *Katavasia: "Give ear, O people, to the signs of the works of My divine power, and understand this, that I alone am the God of all!"*[^1769]
 
-*Canon of the Triodion [Joseph], Tone 3. Ode 8. Heirmos: "By angels" (Ѿ А҆́гглъ):*[^1770]
+*Canon of the Triodion [Joseph], Tone 3. Ode 8. Irmos: "By angels" (Ѿ А҆́гглъ):*[^1770]
 *Troparion:* In the secret ambush of hunting, the all-wicked one seeks to destroy me and make me his prey: From his malice deliver me, O Savior, Who didst save Jonah from the whale (Jonah 2:1–10)!
 
 *Troparion:* Having purified ourselves through fasting, let us ascend the mountain of virtues, and we shall clearly hear what God will say within us; for He will speak peace and illumination and healing unto the contrite of heart (Ps. 84:9 LXX)!
@@ -139,7 +139,7 @@ Christ rested in thee, the only blessed one, and took His flesh from thee!
 *(fol. 636)*
 *Theotokion:* By the sprinklings of thy tender mercies, O ever-undefiled Virgin, wash away the passionate defilements of my heart, granting me streams of tears that bestow purity of soul!
 
-*Another Canon [Theodore], Tone 2. Ode 8. Heirmos: "Of old Thou didst bedew" (Дре́вле ѡ҆роси́):*[^1771]
+*Another Canon [Theodore], Tone 2. Ode 8. Irmos: "Of old Thou didst bedew" (Дре́вле ѡ҆роси́):*[^1771]
 *Troparion:* The fire shall not be quenched, and the worm, He says, does not end (Mark 9:44): Fear the threat, O my soul, entreating Christ, that thou mayest find delight where the dwelling of all that rejoice is found!
 
 *Troparion:* By Thy touch, raise up by Thy mercy my soul consumed by the burning of lusts, O Lord, even as Peter’s mother-in-law (Matt. 8:14–15), that she may be found serving Thee well-pleasingly, and confessing Thee unto all ages!
@@ -157,7 +157,7 @@ Christ rested in thee, the only blessed one, and took His flesh from thee!
 
 === LEAF p650 ===
 *(fol. 637)*
-*Canon of the Triodion [Joseph], Tone 3. Ode 9. Heirmos: "Thee Who wast unburnt" (Тебѐ неѡпали́мꙋю):*[^1773]
+*Canon of the Triodion [Joseph], Tone 3. Ode 9. Irmos: "Thee Who wast unburnt" (Тебѐ неѡпали́мꙋю):*[^1773]
 *Troparion:* Having acquired in mind the flame of unquenchable fire, with fervent thoughts let us now draw near to the fire of repentance, burning up the passions!
 
 *Troparion:* The word born of old from the mouth of them that fasted, going forth zealously, bows the bodily members: Emulate this, O my soul, and live righteously!
@@ -167,7 +167,7 @@ Christ rested in thee, the only blessed one, and took His flesh from thee!
 *Theotokion:*
 Enlighten my soul darkened by the blackness of pleasures, O pure one, who didst bear the Light, that with love and faith I may ever magnify thee!
 
-*Another Canon [Theodore], Tone 2. Ode 9. Heirmos: "Beyond nature in the flesh" (Па́че є҆стества̀ пло́тїю):*[^1774]
+*Another Canon [Theodore], Tone 2. Ode 9. Irmos: "Beyond nature in the flesh" (Па́че є҆стества̀ пло́тїю):*[^1774]
 *Troparion:* Let us present every member of our flesh unto Christ as weapons of righteousness, lifting up, he says, holy hands without wrath and disputing (1 Tim. 2:8)!
 
 *Troparion:* Standing of old in the boat with the Disciples, O my Christ, Thou didst calm the raging sea (Matt. 8:23–27): Calm also the surging billows of my thoughts!

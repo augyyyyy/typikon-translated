@@ -13,7 +13,7 @@ Adorned with the beauties at the consummation of thy struggles,[^52] thou didst 
 The deceitful enemy drew me into the pit of destruction; but stretch out thy mighty hand unto me, and swiftly, O Birthgiver of God, lead me up unto the light!
 
 *Another Canon of the Venerable Hilarion, Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Having passed through the water as dry land, and escaped the evil of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!*
 
 *Troparion:*
@@ -28,7 +28,7 @@ Having passed through the abyss of passions, and escaped the tempestuous surging
 *Theotokion:*
 The Word, Who is without mother from the Father, without father at the last thou didst bear God-manfully,[^54] O only Mother of God, as one who art higher than all creation!
 
-*Ode 3 [Canon of Saint Bessarion]. Heirmos:*
+*Ode 3 [Canon of Saint Bessarion]. Irmos:*
 *Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies, for my spirit has rejoiced when singing: There is none holy as our God, and there is none righteous more than Thee, O Lord![^55]*
 
 *Troparion:*
@@ -47,7 +47,7 @@ the heavenly mansions; therefore in faith we call thee blessed![^57]
 *Theotokion:*
 Having spent my life in slothfulness, and having defiled my heart with passions, I draw near unto thee, O Sovereign Lady, with compunction of soul; and I pray thee to have compassion and save me, establishing me in the patterns of repentance!
 
-*Ode 3 [Canon of Saint Hilarion]. Heirmos:*
+*Ode 3 [Canon of Saint Hilarion]. Irmos:*
 *Thou art the establishment of them that hasten unto Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee.*
 
 *Troparion:*
@@ -80,7 +80,7 @@ O all-immaculate Virgin, who didst bear the transcendent God: with the bodiless 
 
 O all-immaculate Virgin Mother of Christ God, a sword passed through thy most holy soul[^58] when thou didst behold thy Son and God voluntarily crucified; ceaselessly pray unto Him, O blessed one, to grant us forgiveness of transgressions!
 
-*Ode 4 [Canon of Saint Bessarion]. Heirmos:*
+*Ode 4 [Canon of Saint Bessarion]. Irmos:*
 *I sing unto Thee, for I have heard report of Thee, O Lord, and was afraid; for Thou comest unto me, seeking me who have gone astray; therefore I glorify Thy great condescension toward me, O Much-merciful One![^59]*
 
 *Troparion:*
@@ -95,7 +95,7 @@ Thou wast humble and abased, lifted up by dispassion; therefore thou didst dash 
 *Theotokion:*
 Heal the passions of my soul that grow within me most wretchedly; enlighten my thoughts, driving far away the darkness, O pure one, of the demons that afflict me and ever set snares for me!
 
-*Ode 4 [Canon of Saint Hilarion]. Heirmos:*
+*Ode 4 [Canon of Saint Hilarion]. Irmos:*
 *I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.*
 
 *Troparion:*
@@ -110,7 +110,7 @@ Upon the rock of faith thou didst set the steps of thy heart, and thou didst rem
 *Theotokion:*
 Thee Who art higher than the Cherubim and the Seraphim we praise, O all-pure one; for Him before Whom they tremble, our God, thou didst bear in the flesh upon thine arms!
 
-*Ode 5 [Canon of Saint Bessarion]. Heirmos:*
+*Ode 5 [Canon of Saint Bessarion]. Irmos:*
 *Enlightenment of them that lie in darkness, salvation of the despairing, O Christ my Savior: unto Thee do I rise early, O King of peace; enlighten me with Thy brightness, for other God beside Thee I know not!*
 
 *Troparion:*
@@ -129,7 +129,7 @@ In the book of life thou wast worthily inscribed,[^63] having accomplished all t
 *Theotokion:*
 Following the steps of Him Who shone forth from thy womb by an ineffable birthgiving, O Virgin Mother, the choir of the venerable hath been joined unto the heavenly ranks; with whom pray, and ask cleansing for us who honor thee!
 
-*Ode 5 [Canon of Saint Hilarion]. Heirmos:*
+*Ode 5 [Canon of Saint Hilarion]. Irmos:*
 *Rising early we cry aloud unto Thee, O Lord: Save us! For Thou art our God, beside Thee we know no other.*
 
 *Troparion:*
@@ -144,7 +144,7 @@ Pouring out oil unto the poor from the heart, O venerable Hilarion, thou didst d
 *Theotokion:*
 The Lord of the Law showed thee forth as the ark of the Word, O Birthgiver of God, wherein He ineffably took up abode!
 
-*Ode 6 [Canon of Saint Bessarion]. Heirmos:*
+*Ode 6 [Canon of Saint Bessarion]. Irmos:*
 *Unto the Lord out of the whale Jonah cried aloud: Lead me up from the depths of hades, I pray; that as unto the Deliverer, in the voice of praise and in the spirit of truth, I may sacrifice unto Thee![^65]*
 
 *Troparion:*
@@ -163,7 +163,7 @@ The Lord was born of Thee in the flesh, the Creator of all...
 
 creatures: pray Him, O pure one, to deliver our souls from the conquering enemy!
 
-*Ode 6 [Canon of Saint Hilarion]. Heirmos:*
+*Ode 6 [Canon of Saint Hilarion]. Irmos:*
 *Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depths of evils, I pray; for unto Thee have I cried, and do Thou hear me, O God of my salvation!*
 
 *Troparion:*
@@ -181,7 +181,7 @@ Truly thou didst conceive the Word of God in thy womb, and Him beyond nature tho
 *Kontakion of Saint Bessarion, Tone 2, Podoben: "The firm" (Тве́рдыѧ):*
 Emulating the powers on high, O venerable one, thou didst live after the manner of the birds, consigning temporal things unto oblivion, drawn with ceaseless desire toward the heavenly beauties of Christ the King, until thou didst attain unto Him, O Bessarion: pray ceaselessly for us all!
 
-*Ode 7 [Canon of Saint Bessarion]. Heirmos:*
+*Ode 7 [Canon of Saint Bessarion]. Irmos:*
 *The most wise children served not the golden image, but entered into the flame of their own accord, and mocked their gods; amid the flame they cried aloud, and an Angel bedewed them: The prayer of your mouth hath now been heard![^71]*
 
 *Troparion:*
@@ -200,7 +200,7 @@ and didst hold back the course of the sun, O God-wise Bessarion, magnified with 
 *Theotokion:*
 The Hypostatic Wisdom of God was born of thee, O pure one, and destroyed the evil-believing philosophers, and made wise the multitude of monastics and venerable ones to praise with grace the blessed one who bore God in the flesh!
 
-*Ode 7 [Canon of Saint Hilarion]. Heirmos:*
+*Ode 7 [Canon of Saint Hilarion]. Irmos:*
 *The children who came from Judea in Babylon of old trampled underfoot the flame of the furnace by their faith in the Trinity, singing: O God of our fathers, blessed art Thou!*
 
 *Troparion:*
@@ -215,7 +215,7 @@ Thou didst enter into the heavenly bridal banquet of Christ the King, clothed in
 *Theotokion:*
 Beyond nature and word thou didst bear the Master of all, and thou nourishest from thy breasts Him Who prepares in due season a table for all;[^74] Whom earnestly entreat on our behalf, O all-pure one!
 
-*Ode 8 [Canon of Saint Bessarion]. Heirmos:*
+*Ode 8 [Canon of Saint Bessarion]. Irmos:*
 *Unto God Who descended into the fiery furnace with the Hebrew children, and changed the flame into dew: sing, ye works, as the Lord, and highly exalt Him unto all ages!*
 
 *Troparion:*
@@ -232,7 +232,7 @@ Thou didst bear a Son, O pure one, co-unoriginate with the unoriginate Father, a
 
 === LEAF p37 === (Fol. 18r)
 
-*Ode 8 [Canon of Saint Hilarion]. Heirmos:*
+*Ode 8 [Canon of Saint Hilarion]. Irmos:*
 *Sevenfold did the Chaldean tyrant frantically kindle the furnace for the pious; but seeing them saved by a greater power, he cried aloud unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, highly exalt Him unto all ages!*
 
 *Troparion:*
@@ -247,7 +247,7 @@ By abstinence, O venerable one, wisely exhausting the voluptuousness of the fles
 *Theotokion:*
 Beneath the shelter of thy holy wings, O Sovereign Lady, all of us who are afflicted with grievous sins, trials, and tribulations flee; having thee as an intercessor, we cry aloud: Ye children, bless; ye priests, hymn; ye people, highly exalt Him unto all ages!
 
-*Ode 9 [Canon of Saint Bessarion]. Heirmos:*
+*Ode 9 [Canon of Saint Bessarion]. Irmos:*
 *God the Word of God, Who by ineffable wisdom came to renew Adam who through eating fell grievously into corruption, and Who for our sake was ineffably incarnate of the Holy Virgin: with one accord in hymns, ye faithful, let us magnify!*
 
 *Troparion:*
@@ -269,7 +269,7 @@ Thou didst blossom like a lily, O father,[^77] with the fragrant perfumes of vir
 *Theotokion:*
 Sinning with harmful mind, I remain unamended, callous through much insensibility; therefore I cry unto thee, O Sovereign Lady: Visit me now who am in such necessity, and heal the passions of my humble heart!
 
-*Ode 9 [Canon of Saint Hilarion]. Heirmos:*
+*Ode 9 [Canon of Saint Hilarion]. Irmos:*
 *Heaven was struck with awe thereat, and the ends of the earth were astonished, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the ranks of Angels and men magnify thee as the Birthgiver of God!*
 
 *Troparion:*
@@ -322,7 +322,7 @@ Having become a partner in ways and a successor upon thrones unto the Apostles, 
 *Canon, whose Acrostic is:*
 *Truly wast thou a gift of God, O blessed one.*[^84]
 *The composition of Joseph. Tone 6.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Traversing the deep on foot as if on dry land, Israel beheld Pharaoh the pursuer drowned, and cried aloud: Let us sing unto God a song of victory!*
 
 *Troparion:*
@@ -337,7 +337,7 @@ Beholding the snares of the deceiver spread upon the earth, the glorious martyr 
 *Theotokion:*
 Bowing the heavens out of exceeding mercy, the Son of God came down and was incarnate of thee, O pure one,[^85] saving man from the serpent's deceit!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *There is none holy like Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession!*
 
 *Troparion:*

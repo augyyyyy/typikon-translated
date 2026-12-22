@@ -4,14 +4,14 @@
 *Troparion:* With fear, Thomas placed his hand into Thy life-bearing side, O Christ, and trembling, he perceived the twofold operation, O Savior, in the two natures united in Thee without confusion; and with faith he cried aloud, saying: Thou art the Lord, supremely exalted above the fathers and our God, blessed art Thou!  
 *Katavasia: "The Children delivered from the furnace..."[^536]*  
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Unto Him Who preserved the children in the burning furnace of flame, and descended unto them in the likeness of an Angel: sing unto the Lord, and supremely exalt Him unto all ages!  
 *Troparion:* Having yearned for Thy joyful sight, Thomas, who formerly had disbelieved, was accounted worthy thereof; and he named Thee God and Lord, O Master, Whom we supremely exalt unto all ages!  
 *Troparion:* Unto Him Who cast away the disbelief of Thomas, and showed His side, and was touched by his palm: sing unto the Lord, and supremely exalt Him unto all ages!  
 *Troparion:* Having theologically proclaimed with a God-bearing tongue Thy difficult-to-attain treasure hidden for ages, Thomas said: Sing unto the Lord, and supremely exalt Him unto all ages!  
 *Katavasia: "This chosen and holy day..." We do not sing the Magnificat ("More honorable...").*  
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Thee, the radiant lamp, and Mother of God, all-rooted glory, and higher than all creatures, we magnify with hymns!  
 *Troparion:* Thy radiant day and all-radiant Christ of all-radiant grace, wherein Thou didst appear in fair beauty unto Thy disciples, we magnify in hymns!  
 *Troparion:* Thee, touched in the side with an earthen palm, yet not consuming them with the fire of the immaterial Divine Essence, we magnify in hymns!  
@@ -88,12 +88,12 @@ O full of grace, beholding the wonder of wonders in thee, creation rejoices; for
 *After the 2nd Kathisma, Sessional Hymn, Tone 1:*  
 *Tone 1, Podoben: "Thy Tomb, O Savior" (Гро́бъ тво́й, Спа́се):*  
 By touching the unendurable side with his hand, the Twin Thomas was not consumed by the touch, but remained examining the abundant wounds of Him Who was pierced for our sake: Thou art my Lord and my God, even though Thou didst endure suffering! *Glory: Both now: The same.*  
-*Reading. Then: "Having beheld the Resurrection of Christ" (once). And Psalm 50. Thus we do every day until the Ascension. But we do not chant the tone verses, that is, we do not stichologize the biblical canticles in this week, but begin the Canon from the Heirmoi of the feast, chanting on 12; and the Menaion on 4...*  
+*Reading. Then: "Having beheld the Resurrection of Christ" (once). And Psalm 50. Thus we do every day until the Ascension. But we do not chant the tone verses, that is, we do not stichologize the biblical canticles in this week, but begin the Canon from the Irmoi of the feast, chanting on 12; and the Menaion on 4...*  
 
 === LEAF p214 ===
 
 *...and the Canon of the Menaion on 4. After Ode 3, Sessional Hymn of the Saint; Glory: Both now: Sessional Hymn of the feast. After Ode 6, Kontakion of the feast and Ikos.*  
-*If the commemoration of a Great Saint should occur, we sing the feast with the Heirmos on 6, and the Saint on 6. After Ode 3, Kontakion and Ikos of the feast, and Sessional Hymn in the Menaion; Glory: Both now: of the feast. After Ode 6, Kontakion of the Saint and Ikos. And we read in the Prologue. At Ode 9, the Magnificat ("More honorable...") is always chanted, except on the Sundays of Pentecostarion; only on the Sunday of the Holy Fathers is "More honorable..." chanted. After Ode 9, Exapostilarion of the feast; Glory: to the Saint; Both now: of the feast.*  
+*If the commemoration of a Great Saint should occur, we sing the feast with the Irmos on 6, and the Saint on 6. After Ode 3, Kontakion and Ikos of the feast, and Sessional Hymn in the Menaion; Glory: Both now: of the feast. After Ode 6, Kontakion of the Saint and Ikos. And we read in the Prologue. At Ode 9, the Magnificat ("More honorable...") is always chanted, except on the Sundays of Pentecostarion; only on the Sunday of the Holy Fathers is "More honorable..." chanted. After Ode 9, Exapostilarion of the feast; Glory: to the Saint; Both now: of the feast.*  
 *At the Praises, Stichera of the Octoechos on 4, Tone 1:*  
 We hymn Thy saving Passion, O Christ, and we glorify Thy Resurrection! *Penitential:*  
 Another world awaits thee, O my soul, and the Judge Who is about to expose thy hidden and evil deeds; remain not therefore in the things here below, but anticipate, crying aloud unto the Judge: O God, cleanse me and save me! *Martyric:*  
@@ -114,7 +114,7 @@ While the disciples were in doubt, on the eighth day the Savior stood in their m
 *On Monday at the Divine Liturgy, at the Beatitudes, the Triodion:*  
 *Take heed: Know that these Triodia and Canons at Compline are chanted among us Slavs at the Beatitudes according to former custom; for in the Greek Pentecostarion, that is, the Flowery Triodion, I did not find them; therefore, according to the proper mind of Joseph the composer and according to the arrangement by acrostics (which, even if they were formerly placed, were corrupted from poorly translated Slavonic versions), we could not fully restore them; yet as I found them in the Slavonic, so have I set them forth, preserving the sense intact for Orthodox Christians, and correcting the orthography.*  
 *A composition of Joseph, whereof the Acrostic is: (`АСЕІДЕССІѠСИФ`), that is: "Joseph also hymns Thee."[^545]*  
-*Tone 1, Ode 1. Heirmos: Thy victorious right hand...*  
+*Tone 1, Ode 1. Irmos: Thy victorious right hand...*  
 *Stichos: In Thy Kingdom remember us, O Lord, when Thou comest into Thy Kingdom.*  
 **A** Let us sing unto God as the Victor, Who by death cast down death, and raised the human race with Himself, honoring it most richly with incorruption!  
 *Stichos: Blessed are the poor in spirit, for theirs is the Kingdom of Heaven.*  
@@ -124,7 +124,7 @@ While the disciples were in doubt, on the eighth day the Savior stood in their m
 *Stichos: Blessed are the meek, for they shall inherit the earth.*  
 **I** Beholding Christ risen in the flesh from the dead, O Mother of God, thou didst rejoice; pray Him now to grant me also joy-creating tears of repentance, that I may then find divine consolation, O pure one!  
 
-*Ode 8. Heirmos: The Children in the furnace... Stichos: Blessed are they that hunger and thirst after righteousness...*  
+*Ode 8. Irmos: The Children in the furnace... Stichos: Blessed are they that hunger and thirst after righteousness...*  
 **D** By Thy Cross Thou didst destroy the curse, being laid in the tomb; and having cast down the dark kingdom of hades, O my Christ...  
 
 === LEAF p215 ===
@@ -137,7 +137,7 @@ While the disciples were in doubt, on the eighth day the Savior stood in their m
 *Stichos: Blessed are the peacemakers, for they shall be called the children of God.*  
 **S** O Virgin who barest in thine arms Christ incarnate of thee: pray Him now to receive me also, who have gone astray in all the pathlessness of life and in countless sins, finding ever within me a sluggish disposition!  
 
-*Ode 9. Heirmos: The Image of the pure birth-giving...*  
+*Ode 9. Irmos: The Image of the pure birth-giving...*  
 *Stichos: Blessed are they that are persecuted for righteousness' sake, for theirs is the Kingdom of Heaven.*  
 **I** The sun, seeing Thee, the Word, the Unsetting Sun, crucified in the midst of thieves, was darkened; the mountains, the hills, the earth, and the sea shrank back; hades trembled, releasing the prisoners whom it held, as they sang Thy praises!  
 *Stichos: Blessed are ye when men shall revile you, and persecute you...*  
@@ -187,7 +187,7 @@ Thou who didst conceive the Divine Fire unconsumed, and didst bear without seed 
 *After the 2nd Kathisma, Sessional Hymn, Tone 5:*  
 *Tone 5, Podoben: "The Word Co-Unoriginate" (Собезнача́льное Сло́во):*  
 Let us praise with hymns the Apostle and disciple of Christ in his memory; for having touched the wounds of the nails and searched out the abundant faith in a God-befitting manner, he confirmed our thoughts in the world, and prays the Savior that our souls may find mercy! *Glory: Both now: The same.*  
-*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the feast with the Heirmos on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of the Menaion; Kontakion and Exapostilarion of the feast.*  
+*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the feast with the Irmos on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of the Menaion; Kontakion and Exapostilarion of the feast.*  
 *At the Praises, Stichera on 4, Tone 4:*  
 Thou Who didst endure the Crucifixion, and didst abolish death, and didst rise from the dead: bring peace into our life, O Lord, as the only Almighty One!  
 Leave me not, O my Savior, held fast by sinful slothfulness; raise my thought unto repentance, and show me forth an approved laborer of Thy vineyard, granting me the reward of the eleventh hour, and great mercy! *Martyric:*  
@@ -205,7 +205,7 @@ While the doors were locked, Thou didst stand among the disciples, O Christ; the
 *Then the First Hour, and the rest according to custom, and Dismissal.*  
 
 *On Tuesday at the Beatitudes, Tone 1, Triodion:*  
-*Whereof the Acrostic is: (`ѰАЛѠ ѲЕѠ ІѠСИФ`), that is: "I will sing unto God, Joseph."[^548] Ode 2. Heirmos: See, see that I am God...*  
+*Whereof the Acrostic is: (`ѰАЛѠ ѲЕѠ ІѠСИФ`), that is: "I will sing unto God, Joseph."[^548] Ode 2. Irmos: See, see that I am God...*  
 *Stichos: In Thy Kingdom remember us, O Lord, when Thou comest into Thy Kingdom.*  
 **Ps** Let us sing today unto the Lord, and let us shout aloud unto Him Who was crucified for our sake, and cast down the author of evil, and was laid in the tomb, and gave life unto the dead by His rising!  
 *Stichos: Blessed are the poor in spirit, for theirs is the Kingdom of Heaven.*  
@@ -215,7 +215,7 @@ While the doors were locked, Thou didst stand among the disciples, O Christ; the
 *Stichos: Blessed are the meek, for they shall inherit the earth.*  
 **O** O thy wonders! O fearful hearing! For in the flesh thou barest God, Who destroyed the bonds of death and delivered men from hades, O pure Lady full of divine grace!  
 
-*Ode 8. Heirmos: Him Whom the Angels fear... Stichos: Blessed are they that hunger and thirst after righteousness...*  
+*Ode 8. Irmos: Him Whom the Angels fear... Stichos: Blessed are they that hunger and thirst after righteousness...*  
 **Th** All creation laments at Thy Passion, O God; the sun was darkened when Thou didst set upon the Cross; but they that sat in the darkness of night beheld a great light, singing unto Thee, O Compassionate One!  
 *Stichos: Blessed are the merciful, for they shall obtain mercy.*  
 **E** Hades trembled, beholding Thee coming unto it with Thy soul, O Christ, King of all; and it gave up the dead from the ages, who hymn Thy love for mankind!  
@@ -224,7 +224,7 @@ While the doors were locked, Thou didst stand among the disciples, O Christ; the
 *Stichos: Blessed are the peacemakers, for they shall be called the children of God. Theotokion:*  
 **I** Seeing Him Whom thou didst bear as God risen from the dead, thou wast shown forth filled with joy, O Virgin Mother; pray Him, O pure one, to blot out utterly every sorrow of our heart!  
 
-*Ode 9. Heirmos: Light-bearing cloud... Stichos: Blessed are they that are persecuted for righteousness' sake...*  
+*Ode 9. Irmos: Light-bearing cloud... Stichos: Blessed are they that are persecuted for righteousness' sake...*  
 **O** When the prudent Thief beheld Thee willingly crucified upon the Tree, he cried aloud: Remember me, O Jesus, when Thou comest into Thy Kingdom! And he became the first inhabitant of Paradise, being justified by faith!  
 *Stichos: Rejoice, and be exceeding glad, for great is your reward in heaven.*  
 **S** Beholding Thee among the dead, O Savior, hades was slain, and gave up...  
@@ -267,7 +267,7 @@ Having acquired thy protection, O most pure Lady, and being delivered from tribu
 *Tone 1, Podoben: "Thy Tomb, O Savior" (Гро́бъ тво́й, Спа́се):*  
 By touching the unendurable side with his hand, the Twin Thomas was not consumed by the touch, but remained examining the abundant wounds of Him Who was pierced for our sake: Thou art my Lord and my God, even though Thou didst endure suffering!  
 *Glory: Both now: The same.*  
-*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the feast with the Heirmos on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of the Menaion. Exapostilarion of the feast.*  
+*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the feast with the Irmos on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of the Menaion. Exapostilarion of the feast.*  
 *At the Praises, Stichera on 4, Tone 1:*  
 Thee Who wast crucified upon the Tree and didst grant life unto us, as Savior and Master we unceasingly hymn! *(Twice).*  
 Thou Who didst despoil hades, and didst raise man by Thy Resurrection, O Christ, account us worthy to hymn and glorify Thee with a pure heart! *Martyric:*  

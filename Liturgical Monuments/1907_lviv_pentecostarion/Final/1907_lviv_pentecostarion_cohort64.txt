@@ -79,7 +79,7 @@ Behold, Christ is set forth as food for all...
 *Verse:* Thou openest Thine hand, and fillest every living thing with Thy favor.
 *Gospel from John, Pericope 23:*[^2859]
 
-*In place of "It is truly meet", we sing with the refrain the Heirmos:* Thou art all desire...[^2860]
+*In place of "It is truly meet", we sing with the refrain the Irmos:* Thou art all desire...[^2860]
 *Communion Verse:* He that eats My Flesh, and drinks My Blood, abides in Me, and I in him. Alleluia (thrice).[^2861]
 *Dismissal: seek at Vespers yesterday.*
 

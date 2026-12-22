@@ -57,8 +57,8 @@ Such Typika are either general or proper. The general apply to many cases, the p
 **At Great Matins**
 
 1. From the beginning, that is, from **"Glory to the holy"** (*Сла́ва ст҃ѣ́й*), even to the Polyeleos, all things as also outside the Temple [Feast], here on page 124; only after the 2nd Psalter Section (*Stikhoslóviye*) the Doxastikon (*Naslávnyk*) of Callistus is omitted, and there is sung **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), Theotokion of the Indiction.
-2. From the Polyeleos even to the Canon all things only to the Temple. Prokimenon: **"Precious in the sight of the Lord is the death of His venerable ones"** (*Честна̀ предъ Го́сподемъ сме́рть преподо́бныхъ є҆гѡ̀*). Gospel from Luke, Pericope 24: **"Jesus stood on a level place"** (*Ста̀ І҆исоу́съ на мѣ́стѣ ра́внѣ*).
-3. Two Canons for 14: of the Indiction with the Heirmos for 6, and of the Temple for 8. Katavasia ordinary.
+2. From the Polyeleos even to the Canon all things only to the Temple. Prokeimenon: **"Precious in the sight of the Lord is the death of His venerable ones"** (*Честна̀ предъ Го́сподемъ сме́рть преподо́бныхъ є҆гѡ̀*). Gospel from Luke, Pericope 24: **"Jesus stood on a level place"** (*Ста̀ І҆исоу́съ на мѣ́стѣ ра́внѣ*).
+3. Two Canons for 14: of the Indiction with the Irmos for 6, and of the Temple for 8. Katavasia ordinary.
 After the 3rd Ode: Kontakion of the Indiction, and Sessional Hymn of the Temple, **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), Sessional Hymn of the Indiction. — After the 6th [Ode]: Kontakion and Ikos of the Temple. — After the 9th [Ode]: Exaposteilarion of the Temple, **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), of the Indiction.
 4. At the Praises, 8 Stichera: of the Indiction 4, and of the Temple 4; **"Glory"** (*Сла́ва*) of the Temple, **"Both now"** (*И҆ ны́нѣ*) of the Indiction.
 5. After the Doxology, Troparion of the Indiction, **"Glory"** (*Сла́ва*) of the Temple, **"Both now"** (*И҆ ны́нѣ*), Theotokion of the year (*lyeta*).
@@ -88,8 +88,8 @@ All things as also outside the Temple [Feast], here on page 125.
 2. After the 1st and 2nd Psalter Sections (*Stikhoslóviye*), Resurrectional Sessional Hymns of the Octoechos.
 
 <sup class="folio-badge">[p. 524]</sup> 3. After the Polyeleos, Sessional Hymns of the Temple, once each, then **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), of the Indiction.[^677]
-4. Prokimenon, Gospel, and Sticheron of the Temple.
-5. Three Canons: Resurrectional with Heirmos for 4, and of the Indiction for 4, and of the Temple for 6. — Katavasia ordinary.
+4. Prokeimenon, Gospel, and Sticheron of the Temple.
+5. Three Canons: Resurrectional with Irmos for 4, and of the Indiction for 4, and of the Temple for 6. — Katavasia ordinary.
 After the 3rd Ode: Kontakion and Ikos of the Temple, and Kontakion of the Indiction, and Sessional Hymn of the Temple, **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), of the Indiction. After the 6th [Ode]: Resurrectional Kontakion and Ikos,[^678] after the 9th [Ode]: Resurrectional Exaposteilarion, **"Glory"** (*Сла́ва*) of the Temple, **"Both now"** (*И҆ ны́нѣ*) of the Indiction.
 6. At the Praises, 8 Stichera: Resurrectional 3, and of the Indiction 2, and of the Temple 3, with two refrains to him;[^679] **"Glory"** (*Сла́ва*) of the Temple, **"Both now"** (*И҆ ны́нѣ*): **"All-blessed art Thou"** (*Преблагослове́нна є҆сѝ*).
 7. After the Doxology, Resurrectional Troparion, one of the two ordinary ones.
@@ -180,7 +180,7 @@ After the 3rd Ode, Kontakion of the Triodion, then Sessional Hymn of the Temple,
 
 <sup class="folio-badge">[p. 530]</sup> **9. Temple of a Saint on One of the Fasting Days of the 2nd and Subsequent Weeks of the Fast, that is, until Lazarus Saturday**
 
-"We sing on those days the Service of the Temple, as also for other great Saints occurring in the Great Fast; and where there is no Triodion Ode (*Tripísn*) at Matins, we sing the Canon of the Theotokos with the Heirmos for 6, and to the Temple for 8. Katavasia of the Theotokos; and where we sing the Triodion Ode, we sing the Canon to the Temple for 6, and in the Triodion according to its order" (for 8), "and at the end the Heirmos in the Triodion."[^689]
+"We sing on those days the Service of the Temple, as also for other great Saints occurring in the Great Fast; and where there is no Triodion Ode (*Tripísn*) at Matins, we sing the Canon of the Theotokos with the Irmos for 6, and to the Temple for 8. Katavasia of the Theotokos; and where we sing the Triodion Ode, we sing the Canon to the Temple for 6, and in the Triodion according to its order" (for 8), "and at the end the Irmos in the Triodion."[^689]
 
 *Note:*
 In that interval there occur only two Feasts of great Saints, namely, February 24, the Finding of the Precious Head, and March 9, the 40 Martyrs. But since those Saints are only of Polyeleos rank without a Vigil, on this account it will be necessary to compose for oneself the Typikon of a Vigil, whether with Vespers, or with Great Compline, according to the Typikon of the Annunciation, holding in other respects to the chapters of the Finding. However:[^690]
@@ -288,7 +288,7 @@ The entire Service of the Akathist, then of the Temple.
 
 1. Troparia at **"God is the Lord"** (*Бо́гъ Госпо́дь*), at the end of Matins, at the Hours, and at the Liturgy, we sing according to the general Typikon of a Polyeleos Saint occurring in a Feast.
 2. Two Kathismas with Sessional Hymns of Lazarus, then the Polyeleos, and all three Sessional Hymns of the Temple; and all the rest even to the Canon to the Temple; only after the Gospel we say **"Having beheld the Resurrection of Christ"** (*Воскресе́нїе Хрїсто́во ви́дѣвше*).
-3. Three Canons, for 14: the first of Lazarus with the Heirmos for 6, and of the Temple for 4, and the second of Lazarus for 4. — Katavasia: the Heirmos of the 2nd Canon of Lazarus.
+3. Three Canons, for 14: the first of Lazarus with the Irmos for 6, and of the Temple for 4, and the second of Lazarus for 4. — Katavasia: the Irmos of the 2nd Canon of Lazarus.
 After the 3rd Ode, Kontakion and Ikos of the Temple, and Sessional Hymn of the Temple, **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), of Lazarus; after the 6th [Ode], Kontakion and Ikos of Lazarus; at the 9th, we do not sing **"More honorable"** (*Честнѣ́йшꙋю*); after the 9th, **"Holy is the Lord our God"** (*Свѧ́тъ Госпо́дь Бо́гъ на́шъ*) three times, in Tone 1, then Exaposteilarion of Lazarus, **"Glory"** (*Сла́ва*) of the Temple, **"Both now"** (*И҆ ны́нѣ*) of Lazarus.
 4. At the Praises, 8 Stichera: of Lazarus 4, and of the Temple 4, with two refrains to him, **"Glory"** (*Сла́ва*) of the Temple, **"Both now"** (*И҆ ны́нѣ*) of Lazarus.
 5. After the Doxology, Troparion of the Temple, **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), of Lazarus.
@@ -301,7 +301,7 @@ All things first to Lazarus, then to the Temple.
 
 All things according to the Typikon of the Theologian on May 8, when it occurs on the Ascension, here on page 333. Only:
 At Little Vespers, the Aposticha will be of Palm Sunday (*Váiy*).
-At Matins, **"Having beheld the Resurrection of Christ"** (*Воскресе́нїе Хрїсто́во ви́дѣвше*) will not be [said]. Two Canons for 14: of Palm Sunday with the Heirmos for 8, and of the Temple for 6. After the Katavasia of the 9th Ode we sing **"Holy is the Lord our God"** (*Свѧ́тъ Госпо́дь Бо́гъ на́шъ*) 3 times in Tone 4. — At the Praises, 8 Stichera: of Palm Sunday 4, and of the Temple 4, with refrains to him; **"Glory"** (*Сла́ва*) of the Temple, **"Both now"** (*И҆ ны́нѣ*) of Palm Sunday.
+At Matins, **"Having beheld the Resurrection of Christ"** (*Воскресе́нїе Хрїсто́во ви́дѣвше*) will not be [said]. Two Canons for 14: of Palm Sunday with the Irmos for 8, and of the Temple for 6. After the Katavasia of the 9th Ode we sing **"Holy is the Lord our God"** (*Свѧ́тъ Госпо́дь Бо́гъ на́шъ*) 3 times in Tone 4. — At the Praises, 8 Stichera: of Palm Sunday 4, and of the Temple 4, with refrains to him; **"Glory"** (*Сла́ва*) of the Temple, **"Both now"** (*И҆ ны́нѣ*) of Palm Sunday.
 
 **18. Temple of a Saint in Passion Week and on Easter Sunday**
 
@@ -317,7 +317,7 @@ All things according to the Typikon of the Theologian on page 331.
 
 **21. Temple of a Saint on Wednesday of the Apodosis of Pascha**
 
-All things according to the chapters of the Theologian on May 8; only the Canon of Pascha with the Heirmos for 4, and of the Blind Man for 4, and of the Temple for 6.
+All things according to the chapters of the Theologian on May 8; only the Canon of Pascha with the Irmos for 4, and of the Blind Man for 4, and of the Temple for 6.
 
 **22. Temple of a Saint on Thursday of the Ascension**
 
@@ -325,7 +325,7 @@ According to the chapters of the Theologian on May 8.
 
 **23. Temple of a Saint on the 7th Sunday after Pascha**
 
-All things according to the chapters of the Theologian on May 8; only at Matins the Prokimenon, Gospel, and Sticheron will be of the Temple.
+All things according to the chapters of the Theologian on May 8; only at Matins the Prokeimenon, Gospel, and Sticheron will be of the Temple.
 
 **24. Temple of a Saint with the Apodosis of the Ascension**
 
@@ -341,7 +341,7 @@ All things according to the Typikon of the Theologian, when it occurs on Ascensi
 
 **27. Temple of a Saint on the Monday of the Holy Spirit**
 
-"We sing the Service to the Temple in the evening, Stichera as indicated for the Theologian or George with Mid-Pentecost... On the 50th Sunday at Great Vespers: Entrance, Great Prokimenon: **'Who is so great a God as our God? Thou art the God Who doest wonders'** (*Кто̀ Бо́гъ ве́лїй, я҃кѡ Бо́гъ на́шъ? ты̀ є҆сѝ Бо́гъ творя́й чꙋдеса̀*); Reading (3 Readings) of the Temple," and the rest with the Kneeling Prayers. "At the procession out, Stichera of the Temple; if there be, **'Glory'** (*Сла́ва*) to the Temple, **'Both now'** (*И҆ ны́нѣ*) to the Feast... Aposticha of the Feast, with its refrains; and the rest of the Service of the evening and morning is sung to the Temple, as for the Theologian with Mid-Pentecost."[^694]
+"We sing the Service to the Temple in the evening, Stichera as indicated for the Theologian or George with Mid-Pentecost... On the 50th Sunday at Great Vespers: Entrance, Great Prokeimenon: **'Who is so great a God as our God? Thou art the God Who doest wonders'** (*Кто̀ Бо́гъ ве́лїй, я҃кѡ Бо́гъ на́шъ? ты̀ є҆сѝ Бо́гъ творя́й чꙋдеса̀*); Reading (3 Readings) of the Temple," and the rest with the Kneeling Prayers. "At the procession out, Stichera of the Temple; if there be, **'Glory'** (*Сла́ва*) to the Temple, **'Both now'** (*И҆ ны́нѣ*) to the Feast... Aposticha of the Feast, with its refrains; and the rest of the Service of the evening and morning is sung to the Temple, as for the Theologian with Mid-Pentecost."[^694]
 
 **28. Temple of a Saint within the Feast of the Descent of the Holy Spirit, except Monday**
 
@@ -359,7 +359,7 @@ We sing all things according to the Typikon of the Theologian with the Feast of 
 
 **31. Temple of a Saint on the Feast of the Compassion of the Most Holy Theotokos**
 
-We follow the Typikon of the Theologian with Mid-Pentecost, here on page 331; only at Matins **"Having beheld the Resurrection of Christ"** (*Воскресе́нїе Хрїсто́во ви́дѣвше*) will not be [said]; and the Canon will be of the Compassion with the Heirmos for 8, and of the Temple for 6; and Katavasia: **"I shall open my mouth"** (*Ѿве́рзꙋ оу҆ста̀ моя̀*), and at the 9th Ode we sing **"More honorable"** (*Честнѣ́йшꙋю*).
+We follow the Typikon of the Theologian with Mid-Pentecost, here on page 331; only at Matins **"Having beheld the Resurrection of Christ"** (*Воскресе́нїе Хрїсто́во ви́дѣвше*) will not be [said]; and the Canon will be of the Compassion with the Irmos for 8, and of the Temple for 6; and Katavasia: **"I shall open my mouth"** (*Ѿве́рзꙋ оу҆ста̀ моя̀*), and at the 9th Ode we sing **"More honorable"** (*Честнѣ́йшꙋю*).
 
 ## Ordinary Katavasias of the Entire Year
 
@@ -1837,8 +1837,8 @@ The Curtain, however, according to the current custom of the Athonite Monasterie
 [^693]: Thus the *Tserkovne Oko* in chap. 37 concerning Temples. From this it follows that in this case in Bright Week an All-Night Vigil does not take place; although the *Moscow Typikon* in Chapter 104 of Mark leaves it to discretion to celebrate an All-Night Vigil, and for the case of an All-Night Vigil appoints two Vespers, after the likeness of the Annunciation.
 [^694]: *Tserkovne Oko*, chap. 42 concerning Temples, fol. 237. — Chapter 116 (spurious of Mark) in the *Tserkovne Oko* appoints on this day two Great Vespers, with the same Stichera and Readings, one with the Kneeling Prayers, together with the Liturgy, and the other at the All-Night Vigil; however, this is superfluous; the *Moscow Typikon*, on the other hand, well appoints only a single Great Vespers with the Kneeling Prayers, and afterwards at its proper time Small Compline, and Midnight Office, and Matins without an All-Night Vigil.
 [^695]: *Tserkovne Oko*, chap. 45 concerning Temples, fol. 238.
-[^696]: All these Heirmoi are appointed at Matins on all Fridays of the Octoechos in Tone 4, and on Akathist Saturday; likewise on the Annunciation, although in this [Feast] Odes 6, 8, and 9 have proper Heirmoi.
-[^697]: This we ought to have said on page 245. For the rest, the *Constantinople Typikon* and the *Greek Menaion* which we possess appoint without exception also on this Sunday the Katavasia of the Feast. The *Graeco-Venetian Heirmologion*, however, appoints the Katavasia of the Triodion not only on Meatfare Sunday, but also on the Sunday of the Prodigal Son and Cheesefare.
+[^696]: All these Irmoi are appointed at Matins on all Fridays of the Octoechos in Tone 4, and on Akathist Saturday; likewise on the Annunciation, although in this [Feast] Odes 6, 8, and 9 have proper Irmoi.
+[^697]: This we ought to have said on page 245. For the rest, the *Constantinople Typikon* and the *Greek Menaion* which we possess appoint without exception also on this Sunday the Katavasia of the Feast. The *Graeco-Venetian Irmologion*, however, appoints the Katavasia of the Triodion not only on Meatfare Sunday, but also on the Sunday of the Prodigal Son and Cheesefare.
 [^698]: Greek Typika appoint the Katavasia of Pascha also on its Apodosis.
 [^699]: This litany we provide according to our edition of the Pochaiv Menaion. The Graeco-Venetian Menaion, which we possess, does not append to any of the five clauses: "Let us all say"; in other respects, however, it agrees with the Pochaiv, except for the second clause; for having neither Pope nor Emperor, they pray only generally for orthodox Christians.
 [^700]: The Lviv Synod forbids the Service for the Dead only on Polyeleos Feasts; however, it will be better to omit it also on Doxology Feasts, as the Metropolitan Circular Letter no. 732 of November 1, 1901 also commands.
@@ -1875,9 +1875,9 @@ The Curtain, however, according to the current custom of the Athonite Monasterie
 [^731]: The *Tserkovne Oko* and our manuscript Typikon and the All-Holy, Lviv take for them only for 6 without Doxology.
 [^732]: Our Menaion and the *Tserkovne Oko* leave to the discretion of the Ecclesiarch to sing for Venerable Onuphrius with a Vigil. Ordinariate of the Metropolitan: (:.
 [^733]: The *Tserkovne Oko* sings for him only for 6 without Doxology; our manuscript Typikon only for 4.
-[^734]: Our manuscript Typikon and another from the All-Holy, Lviv take this Service (as also that of August 31) only for 6 with the Octoechos. The Moscow Typikon and the Graeco-Venetian Menaion take the entire Service only of the Theotokos, however in a lesser form; only at Matins in a greater form from the Canon to the end; but the Graeco-Venetian Menaion instead of the regular Katavasia "I shall open my mouth", takes the Heirmos of the last Canon. And this only after the 3rd, 6th, 8th, and 9th Odes. The *Tserkovne Oko* and our Menaion take it with a Polyeleos; our Menaion also adds: "if there is no Vigil; however this we do not do."
+[^734]: Our manuscript Typikon and another from the All-Holy, Lviv take this Service (as also that of August 31) only for 6 with the Octoechos. The Moscow Typikon and the Graeco-Venetian Menaion take the entire Service only of the Theotokos, however in a lesser form; only at Matins in a greater form from the Canon to the end; but the Graeco-Venetian Menaion instead of the regular Katavasia "I shall open my mouth", takes the Irmos of the last Canon. And this only after the 3rd, 6th, 8th, and 9th Odes. The *Tserkovne Oko* and our Menaion take it with a Polyeleos; our Menaion also adds: "if there is no Vigil; however this we do not do."
 [^735]: The Lviv Synod (in the Ruthenian text) appointed the day of commemoration of these Saints on July 5 according to the Roman Reckoning. However, afterwards our Ordinariates appointed it on July 5 according to the Old Reckoning. And St. Athanasius of Athos they transferred from July 5 to the 6th day (Eparchial Gazette of June 8, 1900).
-[^736]: All things according to the Typikon of the Theologian, when it occurs on the Sunday of the Fathers before the Descent, except the Vigil. At the Liturgy, Troparia of all three Services according to their order. Prokimenon-Alleluia, Epistle-Gospel to the Fathers and to Vladimir; the regular one we omit. (Note on page 142.) Communion Hymn: "Praise the Lord" (*Khvalite*), and to Vladimir.
+[^736]: All things according to the Typikon of the Theologian, when it occurs on the Sunday of the Fathers before the Descent, except the Vigil. At the Liturgy, Troparia of all three Services according to their order. Prokeimenon-Alleluia, Epistle-Gospel to the Fathers and to Vladimir; the regular one we omit. (Note on page 142.) Communion Hymn: "Praise the Lord" (*Khvalite*), and to Vladimir.
 [^737]: Our manuscript, and the Greek, and the All-Holy, Lviv, and the *Tserkovne Oko* take the Service of St. Anne for 6 together with the Women and with the Octoechos without Doxology; similarly also the Moscow Typikon, however with Doxology. The Graeco-Venetian Menaion has Great Vespers, but Great Matins only from the Canon.
 [^738]: Troparion or Alleluia.
 [^739]: See note 1 of July 2.

@@ -96,13 +96,13 @@ The angelic choirs were astonished, beholding Him Who sits in the Father's bosom
 *After this, Reading at the end of the Commentary on the Gospel of Matthew, Section 114: "Now the next day, that followed the day of the preparation..." We do not say "Having beheld the Resurrection of Christ," but immediately Psalm 50.*[^423]
 
 *Canon of the Day, Tone 6.*[^424]  
-*The Heirmos is sung twice, and the Troparia are chanted to 12. At the end, the Heirmos is sung by both choirs together.*  
-*These odes of the Canon up to Ode 6 are the composition of Mark the Monk, Bishop of Hydrous (Otranto). The Heirmoi are the composition of a certain woman named Kassia. From Ode 6 unto the end, the composition is by Cosmas.*  
+*The Irmos is sung twice, and the Troparia are chanted to 12. At the end, the Irmos is sung by both choirs together.*  
+*These odes of the Canon up to Ode 6 are the composition of Mark the Monk, Bishop of Hydrous (Otranto). The Irmoi are the composition of a certain woman named Kassia. From Ode 6 unto the end, the composition is by Cosmas.*  
 *The Acrostic of the Canon:*  
 `ΚΑΙ ΣΗΜΕΡΟΝ ΔΕ ΣΑΒΒΑΤΟΝ ΜΕΛΠΩ ΜΕΓΑ.`  
 *That is to say: "And today I sing the Great Sabbath."*
 
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 He Who beneath the wave of the sea hid the pursuer and tyrant of old, was hidden beneath the earth by the children of them that were saved; but let us, like the maidens, sing unto the Lord, for He has been gloriously glorified.[^425]  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* O Lord my God, an exodus hymn and a funeral song shall I sing unto Thee, Who by Thy burial hast opened the entrances of life unto me,
@@ -115,7 +115,7 @@ and Who by death hast destroyed death and slain Hades!
 *Glory to the Father, and to the Son, and to the Holy Spirit:*  
 *Troparion:* That Thou mightest fill all things with Thy glory, Thou didst descend into the nether parts of the earth; for my person which is in Adam was not hidden from Thee, and being buried, Thou dost renew me who was corrupted, O Lover of mankind!
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Beholding Thee suspended upon Calvary, Who suspended the whole earth upon the waters without restraint, creation was seized with great awe, crying aloud: "There is none holy save Thee, O Lord!"[^426]  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* Thou hast shown forth the types of Thy burial, multiplying visions; and now, O Master, Thou hast divinely revealed Thy hidden mysteries even unto those in Hades: "There is none holy save Thee, O Lover of mankind!"  
@@ -126,14 +126,14 @@ Beholding Thee suspended upon Calvary, Who suspended the whole earth upon the wa
 The soldiers guarding Thy tomb, O Savior, became as dead men from the lightning radiance of the appearing Angel, who proclaimed the Resurrection unto the women. Thee do we glorify, the Destroyer of corruption; before Thee do we fall down, Who art risen from the tomb, our only God!  
 *Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen.* The same.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 Foreseeing Thy divine condescension upon the Cross, Habakkuk cried out in astonishment: "Thou hast cut down the dominion of the mighty, O Good One, joining Thyself unto those in Hades, as Almighty!"[^428]  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* Today Thou hast sanctified the Seventh Day, which of old Thou didst bless by the resting from works; for Thou dost bring all things forth and renew them, keeping the Sabbath, O my Savior, and restoring all.  
 *Troparion:* Thy soul was parted from Thy flesh when the power of the superior nature prevailed in Thee, shattering both bonds of death and Hades, O Word, by Thy dominion.  
 *Troparion:* Hades was embittered, O Word, when it met Thee, beholding a deified mortal, wounded with stripes yet all-powerful in action; and by a fearful form it was destroyed.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Isaiah, beholding the unwaning Light of Thy divine manifestation, which mercifully came to pass toward us, O Christ, rising early from the night cried aloud: "The dead shall arise, and they that are in the graves shall be raised up, and all they that are upon the earth shall rejoice!"[^429]  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* Thou dost renew the earthly, O Creator, having become dust of the earth; and the Plashchanytsia and the tomb reveal the mystery that is in Thee, O Word: for the noble Counselor shapes the counsel of Him Who begat Thee, magnificently recreating me in Thee.  
@@ -145,7 +145,7 @@ nor was Thy soul strangely abandoned in Hades.
 *Troparion:* Proceeding from an unwedded Mother and pierced in Thy side, O my Creator, from them hast Thou wrought the renewal of Eve, becoming Adam; and Thou hast slept beyond nature a natural sleep, and raised up life from sleep and corruption, as Almighty!
 
 *The Work of Saint Cosmas:*[^430]  
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Jonah was seized, but not held fast in the whale's belly; for bearing the image of Thee, Who didst suffer and wast given over unto burial, he came forth from the monster as from a bridal chamber, and cried unto the watch: "Ye that observe vanities and lies, ye have forsaken your own mercy!"  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* Thou wast slain, but not separated, O Word, from the flesh which Thou didst partake of; for even though Thy temple was destroyed at the time of the Passion, yet even so the hypostasis of Thy Divinity and of Thy flesh was one: for in both Thou art one Son, the Word of God, God and Man!  
@@ -174,7 +174,7 @@ By Thine ineffable condescension, O Christ our God,
 
 have mercy upon us, now and ever, and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 Ineffable marvel! He Who delivered the holy youths from the furnace of fire is laid in a tomb dead and breathless, for the salvation of us who sing: "O God our Redeemer, blessed art Thou!"[^433]  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* Hades was wounded, having received into its heart Him Who was pierced in the side with a spear, and it groans, consumed by divine fire, for the salvation of us who sing: "O God our Redeemer, blessed art Thou!"  
@@ -182,7 +182,7 @@ Ineffable marvel! He Who delivered the holy youths from the furnace of fire is l
 *Troparion:* The burial in the tomb according to the law of the departed is accepted by the Life of all, and shows this to be the fountain of the resurrection, for the salvation of us who sing: "O God our Redeemer, blessed art Thou!"  
 *Troparion:* One and undivided was the Divinity of Christ with the Father and the Spirit in Hades, in the tomb, and in Eden, for the salvation of us who sing: "O God our Redeemer, blessed art Thou!"
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Be astonished in fear, O heaven, and let the foundations of the earth be shaken; for behold, He Who dwells in the highest is numbered among the dead, and is laid in a narrow tomb: Whom, ye youths, bless; ye priests, hymn; ye people, supreme exalt unto all ages![^434]  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* The most pure temple is destroyed, but raises up the fallen tabernacle; for the Second Adam, Who dwells in the highest, descended even unto the subterranean treasures of Hades: Whom, ye youths, bless; ye priests, hymn; ye people, supreme exalt unto all ages!  
@@ -191,7 +191,7 @@ Be astonished in fear, O heaven, and let the foundations of the earth be shaken;
 
 *We do not sing "More honorable than the Cherubim."*
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Weep not for Me, O Mother, beholding in the tomb the Son Whom thou didst conceive in the womb without seed; for I shall arise and be glorified, and as God I shall endlessly exalt in glory with faith and love them that magnify thee![^435]  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* "At Thy strange birth I escaped birth-pangs beyond nature, and was blessed, O Unoriginate Son; but now beholding Thee, my God, dead and breathless, I am pierced through bitterly with the sword of sorrow; but arise, that I may be magnified!"  
@@ -267,7 +267,7 @@ Let God arise, and let His enemies be scattered.
 *It is necessary to know: If the Annunciation of the Most Pure Theotokos happens to fall on Great and Holy Saturday.*  
 *And if the Superior wishes to celebrate a Vigil: On the night of the Annunciation on Great Friday Evening, at Little Vespers we sing everything of the Feast, and likewise at the Dismissal of Vespers. And at the beginning of Great Vespers, "Blessed is the man" is not sung. But if there be no Vigil, on Great Friday Evening, at the tenth or eleventh hour of the day, there is a great semantron ringing and all the heavy bells. And Vespers is chanted: At "Lord, I have cried," Stichera Idiomela of the Day to 6, and of the Annunciation to 4. Glory of the Day, Tone 6: "How the law-transgressing..."; Both now, of the Feast, the same Tone: "The Archangel Gabriel was sent..." Entrance with the Gospel Book. "O Gentle Light." The Prokeimenon and Old Testament Readings of the Day and of the Feast: 5. Then the Prokeimenon, Epistle, Alleluia, and Gospel. Then "Let us all say." Then "Vouchsafe, O Lord, this evening." And again the Priest: "Let us complete our prayer..." And after the Exclamation, at the Aposticha, Stichera of the Day, Tone 2: "When from the Tree...", with their verses. Glory, of the Feast, Tone 5: "The mystery which from the ages..." Both now, Tone 5: "Thee Who clothest Thyself..." Then "Now lettest Thou Thy servant depart." And after the Our Father, Troparion of the Feast. Glory, and both now: "The noble Joseph..." And the Dismissal. And we sing Compline in the Great church.*
 
-*At the second hour of the night, they strike the great bell and all the heavy bells. And we chant Matins according to the custom. At "God is the Lord," Troparia of the Day, Tone 2: "The noble Joseph...", once; "When Thou didst descend...", once. Glory: "The Myrrh-bearing women..."; Both now, of the Feast: "Today is the fountainhead of our salvation..." And immediately we sing the Amomos in Tone 5. The Priest censes at the First Stasis, and likewise at the Second and Third, at the beginnings. At the First Stasis, the Refrain: "We magnify Thee, O Christ the Giver of life..." At the Second: "It is meet..." At the Third: "Every generation..." And at the end, we sing the Resurrectional Troparia: "The assembly of angels...", and the rest. Then the Little Litany and Sessional Hymns. After the second: "The soldiers guarding Thy tomb... wrapped It in a clean Plashchanytsia...", and the Reading of the Day. Then the Polyeleos, Sessional Hymn of the Feast, and Reading of the Feast. Hymns of Ascent: the 1st Antiphon of Tone 4. Prokeimenon, Tone 4: "Proclaim the good news day by day..." "Let every breath..." Gospel of the Feast, from Luke, Section 4. Psalm 50. Sticheron of the Feast, Tone 6: "Gabriel proclaims..." Canons: of the Feast with the Heirmos to 8, and of the Day with the Heirmos to 8. Katavasia: Heirmos of the Day, both choirs together. After Ode 3, Kontakion and Ikos of the Day, Sessional Hymn of the Day, Glory, and both now, of the Feast, and Reading of the Feast. After Ode 6, Kontakion and Ikos of the Feast, Reading in the Prologue, and Synaxarion. At Ode 9, we do not sing "More honorable than the Cherubim," but the Refrains of the Feast. "Holy is the Lord our God" in Tone 2. Exaposteilarion of the Feast, twice. At the Praises, Stichera Idiomela of the Day, 3, and of the Feast, 3. Then Sticheron Prosomoion of the Feast, Tone 8: "Let the heavens be glad...", with the verse: "Proclaim the good news day by day..." Glory, of the Day, Tone 6: "Joseph asked for the Body..." or "Today the great Moses mystically foreshadowed..." Both now: "Most blessed art thou, O Virgin Theotokos..." Great Doxology. The Priest vests in full priestly robes and makes the Entrance with the Holy Gospel Book, while we sing the Trisagion; and after the Trisagion, the Priest says: "Wisdom! Let us attend!" And we sing the Introit Troparion:*
+*At the second hour of the night, they strike the great bell and all the heavy bells. And we chant Matins according to the custom. At "God is the Lord," Troparia of the Day, Tone 2: "The noble Joseph...", once; "When Thou didst descend...", once. Glory: "The Myrrh-bearing women..."; Both now, of the Feast: "Today is the fountainhead of our salvation..." And immediately we sing the Amomos in Tone 5. The Priest censes at the First Stasis, and likewise at the Second and Third, at the beginnings. At the First Stasis, the Refrain: "We magnify Thee, O Christ the Giver of life..." At the Second: "It is meet..." At the Third: "Every generation..." And at the end, we sing the Resurrectional Troparia: "The assembly of angels...", and the rest. Then the Little Litany and Sessional Hymns. After the second: "The soldiers guarding Thy tomb... wrapped It in a clean Plashchanytsia...", and the Reading of the Day. Then the Polyeleos, Sessional Hymn of the Feast, and Reading of the Feast. Hymns of Ascent: the 1st Antiphon of Tone 4. Prokeimenon, Tone 4: "Proclaim the good news day by day..." "Let every breath..." Gospel of the Feast, from Luke, Section 4. Psalm 50. Sticheron of the Feast, Tone 6: "Gabriel proclaims..." Canons: of the Feast with the Irmos to 8, and of the Day with the Irmos to 8. Katavasia: Irmos of the Day, both choirs together. After Ode 3, Kontakion and Ikos of the Day, Sessional Hymn of the Day, Glory, and both now, of the Feast, and Reading of the Feast. After Ode 6, Kontakion and Ikos of the Feast, Reading in the Prologue, and Synaxarion. At Ode 9, we do not sing "More honorable than the Cherubim," but the Refrains of the Feast. "Holy is the Lord our God" in Tone 2. Exaposteilarion of the Feast, twice. At the Praises, Stichera Idiomela of the Day, 3, and of the Feast, 3. Then Sticheron Prosomoion of the Feast, Tone 8: "Let the heavens be glad...", with the verse: "Proclaim the good news day by day..." Glory, of the Day, Tone 6: "Joseph asked for the Body..." or "Today the great Moses mystically foreshadowed..." Both now: "Most blessed art thou, O Virgin Theotokos..." Great Doxology. The Priest vests in full priestly robes and makes the Entrance with the Holy Gospel Book, while we sing the Trisagion; and after the Trisagion, the Priest says: "Wisdom! Let us attend!" And we sing the Introit Troparion:*
 
 === LEAF p150 ===
 

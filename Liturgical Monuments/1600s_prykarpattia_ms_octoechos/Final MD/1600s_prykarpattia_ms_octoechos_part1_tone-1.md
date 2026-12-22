@@ -84,7 +84,7 @@ When Gabriel proclaimed unto thee, O Virgin, "Rejoice!", with the voice the Mast
 
 *On Sunday at the Midnight Office, the Canon to the Holy and Life-Originating Trinity (fol. 4):*[^6]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Thy victorious right hand in God-befitting manner...[^7]
 
@@ -104,7 +104,7 @@ Showing forth from on high the single dominion of the Divine Sovereignty in Thre
 
 The unbegotten Father is figurative mind, named most wise; while the Word, co-unoriginate, is the consubstantial Son; and the Holy Spirit, Who fashioned the incarnation of the Word...
 
-[p9LA] *Ode 3. Heirmos:*
+[p9LA] *Ode 3. Irmos:*
 
 O Thou Who alone knowest the weakness of human nature...[^8]
 
@@ -134,7 +134,7 @@ O All-Effecting Trinity and All-Good Unity, receive the supplications of those w
 
 Have mercy on us who cry unto thee, O Most Holy, Pure One, who cry night and day: Cleanse our transgressions, for thou hast a Merciful One Who hears thy supplications; encompass us, therefore, with a motherly prayer.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Mount overshadowed by the grace of God...[^10]
 
@@ -154,7 +154,7 @@ Having created us according to Thine image and likeness [p10LA] O Sovereign and 
 
 Thou didst bear One of the Trinity, O Most Pure Lady, the Most Sovereign Son, Who was incarnate for our sake of thee, illuminating earthborn mortals with the unwaning and holy light of the Tri-Radiant Godhead.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 By the illumination of the brilliance of Thy coming...[^11]
 
@@ -174,7 +174,7 @@ Father, and Son, and Holy Spirit: one Nature and Godhead do we, the faithful, gl
 
 All the prophetic sayings prefigured thy childbearing, O Most Pure Lady: ineffable and inexplicable; whereby we came to know, being mystically taught, of the single and tri-radiant Godhead.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 The lowest abyss has encompassed us...[^13]
 
@@ -204,7 +204,7 @@ Falling down before Thee in faith, we cry out from the heart: Have mercy on us, 
 
 O Virgin, pray to Him Who was ineffably born of thee, that He may lighten our hearts, weighed down in the depth of despair by transgressions, and lead us up from grievous despondency to glorify thee, O All-Merciful Lady, the only hope of thy servants.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 Considering thee, O Mother of God, as a mystical furnace...[^15]
 
@@ -224,7 +224,7 @@ By three hallowings we glorify the One Godhead: the Unoriginate Father, the Co-E
 
 He Who is borne upon the Cherubic Throne, the King of all, dwelt within thy virginal womb, O Most Pure Lady, delivering all from corruption, as the Lover of mankind; but even now preserve me by thy supplications.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 A marvelous wonder: the furnace prefiguring the dew-giver...[^16]
 
@@ -244,7 +244,7 @@ Receive praise and honor from our incomprehensible mind, O Most Perfect Trinity,
 
 Thy Son, O Most Pure Mother of God, having assumed human nature immutable, by the abundance of His goodness, and delivered it from ancient corruption, ascended into the heavens; unto Whom we also sing in thanksgiving: Let all creation bless the Lord, and exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 The image of thy pure childbearing...[^18]
 
@@ -340,7 +340,7 @@ Now will I arise, says the Lord; I will set Myself in salvation, I will deal ope
 
 *Resurrection Canon.*
 
-*Ode 1, Tone 1. Heirmos:*
+*Ode 1, Tone 1. Irmos:*
 
 Thy victorious right hand has been glorified in strength in a manner befitting God; for it, O Immortal One, being all-powerful, shattered the adversaries, making a way for the Israelites through the deep.
 
@@ -386,7 +386,7 @@ O All-Pure Lady, unto the ineffable abyss of thine incomprehensible childbearing
 
 *Katavasia: I will open my mouth...*[^24]
 
-*Resurrection Canon. Ode 3. Heirmos:*
+*Resurrection Canon. Ode 3. Irmos:*
 
 Thou alone, Who knowest the weakness of human nature, and didst mercifully clothe Thyself in it: gird me with power to cry unto Thee: Holy art Thou, the animate temple of Thine all-pure glory, O Lover of mankind!
 
@@ -402,7 +402,7 @@ Being Substantial Life, O Christ, and having clothed Thyself in me who was corru
 
 Having conceived Fire in thy womb through the Holy Spirit, O Virgin, thou didst remain unconsumed; for the Bush manifestly prefigured thee to Moses the Lawgiver, burning yet unconsumed, as thou didst receive the Insupportable Fire.
 
-*Another Heirmos (Cross-Resurrection):*
+*Another Irmos (Cross-Resurrection):*
 
 Unto Him Who took upon His shoulders the straying sheep, and by the Tree cast down its sin, unto Christ God let us cry aloud: O Thou Who hast exalted our horn, holy art Thou, O Lord!
 
@@ -414,7 +414,7 @@ Unto Him Who brought up from Hades the Great Shepherd, Christ, and through His p
 
 Unto the Son Who of His own will was incarnate without seed of the Virgin, and Who by Divine power preserved the Pure Virgin even after childbearing, unto God Who is over all let us cry aloud: Holy art Thou, O Lord!
 
-*Another Heirmos (Theotokos):*
+*Another Irmos (Theotokos):*
 
 We truly call thee a light cloud, O Virgin, following the prophetic sayings; for the Lord came upon thee to destroy the Egyptian deceptions of hand-made idols, and to enlighten those who serve them. (fol. 12)[^25]
 
@@ -426,7 +426,7 @@ The prophetic choir truly named thee a sealed fountain and a shut gate, hymning 
 
 Gabriel, having been vouchsafed to see the Supersubstantial Mind as far as possible, brought unto thee the joyful greeting, O All-Immaculate Virgin, clearly announcing the conception of the Word and proclaiming His ineffable birth.
 
-*Resurrection Canon. Ode 4. Heirmos:*
+*Resurrection Canon. Ode 4. Irmos:*
 
 Having perceived with foresighted eyes the mountain overshadowed by Divine grace, Habakkuk proclaimed the Holy One of Israel about to come forth from thee, for our salvation and renewal.
 
@@ -442,7 +442,7 @@ Behold, ye disobedient people, and be ashamed [p17LA] for Him Whom ye madly aske
 
 We know thee to be the Tree of Life, O Virgin; for no mortal fruit for food grew forth from thee unto men, but the enjoyment of life eternal, for our salvation and renewal.
 
-*Another Heirmos (Cross-Resurrection):*
+*Another Irmos (Cross-Resurrection):*
 
 Who is this beautiful One coming from Edom, and His garments dyed red from the vineyard of Bosor? Beautiful as God, and as man, wearing a garment reddened with the Blood of His flesh; unto Whom we, the faithful, sing: Glory to Thy power, O Lord!
 
@@ -470,7 +470,7 @@ We hymn thy great and awesome Mystery; for hiding Himself from the heavenly rank
 
 Holy of holies, O All-Hymned Mother of God, the expectation of the nations and salvation of the faithful: from thee shone forth the Redeemer, and Giver of life, and Lord; Whom implore to save thy servants.
 
-*Resurrection Canon. Ode 5. Heirmos:*
+*Resurrection Canon. Ode 5. Irmos:*
 
 O Christ, Who didst enlighten the ends of the world with the brilliance of Thy coming, and didst make them radiant by Thy Cross: enlighten the hearts [p18LA] with the light of Thy divine knowledge, of those who hymn Thee in Orthodoxy.
 
@@ -486,7 +486,7 @@ Having announced peace by Thy Cross, Thou didst proclaim remission unto captives
 
 Despise not the petitions of those who ask in faith, O All-Hymned Lady, but receive them and bring them unto thy Son, O Most Pure Lady, the only Benefactor God; for we have acquired thee as our mediatress.
 
-*Another Heirmos (Cross-Resurrection):*
+*Another Irmos (Cross-Resurrection):*
 
 O the depth of the riches and wisdom of God! The Lord, surpassing all things, delivered us from their craftiness; for having suffered of His own will in the weakness of the flesh, by His own might He gave life, and rose as dead.
 
@@ -498,7 +498,7 @@ Being God, He is united unto flesh for our sake, is crucified, dies, is buried, 
 
 Holy of holies, O Pure Virgin, thou didst bear the Holy of holies, Christ the Redeemer, Who sanctifies all; therefore we proclaim thee Queen and Sovereign Lady of all, as the Mother of the Creator of creatures.
 
-*Another Heirmos (Theotokos):*
+*Another Irmos (Theotokos):*
 
 The heavenly Hosts are glad, beholding thee; and with them the assemblies of mankind rejoice; they are joined together through thy childbearing, O Virgin Mother of God, which we worthily glorify.
 
@@ -510,7 +510,7 @@ Let every human tongue and thought be moved to the praise of the truly human ado
 
 Glorified is the song and praise of the all-wise offered unto the Virgin and Mother of God; for she was the temple of the most blessed glory, which we worthily glorify.
 
-*Resurrection Canon. Ode 6. Heirmos:*
+*Resurrection Canon. Ode 6. Irmos:*
 
 The lowest abyss has encompassed us, and there is none to deliver; we were accounted as sheep for the slaughter; save [p19LA] Thy people, O our God; for Thou art the strength of the weak.
 
@@ -526,7 +526,7 @@ Thou didst bring up from Hades, O Lord, having slain the all-devouring whale by 
 
 The forefathers of our race rejoice in thee, O Most Pure Virgin, having received Eden again through thee, which they had lost through transgression; for thou art pure, both before childbearing and after childbearing.
 
-*Another Heirmos (Cross-Resurrection):*
+*Another Irmos (Cross-Resurrection):*
 
 Being impassible and immaterial Mind, Christ God was joined unto human mind, mediating by the Divine nature and virginity of the flesh; and being immutable, He was wholly united unto all of me, that being crucified He might grant salvation unto all of me who was fallen.
 
@@ -538,7 +538,7 @@ Adam was deceived and fell, and was crushed, having of old been lied to by the h
 
 Without departing from the bosom of His Unoriginate Father, He takes up His abode in the bosom of the Pure Maiden, and He Who was before without mother becomes incarnate without father, God reigning in righteousness: His awesome generation is without genealogy and ineffable.
 
-*Another Heirmos (Theotokos):*
+*Another Irmos (Theotokos):*
 
 The heavenly orders stand before thy childbearing as servants, worthily marveling at thy seedless childbearing, O Ever-Virgin; for thou art pure, both before childbearing and after childbearing.
 
@@ -558,7 +558,7 @@ As God Thou didst rise from the tomb in glory, and didst raise the world with Th
 
 Let us hymn Him Who arose on the third day as Almighty God, Who shattered the gates of Hades, and raised from the tomb those dead from the ages, and appeared unto the Myrrh-bearing Women, even as He was well pleased, He Who first said "Rejoice!" unto the women,[^30] and proclaims joy unto the Apostles, as the only Giver of life. Therefore with faith the women announce the tokens of victory unto the Disciples, and Hades groans, and death laments, and the world is glad, and all rejoice together with them in the Resurrection of Christ: For Thou, O Christ, grantest resurrection unto all!
 
-*Resurrection Canon. Ode 7. Heirmos:*
+*Resurrection Canon. Ode 7. Irmos:*
 
 We, the faithful, understand thee to be a mystical furnace, O Mother of God; for even as the Exalted One saved the three youths, He renewed all of me, man, in thy womb, the God of our fathers Who is praised and exceedingly glorified.
 
@@ -574,7 +574,7 @@ Thou didst become as one helpless, and wast wounded among the dead of Thine own 
 
 We name thee the all-pure Golden Jar, the Table of the Divine Bread of life, O Pure Lady, the place of sanctification, the exalted Throne whereon God has rested, Who is all-praised and exalted unto the ages.
 
-*Another Heirmos (Cross-Resurrection):*
+*Another Irmos (Cross-Resurrection):*
 
 Of old the earth was cursed, having been stained with the blood of Abel by a brother-slaying hand; but sprinkled with Thy God-shed Blood, it is blessed, and dancing it cries aloud: Blessed art Thou, O God of our fathers!
 
@@ -590,7 +590,7 @@ Behold, shining upon the Myrrh-bearing Women, the Angel cried aloud of the Resur
 
 Being nailed of Thine own will unto the Tree of the Cross for our sake, O Lover of mankind, Thou didst tear up the handwriting of forefather Adam; therefore with him we all unceasingly sing: Blessed art Thou, O God of our fathers!
 
-*Another Heirmos (Theotokos): We, the faithful, understand thee to be a mystical furnace...*
+*Another Irmos (Theotokos): We, the faithful, understand thee to be a mystical furnace...*
 
 *Troparion:*
 
@@ -604,7 +604,7 @@ Rejoice, O Pure Lady! From thee came forth the Shepherd, Who truly clothed Himse
 
 Rejoice, O fountain of ever-living water! Rejoice, delight-filled paradise! Rejoice, wall of the faithful! Rejoice, unwedded one! Rejoice, joy of all the world, for whose sake the God of our fathers Who is praised and exceedingly glorified shone forth upon us!
 
-*Resurrection Canon. Ode 8. Heirmos:*
+*Resurrection Canon. Ode 8. Irmos:*
 
 In the furnace the children of Israel, as in a crucible, shone with the beauty of piety purer than gold (fol. 17),[^31] saying: Bless the Lord, all ye works of the Lord; sing and exceedingly exalt Him unto all ages!
 
@@ -620,7 +620,7 @@ Thou didst destroy the affliction and misery in the gates and strongholds of Had
 
 Let us hymn Him Who shone forth without seed and beyond nature, having borne the Divine, precious Pearl, Christ, saying: Bless the Lord, all ye works of the Lord; sing and exceedingly exalt Him unto all ages!
 
-*Another Heirmos (Cross-Resurrection):*
+*Another Irmos (Cross-Resurrection):*
 
 Come, ye peoples, let us worship the place whereon the most pure feet stood, and where the Divine, life-creating hands of Christ were stretched forth upon the Tree for the salvation of all men; and standing around the life-giving Tomb, let us sing: Let every creature bless the Lord, and exceedingly exalt Him unto all ages!
 
@@ -636,7 +636,7 @@ The purest Seraphim, theologizing in three sanctifications, and with fear servil
 
 Of old Aaron's rod prefigured thee beyond nature, O Virgin; for thou alone didst bear without union with man Him Who adorned the earth with flowers; therefore rejoicing, we, the faithful, truly glorify thee as Mother of God, and exceedingly exalt Him unto all ages.
 
-*Another Heirmos (Theotokos):*
+*Another Irmos (Theotokos):*
 
 The light-bearing bridal chamber, from which the Master of all, Christ, came forth as a Bridegroom, let us all hymn, crying aloud: All ye works of the Lord, we bless thee, O Virgin, and exceedingly exalt thee unto all ages!
 
@@ -648,7 +648,7 @@ Rejoice, O Throne of God! Rejoice, wall of the faithful, from whom Christ the Li
 
 Having borne the Lord, the Cause of salvation for us, entreat Him for all who diligently cry aloud, O All-Hymned Virgin: Bless the Lord, all ye works of the Lord; sing and exceedingly exalt Him unto all ages!
 
-*Resurrection Canon. Ode 9. Heirmos:*
+*Resurrection Canon. Ode 9. Irmos:*
 
 The burning bush showed forth unconsumed an image of thy pure childbearing; and now we pray thee to quench the furnace of temptations raging against us, that we may unceasingly magnify thee, O Mother of God.
 
@@ -664,7 +664,7 @@ O Savior, blameless Lamb, Who takest away the sins of the world: Thee we glorify
 
 Save Thy people, O Lord, whom Thou didst acquire by Thy precious Blood, granting the king strength against enemies, and grant peace unto Thy churches, O Lover of mankind, through the prayers of the Mother of God.
 
-[p23LA] *Another Heirmos (Cross-Resurrection):*
+[p23LA] *Another Irmos (Cross-Resurrection):*
 
 Thy Cross was glorified by Thine ineffable power, O Lord; for Thy weakness appeared greater than all strength, whereby the mighty were cast down unto the earth, and the poor are exalted unto heaven.
 
@@ -680,7 +680,7 @@ The Unoriginate and uncircumscribed Nature is known in three hypostases of Divin
 
 Ineffable is the Mystery of the Virgin; for she was revealed as Heaven and Cherubic Throne, and the light-bearing bridal chamber of Christ God the Almighty; whom we piously magnify as Mother of God.
 
-*Another Heirmos (Theotokos):*
+*Another Irmos (Theotokos):*
 
 Every law of praise is overcome, O Most Pure Lady, by the greatness of thy glory; yet, O Sovereign Lady, from thy servants who are unworthy, who bring unto thee of good zeal, receive with goodness, O Mother of God, the song of praise unto thee.
 
@@ -751,17 +751,17 @@ Thy people offer Thy Mother unto Thee in prayer, O Christ; through her intercess
 [^4]: Folio 2 begins on the right-hand leaf of this spread, numbered *в҃* in the upper right margin.
 [^5]: Folio 3 begins on the facing leaf, numbered *г҃* in the upper right margin.
 [^6]: Folio 4 begins on the facing leaf, numbered *д҃* in the upper right margin.
-[^7]: The manuscript records only the opening incipit of the Heirmos (*Твоя побѣдителная десница. бголѣпно*).
-[^8]: The scribe recorded the incipit of the Heirmos (*Единъ съвѣдый члвческаго сꙋщества немощь*).
+[^7]: The manuscript records only the opening incipit of the Irmos (*Твоя побѣдителная десница. бголѣпно*).
+[^8]: The scribe recorded the incipit of the Irmos (*Единъ съвѣдый члвческаго сꙋщества немощь*).
 [^9]: Folio 5 begins on the facing leaf, numbered *є҃* in the upper right margin. The sessional hymn is set to the model melody of Tone 1, *Гро́бъ тво́й, Спа́се*.
-[^10]: Incipit of Ode 4 Heirmos (*Горꙋ тя блгодáтїю Бжїю присѣнъ*).
-[^11]: Incipit of Ode 5 Heirmos (*Просвѣщенїемъ сїянїемъ пришествїя твоего*).
+[^10]: Incipit of Ode 4 Irmos (*Горꙋ тя блгодáтїю Бжїю присѣнъ*).
+[^11]: Incipit of Ode 5 Irmos (*Просвѣщенїемъ сїянїемъ пришествїя твоего*).
 [^12]: Folio 6 begins on the facing leaf, numbered *ѕ҃* in the upper right margin.
-[^13]: Incipit of Ode 6 Heirmos (*Ѡбыйде насъ послѣдняя беꙁдна*).
-[^15]: Incipit of the Ode 7 Heirmos of the Sunday Midnight Office Trinity Canon (*Тебе мысленную, Богородице, пещь разсматриваемъ, вѣрнїи*); the manuscript copyist wrote *Бде* in error for *Бце*.
+[^13]: Incipit of Ode 6 Irmos (*Ѡбыйде насъ послѣдняя беꙁдна*).
+[^15]: Incipit of the Ode 7 Irmos of the Sunday Midnight Office Trinity Canon (*Тебе мысленную, Богородице, пещь разсматриваемъ, вѣрнїи*); the manuscript copyist wrote *Бде* in error for *Бце*.
 [^14]: Folio 7 begins on the facing leaf, numbered *з҃* in the upper right margin.
-[^16]: Incipit of the Ode 8 Heirmos of the Trinity Canon (*Чудо превелїе, росодательную во образѣ пещь*).
-[^18]: Incipit of the Ode 9 Heirmos of the Trinity Canon (*Образъ чистаго рождества твоего*).
+[^16]: Incipit of the Ode 8 Irmos of the Trinity Canon (*Чудо превелїе, росодательную во образѣ пещь*).
+[^18]: Incipit of the Ode 9 Irmos of the Trinity Canon (*Образъ чистаго рождества твоего*).
 [^17]: Folio 8 begins on the facing leaf, numbered *и҃* in the upper right margin.
 [^19]: The manuscript reads *ракомъ* by an orthographic slip for *рабомъ* ("unto Thy servants").
 [^20]: Folio 9 begins on the facing leaf, numbered *ѳ҃* in the upper right margin.

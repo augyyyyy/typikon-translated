@@ -11,7 +11,7 @@ As an unfading rose, as a bridegroom going forth exceedingly fair in truth from 
 
 Lo, now is fulfilled the prophecy of the God-proclaimer; for in thy womb, O Virgin, thou didst hold God the Word, and didst bear the Giver of life, unto Whom we all cry: Blessed is the God of our Fathers.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The Chaldean tyrant frantically kindled sevenfold the furnace for the godly; but having seen them saved by a higher power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages.
 
@@ -27,7 +27,7 @@ The Bestower of the contest from on high stretching forth the crown unto thee as
 
 Above nature thou didst conceive Him Who is from the Father without mother, having remained a Virgin and pure after childbirth; for the divine union renews nature in thee, and the boundaries of essence are renewed. Therefore, orthodoxly as having truly given birth to God, we hymn thee as Mother of God unto ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Heaven was astonished at this, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious
 
@@ -118,7 +118,7 @@ With the streams of thy tears thou didst cultivate the barren desert, and with s
 === LEAF p35 === (Fol. 17r)
 The bloom of pastors and martyrs I sing.
 
-*Tone 8. Ode 1. Heirmos:* Let us sing unto the Lord, Who led His people through the Red Sea, for He alone is gloriously glorified.
+*Tone 8. Ode 1. Irmos:* Let us sing unto the Lord, Who led His people through the Red Sea, for He alone is gloriously glorified.
 
 *Troparia:*
 
@@ -134,7 +134,7 @@ O all-pure Mother of God, who above nature didst bear the incarnate, co-eternal,
 
 *Another Canon of the Venerable One, in the same Tone. Whose Acrostic is: Thy struggles, O Theoctistus, I recount. By Theophanes:*[^30]
 
-*Ode 1. Heirmos: He cut through the uncuttable water with that which had been cut, and the sun saw land which it had not seen; the water drowned the fierce enemy, and Israel traversed the impassable. And a song was sung: Let us sing unto the Lord, for He is gloriously glorified.*
+*Ode 1. Irmos: He cut through the uncuttable water with that which had been cut, and the sun saw land which it had not seen; the water drowned the fierce enemy, and Israel traversed the impassable. And a song was sung: Let us sing unto the Lord, for He is gloriously glorified.*
 
 *Troparia:*
 
@@ -148,7 +148,7 @@ Thou didst mortify the body, O all-blessed one, and didst enslave the passions o
 
 Having thee as the hope of salvation, O Virgin Mother of God, as having borne the Word, the all-wise men with divine understanding, who blossomed in temperance, Euthymius beloved by all and divine Theoctistus, cried unto the Lord: For He is gloriously glorified.
 
-*Ode 3. Heirmos: Thou art the establishment of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.*
+*Ode 3. Irmos: Thou art the establishment of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.*
 
 *Troparia:*
 
@@ -165,7 +165,7 @@ Thou didst pre-eminently shepherd the flock of thy Master, O hierarch; therefore
 
 Grant us help by thy supplications, O all-pure one, driving away the assaults of grievous distresses.
 
-*Another [Canon of the Venerable One]. Ode 3. Heirmos: Thou art the establishment of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.*
+*Another [Canon of the Venerable One]. Ode 3. Irmos: Thou art the establishment of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.*
 
 *Troparia:*
 
@@ -185,7 +185,7 @@ Chanting hymns, those taught of God piously glorified thee as the true Mother of
 
 *Stavrotheotokion:* Beholding Thy Son lifted up upon the Tree, O all-pure one, torn in thy maternal heart, thou didst sorrowfully cry: Woe is me! How hast Thou set, O my timeless Light?
 
-*Ode 4. Heirmos: I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.*
+*Ode 4. Irmos: I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.*
 
 *Troparia:*
 
@@ -202,7 +202,7 @@ Thou wast anointed, O venerable one, with priestly chrism first; and thou wast p
 
 Grant us purification of our inadvertent sins, as Thou art sinless; and pacify Thy world, O God, through the supplications of her who bore Thee.
 
-*Another [Canon of the Venerable One]. Ode 4. Heirmos:*[^31]
+*Another [Canon of the Venerable One]. Ode 4. Irmos:*[^31]
 
 Thou didst mount upon horses, Thine Apostles, O Lord, and didst take their reins into Thy hands, and Thy riding became salvation unto those who faithfully sing: Glory to Thy power, O Lord.
 
@@ -218,7 +218,7 @@ Having ascetically shaken off earthly sorrows, thy servant acquired heavenly hop
 
 As Thou didst appear in the world from the Virgin as man, Thou didst grant victory unto Thy venerable ones; for by Thy Cross they drove away the demons, crying in faith: Glory to Thy power, O Lord.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Rising early from the night we cry unto Thee, O Lord: Save us, for Thou art our God, besides Thee we know none other.
 
@@ -234,7 +234,7 @@ Thy divine tongue dripped salvation, and the stream of thy blood, spiritual joy.
 
 Still the unstable storm of my passions, O thou who didst give birth to God the Helmsman and Lord.
 
-*Another [Canon of the Venerable One]. Ode 5. Heirmos:*
+*Another [Canon of the Venerable One]. Ode 5. Irmos:*
 
 Enlighten us by Thy commandments, O Lord, and by Thy high arm grant us Thy peace, O Lover of mankind.
 
@@ -249,7 +249,7 @@ From on high thou watchest over us, O all-blessed one, and guidest the life of u
 
 The co-dwelling pair, pre-eminent and called of God, preaches God incarnate from the pure Virgin, Who has ineffably shone forth unto us.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Grant me a robe of light, Thou Who clothest Thyself with light as with a garment, O most merciful Christ our God.
 
@@ -265,7 +265,7 @@ Cease not to make supplication unto Christ, O blessed one, for thy flock, having
 
 As a temple of God, and an ark, and an ensouled chamber, and the heavenly gate, O Mother of God, we the faithful proclaim thee.
 
-*Another [Canon of the Venerable One]. Ode 6. Heirmos:*
+*Another [Canon of the Venerable One]. Ode 6. Irmos:*
 
 I will pour out my prayer unto the Lord, and unto Him will I declare my sorrows, for my soul is full of evils, and my life has drawn near unto Hades; and like Jonah I pray: O God, lead me up from corruption.
 
@@ -290,7 +290,7 @@ mystically crying: From misfortunes deliver us by thy prayers, O ever-memorable 
 
 Having granted me divine knowledge, drive away the gloom of ignorance from my heart by thy prayers, that I may faithfully sing of thy holy memory; wherein the angelic choirs together with those of the martyrs rejoice divinely today, and men with songs of praise worthily crown thy head as with flowers, asking to receive from thee remission of transgressions and release from the evils of life, and to be delivered from enemies visible and invisible by thy prayers, O our father Anthimus.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Children who went down from Judea in Babylon of old, by faith in the Trinity trampled down the flame of the furnace, singing: Blessed art Thou, O God of our Fathers.
 
@@ -306,7 +306,7 @@ In the midst of the Church of the faithful thou didst speak theology of the tri-
 
 Having become incarnate from the virginal womb, Thou didst appear for our salvation; therefore knowing thy Mother as Mother of God, thankfully we cry: Blessed art Thou, O God of our Fathers.
 
-*Another [Canon of the Venerable One]. Ode 7. Heirmos:*
+*Another [Canon of the Venerable One]. Ode 7. Irmos:*
 
 The Hebrew Children in the furnace trampled upon the flame with boldness, and turned the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages.
 
@@ -325,7 +325,7 @@ of heaven, O all-wise one, blessing Christ unto the ages.
 
 Behold, the Virgin bore the divine Infant, Whom the God-bearers now knowing as God and Lord, cried: Blessed art Thou, O Lord God, unto the ages.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The King of heaven, Whom the angelic hosts hymn: praise and supremely exalt Him unto all ages.
 
@@ -341,7 +341,7 @@ Let us honor the servant of the Trinity, who poured out his blood for Its sake, 
 
 The unapproachable Light that dwelt within thee, O Virgin, showed thee forth unto all ages as a candle-stand and a radiant golden lamp.
 
-*Another [Canon of the Venerable One]. Ode 8. Heirmos:*
+*Another [Canon of the Venerable One]. Ode 8. Irmos:*
 
 The Chaldean tyrant frantically kindled sevenfold the furnace for the godly; but having seen them saved by a higher power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages.
 

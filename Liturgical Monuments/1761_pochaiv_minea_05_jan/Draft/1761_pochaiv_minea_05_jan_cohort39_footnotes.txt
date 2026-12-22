@@ -1,6 +1,6 @@
 [^2696]: Troparion 3 of Ode 8 of the Canon to St Xenophon and his Companions (January 26).
 [^2697]: Theotokion of Ode 8 of the Canon to St Xenophon and his Companions.
-[^2698]: Heirmos of Ode 9 of the Canon to St Xenophon and his Companions, Tone 2: *Безна́чална роди́телѧ сн҃ъ, бг҃ъ и҆ гдⷭ҇ь...*
+[^2698]: Irmos of Ode 9 of the Canon to St Xenophon and his Companions, Tone 2: *Безна́чална роди́телѧ сн҃ъ, бг҃ъ и҆ гдⷭ҇ь...*
 [^2699]: Troparion 1 of Ode 9 of the Canon to St Xenophon and his Companions.
 [^2700]: Troparion 2 of Ode 9 of the Canon to St Xenophon and his Companions.
 [^2701]: Troparion 3 of Ode 9 of the Canon to St Xenophon and his Companions.
@@ -51,28 +51,28 @@
 [^2746]: Sticheron after Psalm 50, Tone 6 (*Самогла́сенъ*).
 [^2747]: Rubric for the Matins Canons: Canon of the Theotokos on 6, and two Canons of St John Chrysostom on 8.
 [^2748]: Acrostic of the Canon of the Theotokos: *Ра́дꙋйсѧ ра́дости селе́нїе, печа́ли разрѣше́нїе, і҆ѡа́нново* (Rejoice, dwelling-place of joy, resolution of sorrow. By John), Tone 8.
-[^2749]: Heirmos of Ode 1 of the Canon of the Theotokos, Tone 8: *Колесни́цегони́телѧ фараѡ́на...*
+[^2749]: Irmos of Ode 1 of the Canon of the Theotokos, Tone 8: *Колесни́цегони́телѧ фараѡ́на...*
 [^2750]: Troparion 1 of Ode 1 of the Canon of the Theotokos.
 [^2751]: Troparion 2 of Ode 1 of the Canon of the Theotokos.
 [^2752]: Troparion 3 of Ode 1 of the Canon of the Theotokos.
 [^2753]: Troparion 4 of Ode 1 of the Canon of the Theotokos.
 [^2754]: First Canon of St John Chrysostom, composed by St Joseph the Hymnographer, Tone 6, with acrostic: *Всезла́тꙋю пою́ тѧ бж҃твеннꙋю цѣвни́цꙋ* (I sing thee, golden divine lute).
-[^2755]: Heirmos of Ode 1 of the First Canon of the Saint, Tone 6: *Сѣче́ное сѣче́тсѧ мо́ре чермно́е...*
+[^2755]: Irmos of Ode 1 of the First Canon of the Saint, Tone 6: *Сѣче́ное сѣче́тсѧ мо́ре чермно́е...*
 [^2756]: Troparion 1 of Ode 1 of the First Canon of the Saint.
 [^2757]: Troparion 2 of Ode 1 of the First Canon of the Saint.
 [^2758]: Troparion 3 of Ode 1 of the First Canon of the Saint.
 [^2759]: Troparion 4 of Ode 1 of the First Canon of the Saint.
 [^2760]: Theotokion of Ode 1 of the First Canon of the Saint.
 [^2761]: Second Canon of St John Chrysostom, Tone 4, with acrostic: *Златоѧзы́чномꙋ тре́тїе воспою̀ пѣ́нїе* (Unto the golden-tongued a third song I sing).
-[^2762]: Heirmos of Ode 1 of the Second Canon of the Saint, Tone 4: *Во́ды дре́вле, ма́нїемъ бж҃е́ственнымъ...*
+[^2762]: Irmos of Ode 1 of the Second Canon of the Saint, Tone 4: *Во́ды дре́вле, ма́нїемъ бж҃е́ственнымъ...*
 [^2763]: Troparion 1 of Ode 1 of the Second Canon of the Saint.
 [^2764]: Troparion 2 of Ode 1 of the Second Canon of the Saint.
 [^2765]: Troparion 3 of Ode 1 of the Second Canon of the Saint.
 [^2766]: Theotokion of Ode 1 of the Second Canon of the Saint.
 [^2767]: Katavasia of the Meeting of the Lord (Ode 1): *Сꙋ́шꙋ глꙋбороди́тельнꙋю зе́млю...* (The sun of old visited a land of the deep that had produced moisture).
-[^2768]: Heirmos of Ode 3 of the Canon of the Theotokos, Tone 8: *Нб҃нагѡ крꙋ́га верхотво́рче гдⷭ҇и...*
+[^2768]: Irmos of Ode 3 of the Canon of the Theotokos, Tone 8: *Нб҃нагѡ крꙋ́га верхотво́рче гдⷭ҇и...*
 [^2769]: Troparion 1 of Ode 3 of the Canon of the Theotokos.
 [^2770]: Troparion 2 of Ode 3 of the Canon of the Theotokos.
 [^2771]: Troparion 3 of Ode 3 of the Canon of the Theotokos.
 [^2772]: Troparion 4 of Ode 3 of the Canon of the Theotokos.
-[^2773]: Heirmos of Ode 3 of the Second Canon of the Saint, Tone 4: *Гдⷭ҇ь сы́й всѣ́хъ, и҆ зижди́тель бг҃ъ...*
+[^2773]: Irmos of Ode 3 of the Second Canon of the Saint, Tone 4: *Гдⷭ҇ь сы́й всѣ́хъ, и҆ зижди́тель бг҃ъ...*

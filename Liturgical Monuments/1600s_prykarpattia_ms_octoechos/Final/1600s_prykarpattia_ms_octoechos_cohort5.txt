@@ -69,7 +69,7 @@ Let the heavens be glad, and let the earthly rejoice; for the Lord hath wrought 
 *Glory, both now. Theotokion:*
 Thee, who didst mediate the salvation of our race, we hymn, O Virgin Mother of God; for having accepted the Passion of the Cross in the flesh taken from thee, thy Son and our God delivered us from corruption, as Lover of mankind.
 
-*At the Midnight Office, Canon to the Holy Trinity. Ode 1, Tone 3. Heirmos: He Who of old by divine beckoning...* (fol. 39)[^57]
+*At the Midnight Office, Canon to the Holy Trinity. Ode 1, Tone 3. Irmos: He Who of old by divine beckoning...* (fol. 39)[^57]
 
 *Troparion:*
 Incomprehensible, Sole Sovereign, and One Tri-hypostatic Godhead: deem me worthy of Thy Tri-radiant Light, that I may hymn Thee Who art unceasingly sung with thrice-holy hymns by angelic mouths!
@@ -87,7 +87,7 @@ As Lover of mankind by nature, taking human substance...
 [Sunday.]
 ...having assumed human nature, O Divine Word, Thou didst shine forth as the Tri-hypostatic, Supreme-Sovereign Light, having shown forth the undivided Godhead, exceedingly glorified unto all, through the Pure Virgin who bore Thee.
 
-*Ode 3. Heirmos: He Who brought all things out of non-being by the Word...*
+*Ode 3. Irmos: He Who brought all things out of non-being by the Word...*
 Bidding Elijah of old to arrange the water upon the logs, He figuratively revealed unto all the Tri-hypostatic constitution of the Sole Godhead's Dominion.
 
 *Troparion:*
@@ -105,7 +105,7 @@ O Undivided and Inseparable Trinity, have mercy upon us who worship Thee, and wh
 *Glory, both now. Theotokion:*
 I am completely changed through mine intemperance, and through my fearlessness, foolish, senseless, accursed in lack of feeling: I tremble not before the day at which all things visible and invisible tremble. O Lady, help me and destroy the perplexity of my heart; for thou thyself art the hope and protectress unto thy servants!
 
-*Ode 4. Heirmos: Thou hast placed steadfast love toward us...*
+*Ode 4. Irmos: Thou hast placed steadfast love toward us...*
 
 *Troparion:*
 A two-fold branch sprang forth from the Father as from a root: the upright Son and the Spirit, consubstantial offshoots, divinely planted and co-unoriginate flowers, so that the Godhead is of Three Lights.
@@ -120,7 +120,7 @@ The assemblies of the noetic beings unceasingly hymn Thee, the Inscrutable God; 
 *Both now. Theotokion:*
 Thou didst inflame us with Thy love, O Abundantly Merciful Word of God, Who for our sake wast incarnate without change, and mystically didst declare the Tri-radiant One Godhead; therefore we glorify Thee!
 
-*Ode 5. Heirmos: As Isaiah figuratively beheld upon a throne...*
+*Ode 5. Irmos: As Isaiah figuratively beheld upon a throne...*
 
 *Troparion:*
 As Isaiah figuratively beheld God, the One Sovereign, glorified in Three Persons with most honorable voices, a Seraph was straightway sent to proclaim the Tri-radiant Essence and the Tri-solar Monad.
@@ -131,7 +131,7 @@ O Tri-solar Monad, Who didst establish the nature of all things invisible and vi
 *Both now. Theotokion:*
 Having become the light-bearing and honorable bridal-chamber unto God, O Virgin, we hymn thee with love and bless thee; for of thee Christ was born in two natures, with dual wills, Who is One of the Trinity and the Lord existing in glory!
 
-*Ode 6. Heirmos: The uttermost abyss of sins hath encompassed me...* (fol. 41)[^59]
+*Ode 6. Irmos: The uttermost abyss of sins hath encompassed me...* (fol. 41)[^59]
 
 *Troparion:*
 Being a sojourner, Abraham was deemed worthy to receive figuratively, in the likeness of the Lord, the Supremely Essential One in Three Hypostases, under the forms of men.
@@ -152,7 +152,7 @@ Groaning...
 [Sunday.]
 ...Grant me groaning, O Virgin, even as unto the Publican, and tears like the harlot, that offering these unto thee I may cry aloud: Have mercy on me, O All-Merciful Lady, and destroy my perplexity by thy grace, pouring down upon me a rain of compunction; for unto thee have I fled, O Most Pure Lady!
 
-*Ode 7. Heirmos: Even as of old the three pious children...*
+*Ode 7. Irmos: Even as of old the three pious children...*
 
 *Troparion:*
 Show me forth as a temple of Thy Tri-radiant, all-luminous Godhead, O Master, higher than grievous sinful darkness and passions! By Thy light-giving radiances: Blessed art Thou, O God of our fathers!
@@ -166,7 +166,7 @@ God appeared unto Abraham in three hypostases of old by the Oak of Mamre, granti
 *Both now. Theotokion:*
 The Creator appeared on earth, having become man in God-befitting manner from thy virginal and most pure womb, and He renewed us: O blessed, most pure Mother of God, All-Pure Lady! (fol. 42)[^60]
 
-*Ode 8. Heirmos: United in the unresting fire...*
+*Ode 8. Irmos: United in the unresting fire...*
 
 *Troparion:*
 From the Unoriginate Father, as from a root, the Word and the Spirit, co-unoriginate existing by nature, as offshoots of the Supremely Essential Godhead, showed forth the one glory and power of the Trinity; Which all of us, the faithful, hymn unto the ages!
@@ -177,7 +177,7 @@ By Thy splendors Thou directest the heavenly ranks to hymn unceasingly with thri
 *Both now. Theotokion:*
 Beholding thy childbearing from afar, the prophetic utterances praised it, O Mother of God, as having been born without seed and beyond nature, O Lady; and harmoniously we hymn Him as King, and exceedingly exalt Him unto all ages!
 
-*Ode 9. Heirmos: A new and God-befitting wonder; for the virginal...*
+*Ode 9. Irmos: A new and God-befitting wonder; for the virginal...*
 
 *Troparion:*
 Manifestly desiring to behold the Tri-radiant glory, the God-beholding ranks of the bodiless hosts with immaterial wings...
@@ -255,7 +255,7 @@ Say among the heathen that the Lord reigns; for He hath established the world, w
 *Let every breath praise the Lord. Verse: Praise God in His saints.*
 *Sunday Matins Gospel. Having beheld the Resurrection of Christ.*
 
-*Canon of the Resurrection. Ode 1, Tone 3. Heirmos: He Who of old by divine beckoning gathered the waters into one gathering...*
+*Canon of the Resurrection. Ode 1, Tone 3. Irmos: He Who of old by divine beckoning gathered the waters into one gathering...*
 He Who of old by divine beckoning gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, exceedingly glorified; unto Him alone let us sing, for He hath been glorified!
 
 *Troparion:*
@@ -267,13 +267,13 @@ The Victor and Vanquisher of death, having appeared as One Who feared death; for
 *Theotokion:*
 All nations glorify thee as the true Mother of God, who didst bear without seed; for having descended into thy sanctified womb, this is our God, Who was substantialized for our sake, and was born of thee as God and Man!
 
-*Another Canon, of the Cross and Resurrection. Tone 3. Heirmos: The same:*
+*Another Canon, of the Cross and Resurrection. Tone 3. Irmos: The same:*
 Let us, the people, sing a new song unto God Who wrought: the human race, enslaved by the sin-loving tormentor, Christ redeemed with His Divine Blood, and having deified it, He renewed it, for He hath been glorified!
 
 *Troparion:*
 Even as mortal, Christ willed to taste of death, He Who is the Treasury of life; and being immortal by nature, He brought the dead to life, for He hath been glorified!
 
-*Another Canon, to the Most Holy Theotokos. Heirmos: [The same]*
+*Another Canon, to the Most Holy Theotokos. Irmos: [The same]*
 
 === LEAF p50 ===
 [Sunday.]
@@ -283,7 +283,7 @@ Every nature of heavenly beings bends the knee unto Him Who was incarnate of the
 *Theotokion:*
 At the reconciliation that was toward thee: for as God, the begrudgeless Giver of good things, having given the Divine Spirit unto us, He assumed flesh of thee, O Maiden, for He hath been glorified!
 
-*Ode 3. Heirmos: He Who brought all things out of non-being by the Word...*
+*Ode 3. Irmos: He Who brought all things out of non-being by the Word...*
 He Who brought all things out of non-being by the Word, which are fashioned and perfected by the Spirit: O Almighty Master, establish me in Thy love!
 
 *Troparion:*
@@ -295,7 +295,7 @@ The proclamation of godliness unto the nations covered the sea like water, O Lov
 *Theotokion:*
 Glorious things were spoken of thee, O animate City of Him Who reigns ever; for through thee, O Lady, God dwelt with those on earth!
 
-*Another Heirmos [Cross-Resurrection]:* (fol. 46)[^64]
+*Another Irmos [Cross-Resurrection]:* (fol. 46)[^64]
 ...Thou didst crush the [strength] of the enemies; the shield Thou didst wipe away by Thy might, O Master Christ, our confirmation: Holy art Thou, O Lord!
 
 *Troparion:*
@@ -304,13 +304,13 @@ Thou, O Most Pure Cross, hast been shown forth as purity against idolatrous impu
 *Troparion:*
 That all of us, the faithful, may worship Thee, O Life-Giving Tomb; for Christ, truly our God, was buried in Thee and arose!
 
-*Another Canon, to the Most Holy Theotokos. Heirmos:*
+*Another Canon, to the Most Holy Theotokos. Irmos:*
 A Rod from the root of Jesse, sprouting forth prophetically, O Virgin: Christ blossomed forth as a flower for us from thee: Holy art Thou, O Lord!
 
 *Troparion:*
 That Thou mightest make earth-born mortals partakers of the Divine Nature: Thou, having become poor, didst assume our flesh from the Virgin: Holy art Thou, O Lord!
 
-*Ode 4. Heirmos: Thou hast placed steadfast love toward us, O Lord...*
+*Ode 4. Irmos: Thou hast placed steadfast love toward us, O Lord...*
 Thou hast placed steadfast love toward us, O Lord; for for our sake Thou didst give Thine Only-Begotten Son unto death; therefore we cry unto Thee thankfully: Glory to Thy power, O Lord!
 
 *Troparion:*

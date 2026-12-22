@@ -91,7 +91,7 @@ When Thou didst descend unto death, O Life Immortal, then didst Thou slay Hades 
 === LEAF p37 ===
 ...and preserved in virginity, thou art recognized to be the true Mother, having given birth unto the true God; entreat Him to save our souls!
 
-*Canon to the Holy and Life-Originating Trinity, Tone 2. Ode 1. Heirmos: In the deep He submerged of old Pharaoh...*[^39]
+*Canon to the Holy and Life-Originating Trinity, Tone 2. Ode 1. Irmos: In the deep He submerged of old Pharaoh...*[^39]
 
 *Troparion 1:* One essence in two essences we confess Christ: begotten of the Father before the ages and not made, in the last times incarnate without seed of the pure Virgin, and having renewed the human race by His rising!
 
@@ -101,7 +101,7 @@ When Thou didst descend unto death, O Life Immortal, then didst Thou slay Hades 
 
 *Theotokion:* In thee have I placed my hope and my wretched soul; give me a helping hand, O Sovereign Lady: deliver me from corruption and save me by thy tender mercy!
 
-*Ode 3. Heirmos: The desert hath blossomed as a lily...*[^40]
+*Ode 3. Irmos: The desert hath blossomed as a lily...*[^40]
 
 *Troparion 1:* We glorify the one essence in the thrice-holy God; we worship the undivided Trinity: the Father, and the Son, and the Holy Spirit, that It may uphold and preserve the Christian race without stumbling!
 
@@ -120,7 +120,7 @@ O Most Holy Trinity, have mercy on those whom Thou hast fashioned; deliver them 
 
 *Theotokion:* O all-pure Virgin, have mercy on thy servants; deliver from fire and every torment those who cry day and night unto thy Son, O all-hymned one; despise not Thy flock, O Christ, through the prayers of her that bare Thee!
 
-*Ode 4. Heirmos: I hear Thee by report, O Lord...*[^42]
+*Ode 4. Irmos: I hear Thee by report, O Lord...*[^42]
 
 *Troparion 1:* Perfect from Perfect, God begotten of God and not made, not in time, and born before the ages; He was pleased to become flesh, partook of incorruption, and rose on the third day!
 
@@ -133,7 +133,7 @@ O Most Holy Trinity, have mercy on those whom Thou hast fashioned; deliver them 
 
 *Theotokion:* O undefiled Sovereign Lady, with trembling we hymn thee: give ear unto my voice, and drive away the demonic darkening, O pure one, that rises up against me; for thou art my protector and mediatress, and holy salvation!
 
-*Ode 5. Heirmos: Enlighten...*[^43]
+*Ode 5. Irmos: Enlighten...*[^43]
 
 *Troparion 1:* One kingdom and dominion in three hypostases let us glorify without division; for the Father unoriginately begat the Only-begotten Son, co-eternal and consubstantial, Whom, having risen from the dead, let us glorify!
 
@@ -143,7 +143,7 @@ O Most Holy Trinity, have mercy on those whom Thou hast fashioned; deliver them 
 
 *Theotokion:* Hope of all the ends of the earth, O blessed Virgin Theotokos: in the time of my life deprive me not of rich compassions, but abundantly grant me thy tender mercy, that I also with faith may venerate thine image, O all-pure one!
 
-*Ode 6. Heirmos: Held fast in the abyss of sin...*[^44]
+*Ode 6. Irmos: Held fast in the abyss of sin...*[^44]
 
 *Troparion 1:* One God in three properties, distinct in persons, yet undivided in essence...
 
@@ -162,7 +162,7 @@ Rising at midnight, with heart and lips we offer an angelic hymn unto Thee: enli
 
 *Glory... Both now... Theotokion:* All creation worthily hymns thee, O Virgin Mary Theotokos; yet human mind cannot attain to praise thee worthily, for the divine fire made its abode in thee: burn up our transgressions, and save those who hymn thee!
 
-*Ode 7. Heirmos: The godless command...*[^46]
+*Ode 7. Irmos: The godless command...*[^46]
 
 *Troparion 1:* One essence in three hypostases, O Most Holy consubstantial Trinity, venerated by us, branches planted by God from the divine Source, perfectly inseparable: Father, Son, and Spirit, worshipped together!
 

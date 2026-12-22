@@ -7,7 +7,7 @@ and as an infant thou nursest the Creator and Lord. Therefore, angelic and human
 *Stavrotheotokion:*
 Beholding the Lamb and Shepherd and Deliverer upon the Cross, the Ewe-lamb weeping exclaimed, and bitterly lamenting cried aloud: "The world indeed rejoices, receiving deliverance through Thee; but my womb burns within me, beholding Thy crucifixion, which Thou endurest for the tender mercy of Thy lovingkindness, O longsuffering Lord! O Abyss of mercy and inexhaustible Fountain: have compassion, and grant remission of sins unto those who in faith hymn Thy divine passions!"[^57]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Sitting in glory upon the throne of the Godhead, on a swift cloud came Jesus the Supremely Divine, and with an incorruptible palm saved those who cry: Glory to Thy power, O Christ![^58]
 
 *Troparion:*
@@ -25,7 +25,7 @@ Having cast down the godlessness of the deception of idols, manifesting by deeds
 *Theotokion:*
 We set thee forward as a most mighty weapon against enemies; we cast off the harm of every affliction and grievous assault, and we escape the turmoil of heretics, O Mother of God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 The ungodly shall not behold Thy glory, O Christ; but we, waking early out of the night, hymn Thee, O Only-begotten One, the Radiance of the Father's glory of the Godhead, O Lover of mankind![^59]
 
 *Troparion:*
@@ -44,7 +44,7 @@ Established upon immovable hope, and having spat upon the beautiful things upon 
 *Theotokion:*
 Having shone forth from thee, the Noetic Sun extended the radiant rays of His Godhead unto all, O Lady Theotokos. Therefore we all glorify thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 "I will sacrifice unto Thee with the voice of praise, O Lord," the Church cries unto Thee, having been cleansed from the blood of demons by the blood which for mercy's sake flowed from Thy side.[^60]
 
 *Troparion:*
@@ -65,7 +65,7 @@ The pious and God-bearing martyrs, who left all things upon earth, Thou hast rec
 *Ikos:*
 Open Thou my lips, O my Christ, that I may hymn and praise the honorable contests of Thy passion-bearers, O Lord! For having left all things, and having loved Thee, the Creator of all, they counted all things upon earth as corruptible; and having thus made the honorable sign of Thy life-creating Cross, the valiant martyrs zealously stood before the king as armed soldiers, crying unto Thee: O Thou Who alone art Supremely Good!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thou Who savedst Thy Abrahamic youths in the fire and slewest the Chaldeans, whom justice righteously ensnared: O supremely praised Lord God of our fathers, blessed art Thou![^63]
 
 === LEAF p23 ===
@@ -84,7 +84,7 @@ A multitude of martyrs, truly united by faith, you were brought unto Christ, wor
 *Theotokion:*
 Delivered through thee from the ancestral curse and having passed over unto everlasting delight, we cry unto thee: Rejoice, O supremely glorified Theotokos, who hast given birth unto God incarnate for our sake!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The birthgiving of the Theotokos saved the pious youths in the furnace: then prefigured, but now fulfilled, it raises up the whole inhabited earth to sing unto Thee: Hymn the Lord, O ye works, and supremely exalt Him unto all ages![^64]
 
 *Troparion:*
@@ -107,7 +107,7 @@ With lips and mind professing thee as Theotokos, we hymn thee in song, O all-imm
 
 *(Fol. 11v)*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Eve indeed, through the disease of disobedience, brought in the curse; but thou, O Virgin Theotokos, through the blossoming of bearing in the womb, didst make blessing to blossom forth unto the world. Therefore we all magnify thee.[^65]
 
 *Troparion:*
@@ -202,8 +202,8 @@ Thy martyrs, O Lord, in their sufferings received incorruptible crowns from Thee
 As a liberator of captives and defender of the poor, physician of the ailing and champion of kings: O trophy-bearer and great-martyr George, entreat Christ God that our souls may be saved![^89]
 
 *Both now, Theotokion, or Stavrotheotokion.*
-*At Matins, one canon of the Octoechos, with the heirmos on 6; and of the martyrs on 4; and of Saint George on 4.*
-*Canon of the Martyrs, Tone 4. Ode 1. Heirmos:*
+*At Matins, one canon of the Octoechos, with the irmos on 6; and of the martyrs on 4; and of Saint George on 4.*
+*Canon of the Martyrs, Tone 4. Ode 1. Irmos:*
 I will open my mouth, and it shall be filled with the Spirit, and I will utter a word unto the Queen Mother; and I will be seen keeping festival radiantly, and rejoicing I will sing of her wonders.[^90]
 
 *Troparion:*
@@ -221,7 +221,7 @@ Thou hast been revealed as the Mediatress of joy unto us, O all-immaculate one, 
 *Another Canon, of Saint George.*
 *Whose Acrostic is:*
 *As a husbandman for God I glorify thee, O blessed one.*[^94]
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 O Thou Who wast born of the Virgin: drown, I pray Thee, the three parts of my soul in the depth of dispassion, as of old the mighty captains,[^95] that in the mortification of the body, as on a timbrel, I may sing unto Thee a song of victory![^96]
 
 === LEAF p28 ===
@@ -240,7 +240,7 @@ Confidently as a lion didst thou stand before the tribunal,[^98] clearly proclai
 *Theotokion:*
 Delivering us from the ancient condemnation, the Son of God became the Son of the Virgin as man. Therefore in two essences and two wills,[^99] we glorify Him with an orthodox heart.
 
-*Ode 3, Canon of the Martyrs. Heirmos:*
+*Ode 3, Canon of the Martyrs. Irmos:*
 Not in wisdom, nor in power, nor in riches do we boast, but in Thee, the hypostatic Wisdom of the Father, O Christ; for there is none holy save Thee, O Lover of mankind![^100]
 
 *Troparion:*
@@ -255,7 +255,7 @@ The crushing of thy limbs, O ever-memorable Joseph, crushed utterly the wiles of
 *Theotokion:*
 Having found thee to be a most pure dwelling place, the Wisdom of God was incarnate of thine honorable blood, and revealed thee incorrupt even after giving birth.
 
-*Canon of Saint George. Heirmos:*
+*Canon of Saint George. Irmos:*
 The bow of the mighty has waxed feeble, and the weak have girded themselves with strength; therefore my heart has been established in the Lord.[^101]
 
 *Troparion:*
@@ -290,7 +290,7 @@ O Hope of Christians, Most Holy Virgin, Whom thou didst bear as God beyond mind 
 *Stavrotheotokion:*
 The undefiled Ewe-lamb, beholding dead upon the Tree the Lamb and Shepherd, weeping said, crying aloud in maternal lamentation: "How shall I bear Thine ineffable condescension, O my Son, and Thy voluntary passions, O God Supremely Good?"
 
-*Canon of the Martyrs, Tone 4. Ode 4. Heirmos:*
+*Canon of the Martyrs, Tone 4. Ode 4. Irmos:*
 Sitting in glory upon the throne of the Godhead, on a swift cloud came Jesus the Supremely Divine, and with an incorruptible palm saved those who cry: Glory to Thy power, O Christ![^107]
 
 === LEAF p30 ===
@@ -309,7 +309,7 @@ Thine honorable testimony, embraced as a fruitful vine, pourest forth wine of co
 *Theotokion:*
 The Holy Theotokos, in whom the Father's and equally divine Word was well-pleased to dwell as in a sweet-smelling temple, corrupted not her purity nor caused grief; for she gave birth unto Emmanuel, God and man.[^108]
 
-*Canon of Saint George. Heirmos:*
+*Canon of Saint George. Irmos:*
 For the love of Thine image, O Compassionate One, Thou didst stand upon Thy Cross, and the nations melted away; for Thou, O Lover of mankind, art my strength and praise![^109]
 
 *Troparion:*
@@ -324,7 +324,7 @@ Through thy holy limbs was the Word glorified, Who clothed Himself with the weak
 *Theotokion:*
 He Who granted being unto men, also granted well-being unto them that had become corrupt through transgression, O most pure one, having become man.[^110]
 
-*Canon of the Martyrs. Ode 5. Heirmos:*
+*Canon of the Martyrs. Ode 5. Irmos:*
 Thou, my Lord, camest as a light into the world, a holy light turning back from dark ignorance those who sing of Thee in faith![^111]
 
 *Troparion:*
@@ -339,4 +339,4 @@ An ever-blossoming orchard, nourishing the ends of the earth with the fruits of 
 *Theotokion:*
 The Timeless Light, the Father's Radiance, didst thou bear for us under time, Who in the goodness of His wealth became man, O all-immaculate one![^113]
 
-*Canon of Saint George. Heirmos: (The same).*
+*Canon of Saint George. Irmos: (The same).*

@@ -26,7 +26,7 @@ With showers of tears, O venerable one, thou didst drown the death that held swa
 Desiring to obtain the beatitude of those who weep,[^112] day and night thou didst unceasingly weep, having in mind the hour of judgment: therefore after thy falling asleep thou didst find consolation in heaven, O venerable Athanasius. Grant that we also may ever weep here for our sins, so that escaping endless weeping, we may receive eternal consolation there!
 
 *Canon, Tone 1:*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us all sing a song of victory unto God, Who hath wrought marvelous wonders with a high arm, and saved Israel, for He hath been glorified!
 
 *(Left page — Folio 33 verso, running header: SERVICE TO THE VENERABLE ONE:)*
@@ -40,7 +40,7 @@ Having died first unto the world by the renunciation of its many-passioned deeds
 *Both now... Theotokion:*
 My soul slain by voluptuous passions, do thou make haste to bring to life, O pure Virgin: for thou art the Mother of Life, and dost grant resurrection unto the dead!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The stone which the builders rejected, the same became the head of the corner: this is the stone upon which Christ confirmed the Church, which He redeemed from among the nations.
 
 *Troparia:*
@@ -61,7 +61,7 @@ Looking unto immortality, that thou mightest escape eternal death, thou didst ch
 *Glory... Both now... Theotokion:*
 Those who were subject to the slavery of death hast thou freed by thy childbearing, O Virgin Bride of God; therefore the generations of Christians praise thee with hymns, for thou hast given us life and incorruption!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 The sun was lifted up, and the moon stood still in its order: Thou wast lifted up upon the Tree, and didst establish Thy Church upon it.[^113]
 
 *Troparia:*
@@ -75,7 +75,7 @@ Ever remembering thy departure, O holy one, thou didst weep in this painful life
 *Both now... Theotokion:*
 I fear not the dread judgment, nor do the bitter torments of Gehenna terrify me, for from many passions my heart is hardened: by the substance of thy tender mercy, O pure Virgin Mother, melt it, that it may become sensible through the remembrance of dread torments!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Grant us Thy peace, O Son of God, for other than Thee we know no God, we call upon Thy name, for Thou art the God of the living and of the dead!
 
 *Troparia:*
@@ -90,7 +90,7 @@ Repentance and prayer are two fiery wings, and by these thou didst declare an un
 *Both now... Theotokion:*
 O swift intercessor for the Christian race, Virgin Mary, having received the prayers of thy singers into thy most pure hands, bring them unto thy Son, and ask remission of sins for us, and grant tranquility unto those who are in passions!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Thou didst cast me into the depths of the heart of the sea, and didst save me, O Savior, from the slavery of death, and didst loose the bonds of mine iniquities!
 
 *Troparia:*
@@ -107,7 +107,7 @@ Thou art the ever-flowering Tree, O most pure Virgin, covering with thy shadow t
 *Kontakion, Tone 2:*
 As one named for immortality,[^117] after thy death thou didst rise alive; and having shown how exceedingly bitter is death, thou didst weep bitterly; now having found unending joy, pray for us, that we may escape eternal weeping!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The fire touched not, neither did it distress Thy children in the furnace, O Savior; then the three as with one mouth sang and blessed, saying: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -124,7 +124,7 @@ Twice wast thou a dead man in this life, O holy one: and first indeed all saw th
 *Both now... Theotokion:*
 Make haste to bring me to life, who am dead by evil deeds, O Sovereign Lady: for in thee have I placed my hope without doubting, as having brought forth the immortal King and Giver of life unto all the world!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 O heaven of heavens, and ye waters that are above the heavens, bless, sing of the Lord, and highly exalt Him unto all ages!
 
 *Troparia:*
@@ -139,7 +139,7 @@ Thou wast well-pleasing in this life unto thy Master, O father, and didst receiv
 *Both now... Theotokion:*
 I am in sorrow and grief, reflecting upon my defiled life, and have no hope: unto thee alone, the Joy of all the world, do I flee, O pure Virgin, and pray that joy may shine forth upon my soul unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 He hath showed strength with His arm, for He hath put down the mighty from their seats, and exalted the humble, the God of Israel; wherein the Dayspring from on high hath visited us, and hath guided us into the way of peace.[^119]
 
 *Troparia:*
@@ -203,7 +203,7 @@ Come, assemblies named for Christ and loving Christ, and gatherings of monastic 
 Having loved the good God, Thou didst receive the monastic life, and having struggled well therein, Thou wast taken captive by the Polovtsians;[^124] being much tortured by them, O stout-hearted Nikon, by the grace of Christ Thou wast delivered from them invisibly: and now abiding in the unapproachable Light, pray that we may be saved who honor thy memory!
 
 *Canon to the Saint, Tone 4:*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 I will sing unto Thee, O Lord my God, for Thou hast delivered Thy people from the bondage of Egypt, and covered the chariots and power of Pharaoh![^125]
 
 *Troparion:*
@@ -218,7 +218,7 @@ Having crossed without stumbling through the darkness and gloom of the lustful w
 *Both now... Theotokion:*
 Drive away, I pray thee, O pure Virgin, the darkness that has blinded my noetic eyes with passions: for thou art the light-receiving candle unto those who are in darkness, kindled by immaterial fire, and thou dost guide unto the understanding of the divine draught: Rejoice, lamp of unwaning Light!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 As the barren church from among the nations brought forth, and the assembly multiple in children languished,[^126] let us cry aloud unto our marvelous God: Holy art Thou, O Lord!
 
 *Troparia:*
@@ -241,7 +241,7 @@ sheaves,[^128] standing before Christ God: Whom pray, O glorious Nikon, as being
 *Glory... Both now... Theotokion:*
 Rejoice, untilled field, that hast brought forth the incorrupt grain of wheat, from which the saving Bread was made for the world: with this nourish the souls of those who lovingly honor thine immaculate conception, O pure Virgin!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 For the sake of the love of Thine image, O Merciful One, Thou didst stand upon Thy Cross, and the nations melted away: for Thou, O Lover of mankind, art my strength and praise!
 
 *Troparia:*
@@ -255,7 +255,7 @@ Looking unto the things to come, thou didst count present pains as nothing, O be
 *Both now... Theotokion:*
 Not looking unto the things to come, my soul has cleaved unto the earth, and I am become like senseless beasts:[^131] but do thou, O pure Virgin, open my noetic eyes, and make marvelous thy mercy upon me, that rejoicing I may cry: Holy art thou and marvelous in righteousness!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, O Lord my Light, art come into the world, the holy Light that turns from gloomy ignorance those who sing of Thee in faith!
 
 *Troparia:*
@@ -270,7 +270,7 @@ to be placed upon thee: but thou, O father, didst cry aloud in the words of the 
 *Both now... Theotokion:*
 With the arrows of thy help, O Virgin Bride of God, drown the invisible enemies who drag my soul into the abyss of Hades with the chains of passions, that being free from them I may cry unto thee: Rejoice, sea that hast drowned the noetic Pharaoh!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Prefiguring the three-day burial, the Prophet Jonah prayed in the sea monster: Deliver me from corruption, O Jesus, King of powers!
 
 *Troparia:*
@@ -285,7 +285,7 @@ O strong Deliverer, deliver me from the pit of the adversaries, for behold, my h
 *Kontakion, Tone 6:*
 Emulating the First Martyr,[^138] thou didst pray for those who tortured thee, and having delivered him from death, thou didst lead him unto Christ, O venerable martyr, glorious Nikon: therefore with the first sufferer beholding Christ at the right hand of the Father, pray for us, that we may not be cast outside the bridal chamber of Christ!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Abrahamite children of old in Babylon trampled the flame of the furnace, crying aloud in hymns: Blessed art Thou, O God of our fathers![^139]
 
 *Troparia:*
@@ -302,7 +302,7 @@ The prayer of a righteous man avails much, working with power.[^140]
 *Both now... Theotokion:*
 Taken captive by noetic enemies, and bound with the chains of passions by fierce Belial, unto thee do I cry, O unwedded Mother: tear me away from them, that being free I may cry: Rejoice, thou who didst bring forth the Deliverer of captives!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 All-powerful Deliverer of all, coming down in the midst of the flame Thou didst moisten those who were pious, and didst teach them to sing: All ye works, bless and sing of the Lord!
 
 *Troparia:*
@@ -317,7 +317,7 @@ Thou didst stand against the world and the flesh, and having bound both, thou di
 *Both now... Theotokion:*
 Stand by to help us who swiftly call upon thee, O most pure Virgin, and strengthen us against the world and the flesh that lust against the spirit: for behold, we bring glorious Nikon unto thee in prayer, for whose sake grant us to highly exalt thee in the light of the saints unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Eve indeed through the disease of disobedience introduced the curse, but thou, O Virgin Theotokos, through the budding of the childbearing of thy womb, didst cause blessing to blossom forth upon the world: therefore we all magnify thee!
 
 *Troparia:*
@@ -420,7 +420,7 @@ Spending the time of my life in slothfulness, I have lost the talent entrusted u
 *(Right page — Folio 42 recto, running header: TO MARK AND THEOPHILUS:)*
 *Canon of the Feast, to 6.*
 *And of the Venerable Ones, to 6.*
-*Tone 4, Ode 1. Heirmos:*
+*Tone 4, Ode 1. Irmos:*
 Let us all the people sing a song of victory unto Him Who delivered Israel from bitter servitude to Pharaoh, and led them dryshod through the depth of the sea, for He hath been glorified!
 
 *Troparia:*
@@ -436,7 +436,7 @@ Laboring out of love toward all, thou didst prepare graves freely, receiving not
 *Both now... Theotokion:*
 Who can worthily praise thee, the all-glorious Mother of God, throughout all generations? Therefore neither do I dare beyond my mind, but only offer the angelic greeting: Rejoice!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Establish me, O Christ, upon the immovable rock of Thy commandments, and enlighten me with the light of Thy countenance: for there is none holy save Thee, O Lover of mankind!
 
 *Troparia:*
@@ -459,7 +459,7 @@ Living in abstinence, thou didst subject natural passions unto the spirit, havin
 *Glory... Both now... Theotokion:*
 Having conceived beyond nature and beyond nature brought forth thy Creator and God, pray for us who ever sin, that being delivered, with love we may sing unto thee, O pure Virgin Mary!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Great is the mystery of Thy dispensation, O Christ: for perceiving this from on high with divinely-beholding vision, Habakkuk cried aloud unto Thee: Unto the salvation of Thy people, O Lover of mankind![^151]
 
 *Troparia:*
@@ -478,7 +478,7 @@ The prayer of Thy humble cave-dweller, O Lord, passed through the clouds: whom w
 *Both now... Theotokion:*
 Thou who didst bring forth eternal Life, and by thy childbearing didst give life unto all, bring to life us who are slain by the poison of sin, and with the oil of thy mercy deal bountifully with us, that we may cry unto thee, O Sovereign Lady: Thou art the cause and deliverance of our life!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Rising early from the night we sing of Thee, O Christ, Co-unoriginate with the Father, and Savior of our souls: grant peace unto the world, O Lover of mankind!
 
 *Troparia:*
@@ -495,7 +495,7 @@ A strange wonder, that the dead should raise the dead! But unto those who heed G
 A strange wonder, how in a bodily womb thou didst receive the divine Fire, O Virgin, and didst remain unconsumed, even as of old the bush was unburned,[^156] which all took place that the mystery of divine dispensation might be fulfilled in thee, O pure one!
 
 *(Left page — Folio 43 verso, running header: SERVICE TO THE VENERABLE ONES:)*
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Thou didst save the Prophet from the sea monster, O Lover of mankind; and lead me up from the depth of transgressions, I pray Thee![^157]
 
 *Troparia:*
@@ -520,7 +520,7 @@ Hymning the Creator of the angels and of all creation, and having ever served Hi
 *(Right page — Folio 44 recto, running header: TO MARK AND THEOPHILUS:)*
 Rejoice, thou who didst cause dead John to move from his place! Rejoice, thou who didst guide Theophilus unto salvation! Rejoice, thou who without heaviness didst bear a great cross and an iron belt upon thyself! Rejoice, thou who by thine own cross didst heal the humble body with a single prosphora and measured water! Rejoice, thou who didst heal many passions! Rejoice, thou who dispensest help in needs unto all who flee unto thy tomb! Rejoice, Mark, healer of our infirmities!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 When the concord of martyrs summoned the people to serve the image, the youths of David, having suffered in the flame of Sion, destroyed the impious decree of the tyrant, and turned the flame into dew, singing the hymn: Blessed art Thou, O God of our fathers and our God, Who art highly exalted!
 
 *Troparia:*
@@ -536,7 +536,7 @@ For the consolation of him who was sorrowing, O father, thou didst make known un
 *Both now... Theotokion:*
 Being in the sorrow of my despair, I have no consolation; therefore unto thee, the Sovereign Lady of the world, do I flee, saying: O my Joy, deliver me from those that have surrounded me, for many dogs have encompassed me, and there is none able to deliver me save thee, O blessed Virgin!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Sing of the Lord and highly exalt Him unto all ages, Who preserved the children in the fiery burning furnace, and came down unto them in the form of an angel!
 
 *Troparia:*
@@ -554,7 +554,7 @@ Thrice-radiant Light, All-Holy Trinity, fulfilling the promise of Thy pleasing o
 *Both now... Theotokion:*
 Thou who didst bring forth the true Light, O most pure one, enlighten me with thy grace, who wander in sinful darkness and have no vision of repentance: for thou art the light-giver, having appeared swiftly as a light unto those in darkness, O Virgin Theotokos!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thee, the Light of lights and Mother of God, the most marvelous glory, higher than all creatures, in hymns do we magnify!
 
 *Troparia:*

@@ -1,5 +1,5 @@
 === LEAF p261 ===
-*Ode 3. Heirmos: "Come, let us drink a new drink" (Прїиди́те, пи́во пїе́мъ):*[^673]  
+*Ode 3. Irmos: "Come, let us drink a new drink" (Прїиди́те, пи́во пїе́мъ):*[^673]  
 **"Come, let us drink a new drink..."**  
 *Troparia:*  
 Come, let us sing a new song, celebrating the destruction of Hades; for Christ is risen from the tomb, having taken death captive and saved all things.
@@ -32,7 +32,7 @@ Scarcely had the tree of Thy Cross been set up, O Christ, when the foundations o
 *Both now... Theotokion:*  
 O Virgin Theotokos, entreat Thy Son, Christ our God, Who of His own will was nailed upon the Cross and is risen from the dead, that our souls may be saved.
 
-*Ode 4. Heirmos: "Upon the divine watch" (На бж҃е́ственнѣй стра́жи):*[^678]  
+*Ode 4. Irmos: "Upon the divine watch" (На бж҃е́ственнѣй стра́жи):*[^678]  
 **"Upon the divine watch..."**  
 *Troparia:*  
 Lo, Christ is risen, the Angel said unto the myrrh-bearing women: Weep not; go, tell the Apostles: Rejoice, today salvation is come unto the world, the tyranny of the enemy has been destroyed through death!
@@ -53,7 +53,7 @@ Alone among women hast thou appeared as a most marvelous wonder, O Pure One, an 
 *Katavasia: "Seeing Thee upon the Cross, O Mighty One" (На крⷭ҇тѣ́ тѧ Си́льне):*[^679]  
 Seeing Thee upon the Cross, O Mighty One, the great luminary was seized with trembling, and drawing together its rays it hid them; and all creation sang of Thy longsuffering with fear; for the earth was filled with Thy praise.
 
-*Ode 5. Heirmos: "Let us rise early in the deep dawn" (Оу҆́тренюемъ ᲂу҆́трꙋ глꙋбокꙋ̀):*[^680]  
+*Ode 5. Irmos: "Let us rise early in the deep dawn" (Оу҆́тренюемъ ᲂу҆́трꙋ глꙋбокꙋ̀):*[^680]  
 **"Let us rise early in the deep dawn..."**  
 *Troparia:*  
 Thou hast shone forth from the tomb, O unwaning Light, flashing forth incorruption upon the world; Thou hast abolished the weeping of death from the ends of the earth, O Lord, as the Tender-hearted One.
@@ -76,7 +76,7 @@ Rising early we sing unto Thee, O compassionate Savior, having found peace throu
 *Ode 6.*
 
 === LEAF p263 ===
-*Ode 6. Heirmos: "Thou didst descend into the deepest parts of the earth" (Снизше́лъ є҆сѝ):*[^682]  
+*Ode 6. Irmos: "Thou didst descend into the deepest parts of the earth" (Снизше́лъ є҆сѝ):*[^682]  
 **"Thou didst descend into the deepest parts of the earth..."**  
 *Troparia:*  
 Having risen and abolished death, O Christ, as the Great King, Thou hast summoned us from the vaults of Hades into the enjoyment of the Heavenly Kingdom, into the land of immortality.
@@ -114,7 +114,7 @@ On this same day, the Third Sunday of the Fasts, we celebrate the veneration of 
 === LEAF p264 ===
 how much does it behoove us to labor for His sake, lightening our afflictions by the setting forth of the Master's sorrows, and by the remembrance and expectation of the Cross of glory? For as our Savior, having ascended the Cross, was glorified through an ignominious life and through embitterment, so it behooves us also to do, that we may be glorified together with Him, even if at any time we suffer something sorrowful. And furthermore, just as those traversing a long and rough path, weighed down by labor, if they find somewhere a leafy tree offering good shade, rest for a little while by sitting down under it, and being as it were rejuvenated, finish the remainder of the way: so also now in this time of fasting, in this sorrowful way and ascetic struggle, the life-bearing Cross was planted in the midst by the holy Fathers, granting us respite and refreshment, and rendering those who have labored courageous and light-hearted for the remaining labor. Or as at the arrival of kings, their standards and scepters go before them, and then the king himself arrives, rejoicing and making merry over the victory, and his subjects rejoice together with him: so also our Lord Jesus Christ, desiring to show forth all the more His victory over death, and to go forth with glory on the day of the Resurrection, sent forth beforehand His scepter, the royal standard, the life-creating Cross, comforting and refreshing us as ones filling up the excessive measure, and preparing us to be ready to receive the King Himself as far as possible, and to praise Him radiant in victory. Moreover, in the midst of the week of the Holy Forty Days: because the Holy Forty Days is like unto a bitter spring, on account of compunction and the bitterness and grief that befall us from the fast; as therefore the divine Moses cast the tree into the midst of that spring and sweetened it,[^688] so also God, Who brought us across the spiritual Red Sea and delivered us from Pharaoh, through the life-creating tree of the precious and life-creating Cross sweetens the bitterness of the fasts of the Forty Days, and comforts us as ones dwelling in the wilderness, until He brings us up unto the spiritual Jerusalem through His Resurrection. Or, since the Cross is called and is the tree of life, and that tree was planted in the midst of the Paradise of Eden: fittingly also did the divine Fathers plant the tree of the Cross in the midst of the Holy Forty Days, both commemorating the greed of Adam and depicting his redemption through the present Tree; for tasting of this, we no longer die, but rather are made alive. By its power, O Christ God, preserve us also from the temptations of the evil one; and account us worthy to bow down in worship before Thy divine Passions and life-bearing Resurrection, having brightly passed through the forty-day course; and have mercy on us, as Thou alone art good and the Lover of mankind. Amen.
 
-*Ode 7. Heirmos: "He Who delivered the Children from the furnace" (Ѻ҆́троки ѿ пе́щи):*[^689]  
+*Ode 7. Irmos: "He Who delivered the Children from the furnace" (Ѻ҆́троки ѿ пе́щи):*[^689]  
 **"He Who delivered the Children from the furnace..."**  
 *Troparia:*  
 Thou hast arisen from the tomb on the third day as from sleep, O Lord, having struck down the gatekeepers of Hades by divine power, and raised up the ancient forefathers, O Thou only-blessed and exceedingly glorified God of our fathers!
@@ -134,7 +134,7 @@ Thou art the multifold proclamation of all the prophets; for the Gate of God, th
 *Katavasia: "He Who delivered the Children from the flame" (И҆з̾ пла́мене ѻ҆́троки и҆зба́влей):*[^690]  
 He Who delivered the Children from the flame, having taken flesh, came upon the earth, and being nailed upon the Cross, granted us salvation, O Christ, the only-blessed and exceedingly glorified God of our fathers.
 
-*Ode 8. Heirmos: "This chosen and holy day" (Се́й нарече́нный):*[^691]  
+*Ode 8. Irmos: "This chosen and holy day" (Се́й нарече́нный):*[^691]  
 **"This chosen and holy day..."**  
 *Troparia:*  
 Why hold ye myrrh in your hands at all? Whom do ye seek? the youth who now appeared in the tomb cried aloud: Christ our God is risen, having raised the nature of mankind from the vaults of Hades!
@@ -158,7 +158,7 @@ Alone among mothers hast thou appeared as a Virgin, O Mary Bride of God, having 
 *Katavasia: "Daniel, great among the prophets, of old stretched out his hands" (Рꙋ́цѣ въ ро́въ ве́рженый львѡ́въ):*[^694]  
 Daniel, great among the prophets, having of old stretched out his hands cruciform when cast into the den of lions, was saved unhurt from being eaten by them, blessing Christ God unto the ages.
 
-*Ode 9. Heirmos: "Shine, shine, O New Jerusalem" (Свѣти́сѧ, свѣти́сѧ):*[^695]  
+*Ode 9. Irmos: "Shine, shine, O New Jerusalem" (Свѣти́сѧ, свѣти́сѧ):*[^695]  
 **"Shine, shine, O New Jerusalem..."**  
 *Troparia:*  
 Thou hast descended into the tomb, O Giver of Life and God, and Thou hast broken all the bars and bolts, and raised up the dead, who cry: Glory to Thy rising, O Christ, Almighty Savior!
@@ -242,7 +242,7 @@ Today the prophetic word has been fulfilled; for lo, we bow down in worship at t
 *At the Liturgy of the Typika: the Beatitudes of the Tone on 6; and of Ode 6 of the Canon of the Cross on 4.*[^706]  
 *Instead of the Trisagion, we sing:*  
 **"Before Thy Cross we bow down in worship, O Master, and Thy holy Resurrection we glorify."**  
-*Prokimenon of the Epistle, Tone 6:*  
+*Prokeimenon of the Epistle, Tone 6:*  
 **"Save, O Lord, Thy people, and bless Thine inheritance."**  
 *Verse: Unto Thee, O Lord, will I cry, O my God, be not silent unto me.*  
 *Epistle to the Hebrews, pericope 311 [Heb. 4:14-5:6].*[^707] *Alleluia, Tone 1:*  
@@ -267,7 +267,7 @@ A great wonder, the Tree is beheld whereon Christ was of His own will crucified 
 
 *And in the Menaion 3. Glory... Both now... Theotokion.*  
 *Entrance. "O Gladsome Light".*  
-*Great Prokimenon, Tone 8:*[^711]  
+*Great Prokeimenon, Tone 8:*[^711]  
 **"Thou hast given an inheritance unto them that fear Thee, O Lord."**  
 *Verse 1: From the ends of the earth have I cried unto Thee.*  
 *Verse 2: I will be sheltered under the shadow of Thy wings.*  
@@ -307,5 +307,5 @@ Having now reached the midpoint of self-control, and having anticipated the vene
 As an uncultivated vine, O Virgin, thou hast blossomed forth the most fair Cluster, which pours out for us saving wine that gladdens the souls and bodies of all; therefore, calling thee blessed as the cause of good things, we ever cry out unto thee with the Angel: Rejoice, O full of grace!
 
 *Canon of the Menaion, and the present triode, and the Ode is sung with verses.*  
-*Ode 6, Tone 8. Heirmos: "The charioteer of Pharaoh" (Колесницегони́телѧ фараѡ́на):*[^715]  
+*Ode 6, Tone 8. Irmos: "The charioteer of Pharaoh" (Колесницегони́телѧ фараѡ́на):*[^715]  
 The radiant veneration of the Cross has appeared unto all, sending forth the sun-like ray of salvation, and illumining all who are held fast in the darkness of passions: let us hasten to embrace it in purity!

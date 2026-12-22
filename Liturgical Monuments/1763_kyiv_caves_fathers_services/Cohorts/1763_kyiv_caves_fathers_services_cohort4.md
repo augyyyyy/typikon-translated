@@ -5,7 +5,7 @@
 
 ...and the plundering of invisible enemies, having become our helper through thy help and thine unceasing prayers unto God for our souls.
 
-*Ode 7. Heirmos:*[^58]
+*Ode 7. Irmos:*[^58]
 For them that passed through the furnace as a bridal chamber, He quenched the furnace flame; they that were of old the holy youths for the sake of piety were clearly shown forth, and singing in concord, they chanted a hymn: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -21,7 +21,7 @@ Anthony was refreshed, for upon the root of his teachings thou didst grow up in 
 *Both now:*
 The tree of my life that rots away with sins, do thou sprinkle with the dew from thy grace, O pure Virgin, that it may at least put forth small branches, and bring forth for this reason the fair fruit of humility and prayer, crying out: Rejoice, acquisition of the immortal fruit!
 
-*Ode 8. Heirmos:*[^59]
+*Ode 8. Irmos:*[^59]
 The dew-bearing furnace of old showed forth the image of a supernatural wonder; for the fire burned not the young children, revealing Christ's seedless birth. Therefore singing, let us chant: Let all creation bless the Lord, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -41,7 +41,7 @@ Seeking the noetic Jerusalem, thou didst journey as a pilgrim unto the sensible 
 *Both now:*
 All-hymned Mother, Lady of the heavenly ranks, Queen of heaven and earth, turn me away from earthly things, and grant me to seek the things on high; and vouchsafe that in the Jerusalem above I may sing to thee, and supremely exalt the Lord unto ages.
 
-*Ode 9. Heirmos:*[^60]
+*Ode 9. Irmos:*[^60]
 The ineffable mystery of the Virgin: for she showed herself to be the heaven, and the cherubic throne, and the radiant bridal chamber of Christ God the Almighty. Her do we piously magnify as the Mother of God.
 
 *Troparia:*
@@ -119,7 +119,7 @@ Desiring to obtain the beatitude of them that weep, day and night thou didst wee
 
 *Canon*
 
-*Tone 4. Ode 1. Heirmos:*[^65]
+*Tone 4. Ode 1. Irmos:*[^65]
 Let us all sing a song of victory unto God, Who wrought marvelous wonders with a high arm, and saved Israel, for He hath been glorified.
 
 **[Right Page — Fol. 29r]**
@@ -136,7 +136,7 @@ Having first died unto the world by the renunciation of its many-passioned snare
 *Both now:*
 My soul, mortified by voluntary passions, hasten to quicken, O pure Virgin; for thou art the Mother of life, and givest resurrection unto the dead.
 
-*Ode 3. Heirmos:*[^66]
+*Ode 3. Irmos:*[^66]
 The stone which the builders rejected, the same is become the head of the corner: this is the stone whereon Christ established the Church, which He redeemed from the nations.
 
 *Troparia:*
@@ -162,7 +162,7 @@ Looking upon immortality, that thou mightest escape eternal death, thou didst ch
 *Glory, both now. Theotokion:*
 Them that were subject unto deathly bondage hast thou delivered by thy childbirth, O Virgin Bride of God; therefore the race of Christians glorifies thee with songs, for thou hast given unto them life and incorruption.
 
-*Ode 4. Heirmos:*[^67]
+*Ode 4. Irmos:*[^67]
 The sun was taken up, and the moon stood in its order; Thou wast lifted up upon the Tree, O longsuffering One, and didst establish Thy Church upon it.
 
 *Troparia:*
@@ -176,7 +176,7 @@ Ever mindful of thine exodus, O father, thou didst weep in this sorrowful life; 
 *Both now:*
 I fear not the fearful judgment, nor dread Gehenna, for my heart is hardened by many passions: soften it by thy gentle breeze, O pure Virgin Mother, and pierce it, that it may be made whole by the remembrance of fearful torments.
 
-*Ode 5. Heirmos:*[^68]
+*Ode 5. Irmos:*[^68]
 Grant us Thy peace, O Son of God, for beside Thee we know no other God; we name Thy name, for Thou art the God of the living and of the dead.
 
 *Troparia:*
@@ -195,7 +195,7 @@ Repentance and prayer are two fiery wings, wherewith thou didst learn that passa
 *Both now:*
 Speedy intercessor for the Christian race, O Mary Virgin, having received the prayers of thy singers into thy most pure hands, bring them unto thy Son, and ask for us forgiveness of sins, and grant stillness unto them that are in passions.
 
-*Ode 6. Heirmos:*[^69]
+*Ode 6. Irmos:*[^69]
 As Thou didst swallow me into the deep of the heart of the sea, and didst save me, O Savior, from the bondage of death, and didst loose the bonds of mine iniquities.
 
 *Troparia:*
@@ -212,7 +212,7 @@ Thou art an ever-flowering tree, O All-Pure Virgin, covering with thy shadow the
 *Kontakion, Tone 5:*
 As namesake of immortality, after thy mortification thou didst rise alive; and showing that death is exceedingly bitter, thou didst weep bitterly: now having found unending joy, pray for us, that we may escape eternal weeping.
 
-*Ode 7. Heirmos:*[^70]
+*Ode 7. Irmos:*[^70]
 Sevenfold in the furnace unto Thy youths, O Savior, the fire was untouched, neither did it scorch them; then the three as with one mouth sang and blessed, saying: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -233,7 +233,7 @@ Twice wast thou a dead man in this life, O father, and first indeed all saw thee
 *Both now:*
 Hasten to quicken me who am dead through evil deeds, O Sovereign Lady; for without doubting have I placed my hope in thee, as having given birth unto the immortal King and Giver of life unto all the world.
 
-*Ode 8. Heirmos:*[^71]
+*Ode 8. Irmos:*[^71]
 All ye works, and all creation as much as is, bless, sing unto the Lord, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -248,7 +248,7 @@ Thou didst well please thy Master in this life, O father, and didst receive the 
 *Both now:*
 I am in sorrow and grief, reflecting upon my defiled life, and I have no hope: unto thee alone, the worldwide joy, do I flee, O pure Virgin, and I pray that joy may shine upon my soul unto ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 He hath wrought strength with His arm; for He hath put down the mighty from their thrones, and exalted the humble, the God of Israel. Wherein the Dayspring from on high hath visited us, and hath guided us into the way of peace.
 
 *Troparia:*
@@ -327,7 +327,7 @@ Having loved the good God, O stout-hearted father Nikon, thou didst receive the 
 
 *Canon to the Saint*
 
-*Tone 4. Ode 1. Heirmos:*[^75]
+*Tone 4. Ode 1. Irmos:*[^75]
 He was my helper and protector unto salvation; this is my God, and I will glorify Him, the God of my father, and I will exalt Him, for gloriously hath He been glorified.
 
 *Troparia:*
@@ -341,7 +341,7 @@ Having traversed without stumbling the darkness and gloom of the lustful world b
 *Both now:*
 Drive away, I pray thee, O pure Virgin, the darkness that hath blinded the mental eyes of my soul with passions; for thou art the divine light-receiving candle, kindled with immaterial fire, and thou dost guide unto divine understanding them that sing: Rejoice, luminary of the never-waning light!
 
-*Ode 3. Heirmos:*[^76]
+*Ode 3. Irmos:*[^76]
 As the barren church from the nations hath brought forth, and the synagogue great in children hath grown weak, unto our marvelous God let us cry out: Holy art Thou, O Lord!
 
 *Troparia:*
@@ -373,7 +373,7 @@ Desiring to cultivate the field of thy soul, thou didst lay upon thyself the cro
 *Glory, both now. Theotokion:*
 Rejoice, unplowed field that hast sprouted the heavenly ear of grain, whereof the nourishing Bread for the world was made: with this nourish the souls of them that honor thy blameless conception with love, O pure Virgin.
 
-*Ode 4. Heirmos:*[^77]
+*Ode 4. Irmos:*[^77]
 For the sake of the love of Thine image, O compassionate One, Thou didst stand upon Thy cross, and the nations melted away; for Thou, O Lover of mankind, art my strength and praise.
 
 *Troparia:*
@@ -387,7 +387,7 @@ Looking upon future things, thou didst account present daily afflictions as noth
 *Both now:*
 Looking not upon future things, my soul hath cleaved unto the earth, and I was likened unto senseless beasts: but do thou, O pure Virgin, open my mental eyes, and make marvelous thy mercy upon me, that understanding I may cry: Holy art thou and marvelous in truth!
 
-*Ode 5. Heirmos:*[^78]
+*Ode 5. Irmos:*[^78]
 Thy light, O my Lord, came into the world, a holy light, turning back from the gloom of ignorance them that praise Thee with faith.
 
 *Troparia:*
@@ -406,7 +406,7 @@ The streams of thy blood, cutting off the leaves of passions, and seeing other t
 *Both now:*
 By the streams of thy help, O Virgin Bride of God, drown the invisible enemies that drag my soul into the abyss of Hades with the chains of passions, that being freed from them I may cry unto thee: Rejoice, sea that didst drown the mental Pharaoh!
 
-*Ode 6. Heirmos:*[^79]
+*Ode 6. Irmos:*[^79]
 Prefiguring the three-day burial, the prophet Jonah cried out, praying in the sea-monster: Deliver me from corruption, O Jesus, King of hosts!
 
 *Troparia:*
@@ -421,7 +421,7 @@ O mighty Deliverer, deliver me from the hands of adversaries, for lo, my head si
 *Kontakion, Tone 6:*
 Imitating the Protomartyr, thou didst pray for thy tormentor, and having delivered him from death, thou didst lead him unto Christ, O glorious venerable martyr Nikon; therefore, beholding Christ at the right hand of the Father with the first-crowned, pray for us, that we remain not outside the bridal chamber of Christ.
 
-*Ode 7. Heirmos:*[^80]
+*Ode 7. Irmos:*[^80]
 The Abrahamic youths of old in Babylon trampled the furnace flame, crying out with songs: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -442,7 +442,7 @@ Blessed are the captives that had thee as captive, O wise one; for by thee deliv
 *Both now:*
 Held captive by mental enemies, and bound with the chains of passions by bitter Belial, unto thee do I cry, O unwedded Mother: snatch me away from them, that being free I may cry: Rejoice, thou who gavest birth unto the Deliverer of captives!
 
-*Ode 8. Heirmos:*[^81]
+*Ode 8. Irmos:*[^81]
 O almighty Deliverer of all, descending in the midst of the flame unto them that practiced piety, Thou didst bedew them, and taught them to sing: Bless the Lord, all ye works, and sing unto Him!
 
 *Troparia:*
@@ -457,7 +457,7 @@ Thou didst stand against the world and the flesh, and having bound both, thou di
 *Both now:*
 Stand by to help us who speedily invoke thee, O All-Pure Virgin, and calm the passions that lust against the spirit contrary to the world and the flesh; for lo, we bring glorious Nikon unto thee in prayer, for whose sake grant us to supremely exalt thee in the light of the saints unto ages.
 
-*Ode 9. Heirmos:*[^82]
+*Ode 9. Irmos:*[^82]
 Eve by the infirmity of disobedience introduced the curse; but thou, O Virgin Mother of God, by the blossoming of thy womb-bearing didst make blessing to bud forth for the world: therefore we all magnify thee.
 
 *Troparia:*

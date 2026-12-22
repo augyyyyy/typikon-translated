@@ -17,7 +17,7 @@
 
 *If the Finding of the Head of John the Forerunner occurs on the second Sunday of the Fast:*
 *On Saturday evening, at Small Vespers, the Resurrectional Stichera, and of the Birthgiver of God according to custom.*
-*At Great Vespers, at "Lord, I have cried", Resurrectional Stichera (3), and Anatolian (1), and of the Forerunner on 6. Glory, of the Forerunner; and now, the Theotokion: the 1st of the Tone. Entrance, and the readings of the Forerunner. At the Litiya, the Sticheron of the temple, and of the Forerunner, those from the Aposticha. At the Aposticha, Resurrectional Stichera, alphabetical. Glory, of the Forerunner; and now, the Theotokion. At the blessing of the loaves, "Birthgiver of God, Virgin" (thrice), and a reading from the Apostolic Epistles. At "God is the Lord", the Resurrectional Troparion (twice). Glory, of the Forerunner; and now, the Theotokion, according to the Tone of the Troparion. After the Kathismata, the Resurrectional Sessional Hymns, and their Theotokia; and a reading from the Gospel. After the Polyeleos, both Sessional Hymns of the Forerunner. Glory, the Sessional Hymn after the Polyeleos; and now, the Theotokion. Graduals, and the Prokeimenon of the Tone; and the Resurrectional Gospel. Psalm 50. Glory, Sticheron, Tone 8: "Open unto me the doors of repentance"[^508], and the rest. The Resurrection Canon with its Heirmos on 4; and of the Triodion on 4; and of the Forerunner on 6. Katavasia: "I shall open my mouth". After Ode 3, the Kontakion of the Triodion. Then the Kontakion of the Forerunner and the Ikos, and his Sessional Hymn (twice). Glory, and now, the Theotokion; and a reading of the Forerunner. After Ode 6, the Resurrectional Kontakion and Ikos. After Ode 9, the Resurrectional Exapostilarion. Glory, of the Forerunner; and now, the Resurrectional Theotokion. At the Praises, Resurrectional Stichera (4), and of the Forerunner...*
+*At Great Vespers, at "Lord, I have cried", Resurrectional Stichera (3), and Anatolian (1), and of the Forerunner on 6. Glory, of the Forerunner; and now, the Theotokion: the 1st of the Tone. Entrance, and the readings of the Forerunner. At the Litiya, the Sticheron of the temple, and of the Forerunner, those from the Aposticha. At the Aposticha, Resurrectional Stichera, alphabetical. Glory, of the Forerunner; and now, the Theotokion. At the blessing of the loaves, "Birthgiver of God, Virgin" (thrice), and a reading from the Apostolic Epistles. At "God is the Lord", the Resurrectional Troparion (twice). Glory, of the Forerunner; and now, the Theotokion, according to the Tone of the Troparion. After the Kathismata, the Resurrectional Sessional Hymns, and their Theotokia; and a reading from the Gospel. After the Polyeleos, both Sessional Hymns of the Forerunner. Glory, the Sessional Hymn after the Polyeleos; and now, the Theotokion. Graduals, and the Prokeimenon of the Tone; and the Resurrectional Gospel. Psalm 50. Glory, Sticheron, Tone 8: "Open unto me the doors of repentance"[^508], and the rest. The Resurrection Canon with its Irmos on 4; and of the Triodion on 4; and of the Forerunner on 6. Katavasia: "I shall open my mouth". After Ode 3, the Kontakion of the Triodion. Then the Kontakion of the Forerunner and the Ikos, and his Sessional Hymn (twice). Glory, and now, the Theotokion; and a reading of the Forerunner. After Ode 6, the Resurrectional Kontakion and Ikos. After Ode 9, the Resurrectional Exapostilarion. Glory, of the Forerunner; and now, the Resurrectional Theotokion. At the Praises, Resurrectional Stichera (4), and of the Forerunner...*
 
 === LEAF p223 ===
 **[Right Page — Fol. 211r]**
@@ -26,7 +26,7 @@
 *If the Finding of the Head of John the Forerunner occurs on the third Sunday of the Fast, the Sunday of the Veneration of the Cross:*
 *On Saturday evening, at Small Vespers, the Stichera and at the Aposticha, all of the Triodion, according to custom.*
 *At Great Vespers: after the Kathisma, at "Lord, I have cried", Resurrectional Stichera (3), and of the Cross (4), and of the Forerunner (3). Glory, of the Cross; and now, the Theotokion: the 1st of the Tone. Prokeimenon of the day; and the Old Testament readings of the Forerunner. At the Litiya, the Sticheron of the temple, and of the Forerunner, those which are at the Aposticha and the Praises. Glory, of the Forerunner; and now, of the Cross. At the Aposticha, Resurrectional Stichera. Glory, of the Forerunner; and now, of the Cross. At the blessing of the loaves, "Birthgiver of God, Virgin" (twice), and of the Cross (once): "O Lord, save Thy people".*
-*At Matins, at "God is the Lord", the Resurrectional Troparion (twice). Glory, of the Forerunner; and now, of the Cross. After the Kathismata, the Resurrectional Sessional Hymns, and their Theotokia; and a reading from the Explanatory Gospel. Polyeleos of the Forerunner; and both Sessional Hymns. Glory, the Sessional Hymn after the Polyeleos; and now, the Theotokion; and a reading of the Forerunner. Graduals of the Tone. Prokeimenon, and the Resurrectional Gospel. "Having beheld the Resurrection of Christ". Psalm 50, and "Open unto me the doors of repentance". The Resurrection Canon with its Heirmos on 4; and of the Forerunner on 4; and of the Cross on 6. Katavasia of the Cross: "Moses prefigured of old in divine fashion"[^509]. After Ode 3, the Kontakion of the Forerunner and the Ikos; and the Sessional Hymn (twice). Glory, and now, of the Cross; and a reading of the Forerunner. After Ode 6, the Kontakion of the Cross, and the Ikos. At Ode 9 we chant "More honorable". Resurrectional Exapostilarion; Glory, of the Forerunner; and now, of the Cross. At the Praises, Resurrectional Stichera (4), and Prosomoia of the Cross (3, chanting the 1st twice), with their refrains: "Remember Thy congregation", 2nd: "God is our King before the ages". Then the refrain: "Arise, O Lord my God", and we chant the Idiomelon Sticheron...*
+*At Matins, at "God is the Lord", the Resurrectional Troparion (twice). Glory, of the Forerunner; and now, of the Cross. After the Kathismata, the Resurrectional Sessional Hymns, and their Theotokia; and a reading from the Explanatory Gospel. Polyeleos of the Forerunner; and both Sessional Hymns. Glory, the Sessional Hymn after the Polyeleos; and now, the Theotokion; and a reading of the Forerunner. Graduals of the Tone. Prokeimenon, and the Resurrectional Gospel. "Having beheld the Resurrection of Christ". Psalm 50, and "Open unto me the doors of repentance". The Resurrection Canon with its Irmos on 4; and of the Forerunner on 4; and of the Cross on 6. Katavasia of the Cross: "Moses prefigured of old in divine fashion"[^509]. After Ode 3, the Kontakion of the Forerunner and the Ikos; and the Sessional Hymn (twice). Glory, and now, of the Cross; and a reading of the Forerunner. After Ode 6, the Kontakion of the Cross, and the Ikos. At Ode 9 we chant "More honorable". Resurrectional Exapostilarion; Glory, of the Forerunner; and now, of the Cross. At the Praises, Resurrectional Stichera (4), and Prosomoia of the Cross (3, chanting the 1st twice), with their refrains: "Remember Thy congregation", 2nd: "God is our King before the ages". Then the refrain: "Arise, O Lord my God", and we chant the Idiomelon Sticheron...*
 
 
 === LEAF p224 ===
@@ -56,7 +56,7 @@ When the pure one beheld Him hanging upon the Tree—the all-ripe Cluster Whom s
 *Troparion, Tone 4:*
 A rule of faith and image of meekness, a teacher of abstinence the reality of things showed thee forth to thy flock; therefore thou didst acquire high things by humility, and rich things by poverty, O father Tarasios: pray to Christ God that our souls may be saved.
 
-*Canon, Tone 2. Ode 1. Heirmos:*
+*Canon, Tone 2. Ode 1. Irmos:*
 *Come, ye peoples, let us sing a song to Christ God, Who divided the sea and guided the people whom He brought out of the bondage of Egypt, for He hath been glorified.*
 
 *Troparia:*
@@ -69,7 +69,7 @@ Thy precious head was anointed with ointment by the divine Spirit, O Tarasios; l
 *Theotokion:*
 Behold, Isaiah cries aloud, O pure Virgin: having conceived the Angel of Great Counsel without seed in thy womb, thou hast given birth, and after giving birth thou remainest a pure Virgin.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who sing to Thee.*
 
 *Troparia:*
@@ -93,7 +93,7 @@ Thou wast the divine tabernacle of the Word, O only all-pure Virgin Mother, who 
 *Stavrotheotokion:*
 Beholding hanging upon the Cross Him Who had sprouted forth from her without pain, the unblemished ewe-lamb of the Word, the incorrupt Virgin Mother, lamented maternally and cried out: Woe is me, O my Child! How sufferest Thou willingly, wishing to deliver mankind from the dishonor of the passions?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I sing to Thee, for by hearing, O Lord, I have heard and was afraid, for Thou comest unto me, seeking me who had gone astray; therefore do I glorify Thy great condescension toward me, O Plenteous in mercy.*
 
 *Troparia:*
@@ -111,7 +111,7 @@ Having conceived without seed, O all-immaculate one, God the Word in thy womb...
 **[Right Page — Fol. 213r]**
 ...in thy womb, proceeds changelessly after our likeness unto the human race; entreat Him unceasingly on behalf of thy servants, that our souls may be saved from perils.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments, for other than Thee we know no other God.*
 
 *Troparia:*
@@ -124,7 +124,7 @@ Thou, O wise one, didst fatherly weave a church garment, wherein Christ, having 
 *Theotokion:*
 Thee do we all have as an intercessor, O pure one, and a firm foundation of hope, and a support, and a shelter, and a wall, and a bridge leading unto the kingdom.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy lovingkindness; from corruption, O God, raise me up!*
 
 *Troparia:*
@@ -140,7 +140,7 @@ In perplexity is thy birthgiving veiled, for strangely, O Virgin, dost thou suck
 *Kontakion, Tone 2, Podoben: "Today the Virgin" (Дѣ́ва днесь):*
 Having made clear the Church with Orthodox dogmas, and having taught all to honor and venerate the precious icon of Christ, O blessed one, thou didst expose the godless decree of the iconoclasts. Therefore we cry out to thee: O father, rejoice, wise Tarasios!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Serving the golden image on the plain of Dura, the three youths disregarded the godless decree; but cast into the midst of the fire...*
 
 === LEAF p228 ===
@@ -157,7 +157,7 @@ Girded in the loins with courage of mind, O Tarasios, and robed in a life that l
 *Theotokion:*
 He Who without a mother proceeds from the Father was born from thee without a father; and having preserved the tokens of thy purity unharmed, He showed forth a most pure birthgiving and virginity undefiled; for in thee the law of nature is renewed.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *From the furnace for the youths Thou didst of old prefigure Thy Mother, O Lord; and this image rescued from the fire those who entered unconsumed; whom we sing as having appeared through Thee unto the ends of the earth today, and we supremely exalt Him unto all ages.*
 
 *Troparia:*
@@ -170,7 +170,7 @@ Bring forth the fruit of the time of repentance and conversion, and fear the thr
 *Theotokion:*
 Forget not the voice of the fearful intercession of thy servants, but from every affliction and from divine threat snatch them away by thy prayers, O mediatress; for thy maternal prayer inclines God.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *God the Word of God, Who by ineffable wisdom came to renew Adam who had fallen grievously into corruption through eating, Who from the Holy...*
 
 === LEAF p229 ===
@@ -210,7 +210,7 @@ Seeing Thee nailed upon the Cross, O Jesus, and accepting sufferings willingly, 
 *Troparion, Tone 4:*
 A rule of faith and image of meekness, a teacher of abstinence the reality of things showed thee forth to thy flock; therefore thou didst acquire high things by humility, and rich things by poverty, O father Porphyrios: pray to Christ God that our souls may be saved.
 
-*Canon, the work of George, Tone 4. Ode 1. Heirmos:*
+*Canon, the work of George, Tone 4. Ode 1. Irmos:*
 *The ancient Israel traversed the deep of the Red Sea with dryshod steps, and with Moses' hands outstretched in the form of a cross, defeated the power of Amalek in the wilderness.*
 
 *Troparia:*
@@ -223,7 +223,7 @@ Cleansed by the sprinkling of the All-Holy Spirit, O Porphyrios, and robed in th
 *Theotokion:*
 Wishing to declare unto those on earth His ineffable love for mankind which surpasses the mind, the Son of God was born of thee in the flesh, O Bride of God, granting regeneration unto the faithful.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thy Church makes glad in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and refuge, and establishment!*
 
 *Troparia:*

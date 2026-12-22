@@ -1,7 +1,7 @@
 === LEAF p181 ===
 ...and being saved, they diligently cry: Bless the Lord, all ye works of the Lord, unceasingly![^708]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *The hidden, ineffable mystery of God is manifestly accomplished in thee, O all-pure Virgin; for God was incarnate of thee out of tender mercy; therefore do we magnify thee as the Birthgiver of God.[^709]*
 
 *Troparion:*
@@ -16,7 +16,7 @@ Singing in orthodox fashion, ye faithful, let us glorify the Unity in three pers
 *Theotokion:*
 O Sovereign Lady of all creation, grant unto thy people the victory of conquest, and subdue the rebellious under the feet of the king,[^712] that we may magnify thee as the Birthgiver of God!
 
-*Other Canon. Ode 9. Heirmos:*
+*Other Canon. Ode 9. Irmos:*
 *For He that is mighty has done to me great things, and holy is His name, and His mercy is from generation to generation upon them that fear Him.[^713]*
 
 *Troparion:*
@@ -130,7 +130,7 @@ Thy lamb Febronia, O Jesus, cries aloud with a great voice: Thee, O my Bridegroo
 
 === LEAF p185 ===
 *Canon of the forerunner, by John the Monk, Tone 8.[^737]*
-*Ode 1, Tone 8. Heirmos:*
+*Ode 1, Tone 8. Irmos:*
 *Having traversed the water as dry land, and having escaped from the wickedness of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God![^738]*
 
 *Troparion:*
@@ -146,7 +146,7 @@ Precious in the sight of the Lord is thy death, O wise one, Who sacrificed Himse
 The Deliverer, having taken up His dwelling from thee, O Maiden, drove away the truly lamentable sin that had dwelt within me, and showed me forth a dweller of paradise!
 
 *Other Canon of the saint. The work of Theophanes, whose acrostic is: "With hymns I praise thee wisely, Febronia." Tone the same [Tone 8].[^741]*
-*Ode 1. The same Heirmos:*
+*Ode 1. The same Irmos:*
 *Troparion:*
 O champion of the glory of Christ, grant me grace, O Febronia, and thine illumination, that I may joyfully praise thy light-bearing festival, O pure one!
 
@@ -159,7 +159,7 @@ Having visibly renewed the field of thy heart with the pangs of self-control, O 
 *Theotokion:*
 He Who made all things by His nod was incarnate of thee, O Mother of God; Whom the maiden Febronia piously desiring, was martyricly brought unto Him!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Lord, Supreme Fashioner of the celestial vault and Builder of the Church: do Thou establish me in Thy love, O Summit of desire, Confirmation of the faithful, O only Lover of mankind![^742]*
 
 *Troparion:*
@@ -177,7 +177,7 @@ Unceasing groanings, and pure tears, and a contrite heart, and a humble spirit g
 *Theotokion:*
 Having budded forth from an earthly root, O pure Sovereign Lady, the ever-blossoming and fair Shoot of nature, thou didst blossom forth Christ, the Blossom of the Godhead; for the rod of Aaron prefigured thee![^745]
 
-*Other Canon. Ode 3. Heirmos:*
+*Other Canon. Ode 3. Irmos:*
 *Thou art the confirmation of them that run unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.[^746]*
 
 *Troparion:*
@@ -214,7 +214,7 @@ As an all-immaculate bride unto the Creator, as an unwedded Mother unto the Deli
 *Staurotheotokion:*
 Beholding the Lamb and Shepherd and Deliverer upon the Cross, the Ewe-lamb cried aloud weeping, and bitterly lamenting, cried: The world indeed rejoices, receiving redemption through Thee; but my womb burns, beholding Thy crucifixion which Thou endurest out of tender mercy of a Mother, O longsuffering Lord, Abyss of mercy and unemptying Fountain! Have compassion and grant remission of transgressions unto them that with faith hymn Thy divine passions![^750]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who didst not leave the bosom of the Father, and didst visit our poverty; therefore with the prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind![^751]*
 
 *Troparion:*
@@ -235,7 +235,7 @@ As having thy citizenship in the heavens, the city that has unshakable foundatio
 *Theotokion:*
 Warm faith is proclaimed, and not an exposition, O Maiden, of thy fearful mystery; for when contemplated, it can in no wise be recounted, and when seen, it is incomprehensible; for with thee it passes by, and when apprehended it flees away, and when appearing it is but a little revealed!
 
-*Other Canon. Ode 4. The same Heirmos:*
+*Other Canon. Ode 4. The same Irmos:*
 *Troparion:*
 There is no blemish in thee at all, O all-praised Febronia; for in both respects thou didst hasten to be well-pleasing unto thy Deliverer and desired Lover, adorned with the pangs of self-control and with the sufferings of martyrdom, O God-wise and most rich one![^756]
 
@@ -248,7 +248,7 @@ Nurtured on the words of God, O God-wise one, sacredly handing over the saving w
 *Theotokion:*
 Thou wast shown forth as the door of light unto all, O all-immaculate one, having shone forth the uncircumscribed Light circumscribed in the flesh unto them that are in darkness, even Christ the most ancient Sun; strengthened by Whose rays now, Febronia acquired the glory of the martyrs!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Therefore hast Thou cast me away from Thy face, O unsetting Light, and an alien darkness has covered me, wretched one? But convert me, and direct my paths unto the light of Thy commandments, I pray Thee.[^759]*
 
 *Troparion:*
@@ -270,7 +270,7 @@ Having sprouted foul thoughts and corrupting imaginations, O blessed one, my sou
 *Theotokion:*
 O Virgin called after the Lord, named the city of Christ the King, made glad by the rush of the noetic river, where the dwelling of all that rejoice is: establish my wretched soul there![^761]
 
-*Other Canon. Ode 5. The same Heirmos:*
+*Other Canon. Ode 5. The same Irmos:*
 *Troparion:*
 Adorned with purple woven for thee from thine own blood, O martyr, thou wast stripped in body, and didst cast off the garment of passions, standing before the tribunal of the tormentors, O Febronia, imitating the nakedness of Christ!
 
@@ -283,7 +283,7 @@ The streams of thy blood quenched the flame of polytheism; and thy uprooted teet
 *Theotokion [Troparion with Theotokion ending]:*
 Thy severed feet walked the path of divine tortures, and passed over unto Him Who was born of the Virgin, walking joyfully in paradise, O Febronia, virgin bride of God![^764]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will pour out my prayer unto the Lord, and unto Him will I declare my sorrows; for my soul is filled with evils, and my life has drawn near unto hades, and like Jonah I pray: Lead me up from corruption, O God![^765]*
 
 *Troparion:*
@@ -300,7 +300,7 @@ O great protector of Christians, fervent comforter of sinners, orator of the hea
 === LEAF p190 ===
 Thou art the ladder equal to heaven, O Sovereign Lady, stretched out from earth unto heaven; thou art truly the impassable door, yea rather the all-golden jar, and the bridge leading up to heaven and opening the ascents of life![^767]
 
-*Other Canon. Ode 6. The same Heirmos:*
+*Other Canon. Ode 6. The same Irmos:*
 *Troparion:*
 The godless and proud cruelty of the impious Selenus was cast down by God's providence over all, which avenged thy blood, O glorious one; and by thy patient endurance the divine Lysimachus was saved![^768]
 
@@ -317,7 +317,7 @@ She that was formerly barren today gives birth to the forerunner of Christ, and 
 *Ikos:*
 The prophets of old, and Isaiah, saw Christ our true God in figures and shadows; but this one became a greater prophet than they, as it is written; for God the Word Whom he foretold, he saw in the flesh and touched; and before his birth he proclaims joy unto the whole world by his leapings, so that he was shown forth first as the prophet and preacher, and forerunner of the coming of the Word![^772]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The youths that came from Judea in Babylon of old, by faith in the Trinity trampled down the flame of the furnace, singing: O God of our fathers, blessed art Thou![^773]*
 
 *Troparion:*

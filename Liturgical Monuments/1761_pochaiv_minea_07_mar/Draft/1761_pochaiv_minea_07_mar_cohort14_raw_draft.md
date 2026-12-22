@@ -3,7 +3,7 @@
 
 *Theotokion:* Knowing virginity to have remained incorrupt after childbirth, O Virgin, unto Him Who was born of thee beyond understanding, thou didst cry to the Savior and God: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:* From the flame Thou didst pour forth dew upon the venerable ones, and the sacrifice of the righteous one Thou didst consume with water;[^306] for Thou dost work all things, O Christ, solely by willing: Thee do we exalt unto all the ages!
+*Ode 8. Irmos:* From the flame Thou didst pour forth dew upon the venerable ones, and the sacrifice of the righteous one Thou didst consume with water;[^306] for Thou dost work all things, O Christ, solely by willing: Thee do we exalt unto all the ages!
 
 *Troparion:* Being wholly stretched out toward God, thou didst count bodily afflictions as a dream; whence unto the blessed and painless life, O martyr passion-bearer, rejoicing thou hast passed over.
 
@@ -15,7 +15,7 @@
 
 *Theotokion:* The human race was accounted worthy of salvation through thee, O all-pure one, full of divine grace; for thou alone didst bear for us the Savior, Whom we exalt unto all the ages.
 
-*Ode 9. Heirmos:* It is impossible for men to see God, upon Whom the angelic ranks dare not gaze; but through thee, O all-pure one, the Word incarnate appeared unto men: Him magnifying, with the heavenly hosts we call thee blessed.
+*Ode 9. Irmos:* It is impossible for men to see God, upon Whom the angelic ranks dare not gaze; but through thee, O all-pure one, the Word incarnate appeared unto men: Him magnifying, with the heavenly hosts we call thee blessed.
 
 *Troparion:* Having been loosed from the flesh, thou wast accounted worthy to see the fair splendors of the saints, O most rich one; and thou hast been united with the angelic hosts, singing unceasingly with them: Holy, Holy, Holy, all-working and all-powerful Trinity!
 
@@ -49,7 +49,7 @@ Having shone forth like the sun from the East, O all-glorious one, thou didst en
 
 *Canon, whose acrostic is: "I sing of thee who art named for victory, O blessed one. Joseph."[^310] Tone 4.*
 
-*Ode 1, Tone 4. Heirmos:* Traversing the Red Sea's deep with unmoistened feet, ancient Israel of old, by the cross-forming hands of Moses, conquered the power of Amalek in the wilderness.
+*Ode 1, Tone 4. Irmos:* Traversing the Red Sea's deep with unmoistened feet, ancient Israel of old, by the cross-forming hands of Moses, conquered the power of Amalek in the wilderness.
 
 *Troparion:* Having conquered the craftsman of malice by ascetic wrestlings, thou wast crowned with the beauties of suffering: and now thou standest before God, praying for us who honor thee, O venerable Nicon.
 
@@ -59,7 +59,7 @@ Having shone forth like the sun from the East, O all-glorious one, thou didst en
 
 *Theotokion:* The door of Thy descent unto us, O Lord, supernaturally brought forth the Incomprehensible One, twofold in natures, Who art mystically called the Orient and the Sun and the Light.
 
-*Ode 3. Heirmos:* Thy Church makes glad in Thee, O Christ, crying: Thou art my strength, O Lord, and refuge, and confirmation!
+*Ode 3. Irmos:* Thy Church makes glad in Thee, O Christ, crying: Thou art my strength, O Lord, and refuge, and confirmation!
 
 *Troparion:* Girded with spiritual warfare, O martyr of Christ, thou didst arm a divine army for the contests of suffering.
 
@@ -81,7 +81,7 @@ Having lived venerably, O Nicon, at first, thou didst gather a choir of those ob
 
 *Stavrotheotokion:* When Thine all-pure Mother beheld Thee lifted up upon the Cross, O Word of God, weeping maternally she spoke: What new and strange wonder is this, O my Son? How dost Thou, the Life of all, taste of death, desiring to make alive the dead, as Thou art compassionate?
 
-*Ode 4. Heirmos:* Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her order, worthily crying: Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her order, worthily crying: Glory to Thy power, O Lord!
 
 *Troparion:* Delighting in divine outpourings of light, unharmed thou didst pass through the torrent of torments, O right marvelous Nicon; and the crown of victory, O martyr, thou didst worthily receive.
 
@@ -91,7 +91,7 @@ Having lived venerably, O Nicon, at first, thou didst gather a choir of those ob
 
 *Theotokion:* Though thou wast created in nature, the Creator, having loved thee, O Virgin Mother, showed thee forth as Mother unto Himself; whom now the choirs of sufferers most splendidly entreat.
 
-*Ode 5. Heirmos:* Thou, O my Lord, didst come into the world as a light, a holy light, turning from the gloom of ignorance those who sing of Thee in faith.
+*Ode 5. Irmos:* Thou, O my Lord, didst come into the world as a light, a holy light, turning from the gloom of ignorance those who sing of Thee in faith.
 
 *Troparion:* Dutifully obeying the divine instructions of thy mother,[^311] thou hadst mighty strength in battles, O Nicon, learning what is best.
 
@@ -104,7 +104,7 @@ Having lived venerably, O Nicon, at first, thou didst gather a choir of those ob
 
 *Theotokion:* The timeless Light, the Father's Radiance, thou didst bear unto us, O all-immaculate one, Who became subject to time through the wealth of goodness.
 
-*Ode 6. Heirmos:* I will sacrifice unto Thee with a voice of praise, O Lord, the Church cries unto Thee, cleansed of the demonic blood by the blood that flowed for mercy's sake from Thy side.
+*Ode 6. Irmos:* I will sacrifice unto Thee with a voice of praise, O Lord, the Church cries unto Thee, cleansed of the demonic blood by the blood that flowed for mercy's sake from Thy side.
 
 *Troparion:* From the East thou didst press forward like a radiant sun, O God-wise one, bringing the choir of thy disciples like stars; and ye enlightened the West with your rays.
 
@@ -114,7 +114,7 @@ Having lived venerably, O Nicon, at first, thou didst gather a choir of those ob
 
 *Theotokion:* Knowing thee to be the temple of God and an ensouled palace, O Sovereign Lady, the choir of passion-bearers entreats thee, who alone didst take away the reproach of women.
 
-*Ode 7. Heirmos:* In the Persian furnace, the children of Abraham, burned rather by the love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
+*Ode 7. Irmos:* In the Persian furnace, the children of Abraham, burned rather by the love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
 *Troparion:* Being tested by wounds more than gold, O God-wise one, thou wast shown forth as a pillar of virtues, driving away demonic assaults, crying: Blessed art Thou, my God and Lord of our fathers!
 
@@ -127,7 +127,7 @@ Having lived venerably, O Nicon, at first, thou didst gather a choir of those ob
 *Theotokion:* Leaving the seal of thy virginity wholly uninjured, O Maiden, the Father's Word made His abode in thee; and the glorious choir of martyrs embraced thee, proclaiming thee to be the pure Birthgiver of God.
 
 === LEAF p136 ===
-*Ode 8. Heirmos:* Having stretched out his hands, Daniel stopped the mouths of lions in the den; and the children, zealous lovers of piety, girded with virtue, quenched the power of fire, crying: Bless all ye works of the Lord, the Lord!
+*Ode 8. Irmos:* Having stretched out his hands, Daniel stopped the mouths of lions in the den; and the children, zealous lovers of piety, girded with virtue, quenched the power of fire, crying: Bless all ye works of the Lord, the Lord!
 
 *Troparion:* Sleeplessly bearing the radiance of thy heart, drenched with streams of tears, O venerable one, and with the blood of suffering, crying in the bridal chamber not made with hands, now thou livest: Bless all ye works of the Lord, the Lord!
 
@@ -137,7 +137,7 @@ Having lived venerably, O Nicon, at first, thou didst gather a choir of those ob
 
 *Theotokion:* Burst the heavy chains of my falls, O pure one, who by thy childbirth didst rectify Adam's fall, O all-hymned one; that with a pure mind and wakefulness of light I may cry: Bless all ye works of the Lord, the Lord!
 
-*Ode 9. Heirmos:* A cornerstone was cut out without hands from thee, the uncut mountain, O Virgin: Christ, Who joined together the parted natures; therefore rejoicing, we magnify thee, O Birthgiver of God.
+*Ode 9. Irmos:* A cornerstone was cut out without hands from thee, the uncut mountain, O Virgin: Christ, Who joined together the parted natures; therefore rejoicing, we magnify thee, O Birthgiver of God.
 
 *Troparion:* The Crown-giver, seeing thee blossomed forth with the beauty of wounds and robed with a purple garment from thy martyric blood, settled thee with Himself, O Nicon, as thou dost divinely rejoice.
 
@@ -184,11 +184,11 @@ Today the preludes of universal joy command us to sing the forefeast hymn: for b
 
 *And the usual Kathismata. And the rest according to the custom.*
 
-*Canon of the Forefeast, with the Heirmos on 6. And of the Triodion according to their order.*
+*Canon of the Forefeast, with the Irmos on 6. And of the Triodion according to their order.*
 
 *The composition of Theophanes. Tone 4.*
 
-*Ode 1, Tone 4. Heirmos:* Traversing the Red Sea's deep with unmoistened feet, ancient Israel of old, by the cross-forming hands of Moses, conquered the power of Amalek in the wilderness.
+*Ode 1, Tone 4. Irmos:* Traversing the Red Sea's deep with unmoistened feet, ancient Israel of old, by the cross-forming hands of Moses, conquered the power of Amalek in the wilderness.
 
 *Troparion:* The world rejoices in gladness, having perceived the Lord's descent upon thee; for through the tender compassion of mercy He comes down from the heavens to dwell within the Virgin's womb.
 
@@ -198,7 +198,7 @@ Today the preludes of universal joy command us to sing the forefeast hymn: for b
 
 *Troparion:* The Lord Who ever lives in heaven desires to dwell within thy pure womb; for He comes to renew the nature of earthborn men, having wisely clothed Himself therein.
 
-*Ode 3. Heirmos:* Not in wisdom and power and riches do we boast, but in Thee, the hypostatic Wisdom of the Father, O Christ; for there is none holy save Thee, O Lover of mankind!
+*Ode 3. Irmos:* Not in wisdom and power and riches do we boast, but in Thee, the hypostatic Wisdom of the Father, O Christ; for there is none holy save Thee, O Lover of mankind!
 
 *Troparion:* O earth, which in sorrow didst bring forth the thorns of passions, leap for joy, dance! For behold, the immortal Husbandman now comes, delivering thee from the curse.
 
@@ -219,7 +219,7 @@ By the descent of the All-Holy Spirit, Who is enthroned with the Father and of o
 
 Today all creation rejoices, for the angel cries unto thee the "Rejoice," O blessed Mary and all-pure Mother of Christ God! Today the insolence of the serpent is darkened, for the bond of the forefather's curse is loosed; therefore we cry unto thee in every way: Rejoice, thou who art full of grace!
 
-*Ode 4. Heirmos:* Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her order, worthily crying: Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her order, worthily crying: Glory to Thy power, O Lord!
 
 *Troparion:* The mystery foreordained before the ages of old begins to receive manifestation: let earth and heavens rejoice in unison, and gladly shout aloud!
 
@@ -229,7 +229,7 @@ Today all creation rejoices, for the angel cries unto thee the "Rejoice," O bles
 
 *Troparion:* Habakkuk of old called thee an overshadowed mountain of virtues,[^317] out of which our God desires to appear, O all-immaculate Virgin, the only rectification of men.
 
-*Ode 5. Heirmos:* Thou, O my Lord, didst come into the world as a light, a holy light, turning from the gloom of ignorance those who sing of Thee in faith.
+*Ode 5. Irmos:* Thou, O my Lord, didst come into the world as a light, a holy light, turning from the gloom of ignorance those who sing of Thee in faith.
 
 *Troparion:* O undefiled ewe-lamb: for the Lamb of our God hastens to enter into thy womb, Who takes away our sins.
 
@@ -242,7 +242,7 @@ Today all creation rejoices, for the angel cries unto thee the "Rejoice," O bles
 === LEAF p140 ===
 ...thou didst prophesy,[^319] conceives in her womb the Angel of Great Counsel!
 
-*Ode 6. Heirmos:* I will sacrifice unto Thee with a voice of praise, O Lord, the Church cries unto Thee, cleansed of the demonic blood by the blood that flowed for mercy's sake from Thy side.
+*Ode 6. Irmos:* I will sacrifice unto Thee with a voice of praise, O Lord, the Church cries unto Thee, cleansed of the demonic blood by the blood that flowed for mercy's sake from Thy side.
 
 *Troparion:* Gabriel the Archangel says unto thee: Rejoice! For in thy womb thou shalt ineffably receive the joy which Eve lost by transgression, O Virgin.
 
@@ -256,7 +256,7 @@ Today all creation rejoices, for the angel cries unto thee the "Rejoice," O bles
 
 Unto all earthborn men thou art the beginning of our salvation, O Virgin Birthgiver of God: for the minister of God, the great captain Gabriel, was sent from heaven to stand before thee, and brought thee the joy of glad tidings; therefore we all cry unto thee: Rejoice, O Bride unwedded!
 
-*Ode 7. Heirmos:* He Who saved Thy children of Abraham in the fire and slew the Chaldeans, whom justice righteously overtook: O all-hymned Lord God of our fathers, blessed art Thou!
+*Ode 7. Irmos:* He Who saved Thy children of Abraham in the fire and slew the Chaldeans, whom justice righteously overtook: O all-hymned Lord God of our fathers, blessed art Thou!
 
 *Troparion:* The spiritual Ark, which the true Lawgiver having loved, desires to make His dwelling within thee, being filled with sweet fragrance; for through thee He shall renew those who have suffered corruption.
 
@@ -266,4 +266,4 @@ Unto all earthborn men thou art the beginning of our salvation, O Virgin Birthgi
 
 *Troparion:* Thou seest all creation enslaved by the enemy, O Virgin; and He Who desires to have mercy upon it through the tender compassion of mercy hath shown good pleasure through thee: therefore do not disbelieve the words of the angel!
 
-*Ode 8. Heirmos:* Having stretched out his hands, Daniel stopped the mouths of lions...
+*Ode 8. Irmos:* Having stretched out his hands, Daniel stopped the mouths of lions...

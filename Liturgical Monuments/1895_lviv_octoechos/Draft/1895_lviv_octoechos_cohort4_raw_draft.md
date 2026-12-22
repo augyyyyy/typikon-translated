@@ -85,7 +85,7 @@ Joy of the heavenly ranks, mighty protection of men upon earth, O most pure Virg
 === LEAF p34 ===
 *On Sunday, at Compline:*
 *Supplicatory Canon to the Most Holy Theotokos.*
-*Tone 1. Ode 1. Heirmos:* Thy victorious right hand hath been glorified in strength in manner becoming God; for that hand, O Immortal One, being all-powerful, shattered the adversaries, fashioning anew for the Israelites a path through the deep.
+*Tone 1. Ode 1. Irmos:* Thy victorious right hand hath been glorified in strength in manner becoming God; for that hand, O Immortal One, being all-powerful, shattered the adversaries, fashioning anew for the Israelites a path through the deep.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 
@@ -101,7 +101,7 @@ Joy of the heavenly ranks, mighty protection of men upon earth, O most pure Virg
 
 *Troparion 4:* Quell the assaults of tribulations and the storm of temptations, O all-immaculate Mother of the Redeemer, Creator, and our God, granting me the grace of salvation and purification.
 
-*Ode 3. Heirmos:* O Thou Who alone knowest the weakness of human nature, and hast mercifully taken form therein: gird me with power from on high, that I may cry aloud unto Thee: Holy is the living temple of Thine ineffable glory, O Lover of mankind!
+*Ode 3. Irmos:* O Thou Who alone knowest the weakness of human nature, and hast mercifully taken form therein: gird me with power from on high, that I may cry aloud unto Thee: Holy is the living temple of Thine ineffable glory, O Lover of mankind!
 
 *Troparion 1:* The vision of thy pure countenance is indeed sweet unto Angels, saving unto men, and dreadful unto the spirits of wickedness; honoring and kissing it with faith, O Mother of God, we enlighten our souls.
 
@@ -118,7 +118,7 @@ Joy of the heavenly ranks, mighty protection of men upon earth, O most pure Virg
 === LEAF p35 ===
 *Troparion 4 (continued):* ...Who was born, calling human nature back from its fall. Therefore we praise thee as the true and real Mother of God.
 
-*Ode 4. Heirmos:* Beholding thee with prophetic eyes as the mountain overshadowed by the grace of God, Habbakuk proclaimed that the Holy One of Israel should go forth from thee, unto our salvation and renewal.
+*Ode 4. Irmos:* Beholding thee with prophetic eyes as the mountain overshadowed by the grace of God, Habbakuk proclaimed that the Holy One of Israel should go forth from thee, unto our salvation and renewal.
 
 *Troparion 1:* An unrestrained rush toward evil draws me on through the working of the enemy and evil habit; help me, O Sovereign Lady, lest the all-destroying one fall upon me utterly, hindering me by death from repentance.
 
@@ -132,7 +132,7 @@ Joy of the heavenly ranks, mighty protection of men upon earth, O most pure Virg
 
 *Troparion 4:* O Sovereign Lady of the world, Mother of God, help me! The most wicked enemy swallows me up greedily with grievous remembrances and imaginations that separate me from God; therefore leave me not, nor despise me.
 
-*Ode 5. Heirmos:* O Christ, Who hast enlightened the ends of the world with the radiance of Thy coming, and hast illumined them with Thy Cross: enlighten the hearts of those who praise Thee in orthodox fashion with the light of Thy divine knowledge.
+*Ode 5. Irmos:* O Christ, Who hast enlightened the ends of the world with the radiance of Thy coming, and hast illumined them with Thy Cross: enlighten the hearts of those who praise Thee in orthodox fashion with the light of Thy divine knowledge.
 
 *Troparion 1:* Behold, I have gained a ready help unto salvation; therefore I fall down before thee, and cry with tears: O Mother of God, deliver me from the arrows of the stranger, and from the future reckoning.
 
@@ -147,7 +147,7 @@ Joy of the heavenly ranks, mighty protection of men upon earth, O most pure Virg
 === LEAF p36 ===
 *Troparion 4 (continued):* In my life thou art my steadfast pilot, delivering me from the tempest of many tribulations; and at my departure (I pray thee) stand by me, saving me, O Mother of Christ God!
 
-*Ode 6. Heirmos:* The lowest abyss hath surrounded us, there is none that delivers; we are accounted as sheep for the slaughter; save Thy people, O our God! For Thou art the strength of the infirm and their restoration.
+*Ode 6. Irmos:* The lowest abyss hath surrounded us, there is none that delivers; we are accounted as sheep for the slaughter; save Thy people, O our God! For Thou art the strength of the infirm and their restoration.
 
 *Troparion 1:* O unwedded Mother of God, all-pure one! Stretch forth thy hand unto me, and snatch me out of the depth of evils which I, most wretched one, have brought upon my passionate soul by my folly.
 
@@ -166,7 +166,7 @@ Joy of the heavenly ranks, mighty protection of men upon earth, O most pure Virg
 
 All of us have acquired thee as an intercessor before the Lord, O Pure One, and we run unto thy holy temple, asking help from thee, O Ever-virgin! Deliver us therefore from demonic malice and torment, and from the fearful condemnation, who call thee blessed.
 
-*Ode 7. Heirmos:* As a spiritual furnace, O Mother of God, do we the faithful perceive thee; for even as He Who is supremely exalted saved the three Children, so hath the praiseworthy and supremely glorified God of our fathers renewed the whole world within thy womb.
+*Ode 7. Irmos:* As a spiritual furnace, O Mother of God, do we the faithful perceive thee; for even as He Who is supremely exalted saved the three Children, so hath the praiseworthy and supremely glorified God of our fathers renewed the whole world within thy womb.
 
 *Troparion 1:* Thou wast the divine tabernacle of the Master, having conceived Him in thy womb and given birth unto Him in the flesh, O only Immaculate One. Therefore deliver us from passions and diseases, and sorrows and debts; for thou hast strength and great power.
 
@@ -183,7 +183,7 @@ All of us have acquired thee as an intercessor before the Lord, O Pure One, and 
 
 *Troparion 4:* Thou wast the Orient of the Sun of glory, O pure Sovereign Lady; for through thee He was manifested, and freed all from darkness, ignorance, and foul transgressions. Therefore I cry unto thee: Free me from outer darkness!
 
-*Ode 8. Heirmos:* In the furnace the Children of Israel, as in a crucible, shone more purely than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; sing praise and exalt Him supremely unto all ages!
+*Ode 8. Irmos:* In the furnace the Children of Israel, as in a crucible, shone more purely than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; sing praise and exalt Him supremely unto all ages!
 
 *Troparion 1:* The turmoil of passions sorely grievs my soul, O Mother of God! But having given birth unto the Author and Giver of stillness and peace, O Pure One, preserving me in a peaceful frame, fill me with gentle joy and gladness.
 
@@ -197,7 +197,7 @@ All of us have acquired thee as an intercessor before the Lord, O Pure One, and 
 
 *Troparion 4:* Thou didst give birth unto the Creator of all and God, O Virgin! Entreat Him to grant cleansing of transgressions, and deliverance from afflictions and trials, and release from eternal fire, unto those who unceasingly glorify thy glory.
 
-*Ode 9. Heirmos:* The bush burning with fire yet unconsumed showed forth an image of thy pure childbirth; and now we beseech thee to quench the furnace of temptations raging against us, that we may unceasingly magnify thee, O Mother of God!
+*Ode 9. Irmos:* The bush burning with fire yet unconsumed showed forth an image of thy pure childbirth; and now we beseech thee to quench the furnace of temptations raging against us, that we may unceasingly magnify thee, O Mother of God!
 
 *Troparion 1:* O all-immaculate Mother of God, open unto me thy merciful compassions, and deliver me from the mouth of the spiritual wolf that seeks to destroy and corrupt
 
@@ -254,7 +254,7 @@ All of us have acquired thee as an intercessor before the Lord, O Pure One, and 
 *Penitential Canon,*
 *whose acrostic is: "Wash away the filth of my transgressions, O Word!"*
 *(The work of Lord Joseph).*
-*Tone 1. Ode 1. Heirmos:* Thy victorious right hand hath been glorified in strength in manner becoming God; for that hand, O Immortal One, being all-powerful, shattered the adversaries, fashioning anew for the Israelites a path in the deep.
+*Tone 1. Ode 1. Irmos:* Thy victorious right hand hath been glorified in strength in manner becoming God; for that hand, O Immortal One, being all-powerful, shattered the adversaries, fashioning anew for the Israelites a path in the deep.
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
 
@@ -276,7 +276,7 @@ All of us have acquired thee as an intercessor before the Lord, O Pure One, and 
 *Second Canon, to the Bodiless Powers,*
 *whose acrostic is: "Theophan's first song to the Angels."*
 *(The work of Lord Theophanes).*
-*Tone 1. Ode 1. Heirmos the same.*
+*Tone 1. Ode 1. Irmos the same.*
 
 *Refrain: Holy Archangels and Angels, pray to God for us.*
 
@@ -286,7 +286,7 @@ All of us have acquired thee as an intercessor before the Lord, O Pure One, and 
 
 *Theotokion:* He Who as God adorned the commanders of the hosts on high, took up His dwelling within thy womb that knew not wedlock, which is higher than the Seraphim, O Mother of God, and unchangeably became flesh.
 
-*Ode 3. Heirmos:* O Thou Who alone knowest the weakness of human nature, and hast mercifully taken form therein: gird me with power from on high, that I may cry aloud unto Thee: Holy is the living temple of Thine ineffable glory, O Lover of mankind!
+*Ode 3. Irmos:* O Thou Who alone knowest the weakness of human nature, and hast mercifully taken form therein: gird me with power from on high, that I may cry aloud unto Thee: Holy is the living temple of Thine ineffable glory, O Lover of mankind!
 
 *Troparion 1:* Arise, come, O my soul, and cry aloud unto thy Creator Who knows all thy secret things, and bring forth fruits of repentance, that the compassionate Lord may have mercy upon thee and deliver thee from eternal fire.
 

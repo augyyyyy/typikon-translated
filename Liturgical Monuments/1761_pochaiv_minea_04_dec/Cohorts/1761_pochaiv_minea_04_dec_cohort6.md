@@ -52,8 +52,8 @@ O heir of God, companion of Christ, minister of the Lord, holy Nicholas: accordi
 **[Right Page — Fol. 26r]**
 our souls.
 
-*The Canon of the Birthgiver of God with the Heirmos on 6; and two Canons of the Saint on 8.*
-*The Canon of the Birthgiver of God, Tone 4. Ode 1. Heirmos:*
+*The Canon of the Birthgiver of God with the Irmos on 6; and two Canons of the Saint on 8.*
+*The Canon of the Birthgiver of God, Tone 4. Ode 1. Irmos:*
 Let us all sing a song of victory unto God, Who hath wrought marvelous wonders with a high arm, and saved Israel, for He hath been glorified.
 
 *Troparion:*
@@ -62,7 +62,7 @@ O pure one, who hast given birth unto the Abyss of Wisdom, send down upon me dro
 *Troparion:*
 I hymn thee, O all-hymned one, whom the ranks of angels hymn, as having given birth unto the all-hymned God, Whom all creation praises, for He hath been glorified.
 
-*Another Canon of the Saint, whose acrostic is: "Unto thee, O Nicholas, do I sing a divine song." The composition of Theophanes.[^41] Tone 2. Ode 1. Heirmos:*
+*Another Canon of the Saint, whose acrostic is: "Unto thee, O Nicholas, do I sing a divine song." The composition of Theophanes.[^41] Tone 2. Ode 1. Irmos:*
 The overpowered army of Pharaoh did the armed might once cast down into the deep; and the incarnate Word destroyed all-wicked sin, the most glorified Lord, for He hath been gloriously glorified.
 
 *Troparion:*
@@ -74,7 +74,7 @@ The Lord, Who glorifies all them that glorify Him, hath given thee as a refuge u
 *Theotokion:*
 Having cast into me the desire to be equal to the Fashioner, the all-crafty serpent snatched me away as a captive; but through thee, O all-pure one, have I been recalled, and most truly deified; for thou, O Mother of God, hast given birth unto Him Who deified me.
 
-*Another Canon in alphabetical acrostic, excluding the Trinity hymns and Theotokia.[^42] Tone 1. Ode 1. Heirmos:*
+*Another Canon in alphabetical acrostic, excluding the Trinity hymns and Theotokia.[^42] Tone 1. Ode 1. Irmos:*
 Christ is born, give ye glory; Christ from the heavens, go ye to meet Him; Christ on earth, be ye lifted up! Sing unto the Lord, all the earth; and in gladness chant, O ye people, for He hath been glorified.
 
 *Troparion:*
@@ -95,7 +95,7 @@ Seedlessly hast thou conceived the Word, One of the Trinity, O all-immaculate on
 
 *Katavasia: Christ is born...*
 
-*The Canon of the Birthgiver of God, Tone 4. Ode 3. Heirmos:*
+*The Canon of the Birthgiver of God, Tone 4. Ode 3. Irmos:*
 Let my heart be established in Thy will, O Christ God, Who didst establish the second heaven above the waters, and didst found the earth upon the waters, O All-powerful One.
 
 *Troparion:*
@@ -104,7 +104,7 @@ A heaven most honorable, a dwelling-place of the Church, truly breathing with gr
 *Troparion:*
 By the word hast thou given birth unto the Word, Who by His word brought all rational together with irrational nature into being, delivering men from irrationality, O all-blessed one.
 
-*Another Canon of the Saint, Tone 2. Ode 3. Heirmos:*
+*Another Canon of the Saint, Tone 2. Ode 3. Irmos:*
 The wilderness hath blossomed as a lily, O Lord, the barren church of the Gentiles by Thy coming, wherein my heart hath been established.
 
 *Troparion:*
@@ -116,7 +116,7 @@ Cleanse Thy servants, granting remission of sins as Thou art good, through the i
 *Theotokion:*
 Assuage the tumult of my soul, O all-pure one, and pilot my life, O good one who hast given birth unto God, in Whom my heart hath been established.
 
-*Another Canon of the Saint, Tone 1. Ode 3. Heirmos:*
+*Another Canon of the Saint, Tone 1. Ode 3. Irmos:*
 Unto the Son begotten of the Father without corruption before the ages, and in these latter days incarnate seedlessly of the Virgin, Christ God, let us cry aloud: Thou Who hast lifted up our horn, holy art Thou, O Lord!
 
 === LEAF p55 ===
@@ -151,7 +151,7 @@ As a Virgin, and the only one among women, who hast seedlessly given birth unto 
 **[Left Page — Fol. 27v]**
 and Lord. Therefore we, the angelic and human race, worthily glorify thy most holy childbearing, and with one accord cry unto thee: Pray to Christ God that He grant remission of sins unto them that with faith bow down before thy most holy childbearing.
 
-*The Canon of the Birthgiver of God, Tone 4. Ode 4. Heirmos:*
+*The Canon of the Birthgiver of God, Tone 4. Ode 4. Irmos:*
 Foreseeing in the Spirit the incarnation of the Word, O Prophet Habbakuk, thou didst proclaim, crying aloud: When the years draw nigh, Thou shalt be known; when the time is come, Thou shalt be shown forth; glory to Thy power, O Lord!
 
 *Troparion:*
@@ -160,7 +160,7 @@ Eve indeed became the cause of death unto mortals by the counsel of the serpent;
 *Troparion:*
 Foreseeing thee in the Spirit, O pure one, the prophets prefigured thee in riddles as a mountain, a gate, a table, a holy ark, a lampstand, a throne of life, an urn,[^43] and a couch, the Mother of God; the fulfillment whereof we now behold.
 
-*Another Canon of the Saint, Tone 2. Ode 4. Heirmos:*
+*Another Canon of the Saint, Tone 2. Ode 4. Irmos:*
 Thou hast come forth from the Virgin, neither an ambassador nor an angel, but Thyself incarnate, O Lord, and hast saved all of me, a man; therefore I cry unto Thee: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -175,7 +175,7 @@ Thou hast shone forth with the radiances of virtues, O all-blessed one, having b
 *Theotokion:*
 The Master of creation came upon thee, becoming incarnate, and saving all of me, a man, as He is tender-hearted; therefore, O faithful, we glorify thee as the Birthgiver of God.
 
-*Another Canon of the Saint, Tone 1. Ode 4. Heirmos:*
+*Another Canon of the Saint, Tone 1. Ode 4. Irmos:*
 A rod from the root of Jesse, and a blossom from him, O Christ, hast Thou budded forth from the Virgin; from the mountain overshadowed and dense, the Praised One, Thou hast come incarnate from her who knew not man, immaterial and God: glory to Thy power, O Lord!
 
 *Troparion:*
@@ -199,7 +199,7 @@ Truly thou art more honorable than earthly and heavenly beings, thou alone, O Bi
 
 *Katavasia: A rod from the root of Jesse...*
 
-*The Canon of the Birthgiver of God, Tone 4. Ode 5. Heirmos:*
+*The Canon of the Birthgiver of God, Tone 4. Ode 5. Irmos:*
 Shine forth unto us the bright, ever-existing Light, as we rise early unto the judgments of Thy commandments, O Master, Lover of mankind, Christ our God.
 
 *Troparion:*
@@ -208,7 +208,7 @@ As an ark of honorable consecration, and as a holy fire-like throne, and as a co
 *Troparion:*
 A Mother knowing not man among virgins, thou wast shown again to be a virgin among mothers, thou alone all-pure; for ineffably hast thou given birth unto God, Who created nature.
 
-*Another Canon of the Saint, Tone 2. Ode 5. Heirmos:*
+*Another Canon of the Saint, Tone 2. Ode 5. Irmos:*
 Illumination of them that lie in darkness, salvation of the despairing, O Christ my Savior: early do I rise unto Thee, O King of peace; enlighten me with Thy brightness, for besides Thee I know no other God.
 
 *Troparion:*
@@ -224,7 +224,7 @@ O venerable one, all-honored servant of Christ.
 *Theotokion:*
 That Thou mightest seek out Thine image buried by passions, O Savior, being hidden from heavenly hosts and incarnate of the Virgin, Thou hast appeared unto them that cry unto Thee: For besides Thee we know no other God.
 
-*Another Canon of the Saint, Tone 1. Ode 5. Heirmos:*
+*Another Canon of the Saint, Tone 1. Ode 5. Irmos:*
 As Thou art the God of peace and Father of mercies, Thou hast sent unto us the Angel of Thy Great Counsel, granting peace; therefore guided unto the light of the knowledge of God, rising early out of the night, we glorify Thee, O Lover of mankind.
 
 *Troparion:*
@@ -244,7 +244,7 @@ Salvation and hope of all men, who alone dost anticipate and save, help us also 
 
 *Katavasia: As Thou art the God of peace...*
 
-*The Canon of the Birthgiver of God, Tone 4. Ode 6. Heirmos:*
+*The Canon of the Birthgiver of God, Tone 4. Ode 6. Irmos:*
 Imitating the Prophet Jonah, I cry aloud: Deliver my life from corruption, O Good One, and save me, O Savior of the world, who cry: Glory to Thee!
 
 *Troparion:*
@@ -257,7 +257,7 @@ Rational heaven, all-pure temple, holy ark, most fair paradise of God, wherein
 **[Right Page — Fol. 29r]**
 is the Tree of my life, let her be hymned.
 
-*Another Canon of the Saint, Tone 2. Ode 6. Heirmos:*
+*Another Canon of the Saint, Tone 2. Ode 6. Irmos:*
 Wallowing in the abyss of sins, I call upon the unsearchable abyss of Thy mercy: bring me up from corruption, O God!
 
 *Troparion:*
@@ -269,7 +269,7 @@ Slain as I am by transgressions, O blessed one, and engulfed by the billows of p
 *Theotokion:*
 And upon thee have I set the hopes of my salvation, O Mother, Ever-virgin, and thee do I place as a firm and unshakable protector of my life.
 
-*Another Canon of the Saint, Tone 1. Ode 6. Heirmos:*
+*Another Canon of the Saint, Tone 1. Ode 6. Irmos:*
 The monster of the deep disgorged Jonah unharmed from its womb, even as it had received him; and the Word, having dwelt within the Virgin and taken flesh, came forth preserving her incorrupt; for not having suffered corruption Himself, He kept her that bare Him uninjured.
 
 *Troparion:*
@@ -297,7 +297,7 @@ In Myra, O holy one, thou wast shown to be a priest; for having fulfilled the Go
 *Ikos:*
 Let us now praise with holy songs the shepherd and teacher of the people of Myra, that we may be enlightened by his prayers; for behold, he was shown to be wholly pure, incorrupt in spirit, offering unto Christ a sacrifice blameless, pure, and well-pleasing unto God, as a holy priest, purified both in soul and body; therefore being truly the protector and champion of this Church, as a great initiate of the grace of God.
 
-*The Canon of the Birthgiver of God, Tone 4. Ode 7. Heirmos:*
+*The Canon of the Birthgiver of God, Tone 4. Ode 7. Irmos:*
 The furnace, O Savior, was bedewed, and the youths rejoicing sang: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -306,7 +306,7 @@ The Most High hath shown thee forth, O pure one, as an animate heaven, a bridal 
 *Troparion:*
 Establish the tossing of my mind, and strengthen my troubled thoughts upon the immovable rock by thy protection, O Virgin Mother!
 
-*Another Canon of the Saint, Tone 2. Ode 7. Heirmos:*
+*Another Canon of the Saint, Tone 2. Ode 7. Irmos:*
 When the golden image was worshipped on the plain of Dura, Thy three youths disregarded the godless command; and cast into the midst of the fire, being bedewed, they sang: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -318,5 +318,5 @@ Shining with the immaterial rays of the unwaning Light, snatch away them that ar
 *Theotokion:*
 Pray to Christ thy Son and God, O Virgin Birthgiver of God, that they who were sold by cruel transgressions and the deceits of the serpent may be redeemed by His precious blood, who sing: Blessed art Thou, O God of our fathers!
 
-*Another Canon of the Saint, Tone 1. Ode 7. Heirmos:*
+*Another Canon of the Saint, Tone 1. Ode 7. Irmos:*
 The youths, brought up together in piety, disregarding the command of the ungodly, and not fearing the threatening of the fire,

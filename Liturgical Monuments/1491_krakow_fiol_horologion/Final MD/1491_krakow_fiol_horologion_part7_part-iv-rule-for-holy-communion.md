@@ -21,17 +21,17 @@ I believed, therefore have I spoken; and I was humbled exceedingly.[^1227] And I
 
 *Then Psalm 50: "Have mercy on me, O God"*[^1239] [O holy angel, my guardian: depart not from me, defiled as I am, and enlighten me with unapproachable light]... Holy Angel, my guardian: depart not from me, the defiled one, but enlighten me with [unapproachable light].[^1240]
 
-*Ode 7. Heirmos: "The youth that came from Judea..."*[^1241]
+*Ode 7. Irmos: "The youth that came from Judea..."*[^1241]
 *Troparion:* Be an intercessor of mercy unto God, O angel of the Lord, having thee as my protector throughout all my life, an instructor and guardian given by God unto the ages.[^1242]
 *Troparion:* Leave not my wretched soul, who am journeying on the path, to be beaten by robbers, O holy angel, [a soul] which was given blameless by God; direct me onto the path of repentance.[^1243]
 *Theotokion:* Fill all with wisdom and divine strength, the unashamed citadel of God on high, faithfully crying aloud: Blessed art Thou, O God of our fathers![^1244]
 
-*Ode 8. Heirmos: "Him that is clothed in scarlet..."*[^1245]
+*Ode 8. Irmos: "Him that is clothed in scarlet..."*[^1245]
 *Troparion:* O glorious God, establish the life of Thy servant: O Most Good One, forsake me not.[^1246]
 *Troparion:* The angel, the common good of my soul, an instructor, O Good One, do they hymn unto the ages.[^1247]
 *Theotokion:* Be a helper a helper and quietude, O Theotokos, ever unto Thy servant; leave me not destitute of Thy sovereign protection.[^1248]
 
-*Ode 9. Heirmos: "Truly we confess Thee to be the Theotokos..."*[^1249]
+*Ode 9. Irmos: "Truly we confess Thee to be the Theotokos..."*[^1249]
 *Troparion:* Have mercy on me, O my only Savior, for Thou art merciful and compassionate; and make me a partaker in the choirs of the wise and righteous.[^1250]
 *Troparion:* As thou hast boldness toward the Heavenly King, plead with Him today together with the bodiless hosts to have mercy on me.[^1251]
 *Theotokion:* Having great boldness, O Virgin, toward Him Who was incarnate [of thee], apply thy mind and grant remission of sins through thy prayers.[^1252]
@@ -64,8 +64,8 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 *Theotokion:*
 *Theotokion:* O Hope, protection, and haven of them that trust in thee, pure Parent of God, protectress of the world:[^1301] pray fervently together with the bodiless hosts unto the Lover of mankind, God Whom thou didst bear, that our souls may be delivered from every threatening wrath.[^1302]
 
-*Penitential Canon, whereof the acrostic is: "Come, weeping of mine eyes." Unto Jesus, Tone 6. Ode 1. Heirmos:*[^1303]
-*Ode 1. Heirmos:* The sensory Pharaoh was drowned with his ignorance; but Israel, having passed through the midst of the sea, cried aloud unto the Lord our God: Let us sing, for He hath been glorified![^1304]
+*Penitential Canon, whereof the acrostic is: "Come, weeping of mine eyes." Unto Jesus, Tone 6. Ode 1. Irmos:*[^1303]
+*Ode 1. Irmos:* The sensory Pharaoh was drowned with his ignorance; but Israel, having passed through the midst of the sea, cried aloud unto the Lord our God: Let us sing, for He hath been glorified![^1304]
 
 *Unto Jesus:*
 *Troparion:* As I have fallen, O Christ, into the hands of cruel thieves and into soul-destroying wounds,[^1305] and have become half-dead: do Thou heal me with the oil of Thy tender mercy, and show compassion that I may glorify Thee![^1306]
@@ -85,8 +85,8 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 *Theotokion:*
 *Theotokion:* By the supplications of the Apostles, the Prophets, and the Martyrs, O Lord Jesus, King of all,[^1314] and of Her that purely bore Thee, have compassion upon the people that have sinned against Thee![^1315]
 
-*Ode 3. Heirmos:*
-*Ode 3. Heirmos:* Upon the firm rock of Thy faith establish the thought of my soul, establish [me], O Lord;[^1316]
+*Ode 3. Irmos:*
+*Ode 3. Irmos:* Upon the firm rock of Thy faith establish the thought of my soul, establish [me], O Lord;[^1316]
 
 ...for Thee, O Good One, do I have as my refuge and establishment.[^1317]
 
@@ -107,8 +107,8 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 *Theotokion:*
 *Theotokion:* When I have sinned, O Christ, for the sake of Thy Theotokos and of the Apostles, turn me back and have mercy, and deliver me, O Savior, from the eternal fire![^1329]
 
-*Ode 4. Heirmos:*
-*Ode 4. Heirmos:* Thy virtue, O Christ, hath covered the heavens; all things are filled with Thy praise![^1330]
+*Ode 4. Irmos:*
+*Ode 4. Irmos:* Thy virtue, O Christ, hath covered the heavens; all things are filled with Thy praise![^1330]
 
 *Troparion:* Condemn me not, O Christ, who have sinned much against Thee; but in Thine accustomed mercy, O Master, have compassion![^1331]
 
@@ -127,8 +127,8 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 *Theotokion:*
 *Theotokion:* The curse of the first mother was loosed through thee, O Theotokos;[^1336] for thou, O all-pure, all-immaculate, and blessed one, didst bear for us the ever-flowing Spring![^1337]
 
-*Ode 5. Heirmos:*
-*Ode 5. Heirmos:* O Christ, Who causest the light to shine forth upon the world: enlighten my heart, and save me who fall down before Thee from out of the night![^1338]
+*Ode 5. Irmos:*
+*Ode 5. Irmos:* O Christ, Who causest the light to shine forth upon the world: enlighten my heart, and save me who fall down before Thee from out of the night![^1338]
 
 *Unto Jesus:*
 *Troparion:* I have acquired sighing like the Publican, and have shunned evil deeds,[^1339] that we may escape everlasting weeping.[^1340]
@@ -148,8 +148,8 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 *Theotokion:*
 *Theotokion:* Let us hymn Mary, the Heavenly Door, through which all sinners enter into the portals of forgiveness.[^1348]
 
-*Ode 6. Heirmos:*
-*Ode 6. Heirmos:* Swallowed up by the whale of sin, I cry aloud unto Thee, O Christ: As Thou didst the Prophet Jonah, lead me up from corruption![^1349]
+*Ode 6. Irmos:*
+*Ode 6. Irmos:* Swallowed up by the whale of sin, I cry aloud unto Thee, O Christ: As Thou didst the Prophet Jonah, lead me up from corruption![^1349]
 
 *Unto Jesus:*
 *Troparion:* O Thou Who didst open the eyes of the blind: open the eyes of my soul, that I may see Thy light, and be delivered from the darkness of passions![^1350]
@@ -202,15 +202,15 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 [^1238]: Theotokion invoking the protection of the Mother of God before receiving the Holy Mysteries.
 [^1239]: Rubric prescribing Psalm 50 [LXX: Miserere mei, Deus] before the Canon.
 [^1240]: Concluding phrase of the troparion of the Guardian Angel preceding Ode 7. The surviving physical leaf p568 begins at this point following the rubric for Psalm 50 on p567.
-[^1241]: Tone 8 Heirmos of Ode 7: "The youth that came from Judea..." (Отроцы еврейстии в пещи / Иже от Иудеи дошедше).
+[^1241]: Tone 8 Irmos of Ode 7: "The youth that came from Judea..." (Отроцы еврейстии в пещи / Иже от Иудеи дошедше).
 [^1242]: Troparion to the Guardian Angel seeking his unceasing defense throughout life.
 [^1243]: Troparion imploring the Guardian Angel to guard the soul from demonic robbers and guide it to repentance.
 [^1244]: Theotokion concluding Ode 7 with the ancestral refrain: "Blessed art Thou, O God of our fathers."
-[^1245]: Tone 8 Heirmos of Ode 8: "Him that is clothed in scarlet..."
+[^1245]: Tone 8 Irmos of Ode 8: "Him that is clothed in scarlet..."
 [^1246]: Troparion to Christ for the preservation of His servant.
 [^1247]: Troparion praising the angel given as an instructor and guardian of the soul.
 [^1248]: Theotokion concluding Ode 8 from leaf p568 onto p569.
-[^1249]: Tone 8 Heirmos of Ode 9: "Truly we confess Thee to be the Theotokos..." (Воистину Богородицу Тя исповедуем).
+[^1249]: Tone 8 Irmos of Ode 9: "Truly we confess Thee to be the Theotokos..." (Воистину Богородицу Тя исповедуем).
 [^1250]: Penitential troparion pleading for union with the righteous before the Holy Table.
 [^1251]: Supplication to the Guardian Angel to intercede with Christ alongside the heavenly hosts.
 [^1252]: Theotokion concluding the Canon, beseeching the Virgin's intercession for forgiveness of sins.
@@ -265,7 +265,7 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 [^1301]: Church Slavonic: `[О]упованіе и покрове и пристанищи иже на тя надѣющися • б҃городітелнице чистаꙗ • предстателнице мироу` ("Hope and protection and haven of those that trust in thee, pure Parent of God, intercessor of the world").
 [^1302]: Church Slavonic: `моли съ бесплътныими прилѣжно • єгоже родила єси человѣколюбиваго б҃а • избавитися доушамъ нашимъ , ѿ въсѧкого прѣщениꙗ` ("pray diligently with the bodiless ones unto God the Lover of mankind Whom thou didst bear, that our souls may be delivered from every threatening").
 [^1303]: Church Slavonic: `канонъ покая[ненъ] ємꙋ же краегранеси : ѡч҃ию моєю плачь прийди • іс҃ꙋ глаⷭ҇ ѕ҃ пѣⷭ а҃ ірмосꙋ:~` (Rubric: Acrostic Penitential Canon, Tone 6. Acrostic in Church Slavonic: `Очию моею плачь прийди` = "Let weeping come unto mine eyes").
-[^1304]: Church Slavonic: `[Ч]ювьственыи фараѡнъ • потоплены бысть съ невѣгласьствомь • іи҃ль же прошедъ посрѣди моря • въпиѧше гв҃и б҃ꙋ нашему • поемъ іако прославися` (Heirmos of Ode 1: "The sensible Pharaoh was drowned with his folly; but Israel, having passed through the midst of the sea, cried aloud unto the Lord our God: Let us sing, for He is glorified!").
+[^1304]: Church Slavonic: `[Ч]ювьственыи фараѡнъ • потоплены бысть съ невѣгласьствомь • іи҃ль же прошедъ посрѣди моря • въпиѧше гв҃и б҃ꙋ нашему • поемъ іако прославися` (Irmos of Ode 1: "The sensible Pharaoh was drowned with his folly; but Israel, having passed through the midst of the sea, cried aloud unto the Lord our God: Let us sing, for He is glorified!").
 [^1305]: Church Slavonic: `[В]ъпашаго х҃е въ роукы разбоиникъ лютыхъ и ранами дш҃етлѣннами • и полоумр҃тва бывша` (Allusion to the Parable of the Good Samaritan, Luke 10:30-35: "As I have fallen, O Christ, into the hands of cruel thieves and soul-corrupting wounds, and am become half-dead").
 [^1306]: Church Slavonic: `да славлю тя` ("that I may glorify Thee!").
 [^1307]: Church Slavonic: `аг҃глѡ • [Н]бⷭ҇наго лика въссхвалаю бл҃голѣпіе` (Troparion to the Angels: "I praise the splendor of the heavenly rank").
@@ -277,7 +277,7 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 [^1313]: Church Slavonic: `мч҃у • [Т]еченіами тїн всест҃ыі кръвіи вашихъ • мръзскаа кръвь , приносима иногда бѣсомъ трѣбищнаа оуставися` ("By the streams of your all-holy blood, the abominable sacrificial blood formerly offered unto demons was put to an end").
 [^1314]: Church Slavonic: `бц҃ • [Я]пл҃ъ молками и пророкъ и моученикъ • г҃и іс҃е въсѣхъ цр҃ю` ("By the intercessions of Apostles, Prophets, and Martyrs, O Lord Jesus, King of all").
 [^1315]: Church Slavonic: `и рождьшаа тя чистаа оущедри люди съгрѣшившаꙗ ти` ("and of Her that purely bore Thee, have compassion on the people that have sinned against Thee").
-[^1316]: Church Slavonic: `пѣⷭ г҃ ірⷨос • [Н]а твердѣмь вѣры твоеѧ камени • помыслъ оукрѣпи дша моє ѡутверди г҃и` (Heirmos of Ode 3: "Upon the firm rock of Thy faith, establish the mind of my soul, establish [it], O Lord").
+[^1316]: Church Slavonic: `пѣⷭ г҃ ірⷨос • [Н]а твердѣмь вѣры твоеѧ камени • помыслъ оукрѣпи дша моє ѡутверди г҃и` (Irmos of Ode 3: "Upon the firm rock of Thy faith, establish the mind of my soul, establish [it], O Lord").
 [^1317]: Church Slavonic: `тя бо имѣю бл҃же прибѣжище и оутвръженіе` ("for Thee, O Good One, have I as refuge and establishment").
 [^1318]: Church Slavonic: `[К]аяти ся х҃вѣ ѡбѣщах ся • и злыхъ никакоже ѡстоупаю` ("I promised unto Christ to repent, yet in no wise do I depart from evils").
 [^1319]: Church Slavonic: `кто мнѣ ѡсоудоу слѣпотою ѡбдержимь многою` ("who [shall help] me hence, held fast as I am by great blindness?").
@@ -291,7 +291,7 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 [^1327]: Church Slavonic: `мч҃у :~ [Г]онениꙗ болѣзни и бѣды • іакоже пищоу мч҃нци желающе радовахоуся` ("Persecutions, pains, and tribulations, desiring as if food, the Martyrs rejoiced").
 [^1328]: Church Slavonic: `видѧще съдъıсла ѡч҃има вѣчнꙋю ценаслаженіа` (`съмысла очима вѣчную цѣну наслаженія`: "beholding with the eyes of the mind the eternal reward of delight").
 [^1329]: Church Slavonic: `бц҃ • [С]ъгрѣшивша мя х҃е, бц҃а ради твоея и ап҃лъ ѡбративъ се и помилоуй и ѡгня вѣчнаго сп҃се свободи` ("When I have sinned, O Christ, for the sake of Thy Theotokos and Apostles, convert me, have mercy, and deliver me, O Savior, from eternal fire").
-[^1330]: Church Slavonic: `пѣⷭ д҃ ірⷨос • [П]окрыла нб҃са добродѣтели ти х҃е • твоего хвалениа въся исполньшася` (Habakkuk 3:3; Heirmos of Ode 4: "Thy virtue hath covered the heavens, O Christ, and all things are full of Thy praise").
+[^1330]: Church Slavonic: `пѣⷭ д҃ ірⷨос • [П]окрыла нб҃са добродѣтели ти х҃е • твоего хвалениа въся исполньшася` (Habakkuk 3:3; Irmos of Ode 4: "Thy virtue hath covered the heavens, O Christ, and all things are full of Thy praise").
 [^1331]: Church Slavonic: `[Н]е ѡсоуди мене х҃е съгрѣшьша ти много иꙗ ѡбычною ти млⷣтію вл҃ко оущедри` ("Condemn me not, O Christ, who have sinned greatly against Thee, but in Thine accustomed mercy, O Master, show compassion").
 [^1332]: Church Slavonic: `аг҃глѡ • [Т]лѣниа неприꙗтноєство имꙋщи • бж҃твнѣиши ноумдове • твои чьстныи пристолъ ѡбьстоꙗтъ • нетлѣнна та источника наслѣдовавше чл҃колюбче` ("Having incapacity for corruption, the most divine minds stand around Thy precious throne, having inherited Thee, the incorruptible Spring, O Lover of mankind").
 [^1333]: Church Slavonic: `прⷮтчи • [Н]изложи предьтече иже єще живыи въ дши моєи грѣхъ • и възникновеніе нынѣ дароуй ми • къ сластемь поползающоуся` ("Cast down, O Forerunner, the sin yet living in my soul, and grant me now a recovery/rising up, who slide into pleasures").
@@ -299,7 +299,7 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 [^1335]: Church Slavonic: `кровныими теченіами , сего наслѣдовавше` ("having inherited this through the streams of their blood").
 [^1336]: Church Slavonic: `бц҃ • [К]лятва раздрѣшися праматернаꙗ , тобою бц҃е` ("The curse of the foremother was loosed through thee, O Theotokos").
 [^1337]: Church Slavonic: `ты бо намъ пречистаꙗ и всенепорочнаꙗ благословеннаꙗ источникъ приснотекоущии родила єси` ("for thou, O all-pure, all-blameless, blessed one, didst bear for us the ever-flowing Spring").
-[^1338]: Church Slavonic: `пѣⷭ є҃ ірⷨос • [И]же свѣтъ възсиꙗваꙗ мирови х҃е • просвѣти срⷣце моє • ѿ нощи тебѣ припадающа сп҃си мя` (Isaiah 26:9; Heirmos of Ode 5: "O Christ Who shinest light upon the world, enlighten my heart; save me who fall before Thee from the night").
+[^1338]: Church Slavonic: `пѣⷭ є҃ ірⷨос • [И]же свѣтъ възсиꙗваꙗ мирови х҃е • просвѣти срⷣце моє • ѿ нощи тебѣ припадающа сп҃си мя` (Isaiah 26:9; Irmos of Ode 5: "O Christ Who shinest light upon the world, enlighten my heart; save me who fall before Thee from the night").
 [^1339]: Church Slavonic: `іс҃ꙋ • [В]ъздыханіе іакоже мытарь стѧжихъ • и злыхъ ѡшоуєхся` (Luke 18:13: "I have acquired sighing as the Publican, and have turned away from evils").
 [^1340]: Church Slavonic: `іако да въздыханіа бѣжимъ вѣчнꙋющаго` ("that we may flee from eternal sighing/weeping").
 [^1341]: Church Slavonic: `аг҃глѡ • [Н]а пристолѣ хероувимстѣ • видѧ прⷪркъ та всевидче • зиждителя и г҃а възшедша` (Isaiah 6:1; Ezekiel 1:26: "Seeing Thee, O All-Seeing One, the Creator and Lord ascended upon the Cherubic throne").
@@ -310,7 +310,7 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 [^1346]: Church Slavonic: `грѣховъ моихъ лютое растерзающе писма • вашими мл҃твами` (Colossians 2:14: "tearing up the cruel handwriting of my sins through your prayers").
 [^1347]: Church Slavonic: `мч҃ • [О]уꙗзвляеми бж҃твеныти желаніе • оуꙗзвляєми радовахоу ся • моуками мч҃нци твои г҃и` ("Wounded by divine desire, Thy martyrs, O Lord, rejoiced when wounded by torments").
 [^1348]: Church Slavonic: `бц҃ • [Н]б҃ную дверь въспоемъ мр҃ію єюже вси въходѧть грѣшніи • къ входомъ прощеніа` ("Let us hymn Mary the heavenly door, through which all sinners enter unto the entrances of forgiveness").
-[^1349]: Church Slavonic: `пѣⷭ ѕ҃ ірⷨо • [К]ытомь пожретъ грѣховныимъ възыскаю ти х҃е • іако прⷪрка іѡна ѡтла възведи` (Jonah 2:1-10; Heirmos of Ode 6: "Swallowed by the whale of sin, I call upon Thee, O Christ: as the Prophet Jonah, bring me up from corruption!").
+[^1349]: Church Slavonic: `пѣⷭ ѕ҃ ірⷨо • [К]ытомь пожретъ грѣховныимъ възыскаю ти х҃е • іако прⷪрка іѡна ѡтла възведи` (Jonah 2:1-10; Irmos of Ode 6: "Swallowed by the whale of sin, I call upon Thee, O Christ: as the Prophet Jonah, bring me up from corruption!").
 [^1350]: Church Slavonic: `іс҃ꙋ • [В]ъ ѡчивыи слѣпыꙗ • дш҃а моєꙗ ѡчи ѡвръзи • іако да свѣтвоноу узрю • и страстени тмы избавлию` (John 9:1-7: "Thou Who didst give sight to the blind, open the eyes of my soul, that I may see Thy light and be delivered from the darkness of passions").
 [^1351]: Church Slavonic: `аг҃глѡ • [О]уматготою нисходаще • г҃о аіаковьна лѣствици • аг҃глы твоꙗ вл҃кѡ свѣтло • твоеꙗ наоучаше ся въ плътн твое пришествне ꙗвествено` (Genesis 28:12: Jacob's ladder; printer's typesetting for `уготовьшеся нисходяще по Иаковли лествице...`).
 [^1352]: Church Slavonic: `прⷮте • [О]гради прⷮче правдою стадо твое • избавляꙗ ꙗ всякаго навѣта бѣсовьскаго • и вѣчноующаго моучениꙗ` ("Surround thy flock with righteousness, O Forerunner, delivering them from every demonic assault and eternal torment").

@@ -2,7 +2,7 @@
 
 *Meatfare Saturday.*
 
-*Ode 9. Heirmos:* ...revealed unto the Lawgiver upon the Mountain by fire and the bush, the birth-giving of the Ever-Virgin, which is salvation unto us the faithful, with unceasing hymns we magnify! (Exod. 3:2; Luke 1:46–55).[^190]
+*Ode 9. Irmos:* ...revealed unto the Lawgiver upon the Mountain by fire and the bush, the birth-giving of the Ever-Virgin, which is salvation unto us the faithful, with unceasing hymns we magnify! (Exod. 3:2; Luke 1:46–55).[^190]
 
 *Troparion:* Where the dwelling of those who rejoice is found, O Lord, among Thy saints: vouchsafe all who have reposed from the ages in faith and hope to rejoice!
 
@@ -155,7 +155,7 @@
 
 *At the Aposticha: Stichera of the Resurrection. Glory... of the Forerunner, Tone 6: A divine treasure... Both now... in the Triodion. At the Blessing of Loaves, Troparion: O Virgin Mother of God... Thrice. And a reading from the Epistles of the Apostles. And the rest in Chrysostom. And the anointing of the Saint.*
 
-*At Matins: At "God is the Lord": Troparion of the Resurrection, twice. Glory... of the Forerunner. Both now... Theotokion of the current Tone of the Octoechos. After the Kathismata, Sessional hymns of the Resurrection with their Theotokia. And a reading in the Commentary Gospel. And the Blameless [Kathisma 17]. Hypakoe of the Tone. And a reading in the Gospel. Polyeleos of the Forerunner, and all his Sessional hymns, once each. And a reading of the Forerunner. Songs of Ascents [Anabathmoi], and the Prokeimenon of the Tone. "Let every breath praise the Lord." The Resurrectional Gospel, and the rest as of the Resurrection. The Canon of the Resurrection with its Heirmos on 4; and from the Triodion on 4; and of the Forerunner on 4. Katavasia from the Triodion. After Ode 3: Kontakion and Ikos of the Forerunner, and his Sessional hymns, 2. Glory... Both now... Sessional hymn from the Triodion. And a reading of the Forerunner. After Ode 6: Kontakion and Ikos from the Triodion. And a reading in the Prologue. At Ode 9...*
+*At Matins: At "God is the Lord": Troparion of the Resurrection, twice. Glory... of the Forerunner. Both now... Theotokion of the current Tone of the Octoechos. After the Kathismata, Sessional hymns of the Resurrection with their Theotokia. And a reading in the Commentary Gospel. And the Blameless [Kathisma 17]. Hypakoe of the Tone. And a reading in the Gospel. Polyeleos of the Forerunner, and all his Sessional hymns, once each. And a reading of the Forerunner. Songs of Ascents [Anabathmoi], and the Prokeimenon of the Tone. "Let every breath praise the Lord." The Resurrectional Gospel, and the rest as of the Resurrection. The Canon of the Resurrection with its Irmos on 4; and from the Triodion on 4; and of the Forerunner on 4. Katavasia from the Triodion. After Ode 3: Kontakion and Ikos of the Forerunner, and his Sessional hymns, 2. Glory... Both now... Sessional hymn from the Triodion. And a reading of the Forerunner. After Ode 6: Kontakion and Ikos from the Triodion. And a reading in the Prologue. At Ode 9...*
 
 === LEAF p70 ===
 
@@ -169,7 +169,7 @@
 
 *The Canon, the work of the Lord Theodore the Studite. Tone 6.*[^210]
 
-*Ode 1. Heirmos:* He was my Helper and Protector unto salvation; this is my God, and I will glorify Him; the God of my father, and I will exalt Him; for gloriously hath He been glorified! (Exod. 15:1–2).
+*Ode 1. Irmos:* He was my Helper and Protector unto salvation; this is my God, and I will glorify Him; the God of my father, and I will exalt Him; for gloriously hath He been glorified! (Exod. 15:1–2).
 
 *Refrain:* Glory to Thee, our God, glory to Thee!
 

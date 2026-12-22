@@ -4,7 +4,7 @@ When the Mother who bore Thee without travail beheld Thee lifted up upon the Tre
 
 *The Canon from the Menaion, and the present triodia according to their order, by Lord Joseph; and the Biblical Ode is chanted. Tone 8:*[^501]
 
-*Ode 5. Heirmos: "The ungodly shall not see Thy glory, O Christ" (Нечести́вїи не ᲂу҆́зрѧтъ сла́вы твоеѧ̀ Хрⷭ҇тѐ):*[^502]  
+*Ode 5. Irmos: "The ungodly shall not see Thy glory, O Christ" (Нечести́вїи не ᲂу҆́зрѧтъ сла́вы твоеѧ̀ Хрⷭ҇тѐ):*[^502]  
 **"The ungodly shall not see Thy glory, O Christ..."**
 
 *Troparia:*  
@@ -17,8 +17,8 @@ Vouchsafe me, O Christ, peacefully to sail across the ocean of the fast, stillin
 *Theotokion:*  
 Let us honor the pure one with a pure mind, the beauty of Jacob; adorning ourselves with divine deeds, let us piously sing of her, as the Mother of our God.
 
-*Another triodion by Lord Theodore, Tone 5. Heirmos:*[^503]  
-*Ode 5. Heirmos: "Rising early from the night" (Ѿ но́щи ᲂу҆тренюющыѧ):*  
+*Another triodion by Lord Theodore, Tone 5. Irmos:*[^503]  
+*Ode 5. Irmos: "Rising early from the night" (Ѿ но́щи ᲂу҆тренюющыѧ):*  
 **"Rising early from the night..."**
 
 *Troparia:*  
@@ -36,11 +36,11 @@ Whom heaven could not contain, Thou, having conceived in thy womb, didst bear. O
 *Troparion:*  
 Thou Who for my sake didst endure crucifixion, drinking vinegar, and saying: "It is finished": bring to completion my course of the fast, and vouchsafe me to behold Thy Resurrection!
 
-*Katavasia (Heirmos):*  
-*Heirmos:*  
+*Katavasia (Irmos):*  
+*Irmos:*  
 Have mercy on those who from the night rise early unto Thee, O Christ, and grant peace: for the light of Thy commandments has become healings unto Thy servants, O Lover of mankind.
 
-*Ode 8. Heirmos: "The pious Children" (Ѻ҆́троки бл҃гочести́выѧ):*[^504]  
+*Ode 8. Irmos: "The pious Children" (Ѻ҆́троки бл҃гочести́выѧ):*[^504]  
 **"The pious Children..."**
 
 *Troparia:*  
@@ -54,7 +54,7 @@ At Thy Passion the creation was shaken, seeing Thee nailed upon the Cross, O all
 *Theotokion:*  
 O closed gate of God, through which the Lord alone passed, direct me unto the divine paths, and open unto me the gates of salvation, O full of God's grace: for unto thee do I flee, O Virgin, the sole intercessor of the human race.
 
-*Another Triodion by Lord Theodore. Ode 8. Heirmos: "The Creator of creation" (Творца̀ тва́ри):*[^505]  
+*Another Triodion by Lord Theodore. Ode 8. Irmos: "The Creator of creation" (Творца̀ тва́ри):*[^505]  
 **"The Creator of creation..."**
 
 *Troparia:*  
@@ -74,11 +74,11 @@ Make supplication for those who sing of thee, O all-pure one, that we may be del
 Having quickened me by the power of Thy Cross, O Lord, vouchsafe me with good courage to finish the course of the fast.
 
 *Verse:* *We praise, we bless, and we worship the Lord.*  
-*Katavasia (Heirmos):*  
-*Heirmos:*  
+*Katavasia (Irmos):*  
+*Irmos:*  
 The Creator of creation, Whom angels dread: praise Him, ye peoples, and exalt Him above all forever.
 
-*Ode 9. Heirmos: "A stone cut without hands from the unquarried mountain" (Ка́мень нерꙋкосѣ́чный ѿ несѣко́мыѧ горы̀):*[^506]  
+*Ode 9. Irmos: "A stone cut without hands from the unquarried mountain" (Ка́мень нерꙋкосѣ́чный ѿ несѣко́мыѧ горы̀):*[^506]  
 **"A stone cut without hands from the unquarried mountain..."**
 
 *Troparia:*  
@@ -92,7 +92,7 @@ Save me who am condemned, O Master, my Savior, Who by Thy Cross didst condemn en
 Spare me, O Christ, when Thou comest to judge the world with glory; disperse the mist of my vices by the entreaties of her who bore Thee, and make me an heir of Thine eternal kingdom.
 
 === LEAF p203 ===
-*Another Triodion by Lord Theodore. Ode 9. Heirmos: "Rejoice, O Isaiah" (И҆са́їе ликꙋ́й):*[^507]  
+*Another Triodion by Lord Theodore. Ode 9. Irmos: "Rejoice, O Isaiah" (И҆са́їе ликꙋ́й):*[^507]  
 **"Rejoice, O Isaiah..."**
 
 *Troparia:*  
@@ -110,8 +110,8 @@ Beyond understanding is thy childbearing, O Mother of God: for without man was t
 *Troparion:*  
 O precious Cross, my strength and refuge, be Thou now enlightenment unto me in self-control, gladdening and cleansing me, delivering me from temptations: that glorifying thee, I may magnify Christ the Master.
 
-*Katavasia (Heirmos):*  
-*Heirmos:*  
+*Katavasia (Irmos):*  
+*Irmos:*  
 Rejoice, O Isaiah: the Virgin held in womb, and bore a Son, Emmanuel, both God and man; Orient is His name: Whom magnifying, we bless the Virgin.
 
 *Photagogicon of the Tone.*
@@ -189,9 +189,9 @@ Give rest with the righteous unto Thy servants, O our Savior, and settle them in
 *Glory: the conclusion. Both now and ever: Theotokion:*  
 O Christ God, Who didst shine forth from the Virgin upon the world, and through her didst show forth sons of light: have mercy on us!
 
-*The Canon from the Menaion with the Heirmos to 6, and of the holy monastery to 4: for the Heirmos and troparion are said without verses, and we hold the verses from: "Then the leaders were in haste." For we do not chant the Biblical Odes from the beginning unto the 6th ode on all Saturdays of the Holy Forty Days until the Akathist; but from the sixth ode the four-ode canons begin, and the Menaion of the day of the saint is sung, and the four-ode canons: and the Biblical Odes are chanted.*  
+*The Canon from the Menaion with the Irmos to 6, and of the holy monastery to 4: for the Irmos and troparion are said without verses, and we hold the verses from: "Then the leaders were in haste." For we do not chant the Biblical Odes from the beginning unto the 6th ode on all Saturdays of the Holy Forty Days until the Akathist; but from the sixth ode the four-ode canons begin, and the Menaion of the day of the saint is sung, and the four-ode canons: and the Biblical Odes are chanted.*  
 *The Four-Ode Canon by Lord Joseph, whose acrostic is: "This singing is of Joseph."*  
-*Ode 6, Tone 8. Heirmos: "I will pour out my prayer unto the Lord" (Моли́твꙋ пролїю̀ ко Гдⷭ҇ꙋ):*[^528]  
+*Ode 6, Tone 8. Irmos: "I will pour out my prayer unto the Lord" (Моли́твꙋ пролїю̀ ко Гдⷭ҇ꙋ):*[^528]  
 **"I will pour out my prayer unto the Lord..."**
 
 *Troparia:*  
@@ -204,7 +204,7 @@ Thou didst change death into sleep, painfully didst Thou sleep in the tomb, and 
 *Theotokion:*  
 Strengthen me, O Maiden, to fast and depart from all sin, who didst bear the mighty and sinless Word ineffably incarnate, and grant unto me a tear of cleansing from defilements, O all-immaculate one!
 
-*Another canon by Lord Theodore. Tone 3. Heirmos: "The abyss of passions" (Глꙋбина̀ страсте́й):*[^529]  
+*Another canon by Lord Theodore. Tone 3. Irmos: "The abyss of passions" (Глꙋбина̀ страсте́й):*[^529]  
 **"The abyss of passions..."**
 
 *Troparia:*  
@@ -228,8 +228,8 @@ The blood of your endurance unceasingly prays unto the Lord for us, O martyrs: t
 *For the departed:*  
 Thou Who art about to judge all the world, while myriads of angels stand by: vouchsafe the departed faithfully to stand then before Thee uncondemned, O all-compassionate One!
 
-*Katavasia (Heirmos):*  
-*Heirmos:*  
+*Katavasia (Irmos):*  
+*Irmos:*  
 The abyss of passions has risen up against me, and the tempest of contrary winds: but anticipating me, do Thou save me, O Savior, and deliver me from corruption, as Thou didst save the prophet from the beast!
 
 *Kontakion, Tone 8:*  
@@ -238,7 +238,7 @@ The abyss of passions has risen up against me, and the tempest of contrary winds
 *Ikos:*  
 *"Thou alone art immortal..." (see fol. 17).[^531]*
 
-*Ode 7. Heirmos: "The Hebrew Children in the furnace" (Ѻ҆́троцы є҆вре́йстїи въ пещѝ):*[^532]  
+*Ode 7. Irmos: "The Hebrew Children in the furnace" (Ѻ҆́троцы є҆вре́йстїи въ пещѝ):*[^532]  
 **"The Hebrew Children in the furnace..."**
 
 *Troparia:*  
@@ -251,7 +251,7 @@ Enlightened with all the light of the Spirit, O valiant passion-bearers, ask for
 *Theotokion:*  
 A hymn I offer unto thee, O Virgin: despise me not who am held fast by evils, but grant, O pure one, complete amendment through fasting and through all goodly conduct.
 
-*Another canon by Lord Theodore. Heirmos: "The flame of the furnace moist with dew" (Пла́мень ѡ҆роси́вый пе́щный):*[^533]  
+*Another canon by Lord Theodore. Irmos: "The flame of the furnace moist with dew" (Пла́мень ѡ҆роси́вый пе́щный):*[^533]  
 **"The flame of the furnace moist with dew..."**
 
 *Troparia:*  
@@ -274,11 +274,11 @@ Assemblies of martyrs, standing from heaven, bless and sanctify those who sing o
 *For the departed:*  
 Them that have passed away in faith unto Thee, Thou Who knowest the works of men, forgiving offenses voluntary and involuntary, give rest as God!
 
-*Katavasia (Heirmos):*  
-*Heirmos:*  
+*Katavasia (Irmos):*  
+*Irmos:*  
 The flame of the furnace moist with dew, and Who didst save the Children unconsumed: blessed art Thou forever, O Lord God of our fathers!
 
-*Ode 8. Heirmos: "The conquerors of the tyrant" (Побѣди́тели мꙋчи́телѧ):*[^534]  
+*Ode 8. Irmos: "The conquerors of the tyrant" (Побѣди́тели мꙋчи́телѧ):*[^534]  
 **"The conquerors of the tyrant..."**
 
 *Troparia:*  
@@ -291,7 +291,7 @@ With drops of your blood ye quenched the burning of godlessness, O divine passio
 *Theotokion:*  
 Ezekiel foresaw thee, O pure one, as the gate through which none may pass, opening unto all the despairing the gates of repentance: therefore I pray thee: open unto me the paths leading unto their rest!
 
-*Another canon by Lord Theodore. Heirmos: "From the unoriginate Father" (И҆зъ безна́чальна Ѻ҆ц҃а̀):*[^535]  
+*Another canon by Lord Theodore. Irmos: "From the unoriginate Father" (И҆зъ безна́чальна Ѻ҆ц҃а̀):*[^535]  
 **"From the unoriginate Father..."**
 
 *Troparia:*  
@@ -316,11 +316,11 @@ Choir of passion-bearers, pray unto the Savior to save us, making supplications 
 Vouchsafe the departed piously in hope of resurrection, O Lord, to rise unto eternal life, to praise Thee purely, and to glorify Thee in psalmody: Praise, bless, and exalt Him above all forever!
 
 *Verse:* *We praise, we bless, and we worship the Lord.*  
-*Katavasia (Heirmos):*  
-*Heirmos:*  
+*Katavasia (Irmos):*  
+*Irmos:*  
 God, begotten of the unoriginate Father before the ages, and in the last times clothed in flesh from the Mother of God, as perfect man and true God: praise, bless, and exalt Him above all forever!
 
-*Ode 9. Heirmos: "Thou hast surpassed the ordinances" (Оу҆ста́вы прешла̀ є҆сѝ):*[^536]  
+*Ode 9. Irmos: "Thou hast surpassed the ordinances" (Оу҆ста́вы прешла̀ є҆сѝ):*[^536]  
 **"Thou hast surpassed the ordinances..."**
 
 *Troparia:*  
@@ -333,7 +333,7 @@ Bearing pains of the body by their own will, the most glorious passion-bearers n
 *Theotokion:*  
 Appear as a divine helper unto thy worthless servants, O pure Sovereign Lady, in the time of self-control, offering our prayers unto the Lord Who reigns unto ages!
 
-*Another canon by Lord Theodore. Ode 9. Heirmos: "Thee, the immortal Fountain" (Тебѐ безсме́ртный И҆сто́чника):*[^537]  
+*Another canon by Lord Theodore. Ode 9. Irmos: "Thee, the immortal Fountain" (Тебѐ безсме́ртный И҆сто́чника):*[^537]  
 **"Thee, the immortal Fountain..."**
 
 *Troparia:*  

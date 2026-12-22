@@ -7,7 +7,7 @@
 *At the Litiya, the stichera of the feast, those of the Aposticha for that day; and of the saint if he has a Polyeleos. Glory, and now: of the feast. But if the saint has a Doxastikon, Glory: of the saint; Both now: of the feast. At the Aposticha, the stichera of the Resurrection. Glory: of the saint, if there is one; but if not, Glory, and now: of the feast.*
 *At the Blessing of the Loaves, the Troparion: "O Theotokos Virgin", twice; and of the feast, once.*
 *At Matins, at "God is the Lord", the Troparion of the Resurrection, twice; Glory: of the saint, if there is one; but if not, Glory, and now: of the feast. After the Kathismata, the Sessional hymns of the Resurrection with their Theotokia, and the reading from the Commentary Gospel. The Polyeleos, and the Troparia "The angelic council"; the Hypakoe, the Hymns of Ascent, and the Prokeimenon of the Tone; the Gospel of the Resurrection, and "Having beheld the Resurrection of Christ", and the rest of the Resurrection.*
-*The Canon of the Resurrection, with the Heirmos, on 4; and of the Theotokos on 2; and of the feast on 4; and of the saint on 4. If he has a Polyeleos, the Canon of the Resurrection with the Heirmos on 4, and of the feast on 4, and of the saint on 6. Katavasia: "Christ is born". After Ode 3, the Kontakion of the feast, and the Ikos; and of the saint, if he has one; and the Sessional hymn of the saint; Glory, and now: of the feast, and the reading. After Ode 6, the Kontakion of the Resurrection, and the Ikos, and we read the Prologue. At Ode 9, we sing "More honorable". The Exapostilarion of the Resurrection; Glory: of the saint, if he has one; if not, Glory, and now: of the feast.*
+*The Canon of the Resurrection, with the Irmos, on 4; and of the Theotokos on 2; and of the feast on 4; and of the saint on 4. If he has a Polyeleos, the Canon of the Resurrection with the Irmos on 4, and of the feast on 4, and of the saint on 6. Katavasia: "Christ is born". After Ode 3, the Kontakion of the feast, and the Ikos; and of the saint, if he has one; and the Sessional hymn of the saint; Glory, and now: of the feast, and the reading. After Ode 6, the Kontakion of the Resurrection, and the Ikos, and we read the Prologue. At Ode 9, we sing "More honorable". The Exapostilarion of the Resurrection; Glory: of the saint, if he has one; if not, Glory, and now: of the feast.*
 *At the Praises, the stichera of the Resurrection 4, and of the feast with its Doxastikon 4: the morning Aposticha stichera, with the verses of the feast. If the saint has stichera at the Praises, then we sing the stichera of the Resurrection 4, and of the saint with its Doxastikon 4, with his refrains. Glory: Evangelical sticheron; Both now: "Most blessed art thou, O Virgin Theotokos". Great Doxology. After the Trisagion, the Troparion of the Resurrection only. And the Litanies, and the Dismissal. And the Catechetical Instruction...*
 
 === LEAF p252 ===
@@ -65,9 +65,9 @@ Begin before God in the temple of God, and rejoicing receive our Queen, and cry 
 
 *Glory, and now: The same.*
 
-*The Canon of the feast, with the Heirmos, on 8; and of the saints on 4.*
+*The Canon of the feast, with the Irmos, on 8; and of the saints on 4.*
 *Canon of the feast, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 I will open my mouth, and it shall be filled with the Spirit, and I will utter a word unto the Queen and Mother; and I will appear brightly keeping festival, and rejoicing I will sing her entrance.[^959]
 
 *Troparia:*
@@ -81,7 +81,7 @@ Having shone forth the light of grace, the Theotokos has illumined all, and asse
 The glorious gate, impassable to thoughts, having opened the doors of the temple of God, now commands us who are assembled together to enjoy her divine marvels!
 
 *Canon of the Saints, whose Acrostic is: "I glorify thee, O Philemon, who lovest Christ." A composition of Joseph.*[^960]
-*Tone 2. Ode 1. Heirmos:*
+*Tone 2. Ode 1. Irmos:*
 Come, ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He led forth from the bondage of Egypt, for He has been glorified![^961]
 
 *Troparia:*
@@ -94,7 +94,7 @@ Sacredly ministering the sacred Gospel in the radiance of the Spirit, thou didst
 *Theotokion:*
 That divine assembly of the prophets of old, with manifold figures, O pure one, truly prefigured from afar the only one who was to bear the Sovereign Lord.
 
-*Ode 3, [Canon of the Feast]. Heirmos:*
+*Ode 3, [Canon of the Feast]. Irmos:*
 Establish thy choir-singers who have gathered a spiritual company, O Theotokos, thou living and plentiful fount, and vouchsafe them crowns of glory at thy venerable entrance![^962]
 
 *Troparia:*
@@ -106,7 +106,7 @@ She through whom the transgression came forth of old unto the human race, from h
 
 The angelic hosts and the multitude of all men leap for joy; and before thy face, O all-pure one, they run today as taper-bearers, crying aloud: "Thy marvelous majesty in the house of God!"
 
-*Another [Canon of the Saints]. Heirmos: Establish...*
+*Another [Canon of the Saints]. Irmos: Establish...*
 
 === LEAF p256 ===
 ...Establish us in Thee, O Lord, Who by the Tree didst slay sin, and plant Thy fear in the hearts of us who praise Thee![^965]
@@ -130,7 +130,7 @@ Plowing the fallow hearts with the plowshare of the word, O sacred celebrant, th
 *Glory, and now: of the feast, the same Tone. Podoben: "That which was ordered mystically" (Повелѣ́нное та́иннѡ):*
 Let David the hymn-writer rejoice, and let Joachim with Anna make merry, for a holy fruit has come forth from them: Mary the light-bearer, the divine taper; and she rejoices entering into the temple. Seeing her, the son of Barachiah blessed her,[^967] and rejoicing cried aloud: Rejoice, O universal marvel!
 
-*Ode 4, [Canon of the Feast]. Heirmos:*
+*Ode 4, [Canon of the Feast]. Irmos:*
 Perceiving the unsearchable divine counsel of Thine incarnation from the Virgin, O Thou Most High, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord![^968]
 
 *Troparia:*
@@ -145,7 +145,7 @@ All the earth, seeing most glorious, strange, and marvelous things—how the Vir
 
 Having appeared as a temple, and a palace, and an animate heaven, O Bride of God, the all-pure one is led today into the temple of the Law, being preserved for Him!
 
-*Another [Canon of the Saints]. Heirmos:*
+*Another [Canon of the Saints]. Irmos:*
 I sing unto Thee, O Lord, for I have heard report of Thee and was afraid; for Thou comest unto me, seeking me who have strayed: therefore do I glorify Thy great condescension toward me, O greatly merciful One![^971]
 
 *Troparia:*
@@ -158,7 +158,7 @@ The divine river having welled up in thy heart, O speaker of God, thou didst sto
 *Theotokion:*
 In truth I hymn thee, O all-hymned one, who supernaturally didst bear the lauded God the Word; and I pray thee, heal the infirmities of my humble soul, as thou art good, O Bride of God!
 
-*Ode 5, [Canon of the Feast]. Heirmos:*
+*Ode 5, [Canon of the Feast]. Irmos:*
 All creation was amazed at thy venerable entrance; for thou, O Virgin who hast not known wedlock, didst go within the temple of God as a most pure temple, granting peace unto all who sing thy praise![^973]
 
 *Troparia:*
@@ -171,7 +171,7 @@ Beholding of old the beauty of thy soul, O all-pure one, Zechariah cried aloud i
 
 Being a many-lighted lamp-stand, O Bride of God, today thou hast shone forth in the house of the Lord, and thou dost illumine us with the honorable gifts of thy marvels, O all-hymned Theotokos!
 
-*Another [Canon of the Saints]. Heirmos:*
+*Another [Canon of the Saints]. Irmos:*
 O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for other than Thee we know no God![^974]
 
 *Troparia:*
@@ -184,7 +184,7 @@ Today the honorable Church of Christ of Colossae joyfully sings a radiant feast,
 *Theotokion:*
 O Sovereign Lady, save us who are storm-tossed by the fierce surging of temptations, and by the relentless invasions of barbarians, and by the fierce assaults of demons!
 
-*Ode 6, [Canon of the Feast]. Heirmos:*
+*Ode 6, [Canon of the Feast]. Irmos:*
 Celebrating this divine and all-honorable feast of the Mother of God, come, ye godly-minded, let us clap our hands, and glorify God Who was born of her![^975]
 
 *Troparia:*
@@ -196,7 +196,7 @@ As thou art the house of grace, in which lie the treasures of the ineffable divi
 
 Receiving thee, who art visibly a church, O Bride of God, the temple was enlightened, and advanced to higher things, beholding the fulfillment of the prophecies upon thee!
 
-*Another [Canon of the Saints]. Heirmos:*
+*Another [Canon of the Saints]. Irmos:*
 Wallowing in the abyss of sin, I call upon the unsearchable abyss of Thy tender mercy: bring me up from corruption, O God![^977]
 
 *Troparia:*
@@ -218,7 +218,7 @@ The most pure temple of the Savior, the precious bridal chamber and Virgin, the 
 *Ikos:*[^981]
 Beholding the grace of the ineffable and divine mysteries of God manifested in the Virgin and fulfilled manifestly, I rejoice; and I am at a loss to understand the strange and ineffable manner: how the chosen and pure one alone has appeared surpassing all creation visible and intelligible? Therefore, wishing to praise her, I am greatly amazed both in mind and word. Yet daring, I proclaim and magnify: "This is the heavenly tabernacle!"
 
-*Ode 7, [Canon of the Feast]. Heirmos:*
+*Ode 7, [Canon of the Feast]. Irmos:*
 The godly-minded youths served not the creature rather than the Creator, but valiantly trampling upon the threat of fire, they rejoiced, singing: Blessed art Thou, O all-hymned Lord and God of our fathers![^982]
 
 *Troparia:*

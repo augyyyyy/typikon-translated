@@ -27,7 +27,7 @@ Being by character a true defender of the traditions of the orthodox eastern chu
 *(Right page — Folio 73 recto, running header: TO NIPHONT, BISHOP OF NOVGOROD:)*
 *Canon to the Hierarch.*
 *Tone 1.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Thy victorious right hand hath been glorified in power in a manner befitting God: for it, O Immortal One, as all-powerful, shattered the adversaries, fashioning a new path through the deep for the Israelites![^262]
 
 *Troparia:*
@@ -43,7 +43,7 @@ Thy virtue extended far, O father, seeing which many magnified thee, and glorifi
 *Both now... Theotokion:*
 Be thou my directress, O Virgin Bride of God, guiding me unto the saving path, and by thy tender-heartedness renewing my soul that is grown old with passions, O Mary!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Thou Who alone knowest the weakness of human nature, and mercifully didst take form therein: gird me with power from on high, that I may cry unto Thee: Holy is the living temple of Thine ineffable glory, O Lover of mankind![^263]
 
 *Troparia:*
@@ -66,7 +66,7 @@ Struggling with great zeal for Orthodoxy, thou didst multiply the glory of God i
 *Glory... Both now... Theotokion:*
 O thou who didst bear the glory of the Lord, delivering us from the inglorious standing that holds us fast, account us worthy to be partakers of the glory of the saints, and glorify those who honor thy childbearing, O pure one!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Seeing with his prophetic eyes the mountain overshadowed by the grace of God, Habakkuk proclaimed that the Holy One of Israel should come forth from thee, for our salvation and renewal![^264]
 
 *Troparia:*
@@ -83,7 +83,7 @@ Thou didst boldly rebuke the princes who gave their body not unto Christ but unt
 Correct me who act lawlessly, and humble the passions that rage within me, O Mother of God, that being set free from them through thee, I may find justification: for thou alone art the salvation and renewal of us all!
 
 *(Right page — Folio 74 recto, running header: TO NIPHONT, BISHOP OF NOVGOROD:)*
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O Christ Who didst enlighten with the radiance of Thy coming, and by Thy Cross didst illuminate the ends of the world: enlighten the hearts of those who orthodoxly hymn Thee with the light of Thy knowledge of God![^268]
 
 *Troparia:*
@@ -99,7 +99,7 @@ Being a true son of the eastern oecumenical throne, thou didst not consent that 
 *Both now... Theotokion:*
 O thou who didst crown the human race with blessing: account us worthy of the blessing of the chosen ones, and grant unto those who orthodoxly praise thee to behold the glory of thy most sweet Son!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The nethermost abyss hath compassed us, there is none to deliver; we are accounted as sheep for the slaughter: save Thy people, O our God, for Thou art the strength of the weak and their restoration![^271]
 
 *Troparia:*
@@ -119,7 +119,7 @@ Noetic beasts have compassed us about, gnashing their teeth, and rejoice over ou
 *Kontakion, Tone 5:*
 Emulating the zeal of the ancient fathers in the firm preservation of true dogmas, O stout-hearted Niphont, thou didst not desire to be a concelebrant with Clement who willfully seized the throne of the metropolitanate; and being overcome by him who was chosen for this by all, thou didst put aside celebration with him, and having ended thy life, thou didst find the unending kingdom of Christ![^273]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 We faithful contemplate thee, O Mother of God, as a spiritual furnace: for even as the Exalted One saved the three youths, the All-Powerful One renewed the world in thy womb, the praised and supremely glorified God of our fathers![^274]
 
 *Troparia:*
@@ -136,7 +136,7 @@ The Christ-loving Prince George, having righteously driven Izyaslav from the thr
 The human race that had righteously fallen away from the grace of God, thou didst raise up by thy most pure childbearing, O Mother of God; therefore joyfully every generation sings unto thee, the blessed one!
 
 *(Right page — Folio 75 recto, running header: TO NIPHONT, BISHOP OF NOVGOROD:)*
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 In the furnace the children of Israel, as in a crucible, shone brighter than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; sing and exalt Him unto all ages![^275]
 
 *Troparia:*
@@ -152,7 +152,7 @@ As a fledgling loves the nest made upon the hill of the Caves for the pure Dove,
 *Both now... Theotokion:*
 I am a fledgling born in thy fold, O my Lady, but I have fallen down, ensnared by demonic assaults; yet I pray thee, lead me back again unto it, that where my beginning was, there also I may receive a good end, and with the holy fathers exalt thy power unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The unburned bush showed forth an image of thy pure childbearing: and now we pray thee to quench the furnace of misfortunes raging against us, that we may unceasingly magnify thee, O Mother of God![^278]
 
 *Troparia:*
@@ -203,22 +203,22 @@ O Mother of God, thou art the true Vine...
 [^259]: 2 Cor. 3:3 ("...written not with ink, but with the Spirit of the living God; not in tables of stone, but in fleshy tables of the heart").
 [^260]: The Church of the Transfiguration of the Savior on Nereditsa and the Church of Saint Clement in Novgorod, along with the monumental Mirozhsky Monastery Cathedral frescoes in Pskov and the Dormition frescoes, were among the monumental shrines founded, built, and decorated under Bishop Niphont's episcopate.
 [^261]: The miraculous posthumous apparition of Saint Theodosius of the Caves to Bishop Niphont: shortly before his falling asleep, Bishop Niphont fell into a light sleep in the Caves Monastery and beheld Saint Theodosius holding an open scroll inscribed with the words of Isaiah: *Behold, I and the children whom God hath given me* (Isa. 8:18; Heb. 2:13), welcoming Niphont to eternal rest with the Caves brethren. See Kyiv Caves Paterikon, Discourse 14.
-[^262]: Melodic model: Tone 1 Heirmos: *Thy victorious right hand* (Твоя победительная десница). Exod. 15:6.
-[^263]: Melodic model: Tone 1 Heirmos: *O Thou Who alone knowest the weakness of human nature* (Едине ведый человеческаго существа немощь). 1 Sam. (1 Kgs.) 2:2.
-[^264]: Melodic model: Tone 1 Heirmos: *Seeing with his prophetic eyes the mountain overshadowed by the grace of God* (Гору тя благодатию Божиею приосененную). Hab. 3:3.
+[^262]: Melodic model: Tone 1 Irmos: *Thy victorious right hand* (Твоя победительная десница). Exod. 15:6.
+[^263]: Melodic model: Tone 1 Irmos: *O Thou Who alone knowest the weakness of human nature* (Едине ведый человеческаго существа немощь). 1 Sam. (1 Kgs.) 2:2.
+[^264]: Melodic model: Tone 1 Irmos: *Seeing with his prophetic eyes the mountain overshadowed by the grace of God* (Гору тя благодатию Божиею приосененную). Hab. 3:3.
 [^265]: In 1135 and 1147, Bishop Niphont personally intervened on the battlefield between the warring princes of Kyiv, Chernihiv, and Novgorod, courageously preventing bloodshed and reconciling the brothers in peace. See Novgorod First Chronicle and Kyiv Caves Paterikon, Discourse 14.
 [^266]: 2 Tim. 4:2 ("Preach the word; be instant in season, out of season; reprove, rebuke, exhort with all longsuffering and doctrine").
 [^267]: In 1136, Prince Svyatoslav Olgovich entered into an uncanonical marriage in Novgorod; Bishop Niphont refused to bless the union or allow his clergy to crown them, defying the prince's threats. See Novgorod First Chronicle.
-[^268]: Melodic model: Tone 1 Heirmos: *O Christ, Who didst enlighten with the radiance of Thy coming* (Просветивый сиянием пришествия твоего).
+[^268]: Melodic model: Tone 1 Irmos: *O Christ, Who didst enlighten with the radiance of Thy coming* (Просветивый сиянием пришествия твоего).
 [^269]: Saint Theodore the Studite (759–826), abbot of the Studios Monastery in Constantinople and champion of canonical order, who was exiled for resisting the adulterous marriage of Emperor Constantine VI (the "Moechian controversy"). Niphont is likened to him for withstanding both princes and uncanonical prelates.
 [^270]: Clement Smoliatich, consecrated Metropolitan of Kyiv in 1147 by a synod of Rus' bishops without the sanction or blessing of Patriarch Nicholas IV Mouzalon of Constantinople, using the relic of the head of Saint Clement of Rome in place of patriarchal imposition of hands. Bishop Niphont of Novgorod firmly refused communion with Clement, citing the sacred canons that forbade setting up a metropolitan without the Oecumenical Patriarch.
-[^271]: Melodic model: Tone 1 Heirmos: *The nethermost abyss hath compassed us* (Обыде нас последняя бездна). Jonah 2:5; Ps. 43:23 (44:22).
+[^271]: Melodic model: Tone 1 Irmos: *The nethermost abyss hath compassed us* (Обыде нас последняя бездна). Jonah 2:5; Ps. 43:23 (44:22).
 [^272]: In 1149, Grand Prince Izyaslav II Mstislavich of Kyiv, enraged by Niphont's refusal to recognize Metropolitan Clement, detained Niphont and confined him to the Kyiv Caves Monastery; when Prince Yuri Dolgorukiy took Kyiv in the autumn of 1149, he liberated Niphont and restored him to his see in Novgorod with great honor.
 [^273]: Kontakion to Saint Niphont, Bishop of Novgorod, Tone 5.
-[^274]: Melodic model: Tone 1 Heirmos: *We faithful contemplate thee, O Mother of God, as a spiritual furnace* (Тебе умную Богородице пещь). Song of the Three Holy Children / Dan. 3:49–50.
-[^275]: Melodic model: Tone 1 Heirmos: *In the furnace the children of Israel, as in a crucible, shone brighter than gold* (В пещи отроцы Израилевы). Song of the Three Holy Children / Dan. 3:57.
+[^274]: Melodic model: Tone 1 Irmos: *We faithful contemplate thee, O Mother of God, as a spiritual furnace* (Тебе умную Богородице пещь). Song of the Three Holy Children / Dan. 3:49–50.
+[^275]: Melodic model: Tone 1 Irmos: *In the furnace the children of Israel, as in a crucible, shone brighter than gold* (В пещи отроцы Израилевы). Song of the Three Holy Children / Dan. 3:57.
 [^276]: Patriarch Luke Chrysoberges of Constantinople (served 1156–1169) sent an official patriarchal charter to Bishop Niphont, praising his steadfast orthodoxy and canonical discipline, comparing him to the ancient holy fathers and confessors. See Kyiv Caves Paterikon, Discourse 14.
 [^277]: In early 1156, Bishop Niphont traveled to Kyiv to welcome the canonically consecrated Metropolitan Constantine I from Constantinople, but fell ill at the Kyiv Caves Monastery before Constantine's arrival and peacefully fell asleep in the Lord on April 8, 1156.
-[^278]: Melodic model: Tone 1 Heirmos: *The unburned bush showed forth an image of thy pure childbearing* (Образ чистаго рождества твоего). Exod. 3:2.
+[^278]: Melodic model: Tone 1 Irmos: *The unburned bush showed forth an image of thy pure childbearing* (Образ чистаго рождества твоего). Exod. 3:2.
 [^279]: Isa. 8:18; Heb. 2:13 ("Behold, I and the children whom God hath given me").
 [^280]: Common service for a Hierarch in the Menaion / Anthologion (e.g., at the Liturgy: Prokeimenon in Tone 1: *My mouth shall speak wisdom*; Epistle to the Hebrews, sec. 318 [Heb. 7:26–8:2]; Gospel according to John, sec. 36 [John 10:9–16]).

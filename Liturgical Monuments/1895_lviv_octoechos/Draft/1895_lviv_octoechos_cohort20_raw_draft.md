@@ -35,7 +35,7 @@ Having endured many sorrows at the crucifixion of thy Son and God, O All-Pure On
 *Then, "Now lettest Thou depart"; Trisagion Prayers; after "Our Father": Troparion, Litany, and Dismissal.*
 
 *On Tuesday at Compline, Canon to the Most Holy Theotokos, Tone 2.*
-*Ode 1. Heirmos:* Come, ye peoples, let us sing a song unto Christ God, who divided the sea and guided the people whom He brought forth from the bondage of Egypt; for He hath been glorified.
+*Ode 1. Irmos:* Come, ye peoples, let us sing a song unto Christ God, who divided the sea and guided the people whom He brought forth from the bondage of Egypt; for He hath been glorified.
 
 *Refrain:* Most Holy Lady Theotokos, save us.
 
@@ -47,7 +47,7 @@ Having endured many sorrows at the crucifixion of thy Son and God, O All-Pure On
 
 *Both now:* The deceiver of souls hath dragged me down into the pit of destruction; but stretch forth unto me thy mighty hand, O Virgin Theotokos, and swiftly lead me up unto the light.
 
-*Ode 3. Heirmos:* Establish us in Thee, O Lord, who by the Tree didst put sin to death, and plant Thy fear in the hearts of us that hymn Thee.
+*Ode 3. Irmos:* Establish us in Thee, O Lord, who by the Tree didst put sin to death, and plant Thy fear in the hearts of us that hymn Thee.
 
 *Troparion 1:* Having fallen among many thieves, wretch that I am, I was stripped, wounded, and left half-dead; but do thou, O Pure Theotokos, not despise me.
 
@@ -60,7 +60,7 @@ Having endured many sorrows at the crucifixion of thy Son and God, O All-Pure On
 
 *Both now:* Have mercy on us, O Pure One, have mercy; for from works there is no salvation for us at all. Therefore with fervent faith we cry aloud unto thee: Have mercy on thy servants!
 
-*Ode 4. Heirmos:* I sing unto Thee, for by report, O Lord, have I heard of Thee and was afraid; for Thou comest unto me, seeking me that was lost. Therefore I glorify Thy great condescension toward me, O Plenteous in mercy!
+*Ode 4. Irmos:* I sing unto Thee, for by report, O Lord, have I heard of Thee and was afraid; for Thou comest unto me, seeking me that was lost. Therefore I glorify Thy great condescension toward me, O Plenteous in mercy!
 
 *Troparion 1:* Despise me not who am incurably sick and impoverished, O Lady, but grant me the oil of thy goodness, O Virgin, and by thy providential care enrich me with that which is incorruptible gold from God.
 
@@ -70,7 +70,7 @@ Having endured many sorrows at the crucifixion of thy Son and God, O All-Pure On
 
 *Both now:* I have taken up mine abode in a sorrowful wilderness, I have departed far from thee, O Birthgiver of God! Who shall give me wings, that I may fly and come unto thee, my hope, who savest from faintheartedness me the wretched?
 
-*Ode 5. Heirmos:* O Giver of light and Creator of the ages, O Lord, direct us in the light of Thy commandments; for besides Thee, no other God do we know.
+*Ode 5. Irmos:* O Giver of light and Creator of the ages, O Lord, direct us in the light of Thy commandments; for besides Thee, no other God do we know.
 
 *Troparion 1:* The unwaning Light shone forth from thy womb upon them that are on earth, O Lady; therefore illumine my foul soul, O Pure One, and drive away every mist from my heart.
 
@@ -83,7 +83,7 @@ Having endured many sorrows at the crucifixion of thy Son and God, O All-Pure On
 === LEAF p194 ===
 *On Tuesday at Compline, Tone 2.*
 
-*Ode 6. Heirmos:* Wallowing in the abyss of sin, I call upon the unsearchable abyss of Thy tender mercy: Bring me up from corruption, O God!
+*Ode 6. Irmos:* Wallowing in the abyss of sin, I call upon the unsearchable abyss of Thy tender mercy: Bring me up from corruption, O God!
 
 *Troparion 1:* I have fallen into the pit of sin, and seized with fear, I look not unto God who forgets not; but unto thee do I cast myself, O Bride of God.
 
@@ -97,7 +97,7 @@ Having endured many sorrows at the crucifixion of thy Son and God, O All-Pure On
 
 *Sessional Hymn, Tone 2:* We magnify thee, O Theotokos, crying aloud: Rejoice, O rod, from which God, having budded forth seedlessly, destroyed death upon the Tree!
 
-*Ode 7. Heirmos:* When the golden image was worshiped on the plain of Dura, Thy three youths disregarded the ungodly decree; and cast into the midst of the fire, being bedewed, they sang: Blessed art Thou, O God of our fathers!
+*Ode 7. Irmos:* When the golden image was worshiped on the plain of Dura, Thy three youths disregarded the ungodly decree; and cast into the midst of the fire, being bedewed, they sang: Blessed art Thou, O God of our fathers!
 
 *Troparion 1:* Now the enemy, gaping wide, strives to receive me into his belly; for from every side he brings against me temptations and snares, cutting off all my progress; but do thou anticipate him and deliver me, O Virgin Mother, from his crafty plot.
 
@@ -112,7 +112,7 @@ Having endured many sorrows at the crucifixion of thy Son and God, O All-Pure On
 
 *Both now (continued):* Blessed art thou who didst bear God in the flesh!
 
-*Ode 8. Heirmos:* Hymn Him as Lord, all ye works, and supreme exalt Him unto all ages: God, who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew!
+*Ode 8. Irmos:* Hymn Him as Lord, all ye works, and supreme exalt Him unto all ages: God, who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew!
 
 *Troparion 1:* Being grievously bowed down by my many evils, I dare not lift up mine eye unto the heavens at all; but I cry aloud unto thee: Have mercy on me that am fallen, O sole Theotokos!
 
@@ -122,7 +122,7 @@ Having endured many sorrows at the crucifixion of thy Son and God, O All-Pure On
 
 *Both now:* O soul incorrigible in evil, how hast thou wickedly blackened thy primal beauty? How hast thou rejected all thy promises unto thy Creator, and received things of malice? But come and flee devoutly unto the Theotokos!
 
-*Ode 9. Heirmos:* God the Word of God, who by ineffable wisdom came to renew Adam, who by eating had fallen grievously into corruption, and who was ineffably incarnate for our sake of the holy Virgin: Him do we the faithful with one mind magnify in songs.
+*Ode 9. Irmos:* God the Word of God, who by ineffable wisdom came to renew Adam, who by eating had fallen grievously into corruption, and who was ineffably incarnate for our sake of the holy Virgin: Him do we the faithful with one mind magnify in songs.
 
 *Troparion 1:* Truly have I defiled my senses by grievous deeds, and I am full of all shameful working; but cleanse me, O All-Pure One, asking for me a time of godly compunction, that I may unceasingly magnify thee.
 
@@ -184,7 +184,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 
 *Canon to the Precious and Life-Giving Cross, whose acrostic is: "The standing of the Cross is the downfall of demons." By Joseph. Tone 2.*
 
-*Ode 1. Heirmos:* The overwhelmingly armed power of old laid low the entire host of Pharaoh in the deep; and the incarnate Word, the supremely glorified Lord, hath blotted out all-wicked sin; for gloriously hath He been glorified.
+*Ode 1. Irmos:* The overwhelmingly armed power of old laid low the entire host of Pharaoh in the deep; and the incarnate Word, the supremely glorified Lord, hath blotted out all-wicked sin; for gloriously hath He been glorified.
 
 *Refrain:* Glory, O Lord, to Thy Cross and Crucifixion.
 
@@ -204,7 +204,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 *Theotokion:* The sacred choir of the prophets called thee the closed gate, the chosen land, and the unhewn mountain, O all-pure Lady; for thou didst bear the Master of all, who voluntarily accepted crucifixion in the flesh.
 
 *Another Canon, to the Most Holy Theotokos, Tone 2.*
-*Ode 1. Heirmos:* Come, ye peoples, let us sing a song unto Christ God, who divided the sea and guided the people whom He brought forth from the bondage of Egypt; for He hath been glorified.
+*Ode 1. Irmos:* Come, ye peoples, let us sing a song unto Christ God, who divided the sea and guided the people whom He brought forth from the bondage of Egypt; for He hath been glorified.
 
 *Troparion 1:* Come, all ye faithful, let us with one accord hymn the Theotokos; for she bare Christ beyond the mind of man, and unceasingly prays to save us all.
 
@@ -214,7 +214,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 
 *Troparion 4:* As redemption from our sins didst thou bear the Lord and Benefactor, and having changed the deadness of forefather Adam, thou hast raised our nature unto the heavenly realms.
 
-*Canon of the Cross, Ode 3. Heirmos:* The wilderness hath blossomed like a lily, O Lord, even the barren Church of the Gentiles by Thy coming, wherein my heart hath been established.
+*Canon of the Cross, Ode 3. Irmos:* The wilderness hath blossomed like a lily, O Lord, even the barren Church of the Gentiles by Thy coming, wherein my heart hath been established.
 
 *Troparion 1:* Being crucified, Thou didst shake all creation, O Lord, and didst establish the faithful who hymn Thy power and Thine ineffable condescension, O Word.
 
@@ -231,7 +231,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 
 *Theotokion:* Beholding the Giver of life lifted up upon the Tree, voluntarily dying, He who bestows life upon all, the All-Spotless One was afflicted in her womb.
 
-*Another Heirmos:* Establish us in Thee, O Lord, who by the Tree didst put sin to death, and plant Thy fear in the hearts of us that hymn Thee.
+*Another Irmos:* Establish us in Thee, O Lord, who by the Tree didst put sin to death, and plant Thy fear in the hearts of us that hymn Thee.
 
 *Troparion 1:* As truly the golden censer, and the jar of manna, and the mountain of God, and the fair divine palace do we name thee, O Virgin.
 
@@ -241,7 +241,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 
 *Troparion 4:* Be a confirmation and refuge and protection, O Virgin Birthgiver of God, unto them that flee unto thee with faith and proclaim thee to be the Mother of God.
 
-*Canon of the Cross, Ode 4. Heirmos:* Thou hast come forth from the Virgin, not an ambassador nor an angel, but Thyself incarnate, O Lord, and hast saved the whole of me, a man; therefore I cry aloud unto Thee: Glory to Thy power, O Lord!
+*Canon of the Cross, Ode 4. Irmos:* Thou hast come forth from the Virgin, not an ambassador nor an angel, but Thyself incarnate, O Lord, and hast saved the whole of me, a man; therefore I cry aloud unto Thee: Glory to Thy power, O Lord!
 
 *Troparion 1:* Being lifted up upon the Tree, Thou didst destroy the dominion of the cruel ruler of the world, and didst blot out the curse; therefore we that are saved through Thee glorify Thee, O sole Lord.
 
@@ -256,7 +256,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 
 *Theotokion:* Christ, the Father's Radiance, shone forth from thy womb, O unwedded Maiden, and being crucified, enlightened the universe, and destroyed the demonic darkness.
 
-*Another Heirmos, the same.*
+*Another Irmos, the same.*
 *Troparion 1:* Rain down upon me a drop of compunction, O Lady, taking away all the burning heat of my heart, and staying the turbid torrents of my thoughts.
 
 *Troparion 2:* Despise me not who am wounded by the weapon of pleasures and lie afflicted, O All-Pure One, but heal me by the spear and the Blood of thy crucified Son and our God.
@@ -265,7 +265,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 
 *Troparion 4:* Refresh me with repentance, O Virgin, and bedew my heart that is dried up by the heat of passions, pouring out upon me the oil and healing of thy mercy.
 
-*Canon of the Cross, Ode 5. Heirmos:* Thou hast become a mediator between God and men, O Christ God; for through Thee, O Master, have we access from the night of ignorance unto Thine all-radiant Father.
+*Canon of the Cross, Ode 5. Irmos:* Thou hast become a mediator between God and men, O Christ God; for through Thee, O Master, have we access from the night of ignorance unto Thine all-radiant Father.
 
 *Troparion 1:* Being nailed unto the Cross, Thou didst shake the foundations of the earth; and being pierced with the spear, Thou didst slay the dragon, the originator of evil, and didst pour forth streams of salvation unto all, O Christ.
 

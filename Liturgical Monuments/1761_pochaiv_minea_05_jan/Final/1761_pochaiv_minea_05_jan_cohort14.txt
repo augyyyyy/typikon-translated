@@ -51,12 +51,12 @@ He testifies, saying: "Therefore, then, is not the day on which He was born call
 *That if the eve of the Holy Theophany falls on a Saturday or a Sunday, there is no fast.*[^797]
 *And the Liturgy of Chrysostom is celebrated in its own time according to custom, as always.*
 *And after the dismissal of the Liturgy we do not go to the refectory; but as we sit in the church porch, the refectorian gives a piece of bread to each, or a small wheaten loaf, and a few figs and dates, and one cup of wine, so that it may not be called a fast; and we await the evening gathering. After this, having departed to our cells, we keep silence until the evening time.*
-*And the Liturgy of Basil the Great is celebrated on the feast day itself; and instead of "It is truly meet," we sing the heirmos of Ode 9 of the feast.*[^798]
+*And the Liturgy of Basil the Great is celebrated on the feast day itself; and instead of "It is truly meet," we sing the irmos of Ode 9 of the feast.*[^798]
 *And at the evening hour of the day, the great bell is sounded, and then all the heavy bells; and when we are gathered in the temple and the priest has given the blessing, we sing Vespers according to custom: the Psalm, "Bless the Lord, O my soul." If it be Saturday evening, we sing "Blessed is the man," the entire kathisma. But if it be Sunday evening, we sing the first antiphon. At "Lord, I have cried," we sing the stichera of the feast, on 8, Tone 2: "Our Enlightener"; Glory, and now, same Tone: "Thou didst bow Thy head unto the Forerunner"; then, the Entrance with the Gospel...*
 
 === LEAF p135 ===
 **[Right Page — Fol. 128r]**
-Gospel, "O Gladsome Light." The Prokimenon of the day, and the readings according to their order, with the troparia and their verses. But the Trisagion we do not sing, since the Divine Liturgy is not celebrated. And after the reading of the paremias, the Little Litany; and after the exclamation, the Prokimenon, Epistle, and Gospel, as prescribed above. The Litany, "Let us all say," and "Vouchsafe, O Lord," and we complete the evening prayer; the priest says the exclamation. And we go forth unto the baptistery [font], where a table is prepared, and the superior or priest officiates according to the order, as was indicated before, while they sing the troparia: "The voice of the Lord is upon the waters"; and the rest of the rite of the blessing of water takes place without change. And after the sprinkling of the holy water, we enter into the church and sing the sticheron: *Glory, and now, Tone 6:* "Let us believers hymn"; and the dismissal. Then the troparion of the feast; *Glory, and now, Kontakion:* "Thou hast appeared today"; and having drunk the holy water, we enter into the refectory, and eat fully, with oil, and we drink wine.
+Gospel, "O Gladsome Light." The Prokeimenon of the day, and the readings according to their order, with the troparia and their verses. But the Trisagion we do not sing, since the Divine Liturgy is not celebrated. And after the reading of the paremias, the Little Litany; and after the exclamation, the Prokeimenon, Epistle, and Gospel, as prescribed above. The Litany, "Let us all say," and "Vouchsafe, O Lord," and we complete the evening prayer; the priest says the exclamation. And we go forth unto the baptistery [font], where a table is prepared, and the superior or priest officiates according to the order, as was indicated before, while they sing the troparia: "The voice of the Lord is upon the waters"; and the rest of the rite of the blessing of water takes place without change. And after the sprinkling of the holy water, we enter into the church and sing the sticheron: *Glory, and now, Tone 6:* "Let us believers hymn"; and the dismissal. Then the troparion of the feast; *Glory, and now, Kontakion:* "Thou hast appeared today"; and having drunk the holy water, we enter into the refectory, and eat fully, with oil, and we drink wine.
 *(Note)* *It is fitting to know:*
 *That on whatever day the feast of the Holy Theophany falls, we sing Great Compline thus:*
 *At the tenth hour of the night the bells are rung, and then a chime on all the bells. And the priest, having vested together with the deacon, makes the beginning, as on all the feasts of the Lord. The deacon says:* **"Bless, Master."** *The priest:* **"Blessed is our God."** *And while the priest censes, we say Great Compline from the beginning: "Glory to Thee, our God, glory to Thee," "O Heavenly King," the Trisagion, and the rest. "God is with us" we sing with melody; and instead of the usual troparia, "Enlighten my eyes," we say the troparion of the feast; and instead of "Have mercy on us, O Lord, have mercy on us," we say the kontakion of the feast. After the Doxology, the Litya takes place according to custom.*
@@ -114,7 +114,7 @@ He Who is most gloriously clothed with light[^804] is encompassed by the streams
 *And the reading of the feast. After the Polyeleos, Sessional Hymn, Tone 4, Podoben: "Joseph marveled" (Оу҆диви́ся і҆ѡ́сифъ):*
 Come, let us believers see where Christ was baptized! Let us follow therefore unto the river Jordan, unto the voice of him who cries in the wilderness; and we shall see there the Maker of Adam, having hands laid upon Him by a servant's hand on account of His ineffable compassion; and let us cry out unto Him with a loud voice: "Thou hast come and appeared in Jordan to sanctify the waters!"
 *Glory, and now, the same. And the reading. Gradual Hymns, the first antiphon of Tone 4.*
-*Prokimenon, Tone 4:* The sea saw and fled, Jordan turned back. *Verse:* What ailed thee, O sea, that thou fleddest? And thou, O Jordan, that thou wast driven back? *Let every breath:*
+*Prokeimenon, Tone 4:* The sea saw and fled, Jordan turned back. *Verse:* What ailed thee, O sea, that thou fleddest? And thou, O Jordan, that thou wast driven back? *Let every breath:*
 *Gospel of Mark, pericope 2.*[^805]
 *After Psalm 50, Glory, Tone 2:*
 Let all things rejoice today, Christ having appeared in Jordan! *Now, the same.*
@@ -124,10 +124,10 @@ God the Word appeared in the flesh unto the human race; He stood to be baptized 
 === LEAF p139 ===
 **[Right Page — Fol. 130r]**
 Thee as God before the ages! Thou walkest upon the earth, praised by the Seraphim, and I, a servant, have not learned to baptize the Master. Incomprehensible Lord, glory to Thee!"
-*Two canons: the heirmoi of both canons twice, and the troparia on 12. At the conclusion, the first choir sings the heirmos of the first canon, and the second choir the heirmos of the second canon.*
+*Two canons: the irmoi of both canons twice, and the troparia on 12. At the conclusion, the first choir sings the irmos of the first canon, and the second choir the irmos of the second canon.*
 *The first canon, the composition of kyr Cosmas the Monk.*[^806]
 *Its acrostic: Baptism is the purification of the sins of earthborn men.*[^807] *Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The Lord mighty in battles has uncovered the bottom of the deep, and leads His own through the dry land, having covered the adversaries therein; for He is glorified![^808]
 *Troparion:*
 The Lord, King of the ages, renews corrupted Adam by the streams of Jordan, and crushes the heads of the dragons nesting there; for He is glorified!
@@ -136,13 +136,13 @@ Having clothed Himself in material flesh with the immaterial fire of the Godhead
 *Troparion:*
 Washing away the filth of men, the Lord, having become like them as He willed, yet remaining what He was, was purified in Jordan, enlightening those in darkness; for He is glorified!
 *Another canon, the composition of John of Damascus.*[^809] *Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Israel traverses the billowing storm of the sea, having manifestly seen the dry land; while the dark deep covered the Egyptian captains together in a watery grave, by the mighty strength of the Master's right hand.[^810]
 *Troparion:*
 When the light-bearing dawn appeared unto men, Thou, O King of the sun, didst now bow Thy neck from the wilderness unto the waters of Jordan, to snatch away the gloomy choir of the forefather, and to cleanse creation of every defilement.
 *Troparion:*
 O unoriginate Word, buried together with the streams for him whom Thou didst restore anew, corrupted by deceit, Thou didst ineffably receive from the Father this mighty voice: "This is My beloved Child, equal to Me by nature!"
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The Lord Who gives strength unto our kings, and exalts the horn of His anointed ones,[^811] is born of the Virgin, and comes unto baptism; unto Him let us believers cry aloud: "There is none holy like our God!"[^812]
 *Troparion:*
 Rejoice today, O Church of Christ, she that was formerly barren and grievously childless; for by water and the Spirit...
@@ -152,7 +152,7 @@ Rejoice today, O Church of Christ, she that was formerly barren and grievously c
 sons have been born unto thee, crying out in faith: "There is none holy like our God!"
 *Troparion:*
 With a loud voice the Forerunner cries in the wilderness: "Prepare ye the ways of Christ, and make straight the paths for our God,[^813] crying out in faith: 'There is none holy like our God!'"[^814]
-*Another, Heirmos [Iambic]:*
+*Another, Irmos [Iambic]:*
 As many of us as have been loosed from the ancient snares of the lions whose jaws were broken in pieces,[^815] let us rejoice and open wide our mouth, weaving a word of melodious song, whereby He delights in the gifts bestowed upon us.
 *Troparion:*
 He who previously planted mortification in creation, transformed into the nature of a maleficent beast, is darkened by the bodily coming; having rushed at daybreak against the Master, to crush his own hostile head.
@@ -160,7 +160,7 @@ He who previously planted mortification in creation, transformed into the nature
 The nature fashioned by God, buried in the bounds of the tyrant's belly, He draws unto Himself; the regeneration of earthborn men is born anew, the Master mightily accomplishing the work; for He has come, desiring to cleanse it.
 *Hypakoe, Tone 5:*
 When by Thy manifestation Thou didst enlighten all things, then the salty sea of unbelief fled, and Jordan flowing downward turned back, lifting us up unto heaven; but by the height of Thy divine commandments, O Christ God, preserve us through the prayers of the Birthgiver of God, and have mercy on us.
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard, O Lord, Thy voice which Thou didst speak, the voice of him who cries in the wilderness, when Thou didst thunder over many waters,[^816] bearing witness unto Thy Son; being filled with the Spirit Who descended, he cried: "Thou art Christ, the Wisdom and Power of God!"[^817]
 *Troparion:*
 "Who has seen the sun, which is exceedingly bright by nature, being cleansed?" cries the preacher. "Shall I then wash with waters Thee, the radiance of glory, the express image of the ever-existing Father?[^818] And shall I, being grass, touch the fire of Thy Godhead? For Thou art Christ, the Wisdom and Power of God!"

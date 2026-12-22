@@ -187,8 +187,8 @@ Through the prayers of the Theotokos, O Merciful One, blot out the multitude of 
 **[Left Page — Fol. 3v]**
 *Service to the Venerable Fathers of the Caves.*
 *CANON*
-*To the Theotokos, with the Heirmos, on 6; and to the Venerable Fathers, on 8. Tone 8.*
-*Ode 1. Heirmos:*
+*To the Theotokos, with the Irmos, on 6; and to the Venerable Fathers, on 8. Tone 8.*
+*Ode 1. Irmos:*
 *Let us send up a song, O ye people, unto our marvelous God, Who delivered Israel from bondage, singing a song of victory and crying aloud: Let us sing unto Thee, the only Master.*
 *Troparia:*
 In the memory of Thy venerable ones, O my Christ, grant help from on high, and inspire and make me wise through Thy Holy Paraclete, that I may offer a hymn of praise unto Thee, the only Master.
@@ -201,7 +201,7 @@ Stephen, full of faith, and builder in piety of the church founded by God, and N
 Offering glory unto Thee, O Most Holy Trinity, we bring the marvelous Barlaam as an intercessor, who despised the glory of wealthy lineage: for whose sake cast my glory down into the dust in this world, that there I may behold glory in Thee, Master of all.
 *Both now... Theotokion:*
 O thou who didst restore the human race unto its primal nobility through thy holy childbirth: having been dishonored by demonic deeds, restore me unto noetic glory, that I may ever sing to thee: Rejoice, O pure Virgin Mother, the glory of the Orthodox!
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *There is none holy like the Lord, and none righteous like our God, Whom all creation hymnet: there is none righteous above Thee, O Lord.*
 *Troparia:*
 Though praise is not comely in my lips, yet do I offer it unto thee, O God-bearing Ephraim; for having ceased to serve an earthly prince, thou didst struggle for the Heavenly King, and didst receive the reward of thy labors.
@@ -221,7 +221,7 @@ O thou who art ineffable joy of the venerable through the Word, make me a partak
 Daring to honor the assembly of the God-bearing Fathers, the noetic stars that illumine the Russian land, but having a soul darkened by passions, I am at a loss in mind: dispel the darkness of unstable thoughts, that I may honorably sing a hymn unto you, O most blessed fathers!
 *Glory: Both now... Theotokion:*
 Rejoice, O Mother of the Unwaning Star, and dawn of the mystical day; for through thee have we beheld the Light and Sun of true righteousness, illumined by Whose rays we ever hymn thee, O God-blessed Maiden!
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *The Prophet, seeing God, beheld Thee from the overshadowing mountain, O Word, about to become incarnate from the only Theotokos, and with fear he glorified Thy power.*
 *Troparion incipit:*
 *From the mountain...*
@@ -242,7 +242,7 @@ Nikon's well-grounded strength through temptations, in that he endured much from
 In one essence we glorify the tri-hypostatic Godhead, Father and Son and Most Holy Spirit; and we hymn Thee as the One God, and venerating in the memory of our venerable fathers, we glorify Thy power.
 *Both now... Theotokion:*
 Having holy hope, I fear not the assaults of the demons, and having acquired boldness concerning thee, I oppose satanic terrors, O Sovereign Lady Virgin; for thou art the good thunder terrifying the enemies.
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Deliver me from the mist of passions, O Lover of mankind, as from deepest night, and count my spirit worthy, I pray, to awake early unto the light of the day of Thy commandments, O Christ.*
 *Troparia:*
 Having set aside all the mist of passions and harmful desire, Thy venerable ones, O Lord, ran with patience unto the contest set before them: therefore were they honorably illumined by grace, walking in the light of Thy commandments, O Savior.
@@ -258,7 +258,7 @@ Prokhor is praised in his wonderworking and labors, for like a bird he fed upon 
 Led by the Spirit, John was called a son of the Most High, and was illumined by fasting; for he fed upon the Word of God rather than food: therefore, as though winged, he lightly traversed this life, having received Thy power from Thee, O Savior.
 *Both now... Theotokion:*
 All thy glory, O daughter of the King, is within: clothed and adorned, thou standest before the royal throne; whence shining brighter than the sun, look down upon us with the rays of thy grace, that we may ever sing of thy power, O Virgin Mother.
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Held fast by many sins, O Lover of mankind, receive me who fall down before Thy compassions, as the Prophet, O Lord, and save me.*
 *Troparia:*
 I am held fast by love to praise your assembly, O God-bearing fathers; for ye are praised by God and men, because in this life ye despised the glory of this world, that ye might fulfill the commandments of Christ.
@@ -280,7 +280,7 @@ Having no ascent unto the heavenly habitations from my works, I flee unto thee, 
 Having gathered the choir of fasters in mind, beholding them with noetic eyes, come, O people, let us honor them with praises, and venerating their relics, bring gifts with love; for they are intercessors with God and pray-ers for our souls.
 *Ikos:*
 Who can praise Thy saints one by one, O Blessed One! If I count them, they are multiplied more than the sand; but do Thou, O Master Christ, Who countest the multitude of the stars and callest them all by their names, receive their supplications for us, and grant me Thy compassions upon Thy people: for we know that they have great boldness toward Thy majesty, and intercede with Thee as ever pray-ers for our souls.
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Thou Who didst dew the children in the furnace, and didst preserve the Virgin uncorrupt after childbirth: blessed art Thou, O God of our fathers.*
 *Troparia:*
 Thou Who hast counted me worthy to offer a childlike song, O God-adorned choir of Pechersk fathers, through your instruction may I sing passionlessly with Christ-loving people: Blessed is the God of our fathers!
@@ -296,7 +296,7 @@ Glorious in gifted wonders, O blessed fathers, Helladius and Luke the steward, a
 The Spirit having come, bears witness with our spirit, O God-bearing fathers, that ye are children of God and heirs of Christ, Whom ye served, and with Whom ye are glorified, singing: Blessed is the God of our fathers!
 *Both now... Theotokion:*
 The Holy Spirit came upon thee, and the power of the Most High having overshadowed thee, showed thee to be a pure Mother both in and after childbirth: through whom being delivered from alien bondage, all generations bless thee, for the blessed God of our fathers hath blessed thee.
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Hymn the Lord Who was glorified on the holy mountain and revealed the mystery of the Ever-Virgin in the bush by fire unto Moses, and exalt Him above all unto all ages.*
 *Troparia:*
 The God-bearing Fathers, the great luminaries whom Thou didst cause to shine upon the holy Pechersk Mount, whence they extended their gracious rays and illumined all the Russian land with wonders: therefore do we hymn the Lord, and exalt Him above all unto the ages.

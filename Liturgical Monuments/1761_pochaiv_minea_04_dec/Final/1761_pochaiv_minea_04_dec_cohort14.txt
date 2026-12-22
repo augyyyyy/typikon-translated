@@ -44,11 +44,11 @@ The righteous cried, and the Lord gave ear unto them. *Verse:* Many are the affl
 
 Let us, O peoples, praise the fivefold choir of the saints, singing praise unto the Savior Christ: Eustratius the long-suffering and steadfast passion-bearer; with him Auxentius, Eugenius, Mardarius, and Orestes. For having suffered for the faith, they trampled upon the enemy's sacrifices; and they pray unto the Savior to grant cleansing and forgiveness of sins unto those who celebrate their memory in faith.
 
-*Canon of the Birthgiver of God with the Heirmos to 6; and two canons of the saints, to 8.*
+*Canon of the Birthgiver of God with the Irmos to 6; and two canons of the saints, to 8.*
 
 *The first Canon of John the Monk, Tone 4.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Israel of old, traversing the deep of the Red Sea with dryshod feet, conquered the power of Amalek in the wilderness by Moses' hands stretched out in the form of a cross.
 
@@ -66,7 +66,7 @@ Thou wast a spacious dwelling-place of the divine nature, O pure Birthgiver of G
 
 *The second Canon, Tone 6.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Israel, traversing the deep with their feet as on dry land, and beholding Pharaoh the pursuer...
 
@@ -87,7 +87,7 @@ The choir of well-victorious martyrs,[^128] which received the crown of victory,
 
 *Katavasia: "Christ is born:"*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and my refuge, and my foundation!
 
@@ -103,7 +103,7 @@ As the most radiant beauty of the Church of the faithful, O martyrs, ye were ado
 
 In truth and properly we the faithful honor thee as the Birthgiver of God; for thou, O all-immaculate one, didst bear God Who became flesh.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession.
 
@@ -137,7 +137,7 @@ Neither sword, nor wild beasts, nor fire, nor anything else of terrifying tangib
 
 When the Master and Creator of all shall come to judge all the earth, count me, the condemned one, among the sheep at His right hand, and rescue me, thy unprofitable servant, I pray, from the outer darkness and every torment: that I may gratefully magnify the riches of thy goodness, O all-immaculate Birthgiver of God, and cry aloud unto thee: Rejoice! Pray unto Christ God to grant forgiveness of sins, for I, thy servant, have thee as my hope.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 For the sake of love of Thine image, O Compassionate One, Thou didst stand upon Thy Cross, and the nations melted away: for Thou, O Lover of mankind, art my strength and praise!
 
@@ -153,7 +153,7 @@ Having emulated the audacity against the devil, by the net of martyrdom thou dos
 
 O all-immaculate one, who wast shown forth as the only one more radiant than the Cherubim, save our souls from every adversity, who hymn thee in faith.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 Christ is my power, God and Lord, the honorable Church sings in a manner befitting God, crying out from a pure mind: feasting in the Lord!
 
@@ -174,7 +174,7 @@ The uncontainable and immutable Word of God the Father, having changed by outwar
 
 *Katavasia: "A rod from the root:"*
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Thou, O my Lord, hast come into the world as a Light, a holy Light turning from the gloomy darkness of ignorance those who hymn Thee in faith.
 
@@ -190,7 +190,7 @@ Thou didst account all fair things as refuse, O Mardarius, having conquered the 
 
 An earthly mind cannot comprehend thy conception which is beyond mind, O Virgin Maiden Mother; for thou didst bear God.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 With Thy divine light, O Good One, illuminate, I pray, the souls of those who awake early unto Thee with love, to know Thee, O Word of God, as the true God, Who callest us from the gloom of sin.
 
@@ -209,7 +209,7 @@ Save those who from the soul confess thee as the Birthgiver of God and Sovereign
 *Katavasia: "God of peace:"*
 
 === LEAF p136 ===
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries aloud unto Thee, having been cleansed from the blood of demons by the blood which flowed from Thy side for mercy's sake.[^131]
 
@@ -225,7 +225,7 @@ With thy feet bored through, thou wast hung head downwards, and scorched along t
 
 Having found thee to be strength and a fortress, O Virgin, the female passion-bearer valiantly endures wounds; and rejoicing she is led after thee unto the Master of all.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 Beholding the sea of life surging with the tempest of temptations, I flee unto Thy calm haven, crying unto Thee: Lead up my life from corruption, O Most Merciful One!
 
@@ -255,7 +255,7 @@ The Church today sacredly accomplishes a mystery-filled feast...
 === LEAF p137 ===
 ...brightly proclaiming thy valiances, sicknesses, and labors; the divine contests which are beyond nature, and the wounds everywhere, wherewith he cast down the manifold-scheming one. Great glory and praise of the sufferers! Pillar of courage! Luminary of all who piously honor thee! Treasure of healings! Enricher of the poor, first-victorious one[^133] of the honorable martyrs, all-blessed martyr of Christ, Eustratius.[^132]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 In the Persian furnace the Abrahamic youths, inflamed rather by love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
@@ -271,7 +271,7 @@ God Who grants food unto Elijah through ravens, He also working wonders concerni
 
 Purely, O Mother, as one pure and incorruptible, the pure Word loved thee, and having been incarnate of thee, He reconstituted all mankind, Who glorified Lucia with wonders.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 The angel made the furnace dew-bearing unto the pious youths, but the command of God burning the Chaldeans persuaded the tormentor to cry: Blessed art Thou, O God of our fathers!
 
@@ -292,7 +292,7 @@ The furnace burned not the three youths, prefiguring thy childbirth; for the div
 
 *Katavasia: "The youths reared in piety:"*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Daniel, stretching out his hands, stopped the mouths of the lions in the pit; and the youths, lovers of piety, girded with virtue, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord!
 
@@ -308,7 +308,7 @@ Having patiently stretched out thy body upon the red-hot bed, O glorious martyr 
 
 Thou wast shown forth higher than the heavens, having borne the God of all: Who heavenized all the mixture of the earthborn, O all-honorable one, and Who made radiant the honorable memory of Lucia; unto Whom we ever cry aloud: Bless the Lord, all ye works of the Lord!
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 Out of the flame Thou didst pour forth dew unto the pious, and didst consume the sacrifice of the righteous with water: for Thou dost all things, O Christ, only by willing: Thee do we supremely exalt unto all ages!
 
@@ -329,7 +329,7 @@ All-pure Virgin, save me; be help unto my weakness: deliver me from many and fie
 === LEAF p139 ===
 ...the Creator and Deliverer.[^135]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 The cornerstone unhewn by hands was cut off from thee, O unwrought mountain, Virgin: Christ Who joined together the sundered natures. Therefore, rejoicing, we magnify thee, O Birthgiver of God!
 
@@ -345,7 +345,7 @@ Come, all ye lovers of the martyrs, with sacred songs let us magnify Eugenius, t
 
 Light shone forth upon us from thy unwedded womb, O Virgin, with whose divine splendors having been divinely illumined, marvelous Lucia also became light, O Virgin Mother, Birthgiver of God.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 It is not possible for men to see God, upon Whom the angelic ranks dare not gaze; but through thee, O all-pure one, the incarnate Word was manifested unto men: Whom magnifying, together with the heavenly hosts, we call thee blessed!
 

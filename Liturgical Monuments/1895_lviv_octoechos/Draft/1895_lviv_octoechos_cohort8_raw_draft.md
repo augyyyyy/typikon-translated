@@ -1,7 +1,7 @@
 === LEAF p71 ===
 ...beyond cause didst give birth unto Christ, unto Whom we all cry: Bless the Lord, all ye works of the Lord; praise and supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:* The burning bush showed forth unburned a figure of thy pure childbearing; and now we pray thee to quench the furnace of temptations raging against us, that unceasingly, O Theotokos, we may magnify thee.
+*Ode 9. Irmos:* The burning bush showed forth unburned a figure of thy pure childbearing; and now we pray thee to quench the furnace of temptations raging against us, that unceasingly, O Theotokos, we may magnify thee.
 
 *Troparion 1:* The nature of earthly beings, which formerly was condemned, O Virgin, through thy supernatural and divine childbirth hath obtained immortality, and received its former beauty, singing unto thee in harmony with joyous songs.
 
@@ -57,7 +57,7 @@ Beholding the Lamb and Shepherd hung dead upon the tree, the undefiled Ewe-lamb 
 
 *Canon to the Precious and Life-Giving Cross, whereof the Acrostic is: By the Cross I am saved, of the Master Who suffered. (A composition of Joseph).*
 
-*Tone 1. Ode 1. Heirmos:* Delivered from bitter slavery, Israel traversed the impassable deep as dry land; and beholding the enemy drowned, it sang a song unto God as Benefactor, Who works wonders with an high arm, for He hath been glorified.
+*Tone 1. Ode 1. Irmos:* Delivered from bitter slavery, Israel traversed the impassable deep as dry land; and beholding the enemy drowned, it sang a song unto God as Benefactor, Who works wonders with an high arm, for He hath been glorified.
 
 *Verse: Glory, O Lord, to Thy Cross and Crucifixion.*
 *Troparion 1:* Lifted up upon the Cross, O Christ, Thou didst raise up fallen man with Thyself, and didst cast down all the power of the enemy, O Word. Therefore do I hymn Thy sufferings, of Thee Who didst suffer and deliver me from passions.
@@ -74,7 +74,7 @@ Beholding the Lamb and Shepherd hung dead upon the tree, the undefiled Ewe-lamb 
 The Most Pure One was consumed by the sword of the passions of her Son, when she beheld Him pierced with a spear, cutting off the weapon that barred the way into Paradise and permitted not the divine entrance unto the faithful.
 
 *Another Canon, to the Most Holy Theotokos.*
-*Tone 1. Ode 1. Heirmos:* Thy victorious right hand hath in a manner becoming God been glorified in strength; for it, O Immortal One, being all-powerful, shattered the adversaries, fashioning a new path through the deep for the Israelites.
+*Tone 1. Ode 1. Irmos:* Thy victorious right hand hath in a manner becoming God been glorified in strength; for it, O Immortal One, being all-powerful, shattered the adversaries, fashioning a new path through the deep for the Israelites.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 *Troparion 1:* Grant me a stream of tears from the soul, O All-immaculate One, who didst give birth unto the Fountain of forgiveness, washing away the filth of sin, and conducting my life in humility.
@@ -88,7 +88,7 @@ The Most Pure One was consumed by the sword of the passions of her Son, when she
 
 *Troparion 4:* Held fast by the darkness of sin and fallen, O Most Pure One, raise me up, granting me a shower of tears wherewith I may wash away my foul deeds; for thee alone do we have as protectress, O Theotokos.
 
-*Ode 3. Heirmos:* Let not the mortal man boast in his wisdom and riches, but in the faith of the Lord, orthodoxly crying unto Christ God, and singing continually: Upon the rock of Thy commandments establish me, O Master.
+*Ode 3. Irmos:* Let not the mortal man boast in his wisdom and riches, but in the faith of the Lord, orthodoxly crying unto Christ God, and singing continually: Upon the rock of Thy commandments establish me, O Master.
 
 *Verse: Glory, O Lord, to Thy Cross and Crucifixion.*
 *Troparion 1:* The lawless dug into Thy hands and feet, O my Jesus, Who with Thine ineffable palm didst first fashion man, O Christ God, and by Thy Passion didst deliver all from passions and corruption.
@@ -104,7 +104,7 @@ The Most Pure One was consumed by the sword of the passions of her Son, when she
 *Theotokion:*
 At the hour of the passions, beholding Him Who is fair in beauty having neither form nor comeliness, O Virgin, bitterly didst thou weep, O Pure One, exclaiming: Woe is me! How dost Thou suffer, O Son, Who desirest to deliver all from passions?
 
-*Other Heirmos:* Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein: gird me with power from on high, that I may cry unto Thee: Holy is the living temple of Thine ineffable glory, O Lover of mankind!
+*Other Irmos:* Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein: gird me with power from on high, that I may cry unto Thee: Holy is the living temple of Thine ineffable glory, O Lover of mankind!
 
 *Troparion 1:* Thou wast a temple, O Most Pure One, of Him Who reigns over all: me who have become a den of soul-corrupting robbers, snatch from their...
 
@@ -115,7 +115,7 @@ At the hour of the passions, beholding Him Who is fair in beauty having neither 
 
 *Troparion 3:* Be thou our strength and an unshakable pillar, O woman full of divine grace, and a shield and invincible weapon, driving far from us the hosts of noetic enemies, O most pure Theotokos, who honor thee with faith and love.
 
-*Ode 4. Heirmos:* Of old the Prophet Habakkuk heard Thy marvelous report, O Christ, and with fear he cried: God shall come from Theman, and the Holy One from the mountain overshadowed, to save Thine anointed. Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Of old the Prophet Habakkuk heard Thy marvelous report, O Christ, and with fear he cried: God shall come from Theman, and the Holy One from the mountain overshadowed, to save Thine anointed. Glory to Thy power, O Lord!
 
 *Troparion 1:* Wounds and stripes didst Thou endure, O Christ, healing the wounds of my heart; tasting bitter gall, Thou didst take away the harm of the sweet, corrupting taste; and nailed upon the tree, Thou didst destroy the ancient curse.
 
@@ -130,7 +130,7 @@ At the hour of the passions, beholding Him Who is fair in beauty having neither 
 *Theotokion:*
 Beholding Thine unjust slaying, she who gave birth unto Thee, O Christ, sobbing cried aloud unto Thee: O righteous Judge and Son! How art Thou unjustly condemned, desiring to justify those condemned of old by transgression, who slid into corruption?
 
-*Other Heirmos:* Perceiving thee with farsighted eyes as the mountain overshadowed by the grace of God, Habakkuk proclaimed that out of thee should come forth the Holy One of Israel, for our salvation and renewal.
+*Other Irmos:* Perceiving thee with farsighted eyes as the mountain overshadowed by the grace of God, Habakkuk proclaimed that out of thee should come forth the Holy One of Israel, for our salvation and renewal.
 
 *Troparion 1:* Me who am grievously drawn away from the commandments of God by demonic deceptions...
 
@@ -141,7 +141,7 @@ Beholding Thine unjust slaying, she who gave birth unto Thee, O Christ, sobbing 
 
 *Troparion 3:* Asleep unto death, and lying in the tomb of despair, O Most Pure One, bound with the irons of my transgressions: by thy vigilant prayer raise me up, and direct me unto repentance, I pray thee.
 
-*Ode 5. Heirmos:* Make Thine unwaning light to dawn, O Christ, in the hearts of those who faithfully hymn Thee, granting us peace which surpasses understanding; that running from the night of ignorance unto the day by Thy light, we may give glory unto Thee, O Lover of mankind.
+*Ode 5. Irmos:* Make Thine unwaning light to dawn, O Christ, in the hearts of those who faithfully hymn Thee, granting us peace which surpasses understanding; that running from the night of ignorance unto the day by Thy light, we may give glory unto Thee, O Lover of mankind.
 
 *Troparion 1:* The sun, O Savior, was stripped of light, beholding Thee naked hanging upon the tree, Who didst suspend the earth upon the waters; and when the rocks perceived Thee lifted up, rock split upon rock through fear, and the foundations were shaken.
 
@@ -156,7 +156,7 @@ Beholding Thine unjust slaying, she who gave birth unto Thee, O Christ, sobbing 
 *Theotokion:*
 The Undefiled One marveled, beholding Christ voluntarily lifted up upon the tree, and weeping she cried aloud: O my Son and God! having escaped pains in Thy birthgiving, now do I suffer pains, when Thou art unjustly crucified by the lawless.
 
-*Other Heirmos:* Thou Who didst enlighten with the radiance of Thy coming, O Christ, and didst illumine with Thy Cross...
+*Other Irmos:* Thou Who didst enlighten with the radiance of Thy coming, O Christ, and didst illumine with Thy Cross...
 
 === LEAF p77 ===
 ...the ends of the world: enlighten with the light of the knowledge of Thee the hearts of those who orthodoxly sing of Thee.
@@ -167,7 +167,7 @@ The Undefiled One marveled, beholding Christ voluntarily lifted up upon the tree
 
 *Troparion 3:* Grant me cleansing of the filth of the soul, and heal me of bodily sicknesses, I pray thee, and change me from the cruel despondency that grips me, by thine intercessions.
 
-*Ode 6. Heirmos:* Wholly held fast by measureless passions, I have fallen down into the whale of evils; but lead me up out of corruption, O God, even as of old Thou didst Jonah, and by faith grant me dispassion, that with the voice of praise and the spirit of salvation I may sacrifice unto Thee.
+*Ode 6. Irmos:* Wholly held fast by measureless passions, I have fallen down into the whale of evils; but lead me up out of corruption, O God, even as of old Thou didst Jonah, and by faith grant me dispassion, that with the voice of praise and the spirit of salvation I may sacrifice unto Thee.
 
 *Troparion 1:* Lifting up his hands on high, Moses prefigured Thy Passion, Who didst stretch forth Thy palms upon the tree and destroy the destructive dominion of the evil one; therefore knowing Thee as Deliverer and Savior, we sing unto Thee, O Lover of mankind.
 
@@ -185,7 +185,7 @@ Beholding Thy Crucifixion, the Most Pure One cried aloud: O Son, what is this st
 === LEAF p78 ===
 ...O Benefactor, in return for the benefits they received?
 
-*Other Heirmos:* The lowest abyss hath encompassed us; there is none to deliver; we were accounted as sheep for the slaughter. Save Thy people, O our God! for Thou art the strength of the weak and the restoration.
+*Other Irmos:* The lowest abyss hath encompassed us; there is none to deliver; we were accounted as sheep for the slaughter. Save Thy people, O our God! for Thou art the strength of the weak and the restoration.
 
 *Troparion 1:* Tear up the handwriting of my transgressions, O Most Pure One, with the spear of Him Who was born from thy seedless womb, and deem me worthy to be written in the book of the elect, who flee unto thy divine protection. (Twice)
 
@@ -193,7 +193,7 @@ Beholding Thy Crucifixion, the Most Pure One cried aloud: O Son, what is this st
 
 *Troparion 3:* Me who am slain by passions, O most pure Virgin, who didst give birth unto the Giver of life, make me alive now by thy prayers, and show me to be victor over the evil enemy; for thee alone do we have as our helper before God.
 
-*Ode 7. Heirmos:* They traversed as a bridal chamber the unbearable furnace-flame, the holy children who of old clearly appeared for piety's sake, and singing in harmony they sang the hymn: Blessed art Thou, O God of our fathers!
+*Ode 7. Irmos:* They traversed as a bridal chamber the unbearable furnace-flame, the holy children who of old clearly appeared for piety's sake, and singing in harmony they sang the hymn: Blessed art Thou, O God of our fathers!
 
 *Troparion 1:* Being Master, Thou didst receive a blow from a servant, O my Jesus, desiring to deliver me who was enslaved to the enemy; and nailed upon the Cross, Thou savest me who sing: Blessed art Thou, O God of our fathers!
 
@@ -211,7 +211,7 @@ Thy childbearing, O Virgin, most gloriously brought forth the Creator of the age
 === LEAF p79 ===
 ...cry: Blessed art Thou, O God of our fathers!
 
-*Other Heirmos:* We the faithful perceive thee, O Theotokos, as a spiritual furnace; for even as the Supremely Exalted One saved the three children, He wholly renewed the world within thy womb, the praised and supremely glorified God of our fathers.
+*Other Irmos:* We the faithful perceive thee, O Theotokos, as a spiritual furnace; for even as the Supremely Exalted One saved the three children, He wholly renewed the world within thy womb, the praised and supremely glorified God of our fathers.
 
 *Troparion 1:* Having given birth unto the Fountain of life, O Most Pure One, raise up my dead soul with thy life-bearing right hand, and vouchsafe me to cry in contrition of my heart: O praised God of our fathers, blessed art Thou! (Twice)
 
@@ -220,7 +220,7 @@ Thy childbearing, O Virgin, most gloriously brought forth the Creator of the age
 *Theotokion:*
 Coming by way of wrath, the enemy mercilessly desires to snatch away my humble soul. Destroy his counsels, O Most Pure One, and take pity on me who sing: O praised God of our fathers, blessed art Thou!
 
-*Ode 8. Heirmos:* The dew-bearing furnace showed forth of old a figure of supernatural wonder; for the fire burned not the young children, manifesting Christ's seedless and divine childbirth from the Virgin. Therefore, hymning let us sing: Let all creation bless the Lord, and supremely exalt Him unto all ages!
+*Ode 8. Irmos:* The dew-bearing furnace showed forth of old a figure of supernatural wonder; for the fire burned not the young children, manifesting Christ's seedless and divine childbirth from the Virgin. Therefore, hymning let us sing: Let all creation bless the Lord, and supremely exalt Him unto all ages!
 
 *Troparion 1:* Thou wast crucified upon the Cross voluntarily, Who by Thy nod didst stretch out the heaven; and Thou wast fastened with nails, desiring to bring to naught the passionate lapse of Adam, the first-created. Therefore, hymning we sing: Let every creature bless the Lord, and supremely exalt Him unto all ages!
 
@@ -238,7 +238,7 @@ Coming by way of wrath, the enemy mercilessly desires to snatch away my humble s
 *Theotokion:*
 When the foolish council that embittered Thee thought to take Thee away from the earth, she who knew not man cried aloud of old, beholding Thee lifted up upon the Cross: I am become childless and am troubled, and in heart I suffer pain with maternal love! Together with her creation glorifies Thee, the Deliverer of all, O Jesus, unto all ages.
 
-*Other Heirmos:* In the furnace the children of Israel, as in a crucible, shone purer than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; praise and supremely exalt Him unto all ages!
+*Other Irmos:* In the furnace the children of Israel, as in a crucible, shone purer than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; praise and supremely exalt Him unto all ages!
 
 *Troparion 1:* Enlighten the eyes of my heart, O Pure One, who art the door of light, dispersing the cloud of passions and the deep darkness, that I may sing: Praise the Lord, all ye works of the Lord, and supremely exalt Him unto all ages! (Twice)
 
@@ -248,7 +248,7 @@ When the foolish council that embittered Thee thought to take Thee away from the
 
 *Then we sing the Canticle of the Theotokos: My soul doth magnify the Lord [Luke 1:46-55]: And prostrations.*
 
-*Ode 9. Heirmos:* Ineffable is the Virgin's mystery: for she hath been shown forth as heaven, the Cherubic Throne, and the light-bearing bridal chamber of Christ God the Almighty. Her do we piously magnify as Theotokos.
+*Ode 9. Irmos:* Ineffable is the Virgin's mystery: for she hath been shown forth as heaven, the Cherubic Throne, and the light-bearing bridal chamber of Christ God the Almighty. Her do we piously magnify as Theotokos.
 
 *Troparion 1:* When of old the wise thief beheld Thee, O Savior, hung upon the tree, Who didst suspend the earth upon the measureless waters, he faithfully cried unto Thee: Remember me! With whom we piously glorify Thy sufferings.
 

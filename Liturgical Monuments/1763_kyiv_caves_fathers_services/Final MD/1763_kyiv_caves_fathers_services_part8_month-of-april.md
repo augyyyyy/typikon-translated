@@ -28,7 +28,7 @@ As by disposition a true defender of the Orthodox traditions of the God-bearing 
 
 *Service to the Hierarch*
 
-*Canon to the Hierarch, Tone 1. Ode 1. Heirmos:*[^177]
+*Canon to the Hierarch, Tone 1. Ode 1. Irmos:*[^177]
 Thy victorious right hand has been divinely glorified in power, O Immortal One: for being almighty, it shattered adversaries, fashioning a new path through the deep for the Israelites.
 
 *Troparia:*
@@ -44,7 +44,7 @@ Far and wide did thy virtue shine forth, O father, seeing which many magnified t
 *Both now: Theotokion:*
 Be thou my guide, O Virgin Bride of God, leading me upon the path of salvation, and renewing my soul that is grown old with passions, O Mary, by thy compassions.
 
-*Ode 3. Heirmos:*[^178]
+*Ode 3. Irmos:*[^178]
 O Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein: gird me with power from on high, that I may cry aloud unto Thee: Holy art Thou, O animate temple of Thine ineffable glory, O Lover of mankind!
 
 *Troparia:*
@@ -68,7 +68,7 @@ Having labored with great zeal for Orthodoxy, thou didst multiply the glory of G
 *Glory, both now: Theotokion:*
 As thou didst bear the Lord of glory Who promised to deliver us from inglorious standing: vouchsafe us to be partakers of the glory of the saints, and glorify them that honor thy childbirth, O pure one.
 
-*Ode 4. Heirmos:*[^180]
+*Ode 4. Irmos:*[^180]
 Beholding with foresighted eyes thee as a mountain overshadowed by the grace of God, Habakkuk proclaimed that the Holy One of Israel should come forth from thee, for our salvation and renewal.
 
 *Troparia:*
@@ -86,7 +86,7 @@ Reclaim me who live lawlessly, and the perverted *Service to the Hierarch*
 
 ...passion-storms in me humble, O Mother of God, that being freed from them through thee, I may turn back: for thou art the only salvation and renewal of us all.
 
-*Ode 5. Heirmos:*[^183]
+*Ode 5. Irmos:*[^183]
 O Christ Who didst enlighten the ends of the world with the radiance of Thy coming, and illuminated them with Thy Cross: enlighten with the light of Thy divine knowledge the hearts of them that sing of Thee in orthodox manner.
 
 *Troparia:*
@@ -102,7 +102,7 @@ Being a true son of the eastern ecumenical throne, thou didst not consent to aba
 *Both now: Theotokion:*
 O thou who didst crown the human race with blessing: vouchsafe unto us the blessing of the chosen, and grant unto them that in right faith praise thee to behold the glory of thy most sweet Son.
 
-*Ode 6. Heirmos:*[^187]
+*Ode 6. Irmos:*[^187]
 The lowest abyss has surrounded us, and there is none to deliver; we are accounted as sheep for the slaughter: save Thy people, O our God, for Thou art the strength of the weak and their restoration.
 
 *Troparia:*
@@ -123,7 +123,7 @@ Noetic beasts have surrounded us, gnashing their teeth and rejoicing at our ruin
 *Kontakion, Tone 5:*[^190]
 Emulating the zeal of the ancient fathers in the steadfast keeping of true dogmas, O firm-minded Niphont, thou didst not consent to concelebrate with Clement who arbitrarily usurped the throne of the metropolis; but submitting to the one chosen for it by all,[^191] thou didst serve with him in sacred splendor, and having ended thy life, didst find the unending Kingdom of Christ.
 
-*Ode 7. Heirmos:*[^192]
+*Ode 7. Irmos:*[^192]
 Thee, O Mother of God, we the faithful perceive as a noetic furnace: for as the Supremely Exalted One saved the three youths, so the Almighty One renewed the world in thy womb, the praised and supremely glorified God of our fathers.
 
 *Troparia:*
@@ -141,7 +141,7 @@ The human race which had righteously fallen from God's grace thou didst raise up
 
 *Service to the Hierarch*
 
-*Ode 8. Heirmos:*[^194]
+*Ode 8. Irmos:*[^194]
 In the furnace the Israelite youths, as in a smelter, shone purer than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; sing and supremely exalt Him unto all ages.
 
 *Troparia:*
@@ -157,7 +157,7 @@ Like a fledgling the swallow's nest built on the hill of the Caves by the appoin
 *Both now: Theotokion:*
 A fledgling am I born in thy sheepfold, O my Lady, yet I have fallen down, ensnared by demonic assaults; yet I pray thee, bring me again into it: that where my beginning was, there also I may receive a good end, and with the holy fathers supremely exalt thy Son unto ages.
 
-*Ode 9. Heirmos:*[^197]
+*Ode 9. Irmos:*[^197]
 The unburnt bush showed forth an image of thy pure childbirth: and now we pray thee to extinguish the furnace of temptations against us, that we may unceasingly magnify thee, O Mother of God.
 
 *Troparia:*
@@ -207,26 +207,26 @@ The adornment of hierarchs and glory of fathers, the wellspring of wonders and s
 [^174]: Feast of our Father among the Saints Niphont, Bishop of Novgorod, commemorated on April 8 (O.S.). Also commemorated on the Synaxis of the Near Caves (September 28) and the Synaxis of the Novgorod Hierarchs (February 10).
 [^175]: Podoben model incipit: Slavonic 'Ꙗ҆́кѡ до́блѧ' (Tone 4), canonical Byzantine Greek 'Ὡς γενναῖον ἐν μάρτυσιν'.
 [^176]: Paterikon Discourse 14 recounts that three days before his death in the Kyiv Caves, St. Niphont had a marvelous vision of St. Theodosius of the Caves, who appeared to him holding a scroll and welcoming him into the heavenly habitations.
-[^177]: Heirmos of Ode 1 (Canon to St. Niphont): Exodus 15:6, 15:1–19 (The Song of Moses at the Red Sea).
-[^178]: Heirmos of Ode 3 (Canon to St. Niphont): 1 Samuel 2:1–10 (1 Kings 2:1–10 LXX; Song of Hannah) and Habakkuk 3:3.
+[^177]: Irmos of Ode 1 (Canon to St. Niphont): Exodus 15:6, 15:1–19 (The Song of Moses at the Red Sea).
+[^178]: Irmos of Ode 3 (Canon to St. Niphont): 1 Samuel 2:1–10 (1 Kings 2:1–10 LXX; Song of Hannah) and Habakkuk 3:3.
 [^179]: Sessional Hymn to St. Niphont, Tone 4.
-[^180]: Heirmos of Ode 4 (Canon to St. Niphont): Habakkuk 3:3, 3:1–19 (The Prayer of Habakkuk).
+[^180]: Irmos of Ode 4 (Canon to St. Niphont): Habakkuk 3:3, 3:1–19 (The Prayer of Habakkuk).
 [^181]: St. Niphont repeatedly reconciled warring Rus' princes (including the princes of Kyiv, Chernihiv, and Novgorod in 1135 and 1141), preventing bloodshed and defending civil peace.
 [^182]: Psalm 118:46 (Psalm 119:46 LXX). St. Niphont courageously rebuked Prince Svyatoslav Olgovich of Novgorod when the prince sought to contract an uncanonical marriage, refusing to crown him or allow his clergy to perform the ceremony.
-[^183]: Heirmos of Ode 5 (Canon to St. Niphont): Isaiah 26:9.
+[^183]: Irmos of Ode 5 (Canon to St. Niphont): Isaiah 26:9.
 [^184]: St. Theodore the Studite (759–826), renowned champion of ecclesiastical independence and defender of the sacred canons against imperial and uncanonical ecclesiastical usurpations.
 [^185]: In 1147, Grand Prince Izyaslav Mstislavich convened a council of Rus' bishops in Kyiv to elevate Clement Smolyatich as Metropolitan of Kyiv without the confirmation or blessing of the Patriarch of Constantinople. St. Niphont firmly refused to participate or recognize Clement, defending the canonical order and unity of the Church.
 [^186]: To bypass the requirement of patriarchal consecration, Onuphrius, Bishop of Chernihiv, proposed consecrating Clement Smolyatich using the relic of the head of St. Clement of Rome, preserved in Kyiv. St. Niphont protested that this was entirely uncanonical and contrary to apostolic tradition.
-[^187]: Heirmos of Ode 6 (Canon to St. Niphont): Jonah 2:1–10; Psalm 43:23 (Psalm 44:22 LXX).
+[^187]: Irmos of Ode 6 (Canon to St. Niphont): Jonah 2:1–10; Psalm 43:23 (Psalm 44:22 LXX).
 [^188]: Prince Izyaslav detained St. Niphont in Kyiv and confined him to the Kyiv Caves Monastery, forbidding him to return to his see in Novgorod until Prince Yuri Dolgoruky took Kyiv.
 [^189]: Matthew 5:10.
 [^190]: Kontakion to St. Niphont, Tone 5.
 [^191]: Reference to Constantine I, consecrated Metropolitan of Kyiv by the Patriarch of Constantinople in 1156, whom St. Niphont was traveling to meet when he fell ill and reposed in the Kyiv Caves.
-[^192]: Heirmos of Ode 7 (Canon to St. Niphont): Daniel 3:26–56 (The Three Holy Children in the Furnace).
+[^192]: Irmos of Ode 7 (Canon to St. Niphont): Daniel 3:26–56 (The Three Holy Children in the Furnace).
 [^193]: Prince Yuri Vladimirovich Dolgoruky, Grand Prince of Kyiv (1149–1151, 1155–1157), who drove out Prince Izyaslav Mstislavich and restored St. Niphont with great honor to the see of Novgorod.
-[^194]: Heirmos of Ode 8 (Canon to St. Niphont): Daniel 3:57–88 (The Song of the Three Holy Children).
+[^194]: Irmos of Ode 8 (Canon to St. Niphont): Daniel 3:57–88 (The Song of the Three Holy Children).
 [^195]: Patriarch Michael II Kourkouas (or his successor Nicholas IV Mouzalon) sent an encyclical to Rus' praising Bishop Niphont's unbending fortitude, likening him to the ancient holy fathers.
 [^196]: An allegorical allusion to the Great Church of the Kyiv Caves Monastery, revealed by the Mother of God (the mystical Dove) to St. Anthony and St. Theodosius.
-[^197]: Heirmos of Ode 9 (Canon to St. Niphont): Exodus 3:2 (The Burning Bush).
+[^197]: Irmos of Ode 9 (Canon to St. Niphont): Exodus 3:2 (The Burning Bush).
 [^198]: Isaiah 8:18; Hebrews 2:13; Paterikon Discourse 14.
 [^199]: Woodcut engraving of Saint Simon, Bishop of Vladimir and Suzdal (*С: Сїмо́нъ Епⷭ҇кпъ Владимирескій и Сꙋждалскій*), principal author of the Kyiv-Pechersk Paterikon (Discourses 1–13, his Epistle to St. Polycarp). Tonsured at the Kyiv Caves, he was appointed igumen of the Nativity Monastery in Vladimir and in 1214 was consecrated the first Bishop of Vladimir and Suzdal. Despite his exalted episcopal rank, he maintained fervent devotion to the Kyiv Caves, declaring in his famous epistle: "I would rather be swept out as dung in the house of the Mother of God, and be trodden upon by men, or be one of the poor before the gates of that holy Great Church of the Caves, than possess this fleeting glory." He reposed in 1226; his holy relics rest in the Near Caves of the Lavra.

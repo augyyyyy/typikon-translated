@@ -1,7 +1,7 @@
 === LEAF p141 === (Fol. 70r)
 ...unwedded: truly reigning together with thee and with Thy only-begotten Son Who shone forth from thy womb, singing of Christ unto the ages.[^880]
 
-*Canon of the Martyr. Ode 8. Heirmos:*
+*Canon of the Martyr. Ode 8. Irmos:*
 Him Who is the Heavenly King, Whom the angelic hosts hymn: praise and highly exalt Him unto all ages![^881]
 
 *Troparion:*
@@ -16,7 +16,7 @@ The rivers of thy wonders poured forth, and showed thee to be an abyss of healin
 *Theotokion:*
 Thy grace, O Virgin, hath truly been pre-eminently glorified in signs upon the earth: for marvelous is the wonder of thy childbirth.[^885]
 
-*Canon of the Feast. Ode 9. Heirmos:*
+*Canon of the Feast. Ode 9. Irmos:*
 Thee who ineffably didst give flesh from virginal loins unto God Who shone forth before the sun as a luminary, and came in the flesh unto us: O blessed, all-pure one, thee, O Mother of God, do we magnify.[^886]
 
 *Troparion:*
@@ -25,7 +25,7 @@ He Who poured forth water from the rock for an intractable people, grants unto t
 *Troparion:*
 The remover of the ancient unjust condemnation and restoration of the foremother; who art the cause of our race's reconciliation unto God, the bridge unto the Creator: thee, O Mother of God, do we magnify.[^888]
 
-*Canon of the Venerable Mother. Ode 9. Heirmos:*
+*Canon of the Venerable Mother. Ode 9. Irmos:*
 Let every earthborn mortal leap for joy, enlightened in spirit; and let the nature of immaterial minds celebrate, honoring the sacred festival of the Mother of God, and let it cry: Rejoice, O all-blessed Birthgiver of God, pure Ever-Virgin![^889]
 
 *Troparion:*
@@ -46,7 +46,7 @@ Loosing of hardships, deliverance from passions, and correction of life, do thou
 *Theotokion:*
 Save me, O pure one, who didst bear the Savior and the All-Compassionate; have compassion on thy servant and direct me unto the paths of repentance; drive far away the temptations of the evil one from my midst, and deliver me from his ensnarement, O Mother of God, helper of the faithful.[^894]
 
-*Canon of the Martyr. Ode 9. Heirmos:*
+*Canon of the Martyr. Ode 9. Irmos:*
 Truly do we confess thee as the Mother of God, who are saved through thee, O pure Virgin, magnifying thee with the bodiless choirs.[^895]
 
 *Troparion:*
@@ -109,7 +109,7 @@ On the notable day of our feast, let us sound the trumpet on the spiritual pipe;
 *In the Same Month, on the Twelfth Day: Holy Hieromartyr Autonomus:*[^911]
 *On this day the Feast of the Nativity of the Most Holy Mother of God is given leave, and the entire service is of the Feast.*[^912]
 *In the evening, the usual Kathisma chanting. At "Lord, I have cried," Stichera of the Feast, on 6. Glory, both now, of the Feast. (If it be on Friday evening: Glory, of the Feast; Both now, the Dogmatic Theotokion of the current Tone.) The Prokeimenon of the day, without Entrance and without Old Testament readings. Then "Vouchsafe, O Lord," and the litany "Let us complete our evening prayer." At the Aposticha, Stichera, and Glory, both now, of the Feast. After "Our Father," Troparion of the Feast. Then litany, and dismissal. At Compline, the Kontakion of the Feast. At Midnight Office we chant according to custom, with the Kathisma, and the usual troparia, and not of the Feast. And we say the prayer: "Remember, O Lord, in hope..."*[^913]
-*At Matins: At "God is the Lord," the Troparion of the Feast, twice; Glory, both now, the same. After the Kathismata, Sessional Hymns of the Feast, and reading. Psalm 50. Canon of the Feast, the first with the Heirmos on 8, and the second with the Heirmos on 6. And we chant the Heirmoi of both canons twice. Katavasia: "Tracing the cross..." After Ode 3, Sessional Hymn of the Feast, twice. After Ode 6, Kontakion and Ikos of the Feast. At Ode 9, we do not chant the "More honorable," but we chant the refrains of the Feast. At the Katavasia gathering: "Thou art a mystical [paradise]..." and the other, "Through the eating of the tree..." with the refrains of the Feast. Exapostilarion of the Feast, twice. At the Praises, Stichera of the Feast on 4. Glory, both now, of the Feast. Great Doxology. After the Trisagion, Troparion of the Feast, once. And the litanies, and dismissal. And the exit into the narthex. And the First Hour. At the Hours, Troparion and Kontakion of the Feast.*[^914]
+*At Matins: At "God is the Lord," the Troparion of the Feast, twice; Glory, both now, the same. After the Kathismata, Sessional Hymns of the Feast, and reading. Psalm 50. Canon of the Feast, the first with the Irmos on 8, and the second with the Irmos on 6. And we chant the Irmoi of both canons twice. Katavasia: "Tracing the cross..." After Ode 3, Sessional Hymn of the Feast, twice. After Ode 6, Kontakion and Ikos of the Feast. At Ode 9, we do not chant the "More honorable," but we chant the refrains of the Feast. At the Katavasia gathering: "Thou art a mystical [paradise]..." and the other, "Through the eating of the tree..." with the refrains of the Feast. Exapostilarion of the Feast, twice. At the Praises, Stichera of the Feast on 4. Glory, both now, of the Feast. Great Doxology. After the Trisagion, Troparion of the Feast, once. And the litanies, and dismissal. And the exit into the narthex. And the First Hour. At the Hours, Troparion and Kontakion of the Feast.*[^914]
 *At the Liturgy:*
 *The Beatitudes of both canons, Ode 4, on 8. After the Entrance, Troparion of the Feast. Glory, both now, Kontakion of the Feast. Prokeimenon, Alleluia, and Communion Hymn of the Feast. Epistle and Gospel of the day and of the Feast.*[^915]
 *It is fitting to know: If the Apodosis of the Nativity of the Mother of God happen on a Sunday:*[^916]
@@ -118,7 +118,7 @@ On the notable day of our feast, let us sound the trumpet on the spiritual pipe;
 === LEAF p145 === (Fol. 72r)
 *Sunday Troparion. Glory, both now, of the Feast.*[^918]
 *At Great Vespers: After the usual Kathisma. At "Lord, I have cried," Sunday Stichera, 3; and Anatolian [Eastern], 1; and of the Feast, 6, which are sung on the Feast itself. Glory, of the Feast; Both now, the first Dogmatic Theotokion of the Tone. At the Litiya, Stichera, and Glory, both now, of the Feast. At the Aposticha, Sunday Stichera; Glory, both now, of the Feast. At the Blessing of the Loaves, Troparion: "Birthgiver of God and Virgin," twice; and of the Feast, once. And a reading from the Epistles of the Apostles.*[^919]
-*At Matins: At "God is the Lord," the Sunday Troparion, twice; Glory, both now, of the Feast. After the Kathismata, the Sunday Sessional Hymns with their Theotokia. And a reading from the Commentary Gospel, Sunday before the Exaltation. Then the Polyeleos [Amomos]. And the Hypakoe of the Tone. And a reading, Sunday in order. The Hymns of Ascent [Stepénna], and the Prokeimenon of the Tone. "Let every breath." The Sunday Gospel. "Having beheld the Resurrection of Christ." Psalm 50. The Sunday Sticheron. And the rest according to custom. Canon: Sunday with the Heirmos on 4; and of the Mother of God on 2; and of the Feast, both canons on 8. Katavasia: "Tracing the cross..." After Ode 3, Kontakion and Ikos of the Feast, and Sessional Hymn of the Feast, twice. After Ode 6, Sunday Kontakion and Ikos. And the Prologue [Synaxarion]. At Ode 9 we sing the "More honorable." Sunday Exapostilarion; Glory, both now, of the Feast. At the Praises, Sunday Stichera on 4; and of the Feast with the Doxasticon on 4, with the refrains of the Feast. Glory: the Gospel Sticheron; Both now: "Most blessed art thou." Great Doxology. After the Trisagion, the Sunday Troparion only. Litanies, and dismissal, and the Catechesis of St. Theodore the Studite, and the usual exit into the narthex. And the First Hour. And the final dismissal. At the Hours, the Sunday Troparion; Glory, of the Feast; Both now, the Theotokion of the Hours. After "Our Father," Kontakion of the Feast and the Sunday Kontakion, saying them alternately.*[^920]
+*At Matins: At "God is the Lord," the Sunday Troparion, twice; Glory, both now, of the Feast. After the Kathismata, the Sunday Sessional Hymns with their Theotokia. And a reading from the Commentary Gospel, Sunday before the Exaltation. Then the Polyeleos [Amomos]. And the Hypakoe of the Tone. And a reading, Sunday in order. The Hymns of Ascent [Stepénna], and the Prokeimenon of the Tone. "Let every breath." The Sunday Gospel. "Having beheld the Resurrection of Christ." Psalm 50. The Sunday Sticheron. And the rest according to custom. Canon: Sunday with the Irmos on 4; and of the Mother of God on 2; and of the Feast, both canons on 8. Katavasia: "Tracing the cross..." After Ode 3, Kontakion and Ikos of the Feast, and Sessional Hymn of the Feast, twice. After Ode 6, Sunday Kontakion and Ikos. And the Prologue [Synaxarion]. At Ode 9 we sing the "More honorable." Sunday Exapostilarion; Glory, both now, of the Feast. At the Praises, Sunday Stichera on 4; and of the Feast with the Doxasticon on 4, with the refrains of the Feast. Glory: the Gospel Sticheron; Both now: "Most blessed art thou." Great Doxology. After the Trisagion, the Sunday Troparion only. Litanies, and dismissal, and the Catechesis of St. Theodore the Studite, and the usual exit into the narthex. And the First Hour. And the final dismissal. At the Hours, the Sunday Troparion; Glory, of the Feast; Both now, the Theotokion of the Hours. After "Our Father," Kontakion of the Feast and the Sunday Kontakion, saying them alternately.*[^920]
 *At the Liturgy:*
 *The Beatitudes of the Tone on 6, and of the Feast, Ode 9 on 4. After the Entrance, the Sunday Troparion and of the Feast. Glory: the Sunday Kontakion; Both now: of the Feast. Prokeimenon, Epistle, Alleluia, and Gospel of the Sunday before the Exaltation, and the Sunday in course under one pericope. Then of the Mother of God. Communion Hymn: "Praise the Lord from the heavens." Another, of the Feast: "I will take the cup of salvation."*[^921]
 
@@ -213,9 +213,9 @@ Today the festal day of the dedication hath overtaken us, the faithful, commandi
 
 *Glory, both now: The same.*
 
-*Three Canons: of the Dedication with the Heirmos on 6; of the Forefeast on 4; and of the Saint on 4.*
+*Three Canons: of the Dedication with the Irmos on 6; of the Forefeast on 4; and of the Saint on 4.*
 *Canon of the Dedication, the composition of John the Monk, Tone 4:*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having traversed the watery deep of the Red Sea with dryshod feet of old, ancient Israel conquered the might of Amalek in the wilderness by Moses' hands stretched out in the form of a cross.[^946]
 
 *Troparion:*

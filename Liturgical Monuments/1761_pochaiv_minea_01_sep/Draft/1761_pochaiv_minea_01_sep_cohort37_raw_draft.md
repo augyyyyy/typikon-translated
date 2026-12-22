@@ -5,7 +5,7 @@
 
 Having in the last times given birth in the flesh unto Him Who was born of the unoriginate Father, beholding Thee hanging upon the Cross, O Christ, she cried out: Woe is me, O most beloved Jesus! How is it that Thou, Who art glorified as God by the Angels, art now willingly crucified by lawless men, O my Son? I hymn Thee, O longsuffering One![^2276]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Sitting in glory upon the throne of the Godhead, Jesus the most divine came on a swift cloud with an incorrupt palm, and saved those who cry: Glory to Thy power, O Christ![^2277]
 
@@ -21,7 +21,7 @@ Many times multiplied hast thou brought thy talent unto the Creator through thos
 
 As good, as chosen, and as beautiful did the maiden-virgins who suffered with Rhipsime love thee, O Virgin-Mother Mary; and they were brought after thee, rejoicing unto thy Son.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Send down Thy enlightenment upon us, O Lord, and loose us from the gloom of transgressions, O Good One, granting Thy peace.[^2278]
 
@@ -38,7 +38,7 @@ Having struggled as a martyr, thou wast crowned as a victor; and being anointed 
 Having perceived the fragrance of the myrrh of the Word Who shone forth from thee, O pure Virgin, by struggles of martyrdom the virgins pleased Him well, rejoicing.
 
 === LEAF p362 ===
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Prefiguring the three-day burial, the Prophet Jonah cried aloud, praying in the sea-monster: Deliver me from corruption, O Jesus, King of powers![^2279]
 
@@ -62,7 +62,7 @@ Today let all us faithful praise in hymns and chants the glorious hierarch as a 
 
 Let us praise in songs this great one among sufferers, the divine luminary of Armenia, the faithful shepherd and teacher, and with divine hymns let us crown his head; for he destroyed the darkness of idolatrous godlessness, and together with it put to death all demonic working. Therefore having endured labors with a firm mind and by grace, he now prays unto Christ, that we may be saved.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 Of old in Babylon the Abrahamic children trampled upon the furnace flame, calling out with hymns: Blessed art Thou, O God of our fathers![^2282]
 
@@ -79,7 +79,7 @@ A celebrant of sacred rites wast thou shown to be, and having before fervently o
 === LEAF p363 ===
 ...Adorned with crowns of martyrdom, the maidens were brought unto Christ Who shone forth from the Virgin, crying in hymnody: Blessed art Thou, O Christ![^2283]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 O almighty Redeemer of all, having descended into the midst of the flame, Thou didst bedew those who acted piously, and didst teach them to sing: Bless the Lord, all ye works, sing praise unto the Lord![^2284]
 
@@ -95,7 +95,7 @@ By the brightness of thy words thou didst enlighten and draw many from darkness 
 
 Neither fearing the multitude of torments, nor submitting unto carnal pleasures, Rhipsime confessed the Son, the Lord born of the Virgin, crying: Bless the Lord, all ye works of the Lord, sing praise unto the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Eve indeed, through the disease of disobedience, brought in the curse; but thou, O Virgin Birthgiver of God, through the burgeoning of childbearing, hast blossomed forth blessing unto the world: therefore we all magnify thee.[^2285]
 

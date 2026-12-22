@@ -1,4 +1,4 @@
-[^211]: Ode 3 Heirmos (*Утверди Господи на камени недвижимом* / *Utverdi Hospodi na kameni nedvizhimom*). Greek incipit: *Στερέωσον Κύριε, ἐπὶ τὴν ἄσειστον πέτραν*. Structured upon the biblical Canticle of Hannah (1 Kings 2:2 [LXX 1 Reg. 2:2 / 1 Sam. 2:2]: "There is none holy as the Lord, and none righteous as our God").
+[^211]: Ode 3 Irmos (*Утверди Господи на камени недвижимом* / *Utverdi Hospodi na kameni nedvizhimom*). Greek incipit: *Στερέωσον Κύριε, ἐπὶ τὴν ἄσειστον πέτραν*. Structured upon the biblical Canticle of Hannah (1 Kings 2:2 [LXX 1 Reg. 2:2 / 1 Sam. 2:2]: "There is none holy as the Lord, and none righteous as our God").
 
 [^212]: Sessional Hymn (Sedalen) Tone 4, Melodic model: *Гробъ твой* (*Hrob tvoy*, "Thy tomb, O Savior" / Greek: *Τὸν τάφον σου Σωτήρ*). The hymn pleads for deliverance from the goats on the left hand and placement with the sheep on the right hand at the Dread Judgment (Matt. 25:32–33).
 
@@ -6,13 +6,13 @@
 
 [^214]: Rubric for the patristic reading (*И чтенїе*) appointed after the Sessional hymns of Ode 3, drawn from the *Commentary Gospel* (*Учительное Евангелїе*) or the homilies of St. Ephrem the Syrian on the Dread Judgment and repentance.
 
-[^215]: Ode 4 Heirmos (*Услыша Пророкъ пришествїе твое Господи* / *Uslysha Prorok prishestviye tvoye Hospodi*). Greek incipit: *Ἀκήκοεν ὁ Προφήτης*. Structured upon the biblical Canticle of Habakkuk (Hab. 3:2 [LXX]: "O Lord, I heard Thy report, and was afraid: O Lord, I considered Thy works, and was amazed").
+[^215]: Ode 4 Irmos (*Услыша Пророкъ пришествїе твое Господи* / *Uslysha Prorok prishestviye tvoye Hospodi*). Greek incipit: *Ἀκήκοεν ὁ Προφήτης*. Structured upon the biblical Canticle of Habakkuk (Hab. 3:2 [LXX]: "O Lord, I heard Thy report, and was afraid: O Lord, I considered Thy works, and was amazed").
 
 [^216]: Triadikon of Ode 4: The marginal annotation *Зрѝ* ("Mark!") draws attention to the orthodox patristic formulation of the hypostatic properties: the Son begotten of the Father (*рожественнѣ, зане и рожденїе*), and the Holy Spirit proceeding from the Father (*происходнѣ, зане и схожденїе*), emphasizing the single monarchical source of the Godhead in the Father against the Western *Filioque* addition.
 
-[^217]: Ode 5 Heirmos (*Из нощи утреннюща человеколюбче* / *Iz noshchi utrennyushcha chelovyekolyubche*). Greek incipit: *Ἐκ νυκτὸς ὀρθρίζοντα φιλάνθρωπε*. Structured upon the biblical Canticle of Isaiah (Isa. 26:9: "From night until morning my spirit seeketh Thee, O God, for Thy light is upon the earth").
+[^217]: Ode 5 Irmos (*Из нощи утреннюща человеколюбче* / *Iz noshchi utrennyushcha chelovyekolyubche*). Greek incipit: *Ἐκ νυκτὸς ὀρθρίζοντα φιλάνθρωπε*. Structured upon the biblical Canticle of Isaiah (Isa. 26:9: "From night until morning my spirit seeketh Thee, O God, for Thy light is upon the earth").
 
-[^218]: Ode 6 Heirmos (*Возопихъ всѣмъ сердцемъ моимъ* / *Vozopikh vsim sertsem moyim*). Greek incipit: *Ἐβόησα ἐν ὅλῃ καρδίᾳ μου*. Structured upon the biblical Canticle of Jonah (Jonah 2:3, 7 [LXX]: "I cried by reason of mine affliction unto the Lord, and He heard me; out of the belly of hell cried I, and Thou heardest my voice").
+[^218]: Ode 6 Irmos (*Возопихъ всѣмъ сердцемъ моимъ* / *Vozopikh vsim sertsem moyim*). Greek incipit: *Ἐβόησα ἐν ὅλῃ καρδίᾳ μου*. Structured upon the biblical Canticle of Jonah (Jonah 2:3, 7 [LXX]: "I cried by reason of mine affliction unto the Lord, and He heard me; out of the belly of hell cried I, and Thou heardest my voice").
 
 [^219]: The Kontakion of Meatfare Sunday (*Егда прїидеши Боже на землю съ славою* / *Egda priydeshi Bozhe na zemlyu s slavoyu*), composed in Tone 1 by Saint Romanos the Melodist (fl. 6th c.), depicting the apocalyptic scene of the general resurrection, the river of fire, and the opening of the books of conscience (Dan. 7:9–10; Matt. 25:31–46).
 
@@ -40,6 +40,6 @@
 
 [^231]: Concluding theological synthesis of the Kyivan Synaxarion: The Kingdom of Heaven is defined as eternal co-dwelling (*сполмешканє*) and perpetual illumination with God, whereas hell is defined fundamentally as estrangement from God (*ѿ Бога ѿдаленєся*) and eternal remorse of conscience.
 
-[^232]: Ode 7 Heirmos (*Согрѣшихомъ, и беззаконовахомъ* / *Sohryeshikhom, i bezzakonovakhom*). Greek incipit: *Ἡμάρτομεν, ἠνομήσαμεν*. Structured upon the Prayer of the Three Holy Youths in the Babylonian furnace (Dan. 3:29–30, 52 [LXX]: "We have sinned, we have transgressed... blessed art Thou, O Lord God of our fathers").
+[^232]: Ode 7 Irmos (*Согрѣшихомъ, и беззаконовахомъ* / *Sohryeshikhom, i bezzakonovakhom*). Greek incipit: *Ἡμάρτομεν, ἠνομήσαμεν*. Structured upon the Prayer of the Three Holy Youths in the Babylonian furnace (Dan. 3:29–30, 52 [LXX]: "We have sinned, we have transgressed... blessed art Thou, O Lord God of our fathers").
 
 [^233]: Triadikon of Ode 7: Classical Cappadocian trinitarian hymn affirming one divine essence (*едино существомъ*), three Hypostases (*три в лицѣхъ*), and a single indivisible divine power, will, and operation (*едина сила, хотѣнїе, и дѣйство*).

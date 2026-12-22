@@ -13,7 +13,7 @@ When the ewe lamb who bore Thee saw Thee, the Lamb and Shepherd, upon the Tree, 
 
 *Canon, whose acrostic is: "Save me, O multitude of fair-victorious martyrs. The work of Joseph":*[^32]
 
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 
 Having passed through the water as dry land, and having escaped the Egyptian evil, the Israelite cried: Unto our Deliverer and God let us sing!
 
@@ -29,7 +29,7 @@ The godless proclaimed a god-hated decree; and in the midst of the tribunal, for
 
 I hymn thee, O Virgin, for thou alone, O all-hymned and all-pure one, didst give flesh unto God from thy precious blood, and in a manner transcending speech didst dreadfully give Him birth.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou art the establishment of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee!
 
@@ -60,7 +60,7 @@ Being a lover of sin, I beseech thee who didst bear the sinless God Who takes aw
 
 Beholding Thee, Who wast begotten of the unoriginate Father and in the end born in the flesh from her, hanging upon the Cross, O Christ, she cried weeping: "Woe is me, most beloved Jesus! How art Thou, Who art glorified as God by the Angels, now willingly crucified by lawless men, O Son? I hymn Thee, O Long-suffering One!"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I have heard, O Lord, the mystery of Thy dispensation, I understood Thy works, and I glorified Thy Godhead!
 
@@ -76,7 +76,7 @@ Having received life-bearing operation from the Life-originating Trinity, drive 
 
 Beset by temptations, I call upon thee, O all-undefiled Birthgiver of God, for help: have compassion and save me, O thou who didst bear the Savior Word.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Rising early, we cry unto Thee: Lord, save us; for Thou art our God, besides Thee we know none other!
 
@@ -93,7 +93,7 @@ Having dried up the depth of delusion by the streams of your blood, O blessed on
 
 Thy Son, O all-pure one, Who was born from thee as the Lover of mankind, appeared as the Deliverer of the human race.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 I will pour out my prayer unto the Lord, and unto Him will I declare mine afflictions; for my soul is filled with evils, and my life has drawn near unto Hades, and I pray like Jonah: Lead me up from corruption, O God!
 
@@ -113,7 +113,7 @@ The Prophet Habakkuk foresaw thee, O Birthgiver of God, as an overshadowing moun
 
 The honorable memory of the martyrs has arrived today, gladdening all things, of all-wise Terence and his company; let us therefore warmly gather together, that we may receive healings; for they received grace from God the Holy Spirit to heal the infirmities of our souls.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Hebrew youths in the furnace boldly trampled the flame, and changed the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages!
 
@@ -133,7 +133,7 @@ Having surrendered your members unto punishments, ye renounced the body for the 
 
 Having ineffably conceived Christ in Thy womb, O all-undefiled one, by the fruit of Thy womb thou dost set upright the forebears who corrupted below through the transgression of inappropriate sin.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Sevenfold did the Chaldean tyrant madly kindle the furnace for the pious; but having seen them saved by a greater power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
@@ -149,7 +149,7 @@ Bearing the word of life, the fair-victorious martyrs saved those who had been p
 
 Bring to life my deadened soul, raise up the fallen, heal the wounded, O all-undefiled one, by the spear which pierced the divine ribs of the Savior Who was incarnate from thy womb, Whom youths bless, priests hymn, and people supremely exalt unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Every ear was filled with dread at the ineffable condescension of God, that the Most High willingly came down even unto the flesh, having become man from the virgin womb; therefore we faithful magnify the most pure Birthgiver of God.
 
@@ -199,7 +199,7 @@ Thou didst abolish the idol-deception, O Antipas, and having trampled down the p
 
 *Canon, whose acrostic is: "I honor Antipas, radiant among martyrs. The work of Joseph":*[^34]
 
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 
 Traversing the Red Sea deep with unwetted feet, ancient Israel of old, by the cross-form hands of Moses, conquered Amalek's power in the wilderness.
 
@@ -215,7 +215,7 @@ Having put to death the carnal mind by many fastings, thou wast adorned with the
 
 With the splendors of thy light, O all-undefiled Maiden, enlighten my heart held fast in the night of passions and temptations, O thou who ineffably didst cause the Sun of righteousness to dawn upon all.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thy Church rejoices in Thee...
 
@@ -247,7 +247,7 @@ He was not separated from the Divine Nature when He became flesh in thy womb, bu
 
 Beholding suspended upon the Cross the One Who without pain sprouted forth from her, the undefiled Ewe Lamb of the Word, the incorrupt Virgin Mother, lamented in a manner befitting a mother and cried: "Woe is me, my Child! How dost Thou suffer willingly, wishing to deliver man from the passions of dishonor?"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her place, worthily crying: Glory to Thy power, O Lord!
 
@@ -266,7 +266,7 @@ After childbirth...
 === LEAF p58 === (Fol. 28v)
 ...even as before childbirth thou wast preserved, O incorrupt Virgin Mother; for thou didst bear the Creator of all, Who willingly took a human body from thee.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Thou, my Lord, hast come as a light into the world, a holy light turning from the gloom of ignorance those who hymn Thee in faith!
 
@@ -282,7 +282,7 @@ Thou didst surrender thy body to be devoured by fire, richly receiving from on h
 
 He Who is in the form of God, the transcendent God, took up His dwelling in thy womb, the Lord Who assumed my form, O all-undefiled one.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 "I will sacrifice unto Thee with a voice of praise, O Lord," the Church cries unto Thee, having been cleansed from demonic blood by the blood which out of mercy flowed from Thy ribs.
 
@@ -302,7 +302,7 @@ Holy Jesus, Who rests in the saints, took up His dwelling in thy womb, O Virgin;
 
 Thou wast a fellow-enthroned of the Apostles and the adornment of hierarchs, O blessed one; glorified through martyrdom, thou didst shine forth like the sun enlightening all, O sacred Antipas, and didst dissolve the deep night of godlessness; therefore we honor thee as a divine hieromartyr and granter of healings.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 In the Persian furnace, the Abrahamite youths, burned more by love of piety than by flame, cried out: Blessed art Thou in the temple of Thy glory, O Lord!
 
@@ -317,7 +317,7 @@ Through the working of the Spirit, O Antipas, thou dost calm the diverse passion
 
 Incarnate in truth from thy virginal blood, O Maiden, the Word co-unoriginate with the Father, setting upright our ruin: Blessed art thou among women, O all-undefiled Birthgiver of God!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Stretching out his hands, Daniel shut the lions' open jaws in the pit; and the youths, lovers of piety, girded with virtue, quenched the power of fire, crying: Bless the Lord, all ye works of the Lord!
 
@@ -333,7 +333,7 @@ Upon the rock of the divine commandments thou didst establish the steps of thy h
 
 As the Mother of the Creator of all, as the divine temple of the Almighty, as the untilled earth that sprouted forth the uncultivated ear of grain, O Virgin Mother, preserve the faithful who cry: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 The cornerstone uncut by hand was cut from thee, the unhewn mountain, O Virgin: Christ Who joined the separated natures; therefore rejoicing, we magnify thee, O Birthgiver of God!
 

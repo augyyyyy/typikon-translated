@@ -56,7 +56,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 
 *Canon from the Menaion, and the present triode by Lord Joseph.*  
 *And the biblical ode is chanted.*  
-*Ode 3, Tone 3. Heirmos: "The Affirmation" (Оу҆твержде́нїе):*[^598]  
+*Ode 3, Tone 3. Irmos: "The Affirmation" (Оу҆твержде́нїе):*[^598]  
 **"The Affirmation..."**
 
 *Troparia:*  
@@ -70,7 +70,7 @@ Having armed our thoughts with the fast, let us conquer the alien demonic hosts,
 *Theotokion:*  
 The Word, being incarnate, came forth from thee, O Most Pure One, correcting the fall of the forefathers in the loving-kindness of His compassions.
 
-*Another canon by Lord Theodore, Tone 8. Heirmos: "Establish us in Thee, O Lord" (Оу҆твердѝ на́съ въ тебѣ̀ Гдⷭ҇и):*[^599]  
+*Another canon by Lord Theodore, Tone 8. Irmos: "Establish us in Thee, O Lord" (Оу҆твердѝ на́съ въ тебѣ̀ Гдⷭ҇и):*[^599]  
 **"Establish us in Thee, O Lord..."**
 
 *Troparia:*  
@@ -88,10 +88,10 @@ Thy childbearing, O Pure One, is fearful; for God is He Who became man, being be
 *Troparion:*  
 The grace of the Cross, having shone forth in advance upon the world, summons us all unto Thy divine Sufferings, O Compassionate One; make us worthy faithfully to venerate them.
 
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who hymn Thee.
 
-*Ode 8. Heirmos: "Unto the unbearable fire" (Нестерпи́момꙋ ѻ҆гню̀):*[^600]  
+*Ode 8. Irmos: "Unto the unbearable fire" (Нестерпи́момꙋ ѻ҆гню̀):*[^600]  
 **"Unto the unbearable fire..."**
 
 *Troparia:*  
@@ -105,7 +105,7 @@ Sharpened by the fire of the fast, the godly youths truly quenched with divine d
 Divine Wisdom, having built for Herself a temple from thee, became incarnate by ineffable condescension, O Maiden unwedded; for thou alone from all generations hast been chosen, incorrupt one, to be the dwelling of the incorrupt Word.
 
 === LEAF p235 ===
-*Another canon [by Lord Theodore]. Heirmos: "In the bush unto Moses" (Въ кꙋпинѣ̀ Мѡѷсе́ю):*[^601]  
+*Another canon [by Lord Theodore]. Irmos: "In the bush unto Moses" (Въ кꙋпинѣ̀ Мѡѷсе́ю):*[^601]  
 **"In the bush unto Moses..."**
 
 *Troparia:*  
@@ -125,10 +125,10 @@ O pure Mother of God, heavenly door, saving gate, receive the supplication of al
 In Thy Cross, O Christ, priests boast, kings are strengthened, and every faithful one is enlightened; make me worthy to see it, and to venerate it, and to hymn it unto ages.
 
 *We praise, we bless, we worship the Lord, singing and exalting Him unto all ages.*  
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 Unto Him Who of old prefigured the wonder of the Virgin in the bush unto Moses on Mount Sinai, sing, bless, and exalt Him unto all ages.
 
-*Ode 9. Heirmos: "In the shadow of the law" (Въ зако́нѣ сѣ́ни):*[^602]  
+*Ode 9. Irmos: "In the shadow of the law" (Въ зако́нѣ сѣ́ни):*[^602]  
 **"In the shadow of the law..."**
 
 *Troparia:*  
@@ -141,7 +141,7 @@ Let us fast, O brethren, from defiled thoughts and evil deeds, let us cleanse ou
 *Theotokion:*  
 Wishing to clothe Himself in our poverty from thee, O Virgin, He Who is rich in nature, and Who is hymned by the heavenly ranks, became visible to us, the Invisible One, renewing the shattered image in His goodness.
 
-*Another canon [by Lord Theodore]. Heirmos: "Thee, the noetic ladder" (Тебѐ мы́сленнꙋю):*[^603]  
+*Another canon [by Lord Theodore]. Irmos: "Thee, the noetic ladder" (Тебѐ мы́сленнꙋю):*[^603]  
 **"Thee, the noetic ladder..."**
 
 *Troparia:*  
@@ -160,7 +160,7 @@ Thee, the bright cloud of the Spirit, from whom shone forth unto us the unapproa
 *Troparion:*  
 Thou art our light, holy wood, victory-bearing conquest, O Cross of Christ; do Thou make smooth our abstinence, and make us worthy to venerate Thee.
 
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 Thee, the noetic and living ladder, whereon our God was established, whereby we found an ascent unto heaven, with hymns, O Theotokos, do we magnify.
 
 *Exapostilarion of the Tone.*  
@@ -246,7 +246,7 @@ O good Theotokos Virgin, hope of the world, we bring thy sole and fearful interc
 === LEAF p240 ===
 *Canon from the Menaion, and the present triode by Lord Joseph.*  
 *And the biblical ode is chanted.*  
-*Ode 4, Tone 6. Heirmos: "Christ is my power" (Хрⷭ҇то́съ моѧ̀ си́ла):*[^615]  
+*Ode 4, Tone 6. Irmos: "Christ is my power" (Хрⷭ҇то́съ моѧ̀ си́ла):*[^615]  
 **"Christ is my power..."**
 
 *Troparia:*  
@@ -259,7 +259,7 @@ As divine coals ignited with immaterial fire, burn up the passionate matter of o
 *Theotokion:*  
 O unquenchable lampstand, all-bright bridal chamber, higher than the Seraphim, all-immaculate Cherubic chariot: free me from grievous sins and tribulations.
 
-*Another canon by Lord Theodore, the same Tone. Heirmos: "The prophet heard" (Оу҆слы́ша проро́къ):*[^616]  
+*Another canon by Lord Theodore, the same Tone. Irmos: "The prophet heard" (Оу҆слы́ша проро́къ):*[^616]  
 **"The prophet heard..."**
 
 *Troparia:*  
@@ -277,10 +277,10 @@ A Virgin bearing a Child and preserving purity, O Pure One, thou didst appear, h
 *Troparion:*  
 By your holy prayers, O apostles of the Lord, may we be accounted worthy to kiss with pure lips and eyes the life-creating Cross, set forth for those in the world and adored.
 
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 The prophet heard of Thy coming, O Lord, and was afraid, how Thou wouldst be born of a Virgin and appear unto men, and he said: I heard the report of Thee and was afraid; glory to Thy power, O Lord.
 
-*Ode 8. Heirmos: "From the flame unto the righteous" (И҆з̾ пла́мене преподо́бнымъ):*[^617]  
+*Ode 8. Irmos: "From the flame unto the righteous" (И҆з̾ пла́мене преподо́бнымъ):*[^617]  
 **"From the flame unto the righteous..."**
 
 *Troparia:*  

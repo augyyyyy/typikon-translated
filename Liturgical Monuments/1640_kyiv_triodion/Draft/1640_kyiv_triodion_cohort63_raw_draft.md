@@ -9,7 +9,7 @@ Having shone forth with virtues, holding them fixed toward heaven, thou didst le
 *Both now... Theotokion, Tone 4, Podoben: "Thou Who wast lifted up upon the Cross" (Подо́бенъ):*
 He Who sits upon the Cherubic throne and abides in the bosom of the Father, sits as upon His holy throne in thy womb, O Sovereign Lady, God in the flesh, Who hath thus reigned over all nations; and with understanding do we now sing unto Him, Whom do thou also, O pure one, entreat that thy servants may be saved!
 
-*Canon of the Triodion, Tone 5. Ode 4. Heirmos: "I have heard, O Lord" (Ꙋ҆слы́шахъ Гдⷭ҇и):*[^1682]
+*Canon of the Triodion, Tone 5. Ode 4. Irmos: "I have heard, O Lord" (Ꙋ҆слы́шахъ Гдⷭ҇и):*[^1682]
 *Troparion:* Thieves have plundered my divine works, and left me tormented with wounds!
 
 *Troparion:* My unstable thoughts have drawn me away from Thy commandments, O Savior, whence I am wounded with transgressions!
@@ -19,7 +19,7 @@ He Who sits upon the Cherubic throne and abides in the bosom of the Father, sits
 *Theotokion:*
 *Theotokion:* Divinely do we glorify thee, O Bride unwedded, and unto thy harbor do we, the faithful, flee!
 
-*Another Canon [to the Venerable One], Tone 8. Ode 4. Heirmos: "I have heard, O Lord" (Ꙋ҆слы́шахъ Гдⷭ҇и):*[^1683]
+*Another Canon [to the Venerable One], Tone 8. Ode 4. Irmos: "I have heard, O Lord" (Ꙋ҆слы́шахъ Гдⷭ҇и):*[^1683]
 *Troparion:* As a most sweet-smelling meadow and an animate paradise of virtues, thou hast made abstinence blossom forth, wherewith thou hast nourished all who honor thee!
 
 *Troparion:* Having truly acquired thee, O Father, as a teacher of instruction and a most gentle rule for monks, even as Moses and David, we call thee blessed!
@@ -33,7 +33,7 @@ He Who sits upon the Cherubic throne and abides in the bosom of the Father, sits
 
 *Katavasia: And the following:*[^1684]
 
-*Canon of the Triodion, Tone 5. Ode 5. Heirmos: "Rising at dawn out of the night" (Ѡ҆ но́щи ᲂу҆́треннююще):*[^1685]
+*Canon of the Triodion, Tone 5. Ode 5. Irmos: "Rising at dawn out of the night" (Ѡ҆ но́щи ᲂу҆́треннююще):*[^1685]
 *Troparion:* O Christ, do Thou visit the wounds of my soul, even as of old him who fell into the hands of thieves, and heal my sickness, I pray Thee!
 
 *Troparion:* Grievously have I grown weak through sinful wounds, O my Christ, and thence do I lie stripped naked of divine virtues; I pray Thee, save me!
@@ -43,7 +43,7 @@ He Who sits upon the Cherubic throne and abides in the bosom of the Father, sits
 *Theotokion:*
 *Theotokion:* Despise me not, wretched as I am, I pray Thee, O Master, who am grievously wounded in mind by thieves, but take pity on me through the prayers of her who gave Thee birth!
 
-*Another Canon [to the Venerable One], Tone 8. Ode 5. Heirmos: "Why hast Thou cast me off" (Въскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ):*[^1686]
+*Another Canon [to the Venerable One], Tone 8. Ode 5. Irmos: "Why hast Thou cast me off" (Въскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ):*[^1686]
 *Troparion:* Having quenched all passions with the dew of thy struggles, O blessed Father, thou wast abundantly kindled with the fire of love and faith, a lamp of abstinence and the enlightenment of dispassion, and thou didst become a son of the day!
 
 *Troparion:* By spiritual tillage thou hast brought forth the divine cluster of faith, and hast cast it into the wine-presses, and worked it by the labors of training; and with the spiritual chalice full of abstinence thou dost gladden the hearts of thy flock!
@@ -57,7 +57,7 @@ He Who sits upon the Cherubic throne and abides in the bosom of the Father, sits
 
 *Katavasia: "All things were amazed" (Ꙋ҆диви́шасѧ всѧ́чєскаѧ):*[^1687]
 
-*Canon of the Triodion, Tone 5. Ode 6. Heirmos: "The abyss hath encompassed me" (Ѡ҆бы́йде мѧ̀ бе́здна):*
+*Canon of the Triodion, Tone 5. Ode 6. Irmos: "The abyss hath encompassed me" (Ѡ҆бы́йде мѧ̀ бе́здна):*
 *Troparion:* In passions have I spent my divine life, O Master, and being grievously wounded in every way by sins, I have fled unto Thee; take pity on me, I pray!
 
 *Troparion:* Thieves through passions plundered my wealth, and having wounded my mind, left me as dead; but taking compassion, save me, O Lord!
@@ -67,7 +67,7 @@ He Who sits upon the Cherubic throne and abides in the bosom of the Father, sits
 *Theotokion:*
 *Theotokion:* As the Unburnt Bush, and the Mountain, and the Animate Ladder, and the Heavenly Gate, do we worthily glorify thee, O most glorious Mary, boast of the Orthodox!
 
-*Another Canon [to the Venerable One], Tone 8. Ode 6. Heirmos: "Cleanse me, O Savior" (Ѡ҆чи́сти мѧ̀ Сп҃се):*
+*Another Canon [to the Venerable One], Tone 8. Ode 6. Irmos: "Cleanse me, O Savior" (Ѡ҆чи́сти мѧ̀ Сп҃се):*
 *Troparion:* Thou hast received into thy soul the divine wealth of the Spirit: blameless prayer, purity, honor, continual vigilance, and the labors of abstinence, whereby thou wast recognized as a house of God!
 
 *Troparion:* Having passed beyond the baseness of material things below...
@@ -133,7 +133,7 @@ Thus, then, he completed the end of his visible life in the leadership of the mo
 *(fol. 617)*
 ...and within possessing the teaching of the contemplation of God. And having thus lived in all God-pleasing achievements, and having left behind many writings for the instruction of the faithful, he fell asleep in the Lord. By whose prayers, O God, have mercy on us and save us![^1705]
 
-*Canon of the Triodion, Tone 5. Ode 7. Heirmos: "The highly exalted" (Превозноси́мый):*[^1706]
+*Canon of the Triodion, Tone 5. Ode 7. Irmos: "The highly exalted" (Превозноси́мый):*[^1706]
 *Troparion:* Thieves fell upon me, and with wounds left me dead, as one without breath; therefore I pray Thee, O God, do Thou visit me!
 
 *Troparion:* Unstable thoughts have captured my mind, and having wounded me with passions, have left me dead through the multitude of transgressions; but do Thou heal me, O Savior!
@@ -143,7 +143,7 @@ Thus, then, he completed the end of his visible life in the leadership of the mo
 *Theotokion:*
 *Theotokion:* Thou Who wast incarnate of the Virgin hast saved me, pouring out upon my wounds the rich mercy of Thy compassions, O Christ; therefore do I glorify Thee!
 
-*Another Canon [to the Venerable One], Tone 8. Ode 7. Heirmos: "The children that went down from Judea" (Ѿ І҆ꙋде́а доше́дшїи):*[^1707]
+*Another Canon [to the Venerable One], Tone 8. Ode 7. Irmos: "The children that went down from Judea" (Ѿ І҆ꙋде́а доше́дшїи):*[^1707]
 *Troparion:* Upon the pasture of the heavenly Kingdom hast thou nourished thy flock, O Father, and with the staff of dogmas hast thou driven away the beasts of heresies, and sung: *Blessed art Thou, O God of our fathers!*
 
 *Troparion:* Thou hast entered into the bridal chamber on high of the Kingdom of Christ, clad in a garment worthy of Him Who called thee, wherein thou hast reclined, crying: *Blessed art Thou, O God of our fathers!*

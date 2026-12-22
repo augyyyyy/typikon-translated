@@ -123,8 +123,8 @@ The Lord said unto the Jews who came unto Him: I am the door; by Me if any man e
 Grace was poured out upon thy lips, venerable father, and thou becamest a shepherd of Christ's Church, teaching the rational sheep to believe in the consubstantial Trinity in one Godhead.[^603]
 
 *Canon.*[^604]
-*The Heirmos twice; and Troparia on 4.*
-*Tone 2. Ode 1. — Heirmos:*[^605]
+*The Irmos twice; and Troparia on 4.*
+*Tone 2. Ode 1. — Irmos:*[^605]
 Come, ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He brought out of Egyptian bondage, for He has been glorified.[^606]
 
 *Troparia of the Circumcision:*
@@ -133,7 +133,7 @@ The eightfold number of days, bearing the image of the future, is enlightened an
 Christ accepts circumcision on the eighth day of His nativity; and today He folds up the shadow, shining forth the light of the new grace.[^608]
 
 *Another Canon of the Hierarch Basil, on 8.*[^609]
-*Tone and Heirmos the same.*
+*Tone and Irmos the same.*
 It were fitting for thy voice to come, O Basil, unto those who desire to begin thy praises; but O father, receiving our supplication, bestow grace bountifully upon us.[^610]
 
 Thou didst walk the harsh path of the virtues, and didst attain unto the smooth and unopposed heavenly ascent, and becamest a pattern unto all, O Basil.[^611]
@@ -147,13 +147,13 @@ Having become an initiate of ineffable mysteries, O Basil, thou didst mystically
 *Theotokion:*
 Who can worthily tell of thy conception beyond word? For thou, O all-pure one, didst bear in the flesh God, Who has appeared unto us as Savior and Lord.[^615]
 
-*Katavasia: the First Choir sings the Heirmos:*
+*Katavasia: the First Choir sings the Irmos:*
 The Lord mighty in battle uncovered the bottom of the deep, and led His own across dry land; in it He covered their adversaries, for He has been glorified.[^616]
 
-*The Second Choir:* *Heirmos:*
+*The Second Choir:* *Irmos:*
 Israel traversed the surging storm of the sea, which immediately appeared as dry land; but the dark deep, a watery tomb, covered together the Egyptian captains, by the mighty strength of the Master's right hand.[^617]
 
-*Ode 3. — Heirmos:*
+*Ode 3. — Irmos:*
 Establish us in Thee, O Lord, Who by the Tree didst put sin to death; and plant Thy fear in the hearts of us who sing unto Thee.[^618]
 
 *Troparia of the Circumcision:*
@@ -188,7 +188,7 @@ Having learned the words of wisdom, and laid aside the letter of the law, thou d
 *Glory; Both now: Of the Circumcision: Tone 4. Podoben: "Thou hast appeared today..." (Ꙗ҆ви́лсѧ є҆сѝ дне́сь):*
 As being an abyss of love for mankind, Thou didst clothe Thyself, O Master, in the form of a servant, and wast circumcised in the flesh, granting unto all people Thy great mercy.[^630]
 
-*Ode 4. — Heirmos:*
+*Ode 4. — Irmos:*
 I have heard, O Lord, the report of Thy dispensation, and I glorified Thee, O only Lover of mankind.[^631]
 
 *Troparia of the Circumcision:*
@@ -214,7 +214,7 @@ I have heard, O Lord, Thy voice which Thou didst speak, the voice of one crying 
 *The Second Choir:*
 Purified by the fire of mystical vision, singing of the renewal of mankind, the prophet proclaims with a voice inspired by the Spirit, disclosing the incarnation of the ineffable Word, by Whom the dominions of the mighty were shattered.[^640]
 
-*Ode 5. — Heirmos:*
+*Ode 5. — Irmos:*
 O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for we know no other God besides Thee.[^641]
 
 *Troparia of the Circumcision:*
@@ -240,7 +240,7 @@ Jesus, the Prince of Life, comes to loose the condemnation of Adam the first-for
 *The Second Choir:*
 Washed clean by the purification of the Spirit from the dark and defiled poison of the enemy, we have attained unto a new, unerring path, leading unto inaccessible joy, accessible only unto those with whom God has been reconciled.[^650]
 
-*Ode 6. — Heirmos:*
+*Ode 6. — Irmos:*
 A great abyss of sins surrounds me, and imitating the prophet I cry unto Thee: Bring me up from corruption, O Lord.[^651]
 
 *Troparia of the Circumcision:*
@@ -272,7 +272,7 @@ Thou wast shown forth as an unshakable foundation of the Church, dispensing unto
 *Ikos:*
 A cup of chaste sobriety, the mouth of wisdom, and the pinnacle of teachings, Basil the Great mentally shines forth upon all; come therefore, let us stand in the house of God, fervently gazing, delighting in this saint's wonders, enlightened as by a ray of his life, refreshed by a pure spirit, imitating his faith, warmth, and humility, whereby he was shown to be a dwelling of the divine nature; unto whom crying aloud we sing: O heavenly-manifest Basil, venerable one.[^662]
 
-*Ode 7. — Heirmos:*
+*Ode 7. — Irmos:*
 When the golden image was worshiped on the plain of Dura, Thy three youths disregarded the godless com- mandment; but cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers.[^663]
 
 *Troparia of the Circumcision:*
@@ -300,7 +300,7 @@ The sounding of the dew-laden wind and the descent of the angel of God preserved
 *The Second Choir:*
 He who quenched the lofty flame of the furnace which bore the godly youths, and washed away all the intractable murky gloom of sin with the dew of the Spirit, has consumed the heads of the dragons in the stream.[^673]
 
-*Ode 8. — Heirmos:*
+*Ode 8. — Irmos:*
 Bless the Lord, ye works, as Lord, and supremely exalt Him unto all ages: God the Word, Who by ineffable wisdom composed all things, and brought them from non-existence into being.[^674]
 
 *Troparia of the Circumcision:*
@@ -329,10 +329,10 @@ Creation is acknowledged as truly free, and sons of light those who were formerl
 *At Ode 9, we do not sing More Honorable, but we sing the Refrains of the Circumcision:*
 Magnify, O my soul, the Lord Who according to the law was circumcised in the flesh.
 
-*Ode 9. — Heirmos:*
+*Ode 9. — Irmos:*
 Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the sun and came unto us in the flesh from a virginal womb, O blessed and all-pure Theotokos, we magnify.[^684]
 
-*Then the second choir sings the same Refrain and Heirmos, and the other three refrains we chant unto the Troparia:*
+*Then the second choir sings the same Refrain and Irmos, and the other three refrains we chant unto the Troparia:*
 Magnify, O my soul, Him Who on the eighth day received circumcision. (Twice)
 Today the Master is circumcised in the flesh as an infant, fulfilling the law.
 Today the Master was circumcised in the flesh, and was named Jesus.[^685]
@@ -363,13 +363,13 @@ Thou wast vouchsafed the seat of the Apostles, the company of the passion-bearer
 *Theotokion:*
 The only Lord, Who covers His upper chambers with waters, Who restrains the sea and dries up the depths, having received pure flesh from thee, hastens from Bethlehem to the Jordan to be baptized in the flesh.[^692]
 
-*Then both choirs, having come together, sing the first Refrain of the Circumcision, and the Heirmos:*
+*Then both choirs, having come together, sing the first Refrain of the Circumcision, and the Irmos:*
 Every tongue is at a loss to praise thee worthily, and even a mind beyond the world is bewildered to hymn thee, O Theotokos; yet, being good, accept our faith, for thou knowest our divine love, for thou art the protectress of Christians: thee we magnify.[^693]
 
 *Then the Refrain:*
 Magnify, O my soul, the Virgin all-pure Theotokos, more honorable than the heavenly hosts.
 
-*And the Heirmos:*
+*And the Irmos:*
 O the wonders of thy childbearing beyond understanding! O all-pure bride, blessed Mother, through whom having obtained all-perfect salvation, we worthily praise Him as Benefactor, bringing as a gift a hymn of thanksgiving.[^694]
 
 *Exapostilarion. — Podoben: By the Spirit in the sanctuary (Дх҃омъ во ст҃и́лищи):*
@@ -456,7 +456,7 @@ Magnify, O my soul, the Lord Who according to the law was circumcised in the fle
 *The Second Refrain of Saint Basil:*
 Magnify, O my soul, Basil the Great from Caesarea.
 
-*Heirmos:*
+*Irmos:*
 Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the sun and came unto us in the flesh from a virginal womb, O blessed and all-pure Theotokos, we magnify.[^717]
 
 *Communion Hymn:*
@@ -468,7 +468,7 @@ Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the 
 *If the Circumcision of the Lord and of Saint Basil the Great fall on a Sunday:*
 *At Great Vespers: At "Lord, I have cried", we chant 3 Resurrection stichera, and 3 of the Circumcision, and 4 of Basil. Glory: Of Basil:* O lover of wisdom... *Both now: Theotokion of the Tone of the week. Entrance. Prokeimenon. And 3 readings. At the Litiya: Sticheron of the temple, and of Saint Basil. Glory: Of Basil. Both now: Of the Circumcision. At the Aposticha, stichera of the Octoechos. Glory: Of Basil. Both now: Of the Circumcision. At the blessing of loaves, Troparion of Basil twice, and "Rejoice, O Virgin Theotokos" once.*
 
-*At Matins: At "God is the Lord": Resurrection troparion twice; Glory: Of Basil; Both now: Of the Circumcision. After the kathismata, Resurrection sessional hymns with their Theotokia. After the Polyeleos, Troparia:* The angelic host... *and the Hypakoe of the Tone, and all the Sessional Hymns of Basil, each once. Glory: Sessional Hymn after the Polyeleos; Both now: Of the Circumcision. Gradual hymns, and the Prokeimenon of the Tone:* Let every breath... *Resurrectional Gospel;* Having beheld the resurrection of Christ... *and Psalm 50. Resurrectional sticheron. Resurrectional canon with the Heirmos on 4, and of the Circumcision on 4, and of Basil on 6. Katavasia:* He uncovered the bottom of the deep... *and* He travels through the surging deep... *each choir its own Heirmos. After Ode 3, Kontakion of the Circumcision, and Sessional Hymn of Basil twice; Glory; Both now: Of the Circumcision. After Ode 6, Kontakion of Basil and the Ikos, and we read the Prologue. At Ode 9, we sing "More honorable..."; the Refrains of the Circumcision and of Basil we do not sing. Resurrectional Exapostilarion. Glory: Of Basil; Both now: Of the Circumcision. At the Praises, 4 Resurrection stichera, and 4 Prosomoia of Basil with his customary refrains. Glory: Gospel sticheron; Both now:* Most blessed art thou... *Great Doxology: Resurrection troparion. Litanies and Dismissal.*[^720]
+*At Matins: At "God is the Lord": Resurrection troparion twice; Glory: Of Basil; Both now: Of the Circumcision. After the kathismata, Resurrection sessional hymns with their Theotokia. After the Polyeleos, Troparia:* The angelic host... *and the Hypakoe of the Tone, and all the Sessional Hymns of Basil, each once. Glory: Sessional Hymn after the Polyeleos; Both now: Of the Circumcision. Gradual hymns, and the Prokeimenon of the Tone:* Let every breath... *Resurrectional Gospel;* Having beheld the resurrection of Christ... *and Psalm 50. Resurrectional sticheron. Resurrectional canon with the Irmos on 4, and of the Circumcision on 4, and of Basil on 6. Katavasia:* He uncovered the bottom of the deep... *and* He travels through the surging deep... *each choir its own Irmos. After Ode 3, Kontakion of the Circumcision, and Sessional Hymn of Basil twice; Glory; Both now: Of the Circumcision. After Ode 6, Kontakion of Basil and the Ikos, and we read the Prologue. At Ode 9, we sing "More honorable..."; the Refrains of the Circumcision and of Basil we do not sing. Resurrectional Exapostilarion. Glory: Of Basil; Both now: Of the Circumcision. At the Praises, 4 Resurrection stichera, and 4 Prosomoia of Basil with his customary refrains. Glory: Gospel sticheron; Both now:* Most blessed art thou... *Great Doxology: Resurrection troparion. Litanies and Dismissal.*[^720]
 
 *At the Divine Liturgy: After the Entrance, Troparion of the Resurrection, and of the Circumcision, and of Basil. Glory: Kontakion of Basil; Both now: Of the Circumcision. Prokeimenon of the Sunday before the Theophany (Enlightenment), Tone 6:* Save, O Lord, Thy people... *Verse:* Unto Thee, O Lord, will I cry... *And of Basil, Tone 1:* My mouth shall speak of wisdom... *Epistle of the Sunday before the Theophany: To Timothy, Pericope 298. Another Epistle: To the Colossians, Pericope 254. Alleluia, Tone 8, of the Sunday before the Theophany:* God be gracious unto us... *Verse:* O Shepherd of Israel... *Gospel of the Sunday before the Theophany: Of Mark, Pericope 1; and of the Circumcision, Pericope 6. Communion Hymn:* Praise the Lord... *Another:* In everlasting remembrance... *Liturgy of Basil the Great. Instead of "It is truly meet":* In thee all creation rejoices...[^721]
 
@@ -540,8 +540,8 @@ Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the 
 [^602]: Rubrics for the post-Gospel Psalm (Psalm 50 LXX / MT Psalm 51) and the Idiomelon Sticheron of St. Basil. Physical Leaf p189 = Printed Page 184.
 [^603]: Idiomelon Sticheron after Psalm 50 for St. Basil, Tone 6 (Psalm 44:3 LXX / MT Psalm 45:2). Physical Leaf p189 = Printed Page 184.
 [^604]: Opening of the Matins Canons for the Circumcision of Christ and St. Basil the Great. Physical Leaf p189 = Printed Page 184.
-[^605]: First Canon, of the Circumcision of the Lord, composed by St. Stephen the Sabaite (Tone 2). Ode 1, Heirmos. Physical Leaf p189 = Printed Page 184.
-[^606]: Text of Heirmos of Ode 1 of the Canon of the Circumcision, Tone 2 (Exodus 14:21–31; 15:1). Physical Leaf p189 = Printed Page 184.
+[^605]: First Canon, of the Circumcision of the Lord, composed by St. Stephen the Sabaite (Tone 2). Ode 1, Irmos. Physical Leaf p189 = Printed Page 184.
+[^606]: Text of Irmos of Ode 1 of the Canon of the Circumcision, Tone 2 (Exodus 14:21–31; 15:1). Physical Leaf p189 = Printed Page 184.
 [^607]: First Troparion of the Circumcision in Ode 1 (conclusion from leaf p189). Physical Leaf p190 = Printed Page 185.
 [^608]: Second Troparion of the Circumcision in Ode 1. Physical Leaf p190 = Printed Page 185.
 [^609]: Second Canon, of St. Basil the Great, composed by St. John of Damascus (Tone 2), appointed on 8. Physical Leaf p190 = Printed Page 185.
@@ -551,9 +551,9 @@ Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the 
 [^613]: Fourth Troparion of the Canon of St. Basil, Ode 1 (Ephesians 6:17; Romans 12:1). Physical Leaf p190 = Printed Page 185.
 [^614]: Fifth Troparion of the Canon of St. Basil, Ode 1. Physical Leaf p190 = Printed Page 185.
 [^615]: Theotokion of the Canon of St. Basil, Ode 1. Physical Leaf p190 = Printed Page 185.
-[^616]: Katavasia after Ode 1 of the Dual Canons: Heirmos of the First Canon of Theophany, Tone 2, composed by St. Cosmas of Maiuma (Exodus 14:21–30; 15:1–21; Psalm 23:8 LXX / MT Psalm 24:8). Physical Leaf p191 = Printed Page 186.
-[^617]: Katavasia after Ode 1: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus (Exodus 14:28). Physical Leaf p191 = Printed Page 186.
-[^618]: Heirmos of Ode 3 of the Canon of the Circumcision, Tone 2. Physical Leaf p191 = Printed Page 186.
+[^616]: Katavasia after Ode 1 of the Dual Canons: Irmos of the First Canon of Theophany, Tone 2, composed by St. Cosmas of Maiuma (Exodus 14:21–30; 15:1–21; Psalm 23:8 LXX / MT Psalm 24:8). Physical Leaf p191 = Printed Page 186.
+[^617]: Katavasia after Ode 1: Irmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus (Exodus 14:28). Physical Leaf p191 = Printed Page 186.
+[^618]: Irmos of Ode 3 of the Canon of the Circumcision, Tone 2. Physical Leaf p191 = Printed Page 186.
 [^619]: First Troparion of the Circumcision in Ode 3. Physical Leaf p191 = Printed Page 186.
 [^620]: Second Troparion of the Circumcision in Ode 3 (Galatians 4:4–5). Physical Leaf p191 = Printed Page 186.
 [^621]: First Troparion of the Canon of St. Basil, Ode 3. Physical Leaf p191 = Printed Page 186.
@@ -561,12 +561,12 @@ Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the 
 [^623]: Third Troparion of the Canon of St. Basil, Ode 3. Physical Leaf p191 = Printed Page 186.
 [^624]: Fourth Troparion of the Canon of St. Basil, Ode 3. Physical Leaf p192 = Printed Page 187.
 [^625]: Theotokion of the Canon of St. Basil, Ode 3. Physical Leaf p192 = Printed Page 187.
-[^626]: Katavasia after Ode 3: Heirmos of the First Canon of Theophany, Tone 2 (1 Kingdoms 2:10 LXX / MT 1 Samuel 2:10). Physical Leaf p192 = Printed Page 187.
-[^627]: Katavasia after Ode 3: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2 (Psalm 123:7 LXX / MT Psalm 124:7; Psalm 57:7 LXX / MT Psalm 58:6; Psalm 80:11 LXX / MT Psalm 81:10). Physical Leaf p192 = Printed Page 187.
+[^626]: Katavasia after Ode 3: Irmos of the First Canon of Theophany, Tone 2 (1 Kingdoms 2:10 LXX / MT 1 Samuel 2:10). Physical Leaf p192 = Printed Page 187.
+[^627]: Katavasia after Ode 3: Irmos of the Second (Iambic) Canon of Theophany, Tone 2 (Psalm 123:7 LXX / MT Psalm 124:7; Psalm 57:7 LXX / MT Psalm 58:6; Psalm 80:11 LXX / MT Psalm 81:10). Physical Leaf p192 = Printed Page 187.
 [^628]: Kontakion of the Circumcision of Christ, Tone 3; model melody (Podoben) "The Virgin today" (Дѣ́ва дне́сь), composed by St. Romanos the Melodist. Physical Leaf p192 = Printed Page 187.
 [^629]: Sessional Hymn after Ode 3 for St. Basil, Tone 8; model melody (Podoben) "The Wisdom and Word" (Премꙋ́дрости и҆ Сло́ва) (conclusion from leaf p192). Appointed to be sung twice ("в҃."). Physical Leaf p193 = Printed Page 188.
 [^630]: Sessional Hymn of the Circumcision after Ode 3 at "Glory; Both now", Tone 4; model melody (Podoben) "Thou hast appeared today" (Ꙗ҆ви́лсѧ є҆сѝ дне́сь). Physical Leaf p193 = Printed Page 188.
-[^631]: Heirmos of Ode 4 of the Canon of the Circumcision, Tone 2 (Habakkuk 3:2 LXX). Physical Leaf p193 = Printed Page 188.
+[^631]: Irmos of Ode 4 of the Canon of the Circumcision, Tone 2 (Habakkuk 3:2 LXX). Physical Leaf p193 = Printed Page 188.
 [^632]: First Troparion of the Circumcision in Ode 4. Physical Leaf p193 = Printed Page 188.
 [^633]: Second Troparion of the Circumcision in Ode 4. Physical Leaf p193 = Printed Page 188.
 [^634]: First Troparion of the Canon of St. Basil, Ode 4. Physical Leaf p193 = Printed Page 188.
@@ -574,9 +574,9 @@ Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the 
 [^636]: Third Troparion of the Canon of St. Basil, Ode 4. Physical Leaf p193 = Printed Page 188.
 [^637]: Fourth Troparion of the Canon of St. Basil, Ode 4. Physical Leaf p193 = Printed Page 188.
 [^638]: Theotokion of the Canon of St. Basil, Ode 4. Physical Leaf p194 = Printed Page 189.
-[^639]: Katavasia after Ode 4: Heirmos of the First Canon of Theophany, Tone 2 (Habakkuk 3:2 LXX; Psalm 28:3 LXX / MT Psalm 29:3; Matthew 3:3, 16–17; 1 Corinthians 1:24). Physical Leaf p194 = Printed Page 189.
-[^640]: Katavasia after Ode 4: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2 (Habakkuk 3:2–4; Isaiah 6:6–7). Physical Leaf p194 = Printed Page 189.
-[^641]: Heirmos of Ode 5 of the Canon of the Circumcision, Tone 2 (Isaiah 26:9, 13 LXX). Physical Leaf p194 = Printed Page 189.
+[^639]: Katavasia after Ode 4: Irmos of the First Canon of Theophany, Tone 2 (Habakkuk 3:2 LXX; Psalm 28:3 LXX / MT Psalm 29:3; Matthew 3:3, 16–17; 1 Corinthians 1:24). Physical Leaf p194 = Printed Page 189.
+[^640]: Katavasia after Ode 4: Irmos of the Second (Iambic) Canon of Theophany, Tone 2 (Habakkuk 3:2–4; Isaiah 6:6–7). Physical Leaf p194 = Printed Page 189.
+[^641]: Irmos of Ode 5 of the Canon of the Circumcision, Tone 2 (Isaiah 26:9, 13 LXX). Physical Leaf p194 = Printed Page 189.
 [^642]: First Troparion of the Circumcision in Ode 5. In the 1905 printed text, the rubric reads "не не сподо́билсѧ є҆сѝ ѡ҆дѣ́ѧтисѧ" with a typographical dittography ("не не"). Physical Leaf p194 = Printed Page 189.
 [^643]: Second Troparion of the Circumcision in Ode 5. Physical Leaf p194 = Printed Page 189.
 [^644]: First Troparion of the Canon of St. Basil, Ode 5. Physical Leaf p194 = Printed Page 189.
@@ -584,9 +584,9 @@ Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the 
 [^646]: Third Troparion of the Canon of St. Basil, Ode 5, referring to St. Basil's celebrated homilies on the Hexaemeron (Creation). Physical Leaf p195 = Printed Page 190.
 [^647]: Fourth Troparion of the Canon of St. Basil, Ode 5, contrasting Moses and Joseph with St. Basil as priest and liturgist distributing the divine Eucharist (Genesis 41:56). Physical Leaf p195 = Printed Page 190.
 [^648]: Theotokion of the Canon of St. Basil, Ode 5. Physical Leaf p195 = Printed Page 190.
-[^649]: Katavasia after Ode 5: Heirmos of the First Canon of Theophany, Tone 2 (Acts 3:15; Ephesians 2:14–16; Philippians 4:7). Physical Leaf p195 = Printed Page 190.
-[^650]: Katavasia after Ode 5: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2 (Ephesians 2:16; Romans 5:10). Physical Leaf p195 = Printed Page 190.
-[^651]: Heirmos of Ode 6 of the Canon of the Circumcision, Tone 2 (Jonah 2:3–7 LXX). Physical Leaf p196 = Printed Page 191.
+[^649]: Katavasia after Ode 5: Irmos of the First Canon of Theophany, Tone 2 (Acts 3:15; Ephesians 2:14–16; Philippians 4:7). Physical Leaf p195 = Printed Page 190.
+[^650]: Katavasia after Ode 5: Irmos of the Second (Iambic) Canon of Theophany, Tone 2 (Ephesians 2:16; Romans 5:10). Physical Leaf p195 = Printed Page 190.
+[^651]: Irmos of Ode 6 of the Canon of the Circumcision, Tone 2 (Jonah 2:3–7 LXX). Physical Leaf p196 = Printed Page 191.
 [^652]: First Troparion of the Circumcision in Ode 6 (Romans 10:4; Galatians 3:13). Physical Leaf p196 = Printed Page 191.
 [^653]: Second Troparion of the Circumcision in Ode 6. Physical Leaf p196 = Printed Page 191.
 [^654]: First Troparion of the Canon of St. Basil, Ode 6. Physical Leaf p196 = Printed Page 191.
@@ -594,11 +594,11 @@ Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the 
 [^656]: Third Troparion of the Canon of St. Basil, Ode 6. Physical Leaf p196 = Printed Page 191.
 [^657]: Fourth Troparion of the Canon of St. Basil, Ode 6. Physical Leaf p196 = Printed Page 191.
 [^658]: Theotokion of the Canon of St. Basil, Ode 6. Physical Leaf p196 = Printed Page 191.
-[^659]: Katavasia after Ode 6: Heirmos of the First Canon of Theophany, Tone 2 (Matthew 3:1–3; John 1:6–8, 23; 5:35). Physical Leaf p197 = Printed Page 192.
-[^660]: Katavasia after Ode 6: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2 (Psalm 44:2 LXX / MT Psalm 45:1; Matthew 3:17). Physical Leaf p197 = Printed Page 192.
+[^659]: Katavasia after Ode 6: Irmos of the First Canon of Theophany, Tone 2 (Matthew 3:1–3; John 1:6–8, 23; 5:35). Physical Leaf p197 = Printed Page 192.
+[^660]: Katavasia after Ode 6: Irmos of the Second (Iambic) Canon of Theophany, Tone 2 (Psalm 44:2 LXX / MT Psalm 45:1; Matthew 3:17). Physical Leaf p197 = Printed Page 192.
 [^661]: Kontakion of St. Basil the Great, Tone 4; model melody (Podoben) "Thou hast appeared today" (Ꙗ҆ви́лсѧ є҆сѝ дне́сь). Physical Leaf p197 = Printed Page 192.
 [^662]: Ikos of St. Basil the Great. Physical Leaf p197 = Printed Page 192.
-[^663]: Heirmos of Ode 7 of the Canon of the Circumcision, Tone 2 (Daniel 3:1–23 LXX) (conclusion from leaf p197). Physical Leaf p198 = Printed Page 193.
+[^663]: Irmos of Ode 7 of the Canon of the Circumcision, Tone 2 (Daniel 3:1–23 LXX) (conclusion from leaf p197). Physical Leaf p198 = Printed Page 193.
 [^664]: First Troparion of the Circumcision in Ode 7. Physical Leaf p198 = Printed Page 193.
 [^665]: Second Troparion of the Circumcision in Ode 7. Physical Leaf p198 = Printed Page 193.
 [^666]: First Troparion of the Canon of St. Basil, Ode 7. Physical Leaf p198 = Printed Page 193.
@@ -607,9 +607,9 @@ Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the 
 [^669]: Fourth Troparion of the Canon of St. Basil, Ode 7 (Job 29:12–16; Psalm 67:6 LXX / MT Psalm 68:5). Physical Leaf p198 = Printed Page 193.
 [^670]: Fifth Troparion of the Canon of St. Basil, Ode 7. Physical Leaf p199 = Printed Page 194.
 [^671]: Theotokion of the Canon of St. Basil, Ode 7 (Exodus 3:2). Physical Leaf p199 = Printed Page 194.
-[^672]: Katavasia after Ode 7: Heirmos of the First Canon of Theophany, Tone 2 (Daniel 3:49–50 LXX). Physical Leaf p199 = Printed Page 194.
-[^673]: Katavasia after Ode 7: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2 (Daniel 3:49–50; Psalm 73:13–14 LXX / MT Psalm 74:13–14). The 1905 print reads "мгрлꙋ̀" for "мглꙋ̀". Physical Leaf p199 = Printed Page 194.
-[^674]: Heirmos of Ode 8 of the Canon of the Circumcision, Tone 2 (Daniel 3:57 LXX). Physical Leaf p199 = Printed Page 194.
+[^672]: Katavasia after Ode 7: Irmos of the First Canon of Theophany, Tone 2 (Daniel 3:49–50 LXX). Physical Leaf p199 = Printed Page 194.
+[^673]: Katavasia after Ode 7: Irmos of the Second (Iambic) Canon of Theophany, Tone 2 (Daniel 3:49–50; Psalm 73:13–14 LXX / MT Psalm 74:13–14). The 1905 print reads "мгрлꙋ̀" for "мглꙋ̀". Physical Leaf p199 = Printed Page 194.
+[^674]: Irmos of Ode 8 of the Canon of the Circumcision, Tone 2 (Daniel 3:57 LXX). Physical Leaf p199 = Printed Page 194.
 [^675]: First Troparion of the Circumcision in Ode 8 (Luke 2:21). Physical Leaf p199 = Printed Page 194.
 [^676]: Second Troparion of the Circumcision in Ode 8. Physical Leaf p200 = Printed Page 195.
 [^677]: First Troparion of the Canon of St. Basil, Ode 8. Physical Leaf p200 = Printed Page 195.
@@ -617,9 +617,9 @@ Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the 
 [^679]: Third Troparion of the Canon of St. Basil, Ode 8. Physical Leaf p200 = Printed Page 195.
 [^680]: Fourth Troparion of the Canon of St. Basil, Ode 8. Physical Leaf p200 = Printed Page 195.
 [^681]: Theotokion of the Canon of St. Basil, Ode 8. Physical Leaf p200 = Printed Page 195.
-[^682]: Katavasia after Ode 8: Heirmos of the First Canon of Theophany, Tone 2 (Daniel 3:49–50). Physical Leaf p200 = Printed Page 195.
-[^683]: Katavasia after Ode 8: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus. Physical Leaf p201 = Printed Page 196.
-[^684]: Heirmos of Ode 9 of the Canon of the Circumcision, Tone 2, with the First Refrain of the feast. Physical Leaf p201 = Printed Page 196.
+[^682]: Katavasia after Ode 8: Irmos of the First Canon of Theophany, Tone 2 (Daniel 3:49–50). Physical Leaf p200 = Printed Page 195.
+[^683]: Katavasia after Ode 8: Irmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus. Physical Leaf p201 = Printed Page 196.
+[^684]: Irmos of Ode 9 of the Canon of the Circumcision, Tone 2, with the First Refrain of the feast. Physical Leaf p201 = Printed Page 196.
 [^685]: Additional Refrains appointed to be chanted with the Troparia of Ode 9 of the Circumcision. Physical Leaf p201 = Printed Page 196.
 [^686]: First Troparion of the Circumcision in Ode 9. Physical Leaf p201 = Printed Page 196.
 [^687]: Second Troparion of the Circumcision in Ode 9. In the 1905 printed text, the final words at the foot of page 196 ("съ си́ми же и҆ па́мѧт[ь ст҃и́телѧ вели]ча́емъ") are partially trimmed in the lower margin. Physical Leaf p201 = Printed Page 196.
@@ -628,11 +628,11 @@ Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the 
 [^690]: Second Troparion of the Canon of St. Basil in Ode 9, referring to the confrontation between St. Basil and the Emperor Valens / the prefect Modestus. Physical Leaf p202 = Printed Page 197.
 [^691]: Third Troparion of the Canon of St. Basil in Ode 9. Physical Leaf p202 = Printed Page 197.
 [^692]: Theotokion of the Canon of St. Basil in Ode 9 (Psalm 103:3 LXX / MT Psalm 104:3). Physical Leaf p202 = Printed Page 197.
-[^693]: Katavasia after Ode 9: Heirmos of the First Canon of Theophany, Tone 2, composed by St. Cosmas of Maiuma, with the First Refrain of the feast. Physical Leaf p203 = Printed Page 198.
-[^694]: Katavasia after Ode 9: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus, preceded by the Marian refrain. Physical Leaf p203 = Printed Page 198.
+[^693]: Katavasia after Ode 9: Irmos of the First Canon of Theophany, Tone 2, composed by St. Cosmas of Maiuma, with the First Refrain of the feast. Physical Leaf p203 = Printed Page 198.
+[^694]: Katavasia after Ode 9: Irmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus, preceded by the Marian refrain. Physical Leaf p203 = Printed Page 198.
 [^695]: Exapostilarion of St. Basil the Great, Tone 3; model melody (Podoben) "By the Spirit in the sanctuary" (Дх҃омъ во ст҃и́лищѣ). Appointed to be sung twice ("в҃."). Physical Leaf p203 = Printed Page 198.
 [^696]: Exapostilarion of the Circumcision at "Glory; Both now", Tone 3. Physical Leaf p203 = Printed Page 198.
-[^697]: First Sticheron at the Praises (Lauds), of the Circumcision, Tone 5; model melody (Podoben) "Rejoice, life-bearing Cross" (Ра́дꙋйсѧ, живодáвный Крéсте / Χαίροις ἀσκητικῶν). Appointed to be sung twice ("в҃.") to complete 6 stichera at the Praises. Physical Leaf p204 = Printed Page 199.
+[^697]: First Sticheron at the Praises (Praises), of the Circumcision, Tone 5; model melody (Podoben) "Rejoice, life-bearing Cross" (Ра́дꙋйсѧ, живодáвный Крéсте / Χαίροις ἀσκητικῶν). Appointed to be sung twice ("в҃.") to complete 6 stichera at the Praises. Physical Leaf p204 = Printed Page 199.
 [^698]: Second Sticheron at the Praises, of St. Basil the Great, Tone 5; model melody (Podoben) "Rejoice". Physical Leaf p204 = Printed Page 199.
 [^699]: Third Sticheron at the Praises, of St. Basil the Great, Tone 5; model melody (Podoben) "Rejoice". Physical Leaf p204 = Printed Page 199.
 [^700]: Fourth Sticheron at the Praises, of St. Basil the Great, Tone 5; model melody (Podoben) "Rejoice" (conclusion from leaf p204). Physical Leaves p204–p205 = Printed Pages 199–200.
@@ -652,8 +652,8 @@ Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the 
 [^714]: Gospel of the Circumcision: Luke 2:20–21, 40–52 (Pericope 6) (conclusion from leaf p207). Physical Leaves p207–p208 = Printed Pages 202–203.
 [^715]: Gospel of St. Basil the Great: Luke 6:17–23 (Pericope 24) (conclusion from leaf p208). Physical Leaves p208–p209 = Printed Pages 203–204.
 [^716]: Megalynarion (Zadostoinik) at the Liturgy of St. Basil: "In thee all creation rejoices" (composed by St. John of Damascus), replacing "It is truly meet". Physical Leaf p209 = Printed Page 204.
-[^717]: Alternative Megalynarion (Zadostoinik) appointed for the feast: the First Refrain of the Circumcision and the Refrain of St. Basil, followed by the Heirmos of Ode 9 of the Circumcision ("Thee Who ineffably didst incarnate God the Luminary"). Physical Leaf p209 = Printed Page 204.
+[^717]: Alternative Megalynarion (Zadostoinik) appointed for the feast: the First Refrain of the Circumcision and the Refrain of St. Basil, followed by the Irmos of Ode 9 of the Circumcision ("Thee Who ineffably didst incarnate God the Luminary"). Physical Leaf p209 = Printed Page 204.
 [^718]: Communion Hymn (Communion Hymn) of the Circumcision (Psalm 148:1 LXX / MT Psalm 148:1). Physical Leaf p210 = Printed Page 205.
 [^719]: Communion Hymn (Communion Hymn) of St. Basil the Great (Psalm 111:6 LXX / MT Psalm 112:6). Physical Leaf p210 = Printed Page 205.
-[^720]: Typikon rubrics governing the liturgical order when the feast of the Circumcision and St. Basil the Great falls on a Sunday. The rubric notes that in the second canon, the Heirmos incipit is printed with a typographical error ("Ше́ствꙋетъ мꙋ́рдꙋю..." for "Ше́ствꙋетъ бꙋ́рнꙋю..." / "мꙋ́тнꙋю..."). Physical Leaf p210 = Printed Page 205.
+[^720]: Typikon rubrics governing the liturgical order when the feast of the Circumcision and St. Basil the Great falls on a Sunday. The rubric notes that in the second canon, the Irmos incipit is printed with a typographical error ("Ше́ствꙋетъ мꙋ́рдꙋю..." for "Ше́ствꙋетъ бꙋ́рнꙋю..." / "мꙋ́тнꙋю..."). Physical Leaf p210 = Printed Page 205.
 [^721]: Typikon rubrics governing the lections and liturgical order at the Divine Liturgy when the Circumcision of the Lord and the memory of Saint Basil the Great fall on a Sunday (coinciding with the Sunday before the Theophany): Prokeimenon of the Sunday before Theophany (Psalm 27:9, 1 LXX / MT Psalm 28:9, 1) and of Saint Basil (Psalm 48:4 LXX / MT Psalm 49:3); Epistle of the Sunday before Theophany (2 Timothy 4:5–8, Pericope 298) and of the Circumcision (Colossians 2:8–12, Pericope 254); Alleluia of the Sunday before Theophany (Psalm 66:2 LXX / MT Psalm 67:1; Psalm 79:2 LXX / MT Psalm 80:1); Gospel of the Sunday before Theophany (Mark 1:1–8, Pericope 1) and of the Circumcision (Luke 2:20–21, 40–52, Pericope 6); Communion Hymn of Sunday (Psalm 148:1 LXX) and of Saint Basil (Psalm 111:6 LXX / MT Psalm 112:6); Liturgy of Saint Basil the Great with the Megalynarion (Zadostoinik) "In thee all creation rejoices". Physical Leaf p211 = Printed Page 206.

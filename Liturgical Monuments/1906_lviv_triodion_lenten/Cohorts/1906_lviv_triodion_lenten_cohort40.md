@@ -14,7 +14,7 @@ The wonder of thy childbearing amazes me, O All-immaculate one: how dost thou co
 *Glory to Thee, our God, glory to Thee.*  
 For our sake, each of Thy members underwent suffering: Thy head, blows; Thy cheeks, buffeting; Thy hands, nailing; and Thy ribs, the spear; and above all, the Cross; but glory to Thine ineffable compassion, O our Savior!
 
-*Heirmos:*  
+*Irmos:*  
 Ineffable is the Childbearing of a seedless conception, the incorrupt fruit of a husbandless Mother; for the birth of God renews nature; therefore, all generations, as the Bride of God and Mother, we orthodoxly magnify thee.
 
 *Exaposteilarion of the Tone.*
@@ -248,13 +248,13 @@ When Simeon was about to depart from this present deceitful age, Thou wast given
 
 *And again the Kontakion: "To thee, the Champion Leader." Then we read the rest of the Homily of the Akathist.*
 
-*Psalm 50. And the Canons: of the Saint of the monastery or temple with the heirmos to 6, and of the Most Holy Theotokos to 6.*
+*Psalm 50. And the Canons: of the Saint of the monastery or temple with the irmos to 6, and of the Most Holy Theotokos to 6.*
 
 *The composition of Lord Joseph, the acrostic whereof is: Receptacle of joy, to thee alone it is fitting to rejoice. Joseph.*[^1140]
 
-*(If it be a temple of the Theotokos, we sing the canon of the feast of the Theotokos with the heirmos to 12. Heirmoi twice; Troparia to 10.)*
+*(If it be a temple of the Theotokos, we sing the canon of the feast of the Theotokos with the irmos to 12. Irmoi twice; Troparia to 10.)*
 
-*Ode 1, Tone 4. Heirmos:*  
+*Ode 1, Tone 4. Irmos:*  
 *I shall open my mouth, and it shall be filled with the Spirit, and I shall pour out a word to the Queen Mother, and I shall be seen radiantly celebrating, and rejoicing I shall sing her wonders.*
 
 *Troparia:*  
@@ -269,7 +269,7 @@ When Simeon was about to depart from this present deceitful age, Thou wast given
 *Katavasia:*  
 *I shall open my mouth, and it shall be filled with the Spirit, and I shall pour out a word to the Queen Mother, and I shall be seen radiantly celebrating, and rejoicing I shall sing her wonders.*
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 *Establish thy singers, O Theotokos, living and ungrudging Fountain, who form a spiritual choir, in thy divine glory, vouchsafing them crowns of glory.*
 
 *Troparia:*  

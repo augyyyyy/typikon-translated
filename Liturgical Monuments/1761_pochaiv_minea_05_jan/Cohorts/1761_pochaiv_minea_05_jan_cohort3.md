@@ -9,7 +9,7 @@
 *Mark:*  
 *We celebrate a vigil. At Small Vespers, the resurrection stichera as usual. At the Aposticha, one resurrection sticheron of the Tone. Then the aposticha stichera of Basil from Great Vespers, Tone 1, idiomela, with their refrains. Glory, Tone 6: Grace was poured out: Both now: The all-good God was not ashamed: After Our Father, the resurrection troparion; Glory, of the Saint; Both now, of the Feast. And dismissal.*  
 *At Great Vespers: At "Lord, I have cried," we sing 3 resurrection stichera, and 3 of the Feast, and 4 of the Saint. Glory, of the Saint: Lover of wisdom; Both now, Dogmatikon Theotokion of the Tone (Tone 1). Entrance. Prokeimenon. And the 3 readings. At the Litiya, the sticheron of the temple; and of Saint Basil. Glory, of the Saint; Both now, of the Feast. At the Aposticha, stichera of the Octoechos; Glory, of the Saint; Both now, of the Feast. At the blessing of loaves, the troparion of the Saint twice, and Rejoice, O Virgin Birthgiver of God once; and reading from the Apostolic Epistles.*  
-*At Matins: At "God is the Lord," the resurrection troparion twice; Glory, of the Saint; Both now, of the Feast. After the kathismata, the resurrection sessional hymns with their theotokia; and reading in the Commentary Gospel, Sunday before Theophany. After the Polyeleos, the troparia: The assembly of angels; and the Hypakoe of the Tone, and all the sessional hymns of the Saint, one after the other. Glory, the sessional hymn after the Polyeleos; Both now, of the Feast. And reading in the Theologian, the Funeral Oration on Basil the Great.[^52] The Anavathmoi and the Prokeimenon of the Tone. Let every breath. Resurrection Gospel. Having beheld the Resurrection of Christ; and Psalm 50. Resurrection sticheron. Canon: the resurrection canon with its heirmos to 4; and of the Feast to 4; and of the Saint to 6. Katavasia: The Lord mighty in battles uncovered the bottom of the deep; and He marches over the surging deep:[^53] each choir sings its own heirmos. After Ode 3, the kontakion of the Feast, and the sessional hymn of the Saint twice; Glory, and both now, of the Feast. After Ode 6, the kontakion of the Saint, and the ikos; and we read the Prologue. At Ode 9 we sing "More honorable." But the refrains of the Feast and of the Saint we do not sing. Resurrection exapostilarion; Glory, of the Saint; Both now, of the Feast. At the Praises, 4 resurrection stichera, and 4 of the Saint from the prosomoia, with his special refrains. Glory, the evangelical sticheron; Both now: Most blessed art thou: Great Doxology. Resurrection troparion. Litanies, and dismissal...*
+*At Matins: At "God is the Lord," the resurrection troparion twice; Glory, of the Saint; Both now, of the Feast. After the kathismata, the resurrection sessional hymns with their theotokia; and reading in the Commentary Gospel, Sunday before Theophany. After the Polyeleos, the troparia: The assembly of angels; and the Hypakoe of the Tone, and all the sessional hymns of the Saint, one after the other. Glory, the sessional hymn after the Polyeleos; Both now, of the Feast. And reading in the Theologian, the Funeral Oration on Basil the Great.[^52] The Anavathmoi and the Prokeimenon of the Tone. Let every breath. Resurrection Gospel. Having beheld the Resurrection of Christ; and Psalm 50. Resurrection sticheron. Canon: the resurrection canon with its irmos to 4; and of the Feast to 4; and of the Saint to 6. Katavasia: The Lord mighty in battles uncovered the bottom of the deep; and He marches over the surging deep:[^53] each choir sings its own irmos. After Ode 3, the kontakion of the Feast, and the sessional hymn of the Saint twice; Glory, and both now, of the Feast. After Ode 6, the kontakion of the Saint, and the ikos; and we read the Prologue. At Ode 9 we sing "More honorable." But the refrains of the Feast and of the Saint we do not sing. Resurrection exapostilarion; Glory, of the Saint; Both now, of the Feast. At the Praises, 4 resurrection stichera, and 4 of the Saint from the prosomoia, with his special refrains. Glory, the evangelical sticheron; Both now: Most blessed art thou: Great Doxology. Resurrection troparion. Litanies, and dismissal...*
 
 === LEAF p22 ===
 [Fol. 10v]
@@ -100,9 +100,9 @@ A rule of faith, and an image of meekness, a teacher of temperance did the reali
 *Troparion:*  
 Make ready, O Zebulun, and adorn thyself, O Naphtali![^83] O river Jordan, stand still and receive with leaping the Master Who comes to be baptized! Rejoice, Adam with the foremother; hide not yourselves as in paradise of old; for seeing you naked He hath appeared, that He may clothe you in the first robe: Christ hath appeared, desiring to renew all creation!
 
-*At Compline we sing the Triodion [canon of three odes]: the heirmoi twice, the troparia to 6, and at the end both choirs sing the heirmos together. But if the Triodion has two heirmoi, we sing the heirmos of the first author twice, and the troparia of both authors to 6; and at the end both choirs sing the heirmos of the second canon together. In this manner we sing the canon and heirmoi also at the other Complines.*  
+*At Compline we sing the Triodion [canon of three odes]: the irmoi twice, the troparia to 6, and at the end both choirs sing the irmos together. But if the Triodion has two irmoi, we sing the irmos of the first author twice, and the troparia of both authors to 6; and at the end both choirs sing the irmos of the second canon together. In this manner we sing the canon and irmoi also at the other Complines.*  
 *Triodion, whose acrostic is... For the second:*  
-*Tone 2. Ode 1. Heirmos:*  
+*Tone 2. Ode 1. Irmos:*  
 Unto Him Who by His divine command dried up the impassable surging sea, and guided the Israelite people to pass through on foot, let us sing unto the Lord, for He is gloriously glorified.[^84]  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:*  
@@ -111,7 +111,7 @@ The timeless condescension of the Creator, having first shone forth from the Vir
 *Troparion:*  
 Serving a fearful work, the Forerunner now goes before to the Jordan, the voice of the Word, enriching impoverished Adam with Godhead; for Christ comes, rich in the Spirit, with the gift of baptism.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The fire was struck with fear before the pious youths, who were conformed in soul to their undefiled bodies; and the fire fed on boundless matter drew back, unwearied; but as the flame died down, an eternal song was sung: All ye works, bless the Lord, and highly exalt Him unto all ages.[^85]  
 *Troparion:*  
 "Then shall I know you as My chosen vessels, if the seal of My gift is imaged in you, flashing forth the thrice-radiant light unto baptism," Christ the Word said unto those who abide in the sloth of despondency: "for herein do I grant the way of salvation, and bestow the life of freedom upon all."  
@@ -126,7 +126,7 @@ The contrary order of natural things is accomplished in thee...
 
 *Another Diodion [canon of two odes].*  
 *Whose acrostic is... For the third:*  
-*In the same Tone [Tone 2]. Heirmos:*  
+*In the same Tone [Tone 2]. Irmos:*  
 Unto the tyrant's decree...  
 *Troparion:*  
 Having shaken off the soul-sleep of despondency, with vigilance of heart let us cry aloud unto Him that comes to the streams to cleanse souls: Bless the Lord, all ye works of the Lord!  
@@ -139,16 +139,16 @@ Having adorned the talent with active word in twofold labor, with faith as serva
 *And to the last troparion we say: Both now.*  
 *Then coming together we sing:*  
 *We praise, we bless, we worship the Lord, singing and highly exalting Him unto all ages.*  
-*And we sing the Heirmos:*  
+*And we sing the Irmos:*  
 Not submitting unto the tyrant's decree, the three venerable youths, cast into the furnace, confessed God, singing: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Thou hast magnified Christ, Who brought forth Thee, O Birthgiver of God, from whom our Creator clothed Himself in a body of like passions with us, which looses our offenses; blessing her, all generations, we magnify Thee.  
 *Troparion:*  
 Having shaken off all passionate defilement, worthily receive mentally the image of divine baptism; for the Creator comes to grant a strange cleansing, being baptized in the streams, and to show a new change unto all.  
 *Troparion:*  
 Gazing upon Christ Who humbles Himself willingly, even unto the form of a servant, let us now humble ourselves under His mighty hand, being lifted up in spirit; that we may honor Him Who is baptized with pure deeds.[^87]  
-*Another. Heirmos:*  
+*Another. Irmos:*  
 Him Whom nothing can contain...  
 *Troparion:*  
 Having laid aside all sinful gloom, pure, let us appear before the Master Who cleanses all with divine streams...
@@ -159,8 +159,8 @@ Having laid aside all sinful gloom, pure, let us appear before the Master Who cl
 
 Unto Christ Who comes to be baptized in the river Jordan, come, let us draw near, having cleansed ourselves with streams of tears!
 
-*Instead of "It is truly meet," we sing the Heirmos:*  
-*Heirmos:*  
+*Instead of "It is truly meet," we sing the Irmos:*  
+*Irmos:*  
 Thee that containedst in the womb the uncontainable God, and broughtest forth joy unto the world, we praise, O Virgin Birthgiver of God.  
 *And a bow [prostration].*  
 *After the Trisagion, the Kontakion of the Forefeast.*  
@@ -180,10 +180,10 @@ He that is rich having become poor through His great mercy, desiring to enrich u
 *Glory, and both now, in the same Podoben (Подо́бенъ то́йже):*  
 *Sessional Hymn:*  
 Today the voice of Isaiah crying aloud is fulfilled: "Prepare ye the way of the Lord, make His paths straight!"[^89] For as he said, the desert-loving trumpet, great John, hath sounded, calling all together. Therefore let us run together and behold marvelous things!  
-*Canon of the Forefeast with its heirmos to 8: the heirmos twice, the troparia to 6; and of the Saint to 4.*  
+*Canon of the Forefeast with its irmos to 8: the irmos twice, the troparia to 6; and of the Saint to 4.*  
 *Canon of the Forefeast, whose acrostic follows the alphabet.*  
 *By Joseph [the Hymnographer]. Tone 2.*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Unto Him Who by His divine command dried up the impassable surging sea, and guided the Israelite people to pass through on foot, let us sing unto the Lord, for He is gloriously glorified.[^90]  
 *Troparion:*  
 Knowing the coming of the Lord, the divine Forerunner comes forth from the wilderness, crying aloud radiantly: "Redemption is at hand, it hath appeared! Repent, and be cleansed with water!"...
@@ -202,7 +202,7 @@ Seeing the whole multitude come, the God-speaking Forerunner said unto them: "Wh
 *Another Canon of the Saint.*  
 *Whose acrostic is: Grant me grace to sing of thee with faith, O blessed one. Joseph.*  
 *Tone 8.*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 That which was cut severed the uncut sea, and the sun saw land which it had never seen; the water drowned the fierce enemy, and Israel passed through the impassable; and a song was sung: Let us sing unto the Lord, for He is gloriously glorified![^93]  
 *Troparion:*  
 Having been consecrated by grace, O Sylvester, unto God the Father, having embraced a pure life and become radiant in soul through divine splendors, thou didst pass unto the unsetting Light, crying: Let us sing unto the Lord, for He is gloriously glorified!  
@@ -221,7 +221,7 @@ That He might unite things below with things on high, the only God of all entere
 
 ...destroying the middle wall of partition of enmity, He brought in peace, and granted life and divine redemption.[^95]
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Establish us in Thee, O Lord, Who didst slay sin by the Tree, and plant Thy fear in the hearts of us who sing unto Thee.[^96]  
 *Troparion:*  
 Christ hath appeared, the Forerunner cries aloud, and He goes up unto the streams of the Jordan: let us hasten to meet Him, enlightened by pure thoughts!  
@@ -230,7 +230,7 @@ Seeking me who wandered away through unruliness, O my God, clothed in rich pover
 *Troparion:*  
 Let earth and heaven now leap for joy! The Benefactor of all is baptized, burying our multitude of boundless offenses in the waters.
 
-*Another [Canon of the Saint]. Heirmos:*  
+*Another [Canon of the Saint]. Irmos:*  
 Plant Thy fear, O Lord, in the hearts of Thy servants, and be Thou an establishment unto us who call upon Thee in truth.[^97]  
 *Troparion:*  
 Having acquired purity of mind, thou wast a hierarch, having received the holy anointing; therefore, O God-bearing father, we praise thee!  
@@ -258,7 +258,7 @@ Thou wast shown to be a river of piety, watering the whole earth with the stream
 *...Sessional Hymn:*  
 O invisible God, incomprehensible Word, Thou wast born of the Father beyond nature and word; and again in the latter times from the Virgin, not having changed what Thou wast, Thou comest also in the streams of the Jordan now to be baptized in the flesh, having willed as God to save the human race.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 Thou hast come from the Virgin, not an ambassador, nor an angel, but Thyself, O Lord, incarnate, and hast saved the whole of me, man; therefore I cry unto Thee: Glory to Thy power, O Lord![^101]  
 *Troparion:*  
 The great Forerunner marvels at Thy coming, O Jesus the Benefactor, and terrified, cries unto Thee: "Being Fire, O Master, burn me not, who am grass!"  
@@ -269,7 +269,7 @@ The great Forerunner marvels at Thy coming, O Jesus the Benefactor, and terrifie
 *Troparion:*  
 Human nature is enlightened, and receives deliverance from the gloom of sin; and from on high it is clothed with the divine garment of incorruption, as I am stripped bare.
 
-*Another [Canon of the Saint]. Heirmos:*  
+*Another [Canon of the Saint]. Irmos:*  
 I heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and I glorified Thy Godhead.[^102]  
 *Troparion:*  
 A God-pleasing hierarch, anointed with the divine Spirit of the priesthood, wast thou shown to be, O father Sylvester, enlightening the people most sacredly.  
@@ -282,5 +282,5 @@ The grace of the divine Spirit was poured out upon thy lips; therefore God anoin
 *Theotokion:*  
 Heal the wounds of my heart, O Maiden, and guide the movements of my soul unto the divine desires, O Virgin!
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 O Lord, Giver of light and Creator of the ages: guide us in the light of Thy commandments, for we know no other God beside Thee.[^105]

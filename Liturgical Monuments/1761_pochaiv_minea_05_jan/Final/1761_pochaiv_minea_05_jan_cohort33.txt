@@ -46,7 +46,7 @@ Thy martyr Neophytus, O Lord, in his suffering received an imperishable crown fr
 
 *The Office of the Martyrs is chanted at Compline.*  
 *The Canon, whose acrostic is: "I sing of the four victorious martyrs." Tone 2.*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Traversing without a path, unusually, and without wetting the feet the path of the sea, chosen Israel cried aloud: Let us sing unto the Lord, for He is gloriously glorified![^2181]
 
 *Troparion:*  
@@ -61,7 +61,7 @@ Confirmed by the sovereign and all-strong power of the Creator, O divine martyrs
 *Theotokion:*  
 Vouchsafe me to obtain the divine mercies by thy mediation, O blessed Sovereign Lady, who gavest birth in the flesh to the most merciful and propitious Word, Who receives those who flee unto Him.
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Having established me upon the rock of the faith, Thou hast enlarged my mouth against mine enemies; for my spirit rejoiced in chanting: There is none holy like our God, and none righteous besides Thee, O Lord![^2182]
 
 *Troparion:*  
@@ -79,7 +79,7 @@ With one accord...
 === LEAF p324 ===
 ...we bless thee who art hymned, from whom shone forth upon us the ineffable heavenly radiance, and we cry: Save thy servants from every affliction, for thou art the helper of the faithful.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 I sing to Thee, for by hearing have I heard Thee, O Lord, and was afraid;[^2183] for Thou comest unto me, seeking me who had gone astray. Therefore I glorify Thy great condescension toward me, O most Merciful One.
 
 *Troparion:*  
@@ -94,7 +94,7 @@ Thinking to destroy your firmness by torments, O wise martyrs, the all-senseless
 *Theotokion:*  
 As the only help of the faithful, O all-blessed Birthgiver of God, deliver from all afflictions thy servants who fervently bless thee, and who flee under thy divine protection.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 O Enlightenment of those lying in darkness, Salvation of the despairing, O Christ my Savior, unto Thee do I rise early at dawn, O King of peace; enlighten me with Thy radiance, for besides Thee I know no other God.[^2184]
 
 *Troparion:*  
@@ -106,7 +106,7 @@ With lime thou didst cast down the idol gods beforehand through thy most sacred 
 *Theotokion:*  
 Deliver us from every harm, O all-holy Virgin, for thou art the protectress of us who hope in thee, O Birthgiver of God, and cry aloud unto thy divine Offspring: For besides Thee we know no other God!
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 From the whale Jonah cried unto the Lord: Do Thou lead me up from the depths of hades, I pray, that unto Thee as Deliverer in the voice of praise, and in the spirit of truth, I may sacrifice unto Thee![^2185]
 
 === LEAF p325 ===
@@ -122,7 +122,7 @@ May we be delivered from every assault and affliction, O full of God's grace, wh
 *Sessional Hymn, Tone 4, Podoben: "Thou hast appeared today" (Ꙗ҆ви́лся є҆сѝ дне́сь):*  
 The fourfold company of steadfast martyrs, shining forth in beauty, hath illumined the four corners of the world with rays, by the sufferings and powers of the martyrs, among whom shines the great Eugene.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 When the golden image was worshiped on the plain of Dura, Thy three youths disregarded the godless command; cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers![^2186]
 
 *Troparion:*  
@@ -137,7 +137,7 @@ With a pure mind thou wast not shaken by the assaults of torments, but being inc
 *Theotokion:*  
 Behold, truly as thou didst foretell, all generations worthily call thee blessed, O all-immaculate one,[^2187] and as is due we glorify thee; for thou gavest birth to the Father's co-unoriginate Word, incarnate of thee, in order to save mankind.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 God Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew, hymn Him, ye works, as the Lord, and exalt Him above all unto all ages![^2188]
 
 *Troparion:*  
@@ -155,7 +155,7 @@ Shining brightly upon us with light-resembling rays, the yearly memory of the pa
 *Theotokion:*  
 The Son, co-ever-existing and co-unoriginate with the Father, came forth from thee in the last times, in order to save us, O pure Virgin who knewest not wedlock; cease not to make Him merciful unto us.
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Him Who from God is God the Word, Who by ineffable wisdom came to renew Adam who had cruelly fallen into corruption through food, Who was ineffably incarnate of the Holy Virgin for our sake, with one mind we the faithful magnify in songs.
 
 *Troparion:*  
@@ -190,7 +190,7 @@ When the undefiled ewe-lamb beheld her own Lamb led willingly to the slaughter a
 
 *At Matins, one canon from the Octoechos, and two of the saints.*  
 *The Canon of the Venerable One, whose acrostic apart from the Theotokia is: "Let the most great Maximus be glorified." A composition of John the Monk. Tone 8.*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone is gloriously glorified![^2191]
 
 *Troparion:*  
@@ -209,7 +209,7 @@ He Who was well-pleased to be born from thy womb, O Bride of God, is all desire,
 
 === LEAF p328 ===
 ...acrostic is: "A new garden of Christ I praise thee well, O martyr." A composition of Joseph.*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Traversing the water as dry land, and having escaped the evil of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God![^2193]
 
 *Troparion:*  
@@ -227,7 +227,7 @@ Dropping from thy sacred lips the sweetness of divine knowledge, O divinely-wise
 *Theotokion:*  
 Having given birth by nature unto the Creator, thou hast deified the whole nature of the earthborn; therefore we confess thee in truth to be the Birthgiver of God, O Virgin Bride of God.
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Thou art the confirmation of those that flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee.[^2195]
 
 *Troparion:*  
@@ -242,7 +242,7 @@ Thy tongue poured forth a river of Christ's teachings piously, O all-blessed Max
 *Theotokion:*  
 To show us the path leading unto holiness, O Master, Thou didst all-holily make Thine abode in the all-holy womb.
 
-*Another [Canon]. The same Heirmos.*  
+*Another [Canon]. The same Irmos.*  
 *Troparion:*  
 The Pure Spirit preserved thee unharmed, O glorious one, who wast wholly dedicated unto the All-merciful Word.
 
@@ -273,7 +273,7 @@ After God having fled unto thy humble divine protection, O Birthgiver of God, fa
 *Stavrotheotokion:*  
 Beholding Thee Who wast begotten of the beginningless Father, hanging upon the Cross, O Christ, she who at the last gave birth to Thee in the flesh cried out: Woe is me, O most beloved Jesus! How is it that Thou, Who art glorified as God by angels, dost now willingly submit to be crucified by lawless men? I sing to Thee, O Long-suffering One!
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 I heard, O Lord, the mystery of Thy dispensation; I considered Thy works, and glorified Thy Godhead.[^2197]
 
 *Troparion:*  
@@ -294,7 +294,7 @@ Watered by the flow of thy blood, the Church of Christ causes the divine seed of
 *Theotokion:*  
 Having been delivered through thy birthgiving from the debt of sin, O all-immaculate one, we send up joyful song unto thee, O Bride of God.
 
-*Another [Canon]. The same Heirmos.*  
+*Another [Canon]. The same Irmos.*  
 *Troparion:*  
 Beholding the blamelessness of thy life and the simplicity of thine understanding, exceeding many multitudes drew near unto God, O glorious martyr.
 
@@ -307,7 +307,7 @@ Compassionately dispersing, thou didst give unto the poor,[^2198] as it was comm
 *Theotokion:*  
 Thou gavest birth unto the Most-divine One, Who willingly became poor through the richness of goodness,[^2199] Who showed compassion upon our poverty.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Rising early at dawn we cry unto Thee, O Lord, save us; for Thou art our God, besides Thee we know no other![^2200]
 
 *Troparion:*  
@@ -322,7 +322,7 @@ By the wrath of the torturer thou wast exiled, yet thou didst find Jesus as thy 
 *Theotokion:*  
 They that acknowledge thee not as Birthgiver of God, O Mother of God, shall not see the Light that was born of thee, O all-pure one.
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 Why hast Thou cast me off from Thy presence, O unwaning Light, and an alien darkness hath covered me, the wretched one? But turn me back, and direct my paths toward the light of Thy commandments, I pray.[^2201]
 
 *Troparion:*  

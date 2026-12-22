@@ -31,8 +31,8 @@ The Co-unoriginate Son with the Father and the Pre-eternal, invisible in essence
 *Glory... Both now... of the Feast, Tone 4, Podoben: "Joseph was amazed" (Оу҆диви́сѧ і҆ѡ́сифъ):*  
 Into the hands of Him Who for our sake was incarnate of thee having surrendered thy soul, as unto thy Creator and God, thou hast passed over unto incorruptible life. Therefore honorably we call thee blessed, the only pure and undefiled one, and all confessing thee truly to be the Mother of God, we cry aloud: Pray unto Christ, unto Whom thou hast passed over, that He save our souls!
 
-*Canon of the Feast of the Mother of God, with the Heirmos on 6; and of the Image, on 6.*  
-*Canon of the Mother of God, by Lord Cosmas, Tone 1. Ode 1. Heirmos:*[^470]  
+*Canon of the Feast of the Mother of God, with the Irmos on 6; and of the Image, on 6.*  
+*Canon of the Mother of God, by Lord Cosmas, Tone 1. Ode 1. Irmos:*[^470]  
 Adorned with divine glory, thy sacred and glorious memory, O Virgin, hath gathered all the faithful unto gladness, while Miriam leads the dance with timbrels and choirs,[^471] chanting unto Thine Only-begotten: For gloriously hath He been glorified!
 
 *Troparia:*  
@@ -41,7 +41,7 @@ Let the immaterial ranks escort thy divine body into Zion; and the multitude of 
 The prizes of victory over nature hast thou received, O pure one, having given birth unto God; yet imitating thy Creator and Son, beyond nature thou dost submit unto the laws of nature: therefore having died, thou dost rise with thy Son, abiding unto eternity.
 
 *Canon of the Image, whose acrostic is: "I venerate the depiction of Thy printed sight, O Savior." A composition of Germanus the Patriarch, Tone 6.*[^472]  
-*Ode 1. Heirmos:*[^473]  
+*Ode 1. Irmos:*[^473]  
 Traversing the deep on foot as if on dry land, Israel, seeing Pharaoh the pursuer drowned, cried aloud: Let us chant a hymn of victory unto God!
 
 === LEAF p173 ===
@@ -61,7 +61,7 @@ Having borrowed flesh beyond nature from thy pure womb, He Who grants unto all m
 *Katavasia of the Feast:*  
 *Adorned with divine glory...*
 
-*Ode 3. Heirmos:*[^475]  
+*Ode 3. Irmos:*[^475]  
 O Christ, the Wisdom and Power of God, Who createst and upholdest all things: establish the Church immovable and unshaken; for Thou alone art holy, resting in the saints.
 
 *Troparia:*  
@@ -69,7 +69,7 @@ Having seen thee as a mortal woman, yet beyond nature the Mother of God, O all-i
 
 The judgment of God overtook the insolent hands of the arrogant one, inflicting severing upon them: God having preserved honor unto the living ark, through the glory of the Godhead, wherein the Word became flesh.[^476]
 
-*Another [Canon of the Image]. Heirmos:*[^477]  
+*Another [Canon of the Image]. Irmos:*[^477]  
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession.
 
 *Troparia:*  
@@ -99,7 +99,7 @@ The King of Edessa, having recognized Thee, the King of all, Who brought forth m
 *Glory... Both now... the same Tone, Podoben: "When the stone had been sealed" (Ка́мени запеча́танꙋ):*  
 The choir of the divine apostles gathered to bury thee, the most pure Mother of God, all-immaculate one; with whom also the angelic ranks sang of thy translation, crying aloud with surpassing praise. With them we also, rejoicing with love, O pure one, bring praise unto thee, the faithful with voices of song, and cry aloud: Rejoice, O intercessor of them that ever honor thee!
 
-*Ode 4. Heirmos:*[^484]  
+*Ode 4. Irmos:*[^484]  
 The sayings and dark riddles of the prophets foreshowed Thine incarnation from the Virgin, O Christ: the radiance of Thy flashing brightness shall go forth for a light unto the nations, and the abyss shall shout unto Thee in gladness: Glory to Thy power, O Lover of mankind!
 
 *Troparia:*  
@@ -111,7 +111,7 @@ See, O ye peoples, and marvel: for the holy and manifest mountain of God is take
 
 The heavenly gates were lifted up, and the angels sang; and Christ received the vessel of His Mother's virginity: the cherubim yield unto thee with gladness, and the seraphim glorify thee, rejoicing![^486]
 
-*Another [Canon of the Image]. Heirmos:*[^487]  
+*Another [Canon of the Image]. Irmos:*[^487]  
 Christ is my power, God and Lord, the venerable Church chants in a manner befitting God, crying aloud from a pure mind, feasting in the Lord!
 
 *Troparia:*  
@@ -124,7 +124,7 @@ All ye princes and judges of the earth, bless Christ today together with the hig
 *Theotokion:*  
 That thy city may be preserved unharmed from barbarian invasion, O all-immaculate one, we pray, we pray: for behold how many snares the plotters devise against it!
 
-*Ode 5. Heirmos:*[^490]  
+*Ode 5. Irmos:*[^490]  
 The divine and unutterable beauty of Thy virtues, O Christ, will I declare: for having shone forth from the ever-existing glory as the co-eternal and hypostatic effulgence,[^491] from a virginal womb, incarnate unto them that were in darkness and the shadow of death, Thou hast shone forth as the Sun!
 
 *Troparia:*  
@@ -132,7 +132,7 @@ As upon a cloud, O Virgin, the apostolic choir borne along gathered unto Zion fr
 
 At the tomb the God-receiving tongues of the theologically-speaking men most eloquently cried aloud unto the Mother of God, intoning by the Spirit the departure hymn: Rejoice, O incorruptible fountain of God's life-originating and saving incarnation for all!
 
-*Another [Canon of the Image]. Heirmos:*[^493]  
+*Another [Canon of the Image]. Irmos:*[^493]  
 With Thy divine light, O Good One, illuminate in love the souls of them that rise early unto Thee, I pray: that they may know Thee, O Word of God, the true God, Who recallest us from the gloom of sins!
 
 *Troparia:*  
@@ -147,7 +147,7 @@ The eyes of the Lord are upon the righteous rulers, and His ears attend unto the
 *Theotokion:*  
 Stay the onslaughts of the enemies, O pure Virgin, destroy their counsels, help thine inheritance: for thou seest how we have been afflicted by malice.
 
-*Ode 6. Heirmos:*[^497]  
+*Ode 6. Irmos:*[^497]  
 The sea-born internal fire of the whale from the deep was a prefiguration of Thy three-day burial, whereof Jonah the prophet appeared as a type: for saved as he was sent forth, unharmed he cried aloud: I will sacrifice unto Thee with the voice of praise, O Lord![^498]
 
 *Troparia:*  
@@ -155,7 +155,7 @@ The King of all, God, gives unto thee that which is above nature: for as He pres
 
 In truth, as a radiant lampstand of the immaterial Light, a golden censer of the divine coal, into the Holy of Holies He settled thee: the jar and the rod, the God-inscribed tablet, the holy ark, the table of the Word of life, O Virgin, thy Childbearing![^499]
 
-*Another [Canon of the Image]. Heirmos:*[^500]  
+*Another [Canon of the Image]. Irmos:*[^500]  
 Jonah was seized, yet not held fast in the whale's belly: for bearing the image of Thee Who didst suffer and gavest Thyself unto burial, as from a bridal chamber he came forth from the monster, and cried out unto the watch: Ye that keep vanities and lies have forsaken this mercy![^501]
 
 *Troparia:*  
@@ -176,7 +176,7 @@ Knowing the uncircumscribed Word of the Father, and Thine unpainted and God-insc
 *Ikos:*[^506]  
 Confirming unto men the awesome mystery of His becoming man, the Lord inscribed of His own accord His divine-human image upon the towel; and having exalted the Prototype from the Mount of Olives, He seated it with the Father upon the throne, to be worshipped by the bodiless angels; and unto us He granted to venerate the likeness of the Prototype: which embracing with soul and heart, we honor and kiss it with love!
 
-*Ode 7. Heirmos:*[^507]  
+*Ode 7. Irmos:*[^507]  
 Opposing shameless fury and fire, divine desire bedewed the fire, and laughed fury to scorn, by the God-inspired rational three-stringed harp of the holy youths, counter-sounding unto the musical instruments in the midst of the flame: Blessed art Thou, O God of our fathers and our God, Who art supremely glorified!
 
 *Troparia:*  
@@ -186,7 +186,7 @@ With cymbals with venerable lips, and musically with a bright heart, with a swee
 
 Gather together, O God-wise people: for the dwelling of God's glory is translated from Zion unto the heavenly habitation, where is the pure voice of them that feast, the voice of unutterable rejoicing, and of them that cry aloud in gladness unto Christ: Blessed art Thou, O God of our fathers and our God, Who art supremely glorified!
 
-*Another [Canon of the Image]. Heirmos:*[^510]  
+*Another [Canon of the Image]. Irmos:*[^510]  
 The youths in Babylon feared not the fiery flame, but cast into the midst of the flame, being bedewed they sang: Blessed art Thou, O Lord, God of our fathers!
 
 === LEAF p178 ===
@@ -203,7 +203,7 @@ Let us prepare our eyes for the vision of God, and let us strive worthily to beh
 *Theotokion:*  
 The condemnation of ancient childbearing was loosed by thy childbearing: for having found thee alone more spacious than the heavens, O all-immaculate one, God took up His abode in thee.
 
-*Ode 8. Heirmos:*[^511]  
+*Ode 8. Irmos:*[^511]  
 The all-powerful Angel of God showed unto the youths a flame that bedewed the holy ones, but consumed the ungodly; and He made the Mother of God a life-originating spring, pouring out the decay of death and pouring out life unto them that sing: Delivered, let us chant unto the only Creator, and supremely exalt Him unto all ages!
 
 *Troparia:*  
@@ -211,7 +211,7 @@ The entire multitude of theologians in Zion followed with words the sacred divin
 
 Lifting up thy hands, O all-immaculate one, as thou didst depart, the hands wherewith thou didst bear God in the flesh, with boldness as a Mother thou didst say unto Him Who was born of thee: Them whom Thou hast given me, preserve unto all ages, who cry aloud unto Thee: Delivered, let us chant unto the only Creator, and supremely exalt Him unto all ages![^513]
 
-*Another [Canon of the Image]. Heirmos:*[^514]  
+*Another [Canon of the Image]. Irmos:*[^514]  
 Enduring danger in Babylon for the ancestral laws, the blessed youths spat upon the mad command of the ruler; and united together, not burned by the fire, they sang a worthy hymn unto the Sovereign: Bless the Lord, all ye works, and supremely exalt Him unto all ages!
 
 *Troparia:*  
@@ -227,7 +227,7 @@ More than Moses the God-beholder, who received the God-inscribed tablets, hast t
 *Theotokion:*  
 He that willed to bear flesh, the Angel of Great Counsel of the Father, was fully accomplished in thy womb, O all-immaculate one: and He depicted thee below as Mother, O pure one, and renewed corrupted human nature. Whom let us all bless as Creator, and supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:*[^518]  
+*Ode 9. Irmos:*[^518]  
 The bounds of nature are overcome in thee, O pure Virgin: for childbearing remains virginal, and death is betrothed unto life; virgin after childbearing, and alive after death, thou savest ever thine inheritance, O Mother of God.
 
 *Troparia:*  
@@ -235,7 +235,7 @@ The angelic hosts marveled in Zion, beholding their Master holding a woman's sou
 
 The apostolic choir prepared thy God-receiving body, gazing in fear, and proclaiming with a great voice: Ascending into heavenly mansions unto thy Son, thou savest ever thine inheritance, O Mother of God!
 
-*Another [Canon of the Image]. Heirmos:*[^520]  
+*Another [Canon of the Image]. Irmos:*[^520]  
 Come, O ye faithful, with elevated minds let us enjoy the Master's hospitality and the immortal table in the elevated place, having learned of the ascended Word from the Word: Whom we magnify!
 
 *Troparia:*  

@@ -1,7 +1,7 @@
 === LEAF p191 === (Fol. 96r)
 ...unto Simeon let us offer, as unto a beacon; for beholding from on high, he enlightens us, and gives ineffable pacification, unceasingly praying unto Christ God for us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Having quenched the all-destructive power of the Chaldean furnace through the image of the angel who descended, the youths cried out unto the Creator: Blessed art Thou and praised, O God of our fathers![^355]
 
 *Troparion:*
@@ -19,7 +19,7 @@ Having found the high summit planted with all kinds of fragrant flowers, even as
 *Theotokion:*
 Walking in the light of the Lord, come, let us hymn the divine city of the King of kings, the all-pure Mother, the true Birthgiver of God, as the hope of our souls.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Sevenfold the Chaldean tyrant madly kindled the furnace for the pious; but seeing them saved by a greater power, he cried aloud unto the Creator and Redeemer: Ye children, bless; ye priests, hymn; ye people, supreme exalt Him unto all ages![^357]
 
 *Troparion:*
@@ -42,7 +42,7 @@ Christ the Lord entrusts unto thee, O marvelous father, a divine choir of discip
 *Theotokion:*
 Pray unto thy Son and Lord for us who truly and purely cry aloud unto thee, and who confess thee to be the Mother of God, O pure one, asking for remission of sins, and for those who faithfully sing to obtain salvation: Ye children, bless; ye priests, hymn; ye people, supreme exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Every ear shuddered at the ineffable condescension of God, that the Most High willingly came down even unto the flesh, having become man from the virginal womb. Therefore, O ye faithful, we magnify the all-pure Birthgiver of God.[^358]
 
 *Troparion:*
@@ -182,8 +182,8 @@ thy flock which thou hast acquired, O all-immaculate one.[^370]
 *After Psalm 50, Sticheron, Tone 6:*
 She that aforetime upon a platter rebuked Herod's lawless impurity, and preached repentance unto all the faithful, the precious head of the Baptist of Christ, having appeared from earthly treasures, lies before those who faithfully hasten unto it, and touch it with fear, and bow down before it with heartfelt love: granting remission of transgressions, it provides needful things and great mercy unto their petitions.
 
-*If it be Pentecostarion season, Canon of the feast with the Heirmos on 6. If Lent, Canon of the Birthgiver of God with the Heirmos on 6; and of the Forerunner on 8, Tone 8.*
-*Ode 1, Tone 8. Heirmos:*
+*If it be Pentecostarion season, Canon of the feast with the Irmos on 6. If Lent, Canon of the Birthgiver of God with the Irmos on 6; and of the Forerunner on 8, Tone 8.*
+*Ode 1, Tone 8. Irmos:*
 The wonder-working rod of Moses, having of old struck the sea crosswise and divided it, [drowned] the charioteer Pharaoh; but it saved Israel the fugitive, walking on foot, as they chanted a song unto God.[^372]
 
 *Troparion:*
@@ -207,7 +207,7 @@ Thou didst blossom from a barren womb, preparing by word the ways for the Creato
 === LEAF p199 === (Fol. 100r)
 *Katavasia of the feast.*
 *If Lent:* I shall open my mouth...
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Lord, Creator of the celestial vault and Builder of the Church: do Thou establish me in Thy love, O Summit of desires, firm foundation of the faithful, O only Lover of mankind.[^377]
 
 *Troparion:*
@@ -230,7 +230,7 @@ Brought forth like gold from the ore, thy sacred head most gloriously from the u
 Being a lover of sin, I pray thee who didst bear the sinless God Who takes away the sins of the world, O all-pure one: Have compassion upon my sinful soul, and cleanse my many sins; for thou art the cleansing of sinners, and the salvation and protection of the faithful.
 *If Lent, only the Sessional Hymn twice; and Glory, now and ever, Theotokion.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation; I have considered Thy works, and I have glorified Thy Divinity.[^380]
 
 *Troparion:*
@@ -251,7 +251,7 @@ Having assembled together, draw ye all inexhaustible healings gushing forth from
 *Theotokion:*
 Save me who am humbled, who have lived high-mindedly, O all-pure one who didst give birth unto Him Who exalted our humbled nature.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Why hast Thou cast me off from Thy presence, O Light never-setting, and an alien darkness hath covered me, the wretched one? But convert me, and direct my ways unto the light of Thy commandments, I pray Thee.[^382]
 
 *Troparion:*
@@ -266,7 +266,7 @@ The emperor rejoices more at the entry of thy head than in the purple; and the d
 *Theotokion:*
 Having given birth unto the Word, thou hast appeared higher than the heavenly hosts, and hast deified the nature of earthborn men, O all-immaculate Maiden. Therefore as the all-true Birthgiver of God, in soul and tongue, we the faithful glorify thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray; for unto Thee have I cried, and hear me, O God of my salvation![^385]
 
 *Troparion:*

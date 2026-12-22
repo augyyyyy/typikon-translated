@@ -8,7 +8,7 @@ On this day also we commemorate the withered fig tree: because the divine Evange
 
 it was cursed by Christ in His love for mankind, since it had not suffered this then, that it might no longer bear fruit that was the cause of sin. And that sin is likened unto a fig is manifest: for it possesses the sweetness of sensual pleasure, the stickiness of guilt, and afterwards the hardening and prickling of the conscience. Nevertheless, by the Fathers, the narrative of the fig tree is placed here for the sake of compunction, just as that of Joseph is placed here because he bears the type of Christ. For the fig tree is every soul destitute of all spiritual fruit; wherein in the morning, after this present life, the Lord finding no rest in her, withers her with a curse and sends her into the eternal fire. And she stands as a withered pillar, striking fear into those who do not bring forth the fitting fruit of virtues. Through the prayers of the all-comely Joseph, O Christ our God, have mercy on us, now and ever and unto ages of ages. Amen.[^187]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The single-substance soul and undefiled body of the pious youths struck awe into the unwearied fire, nourished in abundant matter; and as the flame died away, an unceasing hymn of praise was sung: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all the ages![^188]
 
 *Troparion 1 (Acrostic: T):*
@@ -20,9 +20,9 @@ The single-substance soul and undefiled body of the pious youths struck awe into
 "Let the dominion over brethren be of an order opposite unto the Gentile rule; for tyranny, a self-chosen mind, is not My portion. Let him therefore who desires to be first among you be the last of all; and knowing Me as Lord, praise and exalt Me above all unto the ages!"
 
 *We praise, we bless, and we worship the Lord, singing and exalting Him above all unto the ages.*
-*And again the Heirmos: The single-substance soul... The "More honorable" is not sung.*
+*And again the Irmos: The single-substance soul... The "More honorable" is not sung.*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thou hast magnified, O Christ, the Theotokos who bore Thee, from whom, O our Creator, Thou wast clothed in a body of like passions with us, for the remission of our transgressions: blessing her, all generations magnify Thee![^190]
 
 *Troparion 1 (Acrostic: R):*
@@ -31,7 +31,7 @@ Thou hast magnified, O Christ, the Theotokos who bore Thee, from whom, O our Cre
 *Troparion 2 (Acrostic: A):*
 "Looking upon Me," Thou didst say, O Lord, unto Thy Disciples, "think not haughty thoughts, but condescend unto the humble; drink the cup that I drink, that in the Kingdom of the Father ye may be glorified with Me!"
 
-*And again the Heirmos: Thou hast magnified, O Christ...*
+*And again the Irmos: Thou hast magnified, O Christ...*
 *In place of "It is truly meet," a prostration to the earth.*
 
 *Exapostilarion (Chanted slowly and with melody, 3 times; by the Vanarkhist alone in the midst of the church; Glory... on the second; Both now... on the other; and thus we chant through the whole week):*
@@ -161,7 +161,7 @@ for sin for their souls. For Job said: "Lest perhaps my sons have thought evil i
 *The Priest having given the blessing, we say: Amen. The customary prayers. The Trisagion. After "Our Father," "Lord, have mercy" (12 times). "Come, let us worship..." (3 times), and the rest according to custom with Prostrations.*
 
 *The Triode: The composition of Lord Andrew of Crete.*[^202]
-*Tone 8. Ode 2. Heirmos:*
+*Tone 8. Ode 2. Irmos:*
 Give ear, O heaven, and I will speak, and I will praise Christ Who came in the flesh from the Virgin! Let us sing unto God Who willingly goes to suffer, and let us glorify His compassion!
 
 *Troparion 1:*
@@ -193,7 +193,7 @@ The heavenly chamber is adorned and made ready now for those who desire to enter
 *Troparion 9:*
 Remember the wise virgins, O my soul, remember, that with Christ thou mayest enter radiantly into the bridal chamber!
 
-*Another Heirmos, the same Tone:*
+*Another Irmos, the same Tone:*
 See, see that I am God, Who of old led Israel through the Red Sea, and saved him, and nourished him, and delivered him from the servitude of Pharaoh!
 
 *Troparion 10:*
@@ -223,7 +223,7 @@ Thou hast been revealed as a holy tabernacle, O Virgin Mother of God; for into t
 *Sessional Hymn, Tone 2, Podoben: "Compassion" (Милосе́рдїя):*
 Moved with compassion, O Christ our Benefactor, Thou comest willingly to Thy Passion, desiring by Thy suffering to deliver us from passions and from the condemnation in Hades: therefore we praise Thy venerable Passions, and we glorify Thy supreme condescension, O Savior![^205]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Who is borne upon the throne of glory by Angels and the heavens, and is unceasingly glorified as God: bless, praise, and exalt Him above all unto all the ages!
 
 *Troparion 1:*
@@ -260,9 +260,9 @@ One God is the Trinity: the Father hath not departed into sonship, nor hath the 
 Through the prayers of the Mother of God, O God, receive our supplications; send down Thy mercies upon all richly, and grant Thy peace unto Thy people!
 
 *We praise, we bless, and we worship the Lord, singing and exalting Him above all unto the ages.*
-*Then the Heirmos: Him Who is borne upon the throne of glory...*
+*Then the Irmos: Him Who is borne upon the throne of glory...*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Him Who was revealed on the Mountain unto the Lawgiver in the fire and the bush, for the salvation of us believers through the childbearing of the Ever-Virgin: with unceasing hymns we magnify![^207]
 
 *Troparion 1:*

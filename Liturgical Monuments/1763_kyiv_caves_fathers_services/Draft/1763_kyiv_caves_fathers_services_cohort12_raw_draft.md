@@ -10,7 +10,7 @@ Depicting the likeness of the saints visibly upon boards, O Alypius, truly prais
 
 *(Ornamental headpiece band)*
 
-*Canon of the Feast and to the Venerable One, Tone 8. Ode 1. Heirmos:*[^496]
+*Canon of the Feast and to the Venerable One, Tone 8. Ode 1. Irmos:*[^496]
 Let us, the people, send up a hymn unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying aloud: We sing unto Thee, the only Master!
 
 *Troparia:*
@@ -26,7 +26,7 @@ Thy marvelous obedience showed thee forth, O father, as a beholder of the midday
 *Both now: Theotokion:*
 O Virgin Mother, tablet having the unutterable image of the hypostasis of the Father inscribed by the Holy Spirit: transform the deformity of my evil belief into the fair beauty of good works, that I may be prepared in mind to serve Christ, my God and Master!
 
-*Ode 3. Heirmos:*[^500]
+*Ode 3. Irmos:*[^500]
 There is none holy as the Lord, and none righteous as our God, of Whom all creation sings: there is none righteous above Thee, O Lord!
 
 *Troparia:*
@@ -51,7 +51,7 @@ Who will not praise thee with hymns together with us, O venerable one, as a beho
 *Glory, both now: Theotokion:*
 O Propitiatory of the Fatherly Trinity: stand quickly before us that are gathered on this present day in thy most honorable temple, and grant unto them that glorify thee, O Virgin, to behold the glory of thy venerable ones through thy prayers!
 
-*Ode 4. Heirmos:*[^505]
+*Ode 4. Irmos:*[^505]
 From the overshadowed mountain, O Word, of the only Theotokos, the Prophet with God-beholding vision foresaw Thee about to become incarnate, and with fear he glorified Thy power!
 
 *Troparia:*
@@ -74,7 +74,7 @@ A good laborer wast thou shown to be, O blessed one, of the vineyard of Christ, 
 *Both now: Theotokion:*
 Having from the treasure of thy womb given the Denarius that ransomed the world, thou didst thereby redeem all from the ancestral debt, O Mother of God; unto thee do I flee: redeem me from spiritual creditors, that I may continually glorify thy goodness!
 
-*Ode 5. Heirmos:*[^508]
+*Ode 5. Irmos:*[^508]
 Rising early at dawn we cry unto Thee, O Lord: Save us, for Thou art our God, besides Thee we know no other!
 
 *Troparia:*
@@ -93,7 +93,7 @@ O noetic Dawn, who didst bring forth into the world the great Sun: illumine our 
 **[Right Page — Fol. 108r]**
 *To Alypius the Iconographer of the Caves*
 
-*Ode 6. Heirmos:*[^511]
+*Ode 6. Irmos:*[^511]
 Grant me a radiant robe, Thou that deckest Thyself with light as with a garment, O greatly merciful Christ our God!
 
 *Troparia:*
@@ -112,7 +112,7 @@ Extinguish them that have wounded us with the arrow of sin-loving passion, O All
 *Kontakion, Tone 2:*[^514]
 Having in thyself from youth the divine impress, thou wast given over to be instructed in icon-painting; and when the heaven-like church of the Mother of God was being painted, thou didst assist therein, and didst see the radiance of the Holy Spirit, from Whom thou didst receive the operation of wonders, so that thine icons wrought miracles; therefore we honor and call thee blessed, O marvelous Alypius!
 
-*Ode 7. Heirmos:*[^515]
+*Ode 7. Irmos:*[^515]
 The Hebrew children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, forever!
 
 *Troparia:*
@@ -133,7 +133,7 @@ Marveling at thy many wonders, O venerable one, we cry aloud with one accord: Re
 *Both now: Theotokion:*
 Who shall correct the deformity of my soul, if not thou, O Mother of God, transforming its face into fair beauty with the pigments of thy goodness? And receiving goodly beauty, I will sing: Rejoice, thou that didst portray the human image through life-bearing painting!
 
-*Ode 8. Heirmos:*[^520]
+*Ode 8. Irmos:*[^520]
 Praise the Lord, Who was glorified upon the holy mountain and revealed the mystery of the Ever-Virgin unto Moses by fire in the bush, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -153,7 +153,7 @@ O God One in Trinity, operating in seven gifts: by the establishment of seven ic
 *Both now: Theotokion:*
 Having received the incorruptible robe of all gifts, arrayed in golden fringes, thou hast stood before the Life-Originating Trinity; stand therefore, lifting up thy most pure hands, and pray for us who are stripped bare of good deeds; for thou art the all-immaculate one who coverest our sins!
 
-*Ode 9. Heirmos:*[^524]
+*Ode 9. Irmos:*[^524]
 Thee, the unwedded Mother of God the Most High, who beyond understanding didst give birth by the Word unto God in truth, higher than the most pure hosts, with unceasing hymns of praise do we magnify!
 
 *Troparia:*
@@ -233,7 +233,7 @@ Honorable Kuksha, who with thy blessed disciple wast honorably adorned with mart
 **[Right Page — Fol. 111r]**
 *To Kuksha and Pimen of the Caves*
 
-*Canon to the Venerable Ones, Tone 4. Ode 1. Heirmos:*[^542]
+*Canon to the Venerable Ones, Tone 4. Ode 1. Irmos:*[^542]
 Having traversed of old the red deep of the sea with dryshod feet, Israel conquered the power of Amalek in the wilderness by the cross-shaped hands of Moses!
 
 *Troparia:*
@@ -247,7 +247,7 @@ Daring today to honor the choir of the three: Kuksha with his disciple, and Pime
 *Both now: Theotokion:*
 O thou who didst deliver mankind from the tyranny of the enemy by thy most pure childbearing: deliver me from impure thoughts, I pray thee, and save me, as the Mother of the God Who loves mankind!
 
-*Ode 3. Heirmos:*[^545]
+*Ode 3. Irmos:*[^545]
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and refuge, and establishment!
 
 *Troparia:*
@@ -272,7 +272,7 @@ Receiving the gifts of Thy love, O Christ, the fathers offered them as a fragran
 *Glory, both now: Theotokion:*
 Behold, I have not offered love unto Thee, O my God, therefore I feel myself unworthy to find mercy from Thee; but for the sake of Thy goodness, O my Christ, and through the intercession of Thy most pure Mother, have mercy and save me!
 
-*Ode 4. Heirmos:*[^549]
+*Ode 4. Irmos:*[^549]
 The Church, beholding Thee, the Sun of righteousness, lifted up upon the Cross, stood in her rank, worthily crying aloud: Glory to Thy power, O Lord!
 
 *Troparia:*
@@ -286,7 +286,7 @@ O Pimen, seer by the Spirit of God of human deeds that take place far off: bring
 *Both now: Theotokion:*
 Be Thou a speedy visitation unto me in sorrow, O All-Pure Virgin; for thou didst bear Joy beyond nature, the Dayspring from on high having visited us, enlightened by Whom, we offer Rejoice unto thee!
 
-*Ode 5. Heirmos:*[^552]
+*Ode 5. Irmos:*[^552]
 Thou, O Lord my Light, art come into the world, a holy Light turning from the darkness of ignorance them that sing of Thee in faith!
 
 *Troparia:*
@@ -303,7 +303,7 @@ Let us the people give glory unto God Who is in the highest, Who glorified His s
 *Both now: Theotokion:*
 Who can recount thy glory, O Pure Virgin? For the heavenly hosts glorify it, and we the earthly, falling down, glorify thee and magnify thee, singing: Rejoice, pure glory of the Orthodox!
 
-*Ode 6. Heirmos:*[^555]
+*Ode 6. Irmos:*[^555]
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side!
 
 *Troparia:*
@@ -326,7 +326,7 @@ All Christian generations praise and call thee blessed, and cry with love: O Sov
 *Kontakion, Tone 3:*[^558]
 Gathering together, O ye people, let us sing with praises of the lights of the world; for ye shone forth in this world: Pimen by many ascetical struggles, and Kuksha with the disciple by the preaching of the Word; and these three, standing with one mind before the Holy Trinity, shine as the sun and enlighten them that praise their memory with love!
 
-*Ode 7. Heirmos:*[^559]
+*Ode 7. Irmos:*[^559]
 In the Persian furnace, Abraham's children, kindled by love of piety rather than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
 *Troparia:*
@@ -340,7 +340,7 @@ Having foretold by the Holy Spirit the slaying of Kuksha and the disciple by the
 *Both now: Theotokion:*
 O thou who didst conceive in thy womb by the descent of the Holy Spirit: in the hour when we are to surrender our spirits unto the Lord and stand before His judgment seat, stand by through thine intercession and entreat His goodness concerning us, for nothing is impossible unto thine intercession!
 
-*Ode 8. Heirmos:*[^562]
+*Ode 8. Irmos:*[^562]
 Daniel, stretching out his hands, stopped the mouths of the lions in the pit; and the youths, lovers of piety, girded with virtue, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparia:*
@@ -358,7 +358,7 @@ O God-wise Pimen, seeing far off and foretelling things to come as a prophet of 
 *Both now: Theotokion:*
 Truly did the venerable one of God foresee thee, that thou art a helper unto people living in the world; we pray thee, O Sovereign Lady: help also us the infirm, that girded with power from thee, we may be able to bless the Lord unto all ages!
 
-*Ode 9. Heirmos:*[^564]
+*Ode 9. Irmos:*[^564]
 The Cornerstone, Christ, was cut out without hands from thee, the unhewn mountain, O Virgin, uniting disparate natures; therefore rejoicing, we magnify thee, O Mother of God!
 
 *Troparia:*

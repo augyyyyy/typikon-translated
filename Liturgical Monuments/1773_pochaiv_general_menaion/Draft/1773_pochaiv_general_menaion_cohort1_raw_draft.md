@@ -181,7 +181,7 @@ O prophet and herald of Christ: *(It is written at "Lord, I have cried," at Glor
 
 *If thou celebratest with Polyeleos:*  
 *Canon of the Theotokos to 4; and of the Saint to 8.*  
-*Tone 6. Ode 1. Heirmos:*[^17]  
+*Tone 6. Ode 1. Irmos:*[^17]  
 When Israel traversed the deep on foot as on dry land, beholding Pharaoh their pursuer drowning, they cried aloud: Let us sing a song of victory unto God!
 
 *Troparion 1:*  
@@ -196,7 +196,7 @@ Standing prophetically before God the Savior, pray now with boldness: to enlight
 *Theotokion:*  
 With most radiant beams the Sun that shone forth from thy holy womb illuminates the whole earth, O sovereign Lady; and enlightened thereby, we honor thee as the Mother of God.
 
-*Ode 3. Heirmos:*[^18]  
+*Ode 3. Irmos:*[^18]  
 There is none holy like Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession.
 
 *Troparion 1:*  
@@ -225,7 +225,7 @@ The all-glorious Mother of God, holier than the holy angels, let us unceasingly 
 *Cross-Theotokion:*  
 Come, all ye people, let us sing of Him Who was crucified for our sake; for Mary saw Him upon the Tree and said: Even though Thou sufferest crucifixion, Thou art my Son and my God.
 
-*Ode 4. Heirmos:*[^19]  
+*Ode 4. Irmos:*[^19]  
 Christ is my power, God and Lord, the venerable Church divinely sings, crying out with a pure mind, keeping festival in the Lord.
 
 *Troparion 1:*  
@@ -240,7 +240,7 @@ Being a prophet, ever illuminated by the rays of the Light-giver's radiance: enl
 *Theotokion:*  
 O all-pure Mary, destroy the turmoil of passions in my thoughts, and the storm of tribulations, having borne the Fountain of dispassion, O Virgin Mother.
 
-*Ode 5. Heirmos:*[^20]  
+*Ode 5. Irmos:*[^20]  
 With Thy divine light, O Good One, illuminate the souls of those who lovingly wake at dawn for Thee, I pray Thee, O Word of God, to know Thee, the true God, Who callest them out from the darkness of sin.
 
 *Troparion 1:*  
@@ -255,7 +255,7 @@ Having become a divine prophet, leading a pure life, thou wast a receptacle of t
 *Theotokion:*  
 The prophetic utterances, O most pure one, proclaimed thy childbearing by many types: and beholding now their fulfillment, we declare thee to be truly the Theotokos.
 
-*Ode 6. Heirmos:*[^21]  
+*Ode 6. Irmos:*[^21]  
 Beholding the sea of life surging with the tempest of temptations, I run to Thy calm haven and cry unto Thee: Lead up my life from corruption, O Greatly-Merciful One!
 
 *Troparion 1:*  
@@ -279,7 +279,7 @@ Thy pure heart, enlightened by the Spirit, became the most radiant receptacle of
 *Ikos:*  
 Enriched with the grace of prophecy, Thou didst learn the understanding of things to come in a manner worthy of God through the Spirit, O [Name], God-inspired, and Thou foretellest unto all the advent of Christ, and unto the nations, O most rich one, their divine calling: therefore we celebrate thy honorable memory, and sing to thee with love, and faithfully call thee blessed, crying unto thee, O glorious one: Pray unceasingly unto Christ God for all of us.
 
-*Ode 7. Heirmos:*[^23]  
+*Ode 7. Irmos:*[^23]  
 An angel made the furnace shed dew for the holy children, while the command of God consuming the Chaldeans convinced the tyrant to cry aloud: Blessed art Thou, O God of our fathers!
 
 *Troparion 1:*  
@@ -294,7 +294,7 @@ The prophets, illuminated by the Lord, foretell the knowledge of things to come;
 *Theotokion:*  
 The Word, Who of old gave existence unto all by His divine will, wishing to recall man, O pure one, dwelt within thy womb, O blessed one, who didst bear God in the flesh.
 
-*Ode 8. Heirmos:*[^24]  
+*Ode 8. Irmos:*[^24]  
 From the flame Thou didst pour forth dew upon the holy ones, and didst consume with water the sacrifice of the righteous one: for Thou doest all things, O Christ, only by Thy willing; Thee do we highly exalt unto all ages!
 
 *Troparion 1:*  
@@ -309,7 +309,7 @@ As a fire unto all sitting in darkness hast thou appeared, illuminating with div
 *Theotokion:*  
 Having given birth to God and the Lord, the Giver of life, thou hast stopped the unrestrained destruction of death, O most pure one, having put it to death: therefore we sing of thee unto all ages.
 
-*Ode 9. Heirmos:*[^25]  
+*Ode 9. Irmos:*[^25]  
 It is not possible for men to behold God, upon Whom the ranks of angels dare not gaze; but through thee, O all-immaculate one, the Word incarnate became visible unto men: Whom magnifying, with the heavenly hosts we call thee blessed.
 
 *Troparion 1:*  

@@ -5,7 +5,7 @@
 *Having beheld the Resurrection of Christ... Psalm 50.*
 
 *Resurrection Canon.*
-*Tone 3. Ode 1. Heirmos:*
+*Tone 3. Ode 1. Irmos:*
 He Who of old by divine gesture gathered the waters into one gathering, and divided the sea for the people of Israel, He is our God, most glorious is He; unto Him alone do we sing, for He hath been glorified.
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -21,7 +21,7 @@ All nations glorify thee as the true Theotokos, who without seed gavest birth; f
 
 *Another Canon, of the Cross and Resurrection.*
 *(Whose acrostic is: I sing a third hymn unto Thee, O Word of God.)*
-*Tone 3. Ode 1. Heirmos:*
+*Tone 3. Ode 1. Irmos:*
 Let us sing a new song, O ye peoples, unto Him Who was born of the Virgin for our salvation, and made earthly things one with the heavenly; for He hath been glorified.
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -33,7 +33,7 @@ As mortal indeed, willing death, did Christ, the treasury of life, taste of it; 
 
 *Another Canon, to the Most Holy Theotokos.*
 *(Whose acrostic is: I sing a third hymn unto thee, O Theotokos.)*
-*Ode 1. The same Heirmos:*
+*Ode 1. The same Irmos:*
 *Refrain: Most holy Lady Theotokos, save us.*
 *Troparion 1:*
 Every nature of heavenly beings bends the knee, O Virgin, unto Him Who was incarnate of thee, and with earthly beings, fittingly those beneath the earth; for He hath been glorified.
@@ -46,7 +46,7 @@ O the reconciliations that are in thee! For the Bestower of good things without 
 
 *Katavasia: I shall open my mouth:*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Almighty Master, Who broughtest all things from non-being into being, fashioned by the Word, perfected by the Spirit: establish me in Thy love.
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -60,7 +60,7 @@ The proclamation of piety to the nations covered the seas like water, O Lover of
 *Theotokion:*
 Glorious things were spoken of thee, O animate city of Him Who reigns for ever; for through thee, O Lady, God lived together with those upon earth.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Thou hast broken the bow of the enemy, and crushed the shields by Thy strength, O Master Christ, our confirmation. Holy art Thou, O Lord.
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -70,7 +70,7 @@ A purification from the defilements of idols hast thou been shown forth, O most 
 *Troparion 2:*
 That all we faithful may worship thee, O life-receiving tomb: in thee was buried and arose Christ, truly our God.
 
-*Another Canon. The same Heirmos:*
+*Another Canon. The same Irmos:*
 *Refrain: Most holy Lady Theotokos, save us.*
 *Troparion 1:*
 A rod from the root of Jesse, the Virgin, having prophetically blossomed, shone forth Thee as a flower unto us, O Christ. Holy art Thou, O Lord.
@@ -78,7 +78,7 @@ A rod from the root of Jesse, the Virgin, having prophetically blossomed, shone 
 *Troparion 2:*
 That Thou mightest make the earthborn partakers of divinity, Thou, having impoverished Thyself, didst assume our flesh from the Virgin. Holy art Thou, O Lord.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou hast established a steadfast love toward us, O Lord; for Thine only-begotten Son Thou gavest over unto death for us. Therefore we cry unto Thee, giving thanks: Glory to Thy power, O Lord!
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -95,7 +95,7 @@ With a mortal body, O Life, Thou didst partake of death, because of the sufferin
 *Theotokion:*
 Remember, O Christ, the flock which Thou hast acquired by Thy passion, having accepted the merciful entreaties of Thy most glorious Mother; and having visited the afflicted, deliver it by Thy power, O Lord.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Having heard the strange and ineffable mystery of Thy nativity, I feared, and rejoicing I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -108,7 +108,7 @@ The dead indeed whom death had swallowed up, it gave back; and the corrupting re
 *Theotokion:*
 O Mary pure, golden censer, without confusion as One of the Trinity God the Word, having descended into thee and become incarnate, filled the world with sweet fragrance.
 
-*Another Canon. The same Heirmos:*
+*Another Canon. The same Irmos:*
 *Refrain: Most holy Lady Theotokos, save us.*
 *Troparion 1:*
 O Master Who didst set the mountains by the measure of divine wisdom, Thou art the stone hewn from the Virgin without hands. Glory to Thy power, O Lover of mankind!
@@ -119,7 +119,7 @@ Thou hast healed our ailing nature, O Master, having united it entirely, most af
 *Troparion 3:*
 Thou art my portion, O Lord, and desired inheritance, Who hast united me from the Virgin, O Word, unto Thy hypostasis, having become a hypostasis in the flesh.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Unto Thee do I rise early, the Creator of all, Who surpassest every mind in peace; for Thy commandments are light, wherein do Thou guide me.
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -136,7 +136,7 @@ Thy peace grant unto Thy churches, O Christ, through the invincible power of Thy
 *Theotokion:*
 A holy tabernacle and more spacious than the heavens, as having received the Word of God Whom all creation cannot contain, thou alone hast been shown forth, O Ever-Virgin.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Upon earth Thou wast seen, the Invisible One, and willingly didst live together with men, O Incomprehensible One; and rising early unto Thee, we praise Thee, O Lover of mankind.
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -146,7 +146,7 @@ Being pierced with a spear in Thy side, O my Christ, Thou hast released from the
 *Troparion 2:*
 Being equal in essence unto the Father, Thou didst raise from the dead the sacred temple of Thine all-pure and all-honorable body, O Christ our Savior.
 
-*Another Canon. The same Heirmos:*
+*Another Canon. The same Irmos:*
 *Refrain: Most holy Lady Theotokos, save us.*
 *Troparion 1:*
 O Word of God, Thy Son, O Virgin, the Maker of Adam the first-formed, is not a creature, though He created for Himself an animate flesh from thee.
@@ -154,7 +154,7 @@ O Word of God, Thy Son, O Virgin, the Maker of Adam the first-formed, is not a c
 *Troparion 2:*
 Equal to the Father, Thy Son, O Virgin, the Word of God, is a perfect Hypostasis in two natures, Jesus the Lord, perfect God and man.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The lowest abyss of sins hath compassed me, and my spirit fails; but stretch out Thine exalted arm, O Master, and save me, O Helmsman, as Thou didst Peter.
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -167,7 +167,7 @@ The slayer of men received slaying, beholding the slain one brought to life; the
 *Theotokion:*
 O All-Pure One, who alone beyond understanding art mediator between the Creator and mankind, pray that thy Son may be merciful and compliant unto thy servants who have sinned.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Jonah, having become a natural figure of the habitation that is in the nethermost Hades, cried aloud: Bring up my life from corruption, O Lover of mankind!
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -180,7 +180,7 @@ By wounds Wast Thou tried, and those wounded by Hades Thou didst raise together 
 *Troparion 2:*
 The gates of Hades are opened unto Thee with fear, O Christ, and the vessels of the enemy are despoiled. Therefore the women met Thee, having received joy instead of sorrow.
 
-*Another Canon. The same Heirmos:*
+*Another Canon. The same Irmos:*
 *Refrain: Most holy Lady Theotokos, save us.*
 *Troparion 1:*
 He Who is according to our nature is depicted from the incorrupt Virgin: He Who is indivisible in form, having become a man in form and substance, yet without changing in His divinity.
@@ -194,7 +194,7 @@ Thou didst rise today from the tomb, O Compassionate One, and didst lead us up f
 *Ikos:*
 Let heaven and earth dance today, and praise Christ God with one mind, for He hath raised the prisoners from the graves. All creation rejoices together, offering worthy hymns to the Creator of all and our Redeemer; for having led men up from Hades today as the Giver of life, He exalts them together into the heavens, and casts down the haughtiness of the enemy, and smashes the gates of Hades by the divine dominion of His power.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 As of old Thou didst bedew the three pious children in the Chaldean flame with the radiant fire of divinity, so also enlighten us who cry: Blessed art Thou, O God of our fathers!
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -213,7 +213,7 @@ Let us praise the good Spirit together with the Father, and with the Only-begott
 
 Godhead, crying: Blessed art Thou, O God of our fathers!
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 The proud tyrant became the plaything of children; for having trampled underfoot the sevenfold flame as dust, they sang: Blessed art Thou, O Lord, God of our fathers.
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -226,7 +226,7 @@ Fearful Hades, having received the One Who is mighty in divinity, the Giver of i
 *Theotokion:*
 A costly treasure, O blessed one, hast thou been shown forth, O All-Pure One, unto them that confess thee with a pure heart as Mother of God; for from thee was incarnate the God of our fathers.
 
-*Another Canon. The same Heirmos:*
+*Another Canon. The same Irmos:*
 *Refrain: Most holy Lady Theotokos, save us.*
 *Troparion 1:*
 The Lord of glory, Who holds the heavenly powers, Who sits with the Father, being borne by virginal hands: Blessed art Thou, O Lord, God of our fathers.
@@ -237,7 +237,7 @@ Fierce was death; but having become God-hypostatic flesh from the Virgin, Thou h
 *Troparion 3:*
 We all have known thee as Theotokos, who gavest birth to God; for thou hast borne One of the Trinity Who was incarnate of thee. Blessed, O All-Pure One, is the Fruit of thy womb.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 United with the unbearable fire, the youths, champions of piety, unharmed by the flame, sang the divine hymn: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages!
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -256,7 +256,7 @@ A temple of God hast thou been shown forth, an animate receptacle, and an ark; f
 
 kind hast thou reconciled, O all-pure Mother of God; and worthily, all we works praise thee, and supremely exalt thee unto all ages.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 The God-beholding children quenched the flame of material fire with the immaterial, and sang: Bless the Lord, all ye works of the Lord.
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -269,7 +269,7 @@ Having fallen asleep indeed as mortal, Thou didst rise as immortal, O Savior, an
 *Glory... Trinitarian:*
 Let us piously serve the tri-hypostatic Godhead, ineffably united, and let us sing: Bless the Lord, all ye works of the Lord, praise and supremely exalt Him unto the ages.
 
-*Another Canon. The same Heirmos:*
+*Another Canon. The same Irmos:*
 *Both now... Theotokion:*
 The noetic ranks hast thou surpassed, as Mother, and art near unto God. We bless, O blessed Virgin, thy Childbearing, and supremely exalt it unto all ages.
 
@@ -278,7 +278,7 @@ Natural beauty hast thou shown forth most fair, flashing forth the flesh of the 
 
 *Then: "My soul magnifies the Lord," with the refrain: "More honorable than the Cherubim."*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 A new and godlike marvel! For the Lord manifestly passes through the shut door of virginity: naked in His entrance, and at His departure God appeared bearing flesh, and the door remains shut. Her do we ineffably magnify as the Mother of God.
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -297,7 +297,7 @@ fore as the Fountain of ever-living light do we magnify Thee.
 *Theotokion:*
 A receptacle of light did He show thee forth, O Pure One, when God was ineffably and unchangeably incarnate of thee, having lifted up Adam's substance upon the Cross: having become the Firstborn from the dead, God abides in the highest, together with the Father and the divine Spirit glorified.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Wounded by the sweet arrow of thine all-pure childbearing, O Pure One, marveling at thy most desirable beauty, with angelic hymns do we worthily magnify thee as the Mother of God.
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
@@ -307,7 +307,7 @@ Honor for all men hast Thou poured forth from dishonorable death; having tasted 
 *Troparion 2:*
 Thou hast saved me, having risen from the tomb, O Christ, and didst ascend and bring me unto Thy Father and Begetter, and didst seat me together at His right hand, through the tender-heartedness of Thy mercy, O Lord.
 
-*Another Canon. The same Heirmos:*
+*Another Canon. The same Irmos:*
 *Refrain: Most holy Lady Theotokos, save us.*
 *Troparion 1:*
 Satiety of thy praises, O Virgin, can never come unto the pious faithful; for receiving desire upon divine and spiritual desire, they magnify thee as the Mother of God.

@@ -77,9 +77,9 @@ When the Master and Creator of all shall come to judge the whole earth, * count 
 *After Psalm 50, Sticheron, Tone 6:*  
 O venerable, thrice-blessed, most holy father, * good shepherd and disciple of Christ the Chief Shepherd, * who didst lay down thy life for the sheep: * do thou also now, O all-praised theologian Gregory, * ask by thy prayers that great mercy be granted unto us.[^2499]  
 
-*Canon of the most holy Birthgiver of God with the Heirmos on 6, and two of the Saint on 8.*  
+*Canon of the most holy Birthgiver of God with the Irmos on 6, and two of the Saint on 8.*  
 *Canon of the Birthgiver of God, Tone 8.*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone is gloriously glorified.[^2500]  
 
 *Troparion:*  
@@ -93,7 +93,7 @@ The race of Adam, led up through thee, O Birthgiver of God, unto the beatitude t
 
 *Then the Canon of the Saint, whose acrostic is: "I sing the divinely-speaking, ever-memorable Gregory."*  
 *A composition of Theophanes. Tone 1.*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Christ is born, give ye glory! Christ comes from heaven, meet ye Him! Christ is on earth, be ye exalted! Sing unto the Lord, all the earth, and with gladness hymn Him, O ye peoples, for He is glorified![^2504]  
 
 *Troparion:*  
@@ -110,7 +110,7 @@ Making the mind master, thou didst restrain carnal passions; and having become c
 The Wisdom of God built Himself a temple, having dwelt within thy most immaculate womb, O full of grace: and having united Himself hypostatically beyond understanding unto this [flesh], O pure one, He appeared as man.[^2508]  
 
 *Another Canon, a composition of Cosmas the Monk, Tone the same.*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Moses the beholder of God proclaims the praise beforehand unto Israel, and Mariam leads the wise women in the song of victory: Let us all sing unto God our Redeemer![^2509]  
 
 *Troparion:*  
@@ -125,7 +125,7 @@ Wishing in His tender mercy to recall human nature once more from death and corr
 *Katavasia:*  
 *The sun once looked down upon the dry land born of the deep...*[^2513]  
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Thou art the confirmation of those that flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.[^2514]  
 
 *Troparion:*  
@@ -137,7 +137,7 @@ Thou wast the setting-aright of our foremother Eve, having given birth unto Chri
 *Troparion:*  
 Gird me with power, O all-pure one, who in truth didst give birth in the flesh unto God, the hypostatic Power of the Father.[^2517]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 Unto the Son begotten incorruptibly of the Father before the ages, and in these latter times incarnate seedlessly of the Virgin, unto Christ God let us cry: Thou Who hast exalted our horn, holy art Thou, O Lord![^2518]  
 
 *Troparion:*  
@@ -155,7 +155,7 @@ A fiery-inspired rhetor, a divinely-speaking lute of grace, having sounded forth
 *Theotokion:*  
 O Birthgiver of God, Queen of all creation, cease not praying unto Christ the King of all, Whom thou didst bear for us unto the salvation of those upon earth, to save those who hymn thee.[^2522]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 Having undoubtingly promised the venerable Samuel unto God before conception, the holy mother Anna now rejoicing sings with us: My heart is established in the Lord![^2523]  
 
 *Troparion:*  
@@ -180,7 +180,7 @@ Having slipped through evil thoughts, I have fallen into the depths...
 === LEAF p367 ===
 ...of sin, and groaning I cry unto thee from the heart, O all-pure one: * make marvelous upon me thy rich mercy * and the boundless abyss of thy compassion * and the unnumbered wealth of thy bounties, * and grant me repentance and forgiveness of transgressions, * that with love I may cry unto thee: * Pray Christ God to grant me remission of transgressions; * for I, thy servant, have thee as my hope.[^2530]  
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 I heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and I glorified Thy divinity.[^2531]  
 
 *Troparion:*  
@@ -192,7 +192,7 @@ Enlightened, we all know thee as the Birthgiver of God, O all-pure one; for thou
 *Troparion:*  
 Grant us cleansing of our ignorances, for Thou art without sin, and give peace unto Thy world, O God, through the prayers of her that bore Thee.[^2534]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 A rod from the root of Jesse and a flower from him, O Christ, Thou hast budded forth from the Virgin; from the mountain overshadowed and dense, O praised One, Thou hast come, incarnate from the unwedded [Maiden], O immaterial One and God: Glory to Thy power, O Lord![^2535]  
 
 *Troparion:*  
@@ -213,7 +213,7 @@ Thou didst raise up Adam who had fallen in understanding, O all-immaculate one, 
 === LEAF p368 ===
 ...food, thou didst lead him up, O Birthgiver of God.[^2540]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 Standing with the marvelous Habbakuk upon thy divine watch, O Gregory, and having known Him Who sits upon the cherubic shoulders, thou wast a proclaimer of universal salvation, ever crying: Glory to Thy power, O Lord![^2541]  
 
 *Troparion:*  
@@ -228,7 +228,7 @@ Thou wast revealed as a spiritual mountain, from which the precious Stone was cu
 *Katavasia:*  
 *Thy virtue has covered the heavens, O Christ...*[^2545]  
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Rising early from the night we cry unto Thee: O Lord, save us; for Thou art our God, besides Thee we know none other.[^2546]  
 
 *Troparion:*  
@@ -240,7 +240,7 @@ The angelic ranks and the assemblies of men minister unto thy childbearing, O al
 *Troparion:*  
 O Mary, unwedded Birthgiver of God, make vain the hopes of the enemies, and gladden those who hymn thee.[^2549]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 Being the God of peace and Father of bounties, Thou hast sent unto us the Angel of Thy great counsel, granting peace; therefore, guided unto the light of divine knowledge, rising early from the night we glorify Thee, O Lover of mankind.[^2550]  
 
 *Troparion:*  
@@ -256,7 +256,7 @@ Wisely didst thou desire to behold Him Who is, O divinely-speaking one, as once 
 *Theotokion:*  
 He Who of old fashioned Eve thy foremother is fashioned from thee, manifestly healing and loosing her condemnation and disobedience, as the compassionate One and Master of all, O Birthgiver of God, Virgin Mother.[^2554]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 The burning coal that was once applied unto the lips of Isaiah, taken by the seraph with tongs, having been applied: and he, cleansed, proclaimed unto all to learn righteousness.[^2555]  
 
 *Troparion:*  
@@ -271,7 +271,7 @@ Having received Light of Light, the co-beginningless only-begotten Word of the F
 *Katavasia:*  
 *As Isaiah saw the coal in a figure...*[^2559]  
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Grant me a robe of light, Thou that clothest Thyself with light as with a garment, O most merciful Christ our God.[^2560]  
 
 *Troparion:*  
@@ -283,7 +283,7 @@ As God the Deliverer of souls, Thy childbearing, O Mother and Bride of God, is w
 *Troparion:*  
 The Word of God revealed thee unto earthborn men as the heavenly ladder, O Birthgiver of God; for through thee He came down unto us.[^2563]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 From the belly the sea monster cast forth Jonah like a babe, just as it had received him; and the Word, having dwelt within the Virgin and taken flesh, came forth, having preserved her incorrupt: for He kept unharmed her that bore Him, suffering no corruption.[^2564]  
 
 *Troparion:*  
@@ -304,7 +304,7 @@ Thou wast revealed as a new God-given Samuel, given unto God even before concept
 *Theotokion:*  
 As a clean scroll receiving the written Word, formerly uncircumscribed in Godhead, thou wast foreknown by the prophets and of old, O Virgin Mother Mary, Bride of God: for thou didst ineffably contain in thy womb the Incontainable One.[^2569]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 Having suffered confinement in the deep to escape the tempest, and by the casting of lots, and caught in the mouth of the sea monster, Jonah remained unharmed, but cried: Unto Thee let my life ascend, O Christ![^2570]  
 
 *Troparion:*  

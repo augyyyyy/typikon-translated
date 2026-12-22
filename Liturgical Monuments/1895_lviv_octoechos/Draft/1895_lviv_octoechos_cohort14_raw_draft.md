@@ -163,7 +163,7 @@ All beyond thought, all most glorious are thy mysteries, O Theotokos! Sealed in 
 *On Saturday at Compline.*
 *Canon to the Most-holy Theotokos.*
 *(Which let them also sing who are suffering from slander, in sorrows and misfortunes).*
-*Tone 2. Ode 1. Heirmos:* An over-armed power once cast down the whole army of Pharaoh into the deep; but the incarnate Word destroyed all-wicked sin, the most-glorious Lord, for gloriously is He glorified.
+*Tone 2. Ode 1. Irmos:* An over-armed power once cast down the whole army of Pharaoh into the deep; but the incarnate Word destroyed all-wicked sin, the most-glorious Lord, for gloriously is He glorified.
 
 *Refrain: Most-holy Lady Theotokos, save us.*
 *Troparion 1:* Thou who art readily obedient unto all in affliction, and helpest in sorrow, O good Theotokos, grant grace unto them that dare to sing of thee, O Sovereign Lady, Joy of all that sorrow.
@@ -177,7 +177,7 @@ All beyond thought, all most glorious are thy mysteries, O Theotokos! Sealed in 
 *Both now... Theotokion:*
 Take away the reproach of men and the slanders of plotters from me, O Theotokos, I pray thee, that I may fervently glorify the Lord, Whom thou didst nourish.
 
-*Ode 3. Heirmos:* Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who sing unto Thee.
+*Ode 3. Irmos:* Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who sing unto Thee.
 
 *Troparion 1:* Dispel the worldly plots of enemies, O Theotokos, and fail not through thy prayers to preserve us who praise thee.
 
@@ -189,7 +189,7 @@ Take away the reproach of men and the slanders of plotters from me, O Theotokos,
 *Both now... Theotokion:*
 Unquenchable lamp, dawn that shines ever: enlighten me who am held fast in the night of sorrows by thy prayers, O thou who didst bear Christ, the Sun of glory.
 
-*Ode 4. Heirmos:* I heard, O Lord, Thy voice, which Thou didst say: The voice of one crying in the wilderness, for Thou didst thunder over many waters, bearing witness to Thy Son; filled wholly with the descending Spirit, he cried aloud: Thou art Christ, the Wisdom and Power of God.
+*Ode 4. Irmos:* I heard, O Lord, Thy voice, which Thou didst say: The voice of one crying in the wilderness, for Thou didst thunder over many waters, bearing witness to Thy Son; filled wholly with the descending Spirit, he cried aloud: Thou art Christ, the Wisdom and Power of God.
 
 *Troparion 1:* Thee, the bridge of salvation, the ungrudging prayer, the firm intercession, do we entreat: have compassion and behold our sorrow, sicknesses, afflictions, and passions; and graciously visit us, O Mother of God, granting swift joy.
 
@@ -204,7 +204,7 @@ Bring down, O Sovereign Lady, the haughty neck of the enemies who speak great th
 === LEAF p140 ===
 ...-tory grant unto them that call upon thee, O Mother of God, granting swift joy.
 
-*Ode 5. Heirmos:* The Coal shown forth unto Isaiah, the Sun from the virginal womb hath shone forth, granting the enlightenment of the knowledge of God unto them that wandered in darkness.
+*Ode 5. Irmos:* The Coal shown forth unto Isaiah, the Sun from the virginal womb hath shone forth, granting the enlightenment of the knowledge of God unto them that wandered in darkness.
 
 *Troparion 1:* True intercessor, hope of Christians, O Full of grace, receive supplication from us who diligently call upon thee, and make prayer unto thee.
 
@@ -216,7 +216,7 @@ Bring down, O Sovereign Lady, the haughty neck of the enemies who speak great th
 *Both now... Theotokion:*
 Who can count the abyss of the intercessions of thy power, O Pure One? Therefore come swiftly unto us who are in distress.
 
-*Ode 6. Heirmos:* Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy compassion: from corruption, O God, bring me up.
+*Ode 6. Irmos:* Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy compassion: from corruption, O God, bring me up.
 
 *Troparion 1:* Being the mediatress of chastity, appear now unto them that call upon thee, and deliver us from all misfortunes and tribulations, O Bride of God.
 
@@ -233,4 +233,4 @@ Having given birth unto the Lord without knowing man, thou didst appear after bi
 *Sessional Hymn, Tone 2:*
 Fervent prayer, and invincible wall, fountain of mercy, haven of the world: diligently do we cry unto thee: O Theotokos and Sovereign Lady, come swiftly, and deliver us from tribulations, O thou who alone art our speedy defender.
 
-*Ode 7. Heirmos:* That Thou mightest clearly prefigure Thy most glorious birthgiving from the Virgin, O Christ, unconsumed...
+*Ode 7. Irmos:* That Thou mightest clearly prefigure Thy most glorious birthgiving from the Virgin, O Christ, unconsumed...

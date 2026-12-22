@@ -16,7 +16,7 @@ Taking upon Himself human nature without change, O most pure Theotokos, thy Son 
 
 Let all creation bless the Lord, and exalt Him unto all ages!
 
-*Ode 9. Heirmos: A type of the pure childbirth was shown by the burning bush...*
+*Ode 9. Irmos: A type of the pure childbirth was shown by the burning bush...*
 
 Save, O Savior of creation, Thy honorable and rational servants from demonic assault and malice, O most holy, consubstantial Trinity; and ever preserve Thy flock unharmed by adversity.
 
@@ -102,15 +102,15 @@ Unto the Holy Spirit belong honor and worship, glory and dominion, as is worthy 
 
 "Now will I arise," says the Lord. *Verse:* The words of the Lord are pure words. *Then:* Let every breath praise the Lord. *Verse:* Praise God in His saints. *Matins Gospel of the Resurrection. Having seen the Resurrection of Christ... Psalm 50.*
 
-*Canon of the Resurrection, Tone 1, Ode 1. Heirmos:[^17]*
+*Canon of the Resurrection, Tone 1, Ode 1. Irmos:[^17]*
 
-*Heirmos:* Thy victorious right hand has been glorified in strength in a manner befitting God; for that immortal hand, as all-powerful, shattered the adversaries,
+*Irmos:* Thy victorious right hand has been glorified in strength in a manner befitting God; for that immortal hand, as all-powerful, shattered the adversaries,
 
 === LEAF p14 ===
 
 **[Left Page — Fol. 11v]**
 
-*(Ode 1 Heirmos — concluded):*
+*(Ode 1 Irmos — concluded):*
 
 renewing for the Israelites a pathway through the deep.
 
@@ -142,7 +142,7 @@ Thou didst conceive God, O daughter, and in virginity didst give birth unto Chri
 
 *Another Canon, to the Theotokos:*
 
-*Heirmos: Thy victorious right hand...*
+*Irmos: Thy victorious right hand...*
 
 What worthy hymn can our weakness bring unto thee, save that joyous song which Gabriel mystically taught us: Rejoice, O Virgin Theotokos, Mother unwedded!
 
@@ -158,7 +158,7 @@ An impassable abyss is the mystery of thy incomprehensible childbirth, O all-pur
 
 *Ode 3:*
 
-*Resurrection Canon. Heirmos:* O Thou Who alone knowest the weakness of human nature, and hast mercifully clothed Thyself therein, gird me from on high with power to cry unto Thee: Holy art Thou, O living temple of Thine ineffable glory, O Lover of mankind!
+*Resurrection Canon. Irmos:* O Thou Who alone knowest the weakness of human nature, and hast mercifully clothed Thyself therein, gird me from on high with power to cry unto Thee: Holy art Thou, O living temple of Thine ineffable glory, O Lover of mankind!
 
 Being my God, O Good One, Thou didst take pity on me who was fallen, and didst deign to come down unto me; and by Thy crucifixion Thou didst raise me up, so that I cry
 
@@ -172,7 +172,7 @@ Being hypostatic Life, O Christ, Thou as merciful God didst clothe Thyself in me
 
 Having conceived God in thy womb through the Holy Spirit, O Virgin, thou didst remain unburnt; for the bush burning without being consumed clearly prefigured thee, who didst receive the uncontainable fire.
 
-*Canon of the Cross. Heirmos: Unto the One begotten of the Father before the ages...*
+*Canon of the Cross. Irmos: Unto the One begotten of the Father before the ages...*
 
 Unto Christ God, Who took the lost sheep upon His shoulders, and by the Tree cast down its transgressions, let us cry aloud: Thou Who hast exalted our horn, holy art Thou, O Lord!
 
@@ -190,7 +190,7 @@ and through His bodily presence clearly tended the nations by the Apostles in tr
 
 Unto Christ, Who was willingly incarnate without seed from the Virgin, and Who by divine power preserved the pure Virgin even after childbirth, unto Him Who is God over all let us cry: Holy art Thou, O Lord!
 
-*Canon of the Most Holy Theotokos. Heirmos: O Thou Who alone knowest...*
+*Canon of the Most Holy Theotokos. Irmos: O Thou Who alone knowest...*
 
 A light cloud do we unerringly name thee, O Virgin, instructed by prophetic utterances; for upon thee the Lord came down to destroy the handwritings of Egyptian delusion, and to enlighten those who serve them.
 
@@ -204,7 +204,7 @@ childbirth.
 
 *Ode 4:*
 
-*Resurrection Canon. Heirmos:* Seeing thee with prophetic eyes as a mountain overshadowed by the grace of God, Habakkuk proclaimed that from thee would come forth the Holy One of Israel, for our salvation and renewal.
+*Resurrection Canon. Irmos:* Seeing thee with prophetic eyes as a mountain overshadowed by the grace of God, Habakkuk proclaimed that from thee would come forth the Holy One of Israel, for our salvation and renewal.
 
 Who is this Savior Who comes forth from Edom, wearing a crown of thorns, clad in crimson garments, hanging upon the Tree? He is the Holy One of Israel, for our salvation and renewal.
 
@@ -222,7 +222,7 @@ We know thee to be the tree of life, O Daughter; for no death-bearing fruit blos
 
 but rather the enjoyment of eternal life, for our salvation and renewal.
 
-*Canon of the Cross. Heirmos: Rod of the root of Jesse...*
+*Canon of the Cross. Irmos: Rod of the root of Jesse...*
 
 Who art Thou that comest fair from Edom, and this redness of garments from the vineyard of Bozrah?[^21] Fair as God, and as earthly clad in crimson bodily attire through blood, unto Whom we the faithful sing: Glory to Thy power, O Lord!
 
@@ -236,7 +236,7 @@ Thou hast discharged the ancient debt of Eve, O all-hymned one, for the sake of 
 
 Christ came forth from thee, one Person twofold in perfection.
 
-*Canon of the Most Holy Theotokos. Heirmos: Habakkuk with prophetic eyes...*
+*Canon of the Most Holy Theotokos. Irmos: Habakkuk with prophetic eyes...*
 
 Hear of these marvels, O heaven, and give ear, O earth: that the daughter of fallen, dust-formed Adam was made Mother unto God, and gave birth unto her own Creator, for our salvation and renewal.
 
@@ -246,7 +246,7 @@ We hymn thy great and awesome mystery; for hidden from the angelic ranks above t
 
 *Ode 5:*
 
-*Resurrection Canon. Heirmos:* O Christ Who didst shine forth the radiance of Thy coming, and didst hallow the ends of the world by Thy Cross, enlighten with the light of Thy divine knowledge the hearts of those who praise Thee in orthodox faith.
+*Resurrection Canon. Irmos:* O Christ Who didst shine forth the radiance of Thy coming, and didst hallow the ends of the world by Thy Cross, enlighten with the light of Thy divine knowledge the hearts of those who praise Thee in orthodox faith.
 
 The Jews put to death upon the tree of the Cross the Lord, the great Shepherd of the sheep; but He Himself
 
@@ -264,7 +264,7 @@ Having proclaimed humility by Thy Cross, Thou didst preach remission unto the ca
 
 Despise not the petitions of those who ask in faith, O all-hymned one, but accept them, and carry them up unto Thy Son, O most pure one, unto God the only Benefactor; for thee have we acquired as an intercessor.
 
-*Canon of the Cross. Heirmos: As Thou art the God of peace and Father of compassions...*
+*Canon of the Cross. Irmos: As Thou art the God of peace and Father of compassions...*
 
 O the depth of the riches and wisdom of God! Comprehending the wise, the Lord has delivered us from their craftiness; for having suffered willingly in the weakness of flesh, by His own power He raised up the dead man, making him alive.
 
@@ -276,7 +276,7 @@ Being God, Christ unites Himself with flesh for our sake, is crucified, dies, an
 
 O Holy of Holies, pure Virgin, thou didst give birth unto Christ the Redeemer, the Holy of Holies Who hallows all things; therefore do we proclaim thee Queen and Sovereign Lady of all creation, as Mother of the Creator.
 
-*Canon of the Most Holy Theotokos. Heirmos: O Christ Who didst shine forth...*
+*Canon of the Most Holy Theotokos. Irmos: O Christ Who didst shine forth...*
 
 The heavenly powers rejoice beholding thee, and human assemblies make merry with them; for they have been united through thy childbirth, O Virgin Theotokos; therefore do we worthily glorify thee.
 
@@ -294,7 +294,7 @@ Every song of praise offered by the world above glorifies the Virgin Mother of G
 
 *Ode 6:*
 
-*Resurrection Canon. Heirmos:* The lowest abyss has surrounded us, and there is none to deliver; we are accounted as sheep for the slaughter. Save Thy people, O our God, for Thou art the strength of the weak, and their restoration!
+*Resurrection Canon. Irmos:* The lowest abyss has surrounded us, and there is none to deliver; we are accounted as sheep for the slaughter. Save Thy people, O our God, for Thou art the strength of the weak, and their restoration!
 
 By the transgression of the first-fashioned man were we grievously wounded; but by Thy bruise have we been healed, O Lord, wherewith Thou wast wounded for our sake, O Christ; for Thou art the strength of the weak, and their restoration.
 
@@ -308,7 +308,7 @@ O Almighty One, shattering his power by Thy dominion; for Thou art Life, Light, 
 
 The forefathers of our race rejoice in thee, O pure Virgin, having received back Eden through thee, which they had lost through transgression; for thou art pure both before childbirth and after childbirth.
 
-*Canon of the Cross. Heirmos: The sea monster cast out Jonah...*
+*Canon of the Cross. Irmos: The sea monster cast out Jonah...*
 
 Being the impassible and immaterial Mind, Christ God unites Himself to the human mind, mediating by the divine nature and the coarseness of flesh; and being entirely joined unto me, He is entirely exchanged for me, that being crucified He might grant salvation unto me who was fallen.[^22]
 
@@ -326,7 +326,7 @@ and through sufferings receives impassibility; glorified upon the throne as Son,
 
 Without parting from the bosom of His unoriginate Father, He took up His abode in the womb of the pure Maiden, and He Who was immortal before becomes incarnate without a father: Christ Who reigns in righteousness, Whose generation is incalculable, awesome, and ineffable.
 
-*Canon of the Most Holy Theotokos. Heirmos: The lowest abyss has surrounded us...*
+*Canon of the Most Holy Theotokos. Irmos: The lowest abyss has surrounded us...*
 
 The heavenly ranks stand in servile awe before thy childbirth, worthily marveling at thy seedless conception, O ever-virgin; for thou art pure both before childbirth and after childbirth.
 
@@ -340,7 +340,7 @@ as all-powerful.
 
 *Ode 7:*
 
-*Resurrection Canon. Heirmos:* Thee, O Theotokos, do we the faithful perceive as a spiritual furnace; for just as the Exalted One saved the three youths, so He has renewed the world, being made complete within thy womb: the praised God of our fathers, blessed art thou!
+*Resurrection Canon. Irmos:* Thee, O Theotokos, do we the faithful perceive as a spiritual furnace; for just as the Exalted One saved the three youths, so He has renewed the world, being made complete within thy womb: the praised God of our fathers, blessed art thou!
 
 The earth was seized with fear, and the sun hid itself, and the light was darkened; the divine veil of the temple was rent in twain, and the rocks were split; for upon the Cross hangs the Righteous One: the praised and all-glorious God of our fathers!
 

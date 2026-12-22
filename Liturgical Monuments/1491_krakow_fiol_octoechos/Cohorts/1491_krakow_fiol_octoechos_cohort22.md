@@ -92,7 +92,7 @@
 
 *Theotokion:* Rejoice, O Virgin Theotokos, for thou didst bear the heavenly King, the Savior and Enlightener of our souls!
 
-*On Monday [at Matins], Canon of Repentance [to our Lord Jesus Christ], Ode 1, Tone 1. Heirmos:*[^253] Thy victorious right hand has been glorified in strength in a manner fitting for God; for that immortal [right hand], being all-powerful, shattered the adversaries, renewing a path through the deep for the Israelites, for He has been glorified!
+*On Monday [at Matins], Canon of Repentance [to our Lord Jesus Christ], Ode 1, Tone 1. Irmos:*[^253] Thy victorious right hand has been glorified in strength in a manner fitting for God; for that immortal [right hand], being all-powerful, shattered the adversaries, renewing a path through the deep for the Israelites, for He has been glorified!
 
 *Troparion:* Consume the multitude of my sins by the multitude of Thy compassions, and grant me a thought of conversion, that I may glorify Thy goodness which surpasses the mind!
 
@@ -100,7 +100,7 @@
 
 *Theotokion:* The ranks of bodiless powers praise thee, O all-hymned Virgin, who didst bear the uncircumscribed God incarnate, and didst remain a virgin, even as before childbirth, O all-pure one!
 
-*Another Canon to the Angels, Tone 1. Heirmos: Delivered from bitter slavery...*
+*Another Canon to the Angels, Tone 1. Irmos: Delivered from bitter slavery...*
 
 === LEAF p217 ===
 *Troparion:* Standing before the throne, before the Master, O all-holy Angels: entreat the Word, the Angel of great counsel, Who with the Father without beginning is in the Spirit, for us who praise you in hymns!
@@ -111,7 +111,7 @@
 
 *Theotokion:* God, Who adorned the ranks of the higher powers, took up His abode in thy most pure womb, O Theotokos, higher than the Seraphim, and was made flesh without change!
 
-*Ode 3. Heirmos:*[^254] O Thou Who alone knowest the weakness of human nature, and hast mercifully clothed Thyself therein: gird me with power from on high, that I may sing unto Thee, the spiritual temple of Thine ineffable glory, O Lover of mankind!
+*Ode 3. Irmos:*[^254] O Thou Who alone knowest the weakness of human nature, and hast mercifully clothed Thyself therein: gird me with power from on high, that I may sing unto Thee, the spiritual temple of Thine ineffable glory, O Lover of mankind!
 
 *Troparion:* Have mercy on me, O only Good One, have mercy! As the publican I cry unto Thee with fear, bearing a multitude of sins with myself, and covered with the weight of transgressions, and filled with immeasurable shame!
 
@@ -119,7 +119,7 @@
 
 *Theotokion:* O holy, all-pure one, thou didst bear the Holy One Who rests in the saints, the Son and Word co-beginningless with the Father, Who sanctifies the world and shines forth with goodness!
 
-*Another Heirmos, the same:* To the divine light the Seraphim drawing near, filled with abundant...
+*Another Irmos, the same:* To the divine light the Seraphim drawing near, filled with abundant...
 
 === LEAF p218 ===
 ...satisfaction, having shone forth first in brightness, as secondary lights they are deified by the Godhead!
@@ -130,7 +130,7 @@
 
 *Theotokion:* Gabriel was counted worthy to behold the transcendent Word, O all-hymned Virgin, and brought unto thee the joyful voice, plainly proclaiming the conception of the Word and declaring the ineffable childbirth!
 
-*Ode 4. Heirmos:*[^255] Seeing with far-seeing eyes the mountain shadowed by the grace of God, Habakkuk proclaimed that the Holy One of Israel should go forth from thee, for our salvation and renewal!
+*Ode 4. Irmos:*[^255] Seeing with far-seeing eyes the mountain shadowed by the grace of God, Habakkuk proclaimed that the Holy One of Israel should go forth from thee, for our salvation and renewal!
 
 *Troparion:* Unto whom shall I liken thee, O my wretched soul, working wicked and grievous deeds? But turn and cry unto Him Who willfully became poor for thy sake: O Knower of hearts, have mercy and save me!
 
@@ -138,7 +138,7 @@
 
 *Theotokion:* He Who of old was begotten of the Father, the Savior, born of thee in time beyond time, O Virgin, taking flesh from thee, was pleased to blot out the ancient curse, as Merciful!
 
-*Another Heirmos, the same:* Thrones, Cherubim, and Seraphim fulfilling the primary beauty...
+*Another Irmos, the same:* Thrones, Cherubim, and Seraphim fulfilling the primary beauty...
 
 === LEAF p219 ===
 ...flashing with divine rays, receiving the divine ministrations, with songs they praise Thy power, O Lord!
@@ -149,7 +149,7 @@
 
 *Theotokion:* He Who is higher than all creation, Who formed man on earth wisely and by divine hand, illumined with divine splendor, took up His abode in thy womb, O all-hymned one!
 
-*Ode 5. Heirmos:*[^256] Our enlightenment by Thy coming, O Christ, and having illumined the ends of the world with the Cross, enlighten the hearts of those who orthodoxly hymn Thee with the light of Thy knowledge!
+*Ode 5. Irmos:*[^256] Our enlightenment by Thy coming, O Christ, and having illumined the ends of the world with the Cross, enlighten the hearts of those who orthodoxly hymn Thee with the light of Thy knowledge!
 
 *Troparion:* Thou knowest the hidden and secret things of my heart, O God my Creator; judge me not, O Lord, in the day of judgment, when Thou shalt judge the whole world!
 
@@ -157,7 +157,7 @@
 
 *Theotokion:* The mouth cannot tell of thy dignity, nor recount ineffable beauty, O unwedded one; ineffably thou givest birth, and bearest in thy hands Him Who holds all things in His hand!
 
-*Another Heirmos, the same:* Kindled with divine love, Dominions and Powers...
+*Another Irmos, the same:* Kindled with divine love, Dominions and Powers...
 
 === LEAF p220 ===
 ...and Powers and secondary ranks, with unceasing mouth praising the divine origin, [glorify] one power, one essence!
@@ -168,7 +168,7 @@
 
 *Theotokion:* Thou wast adorned more than all angelic comeliness, having conceived the Creator of Angels, O most pure Mother of God, receiving flesh and bearing the Incarnate One, O all-immaculate one!
 
-*Ode 6. Heirmos:*[^257] The uttermost abyss has encompassed us, and there is none to deliver; we are accounted as sheep for the slaughter: save Thy people, O our God, for Thou art the strength and restoration of the weak!
+*Ode 6. Irmos:*[^257] The uttermost abyss has encompassed us, and there is none to deliver; we are accounted as sheep for the slaughter: save Thy people, O our God, for Thou art the strength and restoration of the weak!
 
 *Troparion:* Wandering on the path of destruction, and fallen into the pit of transgressions: turn me back, O Christ, unto the path of Thy commandments and unto the light of Thy righteousness, that I may glorify Thee!
 
@@ -176,4 +176,4 @@
 
 *Theotokion:* According to the divine will thou didst bear One of the Trinity, begotten of the Father, O immaculate one, serving the One Essence: Whom pray unceasingly without ceasing!
 
-*Another Heirmos, the same:* The bodiless ranks, O Lord, standing before the throne of Thy glory, O Merciful One, with unceasing voices thrice...
+*Another Irmos, the same:* The bodiless ranks, O Lord, standing before the throne of Thy glory, O Merciful One, with unceasing voices thrice...

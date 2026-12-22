@@ -2,14 +2,14 @@
 [^1043]: Troparion of Theophany, Tone 1 (*Во Іорданѣ крещающуся* / *When Thou wast baptized in the Jordan*). Physical Leaf p291 (printed p. 286).
 [^1044]: Kontakion of Theophany, Tone 4 (*Явился еси днесь вселеннѣй* / *Thou hast appeared today unto the universe*). Physical Leaf p291 (printed p. 286).
 [^1045]: Baptismal Hymn sung instead of the Trisagion (*Вмѣсто же Трисвятаго поемъ*): Galatians 3:27 (*Елицы во Христа креститеся* / *All you who have been baptized into Christ*). Physical Leaf p291 (printed p. 286).
-[^1046]: Prokimenon of the Divine Liturgy of Theophany, Tone 4: Ps. 117:26a, 27a (LXX). Physical Leaf p291 (printed p. 286).
-[^1047]: Prokimenon verse: Ps. 117:1 (LXX). Physical Leaf p291 (printed p. 286).
+[^1046]: Prokeimenon of the Divine Liturgy of Theophany, Tone 4: Ps. 117:26a, 27a (LXX). Physical Leaf p291 (printed p. 286).
+[^1047]: Prokeimenon verse: Ps. 117:1 (LXX). Physical Leaf p291 (printed p. 286).
 [^1048]: Epistle reading incipit: Titus 2:11-14; 3:4-7 (pericope 302). Internal cross-reference indicates printed page 232 (Physical Leaf p237).
 [^1049]: Alleluia verse 1, Tone 4: Ps. 28:1 (LXX). Physical Leaf p291 (printed p. 286).
 [^1050]: Alleluia verse 2: Ps. 28:3 (LXX). Physical Leaf p291 (printed p. 286).
 [^1051]: Gospel reading incipit: Matthew 3:13-17 (pericope 6). Internal cross-reference indicates printed page 233 (Physical Leaf p238).
 [^1052]: Megalynarion (Refrain) sung instead of "It Is Truly Right" (*Вмѣсто Достойно, Припѣвъ*): Refrain of the Ninth Ode of the Second Canon of Theophany. Physical Leaf p292 (printed p. 287).
-[^1053]: Heirmos of Ode 9 (Second Canon of Theophany), Tone 2 iambic (*Недоумѣетъ всякъ языкъ* / *Every tongue is at a loss*). Physical Leaf p292 (printed p. 287).
+[^1053]: Irmos of Ode 9 (Second Canon of Theophany), Tone 2 iambic (*Недоумѣетъ всякъ языкъ* / *Every tongue is at a loss*). Physical Leaf p292 (printed p. 287).
 [^1054]: Communion Hymn (*Причастенъ*) of Theophany: Titus 2:11. Physical Leaf p292 (printed p. 287).
 [^1055]: Troparion sung instead of "Let our mouths be filled" (*Вмѣсто Да исполнятся*) and "Blessed be the name of the Lord" (*Буди имя Господне*). Physical Leaf p292 (printed p. 287).
 [^1056]: Authorized service headpiece marking the opening of Great Vespers for the Synaxis of the Holy Prophet, Forerunner, and Baptist John (January 7). Physical Leaf p292 (printed p. 287).
@@ -20,11 +20,11 @@
 [^1061]: Sticheron 3 of the Forerunner, Tone 1. Physical Leaf p293 (printed p. 288).
 [^1062]: Doxasticon at "Lord, I Have Cried", Tone 6 (*Во плоти свѣтильниче* / *O lamp in the flesh*). Physical Leaf p293 (printed p. 288).
 [^1063]: Festal Theotokion at "Now and ever", Tone 6 incipit (*Богъ Слово явися плотію* / *God the Word appeared in the flesh*). Internal cross-reference indicates printed page 270 (Physical Leaf p275).
-[^1064]: Great Prokimenon at Vespers, Tone 6: Ps. 113:11 (LXX). Physical Leaf p293 (printed p. 288).
-[^1065]: Great Prokimenon verse 1: Ps. 113:1-2 (LXX). Physical Leaf p293 (printed p. 288).
-[^1066]: Great Prokimenon verse 2: Ps. 113:3 (LXX). Physical Leaf p293 (printed p. 288).
-[^1067]: Great Prokimenon verse 3: Ps. 113:5 (LXX). Physical Leaf p294 (printed p. 289).
-[^1068]: Final repetition of the Great Prokimenon, Tone 6: Ps. 113:11 (LXX). Physical Leaf p294 (printed p. 289).
+[^1064]: Great Prokeimenon at Vespers, Tone 6: Ps. 113:11 (LXX). Physical Leaf p293 (printed p. 288).
+[^1065]: Great Prokeimenon verse 1: Ps. 113:1-2 (LXX). Physical Leaf p293 (printed p. 288).
+[^1066]: Great Prokeimenon verse 2: Ps. 113:3 (LXX). Physical Leaf p293 (printed p. 288).
+[^1067]: Great Prokeimenon verse 3: Ps. 113:5 (LXX). Physical Leaf p294 (printed p. 289).
+[^1068]: Final repetition of the Great Prokeimenon, Tone 6: Ps. 113:11 (LXX). Physical Leaf p294 (printed p. 289).
 [^1069]: Aposticha, Sticheron 1, Tone 4, Prosomoion *Далъ еси знаменіе* (*Thou hast given a sign*). Physical Leaf p294 (printed p. 289).
 [^1070]: Aposticha verse 1: Ps. 113:3 (LXX). Physical Leaf p294 (printed p. 289).
 [^1071]: Aposticha, Sticheron 2, Tone 4. Physical Leaf p294 (printed p. 289).

@@ -20,7 +20,7 @@ Without departing from the divine nature when He became flesh in thy womb, yet G
 *Stavrotheotokion:*
 The undefiled ewe-lamb of the Word, the incorrupt Virgin Mother, seeing Him Who sprang forth from her without pain suspended upon the Cross, lamenting maternally as was meet, cried aloud: Woe is me, O my Child! How dost Thou suffer all things, wishing to deliver man from the passions of dishonor?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *The Church, having seen Thee lifted up upon the Cross, O Sun of righteousness, stood in her order, worthily crying aloud: Glory to Thy power, O Lord!*
 
 *Troparia:*
@@ -35,7 +35,7 @@ The Church is gloriously adorned with thy divine splendors, O most pure one; and
 
 === LEAF p232 ===
 **[Left Page — Fol. 215v]**
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou, my Lord, hast come as a light into the world, a holy light, turning back from gloomy ignorance those who praise Thee with faith.*
 
 *Troparia:*
@@ -48,7 +48,7 @@ Having consumed with the fire of thy words, O Porphyrios, the torrents of impiet
 *Theotokion:*
 Strengthened by thee with spiritual power, we conquer the adversaries who oppose the truth of Christ, O most pure one.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will sacrifice unto Thee with a voice of praise, O Lord, the Church cries aloud unto Thee, having been cleansed from the blood of demons by the blood that for mercy's sake flowed from Thy side.*
 
 *Troparia:*
@@ -65,7 +65,7 @@ Having understood[^513] thy divine mysteries which are beyond word, and thine in
 *Tone 2, Podoben: "Seeking the highest" (Вы́шнихъ и҆щѧ̀):*
 Adorned with thy most sacred character, thou wast radiant with the garment of the hierarchical office, O blessed, divinely wise Porphyrios; and thou art made beautiful by the loftiness of healings, praying unceasingly on behalf of us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *In the Persian furnace the Abrahamite youths, burned rather by the love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!*
 
 *Troparia:*
@@ -82,7 +82,7 @@ Thou didst enter into the paradise of spiritual virtues, from which thou didst p
 *Theotokion:*
 The mighty Word of God, Who was born of thee, O Virgin, granted thee as strength and might unto all the infirm, as they cry aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Daniel, having stretched forth his hands, shut the lions' gaping mouths in the pit; and the youths, lovers of piety, girded with virtue, quenched the power of fire, crying aloud: Bless the Lord, all ye works of the Lord!*
 
 *Troparia:*
@@ -95,7 +95,7 @@ Thou didst stop the mouths of the spiritual lions who evilly blasphemed, O Porph
 *Theotokion:*
 He Who sits upon the throne of the Father's glory, His Son and Word, made thee, O pure one, His divine bearer and most glorious seat, born of thee in the flesh, the One Whom all earthborn praise as Sovereign Lady.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *A cornerstone was cut out without hands from thee, the unhewn mountain, O Virgin, even Christ Who joined together the divided natures. Therefore rejoicing, we magnify thee, O Birthgiver of God.*
 
 *Troparia:*
@@ -134,7 +134,7 @@ Seeing Thee, the Lamb and Shepherd, upon the Tree, the ewe-lamb that bore Thee l
 *Troparion, Tone 8:*
 With the streams of thy tears thou didst cultivate the barren desert, and with sighs from the depths thou didst make thy labors fruitful a hundredfold, and didst become a luminary to the universe, shining with marvels, O our father Prokopios: pray to Christ God that our souls may be saved.
 
-*Canon, whose acrostic is: "I sing thy struggles gloriously, O blessed one." The work of Theophanes, Tone 2. Ode 1. Heirmos:*
+*Canon, whose acrostic is: "I sing thy struggles gloriously, O blessed one." The work of Theophanes, Tone 2. Ode 1. Irmos:*
 *Traversing the deep as on dry land with his steps, Israel, seeing Pharaoh the persecutor drowning, cried aloud: Let us sing a song of victory unto God!*
 
 *Troparia:*
@@ -147,7 +147,7 @@ Enlightened by supernatural teaching and the radiant promises of Christ, Thou di
 *Theotokion:*
 Having divinely conceived the incarnate Word, Who was previously bodiless, thou didst bear Him for us beyond nature, O pure one, remaining a virgin after childbirth.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.*
 
 *Troparia:*
@@ -174,7 +174,7 @@ The fervent protection of those who are in distress, and our helper, and reconci
 *Stavrotheotokion:*
 Seeing Thine uplifted Son upon the Tree, O most pure one, torn in maternal compassion, thou didst mournfully cry aloud: Woe is me! How hast Thou set, O my timeless[^515] Light?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Christ is my power, God and Lord, the pure Church divinely sings, crying aloud from a pure mind, keeping festival in the Lord.*
 
 *Troparia:*
@@ -187,7 +187,7 @@ As a divine and most true martyr for piety, thou didst expose heretical folly; f
 *Theotokion:*
 Apart from the ordinances of the law, O all-blameless one, having conceived the Creator, thou didst also bear Him without corruption; and thou wast truly and richly shown forth as the Birthgiver of God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *With Thy divine light, O Good One, illuminate, I pray Thee, the souls of those who dawn early unto Thee with love, to know Thee, O Word of God, as the true God, calling them back from the darkness of sin.*
 
 *Troparia:*
@@ -203,7 +203,7 @@ Taking the whole armor of the Cross upon thy shoulder, O father, thou didst foll
 *Theotokion:*
 We hymn, O most pure one, the Lord Who from thee clothed Himself in flesh both passible and mortal, and made it deified by an unconfused union according to hypostasis.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Beholding the sea of life surging with the tempest of temptations, fleeing to Thy calm haven, I cry aloud unto Thee: Lead up my life from corruption, O Greatly Merciful One!*
 
 *Troparia:*
@@ -220,7 +220,7 @@ All-blameless Sovereign Lady, heal the heavy and grievous afflictions of my soul
 *Tone 2, Podoben: "Thou hast appeared today" (Я҆ви́лся є҆сѝ):*
 Possessing thee today as a morning star, the Church dispels all mist of evil fame, honoring thee, O most glorious heavenly initiate Prokopios.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The Angel made the furnace pour forth dew unto the venerable youths, but the command of God burning up the Chaldeans persuaded the tormentor to cry aloud: Blessed art Thou, O God of our fathers!*
 
 *Troparia:*
@@ -237,7 +237,7 @@ Rejoicing in thy birthgiving, O all-blameless one, we all call thee blessed; for
 **[Left Page — Fol. 218v]**
 ...art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Out of the flame Thou didst pour forth dew unto the venerable, and with water didst burn up the sacrifice of the righteous man; for Thou dost all things, O Christ, merely by willing them: we supremely exalt Thee unto all ages.*
 
 *Troparia:*
@@ -250,7 +250,7 @@ Armed with the power of the Divine Spirit, thou didst conquer the regiments of t
 *Theotokion:*
 All generations call thee blessed, O blessed Sovereign Lady, even as thou didst foretell, O only divinely blessed one, thee the true all-pure Birthgiver of God, whom we supremely exalt unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *It is impossible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O all-pure one, the incarnate Word was manifested unto men, Whom magnifying, with the heavenly hosts we call thee blessed.*
 
 *Troparia:*
@@ -288,7 +288,7 @@ A dweller of the wilderness, and in the body an Angel, and a wonderworker thou w
 **[Left Page — Fol. 219v]**
 ...and the souls of those who hasten to thee in faith. Glory to Him Who gave thee strength! Glory to Him Who crowned thee! Glory to Him Who works healings for all through thee!
 
-*Canon, whose acrostic is: "I know thee as a foundation of the faith, O father." The work of Theophanes, Tone 4. Ode 1. Heirmos:*
+*Canon, whose acrostic is: "I know thee as a foundation of the faith, O father." The work of Theophanes, Tone 4. Ode 1. Irmos:*
 *The ancient Israel traversed the deep of the Red Sea with dryshod steps, and with Moses' hands outstretched in the form of a cross, defeated the power of Amalek in the wilderness.*
 
 *Troparia:*
@@ -301,7 +301,7 @@ Thou didst obtain a wise fellow-sufferer and fellow-warrior, O father, who ever 
 *Theotokion:*
 As protectress, and mediatress of salvation, and an insurmountable wall, do I present thee for my life, O all-hymned Birthgiver of God, who didst bear God the Benefactor of all creation.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thy Church makes glad in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and refuge, and establishment!*
 
 *Troparia:*

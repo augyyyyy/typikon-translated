@@ -77,7 +77,7 @@ In thee, O father, was preserved with certainty that which is according to the i
 
 *Both now, Theotokion, or Stavrotheotokion:*
 *At Matins: one Canon from the Octoechos, and that of the Apostle, to 4; whose acrostic is: "Let the glory of Ananias be glorified." The composition of the Monk John, Tone 8:*[^9]
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having traversed the water as dry land, and escaped the evil of Egypt, the Israelite cried aloud: Let us sing unto our Redeemer and God!
 
 *Troparia:*
@@ -90,7 +90,7 @@ Thou wast the first disciple, O Ananias, giving sight to the new disciple who of
 *Theotokion:*
 The angelic ranks and the generations of mortals unceasingly praise thee, unwedded Mother; for thou didst bear their Creator as an Infant in thine arms.
 
-*Another Canon of the Venerable One, Tone 6. Ode 1. Heirmos:*
+*Another Canon of the Venerable One, Tone 6. Ode 1. Irmos:*
 Traversing the deep on foot as on dry land, Israel, seeing the pursuer Pharaoh drowned, cried aloud: Let us sing a song of victory unto God!
 
 === LEAF p7 ===
@@ -104,7 +104,7 @@ Adorned with the beauty of the All-Working and Holy Spirit, like a light-beaming
 *Theotokion:*
 In the last times, the co-unoriginate Word came forth ineffably from thee; and He restored Adam, the first man who had fallen into corruption, O Theotokos.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou art the confirmation of those who run unto Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee.
 
 *Troparia:*
@@ -117,7 +117,7 @@ Lo, the Lord appeared unto Thee, checking the onslaught of the wild beast, havin
 *Theotokion:*
 We Christians have acquired thee as our refuge and our wall, and we glorify thee unceasingly, O unwedded one.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
 *Troparia:*
@@ -148,7 +148,7 @@ O fervent and invincible intercessor, certain and unashamed hope, wall, protecti
 *Stavrotheotokion:*
 Beholding Thee hanging upon the Cross willingly between robbers, O Christ, Thy Mother, rent in her maternal bowels, said: O sinless Son, how art Thou unjustly nailed to the Cross like an evildoer, desiring to quicken mankind, as Thou art compassionate?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation; I have considered Thy works, and glorified Thy Divinity.
 
 *Troparia:*
@@ -163,7 +163,7 @@ The Lord showed thee unto Saul adorning thyself in God-honoring manner, and mani
 === LEAF p9 ===
 Pray unto God Whom thou didst bear, O all-pure Virgin, to deliver from every circumstance all who sing unto thee.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 Christ is my power, God and Lord, the venerable Church sings in God-befitting manner, crying out from a pure understanding, feasting in the Lord.
 
 *Troparia:*
@@ -176,7 +176,7 @@ The Good Spirit, of the all-luminous and Most Holy Spirit, O all-praised one, to
 *Theotokion:*
 The serpent poured poison into the hearing of our foremother, but thou, O pure one, didst shake it off, having conceived at the Archangel's voice and given birth to Christ.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Why hast Thou cast me away from Thy face, O unwaning Light, and an alien darkness has covered me, the wretched one? But convert me, and direct my paths toward the light of Thy commandments, I pray Thee.
 
 *Troparia:*
@@ -189,7 +189,7 @@ The end of Thy dispensation has been attained, untraceable in its design; theref
 *Theotokion:*
 Having maternal boldness before thy Son, O all-pure one, despise not kindred care for us, we pray thee; for we Christians present thee alone as a merciful propitiation unto the Master.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 By Thy divine light, O Good One, illuminate the souls of those who rise early unto Thee with love, I pray Thee, that they may know Thee, O Word of God, as the true God,
 
 === LEAF p10 === (Fol. 4)
@@ -205,7 +205,7 @@ By the writings of thy sacred words, O ever-memorable one, thou hast truly appea
 *Theotokion:*
 O pure one who didst bear the Light, the co-eternal Word of the Father: by thy radiant prayers enlighten my mind, and drive away the darkness of my soul, O all-pure Sovereign Lady.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are my transgressions, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and give ear unto me, O God of my salvation!
 
 *Troparia:*
@@ -218,7 +218,7 @@ Having created the straight path, O Good One, Thou didst command Thy glorious di
 *Theotokion:*
 That we may be delivered from grievous transgressions by thy supplications, O pure Parent of God, and that we may attain, O all-pure one, the divine radiance of the Son of God Who was ineffably incarnate of thee.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Greatly-Merciful One!
 
 *Troparia:*

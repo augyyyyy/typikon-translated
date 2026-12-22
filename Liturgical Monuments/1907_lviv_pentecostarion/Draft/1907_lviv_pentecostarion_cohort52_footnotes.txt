@@ -1,6 +1,6 @@
-[^1997]: Katavasia of Ode 8 of Matins for the Sunday of the Holy Fathers, citing the seventh heirmos of the Iambic Canon of Pentecost: *Looseth the burning bonds of the flame...* Physical Leaf p511 (printed p. 505).
+[^1997]: Katavasia of Ode 8 of Matins for the Sunday of the Holy Fathers, citing the seventh irmos of the Iambic Canon of Pentecost: *Looseth the burning bonds of the flame...* Physical Leaf p511 (printed p. 505).
 
-[^1998]: Heirmos of Ode 9 of the Resurrection Canon, Tone 6: God invisible to men and Angels, becoming visible through the Incarnation from the all-pure Virgin. Physical Leaf p511 (printed p. 505).
+[^1998]: Irmos of Ode 9 of the Resurrection Canon, Tone 6: God invisible to men and Angels, becoming visible through the Incarnation from the all-pure Virgin. Physical Leaf p511 (printed p. 505).
 
 [^1999]: First Resurrectional troparion of Ode 9, Tone 6: Christ remaining impassible in His divinity while partaking of suffering in the flesh to deliver mankind from passions. Physical Leaf p511 (printed p. 505).
 
@@ -8,7 +8,7 @@
 
 [^2001]: Triadikon of Ode 9, Tone 6: Confessing with pure lips the one indivisible and all-powerful Trinity: Father, Son, and Holy Spirit. Physical Leaf p511 (printed p. 505).
 
-[^2002]: Heirmos of Ode 9 of the Canon of the Ascension, Tone 4: Magnifying the Mother of God, who gave birth in time unto the Timeless One. Physical Leaf p511 (printed p. 505).
+[^2002]: Irmos of Ode 9 of the Canon of the Ascension, Tone 4: Magnifying the Mother of God, who gave birth in time unto the Timeless One. Physical Leaf p511 (printed p. 505).
 
 [^2003]: First troparion of Ode 9 of the Ascension Canon: The Apostles exulting with fear and joy as they behold Christ God ascending to heaven. Physical Leaf p511 (printed p. 505).
 
@@ -18,7 +18,7 @@
 
 [^2006]: Theotokion of Ode 9 of the Ascension Canon: The Virgin Mother magnifying her Son and God as He ascends from earth in the sight of the Apostles. Physical Leaf p511 (printed p. 505).
 
-[^2007]: Heirmos of Ode 9 of the Canon of the Holy Fathers, Tone 6: Repeating the melody and meter of the first canon's ninth heirmos. Physical Leaf p511 (printed p. 505).
+[^2007]: Irmos of Ode 9 of the Canon of the Holy Fathers, Tone 6: Repeating the melody and meter of the first canon's ninth irmos. Physical Leaf p511 (printed p. 505).
 
 [^2008]: First troparion of Ode 9 of the Canon of the Fathers, Tone 6 (chanted twice): Christ assembling the Holy Fathers as conciliar defenders armed with the power of the Spirit. Physical Leaf p511 (printed p. 505).
 
@@ -28,7 +28,7 @@
 
 [^2011]: Theotokion of Ode 9 of the Canon of the Fathers (*Both now*), Tone 6: The grant of resurrection to the dead through the Incarnation of Life from the Virgin. Physical Leaf p512 (printed p. 506).
 
-[^2012]: Katavasia of Ode 9 of Matins for the Sunday of the Holy Fathers, citing the ninth heirmos of the Iambic Canon of Pentecost: *Rejoice, O Queen, glory of mothers and virgins...* Physical Leaf p512 (printed p. 506).
+[^2012]: Katavasia of Ode 9 of Matins for the Sunday of the Holy Fathers, citing the ninth irmos of the Iambic Canon of Pentecost: *Rejoice, O Queen, glory of mothers and virgins...* Physical Leaf p512 (printed p. 506).
 
 [^2013]: Liturgical acclamation and psalm verse (*Exalt ye the Lord our God, and worship at His footstool; for He is holy*, Ps. 98:5 LXX) chanted thrice after the Canons in the tone of the Resurrection Exapostilarion. Physical Leaf p512 (printed p. 506).
 
@@ -38,7 +38,7 @@
 
 [^2016]: Exapostilarion of the Ascension (*Both now*): Christ ascending to sit beside the Father as the Angels herald His return to the primal glory. Physical Leaf p512 (printed p. 506).
 
-[^2017]: Rubric for the Praises (Lauds, Psa. 148–150 LXX): Setting 8 stichoi and combining 4 stichera of the Resurrection (Tone 6) with 4 of the Holy Fathers. Physical Leaf p512 (printed p. 506).
+[^2017]: Rubric for the Praises (Praises, Psa. 148–150 LXX): Setting 8 stichoi and combining 4 stichera of the Resurrection (Tone 6) with 4 of the Holy Fathers. Physical Leaf p512 (printed p. 506).
 
 [^2018]: First Resurrectional Sticheron at the Praises, Tone 6: Christ's Cross as the source of life and resurrection for His people. Physical Leaf p512 (printed p. 506).
 
@@ -128,7 +128,7 @@
 
 [^2061]: Doxasticon at the Aposticha of Matins (*Glory... Both now...*), Tone 6: Christ ascending from the Mount of Olives and seating His humanity at the right hand of the Father. Physical Leaf p517 (printed p. 511).
 
-[^2062]: Heirmos of Ode 1 of the Three-Ode Canon (Tripesnets) for Monday after the Sunday of the Holy Fathers, Tone 1 (Exod. 15:6): The victorious right hand of God delivering Israel through the Red Sea. Physical Leaf p517 (printed p. 511).
+[^2062]: Irmos of Ode 1 of the Three-Ode Canon (Tripesnets) for Monday after the Sunday of the Holy Fathers, Tone 1 (Exod. 15:6): The victorious right hand of God delivering Israel through the Red Sea. Physical Leaf p517 (printed p. 511).
 
 [^2063]: First troparion of Ode 1 of the Three-Ode Canon, Tone 1: The Angels who once could not fathom Christ's descent to earth now acclaiming Him as King of powers. Physical Leaf p517 (printed p. 511).
 
@@ -138,7 +138,7 @@
 
 [^2066]: Theotokion of Ode 1 of the Three-Ode Canon (*Both now*), Tone 1: The Mother of God exalted above the angelic ranks for clothing the Word in flesh. Physical Leaf p517 (printed p. 511).
 
-[^2067]: Heirmos of Ode 8 of the Three-Ode Canon, Tone 1: The Three Holy Children delivered from the fiery furnace in Babylon (Dan. 3). Physical Leaf p518 (printed p. 512).
+[^2067]: Irmos of Ode 8 of the Three-Ode Canon, Tone 1: The Three Holy Children delivered from the fiery furnace in Babylon (Dan. 3). Physical Leaf p518 (printed p. 512).
 
 [^2068]: First troparion of Ode 8 of the Three-Ode Canon, Tone 1: Christ ascending to the Father of light and promising the descent of the Holy Spirit. Physical Leaf p518 (printed p. 512).
 
@@ -148,7 +148,7 @@
 
 [^2071]: Theotokion of Ode 8 of the Three-Ode Canon (*Both now*), Tone 1: The Virgin as untilled field bringing forth the heavenly Bread of Life to feed all creation. Physical Leaf p518 (printed p. 512).
 
-[^2072]: Heirmos of Ode 9 of the Three-Ode Canon, Tone 1 (Exod. 3:2): The unburnt bush typifying the Virgin's virginal childbearing. Physical Leaf p518 (printed p. 512).
+[^2072]: Irmos of Ode 9 of the Three-Ode Canon, Tone 1 (Exod. 3:2): The unburnt bush typifying the Virgin's virginal childbearing. Physical Leaf p518 (printed p. 512).
 
 [^2073]: First troparion of Ode 9 of the Three-Ode Canon, Tone 1: Christ enduring passion and death, rising in glory, and ascending to His unoriginate Father. Physical Leaf p518 (printed p. 512).
 

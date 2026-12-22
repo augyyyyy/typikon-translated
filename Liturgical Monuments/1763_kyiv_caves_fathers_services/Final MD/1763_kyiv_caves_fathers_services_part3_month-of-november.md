@@ -77,7 +77,7 @@ I have fallen into the mire of sinful pursuit, and there is no hope of rising fo
 The glory and adornment of the venerable, citizen of Zion on high, earthly angel and heavenly man, fellow helper of fasters, and praise of those living in virginity, leader and beauty of monastics: come, ye assemblies of feast-lovers today, let us sing with them, having woven praiseworthy crowns with love, let us form a spiritual choir at the honorable tomb of our God-bearing father, and let us bring worthy hymns, singing in psalmody: Precious is thy death in the sight of the Lord, O venerable Varlaam! For though in spirit thou hast departed unto God, yet in body thou ever abidest with us, and fillest with spiritual gifts those who venerate thy relics; and now as one who hast acquired great boldness before the Lord, pray for those who hymn thine honorable dormition *Service to the Venerable One.*
 ...thine honorable dormition: to grant us likemindedness, strengthening unto the Orthodox EMPRESS,[^54] and confirmation unto the whole world!
 *CANON to the Venerable One.*
-*Tone 1. Ode 1. Heirmos:*
+*Tone 1. Ode 1. Irmos:*
 *Israel, delivered from bitter bondage, traversed the impassable sea as dry land; and beholding the enemy drowned, they sang a hymn unto God their Benefactor, through wonderworking with a high arm, for He is glorified!*
 *Troparia:*
 Seeing many captive to the bitter bondage of the cares of this world, O blessed one, thou didst consider that there is no deliverance from it, unless one follows the footsteps of Christ the Deliverer; therefore thou wast an unslothful zealot of Him. By thy vigilant prayer, O father, stir up also me who am despondent to praise thy struggles well, that I may quickly sing a hymn unto God, for He is glorified!
@@ -87,7 +87,7 @@ Seeing the warm love of the venerable Anthony toward God, as a flame kindled in 
 Taking heed unto the light of the God-inspired Anthony, Thou didst burst the hindering nets of worldly love, and running unto him, Thou wast a constant hearer of his teaching, having obtained with him unto God, for He is glorified!
 *Both now... Theotokion:*
 Drive away by thine intercession the afflictions and enemy assaults that ever vex me, O pure Virgin; and put me not to shame from mine expectation, O Mother of the Lord; for thou alone with thy Son art the hope of the hopeless.
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *The stone which the builders rejected, the same is become the head of the corner: this is the stone whereupon Christ established the Church, which He redeemed from the nations.*
 *Troparia:*
 Thou, O Christ, the unhewn stone, wast the head of the corner; and upon Thee Thy venerable one, desiring to build a spiritual house, laid the walls of the resolve of humility, poverty, and other virtues; therefore having come unto the great father, he prayed him, saying: Establish me on the rock of the Lord's commandments, O venerable one!
@@ -103,7 +103,7 @@ O pure Dawn, who didst bear the Cultivator of the Highest: brush aside and clean
 Seeing thy desire to be unfeigned, the great one among the fathers placed upon thee the helmet of salvation, clothed thee in the breastplate of righteousness, and numbered thee in the monastic regiment; and thou, a soldier appointed unto the Heavenly Kingdom, didst fight well against visible and invisible enemies; having conquered whom, thou didst receive the crown of heavenly honor: which pray that we also may obtain, O venerable Varlaam, who honor thy holy memory with love!
 *Glory... Both now... Theotokion:*
 Grant help from on high against the enemies that war against me, O Virgin Bride of God, and teach me, as one who knowest their crafty snares, to conquer them; for none shall vanquish them unless thou assistest those who especially honor thy most immaculate childbirth with love!
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *The seer Habakkuk heard Thy marvelous report, O Christ, and cried aloud with fear: God shall come from Teman, and the Holy One from the mountain overshadowed with dense thicket, to save His anointed ones: Glory to Thy power, O Lord!*
 *Troparia:*
 When the three warring adversaries heard that thou wast stripped of their love, when thou didst clothe thyself in the robe of salvation, they raged against thee, and stirred up fearful things against thee through thy father; but thou didst place thy hope in the power of the Lord.
@@ -114,7 +114,7 @@ Dragging thee outside, O blessed one, thy father stripped off the holy mantle an
 Clothed by force in a most radiant garment, thou didst trample it into the mire, together with it trampling upon the proud enemy, who flits about with various guises unto those who hasten to sing: Glory to Thy power, O Lord!
 *Both now... Theotokion:*
 Strip me, covered with the shame of grievous iniquities, O Theotokos, and make clean my defiled garment by thy grace, granting me repentance and compunction, that I may thankfully stand before thee, crying: Rejoice, garment of boldness for the naked, O Sovereign Lady!
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Shine forth Thine unwaning light, O Christ, unto all who diligently sing of Thee, granting us peace which surpasses understanding; therefore from the night of ignorance running by day in Thy light, we glorify Thee, O Lover of mankind!*
 *Troparia:*
 Led by force into the house in bright robes, O blessed one, the unwaning light of God illumined thy heart, therefore thou didst not look upon the deceptive light, but beholding God alone before thee, thou didst zealously glorify Him as the Lover of mankind!
@@ -124,7 +124,7 @@ Preparing a beautiful chamber in thy heart for the Spirit, thou didst not sit in
 Thou didst not incline thy heart unto the deceitful words of thy seductress, nor didst thou ascend onto her couch, taking heed unto what was spoken: "The venerable ones shall rejoice in glory upon their beds,"[^55] of which thou art now a partaker and heir!
 *Both now... Theotokion:*
 Raise me up lying upon the couch of evil deeds, O Theotokos, and by thy guidance direct my life, that I may spend the remaining time in repentance, and glorify thee, O blessed Maiden, pure Mother!
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Held fast in the depth of sins am I, O Christ, and tempest-tossed in the sea of life; but as Jonah from the monster, raise me up also from passions, and save me!*
 
 *To Varlaam, Abbot of the Caves.*
@@ -144,7 +144,7 @@ Beholding thy voluntary suffering, who shall not be astonished, O most blessed V
 
 ...and the plundering of invisible enemies, having become our helper through thy help and thine unceasing prayers unto God for our souls.
 
-*Ode 7. Heirmos:*[^58]
+*Ode 7. Irmos:*[^58]
 For them that passed through the furnace as a bridal chamber, He quenched the furnace flame; they that were of old the holy youths for the sake of piety were clearly shown forth, and singing in concord, they chanted a hymn: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -160,7 +160,7 @@ Anthony was refreshed, for upon the root of his teachings thou didst grow up in 
 *Both now:*
 The tree of my life that rots away with sins, do thou sprinkle with the dew from thy grace, O pure Virgin, that it may at least put forth small branches, and bring forth for this reason the fair fruit of humility and prayer, crying out: Rejoice, acquisition of the immortal fruit!
 
-*Ode 8. Heirmos:*[^59]
+*Ode 8. Irmos:*[^59]
 The dew-bearing furnace of old showed forth the image of a supernatural wonder; for the fire burned not the young children, revealing Christ's seedless birth. Therefore singing, let us chant: Let all creation bless the Lord, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -179,7 +179,7 @@ Seeking the noetic Jerusalem, thou didst journey as a pilgrim unto the sensible 
 *Both now:*
 All-hymned Mother, Lady of the heavenly ranks, Queen of heaven and earth, turn me away from earthly things, and grant me to seek the things on high; and vouchsafe that in the Jerusalem above I may sing to thee, and supremely exalt the Lord unto ages.
 
-*Ode 9. Heirmos:*[^60]
+*Ode 9. Irmos:*[^60]
 The ineffable mystery of the Virgin: for she showed herself to be the heaven, and the cherubic throne, and the radiant bridal chamber of Christ God the Almighty. Her do we piously magnify as the Mother of God.
 
 *Troparia:*
@@ -240,8 +240,8 @@ O Sovereign Lady, accept the supplication of thy servants, and deliver us from e
 [^55]: Ps. 149:5 [LXX]: "The saints shall boast in glory, and they shall rejoice upon their beds."
 [^56]: Cf. Jonah 2:7, 10 [LXX]: "Let my life come up from corruption, O Lord my God... but I will sacrifice unto Thee with the voice of praise and thanksgiving."
 [^57]: Ps. 33:18 [LXX] (Ps. 34:17): "The righteous cried, and the Lord heard them, and delivered them out of all their afflictions."
-[^58]: Heirmos of Ode 7: Dan. 3:26–56 (Song of the Three Holy Children in the Babylonian furnace).
-[^59]: Heirmos of Ode 8: Dan. 3:57–88 (The Song of the Three Youths).
-[^60]: Heirmos of Ode 9: Theotokion heirmos depicting the Mother of God as spiritual heaven, cherubic throne, and radiant bridal chamber.
+[^58]: Irmos of Ode 7: Dan. 3:26–56 (Song of the Three Holy Children in the Babylonian furnace).
+[^59]: Irmos of Ode 8: Dan. 3:57–88 (The Song of the Three Youths).
+[^60]: Irmos of Ode 9: Theotokion irmos depicting the Mother of God as spiritual heaven, cherubic throne, and radiant bridal chamber.
 [^61]: Podoben model incipit: Slavonic 'Да́лъ є҆сѝ зна́менїе' (Ps. 59:6 [LXX]); Tone 4.
 [^62]: Full-page width woodcut illustration of Saint Athanasius the Recluse in his cave cell (Near Caves of Saint Anthony). According to the Kyiv-Pechersk Paterikon (Discourse 23), Venerable Athanasius died after prolonged illness, lay dead for two days, and on the third day was found sitting upright and weeping, having been raised back to life by the Lord to preach repentance and secluded vigil.

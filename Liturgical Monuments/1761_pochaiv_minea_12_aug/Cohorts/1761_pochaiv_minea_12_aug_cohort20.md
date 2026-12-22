@@ -8,7 +8,7 @@ Having sprung forth from mortal loins, being like unto nature, O pure one, she d
 *Troparion:*
 The choir of theologians from the ends [of the earth], and from on high the multitudes of angels, came unto Zion by the all-powerful nod [of God], duly serving at thy burial, O Sovereign Lady.
 
-*Another Canon. Ode 3. Heirmos:*[^571]
+*Another Canon. Ode 3. Irmos:*[^571]
 Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies, for my spirit rejoiced in singing: There is none holy as our God, and there is none righteous more than Thee, O Lord.
 
 *Troparion:*
@@ -36,7 +36,7 @@ The divine choir of the all-wise apostles was marvelously gathered together to b
 *(Fol. 94v)*
 ...choring, honorably praising thy dormition, which we celebrate with faith.
 
-*Ode 4. Heirmos:*[^572]
+*Ode 4. Irmos:*[^572]
 Perceiving the unsearchable divine counsel of Thine incarnation from the Virgin, O Thou Most High, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord.
 
 *Troparion:*
@@ -48,7 +48,7 @@ Though her incomprehensible Fruit, through Whom the heavens came to be, willingl
 *Troparion:*
 At thy departure, O Mother of God, the angelic hosts covered thy most spacious and God-receiving body with sacred wings in trembling and joy.
 
-*Another Canon. Ode 4. Heirmos:*[^573]
+*Another Canon. Ode 4. Irmos:*[^573]
 I sing to Thee, for by hearing, O Lord, I heard and was dismayed, for Thou comest unto me, seeking me who had gone astray. Therefore I glorify Thy great condescension toward me, O Thou Who art plenteous in mercy.
 
 *Troparion:*
@@ -63,7 +63,7 @@ Filled from on high with divine dew, thou didst pass with valiant mind through t
 *Theotokion:*
 Great and fearful is the mystery of thy childbearing; it astonishes every mind, O pure one: for God in His goodness was well-pleased to become incarnate from thee for the salvation and restoration of the world.
 
-*Ode 5. Heirmos:*[^574]
+*Ode 5. Irmos:*[^574]
 All things were amazed at thy venerable dormition; for thou, O Virgin who knewest not wedlock, didst pass from earth unto the eternal mansions and unto endless life, bestowing salvation upon all who hymn thee.
 
 *Troparion:*
@@ -76,7 +76,7 @@ A chosen vessel was meet to be wholly enraptured by hymnody at thy departure, O 
 *(Fol. 95r)*
 ...unto God, acceptable unto all, and truly shown to be such, O all-hymned Mother of God.
 
-*Another Canon. Ode 5. Heirmos:*[^575]
+*Another Canon. Ode 5. Irmos:*[^575]
 O Light of those lying in darkness, Salvation of the despairing, O Christ my Savior: unto Thee I rise early, O King of peace; illumine me with Thy radiance, for other than Thee I know no God.
 
 *Troparion:*
@@ -91,7 +91,7 @@ Thy sufferings dropped fragrant myrrh, O martyr, driving away all the stench of 
 *Theotokion:*
 Pray Him Who was incarnate from thee by an ineffable word for our sake, O all-pure and blessed one, that we who ever confess thee to be the Mother of God may be delivered from all visible and invisible enemies, O all-immaculate one.
 
-*Ode 6. Heirmos:*[^576]
+*Ode 6. Irmos:*[^576]
 Celebrating this divine and all-venerable feast of the Mother of God, come, O divinely wise, let us clap our hands, glorifying God Who was born of her.
 
 *Troparion:*
@@ -100,7 +100,7 @@ Life shone forth from thee, without breaking the seals of virginity; how then wa
 *Troparion:*
 Having been the temple of Life, thou didst obtain everlasting life; for through death thou didst pass over into life, having given birth unto hypostatic Life.
 
-*Another Canon. Ode 6. Heirmos:*[^577]
+*Another Canon. Ode 6. Irmos:*[^577]
 Unto the Lord out of the whale Jonah cried aloud: Praying, lead me up out of the depths of hades; that as unto the Deliverer, with the voice of praise and the spirit of truth, I may sacrifice unto Thee.
 
 *Troparion:*
@@ -125,7 +125,7 @@ The tomb and mortality could not hold the Mother of God, who is unsleeping in he
 *Ikos:*
 Hedge round my thoughts, O my Christ, for I dare to hymn the wall of the world, Thy pure Mother; establish me upon the pillar of words, and protect me in heavy thoughts, for Thou fulfillest the petitions of those who cry aloud and ask in faith. Grant me, therefore, an apt tongue and a blameless mind, for every bestowal of illumination is sent down from Thee, O Giver of light, Who didst dwell in her ever-virginal womb.
 
-*Ode 7. Heirmos:*[^578]
+*Ode 7. Irmos:*[^578]
 The divinely wise served not the creation rather than the Creator, but valiantly trampling underfoot the threat of fire, they rejoiced, singing: Blessed art Thou, O Lord and God of our fathers, praised above all.
 
 *Troparion:*
@@ -137,7 +137,7 @@ Let the heavenly mountains sound with the spiritual trumpet, let the hills rejoi
 *Troparion:*
 The all-sacred translation of Thy divine and incorrupt Mother has gathered together the transcendent ranks of the supernal powers, to rejoice with those on earth, who sing unto Thee: Blessed art Thou, O God.
 
-*Another Canon. Ode 7. Heirmos:*[^579]
+*Another Canon. Ode 7. Irmos:*[^579]
 When the golden image was served on the plain of Dura, Thy three youths disregarded the godless decree; cast into the midst of the fire, being bedewed, they sang: Blessed art Thou, O God of our fathers.
 
 *Troparion:*
@@ -156,7 +156,7 @@ Standing with a pure mind, thou singest with the noetic angels, rejoicing in the
 *Theotokion:*
 Thou hast been revealed, O all-pure Virgin, as the receptacle of God, a fair palace, and the divine throne upon which He sat and prepared a heavenly session for all. Therefore we cry aloud: Blessed is she who bore God in the flesh.
 
-*Ode 8. Heirmos:*[^580]
+*Ode 8. Irmos:*[^580]
 The childbearing of the Mother of God saved the pious youths in the furnace: then prefigured, but now fulfilled in act, it moves the whole world to sing unto Thee: Sing unto the Lord, ye works, and exalt Him above all unto all ages.
 
 *Troparion:*
@@ -168,7 +168,7 @@ He Who strangely made His abode in thy pure womb, becoming incarnate, O Mother o
 *Troparion:*
 O the marvels of the Ever-Virgin and Mother of God, surpassing the mind! For having made her dwelling in the tomb, she showed it forth as paradise; standing before which today, rejoicing we sing: Sing unto the Lord, ye works, and exalt Him above all unto all ages.
 
-*Another Canon. Ode 8. Heirmos:*[^581]
+*Another Canon. Ode 8. Irmos:*[^581]
 In the furnace of the youths Thou didst of old prefigure Thy Mother, O Lord; and this image delivered from the fire those who entered unburned. Her we sing, who through Thee was revealed unto the ends [of the earth] today, and we exalt Him above all unto all ages.
 
 *Troparion:*
@@ -187,7 +187,7 @@ Thou didst stand like Daniel in the midst of beasts, which were abashed at thy b
 *(Fol. 96v)*
 Having shot me with an arrow, the enemy wounded my soul utterly, and I suffer incurably. O all-immaculate one who didst ineffably bear Christ the Savior, heal me and save me, thou hope of the hopeless.
 
-*Ode 9. Heirmos:*[^582]
+*Ode 9. Irmos:*[^582]
 Let every earthborn mortal leap for joy, being illumined in spirit; and let the nature of the bodiless minds celebrate, honoring the sacred translation of the Mother of God, and cry aloud: Rejoice, O all-blessed Mother of God, pure Ever-Virgin.
 
 *Troparion:*
@@ -199,7 +199,7 @@ Come, ye faithful, let us draw near to the tomb of the Mother of God, and embrac
 *Troparion:*
 Receive from us a departing hymn, O Mother of the living God, and overshadow us with thy light-bearing and divine grace: granting victories unto the King,[^583] peace unto the Christ-loving people, forgiveness unto those who sing, and salvation unto our souls.
 
-*Another Canon. Ode 9. Heirmos:*[^584]
+*Another Canon. Ode 9. Irmos:*[^584]
 O God the Word of God, Who by ineffable wisdom camest to renew Adam who had grievously fallen into corruption through eating, and Who for our sake wast ineffably incarnate of the holy Virgin: Thee, O faithful, with one accord we magnify in hymns.
 
 *Troparion:*
@@ -238,7 +238,7 @@ As a servant I now draw near unto thee, O Mother of the God of all, praying to b
 *Glory... Both now... Tone 6:*
 Come, all ye ends of the earth, let us praise the venerable translation of the Mother of God; for into the hands of her Son she placed her spotless soul. Therefore through her holy dormition the world was brought to life; in psalms and hymns and spiritual songs, with the bodiless hosts and the apostles it brightly keeps festival.
 
-*At the Liturgy, the Beatitudes of the Feast, Ode 3 of both canons, with the heirmos on 6.*
+*At the Liturgy, the Beatitudes of the Feast, Ode 3 of both canons, with the irmos on 6.*
 
 *In the same month, on the 18th day: The Holy Martyrs Florus and Laurus.*
 
@@ -296,9 +296,9 @@ In thy glorious memory, the universe, adorned by the immaterial Spirit, noetical
 *After the 2nd Kathisma, Sessional Hymn, Tone 6, Podoben: "The doors of compassion" (Млⷭ҇рдїѧ двє́ри):*
 Praising thy translation, O pure one, all we faithful hymn thee; for thou didst pass over from earth, from life unto life, and being in the heavens thou prayest God that the human race may be delivered from misfortunes. *Glory... Both now... the same.*
 
-*Canon of the Feast, with the heirmos on 8.*
+*Canon of the Feast, with the irmos on 8.*
 *[By] Master Cosmas. Tone 1.*
-*Ode 1. Heirmos:*[^591]
+*Ode 1. Irmos:*[^591]
 
 === LEAF p200 ===
 *(Fol. 98v)*
@@ -313,7 +313,7 @@ Thou didst win the prizes of victory over nature, O pure one, having given birth
 *Another Canon of the Saints, on 4.*
 *Whose acrostic is: I sing the fair pair of martyrs.*[^592]
 *A work of Joseph. Tone 8.*
-*Ode 1. Heirmos:*[^593]
+*Ode 1. Irmos:*[^593]
 The wonderworking rod of Moses of old submerged the chariot-driver Pharaoh, striking crosswise and dividing the sea; and it saved the fugitive Israel who went on foot, singing a hymn unto God.
 
 *Troparion:*
@@ -328,7 +328,7 @@ Cutting off the thorns of deceit from the root, O renowned ones, by the sharp wo
 *Theotokion:*
 Thou didst gild the virgins' wombs, of the unwatered root, having become man and suffered the passions, the Planter of all; Whom desiring, the divine martyrs faithfully suffered, O all-pure Virgin, all-hymned one.
 
-*Ode 3. Heirmos:*[^594]
+*Ode 3. Irmos:*[^594]
 O Christ, the creating and sustaining Wisdom and Power of God of all, establish the Church unyielding and immovable; for Thou alone art holy, Who restest in the saints.
 
 *Troparion:*

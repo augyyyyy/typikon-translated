@@ -66,7 +66,7 @@ Thee, who didst mediate the salvation of our race, we hymn, O Virgin Mother of G
 
 ## SUNDAY MIDNIGHT OFFICE (TONE 3)
 
-*At the Midnight Office, Canon to the Holy Trinity. Ode 1, Tone 3. Heirmos: He Who of old by divine beckoning...* (fol. 39)[^57]
+*At the Midnight Office, Canon to the Holy Trinity. Ode 1, Tone 3. Irmos: He Who of old by divine beckoning...* (fol. 39)[^57]
 
 *Troparion:*
 
@@ -84,7 +84,7 @@ The theologians fittingly and compositely call Thee Father, and Word, and Spirit
 
 As Lover of mankind by nature, taking human substance [p44LA] having assumed human nature, O Divine Word, Thou didst shine forth as the Tri-hypostatic, Supreme-Sovereign Light, having shown forth the undivided Godhead, exceedingly glorified unto all, through the Pure Virgin who bore Thee.
 
-*Ode 3. Heirmos: He Who brought all things out of nothing...*
+*Ode 3. Irmos: He Who brought all things out of nothing...*
 
 Bidding Elijah of old to arrange the water upon the logs, He figuratively revealed unto all the Tri-hypostatic constitution of the Sole Godhead's Dominion.
 
@@ -108,7 +108,7 @@ O Undivided and Inseparable Trinity, have mercy upon us who worship Thee, and wh
 
 I am completely changed through mine intemperance, and through my fearlessness, foolish, senseless, accursed in lack of feeling: I tremble not before the day at which all things visible and invisible tremble. O Lady, help me and destroy the perplexity of my heart; for thou thyself art the hope and protectress unto thy servants!
 
-*Ode 4. Heirmos: Thou hast set firm love toward us: the...*
+*Ode 4. Irmos: Thou hast set firm love toward us: the...*
 
 *Troparion:*
 
@@ -122,7 +122,7 @@ The assemblies of the noetic beings unceasingly hymn Thee, the Inscrutable God; 
 
 Thou didst inflame us with Thy love, O Abundantly Merciful Word of God, Who for our sake wast incarnate without change, and mystically didst declare the Tri-radiant One Godhead; therefore we glorify Thee!
 
-*Ode 5. Heirmos: As Isaiah figuratively beheld upon a throne...*
+*Ode 5. Irmos: As Isaiah figuratively beheld upon a throne...*
 
 *Troparion:*
 
@@ -136,7 +136,7 @@ O Tri-solar Monad, Who didst establish the nature of all things invisible and vi
 
 Having become the light-bearing and honorable bridal-chamber unto God, O Virgin, we hymn thee with love and bless thee; for of thee Christ was born in two natures, with dual wills, Who is One of the Trinity and the Lord existing in glory!
 
-*Ode 6. Heirmos: The uttermost abyss of sins hath encompassed me...* (fol. 41)[^59]
+*Ode 6. Irmos: The uttermost abyss of sins hath encompassed me...* (fol. 41)[^59]
 
 *Troparion:*
 
@@ -158,7 +158,7 @@ When Thou comest, O Master, upon the earth to judge all whom Thou didst fashion 
 
 Groaning [p46LA] Grant me groaning, O Virgin, even as unto the Publican, and tears like the harlot, that offering these unto thee I may cry aloud: Have mercy on me, O All-Merciful Lady, and destroy my perplexity by thy grace, pouring down upon me a rain of compunction; for unto thee have I fled, O Most Pure Lady!
 
-*Ode 7. Heirmos: As of old Thou didst bedew the three...*
+*Ode 7. Irmos: As of old Thou didst bedew the three...*
 
 *Troparion:*
 
@@ -176,7 +176,7 @@ God appeared unto Abraham in three hypostases of old by the Oak of Mamre, granti
 
 The Creator appeared on earth, having become man in God-befitting manner from thy virginal and most pure womb, and He renewed us: O blessed, most pure Mother of God, All-Pure Lady! (fol. 42)[^60]
 
-*Ode 8. Heirmos: Gathered together in the unenduring fire, yet unharmed...*
+*Ode 8. Irmos: Gathered together in the unenduring fire, yet unharmed...*
 
 *Troparion:*
 
@@ -190,7 +190,7 @@ By Thy splendors Thou directest the heavenly ranks to hymn unceasingly with thri
 
 Beholding thy childbearing from afar, the prophetic utterances praised it, O Mother of God, as having been born without seed and beyond nature, O Lady; and harmoniously we hymn Him as King, and exceedingly exalt Him unto all ages!
 
-*Ode 9. Heirmos: A new wonder and God-befitting: for through the...*
+*Ode 9. Irmos: A new wonder and God-befitting: for through the...*
 
 *Troparion:*
 
@@ -284,7 +284,7 @@ Say among the heathen that the Lord reigns; for He hath established the world, w
 
 *Sunday Matins Gospel. Having beheld the Resurrection of Christ.*
 
-*Canon of the Resurrection. Ode 1, Tone 3. Heirmos: He Who of old by divine beckoning gathered the waters into one gathering...*
+*Canon of the Resurrection. Ode 1, Tone 3. Irmos: He Who of old by divine beckoning gathered the waters into one gathering...*
 
 He Who of old by divine beckoning gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, exceedingly glorified; unto Him alone let us sing, for He hath been glorified!
 
@@ -300,7 +300,7 @@ The Victor and Vanquisher of death, having appeared as One Who feared death; for
 
 All nations glorify thee as the true Mother of God, who didst bear without seed; for having descended into thy sanctified womb, this is our God, Who was substantialized for our sake, and was born of thee as God and Man!
 
-*Another Canon, of the Cross and Resurrection. Tone 3. Heirmos: The same:*
+*Another Canon, of the Cross and Resurrection. Tone 3. Irmos: The same:*
 
 Let us, the people, sing a new song unto God Who wrought: the human race, enslaved by the sin-loving tormentor, Christ redeemed with His Divine Blood, and having deified it, He renewed it, for He hath been glorified!
 
@@ -308,7 +308,7 @@ Let us, the people, sing a new song unto God Who wrought: the human race, enslav
 
 Even as mortal, Christ willed to taste of death, He Who is the Treasury of life; and being immortal by nature, He brought the dead to life, for He hath been glorified!
 
-*Another Canon, to the Most Holy Theotokos. Heirmos: [The same]*
+*Another Canon, to the Most Holy Theotokos. Irmos: [The same]*
 
 [p50LA] *Theotokion:*
 
@@ -318,7 +318,7 @@ Every nature of heavenly beings bends the knee unto Him Who was incarnate of the
 
 At the reconciliation that was toward thee: for as God, the begrudgeless Giver of good things, having given the Divine Spirit unto us, He assumed flesh of thee, O Maiden, for He hath been glorified!
 
-*Ode 3. Heirmos: He Who brought all things out of nothing...*
+*Ode 3. Irmos: He Who brought all things out of nothing...*
 
 He Who brought all things out of non-being by the Word, which are fashioned and perfected by the Spirit: O Almighty Master, establish me in Thy love!
 
@@ -334,7 +334,7 @@ The proclamation of godliness unto the nations covered the sea like water, O Lov
 
 Glorious things were spoken of thee, O animate City of Him Who reigns ever; for through thee, O Lady, God dwelt with those on earth!
 
-*Another Heirmos [Cross-Resurrection]:* (fol. 46)[^64]
+*Another Irmos [Cross-Resurrection]:* (fol. 46)[^64]
 
 ...Thou didst crush the [strength] of the enemies; the shield Thou didst wipe away by Thy might, O Master Christ, our confirmation: Holy art Thou, O Lord!
 
@@ -346,7 +346,7 @@ Thou, O Most Pure Cross, hast been shown forth as purity against idolatrous impu
 
 That all of us, the faithful, may worship Thee, O Life-Giving Tomb; for Christ, truly our God, was buried in Thee and arose!
 
-*Another Canon, to the Most Holy Theotokos. Heirmos:*
+*Another Canon, to the Most Holy Theotokos. Irmos:*
 
 A Rod from the root of Jesse, sprouting forth prophetically, O Virgin: Christ blossomed forth as a flower for us from thee: Holy art Thou, O Lord!
 
@@ -354,7 +354,7 @@ A Rod from the root of Jesse, sprouting forth prophetically, O Virgin: Christ bl
 
 That Thou mightest make earth-born mortals partakers of the Divine Nature: Thou, having become poor, didst assume our flesh from the Virgin: Holy art Thou, O Lord!
 
-*Ode 4. Heirmos: Thou hast set firm love toward us: the...*
+*Ode 4. Irmos: Thou hast set firm love toward us: the...*
 
 Thou hast placed steadfast love toward us, O Lord; for for our sake Thou didst give Thine Only-Begotten Son unto death; therefore we cry unto Thee thankfully: Glory to Thy power, O Lord!
 
@@ -370,7 +370,7 @@ Having a mortal body, Thou, the Life, didst partake of death: for the sake of th
 
 Remember, O Christ, the flock which Thou didst acquire by Thy Passion: accepting the prayerful entreaties of Thy supremely glorified Mother; and having visited the afflicted, deliver it by Thy power, O Lord!
 
-*Another Heirmos [Cross-Resurrection]: Strange and ineffable is Thy birth...*
+*Another Irmos [Cross-Resurrection]: Strange and ineffable is Thy birth...*
 
 *Troparion:*
 
@@ -384,7 +384,7 @@ The dead whom death had devoured it surrendered, and Thou didst destroy the corr
 
 O Pure Mary, Golden Censer: without composition, as One of the Trinity having descended into thee, God the Word, having become incarnate, filled the world with sweet fragrance.
 
-*Another Heirmos [to the Most Holy Theotokos]:*
+*Another Irmos [to the Most Holy Theotokos]:*
 
 O Master Who didst set the mountains by the measure of divine wisdom: Thou, the Stone cut without hands from the Virgin, [didst appear]: Glory to Thy power, O Lover of mankind!
 
@@ -396,7 +396,7 @@ Thou didst heal our diseased nature, O Master, having joined whole that which wa
 
 Thou art my portion, O Lord, and desired inheritance, O Word, Who hast joined me from the Virgin unto Thine own Hypostasis, having become substantial in the flesh.
 
-*Ode 5. Heirmos: Unto Thee do I rise early in the...*
+*Ode 5. Irmos: Unto Thee do I rise early in the...*
 
 Unto Thee I rise early in the morning, O Creator of all, which surpasses every mind of the world; for Thy commandments are light: guide me therein.
 
@@ -412,7 +412,7 @@ Grant Thy peace unto Thy churches, O Christ, by the unconquerable power of Thy C
 
 O Holy Tabernacle and more spacious than the heavens, as having received the everywhere-incomprehensible Creator, the Word of God, thou alone wast shown forth, O Ever-Virgin.
 
-*Another Heirmos [Cross-Resurrection]: He Who was invisible on earth was seen...*
+*Another Irmos [Cross-Resurrection]: He Who was invisible on earth was seen...*
 
 *Troparion:*
 
@@ -430,7 +430,7 @@ The Word of God, Thy Son, O Virgin, the Word of God, is the Creator of first-for
 
 Equal to the Father is Thy Son, O Virgin, the Word of God: a perfect Hypostasis in two natures, Jesus, Lord and God, perfect [God] and man.
 
-*Ode 6. Heirmos: The uttermost abyss of sins hath surrounded me...*
+*Ode 6. Irmos: The uttermost abyss of sins hath surrounded me...*
 
 The uttermost abyss of sins hath surrounded me, and my spirit fails; but having stretched forth Thine exalted arm, O Master, save me, O Pilot, as Thou didst Peter.
 
@@ -450,7 +450,7 @@ The slayer suffered slaying when he beheld him that was slain made alive by Thy 
 
 O Most Pure Lady, who alone beyond understanding didst mediate between the Creator and men: pray Thy Son that He may be merciful unto Thy sinful servants, and a champion.
 
-*Another Heirmos [Cross-Resurrection]: The dwelling of Jonah in the nethermost parts of Hades...*
+*Another Irmos [Cross-Resurrection]: The dwelling of Jonah in the nethermost parts of Hades...*
 
 The dwelling of Jonah in the nethermost parts of Hades was a figurative image: bring up my life from corruption, O Lover of mankind.
 
@@ -462,7 +462,7 @@ Having been tried by Thy wounds, wounded by Hades, Thou didst raise him up by th
 
 The gates of Hades open unto Thee in fear, O Christ, and the vessels of the enemy are plundered; therefore the women met Thee, receiving joy instead of sorrow.
 
-*Another Heirmos [to the Most Holy Theotokos]:*
+*Another Irmos [to the Most Holy Theotokos]:*
 
 He Who is inseparable in form is conformed unto that which is ours from the incorrupt Virgin; having become [man] in form and in matter, He was not changed in His Divinity, [becoming] man.
 
@@ -480,7 +480,7 @@ Thou didst arise today from the tomb, O Merciful One, and didst lead us forth fr
 
 Let heaven and earth dance today, and let them hymn Christ God with one mind, for He hath raised the prisoners from the tombs; all creation rejoices together, offering worthy hymns unto the Creator of all and our Redeemer, for having today led men forth from Hades as the Giver of life, He carried them up to heaven with Himself, and cast down the haughty liftings of the enemy, and smashes the gates of Hades by the divine dominion of His power.
 
-*Ode 7. Heirmos: As of old Thou didst bedew the three...*
+*Ode 7. Irmos: As of old Thou didst bedew the three...*
 
 As of old Thou didst refresh the three pious youths in the Chaldean flame, illuminating them with the bright fire of the Godhead, as they cried: Blessed art Thou, O God of our fathers!
 
@@ -500,7 +500,7 @@ When Thy side was pierced, O Christ, a drop of the God-flowing, life-creating Bl
 
 Let us glorify the Good Spirit together with the Father, and with the Only-Begotten Son, we the faithful honoring one Principle and one Godhead in Three [Persons], crying: Blessed art Thou, O God of our fathers!
 
-*Another Heirmos [Cross-Resurrection]: The proud tormentor became a plaything unto the youths...*
+*Another Irmos [Cross-Resurrection]: The proud tormentor became a plaything unto the youths...*
 
 The proud tormentor became a plaything unto the youths; for trampling upon the sevenfold flame like dust, they sang: Blessed art Thou, O Lord, God of our fathers!
 
@@ -516,7 +516,7 @@ Having received Him Who is mighty in Godhead, the Giver of incorruption, fearful
 
 Thou wast shown forth as a priceless treasure of blessing, O Most Pure Lady, unto those who with pure heart confess thee to be the Mother of God; for of thee was incarnate the God of our fathers.
 
-*Another Heirmos [to the Most Holy Theotokos]:*
+*Another Irmos [to the Most Holy Theotokos]:*
 
 [p54LA] ...The Lord of glory, Who holds dominion over the heavenly hosts, Who sits with the Father, is carried by virginal hands: Blessed art Thou, O Lord, God of our fathers!
 
@@ -528,7 +528,7 @@ Death reigned; but partaking of it from the Virgin, Thou didst destroy it, havin
 
 We all have acknowledged thee who didst bear God to be the Mother of God; for thou didst bear of thee One of the Trinity Who was incarnate: Blessed, O Most Pure Lady, is the fruit of thy womb!
 
-*Ode 8. Heirmos: Gathered together in the unenduring fire, yet unharmed...*
+*Ode 8. Irmos: Gathered together in the unenduring fire, yet unharmed...*
 
 United in the unendurable fire, the youths who stood for piety, unharmed by the flame, sang the divine hymn: Bless the Lord, all ye works of the Lord; sing and exalt Him supremely unto all ages!
 
@@ -544,7 +544,7 @@ Thou didst arise from the tomb, O Christ, and by divine power Thou didst set upr
 
 Thou wast revealed as the Temple of God, an animate dwelling and Ark; for, O Mother of God, Most Pure Lady, thou didst reconcile the Creator unto men; and worthily, all ye works, we hymn and exalt thee supremely unto all ages!
 
-*Another Heirmos [Cross-Resurrection]: The God-bearing youths extinguished the material fire's flame...*
+*Another Irmos [Cross-Resurrection]: The God-bearing youths extinguished the material fire's flame...*
 
 The God-bearing youths extinguished the material fire's flame in immaterial manner, and sang: Bless the Lord, all ye works of the Lord, and exalt Him supremely unto ages!
 
@@ -560,7 +560,7 @@ Thou didst fall asleep as mortal, and didst arise as immortal, O Savior, and Tho
 
 Let us piously serve the Tri-hypostatic Godhead, united ineffably, and let us sing: Bless the Lord, all ye works of the Lord, sing and exalt Him supremely unto ages!
 
-*Another Heirmos [to the Most Holy Theotokos]:*
+*Another Irmos [to the Most Holy Theotokos]:*
 
 As Mother, thou didst surpass the noetic ranks [p55LA] and having come near unto God: We bless thy childbearing, O Blessed Virgin, and exalt [thee] supremely unto all ages!
 
@@ -568,7 +568,7 @@ As Mother, thou didst surpass the noetic ranks [p55LA] and having come near unto
 
 Thou didst show forth natural beauty most excellent, flesh radiant with Godhead: We bless thy childbearing, O Blessed Virgin, and exalt [thee] supremely unto all ages!
 
-*Ode 9. Heirmos: A new wonder and God-befitting: for through the...*
+*Ode 9. Irmos: A new wonder and God-befitting: for through the...*
 
 A new and divinely fitting wonder: the virginal door being shut, the Lord manifestly passes through; naked at His entering, and God appeared bearing flesh at His coming forth, and the door remains shut: her unceasingly as Mother of God we magnify.
 
@@ -584,7 +584,7 @@ From mortal corruption Thou didst save the Forefather, O Christ, being laid dead
 
 A receptacle of Light did He show thee forth, O Pure One: God, Who was ineffably and unchangeably incarnate of thee, having lifted up Adam's essence upon the Cross, having become the Firstborn from the dead; and He abides in the highest, together glorified with the Father and the Divine Spirit.
 
-*Another Heirmos [Cross-Resurrection]: Wounded by the sweet arrow of thy most pure childbearing, O Pure One...*
+*Another Irmos [Cross-Resurrection]: Wounded by the sweet arrow of thy most pure childbearing, O Pure One...*
 
 Wounded by the sweet arrow of thy most pure childbearing, O Pure One, and marveling at thy most amiable beauty, with angelic hymns worthily as Mother of God we magnify thee.
 
@@ -596,7 +596,7 @@ Honor unto men, [delivering] all from ignominious death, Thou didst pour forth, 
 
 Thou didst save me, having arisen from the tomb, O Christ, and from torment, and didst lead me unto Thy Father and Begetter, and didst seat me at His right hand: O tender compassion of Thy mercy, O Lord!
 
-*Another Heirmos [to the Most Holy Theotokos], the same:*
+*Another Irmos [to the Most Holy Theotokos], the same:*
 
 Full satiation of thy praises, O Virgin, can never be for the pious faithful; for receiving desire upon desire, ever divine and spiritual, as Mother of God we magnify thee.
 
@@ -703,5 +703,5 @@ Rejoice, O Door of God, through which the Creator passed, having become incarnat
 [^67]: Folio 49 begins on the facing leaf, containing the Kontakion, Ikos, and Ode 7 of the Tone 3 Sunday Matins Canons.
 [^68]: Folio 50 begins on the facing leaf, containing Odes 7–8 of the Tone 3 Sunday Matins Canons.
 [^69]: Folio 51 begins on the facing leaf, containing Odes 8–9 of the Tone 3 Sunday Matins Canons.
-[^70]: Folio 52 begins on the facing leaf, containing the Tone 3 Sunday Matins Praises (Lauds / Stichera on the Praises).
+[^70]: Folio 52 begins on the facing leaf, containing the Tone 3 Sunday Matins Praises (Praises / Stichera on the Praises).
 [^71]: Folio 53 begins on the facing leaf, containing the Tone 3 Sunday Beatitudes at the Liturgy; lower right corner of leaf exhibits historical paper loss.

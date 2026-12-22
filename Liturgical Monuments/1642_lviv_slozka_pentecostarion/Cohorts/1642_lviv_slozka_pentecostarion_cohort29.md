@@ -6,11 +6,11 @@ Knowing in these thoughts the ponderings of hearts, standing in the midst of the
 *After the Second Kathisma, Sessional Hymn. Tone 5. Podoben: "The Co-unoriginate Word" (Събезнача́лное Сло́во):*
 Standing in the Temple as the venerable Feast of Pentecost reached its midpoint, the Master of all, conversing with the Hebrews, openly rebuked their tyrannical audacity with great boldness, as King, Son, and God; and unto us all in His tender mercy He grants great mercy.
 
-Glory... both now and ever... the same. "Having seen the Resurrection of Christ..." Psalm 50 [LXX 50]. Two Canons of the Feast, set for 14. The heirmoi of both canons twice, and the troparia twice. Afterward the Katavasia: the heirmos of the second canon, both choirs together.
+Glory... both now and ever... the same. "Having seen the Resurrection of Christ..." Psalm 50 [LXX 50]. Two Canons of the Feast, set for 14. The irmoi of both canons twice, and the troparia twice. Afterward the Katavasia: the irmos of the second canon, both choirs together.
 
 *Canon by Kyr Theophanes. Whose acrostic or initial lettering is: MESINEORTON TONMEGISTON AINESO, that is: "I will praise the midpoint of the Great Feasts."*[^626]
 
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 Israel of old, traversing the deep of the Red Sea with dryshod feet, overcame the power of Amalek in the wilderness by the cross-shaped hands of Moses.
 
 *Troparion:*
@@ -27,7 +27,7 @@ Thy flesh saw no corruption in the grave, O Master; but as Thou wast conceived w
 
 *Second Canon, the composition of Kyr Andrew of Crete.*[^627]
 
-*Tone 8. Ode 1. Heirmos: "Thou hast solidified the sea..." (Мо́ре ѡ҆гꙋсти́лъ є҆сѝ):*
+*Tone 8. Ode 1. Irmos: "Thou hast solidified the sea..." (Мо́ре ѡ҆гꙋсти́лъ є҆сѝ):*
 
 *Troparion:*
 Clap your hands, ye nations, weep, ye Hebrews! For Christ the Giver of life has broken the bonds of hades, raised the dead, and driven away sickness: This is our God, Who grants life unto them that believe in His Name!
@@ -51,10 +51,10 @@ I glorify the Three unoriginate and co-enthroned: the Father, unoriginate God, a
 *Theotokion:*
 Alone didst thou contain thy Creator in thy womb, O Mother of God, and in the flesh didst bear Him ineffably, and didst remain a Virgin, in no way having thy virginity stained: Him, O pure one, ceaselessly beseech as thy Son for thy flock and God.
 
-*Katavasia, Heirmos:*
+*Katavasia, Irmos:*
 Thou hast solidified the sea, drowning cruel Pharaoh with his chariots, and didst save the people with dryshod feet, O Lord, and led them unto the mountain of sanctuary as they cried: Let us sing unto Thee our God a hymn of victory, for He has been glorified unto ages!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, my refuge and firm support!
 
 *Troparion:*
@@ -66,7 +66,7 @@ Foreannouncing that Thou wouldst ascend from earth unto heaven, Thou didst promi
 *Troparion:*
 The Lord, quiet in His life-giving, Who was born of the Virgin, grants immortality unto all the faithful, as He is tender-hearted.
 
-*Another Heirmos: "My heart is established in the Lord..." (Ꙋ҆тверди́ся срⷵце моѐ въ Гдѣ́):*
+*Another Irmos: "My heart is established in the Lord..." (Ꙋ҆тверди́ся срⷵце моѐ въ Гдѣ́):*
 
 *Troparion:*
 "Judge not according to appearance, ye Judeans," the Master taught as He arrived in the Sanctuary, as it is written, at the midpoint of the Feast of the Law.
@@ -86,7 +86,7 @@ We worship Thee, O unoriginate Father in essence; we sing also of Thy Co-unorigi
 *Theotokion:*
 Being One of the Trinity, having become flesh, Thou wast seen without altering Thy Lordship, nor burning the uncorrupted womb of her that bore Thee, being wholly God and fire.
 
-*Katavasia, Heirmos: "My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over mine enemies; I have rejoiced in Thy salvation."*
+*Katavasia, Irmos: "My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over mine enemies; I have rejoiced in Thy salvation."*
 
 *Sessional Hymn. Tone 8. Podoben: "Of the Wisdom and Word upon Thy breast" (Премꙋ́дрости сло́ва на пе́рси):*[^628]
 Standing in the midst of the sanctuary as the Feast was divinely halved, Thou didst cry aloud: "Let him that thirsts come unto Me and drink; for he that drinks of these My divine waters shall pour forth rivers of My commandments from his belly! And he that believes in Me, Who was sent from the Divine Father, shall be glorified with Me!" Therefore we cry unto Thee: Glory to Thee, O Christ God, for Thou hast richly poured forth the waters of Thy love for mankind upon Thy servants!
@@ -94,7 +94,7 @@ Standing in the midst of the sanctuary as the Feast was divinely halved, Thou di
 Glory... both now and ever... *Theotokion. Podoben: The same (Подо́бенъ то́йже):*
 Pouring forth the water of Wisdom and Life unto the world, O Savior, Thou callest all to draw the waters of salvation; for man, having received Thy divine law, quenches within himself the coals of delusion. And so unto ages he shall never lack Thy satisfaction, O King Most High! Therefore we glorify Thy dominion, O Christ God, asking that remission of transgressions be sent down upon Thy servants.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Beholding Thee lifted up upon the Cross, O Christ the Sun of Righteousness, the Church stood in her station, worthily crying: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -110,7 +110,7 @@ As God and possessing authority over all, as Mighty One Thou hast cast down the 
 *Theotokion:*
 Thou grantest grace richly unto them that hymn thee, and having borne without corruption the Pre-eternal Word, O unwedded Mother, do thou, O most pure one, entreat remission of sins for them.
 
-*Another Heirmos: "The Prophet Habakkuk..." (Пррⷵкъ А҆вва́кꙋмъ):*
+*Another Irmos: "The Prophet Habakkuk..." (Пррⷵкъ А҆вва́кꙋмъ):*
 
 *Troparion:*
 If the Messiah must come, and Christ is the Messiah, O lawless ones, why believe ye not in Him? Behold, He has come and testifies by the things which He does: He made water into wine, and strengthened the paralytic by a word!
@@ -133,11 +133,11 @@ O indivisible Trinity, Unity! Unoriginate Father, and Son, and Holy Spirit, comm
 *Both now and ever... Theotokion:*
 Having contained in thy womb the uncontainable God, O Virgin Bride of God, pure Mother: cease not praying for us, that through thee we may obtain deliverance from the distresses that encompass us, who ever flee unto thee!
 
-*Katavasia, Heirmos:*
+*Katavasia, Irmos:*
 The Prophet Habakkuk foresaw with spiritual eyes Thy coming, O Lord, therefore he cried: God shall come from Theman! Glory to Thy glory, O Christ, glory to Thy condescension!
 
 === LEAF p284 ===
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, O my Lord, art come as a light into the world, a holy light turning from gloomy ignorance them that praise Thee with faith.
 
 *Troparion:*
@@ -149,7 +149,7 @@ Truly sacred is the present celebration of Mid-Pentecost: for it is the root of 
 *Theotokion:*
 Whose ineffable and all-pure birth from the Virgin the archangelic host cannot comprehend, O Savior greatly merciful!
 
-*Another Heirmos: "O Lord our God, give us peace..." (Гдⷭ҇ь Бг҃ъ нашъ, ми́):*
+*Another Irmos: "O Lord our God, give us peace..." (Гдⷭ҇ь Бг҃ъ нашъ, ми́):*
 
 *Troparion:*
 Thou hast adorned Thine Apostles with miracles, Thou hast shown Thy disciples to be marvelous, glorifying them throughout the whole world, O our Savior, and giving unto them Thy Kingdom.
@@ -166,10 +166,10 @@ Glory to Thee, O Holy Father, unbegotten God! Glory to Thee, O Word timeless and
 *Theotokion:*
 Thy womb became a holy Table, holding the Heavenly Bread, Christ, of Whom everyone that eats dies not, as He said, O Mother of God, Sustainer of all!
 
-*Katavasia, Heirmos:*
+*Katavasia, Irmos:*
 O Lord our God, give us peace! O Lord our God, possess us, O Lord, for beside Thee we know no other: we call upon Thy Name!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, cleansed from the blood of demons by the blood which for mercy's sake flowed from Thy side.
 
 *Troparion:*
@@ -181,7 +181,7 @@ Standing in the Temple, O Christ, Thou didst speak unto the gatherings of the Ju
 *Theotokion:*
 Be thou my protectress and an unbreakable wall, delivering me from worldly temptations, O only Mother of God, and illuminating me with divine radiance!
 
-*Another Heirmos: "As the waters of the sea..." (Ꙗ҆́кѡ во́ды мор):*
+*Another Irmos: "As the waters of the sea..." (Ꙗ҆́кѡ во́ды мор):*
 
 *Troparion:*
 Upholding all the ends of the earth, Thou didst ascend, O Jesus, and didst teach the multitudes in the Sanctuary words of truth as the Feast reached its midpoint, as John cries aloud.
@@ -201,7 +201,7 @@ One is the Godhead of the Trinity, a Tri-hypostatic Essence, uncreated and indiv
 *Theotokion:*
 We sing of thee as Virgin after childbirth, we glorify thee as Virgin and Mother, the only pure Maiden and Bride of God: for from thee in truth God was incarnate, restoring us to life!
 
-*Katavasia, Heirmos:*
+*Katavasia, Irmos:*
 As the waters of the sea, O Lover of mankind, the waves of life tempestuously toss me; therefore like Jonah I cry unto Thee, O Word: Lead up my life from corruption, O merciful Lord!
 
 *Kontakion. Tone 4. Podoben: "Lifted up upon the Cross" (Възнесы́ися на Крⷵтъ):*
@@ -224,7 +224,7 @@ sought to kill Him. He therefore departed into Galilee, and staying in the mount
 
 It should be known that there were three great feasts among the Judeans. The first was Pascha, which was kept in the first month, having the commemoration of the passage through the Red Sea. The second was Pentecost, commemorating their dwelling in the wilderness after the passage through the Red Sea; for they remained fifty days in the wilderness until they received the Law, and also in honor of the number seven, which was held in honor among them. The third venerable feast was the Tabernacles, commemorating the tabernacle of witness, which Moses saw in the cloud upon the Mountain, and which Bezaleel the chief builder framed and erected, which was celebrated for seven days, having the memory of the ingathering of fruits and the resting in the wilderness. When that feast was being celebrated, Jesus stood and cried with a loud voice: "If anyone thirst, let him come unto Me and drink!" In that very teaching Christ showed Himself to be the Messiah, having become our Mediator and Reconciler with His eternal Father. For this reason, celebrating the present feast, and naming it Mid-Pentecost, we sing of Christ the Messiah, and set forth the venerable link between both great feasts. For this reason also, as it seems, the Feast of the Samaritan Woman is celebrated after it: because there also many things were spoken concerning Christ the Messiah, and concerning water and thirst, as here in John the Evangelist.[^630] The Sunday of the Blind Man follows that of the Samaritan Woman. By Thine unsearchable mercy, O Christ our God, have mercy and save us, now and ever and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace the Children of Abraham, burning with the love of piety rather than with flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord![^631]
 
 *Troparion:*
@@ -236,7 +236,7 @@ Seeing Thee bearing flesh, the assemblies of the rulers understood Thee not, O W
 *Theotokion:*
 Rejoice, O sanctified divine habitation of the Most High! For through thee joy has been given unto them that cry: Blessed art thou among women, O all-immaculate Sovereign Lady!
 
-*Another Heirmos: "The Chaldean furnace..." (Халде́йскаѧ пе́щъ ѡ҆́гне):*
+*Another Irmos: "The Chaldean furnace..." (Халде́йскаѧ пе́щъ ѡ҆́гне):*
 
 *Troparion:*
 Thou didst labor in the flesh, O Rest of all; Thou didst thirst willingly, O Fountain of wonders; Thou didst ask for water, O Jesus Who didst create the water of life!
@@ -268,10 +268,10 @@ We worship Thy pure Father, O Lord, and the grace of the Spirit, Whom Thou, bein
 *Theotokion:*
 In thy womb thou didst contain the uncontainable Word; at thy breasts thou didst nurse the Sustainer of the world; in thine arms thou didst carry our Upholder, O pure Mother of God!
 
-*Katavasia, Heirmos:*
+*Katavasia, Irmos:*
 The Chaldean furnace, blazing with fire, was cooled by the descent of the Spirit of God; and the Children sang: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Daniel, stretching out his hands, stopped the gaping mouths of the lions in the pit; and the Children, lovers of piety, girded with virtue, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -286,7 +286,7 @@ Appearing as a ray like the Sun of Righteousness, O Christ, Thou didst send Thin
 *Theotokion:*
 Behold, now from the tribe of Judah has come forth the Prince and Leader, for thou, O all-immaculate one, hast borne Christ God, the expectation of the nations promised of old, unto Whom we sing: Bless the Lord, all ye works of the Lord!
 
-*Another Heirmos: "The Angels and the heavens on the throne..." (А҆́ггли и҆ нб҃са̀, на прⷵто́лѣ):*
+*Another Irmos: "The Angels and the heavens on the throne..." (А҆́ггли и҆ нб҃са̀, на прⷵто́лѣ):*
 
 *Troparion:*
 Come, ye people, behold Him Who is hymned upon the throne of Glory, Who is blasphemed by lawless people; and seeing Him, sing of Him Who was called Messiah in the Prophets!
@@ -319,12 +319,12 @@ One God is the Trinity: the Father having not passed into Sonship, nor the Son c
 *Theotokion:*
 Say, how didst thou bear Him Who shone forth timelessly from the Father and is hymned with the Holy Spirit? Or how did He, being One, by good pleasure deign to be born of thee, O Mother of God?
 
-*Katavasia, Heirmos:*
+*Katavasia, Irmos:*
 Him Who is borne on the throne of glory by Angels and the heavens, and is ceaselessly glorified as God: bless, sing, and exalt Him unto all ages!
 
 *We sing not "More honorable".*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The cornerstone Christ, cut without hands from the unhewn mountain, from thee, O Virgin, has joined the separated natures; therefore rejoicing we magnify thee, O Mother of God!
 
 *Troparion:*
@@ -339,7 +339,7 @@ Thou, O Giver of life, having clothed my mortality with the garment of immortali
 *Theotokion:*
 Knowing thee, O Virgin, to be the root, fountain, and cause of incorruption, all we faithful honor thee with praises: for thou hast poured forth substantial immortality unto us!
 
-*Another Heirmos: "Virginity is foreign to mothers..." (Чꙋ́жде є҆́стъ мт҃рѧмъ):*
+*Another Irmos: "Virginity is foreign to mothers..." (Чꙋ́жде є҆́стъ мт҃рѧмъ):*
 
 *Troparion:*
 When the Judean Feast reached its midpoint, Thou didst ascend, O my Savior, unto Thy Sanctuary, and didst teach all; and the Judeans marveled, saying: "Whence knows this man letters, having never learned?"
@@ -371,7 +371,7 @@ Foreign is it unto the lawless to glorify the unoriginate Trinity: the Father, a
 Both now and ever... *Theotokion:*
 Thou didst contain in thy womb, O Virgin Mother, One of the Trinity, Christ the Giver of life, Whom all creation hymns, and before Whom the heavenly Thrones tremble: Him beseech, O all-blessed one, to save our souls!
 
-*Katavasia, Heirmos:*
+*Katavasia, Irmos:*
 Virginity is foreign to mothers, and childbearing is strange to virgins; yet in thee, O Mother of God, both were accomplished: therefore all the generations of the earth ceaselessly magnify thee!
 
 *Exapostilarion. Podoben: "The heaven with stars" (Не́бо звѣздами):*
@@ -474,7 +474,7 @@ When the Feast reached its midpoint, before Thy death and glorious Resurrection,
 
 *At the Beatitudes, the Triodion, whose acrostic or initial lettering is this: AINESIS KYRIO, that is: "Praise unto the Lord."*[^639]
 
-*Tone 3. Ode 1. Heirmos: "To Him Who of old..." (Присни́внїи го́рѣ):*
+*Tone 3. Ode 1. Irmos: "To Him Who of old..." (Присни́внїи го́рѣ):*
 
 *Troparion:*
 By Thine ineffable union...

@@ -39,7 +39,7 @@ Speedily anticipate, O father Nicholas, and save thy servants from the misfortun
 O unashamed hope of them that trust in thee, who alone beyond nature didst bear Christ our God in the flesh: with the holy Apostles pray Him to grant the world cleansing of transgressions, and unto us all amendment of life before the end.
 
 *Canon to the Holy, Glorious, and All-praised Apostles. The creation of Lord Theophanes, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Traversing of old the Red Sea's deep with unwetted feet, Israel conquered the power of Amalek in the wilderness by Moses' hands stretched forth in the form of a cross.*
 
 *Refrain: Holy Apostles, pray to God for us.*
@@ -52,7 +52,7 @@ O unashamed hope of them that trust in thee, who alone beyond nature didst bear 
 *Theotokion:* A Virgin incorrupt didst thou remain after childbirth, having borne beyond word Him Who appeared upon earth for our sake; Him do thou fervently pray to enlighten our souls.
 
 *Another Canon, to Saint Nicholas. Whose acrostic is: This fourth clapping of hands unto Nicholas. The creation of Joseph, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *The mighty captains, O Thou Who wast born of the Virgin, in the depth of dispassion of the soul, drown...*
 
 === LEAF p463 ===
@@ -68,7 +68,7 @@ O unashamed hope of them that trust in thee, who alone beyond nature didst bear 
 
 *Theotokion:* Having sleepless prayer, O Pure One, lull to sleep the passions of our soul by thy holy intercessions, granting divine and saving vigilance for the fulfillment of God's desires.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and refuge, and foundation.*
 
 *Troparion 1:* The streams of Thy noetic rivers, Thy disciples, O Master God, sacredly make glad Thy city. (Twice)
@@ -79,7 +79,7 @@ O unashamed hope of them that trust in thee, who alone beyond nature didst bear 
 
 *Theotokion:* Since she that purely bare Thee, prays Thee as Mother together with the choir of disciples, O Lord: grant us Thy mercies.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 *Not in wisdom, and power, and riches do we boast, but in Thee, the Father's hypostatic Wisdom, O Christ; for there is none holy save Thee, O Lover of mankind.*
 
 *Troparion 1:* Thou wast shown forth as a weapon, slaying the warring foes; from whose temptations keep us unharmed, O Nicholas, who perform the divine desire.
@@ -95,7 +95,7 @@ O unashamed hope of them that trust in thee, who alone beyond nature didst bear 
 
 *Theotokion:* We have gained thee as protectress, O most-pure Virgin; turn our sorrow into joy, and deliver from afflictions that bring forth death.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Beholding Thee lifted up upon the Cross, O Sun of righteousness, the Church stood in her place, worthily crying: Glory to Thy power, O Lord!*
 
 *Troparion 1:* Thou didst bring Thine elect horses upon the sea, O Lover of mankind, troubling the waters of evil belief, and proclaiming Thy true knowledge unto all.
@@ -106,7 +106,7 @@ O unashamed hope of them that trust in thee, who alone beyond nature didst bear 
 
 *Theotokion:* Heal my soul, embittered by the venom through the adversary's biting, by efficacious medicine, O Christ, through the prayers of her that bare Thee, and of Thy sacred Apostles.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 *He that sits in glory upon the throne of the Godhead, upon a light cloud, Jesus the most divine came with an incorruptible hand, and saved them that cry: Glory to Thy power, O Christ!*
 
 *Troparion 1:* Thy most glorious life showed thee forth everywhere most glorious by divine miracles, and glorified, O adornment of hierarchs, the boast of all that honor thee with joyful songs, O Nicholas.
@@ -122,7 +122,7 @@ O unashamed hope of them that trust in thee, who alone beyond nature didst bear 
 
 *Theotokion:* The angelic hosts are astonished, O Most-pure One, singing of the majesty of thy divine childbirth; with them pray, O Virgin, that all who with pure faith call thee blessed may be saved.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou, my Lord, art a light that hast come into the world, a holy light turning those that sing to Thee in faith from gloomy ignorance.*
 
 *Troparion 1:* Clusters blossoming forth from the Living Vine, the glorious Apostles gave all to drink of the wine of spiritual joy.
@@ -133,7 +133,7 @@ O unashamed hope of them that trust in thee, who alone beyond nature didst bear 
 
 *Theotokion:* Save me, O God, as Thou art the Lover of mankind; save me by the entreaties of her that ineffably bare Thee, and of all Thy divine Apostles.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 *The ungodly shall not see Thy glory, O Christ; but waking early from the night, we sing to Thee, the Only-begotten, the Radiance of the Father's glory of the Godhead, O Lover of mankind.*
 
 *Troparion 1:* Having set like the sun when thou didst die, O wise father, thou didst shine forth with Christ, illuminating all under the sun with the light-bearing radiances of thy wonders, O Nicholas.
@@ -144,7 +144,7 @@ O unashamed hope of them that trust in thee, who alone beyond nature didst bear 
 
 *Theotokion:* Beholding thee with spiritual eyes, O Virgin, Isaiah cries: Behold, the Lord Jesus is about to be born of the Virgin, the Maiden of God, unto the regeneration of mankind.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries out unto Thee, having been cleansed from the blood of demons...*
 
 === LEAF p466 ===
@@ -160,7 +160,7 @@ O unashamed hope of them that trust in thee, who alone beyond nature didst bear 
 
 *Theotokion:* Calm the fierce tempest of my soul, O God of all, Who art compassionate, by the entreaties of the Theotokos who bare Thee, and of Thy Apostles and Martyrs.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 *I came into the depths of the sea, and the tempest of my many sins hath drowned me; but as God, lead my life up from the depth, O Many-merciful One.*
 
 *Troparion 1:* Thou wast strengthened by the Savior's strength, O divinely wise one, being able to destroy the invisible enemy; from whose fierce harm deliver us by thy prayers, O father Nicholas.
@@ -171,7 +171,7 @@ O unashamed hope of them that trust in thee, who alone beyond nature didst bear 
 
 *Theotokion:* Thy people and flock pray thee, O Mother of God: deliver us from every distress, and from the eternal condemnation there, O all-holy Lady.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *In the Persian furnace, Abraham's children, inflamed rather by love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!*
 
 *Troparion 1:* By the strength of all-holy preaching, guileless Apostles of Christ, ye destroyed the winter of delusion, and enlightened the mind of the faithful with the knowledge of God.
@@ -187,7 +187,7 @@ O unashamed hope of them that trust in thee, who alone beyond nature didst bear 
 
 *Theotokion:* The choir of Angels, the choir of Thy Martyrs and Apostles together with the Theotokos, O Word, ever pray Thy great compassion, O Lover of mankind! Have compassion upon all, as Thou art compassionate.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 *The three Youth in Babylon, having turned the tyrant's command into folly, cried out in the midst of the flame: Blessed art Thou, O Lord, God of our fathers!*
 
 *Troparion 1:* O holy Nicholas, pray the only Creator of all Who rests in the saints, to sanctify us, and to send down His rich mercies upon us.
@@ -198,7 +198,7 @@ O unashamed hope of them that trust in thee, who alone beyond nature didst bear 
 
 *Theotokion:* Lull to sleep the uprisings of passions of my soul by thy vigilant prayer; grant me vigilance, O Maiden, driving far away the slumber of despondency.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Daniel stretched forth his hands and shut the mouths of the lions in the pit; and the Children, lovers of piety, girded with virtue, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord!*
 
 *Troparion 1:* Fire-breathing mouths of Christ, who shut the doorless mouths and sowed the saving preaching everywhere: deliver those who cry from the mouth of the spiritual wolf: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages!
@@ -214,7 +214,7 @@ O unashamed hope of them that trust in thee, who alone beyond nature didst bear 
 
 *Theotokion:* O Mary, Lady of all, overcome as I am by the serpent and ever sinning: free me by thy prayers, and make me a servant unto Christ in a pure life, to sing: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 *O almighty Redeemer of all, having descended in the midst of the flame, Thou didst bedew those that practiced piety, and didst teach them to sing: All ye works, bless and praise the Lord!*
 
 *Troparion 1:* Speaking of divine things, O Nicholas, thou didst manifestly shut the unclosed mouths of the lawless, and didst deliver from the pestilence of Arius many who sing in orthodox fashion: Praise the Lord, and exalt Him above all unto all ages!
@@ -227,7 +227,7 @@ O unashamed hope of them that trust in thee, who alone beyond nature didst bear 
 
 *Theotokion:* Vouchsafe me of thy mercy, who didst bear the most merciful Word, O blessed and all-pure Lady; and stand by me in the hour of judgment, and deliver me from the condemnation there.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *A cornerstone was cut out without hands from thee, the unhewn mountain, O Virgin: Christ, Who joined together the sundered natures. Therefore, rejoicing, we magnify thee, O Theotokos.*
 
 *Troparion 1:* Chosen stones of the Stone placed at the head of the corner: ye built up the hearts of all the faithful, having overturned the enemy's buildings by the stone of faith, O Apostles.
@@ -243,7 +243,7 @@ O unashamed hope of them that trust in thee, who alone beyond nature didst bear 
 
 *Theotokion:* With the holy Angels, with the divine Apostles, with the glorious Martyrs, pray Thy Son and God, O most-pure Parent of God, to deliver our souls from calamities.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 *Eve indeed, by the disease of disobedience, brought in the curse; but thou, O Virgin Theotokos, by the budding of the childbearing of thy womb, didst blossom forth blessing unto the world. Therefore we all magnify thee.*
 
 *Troparion 1:* Ever working healings, thy tomb pours forth the myrrh of fragrance, O venerable one, burying the assaults of diseases for those who approach with faith and love, O Nicholas; therefore we all call thee blessed.

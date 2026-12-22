@@ -1,7 +1,7 @@
 === LEAF p701 ===
 ...lips: have compassion on me by thy prayer, I pray thee.
 
-*Ode 6. Heirmos:* I cried with my whole heart unto the merciful God, and He heard me from the nethermost hades, and brought up my life from corruption.
+*Ode 6. Irmos:* I cried with my whole heart unto the merciful God, and He heard me from the nethermost hades, and brought up my life from corruption.
 
 *Troparion 1:* Receive me, the prodigal and most wretched, O Master Christ, and deliver me from torments by the supplications of Her that gave Thee birth; and deliver me from the part on the left.
 
@@ -15,7 +15,7 @@
 
 *Sessional Hymn, Tone 6:* Sighing from the heart and from the depths do I offer unto thee, O All-Immaculate, asking for thy beneficent protection: have mercy on my all-passionate soul, and implore the greatly merciful God to deliver me from judgment and the lake of fire, O only blessed one.
 
-*Ode 7. Heirmos:* We have sinned, we have committed iniquity, we have dealt unjustly before Thee, neither have we kept nor done as Thou hast commanded us; but deliver us not up unto the end, O God of our fathers.
+*Ode 7. Irmos:* We have sinned, we have committed iniquity, we have dealt unjustly before Thee, neither have we kept nor done as Thou hast commanded us; but deliver us not up unto the end, O God of our fathers.
 
 *Troparion 1:* Knowing thee to be merciful, as the Virgin Mother loving good, all pure, I the wretched one flee unto thee: but turn me not away from thee, O All-Immaculate, put to shame.
 
@@ -26,7 +26,7 @@
 === LEAF p702 ===
 *Both now...* A heavy cloud hath covered my most wretched heart; darkness and gloom have come upon my passionate soul, O Bride of God: enlighten me with the rays of repentance, that I may glorify thee.
 
-*Ode 8. Heirmos:* Him Whom the heavenly hosts glorify, and Cherubim and Seraphim tremble before: sing, bless, and highly exalt Him, every breath and creation, unto all ages.
+*Ode 8. Irmos:* Him Whom the heavenly hosts glorify, and Cherubim and Seraphim tremble before: sing, bless, and highly exalt Him, every breath and creation, unto all ages.
 
 *Troparion 1:* The river of fire troubles me, and unillumined gloom entirely shakes me; the worm terrifies me, and gnashing of teeth, O Virgin: may I then find thee a sovereign protectress.
 
@@ -36,7 +36,7 @@
 
 *Both now...* Send down unto me now streams of tears, and produce in me sighing from the soul, O Pure One, ever to fall down before thy protection: that I may find release of my sins by thy prayer.
 
-*Ode 9. Heirmos:* Ineffable is the birth of the seedless conception, the incorrupt fruit of a mother that knew no man; for the birth of God renews natures. Therefore with true worship do all generations magnify thee as the Bride-Mother of God.
+*Ode 9. Irmos:* Ineffable is the birth of the seedless conception, the incorrupt fruit of a mother that knew no man; for the birth of God renews natures. Therefore with true worship do all generations magnify thee as the Bride-Mother of God.
 
 *Troparion 1:* The dread day of judgment troubles me, O Virgin; gnashing of teeth consumes my heart; the station of the goats terrifies me: but may I find thee help in evils, O Theotokos, when I am to be judged.
 
@@ -83,7 +83,7 @@
 *Glory... both now... Theotokion:* O holy Sovereign Lady, Mother of Christ our God, who ineffably didst give birth unto the Creator of all: pray ever together with the sacred Apostles unto His goodness to deliver us from passions and grant us remission of sins.
 
 *Canon to the holy, glorious, and all-praised Apostles. A Composition of Theophanes.*
-*Tone 6. Ode 1. Heirmos:* As Israel traversed the deep on foot as on dry land, beholding the pursuer Pharaoh drowned, he cried: Let us sing a song of victory unto God.
+*Tone 6. Ode 1. Irmos:* As Israel traversed the deep on foot as on dry land, beholding the pursuer Pharaoh drowned, he cried: Let us sing a song of victory unto God.
 
 *Refrain: Holy Apostles, pray to God for us.*
 *Troparion 1:* Having become light unto the world, O God-proclaiming ones, enlighten us with radiant flashings, and deliver us from the night of passions and the gloom of temptations, O God-blessed ones.
@@ -96,7 +96,7 @@
 
 *Another Canon to the Holy Wonderworker Nicholas.*
 *(The Acrostic whereof is: The sixth song, O Nicholas, receive.) A Composition of Joseph.*
-*Tone 6. Ode 1. Heirmos:* The sensory Pharaoh was drowned with all his host; but Israel, having passed through the midst of the sea, cried: Let us sing unto the Lord our God, for He is glorified.
+*Tone 6. Ode 1. Irmos:* The sensory Pharaoh was drowned with all his host; but Israel, having passed through the midst of the sea, cried: Let us sing unto the Lord our God, for He is glorified.
 
 *Troparion 1:* Living joyfully in the heavens, O all-wise Father, those who on earth with faith...
 
@@ -109,7 +109,7 @@
 
 *Theotokion:* He Who is the co-eternal Son with the Father, desiring at the end, dwelt in thy womb for the regeneration of us the faithful, O Theotokos; therefore we sing of thee.
 
-*Ode 3. Heirmos:* There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
+*Ode 3. Irmos:* There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
 *Troparion 1:* The Divine Spirit, having refined your tongues by His awesome coming, renews broken men unto life through you, O glorious Apostles.
 
@@ -119,7 +119,7 @@
 
 *Theotokion:* Having converted me who have sinned, O Christ, for the sake of the Theotokos and Thine Apostles, as God have mercy, and from eternal fire, O Savior, set me free.
 
-*Canon to Nicholas. Ode 3. Heirmos:* Having founded the thought of my soul upon the firm rock of Thy faith, establish me, O Lord: for Thee I have, O Good One, as refuge and establishment.
+*Canon to Nicholas. Ode 3. Irmos:* Having founded the thought of my soul upon the firm rock of Thy faith, establish me, O Lord: for Thee I have, O Good One, as refuge and establishment.
 
 *Troparion 1:* Manifestly hast thou received victories over soul-destroying passions, O all-blessed Nicholas; from which deliver us by thy prayers, who are ever evilly vanquished by them.
 
@@ -130,7 +130,7 @@
 
 *Theotokion:* Implore the Deliverer to grant us remission of sins, O Pure One, ever driving away all darkening from our souls by thy prayers.
 
-*Ode 4. Heirmos:* Christ is my power, God and Lord, the venerable Church piously sings, crying out from a pure mind, keeping festival in the Lord.
+*Ode 4. Irmos:* Christ is my power, God and Lord, the venerable Church piously sings, crying out from a pure mind, keeping festival in the Lord.
 
 *Troparion 1:* O calm harbors, harbors untroubled by storm, lead me unto the quiet harbor, storm-tossed as I am by the tempest of grievous transgressions.
 
@@ -140,7 +140,7 @@
 
 *Theotokion:* O all-pure Virgin, O immaculate Virgin, make supplication for us with the Apostles, that we may be delivered from grievous temptations and perils.
 
-*Canon to Nicholas. Ode 4. Heirmos:* I heard, O Lord, the report of Thee and was afraid; I understood Thy works and was in dread; glory to Thy power, O Lord.
+*Canon to Nicholas. Ode 4. Irmos:* I heard, O Lord, the report of Thee and was afraid; I understood Thy works and was in dread; glory to Thy power, O Lord.
 
 *Troparion 1:* Heal, O holy one, my uncorrected heart wounded by the deceiver, having implored the Giver of grace, our God, O Nicholas.
 
@@ -150,7 +150,7 @@
 
 *Theotokion:* O unwedded Sovereign Lady, blessed Birthgiver of God, save those who praise thee from all harm, O only Helper of men.
 
-*Ode 5. Heirmos:* With Thy divine light, O Good One, enlighten, I pray, the souls of those who rise early unto Thee with love, to know Thee, O Word of God, the true God, calling out from the gloom of sins.
+*Ode 5. Irmos:* With Thy divine light, O Good One, enlighten, I pray, the souls of those who rise early unto Thee with love, to know Thee, O Word of God, the true God, calling out from the gloom of sins.
 
 === LEAF p707 ===
 *Troparion 1:* Having visibly walked the way that leads unto life by the most narrow passage of temptations and afflictions, O disciples of the Word, smooth the path of my soul.
@@ -161,7 +161,7 @@
 
 *Theotokion:* My salvation and hope, save me who hope in thee, O unashamed hope of all, by thy supplications unto thy Son, and those of the divine disciples, O Maiden alone all-praised.
 
-*Canon to Nicholas. Ode 5. Heirmos:* O Christ Who hast shone forth light unto the world, enlighten my heart that calls unto Thee from the night, and save me.
+*Canon to Nicholas. Ode 5. Irmos:* O Christ Who hast shone forth light unto the world, enlighten my heart that calls unto Thee from the night, and save me.
 
 *Troparion 1:* Held fast by the slumber of sloth, make me fervent by thy sacred intercessions, O Nicholas.
 
@@ -171,7 +171,7 @@
 
 *Theotokion:* He Who gives being unto us dwelt within thy womb, O Theotokos: Whom pray thou to save us.
 
-*Ode 6. Heirmos:* Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven I cry unto Thee: Bring up my life from corruption, O Greatly Merciful One.
+*Ode 6. Irmos:* Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven I cry unto Thee: Bring up my life from corruption, O Greatly Merciful One.
 
 *Troparion 1:* As God-inscribed tablets, ye truly had in your souls the legislation of the Spirit, O glorious ones, whereby ye abolished the written law, having saved the world.
 
@@ -184,7 +184,7 @@
 
 *Theotokion:* The choir of bodiless servants prays unto Thee, O Son of God, supremely without beginning; the assembly of the disciples prays unto Thee together with Her that gave Thee birth: grant Thy mercies unto Thy people.
 
-*Canon to Nicholas. Ode 6. Heirmos:* Swallowed up by the whale of sin, I cry unto Thee, O Christ: as the Prophet, free me from corruption.
+*Canon to Nicholas. Ode 6. Irmos:* Swallowed up by the whale of sin, I cry unto Thee, O Christ: as the Prophet, free me from corruption.
 
 *Troparion 1:* Having thee as an intellectual luminary, O Nicholas, creation is enlightened by the rays of thine innumerable miracles.
 
@@ -194,7 +194,7 @@
 
 *Theotokion:* O only pure Virgin, who hast been favored with grace, help me, who am ever storm-tossed by worldly adversities.
 
-*Ode 7. Heirmos:* The Angel made the furnace pour forth dew for the holy youths, while the command of God burning the Chaldeans persuaded the tyrant to cry: Blessed art Thou, O God of our fathers.
+*Ode 7. Irmos:* The Angel made the furnace pour forth dew for the holy youths, while the command of God burning the Chaldeans persuaded the tyrant to cry: Blessed art Thou, O God of our fathers.
 
 *Troparion 1:* Having drawn all men out of the depth of deceit by the hook of the word, O Apostles, ye brought them unto the Word Who was slaughtered for our sake, singing unto Him: Blessed is the God of our fathers.
 
@@ -204,7 +204,7 @@
 
 *Theotokion:* Together with the Prophets, Apostles, and Martyrs, O Virgin, pray thou unto Him Whom thou hast borne: to deliver me from earthly evils, and vouchsafe me, O Sovereign Lady, to be a partaker of heavenly goods.
 
-*Canon to Nicholas. Ode 7. Heirmos:* Having heard the song of Thy holy youths, and bedewed the burning furnace: blessed art Thou, O Lord God of our fathers.
+*Canon to Nicholas. Ode 7. Irmos:* Having heard the song of Thy holy youths, and bedewed the burning furnace: blessed art Thou, O Lord God of our fathers.
 
 === LEAF p709 ===
 *Troparion 1:* By the power of God, O all-blessed one, thou didst trample the regiments of the heretics, and from their deceit hast saved thy flock, O Nicholas.
@@ -215,7 +215,7 @@
 
 *Theotokion:* O Sovereign Lady of all men, holy Theotokos, completely liberate me from the servitude of passions by thy prayers.
 
-*Ode 8. Heirmos:* Out of the flame Thou didst pour forth dew for the holy ones, and didst consume with fire the sacrifice of the righteous one with water: for Thou dost all things, O Christ, by Thy will alone; Thee we highly exalt unto all ages.
+*Ode 8. Irmos:* Out of the flame Thou didst pour forth dew for the holy ones, and didst consume with fire the sacrifice of the righteous one with water: for Thou dost all things, O Christ, by Thy will alone; Thee we highly exalt unto all ages.
 
 *Troparion 1:* With the sickle of prayers clean away all tares of my thoughts, O divine husbandmen, Apostles of the Savior, that I may bring forth an ear of saving fruit.
 
@@ -225,7 +225,7 @@
 
 *Theotokion:* Deliver me from the unquenchable fire, O Lord, by the prayers of Thy Prophets, and Martyrs, and Apostles, and of the Virgin who knew no man, who ineffably contained Thee in her womb, O Merciful One.
 
-*Canon to Nicholas. Ode 8. Heirmos:* Thy holy youths in the furnace imitated the Cherubim, singing the Thrice-Holy hymn: Bless, sing, and highly exalt Him unto all ages.
+*Canon to Nicholas. Ode 8. Irmos:* Thy holy youths in the furnace imitated the Cherubim, singing the Thrice-Holy hymn: Bless, sing, and highly exalt Him unto all ages.
 
 *Troparion 1:* Having ascended unto the height of the most radiant life, thou hast appeared renowned unto the universe, O God-bearer, by diverse wonderworkings enlightening those who are in darkness, O Nicholas.
 
@@ -240,7 +240,7 @@
 
 *Then: My soul magnifies the Lord:*
 
-*Ode 9. Heirmos:* It is impossible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O All-Pure One, the Word incarnate became visible unto men, Whom magnifying with the heavenly hosts, we call thee blessed.
+*Ode 9. Irmos:* It is impossible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O All-Pure One, the Word incarnate became visible unto men, Whom magnifying with the heavenly hosts, we call thee blessed.
 
 *Troparion 1:* Having preached throughout all the world God Who joined Himself unto men, and inseparably deified our mortal nature by the union, ye freed all from godless deceit; therefore ye are ever called blessed, O divine Apostles.
 
@@ -250,7 +250,7 @@
 
 *Theotokion:* The choirs of Angels and Archangels, Authorities and Powers, Principalities, Dominions, Cherubim, and Seraphim, and Thrones, O Christ: the assembly of the Apostles, together with Her that gave Thee birth, pray unto Thee, O only King: save Thy servants.
 
-*Canon to Nicholas. Ode 9. Heirmos:* Having received the "Rejoice" from the Angel, and given birth unto thy Creator, O Virgin, save those who magnify thee.
+*Canon to Nicholas. Ode 9. Irmos:* Having received the "Rejoice" from the Angel, and given birth unto thy Creator, O Virgin, save those who magnify thee.
 
 *Troparion 1:* Adornment of hierarchs, fount of miracles, Nicholas: implore the God Who loves mankind that we may find remission of sins.
 

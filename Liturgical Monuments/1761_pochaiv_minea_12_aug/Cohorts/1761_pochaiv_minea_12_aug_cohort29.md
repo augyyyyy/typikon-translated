@@ -11,7 +11,7 @@ By the labors of abstinence thou didst cultivate the furrow of thy mind: thou di
 *Theotokion:*
 O vessel of virginity, and dwelling of the incomprehensible Nature,[^858] enlighten my darkened soul, O Bride of God!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Rising at dawn, we cry aloud unto Thee, O Lord: Save us, for Thou art our God, besides Thee we know no other.
 
 *Troparia:*
@@ -24,7 +24,7 @@ Having walled thyself about with humility, O father, thou didst cast down unto t
 *Theotokion:*
 We sing of thee as the Mother of God after thy giving birth: for thou hast in the flesh borne God the Word unto the world.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Grant me a robe of light, Thou Who clothest Thyself with light as with a garment, O greatly merciful Christ our God.
 
 *Troparia:*
@@ -46,7 +46,7 @@ Having hated soul-corrupting pleasures and worldly turmoils with all thy soul, a
 === LEAF p282 ===
 ...shoulder, thou didst follow Him with unflagging desire, and didst labor in abstinence. Thou didst immaterially acquire thy manner of life, in fastings and tears and unceasing prayers. Therefore also the Savior granted thee the heavenly Kingdom, having deemed thee worthy of the unwaning Light and inaccessible radiance, O Poemen wise in God, our venerable father.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Hebrew youths boldly trampled the flame in the furnace and changed the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages.
 
 *Troparia:*
@@ -59,7 +59,7 @@ Shining with the radiance of dispassion, thou didst darken the demonic temptatio
 *Theotokion:*
 Behold, the Virgin of whom the great Isaiah spoke in the Spirit hath conceived God in her womb and bears Him, unto Whom we sing, crying aloud: Blessed art Thou, O God!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Hymn the unoriginate King of glory, before Whom the heavenly hosts tremble, O ye priests; and exalt Him, O ye people, unto all ages.
 
 *Troparia:*
@@ -72,7 +72,7 @@ Thou didst strip off the unsightly garment of passions, and wast clothed, O bles
 *Theotokion:*
 As the honorable and exalted throne of the Most High God, let us hymn her, O ye people, who alone after giving birth was preserved a virgin.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Every hearing was struck with awe at the ineffable condescension of God, how the Most High voluntarily descended even unto the flesh from the virginal womb, having become man. Therefore the all-pure Theotokos do we the faithful magnify.
 
 *Troparia:*
@@ -125,7 +125,7 @@ A dweller of the wilderness, an angel in the body, and a wonderworker didst thou
 
 *At Matins, both Canons of the Octoechos, and of the Saint to 4, Tone 8.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone has been gloriously glorified.
 
 *Troparia:*
@@ -138,7 +138,7 @@ Having hidden the seeds of the word in the intelligible furrows, O father, thou 
 *Theotokion:*
 The transcendent Word by His goodness saves me wholly, having willed to become incarnate from thy womb, O pure Virgin Mother.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou art the confirmation of those who run unto Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee...
 
 === LEAF p285 ===
@@ -163,7 +163,7 @@ He departed not from the divine nature when He became flesh in thy womb; but God
 *Stavrotheotokion:*
 The undefiled Ewe of the Word, the incorrupt Virgin Mother, beholding suspended upon the Cross Him Who sprouted without travail from her, weeping in fitting maternal grief, cried aloud: Woe is me, O my Child! How dost Thou suffer willingly, desiring to deliver man from the passions of dishonor?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and glorified Thy divinity.
 
 *Troparia:*
@@ -176,7 +176,7 @@ Borne aloft by the sail of non-possessiveness, thou didst easily sail across the
 *Theotokion:*
 O vessel of virginity, and dwelling of the uncontainable Nature, enlighten my darkened soul, O Bride of God!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Rising at dawn, we cry aloud unto Thee, O Lord: Save us, for Thou art our God, besides Thee we know no other.
 
 === LEAF p286 ===
@@ -189,7 +189,7 @@ Thou didst ascend unto the height of virtues, and reached the heavenly island,[^
 *Theotokion:*
 We sing of thee as the Mother of God after thy giving birth: for thou hast in the flesh borne God the Word unto the world.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray Thee, for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation.
 
 *Troparia:*
@@ -205,7 +205,7 @@ An intelligible sanctuary, an inviolate propitiatory, a lamp of golden appearanc
 *Kontakion, Tone 4:*
 Having struck the Ethiopians,[^864] and spat upon the faces of the demons, thou didst intelligibly shine forth like a radiant sun by the light of thy life, and by thy teaching guiding our souls.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Hebrew youths boldly trampled the flame in the furnace and changed the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages.
 
 *Troparia:*
@@ -220,7 +220,7 @@ By immeasurable labors of abstinence thou didst dry up painful sin, O God-bearer
 === LEAF p287 ===
 Behold, the Virgin of whom the great Isaiah spoke in the Spirit has conceived God in her womb and bears Him, unto Whom we sing: Blessed art Thou, O Lord God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Chaldean tormentor furiously heated the furnace sevenfold for the godly ones; but having seen them saved by a higher Power, he cried aloud unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -233,7 +233,7 @@ Walled about on all sides by humility, O father, thou didst escape the intelligi
 *Theotokion:*
 Beyond nature hast thou conceived, beyond word hast thou borne the Fashioner of human nature, Who became man while remaining inseparable from the Father, O pious and pure one, unto Whom all creation sings: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Every hearing was struck with awe at the ineffable condescension of God, how the Most High voluntarily descended even unto the flesh from the virginal womb, having become man. Therefore the all-pure Theotokos do we the faithful magnify.
 
 *Troparia:*

@@ -1,5 +1,5 @@
 [^757]: The Kontakion of the Sunday of the Paralytic in Tone 3 (Дꙋшꙋ мою, Господи, во грѣсѣхъ всяческихъ / Τὴν ψυχήν μου Κύριε, ἐν ἁμαρτίαις παντοίαις), sung to the melodic model *Tone 3, Podoben: "Today the Virgin" (Дѣва днесь / Ἡ Παρθένος σήμερον)*, composed by St. Romanos the Melodist.
-[^758]: In accordance with Paschaltide practice, the Magnificat ("My soul doth magnify the Lord") and the Marian refrain "More honorable than the Cherubim" are omitted at Ode 9 of Matins in favor of the festal heirmoi and troparia.
+[^758]: In accordance with Paschaltide practice, the Magnificat ("My soul doth magnify the Lord") and the Marian refrain "More honorable than the Cherubim" are omitted at Ode 9 of Matins in favor of the festal irmoi and troparia.
 [^759]: The Doxastikon of the Paralytic at the Praises in Tone 8 (Господи, разслабленнаго не купель исцѣли / Κύριε, τὸν Παράλυτον οὐχ ἡ κολυμβήθρα ἐθεράπευσεν), celebrating Christ's sovereign word which immediately restored the paralytic without need of the Bethesda pool.
 [^760]: The Epistle pericope appointed for the Sunday of the Paralytic is Acts 9:32–42 (Pericope 23), recording St. Peter healing the paralytic Aeneas at Lydda and raising Tabitha (Dorcas) from the dead at Joppa.
 [^761]: The Gospel pericope for the Sunday of the Paralytic is John 5:1–15 (Pericope 14), recounting Christ healing the man who had suffered an infirmity for thirty-eight years at the Sheep Pool (Bethesda) in Jerusalem on the Sabbath day.
@@ -7,7 +7,7 @@
 [^763]: The Feast of Mid-Pentecost (Преполовеніе Пятидесятницы / Μεσοπεντηκοστή), occurring on Wednesday of the Fourth Week of Pascha (the twenty-fifth day after Pascha and twenty-five days before Pentecost), celebrating Christ as the Divine Wisdom and Fountain of Living Water.
 [^764]: The Aposticha idiomela of Mid-Pentecost in Tone 1 and Tone 2, accompanied by the festal psalm verses from Psalm 73:2, 12 (LXX).
 [^765]: The Festal Troparion of Mid-Pentecost in Tone 8 (Преполовьшуся празднику, жаждущую душу мою благочестія напой водами / Μεσούσης τῆς ἑορτῆς, διψῶσάν μου τὴν ψυχήν), drawing upon Christ's proclamation in the Temple at the midst of the Feast of Tabernacles (John 7:37–38).
-[^766]: At Matins of Mid-Pentecost, two canons are chanted together: the first canon in Tone 4 composed by St. Theophanes the Branded, and the second canon in Tone 8 composed by St. Andrew of Crete, both with their heirmoi chanted on 12.
+[^766]: At Matins of Mid-Pentecost, two canons are chanted together: the first canon in Tone 4 composed by St. Theophanes the Branded, and the second canon in Tone 8 composed by St. Andrew of Crete, both with their irmoi chanted on 12.
 [^767]: The Kontakion of Mid-Pentecost in Tone 4 (Празднику законному преполовляющуся, всѣхъ Творче и Владыко / Τῆς ἑορτῆς τῆς νομικῆς μεσαζούσης), composed by St. Anatolius.
 [^768]: The Praises stichera of Mid-Pentecost in Tone 4, sung to the melodic model *Tone 4, Podoben: "As noble" (Яко добля / Ὡς γενναῖον)*.
 [^769]: The Epistle appointed for Mid-Pentecost is Acts 14:6–18 (Pericope 34), recounting the preaching of Paul and Barnabas at Lystra and Derbe, and the miraculous healing of the man crippled from birth.
@@ -23,11 +23,11 @@
 [^779]: The Gospel pericope for the Sunday of the Samaritan Woman is John 4:5–42 (Pericope 12), recounting Christ's conversation with the Samaritan woman at Jacob's Well regarding the water springing up into everlasting life and true worship of the Father in spirit and truth.
 [^780]: Typikon rule governing the Fifth Week of Pascha: the hymns of the Samaritan Woman are combined with those of Mid-Pentecost, whose Apodosis (Apodosis) takes place on Wednesday of the Fifth Week (inaugurated at Vespers on Tuesday evening).
 [^781]: The Apodosis (Apodosis / Отданіе) of the Feast of Mid-Pentecost is celebrated on Wednesday of the Fifth Week of Pascha, concluding the octave with the full festal office of Mid-Pentecost.
-[^782]: The Katavasia appointed for the Apodosis of Mid-Pentecost is the Heirmos of Ode 1, Tone 4: "The sea curdled" (Море огустилъ еси / Θάλασσαν ἔπηξας).
+[^782]: The Katavasia appointed for the Apodosis of Mid-Pentecost is the Irmos of Ode 1, Tone 4: "The sea curdled" (Море огустилъ еси / Θάλασσαν ἔπηξας).
 [^783]: The Sixth Sunday of Pascha (the fifth Sunday after Pascha Sunday) is dedicated to the commemoration of the Blind Man (Недѣля о слѣпомъ / Κυριακὴ τοῦ Τυφλοῦ), celebrating the miraculous healing of the man born blind (John 9:1–38).
 [^784]: The Dogmatikon Theotokion of Tone 5 (Въ Чермнѣмъ мори неискусобрачныя невѣсты образъ / Ἐν τῇ Ἐρυθρᾷ θαλάσσῃ τῆς ἀπειρογάμου νύμφης εἰκὼν διεγράφη ποτέ), composed by St. John of Damascus.
 [^785]: The Eighth Matins Resurrection Gospel is John 20:11–18, recounting Mary Magdalene weeping at the tomb, her vision of two angels in white, and her encounter with the risen Christ.
-[^786]: The Katavasia for the Sunday of the Blind Man is the Heirmos of Ode 1, Tone 5: "Unto God our Savior" (Спасителю Богу / Τῷ Σωτῆρι Θεῷ).
+[^786]: The Katavasia for the Sunday of the Blind Man is the Irmos of Ode 1, Tone 5: "Unto God our Savior" (Спасителю Богу / Τῷ Σωτῆρι Θεῷ).
 [^787]: The Kontakion of the Sunday of the Blind Man (Душевныма очима ослѣпленъ / Τυφλωθεὶς τὰ τῆς ψυχῆς ὄμματα), composed by St. Romanos the Melodist. In standard liturgical practice this hymn is sung in Tone 4, though Fiol's printed text labels it Tone 2 (`коⷩ҇ гл҃ · в҃`).
 [^788]: The Doxastikon of the Blind Man at the Praises in Tone 8 (Кто возглаголетъ силы Твоя, Христе / Τίς λαλήσει τὰς δυναστείας σου Χριστέ), extolling Christ Who touched the eyes of the man born blind and bestowed upon him both physical vision and the spiritual contemplation of the Godhead.
 [^789]: The Prokeimenon at the Liturgy of the Sunday of the Blind Man in Tone 8 is taken from Psalm 75:12 (LXX): "Make your vows, and pay them unto the Lord our God" (Помолитеся и воздадите Господеви Богу нашему).
@@ -48,6 +48,6 @@
 [^804]: The Matins Prokeimenon of the Ascension in Tone 4 from Psalm 46:6 (LXX): "God is gone up with a shout, the Lord with the sound of a trumpet!" (Взыде Богъ въ воскликновеніи, Господь во гласѣ трубнѣ).
 [^805]: The Matins Gospel for the Ascension is Mark 16:9–20 (Resurrection Gospel 3), recording the Lord Jesus Christ being received up into heaven and sitting on the right hand of God following His final commission to the eleven Apostles.
 [^806]: At Matins of the Ascension, two canons are chanted: the first canon in Tone 5 composed by St. John of Damascus, and the second canon in Tone 4 composed by St. Joseph the Hymnographer.
-[^807]: The Katavasia for the Ascension is the Iambic Heirmos of Ode 1 in Tone 4: "Covered by the divine cloud" (Божественнымъ покровенъ / Θείῳ καλυφθεὶς ὁ βραδύγλωσσος γνόφῳ).
+[^807]: The Katavasia for the Ascension is the Iambic Irmos of Ode 1 in Tone 4: "Covered by the divine cloud" (Божественнымъ покровенъ / Θείῳ καλυφθεὶς ὁ βραδύγλωσσος γνόφῳ).
 [^808]: The Kontakion of the Ascension in Tone 6 (Еже о насъ исполнивъ смотрѣніе / Τὴν ὑπὲρ ἡμῶν πληρώσας οἰκονομίαν), composed by St. Romanos the Melodist.
 [^809]: The Festal Exapostilarion of the Ascension in Tone 2 (Ученикомъ зрящымъ тя вознеслся еси, Христе / Τῶν Μαθητῶν ὁρώντων σε ἀνελήφθης, Χριστέ).

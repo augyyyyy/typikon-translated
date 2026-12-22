@@ -10,7 +10,7 @@ The Egyptian tongues cannot praise thee; for thou hast been adorned with super-c
 *Theotokion:*
 As a divine door Ezekiel beheld thee, through which the Giver of light and the Lord shone forth unto us.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the demons' blood by the blood that flowed for mercy's sake from Thy side.
 
 *Troparion:*
@@ -25,7 +25,7 @@ Being higher than carnal thoughts, thou wast not wounded in thy mind when stripp
 *Theotokion:*
 With lips and thoughts and heart, O all-immaculate one, we proclaim thee as the Mother of God; for through thee were we reconciled unto God, who were cast away before by the transgression of our forefather.
 
-*Second Canon of the Prophet. Ode 6. Heirmos:*
+*Second Canon of the Prophet. Ode 6. Irmos:*
 Grant me a radiant robe, Thou Who clothest Thyself with light as with a garment, O greatly-merciful Christ our God.
 
 *Troparion:*
@@ -43,7 +43,7 @@ A Mother and Virgin in truth, in an image thou didst behold as a most radiant do
 *Kontakion of the Venerable Ones, Tone 2, Podoben: "The firm and divinely-inspired preachers" (Тве́рдыя):*
 Him Who appeared bodiless in the flesh, and shone forth supermundanely with virtues, Simeon equal-to-the-angels and God-bearing, let us praise, and with him John ever-memorable, in faith and love: as praying unceasingly unto the Lord on behalf of us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace the Abrahamite children, with love of piety...
 
 === LEAF p222 ===
@@ -61,7 +61,7 @@ Following the traditions of the fathers, O wise father, thou didst command those
 *Theotokion:*
 Rejoice, sanctified divine habitation of the Most High! For through thee joy was given, O Mother of God, unto those who cry: Blessed art thou among women, O all-immaculate Lady.
 
-*Second Canon of the Prophet. Ode 7. Heirmos:*
+*Second Canon of the Prophet. Ode 7. Irmos:*
 The children coming from Judea in Babylon of old trampled underfoot the flame of the furnace by faith in the Trinity, singing: O God of our fathers, blessed art Thou.
 
 *Troparion:*
@@ -76,7 +76,7 @@ Shown forth as a priest of the Most High God, O worthy of marvel, thou offerest 
 *Theotokion:*
 The transcendent Word, wishing to save human nature, having passed through the virginal door and clothed Himself with flesh from her: O God of our fathers, blessed art Thou.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Having stretched out his hands, Daniel stopped the gapings of the lions in the den; and the children, lovers of piety, girded with virtue, quenched the power of fire, crying: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -94,7 +94,7 @@ Truly the only Son, the Lord of glory, worthily honors thee, O venerable one, wh
 *Theotokion:*
 The Lord Who delivers us shone forth from thee, O pure Virgin; Whom pray, O Lady, to enlighten those who hymn thee, and to deliver from tribulation us who sing: Bless the Lord, all ye works of the Lord!
 
-*Second Canon of the Prophet. Ode 8. Heirmos:*
+*Second Canon of the Prophet. Ode 8. Irmos:*
 The King of heaven, Whom angelic hosts hymn: praise and exalt Him above all unto all ages!
 
 *Troparion:*
@@ -109,7 +109,7 @@ Inflamed with divine desire, thou wast instructed in mysteries beyond the mind, 
 *Theotokion:*
 Beholding from the night the dawn of forgiveness, the virginity rising early, Ezekiel cried unto the Lord: Thee we exalt above all unto the ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The cornerstone was cut out without hands from the unhewn mountain that art thou, O Virgin: Christ, Who joined together the parted natures; therefore rejoicing, we magnify thee, O Mother of God.
 
 *Troparion:*
@@ -124,7 +124,7 @@ Your soul received for toils and sweats a rejoicing that hath no end, wherein fe
 *Theotokion:*
 Save me, O thou who didst bear the Deliverer and Benefactor of all! Dispel the clouds of my soul, O holy Lady, cloud of light, and make me strong against the passions that wage war upon me.
 
-*Second Canon of the Prophet. Ode 9. Heirmos:*
+*Second Canon of the Prophet. Ode 9. Irmos:*
 The birthgiving of the Ever-Virgin revealed unto the lawgiver upon the mountain in fire and bush, for the salvation of us faithful, with unceasing hymns...
 
 
@@ -195,7 +195,7 @@ Partaker in manners and successor on the thrones of the apostles, thou didst fin
 
 *One Canon from the Octoechos, and two of the saints.*
 
-*Canon of the Saint, the Composition of Theophanes, the Acrostic whereof is: "I sing of Mary Magdalene with love." Tone 8. Ode 1. Heirmos:*
+*Canon of the Saint, the Composition of Theophanes, the Acrostic whereof is: "I sing of Mary Magdalene with love." Tone 8. Ode 1. Irmos:*
 Having traversed the water as dry land, and having escaped the Egyptian evil, the Israelite cried aloud: Unto our Deliverer and God let us sing!
 
 *Troparion:*
@@ -212,7 +212,7 @@ As the Mother by nature of the Creator, we hymn thee, O Maiden, who didst reconc
 
 
 === LEAF p227 ===
-*Second Canon of the Saint, the same Tone. Ode 1. Heirmos:*
+*Second Canon of the Saint, the same Tone. Ode 1. Irmos:*
 Unto Him Who broke wars with His arm, and led Israel through the Red Sea, let us sing unto Him, as unto our Deliverer and God: for He hath been glorified.
 
 *Troparion:*
@@ -227,7 +227,7 @@ Being full of grace, full of the understanding of God, Thou hadst living in Thee
 *Theotokion:*
 Without knowing man, in thy womb thou didst contain the uncontainable God, O Birthgiver of God, incorruptibly; Whom ever entreat on our behalf, O thou full of God's grace.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Lord, Creator of the celestial vault and Builder of the Church: do Thou establish me in Thy love, O summit of desire, firm foundation of the faithful, O only Lover of mankind.
 
 *Troparion:*
@@ -239,7 +239,7 @@ Weeping, thou didst reach the tomb of the Deliverer; first to see His divine Res
 *Theotokion:*
 The Word incarnate from thy most pure blood shall save me, O all-immaculate one, by the wealth of goodness, loosing the condemnation of the first fall; Whom pray unceasingly to save thy flock.
 
-*Second Canon. Ode 3. Heirmos:*
+*Second Canon. Ode 3. Irmos:*
 My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over mine enemies, I have rejoiced in Thy salvation.
 
 *Troparion:*
@@ -279,7 +279,7 @@ O Virgin all-immaculate, Mother of Christ God, a sword pierced thine all-holy so
 === LEAF p229 ===
 ...Thy Son and God: Whom, O blessed one, cease not to entreat, that He grant us forgiveness of transgressions.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation, I understood Thy works, and I glorified Thy Godhead.
 
 *Troparion:*
@@ -294,7 +294,7 @@ Thy spotless heart was set upon the statutes of Christ; and Him alone didst Thou
 *Theotokion:*
 By the slumber of slothfulness sinful sleep hath overtaken me, O Maiden: by thy vigilant prayer, raise me up unto repentance.
 
-*Second Canon. Ode 4. Heirmos:*
+*Second Canon. Ode 4. Irmos:*
 I have heard, O Lord, the report of Thee and was afraid, that by ineffable counsel, being ever-existing God, Thou camest forth incarnate from the Virgin: Glory to Thy condescension, O Christ; glory to Thy power!
 
 *Troparion:*
@@ -309,7 +309,7 @@ Having thy prayer ever as pilot, those at sea, O God-bearer, are delivered from 
 *Theotokion:*
 O unblemished and undefiled one, cleanse my heart that is wretchedly defiled with harmful thoughts and transgressions, by thy divine consolations addressed unto the all-good God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Why hast Thou cast me off from Thy presence, O Light never-setting, and an alien darkness hath covered me, the wretched one? But turn me back, and unto the light of Thy commandments direct my ways, I pray Thee.
 
 *Troparion:*
@@ -327,7 +327,7 @@ After the divine Passion, after the Savior's awesome Ascension, thou didst go ab
 *Theotokion:*
 He Who was well-pleased to be born of thee out of boundless mercy delivers me, who am fallen into complex sinful falls, O all-holy Maiden; Whom entreat that we who hymn thee in faith may be delivered from every harm.
 
-*Second Canon. Ode 5. Heirmos:*
+*Second Canon. Ode 5. Irmos:*
 O Lord our God, give us peace; O Lord our God, possess us; O Lord, besides Thee we know none other, we name Thy name.
 
 *Troparion:*
@@ -342,7 +342,7 @@ The angelic hosts sang praises, seeing thee suffer steadfastly, O martyr, and co
 *Theotokion:*
 Save me tossed by the passions of life, O all-immaculate one, and pilot me unto the calm harbors of dispassion, O help of all Christians, full of God's grace.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are my iniquities, and bring me up from the depth of evils, I pray Thee; for unto Thee have I cried, and hear me, O God of my salvation.
 
 *Troparion:*
@@ -354,5 +354,5 @@ Lo, thy radiant memory hath shone forth, enlightening the faithful who hymn thee
 *Theotokion:*
 The noetic and untouched mercy-seat of the priesthood, a light-bearing lampstand wast thou shown forth, and a bridge leading unto God for those who confess thee as the Mother of God, O all-immaculate one.
 
-*Second Canon. Ode 6. Heirmos:*
+*Second Canon. Ode 6. Irmos:*
 Even as Thou didst deliver the prophet from the nethermost depth, O Christ...

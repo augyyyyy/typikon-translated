@@ -158,9 +158,9 @@ By self-mastery thou didst adorn thy life, and having put thy body to death, tho
 
 O Most Holy Virgin, have mercy upon us who flee with faith unto thee, compassionate one, and who ask for thy fervent protection; for thou art able as good to save all, being the Mother of God the Most High, ever entreating Him with thy maternal supplications, O full of the grace of God.
 
-*The 1st Antiphon of the Songs of Ascents, Tone 4. Prokeimenon, Gospel, and Sticheron of the Temple. Then Psalm 50. Canons, 3: of the Indiction, Tone 1, with the Heirmos on 6, the composition of the Lord John the Monk; the Heirmos twice, the Troparia on 4.*
+*The 1st Antiphon of the Songs of Ascents, Tone 4. Prokeimenon, Gospel, and Sticheron of the Temple. Then Psalm 50. Canons, 3: of the Indiction, Tone 1, with the Irmos on 6, the composition of the Lord John the Monk; the Irmos twice, the Troparia on 4.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Let us all people sing a song of victory unto Him Who delivered Israel from bitter bondage to Pharaoh, and led them dryshod through the depth of the sea: for He is glorified.
 
@@ -178,6 +178,6 @@ Hymning the all-marvelous Maiden, who caused Christ to shine forth unto the univ
 
 *Another Canon of the Holy Women, Tone 4, whose Acrostic is: "I sing the pangs of the steadfast women martyrs." Tone 4:*[^11]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 I shall open my mouth, and it shall be filled with the Spirit, and I shall utter a word unto the Queen Mother; and I shall be seen radiantly keeping festival, and rejoicing I shall sing her wonders.

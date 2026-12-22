@@ -2,7 +2,7 @@
 *Ikos:*
 Come, ye lovers of Christ, come, ye lovers of the poor; let us praise the blessed sufferer, the all-wise Andrew, who became a fool for Christ's sake, who of his own will accounted the world and the things therein as refuse according to the Apostle,[^63] and eagerly ran after Christ; who subdued his flesh by fasting and thirst, and heat, and rain and snow, and the harshness of the air; who preserved his soul free from passions, and adorned it radiantly with virtues; who eternally inherited heavenly life with all the saints, and who prays unto Christ God for those who honor him with faith and love. Unto him let us cry aloud: Rejoice, O blessed Andrew, pleasing servant of Christ!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The godly-minded youths served not the creature rather than the Creator, but having manfully trampled down the threat of fire, they rejoiced, singing: Blessed art Thou, O all-praised Lord and God of our fathers!
 
 *Troparion:*
@@ -17,7 +17,7 @@ Thou didst desire nothing of earthly glory, but didst love Christ more, O blesse
 *Theotokion:*
 O blessed Andrew, pray even now unto the Queen and Theotokos, whom thou didst see praying for the world, that she may shelter us with her invincible mercy; for by her protection are all we faithful preserved.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Childbirth of the Theotokos saved the pious youths in the furnace; then prefigured, but now in reality fulfilled, it moves the whole universe to sing unto Thee: Praise the Lord, all ye works, and supreme exalt Him unto all ages!
 
 *Troparion:*
@@ -35,7 +35,7 @@ Thou didst behold a monk who was a lover of money afflicted by an evil serpent, 
 *Theotokion:*
 Having learned of thy protection through the vision of Andrew, O Queen and Theotokos, we earnestly pray thee: Cover us with thy mercy, who hymn thy Son and supreme exalt Him unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Let every earthborn mortal leap for joy, enlightened by the Spirit; and let the nature of the bodiless minds celebrate, honoring the sacred festival of the Mother of God, and let them cry aloud: Rejoice, O all-blessed Theotokos, pure Ever-Virgin!
 
 *Troparion:*
@@ -97,10 +97,10 @@ When the Ewe who bore Thee beheld Thee upon the Tree, the Lamb and Shepherd, she
 Having learned goodness and being sober in all things, clothed with a good conscience as befits a sacred minister, thou didst draw ineffable mysteries from the chosen vessel; and having kept the faith, thou didst finish an equal course, O hieromartyr Dionysius:[^73] pray unto Christ God that our souls may be saved.
 
 *Glory, now and ever, Theotokion or Stavrotheotokion:*
-*At Matins, at "God is the Lord", the Troparion of the Saint, twice. Glory, now and ever, its Theotokion or Stavrotheotokion. Both Canons of the Octoechos with the Heirmos on 8, without the Martyria, and of the Saint on 6. Whose acrostic is: I praise the mind of wise teachings. By Theophanes.[^74] Tone 8. Ode 1. Heirmos:*
+*At Matins, at "God is the Lord", the Troparion of the Saint, twice. Glory, now and ever, its Theotokion or Stavrotheotokion. Both Canons of the Octoechos with the Irmos on 8, without the Martyria, and of the Saint on 6. Whose acrostic is: I praise the mind of wise teachings. By Theophanes.[^74] Tone 8. Ode 1. Irmos:*
 
 === LEAF p45 ===
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having passed through the water as if it were dry land, and having escaped from the evil of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!
 
 *Troparion:*
@@ -115,7 +115,7 @@ With a most purified mind and soul, thou wast counted worthy to perceive the rad
 *Theotokion:*
 Thou didst appear as a light-bearing bridal chamber of the Incarnation of the Creator of all, which is beyond mind; for from thee, O Mother of God, He clothed Himself in our flesh.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Lord, Supreme Architect of the heavenly vault and Builder of the Church, do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind!
 
 *Troparion:*
@@ -142,7 +142,7 @@ O cloud of the spiritual Sun, golden-wrought lamp of divine Light, undefiled, sp
 *Stavrotheotokion:*
 Beholding the Lamb, the Shepherd, and Deliverer upon the Cross, the Ewe wept aloud, and weeping bitterly, cried: The world truly rejoices, receiving deliverance through Thee, but my inward parts burn as I behold Thy crucifixion, which Thou endurest for the sake of tender mercy, O longsuffering Lord! O abyss of mercy and inexhaustible spring, have compassion, and grant remission of transgressions unto those who hymn Thy divine sufferings with faith!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing; Who, without leaving the bosom of the Father, didst visit our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind![^77]
 
 *Troparion:*
@@ -157,7 +157,7 @@ The intense desire and love toward God of the angelic celestial hierarchy, and t
 *Theotokion:*
 Thy Son became the sacred Performer of salvation for all who hymn thee, and a guide, an enlightener, righteousness, and redemption, O Virgin; therefore, as truly and sovereignly the Theotokos, we the faithful glorify thee with one accord.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Why hast Thou cast me away from Thy face, O unwaning Light, and an alien darkness has covered me, the wretched one? But turn me back, and direct my paths toward the light of Thy commandments, I pray Thee!
 
 *Troparion:*
@@ -176,7 +176,7 @@ Most philosophically, O father, didst thou love the Spring of wisdom; and posses
 *Theotokion:*
 As one full of grace, thou didst receive the beneficent beauty of Him Who by a single will created all things; Who by divine goodness and by the illumination of true faith hath adorned us, O Mother of God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are my iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and give ear unto me, O God of my salvation!
 
 *Troparion:*
@@ -213,7 +213,7 @@ Rejoice, guileless path of salvation!
 Rejoice, barrier against the assault of the ungodly!
 Rejoice, O universal father!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 At the condescension of God, the fire was put to shame in Babylon of old; therefore the youths in the furnace, dancing with joyful foot as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -228,7 +228,7 @@ Thou didst appear as a well-appointed receptacle of the All-Holy Spirit; and pro
 *Theotokion:*
 Behold, now is fulfilled the prophecy of Isaiah who spoke of God; for the Virgin held God the Word in her womb, and gave birth unto the Giver of life, unto Whom we all cry: Blessed is the God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Chaldean tyrant furiously heated the furnace sevenfold for the pious;[^82] but having seen them saved by a higher power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye people, supreme exalt Him unto all ages!
 
 *Troparion:*
@@ -246,7 +246,7 @@ Through thee, O Dionysius, the all-glorious metropolis of Athens became most ren
 *Theotokion:*
 All-blameless Mother of God, destroy the scabs of my soul and the wounds of my sins; for thou didst bear a Son Who has power to easily loose from unbreakable bonds those bound by the cords of sin, the only Benefactor and the only Giver of life.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Heaven was dismayed thereat, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the hierarchies of angels and men magnify thee as the Theotokos!
 
 *Troparion:*
@@ -278,7 +278,7 @@ Having pre-eminently excelled among saints and martyrs, O venerable one, thou di
 
 The undefiled Heifer, seeing the Young Bull of His own will nailed to the Tree, lamenting piteously, cried: Woe is me, O most beloved Child! What has the thankless Jewish gathering rendered unto Thee, wishing to make me childless of Thee, O All-Beloved?
 
-*At the Liturgy, the Beatitudes of the Octoechos on 4, and of the Saint, Ode 3 on 4. Prokimenon, Tone 7: The saints shall boast in glory, and they shall rejoice upon their beds.[^85] Verse: Sing unto the Lord a new song. Epistle: Acts, pericope 40 from the half.[^86] Alleluia, Tone 2. Verse: Thy priests shall clothe themselves with righteousness, and Thy righteous shall rejoice. Gospel: Matthew, pericope 55 from the half. Communion Hymn: In everlasting memory shall the righteous be; he shall not fear evil tidings.*
+*At the Liturgy, the Beatitudes of the Octoechos on 4, and of the Saint, Ode 3 on 4. Prokeimenon, Tone 7: The saints shall boast in glory, and they shall rejoice upon their beds.[^85] Verse: Sing unto the Lord a new song. Epistle: Acts, pericope 40 from the half.[^86] Alleluia, Tone 2. Verse: Thy priests shall clothe themselves with righteousness, and Thy righteous shall rejoice. Gospel: Matthew, pericope 55 from the half. Communion Hymn: In everlasting memory shall the righteous be; he shall not fear evil tidings.*
 
 *(Decorative Rococo woodcut tailpiece)*[^87]
 

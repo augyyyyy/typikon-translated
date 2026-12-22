@@ -1,5 +1,5 @@
 === LEAF p111 ===
-*Canon to the Cross, Ode 7. Heirmos:* The furnace was bedewed, O Savior, and the children, dancing, sang: Blessed art Thou, O God of our fathers.
+*Canon to the Cross, Ode 7. Irmos:* The furnace was bedewed, O Savior, and the children, dancing, sang: Blessed art Thou, O God of our fathers.
 
 *Troparion 1:* Being crucified, Thou didst shake creation; being put to death, Thou didst slay the serpent. Blessed art Thou, O Christ, the God of our fathers.
 
@@ -14,7 +14,7 @@
 *Stavrotheotokion:*
 Beholding the Lord crucified, the spotless Theotokos said: Woe is me, O my Son! How art Thou dying, O Life and Hope of the faithful?
 
-*Canon to the Theotokos, Ode 7. Other Heirmos:* The fire touched not nor troubled Thy children in the furnace, O Savior. Then the three, as with one mouth, sang and blessed, saying: Blessed is the God of our fathers.
+*Canon to the Theotokos, Ode 7. Other Irmos:* The fire touched not nor troubled Thy children in the furnace, O Savior. Then the three, as with one mouth, sang and blessed, saying: Blessed is the God of our fathers.
 
 *Troparion 1:* Sanctify my soul defiled by passions, O most pure Bride of God; and quickly destroy the grievous captivity of my mind, the perplexity of my heart, and the assaults of demons, O Pure One.
 
@@ -24,7 +24,7 @@ Beholding the Lord crucified, the spotless Theotokos said: Woe is me, O my Son! 
 
 *Troparion 4:* Adorned with divine virtues, O pure Virgin, thou didst bear the Word co-unoriginate with the Father, Who truly covered the heavens with virtues; Whom do thou ever implore to have compassion on us.
 
-*Canon to the Cross, Ode 8. Heirmos:* Hymn Christ God, O singers, Who saved the children in the furnace, and changed the thunderous flame into dew; and highly exalt Him unto all ages.
+*Canon to the Cross, Ode 8. Irmos:* Hymn Christ God, O singers, Who saved the children in the furnace, and changed the thunderous flame into dew; and highly exalt Him unto all ages.
 
 *Troparion 1:* When Thou wast nailed to the Cross, O Savior, creation was shaken...
 
@@ -42,7 +42,7 @@ Beholding the Lord crucified, the spotless Theotokos said: Woe is me, O my Son! 
 *Stavrotheotokion:*
 She that is higher than the heavens, beholding the only Exalted One lifted up upon the tree, and casting down the arrogance of the enemy, sang aloud unto Christ.
 
-*Canon to the Theotokos, Ode 8. Other Heirmos:* Him of Whom angels and all hosts are in dread as Creator and Lord, sing, ye priests; glorify, ye children; bless, ye peoples; and highly exalt Him unto all ages.
+*Canon to the Theotokos, Ode 8. Other Irmos:* Him of Whom angels and all hosts are in dread as Creator and Lord, sing, ye priests; glorify, ye children; bless, ye peoples; and highly exalt Him unto all ages.
 
 *Troparion 1:* The Bodiless One is divinely incarnate from thee; pray Him, O Most Pure One, to put to death my carnal passions, and to quicken my soul which hath been slain by sins.
 
@@ -54,7 +54,7 @@ She that is higher than the heavens, beholding the only Exalted One lifted up up
 
 *Then: My soul doth magnify the Lord: and prostrations.*
 
-*Canon to the Cross, Ode 9. Heirmos:* Thee, whom Moses saw as the unconsumed bush, and the animate ladder which Jacob saw, and the heavenly gate through which Christ our God passed, with hymns, O pure Mother, do we magnify.
+*Canon to the Cross, Ode 9. Irmos:* Thee, whom Moses saw as the unconsumed bush, and the animate ladder which Jacob saw, and the heavenly gate through which Christ our God passed, with hymns, O pure Mother, do we magnify.
 
 *Troparion 1:* O how did the disobedient people deliver Thee to the Cross, the only Long-...
 
@@ -72,7 +72,7 @@ She that is higher than the heavens, beholding the only Exalted One lifted up up
 *Stavrotheotokion:*
 With the light of the Light that shone forth from thee in the flesh, O Virgin, illumine my mind and enlighten my heart, driving away the darkness of sin, and dispersing all the mist of my despondency.
 
-*Canon to the Theotokos, Ode 9. Other Heirmos:* The light-bearing cloud, into which the Master of all, as rain from heaven upon a fleece, came down, and was incarnate for our sake, becoming man, the Unoriginate One, all we magnify as the pure Mother of our God.
+*Canon to the Theotokos, Ode 9. Other Irmos:* The light-bearing cloud, into which the Master of all, as rain from heaven upon a fleece, came down, and was incarnate for our sake, becoming man, the Unoriginate One, all we magnify as the pure Mother of our God.
 
 *Troparion 1:* Loving sin, I abide in laziness, and I tremble before the inexorable tribunal, O Pure One; whereat do thou preserve me uncondemned through thy holy prayers, O Bride of God, that as my protectress I may call thee blessed, O Most Pure One.
 
@@ -166,7 +166,7 @@ Truly beyond mind are the marvelous majesties of thy childbearing, O Bride of Go
 
 *On Friday at Compline.*
 *Canon to the Most Holy Theotokos.*
-*Tone 1. Ode 1. Heirmos:* Let us all sing a victorious song unto God Who wrought marvelous wonders with an high arm, and saved Israel; for He hath been glorified.
+*Tone 1. Ode 1. Irmos:* Let us all sing a victorious song unto God Who wrought marvelous wonders with an high arm, and saved Israel; for He hath been glorified.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 *Troparion 1:* A saving harbor and protection art thou unto those who call upon thee, O most pure Theotokos! Therefore I also from my soul call upon thee fervently: O Sovereign Lady, save me.
@@ -179,7 +179,7 @@ Truly beyond mind are the marvelous majesties of thy childbearing, O Bride of Go
 *Both now...*
 *Theotokion:* Animate palace of the King, and fiery throne, with the holy martyrs and the Apostles ever pray Christ to deliver us from tribulations.
 
-*Ode 3. Heirmos:* The stone which the builders rejected, the same is become the head of the corner. This is the stone upon which Christ hath established the Church, which He redeemed from the nations.
+*Ode 3. Irmos:* The stone which the builders rejected, the same is become the head of the corner. This is the stone upon which Christ hath established the Church, which He redeemed from the nations.
 
 *Troparion 1:* The darkness of transgressions holds fast my heart, O Sovereign Lady, and I dare not look up unto heaven with my eyes. Therefore I cry: Enlighten my mind and my heart with the commandments of Christ.
 
@@ -194,7 +194,7 @@ Truly beyond mind are the marvelous majesties of thy childbearing, O Bride of Go
 *Both now...*
 *Theotokion:* Wholly clothed in Adam from thee, O Theotokos, the Word came forth, taking on the whole body. Pray Him, therefore, to deliver us from passions, and from various temptations, and from everlasting fire.
 
-*Ode 4. Heirmos:* Foreseeing in spirit the incarnation of the Word, O prophet Habakkuk, thou didst proclaim, crying: When the years draw near, Thou shalt be known; when the time is come, Thou shalt be shown forth. Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Foreseeing in spirit the incarnation of the Word, O prophet Habakkuk, thou didst proclaim, crying: When the years draw near, Thou shalt be known; when the time is come, Thou shalt be shown forth. Glory to Thy power, O Lord!
 
 *Troparion 1:* Having given birth to the Creator and Maker of all, thou hast ineffable power and invincible might, O Virgin, and thou savest those who come unto thee in faith; therefore I cry unto thee: O Sovereign Lady of the world, help me.
 
@@ -206,7 +206,7 @@ Truly beyond mind are the marvelous majesties of thy childbearing, O Bride of Go
 *Both now...*
 *Theotokion:* O pure and blessed Virgin Mary, who alone didst change the curse of all! With the Apostles, martyrs, and prophets, pray Him Who came forth from thy womb, to save the souls of those who hymn thee.
 
-*Ode 5. Heirmos:* Grant us Thy peace, O Son of God; for we know no other God save Thee, we name Thy Name, for Thou art the God of the living and of the dead.
+*Ode 5. Irmos:* Grant us Thy peace, O Son of God; for we know no other God save Thee, we name Thy Name, for Thou art the God of the living and of the dead.
 
 *Troparion 1:* Save me, O Sovereign Lady, from the depth of temptations, tribulations, sorrows, and bodily passions, and preserve my soul in divine tranquility.
 
@@ -221,7 +221,7 @@ Truly beyond mind are the marvelous majesties of thy childbearing, O Bride of Go
 === LEAF p119 ===
 ...O Sovereign Lady, and with the holy and wise Apostles pray, O Virgin, that I may be saved.
 
-*Ode 6. Heirmos:* Imitating the prophet Jonah, I cry aloud: Deliver my life from corruption, O Good One, and save me, O Savior of the world, who cry: Glory to Thee!
+*Ode 6. Irmos:* Imitating the prophet Jonah, I cry aloud: Deliver my life from corruption, O Good One, and save me, O Savior of the world, who cry: Glory to Thee!
 
 *Troparion 1:* Thou dost preserve me alive, delivering me from temptations; do thou also translate me when departing from the earth unto everlasting life, O Virgin Mother, by thy tender compassion.
 
@@ -237,7 +237,7 @@ Truly beyond mind are the marvelous majesties of thy childbearing, O Bride of Go
 *Sessional Hymn, Tone 1:*
 A cloud of the co-eternal divine Light, O Virgin, and an ark, and a lampstand, and an urn, and an unhewn mountain, did the prophets foretell thee to be, O most pure Maiden! For from thee seedlessly in the latter times came forth Christ our God, even as the Father was well pleased.
 
-*Ode 7. Heirmos:* The fire touched not nor troubled Thy children in the furnace, O Savior. Then the three, as with one mouth, sang and blessed, saying: Blessed is the God of our fathers.
+*Ode 7. Irmos:* The fire touched not nor troubled Thy children in the furnace, O Savior. Then the three, as with one mouth, sang and blessed, saying: Blessed is the God of our fathers.
 
 *Troparion 1:* When I am in despair, O Pure One, through transgressions and carnal pleasures, and am driven into the depth of perdition, come quickly and deliver me, O most pure Sovereign Lady, by thy tender compassion.
 
@@ -250,7 +250,7 @@ A cloud of the co-eternal divine Light, O Virgin, and an ark, and a lampstand, a
 *Both now...*
 *Theotokion:* We thy servants pray thee, O Most Holy Pure One, ever by day and by night, praying with contrite mind: Grant deliverance from our transgressions through thy prayers.
 
-*Ode 8. Heirmos:* Him of Whom angels and all hosts are in dread as Creator and Lord, sing, ye priests; glorify, ye children; bless, ye peoples; and highly exalt Him unto all ages.
+*Ode 8. Irmos:* Him of Whom angels and all hosts are in dread as Creator and Lord, sing, ye priests; glorify, ye children; bless, ye peoples; and highly exalt Him unto all ages.
 
 *Troparion 1:* Arise, anticipate, war against the enemies who ever trouble and afflict us, manifesting thy power, O holy Virgin, helper of the world.
 
@@ -262,7 +262,7 @@ A cloud of the co-eternal divine Light, O Virgin, and an ark, and a lampstand, a
 *Both now...*
 *Theotokion:* As an animate vine, O Virgin, thou didst put forth for us the ripe Cluster that welled forth the wine of forgiveness, and dried up the drunkenness of sin.
 
-*Ode 9. Heirmos:* The light-bearing cloud, into which the Master of all, as rain from heaven upon a fleece, came down, and was incarnate for our sake, becoming man, the Unoriginate One, all we magnify as the pure Mother of our God.
+*Ode 9. Irmos:* The light-bearing cloud, into which the Master of all, as rain from heaven upon a fleece, came down, and was incarnate for our sake, becoming man, the Unoriginate One, all we magnify as the pure Mother of our God.
 
 *Troparion 1:* Buffeted by carnal pleasures in the sea of life, I fall down before thee and cry aloud: Have mercy on me who flee unto thee, O Sovereign Lady, and stretch forth to me a hand of salvation, delivering me from the deep of perdition.
 

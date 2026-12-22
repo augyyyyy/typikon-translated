@@ -127,11 +127,11 @@ clinging to one another: Come now, let us bless the Lord, Who has given unto us 
 
 *Both Canons of the Octoechos, without the Hymns to the Martyrs;*
 *And the Canon of the saints, on 6.*
-*[Rubric: But where there is a temple, the Canon of the Theotokos with the Heirmos, on 6; and both Canons of the saints, on 8.][^13]*
+*[Rubric: But where there is a temple, the Canon of the Theotokos with the Irmos, on 6; and both Canons of the saints, on 8.][^13]*
 
 *Canon 1, whose acrostic is:*
 *"It is fitting for earthly ones to hymn the glorious physicians."[^14] Tone 6.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 When Israel traversed the deep on foot as upon dry land, beholding the pursuer Pharaoh engulfed, he cried aloud: "Let us sing a song of victory unto God!"
 
 *Troparion:*
@@ -152,7 +152,7 @@ Having given birth contrary to the laws of nature, O pure one, unto the Lawgiver
 *Canon 2, whose acrostic is:*
 *"With hymns I honor the wise unmercenaries."[^15]*
 *The composition of John Damascene.*
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 Let us, all people, sing a song of victory unto Him Who delivered Israel from the bitter bondage of Pharaoh, and guided them dry-shod through the depth of the sea, for He has been glorified!
 
 *Troparion:*
@@ -172,7 +172,7 @@ Submitting unto the law of the Savior, O all-glorious ones, you rejected carnal 
 *Theotokion:*
 He Who dwelt within thy womb, O Mother of God, ineffably clothed Himself in all mankind: the transcendent Son Who shone forth agelessly from the Father; unto Him let us sing, for He has been glorified!
 
-*Ode 3, Canon 1. Heirmos:*
+*Ode 3, Canon 1. Irmos:*
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.[^16]
 
 *Troparion:*
@@ -190,7 +190,7 @@ Lo, the people have gathered from everywhere, O holy ones, within your church to
 *Theotokion:*
 O holy and pure Theotokos, who didst give flesh unto the most holy Word by a word: deliver me from irrational passions, O all-immaculate one, as in piety I hymn thee with divine words.
 
-*Canon 2. Heirmos:*
+*Canon 2. Irmos:*
 Establish me, O Christ, upon the immovable rock of Thy commandments, and enlighten me with the light of Thy countenance; for there is none holy above Thee, O Lover of mankind!
 
 *Troparion:*
@@ -221,7 +221,7 @@ As the all-immaculate bride of the Creator, as the unwedded Mother of the Delive
 *Stavrotheotokion:*
 Beholding upon the Cross the Lamb, Shepherd, and Deliverer, the ewe-lamb cried out weeping, and bitterly lamenting she exclaimed: "The world indeed rejoices, receiving deliverance through Thee; but my maternal heart burns, beholding Thy Crucifixion, which Thou endurest for the tender mercy of compassion, O longsuffering Lord, abyss of mercy, and inexhaustible fountain: take pity, and grant remission of transgressions unto those who hymn Thy divine Passion in faith!"
 
-*Ode 4, Canon 1. Heirmos:*
+*Ode 4, Canon 1. Irmos:*
 Christ is my power, God and Lord, the honorable Church divinely sings, crying out with a pure mind, feasting in the Lord![^17]
 
 *Troparion:*
@@ -241,7 +241,7 @@ Whosoever calls upon you, O blessed ones, is delivered from all distress both on
 *Theotokion:*
 Having taken up His abode within thee, O pure one, the Lord reveals thee, His holy dwelling-place, as a fountain of many healings and a cleansing of passions, O Theotokos ever-virgin.
 
-*Canon 2. Heirmos:*
+*Canon 2. Irmos:*
 I understood Thy dispensation, O Almighty One, and with fear I glorified Thee, O Savior.[^18]
 
 *Troparion:*
@@ -256,7 +256,7 @@ You appeared as wise physicians for the diseases of passions, stretching forth h
 *Theotokion:*
 Let the faces of those who do not confess thee to be the Theotokos now be smitten on the cheek, O most pure Lady![^20]
 
-*Ode 5, Canon 1. Heirmos:*
+*Ode 5, Canon 1. Irmos:*
 By Thy divine light, O Good One, illumine, I pray Thee, with love the souls of those who awake early unto Thee, that they may know Thee, O Word of God, as the true God, Who calls them from the gloom of sin.[^21]
 
 *Troparion:*
@@ -274,7 +274,7 @@ Strengthen us, O holy ones, to walk the upright paths and to do the will of God,
 *Theotokion:*
 Deliver me, O good Lady, from the temptations of the enemy, and from the torment of Gehenna, and from the captivity that holds me fast; and put me not to shame, who sing praises unto thee.
 
-*Canon 2. Heirmos:*
+*Canon 2. Irmos:*
 Rising at dawn from the night, we hymn Thee, O Christ, co-beginningless with the Father, and Savior of our souls: grant peace unto the world, O Lover of mankind!
 
 *Troparion:*

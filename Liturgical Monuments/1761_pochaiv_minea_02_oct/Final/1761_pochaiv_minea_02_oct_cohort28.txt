@@ -1,7 +1,7 @@
 === LEAF p271 === (Fol. 134v)
 ...to show mercy upon us.[^1073]
 
-*Another Canon. Ode 8. Heirmos:*[^1074]
+*Another Canon. Ode 8. Irmos:*[^1074]
 Stretching forth his hands, Daniel stopped the gaping mouths of lions in the den; and having girded themselves with virtue, the youths, lovers of piety, quenched the power of fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparia:*
@@ -14,7 +14,7 @@ The multitude of thy wonders, beyond mind, the gifts which Christ bestowed upon 
 *Theotokion:*
 We hymn the one Virgin Mother and pure Theotokos in all generations: for she is the mediatress of our salvation, as having given birth unto the Word, the Deliverer of the world, unto Whom we cry aloud: Bless the Lord, all ye works of the Lord!
 
-*Another Canon. Ode 8. Heirmos:*[^1075]
+*Another Canon. Ode 8. Irmos:*[^1075]
 The Chaldean tyrant furiously kindled the furnace sevenfold for the godly; but seeing them saved by a higher power, he cried aloud unto the Creator and Deliverer: Ye children, bless; ye priests, praise; ye people, exalt Him above all unto all ages!
 
 *Troparia:*
@@ -34,7 +34,7 @@ Thou art the one Thrice-Holy, all-powerful Lord God, Whom the suffering Demetriu
 *Theotokion:*
 For Adam, the Lord; for Eve, thou, O all-pure one; Gabriel for the deceitful serpent; the Cross for the tree; the garden of the tomb instead of Eden; "Rejoice!" instead of sorrow; the spear instead of the fiery sword; and the purple robe instead of fig leaves. Thee therefore do we hymn, O Maiden, as the cause of all things!
 
-*Canon of the Earthquake. Ode 9. Heirmos:*[^1078]
+*Canon of the Earthquake. Ode 9. Irmos:*[^1078]
 It is impossible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the incarnate Word was made manifest unto men: Whom magnifying, together with the heavenly hosts, we call thee blessed.
 
 *Troparia:*
@@ -52,7 +52,7 @@ Mystery...
 === LEAF p273 === (Fol. 135v)
 ...having received in thy childbearing, O Virgin, without suffering corruption, Thou hast delivered us all from corruption and from the most grievous earthquake and sorrow, calming the Master's indignation by thy maternal intercession, O woman full of divine joy!
 
-*Another Canon. Ode 9. Heirmos:*[^1079]
+*Another Canon. Ode 9. Irmos:*[^1079]
 A cornerstone was cut out from thee, an uncut mountain, O Virgin, even Christ, Who joined together the separated natures; therefore rejoicing, we magnify thee, O Theotokos!
 
 *Troparia:*
@@ -65,7 +65,7 @@ Pray thou unto the Life-Giving Lord and King of hosts, O Martyr Demetrius, that 
 *Theotokion:*
 As root, fountain, and cause of incorruption, O Virgin, all we faithful honor thee with praises, placing our hope in thee; for thou hast poured forth hypostatic immortality unto us.
 
-*Another Canon. Ode 9. Heirmos:*
+*Another Canon. Ode 9. Irmos:*
 Heaven was astonished at this, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the hierarchies of angels and men magnify thee, O Theotokos!
 
 *Troparia:*
@@ -149,7 +149,7 @@ Praise the Lord from the heavens, praise Him in the highest![^1093]
 
 
 === LEAF p277 === (Fol. 137v)
-...its theotokion. The Gradual hymns of the Tone. Prokeimenon of the Tone. The Matins Resurrection Gospel. Having beheld the Resurrection of Christ. Psalm 50.[^1096] Resurrection sticheron. Canon: The Resurrection canon with its heirmos on 4; and of the Earthquake on 4; and of Demetrius on 6. Katavasia: "I shall open my mouth."[^1097] After Ode 3, Kontakion of Demetrius, and the Ikos, and Sessional Hymn. After Ode 6, Resurrection Kontakion and Ikos. Resurrection Exapostilarion; Glory, of the Saint; both now, of the Earthquake. At the Praises, 4 resurrection stichera; and 4 of Demetrius with the Doxastikon, with his verses. Glory, Gospel sticheron; both now: "Most blessed art thou." Great Doxology. After the Trisagion, the resurrection troparion only. Litanies; and Dismissal; and the First Hour. At the First Hour, the resurrection troparion; Glory, of the Earthquake; both now, the theotokion of the Hours. After the "Our Father," Kontakion of the Earthquake. Thus also at the remaining Hours, reciting the troparia and kontakia alternating; only the resurrection troparion is invariable.
+...its theotokion. The Gradual hymns of the Tone. Prokeimenon of the Tone. The Matins Resurrection Gospel. Having beheld the Resurrection of Christ. Psalm 50.[^1096] Resurrection sticheron. Canon: The Resurrection canon with its irmos on 4; and of the Earthquake on 4; and of Demetrius on 6. Katavasia: "I shall open my mouth."[^1097] After Ode 3, Kontakion of Demetrius, and the Ikos, and Sessional Hymn. After Ode 6, Resurrection Kontakion and Ikos. Resurrection Exapostilarion; Glory, of the Saint; both now, of the Earthquake. At the Praises, 4 resurrection stichera; and 4 of Demetrius with the Doxastikon, with his verses. Glory, Gospel sticheron; both now: "Most blessed art thou." Great Doxology. After the Trisagion, the resurrection troparion only. Litanies; and Dismissal; and the First Hour. At the First Hour, the resurrection troparion; Glory, of the Earthquake; both now, the theotokion of the Hours. After the "Our Father," Kontakion of the Earthquake. Thus also at the remaining Hours, reciting the troparia and kontakia alternating; only the resurrection troparion is invariable.
 At the Liturgy: The Beatitudes of the Tone on 4; and of the Earthquake, Ode 3, on 4; and of Demetrius, Ode 6, on 4. After the Entrance, the resurrection troparion, and of the Earthquake, and of the temple of the Theotokos (if there be one), and of Demetrius. Then the resurrection Kontakion, and of the Earthquake; Glory, of Demetrius; both now, of the Theotokos. But if it be not a temple of the Theotokos, both now, of the Earthquake. Prokeimenon of the Earthquake, and of the Saint. Epistle of the Earthquake, and of Demetrius. Alleluia, Tone 4: "O God, Thou hast cast us off"; Verse: "Thou hast shaken the earth"; and of the Saint: "The righteous man shall flourish like a palm tree." Gospel of the Earthquake, and of Demetrius. Communion Verse: "Praise the Lord from the heavens"; and of the Saint: "In everlasting remembrance." The daily Epistle and Gospel are read under the one heading.
 
 *October 27. The Holy Martyr Nestor:*[^1098]
@@ -170,7 +170,7 @@ Beholding Thee nailed * upon the Cross, O Jesus, * and willingly accepting the P
 *Troparion, Tone 4:*[^1101]
 Thy martyr Nestor, O Lord, in his suffering received an incorruptible crown from Thee, our God; for possessing Thy strength, he cast down the tyrants and shattered the powerless audacity of demons. By his prayers, save our souls!
 
-*At Matins, Canon, on 4, Tone 4. Ode 1. Heirmos:*[^1102]
+*At Matins, Canon, on 4, Tone 4. Ode 1. Irmos:*[^1102]
 He Who is mighty in battle cast Pharaoh's chariots and his host into the sea; let us sing a new song, for He hath been glorified!
 
 *Troparia:*
@@ -187,7 +187,7 @@ Conceived...
 === LEAF p279 === (Fol. 138v)
 Thou didst conceive in thy womb Him Who is co-beginningless with the Father, and without knowing man, beyond the laws of nature, thou didst bear Him in the flesh, remaining truly a pure Virgin; therefore we all honor thee!
 
-*Ode 3. Heirmos:*[^1103]
+*Ode 3. Irmos:*[^1103]
 O Thou Who establishest thunder and createst spirit: establish me, O Lord, that I may truly hymn Thee and do Thy will; for there is none holy as Thou, our God!
 
 *Troparia:*
@@ -209,7 +209,7 @@ Being a lover of sin, I pray thee who didst bear the sinless God Who takes away 
 *Stavrotheotokion:*
 She who in the end bore Thee in the flesh, Who wast begotten of the beginningless Father, seeing Thee hanging upon the Cross, O Christ, cried aloud: "Woe is me, O most beloved Jesus! How art Thou, Who art glorified as God by the angels, now willingly crucified by lawless men, O Son? I hymn Thy longsuffering!"
 
-*Ode 4. Heirmos:*[^1105]
+*Ode 4. Irmos:*[^1105]
 I have heard Thy report, O God, and I was afraid; I understood Thy works, and was filled with dread, O Lord, that the earth is full of Thy praise!
 
 *Troparia:*
@@ -225,7 +225,7 @@ Thou wast shown forth as a tree raised up unto life, nourishing the fullness of 
 *Theotokion:*
 Be thou a cleansing place of sins for me, and give me a helping hand in my distress, O all-pure Sovereign Lady, firm intercessor of Christians!
 
-*Ode 5. Heirmos:*[^1106]
+*Ode 5. Irmos:*[^1106]
 Send down a radiant morning upon us, as Thou art good, and guide us in Thy fear, O Master!
 
 *Troparia:*
@@ -238,7 +238,7 @@ Grappling with the visible enemy, thou didst invisibly acquire the help of God, 
 *Theotokion:*
 Rejoice, O thou who didst bear our God without seed! Rejoice, O all-pure Mother of God! Rejoice, O Bride unwedded!
 
-*Ode 6. Heirmos:*[^1107]
+*Ode 6. Irmos:*[^1107]
 A storm of thoughts having overtaken me, dragged me down into the abyss of immeasurable sins; but do Thou, O good Helmsman, anticipate me, guide me as the Prophet, and save me!
 
 *Troparia:*

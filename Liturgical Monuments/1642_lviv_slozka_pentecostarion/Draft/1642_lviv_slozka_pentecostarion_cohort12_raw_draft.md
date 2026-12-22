@@ -121,7 +121,7 @@ As Thou didst hang upon the Cross, O Lord, Thou didst cry aloud: "For what deed 
 *Both now and ever, and unto ages of ages. Amen.*
 The same Sticheron.
 
-*Then the Prokimenon, Tone 4:* For I am ready for scourges, and my sorrow is continually before me. (Ps. 37:18 [LXX])
+*Then the Prokeimenon, Tone 4:* For I am ready for scourges, and my sorrow is continually before me. (Ps. 37:18 [LXX])
 *Verse:* O Lord, rebuke me not in Thine anger, neither chasten me in Thy wrath. (Ps. 37:2 [LXX])
 
 *Reading from the Prophecy of Isaiah, Chapter 50 (Isaiah 50:4–11):*[^363]
@@ -253,7 +253,7 @@ The same Sticheron.
 
 === LEAF p117 ===
 
-*Then the Prokimenon, Tone 4:* O Lord our Lord, how marvelous is Thy name in all the earth! (Ps. 8:2, 10 [LXX])
+*Then the Prokeimenon, Tone 4:* O Lord our Lord, how marvelous is Thy name in all the earth! (Ps. 8:2, 10 [LXX])
 *Verse:* For Thy magnificence is lifted up above the heavens. (Ps. 8:2 [LXX])
 
 *Reading from the Prophecy of Isaiah (Isaiah 52:13–54:1):*[^371]
@@ -386,7 +386,7 @@ Show us also Thy glorious Resurrection!
 *Both now and ever, and unto ages of ages. Amen.*
 The same Sticheron.
 
-*Then the Prokimenon, Psalm 13, Tone 4:* The fool hath said in his heart: There is no God. (Ps. 13:1 [LXX])
+*Then the Prokeimenon, Psalm 13, Tone 4:* The fool hath said in his heart: There is no God. (Ps. 13:1 [LXX])
 *Verse:* There is none that does good, no, not one. (Ps. 13:1 [LXX])
 
 *Reading from the Prophecy of Jeremiah, and Paremia (Jer. 11:18–23; 12:1–5, 9–11, 14–15):*

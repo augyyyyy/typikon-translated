@@ -8,7 +8,7 @@ True humility, strict long-suffering didst thou keep, patience, abstinence, with
 *Theotokion:*
 The Maker of all is fashioned, having for our sake taken ensouled flesh from thee, O all-pure one, O most pure Bride of God.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Beholding Thee lifted up upon the Cross, O Sun of righteousness, the Church stood in her order, worthily crying aloud: Glory to Thy power, O Lord!
 
 *Troparia:*
@@ -21,7 +21,7 @@ With steadfast mind thou didst endure torments for Christ, O blessed Acacius, co
 *Theotokion:*
 Thou art purer than the heavens and the bodiless powers, O all-pure one, having given birth unto their Creator; therefore we cry unto thee: Rejoice, O all-hymned Theotokos!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, O my Lord, didst come as a light into the world, a holy light turning from the darkness of ignorance those who in faith sing Thy praise.
 
 *Troparia:*
@@ -34,7 +34,7 @@ Thy mind being steered by pure thought, O God-bearing Acacius, safely directed i
 *Theotokion:*
 Neither angelic nor human mind can recount thy childbirth, for it surpasses every comprehension of reason.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed in mercy from Thy ribs.
 
 *Troparion:*
@@ -53,7 +53,7 @@ In truth as Theotokos do we glorify thee in faith, as having conceived God and g
 *Sessional Hymn, Tone 4. Podoben: "Quickly anticipate" (Скорѡ предварѝ):*
 By the brightness of faith and the active light thou wast shown forth on earth as equal to the angels, in truth, O all-wise Acacius; manfully didst thou display the fortitude of thy mind, and didst crush the assaults of passions by fasting; therefore even after thy repose thou wast shown forth as alive, O unconquerable one.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace the Abrahamic youths, consumed rather by the love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
 *Troparia:*
@@ -66,7 +66,7 @@ Dead in the grave, lying breathless according to the law of those who die, thou 
 *Theotokion:*
 Having given birth unto the true Life, thou didst raise up those who were dead under the law by which we were held,[^1168] as they cry: Blessed art thou among women, O all-immaculate Lady!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Daniel, stretching out his hands, stopped the mouths of the lions in the pit; and the youths, lovers of piety, girt with virtue, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -83,7 +83,7 @@ Having lawfully suffered upon earth, thou didst find heavenly rest, rejoicing wi
 *Theotokion:*
 He Who before was bodiless is incarnate; the Maker is fashioned from thee, O all-immaculate one; for the Incomprehensible, entering into thy most pure womb, willed to be clothed in the circumscription of flesh; therefore we all bless thee, O Mary, Bride of God.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 A cornerstone was cut out without hands from thee, the unhewn mountain, O Virgin: Christ, Who joined together the divided natures; therefore rejoicing, we magnify thee, O Theotokos.
 
 *Troparia:*
@@ -116,7 +116,7 @@ When the Ewe that bare Thee beheld Thee, the Lamb and Shepherd, upon the Tree, s
 
 *At Matins, both canons of the Octoechos, and of the saint to 4. Whose acrostic is: "Grant me now, O martyr,[^1171] grace to sing thy praise." By Joseph. Tone 4.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The Red Sea's deep, with unwetted steps, Israel of old traversed on foot, and by Moses' arms stretched out crosswise, vanquished Amalek's power in the wilderness.
 
 *Troparia:*
@@ -132,7 +132,7 @@ In time thou didst bear the Timeless One, Who became man, Whom diligently beseec
 === LEAF p345 ===
 ...to heal the inveterate passions of my soul, O all-immaculate one.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and my refuge and my firm foundation!
 
 *Troparia:*
@@ -154,7 +154,7 @@ Next to God, O Theotokos, I, the humble one, flee unto thy divine protection; fa
 *Stavrotheotokion:*
 She that in the latter times bare Thee in the flesh Who wast begotten of the unoriginate Father, beholding Thee suspended upon the Cross, O Christ, cried aloud: Woe is me, O most beloved Jesus! How is it that Thou, Who art glorified as God by angels, art now willingly crucified by lawless men, O Son? I praise Thee, O Long-suffering One!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Beholding Thee lifted up upon the Cross, O Sun of righteousness, the Church stood in her order, worthily crying aloud: Glory to Thy power, O Lord!
 
 *Troparia:*
@@ -170,7 +170,7 @@ Marveling at the endurance of the martyrs and admiring their perfection, O glori
 *Theotokion:*
 Men having been slain by transgression, by thy life-bearing childbirth, O Virgin Mary, thou didst revive all; therefore we glorify thee and in God-befitting manner call thee blessed.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, O my Lord, didst come as a light into the world, a holy light turning from the darkness of ignorance those who in faith sing Thy praise.
 
 *Troparia:*
@@ -183,7 +183,7 @@ Thou didst manfully turn back the multitude of demons by the tearing of thy fles
 *Theotokion:*
 The Lord, Who is co-equal in honor with the Father and the Spirit, was incarnate from thy pure blood, O pure one, having become man.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed in mercy from Thy ribs.
 
 *Troparia:*
@@ -199,7 +199,7 @@ Deliver me from worldly stumbling-blocks, O all-immaculate one, who am held fast
 *After Ode 6, the Martyricon of the Octoechos.*
 
 === LEAF p347 ===
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace the Abrahamic youths, consumed rather by the love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
 *Troparia:*
@@ -212,7 +212,7 @@ With the fire of thy blood, O sufferer, thou didst burn up all the wicked matter
 *Theotokion:*
 Rejoice, thou that alone didst bring forth joy unto men! Rejoice, heaven and Cherubic throne, and most glorious palace of the King of all the ages, O all-immaculate Lady!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Daniel, stretching out his hands, stopped the mouths of the lions in the pit; and the youths, lovers of piety, girt with virtue, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparia:*
@@ -225,7 +225,7 @@ As a pure sheep, an immaculate sacrifice, and an offering burnt with the coals o
 *Theotokion:*
 The shadows of the Law and the pure proclamations of the prophets prefigured thee, O pure one, that wast ineffably to become the Mother of our God, O full of God's grace and pure; unto Whom we all sing: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 A cornerstone was cut out without hands from thee, the unhewn mountain, O Virgin: Christ, Who joined together the divided natures...
 
 === LEAF p348 ===
@@ -270,7 +270,7 @@ Dance, O Isaiah! Receive the Word of God; prophesy unto the Maiden Mary that the
 === LEAF p350 ===
 ...and is not consumed by the radiance of the Godhead! Adorn thyself well, O Bethlehem; open thy gates, O Eden; and go forth, ye Magi, to see the Salvation wrapped in swaddling clothes in a manger, Whom the star revealed above the cave: the Lord and Giver of life, Who saves our race!
 
-*Entrance. Prokimenon of the day.*
+*Entrance. Prokeimenon of the day.*
 *And the Readings, 3.*
 
 *The Reading from the Catholic Epistle of Peter.[^1185]*

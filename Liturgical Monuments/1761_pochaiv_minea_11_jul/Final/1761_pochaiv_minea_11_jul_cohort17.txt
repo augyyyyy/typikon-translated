@@ -2,7 +2,7 @@
 
 *Kontakion (continued):* Having followed the Master's saying, as an excellent shepherd thou didst lay down thy life for the sheep of Christ, O hieromartyr Athenogenes. Therefore we praise thee, and with thee the ten-numbered choir of thy disciples, who suffered, guided by the fear of God and by thy teaching. Therefore the Master crowned you, who pleased Him, with His life-originating right hand; Whom entreat for all of us.
 
-*Ode 7. Heirmos:* The Chaldean furnace, kindled with fire, was bedewed by the Spirit at the presence of God; the Children sang: Blessed art Thou, O God of our fathers!
+*Ode 7. Irmos:* The Chaldean furnace, kindled with fire, was bedewed by the Spirit at the presence of God; the Children sang: Blessed art Thou, O God of our fathers!
 
 *Troparion 1:* By the streams of thy blood having quenched the flame of deception, by the fire of thy struggles thou didst burn up the matter of malice, O blessed one, crying aloud: Blessed is the God of our fathers!
 
@@ -12,7 +12,7 @@
 
 *Theotokion:* Delivered because of thee from the first ancestral fall, O all-immaculate one, we cry aloud unto thee: "Rejoice!" and in faith we glorify Him Who through thee delivered us from corruption.
 
-*Ode 8. Heirmos:* The God-speaking Children in the furnace, trampling upon the flame with the fire, sang: Bless the Lord, all ye works of the Lord!
+*Ode 8. Irmos:* The God-speaking Children in the furnace, trampling upon the flame with the fire, sang: Bless the Lord, all ye works of the Lord!
 
 *Troparion 1:* Looking unto the divine illuminations, Athenogenes destroyed the deep darkness of idol deception, and became light.
 
@@ -22,7 +22,7 @@
 
 *Theotokion:* Entreat the Word Whom thou didst bear beyond word, O Mary, Mother of God, for us who faithfully hymn thee and call thee blessed, O most pure one!
 
-*Ode 9. Heirmos:* That which was revealed on the mountain unto the Lawgiver in the fire and the bush, the childbearing of the Ever-Virgin for our salvation as faithful, with unceasing hymns we magnify.
+*Ode 9. Irmos:* That which was revealed on the mountain unto the Lawgiver in the fire and the bush, the childbearing of the Ever-Virgin for our salvation as faithful, with unceasing hymns we magnify.
 
 *Troparion 1:* Behold, today is the radiant day of the martyrs, flashing with grace and with divine brightness
 
@@ -101,10 +101,10 @@ In those days, Moses said unto the sons of Israel: "Behold, the heaven and the h
 *Glory... of the Fathers. Both now... Theotokion:* He Who for our sake was born...
 *After the Kathismata, Sessional Hymns of the Octoechos.*
 
-*Resurrectional Canon with the Heirmos on 4; and of the Birthgiver of God on 2; and of the Fathers on 4. The composition of the holy Patriarch Lord Germanus.*[^389]
+*Resurrectional Canon with the Irmos on 4; and of the Birthgiver of God on 2; and of the Fathers on 4. The composition of the holy Patriarch Lord Germanus.*[^389]
 *Tone 6.*
 
-*Canon 1, Ode 1. Heirmos:* Having walked as on dry land, Israel, with steps upon the abyss, beholding the pursuer Pharaoh drowned, cried aloud: Let us sing a song of victory unto God!
+*Canon 1, Ode 1. Irmos:* Having walked as on dry land, Israel, with steps upon the abyss, beholding the pursuer Pharaoh drowned, cried aloud: Let us sing a song of victory unto God!
 
 *Troparion 1:* Those who thundered forth everywhere from Nicaea as from a heaven, the Word of the living Father, showing His enemies stricken as by thunder: let them be honored with sacred words!
 
@@ -116,7 +116,7 @@ In those days, Moses said unto the sons of Israel: "Behold, the heaven and the h
 
 *Another Canon of the Holy Fathers [Canon 2], Tone 8.*
 
-*Canon 2, Ode 1. Heirmos:* He plunged the armed Pharaoh into the deep: of old the wonder-working rod of Moses, striking the sea crosswise and dividing it, saved Israel the fugitive traveling on foot, as he sang a song unto God.
+*Canon 2, Ode 1. Irmos:* He plunged the armed Pharaoh into the deep: of old the wonder-working rod of Moses, striking the sea crosswise and dividing it, saved Israel the fugitive traveling on foot, as he sang a song unto God.
 
 
 === LEAF p166 ===
@@ -131,7 +131,7 @@ In those days, Moses said unto the sons of Israel: "Behold, the heaven and the h
 
 *Katavasia:* I will open my mouth...
 
-*Canon 1, Ode 3. Heirmos:* There is none holy like unto Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession!
+*Canon 1, Ode 3. Irmos:* There is none holy like unto Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession!
 
 *Troparion 1:* Senseless Arius was shown forth as a servant of the creature, and again Macedonius was shown forth as abominable; equally with the pagans are they tormented in the fiery Gehenna.
 
@@ -141,7 +141,7 @@ In those days, Moses said unto the sons of Israel: "Behold, the heaven and the h
 
 *Theotokion:* Thou gavest birth, O all-pure one, unto the One of the uncreated Trinity, in two essences and wills: Whose honorable image we venerate, being filled with grace.
 
-*Canon 2, Ode 3. Heirmos:* O Lord, Builder of the vault of heaven in the beginning, and Founder of the earth upon the waters: do Thou establish me, O Christ, upon the rock of Thy commandments, for there is none holy save Thee, O Thou Who alone art the Lover of mankind!
+*Canon 2, Ode 3. Irmos:* O Lord, Builder of the vault of heaven in the beginning, and Founder of the earth upon the waters: do Thou establish me, O Christ, upon the rock of Thy commandments, for there is none holy save Thee, O Thou Who alone art the Lover of mankind!
 
 *Troparion 1:* Those who shamelessly yielded unto the words of Severus, which were filled with death-bearing poison: be ye ashamed forever, having separated yourselves from the whole Church, like ravenous wolves and dogs!
 
@@ -161,7 +161,7 @@ Most radiant luminaries of Christ's truth did ye appear unto the world upon eart
 
 *Glory... Both now... Theotokion:* Thou hast renewed by thy divine childbearing, O pure one, the mortal essence of those born of earth, which had corrupted in passions; and thou hast raised all up from death unto the life of incorruption: therefore as is meet do we all call thee blessed, O all-glorious Virgin, even as thou didst foretell!
 
-*Canon 1, Ode 4. Heirmos:* "Christ is my power, God and Lord," the honorable Church sings in godly manner, crying out from a pure mind, keeping festival in the Lord.
+*Canon 1, Ode 4. Irmos:* "Christ is my power, God and Lord," the honorable Church sings in godly manner, crying out from a pure mind, keeping festival in the Lord.
 
 *Troparion 1:* Thine enemies raged, and they that hate Thee lifted up their head for a little while, O Savior; but straightway they fell, not enduring the voice of spiritual trumpets.
 
@@ -171,7 +171,7 @@ Most radiant luminaries of Christ's truth did ye appear unto the world upon eart
 
 *Theotokion:* Thou didst bear God Who wore flesh from thine honorable blood, O pure Maiden: Whom the Fathers proclaimed as twofold in nature, yet one in hypostasis.
 
-*Canon 2, Ode 4. Heirmos:* Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing, Who without leaving the Father's bosom didst visit our poverty: therefore with the Prophet Habakkuk I cry aloud unto Thee: Glory to Thy power, O Lover of mankind!
+*Canon 2, Ode 4. Irmos:* Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing, Who without leaving the Father's bosom didst visit our poverty: therefore with the Prophet Habakkuk I cry aloud unto Thee: Glory to Thy power, O Lover of mankind!
 
 
 === LEAF p168 ===
@@ -184,7 +184,7 @@ Most radiant luminaries of Christ's truth did ye appear unto the world upon eart
 
 *Theotokion:* The Cherubic chariot art thou, O pure Mother of God; thou art the receptacle, thou the container of the Word and God of the Father, Who was clothed in flesh from thine all-pure womb: therefore, worshipping Him Who was incarnate of thee in two essences, unceasingly we glorify Him!
 
-*Canon 1, Ode 5. Heirmos:* By Thy divine light, O Good One, do Thou lovingly illumine, I pray Thee, the souls of those who awake early unto Thee, that they may know Thee, O Word of God, as true God, calling them from the darkness of sins.
+*Canon 1, Ode 5. Irmos:* By Thy divine light, O Good One, do Thou lovingly illumine, I pray Thee, the souls of those who awake early unto Thee, that they may know Thee, O Word of God, as true God, calling them from the darkness of sins.
 
 *Troparion 1:* The divine vineyard of Christ, which was brought out of Egypt,[^396] the beasts of dark separation and destruction devoured at first; but by the sling of the holy Fathers they were driven far away.
 
@@ -194,7 +194,7 @@ Most radiant luminaries of Christ's truth did ye appear unto the world upon eart
 
 *Theotokion:* Mother and handmaid of thy Son wast thou, O pure one: for He Who was from thee was before thee, as thy Creator: Whom we recognize in two essences, united by the hypostatic Word.
 
-*Canon 2, Ode 5. Heirmos:* Why hast Thou cast me off from Thy presence, O Light never-setting, and an alien darkness hath covered me, the wretched one? But turn me back, and direct my ways toward the light of Thy commandments, I pray Thee!
+*Canon 2, Ode 5. Irmos:* Why hast Thou cast me off from Thy presence, O Light never-setting, and an alien darkness hath covered me, the wretched one? But turn me back, and direct my ways toward the light of Thy commandments, I pray Thee!
 
 === LEAF p169 ===
 
@@ -206,7 +206,7 @@ Most radiant luminaries of Christ's truth did ye appear unto the world upon eart
 
 *Theotokion:* Having maternal boldness toward thy Son, O all-pure one, despise not, we pray, a kin-like providence concerning us, since we Christians favorably offer thee alone unto the Master as a propitiation.
 
-*Canon 1, Ode 6. Heirmos:* Beholding the sea of life surging with the storm of temptations, and fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O greatly Merciful One!
+*Canon 1, Ode 6. Irmos:* Beholding the sea of life surging with the storm of temptations, and fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O greatly Merciful One!
 
 *Troparion 1:* "The God of gods, the Lord," David sang and spoke beforehand, and called from the east, from the ends of the whole earth even unto the west,[^398] prefiguring the Ecumenical Councils of the Fathers.
 
@@ -216,7 +216,7 @@ Most radiant luminaries of Christ's truth did ye appear unto the world upon eart
 
 *Theotokion:* Let Nestorius be taken away unto the dark assemblies of the Jews, and let his blasphemous tongue be cut off: for the Virgin Mary gave birth unto God, Who wore flesh for our sake!
 
-*Canon 2, Ode 6. Heirmos:* Cleanse me, O Savior, for many are my transgressions, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and give ear unto me, O God of my salvation!
+*Canon 2, Ode 6. Irmos:* Cleanse me, O Savior, for many are my transgressions, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and give ear unto me, O God of my salvation!
 
 *Troparion 1:* The two epistles of Cyril, which were sent of old unto the syncellus,[^400] when the East was prevailing, refute the entire deception of Severus, piously proclaiming Christ.
 
@@ -233,7 +233,7 @@ The preaching of the apostles and the dogmas of the Fathers sealed the one Faith
 
 *Ikos:* With a lofty proclamation let us hear the Church of God crying aloud: "Whosoever thirsts, let him come unto Me and drink; the cup which I hold is the cup of Wisdom![^401] This drink of truth have I drawn forth with the word, pouring forth water not of contradiction, but of confession; drinking which, the Israel of today sees God speaking: 'Behold, behold, that I Myself am, and I change not; I am God the First, and I am after these things, and beside Me there is no other at all!'[^402] From hence they that partake shall be satisfied, and shall praise the great mystery of piety."
 
-*Canon 1, Ode 7. Heirmos:* An angel made the furnace dew-bearing for the venerable Children, but the command of God burning the Chaldeans persuaded the tormentor to cry aloud: Blessed art Thou, O God of our fathers!
+*Canon 1, Ode 7. Irmos:* An angel made the furnace dew-bearing for the venerable Children, but the command of God burning the Chaldeans persuaded the tormentor to cry aloud: Blessed art Thou, O God of our fathers!
 
 *Troparion 1:* Daniel indeed crushed the Babylonian dragon of old;[^403] but by the prayers of the Fathers the fierce Egyptian dragon burst asunder, even Arius manifestly devouring Christ's flock.[^404]
 
@@ -243,6 +243,6 @@ The preaching of the apostles and the dogmas of the Fathers sealed the one Faith
 
 *Theotokion:* The image of Thy bodily form do we piously kiss, O Master, and of Thy Mother, and of all the saints: knowing with righteous thought that the honor passes worthily unto the Prototype.[^406]
 
-*Canon 2, Ode 7. Heirmos:* The fire was ashamed of the condescension of God in Babylon of old; therefore the Children in the furnace, dancing with joyful foot as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers!
+*Canon 2, Ode 7. Irmos:* The fire was ashamed of the condescension of God in Babylon of old; therefore the Children in the furnace, dancing with joyful foot as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers!
 
 *Troparion 1:* Confessing Christ in two natures and operations, unconfusedly and unalterably, the deception

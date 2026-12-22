@@ -9,7 +9,7 @@ Her whom Daniel saw as a great mountain, and Joel beheld as the holy land, an im
 *Theotokion:*
 The purple that dyed the fleece of the ineffable Incarnation of the Word, the golden censer, the table whereon Christ the Bread was set: the Virgin Birthgiver of God is glorified.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 A strange and most glorious mystery do I behold: heaven is the cave; the cherubic throne, the Virgin; the manger, the receptacle wherein reclined the Uncontainable Christ God, Whom chanting we magnify!
 
 *Troparion:*
@@ -92,7 +92,7 @@ Having through abstinence put to death the fiery forms and motions of the passio
 
 *Whose acrostic is:* The steadfast crown-bearing martyrs will I hymn. Joseph.[^80]
 
-*Tone 1. Ode 1. Heirmos:*
+*Tone 1. Ode 1. Irmos:*
 Delivered from bitter bondage, Israel passed through the impassable deep as upon dry land; seeing the enemy drowned, they sing a hymn unto God as their Benefactor, Who works wonders with a high arm, for He hath been glorified!
 
 *Troparion:*
@@ -111,7 +111,7 @@ Kindled with divine zeal, they extinguished the fire of impiety; and radiating t
 *Theotokion:*
 That thy servants may be delivered from the hold of passions, O all-spotless Maiden, entreat fervently thy Lord and Master, Whom thou didst incarnate from thy most pure blood, Who hath partaken of our nature.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Unto the Son born incorruptibly of the Father before the ages, and in the last times incarnate without seed of the Virgin, Christ God, let us cry aloud: Thou Who hast exalted our horn, holy art Thou, O Lord!
 
 *Troparion:*
@@ -140,7 +140,7 @@ Fallen into manifold afflictions from visible and invisible enemies, held fast b
 *Stavrotheotokion:*
 Beholding the Lamb and Shepherd and Deliverer upon the Cross, the Ewe-lamb cried aloud weeping, and bitterly lamenting, exclaimed: The world indeed rejoices, receiving deliverance through Thee, but my womb burns, beholding Thy crucifixion which Thou endurest for the tenderness of Thy mercy, O long-suffering Lord, Abyss of mercy and inexhaustible Fountain of compunction; and grant remission of transgressions unto them that with faith sing of Thy divine passions!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 A rod from the root of Jesse, and a flower from it, O Christ, Thou hast budded from the Virgin; from the mountain praised, the densely shadowed forest, Thou hast come incarnate from her that knew not wedlock, O Immaterial One and God: glory to Thy power, O Lord!
 
 *Troparion:*
@@ -160,7 +160,7 @@ Thou hast grown a rod from the root of Jesse, having blossomed forth the Sweeten
 
 === LEAF p96 ===
 **[Left Page — Fol. 47v]**
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Being the God of peace and Father of compassions, Thou hast sent unto us the Angel of Thy great counsel, granting peace; therefore, guided unto the light of the knowledge of God, watching early from the night, we glorify Thee, O Lover of mankind!
 
 *Troparion:*
@@ -175,7 +175,7 @@ Forsaking the unskilled mind of subtleties, ye were captured by the simple meshe
 *Theotokion:*
 More exalted than the holy angels wast thou shown forth, O pure Virgin, having given birth unto the Angel of great counsel, God Emmanuel, Who through His descent became man, O Maiden, by His unsearchable loving-kindness.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The sea beast spewed forth Jonah as an infant from its belly, such as it received him; and the Word, having dwelt in the Virgin and taken flesh, came forth, having preserved her incorrupt: for from Him Who suffered no corruption, He kept her that bare Him unharmed.
 
 *Troparion:*
@@ -198,7 +198,7 @@ The melodious sound of thy words, having drawn Hermogenes up from the depth of p
 *Ikos:*
 Divinely-becoming was thy life, and sweet thy word; great was thy boldness, O Menas, and thy teaching; and thy courage toward the lawless was marvelous, shown forth steadfast, fearing nothing; but instructing all, thou didst teach them to worship the one God in three Persons, and to serve with an undoubting mind; and again, that for our sake now in the last times the Son of God took flesh; confessing Whom, thou didst catch Hermogenes: therefore with him pray, that all who honor thee with love may be saved!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The youths brought up together in piety, having despised the ungodly decree, were not afraid of the threat of fire; but standing in the midst of the flame, they sang: O God of our fathers, blessed art Thou!
 
 *Troparion:*
@@ -213,7 +213,7 @@ With most steadfast wisdom hast thou inscribed thy name in the book of the livin
 *Theotokion:*
 Without burning thy womb, nor shaking the signs of virginity, the incarnate Word came forth from thee, granting incorruption and life unto us, O Maiden, who sing: O God of our fathers, blessed art Thou!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The dew-bearing furnace portrayed the image of a wonder beyond nature: for it burns not the youths whom it received, even as the fire of the Godhead burned not the Virgin's womb into which it entered. Therefore let us sing and chant: Let all creation bless the Lord, and exalt Him supreme unto all ages!
 
 === LEAF p98 ===
@@ -230,7 +230,7 @@ I sing thy divine sufferings, O Menas; I honor the struggles of Hermogenes; I bo
 *Theotokion:*
 We know thee to be the jar holding the manna of the Godhead, O Maiden, the ark, and table, and lampstand, the throne of God, and palace, and the bridge leading across unto divine life, for them that sing: Let all creation bless the Lord, and exalt Him supreme unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The unburnt bush showed forth an image of thy pure childbearing; and now we pray thee to extinguish the furnace of afflictions that rages against us, that we may unceasingly magnify thee, O Birthgiver of God!
 
 *Troparion:*

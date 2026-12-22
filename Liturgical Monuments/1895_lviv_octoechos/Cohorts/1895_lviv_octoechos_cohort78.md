@@ -62,7 +62,7 @@
 
 *On Sunday at Compline.*
 *Supplicatory Canon to the Most Holy Mother of God, Tone 7.*
-*Ode 1. Heirmos:* By Thy nod the previously fluid nature of water was changed into an earthly form, O Lord; therefore, Israel, traversing it dry-shod on foot, sang a song of victory unto Thee.
+*Ode 1. Irmos:* By Thy nod the previously fluid nature of water was changed into an earthly form, O Lord; therefore, Israel, traversing it dry-shod on foot, sang a song of victory unto Thee.
 
 *Refrain: Most Holy Lady Mother of God, save us.*
 
@@ -74,7 +74,7 @@
 
 *Both now...* It is fitting unto thee, O Mother of God, that a word of praise be ever operative; yet we pray thee, O Pure One: save from all worldly sorrow those who flee unto thee.
 
-*Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee.
+*Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee.
 
 *Troparion 1:* Having discreetly rendered the debts of thy graces in servant-like manner, O Sovereign Lady, I fervently sing of thee, O most pure Mother of the Word and Redeemer of all; yet even now deliver me from worldly adversities.
 
@@ -85,7 +85,7 @@
 
 *Both now...* Having ineffably conceived in the womb, O Most Pure One, Christ the Upholder of all, thou didst loose the nature of earthborn mortals from the bars of hades; yet even now tear asunder the closely woven cords that corrupt me.
 
-*Ode 4. Heirmos:* Leaving not the Father's bosom, and having descended to earth, O Christ God: I have heard the mystery of Thy dispensation, and I have glorified Thee, O only Lover of mankind.
+*Ode 4. Irmos:* Leaving not the Father's bosom, and having descended to earth, O Christ God: I have heard the mystery of Thy dispensation, and I have glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* By night I wrestle with the darkness of grievous things, having darkened my thought: O Door of light, enlighten me with thy rays, and deliver me swiftly from bitterness and sorrow.
 
@@ -95,7 +95,7 @@
 
 *Both now...* Cut off with the sword of thy prayers, O Sovereign Lady, the returns of false words and the actions aimed against me; and swiftly break them in pieces, and deliver me from every sorrow.
 
-*Ode 5. Heirmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
+*Ode 5. Irmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
 
 *Troparion 1:* Being an invincible wall unto the faithful, be a shelter also unto thy servant, O Virgin, and deliver me from all distressing sorrow and affliction.
 
@@ -108,7 +108,7 @@
 === LEAF p775 ===
 ...deliver me from every assault of this present life.
 
-*Ode 6. Heirmos:* Sailing in the surge of worldly cares, engulfed with my ship by sins, and cast forth unto the soul-corrupting beast, as Jonah, O Christ, I cry aloud unto Thee: From the deadly depth lead me up.
+*Ode 6. Irmos:* Sailing in the surge of worldly cares, engulfed with my ship by sins, and cast forth unto the soul-corrupting beast, as Jonah, O Christ, I cry aloud unto Thee: From the deadly depth lead me up.
 
 *Troparion 1:* The utterances and words of all faithfully praise thee, O Pure One, for the debt of all men was manifestly cancelled by thy childbirth; yet receive even now the prayer of thy singers, and deliver them from temptations and sorrows.
 
@@ -121,7 +121,7 @@
 *Then: Lord, have mercy (thrice). Glory... Both now...*
 *Sessional Hymn, Tone 7:* O Sovereign Lady, thy Son hath been angered against us, thy sinful servants, for we turned Him that is merciful unto wrath; but change Him unto mercy, O Pure One! Have compassion, O Mother of God; pray the tender-hearted One with spontaneous supplications, and deliver the captives.
 
-*Ode 7. Heirmos:* Cast into the fiery furnace, the venerable Children turned the fire into dew by their singing, crying aloud thus: Blessed art Thou, O Lord God of our fathers.
+*Ode 7. Irmos:* Cast into the fiery furnace, the venerable Children turned the fire into dew by their singing, crying aloud thus: Blessed art Thou, O Lord God of our fathers.
 
 *Troparion 1:* Adorned with the fringes of purity, O most pure Maiden: transform my soul now from defiled wickedness unto divine beauty, O blessed Sovereign Lady, protectress of our race.
 
@@ -132,7 +132,7 @@
 
 *Both now...* The transcendent Son received flesh without change from thee, O Virgin, and became man, that He might save those who sing: Blessed art thou, O Most Pure One, and blessed is the Fruit of thy womb.
 
-*Ode 8. Heirmos:* The Children in the furnace, being bedewed, cried aloud: Let all creation bless Him Who created all things by His word, and supremely exalt Him unto all ages.
+*Ode 8. Irmos:* The Children in the furnace, being bedewed, cried aloud: Let all creation bless Him Who created all things by His word, and supremely exalt Him unto all ages.
 
 *Troparion 1:* Passions of pasturage and manifold afflictions truly surround thy servant, O Sovereign Lady; but deliver me from all temptation thereof.
 
@@ -142,7 +142,7 @@
 
 *Both now...* O pure Virgin, who art the only divine haven of the faithful: I pray thee, deliver me who am in the bitter storm of the sea of life.
 
-*Ode 9. Heirmos:* Rejoice, radiant bride, Mother of the Giver of light! Rejoice, thou who didst contain the Uncontainable One in thy womb! Rejoice, thou who art more honorable than the Cherubim themselves, who didst bear the Savior of our souls!
+*Ode 9. Irmos:* Rejoice, radiant bride, Mother of the Giver of light! Rejoice, thou who didst contain the Uncontainable One in thy womb! Rejoice, thou who art more honorable than the Cherubim themselves, who didst bear the Savior of our souls!
 
 *Troparion 1:* I have strayed like a beast from the commandments of the Master; by the bridles of thy prayers may I be restrained, O Most Pure One, unto the path of swift ordering.
 
@@ -193,7 +193,7 @@
 *Glory... Both now... Theotokion:* O undefiled Virgin Mother of God, pray thy Son with the hosts on high: that forgiveness of transgressions may be granted unto us before the end, who faithfully glorify thee.
 
 *Canon of Repentance, to our Lord Jesus Christ and to His Holy Martyrs. The work of Joseph, Tone 7.*
-*Ode 1. Heirmos:* Unto God Who helped Moses in Egypt to lead out Israel, unto Him alone let us sing, for He hath been glorified.
+*Ode 1. Irmos:* Unto God Who helped Moses in Egypt to lead out Israel, unto Him alone let us sing, for He hath been glorified.
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
 
@@ -208,7 +208,7 @@
 *Theotokion:* O all-praised Virgin, who art the protectress of the faithful, who art the conversion of sinners unto God: by thy prayers save me.
 
 *Other Canon, to the Holy Bodiless Angels. The work of Theophanes, Tone 7.*
-*Ode 1. Heirmos:* Unto God Who shook off Pharaoh in the Red Sea, let us sing a song of victory, for He hath been glorified.
+*Ode 1. Irmos:* Unto God Who shook off Pharaoh in the Red Sea, let us sing a song of victory, for He hath been glorified.
 
 *Troparion 1:* O Christ of unreckonable power, having enlightened my mind with Thy light, inspire me to hymn Thine Angels, as Thou art all-powerful. (Twice)
 
@@ -217,7 +217,7 @@
 *Theotokion:* Knowing thee, O Pure One, manifestly adorned with divine splendors, we faithful all cry unto thee: Rejoice!
 
 === LEAF p779 ===
-*Ode 3. Heirmos:* My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over mine enemies; I have rejoiced in Thy salvation [cf. 1 Sam. / 1 Kings 2:1].
+*Ode 3. Irmos:* My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over mine enemies; I have rejoiced in Thy salvation [cf. 1 Sam. / 1 Kings 2:1].
 
 *Troparion 1:* By night I was held fast by improper sins; enlighten me now with the light of repentance, O Giver of light, O Lover of mankind, that in faith I may glorify Thee.
 
@@ -229,7 +229,7 @@
 
 *Theotokion:* O Virgin who didst bear God the heavenly King: cast down the sin that reigns in me, and having had mercy, save me.
 
-*Canon to the Bodiless Powers. Ode 3. Heirmos:* The Church of Christ is established in faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit hymns Thee!
+*Canon to the Bodiless Powers. Ode 3. Irmos:* The Church of Christ is established in faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit hymns Thee!
 
 *Troparion 1:* Having been the mediators of the Divine manifestation, O angelic choirs, immaterially ye cry aloud unceasingly: Holy art Thou, O Lord, Who savest our souls!
 
@@ -239,7 +239,7 @@
 
 *Theotokion:* The Word Who by His will brought all things from non-being, takes flesh of thee, O Virgin, having become man through tender mercy as the Lover of mankind.
 
-*Ode 4. Heirmos:* By Thy dispensation, O Christ God, the virtue of Thine ineffable wisdom hath covered the heavens, O Lover of mankind.
+*Ode 4. Irmos:* By Thy dispensation, O Christ God, the virtue of Thine ineffable wisdom hath covered the heavens, O Lover of mankind.
 
 *Troparion 1:* O Tender-hearted One Who willest that all men should be saved: save me who have transgressed Thy commandments, O Word, and despise me not.
 
@@ -252,7 +252,7 @@
 
 *Theotokion:* O pure Virgin full of God's grace, having bestowed grace upon my darkened mind, completely liberate me from ignorance.
 
-*Canon to the Bodiless Powers. Ode 4. Heirmos:* I have heard Thy report, and was afraid; I understood Thy works, and was filled with dread, O Lord [cf. Hab. 3:2].
+*Canon to the Bodiless Powers. Ode 4. Irmos:* I have heard Thy report, and was afraid; I understood Thy works, and was filled with dread, O Lord [cf. Hab. 3:2].
 
 *Troparion 1:* Standing before Christ as chosen ministers, O angelic choirs, pray unto Him to heal the wounds of my soul.
 
@@ -262,7 +262,7 @@
 
 *Theotokion:* O All-praised One and most pure Mother of God, who didst ineffably give birth unto God in the flesh: we pray thee, pray that we may be saved.
 
-*Ode 5. Heirmos:* Rising early at dawn unto Thy glory and praise, O Word, we unceasingly praise the form of Thy Cross, which Thou hast given unto us as a weapon unto help.
+*Ode 5. Irmos:* Rising early at dawn unto Thy glory and praise, O Word, we unceasingly praise the form of Thy Cross, which Thou hast given unto us as a weapon unto help.
 
 *Troparion 1:* I have spent my life in laziness, and I tremble before Thine unavoidable judgment seat, whereon I am to be judged, passionate that I am; have compassion on me, O Lord.
 

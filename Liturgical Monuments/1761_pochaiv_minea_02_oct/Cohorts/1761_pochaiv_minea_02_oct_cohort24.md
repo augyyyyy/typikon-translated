@@ -4,7 +4,7 @@
 *Theotokion:*
 Having been purified by the Spirit, O all-immaculate Birthgiver of God, thou truly didst receive in thy womb the unoriginate and co-eternal Son, incarnate of thee, O pure one, unto the benefaction of those who cry in faith: Ye youths, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 God the Word, Who by ineffable wisdom came to renew Adam, who by eating had grievously fallen into corruption, and Who for our sake was ineffably incarnate of the Holy Virgin: let us the faithful magnify Him with one accord in hymns![^846]
 
 *Troparia:*
@@ -17,7 +17,7 @@ Thy most radiant memory, extending throughout the world, enlightens the souls of
 *Theotokion:*
 As a radiant lampstand the prophet foresaw thee, truly bearing within thyself the divine Candle, O all-holy Virgin: the one transcendent God, Who for the tender compassions of His mercy was made man of thee![^848]
 
-*Another Heirmos:*
+*Another Irmos:*
 Heaven was stricken with awe at this, and the ends of the earth were amazed, that God appeared unto men in the flesh, and that thy womb became more spacious than the heavens; therefore the ranks of angels and men magnify thee, O Birthgiver of God![^849]
 
 *Troparia:*
@@ -108,7 +108,7 @@ Having an unswerving hope in thee, O all-immaculate Virgin, who art our protecti
 
 *Both canons of the Oktoechos, without the martyr-troparia, and the canon of the apostle on 6, by Theophanes, Tone 4.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having traversed of old on foot the Red Sea's deep with unwetted feet, ancient Israel conquered the power of Amalek in the wilderness by Moses' hands stretched out in the form of a cross.[^870]
 
 *Troparia:*
@@ -123,7 +123,7 @@ Having thee as a fountain of healings, we draw forth, as having given birth unto
 
 *Katavasia: I shall open my mouth...*[^872]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying: Thou art my strength, O Lord, and refuge, and confirmation![^873]
 
 *Troparia:*
@@ -144,7 +144,7 @@ Thou wast a kinsman according to the flesh of Jesus, and from Him, O apostle, di
 *Glory, both now, Theotokion:*
 O cloud of the spiritual Sun, gold-wrought lampstand of the divine Light: immaculate, blameless, all-immaculate Sovereign Lady, enlighten my soul darkened by the blindness of passions with the radiance of dispassion, I pray thee; and wash my defiled heart with streams of compunction and tears of repentance, and cleanse me from the mire of my deeds, that with love I may cry unto thee: O Birthgiver of God, Ever-Virgin, pray unto Christ God to grant me remission of transgressions; for in thee have I, thy servant, placed my hope!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 For the sake of the love of Thine image, O Compassionate One, Thou didst stand upon Thy Cross, and the nations melted away; for Thou, O Lover of mankind, art my strength and praise![^875]
 
 *Troparia:*
@@ -157,7 +157,7 @@ Sacred prophecy sees thee as a stone cut out without hands, shattering the rotte
 *Theotokion:*
 Entering into thy womb, O Mother of God, the pre-eternal Word, Who was ineffably born of the Father, manifests James as an apostle!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, O my Lord, hast come as a light into the world, a holy light turning from gloomy ignorance those who hymn Thee in faith![^878]
 
 *Troparia:*
@@ -170,7 +170,7 @@ What earthly mind can offer songs of praise unto him who was enlightened with th
 *Theotokion:*
 Having found thee truly a divine dwelling-place, O Virgin, the Word Who provides for our salvation took up His abode in thee!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice to Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from demonic blood by the blood which flowed for mercy's sake from Thy side![^879]
 
 *Troparia:*
@@ -189,7 +189,7 @@ God the Word, the Only-begotten of the Father, Who came unto us in the last days
 *Ikos:*[^882]
 Thee, the first hierarch of Jerusalem, O James, beholder of God, and brother of the Lord, let us faithfully hymn with songs of praise, and let us cry aloud unto thee: Grant us a perfect gift from the Father of lights, and drive away the affliction that comes upon us from the multitude of our transgressions; for the enemies have lifted up their heel against us, and the Ishmaelites have surrounded us: whose bows shatter quickly, O sacredly revealed one,[^883] that we all may honor thee, O apostle!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace the children of Abraham, burned by the love of piety rather than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord![^884]
 
 *Troparia:*
@@ -202,7 +202,7 @@ Setting forth the tablet of active contemplation as upon spiritual tablets, thou
 *Theotokion:*
 He Who fashioned the world in thy womb, O Bride of God, shows forth James as the celebrant of divine service, crying: Blessed art thou among women, O all-immaculate Birthgiver of God!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Daniel, stretching out his hands, stopped the yawning mouths of lions in the pit; and the youths, lovers of piety, having girded themselves with virtue, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord;...[^886]
 
 === LEAF p238 === (Fol. 118)
@@ -218,7 +218,7 @@ Thou didst have hypostatic Wisdom as thy Teacher, O wise James, instructing thee
 *Theotokion:*
 Manifestly as a spiritual mountain did the prophet see thee, O pure Virgin; for from thee was the most precious stone cut out, saving the universe that truly and divinely sings: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 A stone cut out without hands from an uncut mountain, O Virgin, even Christ the cornerstone, was cut out from thee, uniting separated natures; therefore rejoicing, we magnify thee, O Birthgiver of God![^888]
 
 *Troparia:*

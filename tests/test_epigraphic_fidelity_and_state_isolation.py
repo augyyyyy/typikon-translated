@@ -232,10 +232,11 @@ def test_universal_cohort_and_apparatus_healer():
     assert "Thou art God Who hast risen¹." in healed_body
     assert "(*МКДУ 2353 / Сд 115*)." in healed_body
 
-    raw_fn = "[^9]: The Irmos and Sedalen and Apolytikion form a poignant beacon of hope for the Nekrosimon."
+    raw_fn = "[^9]: The Heirmos and Sedalen and Apolytikion form a poignant beacon of hope for the Nekrosimon."
     healed_fn, mod_f = heal_cohort_and_apparatus_text(raw_fn, is_footnotes=True)
     assert mod_f is True
-    assert "Irmos" not in healed_fn
+    assert "Heirmos" not in healed_fn
+    assert "Irmos" in healed_fn
     assert "Sedalen" not in healed_fn
     assert "Apolytikion" not in healed_fn
     assert "poignant" not in healed_fn

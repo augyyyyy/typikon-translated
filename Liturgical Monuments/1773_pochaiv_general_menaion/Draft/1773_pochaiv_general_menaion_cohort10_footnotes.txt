@@ -6,15 +6,15 @@
 [^464]: Melodic model *Tone 4, Podoben: "Joseph marveled" (ᲊди́висѧ І҆ѡ́сифъ, є҆́же па́че є҆стества̀ зрѧ̀)*.
 [^465]: Melodic model *Tone 8, Podoben: "The Wisdom and Word" (Премꙋ́дрости и҆ Сло́ва въ твоемъ чре́вѣ заче́нши)*.
 [^466]: Slavonic liturgical pericope 104 (зача́ло рд҃) corresponds to Matthew 25:1–13 (the Parable of the Ten Virgins).
-[^467]: Heirmos of Tone 4, Ode 1: "I shall open my mouth..." (Ѡ҆тве́рзꙋ ᲂу҆ста̀ моѧ̑...).
-[^468]: Heirmos of Tone 4, Ode 3: "The bow of the mighty has grown weak..." (Лꙋ́къ си́лныхъ и҆знемо́же...).
-[^469]: Heirmos of Tone 4, Ode 4: "He Who sits in glory..." (Сѣдѧ́й во сла́вѣ...).
-[^470]: Heirmos of Tone 4, Ode 5: "The ungodly shall not behold..." (Нечести́вїи не ᲂу҆́зрѧтъ...).
-[^471]: Heirmos of Tone 4, Ode 6: "I shall sacrifice unto Thee with the voice of praise..." (Пожрꙋ́ ти со гла́сомъ хвале́нїа...).
+[^467]: Irmos of Tone 4, Ode 1: "I shall open my mouth..." (Ѡ҆тве́рзꙋ ᲂу҆ста̀ моѧ̑...).
+[^468]: Irmos of Tone 4, Ode 3: "The bow of the mighty has grown weak..." (Лꙋ́къ си́лныхъ и҆знемо́же...).
+[^469]: Irmos of Tone 4, Ode 4: "He Who sits in glory..." (Сѣдѧ́й во сла́вѣ...).
+[^470]: Irmos of Tone 4, Ode 5: "The ungodly shall not behold..." (Нечести́вїи не ᲂу҆́зрѧтъ...).
+[^471]: Irmos of Tone 4, Ode 6: "I shall sacrifice unto Thee with the voice of praise..." (Пожрꙋ́ ти со гла́сомъ хвале́нїа...).
 [^472]: Melodic model *Tone 4, Podoben: "Thou hast appeared today" (Ꙗ҆ви́лся є҆сѝ дне́сь вселе́ннѣй)*.
-[^473]: Heirmos of Tone 4, Ode 7: "O Thou Who didst save Thy children of Abraham..." (Спасы́й во ѻ҆гнѝ а҆враа́мскїѧ твоѧ̑ ѻ҆́троки...).
-[^474]: Heirmos of Tone 4, Ode 8: "The birthgiving of the Mother of God saved the pious children in the furnace..." (Ѻ҆́троки бл҃гочести́выѧ въ пещѝ...).
-[^475]: Heirmos of Tone 4, Ode 9: "Eve by the disease of disobedience..." (Є҆́ѵа ᲂу҆́бѡ недꙋ́гомъ преслꙋша́нїа...).
+[^473]: Irmos of Tone 4, Ode 7: "O Thou Who didst save Thy children of Abraham..." (Спасы́й во ѻ҆гнѝ а҆враа́мскїѧ твоѧ̑ ѻ҆́троки...).
+[^474]: Irmos of Tone 4, Ode 8: "The birthgiving of the Mother of God saved the pious children in the furnace..." (Ѻ҆́троки бл҃гочести́выѧ въ пещѝ...).
+[^475]: Irmos of Tone 4, Ode 9: "Eve by the disease of disobedience..." (Є҆́ѵа ᲂу҆́бѡ недꙋ́гомъ преслꙋша́нїа...).
 [^476]: Melodic model *Tone 4, Podoben: "As one valiant" (Ꙗ҆́кѡ до́блѧ средѝ мꙋ́ченикѡвъ)*.
 [^477]: The Epistle readings are 1 Corinthians 7:24–35 (pericope 181) or Galatians 3:23–4:5 (pericope 208).
 [^478]: The Gospel readings are Matthew 22:35–46 (pericope 92) or Mark 5:24–34 (pericope 21).
@@ -28,13 +28,13 @@
 [^486]: Melodic model *Tone 4, Podoben: "Speedily anticipate" (Ско́рѡ предварѝ пре́жде да́же не порабѡ́тимсѧ)*.
 [^487]: Melodic model *Tone 8, Podoben: "That which was secretly commanded" (Повелѣ́нное та́йнѡ прїе́мъ въ ра́зꙋмѣ)*.
 [^488]: Slavonic liturgical pericope 104 (зача́ло рд҃) corresponds to Matthew 25:1–13 (the Parable of the Ten Virgins).
-[^489]: Heirmos of Tone 8, Ode 1: "The charioteer Pharaoh..." (Колеснични́телѧ фараѡ́на погрузѝ...).
-[^490]: Heirmos of Tone 8, Ode 3: "O Lord, Maker of the vault of heaven..." (Нбⷭ҇нагѡ крꙋ́га верхотво́рче Гдⷭ҇и...).
+[^489]: Irmos of Tone 8, Ode 1: "The charioteer Pharaoh..." (Колеснични́телѧ фараѡ́на погрузѝ...).
+[^490]: Irmos of Tone 8, Ode 3: "O Lord, Maker of the vault of heaven..." (Нбⷭ҇нагѡ крꙋ́га верхотво́рче Гдⷭ҇и...).
 [^491]: Melodic model *Tone 4, Podoben: "Thou Who wast lifted up" (Вознесы́йсѧ на крⷭ҇тъ во́лею)*.
-[^492]: Heirmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
-[^493]: Heirmos of Tone 8, Ode 5: "Waking early we cry unto Thee..." (Оу҆́тренююще вопїе́мъ тѝ...).
-[^494]: Heirmos of Tone 8, Ode 6: "Grant me a robe of light..." (Ри́зꙋ мнѣ̀ пода́ждь свѣ́тлꙋ...).
+[^492]: Irmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
+[^493]: Irmos of Tone 8, Ode 5: "Waking early we cry unto Thee..." (Оу҆́тренююще вопїе́мъ тѝ...).
+[^494]: Irmos of Tone 8, Ode 6: "Grant me a robe of light..." (Ри́зꙋ мнѣ̀ пода́ждь свѣ́тлꙋ...).
 [^495]: Melodic model *Tone 2, Podoben: "Having received grace" (Бл҃года́ть прїе́мше и҆збавле́нїѧ)*.
-[^496]: Heirmos of Tone 8, Ode 7: "The Hebrew children in the furnace..." (Ѻ҆́троцы є҆вре́йстїи въ пещѝ...).
-[^497]: Heirmos of Tone 8, Ode 8: "The God-proclaiming children in the furnace..." (Бгоглаго́ливїи ѻ҆́троцы въ пещѝ...).
-[^498]: Heirmos of Tone 8, Ode 9: "Every ear was terrified..." (Оу҆страши́ся всѧ́къ слꙋ́хъ...).
+[^496]: Irmos of Tone 8, Ode 7: "The Hebrew children in the furnace..." (Ѻ҆́троцы є҆вре́йстїи въ пещѝ...).
+[^497]: Irmos of Tone 8, Ode 8: "The God-proclaiming children in the furnace..." (Бгоглаго́ливїи ѻ҆́троцы въ пещѝ...).
+[^498]: Irmos of Tone 8, Ode 9: "Every ear was terrified..." (Оу҆страши́ся всѧ́къ слꙋ́хъ...).

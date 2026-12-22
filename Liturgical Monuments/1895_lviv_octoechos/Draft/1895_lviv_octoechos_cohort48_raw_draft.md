@@ -55,7 +55,7 @@ Weep not for Me, O Mother, beholding hanging upon the Tree Thy Son and God, Who 
 === LEAF p473 ===
 *On Thursday at Compline:*
 *Canon to the Most-holy Theotokos, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *I will open my mouth, and it will be filled with the Spirit, and I will utter a word unto the Queen Mother, and I will appear radiantly celebrating, and rejoicing I will sing of her wonders.*
 
 *Refrain: Most-holy Lady Theotokos, save us.*
@@ -68,7 +68,7 @@ Weep not for Me, O Mother, beholding hanging upon the Tree Thy Son and God, Who 
 
 *Both now:* Upon thee have I placed the hope of my salvation, and unto thee, the compassionate one, have I fled with faith: despise me not, O hope of the hopeless, nor show me forth as a cause of rejoicing for demons.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Theotokos, living and plentiful fountain: spiritually establish those united as a choir who sing thy praises; and in thy divine glory, vouchsafe unto them crowns of glory.*
 
 *Troparion 1:* Grant me the dew of thy compassion, O all-immaculate, pure one, as I melt with the heat of sin, doing away with my sorrow and granting me divine joy.
@@ -79,7 +79,7 @@ Weep not for Me, O Mother, beholding hanging upon the Tree Thy Son and God, Who 
 
 *Both now:* The wave of sin and the tempest of improper thoughts drown me; but have compassion, O All-immaculate One, and stretch forth a hand of help unto me, as thou art merciful, that being saved I may call thee blessed.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *The unsearchable divine counsel of the incarnation of Thee, the Most High, from a Virgin, the Prophet...*
 
 === LEAF p474 ===
@@ -95,7 +95,7 @@ Weep not for Me, O Mother, beholding hanging upon the Tree Thy Son and God, Who 
 
 *Both now:* By divinely-inspired words of old the blessed Habakkuk called thee a pure and overshadowed mountain, most manifestly proclaiming Him Who came from Teman and became incarnate through thee, O Lady.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *All things were amazed at thy divine glory; for thou, O Virgin who knewest not wedlock, didst hold in thy womb the God over all, and didst give birth to the timeless Son, Who grants peace unto all that sing to thee.*
 
 *Troparion 1:* Mortified by passions and thoughts, O All-immaculate One, I flee unto thy compassions, and run unto thy warm protection and help, O Lady: who alone didst bear Life, make alive my heart.
@@ -106,7 +106,7 @@ Weep not for Me, O Mother, beholding hanging upon the Tree Thy Son and God, Who 
 
 *Both now:* Beholding the Cluster of the vine, Whom she had grown, hanging upon the Tree, the Virgin cried aloud: O Child, Thou droppest sweet wine, doing away with all the drunkenness of the enemies that crucified Thee, Who art in all things long-suffering.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Celebrating this divine and all-honorable festival of the Mother of...*
 
 === LEAF p475 ===
@@ -126,7 +126,7 @@ Weep not for Me, O Mother, beholding hanging upon the Tree Thy Son and God, Who 
 *Sessional Hymn, Tone 4:*
 When Thy most-pure Mother beheld Thee lifted up upon the Cross, O Word of God, weeping maternally she said: What is this new and strange wonder, O my Son? How dost Thou, the Life of all, taste of death, desiring to make alive the dead, as Thou art tender-hearted?
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The godly-minded worshipped not the creation rather than the Creator, but manfully trampling upon the threat of fire, they rejoiced, singing: Blessed art Thou, O all-hymned Lord and God of our fathers!*
 
 *Troparion 1:* Having alone borne the Unchangeable One, O one full of divine grace, pray, O Pure One, that by His right hand my mind may be changed unto better things, which hath been sorely altered by demonic temptations.
@@ -137,7 +137,7 @@ When Thy most-pure Mother beheld Thee lifted up upon the Cross, O Word of God, w
 
 *Both now:* O all-immaculate Mary, pure Virgin who knewest not wedlock, immeasurable in goodness, who didst bear God in the flesh! Pray Him to deliver us from every sorrow and sin.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The childbearing of the Theotokos saved the pious youths in the furnace: then prefigured, but now in...*
 
 === LEAF p476 ===
@@ -153,7 +153,7 @@ When Thy most-pure Mother beheld Thee lifted up upon the Cross, O Word of God, w
 
 *Both now:* Fill me with divine waters, O Virgin, who didst carry the Fountain in thy womb: deliver me from the filth of my sins, and guide me unto the life of salvation, O Pure One, and drive away the despondency of my wretched soul, O Virgin, and deliver me from demons.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Let every earthborn mortal leap for joy in spirit, being enlightened, and let the nature of the bodiless minds celebrate, honoring the sacred festival of the Mother of God, and let it cry aloud: Rejoice, O all-blessed Theotokos, pure Ever-virgin!*
 
 *Troparion 1:* Destroy the pasture of sin of my defiled soul and body, O Lady full of divine grace and most pure, by thy mighty prayer, O All-immaculate One, granting saving healing, the most-pure fear of the Master.
@@ -211,7 +211,7 @@ Beholding Thee, Christ the Sun of righteousness, hanging upon the Tree, the sun 
 Thy spotless Mother, O Christ, when she beheld Thee lifted up upon the Cross, weeping maternally, spoke in this wise: What is this new and strange wonder, O my Son? How doth the lawless assembly nail Thee to the Cross, O Life of all, my sweetest Light?
 
 *Canon to the Precious Cross, whose acrostic is: Nailed to the Cross, Christ destroys delusion. The creation of Joseph, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *I will open my mouth, and it will be filled with the Spirit, and I will utter a word unto the Queen Mother, and I will appear radiantly celebrating, and rejoicing I will sing of her wonders.*
 
 *Refrain: Glory, O Lord, to Thy Cross and Crucifixion.*
@@ -232,7 +232,7 @@ Thy spotless Mother, O Christ, when she beheld Thee lifted up upon the Cross, we
 *Stavrotheotokion:* A sword passed through thy heart, as Simeon said, when thou beheldest Christ crucified, O Virgin Lady, and Him pierced with a spear; therefore weeping didst thou endure pangs.
 
 *Another Canon, to the Most-holy Theotokos, Tone 4.*
-*Ode 1. Same Heirmos.*
+*Ode 1. Same Irmos.*
 *Troparion 1:* Thou alone art protection, and refuge, and guardian unto thy servants, O pure Mother of God; therefore falling down we cry unto thee: Save us, O Lady, by thy tender mercy.
 
 *Troparion 2:* Sanctify my defiled heart, O Lady, who didst bear the most-holy Word, and art more holy than all the celestial powers, O all-immaculate Maiden.
@@ -241,7 +241,7 @@ Thy spotless Mother, O Christ, when she beheld Thee lifted up upon the Cross, we
 
 *Troparion 4:* As I lie dead and inactive through sorrows, stretch forth the hand of thy help, raise me up, and show me forth full of divine gladness, O Mother of God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Theotokos, living and plentiful fountain: spiritually establish those united as a choir who sing thy praises; and in thy divine glory, vouchsafe unto them crowns of glory.*
 
 *Troparion 1:* As a sheep to the slaughter, the most lawless people led Thee, O Christ, Who art the Lamb of God, and wast willing to deliver from the fierce wolf the sheep whom Thou didst love in Thy love for mankind.
@@ -257,7 +257,7 @@ Thy spotless Mother, O Christ, when she beheld Thee lifted up upon the Cross, we
 
 *Stavrotheotokion:* From thee, O Virgin, the renewal of Eve truly appeared: God born in the flesh, and lifted up upon the Cross, casting down demons, O Lady full of divine grace.
 
-*Another [Canon], Same Heirmos:*
+*Another [Canon], Same Irmos:*
 *Troparion 1:* Have mercy, O most-pure Virgin, upon me who am sorely drowned in the abyss of life, and direct me unto the calm haven of salvation; for thee alone have I acquired as hope.
 
 *Troparion 2:* Dispel the darkness of my mind, O Theotokos, with the light that is in thee, as thou art good, I pray thee, and establish me in images of repentance, as thou art compassionate and many-merciful, that being saved I may call thee blessed.
@@ -266,7 +266,7 @@ Thy spotless Mother, O Christ, when she beheld Thee lifted up upon the Cross, we
 
 *Troparion 4:* Visit my wretched soul, grievously sick with passions, O Mother of God, as thou art merciful, and save me by thy prayers, that having obtained a better life, I may magnify thee.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Perceiving the unsearchable divine counsel of Thine incarnation from a Virgin, O Thou Most High, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord!*
 
 *Troparion 1:* That Thou mightest release me from the bonds of sin, O Lover of mankind, Thou wast bound of Thine own will, and didst die upon the Cross like a malefactor. Glory to Thine abundant compassion!

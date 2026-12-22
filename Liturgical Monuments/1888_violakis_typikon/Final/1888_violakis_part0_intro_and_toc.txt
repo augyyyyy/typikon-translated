@@ -519,7 +519,7 @@ Note: The pages of the first column are those of the Typikon of G. Violakis [188
 | — Concerning Psalm 140 *Lord, I have cried*[^46] | 7 | 45 |
 | — Concerning the First Stichera of Vespers | 8 | 45 |
 | — Concerning the First Doxastikon of Vespers | 9 | 47 |
-| — Concerning the Prokimenon of Vespers | 9 | 49 |
+| — Concerning the Prokeimenon of Vespers | 9 | 49 |
 | — Concerning the Readings in Vespers | 10 | 49 |
 | — Concerning the Artoklasia [Blessing of the Loaves][^47] | 10 | 51 |
 | — Concerning the Aposticha of Vespers | 11 | 51 |
@@ -581,7 +581,7 @@ Note: The pages of the first column are those of the Typikon of G. Violakis [188
 
 | Service / Rubrical Section | Violakis Page | Work Page |
 | :--- | :---: | :---: |
-| — Concerning the Resurrectional Evlogitaria, the Hypakoe, the Anavathmoi, and the Prokimenon[^48] | 20 | 69 |
+| — Concerning the Resurrectional Evlogitaria, the Hypakoe, the Anavathmoi, and the Prokeimenon[^48] | 20 | 69 |
 | — Concerning the Canons[^49] | 20 | 69 |
 | — Concerning the Verses Chanted Before the Troparia of the Canons | 21 | 71 |
 | — Concerning the Sessional Hymn (*Kathisma*) of the Third Ode | 22 | 73 |
@@ -907,7 +907,7 @@ Note: The pages of the first column are those of the Typikon of G. Violakis [188
   * [Concerning the First Evening Doxastikon](1888_violakis_part1_general_rubrics.md#concerning-the-first-evening-doxastikon)
   * [ΠΕΡΙ ΤΟΥ ΕΝ ΤΩ ΕΣΠΕΡΙΝΩ ΠΡΟΚΕΙΜΕΝΟΥ](1888_violakis_part1_general_rubrics.md#περι-του-εν-τω-εσπερινω-προκειμενου)
   * [ΠΕΡΙ ΤΩΝ ΕΝ ΤΩ ΕΣΠΕΡΙΝΩ ΑΝΑΓΝΩΣΜΑΤΩΝ](1888_violakis_part1_general_rubrics.md#περι-των-εν-τω-εσπερινω-αναγνωσματων)
-  * [Concerning the Prokimenon of Vespers](1888_violakis_part1_general_rubrics.md#concerning-the-prokimenon-of-vespers)
+  * [Concerning the Prokeimenon of Vespers](1888_violakis_part1_general_rubrics.md#concerning-the-prokeimenon-of-vespers)
   * [Concerning the Readings in Vespers](1888_violakis_part1_general_rubrics.md#concerning-the-readings-in-vespers)
   * [ΠΕΡΙ ΑΡΤΟΚΛΑΣΙΑΣ](1888_violakis_part1_general_rubrics.md#περι-αρτοκλασιας)
   * [ΠΕΡΙ ΤΩΝ ΕΣΠΕΡΙΩΝ ΑΠΟΣΤΙΧΩΝ](1888_violakis_part1_general_rubrics.md#περι-των-εσπεριων-αποστιχων)
@@ -933,7 +933,7 @@ Note: The pages of the first column are those of the Typikon of G. Violakis [188
   * [Concerning the Kathismata [Sessional Hymns]](#concerning-the-kathismata-sessional-hymns)
   * [ΠΕΡΙ ΤΩΝ ΕΥΛΟΓΗΤΑΡΙΩΝ](1888_violakis_part1_general_rubrics.md#περι-των-ευλογηταριων)
   * [ΠΕΡΙ ΤΩΝ ΚΑΝΟΝΩΝ](1888_violakis_part1_general_rubrics.md#περι-των-κανονων)
-  * [Concerning the Evlogitaria, the Hypakoe, the Gradual Antiphons, and the Prokimenon](1888_violakis_part1_general_rubrics.md#concerning-the-evlogitaria-the-hypakoe-the-gradual-antiphons-and-the-prokimenon)
+  * [Concerning the Evlogitaria, the Hypakoe, the Gradual Antiphons, and the Prokeimenon](1888_violakis_part1_general_rubrics.md#concerning-the-evlogitaria-the-hypakoe-the-gradual-antiphons-and-the-prokeimenon)
   * [Concerning the Canons](1888_violakis_part1_general_rubrics.md#concerning-the-canons)
   * [ΠΕΡΙ ΤΩΝ ΣΤΙΧΩΝ ΤΩΝ ΨΑΛΛΟΜΕΝΩΝ](1888_violakis_part1_general_rubrics.md#περι-των-στιχων-των-ψαλλομενων)
   * [Concerning the Verses Sung Before the Troparia of the Canons](1888_violakis_part1_general_rubrics.md#concerning-the-verses-sung-before-the-troparia-of-the-canons)
@@ -2426,7 +2426,7 @@ Note: The pages of the first column are those of the Typikon of G. Violakis [188
   * [Extended Dictionary of Typikon Related Terms (Hymn of Kassiani – Hymn of the Church – Hypakoi – Ichos – Idiomelon – Ieratikon – Ieromartys) [Demos, p. 1056 / TD-77]](#extended-dictionary-of-typikon-related-terms-hymn-of-kassiani-hymn-of-the-church-hypakoi-ichos-idiomelon-ieratikon-ieromartys-demos-p-1056-td-77)
   * [Extended Dictionary of Typikon Related Terms (Ieron – Ieron Vima – Igumenos – Ikonomia – Ikonostasion – Ikos – Iliton Part 1) [Demos, p. 1057 / TD-78]](#extended-dictionary-of-typikon-related-terms-ieron-ieron-vima-igumenos-ikonomia-ikonostasion-ikos-iliton-part-1-demos-p-1057-td-78)
   * [Extended Dictionary of Typikon Related Terms (Iliton Concluded – Imerologion – Immovable Feast Part 1) [Demos, p. 1058 / TD-79]](#extended-dictionary-of-typikon-related-terms-iliton-concluded-imerologion-immovable-feast-part-1-demos-p-1058-td-79)
-  * [Extended Dictionary of Typikon Related Terms (Immovable Feast Concluded – Incense – Introductory Psalm – Irinika – Heirmos – Isapostolos Part 1) [Demos, p. 1059 / TD-80]](#extended-dictionary-of-typikon-related-terms-immovable-feast-concluded-incense-introductory-psalm-irinika-heirmos-isapostolos-part-1-demos-p-1059-td-80)
+  * [Extended Dictionary of Typikon Related Terms (Immovable Feast Concluded – Incense – Introductory Psalm – Irinika – Irmos – Isapostolos Part 1) [Demos, p. 1059 / TD-80]](#extended-dictionary-of-typikon-related-terms-immovable-feast-concluded-incense-introductory-psalm-irinika-irmos-isapostolos-part-1-demos-p-1059-td-80)
   * [Extended Dictionary of Typikon Related Terms (Isapostolos Concluded – Isodikon – Isodos Part 1) [Demos, p. 1060 / TD-81]`](#extended-dictionary-of-typikon-related-terms-isapostolos-concluded-isodikon-isodos-part-1-demos-p-1060-td-81)
   * [Extended Dictionary of Typikon Related Terms (Isodos Concluded – Ison – Kalymmafchion – Kanion – Kanon Part 1) [Demos, p. 1061 / TD-82]](#extended-dictionary-of-typikon-related-terms-isodos-concluded-ison-kalymmafchion-kanion-kanon-part-1-demos-p-1061-td-82)
   * [Extended Dictionary of Typikon Related Terms (Kanonarchis – Katanyktikon – Katasarkion – Katavasia – Kathagiasis – Kathisma Part 1) [Demos, p. 1062 / TD-83]](#extended-dictionary-of-typikon-related-terms-kanonarchis-katanyktikon-katasarkion-katavasia-kathagiasis-kathisma-part-1-demos-p-1062-td-83)
@@ -2461,8 +2461,8 @@ Note: The pages of the first column are those of the Typikon of G. Violakis [188
   * [Extended Dictionary of Typikon Related Terms (Paraklitiki Concluded Part 2 – Paramoni – Parartima – Parathrone – Pascha – Paten – Pateritsa – Patriarch – Patriarchiki Pimantoriki Ravdos Part 1) [Demos, p. 1091 / TD-112]](#extended-dictionary-of-typikon-related-terms-paraklitiki-concluded-part-2-paramoni-parartima-parathrone-pascha-paten-pateritsa-patriarch-patriarchiki-pimantoriki-ravdos-part-1-demos-p-1091-td-112)
   * [Extended Dictionary of Typikon Related Terms (Patriarchiki Pimantoriki Ravdos Concluded Part 2 – Pentikostarion – Phrase – Pimantoriki Ravdos – Placing – Plirotika – Polychronion – Polyeleos Part 1) [Demos, p. 1092 / TD-113]](#extended-dictionary-of-typikon-related-terms-patriarchiki-pimantoriki-ravdos-concluded-part-2-pentikostarion-phrase-pimantoriki-ravdos-placing-plirotika-polychronion-polyeleos-part-1-demos-p-1092-td-113)
   * [Extended Dictionary of Typikon Related Terms (Polyeleos Concluded Part 2 – Afterfeast (lit. 'post-feast') – Postscript – Potirion – Praise, Praises – Forefeast (lit. 'pre-feast') – Priest – Primikirios – Proeortia Part 1) [Demos, p. 1093 / TD-114]](#extended-dictionary-of-typikon-related-terms-polyeleos-concluded-part-2-afterfeast-lit-post-feast-postscript-potirion-praise-praises-forefeast-lit-pre-feast-priest-primikirios-proeortia-part-1-demos-p-1093-td-114)
-  * [Extended Dictionary of Typikon Related Terms (Proeortia Concluded Part 2 – Proeortion – Proestos – Profitologion – Proimiakos Psalmos – Proistamenos – Prokimenon Part 1) [Demos, p. 1094 / TD-115]](#extended-dictionary-of-typikon-related-terms-proeortia-concluded-part-2-proeortion-proestos-profitologion-proimiakos-psalmos-proistamenos-prokimenon-part-1-demos-p-1094-td-115)
-  * [Extended Dictionary of Typikon Related Terms (Prokimenon Concluded Part 2 – Prosfora – Proskynisis – Pros Kyrion, Ta – Proskomidi – Prosomion) [Demos, p. 1095 / TD-116]](#extended-dictionary-of-typikon-related-terms-prokimenon-concluded-part-2-prosfora-proskynisis-pros-kyrion-ta-proskomidi-prosomion-demos-p-1095-td-116)
+  * [Extended Dictionary of Typikon Related Terms (Proeortia Concluded Part 2 – Proeortion – Proestos – Profitologion – Proimiakos Psalmos – Proistamenos – Prokeimenon Part 1) [Demos, p. 1094 / TD-115]](#extended-dictionary-of-typikon-related-terms-proeortia-concluded-part-2-proeortion-proestos-profitologion-proimiakos-psalmos-proistamenos-prokeimenon-part-1-demos-p-1094-td-115)
+  * [Extended Dictionary of Typikon Related Terms (Prokeimenon Concluded Part 2 – Prosfora – Proskynisis – Pros Kyrion, Ta – Proskomidi – Prosomion) [Demos, p. 1095 / TD-116]](#extended-dictionary-of-typikon-related-terms-prokeimenon-concluded-part-2-prosfora-proskynisis-pros-kyrion-ta-proskomidi-prosomion-demos-p-1095-td-116)
   * [Extended Dictionary of Typikon Related Terms (Prostration – Protheoria – Prothesis Part 1) [Demos, p. 1096 / TD-117]](#extended-dictionary-of-typikon-related-terms-prostration-protheoria-prothesis-part-1-demos-p-1096-td-117)
   * [Extended Dictionary of Typikon Related Terms (Prothesis Concluded Part 2 – Protomartyr – Protonotarios – Protopsaltis – Protothrone – Psalm Part 1) [Demos, p. 1097 / TD-118]](#extended-dictionary-of-typikon-related-terms-prothesis-concluded-part-2-protomartyr-protonotarios-protopsaltis-protothrone-psalm-part-1-demos-p-1097-td-118)
   * [Extended Dictionary of Typikon Related Terms (Psalm Continued Part 2 – Chapter Divisions: Septuagint vs. Masoretic Text Part 1) [Demos, p. 1098 / TD-119]](#extended-dictionary-of-typikon-related-terms-psalm-continued-part-2-chapter-divisions-septuagint-vs-masoretic-text-part-1-demos-p-1098-td-119)

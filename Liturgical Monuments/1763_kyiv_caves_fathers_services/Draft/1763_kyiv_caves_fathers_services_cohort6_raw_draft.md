@@ -121,7 +121,7 @@ Thy priests shall be clothed with righteousness, and Thy venerable ones shall re
 Let every breath praise the Lord.
 *The Gospel from Matthew. After Psalm 50, Sticheron, Tone 6: "Adornment of hierarchs" (look on "Lord, I have cried").*
 
-*Canon to the Mother of God with the Heirmos on 6, and to the Saint on 6. Tone 6. Ode 1. Heirmos:*[^118]
+*Canon to the Mother of God with the Irmos on 6, and to the Saint on 6. Tone 6. Ode 1. Irmos:*[^118]
 Come, ye people, let us chant a song unto Christ God, Who divided the sea, and guided the people whom He led forth from the bondage of Egypt: for He is glorified.
 
 *Troparia:*
@@ -144,7 +144,7 @@ Beholding thy head adorned with a pastoral crown, O holy...
 *Both now: Theotokion:*
 Thou that didst open the heavenly gates unto all by thy childbirth, O Virgin Mother, open unto us the doors of thy mercy, and lead us into the heavenly Fatherland.
 
-*Ode 3. Heirmos:*[^119]
+*Ode 3. Irmos:*[^119]
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
 *Troparia:*
@@ -169,7 +169,7 @@ Unto thee, a fervent intercessor and unbreakable wall, with our whole heart do w
 **[Right Page — Fol. 51r]**
 *To Ephraim, Bishop of Pereyaslavl*
 
-*Ode 4. Heirmos:*[^120]
+*Ode 4. Irmos:*[^120]
 I heard, O Lord, of Thy glorious dispensation, and I glorified, O Lover of mankind, Thine unsearchable power.
 
 *Troparia:*
@@ -187,7 +187,7 @@ Thou didst fly like an eagle over the circle of thy bishopric, driving away the 
 *Both now: Theotokion:*
 The tree of my soul, barren through slothfulness, the all-evil enemy has made: but lest it be cut down like that fig tree, water it from the fountain of thy goodness, O Virgin Mother, that it may bring forth fruit in its season: a corrected life.
 
-*Ode 5. Heirmos:*[^121]
+*Ode 5. Irmos:*[^121]
 O Giver of light and Creator of the ages, O Lord, in the light of Thy commandments direct us: for beside Thee we know no other God.
 
 *Troparia:*
@@ -204,7 +204,7 @@ With the pastoral staff thou didst drive the noetic wolf far from thy flock, O f
 
 ...The noetic enemy often attacks us with evil craftiness, striving to snatch us into his bosom; but thou, O child-loving Mother, deliver us not unto his hunt: but like a bird thou didst build this habitation here for thyself, wherein thou didst place us like nestlings, thy singers.
 
-*Ode 6. Heirmos:*[^122]
+*Ode 6. Irmos:*[^122]
 Unto the Lord from the sea-monster Jonah cried aloud: Lead me up from the depths of hades, I pray, that unto Thee as Deliverer in the voice of praise and the spirit of truth I may sacrifice.
 
 *Troparia:*
@@ -226,7 +226,7 @@ As one that brought the Studite rule unto the Orthodox Russian land according to
 **[Right Page — Fol. 52r]**
 *To Ephraim, Bishop of Pereyaslavl*
 
-*Ode 7. Heirmos:*[^123]
+*Ode 7. Irmos:*[^123]
 Unto the golden image worshipped in the plain of Dura, Thy three children paid no heed to the godless command; cast into the midst of the flame, being bedewed they sang: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -242,7 +242,7 @@ The evil aerial nets gnashed their teeth, seeing thee guided by angels from eart
 *Both now: Theotokion:*
 With loud voices the enemies attack me, O Virgin Bride of God: break their teeth, and crush the jaw-teeth of the noetic lions, as I pray unto thee, that without fear and their snare I may sing: O Lady, blessed art thou!
 
-*Ode 8. Heirmos:*[^124]
+*Ode 8. Irmos:*[^124]
 The thrice-blessed youths, paying no heed to the likeness of gold, and beholding the unchangeable and living image of God, sang in the midst of the fire: Let all creation bless the Lord, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -266,7 +266,7 @@ For us, O hierarch Ephraim, as thou hast boldness toward the Life-...
 *Both now: Theotokion:*
 O Holy Trinity, one Godhead, by the supplication of the all-pure Mother of God and of Thine agreeable servant Ephraim, grant us in the heavenly habitations to sing of Thee unto the ages, O blessed one.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The luminary, God Who shone forth before the sun, Who bodily came unto us, having incomprehensibly become incarnate from the virginal loins, O blessed and all-pure one: thee, O Mother of God, do we magnify.
 
 *Troparia:*
@@ -336,7 +336,7 @@ The multitudes of monastics in thy memory, O venerable one, having formed a choi
 *Troparion, Tone 1:*
 O venerable and wonderworking father Prokhor, who in famine didst feed the hungry with bread from weeds, and with salt from ashes: feed us also with spiritual food, praying unto Christ God for our souls.
 
-*Canon, Tone 8. Ode 1. Heirmos:*[^129]
+*Canon, Tone 8. Ode 1. Irmos:*[^129]
 He who threw down the chariot-driving Pharaoh, the wonderworking staff of Moses of old, striking crosswise and dividing the sea, saved Israel a fugitive, walking on foot, chanting a song unto God.
 
 
@@ -357,7 +357,7 @@ Taking upon thyself the good yoke of abstinence, thou didst acquire the hard lif
 *Both now: Theotokion:*
 Unto us that walk in the broad way and flow by pleasure into the abyss of hades, guide us, O Mother of God, unto the narrow way leading unto the blessed life: that with thy chosen servants on this present day we may fall down before thee, sending forth supplications.
 
-*Ode 3. Heirmos:*[^130]
+*Ode 3. Irmos:*[^130]
 Thou Who in the beginning didst establish the heavens with understanding, and founded the earth upon the waters, establish me, O Christ, upon the rock of Thy commandments: for there is none holy beside Thee, O only Lover of mankind.
 
 *Troparia:*
@@ -381,7 +381,7 @@ Emulating the great fathers, extreme fasting thou didst earnestly desire: for be
 *Glory, both now: Theotokion:*
 With choirs of them that bless thee, the human race, and having surpassed every creature with glory, in hymns we honor thy seedless conception and thine ineffable childbirth, O Mary, pure Virgin Mother.
 
-*Ode 4. Heirmos:*[^131]
+*Ode 4. Irmos:*[^131]
 Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing, Who didst not leave the bosom of the Father, and didst visit our poverty: therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
 *Troparia:*
@@ -402,7 +402,7 @@ Who that flees unto thee departs from thee confounded, O pure Virgin! Or who tha
 **[Left Page — Fol. 55v]**
 *Service to the Venerable Father*
 
-*Ode 5. Heirmos:*[^132]
+*Ode 5. Irmos:*[^132]
 Why hast Thou cast me off from Thy countenance, O unwaning Light, and a strange darkness has covered me, the wretched one? But convert me, and direct my ways unto the light of Thy commandments, I pray.
 
 *Troparia:*
@@ -418,7 +418,7 @@ Many that hate us, enemies have risen up against us, striving to deprive us of s
 *Both now: Theotokion:*
 The adversary enemy, envying thy flock, continually stirs up war against us; but do thou, O all-pure one, as the Mother of the mighty King, turn him back, and direct our ways unto the commandments of the Lord, as our intercessor.
 
-*Ode 6. Heirmos:*[^133]
+*Ode 6. Irmos:*[^133]
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depths of evils, I pray: for unto Thee have I cried, and give ear unto me, O God of my salvation.
 
 *Troparia:*
@@ -440,7 +440,7 @@ Having mortified thy flesh with extreme abstinence, O father, being deprived of 
 **[Right Page — Fol. 56r]**
 *To Prokhor the Wonderworker of the Caves*
 
-*Ode 7. Heirmos:*[^134]
+*Ode 7. Irmos:*[^134]
 The fire was ashamed before the condescension of God in Babylon of old; therefore the children, dancing in the furnace with joyful step, as in a meadow, sang: Blessed art Thou, O God of our fathers!
 
 *Troparia:*

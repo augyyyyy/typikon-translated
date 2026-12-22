@@ -3,7 +3,7 @@
 
 *Theotokion:* The ancient unpaid debt, O all-hymned One, for the sake of the wounded, the New Adam, coming from thee before conception, an animate temple of flesh; and from thee came forth Christ, being One, twofold in nature, and restoring shattered men.
 
-*Another canon, to the Theotokos. Heirmos the same [Thou art the mountain overshadowed]:*
+*Another canon, to the Theotokos. Irmos the same [Thou art the mountain overshadowed]:*
 
 *Troparion:* Hear marvelously, and give ear, O earth: for the daughter of fallen, transgressing Adam becomes again the Mother of her own Creator, for our salvation and recall!
 
@@ -13,7 +13,7 @@
 
 *Katavasia: He Who sits in glory...*[^17]
 
-*Ode 5. Heirmos: By the illumination of Thy coming, O Christ, and the enlightenment of Thy Cross which hath shone upon the ends [of the earth], enlighten the hearts of those who praise Thee in true faith with the light of Thy divine knowledge!*
+*Ode 5. Irmos: By the illumination of Thy coming, O Christ, and the enlightenment of Thy Cross which hath shone upon the ends [of the earth], enlighten the hearts of those who praise Thee in true faith with the light of Thy divine knowledge!*
 
 *Troparion:* The Jews put Thee to death in the flesh upon the Tree, as the Great Shepherd of the sheep; but Thou, like sheep, didst deliver from the dominion of death the dead who had been laid in Hades.
 
@@ -24,7 +24,7 @@ saving remission; and Thou didst put to shame the one who held them fast, O Chri
 
 *Theotokion:* Despise not the petitions of those who ask in faith, O all-praised One, but accept them, and offer these unto thy God, O all-pure One, unto God the only Benefactor; for we have acquired thee as our mediatress!
 
-*Another canon, of the Cross and Resurrection. Heirmos: Being God of peace, Father of mercies...*[^18]
+*Another canon, of the Cross and Resurrection. Irmos: Being God of peace, Father of mercies...*[^18]
 
 *Troparion:* O the depth of the riches and of the wisdom of God! The Lord, the wise Creator, hath delivered us from the craft of the enemy: having suffered willingly in the infirmity of the flesh, by His own might, as the Giver of life, He raised up the dead!
 
@@ -32,7 +32,7 @@ saving remission; and Thou didst put to shame the one who held them fast, O Chri
 
 *Theotokion:* As the Holy of holies, O pure Virgin, thou didst holily give birth unto the Holy One Who sanctifies all things, Christ the Redeemer; therefore we devoutly proclaim thee as Queen and Mistress of all, as Mother of the Creator of creation!
 
-*Another canon, to the Theotokos. Heirmos the same:*
+*Another canon, to the Theotokos. Irmos the same:*
 
 *Troparion:* The heavenly powers made merry beholding thee, and with them the races of mankind rejoice in the resurrection; for they were united together through thy childbearing, O Virgin Theotokos, whom we worthily glorify!
 
@@ -41,7 +41,7 @@ saving remission; and Thou didst put to shame the one who held them fast, O Chri
 *Troparion:* Let every human tongue be moved unto true adornment, glorifying holily the Virgin who is manifested, chanting her wonders with faith!
 
 === LEAF p23 ===
-*Ode 6. Heirmos: The lowest abyss hath compassed us, and there is none to deliver; we are accounted as sheep for the slaughter. Save Thy people, O our God, for Thou art the strength and the restoration of the infirm!*[^19]
+*Ode 6. Irmos: The lowest abyss hath compassed us, and there is none to deliver; we are accounted as sheep for the slaughter. Save Thy people, O our God, for Thou art the strength and the restoration of the infirm!*[^19]
 
 *Troparion:* Through transgression the first-created man was grievously wounded, but by Thy wound are we healed, wherewith Thou wast wounded for our sake, O Christ; for Thou art the strength and the restoration of the infirm!
 
@@ -49,7 +49,7 @@ saving remission; and Thou didst put to shame the one who held them fast, O Chri
 
 *Theotokion:* The forefathers of our race rejoice in thee, O pure Virgin, having regained through thee Eden, which they had lost through transgression; for thou, O pure One, art [Virgin] before childbearing and after childbearing!
 
-*Another canon, of the Cross and Resurrection. Heirmos: The womb of Jonah...*[^20]
+*Another canon, of the Cross and Resurrection. Irmos: The womb of Jonah...*[^20]
 
 *Troparion:* Being an immaterial and impassible Mind, Christ united Himself to the human mind, mediating unto life the nature of the flesh, and was immutably united unto all things, that being crucified He might grant salvation unto all our world!
 
@@ -58,7 +58,7 @@ saving remission; and Thou didst put to shame the one who held them fast, O Chri
 *Theotokion:* Without leaving the bosom of His unoriginate Parent, He makes His abode in the bosom of the pure Virgin; and He becomes without mother [in Heaven] and is incarnate without father [on earth], Christ God reigning in righteousness: for incomprehensible is this, and fearful His ineffable birth!
 
 === LEAF p24 ===
-*Another canon, to the Theotokos. Heirmos the same:*
+*Another canon, to the Theotokos. Irmos the same:*
 
 *Troparion:* The heavenly ranks of Thrones in slavish trembling hymn thy childbearing, marvelling worthily at thy seedless childbearing, O Ever-Virgin; for thou, O pure One, art [Virgin] before childbearing and after childbearing!
 
@@ -68,7 +68,7 @@ saving remission; and Thou didst put to shame the one who held them fast, O Chri
 
 *Katavasia: Celebrating this divine and all-honorable feast... And the Kontakion of the Saint of the day, or to the Theotokos: O Protection of Christians that cannot be put to shame...*[^21]
 
-*Ode 7. Heirmos: We, the faithful, perceive thee to be a spiritual furnace, O Theotokos; for as the Supremely Exalted One saved the three youths, so hath He wholly renewed the world in thy womb, the praised God of our fathers, and blessed art thou!*
+*Ode 7. Irmos: We, the faithful, perceive thee to be a spiritual furnace, O Theotokos; for as the Supremely Exalted One saved the three youths, so hath He wholly renewed the world in thy womb, the praised God of our fathers, and blessed art thou!*
 
 *Troparion:* The earth was dismayed and the sun hid itself; the light was restrained, the divine veil of the temple was rent, and the rocks were split; for the Righteous One hung upon the Cross, the praised God of our fathers!
 
@@ -76,7 +76,7 @@ saving remission; and Thou didst put to shame the one who held them fast, O Chri
 
 *Theotokion:* Rejoice, fount of grace of living water! Rejoice, paradise of delight! Rejoice, wall of the faithful! Rejoice, unwedded one! Rejoice, glory of the universe, from whom shone forth the praised God of our fathers!
 
-*Another canon, of the Cross and Resurrection. Heirmos: The youths reared in piety...*
+*Another canon, of the Cross and Resurrection. Irmos: The youths reared in piety...*
 
 === LEAF p25 ===
 *Troparion:* Of old the earth was cursed, crimsoned by the blood of Abel from a brother-slaying hand; but now, sprinkled with the God-flowing Blood of God, it leaps and chants: Blessed art Thou, O God of our fathers!
@@ -85,7 +85,7 @@ saving remission; and Thou didst put to shame the one who held them fast, O Chri
 
 *Theotokion:* Manifesting His two-fold birth clearly, for supernatural is Christ's, Who wrought divine things with mighty operation, it belongs unto the one Christ the Giver of life unto all ages!
 
-*Another canon, to the Theotokos. Heirmos the same:*
+*Another canon, to the Theotokos. Irmos the same:*
 
 *Troparion:* Rejoice, O pure One! For clothed in Adam's skin, out of thee in truth came forth the Shepherd, the Supremely Exalted One in humanity, by reason of His incomprehensible mercy: praised is the God of our fathers, and blessed art thou!
 
@@ -95,7 +95,7 @@ saving remission; and Thou didst put to shame the one who held them fast, O Chri
 
 *Katavasia: The divinely-wise youths worshipped not creation...*[^22]
 
-*Ode 8. Heirmos: In the furnace the children of Israel, as in a crucible, shone with the beauty of piety purer than gold, saying: Bless the Lord, all ye works of the Lord; hymn and exalt Him above all forever!*
+*Ode 8. Irmos: In the furnace the children of Israel, as in a crucible, shone with the beauty of piety purer than gold, saying: Bless the Lord, all ye works of the Lord; hymn and exalt Him above all forever!*
 
 *Troparion:* Creating and transforming all things by Thy will, turning the shadow of death
 
@@ -106,7 +106,7 @@ into eternal life by Thy Passion in fitting majesty: bless Thee unceasingly all 
 
 *Theotokion:* Rejoice, throne of God and wall of the faithful! Rejoice, through whom Christ, the Light in darkness, hath shone forth! Therefore, blessing thee, we cry aloud: Bless, all ye works of the Lord, the Lord!
 
-*Another canon, of the Cross and Resurrection. Heirmos: A wonder most great...*[^23]
+*Another canon, of the Cross and Resurrection. Irmos: A wonder most great...*[^23]
 
 *Troparion:* Standing around the acceptable and adored place whereon the all-pure feet of Christ stood, and the Tree whereon the divine hands of the Giver of life were stretched out for the salvation of earthly beings, and the life-bearing tomb, we chant: Let all creation bless the Lord!
 
@@ -114,7 +114,7 @@ into eternal life by Thy Passion in fitting majesty: bless Thee unceasingly all 
 
 *Theotokion:* The rich Word, glorified by angelic doxology, having become poor for our sake, chose thee for maternity, the beauty of Jacob, O blessed and pure one; therefore, chanting we cry aloud: Let all creation bless the Lord and exalt Him above all forever!
 
-*Another canon, to the Theotokos. Heirmos the same:*
+*Another canon, to the Theotokos. Irmos the same:*
 
 *Troparion:* As light-radiant bridal chamber, from which into light Christ the Master came forth as a bridegroom, we hymn thee, crying aloud unceasingly: Bless the Virgin, all ye works of the Lord, and exalt her above all forever!
 
@@ -125,7 +125,7 @@ and having given birth without seed to the flesh of human nature from the divine
 
 *Katavasia: The pious youths in the furnace...*[^24]
 
-*Ode 9. Heirmos: The burning bush showed forth unconsumed the image of thy pure childbearing; and now we pray thee to quench the furnace of temptations raging fiercely against us, that we may unceasingly magnify thee, O Theotokos!*
+*Ode 9. Irmos: The burning bush showed forth unconsumed the image of thy pure childbearing; and now we pray thee to quench the furnace of temptations raging fiercely against us, that we may unceasingly magnify thee, O Theotokos!*
 
 *Troparion:* O how the lawless and disobedient people, taking evil counsel, acquitted the unrighteous and impious one, but nailed to the Cross the Righteous One, the Lord of glory, Whom worthily we magnify!
 
@@ -133,7 +133,7 @@ and having given birth without seed to the flesh of human nature from the divine
 
 *Theotokion:* Thou hast budded forth, O Virgin, from the root of David, the prophet and forefather of God; and truly hast thou glorified David, since thou hast given birth unto the foretold Lord of glory, Whom worthily we magnify!
 
-*Another canon, of the Cross and Resurrection. Heirmos: A strange and most glorious mystery...*[^25]
+*Another canon, of the Cross and Resurrection. Irmos: A strange and most glorious mystery...*[^25]
 
 *Troparion:* Thy Cross is glorified by Thine ineffable power, O Lord; for that which appeared weak in Thee proved mightier than all things: whereby the mighty were cast down, and the lowly upon earth are exalted unto Heaven!
 
@@ -144,7 +144,7 @@ and having given birth without seed to the flesh of human nature from the divine
 === LEAF p28 ===
 with one divine principle, one Godhead: Father, Son, and Holy Spirit; placing divine hope in Whom, [the faithful] are saved!
 
-*Another canon, to the Theotokos. Heirmos: Ineffable mystery...*[^26]
+*Another canon, to the Theotokos. Irmos: Ineffable mystery...*[^26]
 
 *Troparion:* Every rule of praise, O all-pure One, is surpassed by the majesty of thy glory; yet, O Sovereign Lady, accept with goodness this zeal offered unto thee by thine unworthy servants who pray!
 

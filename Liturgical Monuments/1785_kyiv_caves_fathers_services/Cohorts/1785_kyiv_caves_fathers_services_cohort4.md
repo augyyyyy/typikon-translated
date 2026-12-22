@@ -124,7 +124,7 @@ O boast and ornament of the venerable, citizen of the Sion on high, earthly ange
 falling asleep, that He may grant us unanimity, strength unto our Orthodox EMPRESS,[^91] and confirmation unto all the world!
 
 *Canon to the Venerable One:*
-*Ode 1, Tone 1. Heirmos:*
+*Ode 1, Tone 1. Irmos:*
 Delivered from bitter slavery, Israel traversed the impassable sea as dry land, and beholding the enemy drowned, sang a hymn unto God as Benefactor, Who worked wonders with a high arm, for He hath been glorified!
 
 *Troparia:*
@@ -140,7 +140,7 @@ Heeding the divinely inspired discourse of great Anthony, thou didst tear asunde
 *Both now... Theotokion:*
 Dispel by thine intercession, O pure Virgin, the afflictions and assaults of the enemy that ever harass me: and put me not to shame from mine expectation, O Mother of God: for thou together with thy Son art the only hope of the hopeless!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The stone which the builders rejected, the same became the head of the corner: this is the stone upon which Christ confirmed the Church, which He redeemed from among the nations.[^94]
 
 *Troparia:*
@@ -164,7 +164,7 @@ Seeing thy desire to be unfeigned, the great one among the fathers placed upon t
 *Glory... Both now... Theotokion:*
 Against the enemies warring with me grant help from on high, O Virgin unwedded of God, and teach me how, fleeing their crafty wiles, to overcome them: for nothing shall vanquish them unless thou assist those who especially honor with love thy most immaculate childbearing!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Of old Habakkuk heard Thy marvelous report, O Christ, and with fear cried aloud: God shall come from the south, and the Holy One from the mountain overshadowed with leafy thickets, to save His anointed ones: glory to Thy power, O Lord![^96]
 
 *Troparia:*
@@ -183,7 +183,7 @@ Forcibly clad in a most radiant garment, thou didst trample it into the mire, to
 *Both now... Theotokion:*
 Strip me, O Mother of God, who am covered with the shame of fierce iniquities, and my defiled garment, granting me repentance and compunction, do thou make clean by thy grace, that gratefully I may stand before thee, crying: Rejoice, O Sovereign Lady, garment of boldness for the naked!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Make Thine unsetting light to dawn, O Christ, in the hearts of those who faithfully sing of Thee, granting us peace which passes understanding: therefore from the night of ignorance toward the day running in Thy light, we glorify Thee, O Lover of mankind!
 
 *Troparia:*
@@ -199,7 +199,7 @@ Thou didst not incline thy heart unto the crafty words of thy betrothed, nor did
 *Both now... Theotokion:*
 Raise me up, O Mother of God, who lie upon the bed of evils, and by thy guidance direct my life, that I may spend the rest of my time in repentance, and glorify thee, the Mother of Christ our God, Who is abundant in tender mercy!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I am wholly held fast by boundless passions, and fall into the monster of evils; but lead me up from corruption, O God,
 
 === LEAF p35 ===
@@ -228,7 +228,7 @@ Beholding thy voluntary suffering, who will not be astonished, O most blessed Ba
 *(Right page — Folio 31 recto, running header: TO BARLAAM, ABBOT OF THE CAVES:)*
 invisible enemies through thy prayers unto God assisting our souls!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The holy children who of old showed themselves for piety's sake, passed through the unbearable flame of the furnace as through a bridal chamber, and singing in concord, sang the hymn: Blessed art Thou, O God of our fathers![^103]`
 
 *Troparia:*
@@ -244,7 +244,7 @@ Seeing, O venerable one, that upon the root of his teachings thou hadst grown up
 *Both now... Theotokion:*
 Sprinkle with the dew of thy grace, O pure Virgin, the tree of my life rotting with sins, that at least it may put forth small branches, and bring thee fair, immortal fruit of humility and prayer, crying: Rejoice, acquisition of immortal fruit!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The furnace moist with dew showed forth the image of a supernatural wonder of old, for the fire burned not the young children, showing forth the seedless childbearing of Christ: therefore singing let us sing: Let all creation bless the Lord, and highly exalt Him unto all ages!
 
 *Troparia:*
@@ -263,7 +263,7 @@ Seeking the noetic Jerusalem, thou didst journey unto the sensible one, sweetly 
 *Both now... Theotokion:*
 All-hymned Mother, Sovereign Lady of the heavenly ranks, Queen of heaven and earth, tear me away from earthly things, and grant me to seek the things on high, and make me worthy in the heavenly Jerusalem to sing of thee, and to highly exalt the Lord unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The ineffable mystery of the Virgin: for she was shown forth as heaven, the cherubic throne, and the light-bearing bridal chamber of Christ God the Almighty: her piously as Theotokos do we magnify!
 
 *Troparia:*
@@ -333,7 +333,7 @@ With showers of tears, O venerable one, thou didst drown the death that held swa
 Desiring to obtain the beatitude of those who weep,[^112] day and night thou didst unceasingly weep, having in mind the hour of judgment: therefore after thy falling asleep thou didst find consolation in heaven, O venerable Athanasius. Grant that we also may ever weep here for our sins, so that escaping endless weeping, we may receive eternal consolation there!
 
 *Canon, Tone 1:*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us all sing a song of victory unto God, Who hath wrought marvelous wonders with a high arm, and saved Israel, for He hath been glorified!
 
 === LEAF p38 ===
@@ -348,7 +348,7 @@ Having died first unto the world by the renunciation of its many-passioned deeds
 *Both now... Theotokion:*
 My soul slain by voluptuous passions, do thou make haste to bring to life, O pure Virgin: for thou art the Mother of Life, and dost grant resurrection unto the dead!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The stone which the builders rejected, the same became the head of the corner: this is the stone upon which Christ confirmed the Church, which He redeemed from among the nations.
 
 *Troparia:*
@@ -369,7 +369,7 @@ Looking unto immortality, that thou mightest escape eternal death, thou didst ch
 *Glory... Both now... Theotokion:*
 Those who were subject to the slavery of death hast thou freed by thy childbearing, O Virgin Bride of God; therefore the generations of Christians praise thee with hymns, for thou hast given us life and incorruption!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 The sun was lifted up, and the moon stood still in its order: Thou wast lifted up upon the Tree, and didst establish Thy Church upon it.[^113]
 
 *Troparia:*
@@ -383,7 +383,7 @@ Ever remembering thy departure, O holy one, thou didst weep in this painful life
 *Both now... Theotokion:*
 I fear not the dread judgment, nor do the bitter torments of Gehenna terrify me, for from many passions my heart is hardened: by the substance of thy tender mercy, O pure Virgin Mother, melt it, that it may become sensible through the remembrance of dread torments!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Grant us Thy peace, O Son of God, for other than Thee we know no God, we call upon Thy name, for Thou art the God of the living and of the dead!
 
 *Troparia:*
@@ -399,7 +399,7 @@ Repentance and prayer are two fiery wings, and by these thou didst declare an un
 *Both now... Theotokion:*
 O swift intercessor for the Christian race, Virgin Mary, having received the prayers of thy singers into thy most pure hands, bring them unto thy Son, and ask remission of sins for us, and grant tranquility unto those who are in passions!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Thou didst cast me into the depths of the heart of the sea, and didst save me, O Savior, from the slavery of death, and didst loose the bonds of mine iniquities!
 
 *Troparia:*
@@ -416,7 +416,7 @@ Thou art the ever-flowering Tree, O most pure Virgin, covering with thy shadow t
 *Kontakion, Tone 2:*
 As one named for immortality,[^117] after thy death thou didst rise alive; and having shown how exceedingly bitter is death, thou didst weep bitterly; now having found unending joy, pray for us, that we may escape eternal weeping!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The fire touched not, neither did it distress Thy children in the furnace, O Savior; then the three as with one mouth sang and blessed, saying: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -433,7 +433,7 @@ Twice wast thou a dead man in this life, O holy one: and first indeed all saw th
 *Both now... Theotokion:*
 Make haste to bring me to life, who am dead by evil deeds, O Sovereign Lady: for in thee have I placed my hope without doubting, as having brought forth the immortal King and Giver of life unto all the world!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 O heaven of heavens, and ye waters that are above the heavens, bless, sing of the Lord, and highly exalt Him unto all ages!
 
 *Troparia:*
@@ -448,7 +448,7 @@ Thou wast well-pleasing in this life unto thy Master, O father, and didst receiv
 *Both now... Theotokion:*
 I am in sorrow and grief, reflecting upon my defiled life, and have no hope: unto thee alone, the Joy of all the world, do I flee, O pure Virgin, and pray that joy may shine forth upon my soul unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 He hath showed strength with His arm, for He hath put down the mighty from their seats, and exalted the humble, the God of Israel; wherein the Dayspring from on high hath visited us, and hath guided us into the way of peace.[^119]
 
 *Troparia:*

@@ -7,7 +7,7 @@
 
 *Both now:* Of the Trinity thou didst bear One, O Theotokos, Who became unchangeable by bodily union, being twofold in nature; the image of Whose form we revere.
 
-*Ode 8. Heirmos:* Hymn the Lord Who was glorified on the holy mountain, and revealed to Moses in the bush by fire the mystery of the Ever-Virgin, and exalt Him unto all ages.
+*Ode 8. Irmos:* Hymn the Lord Who was glorified on the holy mountain, and revealed to Moses in the bush by fire the mystery of the Ever-Virgin, and exalt Him unto all ages.
 
 *Troparion 1:* A censer wast thou shown forth unto the prophet, bearing the divine coal that takes away sins, O Virgin Theotokos, Mother of our God.
 
@@ -17,7 +17,7 @@
 
 *Both now:* He Who through thee conversed with men, being God of all things, took on the likeness of man; Whose countenance we revere, O Virgin, in sacred icons.
 
-*Ode 9. Heirmos:* In truth we confess thee as Theotokos, who are saved through thee, O pure Virgin, with the bodiless choirs magnifying thee.
+*Ode 9. Irmos:* In truth we confess thee as Theotokos, who are saved through thee, O pure Virgin, with the bodiless choirs magnifying thee.
 
 *Troparion 1:* A garden enclosed and a fountain sealed by the Divine Spirit doth the all-wise one sing of thee in the Canticle, O Virgin Theotokos; therefore, as the garden of life, Christ is incarnate.
 
@@ -36,7 +36,7 @@
 *The Canon to the Most Holy and Life-Creating Trinity.*
 *(The acrostic whereof is: Trinity, O Unity, save me, thy servant.)*
 *A composition of Metrophanes.*
-*Tone 8. Ode 1. Heirmos:* The charioteer Pharaoh did the wonder-working rod of Moses once plunge into the deep, striking crosswise and dividing the sea; but it saved fugitive Israel marching on foot, as they sang a song unto God.
+*Tone 8. Ode 1. Irmos:* The charioteer Pharaoh did the wonder-working rod of Moses once plunge into the deep, striking crosswise and dividing the sea; but it saved fugitive Israel marching on foot, as they sang a song unto God.
 
 *Refrain: Most Holy Trinity our God, glory to Thee.*
 
@@ -48,7 +48,7 @@
 
 *Both now: Theotokion:* Without knowing wedlock didst thou bear Christ, Who for our sake took on our nature, O Most Pure One, and remained unchanged in both; Whom unceasingly entreat, that He may grant me forgiveness of sins and deliverance from temptations.
 
-*Ode 3. Heirmos:* Thou Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters: establish me, O Christ, upon the rock of the Church; for there is none holy save Thee, O only Lover of mankind.
+*Ode 3. Irmos:* Thou Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters: establish me, O Christ, upon the rock of the Church; for there is none holy save Thee, O only Lover of mankind.
 
 *Troparion 1:* Thee, the unapproachable God and King of glory, did Isaiah behold upon a high throne, and the Cherubim and Seraphim glorifying Thee with unceasing hymns, the single Tri-hypostatic One.
 
@@ -65,7 +65,7 @@ The power of the thrice-radiant and honorable Godhead, let us the faithful now p
 
 *Glory... both now... Theotokion:* Having borne the immutable God, O Good One, do thou by thy maternal prayers establish my heart, which is ever altered by sin and slothfulness through the assaults of the deceitful one; that I also may thankfully glorify thee, O Mother of God Mary: have mercy on thy flock, which thou hast acquired, O All-Undefiled One.
 
-*Ode 4. Heirmos:* Thou art my strength, O Lord, Thou art also my power; Thou art my God, Thou art my rejoicing, Who leftest not the bosom of the Father, and didst visit our poverty. Therefore with the Prophet Habakkuk do I cry unto Thee: Glory to Thy power, O Lover of mankind!
+*Ode 4. Irmos:* Thou art my strength, O Lord, Thou art also my power; Thou art my God, Thou art my rejoicing, Who leftest not the bosom of the Father, and didst visit our poverty. Therefore with the Prophet Habakkuk do I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
 *Troparion 1:* The Dayspring of the Godhead, having appeared unto those in darkness, drove away the whole somber night of the passions, and the Sun of Righteousness shone forth, simple indeed in essence, but thrice-radiant in Persons; Whom we ever sing and glorify.
 
@@ -76,7 +76,7 @@ The power of the thrice-radiant and honorable Godhead, let us the faithful now p
 
 *Both now: Theotokion:* Having found thee, O Most Pure Maiden, as the only fair beauty of Jacob from of old, the pre-unoriginate Word, having dwelt in thee for the sake of tender compassion, renewed human nature; Whom unceasingly entreat, that I may be delivered from every sorrow.
 
-*Ode 5. Heirmos:* Why hast Thou cast me off from Thy countenance, O Light unwaning, and alien darkness hath covered me, a wretch? But turn me back, and direct my ways toward the light of Thy commandments, I pray.
+*Ode 5. Irmos:* Why hast Thou cast me off from Thy countenance, O Light unwaning, and alien darkness hath covered me, a wretch? But turn me back, and direct my ways toward the light of Thy commandments, I pray.
 
 *Troparion 1:* We glorify the three co-ever-existing Persons, and the single Lord, the divine nature, simply dividing and uniting; and we faithfully cry aloud: O holy God-originating Trinity, deliver Thy servants from sorrow.
 
@@ -86,7 +86,7 @@ The power of the thrice-radiant and honorable Godhead, let us the faithful now p
 
 *Both now: Theotokion:* O Mother-Virgin Maiden, most pure, all-undefiled, full of divine grace, by thy prayers make thy Son and God and Lord merciful unto me, and deliver thy servant quickly from passions and transgressions.
 
-*Ode 6. Heirmos:* Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray: for unto Thee have I cried, and hear me, O God of my salvation.
+*Ode 6. Irmos:* Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray: for unto Thee have I cried, and hear me, O God of my salvation.
 
 *Troparion 1:* Imitating the ranks of heavenly minds, O transcendent Trinity, monarchical over all, with thrice-holy hymns we glorify Thee with our clay lips.
 
@@ -105,7 +105,7 @@ The unoriginate Father, the co-unoriginate Son, and the Divine Spirit, let us th
 
 *Glory... both now... Theotokion:* We give thanks unto thee ever, O Theotokos, and we magnify thee, O pure one, and bow down, hymning thy childbearing, O full of grace, crying unceasingly: Save us, O all-merciful Virgin, as thou art good, in the hour of trial, that we thy servants may not be put to shame.
 
-*Ode 7. Heirmos:* By God's condescension the fire in Babylon was once put to shame; therefore the children in the furnace, dancing with joyful step as in a flower-garden, sang: Blessed art Thou, O God of our fathers.
+*Ode 7. Irmos:* By God's condescension the fire in Babylon was once put to shame; therefore the children in the furnace, dancing with joyful step as in a flower-garden, sang: Blessed art Thou, O God of our fathers.
 
 *Troparion 1:* By Thine ineffable wisdom and by the abyss of goodness, show me, Thy servant, to be pitied freely; and now, as of old, deliver me from affliction, O Trinity, O Unity, God, of sins and passions. *Twice.*
 
@@ -116,7 +116,7 @@ The unoriginate Father, the co-unoriginate Son, and the Divine Spirit, let us th
 === LEAF p876 ===
 ...-tions and passions deliver me, O only Pure One.
 
-*Ode 8. Heirmos:* Sevenfold did the Chaldean tyrant madly kindle the furnace for the godly; but seeing them saved by a greater power, he cried aloud unto the Creator and Deliverer: Ye children, bless; ye priests, sing; ye people, exalt Him unto all ages.
+*Ode 8. Irmos:* Sevenfold did the Chaldean tyrant madly kindle the furnace for the godly; but seeing them saved by a greater power, he cried aloud unto the Creator and Deliverer: Ye children, bless; ye priests, sing; ye people, exalt Him unto all ages.
 
 *Troparion 1:* Being an unwaning Light, thrice-radiant and thrice-sunlit, and of one principle, sovereign, most simple, God incomprehensible, and sovereign Lord: do Thou now enlighten my dark and clouded heart, and make me to sing unto Thee brightly and luminously, and to glorify Thee unto all ages.
 
@@ -126,7 +126,7 @@ The unoriginate Father, the co-unoriginate Son, and the Divine Spirit, let us th
 
 *Both now: Theotokion:* Upon the earth hath the unwaning Sun shone forth by the virginal childbearing from thee, O Most Pure Sovereign Lady, and delivered men from the clouded gloom of idols; therefore do thou now enlighten me with the rays of that Godhead beyond measure, and keep thy servant.
 
-*Ode 9. Heirmos:* Heaven was struck with awe at this, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens. Therefore the hierarchies of Angels and of men magnify thee, O Theotokos.
+*Ode 9. Irmos:* Heaven was struck with awe at this, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens. Therefore the hierarchies of Angels and of men magnify thee, O Theotokos.
 
 *Troparion 1:* Reigning over all things, and all-creative sovereign nature, ageless, life-creating, tender-hearted, Lover of mankind, good, monarchical Trinity: as we now glorify Thee, we ask forgiveness of sins, peace for the world, and oneness of mind for the churches. *Twice.*
 
@@ -215,7 +215,7 @@ The Lord shall reign for ever, thy God, O Zion, unto generation and generation [
 *Verse: Praise God in His Saints: Resurrectional Morning Gospel. Having beheld the Resurrection of Christ: Psalm 50: and the rest in order.*
 
 *Resurrectional Canon.*
-*Tone 8. Ode 1. Heirmos:* The charioteer Pharaoh did the wonder-working rod of Moses once plunge into the deep, striking crosswise and dividing the sea; but it saved fugitive Israel marching on foot, as they sang a song unto God.
+*Tone 8. Ode 1. Irmos:* The charioteer Pharaoh did the wonder-working rod of Moses once plunge into the deep, striking crosswise and dividing the sea; but it saved fugitive Israel marching on foot, as they sang a song unto God.
 
 *Refrain: Glory, O Lord, to Thy holy Resurrection.*
 
@@ -229,7 +229,7 @@ The Lord shall reign for ever, thy God, O Zion, unto generation and generation [
 *Theotokion:* Most glorious things have been spoken of thee in generations of generations, who didst contain God the Word in thy womb, yet remainedst pure, O Virgin Mary Theotokos; therefore do we all honor thee, our true protection after God.
 
 *Another Canon, of the Cross and Resurrection.*
-*Tone 8. Ode 1. Heirmos:* Having passed through the water as dry land, and having escaped the evils of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God.
+*Tone 8. Ode 1. Irmos:* Having passed through the water as dry land, and having escaped the evils of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God.
 
 *Refrain: Glory, O Lord, to Thy Cross and Resurrection.*
 
@@ -240,7 +240,7 @@ The Lord shall reign for ever, thy God, O Zion, unto generation and generation [
 *Theotokion:* The angelic and human ranks unceasingly praise thee, O unwedded Mother; for their Creator hast thou borne as a babe in thine arms.
 
 *Another Canon, to the Most Holy Theotokos.*
-*Tone 8. Ode 1. Heirmos:* Let us sing unto the Lord, Who led His people through the Red Sea, for He alone is gloriously glorified.
+*Tone 8. Ode 1. Irmos:* Let us sing unto the Lord, Who led His people through the Red Sea, for He alone is gloriously glorified.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 
@@ -252,4 +252,4 @@ The Lord shall reign for ever, thy God, O Zion, unto generation and generation [
 
 *Katavasia: I shall open my mouth:*
 
-*Ode 3. Heirmos:* Thou Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters: establish me, O Christ, upon the rock of the Church; for there is none holy save Thee, O only Lover of mankind.
+*Ode 3. Irmos:* Thou Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters: establish me, O Christ, upon the rock of the Church; for there is none holy save Thee, O only Lover of mankind.

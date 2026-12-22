@@ -13,7 +13,7 @@ As radiant and all-wise stars that have manifestly made earth like heaven in the
 *Theotokion:*
 Thou hast been revealed as higher than all, O Virgin Mother, having conceived the Creator of all, Who is co-beginningless with the Father, and having given birth unto the Savior and Lord of the world.
 
-*Ode 6, Canon 1. Heirmos:*
+*Ode 6, Canon 1. Irmos:*
 Beholding the sea of life surging with the tempest of temptations, and fleeing to Thy calm haven, I cry unto Thee: Lead up my life from corruption, O greatly Merciful One![^22]
 
 *Troparion:*
@@ -31,7 +31,7 @@ Having put to death all the death-bearing passions of the flesh by grace, O holy
 *Theotokion:*
 Jesus, being Fire, came forth from thee in the flesh without burning thy womb: pray Him, O pure one, to deliver from fire and every torment those who hymn thee in faith.
 
-*Canon 2. Heirmos:*
+*Canon 2. Irmos:*
 Thou didst save the Prophet from the sea monster, O Lover of mankind: lead me up also from the depth of transgressions, I pray Thee![^23]
 
 *Troparion:*
@@ -58,7 +58,7 @@ Having received the grace of healings, you extend health unto those in need, O p
 *Ikos:*
 The word of the wise physicians surpasses all understanding and wisdom, and they impart knowledge unto all; for having received the grace of the Most High, they invisibly bestow health upon all. Therefore grace has also been granted unto me to recount in song how, as God-bearing pleasers and ministers of Christ, they grant a multitude of healings; for they deliver from all diseases, healing the world by miracles.
 
-*Ode 7, Canon 1. Heirmos:*
+*Ode 7, Canon 1. Irmos:*
 The Angel made the furnace bedewing for the venerable youths, while the command of God burning the Chaldeans persuaded the tyrant to cry out: Blessed art Thou, O God of our fathers![^25]
 
 *Troparion:*
@@ -76,7 +76,7 @@ You fell asleep righteously in the appointed sleep, O wise unmercenaries, and ar
 *Theotokion:*
 Pray unceasingly unto God our Lover of mankind, O all-spotless one, that we may receive utter forgiveness of evil deeds, and obtain in the heavens the good things prepared for those that love Him.
 
-*Canon 2. Heirmos:*
+*Canon 2. Irmos:*
 We the faithful perceive thee to be a spiritual furnace, O Theotokos; for as the Supremely Exalted One saved the three youths, so He wholly renewed the world in thy womb: the praised and supremely glorified God of our fathers![^26]
 
 *Troparion:*
@@ -97,7 +97,7 @@ With the crown of Thy kingdom, O Master, and with a radiant purple robe Thou has
 *Theotokion:*
 Unto the Orient from on high[^27] that appeared upon the earth, O most pure one, thou hast been revealed as a splendid and all-radiant door, illumining the world with beams of purity, and continually sending forth beams of miracles unto the faithful.
 
-*Ode 8, Canon 1. Heirmos:*
+*Ode 8, Canon 1. Irmos:*
 From the flame Thou didst pour forth dew for the venerable youths, and by water didst burn the sacrifice of the righteous one; for Thou dost all things, O Christ, only by willing them: Thee do we supremely exalt unto all ages![^28]
 
 *Troparion:*
@@ -118,7 +118,7 @@ O unmercenaries, physicians of incurable passions: heal our incurable passions, 
 *Theotokion [Triadikon]:*
 With the holy angels let us hymn the Father, and the Word, and the Holy Spirit: one Godhead in three Hypostases, one Kingdom, and one Dominion.[^29]
 
-*Canon 2. Heirmos:*
+*Canon 2. Irmos:*
 In the furnace the children of Israel, as in a crucible, shone more brightly than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; sing ye of the Lord, and supremely exalt Him unto all ages![^30]
 
 
@@ -138,7 +138,7 @@ Deliver all from grievous diseases, O Master Christ, by the prayers of the unmer
 *Theotokion:*
 Rejoicing, all we faithful, and being strengthened by grace, who through thy childbirth were delivered, O pure Virgin Mother, unceasingly cry out: Bless the Lord, all ye works of the Lord; sing ye, and supremely exalt Him unto all ages!
 
-*Ode 9, Canon 1. Heirmos:*
+*Ode 9, Canon 1. Irmos:*
 It is not possible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the Word incarnate was revealed unto men, Whom magnifying with the heavenly hosts, we call thee blessed.[^31]
 
 *Troparion:*
@@ -156,7 +156,7 @@ Earth rejoices with the heavenly hosts on your radiant divine feast, O holy ones
 *Theotokion:*
 Having a terrifying childbirth, O all-pure one, I pray thee: in the fearful day of trial deliver me from the dreadful reckoning, and make me a partaker of the standing of the saved, who faithfully sing of thee, O full of God's grace!
 
-*Canon 2. Heirmos:*
+*Canon 2. Irmos:*
 Thee, the radiant candle
 
 === LEAF p15 ===
@@ -290,7 +290,7 @@ O passion-bearers of the Lord, blessed is the earth that was drenched with your 
 *At Matins, both canons of the Octoechos; and of the saints, on 4.*
 *The acrostic whereof is: "By the supplications of Thy multitude of martyrs, cover me."*[^50]
 *By Theophanes. Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 I shall open my mouth, and it will be filled with the Spirit, and I shall utter a word unto the Queen Mother, and I shall be seen radiantly
 
 === LEAF p20 ===
@@ -311,7 +311,7 @@ Having girded yourselves with invincible strength, O holy ones, you took no thou
 *Theotokion:*
 Thou alone, O Bride of God, didst bear in the flesh Him Who sits on the shoulders in the highest; for from all ages thou wast revealed as a worthy receptacle of the Almighty.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Not in wisdom, nor in power, nor in riches do we boast, but in Thee, the hypostatic Wisdom of the Father, O Christ; for there is none holy save Thee, O Lover of mankind![^53]
 
 *Troparion:*

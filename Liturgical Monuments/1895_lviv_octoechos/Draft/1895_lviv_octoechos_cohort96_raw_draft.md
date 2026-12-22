@@ -1,5 +1,5 @@
 === LEAF p951 ===
-*Tone 8. Ode 6. Heirmos:*  
+*Tone 8. Ode 6. Irmos:*  
 A prayer I will pour out unto the Lord, and unto Him will I declare my sorrows; for my soul is filled with evils, and my life has drawn near unto hades; and I pray as Jonah: From corruption, O God, lead me up.
 
 *Troparion 1:*  
@@ -14,7 +14,7 @@ From deceitful love which is toward the flesh, and from him that appeared vile b
 *Theotokion:*  
 As a sweet-briar rose, as a most pure lily, as a fragrant scent from the beautiful valleys of the world, the Creator chose thee, O Maiden, and having dwelt within thy womb and having been born, He filled all things with fragrance.
 
-*Canon to Saint Nicholas. Same Heirmos.*  
+*Canon to Saint Nicholas. Same Irmos.*  
 *Troparion 1:*  
 Thy heart was shown forth as a paradise, O Nicholas, having the Deliverer Christ in its midst as the tree of life; Whom entreat unceasingly: that He make all of us citizens of paradise, who have been enriched by thee as a fervent protector.
 
@@ -30,7 +30,7 @@ A palace of the exalted King and a fiery throne wast thou, O Virgin: higher than
 === LEAF p952 ===
 ...creation magnifies, as the Mother of the Creator.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The Hebrew children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages.
 
 *Troparion 1:*  
@@ -45,7 +45,7 @@ Having appeared as fiery coals, O Apostles, ignited by the fire of the Comforter
 *Theotokion:*  
 Thou wast shown forth as the shadowed mountain unquarried by hand, from which a stone was cut off; therefore, O Sovereign Lady, grant compunction unto my darkened soul, petrified by bitter pleasures.
 
-*Canon to Saint Nicholas. Same Heirmos.*  
+*Canon to Saint Nicholas. Same Irmos.*  
 *Troparion 1:*  
 Thou didst pour forth streams of teachings, drying up the torrents of heresies, richly watering the souls of the faithful, O sacred minister Nicholas; therefore we honor thee.
 
@@ -58,7 +58,7 @@ Having become the primate of the people of Myra, O venerable one, after death th
 *Theotokion:*  
 Thou didst assuage the mortal course, having given birth unto the immortal God: Whom entreat, O Pure One, to mortify the passions of my humble body, and to vouchsafe me life.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Sevenfold the Chaldean tyrant madly kindled the furnace for the godly ones; but seeing them saved by a higher power, he cried aloud unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages.
 
 *Troparion 1:*  
@@ -73,7 +73,7 @@ Have compassion to bring me up by your prayers, who lie in the tomb of dark desp
 *Theotokion:*  
 As radiant in the beauties of virtues wast thou shown forth, O All-Immaculate One: thou didst contain in thy womb the beneficent, all-creative splendor; Whom entreat diligently, O Pure One, to enlighten unto all ages my soul, held fast by the sins of passions and seeking the ancient beauty most splendidly.
 
-*Canon to Saint Nicholas. Heirmos:*  
+*Canon to Saint Nicholas. Irmos:*  
 The God-proclaiming children in the furnace, trampling upon the flame with the fire, sang: Bless the Lord, all ye works of the Lord.
 
 *Troparion 1:*  
@@ -88,7 +88,7 @@ Establish us by thy prayers, who are shaken by demonic temptations and by abusiv
 *Theotokion:*  
 Offer supplication unto the Lord, to have compassion and to save them that flee unto thee in faith, O all-holy Virgin, helper of men.
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Heaven was amazed at this, and the ends of the earth were astonished, that God appeared bodily unto men, and thy womb became more spacious than the heavens. Therefore the ranks of Angels and men magnify thee, O Theotokos.
 
 *Troparion 1:*  
@@ -106,7 +106,7 @@ Having mortified your members which are upon the earth, ye clothed yourselves in
 *Theotokion:*  
 Heal my soul, ailing with grievous passion, as thou art merciful, O thou who didst give birth unto the all-good God; and deliver me ever, O All-Immaculate One, from enemies inciting and assailing me, that being saved I may diligently magnify thee, who hast magnified our race.
 
-*Canon to Saint Nicholas. Heirmos:*  
+*Canon to Saint Nicholas. Irmos:*  
 Truly confessing thee as Theotokos, saved through thee, O pure Virgin, with the bodiless choirs we magnify thee.
 
 *Troparion 1:*  
@@ -215,7 +215,7 @@ The unblemished heifer, beholding the Young Bull willingly nailed upon the Tree,
 
 *On Thursday Evening, at Compline.*  
 *Canon to the Most Holy Theotokos, Tone 8.*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone has been gloriously glorified.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -235,7 +235,7 @@ Save me, O Theotokos, who am perishing in many sins; and from every torment...
 === LEAF p958 ===
 ...and bitter condemnation deliver me.
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 O Lord, Maker of the vault of heaven and Builder of the Church: do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind.
 
 *Troparion 1:*  
@@ -250,7 +250,7 @@ O impassable gate leading unto God, O Maiden: open unto me the gates of repentan
 *Both now... Troparion 4:*  
 Deliver me from the assault of passions, O Sovereign Lady, and now vanquish mine warring enemies; establish me upon the rock of the divine desires, and enlighten my soul, O gate of divine light.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.
 
 *Troparion 1:*  
@@ -265,7 +265,7 @@ O unwedded Sovereign Lady, who didst give birth unto the incarnate Word: enlight
 *Both now... Troparion 4:*  
 Upon thee I have placed all my hope, O Mother-Virgin: preserve my soul, O thou who didst give birth unto God, my Savior.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Why hast Thou cast me away from Thy face, O unwaning Light, and an alien darkness has covered me, the wretched one? But turn me back, and direct my ways unto the light of Thy commandments, I pray.
 
 *Troparion 1:*  
@@ -283,7 +283,7 @@ Cease not delivering me from captivity, and from the soul-corrupting turmoil tha
 *Both now... Troparion 4:*  
 Revive me who am wholly slain by the sting of death through transgression, O All-Immaculate One: who didst conceive Life for the world, the Deliverer and King, and guide me unto the light.
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Cleanse me, O Savior, for many are mine iniquities; and lead me up from the deep of evils, I pray; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation.
 
 *Troparion 1:*  
@@ -304,7 +304,7 @@ Sanctify my mind, and enlighten my heart, O holy Mother of God: and change the e
 "O new wonder! O fearsome mystery!" cried the Ewe-lamb, beholding her Son outstretched upon the Tree of the Cross: "What is this, O immortal Word of God? How art Thou seen dead, and shakest the earth as almighty? But I hymn Thy fearsome and divine condescension."
 
 === LEAF p960 ===
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The Hebrew children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages.
 
 *Troparion 1:*  
@@ -319,7 +319,7 @@ Now unto thee I flee, O Mother of God, bound with the cords of transgressions: t
 *Both now... Troparion 4:*  
 Have compassion and save me, O Virgin, who didst give birth unto the compassionate Word of God; and with the light that is in thee enlighten my soul, and deliver me from the cruel craft of demons.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Sevenfold the Chaldean tyrant madly kindled the furnace for the godly ones; but seeing them saved by a higher power, he cried aloud unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages.
 
 *Troparion 1:*  

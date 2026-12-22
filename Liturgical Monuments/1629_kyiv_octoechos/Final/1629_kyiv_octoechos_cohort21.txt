@@ -17,14 +17,14 @@ O holy and pure Bride of God, thou didst bear the Holy One Who rests among the s
 
 co-unoriginate with the Father, Who through thee sanctifies those who piously glorify Him.
 
-*Another [Canon to the Bodiless Powers]. Same Heirmos:*[^204]
+*Another [Canon to the Bodiless Powers]. Same Irmos:*[^204]
 
 Approaching closely unto the Divine-working Light, and being abundantly filled with the primary-given radiant splendors, the Seraphim shine with primal guidance, and become secondary lights, being deified by the Godhead.
 
 Desiring fervently to praise the angelic brightness, we the faithful, asking the help granted by God through them, with purity of mind and most pure lips, let us also be renewed by their radiance.
 
 *Theotokion:*
-Vouchsafed to behold as in a mirror the supersubstantial Mind, Gabriel brought the greeting "Rejoice" unto thee, O all-hymned Virgin, clearly announcing the conception of the Word and proclaiming His ineffable birth. *Ode 4. Heirmos: A mountain overshadowed [by divine grace]:*
+Vouchsafed to behold as in a mirror the supersubstantial Mind, Gabriel brought the greeting "Rejoice" unto thee, O all-hymned Virgin, clearly announcing the conception of the Word and proclaiming His ineffable birth. *Ode 4. Irmos: A mountain overshadowed [by divine grace]:*
 
 === LEAF p202 ===
 
@@ -44,7 +44,7 @@ of God, deliver from great torments those who whole-souledly call them blessed! 
 
 He Who of old was begotten timelessly of the Father, was born as Son, having a temporal birth from thee, O Virgin, being incarnate, wishing in His tender mercy to take away the ancient warfare from those on earth, He Who is beyond days and years.
 
-*Heirmos, the same:*
+*Irmos, the same:*
 
 The Thrones, fulfilling the primal beauty, and the Cherubim and Seraphim shine closely with divine rays, receiving the God-working sacred hierarchy, as they sing: Glory to Thy power, O Lord!
 
@@ -57,7 +57,7 @@ With threefold sanctities the Seraphim sing the tri-radiant unity of the Godhead
 
 The mystery understood as higher than any created nature, beyond mind, was accomplished on earth through God-initiating formation: actively illumined with splendors, He took up His abode within thy womb, O most pure one!
 
-*Ode 5. Heirmos: Thou Who hast illumined with radiance:*[^206]
+*Ode 5. Irmos: Thou Who hast illumined with radiance:*[^206]
 
 I have fallen into temporal passions, and I fear Thy righteous judgment seat, O righteous Lord; therefore I pray Thee: strengthen me to do good works that justify me!
 
@@ -69,7 +69,7 @@ Partaking of the fire, the holy ones showed their burning love for God; therefor
 
 Strengthened by the hope of things to come, the holy martyrs most patiently endured the tearing apart of their limbs, and with their sinews, unslackened through endurance, they strangled the multifariously crafty one. *Theotokion:*
 
-Eloquent lips cannot declare the ineffable mystery of thy childbearing, O Maiden: for thou bearest Him Who cannot be contained, and holdest in thy arms Him Who upholds all things by His hand. *Heirmos, the same:*
+Eloquent lips cannot declare the ineffable mystery of thy childbearing, O Maiden: for thou bearest Him Who cannot be contained, and holdest in thy arms Him Who upholds all things by His hand. *Irmos, the same:*
 
 Kindled by the fire of divine love, Dominions, Authorities, and Powers, ranks of the second order, with unceasing lips hymn in a God-originate manner the one essence and power.
 
@@ -81,7 +81,7 @@ The archangelic orders are arranged by the Spirit, and together with angels and 
 
 Thou wast adorned more than all angelic comeliness, having conceived the Creator of the angels, the Lord, O His most pure Mother: the all-immaculate one, for the receiving of ensouled flesh by Him Who was incarnate.
 
-*Ode 6. Heirmos: The lowest abyss hath encompassed us:*
+*Ode 6. Irmos: The lowest abyss hath encompassed us:*
 
 Being the Physician, O Christ, heal the passions of my heart, and wash me from all defilement with the streams of Thy mercies, O my Jesus, that I may sing and magnify Thy tender compassion!
 
@@ -93,7 +93,7 @@ Being pelleted with stones, stones truly of great price, the glorious crown-bear
 
 Having tilled the soul with the plow of the faith of suffering, the holy martyrs by the divine Spirit brought forth a hundredfold ear of grain, and were vouchsafed divine nourishment.
 
-Having given birth unto the Fire of the fiery ministers, thou wast revealed, O all-immaculate one, truly surpassing all creation, O most pure Virgin, blessed and favored of God! *Heirmos, the same:*
+Having given birth unto the Fire of the fiery ministers, thou wast revealed, O all-immaculate one, truly surpassing all creation, O most pure Virgin, blessed and favored of God! *Irmos, the same:*
 
 The ranks of the bodiless, O Lord, standing before the throne of Thy glory, O Lover of mankind, honor Thee with unceasing voices; for Thou art their strength and song.
 
@@ -108,7 +108,7 @@ The Word, Who was formerly bodiless,
 
 was incarnate of thee, O most pure one, He Who by His will created all things, and Who brought the bodiless hosts into being from non-existence, as He is almighty.
 
-*Ode 7. Heirmos: Thee, noetic furnace, O Mother of God:*
+*Ode 7. Irmos: Thee, noetic furnace, O Mother of God:*
 
 Of old Daniel tamed the lions, having girded himself with virtues (Daniel 6:16–23); emulate him, O my soul, look ever unto God, and him who always roars like a lion and seeks to seize thee (1 Peter 5:8), render him powerless!
 
@@ -122,7 +122,7 @@ they sing: O God of our fathers, praised and blessed art Thou! *Martyrikon:*
 
 The God-radiant martyrs of the Lord, manifestly kindled with the light of the Trinity, destroyed the darkness of torments and the mist of error, singing: O God of our fathers, praised and blessed art Thou! *Theotokion:*
 
-The laws of nature are renewed in thee, O all-immaculate one, for beyond bodily laws thou didst bear the Lawgiver, Christ, Who ordains deliverance for all who cry: O God of our fathers, praised and blessed art Thou! *Heirmos, the same:*
+The laws of nature are renewed in thee, O all-immaculate one, for beyond bodily laws thou didst bear the Lawgiver, Christ, Who ordains deliverance for all who cry: O God of our fathers, praised and blessed art Thou! *Irmos, the same:*
 
 Being unoriginate Light, O Master, having shone forth from the Light of the Father, Thou didst establish the angelic hosts as lights, mirrors receiving the flashings of the unwaning radiance, singing: O God of our fathers, praised and blessed art Thou!
 
@@ -138,7 +138,7 @@ Tongue and mind cannot declare Thy wonders, O Master, and the comeliness of Thy 
 
 From thee, O pure one, was the Son incarnate, Who formerly was without mother from the Father, and for our sake was born after our manner without father; Whom the ranks of the bodiless now serve, as the God praised by our fathers and exceedingly glorified.
 
-*Ode 8. Heirmos: In the furnace [the children of Israel]:*[^209]
+*Ode 8. Irmos: In the furnace [the children of Israel]:*[^209]
 
 O my compassionate Redeemer, Christ, deliver me now from the sinful mist that holds me fast and from evil pleasures, as I cry: Bless the Lord, all ye works of the Lord, sing and exalt Him above all unto ages!
 
@@ -156,7 +156,7 @@ Sacred voices from afar proclaimed thee, O most pure one, that thou shouldest be
 
 **[Left Page — Fol. 204v]**
 
-Him above all unto ages! *Another [Canon]. Same Heirmos:*
+Him above all unto ages! *Another [Canon]. Same Irmos:*
 
 The angelic hosts, illumined and closely shining with the rays of the tri-personal Beauty, we the faithful emulating them sing: Sing the Lord, all ye works of the Lord, and exalt Him above all unto ages!
 
@@ -170,7 +170,7 @@ Beyond word, Him Who was begotten of the Father before
 
 the ages, thou didst bear ineffably incarnate unto us, O all-immaculate Virgin, unto Whom we cry: Sing the Lord, all ye works of the Lord, and exalt Him above all unto ages!
 
-*Ode 9. Heirmos: Pure image [of thy pure childbearing]:*[^210]
+*Ode 9. Irmos: Pure image [of thy pure childbearing]:*[^210]
 
 As the Canaanite woman I cry unto Thee: Have mercy on me, O Word (Matthew 15:22)! For I have a soul that suffers distress from demonic assaults, and foolishly does unfitting things, and feels not Thy divine fear, O Long-suffering One!
 
@@ -186,7 +186,7 @@ kingdom, enjoying divine calm. *Martyrikon:*
 
 Having become radiant, O holy martyrs, ye were vouchsafed the Light that knows no evening, and ye dwell in the church of the firstborn (Hebrews 12:23), and rejoice with the angelic choirs; with them pray the Giver of life for us! *Theotokion:*
 
-Thou bearest Him Who upholds all things, and sucklest Him Who gives food unto all; great and fearful beyond mind is thy mystery, O ark of venerable sanctification, Virgin Mother of God: therefore in faith we call thee blessed! *Another Heirmos, the same:*
+Thou bearest Him Who upholds all things, and sucklest Him Who gives food unto all; great and fearful beyond mind is thy mystery, O ark of venerable sanctification, Virgin Mother of God: therefore in faith we call thee blessed! *Another Irmos, the same:*
 
 Thou didst constitute the bodiless minds as partakers of ineffable glory, O Savior; and now for their sake preserve Thy people who flee unto Thee in faith and love, that we may unceasingly magnify Thee, O Master!
 

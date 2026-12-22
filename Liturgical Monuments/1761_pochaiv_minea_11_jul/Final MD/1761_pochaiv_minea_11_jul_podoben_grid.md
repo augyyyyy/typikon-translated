@@ -186,7 +186,7 @@
 | 118 | `p157` (p157) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "*Sticheron 1:* A mighty weapon hast Thou given unto our..." |
 | 119 | `p158` (p158) | T8 | MONTH OF JULY — *Hymnographic Propers* | *Ѽ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "*Sticheron 1:* Athenogenes the glorious, clad in the radiant garment..." |
 | 120 | `p159` (p159) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Having first pre-cleansed thy soul by abstinence, and secondly by..." |
-| 121 | `p161` (p161) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "*Ode 7. Heirmos:* The Chaldean furnace, kindled with fire, was..." |
+| 121 | `p161` (p161) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "*Ode 7. Irmos:* The Chaldean furnace, kindled with fire, was..." |
 | 122 | `p162` (p162) | T6 | MONTH OF JULY — *Hymnographic Propers* | *Ѿча́ѧнныѧ* | **Having laid aside all earthly hope** | "*Sticheron 1:* Out of the womb wast Thou born before..." |
 | 123 | `p167` (p167) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Most radiant luminaries of Christ's truth did ye appear unto..." |
 | 124 | `p170` (p170) | T8 | MONTH OF JULY — *Hymnographic Propers* | *Ꙗ҆́кѡ нача́тки* | **As first-fruits of nature** | "The preaching of the apostles and the dogmas of the..." |

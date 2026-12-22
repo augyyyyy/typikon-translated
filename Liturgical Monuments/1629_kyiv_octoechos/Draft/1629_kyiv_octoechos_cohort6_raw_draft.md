@@ -123,7 +123,7 @@ We hymn thee as the mediatress of the salvation of our race, O Virgin Mother of 
 
 *Ode 1:*
 
-*Heirmos: He Who gathered the waters...*
+*Irmos: He Who gathered the waters...*
 
 O incomprehensible, sole sovereign Godhead, and one Trinitarian source of Divinity: make me worthy of Thy thrice-radiant light, that with angelic lips I may ceaselessly sing unto Thee, the thrice-holy Power.
 
@@ -142,7 +142,7 @@ Having assumed human substance as Lover of mankind by nature, O Divine Word, Tho
 
 *Ode 3:*
 
-*Heirmos: He Who from non-being...*
+*Irmos: He Who from non-being...*
 
 Commanding of old that water be poured three times upon the wood, Elijah figuratively proclaimed the Trinitarian hypostasis of the sole Divine Sovereignty.
 
@@ -176,7 +176,7 @@ I am wholly changed through mine intemperance and senseless lack of fear; insens
 
 *Ode 4:*
 
-*Heirmos: Thou hast placed toward us...*
+*Irmos: Thou hast placed toward us...*
 
 A two-fold branch from the Father, as from a root, sprang forth the Son and the upright Spirit: co-natural shoots, planted by God, and co-unoriginate flowers; so that there are three luminaries of the Godhead.[^59]
 
@@ -194,7 +194,7 @@ Thou hast inflamed us with love for Thee, O most merciful Word of God, Who for o
 
 *Ode 5:*
 
-*Heirmos: As Isaiah saw...*
+*Irmos: As Isaiah saw...*
 
 As Isaiah figuratively beheld God, the one Sovereign Lord, glorified in three Persons with most pure voices, a Seraph was sent straightway to proclaim the thrice-radiant Essence and the thrice-personal Unity.
 
@@ -211,7 +211,7 @@ we hymn thee with love and bless thee; for from thee Christ was born in dual sub
 
 *Ode 6:*
 
-*Heirmos: The lowest abyss...*
+*Irmos: The lowest abyss...*
 
 Abraham, being a sojourner, was accounted worthy figuratively to receive the supra-essential Lord in three Persons, under human appearances.[^60]
 
@@ -240,7 +240,7 @@ Grant me sighing, O Virgin, as to the publican, and tears as to the harlot; that
 
 *Ode 7:*
 
-*Heirmos: As of old the pious youths...*
+*Irmos: As of old the pious youths...*
 
 Show me forth, O Master, as a temple of Thy Godhead, of Thy thrice-radiant light, having been darkened by grievous sin and passions;
 
@@ -257,7 +257,7 @@ The Creator of all appeared on earth, having become man in divine manner from th
 
 *Ode 8:*
 
-*Heirmos: In the unstable fire...*
+*Irmos: In the unstable fire...*
 
 The Son and the Spirit, existing co-unoriginate with the unoriginate Father as from a root, like an offshoot of the supra-essential Divinity, have shown forth the one glory and power of the Trinity, which all of us, the faithful, hymn unto the ages.
 
@@ -276,7 +276,7 @@ Beholding thy childbearing from afar, the prophetic proclamations praised it, O 
 
 *Ode 9:*
 
-*Heirmos: A new and divinely-befitting wonder...*
+*Irmos: A new and divinely-befitting wonder...*
 
 Desiring to behold the thrice-radiant glory, the God-beholding ranks of the bodiless hosts manifestly desire to ascend on high with immaterial wings; yet they stand in deep awe before the unapproachable Light, and ceaselessly sing a hymn; and in unison with them, we glorify Thee, O single Trinity!
 

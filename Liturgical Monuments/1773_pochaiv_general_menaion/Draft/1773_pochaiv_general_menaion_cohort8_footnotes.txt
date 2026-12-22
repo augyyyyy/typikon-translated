@@ -20,19 +20,19 @@
 [^382]: Matins Gospel lection: Mark pericope 37 (Mark 8:34–9:1).
 [^383]: Sticheron Idiomelon after Psalm 50, Tone 6.
 [^384]: Matins Canon rubric for a Venerable-Martyr: Canon of the Theotokos on 4, and Canon of the Venerable-Martyr on 8.
-[^385]: Tone 6, Ode 1 Heirmos: *Ꙗ҆́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ І҆и҃ль* (*Iako po sukhu pesheshestvovav Izrail* / *Hōs en ēpeirō pezeusas*).
-[^386]: Tone 6, Ode 3 Heirmos: *Нѣ́сть ст҃ъ, ꙗ҆́коже ты̀ Гдⷭ҇и Бж҃е мо́й* (*Nѣst sviat, iako zhe Ty Gospodi Bozhe moy* / *Ouk estin hagios hōs sy Kyrie*).
+[^385]: Tone 6, Ode 1 Irmos: *Ꙗ҆́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ І҆и҃ль* (*Iako po sukhu pesheshestvovav Izrail* / *Hōs en ēpeirō pezeusas*).
+[^386]: Tone 6, Ode 3 Irmos: *Нѣ́сть ст҃ъ, ꙗ҆́коже ты̀ Гдⷭ҇и Бж҃е мо́й* (*Nѣst sviat, iako zhe Ty Gospodi Bozhe moy* / *Ouk estin hagios hōs sy Kyrie*).
 [^387]: Melodic model witness: Slavonic *Оу҆диви́ся І҆ѡ́сифъ* (*Udivisia Iosif*), Tone 4; Greek: Κατεπλάγη Ἰωσήφ (*Kateplagē Iōsēph*).
 [^388]: Tone 4 Sessional Theotokion matching the automelon *Оу҆диви́ся І҆ѡ́сифъ*.
-[^389]: Tone 6, Ode 4 Heirmos: *Хрⷭ҇то́съ моѧ̀ си́ла Бг҃ъ и҆ Гдⷭ҇ь* (*Khristos moia sila Bog i Gospod* / *Christos mou dynamis Theos kai Kyrios*).
-[^390]: Tone 6, Ode 5 Heirmos: *Бж҃їимъ свѣ́томъ твои́мъ бл҃же* (*Bozhïim svѣtom tvoim blazhe* / *Tō theïō pheggei sou agathe*).
-[^391]: Tone 6, Ode 6 Heirmos: *Жите́йское мо́ре* (*Zhitieyskoe more* / *Tēn tou biou thalassan*).
+[^389]: Tone 6, Ode 4 Irmos: *Хрⷭ҇то́съ моѧ̀ си́ла Бг҃ъ и҆ Гдⷭ҇ь* (*Khristos moia sila Bog i Gospod* / *Christos mou dynamis Theos kai Kyrios*).
+[^390]: Tone 6, Ode 5 Irmos: *Бж҃їимъ свѣ́томъ твои́мъ бл҃же* (*Bozhïim svѣtom tvoim blazhe* / *Tō theïō pheggei sou agathe*).
+[^391]: Tone 6, Ode 6 Irmos: *Жите́йское мо́ре* (*Zhitieyskoe more* / *Tēn tou biou thalassan*).
 [^392]: Rubric deferring to the proper Kontakion in the Typikon/Ustav.
 [^393]: General Common Kontakion for a Single Venerable-Martyr, Tone 2: *Ꙗ҆́кѡ по́стника бл҃гоче́стна* (*Iako postnika blagochestna*).
 [^394]: Melodic model witness: Slavonic *Тве́рдыѧ* (*Tverdyia*), Tone 2; Greek: Τοὺς ἀσφαλεῖς (*Tous asphaleis*).
-[^395]: Tone 6, Ode 7 Heirmos: *Росода́тельнꙋ ᲂу҆́бѡ пе́щь содѣ́ла а҆́гг҃лъ* (*Rosodatelnu ubo peshch sodѣla angel* / *Drosobolon men tēn kaminon eirgasato*).
-[^396]: Tone 6, Ode 8 Heirmos: *И҆з̾ пла́мене прпⷣбнымъ ро́сꙋ и҆сточи́лъ є҆сѝ* (*Iz plamene prepodobnym rosu istochil esi* / *Ek phlogos tois hosiois droson epēgasas*).
-[^397]: Tone 6, Ode 9 Heirmos: *Бг҃а человѣ́кѡмъ невозмо́жно ви́дѣти* (*Boga chelovѣkom nevozmozhno vidѣti* / *Theon anthrōpois idein adynaton*).
+[^395]: Tone 6, Ode 7 Irmos: *Росода́тельнꙋ ᲂу҆́бѡ пе́щь содѣ́ла а҆́гг҃лъ* (*Rosodatelnu ubo peshch sodѣla angel* / *Drosobolon men tēn kaminon eirgasato*).
+[^396]: Tone 6, Ode 8 Irmos: *И҆з̾ пла́мене прпⷣбнымъ ро́сꙋ и҆сточи́лъ є҆сѝ* (*Iz plamene prepodobnym rosu istochil esi* / *Ek phlogos tois hosiois droson epēgasas*).
+[^397]: Tone 6, Ode 9 Irmos: *Бг҃а человѣ́кѡмъ невозмо́жно ви́дѣти* (*Boga chelovѣkom nevozmozhno vidѣti* / *Theon anthrōpois idein adynaton*).
 [^398]: Melodic model witness: Slavonic *Жены̀ ᲂу҆слы́шите* (*Zheny uslyshite*), Tone 2; Greek: Γυναῖκες ἀκουτίσθητε (*Gynaikes akoutisthēte*).
 [^399]: Liturgy Prokeimenon for Venerable-Martyrs: Psalm 149:5 (LXX), with Verse from Psalm 149:1 (LXX).
 [^400]: Epistle lection: 2 Timothy pericope 291 (2 Timothy 2:1–10). Alleluia Verse: Psalm 111:1, 111:2 (LXX).
@@ -50,5 +50,5 @@
 [^412]: Matins Gospel lection: Matthew pericope 38 (Matthew 10:32–33, 37–38; 19:27–30).
 [^413]: Sticheron Idiomelon after Psalm 50, Tone 4.
 [^414]: Matins Canon rubric for Multiple Venerable-Martyrs: Canon of the Theotokos on 4, and Canon of the Venerable-Martyrs on 8.
-[^415]: Tone 4, Ode 1 Heirmos: *Мо́рѧ чермнꙋ́ю пꙋчи́нꙋ* (*Moria chermnuiu puchinu* / *Thalassēs to erythraion pelagos*).
-[^416]: Tone 4, Ode 3 Heirmos: *Не мꙋ́дростїю и҆ си́лою* (*Ne mudrostïiu i siloiu* / *Ouk en sophia kai dynamei*).
+[^415]: Tone 4, Ode 1 Irmos: *Мо́рѧ чермнꙋ́ю пꙋчи́нꙋ* (*Moria chermnuiu puchinu* / *Thalassēs to erythraion pelagos*).
+[^416]: Tone 4, Ode 3 Irmos: *Не мꙋ́дростїю и҆ си́лою* (*Ne mudrostïiu i siloiu* / *Ouk en sophia kai dynamei*).

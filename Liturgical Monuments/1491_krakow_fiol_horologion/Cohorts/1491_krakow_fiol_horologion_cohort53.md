@@ -4,8 +4,8 @@
 *On Friday in the evening [Eve of the Apodosis of Pentecost]:*[^835] *Stichera of the feast, Tone 1:* "Pentecost [let us celebrate]...", *on 6; Glory, Both now, Tone 8:* "Come, ye peoples [let us worship the three-hypostatic Godhead]..."; *at the Aposticha: of the feast:* "And understanding [the power of the cross]...", *Glory, Both now, Tone 8:* "Of old the tongues [were confounded]..."; *Troparion of the feast; and during the day at Compline: [the office of the day].*
 
 *On Saturday [Apodosis / Apodosis of Holy Pentecost]:*[^836]
-*At Matins: Troparion of the feast, thrice; the customary stichology [Kathismata]; Sessional hymns of the feast; Canons two: of the feast one, with the heirmos on 6; Katavasia:* "Covered by the divine darkness..." [Ode 1, Canon 2];[^837] *after Ode 3: Sessional hymn of the feast; and after Ode 6: Kontakion and Ikos.* "More honorable than the Cherubim" *is not stichologized;*[^838] *Exapostilarion of the feast. At the Praises: on 4:* "A marvel today..."; *Glory, Both now, Tone 6:* "O Heavenly King..."; *Great Doxology; Troparion of the feast.*
-*At the Liturgy: From the Canons, both 9th Odes, with the heirmos on 8. At the Entrance:* "Be Thou exalted, Lord, in Thine own strength: we will sing and praise Thy power!" [Ps. 20:14].[^839] *Troparion of the feast; Glory, Both now, Kontakion; Trisagion; Prokeimenon, Alleluia, and Communion verse of the feast.*
+*At Matins: Troparion of the feast, thrice; the customary stichology [Kathismata]; Sessional hymns of the feast; Canons two: of the feast one, with the irmos on 6; Katavasia:* "Covered by the divine darkness..." [Ode 1, Canon 2];[^837] *after Ode 3: Sessional hymn of the feast; and after Ode 6: Kontakion and Ikos.* "More honorable than the Cherubim" *is not stichologized;*[^838] *Exapostilarion of the feast. At the Praises: on 4:* "A marvel today..."; *Glory, Both now, Tone 6:* "O Heavenly King..."; *Great Doxology; Troparion of the feast.*
+*At the Liturgy: From the Canons, both 9th Odes, with the irmos on 8. At the Entrance:* "Be Thou exalted, Lord, in Thine own strength: we will sing and praise Thy power!" [Ps. 20:14].[^839] *Troparion of the feast; Glory, Both now, Kontakion; Trisagion; Prokeimenon, Alleluia, and Communion verse of the feast.*
 
 === LEAF p522 ===
 *The Epistle and Gospel of the day only.*
@@ -22,7 +22,7 @@ Thy Martyrs throughout the whole world, as with purple and fine linen, adorned T
 *At Matins: Resurrectional Troparion twice; Glory, of the Saints; Both now, Theotokion 1 of Tone 4.*
 
 === LEAF p523 ===
-*Customary Kathismata; Sessional hymns; Matins Gospel 1 [Matt. 28:16–20]; for from hence the Matins Gospels begin in order.*[^845] *Canons: Resurrectional with the heirmos on 4; and of the Theotokos on 2; and of the Saints on 6. After Ode 3: Sessional hymn of the Saints; after Ode 6: Kontakion, Tone 8:*
+*Customary Kathismata; Sessional hymns; Matins Gospel 1 [Matt. 28:16–20]; for from hence the Matins Gospels begin in order.*[^845] *Canons: Resurrectional with the irmos on 4; and of the Theotokos on 2; and of the Saints on 6. After Ode 3: Sessional hymn of the Saints; after Ode 6: Kontakion, Tone 8:*
 
 *Kontakion of All Saints, Tone 8:*
 As the first-fruits of nature unto the Creator of creation, the universe offers unto Thee, O Lord, the God-bearing martyrs; by their supplications preserve Thy Church and Thy city in profound peace through the Theotokos, O Thou Who alone art greatly merciful![^846]
@@ -46,7 +46,7 @@ As the first-fruits of nature unto the Creator of creation, the universe offers 
 
 === LEAF p525 ===
 *...do in their own days according to their custom; but we, as on a fasting day: Even if among the Greeks on Monday, on Wednesday, and on Friday they eat twice a day,*[^853] *this rather the superior discerns and alters. When "God is the Lord" is on Wednesday, it is chanted in the evening, and on Monday likewise; thus also a feast day, likewise when "Alleluia" is in the daytime, by eating twice it is altered into a fasting day; thus every day is intertwined according to the order.*
-*On Monday at Matins after the commemoration of All Saints:*[^854] *Customary Kathismata two, and Sessional hymns in the Octoechos; Canons 3: in the Octoechos 2, and the third of the day; counting also the heirmoi, hold 12 troparia, besides Glory and Both now; the rest customary according to the complete order.*
+*On Monday at Matins after the commemoration of All Saints:*[^854] *Customary Kathismata two, and Sessional hymns in the Octoechos; Canons 3: in the Octoechos 2, and the third of the day; counting also the irmoi, hold 12 troparia, besides Glory and Both now; the rest customary according to the complete order.*
 *The Hours, when "Alleluia" is [chanted], are chanted thus:*[^855] *At the end of the 2nd hour, having gathered in the narthex, we chant the 3rd Hour: 3 Psalms; at "Glory": 3 prostrations; then:* "O Lord, Who didst send down Thy Most Holy Spirit at the third hour upon Thine Apostles, take Him not from us, O Good One, but renew Him within us who pray unto Thee", *recited simply without singing, with its verses; Glory, Both now:* "Blessed is the Lord God..."; *and Trisagion; and the customary troparia, and the prayer, and 15 prostrations.*
 
 === LEAF p526 ===

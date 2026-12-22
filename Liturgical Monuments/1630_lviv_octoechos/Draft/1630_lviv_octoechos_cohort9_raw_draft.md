@@ -17,7 +17,7 @@
 *ON TUESDAY AT MATINS*
 *PENITENTIAL CANON TO OUR LORD JESUS CHRIST*
 *A Composition of Joseph.*
-*Ode 1, Tone 3. The Heirmos:*[^105]
+*Ode 1, Tone 3. The Irmos:*[^105]
 *"Marvelous in glory, Who workest wonders, art Thou, O God, Who didst dry up the abyss, and drown the chariots, and save the people who sing unto Thee as unto our Deliverer and God."*
 "Within thyself before the end, believe, that we may weep over earthly things; when we shall kindle our deeds like bright candles, so that we may attain the divine bridal chamber yonder."
 "Thou didst show forth salvation of old unto Manasseh and unto all souls, when he cried out from the midst of bonds, bound unto Thee, the only Good One; emulate him, O soul, and thou shalt be saved."
@@ -29,7 +29,7 @@
 "Carrying Christ, the Manna of immortality, O spiritual Vessel: deliver me from the bitterness of soul-destroying passions, O Virgin fed from on high, that with faith I may piously glorify thee."
 
 *CANON TO THE HOLY FORERUNNER JOHN*
-*Tone 3. The Heirmos:*[^106]
+*Tone 3. The Irmos:*[^106]
 *"He Who of old by His divine nod gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, Who is exceedingly glorified; unto Him alone let us sing, for He hath been glorified."*
 "Grant me to bud forth divine fruits of virtues, praying unto the Baptist, loosing the barrenness of my sin, and driving away the gloom from my mind, O Forerunner of the Lord."
 
@@ -41,7 +41,7 @@
 "With the Archangels and Angels, O Virgin, and with all the Saints, pray the Lord Who was begotten of thee for us, we pray thee who entreat thee, who confess thee in truth to be the Theotokos, that we may be delivered from afflictions."
 
 *PENITENTIAL CANON*
-*Ode 3. The Heirmos:*[^107]
+*Ode 3. The Irmos:*[^107]
 *"O barren and childless soul, acquire blessed fruit, and becoming joyful in children, cry aloud: 'I have been established by Thee, O God; there is none holy, and there is none righteous beside Thee, O Lord!' "*
 "I have foolishly rejected the law of God, and I am to be condemned; and what shall I do? I know not. O most righteous Judge, have compassion and save me in Thy tender-heartedness."
 "Being the Orient unto the orients, O Lover of mankind: shine upon me, I pray Thee, the light of righteousness, delivering me from the darkening of passions and from the darkness of my sins, O Most Merciful One."
@@ -55,7 +55,7 @@
 "O all-pure Mother, unto us who repent and flee unto Christ, and desire to receive remission of transgressions: make Him merciful unto all, O Lady of all."
 
 *CANON TO THE FORERUNNER*
-*Ode 3. The Heirmos:*
+*Ode 3. The Irmos:*
 *"O Most High Ruler of all, Who from non-existence didst bring all things by the Word, which are built and perfected by the Spirit: establish me in Thy love."*
 "Having become the voice unto the Word, O Baptist, direct the voices of those who honor thee straightway unto Him, and grant us the remission of transgressions by thine intercession."
 "I have sinned against Thee, and committed iniquity, and grievously transgressed, O Savior, and defiled my soul; therefore I pray Thee: for the sake of the Baptist of all, have compassion on me."
@@ -68,7 +68,7 @@
 **[Left Page — Folio 81v]**
 **Column A**
 *PENITENTIAL CANON*
-*Ode 4. The Heirmos:*[^108]
+*Ode 4. The Irmos:*[^108]
 *"Habakkuk foresaw the overshadowed mountain, even thy pure womb, O pure one; therefore he cried: 'God shall come from the south, and the Holy One from the thick and shadowy mountain!' "*
 "O Christ Who of old didst pour forth water from the rock for the disobedient and murmuring people, a healing of thirst: pour forth from my dry soul, O God, a drop of compunction that cleanses me."
 "O Physician of the sick: heal the passions of my heart by the nod of Thy tender compassion; applying to it, O Savior, the plaster of repentance, as Thou art good in divine power, that with faith I may glorify Thee."
@@ -80,7 +80,7 @@
 "O Maiden of many names, rejoice, who didst bear for us God the Word, delivering me from the irrationality of improper deeds. Rejoice, light Cloud, that scatterest the clouds of my despondency."
 
 *CANON TO THE FORERUNNER*
-*Ode 4. The Heirmos:*
+*Ode 4. The Irmos:*
 *"Thou hast placed toward us steadfast love, O Lord..."*
 "O holy Prophet and Baptist of the Lord, I pray thee, voice of the Word, the Savior Who appeared in the flesh: deliver me from irrational deeds, who honor thee with words, and bless thee with faith as is due."
 
@@ -91,7 +91,7 @@
 "Mother of God, chariot higher than the Cherubim, with the bodiless ministers and with all the Saints, pray Christ Whom thou didst bear, O all-immaculate one, to save me who am condemned."
 
 *PENITENTIAL CANON*
-*Ode 5. The Heirmos:*
+*Ode 5. The Irmos:*
 *"Rising early, we hymn Thee, O Word, Only-begotten Son of God; grant us Thy peace, and have mercy on us who hymn Thee and faithfully bow down before Thee."*
 "Sprinkling me with the hyssop of repentance, cleanse me from the defilements of passions, that I may appear pure before Thee when Thou, O Jesus, shalt come to judge all things with Thy righteous judgment."
 "The wounds of my most wretched soul have festered, O Savior; O Physician of the sick and Giver of good things, having healed me, save me for the sake of Thy great mercy."
@@ -106,7 +106,7 @@
 "By thy childbearing, O Maiden, thou hast abolished the ancestral curse, and poured forth for us rivers of blessing, who bless thee and glorify thee with faith."
 
 *CANON TO THE FORERUNNER*
-*Ode 5. The Heirmos:*
+*Ode 5. The Irmos:*
 *"The Invisible One appeared upon earth..."*
 "Upon earth as an Angel, O blessed one, didst thou live in the flesh; therefore I pray thee: free my soul from carnal mindsets."
 "Having fallen into the depth of sin, and defiled my soul with pleasures, and being in distress: O holy Prophet and Forerunner of the Lord, save me who flee unto thee."
@@ -115,7 +115,7 @@
 "Having conceived without seed by the divine command of the Word, O one full of the joy of God: comforting me, free me from sins."
 
 *PENITENTIAL CANON*
-*Ode 6. The Heirmos:*
+*Ode 6. The Irmos:*
 *"The depth of passions hath risen up against me, and the tempest of contrary winds; but anticipate and save me, O Savior, and deliver me from corruption, as Thou didst save the Prophet from the beast."*
 "I have been wounded by the weapon of sin, and I lie wholly disabled; O Christ God, Who wast once wounded with a lance for my sake: heal me by Thy tender mercy."
 "I groan, and abide in evils, yet even then I bring no tears, suffering from insensibility; O Word of God, have compassion on me and save me by Thy good judgments."
@@ -129,7 +129,7 @@
 "O Gate of those saved by faith, Door through which alone the Incarnate One passed: open unto us the doors of righteousness, who faithfully sing of thee."
 
 *CANON TO THE FORERUNNER*
-*Ode 6. The Heirmos:*[^109]
+*Ode 6. The Irmos:*[^109]
 *"The lowest depth of sins hath surrounded me, and my spirit fails; but stretching out Thy high arm, O Master, save me, O Helmsman, as Thou didst Peter."*
 "Having baptized Him with waters who bowed beneath thy hand, the stream of delight: pray Him, O wise one, to send down unto me the water of compunction, who have sinned much."
 "The abyss of tender mercy didst thou wash in the river, O Forerunner, even Jesus the Lover of mankind, Who covers the heavens on high with waters; pray Him to pour forth remission for me."
@@ -138,7 +138,7 @@
 "O all-pure one, who gavest thy flesh on loan unto the Creator: with the heavenly hosts, and with all the Prophets, Apostles, and Martyrs, pray Him to have compassion on thy servants."
 
 *PENITENTIAL CANON*
-*Ode 7. The Heirmos:*[^110]
+*Ode 7. The Irmos:*[^110]
 *"Having cooled the flame of the furnace, and saved the children unburnt: blessed art Thou unto ages, O Lord God of our fathers."*
 
 === LEAF p83 ===
@@ -155,7 +155,7 @@
 "Having given birth to the Creator of all, Who holds back the gloom of ignorance: deliver me from sin, O Theotokos, pure ever-Virgin."
 
 *CANON TO THE FORERUNNER*
-*Ode 7. The Heirmos:*
+*Ode 7. The Irmos:*
 *"The three children in Babylon..."*
 "As a luminary of the Light, illuminate my spirit darkened by slothfulness and blinded; directing me unto the path of repentance, O Baptist and Forerunner of Christ."
 "Pondering the hour of judgment, I am wholly terrified, being conscious of a multitude of countless deeds; O Forerunner of the Lord who standest before Him: deliver me from the fire that lies before me."
@@ -165,7 +165,7 @@
 
 **Column B**
 *PENITENTIAL CANON*
-*Ode 8. The Heirmos:*
+*Ode 8. The Irmos:*
 *"God Who is unceasingly glorified by the Angels, the heaven of heavens, the earth and mountains, hills and the depth, and all the race of mankind: with hymns bless Him as Creator and Deliverer."*
 "Having not Thy fear dwelling in my heart, I, foolish one, have fulfilled all carnal pleasure, and I tremble before Thy judgment, O Christ the King: condemn me not now who repent."
 "Vouchsafe me, O Most Merciful One, to pass over unto the spiritual land, wherein the meek do dwell, washing me by repentance from earthly sin, O Thou Who for this cause wast born of the Virgin upon earth."
@@ -177,7 +177,7 @@
 "The Lord, beautiful in beauty, having desired the beauty of thy loveliness, took up His abode in thy womb, O all-immaculate one, and enlightened human nature with beauties, even with gifts beyond the mind."
 
 *CANON TO THE FORERUNNER*
-*Ode 8. The Heirmos:*
+*Ode 8. The Irmos:*
 *"In the unsteady fire..."*
 "Thou didst preach the Lamb of God, Who takes away the sins of men, O John, divine Forerunner; pray Him that the time of my sins may be loosed, and that I may be counted worthy of the portion of those who are saved."
 
@@ -189,7 +189,7 @@
 "As the Mother of God, pray with the holy Angels, Prophets, Apostles, and Martyrs, to deliver those who confess thee to be God's Mother from afflictions and sorrows, and from the torments of the age to come."
 
 *PENITENTIAL CANON*
-*Ode 9. The Heirmos:*[^111]
+*Ode 9. The Irmos:*[^111]
 *"Blessed is the Lord God of Israel, Who hath raised up an horn of salvation for us in the house of David His servant, through the tender mercy of His loving-kindness, whereby the dayspring from on high hath visited us, and hath guided us into the way of peace."*
 "Behold, now is the acceptable time, and the day of purification; desire henceforth to turn back, O my soul, and reap intelligent fruits, lest the dread scythe of death find thee unfruitful, and cut thee down like the ancient fig tree, and send thee unto the fire yonder."
 "As once the rich man, making merry in luxury, had no great compassion toward his neighbor, and feared not the unquenchable fire: therefore, O Master, soften the stony hardness of my soul, that at least at the end I, the darkened one, may be enlightened by tender mercy."
@@ -203,7 +203,7 @@
 "The Prophets foresaw thee as a light-bearing cloud, from which the great Sun appeared unto us, Christ God, and enlightened those who were formerly darkened; Him do thou pray, O good one, to drive away the clouds of my passions, and to enlighten me with divine light."
 
 *CANON TO THE FORERUNNER*
-*Ode 9. The Heirmos:*
+*Ode 9. The Irmos:*
 *"In the shadow of the law and the Scripture..."*
 "Looking into the shadow of the law, I beheld the radiance of divine grace from afar, wisely enlightening the ends of the earth and driving away the darkness of ignorance, O Forerunner; therefore we honor thee."
 "As a Martyr of Christ, as the divine Baptist, as the luminary of repentance, and as the dawn of piety, mediator of the Old and New: vouchsafe my humble soul, which hath walked in malice, to partake of divine understanding."
@@ -297,7 +297,7 @@
 
 *CANON OF THE PRECIOUS AND LIFE-GIVING CROSS*
 *A Composition of Joseph.*
-*Ode 1, Tone 3. The Heirmos:*[^116]
+*Ode 1, Tone 3. The Irmos:*[^116]
 *"He Who of old by His divine nod gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, Who is exceedingly glorified; unto Him alone let us sing, for He hath been glorified."*
 "The painful passions hast Thou quenched, O Word, through the sufferings of Thy precious flesh, and saved men from the adversary who of old was slain, who piously bow down before Thine incomprehensible dispensation."
 "The enemy who by deceit told man to transgress the commandment, bound him with unbreakable bonds, O Lord, in which, being incarnate by Thy will, Thou wast bound, loosing our transgressions, O Lover of mankind."
@@ -311,7 +311,7 @@
 "Thou wast shown to be higher than the heavenly ranks, having given birth upon earth unto God the Word, O all-pure one, Who by His sufferings and precious Cross raised us up unto the heavens, for the sake of His goodness."
 
 *CANON TO THE MOST HOLY THEOTOKOS*
-*Tone 3. The Heirmos is the same:*[^117]
+*Tone 3. The Irmos is the same:*[^117]
 "Grant tears abundantly like rains unto the furrows of my soul, O Virgin, and vouchsafe me, O Lady, to bring forth saving fruit; and fill my heart with joy, that I may glorify thee."
 "For the sake of the mercy of thy compassions, O Lady of all: have mercy on my passionate soul, and deliver me from eternal fire and from the invasion of the age, O Theotokos, who now flee beneath thy shelter."
 "As an undefiled temple of Christ, my heart having been defiled with improper passions: I pray thee, O all-pure one, cleanse it by thy prayers, and enrich it with deeds of a pure life, O one full of the joy of God."
@@ -322,7 +322,7 @@
 **[Left Page — Folio 85v]**
 **Column A**
 *CANON OF THE CROSS*
-*Ode 3. The Heirmos:*
+*Ode 3. The Irmos:*
 *"O Most High Ruler of all, Who from non-existence didst bring all things by the Word, which are built and perfected by the Spirit: establish me in Thy love."*
 "Unto Thee Who by nature of the Godhead art passionless, but becamest passionate in the flesh for the sake of goodness, the Hebrew assembly brought death upon the tree, unto Thee Who art immortal."
 "Suspended by Thy command upon the earth, O Word: Thou wast voluntarily hung upon the Tree, raising me up unto the heavens who fell with them in glory."
@@ -334,7 +334,7 @@
 "Beholding Christ lifted up upon the Cross, she who knew not wedlock cried weeping: 'The Sun of glory hath set from mine eyes, Who enlightens those in darkness!' "
 
 *CANON TO THE THEOTOKOS*
-*Ode 3. The Heirmos is the same:*
+*Ode 3. The Irmos is the same:*
 "Deliver from Gehenna and all other afflictions thy servant who hopes in thee, O all-immaculate one, and make him a partaker of the Kingdom of thy Son and God."
 "Loose my spiritual bonds, and quiet the tempest of troubled thoughts, O Lady, and grant me a peaceful disposition."
 
@@ -343,7 +343,7 @@
 "Quicken me who am slain in feeling, O good one, from the multitude of the affliction of passions, who didst bear the Giver of life, Christ, for our correction."
 
 *CANON OF THE CROSS*
-*Ode 4. The Heirmos:*[^118]
+*Ode 4. The Irmos:*[^118]
 *"Thou hast placed toward us steadfast love, O Lord, for Thou didst give Thine Only-begotten Son unto death for us; therefore we cry unto Thee thankfully: 'Glory to Thy power, O Lord!' "*
 "Condemnation in truth, O Master Who art higher than all honor, didst Thou endure, O Christ, struck on the head with a reed, that Thou mightest honor me who was dishonored by transgression, O Lover of mankind."
 "With a crown of thorns wast Thou voluntarily crowned, O Long-suffering One, as true King, and Thou didst cut down the thorny desire of sin; I hymn Thy sufferings, O Christ Savior."
@@ -358,7 +358,7 @@
 "The Prophet of old beheld thee as a scroll, O Maiden, in which the Word was incarnate by the Father's finger, and with a lance tore up the ancestral handwriting, O all-pure one."
 
 *CANON TO THE THEOTOKOS*
-*Ode 4. The Heirmos is the same:*
+*Ode 4. The Irmos is the same:*
 "When the Bridegroom comes in the night to judge the earth: then vouchsafe me, O all-pure one, to go forth to meet Him with a bright lamp, and to bow down before His coming."
 "The impure night of passions holds thy servant; but by thy light, O good one, scatter the cloud of my soul, and guide me unto the light of divine commandments, O all-immaculate one."
 "By the tempest of trials and the surge of evil thoughts I am wholly drowned, and ever dragged down into the depth of despair; save me, O Lady, I cry unto thee, thy servant."
@@ -366,7 +366,7 @@
 "When my soul is about to be separated from the flesh: then stand by me mercifully, and snatch me from the demonic assault of those who unceasingly seek my destruction, O Maiden."
 
 *CANON OF THE CROSS*
-*Ode 5. The Heirmos:*
+*Ode 5. The Irmos:*
 *"The Invisible One appeared upon earth, and voluntarily lived with men, the Incomprehensible One; therefore rising early unto Thee, we hymn Thee, O Lover of mankind."*
 "As a Lamb Thou wast lifted up upon the Tree, and a sacrifice was offered unto the Father for our sake, O God; and Thou didst abolish the sacrifices of idols, O Almighty One."
 
@@ -380,7 +380,7 @@
 "Our nature, which had corrupted through former transgression: having incorruptibly given birth to Christ, O Virgin, thou didst renew, O all-pure Lady, protectress of our souls."
 
 *CANON TO THE THEOTOKOS*
-*Ode 5. The Heirmos is the same:*
+*Ode 5. The Irmos is the same:*
 "Behold the secret pain of my humiliation and my passionate soul; behold also the uprising of the bodiless enemies, and deliver me from their harm."
 "By demonic instigations my mind is ever drawn unto improper thoughts; forsake me not, O Lady, but establish me immovably."
 "Thy Son appeared, coming for sinners for the sake of His great mercy; unto whom I am likened, O pure one: have mercy on me now, who have sinned more than all."
@@ -388,7 +388,7 @@
 "May I not be rebuked in the wrath of thy Son at the time of His coming, nor chastened in His anger, O all-pure one; but save me by thy prayers."
 
 *CANON OF THE CROSS*
-*Ode 6. The Heirmos:*
+*Ode 6. The Irmos:*
 *"The lowest depth of sins hath surrounded me, and my spirit fails; but stretching out Thy high arm, O Master, save me, O Helmsman, as Thou didst Peter."*
 
 === LEAF p87 ===
@@ -405,7 +405,7 @@
 "Beholding the death of the Word Who was voluntarily incarnate of thy blood, O all-honorable one, thou didst cry aloud maternally, and magnified Him Who is eternal life, O Virgin Lady Mother."
 
 *CANON TO THE THEOTOKOS*
-*Ode 6. The Heirmos is the same:*
+*Ode 6. The Irmos is the same:*
 "By the waves of life I, the wretched one, am now harmfully drowned, and ever tossed by the winds of the enemy; now I cry unto thee: 'O Theotokos, help me!' "
 "Grant me a stream of spiritual tears, O all-immaculate Maiden, that I may wash away all my transgressions, and the turmoil of passions, and bodily defilements."
 "I have fallen asleep in spiritual death, and I lie in the tomb of despair; but give me a hand of tender mercy, and raise me up unto repentance, guiding me unto life, O Lady."
@@ -413,7 +413,7 @@
 
 **Column B**
 *CANON OF THE CROSS*
-*Ode 7. The Heirmos:*
+*Ode 7. The Irmos:*
 *"Unto the golden image, the Persian honor, the three children bowed not down, singing in the midst of the furnace: 'O God of our fathers, blessed art Thou!' "*
 "By Thy sufferings Thou hast stilled our sicknesses, O Lover of mankind, and now hast brought those who piously bow down before Thy precious passions unto painless life: O God of our fathers, blessed art Thou!"
 "When creation beheld Thee crucified, O Christ, it changed and trembled; the earth shook, rocks were rent, and the course of the sun hid its light."
@@ -425,7 +425,7 @@
 "Standing, she who bare Thee, O all-pure one, beheld Christ lifted up upon the Cross, and cried: 'Leave me not childless, O my Son, Who didst preserve me pure even after childbearing!' "
 
 *CANON TO THE THEOTOKOS*
-*Ode 7. The Heirmos is the same:*
+*Ode 7. The Irmos is the same:*
 "As the merciful Mother of God, vouchsafe thy servants mercy, who with faith cry unto thy Son: 'O God of our fathers, blessed art Thou!' "
 "Blot out the memory of my sins and foul deeds, that with faith I may cry unto thy Son: 'O God of our fathers, blessed art Thou!' "
 
@@ -435,7 +435,7 @@
 "At the dread judgment seat of Christ, when I am to be judged as guilty: O all-pure one, snatch me away, delivering me from great torment by thy fervent intercession."
 
 *CANON OF THE CROSS*
-*Ode 8. The Heirmos:*
+*Ode 8. The Irmos:*
 *"The Babylonian furnace burned not the children, neither did the fire of the Godhead consume the Virgin; therefore with the children let us faithfully cry: 'Bless the Lord, all ye works of the Lord; sing and exalt Him above all forever!' "*
 "When Thou wast crucified, Paradise was opened again, and the turning sword gave its back; the lance pierced the sacred ribs of Thee Who wast pierced, O Christ, Most Merciful One."
 "By Thy lance the fiery sword was quenched and fell; and fallen Adam returns unto life, crying unto Thee Who wast slain with a lance, O Christ: 'I bless and glorify Thee, O Almighty God!' "
@@ -449,7 +449,7 @@
 "Under time thou didst bear Him Who is above the times, Who looses the temporal bonds of Adam the first-formed by His bonds, O all-pure one, and binds him with the sweet bonds of His love."
 
 *CANON TO THE THEOTOKOS*
-*Ode 8. The Heirmos:*
+*Ode 8. The Irmos:*
 *"Gathered together in the unsteady fire..."*
 "Unceasingly pray for those who honor thee in compunction, that they may be delivered from the snares of the devil, crying unto thy Son: 'Bless the Lord, all ye works of the Lord; sing and exalt Him above all forever!' "
 "When by God's command my soul is about to depart from life: snatch me from the snares of the hunters, O Theotokos, who sing: 'Bless the Lord, all ye works of the Lord; sing and exalt Him above all forever!' "
@@ -457,13 +457,13 @@
 "Grant thy mercy, O Lady, unto the world; pray for thy servant, and deliver thy people from the expected punishment, O all-pure one, that we may cry unto thee, giving thanks: 'Glory to thee, O Queen of all!' "
 
 *CANON OF THE CROSS*
-*Ode 9. The Heirmos:*
+*Ode 9. The Irmos:*
 
 === LEAF p88 ===
 
 **[Left Page — Folio 87v]**
 **Column A**
-*Ode 9. The Heirmos:*[^119]
+*Ode 9. The Irmos:*[^119]
 *"Thee, Who wast prefigured in the Bush and the fire upon Sinai unto Moses the lawgiver, and Who didst conceive the divine fire in thy womb unburnt, the all-bright and unquenchable lamp: with faith and songs do we honor, magnifying thee."*
 "That Thou mightest find the lost drachma, O Christ, Thou didst kindle Thy flesh upon the Cross, O Good One, and makest Thy heavenly hosts partakers of joy, O Giver of life; with them, as unto our Benefactor, honoring Thee in songs, we magnify Thee."
 "As Thou didst lift up Thy hands upon the Cross, O Christ: my hands that were formerly weakened by many passions, and my knees truly weakened for the divine race, hast Thou strengthened by Thy power; therefore thankfully we magnify Thee."
@@ -476,7 +476,7 @@
 
 **Column B**
 *CANON TO THE THEOTOKOS*
-*Ode 9. The Heirmos:*
+*Ode 9. The Irmos:*
 *"In the shadow of the law and the Scripture, we the faithful see an image: for every male that opens the womb is holy unto God; therefore the firstborn Word of the unoriginate Father, the Son Who is the firstborn of the Mother that knew not man, do we magnify."*
 "The end draws near, O soul; the judgment is at hand; shake off the deeds of shame, and lay hold of the good life, for thou hast a helper, the Theotokos, who delivers thee from great afflictions."
 "I, the wretched one, have fallen among spiritual thieves, and by their wiles I was harmfully stripped of the robe of my virtues; and filled with soul-destroying passions, I cry unto thee: 'O good, all-immaculate one, despise me not!' "
@@ -568,7 +568,7 @@
 
 *CANON TO THE HOLY APOSTLES*
 *A Composition of Theophanes.*
-*Ode 1, Tone 3. The Heirmos:*[^124]
+*Ode 1, Tone 3. The Irmos:*[^124]
 *"He Who of old by His divine nod gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, Who is exceedingly glorified; unto Him alone let us sing, for He hath been glorified."*
 "Pillars of the Church, foundations of the faith, pious confirmation, and they that establish all things for the faithful: come, let us bless the sacred Apostles, that by their prayers we may be saved."
 "Immovable pillars of piety: set me upright who have been tripped up by the enemy's deceit, and lie upon the earth in distress and helplessness, that I may find remission of the things wherein I have sinned."
@@ -579,7 +579,7 @@
 **Column B**
 *CANON TO SAINT NICHOLAS*
 *A Composition of Joseph.*
-*Ode 1, Tone 3. The Heirmos:*[^125]
+*Ode 1, Tone 3. The Irmos:*[^125]
 *"Let us sing unto the Lord, Who wrought marvelous wonders in the Red Sea; for with the deep He covered the adversaries, and saved Israel; unto Him alone let us sing, for He hath been glorified."*
 "As an all-bright, unquenchable luminary, a pillar upon the earth, and one who calls unto the heavenly harbor those who are ever drowned by the waves of life: let us all honor Nicholas, and bless him with love."
 "Strengthened by the power of God, O all-blessed one, thou didst acquire zeal for piety according to knowledge; therefore thou didst deliver those who were unjustly about to be given over to death; for this cause we pray thee: deliver us from all unjust affliction, O Nicholas."
@@ -588,7 +588,7 @@
 "The divine Ark that contained the Lawgiver Who takes away all our iniquities for the sake of the unutterable deep of divine mercy: O all-pure Mother, let us sing in concord."
 
 *CANON TO THE APOSTLES*
-*Ode 3. The Heirmos:*
+*Ode 3. The Irmos:*
 *"O Most High Ruler of all, Who from non-existence didst bring all things by the Word, which are built and perfected by the Spirit: establish me in Thy love."*
 "Ye who filled the ends of the world with divine teaching: fill my soul with virtuous deeds and good thoughts, O eyewitnesses of Christ."
 
@@ -600,7 +600,7 @@
 "O divine ladder which Jacob saw, since God descended thereon, raising us up: earnestly pray with the Apostles to have compassion on us."
 
 *CANON TO SAINT NICHOLAS*
-*Ode 3. The Heirmos:*
+*Ode 3. The Irmos:*
 *"O barren and childless soul, acquire fruit from God, and becoming joyful, cry aloud: 'I have been established by Thee, O God; there is none holy, and there is none righteous beside Thee, O Lord!' "*
 "A sharpened spiritual sword wast thou shown to be, O wise one, cutting down the evil tares of heretics, and smoothing the saving path for the faithful, O father Nicholas."
 "A flowing and cleansing fountain, washing away the defilement: we pray Thee, O Savior, wash away the filth and passions of all of us by his prayers."
@@ -609,7 +609,7 @@
 "The mind cannot comprehend the birth which is beyond the mind, of thy marvelous childbearing, O Theotokos, Virgin Mother; therefore I pray thee: endow my mind with grace, that I may ever glorify thee."
 
 *CANON TO THE APOSTLES*
-*Ode 4. The Heirmos:*
+*Ode 4. The Irmos:*
 *"Thou hast placed toward us steadfast love, O Lord..."*
 
 **Column B**
@@ -620,7 +620,7 @@
 "O Word of God, Who wast born of the Virgin, the Maiden of God: by her sacred intercessions and those of Thy wise Apostles, O Savior, deliver Thy servants from every tribulation and every distress."
 
 *CANON TO SAINT NICHOLAS*
-*Ode 4. The Heirmos:*
+*Ode 4. The Irmos:*
 *"Habakkuk foresaw the overshadowed mountain, even thy pure womb, O pure one; therefore he cried: 'God shall come from the south, and the Holy One from the thick and shadowy mountain!' "*
 "Every believer ever presents thee as an intercessor before God, O Nicholas; therefore we pray thee: deliver us from cruel temptations and sinful falls, O father."
 "Having living water in thy heart, even the grace of the Lord: thou ever bedewest, O wise one, those who burn with the heat of sorrows and whose souls are consumed with sins, who are about to perish wretchedly, O all-blessed one."

@@ -1,6 +1,6 @@
 [^2013]: Ode 6, completion of the Triadikon begun on p700 (fol. 688). In traditional Byzantine and Slavonic hymnody, the trinitarian theology emphasizes the single procession of the Holy Spirit from the Father, co-shining with the Father and the Son.
 [^2014]: Ode 6, Theotokion of the Beatitudes. The text affirms the Chalcedonian dogma: Christ is one hypostasis/person in two distinct, unconfused natures (*сꙋгꙋ́бѡ и҆сповѣ́дꙋетсѧ є҆стествы̀*).
-[^2015]: Ode 7, Heirmos. Tone 6. Based on the prayer of the Three Holy Children in the Babylonian furnace (Dan. 3:28–30 / Song of the Three Children 1:5–8).
+[^2015]: Ode 7, Irmos. Tone 6. Based on the prayer of the Three Holy Children in the Babylonian furnace (Dan. 3:28–30 / Song of the Three Children 1:5–8).
 [^2016]: Ode 7, Troparion 1. St. Andrew applies the confession of the Three Holy Youths and Psalm 50:5 (*"for behold, I was conceived in iniquities"*) to the penitent soul.
 [^2017]: Ode 7, Troparion 2. The soul appeals directly to Christ as righteous Judge, citing the internal confession of secrets before the judgment seat.
 [^2018]: Ode 7, Troparion 3. Saul sent to seek his father's asses (1 Sam. [1 Kgs LXX] 9:3–10) found a kingdom, but the soul chose bestial lusts over the heavenly kingdom.
@@ -26,7 +26,7 @@
 [^2038]: Ode 7, To St. Andrew, Troparion. Intercession addressed to St. Andrew of Crete, author of the Great Canon, asking to be established on the rock of faith.
 [^2039]: Ode 7, To the Trinity, Troparion. Triadikon affirming the simple, undivided essence and threefold hypostases of the Holy Trinity.
 [^2040]: Ode 7, Theotokion. The incarnation of Christ from the undivided Trinity opening the gates of heaven unto mankind on earth.
-[^2041]: Ode 8, Heirmos of the First Triodion (to the Holy Apostles). Tone 8. Sung without prostrations (*без̾ Мета́нїй*). Based on the Song of the Three Holy Children (Dan. 3:57–88).
+[^2041]: Ode 8, Irmos of the First Triodion (to the Holy Apostles). Tone 8. Sung without prostrations (*без̾ Мета́нїй*). Based on the Song of the Three Holy Children (Dan. 3:57–88).
 [^2042]: Ode 8, First Triodion, Troparion 1. The Apostles invoked as fiery coals of immaterial fire (*ᲂу҆́глїе невеще́ственнагѡ ѻ҆гнѧ̀*) to burn away passions.
 [^2043]: Ode 8, First Triodion, Troparion 2. The Apostles likened to the trumpets of Joshua that brought down the walls of Jericho (Joshua 6:20).
 [^2044]: Ode 8, First Triodion, Troparion 3. The Apostles who shattered pagan idols and temples invoked to shatter the idols of soul-destroying passions.
@@ -36,7 +36,7 @@
 [^2048]: Ode 8, Second Triodion, Troparion 3. The Apostles hailed as a noble colony of heaven and guardians of the world.
 [^2049]: Ode 8, Second Triodion, To the Trinity. Triadikon praising the tri-hypostatic, co-eternal, and co-equal Godhead.
 [^2050]: Ode 8, Second Triodion, Theotokion. The Theotokos magnified as the throne exalted above the Cherubim.
-[^2051]: Ode 8, Heirmos of the Great Canon. Tone 6. All creation and angelic hosts summoned to praise and exalt Christ forever (Song of the Three Holy Children, Dan. 3:57).
+[^2051]: Ode 8, Irmos of the Great Canon. Tone 6. All creation and angelic hosts summoned to praise and exalt Christ forever (Song of the Three Holy Children, Dan. 3:57).
 [^2052]: Ode 8, Troparion 1. The soul cries out for conversion and forgiveness, echoing David's confession: *"Against Thee only have I sinned"* (Psalm 50:4).
 [^2053]: Ode 8, Troparion 2. The fiery ascent of the Prophet Elijah into heaven in a chariot of virtues (2 Kgs [4 Kgs LXX] 2:11).
 [^2054]: Ode 8, Troparion 3. Elisha striking the waters of the Jordan with Elijah's mantle (2 Kgs [4 Kgs LXX] 2:14).
@@ -62,18 +62,18 @@
 [^2074]: Ode 8, To St. Andrew, Troparion. Intercession to St. Andrew of Crete as doctor and teacher of repentance.
 [^2075]: Ode 8, To the Trinity, Troparion. Triadikon with the biblical response: *"We bless the Father, and the Son, and the Holy Spirit: the Lord"* (Song of the Three Holy Children, Dan. 3:88 LXX).
 [^2076]: Ode 8, Theotokion (completed on p709). The noetic purple robe of Christ's human flesh woven within the virgin womb from her pure blood, likened to royal purple dye (*ѡ҆броще́нїѧ червлени́ца*).
-[^2077]: Ode 9, Heirmos of the First Triodion (to the Holy Apostles). Tone 8. Sung without prostrations (*без̾ Мета́нїй*). The Magnificat / Luke 1:48: *"All generations shall call me blessed."*
+[^2077]: Ode 9, Irmos of the First Triodion (to the Holy Apostles). Tone 8. Sung without prostrations (*без̾ Мета́нїй*). The Magnificat / Luke 1:48: *"All generations shall call me blessed."*
 [^2078]: Ode 9, First Triodion, Troparion 1. The Apostles addressed as springs of living water to quench the burning thirst of sin (John 4:14; 7:37–38).
 [^2079]: Ode 9, First Triodion, Troparion 2. The disciple sinking beneath the waves of the sea saved by Christ's outstretched right hand (Matt. 14:30–31).
 [^2080]: Ode 9, First Triodion, Troparion 3. The Apostles as the salt of the earth (Matt. 5:13) cleansing and curing corrupt minds (*можда́намъ*).
 [^2081]: Ode 9, First Triodion, Theotokion. The Virgin Mother who bore divine Joy asked to grant purifying tears of repentance.
-[^2082]: Ode 9, Heirmos of the Second Triodion. Tone 8. Magnification of the Mother of God as mediatress of heaven and earth and dwelling place of the bodily fullness of the Godhead (Col. 2:9).
+[^2082]: Ode 9, Irmos of the Second Triodion. Tone 8. Magnification of the Mother of God as mediatress of heaven and earth and dwelling place of the bodily fullness of the Godhead (Col. 2:9).
 [^2083]: Ode 9, Second Triodion, Troparion 1. The apostolic assembly magnified as radiant luminaries enlightening the world (Matt. 5:14).
 [^2084]: Ode 9, Second Triodion, Troparion 2. The Apostles as fishers of men (Matt. 4:19) drawing rational fish into the net of the Gospel.
 [^2085]: Ode 9, Second Triodion, Troparion 3. Supplication for the apostolic prayers to deliver the faithful from temptation.
 [^2086]: Ode 9, Second Triodion, To the Trinity. Triadikon confessing the Holy Trinity: Father, Son, and Holy Spirit, one consubstantial God without beginning.
 [^2087]: Ode 9, Second Triodion, Theotokion (completed on p710). The Mother of God bearing the Lord and delivering humanity from the ancient curse of Eve.
-[^2088]: Ode 9, Heirmos of the Great Canon. Tone 6. Luke 1:48. Affirmation of Christ's virginal and seedless conception, which renewed human nature.
+[^2088]: Ode 9, Irmos of the Great Canon. Tone 6. Luke 1:48. Affirmation of Christ's virginal and seedless conception, which renewed human nature.
 [^2089]: Ode 9, Troparion 1. The total spiritual breakdown of the soul: wounded mind, diseased body, ailing spirit, deadened life, standing before the imminent judgment.
 [^2090]: Ode 9, Troparion 2. St. Andrew references the Genesis account of creation (*Мїробытїе*) and the Old Testament figures presented in the previous odes.
 [^2091]: Ode 9, Troparion 3. The soul's neglect of the Law, the Gospel, and the Prophets, resulting in unattended festering sores.

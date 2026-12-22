@@ -9,7 +9,7 @@ Rejoice, O Mother of God, propitiation for the world, unto whom all we sinners f
 *Troparion:*
 By the divine might of Thy Cross, O Lord, strengthen me to offer unto Thee the time of the fast blameless and pure.
 
-*Heirmos:*
+*Irmos:*
 Pure and all-immaculate Mother and Virgin, with songs of songs, all we faithful piously magnify thee as the Mother of God.
 
 *Exaposteilarion of the Tone.*
@@ -107,7 +107,7 @@ All beyond comprehension, all most glorious are thy mysteries, O Mother of God: 
 === LEAF p146 ===
 *Ode 1, Tone 8. The creation of John of Damascus, of which the acrostic is:*[^352]
 *"I sing of thee, namesake of God's gifts."*
-*Heirmos: "Having traversed the water":*
+*Irmos: "Having traversed the water":*
 
 *Troparion:*
 Knowing thee to be a lover of God, O Theodore, and held fast by thine unavoidable love, I offer soul and body, and words of praise.
@@ -121,7 +121,7 @@ Fastened by divine longing, thou didst enlist under the Only-Begotten Son of the
 *Both now and ever, Theotokion:*
 The ranks of angels and of men unceasingly praise thee, O unwedded Mother; for their Creator, as an Infant, thou didst bear in thine arms.
 
-*Ode 3. Heirmos: "Thou art the establishment":*
+*Ode 3. Irmos: "Thou art the establishment":*
 
 *Troparion:*
 A hymn from my lips and a supplication from an aching soul do I bring, which do thou graciously receive, O passion-bearer Theodore.
@@ -135,7 +135,7 @@ Thou didst stand before the tribunal of the tyrant, theologizing Christ the King
 *Both now and ever, Theotokion:*
 All we Christians have acquired thee as a refuge and a wall forever: thee do we unceasingly glorify, O Unwedded One.
 
-*Ode 4. Heirmos: "I have heard, O Lord":*
+*Ode 4. Irmos: "I have heard, O Lord":*
 
 *Troparion:*
 A witness of divine mysteries in understanding, O Martyr Theodore, thou didst confess the incomprehensible preaching of God's Nativity.
@@ -150,7 +150,7 @@ By thy prayer unto the Redeemer, O blessed Theodore, we pray that we who sing of
 O unplowed field that didst grow the life-creating ear of grain that gives life unto the world: O Mother of God, save those who sing of thee!
 
 === LEAF p147 ===
-*Ode 5. Heirmos: "Watching early from the night":*
+*Ode 5. Irmos: "Watching early from the night":*
 
 *Troparion:*
 Love the Lord Who loved you! didst thou cry aloud, O passion-bearer Theodore, unto the martyrs who suffered with thee.
@@ -164,7 +164,7 @@ By invincible power, O passion-bearer Theodore, destroy the barbarian audacity a
 *Both now and ever, Theotokion:*
 We sing of thee as Virgin after childbirth, O Mother of God; for thou didst bear in the flesh the God-Word for the world.
 
-*Ode 6. Heirmos: "Cleanse me, O Savior":*
+*Ode 6. Irmos: "Cleanse me, O Savior":*
 
 *Troparion (twice):*
 How weak, how feeble is the raging of vain gods, to entreat men for their own avenging, vanquished by the steadfastness of true martyrs who proclaim the truth!
@@ -178,7 +178,7 @@ May we be delivered from grievous transgressions by thy supplications, O pure Pa
 *Kontakion, Tone 8:*[^353]
 Having received the faith of Christ within thy heart as a shield, thou didst trample down the opposing powers, O much-suffering champion, and hast been crowned eternally with a heavenly crown, O Theodore, as one invincible!
 
-*Ode 7. Heirmos: "Having arrived from Judea":*
+*Ode 7. Irmos: "Having arrived from Judea":*
 
 *Troparion:*
 Thou wast wounded in body for the Word Who was wounded in the flesh for our sake, and gratefully rejoicing thereat, thou didst cry out, O passion-bearer Theodore: Blessed art Thou, O God of our fathers!
@@ -196,7 +196,7 @@ In prison, O passion-bearer, as once the youths in the furnace, One of the manif
 When Thou didst desire to accomplish our salvation, O Savior, Thou didst take up Thine abode in the womb of the Virgin, Whom Thou didst show to be an advocate for the world: Blessed art Thou, O God of our fathers!
 
 === LEAF p148 ===
-*Ode 8. Heirmos: "The furnace sevenfold":*
+*Ode 8. Irmos: "The furnace sevenfold":*
 
 *Troparion:*
 Blinded in mind, the ruler of the lawless impiously threatened thee, the pious one: Why hast thou, senseless one, placed thy hope in a man who died by violence? But thou didst cry out: Ye children, bless; ye priests, sing; ye people, supremely exalt Him unto all ages!
@@ -210,7 +210,7 @@ Youthfully didst thou contend, boldly didst thou convict: Why dost thou play the
 *Both now and ever, Theotokion:*
 In bodily images, in diverse riddles, in symbolic and figurative utterances, the God-proclaiming prophets foretold thy childbirth, supernatural and marvelous, O Virgin: therefore, rejoicing, we piously praise thee, supremely exalting Christ unto all ages.
 
-*Ode 9. Heirmos: "Thee, unwedded":*
+*Ode 9. Irmos: "Thee, unwedded":*
 
 *Troparion:*
 The fuel of thy martyrdom, O Theodore, was the desire for God; therefore thy body also became fuel for the material fire, through which, rejoicing, thou didst depart unto the divine fire, O passion-bearer, pleasing servant of God, Theodore!
@@ -224,7 +224,7 @@ We know Thee, Christ, as One, One of the Trinity, in two perfect natures: save T
 *Both now and ever, Theotokion:*
 Thee, who didst hold in thine arms the invisible God Who is hymned in the heavens by every power, and through whom salvation is ever granted unto us in distress, do we magnify.
 
-*Heirmos:*
+*Irmos:*
 Thee, the unwedded Mother of the Most High God, thee who above understanding gavest birth by the Word truly unto God, higher than the all-pure powers, with unceasing hymns of glory do we magnify.
 
 *And immediately: Trisagion. And the Troparion of the Saint:* "Great are the accomplishments of faith." *Glory, Kontakion:* "Having received the faith of Christ as a shield." *Both now and ever, Theotokion, the same Tone:*
@@ -235,7 +235,7 @@ As all we who are exceedingly sinful have acquired thy protection and mighty int
 *And where the Presanctified is not celebrated, we conclude the Hours thus: after "Remit, forgive," and after the final prostrations, we say the Trisagion; after "Our Father": "Lord, have mercy," 12 times. Then the prayer: "All-Holy Trinity": and we begin Vespers.*
 
 === LEAF p149 ===
-*"O come, let us worship," thrice. Psalm 103. Kathisma. And we sing on "Lord, I have cried," stichera on 6: three Martyrika from the Oktoechos in the Tone of the week, and to Saint Theodore, 3. Glory, to Theodore:* "Using the apostate tyrant as his vessel"; *Both now and ever, Theotokion in the Tone of the week. "O Gladsome Light," without entrance. Reading. At the Aposticha, the Idiomelon of the day from the Triodion, twice, and the Martyrikon, Tone 5:* "Blessed is the host"; *Glory, to Theodore, Tone 2:* "Namesake of divine gifts" *(written in the stichera);* *Both now and ever, Theotokion:* "All my hope"; *"Now lettest Thou Thy servant depart"; Trisagion; after "Our Father": Troparion:* "Great are the accomplishments of faith"; *Glory, and both now and ever, Theotokion:* "All beyond comprehension." *Then the litany:* "Have mercy on us, O God," *and 3 prostrations. And the priest vests in a crimson phelonion, and begins:* "Blessed is our God"; *and we sing Psalm 142:* "O Lord, hear my prayer," *and the rest as indicated before. The canon on 4. And after the completion of the canon, instead of "It is truly meet," we sing the Heirmos of Ode 9:* "Thee, unwedded." *Then Trisagion; after "Our Father": Troparion:* "Great are the accomplishments of faith"; *Glory, Kontakion:* "Having received the faith of Christ"; *Both now and ever, Theotokion:* "As all we have acquired thy protection." *Then the prayer over the kolyvo; censing of the kolyvo. After this:* "Blessed be the Name of the Lord," *and:* "I will bless the Lord at all times"; *and the dismissal.*
+*"O come, let us worship," thrice. Psalm 103. Kathisma. And we sing on "Lord, I have cried," stichera on 6: three Martyrika from the Oktoechos in the Tone of the week, and to Saint Theodore, 3. Glory, to Theodore:* "Using the apostate tyrant as his vessel"; *Both now and ever, Theotokion in the Tone of the week. "O Gladsome Light," without entrance. Reading. At the Aposticha, the Idiomelon of the day from the Triodion, twice, and the Martyrikon, Tone 5:* "Blessed is the host"; *Glory, to Theodore, Tone 2:* "Namesake of divine gifts" *(written in the stichera);* *Both now and ever, Theotokion:* "All my hope"; *"Now lettest Thou Thy servant depart"; Trisagion; after "Our Father": Troparion:* "Great are the accomplishments of faith"; *Glory, and both now and ever, Theotokion:* "All beyond comprehension." *Then the litany:* "Have mercy on us, O God," *and 3 prostrations. And the priest vests in a crimson phelonion, and begins:* "Blessed is our God"; *and we sing Psalm 142:* "O Lord, hear my prayer," *and the rest as indicated before. The canon on 4. And after the completion of the canon, instead of "It is truly meet," we sing the Irmos of Ode 9:* "Thee, unwedded." *Then Trisagion; after "Our Father": Troparion:* "Great are the accomplishments of faith"; *Glory, Kontakion:* "Having received the faith of Christ"; *Both now and ever, Theotokion:* "As all we have acquired thy protection." *Then the prayer over the kolyvo; censing of the kolyvo. After this:* "Blessed be the Name of the Lord," *and:* "I will bless the Lord at all times"; *and the dismissal.*
 
 *And we enter the refectory, and partake of wine and oil on account of the saint. This we received in the Lavra of our venerable father Sabbas and the coenobium of our venerable father Euthymius the Great; but we do not do this now on account of the solemnity of the day. Nevertheless we eat cooked food with prunes, without oil and pickles [armea]; and those who wish eat dry food, even as on Wednesday.*[^355]
 
@@ -258,14 +258,14 @@ As a divine gift for salvation unto all the inhabited earth did the Lord, Who st
 O all-pure Virgin who didst carry in thy womb the uncontainable God, Who before the ages shone forth unhidden from the Father, the hypostatic Word and consubstantial Son: Him do thou entreat, together with prophets and martyrs, venerable ones, fasters, and righteous ones, to grant us the remission of our sins.
 
 *Then we read the Martyrdom of the Saint.*
-*Then Psalm 50. And the canon of the patron saint of the monastery with the Heirmoi on 6,*
+*Then Psalm 50. And the canon of the patron saint of the monastery with the Irmoi on 6,*
 *and of Saint Theodore on 8; and we sing the biblical canticles and "Sing ye to the Lord":*
 *The Canon, of which the acrostic is:*[^358]
 *"Most glorious Tyro, the glory of the first Saturday."*
 *And in the first troparia of the canon, another acrostic.*
 *Canon, the work of John, Metropolitan of Euchaita, Tone 4:*[^359]
 
-*Ode 1. Heirmos: "I shall open my mouth":*
+*Ode 1. Irmos: "I shall open my mouth":*
 
 *Troparion:*
 The Most High of all, having set thee who didst ineffably bear Him above all His chosen ones: therefore today, singing of this crowned champion, O All-pure One, we begin with thee.
@@ -283,7 +283,7 @@ The holy slaughter with blood sprinkles the cleansing of the Church, which He Wh
 Fair, even if unseasonable, is that which is established by law to celebrate; for the Virgin who adorned all things has now shown him who mixed his blood with this memorial to be an advocate.
 
 *Another Canon, by the same [John] of Euchaita:*
-*Ode 1, Tone 6. Heirmos: "Traversing the deep as on dry land":*
+*Ode 1, Tone 6. Irmos: "Traversing the deep as on dry land":*
 
 *Troparion:*
 Marvelous art Thou truly in the saints, O God! Make marvelous Thy mercies in me, O Christ, granting me utterance, that I may praise the wonders of Thy martyr.

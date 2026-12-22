@@ -201,9 +201,9 @@ The heavenly gate and ark, the most holy mountain, the radiant cloud let us hymn
 *After Psalm 50, idiomelic sticheron, Tone 6:*
 Grace was poured out upon thy lips, O venerable father; and thou wast a shepherd of Christ's Church, teaching the rational sheep to believe in the consubstantial Trinity, in one Godhead.
 
-*Canon of the Most Holy Birthgiver of God, with the Heirmos on 6, Tone 8.*[^548]
+*Canon of the Most Holy Birthgiver of God, with the Irmos on 6, Tone 8.*[^548]
 
-*Ode 1, Tone 8. Heirmos:*[^549]
+*Ode 1, Tone 8. Irmos:*[^549]
 Having traversed the water as dry land, and escaped the evil of Egypt, the Israelite cried aloud: Let us sing unto our Redeemer and God!
 
 *Troparion:*
@@ -226,7 +226,7 @@ Ailing in body and soul, vouchsafe me divine visitation and providence from thee
 
 "By the Spirit, I sing of thee, O golden mouth." By Theophanes, Tone 8.[^551]
 
-*Ode 1, Tone 8. Heirmos:*[^552]
+*Ode 1, Tone 8. Irmos:*[^552]
 The wonderworking staff of Moses, striking the sea crosswise and dividing it, once overwhelmed the charioteer Pharaoh; but it saved the fleeing people of Israel as they journeyed on foot, singing a hymn unto God.
 
 *Troparion:*
@@ -243,7 +243,7 @@ Adorned with the variety of grace, O thou who art full of divine joy, beyond min
 
 *Katavasia: "I will open my mouth":*[^553]
 
-*Ode 3, Tone 8. Heirmos:*[^554]
+*Ode 3, Tone 8. Irmos:*[^554]
 O Lord, Creator of the vault of heaven and Builder of the Church, do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind!
 
 *Troparion:*
@@ -258,5 +258,5 @@ Having given birth unto the Benefactor, the Cause of good things, pour forth the
 *Troparion:*
 Unto me who am afflicted by cruel diseases and painful passions, O Virgin, do thou help; for I know thee to be an inexhaustible, unfailing treasury of healings, O all-immaculate one!
 
-*Another Heirmos:*[^555]
+*Another Irmos:*[^555]
 Thou Who in the beginning didst establish the heavens with understanding, and the earth upon the waters...

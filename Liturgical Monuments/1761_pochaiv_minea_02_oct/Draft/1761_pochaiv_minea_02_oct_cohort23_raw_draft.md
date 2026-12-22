@@ -8,7 +8,7 @@ Adopted as a son by divine grace, thou becamest an heir of Christ, and didst rec
 *Theotokion:*
 As the noetic myrrh poured forth, O Virgin, thou didst bear in thy womb the named Son, Who with the incense of the Godhead perfumes the earthly with sweet fragrance, and delivers from corruption those who cry: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The Son of the unoriginate Father, God and Lord, having taken flesh of the Virgin, has appeared to us, to enlighten those in darkness, and to gather the scattered. Therefore we magnify the all-praised Birthgiver of God![^804]
 
 *Troparia:*
@@ -76,7 +76,7 @@ Thy martyrs, O Lord, in their sufferings received incorruptible crowns from Thee
 
 *At Matins, one canon of the Oktoechos; and the canon of the hierarch on 4; whose acrostic is: "I sing the great glory of Abercius. Joseph." Tone 2.*[^820]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Come, ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He brought forth from the bondage of Egypt, for He has been glorified![^821]
 
 *Troparia:*
@@ -89,7 +89,7 @@ Having in thee the speaking Word, O father, thou didst destroy the unreason of t
 *Theotokion:*
 The tongues of orators lack power to speak of thy conception which is beyond word; for thou didst bear God in the flesh, O all-pure one, Who assimilated Himself to us out of goodness!
 
-*Another canon of the martyrs, Tone 8. Ode 1. Heirmos:*
+*Another canon of the martyrs, Tone 8. Ode 1. Irmos:*
 Of old the wonderworking staff of Moses, striking the sea crosswise and dividing it, plunged Pharaoh the charioteer into the deep; but it saved fleeing Israel as a foot-traveler, singing a song unto God![^822]
 
 *Troparia:*
@@ -101,7 +101,7 @@ Holding up the golden-beaming lamp with the sevenfold illumination of the Spirit
 In thee, O Virgin, I place the hope of my salvation; wash me entirely from the mire of sins, and make me clean, excellently pleasing thy Son, and doing His all-holy will!
 
 === LEAF p225 === (Fol. 111v)
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Establish us in Thee, O Lord, Who by the tree didst put sin to death; and plant Thy fear in the hearts of us who sing to Thee![^823]
 
 *Troparia:*
@@ -114,7 +114,7 @@ Sacred word, divine life, character shining with wonders: thy life was glorious,
 *Theotokion:*
 God, Who before was invisible, became visible, O Virgin, being incarnate from thy womb through tender mercy; therefore in faith we call thee blessed!
 
-*Another Heirmos:*
+*Another Irmos:*
 Thou Who in the beginning didst establish the heavens in wisdom and found the earth upon the waters: establish me, O Christ, upon the rock of Thy commandments; for there is none holy save Thee, the only Lover of mankind![^824]
 
 *Troparia:*
@@ -146,7 +146,7 @@ O pure, all-immaculate, and unwedded one, who alone in time didst bear the timel
 *Cross-Theotokion:*
 O Virgin, all-immaculate Mother of Christ God, a sword pierced thy most holy soul when thou didst behold thy Son and God willingly crucified; Whom cease not to implore, O blessed one, to grant us forgiveness of transgressions![^829]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I sing to Thee; for by report, O Lord, I heard and was dismayed; for Thou comest unto me, seeking me who had gone astray. Therefore I glorify Thy great condescension toward me, O greatly merciful One![^830]
 
 *Troparia:*
@@ -163,7 +163,7 @@ Thou didst heal...
 === LEAF p227 === (Fol. 112v)
 ...the crushing, O all-immaculate one, and the ancient wretchedness of earthborn men, having given birth to the Lord and King Christ, Who bore our infirmities through Thine ineffable tender mercy, O Bride of God!
 
-*Another Heirmos:*
+*Another Irmos:*
 Thou art my strength, O Lord, Thou art my power; Thou art my God, Thou art my rejoicing, Who without leaving the bosom of the Father didst visit our poverty. Therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind![^831]
 
 *Troparia:*
@@ -174,7 +174,7 @@ Persecuted for Christ and with Christ, hiding in caves, mountains, and chasms of
 *Theotokion:*
 That Thou mightest renew the image buried by passions through the wealth of goodness, Thou didst dwell in the virginal womb, from which wisdom built the temple of God; through which Thou didst live with men, O compassionate One, and saved the ends of the world!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Enlightenment of those lying in darkness, salvation of the despairing, O Christ my Savior: unto Thee I rise early, O King of peace; enlighten me with Thine illumination; for I know no other God save Thee![^832]
 
 *Troparia:*
@@ -187,7 +187,7 @@ Wine and oil, by thy command, together with other blessed appearances in a singl
 *Theotokion:*
 The laws of nature are most gloriously renewed in thee, O Virgin; for without seed thou barest God the Savior, and remainest still a Virgin, a strange wonder! Therefore we piously proclaim thee to be the Mother of Emmanuel!
 
-*Another Heirmos:*
+*Another Irmos:*
 Why hast Thou cast me away...
 
 === LEAF p228 === (Fol. 113)
@@ -201,7 +201,7 @@ Ye showed yourselves sufferers in life, having endured long persecutions in hung
 *Theotokion:*
 Having been enriched in thee as a wall, and preserved by thy protection, boasting in thy divine glory, we call thee blessed; for thou, O all-pure one, pourest forth gladness and joy upon our souls!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Wallowing in the abyss of sins, I call upon the unfathomable abyss of Thy tender mercy: bring me up from corruption, O God![^834]
 
 *Troparia:*
@@ -214,7 +214,7 @@ Seen as lightning-visaged, O father, thou didst conquer the hosts of demons, who
 *Theotokion:*
 Through thee, O all-holy Bride of God, we who were slain have been accounted worthy of life, and we who were in bondage to corruption have been manifestly enriched with incorruption!
 
-*Another Heirmos:*
+*Another Irmos:*
 Cleanse me, O Savior, for my transgressions are many; and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou give ear to me, O God of my salvation![^835]
 
 *Troparia:*
@@ -235,7 +235,7 @@ As a most great hierarch and companion of the apostles, the whole Church of the 
 *Ikos:*
 Pondering the Light of all the world, estranged from the world, and imitating the sufferings of Christ, thou didst put to death the passions of the flesh, and taking up thy cross, O blessed one, didst follow thy Creator. And abiding with Him, pray now for those who honor thee in truth, as one ever-memorable![^837]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 When the golden image was worshipped on the plain of Dura, Thy three youths disregarded the godless decree; cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers![^838]
 
 *Troparia:*
@@ -248,7 +248,7 @@ Thou wast a guide to humble people, lofty in visions, and in actions and powers 
 *Theotokion:*
 He Whom the Father begat before the morning star was born of thee, O Maiden, known unto all in two essences and two wills as God and man, who cry in faith: Blessed art thou who barest God in the flesh!
 
-*Another Heirmos:*
+*Another Irmos:*
 The fire was put to shame before God's condescension in Babylon of old; therefore the youths in the furnace, dancing with joyful step as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers![^839]
 
 *Troparia:*
@@ -260,7 +260,7 @@ Obeying God, instructed by the divine law in right understanding, O youths, ye r
 *Theotokion:*
 Thou didst dawn as the morning, having the Sun of righteousness, Who snatches the world from the darkness of ignorance by the knowledge of God; unto Whom we sing, O all-pure one: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Hymn Him as Lord, ye works, Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew; and supremely exalt Him unto all ages![^840]
 
 *Troparia:*
@@ -273,7 +273,7 @@ Thou wast manifestly known as a city set upon the summits of the mountains by an
 *Theotokion:*
 Behold the bed of Solomon, which the splendors of the prophecies of divinely-inspired Scripture now surround, upon which Christ God rested by a divine incarnation, O blessed and full of grace![^843]
 
-*Another Heirmos:*
+*Another Irmos:*
 In his rage the Chaldean tyrant heated the furnace sevenfold for the godly ones; but seeing them saved by a greater power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages![^844]
 
 *Troparia:*

@@ -43,7 +43,7 @@ Beholding Thee nailed unto the Wood of the Cross, O Jesus, she who knew not wedl
 In thee, O mother, was that which is according to the image saved with certainty: for having taken up the Cross, thou didst follow Christ, and by thine actions didst teach us to despise the flesh, for it passes away, but to care for the soul, a thing immortal. Therefore, O venerable Mary, thy spirit also rejoices with the Angels.
 
 *Canon, Tone 4.*  
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Having traversed the deep of the Red Sea on foot with dryshod steps of old, Israel by the hands of Moses stretched out crosswise conquered the power of Amalek in the wilderness.
 
@@ -59,7 +59,7 @@ Thou didst flee from the Egypt of passions as from a sinful spring, and being de
 
 Beholding thine icon, O Sovereign Lady, pure Birthgiver of God, and the Word Who was born of thy most pure virginal womb, the glorious one fervently entreats thee to be a guarantor unto this.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thy Church makes merry in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and my refuge and my firm support.
 
@@ -88,7 +88,7 @@ As a Virgin and alone among women, who without seed didst bear God in the flesh,
 
 The ewe-lamb, beholding the Lamb, Shepherd, and Deliverer upon the Cross, wept aloud, and bitterly lamenting cried out: The world indeed rejoices, receiving deliverance through Thee, but my womb burns, beholding Thy Crucifixion, which Thou endurest for the tender mercy of Thy lovingkindness, O longsuffering Lord. O Mother, abyss and inexhaustible spring, take pity and grant remission of transgressions unto those who hymn Thy divine passions with faith.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Beholding Thee lifted up upon the Cross, O Sun of righteousness, the Church stood in her station, worthily crying aloud: Glory to Thy power, O Lord!
 
@@ -107,7 +107,7 @@ By thy virtuous power, with tears and extreme fasting...
 
 Having fled unto thine icon, and having in paradise quired with Him Who was born of thee, O Virgin Mary, through thee she hath now found immortal life.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Thou, my Lord, hast come as a light into the world, a holy light turning those who hymn Thee with faith out of gloomy ignorance.
 
@@ -123,7 +123,7 @@ Be thou unto me an invincible and honorable protectress, and deliver me from pas
 
 Looking upon thine icon, O pure Sovereign Lady, and ever praying unto thee, the venerable one put to shame the assaults of passions.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries aloud unto Thee, having been cleansed from the demonic blood by the blood that flowed for mercy's sake from Thy side.
 
@@ -148,7 +148,7 @@ The serpent that of old wrought evil in Eden against Eve through the deception o
 === LEAF p7 === (Fol. 3r)
 ...Mary. And having fled pleasures, thou didst desire purity; whence also thou wast accounted worthy to enter within the bridal chamber of thy Master with the virgins, worthily to delight with them. Fervently pray unto Him, therefore, that He may grant the remission of many sins, and vouchsafe us His life, to rejoice ever with the Angels.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 In the Persian furnace, the Abrahamic youths, burning with love of piety rather than with flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
@@ -164,7 +164,7 @@ The snares and weapons of the enemy were all brought to naught by thy strong fas
 
 Having truly brought forth God without wedlock, Who is bodiless, and having remained truly a Virgin: by thy power, O all-pure one, thou hast driven away the armies of passions and demons.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Daniel, having stretched forth his hands, stopped the gaping mouths of lions in the pit; and the Children, lovers of piety, girded with virtue, quenched the power of fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
@@ -181,7 +181,7 @@ The divine priest Zosimas, the initiate of grace, when he saw thee, O glorious o
 
 Through thee, O all-undefiled Sovereign Lady, she shook off all corruption and defilement, and was clothed in the garment of immortality; and through thee the venerable one cried aloud unto thy Son: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 A cornerstone uncut by hand was cut out from thee, O Virgin, from that unhewn mountain: even Christ, Who joined together the parted natures; therefore rejoicing, we magnify thee, O Theotokos.
 
@@ -230,7 +230,7 @@ Unclean are my thoughts and deceitful are my lips, and all my deeds are defiled;
 The undefiled heifer, seeing the young bull willingly nailed upon the Tree, weeping piteously cried aloud: Woe is me, O most beloved Child! What hath the ungrateful Hebrew gathering rendered unto Thee, desiring to make me childless of Thee, O dearly beloved?
 
 *Canon, whose acrostic is: Let Titus the pillar of monks be praised.[^9] Tone 8.*  
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Having traversed the water as dry land, and having escaped the Egyptian evil, the Israelite cried aloud: Let us sing unto our Deliverer and God!
 
@@ -251,7 +251,7 @@ The timeless Word of the Father, without a husband...
 === LEAF p10 === (Fol. 4v)
 ...thou didst bear, O sole Mother of God, as thou art higher than all creation.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou art the firm support of those who run unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.
 
@@ -279,7 +279,7 @@ O hope of Christians, most holy Virgin, Whom thou didst bear as God beyond mind 
 
 The undefiled ewe-lamb, beholding the Lamb and Shepherd hung dead upon the Tree, weeping said, crying aloud as a mother: How shall I endure Thy descent which is beyond word, O my Son, and Thy voluntary passions, O most good God?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Godhead.
 

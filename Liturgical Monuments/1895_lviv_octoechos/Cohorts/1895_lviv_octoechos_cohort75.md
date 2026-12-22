@@ -7,7 +7,7 @@
 
 *Both now:* Thou wast higher than all creatures, O All-immaculate One, having conceived God Who shattered the gates of death and broke the bars; therefore, O Pure One, we the faithful hymn thee as Mother of God.
 
-*Ode 8. Heirmos:* In the furnace Thy venerable Children imitated the Cherubim, chanting the thrice-holy hymn: Bless, sing the Lord, and supremely exalt Him unto all ages.
+*Ode 8. Irmos:* In the furnace Thy venerable Children imitated the Cherubim, chanting the thrice-holy hymn: Bless, sing the Lord, and supremely exalt Him unto all ages.
 
 *Troparion 1:* Valiantly wounded by the surge of tortures, the divine Martyrs, having passed through by grace into deep calm, reached the kingdom on high.
 
@@ -19,7 +19,7 @@
 
 *Both now:* The choir of women loved thee, O Virgin, as neighbor wholly to God, and was brought after thee unto the Master of all, praising thee with one accord, O Most Pure One.
 
-*Canon to the Departed. Heirmos:* From the flame Thou didst pour out dew for the holy Children, and didst consume with fire the sacrifice of the righteous one and the water; for Thou, O Christ, doest all things by the mere act of willing; Thee do we supremely exalt unto all ages.
+*Canon to the Departed. Irmos:* From the flame Thou didst pour out dew for the holy Children, and didst consume with fire the sacrifice of the righteous one and the water; for Thou, O Christ, doest all things by the mere act of willing; Thee do we supremely exalt unto all ages.
 
 *Troparion 1:* Steadfastly showing forth their struggles, they received crowns of victory, the...
 
@@ -34,7 +34,7 @@
 
 *My soul doth magnify the Lord.*
 
-*Ode 9. Heirmos:* O Virgin who didst receive from the Angel the "Rejoice," and gavest birth to thy Creator: save those who magnify thee.
+*Ode 9. Irmos:* O Virgin who didst receive from the Angel the "Rejoice," and gavest birth to thy Creator: save those who magnify thee.
 
 *Troparion 1:* As pure sheep ye were brought unto the Master, O Passion-bearing Martyrs: pray Him to save our souls.
 
@@ -46,7 +46,7 @@
 
 *Both now:* O Virgin who didst give birth to the Light, enlighten my soul, driving away the darkness of sin and of my slothfulness.
 
-*Canon to the Departed. Heirmos:* It is not possible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O All-pure One, the Word Incarnate appeared unto men; Whom magnifying with the heavenly hosts, we call thee blessed.
+*Canon to the Departed. Irmos:* It is not possible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O All-pure One, the Word Incarnate appeared unto men; Whom magnifying with the heavenly hosts, we call thee blessed.
 
 *Troparion 1:* Hope strengthened the choirs of the martyrs, and winged them with burning desire unto Thy love, prefiguring for them the truly unshaken rest to come; whereof vouchsafe the departed faithful, O Good One.
 
@@ -227,7 +227,7 @@ Station with all the saints and righteous ones, O Word, those whom Thou hast tra
 
 *On Saturday at Compline.*
 *Canon to the Most Holy Theotokos, Tone 7.*
-*Ode 1. Heirmos:* Unto Him Who shattered warfare with His arm, and submerged the three-tiered chariot riders, let us sing as unto our Deliverer God, for He hath been glorified.
+*Ode 1. Irmos:* Unto Him Who shattered warfare with His arm, and submerged the three-tiered chariot riders, let us sing as unto our Deliverer God, for He hath been glorified.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 

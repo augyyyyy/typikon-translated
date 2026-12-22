@@ -1,9 +1,9 @@
 [^2919]: Sessional Hymn: petition for deliverance from visible and invisible enemies through the intercession of the Theotokos.
 [^2920]: Psalm 82:17 [83:16]: "Fill their faces with dishonor; and they shall seek Thy name, O Lord" (Πλήρωσον τὰ πρόσωπα αὐτῶν ἀτιμίας / И҆спо́лни ли́ца и҆́хъ безче́стїѧ).
-[^2921]: Ode 4 Heirmos: Tone 6, based on Habakkuk 3:2.
+[^2921]: Ode 4 Irmos: Tone 6, based on Habakkuk 3:2.
 [^2922]: "the noble Joseph": Saint Joseph of Arimathea (ὁ εὐσχήμων Ἰωσήφ / бл҃гоѡбра́зный І҆ѡ́сифъ, Mark 15:43).
-[^2923]: Ode 5 Heirmos: Tone 6, based on Isaiah 26:9.
-[^2924]: Ode 6 Heirmos: Tone 6, based on Jonah 2:3-7.
+[^2923]: Ode 5 Irmos: Tone 6, based on Isaiah 26:9.
+[^2924]: Ode 6 Irmos: Tone 6, based on Jonah 2:3-7.
 [^2925]: Kontakion, Tone 8: Attributed to Saint Romanos the Melodist (fl. 6th c.), from his famous Kontakion *On the Crucifixion* (*Mary at the Cross*).
 [^2926]: Ikos: Continuation of Saint Romanos the Melodist's dialogue between the Virgin Mary and Christ on the way to Golgotha, alluding to the first miracle at Cana of Galilee (John 2:1-11).
 [^2927]: The Synaxarion for the Feast of the Compassion of the Most Holy Theotokos (*Сострада́нїе Прест҃ы́ѧ Бцⷣы* / *Compassio Beatae Mariae Virginis*), detailing its liturgical history and theological foundation.
@@ -16,11 +16,11 @@
 [^2934]: Luke 2:35: The prophecy of Saint Simeon at the Presentation: "Yea, a sword shall pierce through thine own soul also" (καὶ σοῦ δὲ αὐτῆς τὴν ψυχὴν διελεύσεται ῥομφαία / И҆ тебѣ́ же само́й дꙋ́шꙋ про́йдетъ ѻ҆рꙋ́жїе).
 [^2935]: Saint Augustine of Hippo (354–430), whose sermons on the Passion emphasize the spiritual martyrdom of Mary at the Cross (*passio cordis* / *martyrium spiritus*).
 [^2936]: Hebrews 12:2: "Looking unto Jesus the author and finisher of our faith" (ἀφορῶντες εἰς τὸν τῆς πίστεως ἀρχηγὸν καὶ τελειωτὴν Ἰησοῦν).
-[^2937]: Ode 7 Heirmos: Tone 6, based on the Prayer of the Three Holy Children in the Babylonian furnace (Daniel 3:49-50 [LXX]).
+[^2937]: Ode 7 Irmos: Tone 6, based on the Prayer of the Three Holy Children in the Babylonian furnace (Daniel 3:49-50 [LXX]).
 [^2938]: Luke 1:31-33: The Annunciation of the Archangel Gabriel to the Virgin Mary.
-[^2939]: Ode 8 Heirmos: Tone 6, based on the three youths in the furnace (Daniel 3) and the sacrifice of Elijah consumed with water upon Mount Carmel (1 Kings 18:38 [LXX 3 Kings 18:38]).
+[^2939]: Ode 8 Irmos: Tone 6, based on the three youths in the furnace (Daniel 3) and the sacrifice of Elijah consumed with water upon Mount Carmel (1 Kings 18:38 [LXX 3 Kings 18:38]).
 [^2940]: The printed Slavonic witness reads `волѧ́щꙋю`, an epigraphic error or misprint for `болѧ́щꙋю` ("grieving" / "in sorrow").
-[^2941]: Ode 9 Heirmos: Tone 6, canonical Byzantine Marian theophany heirmos.
+[^2941]: Ode 9 Irmos: Tone 6, canonical Byzantine Marian theophany irmos.
 [^2942]: Melodic model heading: Tone 6, Podoben: "The Angelic Powers" (А҆́гг҃лскїѧ предъиди́те Си́лы). Canonical incipit matching `data/liturgical_primitives_registry.json` (`POD.T6.ANGELSKIYA_SILY`).
 [^2943]: John 19:26-27: Christ speaking from the Cross to His Mother and to Saint John the Evangelist.
 [^2944]: Saint John the Evangelist and Theologian, honored in Byzantine hymnography under the title of "the virgin disciple" (*дѣ́вственникъ* / παρθένος).

@@ -1,4 +1,4 @@
-[^1613]: Tone 4, Ode 9 Heirmos model: *Безсѣ́менно рождество̀* (Byzantine Greek: Ἀσπόρου συλλήψεως / "Without seed was the conception, ineffable the birth").
+[^1613]: Tone 4, Ode 9 Irmos model: *Безсѣ́менно рождество̀* (Byzantine Greek: Ἀσπόρου συλλήψεως / "Without seed was the conception, ineffable the birth").
 [^1614]: The Kyivan source text reads *прѡ́чꙋю ст҃рть* (the remainder of the passion / fast), referring to the remaining portion of the Holy Forty Days Fast up to the Passion of Christ.
 [^1615]: Tone 4 Matins Aposticha Sticheron Idiomelon: *И҆́стинны стяжа́телю* (Byzantine Greek: Ἀληθείας κτητὰ / "O Possessor of truth").
 [^1616]: Scriptural allusion: Luke 18:9–14 (the Parable of the Publican and the Pharisee).
@@ -24,15 +24,15 @@
 [^1636]: Rubrical cross-references for the concurrences of the Holy Forty Martyrs of Sebaste (March 9), the Five Martyrs, or the Annunciation (March 25), pointing to folios 288r [p288], 412r [p412], and 498r [p498].
 [^1637]: Saturday of the Fourth Week (Mid-Lent). In the Studite and Kyivan traditions, Saturday Matins features a Four-Ode Canon (*Четверопѣ́снецъ*) covering Odes 6, 7, 8, and 9.
 [^1638]: The Acrostic of the Saturday Four-Ode Canon by St. Joseph the Hymnographer: *Пѣ́снь на Мч҃нки* ("A Song unto the Martyrs").
-[^1639]: Tone 4, Ode 6 Heirmos model: *Въ пꙋчи́нѣ жите́йстѣй* (Byzantine Greek: Ἐν πελάγει τοῦ βίου / "In the surge of the sea of life").
-[^1640]: Tone 4, Ode 6 Heirmos model (Second Canon by St. Theodore the Studite): *Согрѣше́нїй бꙋ́рею* (Byzantine Greek: Τῶν πταισμάτων τῇ ζάλῃ / "Tossed by the tempest of transgressions").
+[^1639]: Tone 4, Ode 6 Irmos model: *Въ пꙋчи́нѣ жите́йстѣй* (Byzantine Greek: Ἐν πελάγει τοῦ βίου / "In the surge of the sea of life").
+[^1640]: Tone 4, Ode 6 Irmos model (Second Canon by St. Theodore the Studite): *Согрѣше́нїй бꙋ́рею* (Byzantine Greek: Τῶν πταισμάτων τῇ ζάλῃ / "Tossed by the tempest of transgressions").
 [^1641]: Scriptural citation: Psalm 67:36 LXX (Ps. 68:35 Masoretic): "Wondrous is God in His saints, the God of Israel."
 [^1642]: Scriptural citation: Psalm 24:13 LXX (Ps. 25:13 Masoretic): "Their soul shall dwell among good things."
-[^1643]: Tone 4, Ode 7 Heirmos model: *Ѻ҆́бразꙋ зла́томꙋ* (Byzantine Greek: Εἰκόνος χρυσῆς ἐν πεδίῳ Δεηρᾷ / "When the golden image was worshipped on the plain of Dura").
-[^1644]: Tone 4, Ode 7 Heirmos model (Second Canon by St. Theodore the Studite): *Гла́сый на Горѣ̀* (Byzantine Greek: Ὁ λαλήσας ἐν ὄρει / "Thou Who didst speak on the Mountain with Moses").
+[^1643]: Tone 4, Ode 7 Irmos model: *Ѻ҆́бразꙋ зла́томꙋ* (Byzantine Greek: Εἰκόνος χρυσῆς ἐν πεδίῳ Δεηρᾷ / "When the golden image was worshipped on the plain of Dura").
+[^1644]: Tone 4, Ode 7 Irmos model (Second Canon by St. Theodore the Studite): *Гла́сый на Горѣ̀* (Byzantine Greek: Ὁ λαλήσας ἐν ὄρει / "Thou Who didst speak on the Mountain with Moses").
 [^1645]: Scriptural allusion: 3 Kings 19:18 LXX (1 Kings 19:18 Masoretic): the seven thousand who did not bow the knee to Baal.
 [^1646]: Scriptural citation: Psalm 15:3 LXX (Ps. 16:3 Masoretic): "Unto the saints that are in His earth has the Lord made wonderful all His desires in them."
 [^1647]: Scriptural citation: Psalm 64:5 LXX (Ps. 65:4 Masoretic): "Blessed are they whom Thou hast chosen and taken to Thyself."
 [^1648]: Scriptural type: Exodus 3:2–4. The Burning Bush on Mount Sinai as a prefiguration of the Virginal Conception.
-[^1649]: Tone 4, Ode 8 Heirmos model: *Въ ѻ҆́гни пла́меннѣ* (Byzantine Greek: Ἐν πυρὶ φλογώδει / "In the flaming fire").
+[^1649]: Tone 4, Ode 8 Irmos model: *Въ ѻ҆́гни пла́меннѣ* (Byzantine Greek: Ἐν πυρὶ φλογώδει / "In the flaming fire").
 [^1650]: Scriptural allusions: Mark 9:44, 48 ("where their worm dieth not"); Matthew 8:12, 22:13, 25:30 ("the outer darkness: there shall be weeping and gnashing of teeth").

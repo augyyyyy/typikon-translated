@@ -38,7 +38,7 @@ The Jordan ministers with its streams, and John stretches forth a corruptible ha
 
 *Glory and now, the same.*
 
-*Canon of the Feast, in 6, Tone 2. Ode 1. Heirmos:*
+*Canon of the Feast, in 6, Tone 2. Ode 1. Irmos:*
 Israel traversed the surging storm of the sea, which straightway appeared as dry land; but the black deep completely engulfed the Egyptian captains, a watery grave spread over them by the mighty power of the Beneficent Hand.[^1495]
 
 *Troparion:*
@@ -49,7 +49,7 @@ O unoriginate Word, when he was buried together with Thee in the streams, Thou d
 
 *Another Canon of the Martyrs, whose acrostic is: "I honor the glory of Thy martyrs, O Savior. Joseph." Tone 8.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us sing unto the Lord, all ye people, Who submerged Pharaoh in the Red Sea, singing a song of victory, for He is glorified.[^1498]
 
 *Troparion:*
@@ -67,7 +67,7 @@ Stem the streams of my sins, O all-immaculate Birthgiver of God, having slain de
 === LEAF p243 ===
 *Another Canon of the Venerable Fathers, whose acrostic is: "To sing the suffering, the great glory of the fathers. Joseph." Tone 4.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Israel of old traversed the deep of the Red Sea with dry feet, and by the cross-shaped hands of Moses conquered the power of Amalek in the wilderness.[^1503]
 
 *Troparion:*
@@ -82,7 +82,7 @@ The Lord, the Giver of light, enlightened your fasting with endurance, O servant
 *Theotokion:*
 He Who is the Lord by nature, Whom nothing can contain, is contained within thee, O Lady; having become man in His tender compassion, that in His ineffable love for mankind He might save men.[^1507]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 As many of us as have been loosed from the snares of old, and from the food of lions whose jaw-teeth are crushed, let us rejoice and open wide our mouth, weaving with words a melody of words unto Him Who delights in His gifts bestowed upon us.[^1508]
 
 *Troparion:*
@@ -91,7 +91,7 @@ He who of old planted mortality in creation, taking the form of the baneful beas
 *Troparion:*
 The Master draws unto Himself nature formed by God, buried within the bounds of the tyrant's belly; the renewal of the earthborn is born again, as the Master sovereignly accomplishes the work; for He has come, desiring to cleanse it.[^1510]
 
-*Another [Canon of the Martyrs]. Heirmos:*
+*Another [Canon of the Martyrs]. Irmos:*
 Plant Thy fear, O Lord, in the hearts of Thy servants, and be Thou our confirmation, who call upon Thee in truth.[^1511]
 
 *Troparion:*
@@ -108,7 +108,7 @@ Ye cast down the shrines of deceit, and as guileless martyrs of Christ ye raised
 *Theotokion:*
 The flaming sword which turned every way of old gives way to me, being ashamed of the spear that pierced Him Who was born of thee, O Virgin Mother.[^1515]
 
-*Another [Canon of the Venerable Fathers]. Ode 3. Heirmos:*
+*Another [Canon of the Venerable Fathers]. Ode 3. Irmos:*
 Not in wisdom, nor in power, nor in riches do we boast, but in Thee, the hypostatic Wisdom of the Father, O Christ; for there is none holy save Thee, O Lover of mankind.[^1516]
 
 *Troparion:*
@@ -141,7 +141,7 @@ being conformed unto the passions of Christ; therefore ye also endured the barba
 *Both now, the same Podoben (Подо́бенъ то́йже):*
 Thou didst sanctify the Jordan's streams, and didst shatter the dominion of sin, O Christ our God. Thou didst bow Thyself beneath the hands of the Forerunner, and didst save the human race from deception: therefore we pray Thee, save our souls.[^1525]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Purified by the fire of mystical contemplation, the prophet sang the renewal of mankind; he lifted up his voice, clapping by the Spirit, declaring the incarnation of the ineffable Word, by Whom the dominions of the mighty were broken.[^1526]
 
 *Troparion:*
@@ -153,7 +153,7 @@ Having foreseen the very Word spoken of, clearly the herald cried unto creation:
 *Troparion:*
 Bearing in Himself life-creating pasture, God the Word snatches away, running against the nests of serpents with many snares; He casts them down, and ensnares him who wounded the whole race of the world; having destroyed him, He delivers creation.[^1529]
 
-*Another [Canon of the Martyrs]. Ode 4. Heirmos:*
+*Another [Canon of the Martyrs]. Ode 4. Irmos:*
 I heard, O Lord, the mystery of Thy dispensation, I considered Thy works, and I glorified Thy divinity.[^1530]
 
 *Troparion:*
@@ -168,7 +168,7 @@ Suspended and scraped, and afflicted with wounds, thou didst remain unyielding, 
 *Theotokion:*
 As the Mother of the Word, O all-pure one, call me to repentance, who am slumbering in despondency and covered over with sin.[^1534]
 
-*Another [Canon of the Venerable Fathers]. Ode 4. Heirmos:*
+*Another [Canon of the Venerable Fathers]. Ode 4. Irmos:*
 Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her station, worthily crying out: Glory to Thy power, O Lord![^1535]
 
 *Troparion:*
@@ -186,7 +186,7 @@ Priests, and elders, and youths, who dwelt in Mount Raithu and Sinai, became mar
 *Theotokion:*
 The pre-eternal Lord, appearing from the Virgin as a new infant and becoming man, remakes mankind. Unto Him let us sing: Glory to Thy power, O Lord![^1539]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Washed clean by the purification of the Spirit from the dark and defiled venom of the enemy, we have entered upon a new unerrant path, leading unto inaccessible joy, accessible only to those with whom God is reconciled.[^1540]
 
 *Troparion:*
@@ -195,7 +195,7 @@ Seeing him whom He formed from the dust bound in the darkness of transgressions 
 *Troparion:*
 With piety let us earnestly run to the most pure streams of the saving flow, beholding the Word from the incorrupt One, bringing the ladles of divine thirst, sweetly healing the disease of the world.[^1542]
 
-*Another [Canon of the Martyrs]. Ode 5. Heirmos:*
+*Another [Canon of the Martyrs]. Ode 5. Irmos:*
 Why hast Thou cast me off from Thy face, O unwaning Light, and an alien darkness has covered me, the wretched one? But convert me, and unto the light of Thy commandments direct my paths, I pray.[^1543]
 
 *Troparion:*
@@ -214,7 +214,7 @@ How good, how fair, how radiant with purity thou art: thou didst incarnate
 === LEAF p247 ===
 the Word Who is fair in beauty, and didst bear Him Who through the wealth of goodness divinely grants being unto all, O Virgin Mother.[^1547]
 
-*Another [Canon of the Venerable Fathers]. Ode 5. Heirmos:*
+*Another [Canon of the Venerable Fathers]. Ode 5. Irmos:*
 Thou, my Lord, hast come into the world as light, a holy Light turning from gloomy ignorance those that hymn Thee in faith.[^1548]
 
 *Troparion:*
@@ -229,7 +229,7 @@ Ye were accounted worthy to behold the beauty of God, receiving eternal rejoicin
 *Theotokion:*
 Thou didst give birth to God beyond word and thought; and after giving birth thou didst remain as before birth a virgin, O pure one, joyous in God.[^1552]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 With an all-blessed voice the Father declared Him Whom He brought forth from the womb, the Desired One: "This is He," He says, "this connatural Son, being radiant, sprang forth from the human race: My living Word, and a man through providence."[^1553]
 
 *Troparion:*
@@ -238,7 +238,7 @@ The prophet who spent three evenings strangely in the belly of the sea monster o
 *Troparion:*
 Above the all-luminous scriptures of the heavens, the disciple beholds the Spirit sent from the Father, abiding upon the most pure Word, having descended like a dove in an ineffable manner; and He is made manifest unto the people who have come unto the Master.[^1555]
 
-*Another [Canon of the Martyrs]. Ode 6. Heirmos:*
+*Another [Canon of the Martyrs]. Ode 6. Irmos:*
 I will pour out my prayer unto the Lord, and unto Him will I declare my sorrows; for my soul is full of evils, and my life has drawn nigh unto Hades; and I pray like Jonah: Lead me up from corruption, O God.[^1556]
 
 *Troparion:*
@@ -256,7 +256,7 @@ by the steps of faith, consuming the resistance of the persecutors by both words
 *Theotokion:*
 O Virgin, as thou art merciful and all-holy, heal the passions of my feeble soul, and the sickness of my heart, and the multiform turns of my mind, and calm the fierce surging of my evils, I pray.[^1560]
 
-*Another [Canon of the Venerable Fathers]. Ode 6. Heirmos:*
+*Another [Canon of the Venerable Fathers]. Ode 6. Irmos:*
 "I will sacrifice to Thee with the voice of praise, O Lord," the Church cries unto Thee, having been cleansed from the blood of demons by the blood which flowed for mercy's sake from Thy side.[^1561]
 
 *Troparion:*
@@ -277,7 +277,7 @@ Thou hast appeared this day unto the inhabited world, and Thy light, O Lord, has
 *Ikos:*
 Upon Galilee of the Gentiles, upon the land of Zebulun and the territory of Naphtali, as the prophet said, a great light has shone forth, even Christ: a bright beam appeared unto those in darkness, shining out from Bethlehem, yet more from Mary the Lord, the Sun of righteousness, shines rays upon all the inhabited world. Therefore, all ye that are naked from Adam, come, let us clothe ourselves in Him, that we may be warmed; for He covers the naked and enlightens the dark. Thou hast come and appeared, the unapproachable Light.[^1567]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The lofty flame of the furnace, bearing the pious youths, scorched the dragon's heads with a stream; having stilled the unbearable gloom of sin, it washes away all things by the dew of the Spirit.[^1568]
 
 *Troparion:*
@@ -292,7 +292,7 @@ When the Jordan was divided of old, the Israelite people passed through on dry l
 *Troparion:*
 We know that of old the all-ruinous flood mercifully brought all unto destruction through Thee; O Thou Who didst marvelous and strange deeds! And now in Thy tender compassion and for the salvation of man, O Christ, Thou hast drowned sin.[^1571]
 
-*Another [Canon of the Martyrs]. Ode 7. Heirmos:*
+*Another [Canon of the Martyrs]. Ode 7. Irmos:*
 The Hebrew youths boldly trod down the flame in the furnace, and changed the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages.[^1572]
 
 *Troparion:*
@@ -307,7 +307,7 @@ He Who wonderfully saved the prophet held fast from the belly of the whale saves
 *Theotokion:*
 Thou didst dwell in the all-immaculate Virgin, Who abolished the curse of Eve, pouring forth streams of purple dye unto those who cry: Blessed art Thou, O Lord God, unto the ages.[^1576]
 
-*Another [Canon of the Venerable Fathers]. Ode 7. Heirmos:*
+*Another [Canon of the Venerable Fathers]. Ode 7. Irmos:*
 In the Persian furnace, Abraham's youths, burned rather by the love of piety than by the flame, cried out: Blessed art Thou in the temple of Thy glory, O Lord.[^1577]
 
 *Troparion:*
@@ -324,7 +324,7 @@ The jar that received the manna of old truly prefigured thee manifestly, who bar
 
 
 === LEAF p250 ===
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Creation is known to be free, and those previously darkened are known as sons of light; the prince of darkness alone groans. Now let the formerly wretched inheritance of the nations fervently bless the Cause.[^1582]
 
 *Troparion:*
@@ -333,7 +333,7 @@ The three godlike youths, bedewed in the fire and illuminated with three all-lum
 *Troparion:*
 Let all earthly nature be made white, being led up now from the fall unto heaven; for by the Word, by Whom all things are upheld, having washed in the flowing streams, it has escaped former transgressions, washed most brilliantly.[^1584]
 
-*Another [Canon of the Martyrs]. Ode 8. Heirmos:*
+*Another [Canon of the Martyrs]. Ode 8. Irmos:*
 The Chaldean tyrant furiously kindled the furnace sevenfold for the pious; but seeing them saved by a greater power, he cried unto the Creator and Redeemer: Ye children, bless; ye priests, sing praises; ye people, supremely exalt Him unto all ages.[^1585]
 
 *Troparion:*
@@ -348,5 +348,5 @@ When the tormentor scraped thy sides with claws and mercilessly cut thee with sw
 *Theotokion:*
 He Who is in every way perfect and unapproachable by nature appeared approachable unto me, clothed in flesh from thee who knewest not wedlock; earnestly pray Him to scatter the burden of my lawlessness and to save those who sing: Ye priests, bless; ye people, supremely exalt the Lord unto the ages.[^1589]
 
-*Another [Canon of the Venerable Fathers]. Ode 8. Heirmos:*
+*Another [Canon of the Venerable Fathers]. Ode 8. Irmos:*
 Stretching forth his hands, Daniel shut the lions' mouths in the pit; and the youths, lovers of piety, girded with virtue, quenched the power of the fire, crying out: Bless the Lord, all ye works of the Lord.[^1590]

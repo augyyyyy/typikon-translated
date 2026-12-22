@@ -40,14 +40,14 @@ Finding begins with Tuesday after the Sunday of the Samaritan Woman (the 5th aft
 **At Great Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Feast, and 4 of the Saint; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
-3. Prokimenon of the day, and 3 Readings of the Saint.
+3. Prokeimenon of the day, and 3 Readings of the Saint.
 4. Aposticha of the Feast; only the Doxastikon of the Saint.
 5. Troparion of the Saint; **"Glory... Both now..."**, of the Feast.
 
 **At Great Matins**
 1. At **"God is the Lord"** (*Богъ Господь*), Troparion of the Feast twice; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
 2. The first two Sessional Hymns of the Feast; after the Polyeleos with the Magnifications, two Sessional Hymns of the Saint, then **"Glory..."**, his Sessional Hymn after the Polyeleos; **"Both now..."**, of the Feast. All the rest up to the Canon is of the Saint.
-3. 3 Canons for 14: the first of the Feast with the Heirmos for 6, and of the Saint for 4, and the second of the Feast for 4. Katavasia
+3. 3 Canons for 14: the first of the Feast with the Irmos for 6, and of the Saint for 4, and the second of the Feast for 4. Katavasia
 
 ---
 
@@ -62,7 +62,7 @@ At all [the Hours], Troparion of the Feast; **"Glory..."**, of the Saint; Kontak
 
 **At the Divine Liturgy**
 1. Troparion of the Feast and of the Saint; **"Glory..."**, Kontakion of the Saint; **"Both now..."**, of the Feast.
-2. Prokimenon, Alleluia, and Communion Hymn of the Feast and of the Saint; Epistle and Gospel of the day and of the Saint.
+2. Prokeimenon, Alleluia, and Communion Hymn of the Feast and of the Saint; Epistle and Gospel of the day and of the Saint.
 
 **June** <a id="june"></a>
 
@@ -104,7 +104,7 @@ They have the following 11 cases:
 **and June 29: The Holy Preeminent Apostles Peter and Paul**
 
 These two Feasts, as also the Beheading of the Precious Head of the Forerunner, have the general Typikon of a Saint with Vigil; nevertheless they surpass a Saint with Vigil in the following points:
-1. At Matins, before their Canon, the Canon of the Theotokos is not taken, but only their two Canons for 14: the Heirmos of the 1st Canon twice, then the Troparia of both Canons for 12, that is, 6 of the one, and 6 of the other.
+1. At Matins, before their Canon, the Canon of the Theotokos is not taken, but only their two Canons for 14: the Irmos of the 1st Canon twice, then the Troparia of both Canons for 12, that is, 6 of the one, and 6 of the other.
 2. At the Divine Liturgy, the Epistle and Gospel are read only of the Feast; but that of the day is read a day earlier, as on the Dominical and Marian Feasts.
 3. Their Service is not celebrated on a single day, but on two; nevertheless on the second day their Service is of daily rank, and joined with the Service of the Octoechos and of the Saint of the day, so that the Octoechos occupies the first place, the Forerunner or the Preeminent Apostles the second, according to the Typikon of a Saint for 4, and the Saint of the day the third. It is fitting also to take their Troparion and Kontakion of the second day likewise at the Hours and at the Divine Liturgy.
 
@@ -131,7 +131,7 @@ For the 3rd case, that is, at the Apodosis of the Eucharist, the Order is accord
 
 account here at Small Vespers after the Stichera at **"Lord, I have cried"** (*Господи воззвахъ*) and at the Aposticha is sung **"Both now..."**, the Sticheron of the Feast; after the Troparion of the Saints: **"Glory... Both now..."**, Troparion of the Feast; likewise also at the Litiya, the Stichera of the Saints with **"Both now..."** of the Feast; at the Blessing of Loaves, the Troparion of the Saints twice, and **"O Theotokos and Virgin"** (*Богородице Дѣво*) once[^447].
 
-With respect to the Feast of the Compassion, with which these Saints can collide, according to our opinion (for the Typikon contains nothing), the Order is to be according to the Typikon of the Theologian of May 8, when he occurs on the Feast of the Ascension, here on p. 333. Nevertheless, since the Compassion does not have an All-Night Vigil, on this account at Small Vespers all is sung only of the Saints; at Great Matins all the Sessional Hymns will be of the Saints; **"Glory... Both now..."**, of the Feast; all the rest up to the Canon is only of the Saints; the Canon of the Feast with the Heirmos for 6, and of the Saints for 8. If June 25 and 30, that is, the second day of the Feast of these Saints, occurs with the Compassion of the Most Holy Theotokos, then their Service is taken at Compline.
+With respect to the Feast of the Compassion, with which these Saints can collide, according to our opinion (for the Typikon contains nothing), the Order is to be according to the Typikon of the Theologian of May 8, when he occurs on the Feast of the Ascension, here on p. 333. Nevertheless, since the Compassion does not have an All-Night Vigil, on this account at Small Vespers all is sung only of the Saints; at Great Matins all the Sessional Hymns will be of the Saints; **"Glory... Both now..."**, of the Feast; all the rest up to the Canon is only of the Saints; the Canon of the Feast with the Irmos for 6, and of the Saints for 8. If June 25 and 30, that is, the second day of the Feast of these Saints, occurs with the Compassion of the Most Holy Theotokos, then their Service is taken at Compline.
 
 **July** <a id="july"></a>
 
@@ -213,7 +213,7 @@ After **"It is truly right"** (*Достойно есть*), the Kontakion of th
 **At Matins**
 1. At **"God is the Lord"** (*Богъ Господь*), Troparion of the Cross twice; **"Glory..."**, of the Saint; **"Both now..."**, of the Cross.
 2. Both Sessional Hymns of the Octoechos.
-3. 3 Canons for 14: one of the Octoechos for 6, and of the Cross for 4, and of the Saint for 4. Katavasia after the 3rd, 6th, 8th, and 9th Ode, the Heirmos of the last Canon. After the 3rd Ode, Sessional Hymn of the Saint; **"Glory... Both now..."**, of the Forefeast[^458]; after the 6th Ode, Kontakion and Ikos of the Saint; after the 9th Ode, Exaposteilarion of the Octoechos; **"Glory..."**, of the Saint; **"Both now..."**, of the Cross.
+3. 3 Canons for 14: one of the Octoechos for 6, and of the Cross for 4, and of the Saint for 4. Katavasia after the 3rd, 6th, 8th, and 9th Ode, the Irmos of the last Canon. After the 3rd Ode, Sessional Hymn of the Saint; **"Glory... Both now..."**, of the Forefeast[^458]; after the 6th Ode, Kontakion and Ikos of the Saint; after the 9th Ode, Exaposteilarion of the Octoechos; **"Glory..."**, of the Saint; **"Both now..."**, of the Cross.
 4. Aposticha of the Octoechos; **"Glory..."**, of the Saint; **"Both now..."**, of the Cross.
 5. At the conclusion, Troparion of the Saint; **"Glory... Both now..."**, of the Cross.
 
@@ -266,7 +266,7 @@ All is according to the general Typikon of an Afterfeast with a Saint without Po
 === LEAF p356 ===
 
 (*покланяемся*)); or before the veneration to take up also the Order of the Blessing of Water, according to the Typikon set down here for weekdays in item 5.
-2. At the Divine Liturgy: The entire Service is taken first of Sunday, then of the Cross; but of the Saints, since they do not have a Polyeleos, we usually omit; but if anyone wills to take this also, then the Prokimena, Alleluias, and Communion Hymns will be only two: of the Cross and of the Saints; the Epistles and Gospels, however, three: of the day, of the Cross, and of the Saints[^462].
+2. At the Divine Liturgy: The entire Service is taken first of Sunday, then of the Cross; but of the Saints, since they do not have a Polyeleos, we usually omit; but if anyone wills to take this also, then the Prokeimena, Alleluias, and Communion Hymns will be only two: of the Cross and of the Saints; the Epistles and Gospels, however, three: of the day, of the Cross, and of the Saints[^462].
 
 **August 6: The Transfiguration of Our Lord**
 
@@ -315,7 +315,7 @@ After **"It is truly right"** (*Достойно есть*), Kontakion of the Im
 **At Matins**
 1. At **"God is the Lord"** (*Богъ Господь*), Troparion of the Image twice; **"Glory... Both now..."**, of the Feast.
 2. After the first and second Kathisma, Sessional Hymn of the Image; **"Glory... Both now..."**, of the Dormition.
-3. 2 Canons for 12: of the Dormition with the Heirmos for 6, and of the Image for 6; Katavasia of the Dormition, after each Ode. After the 3rd Ode, Kontakion and Ikos of the Dormition, and Sessional Hymn of the Image;
+3. 2 Canons for 12: of the Dormition with the Irmos for 6, and of the Image for 6; Katavasia of the Dormition, after each Ode. After the 3rd Ode, Kontakion and Ikos of the Dormition, and Sessional Hymn of the Image;
 
 ---
 
@@ -331,7 +331,7 @@ At all [the Hours], Troparion of the Image; **"Glory..."**, of the Dormition. Ko
 
 **At the Divine Liturgy**
 1. Troparion of the Image and of the Dormition; **"Glory..."**, Kontakion of the Image; **"Both now..."**, of the Dormition.
-2. Prokimenon, Alleluia, and Communion Hymn only of the Image; Epistle and Gospel of the Image, then of the day.
+2. Prokeimenon, Alleluia, and Communion Hymn only of the Image; Epistle and Gospel of the Image, then of the day.
 
 **2. On Sunday**
 
@@ -352,7 +352,7 @@ After **"It is truly right"** (*Достойно есть*), Kontakion of the Im
 **At Great Matins**
 1. At **"God is the Lord"** (*Богъ Господь*), Resurrectional Troparion twice; **"Glory..."**, of the Image; **"Both now..."**, of the Dormition.
 2. All the rest up to the Canon is Resurrectional as usual.
-3. 3 Canons for 14: Resurrectional with the Heirmos for 4, and of the Dormition for 4, and of the Image for 6. Katavasia of the day. After the 3rd Ode, Kontakion and Ikos of the Dormition, and Sessional Hymn of the Image; **"Glory... Both now..."**, of the Dormition; after the 6th Ode, Kontakion and Ikos of the Image; after the 9th Ode, **"Holy is the Lord our God"** (*Святъ Господь Богъ нашъ*), then Resurrectional Exaposteilarion; **"Glory..."**, of the Image; **"Both now..."**, of the Dormition.
+3. 3 Canons for 14: Resurrectional with the Irmos for 4, and of the Dormition for 4, and of the Image for 6. Katavasia of the day. After the 3rd Ode, Kontakion and Ikos of the Dormition, and Sessional Hymn of the Image; **"Glory... Both now..."**, of the Dormition; after the 6th Ode, Kontakion and Ikos of the Image; after the 9th Ode, **"Holy is the Lord our God"** (*Святъ Господь Богъ нашъ*), then Resurrectional Exaposteilarion; **"Glory..."**, of the Image; **"Both now..."**, of the Dormition.
 4. At the Praises, 8 Stichera: 4 Resurrectional, and 4 of the Image, with their two verses; **"Glory..."**, Evangelical Sticheron; **"Both now..."**: **"Most blessed art Thou"** (*Преблагословенна*).
 5. After the Great Doxology, one of the two usual Resurrectional Troparia.
 6. The Dismissal, as at Vespers.

@@ -7,10 +7,10 @@ Woe is me, O my wretched soul! Having received authority from God to enjoy the t
 *Now and ever, and unto ages of ages. Amen. Theotokion:*
 O Virgin Mother of God, who as a daughter of Adam by descent, yet by grace art the Mother of Christ God, call me back now who have been exiled from Eden.
 
-*For the Katavasia we sing the Heirmos of the present Canon:*[^203]
+*For the Katavasia we sing the Irmos of the present Canon:*[^203]
 *Katavasia:* Traversing the deep on foot as on dry land, Israel, beholding the pursuer Pharaoh drowned, cried aloud: Let us sing a song of victory unto God.
 
-*Ode 3. Heirmos: There is none holy as Thou, O Lord:*
+*Ode 3. Irmos: There is none holy as Thou, O Lord:*
 The deceitful serpent, once envious of my honor, whispered deceit into Eve's ears, by whom I was deceived and exiled, woe is me, from the dance of life.
 
 Stretching forth my hand presumptuously, I tasted of the tree of knowledge, of which God had commanded me in no wise to partake, and I was bitterly cast out from divine glory.
@@ -40,7 +40,7 @@ We, the unworthy, shall never be silent, O Mother of God, in speaking of thy mig
 *Then the reading from the Theologian [St. Gregory Nazianzen], In the Plague of Hail, of which the beginning is: "What shall we say, who are unexpectedly praised?"*[^206]
 *And we make two pauses.*
 
-*Ode 4. Heirmos: Christ is my power:*
+*Ode 4. Irmos: Christ is my power:*
 I, passionate one, was deemed worthy of honor from Thee, O Master, in Eden. Woe is me, how was I deceived, and envied by the devil, and cast out from Thy presence!
 
 Lament for me, O angelic ranks, beauties of Paradise, and the splendor of the trees there, for I was miserably deceived and rejected God.[^207]
@@ -56,7 +56,7 @@ O Holy Sovereign Lady, who didst open the gates of Paradise unto all the faithfu
 *Katavasia:*
 Christ is my power, God and Lord, the venerable Church sings in godly manner, crying aloud from a pure mind, keeping festival in the Lord.
 
-*Ode 5. Heirmos: By Thy divine light:*
+*Ode 5. Irmos: By Thy divine light:*
 The enemy, the hater of mankind, once envying me my prosperous life in Paradise, tripped me up in the form of a serpent, and made me a stranger to everlasting glory.
 
 I lament and weep in soul, and I seek to add an abundance of tears to my eyes, when I look and perceive my nakedness, which I incurred from transgression.
@@ -70,7 +70,7 @@ All we the faithful proclaim thee as the mystical bridal chamber of glory, O all
 *Katavasia:*
 With Thy divine light, O Good One, illumine, I pray Thee, the souls of those who early watch for Thee with love, that they may know Thee, O Word of God, as the true God, Who calls them from the gloom of sin.
 
-*Ode 6. Heirmos: The sea of life:*
+*Ode 6. Irmos: The sea of life:*
 Thou didst clothe me with a God-woven garment in Eden, O Savior, as One compassionate; but I transgressed Thy commandment, believing the deceitful one, and was seen naked, wretched that I am.
 
 O my all-passionate soul, thou hast departed from God; by thy carelessness thou hast been deprived of the enjoyment of Paradise; thou hast been separated from the angels; thou hast brought thyself into corruption. Oh, what a fall!
@@ -107,7 +107,7 @@ On this day we make remembrance of the expulsion of the first-fashioned Adam fro
 === LEAF p74 ===
 perishing through Satan, was born of the Holy Virgin, and having lived excellently, showed us the path by the opposites of those things, that is, by fasting and humility, and having wisely overcome him who deceived us, brought us back again to our ancient inheritance. Desiring therefore to present all these things, the God-bearing Fathers present throughout the Triodion first the Old Testament events, of which the first is the creation and the expulsion of Adam from food, of which we now make remembrance; then also the rest through the words of Moses and the prophets, and briefly of David, adding certain things from grace. Then in order also the events of the New Testament, of which the first is the Annunciation, by the unutterable providence of God, ever found in the holy Forty Days; then through Lazarus and the Bearing of Palms, and the Holy Great Week through the reading of the sacred Gospel, and the very holy and saving Passions of Christ, chanted according to tone.[^212] Then also through the Resurrection and the rest, even unto the Descent of the Holy Spirit, through the reading of the sacred Acts, how the proclamation was made and gathered all the saints; for the Acts confirm the Resurrection because of the miracles. Because, therefore, on account of Adam's not fasting even once, we suffered so great things, the remembrance of this is presented now at the entrance of the holy Forty Days, that remembering how great an evil not fasting introduced, we may hasten joyfully to embrace and keep the Fast; so that, having obtained through weeping, fasting, and humbling ourselves until God visit us what Adam failed to attain (namely deification), for without these it is not easy to receive what we lost. Be it known, moreover, that this holy and Great Forty Days is the tithe of the whole year.[^213] For since through laziness we do not wish to fast continually and to cease from evil deeds, the Apostles and divine Fathers handed this down as a kind of harvest for souls, that whatever unseemly things we committed during the whole year, we may cleanse with contrition and fasting, being humbled; which Fast we are also bound to keep most carefully. But also the other three fasts: of the holy Apostles, I mean, of the Mother of God, and of the Nativity of Christ, the divine Apostles established for the four seasons of the year, honoring this Forty Days above all on account of the holy Passions, and because Christ fasted this and was glorified, and Moses, having fasted forty days, received the law; and Elijah likewise, and Daniel, and as many as were proven before God. And that fasting is a good thing is shown by the contrary through Adam. For this reason the expulsion of Adam was devised here by the holy Fathers. By Thine unutterable tender-heartedness, O Christ our God, make us worthy of the food of Paradise, and have mercy on us, as the only Lover of mankind. Amen.
 
-*Ode 7. Heirmos: A dewy furnace:*[^214]
+*Ode 7. Irmos: A dewy furnace:*[^214]
 Thou Who rulest over all the ages, O Lord, Who didst fashion me by Thy will: despise me not, O God, who was once envied by the deceitful serpent and provoked Thee to anger, O Savior, but call me back.
 
 I have clothed myself in shameful garments, woe is me, instead of radiant apparel; I weep over my ruin, O Savior, and with faith cry aloud unto Thee, O Good One: Despise me not, O God, but call me back.
@@ -121,7 +121,7 @@ Receive my suppliant prayer, O All-Immaculate One, by thy mercy, and grant me fo
 *Katavasia:*
 The angel made the furnace produce dew for the venerable youths, but the burning command of God persuaded the Chaldeans to cry aloud to the tormentor: Blessed art Thou, O God of our fathers.
 
-*Ode 8. Heirmos: From the flame unto the venerable ones:*
+*Ode 8. Irmos: From the flame unto the venerable ones:*
 Of old, with manifold gifts Thou didst honor the work of Thy hands, O only Lover of mankind; but the fierce serpent, woe is me, deceived me with his hissing, stripping me of present good things.
 
 Why didst thou listen to bitter counsel, and wast disobedient to the divine command? Woe is me, humble soul that hast grieved God, though ordained to glorify Him ever with the angels!
@@ -137,7 +137,7 @@ We hymn thee as the light-bearing dwelling of God's incarnation, O Mary full of 
 *Katavasia:*[^215]
 *From the flame Thou didst shed dew upon the venerable ones, and the sacrifice of the righteous one Thou didst consume with water; for Thou, O Christ, doest all things by the mere act of willing: Thee do we exalt supremely unto all ages.*
 
-*Ode 9. Heirmos: God cannot be seen by men:*
+*Ode 9. Irmos: God cannot be seen by men:*
 Sweet was the fruit of knowledge that appeared in Eden, bringing destruction through food, yet its end became gall. Woe is me, passionate soul, how intemperance made thee an exile from eating in Paradise!
 
 O God of all, Lord of mercy, look with compassion upon my lowliness, and send me not far away from divine Eden, so that beholding the beauty whence I fell, I may strive again with lamentations to regain what I lost.

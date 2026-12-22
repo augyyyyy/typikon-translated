@@ -4,7 +4,7 @@
 *Theotokion:*
 The inanimate jar of old betokened thee as the animate jar, O Birthgiver of God; for thou didst bear Christ, the Manna of life, Who takes away the bitterness of death, the true Sweetness and Illumination of the world.[^777]
 
-*Other Canon. Ode 7. Heirmos:*
+*Other Canon. Ode 7. Irmos:*
 *The Hebrew youths in the furnace trampled down the flame with boldness, and changed the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages![^778]*
 
 *Troparion:*
@@ -16,7 +16,7 @@ O the goodly merchandise of thine! By the bitterness of blood, O God-wise one, t
 *Theotokion:*
 With the choirs of virgins thou dancest, O most marvelous maiden Febronia, crying unto the Virgin Mother of God: Blessed, O all-pure one, is the Fruit of thy womb!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Sevenfold did the Chaldean tormentor furiously kindle the furnace for the godly; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages![^779]*
 
 *Troparion:*
@@ -34,7 +34,7 @@ Strange, marvelous, and fearful are the narratives of thy marvelous and most glo
 === LEAF p192 ===
 ...incarnate of thee.[^782]
 
-*Other Canon. Ode 8. The same Heirmos:*
+*Other Canon. Ode 8. The same Irmos:*
 Light-manifesting is thy memory now celebrated, O Febronia, shining with light-like lightnings; for thou didst draw near unto the Light and becamest light-bearing, crying unto the Fashioner and Giver of light: Ye youths, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
 *Troparion:*
@@ -46,7 +46,7 @@ Burdened with transgressions, O all-praised Febronia, and bowed down by the surg
 *Theotokion:*
 Eloquently speaking tongues cannot hymn thee, O Mother of God, Mary, Bride of God; for thou didst bear God Who is over all, O pure Maiden, from a virginal and unwedded womb; unto Whom now Febronia singing cries: Ye youths, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Heaven was terrified at this, and the ends of the earth were amazed, that God appeared in the flesh unto men, and thy womb became more spacious than the heavens; therefore the hierarchies of angels and men magnify thee, O Birthgiver of God.[^785]*
 
 *Troparion:*
@@ -63,7 +63,7 @@ O initiate of the heavenly bridal chamber, true friend of the Bridegroom Christ,
 === LEAF p193 ===
 ...O all-pure Virgin Mother of God, animate tongs of the immaterially burning Coal,[^789] and flame-bearing throne of Him Who is borne by the Cherubim: burn up the matter of my soul with the immaterial fire, and deliver me from the unquenchable fire![^790]
 
-*Other Canon. Ode 9. The same Heirmos:*
+*Other Canon. Ode 9. The same Irmos:*
 O divine dove of the Master, gilded with childish radiance, having enlightened thy body by fasting, gilded on thy wings with gold-like flashes of thy confession and of thy divine blood: enlighten them that hymn thee!
 
 *Troparion:*
@@ -139,7 +139,7 @@ In thee, O father, was preserved with certainty that which is according to the i
 
 *Canon, the composition of Joseph.[^811]*
 *The acrostic whereof is: I sing thy life, O blessed one, with divine words.[^812]*
-*Tone 5. Ode 1. Heirmos:*
+*Tone 5. Ode 1. Irmos:*
 *The horse and the rider into the Red Sea: He Who shatters wars with a high arm, Christ shook off, but Israel He saved, who sang a song of victory.[^813]*
 
 *Troparion:*
@@ -156,7 +156,7 @@ Submitting unto the laws of the Master, O venerable one, thou didst take thy cro
 === LEAF p196 ===
 Thou didst appear adorned with the beauty of virtues, and didst bear the fair Christ, O Virgin, Who adorned men with the fair beauties of the Godhead, O Ever-virgin.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thou Who didst establish the earth upon nothing by Thy command, and didst suspend it gravitationally unsupported: upon the immovable rock of Thy commandments establish Thy Church, O Christ, Who alone art good and the Lover of mankind![^814]*
 
 *Troparion:*
@@ -183,7 +183,7 @@ Having fallen into many-entangled temptations, buffeted by the tempest of visibl
 === LEAF p197 ===
 Beholding the Lamb and Shepherd and Deliverer upon the Cross, the Ewe-lamb cried aloud weeping, and bitterly lamenting, cried: The world indeed rejoices, receiving redemption through Thee; but my womb burns, beholding Thy crucifixion which Thou endurest out of tender mercy of compassion, O longsuffering Lord, Abyss of mercy and unemptying Fountain! Have compassion and grant remission of transgressions unto them that with faith hymn Thy divine passions![^818]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Perceiving Thy divine emptying beforehand, O Christ, Habakkuk cried trembling unto Thee: For the salvation of Thy people, to save Thine anointed, art Thou come![^819]*
 
 *Troparion:*
@@ -198,7 +198,7 @@ Having radiantly shown forth thy life beyond the constraint of nature, by the co
 *Theotokion:*
 We sing of thee, O all-hymned Sovereign Lady, who didst ineffably give birth unto the most praised God, and incomparably excelled the angelic choirs in beauty!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *O Thou that clothest Thyself with light as with a garment, unto Thee do I rise early, and unto Thee do I cry: Enlighten my darkened soul, O Christ, as Thou alone art tenderhearted![^823]*
 
 *Troparion:*
@@ -217,7 +217,7 @@ A most fair cluster of the divine vineyard wast thou shown forth, O venerable Da
 Direct my life and intellectual movements, O Mother of God, unto the divine will of Him Who ineffably came unto us from thee!
 
 === LEAF p198 ===
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Calm the sea of passions raging with a soul-corrupting tempest, O Master Christ, and lead me up from corruption, as Thou art tenderhearted![^828]*
 
 *Troparion:*
@@ -238,7 +238,7 @@ An ever-blossoming orchard bringing forth the fruits of virtues didst thou appea
 *Ikos:*
 The furnace of my passions kindles for me eternal flame, O venerable David: quench it by thy prayers; as with thy copious tears, having kindled the coal of love of my Creator, O blessed one, as of old carrying it in thy hand like an offering, thou didst amaze the emperor; that I may sing of thee, O light-bearer, David all-blessed![^833]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The supremely exalted Lord of the fathers quenched the flame and bedewed the youths, who sang in unison: Blessed art Thou, O God![^834]*
 
 *Troparion:*
@@ -253,7 +253,7 @@ Seeing thee become light-bearing, O father, holding the coal in thy hand, the em
 *Theotokion:*
 By thy childbearing was the human curse loosed, O only all-blessed one; therefore do we glorify thee as good, O Birthgiver of God, unto the ages!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 === LEAF p199 ===
 *Unto Thee the Fashioner of all, the youths in the furnace having woven a worldwide choir sang: All ye works, hymn the Lord, and supremely exalt Him unto all ages![^838]*
@@ -270,7 +270,7 @@ Thou wast confirmed as a pillar of monastics, O blessed David; a second divine p
 *Theotokion:*
 Thee, the beauty of Jacob which God loved, which He chose, O Virgin, do we all hymn as the only blessed one unto all ages![^842]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Rejoice, O Isaiah! The Virgin was with child in the womb, and gave birth unto a Son, Emmanuel, God and man, whose Name is the Orient; Whom magnifying, we bless the Virgin.[^843]*
 
 *Troparion:*

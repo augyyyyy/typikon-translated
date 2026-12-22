@@ -5,7 +5,7 @@ Manifestly with the brightest and greatest of divine gifts, as an Apostle thou w
 *Theotokion:*
 A passionless Mind was united in thy womb unto the human mind, O all-immaculate one; and He Who is above the ages became subject to time through the grossness of flesh: therefore with faith and love we glorify thee, O Mother of God!
 
-*Another Canon, Heirmos the same [Ode 8]:*
+*Another Canon, Irmos the same [Ode 8]:*
 *Troparion:*
 To trouble the sea of the Gentiles, Thou, as the Benefactor, didst bring Thy steeds, glorious Barnabas and marvelous Paul,[^246] driving away polytheistic deceit by the teachings of piety, O Giver of Life!
 
@@ -21,7 +21,7 @@ Having enlightened the whole earth with thy teachings, thou didst worthily attai
 *Theotokion:*
 Having destroyed the primal curse and the condemnation of death of the ancient foremother, the Word of God was born of the Virgin Mother of God, and granted incorruptible immortality unto all!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *The Son of the unoriginate Father, God and Lord, incarnate of the Virgin, has appeared unto us, to enlighten the darkened, and to gather together the dispersed; therefore the all-hymned Mother of God do we magnify![^247]*
 
 *Troparion:*
@@ -39,7 +39,7 @@ Because of faith thou wast vouchsafed to be a son unto God,[^249] and wast an he
 *Theotokion:*
 Having understood from afar with farsighted eyes, all the prophets proclaimed thee as destined to be the Mother of the Creator and Master of all; therefore the all-hymned Mother of God do we declare!
 
-*Another Canon, Heirmos the same [Ode 9]:*
+*Another Canon, Irmos the same [Ode 9]:*
 *Troparion:*
 Having become light through virtue, O Apostles, and now standing before the Great Light, pray ye unto the Master to grant peace unto the world and to save our Church, which ye established!
 
@@ -126,7 +126,7 @@ O God of our fathers, Who dealest ever with us according to Thy meekness, remove
 
 *Canon from the Octoechos, one; and of the saints, two, on 8.*
 *Canon of Saint Onuphrius, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *He that is mighty in battles cast Pharaoh's chariots and his power into the sea; let us sing a new song, for He is glorified![^267]*
 
 *Troparion:*
@@ -142,7 +142,7 @@ Guided by a pillar of divine light,[^268] thou didst leave passionate Egypt, and
 Thou didst give birth unto Him Who was begotten of the Father before thee, yet thou didst remain incorrupt and a Virgin after childbearing: therefore do we confess thee as true Mother of God, O all-hymned one!
 
 *Another Canon, of the Venerable Peter, the composition of Joseph, Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Come, ye people, let us sing a song unto Christ God, Who divided the sea and guided the people whom He brought out of the bondage of Egypt, for He is glorified![^269]*
 
 *Troparion:*
@@ -158,7 +158,7 @@ The unwaning light of the Tri-sunned Godhead shone forth upon thee, O all-blesse
 *Theotokion:*
 He Who for our sake was clothed in man out of thee, O Virgin, through His abundant goodness, is supremely glorified among the assemblies of the venerable who loved Him!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thou Who establishest the thunder and createst the spirit, establish me, O Lord, that I may truly hymn Thee and do Thy will, for there is none holy as Thou, O our God![^270]*
 
 *Troparion:*
@@ -173,7 +173,7 @@ As an all-radiant star shining forth from the desert unto the universe, thou did
 *Theotokion:*
 Thou didst destroy the grief of the forefathers, having given birth unto our joy, the Giver of Life and Redeemer, O all-holy Mother of God: entreat Him diligently to save thy flock!
 
-*Another Canon, Heirmos:*
+*Another Canon, Irmos:*
 *Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us that hymn Thee![^272]*
 
 *Troparion:*
@@ -211,7 +211,7 @@ Guide us into the way of repentance,[^275] who have ever turned aside unto the p
 *Or Stavrotheotokion:*
 Beholding Thee stretched out dead upon the Cross, O Christ, the all-spotless Mother cried aloud: O my Son, co-unoriginate with the Father and the Spirit, what is this Thine ineffable dispensation, whereby Thou hast mercifully saved the creation of Thine all-pure hands!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I heard Thy report, O God, and was afraid; I considered Thy works, and was filled with dread, O Lord, that the earth is full of Thy praise![^276]*
 
 *Troparion:*
@@ -229,7 +229,7 @@ Thou didst walk the narrow and sorrowful path upon earth, O God-wise one,
 *Theotokion:*
 Thee do I call upon at every time and place for salvation: despise me not, O all-spotless one, who didst give birth unto God, together my Redeemer and Savior!
 
-*Another Canon, Heirmos [Ode 4]:*
+*Another Canon, Irmos [Ode 4]:*
 *Thou hast come from the Virgin, neither an ambassador nor an angel, but Thyself, O Lord, incarnate, and hast saved me, whole man; therefore I cry unto Thee: Glory to Thy power, O Lord![^278]*
 
 *Troparion:*
@@ -244,7 +244,7 @@ Beholding cast down at thy feet the deceitful serpent that fiercely raged, made 
 *Theotokion:*
 The Lord born of thee, O all-spotless Lady, delivered all from the enemy that rules the world:[^282] and the venerable ones who loved Him, He magnified!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Shine forth upon me, O Lord, the light of Thy commandments, for unto Thee my spirit wakes at dawn and hymns Thee; for Thou art our God, and unto Thee do I flee, O King of peace![^283]*
 
 *Troparion:*
@@ -259,7 +259,7 @@ As well-preaching, O blessed Onuphrius, that it is good to cleave unto our God,[
 *Theotokion:*
 Shine forth upon me the dawn of thy mercy, O Sovereign Lady, as I sit in the darkness of my transgressions, O Virgin; and guide me unto the light of repentance, I pray, and the salvation of life!
 
-*Another Canon, Heirmos:*
+*Another Canon, Irmos:*
 *O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for besides Thee we know no other God![^286]*
 
 === LEAF p79 === (Fol. 39r)
@@ -275,7 +275,7 @@ Thy body, hidden for many years, appeared for our enlightenment, pouring forth r
 *Theotokion:*
 With sacred voices we hymn thee, the beauty of Jacob,[^289] who didst carnally give birth unto the Light from Light for the world, which enlightens the assembly of the venerable!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *A tempest of thoughts having overtaken me drags me down into the depth of immeasurable sins; but do Thou, O good Helmsman, anticipate and guide me as the Prophet, and save me![^290]*
 
 *Troparion:*
@@ -290,7 +290,7 @@ He Who was born in a cave and vouchsafed to be received into the arms of the Eld
 *Theotokion:*
 Having given birth unto the abyss of mercy, drown the abyss of my passions in the ocean of thy compassions, and grant me a shower of tears from my soul, O all-spotless Birthgiver of God!
 
-*Another Canon, Heirmos:*
+*Another Canon, Irmos:*
 *Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy compassion: from corruption, O God, raise me up![^292]*
 
 *Troparion:*
@@ -314,7 +314,7 @@ Enlightened by the radiance of the All-Holy Spirit, O God-wise one, thou didst l
 *Ikos:*
 Who can recount thy labors, O all-blessed one? Or who of the earthborn can worthily praise thy life, O Father Onuphrius? As bodiless didst thou live, nourished by herbs, and as food thou hadst Christ God, in Whom thou didst place thy hope, walking naked in the deserts,[^295] enduring cold and frost as though bodiless: therefore He, the Great Bestower of gifts, showed thee forth as a luminary, O blessed one!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Thou Who didst speak on the mountain with Moses, and revealed the image of virginity in the bush: Blessed art Thou, O God of our fathers![^296]*
 
 *Troparion:*
@@ -329,7 +329,7 @@ Expanding thyself in vigils, O Father, thou wast nourished with the pains of abs
 *Theotokion:*
 He that took up abode in the womb of the Virgin, and showed it forth as wider than the heavens: Blessed art Thou, O Lord God of our fathers!
 
-*Another Canon, Heirmos:*
+*Another Canon, Irmos:*
 *The most wise children did not serve the golden image, and went into the flame of their own accord, and derided their gods; in the midst of the flame they cried aloud, and an angel bedewed them: The prayer of your lips is already heard![^299]*
 
 *Troparion:*

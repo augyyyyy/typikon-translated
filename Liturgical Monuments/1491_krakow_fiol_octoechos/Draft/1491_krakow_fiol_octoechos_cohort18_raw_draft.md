@@ -1,7 +1,7 @@
 === LEAF p171 ===
 ...illumining the whole world with thrice-radiant light, and [renewing] the earth:[^186] Praise the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*[^187] To speak with a loud voice and to sing worthily [of Him] Whom in the highest heavens the Seraphim [unceasingly][^188] praise, we of the earth are unable; but nevertheless, as Master of all and Lover of mankind, Thee do we magnify!
+*Ode 9. Irmos:*[^187] To speak with a loud voice and to sing worthily [of Him] Whom in the highest heavens the Seraphim [unceasingly][^188] praise, we of the earth are unable; but nevertheless, as Master of all and Lover of mankind, Thee do we magnify!
 
 *Troparion:* Deliver Thy faithful singers from bodily sicknesses and spiritual passions, O singular, indivisible Trinity; preserve them unharmed, and free them from all worldly temptations!
 
@@ -51,7 +51,7 @@ Beholding thy children around thy table like young shoots, rejoice and be glad, 
 
 *Prokeimenon: Arise, O Lord my God, let Thy hand be lifted up!* *Verse: I will confess Thee, O Lord, with my whole heart.* *Let every breath praise the Lord.* *Resurrection Gospel, as assigned.* *Having beheld the Resurrection of Christ.* *Psalm 50: Have mercy on me, O God.* *Troparion after Psalm 50, and the rest.*[^192]
 
-*Canon of the Resurrection, Tone 7. Ode 1. Heirmos:* By Thy beckoning, the naturally flowing watery substance on earth changed its form, O Lord; therefore Israel, journeying dryshod, sings unto Thee a song of victory!
+*Canon of the Resurrection, Tone 7. Ode 1. Irmos:* By Thy beckoning, the naturally flowing watery substance on earth changed its form, O Lord; therefore Israel, journeying dryshod, sings unto Thee a song of victory!
 
 *Troparion:* The tyranny of death is condemned, when by unjust death on the Tree Thou wast condemned, O Lord; therefore the prince of darkness, not overcoming Thee, was justly cast out!
 
@@ -62,19 +62,19 @@ Beholding thy children around thy table like young shoots, rejoice and be glad, 
 
 *Theotokion:* Thou didst loose the sorrow of the first mother Eve, for having escaped pangs, without knowledge of wedlock thou didst give birth; therefore, manifestly knowing thee as the most pure Theotokos, all we call thee blessed!
 
-*Another Canon of the Cross. Heirmos: Let us sing...* From the life-bearing and pierced side gushed forth two fountains; let us sing unto Him, for He is glorified!
+*Another Canon of the Cross. Irmos: Let us sing...* From the life-bearing and pierced side gushed forth two fountains; let us sing unto Him, for He is glorified!
 
 *Troparion:* Having lain in the tomb, and risen on the third day, Christ, granting incorruption unto the dead: let us sing unto Him, for He is glorified!
 
 *Theotokion:* Rejoice, O Mother of Christ God, who ineffably in the flesh didst bear the Word of God, Who suffered as another for His own servants!
 
-*Another Canon to the Most Holy Theotokos. Same Heirmos:* O Virgin who didst bear the Abyss of compassion: illumine my soul with thy light-bearing radiance, that I may worthily sing, O most pure one, of the power of thy wonders!
+*Another Canon to the Most Holy Theotokos. Same Irmos:* O Virgin who didst bear the Abyss of compassion: illumine my soul with thy light-bearing radiance, that I may worthily sing, O most pure one, of the power of thy wonders!
 
 *Troparion:* Beholding us wounded by the arrow of sin, O Word, as Benefactor Thou didst have compassion; therefore, ineffably uniting Thyself, O most pure one, through the flesh which He, the Divine One, received from thee!
 
 *Troparion:* And human nature was seized by death, corrupt and harmed, O most pure Sovereign Lady; but thou, having conceived Life, didst lead it back from corruption unto life!
 
-*Ode 3. Heirmos:* In the beginning, by the all-powerful Word, Thou didst establish the heavens, O Lord and Savior, and by the all-creating Spirit of God all their host; establish me upon the immovable rock of Thy confession!
+*Ode 3. Irmos:* In the beginning, by the all-powerful Word, Thou didst establish the heavens, O Lord and Savior, and by the all-creating Spirit of God all their host; establish me upon the immovable rock of Thy confession!
 
 *Troparion:* Thou didst mount the Tree...
 
@@ -85,13 +85,13 @@ Beholding thy children around thy table like young shoots, rejoice and be glad, 
 
 *Theotokion:* By the prayers of Thy Mother who knew not wedlock, grant peace unto the whole world, O Savior, and bestow victories upon our Prince[^193] against contrary adversaries, and vouchsafe incorruptible glory unto those that hymn Thee!
 
-*Another Canon of the Cross. Heirmos: Thou Who didst give power from on high unto the disciples:* Let us give majesty unto the Lord, Who rose gloriously from the tomb and enlightened the whole world!
+*Another Canon of the Cross. Irmos: Thou Who didst give power from on high unto the disciples:* Let us give majesty unto the Lord, Who rose gloriously from the tomb and enlightened the whole world!
 
 *Troparion:* Thou didst fill the universe with joy by Thy Resurrection, O Christ, for Thou alone art good and the Lover of mankind!
 
 *Theotokion:* O most pure Mother and Virgin, alone all-praised: entreat Thy Savior that He may save our souls!
 
-*Another Canon to the Theotokos. Same Heirmos:* With evil crawling, [the serpent] of Eden ensnared me with the love of divinity and cast me down to earth; but as thou art merciful by nature and compassionate, thou hadst pity; the Grace [of God] made its dwelling in thy womb, assimilating Himself unto me in compassion, O Virgin!
+*Another Canon to the Theotokos. Same Irmos:* With evil crawling, [the serpent] of Eden ensnared me with the love of divinity and cast me down to earth; but as thou art merciful by nature and compassionate, thou hadst pity; the Grace [of God] made its dwelling in thy womb, assimilating Himself unto me in compassion, O Virgin!
 
 *Troparion:* Blessed is the Fruit of thy womb, O Virgin, O Theotokos, joy of all; for thou didst bear gladness unto the whole world, and true rejoicing, destroying sinful sorrow, O Bride of God!
 
@@ -100,7 +100,7 @@ Beholding thy children around thy table like young shoots, rejoice and be glad, 
 === LEAF p176 ===
 ...the return of ancient men unto the Father, therefore, adorning ourselves with faith, we confess [this] grace!
 
-*Ode 4. Heirmos:* Leaving not the Father's bosom, Thou didst descend to earth, O Christ God; I have heard the mystery of Thy dispensation, and I glorified Thee, O Lover of mankind!
+*Ode 4. Irmos:* Leaving not the Father's bosom, Thou didst descend to earth, O Christ God; I have heard the mystery of Thy dispensation, and I glorified Thee, O Lover of mankind!
 
 *Troparion:* Giving Thy shoulders unto wounds, incarnate of the Virgin; for the servant who sinned, the guiltless Master is beaten, loosing my transgressions!
 
@@ -108,13 +108,13 @@ Beholding thy children around thy table like young shoots, rejoice and be glad, 
 
 *Theotokion:* O true Child of God, entreat thy Creator and God, O spotless one, that He may guide into the haven of salvation the flock that glorifies thee!
 
-*Another Canon of the Cross. Heirmos: The prophet beholding...*[^194] Knowing no sin, O Lord, having known it not, Thou didst take upon Thyself that which was ours, appearing as an infant, and slaying the senseless, deceived tyrant!
+*Another Canon of the Cross. Irmos: The prophet beholding...*[^194] Knowing no sin, O Lord, having known it not, Thou didst take upon Thyself that which was ours, appearing as an infant, and slaying the senseless, deceived tyrant!
 
 *Troparion:* Having received corruption like Adam, O Lord my God, Thou didst abolish by Thy death him that held the power of death, and didst deliver men from deceit!
 
 *Theotokion:* Having come forth from the shadowed, pure mountain, the Virgin, Thou wast enrolled with servants, freeing us from bondage, as Master of all; therefore we glorify Him that was born of thee!
 
-*Another Canon to the Theotokos. Same Heirmos:* Chosen by all and shown forth good unto God, all-hymned by the brightness of the pre-creation: illumine with thy light-shedding those that sing of thee!
+*Another Canon to the Theotokos. Same Irmos:* Chosen by all and shown forth good unto God, all-hymned by the brightness of the pre-creation: illumine with thy light-shedding those that sing of thee!
 
 *Troparion:* Thou didst bear God on earth, O pure one,...
 
@@ -123,7 +123,7 @@ Beholding thy children around thy table like young shoots, rejoice and be glad, 
 
 *Troparion:* The defiled rational nature receives the seed of divine operation, for He came forth from thee beyond understanding, O Virgin: the mystery of thy birthgiving, O most pure and all-blessed one!
 
-*Ode 5. Heirmos:* The night is without light unto the faithless, but unto the faithful there is illumination in the sweetness of Thy words; therefore early in the morning we sing unto Thee, praising Thy Divinity!
+*Ode 5. Irmos:* The night is without light unto the faithless, but unto the faithful there is illumination in the sweetness of Thy words; therefore early in the morning we sing unto Thee, praising Thy Divinity!
 
 *Troparion:* For the sake of servants Thou wast betrayed, O Christ, and didst endure blows, mediating freedom for those who sing of Thee; early in the morning we sing unto Thee, praising Thy Divinity!
 
@@ -131,13 +131,13 @@ Beholding thy children around thy table like young shoots, rejoice and be glad, 
 
 *Theotokion:* Thou didst give birth unto God, O pure Mother, Who was incarnate of thee in a manner befitting God, O all-praised one; for thou knewest not a man's bed, but didst bring forth from the Holy Spirit!
 
-*Another Canon of the Cross. Heirmos: Early in the morning unto Thee...* Grant Thy peace, O merciful Lord, and let Thy precious Cross enlighten our souls, as we praise Thee as merciful!
+*Another Canon of the Cross. Irmos: Early in the morning unto Thee...* Grant Thy peace, O merciful Lord, and let Thy precious Cross enlighten our souls, as we praise Thee as merciful!
 
 *Troparion:* Thou Who didst make light shine upon the world by Thy Resurrection, and by Thy rising, O Christ, didst raise up him who had fallen through the enemy's deceit: save those who faithfully praise Thee!
 
 *Theotokion:* Without seed thou didst knowingly conceive God, O unwedded Mother, Who was born before the ages of the Father; entreat Him ever, O Theotokos, that He may save us!
 
-*Another Canon to the Theotokos. Heirmos: O Lord my God...*
+*Another Canon to the Theotokos. Irmos: O Lord my God...*
 
 === LEAF p178 ===
 The ladder which Jacob saw, fixed unto the heights, was an image of thee who knewest not wedlock; through thee God lived among men, O most pure Sovereign Lady!
@@ -146,7 +146,7 @@ The ladder which Jacob saw, fixed unto the heights, was an image of thee who kne
 
 *Troparion:* Finding thee alone among thorns like a lily, O Virgin, shining with the brightness of purity, the Bridegroom brought thee unto Himself as an all-hymned Bride with the flower of virginity!
 
-*Ode 6. Heirmos:*[^195] Voyaging in the tempest of life without wind, and being submerged like a ship by sins, and cast about by the soul-corrupting whirlpool, crying like Jonah, O Christ: "Lead me up from the death-bearing deep!"
+*Ode 6. Irmos:*[^195] Voyaging in the tempest of life without wind, and being submerged like a ship by sins, and cast about by the soul-corrupting whirlpool, crying like Jonah, O Christ: "Lead me up from the death-bearing deep!"
 
 *Troparion:* The earthly congregation having of old been sold by polytheistic deceit, Thou, the Son of God, didst come in the form of a servant, and wast lifted up upon the Cross, O Christ, that Thou mightest deliver [us] from corruption, as Thou art merciful!
 
@@ -154,7 +154,7 @@ The ladder which Jacob saw, fixed unto the heights, was an image of thee who kne
 
 *Theotokion:* Who among men can declare the image of thine ineffable birthgiving, O spotless one, O Virgin Bride of God, for our sake? For the ineffable Word united Himself [to flesh] from thee, and the flesh remained unchangeable!
 
-*Another Canon of the Cross. Heirmos: I cried unto Thee...* When Thou wast crucified, O Master, the whole earth was shaken, and...
+*Another Canon of the Cross. Irmos: I cried unto Thee...* When Thou wast crucified, O Master, the whole earth was shaken, and...
 
 === LEAF p179 ===
 ...as Thou art good, Thou didst heal my grievous transgressions!
@@ -163,7 +163,7 @@ The ladder which Jacob saw, fixed unto the heights, was an image of thee who kne
 
 *Theotokion:* O most pure Sovereign Lady, strong hope of Christians: preserve those who sing of thee with love, as one loving the truth!
 
-*Another Canon to the Most Holy Theotokos. Same Heirmos:* The prophetic prophecies manifestly proclaimed by legal types that thou wouldst give birth unto the Blessing of all creation, Who in many and manifold ways did good unto those who faithfully sing of thee!
+*Another Canon to the Most Holy Theotokos. Same Irmos:* The prophetic prophecies manifestly proclaimed by legal types that thou wouldst give birth unto the Blessing of all creation, Who in many and manifold ways did good unto those who faithfully sing of thee!
 
 *Troparion:* Adam the first-formed, who of old was frightened away by the counsel of the murderer of man from the divine food of paradise, thou didst manifestly lead back, O unwedded one, having given birth unto Him Who delivered us from his transgression!
 
@@ -171,7 +171,7 @@ The ladder which Jacob saw, fixed unto the heights, was an image of thee who kne
 
 *Kontakion: Protection of Christians unashamed...*[^196]
 
-*Ode 7. Heirmos:* Of old the Children showed the fiery-burning furnace to be breathing dew, singing to the one God and saying: "O God of our fathers, Who art supremely exalted, blessed art Thou!"
+*Ode 7. Irmos:* Of old the Children showed the fiery-burning furnace to be breathing dew, singing to the one God and saying: "O God of our fathers, Who art supremely exalted, blessed art Thou!"
 
 *Troparion:* By the tree he who committed disobedience is put to death, but by the obedience of Christ he is formed anew; for for my sake the all-glorious Son of God is crucified!
 
@@ -182,16 +182,16 @@ The ladder which Jacob saw, fixed unto the heights, was an image of thee who kne
 
 *Theotokion:* Rejoice, daughter of corruptible Adam! Rejoice, only Bride of God! Rejoice, through whom the curse was banished, for thou didst bear God; entreat Him, O pure one, to save us all!
 
-*Another Canon of the Cross. Heirmos: In the Chaldean furnace...* Of Thine own will Thou wast crucified upon the Cross, that Thou mightest free men from corruption; therefore, pouring forth hymns, [we cry]: "Blessed art Thou, O Lord God of our fathers!"
+*Another Canon of the Cross. Irmos: In the Chaldean furnace...* Of Thine own will Thou wast crucified upon the Cross, that Thou mightest free men from corruption; therefore, pouring forth hymns, [we cry]: "Blessed art Thou, O Lord God of our fathers!"
 
 *Troparion:* Thou didst rise from the dead, O Giver of life, and trampling down the dominion of death, Thou didst raise with Thyself the eternal prisoners, who cry: "O God of our fathers, blessed art Thou!"
 
 *Theotokion:* A Virgin gives birth without a man, and after childbirth remains a Virgin; for she gave birth unto God, singing unto Whom we cry aloud: "[O God] of our fathers!"
 
-*Another Canon to the Theotokos. Same Heirmos:* Having raiment all-adorned and gilded, thy Creator and Lord loved thee, O Virgin: "O God of our fathers, Who art supremely exalted!"
+*Another Canon to the Theotokos. Same Irmos:* Having raiment all-adorned and gilded, thy Creator and Lord loved thee, O Virgin: "O God of our fathers, Who art supremely exalted!"
 
 *Troparion:* Illumine me, O Virgin! Of old, the live coal[^197] which Isaiah foresaw typically prefigured thy birthgiving: "O God of our fathers, Who art supremely exalted, blessed art Thou!"
 
 *Troparion:* Beholding the figures of all thy divine birthgiving, the divine prophets joyfully cried aloud: "O God of our fathers, Who art supremely exalted, blessed art Thou!"
 
-*Ode 8. Heirmos:* The bush unconsumed by fire in Sinai, communing [therewith], showed forth God unto slow-tongued and stammering Moses; and the Children cast into the fire with divine zeal showed forth singers: "All ye works of the Lord, hymn the Lord, and supremely exalt Him unto all ages!"
+*Ode 8. Irmos:* The bush unconsumed by fire in Sinai, communing [therewith], showed forth God unto slow-tongued and stammering Moses; and the Children cast into the fire with divine zeal showed forth singers: "All ye works of the Lord, hymn the Lord, and supremely exalt Him unto all ages!"

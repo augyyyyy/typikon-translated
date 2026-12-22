@@ -4,7 +4,7 @@
 
 ...who with love honor thee.
 
-*Another Heirmos: To Him Who was proclaimed by God:*
+*Another Irmos: To Him Who was proclaimed by God:*
 
 With the axe of thy prayer, felling from the root the tempter unto the passions of my heart, do thou plant, O Forerunner, the fear of divine dispassion, estranging me from folly toward God and from all malice.
 
@@ -18,7 +18,7 @@ A barren womb bears thee, O Virgin, who didst bear in thy womb the Incarnate Wor
 
 ...the Incarnate Word: recognizing Him by divine leaping, the great Forerunner, the all-holy offspring of a barren mother, bowed down in rejoicing (Luke 1:41–44).
 
-*Ode 8. Heirmos:*[^224]
+*Ode 8. Irmos:*[^224]
 
 To Him Who prefigured of old upon Mount Sinai the virginal wonder in the bush unto Moses: Hymn the Lord, all ye works, and exalt Him above all unto all ages!
 
@@ -36,7 +36,7 @@ Thou art the Good Shepherd, O Word; convert and save my wretched soul that has w
 
 With strong sinews and your steadfast necks, ye strangled the serpent that thought deceitfully to beguile you, and ye were shown forth as inheritors of the delight of Paradise. *Theotokion:*
 
-That God might deify us, having become incarnate of thy pure blood, and become earthly, O Virgin Theotokos, pray Him ever on behalf of those who hymn thee.[^225] *Another Heirmos: The fiery furnace:*
+That God might deify us, having become incarnate of thy pure blood, and become earthly, O Virgin Theotokos, pray Him ever on behalf of those who hymn thee.[^225] *Another Irmos: The fiery furnace:*
 
 Reach forth thy right hand unto me who lie upon the earth, O Forerunner, who didst stretch forth thy right hand and wash the Undefiled One with waters; and deliver me from bodily defilements, purifying me wholly through repentance, and save me!
 
@@ -58,7 +58,7 @@ Thou didst give birth in the flesh unto the Most High God: raise me up from the 
 
 ...enrich me with divine virtues, O all-pure one, that being saved I may hymn thee!
 
-*Ode 9. Heirmos:*[^226]
+*Ode 9. Irmos:*[^226]
 
 Who among earthborn men has heard such a thing, or who has ever seen that a virgin was found having conceived in her womb, and without travail gave birth to an Infant? Such is thy wonder! And thee, O pure Mary, Mother of God, do we magnify.
 
@@ -74,7 +74,7 @@ The radiant memory of the divine sufferers, having shone forth upon us like the 
 
 An honorable host of victorious warriors, a chosen city, an assembly of holy martyrs: the blessed choir was united unto the choral standing of the bodiless hosts; by their prayers, O Christ, make all of us partakers of Thy Kingdom! *Theotokion:*
 
-With radiant beams shining forth upon us from thy womb, and destroying the night of godlessness, O Mary, parent of the Light: enlighten all who honor thee with faith, and deliver them from the unilluminated darkness in the hour of condemnation! *Another Heirmos: He Who begot without beginning:*
+With radiant beams shining forth upon us from thy womb, and destroying the night of godlessness, O Mary, parent of the Light: enlighten all who honor thee with faith, and deliver them from the unilluminated darkness in the hour of condemnation! *Another Irmos: He Who begot without beginning:*
 
 Deliver me from sinful mire, O Lord, Who alone art sinless and abundantly merciful...
 
@@ -224,7 +224,7 @@ The unwedded pure one and Thy Mother, O Christ, beholding Thee hanging dead upon
 
 *Canon to the Precious and Life-giving Cross, Tone 2.*
 
-*Ode 1. Heirmos: He Who of old [gathered] the waters, written outside:*[^232]
+*Ode 1. Irmos: He Who of old [gathered] the waters, written outside:*[^232]
 
 Thou hast stayed the sorrowful passions, O Word, by the sufferings of Thy precious flesh, and hast saved mankind whom the adversary had wounded, as they piously bow down before Thine inscrutable dispensation.
 
@@ -240,7 +240,7 @@ The choir of martyrs was radiantly joined unto the celestial choral dance, ever 
 
 Thou hast appeared higher than the heavenly ranks, having given birth upon earth unto God the Word, O all-pure one, Who has led us up unto the heavenly realms by His passions and precious Cross, for the sake of His goodness.
 
-*Another Canon to the Most Holy Theotokos, the same Heirmos:*
+*Another Canon to the Most Holy Theotokos, the same Irmos:*
 
 Grant that the furrows of my soul...
 
@@ -260,7 +260,7 @@ Why, O passionate soul, dost thou pass through life in sloth, and fearest not th
 
 ...cry out fervently and warmly: “Save me, O pure Sovereign Lady!”
 
-*Ode 3. Heirmos: He Who [reproved] those who compassed:*[^233]
+*Ode 3. Irmos: He Who [reproved] those who compassed:*[^233]
 
 Thee Who in divine essence art impassible, having become passible in the flesh for the sake of grace, the council of the Jews put to death upon the Tree, acting against Him Who grants immortality!
 

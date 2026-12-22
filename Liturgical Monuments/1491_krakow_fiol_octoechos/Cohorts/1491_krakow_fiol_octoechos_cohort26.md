@@ -3,7 +3,7 @@ and lead me unto the cultivation of beloved understanding!
 
 *Katavasia (Ode 5):* He Who from the Angels is unutterable hath appeared, a Sun from the virginal womb as a Son, granting the illumination of divine knowledge unto those that wandered in darkness!
 
-*Ode 6, Tone 3. Heirmos:* The Elder, having seen with his eyes the salvation that was come from God unto the peoples, cried out:[^289] Christ, Thou art my God!
+*Ode 6, Tone 3. Irmos:* The Elder, having seen with his eyes the salvation that was come from God unto the peoples, cried out:[^289] Christ, Thou art my God!
 
 *Troparion 1 (Cross):* Of Thine own will wast Thou slain as a gentle lamb, and him that had died through the tree, of Thine own will Thou didst lead back unto life, O Christ!
 
@@ -11,7 +11,7 @@ and lead me unto the cultivation of beloved understanding!
 
 *Theotokion (Cross):* Creation cannot comprehend the mystery that is beyond it; but keep silence, O Virgin: beyond understanding dost thou give birth unto God!
 
-*Another Canon (Theotokos). Ode 6. Heirmos: Draw me up...*
+*Another Canon (Theotokos). Ode 6. Irmos: Draw me up...*
 
 *Troparion 1 (Theotokos):* Into the sinful abyss have I fallen of my countless stumbling-blocks and foul deeds; but stretch forth thy right hand, O all-pure Sovereign Lady, and raise me up, ere my heart perishes!
 
@@ -28,7 +28,7 @@ Virgin Mother of God, in the dread day be my Protectress!
 
 *Kontakion of the Saint, if there is one; but if not, the Kontakion of the Cross, Tone 4:* O Thou Who of Thine own will wast lifted up upon the Cross, O Christ God, grant Thy compassions unto Thy new city named after Thee; gladden by Thy power our faithful prince,[^290] giving him victories over adversaries, having Thy weapon as an alliance of peace, an invincible trophy!
 
-*Ode 7, Tone 3. Heirmos:* The children blessed Thee Who didst dew the furnace, and hymning God the Word Who took up His abode in the incorrupt Virgin, devoutly praising Him, we sing: Blessed art Thou, O Lord God of our fathers!
+*Ode 7, Tone 3. Irmos:* The children blessed Thee Who didst dew the furnace, and hymning God the Word Who took up His abode in the incorrupt Virgin, devoutly praising Him, we sing: Blessed art Thou, O Lord God of our fathers!
 
 *Troparion 1 (Cross):* As the cypress, the pine, and the cedar of old were lifted up, O only Son of the Trinity, Thou hast raised us up who had fallen into the abyss of error, who devoutly sing: Blessed art Thou, O God of our fathers!
 
@@ -36,7 +36,7 @@ Virgin Mother of God, in the dread day be my Protectress!
 
 *Theotokion (Cross):* Foreshadowing thy childbearing, O pure one, and thine ineffable offspring, seeing the only Master incarnate and crucified in the flesh, praising Him we sing: Blessed art Thou, O God of our fathers!
 
-*Another Canon (Theotokos). Ode 7. Heirmos: The rod of fire beyond understanding...*
+*Another Canon (Theotokos). Ode 7. Irmos: The rod of fire beyond understanding...*
 
 *Troparion 1 (Theotokos):* Having thee alone as helper,
 
@@ -51,7 +51,7 @@ O all-pure one, we thy sinful servants flee unto thee, and unceasingly cry out, 
 
 *Katavasia (Ode 7):* The rod of fire beyond understanding prefigured thy childbearing; for the dry rod budded, and in the furnace a cool dew went forth unto those who faithfully sang: Blessed art Thou, O God of our fathers!
 
-*Ode 8, Tone 3. Heirmos:* Uniting in the irresistible fire, the godly youths overcame the flame unharmed, singing the divine hymn: Bless the Lord, all ye works of the Lord![^291]
+*Ode 8, Tone 3. Irmos:* Uniting in the irresistible fire, the godly youths overcame the flame unharmed, singing the divine hymn: Bless the Lord, all ye works of the Lord![^291]
 
 *Troparion 1 (Cross):* A disobedient and untoward people refused to submit, and judged Thee to be crucified and put to death; but Thou, having died of Thine own will, didst bring to life the dead who sing unto Thee, O Christ, throughout all ages!
 
@@ -60,7 +60,7 @@ O all-pure one, we thy sinful servants flee unto thee, and unceasingly cry out, 
 *Theotokion (Cross):* Higher than the heavens hast thou been shown, an abode...
 
 === LEAF p254 ===
-*Another Canon (Theotokos). Ode 8. Heirmos: To serve the living God...*
+*Another Canon (Theotokos). Ode 8. Irmos: To serve the living God...*
 
 *Troparion 1 (Theotokos):* Subject to passions and darkness of sin, O all-pure one, having boldness, pray for us wretched ones, that we may be delivered from eternal fire!
 
@@ -72,7 +72,7 @@ O all-pure one, we thy sinful servants flee unto thee, and unceasingly cry out, 
 
 *Katavasia (Ode 8):* To serve the living God, the children of old in Babylon endured, taking no heed of the tormenting instruments; standing in the midst of the flame, they sang: Bless the Lord, all ye works of the Lord!
 
-*Ode 9, Tone 3. Heirmos:* In the law, in the shadow and the scriptures, we the faithful behold an image: every male that opens the womb is holy unto God; therefore the firstborn Word of the unoriginate Father, the firstborn Son of a Mother who knew not man, we magnify![^292]
+*Ode 9, Tone 3. Irmos:* In the law, in the shadow and the scriptures, we the faithful behold an image: every male that opens the womb is holy unto God; therefore the firstborn Word of the unoriginate Father, the firstborn Son of a Mother who knew not man, we magnify![^292]
 
 *Troparion 1 (Cross):* Thou wast nailed upon the Tree, O Christ, Who didst establish the earth upon nothing; I have sunk into the mire of sin of mine own will, but as Thou art good and compassionate, raise me up, O greatly Merciful One!
 
@@ -81,7 +81,7 @@ O all-pure one, we thy sinful servants flee unto thee, and unceasingly cry out, 
 
 *Theotokion (Cross):* The Word of the Father, beyond word becoming incarnate, thou didst bear, O Mother of God; we hymn and bless thy majesty, O Mother of God!
 
-*Another Canon (Theotokos). Ode 9. Heirmos: Poured out...*
+*Another Canon (Theotokos). Ode 9. Irmos: Poured out...*
 
 *Troparion 1 (Theotokos):* With the drops of compassion wash me, O all-pure one, pouring upon my wounds the oil of mercy and the wine of repentance; heal the wounds of all mine evils, as earnestly in hymns I magnify thee, O pure one!
 

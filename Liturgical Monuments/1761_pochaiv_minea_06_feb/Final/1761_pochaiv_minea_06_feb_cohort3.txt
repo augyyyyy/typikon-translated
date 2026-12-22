@@ -116,9 +116,9 @@
 
 *Let the heavenly door be opened today: for the unoriginate Word of the Father, having taken a beginning in time, not having departed from His Divinity, as an infant of forty days, by His mother is willingly brought into the church according to the Law; and the elder takes Him into his arms, crying: Release Thy servant, O Master, for mine eyes have seen Thy salvation, O Thou Who didst come into the world to save the human race; O Lord, glory to Thee!*[^70]
 
-*The Canon, whose acrostic is: "Joyfully the elder embraces Christ". The composition of the Lord Cosmas, Tone 3. The Heirmos twice, troparia to 12:*[^71]
+*The Canon, whose acrostic is: "Joyfully the elder embraces Christ". The composition of the Lord Cosmas, Tone 3. The Irmos twice, troparia to 12:*[^71]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 *The sun once shone upon dry land produced from the deep: for the water became solid as a wall on both sides for the people passing on foot through the sea, and singing in a God-pleasing manner: Let us sing unto the Lord, for He is gloriously glorified!*[^72]
 
@@ -131,9 +131,9 @@
 
 *O heavens stretched out in wisdom, be glad, and rejoice, O earth: for Christ the Craftsman, coming forth from the super-divine bosom, is offered by the Virgin Mother unto God the Father, an infant Who was before the ages: for He is gloriously glorified!*
 
-*Katavasia: The same Heirmos.*
+*Katavasia: The same Irmos.*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 *O Lord, the Confirmation of them that put their trust in Thee, confirm the Church which Thou hast purchased with Thy precious blood!*[^73]
 
@@ -149,7 +149,7 @@
 
 *Glory... Both now... The same.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 *Thy virtue has covered the heavens, O Christ: for coming forth from the ark of Thy sanctification, Thine incorrupt Mother, Thou hast appeared in the temple of Thy glory as an infant borne in arms; and all things are filled with Thy praise!*[^75]
 
@@ -165,7 +165,7 @@
 
 *Seeing the unoriginate Word borne in the flesh by the Virgin as upon a Cherubic throne, the Cause of the being of all things, Symeon, marveling that He is an infant, cried unto Him: All things are filled with Thy praise!*
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 *When Isaiah typically saw God upon a throne lifted high, escorted by angels of glory, Woe is me! he cried aloud: for I have seen beforehand God incarnate, the never-setting Light, Who rules over peace!*[^76]
 
@@ -175,7 +175,7 @@
 
 *Isaiah was cleansed when he received the coal from the Seraph; the elder cried aloud unto the Mother of God: Thou enlightenest me with thy hands as with tongs, giving me Him Whom thou bearest, the never-setting Light, Who rules over peace!*[^77]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 *Beholding with his eyes the salvation that comes from God unto the people, the elder cried aloud unto Thee: O Christ, Thou art my God!*[^78]
 
@@ -198,7 +198,7 @@
 
 *...and most glorious, incomprehensible, and ineffable: for He Who fashioned Adam is borne as an infant, the Incomprehensible is contained in the arms of the elder, and He Who is in the uncircumscribed bosom of His Father is voluntarily circumscribed in the flesh, and not in His Divinity, the only Lover of mankind!*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 *Thee, God the Word, Who didst dew the pious youths in the fire and didst take up Thine abode in the incorrupt Virgin, we piously hymn and sing: Blessed is the God of our fathers!*[^82]
 
@@ -208,7 +208,7 @@
 
 *A sword shall pierce thine own heart, O incorrupt one, Symeon foretold unto the Mother of God, beholding thy Son upon the Cross, unto Whom we cry aloud: Blessed is the God of our fathers!*[^83]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 *Standing together for piety in the unbearable fire, yet unharmed by the flame, the youths sang a divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all forever!*[^84]
 
@@ -255,9 +255,9 @@
 
 *O Virgin Mary, enlighten my soul, which is sorely darkened by the pleasures of this life.*
 
-*Be it known that we sing these refrains at the beginning to the Heirmos. Then to each troparion we sing 4 refrains. And after the completion of the 14 refrains with the troparia, at the Katavasia we sing the sessional hymns together, with the 1st Refrain: "O Virgin Mother of God, hope of Christians...".*[^88]
+*Be it known that we sing these refrains at the beginning to the Irmos. Then to each troparion we sing 4 refrains. And after the completion of the 14 refrains with the troparia, at the Katavasia we sing the sessional hymns together, with the 1st Refrain: "O Virgin Mother of God, hope of Christians...".*[^88]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 *In the shadow and letter of the Law, we faithful see a type: every male child that opens the womb is holy unto God; therefore the firstborn Word of the unoriginate Father, the firstborn Son of a Mother unwedded, we magnify!*[^89]
 

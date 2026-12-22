@@ -120,10 +120,10 @@ Of old the tree stripped me bare in paradise, the enemy bringing mortification t
 
 *If it is not Sunday: the Anavathmoi (Hymns of Ascent), Tone 4, 1st Antiphon. Prokeimenon, Tone 4: "Precious in the sight of the Lord is the death of His saints" [LXX Ps. 115:6]. Verse: "What shall I render unto the Lord for all that He has rendered unto me?" [LXX Ps. 115:3]. Gospel from John, pericope 35 from the middle: "He that enters not by the door..." [John 10:1–9]. After Psalm 50: Glory: "Through the intercessions of the blessed hieromartyr Josaphat, O merciful One, blot out the multitude of my transgressions." Both now: "Through the prayers of the most holy Birthgiver of God, O merciful One..." Then, Sticheron of the Saint, Tone 2: "A lawful priest wast thou even unto thy demise, O hieromartyr Josaphat..." (as given at Vespers).*[^1468]
 
-*If it happens on a Sunday: the Resurrectional Antiphons are sung; Prokeimenon, Gospel, and the rest. After this, the Resurrectional Canon with its heirmoi and theotokia, then of the Feast and of the Saint according to the Typikon. Katavasia of the Feast. But if on another day: we sing the Canon of the Feast and of the Saint.*[^1469]
+*If it happens on a Sunday: the Resurrectional Antiphons are sung; Prokeimenon, Gospel, and the rest. After this, the Resurrectional Canon with its irmoi and theotokia, then of the Feast and of the Saint according to the Typikon. Katavasia of the Feast. But if on another day: we sing the Canon of the Feast and of the Saint.*[^1469]
 
 *Canon to the Hieromartyr Josaphat.*
-*Ode 1, Tone 6. Heirmos:*
+*Ode 1, Tone 6. Irmos:*
 Come, ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He brought out of the bondage of Egypt, for He has been glorified.[^1470]
 
 *Refrain: Blessed hieromartyr Josaphat, pray unto God for us.*
@@ -144,7 +144,7 @@ O most pure Birthgiver of God, who beyond nature didst bear the incarnate, ever-
 *Katavasia [Tone 8]:*
 Tracing a cross upright with his rod, Moses divided the Red Sea for Israel who went on foot; then striking it crosswise, he brought it together again over Pharaoh's chariots, inscribing the invincible weapon; therefore let us sing unto Christ our God, for He has been glorified.[^1475]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies; for my spirit rejoiced when singing: There is none holy like unto our God, and there is none righteous beside Thee, O Lord![^1476]
 
 *Troparion:*
@@ -177,7 +177,7 @@ Thou didst burn up the deception of the schismatics, O hieromartyr Josaphat; tho
 *Glory, both now, in the same tone and same podoben (Подо́бенъ то́йже):*
 In thee, O thrice-blessed and life-giving Cross, the peoples, feasting, celebrate together with the immaterial choirs; the hierarchal orders devoutly sing hymns, and the multitude of monastics and fasters bow down in worship; and all of us glorify Christ Who was crucified.[^1485]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard the report of Thy coming, O Christ, that without seed Thou wast conceived in the Virgin's womb, and I cried aloud: Glory to Thy power, O Lord![^1486]
 
 *Troparion:*

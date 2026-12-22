@@ -12,7 +12,7 @@ O Virgin, thou didst give birth in the end of times unto the Word Who is consubs
 
 Having proclaimed unto the universe the divine coming from the south from a Virgin, O God-proclaiming Habakkuk, and by standing upon the divine watch, hearing from the light-bearing angel, thou didst herald unto the world the Resurrection of Christ. Therefore with gladness we cry unto thee: Rejoice, radiant beauty of the prophets!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Hebrew children of old in Babylon trampled down the flame of the furnace, crying aloud in hymns: O God of our fathers, blessed art Thou.
 
@@ -24,7 +24,7 @@ Christ gave thee communion of the Thrice-Radiant illumination and of the unwanin
 
 Throughout generations of generations, O Virgin Mother, thou wast revealed to be blessed, having given birth beyond understanding to the incarnate Word. Therefore, O pure one, we hymn thee.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 All ye works of God and all creation, bless the Lord; ye venerable ones and humble in heart, sing of Him and supremely exalt Him unto all ages.
 
@@ -42,7 +42,7 @@ Truly wast thou revealed as the Mother of Him Who shone forth before all ages fr
 [Fol. 5v]
 ...of all, and thee do we supremely exalt, O pure one, unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Thy childbirth was revealed as incorrupt; God came forth from thy womb, and appeared upon earth as a bearer of flesh, and dwelt among men. Therefore, O Theotokos, we all magnify thee.
 
@@ -101,7 +101,7 @@ Celebrating the memory of Thy prophet Zephaniah, O Lord, therefore we pray Thee:
 *At Matins, the Canon.*
 *Whose acrostic is: May the glory of Zephaniah elucidate me.[^14] A composition of Theophanes. Tone 6.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Traversing the deep on foot as through dry land, Israel, beholding the pursuer Pharaoh drowned, cried aloud: Let us sing unto God a song of victory!
 
@@ -113,7 +113,7 @@ Thou wast revealed as a divine instrument, containing the illuminations and gift
 
 The Sun that shone forth from thy holy womb enlightens all the earth with most radiant beams, O Sovereign Lady; enlightened by which, we honor thee as the Mother of God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
@@ -139,7 +139,7 @@ The groaning of my heart and from my inward parts do I bring unto thee, O all-im
 
 Seeing Thee, O Christ, suspended upon the Cross for our sake, the Ever-Virgin Maiden who bare Thee was wounded in her heart and soul with the sword of sorrow, and wept, lamenting as a mother: By her prayers have mercy on us, O merciful Lord.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Christ is my power, God and Lord, the venerable Church sings in God-befitting manner, crying out from a pure mind, feasting in the Lord.
 
@@ -151,7 +151,7 @@ Illumined by grace, thou didst proclaim, speaking unto those who have bowed thei
 
 O all-venerable Mother, destroy the turmoil of passions of my mind and the tempest of calamities, having given birth to the Wellspring of dispassion, O Virgin Mother.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 With Thy divine light, O Good One, illumine with love the souls of those who rise early unto Thee, I pray, to know Thee, O Word of God, the true God, Who callest us out of the darkness of sin.
 
@@ -163,7 +163,7 @@ Having enlightened thy soul with the fair adornments of virtues, thou didst show
 
 The prophetic sayings, O all-pure one, proclaim thy childbirth in many figures; the fulfillment of which we now behold, and herald thee truly as the Theotokos.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven...
 
@@ -183,7 +183,7 @@ The Only-Begotten of the Father was united with mortal flesh in thy womb, and ca
 
 Thou wast revealed as light-radiant by the Divine Spirit, O Prophet Zephaniah, having proclaimed the manifestation of God: Rejoice greatly, O daughter of Zion of Jerusalem; preach: Behold, thy King comes saving![^15]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The angel made the furnace bedewed for the venerable children, but the command of God burning the Chaldeans persuaded the tyrant to cry out: Blessed art Thou, O God of our fathers.
 
@@ -195,7 +195,7 @@ A most fertile cloud wast thou revealed to be; thou didst cause the shower of di
 
 The Word, Who of old gave being unto all things by divine will, wishing to recall man, O pure one, took up dwelling in thy womb, O blessed one, who didst give birth unto God in the flesh.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Out of the flame Thou didst pour forth dew for the venerable ones, and didst consume the sacrifice of the righteous one with water; for Thou doest all things, O Christ, merely by willing them: Thee do we supremely exalt unto all ages.
 
@@ -212,7 +212,7 @@ Bring prayerful hymnody unto God for those who hymn thee, O God-blessed one, and
 
 Having given birth unto God and Lord, the Giver of life, O all-pure one, thou didst stay the unrestrained destruction of death, having put it to death. Therefore we hymn thee unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 It is impossible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the incarnate Word was revealed unto men: Whom magnifying, with the heavenly hosts we call thee blessed.
 
@@ -282,7 +282,7 @@ O guide of Orthodoxy, teacher of piety and purity, luminary of the universe, God
 *One Canon of the Octoechos to 6, and two Canons of the Saints to 8.*[^17]
 
 *Canon of the Saint to 4, Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 The overdressed power of Pharaoh's whole host was of old laid low in the deep, but the incarnate Word destroyed all-wicked sin, the most glorified Lord, for gloriously is He glorified.
 
@@ -292,7 +292,7 @@ The glory of Thy martyrs truly surpassed every boundary of praise, O Lover of ma
 
 From a thorny root grew forth a most beautiful rose, fragrancing the Church of Christ; and dyed red with the scarlet of suffering in blood, glorious Barbara, of whom we worthily sing.
 
-*Another Canon of the Venerable One to 4, same Tone and Heirmos:*
+*Another Canon of the Venerable One to 4, same Tone and Irmos:*
 
 As I desire to begin thy praises, grant me now thy honey-flowing voice, O venerable one, with which thou didst elucidate the Orthodox Church with hymns, O Father John, which honors thy memory. *(Twice)*
 
@@ -305,7 +305,7 @@ As a wise and astute judge, looking most excellently upon the nature of things, 
 Remaining ever-virgin, O pure one, thou wast revealed higher than all creation, visible and invisible; for thou didst bear the Creator, even as He was pleased to be incarnate in thy womb: Whom with boldness beseech to save those who hymn thee.
 
 *Canon of Saint Barbara.*
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 The wilderness, the barren Church of the Gentiles, blossomed like a lily at Thy coming, O Lord, wherein my heart is established.
 

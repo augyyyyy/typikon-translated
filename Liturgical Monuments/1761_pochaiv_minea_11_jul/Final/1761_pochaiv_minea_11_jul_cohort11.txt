@@ -75,7 +75,7 @@ Having loved Christ thy Bridegroom, and having prepared thy lamp radiant, shinin
 
 *At Matins, one Canon of the Octoechos; and of the Holy Euphemia to 4, Tone 8.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *The wonderworking rod of Moses, striking in the form of a cross and dividing the sea, submerged Pharaoh the chariot-driver of old; and it saved Israel fleeing on foot, chanting a hymn unto God.[^300]*
 
 *Troparion:*
@@ -90,7 +90,7 @@ O honorable, pure, and undefiled bride of Christ the King: cleanse the evil defi
 *Theotokion:*
 O heavenly ladder reaching from earth unto heaven, by which God the Word came down unto men, O blessed and pure one; ineffable wonder, incomprehensible vision: save those who flee unto thee.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Lord, Supreme Fashioner of the celestial circle and Builder of the Church: do Thou establish me in Thy love, O Summit of desires, Confirmation of the faithful, only Lover of mankind.[^301]*
 
 *Troparion:*
@@ -116,7 +116,7 @@ As a virgin and the only one among women who without seed hast given birth unto 
 *Stavrotheotokion:*
 Beholding the Lamb, Shepherd, and Deliverer upon the Cross, the ewe-lamb cried weeping, and bitterly lamenting exclaiming: The world indeed rejoices, receiving deliverance through Thee, but my maternal heart burns, beholding Thy crucifixion which Thou endurest for the tender mercy of compassion, O Long-suffering Lord! O Abyss of mercy and inexhaustible Fountain: have compassion and grant remission of sins unto those who sing in faith of Thy divine passions!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I heard, O Lord, the mystery of Thy dispensation, I understood Thy works, and I glorified Thy Godhead.[^303]*
 
 *Troparion:*
@@ -131,7 +131,7 @@ Vessel of virginity, dwelling of the Holy Spirit, O Euphemia: deliver me from ev
 *Theotokion:*
 Grant unto me who call upon Thee the abyss of thy tender mercy, O thou who hast given birth unto the Compassionate One, the Savior of all who sing of Thee.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Why hast Thou rejected me from Thy presence, O Never-setting Light, and an alien darkness hath covered me, the wretched one? But turn me back, and direct my paths toward the light of Thy commandments, I pray.[^304]*
 
 === LEAF p106 ===
@@ -147,7 +147,7 @@ The snares of the crafty hunters have caught me like a bird, and I am grievously
 *Theotokion:*
 Having maternal boldness toward thy Son, O all-immaculate one, we pray: despise not the kindred providence concerning us, for we Christians mercifully present thee, and thee alone, as our cleansing before the Sovereign Master.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation.[^305]*
 
 *Troparion:*
@@ -172,7 +172,7 @@ What of thy sufferings, or what of thy right deeds, or what...
 === LEAF p107 ===
 ...of thy virginity, or of thine immaculate life? For thou didst gladden the Father, having betrothed thyself unto the Son, and adorned thyself for the Holy Spirit. Who is sufficient for these things? Who can speak now? How many never-setting virtues overshadow thee: for having shone forth from the East as from a tomb, thou shinest unto all, and sendest forth rays upon earth and sea, and into all under the sun, enlightening and perfuming the ends of the earth. Therefore also, having received the scroll entrusted by the six hundred and thirty God-bearing Fathers, thou hast preserved the definition, O all-praised one!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The Hebrew youths in the furnace boldly trampled upon the flame and changed the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto ages of ages![^307]*
 
 *Troparion:*
@@ -187,7 +187,7 @@ Having emulated the three youths, thou didst trample upon the fire, O God-wise m
 *Theotokion:*
 Having clothed Himself in all of man except sin, the All-Immaculate One came forth from thy womb bearing flesh, O pure one; Whom pray thou to save those who honor thee in faith.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The Chaldean tormentor furiously stoked the furnace sevenfold for the godly; but seeing them saved by a higher power, he cried aloud unto the Creator and Deliverer: Ye youths, bless; ye priests, sing; ye people, supreme exalt Him unto all ages![^308]*
 
 *Troparion:*
@@ -205,7 +205,7 @@ Having died according to the law of nature, beyond nature thou pourest forth blo
 *Theotokion:*
 Desiring thee, the pure and spotless Virgin, the maiden preserved both soul and body blameless: having quenched the burning of passions through patience, and having endured the trial of many torments. And now in heavenly habitations she dances, rejoicing with thee unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Every ear trembled at the ineffable condescension of God, that the Most High willingly came down even unto the flesh, having become man from the virginal womb. Therefore, the all-pure Birthgiver of God, we the faithful magnify![^309]*
 
 *Troparion:*

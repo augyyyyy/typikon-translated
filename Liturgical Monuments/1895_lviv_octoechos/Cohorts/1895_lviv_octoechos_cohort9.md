@@ -7,7 +7,7 @@
 *Theotokion:*
 Beholding Him Who is beyond cause, the Lover of mankind, the Word, willingly suffering from men, the Maiden exclaimed: What is this? God Who is impassible accepts passion, that He may deliver from passions those who worship Him in faith.
 
-*Other Heirmos:* The burning bush showed forth unburned a figure of thy pure childbearing; and now we pray thee to quench the furnace of temptations raging against us, that unceasingly, O Theotokos, we may magnify thee.
+*Other Irmos:* The burning bush showed forth unburned a figure of thy pure childbearing; and now we pray thee to quench the furnace of temptations raging against us, that unceasingly, O Theotokos, we may magnify thee.
 
 *Troparion 1:* Take away the heavy burden of my transgressions, O All-praised Theotokos, and vouchsafe me to bear the most light yoke of Thy Son and God, and to journey along the path leading up unto heavenly perfection. (Twice)
 
@@ -92,7 +92,7 @@ O Virgin Theotokos unwedded, who in the latter times didst give birth unto God, 
 
 *On Wednesday at Compline.*
 *Canon to the Most Holy Theotokos, Tone 1.*
-*Ode 1. Heirmos:* Let us all sing a triumphant song unto God, Who hath wrought marvelous wonders with an high arm, and saved Israel; for He hath been glorified.
+*Ode 1. Irmos:* Let us all sing a triumphant song unto God, Who hath wrought marvelous wonders with an high arm, and saved Israel; for He hath been glorified.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 *Troparion 1:* The burning bush prefigured thee, O Theotokos; for thou didst truly bear the unendurable Fire, remaining unconsumed. Therefore with faithful voices do we ever hymn thee.
@@ -108,7 +108,7 @@ O Virgin Theotokos unwedded, who in the latter times didst give birth unto God, 
 === LEAF p85 ===
 ...O Most Pure Lady, heal the lifelong passions of my passionate soul.
 
-*Ode 3. Heirmos:* Let my heart be established in Thy will, O Christ God, Who didst establish the second heaven above the waters, and didst found the earth upon the waters, O All-powerful One.
+*Ode 3. Irmos:* Let my heart be established in Thy will, O Christ God, Who didst establish the second heaven above the waters, and didst found the earth upon the waters, O All-powerful One.
 
 *Troparion 1:* That God might deify humanity, He became man from thee, O Pure Virgin, beyond word and understanding. Therefore in unison do we, the faithful, call thee blessed.
 
@@ -120,7 +120,7 @@ O Virgin Theotokos unwedded, who in the latter times didst give birth unto God, 
 *Both now...*
 *Theotokion:* Deliver me, O All-immaculate One, from all misfortune, and from the many snares of the serpent, and from eternal fire and darkness, O thou who didst give birth unto the never-setting Light for us.
 
-*Ode 4. Heirmos:* Foreseeing in the Spirit the incarnation of the Word, O Prophet Habakkuk, thou didst proclaim, crying: When the years draw near, Thou shalt be known; when the time is come, Thou shalt be shown forth! Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Foreseeing in the Spirit the incarnation of the Word, O Prophet Habakkuk, thou didst proclaim, crying: When the years draw near, Thou shalt be known; when the time is come, Thou shalt be shown forth! Glory to Thy power, O Lord!
 
 *Troparion 1:* Christ took up His abode within thy most pure womb, O All-holy Lady, and deified us, having assumed an animate flesh. Therefore as pure Mother do we orthodoxly hymn thee, O Lady, helper of the world.
 
@@ -132,7 +132,7 @@ O Virgin Theotokos unwedded, who in the latter times didst give birth unto God, 
 *Both now...*
 *Theotokion:* Thou wast shown forth as a consecrated Church unto God, Who took up His abode within thee beyond understanding, O Virgin; entreat Him to cleanse the filth of our sins, that we may be shown forth as temples and dwellings of the Spirit.
 
-*Ode 5. Heirmos:* Grant us Thy peace, O Son of God! For we know no other God beside Thee; we call upon Thy name, for Thou art the God of the living and of the dead.
+*Ode 5. Irmos:* Grant us Thy peace, O Son of God! For we know no other God beside Thee; we call upon Thy name, for Thou art the God of the living and of the dead.
 
 === LEAF p86 ===
 *Troparion 1:* The deceitful tasting in Eden made me dead of old; but having given birth unto Life, O Pure One, thou didst quicken him who of old was slain by the tree, that I may hymn thee with songs of praise.
@@ -145,7 +145,7 @@ O Virgin Theotokos unwedded, who in the latter times didst give birth unto God, 
 *Both now...*
 *Theotokion:* Having given birth, O All-immaculate One, unto God Emmanuel, Who plainly became man for tender mercy's sake: entreat Him, as Lover of mankind, O Pure One, to take pity on people who have sinned.
 
-*Ode 6. Heirmos:* As the Prophet Jonah, lead up my life from corruption, O Christ God, I cry unto Thee, O Lover of mankind; for with Thee is life, and incorruption, and power.
+*Ode 6. Irmos:* As the Prophet Jonah, lead up my life from corruption, O Christ God, I cry unto Thee, O Lover of mankind; for with Thee is life, and incorruption, and power.
 
 *Troparion 1:* Defiled as I am with many sins, I pray thee, who art the good and undefiled tabernacle: Wash away all defilement by thy mediation.
 
@@ -162,7 +162,7 @@ O Virgin Theotokos unwedded, who in the latter times didst give birth unto God, 
 *Tone 1, Podoben: "Thy tomb, O Savior" (Гро́бъ тво́й Сп҃се):*
 O Virgin and nourisher of One of the Trinity, beautiful paradise, salvation of earthly beings: by thy protection save those who piously hymn thee; for thou didst give birth unto Him Who spoke through the Prophets, thou didst bear Him Who contains all things, as Mother of Christ God.
 
-*Ode 7. Heirmos:* The fire touched not nor troubled Thy children in the furnace, O Savior; then the three, as with one mouth...
+*Ode 7. Irmos:* The fire touched not nor troubled Thy children in the furnace, O Savior; then the three, as with one mouth...
 
 === LEAF p87 ===
 ...sang and blessed, saying: Blessed art Thou, O God of our fathers!
@@ -177,7 +177,7 @@ O Virgin and nourisher of One of the Trinity, beautiful paradise, salvation of e
 *Both now...*
 *Theotokion:* Slain by many passions, O All-immaculate One, quicken my mind, and strengthen me to do what is well-pleasing unto God, that I may magnify thee as the constant protectress and hope of Christians.
 
-*Ode 8. Heirmos:* Him at Whom the Angels and all the hosts are terrified as Creator and Lord: praise, ye priests; glorify, ye children; bless, ye peoples; and supremely exalt Him unto all ages!
+*Ode 8. Irmos:* Him at Whom the Angels and all the hosts are terrified as Creator and Lord: praise, ye priests; glorify, ye children; bless, ye peoples; and supremely exalt Him unto all ages!
 
 *Troparion 1:* We are delivered from all manner of temptations, O All-immaculate One, by thy watchful prayers unto God, who know thee as the Theotokos, blessed and full of joy.
 
@@ -189,7 +189,7 @@ O Virgin and nourisher of One of the Trinity, beautiful paradise, salvation of e
 *Both now...*
 *Theotokion:* Raise me up who lie in the depth of evils, and conquer the enemies who now war against me, consuming my soul with unlawful pleasures; despise me not, O Pure One, but take pity, and save me.
 
-*Ode 9. Heirmos:* The light-bearing cloud, whereinto the Master of all descended like rain from heaven upon the fleece, and was incarnate for our sake, becoming man, the Unoriginate One: all we magnify as the pure Mother of our God.
+*Ode 9. Irmos:* The light-bearing cloud, whereinto the Master of all descended like rain from heaven upon the fleece, and was incarnate for our sake, becoming man, the Unoriginate One: all we magnify as the pure Mother of our God.
 
 *Troparion 1:* O All-immaculate One, who didst give birth unto the divine Light Which shone forth from the Father: take pity on my soul darkened by the deceits of life and become a laughing-stock...
 
@@ -243,7 +243,7 @@ The divine Disciples and Apostles, O Maiden, by divine teachings proclaimed unto
 The Prophets clearly foreannounced thee, O Maiden, as Mother of God, and the divine Apostles proclaimed it in the world, and we have believed. Therefore, all we honoring thee with pious mind do hymn thee, and truly name thee Theotokos unceasingly.
 
 *Canon to the Holy Apostles, a composition of Theophanes, Tone 1.*
-*Ode 1. Heirmos:* Thy victorious right hand hath in a manner becoming God been glorified in strength; for it, O Immortal One, being all-powerful, shattered the adversaries, fashioning a new path through the deep for the Israelites.
+*Ode 1. Irmos:* Thy victorious right hand hath in a manner becoming God been glorified in strength; for it, O Immortal One, being all-powerful, shattered the adversaries, fashioning a new path through the deep for the Israelites.
 
 *Refrain: Holy Apostles, pray to God for us.*
 *Troparion 1:* Enlightened by the divine beams of the Tri-sun radiance, O glorious ones, by adoption ye were truly called gods, O light-bearing Apostles! Therefore we worthily honor you in faith. (Twice)
@@ -259,7 +259,7 @@ The Prophets clearly foreannounced thee, O Maiden, as Mother of God, and the div
 O joy of the Apostles, O Theotokos, All-immaculate Lady, who didst become the Mother of Him Who spoke in them in a manner becoming God: with them pray that I may be delivered from the fire of Gehenna.
 
 *Another Canon, to our Father among the Saints Nicholas the Wonderworker, whereof the Acrostic is: Unto thee, Nicholas, I offer the first singing, I, Joseph. Tone 1.*
-*Ode 1. Heirmos:* Let us all sing a triumphant song unto God, Who hath wrought marvelous wonders with an high arm, and saved Israel; for He hath been glorified.
+*Ode 1. Irmos:* Let us all sing a triumphant song unto God, Who hath wrought marvelous wonders with an high arm, and saved Israel; for He hath been glorified.
 
 *Troparion 1:* Adorned with righteous crowns, and standing before the throne of grace, O Nicholas: ever save by thy prayers those who now crown thee in faith with songs.
 
@@ -270,7 +270,7 @@ O joy of the Apostles, O Theotokos, All-immaculate Lady, who didst become the Mo
 *Theotokion:*
 Dispel the darkening of my mind, O All-immaculate One, with thy light; and deliver me from eternal darkness, that I may ever sing of thy great deeds.
 
-*Ode 3 [to the Apostles]. Heirmos:* Thou Who alone knowest the weakness of human nature, and in Thy mercy didst take form therein: gird me with power from on high, that I may cry unto Thee: Holy is the animate temple of Thine ineffable glory, O Lover of mankind!
+*Ode 3 [to the Apostles]. Irmos:* Thou Who alone knowest the weakness of human nature, and in Thy mercy didst take form therein: gird me with power from on high, that I may cry unto Thee: Holy is the animate temple of Thine ineffable glory, O Lover of mankind!
 
 *Troparion 1:* He Who alone is the invisible God, becoming visible in incarnation, chose you as disciples throughout all the world, who proclaim His name and surpassing glory, O most blessed and divine Apostles! (Twice)`
 

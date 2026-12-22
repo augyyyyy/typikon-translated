@@ -84,7 +84,7 @@
 
 *On Thursday at Compline.*
 *Canon to the Most Holy Theotokos, Tone 7.*
-*Ode 1. Heirmos:* Unto God Who shook Pharaoh off into the Red Sea, let us sing a song of victory, for He hath been glorified [cf. Exod. 14:27; 15:1].
+*Ode 1. Irmos:* Unto God Who shook Pharaoh off into the Red Sea, let us sing a song of victory, for He hath been glorified [cf. Exod. 14:27; 15:1].
 
 *Refrain: Most Holy Sovereign Lady Mother of God, save us.*
 
@@ -96,7 +96,7 @@
 
 *Both now:* Thou didst prophetically raise up the fallen tabernacle of Adam, having carried the Savior and God in thy womb, O all-pure one [cf. Amos 9:11; Acts 15:16].
 
-*Ode 3. Heirmos:* The Church of Christ was established by faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit sings praise unto Thee [cf. 1 Sam. 2:2].
+*Ode 3. Irmos:* The Church of Christ was established by faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit sings praise unto Thee [cf. 1 Sam. 2:2].
 
 *Troparion 1:* O thou who ineffably didst conceive God and the Master, deliver me who am held fast by the tempest of sin from these things, and save me, O all-pure one.
 
@@ -106,7 +106,7 @@
 
 *Both now:* I was established, having understood thy divine childbearing, and I am enriched by thy protection, O Virgin, crying: Holy art Thou, O Lord, Who savest our souls.
 
-*Ode 4. Heirmos:* I heard report of Thee, and was afraid; I considered Thy works, and was astonished, O Lord [LXX Hab. 3:2].
+*Ode 4. Irmos:* I heard report of Thee, and was afraid; I considered Thy works, and was astonished, O Lord [LXX Hab. 3:2].
 
 === LEAF p835 ===
 *Troparion 1:* Despise me not, neither put me to shame, who groan before thee, O Sovereign Lady, and diligently cry aloud from my mind.
@@ -117,7 +117,7 @@
 
 *Both now:* The Word that dwelt within thee, O all-pure one, fashioned anew my nature that was fallen through transgressions.
 
-*Ode 5. Heirmos:* My spirit seeks Thee early in the morning, O God, for Thou art light, and Thy commandments have become healings unto Thy servants, O Lover of mankind [cf. LXX Isa. 26:9].
+*Ode 5. Irmos:* My spirit seeks Thee early in the morning, O God, for Thou art light, and Thy commandments have become healings unto Thy servants, O Lover of mankind [cf. LXX Isa. 26:9].
 
 *Troparion 1:* I, most wretched, have become like irrational beasts, serving my wretched flesh through irrational passions [cf. LXX Ps. 48:13, 21]: do thou, O Mother of God, grant me revival.
 
@@ -127,7 +127,7 @@
 
 *Both now:* O blessed and most glorious Mother unwedded, quicken my soul that is mortified by sins and bent down by unrestrained passions.
 
-*Ode 6. Heirmos:* Jonah cried out of the belly of Hades: Lead up my life from corruption! But we cry aloud unto Thee: O almighty Savior, have mercy on us [cf. Jonah 2:3, 7].
+*Ode 6. Irmos:* Jonah cried out of the belly of Hades: Lead up my life from corruption! But we cry aloud unto Thee: O almighty Savior, have mercy on us [cf. Jonah 2:3, 7].
 
 *Troparion 1:* The tempest of sin holds me fast, O Virgin, and leads me to the corruption of despair; but stretch forth unto me a firm and all-powerful hand of help.
 
@@ -144,7 +144,7 @@
 
 *Sessional Hymn, Tone 7:* The Fruit of thy womb, O Pure One, planted the Cross in the ends of the earth, and delivered the world from corruption; therefore as most glorious we magnify thee.
 
-*Ode 7. Heirmos:* Cast into the fiery furnace, the venerable children transformed the fire into dew, crying aloud in song: Blessed art Thou, O Lord God of our fathers [cf. Dan. 3:21, 49–50, 52].
+*Ode 7. Irmos:* Cast into the fiery furnace, the venerable children transformed the fire into dew, crying aloud in song: Blessed art Thou, O Lord God of our fathers [cf. Dan. 3:21, 49–50, 52].
 
 *Troparion 1:* The threat of my transgressions has multiplied, worthy of judgment; O Pure One, I fall down and cry unto thee: before the end grant me cleansing, and tears of compunction, and amendment of ways.
 
@@ -154,7 +154,7 @@
 
 *Both now:* We glorify the incomprehensible childbearing of the Virgin, whereby we were delivered from death; on Whose account being born into incorruption, we cry: Blessed art Thou, O Lord God of our fathers.
 
-*Ode 8. Heirmos:* The one unoriginate King of glory, Whom the heavenly powers bless, and the angelic hosts tremble before: praise Him, ye priests; supremely exalt Him, ye people, unto the ages [cf. Dan. 3:57–58].
+*Ode 8. Irmos:* The one unoriginate King of glory, Whom the heavenly powers bless, and the angelic hosts tremble before: praise Him, ye priests; supremely exalt Him, ye people, unto the ages [cf. Dan. 3:57–58].
 
 *Troparion 1:* The furnace of passions burns me, O Virgin, and subjects me to the fire of pleasures; do thou make haste and quench it with thy merciful dew, granting strong cooling unto my soul.
 
@@ -165,7 +165,7 @@
 === LEAF p837 ===
 *Both now:* Him Who created Adam according to His image, and Who came forth from his mingled nature, and loosed the first curse: praise the Lord, ye priests, and supremely exalt Him unto the ages [cf. Gen. 1:26–27; 3:17; Dan. 3:57].
 
-*Ode 9. Heirmos:* O all-hymned one, higher than the heavens, who without seed didst conceive the unoriginate Word, and didst bear incarnate God unto men: therefore we all magnify thee.
+*Ode 9. Irmos:* O all-hymned one, higher than the heavens, who without seed didst conceive the unoriginate Word, and didst bear incarnate God unto men: therefore we all magnify thee.
 
 *Troparion 1:* O all-radiant Virgin Mother, Mother of God, guide brightly into the fear of God my wretched soul, grievously darkened by carnal passions, by the light of thy prayers.
 
@@ -211,7 +211,7 @@
 *Glory... Both now... Stavrotheotokion:* The Fruit of thy womb, O all-pure one, planted the Cross in the ends of the earth, and delivered the world from corruption; therefore, O most glorious one, we magnify thee.
 
 *Canon to the Precious and Life-Giving Cross of the Lord. (Whose acrostic is: Christ on the Tree hath put an end to the ancient harm.) A creation of Joseph.*
-*Tone 7. Ode 1. Heirmos:* Unto God Who shook Pharaoh off into the Red Sea, let us sing a song of victory, for He hath been glorified [cf. Exod. 14:27; 15:1].
+*Tone 7. Ode 1. Irmos:* Unto God Who shook Pharaoh off into the Red Sea, let us sing a song of victory, for He hath been glorified [cf. Exod. 14:27; 15:1].
 
 *Refrain: Glory, O Lord, to Thy Cross and Crucifixion.*
 
@@ -226,7 +226,7 @@
 
 *Both now... Theotokion:* Seeing Him Who shone forth from thee in His exceeding tender compassion hanging upon the Cross, O Sovereign Lady, thou didst weep, glorifying Him.
 
-*Second Canon to the Most Holy Theotokos. A creation of Joseph. Tone 7. Heirmos the same.*
+*Second Canon to the Most Holy Theotokos. A creation of Joseph. Tone 7. Irmos the same.*
 *Troparion 1:* Thou didst renew our forefather Adam who had fallen into the corruption of disobedience, O all-pure one, having borne God in the flesh [cf. Rom. 5:19].
 
 *Troparion 2:* With gladness we cry aloud unto thee the voice of Gabriel, O Pure One: Rejoice, O all-pure hope of all; rejoice, Bride of God [cf. Luke 1:28].
@@ -235,7 +235,7 @@
 
 *Troparion 4:* They that bless thee in faith are manifestly blessed by God; for thou didst bear the fountain of blessing, O only All-Hymned One [cf. Gen. 12:3; Gal. 3:9].
 
-*Ode 3. Heirmos:* The Church of Christ was established by faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit sings praise unto Thee [cf. 1 Sam. 2:2].
+*Ode 3. Irmos:* The Church of Christ was established by faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit sings praise unto Thee [cf. 1 Sam. 2:2].
 
 *Troparion 1:* Being passionless in essence, how dost Thou endure passion, Who breathest life into me? How dost Thou die upon the Tree? Great is Thy mercy and long-suffering, O Savior!
 
@@ -247,7 +247,7 @@
 
 *Both now... Stavrotheotokion:* Grant remission of our debts, O pure Virgin, by thy maternal prayers, who didst bear God the Word Who became man, nailed to the Cross.
 
-*Canon to the Theotokos. Heirmos the same.*
+*Canon to the Theotokos. Irmos the same.*
 *Troparion 1:* Thee, O Virgin, typically as the all-holy tabernacle, the lawgiver on...
 
 === LEAF p840 ===
@@ -259,7 +259,7 @@
 
 *Troparion 4:* I was established, having understood thy divine childbearing, and I am enriched by thy protection, O Virgin, crying: Holy art Thou, O Lord, save our souls.
 
-*Ode 4. Heirmos:* I heard report of Thee, and was afraid; I considered Thy works, and was astonished, O Lord [LXX Hab. 3:2].
+*Ode 4. Irmos:* I heard report of Thee, and was afraid; I considered Thy works, and was astonished, O Lord [LXX Hab. 3:2].
 
 *Troparion 1:* As a most fair cluster of grapes Thou wast lifted up upon the Cross, O Master, and didst distil the wine of gladness, O Lover of mankind [cf. Song 1:13; 7:8; LXX Ps. 103:15].
 
@@ -271,7 +271,7 @@
 
 *Both now... Theotokion:* Without seed, O Virgin, thou didst bear the Word, Who by His goodness destroyed corruption upon the Cross.
 
-*Canon to the Theotokos. Heirmos the same.*
+*Canon to the Theotokos. Irmos the same.*
 *Troparion 1:* Habakkuk heard of thee, O all-pure one, as a mountain shadowed by the Spirit, being enlightened; for from thee God was revealed, being incarnate [cf. LXX Hab. 3:3].
 
 *Troparion 2:* The assembly of the Orthodox is set aright, singing of thee, the all-holy one, as Mother of God, crying unto thee with the Archangel: Rejoice [cf. Luke 1:28]!
@@ -280,4 +280,4 @@
 
 *Troparion 4:* Finding thee fair and radiant in beauties, the Bridegroom made His abode in thee, and made thee the Mother of God, O all-pure one [cf. LXX Ps. 44:3; Song 1:15–16].
 
-*Ode 5. Heirmos:* My spirit seeks Thee early in the morning, O God, for Thou art light, and Thy commandments... [cf. LXX Isa. 26:9].
+*Ode 5. Irmos:* My spirit seeks Thee early in the morning, O God, for Thou art light, and Thy commandments... [cf. LXX Isa. 26:9].

@@ -2,7 +2,7 @@
 [Sunday.]
 *On Sunday at the Midnight Office, Canon to the Most Holy and Life-Originating Trinity, the work of the most honorable Gregory; the fourth song [Tone 4], the work of Mitrophanes.*
 
-*Ode 1. Heirmos: Traversing the deep of the Red Sea with dryshod feet...*
+*Ode 1. Irmos: Traversing the deep of the Red Sea with dryshod feet...*
 
 *Troparion:*
 Let us glorify the God-Originating Hypostasis in Three Persons, co-everlasting, co-enthroned, entreating Whom we say: Save those who praise Thee with faith!
@@ -16,7 +16,7 @@ The Seraphim, not enduring to gaze upon the beauty of Thine unapproachable glory
 *Theotokion:*
 Ineffably didst thou bear the Creator of all, O Most Pure Lady, Who delivers men from the ancient curse; and saved by thee, through thee we have known the one Tri-hypostatic God.
 
-*Ode 3. Heirmos: Not in wisdom, nor in power, nor in wealth...*
+*Ode 3. Irmos: Not in wisdom, nor in power, nor in wealth...*
 
 *Troparion:* (fol. 57)[^75]
 Having sent down from on high the Comforter from the Father unto Thine holy Apostles of old, O Christ, Thou didst reveal the one Tri-Solar Nature.
@@ -37,7 +37,7 @@ We hymn thee, O Bride of God, Mother of Christ God, praising...
 [Sunday.]
 ...thy birthgiving, incomprehensible, whereby we were delivered from the devil's deceit and from all assaults, O Sovereign Lady, Mother of God; therefore with faith we cry unto thee: Have mercy upon thy flock, O only Supremely Hymned One!
 
-*Ode 4. Heirmos: Seated in glory upon the throne of the Godhead...*
+*Ode 4. Irmos: Seated in glory upon the throne of the Godhead...*
 
 *Troparion:*
 The super-essential Trinity in the Unity of the Godhead and Lordship, with the Seraphim we glorify Thee as indivisible in Nature, as unapproachable, as co-equal in glory, O incomprehensible God!
@@ -51,7 +51,7 @@ The unoriginate Mind ineffably begot the Word, and the Divine Spirit is co-equal
 *Theotokion:*
 Being seen in figures by the ancients, the Word pre-announced His incarnation from thee, O Virgin; yet in these latter times He appeared unto men, truly revealing the Tri-hypostatic Monarchy.
 
-*Ode 5. Heirmos: All things marvelled at thy divine [memory]...*
+*Ode 5. Irmos: All things marvelled at thy divine [memory]...*
 
 *Troparion:* (fol. 58)[^76]
 Having understood through faith the all-effecting Godhead, we hymn indeed one unapproachable Essence, yet three Hypostases, life-originating and equal: the Father, and the Son, and the Holy Spirit, a co-everlasting existence.
@@ -65,7 +65,7 @@ As unto the only existing Creator of all, the all-wise Sustainer and Helmsman, a
 *Theotokion:*
 Desiring to give life unto man who had grown old and corrupt of old, whom for the sake of goodness thy Son created, O Virgin, and showing forth the image of the divine form, He became man from thee, and proclaimed the one Godhead in three Persons.
 
-*Ode 6. Heirmos: Crying aloud, he prefigured the three-day burial...*
+*Ode 6. Irmos: Crying aloud, he prefigured the three-day burial...*
 
 === LEAF p63 ===
 [Sunday.]
@@ -90,7 +90,7 @@ We shall never cease, O Ever-Virgin, gratefully to hymn...
 (fol. 59)[^77]
 ...from the heart, we thy servants, thy mercies, O Sovereign Lady, calling out and saying: O Most Holy Virgin, go before us, and deliver us from invisible enemies, and from perils, and from every threatening; for thou art our Protection!
 
-*Ode 7. Heirmos: In the furnace, the Abrahamite Persian children...*
+*Ode 7. Irmos: In the furnace, the Abrahamite Persian children...*
 
 *Troparion:*
 Imitating the heavenly natures established in rank, and the noetic orders, all we earthborn of the Orthodox glorify one Godhead in three Hypostases equal in action.
@@ -101,7 +101,7 @@ The eyes of the holy Prophets of old figuratively made Thee known as the only Cr
 *Theotokion:*
 The Word, invisible by essence and all-effecting, Thou didst appear unto men, becoming man from the pure Mother of God, calling man unto communion with Thy Godhead.
 
-*Ode 8. Heirmos: Daniel, stretching forth his hands, [stopped] the gaping mouths of the lions...*
+*Ode 8. Irmos: Daniel, stretching forth his hands, [stopped] the gaping mouths of the lions...*
 
 *Troparion:*
 O unique and tri-radiant Light, unoriginate Essence, unfathomable Beauty: make Thine abode in my heart, and a radiant temple of Thy Godhead...
@@ -116,7 +116,7 @@ From my diverse passions, O indivisible Trinity, unconfused Unity, and from the 
 *Troparion:*
 The Father is indeed the unbegotten Mind, and the Word is of like form, and the Spirit is co-enthroned; one Essence, Power, and Existence: O super-essential, ineffable, majestic Trinity and Unity, preserve Thy flock by the intercessions of the Mother of God, as the only Lover of mankind!
 
-*Ode 9. Heirmos: Let all earthborn leap for joy...*
+*Ode 9. Irmos: Let all earthborn leap for joy...*
 
 *Troparion:*
 Unto Thee now I move all my heart and mind, and the intentions of my whole soul and body, unto my Creator and Redeemer, O tri-radiant Monarchy; and I cry unto Thee: Save me, Thy servant, from perils and all afflictions!
@@ -193,7 +193,7 @@ Arise, O Lord, help us, and deliver us for Thy name's sake!
 *Glory: Through the prayers of the holy Apostles... Both now: Through the prayers of the Most Pure Lady...*
 
 *Canon of the Resurrection, Tone 4.*
-*Ode 1. Heirmos:* (fol. 62)[^80]
+*Ode 1. Irmos:* (fol. 62)[^80]
 Traversing the deep of the Red Sea with dryshod feet, Israel of old, by Moses' hands stretched out in the sign of the Cross, conquered the power of Amalek in the wilderness.
 
 *Troparion:*
@@ -205,7 +205,7 @@ In the tomb bodily, in Hades with the soul as God, in Paradise with the thief, a
 *Theotokion:*
 Seedlessly, by the Father's will and from the Divine Spirit, having conceived the Son of God, thou didst bear Him in the flesh, Who is from the Father without mother, and for our sake from thee without father.
 
-*Second Canon [Cross-Resurrection], Heirmos: I shall open my mouth...*
+*Second Canon [Cross-Resurrection], Irmos: I shall open my mouth...*
 
 *Troparion:*
 Thou didst heal the crushing of mankind, O Lord; by Thy divine Blood Thou didst renew it, and didst crush him that was mighty in strength, who of old had crushed Thy creation.
@@ -218,7 +218,7 @@ Arising came unto the dead on account of Thy putting to death; for strength was 
 *Theotokion:*
 ...Fair beyond the heavenly hosts was thine animate divine temple, having borne in the womb, O Virgin, the holy Mountain of our God.
 
-*Another Canon to the Most Holy Theotokos, Heirmos: The captains of three ranks...*
+*Another Canon to the Most Holy Theotokos, Irmos: The captains of three ranks...*
 
 *Troparion:*
 Peoples shook, nations were troubled, and mighty kingdoms bowed down, O Pure One, from the fear of thy childbearing; for my King came, cast down the tormentor, and delivered the world from corruption.
@@ -226,7 +226,7 @@ Peoples shook, nations were troubled, and mighty kingdoms bowed down, O Pure One
 *Troparion:*
 Showing forth His dwelling on high, coming down unto men, O Christ, Thou didst sanctify and reveal it unshakable; for she alone after childbirth preserved the virginal vessel, having borne the Creator.
 
-*Ode 3. Heirmos: Thy Church rejoices in Thee, O Christ, crying: Thou art my strength, O Lord, my refuge and my firm support!*
+*Ode 3. Irmos: Thy Church rejoices in Thee, O Christ, crying: Thou art my strength, O Lord, my refuge and my firm support!*
 
 *Troparion:*
 The Tree of life, the noetic true Vine, hangs upon the Tree, pouring forth incorruption unto all.
@@ -237,7 +237,7 @@ How great, how fearful! having overthrown the haughtiness of Hades, and as incor
 *Theotokion:*
 Thou alone for those on earth wast shown to be the Mediatress of supernatural goods, O Mother of God; therefore we bring unto thee "Rejoice!"
 
-*Another Heirmos [Cross-Resurrection]: Establish thy singers, O Mother of God...* (fol. 63)[^81]
+*Another Irmos [Cross-Resurrection]: Establish thy singers, O Mother of God...* (fol. 63)[^81]
 
 *Troparion:*
 The serpent full of poison drove his teeth into me, O Savior; but Thou, O Almighty Lord, didst shatter them with the nails of Thy hands; for there is none holy among the saints save Thee, O Lover of mankind!
@@ -248,7 +248,7 @@ Being willingly seen dead in the tomb, O Lover of mankind and Giver of life, Tho
 *Theotokion:*
 An unplowed furrow wast thou revealed, having brought forth the living Ear of grain that mediates immortality unto all that partake of Him Who is Holy among the saints, resting in holiness.
 
-*Another Heirmos [to the Most Holy Theotokos]: He descended from on high...*
+*Another Irmos [to the Most Holy Theotokos]: He descended from on high...*
 
 *Troparion:*
 The essence of earthborn is cleansed, being joined through thee unto the unendurable Divine Fire; as upon embers, O Most Pure Virgin, the Bread was baked within thee, by Him Who preserved thee unharmed.
@@ -258,7 +258,7 @@ Who is this that is truly so close unto God, having surpassed all the angelic or
 
 === LEAF p68 ===
 [Sunday.]
-*Ode 4. Heirmos: Beholding Thee, the Sun of Righteousness, lifted up upon the Cross, the Church stood in her station, worthily crying: Glory to Thy power, O Lord!*
+*Ode 4. Irmos: Beholding Thee, the Sun of Righteousness, lifted up upon the Cross, the Church stood in her station, worthily crying: Glory to Thy power, O Lord!*
 
 *Troparion:*
 Thou didst ascend the Cross, healing my passions by the passion of Thine immaculate flesh, wherewith Thou didst willingly clothe Thyself; therefore we cry unto Thee: Glory to Thy power, O Lord!
@@ -269,7 +269,7 @@ Death, tasting of Thy sinless, life-creating Body, was deservedly put to death; 
 *Theotokion:*
 Without bridegroom didst thou bear, O Virgin, and after childbearing thou wast shown to be a virgin still; therefore with unceasing voices, with unhesitating faith we cry unto thee, O Sovereign Lady: Rejoice!
 
-*Another Heirmos [Cross-Resurrection]: Perceiving the inscrutable divine counsel...*
+*Another Irmos [Cross-Resurrection]: Perceiving the inscrutable divine counsel...*
 
 *Troparion:*
 Israel, which had received the law, knew Thee not to be God Who had given the law, O Christ; but transgressing the law, like a lawless one they nailed Thee to the Cross, they that were unworthy of the giving of the law.
@@ -283,7 +283,7 @@ Thy deified soul, O Savior, despoiled the treasures of Hades, and raised the sou
 *Theotokion:*
 Thee, the truly only Ever-Virgin Mother of God, we glorify, whom the unconsumed burning bush prefigured unto Moses the God-beholder, O Most Pure Lady, having joined with fire.
 
-*Another Heirmos [to the Most Holy Theotokos], the same:*
+*Another Irmos [to the Most Holy Theotokos], the same:*
 
 *Troparion:*
 He lived among men; He Who is invisible was seen in the form of incomprehensible Godhead; and taking form from thee, O Virgin, He delivers from the stranger those who acknowledge thee as the pure Mother of God.
@@ -294,7 +294,7 @@ The Virgin received materially the Immaterial One in the midst of matter, Who be
 *Theotokion:*
 He Who dwelt in thee, the Virgin, preserved thee a virgin after childbirth; and born seedlessly, the Word and God remained, and in childbearing preserved thee a Virgin, as Master and Creator of all creation.
 
-*Ode 5. Heirmos: Thou, my Lord, art come as a light into the world: a holy light turning from gloomy ignorance those who hymn Thee with faith.*
+*Ode 5. Irmos: Thou, my Lord, art come as a light into the world: a holy light turning from gloomy ignorance those who hymn Thee with faith.*
 
 *Troparion:*
 Thou, O Lord, didst mercifully come down unto the earth; Thou didst lift up fallen human nature...
@@ -309,7 +309,7 @@ Thou didst take away from me the condemnation of transgression, O Christ; Thou d
 *Theotokion:*
 Thee do we set forth as an invincible weapon against enemies; thee have we acquired as firm support and hope of our salvation, O Bride of God!
 
-*Another Heirmos [Cross-Resurrection]: All things marvelled at thy divine [memory]...*
+*Another Irmos [Cross-Resurrection]: All things marvelled at thy divine [memory]...*
 
 *Troparion:*
 Abyssal Hades received Thee wholly with its jaws; for seeing Thee nailed to the Cross, pierced by a spear, breathless, the simple one supposed the living God to be a mere man; but having tried the strength of Thy Godhead, he understood.
@@ -320,7 +320,7 @@ The tomb and Hades, having divided the destroyed temple of Thy Body, O Lover of 
 *Theotokion:*
 Behold, now is the prophetic utterance fulfilled; for thou, O unwedded Virgin, didst receive in thy womb God Who is over all, and didst bear the timeless Son, Who grants peace unto all that hymn thee.
 
-*Another Heirmos [to the Most Holy Theotokos]: Now shall I arise, [the Lord said]...*
+*Another Irmos [to the Most Holy Theotokos]: Now shall I arise, [the Lord said]...*
 
 *Troparion:* (fol. 65)[^83]
 The Son of God, having dwelt within thee, O Pure One, made thee a house of glory, the holy Mountain of God, bride, bridal chamber, temple of sanctification, and delightful, everlasting Paradise for us.
@@ -331,7 +331,7 @@ From the virginal blood Thou didst take flesh, O Christ, seedless, immaculate, a
 *Theotokion:*
 The virginal womb put to shame the understanding of tyrants; for the Infant examined with His hand the soul-destroying bite of the asp, and cast down the proud apostate, subduing him under the feet of the faithful.
 
-*Ode 6. Heirmos: I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries out unto Thee, having been cleansed from the blood of demons by the Blood that flowed in mercy from Thy side.*
+*Ode 6. Irmos: I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries out unto Thee, having been cleansed from the blood of demons by the Blood that flowed in mercy from Thy side.*
 
 *Troparion:*
 Thou didst ascend the Cross, girded with power, and grappling with the tormentor as God, Thou didst cast him down from on high; and Adam Thou didst raise up by Thine invincible power.
@@ -346,7 +346,7 @@ Radiantly beautiful, Thou didst arise from the tomb, O Christ, and didst scatter
 *Theotokion:*
 O wonder, of all wonders the newest! For the Virgin, having conceived without knowing man, unconfinedly contained in her womb Him Who holds all things.
 
-*Another Heirmos [Cross-Resurrection]: I came into the depths [of the sea]...*
+*Another Irmos [Cross-Resurrection]: I came into the depths [of the sea]...*
 
 *Troparion:*
 Hades opened its throat and swallowed me, and the senseless one expanded its soul; but Christ having descended, bring up my life, O Lover of mankind!
@@ -357,7 +357,7 @@ Death perished by death; for He that had died arose, granting incorruption unto 
 *Theotokion:*
 Thy pure womb was revealed as the receptacle of the unendurable Godhead, O Mother of God, upon Whom the heavenly ranks cannot gaze without fear.
 
-*Another Heirmos [to the Most Holy Theotokos], the same:*
+*Another Irmos [to the Most Holy Theotokos], the same:*
 
 *Troparion:*
 Of old the serpent deceived me and put me to death through my foremother Eve; but now, O Pure One, He Who created me called me back from corruption through thee.
@@ -371,7 +371,7 @@ My Savior and Redeemer, as God, having raised the earthborn from bonds from the 
 *Ikos:*
 The Giver of life, Christ, Who arose from the dead on the third day from the tomb, and today crushed the gates of death by His power, and put Hades to death, and blunted the sting of death, and set Adam free with Eve: let all us earthborn hymn, eagerly crying out praise! For He, as the only mighty God and Master, arose on the third day!
 
-*Ode 7. Heirmos: In the furnace the Abrahamite children, burned by the desire of piety rather than by the Persian flame, cried out: Blessed art Thou in the temple of Thy glory, O Lord!*
+*Ode 7. Irmos: In the furnace the Abrahamite children, burned by the desire of piety rather than by the Persian flame, cried out: Blessed art Thou in the temple of Thy glory, O Lord!*
 
 *Troparion:*
 Unto incorruption was mankind recalled, washed by the divine Blood of Christ, gratefully singing: Blessed art Thou in the temple of Thy glory, O Lord!

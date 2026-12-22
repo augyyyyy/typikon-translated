@@ -258,8 +258,8 @@
 [^250]: Fol. 6r corresponds to physical leaf p27, where Psalm 50 is printed in full.
 [^251]: Church Slavonic 'до вѣ́ка' reflects Greek 'εἰς τὸν αἰῶνα' (Luke 1:55).
 [^252]: Fol. 22r corresponds to physical leaf p43, where the hymn 'More honorable than the Cherubim' is printed in full.
-[^253]: The Psalter verses of the Praises (Lauds / Chvalitny) begin here with Psalm 148.
-[^254]: The printed heading mistakenly numbers this psalm as 'рм҃д' (Psalm 144) instead of 'рм҃ѳ' (Psalm 149), the second psalm of the Praises (Lauds / Chvalitny).
+[^253]: The Psalter verses of the Praises (Praises / Chvalitny) begin here with Psalm 148.
+[^254]: The printed heading mistakenly numbers this psalm as 'рм҃д' (Psalm 144) instead of 'рм҃ѳ' (Psalm 149), the second psalm of the Praises (Praises / Chvalitny).
 [^255]: The rubric distinguishes the festal singing of the Great Doxology from the Lenten/daily recitation of the Doxology preceded by the doxological acclamation 'To Thee glory is due...' and accompanied by 3 prostrations (metanias).
 [^256]: Church Slavonic 'бразꙋми́ на' is an abbreviated scribal form for 'вразуми нас' ('make us understand'), reflecting the Greek 'συνέτισόν με' (Ps. 118:27).
 [^257]: The rubric provides the branching sequence for Lenten Matins versus non-fasting Matins: on ordinary days, the dismissal is followed directly by the First Hour, whereas on Lenten days, the special Lenten troparion ('In the temple standing...') and the Prayer of St. Ephrem with prostrations are performed before the First Hour.
@@ -479,8 +479,8 @@
 [^462]: Gospel according to Luke 1:39–49, 56 (*pericope* 4).
 [^463]: Sticheron Tone 6, Melodic Model (*Podoben*): *Having laid aside all earthly hope* (*Все отложше* / *Ὅλην ἀποθέμενοι*), prescribed after the Gospel and Psalm 50 in the Paraklesis.
 
-[^464]: Ode 8 Heirmos, Tone 8: *The King of heaven, Whom all the angelic hosts praise* (*Τὸν Βασιλέα τῶν οὐρανῶν* / *Царя́ небе́снаго, є҆го́же пою́тъ*), from the Canon of the Paraklesis.
-[^465]: Ode 9 Heirmos, Tone 8: *Truly confessing thee to be the Theotokos* (*Κυρίως Θεοτόκον, σὲ ὁμολογοῦμεν* / *Вои́стинну Богоро́дицу тя̀ и҆сповѣ́дающе*).
+[^464]: Ode 8 Irmos, Tone 8: *The King of heaven, Whom all the angelic hosts praise* (*Τὸν Βασιλέα τῶν οὐρανῶν* / *Царя́ небе́снаго, є҆го́же пою́тъ*), from the Canon of the Paraklesis.
+[^465]: Ode 9 Irmos, Tone 8: *Truly confessing thee to be the Theotokos* (*Κυρίως Θεοτόκον, σὲ ὁμολογοῦμεν* / *Вои́стинну Богоро́дицу тя̀ и҆сповѣ́дающе*).
 [^466]: Katabasia / Megalynarion (*О пресвѣтлый Облаче Мати Божїа*), an ancient Kievan and Ruthenian variant Katabasia chanted after Ode 9 of the Paraklesis.
 [^467]: Supplicatory Stichera (*Stikhiry molebny*) Tone 2, Melodic Model (*Podoben*): *When from the Tree* (*Ὅτε ἐκ τοῦ ξύλου* / *Егда̀ ѿ дре́ва*).
 [^468]: Prokeimenon verse from Psalm 44:18 (LXX).

@@ -5,7 +5,7 @@
 [1] ...established upon the rock of divine desires imparted unto me!
 Theotokion:
 [2] As thou art higher than all creatures, O Mother of God, ever-Virgin: [show me delivered from the snares of the enemy]!
-Ode 6. Heirmos:
+Ode 6. Irmos:
 Even as Thou didst deliver the Prophet from the nethermost deep, O Christ God: so also deliver me from my sins, as Thou art the Lover of mankind, and direct my life, I pray Thee!
 Troparia:
 [3] Accept me at the last: even as once Thou didst the Ninevites who repented at the divine preaching of Thy Prophet, O Christ: and direct my life, I pray Thee!
@@ -15,7 +15,7 @@ Martyrs:
 [6] Having found a most blessed end, O all-holy Martyrs, ye ever honor the blessed God: taking delight in His splendors!
 Theotokion:
 [7] The jar that received the Manna formerly prefigured thee, O Theotokos: for thou didst bear Christ, Who gave the spiritual Manna unto all that honor thee!
-Another Heirmos: Grant me a voice:
+Another Irmos: Grant me a voice:
 (Canon to the Forerunner)
 [8] By the tears of true repentance cleanse the substance of my heart, O all-wise John: making it fruitful in virtues!
 [9] Surrounded by the corners of afflictions, and groaning from the depth of my heart unto thee, O immaculate one...
@@ -25,7 +25,7 @@ Another Heirmos: Grant me a voice:
 [2] O my soul, repent fervently: the judgment hath drawn near; arise, crying aloud: O my Jesus God, for the sake of Thy Forerunner, do Thou have compassion upon me!
 Theotokion:
 [3] O pure one who alone in the flesh didst bear the Word: deliver our souls, I pray thee, from the snares of the enemy!
-Ode 7. Heirmos:
+Ode 7. Irmos:
 Thou Who didst save the Children from the fire through the Angel, and didst turn the furnace roaring with flames into cool dew: Blessed art Thou, O Lord God of our fathers!
 Troparia:
 [4] Since I was conceived and born in iniquities, O compassionate One: I have sinned more than all men: grant me a time of conversion that will justify me!
@@ -35,7 +35,7 @@ Martyrs:
 [7] Having endured suffering with fortitude, the Martyrs, mediating immortality: pour forth a stream of healings, putting human passions to shame!
 Theotokion:
 [8] Beyond cause thou bearest the magnificent Cause, Who through the multitude of His goodness became man: therefore with one accord we bless thee, O pure one!
-Another Heirmos:
+Another Irmos:
 (Canon to the Forerunner)
 Thou Who didst establish the earth upon understanding:
 
@@ -46,7 +46,7 @@ Thou Who didst establish the earth upon understanding:
 [3] O fruitful son of a barren mother: by thy prayers transform the fruitlessness of my heart into good fruitfulness, O all-wise Baptist of Christ!
 Theotokion:
 [4] O chosen Ewe-lamb of God the Word: entreat Christ Who was incarnate of thee, that He may number me with the chosen sheep at the dread hour!
-Ode 8. Heirmos:
+Ode 8. Irmos:
 Thou Who coverest Thy high chambers with waters, Who settest the sand as a bound unto the sea, and Who upholdest all things: the sun chants praise unto Thee, the moon glorifies Thee, all creation brings praise unto Thee, as the Creator of all unto ages!
 Troparia:
 [5] O my soul, thou hast greatly defiled thy hands with evil deeds: and how wilt thou lift them up on high unto the all-knowing God? Thou hast made thy feet unprofitable, walking in lewd ways: make haste to lay hold of the paths of salvation through repentance!
@@ -59,14 +59,14 @@ Martyrs:
 [2] The holy passion-bearers by patient endurance rose above the earthly body: and the torments, enduring as if another were suffering the severance of hands and feet, whence they are accounted worthy of everlasting life!
 Theotokion:
 [3] Tossed about by the storm of sin, I cry aloud unto thee, O good and pure one: by thy mediation direct me unto saving repentance and unto the eternal haven: that I, who am continually darkened by slothfulness, may know the light of salvation!
-Another Heirmos: The beginningless King:
+Another Irmos: The beginningless King:
 (Canon to the Forerunner)
 [4] Entreat the Lamb of God Who bears away the sin of the world, Whom thou didst point out unto all, O Forerunner: to put my passions to death and to save my soul!
 [5] Lighten the burden of my soul, O Baptist of the Lord, vanquishing them that burn me: and show me uninjured from their malice!
 [6] Thou didst withdraw far off, O Forerunner, and didst make thy dwelling in the impassable wilderness: therefore I pray thee, quickly extinguish the burning passions of my soul!
 Theotokion:
 [7] Thou art the Vine, O Virgin, who didst bear the ripe Cluster: watering me now with the wine of compunction, take away the drunkenness of mine evils!
-Ode 9. Heirmos:
+Ode 9. Irmos:
 Blessed be the Lord God of Israel: Who hath raised up a horn of salvation for us...[^320]
 
 === LEAF p242 ===
@@ -82,7 +82,7 @@ Martyrs:
 [5] The virtue of the holy sufferers shone forth, enriching every city with these imperishable treasures of faith: shining with the consecrated grace of most glorious miracles: we hymn them as fervent protectors!
 Theotokion:
 [6] With the illuminating splendors of the Son of God Who came forth from thy womb, O all-immaculate one: enlighten them that sing praise unto thee in faith: and deliver from ignorant darkness and future torment us that have thee as mediatress of all!
-Another Heirmos:
+Another Irmos:
 (Canon to the Forerunner)
 Him Who was manifested on the mountain:
 
@@ -182,7 +182,7 @@ Glory... Both now... Stavrotheotokion:
 [1] Being preserved ever by the Cross of thy Son and God, O Virgin: we overcome demonic assaults and snares: chanting unto thee, the true Theotokos, and loving thee, all generations bless thee, O all-pure one, even as thou didst foretell. Therefore grant forgiveness of our transgressions through thy prayers!
 CANON OF THE PRECIOUS AND LIFE-CREATING CROSS OF THE LORD.
 Composition of Joseph.
-Ode 1. Tone 8. Heirmos:
+Ode 1. Tone 8. Irmos:
 He submerged the armed Pharaoh:
 Troparia:
 [2] When I was dead through the pleasurable fall by the tree, O Word: dying upon the Cross Thou didst quicken me, and didst adorn me with glory: I venerate Thy Wood, glorifying Thy Sufferings and boundless mercy!
@@ -196,12 +196,12 @@ Stavrotheotokion:
 **Column B**
 [1] ...and beholding Thy wounding, O Master, lamented and cried aloud: Woe is me, my Child! Having escaped pains in Thy birthgiving, now I am pained and torn with grief!
 Another Canon to the Most Holy Theotokos.
-Heirmos the same.
+Irmos the same.
 [2] Upon thee, O Virgin, have I placed the hope of my salvation: wash me clean from all defilement of sin, and make me pure before God and thy Son, to do that which is well-pleasing unto His all-holy name!
 [3] O Gate of Light, enlighten mine eyes which the gloomy serpent hath darkened with the darkness of transgressions; and open unto me the gates of repentance, O Virgin: and guide me unto life, snatching me from flame and darkness!
 [4] O Mother of God, as thou hast boldness toward the only-begotten Word Who was incorruptibly born of thee, and Who is co-beginningless with the Father: pray, O all-immaculate one, to deliver my soul from demonic malice, and from fire, and from every torment!
 [5] Blessed is the Fruit of thy womb, O Bride of God: whereby all we earthborn were delivered from the curse: O blessed, all-pure one, ineffable wonder, incomprehensible vision, salvation of all the faithful!
-Ode 3. Heirmos:
+Ode 3. Irmos:
 O Thou Who in the beginning didst establish the heavens:
 Troparia:
 [6] Thou Who didst establish the heavens, and didst lay the foundation of the earth, and didst bind the sea by Thy word: Thou wast proclaimed for my sake and nailed unto the Cross, that Thou mightest loose me from the bonds of sin, O Lover of mankind!
@@ -214,13 +214,13 @@ Martyrs:
 [3] Lifting up their contemplation and elevating their minds unto eternal things, the glorious Martyrs of Christ completely disregarded passing things: therefore rejoicing they endured unbearable pains!
 Stavrotheotokion:
 [4] The all-hymned Ewe-lamb, beholding the Lamb unjustly lifted up upon the Tree: lamented and cried aloud, weeping with maternal tears, singing and glorifying His long-suffering!
-Another Heirmos: Thou art the establishment:
+Another Irmos: Thou art the establishment:
 (Canon to Theotokos)
 [5] Directing all my desire unto thee, O good and pure one: quickly deliver me from carnal desires!
 [6] Shining upon me with the pure dawn of repentance, O good one, Gate of Light: disperse the mist of my sins!
 [7] O thou who alone art all-immaculate: deliver us from great reproach, and from coming temptations, and from eternal fire!
 [8] Hasten to visit him that is sick, O honored one: and deliver me from cruel wounds and from great sorrow!
-Ode 4. Heirmos:
+Ode 4. Irmos:
 Thou art my Christ, O Lord, Thou art my power...
 
 **Column B**
@@ -232,7 +232,7 @@ Martyrs:
 [4] The severance of all limbs ye endured, O Martyrs: the tearing of skin and nails, the pitiless cutting off of hands and feet, of tongue, and the dismemberment of the joints of the body: therefore ye were accounted worthy of exceeding great glory, standing before the God of all!
 Stavrotheotokion:
 [5] Beholding her Lamb lifted up upon the Tree, the immaculate Heifer cried aloud with lamentation: My Child! How hath the lawless assembly shown no compassion at all unto Thee Who didst show them mercy, but through deceitful counsel unjustly resolved to deliver Thee unto death?
-Another Heirmos: I heard Thy report, O Lord:
+Another Irmos: I heard Thy report, O Lord:
 (Canon to Theotokos)
 [6] Mine obscure soul, darkened by transgressions, do thou illuminate with light, O ever-Virgin: who didst bear the Sun of righteousness![^323]
 
@@ -243,7 +243,7 @@ Another Heirmos: I heard Thy report, O Lord:
 [1] Deliver me from temptations, and from the soul-destroying storm of life, and free me from eternal fire, O Bride of God!
 [2] O radiant and sacred vessel, and dwelling of the uncontainable Nature: enlighten my soul which is darkened by many passions!
 [3] O most holy Bride of God, Sovereign Lady of the world: save me, delivering me from tribulations and driving away the assault of passions by thy supplication!
-Ode 5. Heirmos:
+Ode 5. Irmos:
 Therefore hast Thou cast me off from Thy face:
 Troparia:
 [4] That Thou mightest deliver me from pleasurable tasting, O Long-suffering One, Thou didst willingly taste gall; and that Thou mightest strip me of deadness, O Jesus, Thou didst deign to be nailed naked upon the Tree: I sing praise unto Thy compassion!
@@ -256,13 +256,13 @@ Stavrotheotokion:
 
 **Column B**
 [1] ...fallen asleep, suspended upon the Tree, desiring to awaken sleeping men? I venerate Thy long-suffering, O my Son!
-Another Heirmos: Rising early in the morning:
+Another Irmos: Rising early in the morning:
 (Canon to Theotokos)
 [2] We sing praise unto thee, O all-immaculate Virgin: who didst contain God the Word in thy womb, O all-blameless one!
 [3] From unquenchable fire and from the worm deliver me, O Mother of God: as thou hast the power to show mercy with compunction!
 [4] A rampart and all-holy strength art thou unto the faithful: save from perils them that sing praise unto thee!
 [5] Heal my sick soul, O pure Sovereign Lady: who didst bear the salvation of all and the Bearer of diseases!
-Ode 6. Heirmos:
+Ode 6. Irmos:
 The abyss of sins and the storm of transgressions trouble me, and violently cast me into the deep of despair: but do Thou Thyself stretch forth Thy strong hand unto me, as unto Peter, and lead me up from corruption, O my God!
 Troparia:
 [6] All the heavenly Powers sang praise and were terrified, beholding Thee, O Word, hanging upon the Cross: and wounded Adam was healed by Thy wound, O Savior, and the curse was banished!
@@ -276,13 +276,13 @@ Martyrs:
 [2] Revealed as sheep of the true Shepherd, O passion-bearers: ye remained uninjured in the midst of wild wolves, and having finished well the divine course, ye took up your abode in the heavenly city!
 Stavrotheotokion:
 [3] When the Virgin beheld Thee, the Life, Who art beautiful in countenance beyond the sons of men, she cried aloud: And how dost Thou die for my sake, O Son, without form upon the Crucifixion, Who didst adorn all things by Thy nod?
-Another Heirmos: Cleanse me, O Savior:
+Another Irmos: Cleanse me, O Savior:
 (Canon to Theotokos)
 [4] O pure Mary and all-honored dwelling of the Creator of all: granting tears that cleanse the soul, deliver me from future judgment and torment!
 [5] O Gate of God, show divine entrances unto my humble soul: entering into which with confession, I may receive forgiveness of evils, O Theotokos!
 [6] A deep of sins and waves of despair buffet my mind: have compassion, O Sovereign Lady, and stretch forth thy hand unto me and save me, who didst bear the Savior!
 [7] All we faithful have thee as mediatress and rampart, who ever find ourselves in the depth of evils, tumult, and afflictions, O Theotokos, sole refuge of the faithful!
-Ode 7. Heirmos:
+Ode 7. Irmos:
 The fire was ashamed before the condescension of God: Thou wast pierced in Thy hands wherewith Thou didst work miracles, O Christ, and didst endure wounds, healing all my wounds: I sing praise unto Thee, crying aloud...
 
 **Column B**
@@ -293,7 +293,7 @@ Martyrs:
 [4] The universe, being illumined with the splendors of the Saints, sends up sanctification and deliverance unto all them that praise you, O divine Martyrs, and sing praise unto Christ: Blessed art Thou, O God of our fathers!
 Stavrotheotokion:
 [5] How hath the unwaning Sun set, crucified upon the Tree? cried the Virgin unto Thee, O Word; and seeing it, the sun stayed its course, unable to shine: while Thou sufferest, O Master, I praise Thy guilelessness, O my Son!
-Another Heirmos: The Children from Judea:
+Another Irmos: The Children from Judea:
 (Canon to Theotokos)
 [6] I pray thee, O all-pure one: put to death the sin that dwells in me, and account me worthy to attain life, O Virgin, and deliver me from the portion of them that are tormented there!
 [7] Diverse passions surround me: O pure one who didst bear the Fountain of passionlessness, deliver me from their dominion and from eternal fire, O Theotokos, by thy prayers!
@@ -304,7 +304,7 @@ Another Heirmos: The Children from Judea:
 **[Left Page — Folio 246v]**
 **Column A**
 [1] ...quench the burning coals of the passions of my soul, and calm the storm of my heart, O pure Mother of God; and deliver me, O all-pure one, from demonic torment and from eternal fire!
-Ode 8. Heirmos:
+Ode 8. Irmos:
 Sevenfold the furnace:
 Troparia:
 [2] Having sprung from the root of Jesse, O Christ, incarnate: Thou dost root out the overgrowing thorn of Adam's transgression, wearing a crown of thorns and nailed upon the Tree, which budded forth healing from the wood for them that sing of Thy salvation: Children, bless; priests, sing praise; people, supremely exalt Him unto ages!
@@ -317,13 +317,13 @@ Stavrotheotokion:
 
 **Column B**
 [1] ...looking upon the Cross unto Him Who was born of her womb, she cried aloud: What is this sight, my Child? How dost Thou suffer, Who art impassible by nature, desiring in every way to free the human race from corruption?
-Another Heirmos: The King of heaven:
+Another Irmos: The King of heaven:
 (Canon to Theotokos)
 [2] O Virgin Birthgiver of God: hide my sins, and lighten the burden of my transgressions, that I may magnify thee!
 [3] O Virgin who alone didst bear Christ God: by thy fervent and transforming supplications, show His prayer favorable unto me, O pure one, that I may be saved from eternal fire!
 [4] My transgressions have multiplied, rising above my head, O Theotokos: give me now a helping hand, and deliver me, an unprofitable servant, from unquenchable flame!
 [5] Enlighten the eyes of my heart, I pray thee, O all-pure one, who am blinded by the blackness of sin, and show them receptive of divine radiance: that through thee I may appear pure unto thy Son!
-Ode 9. Heirmos:
+Ode 9. Irmos:
 Every ear was amazed at this:
 Troparia:
 [6] Thou didst heal my wounds, O my Master, being wounded and staining Thy hands with blood: and to walk in saving paths, as Thou art good, Thou didst direct me, O Lord, having nailed Thy feet upon the Cross: seeing Thee walking of old in Paradise, the forebears hid themselves; but restored upon the Cross, the First-formed who fell in a great fall was righted...
@@ -336,7 +336,7 @@ Martyrs:
 [3] The earth was sanctified by the laying down of the relics of the holy Martyrs; for it pours forth a fountain of great healings: these things divinely establish us, unceasingly curing the passions of body and soul, and banishing the malice of demons by divine grace!
 Stavrotheotokion:
 [4] Having escaped maternal pains at the time of Thy birthgiving, O Long-suffering One: yet now beholding Thee partaking of the pains of suffering, and having received Thee upon her knees from the Cross, the all-pure one was filled with grief of heart and soul, and cried aloud: whom worthily we magnify!
-Another Heirmos: Amazed was every ear:
+Another Irmos: Amazed was every ear:
 (Canon to Theotokos)
 [5] Have compassion, O all-pure one, upon my wretched soul, and put to death destructive passions: and drive away tormenting perplexity, and grant me streams of holy tears multiplied: whereby I may be delivered from the cruel condemnation awaiting me!
 [6] A rampart unto Christians and a firm refuge unto the world, wherein we are saved, art thou, O pure Virgin Bride of God: for God, truly incarnate, gave thee unto all as a saving protection...
@@ -431,7 +431,7 @@ Glory... Both now... Theotokion:
 **Column A**
 [1] ...unto the incomprehensible Son and Word of God, Who was ineffably born of thee incorruptibly beyond understanding, to grant true peace unto the universe, and to bestow upon us forgiveness of transgressions before the end, and to account thy servants worthy of the heavenly Kingdom for the sake of His extreme goodness!
 CANON TO THE HOLY APOSTLES.
-Ode 1. Tone 8. Heirmos:
+Ode 1. Tone 8. Irmos:
 Passing through water as on dry land:
 Troparia:
 [2] The light-bearing choir of the Apostles, standing before the great Light: illuminate my darkened heart, and direct me unto saving paths!
@@ -441,7 +441,7 @@ Theotokion:
 [5] He that is full empties Himself in godlike manner, and issues from thy womb bearing flesh, O pure Mother: saving by His compassion them that were deceived by the malice of the serpent!
 Another Canon to Saint Nicholas.
 Composition of Joseph.
-Ode 1. Tone 8. Heirmos:
+Ode 1. Tone 8. Irmos:
 Unto Him Who cleft the unhewn sea:
 [6] O sacred and supreme among saints, standing all-blessed before the throne and God: save us who upon earth continually invoke thee, Nicholas, from every cruel affliction: asking forgiveness of our transgressions!
 
@@ -450,14 +450,14 @@ Unto Him Who cleft the unhewn sea:
 [2] With the strongest sinews of thy prayers, O Nicholas, having delivered unto utter destruction them that strive to strangle us: deliver us from their cruel plot, who cry aloud in praise: Let us sing unto the Lord, for He is gloriously glorified!
 Theotokion:
 [3] Beyond the laws of nature thou didst bear God the Lawgiver, Who became man: entreat Him as good, O all-immaculate one, to overlook our iniquities, who ever cry aloud: Let us sing unto the Lord, for He is gloriously glorified!
-Ode 3. Heirmos:
+Ode 3. Irmos:
 Thou art the establishment of them that flee unto Thee, O Lord, Thou art the Light of the darkened: and my spirit chants praise unto Thee!
 Troparia:
 [4] Gird my fainting heart with power, O Apostles of the Savior, and by your noetic thoughts, O brightest divine radiance: destroy the darkness of polytheism!
 [5] Heal the cruelest woundings of my heart, as physicians with divine motion of the hands, O Disciples of our God!
 Theotokion:
 [6] O pure Sovereign Lady, haven of salvation: who beyond nature didst bear the Creator of all, both Master, and Savior, and Lord!
-Another Heirmos the same.[^327]
+Another Irmos the same.[^327]
 
 === LEAF p249 ===
 
@@ -469,7 +469,7 @@ Another Heirmos the same.[^327]
 [3] Heal me who am wholly surrounded by passions and by the temptations of wicked men, by thine intercession, O Saint Nicholas!
 Theotokion:
 [4] Pray thou, O pure one, unto the Deliverer to grant me forgiveness of sins and deliverance from the cruel distresses of life!
-Ode 4. Heirmos:
+Ode 4. Irmos:
 I heard, O Lord, the report of Thy dispensation:
 Troparia:
 [5] Ye were adorned, O glorious Apostles, being beautified with divine splendors, and enlightened with rays by Him Who showed you forth as luminaries unto the world!
@@ -477,7 +477,7 @@ Troparia:
 [7] O horses chosen of God, who troubled the sea of polytheism: drown the abyss of my transgressions by your prayers!
 Theotokion:
 [8] Equally effective with the Father, O Virgin, thou didst embody the Word from thy womb: therefore thou wast revealed as higher than all creatures, O Sovereign Lady!
-Another Heirmos the same:
+Another Irmos the same:
 (Canon to Saint Nicholas)
 [9] From the multitude of my transgressions I have fallen into a multitude of innumerable sorrows: show thyself, O Saint Nicholas, as helper and benefactor!
 [10] I weep for myself who am lost, living in slothfulness...
@@ -487,7 +487,7 @@ Another Heirmos the same:
 [2] O Nicholas who didst deliver the three youths from being surrendered unto death: deliver me from every constriction and from eternal condemnation!
 Theotokion:
 [3] Strengthen me, O all-pure one, who am devoid of spiritual understanding: directing the movements of my soul unto life-bearing entrances!
-Ode 5. Heirmos:
+Ode 5. Irmos:
 Rising early in the morning we cry unto Thee, O Lord, save us: for Thou art our God, and beside Thee we know no other!
 Troparia:
 [4] Being straitened by many transgressions: direct us unto saving expanse, as helmsmen, O Apostles!
@@ -495,7 +495,7 @@ Troparia:
 [6] Having emulated the holy Sufferings of the Savior: drive away all voluptuousness from my soul, O Apostles!
 Theotokion:
 [7] Heal my sick soul, O all-pure Sovereign Lady: who didst bear Him Who bears away the diseases of all!
-Another Heirmos the same:
+Another Irmos the same:
 (Canon to Saint Nicholas)
 [8] Strengthen us by thy prayers, O divinely blessed Nicholas, to keep the commandments of Christ, our only God!
 [9] Having lived in Myra, O Nicholas: fill us with divine fragrance, who piously sing praise unto thee!
@@ -506,7 +506,7 @@ Theotokion:
 **[Right Page — Folio 250r]**
 **Column A**
 [1] ...give drink unto all of us that piously and wisely sing praise unto thee!
-Ode 6. Heirmos:
+Ode 6. Irmos:
 I pour out my prayer unto the Lord, and unto Him will I declare my sorrows: for my soul is filled with evils, and my life hath drawn near unto hades; but like Jonah I pray: Lead me up from corruption, O my God!
 Troparia:
 [2] By the invocation of prayers ye cast down the temples of idols, O Disciples of Christ: but I pray in faith: crush the idols of my mind, and show me forth as a temple of God, who am guilty of many sins!
@@ -514,7 +514,7 @@ Troparia:
 [4] Deliver me from the deceitful friendship of the flesh, O friends of the Word, and bring me who have become hateful through much malice unto the love of the Beloved, through the forgiveness of sins for the sake of His great mercy!
 Theotokion:
 [5] As a rose, as a chosen lily, as a sweet-smelling fragrance from the damp valleys of the world: the Creator, having chosen thee, O Maiden, dwelt in thy womb, and being born, filled all things with fragrance!
-Another Heirmos the same:
+Another Irmos the same:
 (Canon to Saint Nicholas)
 [6] Thy heart was revealed as a Paradise, O Nicholas, having the Tree of life in its midst, Christ the Deliverer: Whom entreat unceasingly...
 
@@ -524,7 +524,7 @@ Another Heirmos the same:
 [3] Against the storm of manifold temptations that suddenly comes upon me for the multitude of my sins, I cry: Leave me not, O blessed one, without protection; but stretch forth unto me a hand of merciful help, and save me!
 Theotokion:
 [4] Palace of the high King, and fiery throne wast thou, O Virgin, higher than the Cherubim and Seraphim beyond understanding: therefore let every breath glorify thee as the Mother of the Creator!
-Ode 7. Heirmos:
+Ode 7. Irmos:
 The Hebrew Children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God of our fathers!
 Troparia:
 [5] The night of slothfulness holds me fast, and the darkness of sin covers me: O all-wise Apostles who were revealed as the light of the world, hasten to enlighten my darkened heart!
@@ -538,14 +538,14 @@ Troparia:
 [1] ...burn up every substance of our malice, and deliver us from unquenchable fire unto ages!
 Theotokion:
 [2] Thou wast revealed as an overshadowing mountain unhewn, from which the Cornerstone was cut: therefore grant compunction, O Sovereign Lady, unto my soul darkened and petrified by bitter pleasures!
-Another Heirmos the same:
+Another Irmos the same:
 (Canon to Saint Nicholas)
 [3] Thou didst pour forth streams of teachings, and driedst up the torrents of heresy, sweetly watering the souls of the faithful, O sacred minister Nicholas: therefore we honor thee!
 [4] Thou wast strengthened by the power of the Trinity, prevailing to destroy the sluggish idols: therefore, by thy faithful prayer, drive away the passionate idols of my mind!
 [5] Having become the first-enthroned hierarch of the people of Myra, O venerable one: after death thou pourest forth divine myrrh, driving away our foul-smelling illnesses, O all-blessed Nicholas, from them that approach thee in faith!
 Theotokion:
 [6] Thou didst stay the mortal assault, having borne the immortal God: Whom pray, O pure one, to put to death the passions of my humble body, and to account me worthy of life!
-Ode 8. Heirmos:
+Ode 8. Irmos:
 Sevenfold the furnace:
 Troparia:
 [7] Strengthen my soul that is shaken by passions, O ye who are the indestructible foundations of the Church and immovable pillars, the ramparts of the faithful, fishers of them that are in the deep of perdition, pleasant havens unto them that sing in faith...
@@ -555,7 +555,7 @@ Troparia:
 [2] Unto me lying in the pit of dark despair, and fallen into the nether pit of passions: raise me up by your prayers, have compassion, O Disciples of the Savior, who were enriched with the Teacher's compassion, as ye were accounted worthy, O God-beholding Apostles, unto ages of ages!
 Theotokion:
 [3] Bright in the beauties of virtues didst thou appear, O all-pure one: having contained in thy womb the fair-visaged beauty of the Creator of all: Whom earnestly entreat, O pure one, to enlighten my soul, held fast by the growth of sins and estranged from ancient beauty, exceedingly beautiful, unto ages of ages!
-Another Heirmos: The God-proclaiming Children:
+Another Irmos: The God-proclaiming Children:
 (Canon to Saint Nicholas)
 [4] Being an illuminator, O divinely wise hierarch, with the light-bearing rays of the sunlike Godhead: destroy the darkness of my passions, O Nicholas, by thy prayers!
 [5] O sacred initiate Nicholas, who by an awesome appearance didst deliver the generals from death: deliver us from great deadly harm!
@@ -565,7 +565,7 @@ Theotokion:
 
 **[Right Page — Folio 251r]**
 **Column A**
-Ode 9. Heirmos:
+Ode 9. Irmos:
 Amazed was the heaven at this, and the ends of the earth were struck with awe, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens: therefore the ranks of Angels and men magnify thee, O Theotokos!
 Troparia:
 [1] Having crushed the jaws of soul-destroying deceit by divine power, O Apostles: ye were set as princes upon the earth by Christ, spiritually correcting with psalms in piety: therefore subdue the disorderly audacities of my heart unto the divine law!
@@ -573,7 +573,7 @@ Troparia:
 [3] Having put to death your limbs upon the earth, ye were clothed with great life, having depicted the Passions through passions: therefore quicken me who was slain by the arrow of the malice of the wicked one, through the remedies of true repentance, O divinely blessed Apostles!
 Theotokion:
 [4] Heal my soul that is sick with cruel passion, O thou who didst bear the most good God, as thou art merciful: and deliver me ever, O all-pure one, from the enemies that destroy me and attack me: that being saved, I may earnestly magnify thee, who didst magnify our race!
-Another Heirmos: Truly the Birthgiver of God:
+Another Irmos: Truly the Birthgiver of God:
 (Canon to Saint Nicholas)
 [5] As the deliverer of them that pray unto thee in faith: deliver me from all malice of visible and invisible enemies, O all-blessed Nicholas...
 

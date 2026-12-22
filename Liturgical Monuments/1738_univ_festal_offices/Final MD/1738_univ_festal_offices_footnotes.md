@@ -30,7 +30,7 @@
 
 [^14]: Church Slavonic: *ꙋ҆мный Би́серъ* ('the spiritual/noetic Pearl'), patristic Eucharistic terminology designating the consecrated particle of the Holy Body.
 
-[^15]: The Slavonic text provides two alternative Refrains (*Припѣвы*) to be sung before the Heirmos and Troparia of Ode 9 of the Festal Canon of the Eucharist.
+[^15]: The Slavonic text provides two alternative Refrains (*Припѣвы*) to be sung before the Irmos and Troparia of Ode 9 of the Festal Canon of the Eucharist.
 
 [^16]: 1 Corinthians 11:23–32, the standard Pauline lection for Holy Thursday and the Feast of Corpus Christi, expounding the institution of the Holy Eucharist and the requirement of reverent self-examination before receiving the Holy Mysteries.
 

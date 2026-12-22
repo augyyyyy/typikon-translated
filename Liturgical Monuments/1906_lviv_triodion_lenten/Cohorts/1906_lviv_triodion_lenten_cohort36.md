@@ -27,7 +27,7 @@
 *And immediately we begin the Great Canon, slowly, and with a contrite heart and voice, making three metanias at every troparion.*[^1045]
 
 *The Great Canon, the work of our Holy Father Andrew of Crete, of Jerusalem:*[^1046]  
-*Ode 1, Tone 6. Heirmos:*[^1047]  
+*Ode 1, Tone 6. Irmos:*[^1047]  
 A Helper and Protector has He become unto me for salvation; He is my God, and I will glorify Him, the God of my father, and I will exalt Him: for gloriously has He been glorified!
 
 *Refrain: Glory to Thee, our God, glory to Thee.*[^1048]
@@ -92,7 +92,7 @@ Enter not into judgment with me, bringing forward my deeds, seeking out words, a
 === LEAF p355 ===
 *At Matins (continued):*
 
-*Another Canon of our Venerable Mother Mary of Egypt, in the same tone and Heirmos:*[^1051]  
+*Another Canon of our Venerable Mother Mary of Egypt, in the same tone and Irmos:*[^1051]  
 *Whose acrostic is: Do thou, Venerable Mary, help.*[^1052]  
 *Refrain: Venerable Mother Mary, pray to God for us.*[^1053]  
 *Troparia:*  
@@ -111,7 +111,7 @@ O Super-essential Trinity, worshipped in Unity, take from me the heavy burden of
 *Both now... Theotokion:*  
 O Theotokos, hope and protection of those who praise thee, take from me the heavy burden of sin, and as pure Sovereign Lady, receive me who repent!
 
-*Ode 2. Heirmos:*[^1055]  
+*Ode 2. Irmos:*[^1055]  
 Give ear, O heaven, and I will speak, and will sing of Christ, Who came in the flesh from the Virgin!
 
 *Troparia:*  
@@ -184,7 +184,7 @@ Give ear unto the sighings of my soul, and receive the drops from mine eyes, O S
 *Theotokion:*  
 All-immaculate Virgin Theotokos, alone all-hymned, pray fervently that we may be saved!
 
-*Another Heirmos:*[^1057]  
+*Another Irmos:*[^1057]  
 See, see that I am God, Who rained manna, and made water gush from the rock of old in the wilderness for My people, by My right hand alone and by My might!
 
 *Troparia:*  
@@ -232,7 +232,7 @@ O Beginningless, Uncreated Trinity, Undivided Unity: receive me repenting, save 
 *Both now... Theotokion:*  
 O All-immaculate Sovereign Lady, Parent of God, hope of those who flee unto thee, and haven of those who are in storm: by thy prayers make the merciful Creator and thy Son propitious unto me!
 
-*Ode 3. Heirmos:*[^1060]  
+*Ode 3. Irmos:*[^1060]  
 Upon the immovable rock of Thy commandments, O Christ, establish my mind!
 
 *Troparia:*  
@@ -260,7 +260,7 @@ Rejoice, O womb that received God! Rejoice, O throne of the Lord! Rejoice, O Mot
 *At Matins (continued):*
 
 *Ode 3 (continued):*  
-*Another Heirmos:*[^1062]  
+*Another Irmos:*[^1062]  
 Establish, O Lord, upon the rock of Thy commandments my shaken heart, for Thou alone art holy and the Lord!
 
 *Troparia:*  

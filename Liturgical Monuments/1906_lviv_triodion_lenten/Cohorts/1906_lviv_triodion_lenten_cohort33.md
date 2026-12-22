@@ -4,7 +4,7 @@
 *Both now: Theotokion, Podoben: "Thou Who wast lifted up upon the Cross" (Вознесы́йсѧ на крⷭ҇тъ):*[^928]  
 He Who sits upon the Cherubic Throne, and dwells in the bosom of the Father, sits as upon His holy throne, O Lady, in thy bosom according to the flesh; for God has thus become King over all the nations, and with understanding we now sing unto Him: Whom do thou also entreat, O Pure One, that thy servants may be saved!
 
-*Ode 4. Heirmos: "I have heard, O Lord, Thy report" (Оу҆слы́шахъ Гдⷭ҇и слꙋ́хъ тво́й):*[^929]  
+*Ode 4. Irmos: "I have heard, O Lord, Thy report" (Оу҆слы́шахъ Гдⷭ҇и слꙋ́хъ тво́й):*[^929]  
 *Troparion:*  
 Robbers stole away my divine work, and left me tormented with wounds.
 
@@ -17,7 +17,7 @@ When the Levite saw me wounded with stripes, he passed by, O my Savior: but do T
 *Theotokion:*  
 As Sovereign Lady we glorify thee, O unwedded Mother of God, and unto thy haven do we, the faithful, flee for refuge.
 
-*Another [Canon of the Venerable One]. Heirmos: "I have heard, O Lord" (Оу҆слы́шахъ Гдⷭ҇и):*[^930]  
+*Another [Canon of the Venerable One]. Irmos: "I have heard, O Lord" (Оу҆слы́шахъ Гдⷭ҇и):*[^930]  
 *Troparion:*  
 As a most fragrant garden of flowers and an ensouled paradise of virtues, thou didst blossom forth self-control, whereby thou hast nourished all who honor thee.
 
@@ -30,7 +30,7 @@ Planted beside the waters of self-control, thou didst appear, O blessed father, 
 *Theotokion:*  
 Thou hast borne for us, O Mother of God, Him Who is subject to time, Who shone forth timelessly from the Father: Whom entreat to save those who sing of thee.
 
-*Ode 5. Heirmos: "Rising early at the dawn, we cry unto Thee" (Оу҆́треннююще вопїе́мъ тѝ):*[^931]  
+*Ode 5. Irmos: "Rising early at the dawn, we cry unto Thee" (Оу҆́треннююще вопїе́мъ тѝ):*[^931]  
 *Troparion:*  
 O Jesus, visit the wounds of my soul, as of old Thou didst visit him that fell into the hands of robbers, and heal my sickness, O Christ, I pray Thee!
 
@@ -44,7 +44,7 @@ When the priest saw me, and the Levite was manifestly unable to help, they passe
 Despise me not, O Master, I pray Thee, wretched and painfully wounded in mind by robbers; but have compassion, O Savior, through the prayers of Her that bore Thee!
 
 === LEAF p322 ===
-*Another [Canon of the Venerable One]. Heirmos: "Why hast Thou cast me off" (Вскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ):*[^932]  
+*Another [Canon of the Venerable One]. Irmos: "Why hast Thou cast me off" (Вскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ):*[^932]  
 *Troparion:*  
 Having quenched all passions with the dew of thine ascetic labors, O blessed father, thou didst abundantly kindle with the fire of love and faith the lamp of self-control and the illumination of dispassion, and becamest a son of the day.
 
@@ -57,7 +57,7 @@ Having nobly endured the assaults and wounds of adversary foes, thou didst appea
 *Theotokion:*  
 Following the utterances of thy lips, O all-pure Lady, we call thee blessed; for the Lord Who truly did great things with thee has magnified thee, and being born from thy womb, showed thee forth as the true Mother of God.
 
-*Ode 6. Heirmos: "The abyss encompassed me" (Ѡ҆би́де мѧ̀ бе́здна):*[^933]  
+*Ode 6. Irmos: "The abyss encompassed me" (Ѡ҆би́де мѧ̀ бе́здна):*[^933]  
 *Troparion:*  
 I wasted a godly life in passions, O Master, and grievously wounded in every way by transgressions, I have fled unto Thee: have compassion on me, I pray!
 
@@ -70,7 +70,7 @@ When the Levite saw the pain of my wounds, not enduring the sores, he passed by 
 *Theotokion:*  
 Thee, the unburnt bush, and the mountain, and the ensouled ladder, and the heavenly gate, do we worthily glorify, O most glorious Mary, boast of the Orthodox!
 
-*Another [Canon of the Venerable One]. Heirmos: "Cleanse me, O Savior" (Ѡ҆чи́сти мѧ̀ Сп҃се):*[^934]  
+*Another [Canon of the Venerable One]. Irmos: "Cleanse me, O Savior" (Ѡ҆чи́сти мѧ̀ Сп҃се):*[^934]  
 *Troparion:*  
 Thou didst receive in thy soul the divine wealth of the Spirit: blameless prayer, purity, integrity, constant vigilance, and the labors of self-control, through which thou wast known as the house of God.
 
@@ -101,7 +101,7 @@ As a house of God in truth didst thou make thyself, O father, by thy divine virt
 
 Being sixteen years of age, and endowed with keen intellect, he offered himself unto God as a most sacred sacrifice, having ascended Mount Sinai. Then after nineteen years, arising, he came unto the stadium of hesychia, five miles from the place of Cyriacus, reaching the hermitage of Palestra, at the place called Tholas, where he lived for forty years, ever inflamed with love and the fire of divine charity. He ate of all things which the blameless commandments allowed, but in great moderation, and in this most wisely broke the horn of pride. But what mind could recount the fountain of his tears? Of sleep he partook only so much that the nature of his mind might not be harmed by lack of vigil. His course was constant prayer, and boundless love toward God. Having lived in a manner well-pleasing unto God by all these achievements, and having composed the *Ladder*, setting forth words of instruction, and being filled with goodness, he worthily fell asleep in the Lord, leaving many other writings also. Through his prayers, O God, have mercy on us and save us!
 
-*Ode 7. Heirmos: "The all-exalted God of the fathers" (Превозноси́мый Ѻ҆ц҃е́въ):*[^937]  
+*Ode 7. Irmos: "The all-exalted God of the fathers" (Превозноси́мый Ѻ҆ц҃е́въ):*[^937]  
 *Troparion:*  
 Robbers fell upon me, the wretched one, and left me dead with wounds, as one breathless; therefore I pray Thee: O God, visit me!
 
@@ -114,7 +114,7 @@ When the Levite saw me suffering with sores, not enduring the wounds because the
 *Theotokion:*  
 Thou Who wast incarnate of the Virgin hast saved me, pouring out upon my wounds the rich mercy of Thy compassions, O Christ: therefore do I glorify Thee!
 
-*Another [Canon of the Venerable One]. Heirmos: "The children coming from Judea" (Ѿ І҆ꙋде́и доше́дше):*[^938]  
+*Another [Canon of the Venerable One]. Irmos: "The children coming from Judea" (Ѿ І҆ꙋде́и доше́дше):*[^938]  
 *Troparion:*  
 Upon the grass of the Kingdom on high, O father, thou didst nourish thy flock, and driving away the filth of heresies with the staff of dogmas, thou didst sing: Blessed art Thou, O God of our fathers!
 
@@ -128,7 +128,7 @@ Defiled not by sins, thou didst appear as a river of self-control, O father, dro
 From thy womb came forth the Lord of all, incarnate, O Virgin; therefore, confessing thee in Orthodox manner as Mother of God, we cry unto thy Son: Blessed art Thou, O God of our fathers!
 
 === LEAF p324 ===
-*Ode 8. Heirmos: "Unto Thee, the Creator of all" (Тебѣ̀ Вседѣ́телю):*[^939]  
+*Ode 8. Irmos: "Unto Thee, the Creator of all" (Тебѣ̀ Вседѣ́телю):*[^939]  
 *Troparion:*  
 By the robbers of my thoughts, O Savior, I corrupted my life with the wounds of sins, therefore I was stripped naked of the divine Image of Thee, the Lover of mankind and God: but have compassion on me!
 
@@ -141,7 +141,7 @@ Body and soul, O Master and Savior, didst Thou give as a ransom for me, and dids
 *Theotokion:*  
 Thee, who beyond understanding didst bear the Lord by the divine Word and remainest a virgin, do all works bless and supreme exalt throughout all ages, O Virgin.
 
-*Another [Canon of the Venerable One]. Heirmos: "The King of heaven" (Цр҃ѧ̀ нбⷭ҇нагѡ):*[^940]  
+*Another [Canon of the Venerable One]. Irmos: "The King of heaven" (Цр҃ѧ̀ нбⷭ҇нагѡ):*[^940]  
 *Troparion:*  
 Having acquired thee, O father, as truly an ensouled pillar and an image of self-control, we all honor thy memory, O John.
 
@@ -154,7 +154,7 @@ Adorned with virtues, thou didst enter into the bridal chamber of ineffable glor
 *Theotokion:*  
 Despise not those who have need of the help that is from thee, O Virgin, who sing of thee and exalt thee throughout all ages.
 
-*Ode 9. Heirmos: "Rejoice, O Isaiah" (И҆са́їе ликꙋ́й):*[^941]  
+*Ode 9. Irmos: "Rejoice, O Isaiah" (И҆са́їе ликꙋ́й):*[^941]  
 *Troparion:*  
 Having failed to keep Thy commandments with my understanding, O Master, and having fallen into the passion of pleasures, I was stripped bare of grace, and cast out naked with wounds; therefore I pray Thee, O Savior, save me!
 
@@ -167,7 +167,7 @@ Being tender-hearted, Thou didst have compassion and didst save me, O Christ, gr
 *Theotokion:*  
 Beyond understanding is thy Childbearing, O Mother of God; for conception was in thee without a man, and virginal was the birth: for He that was born is God; Whom magnifying, we call thee blessed, O Virgin!
 
-*Another [Canon of the Venerable One]. Heirmos: "Let us gloriously honor the pure one" (Чи́стꙋю сла́внѡ почти́мъ):*[^942]  
+*Another [Canon of the Venerable One]. Irmos: "Let us gloriously honor the pure one" (Чи́стꙋю сла́внѡ почти́мъ):*[^942]  
 *Troparion:*  
 Thou wast shown to be a physician from God, O blessed one, of those ailing in transgressions, and a destroyer and driver-away of evil spirits: therefore we call thee blessed.
 
@@ -252,7 +252,7 @@ Thou art more honorable than the glorious Cherubim, O all-pure Virgin; for they,
 
 *Canon in the Menaion, and the Triode by Lord Joseph.*  
 *And the biblical canticle is chanted.*  
-*Ode 1, Tone 3. Heirmos: "The waters of old" (Во́ды дре́вле):*[^950]  
+*Ode 1, Tone 3. Irmos: "The waters of old" (Во́ды дре́вле):*[^950]  
 *Troparion:*  
 Having cultivated our thoughts with the divine plow of divine fasting, let us yield the ear of virtues as fruit, that we may not hunger unto the ages, enjoying ineffable sweetness and rejoicing.
 
@@ -266,7 +266,7 @@ Good fasting nourishes hearts, anointing God-pleasing thoughts, drying up the ab
 *Theotokion:*  
 O Maiden of many names, rejoice, O holy Virgin, Mary Mother of God, boast of the faithful, deliverance from the curse, heavenly ladder, incomprehensible wonder, unburnt bush, unsown earth!
 
-*Another [Triode] by Lord Theodore, Tone 7. Heirmos: "Let us sing unto the Lord" (Пои́мъ Гдⷭ҇ви):*[^951]  
+*Another [Triode] by Lord Theodore, Tone 7. Irmos: "Let us sing unto the Lord" (Пои́мъ Гдⷭ҇ви):*[^951]  
 *Troparion:*  
 Having venerated the life-bearing Tree, we go forth hence on the way of fasting unto the Passion of Christ, rejoicing.
 
@@ -283,10 +283,10 @@ Whom thou didst bear incomprehensibly, having known no corruption, O Pure One, J
 *Glory to Thee, our God, glory to Thee.*  
 When Thou shalt come in glory with the angels to judge all things, vouchsafe us to give a good answer unto Thee, O Christ!
 
-*Heirmos:*  
+*Irmos:*  
 Let us sing unto the Lord, Who drowned all the host of Pharaoh in the sea, a song of victory, for He has been glorified!
 
-*Ode 8. Heirmos: "The Babylonian furnace" (Вавѷлѡ́нскаѧ пе́щь):*[^952]  
+*Ode 8. Irmos: "The Babylonian furnace" (Вавѷлѡ́нскаѧ пе́щь):*[^952]  
 *Troparion:*  
 Dragged away by the harmful deceits of the serpent and deceived in mind all the day, adding wound unto my wound, O Savior, I cry unto Thee, the physician of the ailing: Heal, and save me!
 
@@ -300,7 +300,7 @@ Thou didst save the Ninevites, O Lord and Lover of mankind, who of old repented 
 O all-immaculate Lady, who after childbearing didst remain incorrupt, deliver thy servants from corruption, we pray, O Pure One, who faithfully sing and with oneness of mind in soul cry: Bless the Lord, all ye works of the Lord!
 
 === LEAF p329 ===
-*Another [Triode]. Heirmos: "Him Who is fearful unto the Cherubim" (Стра́шнаго Херꙋві́мѡмъ):*[^953]  
+*Another [Triode]. Irmos: "Him Who is fearful unto the Cherubim" (Стра́шнаго Херꙋві́мѡмъ):*[^953]  
 *Troparion:*  
 Having with God the strength of self-control, O faithful, let us youthful run the rest of the holy course, and receive crowns!
 
@@ -319,10 +319,10 @@ Rejoice, Mountain of God; rejoice, ever-radiant Lamp; rejoice, new Heaven; rejoi
 Meditating on Thine awesome scrutiny, O Christ, I am dismayed, I tremble and cry aloud: Having immeasurable, great mercy, save me, the wretched one!
 
 *We praise, bless, and worship the Lord, singing and supreme exalting Him unto all ages.*  
-*Heirmos:*  
+*Irmos:*  
 Him Who is fearful unto the Cherubim, and marvelous unto the Seraphim, and Creator of the world, do ye priests, and servants, and spirits of the righteous, sing, bless, and supreme exalt unto all ages!
 
-*Ode 9. Heirmos: "A new wonder" (Но́вое чꙋ́до):*[^954]  
+*Ode 9. Irmos: "A new wonder" (Но́вое чꙋ́до):*[^954]  
 *Troparion:*  
 Having now filled the divine cup with compunction, the grace of the Fast manifestly summons all the faithful, crying with gladness: Come, enjoy, having put aside the drunkenness of the passions, that ye may be accounted worthy of future comfort!
 
@@ -335,7 +335,7 @@ Principalities, Powers, Thrones, Seraphim, Dominions, Authorities, and Cherubim,
 *Theotokion:*  
 With the martyrs, with the prophets, with all the venerable ones, O Christ, receive Her that bore Thee, who ever prays for the servants who have provoked Thee to anger, the only Master and Lover of mankind, before Whom the heavenly ranks tremble!
 
-*Another [Triode]. Heirmos: "Beyond nature" (Па́че є҆стества̀):*[^955]  
+*Another [Triode]. Irmos: "Beyond nature" (Па́че є҆стества̀):*[^955]  
 *Troparion:*  
 Having sailed the calm voyage of fasting by the breath of the Spirit, let us pray to reach the harbor of the Passions of Christ!
 
@@ -353,7 +353,7 @@ O thou who didst conceive the uncontainable Word in thy womb, and without seed d
 *Glory to Thee, our God, glory to Thee.*  
 O Thou Who didst justify the publican, cleanse me as I cry out: and be merciful unto me, a sinner, O Judge of all, forgiving my transgressions!
 
-*Heirmos:*  
+*Irmos:*  
 A Mother beyond nature, and a Virgin according to nature, the only blessed one among women, in hymns do we, the faithful, magnify as the Mother of God.
 
 *Exaposteilarion of the tone.*  

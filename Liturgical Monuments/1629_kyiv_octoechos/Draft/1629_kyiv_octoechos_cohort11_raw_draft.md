@@ -58,7 +58,7 @@ The Co-unoriginate Word with the Father and the Spirit, Who was born of the Virg
 
 Rejoice, impassable gate of the Lord! Rejoice, wall and protection of those who flee unto thee! Rejoice, stormless haven and unwedded one, who didst bear in the flesh thy Creator and God! Despise not those who pray and hymn and bow down before thy childbearing![^106]
 
-*At the Midnight Office: Canon to the Holy and Life-Originating Trinity, Tone 5. Ode 1. Heirmos: "Horse and rider":*
+*At the Midnight Office: Canon to the Holy and Life-Originating Trinity, Tone 5. Ode 1. Irmos: "Horse and rider":*
 
 Hymning the dominion of the unitary and thrice-radiant form, we cry aloud: Enlighten our mind, O almighty God, and raise it up, O Master, unto Thine ineffable glory!
 
@@ -74,7 +74,7 @@ Grant unto my soul the divine drink of Thy love, sweet and light-working, O Trin
 
 Even as the divine rain came down noiselessly upon the fleece into thy womb, O Virgin, into thy blessed chamber, and saved the dried-up human nature, O all-pure one.[^107]
 
-*Ode 3. Heirmos: "Who established upon nothing":*
+*Ode 3. Irmos: "Who established upon nothing":*
 
 Having willed it, Thou didst establish the noetic essences as unceasing singers of Thy Godhead, O Thrice-holy God and Creator of all; yet receive also the praise and entreaty of us who are clay and earthborn, as Thou art merciful.
 
@@ -100,7 +100,7 @@ Thou art merciful, O undivided Trinity; for Thou hast mercy upon all as Thou art
 
 O all-holy Virgin, have mercy on us who flee unto thee, the tender-hearted, and ask for thy warm protection; for thou art able, as thou art good, to save all, being the Mother of God Most High, ever embracing us with thy maternal prayers, O thou who hast been gladdened by God!
 
-*Ode 4. Heirmos: "Perceiving Thy divine...":*
+*Ode 4. Irmos: "Perceiving Thy divine...":*
 
 Daniel was taught the thrice-shining nature of the one Lordship, having beheld Christ the Judge coming unto the Father, and making manifest the vision of the Spirit.[^108]
 
@@ -114,7 +114,7 @@ One power and one Lordship in three hypostatic properties we praise without divi
 
 The precious and overshadowing mountain which Habakkuk foresaw of old, from whence the Holy One came forth, foretold the mystery, difficult to behold, of thy virginal conception and childbearing.
 
-*Ode 5. Heirmos: "Thou Who clothest Thyself...":*
+*Ode 5. Irmos: "Thou Who clothest Thyself...":*
 
 Thou Who out of goodness didst fashion man and make him according to Thine own image: dwell within me, O Thrice-holy God of mine, for Thou art good and compassionate.
 
@@ -130,7 +130,7 @@ To behold the undivided light of Thy nature, distinguished by hypostatic charact
 
 When the prophet of old beheld thee, O pure and all-undefiled Maiden, as a door looking toward the unwaning light, he recognized the dwelling-place of God.
 
-*Ode 6. Heirmos: "Surging with the soul-destroying tempest":*
+*Ode 6. Irmos: "Surging with the soul-destroying tempest":*
 
 Being thrice-radiant, O Godhead in hypostases, Thou art a Unity; for Thou art conformed and equal in operation, supersubstantial and one in will.
 
@@ -152,7 +152,7 @@ Have mercy on me, O my Savior, have mercy on me, and rebuke me not in Thine ange
 
 Perplexed in all things, I have fled unto thee, the hope and refuge of all, sinful and lowly, crying: "I have sinned!" yet remaining in evils, unfeeling, wretch that I am. Have mercy on me before the end, convert me, and deliver Thy servant from every torment!
 
-*Ode 7. Heirmos: "Exalted by the fathers, the Lord":*
+*Ode 7. Irmos: "Exalted by the fathers, the Lord":*
 
 As Thou hast an abyss of mercy, O Lord, and an incalculable deep of bounty, O Bountiful One: have mercy on us who hymn Thee as the one, thrice-shining God of all.
 
@@ -168,7 +168,7 @@ Equally honoring the hypostases in one dominion, we distinguish, without dividin
 
 Thou hast revealed a shoot co-unoriginate with the Father, the Flower of the Godhead, the co-everlasting Branch, O Virgin, Who grants life unto all men.
 
-*Ode 8. Heirmos: "Unto Thee, Creator of all":*
+*Ode 8. Irmos: "Unto Thee, Creator of all":*
 
 That Thou mightest clearly reveal of old the one Lord in threefold hypostasis, Thou didst appear, O my God, in human form unto Abraham, who hymned Thy unitary dominion.[^110]
 
@@ -182,7 +182,7 @@ Holy is the Father, God before all ages; and holy is the Son, begotten of the Fa
 
 Thou hast shone forth upon us from the thrice-radiant beam the one Christ and Lord, O all-hymned one, teaching all to hymn the one Godhead in three Persons unto the ages.
 
-*Ode 9. Heirmos: "Rejoice, O Isaiah, for the Virgin...":*
+*Ode 9. Irmos: "Rejoice, O Isaiah, for the Virgin...":*
 
 Human tongues cannot hymn Thee worthily, O Divine Unity; yet as much as we are able, daring through faith, O Divine and Co-enthroned Trinity, we offer glory and praise unto Thy dominion!
 
@@ -256,7 +256,7 @@ By the Holy Spirit is the life-originating sovereignty, from Whom all life is br
 
 **[Left Page — Fol. 107v]**
 
-*Let every breath praise the Lord. Verse: Praise God in His saints. Matins Gospel, Resurrection. Psalm 50. Resurrection Canon, Tone 5. Ode 1. Heirmos:*
+*Let every breath praise the Lord. Verse: Praise God in His saints. Matins Gospel, Resurrection. Psalm 50. Resurrection Canon, Tone 5. Ode 1. Irmos:*
 
 The horse and rider into the Red Sea, He Who shatters battles with a high arm, Christ has shaken off; and He has saved Israel singing a victory song.[^113]
 
@@ -272,7 +272,7 @@ The curse was abolished, grief ceased; for the blessed and favored one shone for
 
 **[Right Page — Fol. 108r]**
 
-*Another Canon, of the Cross and Resurrection. Heirmos: "Unto God the Savior":*
+*Another Canon, of the Cross and Resurrection. Irmos: "Unto God the Savior":*
 
 Unto Him Who was nailed to the Cross in the flesh by His own will, and delivered fallen man of old from the ancient condemnation: unto Him alone let us sing, for He is glorified!
 
@@ -282,6 +282,6 @@ Unto Him Who shone forth from the tomb upon the dead, and raised up with Himself
 
 O all-undefiled Mother of God: unceasingly pray unto God Who was incarnate of thee and not separated from the Father's bosom, to save from every affliction those whom He fashioned.
 
-*Another Canon to the Most Holy Theotokos. Heirmos: "Horse and rider":*
+*Another Canon to the Most Holy Theotokos. Irmos: "Horse and rider":*
 
 The Light Who made His abode in thee, O all-undefiled one, and illumined...

@@ -19,7 +19,7 @@
 
 **At Compline**
 
-The Canon to the Theotokos is omitted, and the Canon of the Holy Spirit which is in the Triodion is sung, with the refrain: **"Glory to Thee, our God, glory to Thee"** (*Сла́ва тебѣ̀, Бо́же на́шъ, сла́ва тебѣ̀*); and after the 9th Ode, in place of **"It is truly meet"** (*Досто́йно є҆́сть*), the Heirmos of the same Ode; and after the Trisagion, the Kontakion of the Feast.
+The Canon to the Theotokos is omitted, and the Canon of the Holy Spirit which is in the Triodion is sung, with the refrain: **"Glory to Thee, our God, glory to Thee"** (*Сла́ва тебѣ̀, Бо́же на́шъ, сла́ва тебѣ̀*); and after the 9th Ode, in place of **"It is truly meet"** (*Досто́йно є҆́сть*), the Irmos of the same Ode; and after the Trisagion, the Kontakion of the Feast.
 
 **At the Midnight Office**
 
@@ -34,7 +34,7 @@ After the 1st Trisagion, the Troparion, and after the 2nd, the Kontakion of the 
 
 === LEAF p503 ===
 
-3. Canons of the Feast, two, on 14: the first with the Heirmos for 8, the second with the Heirmos for 6. Katavasia of the Feast.
+3. Canons of the Feast, two, on 14: the first with the Irmos for 8, the second with the Irmos for 6. Katavasia of the Feast.
 After the 3rd Ode, Sessional Hymn of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode, we do not sing **"More honorable"** (*Честнѣ́йшꙋю*); after the 9th Ode, Exapostilarion of the Feast; **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), the other.
 4. At the Praises, Stichera of the Feast on 4; **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*): of the Feast.
 5. After the Great Doxology, Troparion of the Feast; and after the Ektenias, the Great Dismissal of the Feast: **"He Who in the form of fiery tongues..."** (*Въ ви́дѣ ѻ҆́гненныхъ я҆зы́къ*).
@@ -189,7 +189,7 @@ Takes place according to the General Rule of the Apodosis of a Feast of the Lord
 
 We celebrate this Feast as a single day, without a Vigil, but only with Polyeleos.
 At Great Vespers: **"Blessed is the man"** (*Блаже́нъ мꙋ́жъ*). At **"Lord, I have cried"** (*Го́споди воззва́хъ*), Stichera on 6; and after the Prokeimenon of the day, Readings of the Feast, 3; and the rest of the Service of the Feast alone, according to the Typikon of the Service of July 2nd, here on page 345. The Litiya which is appointed in the Triodion we do not use today, apart from an All-Night Vigil.
-At Great Matins: one Canon, with the Heirmos on 12.
+At Great Matins: one Canon, with the Irmos on 12.
 At the Liturgy: at the 3rd Antiphon, and at **"Come, let us worship"** (*Прїидѣ́те поклони́мся*), if thou wilt, say the Refrain: **"By the prayers of the Theotokos, [save us who sing unto Thee]"** (*Моли́твами Богоро́дицы пою́щыя тѝ*), as the Pochaiv Triodion has it.
 
 ---

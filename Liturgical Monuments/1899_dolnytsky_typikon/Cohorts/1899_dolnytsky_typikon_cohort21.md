@@ -21,7 +21,7 @@ Compline on all Fridays of the Great Forty Days according to the Greek Typikon i
 
 **At Matins**
 1. From the beginning even unto the Canon, all according to the general Typikon of a Saint without Polyeleos on Saturday, except the 2nd Sessional Hymn, which is not of the Octoechos, but in the Triodion to Saint Theodore.
-2. Canons 3 for 14: of the Temple with the Heirmos for 6, and two of Theodore for 8; Katavasia after each Ode: **"I shall open my mouth"** (*Отверзу уста моя*).
+2. Canons 3 for 14: of the Temple with the Irmos for 6, and two of Theodore for 8; Katavasia after each Ode: **"I shall open my mouth"** (*Отверзу уста моя*).
 
 ---
 
@@ -97,7 +97,7 @@ The Service of this Saturday, as also the Service of the 3rd and 4th Saturdays o
 **At Vespers with the Presanctified**
 1. Kathisma 18.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), Stichera for 10: Idiomelon of the Triodion of the day twice, and Martyrs' Stichera of the Octoechos 4, and of the Saint from the Menaion 4; **"Glory..."**, of the Saint, if there is one; but if not, then **"Glory..."**, Sticheron for the Departed of the Tone; **"Both now..."**, 1st Theotokion [Dogmatikon] of the departing Tone.
-3. Instead of the Prokimenon of the day from the Horologion, there is the Prokimenon of the Triodion and Reading, and the second Prokimenon and second Reading of the Triodion, then **"Let my prayer be set forth"** (*Да исправится*), and the rest of the Presanctified.
+3. Instead of the Prokeimenon of the day from the Horologion, there is the Prokeimenon of the Triodion and Reading, and the second Prokeimenon and second Reading of the Triodion, then **"Let my prayer be set forth"** (*Да исправится*), and the rest of the Presanctified.
 
 *Note.*
 1. After the completion of the Presanctified, in the rest of divine worship of this day (except the Panakhyda for the Departed) one ought to use red vestments rather than black, for this [service] is predominantly of martyrs.
@@ -117,13 +117,13 @@ Compline according to the Greek Typikon we chant Little. After **"It is truly ri
 2. Troparion of the day: **"Apostles, Prophets, and Martyrs"**, twice; **"Glory..."**, **"Remember, O Lord"**; **"Both now..."**, Theotokion: **"Holy Mother"**.
 3. After the 1st Psalter reading, Little Litany, and Sessional Hymn of the Octoechos of the current Tone.
 4. Kathisma 17 (The Blameless [Psalm 118]), in two Staseis, with the Refrains and the Troparia **"The Choir of the Saints"**, after each Stasis the Litany for the Departed, then we chant the Sessional Hymn for the Departed with its Theotokion, and Psalm 50.
-5. Canons 3 for 14: of the Temple of the Lord, or of the Theotokos with the Heirmos for 6, and of the Saint from the Menaion for 4, and of the Octoechos of the current Tone, the second [Canon][^552] for 4. But if it is the Temple of a Saint, then the Canon of the Saint with the Heirmos for 6, and of the Temple for 4, and of the Octoechos for 4. From the 6th Ode, however, having left aside the Canon of the Temple and of the Octoechos, we chant the Canon of the Saint from the Menaion for 6, and both Canons of the Four-Ode Canon [Tetraodion] for 8. The refrain to the Troparia of the Four-Ode Canon we say: **"Holy Martyrs, pray to God for us."**
+5. Canons 3 for 14: of the Temple of the Lord, or of the Theotokos with the Irmos for 6, and of the Saint from the Menaion for 4, and of the Octoechos of the current Tone, the second [Canon][^552] for 4. But if it is the Temple of a Saint, then the Canon of the Saint with the Irmos for 6, and of the Temple for 4, and of the Octoechos for 4. From the 6th Ode, however, having left aside the Canon of the Temple and of the Octoechos, we chant the Canon of the Saint from the Menaion for 6, and both Canons of the Four-Ode Canon [Tetraodion] for 8. The refrain to the Troparia of the Four-Ode Canon we say: **"Holy Martyrs, pray to God for us."**
 
 ---
 
 === LEAF p408 ===
 
-...**pray to God for us."** And at the end of the eight Troparia of each Ode of the Four-Ode Canon we add yet two Troparia: one of the Martyrs with the refrain of the Martyrs, and the other for the Departed with the refrain for the Departed. Of the two refrains of the Martyrs, **"Wondrous is God"** and **"Unto the saints who are in His earth"** [Psalm 15:3 LXX], and of the two refrains for the Departed, **"Their souls shall dwell among good things"** and **"Blessed are they whom Thou hast chosen"** [Psalm 64:5 LXX], we chant the first to the Martyrs' and Departed [Troparia] of the 6th and 8th Odes, and the second to the Martyrs' and Departed [Troparia] of the 7th and 9th Odes. Katavasia after the 3rd, 6th, 7th, 8th, and 9th Odes, the Heirmos of the last Canon: after the 3rd indeed that of the Octoechos, but after the others that of the Triodion.
+...**pray to God for us."** And at the end of the eight Troparia of each Ode of the Four-Ode Canon we add yet two Troparia: one of the Martyrs with the refrain of the Martyrs, and the other for the Departed with the refrain for the Departed. Of the two refrains of the Martyrs, **"Wondrous is God"** and **"Unto the saints who are in His earth"** [Psalm 15:3 LXX], and of the two refrains for the Departed, **"Their souls shall dwell among good things"** and **"Blessed are they whom Thou hast chosen"** [Psalm 64:5 LXX], we chant the first to the Martyrs' and Departed [Troparia] of the 6th and 8th Odes, and the second to the Martyrs' and Departed [Troparia] of the 7th and 9th Odes. Katavasia after the 3rd, 6th, 7th, 8th, and 9th Odes, the Irmos of the last Canon: after the 3rd indeed that of the Octoechos, but after the others that of the Triodion.
 After the 3rd Ode, the Sessional Hymn of the Saint;[^553] after the 6th Ode, the Kontakion and Ikos for the Departed; after the 9th Ode, the Exaposteilarion of the Octoechos (All Saints; **"Glory..."**, of the Departed).
 6. At the Praises, Martyrs' Stichera of the Octoechos 4; **"Glory..."**, for the Departed; **"Both now..."**, its Theotokion.
 7. After the Little Doxology, at the Aposticha, Stichera for the Departed of the Octoechos with their refrains for the Departed.
@@ -151,7 +151,7 @@ After **"It is truly right"**, the Kontakion of the Triodion.
 
 **At Great Matins**
 1. Before the Canon we chant **"Open unto me the doors of repentance"** (*Покаянія отверзи ми двери*), and the rest, as on the 1st Sunday of the Fast.
-2. Canons: Resurrectional of the current Tone with the Heirmos for 6, and of the Triodion for 4, and of the Saint from the Menaion for 4.
+2. Canons: Resurrectional of the current Tone with the Irmos for 6, and of the Triodion for 4, and of the Saint from the Menaion for 4.
 After the 3rd Ode, the Kontakion and Ikos Resurrectional, and to the Saint, if he has one; **"Glory..."**, his Sessional Hymn; **"Both now..."**, his Theotokion; after the 6th Ode, the Kontakion and Ikos of the Triodion.
 3. At the Praises, Stichera for 8: Resurrectional of the Octoechos for 4, with the usual refrains of the Psalms of Praise [Psalms 148-150], and of the Triodion 4, with the refrain **"Arise, O Lord my God"**; then **"Glory..."**, and again the same Sticheron; **"Both now..."**, **"Most blessed art thou"**.
 4. At the conclusion of Matins: **"Glory... Both now..."**, Gospel Sticheron.
@@ -165,7 +165,7 @@ Instead of the Resurrectional Kontakion we say the Kontakion of the Triodion; th
 
 **At the Liturgy**
 1. Instead of the Resurrectional Kontakion we sing the Kontakion of the Triodion.
-2. Prokimenon Resurrectional of the current Tone, and the rest according to the general Typikon.
+2. Prokeimenon Resurrectional of the current Tone, and the rest according to the general Typikon.
 
 **Third Week of the Great Fast**
 **Monday, Tuesday, Wednesday, Thursday, and Friday**
@@ -199,7 +199,7 @@ After **"It is truly right"**, the Kontakion of the Cross: **"No longer does the
 **At Great Matins**
 1. At **"The Lord is God"**, Troparion Resurrectional twice; **"Glory..."**, of the Cross; **"Both now..."**, Theotokion from the Resurrectional ones according to the Tone of the Cross.
 2. The rest all even unto the Canon is Resurrectional according to custom, only after Psalm 50 we chant **"Open unto me the doors of repentance"** (*Покаянія отверзи ми двери*), and the rest.
-3. Canons 3 for 14: of the Octoechos, Resurrectional with the Heirmos for 4, and of the Theotokos for 2, and of the Triodion for 8; Katavasia of the Triodion.
+3. Canons 3 for 14: of the Octoechos, Resurrectional with the Irmos for 4, and of the Theotokos for 2, and of the Triodion for 8; Katavasia of the Triodion.
 
 ---
 
@@ -276,13 +276,13 @@ Without prostrations. After the 1st Trisagion, the usual Troparia; after the 2nd
 
 **At Matins**
 1. From the beginning even unto the completion of the Sessional Hymns of the Octoechos, set down at the end of the Triodion at the 1st Psalter reading of the Kathisma, we chant all according to the general Lenten Typikon, then Psalm 50, and, omitting the Litany **"Save, O God, Thy people"**, we immediately chant the Great Canon;[^555] while it is being chanted, the Holy Doors remain open, and candles are lighted on the Holy Table. Before the Holy Doors in Cathedral Churches a carpet is spread, upon which first the Bishop, if there is one, then the other sacred dignitaries two by two according to the order of their dignity make at each Ode one great prostration after the chanting of each Troparion of the Ode of the Canon. In our Seminary before the Holy Doors the seminarians make prostrations, and in the sanctuary before the step of the Holy Table all eight Superiors make prostrations, according to the order of their dignity, one at a single Ode in turn; but at the 9th Ode all eight together, in epitrachelia.
-2. Canons two: one the Great Nine-Ode Canon of Saint Andrew, and the other the Three-Ode Canon containing the 4th, 8th, and 9th Odes, which also occupies the first place in these Odes. The Odes of the Nine-Ode Canon do not have an equal number of Troparia, and each of them has at the end two Troparia to Venerable Mary of Egypt, and one to Venerable Andrew of Crete. We chant the Three-Ode Canon for 10 Troparia, with the first Heirmos; for the second Heirmos is not chanted. The refrains to the Troparia of the Great Canon we say: **"Glory to Thee, our God, glory to Thee"**, and lower: **"Venerable Father Andrew, pray to God for us"**...
+2. Canons two: one the Great Nine-Ode Canon of Saint Andrew, and the other the Three-Ode Canon containing the 4th, 8th, and 9th Odes, which also occupies the first place in these Odes. The Odes of the Nine-Ode Canon do not have an equal number of Troparia, and each of them has at the end two Troparia to Venerable Mary of Egypt, and one to Venerable Andrew of Crete. We chant the Three-Ode Canon for 10 Troparia, with the first Irmos; for the second Irmos is not chanted. The refrains to the Troparia of the Great Canon we say: **"Glory to Thee, our God, glory to Thee"**, and lower: **"Venerable Father Andrew, pray to God for us"**...
 
 ---
 
 === LEAF p417 ===
 
-...**pray to God for us"**, and: **"Venerable Mother Mary, pray to God for us."** And to the Troparia of the Three-Ode Canon we say: **"Holy Apostles, pray to God for us"**;[^556] for they are of the contents of the Thursday Service. At each Troparion of the Canon of Andrew the Typika appoint three prostrations, but we make only one, yet a great one; and in Cathedral churches the Clergy bow only in turn and alternately throughout the nine Odes of the Canon. The Choirs sing the Canon in the middle of the Church, each at a separate Analogion, making a small bow at the Troparia of the Canon. We take the Katavasia after all Odes, the Heirmos of the last Canon.[^557]
+...**pray to God for us"**, and: **"Venerable Mother Mary, pray to God for us."** And to the Troparia of the Three-Ode Canon we say: **"Holy Apostles, pray to God for us"**;[^556] for they are of the contents of the Thursday Service. At each Troparion of the Canon of Andrew the Typika appoint three prostrations, but we make only one, yet a great one; and in Cathedral churches the Clergy bow only in turn and alternately throughout the nine Odes of the Canon. The Choirs sing the Canon in the middle of the Church, each at a separate Analogion, making a small bow at the Troparia of the Canon. We take the Katavasia after all Odes, the Irmos of the last Canon.[^557]
 After the 3rd Ode, the Sessional Hymn of the Triodion; after the 6th Ode, the Kontakion and Ikos of the Triodion, with the Beatitudes; after the 9th Ode, the Triadikon Exaposteilarion; all these with the usual Litanies. At the 9th Ode we chant **"More honorable"**, as also the Moscow Typikon and the new Constantinopolitan Typikon have it. After the Canon, **"It is truly right"**.[^558]
 3. All the rest, from the Psalms of Praise even unto the end of Matins, are taken according to the general Lenten Typikon; only if we do not join the 1st Hour, then after the 16 concluding bows made at the Prayer of Ephrem...
 
@@ -315,7 +315,7 @@ The Service of this Feast is of the lesser rank; it has only at Matins a Katavas
 **At Vespers with the Presanctified**
 1. The usual Kathisma.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), Stichera for 10: Idiomelon of the day twice, and Martyrs' Sticheron one, and of the Feast for 7; **"Glory... Both now..."**, of the Feast.
-3. After **"O Gladsome Light"**, the Prokimenon of the Triodion and Reading, and the second Prokimenon of the Triodion and Reading, and the rest of the Presanctified.
+3. After **"O Gladsome Light"**, the Prokeimenon of the Triodion and Reading, and the second Prokeimenon of the Triodion and Reading, and the rest of the Presanctified.
 
 ---
 

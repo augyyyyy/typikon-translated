@@ -12,7 +12,7 @@ When the ewe-lamb and undefiled Mistress beheld upon the Cross her Lamb, having 
 In thy patience thou didst acquire thy reward, O venerable father, persevering unceasingly in prayers, loving the poor and satisfying them; but pray to Christ God, O Sampson, merciful and blessed one, that our souls may be saved.
 
 *Canon, whose acrostic is: I sing to thee, O Sampson, faithfully in divine words. Joseph. Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Come, O ye peoples, let us sing a song to Christ God, Who divided the sea and guided the people whom He brought out of the bondage of Egypt, for He hath been glorified.[^855]*
 
 *Troparion:*
@@ -27,7 +27,7 @@ Submitting unto the divine law, O richly praised one, rejoicing thou didst ascen
 *Theotokion:*
 Thee, who beyond word didst bear God, as the mighty protection of those vanquished by misfortunes, O all-immaculate one, we unceasingly glorify and call blessed.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Establish us in Thee, O Lord, Who by the Tree didst put sin to death...[^856]*
 
 === LEAF p202 ===
@@ -54,7 +54,7 @@ By thy divine childbearing, O pure one, thou hast renewed the mortal nature of t
 *Stavrotheotokion:*
 O all-immaculate Virgin, Mother of Christ God, a sword pierced thy most holy soul when thou didst behold thy Son and God being crucified willingly; whom cease not to implore, O blessed one, to grant us forgiveness of transgressions.[^858]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I heard, O Lord, the report of Thy dispensation, and I glorified Thee, O only Lover of mankind.[^859]*
 
 *Troparion:*
@@ -69,10 +69,10 @@ Thou wast sufficient unto the poor for Christ's sake, and didst receive the heri
 *Theotokion:*
 Thee, O all-immaculate Mistress, radiant palace of the Word, do we hymn and call blessed.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 === LEAF p203 ===
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *O Lord, Giver of light and Creator of the ages, guide us in the light of Thy commandments, for we know no other God beside Thee.[^860]*
 
 *Troparion:*
@@ -87,7 +87,7 @@ Having cleansed the mire of passions, thou didst show thyself a pure temple of t
 *Theotokion:*
 Thee, O most holy and pure one, the comeliness of Jacob, do we hymn in faith with divine voices, who hast borne for us the flesh-bearing God, before Whom all things tremble.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Wallowing in the abyss of sins, I call upon the fathomless abyss of Thy loving-kindness: from corruption, O God, lead me up.[^861]*
 
 *Troparion:*
@@ -110,7 +110,7 @@ Let us praise the venerable Sampson, who accomplished an aged, gentle, meek, and
 
 
 === LEAF p204 ===
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *When the golden image was served on the plain of Dura, Thy three youths took no heed of the godless command; but cast into the midst of the fire, being bedewed, they sang: Blessed art Thou, O God of our fathers![^863]*
 
 *Troparion:*
@@ -125,7 +125,7 @@ A radiant lampstand of virtues, enlightened by divine light, didst thou appear, 
 *Theotokion:*
 The fleece of old prefigured thy pure womb, which received the heavenly rain that bedews all that are held by the thirst of sin, O all-hymned one; blessed art thou who in the flesh didst bear God.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Unto God Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew: hymn, ye works, as the Lord, and supremely exalt Him unto all ages![^864]*
 
 *Troparion:*
@@ -140,7 +140,7 @@ Having a holy life, O most glorious, all-blessed Sampson, thou wast manifestly g
 *Theotokion:*
 Calm the fierce tempest of my passions, O pure and blessed one, and restrain all the enemies that unsparingly war against my poverty without cause, that in faith I may sing to thee.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *God the Word, Who from God with ineffable wisdom came to renew Adam, who through eating had grievously fallen into corruption, and Who for our sake was ineffably incarnate of the Holy Virgin: with one accord in faith...*
 
 === LEAF p205 ===
@@ -209,7 +209,7 @@ When the undefiled Ewe-lamb beheld her Lamb willingly drawn as a man unto the sl
 Thou Who hast granted us the wonders of Thy holy martyrs as an invincible rampart, O Christ God: by their supplications scatter the counsels of the heathen, strengthen the sceptres of the realm, for Thou alone art good and the Lover of mankind.
 
 *At Matins, both Canons from the Octoechos, and the Canon of the Saints on 6.*
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 *Let us sing unto Christ, Who drowned the tyranny of Pharaoh in the sea, and guided by His very power, for He hath been glorified unto the ages.[^877]*
 
 *Troparion:*
@@ -224,7 +224,7 @@ Strengthened with boldness and having established their soul, instructed in Chri
 *Theotokion:*
 Save me, O Mother of truth, who am grievously held by passions and often submerged; and direct me, O pure one, unto the salvation of the calm haven.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *There is none holy like the Lord, and there is none righteous like our God, Whom all creation hymns: there is none righteous beside Thee, O Lord.[^878]*
 
 *Troparion:*
@@ -249,7 +249,7 @@ Being a lover of sin, I pray thee who didst bear the sinless God Who takes away 
 *Stavrotheotokion:*
 Beholding Thee hanging upon the Cross, O Christ, she who at the last gave birth unto Thee in the flesh, Who wast born of the unoriginate Father, woe is me! cried aloud, O sweetest Jesus: How art Thou, Who art glorified as God by angels, now willingly crucified by lawless men, O Son? I hymn Thee, O longsuffering One!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *From the overshadowed mountain, the prophet foresaw Thee in divine vision, O Word, about to be incarnate of the only Birthgiver of God, and with fear he glorified Thy power.[^883]*
 
 *Troparion:*
@@ -264,7 +264,7 @@ An unquenchable radiance hath shone forth upon the world: the relics of Thy mart
 *Theotokion:*
 O pure Virgin, gate of the Divine Word: cover and preserve from all evils those who are gathered together in thy church and praise thee, the all-pure one, with songs.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Rising early, we cry unto Thee: O Lord, save us; for Thou art our God, beside Thee we know no other.[^884]*
 
 *Troparion:*
@@ -280,7 +280,7 @@ Having become conformed unto the passions of the Lord, O passion-bearers, ye end
 *Theotokion:*
 Calm the unsteady tempest of my passions, O thou that didst give birth unto God, the Helmsman and Lord.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Grant me a radiant robe, Thou that deckest Thyself with light as with a garment, O most merciful Christ our God.[^887]*
 
 *Troparion:*
@@ -301,7 +301,7 @@ Having received the gift of wonders from divine grace, O holy ones, ye work wond
 *Ikos:*
 Having dedicated yourselves unto God, O holy ones, for His sake ye endured every cruel trial, eagerly dying, O noble martyrs; and after your end ye pour forth divine gifts unto all that are in diverse diseases, and heal from many evils, whereof I the wretched one am one and the first: for in body and soul I suffer from cruel wounds, and in faith I cry unto you: Heal me, for ye are divine physicians![^889]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Thou Who didst save the youths from the fire by an angel, and didst change the thundering furnace into dew: Blessed art Thou, O God of our fathers![^890]*
 
 *Troparion:*
@@ -319,7 +319,7 @@ How fearful is the assembly of the martyrs, for even after death...[^891]
 *Theotokion:*
 Beyond cause thou didst give birth unto the Cause of all things, Who through extreme goodness became man; therefore with one accord, O pure one, we call thee blessed.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Him Who was begotten of the Father before the ages, and in the latter times was incarnate of the Mother: ye priests, bless; ye people, supremely exalt Him unto all ages![^893]*
 
 *Troparion:*
@@ -334,7 +334,7 @@ Having escaped the stumbling-block of the grandmother of our race, ye found the 
 *Theotokion:*
 The divine prophecies of the prophets received their fulfillment in thee, O most holy one, convincing the whole world worthily to sing to thee, O pure one.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *We magnify thee, the Mother of God, and we glorify thee, O Virgin Birthgiver of God, as having given birth unto the Savior of our souls.[^896]*
 
 *Troparion:*

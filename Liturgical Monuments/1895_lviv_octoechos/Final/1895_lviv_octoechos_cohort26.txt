@@ -7,7 +7,7 @@
 
 *Theotokion:* With the Martyrs, O Most Pure One, and with the venerable Fathers, and all the Prophets, with the holy women, implore Him Who alone rests among the Saints, to sanctify us all who praise thee with holy voices, O Pure Lady, unto all ages.
 
-*Canon 2. Ode 7. Heirmos:* The God-opposing decree of the lawless tyrant raised a high flame; but Christ spread out spiritual dew upon the pious youths, He Who is blessed and supremely glorified.
+*Canon 2. Ode 7. Irmos:* The God-opposing decree of the lawless tyrant raised a high flame; but Christ spread out spiritual dew upon the pious youths, He Who is blessed and supremely glorified.
 
 *Troparion 1:* Thou Who art everywhere present didst descend, O Lord, to save the human race that was deceived of old. Therefore the martyrs pray Thee: give rest, O Savior, to those whom Thou hast translated from the earth into the land of the meek.
 
@@ -19,7 +19,7 @@
 *Both now...*
 *Theotokion:* A lamp-stand wast thou, bearing the brightness of divine glory, O Virgin: Him Who appeared unto us in the flesh and destroyed the gloom of Hades by the splendor of His Divinity, O thou full of divine joy!
 
-*Canon 1. Ode 8. Heirmos:* Him Who of old prefigured the miracle of the Virgin unto Moses in the bush on Mount Sinai: praise, bless, and supremely exalt unto all ages!
+*Canon 1. Ode 8. Irmos:* Him Who of old prefigured the miracle of the Virgin unto Moses in the bush on Mount Sinai: praise, bless, and supremely exalt unto all ages!
 
 *For the Martyrs:* The stream of your blood, O passion-bearers of the Lord, hath sanctified all creation, and visibly dried up the outpouring of deception, and richly watered the souls of the faithful.
 
@@ -36,7 +36,7 @@ Those whom Thou hast received from us, O Savior, establish in the bosom of Abrah
 *Both now... Theotokion:*
 O pure Mother of God, with all the holy prophets, and martyrs, and venerable ones, and holy women, and hieromartyrs: pray the Savior to show compassion unto us.
 
-*Canon 2. Ode 8. Heirmos:* The fiery furnace of old in Babylon divided its operation by the command of God, scorching the Chaldeans, but bedewing the faithful who sang: Bless the Lord, all ye works of the Lord!
+*Canon 2. Ode 8. Irmos:* The fiery furnace of old in Babylon divided its operation by the command of God, scorching the Chaldeans, but bedewing the faithful who sang: Bless the Lord, all ye works of the Lord!
 
 *Troparion 1:* By Thy descent Thou hast shown us the death of our enemies, as Thou art immortal; and by Thy divine power Thou hast revealed the entrances of life, O Immortal One, which Thy martyrs have now worthily obtained.
 
@@ -48,7 +48,7 @@ O pure Mother of God, with all the holy prophets, and martyrs, and venerable one
 *Both now...*
 *Theotokion:* Great and awesome is the mystery of thy childbearing, O Mother of God: for thou didst give birth unto God, Whom death could not retain, and Whom the tomb could not corrupt. Therefore, O Most Pure Lady, all nations glorify thee.
 
-*Canon 1. Ode 9. Heirmos:* Her who supernaturally conceived in her womb in the flesh the Word Who before all ages shone forth from the Father, let us the faithful magnify with unceasing hymns.
+*Canon 1. Ode 9. Irmos:* Her who supernaturally conceived in her womb in the flesh the Word Who before all ages shone forth from the Father, let us the faithful magnify with unceasing hymns.
 
 *For the Martyrs:* Shown to be steadfast against passions, mighty against the enemies, the passion-bearers...
 
@@ -67,7 +67,7 @@ The all-glorious multitude of Thy saints, O Christ, unceasingly prays Thee: show
 *Both now... Theotokion:*
 O thou who didst bear in the flesh the God of tender compassions, with the saints ever pray Him to save us from tribulations, O pure Mother and Virgin.
 
-*Canon 2. Ode 9. Heirmos:* Her who ineffably incarnated from virgin loins God Who shone forth as a luminary before the sun and came to us in the flesh: O blessed and all-pure Theotokos, thee do we magnify.
+*Canon 2. Ode 9. Irmos:* Her who ineffably incarnated from virgin loins God Who shone forth as a luminary before the sun and came to us in the flesh: O blessed and all-pure Theotokos, thee do we magnify.
 
 *Troparion 1:* Having authority over both the living and the dead, O Author of life, grant unto those who have come from the earth unto Thee the heavenly inheritance, O Master, and the brightness of Thy saints and all-glorious passion-bearers.
 
@@ -251,7 +251,7 @@ Thee who didst mediate the salvation of our race, do we hymn, O Virgin Theotokos
 
 *On Saturday at Compline.*
 *Canon to the Most Holy Theotokos.*
-*Tone 3. Ode 1. Heirmos:*
+*Tone 3. Ode 1. Irmos:*
 He Who of old by divine nod gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, He is supremely glorified; unto Him alone let us sing, for He hath been glorified.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -266,7 +266,7 @@ He Who condemned Eve's womb to bring forth children in sorrows and in pain, dwel
 *Both now... Theotokion:*
 Having fallen into the depth of despair by heavy burdens, earnestly do we call unto thee, O Mother of God: Help, O Lady, us who are being drowned by the deeds of deceitful transgressions; for thee alone have we as our hope after God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou Who didst bring all things out of nothingness, which are fashioned by the Word and accomplished by the Spirit: O Almighty Master, establish me in Thy love.
 
 The rod of Aaron prefigured thee, which budded without watering, O all-pure Theotokos, who without seed gavest birth unto God incarnate without change.

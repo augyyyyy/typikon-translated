@@ -76,7 +76,7 @@ This day the hill of the Caves rejoices, holding thy relics as a priceless treas
 *(Left page — Folio 68 verso, running header: SERVICE TO THE HOLY VENERABLE-MARTYR:)*
 *Canon to the Venerable-Martyr.*
 *Tone 1.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Thy victorious right hand hath been glorified in power in a manner befitting God: for it, O Immortal One, as all-powerful, shattered the adversaries, fashioning a new path through the deep for the Israelites![^238]
 
 *Troparia:*
@@ -92,7 +92,7 @@ Having departed from the lustful Egypt of this world, by the cross thou didst un
 *Both now... Theotokion:*
 Having departed from the lustful Egypt of this world, I return unto former things, and pleasing the belly, feed in beastly manner; grant unto me, O Virgin Bride of God, to turn away at least a little from these things, that being set free I may offer praise unto thee, singing a song of victory!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Thou Who alone knowest the weakness of human nature, and mercifully didst take form therein: gird me with power from on high, that I may cry unto Thee: Holy is the living temple of Thine ineffable glory, O Lover of mankind![^240]
 
 *Troparia:*
@@ -117,7 +117,7 @@ Come, ye people, let us hymn the memory of the victorious sufferer, passing the 
 *Glory... Both now... Theotokion:*
 Having a passionate life in the world, burdened with waves of deadly sins, O thou who didst bear the Helmsman, Christ: direct my life unto the calm haven, I pray thee, and grant me thy rich mercy!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Seeing with his prophetic eyes the mountain overshadowed by the grace of God, Habakkuk proclaimed that the Holy One of Israel should come forth from thee, for our salvation and renewal![^242]
 
 *Troparia:*
@@ -134,7 +134,7 @@ Shut up in prison with other Christians, and tormented with hunger by the Hebrew
 *Both now... Theotokion:*
 Having been taken captive by noetic enemies, and being already near the prison of hades, turning unto thee I cry aloud: O Mother of God, when thou shalt turn back the captivity of my soul, then shall my tongue be filled with rejoicing, and shall sing: Thy Son is risen, for He is all-powerful!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O Christ Who didst enlighten with the radiance of Thy coming, and by Thy Cross didst illuminate the ends of the world: enlighten the hearts of those who orthodoxly hymn Thee with the light of Thy knowledge of God![^246]
 
 *Troparia:*
@@ -150,7 +150,7 @@ Seeing, O wretched one, that when all the prisoners had died in the dungeon his 
 *Both now... Theotokion:*
 O most blessed Virgin, have compassion in thy goodness upon my soul that is perishing with hunger, and satisfy it with the angelic bread, and give it to drink from the torrent of invisible sweetness, that thence I may find peace for my soul!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The nethermost abyss hath compassed us, there is none to deliver; we are accounted as sheep for the slaughter: save Thy people, O our God, for Thou art the strength of the weak and their restoration![^248]
 
 *(Right page — Folio 70 recto, running header: TO EUSTRATIUS OF THE CAVES:)*
@@ -170,7 +170,7 @@ O pure Mother, who by thy blessed childbearing didst bury our forefather's curse
 *Kontakion, Tone 8:*
 Being a zealot of the Master's Passion and an ardent follower of fasters, having instructed the captives by thy teaching, thou didst bring them unto Christ, O Eustratius; and deliver us who are held captive by passions through thy prayers, and show us to be imitators of thy honorable life, who cry aloud: Rejoice, thou who didst sweetly drink the cup of Christ's sufferings![^249]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 We faithful contemplate thee, O Mother of God, as a spiritual furnace: for even as the Exalted One saved the three youths, the All-Powerful One renewed the world in thy womb, the praised and supremely glorified God of our fathers![^250]
 
 *Troparia:*
@@ -187,7 +187,7 @@ Thy words were sharp arrows unto the lawless ones, wherewith being pierced they 
 *Both now... Theotokion:*
 Unto me who am pierced with the sinful spear of fierce Belial, swiftly apply the plaster of thy mercy, O Virgin Mother, Bride of God, that being healed I may ever sing to thee, O Lady: Blessed art thou!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 In the furnace the children of Israel, as in a crucible, shone brighter than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; sing and exalt Him unto all ages![^252]
 
 *Troparia:*
@@ -206,7 +206,7 @@ O thou who didst bring forth the priceless treasure, the most precious Jesus, fr
 *(Right page — Folio 71 recto, running header: TO EUSTRATIUS OF THE CAVES:)*
 ...that I may sing to thee here, and in the unwaning light unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The unburned bush showed forth an image of thy pure childbearing: and now we pray thee to quench the furnace of misfortunes raging against us, that we may unceasingly magnify thee, O Mother of God![^254]
 
 *Troparia:*
@@ -258,22 +258,22 @@ The Cherub, seeing thee coming on a chariot of fire unto the heavens, did not ba
 [^235]: Melodic model: Tone 5 Podoben: *Co-beginningless Word* (Собезначальное Слово).
 [^236]: Melodic model: Tone 3 Podoben: *Speedily anticipate* (Скоро предвари).
 [^237]: Gospel according to Mark, pericope 37 (Mark 8:34–38; 9:1: "Whosoever will come after Me, let him deny himself, and take up his cross, and follow Me...").
-[^238]: Melodic model: Tone 1 Heirmos: *Thy victorious right hand* (Твоя победительная десница). Exod. 15:6.
+[^238]: Melodic model: Tone 1 Irmos: *Thy victorious right hand* (Твоя победительная десница). Exod. 15:6.
 [^239]: Gal. 6:14 ("God forbid that I should boast, except in the Cross of our Lord Jesus Christ, by Whom the world hath been crucified unto me, and I unto the world").
-[^240]: Melodic model: Tone 1 Heirmos: *O Thou Who alone knowest the weakness of human nature* (Едине ведый человеческаго существа немощь). 1 Sam. (1 Kgs.) 2:2.
+[^240]: Melodic model: Tone 1 Irmos: *O Thou Who alone knowest the weakness of human nature* (Едине ведый человеческаго существа немощь). 1 Sam. (1 Kgs.) 2:2.
 [^241]: Amalek, the ancient biblical enemy of Israel (Exod. 17:8–16), typifying spiritual warfare and demonic assault against monastics.
-[^242]: Melodic model: Tone 1 Heirmos: *Seeing with his prophetic eyes the mountain overshadowed by the grace of God* (Гору тя благодатию Божиею приосененную). Hab. 3:3.
+[^242]: Melodic model: Tone 1 Irmos: *Seeing with his prophetic eyes the mountain overshadowed by the grace of God* (Гору тя благодатию Божиею приосененную). Hab. 3:3.
 [^243]: 2 Cor. 10:5 ("...casting down imaginations, and bringing every thought into captivity unto the obedience of Christ").
 [^244]: Chersonesus (Slavonic *Korsun*), an ancient Greek city on the southwestern Crimean peninsula.
 [^245]: Rom. 8:35, 18 ("Who shall separate us from the love of Christ? shall tribulation, or distress, or persecution, or famine... For I reckon that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us").
-[^246]: Melodic model: Tone 1 Heirmos: *O Christ, Who didst enlighten with the radiance of Thy coming* (Просветивый сиянием пришествия твоего).
+[^246]: Melodic model: Tone 1 Irmos: *O Christ, Who didst enlighten with the radiance of Thy coming* (Просветивый сиянием пришествия твоего).
 [^247]: The fifty Christian captives: according to Discourse 29 of the Kyiv Caves Paterikon, Eustratius was captured along with thirty of his own monastic and lay companions, while twenty other Christians were also taken, making fifty in all; all fifty died of hunger and thirst in the dungeon within fourteen days, having been exhorted by Eustratius to choose death rather than deny Christ.
-[^248]: Melodic model: Tone 1 Heirmos: *The nethermost abyss hath compassed us* (Обыде нас последняя бездна). Jonah 2:5; Ps. 43:23 (44:22).
+[^248]: Melodic model: Tone 1 Irmos: *The nethermost abyss hath compassed us* (Обыде нас последняя бездна). Jonah 2:5; Ps. 43:23 (44:22).
 [^249]: Kontakion to the Holy Venerable-Martyr Eustratius of the Caves, Tone 8.
-[^250]: Melodic model: Tone 1 Heirmos: *We faithful contemplate thee, O Mother of God, as a spiritual furnace* (Тебе умную Богородице пещь). Song of the Three Holy Children / Dan. 3:49–50.
+[^250]: Melodic model: Tone 1 Irmos: *We faithful contemplate thee, O Mother of God, as a spiritual furnace* (Тебе умную Богородице пещь). Song of the Three Holy Children / Dan. 3:49–50.
 [^251]: Isa. 1:13–14 ("...your new moons and your appointed feasts my soul hates: they are a trouble unto me; I am weary to bear them").
-[^252]: Melodic model: Tone 1 Heirmos: *In the furnace the children of Israel, as in a crucible, shone brighter than gold* (В пещи отроцы Израилевы). Song of the Three Holy Children / Dan. 3:57.
+[^252]: Melodic model: Tone 1 Irmos: *In the furnace the children of Israel, as in a crucible, shone brighter than gold* (В пещи отроцы Израилевы). Song of the Three Holy Children / Dan. 3:57.
 [^253]: Gal. 6:17 ("...for I bear in my body the marks of the Lord Jesus").
-[^254]: Melodic model: Tone 1 Heirmos: *The unburned bush showed forth an image of thy pure childbearing* (Образ чистаго рождества твоего). Exod. 3:2.
+[^254]: Melodic model: Tone 1 Irmos: *The unburned bush showed forth an image of thy pure childbearing* (Образ чистаго рождества твоего). Exod. 3:2.
 [^255]: Byzantine Emperor Alexios I Komnenos (reigned 1081–1118). After the martyrdom of St. Eustratius, Emperor Alexios issued an imperial decree expelling and severely punishing Jewish slave-merchants in Chersonesus who held and persecuted Christian captives; the Jewish master who crucified Eustratius was executed by hanging upon a tree, fulfilling the saint's prophecy. See Kyiv Caves Paterikon, Discourse 29.
 [^256]: Gen. 4:10 ("...the voice of thy brother's blood cries unto me from the ground").

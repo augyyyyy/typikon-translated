@@ -8,7 +8,7 @@
 *Theotokion:* A new Child unto us, the Ancient of days, hast thou brought forth, O pure Virgin, who renews aged human nature, O all-immaculate one, by His divine Passion.
 
 *Second Canon to the Most Holy Theotokos.*
-*The same Heirmos.*
+*The same Irmos.*
 
 *Troparion 1:* A fountain of tender mercy and a fervent protectress do I know thee to be, O all-immaculate Virgin Mother Mary, and I cry unto thee: Have mercy and take pity upon my humble soul.
 
@@ -18,7 +18,7 @@
 
 *Troparion 4:* Free my humble soul from evil thoughts, O Birthgiver of God, and make it a dwelling-place of God, that according to my duty I may ever glorify thee.
 
-*Ode 3. Heirmos:* By the power of Thy Cross, O Christ, establish my mind, that I may sing and glorify Thy saving crucifixion.
+*Ode 3. Irmos:* By the power of Thy Cross, O Christ, establish my mind, that I may sing and glorify Thy saving crucifixion.
 
 *Troparion 1:* Being lifted up upon the Tree, O Savior, Thou witherest the fruit of corruption, and Thou pourest forth unto us from Thy ribs the fountains of incorruption, O Master.
 
@@ -31,7 +31,7 @@
 
 *Theotokion:* Dying upon the Tree, O pure one, thy Son and Lord appeared as the Mediator of life unto us, glorifying those who sing to thee.
 
-*Canon to the Theotokos. The same Heirmos.*
+*Canon to the Theotokos. The same Irmos.*
 
 *Troparion 1:* Lead me out by thy compassionate goodness, O Birthgiver of God, who have fallen into the pit of destruction of grievous sins.
 
@@ -41,7 +41,7 @@
 
 *Troparion 4:* Grant me a drop of tears, O pure one, that from my heart I may drive away perplexity, and sincerely hymn thee.
 
-*Ode 4. Heirmos:* I heard the report of the power of the Cross, that Paradise was opened thereby, and I cried out: Glory to Thy power, O Lord!
+*Ode 4. Irmos:* I heard the report of the power of the Cross, that Paradise was opened thereby, and I cried out: Glory to Thy power, O Lord!
 
 *Troparion 1:* When Thou didst set upon the Cross, O Christ, Sun of righteousness, Thou didst shine forth unwaning light unto us who sing, O Word, of Thy dread dispensation.
 
@@ -53,7 +53,7 @@
 
 *Theotokion:* When thou didst behold Christ upon the Cross, whom thou didst bear, O pure one, thou wast amazed at His ineffable long-suffering; therefore with Him we glorify thee.
 
-*Canon to the Theotokos. The same Heirmos.*
+*Canon to the Theotokos. The same Irmos.*
 
 *Troparion 1:* Concerning my evil deeds and manifold transgressions, who shall be able to entreat the Judge, unless thou, O pure one,
 
@@ -66,7 +66,7 @@ the only protectress of those who sin?
 
 *Troparion 4:* I weep for myself when I come to contemplate my many transgressions and the unquenchable fire. I pray: Grant me time for repentance, O all-pure one.
 
-*Ode 5. Heirmos:* Rising early, we cry unto Thee, O Lord: Save us! For Thou art our God; besides Thee we know no other.
+*Ode 5. Irmos:* Rising early, we cry unto Thee, O Lord: Save us! For Thou art our God; besides Thee we know no other.
 
 *Troparion 1:* The rocks, perceiving Thee lifted up upon the rock, O Christ, were split asunder, and the foundations of the earth were shaken.
 
@@ -78,7 +78,7 @@ the only protectress of those who sin?
 
 *Theotokion:* Beholding the Savior lifted up upon the Cross, weeping thou didst cry aloud, O all-immaculate Virgin Mother.
 
-*Canon to the Theotokos. The same Heirmos.*
+*Canon to the Theotokos. The same Irmos.*
 
 *Troparion 1:* When I have received the wound of sin in my whole body, heal me with the herb of thy tender mercy, O Lady.
 
@@ -88,7 +88,7 @@ the only protectress of those who sin?
 
 *Troparion 4:* Look down and hear my voice, O Lady; and I pray: Deliver me from eternal torment.
 
-*Ode 6. Heirmos:* The abyss surrounded me, the sea-monster became my tomb; but I cried unto Thee, the Lover of mankind, and Thy right hand saved me, O Lord.
+*Ode 6. Irmos:* The abyss surrounded me, the sea-monster became my tomb; but I cried unto Thee, the Lover of mankind, and Thy right hand saved me, O Lord.
 
 === LEAF p604 ===
 *Troparion 1:* The Cross was planted upon the earth, and the fall of the demons took place, and faith received the beginning of establishment, and wickedness was driven away from our midst.
@@ -101,7 +101,7 @@ the only protectress of those who sin?
 
 *Theotokion:* A sword pierced thy heart, O all-immaculate Virgin, when thou didst behold the Creator crucified, and His divine ribs pierced with a spear.
 
-*Canon to the Theotokos. The same Heirmos.*
+*Canon to the Theotokos. The same Irmos.*
 
 *Troparion 1:* The abyss of transgressions hath encompassed me, and the depth of sin holds me fast, and brings me unto ruinous despair; O holy Lady, do thou now save me.
 
@@ -111,7 +111,7 @@ the only protectress of those who sin?
 
 *Troparion 4:* Continually I promise to depart from evil deeds, but always I lie, and grieve my Master. O all-pure Lady, grant me amendment.
 
-*Ode 7. Heirmos:* O Thou Who didst save the hymn-singing youths in the fiery furnace: Blessed is the God of our fathers.
+*Ode 7. Irmos:* O Thou Who didst save the hymn-singing youths in the fiery furnace: Blessed is the God of our fathers.
 
 *Troparion 1:* That we might be delivered from pleasurable sin, Thou didst taste gall, O Christ, Thou vital Sweetness.
 
@@ -124,7 +124,7 @@ the only protectress of those who sin?
 
 *Theotokion:* After childbirth, O pure one, thou remainest even as before childbirth; for He that was born was God, that He might deify mankind.
 
-*Canon to the Theotokos. The same Heirmos.*
+*Canon to the Theotokos. The same Irmos.*
 
 *Troparion 1:* O pure Birthgiver of God, despise me not who continually flee under thy shelter with faith.
 
@@ -134,7 +134,7 @@ the only protectress of those who sin?
 
 *Troparion 4:* Unto thee I flee with faith, and upon thee, O pure one, do I call: Deliver me, O Virgin, from eternal fire.
 
-*Ode 8. Heirmos:* Him Who before the ages was begotten of the Father as Son and God, and in the last times was incarnate of the Virgin Mother: ye priests, sing; ye people, supremely exalt Him unto all ages.
+*Ode 8. Irmos:* Him Who before the ages was begotten of the Father as Son and God, and in the last times was incarnate of the Virgin Mother: ye priests, sing; ye people, supremely exalt Him unto all ages.
 
 *Troparion 1:* O Thou Who by the Tree didst heal the curse of the tree, and didst pour forth blessing unto men, O Supremely-good One: Thee, O Savior, do we hymn, and Thee do we glorify unto the ages.
 
@@ -146,7 +146,7 @@ the only protectress of those who sin?
 
 *Theotokion:* A bridal escort was sent unto thee, O Virgin, even Gabriel, crying unto thee and saying: Rejoice, most radiant palace of Christ the King of all, wherein taking up His abode, He deified all mankind.
 
-*Canon to the Theotokos. The same Heirmos.*
+*Canon to the Theotokos. The same Irmos.*
 
 *Troparion 1:* Being in perplexity both in heart and mind, not fearing the threat of Gehenna, I continually sin; but do thou, O Virgin,
 
@@ -159,7 +159,7 @@ dispel my perplexity, and deliver me from the fire.
 
 *Troparion 4:* By bodily diseases, and passionate uprisings, and spiritual wounds I am grievously tormented; O thou who didst bear the only Benefactor, make me whole by thy prayers.
 
-*Ode 9. Heirmos:* Thee who beyond mind and word art the Mother of God, who in time didst ineffably bear the Timeless One, we the faithful magnify with one accord.
+*Ode 9. Irmos:* Thee who beyond mind and word art the Mother of God, who in time didst ineffably bear the Timeless One, we the faithful magnify with one accord.
 
 *Troparion 1:* The enemy's power and dominion were taken away, O only mighty Lord, when Thou wast lifted up upon the Cross, and didst cover Thy fingers with blood upon it.
 
@@ -171,7 +171,7 @@ dispel my perplexity, and deliver me from the fire.
 
 *Theotokion:* Light shone forth unto us from thee, O pure one, even Jesus, and He enlightened all creation by His crucifixion, and drove away the demonic darkness.
 
-*Canon to the Theotokos. The same Heirmos.*
+*Canon to the Theotokos. The same Irmos.*
 
 *Troparion 1:* Grant me tears of repentance, O all-pure one, that I may weep for my grievous and unrighteous deeds before the arrival of the end of my life.
 
@@ -269,7 +269,7 @@ O thou full of grace, intercede by thy prayers, and ask for our souls a multitud
 
 *On Friday at Small Compline,*
 *Supplicatory Canon to the Most Holy Theotokos.*
-*Tone 5. Ode 1. Heirmos:*
+*Tone 5. Ode 1. Irmos:*
 Horse and rider into the Red Sea Christ shook off, shattering battles with an high arm; and He saved Israel, who sang a song of victory.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -282,6 +282,6 @@ Horse and rider into the Red Sea Christ shook off, shattering battles with an hi
 
 *Both now:* Many daughters indeed acquired wealth and divine glory before, manifestly; but beyond comparison, O Lady, thou hast surpassed them all. Therefore enrich me now with heavenly and divine graces.
 
-*Ode 3. Heirmos:* O Thou Who didst establish the earth upon nothing by Thy command, and didst suspend it while it hung unsupported by weight: upon the immovable rock of Thy commandments, O Christ, establish Thy Church, O only Good One, and Lover of mankind.
+*Ode 3. Irmos:* O Thou Who didst establish the earth upon nothing by Thy command, and didst suspend it while it hung unsupported by weight: upon the immovable rock of Thy commandments, O Christ, establish Thy Church, O only Good One, and Lover of mankind.
 
 *Troparion 1:* The depth and height were recognized in thee, O all-pure Virgin,

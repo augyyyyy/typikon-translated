@@ -6,10 +6,10 @@
 [^1192]: Slavonic: *Германово*, Doxasticon by Patriarch Germanus of Constantinople.
 [^1193]: The Troparion of St. Andrew, Tone 4.
 [^1194]: Matthew 4:18–23 (Pericope 9), recounting the calling of the Apostles Peter and Andrew at the Sea of Galilee.
-[^1195]: Canon of the Most Holy Theotokos, Tone 4, Ode 1 Heirmos: *Пѣснь побѣдную поимъ вси бг҃у...* (Heirmologion Tone 4).
-[^1196]: First Canon of St. Andrew, Tone 4, by St. John of Damascus (*їѡанна монаха*), Ode 1 Heirmos: *Твоя побѣдителнаѧ десница...* (Exodus 15:6).
-[^1197]: Second Canon of St. Andrew, Tone 4, Ode 1 Heirmos: *Столпомъ ѻгненнымъ и ѡблачнымъ...* (Exodus 13:21).
-[^1198]: Canon of the Most Holy Theotokos, Tone 4, Ode 3 Heirmos: *Да оутвердится срⷣце моѐ въ воли твоей...* (1 Samuel 2:1 / Heirmologion Tone 4).
-[^1199]: First Canon of St. Andrew, Tone 4, Ode 3 Heirmos: *Едине вѣдый человѣческагѡ сꙋщества немощь...*
-[^1200]: Canon of the Most Holy Theotokos, Tone 4, Ode 4 Heirmos: *Дх҃омъ провида пррⷪ҇оче аввакуме...* (Habakkuk 3:2).
-[^1201]: First Canon of St. Andrew, Tone 4, Ode 4 Heirmos: *Горꙋ тя благода́тїю бж҃їею приѡсѣненнꙋю...* (Habakkuk 3:3).
+[^1195]: Canon of the Most Holy Theotokos, Tone 4, Ode 1 Irmos: *Пѣснь побѣдную поимъ вси бг҃у...* (Irmologion Tone 4).
+[^1196]: First Canon of St. Andrew, Tone 4, by St. John of Damascus (*їѡанна монаха*), Ode 1 Irmos: *Твоя побѣдителнаѧ десница...* (Exodus 15:6).
+[^1197]: Second Canon of St. Andrew, Tone 4, Ode 1 Irmos: *Столпомъ ѻгненнымъ и ѡблачнымъ...* (Exodus 13:21).
+[^1198]: Canon of the Most Holy Theotokos, Tone 4, Ode 3 Irmos: *Да оутвердится срⷣце моѐ въ воли твоей...* (1 Samuel 2:1 / Irmologion Tone 4).
+[^1199]: First Canon of St. Andrew, Tone 4, Ode 3 Irmos: *Едине вѣдый человѣческагѡ сꙋщества немощь...*
+[^1200]: Canon of the Most Holy Theotokos, Tone 4, Ode 4 Irmos: *Дх҃омъ провида пррⷪ҇оче аввакуме...* (Habakkuk 3:2).
+[^1201]: First Canon of St. Andrew, Tone 4, Ode 4 Irmos: *Горꙋ тя благода́тїю бж҃їею приѡсѣненнꙋю...* (Habakkuk 3:3).

@@ -127,7 +127,7 @@ With mine eyes weighed down by mine iniquities, I cannot gaze and behold the hei
 === LEAF p6 ===
 *...and not of a great Saint, follows more the great Saint, on whatever church feast is his, for which a vigil must take place, and in no way is it to be left out in his commemoration, nor is it transferred to another day. But we chant the service of the church, as also to the Meeting of the Lord, on all days on which the Meeting of the Lord also occurs.*
 
-*At Matins, after the Six Psalms, "God is the Lord," in the Tone of the Octoechos. And we say the Resurrectional Troparion twice, the Theotokion once, and the customary Kathisma readings. Sessional Hymns of the Octoechos. After the Evlogitaria, the Troparia: "The angelic council:" the Hypakoe, the Graduals, and the Prokimenon of the Tone: "Let every breath:" the Resurrectional Gospel of the week. "Having beheld the Resurrection of Christ:" Psalm 50.*
+*At Matins, after the Six Psalms, "God is the Lord," in the Tone of the Octoechos. And we say the Resurrectional Troparion twice, the Theotokion once, and the customary Kathisma readings. Sessional Hymns of the Octoechos. After the Evlogitaria, the Troparia: "The angelic council:" the Hypakoe, the Graduals, and the Prokeimenon of the Tone: "Let every breath:" the Resurrectional Gospel of the week. "Having beheld the Resurrection of Christ:" Psalm 50.*
 
 *Glory, Tone 8:*[^10]
 
@@ -143,11 +143,11 @@ Guide me into the paths of salvation, O Theotokos; for with shameful sins have I
 
 Pondering the multitude of the dread deeds I have committed, wretched that I am, I tremble at the fearful day of judgment: but trusting in the mercy of Thy loving-kindness, like David I cry unto Thee: Have mercy on me, O God, according to Thy great mercy!
 
-*The Resurrectional Canon of the Octoechos, with the Heirmos to 4; and the Cross-Resurrectional to 2; and the Theotokos to 2; and in the Triodion to 6.*
+*The Resurrectional Canon of the Octoechos, with the Irmos to 4; and the Cross-Resurrectional to 2; and the Theotokos to 2; and in the Triodion to 6.*
 
 *A composition of George. Whose acrostic in the Theotokia is: OF GEORGE.*[^11]
 
-*Ode 1, Tone 6. Heirmos: "Traversing the deep on foot as on dry land, Israel:"*
+*Ode 1, Tone 6. Irmos: "Traversing the deep on foot as on dry land, Israel:"*
 
 Christ, Who by parables leads all unto the correction of life, lifts up the Publican from humility, showing the Pharisee humbled by pride.
 
@@ -167,7 +167,7 @@ Like the Publican I groan, and with unceasing laments, O Lord, I now draw near t
 
 *Katavasia: "I shall open my mouth:"*
 
-*Ode 3. Heirmos: "There is none holy like unto Thee:"*
+*Ode 3. Irmos: "There is none holy like unto Thee:"*
 
 From the dunghill of passions the humble one is exalted, but from the height of virtues every haughty one falls grievously: let us flee the image of his malice.
 
@@ -198,7 +198,7 @@ Humility of old exalted the Publican, who cried out with weeping: "Cleanse me!" 
 
 Speedily accept our supplications, O Sovereign Lady, and bear them unto Thy Son and God, O all-immaculate Lady: loosen the tribulations of those who run unto thee, shatter the snares, and cast down the audacity of those who impiously arm themselves against thy servants, O all-pure one.
 
-*Ode 4. Heirmos: "Christ is my power:"*
+*Ode 4. Irmos: "Christ is my power:"*
 
 The Word, Who humbled Himself even unto the form of a servant, showed an excellent way of exaltation, even humility: imitating which, everyone who humbles himself is exalted.
 
@@ -216,7 +216,7 @@ The Savior and Master, Who ever leads us up unto divine exaltation, showed forth
 
 *[Margin: O]* As thou didst bring forth the Unapproachable Light, O Virgin, disperse the darkness of my soul with the illuminating radiance, and guide my life into the paths of salvation.
 
-*Ode 5. Heirmos: "With Thy divine light, O Good One:"*
+*Ode 5. Irmos: "With Thy divine light, O Good One:"*
 
 Let us strive to emulate the virtues of the Pharisee, and to emulate the humility of the Publican, hating in both the senseless conceit and the ruin of their falls.
 
@@ -234,7 +234,7 @@ Let us who are prudent cast far away the boastful, wicked, haughty, and arrogant
 
 *[Margin: R]* Send down upon all of us who run unto thee the rod of power, O Mother of God, granting us to rule in the midst of all enemies, and delivering us from every harm.
 
-*Ode 6. Heirmos: "The sea of life:"*
+*Ode 6. Irmos: "The sea of life:"*
 
 Together the Publican and the Pharisee ran the course of life; but the one, held fast by conceit, sank shamefully, while the other was saved by humility.
 
@@ -286,7 +286,7 @@ On the present day, with God, we also begin the Triodion: which indeed many of o
 === LEAF p9 ===
 ...cast down for his pride. And how we remained rejected from good things and led by the devil. And how the Son and Word of God, having suffered through His bowels of compassion, bowed down the heavens and came down, and dwelt in the Virgin, and for our sake became man, and by His life after that showed forth the ascent unto heaven, that is to say, with humility leading the way, and by fasting, and by the rejection of evil things, and by His other deeds. And how He suffered and arose, and ascended again into heaven, and sent down the Holy Spirit upon His holy disciples and Apostles: and how the Son of God and perfect God was proclaimed concerning all these things. And what again the divine Elias worked together by the grace of the All-Holy Spirit, so that at the end of all the saints, they gathered them together by preaching, filling the world on high: which was also the intention from the beginning of Him Who created us. But in these thoughts of the Triodion, the present three feasts—of the Publican and the Pharisee, of the Prodigal Son, and of the Second Coming—were conceived by the holy Fathers as a kind of preliminary training and instruction. That we might be pre-disposed and prepared for the spiritual labors of the fasts, putting away our defiled habits from custom. And first of all, they set before us the parable of the Publican and the Pharisee, and name it the Pre-announced Week. For even as those who are about to go forth to bodily warfare learn beforehand from the commanders the time of battle, so that having cleansed and polished their weapons, and having ordered all other things well, and having removed every stumbling block from their midst, they eagerly brace themselves for the contests, and provide what is needed. And often before the engagement they bring to mind words, narratives, and parables, sharpening the souls of the young unto zeal, and driving away laziness, fear, despondency, and whatever else is harmful. So also the divine Fathers sound the trumpet beforehand, sending fasting as an army against the demons, so that for our souls they might cleanse away any pre-existing passion, and the poison wrought by long time; and further, that what we do not possess of good things we might eagerly acquire, and having armed ourselves fittingly, might thus go forth prepared unto the labors of the fast. For since the first weapon unto virtue is repentance and humility, and conversely the greatest obstacle unto humility is pride and arrogance, they set forth this present venerable parable from the divine Gospel first of all. Teaching us through the Pharisee to put away the passion of pride and arrogance, and through the Publican conversely to produce the contrary of this passion, humility and repentance. For the first and worst passion is pride and arrogance, through which the devil fell from heaven, who before that was Lucifer, but through these became darkness and was so called. And the forefather Adam on account of these was cast out from paradise. Through these the saints teach us in a certain manner that no one should exalt himself over his good deeds, nor rise up against his neighbor, but always be humble: for the Lord resists the proud, but gives grace unto the humble; for it is better for the sinner to turn back than for him who does right to exalt himself. For I say unto you, He said, that the Publican went down justified rather than the Pharisee. Therefore the parable shows that no one should exalt himself, even if he has good deeds; but always humble himself, and pray from the soul unto God, even if he fall into the lowest evils, for he is not far from salvation. For the Publican is he who takes taxes from the princes, and through extreme injustice buys and acquires therefrom. And the Pharisee is as one cut off, perhaps, and surpassing others in knowledge. And the Sadducee from a certain Zadok, which means righteous: for tsedek is righteousness. And there were three sects among the Jews: Essenes, Pharisees, and Sadducees, who accepted neither the resurrection, nor an angel, nor the spirit to exist. By the prayers of all Thy holy hymnodists, O Christ our God, have mercy on us. Amen.
 
-*Ode 7. Heirmos: "The God-given furnace:"*
+*Ode 7. Irmos: "The God-given furnace:"*
 
 Exalted by deeds of righteousness, the Pharisee was grievously puffed up by the snares of vainglory, boasting immeasurably; but the Publican, borne up on the light wings of humility, drew near unto God.
 
@@ -304,7 +304,7 @@ Instructing Thy disciples, Thou didst foretell, O Master, not to mind high thing
 
 *[Margin: I]* Knowing thee, O Pure One, as beauty and the divine ladder which Jacob saw of old stretched out on high, descending from above God incarnate, and leading earthly men up again.
 
-*Ode 8. Heirmos: "From the flame for the venerable ones:"*
+*Ode 8. Irmos: "From the flame for the venerable ones:"*
 
 With a humble-minded disposition, sighing in prayer to the Lord, the Publican found mercy and was saved; but by the image of the cruel, boastful tongue, the Pharisee fell away from righteousness.
 
@@ -323,7 +323,7 @@ God was inclined by the groaning of the Publican, and having justified him, show
 
 *[Margin: O]* We know of no other defense besides thee; I set thee forth as an intercessor, O all-immaculate, pure Lady, for I make thee an advocate unto Him Who was born of thee: show me free from all that afflict me.
 
-*Ode 9. Heirmos: "God cannot be seen of men:"*
+*Ode 9. Irmos: "God cannot be seen of men:"*
 
 Having taken from Christ the way of exaltation, humility, as an image of salvation, let us emulate the manner of the Publican, casting far away the arrogance of pride, and moving the Lord to compassion by a disposition of humble-mindedness.
 

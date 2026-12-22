@@ -8,7 +8,7 @@ O golden jar, from which life-creating myrrh hath flowed forth unto the faithful
 *Both now:*  
 Unceasingly glorifying the Word, co-beginningless with the Father and the Spirit, Who was ineffably born of thee, O Mother of God, in praise we sing: Blessed art Thou, O God of our fathers.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Sevenfold did the Chaldean tormentor furiously kindle the furnace for the godly; yet seeing them saved by a greater power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages.
 
 *Troparion 1:*  
@@ -24,7 +24,7 @@ He that formed the earthly body of man, and then placed in him an immortal soul,
 With light dost thou ever illuminate them that glorify thee, O Most Pure Lady, for from thy womb the unwaning Light shone forth; and from the fear of the night, and dark and demonic howling, thou deliverest thy servants; from which snatch me also away, and save me from the evils that encompass me, through thy prayers.
 
 === LEAF p912 ===
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 In truth we confess thee to be the Theotokos, who through thee are saved, O pure Virgin, with the bodiless choirs magnifying thee.
 
 *Troparion 1:*  
@@ -80,7 +80,7 @@ O my soul, languishing through life carelessly, arise at last, look toward repen
 Being entreated, O Christ, through the prayers of Thy Bodiless Hosts, and of Thy Forerunner, and of the Disciples, and Prophets, and Martyrs, and of all the Saints, and of the Theotokos, Thine unwedded and good Mother: grant us to walk in Thy light; and vouchsafe us to obtain Thy Kingdom, for the tender mercy of Thy loving-kindness.
 
 *Penitential Canon to our Lord Jesus Christ, and to His holy Martyrs. The work of Lord Joseph.*  
-*Tone 8. Ode 1. Heirmos:*  
+*Tone 8. Ode 1. Irmos:*  
 Unto Him Who crushes battles by His arm, and led Israel through the Red
 
 === LEAF p914 ===
@@ -104,7 +104,7 @@ By the sprinkling of the divine blood of the holy sufferers, the sacrificial blo
 Show unto me paths of repentance, O Virgin, and turn back the ways that lead me unto sin, that I may hymn thee, the much-praised Parent of God.
 
 *Another Canon, to the holy Forerunner John. The work of Joseph.*  
-*Tone 8. Ode 1. Heirmos:*  
+*Tone 8. Ode 1. Irmos:*  
 Unto Him Who shook off the tyranny of Pharaoh in the sea, and guided Israel dryshod, let us sing unto Christ, for He hath been glorified unto the ages.
 
 *Refrain: Holy and great John, Forerunner of the Lord, pray to God for us.*
@@ -121,7 +121,7 @@ Speedily free me from tormenting sin through thine intercession, O wise Forerunn
 *Theotokion:*  
 Save me, O Mother of Truth, who am cruelly storm-tossed by passions and often submerged; and direct me, O Pure Lady, unto the calm haven of salvation.
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 My heart is established in the Lord, my horn is exalted in my God;
 
 === LEAF p915 ===
@@ -142,7 +142,7 @@ As the most honorable stones of the Church, the divine pillars of piety, the con
 *Theotokion:*  
 O Theotokos, restoration of the fallen, raise me up who have fallen into the pit of mine evils; and establish me, O Sovereign Lady, upon the rock of the commandments of God.
 
-*Canon of the Forerunner. Ode 3. Heirmos:*  
+*Canon of the Forerunner. Ode 3. Irmos:*  
 Establish our mind and hearts, O Thou Who by Thy word didst establish the heavens, that we may hymn and glorify Thee, unto the salvation of our souls.
 
 *Troparion 1:*  
@@ -157,7 +157,7 @@ In nightly prayers I invoke thee, the daily luminary unto the world, O divinely-
 *Theotokion:*  
 Save me, O Mother of Truth, who am cruelly storm-tossed by passions and often submerged; and direct me, O Pure Lady, unto the calm haven of salvation.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 I have heard, O Lord, the report of Thee and was afraid, that being ever-existing God, by ineffable counsel Thou camest forth from the Virgin, having become incarnate. Glory to Thy condescension, O Christ; glory to Thy power.
 
 *Troparion 1:*  
@@ -178,7 +178,7 @@ Having renewed the soil of the heart by piety, O Martyrs, ye cast upon it the se
 *Theotokion:*  
 O All-Praised Sovereign Lady, with a loud voice we hymn thee: fill my mind with every joy, granting me good weeping, and occasions of repentance, and understanding of salvation.
 
-*Canon of the Forerunner. Ode 4. Heirmos:*  
+*Canon of the Forerunner. Ode 4. Irmos:*  
 I have heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and glorified Thy Godhead.
 
 *Troparion 1:*  
@@ -193,7 +193,7 @@ Guide me who am engulfed by the tempest of transgressions and in peril, O Baptis
 *Theotokion:*  
 Having humbled me who live high-mindedly, save me, O Most Pure Lady, who barest Him Who exalted our humbled nature.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Dispel the darkness of my soul, O Christ God, Giver of light, having driven out the primal darkness of the abyss; and grant me the light of Thy commandments, O Word, that rising early I may glorify Thee.
 
 *Troparion 1:*  
@@ -214,7 +214,7 @@ With wise mind the Martyrs exchanged transient things for those that abide; for 
 *Theotokion:*  
 O Holy Theotokos, who barest in the flesh the Holy Word, Who alone rests in all the Saints: sanctify my mind which ever abides in evil deeds.
 
-*Canon of the Forerunner. Ode 5. Heirmos:*  
+*Canon of the Forerunner. Ode 5. Irmos:*  
 From the night of ignorance, may the day of the knowledge of God shine forth early in the light of Thy face, O Christ, Thy praise in our hearts.
 
 *Troparion 1:*  
@@ -229,7 +229,7 @@ Establish me who am assaulted and shaken by demonic temptations upon the rock of
 *Theotokion:*  
 As thou art higher than all creatures, O Mother of God, Ever-Virgin, show me forth higher than the snares of the enemy.
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Even as Thou didst deliver the prophet from the lowest depth, O Christ God, so also deliver me from my sins as Thou art the Lover of mankind; and direct my life, I pray Thee.
 
 *Troparion 1:*  
@@ -248,7 +248,7 @@ Having found a most blessed end, O all-holy Martyrs, ye ever honor the blessed G
 *Theotokion:*  
 The jar that received the manna once prefigured thee, O Theotokos; for thou barest Christ, Who rained down the manna of understanding unto all that honor thee.
 
-*Canon of the Forerunner. Ode 6. Heirmos:*  
+*Canon of the Forerunner. Ode 6. Irmos:*  
 Grant me a radiant robe, O Thou Who deckest Thyself with light as with a garment, O Many-Merciful Christ our God.
 
 *Troparion 1:*  
@@ -263,7 +263,7 @@ O my soul, repent fervently! Behold, the tribunal hath arrived! Look up, crying:
 *Theotokion:*  
 O Pure Lady, who alone by a word barest the Word in the flesh, we pray: deliver our souls from the snares of the enemy.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 O Thou Who by an Angel didst save the children from the fire, and turnedst the roaring furnace into dew: Blessed art Thou, O God of our fathers.
 
 *Troparion 1:*  
@@ -284,7 +284,7 @@ Beyond cause dost thou bear the Cause of all, Who through the abundance of goodn
 === LEAF p919 ===
 became man; therefore in unison we call thee blessed, O Pure Lady.
 
-*Canon of the Forerunner. Ode 7. Heirmos:*  
+*Canon of the Forerunner. Ode 7. Irmos:*  
 O Thou Who in the beginning didst establish the earth, and by Thy word didst establish the heavens: Blessed art Thou unto the ages, O Lord God of our fathers.
 
 *Troparion 1:*  
@@ -299,7 +299,7 @@ Being the fruitful offspring of a barren woman, transform the barrenness of my h
 *Theotokion:*  
 O chosen Ewe-Lamb of God the Word, pray unto God Who was incarnate of thee, to number me with the chosen sheep in the fearful hour.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 O Thou Who coverest Thy high chambers with waters, Who settest the sand as a bound to the sea, and upholdest all things: Thee the sun hymns, Thee the moon glorifies, unto Thee all creation offers a hymn, as unto the Creator of all unto the ages.
 
 *Troparion 1:*  
@@ -318,7 +318,7 @@ Ye transcended the earthly body of lowliness, O Saints, and endured tortures—e
 *Theotokion:*  
 Unto me who am tossed by the storm of sin, I cry unto thee, O pure Sovereign Lady: by thine intercession direct me unto saving repentance and unto the all-calm haven: that I may behold the light of salvation, being ever darkened by slothfulness.
 
-*Canon of the Forerunner. Ode 8. Heirmos:*  
+*Canon of the Forerunner. Ode 8. Irmos:*  
 The beginningless King of glory, before Whom the heavenly hosts tremble: praise Him, ye priests, ye people, supremely exalt Him unto all ages.
 
 *Troparion 1:*  
@@ -334,7 +334,7 @@ Fleeing, thou didst remove far off, O Prophet, and didst make thy dwelling in th
 Thou art the Vine, O Virgin, who barest the ripe Cluster: watering me now with the drink of compunction, take away the drunkenness of mine evils.
 
 *Then: My soul doth magnify the Lord:*  
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Blessed be the Lord God of Israel, Who hath raised up a horn of salvation for us in the house of David His servant; wherein the Dayspring from on high hath visited us, and directed us into the way of peace.
 
 *Troparion 1:*  

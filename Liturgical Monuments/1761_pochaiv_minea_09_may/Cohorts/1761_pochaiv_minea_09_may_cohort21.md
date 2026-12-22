@@ -10,7 +10,7 @@ A light-manifest and divine pillar in the world, the lamp of the Sun, the Foreru
 *Ikos:*
 From the earth like a paradise spring, the God-beloved head of the Forerunner pours forth streams of grace and grants currents of miracles unto all who have need. Let us all therefore approach; let us fervently draw these streams of divine healings, for it waters souls with unceasing gifts, drowns bodily illnesses, and timely takes away every disease. This therefore let us hymn with love, and let us kiss it with faith, honorably greeting it, and with hymns like crowns let us, the faithful, crown it. Let us pre-cleanse our mental defilements, and let us adorn our souls with divine virtues, and let us firmly cry aloud: O most wise baptizer of Christ, save us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Judean youths having arrived in Babylon of old, by faith in the Trinity trod down the flame of the furnace, singing: Blessed art Thou, O God of our fathers.
 
 *Troparion:*
@@ -25,7 +25,7 @@ Thou didst fore-announce the dread coming of the Word with divine leapings; thou
 *Theotokion:*
 Virginity and childbearing above nature and word met together in thee, for thou didst bear God incarnate, ineffably, O Birthgiver of God, unto Whom we sing: Blessed art Thou, O God of our fathers.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Chaldean tyrant furiously kindled the furnace sevenfold for the godly...
 
 === LEAF p202 === (Fol. 101v)
@@ -43,7 +43,7 @@ Shining brighter than gold, O Forerunner, treasured in silver vessels like a pre
 *Theotokion:*
 Unto Him Who was carried in the womb, Who bears all things, O blessed John, thou didst bow down rejoicing, though hidden in a barren womb, O all-praised one. Having proclaimed the Lamb of God Whom she bore from the Holy Virgin, thou didst piously cry aloud: Ye people, supremely exalt Him unto all ages.[^391]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Every ear was terrified at the ineffable condescension of God, how the Most High of His own will came down even unto the flesh, from a virginal womb having become man. Therefore, the all-pure Birthgiver of God do we, the faithful, magnify.
 
 *Troparion:*
@@ -116,7 +116,7 @@ Having received with a voice of praise in faith the most honorable head of Thy b
 *If, however, the Finding of the Precious Head of John the Forerunner occurs on the Monday of Pentecost:*
 *We sing it at Matins on Tuesday, together with the festal service.*
 
-*If, moreover, the Finding of the Head of the Forerunner occurs on Friday of the 7th week after Pascha, on the Apodosis of the Ascension of Christ; or on the Saturday before the Sunday of All Saints, the Apodosis of the Feast of Pentecost: We sing his service in rank on Saturday, together with the Apodosis of the feast. On Friday evening, we sing "Blessed is the man," the 1st Stasis. At "Lord, I have cried," Stichera of the feast, 6; and of the saint, 4. Glory... of the saint; Both now... of the feast. Entrance, Prokeimenon of the day, and 3 Readings of the saint. At the Litiya, Stichera of the feast, and the Aposticha Stichera of the saint; Glory... of the saint; Both now... of the feast. At the Aposticha, Stichera of the feast, with their refrains; Glory... of the saint; Both now... of the feast. After the Trisagion, Troparion of the saint; Glory... Both now... of the feast. And the Dismissal. At Matins, at "God is the Lord," Troparion of the feast, twice; Glory... of the saint; Both now... of the feast. After the Kathismata, Sessional Hymns, and reading of the feast. The Polyeleos, and all the Sessional Hymns of the saint; Glory... Sessional Hymn after the Polyeleos of the saint; Both now... of the feast; and reading of the saint. The Gradual Hymns, the 1st Antiphon of Tone 4. Prokeimenon, and Gospel of the saint. Psalm 50, and Sticheron of the saint. Canon of the feast with the Heirmos on 6; and of the saint on 4; and the other of the feast on 4. Katavasia of the feast. After Ode 3, Kontakion of the saint, and Ikos, and Sessional Hymn of the saint, twice; Glory... Both now... of the feast; and reading of the saint. After Ode 6, Kontakion of the feast, and Ikos. At Ode 9, we do not sing "More honorable." Exapostilarion of the feast; Glory... of the saint; Both now... of the feast. At the Praises, Stichera of the feast, 3; and of the saint, 3; Glory... of the saint; Both now... of the feast. Great Doxology. After the Trisagion, Troparion of the saint; Glory... Both now... of the feast; litanies, and Dismissal, and First Hour. At the Hours, Troparion of the feast; Glory... of the saint; Both now... Theotokion of the Hours. After "Our Father," we alternate the Kontakia of the feast and of the saint. At the Liturgy, the Beatitudes of the feast, Ode 4 on 4; and of the saint, Ode 3 on 4. After the Entrance, Troparion of the feast and of the saint; Glory... Kontakion of the saint; Both now... of the feast...*
+*If, moreover, the Finding of the Head of the Forerunner occurs on Friday of the 7th week after Pascha, on the Apodosis of the Ascension of Christ; or on the Saturday before the Sunday of All Saints, the Apodosis of the Feast of Pentecost: We sing his service in rank on Saturday, together with the Apodosis of the feast. On Friday evening, we sing "Blessed is the man," the 1st Stasis. At "Lord, I have cried," Stichera of the feast, 6; and of the saint, 4. Glory... of the saint; Both now... of the feast. Entrance, Prokeimenon of the day, and 3 Readings of the saint. At the Litiya, Stichera of the feast, and the Aposticha Stichera of the saint; Glory... of the saint; Both now... of the feast. At the Aposticha, Stichera of the feast, with their refrains; Glory... of the saint; Both now... of the feast. After the Trisagion, Troparion of the saint; Glory... Both now... of the feast. And the Dismissal. At Matins, at "God is the Lord," Troparion of the feast, twice; Glory... of the saint; Both now... of the feast. After the Kathismata, Sessional Hymns, and reading of the feast. The Polyeleos, and all the Sessional Hymns of the saint; Glory... Sessional Hymn after the Polyeleos of the saint; Both now... of the feast; and reading of the saint. The Gradual Hymns, the 1st Antiphon of Tone 4. Prokeimenon, and Gospel of the saint. Psalm 50, and Sticheron of the saint. Canon of the feast with the Irmos on 6; and of the saint on 4; and the other of the feast on 4. Katavasia of the feast. After Ode 3, Kontakion of the saint, and Ikos, and Sessional Hymn of the saint, twice; Glory... Both now... of the feast; and reading of the saint. After Ode 6, Kontakion of the feast, and Ikos. At Ode 9, we do not sing "More honorable." Exapostilarion of the feast; Glory... of the saint; Both now... of the feast. At the Praises, Stichera of the feast, 3; and of the saint, 3; Glory... of the saint; Both now... of the feast. Great Doxology. After the Trisagion, Troparion of the saint; Glory... Both now... of the feast; litanies, and Dismissal, and First Hour. At the Hours, Troparion of the feast; Glory... of the saint; Both now... Theotokion of the Hours. After "Our Father," we alternate the Kontakia of the feast and of the saint. At the Liturgy, the Beatitudes of the feast, Ode 4 on 4; and of the saint, Ode 3 on 4. After the Entrance, Troparion of the feast and of the saint; Glory... Kontakion of the saint; Both now... of the feast...*
 
 === LEAF p206 === (Fol. 103v)
 *...of the feast. Prokeimenon, Alleluia, and Communion Hymn of the feast and of the saint. Epistle and Gospel of the day and of the saint.*
@@ -149,7 +149,7 @@ When the ewe-lamb and spotless Lady beheld her Lamb upon the Cross, having neith
 *Troparion, Tone 3:*
 Holy Apostle Carpus, entreat the merciful God, that He grant remission of transgressions unto our souls.
 
-*Canon, the composition of Joseph.[^398] Whose acrostic is: "The glorious Carpus I praise with divine love." Tone 4. Ode 1. Heirmos:*
+*Canon, the composition of Joseph.[^398] Whose acrostic is: "The glorious Carpus I praise with divine love." Tone 4. Ode 1. Irmos:*
 I will sing unto Thee, O Lord my God, for Thou didst lead Thy people out of Egyptian bondage, and didst cover Pharaoh's chariots and might.
 
 *Troparion:*
@@ -164,7 +164,7 @@ Having loved the transcendent Mind, at the secret vision, being illuminated in m
 *Theotokion:*
 Having ineffably given birth, O Virgin, thou didst renew the laws of nature; therefore we bless thee, O Mary, Bride of God!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The bow of the mighty has become weak, and the infirm have girded themselves with strength; therefore my heart has been established in the Lord.
 
 *Troparion:*
@@ -190,7 +190,7 @@ He departed not from the divine nature, having become flesh in thy womb; but God
 *Stavrotheotokion:*
 The undefiled ewe-lamb of the Word, the incorrupt Virgin Mother, seeing suspended upon the Cross Him Who without pain sprang forth from her, fittingly weeping as a mother cried out: Woe is me, my Child! How art Thou suffering willingly, wishing to deliver man from shameful passions?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 For the sake of love toward Thine image, O Bountiful One, Thou didst stand upon Thy Cross, and the nations melted away; for Thou, O Lover of mankind, art my strength and praise.
 
 *Troparion:*
@@ -208,7 +208,7 @@ Journeying often with Paul, the luminary of the universe, O Carpus, thou didst s
 *Theotokion:*
 In spirit the God-bearer, O Birthgiver of God, beheld thee as a great and overshadowing mountain, O maiden, from which our God came forth in the flesh.[^400]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thy light, O Lord, send down upon us, and from the gloom of transgressions release us, O Good One, granting Thy peace.
 
 *Troparion:*
@@ -223,7 +223,7 @@ From the East thou didst come like an unsetting star, enlightening the universe 
 *Theotokion:*
 Cleanse for me now the defilement of soul and body, O blessed one, by thy merciful regard, that I may hymn and magnify thee as is meet, O all-hymned one!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 
 === LEAF p209 === (Fol. 105r)
@@ -244,7 +244,7 @@ Without pain thou didst bear the Creator, O all-spotless one, Who takes away our
 *Kontakion, Tone 4, Podoben: "Thou Hast Appeared Today" (Ꙗ҆ви́лсѧ є҆сѝ):*
 As a most radiant star the Church has ever acquired thee, O apostle Carpus, enlightened by the abundant granting of thy miracles: save those who with faith honor thy memory.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Abrahamic youths of old in Babylon trod down the flame of the furnace, crying aloud with hymns: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -259,7 +259,7 @@ The faithful established thee as a divine visitor consecrated by the Lord, O Car
 *Theotokion:*
 As being more spacious than the heavens, O Virgin, thou didst receive into thy womb the uncontainable Word, Who delivers the human race from all narrowness.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Who in the flesh was nailed upon the Cross, and showed unto us a weapon unto salvation, ye youths supremely exalt, Christ our God unto the ages!
 
 *Troparion:*
@@ -277,7 +277,7 @@ Performing miracles by calling upon the Father and the Spirit, O wise one, and t
 *Theotokion:*
 Thou didst appear as heaven, O Birthgiver of God, having shone forth unto us the Sun of righteousness, illuminating all of us unto the knowledge of the knowledge of God!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thy childbirth appeared incorrupt: God came forth from thy womb, and appeared in the flesh upon the earth, and dwelt with men. Therefore, O Birthgiver of God, we all magnify thee!
 
 *Troparion:*

@@ -1,7 +1,7 @@
 === LEAF p51 ===
 *Theotokion:* Thou art known as the Mother of the holy mysteries,[^60] as the only one who gave birth to the immutable God, O undefiled Virgin, unwedded Mother; unto all the faithful Thou hast poured forth incorruption through this Thy divine childbearing: [Blessed art Thou, O God of our fathers]!
 
-*Another Canon to the Cross. Ode 7, Heirmos:* When the golden image on the plain of Dura was worshipped,[^60] the Three Children despised the godless decree; cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers!
+*Another Canon to the Cross. Ode 7, Irmos:* When the golden image on the plain of Dura was worshipped,[^60] the Three Children despised the godless decree; cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers!
 
 *Troparion:* When Thou wast nailed to the tree of the Cross, from Thy most pure side Thou didst pour forth life-giving blood, and Hades then was slain; and they that were put to death cried aloud: Blessed art Thou, O God of our fathers!
 
@@ -9,7 +9,7 @@
 
 *Troparion to the Trinity:* Undivided in three Persons, known by the faithful as One in essence: O Father, Word, timeless Son, and Most Holy Spirit: Blessed art Thou, O God of our fathers!
 
-*Another Canon to the Theotokos. Ode 7, Heirmos: The same as to the Cross.*
+*Another Canon to the Theotokos. Ode 7, Irmos: The same as to the Cross.*
 
 *Troparion:* Jacob indeed beheld Thee as in a nocturnal vision of riddles; but from Thee He was truly manifested in the flesh with radiant brightness unto them that sing: O transcendent God of our fathers, blessed art Thou!
 
@@ -17,7 +17,7 @@
 
 *Troparion:* Driving away the abominable ignorance of the Gentiles, and with unhesitating faith crying out unto the thrice-hymned Trinity: O transcendent God of our fathers, blessed art Thou!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 === LEAF p52 ===
 The furnace of fire once in Babylon divided its operation by the divine decree,[^61] consuming the Chaldeans, but cooling the faithful, who sang: Bless the Lord, all ye works of the Lord; hymn and exalt Him above all forever!
@@ -28,7 +28,7 @@ The furnace of fire once in Babylon divided its operation by the divine decree,[
 
 *Theotokion:* Having conceived without seed and ineffably given birth unto Him Who is inseparable from the Father, Who dwelt godworthily in thy womb, O most pure Birthgiver of God: therefore we praise thee as salvation unto us all.
 
-*Another Canon to the Cross. Ode 8, Heirmos: In the light-bearing furnace...*
+*Another Canon to the Cross. Ode 8, Irmos: In the light-bearing furnace...*
 
 *Troparion:* Thou didst descend into Hades by Thy power, O Savior, and seizing the plunder of the all-destroying beast, Thou didst raise up together all who were awaiting Thee, who shared the likeness of Adam in captivity, ceaselessly crying: Bless the Lord!
 
@@ -39,7 +39,7 @@ The furnace of fire once in Babylon divided its operation by the divine decree,[
 === LEAF p53 ===
 [O Father, Son, and Spirit worshipped by all!]
 
-*Another Canon to the Theotokos. Ode 8, Heirmos: To the same.*
+*Another Canon to the Theotokos. Ode 8, Irmos: To the same.*
 
 *Troparion:* He appeared on earth for the sake of the people, and dwelt with men through ineffable goodness and power; unto Him all we faithful sing, crying: Let all creation hymn Him Who gave it being, and exalt Him above all forever!
 
@@ -47,7 +47,7 @@ The furnace of fire once in Babylon divided its operation by the divine decree,[
 
 *Troparion:* Beyond all word, Him Who was begotten of the Father before the ages, Thou hast ineffably given birth unto Him incarnate for us, O all-hymned Virgin, Whom we hymn: Bless the Lord, all ye works!
 
-*Ode 9. Heirmos:* The Son of the unoriginate Begetter, God and Lord,[^62] incarnate of the Virgin has appeared unto us, to enlighten them that are in darkness, and to gather together them that are scattered; therefore, O all-hymned Birthgiver of God, we magnify Thee.
+*Ode 9. Irmos:* The Son of the unoriginate Begetter, God and Lord,[^62] incarnate of the Virgin has appeared unto us, to enlighten them that are in darkness, and to gather together them that are scattered; therefore, O all-hymned Birthgiver of God, we magnify Thee.
 
 *Troparion:* Planted at the extremity of the ages, O Christ, the thrice-radiant tree of Thy precious Cross, watered with water and divine blood as from a fountain of Thy divine side, has blossomed forth life!
 
@@ -58,7 +58,7 @@ The furnace of fire once in Babylon divided its operation by the divine decree,[
 === LEAF p54 ===
 [and establish Thy servants in eternal rest, O most pure one.]
 
-*Another Canon to the Cross and Resurrection. Ode 9, Heirmos: What is this Thy grandeur...*
+*Another Canon to the Cross and Resurrection. Ode 9, Irmos: What is this Thy grandeur...*
 
 *Troparion:* Thou wast gloriously promised from of old, whereas formerly the wretched one tasted of the figure, yet now the sinner has communion in the renewed life, not being consumed; continually we magnify Thee.
 
@@ -66,7 +66,7 @@ The furnace of fire once in Babylon divided its operation by the divine decree,[
 
 *Theotokion:* O Birthgiver of God, great refuge of Christians: we flee unto thy protection and thy fervent intercession; receive us into the satiety of divine gladness, O pure one, that we the faithful, ceaselessly praising thee, may magnify thee.
 
-*Another Canon to the Theotokos. Ode 9, Heirmos: The same.*
+*Another Canon to the Theotokos. Ode 9, Irmos: The same.*
 
 *Troparion:* A rod of strength was given unto corruptible nature: the Word of God within Thy womb, O pure one; and He raised it up when it had slipped into Hades; therefore, as the Birthgiver of God, we all magnify Thee.
 

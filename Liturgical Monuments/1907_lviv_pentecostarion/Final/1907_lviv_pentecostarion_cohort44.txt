@@ -29,7 +29,7 @@ Thus says the Lord unto the Samaritan woman: If thou hadst known the gift of God
 === LEAF p432 ===
 *On Saturday of the Samaritan Woman, the Four-Ode Canon, whose acrostic is: ᾌδω μέλος τέταρτον, that is: I sing the fourth song.*[^1125]
 
-*Tone 4, Ode 6. Heirmos:*  
+*Tone 4, Ode 6. Irmos:*  
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed through mercy from Thy side.[^1126]
 
 *Troparion [Acrostic letter A]:*  
@@ -45,7 +45,7 @@ When the women came unto the tomb to anoint Thee, the priceless Myrrh, an Angel 
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter M]:*  
 No longer weep, O Virgin Mother of God, for thy Son is risen as God from the tomb on the third day: but rejoice, and entreat Him that our souls may be saved.[^1130]
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 Thou Who didst save Thy children of Abraham in the fire and didst slay the Chaldeans whom justice righteously snared, O all-hymned Lord, the God of our fathers, blessed art Thou![^1131]
 
 *Troparion [Acrostic letter E]:*  
@@ -61,7 +61,7 @@ The Angel, radiant in apparel, cried unto the mourning women: Why do ye seek wit
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter S]:*  
 He Who upholds all creation and the ends of the earth took flesh from thee, O Pure One, and was pleased to die for our sake: Whom beholding risen in glory from the tomb, rejoice thou![^1135]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Daniel, stretching forth his hands, shut the open mouths of the lions in the pit; and the young men, lovers of piety, girt with virtue, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord![^1136]
 
 === LEAF p433 ===
@@ -78,7 +78,7 @@ Having bound the tormentor by Thy descent, O Christ, being laid in the tomb Thou
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter A]:*  
 Desiring to loose the misfortune of Adam fallen in Eden, O Almighty Lord, Thou didst become incarnate of thee, O All-immaculate One, and wast crucified and buried, and didst rise, saving us who hymn thee with love, O Mary Bride of God.[^1140]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Eve indeed, through the disease of disobedience, brought in the curse: but thou, O Virgin Theotokos, through the blossoming of thy pregnancy, didst blossom forth blessing unto the world: therefore do we all magnify thee.[^1141]
 
 *Troparion [Acrostic letter R]:*  
@@ -276,10 +276,10 @@ Arise, O Lord my God, let Thy hand be lifted up, for Thou reignest unto the ages
 *Gospel from John, the Eighth Matins Gospel: Mary stood at the tomb...*[^1203]  
 *Then: Having beheld the Resurrection of Christ... thrice, and Psalm 50.*[^1204]
 
-*Canon of Pascha, with the Heirmoi and with the Theotokia, to 8; and of the Blind Man to 6.*[^1205]
+*Canon of Pascha, with the Irmoi and with the Theotokia, to 8; and of the Blind Man to 6.*[^1205]
 
 *Canon of the Blind Man, Tone 5.*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 The land whereon the sun never shone nor saw at any time, the deep which the bare breadth of heaven never saw, Israel passed dry-shod, O Lord; and Thou didst bring him into the mountain of Thy holiness, as he praised and sang a song of victory.[^1206]
 
 *Troparion:*  

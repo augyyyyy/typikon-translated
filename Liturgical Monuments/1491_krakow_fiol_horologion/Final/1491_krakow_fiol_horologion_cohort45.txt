@@ -52,7 +52,7 @@ When the bodiless angel perceived the mystic command, he came with haste unto th
 *Troparion of Lazarus Saturday [Tone 1]:*
 Giving assurance of the universal resurrection before Thy Passion, Thou didst raise Lazarus from the dead, O Christ God. Therefore, we also, like the children, bearing the emblems of victory, cry out unto Thee, the Vanquisher of death: Hosanna in the highest! Blessed is He that comes in the name of the Lord!
 
-*After the 2 Kathismata: after "Blessed are the undefiled" [Ps. 118; Kathisma 17], the Resurrectional Troparia [Evlogetaria]: "The angelic council was amazed..."; and we recite "Having beheld the Resurrection of Christ"; Psalm 50. Canon, Tone 1: "Let us sing a song of victory...", with the heirmoi on 8; and another, Tone 8, without heirmoi on 6. After Ode 3, Sessional hymn of the feast. After Ode 6, Kontakion, Tone 2:*
+*After the 2 Kathismata: after "Blessed are the undefiled" [Ps. 118; Kathisma 17], the Resurrectional Troparia [Evlogetaria]: "The angelic council was amazed..."; and we recite "Having beheld the Resurrection of Christ"; Psalm 50. Canon, Tone 1: "Let us sing a song of victory...", with the irmoi on 8; and another, Tone 8, without irmoi on 6. After Ode 3, Sessional hymn of the feast. After Ode 6, Kontakion, Tone 2:*
 
 *Kontakion of Lazarus Saturday [Tone 2]:*
 Christ, the joy of all, the truth, the light, the life, and the resurrection of the world, hath appeared in His lovingkindness unto those on earth, and hath become the image of the resurrection, granting unto all divine forgiveness!

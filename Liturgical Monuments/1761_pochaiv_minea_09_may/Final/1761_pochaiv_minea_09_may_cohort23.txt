@@ -32,7 +32,7 @@ Acceptably hast thou attained unto virtue, O martyr, and becamest a pure recepta
 
 *Canon of the Saint, whose acrostic is: "To the martyr Theodosia I sing praise":*[^413]
 
-*Ode 1, Heirmos:* Israel of old, traversing with dryshod feet the Red Sea deep, by Moses' hands stretched out crosswise conquered the power of Amalek in the wilderness.
+*Ode 1, Irmos:* Israel of old, traversing with dryshod feet the Red Sea deep, by Moses' hands stretched out crosswise conquered the power of Amalek in the wilderness.
 
 *Troparion 1:* God became for thee the path of suffering, O Theodosia, He Who willingly ascended the Cross and cast down the tormentor, causing him to be mocked like a bird through thy torments.
 
@@ -42,7 +42,7 @@ Acceptably hast thou attained unto virtue, O martyr, and becamest a pure recepta
 
 *Theotokion:* The serpent craftily deceived me, took me captive, and cast into me the desire to become a god; but having been called back through thee, O most pure one, I am in truth immutably deified.
 
-*Ode 3, Heirmos:* Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, my refuge, and my firm foundation!
+*Ode 3, Irmos:* Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, my refuge, and my firm foundation!
 
 *Troparion 1:* Divine desire showed thee forth as an honored bride, O Theodosia, a martyr of Christ, having loved His Cross.
 
@@ -66,7 +66,7 @@ Let us hymn the heavenly gate and the ark, the all-holy mountain, the bright clo
 
 Beholding the Lamb, the Shepherd and Redeemer upon the Cross, the ewe-lamb wept and cried out, and bitterly lamenting exclaimed: "The world indeed rejoices, receiving redemption through Thee, but my womb burns, beholding Thy crucifixion which Thou endurest in Thy tender mercy, O long-suffering Lord, abyss of mercy and inexhaustible wellspring! Have compassion, and grant remission of transgressions unto those who hymn Thy divine Passion with faith!"
 
-*Ode 4, Heirmos:* Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her station, worthily crying aloud: Glory to Thy power, O Lord!
+*Ode 4, Irmos:* Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her station, worthily crying aloud: Glory to Thy power, O Lord!
 
 *Troparion 1:* The tormentor raged, wishing in his wretchedness to terrify the strength of thy patience with wounds; but thou, O all-lauded one, didst cry aloud: "Glory to my God!"
 
@@ -79,7 +79,7 @@ Beholding the Lamb, the Shepherd and Redeemer upon the Cross, the ewe-lamb wept 
 
 *Theotokion:* Thou didst bear the incarnate Word in a manner befitting God, O pure Virgin, and remainest a virgin; therefore with unceasing voices, with unhesitating faith, we cry unto thee: "Rejoice, O Sovereign Lady!"
 
-*Ode 5, Heirmos:* Thou, my Lord, hast come as a light into the world, a holy light turning those who hymn Thee with faith from the darkness of ignorance.
+*Ode 5, Irmos:* Thou, my Lord, hast come as a light into the world, a holy light turning those who hymn Thee with faith from the darkness of ignorance.
 
 *Troparion 1:* Having loved the poured-out myrrh of Christ,[^415] O maiden, thou didst follow Him with divine wisdom, glorifying Him in hymns.
 
@@ -89,7 +89,7 @@ Beholding the Lamb, the Shepherd and Redeemer upon the Cross, the ewe-lamb wept 
 
 *Theotokion:* Who can tell thy mystery, O all-immaculate one? For in thy womb thou didst contain the Creator Whom none can contain.
 
-*Ode 6, Heirmos:* "I will sacrifice unto Thee with a voice of praise, O Lord," the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side.
+*Ode 6, Irmos:* "I will sacrifice unto Thee with a voice of praise, O Lord," the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side.
 
 *Troparion 1:* With zeal the martyr Theodosia accepted death for Thy sake, not fearing the threats of the tormentors, conforming herself unto Thy voluntary Passion, O Christ.
 
@@ -101,7 +101,7 @@ Beholding the Lamb, the Shepherd and Redeemer upon the Cross, the ewe-lamb wept 
 
 By labors hast thou attained unto the painless life, and with thy blood, O martyr, thou didst choke Copronymus, the vile enemy of the Church of Christ, O all-blessed Theodosia; and thou rejoicest with the heavenly hosts, sheltering those who honor thy memory.
 
-*Ode 7, Heirmos:* In the Persian furnace, the children of Abraham, burned rather by the love of piety than by the flame, cried aloud: "Blessed art Thou in the temple of Thy glory, O Lord!"
+*Ode 7, Irmos:* In the Persian furnace, the children of Abraham, burned rather by the love of piety than by the flame, cried aloud: "Blessed art Thou in the temple of Thy glory, O Lord!"
 
 === LEAF p225 === (Fol. 123r)
 
@@ -111,7 +111,7 @@ By labors hast thou attained unto the painless life, and with thy blood, O marty
 
 *Theotokion:* He Who sits upon the throne exceeding high, having found thee, O Virgin, as a God-like throne upon earth, hath rested in thee. Blessed art thou among women, O all-immaculate Sovereign Lady!
 
-*Ode 8, Heirmos:* Daniel, stretching forth his hands, stopped the gaping mouths of the lions in the pit; and the children, lovers of piety, girded with virtue, quenched the power of the fire, crying aloud: "Bless the Lord, all ye works of the Lord!"
+*Ode 8, Irmos:* Daniel, stretching forth his hands, stopped the gaping mouths of the lions in the pit; and the children, lovers of piety, girded with virtue, quenched the power of the fire, crying aloud: "Bless the Lord, all ye works of the Lord!"
 
 *Troparion 1:* Having dissolved the bond of the flesh, O venerable Theodosia, rejoicing thou didst fly unto the light-radiant bridal chamber, holding bridal choir, shining brightly in the crimson blood of martyrdom, and crying aloud: "Bless the Lord, all ye works of the Lord!"
 
@@ -121,7 +121,7 @@ By labors hast thou attained unto the painless life, and with thy blood, O marty
 
 *Theotokion:* Truly having given birth to God, truly wast thou named the most pure Mother of God, bearing truth, a dwelling-place of God according to every manner of childbirth. Therefore we the faithful glorify thee as the Theotokos with divine wisdom, O all-immaculate Sovereign Lady.
 
-*Ode 9, Heirmos:* The cornerstone, Christ, was cut without hands from thee, the unhewn mountain, O Virgin, uniting separated natures. Therefore rejoicing, we magnify thee, O Theotokos.
+*Ode 9, Irmos:* The cornerstone, Christ, was cut without hands from thee, the unhewn mountain, O Virgin, uniting separated natures. Therefore rejoicing, we magnify thee, O Theotokos.
 
 *Troparion 1:* Loosen the bonds of transgressions of those who piously hymn thee, through thy supplications, O divinely wise Theodosia, all-lauded martyr, standing before God the Almighty, O all-honored one.
 
@@ -168,7 +168,7 @@ Standing by the Cross of thy Son and God, and beholding His long-suffering, the 
 
 *Canon of the Venerable Father Isaac, Tone 8.*
 
-*Ode 1, Heirmos:* O Lord, Who didst deliver [Israel] from bondage by Thy sovereign right hand: as Thou didst save him, now save us!
+*Ode 1, Irmos:* O Lord, Who didst deliver [Israel] from bondage by Thy sovereign right hand: as Thou didst save him, now save us!
 
 *Troparion 1:* Coming forth from the desert regions, O venerable one, and scattering the assembly of heresy, O holy one, thou didst establish the faith of Christ.
 
@@ -178,7 +178,7 @@ Standing by the Cross of thy Son and God, and beholding His long-suffering, the 
 
 *Theotokion:* Having conceived the timeless Son in thy womb, born of the Father, O most pure and immaculate Virgin, thou gavest birth to Him as an infant.
 
-*Ode 3, Heirmos:* Establish our minds and hearts, Thou Who by a word didst establish the heavens, that we may hymn and glorify Thee unto the salvation of our souls.
+*Ode 3, Irmos:* Establish our minds and hearts, Thou Who by a word didst establish the heavens, that we may hymn and glorify Thee unto the salvation of our souls.
 
 *Troparion 1:* Thou wast shown forth as a noetic trumpet of the Spirit, O father, summoning all, as if unto battle, to stand against the regiments of the enemy with the help of Christ the Son.
 
@@ -204,7 +204,7 @@ As thou art the all-immaculate bride of the Creator, as thou art the unwedded Mo
 
 Beholding the Lamb, the Shepherd and Redeemer upon the Cross, the ewe-lamb wept and cried out, and bitterly lamenting exclaimed: "The world indeed rejoices, receiving redemption through Thee, but my womb burns, beholding Thy crucifixion which Thou endurest in Thy tender mercy, O long-suffering Lord, abyss of mercy and inexhaustible wellspring! Have compassion, and grant remission of transgressions unto those who hymn Thy divine Passion with faith!"
 
-*Ode 4, Heirmos:* I heard the report of Thy power, and my heart rejoiced in the Lord.
+*Ode 4, Irmos:* I heard the report of Thy power, and my heart rejoiced in the Lord.
 
 *Troparion 1:* Thou didst show forth an angel-like life upon earth, holding choir with the heavenly powers.
 
@@ -214,7 +214,7 @@ Beholding the Lamb, the Shepherd and Redeemer upon the Cross, the ewe-lamb wept 
 
 *Theotokion:* O Sovereign Lady, now as ever, by thy prayers deliver thy servants from lawless enemies.
 
-*Ode 5, Heirmos:* Thou Who from the night of ignorance didst enlighten the ends of the earth with divine knowledge, enlighten me with the dawn of Thy love for mankind, O Lord!
+*Ode 5, Irmos:* Thou Who from the night of ignorance didst enlighten the ends of the earth with divine knowledge, enlighten me with the dawn of Thy love for mankind, O Lord!
 
 *Troparion 1:* From the desert in truth thou didst shine forth like a bright star, and by thy teachings thou didst drive away the heretical night.
 
@@ -228,7 +228,7 @@ Beholding the Lamb, the Shepherd and Redeemer upon the Cross, the ewe-lamb wept 
 
 *Theotokion:* Having been shown forth as more honorable than the Cherubim, O all-hymned Virgin, pray unto thy Son to save the souls of those who hymn thee.
 
-*Ode 6, Heirmos:* Grant me a radiant robe, Thou Who clothest Thyself with light as with a garment, O plenteous in mercy, Christ our God!
+*Ode 6, Irmos:* Grant me a radiant robe, Thou Who clothest Thyself with light as with a garment, O plenteous in mercy, Christ our God!
 
 *Troparion 1:* By the foreknowledge of the Spirit thou didst foretell an abominable death unto Valens,[^420] O wise one, and wast shown forth in truth as a glorious prophet.
 
@@ -242,7 +242,7 @@ Beholding the Lamb, the Shepherd and Redeemer upon the Cross, the ewe-lamb wept 
 
 As a faithful servant of God, kindled with zeal for the Church of Christ, seizing the reins of Valens, thou didst prophetically foretell unto him a ruinous death for locking up the churches, O venerable one; therefore pray ever for us who honor thee, O venerable Isaac!
 
-*Ode 7, Heirmos:* Thou Who in the beginning didst establish the earth, and by a word didst establish the heavens: Blessed art Thou unto the ages, O Lord God of our fathers!
+*Ode 7, Irmos:* Thou Who in the beginning didst establish the earth, and by a word didst establish the heavens: Blessed art Thou unto the ages, O Lord God of our fathers!
 
 *Troparion 1:* Thou Who gavest unto Thy venerable servant a word of rebuke against the malice of the tormentor: Blessed art Thou unto the ages, O Lord God of our fathers!
 
@@ -252,7 +252,7 @@ As a faithful servant of God, kindled with zeal for the Church of Christ, seizin
 
 *Theotokion:* Thou Who didst take up Thine abode in the Virgin's womb, fashioning anew Adam therein: Blessed art Thou unto the ages, O Lord God of our fathers!
 
-*Ode 8, Heirmos:* The unoriginate King of glory, before Whom the heavenly hosts tremble: praise Him, ye priests; and exalt Him supremely, ye people, unto all ages!
+*Ode 8, Irmos:* The unoriginate King of glory, before Whom the heavenly hosts tremble: praise Him, ye priests; and exalt Him supremely, ye people, unto all ages!
 
 *Troparion 1:* Him Who showed forth Isaac as a champion of the Orthodox faith: all ye priests, praise Him; and ye people, exalt Him supremely unto all ages!
 
@@ -264,7 +264,7 @@ As a faithful servant of God, kindled with zeal for the Church of Christ, seizin
 
 *Theotokion:* The Stone of life was cut without human hands from thee, O all-holy pure one, as it is written: God, Who was well-pleased to take up His abode in thee.
 
-*Ode 9, Heirmos:* Thee, the Theotokos and Mother of Light, do we magnify in hymns.
+*Ode 9, Irmos:* Thee, the Theotokos and Mother of Light, do we magnify in hymns.
 
 *Troparion 1:* With sovereign might, by the strength of the divine Spirit, thou didst crush the hosts of demons.
 

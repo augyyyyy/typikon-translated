@@ -71,7 +71,7 @@ The wilderness-loving turtledove, the sacred Baptist, who preached repentance an
 O thou who alone didst bear the Creator of all, who alone didst adorn mankind by thy childbearing, O most pure one: deliver me from the snares of deceitful Beliar; set me upon the rock of the desires of Christ, earnestly imploring Him Whom thou didst incarnate.
 
 *Both Canons of the Octoechos without the hymns to the martyrs, and that of the saint on 6, the composition of John of Damascus, Tone 6.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Traversing the deep as on dry land with footsteps, and beholding Pharaoh the pursuer drowning, Israel cried aloud: "Unto God let us sing a song of victory!"*[^2089]
 
 *Troparion:*
@@ -91,7 +91,7 @@ Beholding the Master, Who was carried in thy womb, carried in His mother's womb,
 
 *Katavasia: I shall open my mouth...*[^2090]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession.*[^2091]
 
 *Troparion:*
@@ -112,7 +112,7 @@ While the sacred Zechariah was censing in the temple, Gabriel appeared from heav
 *Glory... Both now..., Theotokion:*
 O pure, all-immaculate, and unwedded one, who alone in time didst bear the ageless Son and Word of God: with the holy and honorable apostles, martyrs, prophets, and venerable ones, entreat Him to grant us cleansing and great mercy.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Christ is my power, God and Lord, the honorable Church divinely sings, crying aloud from a pure mind, keeping festival in the Lord.*[^2093]
 
 === LEAF p295 ===
@@ -129,7 +129,7 @@ With the axe of thy prayer, O Forerunner, cut down the thorns of my passions, an
 *Theotokion:*
 The womb of the Virgin bore Thee Who bearest all things, when the Baptist, carried in the womb, bowed down unto Thee, O Christ, and leapt with joy.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *With Thy divine light, O Good One, illumine, I pray Thee, with love the souls of those who rise early unto Thee, that they may know Thee, O Word of God, the true God, Who callest them from the darkness of sin.*[^2094]
 
 *Troparion:*
@@ -144,7 +144,7 @@ As he was going into the sanctuary and offering the legal services unto the Crea
 *Theotokion:*
 "Blessed art thou among women, O thou who hast been gladdened by God!" Elizabeth manifestly cried unto thee when she recognized thee as giving birth without a man, who alone didst remain incorrupt after childbirth.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Beholding the sea of life surging with the tempest of temptations, and fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Greatly-Merciful One!*[^2095]
 
 *Troparion:*
@@ -169,7 +169,7 @@ The great Zechariah rejoices brightly with his all-glorious spouse Elizabeth, wo
 *Ikos:*
 Let us unfold the holy Gospel which Luke, the sacred and marvelous, wrote for us, and let us behold the bright and honorable conception of the Forerunner; for he says: When the elder and righteous Zechariah entered into the Holy of Holies to offer incense during the time of his division, Gabriel appeared unto him, bringing good tidings and saying: "O leader of the priests, in thine old age thou shalt have a son, a prophet and Forerunner, a voice and preacher, an ever-luminous lamp, and an initiate of grace."[^2097]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The angel made the furnace shed dew for the venerable youths, while the command of God, consuming the Chaldeans, persuaded the tyrant to cry: Blessed art Thou, O God of our fathers!*[^2098]
 
 *Troparion:*
@@ -184,7 +184,7 @@ Tremblingly making clear his leapings like words, O Christ, the great Forerunner
 *Theotokion:*
 Elizabeth, being the moon carrying within the star of the divine Forerunner, bowed down unto the bright cloud, Mary, who was bearing Christ the Sun, Who took flesh from her for our salvation.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *From the flame Thou didst pour forth dew for the venerable ones, and with water Thou didst consume the sacrifice of the righteous man;*[^2100]
 
 
@@ -204,7 +204,7 @@ As Thou didst loose of old the bonds of the barren woman, so loose the petrifica
 *Theotokion:*
 When Elizabeth saw thee bearing child within thy womb, O Maiden, she rejoiced divinely, the infant having leapt within her, as having recognized his Master.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *It is not possible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the Word Incarnate appeared unto men, Whom magnifying with the heavenly hosts, we call thee blessed.*[^2101]
 
 *Troparion:*
@@ -299,7 +299,7 @@ Instructed by the words of Paul, O Thekla bride of God, and strengthened in the 
 
 *At Matins, both Canons of the Octoechos, without the hymns to the martyrs, and the Canon of the saint on 6, whose acrostic is: "The Protomartyr is divinely glorified." The composition of John the Monk, Tone 8.*[^2115]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Let us sing unto the Lord, Who led His people through the Red Sea, for He alone has been gloriously glorified.*[^2116]
 
 *Troparion:*

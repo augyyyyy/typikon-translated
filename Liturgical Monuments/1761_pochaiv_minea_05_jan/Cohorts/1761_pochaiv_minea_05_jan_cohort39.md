@@ -7,7 +7,7 @@ Entreat the Benefactor to be merciful and compassionate unto us, O all-wealthy f
 *Theotokion:*  
 Thou didst give birth unto the only-begotten Son and God the Word, Who ineffably shone forth before the ages from the unoriginate Father, and became the Firstborn of creation; therefore, O Mother of God, all we nations glorify thee.[^2697]  
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 The Son of the unoriginate Begetter, God and Lord, incarnate of the Virgin, hath appeared unto us, to enlighten those in darkness and to gather together the dispersed; therefore the all-hymned Birthgiver of God do we magnify.[^2698]  
 
 *Troparion:*  
@@ -123,9 +123,9 @@ We give thanks unto thee at all times, O Mother of God, and we magnify thee, O a
 *After Psalm 50, Sticheron, Tone 6:*  
 Thou hast appeared as a golden-voiced trumpet, O golden-speaking Chrysostom, making the hearts of the faithful golden by thy gold-wrought teachings; for prophetically the utterance of thy righteous deeds went forth, O venerable father, and enlightened all the ends of the world.[^2746]  
 
-*Canon of the Most Holy Theotokos, with the Heirmos on 6; and of the Saint on 8.*[^2747]  
+*Canon of the Most Holy Theotokos, with the Irmos on 6; and of the Saint on 8.*[^2747]  
 *Canon of the Theotokos, whose acrostic is: "Rejoice, dwelling-place of joy, resolution of sorrow. A work of John." Tone 8.*[^2748]  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 He that pursued with chariots, Pharaoh, was drowned of old by the wonderworking rod of Moses, when striking in the form of a cross and dividing the sea, but it saved fleeing Israel, the pedestrian, as he sang a song unto God.[^2749]  
 
 *Troparion:*  
@@ -143,7 +143,7 @@ Most acceptable unto the spiritual hosts, rejoice, O Bride of God; rejoice, thou
 Rejoice, O undefiled one, who didst bud forth the Rod from the root of Jesse; rejoice, thou who mystically and profoundly didst foreshadow of old the budding of the rod of Aaron; for even as that rod brought forth almonds, so didst thou blossom forth Christ.[^2753]  
 
 *Canon of the Saint, whose acrostic is: "I sing thee, golden divine lute. A work of Joseph." Tone 6.*[^2754]  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 The Red Sea was cut asunder by the rod, and the wave-nourished deep was dried up, becoming passable at once unto the unarmed, and a grave unto the fully-armed; and a God-adorned hymn was sung: Christ our God hath been gloriously glorified.[^2755]  
 
 *Troparion:*  
@@ -162,7 +162,7 @@ With thine all-golden words thou didst gild the thoughts of the faithful, O gold
 Thou hast appeared holier than the Cherubim, having given birth unto the most holy God; Whom entreat as the Creator of all, O pure one, to sanctify all who bless thee with holy voices, O boast of the fathers and help of men.[^2760]  
 
 *Another Canon of the Saint, whose acrostic is: "Unto the golden-tongued a third song I sing." Tone 4.*[^2761]  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 He Who of old by divine nod gathered the waters into one gathering, and divided the sea for the people of Israel,  
 
 === LEAF p390 ===
@@ -183,7 +183,7 @@ Being divine in essence, thou didst proclaim the Word to be of one hypostasis, e
 *Katavasia:*  
 *The sun of old visited a land of the deep:*[^2767]  
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 O Lord, Creator of the vault of heaven and Builder of the Church, do Thou establish me in Thy love, O summit of desires, firm support of the faithful, Who alone art the Lover of mankind.[^2768]  
 
 *Troparion:*  
@@ -198,5 +198,5 @@ Rejoice, bush unburned; rejoice, chariot of the light; rejoice, cloud of the sun
 *Troparion:*  
 O unwedded Mother, rejoice, pure Mother of God; rejoice, unplowed and uncultivated field, that didst cultivate the Cultivator of all; rejoice, earth that didst cause Truth to shine forth.[^2772]  
 
-*Another [Heirmos]:*  
+*Another [Irmos]:*  
 Being the Lord of all and God the Creator, the Passionless One, having impoverished Himself, united the created [nature] unto Himself, and being Himself the Passover for those for whom He was about to die, He sacrificed Himself beforehand...[^2773]  

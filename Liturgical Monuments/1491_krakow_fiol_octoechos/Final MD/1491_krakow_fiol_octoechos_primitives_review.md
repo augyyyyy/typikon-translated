@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **For Pastoral and Liturgical Review by Father Paul**
-> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1491 Krakow Octoechos of Schweipolt Fiol (`4` recurring Psalm *Stichoi*, `26` distinct *Podoben* / *Automelon* models invoked `43` times across Tones 1–8, and `61` attested Canon *Heirmoi* across Tones 1–8).
+> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1491 Krakow Octoechos of Schweipolt Fiol (`4` recurring Psalm *Stichoi*, `26` distinct *Podoben* / *Automelon* models invoked `43` times across Tones 1–8, and `61` attested Canon *Irmoi* across Tones 1–8).
 > Any revision made to a canonical English rendering in `data/liturgical_primitives_registry.json` will automatically propagate across every service in the codex via a single re-compile.
 
 ---
@@ -55,13 +55,13 @@
 
 ---
 
-## 3. Sunday Canon Heirmoi (Attested 8-Tone Cycle: Tones 1–8, Odes 1, 3–9)
+## 3. Sunday Canon Irmoi (Attested 8-Tone Cycle: Tones 1–8, Odes 1, 3–9)
 
-### Tone 1 Canon Heirmoi
+### Tone 1 Canon Irmoi
 
 | Ode | Locus | 1491 Church Slavonic Incipit | 1491 Krakow Octoechos of Schweipolt Fiol Translation |
 | :---: | :---: | :--- | :--- |
-| Ode 1 | `p17 (p17)` | *Б̃: Радꙋисѧ бл̃гтни источниче · радꙋисѧ лѣствице и двери нб̃снаа · радꙋисѧ* | *Theotokion:* Rejoice, O fountain of grace! Rejoice, O ladder and heavenly gate! Rejoice, O lampstand and golden urn, and mountain uncut, who didst bear Christ, the Giver of life, unto the world! *Another Canon, of the Cross and Resurrection. Heirmos: Christ is born, give ye glory...* *Troparion 1:* Christ is made visible, being incarnate; Christ is exalted, humbling Himself; Christ makes me passionless, suffering in the flesh as the Giver of life according to nature; therefore let us sing a hymn of praise, for He is glorified! |
+| Ode 1 | `p17 (p17)` | *Б̃: Радꙋисѧ бл̃гтни источниче · радꙋисѧ лѣствице и двери нб̃снаа · радꙋисѧ* | *Theotokion:* Rejoice, O fountain of grace! Rejoice, O ladder and heavenly gate! Rejoice, O lampstand and golden urn, and mountain uncut, who didst bear Christ, the Giver of life, unto the world! *Another Canon, of the Cross and Resurrection. Irmos: Christ is born, give ye glory...* *Troparion 1:* Christ is made visible, being incarnate; Christ is exalted, humbling Himself; Christ makes me passionless, suffering in the flesh as the Giver of life according to nature; therefore let us sing a hymn of praise, for He is glorified! |
 | Ode 3 | `p7 (p7)` | *Ты древле ꙗвѣ· авраамоу ꙗко ѡ̃вне сѧ трнесъставень· единѣ съставны естество* | Thou Who alone knowest...* *Troparion 1:* Of old Thou didst manifestly appear unto Abraham as three Hypostases in one hypostatic essence of the Godhead, prefiguring the truest theology, and the only-begotten Son is faithfully hymned in the Trinity of Father, Son, and Holy Spirit. |
 | Ode 4 | `p8 (p8)` | *Въсїаи ми б̃гоначалныи трисличныи свѣтъ ѡнисипали· твои бл̃гтныи лучь· серд* | Habakkuk discerning the mountain overshadowed by grace...* *Troparion 1:* Shine upon me, O divine thrice-radiant Light, Thy gracious beam, and with the beauty of the eyes of the heart purify the mind, and fill me with that divine brightness which is beyond understanding, by Thy light-bestowing and radiant grace! |
 | Ode 5 | `p9 (p9)` | *И преже аг̃глы посрѣдѣ твари оутвръди не престопныи ми твоея доброты лоуча* | Illumine with the radiant dawn...* *Troparion 1:* Before all, Thou didst establish the angels in the midst of creation; by the inaccessible rays of Thy beauty and by Thy many-lighted beams, illumine those who right-believingly hymn Thee, O Trinity of single dominion! |
@@ -70,11 +70,11 @@
 | Ode 8 | `p11 (p11)` | *Малие бл̃годѣтныи ги · всѣ трне составне вседержителю · нб̃са простерль еси* | A marvelous wonder...*[^10] *Troparion 1:* O Lord abundant in grace, all-tri-hypostatic Almighty Ruler, Who hast stretched out the heavens like a skin, and didst fashion the earth and the deep by Thy potent majesty: likewise strengthen us also in love and faith, O Lover of mankind, that we may hymn Thee unto the ages! |
 | Ode 9 | `p12 (p12)` | *Сп̃си тварь свою · чювественныꙗ и ѡумныꙗ рабы своя · кѣсовьскаго нападаніа* | The type of thy pure childbearing...* *Troparion 1:* Save Thy creation, both visible and spiritual servants of Thine, from demonic assault and malice; teach [us] to honor the consubstantial Trinity, and preserve Thine own flock ever unharmed! |
 
-### Tone 2 Canon Heirmoi
+### Tone 2 Canon Irmoi
 
 | Ode | Locus | 1491 Church Slavonic Incipit | 1491 Krakow Octoechos of Schweipolt Fiol Translation |
 | :---: | :---: | :--- | :--- |
-| Ode 1 | `p45 (p45)` | *Невещестъвныꙗ древле лѣствица · и страньно ѡла дѣкшїн поутъ морю · твое ска* | *Theotokion:* Who can worthily recount of thee the conception beyond word? For thou didst bear God in the flesh, O most pure one, Who appeared for our salvation! *Another Canon to the Most Holy Theotokos. Heirmos the same:*[^54] *Troparion 1:* The immaterial ladder of old, and the path strangely made dry through the sea, foreshadowed thy childbearing, O pure Lady, which we sing: for He is glorified! |
+| Ode 1 | `p45 (p45)` | *Невещестъвныꙗ древле лѣствица · и страньно ѡла дѣкшїн поутъ морю · твое ска* | *Theotokion:* Who can worthily recount of thee the conception beyond word? For thou didst bear God in the flesh, O most pure one, Who appeared for our salvation! *Another Canon to the Most Holy Theotokos. Irmos the same:*[^54] *Troparion 1:* The immaterial ladder of old, and the path strangely made dry through the sea, foreshadowed thy childbearing, O pure Lady, which we sing: for He is glorified! |
 | Ode 3 | `p37 (p37)` | *Едино е̃сщество въ тре̃свонетѣ б̃е славимь · не раꙁдѣлнѣи троицѣ покланѣем* | The desert hath blossomed as a lily...*[^40] *Troparion 1:* We glorify the one essence in the thrice-holy God; we worship the undivided Trinity: the Father, and the Son, and the Holy Spirit, that It may uphold and preserve the Christian race without stumbling! |
 | Ode 4 | `p38 (p38)` | *Съвръшенъ ѡ̃ съвръшенаго · б҃ъ ѡ̃ б҃а рожденъ а не сътворенъ · ни по лѣтнои* | I hear Thee by report, O Lord...*[^42] *Troparion 1:* Perfect from Perfect, God begotten of God and not made, not in time, and born before the ages; He was pleased to become flesh, partook of incorruption, and rose on the third day! |
 | Ode 5 | `p39 (p39)` | *Цр҃тво едино и господьство, въ трехь е̃събьствѣхь · не раꙁдѣлно прославимь,* | Enlighten...*[^43] *Troparion 1:* One kingdom and dominion in three hypostases let us glorify without division; for the Father unoriginately begat the Only-begotten Son, co-eternal and consubstantial, Whom, having risen from the dead, let us glorify! |
@@ -83,7 +83,7 @@
 | Ode 8 | `p41 (p41)` | *Т р̃іе̃сътнаꙗ и неесъꙁданнаꙗ, творителнаа вѣдн · ѡц̃е и сн̃е и д̃ше ст̃ыи ·* | The fiery furnace once...*[^47] *Troparion 1:* Knowing the uncreated and creative Trinity in three hypostases: O Father, Son, and Holy Spirit, by Whom all creation subsists, preserved by the word of God; therefore renew the first-formed [Adam] by Thy Resurrection! |
 | Ode 9 | `p42 (p42)` | *Въсѣми владѧщили · и въсѧ съдръжѧщаꙗ · тр̃це прѣсвѣтлаꙗ, просвѣти молитвами* | The God Who is a luminary before the sun...* *Troparion 1:* Ruling over all and holding all things together, O most radiant Trinity, through prayers enlighten my darkened soul; O Word Who art unoriginate, absolve my transgressions, that glorifying Thy holy Resurrection, we may magnify Thee! |
 
-### Tone 3 Canon Heirmoi
+### Tone 3 Canon Irmoi
 
 | Ode | Locus | 1491 Church Slavonic Incipit | 1491 Krakow Octoechos of Schweipolt Fiol Translation |
 | :---: | :---: | :--- | :--- |
@@ -96,7 +96,7 @@
 | Ode 8 | `p66 (p66)` | *Ѡ̃ беꙁначала на ѡ̃ц̃а · ꙗко ѡ̃ корене слово и́ д̃хъ · съ беꙁначална сѫщи ·* | Incomparably...* *Troparion:* From the unoriginate Father as from a root, the Word and the Spirit, being co-unoriginate, having appeared as the sproutings of the supersubstantial divine Origin, reveal the Trinity: one glory and power, which we hymn and glorify unto all ages. |
 | Ode 9 | `p79 (p79)` | *пѣ́ · ѳ̃ · і́р̃мь · Новое чюдо б̃голѣпьно · дѣвичьскоую оу́бѡ дверь ꙁатворе* | A new and God-befitting wonder: through the shut virginal gate manifestly enters the Lord, bare at His entrance, yet flesh-bearing and God in His going forth; and the gate remains shut: her unceasingly as Mother of God do we magnify! |
 
-### Tone 4 Canon Heirmoi
+### Tone 4 Canon Irmoi
 
 | Ode | Locus | 1491 Church Slavonic Incipit | 1491 Krakow Octoechos of Schweipolt Fiol Translation |
 | :---: | :---: | :--- | :--- |
@@ -108,7 +108,7 @@
 | Ode 8 | `p94 (p94)` | *Тр̃ице нераꙁдѣлнаа и́ единице неслѣенаа · ѡ́ раꙁли чныи мѧ стр̃тен · и́ ѡ́м* | The Children...* *Troparion:* O Light, single in principle and three-radiant, Unoriginate Essence, Incomprehensible Beauty: dwell within us, and show us forth as light-bearing temples of Thy Godhead, who cry: Bless the Lord, all ye works! |
 | Ode 9 | `p95 (p95)` | *Въꙁвыси нашь ѡ́у́мы и́ помы шленіе к текѣ вышнему · просвѣти ꙁарѧми прѣ чис* | Let every earthborn mortal...* *Troparion:* Now do I lift up my heart and mind, and the vows of soul and body, unto Thee, my Creator and Deliverer, O only Unoriginate and Three-Radiant One: give ear and save me, Thy servant, from all temptations and afflictions! |
 
-### Tone 5 Canon Heirmoi
+### Tone 5 Canon Irmoi
 
 | Ode | Locus | 1491 Church Slavonic Incipit | 1491 Krakow Octoechos of Schweipolt Fiol Translation |
 | :---: | :---: | :--- | :--- |
@@ -121,11 +121,11 @@
 | Ode 8 | `p120 (p120)` | *п̃ѣ и̃ і́рм̃о · тебе вседѣ · Да є̃диного ѡ́ткрыеши дре вле м̃въ г̃ьства · т* | Thee, Creator of all... (Тебе, Вседѣтелю...):* *Troparion:* That Thou mightest reveal of old the mystery of the one Lordship, O my God, the Trinity of Persons appeared in human likeness unto Abraham, who sang of Thy dominion unto ages! |
 | Ode 9 | `p121 (p121)` | *егоже превоꙁносимъ въ вѣкы :~ пѣ̃ ѳ̃ і́р̃мо Исаиа ли кꙋи д̃ва а́кы въ оутро* | Rejoice, O Isaiah: a Virgin hath conceived in the womb... (Исаие, ликуй, Дѣва имѣ во утробѣ...):* *Troparion:* Earthly hymns cannot fittingly hymn Thee, O unoriginate Trinity; but as Thou art good and the Lover of mankind, since we dare by faith, O God-originating and co-enthroned Unity, we offer glory and praise unto Thy dominion! |
 
-### Tone 6 Canon Heirmoi
+### Tone 6 Canon Irmoi
 
 | Ode | Locus | 1491 Church Slavonic Incipit | 1491 Krakow Octoechos of Schweipolt Fiol Translation |
 | :---: | :---: | :--- | :--- |
-| Ode 1 | `p150 (p150)` | *Иже ѥсе рабъ бж҃твенаго. ѡ млъниа х҃а б҃а рожеши стрⷭ҇тен доихъ мьглѫ и грѣ* | *Troparion:* The Expectation of the nations brought forth from thee, even as [the prophets] mystically foresaw with noetic eyes: God Who has delivered us through thy mediation! *Resurrection Canon. Ode 3. Heirmos:* There is none holy like Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established them upon the rock of Thy confession! |
+| Ode 1 | `p150 (p150)` | *Иже ѥсе рабъ бж҃твенаго. ѡ млъниа х҃а б҃а рожеши стрⷭ҇тен доихъ мьглѫ и грѣ* | *Troparion:* The Expectation of the nations brought forth from thee, even as [the prophets] mystically foresaw with noetic eyes: God Who has delivered us through thy mediation! *Resurrection Canon. Ode 3. Irmos:* There is none holy like Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established them upon the rock of Thy confession! |
 | Ode 3 | `p142 (p142)` | *Нѣ́сть ст҃ъ ꙗ҆́коже ты̀, Гдⷭ҇и Бж҃е* | There is none holy like Thee, O Lord my God... |
 | Ode 4 | `p143 (p143)` | *Хрⷭ҇то́съ моѧ̀ си́ла, Бг҃ъ и҆ Гдⷭ҇ь* | Christ is my power... |
 | Ode 5 | `p144 (p144)` | *Бж҃твеннымъ свѣ́то́ ти Бл҃же: ᲂу҆́тренюющихъ тебѣ̀* | By Thy divine light, O Good One... |
@@ -134,7 +134,7 @@
 | Ode 8 | `p145 (p145)` | *И҆з̾пла́мене ст҃ы̑мъ, ро́сꙋ и҆сточи́: и҆ пра́днаго* | From the flame Thou didst pour forth dew for the venerable... |
 | Ode 9 | `p146 (p146)` | *Бг҃а чл҃кѡмъ невозмо́жно ви́дѣти, на́ньже несмѣ́ютъ* | It is not possible for man to see God... |
 
-### Tone 7 Canon Heirmoi
+### Tone 7 Canon Irmoi
 
 | Ode | Locus | 1491 Church Slavonic Incipit | 1491 Krakow Octoechos of Schweipolt Fiol Translation |
 | :---: | :---: | :--- | :--- |
@@ -146,7 +146,7 @@
 | Ode 8 | `p170 (p170)` | *Беꙁначалнаа тр̃це · нераздѣлнаа соуществоль съпрѣстолнаа единствомь , нераз* | Unconsumed by the fire...* *Troparion:* Thou Who upholdest all creation, O Trinity in Unity, ruling over all, Who embracest the whole earth: preserve those whom Thou hast drawn by Thy love, who ever cry: All ye works of the Lord, bless the Lord! |
 | Ode 9 | `p171 (p171)` | *Нетлѣ́нїа неиску́сѡ ро́ждша, и все-* | [^187] To speak with a loud voice and to sing worthily [of Him] Whom in the highest heavens the Seraphim [unceasingly][^188] praise, we of the earth are unable; but nevertheless, as Master of all and Lover of mankind, Thee do we magnify! |
 
-### Tone 8 Canon Heirmoi
+### Tone 8 Canon Irmoi
 
 | Ode | Locus | 1491 Church Slavonic Incipit | 1491 Krakow Octoechos of Schweipolt Fiol Translation |
 | :---: | :---: | :--- | :--- |

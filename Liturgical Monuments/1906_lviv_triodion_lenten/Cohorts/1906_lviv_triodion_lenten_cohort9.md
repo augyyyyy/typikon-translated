@@ -20,18 +20,18 @@ Having acquired thine invincible prayer in grievous afflictions, I am marvelousl
 *Then the reading in the Lausaic History.*[^237] *Psalm 50.*
 *And the usual prayer: "O God, save Thy people:" Then the exclamation.*
 
-*After this we begin: "Let us sing unto the Lord:" in the Tone of the Canon of the Menaion, of the saint of the day.*[^238] *And we sing the verses of the canticles quickly, each choir its own verse, until they reach "They were troubled:" and from that point they begin to maintain the verses to 14. And we sing the Menaion with the Heirmos to 6, singing thus: The first choir sings the verse: "They were troubled:" and sings the Heirmos. The second choir sings the second verse: "The enemy said:" and after it the troparion of the canon. And in order the verses according to the choirs until "Then they hasted:" From the verse "Then they hasted:" we begin the Triodion of Lord Joseph to 8, and at "The Lord reigns:" we sing the other Triodion of Lord Theodore the Studite; and the first choir sings the troparia, and the second choir the second verse and troparion. Then, both choirs having united, they sing with a higher voice: Glory, Trinity Hymn; Now and ever, Theotokion. Then we sing with the highest voice: Glory to Thee, our God, glory to Thee. And we sing the other troparion of Lord Theodore. For the ode contains five troparia. And at the end we sing the Katavasia, the Heirmos of the second canon.*
+*After this we begin: "Let us sing unto the Lord:" in the Tone of the Canon of the Menaion, of the saint of the day.*[^238] *And we sing the verses of the canticles quickly, each choir its own verse, until they reach "They were troubled:" and from that point they begin to maintain the verses to 14. And we sing the Menaion with the Irmos to 6, singing thus: The first choir sings the verse: "They were troubled:" and sings the Irmos. The second choir sings the second verse: "The enemy said:" and after it the troparion of the canon. And in order the verses according to the choirs until "Then they hasted:" From the verse "Then they hasted:" we begin the Triodion of Lord Joseph to 8, and at "The Lord reigns:" we sing the other Triodion of Lord Theodore the Studite; and the first choir sings the troparia, and the second choir the second verse and troparion. Then, both choirs having united, they sing with a higher voice: Glory, Trinity Hymn; Now and ever, Theotokion. Then we sing with the highest voice: Glory to Thee, our God, glory to Thee. And we sing the other troparion of Lord Theodore. For the ode contains five troparia. And at the end we sing the Katavasia, the Irmos of the second canon.*
 *In this manner are sung the eighth and ninth odes. But the third ode we sing thus:*
-*The first choir sings the verse: "The Lord is gone up into the heavens:" and the troparion of the canon of the Menaion. The second choir the verse: "And shall give strength unto our King." And the second troparion of the canon of the Menaion. Then, Glory, and now and ever, with the troparia of the canon. And the first choir sings the Heirmos of the Menaion of the third ode, at the end of the canon.*
+*The first choir sings the verse: "The Lord is gone up into the heavens:" and the troparion of the canon of the Menaion. The second choir the verse: "And shall give strength unto our King." And the second troparion of the canon of the Menaion. Then, Glory, and now and ever, with the troparia of the canon. And the first choir sings the Irmos of the Menaion of the third ode, at the end of the canon.*
 
 === LEAF p82 ===
 *In this manner we sing also the sixth ode. But the fourth, fifth, and seventh odes we sing thus:*
-*First say the Heirmos of the canon of the Menaion; then we sing the final two verses of the canticle to the troparia of the canon; and Glory, and now and ever. But we do not cover the ode with the Heirmos; for the Heirmos is said before the ode. The Heirmoi of the Menaion are sung after the canon only after the third and sixth odes, because for those odes the Heirmos is not sung first. On the other days of the week, except Monday, the first ode is sung in the same way as indicated for the eighth and ninth odes. And in whatever odes there is a Triodion, the Katavasia, the Heirmos of the Triodion, is sung at the end of the canon, as indicated above.*
+*First say the Irmos of the canon of the Menaion; then we sing the final two verses of the canticle to the troparia of the canon; and Glory, and now and ever. But we do not cover the ode with the Irmos; for the Irmos is said before the ode. The Irmoi of the Menaion are sung after the canon only after the third and sixth odes, because for those odes the Irmos is not sung first. On the other days of the week, except Monday, the first ode is sung in the same way as indicated for the eighth and ninth odes. And in whatever odes there is a Triodion, the Katavasia, the Irmos of the Triodion, is sung at the end of the canon, as indicated above.*
 
 *Be it known that the Octoechos is not sung throughout the entire Holy Forty Days, except on Sunday.*[^239] *Only the Menaion and the Triodion are sung; and in whatever odes there is no Triodion, only the Menaion is sung. After the third ode the Priest says the Little Litany. Then the Sessional Hymn of the saint, Glory, and now and ever, Theotokion; and reading in the Lausaic History. After the sixth ode the Little Litany. Then the Sessional Hymn, Martyrikon; but if the saint has a kontakion, say it here; but say the Martyrikon after the first kathisma with the sessional hymns, with the refrain: "God is marvelous in His saints:" And reading in the Synaxarion.*
 
 *Canon and Triodion of Lord Joseph. Ode 1.*[^240]
-*Tone 2. Heirmos: Come, ye peoples:*
+*Tone 2. Irmos: Come, ye peoples:*
 *Here the first canticle is versified.*
 *Troparion:*
 How shall I now weep for the falling away of my soul? What beginning of my salvation shall I make, who have lived prodigally? O Compassionate One, by the judgments that Thou knowest, save me.
@@ -48,7 +48,7 @@ I alone have enslaved myself to sin; I alone have opened the doors to passions, 
 *Theotokion:*
 Having given birth to the Fountain of dispassion, O Maiden, heal me who am wounded with passions, and snatch me from eternal fire, O only God-graced One.
 
-*Another Triodion of Lord Theodore, the same Tone and Heirmos:*
+*Another Triodion of Lord Theodore, the same Tone and Irmos:*
 *Troparion:*
 Come, ye peoples, today let us receive the gift of fasting, as a God-given time of repentance; therein let us appease the Savior.
 
@@ -72,11 +72,11 @@ A fiery chariot received the marvelous Elijah, who was armed by fasting, and sho
 Through food Adam fell, and his intemperance cast him out from Paradise; but do Thou, O Lord, Who hast accepted fasting, show us who are worthy of repentance, O Lover of mankind.
 
 *Katavasia:*
-*Heirmos: Come, ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He led forth from the bondage of Egypt, for He is glorified.*
+*Irmos: Come, ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He led forth from the bondage of Egypt, for He is glorified.*
 
 *After the sixth ode, the Martyrikon of the Tone.*
 
-*Ode 8. Heirmos: Into the fiery furnace:*[^241]
+*Ode 8. Irmos: Into the fiery furnace:*[^241]
 *Troparion:*
 Consumingly burned by pleasures and darkened in the eyes of my soul, renew me with the fire of Thy fear, O Christ, and illumine me with the light of salvation, that I may glorify Thee unto all ages.
 
@@ -89,7 +89,7 @@ Blinded in soul and weighed down with the drunkenness of passions, I gaze not at
 *Theotokion:*
 O Pure One, who by thy fervent prayer hast heavenly elevated our earthly and corruptible nature, make our prayers and supplications to be directed unto thy God and King, and the God of all.
 
-*Another [Triodion]. Heirmos: Of old Who dewed:*[^242]
+*Another [Triodion]. Irmos: Of old Who dewed:*[^242]
 *Troparion:*
 Let us brightly adorn the entrance of the Fast, ye faithful, and let us not mourn; but let us wash our faces with the water of dispassion, blessing and supreme-exalting Christ unto the ages.
 
@@ -109,12 +109,12 @@ The Lord, having fasted the measure of forty days, has now sanctified and cleans
 
 *Verse: We praise, we bless, we worship the Lord.*
 *Katavasia:*
-*Heirmos: Of old Who dewed the Hebrew youths in the flame, and wonderfully consumed the Chaldeans therein, let us sing unto the Lord, saying: Bless and supreme-exalt Him unto the ages.*
+*Irmos: Of old Who dewed the Hebrew youths in the flame, and wonderfully consumed the Chaldeans therein, let us sing unto the Lord, saying: Bless and supreme-exalt Him unto the ages.*
 
 *And the Magnificat is versified.*[^243]
 
 === LEAF p84 ===
-*Ode 9. Heirmos: God the Word from God:*[^244]
+*Ode 9. Irmos: God the Word from God:*[^244]
 *Troparion:*
 Let the day of the Fast be unto thee, O soul, a casting away of sin, and at the same time an inclination and attachment unto God; so that, fleeing from the abyss of malice, thou mayest love only the paths that lead unto that rest.
 
@@ -127,7 +127,7 @@ Having clothed ourselves in the bright garment of the Fast, let us strip off the
 *Theotokion:*
 O All-Pure Sovereign Lady, who didst give birth to the Healer Christ: heal my passionate soul, weakened by all the assaults of malicious demons, the deliverance of us who know thee as the Maiden, the Inviolable Virgin.
 
-*Another [Triodion]. Heirmos: Her who supernaturally:*[^245]
+*Another [Triodion]. Irmos: Her who supernaturally:*[^245]
 *Troparion:*
 Now has arrived the season of the holy fasts; let us begin it in good conduct; for it says that we must not fast in judgments and strifes.
 
@@ -145,7 +145,7 @@ O Pure Maiden, thou givest birth to a Child, and as a Virgin thou dost suckle wi
 One day, it says, is the life of all mortals on earth; for those who labor out of love there are forty days of the Fast, which let us complete brightly.
 
 *Katavasia:*
-*Heirmos: Her who supernaturally conceived in her womb in the flesh the Word Who shone forth timelessly from the Father, in unceasing hymns we the faithful magnify.*
+*Irmos: Her who supernaturally conceived in her womb in the flesh the Word Who shone forth timelessly from the Father, in unceasing hymns we the faithful magnify.*
 
 *Then: "It is truly meet:" One prostration. Litany: "Again and again:"*
 *And the Photogogicon Trinity Hymn of the Tone.*

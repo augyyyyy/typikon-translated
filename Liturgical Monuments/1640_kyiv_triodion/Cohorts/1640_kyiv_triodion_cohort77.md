@@ -2,7 +2,7 @@
 *Troparion:* O cause of joy, grant grace unto our thoughts to cry unto Thee: Rejoice, unburnt Bush! Rejoice, all-radiant Cloud that continually overshadows the faithful![^2330]
 
 *Then the Four-Ode Canon, whose acrostic is: "This song is of Joseph."[^2331] Ode 6, Tone 6.*
-*Heirmos: The sea of life surging...*[^2332]
+*Irmos: The sea of life surging...*[^2332]
 
 *Troparion:* Having been wounded, O holy Martyrs, and rolling upon the ground like chosen stones, you utterly overturned every edifice of the enemy, and showed yourselves to be temples of the Living God![^2333]
 
@@ -12,7 +12,7 @@
 
 *Theotokion:* O only All-Hymned Lady, pray Thou unto the Good Word, that unto those who hymn Thee with faith there may be granted the remission of transgressions and a portion of divine gifts![^2336]
 
-*Another Heirmos, Tone 5. From the sea-monster:*[^2337]
+*Another Irmos, Tone 5. From the sea-monster:*[^2337]
 
 *Troparion:* Celebrating the memory of the Martyrs, O Lord, we offer up songs, rejoicing divinely this day![^2338]
 
@@ -130,7 +130,7 @@ By the prayers of Thine all-valiant and unconquered Mother, O Christ God, delive
 
 *The Eighth Ode is chanted. For the rest (see fol. 413)[^2368].*
 
-*Ode 7. Heirmos: They served not the creature:*[^2369]
+*Ode 7. Irmos: They served not the creature:*[^2369]
 
 *Troparion:* We hymn Thee, crying aloud: Rejoice, chariot of the spiritual Sun! Rejoice, true Vine that didst cultivate the ripe cluster, which pours forth wine that makes glad the souls of those who glorify Thee with faith![^2370]
 
@@ -145,7 +145,7 @@ By the prayers of Thine all-valiant and unconquered Mother, O Christ God, delive
 
 *Troparion:* We Thy servants pray, and bend the knees of our hearts: incline Thine ear, O Pure One, and save those who are ever engulfed by afflictions, and preserve Thy City, O Theotokos, from all enemy captivity![^2374]
 
-*Another Heirmos, Tone 6. Unto the Lord:*[^2375]
+*Another Irmos, Tone 6. Unto the Lord:*[^2375]
 
 *Troparion:* The all-radiant choir of Thy divine martyrs, O Plenteous in mercy, dwells in Thy never-setting light; by their prayers, O Christ, grant unto all enlightenment and cleansing of sins![^2376]
 
@@ -158,7 +158,7 @@ By the prayers of Thine all-valiant and unconquered Mother, O Christ God, delive
 === LEAF p769 ===
 ...who didst bear the Lawgiver, that all lawlessness may be dried up in this present time, for those who have well chosen to maintain the diligence of the divine Fast![^2379]
 
-*Another Heirmos, Tone 5. Blessed art Thou, O God:*[^2380]
+*Another Irmos, Tone 5. Blessed art Thou, O God:*[^2380]
 
 *Troparion:* Blessed art Thou, O God, Who hast shown forth the noble martyrs who suffered for Thy sake, all-hymned and glorified above all![^2381]
 
@@ -176,7 +176,7 @@ By the prayers of Thine all-valiant and unconquered Mother, O Christ God, delive
 
 *Katavasia:* *Blessed art Thou, O God, Who beholdest the depths, Who sittest upon the Cherubim, all-hymned and glorified above all!*[^2389]
 
-*Ode 8. Heirmos: The godly youths:*[^2390]
+*Ode 8. Irmos: The godly youths:*[^2390]
 
 *Troparion:* Thou didst receive the Word into Thy womb; Thou didst carry Him Who carries all things; Thou didst feed with milk Him Who by His will feeds the whole universe, O Pure Lady! Unto Him do we sing: Praise the Lord, all ye works, and exalt Him above all unto all ages![^2391]
 
@@ -191,7 +191,7 @@ By the prayers of Thine all-valiant and unconquered Mother, O Christ God, delive
 
 *Troparion:* O Thou who didst bear the Salvation of the world, through whom we were lifted up from earth unto the heights: Rejoice, all-blessed one, protection and dominion, wall and confirmation of those who sing, O Pure One: Praise the Lord, all ye works, and exalt Him above all unto all ages![^2395]
 
-*Another Heirmos, Tone 6. Out of the flame for the saints:*[^2396]
+*Another Irmos, Tone 6. Out of the flame for the saints:*[^2396]
 
 *Troparion:* The heavenly minds were astonished at the noble deeds of the holy Martyrs; by their prayers, O Master, richly show forth the wonder of Thy mercy upon us, O Compassionate One![^2397]
 

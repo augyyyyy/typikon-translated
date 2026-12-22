@@ -5,7 +5,7 @@ As a luminary of the Light and a disciple, as an eyewitness of the divine Word, 
 *Now and ever... Theotokion:*[^705]
 As the all-immaculate bride of the Creator, as the unwedded Mother of the Deliverer, as the vessel of the Comforter, O all-hymned one: since I am a defiled habitation of iniquity and have consciously become a plaything of demons, hasten to deliver me from their wickedness, and make me a radiant dwelling of virtues, O light-bearing and incorrupt one! Drive away the cloud of passions, and vouchsafe me communion with the Highest and with the unwaning Light, through thy prayers!
 
-*Ode 4, Tone 4. Heirmos:*[^706]
+*Ode 4, Tone 4. Irmos:*[^706]
 *Perceiving the unsearchable divine counsel of Thine incarnation from the Virgin, O Highest One, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord!*
 
 *Troparion:*
@@ -20,7 +20,7 @@ Beholding thy undefiled and pure mind, O divinely-manifest one, the Most High se
 *Theotokion:*
 Thou, O blessed one, didst exalt deadened human nature, having borne the strength of the Most High beyond nature, O all-hymned Maiden, even as Matthew taught!
 
-*Ode 5, Tone 4. Heirmos:*[^707]
+*Ode 5, Tone 4. Irmos:*[^707]
 *All creation was amazed at thy divine glory; for thou, O unwedded Virgin, didst hold in thy womb the God Who is over all, and didst bear the timeless Son, granting peace unto all who praise thee!*
 
 *Troparion:*
@@ -39,7 +39,7 @@ Radiant with wonders and with the graces of healings, Christ sent thee unto the 
 *Theotokion:*
 A Virgin, thou didst bear the pre-eternal Son Who clothed Himself in human nature, even as the divinely-speaking one taught, saying: and Who saved it from corruption by His ultimate goodness; and thou didst remain a Virgin!
 
-*Ode 6, Tone 4. Heirmos:*[^708]
+*Ode 6, Tone 4. Irmos:*[^708]
 *I came into the deep of the sea, and the tempest of many sins hath overwhelmed me; but as God, lead up my life from the deep, O greatly Merciful One!*
 
 *Troparion:*
@@ -64,7 +64,7 @@ The enemy's torment attacks me insatiably, and snatches away all the seed of my 
 
 ...evangelist in the world, having written of the hour of judgment!
 
-*Ode 7, Tone 4. Heirmos:*[^711]
+*Ode 7, Tone 4. Irmos:*[^711]
 *The godly-minded children did not serve the creature rather than the Creator; but manfully trampling upon the threat of fire, they rejoiced, singing: Blessed art Thou, O all-hymned Lord and God of our fathers!*
 
 *Troparion:*
@@ -79,7 +79,7 @@ Diseases are driven away, O Matthew, and a multitude of demons flees, through th
 *Theotokion:*
 With thy divine words thou didst describe the all-hymned Virgin, who bare the Creator of all, O Apostle, unto Whom we all sing: Blessed art Thou, O all-hymned Lord and God of our fathers!
 
-*Ode 8, Tone 4. Heirmos:*[^712]
+*Ode 8, Tone 4. Irmos:*[^712]
 *The pious children in the furnace the offspring of the Theotokos saved; then figured forth, but now active, it moves the whole inhabited earth to sing unto Thee: Praise the Lord, all ye works, and supremely exalt Him unto all ages!*
 
 *Troparion:*
@@ -99,7 +99,7 @@ For the benefaction of mankind the Word was pleased to become incarnate, for the
 
 ...Him unto all ages!
 
-*Ode 9, Tone 4. Heirmos:*[^713]
+*Ode 9, Tone 4. Irmos:*[^713]
 *Let every earthborn mortal leap for joy, enlightened by the Spirit; and let the nature of the bodiless minds celebrate, honoring the sacred festival of the Mother of God, and let them cry aloud: Rejoice, O all-blessed Theotokos, pure Ever-Virgin!*
 
 *Troparion:*
@@ -193,7 +193,7 @@ Vigilant in prayers, enduring in the working of wonders, thou didst acquire achi
 
 *Glory... Now and ever... Theotokion or Stavrotheotokion.*
 
-*At Matins, both Canons from the Octoechos, and of the Saint on 6, whose acrostic is: "To the wonderworker Gregory I weave praise." A composition of Theophanes. Tone 8. Ode 1. Heirmos:*[^732]
+*At Matins, both Canons from the Octoechos, and of the Saint on 6, whose acrostic is: "To the wonderworker Gregory I weave praise." A composition of Theophanes. Tone 8. Ode 1. Irmos:*[^732]
 *The chariot-driver Pharaoh the wonderworking rod of Moses once submerged, striking crosswise and dividing the sea; but it saved Israel the fugitive, who marched on foot and sang a hymn unto God.*
 
 *Troparion:*
@@ -216,7 +216,7 @@ Dwelling in a foreign land, O venerable one, thou wast shown to be honored by al
 *Theotokion:*
 From a royal root thou didst bud forth, O pure one, and didst bear the King, Christ the Word of God, incarnate beyond mind and thought from thy pure blood: Who is twofold in nature, and single in hypostasis!
 
-*Ode 3, Tone 8. Heirmos:*[^733]
+*Ode 3, Tone 8. Irmos:*[^733]
 *Thou Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters: establish me upon the rock of Thy commandments, O Christ, for none is holy save Thee, O only Lover of mankind!*
 
 *Troparion:*
@@ -247,7 +247,7 @@ The undefiled ewe-lamb of the Word, the incorrupt Virgin Mother, seeing Him hang
 
 ...Who painless budded forth from her, lamenting like a mother, cried aloud: Woe is me, my Child, how dost Thou suffer willingly, wishing to deliver mankind from the passions of dishonor?
 
-*Ode 4, Tone 8. Heirmos:*[^737]
+*Ode 4, Tone 8. Irmos:*[^737]
 *Thou art my strength, O Lord, Thou art my power; Thou art my God, Thou art my rejoicing, Who didst not leave the bosom of the Father, and didst visit our poverty. Therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!*
 
 *Troparion:*
@@ -265,7 +265,7 @@ Turning away from rhetorical eloquence, and being enlightened by the word of gra
 *Theotokion:*
 The Ark prefigured thee from afar, which received the God-written law, O all-immaculate one who didst ineffably conceive in thy womb the Life-originating Word, Who richly nourishes the souls of those who cry aloud: Glory to Thy power, O Lover of mankind!
 
-*Ode 5, Tone 8. Heirmos:*[^738]
+*Ode 5, Tone 8. Irmos:*[^738]
 *Why hast Thou cast me off from Thy face, O unwaning Light, and why hath alien darkness covered me, the wretched one? But turn me back, and direct my ways toward the light of Thy commandments, I pray Thee!*
 
 *Troparion:*
@@ -287,7 +287,7 @@ Deliver me from cruel things by thy holy prayers, O divinely-wise one; tear up t
 *Theotokion:*
 Thou wast adorned, O Virgin, with thy virginal, all-pure beauties, and didst cover the ill-favored shame of the first Eve, having given birth unto Christ Who grants the garment of immortality unto those who honor thee!
 
-*Ode 6, Tone 8. Heirmos:*[^739]
+*Ode 6, Tone 8. Irmos:*[^739]
 *Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation!*
 
 *Troparion:*

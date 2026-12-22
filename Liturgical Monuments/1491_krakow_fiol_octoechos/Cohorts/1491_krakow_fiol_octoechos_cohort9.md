@@ -158,7 +158,7 @@ At that time, when Jesus entered Capernaum, a centurion approached Him, entreati
 
 *Theotokion:* The mystery hidden from the ages and unknown even unto the angels: through thee, O Mother of God, was revealed unto those upon earth as God, incarnate in unconfused union, and willingly accepting the Cross for our sake, whereby having resurrected the first-fashioned, He saved our souls from death!
 
-*Canon to the Most Holy and Life-Originating Trinity, whose acrostic is: "The fourth song I offer unto Thee." Tone 4. Ode 1. Heirmos: The Red Sea's deep...*
+*Canon to the Most Holy and Life-Originating Trinity, whose acrostic is: "The fourth song I offer unto Thee." Tone 4. Ode 1. Irmos: The Red Sea's deep...*
 
 *Troparion:* Let us glorify the Trinity in One Principle, forming a Unity, a Unity by nature, co-eternal and co-enthroned, entreating Whom we say: Save us who with faith honor Thee!
 

@@ -1,6 +1,6 @@
 === LEAF p121 ===
 
-*Another Heirmos, Tone 2: Thou hast come from the Virgin:*[^291]
+*Another Irmos, Tone 2: Thou hast come from the Virgin:*[^291]
 
 *Troparion:* Having dispersed the mist of intemperance with the radiance of your teachings, O all-praised Apostles, enlighten through abstinence all sinners and righteous men!
 
@@ -16,9 +16,9 @@
 
 *Theotokion:* We, all the faithful, know thee, O Lady Theotokos, as a haven of salvation and an indestructible wall: for by thy prayers thou dost deliver our souls from tribulations!
 
-*Heirmos:* Thou hast come from the Virgin, neither an ambassador nor an angel, but the Lord Himself incarnate, and hast saved me, the whole man: therefore I cry aloud unto Thee: Glory to Thy power, O Lord! (Isa. 63:9; Hab. 3:2 [LXX]).
+*Irmos:* Thou hast come from the Virgin, neither an ambassador nor an angel, but the Lord Himself incarnate, and hast saved me, the whole man: therefore I cry aloud unto Thee: Glory to Thy power, O Lord! (Isa. 63:9; Hab. 3:2 [LXX]).
 
-*Ode 8. Heirmos:* Thou hast established all things by Thy wisdom, O Master, and again Thou hast founded the earth, as Thou knowest its foundation, setting its course upon the untouchable waters: therefore we all cry aloud, singing: Bless the Lord, all ye works of the Lord! (Prov. 3:19; Ps. 103:5, 135:6 [LXX]; Song of the Three Holy Children 35).
+*Ode 8. Irmos:* Thou hast established all things by Thy wisdom, O Master, and again Thou hast founded the earth, as Thou knowest its foundation, setting its course upon the untouchable waters: therefore we all cry aloud, singing: Bless the Lord, all ye works of the Lord! (Prov. 3:19; Ps. 103:5, 135:6 [LXX]; Song of the Three Holy Children 35).
 
 *Troparion:* All the earth is full of Thy praise, O Lord (Hab. 3:3 [LXX]): for the divine utterance of Thy divine Apostles traversed it entirely, converting from the depth of ignorance unto understanding those who sing: Bless the Lord, all ye works of the Lord, and exalt Him above all unto the ages! (Ps. 18:5 [LXX]).
 
@@ -34,7 +34,7 @@
 
 *Both now... Theotokion:* O Lady reverenced by all, receiving the entreaties of thy servants, deliver me from darkness and unquenchable fire, cleansing the multitude of my evils through thy mediation and thy divine prayer!
 
-*Another Heirmos: He was afraid of the holy children:*[^293]
+*Another Irmos: He was afraid of the holy children:*[^293]
 
 *Troparion:* Christ, having given you as light unto the ends of the whole inhabited earth, O Apostles, said: "Go forth and teach among the nations (Matt. 28:19), that seeing Me in the flesh, living in abstinence, trampling down all the power of the enemy, and showing unto men the upright way..."
 
@@ -56,9 +56,9 @@
 
 *We praise, we bless, and we worship the Lord:*
 
-*Heirmos:* The unceasing fire, fed upon measureless fuel, retreated, fearful before the holy children's undefiled body that shared the soul's glory; and when the perpetual flame had withered, an everlasting song was sung: Hymn the Lord, all ye works, and exalt Him above all unto all ages! (Dan. 3:57).
+*Irmos:* The unceasing fire, fed upon measureless fuel, retreated, fearful before the holy children's undefiled body that shared the soul's glory; and when the perpetual flame had withered, an everlasting song was sung: Hymn the Lord, all ye works, and exalt Him above all unto all ages! (Dan. 3:57).
 
-*Ode 9. Heirmos: For He that is mighty hath magnified me:* (Luke 1:49).
+*Ode 9. Irmos: For He that is mighty hath magnified me:* (Luke 1:49).
 
 *Troparion:* As a flame void of deceit were ye sent into the world, delivering it from the depth of sins: with joy we hymn Him Who strengthened you as His Apostles!
 
@@ -74,9 +74,9 @@
 
 *Both now... Theotokion:* Since God hath shown thee forth, O pure Virgin, as a helper unto the race of men, cease not to pray diligently unto Him for us, the faithful!
 
-*Heirmos:* For He that is mighty hath magnified me, and holy is His Name, and His mercy is on them that fear Him from generation to generation! (Luke 1:49-50).
+*Irmos:* For He that is mighty hath magnified me, and holy is His Name, and His mercy is on them that fear Him from generation to generation! (Luke 1:49-50).
 
-*Another Heirmos: Him Whom nothing can contain:*[^296]
+*Another Irmos: Him Whom nothing can contain:*[^296]
 
 *Troparion:* The choir of the Apostles showed forth the Fast, shining upon the entire inhabited earth, and with divine splendor enlightening the world!
 
@@ -92,7 +92,7 @@
 
 *Theotokion:* Having borne in thy womb God as man, and having poured forth Life unto the world, we hymn thee, O all-pure Virgin!
 
-*Heirmos:* Having contained in thy womb the uncontainable God, and having brought forth joy unto the world, we hymn thee, O all-pure Virgin!
+*Irmos:* Having contained in thy womb the uncontainable God, and having brought forth joy unto the world, we hymn thee, O all-pure Virgin!
 
 *Exapostilarion, Tone... and: Glory to God in the highest:*[^297]
 
@@ -170,11 +170,11 @@ The only undefiled Ewe-lamb, the Theotokos and Virgin, beholding Him Who was inc
 
 *Then we read the Homily of Basil the Great on Fasting, whose beginning is: "Blow the trumpet at the new moon" (Ps. 80:4 [LXX]), in 3 parts; and on the monastic life by the same author: "It behooves the monk first of all to have an unacquisitive life."[^301] Then Psalm 50.*
 
-*Canons: In the Octoechos, and in the Menaion, and in the Triodion; in whichever Odes we sing the Tri-ode, we omit these Odes of the Octoechos and in the Menaion: because the Tri-odes have two Heirmoi.[^302]*
+*Canons: In the Octoechos, and in the Menaion, and in the Triodion; in whichever Odes we sing the Tri-ode, we omit these Odes of the Octoechos and in the Menaion: because the Tri-odes have two Irmoi.[^302]*
 
 *The Canon in the Triodion. The creation of Lord Joseph.*
 
-*Tone 8. Ode 1. Heirmos:* Having passed through the water as upon dry land, and having escaped the evil of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God! (Exod. 14:22, 29).
+*Tone 8. Ode 1. Irmos:* Having passed through the water as upon dry land, and having escaped the evil of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God! (Exod. 14:22, 29).
 
 *Troparion:* The divine season of abstinence hath shone forth upon all, the illumination of repentance taking away the darkness of transgressions: let us receive this with a fervent heart!
 
@@ -188,7 +188,7 @@ The only undefiled Ewe-lamb, the Theotokos and Virgin, beholding Him Who was inc
 
 *Theotokion:* O holy Virgin, sole protection of the faithful, grant thy favorable prayer unto all during the time of the Fast, unto us who know how to honor thee as the Mother of God!
 
-*Ode 3. Heirmos:* O Builder of the vault of heaven and Founder of the Church, do Thou establish me in Thy love, O Summit of desires, Firmness of the faithful, O only Lover of mankind!
+*Ode 3. Irmos:* O Builder of the vault of heaven and Founder of the Church, do Thou establish me in Thy love, O Summit of desires, Firmness of the faithful, O only Lover of mankind!
 
 *Troparion:* Let us flee all-destructive passions of the soul; by the practice of the fast and compunction, let us show forth fruits, we who previously embittered the merciful God by our sins! (Matt. 3:8; Luke 3:8).
 
@@ -204,11 +204,11 @@ The only undefiled Ewe-lamb, the Theotokos and Virgin, beholding Him Who was inc
 
 *Theotokion:* As the cause of all good things, O Lady, we all diligently entreat thee: that through thy mediation we may enter into the ascetical contest of the fast, and that its saving end may be granted unto us!
 
-*Heirmos:* O Builder of the vault of heaven and Founder of the Church, do Thou establish me in Thy love, O Summit of desires, Firmness of the faithful, O only Lover of mankind!
+*Irmos:* O Builder of the vault of heaven and Founder of the Church, do Thou establish me in Thy love, O Summit of desires, Firmness of the faithful, O only Lover of mankind!
 
 *Sessional hymn in the Menaion. Glory... Both now... Stavrotheotokion.*
 
-*Ode 4. Heirmos:* I have heard, O Lord, the mystery of Thy dispensation, I considered Thy works, and glorified Thy Divinity! (Hab. 3:2 [LXX]).
+*Ode 4. Irmos:* I have heard, O Lord, the mystery of Thy dispensation, I considered Thy works, and glorified Thy Divinity! (Hab. 3:2 [LXX]).
 
 *Troparion:* As the dawn dawning upon us, the grace of fasting is now set forth: the season of repentance, dissolving for us the darkness of debts!
 
@@ -222,9 +222,9 @@ The only undefiled Ewe-lamb, the Theotokos and Virgin, beholding Him Who was inc
 
 *Theotokion:* Pure mercy-seat for sinners, O holy Lady, tear asunder the handwriting of my transgressions by thy mediation! (Col. 2:14).
 
-*Heirmos:* I have heard, O Lord, the mystery of Thy dispensation, I considered Thy works, and glorified Thy Divinity! (Hab. 3:2 [LXX]).
+*Irmos:* I have heard, O Lord, the mystery of Thy dispensation, I considered Thy works, and glorified Thy Divinity! (Hab. 3:2 [LXX]).
 
-*Ode 5. Heirmos:* Why hast Thou cast me off from Thy presence, O Light unwaning, and an alien darkness hath covered me, wretched one? But convert me, and direct my ways unto the light of Thy commandments, I pray Thee![^303] (Ps. 87:15; Isa. 26:9 [LXX]).
+*Ode 5. Irmos:* Why hast Thou cast me off from Thy presence, O Light unwaning, and an alien darkness hath covered me, wretched one? But convert me, and direct my ways unto the light of Thy commandments, I pray Thee![^303] (Ps. 87:15; Isa. 26:9 [LXX]).
 
 *Troparion:* Making this present day the beginning of an honorable life, fortify yourselves diligently for the contests of the fast...
 
@@ -240,7 +240,7 @@ The only undefiled Ewe-lamb, the Theotokos and Virgin, beholding Him Who was inc
 
 *Then the Tri-ode of Lord Joseph, Tone 6.*
 
-*Ode 5. Heirmos:* With Thy divine light, O Good One, illumine, I pray Thee, the souls of those who lovingly rise early unto Thee, that they may know Thee, O Word of God, as the true God, calling them back from the darkness of sins! (Isa. 26:9).
+*Ode 5. Irmos:* With Thy divine light, O Good One, illumine, I pray Thee, the souls of those who lovingly rise early unto Thee, that they may know Thee, O Word of God, as the true God, calling them back from the darkness of sins! (Isa. 26:9).
 
 *Troparion:* Having nailed Thy hands to the Cross, and being pierced with a spear in Thy ribs, O Lover of mankind, Thou didst tear asunder the handwriting against fallen Adam: therefore with hymns we glorify Thee, O Giver of life! (Col. 2:14; John 19:34).
 
@@ -258,7 +258,7 @@ The only undefiled Ewe-lamb, the Theotokos and Virgin, beholding Him Who was inc
 
 *Both now... Theotokion:* By the light-beaming rays of thy brightness, O gracious Lady unto the world, drive away the gloom of my soul and the night of my sin, that with fervor I may hymn and glorify thee!
 
-*Another Heirmos, Tone 8: Why hast Thou cast me off:*
+*Another Irmos, Tone 8: Why hast Thou cast me off:*
 
 *Troparion:* I venerate Thy Cross, O Lord, Lover of mankind, whereby Thou hast saved me, and I hymn Thy saving and divine sufferings, O Master, by which I have been delivered from my painful passions, O Word, passing over into an uninjured life!
 
@@ -272,8 +272,8 @@ The only undefiled Ewe-lamb, the Theotokos and Virgin, beholding Him Who was inc
 
 *Troparion:* Make straight Thy upright way, O Lord, for all Thy servants who lovingly revere the stadium of the fast: establish them, and by Thy holy fastenings bind them unto that which is better, and make them worthy of the Kingdom!
 
-*Heirmos: Why hast Thou cast me off:*
+*Irmos: Why hast Thou cast me off:*
 
-*Ode 6. Heirmos:* Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray Thee: for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation! (Jonah 2:3; Ps. 87:2 [LXX]).
+*Ode 6. Irmos:* Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray Thee: for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation! (Jonah 2:3; Ps. 87:2 [LXX]).
 
 *Troparion:* The Deliverer hath appointed for us this present season of fasting...

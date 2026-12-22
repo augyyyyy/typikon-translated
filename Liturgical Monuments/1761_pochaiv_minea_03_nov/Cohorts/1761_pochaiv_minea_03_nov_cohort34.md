@@ -2,7 +2,7 @@
 *Sessional Hymn, Tone 4, Podoben: "Thy tomb, O Savior" (Гро́бъ тво́й):*
 Great peace brought [the Lord] unto thee, O martyr,[^1142] when thou didst overtake the enemy and vanquish the warfare of deception by divine grace, when thou didst strongly suffer. Therefore by faith we pray thee: Deliver from every harm those who honor thy holy memory, O Irenarchus.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 An angel made the furnace drop dew for the venerable youths, while the command of God, burning the Chaldeans, persuaded the tormentor to cry aloud: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -15,7 +15,7 @@ The evil spirits are driven away at the mere invocation of thy name, having reco
 *Theotokion:*
 Held fast by despondency, raise me up unto the activity of divine deeds, O most pure one, strengthening me against the enemies who fiercely fight against me continually and beguile me with opposing thoughts.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 From the flame Thou didst shed dew for the venerable ones, and by water didst consume the sacrifice of the righteous one; for Thou dost all things, O Christ, solely by willing them. Thee do we exalt unto all ages!
 
 *Troparia:*
@@ -29,7 +29,7 @@ Vouchsafe me the divine tender mercy, O martyr, delivering from temptations and 
 Rejoice, O holy mountain traversed by God, [revelation] of ineffable things; rejoice, dread manifestation and hearing, a vision hardly to be beheld; rejoice, restoration of the fallen, O Virgin!
 
 === LEAF p332 ===
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 It is impossible for men to see God, upon Whom the angelic hosts dare not gaze; but through thee, O all-immaculate one, the Word was manifest incarnate unto men; Whom magnifying, together with the heavenly hosts, we call thee blessed.
 
 *Troparia:*
@@ -61,7 +61,7 @@ Beholding the most lawless people unjustly nailing Thee to the Tree, the Virgin 
 
 === LEAF p333 ===
 *...crown, O blessed one. By Joseph. Tone 6."*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Israel, having walked on foot through the deep with dryshod steps, beholding Pharaoh the persecutor drowning, cried aloud: Unto God let us sing a song of victory!
 
 *Troparia:*
@@ -76,7 +76,7 @@ Having constricted thy body by enclosure in a narrow cell, thou didst give wings
 *Theotokion:*
 The impassable gate, the pure temple of purity, the fair among women, the holy Theotokos, with sacred voices let us, a sacred people, glorify!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
 *Troparia:*
@@ -107,7 +107,7 @@ Unwedded, pure Virgin Theotokos, sole protector and shelter of the faithful, del
 *Stavrotheotokion:*
 Beholding Thee, O Christ, stretched out dead upon the Cross, the all-immaculate Mother cried aloud: O my Son, co-unoriginate with the Father and the Spirit, what is this Thine ineffable dispensation, whereby Thou hast saved the creation of Thy most pure hands, O Compassionate One?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Christ is my power, God and Lord, the venerable Church sings in godly manner, crying aloud from a pure mind, keeping festival in the Lord.
 
 *Troparia:*
@@ -125,7 +125,7 @@ By thy venerable word, he who was previously withered in his sides appeared whol
 *Theotokion:*
 Upon thee, O all-immaculate one, have I set the hopes of my salvation, unto thy shelter have I fled; be thou a helper unto me, O Maiden, delivering me from cruel things.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 With Thy divine light, O Good One, illumine in love, I pray Thee, the souls of those who awake early unto Thee, that they may know Thee, O Word of God, as the true God, Who callest them from the darkness of sin.
 
 *Troparia:*
@@ -140,7 +140,7 @@ The removal of noses in mockery, the cutting off of ears and hands, and the burn
 *Theotokion:*
 O [Throne],[^1153] who alone on earth truly didst bear the most holy God, sanctify and save through thine intercession those who ever proclaim thee as Theotokos.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven I cry aloud unto Thee: Lead up my life from corruption, O Greatly Merciful One!
 
 *Troparia:*
@@ -164,7 +164,7 @@ From a barren root, O venerable one, thou didst sprout as a branch eponymous of 
 *Ikos:*
 The father of envy and alien from God raised up against thee many temptations and tribulations, unable to bear the sight of thy godly life and upright, unswerving walk; the vile one framed knaveries against thee, feigning to be a disciple, as Judas of old; and he strove to deliver thee into the hands of the lawless, O father, who didst brightly proclaim Christ and bow down in love before His image; therefore thou didst receive a martyr's crown, O Stephen.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 An angel made the furnace drop dew for the venerable youths, while the command of God, burning the Chaldeans, persuaded the tormentor to cry aloud: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -177,7 +177,7 @@ Mercilessly dragged along the streets of the city, O martyr Stephen, thou didst 
 *Theotokion:*
 The most sacred prophets proclaimed most clearly, O pure one, the mystery of thy venerable childbearing; and now we, brightly understanding the fulfillment, piously call thee blessed.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 From the flame Thou didst shed dew for the venerable ones, and by water didst consume the sacrifice of the righteous one;
 === LEAF p337 ===
 ...for Thou dost all things, O Christ, solely by willing them. Thee do we exalt unto all ages!
@@ -194,7 +194,7 @@ Having become a most constricted dwelling, thou didst have Him Who rests above a
 *Theotokion:*
 By the sprinkling of the divine blood poured forth from the rib of Thy Son and God, O full of God's grace, wash away, I pray thee, O Virgin, the defilement that hath accrued unto me through evil sin.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 It is impossible for men to see God, upon Whom the angelic hosts dare not gaze; but through thee, O all-immaculate one, the Word was manifest incarnate unto men; Whom magnifying, together with the heavenly hosts, we call thee blessed.
 
 *Troparia:*
@@ -262,7 +262,7 @@ Weep not for Me, O Mother, beholding suspended upon the Tree Thy Son and God, Wh
 
 *The Canon, whose acrostic is: "I sing in hymns Acacius, the chosen disciple." By Theophanes. Tone 4.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The Red Sea's deep, with unwetted steps, Israel of old traversed on foot, and by Moses' arms stretched out crosswise, vanquished Amalek's power in the wilderness.
 
 *Troparia:*
@@ -277,7 +277,7 @@ Having strengthened the disposition of thy soul with steadfast patience and vali
 *Theotokion:*
 A creative power and song is God and Lord,[^1165] Who was incarnate and born of thee for our sake, even as Isaiah prophetically proclaimed good tidings, O most pure one.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and my refuge and my firm foundation!
 
 *Troparia:*

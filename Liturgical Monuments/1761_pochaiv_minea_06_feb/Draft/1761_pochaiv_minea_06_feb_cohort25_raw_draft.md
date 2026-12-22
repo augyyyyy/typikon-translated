@@ -5,7 +5,7 @@
 *Stavrotheotokion:*
 The unwedded pure one and Thy Mother, O Christ, seeing Thee hanging dead upon the Cross, maternally weeping said: What hath the lawless and ungrateful assembly of the Jews rendered unto Thee, which enjoyed Thy many and great gifts, O my Son? I hymn Thy divine condescension.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Beholding Thee uplifted upon the Cross, O Sun of righteousness, the Church stood in her place, worthily crying aloud: Glory to Thy power, O Lord!*
 
 *Troparia:*
@@ -18,7 +18,7 @@ As namesake of the true kingdom, thou didst journey on the path leading thereto,
 *Theotokion:*
 Without knowing wedlock thou didst give birth, O Virgin, and after childbearing thou wast shown forth maidenly again; therefore with unceasing voices, in doubt-free faith, we cry unto thee: Rejoice, O Sovereign Lady!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou, my Lord, hast come into the world as a light, a holy light turning back from gloomy ignorance those who praise Thee in faith.*
 
 *Troparia:*
@@ -31,7 +31,7 @@ Now thou beholdest mentally Christ, Whom thou didst desire, and Whose manifestat
 *Theotokion:*
 Thee do we set forth as an invincible weapon against enemies; thee have we acquired, O Bride of God, as the confirmation and hope of our salvation.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 === LEAF p242 ===
 **[Left Page — Fol. 220v]**
@@ -49,7 +49,7 @@ Behold, now the proclamations of the prophets are fulfilled, since thou, O Virgi
 *Tone 2, Podoben: "Seeking the things on high" (Вы́шнихъ и҆щѧ̀):*
 Having received divine revelation from on high, thou didst depart, O wise one, from the midst of turmoils; and having lived monastically in venerable manner, thou didst receive the operation of wonders, and to heal diseases by grace, O Basil most blessed, most sacred.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *In the Persian furnace the Abrahamite youths, burned more by love of piety than by flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!*
 
 *Troparia:*
@@ -60,7 +60,7 @@ Cultivated and purified by temperance, O father, and having patiently embraced f
 *Theotokion:*
 As the Birthgiver of God and Queen of all creation, all we the faithful hymn thee, O pure one; and we cry unto thee: Rejoice! Blessed art thou among women, O all-immaculate Sovereign Lady.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Daniel, having outstretched his hands, stopped the gaping mouths of lions in the pit; and having girded themselves with virtue, the youths, lovers of piety, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord!*
 
 *Troparia:*
@@ -77,7 +77,7 @@ As an artist excellent in doctrines thou wast shown forth unto us, O most rich o
 *Theotokion:*
 A light-bearing heavenly gate do we name thee, through which God passed; and the formerly bodiless One was incarnate, O most pure one, as God, being consubstantial with the Father; unto Whom we cry aloud: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *A cornerstone was cut out without hands from thee, O uncut mountain, O Virgin: Christ, Who joined together the divided natures. Therefore, rejoicing, we magnify thee, O Birthgiver of God.*
 
 *Troparia:*
@@ -117,7 +117,7 @@ A sword, even as Symeon said, pierced thy heart, O most pure Sovereign Lady, whe
 **[Right Page — Fol. 222r]**
 ...condemned as a criminal, uplifted upon the Cross, given vinegar and gall to drink, His side pierced, His hands and feet nailed; and weeping thou didst cry aloud, maternally lamenting: What is this new mystery, O sweetest Child?
 
-*Canon, Tone 2. Ode 1. Heirmos:*
+*Canon, Tone 2. Ode 1. Irmos:*
 *The deeply armed power of old overthrew the entire host of Pharaoh in the deep; and the incarnate Word destroyed all-wicked sin: the supremely glorified Lord, for gloriously is He glorified.*
 
 *Troparia:*
@@ -130,7 +130,7 @@ Thou wast a physician unto souls by thy divine teachings, O Cassian, directing t
 *Theotokion:*
 We all know thee, O pure one, who didst bear Him in thy womb; for beyond understanding thou didst bear God clothed in mortal flesh, Who enlightened the assembly of the venerable, the supremely glorified Lord; for gloriously is He glorified.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *The barren church of the nations blossomed as a lily, O Lord, by Thy coming, wherein my heart is established.*
 
 *Troparia:*
@@ -157,7 +157,7 @@ Being a lover of sin, I pray thee who didst bear the sinless God Who takes away 
 *Stavrotheotokion:*
 Beholding Him Who was willingly crucified upon the Tree for our sake, the ewe-lamb weeping said with tears: What hath the ungrateful assembly of the Jews rendered unto Thee, which enjoyed Thy many and great gifts, O my Son? But I hymn Thy longsuffering, O my God.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Thou hast come from the Virgin, neither an ambassador nor an Angel, but Thyself, O Lord, incarnate, and hast saved me, the whole man. Therefore I cry unto Thee: Glory to Thy power, O Lord!*
 
 *Troparia:*
@@ -170,7 +170,7 @@ The grace of the Spirit took up abode in thy soul, and showed thee forth, O most
 *Theotokion:*
 Without mother, timeless, in time thou didst bear Him ineffably, O all-immaculate one, Who enlightened those who lived in faith with the venerable, and humbled the chief of malice, the serpent.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou wast a mediator between God and men, O Christ God; for through Thee, O Master, from the night of ignorance, we have access unto Thy Father, the Origin of Light.*
 
 *Troparia:*
@@ -186,7 +186,7 @@ Contemplating the beauty of Christ with a pure mind, Thou didst stand unshaken n
 *Theotokion:*
 Life having shone forth beyond understanding from thee, O Virgin, put to death the enemy who had slain us all, and brought to life the world that unceasingly hymns thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I am dragged down in the abyss of sin; the unsearchable abyss of Thy compassion do I call upon: lead me up from corruption, O God!*
 
 *Troparia:*
@@ -199,7 +199,7 @@ Thou didst cast away the slumber of despondency, and abiding in the contemplatio
 *Theotokion:*
 Having loved thee as good and as fair, the Benefactor of all, O all-immaculate one, is born from thee in the flesh, and deifies me through His boundless mercy.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The god-opposing command of the lawless tormentor raised up a high flame; but Christ spread out spiritual dew unto the pious youths: He Who is blessed and supremely glorified.*
 
 *Troparia:*
@@ -212,7 +212,7 @@ Saving understandings and words, which drive away spiritual ignorance, thou dids
 *Theotokion:*
 Thou wast the bridal chamber of divine glory and a fiery throne, whereon rested the incarnate Word through surpassing goodness; do thou entreat Him, O pure one, to have compassion and to show mercy upon us.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 === LEAF p248 ===
 **[Left Page — Fol. 223v]**
@@ -228,7 +228,7 @@ Thou ineffably delightest in spiritual beauties, having left behind the corrupti
 *Theotokion:*
 Thou wast shown forth wider than the heavens, O Virgin; for having ineffably contained Him Whom they did not contain, and having given birth beyond understanding unto Him Who is twofold in nature, yet possesses one hypostasis in godlike manner.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *The Son of the unoriginate Father, God and Lord, incarnate of the Virgin, was manifested unto us, to enlighten those in darkness, to gather the dispersed. Therefore we magnify the all-hymned Birthgiver of God.*
 
 *Troparia:*

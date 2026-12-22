@@ -178,7 +178,7 @@ The angelic hosts were upon Thy tomb, and they that guarded it became as dead; a
 
 He Who called Thee Thy blessed Mother came to the Passion by His voluntary will, having shone forth upon the Cross, desiring to search out Adam, and saying unto the Angels: "Rejoice with Me, for the lost drachma is found!" O Lord Who hast wisely ordered all things, glory to Thee!
 
-*At the Midnight Office, Canon to the Most Holy Life-Originating Trinity. Tone 6: Ode 1. Heirmos: Having traversed the deep as on dry land:*
+*At the Midnight Office, Canon to the Most Holy Life-Originating Trinity. Tone 6: Ode 1. Irmos: Having traversed the deep as on dry land:*
 
 Let us hymn the three hypostases of the Sovereign Godhead of one unique
 
@@ -196,7 +196,7 @@ Having adorned the Church from the Gentiles as a bride, Paul taught us to worshi
 
 From thy womb came forth the noetic Sun, O Mother of God, and illumined us with the rays of the thrice-radiant Godhead; hymning Him, piously we call thee blessed.
 
-*Ode 3. Heirmos: There is none holy as Thou:*
+*Ode 3. Irmos: There is none holy as Thou:*
 
 Strengthen the heavenly ranks, O thrice-radiant God, Whom Thou hast appointed to hymn Thee with thrice-holy voices...
 
@@ -228,7 +228,7 @@ to obtain forgiveness for the evils wherein we have sinned: be Thou with us, and
 
 O pure Sovereign Lady, look down from the heavens, and behold the wounds of my afflictions, and have compassion, O all-pure one; and heal the burning of conscience, bedewing me with thy mercy, and crying aloud to thy servant: "I am with thee, and none shall be against thee!"
 
-*Ode 4. Heirmos: Christ is my power, God and Lord:*
+*Ode 4. Irmos: Christ is my power, God and Lord:*
 
 Elevate the understanding, O thrice-radiant Unity, and swiftly raise up the souls and hearts of Thy cantors, and vouchsafe them Thy radiance and splendor!
 
@@ -248,7 +248,7 @@ Having first conceived all things in thought, O most wise Lord, Thou didst estab
 
 He Who is uncreated by nature, the ever-existing God, having assumed created human nature, formed Himself within thy holy womb, O Mother of God, ever-virgin.
 
-*Ode 5. Heirmos: With Thy divine light, O Good One:*[^133]
+*Ode 5. Irmos: With Thy divine light, O Good One:*[^133]
 
 Understanding the Sovereign Nature to be providential and saving for all, O Master, we early rise unto Thee, the one thrice-radiant God, asking forgiveness for our falls into sin.
 
@@ -262,7 +262,7 @@ Directing me with pleasing splendors unto well-pleasing before Thy thrice-hypost
 
 O unchangeable Word of God, Who upholdest and preservest all things by Thine almighty hand: protect and preserve those who glorify Thee, by the prayers of the Mother of God who bore Thee.
 
-*Ode 6. Heirmos: Beholding the sea of life:*
+*Ode 6. Irmos: Beholding the sea of life:*
 
 Grant wisdom and understanding, O thrice-shining divine Sovereignty, unto Thy cantors, and vouchsafe all to be illumined with the light-giving rays of the beauty of Thy goodness!
 

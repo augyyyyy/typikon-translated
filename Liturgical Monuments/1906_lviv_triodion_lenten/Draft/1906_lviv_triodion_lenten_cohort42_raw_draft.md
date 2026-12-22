@@ -48,7 +48,7 @@ Thou Who for our sake wast born of a Virgin...
 
 *Canon on the Rich Man and on Lazarus:*[^1161]
 
-*Ode 1, Tone 8. Heirmos: "Having traversed the water:"*
+*Ode 1, Tone 8. Irmos: "Having traversed the water:"*
 Thou hast left me unto the riches of pleasures, like unto the rich man who rejoiced each day in sweetness; therefore I pray Thee, O Savior: deliver me from the fire, even as Thou didst deliver Lazarus!
 
 === LEAF p413 ===
@@ -61,7 +61,7 @@ The ranks of Angels and men, O unwedded Mother, praise thee unceasingly; for tho
 
 *Second Canon of the venerable woman, for 4:*
 
-*Ode 1, Tone 6. Heirmos: "The wave of the sea:"*
+*Ode 1, Tone 6. Irmos: "The wave of the sea:"*
 Unto me who celebrate in love thy light-bearing and divine memory, send down light, O venerable woman, as thou standest before Christ the unapproachable Light, delivering me from all temptations of this life!
 
 He Who went down into Egypt in the flesh, uncircumscribed and pre-eternal, shows thee forth from Egypt as an all-radiant star, the Lord Who knows all things before their being.
@@ -71,7 +71,7 @@ Knowing not the divine commandments, O honorable one, thou didst defile the divi
 *Theotokion:*
 O the great compassion and the ineffable condescension of Thee, my God! How by the intercessions of Thy Mother hast Thou likened her who was formerly a harlot unto the Angels, as pure and undefiled!
 
-*Ode 3. Heirmos: "Thou art the confirmation:"*
+*Ode 3. Irmos: "Thou art the confirmation:"*
 Even as Thou didst save Lazarus from the flame, O Christ, so deliver me, Thine unworthy servant, from the fire of Gehenna!
 
 I am the rich man in passions and pleasures, O Lord, and Lazarus the poor in lack of virtues; but save me!
@@ -81,7 +81,7 @@ The rich man clothed himself in purple and fine linen through pleasures and sins
 *Theotokion:*
 Grant us help by thy prayers, O All-Pure One, repelling the assaults of grievous adversities!
 
-*Another [Canon of the Saint]. Heirmos: "Thee Who upon the waters:"*
+*Another [Canon of the Saint]. Irmos: "Thee Who upon the waters:"*
 Unto her who drew near unto the gates of destruction through unseemly deeds, He Who of old broke down the gates of Hades by the power of His Divinity opens the gates of repentance unto thee, O all-honorable one, being Himself the Door of Life.
 
 Her who was formerly a weapon of sin, O Long-suffering and Compassionate One, Thou didst show forth, through the veneration of the weapon of the divine Cross, as conquering all the weapons and wiles of the demons!
@@ -98,7 +98,7 @@ Having bridled all the surges of the flesh by ascetic labors, thou didst show fo
 *Glory, both now: Theotokion:*
 Let us praise the Heavenly Gate and Ark, the All-Holy Mountain, the Radiant Cloud, the Unburnt Bush, the Spiritual Paradise, the Recalling of Eve, the Great Treasure of all the universe; for salvation was wrought in her for the world, and remission of ancient transgressions. Therefore we cry aloud unto her: Pray unto thy Son and God that He grant remission of sins unto them that piously worship thine all-holy Offspring!
 
-*Ode 4. Heirmos: "I heard, O Lord:"*
+*Ode 4. Irmos: "I heard, O Lord:"*
 The rich man was delighting in meats and making merry in clothing; but Lazarus was desiring to be fed with the crumbs from his table.
 
 The dogs licked with their tongue the sores of Lazarus the poor, being more compassionate to the needy man than the mind of the rich man.
@@ -108,7 +108,7 @@ Of old before the gates of the rich man, O Savior, lay Lazarus tormented by the 
 *Theotokion:*
 Him Whom thou didst bear, O All-Pure One, pray that they who praise thee may be saved from the bondage of the deceiver, for thou alone art our protectress!
 
-*Another [Canon of the Saint]. Heirmos: "Thy divine emptying upon the Cross:"*
+*Another [Canon of the Saint]. Irmos: "Thy divine emptying upon the Cross:"*
 As the Creator of human nature, as the Fountain of mercy and the Riches of compassion, O Lover of mankind, Thou didst show compassion upon her who fled unto Thee, and didst snatch her away from the destructive beast!
 
 Having hastened to behold the Cross, O Mary, thou wast illumined with the illumination of the Cross by the divine command of Him Who conversed through the Cross, having crucified thyself unto the world, O laudable one!
@@ -119,7 +119,7 @@ Though she was formerly the cause of evil, a deceitful pleasure unto many, yet h
 *Theotokion:*
 Thou hast surpassed even the heavenly mind, being the spiritual Heaven of the King of all; for outside the laws of nature, O Pure One, thou didst bear the Lawgiver and Creator of all!
 
-*Ode 5. Heirmos: "Why hast Thou cast me off:"*
+*Ode 5. Irmos: "Why hast Thou cast me off:"*
 When the rich man saw Lazarus in the bosom of Abraham, rejoicing in light and glory, he cried aloud: Father Abraham, have mercy on me who am condemned in the fire, and grievously tormented in my tongue!
 
 Thou didst enjoy the riches of life, rejoicing, Abraham said unto the rich man; for this cause art thou tormented here eternally, being in the fire, but Lazarus the poor rejoices in unending joy!
@@ -129,7 +129,7 @@ I have become rich through the deceit of life, even as the rich man who spent hi
 *Theotokion:*
 Having acquired maternal boldness toward thy Son, O All-Pure One, despise not, we pray, a kin-like providence for us; for we Christians offer thee, and thee alone, as an acceptable propitiation unto the Master.
 
-*Another [Canon of the Saint]. Heirmos: "Of Thy manifestation, O Christ:"*
+*Another [Canon of the Saint]. Irmos: "Of Thy manifestation, O Christ:"*
 Moses was glorified of old on Sinai, having mystically seen the back parts of God, depicting an astonishing mystery; and now Mary, having warmly fallen down before the most pure image of the jar that received the Manna, leads an angelic life.
 
 Desiring to see the temple of Thy majesty after the manner of the Psalms, and the spiritual habitation of Thy glory, she who had defiled Thy temple: by the spiritual prayers, O Christ, of Her that was Thy temple without knowing man, make me a temple of the Creative Spirit!
@@ -139,7 +139,7 @@ She who with the hook of the flesh caught the eyes of many through fleeting plea
 *Theotokion:*
 Taught the mystery concerning thee through mystical divine utterances, O All-Pure One, the choir of prophets foretold thee in diverse manners; and Mary, having fallen down before the most pure image of the jar that received the Manna, is now a surety for sinners unto God!
 
-*Ode 6. Heirmos: "Cleanse me, O Savior:"*
+*Ode 6. Irmos: "Cleanse me, O Savior:"*
 The rich man condemned himself to the fiery flame by a life of pleasure; but Lazarus the poor, having chosen poverty in this life, was accounted worthy of unending joy.
 
 Lazarus was accounted worthy of the bosom of Abraham, enjoying eternal life; but the rich man was condemned to the fire, suffering in soul and body.
@@ -150,7 +150,7 @@ The rich man is condemned to the fire because of Lazarus; condemn not me, the wr
 *Theotokion:*
 May we be delivered from grievous transgressions by thy prayers, O pure Mother of God; and may we obtain the divine illumination of the Son of God, Who was ineffably incarnate of thee!
 
-*Another [Canon of the Saint]. Heirmos: "The lowest abyss:"*
+*Another [Canon of the Saint]. Irmos: "The lowest abyss:"*
 The angelic hosts rejoice, O Mary, beholding in thee a way of life equal to their own, O venerable woman, and they shout glory unto the Lord.
 
 The legions of dark demons are dismayed at the steadfastness of thy patient endurance, seeing how a woman, gloriously naked and all alone, was able to prevail.
@@ -166,7 +166,7 @@ Though formerly filled with all manner of defilement, today through repentance s
 *Ikos:*
 The ewe-lamb and daughter of Christ let us praise now in hymns, the ever-memorable Mary, who appeared as a lamb from Egypt, and having escaped from all their delusion, she alone was offered to the Church as a perfect growth, striving through abstinence and prayer beyond the measure of human nature; therefore the one Sovereign Ruler exalted the life and deeds of Mary all-glorious!
 
-*Ode 7. Heirmos: "The Children coming forth from Judea:"*
+*Ode 7. Irmos: "The Children coming forth from Judea:"*
 Even as Job of old lay in a dunghill of worms and filth, so also did Lazarus sit before the gates of the rich man, crying: Blessed art Thou, O God of our fathers!
 
 Lazarus, rolling of old before the gates of the unmerciful man, desired the crumbs of his table, but no one gave unto him; and instead of these, he found the bosom of Abraham.
@@ -176,7 +176,7 @@ Deliver me, I pray, O my Christ, from the portion of the unmerciful rich man; an
 *Theotokion:*
 Having been incarnate from a virginal womb, Thou didst appear for our salvation; therefore, knowing Thy Mother to be the Theotokos, we cry in thanksgiving: Blessed art Thou, O God of our fathers!
 
-*Another [Canon of the Saint]. Heirmos: "The Children in Babylon:"*
+*Another [Canon of the Saint]. Irmos: "The Children in Babylon:"*
 The greatest among the fathers, the wise Zosimas, wandering through the wilderness, was accounted worthy to behold the venerable woman; and he cries: Blessed art Thou, O God of our fathers!
 
 === LEAF p417 ===
@@ -187,7 +187,7 @@ Having put to death the surges of thy passions, O blessed one, thou hast now spe
 *Theotokion:*
 Thou didst conceive ineffably, remaining a virgin, O All-Pure One, and didst bear unto the world salvation, Christ our God; therefore we, all the faithful, magnify thee with hymns!
 
-*Ode 8. Heirmos: "Sevenfold the furnace:"*
+*Ode 8. Irmos: "Sevenfold the furnace:"*
 Of old the rich man, the wretched one, was brightly arrayed in scarlet raiment, and fine linen, and purple; but Lazarus the poor lay grievously at his gates, desiring to be filled with the crumbs falling from the table, and no one gave unto him; therefore he reigns together with Christ in glory!
 
 Lazarus lay at the gates of the rich man, rotting in body with sores, and he desired to be satisfied with food, and no one gave unto him; but even the dogs compassionately licked his rot and sores with their tongue; therefore was he accounted worthy of the paradise of delight!
@@ -197,7 +197,7 @@ I have grown rich in pleasures, even as the rich man of old, clothing myself eve
 *Triadikon:*
 The Thrice-Radiant Godhead, the single shining Ray from one three-hypostatic Nature: the Unoriginate Father, the Consubstantial Word with the Father, and the Co-existing, Consubstantial Spirit: bless, ye children; praise in song, ye priests; let the people supremely exalt unto all ages!
 
-*Another [Canon of the Saint]. Heirmos: "Be astonished in fear, O heaven:"*
+*Another [Canon of the Saint]. Irmos: "Be astonished in fear, O heaven:"*
 Thou Who searchest the depths of the heart, Who foreknowest all that is ours before being: Thou didst snatch away from the violent life her who fled unto Thee, O Savior, who urgently and unceasingly cries unto Thy love for mankind: Ye priests, bless; ye people, supremely exalt unto all ages!
 
 O the honorable change, the turning of thyself unto that which is better, O honorable one! O divine love, which hated carnal pleasures! O fervent and divine faith, O all-lauded Mary! Whom we faithfully praise and supremely exalt unto the ages!
@@ -207,7 +207,7 @@ Thou hast found the recompense of thy sufferings and the reward of thy labors, O
 *Theotokion:*
 Renew me entirely for the sake of goodness in thy womb, O Pure One, having not corrupted the properties of His nature, as Master of all the ages; therefore as the cause of our salvation we sing of thee in hymns unto all ages!
 
-*Ode 9. Heirmos: "Thee, who knewest not wedlock:"*
+*Ode 9. Irmos: "Thee, who knewest not wedlock:"*
 Make me poor Lazarus, O Christ, I pray Thee, destroying my desires for pleasures, as Thou art God by nature; and make me rich in virtues, that in faith with hymnody I may magnify Thee!
 
 === LEAF p418 ===
@@ -218,7 +218,7 @@ We have all learned well the instructive parable; let all of us who are faithful
 *Theotokion:*
 Thee who didst hold in thine arms the invisible God Who is praised in the heavens by all creation, and Who through thee ever grants salvation unto us, we magnify in faith!
 
-*Another [Canon of the Saint]. Heirmos: "Weep not for Me, O Mother:"*
+*Another [Canon of the Saint]. Irmos: "Weep not for Me, O Mother:"*
 Easily didst thou endure the toil of the wilderness, O mother, being strengthened by the mighty power of Christ; for the foul thoughts that assailed thee, thou didst extinguish by streams of divine tears, O pure one, summit of ascetics, boast of the venerable!
 
 With the most radiant beams the Virgin and Pure One, who alone bore Christ the Light, enlightens thee; she makes thee fearsome unto enemies, O honorable one, and manifests thee clearly unto all, O Mary, beauty of sufferers, confirmation of the venerable!

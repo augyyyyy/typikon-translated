@@ -5,7 +5,7 @@ We have acquired thee as a wall of refuge, and the all-perfect salvation of soul
 *Troparion:*
 Upon a bed now do I lie in infirmity, and there is no healing for my flesh; but O thou who didst bear God and the Savior of the world, and the Deliverer from diseases, I pray thee, who art good: raise me up from the corruption of diseases!
 
-*Another Heirmos:*
+*Another Irmos:*
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou hear me, O God of my salvation![^95]
 
 *Troparion:*
@@ -29,7 +29,7 @@ Having received thy calling from on high in a most glorious manner, thou didst i
 === LEAF p52 ===
 ...of endeavors! Rejoice, O mind delighting in ineffable thoughts! Rejoice, having piously amazed all creation! Rejoice, through whom demons were put to shame! Rejoice, through whom every passion was mortified! Rejoice, O spring of life-flowing waters! Rejoice, O deliverer of those who faithfully cry unto thee: Rejoice, O father Athanasius!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The youths who had arrived from Judea in Babylon of old, by faith in the Trinity trod down the flame of the furnace, singing: O God of our fathers, blessed art Thou![^98]
 
 *Troparion:*
@@ -44,7 +44,7 @@ Thou hast shown forth her that bare Thee as a treasure of salvation, and a fount
 *Troparion:*
 Deign, O Mother of God, to heal the bodily weaknesses and soul-diseases of those who with love approach thy protection, O Virgin, who didst bear Christ the Savior for us!
 
-*Another Heirmos:*
+*Another Irmos:*
 The fire was put to shame before God's condescension in Babylon of old; therefore the youths in the furnace, dancing with joyful foot as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers![^99]
 
 *Troparion:*
@@ -60,7 +60,7 @@ Knowing thee as a universal star and an unwaning luminary of monastics, a helper
 Desiring to see the ineffable glory of thy Son and God, O Mother of God, thy pleasing servant, taking up His precious Cross upon his shoulder, followed His life-bearing and divine steps.
 
 === LEAF p53 ===
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Hymn the King of heaven, Whom the angelic hosts sing of, and supremely exalt Him unto all ages![^100]
 
 *Troparion:*
@@ -75,7 +75,7 @@ Thou pourest forth a wealth of healings unto those who faithfully sing of thee, 
 *Troparion:*
 Thou drivest away the assaults of temptations and the onsets of passions, O Virgin; therefore we sing of thee unto all ages!
 
-*Another Heirmos:*
+*Another Irmos:*
 Sevenfold did the Chaldean tormentor furiously kindle the furnace for the godly ones; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, sing; ye people, supremely exalt Him unto all ages![^101]
 
 *Troparion:*
@@ -90,7 +90,7 @@ Having assembled today, we worthily praise thee and honor the shrine of thy reli
 *Theotokion:*
 Even as Elijah settled in Carmel of old,[^103] so also in Mount Athos, practicing stillness, thou didst desire to be alone with God; and illumined by divinely-sovereign visions, thou didst appear as a pleasing servant unto the pure Mother of God, crying unto her with the Archangel: Rejoice![^104]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Truly do we confess thee to be the Mother of God, who through thee have been saved, O pure Virgin, magnifying thee together with the bodiless choirs.[^105]
 
 *Troparion:*
@@ -108,7 +108,7 @@ With the rays of thy light enlighten, O Virgin, driving away the gloom of ignora
 *Troparion:*
 Heal him who has been brought low in the place of affliction of infirmity, O Virgin, transforming him from sickness unto health!
 
-*Another Heirmos:*
+*Another Irmos:*
 At this the heaven was struck with awe, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the ranks of angels and men magnify thee as the Mother of God.[^107]
 
 *Troparion:*
@@ -178,7 +178,7 @@ The undefiled heifer, seeing the Calf willingly nailed upon the Tree, weeping pi
 A dweller of the wilderness, and in the body an angel, and a wonderworker wast thou shown to be, O our God-bearing father Sisoes; having received heavenly gifts through fasting, vigil, and prayer, thou healest the diseased and the souls of those who run unto thee in faith: Glory to Him Who gave thee strength! Glory to Him Who crowned thee! Glory to Him Who operates healing for all through thee!
 
 *Canon, Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone is gloriously glorified.[^121]
 
 *Troparion:*
@@ -196,7 +196,7 @@ Save me...
 === LEAF p57 ===
 ...who am tempest-tossed in the storm of all pleasures, O thou who didst bear the Savior, the Calm of all, O all-undefiled one!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou art the confirmation of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee![^122]
 
 *Troparion:*
@@ -220,7 +220,7 @@ Fervent protectress and invincible, sure and unashamed hope, wall and covering a
 *Stavrotheotokion:*
 By the Cross of thy Son, O thou who art full of God's grace, all the deceit of idols was abolished, and the demonic power was trodden down; therefore, we the faithful ever duly sing of thee and bless thee, and truly confessing thee to be the Mother of God, we magnify thee!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard the mystery of Thy dispensation, O Lord; I have understood Thy works, and I have glorified Thy Divinity.[^124]
 
 *Troparion:*
@@ -238,7 +238,7 @@ As the mountain unhewn did Habakkuk foresee thee of old, O all-undefiled one,[^1
 === LEAF p58 ===
 ...and renewed us who were corrupted.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Rising early at dawn we cry unto Thee, O Lord: Save us! For Thou art our God, and we know no other besides Thee.[^127]
 
 *Troparion:*
@@ -253,7 +253,7 @@ An expeller of unclean spirits wast thou shown to be, O father, for thou wast a 
 *Theotokion:*
 Having given birth unto the unwaning Sun, O Mother of God, wholly enlighten me who am darkened by passions!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou hear me, O God of my salvation![^129]
 
 *Troparion:*
@@ -271,7 +271,7 @@ O Mary, pure vessel of virginity, cleanse my mind from passionate darkening, and
 *Kontakion, Tone 4, Podoben: "Thou Hast Appeared Today" (Ꙗ҆ви́лсѧ є҆сѝ):*
 Having striven ascetically, thou wast seen as an angel upon earth, ever illumining the thoughts of the faithful with divine signs, O venerable one; therefore in faith do we honor thee, O Sisoes!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Hebrew youths in the furnace boldly trod down the flame and changed the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto ages![^131]
 
 *Troparion:*
@@ -286,7 +286,7 @@ With the divine fire of temperance thou didst burn up the thorns of sin, and did
 *Theotokion:*
 Save me, O Mother of the Savior, who am held fast by the depth of transgressions; and snatch me from every malice of the enemy, that being saved, I may magnify thy protection!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Sevenfold did the Chaldean tormentor furiously kindle the furnace for the godly ones; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, sing; ye people, supremely exalt Him unto all ages![^132]
 
 *Troparion:*
@@ -301,7 +301,7 @@ Cleanse my soul, which is dominated by passions, by thy sacred prayers unto God,
 *Theotokion:*
 Having been purified by the Spirit, thou didst receive into thy womb the Creator of human nature, and didst ineffably give birth unto Him, O pure Maiden; unceasingly singing of Him, we sing: Ye youths, bless; ye priests, sing; ye people, supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Every ear was struck with awe at the ineffable condescension of God: that the Most High willingly came down even unto the flesh, becoming man from the virginal womb; therefore we the faithful magnify the most pure Mother of God.[^133]
 
 *Troparion:*

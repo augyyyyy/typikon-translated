@@ -58,7 +58,7 @@
 
 *On Tuesday at Small Compline.*
 *Supplicatory Canon to the Most Holy Mother of God, Tone 7.*
-*Ode 1. Heirmos:* At Thy nod the watery nature, before easily poured forth, was changed into earthly form, O Lord; therefore Israel, having journeyed on foot without wetting his feet, sings unto Thee a song of victory [cf. Exod. 14:21–22].
+*Ode 1. Irmos:* At Thy nod the watery nature, before easily poured forth, was changed into earthly form, O Lord; therefore Israel, having journeyed on foot without wetting his feet, sings unto Thee a song of victory [cf. Exod. 14:21–22].
 
 *Refrain: Most Holy Lady Mother of God, save us.*
 
@@ -70,7 +70,7 @@
 
 *Both now...* Thou didst appear unto Moses at the bush, O Word of God, burning as fire, and yet utterly unconsumed, prefiguring Thy birth from the Virgin, for whose sake Thou didst take the form of man [cf. Exod. 3:2].
 
-*Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. LXX Ps. 32:6].
+*Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. LXX Ps. 32:6].
 
 *Troparion 1:* Him Who was lifted up upon the Cross and cast down hades, O Mother of God: diligently entreat Him for those who ever faithfully hymn thee with sacred voices and songs, O hope of the world and defense of the faithful.
 
@@ -83,7 +83,7 @@
 
 *Both now...* Having unchangeably become like unto men in all things, O Word of God, Thou didst manifestly come forth from the pure Virgin, and didst reveal unto all the thrice-radiant Godhead in one undifferentiated essence and unchangeable hypostases.
 
-*Ode 4. Heirmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God: I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
+*Ode 4. Irmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God: I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* Extend thy mercy and tender compassion over thy servants, O Pure One, who ever pray thee, delivering them from fearful torments by thy prayers.
 
@@ -93,7 +93,7 @@
 
 *Both now...* Being not separated from the Father's bosom, and incarnate of the Virgin, O Christ God: preserve Thy flock belonging to Thy dispensation, which venerates Thy divine icons.
 
-*Ode 5. Heirmos:* Night without light is unto the unbelieving, O Christ, but enlightenment unto the faithful in the sweetness of Thy words; therefore unto Thee I rise early at dawn, and hymn Thy Godhead.
+*Ode 5. Irmos:* Night without light is unto the unbelieving, O Christ, but enlightenment unto the faithful in the sweetness of Thy words; therefore unto Thee I rise early at dawn, and hymn Thy Godhead.
 
 *Troparion 1:* Thee I pray, O pure Virgin, to deliver my soul from dark sin, and to illumine it with the divine ray of repentance of thy mercy.
 
@@ -104,7 +104,7 @@
 *Both now...* Knowing thee to be the Mother of God, O Pure One, and our defense, we set thee forward as the mediatress of our salvation unto the compassionate Lord.
 
 === LEAF p805 ===
-*Ode 6. Heirmos:* I cried aloud unto Thee, O Lord, when I was in affliction, and Thou didst lead up my life, O Abundant in mercy [cf. Jonah 2:3, 7].
+*Ode 6. Irmos:* I cried aloud unto Thee, O Lord, when I was in affliction, and Thou didst lead up my life, O Abundant in mercy [cf. Jonah 2:3, 7].
 
 *Troparion 1:* Pray thy Son, O Sovereign Lady, Who was lifted up upon the Cross and delivered men from corruption, that we may be saved.
 
@@ -118,7 +118,7 @@
 
 *Sessional Hymn, Tone 7:* Unceasingly pray Christ God, Who was crucified for our sake and cast down the dominion of death, O Virgin Mother of God, that He may save our souls.
 
-*Ode 7. Heirmos:* The children showed the burning furnace of old to be pouring forth dew, as they hymned the one God and said: Exalted and most glorious is the God of our fathers [cf. Dan. 3:50].
+*Ode 7. Irmos:* The children showed the burning furnace of old to be pouring forth dew, as they hymned the one God and said: Exalted and most glorious is the God of our fathers [cf. Dan. 3:50].
 
 *Troparion 1:* In perplexity, and sorrows, and tribulations, O Most-pure One, I call upon thee fervently from my heart: come quickly and deliver me, and grant me consolation, O Pure One.
 
@@ -128,7 +128,7 @@
 
 *Both now...* Having acquired a soul deadened by grievous transgressions, I pray thee, O Sovereign Lady, who didst put hades to death by thy childbearing: quicken me by patterns of repentance.
 
-*Ode 8. Heirmos:* Christ, Who is truly God, and the Cause of the nature of all things, we highly exalt, and we glorify Him unto all ages.
+*Ode 8. Irmos:* Christ, Who is truly God, and the Cause of the nature of all things, we highly exalt, and we glorify Him unto all ages.
 
 *Troparion 1:* Save me, O Most-pure One, from tribulations and corruption and passions; for unto thee do I flee, my hope and divine salvation.
 
@@ -139,7 +139,7 @@
 
 *Both now...* Let us sing of the Virgin, alone blessed among women, highly exalting Christ and glorifying Him unto all ages [cf. Luke 1:28].
 
-*Ode 9. Heirmos:* Mother of God and Virgin, who didst bear and yet remain a Virgin again: this is not a work of nature, but of God's condescension; therefore, as the only one accounted worthy of God's marvelous wonders, thee do we ever magnify.
+*Ode 9. Irmos:* Mother of God and Virgin, who didst bear and yet remain a Virgin again: this is not a work of nature, but of God's condescension; therefore, as the only one accounted worthy of God's marvelous wonders, thee do we ever magnify.
 
 *Troparion 1:* The Mother of God brings supplication unto Thee for me, O Master Christ: receiving her, deliver me from every torment.
 
@@ -188,7 +188,7 @@
 *Glory... Both now... Stavrotheotokion:* Ever guarded by the Cross of thy Son, O Virgin, we escape the assaults of demons; therefore, as is meet, hymning thee we glorify thee, O all-hymned Mother of God.
 
 *Canon to the Honorable and Life-Giving Cross of the Lord. (Whose acrostic is: The planted Cross hath uprooted deception.) By Lord Joseph.*
-*Tone 7. Ode 1. Heirmos:* At Thy nod the watery nature, before easily poured forth, was changed into earthly form, O Lord; therefore Israel, having journeyed on foot without wetting his feet, sings unto Thee a song of victory [cf. Exod. 14:21–22].
+*Tone 7. Ode 1. Irmos:* At Thy nod the watery nature, before easily poured forth, was changed into earthly form, O Lord; therefore Israel, having journeyed on foot without wetting his feet, sings unto Thee a song of victory [cf. Exod. 14:21–22].
 
 *Refrain: Glory to Thee, O Lord, to Thy Cross and crucifixion.*
 
@@ -206,7 +206,7 @@
 *Theotokion:* The handwriting of Adam was torn up, didst thou cry aloud, O most pure Sovereign Lady, when Thou, O Son, wast pierced with the spear; therefore I hymn Thy suffering, which hath poured forth dispassion unto all, O Master [cf. Col. 2:14; John 19:34].
 
 *Another Canon, to the Most Holy Mother of God. By Joseph.*
-*Tone 7. The same Heirmos.*
+*Tone 7. The same Irmos.*
 
 *Troparion 1:* Preserve thy people who hymn thy greatness with love, O Mother of God, and deliver them from harm; for thou art the protectress, pure guide, and establishment of all.
 
@@ -216,7 +216,7 @@
 
 *Troparion 4:* Having borne the Sun of righteousness unto the world, drive away the darkness from those who hymn thee with faith, O Maiden, in this thy radiant and holy temple, O All-immaculate One [cf. Mal. 4:2].
 
-*Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. LXX Ps. 32:6].
+*Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. LXX Ps. 32:6].
 
 *Troparion 1:* O Thou Who didst stretch out the heaven like a curtain: Thou didst spread out Thy hands upon the tree, O Jesus, healing the intemperance of Adam's hand in sin, as Thou art merciful, and snatching all from the hand of the deceitful warrior [cf. LXX Ps. 103:2].
 
@@ -231,7 +231,7 @@
 
 *Theotokion:* Beholding the Lamb Who came willingly unto His passion to be slain, the Mother and Ewe-lamb shed fountains of tears, saying: What is this, O sacred Child? How art Thou put to death, providing to quicken all the dead?
 
-*Canon to the Mother of God. The same Heirmos.*
+*Canon to the Mother of God. The same Irmos.*
 
 *Troparion 1:* Grant unto thy servants, O Pure One, saving petitions in this thy divine temple, wherein thou hast shown forth a fount of wonders, ever pouring forth by divine visitation, and deliver them from eternal torment.
 
@@ -241,7 +241,7 @@
 
 *Troparion 4:* O noetic Ark, who truly didst bear the incorruptible Manna unto the world: come into the midst of us in this hour, O Virgin, and change us from all defilement, who purely call thee blessed [cf. Heb. 9:4].
 
-*Ode 4. Heirmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God: I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
+*Ode 4. Irmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God: I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* Having appeared as man upon earth, Thou didst make men heavenly; for being lifted up upon the tree, O Master, Thou didst raise up together with Thyself all who hymn Thy sufferings [cf. John 12:32].
 
@@ -254,7 +254,7 @@
 
 *Theotokion:* Make supplication for us unto Him Who was incarnate of thee, O Mother of God, that we who glorify His passions may find help in time of affliction.
 
-*Canon to the Mother of God. The same Heirmos.*
+*Canon to the Mother of God. The same Irmos.*
 
 *Troparion 1:* Thee Habakkuk proclaimed of old as the mountain overshadowed by virtues, O most pure Mother of God, which overshadows all, O Sovereign Lady, from the burning heat of the malice of the primal warrior [cf. Hab. 3:3].
 
@@ -264,7 +264,7 @@
 
 *Troparion 4:* By thy fervent and honorable visitation, O Virgin, save all who with love flee unto thy defense, O Sovereign Lady: visit them and grant petitions that lead unto life.
 
-*Ode 5. Heirmos:* O Lord my God, rising early from the night unto Thee I pray: grant me forgiveness of my transgressions, and direct my paths unto the light of Thy commandments, I pray [cf. Isa. 26:9].
+*Ode 5. Irmos:* O Lord my God, rising early from the night unto Thee I pray: grant me forgiveness of my transgressions, and direct my paths unto the light of Thy commandments, I pray [cf. Isa. 26:9].
 
 *Troparion 1:* Thou didst accept crucifixion for the taking away of evils, O Word of God; and Thou didst taste of gall, destroying the bitter harm of the sweet food of old: Glory to Thy great tender compassion! [cf. Matt. 27:34; Gen. 3:6].
 

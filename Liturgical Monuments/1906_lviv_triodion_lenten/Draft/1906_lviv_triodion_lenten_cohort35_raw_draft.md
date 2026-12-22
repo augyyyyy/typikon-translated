@@ -35,7 +35,7 @@ The Ewe-lamb, beholding Thee, the Blameless Shepherd, lifted up upon the Tree, w
 
 *Canon from the Menaion, and the present Triodion [triode], by Lord Joseph. And the biblical canticle is recited.*
 
-*Ode 3, Tone 8. Heirmos: "Of the heavenly vault" (Нбⷭ҇нагѡ крꙋ́га):*[^1009]  
+*Ode 3, Tone 8. Irmos: "Of the heavenly vault" (Нбⷭ҇нагѡ крꙋ́га):*[^1009]  
 *Troparia:*  
 *Glory to Thee, our God, glory to Thee.*  
 Having condemned enmity, upon the Cross Thou didst stretch out Thy hands, O Righteous Judge: now also save me, the prodigal, who am condemned by transgressions, O Savior, who have embittered Thee, the Longsuffering One!
@@ -49,7 +49,7 @@ As of old Thou didst open the ears of the deaf-mute, open the ears of my soul wh
 *Theotokion:*  
 Saving Gate, Bridge unto God, Intercessor for Christians, All-immaculate Sovereign Lady: as I am encompassed by the afflictions of life and tempest-tossed, guide me, O Maiden!
 
-*Another Canon, by Lord Theodore, Tone 2. Heirmos: "My barren mind" (Непло́дствовавшїй мо́й ᲂу҆́мъ):*[^1010]  
+*Another Canon, by Lord Theodore, Tone 2. Irmos: "My barren mind" (Непло́дствовавшїй мо́й ᲂу҆́мъ):*[^1010]  
 *Troparia:*  
 *Glory to Thee, our God, glory to Thee.*  
 Because of the tender mercy of Thy compassions having ascended the Cross, Thou didst draw me out from the pit of passions, and hast raised me, O Christ, unto heavenly things!
@@ -66,13 +66,13 @@ Who among the earthborn is able worthily to praise thee, O Virgin Mother? For am
 *Glory to Thee, our God, glory to Thee.*  
 Thou wast lifted up upon the Cross, Thou wast pierced in the side, Thou didst taste of gall for my sake, O Jesus, embittered by the transgression!
 
-*Heirmos:*  
+*Irmos:*  
 My barren mind show Thou fruitful, O God, Cultivator of good things, Planter of what is good, through Thy tender-heartedness!
 
 === LEAF p343 ===
 *At Matins (continued):*
 
-*Ode 8, Tone 8. Heirmos: "Sevenfold the furnace" (Седмери́цею пе́щь):*[^1011]  
+*Ode 8, Tone 8. Irmos: "Sevenfold the furnace" (Седмери́цею пе́щь):*[^1011]  
 *Troparia:*  
 *Glory to Thee, our God, glory to Thee.*  
 Looking upon me with Thine unslumbering eye, have compassion, O Thou Who didst bow Thy head upon the Cross and willingly sleepest, and didst dispel the darkness of sin, O Christ, Who art the Light of righteousness, upon me who am held fast by the slumber of despondency, and slave unto sleep upon the bed of pleasurable passions!
@@ -86,7 +86,7 @@ Cast off the drunkenness of passions, and seek the cleansing of tears through fa
 *Theotokion:*  
 All-pure Mother of God, cleanse the wounds and the sinful corruptions of my soul, washing them with the springs from the side of Thy Child, and purifying them with streams from them; for unto thee do I cry, and unto thee do I flee, and upon thee do I call, O Full of Grace!
 
-*Another [Canon]. Heirmos: "With voices angelic" (Гла́сы а҆́гг҃льскими):*[^1012]  
+*Another [Canon]. Irmos: "With voices angelic" (Гла́сы а҆́гг҃льскими):*[^1012]  
 *Troparia:*  
 *Glory to Thee, our God, glory to Thee.*  
 Him Who was crucified in the flesh, and in His Godhead suffered not, Jesus, the Angels praise, and we, the earthborn, unto all ages!
@@ -104,10 +104,10 @@ With praises, O Pure One, all generations brightly honor thee; for thou hast giv
 Thou didst endure to suffer all things for one reason: that I might be saved, O Christ: I sing of Thy crucifixion, the nails, and the slaying, unto all ages!
 
 *We praise, we bless, we worship the Lord.*  
-*Heirmos:*  
+*Irmos:*  
 Him Who is glorified with voices angelic in the heavens, let us, the earthborn, praise, saying: God, unto all ages!
 
-*Ode 9, Tone 8. Heirmos: "Heaven was dismayed at this" (Оу҆жасе́сѧ ѡ҆ се́мъ нб҃о):*[^1013]  
+*Ode 9, Tone 8. Irmos: "Heaven was dismayed at this" (Оу҆жасе́сѧ ѡ҆ се́мъ нб҃о):*[^1013]  
 *Troparia:*  
 *Glory to Thee, our God, glory to Thee.*  
 Beholding Thee stretched out upon the Cross, the sun hid its rays, and all the earth was shaken with trembling, O All-merciful One, seeing Thee willingly suffering, Who art by nature impassible; therefore I pray Thee: Heal the passions of my soul, as Thou art the Physician, O Christ!
@@ -125,7 +125,7 @@ Held fast by the winter of temptations, and drowning in the surges of passions, 
 *Theotokion:*  
 Thou didst conceive without seed, O Virgin, the Word of God Who fashioned all things, without fleshly desires; and without corruption hast thou given birth, without motherly pangs: therefore confessing thee as the Mother of God with tongue and heart, we magnify thee!
 
-*Another [Canon]. Heirmos: "Thy virginity, O Theotokos" (Дѣ́вство твоѐ Бцⷣе):*[^1014]  
+*Another [Canon]. Irmos: "Thy virginity, O Theotokos" (Дѣ́вство твоѐ Бцⷣе):*[^1014]  
 *Troparia:*  
 *Glory to Thee, our God, glory to Thee.*  
 Willingly hast Thou endured to be crucified, O our Savior, that Thou mightest grant life unto all, delivering them from death!
@@ -142,7 +142,7 @@ A most glorious wonder, and an awesome report: how and as a Mother dost thou giv
 *Glory to Thee, our God, glory to Thee.*  
 I praise Thy spear, I sing also of Thy nails, the sponge, the reed, the Cross, whereby Thou hast saved me, O Jesus God!
 
-*Heirmos:*  
+*Irmos:*  
 Thy virginity, O undefiled Theotokos, which the divine fire consumed not, we magnify!
 
 *Exapostilarion of the Tone.*

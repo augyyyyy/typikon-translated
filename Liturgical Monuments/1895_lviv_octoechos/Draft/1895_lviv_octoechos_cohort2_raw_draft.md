@@ -1,5 +1,5 @@
 === LEAF p11 ===
-*Ode 7. Heirmos (continued):* ...manifestly, and chanting in harmony, they sang the hymn: Blessed art Thou, O God of our fathers!
+*Ode 7. Irmos (continued):* ...manifestly, and chanting in harmony, they sang the hymn: Blessed art Thou, O God of our fathers!
 
 *Troparion 1:* Passing through Thine impassable gates, O Queen of all, the Pre-eternal One preserved Thy tokens pure and intact, pure also after childbirth [LXX Ezek. 44:2]. Therefore we cry aloud: Blessed art Thou, O God of our fathers!
 
@@ -13,7 +13,7 @@
 
 *Troparion 4:* Serving the Trinity in unity in Orthodox manner, we earthly dwellers, proclaiming thee as the pure Virgin Mother who didst bear God in the flesh, divinely sing: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:* The furnace dewy with fire showed forth of old an image of a transcendent marvel; for the fire burned not the young children, showing forth the seedless, divine childbirth of Christ from the Virgin [LXX Dan. 3:24–27]. Therefore let us sing aloud in praise: Let all creation bless the Lord, and exalt Him supremely unto all ages [LXX Dan. 3:57]!
+*Ode 8. Irmos:* The furnace dewy with fire showed forth of old an image of a transcendent marvel; for the fire burned not the young children, showing forth the seedless, divine childbirth of Christ from the Virgin [LXX Dan. 3:24–27]. Therefore let us sing aloud in praise: Let all creation bless the Lord, and exalt Him supremely unto all ages [LXX Dan. 3:57]!
 
 *Troparion 1:* The all-true word of the priest prefigured thy childbirth, O Virgin! For in truth thou didst give birth to the Word of God, and the Virgin womb through which God passed was not opened; therefore, rejoicing, as is due, we chant in harmony unto thee as the Mother of God, and exalt the pure one supremely unto all ages.
 
@@ -30,7 +30,7 @@
 
 *Troparion 4:* Of old, Aaron's rod that budded prefigured thee, O Virgin [Num. 17:8]; for thou alone didst bring forth an offshoot without a husband, having now received into thy womb the heavenly rain [LXX Ps. 71:6]. Therefore, rejoicing, we all chant unto thee as the Mother of God, as is due, and exalt thee supremely unto all ages.
 
-*Ode 9. Heirmos:* Ineffable is the mystery of the Virgin: for she was shown forth as heaven, and the Cherubic throne, and the light-bearing bridal chamber of Christ God, the Almighty [LXX Ezek. 1:26, 10:1]. Her do we piously magnify as the Mother of God.
+*Ode 9. Irmos:* Ineffable is the mystery of the Virgin: for she was shown forth as heaven, and the Cherubic throne, and the light-bearing bridal chamber of Christ God, the Almighty [LXX Ezek. 1:26, 10:1]. Her do we piously magnify as the Mother of God.
 
 *Troparion 1:* Most glorious is the mystery of the Virgin: for Him Whom the supreme heavenly majesties could not contain, she contained in her womb [3 Kings 8:27]. Therefore, having come together, we call her blessed, and faithfully rejoicing we magnify her.
 
@@ -62,7 +62,7 @@
 *Canon to the Holy and Life-Originating Trinity.*
 *(Whose acrostic is: I sing to Thee, O single three-sun nature. The work of Metrophanes).*
 
-*Ode 1. Heirmos:* Thy victorious right hand hath been glorified in strength in a manner befitting God [LXX Exod. 15:6]; for, O Immortal One, as almighty it shattered the adversaries, forging anew for the Israelites a path through the deep [LXX Exod. 14:21–22, 15:1–19].
+*Ode 1. Irmos:* Thy victorious right hand hath been glorified in strength in a manner befitting God [LXX Exod. 15:6]; for, O Immortal One, as almighty it shattered the adversaries, forging anew for the Israelites a path through the deep [LXX Exod. 14:21–22, 15:1–19].
 
 *Refrain: Most Holy Trinity, our God, glory to Thee.*
 
@@ -78,7 +78,7 @@
 
 *Troparion 4:* Mind indeed is the unbegotten Father (as was figuratively foretold by the all-wise), and the Word is the co-unoriginate consubstantial Son, and the Holy Spirit, Who in the Virgin effected the incarnation of the Word [Luke 1:35].
 
-*Ode 3. Heirmos:* Thou Who alone knowest the weakness of human nature, and didst compassionately take form therein: gird me with power from on high [LXX Ps. 17:33, Luke 24:49], that I may cry unto Thee: Holy is the living temple of Thine ineffable glory, O Lover of mankind!
+*Ode 3. Irmos:* Thou Who alone knowest the weakness of human nature, and didst compassionately take form therein: gird me with power from on high [LXX Ps. 17:33, Luke 24:49], that I may cry unto Thee: Holy is the living temple of Thine ineffable glory, O Lover of mankind!
 
 *Troparion 1:* Thou Who of old didst manifestly appear unto Abraham as tri-hypostatic, yet single in the nature of Godhead [Gen. 18:1–3], didst prefigure the most true theology; and faithfully
 
@@ -105,7 +105,7 @@
 
 *Glory... Both now... Theotokion:* Guide us into the way of repentance, who ever turn aside unto the trackless ways of evils and anger the all-good Lord, O unwedded, blessed Mary, refuge of despairing men, dwelling-place of God!
 
-*Ode 4. Heirmos:* Having with clairvoyant eyes perceived thee as the mountain overshadowed by the grace of God, Habakkuk proclaimed that from thee should come forth the Holy One of Israel, for our salvation and renewal [LXX Hab. 3:2–3].
+*Ode 4. Irmos:* Having with clairvoyant eyes perceived thee as the mountain overshadowed by the grace of God, Habakkuk proclaimed that from thee should come forth the Holy One of Israel, for our salvation and renewal [LXX Hab. 3:2–3].
 
 *Troparion 1:* Shine forth upon me, O three-sun divine Principle, with the rays of Thy divinizing illuminations, that in the eyes of my heart there may be envisioned the beauty, which is beyond mind, of Thy divine-originating brightness, and the light-bestowing and sweet communion!
 
@@ -122,7 +122,7 @@
 
 *Troparion 4:* Thou didst give birth unto One of the Trinity, O all-immaculate one, the supreme divine Son Who for our sake was incarnate of thee, illuminating earthly dwellers with the unwaning light and radiances of the three-sun Godhead.
 
-*Ode 5. Heirmos:* O Thou Who didst enlighten the ends of the world with the radiance of Thy coming, O Christ, and didst make them bright by Thy Cross: enlighten with the light of Thy divine knowledge the hearts of those who praise Thee in Orthodox faith!
+*Ode 5. Irmos:* O Thou Who didst enlighten the ends of the world with the radiance of Thy coming, O Christ, and didst make them bright by Thy Cross: enlighten with the light of Thy divine knowledge the hearts of those who praise Thee in Orthodox faith!
 
 *Troparion 1:* O Trinity of single origin, Who didst deign that the first angelic creation should be directly illuminated by the unapproachable rays of Thy beauty [Pseudo-Dionysius]: enlighten with Thy splendors those who in Orthodox faith sing unto Thee!
 
@@ -136,7 +136,7 @@
 
 *Troparion 4:* All the sayings of the prophets prefigured thy childbirth, O all-immaculate one, which is ineffable and hard to declare; which we have known as initiating into the mystery of the single and three-sun Godhead.
 
-*Ode 6. Heirmos:* The lowest abyss hath compassed us about [LXX Jonah 2:6]; there is none to deliver; we were accounted as sheep for the slaughter [LXX Ps. 43:23, Rom. 8:36]. Save Thy people, O our God; for Thou art the strength of the ailing and their restoration!
+*Ode 6. Irmos:* The lowest abyss hath compassed us about [LXX Jonah 2:6]; there is none to deliver; we were accounted as sheep for the slaughter [LXX Ps. 43:23, Rom. 8:36]. Save Thy people, O our God; for Thou art the strength of the ailing and their restoration!
 
 *Troparion 1:* As possessing equal-standing power, O super-essential Trinity, in the sameness of will Thou art a simple and indivisible Unity; do Thou therefore preserve us by Thy power!
 
@@ -159,7 +159,7 @@
 
 *Glory... Both now... Theotokion:* Direct my wretched soul, O pure one, and have compassion on her because of the multitude of transgressions, who hath slipped into the abyss of destruction, O all-blameless one! And in my fearful hour of death, do thou snatch me away from the accusing demons and every torment!
 
-*Ode 7. Heirmos:* We the faithful perceive thee as a noetic furnace, O Mother of God; for as the supremely exalted One saved the three youths [Dan. 3:23–27], so He, the praised and supremely glorified God of our fathers, being whole within thy womb, renewed the world!
+*Ode 7. Irmos:* We the faithful perceive thee as a noetic furnace, O Mother of God; for as the supremely exalted One saved the three youths [Dan. 3:23–27], so He, the praised and supremely glorified God of our fathers, being whole within thy womb, renewed the world!
 
 *Troparion 1:* O Word of God, co-essential radiance of God the Almighty, even as Thou didst promise [John 14:23], make Thine abode in me by divine operation, as Thou art tenderhearted, together with Thy Father and Spirit, and show me to be fearful unto demons and passions. (Twice)
 
@@ -172,7 +172,7 @@
 *Troparion 3:* He Who is borne upon the Cherubic throne, and the King of all, dwelt in thy virginal womb, O all-immaculate one, delivering all from corruption, as the Lover of mankind; but even now preserve me by thy prayers!
 
 === LEAF p17 ===
-*Ode 8. Heirmos:* The furnace dewy with fire showed forth of old an image of a transcendent marvel; for the fire burned not the young children, showing forth the seedless, divine childbirth of Christ from the Virgin [LXX Dan. 3:24–27]. Therefore let us sing aloud in praise: Let all creation bless the Lord, and exalt Him supremely unto all ages [LXX Dan. 3:57]!
+*Ode 8. Irmos:* The furnace dewy with fire showed forth of old an image of a transcendent marvel; for the fire burned not the young children, showing forth the seedless, divine childbirth of Christ from the Virgin [LXX Dan. 3:24–27]. Therefore let us sing aloud in praise: Let all creation bless the Lord, and exalt Him supremely unto all ages [LXX Dan. 3:57]!
 
 *Troparion 1:* By Thy divine nod, O Lord of all, tri-hypostatic and Almighty, Thou didst stretch out the heavens as a curtain [LXX Ps. 103:2]; and Thou didst suspend the depth of the earth by Thine almighty hand [Job 26:7]; therefore strengthen Thy servants also by Thy love and faith, O Lover of mankind, that we may glorify Thee with longing unto ages!
 
@@ -186,7 +186,7 @@
 
 *Troparion 4:* Having inalterably assumed human nature, Thy Son, O all-pure Mother of God, through the exceeding abundance of goodness, having delivered it from ancient corruption, ascended into the heavens [Mark 16:19, Luke 24:51, Acts 1:9]. Unto Him we chant in thanksgiving: Let all creation bless the Lord, and exalt Him supremely unto all ages!
 
-*Ode 9. Heirmos:* The burning bush unburnt showed forth an image of thy pure childbearing [LXX Exod. 3:2]; and now we pray thee to quench the furnace of temptations raging against us, that we may unceasingly magnify thee, O Mother of God!
+*Ode 9. Irmos:* The burning bush unburnt showed forth an image of thy pure childbearing [LXX Exod. 3:2]; and now we pray thee to quench the furnace of temptations raging against us, that we may unceasingly magnify thee, O Mother of God!
 
 *Troparion 1:* O Savior of visible and noetic creation, most holy consubstantial Trinity, save Thy servants from the enemy's assault and malice, and ever preserve Thy flock unharmed by snares!
 
@@ -287,7 +287,7 @@ Unto the Holy Spirit it is meet to bring honor, worship, glory, and dominion, ev
 
 *Both now... the same.*
 
-*Prokimenon, Tone 1:*
+*Prokeimenon, Tone 1:*
 
 *Now will I arise, says the Lord; I will set Myself in salvation, I will not hesitate concerning him [LXX Ps. 11:6].*
 
@@ -321,7 +321,7 @@ Jesus having risen from the tomb, as He foretold, hath given unto us eternal lif
 
 *Canon of the Resurrection, Tone 1.*
 
-*Ode 1. Heirmos:* Thy victorious right hand hath been glorified in strength in a manner befitting God [LXX Exod. 15:6]; for, O Immortal One, as almighty it shattered the adversaries, forging anew for the Israelites a path through the deep [LXX Exod. 14:21–22, 15:1–19].
+*Ode 1. Irmos:* Thy victorious right hand hath been glorified in strength in a manner befitting God [LXX Exod. 15:6]; for, O Immortal One, as almighty it shattered the adversaries, forging anew for the Israelites a path through the deep [LXX Exod. 14:21–22, 15:1–19].
 
 *Refrain: Glory to Thy holy resurrection, O Lord.*
 

@@ -8,7 +8,7 @@ Instructed evangelically by thine ineffable words, O all-blessed Paul, the virgi
 *Theotokion:*
 As a life-bearing cluster pouring forth the sweetness of universal salvation, the Virgin bore Thee, O Christ.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou art the affirmation of those who run unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.[^2117]
 
 *Troparion:*
@@ -38,7 +38,7 @@ As a virgin and the only one among women who without seed didst bear God in the 
 *Stavrotheotokion (continued):*
 Beholding the Lamb and Shepherd and Deliverer upon the Cross, the ewe-lamb exclaimed weeping, and bitterly lamenting cried out: "The world indeed rejoices, receiving deliverance through Thee, but my heart burns within me, beholding Thy crucifixion, which Thou endurest for the tender mercy of Thy loving-kindness. O longsuffering Lord, abyss of mercy and inexhaustible fountain, have compassion, and grant remission of transgressions unto those who in faith hymn Thy divine passions."
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Godhead.[^2120]
 
 *Troparion:*
@@ -56,7 +56,7 @@ Having loved purity, the protomartyr rejected all the fair things of life: riche
 *Theotokion:*
 All we who are enlightened know thee as the Birthgiver of God, O all-pure one: for thou thyself hast borne the Sun of righteousness, O Ever-virgin.[^2122]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Rising early, we cry unto Thee: O Lord, save us; for Thou art our God, and beside Thee we know no other.[^2123]
 
 *Troparion:*
@@ -71,7 +71,7 @@ Thy bashfulness was overcome by divine boldness: for the cloud that appeared kin
 *Theotokion:*
 O Mary, unwedded Birthgiver of God, confound the hopes of enemies, and make glad those who hymn thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will pour out my prayer unto the Lord, and unto Him will I declare my sorrows, for my soul is filled with evils, and my life has drawn nigh unto hades; and like Jonah I pray: Lead me up from corruption, O God![^2125]
 
 *Troparion:*
@@ -96,7 +96,7 @@ Having wounded thy heart with the love of Christ, O virtuous virgin, thou didst 
 *Ikos:*
 Having learned the way of truth from Paul, along which thou didst tread unswervingly, O most marvelous one, and having forsaken thine own kin as a stranger, thou didst follow a stranger with manly mind and countenance. Therefore the Master showed thee forth unto the ends of the earth as the first-sufferer among women passion-bearers; having gone forth unto them, thou didst abide seeking Paul, O first-suffering virgin.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Children coming from Judea in Babylon of old trampled down the flame of the furnace by their faith in the Trinity, chanting: O God of our fathers, blessed art Thou![^2129]
 
 *Troparion:*
@@ -118,7 +118,7 @@ A rain-bearing cloud, having quenched the flame with rain and hail, justly burne
 *Theotokion:*
 Thou wast a rod from the root of Jesse, O all-blessed Virgin, budding forth the fruit of salvation unto those who in faith cry unto thy Son: O God of our fathers, blessed art Thou![^2130]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Whom the hosts of angels hymn, the King of heaven, praise and supremely exalt Him unto all ages.[^2131]
 
 *Troparion:*
@@ -136,7 +136,7 @@ Having put off the garment of corruption, O beautifully clad runner of Christ in
 *Theotokion:*
 Supernaturally thou didst bear the Creator and Savior, God the Word, O Virgin; therefore we honor thee, O pure one, unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thee, the unwedded Mother of God the Most High, thee who beyond understanding hast in truth through the Word borne God, who art higher than the all-pure hosts, with unceasing doxologies do we magnify.[^2132]
 
 *Troparion:*
@@ -234,7 +234,7 @@ In thee, O mother, was preserved with certainty that which is according to the i
 
 *At Matins, both canons of the Octoechos; and of the saint, on 4. Whose acrostic is: With songs I praise thee who art worthy of gladness. By Joseph, Tone 5:*[^2150]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The steed and rider into the Red Sea: Christ Who shatters warfare with a high arm shook them off; but He saved Israel, as they sang a song of victory![^2151]
 
 === LEAF p309 ===
@@ -250,7 +250,7 @@ As a bride adorned with the beauties of virtues, thou wast truly betrothed unto 
 *Theotokion:*
 He Who is all desire and sweetness and life has shone forth from thee through the transcendence of goodness, O all-undefiled Virgin: Whom pray Thou to save those who unceasingly call thee blessed.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou Who didst establish the earth upon nothing by Thy command, and didst suspend its unsupported weight: upon the immovable rock of Thy commandments, O Christ, establish Thy Church, O Thou Who alone art good and the Lover of mankind![^2152]
 
 *Troparion:*
@@ -278,7 +278,7 @@ Having found thee, O Birthgiver of God, to be a haven and wall, a refuge and hop
 *Stavrotheotokion:*
 Beholding Thee, O Christ, hanging willingly upon the Cross in the midst of thieves, Thy mother, torn in maternal affection, said: "O sinless Son, how dost Thou hang unjustly upon the Cross as an evildoer, wishing as the All-good One to bring the human race to life?"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Perceiving Thy divine condescension with prophetic insight, O Christ, Habakkuk cried aloud unto Thee in trembling: Thou art come for the salvation of Thy people, to save Thine anointed ones![^2153]
 
 *Troparion:*
@@ -296,7 +296,7 @@ Torn in pieces and lying before thy fair feet is seen the former adversary of Ev
 *Theotokion:*
 Show compassion, as thou art compassionate, unto my most wretched soul, O all-undefiled Parent of God, which is grievously darkened by the passions of sin and groans aloud.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou Who clothest Thyself with light as with a garment, unto Thee I rise early and unto Thee I cry: Enlighten my darkened soul, O Christ, as the only Merciful One![^2156]
 
 *Troparion:*

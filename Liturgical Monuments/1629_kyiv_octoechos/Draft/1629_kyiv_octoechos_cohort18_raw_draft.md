@@ -160,7 +160,7 @@ Thou didst descend from the heights, O Compassionate One, and didst submit to th
 
 Thou Who for our sake wast born of a Virgin and didst endure crucifixion, O Good One, Who by death didst plunder death, and didst manifest the Resurrection as God: despise not those whom Thou didst fashion with Thine own hand; show forth Thy love for mankind, O Merciful One; accept the Theotokos who bore Thee, as she intercedes for us, and save, O our Savior, a desperate people.
 
-*On Sunday at Matins, Canon to the Holy and Life-Originating Trinity, Tone 8. Ode 1. Heirmos: Armed was:*
+*On Sunday at Matins, Canon to the Holy and Life-Originating Trinity, Tone 8. Ode 1. Irmos: Armed was:*
 
 Unto the King of triple sun, the Disposer and Provider of all, Who alone is Good by nature and possesses the sole glory of Godhead, unto God the Sole Principle do we fall down, singing the thrice-holy hymn.
 
@@ -174,7 +174,7 @@ Abraham having become a hierophant of holy mysteries, rejoicing in sacred manner
 
 Without wedlock thou didst bear Christ, Who became like unto us for our sake, O all-pure one, unchanged in essence, and abiding immutable in both natures: Whom do thou beseech unceasingly to grant me deliverance from sins and tribulations.
 
-*Ode 3. Heirmos: Having established the heavens:*
+*Ode 3. Irmos: Having established the heavens:*
 
 Thee, the unapproachable God and King of glory, Isaiah saw upon a throne on high, as Cherubim and Seraphim glorified with unceasing hymns the one tri-hypostatic Principle.
 
@@ -200,7 +200,7 @@ unto the churches to cry: Holy, Holy, Holy art Thou, O most good God! Glory and 
 
 O Virgin Mother who didst bear the immutable God: by thy maternal prayers, as thou art good, establish my heart, which is ever swayed by sin and sloth through the assaults of the deceitful one, so that we may gratefully cry: O Parent of God, Mary, have mercy on thy flock which thou hast acquired, O all-immaculate one!
 
-*Ode 4. Heirmos: Thou art my Lord, O Christ:*
+*Ode 4. Irmos: Thou art my Lord, O Christ:*
 
 The Orient of the Godhead having appeared, Thou didst dispel the gloomy night of passions from all sitting in darkness, and the Sun of righteousness shone forth: simple indeed in essence, but tri-radiant in Persons, hymned and glorified.
 
@@ -216,7 +216,7 @@ O all-sustaining, invisible, all-bountiful, tender-hearted, and mankind-loving T
 
 Finding thee alone from all eternity fair, O all-venerable one, as the beauty of Jacob (Psalm 46:4 LXX), the all-creating and divine Word took up His abode in thee, and renewed all human nature: Whom do thou beseech unceasingly to deliver me from every sorrow.
 
-*Ode 5. Heirmos: Why hast Thou cast me off:*
+*Ode 5. Irmos: Why hast Thou cast me off:*
 
 **[Right Page — Fol. 177r]**
 
@@ -234,7 +234,7 @@ O Mother, Virgin, Maiden all-pure, all-immaculate, full of grace: by thy prayers
 
 make Thy Son, God and Lord, merciful unto me, and deliver Thy servant swiftly from the transgressions of passions.
 
-*Ode 6. Heirmos: Cleanse me, O Savior:*
+*Ode 6. Irmos: Cleanse me, O Savior:*
 
 Imitating the ranks of heavenly minds, O super-essential Trinity, Sole Principle of all, we glorify Thee with thrice-holy voices with our clay lips.
 

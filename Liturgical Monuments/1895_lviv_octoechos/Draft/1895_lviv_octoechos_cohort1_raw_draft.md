@@ -84,7 +84,7 @@ Gymnasium Professor of Religion, Councillor of the Metropolitan Consistory.
 
 *Theotokion Dogmatikon (continued):* Today is a festival of virginity, brethren! Let creation leap for joy, let mankind dance; for the holy Theotokos hath summoned us, the undefiled treasury of virginity, the spiritual paradise of the Second Adam, the storehouse of the union of the two natures, the festival of the saving reconciliation, the bridal chamber wherein the Word truly espoused the flesh, the light cloud that bore in the body Him Who is above the Cherubim. By her prayers, O Christ God, save our souls.
 
-*Then: "O Joyful Light." Prokimenon: "The Lord is King," with its verses [LXX Ps. 92:1];* *and after "Vouchsafe, O Lord," the priest says no litany, but we sing the Resurrectional sticheron at the Aposticha, in Tone 1:*
+*Then: "O Joyful Light." Prokeimenon: "The Lord is King," with its verses [LXX Ps. 92:1];* *and after "Vouchsafe, O Lord," the priest says no litany, but we sing the Resurrectional sticheron at the Aposticha, in Tone 1:*
 
 *Resurrectional Aposticha Sticheron:* By Thy Passion, O Christ, we have been set free from passions, and by Thy Resurrection we have been delivered from corruption; O Lord, glory to Thee.
 
@@ -146,7 +146,7 @@ Gymnasium Professor of Religion, Councillor of the Metropolitan Consistory.
 
 *Theotokion Dogmatikon:* Let us praise the Virgin Mary, the glory of all the world, who blossomed forth from men and gave birth to the Master, the heavenly gate, the hymn of the bodiless powers, and the beauty of the faithful; for she was revealed as heaven and the temple of the Godhead; she destroyed the barrier of enmity, brought in peace, and opened the kingdom. Having her, therefore, as the anchor of faith, we have as our champion the Lord Who was born of her. Be of good courage therefore, be of good courage, O people of God; for He shall defeat the enemies, as He is all-powerful.
 
-*The Entrance. "O Joyful Light." After the Entrance, the daily Prokimenon:*
+*The Entrance. "O Joyful Light." After the Entrance, the daily Prokeimenon:*
 
 *Tone 6: The Lord is King, He is robed in majesty [LXX Ps. 92:1].*
 
@@ -204,7 +204,7 @@ Gymnasium Professor of Religion, Councillor of the Metropolitan Consistory.
 
 *Canon to the Most Holy Theotokos:*
 
-*Ode 1, Tone 1. Heirmos:* Israel, delivered from bitter bondage, crossed the impassable sea as dry land. Beholding the enemy drowned, it sang a hymn unto God as Benefactor, Who performs wonders with an outstretched arm; for He hath been glorified.
+*Ode 1, Tone 1. Irmos:* Israel, delivered from bitter bondage, crossed the impassable sea as dry land. Beholding the enemy drowned, it sang a hymn unto God as Benefactor, Who performs wonders with an outstretched arm; for He hath been glorified.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 
@@ -216,7 +216,7 @@ Gymnasium Professor of Religion, Councillor of the Metropolitan Consistory.
 
 *Troparion 4:* The virginal womb consumed the ancient, murderous pasture by giving birth to Christ; therefore all creation now rejoices, O all-pure one, as having been brought to life, and in unison sings praises unto thy Son and God.
 
-*Ode 3. Heirmos:* Let not the mortal boast in his own wisdom and riches [LXX 1 Reg. 2:10; Jer. 9:23], but in the faith of the Lord, orthodoxly crying unto Christ God and singing ever: Establish me upon the rock of Thy commandments, O Master.
+*Ode 3. Irmos:* Let not the mortal boast in his own wisdom and riches [LXX 1 Reg. 2:10; Jer. 9:23], but in the faith of the Lord, orthodoxly crying unto Christ God and singing ever: Establish me upon the rock of Thy commandments, O Master.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 
@@ -232,7 +232,7 @@ Gymnasium Professor of Religion, Councillor of the Metropolitan Consistory.
 
 *Troparion 4 (continued):* to be born; Whom in the latter times, for my sake, without a husband thou didst bear.
 
-*Ode 4. Heirmos:* Of old Habakkuk heard Thy marvelous report, O Christ, and cried aloud with fear: God shall come from Theman, and the Holy One from the dense overshadowed mountain, to save His anointed [LXX Hab. 3:2-3, 13]. Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Of old Habakkuk heard Thy marvelous report, O Christ, and cried aloud with fear: God shall come from Theman, and the Holy One from the dense overshadowed mountain, to save His anointed [LXX Hab. 3:2-3, 13]. Glory to Thy power, O Lord!
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 
@@ -246,7 +246,7 @@ Gymnasium Professor of Religion, Councillor of the Metropolitan Consistory.
 
 *Troparion 4:* The power of the Most High overshadowed thee, O Virgin, by the descent of the Divine Spirit [Luke 1:35]; and then beyond nature, the Lord of all things, having given life to flesh and soul, united it unto Himself, remaining in the same nature.
 
-*Ode 5. Heirmos:* Shine forth Thy never-setting light, O Christ, into the hearts of those who faithfully sing of Thee, granting us peace which surpasses all understanding [Phil. 4:7], that running from the night of ignorance unto the day by Thy light, we may give glory unto Thee, O Lover of mankind.
+*Ode 5. Irmos:* Shine forth Thy never-setting light, O Christ, into the hearts of those who faithfully sing of Thee, granting us peace which surpasses all understanding [Phil. 4:7], that running from the night of ignorance unto the day by Thy light, we may give glory unto Thee, O Lover of mankind.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 
@@ -264,7 +264,7 @@ Gymnasium Professor of Religion, Councillor of the Metropolitan Consistory.
 
 *Troparion 4:* How bearest thou God upon thine arm? Tell us; and how givest thou suck unto Him Who holds all things in His hand? O all-blessed Virgin! "I remain pure" (she said) "even after childbirth, having given birth to Christ God, taking away the debt of Adam and of the ancestral mother."
 
-*Ode 6. Heirmos:* Wholly held fast by measureless passions, I have fallen down into the whale of evils; but lead me up from corruption, O God, even as Jonah [Jon. 2:1-7], and grant me passionlessness through faith, that with the voice of praise and the spirit of salvation I may sacrifice unto Thee.
+*Ode 6. Irmos:* Wholly held fast by measureless passions, I have fallen down into the whale of evils; but lead me up from corruption, O God, even as Jonah [Jon. 2:1-7], and grant me passionlessness through faith, that with the voice of praise and the spirit of salvation I may sacrifice unto Thee.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 
@@ -282,4 +282,4 @@ Gymnasium Professor of Religion, Councillor of the Metropolitan Consistory.
 
 *Sessional Hymn:* We all know thee to be the Mother of God, revealed truly as Virgin even after childbirth, fleeing with love unto thy goodness; for we sinners have thee as protectress, and in tribulations we have acquired thee as salvation, the only all-immaculate one.
 
-*Ode 7. Heirmos:* The holy youths, having of old shown forth for piety, passed through the unbearable flame of the furnace as through a bridal chamber...
+*Ode 7. Irmos:* The holy youths, having of old shown forth for piety, passed through the unbearable flame of the furnace as through a bridal chamber...

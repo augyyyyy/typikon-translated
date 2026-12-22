@@ -100,7 +100,7 @@
 *On Cheesefare Sunday Evening: At Small Vespers, all the Stichera are of the Feast, and the Troparion; only at the Aposticha, the Idiomelon of the day twice, and of the Martyrs.*
 *AT GREAT VESPERS: After the customary Psalm, we sing:* Blessed is the man *(Ps. 1), the first "Glory..." Stichera on 10: 2 Idiomela from the Triodion for the day, 2; and Prosomoia, 3; and of the Feast, 5. Glory... Both now... of the Feast. Entrance. Great Prokeimenon:* Turn not away Thy face... *with its verses. And the Readings of the Feast. At the Litiya and at the Aposticha, of the Feast. At the Blessing of Loaves, Troparion of the Feast, 3 times; and the customary order, and the Reading of the Feast.*
 *AT MATINS: At "God is the Lord," Troparion of the Feast, 3 times. And we recite 3 Kathismata. After the 1st Kathisma: both Sessional Hymns in the Triodion, and the Reading of the Feast. After the 2nd Kathisma and after the 3rd: Sessional Hymns of the Feast, and the Reading of the Feast. Polyeleos. Megalynarion. And the Reading of the Feast.*
-*CANON of the Feast with Heirmoi on 6; and the Triodion on 8; and after the Heirmos in the Triodion. But the remaining Odes of the Feast on 14, with the Heirmos; Katavasia of the Feast. After Ode 3, Sessional Hymn of the Feast, 2 times; and the Reading of the Feast. After Ode 6, Kontakion and Ikos of the Feast; and the Prologue. And the 4th Ode and the other we sing as also the 1st with the Triodion. We do not sing "More honorable than the Cherubim." Exapostilarion 3 times. At the Praises, all of the Feast. At the Aposticha, Idiomelon of the day twice, and of the Martyrs. Glory... Both now... of the Feast. After "Our Father," Troparion of the Feast. Litany. 3 great prostrations, and the Dismissal. And the First Hour: Troparion and Kontakion of the Feast; and at the end 3 great prostrations, and the Dismissal, and the customary exit. Likewise on the 3rd day, an exit outside the Monastery, and procession...*
+*CANON of the Feast with Irmoi on 6; and the Triodion on 8; and after the Irmos in the Triodion. But the remaining Odes of the Feast on 14, with the Irmos; Katavasia of the Feast. After Ode 3, Sessional Hymn of the Feast, 2 times; and the Reading of the Feast. After Ode 6, Kontakion and Ikos of the Feast; and the Prologue. And the 4th Ode and the other we sing as also the 1st with the Triodion. We do not sing "More honorable than the Cherubim." Exapostilarion 3 times. At the Praises, all of the Feast. At the Aposticha, Idiomelon of the day twice, and of the Martyrs. Glory... Both now... of the Feast. After "Our Father," Troparion of the Feast. Litany. 3 great prostrations, and the Dismissal. And the First Hour: Troparion and Kontakion of the Feast; and at the end 3 great prostrations, and the Dismissal, and the customary exit. Likewise on the 3rd day, an exit outside the Monastery, and procession...*
 
 === LEAF p186 ===
 
@@ -172,19 +172,19 @@
 
 *Theotokion:* Having acquired thine unconquerable prayer in afflictions, I am delivered beyond hope from those who trouble me, wonderfully, O Mother of God! Thou ever hastenest unto those who ask of thee with faith; receive, O Sovereign Lady, these small thank-offerings, and instead of them become my helper unto ages!
 
-*Again a Reading from the Lausiac History. Then Psalm 50. And the customary prayer: "O God, save Thy people..." Then the exclamation. And immediately we begin Ode 1 from the Psalter. We chant: "Unto the Lord..." in the Tone of the Canon in the Menaion of the Saint of the day. And keep the verses on 14, beginning from: "The waters grew thick as a wall" (Exod. 15:8). And we sing in the Menaion to the Saint with the Heirmos...*[^510]
+*Again a Reading from the Lausiac History. Then Psalm 50. And the customary prayer: "O God, save Thy people..." Then the exclamation. And immediately we begin Ode 1 from the Psalter. We chant: "Unto the Lord..." in the Tone of the Canon in the Menaion of the Saint of the day. And keep the verses on 14, beginning from: "The waters grew thick as a wall" (Exod. 15:8). And we sing in the Menaion to the Saint with the Irmos...*[^510]
 
 === LEAF p189 ===
 
-*...with the Heirmos on 6. And from the verse:* Then the dukes of Edom were amazed *(Exod. 15:15), the Triodion begins, and we recite 4 troparia of Lord Joseph. At the verse:* The Lord shall reign forever and ever *(Exod. 15:18), the Triodion of Lord Theodore the Studite begins. And one choir sings one Troparion, and the other choir the other. Then as both choirs are chanting thus, [the monks of each choir having come together, and the Canonarch standing in their midst,] we proclaim [or "Glory"] with the highest voice, and we sing the Trinity Troparion of the Triodion. "Both now": Theotokion. And again with the highest voice we say: "Glory to Thee, our God, glory to Thee!" And we sing the other Troparion of Lord Theodore the Studite; for the ode has 5 troparia. And afterwards we sing the Katavasia, the Heirmos of the second Canon. Thus do we do throughout the whole Holy Forty Days.*[^511]
+*...with the Irmos on 6. And from the verse:* Then the dukes of Edom were amazed *(Exod. 15:15), the Triodion begins, and we recite 4 troparia of Lord Joseph. At the verse:* The Lord shall reign forever and ever *(Exod. 15:18), the Triodion of Lord Theodore the Studite begins. And one choir sings one Troparion, and the other choir the other. Then as both choirs are chanting thus, [the monks of each choir having come together, and the Canonarch standing in their midst,] we proclaim [or "Glory"] with the highest voice, and we sing the Trinity Troparion of the Triodion. "Both now": Theotokion. And again with the highest voice we say: "Glory to Thee, our God, glory to Thee!" And we sing the other Troparion of Lord Theodore the Studite; for the ode has 5 troparia. And afterwards we sing the Katavasia, the Irmos of the second Canon. Thus do we do throughout the whole Holy Forty Days.*[^511]
 
 *For the Biblical Odes from the Psalter are recited across six days of the holy month [of the Fast] at Matins as follows: In the first week: on the 5th and on the 6th. On Monday, Ode 1; on Tuesday, Ode 2; on Wednesday, Ode 3; on Thursday, Ode 4; on Friday, Ode 5, Ode 6, Ode 7, Ode 8, and Ode 9. And the 9th Ode we always sing: "My soul doth magnify the Lord." And in the 2nd, 3rd, and 4th weeks of the Fast, the Odes are said as also in the 1st week. Only on Saturday do we sing the 2nd Ode entirely with refrains; likewise the 7th, 8th, and 9th. Know that when we say the regular Ode from the Psalter, then the other and the 4th according to the Triodia we always say.*[^512]
 
-*Know this also: If it happens that two Saints fall in order in the Menaion: We sing in the Oktoechos the Penitential Canon with the Heirmos on 6, and of the Saints both canons on 8. But when the Triodion arrives in the Triodion, the Canon in the Oktoechos is omitted; and we sing both Canons in the Menaion to the Saints with the Heirmos on 6, and in the Triodion as was indicated before. And thus do we do on every day throughout the whole Holy Forty Days. After Ode 3, Sessional Hymn in the Menaion, and Reading in the Lausiac History. After Ode 6, Martyr's Sessional Hymn in the Oktoechos of the current Tone, and Reading in the Prologue for the day.*[^513]
+*Know this also: If it happens that two Saints fall in order in the Menaion: We sing in the Oktoechos the Penitential Canon with the Irmos on 6, and of the Saints both canons on 8. But when the Triodion arrives in the Triodion, the Canon in the Oktoechos is omitted; and we sing both Canons in the Menaion to the Saints with the Irmos on 6, and in the Triodion as was indicated before. And thus do we do on every day throughout the whole Holy Forty Days. After Ode 3, Sessional Hymn in the Menaion, and Reading in the Lausiac History. After Ode 6, Martyr's Sessional Hymn in the Oktoechos of the current Tone, and Reading in the Prologue for the day.*[^513]
 
 *Triodion of Lord Joseph. Tone 2.*
 
-*Ode 1, Tone 2. Heirmos: Come, ye peoples (Грядѣ́те, лю́дїе):*[^514]
+*Ode 1, Tone 2. Irmos: Come, ye peoples (Грядѣ́те, лю́дїе):*[^514]
 
 *Troparion 1:* How shall I now bewail my falling away? What beginning of my salvation shall I make, who have lived prodigally? O compassionate One, save me by whatever ways Thou knowest!
 
@@ -198,9 +198,9 @@
 
 *Theotokion:* Having given birth unto the Wellspring of passionlessness, heal me who am wounded by passions, O Maiden, and snatch me from eternal fire, O only divinely graced one!
 
-*Another Triodion, of Lord Theodore the Studite. Heirmos and Tone the same.*
+*Another Triodion, of Lord Theodore the Studite. Irmos and Tone the same.*
 
-*Ode 1, Tone 2. Heirmos: Come, ye peoples (Грядѣ́те, лю́дїе):*
+*Ode 1, Tone 2. Irmos: Come, ye peoples (Грядѣ́те, лю́дїе):*
 
 *Troparion 1:* Come, ye peoples, today let us receive the gift of fasts as a God-given time of repentance, and in it let us entreat the Savior!
 

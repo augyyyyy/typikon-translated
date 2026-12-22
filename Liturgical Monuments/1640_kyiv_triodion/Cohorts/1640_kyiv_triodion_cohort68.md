@@ -51,14 +51,14 @@ He that listens unto the reproofs of life shall dwell among the wise; and glory 
 
 === LEAF p675 ===
 *(fol. 662)*
-*If the Annunciation of the most holy Theotokos happen on that same Thursday: The Great Canon is chanted in advance on Tuesday of the same week, with the triodion of Tuesday. And the triodion of the Great Canon we chant with the feast of the Annunciation. The canon of the feast, with the heirmos, to 6, and the triodion to the Apostles, to 8, according to the Lenten order; and at the end, katavasia in the Triodion; and for the feast, the katavasia: "I will open my mouth".*[^1876]
+*If the Annunciation of the most holy Theotokos happen on that same Thursday: The Great Canon is chanted in advance on Tuesday of the same week, with the triodion of Tuesday. And the triodion of the Great Canon we chant with the feast of the Annunciation. The canon of the feast, with the irmos, to 6, and the triodion to the Apostles, to 8, according to the Lenten order; and at the end, katavasia in the Triodion; and for the feast, the katavasia: "I will open my mouth".*[^1876]
 
 ## ON THURSDAY OF THE FIFTH WEEK OF THE HOLY FAST
 
 *At Matins: In the fourth hour of the night, having gathered into the church, the beginning is made by the priest according to custom, and we read the Six Psalms; and after the Psalms we chant "Alleluia", and the Trinity Hymns of the tone. And we stychologize one Kathisma, 8 [Kathisma 8]: "Have mercy on me, O God, for man has trodden me down" (Ps. 55 LXX). And we say the sessional hymns in the Oktoechos: to the Apostles, 2, and the Martyrikon. Glory... Both now... Theotokion. And we read in Saint Ephrem. We read also the Life of Venerable Mary. Then Psalm 50. We do not stychologize the [Biblical] Canticles.*[^1877]
 *And we begin the Great Canon with a contrite heart and fear. At each troparion, 3 metanias; for the canon is full of compunction and repentance. And when one choir chants, then the other makes prostrations, for the sake of good order. And the canon has 250 [troparia], and prostrations: 750.*[^1878]
 *The work of Lord Andrew of Crete, the Hierosolymite.*
-*Tone 6. Ode 1. Heirmos:*[^1879]
+*Tone 6. Ode 1. Irmos:*[^1879]
 He was a Helper and Protector unto me for salvation; He is my God, and I will glorify Him, the God of my father, and I will exalt Him; for gloriously has He been glorified!
 
 *Troparion:* Whence shall I begin to weep for the deeds of my passionate life? What beginning shall I lay, O Christ, unto my present lamentation? But as Thou art tenderly compassionate, grant me remission of sins!
@@ -115,9 +115,9 @@ I have recognized myself stripped of God, and of the everlasting kingdom and del
 
 *Theotokion:* O Theotokos, hope and protectress of all that hymn thee: take from me the heavy burden of sin, and as pure Sovereign Lady, receive me who repent!
 
-*And we conclude every Ode with the same Heirmos, both choirs together. And where in an Ode there are two creators [authors], we chant the heirmoi of both creators.*
+*And we conclude every Ode with the same Irmos, both choirs together. And where in an Ode there are two creators [authors], we chant the irmoi of both creators.*
 
-*Ode 2. Heirmos:*[^1885]
+*Ode 2. Irmos:*[^1885]
 Attend, O heaven, and I will speak, and I will chant of Christ Who came in the flesh from the Virgin!
 
 *Troparion:* Attend, O heaven, and I will speak; give ear, O earth, unto the voice of one repenting unto God, and chanting unto Him!
@@ -184,7 +184,7 @@ have sinned against Thee; as myrrh, O Savior, receive my tears also!
 
 *Theotokion:* Most pure Virgin Theotokos, only all-praised one, pray diligently that we may be saved!
 
-*Another Heirmos [Tone 6]:*[^1889]
+*Another Irmos [Tone 6]:*[^1889]
 See, see that I am God, Who rained manna and made water flow from the rock of old in the wilderness for My people, by My sole right hand and by My power!
 
 *Troparion:* "See, see that I am God!" Give ear, O my soul, unto the Lord crying aloud; and depart from thy former sin, and fear Him as an Avenger, and Judge, and God!

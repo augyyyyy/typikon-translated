@@ -11,7 +11,7 @@ The most noble pair of sufferers confessed the uncreated Trinity, and truly dest
 *Theotokion:*  
 O holy Virgin, who didst bear the all-holy God Who by grace crowned His holy martyrs, save us who are embraced [by perils], as we fervently sing: "Bless the Lord, all ye works of the Lord!"
 
-*Another Canon [of the Venerable One], Ode 8. Heirmos:*  
+*Another Canon [of the Venerable One], Ode 8. Irmos:*  
 Him Who was glorified upon the holy mountain, and in the bush through fire revealed unto Moses the mystery of the Ever-Virgin: hymn the Lord, and supremely exalt Him unto all ages![^378]
 
 *Troparion:*  
@@ -26,7 +26,7 @@ Having preserved your life in purity, and adorned your deeds with faith, ye were
 *Theotokion:*  
 Rejoice, O portal, and animate cloud! Rejoice, O mountain, and bush, and lampstand! Rejoice, O temple, and throne, and paradise! Rejoice, O blessed one, who didst bear the Creator of all!
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Every ear was terrified at the ineffable condescension of God: how the Most High of His own will came down even unto the flesh, having become man from a virginal womb. Therefore the pre-immaculate Birthgiver of God do we the faithful magnify.[^379]
 
 *Troparion:*  
@@ -39,7 +39,7 @@ That Thou mightest clearly show forth Thine ineffable second coming, that Thou m
 **[Left Page — Fol. 69v]**
 Thou hast drawn me with love, O Savior, and transformed me by Thy divine desire; but burn away my sins with immaterial fire, and vouchsafe me to be filled with Thy nourishment, that rejoicing in both, O Good One, I may magnify Thy majesty.
 
-*Another Canon [of the Martyrs], Ode 9. Heirmos:*  
+*Another Canon [of the Martyrs], Ode 9. Irmos:*  
 A cornerstone was cut without hands from the unquarried mountain, which is thee, O Virgin: Christ, Who joined together the parted natures. Therefore, rejoicing, we magnify thee, O Birthgiver of God.[^380]
 
 *Troparion:*  
@@ -57,7 +57,7 @@ There have blossomed forth in the valleys of martyrs' graves, as roses, the most
 *Theotokion:*  
 Enlighten us, O Virgin who didst bear the unapproachable Light! Fill us with gladness and joy, and divine understanding, who with pure heart divinely-wisely magnify thee.
 
-*Another Canon [of the Venerable One], Ode 9. Heirmos:*  
+*Another Canon [of the Venerable One], Ode 9. Irmos:*  
 The Birth of the Ever-Virgin, which was revealed of old unto the Lawgiver upon the mountain in fire and the bush, for the salvation of us the faithful: with unceasing hymns we magnify.[^381]
 
 *Troparion:*  
@@ -96,7 +96,7 @@ Today Christ upon Mount Tabor hath renewed the darkened nature of Adam, and havi
 *Glory... Both now... the same tone and podoben [Tone 2] (Гла́съ и҆ подо́бенъ то́йже):*
 Tabor, the mountain of God, rejoices in Thy name, O Savior, having proclaimed Thee the beloved Son unto the Father.
 
-*At the Liturgy, the Beatitudes of the Feast: Ode 7 and Ode 8,[^382] from both canons, with the heirmos on 6.*
+*At the Liturgy, the Beatitudes of the Feast: Ode 7 and Ode 8,[^382] from both canons, with the irmos on 6.*
 
 *The same month, on the 13th day: Our venerable father Maximus the Confessor.*  
 *His service is sung on the 12th day with the martyrs, as was written before. And on the 13th day is the Apodosis of the feast of the Lord's Transfiguration: and all the service of the feast is sung.*  
@@ -104,12 +104,12 @@ Tabor, the mountain of God, rejoices in Thy name, O Savior, having proclaimed Th
 
 === LEAF p144 ===
 **[Left Page — Fol. 70v]**
-...with the daily troparia. At Matins, at "God is the Lord," the Troparion of the Feast, thrice. After the Kathismata, Sessional Hymns of the Feast. Canon of the Feast with the heirmos on 8; the second without heirmoi on 6. Katavasia: "Having traced the Cross" (*Крестъ начерта́въ*), both choirs together. After the 3rd Ode, two Sessional Hymns. After the 6th Ode, the Kontakion and Ikos of the Feast. At the 9th Ode, we sing not "More honorable," but we sing the refrain of the Feast. Exapostilarion of the Feast, twice.
+...with the daily troparia. At Matins, at "God is the Lord," the Troparion of the Feast, thrice. After the Kathismata, Sessional Hymns of the Feast. Canon of the Feast with the irmos on 8; the second without irmoi on 6. Katavasia: "Having traced the Cross" (*Крестъ начерта́въ*), both choirs together. After the 3rd Ode, two Sessional Hymns. After the 6th Ode, the Kontakion and Ikos of the Feast. At the 9th Ode, we sing not "More honorable," but we sing the refrain of the Feast. Exapostilarion of the Feast, twice.
 
-At the Praises, Stichera of the Feast on 4: Glory... Both now... of the Feast. Great Doxology. After the Trisagion, Troparion of the Feast, litanies, instruction [catechesis], and dismissal; and the customary procession, and the First Hour in the narthex. At the Liturgy, the Beatitudes: the 9th Ode of both canons, with the heirmos on 8. Troparion of the Feast: Glory... Both now... Kontakion of the Feast. Prokeimenon, Alleluia, and Communion verse of the Feast. Epistle and Gospel of the day only.
+At the Praises, Stichera of the Feast on 4: Glory... Both now... of the Feast. Great Doxology. After the Trisagion, Troparion of the Feast, litanies, instruction [catechesis], and dismissal; and the customary procession, and the First Hour in the narthex. At the Liturgy, the Beatitudes: the 9th Ode of both canons, with the irmos on 8. Troparion of the Feast: Glory... Both now... Kontakion of the Feast. Prokeimenon, Alleluia, and Communion verse of the Feast. Epistle and Gospel of the day only.
 
 *But if the Apodosis of the feast of Christ's Transfiguration happen on a Sunday:*  
-*At Little Vespers, Resurrection Stichera. At the Aposticha, the Resurrection Sticheron, and the Aposticha of the Feast with their own refrains of Great Vespers: Glory... Both now... of the Feast. Resurrection Troparion: Glory... Both now... of the Feast. At Great Vespers, at "Lord, I have cried," Resurrection Stichera, 3; and of Anatolius, 1; and of the Feast, 6, sung on the feast itself: Glory... of the Feast: Both now... Dogmatikon of the 4th Tone. At the Litiya, Stichera, and Glory... Both now... of the Feast. At the Aposticha, Resurrection Stichera: Glory... Both now... of the Feast. After the Trisagion, the Troparion "O Birthgiver of God and Virgin," twice; and of the Feast, 1; and the blessing of the loaves, and reading. At Matins, at "God is the Lord," Resurrection Troparion, twice: Glory... Both now... of the Feast. After the Kathismata, Resurrection Sessional Hymns with their Theotokia; and the reading in the Gospel, the Sunday order; and the rest according to custom. Resurrection Canon with the heirmos on 4; and of the Birthgiver of God on 2; and both canons of the Feast on 8. Katavasia: "Having traced the Cross" (Крестъ начерта́въ), both choirs together. After the 3rd Ode, Kontakion of the Feast, and Ikos; and the Sessional Hymn of the Feast, twice. After the 6th Ode, Resurrection Kontakion and Ikos. At the 9th Ode, we sing "More honorable." Resurrection Exapostilarion: Glory... Both now... of the Feast. At the Praises, Resurrection Stichera, 4; and of the Feast, 4, with the Doxastikon: with the festal refrains: Glory... Gospel Sticheron: Both now... "Most blessed art thou": Great Doxology. After the Trisagion, the Resurrection Troparion only, litanies, instruction, and dismissal, and the First Hour in the narthex. At the Hours, Resurrection Troparion: Glory... of the Feast: Both now... Theotokion of the Hours. Kontakion of the Feast. Likewise on the other...*
+*At Little Vespers, Resurrection Stichera. At the Aposticha, the Resurrection Sticheron, and the Aposticha of the Feast with their own refrains of Great Vespers: Glory... Both now... of the Feast. Resurrection Troparion: Glory... Both now... of the Feast. At Great Vespers, at "Lord, I have cried," Resurrection Stichera, 3; and of Anatolius, 1; and of the Feast, 6, sung on the feast itself: Glory... of the Feast: Both now... Dogmatikon of the 4th Tone. At the Litiya, Stichera, and Glory... Both now... of the Feast. At the Aposticha, Resurrection Stichera: Glory... Both now... of the Feast. After the Trisagion, the Troparion "O Birthgiver of God and Virgin," twice; and of the Feast, 1; and the blessing of the loaves, and reading. At Matins, at "God is the Lord," Resurrection Troparion, twice: Glory... Both now... of the Feast. After the Kathismata, Resurrection Sessional Hymns with their Theotokia; and the reading in the Gospel, the Sunday order; and the rest according to custom. Resurrection Canon with the irmos on 4; and of the Birthgiver of God on 2; and both canons of the Feast on 8. Katavasia: "Having traced the Cross" (Крестъ начерта́въ), both choirs together. After the 3rd Ode, Kontakion of the Feast, and Ikos; and the Sessional Hymn of the Feast, twice. After the 6th Ode, Resurrection Kontakion and Ikos. At the 9th Ode, we sing "More honorable." Resurrection Exapostilarion: Glory... Both now... of the Feast. At the Praises, Resurrection Stichera, 4; and of the Feast, 4, with the Doxastikon: with the festal refrains: Glory... Gospel Sticheron: Both now... "Most blessed art thou": Great Doxology. After the Trisagion, the Resurrection Troparion only, litanies, instruction, and dismissal, and the First Hour in the narthex. At the Hours, Resurrection Troparion: Glory... of the Feast: Both now... Theotokion of the Hours. Kontakion of the Feast. Likewise on the other...*
 
 === LEAF p145 ===
 **[Right Page — Fol. 71r]**
@@ -171,8 +171,8 @@ The multitudes of angels glorify thee, and the human race sings unto thee forefe
 
 *Glory... Both now... the same.*
 
-*Canon of the Forefeast with the heirmos on 8; and of the Prophet on 4.*  
-*Canon of the Forefeast, Tone 5. Ode 1. Heirmos:*  
+*Canon of the Forefeast with the irmos on 8; and of the Prophet on 4.*  
+*Canon of the Forefeast, Tone 5. Ode 1. Irmos:*  
 The horse and the rider into the Red Sea, He Who shatters warfare with a high arm, Christ shook off, but saved Israel as it sang a song of victory.[^386]
 
 *Troparion:*  
@@ -187,7 +187,7 @@ Sounding the trumpets, O apostolic mouths of God-bearing men, cry aloud mightily
 *Troparion:*  
 How does mortality submit unto her who manifestly gave birth unto the everlasting Life, the all-immaculate one beyond nature? But having cast this off, the Master translated thee unto the heavenly reception.
 
-*Another Canon of the Prophet, Tone 8. Ode 1. Heirmos:*  
+*Another Canon of the Prophet, Tone 8. Ode 1. Irmos:*  
 Having passed through the water as if dry land, and having escaped the evil of Egypt, the Israelite cried aloud: "Let us sing unto our Redeemer and God!"[^387]
 
 *Troparion:*  
@@ -204,7 +204,7 @@ Delivering those previously held captive, He Who was known before the ages was m
 
 === LEAF p148 ===
 **[Left Page — Fol. 72v]**
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Thou Who didst establish the earth upon nothing by Thy command, and didst suspend its weight hanging without support: upon the unshakable rock of Thy commandments, O Christ, establish Thy Church, O sole Good One and Lover of mankind.[^388]
 
 *Troparion:*  
@@ -216,7 +216,7 @@ Seeing lying and stretched out, closing her eyes, the divine and ever-flowing li
 *Troparion:*  
 O divine and noble dwelling of God, truly the seat and animate city of the King of all: grant forgiveness of all our transgressions through thy memory, and save from perils.
 
-*Another Canon [of the Prophet], Ode 3. Heirmos:*  
+*Another Canon [of the Prophet], Ode 3. Irmos:*  
 Thou art the confirmation of those that flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.[^389]
 
 *Troparion:*  
@@ -238,7 +238,7 @@ Being enlightened in the pure Spirit, O wise one, thou didst clearly foretell th
 *Glory... Both now... of the Forefeast, Tone 4. Podoben: "Speedily anticipate" (Ско́рѡ предварѝ):*  
 Sing beforehand, ye virgins and maidens! Praise, ye mothers! And sing, all ye, the departing hymn, celebrating beforehand the falling asleep of the Virgin and Mother of the Lord in divinely-fair songs: for she is translated gloriously unto heavenly realms.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 Perceiving Thy divine emptying, Habakkuk cried aloud unto Thee with trembling, O Christ: "For the salvation of Thy people, to save Thine anointed, art Thou come!"[^390]
 
 === LEAF p149 ===
@@ -255,7 +255,7 @@ No longer figuratively in riddles is the Ark of the Covenant borne by priests; b
 *Troparion:*  
 Having fallen asleep into the divine resting place, thou didst rest in the living treasures that pass not away, O dove of Solomon, good and fair, and all-honorable.
 
-*Another Canon [of the Prophet], Ode 4. Heirmos:*  
+*Another Canon [of the Prophet], Ode 4. Irmos:*  
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and glorified Thy Godhead.[^391]
 
 *Troparion:*  
@@ -270,7 +270,7 @@ The Lord of all was shown forth working in the house of Jacob, and in the glory 
 *Theotokion:*  
 The offshoot of David, the Mother of God, was entrusted unto the Creator: for the flesh that became His of her, she ineffably brought forth.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Thou Who clothest Thyself with light as with a garment, unto Thee I rise early, and unto Thee I cry: Enlighten my darkened soul, O Christ, as Thou alone art tenderhearted.[^392]
 
 *Troparion:*  
@@ -282,7 +282,7 @@ Thou wast the dwelling of this Godhead: therefore the Godhead translated thee, O
 *Troparion:*  
 Jesus, the Lord of transcendent divine glory, born from thy womb, O tender-hearted one, Himself translated thee from earth, O Mother of God, with soul and body.
 
-*Another Canon [of the Prophet], Ode 5. Heirmos:*  
+*Another Canon [of the Prophet], Ode 5. Irmos:*  
 Rising early from the night we cry aloud unto Thee: O Lord, save us; for Thou art our God, and beside Thee we know none other.[^393]
 
 *Troparion:*  
@@ -299,7 +299,7 @@ Beholding grace, thou didst proclaim it, O divinely-revealed one, unto which the
 *Theotokion:*  
 A dwelling of the Lord wast thou, O Mother of God, out of whom He came forth, delivering the world from delusion.
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Calm the sea of passions raging with soul-corrupting tempest, O Master Christ, and bring me up from corruption, as Thou art tenderhearted.[^394]
 
 *Troparion:*  
@@ -311,7 +311,7 @@ How does the Mother of Life submit unto death and corruption, having escaped all
 *Troparion:*  
 As many as are citizens of Sion, light lamps, and let us come to meet her who is clothed with light in Gethsemane, and escort her with hymns.
 
-*Another Canon [of the Prophet], Ode 6. Heirmos:*  
+*Another Canon [of the Prophet], Ode 6. Irmos:*  
 Grant me a robe of light, Thou Who clothest Thyself with light as with a garment, O many-merciful Christ our God![^395]
 
 *Troparion:*  
@@ -330,7 +330,7 @@ In thy glorious memory the universe, adorned with the immaterial Spirit, noetica
 *Ikos:*  
 He Who on the clouds brightly gathered from all the ends His divine apostles unto thy body, O pure one, showed thee forth unto all as the Birthgiver of God and an awe-inspiring, pre-adorned bridal chamber; and having become God and thy Son, taking thy soul upon His pre-immaculate hand, He placed it in paradise: for there is the tree of life, whereof mortal men having eaten found immortality through thee. Therefore we also cry unto thee: Rejoice, O Virgin, boast of Christians!
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The supremely exalted Lord of the fathers quenched the flame, and bedewed the children as they sang in unison: "Blessed art Thou, O God!"[^396]
 
 *Troparion:*  

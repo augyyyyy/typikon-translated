@@ -73,7 +73,7 @@
 
 === LEAF p339 ===
 
-*At Matins: Customary Kathisma psalmody. And the Polyeleos; Sessional hymns of the saints; Sessional hymn of the 4th Tone. Prokeimenon, Tone 4: "Their sound is gone out into all the earth" [LXX Ps. 18:5]; Verse: "The heavens shall confess Thy wonders, O Lord" [LXX Ps. 88:6]. "Let every breath praise the Lord" [LXX Ps. 150:6]. Gospel from John, Thursday of the 5th week after Pascha, from midday [Jn. 10:9–16]. Psalm 50 [LXX Ps. 50:3]; Sticheron of the saints. Canon of the Mother of God with its heirmos to 6, Tone 8: "Holding fast amidst many [temptations]...", and of the saints two canons to 8; Katavasia: "The depths of the sea...".*  
+*At Matins: Customary Kathisma psalmody. And the Polyeleos; Sessional hymns of the saints; Sessional hymn of the 4th Tone. Prokeimenon, Tone 4: "Their sound is gone out into all the earth" [LXX Ps. 18:5]; Verse: "The heavens shall confess Thy wonders, O Lord" [LXX Ps. 88:6]. "Let every breath praise the Lord" [LXX Ps. 150:6]. Gospel from John, Thursday of the 5th week after Pascha, from midday [Jn. 10:9–16]. Psalm 50 [LXX Ps. 50:3]; Sticheron of the saints. Canon of the Mother of God with its irmos to 6, Tone 8: "Holding fast amidst many [temptations]...", and of the saints two canons to 8; Katavasia: "The depths of the sea...".*  
 *After Ode 3, Sessional hymns of the saints. After Ode 6, Kontakion, Tone 2, Podoben: "The firm..." (Твердыя):*  
 *Kontakion, Tone 2, Podoben: "The firm..." (Твердыя):*  
 *The holy and God-proclaimed preachers, the pinnacle of teachers, O Lord, Thou hast received into the enjoyment of Thy good things and repose; for their labors and sufferings Thou didst accept above all whole-burnt offerings, O Thou Who alone glorifiest Thy saints!*  

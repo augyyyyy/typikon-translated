@@ -1,7 +1,7 @@
 === LEAF p111 === (Fol. 55r)
 The originators of the salvation of all, most blessed Joachim and glorious Anna, bare the honorable and spotless and all-pure Birthgiver of God, having received her as the recompense of piety.[^534]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Establish us in Thee, O Lord, Who by the Tree didst put sin to death; and plant Thy fear in the hearts of us that sing praise unto Thee.[^535]
 
 *Troparion:*
@@ -13,7 +13,7 @@ The Lord, Who pours forth life unto all, brought forth from a barren woman the V
 *Troparion:*
 Today let us praise in song Anna's fruit, Mary, who bare the life-bearing Cluster, as the Birthgiver of God, and the protectress and helper of all.[^538]
 
-*Another Canon. Ode 3. Heirmos:*
+*Another Canon. Ode 3. Irmos:*
 Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies; for my spirit rejoiced in singing: There is none holy as our God, and there is none righteous above Thee, O Lord.[^539]
 
 *Troparion:*
@@ -41,7 +41,7 @@ of Joachim and Anna entered into the ears of the Lord, and brought forth a life-
 Joachim and Anna keep festival, for after God they worthily found grace, and bare a fruit, a God-acceptable temple, the Virgin and pure Mother of God, the only blessed one, who unceasingly prays that our souls may be saved.[^547]
 *Glory, both now, the same.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard, O Lord, the report of Thy dispensation, and I glorified Thee, O only Lover of mankind.[^548]
 
 *Troparion:*
@@ -53,7 +53,7 @@ Christ revealed thee, O Bride of God, as the praise and strength of all who fait
 *Troparion:*
 O unblemished Sovereign Lady, delivered from transgressions by thy prayers, with prudent mind we all call thee blessed.[^551]
 
-*Another Canon. Ode 4. Heirmos:*
+*Another Canon. Ode 4. Irmos:*
 Thou didst come from the Virgin, not a mediator, nor an angel, but Thyself, O Lord, being incarnate, and Thou didst save me, all of man; therefore I cry unto Thee: Glory to Thy power, O Lord![^552]
 
 *Troparion:*
@@ -71,7 +71,7 @@ From the root of Jesse shone forth a pair, from whom sprang the rod bearing the 
 *Theotokion:*
 Direct my life, O Birthgiver of God, guiding me by the divine commandments of the Word Who was incarnate of thee; and lead me unto the light, O Virgin Mother Mary, Bride of God.[^557]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Having dispelled the shadow-traced darkness of enigmas, and
 
 === LEAF p113 === (Fol. 56r)
@@ -83,7 +83,7 @@ Let us sing, ye peoples, the Cause of all, the Cause of our being according to u
 *Troparion:*
 The budding of the dry rod of the priest showed unto Israel the forechosen judgment; and now the brightness of those that budded forth shines gloriously, the all-glorious birth from the barren woman.[^560]
 
-*Another Canon. Ode 5. Heirmos:*
+*Another Canon. Ode 5. Irmos:*
 O Enlightenment of them that lie in darkness, O Salvation of the despairing, Christ my Savior: unto Thee do I rise early, O King of peace; enlighten me with Thy radiance, for besides Thee I know no other God.[^561]
 
 *Troparion:*
@@ -101,7 +101,7 @@ The tablet of the New Law inscribed by God, upon which is the remission of the s
 *Theotokion:*
 By thy dawn, O Mother of God, command my mind, darkened by sin, to be enlightened, O Virgin, destroying the darkness of ignorance and transgressions; for I know no other protectress above thee.[^566]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 From the whale Jonah cried unto the Lord: Do Thou lead me up from the depth of Hades, I pray; that unto Thee as Deliverer, with the voice of praise and the spirit of truth, I may sacrifice.[^567]
 
 *Troparion:*
@@ -114,7 +114,7 @@ The God-wise parents of the Mother of God received a worthy heavenly gift from G
 === LEAF p114 === (Fol. 56v)
 and Creator.[^569]
 
-*Another Canon. Ode 6. Heirmos:*
+*Another Canon. Ode 6. Irmos:*
 Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy compassion; lead me up from corruption, O God.[^570]
 
 *Troparion:*
@@ -135,7 +135,7 @@ Anna now rejoices, loosed from the bonds of barrenness, and nourishes the all-pu
 *Ikos:*
 She that formerly was delivered from the bonds of childlessness by prayer invites us to celebrate together the miracle, and to offer gifts unto her that is born, praying before her with love; whom of old the virgins ran before, leaping with joy and crying aloud: Behold, the recall of all is come! Behold, Adam is set free, for Anna hath brought forth fruit, the only Mother who knew not man.[^576]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The bush unburnt by fire upon the mountain, and the Chaldean furnace dropping dew, clearly prefigured thee, O Bride of God; for in a material womb thou didst receive the immaterial Divine Fire unconsumed. Therefore we sing unto Him that was born of thee: Blessed art Thou, O God of our fathers![^577]
 
 *Troparion:*
@@ -147,7 +147,7 @@ The divine choir divinely named thee the Mountain and the Heavenly Door and the 
 === LEAF p115 === (Fol. 57r)
 without hands of man, and the door through which passed the Lord, the God of wonders of our fathers.[^579]
 
-*Another Canon. Ode 7. Heirmos:*
+*Another Canon. Ode 7. Irmos:*
 The contrary command of the lawless tyrant raised a high flame; but Christ spread spiritual dew over the pious children: He Who is blessed and supremely glorified.[^580]
 
 *Troparion:*
@@ -162,7 +162,7 @@ O glorious ancestors, most richly endowed, of God the Almighty, Who was incarnat
 *Theotokion:*
 As being greater than all parents, ye bare her who has dominion over all creatures, most pure Mary, who bare God clothed in flesh, made like unto us for His manifold tender compassion.[^584]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 In the children's furnace of old Thou didst prefigure Thy Mother, O Lord; and this image delivered from the fire them that entered unburnt; whom we sing as revealed by Thee today unto the ends of the earth, and we supremely exalt Him unto all ages.[^585]
 
 *Troparion:*
@@ -171,7 +171,7 @@ The tabernacle foreordained for our reconciliation unto God now begins to be, be
 *Troparion:*
 The transformation of barrenness loosed the worldly barrenness of good things, and clearly showed the miracle of Christ Who came unto earthly men; Whom we sing, having received through Him our being from non-existence, and we supremely exalt Him unto all ages.[^587]
 
-*Another Canon. Ode 8. Heirmos:*
+*Another Canon. Ode 8. Irmos:*
 Him Who descended into the fiery furnace unto the Hebrew children, and transformed the flame into dew, praise God, O ye works, as Lord, and supremely exalt Him unto all ages.[^588]
 
 *Troparion:*
@@ -192,7 +192,7 @@ The power of God by fruitbearing opened the barren womb, and guards beforehand t
 *Theotokion:*
 Enlightened by the light-pourings of Him Who was incarnate of thee for our sake, O all-spotless Sovereign Lady, may the excellent pair of thy parents be an intercession for us of heavenly blessings.[^593]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thee who ineffably didst incarnate from virginal loins God, the Luminary Who shone forth before the sun, Who came unto us in the flesh, O blessed, all-honorable Birthgiver of God, we magnify.[^594]
 
 *Troparion:*
@@ -201,7 +201,7 @@ He Who poured forth water from the rock for an intractable people grants from ba
 *Troparion:*
 The abolisher of the unjust ancient condemnation and the restoration of the ancestral mother, the cause of our race's adoption unto God, the bridge unto the Creator: thee, O Birthgiver of God, we magnify.[^596]
 
-*Another Canon. Ode 9. Heirmos:*
+*Another Canon. Ode 9. Irmos:*
 The Son of the unoriginate Father, God and Lord, having become incarnate of the Virgin, hath appeared unto us, to enlighten the darkened and to gather together the dispersed; therefore the all-hymned Birthgiver of God do we magnify.[^597]
 
 *Troparion:*
@@ -309,9 +309,9 @@ Magnify the wonder, and let David be glad; O Adam, be renewed, and let Levi be s
 Be renewed, O Adam; rejoice, O Eve; make glad, O David; take good courage, O Anna: for the Mother of thy Creator is born most gloriously. All the renewed earth leaps for joy, and rejoices, robed in a garment. Let every tongue, leaping with joy, now cry unto Mary: Blessed is the house of David, for it nourishes the nourisher of our life![^639]
 *Glory, both now, the same.*
 
-*Canon of the Feast with the heirmos on 8, and of the Martyrs on 4.*[^640]
+*Canon of the Feast with the irmos on 8, and of the Martyrs on 4.*[^640]
 *Canon of the Feast, Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Unto Him Who crushed wars with His arm, and led Israel through the Red Sea, let us sing as unto our Deliverer and God, for He hath been glorified.[^641]
 
 *Troparion:*

@@ -7,7 +7,7 @@ O God-radiant luminaries of the world, disperse the clouds of our passions, and 
 *Theotokion:*  
 Generations of generations call thee blessed, O divinely blessed one, as of old thou didst foretell; for unto mankind thou alone hast ineffably given birth to the blessed Word, incarnate of thee.
 
-*Another canon by Lord Theodore, Tone 6. Heirmos: "Thy holy children" (Преподо́бнїи твоѝ ѻ҆́троцы):*[^618]  
+*Another canon by Lord Theodore, Tone 6. Irmos: "Thy holy children" (Преподо́бнїи твоѝ ѻ҆́троцы):*[^618]  
 **"Thy holy children in the furnace..."**
 
 *Troparia:*  
@@ -27,10 +27,10 @@ Cease not ever to pray Him Whom thou hast ineffably borne, O Virgin, since He is
 O choir of twelve holy apostles, make me worthy to bow down in worship without condemnation before the precious Cross, blessing, chanting, and exalting Him unto all ages.
 
 *We praise, we bless, we worship the Lord.*  
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 Thy holy children in the furnace imitated the Cherubim, chanting the thrice-holy hymn: Bless, sing, and exalt Him unto all ages.
 
-*Ode 9, Tone 6. Heirmos: "It is not possible for men to see God" (Бг҃а человѣ́кѡмъ):*[^619]  
+*Ode 9, Tone 6. Irmos: "It is not possible for men to see God" (Бг҃а человѣ́кѡмъ):*[^619]  
 **"It is not possible for men to see God..."**
 
 *Troparia:*  
@@ -43,10 +43,10 @@ O soul that hast not cleansed thyself of malice, and hast not distanced thyself 
 *Theotokion:*  
 Enlighten me with divine Light, O Virgin Mother of God, Mother of the Light, and drive away the gloom of my soul, that I may call thee blessed, whom all human generations call blessed, even as thou didst foretell.
 
-*Another canon. Heirmos:*  
+*Another canon. Irmos:*  
 
 === LEAF p242 ===
-*Another canon by Lord Theodore, Tone 6. Heirmos: "Of seedless conception the birth" (Безсѣ́меннагѡ Зача́тїѧ):*[^620]  
+*Another canon by Lord Theodore, Tone 6. Irmos: "Of seedless conception the birth" (Безсѣ́меннагѡ Зача́тїѧ):*[^620]  
 **"Of seedless conception the birth..."**
 
 *Troparia:*  
@@ -64,7 +64,7 @@ The wonder of thy childbearing astonishes me, O All-Immaculate One: how dost tho
 *Troparion:*  
 May we all be accounted worthy to behold and venerate the precious Cross, the all-holy Wood that made salvation blossom for the world, with pure lips and soul, through the prayers of all you holy apostles of Christ.
 
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 The ineffable childbearing of seedless conception, the incorrupt Fruit of an unwedded Mother: for God's Nativity renews natures; therefore all generations, as the Bride-unwedded Mother of God, do orthodoxly magnify thee.
 
 *Exaposteilarion of the Tone.*
@@ -152,7 +152,7 @@ Having purified our flesh through abstinence, and having enlightened our souls i
 The Ewe-lamb, beholding the Lamb hanging upon the tree, crucified with thieves, O Long-suffering Word, and pierced in the side with a spear, lamented, crying out maternally: What is this strange and fearful mystery, O my Jesus? How is the uncircumscribed God covered by a tomb? Ineffable is that which is done: leave me not alone who bare Thee, O my sweetest Jesus!
 
 *Canon of the Menaion, and these triodes by Lord Joseph. And the biblical ode is chanted.*  
-*Ode 5, Tone 5. Heirmos: "Thou that clothest Thyself with light as with a garment" (Ѡ҆дѣ́ѧйсѧ свѣ́томъ ꙗ҆́кѡ ри́зою):*[^633]  
+*Ode 5, Tone 5. Irmos: "Thou that clothest Thyself with light as with a garment" (Ѡ҆дѣ́ѧйсѧ свѣ́томъ ꙗ҆́кѡ ри́зою):*[^633]  
 **"Thou that clothest Thyself with light as with a garment..."**
 
 *Troparia:*  
@@ -165,7 +165,7 @@ My soul overgrown with thorns and hardened with every kind of passion do Thou cl
 *Theotokion:*  
 Newly hast thou borne as an Infant my Creator, O All-Immaculate One; implore Him, O Sovereign Lady, to renew me, who have grown old in much malice.
 
-*Another canon by Lord Theodore, Tone 1. Heirmos: "From night early waking" (Ѿ но́щи оу҆́тренююще):*[^634]  
+*Another canon by Lord Theodore, Tone 1. Irmos: "From night early waking" (Ѿ но́щи оу҆́тренююще):*[^634]  
 **"From night early waking..."**
 
 *Troparia:*  
@@ -184,10 +184,10 @@ He Who was born of thee hath shown thee higher than the Angels, O Pure One; for 
 *Troparion:*  
 O all-precious, saving Cross, keeper of the world: preserve me as I fast, and show me worthy of venerating thy precious self.
 
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 Rising early from the night, we hymn Thee, O Christ God, Who becamest poor for our sake, and in the flesh didst endure the Cross and death.
 
-*Ode 8, Tone 5. Heirmos: "Unto Thee, the Creator of all" (Тебѣ̀ Вседѣ́телю):*[^635]  
+*Ode 8, Tone 5. Irmos: "Unto Thee, the Creator of all" (Тебѣ̀ Вседѣ́телю):*[^635]  
 **"Unto Thee the Creator of all..."**
 
 *Troparia:*  
@@ -200,7 +200,7 @@ Having desired a prodigal life and a defiled conduct, I, the prodigal, became da
 *Theotokion:*  
 Calm all the painful malice of my heart, O Mother of Christ God; shatter the arrows and bows of the demons that fight against my humble soul.
 
-*Another canon, Tone 1. Heirmos: "The hymn-singers in the furnace" (Пѣсносло́вцы въ пещѝ):*[^636]  
+*Another canon, Tone 1. Irmos: "The hymn-singers in the furnace" (Пѣсносло́вцы въ пещѝ):*[^636]  
 **"The hymn-singers in the furnace..."**
 
 *Troparia:*  
@@ -220,11 +220,11 @@ Higher than the heavens and more exalted than the Cherubim, the golden-winged an
 O most blessed Cross of Christ, heaven-inscribed victory, Thou hast sprouted forth unto us from the earth: show us all, who are cleansed by fasting, worthy to venerate Thee.
 
 *We praise, we bless, we worship the Lord.*  
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 Chant unto Christ God, Who saved the children singing hymns in the furnace, and turned the roaring flame into dew, and exalt Him unto all ages.
 
 === LEAF p249 ===
-*Ode 9, Tone 5. Heirmos: "Rejoice, O Isaiah" (И҆са́їе ликꙋ́й):*[^637]  
+*Ode 9, Tone 5. Irmos: "Rejoice, O Isaiah" (И҆са́їе ликꙋ́й):*[^637]  
 **"Rejoice, O Isaiah..."**
 
 *Troparia:*  
@@ -237,7 +237,7 @@ Being sweetness and delight, as Creator Thou didst taste of gall, O Christ, sett
 *Theotokion:*  
 O all-immaculate Sovereign Lady, my hope and refuge: heal the sores of my soul, bring peace unto my mind, that I also rejoicing may hymn thy great deeds, O Mother of God, Ever-Virgin.
 
-*Another canon, Tone 1. Heirmos: "Thee whom Moses saw" (Тѧ̀ ю҆́же ви́дѣ):*[^638]  
+*Another canon, Tone 1. Irmos: "Thee whom Moses saw" (Тѧ̀ ю҆́же ви́дѣ):*[^638]  
 **"Thee whom Moses saw..."**
 
 *Troparia:*  
@@ -255,7 +255,7 @@ Thee whom David the chanter proclaimed as Zion, wherein He Who cannot be contain
 *Troparion:*  
 Account those running the course of abstinence worthy, O Lord, to reach, behold, and venerate Thy saving Cross, the enlightener of the faithful, unto our sanctification, that with it we may magnify Thee.
 
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 Thee whom Moses saw as the unburnt bush, and the animate ladder which Jacob saw, and the heavenly gate through which Christ our God passed: with hymns, O pure Mother, do we magnify.
 
 *Exaposteilarion of the Tone.*

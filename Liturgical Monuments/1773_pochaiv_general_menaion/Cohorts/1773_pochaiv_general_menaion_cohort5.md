@@ -124,7 +124,7 @@ Precious in the sight of the Lord is the death of His venerable ones (Ps. 115:6)
 Angels upon earth and men of God in heaven, good adornment of the world, and decoration of good nurturers; praise of monastics and venerable ones: let us honor the great fathers. For being planted in the house of the Lord, they blossomed righteously, and like cedars in the desert ye multiplied the flock of Christ, of rational sheep, in holiness and righteousness.
 
 *If thou celebratest with Polyeleos: The Canon of the Theotokos on 4, and of the Venerables on 8.*[^202]  
-*Tone 2. Ode 1. Heirmos:*[^203]  
+*Tone 2. Ode 1. Irmos:*[^203]  
 Come, ye people, let us sing a song unto Christ God, Who divided the sea, and guided the people whom He brought out of Egyptian bondage, for He has been glorified.
 
 
@@ -144,7 +144,7 @@ Illumined with the light of grace, O venerable ones, enlighten those who celebra
 *Theotokion:*  
 Having given birth in the flesh unto the Incorporeal One, O all-pure Birthgiver of God, wash away our carnal and spiritual defilements by the sprinkling of thy divine prayer.
 
-*Ode 3. Heirmos:*[^204]  
+*Ode 3. Irmos:*[^204]  
 Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant the fear of Thee in the hearts of us who hymn Thee.
 
 *Troparion 1:*  
@@ -169,7 +169,7 @@ Virginity and childbearing beyond nature and word came together in thee, O Mothe
 *Cross-Theotokion:*[^206]  
 Beholding thy Son lifted up upon the Tree, O all-pure one, torn with motherly anguish, thou didst cry aloud: Woe is me! Whither hast Thou set, O my ageless Light?
 
-*Ode 4. Heirmos:*[^207]  
+*Ode 4. Irmos:*[^207]  
 I have heard, O Lord, Thy glorious dispensation, and I glorified Thy unsearchable power, O Lover of mankind.
 
 *Troparion 1:*  
@@ -184,7 +184,7 @@ A censer of sweet fragrance unto the All-seeing One, O venerable ones, ye brough
 *Theotokion:*  
 The choir of venerable ones and every soul of the faithful call thee blessed, O all-pure one; for beyond mind and word thou didst give birth unto the Word of God.
 
-*Ode 5. Heirmos:*[^208]  
+*Ode 5. Irmos:*[^208]  
 O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments: for besides Thee we know none other God.
 
 *Troparion 1:*  
@@ -203,7 +203,7 @@ By the law and prayer and fasting ye ever endured, and were clothed in dispassio
 *Theotokion:*  
 Sing a new song unto the Lord, and sing unto the Name that has divinely shone forth from the womb of the unwedded one, and has shown unto the faithful salvation, a firm hope and praise.
 
-*Ode 6. Heirmos:*[^209]  
+*Ode 6. Irmos:*[^209]  
 Wallowing in the abyss of sin, I call upon the unsearchable abyss of Thy loving-kindness: lead me up from corruption, O God!
 
 *Troparion 1:*  
@@ -226,7 +226,7 @@ Passing dry-shod through the multitude of waves, by the streams of your tears ye
 *Ikos:*  
 By the great multitude of your virtues, O venerable ones, being like a fair and full garden, and having blossomed as from paradise by fasting and prayers, ye perfume all with the fragrance of your many labors, ascetic struggles, and monastic sweats, in which ye passed piously unto the sorrowless life, and were crowned with victorious wreaths: pray unceasingly for us all.
 
-*Ode 7. Heirmos:*[^212]  
+*Ode 7. Irmos:*[^212]  
 Unto the golden image worshipped in the plain of Dura, Thy three youths paid no heed to the godless decree; but cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers!
 
 *Troparion 1:*  
@@ -241,7 +241,7 @@ Entering by the true path into divine rest, ye avoided demonic tribulations, O b
 *Theotokion:*  
 The flaming sword that of old guarded the gates of Eden, O pure Virgin, turns its back to all who have ascetically cast down the fighting enemy, ever crying: Blessed is the God of our fathers!
 
-*Ode 8. Heirmos:*[^213]  
+*Ode 8. Irmos:*[^213]  
 Unto Him Who of old prefigured the wonder of the Virgin unto Moses in the bush on Mount Sinai: praise, bless, and supreme exalt Him unto all ages!
 
 === LEAF p46 ===
@@ -257,7 +257,7 @@ Ye struggled well, having conquered all workings of the enemy, and at the end of
 *Theotokion:*  
 Save me, O Mother of God, who didst appear unto the world as the beginning of salvation, delivering me from the tumult of unclean passions and every adverse affliction, that I may glorify thee unto all ages.
 
-*Ode 9. Heirmos:*[^214]  
+*Ode 9. Irmos:*[^214]  
 God the Word of God, Who by ineffable wisdom came to renew Adam who had fallen grievously through food into corruption, and Who for our sake was ineffably incarnate of the Holy Virgin: with one mind, O faithful, with hymns we magnify Him.
 
 *Troparion 1:*  
@@ -424,7 +424,7 @@ Today the whole universe is enlightened with the rays of the passion-bearer, and
 ...O servant of Christ and most fervent protector, cease not to pray for thy servants.
 
 *If thou celebratest with Polyeleos: The Canon of the Theotokos on 4, and of the Saint on 8.*[^236]  
-*Tone 5. Ode 1. Heirmos:*[^237]  
+*Tone 5. Ode 1. Irmos:*[^237]  
 Christ, Who shatters battles with a high arm, shook horse and rider into the Red Sea, and saved Israel as they sang a song of victory.
 
 *Troparion 1:*  
@@ -439,7 +439,7 @@ Strengthened by the power of God, O divinely blessed one, thou wast able to shat
 *Theotokion:*  
 Show thy tender mercy, O all-pure Lady, upon me, the wretched one, fervently praying unto thy Son, O all-holy one, that by thy prayers we may escape eternal fire.
 
-*Ode 3. Heirmos:*[^238]  
+*Ode 3. Irmos:*[^238]  
 Thou Who by Thy command didst fix the earth upon nothing, and didst suspend its unsupportable weight, establish Thy Church upon the immovable rock of Thy commandments, O Christ, Who alone art good and the Lover of mankind.
 
 *Troparion 1:*  
@@ -464,7 +464,7 @@ The terrible wonder of thy conception and the ineffable manner of thy childbeari
 *Cross-Theotokion:*[^240]  
 By the Cross of thy Son, O woman full of the grace of God, all idolatrous deceit was abolished, and the power of demons was trampled down: therefore we, the faithful, as is meet ever hymn and bless thee, and truly confessing thee as the Mother of God, we magnify thee.
 
-*Ode 4. Heirmos:*[^241]  
+*Ode 4. Irmos:*[^241]  
 Understanding Thy divine emptying, Habakkuk cried aloud unto Thee with trembling, O Christ: Thou hast come for the salvation of Thy people, to save Thine anointed.
 
 *Troparion 1:*  

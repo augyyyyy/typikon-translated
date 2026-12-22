@@ -19,7 +19,7 @@ Standing, O all-glorious one, by the Savior's Cross with many others, and suffer
 *Ikos:*
 Christ the Master and King of creation, having left the heavens, came down even as He was well-pleased, and willingly took upon Himself corruptible flesh; Whom the immaculate Mother beholding nailed upon the Cross, standing by with two honorable women, Mary Magdalene also weeping—for she being there, and ever showing most fervent faith, followed Christ, and looked upon the tomb, waiting and crying out: Thou hast been well-pleased to suffer; glory to Thy power!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Hebrew children boldly trampled upon the flame in the furnace and changed the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages!
 
 *Troparion:*
@@ -31,7 +31,7 @@ Thou alone didst behold before others Christ our Life risen, yet thou didst supp
 *Theotokion:*
 Thou didst stay the flow of death, having conceived and given birth unto the immortal God, O pure one, unto Whom we all sing: Blessed art Thou, O Lord, unto the ages!
 
-*Second Canon. Ode 7. Heirmos:*
+*Second Canon. Ode 7. Irmos:*
 Thou Who by an angel didst save the children from the fire, and didst change the rumbling furnace...
 
 === LEAF p232 ===
@@ -49,7 +49,7 @@ Adorned with the divine beauties of Thy wounds, thou didst ascend unto God, the 
 *Theotokion:*
 Delivered from all condemnation, O Virgin, by thy marvelous childbearing, with joyful voices we hymn thee, O ever-blessed one.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Sevenfold did the Chaldean tyrant fiercely kindle the furnace for the godly; but seeing them saved by a higher power, he cried out unto the Creator and Deliverer: Ye children, bless; ye priests, praise; ye people, supremely exalt Him unto all ages!
 
 *Troparion:*
@@ -61,7 +61,7 @@ Standing by the Cross, O glorious one, beholding the unjust slaughter of Him Who
 *Theotokion:*
 As the Mother of God with one mind we glorify thee, who art higher than creation, O pure one; for through thee the condemnation from Adam was consumed, and the human nature that had fallen away was reconciled, singing: Ye priests, bless; ye people, supremely exalt Him unto ages!
 
-*Second Canon. Ode 8. Heirmos:*
+*Second Canon. Ode 8. Irmos:*
 He Who covers His upper chambers with waters, Who sets the sand as a bound for the sea, and Who upholds all things: Thee the sun sings, Thee the moon glorifies, unto Thee all creation brings a hymn, as the Creator of all unto ages.
 
 *Troparion:*
@@ -76,7 +76,7 @@ As a gentle lamb the enemies of the Lord put thee to death, O Phocas, in deep an
 *Theotokion:*
 Thou wast the cleansing for our fallen, corruptible nature, having given birth unto the Lamb of God Who takes away the sins of men in His ultimate tender mercy; therefore we sing unto thee joyfully, O Virgin Mother of God.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Heaven was amazed at this, and the ends of the earth were astonished, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the ranks of angels and men magnify thee, the Mother of God.
 
 *Troparion:*
@@ -91,7 +91,7 @@ Having attained deification which makes godlike, and having drunk of the torrent
 *Theotokion:*
 As the Mother of Him Who suffered for us, deliver me from soul-destroying passions; as thou art merciful, loose the bonds of my transgressions; as thou art good, sweeten now my soul that is embittered by demonic temptations, O Virgin Mother of God, that I may hymn thee, the all-praised one.
 
-*Second Canon. Ode 9. Heirmos:*
+*Second Canon. Ode 9. Irmos:*
 Blessed be the Lord God of Israel, Who has raised up a horn of salvation for us in the house of David His servant, wherein the Dayspring from on high has visited us, and has directed our feet into the way of peace.[^521]
 
 *Troparion:*
@@ -158,7 +158,7 @@ Thy martyrs, O Lord, in their sufferings received imperishable crowns from Thee,
 
 *Canon, the composition of Andrew of Crete, Tone 4:*[^525]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 I will sing unto Thee, O Lord my God, for Thou didst bring out Thy people from the bondage of Egypt, and didst cover Pharaoh's chariots and might.
 
 *Troparion:*
@@ -176,7 +176,7 @@ Let us orthodoxly glorify the Trinity, with the Father the Son and the Holy Spir
 *Theotokion:*
 An angel brought thee from heaven the news of thy translation unto God, O Virgin, and gathered the world unto the joy of the Annunciation.[^526]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 My heart is established in the Lord my God; therefore the weak have girded themselves with strength.
 
 *Troparion:*
@@ -204,7 +204,7 @@ O Hope of Christians, all-holy Virgin, Whom thou didst bear as God beyond unders
 *Stavrotheotokion:*
 The undefiled ewe-lamb, beholding the Lamb and Shepherd suspended dead upon the Tree, weeping spoke, maternally crying aloud: How shall I endure Thy condescension which is beyond word, O my Son, and Thy voluntary sufferings, O all-good One?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard, O God, Thy report and was afraid; I understood Thy works and was astonished, O Lord, for the earth is full of Thy praise.[^528]
 
 *Troparion:*
@@ -222,7 +222,7 @@ In one essence I sing of the three Hypostases of the Godhead: Father, Son, and S
 *Theotokion:*
 O Virgin, how dost thou give suck? How dost thou give birth according to maternal laws? For He Whom thou hast borne is God incarnate, renewing nature, as He Himself knows.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Dispel the darkness of my sin when Thou risest, the bright morning of Thy commandments, O Lord, unapproachable Light.
 
 *Troparion:*
@@ -243,7 +243,7 @@ Her who gave birth among virgins, and thee a pure virgin among mothers...
 === LEAF p238 ===
 ...we sing, the undefiled vessel of God, from which the Lord, the Savior of all, came forth.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Overwhelmed by the tempest of sins, as though held fast in the whale's belly, with the prophet I cry unto Thee: Bring up my life from corruption, O Lord, and save me![^530]
 
 *Troparion:*
@@ -261,7 +261,7 @@ Consubstantial, unoriginate Trinity of one form, equally-honorable and tri-hypos
 *Theotokion:*
 Thy childbearing is beyond nature, for seedlessly, maternally and fittingly thou dost give birth again according to the law of nature, truly uniting both, so that foul heresies concerning thee may be silenced, O pure Mother of God.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The burning fire in the furnace was afraid; the children were bedewed, and singing they said: Blessed art Thou Who alone art God of our fathers!
 
 *Troparion:*
@@ -279,7 +279,7 @@ Three-sun Godhead, one Kingdom, unoriginate, ever-existing: Father, Son, and Spi
 *Theotokion:*
 O awesome mystery! O strange marvel! How she was revealed as a mother, and remained a virgin, the only blessed one, who gave birth unto the God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 All works of God and all creation, bless the Lord; ye venerable...
 
 === LEAF p239 ===
@@ -300,7 +300,7 @@ Let us the faithful sing of the unoriginate Father and the Son, together with th
 *Theotokion:*
 Every tongue of the earth-born hymns thee, O Virgin, for thou didst cause to shine forth the unapproachable Light, Christ God Who enlightens the world; Whom we supremely exalt unto ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thee, the unwedded Mother of God, the true bridal chamber, who gavest birth unto the Author of our salvation, with hymns we magnify.
 
 *Troparion:*

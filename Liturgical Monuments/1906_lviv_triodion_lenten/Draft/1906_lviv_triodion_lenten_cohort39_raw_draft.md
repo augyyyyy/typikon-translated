@@ -74,7 +74,7 @@ Consubstantial Trinity, three-hypostatic Unity, Thee we hymn, glorifying the Fat
 *Both now... Theotokion:*  
 Preserve thy city, O most pure Mother of God; for reigning faithfully in thee, it is also established in thee, and conquering through thee, it overcomes every temptation, captures warriors, and accomplishes obedience!
 
-*And immediately the Heirmos. Exapostilarion, as usual.*
+*And immediately the Irmos. Exapostilarion, as usual.*
 
 *At the Aposticha, automelon, twice. Tone 8:*[^1110]  
 Having fallen into robber-infested paths, O my soul, thou hast been sorely wounded by thine own sins, having surrendered thyself unto mindless enemies; but as...
@@ -247,7 +247,7 @@ O pure and honorable Virgin, glory of angels, when thou didst stand by the Cross
 
 *Triodion by Lord Joseph.*  
 *And the canticle is recited.*  
-*Ode 5, Tone 1. Heirmos: Thou Who hast enlightened with the radiance of Thy coming:*[^1125]  
+*Ode 5, Tone 1. Irmos: Thou Who hast enlightened with the radiance of Thy coming:*[^1125]  
 *Troparia:*  
 Having stretched out heaven like a curtain, Thou didst stretch out Thy palms upon the Cross, O most good Jesus; therefore I pray Thee: have compassion upon me who am stretched out by the enemy's temptations!
 
@@ -263,7 +263,7 @@ Count Thy servants worthy, enlightened with the brightness of heart, to see the 
 *Theotokion:*  
 Seeing Thee lifted up upon the Cross, the All-Pure One cried aloud, wounded in her maternal heart, and said: Out of the loving-kindness of Thy compassions, O Lord, Thou hast endured suffering, granting dispassion unto all!
 
-*Another Triodion, by Lord Theodore, Tone 6. Heirmos: From the night rising early, O Lover of mankind:*[^1126]  
+*Another Triodion, by Lord Theodore, Tone 6. Irmos: From the night rising early, O Lover of mankind:*[^1126]  
 *Troparia:*  
 Upon the Cross Thou didst spread out Thy hands, O Lover of mankind, and the Judeans pierced Thee with nails and pierced Thy side with a spear, and Thou endurest all things, O Christ, that we might be saved!
 
@@ -278,10 +278,10 @@ In thy supernatural childbirth, O Pure One, the laws of nature are manifestly di
 *Glory to Thee, our God, glory to Thee:*  
 Thy Cross, the spear, and Thy nails we venerate, O Master; for by them Thou hast delivered us from corruption, who have been made immortal by Thy Passion, O Christ!
 
-*Heirmos:*  
+*Irmos:*  
 Rising early from the night, O Lover of mankind, enlighten me, I pray, and guide me also in Thy commandments, and teach me, O Savior, to do Thy will!
 
-*Ode 8. Heirmos: The marvel beyond nature:*[^1127]  
+*Ode 8. Irmos: The marvel beyond nature:*[^1127]  
 *Troparia:*  
 Thou didst blunt the stings of the evil one, O Savior, nailed with nails upon the tree; Thou wast clothed with a crown of thorns of reproach, uprooting the thorns of transgression; therefore, hymning Thee, we cry: Let all creation bless the Lord, and highly exalt Him unto all ages!
 
@@ -295,7 +295,7 @@ We have recognized thee, O Maiden, as the divine jar holding the manna of the Go
 === LEAF p390 ===
 *At Matins (continued):*
 
-*Another Triodion, Ode 8, by Lord Theodore. Heirmos: The song of the youths:*[^1128]  
+*Another Triodion, Ode 8, by Lord Theodore. Irmos: The song of the youths:*[^1128]  
 *Troparia:*  
 Christ is crucified, and I am brought to life, singing with the Children: Bless the Lord, all ye works of the Lord, and highly exalt Him unto all ages!
 
@@ -311,10 +311,10 @@ Bowing before the childbearing of the Pure Mother of God, I sing with the Childr
 *Glory to Thee, our God, glory to Thee:*  
 I hymn Thy Cross, whereby Thou hast saved me, O Christ, singing with the Children: Bless the Lord, all ye works of the Lord, and highly exalt Him unto all ages!
 
-*Heirmos:*  
+*Irmos:*  
 Let us sing the song of the youths unto Christ, singing with them: Let all creation bless the Lord, and highly exalt Him unto all ages!
 
-*Ode 9. Heirmos: The type of the pure childbearing:*[^1129]  
+*Ode 9. Irmos: The type of the pure childbearing:*[^1129]  
 *Troparia:*  
 Elijah saw the Lord in a subtle breeze, having first attenuated his flesh by prayers and fasting; emulating him, O my soul, cast away the grossness of pleasures, that thou mayest behold the Desired One!
 
@@ -325,6 +325,6 @@ Lying in the tomb of despondency, having the weighing-down stone of perplexity, 
 *Theotokion:*  
 O Lady higher than all, show me higher than the malice of passions, who glorify thee as truly the Mother of God, and sing of thy childbearing, O Pure One, which is honored in incomprehensibility, O woman full of divine joy!
 
-*Another Triodion, Ode 9, by Lord Theodore. Heirmos: The childbearing of a seedless conception is ineffable:*[^1130]  
+*Another Triodion, Ode 9, by Lord Theodore. Irmos: The childbearing of a seedless conception is ineffable:*[^1130]  
 *Troparia:*  
 Thou art crucified, and Thou savest me; Thou diest, and Thou givest me life. O Thy compassion, O Thy love for mankind! Who has seen, who has heard of a Master accepting a reproachful death for a servant? But glory to Thine ineffable goodness, O Lord!

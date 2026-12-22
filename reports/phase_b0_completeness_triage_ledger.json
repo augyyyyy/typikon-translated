@@ -1,0 +1,651 @@
+{
+  "generated_at_utc": "2026-12-22T13:30:26.104385+00:00",
+  "policy_ref": "TR-2026-12-22-CROSS-MONUMENT-V51-Q1-Q6-LOCK (Q2, Q6, Rule 18)",
+  "triage_monuments": [
+    {
+      "monument_id": "1606_striatyn_balaban_trebnyk",
+      "total_cohorts": 141,
+      "final_md_hits_count": 21,
+      "cohort_hits_count": 1,
+      "verdict_counts": {
+        "NEEDS_SPOT_CHECK": 1
+      },
+      "affected_cohorts_all": [
+        120
+      ],
+      "affected_cohorts_review_or_true": [
+        120
+      ],
+      "affected_cohorts_review_pct": 0.71,
+      "rule18_recommendation": "<= 5% COHORTS (1/141 = 0.71%) -> SURGICAL COHORT PATCH (OR VISION SPOT-CHECK)",
+      "review_or_true_hits": [
+        {
+          "cohort": 120,
+          "file": "1606_striatyn_balaban_trebnyk_cohort120.md",
+          "leaf": 1198,
+          "line": 39,
+          "matched": "condensed",
+          "verdict": "NEEDS_SPOT_CHECK",
+          "reason": "Requires quick textual/Vision check",
+          "english_excerpt": "**Priest (continued):** **\"...for dominion of the night;[^3591] Who having condensed the multitude of stars upon the firmament by the compacting of them, and given unto them an ever-moving motion, and set them in rank by",
+          "source_snippet": "МЛ҃ТВЫ  въ ѻ҆́бласть но́щи . и҆́же мно́жество ѕвѣ́здъ на тве́рди оу҆гоусти́въ сътѣсне́нїемъ си́хъ . и҆ прⷭ҇но движи́мое да́въ и҆̀мъ движе́нї"
+        }
+      ],
+      "all_cohort_hits": [
+        {
+          "cohort": 120,
+          "file": "1606_striatyn_balaban_trebnyk_cohort120.md",
+          "leaf": 1198,
+          "line": 39,
+          "matched": "condensed",
+          "verdict": "NEEDS_SPOT_CHECK",
+          "reason": "Requires quick textual/Vision check",
+          "english_excerpt": "**Priest (continued):** **\"...for dominion of the night;[^3591] Who having condensed the multitude of stars upon the firmament by the compacting of them, and given unto them an ever-moving motion, and set them in rank by",
+          "source_snippet": "МЛ҃ТВЫ  въ ѻ҆́бласть но́щи . и҆́же мно́жество ѕвѣ́здъ на тве́рди оу҆гоусти́въ сътѣсне́нїемъ си́хъ . и҆ прⷭ҇но движи́мое да́въ и҆̀мъ движе́нї"
+        }
+      ]
+    },
+    {
+      "monument_id": "1901_mikita_typikon",
+      "total_cohorts": 32,
+      "final_md_hits_count": 11,
+      "cohort_hits_count": 9,
+      "verdict_counts": {
+        "FALSE_POSITIVE_LITERAL": 8,
+        "NEEDS_SPOT_CHECK": 1
+      },
+      "affected_cohorts_all": [
+        3,
+        10,
+        13,
+        15,
+        16,
+        26
+      ],
+      "affected_cohorts_review_or_true": [
+        3
+      ],
+      "affected_cohorts_review_pct": 3.12,
+      "rule18_recommendation": "<= 5% COHORTS (1/32 = 3.12%) -> SURGICAL COHORT PATCH (OR VISION SPOT-CHECK)",
+      "review_or_true_hits": [
+        {
+          "cohort": 3,
+          "file": "1901_mikita_typikon_cohort3.md",
+          "leaf": 29,
+          "line": 126,
+          "matched": "and so forth",
+          "verdict": "NEEDS_SPOT_CHECK",
+          "reason": "'and so forth' without obvious 'и проч.'/'и т.д.' in same leaf",
+          "english_excerpt": "Pascha is the focal point of the movable feasts. It can fall from March 22 unto April 25, that is, on one of these 35 days. — The “Paschalia”[^6] is the unfailing index of the day of the Pascha of Christ and of all festa",
+          "source_snippet": " - 5 -  Кромѣ праздничныхъ дней суть еще и дни непразднуеміи, въ которыхъ совершаемъ память Святыхъ малыхъ, имѣющихъ стихиры на Вечерни на 3"
+        }
+      ],
+      "all_cohort_hits": [
+        {
+          "cohort": 10,
+          "file": "1901_mikita_typikon_cohort10.md",
+          "leaf": 99,
+          "line": 58,
+          "matched": "etc. [",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Abbreviated etc. with bracket",
+          "english_excerpt": "(α) Order of Vespers on Easter Sunday with the Gospel. — For this Vespers the Priest vests in all the priestly vestments, and since throughout all Bright Week the royal doors are open, he censes, and comes unto the Holy ",
+          "source_snippet": " Боже нашъ, благословивый пять хлѣбовъ“ и пр., по молитвѣ покадитъ, и по скончаніи пѣ"
+        },
+        {
+          "cohort": 13,
+          "file": "1901_mikita_typikon_cohort13.md",
+          "leaf": 124,
+          "line": 25,
+          "matched": "etc. [",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Abbreviated etc. with bracket",
+          "english_excerpt": "This Matins is small, without the Gospel and without the Great Doxology. It is celebrated thus: The beginning is the usual one, only that after the Six Psalms, instead of the litany of peace, the litany for the departed ",
+          "source_snippet": "илуй насъ Боже“ и „Исполнимъ оутреннія“ и проч. На конецъ творитъ от- пустъ великій, п"
+        },
+        {
+          "cohort": 15,
+          "file": "1901_mikita_typikon_cohort15.md",
+          "leaf": 142,
+          "line": 17,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "The Sixth Hour from “Come, let us worship” (thrice), when the Priest enters into the holy sanctuary. The chanter reads the three psalms. “Glory,” and “Now and.” “Alleluia” (thrice). “Lord, have mercy” (thrice). Kathisma ",
+          "source_snippet": "нъ Богъ нашъ“. Царю небесный. Отче нашъ и пр. По семъ по Прій- дите поклонимся 3 пред"
+        },
+        {
+          "cohort": 15,
+          "file": "1901_mikita_typikon_cohort15.md",
+          "leaf": 142,
+          "line": 19,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "The Ninth Hour, if it is celebrated together with the 6th Hour, begins with: “Come, let us worship” (thrice); if, however, this Hour is celebrated separately, then after “Blessed is our God” there is said also “O Heavenl",
+          "source_snippet": "нъ Богъ нашъ“. Царю небесный. Отче нашъ и пр. По семъ по Прій- дите поклонимся 3 пред"
+        },
+        {
+          "cohort": 16,
+          "file": "1901_mikita_typikon_cohort16.md",
+          "leaf": 153,
+          "line": 42,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "50 [Ps. 50] and so forth. “Glory”: “Through the prayers of the holy Apostles.” “Now and”: “Through the prayers of the Theotokos,” and the Sunday sticheron, and so forth. The Canon of the Resurrection at 4 with the heirmo",
+          "source_snippet": "50. и пр. Слава : „Молитвами св. Апостолъ“. И нын"
+        },
+        {
+          "cohort": 16,
+          "file": "1901_mikita_typikon_cohort16.md",
+          "leaf": 153,
+          "line": 42,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "50 [Ps. 50] and so forth. “Glory”: “Through the prayers of the holy Apostles.” “Now and”: “Through the prayers of the Theotokos,” and the Sunday sticheron, and so forth. The Canon of the Resurrection at 4 with the heirmo",
+          "source_snippet": "50. и пр. Слава : „Молитвами св. Апостолъ“. И нын"
+        },
+        {
+          "cohort": 26,
+          "file": "1901_mikita_typikon_cohort26.md",
+          "leaf": 253,
+          "line": 33,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "ning of Great Thursday combined with the Passion [Gospels] of Christ in the following order, that is to say: After the bell is rung at the seventh hour of the evening, the priest, having vested himself in an epitrachelio",
+          "source_snippet": "и по семъ абіе: „О еже сподобитися намъ“... и чтется своимъ рядомъ 1-ое Евангеліе с"
+        },
+        {
+          "cohort": 26,
+          "file": "1901_mikita_typikon_cohort26.md",
+          "leaf": 254,
+          "line": 43,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "Although on Great Friday the Divine Liturgy generally doth not take place, nevertheless for the sake of the solemn feast of the Annunciation there is a departure from this rule, and on the Annunciation falling on Great F",
+          "source_snippet": "икъ Благовѣщеніа 4. („Въ шестый мѣсяцъ“)... Слава дне („О како беззаконное сонмище“"
+        },
+        {
+          "cohort": 3,
+          "file": "1901_mikita_typikon_cohort3.md",
+          "leaf": 29,
+          "line": 126,
+          "matched": "and so forth",
+          "verdict": "NEEDS_SPOT_CHECK",
+          "reason": "'and so forth' without obvious 'и проч.'/'и т.д.' in same leaf",
+          "english_excerpt": "Pascha is the focal point of the movable feasts. It can fall from March 22 unto April 25, that is, on one of these 35 days. — The “Paschalia”[^6] is the unfailing index of the day of the Pascha of Christ and of all festa",
+          "source_snippet": " - 5 -  Кромѣ праздничныхъ дней суть еще и дни непразднуеміи, въ которыхъ совершаемъ память Святыхъ малыхъ, имѣющихъ стихиры на Вечерни на 3"
+        }
+      ]
+    },
+    {
+      "monument_id": "1910_skaballanovich_typikon",
+      "total_cohorts": 103,
+      "final_md_hits_count": 29,
+      "cohort_hits_count": 27,
+      "verdict_counts": {
+        "NEEDS_SPOT_CHECK": 2,
+        "FALSE_POSITIVE_LITERAL": 23,
+        "FALSE_POSITIVE_SCHOLARLY": 2
+      },
+      "affected_cohorts_all": [
+        29,
+        30,
+        33,
+        41,
+        44,
+        57,
+        58,
+        64,
+        66,
+        69,
+        73,
+        76,
+        78,
+        80,
+        81,
+        83,
+        88,
+        93,
+        97,
+        98
+      ],
+      "affected_cohorts_review_or_true": [
+        29,
+        66
+      ],
+      "affected_cohorts_review_pct": 1.94,
+      "rule18_recommendation": "<= 5% COHORTS (2/103 = 1.94%) -> SURGICAL COHORT PATCH (OR VISION SPOT-CHECK)",
+      "review_or_true_hits": [
+        {
+          "cohort": 29,
+          "file": "1910_skaballanovich_typikon_cohort29.md",
+          "leaf": 288,
+          "line": 53,
+          "matched": "and so forth",
+          "verdict": "NEEDS_SPOT_CHECK",
+          "reason": "'and so forth' without obvious 'и проч.'/'и т.д.' in same leaf",
+          "english_excerpt": "hymn. Psalms: **\"Give ear unto my words, O Lord\"** (Ps. 5), **\"I loved, because the Lord hath heard\"** (Ps. 114), **\"Out of the depths\"** (Ps. 129), **\"Save me, O God, by Thy name\"** (Ps. 53). The two final verses of Ps.",
+          "source_snippet": "гимн. Пс.: Глаголы моя внуши Господи, Возлюбих яко услышит, Из Глубины, Боже во имя Твое спаси мя. Два последние стиха Пс. 85. («Сотвори со "
+        },
+        {
+          "cohort": 66,
+          "file": "1910_skaballanovich_typikon_cohort66.md",
+          "leaf": 655,
+          "line": 37,
+          "matched": "and so forth",
+          "verdict": "NEEDS_SPOT_CHECK",
+          "reason": "'and so forth' without obvious 'и проч.'/'и т.д.' in same leaf",
+          "english_excerpt": "correspondence with the Menaion, the stichera of Paul, presumably, have likewise *prosomoia* (*podobny*), that is, they are executed unto a more beautiful and intricate melody than the ordinary tone melody. Their *prosom",
+          "source_snippet": "соответствия с минейными стихиры Павла, должно быть, имеют и «подобны», т. е. исполняются более красивым и сложным напевом, чем обычный глас"
+        }
+      ],
+      "all_cohort_hits": [
+        {
+          "cohort": 29,
+          "file": "1910_skaballanovich_typikon_cohort29.md",
+          "leaf": 288,
+          "line": 53,
+          "matched": "and so forth",
+          "verdict": "NEEDS_SPOT_CHECK",
+          "reason": "'and so forth' without obvious 'и проч.'/'и т.д.' in same leaf",
+          "english_excerpt": "hymn. Psalms: **\"Give ear unto my words, O Lord\"** (Ps. 5), **\"I loved, because the Lord hath heard\"** (Ps. 114), **\"Out of the depths\"** (Ps. 129), **\"Save me, O God, by Thy name\"** (Ps. 53). The two final verses of Ps.",
+          "source_snippet": "гимн. Пс.: Глаголы моя внуши Господи, Возлюбих яко услышит, Из Глубины, Боже во имя Твое спаси мя. Два последние стиха Пс. 85. («Сотвори со "
+        },
+        {
+          "cohort": 30,
+          "file": "1910_skaballanovich_typikon_cohort30.md",
+          "leaf": 291,
+          "line": 2,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "psalms; at the Midnight Office—Pss. 62, 14, 50, and 116; at the 3rd and 9th Hours—Ps. 50; at Vespers—Pss. 50, 140, 141, and from Ps. 118 vv. 105–112 (**\"Thy law is a lamp unto my feet...\"** [*Lucerna pedibus meis lex tua",
+          "source_snippet": "ью гимна следует часть псалма или песни и т. д., в заключение весь гимн; а далее череду"
+        },
+        {
+          "cohort": 30,
+          "file": "1910_skaballanovich_typikon_cohort30.md",
+          "leaf": 295,
+          "line": 33,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "For a complete conception of Western cathedral-parochial divine worship in the VI–VIII centuries, a few additional remarks must be made regarding the manner of performing antiphons and responsories, which occupied such a",
+          "source_snippet": ", второй — вторствующий (secundicerius) и т. д.; только на Пасху антифон к Евангелию на"
+        },
+        {
+          "cohort": 33,
+          "file": "1910_skaballanovich_typikon_cohort33.md",
+          "leaf": 329,
+          "line": 73,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "Mother of God. The Little Litany with the exclamation: **\"For holy art Thou…\"** The 3rd Antiphon hath the refrain: **\"Holy God…\"**, with the verses of Psalm 116 [117]: **\"O praise the Lord, all ye nations…\"**, **\"The tru",
+          "source_snippet": "иводят только молитвы священника на той и другой службе, причем во многих из этих Ев"
+        },
+        {
+          "cohort": 41,
+          "file": "1910_skaballanovich_typikon_cohort41.md",
+          "leaf": 406,
+          "line": 26,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "they make a prostration before the Royal Doors, yet without approaching the icon screen for this purpose; he whose place is near the hegumen makes a prostration unto him also; unto the brethren no bow is made (fols. 253v",
+          "source_snippet": " в порядке их посвящения, затем диаконы и т. д.; впереди всех на правой стороне — игуме"
+        },
+        {
+          "cohort": 44,
+          "file": "1910_skaballanovich_typikon_cohort44.md",
+          "leaf": 433,
+          "line": 95,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "138. Horologion of the Kyiv St. Michael Library No. 311 (404)/165, fol. 41v. This melodic trope (*popevka*) is called *nenenaika*. Besides it, there was known in the Greek Church the melodic trope *terirem*, with a fourf",
+          "source_snippet": "асов: для 1-го те, 2-го ти, для 3-го то и т. п. Попевки и ныне употребляются у греков, "
+        },
+        {
+          "cohort": 57,
+          "file": "1910_skaballanovich_typikon_cohort57.md",
+          "leaf": 566,
+          "line": 41,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "The second half of the Hour is predominantly prayerful. Its beginning, like the beginning of all services and of all their more or less significant parts, is psalmodic. But as a beginning here there is taken not a series",
+          "source_snippet": "…», на 3-м — «Господь Бог благословен…» и т. д. По содержанию стих часа представляет мо"
+        },
+        {
+          "cohort": 57,
+          "file": "1910_skaballanovich_typikon_cohort57.md",
+          "leaf": 569,
+          "line": 54,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "Bright Weeks); but judging from Jerusalem practice of the 4th century, one may suppose that originally, where the so-called sung order of worship prevailed, the Hours in general approached in their structure Vespers and ",
+          "source_snippet": "овало {с. 473} цифре часа (на 3-м — три и т. д.) [104]. Псалмы пелись одним из братий р"
+        },
+        {
+          "cohort": 58,
+          "file": "1910_skaballanovich_typikon_cohort58.md",
+          "leaf": 571,
+          "line": 9,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "The following Psalm of the Ninth Hour, the 84th [LXX 84 / MT 85], **\"Lord, Thou hast been favorable unto Thy land\"** (*Благоволил еси Господи землю Твою*), which celebrates the blessing of God poured out upon the holy la",
+          "source_snippet": "Боже» (букв. с еврейского «восстанови») и т. д.; тем не менее псалмист как бы подслушал"
+        },
+        {
+          "cohort": 64,
+          "file": "1910_skaballanovich_typikon_cohort64.md",
+          "leaf": 638,
+          "line": 58,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "With Saturday Vespers begins the weekly cycle of Kathismata, for which reason at this Vespers the First Kathisma is appointed, at Sunday Matins the 2nd and 3rd, and so forth. Although the selection of Kathismata for each",
+          "source_snippet": "физма, на утрене воскресной — 2-я и 3-я и т. д. Хотя выбор кафизм для каждого дня седми"
+        },
+        {
+          "cohort": 66,
+          "file": "1910_skaballanovich_typikon_cohort66.md",
+          "leaf": 655,
+          "line": 37,
+          "matched": "and so forth",
+          "verdict": "NEEDS_SPOT_CHECK",
+          "reason": "'and so forth' without obvious 'и проч.'/'и т.д.' in same leaf",
+          "english_excerpt": "correspondence with the Menaion, the stichera of Paul, presumably, have likewise *prosomoia* (*podobny*), that is, they are executed unto a more beautiful and intricate melody than the ordinary tone melody. Their *prosom",
+          "source_snippet": "соответствия с минейными стихиры Павла, должно быть, имеют и «подобны», т. е. исполняются более красивым и сложным напевом, чем обычный глас"
+        },
+        {
+          "cohort": 69,
+          "file": "1910_skaballanovich_typikon_cohort69.md",
+          "leaf": 681,
+          "line": 2,
+          "matched": "truncated",
+          "verdict": "FALSE_POSITIVE_SCHOLARLY",
+          "reason": "Codicological/historical/footnote description of text or physical leaf",
+          "english_excerpt": "concentrates upon the immediate participants in the present divine service, upon those having relation unto this given temple alone: its benefactors and more specifically its adorners (\"those who do good works\" [*dobrode",
+          "source_snippet": "сосредоточивается  на  ближайших  участниках  настоящего богослужения, на имеющих отношение только к данному храму: его благотворителях и ча"
+        },
+        {
+          "cohort": 69,
+          "file": "1910_skaballanovich_typikon_cohort69.md",
+          "leaf": 686,
+          "line": 45,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "**bishops, the honorable priesthood, the diaconate in Christ, all the clergy and people, their health and salvation\"**, sometimes with the rubric: \"and he commemorates the living in order\"; or: **\"Furthermore we pray for",
+          "source_snippet": "и блаженных создателей св. обители сея» и т. д., как ныне, иногда с замечанием: «и поми"
+        },
+        {
+          "cohort": 73,
+          "file": "1910_skaballanovich_typikon_cohort73.md",
+          "leaf": 725,
+          "line": 47,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "and so forth.",
+          "source_snippet": "на хлебы глаголя: благослови хлебы сия» и т. д. Моск. Служебник 1602 г.: «поставляет па"
+        },
+        {
+          "cohort": 76,
+          "file": "1910_skaballanovich_typikon_cohort76.md",
+          "leaf": 751,
+          "line": 6,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "The morning prayers, like the evening prayers, were once distributed throughout the entire service. Yet the most ancient among the surviving Euchologia—such as, for example, the Barberini MS of the 8th–9th century, MS No",
+          "source_snippet": "х порядке, чем позволяют судить о степени древности их. 7-ю молитву Криптоферратский"
+        },
+        {
+          "cohort": 78,
+          "file": "1910_skaballanovich_typikon_cohort78.md",
+          "leaf": 779,
+          "line": 93,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "In the Kyiv-Pechersk Lavra the Polyeleos psalms are sung in the following composition: **Praise ye the name of the Lord, alleluia; praise the Lord, O ye servants, alleluia** (3). **For the Lord is great, and our Lord is ",
+          "source_snippet": "Господь наш над всеми боги, аллилуиа 3 (и т. д.) Господи, имя Твое в век и память Твоя "
+        },
+        {
+          "cohort": 80,
+          "file": "1910_skaballanovich_typikon_cohort80.md",
+          "leaf": 799,
+          "line": 129,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "In the manner of executing Psalm 50 at Matins, the Typikon, apparently, makes no distinction from **\"Having beheld the Resurrection of Christ\"**: \"Thereafter (after the Gospel) we say **'Having beheld the Resurrection of",
+          "source_snippet": "за ним (частое упоминание о Кресте). Но и древнейшие ркп. Студийск. уст. имеют ее на"
+        },
+        {
+          "cohort": 81,
+          "file": "1910_skaballanovich_typikon_cohort81.md",
+          "leaf": 805,
+          "line": 82,
+          "matched": "truncated",
+          "verdict": "FALSE_POSITIVE_SCHOLARLY",
+          "reason": "Codicological/historical/footnote description of text or physical leaf",
+          "english_excerpt": "...in accordance with its exceptional position at this part of Matins, likewise has following it a prayer in a distinctive form—that of a truncated litiya ektenia. Such a prayer, so fitting also unto this place in Matins",
+          "source_snippet": "соответственно своему исключительному положению на этой части утрени, имеет и молитву после себя в своеобразной форме — усеченной литийной е"
+        },
+        {
+          "cohort": 83,
+          "file": "1910_skaballanovich_typikon_cohort83.md",
+          "leaf": 826,
+          "line": 66,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "The kanon, like every series of hymns, is chanted alternately by both choirs so that all the verses of the Biblical Odes and all the troparia with the heirmoi in each ode are distributed equally between the choirs, for w",
+          "source_snippet": "щий) поет 1-й стих песни, другой второй и т. д.; затем первый лик поет стих библ. песни"
+        },
+        {
+          "cohort": 83,
+          "file": "1910_skaballanovich_typikon_cohort83.md",
+          "leaf": 826,
+          "line": 66,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "The kanon, like every series of hymns, is chanted alternately by both choirs so that all the verses of the Biblical Odes and all the troparia with the heirmoi in each ode are distributed equally between the choirs, for w",
+          "source_snippet": "щий) поет 1-й стих песни, другой второй и т. д.; затем первый лик поет стих библ. песни"
+        },
+        {
+          "cohort": 83,
+          "file": "1910_skaballanovich_typikon_cohort83.md",
+          "leaf": 827,
+          "line": 69,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "\"Glory\"—the penultimate troparion, and \"Both now\"—the Theotokion. If before the heirmos no Biblical Ode is appointed, as occurs on Sundays, feasts, and certain other days (when **\"Let us sing unto the Lord\"** [*Poim Gosp",
+          "source_snippet": "— 1-й стих библ. песни и второй тропарь и т. д. [722] Благодаря тому, что пение тропаря"
+        },
+        {
+          "cohort": 83,
+          "file": "1910_skaballanovich_typikon_cohort83.md",
+          "leaf": 828,
+          "line": 78,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "Yet until the middle of the 17th century and somewhat later, both the kathismata and the troparia of the kanons were in one way or another chanted, as is evident from the ever-spreading custom of so-called polyphonic cha",
+          "source_snippet": " диакон же в это время сказывал ектении и т. д. «Вонми, св. владыко, — писал некий Агаф"
+        },
+        {
+          "cohort": 88,
+          "file": "1910_skaballanovich_typikon_cohort88.md",
+          "leaf": 874,
+          "line": 56,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "\"May He Who rose from the dead, Christ our true God, through the prayers of His all-pure Mother, by the power of the precious and life-giving Cross, of the holy, glorious, and all-laudable apostles—and if there be a reno",
+          "source_snippet": "ь память почитаем, и всех святых Твоих» и пр. Аще же имать славословие, рци сице: «и "
+        },
+        {
+          "cohort": 93,
+          "file": "1910_skaballanovich_typikon_cohort93.md",
+          "leaf": 927,
+          "line": 145,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "Protestants, with the exception of the Reformed, who leave the selection of readings to the discretion of the presiding minister, retained the Roman system of readings[^2784], moreover in its ancient form, that is, witho",
+          "source_snippet": " по Пятидесятнице (там 1-я после Троицы и т. д.) 1 Ин. 4, 16 (7)-21; Лк. 16, 19–31; чте"
+        },
+        {
+          "cohort": 97,
+          "file": "1910_skaballanovich_typikon_cohort97.md",
+          "leaf": 964,
+          "line": 91,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "40. Thus, the Liturgy of the Apostle James possesses the following beginning (what is found in its most ancient 11th-century Rossano manuscript is printed in italics, and what is found in later ones in regular type). Dea",
+          "source_snippet": "апр. Моск. Синод. библ. № 328/383, л. 1 и др. 33. 2 Кор. 11, 31. 34. См. Вступ. гл., "
+        },
+        {
+          "cohort": 97,
+          "file": "1910_skaballanovich_typikon_cohort97.md",
+          "leaf": 964,
+          "line": 91,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "40. Thus, the Liturgy of the Apostle James possesses the following beginning (what is found in its most ancient 11th-century Rossano manuscript is printed in italics, and what is found in later ones in regular type). Dea",
+          "source_snippet": "апр. Моск. Синод. библ. № 328/383, л. 1 и др. 33. 2 Кор. 11, 31. 34. См. Вступ. гл., "
+        },
+        {
+          "cohort": 98,
+          "file": "1910_skaballanovich_typikon_cohort98.md",
+          "leaf": 976,
+          "line": 227,
+          "matched": "and so forth",
+          "verdict": "FALSE_POSITIVE_LITERAL",
+          "reason": "Literal source witness contains 'и проч.' / 'и т.д.' / ellipsis",
+          "english_excerpt": "221. Citations on p. 62. In accordance with this, upon Mount Athos the Prooemiac Psalm at the Vigil, according unto the description of Archimandrite Antonin (Kapustin) from 1859, is performed in the following manner: “Th",
+          "source_snippet": ". Ркп. Моск. Син. библ. № 328/383, л. 3 и др. 219. Так ркп. Киев. Ак. муз. Аа 194, с."
+        }
+      ]
+    }
+  ],
+  "1895_lviv_octoechos_stub_verdict": {
+    "draft_footnotes_nonempty": 0,
+    "body_footnote_refs": 0,
+    "final_md_footnotes_bytes": 37,
+    "disposition": "FALSE_POSITIVE_STUB_ONLY -> MOVED_TO_PHASE_A_V51_REBUILD"
+  },
+  "1895_dmitrievsky_vol1_archive": {
+    "archive_exists": true,
+    "items": [
+      {
+        "name": "archive_manifest.json",
+        "type": "file",
+        "bytes": 37697
+      },
+      {
+        "name": "Audit_Reports",
+        "type": "dir",
+        "count": 18
+      },
+      {
+        "name": "AUTONOMOUS_MONUMENT_DIRECTIVE.md",
+        "type": "file",
+        "bytes": 15566
+      },
+      {
+        "name": "Cohorts",
+        "type": "dir",
+        "count": 1
+      },
+      {
+        "name": "Draft",
+        "type": "dir",
+        "count": 31
+      },
+      {
+        "name": "Final",
+        "type": "dir",
+        "count": 18
+      },
+      {
+        "name": "Final MD",
+        "type": "dir",
+        "count": 18
+      },
+      {
+        "name": "orchestrator_state.json",
+        "type": "file",
+        "bytes": 864
+      },
+      {
+        "name": "Source Text",
+        "type": "dir",
+        "count": 15
+      },
+      {
+        "name": "STARTUP_INSTRUCTIONS.md",
+        "type": "file",
+        "bytes": 5556
+      },
+      {
+        "name": "Work_Orders",
+        "type": "dir",
+        "count": 16
+      }
+    ],
+    "orchestrator_state": {
+      "active_monument": "Opisanie Liturgicheskikh Rukopisei Vol. 1: Typika (Aleksei Dmitrievsky, Kyiv, 1895)",
+      "monument_id": "1895_dmitrievsky_vol1",
+      "total_physical_pages": 1090,
+      "completed_cohorts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "translated_pages": 150,
+      "remaining_pages": 940,
+      "current_cohort": 16,
+      "current_cohort_range": "pp. 151-160 (leaves p151-p160)",
+      "routing_phase": "PHASE_1_FLASH_SPRINT",
+      "active_subagent_model": "flash",
+      "argon_review_queue_count": 0,
+      "unresolved_quarantines": 0,
+      "cohort_retry_counts": {},
+      "small_pause_gate_status": "MONUMENT_PAUSED",
+      "active_blockers": [],
+      "pre_pause_gate_status": "AWAITING_SUBAGENT_EXECUTION",
+      "status": "paused",
+      "active_lease": false,
+      "updated_at": "2026-10-27T16:26:01.417094+00:00"
+    }
+  }
+}

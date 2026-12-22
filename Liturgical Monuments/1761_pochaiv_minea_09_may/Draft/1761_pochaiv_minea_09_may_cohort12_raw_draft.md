@@ -11,7 +11,7 @@ Having been foreknown by Providence as a God-voiced priest, O Father, thou didst
 *Theotokion:*
 What worthy song shall our weakness bring unto thee, save that joyful salutation wherewith Gabriel taught us: Rejoice, O Birthgiver of God, Virgin, unwedded Mother!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Thou Who alone knowest the weakness of human nature and hast mercifully taken form therein, gird me with power from on high,[^179] that I may cry unto Thee, O Holy One: Living temple of Thine ineffable glory, O Lover of mankind!*
 
 *Troparion:*
@@ -26,7 +26,7 @@ Having turned away from dead thoughts, O most blessed Epiphanius, thou didst des
 *Theotokion:*
 Thou didst holily give birth unto Christ, the Holy of Holies, the holy habitation of holiness, Who rests in the saints, unto Whom we cry: Holy is the living temple of Thy glory, O pure Lover of mankind!
 
-*Another Canon, [of Saint Germanus]. The same Heirmos.*
+*Another Canon, [of Saint Germanus]. The same Irmos.*
 *Troparion:*
 God, Who through divine foreknowledge knew the freedom of thy character and the nobility of thy soul, O wise one, prevented thee from being slain by the hands of the lawless, and most wisely refuted the castrated condition imposed upon the virgin order.[^180]
 
@@ -50,7 +50,7 @@ Having vested in the sacred garment, thou wast shown forth as a helper of Christ
 
 *Both now... of the Feast.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Having with prophetic eyes perceived thee as the mountain overshadowed by the grace of God,[^183] Habakkuk proclaimed that the Holy One of Israel should go forth from thee, for our salvation and renewal.*
 
 *Troparion:*
@@ -71,7 +71,7 @@ In youth thou didst cast aside the mindset of youth, being strengthened in the d
 *Theotokion:*
 O Holy of Holies, all-hymned Birthgiver of God, expectation of the nations and salvation of the faithful: from thee shone forth the Deliverer, the Giver of life, and the Lord: Him do thou entreat, that thy servants may be saved!
 
-*Another Canon, [of Saint Germanus]. The same Heirmos.*
+*Another Canon, [of Saint Germanus]. The same Irmos.*
 *Troparion:*
 Having most wisely put to death the impulses of the flesh, O sacred initiate Germanus, by the enlightenment of divine philosophy thou didst clarify thy mind; adorned mystically by spiritual instruction, thou didst cry unto Christ: Glory to Thy power, O Lord!
 
@@ -84,7 +84,7 @@ Seeing the refutation of thy words, the beast-named ruler, with a bestial mind d
 *Theotokion:*
 Bringing joy unto thee clearly from the heavens, O pure one, the Chief Commander announced good tidings, saying: God shall come in the flesh from thee, O most pure Virgin, unto the salvation of those who with love sing of thee.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *O Christ, Who hast enlightened with the splendor of Thy coming and illuminated the ends of the world by Thy Cross: enlighten the hearts of those who orthodoxly praise Thee with the light of Thy divine knowledge.*
 
 *Troparion:*
@@ -100,7 +100,7 @@ Thou didst flee the vain glory of men, and into the wilderness, even as thy Mast
 *Theotokion:*
 O Birthgiver of God, beyond word thou didst contain in thy womb the divine Word: Him do thou beseech to deliver thy servants from irrational deeds and deadly pleasures.
 
-*Another Canon, [of Saint Germanus]. The same Heirmos.*
+*Another Canon, [of Saint Germanus]. The same Irmos.*
 *Troparion:*
 Having loved Christ unto the end, O God-receiver, thou wast worthily loved by Him, and didst receive an abyss of gifts; for with thy wise teachings thou didst enlighten the Church.
 
@@ -113,7 +113,7 @@ Rejoicing, thou didst depict the suffering and victories of the martyrs with com
 *Theotokion:*
 The heavenly hosts make merry, beholding thee; the assemblies of men rejoice with them; for by thy childbearing, O Virgin Birthgiver of God, they were united: Him do we worthily glorify.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *The uttermost abyss hath encompassed us, and there is none to deliver; we are accounted as sheep for the slaughter.[^185] Save Thy people, O our God: for Thou art the strength of the weak and their restoration.*
 
 *Troparion:*
@@ -128,7 +128,7 @@ The offspring of the Assyrian king, whom the spirit drove out, became a messenge
 *Theotokion:*
 The forebears of our race rejoice in thee, O most pure Virgin, having through thee regained Eden, which they lost through transgression; for thou art pure, both before childbearing and after childbearing.
 
-*Another Canon, [of Saint Germanus]. The same Heirmos.*
+*Another Canon, [of Saint Germanus]. The same Irmos.*
 *Troparion:*
 The hierarchy of the Church is watered with thy teachings and words, O all-wise one, and the beloved, God-called people of Christ are guided unto God by thine instructions.
 
@@ -150,7 +150,7 @@ Let us, the faithful, duly praise the marvelous pair of hierarchs, the divine Ep
 *Ikos:*
 As the beauty of the sacred and the glory of the orthodox, let us worthily honor the holy pair. For they were shown forth unto us as pillars of confirmation against foes invisible and visible at all times, unyielding pillars of the faith, and a beauteous adornment of the Church. Wearing this adornment, she straightly rules, crying spiritually: In truth my spirit rejoices within me, having received back my robe as before, which the heretics rent asunder, not singing of the great mystery of piety!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Let us, the faithful, contemplate thee, O Birthgiver of God, as a spiritual furnace; for even as the Supremely Exalted One saved the three children,[^190] He entirely renewed the world in thy womb: the praised and supremely glorified God of our fathers.*
 
 *Troparion:*
@@ -171,7 +171,7 @@ O supremely exalted One: unoriginate Father, and co-unoriginate Son, and co-ever
 *Theotokion:*
 Having given birth unto the Source of life, O pure and all-blameless one, quicken me who am grievously slain by demonic assaults, by thy prayers, as I sing unto thy Son: the praised and supremely glorified God of our fathers.
 
-*Another Canon, [of Saint Germanus]. The same Heirmos.*
+*Another Canon, [of Saint Germanus]. The same Irmos.*
 *Troparion:*
 The fountain of the Holy Spirit was wholly poured out in thee; for thou dost pour forth saving commandments and divinely-beauteous teachings like rivers, O marvelous Father, magnifying the supremely praised God unto all ages.
 
@@ -184,7 +184,7 @@ Crying aloud with a theological tongue, thou didst proclaim unto all one Princip
 *Theotokion:*
 In thee, O pure Birthgiver of God, have I placed all my hope, and unto thee do I ever flee; save me, O all-blameless one, and by thy prayers deliver me from the prevailing tumult and confusion of my grievous passions and falls.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The children of Israel shone from the furnace through the beauty of piety purer than gold, as in a crucible, saying: Bless the Lord, all ye works of the Lord; sing unto the Lord and supremely exalt Him unto all ages![^192]*
 
 *Troparion:*
@@ -203,7 +203,7 @@ Having in a God-pleasing manner spoken of God as the foundation of teachings, th
 *Theotokion:*
 Rejoice, glorious throne of God; rejoice, wall of the faithful, through whom Christ shone as a light unto those in darkness; and blessing thee we cry: Bless, all ye works, and praise the pure childbearing of the Virgin!
 
-*Another Canon, [of Saint Germanus]. The same Heirmos.*
+*Another Canon, [of Saint Germanus]. The same Irmos.*
 *Troparion:*
 Enjoying the radiant brilliances of the thrice-sunlit Light as a torch, O sacredly-manifested one, thou dost now cry, rejoicing: Bless the Lord, all ye works of the Lord; sing unto the Lord and supremely exalt Him unto all ages!
 
@@ -216,7 +216,7 @@ Having preserved that which is God-like and according to God's image, thou didst
 *Theotokion:*
 In a new manner beyond nature, O Virgin, having conceived the Word, the Son consubstantial with the Father, thou didst remain a virgin; therefore, all we works praise thee and cry unto thee: Rejoice, and we supremely exalt thee, O pure one, unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *The burning bush showed forth unconsumed an image of thy pure childbearing;[^194] and now we pray thee to quench the furnace of temptations raging against us, that we may unceasingly magnify thee, O Birthgiver of God.*
 
 *Troparion:*
@@ -234,7 +234,7 @@ Thy wonders surpass understanding! For the Word of God having become flesh,
 === LEAF p118 === (Fol. 59v)
 thou alone didst bear for us beyond nature, O Virgin Mother—Him Who clearly upholds all things by His divine will: Him do thou entreat for all.
 
-*Another Canon, [of Saint Germanus]. The same Heirmos.*
+*Another Canon, [of Saint Germanus]. The same Irmos.*
 *Troparion:*
 Having truly received the authority to bind and loose transgressions,[^195] according to the law as a priest, O most blessed one: grant remission unto those who sing of thee, O Father, through thy prayers, that we all may call thee blessed!
 
@@ -284,7 +284,7 @@ Having well confessed the name of Christ thy Bridegroom before the lawless enemi
 Thy lamb Glyceria, O Jesus, cries with a great voice: Thee, my Bridegroom, do I love, and seeking Thee do I endure suffering, and am crucified and buried with Thy baptism; and I suffer for Thy sake, that I may reign in Thee, and I die for Thee, that I may live with Thee; but receive me as a blameless sacrifice offered with love unto Thee. By her prayers, as Thou art merciful, save our souls!
 
 *Canon, Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Having passed through the water as upon dry land, and having escaped the evil of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God![^201]*
 
 *Troparion:*
@@ -302,7 +302,7 @@ Having truly
 === LEAF p120 === (Fol. 60v)
 given birth unto God in nature, thou art truly called the Birthgiver of God, bearing truly the name corresponding to each, O pure one, through divine childbearing.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Lord, Fashioner of the heavenly vault and Builder of the Church: confirm me in Thy love, Thou summit of desires, firm support of the faithful, O Thou Who alone art the Lover of mankind!*
 
 *Troparion:*
@@ -325,7 +325,7 @@ Brightly adorned with the garments of thy sacred and marvelous struggles, as a v
 
 *Glory... Both now... of the Feast.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I have heard, O Lord, the mystery of Thy dispensation, I understood Thy works, and I glorified Thy divinity.[^203]*
 
 *Troparion:*

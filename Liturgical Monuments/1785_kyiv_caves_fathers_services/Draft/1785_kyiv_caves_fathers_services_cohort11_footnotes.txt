@@ -6,30 +6,30 @@
 [^425]: Psalm 115:3 (LXX).
 [^426]: Matthew 11:27–30 (pericope 43).
 [^427]: Internal cross-reference to the Sticheron after Psalm 50, given on Folio 95 verso (physical leaf p100, Cohort 10).
-[^428]: Heirmos of Ode 1, Tone 4.
-[^429]: Heirmos of Ode 1, Tone 2 (Exodus 15:1–19).
-[^430]: Heirmos of Ode 3, Tone 4.
-[^431]: Heirmos of Ode 3, Tone 2 (1 Kingdoms 2:1–10 LXX / 1 Samuel 2:1–10).
+[^428]: Irmos of Ode 1, Tone 4.
+[^429]: Irmos of Ode 1, Tone 2 (Exodus 15:1–19).
+[^430]: Irmos of Ode 3, Tone 4.
+[^431]: Irmos of Ode 3, Tone 2 (1 Kingdoms 2:1–10 LXX / 1 Samuel 2:1–10).
 [^432]: Melodic model heading: *Tone 4, Podoben: "Joseph marveled" (Оу҆диви́ся І҆ѡ́сифъ)*.
-[^433]: Heirmos of Ode 4, Tone 4 (Habakkuk 3:2).
-[^434]: Heirmos of Ode 4, Tone 2 (Habakkuk 3:2).
-[^435]: Heirmos of Ode 5, Tone 4 (Isaiah 26:9).
-[^436]: Heirmos of Ode 5, Tone 2.
-[^437]: Heirmos of Ode 6, Tone 4 (Jonah 2:3–10).
+[^433]: Irmos of Ode 4, Tone 4 (Habakkuk 3:2).
+[^434]: Irmos of Ode 4, Tone 2 (Habakkuk 3:2).
+[^435]: Irmos of Ode 5, Tone 4 (Isaiah 26:9).
+[^436]: Irmos of Ode 5, Tone 2.
+[^437]: Irmos of Ode 6, Tone 4 (Jonah 2:3–10).
 [^438]: John 14:23.
 [^439]: Psalm 131:4 (LXX).
-[^440]: Heirmos of Ode 6, Tone 2 (Jonah 2:3–10).
+[^440]: Irmos of Ode 6, Tone 2 (Jonah 2:3–10).
 [^441]: Melodic model heading: *Tone 8, Podoben: "To thee, the Champion Leader" (Взбра́нной)*.
 [^442]: Saint Anthony lived forty years in seclusion in his cave cell at the Kyiv Caves.
-[^443]: Heirmos of Ode 7, Tone 4 (Daniel 3:57–88).
+[^443]: Irmos of Ode 7, Tone 4 (Daniel 3:57–88).
 [^444]: Discourse 7 of the Kyiv Caves Paterikon relates that Anthony initially dwelt in the cave of Saint Hilarion (Metropolitan of Kyiv, who dug the cave at Berestovo before his elevation in 1051), and later dug a larger cave where he spent his final years.
-[^445]: Heirmos of Ode 7, Tone 2 (Daniel 3:57–88).
+[^445]: Irmos of Ode 7, Tone 2 (Daniel 3:57–88).
 [^446]: Exodus 17:8–16.
-[^447]: Heirmos of Ode 8, Tone 4 (Daniel 3:57–88).
-[^448]: Heirmos of Ode 8, Tone 2 (Daniel 3:57–88).
-[^449]: Heirmos of Ode 9, Tone 4 (Luke 1:46–55).
+[^447]: Irmos of Ode 8, Tone 4 (Daniel 3:57–88).
+[^448]: Irmos of Ode 8, Tone 2 (Daniel 3:57–88).
+[^449]: Irmos of Ode 9, Tone 4 (Luke 1:46–55).
 [^450]: Saint Anthony the Great of Egypt (ca. 251–356).
-[^451]: Heirmos of Ode 9, Tone 2 (Luke 1:68–79).
+[^451]: Irmos of Ode 9, Tone 2 (Luke 1:68–79).
 [^452]: Discourse 7 of the Kyiv Caves Paterikon records that when an unworthy, unrepentant monk died and was buried in the cave, his decaying body emitted a terrible stench; Anthony commanded him to be carried out, but upon the fervent entreaties of the brethren, Anthony prayed, and the stench was miraculously transformed into a sweet fragrance.
 [^453]: Saint Pachomius the Great (ca. 292–348), founder of Christian cenobitic monasticism in Egypt.
 [^454]: Melodic model heading: *Tone 2, Podoben: "When from the Tree" (Є҆гда̀ ѿ дре́ва)*.
@@ -55,24 +55,24 @@
 [^474]: Melodic model heading: *Tone 5, Podoben: "Co-unoriginate Word" (Собезнача́льное сло́во)*.
 [^475]: Psalm 67:35 (LXX).
 [^476]: Psalm 67:26 (LXX).
-[^477]: Heirmos of Ode 1, Tone 3 (Exodus 14:21–29).
-[^478]: Heirmos of Ode 3, Tone 3.
+[^477]: Irmos of Ode 1, Tone 3 (Exodus 14:21–29).
+[^478]: Irmos of Ode 3, Tone 3.
 [^479]: Saint John of the Caves prayed at the tomb of Saint Anthony, and heard a voice from the tomb directing him to shut himself up in seclusion in the cave to overcome the warfare of the flesh.
 [^480]: Melodic model heading: *Tone 8, Sessional Hymn*. An allusion to Revelation 14:1–4 (the 144,000 virgins who follow the Lamb upon Mount Zion).
-[^481]: Heirmos of Ode 4, Tone 3 (John 3:16).
+[^481]: Irmos of Ode 4, Tone 3 (John 3:16).
 [^482]: Discourse 29 of the Kyiv Caves Paterikon relates that John wore heavy iron chains weighing up to forty pounds across his body throughout his thirty years of asceticism.
-[^483]: Heirmos of Ode 5, Tone 3 (Baruch 3:38 / Baruch 3:37 LXX).
+[^483]: Irmos of Ode 5, Tone 3 (Baruch 3:38 / Baruch 3:37 LXX).
 [^484]: Discourse 29 relates that during the Great Fast, John dug a pit in his cave cell, climbed into it naked, and buried himself up to his chest with earth for the entire forty days, compressing his flesh to extinguish the burning of lust.
-[^485]: Heirmos of Ode 6, Tone 3 (Jonah 2:3–10; Matthew 14:28–31).
+[^485]: Irmos of Ode 6, Tone 3 (Jonah 2:3–10; Matthew 14:28–31).
 [^486]: Jonah 2:1–11.
 [^487]: Alluding to Psalm 21:2 (LXX) / Matthew 27:46.
 [^488]: Kontakion of Saint John the Much-Suffering, Tone 2.
-[^489]: Heirmos of Ode 7, Tone 3 (Daniel 3:57–88).
+[^489]: Irmos of Ode 7, Tone 3 (Daniel 3:57–88).
 [^490]: Psalm 67:3 (LXX).
-[^491]: Heirmos of Ode 8, Tone 3 (Daniel 3:57–88).
+[^491]: Irmos of Ode 8, Tone 3 (Daniel 3:57–88).
 [^492]: Discourse 29 relates that after John prayed at the tomb of Saint Anthony, a voice told him to pray to Saint Moses the Hungarian (d. 1043), who had preserved his chastity in Polish captivity; John prayed over Moses's relics and took a bone from his body, touching his own chest, and the passion of the flesh was extinguished.
 [^493]: Genesis 39:7–20 (the chastity of Joseph in Egypt).
-[^494]: Heirmos of Ode 9, Tone 3 (Ezekiel 44:1–3).
+[^494]: Irmos of Ode 9, Tone 3 (Ezekiel 44:1–3).
 [^495]: Melodic model heading: *Tone 1, Podoben: "Thou hast given a sign" (Да́лъ єсѝ зна́менїе)*.
 [^496]: Theotokion: "Deliver from perils thy servants, O Birthgiver of God..." (*Спасѝ ѿ бѣ́дъ рабы̑ твоя̑, Бцⷣе...*).
 [^497]: Service common to a Venerable Monastic (*Общая служба преподобному*), found in the General Menaion.

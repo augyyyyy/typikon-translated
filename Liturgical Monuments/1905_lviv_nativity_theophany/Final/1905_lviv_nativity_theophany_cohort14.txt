@@ -113,7 +113,7 @@ Why art thou amazed, O Mary? What strikes awe at that which is in thee? Because 
 *Glory... Both now... The same once more.*
 *Psalm 50:*[^302]
 Have mercy on me, O God... (see p. 12).[^303]
-*Canons of the Nativity, the Heirmoi of both canons twice; Troparia to make 12. Katavasia: the Heirmoi of both canons. After Ode 6, Kontakion of the Feast: "Today the Virgin" (see p. 109);[^304] Ikos: "Bethlehem made Eden open" (p. 109);[^305] and the Hypakoe: "The star led the Magi" (p. 105).[^306]*
+*Canons of the Nativity, the Irmoi of both canons twice; Troparia to make 12. Katavasia: the Irmoi of both canons. After Ode 6, Kontakion of the Feast: "Today the Virgin" (see p. 109);[^304] Ikos: "Bethlehem made Eden open" (p. 109);[^305] and the Hypakoe: "The star led the Magi" (p. 105).[^306]*
 
 === LEAF p139 ===
 *After Ode 6, Kontakion, Tone 6:*[^307]

@@ -53,11 +53,11 @@
 *Troparion:*  
 *Thy Nativity, O Christ our God, hath shined upon the world the light of wisdom; for therein they that served the stars were taught by a star to worship Thee, the Sun of Righteousness, and to know Thee, the Orient from on high: O Lord, glory to Thee!*  
 *Reading from Matthew, Homily 4 or 5.*  
-*At Matins: "God is the Lord"; Troparion of the feast 3 times; and the stichologia of Kathismata 20 and 21, and the Polyeleos; sessional hymns of the feast; Gradual Hymn of Tone 4. Prokeimenon: "From the womb before the morning star"; Verse: "The Lord said unto my Lord" [LXX Ps. 109:3, 1]. "Let every breath [praise the Lord]". Gospel from Matthew: "The birth of Jesus Christ..." [Mt. 1:18–25]. Psalm 50. Sticheron of the feast. Two canons: that of Master Cosmas, and that of John, Tone 1; both canons: heirmoi twice, and troparia 4 times, the choirs...[^326]*
+*At Matins: "God is the Lord"; Troparion of the feast 3 times; and the stichologia of Kathismata 20 and 21, and the Polyeleos; sessional hymns of the feast; Gradual Hymn of Tone 4. Prokeimenon: "From the womb before the morning star"; Verse: "The Lord said unto my Lord" [LXX Ps. 109:3, 1]. "Let every breath [praise the Lord]". Gospel from Matthew: "The birth of Jesus Christ..." [Mt. 1:18–25]. Psalm 50. Sticheron of the feast. Two canons: that of Master Cosmas, and that of John, Tone 1; both canons: irmoi twice, and troparia 4 times, the choirs...[^326]*
 
 === LEAF p278 ===
 
-*...and the heirmoi once, both choirs together. After Ode 3, Hypakoe, Tone 8:*  
+*...and the irmoi once, both choirs together. After Ode 3, Hypakoe, Tone 8:*  
 *Hypakoe:*  
 *The firstfruits of the Gentiles heaven brought unto Thee, lying an infant in the manger, calling the Magi by a star; whom neither sceptres nor thrones terrified, but the lowest poverty: for what is poorer than a cave, and what is humbler than swaddling clothes, in which shined forth the divine riches of Thy Divinity? O Lord, glory to Thee!*  
 *And reading in the Theologian: "Christ is born...". After Ode 6, Kontakion, Tone 3:*  

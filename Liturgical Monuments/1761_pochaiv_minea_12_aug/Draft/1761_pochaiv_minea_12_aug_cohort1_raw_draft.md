@@ -118,11 +118,11 @@
 *At Matins, at "God is the Lord," the Troparion of the Cross, twice; Glory... of the Martyrs; Both now... of the Cross. And the usual Kathismata, and the Sessional Hymns of the Octoechos, and a reading. One Canon of the Octoechos, on 4; and of the Cross, on 6, Tone 6; and of the Martyrs, on 4, Tone 8.*
 
 === LEAF p8 ===
-*If this feast fall on a Saturday: and if it be a temple of Christ or of the Theotokos, we sing the Canon of the temple with the Heirmos on 4; and of the Cross on 6; and of the Saints on 4. Katavasia: "Moses inscribed the Cross."*
+*If this feast fall on a Saturday: and if it be a temple of Christ or of the Theotokos, we sing the Canon of the temple with the Irmos on 4; and of the Cross on 6; and of the Saints on 4. Katavasia: "Moses inscribed the Cross."*
 
 *Canon of the Cross, the acrostic whereof is: "I, the faithful one, worship the Cross unto salvation."*[^10]
 
-*Ode 1, Tone 6. Heirmos:*
+*Ode 1, Tone 6. Irmos:*
 
 *Traversing the deep as on dry land, Israel, seeing Pharaoh the pursuer drowning with his feet, cried aloud: Let us sing unto God a song of victory!*
 
@@ -142,7 +142,7 @@
 
 *Another Canon of the Martyrs, on 4.*
 
-*Ode 1, Tone 8. Heirmos:*
+*Ode 1, Tone 8. Irmos:*
 
 *Having passed through the water as on dry land, and having escaped the evil of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!*
 
@@ -165,7 +165,7 @@
 === LEAF p9 ===
 *...struck and united it, drawing the invincible weapon across. Therefore let us sing unto Christ our God, for He hath been glorified.*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 *There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession.*
 
@@ -183,7 +183,7 @@
 
 *As a Virgin thou didst bear the Son, born before thee of the Father before the ages without a mother from God, crucified in the flesh, that He might save those who had sinned aforetime.*
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 *O Lord, Creator of the celestial vault and Builder of the Church, do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind.*
 
@@ -222,7 +222,7 @@
 
 *Thy Cross, O Lord, is sanctified, for in it healings come unto those who are infirm in sins; therefore we fall down before Thee: Have mercy on us.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 *Christ is my power, God and Lord, the venerable Church sings in godly manner, crying aloud from a pure mind, feasting in the Lord.*
 
@@ -240,6 +240,6 @@
 
 *Truly thou hast appeared; truly thou didst bear the Son of the Most High, Who stretched out His hands upon the Cross, O Virgin Mother Mary, and called the world.*
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 *From the overshadowing mountain...*

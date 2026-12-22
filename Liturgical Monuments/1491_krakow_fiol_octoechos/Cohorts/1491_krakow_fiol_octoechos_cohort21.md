@@ -8,7 +8,7 @@
 
 *Theotokion:* Thee all we Christians have as our refuge and wall, and thee do we glorify unceasingly, O Unwedded One!
 
-*Another, to the Theotokos, Heirmos, of the same Tone:*
+*Another, to the Theotokos, Irmos, of the same Tone:*
 
 *Troparion:* Grant us help by thy prayers, all-venerable one, repelling the onslaught of bitter griefs!
 
@@ -16,7 +16,7 @@
 
 *Theotokion:* Gird me with power, O all-pure one, who didst give birth from the womb in the flesh to the true God, the hypostatic Power!
 
-*Ode 4. Heirmos:*[^230] Thou art my Lord, O Christ, Thou art also my power, Thou art my God, Thou art my rejoicing, Who leaving not the Father's bosom, hast visited our poverty in mercy; therefore with the Prophet Habakkuk I cry: Glory to Thy power, O Lover of mankind!
+*Ode 4. Irmos:*[^230] Thou art my Lord, O Christ, Thou art also my power, Thou art my God, Thou art my rejoicing, Who leaving not the Father's bosom, hast visited our poverty in mercy; therefore with the Prophet Habakkuk I cry: Glory to Thy power, O Lover of mankind!
 
 *Troparion:* Loving me that was hostile, Thou in marvelous condescension didst come down to earth, O Savior,[^231] not rejecting the reproach of my extreme poverty; and remaining in the height of Thine all-pure glory, Thou didst glorify him that was dishonored before!
 
@@ -27,7 +27,7 @@
 === LEAF p203 ===
 ...ven; for unto thy Son thou dost bear prayers, O spotless one, saving from perils those who with faith and love know thee as pure Theotokos!
 
-*Another Canon, of the Cross. Heirmos: I have heard...*[^232]
+*Another Canon, of the Cross. Irmos: I have heard...*[^232]
 
 *Troparion:* The lawless children nailed Thee to the Cross, O Christ, whereby, O Merciful Savior, Thou didst save those who glorify Thy marvelous deeds!
 
@@ -35,13 +35,13 @@
 
 *Theotokion:* Pray to thy strong God, O all-pure one, to save His flock from affliction and sorrows, and from every harm of the adversary!
 
-*Another, to the Theotokos. Heirmos: Having brought forth the lifegiving ear of corn, O untilled field, which gives life to the world, O Theotokos, save those who praise thee!*
+*Another, to the Theotokos. Irmos: Having brought forth the lifegiving ear of corn, O untilled field, which gives life to the world, O Theotokos, save those who praise thee!*
 
 *Troparion:* All proclaim thee, all-pure Theotokos, as enlightenment; for thou, ever-Virgin, hast given birth to the Sun of Righteousness!
 
 *Theotokion:* Grant us cleansing of our ignorances, as Sinless One, God of all the world, by the prayers of her who gave birth to Thee!
 
-*Ode 5. Heirmos:*[^233] Why hast Thou cast me away from Thy face, O Never-setting Light, and an alien darkness has covered me, the wretched one? But turn me unto the light of Thy commandments, and direct my ways, I pray Thee!
+*Ode 5. Irmos:*[^233] Why hast Thou cast me away from Thy face, O Never-setting Light, and an alien darkness has covered me, the wretched one? But turn me unto the light of Thy commandments, and direct my ways, I pray Thee!
 
 *Troparion:* Enduring to be clothed in the purple robe of reproach, covering the ill-formed blessedness of the first-fashioned, Thou wast nailed naked upon the Cross, O Christ, stripping off the garment of mortality!
 
@@ -52,7 +52,7 @@
 
 *Theotokion:* Having maternal boldness toward thy Son, O all-pure one, despise not our race, we pray thee; for thee alone do we offer unto the Master as prayerful propitiation!
 
-*Another Canon, of the Cross. Heirmos: Enlighten us by Thy commandments...*[^234]
+*Another Canon, of the Cross. Irmos: Enlighten us by Thy commandments...*[^234]
 
 *Troparion:* Guide us by the power of Thy Cross, O Lord, Lover of mankind; for unto Thee do we fall down: grant us Thy peace, O only Plenteous-in-mercy!
 
@@ -60,7 +60,7 @@
 
 *Theotokion:* Pray to thy Son and our God, O unwedded Bride, pure Mother, to send down great mercy upon the faithful!
 
-*Another, to the Theotokos, of the same Heirmos:*
+*Another, to the Theotokos, of the same Irmos:*
 
 *Troparion:* Quench the uncontrollable surging of my passions, for thou didst give birth to the Helmsman and Lord!
 
@@ -68,7 +68,7 @@
 
 *Theotokion:* O Mary, Bride of God, destroy the armies of the enemy, and make those who hymn thee to rejoice!
 
-*Ode 6. Heirmos:*[^235] Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and hear me, O God of my salvation!
+*Ode 6. Irmos:*[^235] Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and hear me, O God of my salvation!
 
 *Troparion:* By a tree did the ancient evil one mightily cast me down; but Thou Thyself, being hanged, O Christ, didst mightily cast him down by the Cross, and didst raise up the fallen, [created in Thine] image!
 
@@ -79,7 +79,7 @@
 
 *Theotokion:* May we be delivered through thee from bitter transgressions, prayer of mercy, O pure Theotokos; and may we obtain, O all-pure one, divine illumination through the Son of God ineffably incarnate of thee!
 
-*Another Canon, of the Cross. Heirmos: I will pour out my prayer unto the Lord...*[^236]
+*Another Canon, of the Cross. Irmos: I will pour out my prayer unto the Lord...*[^236]
 
 *Troparion:* Stretching out Thy palms upon the Cross, Thou didst heal the unrestrainedly outstretched hand of the first-fashioned in Eden; and of Thine own will Thou didst taste gall, O Christ, and didst save from corruption, as Good One, those who praise Thee, O Lord!
 
@@ -87,7 +87,7 @@
 
 *Theotokion:* Cease not to pray for us, O all-pure Theotokos Virgin, for thou art the confirmation of the faithful, and by hope in thee are we strengthened; therefore do we glorify God Who was incarnate of thee!
 
-*Another, to the Theotokos. Heirmos: Grant me a robe...*
+*Another, to the Theotokos. Irmos: Grant me a robe...*
 
 *Troparion:* The faithful proclaim thee as the Church and Ark of God, the ensouled bridal chamber, and the Heavenly Gate, O Theotokos!
 
@@ -95,7 +95,7 @@
 
 *Theotokion:* The Word of God showed thee, O Virgin, unto men as Queen of barren virgins; for through thee the Most High came down unto us, as Protectress!
 
-*Ode 7. Heirmos:*[^237] At God's condescension the fire was ashamed in Babylon of old; therefore the Children in the furnace, dancing with joyful foot...
+*Ode 7. Irmos:*[^237] At God's condescension the fire was ashamed in Babylon of old; therefore the Children in the furnace, dancing with joyful foot...
 
 === LEAF p206 ===
 ...as in light, sang: Blessed [art Thou, O God of our Fathers]!
@@ -106,7 +106,7 @@
 
 *Troparion:* Proclaiming orthodoxly from the Father the Lord of all, the Only-begotten Son from the One Father, we have beheld the one upright Spirit proceeding from Thee, co-natural and co-eternal!
 
-*Another Canon, of the Cross. Heirmos: He Who from the Father...*[^238]
+*Another Canon, of the Cross. Irmos: He Who from the Father...*[^238]
 
 *Troparion:* Spreading out upon the Tree like a fruitful vine, O Master, pouring forth the wine of immortality, O Christ, gladdening the hearts of those crying in spirit: Blessed art Thou, O God of our Fathers!
 
@@ -114,7 +114,7 @@
 
 *Theotokion:* Incarnate from the virginal womb, Thou didst appear for our salvation; therefore, entering by Thy Trinity, we cry orthodoxly to the Theotokos: Blessed art Thou, O God of our Fathers!
 
-*Another, to the Most Holy Theotokos, of the same Heirmos:*
+*Another, to the Most Holy Theotokos, of the same Irmos:*
 
 *Troparion:* Incarnate of the virginal womb, Thou didst appear for our salvation; therefore, knowing Thy Mother to be the Theotokos, we cry thankfully: [Blessed art Thou], O God of our Fathers!
 
@@ -125,7 +125,7 @@
 
 *Theotokion:* The hypostatic Wisdom of the Most High filled all the divine powers with wisdom, for the sake of the Theotokos, of those crying in faith: Blessed art Thou, O God of our Fathers!
 
-*Ode 8. Heirmos:*[^239] Sevenfold did the Chaldean tyrant fiercely heat the furnace for the pious children; but beholding them saved by a better power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Christ unto the ages!
+*Ode 8. Irmos:*[^239] Sevenfold did the Chaldean tyrant fiercely heat the furnace for the pious children; but beholding them saved by a better power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Christ unto the ages!
 
 *Troparion:* The co-essential Godhead, the all-divine power, has divinely shone upon us; for having manifestly tasted death in the flesh, by the Crucifixion He destroyed the strength of Hades; Whom we unceasingly hymn: Ye children, bless; ye priests, hymn; ye people, supremely exalt!
 
@@ -133,7 +133,7 @@
 
 *Troparion:* The Thrice-radiant Godhead, shining in one ray from the one three-hypostatic nature: the unoriginate Father, the Word consubstantial with the Father, and the reigning consubstantial Spirit, we hymn: Ye children, bless; ye priests...
 
-*Another Canon, of the Cross. Heirmos: Unto the Victor...*[^240]
+*Another Canon, of the Cross. Irmos: Unto the Victor...*[^240]
 
 *Troparion:* Having stretched out His hands upon the Tree, naked, calling [all] to be warmed by His noble nakedness: Bless and supremely exalt...
 
@@ -142,7 +142,7 @@
 === LEAF p208 ===
 *Theotokion:* Thou didst appear, O Virgin, as daughter of fallen Adam; for thou art the divine [mother] of Him Who renewed our nature, Whom we hymn: Bless...
 
-*Another, to the Most Holy Theotokos. Heirmos: The King of Heaven, Whom...*
+*Another, to the Most Holy Theotokos. Irmos: The King of Heaven, Whom...*
 
 *Troparion:* Quench the assault of the adversaries and the fiery burning arrows, that we may hymn thee, pure one, unto the ages!
 
@@ -150,7 +150,7 @@
 
 *Theotokion:* With radiant splendor, He Who is unapproachable Light, dwelling within thee, O Virgin, showed thee forth as light unto all ages!
 
-*Ode 9. Heirmos:*[^241] Thee, unwedded Mother of God the Most High; thee, who beyond mind didst give birth by the Word to the truly existing God, higher than the all-pure Hosts, in unceasing doxologies do we magnify!
+*Ode 9. Irmos:*[^241] Thee, unwedded Mother of God the Most High; thee, who beyond mind didst give birth by the Word to the truly existing God, higher than the all-pure Hosts, in unceasing doxologies do we magnify!
 
 *Troparion:* Thee, Who didst raise up fallen Adam, glorifying him with Thyself in the heavens, O Christ, as King of all and Lord, in unceasing hymns do we magnify!
 
@@ -158,7 +158,7 @@
 
 *Theotokion:* Thee, who didst bear in thine arms the invisible God, Who is hymned on high by the Hosts, and through thee ever granting us salvation in the resurrection, do we magnify!
 
-*Another Canon, of the Cross. Heirmos: In truth [Theotokos]...*[^242]
+*Another Canon, of the Cross. Irmos: In truth [Theotokos]...*[^242]
 
 *Troparion:* The Tree of Thy Cross was revealed, O Christ, upon which stretching out Thy divine palms, Thou didst plant righteousness in the world, O Christ!
 
@@ -167,7 +167,7 @@
 === LEAF p209 ===
 *Theotokion:* Receptacle of Light, O blessed of God, for the sake of the Radiance enlighten my heart, driving away the cloud of despondency, and chasing away the darkness of sin, O thou who didst give birth to the Sinless One!
 
-*Another, to the Theotokos, of the same Heirmos:*
+*Another, to the Theotokos, of the same Irmos:*
 
 *Troparion:* Thy memory fills with joy and gladness those who draw near, pouring forth healings, who piously confess thee as Theotokos!
 

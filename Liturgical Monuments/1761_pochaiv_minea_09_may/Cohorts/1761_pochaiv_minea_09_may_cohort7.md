@@ -78,9 +78,9 @@ Their proclamation hath gone out into all the earth, and their words unto the en
 *After Psalm 50, Sticheron, Tone 2:*
 O virgin Theologian, beloved disciple of the Savior, by thy prayers save us, we beseech thee, from every harm, for we are thy flock.
 
-*Canon of the Feast with the heirmos to 4, and of the Apostle to 6, and of the Venerable One to 4.*
+*Canon of the Feast with the irmos to 4, and of the Apostle to 6, and of the Venerable One to 4.*
 
-*Canon of John the Theologian, Tone 8. Ode 1. Heirmos:*
+*Canon of John the Theologian, Tone 8. Ode 1. Irmos:*
 *The wonder-working rod of Moses, striking crosswise of old and dividing the sea, drowned the chariot-driver Pharaoh, yet saved Israel the fugitive traveling on foot, as he sang a hymn unto God.*
 
 *Troparion:*
@@ -95,7 +95,7 @@ Fleeing under thy protection, O pure one, we are shielded from all assaults that
 *Another Canon of the Venerable One...*
 
 === LEAF p64 === (Fol. 32v)
-*Tone and heirmos the same:*
+*Tone and irmos the same:*
 *Troparion:*
 Submitting to the better divine command, O Arsenius, thou didst leave behind the glory of imperial wealth, as did Moses the lawgiver; and fleeing from men, thou becamest a fellow dweller with angels, rejoicing together with them.
 
@@ -107,7 +107,7 @@ Exceedingly glorious things were spoken of thee throughout generations of genera
 
 *Katavasia of the Feast.*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Christ, Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters: establish me upon the rock of Thy commandments, for there is none holy save Thee, O Thou Who alone art the Lover of mankind.*
 
 *Troparion:*
@@ -119,7 +119,7 @@ Purified in the eye of the soul, O Theologian, thou didst behold the ineffable g
 *Theotokion:*
 Under thy saving refuge we run, O Virgin Birthgiver of God, and by thy prayers we are saved from the enemy's assault, and are delivered from future torment, O pure one.
 
-*Another [Canon], the heirmos the same:*
+*Another [Canon], the irmos the same:*
 *Troparion:*
 O father Arsenius, Christ hath covered the rough and exceedingly coarse garment of thy poverty that imitated Him with the glorious first robe, preparing for thee a vesture of ineffable glory.
 
@@ -147,7 +147,7 @@ Having fled the clamor of life, and accomplished thy life in stillness, thou did
 
 *Both now... of the Feast.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing, Who without leaving the Father's bosom didst visit our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!*
 
 *Troparion:*
@@ -163,7 +163,7 @@ By virtues thou didst ascend unto the height, O Apostle; thou didst behold the o
 *Theotokion:*
 Now fleeing under thy protection, may I, thine unprofitable servant, O all-immaculate one, not be put to shame; for I have thee as an intercessor before God and an unassailable wall: through thee may I enjoy future stillness and divine life, I pray.
 
-*Another [Canon], the heirmos the same:*
+*Another [Canon], the irmos the same:*
 *Troparion:*
 Thou wast shown to be an overcomer of nature, O Arsenius; thou didst subject the passions, O father, to the dominion of the mind, commanding sleep as a servant;[^69] therefore in all-night vigils thou didst cry aloud: Glory to Thy power, O Lover of mankind!
 
@@ -173,7 +173,7 @@ With desire thou didst seek God, O venerable one; thou didst desire Him still mo
 *Theotokion:*
 Thou art the boast of the faithful, O unwedded one; thou art the intercessor, thou art also the refuge of Christians, a wall and a haven; for unto thy Son thou bearest supplications, O all-immaculate one, and dost save from perils those who with faith and love acknowledge thee as the pure Birthgiver of God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Why hast Thou cast me off from Thy face, O Light never-setting? And a strange darkness hath covered me, the wretched one; but convert me, and unto the light of Thy commandments direct my ways, I pray Thee.*
 
 *Troparion:*
@@ -185,7 +185,7 @@ Having learned that the shadow-like Law was given through Moses, but divine grac
 *Theotokion:*
 Thou art my protection and strength, O most pure one, and confirmation, and an unbreakable wall; and invoking thee, do thou preserve me by night and by day from every assault of Belial that comes upon me, that with faith and love I may glorify thee.
 
-*Another [Canon], the heirmos the same:*
+*Another [Canon], the irmos the same:*
 *Troparion:*
 Piously thou didst reject the mediator of the first transgression of first-fashioned Adam, O father, well perceiving the craftiness of the enemy; therefore, living in blameless monasticism, in eternal nourishment [by fasting]...
 
@@ -199,7 +199,7 @@ Denying thyself, thou didst renounce all voluptuousness; and bearing thy cross u
 *Theotokion:*
 Having maternal boldness toward thy Son, O all-pure one, disregard not the kindred providence for us, we pray; for we Christians mercifully offer thee alone as cleansing before the Master.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *The abyss of sins and tempest of transgressions confounds me, and drags me into the deep of violent despair; but stretch forth Thy strong hand unto me as unto Peter, O Pilot, and save me!*
 
 *Troparion:*
@@ -211,7 +211,7 @@ The Word being the Only-begotten, Who sits in the Father's bosom, was beheld inc
 *Theotokion:*
 Enlighten my soul, O Virgin all-hymned Birthgiver of God, who didst bear the Radiance of the Father's glory; for possessing thy true grace, we are restrained from speech that harms the tongue.
 
-*Another [Canon], the heirmos the same:*
+*Another [Canon], the irmos the same:*
 *Troparion:*
 Piously thou didst mortify the carnal mind through impassibility, not having loved earthly inheritance, O venerable one, desiring from Christ, O father Arsenius, to receive inheritance in the highest.
 
@@ -231,7 +231,7 @@ To know the heights of heaven and to search the depths of the sea is daring and 
 *Ikos (continued):*
 ...it is impossible to express them adequately. With so many crowns Christ, Whom he loved, crowned him; for he reclined upon His breast and ate with Him at the Mystical Supper, as a Theologian and friend of Christ.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The fire was ashamed before the condescension of God in Babylon of old; therefore the Children in the furnace, dancing with joyful step as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers!*
 
 *Troparion:*
@@ -246,7 +246,7 @@ The Holy Spirit proceeding from the unoriginate Father, and indivisibly received
 *Theotokion:*
 Thou wast the temple and chamber of Christ the King, and the one bed of Solomon, which, as the Scripture says, threescore valiant men surround;[^74] with thee now, O Virgin, they cry out and sing: Blessed art Thou, O God of our fathers!
 
-*Another [Canon], the heirmos the same:*
+*Another [Canon], the irmos the same:*
 *Troparion:*
 Counting the ancient perfumes as ruin, O father Arsenius, enduring malodor and becoming the sweet fragrance of Christ by participation in grace, thou didst say: Blessed art Thou, O God of our fathers![^75]
 
@@ -259,11 +259,11 @@ The Lord indeed of all, the one Father of the one only-begotten Son, theologizin
 *Theotokion:*
 In time thou didst bring forth without wedlock the Timeless One, O pure one, and through the assumption of flesh, O Virgin, thou didst bring forth the Word Who before was incorporeal; unto Whom we sing, crying in concord: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Sevenfold the Chaldean tyrant fiercely kindled the furnace for the godly; but seeing them saved by a higher power, he cried aloud unto the Creator and Deliverer: Ye children, bless; ye priests, sing praise; ye peoples, supremely exalt Him unto all ages!*
 
 === LEAF p69 === (Fol. 35r)
-*Ode 8. Heirmos (continued):*
+*Ode 8. Irmos (continued):*
 *...ye priests, sing praise; ye peoples, supremely exalt Him unto all ages!*
 
 *Troparion:*
@@ -275,7 +275,7 @@ Having the Theologian as leader of the choir, through him we theologize Thee, O 
 *Theotokion:*
 Thou didst bring forth the incarnate God the Word, O all-immaculate one; entreat Him to deliver me from the fire; for lo, my whole life is weighed down, all enslaved to cruel sins; therefore unto thee, O Virgin, I flee, and call upon thee who art full of grace.
 
-*Another [Canon], the heirmos the same:*
+*Another [Canon], the irmos the same:*
 *Troparion:*
 With good understanding, by streams of tears, O Arsenius, thou didst extinguish the burning of soul-destroying lusts and the kindle of tormenting Gehenna; but cease not to pray Christ the Savior of the world to snatch us away from both: Whom we bless unto all ages!
 
@@ -285,7 +285,7 @@ Sevenfold, O venerable one, thou didst kindle for thyself the Babylonian furnace
 *Triadikon:*
 Thrice-radiant Godhead, shining a single ray from the single three-hypostatic essence, the unoriginate Parent, the Word consubstantial with the Father, and the reigning consubstantial Spirit: Ye children, bless; ye priests, sing praise; ye peoples, supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Heaven was dismayed at this, and the ends of the earth were astonished, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the ranks of angels and men magnify thee as the Birthgiver of God.*
 
 *Troparion:*
@@ -301,7 +301,7 @@ Worthily having loved thy most pure, honorable, and blameless life, who didst li
 *Theotokion:*
 Be unto me a saving pillar, O pure one, render the hosts of demons powerless, driving away the turmoil of temptations and perils, and casting far away the assaults of passions; granting pure freedom, and bountifully bestowing upon me divine gifts.
 
-*Another [Canon], the heirmos the same:*
+*Another [Canon], the irmos the same:*
 *Troparion:*
 Moses was astonished, having been accounted worthy to see in figure the Virgin's birthgiving, the bush prefigured fiery-bright; and thou, wholly united unto the Holy Spirit in ecstasy, wast seen as fiery-bright;[^77] therefore also we worthily bless thee, O Arsenius.
 

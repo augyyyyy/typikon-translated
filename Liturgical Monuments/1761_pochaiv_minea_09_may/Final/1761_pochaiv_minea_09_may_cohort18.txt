@@ -11,7 +11,7 @@ Having now revealed the divine trophy of the Cross that had been hidden for many
 *Theotokion:*
 Illumine my soul, darkened by transgressions, O thou who didst bear the Sun of Righteousness, O Ever-Virgin!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Rising early, we cry aloud unto Thee: O Lord, save us! For Thou art our God, and beside Thee we know no other.
 
 *Troparion:*
@@ -26,7 +26,7 @@ Thou hast joined the single chorus of the bodiless hosts, having well-pleased Go
 *Theotokion:*
 Cleanse my soul, defiled by bodily pleasures through the serpent's malice!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will pour out my prayer unto the Lord, and to Him will I proclaim my sorrows; for my soul is filled with evils, and my life hath drawn near unto hades, and I pray like Jonah: From corruption, O God, raise me up!
 
 *Troparion:*
@@ -48,7 +48,7 @@ Today Constantine with his mother Helena reveals the Cross, the all-venerable Tr
 *Ikos:*
 Let us the faithful honor Constantine with his mother; for having also heard the words of David, they recognized the three-composite Cross upon cedar, pine, and cypress, upon which followed the saving Passion; and having summoned all the Jews, that they might prepare to show forth unto the people the great justification hidden because of their envy and hatred, they found and showed it forth. Therefore they appeared victorious unto all, bearing the invincible weapon, a great sign and terrible in battle.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Hebrew children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages!
 
 *Troparion:*
@@ -63,7 +63,7 @@ By divine deeds thou didst build thy heart as a temple unto God, O Helena, and d
 *Theotokion:*
 Sinning of my own will and enslaved to improper habits, I now flee unto thy customary compassion; save me in my despair, O Most Holy Birthgiver of God!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Chaldean tormentor furiously kindled the furnace sevenfold for the pious; but having seen them saved by a greater power, he cried aloud unto the Creator and Deliverer: Ye children, bless; ye priests, sing praises; ye people, supremely exalt Him unto all ages!
 
 *Troparion:*
@@ -81,7 +81,7 @@ How marvelous was thy desire and divine thy character, O glorious Helena, praise
 *Theotokion:*
 Illumine the eyes of my soul, blinded by many transgressions, O Birthgiver of God; pacify my mind and my heart disturbed by manifold pleasures, through thy prayers, and save me as I cry aloud: Ye priests, bless; ye people, supremely exalt the Pure One unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 At this heaven was filled with awe, and the ends of the earth were struck with wonder, that God appeared in the flesh unto mankind, and thy womb became more spacious than the heavens; therefore the hierarchies of angels and men magnify thee, O Birthgiver of God.
 
 *Troparion:*
@@ -163,7 +163,7 @@ Thy prayer caused a tree to grow that had not previously sprouted, and made a fo
 === LEAF p176 === (Fol. 88v)
 *The acrostic: "The most great Basiliscus I praise. Joseph." Tone 8.*[^331]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us send up a hymn, ye people, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying aloud: Let us sing unto Thee, the only Master!
 
 *Troparion:*
@@ -178,7 +178,7 @@ Illumined by the enlightenment of the Most Holy Spirit, Thou didst pass through 
 *Theotokion:*
 Gideon plainly foresaw thy most pure womb, O Virgin, which received the heavenly dew, drying up the sea of godlessness, O Maiden, and watering the minds that were parched.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou art the confirmation of them that flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit praises Thee!
 
 *Troparion:*
@@ -205,7 +205,7 @@ O Hope of Christians, Most Holy Virgin, unceasingly pray with the heavenly hosts
 *Stavrotheotokion:*
 Beholding the Lamb and Shepherd hanged dead upon the Tree, the immaculate Ewe-lamb weeping said, crying aloud maternally: How shall I endure Thy descent beyond word, O my Son, and Thy voluntary passions, O most good God?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.
 
 *Troparion:*
@@ -223,7 +223,7 @@ Thou didst choke Satan by the divine sinews of thy sufferings, O passion-bearer;
 *Theotokion:*
 He that is consubstantial with the Father appeared in all things like unto men, having become incarnate even as He willed from thy blood, O all-immaculate one.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Rising early, we cry aloud unto Thee: O Lord, save us! For Thou art our God, beside Thee we know no other.
 
 *Troparion:*
@@ -238,7 +238,7 @@ The piercings of thy driven nails, O God-wise one, utterly crushed the head of t
 *Theotokion:*
 In the likeness of flesh thou didst give birth, O Birthgiver of God, unto the incomprehensible and unsearchable God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will pour out my prayer unto the Lord, and to Him will I proclaim my sorrows; for my soul is filled with evils, and my life hath drawn near unto hades, and I pray like Jonah: From corruption, O God, raise me up!
 
 *Troparion:*
@@ -257,7 +257,7 @@ Heal the contrite wounds of my wretched soul and its grievous passions, O Virgin
 *Kontakion, Tone 8. Podoben: "To Thee, the Champion Leader" (Взбра́нной воево́дѣ):*
 Strong and courageous didst Thou appear in suffering, and most marvelous in miracles; manifestly carrying forward the name of Christ, Thou didst put the tormentor to shame. Therefore we honor thee, O Basiliscus, ever crying aloud in piety: Rejoice, O radiant beauty of martyrs!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Hebrew children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages!
 
 *Troparion:*
@@ -275,7 +275,7 @@ A second firmament hast thou appeared, having acquired sufferings like the sun, 
 *Theotokion:*
 Lo, the Virgin of whom great Isaiah spoke by the Divine Spirit conceived God in her womb and gave birth; unto Whom we sing: O Lord God, blessed art Thou!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Having become victors over the tormentor and the flame by Thy grace, cleaving earnestly unto Thy commandments, the children cried aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -293,7 +293,7 @@ Enduring torments in body with steadfastness of soul, O God-wise one, thou dance
 *Theotokion:*
 Thou hast been shown to be more spacious than the heavens, having contained God in thy womb, Who delivers from the distress of the evil one all that sing, O most holy Maiden: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Every hearing was awestruck at the ineffable condescension of God, that the Most High voluntarily descended even unto flesh from the virginal womb, having become man; therefore the faithful magnify the all-immaculate Birthgiver of God.
 
 *Troparion:*

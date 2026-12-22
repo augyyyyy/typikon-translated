@@ -104,12 +104,12 @@ I believed, therefore have I spoken; and I was humbled exceedingly.[^1227] And I
 === LEAF p568 ===
 ...[O holy angel, my guardian: depart not from me, defiled as I am, and enlighten me with unapproachable light]... Holy Angel, my guardian: depart not from me, the defiled one, but enlighten me with [unapproachable light].[^1240]
 
-*Ode 7. Heirmos: "The youth that came from Judea..."*[^1241]
+*Ode 7. Irmos: "The youth that came from Judea..."*[^1241]
 *Troparion:* Be an intercessor of mercy unto God, O angel of the Lord, having thee as my protector throughout all my life, an instructor and guardian given by God unto the ages.[^1242]
 *Troparion:* Leave not my wretched soul, who am journeying on the path, to be beaten by robbers, O holy angel, [a soul] which was given blameless by God; direct me onto the path of repentance.[^1243]
 *Theotokion:* Fill all with wisdom and divine strength, the unashamed citadel of God on high, faithfully crying aloud: Blessed art Thou, O God of our fathers![^1244]
 
-*Ode 8. Heirmos: "Him that is clothed in scarlet..."*[^1245]
+*Ode 8. Irmos: "Him that is clothed in scarlet..."*[^1245]
 *Troparion:* O glorious God, establish the life of Thy servant: O Most Good One, forsake me not.[^1246]
 *Troparion:* The angel, the common good of my soul, an instructor, O Good One, do they hymn unto the ages.[^1247]
 *Theotokion:* Be a helper...
@@ -117,7 +117,7 @@ I believed, therefore have I spoken; and I was humbled exceedingly.[^1227] And I
 === LEAF p569 ===
 ...a helper and quietude, O Theotokos, ever unto Thy servant; leave me not destitute of Thy sovereign protection.[^1248]
 
-*Ode 9. Heirmos: "Truly we confess Thee to be the Theotokos..."*[^1249]
+*Ode 9. Irmos: "Truly we confess Thee to be the Theotokos..."*[^1249]
 *Troparion:* Have mercy on me, O my only Savior, for Thou art merciful and compassionate; and make me a partaker in the choirs of the wise and righteous.[^1250]
 *Troparion:* As thou hast boldness toward the Heavenly King, plead with Him today together with the bodiless hosts to have mercy on me.[^1251]
 *Theotokion:* Having great boldness, O Virgin, toward Him Who was incarnate [of thee], apply thy mind and grant remission of sins through thy prayers.[^1252]

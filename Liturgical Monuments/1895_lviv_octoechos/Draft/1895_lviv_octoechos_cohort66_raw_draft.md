@@ -72,7 +72,7 @@
 
 *On Sunday at Compline:*
 *Canon to the Most Holy Theotokos.*
-*Tone 6. Ode 1. Heirmos:* Traversing the deep on foot as if on dry land, Israel, beholding the pursuer Pharaoh engulfed, cried aloud: Let us sing a song of victory unto God.
+*Tone 6. Ode 1. Irmos:* Traversing the deep on foot as if on dry land, Israel, beholding the pursuer Pharaoh engulfed, cried aloud: Let us sing a song of victory unto God.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 
@@ -84,7 +84,7 @@
 
 *Both now... Troparion 4:* Thou alone without corruption didst give birth to God, and didst remain a Virgin after childbirth, even as thou wast before childbirth, O All-Pure One: therefore we the faithful cry unto thee: Rejoice!
 
-*Tone 6. Ode 3. Heirmos:* There is none holy like unto Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
+*Tone 6. Ode 3. Irmos:* There is none holy like unto Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
 *Troparion 1:* There is none blameless like unto thee, O all-pure Mother of God, who gavest birth to the Creator and Master of all things: therefore all we faithful cry aloud unto thee in thanksgiving: Rejoice!
 
@@ -97,7 +97,7 @@
 
 *Both now... Troparion 4:* Having cleansed me from transgressions and defilement by the fire of the fear of God, O Maiden, clothe me in the radiant garment of virtues, and unite me unto the choirs of the saints.
 
-*Ode 4. Heirmos:* Christ is my power, my God and Lord, the venerable Church godly sings, crying aloud from a pure mind, keeping festival in the Lord.
+*Ode 4. Irmos:* Christ is my power, my God and Lord, the venerable Church godly sings, crying aloud from a pure mind, keeping festival in the Lord.
 
 *Troparion 1:* Having given birth unto the Light, dispel the darkness of my many transgressions by thy beam, O all-immaculate Lady, who didst cause the Sun of Righteousness to shine forth upon the faithful.
 
@@ -107,7 +107,7 @@
 
 *Both now... Troparion 4:* The Word made His abode in thee, O All-Pure One, delivering the world from the irrationality of passions, O Lady, and making those who sing of thee worthy of the Heavenly Kingdom.
 
-*Ode 5. Heirmos:* With Thy divine light, O Good One, illumine in love, I pray Thee, the souls of them that rise early unto Thee, that they may know Thee, O Word of God, as the true God, calling them out of the darkness of sin.
+*Ode 5. Irmos:* With Thy divine light, O Good One, illumine in love, I pray Thee, the souls of them that rise early unto Thee, that they may know Thee, O Word of God, as the true God, calling them out of the darkness of sin.
 
 *Troparion 1:* With the divine beam of Him Who shone forth from thy loins, enlighten my soul that sleeps in darkness, O Virgin, and drive away the gloom of sin, enlightening me with thy light.
 
@@ -120,7 +120,7 @@
 === LEAF p655 ===
 ...and overshadowing thee, showed thee forth as the house of the Trinity: who by the good pleasure of the Father didst conceive the Word and didst give birth to Him.
 
-*Ode 6. Heirmos:* Beholding the sea of life surging with the tempest of temptations, having fled unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Abundantly Merciful One.
+*Ode 6. Irmos:* Beholding the sea of life surging with the tempest of temptations, having fled unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Abundantly Merciful One.
 
 *Troparion 1:* Dispel the darkness of my wretched soul, and enlighten me with the light, O All-Pure One, that shone forth from thy womb and illumined the whole of human nature.
 
@@ -133,7 +133,7 @@
 *Lord, have mercy (3 times). Glory... both now...*
 *Sessional Hymn, Tone 6:* The assaults of the adversaries war against thine inheritance, O pure Lady: destroy their deceits, and cast down to the earth their haughty insolence; for thou art the protectress of those who pray unto thee in faith.
 
-*Ode 7. Heirmos:* The Angel made the furnace pour down dew upon the holy children, but the command of God consuming the Chaldeans persuaded the tyrant to cry: Blessed art Thou, O God of our fathers.
+*Ode 7. Irmos:* The Angel made the furnace pour down dew upon the holy children, but the command of God consuming the Chaldeans persuaded the tyrant to cry: Blessed art Thou, O God of our fathers.
 
 *Troparion 1:* Having enlightened me who am in the darkness of folly with unapproachable light, O All-Pure One, guide me unto the light, that I may cry in faith and piety unto thy Son: Blessed is the God of our fathers.
 
@@ -146,7 +146,7 @@
 === LEAF p656 ===
 ...grant me, O Pure One, drops of tears, washing away the wicked shame of my sin, the fountain of wretchedness.
 
-*Ode 8. Heirmos:* From the flame Thou didst pour forth dew upon the holy ones, and the sacrifice of the righteous one Thou didst consume with water; for Thou, O Christ, doest all things by the mere act of Thy will: Thee do we exalt supremely unto all ages.
+*Ode 8. Irmos:* From the flame Thou didst pour forth dew upon the holy ones, and the sacrifice of the righteous one Thou didst consume with water; for Thou, O Christ, doest all things by the mere act of Thy will: Thee do we exalt supremely unto all ages.
 
 *Troparion 1:* O Maiden who in the flesh gavest birth unto the Master of all, snatch me from the violence of passions, and unite me in love unto the Creator of all things, who sing of Him unto all ages.
 
@@ -156,7 +156,7 @@
 
 *Both now... Troparion 4:* I fear not the howling of the adversary, having in thee the hope of my expectation, O Good One; for thou dost ever protect and save from tribulations those who praise thee.
 
-*Ode 9. Heirmos:* It is not possible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O All-Pure One, the incarnate Word hath appeared unto men; Whom magnifying with the heavenly hosts, we call thee blessed.
+*Ode 9. Irmos:* It is not possible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O All-Pure One, the incarnate Word hath appeared unto men; Whom magnifying with the heavenly hosts, we call thee blessed.
 
 *Troparion 1:* Deliver from all evils him that flees unto thee in faith, O all-pure Virgin; and grant health and deliverance from tribulations unto me who have fled under thy shelter, O Maiden, that in thankful voices I may ever glorify thee.
 
@@ -210,7 +210,7 @@
 
 *Penitential Canon to our Lord Jesus Christ, and to His holy Martyrs.*
 *(Whose acrostic is: Accept, O Christ, the weeping of mine eyes). A composition of Joseph.*
-*Tone 6. Ode 1. Heirmos:* The sensory Pharaoh was engulfed with all his host, but Israel, having passed through the midst of the sea, cried aloud: Let us sing unto the Lord our God, for He hath been glorified.
+*Tone 6. Ode 1. Irmos:* The sensory Pharaoh was engulfed with all his host, but Israel, having passed through the midst of the sea, cried aloud: Let us sing unto the Lord our God, for He hath been glorified.
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
 
@@ -226,7 +226,7 @@
 
 *Another Canon, to the Holy Heavenly Bodiless Angels.*
 *(Whose acrostic is: The sixth singing of the noetic hosts). A composition of Theophanes.*
-*Tone 6. Ode 1. Heirmos:* Traversing the deep on foot as if on dry land, Israel, beholding the pursuer Pharaoh...
+*Tone 6. Ode 1. Irmos:* Traversing the deep on foot as if on dry land, Israel, beholding the pursuer Pharaoh...
 
 === LEAF p659 ===
 ...engulfed, cried aloud: Let us sing a song of victory unto God.
@@ -237,7 +237,7 @@
 
 *Theotokion:* Having received thy Creator as He Himself willed, incarnate beyond understanding from thy seedless womb, O Pure One, thou hast truly been shown forth as the Lady of creation.
 
-*Tone 6. Ode 3. Heirmos:* Having founded the thought of my soul upon the firm rock of Thy faith, establish me, O Lord; for I have Thee, O Good One, as refuge and establishment.
+*Tone 6. Ode 3. Irmos:* Having founded the thought of my soul upon the firm rock of Thy faith, establish me, O Lord; for I have Thee, O Good One, as refuge and establishment.
 
 *Troparion 1:* I promise to repent unto Christ, yet in no wise do I depart from evil deeds: what shall become of me, enveloped in such great blindness? O Son of God, have Thou compassion upon me.
 
@@ -249,7 +249,7 @@
 
 *Theotokion:* A new Paradise hast thou been revealed unto us, O Pure One, having in the midst the Tree of Life: eating of Which, O All-Pure One, Adam is released from the evil putting-to-death.
 
-*Canon to the Bodiless Powers. Heirmos:* There is none holy like unto Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
+*Canon to the Bodiless Powers. Irmos:* There is none holy like unto Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
 *Troparion 1 (twice):* The Nature Which by Its will made every rational nature out of nothing is praised in three Persons with thrice-holy voices and is faithfully glorified.
 
@@ -258,7 +258,7 @@
 === LEAF p660 ===
 *Theotokion:* Forgiveness hath been given unto us for thy sake, O Mother of God; for the Master of the Law, having become incarnate of thee and suffered the passions for our sake, hath delivered all.
 
-*Tone 6. Ode 4. Heirmos:* Thy virtue, O Christ, hath covered the heavens, and all things are filled with Thy praise, O Lord.
+*Tone 6. Ode 4. Irmos:* Thy virtue, O Christ, hath covered the heavens, and all things are filled with Thy praise, O Lord.
 
 *Troparion 1:* Condemn us not, who have sinned much against Thee; but in Thine accustomed mercy have compassion, O Master.
 
@@ -270,7 +270,7 @@
 
 *Theotokion:* Having spent my life in slothfulness, O All-Pure One, I flee unto thy protection: have compassion, and save me.
 
-*Canon to the Bodiless Powers. Heirmos:* Christ is my power, my God and Lord, the venerable Church godly sings, crying aloud from a pure mind, keeping festival in the Lord.
+*Canon to the Bodiless Powers. Irmos:* Christ is my power, my God and Lord, the venerable Church godly sings, crying aloud from a pure mind, keeping festival in the Lord.
 
 *Troparion 1 (twice):* Possessing a nature incapable of corruption, the most divine minds stand round about Thy venerable throne, having inherited Thee, the Fountain of immortality, O Lover of mankind.
 
@@ -278,7 +278,7 @@
 
 *Theotokion:* The curse of our first mother hath been abolished for thy sake, O all-immaculate Mother of God; for thou, O All-Pure One, hast given birth unto the ever-flowing Fountain of blessing.
 
-*Tone 6. Ode 5. Heirmos:* O Christ Who hast shone forth light unto the world, enlighten my heart that cries unto Thee out of the night, and save me.
+*Tone 6. Ode 5. Irmos:* O Christ Who hast shone forth light unto the world, enlighten my heart that cries unto Thee out of the night, and save me.
 
 *Troparion 1:* O Christ Who didst spring forth from the root of Jesse, dry up the sproutings of my passions, planting Thy fear within me.
 

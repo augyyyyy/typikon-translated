@@ -5,7 +5,7 @@ As those who travel a harsh and long road, being wearied by that labor, if anywh
 === LEAF p532 ===
 and granting us consolation, as if having watered those who dwell there, which is to lead us by His Resurrection from the dead even unto the noetic Jerusalem. Or since the Cross is called the Tree of Life, and that Tree of Life was planted in the midst of the Garden of Eden (Gen. 2:9):[^1396] fittingly and appropriately have the Most Divine Fathers planted the Tree of the Cross in the midst of the Holy Forty Days, both that they might bring to our remembrance the place of Adam's brightness, and that through this present tree they might depict for us the blotting out and fall of that former one; for tasting of this Tree of the Cross, we do not die from that time forth, but shall be alive. By its power, O Christ God, preserve us also from the malice of temptation and assaults, and make us worthy to render worship unto Thy Divine Sufferings and Life-bearing Resurrection from the dead; and vouchsafe to grant strength unto the joyous completion of the Holy Forty-Day Fast, and have mercy on us, as the only good and man-loving God, unto Whom belong honor, glory, and dominion, now and always, and unto ages of ages. Amen.
 
-*Ode 7. Heirmos: "The Children from the furnace" (О҆тро́ки ѿ пе́щи):*[^1397]
+*Ode 7. Irmos: "The Children from the furnace" (О҆тро́ки ѿ пе́щи):*[^1397]
 *Troparion:* Thou hast arisen from the tomb on the third day, as a sleeping Lord, trampling down the gatekeepers of Hades by Divine power; and Thou didst raise up the forefather of old: O God of our fathers, Who alone art blessed and supremely glorified!
 
 *Troparion:* Dancing with choirs of songs, let us, O people, rejoice today in the veneration of the Cross, glorifying Christ Who was nailed thereon: the only God of our fathers, Who is blessed and supremely glorified!
@@ -23,7 +23,7 @@ and by Thy Divine Passion, O God of our fathers, Who alone art blessed and supre
 
 *Katavasia:* He Who delivered the Children from the flame, having taken flesh, came upon the earth, and was nailed upon the Cross, and granted salvation unto us: the only God of our fathers, Who is blessed and supremely glorified![^1399]
 
-*Ode 8. Heirmos: "This is the chosen and holy day" (Се́й ᲂу҆́бѡ нарочи́тый и҆ ст҃ы́й):*[^1400]
+*Ode 8. Irmos: "This is the chosen and holy day" (Се́й ᲂу҆́бѡ нарочи́тый и҆ ст҃ы́й):*[^1400]
 *Troparion:* "Why hold ye myrrh in your hands, O blessed women? Whom seek ye?" cried the young man who now appeared in the tomb: "Christ our God is risen, Who hath raised up the nature of mankind from the treasure-vaults of Hades!" (cf. Mark 16:5–6).
 
 *Troparion:* Rejoice manifestly, O thrice-blessed and Divine Tree, O Cross, light unto them that are in darkness, illuminating the four corners of the world with thy radiance, revealing the dawn of the Resurrection of Christ: vouchsafe all the faithful to attain unto Pascha!
@@ -42,7 +42,7 @@ and by Thy Divine Passion, O God of our fathers, Who alone art blessed and supre
 
 *Katavasia:* The great among the Prophets, Daniel, casting forth his hands in the form of a cross within the lions' den of old, was saved unhurt from being devoured by them, blessing Christ unto the ages![^1403]
 
-*Ode 9. Heirmos: "Shine, shine, O New Jerusalem" (Свѣти́ся, свѣти́ся, но́вый І҆ерꙋсали́ме):*[^1404]
+*Ode 9. Irmos: "Shine, shine, O New Jerusalem" (Свѣти́ся, свѣти́ся, но́вый І҆ерꙋсали́ме):*[^1404]
 *Troparion:* Thou didst descend into the tomb, O Giver of life and God, and didst shatter all the bars and bolts, and didst raise up the dead, who cry aloud: "Glory to Thy Resurrection, O Christ Savior Almighty!"
 
 *Troparion:* Thy tomb hath poured forth life unto me, O Christ: for holding life, Thou didst stand forth and cry aloud unto them that dwell in the tombs: "Ye that are in bonds, be loosed, for I have come as redemption unto the world!"

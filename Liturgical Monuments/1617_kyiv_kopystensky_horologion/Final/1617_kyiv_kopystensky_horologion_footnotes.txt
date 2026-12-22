@@ -506,9 +506,9 @@
 
 [^252]: Fol. 22r corresponds to physical leaf p43, where the hymn 'More honorable than the Cherubim' is printed in full.
 
-[^253]: The Psalter verses of the Praises (Lauds / Chvalitny) begin here with Psalm 148.
+[^253]: The Psalter verses of the Praises (Praises / Chvalitny) begin here with Psalm 148.
 
-[^254]: The printed heading mistakenly numbers this psalm as 'рм҃д' (Psalm 144) instead of 'рм҃ѳ' (Psalm 149), the second psalm of the Praises (Lauds / Chvalitny).
+[^254]: The printed heading mistakenly numbers this psalm as 'рм҃д' (Psalm 144) instead of 'рм҃ѳ' (Psalm 149), the second psalm of the Praises (Praises / Chvalitny).
 
 [^255]: The rubric distinguishes the festal singing of the Great Doxology from the Lenten/daily recitation of the Doxology preceded by the doxological acclamation 'To Thee glory is due...' and accompanied by 3 prostrations (metanias).
 
@@ -928,9 +928,9 @@
 
 [^463]: Sticheron Tone 6, Melodic Model (*Podoben*): *Having laid aside all earthly hope* (*Все отложше* / *Ὅλην ἀποθέμενοι*), prescribed after the Gospel and Psalm 50 in the Paraklesis.
 
-[^464]: Ode 8 Heirmos, Tone 8: *The King of heaven, Whom all the angelic hosts praise* (*Τὸν Βασιλέα τῶν οὐρανῶν* / *Царя́ небе́снаго, є҆го́же пою́тъ*), from the Canon of the Paraklesis.
+[^464]: Ode 8 Irmos, Tone 8: *The King of heaven, Whom all the angelic hosts praise* (*Τὸν Βασιλέα τῶν οὐρανῶν* / *Царя́ небе́снаго, є҆го́же пою́тъ*), from the Canon of the Paraklesis.
 
-[^465]: Ode 9 Heirmos, Tone 8: *Truly confessing thee to be the Theotokos* (*Κυρίως Θεοτόκον, σὲ ὁμολογοῦμεν* / *Вои́стинну Богоро́дицу тя̀ и҆сповѣ́дающе*).
+[^465]: Ode 9 Irmos, Tone 8: *Truly confessing thee to be the Theotokos* (*Κυρίως Θεοτόκον, σὲ ὁμολογοῦμεν* / *Вои́стинну Богоро́дицу тя̀ и҆сповѣ́дающе*).
 
 [^466]: Katabasia / Megalynarion (*О пресвѣтлый Облаче Мати Божїа*), an ancient Kievan and Ruthenian variant Katabasia chanted after Ode 9 of the Paraklesis.
 

@@ -15,7 +15,7 @@ The marvelous fisher of the nations and confidant of Christ's disciples, the pre
 *Ikos:*
 Having declared the glory of God like the heavens, O eyewitness,[^368] thou didst draw distant nations unto faith, that they might be near unto God; therefore, like Moses the lawgiver, thou dost enrich thy flock, O most praised one. He of old parted the sea and led the people across, and afterwards nourished them in the wilderness with bread from heaven;[^369] but thou, having delivered the desiring creature from the cruel sweet-poison of unbelief, didst lead them on high unto the supernatural heavenly realms, as they cry aloud: Save all by thy prayers, O apostle!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The angel indeed made the furnace produce dew for the venerable youths, but the command of God, consuming the Chaldeans, persuaded the tormentor to cry aloud: Blessed art Thou, O God of our fathers![^370]
 
 *Troparia:*
@@ -31,7 +31,7 @@ Thou wast shown forth as the greatest star, O glorious Philip, and the adornment
 *Theotokion:*
 We name thee the Birthgiver of God, O most pure Virgin Mary, being saved by thee day and night from the harmful assaults of the enemy, and from all temptations and defilements of soul.
 
-*Another Heirmos:*
+*Another Irmos:*
 The youths in Babylon feared not the furnace flame, but cast into the midst of the flame, being bedewed, they sang: Blessed art Thou, O Lord, the God of our fathers![^374]
 
 *Troparia:*
@@ -44,7 +44,7 @@ The rivers of thy honey-flowing words, O Theophanes, filled the souls of men wit
 *Theotokion:*
 In thee, O Virgin Mother, a great mystery was accomplished: the Son of God, having become incarnate from thy womb, hath now appeared; unto Whom we sing, rejoicing: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Out of the flame Thou didst pour forth dew for the venerable youths, and by water Thou didst consume the sacrifice of the righteous one; for Thou, O Christ, makest all things by Thine only willing: Thee do we exalt supremely unto all ages![^376]
 
 *Troparia:*
@@ -57,7 +57,7 @@ They that dwelt of old in Samaria received from thee the ray of grace, O Philip,
 *Theotokion:*
 Strengthen my soul that totters through the malice of the adversary, O pure Virgin, having received Him Who moves all things by His divine regard, whilst thou thyself art unmoved.
 
-*Another Heirmos:*
+*Another Irmos:*
 Courageously braving danger for the ancestral laws, the blessed youths in Babylon spat upon the senseless decree of the reigning king; and joined together in the fire wherein they were not consumed...
 
 === LEAF p113 ===
@@ -73,7 +73,7 @@ Thou wast shown forth as an alabaster vessel of the All-Holy Spirit's myrrh, O f
 *Theotokion:*
 The fertile mountain of God, which forefather David prefigured of old chanting prophetically, hast thou been shown forth, O Virgin; from which was cut out the cornerstone Christ, and He shattered all the idolaters' might.[^383] Him do we unceasingly hymn and exalt supremely unto the ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 It is not possible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-immaculate one, the Word Incarnate became visible unto mortals: Whom magnifying together with the heavenly hosts, we bless thee.[^384]
 
 *Troparia:*
@@ -92,7 +92,7 @@ The earth covered thy much-suffering body that pours forth rays of healings; but
 *Theotokion:*
 Every breath brings unto thee a thankful voice, crying joyfully and saying: Rejoice, fiery throne of the Most High; rejoice, spacious tabernacle of God; rejoice, O pure one, comely crown of the apostles![^387]
 
-*Another Heirmos:*
+*Another Irmos:*
 Inconceivable is the birth of the seedless conception, incorrupt the fruit of the unwedded mother; for the birth of God renews natures. Therefore do all generations Orthodoxly magnify thee as the Mother unwedded of God.[^388]
 
 *Troparia:*
@@ -182,10 +182,10 @@ Supremely glorified art Thou, O Christ our God, Who hast established our fathers
 
 *At Matins, at God is the Lord, the Troparion of the Resurrection twice. Glory, of the Fathers; and now and ever, Theotokion: Thou Who for our sake wast born...*
 
-*The Resurrection canon with the Heirmos on 4; the Cross-Resurrection canon on 2; of the Theotokos on 2; and of the Saints on 6. The acrostic whereof is: "I sing the seventh assembly of the blessed." By Germanus. Tone 8.*
+*The Resurrection canon with the Irmos on 4; the Cross-Resurrection canon on 2; of the Theotokos on 2; and of the Saints on 6. The acrostic whereof is: "I sing the seventh assembly of the blessed." By Germanus. Tone 8.*
 
 === LEAF p119 ===
-*Ode 1, Tone 8. Heirmos:*
+*Ode 1, Tone 8. Irmos:*
 The rod of Moses, working a wonder of old, striking crosswise and parting the sea, drowned Pharaoh the chariot-driver, and saved Israel the fugitive, who marched on foot, chanting a song unto God.[^416]
 
 *Troparia:*
@@ -200,7 +200,7 @@ Even as the fathers piously instructed, confessing faithfully that the virginal 
 
 *Katavasia: I shall open my mouth...*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters: establish me, O Christ, upon the rock of Thy commandments; for there is none holy save Thee, O Thou only Lover of mankind![^421]
 
 *Troparia:*
@@ -223,7 +223,7 @@ Most radiant beacons of the truth of Christ wast thou shown forth unto the world
 *Twice. Glory, and now and ever, Theotokion:*
 Speedily anticipate us, O Virgin Mother pure; snatch us away from enemies that blaspheme against thee; shatter all the babblings of heresies; destroy their assaults by thy might: that they may know that thou art the only Mother of God, saving the congregation of the Orthodox by thy prayers!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who leaving not the bosom of the Father, didst visit our poverty. Therefore with the Prophet Habakkuk I cry aloud unto Thee: Glory to Thy power, O Lover of mankind![^427]
 
 *Troparia:*
@@ -236,7 +236,7 @@ Displaying youthful vigor and inflamed with divine zeal, the multitude of father
 *Theotokion:*
 Thou art my hope, O all-immaculate one, thou art my song, thou art my haven, thou art my restoration: who unwedded didst give birth unto God the Word, co-eternal with the Father. Therefore do I bow down before thine icon without doubt, being strengthened by thy might.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Why hast Thou cast me away from Thy countenance, O unwaning Light, and an alien darkness hath covered me, wretched one? But turn me back, and direct my ways unto the light of Thy commandments, I pray Thee![^431]
 
 *Troparia:*

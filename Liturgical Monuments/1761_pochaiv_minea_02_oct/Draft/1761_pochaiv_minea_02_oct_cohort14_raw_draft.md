@@ -1,7 +1,7 @@
 === LEAF p131 ===
 ...[for Thy sake], O Virgin Theotokos all-hymned, marvelous wonder of angels, and scourge of demons.
 
-*Another [Canon of the Venerable One]. Ode 4. Heirmos:*
+*Another [Canon of the Venerable One]. Ode 4. Irmos:*
 Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her station, worthily crying aloud: Glory to Thy power, O Lord!
 
 *Troparia:*
@@ -16,7 +16,7 @@ How marvelous are thy songs, and filled with all understanding, O father: whereb
 *Theotokion:*
 With hymnody let us sing of the Theotokos, who bare the incarnate Word of God in two natures, yet in one single hypostasis, even as the divine Cosmas taught.[^470]
 
-*Canon of the Martyrs. Ode 5. Heirmos:*
+*Canon of the Martyrs. Ode 5. Irmos:*
 Why hast Thou cast me off from Thy face, O Light never-setting, and an alien darkness hath covered me, the wretched one? But turn me, and unto the light of Thy commandments direct my ways, I pray Thee![^471]
 
 *Troparia:*
@@ -30,7 +30,7 @@ Stretched out on four sides, and held fast by the wounds of stripes, thou didst 
 Greater than the heavenly hosts art thou, O Virgin, having borne the Word of the Father, co-unoriginate and co-eternal; enlightened by Whose radiance, the passion-bearers passed through the night of godlessness.
 
 === LEAF p132 === (Fol. 65)
-*Another [Canon of the Venerable One]. Ode 5. Heirmos:*
+*Another [Canon of the Venerable One]. Ode 5. Irmos:*
 Thou, my Lord, hast come into the world as a Light, a holy Light turning from gloomy ignorance those who praise Thee in faith![^472]
 
 *Troparia:*
@@ -43,7 +43,7 @@ Singing marvelous songs with sweetness, thou didst most sacredly hymn the ineffa
 *Theotokion:*
 The lightnings of thy Nativity, O all-hymned one, have enlightened the whole inhabited earth, and the earth was moved from deceit unto faith in Him.
 
-*Canon of the Martyrs. Ode 6. Heirmos:*
+*Canon of the Martyrs. Ode 6. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the abyss of evils, I pray Thee: for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation!
 
 *Troparia:*
@@ -56,7 +56,7 @@ Emulating Thy pierced side, O Master, Tarachos likewise received piercing in the
 *Theotokion:*
 Having conceived the Pre-eternal One in thy womb without seed, O pure one, thou didst give birth in the flesh unto Him Who by nature is bodiless; and with milk didst thou nourish Him Who nourishes all, O Mother of God unwedded!
 
-*Another [Canon of the Venerable One]. Ode 6. Heirmos:*
+*Another [Canon of the Venerable One]. Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries aloud unto Thee, having been cleansed from demonic blood by the blood that flowed for mercy's sake from Thy side!
 
 *Troparia:*
@@ -78,7 +78,7 @@ The valiant soldiers and martyrs of Christ, Probus and Andronikos together with 
 *Ikos:*
 Valiantly emulating the sufferings of Job, Probus and Andronikos together with wise Tarachos rejoiced as they suffered in the arena, exposing the godlessness of the lawless. Therefore we also, honoring their memory with love, praise them in hymns and faithfully proclaim their struggles: for marvelous is the Lord, Who hath glorified these luminaries in the world, who valiantly suffered through faith!
 
-*Canon of the Martyrs. Ode 7. Heirmos:*
+*Canon of the Martyrs. Ode 7. Irmos:*
 At the condescension of God, the fire was put to shame in Babylon of old; therefore the Children in the furnace, dancing with rejoicing foot as in a meadow, sang: Blessed art Thou, O God of our fathers![^475]
 
 *Troparia:*
@@ -94,7 +94,7 @@ By the sprinkling of your honorable blood, O holy ones, ye quenched the coals of
 Without leaving the Father's bosom, the most perfect Word empties Himself within thy womb, and flesh is seen, and an Infant is born; unto Whom we sing, rejoicing, O Virgin: Blessed art Thou, O God of our fathers!
 
 === LEAF p134 === (Fol. 66)
-*Another [Canon of the Venerable One]. Ode 7. Heirmos:*
+*Another [Canon of the Venerable One]. Ode 7. Irmos:*
 In the Persian furnace, the children of Abraham, scorched rather by love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord![^476]
 
 *Troparia:*
@@ -107,7 +107,7 @@ The rule of praises is vanquished concerning thee, O father; for neither hath it
 *Theotokion:*
 What earthly tongue can worthily call thee blessed, who didst bear God, O Bride of God? Therefore with faith we cry aloud: Rejoice, O pure Virgin; rejoice, O most glorified one!
 
-*Canon of the Martyrs. Ode 8. Heirmos:*
+*Canon of the Martyrs. Ode 8. Irmos:*
 The Chaldean tyrant furiously kindled the furnace sevenfold for the godly; but seeing them saved by a higher power, he cried aloud unto the Creator and Deliverer: Ye children, bless; ye priests, praise; ye people, supremely exalt Him unto all ages![^478]
 
 *Troparia:*
@@ -120,7 +120,7 @@ Champion martyrs of goodly victory, who by the warmth of faith melted the winter
 *Theotokion:*
 With the bodiless ranks, with the hosts of martyrs, with apostles and prophets, let all of us devoutly sing of the Sovereign Lady who reigns over all creatures, as holier than the cherubim and sole pure Mother of God, supremely exalting Christ unto all ages!
 
-*Another [Canon of the Venerable One]. Ode 8. Heirmos:*
+*Another [Canon of the Venerable One]. Ode 8. Irmos:*
 Daniel, stretching out his hands, stopped the mouths of the lions in the pit;
 
 === LEAF p135 ===
@@ -136,7 +136,7 @@ Illumined by the rays of immaterial Light, O all-hymned Cosmas, thou didst descr
 *Theotokion:*
 Thou didst sprout forth as a rod from the root of Jesse, O most pure Virgin, having borne the Flower, the Lord, Who hath filled us with sweet fragrance through the myrrh-breathing scents of His passions; therefore do all of us bless thee, O Mother, Bride of God![^481]
 
-*Canon of the Martyrs. Ode 9. Heirmos:*
+*Canon of the Martyrs. Ode 9. Irmos:*
 Every ear was struck with awe at the ineffable condescension of God, how the Most High voluntarily descended even unto the flesh, becoming man from the virginal womb; therefore, O most pure Theotokos, the faithful magnify thee!
 
 *Troparia:*
@@ -154,7 +154,7 @@ Spare...
 === LEAF p136 === (Fol. 67)
 Spare me, O Savior Who wast born, and Who didst preserve her that bare Thee incorrupt after childbirth: when Thou shalt sit to judge all my deeds, overlook mine iniquities and sins, as sinless, merciful, as God and Lover of mankind!
 
-*Another [Canon of the Venerable One]. Ode 9. Heirmos:*
+*Another [Canon of the Venerable One]. Ode 9. Irmos:*
 A cornerstone cut without hand from an unhewn mountain, from thee, O Virgin, was cut off: even Christ, Who joined together the separated natures; therefore, rejoicing, we magnify thee, O Theotokos![^482]
 
 *Troparia:*
@@ -208,7 +208,7 @@ Thy martyrs, O Lord, in their sufferings received imperishable crowns from Thee,
 *At Matins, both Canons of the Octoechos; and the Canon of the Martyrs, on 4: whereof the acrostic is: "I crown Carpus and Papylas with hymns. Joseph's." Tone 4.[^487]*
 
 === LEAF p138 === (Fol. 68)
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Thy victorious right hand hath been glorified in strength in a manner befitting God; for it, O Immortal One, as all-powerful, shattered the adversaries, making a new way through the deep for the Israelites![^488]
 
 *Troparia:*
@@ -221,7 +221,7 @@ Rushing with divine power toward wounds, toward suspension, toward fire and towa
 *Theotokion:*
 O Portal of the Light, that shone forth from thine incorrupt womb, shine upon me the illuminating rays of repentance, and drive away the darkness of my sins, O full of God's grace!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein: gird me with power from on high, that I may cry aloud unto Thee, O holy One: O living temple of Thine ineffable glory, O Lover of mankind!
 
 *Troparia:*
@@ -246,7 +246,7 @@ Thy divine hands, wherewith thou didst bear the Creator, O most holy Virgin, Who
 *Stavrotheotokion:*
 Beholding the Lamb upon the Cross, crucified with the robber, O longsuffering Word, and pierced in the side with a spear, the Ewe-lamb cried aloud, maternally lamenting: What is this strange and terrible mystery, O my Jesus, ineffably accomplished? How art Thou covered with a tomb, O uncircumscribable God? Leave not me alone, who bare Thee, O my sweetest Son!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Perceiving with prophetic eyes thee, the mountain overshadowed by the grace of God, Habakkuk proclaimed that the Holy One of Israel would come forth from thee, unto our salvation and renewal![^491]
 
 *Troparia:*
@@ -259,7 +259,7 @@ The all-evil contriver of malice, delivering the well-pleasing servants of Chris
 *Theotokion:*
 A haven of salvation do we have in thee, O Virgin, who are ever tempest-tossed in the deep of cruel things: unto thee do we flee, and in thee do we place our hope, that we may not fear the assault of invisible foes.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O Christ Who didst enlighten the world by the radiance of Thy coming, and didst illumine the ends of the earth by Thy Cross: enlighten with the light of Thy divine knowledge the hearts of those who orthodoxly sing of Thee!
 
 === LEAF p140 === (Fol. 69)
@@ -273,7 +273,7 @@ Carrying the unquenchable lamp of suffering, ye passed through the night of igno
 *Theotokion:*
 Without knowledge of man didst thou conceive God Whom nothing can contain, and thou didst give birth unto the supernatural Creator of nature: a great mystery, an incomprehensible wonder, O sole all-spotless Virgin!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The uttermost abyss hath surrounded us, and there is none to deliver; we are accounted as sheep for the slaughter: save Thy people, O our God, for Thou art the strength of the ailing and the restoration!
 
 *Troparia:*
@@ -289,5 +289,5 @@ Raise me up from the mire of passions and from the pit of falls, and guide thy s
 *Kontakion, Tone 4, Podoben: "Thou Who wast lifted up" (Вознесы́йсѧ):*
 As a precious treasure, and a wellspring pouring forth streams of healings, the Master hath granted your relics unto those upon earth: which take away the diverse diseases of passions, and unceasingly grant grace unto our souls; therefore with one accord and love, O divine martyrs, we celebrate your solemnity![^494]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 As a spiritual furnace do we, the faithful, contemplate thee, O Theotokos; for even as the Supremely Exalted One saved the three children, so within thy womb He renewed the whole world, the praised...[^495]

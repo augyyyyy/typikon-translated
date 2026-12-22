@@ -2,7 +2,7 @@
 
 ...knowing that thou didst receive the incarnate Word of God, we magnify Thee!
 
-*Another Heirmos, Tone 4:*[^813]
+*Another Irmos, Tone 4:*[^813]
 *A cornerstone was cut out from thee, an uncut mountain, O Virgin, not cut by the hand of man: even Christ, Who joined together the sundered natures. Therefore, rejoicing, we magnify thee, O Theotokos!*
 
 *Troparion:*
@@ -132,9 +132,9 @@ The righteous shall flourish like a palm tree; and like a cedar in Lebanon shall
 *After Psalm 50, Sticheron, Tone 6:*
 O venerable father, into all the earth hath gone forth the sound of thine achievements; therefore in the heavens hast thou found the reward of thy labors: thou didst destroy the hosts of demons and hast attained unto the angelic ranks, whose blameless life thou didst emulate. Having boldness before Christ God, entreat peace for our souls!
 
-*Canon of the Theotokos, with the Heirmos, on 6; and of Saint Joasaph, on 8.*
+*Canon of the Theotokos, with the Irmos, on 6; and of Saint Joasaph, on 8.*
 *Tone 8.*
-*Ode 1, Tone 8. Heirmos:*[^831]
+*Ode 1, Tone 8. Irmos:*[^831]
 *Unto Him Who hath shattered wars by His arm, and led Israel through the Red Sea: let us sing unto Him as our Redeemer...*
 
 === LEAF p207 ===
@@ -167,7 +167,7 @@ Encompassed by many temptations, from the depth of my heart I cry unto thee: O T
 
 *Katavasia: I shall open my mouth...*[^832]
 
-*Ode 3, Tone 8. Heirmos:*[^833]
+*Ode 3, Tone 8. Irmos:*[^833]
 *My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over mine enemies, I rejoice in Thy salvation!*
 
 *Sessional Hymn, Tone 3:*
@@ -180,7 +180,7 @@ The pure and blameless soul of the divine youth feared not the array of the enem
 *Glory... Now and ever... Theotokion, Tone 3:*
 Whithersoever one is being saved, thither does he rightly flee; and what other refuge is such as thee, O Theotokos, who shelterest our souls!
 
-*Ode 4, Tone 8. Heirmos:*[^834]
+*Ode 4, Tone 8. Irmos:*[^834]
 *The Prophet Habakkuk foresaw with noetic eyes Thy coming, O Lord; therefore he also cried aloud: God shall come from Theman! Glory to Thy power; glory to Thy condescension!*
 
 *Troparion:*
@@ -195,7 +195,7 @@ Lying upon his bed, awakened from the vision, he poured forth tears like rivers;
 *Theotokion:*
 Carrying in thine arms God Who holds all things in His hand, O all-blessed Virgin: having borne Him as a virgin, even after childbearing thou didst remain a virgin!
 
-*Ode 5, Tone 8. Heirmos:*[^835]
+*Ode 5, Tone 8. Irmos:*[^835]
 *O Lord our God, grant us peace; O Lord our God, possess us; O Lord, beside Thee we know none other, we call upon Thy name!*
 
 *Troparion:*
@@ -214,7 +214,7 @@ Having ineffably conceived God, and given birth unto Him beyond nature: entreat 
 
 ...corrupted by inappropriate deeds, according to His ineffable mercy!
 
-*Ode 6, Tone 8. Heirmos:*[^836]
+*Ode 6, Tone 8. Irmos:*[^836]
 *As the waters of the sea, O Lover of mankind, I am tossed by the waves of this life. Therefore like Jonah I cry unto Thee: Bring up my life from corruption, O compassionate Lord!*
 
 *Troparion:*
@@ -239,7 +239,7 @@ A second physician and protector hast thou been shown to be, O father, for those
 
 ...a manifold covering, rejoice, deliverer of the captive! Remember us who honor thee in faith!
 
-*Ode 7, Tone 8. Heirmos:*[^838]
+*Ode 7, Tone 8. Irmos:*[^838]
 *The Chaldean furnace, kindled with fire, was bedewed by the Spirit through the presence of God; the children sang: Blessed art Thou, O God of our fathers!*
 
 *Troparion:*
@@ -254,7 +254,7 @@ He taught all his subjects to believe in Christ; and the exiled fathers, bishops
 *Theotokion:*
 Of old Jacob prefigured thee; and Isaiah, purified by the coal of the Spirit, foreshadowed that God Emmanuel should be born of thy womb, unto Whom he cried aloud with a great voice: Blessed art Thou, O God of our fathers!
 
-*Ode 8, Tone 8. Heirmos:*[^839]
+*Ode 8, Tone 8. Irmos:*[^839]
 *Thou Who coverest Thy chambers with waters, Who settest the sand as a bound unto the sea, and Who upholdest all things: Thee the sun hymns, Thee the moon glorifies, unto Thee all creation brings a song, as unto the Creator of all unto the ages!*
 
 *Troparion:*

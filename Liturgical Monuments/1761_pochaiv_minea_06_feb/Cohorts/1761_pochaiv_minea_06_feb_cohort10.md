@@ -13,7 +13,7 @@ Thou Who didst sanctify the virginal womb by Thy birth, and didst bless the hand
 *Ikos:*
 Let us hasten to the Birthgiver of God, we who desire to see Her Son borne unto Simeon; Whom the bodiless hosts seeing from Heaven were amazed, saying: Marvelous and most glorious things do we behold now, incomprehensible and ineffable! For He Who fashioned Adam is borne as an infant; He Who cannot be contained is contained in the arms of the Elder; He Who is in the uncircumscribed bosom of His Father is willingly circumscribed in the flesh, and not in the Godhead: the only Lover of mankind.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thee, Who didst bedew the pious youths in the fire and didst take up Thine abode in the incorrupt Virgin, God the Word do we hymn, chanting piously: Blessed is the God of our fathers.
 
 *Troparion:*
@@ -25,7 +25,7 @@ God, delivering the earthly race, shall come even unto Hades; and He shall grant
 *Theotokion:*
 And a sword shall pierce thine own heart, O incorrupt one, Simeon proclaimed unto the Birthgiver of God, when thou seest thy Son upon the Cross, unto Whom we cry: Blessed is the God of our fathers.
 
-*Another [Canon, to St. Parthenios]. Heirmos:*
+*Another [Canon, to St. Parthenios]. Irmos:*
 In the Persian furnace, the Abrahamite youths, fired rather by the love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord.
 
 *Troparion:*
@@ -43,7 +43,7 @@ With the hook of the tongue, from the depth of deceit's downfall, didst thou of 
 *Theotokion:*
 The angels were astonished, O Birthgiver of God, at how through thy marvelous childbirth the corruptible nature of the earthly race ran again unto incorruptible life and heavenly glory.
 
-*Another [Canon, to St. Luke]. Heirmos:*
+*Another [Canon, to St. Luke]. Irmos:*
 The youths in Babylon feared not the flame of the furnace, but cast into the midst of the flame, being bedewed, they sang: Blessed art Thou, O Lord God of our fathers.
 
 *Troparion:*
@@ -58,7 +58,7 @@ Both most radiant in life, and greatest in miracles, and unswerving in all virtu
 *Theotokion:*
 Save thy people and thy city, O all-immaculate Birthgiver of God, our protection, as with unhesitating faith we cry unto thee: Blessed, O all-pure one, is the fruit of thy womb.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 United with the unbearable fire, yet standing firm in piety, the youths, unharmed by the flame, sang the divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages.[^284]
 
 *Troparion:*
@@ -73,7 +73,7 @@ Behold, Simeon cried aloud: A sign that shall be spoken against shall He be, bei
 *Troparion:*
 Being Life, this shall be the falling of the disobedient, God the Word having become an infant: and as a resurrection unto all who chant in faith: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages.
 
-*Another [Canon, to St. Parthenios]. Heirmos:*
+*Another [Canon, to St. Parthenios]. Irmos:*
 Daniel, stretching out his hands, stopped the yawning mouths of the lions in the pit; and the youths, lovers of piety, girded with virtue, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord.
 
 *Troparion:*
@@ -88,7 +88,7 @@ Having divine grace from God, O father Parthenios, thou dost pour forth healings
 *Theotokion:*
 God, Who is unapproachable by nature, the Son and Word of God, took up His abode in thee, O pure one, and having clothed Himself in our image, O all-holy one, as He is merciful, He appeared well-pleasing in the flesh and lived among us. For this cause, with much love do I honor thee, and hymn and praise thee.
 
-*Another [Canon, to St. Luke]. Heirmos:*
+*Another [Canon, to St. Luke]. Irmos:*
 Standing in peril for the laws of their fathers, the blessed youths in Babylon spat upon the foolish command of the ruler; and united with the fire wherein they were not consumed, they sang a worthy hymn unto the Sovereign: Sing unto the Lord, all ye works, and exalt Him above all unto all ages.
 
 *Troparion:*
@@ -106,7 +106,7 @@ By reason of diverse pains and virtues, O venerable one, thou hast entered into 
 *Theotokion:*
 Him Who departed not and is inseparable from the Father's bosom, O pure one, hast thou borne without knowing man and ineffably, being perfect man. Pray Him to grant me strength to cast down utterly every assault of evil thoughts, and to do His divine will always, that I may magnify thee.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 In the shadow and letter of the Law, we the faithful behold a figure: every male that opens the womb is holy unto God; therefore the firstborn Word of the unoriginate Father, the Son Who is the firstborn of a Mother that knew not man, do we magnify.[^286]
 
 *Troparion:*
@@ -118,7 +118,7 @@ Thou hast restored unto me, Simeon cried aloud, the joy of Thy salvation, O Chri
 *Troparion:*
 In a manner becoming sacred things, Anna, the chaste, venerable, and aged prophetess, openly gave thanks unto the Birthgiver of God in the temple; and proclaiming the Mother of God unto all present, she magnified Her.
 
-*Another [Canon, to St. Parthenios]. Heirmos:*
+*Another [Canon, to St. Parthenios]. Irmos:*
 A cornerstone was cut out without hands from thee, the uncut mountain, O Virgin: Christ, Who joined together the divided natures; therefore rejoicing, we magnify thee, O Birthgiver of God.
 
 *Troparion:*
@@ -133,7 +133,7 @@ Reaping the beauty of miracles as noetic flowers in incorruptible delight upon t
 *Theotokion:*
 I hymn thy grace, O Virgin, and I magnify thy glory; for thou art truly the enlightenment and consolation of my soul, a speedy help, and salvation, and protection.
 
-*Another [Canon, to St. Luke]. Heirmos:*
+*Another [Canon, to St. Luke]. Irmos:*
 It is not possible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-immaculate one, the Word incarnate was shown to men, Whom magnifying, with the heavenly hosts we call thee blessed.
 
 *Troparion:*
@@ -244,9 +244,9 @@ Thou wast born on earth, Who art co-unoriginate with the Father; Thou wast broug
 
 *Glory... Both now... the same.*
 
-*The Canon of the Feast with the Heirmos on 6; and the two Canons of the Saints, on 8.*
+*The Canon of the Feast with the Irmos on 6; and the two Canons of the Saints, on 8.*
 
-*Canon of the Feast, Tone 3. Ode 1. Heirmos:*
+*Canon of the Feast, Tone 3. Ode 1. Irmos:*
 The sun once shone upon dry land produced from the deep
 
 === LEAF p99 ===
@@ -261,7 +261,7 @@ Be strong, ye hands of Simeon, weakened by old age; and ye weary legs of the Eld
 *Troparion:*
 Ye heavens stretched out with wisdom, be glad, and rejoice, O earth; for coming forth from the most divine bosom, Christ the Craftsman is brought unto God the Father by the Virgin Mother, an infant Who is before all: for He is gloriously glorified.
 
-*Canon of the Martyr, Tone 8. Ode 1. Heirmos:*
+*Canon of the Martyr, Tone 8. Ode 1. Irmos:*
 The rod of Moses, performing wonders of old, striking crosswise and dividing the sea, drowned the chariot-driver Pharaoh, but saved fleeing Israel on foot, who sang a hymn unto God.
 
 *Troparion:*
@@ -276,7 +276,7 @@ While a cruel tempest held mankind, the sacred martyr, steered by the divine gra
 *Theotokion:*
 O Door of God, open unto me the doors of repentance, O Virgin; enlighten my soul with divine thoughts, and drive away the heavy clouds of passions, that rejoicing I may honor thee and duly call thee blessed.
 
-*Canon of the Prophet, Tone 8. Ode 1. Heirmos:*
+*Canon of the Prophet, Tone 8. Ode 1. Irmos:*
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone is gloriously glorified.
 
 *Troparion:*
@@ -291,7 +291,7 @@ Filled with the holiness of angel-like radiance as thou art, O divinely wise one
 *Theotokion:*
 The curse of our foremother Eve was abolished, O all-immaculate one; for having given birth to Christ, thou didst enrich the world with blessings.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Lord, the Confirmation of those who hope in Thee, confirm the Church which Thou hast acquired with Thy precious Blood.[^292]
 
 *Troparion:*
@@ -303,7 +303,7 @@ God the Word, correcting again the first-created man who became childlike in min
 *Troparion:*
 The offspring of the earth that had run back unto it, the Creator, being unchangeable, showed to be a nature conformed to the Godhead, having become an infant.
 
-*Another [Canon, of the Martyr]. Heirmos:*
+*Another [Canon, of the Martyr]. Irmos:*
 Thou Who in the beginning didst establish the heavens with understanding and didst found the earth upon the waters: establish me, O Christ, upon the rock of Thy commandments; for there is none holy save Thee, O only Lover of mankind.
 
 *Troparion:*
@@ -318,7 +318,7 @@ With manly purpose thou didst endure the drops of thy wounds as waves of the sea
 *Theotokion:*
 He Who was born of thee, the Lord, hath truly done great things unto thee: and all generations glorify thee as the Mother of God.
 
-*Another [Canon, of the Prophet]. Heirmos:*
+*Another [Canon, of the Prophet]. Irmos:*
 There is none holy like the Lord, and none righteous like our God, Whom all creation hymns: there is none righteous above Thee, O Lord.
 
 *Troparion:*

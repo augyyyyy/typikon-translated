@@ -14,7 +14,7 @@ Buried with Thee in baptism, O Christ our God, we have been made worthy of immor
 *At Matins: at "God is the Lord," Troparion: "Giving assurance of the universal resurrection..." twice; Glory, both now: "Buried with Thee in baptism..." Stichologia: two Kathismata, and the Polyeleos [Many-merciful, Pss. 134–135]. Sessional hymn of the feast; Anabathmoi [Hymns of Ascent], Tone 4, Antiphon 1 ["From my youth..."]. Prokeimenon, Tone 4: "Out of the mouth of babes and sucklings hast Thou perfected praise" [Ps. 8:3]; Verse: "O Lord our Lord, how marvelous is Thy name in all the earth!" [Ps. 8:2, 10]. Gospel according to Matthew [Matt. 21:1–17]: "When Jesus drew near unto Jerusalem..." Psalm 50; "Having beheld the Resurrection of Christ" is not said.*[^572]
 
 === LEAF p453 ===
-*And when the brethren kiss the Gospel, the Igumen distributes the palms, that is, the branches;*[^573] *and we begin the Canon, Tone 4: "The fountains of the deep were seen..." [composed by St. Cosmas]; the heirmos twice, and the troparia on 12; and again the heirmos once together [as Katavasia]. After Ode 6, Kontakion, Tone 6:*
+*And when the brethren kiss the Gospel, the Igumen distributes the palms, that is, the branches;*[^573] *and we begin the Canon, Tone 4: "The fountains of the deep were seen..." [composed by St. Cosmas]; the irmos twice, and the troparia on 12; and again the irmos once together [as Katavasia]. After Ode 6, Kontakion, Tone 6:*
 
 *Kontakion of Palm Sunday [Tone 6]:*
 Borne upon a throne in heaven, and upon a foal on earth, O Christ God, Thou didst accept the praise of angels and the singing of children, who cried out: Blessed art Thou that comest to raise up Adam!
@@ -39,10 +39,10 @@ Borne upon a throne in heaven, and upon a foal on earth, O Christ God, Thou dids
 
 *Note: Be it known that in this Great Week we complete the Psalter once, which is as follows:*[^579] *On Flowery Sunday [Palm Sunday]: 3 Kathismata at Compline [and Nocturns]. On Monday: 5 Kathismata, that is: at Matins 3, and at the Third, Sixth, and Ninth Hours: 2. Likewise also on Great Tuesday: 5; and on Wednesday: 5, after the same manner. At Vespers, moreover, on those 3 days we chant: "In my distress I cried unto the Lord" [Ps. 119; Kathisma 18]; and "Blessed are the undefiled" [Ps. 118; Kathisma 17] we chant on Great Saturday at Matins.*
 
-*In the Great Days [Holy Week], at Matins:*[^580] *we sing "Alleluia" in Tone 8, and we say the Troparion in Tone 8, thrice: "Behold, the Bridegroom comes in the middle of the night...", which is written in the Midnight Office. After the Kathismata, the Sessional hymns of the day in the Triodion. Psalm 50, and the prayer: "O God, save Thy people..."; and we begin the Triodion, composed by Cosmas: the heirmos twice, and the troparia on 12;*
+*In the Great Days [Holy Week], at Matins:*[^580] *we sing "Alleluia" in Tone 8, and we say the Troparion in Tone 8, thrice: "Behold, the Bridegroom comes in the middle of the night...", which is written in the Midnight Office. After the Kathismata, the Sessional hymns of the day in the Triodion. Psalm 50, and the prayer: "O God, save Thy people..."; and we begin the Triodion, composed by Cosmas: the irmos twice, and the troparia on 12;*
 
 === LEAF p457 ===
-*...and again the heirmos once together. After Ode [8], Kontakion, Tone 8, Automelon:*[^581]
+*...and again the irmos once together. After Ode [8], Kontakion, Tone 8, Automelon:*[^581]
 
 *Kontakion of Great Monday [Tone 8]:*
 Jacob lamented the loss of Joseph, while the noble youth sat in a chariot, honored as a king; for having not submitted then to the pleasures of the Egyptian woman, he was glorified by Him Who sees the hearts of men and bestows an incorruptible crown!
@@ -57,7 +57,7 @@ Jacob lamented the loss of Joseph, while the noble youth sat in a chariot, honor
 *On Great Tuesday, at Matins:*[^585] *we sing "Alleluia" in Tone 8, and we say the Troparion thrice: "Behold, the Bridegroom comes..."*
 
 === LEAF p459 ===
-*...after the Kathismata [psalmody], sessional hymns in the Triodion; Psalm 50, and the prayer: "O God, save Thy people..."; and we begin the Triodion, composed by Cosmas: the heirmos twice, and the troparia on 12; and again the heirmos once together. After the second ode [Ode 8 of the Two-Ode Canon], Kontakion, Tone 2:*[^586]
+*...after the Kathismata [psalmody], sessional hymns in the Triodion; Psalm 50, and the prayer: "O God, save Thy people..."; and we begin the Triodion, composed by Cosmas: the irmos twice, and the troparia on 12; and again the irmos once together. After the second ode [Ode 8 of the Two-Ode Canon], Kontakion, Tone 2:*[^586]
 
 *Kontakion of Great Tuesday [Tone 2]:*
 Having thought upon the final hour, O my soul, and having feared the cutting down of the fig tree, diligently trade with the talent given unto thee, O wretched one, watching and crying: Let us not be left outside the bridal chamber of Christ!
@@ -69,7 +69,7 @@ Having thought upon the final hour, O my soul, and having feared the cutting dow
 === LEAF p460 ===
 *...and at the Ninth Hour, the litany: "Let us all say with our whole soul...", and the rest of the Presanctified Liturgy.*
 
-*On Great Wednesday, at Matins:*[^588] *we sing "Alleluia" in Tone 8; Troparion thrice: "Behold, the Bridegroom comes..."; 3 Kathismata; Sessional hymns in the Triodion; Psalm 50, and the prayer; and we begin the Triodion, composed by Cosmas: the heirmos twice, and the troparia on 12; and again the heirmos once together. After Ode 3 [of the Three-Ode Canon], Kontakion, Tone 4, Automelon:*
+*On Great Wednesday, at Matins:*[^588] *we sing "Alleluia" in Tone 8; Troparion thrice: "Behold, the Bridegroom comes..."; 3 Kathismata; Sessional hymns in the Triodion; Psalm 50, and the prayer; and we begin the Triodion, composed by Cosmas: the irmos twice, and the troparia on 12; and again the irmos once together. After Ode 3 [of the Three-Ode Canon], Kontakion, Tone 4, Automelon:*
 
 *Kontakion of Great Wednesday [Tone 4]:*
 Having transgressed more than the harlot, O Compassionate One, I have never offered Thee streams of tears; but in silence, praying, I fall down before Thee, desiring with love to kiss Thine all-pure feet, that Thou, as Master, mayest grant forgiveness of debts unto me who cry out: O Savior, deliver me from my filthy deeds!

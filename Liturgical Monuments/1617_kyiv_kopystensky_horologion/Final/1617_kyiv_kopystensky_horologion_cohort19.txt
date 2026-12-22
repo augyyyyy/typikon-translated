@@ -10,7 +10,7 @@ Bodily infirmities and spiritual sins, O Mother of God, vouchsafe to heal for th
 
 *Save thy servants from perils, O Virgin Theotokos:*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 *The King of heaven, Whom all the angelic hosts praise: praise ye and supremely exalt Him unto all ages![^464]*
 
@@ -35,7 +35,7 @@ Thou drivest away the assaults of temptations and the onslaughts of passions, O 
 
 *Save thy servants from perils, O Virgin Theotokos:*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 *Truly confessing thee to be the Theotokos, saved through thee, O pure Virgin, together with the heavenly hosts do we magnify thee.[^465]*
 

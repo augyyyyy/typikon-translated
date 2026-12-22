@@ -8,7 +8,7 @@ at thy childbirth; therefore faithfully we honor thee as the Theotokos.
 
 *Ode 3:*
 
-*Heirmos:*
+*Irmos:*
 The bow of the mighty has been broken by Thy strength, O Christ, and the weak have girded themselves with power.
 
 *Troparia:*
@@ -21,7 +21,7 @@ Accounted dead among the lawless, shining forth upon the women, fair in beauty, 
 
 *Ode 3:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 He Who is higher than all times, as the Creator of times, from thee, O Virgin, of His own will was fashioned an Infant.
 
 *Troparion:*
@@ -29,7 +29,7 @@ Let us hymn the womb more spacious than the heavens, through which Adam lives re
 
 *Ode 4:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:[^45]*
+*Canon of the Resurrection, Tone 2. Irmos:[^45]*
 Neither mediator nor an angel,
 
 **[Right Page — Fol. 39r]**
@@ -48,7 +48,7 @@ We all know thee, O Theotokos and Lady, as a haven of salvation and an immovable
 
 *Ode 4:*
 
-*Heirmos:*
+*Irmos:*
 I heard, O Lord, Thy glorious dispensation, and glorified Thine incomprehensible power, O merciful One.
 
 === LEAF p42 ===
@@ -64,7 +64,7 @@ Death was conquered; dead, He despoils the gates of Hades; for the all-devourer 
 
 *Ode 4:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 Behold, the divine mountain is exalted: the temple of the Lord, manifestly the Mother of God, higher than the powers.
 
 *Troparion:*
@@ -72,7 +72,7 @@ Apart from the laws of nature, having alone given birth as a virgin to the Ruler
 
 *Ode 5:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:*
+*Canon of the Resurrection, Tone 2. Irmos:*
 Thou hast become a mediator between God and men, O Christ God; for through Thee, O Master, we have found access from the night of ignorance unto Thine original Light, Thy Father.
 
 **[Right Page — Fol. 40r]**
@@ -89,7 +89,7 @@ Entreat thy Son and Lord, O pure Virgin, to grant deliverance from opposing assa
 
 *Ode 5:*
 
-*Heirmos:*
+*Irmos:*
 The Coal foreshadowed to Isaiah, the Sun, shone forth from the virginal womb, bestowing the illumination of divine knowledge upon those wandering in darkness.
 
 *Troparia:*
@@ -107,7 +107,7 @@ In human nature Thou wast subject to suffering and death, Who art passionless in
 
 *Ode 5:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 O clouds of gladness, drop sweetness upon those on earth: for a Child is given, He Who is before the ages, our God incarnate from the Virgin.
 
 *Troparion:*
@@ -115,7 +115,7 @@ Light has shone forth upon my life and my flesh, and dissolved the gloom of sin,
 
 *Ode 6:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:*
+*Canon of the Resurrection, Tone 2. Irmos:*
 Held fast in the abyss of sins, I call upon the unfathomable abyss of Thy tender mercy: lead me up from corruption, O my God!
 
 *Troparia:*
@@ -134,7 +134,7 @@ Knowing not man, O Virgin, thou didst give birth, and remainest a virgin forever
 
 *Ode 6:*
 
-*Heirmos:*
+*Irmos:*
 Having heard the voice of the words of supplication from a soul in pain, O Master, deliver me from grievous evils; for Thou alone art the cause of our salvation.
 
 *Troparia:*
@@ -152,7 +152,7 @@ the One emptied of all us, O Christ.
 
 *Ode 6:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 Human nature, enslaved to sin, O pure Lady, through thee obtained freedom; for thy Son, as a lamb, is slain for all.
 
 *Troparion:*
@@ -160,7 +160,7 @@ We all cry unto thee, the true Mother of God: deliver thy servants who have prov
 
 *Ode 7:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:[^48]*
+*Canon of the Resurrection, Tone 2. Irmos:[^48]*
 The godless command of the lawless tyrant raised a high flame; but Christ spread a spiritual dew upon the pious children, He Who is blessed and supremely praised, the God of our fathers.
 
 *Troparia:*
@@ -177,7 +177,7 @@ We know thee to be holier than the holy, as having alone given birth to the immu
 
 *Ode 7:*
 
-*Heirmos:*
+*Irmos:*
 The all-wise youths appeared as luminaries of old; for from the fiery furnace, theologizing from their soul, they sang: Blessed art Thou, O God, supremely divine God of our fathers.
 
 *Troparia:*
@@ -195,7 +195,7 @@ Walking in the shadow of death, Thou didst call me unto the light, having cast t
 
 *Ode 7:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 Jacob indeed beheld God by night as in an enigma; but incarnate from thee, He appeared in brightness unto those who sing: Blessed art Thou, O God, supremely divine God of our fathers.
 
 *Troparia:*
@@ -210,7 +210,7 @@ Virgin, One of the praised Trinity, and who cries not out with undoubting faith 
 
 *Ode 8:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:*
+*Canon of the Resurrection, Tone 2. Irmos:*
 The fiery furnace of old in Babylon divided its operation by the divine command, burning the Chaldeans, but refreshing the faithful who sang: Bless the Lord, all ye works of the Lord!
 
 *Troparia:*
@@ -231,7 +231,7 @@ Having conceived in thy womb without seed Him Who is inseparable from the Father
 
 *Ode 8:*
 
-*Heirmos:[^49]*
+*Irmos:[^49]*
 The thrice-blessed youths worshiped not the golden image, but seeing the unchanging, living image of God, in the midst of the flame they sang: Let all creation hymn the Lord Who has taken substance, and exalt Him above all forever!
 
 *Troparia:*
@@ -245,7 +245,7 @@ To deliver man from corruption, having descended into the nethermost parts, O Wo
 
 *Ode 8:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 He appeared on earth for thy sake, and dwelt among men by ineffable grace and power; unto Whom we all, the faithful, sing, crying: Let all creation hymn the Lord Who has taken substance, and exalt Him above all forever!
 
 *Troparion:*
@@ -257,7 +257,7 @@ Truly proclaiming thee, O pure one, we glorify thee as the Theotokos; for thou d
 
 *Ode 9:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:*
+*Canon of the Resurrection, Tone 2. Irmos:*
 The Son of the unoriginate Begetter, God and Lord, incarnate from the Virgin has appeared unto us, to enlighten the darkened and gather the scattered: therefore we magnify the all-praised Theotokos.
 
 *Troparia:*
@@ -276,7 +276,7 @@ thrice-radiant, unwaning dawn, the one incorruptible light that has shone upon u
 
 *Ode 9:*
 
-*Heirmos:*
+*Irmos:*
 Thou art all desire, Thou art all sweetness, O Son of the Virgin, God of gods, O Lord, Holy of holies; therefore all of us magnify Thee with her who bore Thee.
 
 *Troparia:*
@@ -288,7 +288,7 @@ As Thou didst snatch from the hand of the gates of Hades the souls of those boun
 
 *Ode 9:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 A rod of strength was given unto corrupt nature: the Word of God in thy womb, O pure one, and raised it up when it had slipped down unto Hades: therefore we all magnify thee as the Theotokos.
 
 === LEAF p48 ===

@@ -48,8 +48,8 @@
 
 *Theotokion:* O all-pure Virgin Mother of God, who alone art all-hymned, pray fervently that we all may be saved!
 
-*Ode 3. Heirmos:*[^571]
-*Ode 3. Heirmos:* Establish Thy Church, O Christ, upon the immovable rock of Thy commandments! (1 Kings / 1 Sam. 2:2 LXX)
+*Ode 3. Irmos:*[^571]
+*Ode 3. Irmos:* Establish Thy Church, O Christ, upon the immovable rock of Thy commandments! (1 Kings / 1 Sam. 2:2 LXX)
 
 *Refrain: Have mercy on me, O God, have mercy on me!*
 *Troparion 1:* The Lord once raining down fire from the Lord, burned up the land of Sodom of old! (Gen. 19:24)[^572]
@@ -78,8 +78,8 @@
 *Both now... Theotokion:*
 *Theotokion:* Rejoice, O womb that received God; rejoice, O Throne of the Lord; rejoice, O Mother of our Life!
 
-*Ode 4. Heirmos:*[^573]
-*Ode 4. Heirmos:* The Prophet heard of Thy coming, O Lord, and was afraid, how Thou wast to be born of a Virgin and to appear unto men, and he said: "I have heard Thy report, and was afraid; glory to Thy power, O Lord!" (Hab. 3:2 LXX)
+*Ode 4. Irmos:*[^573]
+*Ode 4. Irmos:* The Prophet heard of Thy coming, O Lord, and was afraid, how Thou wast to be born of a Virgin and to appear unto men, and he said: "I have heard Thy report, and was afraid; glory to Thy power, O Lord!" (Hab. 3:2 LXX)
 
 *Refrain: Have mercy on me, O God, have mercy on me!*
 *Troparion 1:* Despise not Thy works, forsake not Thine own creation, O righteous Judge, though I alone have sinned as a...
@@ -119,8 +119,8 @@
 *Both now... Theotokion:*
 *Theotokion:* Thou both givest birth and remainest a maiden, and in both respects abidest a Virgin by nature: He Who is born renews the laws of nature, and the womb gives birth without child-bearing! Where God wills, the order of nature is overcome; for He does whatsoever He wills!
 
-*Ode 5. Heirmos:*[^576]
-*Ode 5. Heirmos:* Rising early from the night, O Lover of mankind: enlighten me, I pray Thee, and guide me in Thy commandments, and teach me, O Savior, to do Thy will! (Isa. 26:9 LXX)
+*Ode 5. Irmos:*[^576]
+*Ode 5. Irmos:* Rising early from the night, O Lover of mankind: enlighten me, I pray Thee, and guide me in Thy commandments, and teach me, O Savior, to do Thy will! (Isa. 26:9 LXX)
 
 *Refrain: Have mercy on me, O God, have mercy on me!*
 *Troparion 1:* In night have I passed my life continually; for darkness has been unto me, and deep gloom, and the night of sin; but show me forth, O Savior, as a son of the day!
@@ -150,8 +150,8 @@
 *Both now... Theotokion:*
 *Theotokion:* From thee did God, Who created the ages, clothe Himself in my mingled substance, O incorrupt, unwedded Virgin Mother, and united human nature unto Himself!
 
-*Ode 6. Heirmos:*[^579]
-*Ode 6. Heirmos:* With my whole heart I cried unto the compassionate God, and He gave ear unto me from the lowest depths of hell, and brought up my life from corruption! (Jonah 2:3–7 LXX)
+*Ode 6. Irmos:*[^579]
+*Ode 6. Irmos:* With my whole heart I cried unto the compassionate God, and He gave ear unto me from the lowest depths of hell, and brought up my life from corruption! (Jonah 2:3–7 LXX)
 
 *Refrain: Have mercy on me, O God, have mercy on me!*
 *Troparion 1:* The tears of mine eyes and the sighs from the depths do I purely offer, O Savior, my heart crying aloud: "O God, I have sinned against Thee, cleanse me!"
@@ -177,8 +177,8 @@
 *Tone 6, Podoben: "Hope of the world" (Оу҆пова́ніе):*[^582]
 *Sessional Hymn:* The tempest of passions and the fierce storm have drowned me in the depth of despair, O Word! But stretch forth Thy mighty right hand, and save me as Peter, through the sacred intercessions of the Mother of God, from the depth of my fierce transgressions! (Matt. 14:30–31)
 
-*Ode 7. Heirmos:*[^583]
-*Ode 7. Heirmos:* We have sinned, we have transgressed, we have done unrighteously before Thee, neither have we kept nor done as Thou hast commanded us; yet deliver us not up utterly, O God of the fathers! (Dan. 3:27–34 LXX)
+*Ode 7. Irmos:*[^583]
+*Ode 7. Irmos:* We have sinned, we have transgressed, we have done unrighteously before Thee, neither have we kept nor done as Thou hast commanded us; yet deliver us not up utterly, O God of the fathers! (Dan. 3:27–34 LXX)
 
 *Refrain: Have mercy on me, O God, have mercy on me!*
 *Troparion 1:* I have sinned, I have transgressed, and have rejected Thy commandment, for in sins was I brought forth, and have added sores to my wounds; but do Thou Thyself have mercy on me, as Thou art compassionate, O God of the fathers!
@@ -205,8 +205,8 @@
 *Both now... Theotokion:*
 *Theotokion:* We hymn thee, we bless thee, we worship thee, O Mother of God; for from the undivided Trinity hast thou brought forth Christ God, and hast opened the heavenly realms unto us who dwell upon earth!
 
-*Ode 8. Heirmos:*[^586]
-*Ode 8. Heirmos:* Him Whom the heavenly hosts glorify, and before Whom Cherubim and Seraphim tremble, let every breath and creation hymn, bless, and exalt supremely unto all ages! (Dan. 3:57–88 LXX)
+*Ode 8. Irmos:*[^586]
+*Ode 8. Irmos:* Him Whom the heavenly hosts glorify, and before Whom Cherubim and Seraphim tremble, let every breath and creation hymn, bless, and exalt supremely unto all ages! (Dan. 3:57–88 LXX)
 
 *Refrain: Have mercy on me, O God, have mercy on me!*
 *Troparion 1:* Have mercy upon me who have sinned, O Savior; raise up my mind unto conversion; receive me repenting, take pity upon me crying aloud: "I have sinned against Thee, O Savior, I have transgressed; have mercy on me!"
@@ -236,8 +236,8 @@
 *Both now... Theotokion:*
 *Theotokion:* As from crimson dye, O all-pure Virgin, was the spiritual purple robe of Emmanuel[^590], His flesh, woven within thy womb; therefore do we truly honor thee as Mother of God![^591]
 
-*Ode 9. Heirmos:*
-*Ode 9. Heirmos:* Seedless conception, ineffable birthgiving, of a mother unwedded, incorrupt parturition; for the birthgiving of God renews nature; therefore do all generations magnify thee in orthodox faith as Bride of God and Mother! (Luke 1:48)
+*Ode 9. Irmos:*
+*Ode 9. Irmos:* Seedless conception, ineffable birthgiving, of a mother unwedded, incorrupt parturition; for the birthgiving of God renews nature; therefore do all generations magnify thee in orthodox faith as Bride of God and Mother! (Luke 1:48)
 
 *Refrain: Have mercy on me, O God, have mercy on me!*
 *Troparion 1:* The mind is wounded, the body has become feeble, the spirit is sick, the word has grown faint, life is mortified, the end is at the doors! What then wilt thou do, O my wretched soul, when the Judge shall come to examine thy deeds?
@@ -278,7 +278,7 @@
 *Troparion to St. Andrew of Crete:*
 *Troparion:* O blessed Andrew, thrice-blessed father, shepherd of Crete: cease not to pray for those who hymn thee, that we all may be delivered from affliction, and sorrow, and corruption, and that we who ever honor thy memory may be freed from sins![^595]
 
-*And both choirs sing the Heirmos: "Seedless conception," and a prostration to the ground. After this, "When I called..." (Ps. 4:2), and the rest of Great Compline in order, as is set down in the Horologion. Canon to the Mother of God. Trisagion. After "Our Father," the Troparia: "O Lord of hosts, be with us," with chanting.*[^596]
+*And both choirs sing the Irmos: "Seedless conception," and a prostration to the ground. After this, "When I called..." (Ps. 4:2), and the rest of Great Compline in order, as is set down in the Horologion. Canon to the Mother of God. Trisagion. After "Our Father," the Troparia: "O Lord of hosts, be with us," with chanting.*[^596]
 
 *And be it known that we have set down this one day of the Holy Forty Days carefully and accurately, that it may be a model and demonstration and spiritual rule in Christ Jesus our Lord for the whole Holy Forty Days.*[^597]
 

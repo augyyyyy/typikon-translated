@@ -13,7 +13,7 @@ Strengthened by the grace of Him Who shone forth from thy womb, O all-immaculate
 
 *Another Canon of the Venerable Father, on 4. Whose Acrostic is: "Receive the singing, O Symeon all-blessed." The composition of John the Monk, Tone 8:*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Let us all people sing unto the Lord, Who drowned Pharaoh in the Red Sea, singing a song of victory, for He is glorified.
 
@@ -35,7 +35,7 @@ Moses inscribed the Cross, cutting the Red Sea directly with his rod for Israel 
 
 *We sing [this Katavasia] until the Apodosis of the Precious Cross.*[^13]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Establish me, O Christ, upon the immovable rock of Thy commandments, and enlighten me with the light of Thy countenance; for there is none holy above Thee, O Lover of mankind.
 
@@ -53,7 +53,7 @@ Grant me a tranquil cycle of the year, O compassionate Christ, and fill me with 
 
 As the only one who above man supernaturally received grace into thy womb and ineffably gavest birth to our Christ, we ever glorify thee.
 
-*Another [Canon of the Holy Women]. Heirmos:*
+*Another [Canon of the Holy Women]. Irmos:*
 
 The bow of the mighty hath grown weak, and the feeble have girded themselves with strength: therefore my heart is established in the Lord.
 
@@ -69,7 +69,7 @@ Deified by looking unto God, ye cast away the cold of polytheism, and reached un
 
 Knowing thee piously, we proclaim thee to be truly the Mother of God, O all-immaculate one; for through thee the Creator vouchsafed to communicate with us.
 
-*Another [Canon of the Venerable Father]. Heirmos:*
+*Another [Canon of the Venerable Father]. Irmos:*
 
 Plant Thy fear, O Lord, in the hearts of Thy servants, and be Thou our establishment, who in truth call upon Thee.
 
@@ -111,7 +111,7 @@ Spiritual ewe-lambs, ye were faithfully brought unto the Lamb and Shepherd by ma
 
 Guide us into the way of repentance, who ever turn aside unto evil pathless ways and provoke the all-good Lord to wrath, O unwedded, blessed Mary, refuge of desperate men, habitation of God.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I understood Thy dispensation, O Almighty One, and with fear I glorified Thee, O Savior.
 
@@ -130,7 +130,7 @@ O only Ruler over all, Lord, having calmed the revolutions of the years, grant p
 
 As our refuge now and firm hope, let us all hymn the Mother of God.
 
-*Another [Canon of the Holy Women]. Heirmos:*
+*Another [Canon of the Holy Women]. Irmos:*
 
 Seated in glory upon the throne of the Godhead, in a light cloud Jesus the Most Divine came, with incorrupt palm, and saved those who cry: Glory to Thy power, O Christ!
 
@@ -148,7 +148,7 @@ Bearing the Cross as a most mighty weapon, ye stood against the opposing battle-
 
 He came down as rain upon the fleece into thy womb, as of old the God-proclaiming prophet said, O all-immaculate one; Whom thou didst bear in two natures, unto Whom we cry: Glory to Thy power, O Christ!
 
-*Another [Canon of the Venerable Father]. Heirmos:*
+*Another [Canon of the Venerable Father]. Irmos:*
 
 I heard, O Lord, the report of Thee and was afraid; I understood Thy works, and I glorified Thy dominion, O Lord.
 
@@ -172,7 +172,7 @@ I heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and I 
 
 
 === LEAF p15 === (Fol. 7r)
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Early in the morning from the night waking we sing unto Thee, O Christ, Co-Unoriginate with the Father, and Savior of our souls: grant peace unto the world, O Lover of mankind.
 
@@ -188,7 +188,7 @@ Thou didst come upon the earth, O Co-Unoriginate with the Father, proclaiming fr
 
 Our hope, O pure Mother of God, and our desire we place upon thee; grant that He Whom thou didst bear be merciful unto us.
 
-*Another [Canon of the Holy Women]. Heirmos:*
+*Another [Canon of the Holy Women]. Irmos:*
 
 The ungodly shall not see Thy glory, O Christ; but we, waking early in the morning from the night, hymn Thee, O Only-begotten, Radiance of the Father's glory of the Godhead, O Lover of mankind.
 
@@ -204,7 +204,7 @@ Having one mind in many bodies, confessing the one Lord Jesus, while scraped wit
 
 Raise me up who am fallen into the pit of temptations, and guide me, who didst bear the Pilot God, O only all-immaculate one, Who first united the divided by His goodness.
 
-*Another [Canon of the Venerable Father]. Heirmos:*
+*Another [Canon of the Venerable Father]. Irmos:*
 
 Enlighten us by Thy commandments, O Lord, and by Thy high arm grant Thy peace unto us, O Lover of mankind.
 
@@ -230,7 +230,7 @@ Pray ever unto thy Son and our God, O unwedded, pure Mary, to send down great me
 
 O thrice-blessed Tree, whereon was crucified Christ, the King and Lord, whereby fell he who deceived through the tree, being himself deceived by thee, when God was nailed in the flesh, Who grants peace unto our souls.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Thou didst save the prophet from the whale, O Lover of mankind; and bring me up, I pray, from the depth of transgressions.
 
@@ -244,7 +244,7 @@ Show the days of those who hymn Thee, O compassionate Savior, filled with spirit
 
 O all-immaculate Mother of God, who didst bear the Lord: deliver from perils those who hymn thee with faith, O all-pure one.
 
-*Another [Canon of the Holy Women]. Heirmos:*
+*Another [Canon of the Holy Women]. Irmos:*
 
 Prefiguring the three-day burial, the Prophet Jonah cried out, praying in the whale: Deliver me from corruption, O Jesus, King of powers!
 
@@ -260,7 +260,7 @@ The surging wild billows of torments could not submerge the ships of the women m
 
 Beholding the fulfillment of thy words, magnify exceedingly, O Mother of God, Him Who magnified thee; for all generations now truly call thee blessed.
 
-*Another [Canon of the Venerable Father]. Heirmos:*
+*Another [Canon of the Venerable Father]. Irmos:*
 
 Grant me a radiant robe, Thou Who clothest Thyself with light as with a garment, O plenteous in mercy, Christ our God.
 
@@ -292,7 +292,7 @@ Seeking the highest, being joined with the highest, and having made thy pillar a
 
 What human tongue shall ever suffice to recount in praise the blameless life of Symeon? Yet by the wisdom of God I shall sing: the suffering and the struggles of this valiant man on earth have fulfilled it; for he appeared as a luminary unto all men, shining forth with great patience in angelic rank. For with them singing unceasingly unto Christ, by self-mastery he acquired purity, entreating unceasingly for us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Children brought up together in piety, having disdained the ungodly command, were not afraid of the threatening of fire; but standing in the midst of the flame, they sang: Blessed art Thou, O God of our fathers!
 
@@ -306,7 +306,7 @@ Being before the ages, and unto the age and still the Lord, O Christ, Fountain o
 
 As servants unto the Mother of God for prayer, we offer Thy pure Mother unto Thee, O Christ, to deliver Thy people from every adversity, O Good One, who sing: Blessed art Thou, O God of our fathers!
 
-*Another [Canon of the Holy Women]. Heirmos:*
+*Another [Canon of the Holy Women]. Irmos:*
 
 He Who saved Thy Children of Abraham in the fire and slew the Chaldeans, whom justice righteously snared: All-hymned Lord, God of our fathers, blessed art Thou!
 
@@ -324,7 +324,7 @@ Let us not be slothful, O virgins, the arena is opened, let us stand manly; Chri
 
 Blessed is the fruit of thy blessed womb, Whom the heavenly powers and human assemblies bless, Who delivered us from the ancient curse, O blessed one.
 
-*Another [Canon of the Venerable Father]. Heirmos:*
+*Another [Canon of the Venerable Father]. Irmos:*
 
 The pious Children in Babylon bowed not down unto the golden image, but bedewed in the midst of the fiery furnace, sang a hymn, saying: Blessed art Thou, O God of our fathers and our God, Who art exalted above all!
 
@@ -348,7 +348,7 @@ The senseless command of the ungodly tyrant shook the people, breathing threaten
 
 
 === LEAF p19 === (Fol. 9r)
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Ye hymn-singers, praise Christ God, Who saved the children in the furnace, and changed the thunderous flame into dew, and exalt Him above all unto all ages.
 
@@ -364,7 +364,7 @@ Unto God Who brings forth all things and changes times for the manifold governan
 
 O pure Virgin Mother of God, in the cycles and revolutions of the years, we, the Orthodox assemblies of men, sing unto thee as Mother of God and salvation of all.
 
-*Another [Canon of the Holy Women]. Heirmos:*
+*Another [Canon of the Holy Women]. Irmos:*
 
 The Children of piety in the furnace the offspring of the Mother of God saved; then prefigured, but now in energy, it raises all the inhabited world to sing unto Thee: Praise the works of the Lord, and exalt Him above all unto all ages.
 
@@ -386,7 +386,7 @@ Women ran in thy train, knowing the sweet-smelling myrrh, O all-honored Bride of
 === LEAF p20 === (Fol. 9v)
 truly reigning, singing unto Christ unto the ages.
 
-*Another [Canon of the Venerable Father]. Heirmos:*
+*Another [Canon of the Venerable Father]. Irmos:*
 
 Unto Him Who was glorified on the holy mountain, and in the bush through fire revealed the mystery of the Ever-Virgin unto Moses: praise the Lord, and exalt Him above all unto all ages.
 
@@ -426,7 +426,7 @@ Bless, O Children, equal in number to the Trinity, God the Father, the Creator; 
 
 *(This 9th Ode, as long as it is not a Feast of the Lord, is always chanted, even if it be the Great Doxology, or the Temple of whichever Saint it may be.)*[^16]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 A figure of thy pure childbearing the fiery burning bush showed unburned; and now we pray to extinguish the furnace of perils raging against us, that we may unceasingly magnify thee, O Mother of God.
 

@@ -19,7 +19,7 @@ As thou art higher than all creatures, O Birthgiver of God, pray to thy Son and 
 
 *Katavasia: The youths, brought up together in piety...*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Whom the angels and all the hosts dread as Creator and Lord, hymn, O priests; glorify, O youths; bless, O peoples, and exalt Him supreme unto all ages!
 
 *Troparion:*
@@ -28,7 +28,7 @@ As an animate bridal chamber and divinely-inspired scarlet robe, a mantle dyed s
 *Troparion:*
 Thou hast conceived, O all-pure one, Him Who holds all creation in His fist, as Maker and God, ineffably, incomprehensibly, Who for our sake became man like unto us, and departed not from that which He was.
 
-*Another Canon, Ode 8. Heirmos:*
+*Another Canon, Ode 8. Irmos:*
 Unto God Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew, hymn His works as the Lord, and exalt Him supreme unto all ages!
 
 *Troparion:*
@@ -44,7 +44,7 @@ Mystic guide of things beyond understanding, minister of holy things, and being 
 *Theotokion:*
 My mind now fails, having fallen into the abyss of dishonor, for I am encompassed on all sides by diverse evils; but do thou heal me, O Virgin, clothing me with the light of dispassion.
 
-*Another Canon, Ode 8. Heirmos:*
+*Another Canon, Ode 8. Irmos:*
 The furnace moist with dew prefigured the image of a supernatural wonder; for it burned not the youths whom it received, even as the fire of the Godhead consumed not the Virgin's womb into which It entered. Therefore in song let us sing: Let all creation bless the Lord, and exalt Him supreme unto all ages!
 
 *Troparion:*
@@ -64,7 +64,7 @@ A marvelous, strange wonder did the bush prefigure of old on Mount Sinai, burnin
 
 *Katavasia: The furnace moist with dew prefigured...*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The life-receiving, ever-flowing spring, the light-bearing lamp of grace, the animate temple, the all-pure tabernacle, more spacious than heaven and earth, the Birthgiver of God, do we the faithful magnify.
 
 === LEAF p63 ===
@@ -75,7 +75,7 @@ Pour forth upon me a stream of thy grace, O thou that pourest forth grace, for I
 *Troparion:*
 As the fair bridal chamber of the Bridegroom, as the animate palace of the Master, as the divinely-woven purple, as the most beautiful dwelling-place of Christ, O Sovereign Lady of all, save me who implore thee.
 
-*Another Canon, Ode 9. Heirmos:*
+*Another Canon, Ode 9. Irmos:*
 The Son of the unoriginate Father, God and Lord, incarnate of the Virgin, hath appeared unto us, to enlighten them that are in darkness, to gather the dispersed; therefore the all-hymned Birthgiver of God do we magnify.
 
 *Troparion:*
@@ -87,7 +87,7 @@ Dwelling now in the paradise of delight, and clearly beholding the ineffable glo
 *Theotokion:*
 The Wisdom, and Power, and hypostatic Word of the Father, O pure Mother of God, hast thou borne, Who from thy most pure blood received His temple, and was united unto it in indivisible union.
 
-*Another Canon, Ode 9. Heirmos:*
+*Another Canon, Ode 9. Irmos:*
 A strange and most marvelous mystery do I behold: the cave is heaven; the cherubic throne, the Virgin; the manger, the place wherein the uncontainable Christ God lay down; Whom singing, we magnify.
 
 *Troparion:*
@@ -200,7 +200,7 @@ A rule of faith, an image of meekness, a teacher of abstinence did the truth of 
 
 *At Matins, both canons from the Octoechos, and the canon of the saint on 4; whose acrostic is: "I will praise the great Ambrose." The work of Joseph. Tone 4.*[^50]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having traversed the Red Sea's deep with unwetted feet, ancient Israel of old, by the cross-shaped hands of Moses, conquered the power of Amalek in the wilderness.
 
 *Troparion:*
@@ -222,7 +222,7 @@ By thy most wise and sacred doctrines, driving away the Arian plague like a shep
 *Theotokion:*
 Without seed, by the Father's will, from the divine Spirit of God hast thou conceived the Son, and in the flesh hast thou borne Him, Who is motherless from the Father, and for our sake fatherless from thee.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Not in wisdom, nor in power, nor in riches do we boast, but in Thee, the Father's hypostatic Wisdom, O Christ; for there is none holy save Thee, O Lover of mankind!
 
 *Troparion:*
@@ -250,7 +250,7 @@ unto me; for in thee do I thy servant have hope.
 *Staurotheotokion:*
 The ewe-lamb, beholding the Lamb and Shepherd and Deliverer upon the Cross, cried out weeping, and bitterly lamenting cried aloud: The world indeed rejoices, receiving redemption through Thee, but my womb burns, beholding Thy crucifixion, which Thou endurest through the tender compassion of mercy, O long-suffering Lord! O abyss of mercy and inexhaustible fountain, have compassion and grant remission of transgressions unto them that sing in faith of Thy divine passions!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 For the sake of the love of Thine image, O Bountiful One, Thou didst stand upon Thy Cross, and the nations melted away; for Thou, O Lover of mankind, art my strength and praise!
 
 *Troparion:*
@@ -265,7 +265,7 @@ Fenced about with the power of Christ, O all-blessed one, thou drivest away evil
 *Theotokion:*
 He Who formed all things by His will is willingly fashioned from thy pure blood, saving them that acknowledge thee as the pure Mother of God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, my Lord, art come as a light into the world, a holy light, turning back from gloomy ignorance them that sing of Thee with faith.
 
 *Troparion:*
@@ -280,7 +280,7 @@ Emperors were put to shame before thee, who shinest with the light-beaming of gr
 *Theotokion:*
 He Who wisely made all things by His will, desiring to renew mankind, O Virgin, dwelt within thy womb.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side.
 
 *Troparion:*
@@ -302,7 +302,7 @@ Heal the wounds of my soul, O Virgin, by thy divine overshadowing, and enlighten
 *Kontakion, Tone 3, Podoben: "Of the divine faith" (Бж҃твенныѧ вѣ́ры):*
 Having shone forth with divine doctrines, thou didst darken the Arian delusion, O sacred initiate and shepherd Ambrose; and working wonders by the power of the Spirit, thou didst openly heal diverse passions, O venerable father: entreat Christ God that our souls may be saved.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace, the Abrahamic youths, burning with love of piety rather than with flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
 *Troparion:*
@@ -317,7 +317,7 @@ Having sharpened thy theological mind, thou didst pour forth the stream of sacre
 *Theotokion:*
 Behold, O Virgin, in thy womb thou hast conceived the Word co-unoriginate with the Father, and hast borne Him in the flesh, granting restoration unto all that are fallen of Adam, O all-immaculate one.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Daniel, having stretched forth his hands, shut the lions' gaping mouths in the pit; and the youths, lovers of piety, having girded themselves with virtue, quenched the power of fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*

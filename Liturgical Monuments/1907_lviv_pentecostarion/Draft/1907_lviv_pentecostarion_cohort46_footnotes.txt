@@ -8,7 +8,7 @@
 
 [^1349]: Matins rubric for the chanting of *Having beheld the Resurrection of Christ* and the reading of Psalm 50 (Ps. 51). Physical Leaf p451 (printed p. 446 / fol. 446r).
 
-[^1350]: Rubric for the appointed Canons: the Canon of the Blind Man with its heirmos to 8, and the Canon from the Menaion to 6. Physical Leaf p451 (printed p. 446 / fol. 446r).
+[^1350]: Rubric for the appointed Canons: the Canon of the Blind Man with its irmos to 8, and the Canon from the Menaion to 6. Physical Leaf p451 (printed p. 446 / fol. 446r).
 
 [^1351]: Rubric for the Kontakion and Exapostilarion of the Blind Man after Ode 6 and Ode 9. Physical Leaf p451 (printed p. 446 / fol. 446r).
 
@@ -38,7 +38,7 @@
 
 [^1364]: Title and acrostic rubric for the Three-Ode Canon of Monday of the Blind Man (*Трїпѣ́снецъ*), bearing the Greek acrostic *Δόξα Θεῷ πρέπει* ("Glory is fitting unto God"). Physical Leaf p453 (printed p. 448 / fol. 448r).
 
-[^1365]: Three-Ode Canon, Tone 5, Ode 1: Heirmos (*Пои́мъ Гд᷂ⷭви*), praising the Lord Who wrought wonders in the Red Sea (Ex 15:1). Physical Leaf p453 (printed p. 448 / fol. 448r).
+[^1365]: Three-Ode Canon, Tone 5, Ode 1: Irmos (*Пои́мъ Гд᷂ⷭви*), praising the Lord Who wrought wonders in the Red Sea (Ex 15:1). Physical Leaf p453 (printed p. 448 / fol. 448r).
 
 [^1366]: Three-Ode Canon, Ode 1, first troparion [Acrostic letter Δ / D]: deliverance from the ancient curse through Christ's precious Cross. Physical Leaf p453 (printed p. 448 / fol. 448r).
 
@@ -48,7 +48,7 @@
 
 [^1369]: Three-Ode Canon, Ode 1, Theotokion [Acrostic letter Α / A] (preceded by *Both now*): the Virgin as the East whence dawned the Sun of righteousness, dispelling ignorance. Physical Leaf p453 (printed p. 448 / fol. 448r).
 
-[^1370]: Three-Ode Canon, Tone 5, Ode 8: Heirmos (*Творца̀ тва́ри*), bidding all creatures praise and exalt the Creator Whom Angels revere. Physical Leaf p453 (printed p. 448 / fol. 448r).
+[^1370]: Three-Ode Canon, Tone 5, Ode 8: Irmos (*Творца̀ тва́ри*), bidding all creatures praise and exalt the Creator Whom Angels revere. Physical Leaf p453 (printed p. 448 / fol. 448r).
 
 [^1371]: Three-Ode Canon, Ode 8, first troparion [Acrostic letter Θ / Th]: the cosmic signs at the Crucifixion—the darkening of the sun, shaking of the earth, and splitting of rocks (Mt 27:51). Physical Leaf p453 (printed p. 448 / fol. 448r).
 
@@ -60,7 +60,7 @@
 
 [^1375]: Three-Ode Canon, Ode 8, Theotokion [Acrostic letter Ρ / R] (preceded by *Both now*): entreating the pure Mother of God to deliver her supplicants from eternal condemnation. Physical Leaf p453 (printed p. 448 / fol. 448r).
 
-[^1376]: Three-Ode Canon, Tone 5, Ode 9: Heirmos (*Тѧ̀ бл҃же́ннꙋю въ жена́хъ*), magnifying the Virgin blessed among women (Lk 1:42). Physical Leaf p453 (printed p. 448 / fol. 448r).
+[^1376]: Three-Ode Canon, Tone 5, Ode 9: Irmos (*Тѧ̀ бл҃же́ннꙋю въ жена́хъ*), magnifying the Virgin blessed among women (Lk 1:42). Physical Leaf p453 (printed p. 448 / fol. 448r).
 
 [^1377]: Three-Ode Canon, Ode 9, first troparion [Acrostic letter Ε / E]: Christ stretching out His hands upon the Cross to draw fallen man unto Himself from the deceits of the devil. Physical Leaf p453 (printed p. 448 / fol. 448r).
 
@@ -118,7 +118,7 @@
 
 [^1404]: Doxastikon rubric prescribing the repetition of the Sessional Hymn for *Glory... Both now...*. Physical Leaf p456 (printed p. 451 / fol. 451r).
 
-[^1405]: Rubric for the Canons at Matins: Canon of the Blind Man with its heirmos to 8, and the Canon of the Menaion to 6. Physical Leaf p456 (printed p. 451 / fol. 451r).
+[^1405]: Rubric for the Canons at Matins: Canon of the Blind Man with its irmos to 8, and the Canon of the Menaion to 6. Physical Leaf p456 (printed p. 451 / fol. 451r).
 
 [^1406]: Rubric for the Kontakion and Exapostilarion of the Blind Man. Physical Leaf p456 (printed p. 451 / fol. 451r).
 
@@ -146,7 +146,7 @@
 
 [^1418]: Title and acrostic heading for the Three-Ode Canon of Tuesday of the Blind Man composed by St. Joseph the Hymnographer, bearing the Greek acrostic *ᾨδὴ αὕτη Ἰωσήφ* ("This hymn is of Joseph"). Physical Leaf p458 (printed p. 452 / fol. 452r).
 
-[^1419]: Three-Ode Canon, Tone 5, Ode 2: Heirmos (*Ви́дите ви́дите*), God proclaiming His sovereign divinity and incarnation to save Adam from the serpent's deceit (Deut 32:39). Physical Leaf p458 (printed p. 452 / fol. 452r).
+[^1419]: Three-Ode Canon, Tone 5, Ode 2: Irmos (*Ви́дите ви́дите*), God proclaiming His sovereign divinity and incarnation to save Adam from the serpent's deceit (Deut 32:39). Physical Leaf p458 (printed p. 452 / fol. 452r).
 
 [^1420]: Three-Ode Canon, Ode 2, first troparion [Acrostic letter Ω / O]: Christ lifted up upon the Tree even as Moses lifted up the bronze serpent in the wilderness (Num 21:9; Jn 3:14), neutralizing the venom of the devil. Physical Leaf p458 (printed p. 452 / fol. 452r).
 
@@ -156,7 +156,7 @@
 
 [^1423]: Three-Ode Canon, Ode 2, Theotokion [Acrostic letter Α / A] (preceded by *Both now*): petition to the Lord born of the pure Virgin, crucified, buried, and risen, for the sending down of mercy. Physical Leaf p458 (printed p. 452 / fol. 452r).
 
-[^1424]: Three-Ode Canon, Tone 5, Ode 8: Heirmos (*Творца̀ тва́ри*), calling upon all peoples to praise and exalt the Creator forever. Physical Leaf p458 (printed p. 452 / fol. 452r).
+[^1424]: Three-Ode Canon, Tone 5, Ode 8: Irmos (*Творца̀ тва́ри*), calling upon all peoples to praise and exalt the Creator forever. Physical Leaf p458 (printed p. 452 / fol. 452r).
 
 [^1425]: Three-Ode Canon, Ode 8, first troparion [Acrostic letter Υ / Y]: hymning Christ's three-day Burial and radiant Resurrection with enduring faith. Physical Leaf p458 (printed p. 452 / fol. 452r).
 
@@ -166,7 +166,7 @@
 
 [^1428]: Three-Ode Canon, Ode 8, Theotokion [Acrostic letter Ι / I] (preceded by *Both now*): petitioning the Virgin Mother to intercede before the incarnate Word for mercy upon the humble. Physical Leaf p458 (printed p. 452 / fol. 452r).
 
-[^1429]: Three-Ode Canon, Tone 5, Ode 9: Heirmos (*Велича́емъ Хр᷂ⷭта̀*), magnifying Christ and His most pure Mother who gave Him birth in the flesh to deliver mankind from deceit and corruption. Physical Leaf p458 (printed p. 452 / fol. 452r).
+[^1429]: Three-Ode Canon, Tone 5, Ode 9: Irmos (*Велича́емъ Хр᷂ⷭта̀*), magnifying Christ and His most pure Mother who gave Him birth in the flesh to deliver mankind from deceit and corruption. Physical Leaf p458 (printed p. 452 / fol. 452r).
 
 [^1430]: Three-Ode Canon, Ode 9, first troparion [Acrostic letter Ω / O]: Christ led as a lamb to slaughter and binding demonic malice through His voluntary wounds. Physical Leaf p459 (printed p. 453 / fol. 453r).
 

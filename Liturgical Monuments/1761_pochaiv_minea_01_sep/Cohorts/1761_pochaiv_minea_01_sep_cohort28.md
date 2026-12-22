@@ -40,11 +40,11 @@ The voice of Thy prophet Moses, O God, is fulfilled, which says: Ye shall see yo
 
 *At Compline, after the Trisagion, Kontakion of the Feast. The Midnight Office we sing according to custom with the daily troparia.*
 
-*At Matins: At "God is the Lord," Troparion of the Feast, thrice. After the kathismata, Sessional Hymns of the Feast. Canon of the Feast on 12. Heirmoi twice, the final heirmos being the same, both choirs together. After Ode 3, Sessional Hymn, twice. After Ode 6, Kontakion and Ikos of the Feast. At Ode 9, we do not sing "More honorable," but sing the refrains of the Feast: of the first canon with the heirmos on 8; of the second canon with the heirmos on 6: the heirmoi of both canons of the ninth ode twice. Then at the Katavasia we sing with the refrain...*
+*At Matins: At "God is the Lord," Troparion of the Feast, thrice. After the kathismata, Sessional Hymns of the Feast. Canon of the Feast on 12. Irmoi twice, the final irmos being the same, both choirs together. After Ode 3, Sessional Hymn, twice. After Ode 6, Kontakion and Ikos of the Feast. At Ode 9, we do not sing "More honorable," but sing the refrains of the Feast: of the first canon with the irmos on 8; of the second canon with the irmos on 6: the irmoi of both canons of the ninth ode twice. Then at the Katavasia we sing with the refrain...*
 
 === LEAF p273 ===
 
-...the heirmos: "Thou art a mystical Paradise, O Birthgiver of God"; and thereafter the refrain, and the heirmos: "Through the eating of the tree"; and a prostration. Exapostilarion of the Feast, twice. At the Praises, Stichera on 4: Glory, Both now, of the Feast. Great Doxology. After the Trisagion, Troparion of the Feast. Then the ektenias, and dismissal. At the Hours, Troparion and Kontakion of the Feast.[^1918]
+...the irmos: "Thou art a mystical Paradise, O Birthgiver of God"; and thereafter the refrain, and the irmos: "Through the eating of the tree"; and a prostration. Exapostilarion of the Feast, twice. At the Praises, Stichera on 4: Glory, Both now, of the Feast. Great Doxology. After the Trisagion, Troparion of the Feast. Then the ektenias, and dismissal. At the Hours, Troparion and Kontakion of the Feast.[^1918]
 
 *At the Liturgy: The Beatitudes from the canon, Ode 9 on 8. After the Entrance, Troparion of the Feast. Glory, Both now, Kontakion of the Feast. Prokeimenon, Alleluia, and Communion Verse of the Feast. Epistle and Gospel of the day.*[^1919]
 
@@ -58,7 +58,7 @@ The voice of Thy prophet Moses, O God, is fulfilled, which says: Ye shall see yo
 
 *At Matins: At "God is the Lord," the Resurrection Troparion, twice: Glory, Both now, of the Feast. After the kathismata, the Resurrection Sessional Hymns with their Theotokia. And a reading in the Commentary Gospel for the Sunday after the Exaltation, and the Blameless (Kathisma 17); and the Hypakoe of the Tone; and the appointed Sunday reading. The Graduals (Gradual); and the Prokeimenon of the Tone; and "Let every breath praise the Lord"; and the Resurrection Gospel.*
 
-*"Having beheld the Resurrection of Christ"; Psalm 50; the Resurrection Sticheron; and the rest according to custom. The Resurrection Canon with the heirmos on 4; and of the Birthgiver of God on 2; and of the Feast on 8. Katavasia of the Feast. After Ode 3, the Kontakion and Ikos of the Feast, and the Sessional Hymn, twice; and a reading of the Feast. After Ode 6...*
+*"Having beheld the Resurrection of Christ"; Psalm 50; the Resurrection Sticheron; and the rest according to custom. The Resurrection Canon with the irmos on 4; and of the Birthgiver of God on 2; and of the Feast on 8. Katavasia of the Feast. After Ode 3, the Kontakion and Ikos of the Feast, and the Sessional Hymn, twice; and a reading of the Feast. After Ode 6...*
 
 === LEAF p274 ===
 
@@ -116,7 +116,7 @@ And having shared their character and succeeded to their thrones, as successor t
 
 *The service of the Prophet Jonah and of the Venerable Jonah is sung at Compline.*[^1936]
 
-*Canon, whose acrostic is: "I sing the glory of Thy Prophet, O Christ." Tone 2. Ode 1. Heirmos:*
+*Canon, whose acrostic is: "I sing the glory of Thy Prophet, O Christ." Tone 2. Ode 1. Irmos:*
 The all-conquering power of old laid low the entire host of Pharaoh in the deep; and the Word made flesh has consumed all-malicious sin, the most glorious Lord, for gloriously has He been glorified![^1937]
 
 *Troparion of the Prophet:*
@@ -136,7 +136,7 @@ An intercessor of salvation, knowing God-inspired understanding, thou didst piou
 *Theotokion:*
 From thee, O Mother and Ever-Virgin, shone forth the Sun, Who before the ages was invisible from the Father, but was most gloriously circumscribed by a visible body, and enlightened mankind with the ray of piety.[^1940]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies, for my spirit rejoiced when singing: There is none holy as our God, and none righteous above Thee, O Lord![^1941]
 
 *Troparion of the Prophet:*
@@ -157,7 +157,7 @@ Thou alone beyond all great ones from the ages wast vouchsafed supernatural thin
 
 === LEAF p278 ===
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou camest from the Virgin, not an intercessor nor an angel, but Thyself incarnate, O Lord, and hast saved me, the whole man: therefore I cry unto Thee: Glory to Thy power, O Lord![^1945]
 
 *Troparion of the Prophet:*
@@ -176,7 +176,7 @@ Thou didst adorn the twofold dignity of the priesthood, O blessed Jonah; and unt
 *Theotokion:*
 Healing the ancient transgression of Eve, the most divine One took up His abode within thee, the all-immaculate and all-holy, remaking me, the whole fallen man.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Enlightenment of those lying in darkness, salvation of the despairing, O Christ my Savior, unto Thee I rise early, O King of peace: enlighten me with Thy radiance, for other than Thee I know no God.[^1949]
 
 *Troparion of the Prophet:*
@@ -199,7 +199,7 @@ Strengthened by divine power, O blessed one, thou didst firmly reject worldly lo
 
 ...Thou alone, O blessed one, ineffably givest birth unto the hypostasis visible unto us in two essences, the Word of God, Who took flesh for the sake of ineffable mercy: pray unto Him to preserve those who praise thee.[^1953]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy compassion: Lead me up from corruption, O God![^1954]
 
 *Troparion of the Prophet:*
@@ -221,7 +221,7 @@ Without knowing wedlock, O all-pure Virgin, thou didst give birth, and remainest
 *Sessional Hymn, Tone 4, Podoben: "Speedily anticipate" (Ско́рѡ предварѝ):*
 Having become a prophet of the coming of Christ, thou didst plainly foretell His three-day rising, O blessed one, spending three days unharmed in the belly of the whale, crying aloud: Now let my life ascend from corruption unto Thee, Who art well pleased to deliver the earthly from corruption![^1958]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The God-opposing decree of the lawless tyrant raised a high flame; but Christ spread spiritual dew upon the pious children, He Who is blessed and supremely glorified![^1959]
 
 *Troparion of the Prophet:*
@@ -244,7 +244,7 @@ Thou didst love the choral standings of the sanctuary, and in the choirs of the 
 *Theotokion:*
 A Virgin cloud, O Christ, gave birth unto Thee, the Sun of righteousness, while remaining a Virgin, Who didst partake of the thickness of the flesh and becamest man: whom we hymn as most glorious![^1963]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Unto God, Who descended into the fiery furnace unto the Hebrew children, and turned the flame into dew: Hymn the Lord, all ye works, and supremely exalt Him unto all ages![^1964]
 
 *Troparion of the Prophet:*
@@ -263,7 +263,7 @@ Forsaking worldly beauty, thou camest willingly unto Christ, O blessed one: desi
 *Theotokion:*
 With most sacred voices the most sacred prophets of God clearly proclaimed thee, O pure one, as the future Mother of Him Who rules over all, O all-immaculate one: Whom we supremely exalt unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The Son of the unoriginate Begetter, God and Lord, incarnate of the Virgin has appeared unto us, to enlighten those in darkness, and to gather the dispersed: therefore we magnify the all-hymned Birthgiver of God![^1966]
 
 *Troparion of the Prophet:*

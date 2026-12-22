@@ -2,7 +2,7 @@
 *Katavasia:*  
 *Looses the burning bonds...*[^1997]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 God it is impossible for men to see, upon Whom the ranks of Angels dare not gaze; but through thee, O all-pure one, the Word incarnate appeared unto men: Whom magnifying, together with the heavenly hosts, we call thee blessed.[^1998]
 
 *Troparion:*  
@@ -14,7 +14,7 @@ Accepting mortal corruption, Thou hast preserved Thy Body untouched by decay; an
 *Triadikon:*  
 All we men glorify with pure lips God the Father, and the Son co-unoriginate; and we venerate the ineffable and most glorious power of the all-holy Spirit: for one is the all-powerful, indivisible Trinity.[^2001]
 
-*Another Heirmos [of the Feast]:*  
+*Another Irmos [of the Feast]:*  
 *Thee, who beyond mind and word art the Mother of God:*[^2002]
 
 *Troparion:*  
@@ -29,7 +29,7 @@ Beholding Thee, O Christ God, borne upon the clouds, the ranks of the bodiless h
 *Theotokion:*  
 Rejoice, O Theotokos, Mother of Christ God: beholding Him Whom thou didst bear being today taken up from the earth with the Apostles, thou didst magnify Him.[^2006]
 
-*Another Heirmos [of the Holy Fathers]:*  
+*Another Irmos [of the Holy Fathers]:*  
 *God it is impossible for men to see:*[^2007]
 
 *Troparion:*  
@@ -186,7 +186,7 @@ When hades was led captive by Thee, O Life-giver, and the world was enlightened 
 
 === LEAF p517 ===
 *Glory to the Father, and to the Son, and to the Holy Spirit, both now and for ever and unto ages of ages. Amen. The same. Psalm 50.*  
-*Canon of the Feast of the Ascension, Tone 4, with the heirmos on 8; and of the Menaion on 4.*  
+*Canon of the Feast of the Ascension, Tone 4, with the irmos on 8; and of the Menaion on 4.*  
 *Kontakion and Exapostilarion of the Feast.*[^2057]
 
 *At the Aposticha, stichera,*  
@@ -203,7 +203,7 @@ Cry aloud, O David, rejoice with thy harp: for Christ Who is ascended confirms i
 Thou didst ascend in glory upon the Mount of Olives, O Christ God, before Thy Disciples, and sattest at the right hand of the Father, filling all things with Godhead; and Thou didst send them the Holy Spirit, Who enlightens, and confirms, and sanctifies our souls.[^2061]
 
 *On Monday after the Sunday of the Holy Fathers, the Three-Ode Canon [Tripesnets],*  
-*Tone 1. Ode 1. Heirmos:*  
+*Tone 1. Ode 1. Irmos:*  
 Thy victorious right hand hath been glorified in power in God-befitting manner; for that hand, O Immortal One, being all-powerful, shattered the adversaries, making anew for the Israelites a path through the deep.[^2062]
 
 *Troparion:*  
@@ -220,7 +220,7 @@ O Incomprehensible One, Who by Thine all-powerful will makest the clouds Thy cha
 Truly, O pure one, thou hast surpassed the ranks of heavenly Angels, having given flesh unto the Word of the Father: Whom now fervently entreat, that we may be delivered from irrational deeds, O all-immaculate one.[^2066]
 
 === LEAF p518 ===
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Sing and supremely exalt unto all ages Christ God, Who saved the children singing hymns in the furnace, and turned the flaming thunder into dew.[^2067]
 
 *Troparion:*  
@@ -236,7 +236,7 @@ Ye men of Galilee, why stand ye thus in fear looking into the heights? The Bodil
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 O Virgin, who untilled didst put forth the heavenly Ear of Grain, Which by divine power feeds the ends of the earth: satisfy my hungry, humble soul.[^2071]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 The burning bush that was not consumed showed forth a type of thy pure childbearing; and now we pray thee to quench the raging furnace of temptations that comes upon us: that we may unceasingly magnify thee, O Theotokos.[^2072]
 
 *Troparion:*  

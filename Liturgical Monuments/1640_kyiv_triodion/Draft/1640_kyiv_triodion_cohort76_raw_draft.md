@@ -23,13 +23,13 @@ And thus, the ship of narrative guided by me having sailed in, now also having l
 === LEAF p755 ===
 *Psalm 50. We sing: "Lord, have mercy," we do not read the Psalter.*[^2293]
 
-*Canons: To the Saint of the church temple, with the Heirmos, to 6; and to the Most Pure Theotokos of the Akathist, to 8.*[^2294]
+*Canons: To the Saint of the church temple, with the Irmos, to 6; and to the Most Pure Theotokos of the Akathist, to 8.*[^2294]
 
-*If it be a Temple of the Theotokos: we sing to the Saint whose day it is, that is, of the Menaion, to 4; and to the Feast of the Theotokos, with the Heirmos, to 10; the Heirmos twice, the Troparia to 8.*[^2295]
+*If it be a Temple of the Theotokos: we sing to the Saint whose day it is, that is, of the Menaion, to 4; and to the Feast of the Theotokos, with the Irmos, to 10; the Irmos twice, the Troparia to 8.*[^2295]
 
 *Canon, The Composition of Kyr Joseph. Whose Acrostic is:* ***To the receptacle of joy, it is fitting for thee alone to rejoice.***[^2296] *Ode 1. Tone 4.*
 
-*Heirmos: I shall open my mouth, and it shall be filled with the Spirit, and I shall utter a word unto the Queen Mother, and I shall be seen radiantly celebrating, and rejoicing I shall sing Her wonders.*[^2297]
+*Irmos: I shall open my mouth, and it shall be filled with the Spirit, and I shall utter a word unto the Queen Mother, and I shall be seen radiantly celebrating, and rejoicing I shall sing Her wonders.*[^2297]
 
 *Troparion:* Beholding Thee, the animate Book, sealed by the Spirit, the great Archangel cried aloud unto Thee: Rejoice, O receptacle of joy, through whom the curse of the first mother was destroyed![^2298]
 
@@ -41,7 +41,7 @@ And thus, the ship of narrative guided by me having sailed in, now also having l
 
 *Katavasia:* *I shall open my mouth, and it shall be filled with the Spirit, and I shall utter a word unto the Queen Mother, and I shall be seen radiantly celebrating, and rejoicing I shall sing Her wonders.*
 
-*Ode 3. Heirmos: O Theotokos, living and inexhaustible fountain, spiritually establish Thine assembled hymnographers...*[^2299]
+*Ode 3. Irmos: O Theotokos, living and inexhaustible fountain, spiritually establish Thine assembled hymnographers...*[^2299]
 
 *Troparion:* Having sprouted the divine Ear of corn, as a field untilled...
 
@@ -84,7 +84,7 @@ And thus, the ship of narrative guided by me having sailed in, now also having l
 
 *Glory... Kontakion. Both now... Sessional Hymn. And again a reading, if it be early.*[^2313]
 
-*Ode 4. Heirmos: Seated in glory...*[^2314]
+*Ode 4. Irmos: Seated in glory...*[^2314]
 
 === LEAF p759 ===
 *Troparion:* ... In voices of song, O Virgin, we cry unto Thee, O all-hymned Lady: Rejoice, fertile Mountain, curdled by the Spirit! Rejoice, lampstand, and jar bearing the Manna, which sweetens the senses of all the pious![^2315]
@@ -99,7 +99,7 @@ And thus, the ship of narrative guided by me having sailed in, now also having l
 
 *Katavasia:* *Seated in glory upon the throne of the Godhead, upon a light cloud, Jesus the most divine came from the Most Pure Virgin, and saved those who cry: Glory to Thy power, O Christ!*
 
-*Ode 5. Heirmos: All things were amazed at Thy divine glory: for Thou, O unwedded Virgin, didst hold in Thy womb the God Who is over all, and didst bear the timeless Son, Who grants peace unto all who hymn Thee.*[^2319]
+*Ode 5. Irmos: All things were amazed at Thy divine glory: for Thou, O unwedded Virgin, didst hold in Thy womb the God Who is over all, and didst bear the timeless Son, Who grants peace unto all who hymn Thee.*[^2319]
 
 *Troparion:* Rejoice, O all-immaculate Maiden, who didst bear the Way of life, who didst save the world from the flood of sin! Rejoice, Bride of God, hearing and report fearful! Rejoice, habitation of the Master of creation![^2320]
 
@@ -118,7 +118,7 @@ And thus, the ship of narrative guided by me having sailed in, now also having l
 
 *Here ceases the Canon to the Saint whose Temple it is (see fol. 713)[^2325].*
 
-*Ode 6. Heirmos: Celebrating this divine and august feast of the Mother of God, come, O divinely wise, let us clap our hands, glorifying God Who was born of Her.*[^2326]
+*Ode 6. Irmos: Celebrating this divine and august feast of the Mother of God, come, O divinely wise, let us clap our hands, glorifying God Who was born of Her.*[^2326]
 
 *Troparion:* Undefiled bridal chamber of the Word, cause of the deification of all: rejoice, O all-immaculate Lady, preaching of the Prophets! Rejoice, ornament of the Apostles![^2327]
 

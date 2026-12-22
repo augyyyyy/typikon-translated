@@ -29,7 +29,7 @@ Thou wast shown forth as a champion of the First Council and a wonderworker, O G
 
 *A composition of Theophanes. Tone 2.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 === LEAF p122 ===
 In the deep of old, the overwhelming power laid low the whole host of Pharaoh; and the incarnate Word destroyed all-wicked sin, the most glorious Lord, for gloriously is He glorified![^112]
@@ -46,7 +46,7 @@ Taking thee from the sheepfolds as David, the Creator established thee as a most
 
 All-holy pure Virgin, illuminate and sanctify my thought and my soul, I pray, destroying the clouds of my ignorance, and taking away the darkness of sin, that as is meet I may call thee blessed.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies; for my spirit rejoices when singing: There is none holy as our God, and none righteous above Thee, O Lord!
 
@@ -75,7 +75,7 @@ As the all-blameless bride of the Creator, as the unwedded Mother of the Deliver
 
 Beholding the Lamb, Shepherd, and Deliverer upon the Cross, the ewe-lamb exclaimed weeping, and bitterly lamenting cried aloud: The world indeed rejoices, receiving deliverance through Thee, but my womb burns, beholding Thy Crucifixion, which Thou endurest for the sake of the tender compassion of mercy, O long-suffering Lord, abyss of mercy and inexhaustible fountain! Have mercy and grant remission of transgressions unto those who sing with faith of Thy divine passions!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Thou hast come from the Virgin, not an ambassador, nor an angel, but the Lord Himself incarnate, and hast saved me, the whole man; therefore I cry unto Thee: Glory to Thy power, O Lord!
 
@@ -95,7 +95,7 @@ The prophets announced beforehand the unsearchable depth of thy mystery...
 === LEAF p124 ===
 ...incomprehensible depth; for thou alone, O pure one, didst give birth unto the Incomprehensible One, incarnate for the sake of ineffable tender compassion.[^114]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 O Christ my Savior, illumination of them that lie in darkness, salvation of the despairing: rising early unto Thee, O King of peace, enlighten me with Thy radiance; for I know no other God besides Thee!
 
@@ -111,7 +111,7 @@ Having emulated the hospitable disposition of Abraham, thou didst open the entra
 
 A new Infant hast thou borne unto us, O Maiden, born before the ages of the unoriginate Father; entreat Him as thy Son and God, O all-pure one, to have compassion upon those who proclaim thee with a pure soul.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy tender compassion: lead me up from corruption, O God!
 
@@ -138,7 +138,7 @@ Let us now praise the Lord's hierarch Spyridon, sanctified from the womb...
 === LEAF p125 ===
 ...Spyridon, who received the tablets of the grace of divine glory, and who is most glorious in wonders unto all creation; and as a fervent eyewitness of divine radiance; as a champion of the poor, and a guide of souls for them that sin. For he became a divine sacrifice at the throne of Christ, asking divine radiance for all.[^115]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The contrary command of the lawless tyrant raised up a high flame; but Christ spread out spiritual dew unto the pious youths: He Who is blessed and supremely glorified!
 
@@ -154,7 +154,7 @@ In the council of the fathers God glorifies thee; at the trial they preserved th
 
 As a vine, O Virgin, thou hast brought forth by the ineffable Word a cluster of grapes: the only uncultivated One, gushing forth wine that makes all glad, sanctifying all earthly ones, and taking away all drunkenness of cruel things.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The fiery furnace of old in Babylon divided its operation by the command of God, burning the Chaldeans, but dew-sprinkling the faithful who sang: Bless the Lord, all ye works of the Lord!
 
@@ -173,7 +173,7 @@ Of old the dead woman gave voice unto thee as alive when thou questionedst her, 
 
 Heal the passions of my heart by thy mercy, O all-hymned one; calm my mind, and enlighten my soul, and direct me beneficially unto the saving paths, that I may ever hymn thee, O all-hymned one.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 The Son of the unoriginate Begetter, God and Lord, incarnate of the Virgin, hath appeared unto us, to enlighten them that are darkened, and to gather together the scattered; therefore the all-hymned Birthgiver of God do we magnify.
 

@@ -6,7 +6,7 @@
 
 *Katavasia:* We have sinned, we have transgressed, and we have done unjustly before Thee... (Dan. 3:29–30 [LXX]).
 
-*Ode 8. Heirmos:* Him Whom the heavenly hosts glorify, and before Whom the Cherubim and Seraphim tremble: let every breath and creation praise, bless, and supreme-exalt unto all ages! (Dan. 3:57ff).[^234]
+*Ode 8. Irmos:* Him Whom the heavenly hosts glorify, and before Whom the Cherubim and Seraphim tremble: let every breath and creation praise, bless, and supreme-exalt unto all ages! (Dan. 3:57ff).[^234]
 
 *Troparion:* Reflecting upon the meeting of Thy dread Second Coming, O Lord, I tremble at Thy threatening, I am afraid of Thy wrath: from this very hour I cry: "Save me unto the ages!"
 
@@ -34,9 +34,9 @@
 
 *We praise, we bless, we worship the Lord, singing and supreme-exalting Him unto all ages!*
 
-*Heirmos:* Him Whom the heavenly hosts glorify...
+*Irmos:* Him Whom the heavenly hosts glorify...
 
-*Ode 9. Heirmos:* Ineffable is the birthgiving of a seedless conception, a seedless nativity of a Mother that knew not man: for the birthgiving of God renews nature. Therefore all generations orthodoxly magnify thee as Mother of our God! (Luke 1:48).[^237]
+*Ode 9. Irmos:* Ineffable is the birthgiving of a seedless conception, a seedless nativity of a Mother that knew not man: for the birthgiving of God renews nature. Therefore all generations orthodoxly magnify thee as Mother of our God! (Luke 1:48).[^237]
 
 *Troparion:* The Lord comes to punish sinners, but to save the righteous. Let us weep and wail, and take to heart the perception of that day, wherein having uncovered the hidden and secret things of men, He shall render unto each according to his desert! (Matt. 16:27; Rom. 2:6, 16).
 
@@ -60,7 +60,7 @@
 
 *Both now... Theotokion:* The wonder of thy childbirth amazes me, O All-immaculate One: how dost thou conceive the Incomprehensible One without seed? Tell me, how dost thou remain a virgin, having given birth as a Mother? Having received with faith that which is beyond nature, worship Him Who was born: for whatsoever He wills, He can also accomplish!
 
-*Katavasia. Heirmos:* Ineffable is the birthgiving of a seedless conception...
+*Katavasia. Irmos:* Ineffable is the birthgiving of a seedless conception...
 
 *Exapostilarion of the Resurrection. Then the present one, Tone 2, Podoben: "Let us assemble with the disciples" (Соꙋчени́кѡмъ):*[^240]
 
@@ -142,7 +142,7 @@ Reflecting upon the hour of examination and the dread coming of the Master Who l
 
 *In the evening: Stichera of the Feast, 3; and to the Saint of the day, 3. Glory... to the Saint; Both now... of the Feast. If not: Glory... Both now... of the Feast. At the Aposticha: The Idiomelon of the day, twice. Glory... to the Saint; Both now... of the Feast. If he has none: Glory... Both now... of the Feast. Troparion to the Saint, if he has one; Glory... Both now... of the Feast. Litany, and Dismissal.*
 
-*At Matins, at "God is the Lord": Troparion of the Feast, twice; Glory... to the Saint, if there be one; Both now... of the Feast. After the Kathismata: Sessional hymn of the Feast. Canon of the Feast with the Heirmos on 8, and in the Menaion on 4. But where the Tri-ode occurs, Canon of the Feast with the Heirmos on 6, and in the Menaion on 4, and in the Triodion on 4. After Ode 3: Kontakion of the Feast and Ikos, if the Saint has one; however, that which is written in the Triodion we sing after the Kathismata; Glory... to the Saint; Both now... of the Feast. After Ode 6: Kontakion and Ikos to the Saint; if he has none, then here the Kontakion and Ikos of the Feast. Sessional hymn of the Feast; Glory... to the Saint; Both now... of the Feast; if he has no Stichera, then of the Feast, twice. At the Praises: Stichera of the Feast on 4; Glory... Both now... of the Feast. At the Aposticha: The Idiomelon of the day, twice; Glory... to the Saint; Both now... of the Feast; if he has no Stichera: Glory... Both now... of the Feast. Troparion to the Saint; Glory... Both now... of the Feast; if he has no Stichera, of the Feast only. Litany, and Dismissal; and the First Hour.*
+*At Matins, at "God is the Lord": Troparion of the Feast, twice; Glory... to the Saint, if there be one; Both now... of the Feast. After the Kathismata: Sessional hymn of the Feast. Canon of the Feast with the Irmos on 8, and in the Menaion on 4. But where the Tri-ode occurs, Canon of the Feast with the Irmos on 6, and in the Menaion on 4, and in the Triodion on 4. After Ode 3: Kontakion of the Feast and Ikos, if the Saint has one; however, that which is written in the Triodion we sing after the Kathismata; Glory... to the Saint; Both now... of the Feast. After Ode 6: Kontakion and Ikos to the Saint; if he has none, then here the Kontakion and Ikos of the Feast. Sessional hymn of the Feast; Glory... to the Saint; Both now... of the Feast; if he has no Stichera, then of the Feast, twice. At the Praises: Stichera of the Feast on 4; Glory... Both now... of the Feast. At the Aposticha: The Idiomelon of the day, twice; Glory... to the Saint; Both now... of the Feast; if he has no Stichera: Glory... Both now... of the Feast. Troparion to the Saint; Glory... Both now... of the Feast; if he has no Stichera, of the Feast only. Litany, and Dismissal; and the First Hour.*
 
 === LEAF p88 ===
 
@@ -152,7 +152,7 @@ Reflecting upon the hour of examination and the dread coming of the Master Who l
 
 *In the evening, Kathisma 140 [Ps. 140 / "Lord, I have cried"]. At "Lord, I have cried," Stichera of the Forerunner on 6. Glory... of the Forerunner; Both now... Theotokion in the same Tone. Prokeimenon of the day, and the Old Testament Readings of the Forerunner. At the Aposticha: The Idiomelon of the day, twice. Glory... of the Forerunner, Tone 2: A divine mind... Both now... Theotokion. Troparion of the Forerunner; Glory... Both now... Resurrectional Theotokion. Litany, and Dismissal. And the customary exit into the Narthex, and the final Dismissal.*
 
-*At Matins, at "God is the Lord": Troparion of the Forerunner, twice; Glory... Both now... Theotokion in the same Tone. The customary Psalter reading. After the 1st Kathisma: Sessional hymn in the Triodion, and Reading. After the 2nd Kathisma: Sessional hymns of the Forerunner, both; and reading concerning the Forerunner. Polyeleos, and Sessional hymn of the Forerunner, twice; Glory... Both now... Theotokion; and reading concerning the Forerunner. Sticheron, 1st Antiphon of Tone 4. Prokeimenon, Tone 4: There will I make the horn of David to bud: I have prepared a lamp for Mine Anointed! (Ps. 131:17 [LXX 131:17 / MT 132:17]). Verse: Lord, remember David, and all his meekness! (Ps. 131:1 [LXX 131:1 / MT 132:1]). "Let everything that hath breath..." Gospel according to Luke, Pericope 31 (Luke 7:17–35): At that time, this rumor went forth concerning Jesus... Psalm 50. Sticheron of the Forerunner. And the Biblical Odes in the Psalter we do not recite. Then we sing: Canon of the Mother of God with the Heirmos on 6, and of the Forerunner on 8. Katavasia: "I shall open my mouth..." Where the Tri-ode occurs, we sing: Canon of the Mother of God with the Heirmos on 4, and in the Triodion on 4, and of the Forerunner on 6. After Ode 3: Sessional hymn of the Forerunner, twice; Glory... Both now... Theotokion; and reading concerning the Forerunner. After Ode 6: Kontakion of the Forerunner, and Ikos; and we read in the Prologue. After Ode 9: Sessional hymn [Exapostilarion] of the Forerunner, twice; Glory... Both now... its Theotokion. At the Praises: Stichera of the Forerunner, Prosomoia on 4; Glory... of the Forerunner, Tone 6: The all-honorable head... Both now... Theotokion. At the Aposticha: The Idiomelon of the day, twice; Glory... of the Forerunner, Tone 6: He that formerly upon a platter... Both now... Theotokion. And the rest as usual, and the Dismissal, and the First Hour. At the Hours: Troparion and Kontakion of the Forerunner. Liturgy of Saint John Chrysostom. Thereat, the Beatitudes of the Forerunner, Odes 3 and 6. Prokeimenon, Epistle, Alleluia, Gospel, and Communion Hymn: first of the day, then of the Forerunner.*
+*At Matins, at "God is the Lord": Troparion of the Forerunner, twice; Glory... Both now... Theotokion in the same Tone. The customary Psalter reading. After the 1st Kathisma: Sessional hymn in the Triodion, and Reading. After the 2nd Kathisma: Sessional hymns of the Forerunner, both; and reading concerning the Forerunner. Polyeleos, and Sessional hymn of the Forerunner, twice; Glory... Both now... Theotokion; and reading concerning the Forerunner. Sticheron, 1st Antiphon of Tone 4. Prokeimenon, Tone 4: There will I make the horn of David to bud: I have prepared a lamp for Mine Anointed! (Ps. 131:17 [LXX 131:17 / MT 132:17]). Verse: Lord, remember David, and all his meekness! (Ps. 131:1 [LXX 131:1 / MT 132:1]). "Let everything that hath breath..." Gospel according to Luke, Pericope 31 (Luke 7:17–35): At that time, this rumor went forth concerning Jesus... Psalm 50. Sticheron of the Forerunner. And the Biblical Odes in the Psalter we do not recite. Then we sing: Canon of the Mother of God with the Irmos on 6, and of the Forerunner on 8. Katavasia: "I shall open my mouth..." Where the Tri-ode occurs, we sing: Canon of the Mother of God with the Irmos on 4, and in the Triodion on 4, and of the Forerunner on 6. After Ode 3: Sessional hymn of the Forerunner, twice; Glory... Both now... Theotokion; and reading concerning the Forerunner. After Ode 6: Kontakion of the Forerunner, and Ikos; and we read in the Prologue. After Ode 9: Sessional hymn [Exapostilarion] of the Forerunner, twice; Glory... Both now... its Theotokion. At the Praises: Stichera of the Forerunner, Prosomoia on 4; Glory... of the Forerunner, Tone 6: The all-honorable head... Both now... Theotokion. At the Aposticha: The Idiomelon of the day, twice; Glory... of the Forerunner, Tone 6: He that formerly upon a platter... Both now... Theotokion. And the rest as usual, and the Dismissal, and the First Hour. At the Hours: Troparion and Kontakion of the Forerunner. Liturgy of Saint John Chrysostom. Thereat, the Beatitudes of the Forerunner, Odes 3 and 6. Prokeimenon, Epistle, Alleluia, Gospel, and Communion Hymn: first of the day, then of the Forerunner.*
 
 *If there occurs a Great Saint, or the Saint of the Temple, or a Saint commemorated on these days of Cheesefare Week: whether there be a Vigil or not, the rest follows after Festal Vespers. At Compline we sing the Tri-ode or Canon if it be Wednesday or Friday; and the Idiomelon of the day which is appointed at Matins at the Aposticha, we sing in the Temple of the Saint. At the Praises: Both now... in the Triodion. Before the Feast: in the evening, Sticheron [of the Saint] or of the Temple Saint. For this cause have we set forth these directives, that nothing written in the Triodion may be left aside. Know also: throughout this entire Cheesefare Week at Matins chant two Kathismata from the Psalter; and the third, the regular one in course, we sing at Vespers, which provides relief for the brethren. Even as it is necessary or customary to be brief, so it is throughout all of Cheesefare Week except Wednesday and Friday, concerning which the directive is given in its proper place. And concerning the other directives, (see fol. 24)[^251].*
 
@@ -170,11 +170,11 @@ Thy divine hands, wherewith thou didst bear the Creator incarnate in His Godhead
 
 *And we read the Homily of Saint Basil the Great: "On giving heed to thyself," whose beginning is: "God Who created us gave us the need of speech..." And the Instruction of the same Basil the Great: "On the renunciation of worldly life and on spiritual perfection," whose beginning is: "Come unto Me, all ye that labor..." What remains we read at the Trapeza.*[^252]
 
-*The Canons we sing as is customary: in the Octoechos up to Ode 6, on 6; and in the Menaion to the Saint, on 4. But in whichever Odes the Tri-ode occurs, we leave aside those Odes of the second Canon of the Octoechos altogether; and we sing in the Octoechos the 1st Canon with the Heirmos, on 6; and in the Menaion to the Saint on 4; and in the Triodion on 4.*
+*The Canons we sing as is customary: in the Octoechos up to Ode 6, on 6; and in the Menaion to the Saint, on 4. But in whichever Odes the Tri-ode occurs, we leave aside those Odes of the second Canon of the Octoechos altogether; and we sing in the Octoechos the 1st Canon with the Irmos, on 6; and in the Menaion to the Saint on 4; and in the Triodion on 4.*
 
 *Tri-ode [Canon], the Work of Lord Joseph [the Hymnographer], Tone 2.*[^253]
 
-*Ode 1. Heirmos: A song of victory...*
+*Ode 1. Irmos: A song of victory...*
 
 *Refrain: Glory to Thee, our God, glory to Thee!*
 
@@ -190,7 +190,7 @@ Thy divine hands, wherewith thou didst bear the Creator incarnate in His Godhead
 
 *Theotokion:* Darkened by the night of transgressions, unto thee who didst bear Christ, the Sun of Righteousness, for those in darkness, I now diligently flee: O Sovereign Lady, save me! (Isa. 9:2; Mal. 4:2).
 
-*Another Tri-ode [Canon, by St. Theodore the Studite]. Same Heirmos, and Ode of Tone 1.*
+*Another Tri-ode [Canon, by St. Theodore the Studite]. Same Irmos, and Ode of Tone 1.*
 
 *Troparion:* Behold, the door of repentance is opened beforehand, O lovers of God! Come therefore, let us hasten to enter thereby, before Christ shuts it against us as unworthy! (Matt. 25:10–12).
 
@@ -200,8 +200,8 @@ Thy divine hands, wherewith thou didst bear the Creator incarnate in His Godhead
 
 *Both now... Theotokion:* The laws of nature were overcome in thee, O all-pure Virgin: for having given birth without a man unto God, thou remainest pure, uncorrupted even as before thy childbirth!
 
-*And again, the Heirmos:* Let us all sing a song of victory unto God, Who hath wrought marvelous wonders with an high arm, and saved Israel: for He is glorified! (Exod. 15:1ff).
+*And again, the Irmos:* Let us all sing a song of victory unto God, Who hath wrought marvelous wonders with an high arm, and saved Israel: for He is glorified! (Exod. 15:1ff).
 
 *After Ode 3: Sessional hymn; Glory... Both now... Theotokion. After Ode 6: Kontakion to the Saint, and Ikos.*
 
-*Ode 8. Heirmos: Him at Whom the Angels are amazed...*
+*Ode 8. Irmos: Him at Whom the Angels are amazed...*

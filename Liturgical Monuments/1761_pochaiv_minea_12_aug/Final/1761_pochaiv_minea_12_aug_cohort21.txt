@@ -5,7 +5,7 @@
 *Troparion:*
 Judgment overtook the insolent hands of the rash one, bringing severing upon them:[^595] God preserving the honor of the ensouled ark by the glory of the Godhead, wherein the Word became flesh.
 
-*Another Canon. Ode 3. Heirmos:*[^596]
+*Another Canon. Ode 3. Irmos:*[^596]
 O Lord, Maker of the celestial vault and Builder of the Church: do Thou establish me in Thy love, Thou summit of desires, confirmation of the faithful, O only Lover of mankind.
 
 *Troparion:*
@@ -33,7 +33,7 @@ Having conceived God without seed, and having given birth in the flesh without c
 *(Fol. 99v)*
 ...worthily hast thou truly appeared as a cloud pouring forth the waters of our life, O all-immaculate Mother of God. Pray Thy Son and God to grant remission of sins unto those who celebrate thy holy dormition with love.
 
-*Ode 4. Heirmos:*[^597]
+*Ode 4. Irmos:*[^597]
 The sayings and riddles of the prophets manifested Thy becoming incarnate from the Virgin, O Christ: the radiance of Thy lightning shall go forth for a light of the nations, and the abyss shall shout aloud unto Thee with gladness: Glory to Thy power, O Lover of mankind.
 
 *Troparion:*
@@ -45,7 +45,7 @@ A passing over unto everlasting and better life was thy death, O pure one: trans
 *Troparion:*
 The heavenly gates were lifted up, and the angels sang; and Christ received the vessel of His Mother's virginity: the cherubim lifted thee with gladness, and the seraphim glorify thee, rejoicing.
 
-*Another Canon. Ode 4. Heirmos:*[^598]
+*Another Canon. Ode 4. Irmos:*[^598]
 Thou art my strength, O Lord, Thou art also my power; Thou art my God, Thou art my rejoicing, Who didst not leave the bosom of the Father, and didst visit our poverty. Therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind.
 
 *Troparion:*
@@ -67,7 +67,7 @@ As pure among the generations, the Creator of all and God chose thee, O Ever-Vir
 *(Fol. 100r)*
 ...thy womb an undefiled palace the only King of the ages made, and from thee He appeared unto men.
 
-*Ode 5. Heirmos:*[^600]
+*Ode 5. Irmos:*[^600]
 The divine and ineffable beauty of Thy virtues, O Christ, we shall confess: for from the everlasting glory, having shone forth as the co-everlasting and hypostatic radiance from the virginal womb, becoming incarnate, Thou didst shine forth as the sun upon those who were in darkness and the shadow [of death].
 
 *Troparion:*
@@ -76,7 +76,7 @@ As upon a cloud, O Virgin, the apostolic choir borne unto Zion from the ends [of
 *Troparion:*
 The God-receiving tongues of the theological men, like trumpets, most melodiously cried aloud unto the Mother of God, sounding forth a departing hymn in the Spirit: Rejoice, O incorruptible fountain of God's life-originating and saving incarnation for all.
 
-*Another Canon. Ode 5. Heirmos:*[^601]
+*Another Canon. Ode 5. Irmos:*[^601]
 Why hast Thou cast me off from Thy countenance, O unwaning Light, and an alien darkness has covered me, the wretched one? But turn me back, and unto the light of Thy commandments direct my paths, I pray.
 
 *Troparion:*
@@ -91,7 +91,7 @@ Ye appeared as root-cutters of all malice, O glorious martyrs, and planters of a
 *Theotokion:*
 Before all ages, O Virgin, the hidden great mystery, which was not made known unto previous generations, O all-immaculate one, through thee was revealed: the Father's eternal Word, becoming incarnate and becoming man.
 
-*Ode 6. Heirmos:*[^602]
+*Ode 6. Irmos:*[^602]
 The sea-born inner fire of the whale in the deep was a prefiguration of Thy three-day burial, whereof the Prophet Jonah was shown forth; for saved as he was sent forth, unharmed he cried aloud: I will sacrifice unto Thee with the voice of praise, O Lord.
 
 *Troparion:*
@@ -103,7 +103,7 @@ The King of all and God gives unto thee the things that are beyond nature: for e
 *Troparion:*
 Truly as a radiant lampstand of the immaterial Light, a golden censer of the divine coal, into the Holy of Holies He settled thee: the jar and the rod, the God-inscribed tablet, the holy ark, the table of the Word of Life, O Virgin, even thy childbearing.
 
-*Another Canon. Ode 6. Heirmos:*[^603]
+*Another Canon. Ode 6. Irmos:*[^603]
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation.
 
 *Troparion:*
@@ -124,7 +124,7 @@ The Mother of God, unslumbering in intercessions and an immovable hope in mediat
 *Ikos:*
 Enclose my thoughts, O my Christ, for I dare to hymn the rampart of the world, Thy pure Mother: confirm me upon the pillar of words, and protect me in heavy thoughts, for Thou fulfillest the supplications of those who cry aloud and ask in faith. Do Thou therefore grant me an acceptable tongue and a thought unashamed: for every giving of radiance is sent down from Thee, O Light-Giver, Who didst make Thine abode in the ever-virginal womb.
 
-*Ode 7. Heirmos:*[^605]
+*Ode 7. Irmos:*[^605]
 Opposing itself unto shameless fury and fire, divine longing bedewed the fire, and laughed at the fury, with the divinely inspired rational three-stringed lute of the venerable ones, sounding against musical instruments in the midst of the flame: O supremely praised God of our fathers and our God, blessed art Thou.
 
 === LEAF p205 ===
@@ -140,7 +140,7 @@ With cymbals of pure lips, musically with a radiant heart, with a melodious trum
 *Troparion:*
 Gather together, ye divinely wise people: for the dwelling-place of God's glory is translated from Zion unto the heavenly habitation, where there is the pure voice of those who feast, the voice of ineffable rejoicing, and of those who in gladness cry aloud unto Christ: O supremely praised God of our fathers and our God, blessed art Thou.
 
-*Another Canon. Ode 7. Heirmos:*[^607]
+*Another Canon. Ode 7. Irmos:*[^607]
 At God's condescension the fire was abashed in Babylon of old; therefore the youths in the furnace, dancing with a joyful foot as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers.
 
 *Troparion:*
@@ -155,7 +155,7 @@ Healing unto the sick, deliverance unto the wronged, salvation unto all in peril
 *Theotokion:*
 As a rose of the valley in life did Christ choose thee, O Maiden; in thee He dwelt and passed through in the flesh, making us fragrant with the breaths of divine knowledge, O all-immaculate one, who ever confess thee to be the Mother of God.
 
-*Ode 8. Heirmos:*[^608]
+*Ode 8. Irmos:*[^608]
 The all-powerful angel of God showed forth unto the youths a flame bedewing the venerable, but burning up the ungodly; and He made the Mother of God a life-originating fountain, pouring out corruption upon death, and life unto those who sing: We the redeemed sing unto the only Creator, and exalt Him above all unto all ages.
 
 *Troparion:*
@@ -168,7 +168,7 @@ The whole multitude of theologians followed the divine words, unto the sacred ar
 *Troparion:*
 Lifting up departing hands, O all-immaculate one, hands wherewith thou didst bear God in the flesh, with boldness as a Mother thou didst say unto Him Who was born of thee: Those whom Thou gavest unto me, preserve unto the ages, as they cry aloud unto Thee: We the redeemed sing unto the only Creator, and exalt Him above all unto all ages.
 
-*Another Canon. Ode 8. Heirmos:*[^609]
+*Another Canon. Ode 8. Irmos:*[^609]
 Sevenfold the furnace the Chaldean tormentor furiously kindled for the godly; but beholding them saved by a higher power, he cried aloud unto the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye people, exalt Him above all unto all ages.
 
 *Troparion:*
@@ -183,7 +183,7 @@ Two luminaries ye appeared upon the noetic firmament, sacredly adorning the Chur
 *Theotokion:*
 Holier art thou than the angels, O most holy Virgin, having given birth unto the Holy of Holies, Who for compassion's sake unchangeably became man even as we are, to save those who unceasingly cry aloud unto Him: Ye youths, bless; ye priests, hymn; ye people, exalt Him above all unto all ages.
 
-*Ode 9. Heirmos:*[^610]
+*Ode 9. Irmos:*[^610]
 The laws of nature are overcome in thee, O pure Virgin: for childbearing remains virginal, and death betroths life; after childbearing a virgin, and after death alive, thou savest thine inheritance ever, O Mother of God.
 
 *Troparion:*
@@ -192,7 +192,7 @@ The angelic hosts marveled in Zion, beholding their Master carrying a woman's so
 *(Fol. 102r)*
 ...the apostolic choir escorted thy God-receiving body, beholding with fear, and with a great voice proclaiming: As thou ascendest unto the heavenly habitations unto thy Son, thou savest thine inheritance ever, O Mother of God.
 
-*Another Canon. Ode 9. Heirmos:*[^611]
+*Another Canon. Ode 9. Irmos:*[^611]
 Heaven was amazed at this, and the ends of the earth were astonished, that God appeared in the flesh unto men, and thy womb became more spacious than the heavens. Therefore the hierarchies of angels and men magnify thee as the Mother of God.
 
 *Troparion:*
@@ -229,7 +229,7 @@ The Bride of God, the Virgin Queen, the glory of the elect, the praise of virgin
 *Glory... Both now... Tone 2:*
 Thy most venerable dormition, O most holy pure Virgin, the multitude of angels in heaven and the human race upon earth call blessed, for thou wast the Mother of Christ God, the Creator of all: cease not to pray Him for us, we pray thee, who after God have placed our hope in thee, O all-hymned and unwedded Mother of God.
 
-*At the Liturgy, the Beatitudes of the Feast, Ode 4 of both canons, with the heirmos on 6. Prokeimenon of the Feast, and of the Saints: Unto the saints that are in His earth, the Lord has made marvelous all His desires in them.*[^614] *Verse: I beheld the Lord ever before me.*[^615] *The Epistle to the Ephesians, pericope 233.*[^616] *The Gospel of Luke, pericope 106.*[^617] *Communion Hymn: Rejoice.*
+*At the Liturgy, the Beatitudes of the Feast, Ode 4 of both canons, with the irmos on 6. Prokeimenon of the Feast, and of the Saints: Unto the saints that are in His earth, the Lord has made marvelous all His desires in them.*[^614] *Verse: I beheld the Lord ever before me.*[^615] *The Epistle to the Ephesians, pericope 233.*[^616] *The Gospel of Luke, pericope 106.*[^617] *Communion Hymn: Rejoice.*
 
 *In the same month, on the 19th day: The Holy Martyr Andrew the General, and with him two thousand five hundred and ninety-three.*[^618]
 
@@ -279,4 +279,4 @@ Unto the heavens thy noetic soul, and into paradise thy pure body was translated
 *After the 2nd Kathisma, Sessional Hymn, Tone 4, Podoben: "Speedily anticipate" (Ско́рѡ предварѝ):*
 The earth indeed was blessed by thy burial, and the air was sanctified by thine ascent, O all-hymned Mary. And the angels opened the heavenly gates unto thee, where now standing with thy Son, thou prayest for the world, O unwedded Mother. *Glory... Both now... the same.*
 
-*Canon of the Feast, with the heirmos on 8. The work of John of Damascus. Tone 4.*
+*Canon of the Feast, with the irmos on 8. The work of John of Damascus. Tone 4.*

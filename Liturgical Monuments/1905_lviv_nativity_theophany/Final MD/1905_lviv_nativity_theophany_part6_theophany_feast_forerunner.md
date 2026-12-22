@@ -89,7 +89,7 @@ Come, O faithful, let us behold where Christ was baptized; let us now follow unt
 *From my youth... (see p. 101).[^931]*
 
 > **Priest:** "Let us attend!"
-*And the Prokimenon, Tone 4:*
+*And the Prokeimenon, Tone 4:*
 *The sea saw it and fled; Jordan was driven back.*
 *Verse: What ailed thee, O sea, that thou didst flee, and thou, Jordan, that thou wast driven back?*
 
@@ -104,29 +104,29 @@ Today let all creation rejoice, for Christ has appeared in the Jordan.[^933]
 God the Word appeared in the flesh unto the human race; He stood to be baptized in the Jordan, and the Forerunner said unto Him: How shall I stretch forth my hand and touch the head of Him Who upholds all things—[^934] —though Thou art an Infant from Mary, yet I know Thee to be the pre-eternal God; Thou walkest upon earth Who art hymned by the Seraphim, and I, a servant, have not learned to baptize the Master. Incomprehensible Lord, glory to Thee.[^935]
 
 *Canon.*
-*There are two Canons: the Heirmoi of both canons twice, the Troparia to 12. And afterwards, the first choir chants the Heirmos of the first Canon, and the second choir chants the Heirmos of the second Canon.*
+*There are two Canons: the Irmoi of both canons twice, the Troparia to 12. And afterwards, the first choir chants the Irmos of the first Canon, and the second choir chants the Irmos of the second Canon.*
 
-*Tone 2. Ode 1. Heirmos:*
+*Tone 2. Ode 1. Irmos:*
 The Lord, mighty in battles, has laid bare the bottom of the deep, and leads His own across dry land, having covered the adversaries therein: for He has been glorified.[^936]
 By the streams of the Jordan the Lord, the King of ages, renews fallen Adam, and crushes the heads of the dragons nesting therein: for He has been glorified.[^937]
 Clothed in material flesh with the immaterial fire of the Godhead, the Lord Who was incarnate of the Virgin is enveloped in the Jordan's water: for He has been glorified.[^938]
 Washing away the defilement of men, the Lord, Who enlightens those who are in darkness, is cleansed in the Jordan for their sakes, having willed to be made like unto them, while remaining what He was: for He has been glorified.[^939]
 
-*Second Canon, Tone 2. Heirmos:*
+*Second Canon, Tone 2. Irmos:*
 Israel traverses the surging tempest of the sea, suddenly revealed as dry land; while the Red Sea completely submerged the Egyptian captains, a watery grave, by the mighty strength of the Master's right hand.[^940]
 
 When the light-bearing dawn appeared unto men, coming now from the wilderness unto the streams of the Jordan, O King, Sun [of righteousness], Thou didst bow Thy neck to snatch away the dark prince from his flock, and to cleanse creation from all defilement.[^941]
 
 Co-buried with Thee in the streams, O unoriginate Word, Thou bringest him who was corrupted by deception made new again, receiving this mighty voice ineffably from the Father: This is My beloved Child, and equal unto Me in nature.[^942]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The Lord Who gives strength unto our kings, and exalts the horn of His anointed, is born of the Virgin, and comes unto baptism; unto Him, O faithful, let us cry aloud: There is none holy as our God.[^943]
 
 Rejoice today, O Church of Christ, who aforetime wast barren and grievously childless; for through water and the Spirit sons have been born unto thee, crying aloud in faith: There is none holy as our God.[^944]
 
 With a loud voice the Forerunner cries aloud in the wilderness: Prepare the ways of Christ, and make straight the paths for our God, crying aloud in faith: There is none holy as our God.[^945]
 
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 As many as have been released from the ancient snares of the lions whose teeth are broken, let us rejoice and open wide our mouth, weaving words of sweet singing from words [of praise], whereby He takes delight in the gifts granted unto us.[^946]
 
 He who aforetime planted mortification in creation, having taken on the nature of the malevolent beast, is darkened by [Christ's] bodily coming; having rushed against the Master when the dawn appeared, that he might crush his own hostile head.[^947]
@@ -136,7 +136,7 @@ The tyrant's belly draws unto itself the nature fashioned by God, buried within 
 *Hypakoe, Tone 5:*
 When Thou didst enlighten all things by Thine Epiphany, then the salty sea of unbelief fled, and Jordan flowing downward turned back, raising us up unto heaven; but by the height of Thy divine commandments preserve us, O Christ God, through the prayers of the Theotokos, and have mercy on us.[^949]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, Thy voice which Thou didst speak, the voice of one crying in the wilderness, when Thou didst thunder over many waters, bearing witness unto Thy Son; being filled with the Spirit Who descended, he cried aloud: Thou art Christ, the wisdom and the power of God.[^950]
 
 Who has seen the sun, which is most radiant by nature, being cleansed? the preacher cries aloud. Shall I wash Thee with waters, the Radiance of glory, the Image of the ever-existing Father? And shall I, who am grass, touch the fire of Thy Godhead? For Thou art Christ, the wisdom and the power of God.[^951]
@@ -145,7 +145,7 @@ Moses manifested the divine reverence which he possessed when he drew near unto 
 
 Accomplishing what is of the soul wisely, and honored with reason, I am put to shame by things inanimate; for if I baptize Thee, the mountain smoking with fire will accuse me, as will the sea divided in two, and this Jordan which turned back: for Thou art Christ, the wisdom and the power of God.[^954]
 
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 Cleansed by the fire of mystical contemplation, the prophet, singing the renewal of mankind, utters a voice inspired by the Spirit, declaring the incarnation of the ineffable Word, by Whom the dominions of the mighty have been shattered.[^955]
 
 Sent forth from the Father, O all-radiant Word, Thou comest to drive away the dark and evil surge of night, and to uproot the sins of men; and by Thy baptism, O Good One, to draw forth radiant sons from the streams of the Jordan.[^956]
@@ -154,28 +154,28 @@ Foreseeing the very Word foretold, the preacher cries aloud clearly unto creatio
 
 Bearing in Himself life-giving pasture, God the Word captures the nests of dragons, rushing upon them with many snares and casting them down; He trips up him who wounded the race of all the world, and having destroyed him, delivers creation.[^958]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Jesus, the Prince of life, comes to loose the condemnation of Adam the first-formed; and though as God He needs no cleansing, He cleanses fallen [man] in the Jordan, wherein having slain the enmity, He grants the peace that passes all understanding.[^959]
 
 When countless people came together to be baptized by John, He Himself stood in their midst; and he proclaimed aloud unto those who were present: Who has shown you, O disobedient ones, to avoid the wrath to come? Bring forth fruits worthy for Christ; for He Who stands present now grants peace.[^960]
 
 The Husbandman and Creator, standing in their midst as one of all, searches the hearts; and taking into His hand the winnowing fan, He all-wisely separates the threshing floor of the whole world, burning up the unfruitful, and granting eternal life unto the fruitful.[^961]
 
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 Washed clean by the purification of the Spirit from the dark and defiled poison of the enemy, we have attained unto a new, unerring path, leading unto unapproachable joy, accessible only unto those with whom God has been reconciled.[^962]
 
 Seeing him whom He formed from the dust bound with inescapable cords in the gloom of transgressions, the Creator lifts him up and places him upon both shoulders; for now in the abundant flowing waters He washes away the ancient shame of Adam's wicked disposition.[^963]
 
 With piety let us eagerly run unto the most pure fountains of the saving stream, beholding the Word from an undefiled [Virgin]—[^964] —drawing vessels of divine thirst, sweetly healing the disease of the world.[^965]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The voice of the Word, the lamp of the Light, the morning star of the Sun, the Forerunner, cries aloud in the wilderness unto all peoples: Repent, and purify yourselves beforehand; for behold, Christ is present, delivering the world from corruption.[^966]
 
 Born incorruptibly from God and the Father, Christ is incarnate without defilement from the Virgin; the Forerunner teaches that it is hard to loose the strap—the union of the Word with us—delivering the earthborn from deceit.[^967]
 
 With final fire Christ baptizes those who oppose and do not esteem Him as God; but by the Spirit He renews through water of grace those who acknowledge His Godhead, delivering [them] from transgressions.[^968]
 
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 With a most blessed voice the Father made known the Beloved, Whom He brought forth from the womb; yea, He says: This consubstantial Son, being radiant with light, has shone forth from the human race; [He is] My living Word, and by providence a man.[^969]
 
 From the belly of the deep monster, the prophet strangely tumbled within for three evenings; straightway he came forth, manifesting unto all in the last times the salvation of regeneration from the manslaying dragon.[^970]
@@ -188,7 +188,7 @@ Thou hast appeared today... (see p. 264)[^973]
 *Ikos:*
 Unto Galilee of the Gentiles, unto the country of Zebulun, and unto the land of Naphtali, as the prophet said: a great light, Christ, has shone forth unto those who were darkened; a radiant dawn has appeared, flashing forth from Bethlehem; yea rather, the Lord from Mary, the Sun of righteousness, shines rays upon the whole universe; therefore, all you who are naked from Adam, come, let us clothe ourselves in Him, that we may be warmed; for He covers the naked and enlightens those who are in darkness: Thou hast come and appeared, the unapproachable Light.[^974]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 When the godly youths were committed unto the fiery furnace, a rustling dewy wind preserved them unharmed, as did the descent of the angel of God; therefore, bedewed in the midst of the flame, they sang in thanksgiving: Blessed art Thou, O exceedingly praised Lord and God of our fathers.[^975]
 
 Even as in heaven, the angelic hosts stood in the Jordan with trembling and wonder, beholding so great a condescension of God: how He Who holds the firmament of the waters above stood clothed in flesh in the waters, the God of our fathers.[^976]
@@ -197,7 +197,7 @@ Of old the cloud and the sea prefigured the wonder of divine baptism, wherein th
 
 All we the faithful, in Whom we have received perfection, unceasingly blessing Him with the angels, let us glorify the Father, and the Son, and the Holy Spirit; for behold, the Trinity is consubstantial in hypostases, yet one God; unto Whom we sing: Blessed art Thou, O Lord God, unto ages.[^979]
 
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 He Who with a stream burned the heads of the dragons, and extinguished the high flame of the furnace holding the godly youths, has stilled the uncontrollable gloom born of sin, and washes away all things by the dew of the Spirit.[^980]
 
 Portraying Thee in image, Thou dost render terrible the Assyrian flame turned into dew; therefore, the water now, even as the flame, O Christ, burns the hidden harmful malice that clothes [the enemy], calling [us] back from the slippery path.[^981]
@@ -206,7 +206,7 @@ When the Jordan was divided of old, the people of Israel passed through on dry g
 
 We know of the all-destroying deluge of old, whereby Thou didst mercifully bring all things into corruption, O Thou Who workest most great and marvelous deeds; but now, O Christ, Thou hast drowned sin through Thy tender compassion and for human salvation![^983]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Babylonian furnace showed forth a most glorious mystery, pouring forth dew, because the Jordan was to receive with its streams—[^984] —the immaterial fire, and embrace the Creator being baptized in the flesh; Whom the peoples bless and highly exalt unto all ages.[^985]
 
 Lay aside all fear, the Deliverer said unto the Forerunner, and submit unto Me as good, approach Me, for by nature I have become this; obey My command, and baptize Me Who have descended; Whom the peoples bless and highly exalt unto all ages.[^986]
@@ -215,7 +215,7 @@ When the Baptist heard the Master's words, he stretched forth his palm with trem
 
 A manifestation of the Trinity took place in the Jordan; for the supreme divine Nature Itself, the Father, proclaimed: This One Who is baptized is My beloved Son; and the Spirit came upon His peer; Whom the peoples bless and highly exalt unto all ages.[^988]
 
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 Creation is recognized as set free, and those previously darkened are [now] sons of light; the ruler of darkness alone groans; now let the inheritance of the Gentiles, formerly wretched, fervently bless the Cause.[^989]
 
 The three godlike youths, bedewed in the fire and illuminated with three all-radiant sanctities, clearly showed forth the transcendent Nature in human communion, mercifully burning up all destructive deceit by dew.[^990]
@@ -225,10 +225,10 @@ Let all earthly nature be whitened, now being led up unto heaven from the fall; 
 *At Ode 9 we do not sing "More honorable", but we sing the Refrains of Theophany:*
 Magnify, O my soul, the most pure Virgin Theotokos, more honorable than the heavenly hosts.[^992]
 
-*And the Heirmos:*
+*And the Irmos:*
 Every tongue is at a loss to praise [Thee] worthily, and even an intellect beyond this world is dazed in singing [praise] unto Thee, O Theotokos; yet, being good, accept our faith, for Thou knowest our divine love; for Thou art the protectress of Christians: Thee do we magnify.[^993]
 
-*Then the second choir sings the same refrain and the heirmos; the other six refrains are chanted to each troparion once:*
+*Then the second choir sings the same refrain and the irmos; the other six refrains are chanted to each troparion once:*
 Magnify, O my soul, Him Who seeks baptism from the Forerunner.[^994]
 Magnify, O my soul, Him Who has come to be baptized in the Jordan.[^995]
 
@@ -247,10 +247,10 @@ We the faithful are preserved by grace and by the seal; for as of old the Hebrew
 *Then the first choir sings the Refrain of the Second Canon:*
 Today the Master bows His neck beneath the hand of the Forerunner.[^1003]
 
-*Heirmos:*
+*Irmos:*
 O the marvels beyond comprehension of thy childbearing, all-pure Bride, blessed Mother! Having obtained all-perfect salvation through her, we worthily praise [Thee] as our Benefactor, bringing as a gift a song of thanksgiving.[^1004]
 
-*And the second choir likewise sings the refrain and the heirmos; and the other five refrains, each once:*
+*And the second choir likewise sings the refrain and the irmos; and the other five refrains, each once:*
 *Refrain:* Today John baptizes the Master in the streams of the Jordan.[^1005]
 *Refrain:* Today the Master buries human sin with the waters.[^1006]
 
@@ -261,10 +261,10 @@ We have come to know what was revealed unto Moses by the bush; come, let us beho
 
 Thou anointest human nature, perfecting it, O King without beginning, by communion of the Spirit, having washed it from gloom with pure streams; and having put to shame the exalted power, [Thou grantest us] now to dwell in unending life.[^1011]
 
-*Then both choirs, having come together, sing the first refrain of Theophany, and the heirmos:*
+*Then both choirs, having come together, sing the first refrain of Theophany, and the irmos:*
 Every tongue is at a loss...[^1012]
 
-*Then the refrain of the second canon, and the heirmos:*
+*Then the refrain of the second canon, and the irmos:*
 O the marvels beyond comprehension...[^1013]
 
 *Exapostilarion. Podoben: Thou hast visited us (Посѣти́лъ ны̀):*
@@ -333,7 +333,7 @@ Thou hast appeared today unto the universe, and Thy light, O Lord, has been sign
 *And instead of the Trisagion, we sing:*
 All you who have been baptized into Christ, have put on Christ. Alleluia.[^1045]
 
-*Prokimenon, Tone 4:*
+*Prokeimenon, Tone 4:*
 Blessed is He Who comes in the name of the Lord; God is the Lord, and has appeared unto us.[^1046]
 *Verse:* Give thanks unto the Lord, for He is good, for His mercy endures unto ages.[^1047]
 
@@ -347,7 +347,7 @@ Child Titus, the grace has appeared... (see p. 232)[^1048]
 *Gospel according to Matthew, Pericope 6:*
 At that time, Jesus came... (see p. 233)[^1051] *Instead of "It Is Truly Right", Refrain:*
 Magnify, O my soul, the most honorable of the heavenly hosts, the all-pure Virgin Theotokos.[^1052]
-*Heirmos:*
+*Irmos:*
 Every tongue is at a loss to praise thee worthily, and an intellect, even transcendent, is bewildered to sing of thee, O Theotokos; yet, being good, accept our faith, for thou knowest our divine love; for thou art the protectress of Christians: thee do we magnify.[^1053]
 
 *Communion Hymn:*
@@ -374,7 +374,7 @@ O lamp in the flesh, Forerunner of the Savior, offspring of the barren one, frie
 *Now and ever... of Theophany, the same Tone:*
 God the Word appeared in the flesh... (see p. 270)[^1063]
 
-*Entrance. Prokimenon, Tone 6:*
+*Entrance. Prokeimenon, Tone 6:*
 Our God is in heaven and on earth; all things whatsoever He willed, He has done.[^1064]
 *Verse 1:* When Israel went forth out of Egypt, the house of Jacob from a barbarous people, Judea became His sanctuary, and Israel His dominion.[^1065]
 *Verse 2:* The sea saw and fled; Jordan turned back.[^1066]
@@ -461,64 +461,64 @@ When Thou wast baptized in the Jordan... (see p. 285)[^1077]
 [^933]: Physical Leaf p275 = Printed Page 270. Post-Gospel Troparion after Psalm 50, Tone 2.
 [^934]: Physical Leaf p275 = Printed Page 270. Opening of the Post-Gospel Idiomelon Sticheron, Tone 6; continues on physical leaf p276 = printed page 271.
 [^935]: Physical Leaf p276 = Printed Page 271. Conclusion of the Post-Gospel Idiomelon Sticheron, Tone 6.
-[^936]: Physical Leaf p276 = Printed Page 271. First Canon of Holy Theophany, composed by St. Cosmas the Melodist, Tone 2, Ode 1, Heirmos.
+[^936]: Physical Leaf p276 = Printed Page 271. First Canon of Holy Theophany, composed by St. Cosmas the Melodist, Tone 2, Ode 1, Irmos.
 [^937]: Physical Leaf p276 = Printed Page 271. First Canon of Holy Theophany, Ode 1, first Troparion.
 [^938]: Physical Leaf p276 = Printed Page 271. First Canon of Holy Theophany, Ode 1, second Troparion.
 [^939]: Physical Leaf p276 = Printed Page 271. First Canon of Holy Theophany, Ode 1, third Troparion.
-[^940]: Physical Leaf p276 = Printed Page 271. Second (Iambic) Canon of Holy Theophany, composed by St. John of Damascus, Tone 2, Ode 1, Heirmos.
+[^940]: Physical Leaf p276 = Printed Page 271. Second (Iambic) Canon of Holy Theophany, composed by St. John of Damascus, Tone 2, Ode 1, Irmos.
 [^941]: Physical Leaf p277 = Printed Page 272. Second (Iambic) Canon of Holy Theophany, Ode 1, first Troparion.
 [^942]: Physical Leaf p277 = Printed Page 272. Second (Iambic) Canon of Holy Theophany, Ode 1, second Troparion.
-[^943]: Physical Leaf p277 = Printed Page 272. First Canon of Holy Theophany, Tone 2, Ode 3, Heirmos.
+[^943]: Physical Leaf p277 = Printed Page 272. First Canon of Holy Theophany, Tone 2, Ode 3, Irmos.
 [^944]: Physical Leaf p277 = Printed Page 272. First Canon of Holy Theophany, Ode 3, first Troparion.
 [^945]: Physical Leaf p277 = Printed Page 272. First Canon of Holy Theophany, Ode 3, second Troparion.
-[^946]: Physical Leaf p277 = Printed Page 272. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 3, Heirmos.
+[^946]: Physical Leaf p277 = Printed Page 272. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 3, Irmos.
 [^947]: Physical Leaf p278 = Printed Page 273. Second (Iambic) Canon of Holy Theophany, Ode 3, first Troparion.
 [^948]: Physical Leaf p278 = Printed Page 273. Second (Iambic) Canon of Holy Theophany, Ode 3, second Troparion.
 [^949]: Physical Leaf p278 = Printed Page 273. Hypakoe of Holy Theophany, Tone 5.
-[^950]: Physical Leaf p278 = Printed Page 273. First Canon of Holy Theophany, Tone 2, Ode 4, Heirmos.
+[^950]: Physical Leaf p278 = Printed Page 273. First Canon of Holy Theophany, Tone 2, Ode 4, Irmos.
 [^951]: Physical Leaf p278 = Printed Page 273. First Canon of Holy Theophany, Ode 4, first Troparion.
 [^952]: Physical Leaf p278 = Printed Page 273. First Canon of Holy Theophany, Ode 4, second Troparion; continues on physical leaf p279 = printed page 274.
 [^953]: Physical Leaf p279 = Printed Page 274. Conclusion of the First Canon of Holy Theophany, Ode 4, second Troparion.
 [^954]: Physical Leaf p279 = Printed Page 274. First Canon of Holy Theophany, Ode 4, third Troparion.
-[^955]: Physical Leaf p279 = Printed Page 274. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 4, Heirmos.
+[^955]: Physical Leaf p279 = Printed Page 274. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 4, Irmos.
 [^956]: Physical Leaf p279 = Printed Page 274. Second (Iambic) Canon of Holy Theophany, Ode 4, first Troparion.
 [^957]: Physical Leaf p279 = Printed Page 274. Second (Iambic) Canon of Holy Theophany, Ode 4, second Troparion.
 [^958]: Physical Leaf p279 = Printed Page 274. Second (Iambic) Canon of Holy Theophany, Ode 4, third Troparion.
-[^959]: Physical Leaf p280 = Printed Page 275. First Canon of Holy Theophany, Tone 2, Ode 5, Heirmos.
+[^959]: Physical Leaf p280 = Printed Page 275. First Canon of Holy Theophany, Tone 2, Ode 5, Irmos.
 [^960]: Physical Leaf p280 = Printed Page 275. First Canon of Holy Theophany, Ode 5, first Troparion.
 [^961]: Physical Leaf p280 = Printed Page 275. First Canon of Holy Theophany, Ode 5, second Troparion.
-[^962]: Physical Leaf p280 = Printed Page 275. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 5, Heirmos.
+[^962]: Physical Leaf p280 = Printed Page 275. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 5, Irmos.
 [^963]: Physical Leaf p280 = Printed Page 275. Second (Iambic) Canon of Holy Theophany, Ode 5, first Troparion.
 [^964]: Physical Leaf p280 = Printed Page 275. Second (Iambic) Canon of Holy Theophany, Ode 5, second Troparion; continues on physical leaf p281 = printed page 276.
 [^965]: Physical Leaf p281 = Printed Page 276. Conclusion of the Second (Iambic) Canon of Holy Theophany, Ode 5, second Troparion.
-[^966]: Physical Leaf p281 = Printed Page 276. First Canon of Holy Theophany, Tone 2, Ode 6, Heirmos.
+[^966]: Physical Leaf p281 = Printed Page 276. First Canon of Holy Theophany, Tone 2, Ode 6, Irmos.
 [^967]: Physical Leaf p281 = Printed Page 276. First Canon of Holy Theophany, Ode 6, first Troparion.
 [^968]: Physical Leaf p281 = Printed Page 276. First Canon of Holy Theophany, Ode 6, second Troparion.
-[^969]: Physical Leaf p281 = Printed Page 276. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 6, Heirmos.
+[^969]: Physical Leaf p281 = Printed Page 276. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 6, Irmos.
 [^970]: Physical Leaf p281 = Printed Page 276. Second (Iambic) Canon of Holy Theophany, Ode 6, first Troparion.
 [^971]: Physical Leaf p281 = Printed Page 276. Second (Iambic) Canon of Holy Theophany, Ode 6, second Troparion; continues on physical leaf p282 = printed page 277.
 [^972]: Physical Leaf p282 = Printed Page 277. Conclusion of the Second (Iambic) Canon of Holy Theophany, Ode 6, second Troparion.
 [^973]: Physical Leaf p282 = Printed Page 277. Cross-reference to the Festal Kontakion of Holy Theophany, Tone 4 ('Thou hast appeared today...'), printed p. 264 = physical leaf p269.
 [^974]: Physical Leaf p282 = Printed Page 277. Festal Ikos of Holy Theophany.
-[^975]: Physical Leaf p282 = Printed Page 277. First Canon of Holy Theophany, Tone 2, Ode 7, Heirmos.
+[^975]: Physical Leaf p282 = Printed Page 277. First Canon of Holy Theophany, Tone 2, Ode 7, Irmos.
 [^976]: Physical Leaf p282 = Printed Page 277. First Canon of Holy Theophany, Ode 7, first Troparion.
 [^977]: Physical Leaf p282 = Printed Page 277. First Canon of Holy Theophany, Ode 7, second Troparion; continues on physical leaf p283 = printed page 278.
 [^978]: Physical Leaf p283 = Printed Page 278. Conclusion of the First Canon of Holy Theophany, Ode 7, second Troparion.
 [^979]: Physical Leaf p283 = Printed Page 278. First Canon of Holy Theophany, Ode 7, third Troparion.
-[^980]: Physical Leaf p283 = Printed Page 278. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 7, Heirmos.
+[^980]: Physical Leaf p283 = Printed Page 278. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 7, Irmos.
 [^981]: Physical Leaf p283 = Printed Page 278. Second (Iambic) Canon of Holy Theophany, Ode 7, first Troparion.
 [^982]: Physical Leaf p283 = Printed Page 278. Second (Iambic) Canon of Holy Theophany, Ode 7, second Troparion.
 [^983]: Physical Leaf p283 = Printed Page 278. Second (Iambic) Canon of Holy Theophany, Ode 7, third Troparion.
-[^984]: Physical Leaf p283 = Printed Page 278. First Canon of Holy Theophany, Tone 2, Ode 8, Heirmos; continues on physical leaf p284 = printed page 279.
-[^985]: Physical Leaf p284 = Printed Page 279. Conclusion of the First Canon of Holy Theophany, Ode 8, Heirmos.
+[^984]: Physical Leaf p283 = Printed Page 278. First Canon of Holy Theophany, Tone 2, Ode 8, Irmos; continues on physical leaf p284 = printed page 279.
+[^985]: Physical Leaf p284 = Printed Page 279. Conclusion of the First Canon of Holy Theophany, Ode 8, Irmos.
 [^986]: Physical Leaf p284 = Printed Page 279. First Canon of Holy Theophany, Ode 8, first Troparion.
 [^987]: Physical Leaf p284 = Printed Page 279. First Canon of Holy Theophany, Ode 8, second Troparion.
 [^988]: Physical Leaf p284 = Printed Page 279. First Canon of Holy Theophany, Ode 8, third Troparion.
-[^989]: Physical Leaf p284 = Printed Page 279. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 8, Heirmos.
+[^989]: Physical Leaf p284 = Printed Page 279. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 8, Irmos.
 [^990]: Physical Leaf p284 = Printed Page 279. Second (Iambic) Canon of Holy Theophany, Ode 8, first Troparion.
 [^991]: Physical Leaf p285 = Printed Page 280. Second (Iambic) Canon of Holy Theophany, Ode 8, second Troparion.
 [^992]: Physical Leaf p285 = Printed Page 280. First Festal Refrain of Ode 9 of Holy Theophany.
-[^993]: Physical Leaf p285 = Printed Page 280. First Canon of Holy Theophany, Tone 2, Ode 9, Heirmos.
+[^993]: Physical Leaf p285 = Printed Page 280. First Canon of Holy Theophany, Tone 2, Ode 9, Irmos.
 [^994]: Physical Leaf p285 = Printed Page 280. Second Festal Refrain of Ode 9 of Holy Theophany.
 [^995]: Physical Leaf p285 = Printed Page 280. Third Festal Refrain of Ode 9 of Holy Theophany.
 [^996]: Physical Leaf p285 = Printed Page 280. First Canon of Holy Theophany, Ode 9, first Troparion.
@@ -529,7 +529,7 @@ When Thou wast baptized in the Jordan... (see p. 285)[^1077]
 [^1001]: Physical Leaf p286 = Printed Page 281. Seventh Festal Refrain of Ode 9 of Holy Theophany.
 [^1002]: Physical Leaf p286 = Printed Page 281. First Canon of Holy Theophany, Ode 9, third Troparion.
 [^1003]: Physical Leaf p286 = Printed Page 281. Eighth Festal Refrain of Ode 9 of Holy Theophany (First Refrain of the Second Canon).
-[^1004]: Physical Leaf p286 = Printed Page 281. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 9, Heirmos.
+[^1004]: Physical Leaf p286 = Printed Page 281. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 9, Irmos.
 [^1005]: Physical Leaf p286 = Printed Page 281. Ninth Festal Refrain of Ode 9 of Holy Theophany (Second Refrain of the Second Canon).
 [^1006]: Physical Leaf p286 = Printed Page 281. Tenth Festal Refrain of Ode 9 of Holy Theophany (Third Refrain of the Second Canon).
 [^1007]: Physical Leaf p286 = Printed Page 281. Second (Iambic) Canon of Holy Theophany, Ode 9, first Troparion; continues on physical leaf p287 = printed page 282.
@@ -537,8 +537,8 @@ When Thou wast baptized in the Jordan... (see p. 285)[^1077]
 [^1009]: Physical Leaf p287 = Printed Page 282. Eleventh Festal Refrain of Ode 9 of Holy Theophany (Fourth Refrain of the Second Canon).
 [^1010]: Physical Leaf p287 = Printed Page 282. Twelfth Festal Refrain of Ode 9 of Holy Theophany (Fifth Refrain of the Second Canon).
 [^1011]: Physical Leaf p287 = Printed Page 282. Second (Iambic) Canon of Holy Theophany, Ode 9, second Troparion.
-[^1012]: Physical Leaf p287 = Printed Page 282. Katavasia of Ode 9, First Canon: the first festal refrain and heirmos chanted by both choirs together.
-[^1013]: Physical Leaf p287 = Printed Page 282. Katavasia of Ode 9, Second Canon: the eighth festal refrain and iambic heirmos chanted by both choirs together.
+[^1012]: Physical Leaf p287 = Printed Page 282. Katavasia of Ode 9, First Canon: the first festal refrain and irmos chanted by both choirs together.
+[^1013]: Physical Leaf p287 = Printed Page 282. Katavasia of Ode 9, Second Canon: the eighth festal refrain and iambic irmos chanted by both choirs together.
 [^1014]: Physical Leaf p287 = Printed Page 282. Festal Exapostilarion of Holy Theophany, chanted thrice.
 [^1015]: Physical Leaf p287 = Printed Page 282. First Sticheron at the Praises, Tone 1.
 [^1016]: Physical Leaf p287 = Printed Page 282. Second Sticheron at the Praises, Tone 1.
@@ -571,14 +571,14 @@ When Thou wast baptized in the Jordan... (see p. 285)[^1077]
 [^1043]: Troparion of Theophany, Tone 1 (*Во Іорданѣ крещающуся* / *When Thou wast baptized in the Jordan*). Physical Leaf p291 (printed p. 286).
 [^1044]: Kontakion of Theophany, Tone 4 (*Явился еси днесь вселеннѣй* / *Thou hast appeared today unto the universe*). Physical Leaf p291 (printed p. 286).
 [^1045]: Baptismal Hymn sung instead of the Trisagion (*Вмѣсто же Трисвятаго поемъ*): Galatians 3:27 (*Елицы во Христа креститеся* / *All you who have been baptized into Christ*). Physical Leaf p291 (printed p. 286).
-[^1046]: Prokimenon of the Divine Liturgy of Theophany, Tone 4: Ps. 117:26a, 27a (LXX). Physical Leaf p291 (printed p. 286).
-[^1047]: Prokimenon verse: Ps. 117:1 (LXX). Physical Leaf p291 (printed p. 286).
+[^1046]: Prokeimenon of the Divine Liturgy of Theophany, Tone 4: Ps. 117:26a, 27a (LXX). Physical Leaf p291 (printed p. 286).
+[^1047]: Prokeimenon verse: Ps. 117:1 (LXX). Physical Leaf p291 (printed p. 286).
 [^1048]: Epistle reading incipit: Titus 2:11-14; 3:4-7 (pericope 302). Internal cross-reference indicates printed page 232 (Physical Leaf p237).
 [^1049]: Alleluia verse 1, Tone 4: Ps. 28:1 (LXX). Physical Leaf p291 (printed p. 286).
 [^1050]: Alleluia verse 2: Ps. 28:3 (LXX). Physical Leaf p291 (printed p. 286).
 [^1051]: Gospel reading incipit: Matthew 3:13-17 (pericope 6). Internal cross-reference indicates printed page 233 (Physical Leaf p238).
 [^1052]: Megalynarion (Refrain) sung instead of "It Is Truly Right" (*Вмѣсто Достойно, Припѣвъ*): Refrain of the Ninth Ode of the Second Canon of Theophany. Physical Leaf p292 (printed p. 287).
-[^1053]: Heirmos of Ode 9 (Second Canon of Theophany), Tone 2 iambic (*Недоумѣетъ всякъ языкъ* / *Every tongue is at a loss*). Physical Leaf p292 (printed p. 287).
+[^1053]: Irmos of Ode 9 (Second Canon of Theophany), Tone 2 iambic (*Недоумѣетъ всякъ языкъ* / *Every tongue is at a loss*). Physical Leaf p292 (printed p. 287).
 [^1054]: Communion Hymn (*Причастенъ*) of Theophany: Titus 2:11. Physical Leaf p292 (printed p. 287).
 [^1055]: Troparion sung instead of "Let our mouths be filled" (*Вмѣсто Да исполнятся*) and "Blessed be the name of the Lord" (*Буди имя Господне*). Physical Leaf p292 (printed p. 287).
 [^1056]: Authorized service headpiece marking the opening of Great Vespers for the Synaxis of the Holy Prophet, Forerunner, and Baptist John (January 7). Physical Leaf p292 (printed p. 287).
@@ -589,11 +589,11 @@ When Thou wast baptized in the Jordan... (see p. 285)[^1077]
 [^1061]: Sticheron 3 of the Forerunner, Tone 1. Physical Leaf p293 (printed p. 288).
 [^1062]: Doxasticon at "Lord, I Have Cried", Tone 6 (*Во плоти свѣтильниче* / *O lamp in the flesh*). Physical Leaf p293 (printed p. 288).
 [^1063]: Festal Theotokion at "Now and ever", Tone 6 incipit (*Богъ Слово явися плотію* / *God the Word appeared in the flesh*). Internal cross-reference indicates printed page 270 (Physical Leaf p275).
-[^1064]: Great Prokimenon at Vespers, Tone 6: Ps. 113:11 (LXX). Physical Leaf p293 (printed p. 288).
-[^1065]: Great Prokimenon verse 1: Ps. 113:1-2 (LXX). Physical Leaf p293 (printed p. 288).
-[^1066]: Great Prokimenon verse 2: Ps. 113:3 (LXX). Physical Leaf p293 (printed p. 288).
-[^1067]: Great Prokimenon verse 3: Ps. 113:5 (LXX). Physical Leaf p294 (printed p. 289).
-[^1068]: Final repetition of the Great Prokimenon, Tone 6: Ps. 113:11 (LXX). Physical Leaf p294 (printed p. 289).
+[^1064]: Great Prokeimenon at Vespers, Tone 6: Ps. 113:11 (LXX). Physical Leaf p293 (printed p. 288).
+[^1065]: Great Prokeimenon verse 1: Ps. 113:1-2 (LXX). Physical Leaf p293 (printed p. 288).
+[^1066]: Great Prokeimenon verse 2: Ps. 113:3 (LXX). Physical Leaf p293 (printed p. 288).
+[^1067]: Great Prokeimenon verse 3: Ps. 113:5 (LXX). Physical Leaf p294 (printed p. 289).
+[^1068]: Final repetition of the Great Prokeimenon, Tone 6: Ps. 113:11 (LXX). Physical Leaf p294 (printed p. 289).
 [^1069]: Aposticha, Sticheron 1, Tone 4, Prosomoion *Далъ еси знаменіе* (*Thou hast given a sign*). Physical Leaf p294 (printed p. 289).
 [^1070]: Aposticha verse 1: Ps. 113:3 (LXX). Physical Leaf p294 (printed p. 289).
 [^1071]: Aposticha, Sticheron 2, Tone 4. Physical Leaf p294 (printed p. 289).

@@ -2,7 +2,7 @@
 **[Right Page — Fol. 79r]**
 and stood radiantly adorned, as an all-immaculate bride before the King and God.
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 O Christ, Wisdom and Power of God, Who createst and upholdest all things: establish Thine unswerving, immovable Church; for Thou alone art holy, resting in the saints.[^418]
 
 *Troparion:*  
@@ -11,7 +11,7 @@ Beholding thee as a mortal woman, yet beyond nature also the Mother of God, O al
 *Troparion:*  
 Judgment overtook the hands of the insolent one, inflicting severance; for God preserved the honor unto the animate Ark by the glory of the Godhead, wherein the Word became flesh.[^419]
 
-*Another Heirmos:*  
+*Another Irmos:*  
 O Mother of God, living and bountiful wellspring: establish those who hymn thee, who have gathered as a spiritual choir, in thy divine memory, granting them crowns of glory.[^420]
 
 *Troparion:*  
@@ -23,7 +23,7 @@ The choir of theologians from the ends of the earth, and from on high the multit
 *Ypakoi, Tone 8:*  
 All generations call thee blessed, O Virgin Mother of God; for in thee Christ our God, Whom nothing can contain, was well pleased to be contained.[^421] Blessed are we also, having thee as our protectress; for day and night thou prayest for us, and the scepters of the kingdom are established by thy prayers. Therefore singing we cry aloud unto thee: Rejoice, thou who art full of grace, the Lord is with thee![^422]
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 The sayings and riddles of the prophets manifested Thine incarnation from the Virgin, O Christ: the radiance of Thy brightness shall go forth for the light of the nations, and the abyss shall shout unto Thee with gladness: Glory to Thy power, O Lover of mankind![^423]
 
 *Troparion:*  
@@ -39,7 +39,7 @@ The heavenly gates were lifted up, and the angels sang; and Christ received the 
 **[Left Page — Fol. 79v]**
 the cherubim made way for thee with gladness, and the seraphim glorify thee, rejoicing.
 
-*Another Heirmos:*  
+*Another Irmos:*  
 The Prophet Habakkuk, perceiving the unfathomable divine counsel of Thine incarnation from the Virgin, O Thou Most High, cried aloud: Glory to Thy power, O Lord![^424]
 
 *Troparion:*  
@@ -51,7 +51,7 @@ If her incomprehensible Fruit, by Whom the heavens were made, willingly submitte
 *Troparion:*  
 At thy translation, O Mother of God, the angelic hosts covered thy most spacious and God-receiving body with sacred wings, with trembling and joy.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 We will tell of the divine and ineffable beauty of Thy virtues, O Christ: for shining forth from ever-existing glory as the co-eternal and hypostatic Radiance, having become incarnate from the virginal womb, Thou hast shone forth as a sun unto those in darkness and the shadow of death.[^425]
 
 *Troparion:*  
@@ -60,7 +60,7 @@ Borne as upon a cloud, O Virgin, the apostolic choir was gathered from the ends 
 *Troparion:*  
 With harmonious voices, the God-pleasing tongues of the divinely eloquent men cried aloud as trumpets unto the Mother of God, proclaiming by the Spirit the departing song: Rejoice, incorruptible wellspring of God's life-giving and saving incarnation for all!
 
-*Another Heirmos:*  
+*Another Irmos:*  
 All creation was amazed at thy venerable falling asleep: for thou, O unwedded Virgin, didst pass from earth unto the eternal mansions and unto endless life, bestowing salvation upon all who hymn thee.[^427]
 
 *Troparion:*  
@@ -69,7 +69,7 @@ Let the trumpets of the theologians sound today; and let the eloquent human tong
 *Troparion:*  
 It was fitting for the chosen vessel to be wholly astounded by singing thy funeral hymn, O Virgin, wholly consecrated unto God, acceptable unto all, and truly shown to be such, O all-hymned Mother of God.[^428]
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 The deep-sea inner fire of the sea-monster was a prefiguration of Thy three-day burial, whereof the Prophet Jonah
 
 === LEAF p163 ===
@@ -82,7 +82,7 @@ God, the King of all, grants unto thee things that are beyond nature: for even a
 *Troparion:*  
 Truly, as a radiant lampstand of immaterial Light, a golden censer of the divine Ember, He settled thee into the Holy of Holies: the urn and the rod, the God-inscribed tablet, the holy ark, the table of the Word of life, O Virgin, even Thine Offspring.[^430]
 
-*Another Heirmos:*  
+*Another Irmos:*  
 Celebrating this divine and all-honorable feast of the Mother of God, come, O ye divinely wise, let us clap our hands and glorify God Who was born of her.[^431]
 
 *Troparion:*  
@@ -97,7 +97,7 @@ The tomb and mortification could not hold the Mother of God, who is unsleeping i
 *Ikos:*  
 Encompass my thoughts, O my Christ, for I dare to hymn the wall of the world, Thy pure Mother: strengthen me upon the pillar of words, and defend me in difficult thoughts; for Thou fulfillest the supplications of those who cry aloud and ask in faith. Do Thou therefore grant me a fitting tongue and an unashamed mind: for every gift of illumination is sent down from Thee, O Giver of light, Who didst dwell in her ever-virginal womb.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 Divine longing, contending against shameless fury and fire, bedewed the fire and laughed to scorn the fury, sounding in response with the divinely inspired rational three-stringed harp of the holy youths against the musical instruments in the midst of the flame: Supremely praised and blessed art Thou, O God of our fathers and our God![^433]
 
 *Troparion:*  
@@ -114,7 +114,7 @@ With cymbals of pure lips, and musically with a radiant heart, with the sweet-so
 *Troparion:*  
 O ye divinely wise people, gather together: for the habitation of God's glory is translated from Sion unto the heavenly dwelling, where the voice of those keeping festival is pure, the voice of ineffable rejoicing, and of those who cry aloud in gladness unto Christ: Supremely praised and blessed art Thou, O God of our fathers and our God![^435]
 
-*Another Heirmos:*  
+*Another Irmos:*  
 The divinely wise served not the creature rather than the Creator, but manfully trampling upon the threat of fire, they rejoiced, singing: Supremely hymned and blessed art Thou, O Lord God of our fathers![^436]
 
 *Troparion:*  
@@ -126,7 +126,7 @@ Let the heavenly mountains sound with the spiritual trumpet, let the hills rejoi
 *Troparion:*  
 The all-sacred translation of Thy divine and incorruptible Mother hath gathered the ranks of the transcendent powers on high, to make merry with those on earth who sing unto Thee: Blessed art Thou, O God!
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The almighty Angel of God showed unto the children a flame that bedewed the pious, but consumed the ungodly; and He made the Mother of God a life-originating spring, pouring out the decay of death and life unto those who sing: We the redeemed praise the only Creator, and supremely exalt Him unto all ages![^438]
 
 *Troparion:*  
@@ -139,7 +139,7 @@ As thou didst lift up thy hands, departing, O all-immaculate one, the hands wher
 **[Right Page — Fol. 81r]**
 supremely exalt Him unto all ages!
 
-*Another Heirmos:*  
+*Another Irmos:*  
 The childbearing of the Mother of God saved the pious children in the furnace, then prefigured, but now brought into act, stirring the whole universe to sing unto Thee: Praise the Lord, all ye works, and supremely exalt Him unto all ages![^439]
 
 *Troparion:*  
@@ -152,10 +152,10 @@ He Who marvelously dwelt within thy pure womb, becoming incarnate, O Mother of G
 O wonders beyond understanding of the Ever-Virgin and Mother of God! For having taken up abode in the tomb, she showed it forth as paradise, standing before which today, rejoicing we sing: Praise the Lord, all ye works, and supremely exalt Him unto all ages!
 
 *At Ode 9, we do not sing the "More honorable"; but we sing the festal refrains: All generations call thee blessed, the only Mother of God. Or: The angels, seeing the falling asleep of the all-pure one, were amazed, how the Virgin ascends from earth unto heaven.*  
-*Then the Heirmos: The bounds of nature are overcome:*  
-*And the second choir sings the same refrain and heirmos.*  
+*Then the Irmos: The bounds of nature are overcome:*  
+*And the second choir sings the same refrain and irmos.*  
 *And for each troparion they sing the same refrain once.*  
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 The bounds of nature are overcome in thee, O pure Virgin: for childbearing remains virginal, and death is betrothed unto life; virgin after childbearing, and alive after death, thou ever savest thine inheritance, O Mother of God.[^440]
 
 *Troparion:*  
@@ -164,10 +164,10 @@ The angelic powers were amazed in Sion, beholding their Master carrying a woman'
 *Troparion:*  
 The apostolic choir wrapped thy God-receiving body, gazing with fear and proclaiming with a loud voice: As thou ascendest unto the heavenly mansions unto thy Son, thou ever savest thine inheritance, O Mother of God!
 
-*Then the first choir sings the refrain of the second canon: Magnify, O my soul, the venerable translation of the Mother of God from earth unto heaven. And the Heirmos: Let every earthborn mortal:*  
-*And the second choir sings the same refrain and heirmos.*  
+*Then the first choir sings the refrain of the second canon: Magnify, O my soul, the venerable translation of the Mother of God from earth unto heaven. And the Irmos: Let every earthborn mortal:*  
+*And the second choir sings the same refrain and irmos.*  
 *And for each troparion they sing the same refrain once.*  
-*Another Heirmos:*
+*Another Irmos:*
 
 === LEAF p166 ===
 **[Left Page — Fol. 81v]**
@@ -182,8 +182,8 @@ Come, ye faithful, let us draw near unto the tomb of the Mother of God, and let 
 *Troparion:*  
 Receive from us the departing song, O Mother of the living God, and overshadow us with thy light-bearing and divine grace: granting victories unto the king,[^443] peace unto Christ-loving people, remission unto those who sing, and salvation unto our souls!
 
-*Then, both choirs having come together, they sing the refrain and heirmos of the first canon: The bounds of nature:*  
-*And the refrain and heirmos of the second canon: Let every earthborn mortal:*  
+*Then, both choirs having come together, they sing the refrain and irmos of the first canon: The bounds of nature:*  
+*And the refrain and irmos of the second canon: Let every earthborn mortal:*  
 *And a prostration. Exapostilarion.*  
 *Tone 3, Podoben: "Thou Who hast adorned heaven with stars" (Не́бо ѕвѣзда́ми):*  
 Ye apostles, having gathered here from the ends of the earth in the village of Gethsemane, bury my body; and do Thou, my Son and God, receive my spirit! *Thrice.*[^444]
@@ -210,7 +210,7 @@ At thine immortal falling asleep, O Mother of God, Mother of Life, clouds caught
 *Alleluia, Tone 2: Arise, O Lord, into Thy rest.*[^449]  
 *Verse: The Lord hath sworn truth unto David, and will not turn from it.*[^450]  
 *Gospel according to Luke, pericope 54.*[^451]  
-*Instead of "It is truly meet," the heirmos is chanted: The bounds of nature are overcome; and this unto the Apodosis.*  
+*Instead of "It is truly meet," the irmos is chanted: The bounds of nature are overcome; and this unto the Apodosis.*  
 *Communion Verse: I will take the cup of salvation, and call upon the name of the Lord.*[^452]  
 *At the refectory, consolation for the brethren. If this feast falls on a Wednesday or Friday: we dispense only for fish and wine. But if on a Monday: laymen dispense for meat, cheese, and eggs; but monastics only for fish and wine. This feast is celebrated for nine days.*
 
@@ -220,7 +220,7 @@ At thine immortal falling asleep, O Mother of God, Mother of Life, clouds caught
 
 === LEAF p168 ===
 **[Left Page — Fol. 82v]**
-*At Matins, at "God is the Lord," the Resurrectional Troparion, twice; Glory... Both now... of the feast. After the customary Kathismata, Resurrectional Sessional Hymns with their Theotokia. And a reading in the Commentary Gospel or the appointed reading. Then the Polyeleos; and the Troparia: "The Assembly of Angels"; and all the Sessional Hymns of the feast, once each; and a reading of the feast. The Songs of Ascents [Anabathmoi] of the Tone. Prokeimenon, and Gospel of the feast; then, "Having beheld the Resurrection of Christ," Psalm 50, and the veneration of the Gospel, according to custom. Thereafter, Glory... Through the intercessions of the Mother of God; Both now... the same. Sticheron of the feast. Resurrectional Canon with the heirmos on 4; and of the Mother of God on 2; and of the feast, both canons on 8. Katavasia: the heirmoi of the feast, of both canons. After Ode 3, Resurrectional Kontakion, and Ypakoi of the feast, once. After Ode 6, Kontakion of the feast, and Ikos; and we read the Prologue. At Ode 9, we do not sing the refrains, but the "More honorable." Resurrectional Exapostilarion; Glory... Both now... of the feast. At the Praises, Resurrectional Stichera, 4; and of the feast, 4, with the refrains of the feast; Glory... of the feast; Both now... "Thou art most blessed." And the Great Doxology. Trisagion. Resurrectional Troparion only. Litanies, and Dismissal. Oil is also given from the lamp of the feast. Then the Gospel Sticheron, and the Catechesis, and the customary departure. And the First Hour in the narthex: at the First Hour, the Resurrectional Troparion; Glory... of the feast; Both now... the Theotokion of the Hours. After "Our Father," the Resurrectional Kontakion, and Dismissal. Likewise also at the other Hours: Resurrectional Troparion; Glory... of the feast; Both now... the Theotokion of the Hours. The Kontakion of the feast and the Resurrectional Kontakion we say alternately.*
+*At Matins, at "God is the Lord," the Resurrectional Troparion, twice; Glory... Both now... of the feast. After the customary Kathismata, Resurrectional Sessional Hymns with their Theotokia. And a reading in the Commentary Gospel or the appointed reading. Then the Polyeleos; and the Troparia: "The Assembly of Angels"; and all the Sessional Hymns of the feast, once each; and a reading of the feast. The Songs of Ascents [Anabathmoi] of the Tone. Prokeimenon, and Gospel of the feast; then, "Having beheld the Resurrection of Christ," Psalm 50, and the veneration of the Gospel, according to custom. Thereafter, Glory... Through the intercessions of the Mother of God; Both now... the same. Sticheron of the feast. Resurrectional Canon with the irmos on 4; and of the Mother of God on 2; and of the feast, both canons on 8. Katavasia: the irmoi of the feast, of both canons. After Ode 3, Resurrectional Kontakion, and Ypakoi of the feast, once. After Ode 6, Kontakion of the feast, and Ikos; and we read the Prologue. At Ode 9, we do not sing the refrains, but the "More honorable." Resurrectional Exapostilarion; Glory... Both now... of the feast. At the Praises, Resurrectional Stichera, 4; and of the feast, 4, with the refrains of the feast; Glory... of the feast; Both now... "Thou art most blessed." And the Great Doxology. Trisagion. Resurrectional Troparion only. Litanies, and Dismissal. Oil is also given from the lamp of the feast. Then the Gospel Sticheron, and the Catechesis, and the customary departure. And the First Hour in the narthex: at the First Hour, the Resurrectional Troparion; Glory... of the feast; Both now... the Theotokion of the Hours. After "Our Father," the Resurrectional Kontakion, and Dismissal. Likewise also at the other Hours: Resurrectional Troparion; Glory... of the feast; Both now... the Theotokion of the Hours. The Kontakion of the feast and the Resurrectional Kontakion we say alternately.*
 
 *At the Liturgy, the Resurrectional Beatitudes of the Tone on 6; and of the feast, Ode 3, on 4. After the Entrance, Resurrectional Troparion, and of the feast; Glory... Resurrectional Kontakion; Both now... of the feast. Prokeimenon, Epistle, Alleluia, Gospel, and Communion Verse of the day, and of the feast.*
 

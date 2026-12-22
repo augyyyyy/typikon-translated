@@ -40,7 +40,7 @@ Why do ye mingle myrrh with tears, O women disciples? The stone is rolled away, 
 *the acrostic of which is: ᾎσμα ᾄδω τῷ Θεῷ, that is:*
 *A song I sing unto God.*
 
-*Tone 2. Ode 7. Heirmos:*
+*Tone 2. Ode 7. Irmos:*
 
 I sing unto Thee, for by hearing, O Lord, I have heard and was afraid, for Thou comest unto me, seeking me who am gone astray; therefore Thy great condescension toward me do I glorify, O Many-merciful One!
 
@@ -58,7 +58,7 @@ Unto the tomb the women came to anoint Thy most pure Body, and they found the An
 
 Thou hast given birth beyond comprehension unto the Holy of holies, O Mother of God, Who grants sanctification, deliverance, and forgiveness of sins unto the faithful through thine intercession, as they glorify His Resurrection!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The three venerable youths, not yielding unto the great tormentor, cast into the furnace, confessed God, singing: Bless the Lord, all ye works of the Lord!
 
@@ -77,7 +77,7 @@ When of old the choir of holy Apostles beheld Thee, risen in glory from the tomb
 
 Thy weeping, O all-pure and holy Lady, was turned into joy, when thou didst behold thy Son and Master, Christ, risen from the dead on the third day in glory, and having enlightened the world!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Thou who ineffably didst give flesh from a virginal womb unto God, the Luminary Who shone forth before the sun and came bodily unto us: O blessed and all-pure Lady, we magnify thee as the Mother of God!
 
@@ -174,7 +174,7 @@ Ardently the women brought myrrh unto the tomb, O Savior; by the brightness of t
 
 *Then: "Having beheld the Resurrection of Christ..." Psalm 50.*
 
-*The Canon of the Myrrh-bearers with the heirmoi to 8, and of the Menaion to 4.*
+*The Canon of the Myrrh-bearers with the irmoi to 8, and of the Menaion to 4.*
 
 *Kontakion and Exapostilarion of the Myrrh-bearers.*
 
@@ -219,7 +219,7 @@ With fear the women came unto the tomb, striving to anoint Thy Body with sweet s
 *the acrostic of which is: Δόξα Θεῷ, ἀμήν, that is:*
 *Glory to God, amen.*
 
-*A composition of Joseph. Tone 2. Ode 5. Heirmos:*
+*A composition of Joseph. Tone 2. Ode 5. Irmos:*
 
 O Christ my Savior, Enlightenment of those lying in darkness, and Salvation of the despairing, unto Thee do I rise early, O King of peace: enlighten me with Thy radiance, for no other God beside Thee do I know!
 
@@ -237,7 +237,7 @@ Beholding of old at the tomb the Angel flashing in strange raiment, the women ma
 
 Thou hast appeared as the Dayspring of the never-setting Sun, O Virgin Mother: Whom beholding risen from the dead as He said, and having enlightened the whole world, thou didst rejoice, singing praise unto Him, O Pure One, as the Lover of mankind!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Not caring for the golden image, the thrice-blessed youths, having beheld the immutable and living Image of God, cried aloud in the midst of the fire: Let all united creation sing praise unto the Lord, and exalt Him above all unto all ages!
 
@@ -256,7 +256,7 @@ Thou didst appear unto the disciples, O Joyful One, having risen from the tomb, 
 
 Gladden our hearts, O all-holy Virgin, Bride of God, who hast beheld the all-holy God the Word arisen, and calling us unto joy: Let all united creation sing praise unto the Lord, and exalt Him above all unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Every tongue is at a loss to praise thee as is due, and an intellect even of the world above is in amazement to sing praise unto thee, O Mother of God; yet being good, accept our faith, for thou knowest our divine love; for thou art the Protectress of Christians, and thee do we magnify!
 

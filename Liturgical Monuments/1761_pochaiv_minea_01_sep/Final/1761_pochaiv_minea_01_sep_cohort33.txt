@@ -3,7 +3,7 @@
 
 *Canon of the Apostle, whose acrostic is: "I sing the Son of Thunder in beauty worthy of Christ."[^2196] The composition of Theophanes. Tone 2.*
 
-*Ode 1. The same Heirmos.*
+*Ode 1. The same Irmos.*
 
 *Troparion:*
 Having received the heavenly adoption as a son, O blessed one, which thou didst proclaim, and having become a converser with the true Word: by thy prayers preserve those who believe in thy honorable preaching and theology.
@@ -19,7 +19,7 @@ The choir of divine maidens most divinely sings of thee in thy beauty among wome
 
 *Another Canon of the Apostle, whose acrostic is: "I offer supplications to the divine initiate of mysteries."[^2197] The composition of Joseph. Tone 6.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having traversed the deep on foot as on dry land, Israel, seeing the pursuer Pharaoh drowned, cried out: Let us sing a song of victory unto God!
 
 *Troparion:*
@@ -37,7 +37,7 @@ O pure one who didst conceive God Who became man for our sake: entreat Him, in t
 *Katavasia:*
 *"I shall open my mouth..."*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The desert blossomed as the lily, O Lord, the barren church of the Gentiles, by Thy coming...
 
 === LEAF p322 ===
@@ -55,7 +55,7 @@ Heal the wounds of my soul, O most pure one, and my humble heart, embittered by 
 *Troparion:*
 As a Mother possessing boldness toward thy Son, O Birthgiver of God, ask help for the afflicted people, and cast down the insolence of the lawless.
 
-*Another [Troparion]. The same Heirmos:*[^2198]
+*Another [Troparion]. The same Irmos:*[^2198]
 Thou didst appear as a trumpet by thy theological tongue, [proclaiming] the mystery beyond understanding, O divinely-blessed John, wherein my heart is established.
 
 *Troparion:*
@@ -67,7 +67,7 @@ Thou didst draw forth the abyss of wisdom, O all-wise one, having reclined with 
 *Theotokion:*
 We honor thee who alone art both virgin and mother, as having become the mediatress of salvation for us, O all-immaculate one, and having delivered the world by thy prayers.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession.
 
 *Troparion:*
@@ -90,7 +90,7 @@ Having reclined upon the breast of Wisdom, and having been taught the knowledge 
 *Glory..., both now... Theotokion:*
 Having fallen into manifold temptations from enemies visible and invisible, and held fast by the tempest of my countless sins: as unto my fervent protection and shelter, and a haven, O pure one, I flee unto thy goodness. Therefore, O most pure one, fervently pray unto Him Who was incarnate of thee without seed, for all thy servants who unceasingly pray unto thee, O most pure Birthgiver of God, entreating Him ever to grant remission of sins unto those who worthily hymn thy glory.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou hast come from the Virgin, not an envoy nor an angel, but Thyself incarnate, O Lord, and hast saved me, the whole man. Therefore I cry unto Thee: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -105,7 +105,7 @@ O thou who hast been enriched with the dominion over every creature, make me, wh
 *Troparion:*
 From thy womb, O unwedded Maiden, Christ the ray of the Sun shone forth, and being crucified He enlightened the universe and destroyed the demonic darkness.
 
-*Another. The same Heirmos:*
+*Another. The same Irmos:*
 
 *Troparion:*
 The Word worthily showed thee forth as a theologian, having most excellently initiated thee into the mysteries of His Godhead, and having taught thee His ineffable dispensation according to man.
@@ -121,7 +121,7 @@ Thou wast honored with the adoption of the most pure Virgin, O blessed virgin di
 *Theotokion:*
 Healing the ancient transgression of Eve, the transcendent God dwelt within thee, the all-immaculate and most pure one, to re-create me, a man, who had fallen in every way.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 "Christ is my power, God and Lord," the venerable Church sings in divine manner, crying out from a pure mind, keeping festival in the Lord.
 
 *Troparion:*
@@ -136,7 +136,7 @@ Having become a temple of the Divine Spirit, by thy mediation, O theologian, sho
 *Theotokion:*
 Let us sing of the divine temple of God: let us all call the holy Virgin blessed, having been divinized through her and delivered from cruel misfortunes.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou hast become a Mediator between God and men, O Christ God; for through Thee, O Master, from the night of ignorance we have access unto Thy Father, the Prince of Light.
 
 *Troparion:*
@@ -151,7 +151,7 @@ With thy living waters, water thy servant who is consumed by the flame of sins a
 *Troparion:*
 Behold, in thy womb, O most pure Birthgiver of God, thou didst hold Christ God beyond word, as Isaiah proclaimed, and beyond nature thou didst give birth unto Him, O Mother of God.
 
-*Another. The same Heirmos:*
+*Another. The same Irmos:*
 
 *Troparion:*
 Thou didst appear as a heavenly mind by grace, O theologian, having become wholly light through drawing near unto the Primal Light, and by thy pure vision being divinized in drawing near unto Him.
@@ -166,7 +166,7 @@ Dwelling with Christ from youth, Thou wast appointed an instrument of grace by H
 *Theotokion:*
 Remembering thy generations, we now call thee blessed: through thee, O all-immaculate one, we have truly received ineffable blessedness and unending life.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 With Thy divine light, O Good One, illumine, I pray, the souls of those who lovingly rise early unto Thee: that they may know Thee, O Word of God, as the true God, calling them forth from the darkness of sin.
 
 *Troparion:*
@@ -181,7 +181,7 @@ I have been wounded by the arrows of the enemy: heal me completely, O wise one, 
 *Theotokion:*
 When thou didst stand with the beloved disciple at the Cross of thy Son, O all-immaculate one, thou didst groan weeping, and didst marvel at His great compassion toward men.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy tender mercy: lead me up from corruption, O God!
 
 *Troparion:*
@@ -199,7 +199,7 @@ Entreat Jesus the Savior, Whom beyond nature thou didst bear in the flesh, O Vir
 === LEAF p326 ===
 ...that thy servants may be delivered from tribulations.
 
-*Another. The same Heirmos:*
+*Another. The same Irmos:*
 
 *Troparion:*
 Jesus, my God and Lord, accepting thy purity and all-perfect holiness, received thee as a brother, O theologian.
@@ -213,7 +213,7 @@ The great and divine splendors of thy theology, O glorious one, enlightened the 
 *Theotokion:*
 He Who stretched out the heaven by His will, stretched thee forth, O pure Mother of God, as another earthly heaven, and shining forth from thee He appeared.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven I cry unto Thee: Lead up my life from corruption, O Most Merciful One!
 
 *Troparion:*
@@ -234,7 +234,7 @@ Who shall tell of thy majestic deeds, O virgin disciple? For thou dost pour fort
 *Ikos:*
 To learn the heights of heaven and to search the depths of the sea is audacious and incomprehensible; for just as it is utterly impossible to number the stars and the sand of the seashore, so likewise is it impossible adequately to recount the things of the theologian: with so many crowns did Christ, Whom he loved, crown him; upon Whose breast he reclined, and at the Mystical Supper ate with Him, as the theologian and friend of Christ.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The god-opposing decree of the lawless tyrant...
 
 
@@ -253,7 +253,7 @@ The furnace prefigured thy childbirth, O all-immaculate one; for neither did it 
 *Troparion:*
 A most pure conception and an incorrupt childbirth thou alone didst show forth, remaining a virgin; for thou didst conceive God Who is above all, O pure one, Who became man for the salvation and deliverance of the faithful.
 
-*Another. The same Heirmos:*
+*Another. The same Irmos:*
 
 *Troparion:*
 Shining with divine radiance, thou didst clearly theologize the Holy Spirit, as proceeding from the unoriginate Father and abiding in the Son unceasingly,[^2199] as consubstantial.
@@ -267,7 +267,7 @@ The power of thy words, the divine utterance, went forth, O all-blessed and wond
 *Theotokion:*
 A most pure conception and an incorrupt childbirth thou alone didst show forth, remaining a virgin; for thou didst conceive God Who is above all, O pure one, Who became man for the salvation and deliverance of the faithful.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 The angel made the furnace shed dew for the holy children, but the command of God, consuming the Chaldeans, persuaded the tyrant to cry out: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -285,7 +285,7 @@ Knowing thee as a star shining brightly unto all, we pray, O disciple of Christ:
 *Theotokion:*
 We bless thee, O all-immaculate one, who didst bear the blessed Lord, Who by divine blessings broke the curse of human nature, and renewed us who had grown old through corruption.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The fiery furnace in Babylon of old divided its actions by the command of God, consuming the Chaldeans, but moistening the faithful with dew, who sang: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -300,7 +300,7 @@ Having given birth to the Ray of the Father's glory, O Birthgiver of God, make c
 *Troparion:*
 The true Sun of righteousness appeared unto us from thee, O Mother of God, Who was incarnate and enlightens all things with the rays of the Godhead: Whom we hymn with songs.
 
-*Another. The same Heirmos:*
+*Another. The same Irmos:*
 
 *Troparion:*
 As a bright lightning traversing the world thou didst appear to the universe, O blessed one: by the brightness of purity, the radiance of virginity, and the dogmas of piety enlightening the world, O beloved of Christ God.
@@ -318,7 +318,7 @@ A luminous pillar and a divine offering of the heavenly temple wast thou, and a 
 *Theotokion:*
 That Thou mightest destroy the first curse and the deathly condemnation of the ancestral mother of old, O Word of God, Thou wast born of the Virgin Mother of God, granting indestructible immortality unto all.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 From the flame Thou didst shed dew for the holy ones, and with water Thou didst burn up the sacrifice of the righteous man; for Thou dost accomplish all things, O Christ, simply by willing them: Thee do we supremely exalt unto all ages.
 
 *Troparion:*
@@ -333,7 +333,7 @@ O God, my God, give ear unto me, and deliver me from the enemies who daily attac
 *Theotokion:*
 Entreat Jesus the Savior, Whom thou didst incarnate of thy pure blood, O woman full of divine grace, to have mercy upon us thy servants, and to take us away from eternal torment.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The Son of the unoriginate Father, God and Lord, having become incarnate of the Virgin, has appeared unto us,[^2200] to enlighten those in darkness, to gather the dispersed; therefore the all-hymned Birthgiver of God do we magnify.
 
 *Troparion:*
@@ -348,7 +348,7 @@ Show goodness, O Sovereign Lady, unto my humble heart, afflicted and submerged b
 *Troparion:*
 Having become dead upon the Cross, by divine power Thou didst put the serpent to death. Therefore I cry unto Thee: have mercy, O Word, and make alive my soul which is deadened by wicked deeds, through the prayers of her who bore Thee.
 
-*Another. The same Heirmos:*
+*Another. The same Irmos:*
 
 *Troparion:*
 Now not in riddles, but face to face, the torrent of delight...
@@ -365,7 +365,7 @@ Thou didst extinguish the godless error of Hellenic wisdom, O wise one, proclaim
 *Theotokion:*
 Thou wast found as the morning dawn in the night of life, flashing with the rays of virginity, having shown forth unto us the Dayspring of the spiritual Sun of righteousness, O all-venerable Mother of God.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 It is not possible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the Word incarnate appeared unto men: Whom magnifying, with the heavenly hosts, we call thee blessed.
 
 *Troparion:*

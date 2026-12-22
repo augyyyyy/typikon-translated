@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **For Pastoral and Liturgical Review by Father Paul**
-> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1716 Kyiv-Pechersk Lavra Theotokarion / Eight-Tone Marian Canons (`0` recurring Psalm *Stichoi*, `6` distinct *Podoben* / *Automelon* models invoked `11` times across Tones 1–8, and `64` attested Canon *Heirmoi* across Tones 1–8).
+> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1716 Kyiv-Pechersk Lavra Theotokarion / Eight-Tone Marian Canons (`0` recurring Psalm *Stichoi*, `6` distinct *Podoben* / *Automelon* models invoked `11` times across Tones 1–8, and `64` attested Canon *Irmoi* across Tones 1–8).
 > Any revision made to a canonical English rendering in `data/liturgical_primitives_registry.json` will automatically propagate across every service in the codex via a single re-compile.
 
 ---
@@ -30,9 +30,9 @@
 
 ---
 
-## 3. Sunday Canon Heirmoi (Attested 8-Tone Cycle: Tones 1–8, Odes 1, 3–9)
+## 3. Sunday Canon Irmoi (Attested 8-Tone Cycle: Tones 1–8, Odes 1, 3–9)
 
-### Tone 1 Canon Heirmoi
+### Tone 1 Canon Irmoi
 
 | Ode | Locus | 1716 Church Slavonic Incipit | 1716 Kyiv-Pechersk Lavra Theotokarion / Eight-Tone Marian Canons Translation |
 | :---: | :---: | :--- | :--- |
@@ -45,7 +45,7 @@
 | Ode 8 | `p14 (f. 4r)` | *Пѣ́снь, и҃ . Їрмо́съ . Чꙋ́да па́че є҆стества̀ показа̀ ѡ҆́бразъ, ѻ҆гнеро́сна* | The furnace moist with dew showed of old the image of a wonder beyond nature, for the fire did not consume the young children, displaying the seedless, divine birth-giving of Christ from the Virgin; therefore, singing, let us sing: Let all creation bless the Lord, and exalt Him above all forever! |
 | Ode 9 | `p15 (f. 4v)` | *Пѣ́снь, ѳ҃ . Їрмо́съ . Неизглаго́ланна Дв҃ы та́йна: Нб҃о оу҆́бѡ сїѧ̀, Прест* | The mystery of the Virgin is ineffable: for she was revealed as heaven, the Cherubic Throne, and the light-bearing bridal chamber of Christ God the Almighty; her do we all piously magnify as the Theotokos. |
 
-### Tone 2 Canon Heirmoi
+### Tone 2 Canon Irmoi
 
 | Ode | Locus | 1716 Church Slavonic Incipit | 1716 Kyiv-Pechersk Lavra Theotokarion / Eight-Tone Marian Canons Translation |
 | :---: | :---: | :--- | :--- |
@@ -58,7 +58,7 @@
 | Ode 8 | `p41 (f. 30v)` | *Пѣ́снь, и҃. Ірмо́съ. Въ пе́щь ѻ҆́гненнꙋю, къ ѻ҆трочѧ́тѡмъ є҆вре́йскымъ соше* | Him Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew, God: sing, all ye works of the Lord, and exalt Him supreme unto all ages. |
 | Ode 9 | `p41 (f. 31r)` | *Пѣ́снь, ѳ҃. Ірмо́съ. Недоꙋмѣ́етъ всѧ́къ ѧ҆зы́къ хвали́ти тѧ̀ досто́йнѡ, и҆з* | Every tongue is at a loss to praise thee worthily, and even an intellect from the world above is in perplexity to hymn thee, O Theotokos: nevertheless, being Good, accept our faith, for thou knowest our divine love; for thou art the protectress of Christians, and thee do we magnify. |
 
-### Tone 3 Canon Heirmoi
+### Tone 3 Canon Irmoi
 
 | Ode | Locus | 1716 Church Slavonic Incipit | 1716 Kyiv-Pechersk Lavra Theotokarion / Eight-Tone Marian Canons Translation |
 | :---: | :---: | :--- | :--- |
@@ -69,9 +69,9 @@
 | Ode 6 | `p67 (f. 57r)` | *Пѣ́снь, ѕ҃. І҆рмо́съ. Бе́здна послѣ́днаѧ грѣхѡ́въ ѡ҆бы́йде мѧ̀, и҆ и҆счеза́* | The uttermost abyss of sins has encompassed me, and my spirit fails: but stretching forth Thy high arm, O Master, save me, O Helmsman, as Thou didst save Peter! |
 | Ode 7 | `p68 (f. 57v)` | *Пѣ́снь, з҃. І҆рмо́съ. Слꙋжи́ти тѣ́лꙋ злато́мꙋ, пе́рскою че́стїю дѣ́ти непо* | To serve the golden image with Persian honor the three children refused to bow down, singing in the midst of the furnace of fire: O God of our fathers, blessed art Thou! |
 | Ode 8 | `p68 (f. 58r)` | *Пѣ́снь, и҃. І҆рмо́съ. Вавѷло́нскаѧ пе́щь ѻ҆́троки неѡпалѝ, нижѐ Бж҃ества̀* | The Babylonian furnace burned not the children, nor did the fire of the Godhead kindle the Spirit: therefore with the children we faithfully cry aloud: Bless the Lord, all ye works of the Lord! |
-| Ode 9 | `p68 (f. 58r)` | *Пѣ́снь, ѳ҃. І҆рмо́съ. Но́вое чꙋ́до и҆ бг҃олѣ́пно, дѣви́ческꙋю бо две́рь зат* | A new and divinely-befitting wonder: for the closed virginal portal the Lord manifestly passes through, naked at His entry, and bearing flesh *Heirmos (continued):* God appeared at His going forth, and the portal remains closed: her unceasingly, as the Mother of God, do we magnify! |
+| Ode 9 | `p68 (f. 58r)` | *Пѣ́снь, ѳ҃. І҆рмо́съ. Но́вое чꙋ́до и҆ бг҃олѣ́пно, дѣви́ческꙋю бо две́рь зат* | A new and divinely-befitting wonder: for the closed virginal portal the Lord manifestly passes through, naked at His entry, and bearing flesh *Irmos (continued):* God appeared at His going forth, and the portal remains closed: her unceasingly, as the Mother of God, do we magnify! |
 
-### Tone 4 Canon Heirmoi
+### Tone 4 Canon Irmoi
 
 | Ode | Locus | 1716 Church Slavonic Incipit | 1716 Kyiv-Pechersk Lavra Theotokarion / Eight-Tone Marian Canons Translation |
 | :---: | :---: | :--- | :--- |
@@ -84,7 +84,7 @@
 | Ode 8 | `p96 (f. 85v)` | *Пѣ́снь, и҆. І҆рмо́съ. И҆зба́вителю всѣ́хъ Всеси́льне, посредѣ̀ пла́мене бл҃* | O Redeemer of all, Almighty One, having descended into the midst of the flame, Thou didst bedew those who acted piously, and didst teach them to sing: Bless the Lord, all ye works of the Lord! |
 | Ode 9 | `p96 (f. 86r)` | *Пѣ́снь, ѳ҃. І҆рмо́съ. Е҆́ѵа ꙋ҆́бѡ недꙋ́гомъ преслꙋша́нїя кля́твꙋ всели́ла є* | Eve through the disease of disobedience brought in the curse, but thou, O Virgin Theotokos, through the blossoming of thy bearing in the womb didst make blessing bud forth unto the world: therefore we all magnify thee. |
 
-### Tone 5 Canon Heirmoi
+### Tone 5 Canon Irmoi
 
 | Ode | Locus | 1716 Church Slavonic Incipit | 1716 Kyiv-Pechersk Lavra Theotokarion / Eight-Tone Marian Canons Translation |
 | :---: | :---: | :--- | :--- |
@@ -97,7 +97,7 @@
 | Ode 8 | `p122 (f. 111v)` | **Пѣ́снь, и҆́. І҆рмо́съ.* И҆з̾ Ѻ҆ц҃а̀ пре́жде вѣ̑къ, Рожде́ннаго Сн҃а и҆ Бг҃* | Him Who was begotten of the Father before the ages, the Son and God, and in the latter times incarnate of the Virgin Mother: ye priests, sing praises; ye people, exalt Him above all unto all ages! |
 | Ode 9 | `p122 (f. 112r)` | **Пѣ́снь, ѳ҃. І҆рмо́съ.* И҆са́їа ликꙋ́й, Дв҃а бо и҆́мѣ во чре́вѣ, и҆ породѝ* | Dance, O Isaiah! For the Virgin held in her womb and brought forth a Son, Emmanuel: both God and Man, the Orient is His name: Whom magnifying, we call thee blessed, O Virgin! |
 
-### Tone 6 Canon Heirmoi
+### Tone 6 Canon Irmoi
 
 | Ode | Locus | 1716 Church Slavonic Incipit | 1716 Kyiv-Pechersk Lavra Theotokarion / Eight-Tone Marian Canons Translation |
 | :---: | :---: | :--- | :--- |
@@ -110,7 +110,7 @@
 | Ode 8 | `p146 (f. 136r)` | *Пѣ́снь, и҆. І҆рмо́съ. И҆з̾ пла́мене ст҃ы́мъ ро́сꙋ и҆сточи́лъ є҆сѝ: и҆ пра́* | Out of the flame Thou didst pour dew for the saints, and the righteous man's sacrifice Thou didst burn up with water:[^100] for Thou, O Christ, doest all things whatsoever Thou wilt: Thee we exalt above all unto the ages! |
 | Ode 9 | `p147 (f. 136v)` | *Пѣ́снь, ѳ҃. І҆рмо́съ. Прїи́мшая ра́дость А҆́гг҃ломъ, и҆ ро́ждшаѧ Созда́телѧ* | Thou who didst receive joy through the Angel, and didst give birth unto thy Creator: O Virgin, save those who magnify thee! |
 
-### Tone 7 Canon Heirmoi
+### Tone 7 Canon Irmoi
 
 | Ode | Locus | 1716 Church Slavonic Incipit | 1716 Kyiv-Pechersk Lavra Theotokarion / Eight-Tone Marian Canons Translation |
 | :---: | :---: | :--- | :--- |
@@ -123,7 +123,7 @@
 | Ode 8 | `p172 (f. 161v)` | *Пѣ́снь, и҃. І҆рмо́съ. Стра́шнагѡ Херꙋві́мѡмъ, и҆ чꙋ́днагѡ Серафі́мѡмъ, и҆ м* | Him Who is fearful unto the Cherubim, and marvelous unto the Seraphim, and Creator of the world: ye priests, servants, and spirits of the righteous, praise the Lord![^186] |
 | Ode 9 | `p172 (f. 162r)` | *Пѣ́снь, ѳ҃. І҆рмо́съ. Вы́шше ѡ҆бы́чаѧ Мт҃рь, и҆ по ѡ҆бы́чаю Дв҃ꙋ, є҆ди́нꙋ в* | A Mother above custom, and a Virgin beyond custom, the only blessed among women: with hymns, ye faithful, let us worthily magnify her.[^187] |
 
-### Tone 8 Canon Heirmoi
+### Tone 8 Canon Irmoi
 
 | Ode | Locus | 1716 Church Slavonic Incipit | 1716 Kyiv-Pechersk Lavra Theotokarion / Eight-Tone Marian Canons Translation |
 | :---: | :---: | :--- | :--- |

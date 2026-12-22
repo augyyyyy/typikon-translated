@@ -9,7 +9,7 @@
 
 *Both now:* As the merciful Mother of God, vouchsafe mercy unto thy servants, O Lady, who with faith cry aloud unto thy Son: Blessed art Thou, O God of our fathers.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *United with unendurable fire, the youths, champions of piety, remained unharmed by the flame and sang the divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all for ever.*
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -21,7 +21,7 @@
 
 *Both now:* Cease not, O Pure One, to pray for those who honor thee in compunction, that they may be delivered from the snares of the devil, crying unto thy Son: Bless the Lord, all ye works of the Lord, sing and exalt Him above all for ever.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *In the shadow and the letter of the Law, we the faithful see a figure: Every male that opens the womb is holy to God. Therefore the firstborn Word of the unoriginate Father, the Son Who is the firstborn of an unwedded Mother, do we magnify.*
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -77,7 +77,7 @@ Incomprehensible and unsearchable, O Lady full of divine grace, is the dread mys
 *Penitential Canon to our Lord Jesus Christ, and to His Holy Martyrs.*
 *(Whose acrostic is: Attend unto my groanings, O Word of God.)*
 *(The work of Joseph.) Tone 3.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Marvelous in glory, doing wonders art Thou, O God, Who didst turn the deep into dry land, and didst drown the chariots, and savedst the people that sing unto Thee as our King and God.*
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
@@ -97,7 +97,7 @@ Incomprehensible and unsearchable, O Lady full of divine grace, is the dread mys
 *Theotokion:* Carrying Christ, the Manna of immortality, O spiritual urn: deliver me from the bitterness of soul-destroying passions, O All-hymned Virgin, that with faith I may piously give glory to thee.
 
 *Another Canon, to the Forerunner John.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *He Who of old by divine beck gathered the waters into one gathering, and divided the sea for the people of Israel, this is our God, and He is exceedingly glorified; unto Him alone do we sing, for He hath been glorified.*
 
 *Refrain: Holy Forerunner and Baptist of the Savior John, pray to God for us.*
@@ -114,7 +114,7 @@ Incomprehensible and unsearchable, O Lady full of divine grace, is the dread mys
 
 ...may be delivered from tribulations.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O barren and childless soul, acquire glorious fruit, and crying out in bearing good children: I am established through Thee, O God! There is none holy, there is none righteous above Thee, O Lord.*
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
@@ -128,7 +128,7 @@ Incomprehensible and unsearchable, O Lady full of divine grace, is the dread mys
 
 *Canon 1, Ode 3, Theotokion:* O Virgin Mother most pure, unto us who repent and flee unto Christ, and desire to receive remission of transgressions, make Him merciful unto all, O Lady of all.
 
-*Another Heirmos:*
+*Another Irmos:*
 *O Almighty Master, Who didst bring all things out of nothingness, which are created by the Word and perfected by the Spirit: establish me in Thy love.*
 
 *Refrain: Holy Forerunner and Baptist of the Savior John, pray to God for us.*
@@ -140,7 +140,7 @@ Incomprehensible and unsearchable, O Lady full of divine grace, is the dread mys
 
 *Canon 2, Ode 3, Theotokion:* Together with the Apostles and the divine Prophets, with the Martyrs, O All-pure One, and with the heavenly Powers: pray to thy Son to have compassion on us who sing of thee.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *The shadowed mountain did Habakkuk foresee, even thy most pure womb, O Pure One...*
 
 === LEAF p306 ===
@@ -159,7 +159,7 @@ Incomprehensible and unsearchable, O Lady full of divine grace, is the dread mys
 
 *Canon 1, Ode 4, Theotokion:* Rejoice, O Maiden of many names, from whom God the Word was born, loosing us from irrational and unfitting deeds! Rejoice, radiant cloud that drivest away the clouds of our despondency!
 
-*Another Heirmos:*
+*Another Irmos:*
 *Thou hast set a firm love toward us, O Lord; for Thou didst give Thine only-begotten Son unto death for us. Therefore unto Thee do we cry, giving thanks: Glory to Thy power, O Lord.*
 
 *Refrain: Holy Forerunner and Baptist of the Savior John, pray to God for us.*
@@ -176,7 +176,7 @@ Incomprehensible and unsearchable, O Lady full of divine grace, is the dread mys
 
 ...entreat Christ, Whom thou didst bear, O All-immaculate One, to save me who am in despair.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Rising early at dawn, we hymn Thee, O Word, only-begotten Son of God! Grant us Thy peace, and have mercy upon us who praise Thee and faithfully worship Thee.*
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
@@ -190,7 +190,7 @@ Incomprehensible and unsearchable, O Lady full of divine grace, is the dread mys
 
 *Canon 1, Ode 5, Theotokion:* By thy birthgiving, O Maiden, thou didst make barren the ancestral curse, and didst pour forth unto us rivers of blessing, who bless thee and glorify thee in faith.
 
-*Another Heirmos:*
+*Another Irmos:*
 *Invisible upon earth hast Thou appeared, and willingly hast Thou dwelt with men, O Incomprehensible One! And rising early at dawn unto Thee, we sing of Thee, O Lover of mankind.*
 
 *Refrain: Holy Forerunner and Baptist of the Savior John, pray to God for us.*
@@ -202,7 +202,7 @@ Incomprehensible and unsearchable, O Lady full of divine grace, is the dread mys
 
 *Canon 2, Ode 5, Theotokion:* Revealed as more spacious than the heavens through the indwelling of the Word within thee, O thou full of divine grace: free me from the sins that oppress me.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *The deep of passions hath risen up against me, and the tempest of contrary winds; but make haste and save me, O Savior, and deliver me from corruption, as Thou didst save the Prophet from the sea monster.*
 
 === LEAF p308 ===
@@ -219,7 +219,7 @@ Incomprehensible and unsearchable, O Lady full of divine grace, is the dread mys
 
 *Canon 1, Ode 6, Theotokion:* Door of those who are faithfully saved, Gate through which He alone passed Who was incarnate for our sake: open the gates of righteousness unto us who sing of thee in faith.
 
-*Another Heirmos:*
+*Another Irmos:*
 *The uttermost abyss of sins hath compassed me, and my spirit fails; but stretch forth Thy high arm, O Master, and save me, O Helmsman, as Thou didst Peter.*
 
 *Refrain: Holy Forerunner and Baptist of the Savior John, pray to God for us.*
@@ -231,7 +231,7 @@ Incomprehensible and unsearchable, O Lady full of divine grace, is the dread mys
 
 *Canon 2, Ode 6, Theotokion:* O All-pure One, who gavest thy flesh in loan unto the Creator: together with the heavenly Powers, and with all the Prophets, Apostles, and Martyrs, entreat Him to have compassion and save me.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Thou Who didst bedew the furnace flame, and savedst the youths unconsumed: Blessed art Thou for ever, O Lord, the God of our fathers.*
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
@@ -248,7 +248,7 @@ Incomprehensible and unsearchable, O Lady full of divine grace, is the dread mys
 
 *Canon 1, Ode 7, Theotokion:* As thou didst give birth unto the Upholder of all: deliver me from the darkness of ignorance and sin which holds me fast, O pure Theotokos, ever-Virgin.
 
-*Another Heirmos:*
+*Another Irmos:*
 *The three youths in the furnace, prefiguring the Trinity, trod underfoot the fiery threatening, and singing they cried aloud: Blessed art Thou, O Lord, God of our fathers.*
 
 *Refrain: Holy Forerunner and Baptist of the Savior John, pray to God for us.*
@@ -260,7 +260,7 @@ Incomprehensible and unsearchable, O Lady full of divine grace, is the dread mys
 
 *Canon 2, Ode 7, Theotokion:* O Virgin Theotokos: entreat thy Son, together with the Prophets, Apostles, and Martyrs, to deliver us, who ever honor thee, from future distress.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Unto God Who is unceasingly glorified by Angels in the highest, the heavens of heavens, the earth, and the mountains, and the hills, and the deep, and the whole human race: with hymns bless Him as Creator and Redeemer, and exalt Him above all for ever.*
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
@@ -277,7 +277,7 @@ Incomprehensible and unsearchable, O Lady full of divine grace, is the dread mys
 
 *Canon 1, Ode 8, Theotokion:* Having loved thee as the beauty of Jacob, the Lord Who is fair in beauty, entering into thy womb, O All-immaculate One, illumined human nature with beautifying gifts surpassing understanding.
 
-*Another Heirmos:*
+*Another Irmos:*
 *United with unendurable fire, the youths, champions of piety, remained unharmed by the flame and sang the divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all for ever.*
 
 *Refrain: Holy Forerunner and Baptist of the Savior John, pray to God for us.*
@@ -289,7 +289,7 @@ Incomprehensible and unsearchable, O Lady full of divine grace, is the dread mys
 
 *Canon 2, Ode 8, Theotokion:* As Mother of God, pray together with the holy Angels and Prophets, the Apostles, and the Martyrs, that those who ever confess thee as Theotokos may be delivered from perils and afflictions, and all future torments.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Blessed is the Lord God of Israel, Who has raised up a horn of salvation for us in the house of His servant David, through the tender mercy of His loving-kindness, whereby the Dayspring from on high has visited us, and has guided us into the way of peace.*
 
 *Refrain: Glory to Thee, our God, glory to Thee.*

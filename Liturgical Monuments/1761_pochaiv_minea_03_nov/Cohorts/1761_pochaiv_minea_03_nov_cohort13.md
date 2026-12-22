@@ -42,7 +42,7 @@ By the streams of thy tears thou didst cultivate the barren desert, and by sighi
 
 *Canon of the Hierarch, the composition of Joseph, Tone 8.*
 
-*Ode 1. Heirmos:*[^501]
+*Ode 1. Irmos:*[^501]
 That which was cut cleaved the uncut water, and the sun beheld the earth which it had not seen; the water drowned the fierce enemy, and Israel passed through the impassable path. And a song was sung: Let us sing unto the Lord, for gloriously has He been glorified!
 
 *Troparia:*
@@ -63,7 +63,7 @@ O blessed, pure, and all-praised one, who alone gavest birth unto God incarnate,
 
 *Another Canon of the Venerable One, whose acrostic is: "Nilus waters me with rational all-fruitfulness," the composition of Theophanes, Tone 8.*[^502]
 
-*Ode 1. Heirmos:*[^503]
+*Ode 1. Irmos:*[^503]
 Having passed through the water as upon dry land, and having escaped Egyptian malice, the Israelite cried aloud: Let us sing unto our Redeemer and God!
 
 *Troparia:*
@@ -76,7 +76,7 @@ The river of thy dogmas and words, O speaker of God, inundating, waters the hear
 *Theotokion:*
 The destroyer and enemy spewed soul-destroying venom into the ears of Eve; but having given birth unto Christ, O Mother of God, thou didst heal his harm!
 
-*Ode 3. Heirmos:*[^504]
+*Ode 3. Irmos:*[^504]
 O Lord, Builder of the vault of heaven and Founder of the Church: do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind!
 
 *Troparia:*
@@ -96,7 +96,7 @@ Having taken up abode bodily in the Virgin, O Lord, Thou didst appear unto men, 
 
 and whom Thou didst show forth as the true Birthgiver of God, help of the faithful, O only Lover of mankind!
 
-*Another [Canon]. Heirmos:*[^506]
+*Another [Canon]. Irmos:*[^506]
 Thou art the confirmation of those who flee unto Thee, O Lord; Thou art the Light of the darkened, and my spirit hymns Thee!
 
 *Troparia:*
@@ -131,7 +131,7 @@ O thou who gavest birth unto the immutable God: my heart, ever mutable through s
 *Stavrotheotokion:*
 Beholding Him Who was incarnate of thy pure blood and born of thee beyond comprehension, O pure one, hanging upon the Tree in the midst of evildoers, thou wast pained in thy womb, and weeping maternally didst cry aloud: Woe is me, my Child! What is this Thy divine and ineffable dispensation, whereby Thou hast given life unto Thy creation? I hymn Thy tender-hearted compassion!
 
-*Ode 4. Heirmos:*[^510]
+*Ode 4. Irmos:*[^510]
 I heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and glorified Thy divinity!
 
 *Troparia:*
@@ -144,7 +144,7 @@ Thou wast an unashamed doer of the commandments of the All-Bountiful, and wast f
 *Theotokion:*
 Grant cleansing of our ignorances, as Thou art sinless, and give peace unto Thy world, O God, through the prayers of her who gave birth unto Thee!
 
-*Another [Canon]. Heirmos the same:*[^511]
+*Another [Canon]. Irmos the same:*[^511]
 Lead me up, O all-wise one, from the captivity of the passions, offering thy prayers unto God as a ransom and price!
 
 *Troparia:*
@@ -161,7 +161,7 @@ Co-ever-existing with the Father, and as God the Word Who was bodiless before, i
 
 O all-praised one!
 
-*Ode 5. Heirmos:*[^512]
+*Ode 5. Irmos:*[^512]
 Ever wandering from the night of ignorance along a soul-destroying path: guide me, O Lord, by the light of Thy knowledge, and direct me unto the path of Thy commandments!
 
 *Troparia:*
@@ -174,7 +174,7 @@ Adorned with divine communions, O father, as an angel thou didst minister sacred
 *Theotokion:*
 We hymn the all-pure Birthgiver of God, who bore the God of all without seed in her womb and gave birth unto Him clothed in flesh for us, as the salvation of our souls!
 
-*Another [Canon]. Heirmos:*[^513]
+*Another [Canon]. Irmos:*[^513]
 Rising early from the night we cry unto Thee, O Lord: Save us, for Thou art our God, and we know no other besides Thee!
 
 *Troparia:*
@@ -187,7 +187,7 @@ We know thee, O God-bearer, as a cloud with showers of knowledge, drowning all f
 *Theotokion:*
 Having found thee among women as a lily shining in the midst of thorns, the Bridegroom loved thee, O Virgin Mother![^514]
 
-*Ode 6. Heirmos:*[^515]
+*Ode 6. Irmos:*[^515]
 I will pour out my prayer unto the Lord, and unto Him will I declare my sorrows, for my soul is filled with evils, and my life has drawn near unto Hades; and like Jonah I pray: Lead me up from corruption, O God!
 
 *Troparia:*
@@ -207,7 +207,7 @@ driving away the dark cloud of poverty, O most rich one, and warming those held 
 *Theotokion:*
 Cease not praying for us, O all-holy Virgin Birthgiver of God, for thou art the confirmation of the faithful; and by hope in thee are we strengthened, and in love we unceasingly glorify thee and Him Who was incarnate of thee!
 
-*Another [Canon]. Heirmos the same:*[^516]
+*Another [Canon]. Irmos the same:*[^516]
 *Troparia:*
 Adorned with the gift of wisdom, and beautified by the brightness of thy life, thou wast a divine sacred minister, interceding with the Creator for His creation; and thou wast a most bright and blameless teacher, O father!
 
@@ -224,7 +224,7 @@ Thou didst disperse thy wealth unto the poor, and now hast received heavenly wea
 *Ikos:*
 Having hoped in the mercy of God, O John, thou wast enriched with compassions and gifts from Him; whence thou also wast shown forth merciful, as He bestowed bounty upon all. Therefore, having compassion on my poverty, grant me the wealth of thy prayer, and fill my hungering heart with divine words, O divinely wise one, even as of old thou didst feed the hungry, O namesake of mercy!
 
-*Ode 7. Heirmos:*[^519]
+*Ode 7. Irmos:*[^519]
 The Hebrew children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages!
 
 *Troparia:*
@@ -241,7 +241,7 @@ Illumined by the never-setting Light of the Trinity, O pleasing servant of the T
 *Theotokion:*
 Thee, the joy of the apostles and the glory of the passion-bearers, O Birthgiver of God, we faithfully entreat: account us worthy of eternal joy, who unceasingly hymn thee!
 
-*Another [Canon]. Heirmos:*[^520]
+*Another [Canon]. Irmos:*[^520]
 The youths who had come from Judea in Babylon of old trampled upon the flame of the furnace by their faith in the Trinity, singing: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -254,7 +254,7 @@ An angelic life in the flesh thou didst live on earth, O father; and enjoying th
 *Theotokion:*
 Incarnate from a virginal womb, Thou didst appear for our salvation; therefore, knowing thee as Mother and Birthgiver of God, thankfully we cry aloud: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*[^521]
+*Ode 8. Irmos:*[^521]
 Having become victors over the tormentor and the flame by Thy grace, and holding fast unto Thy commandments, the children cried aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparia:*
@@ -271,7 +271,7 @@ Thou didst sacredly adorn the throne of Mark with divine works preeminently, O f
 *Theotokion:*
 Thou wast revealed as a daughter of fallen Adam, O Virgin, but Mother of God Who renewed my essence; Whom all works hymn as the Lord, and exalt above all unto all ages!
 
-*Another [Canon]. Heirmos:*[^523]
+*Another [Canon]. Irmos:*[^523]
 When the musical instruments sounded together, and countless peoples worshiped the image in Dura, three youths not submitting hymned and glorified the Lord unto all ages!
 
 *Troparia:*
@@ -284,7 +284,7 @@ Having fled worldly tumults, thou didst reach the haven of silence, and didst mo
 *Theotokion:*
 Knowing surely, O Virgin, that God the Word was born of thee, we hymn thee most piously, chanting in faith: Hymn the Lord, and exalt Him above all unto the ages!
 
-*Ode 9. Heirmos:*[^524]
+*Ode 9. Irmos:*[^524]
 Truly we confess thee to be the Birthgiver of God, being saved through thee, O pure Virgin, magnifying thee with the bodiless choirs!
 
 *Troparia:*
@@ -299,7 +299,7 @@ The shrine wherein lie thy sacred and holy relics, O Father John, is a fountain 
 *Theotokion:*
 O goodly Virgin, endow with goodness my soul afflicted by sin, who didst give birth unto the good God and Lord!
 
-*Another [Canon]. Heirmos:*[^526]
+*Another [Canon]. Irmos:*[^526]
 Heaven was dismayed thereat, and the ends of the earth were amazed, that God appeared unto men bodily, and thy womb became more spacious than the heavens; therefore the hierarchies of angels and men magnify thee as the Birthgiver of God!
 
 

@@ -1,5 +1,5 @@
 === LEAF p291 ===
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Lord, Who in the beginning established the heavens with understanding, and founded the earth upon the waters: establish me, O Christ, upon the rock of Thy commandments; for there is none holy save Thee, O Thou Who alone lovest mankind.[^1969]
 
 *Troparion:*
@@ -14,7 +14,7 @@ Thou wast shown forth unto hierarchs as a rule of hierarchical ministry, and an 
 *Theotokion:*
 Higher than the Cherubim and Seraphim wast thou shown forth, O Mother of God; for thou alone, O undefiled one, didst receive the uncontainable God within thy womb; therefore with hymns, O pure one, all we faithful call thee blessed.[^1973]
 
-*Another Canon. Ode 3. Heirmos:*
+*Another Canon. Ode 3. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying: Thou art my strength, O Lord, and refuge and foundation![^1974]
 
 *Troparion:*
@@ -47,7 +47,7 @@ Incomprehensible and past finding out, O Lady full of divine joy, is the awesome
 *Stavrotheotokion:*
 The unwedded pure one and Thy Mother, O Christ, beholding Thee hanging dead upon the Cross, wept maternally and said: "What hath the lawless and ungrateful assembly of the Hebrews rendered unto Thee, which enjoyed Thy many and great gifts, O my Savior? I sing of Thy divine condescension."[^1983]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou art my strength, O Lord, Thou art also my power; Thou art my God, Thou art my rejoicing, Who left not the bosom of the Father, yet visited our poverty. Therefore with the Prophet Habbakuk I cry unto Thee: Glory to Thy power, O Lover of mankind![^1984]
 
 *Troparion:*
@@ -67,7 +67,7 @@ By thy fiery tongue the akin division of Arius was burned up, and the confusion 
 === LEAF p293 ===
 Thou art the boast of the faithful, O unwedded Bride; thou art the protectress, thou art the refuge of Christians, a rampart and a haven; for unto thy Son thou bearest supplications, O all-immaculate one, and dost save from perils those who with faith and love honor thee, knowing thee to be the Mother of God.[^1989]
 
-*Another Canon. Ode 4. Heirmos:*
+*Another Canon. Ode 4. Irmos:*
 Beholding Thee lifted up upon the Cross, O Sun of Righteousness, the Church stood in her order, worthily crying aloud: Glory to Thy power, O Lord![^1990]
 
 *Troparion:*
@@ -82,7 +82,7 @@ Thou didst shepherd thyself as a sheep of Christ, and as a shepherd thou didst t
 *Theotokion:*
 He Who brought all things out of nothingness by His divine power is born of thee, O Mother of God, illuminating the world with the bright rays of divinity and the splendor of the knowledge of God.[^1994]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Why hast Thou cast me away from Thy presence, O unsetting Light, and an alien darkness hath covered me, the wretched one? But turn me back, and unto the light of Thy commandments direct my ways, I pray.[^1995]
 
 *Troparion:*
@@ -98,7 +98,7 @@ The Church of Christ truly proclaims thee a great teacher of wise teachers, O At
 Having acquired maternal boldness toward thy Son, O all-pure one, despise not the kindred care of our race, we pray thee; for thee alone do we Christians mercifully offer unto the Master as a cleansing.[^1999]
 
 === LEAF p294 ===
-*Another Canon. Ode 5. Heirmos:*
+*Another Canon. Ode 5. Irmos:*
 Thou, my Lord, art my light, and art come into the world, a holy light turning those who sing of Thee in faith from gloomy ignorance.[^2000]
 
 *Troparion:*
@@ -116,7 +116,7 @@ Wealth-producing words like gold hast thou left, O Cyril, and treasures like thy
 *Theotokion:*
 Thee do we set forth as an invincible weapon against foes; thee have we acquired, O Bride of God, as the confirmation and hope of our salvation.[^2005]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for my transgressions are many; and lead me up from the abyss of evils, I pray Thee; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation.[^2006]
 
 *Troparion:*
@@ -131,7 +131,7 @@ Miriam marvels at the beauty of thy writings of divine teachings, lovingly recei
 *Theotokion:*
 May we be delivered from grievous transgressions by thy supplications, O pure Mother of God, and may we obtain, O all-pure one, the divine illumination of the Son of God, ineffably incarnate of thee.[^2010]
 
-*Another Canon. Ode 6. Heirmos:*
+*Another Canon. Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side.[^2011]
 
 *Troparion:*
@@ -153,7 +153,7 @@ Having planted the teachings of Orthodoxy, thou didst cut down the thorns of fal
 *Ikos:*
 Let us brethren today praise with hymns the all-festal memory of Athanasius and Cyril; for these men cast the deceitful Arius and Eunomius together with Sabellius into the abyss of their destruction, delivering them over unto the eternal fire to be burned, as having blasphemed unjustly against the Savior's Incarnation; therefore we sing of thee, O Athanasius.[^2017]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The fire of God's condescension was put to shame of old in Babylon; therefore the youths in the furnace with joyful step, as in a meadow of flowers, danced and sang: Blessed art Thou, O God of our fathers![^2018]
 
 *Troparion:*
@@ -174,7 +174,7 @@ Now are all things filled with divine light through thee, O all-pure one; for th
 === LEAF p296 ===
 ...illuminating those who call out in faith: Blessed is the God of our fathers![^2023]
 
-*Another Canon. Ode 7. Heirmos:*
+*Another Canon. Ode 7. Irmos:*
 In the Persian furnace, Abraham's children, burned by love of piety rather than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord![^2024]
 
 *Troparion:*
@@ -192,7 +192,7 @@ In unconfused divine union and clearly indivisible division, O father, theologiz
 *Theotokion:*
 Rejoice, O sanctified divine dwelling of the Most High! For through thee was joy given unto those who cry aloud: Blessed art thou among women, O all-immaculate Lady![^2029]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Chaldean tyrant furiously heated the furnace sevenfold for the pious; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, sing; ye people, exalt Him above all unto all ages![^2030]
 
 *Troparion:*
@@ -210,7 +210,7 @@ Thou didst show forth a most radiant hierarchical ministry, O heavenly initiate 
 *Theotokion:*
 Unceasingly let us sing of her who gave birth in the flesh unto God, One of the Trinity, and after childbirth remained whole again, as higher than the Cherubim and more honorable than the Seraphim, crying aloud: Ye youths, bless; ye priests, sing; ye people, exalt Him above all unto all ages![^2034]
 
-*Another Canon. Ode 8. Heirmos:*
+*Another Canon. Ode 8. Irmos:*
 Daniel, stretching out his hands, stopped the mouths of the lions in the pit; and the youths, lovers of piety, girded with virtue, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord![^2035]
 
 *Troparion:*
@@ -225,7 +225,7 @@ Concerning the all-artful Word Who became incarnate for our sake, thou teachest 
 *Theotokion:*
 He Who was first the Word from the Father without a mother became second from thee without a father, O all-pure one; He Who was formerly bodiless, having become incarnate in His loving-kindness, desiring to save those who sing: Bless the Lord, all ye works of the Lord![^2039]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Heaven was dismayed at this, and the ends of the earth were astonished, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the ranks of angels and men magnify thee as Mother of God.[^2040]
 
 *Troparion:*
@@ -243,7 +243,7 @@ Singing, we fervently entreat thee: pray for the Church, to grant victories by t
 *Theotokion:*
 Without seed, O Virgin, didst thou conceive God the Word Who created all things, apart from carnal desires; and apart from corruption didst thou give Him birth, and without maternal pangs; therefore, confessing thee with tongue and heart as Mother of God, we magnify thee.[^2045]
 
-*Another Canon. Ode 9. Heirmos:*
+*Another Canon. Ode 9. Irmos:*
 Eve indeed by the disease of disobedience brought in the curse; but thou, O Virgin Mother of God, by the blossoming of thy bearing in the womb, didst blossom forth blessing unto the world; therefore we all magnify thee.[^2046]
 
 *Troparion:*

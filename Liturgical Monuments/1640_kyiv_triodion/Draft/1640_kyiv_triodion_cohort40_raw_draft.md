@@ -63,7 +63,7 @@ Beholding Him Who was born of thee hanging upon the Tree, O all-immaculate one, 
 
 *Triodion, by Sir Joseph, Tone 4.*
 
-*Ode 3. Heirmos: Let my heart be established in Thy will, O Christ God...*[^1147]
+*Ode 3. Irmos: Let my heart be established in Thy will, O Christ God...*[^1147]
 
 *Troparion:* Thou didst stretch out Thy palms upon the Cross, taking away the sin of the hands of Adam formerly stretched out toward the intelligible tree, for the sake of the mercy of Thy compassions, O all-good Word of God!
 
@@ -73,7 +73,7 @@ Beholding Him Who was born of thee hanging upon the Tree, O all-immaculate one, 
 
 *Theotokion:* O restoration of the fallen, raise me up who have fallen into the precipice of pleasures and plunged into the abyss through grievous sins, O pure one, and guide me unto life!
 
-*Another [Triodion], by Sir Theodore. Heirmos, Tone 3: Establish, O Lord, our hearts...*[^1148]
+*Another [Triodion], by Sir Theodore. Irmos, Tone 3: Establish, O Lord, our hearts...*[^1148]
 
 *Troparion:* Establish, O Lord, our hearts by Thy Cross, that we may not turn away from Thee into deceitful words and defiled deeds!
 
@@ -88,9 +88,9 @@ Beholding Him Who was born of thee hanging upon the Tree, O all-immaculate one, 
 
 *Troparion of the Cross:* We bow down, O Jesus, before Thy purple robe, the nails, the Cross, the sponge, and the spear, and we hymn Thee Who hast revived [us]!
 
-*Katavasia. Heirmos:* Establish, O Lord, our hearts, and enlighten [us] unto Thy hymnody, to glorify Thee, O Savior, unto all ages![^1149]
+*Katavasia. Irmos:* Establish, O Lord, our hearts, and enlighten [us] unto Thy hymnody, to glorify Thee, O Savior, unto all ages![^1149]
 
-*Ode 8. Heirmos: Ye hymn-singers...*[^1150]
+*Ode 8. Irmos: Ye hymn-singers...*[^1150]
 
 *Troparion:* Thou Who for the multitude of Thy mercy didst deign to be numbered with the transgressors, blot out my sins, that with faith I may glorify Thee unto all ages! (Isa. 53:12).
 
@@ -100,7 +100,7 @@ Beholding Him Who was born of thee hanging upon the Tree, O all-immaculate one, 
 
 *Theotokion:* O Virgin, who didst uncreatedly bring forth the heavenly ear of grain that feeds all things by divine power, fill my hungry, humble soul!
 
-*Another Heirmos [Sir Theodore]: In the flame unto the children...*[^1151]
+*Another Irmos [Sir Theodore]: In the flame unto the children...*[^1151]
 
 *Troparion:* Rejoice, O Cross, through which in a single moment the robber was revealed as a theologian, crying aloud: Remember me, O Lord, in Thy Kingdom! Show us forth to be partakers of his portion! (Luke 23:42).
 
@@ -117,9 +117,9 @@ Beholding Him Who was born of thee hanging upon the Tree, O all-immaculate one, 
 
 *We praise, we bless, and we worship the Lord:*
 
-*Katavasia. Heirmos:* Him Who descended in the flame unto the Hebrew children with divine power, and appeared as Lord: bless, ye priests, and exalt Him above all forever![^1152]
+*Katavasia. Irmos:* Him Who descended in the flame unto the Hebrew children with divine power, and appeared as Lord: bless, ye priests, and exalt Him above all forever![^1152]
 
-*Ode 9. Heirmos: The life-receiving fountain...*[^1153]
+*Ode 9. Irmos: The life-receiving fountain...*[^1153]
 
 *Troparion:* Elisha, by fasting, raised up the dead youth, as it is written; and having fasted, let us the faithful hasten to mortify the carnal mind, that we may obtain life there! (4 Kings 4:32–37 [LXX 4 Kings 4 / MT 2 Kings 4]).
 
@@ -132,7 +132,7 @@ Beholding Him Who was born of thee hanging upon the Tree, O all-immaculate one, 
 === LEAF p398 ===
 ...I submit myself, having been enslaved to pleasures: help me, O pure Virgin Mother, guiding me unto the paths of salvation!
 
-*Another Heirmos [Sir Theodore]: On Mount Sinai...*[^1154]
+*Another Irmos [Sir Theodore]: On Mount Sinai...*[^1154]
 
 *Troparion:* Of Thine own will Thou didst deliver Thyself up and bring Thyself unto the murderers; Thou didst stand before the judgment seat, beaten by the hands of those whom Thou didst create; Thou wast crucified and mocked; Thou wast pierced, O Lord; Thou didst suffer in the flesh, enduring all things mercifully, that Thou mightest save us!
 
@@ -146,7 +146,7 @@ Beholding Him Who was born of thee hanging upon the Tree, O all-immaculate one, 
 
 *Troparion of the Cross:* By Thy wound we all have been healed from sinful passions; for being lifted up upon the Cross, Thou didst smite with wounds the author of evil, the enemy. But account us who have passed through the time of the fast uncondemned, also to attain unto the Resurrection! (Isa. 53:5).
 
-*Katavasia. Heirmos:* Moses beheld thee on Mount Sinai in the bush, having received unburnt the fire of the Godhead in thy womb; and Daniel beheld thee as the uncut mountain; and Isaiah cried aloud: A rod budded forth from the root of David![^1155]
+*Katavasia. Irmos:* Moses beheld thee on Mount Sinai in the bush, having received unburnt the fire of the Godhead in thy womb; and Daniel beheld thee as the uncut mountain; and Isaiah cried aloud: A rod budded forth from the root of David![^1155]
 
 *Exapostilarion, Tone...*[^1156]
 

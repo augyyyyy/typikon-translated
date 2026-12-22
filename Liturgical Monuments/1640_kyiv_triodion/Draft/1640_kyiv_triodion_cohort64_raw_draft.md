@@ -4,7 +4,7 @@
 
 *Katavasia: "The godly-minded youths" (Не послꙋжи́ша тва́ри):*[^1708]
 
-*Canon of the Triodion, Tone 5. Ode 8. Heirmos: "Unto Thee, the Creator of all" (Тебѣ̀ вседѣ́телю):*[^1709]
+*Canon of the Triodion, Tone 5. Ode 8. Irmos: "Unto Thee, the Creator of all" (Тебѣ̀ вседѣ́телю):*[^1709]
 *Troparion:* By the thieves of my thoughts, O Savior, have I corrupted my life with the wounds of sins; therefore have I been stripped naked of the divine image, O Thou Lover of mankind and God; but take compassion on me!
 
 *Troparion:* Thou hast come upon earth from the heights, O Savior, taking compassion on me who am wounded with wounds, all-covered with transgressions, O Compassionate One, and pouring out Thy mercy upon me, O Christ!
@@ -14,7 +14,7 @@
 *Theotokion:*
 *Theotokion:* Thee, who beyond understanding didst give birth unto the Lord by a God-man word, and didst remain a virgin, do all the works of the Lord, O Virgin, bless, and highly exalt unto all ages!
 
-*Another Canon [to the Venerable One], Tone 8. Ode 8. Heirmos: "The King of heaven" (Цр҃ѧ̀ нб҃наго):*[^1710]
+*Another Canon [to the Venerable One], Tone 8. Ode 8. Irmos: "The King of heaven" (Цр҃ѧ̀ нб҃наго):*[^1710]
 *Troparion:* Having truly acquired thee as an animate pillar and an image of abstinence, O Father, we all honor thy memory, O John!
 
 *Troparion:* The multitude of monks rejoices, and the assembly of the venerable and the righteous exults; for worthily hast thou received a crown with them!
@@ -29,7 +29,7 @@
 
 === LEAF p632 ===
 *(fol. 619)*
-*Canon of the Triodion, Tone 5. Ode 9. Heirmos: "Rejoice, O Isaiah" (И҆са́їа ликꙋ́й):*[^1712]
+*Canon of the Triodion, Tone 5. Ode 9. Irmos: "Rejoice, O Isaiah" (И҆са́їа ликꙋ́й):*[^1712]
 *Troparion:* Having not kept Thy commandments in my mind, O Master, but having entered into the passions of pleasures, I was stripped of grace and became naked through wounds; therefore, O Savior, by Thy mercy save me!
 
 *Troparion:* Neither was the Levite able to wash my sores; but Thou didst come unto me compassionately, O Good One, and didst pour out the mercy of Thy compassions upon me, O Savior, healing me as a physician of great renown!
@@ -39,7 +39,7 @@
 *Theotokion:*
 *Theotokion:* Beyond understanding is thy childbearing, O Mother of God; for without man was the conception in thee, and virginal was the birth, for God is the Offspring; Whom magnifying, thee, O Virgin, do we call blessed!
 
-*Another Canon [to the Venerable One], Tone 8. Ode 9. Heirmos: "Her who is more honorable and glorious" (Чтⷭ҇нꙋ́ю и҆ сла́внꙋю):*[^1714]
+*Another Canon [to the Venerable One], Tone 8. Ode 9. Irmos: "Her who is more honorable and glorious" (Чтⷭ҇нꙋ́ю и҆ сла́внꙋю):*[^1714]
 *Troparion:* As a physician from God for those who are sick in sins, O blessed one, and as a destroyer and expeller of evil spirits hast thou appeared; therefore do we call thee blessed!
 
 *Troparion:* As a dwelling of corruption, thou hast left the earth, O Father, and hast settled in the land of the meek (Matt. 5:5), and dost rejoice with them, being filled with divine sweetness!
@@ -102,7 +102,7 @@ Archangelically let us sing, ye faithful, unto the heavenly bridal chamber and t
 *If the Apodosis of the Annunciation of the Most Holy Theotokos should occur on Friday of the Fourth Week of the Fast:*[^1727]
 *On Sunday evening: At "Lord, I have cried," stichera: 3 of the Triodion; 4 of the Feast; 3 to the Archangel. Glory... to the Archangel; Both now... of the Feast. Entrance, Great Prokeimenon. Litany: "Let us complete our evening prayer." At the Aposticha: Stichera of the Triodion: the Idiomelon of the day, twice, and the Martyrikon. Glory... Both now... of the Feast. After the Trisagion, we sing the Troparion according to the Lenten order, and 3 great prostrations, and the Dismissal. Mid-Compline without prostrations; prostrations from "Glory to God in the highest"; at it, the ordinary canon in the Menaion.*
 
-*ON FRIDAY AT MATINS: After the Psalms, we sing "Alleluia" and the Trinity Hymns of the Tone. After the first Kathisma, Sessional hymn in the Octoechos. After the 2nd and 3rd Sticherology, Sessional hymns in the Triodion. Canon in the Octoechos to 4; and of the Feast to 4; and to the Archangel to 6. Katavasia of the Feast, both choirs together. But when there is a Triodion [three-ode canon] in the Triodion: we sing the Canon of the Annunciation with the Heirmos to 4; to the Archangel to 6, two troparia for one verse; and in the Triodion to 8. Katavasia: the Heirmos that is in the Triodion. After Ode 6, forty "Lord, have mercy." At Ode 9, we sing "More honorable." Exapostilarion: Trinity Hymns of the Tone. At the Praises, Stichera to the Archangel to 4, Podoben: "Thou hast given a sign" (Да́лъ є҆сѝ зна́менїе); Glory... Both now... of the Feast, Tone 2: "Gabriel announces the good tidings." At the Aposticha, the customary stichera in the Triodion; and all the rest we sing even as always according to the Lenten order.*
+*ON FRIDAY AT MATINS: After the Psalms, we sing "Alleluia" and the Trinity Hymns of the Tone. After the first Kathisma, Sessional hymn in the Octoechos. After the 2nd and 3rd Sticherology, Sessional hymns in the Triodion. Canon in the Octoechos to 4; and of the Feast to 4; and to the Archangel to 6. Katavasia of the Feast, both choirs together. But when there is a Triodion [three-ode canon] in the Triodion: we sing the Canon of the Annunciation with the Irmos to 4; to the Archangel to 6, two troparia for one verse; and in the Triodion to 8. Katavasia: the Irmos that is in the Triodion. After Ode 6, forty "Lord, have mercy." At Ode 9, we sing "More honorable." Exapostilarion: Trinity Hymns of the Tone. At the Praises, Stichera to the Archangel to 4, Podoben: "Thou hast given a sign" (Да́лъ є҆сѝ зна́менїе); Glory... Both now... of the Feast, Tone 2: "Gabriel announces the good tidings." At the Aposticha, the customary stichera in the Triodion; and all the rest we sing even as always according to the Lenten order.*
 
 *At the Refectory we eat cooked food with oil. After rising from the table, we say the Kontakion of the Feast.*
 
@@ -124,7 +124,7 @@ Grant us, O Lord, from this present day, having passed through this holy week br
 *Glory... Both now... Theotokion:*
 Thou art more honorable than the most glorious Cherubim, O all-holy Virgin; for they, not enduring the divine power, perform their service covering their faces with their wings; but thou, beholding with thine own eyes the incarnate Word, dost bear Him; Whom do thou unceasingly entreat for our souls!
 
-*Triodion of Lord Joseph, Tone 3. Ode 5. Heirmos: "Thou Who of old by divine beck" (Во́ды дре́вле):*[^1732]
+*Triodion of Lord Joseph, Tone 3. Ode 5. Irmos: "Thou Who of old by divine beck" (Во́ды дре́вле):*[^1732]
 
 === LEAF p637 ===
 *(fol. 624)*
@@ -137,7 +137,7 @@ Thou art more honorable than the most glorious Cherubim, O all-holy Virgin; for 
 *Theotokion:*
 *Theotokion:* O Maiden of many names, rejoice, holy Virgin, Mary Mother of God, boast of the faithful, deliverance from the curse, heavenly ladder, incomprehensible wonder, unburnt bush, untilled earth!
 
-*Another Canon, by Lord Theodore, Tone 7. Ode 5. Heirmos: "Let us sing unto the Lord" (Пои́мъ Гдⷭ҇еви):*[^1733]
+*Another Canon, by Lord Theodore, Tone 7. Ode 5. Irmos: "Let us sing unto the Lord" (Пои́мъ Гдⷭ҇еви):*[^1733]
 *Troparion:* Having venerated the life-bearing Wood, hence we journey along the path of the fast, rejoicing towards the Passion of Christ!
 
 *Troparion:* Following Christ, let us renounce the world and take the Cross upon our shoulder, being conformed unto His divine Passions!
@@ -154,7 +154,7 @@ Thou art more honorable than the most glorious Cherubim, O all-holy Virgin; for 
 *(fol. 625)*
 *Katavasia: "Let us sing unto the Lord, Who drowned all the power of Pharaoh in the sea, a song of victory, for He hath been glorified!"*[^1734]
 
-*Canon of the Triodion [Joseph], Tone 3. Ode 8. Heirmos: "The Babylonian furnace" (Вавѷлѡ́нскаѧ пе́щь):*[^1735]
+*Canon of the Triodion [Joseph], Tone 3. Ode 8. Irmos: "The Babylonian furnace" (Вавѷлѡ́нскаѧ пе́щь):*[^1735]
 *Troparion:* Drawn out by the harmful deceits of the serpent and grievously seduced all the days, adding wound unto my wound, I cry unto Thee, O Savior, the Physician of the sick: Turn me back and save me!
 
 *Troparion:* Having fasted, Elisha raised of old the child of the Shunammite, being strengthened by the Spirit (4 Kings 4:32–37 LXX);[^1736] let us also, ye faithful, who have been slain by voluptuousness, be revived by life-bearing fasting!
@@ -164,7 +164,7 @@ Thou art more honorable than the most glorious Cherubim, O all-holy Virgin; for 
 *Theotokion:*
 *Theotokion:* O all-immaculate one who after childbearing didst remain incorrupt, deliver thy servants from corruption, we pray thee, O pure one, who faithfully sing of the works of the Master with unity of mind of the soul!
 
-*Another Canon [Theodore], Tone 7. Ode 8. Heirmos: "Him Who is fearsome unto the Cherubim" (Стра́шнагѡ Херꙋві́мѡмъ):*[^1737]
+*Another Canon [Theodore], Tone 7. Ode 8. Irmos: "Him Who is fearsome unto the Cherubim" (Стра́шнагѡ Херꙋві́мѡмъ):*[^1737]
 *Troparion:* Having the strength of abstinence with God, ye faithful, let us run youthfully through the rest of the holy stadium, and receive crowns!
 
 *Troparion:* Beholding the fruitlessness of my sorely ailing soul, have patience yet, O Christ, and cut me not down like that cursed fig tree (Matt. 21:19)![^1738]
@@ -185,7 +185,7 @@ Thou art more honorable than the most glorious Cherubim, O all-holy Virgin; for 
 *We praise, we bless, and we worship the Lord.*
 *Katavasia: "Him Who is fearsome unto the Cherubim, and marvelous unto the Seraphim, and the Creator of the world, do ye priests and servants, and the spirits of the righteous, hymn the Lord, and highly exalt Him unto all ages!"*[^1739]
 
-*Canon of the Triodion [Joseph], Tone 3. Ode 9. Heirmos: "A new wonder" (Но́вое чꙋ́до):*[^1740]
+*Canon of the Triodion [Joseph], Tone 3. Ode 9. Irmos: "A new wonder" (Но́вое чꙋ́до):*[^1740]
 *Troparion:* Having now filled the divine cup with compunction, the grace of the fast manifestly summons all the faithful, crying out with gladness: Come, take delight, having put away the drunkenness of passions, that ye may be vouchsafed the consolation that is to come!
 
 *Troparion:* Near is the judgment; take heed, O my soul, take care with conscience, and do good works which always keep thee uncondemned; for if we judge ourselves here, in no wise shall we be condemned there without witnesses, where the guilty are judged (1 Cor. 11:31)![^1741]
@@ -194,7 +194,7 @@ Thou art more honorable than the most glorious Cherubim, O all-holy Virgin; for 
 
 *Troparion:* With Martyrs, with Prophets, and with all the Venerable, O Christ, receive her who gave Thee birth, who continually entreats Thee for the servants who have angered Thee, the only Master Who lovest mankind, before Whom the heavenly Powers tremble!
 
-*Another Canon [Theodore], Tone 7. Ode 9. Heirmos: "Beyond nature" (Па́че є҆стества̀):*[^1742]
+*Another Canon [Theodore], Tone 7. Ode 9. Irmos: "Beyond nature" (Па́че є҆стества̀):*[^1742]
 
 === LEAF p640 ===
 *(fol. 627)*

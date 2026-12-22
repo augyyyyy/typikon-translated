@@ -89,8 +89,8 @@ Rejoice, O human nature, which once wast barren of virtues; for the barren woman
 *Sticheron, Tone 6:*
 The beginning of our salvation, O ye peoples, hath come to pass today! For the Virgin Mary begins to be, and is fashioned in the womb of the barren woman, and the world is renewed with her. Joachim rejoices with Anna, the bonds of childlessness are loosed, and Adam is glad, being delivered from bonds. With them let us also cry aloud unto her with joy: Rejoice, thou full of grace, the Lord is with thee!
 
-*Two Canons of Saint Anna: the first with the Heirmos on 8; the second on 6. A composition of Andrew.[^72]*
-*Tone 4. Ode 1. Heirmos:*
+*Two Canons of Saint Anna: the first with the Irmos on 8; the second on 6. A composition of Andrew.[^72]*
+*Tone 4. Ode 1. Irmos:*
 Let us all sing a triumphant song unto God Who hath wrought marvelous wonders with a high arm, and saved Israel, for He hath been glorified!
 
 *Troparion:*
@@ -106,7 +106,7 @@ Anna the glorious now conceives the pure one, who conceived the incorporeal, all
 From mortal loins thou hast shone forth, O Virgin; for in an incorrupt womb thou didst bear the Sun of glory, Who became as we are, without turning and without confusion.[^73]
 
 *Another Canon, whose acrostic follows the alphabet.[^74]*
-*Tone the same. Ode 1. Heirmos:*
+*Tone the same. Ode 1. Irmos:*
 Christ is born, give ye glory! Christ from the heavens, meet ye Him! Christ on earth, be ye lifted up! Sing unto the Lord, all the earth, and with gladness sing, ye peoples, for He hath been glorified!
 
 === LEAF p85 ===
@@ -123,7 +123,7 @@ In the womb is contained and fashioned a divine and saving temple in maternal lo
 *Katavasia:*
 *Christ is born:*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Let my heart be established in Thy will, O Christ God, Who didst establish the second heaven above the waters, and didst found the earth upon the waters, O Almighty!
 
 *Troparion:*
@@ -138,7 +138,7 @@ While praying in the garden, the Most High heard thy voice, O God-wise Anna, and
 *Supplication to the Theotokos:*
 Drive away all the barrenness of my barren thoughts, and show my soul to be fruitful in virtues, O all-holy Birthgiver of God, help of the faithful!
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Unto the Son begotten of the Father without corruption before the ages, and in these latter days incarnate without seed of the Virgin, Christ God, let us cry aloud: Thou Who hast exalted our horn, holy art Thou, O Lord!
 
 *Troparion:*
@@ -160,7 +160,7 @@ The sacred Joachim and Anna brought gifts of old unto the priests, and were not 
 *Glory, both now, Tone 4, Podoben: "Joseph was amazed" (Удиви́ся Ио́сифъ):*
 The unblemished ewe-lamb and all-pure bridal chamber, the divinely-adorned Mary, now begins to come forth gloriously from the righteous, O ye faithful! Rejoice therefore, heaven and earth, and all ye earthborn leap for joy together! For today God hath wrought marvelous things, having shown forth in the womb of the barren woman a fruit, the only Virgin: whom let us faithfully hymn.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Foreseeing in the Spirit the Incarnation of the Word, O prophet Habakkuk, thou didst proclaim, crying aloud: When the years draw near, Thou shalt be known; when the time is come, Thou shalt be shown forth. Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -175,7 +175,7 @@ God heard Anna's groaning, and the Lord gave ear unto her prayer; and having bro
 *Theotokion:*
 As the unblemished tabernacle of God, O Birthgiver of God, cleanse me now who am defiled with transgressions, by the most pure sprinklings of thy compassions; and give me a hand of help, that I may cry: Glory to thee, O pure one, glorified of God!
 
-*Another. Heirmos:*
+*Another. Irmos:*
 A rod from the root of Jesse, and a flower from it, O Christ, Thou hast budded from the Virgin; from the mountain overshadowed and densely forested, Thou hast come incarnate from her that knew not man, O Incorporeal One and God: glory to Thy power, O Lord!
 
 *Troparion:*
@@ -191,7 +191,7 @@ A fiery-formed divine throne was established in thy loins, whereon God sat and r
 *Troparion:*
 Behold, the bed of which Solomon prophesied thou hast received in the womb, preserved most truly for the true King, for the divine calling and restoration of the human race. Therefore with joy, O Anna, do we the faithful bless thee.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Grant us Thy peace, O Son of God, for we know no other God besides Thee; we call upon Thy name, for Thou art the God of the living and of the dead!
 
 *Troparion:*
@@ -206,7 +206,7 @@ The Maiden whom I have conceived, prophetic voices foreannounced from afar as a 
 *Theotokion:*
 A cloud, and paradise, and the gate of light, the table, and the fleece do we know thee to be, and the jar holding the manna within, the sweetness of the world, O pure Virgin Mother!
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Being the God of peace and Father of compassions, Thou hast sent unto us the Angel of Thy great counsel, granting peace. Therefore, having been guided unto the light of the knowledge of God, watching early from the night, we glorify Thee, O Lover of mankind!
 
 *Troparion:*
@@ -222,7 +222,7 @@ Joachim, not enduring to see creation barren of piety, prayed that Anna's barren
 **[Left Page — Fol. 43v]**
 ...the Most High [Son] Who adopted all [men] unto His Father.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Imitating the prophet Jonah, I cry aloud: Deliver my life from corruption, O Good One, and save me, O Savior of the world, who cry: Glory to Thee!
 
 *Troparion:*
@@ -237,7 +237,7 @@ Having conceived the pure dove in her womb, Anna was in truth filled with spirit
 *Theotokion:*
 The tempest of thoughts, and assaults of passions, and the depth of sins storm my wretched soul.[^75] Help me, O holy Birthgiver of God!
 
-*Another. Heirmos:*
+*Another. Irmos:*
 The sea beast spewed forth Jonah as an infant from its belly, such as it received him; and the Word, having dwelt in the Virgin and taken flesh, came forth, having preserved her incorrupt: for from Him Who suffered no corruption, He kept her that bare Him unharmed.
 
 *Troparion:*
@@ -259,7 +259,7 @@ The marvelous Joachim and the God-wise Anna, both living in all piety according 
 **[Right Page — Fol. 44r]**
 ...all men and their sorrow: grant us therefore fruit from the womb, and we will bring it into Thy temple as a holy gift, and an offering complete: her that beyond words bare the Word!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Unto Thy youths in the furnace, O Savior, the fire touched them not, nor troubled them. Then the three, as with one mouth, sang and blessed, saying: Blessed is the God of our fathers!
 
 *Troparion:*
@@ -274,7 +274,7 @@ A fragrant myrrh hast thou conceived in thy womb, O Anna, having supernaturally 
 *Theotokion:*
 As One of the Trinity do we glorify Thee, O Christ, for having become incarnate of the Virgin without turning,[^76] Thou didst endure all human things, without departing from the paternal nature, O Jesus, though Thou wast united unto us.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 The youths brought up together in piety, having despised the ungodly decree, were not afraid of the threat of fire; but standing in the midst of the flame, they sang: O God of our fathers, blessed art Thou!
 
 *Troparion:*
@@ -286,7 +286,7 @@ A drop was gloriously poured forth today in thy womb, O Anna, which received wit
 *Troparion:*
 When thou didst behold a bird's nest, thou wast winged by the Spirit and by prayer, O Anna, and didst receive the unblemished dove bearing Christ, the olive branch, delivering us from the spiritual flood!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him of Whom angels and all hosts are in dread as Creator and Lord, sing, ye priests; glorify, ye youths; bless, ye peoples; and exalt Him supreme unto all ages!
 
 === LEAF p90 ===
@@ -303,7 +303,7 @@ The unburnt bush, the golden lampstand, the animate bridal chamber of the Lord G
 *Theotokion:*
 Raise me up who lie in the depth of evils; conquer now the enemies that war against me; wounded by unseemly pleasures, O good and pure one, despise me not, but take pity and save me!
 
-*Another. Heirmos:*
+*Another. Irmos:*
 The dew-bearing furnace portrayed the image of a wonder beyond nature: for it burns not the youths whom it received, even as the fire of the Godhead burned not the Virgin's womb into which it entered. Therefore let us sing and chant: Let all creation bless the Lord, and exalt Him supreme unto all ages!
 
 *Troparion:*
@@ -315,7 +315,7 @@ The lampstand came down into thy womb, O Anna, which mystically contained the di
 *Troparion:*
 The couple now bears the divine heifer as most fair, from whom the fair Calf shone forth, slain for all. The glorious Joachim and Anna, singing: Let all creation bless the Lord, and exalt Him supreme unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The ever-flowing life-receiving fountain, the light-bearing lamp of grace, the animate temple, the all-pure tabernacle, more spacious than heaven and earth, the Birthgiver of God do we the faithful magnify.
 
 *Troparion:*

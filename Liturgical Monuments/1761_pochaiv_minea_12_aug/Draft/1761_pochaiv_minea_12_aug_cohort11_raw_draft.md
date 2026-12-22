@@ -29,8 +29,8 @@ Upon Mount Tabor Thou wast transfigured, O God, in the midst of the most wise El
 *Songs of Ascents [Anabathmoi], the 1st Antiphon of Tone 4. Prokeimenon, Tone 4:*
 *Their sound is gone out into all the earth, and their words unto the ends of the world [LXX Ps. 18:4].* *Verse: The heavens declare the glory of God, and the firmament proclaims the work of His hands [LXX Ps. 18:1].* *Let every breath... Gospel according to John, composite pericope 67 [Jn. 21:15–25].[^267] After Psalm 50, Sticheron, Tone 6: "Grace was poured out..." Written at "Lord, I have cried," at Glory...*
 
-*Canon of the Feast, with the Heirmos to 6. The composition of Lord Cosmas. Tone 4.*
-*Ode 1. Heirmos:*
+*Canon of the Feast, with the Irmos to 6. The composition of Lord Cosmas. Tone 4.*
+*Ode 1. Irmos:*
 The choirs of Israel, with undrenched feet, having traversed the Red Sea and the watery deep, seeing the riders and captains of the enemy submerged therein, sang with joy: Let us sing unto our God, for He hath been glorified.
 
 *Troparion:*
@@ -44,7 +44,7 @@ Today Christ, having shone forth clearly upon Mount Tabor with divine radiance a
 
 *Another Canon of the Holy Apostle, to 8.*[^268]
 *Whose acrostic is: "With songs I hymn thee, O Matthias, friend of Christ." The composition of Theophanes. Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone hath been gloriously glorified.
 
 *Troparion:*
@@ -60,7 +60,7 @@ Obeying the laws of the Master, O blessed one, with the net of thy tongue thou d
 He shall save me, having received the Divine Word in goodness, Who willed to become incarnate from thy womb, O pure Virgin Mother.
 
 *Katavasia of the Feast: The choirs of Israel...*
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 === LEAF p103 ===
 
@@ -72,7 +72,7 @@ Having clothed Thyself with the whole Adam, O Christ, Thou didst change and enli
 *Troparion:*
 He Who of old in the wilderness guided Israel by a fiery pillar and a cloud, today upon Mount Tabor, Christ hath ineffably shone forth in light.
 
-*Another Canon. Ode 3. Heirmos:*
+*Another Canon. Ode 3. Irmos:*
 Thou art the confirmation of those that flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit doth hymn Thee.
 
 *Troparion:*
@@ -102,7 +102,7 @@ By the lightnings of thy divine words thou didst burn up the deceit of evil; tho
 *Glory... Both now... of the Feast, the same tone [Tone 8], Podoben: "That which was commanded" (Повелѣ́нное):*
 The lightning hidden beneath the flesh of Thy essence and Thy divine splendor, Thou didst show forth upon the holy mountain, O Benefactor, shining unto the disciples who were with Thee; and having understood Thy glory to be unendurable, they cried aloud: Holy art Thou! For being unapproachable, Thou wast seen in the flesh by the world, O only Lover of mankind.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard of Thy glorious dispensation, O Christ God, that Thou wast born of the Virgin, that Thou mightest deliver from deception those who cry: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -117,7 +117,7 @@ Conversing with Thee, they stood before Thee as servants, unto Thee Master Chris
 *Troparion:*
 They proclaimed the glory to come through Thy Cross, having come unto Tabor: Moses who of old foresaw Thee in the fire and the bush, and Elias who was taken up in the fiery chariot, O Christ.
 
-*Another Canon. Ode 4. Heirmos:*
+*Another Canon. Ode 4. Irmos:*
 I heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and I glorified Thy Divinity.
 
 *Troparion:*
@@ -132,7 +132,7 @@ By the divine word thou didst renew the withered hearts, O glorious one, teachin
 *Theotokion:*
 O vessel of virginity, and dwelling-place of the uncontainable Nature, enlighten my soul, darkened by many passions.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou Who from light didst cleave the first-born light, that Thy works might hymn Thee in light, O Christ the Creator: in Thy light direct our paths.
 
 *Troparion:*
@@ -149,7 +149,7 @@ The immutable Nature, mingled with the human, abundantly baring the light of imm
 *Troparion:*
 When the disciples beheld Thee, the Everlasting Radiance, shining forth in the Father's glory, O Christ, they cried unto Thee: In Thy light direct our paths.
 
-*Another Canon. Ode 5. Heirmos:*
+*Another Canon. Ode 5. Irmos:*
 Why hast Thou cast me away from Thy face, O Never-setting Light, and an alien darkness hath covered me, the wretched one? But turn me back, and unto the light of Thy commandments direct my paths, I pray Thee.
 
 *Troparion:*
@@ -164,7 +164,7 @@ As divine salt thou wast cast into the world, O blessed one, Apostle Matthias, c
 *Theotokion:*
 Adam stripped off the unseemly garments and ancient deadness through thy most pure childbirth, O Virgin, Bride of God, and was clothed with a holy and true garment, nowise defiled by passions.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 When I was afflicted, I cried unto the Lord, and the God of my salvation heard me.
 
 *Troparion:*
@@ -176,7 +176,7 @@ Having ascended Mount Tabor, Thou wast transfigured, O Christ, and having darken
 *Troparion:*
 Knowing Thee to be God, the glorious Apostles, being amazed on Tabor, O Christ, bowed their knees.
 
-*Another Canon. Ode 6. Heirmos:*
+*Another Canon. Ode 6. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the deep of evils, I pray Thee; for unto Thee have I cried, and do Thou hear me, O God of my salvation.
 
 *Troparion:*
@@ -198,7 +198,7 @@ Thy sound, going forth like a radiant sun into all the world, enlightens the Chu
 *Ikos:*
 Grant me holy speech, O Lord, Who didst fashion the nature of water, and strengthen my heart, O Merciful One, Who didst establish the earth by Thy word; and enlighten my thought, O Thou Who clothest Thyself with light as with a garment: that I may strive to speak and sing, worthily to honor Thine Apostle Matthias, O Most Merciful One.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Abrahamic children of old in Babylon trampled down the furnace flame, crying aloud in hymns: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -213,7 +213,7 @@ When Peter saw Thee shining forth in unapproachable light upon Mount Tabor, O Ch
 *Troparion:*
 Being with the Author of life, Christ, when He sent forth the light of His form, the sons of Zebedee thundered: Blessed art Thou, O God of our fathers!
 
-*Another Canon. Ode 7. Heirmos:*
+*Another Canon. Ode 7. Irmos:*
 The Hebrew children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying: Blessed art Thou, O Lord God, unto ages.
 
 *Troparion:*
@@ -228,7 +228,7 @@ By the power of the Almighty God, the wiles of the enemy grew weak before the pr
 *Theotokion:*
 Behold, the Virgin whom the great Isaiah proclaimed by the Spirit conceived God in her womb and brings Him forth; unto Whom we sing: O Lord God, blessed art Thou!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 In Babylon the children, inflamed with divine zeal, manfully trampled upon the threat of the tyrant and the flame; and cast into the midst of the fire, being bedewed, they sang: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -246,7 +246,7 @@ The face of Moses was once glorified in appearance because of the divine vision;
 *Troparion:*
 Beholding Christ enveloped by a luminous cloud upon Tabor, the disciples, falling face down upon the earth, being enlightened in mind, sang of Him together with the Father and the Spirit: Bless the Lord, all ye works of the Lord!
 
-*Another Canon. Ode 8. Heirmos:*
+*Another Canon. Ode 8. Irmos:*
 Sevenfold did the Chaldean tyrant furiously heat the furnace for the godly; but seeing them saved by a greater power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
 *Troparion:*
@@ -265,7 +265,7 @@ the ineffable divine glory of the Only-begotten, O all-wise Matthias, lightning 
 *Theotokion:*
 Beyond nature thou didst conceive, beyond word thou didst bear the Creator of human nature Who became man, yet was not separated from the Father, O pure Sovereign Lady; Whom all creation hymns: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thy childbirth was shown forth incorrupt; God came forth from thy loins, and appeared flesh-bearing upon earth and lived among men: therefore, O Birthgiver of God, we all magnify thee.
 
 *Troparion:*
@@ -280,7 +280,7 @@ Having seen strange and most marvelous things, and having heard the Father’s v
 *Troparion:*
 O immutable Image of Him Who is, immovable, unalterable Seal, Son, Word, Wisdom, and Arm, Right Hand and Power of the Most High, we hymn Thee together with the Father and the Spirit.
 
-*Another Canon. Ode 9. Heirmos:*
+*Another Canon. Ode 9. Irmos:*
 Every ear was terrified at the ineffable condescension of God: that the Most High voluntarily descended even unto the flesh, becoming man from a virginal womb: therefore, O most pure Birthgiver of God, we the faithful magnify thee.
 
 *Troparion:*

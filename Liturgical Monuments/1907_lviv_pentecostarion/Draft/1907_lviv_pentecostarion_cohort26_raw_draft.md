@@ -1,5 +1,5 @@
 === LEAF p251 ===
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Him Who preserved the Children in the fiery burning furnace, and descended unto them in the form of an Angel: praise ye the Lord, and supremely exalt Him unto all ages!
 
@@ -21,7 +21,7 @@ Thy treasure difficult to attain, kept secret, Thomas hath opened unto us: for t
 *Magnify, O my soul, Him Who came forth as man from hades, and granted us the Resurrection.*
 *Magnify, O my soul, Him Who assured the disbelief of Thomas.*
 
-*Then the Heirmos:*
+*Then the Irmos:*
 
 Thee, the radiant lamp, and Mother of God, the most marvelous glory, and higher than all creatures, in hymns we magnify.
 
@@ -80,7 +80,7 @@ When the disciples were going up into the mountain for the earthly ascension, th
 
 *Instead of "It is truly meet", we chant:*
 *The Angel cried aloud unto her that is full of grace: Pure Virgin, rejoice! And again I say, rejoice! Thy Son is risen on the third day from the tomb, and hath raised the dead: O ye people, make merry!*
-*Then the Heirmos: "Shine, shine..." And when the priest says: "With the fear of God...", we say: "Blessed is He that comes in the name of the Lord; God is the Lord and hath appeared unto us." The priest: "O God, save Thy people..."; and instead of the troparion: "We have seen the true Light", we chant: "Christ is risen...", once; and so until the Apodosis of Pascha. And the rest of the Liturgy takes place according to custom. And at the dismissal, when he says: "Glory to Thee, O Christ God, our hope, glory to Thee", we say: "Christ is risen...", thrice. Then the dismissal of the Liturgy according to custom.*
+*Then the Irmos: "Shine, shine..." And when the priest says: "With the fear of God...", we say: "Blessed is He that comes in the name of the Lord; God is the Lord and hath appeared unto us." The priest: "O God, save Thy people..."; and instead of the troparion: "We have seen the true Light", we chant: "Christ is risen...", once; and so until the Apodosis of Pascha. And the rest of the Liturgy takes place according to custom. And at the dismissal, when he says: "Glory to Thee, O Christ God, our hope, glory to Thee", we say: "Christ is risen...", thrice. Then the dismissal of the Liturgy according to custom.*
 
 *At the Liturgy we begin the Typika [Beatitudes], and we chant at the Beatitudes, from the Canon of the Feast, Odes 3 and 6.*
 *After the Entrance, the Troparion: "Though the tomb was sealed..."; Glory... Both now and for ever and unto ages of ages. Amen., the Kontakion: "With an inquisitive right hand..."*
@@ -158,7 +158,7 @@ After eight days from Thy Rising, O Lord, Thou didst appear unto Thy disciples i
 *Thus takes place the order of Vespers on all Sundays of Holy Pentecost.*
 *From today we say Small Compline. And we chant the Supplicatory Canon of the Most Holy Mother of God in the Octoechos, and the triodia of the Triodion of the day, the creation of Lord Joseph.[^456] Wherever we recite a triodion, the ode of the Canon of the Mother of God is omitted.*
 *After "It is truly meet", and after "Our Father...", we say the Kontakion of the Feast, throughout the entire Pentecostarion.*
-*At the Liturgies, there is chanted at the Beatitudes, from the Canon of the Feast of the Sunday, the assigned ode for each day, with the Heirmos, to 6.*
+*At the Liturgies, there is chanted at the Beatitudes, from the Canon of the Feast of the Sunday, the assigned ode for each day, with the Irmos, to 6.*
 *Thus: on Monday, Ode 1; on Tuesday, Ode 4; on Wednesday, Ode 5; on Thursday, Ode 7; on Friday, Ode 8; on Saturday, Ode 9.*
 
 === LEAF p255 ===
@@ -196,7 +196,7 @@ Having touched with his hand the unendurable Side, Thomas the Twin was not consu
 *Glory... Both now and for ever and unto ages of ages. Amen. The same. And a reading.*
 
 *Then: "Having beheld the Resurrection of Christ...", once, and Psalm 50.*
-*For thus we do until the Ascension of the Lord. And we make the beginning from the heirmoi, which we also repeat; and we chant the troparia to 6, and 4 of the saint from the Menaion.*
+*For thus we do until the Ascension of the Lord. And we make the beginning from the irmoi, which we also repeat; and we chant the troparia to 6, and 4 of the saint from the Menaion.*
 *After the Third Ode, the Kontakion and Sessional Hymn of the saint; Glory... Both now and for ever and unto ages of ages. Amen., Sessional Hymn of the Feast.*
 *After the Sixth Ode, the Kontakion and Ikos of the Feast. And we recite the Magnifications ["More honorable than the Cherubim"].*
 *After the Ninth Ode, the Exaposteilarion of the Feast, twice; Glory... of the saint, if there is one; Both now and for ever and unto ages of ages. Amen., the other Exaposteilarion of the Feast.*
@@ -267,7 +267,7 @@ When the disciples were doubting, on the eighth day the Savior stood in the plac
 *On Monday of Thomas Week, the Triodion,*
 *whose acrostic is: ᾄδει δὲ σὲ Ἰωσήφ, that is: JOSEPH ALSO HYMNS THEE.*[^462]
 
-*Tone 1. Ode 1. Heirmos:*
+*Tone 1. Ode 1. Irmos:*
 
 Thy victorious right hand hath been glorified in power in manner becoming God: for it, O Immortal One, being almighty, shattered the adversaries, having made a new way through the deep for the Israelites.
 
@@ -288,7 +288,7 @@ O Compassionate Christ, Who for my sake wast willingly even unto hades: having r
 
 Having beheld Christ risen in the flesh from the dead, O Mother of God, thou didst rejoice: entreat Him also to grant me now joy-making weeping, that I may then find divine consolation, O Pure One!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 In the furnace the Children of Israel, as in a crucible, in the beauty of piety shone purer than gold, saying: Bless the Lord, all ye works of the Lord; praise the Lord, and supremely exalt Him unto all ages!
 
@@ -310,7 +310,7 @@ Bound with the cords of sins, loose me, O Christ, and illumine me with the divin
 
 O Virgin, who didst bear in thine arms Christ incarnate from thee: entreat Him now to accept me also, who have wandered in every dissolute way of life and through innumerable sins, my sluggish disposition always meeting me!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 The unburnt bush showed the types of thy pure childbearing, being burned with fire and yet unconsumed; and now we pray thee to quench the furnace of temptations raging against us: that we may unceasingly magnify thee, O Mother of God!
 

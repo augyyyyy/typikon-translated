@@ -101,7 +101,7 @@ When Gabriel proclaimed unto thee, O Virgin, "Rejoice!", with the voice the Mast
 
 *On Sunday at the Midnight Office, the Canon to the Holy and Life-Originating Trinity (fol. 4):*[^6]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Thy victorious right hand in God-befitting manner...[^7]
 
 *Troparion:*
@@ -118,7 +118,7 @@ The unbegotten Father is figurative mind, named most wise; while the Word, co-un
 
 === LEAF p9 ===
 [Sunday.]
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Thou Who alone knowest the weakness of human nature...[^8]
 
 *Troparion:*
@@ -141,7 +141,7 @@ O All-Effecting Trinity and All-Good Unity, receive the supplications of those w
 *Theotokion:*
 Have mercy on us who cry unto thee, O Most Holy, Pure One, who cry night and day: Cleanse our transgressions, for thou hast a Merciful One Who hears thy supplications; encompass us, therefore, with a motherly prayer.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Mount overshadowed by the grace of God...[^10]
 
 *Troparion:*
@@ -160,7 +160,7 @@ Having created us according to Thine image and likeness...
 *Theotokion:*
 Thou didst bear One of the Trinity, O Most Pure Lady, the Most Sovereign Son, Who was incarnate for our sake of thee, illuminating earthborn mortals with the unwaning and holy light of the Tri-Radiant Godhead.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 By the illumination of the brilliance of Thy coming...[^11]
 
 *Troparion:*
@@ -175,7 +175,7 @@ Father, and Son, and Holy Spirit: one Nature and Godhead do we, the faithful, gl
 *Theotokion:*
 All the prophetic sayings prefigured thy childbearing, O Most Pure Lady: ineffable and inexplicable; whereby we came to know, being mystically taught, of the single and tri-radiant Godhead.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The lowest abyss has encompassed us...[^13]
 
 *Troparion:*

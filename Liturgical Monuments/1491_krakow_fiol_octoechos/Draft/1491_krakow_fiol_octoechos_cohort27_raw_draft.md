@@ -24,7 +24,7 @@ of incorruption from Thee, our God. For having Thy strength, they cast down the 
 
 *Theotokion:* Nurtured in the temple in the Holy of Holies, clothed with faith and wisdom, and having preserved undefiled virginity, the Archistrategos Gabriel brought greeting from heaven: Rejoice, thou full of grace; rejoice, O most glorious one, the Lord is with thee!
 
-*On Thursday, Canon to the Apostles on 4, and to Saint Nicholas on 4. Canon of the Apostles, Tone 4. Ode 1. Heirmos:*
+*On Thursday, Canon to the Apostles on 4, and to Saint Nicholas on 4. Canon of the Apostles, Tone 4. Ode 1. Irmos:*
 
 The choirs of Israel with unwet feet, traversing the deep of the Red Sea, and beholding the three-tiered captains, their enemies, drowned, sang with gladness: Let us sing unto our God, for He hath been glorified!
 
@@ -34,7 +34,7 @@ The choirs of Israel with unwet feet, traversing the deep of the Red Sea, and be
 
 *Theotokion:* He that is uncircumscribed in the bosom of the Father is bodily nourished in the bosom of a Mother; and after childbirth having preserved the pure Virgin beyond understanding, unto Him let us sing in harmony, unto our God, for He hath been glorified!
 
-*Another Canon to Saint Nicholas. Ode 1. Heirmos:* The mighty captains...[^300]
+*Another Canon to Saint Nicholas. Ode 1. Irmos:* The mighty captains...[^300]
 
 === LEAF p263 ===
 *Troparion 1 (Saint Nicholas):* Having inherited the sorrowless life, O blessed one, and ever enjoying spiritual joy, drive away all sorrow, I pray thee, from my soul, that with rejoicing I may glorify thee, O holy Father Nicholas!
@@ -47,7 +47,7 @@ The choirs of Israel with unwet feet, traversing the deep of the Red Sea, and be
 
 *Katavasia:* O Thou Who wast born of the Virgin, drown the three parts of my soul, I pray Thee, in the depth of dispassion, as of old the mighty captains, that in the mortification of the body, as upon a timbrel, I may sing unto Thee a triumphal song!
 
-*Ode 3. Canon of the Apostles. Heirmos:*
+*Ode 3. Canon of the Apostles. Irmos:*
 
 For the barren Church of the Gentiles hath borne many children, and the assembly of seven is grown feeble; let us sing unto our marvelous God: Holy art Thou, O Lord!
 
@@ -60,7 +60,7 @@ by the divine command!
 
 *Theotokion:* Human minds cannot declare thy childbirth that is beyond understanding, O Virgin; for ineffably in thy womb hast thou conceived the Word of the primal Mind, O pure Mother of God!
 
-*Canon to Saint Nicholas. Ode 3. Heirmos:* Not in wisdom...
+*Canon to Saint Nicholas. Ode 3. Irmos:* Not in wisdom...
 
 *Troparion 1 (Saint Nicholas):* Manifest a weapon cutting down adversary foes, and preserve us unharmed from their temptations, doing the will of God!
 
@@ -72,7 +72,7 @@ by the divine command!
 
 *Katavasia:* Not in wisdom, nor in power, nor in riches do we boast, but in Thine hypostatic Wisdom, O Father, for there is none holy beyond Thee, O Lover of mankind!
 
-*Ode 4. Canon of the Apostles. Heirmos:*
+*Ode 4. Canon of the Apostles. Irmos:*
 
 For the sake of the love of Thine image, O Merciful One, Thou didst stand upon Thy Cross, and the nations melted away; for Thou art our God, our strength and our praise!
 
@@ -85,7 +85,7 @@ For the sake of the love of Thine image, O Merciful One, Thou didst stand upon T
 === LEAF p265 ===
 glory of Apostles, adornment of passion-bearers, with them pray that He may save us who faithfully praise thee!
 
-*Canon to Saint Nicholas. Ode 4. Heirmos:* He that sits in glory...
+*Canon to Saint Nicholas. Ode 4. Irmos:* He that sits in glory...
 
 *Troparion 1 (Saint Nicholas):* Thy glorious name everywhere we glorify through glorious divine miracles, O adornment and praise of hierarchs, who honor thee with joyful songs!
 
@@ -97,7 +97,7 @@ glory of Apostles, adornment of passion-bearers, with them pray that He may save
 
 *Katavasia:* He that sits in glory...
 
-*Ode 5. Canon of the Apostles. Heirmos:*
+*Ode 5. Canon of the Apostles. Irmos:*
 
 Send down enlightenment upon us, O Lord, and loose the vapour of sinful gloom, O Good One, and grant us Thy peace, O Lover of mankind!
 
@@ -110,7 +110,7 @@ Send down enlightenment upon us, O Lord, and loose the vapour of sinful gloom, O
 === LEAF p266 ===
 our God!
 
-*Canon to Saint Nicholas. Ode 5. Heirmos:* The ungodly shall not see Thy glory...
+*Canon to Saint Nicholas. Ode 5. Irmos:* The ungodly shall not see Thy glory...
 
 *Troparion 1 (Saint Nicholas):* Having set like the sun, thou didst shine forth with the radiant rays of thy miracles, enlightening the whole world under the sun with wonders![^304]
 
@@ -122,7 +122,7 @@ our God!
 
 *Katavasia:* The ungodly shall not see Thy glory, O Christ; but we, rising early at night, sing of Thee, the Only-Begotten, the Father's radiance of God's glory, O Lover of mankind!
 
-*Ode 6. Canon of the Apostles. Heirmos:*
+*Ode 6. Canon of the Apostles. Irmos:*
 
 Prefiguring the three-day burial, the Prophet Jonah prayed in the whale: Deliver me from corruption, O Jesus, King of powers!
 
@@ -133,7 +133,7 @@ Prefiguring the three-day burial, the Prophet Jonah prayed in the whale: Deliver
 === LEAF p267 ===
 *Theotokion:* O Most Holy Mother of God, praise of Apostles and Martyrs, ineffable adornment of Prophets, with them pray, to deliver us from all affliction!
 
-*Canon to Saint Nicholas. Ode 6. Heirmos:* I came into the depths...
+*Canon to Saint Nicholas. Ode 6. Irmos:* I came into the depths...
 
 *Troparion 1 (Saint Nicholas):* Strengthen us by thy power, O divinely wise one, that we may be able to destroy the visible enemy, from whose grievous harm deliver us by thy prayers, O Nicholas!
 
@@ -147,7 +147,7 @@ Prefiguring the three-day burial, the Prophet Jonah prayed in the whale: Deliver
 
 *Kontakion of the Apostles, Tone 2:* The steadfast and divinely-speaking preachers, the summit of Thy disciples, O Lord, Thou hast received into the enjoyment of Thy good things and repose; for Thou didst accept their labors and death above every whole burnt-offering, O Thou Who alone knowest the secrets of the heart!
 
-*Ode 7. Canon of the Apostles. Heirmos:*
+*Ode 7. Canon of the Apostles. Irmos:*
 
 The children of Abraham of old in Babylon, trampling upon the flame of the furnace, rejoiced, singing: Blessed art Thou, O God of our fathers![^305]
 
@@ -158,7 +158,7 @@ The children of Abraham of old in Babylon, trampling upon the flame of the furna
 
 *Theotokion:* Thou art the Orient of the noetic Sun, having appeared as Mother, and thou enlightenest all, O all-glorious Virgin Mother of God!
 
-*Canon to Saint Nicholas. Ode 7. Heirmos:* Unto the youths...
+*Canon to Saint Nicholas. Ode 7. Irmos:* Unto the youths...
 
 *Troparion 1 (Saint Nicholas):* Entreat the Creator of all, Who alone rests in the Saints, to cleanse us and to send forth His rich mercies!
 
@@ -170,7 +170,7 @@ The children of Abraham of old in Babylon, trampling upon the flame of the furna
 
 *Katavasia:* The three youths in Babylon, turning the tyrant's command into foolishness, standing in the midst of the flames, sang: Blessed art Thou, O Lord God of our fathers!
 
-*Ode 8. Canon of the Apostles. Heirmos:*
+*Ode 8. Canon of the Apostles. Irmos:*
 
 Bless the Lord, all ye works of God and all creation; ye holy and humble of heart, sing and highly exalt Him!
 
@@ -183,7 +183,7 @@ by the Spirit, highly exalting Christ unto ages of ages!
 
 *Theotokion:* O urn that contained the divine manna, O pure one, in songs we faithful cry: Rejoice, thou full of grace, Mother, praise of Apostles and Martyrs!
 
-*Canon to Saint Nicholas. Ode 8. Heirmos:* Unto the Redeemer...
+*Canon to Saint Nicholas. Ode 8. Irmos:* Unto the Redeemer...
 
 *Troparion 1 (Saint Nicholas):* Eloquently proclaiming divine things, O Nicholas, thou didst gloriously stop the mouths of the lawless, and deliver from the grievous malice of Arius, singing gloriously: Bless the Lord, all ye works of the Lord, and sing!
 
@@ -195,7 +195,7 @@ by the Spirit, highly exalting Christ unto ages of ages!
 
 *Katavasia:* O almighty Redeemer of all, having descended into the midst of the flame, Thou didst refresh them that believed, and taught them to sing: Bless the Lord, all ye works of the Lord, sing and highly exalt Him!
 
-*Ode 9. Canon of the Apostles. Heirmos:*
+*Ode 9. Canon of the Apostles. Irmos:*
 
 Thy childbirth was revealed as incorrupt: God came forth from thy womb, appearing in the flesh, and dwelt on earth with men; therefore, O Mother of God, we all magnify thee!
 
@@ -206,7 +206,7 @@ Thy childbirth was revealed as incorrupt: God came forth from thy womb, appearin
 
 *Theotokion:* Having come forth from the Father's bosom, the Word was received in thy womb without seed, O Virgin; Him the assembly of Apostles and Martyrs sing, and in the Spirit unceasingly we magnify thee!
 
-*Canon to Saint Nicholas. Ode 9. Heirmos:* Eve indeed by the disease of disobedience...
+*Canon to Saint Nicholas. Ode 9. Irmos:* Eve indeed by the disease of disobedience...
 
 *Troparion 1 (Saint Nicholas):* Ever doth the shrine of thy grace, O venerable one, pour forth healings unto the faithful who come with love; O Nicholas, thou deliverest from every disease and temptation; therefore we all bless thee!
 

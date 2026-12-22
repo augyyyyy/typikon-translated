@@ -3,7 +3,7 @@
 
 *Both now... Theotokion:* The Church proclaims thy childbearing, O Virgin Bride of God, with orthodox teachings and divine realities; for it venerates the image of the incarnation of thy Son.
 
-*Ode 3. Heirmos:* The stone which the builders rejected, the same is become the head of the corner. This is the stone upon which Christ established the Church, which He redeemed from the nations.
+*Ode 3. Irmos:* The stone which the builders rejected, the same is become the head of the corner. This is the stone upon which Christ established the Church, which He redeemed from the nations.
 
 *Troparion 1:* Possessing the glory of virginity, thou wast clothed with the grace of the Holy Spirit, O most pure Mary, shown forth as the Theotokos; a new and hidden mystery: for how, having given birth unto God in the flesh, dost thou remain a virgin?
 
@@ -14,7 +14,7 @@
 
 *Both now... Theotokion:* It was sung of old by the Prophets that thy virginity should bring forth in time the Timeless One, and the Word beyond word, One of the Trinity, Christ our God; Whose images the Church venerates, O pure Mother.
 
-*Ode 4. Heirmos:* Foreseeing in the Spirit the incarnation of the Word, O Prophet Habakkuk, thou didst proclaim, crying aloud: When the years draw near, Thou shalt be known; when the time is come, Thou shalt be shown forth. Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Foreseeing in the Spirit the incarnation of the Word, O Prophet Habakkuk, thou didst proclaim, crying aloud: When the years draw near, Thou shalt be known; when the time is come, Thou shalt be shown forth. Glory to Thy power, O Lord!
 
 *Troparion 1:* The seven-light mirror of the divine Prophets in manifold ways sings of thy foreshadowings; and we, having in deed received the signs of thine outcome, seeing by realities that thou art truly the Theotokos, believe.
 
@@ -28,7 +28,7 @@
 
 *Both now... Theotokion:* Blessed is the tongue, O all-lauded and Pure One, which hath been deemed worthy to honor thy childbearing faithfully with orthodoxy, teaching, and works, truly manifesting all the images of the incarnation of thy Son.
 
-*Ode 5. Heirmos:* Rising early from the night, we hymn Thee, O Christ God, Who becamest poor for our sake, and didst endure the Cross and death in the flesh.
+*Ode 5. Irmos:* Rising early from the night, we hymn Thee, O Christ God, Who becamest poor for our sake, and didst endure the Cross and death in the flesh.
 
 *Troparion 1:* Mystically in secret did Moses show thee forth as the unburned bush, O Lady Theotokos! For thy material womb was not consumed by the Godhead.
 
@@ -39,7 +39,7 @@
 
 *Both now... Theotokion:* He Who was born of the Virgin is One in two essences: as invisible God, and as man Who willingly for our sake became like unto men.
 
-*Ode 6. Heirmos:* Imitating the Prophet Jonah, I cry aloud: Deliver my life from corruption, O Good One, and save me, O Savior of the world, who cry: Glory to Thee!
+*Ode 6. Irmos:* Imitating the Prophet Jonah, I cry aloud: Deliver my life from corruption, O Good One, and save me, O Savior of the world, who cry: Glory to Thee!
 
 *Troparion 1:* The Prophet beholds thee as the spiritual seven-branched lampstand, O Virgin, manifestly showing forth the operations of the Spirit shining within thee.
 
@@ -57,7 +57,7 @@ Pilot my wretched life, O Pure One, and have compassion, O All-immaculate One, u
 === LEAF p53 ===
 *Sessional Hymn (continued):* ...through many transgressions into the abyss of perdition; and in the hour of death deliver me from the slandering demons and from the dreadful reckoning.
 
-*Ode 7. Heirmos:* The fire touched not nor troubled Thy youths in the furnace, O Savior; then the three, as with one mouth, sang and blessed, saying: Blessed is the God of our fathers!
+*Ode 7. Irmos:* The fire touched not nor troubled Thy youths in the furnace, O Savior; then the three, as with one mouth, sang and blessed, saying: Blessed is the God of our fathers!
 
 *Troparion 1:* Thou wast shown forth exceedingly adorned with virtues, O Bride of God, with the glory and honor of virginity; most comely indeed is thy beauty in its majesty; truly the Lord, as Lover, took thee unto Himself as His divine Mother.
 
@@ -68,7 +68,7 @@ Pilot my wretched life, O Pure One, and have compassion, O All-immaculate One, u
 
 *Both now... Theotokion:* I honor the union of Thine incarnation, O Christ, and in a manner becoming God I venerate the image thereof; for being the eternal God, Thou becamest unchangeable man from the Virgin, Himself perfect in both.
 
-*Ode 8. Heirmos:* Him before Whom the Angels and all the hosts tremble as Creator and Lord: praise, ye priests; glorify, ye youths; bless, ye people; and supremely exalt Him unto all ages!
+*Ode 8. Irmos:* Him before Whom the Angels and all the hosts tremble as Creator and Lord: praise, ye priests; glorify, ye youths; bless, ye people; and supremely exalt Him unto all ages!
 
 *Troparion 1:* Let the divine hierurgy of God be praised, whereby the world was delivered from corruption; arise, all ye who of old were fallen; for Mary hath given birth unto Christ the Salvation.
 
@@ -80,7 +80,7 @@ Pilot my wretched life, O Pure One, and have compassion, O All-immaculate One, u
 *Both now... Theotokion:* Circumscribe not the Godhead, lie not, ye blind! For It is simply invisible and unseeable; but depicting the image of the flesh, I venerate it, and in faith I glorify the Virgin who gave birth unto the Lord.
 
 === LEAF p54 ===
-*Ode 9. Heirmos:* The luminous cloud, into which the Master of all descended as rain from heaven upon the fleece, and was incarnate for our sake, the Unoriginate becoming man: her do we all magnify as the pure Mother of our God.
+*Ode 9. Irmos:* The luminous cloud, into which the Master of all descended as rain from heaven upon the fleece, and was incarnate for our sake, the Unoriginate becoming man: her do we all magnify as the pure Mother of our God.
 
 *Troparion 1:* Rejoice, O Mary, great wonder of all creation! Rejoice, daughter indeed of David, yet Mother of the Lord! Rejoice, song of Gabriel! Rejoice, refuge and confirmation, and help unto all sinners upon earth, O Most Holy One!
 
@@ -133,7 +133,7 @@ Leaping in his mother's womb, O Pure One, John recognized by divine grace God ca
 === LEAF p56 ===
 *Penitential Canon.*
 *Whose acrostic is: Receive, O Christ, the supplication of my words. A composition of Joseph.*
-*Tone 1. Ode 1. Heirmos:* Let us all sing a triumphant song unto God, Who hath wrought marvelous wonders with His high arm, and saved Israel; for He hath been glorified.
+*Tone 1. Ode 1. Irmos:* Let us all sing a triumphant song unto God, Who hath wrought marvelous wonders with His high arm, and saved Israel; for He hath been glorified.
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
 
@@ -152,7 +152,7 @@ Leaping in his mother's womb, O Pure One, John recognized by divine grace God ca
 
 *Another Canon to the Holy Great Prophet, Forerunner, and Baptist John.*
 *Whose acrostic is: Hear the voice of those who cry unto thee, O Blessed One.*
-*Tone 1. The Heirmos the same.*
+*Tone 1. The Irmos the same.*
 *Refrain: Holy Forerunner and Baptist of the Savior, John, pray to God for us.*
 
 *Troparion 1:* Thou wast the voice of the Word, O Blessed One! Therefore accept our voices which we raise unto thee, O Forerunner, delivering us from evils by thy mediation.
@@ -166,7 +166,7 @@ Leaping in his mother's womb, O Pure One, John recognized by divine grace God ca
 === LEAF p57 ===
 *Theotokion (continued):* ...heal the chronic passions of my all-wretched soul.
 
-*Ode 3. Heirmos:* The stone which the builders rejected, the same is become the head of the corner. This is the stone upon which Christ established the Church, which He redeemed from the nations.
+*Ode 3. Irmos:* The stone which the builders rejected, the same is become the head of the corner. This is the stone upon which Christ established the Church, which He redeemed from the nations.
 
 *Troparion 1:* Behold my weakness, O Thou Who didst clothe Thyself therewith! Behold the grievous deformity of my soul, and give ear unto my voice, O most merciful Christ, and transform this unseemliness into goodly beauty, O Savior!
 
@@ -180,7 +180,7 @@ Leaping in his mother's womb, O Pure One, John recognized by divine grace God ca
 
 *Theotokion:* Thou givest birth unto Him Whom the Father begat before all ages; thou nourishest the Nourisher, knowing not the trial of man. Most glorious wonder, new mystery, O Full of Grace! Therefore every soul of the faithful glorifies thee.
 
-*Another [Canon], the Heirmos the same.*
+*Another [Canon], the Irmos the same.*
 *Troparion 1:* Sacredly budding forth from a barren and unbearing woman, O Forerunner, thou wast shown to be fruitful in divine deeds; therefore make my heart, which is utterly barren, fruitful in good things, that in faith I may ever glorify thee.
 
 *Troparion 2:* Strengthen my heart with the heavenly Bread, O Blessed One, which is weakened by wicked thoughts, and grant me zealously to fulfill the desires of the all-compassionate God, so that with steadfast faith I may ever praise thee.
@@ -190,7 +190,7 @@ Leaping in his mother's womb, O Pure One, John recognized by divine grace God ca
 === LEAF p58 ===
 *Theotokion:* The Word, coming forth from thee fully clothed in flesh, O Theotokos, clothed Himself with whole Adam. Him therefore entreat, O Theotokos, to deliver us from all manner of tribulations and from the everlasting fire.
 
-*Ode 4. Heirmos:* Foreseeing in the Spirit the incarnation of the Word, O Prophet Habakkuk, thou didst proclaim, crying aloud: When the years draw near, Thou shalt be known; when the time is come, Thou shalt be shown forth. Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Foreseeing in the Spirit the incarnation of the Word, O Prophet Habakkuk, thou didst proclaim, crying aloud: When the years draw near, Thou shalt be known; when the time is come, Thou shalt be shown forth. Glory to Thy power, O Lord!
 
 *Troparion 1:* The wealth which Thou gavest me, O Christ, I squandered evilly, committing unseemly deeds, and I became naked, clothed in works of dishonor; therefore I cry unto Thee: Adorn me with the first robe, making me tender with divine grace.
 
@@ -204,7 +204,7 @@ Leaping in his mother's womb, O Pure One, John recognized by divine grace God ca
 
 *Theotokion:* The angelic hosts marveled beholding thee: how He Who is invisible of aspect became visible after our likeness from thee, O Virgin Parent of God! Him entreat to grant salvation unto all who in faith glorify thee.
 
-*Another [Canon], the Heirmos the same.*
+*Another [Canon], the Irmos the same.*
 *Troparion 1:* Having woven for thyself a robe of salvation in bodily nakedness, O Baptist of the Lord: clothe me, I pray thee, who am stripped of every good deed, with the garment of righteousness and gladness.
 
 *Troparion 2:* Rain down upon me a drop of salvation, O Forerunner, who am wasting away through the scorching heat of lusts, thou who didst immerse in the streams of the Jordan Jesus the Giver of life, the Torrent of delight, that I may glorify thee as is meet.
@@ -214,7 +214,7 @@ Leaping in his mother's womb, O Pure One, John recognized by divine grace God ca
 
 *Theotokion:* Thou hast been shown forth as a sanctified temple of God, Who beyond understanding dwelt within thee, O Virgin; entreat Him to cleanse us from sinful defilements, that we may be shown forth as a temple and dwelling-place of the Divine Spirit.
 
-*Ode 5. Heirmos:* Grant us Thy peace, O Son of God! For we know no other God beside Thee; we name Thy name, for Thou art the God of the living and of the dead.
+*Ode 5. Irmos:* Grant us Thy peace, O Son of God! For we know no other God beside Thee; we name Thy name, for Thou art the God of the living and of the dead.
 
 *Troparion 1:* I am filled with many and grievous fallings into sin, O Master compassionate and longsuffering! Have compassion on me, the condemned, and cast me not away from Thy presence.
 
@@ -228,7 +228,7 @@ Leaping in his mother's womb, O Pure One, John recognized by divine grace God ca
 
 *Theotokion:* In two wills, O All-immaculate One, thou didst bring forth One of the Most Holy Trinity, bearing one Hypostasis; Him diligently entreat, that we all may be saved.
 
-*Another [Canon], the Heirmos the same.*
+*Another [Canon], the Irmos the same.*
 *Troparion 1:* Thou didst settle in the wilderness, O Forerunner of Christ, even as Elijah of old; therefore establish my heart, which hath been desolated by transgressions, through divine diligence, O All-blessed One.
 
 *Troparion 2:* Having become an immovable pillar and rampart of the faithful, O great Forerunner of Christ: show my thought, which is shaken by the wiles of the deceiver, to be immovable.
@@ -240,7 +240,7 @@ Leaping in his mother's womb, O Pure One, John recognized by divine grace God ca
 
 *Theotokion:* David proclaims thee as Queen, a Virgin pure, O Most Pure One; therefore I pray thee: Make me an heir of the heavenly kingdom, that I may call thee blessed.
 
-*Ode 6. Heirmos:* Imitating the Prophet Jonah, I cry aloud: Deliver my life from corruption, O Good One, and save me, O Savior of the world, who cry: Glory to Thee!
+*Ode 6. Irmos:* Imitating the Prophet Jonah, I cry aloud: Deliver my life from corruption, O Good One, and save me, O Savior of the world, who cry: Glory to Thee!
 
 *Troparion 1:* The bones of my wretched soul have been crushed, and I have become weakened by the weight of many pleasures; but help me, O Christ, sole Help of all!
 
@@ -254,7 +254,7 @@ Leaping in his mother's womb, O Pure One, John recognized by divine grace God ca
 
 *Theotokion:* Manifested as the tabernacle of consecration, O Mary: sanctify my wretched soul alone defiled by pleasures, and make me a partaker of divine glory.
 
-*Another [Canon], the Heirmos the same.*
+*Another [Canon], the Irmos the same.*
 *Troparion 1:* O Baptist, who didst preach repentance upon earth: show me the paths of repentance guiding me unto the light, and deliver me from the abysses of deception.
 
 *Troparion 2:* Immersing the Abyss in river streams, dry up the abyss of my passions, granting me a fountain of tears, O Forerunner, preacher of Christ!
@@ -263,4 +263,4 @@ Leaping in his mother's womb, O Pure One, John recognized by divine grace God ca
 
 *Theotokion:* As the Mother of God and goodly among women, I pray thee diligently: Despise me not, O Pure One, but have compassion, and preserve me whole from all harm.
 
-*Ode 7. Heirmos:* The fire touched not nor troubled Thy youths in the furnace, O Savior; then the three, as with one mouth, sang and blessed, saying: Blessed is the God of our fathers!
+*Ode 7. Irmos:* The fire touched not nor troubled Thy youths in the furnace, O Savior; then the three, as with one mouth, sang and blessed, saying: Blessed is the God of our fathers!

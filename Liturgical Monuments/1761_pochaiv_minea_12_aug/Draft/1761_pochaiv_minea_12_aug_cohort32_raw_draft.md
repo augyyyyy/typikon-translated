@@ -131,10 +131,10 @@ Thy people celebrate today the deposition of thy precious sash, O all-hymned one
 *Sticheron, Tone 6:*
 The marvelous solemnities of the Orthodox having assembled today, let us faithful sing in psalmody, saying: "Arise, O Lord, into Thy rest, Thou and the ark of Thy holiness,"[^914] for Thou hast granted unto us, O Word, victory to honor the sash of Thy Mother; by her prayers, O all-powerful One, pacify the world and save our souls.
 
-*Two Canons: the first with its heirmos on 8; its acrostic:*
+*Two Canons: the first with its irmos on 8; its acrostic:*
 *With Thy strength gird me, O pure Virgin.*[^915]
-*A composition of Joseph.*[^916] *The heirmos twice, the troparia on 6. Tone 8.*
-*Ode 1. Heirmos:*
+*A composition of Joseph.*[^916] *The irmos twice, the troparia on 6. Tone 8.*
+*Ode 1. Irmos:*
 *The wonder-working staff of Moses, striking crosswise and dividing the sea, once drowned the chariot-driving Pharaoh, but saved the fleeing people of Israel, traveling on foot, as they sang a hymn unto God.*[^917]
 
 *Troparion:*
@@ -153,7 +153,7 @@ Thy people flee unto thy Son, O all-immaculate one, taking refuge beneath thy pr
 ...our souls.
 
 *Second Canon, on 4. Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Having traversed the Red Sea's deep on foot with dry feet in ancient times, Israel of old, by the hands of Moses stretched crosswise, conquered the power of Amalek in the wilderness.*[^918]
 
 *Troparion:*
@@ -170,7 +170,7 @@ Mystical aromas pour forth unto the honorable temple from the precious reliquary
 
 *Katavasia: Tracing the Cross...*[^921]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Lord, Supreme Fashioner of the heavenly vault and Builder of the Church: do Thou confirm me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind.*
 
 *Troparion:*
@@ -185,7 +185,7 @@ Thou wast a most beautifully adorned house, O pure one, for the Word incarnate o
 *Troparion:*
 We all honorably kiss thy precious sash with a glad heart, which is the honor of all the faithful, O Theotokos, for it touched thine all-honorable body.
 
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 *Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and refuge, and confirmation!*
 
 *Troparion:*
@@ -212,7 +212,7 @@ As a divine offering in the temple of God, O pure one, thou didst leave thy most
 *Tone 2, Podoben: "Thou Who Wast Raised Up" (Вознесы́йсѧ):*
 Thy Church brightly celebrates the deposition of thy precious sash, and diligently cries unto thee, O pure Virgin: Array all against the hostile power, cast down the arrogance of godless barbarians, and direct our life to do the Lord's divine desires.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing, Who didst not leave the bosom of the Father, and didst visit our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!*[^922]
 
 *Troparion:*
@@ -233,7 +233,7 @@ An abundant gift was brought unto thy city: thy precious sash, O all-immaculate 
 *Troparion:*
 The shadows of the Law and the riddles of the Prophets foretold that thou, O all-pure one, wouldst be the true Mother unto God, through whom the curse vanished and complete blessing blossomed forth, and saving grace unto those who sing unto thee with faith and love.
 
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 *Beholding Thee lifted up upon the Cross, O Sun of Righteousness, the Church stood in her station, worthily crying aloud: Glory to Thy power, O Lord!*[^923]
 
 *Troparion:*
@@ -248,7 +248,7 @@ From earth unto heaven doth thy divine sash lift us up, O Mother of God, who are
 *Troparion:*
 Lo, an inexhaustible grace! Come, all ye who love the feast, with a zealous heart draw forth the streams that abundantly flow from the precious reliquary of the all-pure Mother.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Therefore hast Thou cast me away from Thy presence, O Light never-setting, and an alien darkness hath covered me, wretched one? But turn me back, and direct my paths toward the light of Thy commandments, I pray Thee.*[^924]
 
 *Troparion:*
@@ -264,7 +264,7 @@ Thy holy temple is known unto all as another paradise, having in its midst thy s
 Thou wast the cloud of divine rain, O all-immaculate one, distilling the water of salvation, bringing the earth made sterile by sins unto the bearing of the fruits of piety; therefore we faithfully glorify thee.
 
 === LEAF p320 ===
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 *Thou, O my Lord, didst come into the world as Light, a holy Light turning from gloomy ignorance those who hymn Thee with faith.*[^925]
 
 *Troparion:*
@@ -279,7 +279,7 @@ By thy power faithful rulers are arrayed; thy city, praising thee as a bond, O T
 *Troparion:*
 Truly known was thy grace revealed, O all-pure one, working miracles and signs throughout all the earth most gloriously.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *The abyss of sins and tempest of transgressions confounds me, and hurries me into the depths of dire despair; but stretch forth Thy strong hand unto me, as unto Peter, O Guide, and save me!*[^926]
 
 *Troparion:*
@@ -294,7 +294,7 @@ Let every soul rejoice, having gathered in thy holy temple, and beholding therei
 *Troparion:*
 Strengthen our hearts, O pure one, overlooking all transgressions; and gird with power those who have faithfully acquired thy sash as a precious and inalienable treasure.
 
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 *I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries aloud unto Thee, having been cleansed from the blood of demons by the blood that flowed through mercy from Thy side.*[^927]
 
 *Troparion:*

@@ -53,7 +53,7 @@ The Deacon says at the customary place of the ambo (or the Priest himself, if th
 The Choir: **"Lord, have mercy"** (12 times).  
 And the exclamation from the Priest is this:  
 **"Through the mercy and compassions and love for mankind of Thine Only-begotten Son, with Whom Thou art blessed, together with Thy most holy, good, and life-creating Spirit, now and forever, and unto the ages of ages."** (*Ми́лостїю и҆ щедро́тами и҆ человѣколю́бїемъ...*)  
-And after **"Amen,"** they begin the Heirmos of the Canon; then they read also the troparia up to 14 with the refrains. (The approaching people are signed by the Priest with the holy oil blessed at the All-Night Vigil).[^30]  
+And after **"Amen,"** they begin the Irmos of the Canon; then they read also the troparia up to 14 with the refrains. (The approaching people are signed by the Priest with the holy oil blessed at the All-Night Vigil).[^30]  
 — Thereupon the Priest divests himself of the sacred vestments, and having closed the holy doors, stands at his customary place.
 
 ---
@@ -67,10 +67,10 @@ After the Third Ode, the Little Litany is said by the Deacon, and the exclamatio
 After the Sixth Ode, again the Little Litany and the Kontakion.  
 At the end of the Eighth Ode, when we are about to begin the Ninth Ode, we all make a metania together, saying:  
 **"We praise, we bless, and we worship the Lord, singing and exalting Him unto all ages."** (*Хва́лимъ, благослови́мъ, покланя́емсѧ Го́сподеви, пою́ще и҆ превознося́ще е҆го̀ во вся̀ вѣ́ки*)  
-Then the Heirmos of the Eighth Ode, the Katavasia.  
+Then the Irmos of the Eighth Ode, the Katavasia.  
 The Priest vests according to custom. And upon the completion of the Eighth Ode, the Deacon having gone forth and traced a cross with the censer before the holy doors, exclaims:  
 **"The Theotokos and Mother of the Light let us magnify in hymns!"** (*Богоро́дицꙋ и҆ ма́терь свѣ́та въ пѣ́снехъ возвели́чимъ*)  
-And they sing the Heirmos of the Ninth Ode of the feast with the refrain (or as indicated).  
+And they sing the Irmos of the Ninth Ode of the feast with the refrain (or as indicated).  
 The Typikon prescribes for the Priest or Deacon to cense here the holy sanctuary, the whole church, and the brethren.[^31]  
 After the Ninth Ode, the Little Litany and the exclamation:  
 **"For all the powers of heaven praise Thee, and unto Thee do we send up glory, to the Father, and to the Son, and to the Holy Spirit, now and forever, and unto the ages of ages."** (*Ꙗ҆́кѡ тебѐ хва́лѧтъ вся̀ си́лы...*)  
@@ -405,13 +405,13 @@ The Choir: **"Lord, have mercy"** (12 times).
 and the exclamation:  
 **"Through the mercy and compassions, and love for mankind of Thine Only-begotten Son, with Whom Thou art blessed, together with Thy most holy, good, and life-creating Spirit, now and forever, and unto the ages of ages."**  
 The Choir: **"Amen."**  
-After this, the holy doors are closed, and they begin the Heirmos of the Canon. And they sing the Canons from the Octoechos and to the Saint, as the Typikon indicates. All the troparia of the canons are read up to 14 with the refrains. To the first troparion the refrain is:  
+After this, the holy doors are closed, and they begin the Irmos of the Canon. And they sing the Canons from the Octoechos and to the Saint, as the Typikon indicates. All the troparia of the canons are read up to 14 with the refrains. To the first troparion the refrain is:  
 **"Glory to Thy holy Resurrection, O Lord."** (*Сла́ва Го́споди свято́мꙋ воскресе́нїю твоемꙋ̀*)  
 To the troparia of the Cross-Resurrectional Canon the refrain is:  
 **"Glory to Thy Cross and Resurrection, O Lord."** (*Сла́ва крⷭ҇тꙋ̀ и҆ воскресе́нїю твоемꙋ̀ Го́споди*)  
 To the Theotokos:  
 **"Most holy Theotokos, save us,"** and the rest.  
-Only the Heirmoi of the first and of the last Canon are sung. At the end of each Ode, the Heirmos is sung, named the Katavasia of the cycle.  
+Only the Irmoi of the first and of the last Canon are sung. At the end of each Ode, the Irmos is sung, named the Katavasia of the cycle.  
 Upon the completion of the Third Ode, the Little Litany is said, and the exclamation:  
 **"For Thou art our God, and unto Thee do we send up glory, to the Father, and to the Son, and to the Holy Spirit, now and forever, and unto the ages of ages."** (*Ꙗ҆́кѡ ты̀ е҆сѝ Бо́гъ на́шъ...*)  
 Then the Kontakion and Sessional Hymn in the General Menaion of the Saint.
@@ -429,7 +429,7 @@ In the Eighth Ode there are four troparia; instead of "Glory...", we say:
 **"Let us bless the Father, and the Son, and the Holy Spirit: the Lord."** (*Благослови́мъ Ѻ҆тца̀, и҆ Сы́на, и҆ свята́гѡ Дꙋ́ха, Го́спода*)  
 — Before the Katavasia of the Eighth Ode we all make a metania together, saying:  
 **"We praise, we bless, and we worship the Lord, singing and exalting Him unto all ages."** (*Хва́лимъ, благослови́мъ, покланя́емсѧ Го́сподеви, пою́ще и҆ превознося́ще е҆го̀ во вся̀ вѣ́ки*)  
-Then we sing the Heirmos of the Eighth Ode, the Katavasia (at the convergence).  
+Then we sing the Irmos of the Eighth Ode, the Katavasia (at the convergence).  
 The Priest, having made a bow after the conclusion of the Eighth Ode, exclaims:  
 **"The Theotokos and Mother of the Light let us magnify in hymns!"** (*Богоро́дицꙋ, и҆ Ма́терь свѣ́та пѣ́снми возвели́чимъ*)  
 And we, having gathered together, recite the Ninth Ode, singing with a loud voice:  

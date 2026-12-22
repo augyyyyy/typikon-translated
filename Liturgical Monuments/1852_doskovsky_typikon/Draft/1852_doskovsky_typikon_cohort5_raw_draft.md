@@ -11,7 +11,7 @@ At Compline: the Hypakoe of the Tone.
 At the Midnight Office: the Sunday order as usual.  
 At Matins: at **"God is the Lord"** (*Бо́гъ Госпо́дь*), the Resurrection Troparion twice; troparion of the first saint once; **"Glory to the Father, and to the Son, and to the Holy Spirit:"** troparion of the second saint; **"Now and forever, and unto the ages of ages. Amen:"** the Resurrection Theotokion.  
 After the Kathismata: the Sunday Resurrection Sessional Hymns of the Octoechos, and the rest is of the Resurrection.  
-The Resurrection Canon with its Heirmos to 4; of the Theotokos to 2; and of both saints to 8 [the Cross-Resurrection Canon is
+The Resurrection Canon with its Irmos to 4; of the Theotokos to 2; and of both saints to 8 [the Cross-Resurrection Canon is
 
 [Book Page 81]
 
@@ -42,7 +42,7 @@ After **"Now lettest Thou"** (*Ны́нѣ ѿпꙋща́еши*): the Resurrectio
 At Compline: the Hypakoe of the Tone.  
 At the Midnight Office: as usual.  
 At Matins: at **"God is the Lord"** (*Бо́гъ Госпо́дь*), the Resurrection Troparion twice; **"Glory to the Father, and to the Son, and to the Holy Spirit:"** troparion of the saint; **"Now and forever, and unto the ages of ages. Amen:"** the Resurrection Theotokion according to the Tone of the troparion of the saint. And the rest is of the Resurrection.  
-Canon: the Resurrection Canon with its Heirmos to 4; of the Cross and Resurrection to 2; of the Theotokos to 2; and to the saint to 6. Katavasia after each ode: the Katavasia of the cycle.  
+Canon: the Resurrection Canon with its Irmos to 4; of the Cross and Resurrection to 2; of the Theotokos to 2; and to the saint to 6. Katavasia after each ode: the Katavasia of the cycle.  
 After Ode 3: the Kontakion and Ikos of the saint [printed
 
 * * *  
@@ -78,7 +78,7 @@ At Matins: at **"God is the Lord"** (*Бо́гъ Госпо́дь*), the Resurre
 After the Kathismata: the Resurrection Sessional Hymns with their Theotokia; the Polyeleos and the Megalynarion (*Велича́нїе*) with selected verses. And after the Megalynarion, without singing **"Glory..., Now and forever..."** and **"Alleluia,"** we sing immediately the [Resurrectional] Troparia: **"The Angelic Counsel was amazed..."** (*А҆́ггелскїй собо́ръ оу҆диви́ся...*).[^97]  
 Little Litany, the Hypakoe of the Tone, and both Sessional Hymns of the saint once through without Theotokia; **"Glory to the Father, and to the Son, and to the Holy Spirit:"** the Polyeleos Sessional Hymn of the saint; **"Now and forever, and unto the ages of ages. Amen:"** Theotokion in the same place.  
 The Graduals of the Tone, and the rest. The Resurrection Gospel. **"Having beheld the Resurrection of Christ..."** (*Воскресе́нїе Хрїсто́во ви́дѣвше...*). Psalm 50. The Resurrection Sticheron.  
-The Resurrection Canon with its Heirmos to 4; of the Cross and Resurrection to 2; of the Theotokos\*) to 2; and of the saint to 6 [if
+The Resurrection Canon with its Irmos to 4; of the Cross and Resurrection to 2; of the Theotokos\*) to 2; and of the saint to 6 [if
 
 * * *  
 \*) *If there are two canons, see at the end of the General Menaion.*
@@ -127,7 +127,7 @@ The Polyeleos, at which the Priest censes, and the Megalynarion (*Велича́
 Then after the Megalynarion, without singing **"Glory..., Now and forever..."**, immediately: **"The Angelic Counsel was amazed..."** (*А҆́ггелскїй собо́ръ...*).  
 Thereafter: the Hypakoe of the Tone, and both Sessional Hymns of the saint; **"Glory to the Father, and to the Son, and to the Holy Spirit:"** the Polyeleos Sessional Hymn; **"Now and forever, and unto the ages of ages. Amen:"** his Theotokion.  
 The Graduals of the Tone, and the Prokeimenon. **"Let every breath praise the Lord..."** (*Вся́кое дыха́нїе...*). The Resurrection Gospel. **"Having beheld the Resurrection of Christ..."** (*Воскресе́нїе Хрїсто́во ви́дѣвше...*), Psalm 50, and the veneration of the Gospel Book according to custom. **"Glory to the Father, and to the Son, and to the Holy Spirit:"** **"Through the prayers of the Apostles..."**; **"Now and forever, and unto the ages of ages. Amen:"** **"Through the prayers of the Theotokos..."** And the Resurrection Sticheron, and the rest.  
-The Resurrection Canon with its Heirmos to 4; of the Theotokos to 4; and of the saint to 6. Katavasia of the cycle after each ode.  
+The Resurrection Canon with its Irmos to 4; of the Theotokos to 4; and of the saint to 6. Katavasia of the cycle after each ode.  
 After Ode 3: the Kontakion and Ikos of the saint, and his Sessional Hymn; **"Glory to the Father, and to the Son, and to the Holy Spirit, now and forever, and unto the ages of ages. Amen:"** Theotokion in the same place.  
 After Ode 6: the Resurrection Kontakion and Ikos.
 
@@ -163,7 +163,7 @@ At Matins: at **"God is the Lord"** (*Бо́гъ Госпо́дь*), the Resurre
 
 twice; **"Glory to the Father, and to the Son, and to the Holy Spirit:"** troparion of the saint; **"Now and forever, and unto the ages of ages. Amen:"** troparion of the Forefeast.  
 After the Kathismata: the Resurrection Sessional Hymns with their Theotokia [those of the Forefeast are omitted]. Then the Blameless (Psalm 118), **"The Angelic Counsel was amazed..."** (*А҆́ггелскїй собо́ръ...*), and the rest is all of the Resurrection down to the canon.  
-Canon: the Resurrection Canon with its Heirmos to 4; of the Theotokos to 2; of the Forefeast to 4; and of the saint to 4. Katavasia after each ode: the Katavasia of the cycle.  
+Canon: the Resurrection Canon with its Irmos to 4; of the Theotokos to 2; of the Forefeast to 4; and of the saint to 4. Katavasia after each ode: the Katavasia of the cycle.  
 After Ode 3: the Kontakion and Ikos of the Forefeast, the Kontakion and Ikos of the saint; **"Glory to the Father, and to the Son, and to the Holy Spirit:"** Sessional Hymn of the saint; **"Now and forever, and unto the ages of ages. Amen:"** Sessional Hymn of the Forefeast.  
 After Ode 6: the Resurrection Kontakion and Ikos.  
 After Ode 9: the Resurrection Exapostilarion; **"Glory to the Father, and to the Son, and to the Holy Spirit:"** Exapostilarion of the saint; **"Now and forever, and unto the ages of ages. Amen:"** Exapostilarion of the Forefeast.  
@@ -204,10 +204,10 @@ At the Aposticha: stichera of the feast with the refrains of the feast; **"Glory
 At the Blessing of the Loaves: troparion of the feast thrice [simply, without "Glory"].  
 At Matins: at **"God is the Lord"** (*Бо́гъ Госпо́дь*), troparion of the feast with **"Glory..., Now and forever..."** thrice.  
 After the customary Kathismata: Sessional Hymns of the feast; the Polyeleos; the Megalynarion (*Велича́нїе*) with its verses, and then the refrain. During these, candles are distributed to the brethren. The Priest opens the holy doors and censes the holy table, the icons, and the icon of the feast upon the analogion, and the people.[^106]  
-The Anavathmoi: the 1st Antiphon of Tone 4. Prokeimenon and Gospel of the feast. (*Behold:** On the Feast of the Precious Cross there is read after the Gospel also: **"Having beheld the Resurrection of Christ..."** (*Воскресе́нїе Хрїсто́во ви́дѣвше...*)*). Psalm 50. Sticheron of the feast. Two canons or one; the troparia are read to 12. Katavasia of the cycle after each ode [the heirmos of the 1st canon].  
+The Anavathmoi: the 1st Antiphon of Tone 4. Prokeimenon and Gospel of the feast. (*Behold:** On the Feast of the Precious Cross there is read after the Gospel also: **"Having beheld the Resurrection of Christ..."** (*Воскресе́нїе Хрїсто́во ви́дѣвше...*)*). Psalm 50. Sticheron of the feast. Two canons or one; the troparia are read to 12. Katavasia of the cycle after each ode [the irmos of the 1st canon].  
 After Ode 3: Sessional Hymn of the feast; **"Glory to the Father, and to the Son, and to the Holy Spirit, now and forever, and unto the ages of ages. Amen:"** the same.  
 After Ode 6: the Kontakion and Ikos of the feast.  
-At Ode 9: the brethren kindle candles again, and we sing the Refrain of the feast: **"Magnify, O my soul..."** (*Велича́й, дꙋшѐ моя̀...*), then the Heirmos of Ode 9; and to the remaining verses this same refrain is sung. Then the second refrain and the 2nd Heirmos are sung.  
+At Ode 9: the brethren kindle candles again, and we sing the Refrain of the feast: **"Magnify, O my soul..."** (*Велича́й, дꙋшѐ моя̀...*), then the Irmos of Ode 9; and to the remaining verses this same refrain is sung. Then the second refrain and the 2nd Irmos are sung.  
 Exapostilarion of the feast thrice.  
 At the Praises: stichera to 4 or to 6 as is written; **"Glory to the Father, and to the Son, and to the Holy Spirit, now and forever, and unto the ages of ages. Amen:"** of the feast.  
 The Great Doxology. After the Trisagion: troparion of the feast once.  
@@ -220,7 +220,7 @@ After the Little Entrance: troparion of the feast; **"Glory to the Father, and t
 [Book Page 94]
 
 Kontakion of the feast.  
-At the Axion Estin (*На и҆зря́днѣй*): in place of **"It is truly meet..."** (*Досто́йно е́сть*), the Refrain of the feast and the Heirmos of the feast.  
+At the Axion Estin (*На и҆зря́днѣй*): in place of **"It is truly meet..."** (*Досто́йно е́сть*), the Refrain of the feast and the Irmos of the feast.  
 If there is no Divine Liturgy, at the Typika (Obidnytsia): after **"Our Father..."**: Kontakion of the feast.  
 **Behold:** Thus is it sung for Dominical Feasts on the days of the week also, except that if it is Sunday, then we sing **"Blessed is the man..."** (*Блаже́нъ мꙋ́жъ*), the entire Kathisma; if on Monday, the 1st Antiphon; and on the other days the Kathisma is not sung.  
 It is necessary to know this also: that on all Dominical Feasts in the evening at Vespers there is an Entrance, and the Great Prokeimenon with its verses.
@@ -248,7 +248,7 @@ And after the Litany: the Hypakoe of the Tone, and the Sessional Hymns of the fe
 The Graduals of the Tone of the week. Prokeimenon and Gospel of the feast.[^108]  
 Then: **"Having beheld the Resurrection of Christ..."** (*Воскресе́нїе Хрїсто́во ви́дѣвше...*); Psalm 50; and the veneration of the Gospel Book.  
 Thereafter: **"Glory to the Father, and to the Son, and to the Holy Spirit:"** **"Through the prayers of the Theotokos..."**; **"Now and forever, and unto the ages of ages. Amen:"** the same; the Sticheron of the feast.  
-The Resurrection Canon with its Heirmos to 4; and of the Theotokos
+The Resurrection Canon with its Irmos to 4; and of the Theotokos
 
 === LEAF p49 ===
 
@@ -271,7 +271,7 @@ Prokeimenon, Epistle, and Alleluia, Gospel, and Communion Hymn: of the Sunday an
 
 [Book Page 97]
 
-the Axion Estin (*На и҆зря́днѣй*): in place of **"It is truly meet..."** (*Досто́йно е́сть*), the Refrain and Heirmos of Ode 9 of the feast.  
+the Axion Estin (*На и҆зря́днѣй*): in place of **"It is truly meet..."** (*Досто́йно е́сть*), the Refrain and Irmos of Ode 9 of the feast.  
 * * *  
 If there is no Divine Liturgy, at the Typika (Obidnytsia): the Beatitudes, Prokeimenon, and the rest as directed at the Liturgy. After **"Our Father..."**: the Resurrection Kontakion; **"Glory to the Father, and to the Son, and to the Holy Spirit, now and forever, and unto the ages of ages. Amen:"** Kontakion of the feast.
 
@@ -290,7 +290,7 @@ At Matins: at **"God is the Lord"** (*Бо́гъ Госпо́дь*), the Resurre
 
 twice; **"Glory to the Father, and to the Son, and to the Holy Spirit:"** of the saint; **"Now and forever, and unto the ages of ages. Amen:"** troparion of the feast.  
 After the Kathismata: the Resurrection Sessional Hymns of the Octoechos with their Theotokia, and the rest is all of the Resurrection. The Graduals of the Tone, the Resurrection Gospel, and the Resurrection Sticheron.  
-Canon: the Resurrection Canon with its Heirmos to 4; of the Theotokos to 2; of the feast to 4; and of the saint to 4. Katavasia of the cycle.  
+Canon: the Resurrection Canon with its Irmos to 4; of the Theotokos to 2; of the feast to 4; and of the saint to 4. Katavasia of the cycle.  
 After Ode 3: the Kontakion and Ikos of the feast and of the saint; **"Glory to the Father, and to the Son, and to the Holy Spirit:"** Sessional Hymn of the saint; **"Now and forever, and unto the ages of ages. Amen:"** Sessional Hymn of the feast.  
 After Ode 6: the Resurrection Kontakion and Ikos.  
 At Ode 8: **"My soul doth magnify the Lord..."** (*Вели́читъ дꙋша̀ моя̀ Го́спода...*) and **"More honorable than the Cherubim..."**  
@@ -308,7 +308,7 @@ At the Ninth Hour: the Resurrection Troparion; **"Glory to the Father, and to th
 At the Divine Liturgy: the Typika: **"Bless the Lord, O my soul..."** (*Благословѝ, дꙋшѐ моя̀, Го́спода...*) and the Beatitudes of the Tone to 6, and of the feast from the canon the ode of the cycle to 4.  
 After the Little Entrance: if it is the Afterfeast of a Dominical Feast, after **"Wisdom! Standing upright"** (*Премꙋ́дрость, про́сти*): **"Come, let us worship and bow down to Christ..."** (*Прїиди́те, поклони́мся...*) and **"Save us, O Son of God, Who wast crucified in the flesh, who sing to Thee: Alleluia,"** (*Спасѝ на́съ, Сы́не Бо́жїй, пло́тїю распны́йся...*) or: **"Who wast born of a Virgin..."** (*Рожде́йся ѿ Дѣ́вы...*).[^111]  
 Then: the Resurrection Troparion, the troparion of the feast; **"Glory to the Father, and to the Son, and to the Holy Spirit:"** the Resurrection Kontakion; **"Now and forever, and unto the ages of ages. Amen:"** Kontakion of the feast.  
-Prokeimenon of the Tone and of the feast. Epistle and Gospel of the Sunday. In place of **"It is truly meet..."** (*Досто́йно е́сть*) there is sung the Refrain of the feast and the Heirmos of Ode 9. Communion Hymn of the Sunday and of the feast.  
+Prokeimenon of the Tone and of the feast. Epistle and Gospel of the Sunday. In place of **"It is truly meet..."** (*Досто́йно е́сть*) there is sung the Refrain of the feast and the Irmos of Ode 9. Communion Hymn of the Sunday and of the feast.  
 * * *  
 At the Typika (Obidnytsia), after **"Our Father..."**: the Resurrection Kontakion; **"Glory to the Father, and to the Son, and to the Holy Spirit:"** Kontakion of the Temple; **"Now and forever, and unto the ages of ages. Amen:"** Kontakion of the feast.  
 ☞ *Note:* If a Sunday occurs within a feast and there are two saints, the office is sung only for one according to the above directions, while for the other saint the office is omitted; at Compline the Canon of the Theotokos and of the saint is read.

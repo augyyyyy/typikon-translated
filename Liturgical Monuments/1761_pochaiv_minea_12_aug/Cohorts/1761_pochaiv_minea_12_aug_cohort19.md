@@ -13,7 +13,7 @@ It was fitting for the eyewitnesses and ministers of the Word to behold also the
 
 *Canon of the Holy Diomedes, Tone 4.*
 
-*Ode 1. Heirmos:*[^537]  
+*Ode 1. Irmos:*[^537]  
 I will open my mouth, and it shall be filled with the Spirit, and I will utter a word unto the Queen and Mother; and I shall be seen brightly keeping festival, and rejoicing I will sing her wonders.
 
 *Troparia:*  
@@ -29,7 +29,7 @@ Desiring endless life, thou didst hasten to drink the cup of death, O all-praise
 *Theotokion:*  
 O ensouled city of the King, all-immaculate one, who hast shown forth a strange childbearing and a divine dormition: show thy city unharmed from every earthquake and ruin.
 
-*Ode 3. Heirmos:*[^538]  
+*Ode 3. Irmos:*[^538]  
 Establish thy singers, O Mother of God, thou living and plentiful fount, who have gathered together a choir spiritually: in thy divine glory, account them worthy of crowns of glory.
 
 *Troparia:*  
@@ -45,7 +45,7 @@ This city of thine, O pure one, from every earthquake and ruin deliver, and pres
 *Sessional Hymn of the Saint, Tone 4, Podoben: "Thou Who wast lifted up" (Вознесы́йсѧ):*[^539]  
 Filled with divine gifts, thou wast manifested as a physician of souls and bodies, and having been fittingly enriched with the martyrs' fair renown: rejoicing, thou didst pass over unto the ever-living mansions. Therefore, celebrating thy holy memory, we cry aloud: Remember us that honor thee, O God-wise and most rich one!
 
-*Ode 4. Heirmos:*[^540]  
+*Ode 4. Irmos:*[^540]  
 The unsearchable divine counsel of Thine incarnation from a Virgin, the prophet having perceived, cried aloud: Glory to Thy power, O Lord!
 
 *Troparia:*  
@@ -62,7 +62,7 @@ Thy temple hath appeared as a free clinic unto all that have recourse in faith, 
 *Theotokion:*  
 Strange was thy childbearing, as also thy venerable dormition was shown forth, O all-immaculate, blessed one: which thy city honors, escaping the injuries of aliens through thy fervent intercession.
 
-*Ode 5. Heirmos:*[^541]  
+*Ode 5. Irmos:*[^541]  
 All things were amazed at thy divine glory: for thou, O Virgin who knewest not wedlock, didst hold in thy womb Him Who is God over all, and gavest birth unto an eternal Son, granting peace unto all that sing praises unto thee.
 
 *Troparia:*  
@@ -75,7 +75,7 @@ The tormentors were indeed deprived of bodily light who cut off thy head after t
 *Theotokion:*  
 Having thee as a rampart, O Queen and Lady, the imperial city overcomes the beast-like assaults of the barbarians, is delivered from grievous perils, and grows and is confirmed, O all-immaculate Mother of God!
 
-*Ode 6. Heirmos:*[^543]  
+*Ode 6. Irmos:*[^543]  
 Celebrating this divine and all-venerable feast of the Mother of God, come, ye God-wise, let us clap our hands, and glorify God Who was born of her!
 
 *Troparia:*  
@@ -95,7 +95,7 @@ In thee, O Virgin, we boast, through thee we are delivered from enemies, our hop
 *Kontakion, Tone 2, Podoben: "Seeking the things on high" (Вы́шнихъ и҆щѧ̀):*[^544]  
 A true and invincible passion-bearer, a sacred initiate of piety and grace thou wast manifested, O glorious Diomedes; having conquered the tormentor, and become a trophy-bearer, thou wast glorified with victorious crowns!
 
-*Ode 7. Heirmos:*[^545]  
+*Ode 7. Irmos:*[^545]  
 The God-wise youths served not the creature rather than the Creator; but manfully trampling upon the threatening fire, they rejoiced, chanting: Blessed art Thou, O supremely praised Lord and God of our fathers!
 
 *Troparia:*  
@@ -108,7 +108,7 @@ With the fire of endurance thou didst consume the material deceit of the enemies
 *Theotokion:*  
 O Queen of the world, who gavest birth unto Christ the King, deliver the reigning city from corruption, earthquake, and the assault of foreign nations, O Lady, as it sings: Blessed is the Fruit of thy womb!
 
-*Ode 8. Heirmos:*[^546]  
+*Ode 8. Irmos:*[^546]  
 The pious youths in the furnace the offspring of the Mother of God saved; then indeed as a type, but now as fulfillment, He raises up all the inhabited earth to chant unto Thee: Praise the Lord, all ye works, and supremely exalt Him unto all ages!
 
 *Troparia:*  
@@ -125,7 +125,7 @@ Bowed down by many sinful assaults, unto thine immovable...
 **[Right Page — Fol. 91r]**
 ...immovable protection we flee: confirm thy servants, strengthen them against the passions, and deliver thy flock from earthquake, famine, and the invasion of foreign nations, O Virgin, for upon thee hath it cast its hope.
 
-*Ode 9. Heirmos:*[^547]  
+*Ode 9. Irmos:*[^547]  
 Let every earthborn mortal leap for joy, being enlightened by the Spirit; and let the nature of the bodiless minds keep festival, honoring the sacred festival of the Mother of God, and let it cry aloud: Rejoice, O all-blessed Mother of God, pure Ever-Virgin!
 
 *Troparia:*  
@@ -156,7 +156,7 @@ In the path of thy martyrdom exulting as in riches, Diomedes, by Thy will, O Lor
 
 *It should be known: If the Afterfeast of the Dormition of the Mother of God and of the Icon Not-Made-by-Hands occur on a Sunday, outside the temple [of the dedicatee]:*[^551]
 
-*On Saturday at Small Vespers, the Sunday stichera, and of the Mother of God according to custom. At Great Vespers, after the Kathisma, at "Lord, I have cried," Sunday stichera, 3; and of the feast, 3; and of the Image, 4. Glory... of the Image; Both now... Dogmatic Theotokion of the Tone. Entrance. At the Litiya, the stichera of the feast, the aposticha of Vespers of that day. Glory... of the Image; Both now... of the feast, Tone 5: "Chant, ye peoples." At the Aposticha, Sunday stichera. Glory... of the Image; Both now... of the feast. At the Blessing of the Loaves, Troparion of the Feast, twice; and of the Image, once. If there is no Vigil, after "Now lettest Thou depart," the Sunday troparion; Glory... of the Image; Both now... of the feast. At Compline, after "It is truly meet," the Kontakion of the Image; Glory... Both now... of the feast. At Matins, at "God is the Lord," the Sunday troparion, twice; Glory... of the Image; Both now... of the feast. And the rest we chant as on Sunday up to the Canon. The Sunday Canon with the Heirmos on 4; and of the feast on 4; and of the Image on 6. Katavasia of the feast: "Adorned with divine glory..."*[^552] *After Ode 3, the Kontakion and Ikos of the feast; and the Sessional Hymn of the Image; Glory... Both now... of the feast. After Ode 6, the Kontakion and Ikos of the Image. At Ode 9, we chant "More honorable." Sunday Exapostilarion; Glory... of the Image; Both now... of the feast. At the Praises, Sunday stichera, 4; and of the Image, 4, with its verses. Glory... the Evangelical sticheron; Both now... "Supremely blessed art thou." Great Doxology. Then the Sunday Troparion, litanies, and dismissal, and catechesis, and departure into the narthex, and the First Hour. At the Hours, we say the Sunday Troparion; Glory... of the Image; Both now... Theotokion of the Hours. After "Our Father," the Sunday Kontakion. At the Third Hour, the Sunday Troparion; Glory... of the feast; Both now... Theotokion of the Hours. After "Our Father," the Kontakion of the Image. Likewise we say also at the remaining Hours, the Sunday troparion; but of the Image and the feast we alternate the troparion and kontakion. At the Liturgy, the Beatitudes of the Tone on 4; and of the feast, Ode 1, on 4; and of the Image, Ode 6, on 4. After the Entrance, the Sunday troparion, and of the Image, and of the feast. The Sunday Kontakion; Glory... of the Image; Both now... of the feast. Prokeimenon, Epistle, Alleluia, Gospel, and Communion Hymn: of Sunday, and of the Image.*
+*On Saturday at Small Vespers, the Sunday stichera, and of the Mother of God according to custom. At Great Vespers, after the Kathisma, at "Lord, I have cried," Sunday stichera, 3; and of the feast, 3; and of the Image, 4. Glory... of the Image; Both now... Dogmatic Theotokion of the Tone. Entrance. At the Litiya, the stichera of the feast, the aposticha of Vespers of that day. Glory... of the Image; Both now... of the feast, Tone 5: "Chant, ye peoples." At the Aposticha, Sunday stichera. Glory... of the Image; Both now... of the feast. At the Blessing of the Loaves, Troparion of the Feast, twice; and of the Image, once. If there is no Vigil, after "Now lettest Thou depart," the Sunday troparion; Glory... of the Image; Both now... of the feast. At Compline, after "It is truly meet," the Kontakion of the Image; Glory... Both now... of the feast. At Matins, at "God is the Lord," the Sunday troparion, twice; Glory... of the Image; Both now... of the feast. And the rest we chant as on Sunday up to the Canon. The Sunday Canon with the Irmos on 4; and of the feast on 4; and of the Image on 6. Katavasia of the feast: "Adorned with divine glory..."*[^552] *After Ode 3, the Kontakion and Ikos of the feast; and the Sessional Hymn of the Image; Glory... Both now... of the feast. After Ode 6, the Kontakion and Ikos of the Image. At Ode 9, we chant "More honorable." Sunday Exapostilarion; Glory... of the Image; Both now... of the feast. At the Praises, Sunday stichera, 4; and of the Image, 4, with its verses. Glory... the Evangelical sticheron; Both now... "Supremely blessed art thou." Great Doxology. Then the Sunday Troparion, litanies, and dismissal, and catechesis, and departure into the narthex, and the First Hour. At the Hours, we say the Sunday Troparion; Glory... of the Image; Both now... Theotokion of the Hours. After "Our Father," the Sunday Kontakion. At the Third Hour, the Sunday Troparion; Glory... of the feast; Both now... Theotokion of the Hours. After "Our Father," the Kontakion of the Image. Likewise we say also at the remaining Hours, the Sunday troparion; but of the Image and the feast we alternate the troparion and kontakion. At the Liturgy, the Beatitudes of the Tone on 4; and of the feast, Ode 1, on 4; and of the Image, Ode 6, on 4. After the Entrance, the Sunday troparion, and of the Image, and of the feast. The Sunday Kontakion; Glory... of the Image; Both now... of the feast. Prokeimenon, Epistle, Alleluia, Gospel, and Communion Hymn: of Sunday, and of the Image.*
 
 === LEAF p187 ===
 **[Right Page — Fol. 92r]**
@@ -164,7 +164,7 @@ In the path of thy martyrdom exulting as in riches, Diomedes, by Thy will, O Lor
 *We say at "Lord, I have cried," Glory... of the feast; Both now... the first Theotokion of the current Tone. At Matins, the Canon of the feast on 6, and of the saint on 6.*
 
 *If the Afterfeast of the Dormition of the Most Holy Mother of God occur on a Sunday, outside the Feast of the Icon Not-Made-by-Hands:*[^554]  
-*On Saturday at Small Vespers, the Sunday stichera, and of the Mother of God, according to custom. At Great Vespers, at "Lord, I have cried," Sunday stichera, 3; and an Anatolian [sticheron], 1; and of the feast, of that day in order, 3; and of the Menaion of the saint, 3. Glory... of the feast, or of the saint; Both now... the first Theotokion of the Tone. Entrance; Prokeimenon of the day; and the litanies. At the Litiya, stichera of the feast, the aposticha of Vespers of that day. Glory... Both now... of the feast. At the Aposticha, Sunday stichera. Glory... of the saint. But if not, Glory... Both now... of the feast. At the Blessing of the Loaves, Troparion: "O Mother of God and Virgin, rejoice," twice; and of the feast, once; and reading from the Apostolic Epistles. At Matins, the Sunday Troparion, twice; Glory... of the saint. But if not, Glory... Both now... of the feast. After the Kathismata, the Sunday Sessional Hymns, with their Theotokia; and reading from the Explanatory Gospel. Then the Blameless [Kathisma 17]; and the Troparia, "The assembly of the angels"; and the Hypakoe of the Tone, and reading. The Anabathmoi, and Prokeimenon of the Tone. The Sunday Gospel. "Having beheld the Resurrection of Christ," and Psalm 50, and the rest as on Sunday. The Sunday Canon with the Heirmos on 4; and of the Mother of God on 2; and of the feast on 4; and of the saint on 4. Katavasia of the feast. After Ode 3, the Kontakion and Ikos of the feast, or of the saint; and the Sessional Hymn: Glory... Both now... of the feast. After Ode 6, the Sunday Kontakion and Ikos. At Ode 9, we chant "More honorable." Sunday Exapostilarion; Glory... of the saint. But if not: Glory... Both now... of the feast. At the Praises, Sunday stichera, 4; and of the feast, 4: the aposticha of that day, with the Doxastikon, with the verses of the feast. Glory... the Evangelical sticheron; Both now... "Supremely blessed art thou." After the Great Doxology, the Sunday Troparion only; and the litanies; and the dismissal; and the catechesis; and departure into the narthex; and the First Hour. At the First Hour, the Sunday Troparion; Glory... of the feast; Both now... Theotokion of the Hours. After "Our Father," the Kontakion of the feast; and the final dismissal. At the Third Hour, the Sunday Troparion; Glory... of the saint. But if not: Glory... of the feast. After the Trisagion, the Kontakion of the feast and the Sunday [kontakion], alternating as we say them. At the Liturgy, the Beatitudes of the Tone on 6; and of the feast, from the canon, the appointed ode, on 4. After the Entrance, the Sunday troparion, and of the feast; and of the temple of the saint, and of the saint if there be one. Then the Sunday kontakion, and of the temple of the saint [male] or of the saint [female]. Glory... of the saint, if there be one; but if not: Glory... of the temple of the saint...*
+*On Saturday at Small Vespers, the Sunday stichera, and of the Mother of God, according to custom. At Great Vespers, at "Lord, I have cried," Sunday stichera, 3; and an Anatolian [sticheron], 1; and of the feast, of that day in order, 3; and of the Menaion of the saint, 3. Glory... of the feast, or of the saint; Both now... the first Theotokion of the Tone. Entrance; Prokeimenon of the day; and the litanies. At the Litiya, stichera of the feast, the aposticha of Vespers of that day. Glory... Both now... of the feast. At the Aposticha, Sunday stichera. Glory... of the saint. But if not, Glory... Both now... of the feast. At the Blessing of the Loaves, Troparion: "O Mother of God and Virgin, rejoice," twice; and of the feast, once; and reading from the Apostolic Epistles. At Matins, the Sunday Troparion, twice; Glory... of the saint. But if not, Glory... Both now... of the feast. After the Kathismata, the Sunday Sessional Hymns, with their Theotokia; and reading from the Explanatory Gospel. Then the Blameless [Kathisma 17]; and the Troparia, "The assembly of the angels"; and the Hypakoe of the Tone, and reading. The Anabathmoi, and Prokeimenon of the Tone. The Sunday Gospel. "Having beheld the Resurrection of Christ," and Psalm 50, and the rest as on Sunday. The Sunday Canon with the Irmos on 4; and of the Mother of God on 2; and of the feast on 4; and of the saint on 4. Katavasia of the feast. After Ode 3, the Kontakion and Ikos of the feast, or of the saint; and the Sessional Hymn: Glory... Both now... of the feast. After Ode 6, the Sunday Kontakion and Ikos. At Ode 9, we chant "More honorable." Sunday Exapostilarion; Glory... of the saint. But if not: Glory... Both now... of the feast. At the Praises, Sunday stichera, 4; and of the feast, 4: the aposticha of that day, with the Doxastikon, with the verses of the feast. Glory... the Evangelical sticheron; Both now... "Supremely blessed art thou." After the Great Doxology, the Sunday Troparion only; and the litanies; and the dismissal; and the catechesis; and departure into the narthex; and the First Hour. At the First Hour, the Sunday Troparion; Glory... of the feast; Both now... Theotokion of the Hours. After "Our Father," the Kontakion of the feast; and the final dismissal. At the Third Hour, the Sunday Troparion; Glory... of the saint. But if not: Glory... of the feast. After the Trisagion, the Kontakion of the feast and the Sunday [kontakion], alternating as we say them. At the Liturgy, the Beatitudes of the Tone on 6; and of the feast, from the canon, the appointed ode, on 4. After the Entrance, the Sunday troparion, and of the feast; and of the temple of the saint, and of the saint if there be one. Then the Sunday kontakion, and of the temple of the saint [male] or of the saint [female]. Glory... of the saint, if there be one; but if not: Glory... of the temple of the saint...*
 
 === LEAF p188 ===
 **[Left Page — Fol. 92v]**
@@ -224,9 +224,9 @@ Into the hands of Him Who became man for our sake from thee, having committed th
 
 *Glory... Both now... the same [Sessional Hymn].*
 
-*Canon of the Feast with the Heirmos on 8, the work of Kyr John of Damascus, Tone 4.*[^566]
+*Canon of the Feast with the Irmos on 8, the work of Kyr John of Damascus, Tone 4.*[^566]
 
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 I will open my mouth, and it shall be filled with the Spirit, and I will utter a word unto the Queen and Mother; and I shall be seen brightly keeping festival, and rejoicing I will sing her dormition.
 
 *Troparia:*  
@@ -236,7 +236,7 @@ Worthily, as an ensouled heaven, the heavenly, all-pure, divine habitations rece
 
 *Canon of the Saint on 4, whose Acrostic is:* I sing, O Myron, thy myrrh-breathing grace. Joseph.[^568]
 
-*Tone 2, Ode 1. Heirmos:*[^569]  
+*Tone 2, Ode 1. Irmos:*[^569]  
 Come, ye peoples, let us chant a hymn unto Christ God, Who divided the sea, and guided the people whom He led forth from the bondage of Egypt, for He is glorified!
 
 *Troparia:*  
@@ -249,5 +249,5 @@ As wise, as a pure temple of Him Who shone forth from the Virgin, O glorious one
 *Theotokion:*  
 Alone thou didst give birth unto God without knowing wedlock, Whom the passion-bearing martyrs confessing, became likened unto us, and abolished deceit, O pure Lady!
 
-*Ode 3. Heirmos:*[^570]  
+*Ode 3. Irmos:*[^570]  
 Establish thy singers, O Mother of God, thou living and plentiful fount, who have gathered together a choir...

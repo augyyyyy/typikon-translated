@@ -126,7 +126,7 @@
 
 *Canons from the Octoechos, 3: of the Resurrection on 4; the Cross and Resurrection on 2; and the Theotokos on 2; and from the Triodion on 6. The composition of Christopher the Protoasekretis.*[^457]
 
-*Ode 1, Tone 6. Heirmos: "Having traversed the deep on foot as if on dry land, and beholding their pursuer Pharaoh submerged, Israel cried aloud: Let us sing unto God a song of victory!" (Exod. 14:29–15:1).*
+*Ode 1, Tone 6. Irmos: "Having traversed the deep on foot as if on dry land, and beholding their pursuer Pharaoh submerged, Israel cried aloud: Let us sing unto God a song of victory!" (Exod. 14:29–15:1).*
 
 *Troparion 1:* Come, O my wretched soul, weep today over thine own deeds, remembering the first nakedness in Eden, whereby thou wast cast out from delight and unceasing joy!
 
@@ -140,11 +140,11 @@
 
 *Both now... Theotokion:* O Virgin Mother of God, as daughter of Adam by race, yet by grace the Mother of Christ God: call me back now, who have been driven out of Eden!
 
-*And we sing as Katavasia the Heirmos of the present Canon:*
+*And we sing as Katavasia the Irmos of the present Canon:*
 *"Having traversed the deep on foot as if on dry land, and beholding their pursuer Pharaoh submerged, Israel cried aloud: Let us sing unto God a song of victory!" (Exod. 14:29–15:1).*
 *Or: "I shall open my mouth...", at the discretion of the ecclesiarch.*
 
-*Ode 3. Heirmos: "There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O good One, and established them upon the rock of Thy confession!" (1 Sam. / 1 Kgs. 2:2).*
+*Ode 3. Irmos: "There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O good One, and established them upon the rock of Thy confession!" (1 Sam. / 1 Kgs. 2:2).*
 
 *Troparion 1:* The crafty serpent, of old envying mine honor, whispered deceitfully into the ears of Eve, through whom I was deceived and driven out—woe is me!—from the choir of life! (Gen. 3:1–6).
 
@@ -156,7 +156,7 @@
 
 *Both now... Theotokion:* O pure Lady, my hope and protection, who alone by thy childbearing didst cover of old the nakedness of fallen Adam: clothe me again with incorruption, O pure Virgin!
 
-*Katavasia. Heirmos: "There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O good One, and established them upon the rock of Thy confession!" (1 Sam. / 1 Kgs. 2:2).*
+*Katavasia. Irmos: "There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O good One, and established them upon the rock of Thy confession!" (1 Sam. / 1 Kgs. 2:2).*
 
 *Sessional Hymn, Tone 4, Podoben: "Joseph was amazed" (Ꙋди́вися І҆ѡ́сифъ):*[^458] Adam was driven out from the delight of Paradise through bitter food in intemperance, having failed to keep the commandment of the Master, and was condemned to work the earth from whence he was taken, and in much toil to eat his bread! Therefore let us love abstinence, that we may not weep outside Paradise like him, but may enter therein! (Gen. 3:17–19, 23).
 
@@ -166,7 +166,7 @@
 
 *Then the Reading from the Theologian [Gregory of Nazianzus], on the Calamity of the City, whose beginning is: "Why do ye dissolve the praised order?"; and we make two stases.*[^460]
 
-*Ode 4. Heirmos: "Christ is my power, my God and Lord, the venerable Church chants in God-pleasing manner, crying aloud from a pure mind, keeping festival in the Lord!" (Hab. 3:2).*
+*Ode 4. Irmos: "Christ is my power, my God and Lord, the venerable Church chants in God-pleasing manner, crying aloud from a pure mind, keeping festival in the Lord!" (Hab. 3:2).*
 
 *Troparion 1:* I, passionate wretch, was accounted worthy of honor by Thee, the Master, in Eden! Woe is me, how was I deceived, and being envied by the devil, was cast out from before Thy face!
 

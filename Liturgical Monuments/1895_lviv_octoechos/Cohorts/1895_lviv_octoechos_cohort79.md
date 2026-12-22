@@ -3,7 +3,7 @@
 
 *Theotokion:* O God the Word, Who by Thy will didst create all things, wast incarnate of thee beyond word, O Virgin; Him, therefore, pray fervently for all.
 
-*Canon to the Bodiless Powers. Ode 5. Heirmos:* Unto Thee I rise early at dawn, and unto Thee I cry aloud, O tender-hearted Lord: having enlightened my soul, darkened by sins, with the light of Thy commandments, direct me.
+*Canon to the Bodiless Powers. Ode 5. Irmos:* Unto Thee I rise early at dawn, and unto Thee I cry aloud, O tender-hearted Lord: having enlightened my soul, darkened by sins, with the light of Thy commandments, direct me.
 
 *Troparion 1:* With most sacred and eloquent lips the Seraphim hymn the pre-unoriginate and pre-divine Principle, being enlightened by immaterial rays of light.
 
@@ -13,7 +13,7 @@
 
 *Theotokion:* The pre-divine Mind is mingled with the human, O Most-pure One, in thy most pure and all-holy womb, having united without confusion and without change according to hypostasis.
 
-*Ode 6. Heirmos:* Jonah cried aloud from the belly of hades: Lead up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy on us [cf. Jonah 2:3, 7].
+*Ode 6. Irmos:* Jonah cried aloud from the belly of hades: Lead up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy on us [cf. Jonah 2:3, 7].
 
 *Troparion 1:* The abyss of transgressions hath encompassed me, I have gone down into the depth of perdition: lead me up, O Word, even as once Jonah, from corruption unto life.
 
@@ -26,13 +26,13 @@
 *Theotokion:* We hymn thee, O all-hymned Maiden, who didst bear the most holy Word, Whom all the heavenly powers praise with unceasing voices.
 
 === LEAF p782 ===
-*Canon to the Bodiless Powers. The same Heirmos:* Youthfully irradiated with the splendors of the Lord of principalities, and hymning His ineffable glory, the Dominions are ever manifested. (Twice)
+*Canon to the Bodiless Powers. The same Irmos:* Youthfully irradiated with the splendors of the Lord of principalities, and hymning His ineffable glory, the Dominions are ever manifested. (Twice)
 
 *Troparion 2:* Lovingly gazing upon the all-surpassing power, the divine Powers abide in strength, manifestly prevailing.
 
 *Theotokion:* Having sprung from a royal tribe, O Virgin, thou didst bear beyond nature the Word, the King of all; and thou didst truly remain a Virgin.
 
-*Ode 7. Heirmos:* Thou didst bedew the burning furnace, O Savior, and didst save the Children who sang and said: Blessed art Thou unto ages, O Lord God of our fathers [cf. Dan. 3:26, 50].
+*Ode 7. Irmos:* Thou didst bedew the burning furnace, O Savior, and didst save the Children who sang and said: Blessed art Thou unto ages, O Lord God of our fathers [cf. Dan. 3:26, 50].
 
 *Troparion 1:* Sacrifice a sacrifice of praise unto God, O my soul; make haste and repent while the worldly marketplace endures: now traffic in the merchandise of good additions.
 
@@ -46,7 +46,7 @@
 
 *Theotokion:* The bush unburnt prefigured thee, O Pure One; for thou, O Virgin, didst bear the unendurable Fire. Therefore I cry aloud unto thee: Consume my material passions.
 
-*Canon to the Bodiless Powers. Ode 7. Heirmos:* The venerable youths cast into the furnace turned the fire into dew, crying aloud in song thus: Blessed art Thou, O Lord God of our fathers [cf. Dan. 3:50].
+*Canon to the Bodiless Powers. Ode 7. Irmos:* The venerable youths cast into the furnace turned the fire into dew, crying aloud in song thus: Blessed art Thou, O Lord God of our fathers [cf. Dan. 3:50].
 
 *Troparion 1:* Unswervingly glorifying Thy throne, O Christ, the intellectual angelic choirs manifestly encircling it cry aloud, saying: Blessed art Thou, O God of our fathers! (Twice)
 
@@ -57,7 +57,7 @@
 === LEAF p783 ===
 ...thou didst bear, accomplishing the fearful dispensation: O God of our fathers!
 
-*Ode 8. Heirmos:* Emulating the Children in the furnace, having received spiritual dew, with faith we call aloud: Bless the Lord, all ye works of the Lord [cf. Dan. 3:57].
+*Ode 8. Irmos:* Emulating the Children in the furnace, having received spiritual dew, with faith we call aloud: Bless the Lord, all ye works of the Lord [cf. Dan. 3:57].
 
 *Troparion 1:* I received the Word as a shining lamp, but wretched that I am, I inclined unto irrational passions, and ever walk in evil darkness.
 
@@ -69,7 +69,7 @@
 
 *Theotokion:* Human nature was loosed from the curse by thy giving of birth, O Virgin; for thou didst bear the All-blessed One, Who adorns all things with blessings.
 
-*Canon to the Bodiless Powers. Ode 8. Heirmos:* The one unoriginate King of glory, Whom the heavenly hosts bless, and before Whom the angelic ranks tremble: praise Him, ye priests, and highly exalt Him, O people, unto all ages [cf. Dan. 3:56–57].
+*Canon to the Bodiless Powers. Ode 8. Irmos:* The one unoriginate King of glory, Whom the heavenly hosts bless, and before Whom the angelic ranks tremble: praise Him, ye priests, and highly exalt Him, O people, unto all ages [cf. Dan. 3:56–57].
 
 *Troparion 1:* Ye Archangels who have transferred all desire unto God, and enjoy the rays proceeding thence: entreat Christ, the King of all, that they who hymn you may be delivered from tribulations. (Twice)
 
@@ -79,7 +79,7 @@
 
 *Then: My soul magnifies the Lord [LXX Ps. 146:1 / Luke 1:46–55].*
 
-*Ode 9. Heirmos:* The Mother beyond nature, and Virgin by nature, alone blessed among women: with songs, ye faithful, we magnify the Mother of God.
+*Ode 9. Irmos:* The Mother beyond nature, and Virgin by nature, alone blessed among women: with songs, ye faithful, we magnify the Mother of God.
 
 *Troparion 1:* Behold, the judgment draws near, and having the deeds of condemnation, I am in de-...
 
@@ -94,7 +94,7 @@
 
 *Theotokion:* With the illuminating rays of the Word Who shone forth from thee, O pure Virgin, enlighten me who am covered in the darkness of sins and passions.
 
-*Canon to the Bodiless Powers. Ode 9. Heirmos:* O all-hymned one, higher than the heavens, who didst conceive the unoriginate Word without seed, and didst bear the incarnate God unto men: therefore do we all magnify thee.
+*Canon to the Bodiless Powers. Ode 9. Irmos:* O all-hymned one, higher than the heavens, who didst conceive the unoriginate Word without seed, and didst bear the incarnate God unto men: therefore do we all magnify thee.
 
 *Troparion 1:* Enjoying the splendors of the light poured forth from the Source of Godhead, all the angelic choirs unceasingly hymn the all-glorified God, and glorify Him, ever magnifying Him. (Twice)
 
@@ -184,7 +184,7 @@
 *Now lettest Thou Thy servant depart: Trisagion. After Our Father: Troparion, Litany, and Dismissal.*
 
 *On Monday at Small Compline.*
-*Supplicatory Canon to the Most Holy Mother of God, Tone 7. Ode 1. Heirmos:* Unto Him Who crushed wars by His arm, and drowned the captains of the chariots, let us sing as unto our Redeemer and God, for He hath been glorified [cf. Exod. 15:3–4].
+*Supplicatory Canon to the Most Holy Mother of God, Tone 7. Ode 1. Irmos:* Unto Him Who crushed wars by His arm, and drowned the captains of the chariots, let us sing as unto our Redeemer and God, for He hath been glorified [cf. Exod. 15:3–4].
 
 *Refrain: Most Holy Lady Mother of God, save us.*
 
@@ -197,7 +197,7 @@
 *Both now...* O thou who didst bear the Word in the flesh beyond word, Christ the Author of life and our God: pray that we may be saved.
 
 === LEAF p788 ===
-*Ode 3. Heirmos:* The Church of Christ is established in faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit hymns Thee!
+*Ode 3. Irmos:* The Church of Christ is established in faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit hymns Thee!
 
 *Troparion 1:* Walking along the path of all-destructive malice, I found not the way of my salvation: direct me unto it, O all-blameless Sovereign Lady.
 
@@ -207,7 +207,7 @@
 
 *Both now...* Thou wast born of the Virgin ineffably, Thou wast manifested as our Savior, and didst renew the world, O Lord.
 
-*Ode 4. Heirmos:* I have heard Thy report, and was afraid; I understood Thy works, and was filled with dread, O Lord [cf. Hab. 3:2].
+*Ode 4. Irmos:* I have heard Thy report, and was afraid; I understood Thy works, and was filled with dread, O Lord [cf. Hab. 3:2].
 
 *Troparion 1:* Having transgressed the commandments of my Master, I was easily held fast by the enemy: do thou deliver me, O Sovereign Lady.
 
@@ -217,7 +217,7 @@
 
 *Both now...* We hymn thee as Virgin again after childbearing, and glorify thee, O Most-pure One, as the Mother of our God.
 
-*Ode 5. Heirmos:* Rising early at dawn, O Word, unto Thy glory and praise, we unceasingly praise the form of Thy Cross, which Thou hast given unto us as a weapon unto help.
+*Ode 5. Irmos:* Rising early at dawn, O Word, unto Thy glory and praise, we unceasingly praise the form of Thy Cross, which Thou hast given unto us as a weapon unto help.
 
 *Troparion 1:* O haven for those tempest-tossed in a cruel storm, door of salvation for those saved by faith, O good Virgin: save me, thy servant.
 
@@ -230,7 +230,7 @@
 === LEAF p789 ===
 ...word: pray Him to save our souls.
 
-*Ode 6. Heirmos:* Jonah cried aloud from the belly of hades: Lead up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy on us [cf. Jonah 2:3, 7].
+*Ode 6. Irmos:* Jonah cried aloud from the belly of hades: Lead up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy on us [cf. Jonah 2:3, 7].
 
 *Troparion 1:* In temptations we have thee as a firm protectress, in tribulations a strong salvation, rest in sorrows, help in distresses, O Ever-virgin.
 
@@ -244,7 +244,7 @@
 
 *Sessional Hymn, Tone 7:* For the tender-heartedness of Thy mercy, O Christ God, Thou wast pleased to be incarnate of the Holy Virgin; for her sake preserve our life, as Thou art the Lover of mankind.
 
-*Ode 7. Heirmos:* Thou didst bedew the burning furnace, O Savior, and didst save the Children who sang and said: Blessed art Thou unto ages, O Lord God of our fathers [cf. Dan. 3:26, 50].
+*Ode 7. Irmos:* Thou didst bedew the burning furnace, O Savior, and didst save the Children who sang and said: Blessed art Thou unto ages, O Lord God of our fathers [cf. Dan. 3:26, 50].
 
 *Troparion 1:* Considering the multitude of my transgressions, I fall into despair, O all-blameless Virgin! Therefore I cry unto thee: Help me, that I perish not utterly.
 
@@ -254,7 +254,7 @@
 
 *Both now...* Every tongue glorifies thee, O Pure One, who art the glory and praise of our race, and the guide of the errant, O all-hymned Mother of God.
 
-*Ode 8. Heirmos:* Him Who is fearful unto the Cherubim, and marvelous unto the Seraphim, and the Creator of the world: ye priests, and servants, and spirits of the righteous, praise, bless, and highly exalt Him unto all ages [cf. Dan. 3:56–57].
+*Ode 8. Irmos:* Him Who is fearful unto the Cherubim, and marvelous unto the Seraphim, and the Creator of the world: ye priests, and servants, and spirits of the righteous, praise, bless, and highly exalt Him unto all ages [cf. Dan. 3:56–57].
 
 === LEAF p790 ===
 *Troparion 1:* All my life have I spent in laziness, wretch that I am, and now I am at a loss, and have drawn near unto the end: help me, O Sovereign Lady.
@@ -265,7 +265,7 @@
 
 *Both now...* Every tongue sings thy glory, for thou didst bear the all-hymned God, O Virgin Bride of God! Him unceasingly pray, that the souls of those who hymn thee may be saved.
 
-*Ode 9. Heirmos:* The Mother beyond nature, and Virgin by nature, alone blessed among women: with songs, ye faithful, we magnify the Mother of God.
+*Ode 9. Irmos:* The Mother beyond nature, and Virgin by nature, alone blessed among women: with songs, ye faithful, we magnify the Mother of God.
 
 *Troparion 1:* They who flee with faith beneath thy tender mercy are delivered from the grievous afflictions of this life; therefore have I also fled unto thy protection, O Mother of God.
 

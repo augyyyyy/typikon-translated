@@ -48,11 +48,11 @@
 
 [^23]: The opening lines of fol. 5r conclude the Saturday Exapostilarion to All Saints, invoking the choirs of righteous monastics and women martyrs alongside the Mother of God.
 
-[^24]: Opening of the Praises (Lauds / Chvalitny, LXX Ps. 148:1–3). In the archaic Ruthenian-Byzantine cathedral and monastic practice, the psalm verses are punctuated with the ancient poetic refrain: 'Unto Thee is due a hymn, O God' (Тебѣ подобаетъ пѣснь, Боже / Σοὶ πρέπει ὕμνος, τῷ Θεῷ).
+[^24]: Opening of the Praises (Praises / Chvalitny, LXX Ps. 148:1–3). In the archaic Ruthenian-Byzantine cathedral and monastic practice, the psalm verses are punctuated with the ancient poetic refrain: 'Unto Thee is due a hymn, O God' (Тебѣ подобаетъ пѣснь, Боже / Σοὶ πρέπει ὕμνος, τῷ Θεῷ).
 
 [^25]: Choral antiphonal refrains in Psalm 148: Schweipolt Fiol prints specific choral refrains in red cinnabar: 'Дадите славѫ Богоу' ('Give glory to God!') at verse 7 and 'Томоу подобаеть пѣснь, Боже' ('Unto Him is due a hymn, O God!') at verse 13.
 
-[^26]: Red cinnabar colophon and heading at the foot of fol. 5v introducing the second psalm of the Praises (Lauds): 'аллилоугіа • ѱалѡмь рм҃ѳ' ('Alleluia. Psalm 149 [LXX Ps. 149]').
+[^26]: Red cinnabar colophon and heading at the foot of fol. 5v introducing the second psalm of the Praises (Praises): 'аллилоугіа • ѱалѡмь рм҃ѳ' ('Alleluia. Psalm 149 [LXX Ps. 149]').
 
 [^27]: Antiphonal refrains in cinnabar vermilion ink during Psalm 149: 'хвала тебѣ ст҃ыи ѻч҃е' ('Praise unto Thee, O Holy Father!') after v. 1, and 'пощади ны ги҃' ('Spare us, O Lord!') after v. 6.
 
@@ -588,7 +588,7 @@
 
 [^293]: Folio 128r (marked '128' in pencil at the top right; December 5 & 6): Lines 1–8 govern Matins for St. Sabbas: Canons of the Octoechos on 6 and of the saint on 8, giving his complete Kontakion after Ode 6, Tone 8: 'Ꙗко ѡ[т] младеньства б҃ви жрътва , непорочна приведе сѧ · добродѣтелью ꙗко бл҃жене · садитель былъ еси бл҃гочьстїа · тѣмьже бы[сть] прп҃бныимь оудобренїе · гражданинъ же поустыни достохвалне · тѣмь же ꙁовоу ти · радоуи же сѧ саво прѣбогате :~'. Lines 8–16 conclude St. Sabbas with Praises on 4, Glory Tone 6, Great Doxology, and Liturgy readings: Prokeimenon LXX Ps. 149:5, 1, Epistle of the 23rd Saturday [Gal. 5:22–6:2], Alleluia LXX Ps. 111:1, 2, Gospel from Luke [Lk. 6:17–23], and communion verse LXX Ps. 111:6. Lines 16–20 open December 6 (marked 'ѕ҃' in the right margin): Our Father among the Saints Nicholas, Archbishop of Myra in Lycia ('Ижевъ ст҃ы ѡ҃ца нашего , николы · архїепп҃а мѵрьликыискы[хъ] празноуемь весь днь'): Vespers 'Blessed is the man', stichera on 8, Tone 2, Podoben: "When from the Tree" (Егда от дрѣва), continuing onto folio 128v.
 
-[^294]: Folio 128v (December 6 — St. Nicholas of Myra): Lines 1–15 detail Great Vespers and Matins for St. Nicholas: Glory Tone 6 ('С҃тыль оудобренїе...'), Both now Theotokion 1 of the same tone, Entrance, 3 Paremias (as on Nov 13, St. John Chrysostom), Aposticha with verses LXX Ps. 115:6, 3, Glory Tone 6 ('Чл҃че бж҃їи...'), Troparion Tone 4 ('Правило вѣрѣ...'), Kathisma psalmody, Sessional hymns, Songs of Ascents Tone 4, Prokeimenon LXX Ps. 115:6, 3, Gospel from John [Jn. 10:9–16], Psalm 50, and sticheron. Lines 11–13 specify the Canons: to the Theotokos [дїнсогыллиѡдръ / Heliodoros] with heirmoi on 6, and to the saint on 8, with Katavasia 'Christ is born'. Lines 15–19 record the complete Kontakion of St. Nicholas after Ode 6, Tone 3, Podoben: "Today the Virgin" (Дѣва днесь): 'Въ мѵрѣхъ ст҃ыи ст҃итель ꙗви сѧ · хв҃о бо гн҃ь , прп҃бне єѵг҃гелїе · исплънилъ еси · положи дш҃оу свою за людїе своꙗ · сп҃слъ еси неповинныꙗ ѡ[т] съмръти · сего ради с҃сти сла велїи таинникь бж҃ьꙗ бл҃годати :~', finishing on folio 129r.
+[^294]: Folio 128v (December 6 — St. Nicholas of Myra): Lines 1–15 detail Great Vespers and Matins for St. Nicholas: Glory Tone 6 ('С҃тыль оудобренїе...'), Both now Theotokion 1 of the same tone, Entrance, 3 Paremias (as on Nov 13, St. John Chrysostom), Aposticha with verses LXX Ps. 115:6, 3, Glory Tone 6 ('Чл҃че бж҃їи...'), Troparion Tone 4 ('Правило вѣрѣ...'), Kathisma psalmody, Sessional hymns, Songs of Ascents Tone 4, Prokeimenon LXX Ps. 115:6, 3, Gospel from John [Jn. 10:9–16], Psalm 50, and sticheron. Lines 11–13 specify the Canons: to the Theotokos [дїнсогыллиѡдръ / Heliodoros] with irmoi on 6, and to the saint on 8, with Katavasia 'Christ is born'. Lines 15–19 record the complete Kontakion of St. Nicholas after Ode 6, Tone 3, Podoben: "Today the Virgin" (Дѣва днесь): 'Въ мѵрѣхъ ст҃ыи ст҃итель ꙗви сѧ · хв҃о бо гн҃ь , прп҃бне єѵг҃гелїе · исплънилъ еси · положи дш҃оу свою за людїе своꙗ · сп҃слъ еси неповинныꙗ ѡ[т] съмръти · сего ради с҃сти сла велїи таинникь бж҃ьꙗ бл҃годати :~', finishing on folio 129r.
 
 [^295]: Folio 129r (marked '129' in pencil at the top right; December 6–9): Line 1 completes the Kontakion of St. Nicholas. Lines 2–9 conclude the Liturgy for St. Nicholas: Praises on 4, Glory Tone 5 ('Въстроубимь...'), Great Doxology, Liturgy canon Odes 3 & 6, Prokeimenon LXX Ps. 115:6, 3, Epistle to the Hebrews [Heb. 13:17–21], Alleluia LXX Ps. 131:9, Gospel from Luke [Lk. 6:17–23], and communion verse LXX Ps. 111:6. Lines 10–11 record December 7 (marked 'з҃'): St. Ambrose, Bishop of Milan ('амьбросьꙗ епп҃а , медиѡламьскаго · а҃ллилуиа'). Lines 12–13 record December 8 (marked 'и҃'): Our Venerable Father Patapius ('потапїа · а҃ллилуна'). Lines 13–19 open December 9 (marked 'ѳ҃'): The Conception of Saint Anne ('Зачатье ст҃ыꙗ анны · егда зачать ст҃ѫꙗ бц҃ю'): Vespers stichera on 6, Tone 4, Glory... Both now... Tone 2 ('Неизгланно...'), Aposticha of the Octoechos with Glory... Both now... Tone 2 ('Дн҃ь искорене дв҃два...'), and notes an alternate rubric combining Conception and Dedication (Sanctification of the Church) with stichera on 6, Glory Tone 6 ('Памѧ[ть] ѡбновле[нїѧ]...').
 
@@ -622,7 +622,7 @@
 
 [^310]: Folio 136v (December 20: Repose of St. Peter of Moscow & St. Ignatius the God-Bearer, Forefeast of Nativity): Lines 1–3 complete the historic chronicle entry regarding the repose and burial of Metropolitan Peter of Moscow: 'юже самъ съзьдалъ · и подають исцѣлени[е] · ѿ чьстны[хъ] его мощи · приходѧщи[мъ], съ вѣрою · и до сего дни' (which [church of the Dormition] he himself had built; and healings are granted from his honorable relics unto those who approach with faith even unto this day). Lines 3–11 govern Vespers for December 20 (marked 'к҃' on 136r): 3 stichera of the Forefeast, Tone 4 ('прѣпразноуемь...'), 3 of St. Ignatius ('Бг҃оносче...'), Aposticha idiomela of the Forefeast on Tone 2 with Habakkuk verses (LXX Hab. 3:3 and 3:2), Glory Tone 4, Both now Tone 2 ('Севрѣма наста...'). Lines 11–18 record the complete Dismissal Troparion of the Forefeast of the Nativity, Tone 4: 'Готовисѧ виѳлеѡме ѿвръзисѧ всѣмь едемь · красоуисѧ єфраньѳа · ꙗко древо животное въ врьтепѣ процвѣте ѿ дв҃ы · раи бо тоꙗ чрево ꙗвисѧ мысльнын · въ немьже бж҃твьныи садъ · ѿ негоже ꙗдьше живи боудемь · и не ꙗко адамъ оумремь · Хс҃ ражаетсѧ , прежде падышии въскрѣсенти ѡбразъ :~'. Line 18–19 prescribe Glory to St. Ignatius ('И нравомь...'), Both now of the Forefeast, litany, and dismissal.
 
-[^311]: Folio 137r (marked '137' in pencil at the top right; December 20: St. Ignatius & Forefeast): Lines 1–4 detail Matins: Kathisma sessional hymns, canon of the Forefeast on 8 (heirmoi twice), and canon of St. Ignatius on 6, with the significant rubric: 'И ѿ нн҃ѣ же не гл҃и · донелѣже и празникъ · хв҃а ржⷭ҇тва ѿдастьсѧ' (And from now on do not chant [the Octoechos] until the feast of Christ's Nativity is leave-taken). Lines 5–10 record the complete Kontakion of St. Ignatius, Tone 3: 'Свѣтлыхь подвигъ твоихъ · свѣтоносныи днь · проповѣдаетъ всѣмь · въ врьтепѣ рожьшагосѧ · того жажѧ любовію напитатисѧ потщилсѧ еси ѿ звѣріи снѣдень быти · сего ради бг҃оносець наречень бысть игнатье :~'. Lines 10–16 record the complete Kontakion of the Forefeast by St. Romanos the Melodist, Tone 3: 'Дв҃а днь превѣчное слово · въ врьтепь грѧдетъ родити неизреченно · ликоуи вселенаꙗ слышавьши · и прослави съ аг҃глы · и пастырьми · хотѧща ꙗвити сѧ ѿроча младо превѣчныи б҃ъ :~'. Lines 16–19 conclude Matins with the Praises (Forefeast Tone 6 'аг҃гльскы'), Aposticha (Tone 4 idiomela, Glory Tone 1, Both now Tone 6).
+[^311]: Folio 137r (marked '137' in pencil at the top right; December 20: St. Ignatius & Forefeast): Lines 1–4 detail Matins: Kathisma sessional hymns, canon of the Forefeast on 8 (irmoi twice), and canon of St. Ignatius on 6, with the significant rubric: 'И ѿ нн҃ѣ же не гл҃и · донелѣже и празникъ · хв҃а ржⷭ҇тва ѿдастьсѧ' (And from now on do not chant [the Octoechos] until the feast of Christ's Nativity is leave-taken). Lines 5–10 record the complete Kontakion of St. Ignatius, Tone 3: 'Свѣтлыхь подвигъ твоихъ · свѣтоносныи днь · проповѣдаетъ всѣмь · въ врьтепѣ рожьшагосѧ · того жажѧ любовію напитатисѧ потщилсѧ еси ѿ звѣріи снѣдень быти · сего ради бг҃оносець наречень бысть игнатье :~'. Lines 10–16 record the complete Kontakion of the Forefeast by St. Romanos the Melodist, Tone 3: 'Дв҃а днь превѣчное слово · въ врьтепь грѧдетъ родити неизреченно · ликоуи вселенаꙗ слышавьши · и прослави съ аг҃глы · и пастырьми · хотѧща ꙗвити сѧ ѿроча младо превѣчныи б҃ъ :~'. Lines 16–19 conclude Matins with the Praises (Forefeast Tone 6 'аг҃гльскы'), Aposticha (Tone 4 idiomela, Glory Tone 1, Both now Tone 6).
 
 [^312]: Folio 137v (General Typikon Rule on the Octoechos & December 21: Holy Martyr Juliana of Nicomedia): Lines 1–6 articulate the foundational seasonal liturgical rule: 'Подобаеть же вѣдати · сице бываеть, въслѣдованїе и до канѡна · рожества хв҃а · ѡхтаикъ не поет сѧ · донелѣже и кр҃щнье проводит сѧ · се же е[сть] · ѿ к҃, го дни декабрѧ, мц҃а · и до , д҃і · генварѧ · въ нже ѿдаетсѧ празникъ · бг҃оꙗвленьꙗ' (It is fitting to know: thus is the order even until the canon of the Nativity of Christ; the Octoechos is not sung until the Baptism [Theophany] is conducted, that is, from the 20th day of the month of December unto the 14th day of January, on which the Feast of Theophany is leave-taken). Lines 6–11 prescribe the Divine Liturgy for Dec 20: Prokeimenon LXX Ps. 63:11, verse Ps. 63:2, Epistle [Rom. 8:28–39], Alleluia LXX Ps. 91:13, Gospel pericope [Lk. 4:31–36, Capernaum healing], and communion verse. Lines 12–19 open December 21 (marked 'к҃а' in the left margin): Holy Martyr Juliana of Nicomedia ('С҃тыꙗ мч҃енницю оульꙗны'): Vespers, Matins Kathismata, canons (Forefeast on 8, St. Juliana on 4), and the opening lines of her Kontakion after Ode 3, Tone 3: 'Дѣвьствоу доброта присно · и лоученникомь вѣнець · ꙇоульꙗніи нн҃ѣ вѣнчасѧ · дароующиимь въ недꙋзѣхь болѣзнемь...', continuing onto folio 138r.
 
@@ -654,7 +654,7 @@
 
 [^326]: Leaf p277 contains the Aposticha of Great Compline / Litiya, the Blessing of the Loaves (Artoklasia) with the Festal Troparion sung 3 times (Tone 4, *Thy Nativity, O Christ our God* / *Рожество Твое, Христе Боже наш*), and a patristic reading from St. John Chrysostom's Homilies on Matthew. It then sets forth the order of Festal Matins: *God is the Lord*, Kathismata 20 and 21, Polyeleos, Festal Sessional hymns, Gradual Hymns of Tone 4, Gospel from Matthew 1:18–25, Psalm 50, and the two festive canons of Tone 1 by St. Cosmas of Maiuma (*Christ is born, give ye glory*) and St. John of Damascus (*Of old, the Master that worked wonders saved a people*).
 
-[^327]: Leaf p278 details the Matins canons and post-Ode hymnography: katavasia heirmoi sung by both choirs together, the Hypakoe of Tone 8 (*The firstfruits of the Gentiles* / *Начатокъ языкъ*), St. Gregory the Theologian's Oration 38 on the Theophany or Nativity (*Christ is born, glorify Him*), the Kontakion of Tone 3 by St. Romanos the Melodist (*The Virgin today gives birth to the Transcendent in essence* / *Дѣва днесь Пресущественнаго раждаетъ*), St. Basil the Great's Homily on the Nativity, distribution of lit candles unto the brethren at Ode 9 with omission of the Magnificat (*More honorable than the Cherubim*), the Exapostilarion (*He hath visited us from on high* / *Посѣтилъ ны есть съ высоты*), and 4 idiomela at the Praises.
+[^327]: Leaf p278 details the Matins canons and post-Ode hymnography: katavasia irmoi sung by both choirs together, the Hypakoe of Tone 8 (*The firstfruits of the Gentiles* / *Начатокъ языкъ*), St. Gregory the Theologian's Oration 38 on the Theophany or Nativity (*Christ is born, glorify Him*), the Kontakion of Tone 3 by St. Romanos the Melodist (*The Virgin today gives birth to the Transcendent in essence* / *Дѣва днесь Пресущественнаго раждаетъ*), St. Basil the Great's Homily on the Nativity, distribution of lit candles unto the brethren at Ode 9 with omission of the Magnificat (*More honorable than the Cherubim*), the Exapostilarion (*He hath visited us from on high* / *Посѣтилъ ны есть съ высоты*), and 4 idiomela at the Praises.
 
 [^328]: Leaf p279 marks the conclusion of Matins with the Praises (Tone 4, *Rejoice, ye righteous* / *Веселитеся праведнїи*), Glory in Tone 6 (*When the time of Thy coming upon earth was fulfilled*), Both now in Tone 2 (*Today Christ is born of the Virgin in Bethlehem*), the Great Doxology, anointing of the brethren with holy oil by the hegumen, and the opening of the Christmas Day Divine Liturgy (December 25). Celebrated early on account of the vigil, the Liturgy features the Festal Antiphons: Antiphon 1 (LXX Ps. 110 with refrain *By the prayers of the Theotokos, O Savior, save us*) and Antiphon 2 (LXX Ps. 111 with refrain *Save us, O Son of God, who wast born of the Virgin, who sing unto Thee: Alleluia*).
 
@@ -662,7 +662,7 @@
 
 [^330]: Leaf p281 details the conclusion of the Christmas Day Divine Liturgy (December 25) and Great Vespers of the feast celebrated in the late afternoon. The Liturgy concludes with the festal Kontakion of Romanos the Melodist (*The Virgin today* / *Дѣва днесь*), the baptismal hymn *As many as have been baptized into Christ* (Gal. 3:27) replacing the Trisagion, Prokeimenon from LXX Ps. 65:4, 1, the Epistle from Galatians 4:4–7 (*When the fulness of time was come*), Alleluia from LXX Ps. 88:6 and Ps. 18:3, the Gospel from Matthew 2:1–12 (*When Jesus was born in Bethlehem of Judea*), and the Communion Hymn from LXX Ps. 110:9 (*The Lord hath sent redemption unto His people*). Following the monastic refectory consolation, Great Vespers is sung without the opening stichologia, featuring 6 festal stichera on *Lord, I have cried* (Tone 2, *Come, let us rejoice in the Lord*), the festal Doxastikon (*Glory to God in the highest*), the Entrance, and the Great Prokeimenon of Tone 7 from LXX Ps. 76:14–15, 11–12 (*Who is a great God as our God?*).
 
-[^331]: Leaf p282 continues the evening Aposticha of Christmas Day with idiomela in Tone 8 (*A glorious wonder* / *Преславное чюдо*) and verses from LXX Ps. 109:1, 3, concluding with Tone 1 (*When the Magi had come together in Bethlehem*). It then introduces December 26: the Synaxis of the Most Holy Theotokos (*Съборъ святыя Богородица*), the commemoration of St. Joseph the Betrothed, and Hieromartyr Euthymius, Bishop of Sardis (d. 824). The Matins structure prescribes the festal Troparion (Tone 4, 3 times), two Kathismata, Sessional hymns of the feast, and the two festive canons of St. Cosmas and St. John (first to 6 with heirmoi doubled, second with heirmos to 6; Katavasia *Christ is born*). Uniquely, the Horologion notes the total suppression of the Biblical Odes and Magnificat through the entire post-festive period up to the Apodosis of Theophany. Following Ode 6, the codex appoints the Idiomelon Kontakion in Tone 6 (*He who was born before the morning star*).
+[^331]: Leaf p282 continues the evening Aposticha of Christmas Day with idiomela in Tone 8 (*A glorious wonder* / *Преславное чюдо*) and verses from LXX Ps. 109:1, 3, concluding with Tone 1 (*When the Magi had come together in Bethlehem*). It then introduces December 26: the Synaxis of the Most Holy Theotokos (*Съборъ святыя Богородица*), the commemoration of St. Joseph the Betrothed, and Hieromartyr Euthymius, Bishop of Sardis (d. 824). The Matins structure prescribes the festal Troparion (Tone 4, 3 times), two Kathismata, Sessional hymns of the feast, and the two festive canons of St. Cosmas and St. John (first to 6 with irmoi doubled, second with irmos to 6; Katavasia *Christ is born*). Uniquely, the Horologion notes the total suppression of the Biblical Odes and Magnificat through the entire post-festive period up to the Apodosis of Theophany. Following Ode 6, the codex appoints the Idiomelon Kontakion in Tone 6 (*He who was born before the morning star*).
 
 [^332]: Leaf p283 records the full text of the Kontakion for the Synaxis of the Theotokos (Tone 6: *He who was born of the Father without mother before the morning star* / *Преже дньница от Отца без матере родися*). It details Matins Praises (Tone 4, 4 stichera, Glory in Tone 6 *Today the Invisible*, Both now in Tone 2 *Today Christ*), Great Doxology, and the Divine Liturgy for December 26: Beatitudes from festal Odes 3 and 6, Kontakion, Prokeimenon from the Magnificat (Lk. 1:46, 48), the Epistle to the Hebrews 2:11–18 (*Both He that sanctifies and they who are sanctified are all of one*), Alleluia from LXX Ps. 131:8 (*Arise, O Lord, into Thy rest*), and Gospel from Matthew 2:13–23 (the Flight into Egypt). It then outlines the Saturday after the Nativity: Liturgy Prokeimenon from LXX Ps. 44:18, 11 (*I will remember Thy name*), Epistle from 1 Tim. 6:11–16, Alleluia from LXX Ps. 131:1 (*Remember, O Lord, David*).
 
@@ -718,7 +718,7 @@
 
 [^358]: Leaf p309 provides instructions for the coincidence of Theophany with Sunday (*Недѣля*). In striking contrast to standard Sunday Typikon rules where the Resurrectional octoechos elements dominate, on Theophany the Resurrectional material is almost entirely suppressed in favor of the Despotic Feast (*на все праздниково*): no Resurrectional stichera, hypakoai, gradual hymns (*степенны*), Psalm 118 (*Блажени непорочніи*), Resurrectional Gospel, nor *Having beheld the Resurrection of Christ* (*Воскресеніе Христово видѣвше*) are sung; only three Psalter kathismata are chanted, and the faithful simply venerate the Gospel book. At the 2nd hour of the night (the opening of the All-Night Vigil), Great Compline (*павечерница*) is chanted. Following the Minor Doxology (*Glory to God in the highest*), five festal idiomela in Tone 4 are sung, with the Tone 8 Doxastikon *O Lord, wishing to fulfill what Thou hadst ordained* (*Господи, исполнити хотя*) and Theotokion *Today creation is enlightened*. The community then processes into the nave for Litiya (*Литія*), chanting the Tone 2 idiomela (*In the river Jordan*, *Today Christ comes to be baptized*, and *What ailed thee, O sea*) with their fixed psalm refrains (LXX Ps. 76:17 and Ps. 113:3, 5), concluding with the Tone 6 Doxastikon *He that clothes Himself with light as with a garment*, the blessing of the five loaves, wheat, wine, and oil (*благословеніе хлѣбомъ*), and the festal Troparion thrice.
 
-[^359]: Leaf p310 details the structure of festal Matins (*Утреня*) for the Feast of the Holy Theophany (January 6). Following the Anavathmoi (Tone 4, 1st Antiphon *From my youth*), the Matins Prokeimenon is proclaimed from LXX Ps. 113:3, 5 (*The sea saw it and fled*), followed by the Matins Gospel, Psalm 50, and the festal Doxastikon. Two Theophany Canons in Tone 2 are appointed: the first by St. Cosmas of Maiuma (*Deep beneath the wave* / *Глубины открылъ есть дно*) and the second by St. John of Damascus (*The Lord mighty in battle* / *Шествуетъ сушу чуждую*), with the heirmoi repeated twice, troparia to 4, and the katavasia sung by both choirs together. After Ode 3, the Horologion transcribes the complete text of the ancient Tone 8 Hypakoe (*Егда явленіемъ Твоимъ просвѣтилъ еси всяческая*), followed by prescribed homilies from St. Gregory of Nazianzus (the Theologian) and Pseudo-Dionysius the Areopagite. After Ode 6, it sets forth the renowned Theophany Kontakion in Tone 4 by St. Romanos the Melodist (*Явился еси днесь вселеннѣй*). At Ode 9, the Magnificat (*Честнѣйшую*) is replaced by the festal Megalynaria and 9th Ode heirmoi; the Exapostilarion *Our Savior hath appeared* (*Явися Спасъ нашъ благодать и истина*) is sung thrice; and the Praises (*Хвалитехъ*) open on 4 with 3 idiomela in Tone 1.
+[^359]: Leaf p310 details the structure of festal Matins (*Утреня*) for the Feast of the Holy Theophany (January 6). Following the Anavathmoi (Tone 4, 1st Antiphon *From my youth*), the Matins Prokeimenon is proclaimed from LXX Ps. 113:3, 5 (*The sea saw it and fled*), followed by the Matins Gospel, Psalm 50, and the festal Doxastikon. Two Theophany Canons in Tone 2 are appointed: the first by St. Cosmas of Maiuma (*Deep beneath the wave* / *Глубины открылъ есть дно*) and the second by St. John of Damascus (*The Lord mighty in battle* / *Шествуетъ сушу чуждую*), with the irmoi repeated twice, troparia to 4, and the katavasia sung by both choirs together. After Ode 3, the Horologion transcribes the complete text of the ancient Tone 8 Hypakoe (*Егда явленіемъ Твоимъ просвѣтилъ еси всяческая*), followed by prescribed homilies from St. Gregory of Nazianzus (the Theologian) and Pseudo-Dionysius the Areopagite. After Ode 6, it sets forth the renowned Theophany Kontakion in Tone 4 by St. Romanos the Melodist (*Явился еси днесь вселеннѣй*). At Ode 9, the Magnificat (*Честнѣйшую*) is replaced by the festal Megalynaria and 9th Ode irmoi; the Exapostilarion *Our Savior hath appeared* (*Явися Спасъ нашъ благодать и истина*) is sung thrice; and the Praises (*Хвалитехъ*) open on 4 with 3 idiomela in Tone 1.
 
 [^360]: On leaf p311, the Great Blessing of Waters (Величественное освященіе водъ) is performed on the feast of Theophany at the water springs or cisterns following Matins and the dismissal. The three Old Testament lections (пареміи) read over the water are from the Prophet Isaiah (Isa. 35:1–10; Isa. 55:1–13; Isa. 12:3–6).
 
@@ -736,7 +736,7 @@
 
 [^367]: January 9: Commemoration of the holy martyr Polyeuctus and holy father Marcian (written as *маркелїна*). January 10: Commemoration of our father among the saints Gregory of Nyssa, St. Dometian of Melitene, and Ven. Marcian of Constantinople. The Sessional Hymn after Ode 3 is set to the model *Ликъ ангельскій* ("The angelic choir"). The Prokeimenon at Liturgy is Psalm 149:5 (*Восхвалятся преподобніи въ славѣ*).
 
-[^368]: January 11: Commemoration of our venerable father Theodosius the Cenobiarch (Преподобнаго отца нашего Ѳеодосія Великаго, общаго житія начальника). At Vespers, three lections common to venerable monastics are appointed (Wisdom of Solomon 5:15–6:3; 3:1–9; 4:7–15). The Matins Gospel is Luke 6:17–23. The Katavasia is *Глубины откры подошву* (Heirmos of the Theophany Canon).
+[^368]: January 11: Commemoration of our venerable father Theodosius the Cenobiarch (Преподобнаго отца нашего Ѳеодосія Великаго, общаго житія начальника). At Vespers, three lections common to venerable monastics are appointed (Wisdom of Solomon 5:15–6:3; 3:1–9; 4:7–15). The Matins Gospel is Luke 6:17–23. The Katavasia is *Глубины откры подошву* (Irmos of the Theophany Canon).
 
 [^369]: January 12 commemorates the Holy Martyr Tatiana (Святыя мученицы Татіаны); January 13 commemorates Martyrs Hermylus and Stratonicus (Ермила и Стратоника); January 14 is the Apodosis (Apodosis / отданіе) of the Holy Theophany, combined with the commemoration of the Holy Fathers slain in Sinai and Raithu (преподобныхъ отцевъ въ Синаи и Раиѳѣ избіенныхъ) and St. Sava of Serbia.
 
@@ -784,7 +784,7 @@
 
 [^391]: February 2: The Great Feast of the Meeting of Our Lord Jesus Christ in the Temple (*Оусърѣтеніе Господа нашего Ісуса Христа*). Order of Little Vespers with the full Troparion (*Радуйся, обрадованная Богородице Дѣво...*, Tone 1) and Great Vespers with Old Testament lections from Exodus (Ex. 13:1–16), Isaiah (Is. 6:1–12), and Ezekiel (Ez. 43:27–44:4).
 
-[^392]: February 2: Litiya and Matins for the Meeting of the Lord. The rubrics bear Studite liturgical witness, appointing the Heirmos twice and troparia on 4, followed by the Heirmos sung jointly by both choirs (*и паки ірмосъ оба лика вкупѣ*). The Matins Gospel is cross-referenced directly to the midday Liturgy reading from Luke (*отъ полу, емуже начало: Бѣ человѣкъ въ Іерусалимѣ*, Lk. 2:25–32).
+[^392]: February 2: Litiya and Matins for the Meeting of the Lord. The rubrics bear Studite liturgical witness, appointing the Irmos twice and troparia on 4, followed by the Irmos sung jointly by both choirs (*и паки ірмосъ оба лика вкупѣ*). The Matins Gospel is cross-referenced directly to the midday Liturgy reading from Luke (*отъ полу, емуже начало: Бѣ человѣкъ въ Іерусалимѣ*, Lk. 2:25–32).
 
 [^393]: February 2: Concluding Matins and Divine Liturgy for the Meeting of the Lord. The Kontakion (*Иже утробу Дѣвичу освятивый...*, Tone 1) contains the archaic 15th-century Ruthenian/Slavic reading *но укрѣпи князя [люди / царя], егоже возлюбилъ еси* ("strengthen the prince whom Thou hast loved"). At Ode 9, the rubric directs that *Честнѣйшую* is omitted and candles are distributed to the brethren (*даются свѣщи братіи*), followed after the dismissal by a procession outside the monastery (*творимь исхоженіе изъ монастыря*). Divine Liturgy appointments include Hebrews 7:7–17 and Luke 2:22–40.
 
@@ -1424,7 +1424,7 @@
 
 [^711]: The Kontakion of Thomas Sunday in Tone 8 (Любопытною десницею, жизноподательная Твоя ребра, Фома испыта / Τῇ φιλοπράγμονι δεξιᾷ, τὰ ζωοπάροχά σου πλευρά, ὁ Θωμᾶς ἐξηρεύνησε), composed by St. Romanos the Melodist, concluding with Thomas's confession: "My Lord and my God!" (John 20:28).
 
-[^712]: At Ode 9 of the Matins Canon during Paschaltide, the Magnificat ("My soul doth magnify the Lord") and the Heirmos refrain "More honorable than the Cherubim" are omitted in favor of the festal refrains and Ode 9 Heirmos.
+[^712]: At Ode 9 of the Matins Canon during Paschaltide, the Magnificat ("My soul doth magnify the Lord") and the Irmos refrain "More honorable than the Cherubim" are omitted in favor of the festal refrains and Ode 9 Irmos.
 
 [^713]: The Exapostilarion of Thomas Sunday in Tone 3, Podoben: "O Thou Who hast adorned the heaven with stars" (Моихъ удовъ рукою твоею испытавый язвы / Ἐμῶν μελῶν τῇ χειρί σου ἐρευνήσας τὰς πληγάς).
 
@@ -1504,7 +1504,7 @@
 
 [^751]: The weekday order of the Third Week follows the pattern of the Second Week, concluding on Saturday with the Apodosis of the Sunday of the Myrrh-Bearing Women.
 
-[^752]: At the Divine Liturgy on Saturday of the Third Week, Ode 9 of the Canon of the Myrrh-Bearers is appointed with the festal heirmoi on 6, while the Epistle and Gospel are taken from the daily cycle.
+[^752]: At the Divine Liturgy on Saturday of the Third Week, Ode 9 of the Canon of the Myrrh-Bearers is appointed with the festal irmoi on 6, while the Epistle and Gospel are taken from the daily cycle.
 
 [^753]: The Fourth Sunday of Pascha (Sunday 3 after Pascha Sunday) commemorates the miraculous healing of the Paralytic at the Bethesda Sheep Pool by our Lord Jesus Christ (John 5:1–15).
 
@@ -1516,7 +1516,7 @@
 
 [^757]: The Kontakion of the Sunday of the Paralytic in Tone 3 (Дꙋшꙋ мою, Господи, во грѣсѣхъ всяческихъ / Τὴν ψυχήν μου Κύριε, ἐν ἁμαρτίαις παντοίαις), sung to the melodic model *Tone 3, Podoben: "Today the Virgin" (Дѣва днесь / Ἡ Παρθένος σήμερον)*, composed by St. Romanos the Melodist.
 
-[^758]: In accordance with Paschaltide practice, the Magnificat ("My soul doth magnify the Lord") and the Marian refrain "More honorable than the Cherubim" are omitted at Ode 9 of Matins in favor of the festal heirmoi and troparia.
+[^758]: In accordance with Paschaltide practice, the Magnificat ("My soul doth magnify the Lord") and the Marian refrain "More honorable than the Cherubim" are omitted at Ode 9 of Matins in favor of the festal irmoi and troparia.
 
 [^759]: The Doxastikon of the Paralytic at the Praises in Tone 8 (Господи, разслабленнаго не купель исцѣли / Κύριε, τὸν Παράλυτον οὐχ ἡ κολυμβήθρα ἐθεράπευσεν), celebrating Christ's sovereign word which immediately restored the paralytic without need of the Bethesda pool.
 
@@ -1532,7 +1532,7 @@
 
 [^765]: The Festal Troparion of Mid-Pentecost in Tone 8 (Преполовьшуся празднику, жаждущую душу мою благочестія напой водами / Μεσούσης τῆς ἑορτῆς, διψῶσάν μου τὴν ψυχήν), drawing upon Christ's proclamation in the Temple at the midst of the Feast of Tabernacles (John 7:37–38).
 
-[^766]: At Matins of Mid-Pentecost, two canons are chanted together: the first canon in Tone 4 composed by St. Theophanes the Branded, and the second canon in Tone 8 composed by St. Andrew of Crete, both with their heirmoi chanted on 12.
+[^766]: At Matins of Mid-Pentecost, two canons are chanted together: the first canon in Tone 4 composed by St. Theophanes the Branded, and the second canon in Tone 8 composed by St. Andrew of Crete, both with their irmoi chanted on 12.
 
 [^767]: The Kontakion of Mid-Pentecost in Tone 4 (Празднику законному преполовляющуся, всѣхъ Творче и Владыко / Τῆς ἑορτῆς τῆς νομικῆς μεσαζούσης), composed by St. Anatolius.
 
@@ -1564,7 +1564,7 @@
 
 [^781]: The Apodosis (Apodosis / Отданіе) of the Feast of Mid-Pentecost is celebrated on Wednesday of the Fifth Week of Pascha, concluding the octave with the full festal office of Mid-Pentecost.
 
-[^782]: The Katavasia appointed for the Apodosis of Mid-Pentecost is the Heirmos of Ode 1, Tone 4: "The sea curdled" (Море огустилъ еси / Θάλασσαν ἔπηξας).
+[^782]: The Katavasia appointed for the Apodosis of Mid-Pentecost is the Irmos of Ode 1, Tone 4: "The sea curdled" (Море огустилъ еси / Θάλασσαν ἔπηξας).
 
 [^783]: The Sixth Sunday of Pascha (the fifth Sunday after Pascha Sunday) is dedicated to the commemoration of the Blind Man (Недѣля о слѣпомъ / Κυριακὴ τοῦ Τυφλοῦ), celebrating the miraculous healing of the man born blind (John 9:1–38).
 
@@ -1572,7 +1572,7 @@
 
 [^785]: The Eighth Matins Resurrection Gospel is John 20:11–18, recounting Mary Magdalene weeping at the tomb, her vision of two angels in white, and her encounter with the risen Christ.
 
-[^786]: The Katavasia for the Sunday of the Blind Man is the Heirmos of Ode 1, Tone 5: "Unto God our Savior" (Спасителю Богу / Τῷ Σωτῆρι Θεῷ).
+[^786]: The Katavasia for the Sunday of the Blind Man is the Irmos of Ode 1, Tone 5: "Unto God our Savior" (Спасителю Богу / Τῷ Σωτῆρι Θεῷ).
 
 [^787]: The Kontakion of the Sunday of the Blind Man (Душевныма очима ослѣпленъ / Τυφλωθεὶς τὰ τῆς ψυχῆς ὄμματα), composed by St. Romanos the Melodist. In standard liturgical practice this hymn is sung in Tone 4, though Fiol's printed text labels it Tone 2 (`коⷩ҇ гл҃ · в҃`).
 
@@ -1614,7 +1614,7 @@
 
 [^806]: At Matins of the Ascension, two canons are chanted: the first canon in Tone 5 composed by St. John of Damascus, and the second canon in Tone 4 composed by St. Joseph the Hymnographer.
 
-[^807]: The Katavasia for the Ascension is the Iambic Heirmos of Ode 1 in Tone 4: "Covered by the divine cloud" (Божественнымъ покровенъ / Θείῳ καλυφθεὶς ὁ βραδύγλωσσος γνόφῳ).
+[^807]: The Katavasia for the Ascension is the Iambic Irmos of Ode 1 in Tone 4: "Covered by the divine cloud" (Божественнымъ покровенъ / Θείῳ καλυφθεὶς ὁ βραδύγλωσσος γνόφῳ).
 
 [^808]: The Kontakion of the Ascension in Tone 6 (Еже о насъ исполнивъ смотрѣніе / Τὴν ὑπὲρ ἡμῶν πληρώσας οἰκονομίαν), composed by St. Romanos the Melodist.
 
@@ -1672,11 +1672,11 @@
 
 [^835]: Friday evening after Pentecost: The Eve of the Apodosis (*Apodosis* / *Отдание*) of the Great Dominical Feast of Holy Pentecost. Unlike the modern post-Nikonian practice where Pentecost has a shorter afterfeast concluding on Saturday, early Ruthenian Typika celebrate the full octave of Pentecost concluding with the Apodosis on Saturday morning.
 
-[^836]: Saturday after Pentecost: The Apodosis (Apodosis) of the Feast of Holy Pentecost. The entire liturgical office mirrors the festal day of Pentecost, chanting the double Canons of the feast with the Heirmoi, the Great Doxology, and festal antiphonal verses at the Divine Liturgy.
+[^836]: Saturday after Pentecost: The Apodosis (Apodosis) of the Feast of Holy Pentecost. The entire liturgical office mirrors the festal day of Pentecost, chanting the double Canons of the feast with the Irmoi, the Great Doxology, and festal antiphonal verses at the Divine Liturgy.
 
 [^837]: The Katavasia prescribed for Matins of the Apodosis of Pentecost is the first Ode of the second iambic Canon of Pentecost, traditionally ascribed to St. John of Damascus: "Божественным покровен..." (*Theio kalyftheis ho braduglossos gnopho* — "Covered by the divine darkness, the slow of speech [Moses] proclaimed the God-inscribed law..."). Fiol's printed text abbreviates the incipit as "катавасїа бж҃ественои длъ".
 
-[^838]: The Magnificat ("More honorable than the Cherubim" / *Честнѣйшую*) is omitted at the 9th Ode of Matins on the Apodosis of Pentecost, being replaced by the festal megalynaria and heirmoi of the 9th Odes of the two festal Pentecost canons.
+[^838]: The Magnificat ("More honorable than the Cherubim" / *Честнѣйшую*) is omitted at the 9th Ode of Matins on the Apodosis of Pentecost, being replaced by the festal megalynaria and irmoi of the 9th Odes of the two festal Pentecost canons.
 
 [^839]: At the Divine Liturgy of the Apodosis of Pentecost, the special festal Entrance verse is taken from Psalm 20:14 [LXX 20:14 / MT 21:13]: "Be Thou exalted, Lord, in Thine own strength: we will sing and praise Thy power!" followed by the festal Troparion ("Blessed art Thou, O Christ our God...").
 
@@ -1708,7 +1708,7 @@
 
 [^853]: Fiol's rubric preserves a fascinating historical witness to regional variations in monastic discipline, observing: "аще будеть въ грецѣхъ к понедѣльнику, к средѣ, к пятку двояды..." ("even if among the Greeks on Monday, Wednesday, and Friday they eat twice a day..."). The Ruthenian monastic Typikon defers this adjustment to the spiritual discernment and pastoral authority of the monastery superior (*proestos* / *nastoyatel*).
 
-[^854]: The liturgical disposition for Monday of the First Week of the Apostles' Fast: Matins features two Kathismata from the Psalter and three Canons (two from the Octoechos and one daily Canon), regulated to a total of 12 troparia per ode plus the Heirmos, concluding with the daily penitential Aposticha.
+[^854]: The liturgical disposition for Monday of the First Week of the Apostles' Fast: Matins features two Kathismata from the Psalter and three Canons (two from the Octoechos and one daily Canon), regulated to a total of 12 troparia per ode plus the Irmos, concluding with the daily penitential Aposticha.
 
 [^855]: The Lenten order of the monastic Hours during the Apostles' Fast: The Hours are chanted in the narthex (*pritvor*) rather than the nave. At each Hour (Third, Sixth, and Ninth), the appointed Kathisma/Psalms are followed by the special Lenten troparion with its verses ("O Lord, Who didst send down Thy Most Holy Spirit at the third hour..."), accompanied by three prostrations, followed by the Prayer of St. Ephrem the Syrian with its 15 prostrations (*12 small bows and 3 great prostrations*).
 
@@ -2482,7 +2482,7 @@
 
 [^1240]: Concluding phrase of the troparion of the Guardian Angel preceding Ode 7. The surviving physical leaf p568 begins at this point following the rubric for Psalm 50 on p567.
 
-[^1241]: Tone 8 Heirmos of Ode 7: "The youth that came from Judea..." (Отроцы еврейстии в пещи / Иже от Иудеи дошедше).
+[^1241]: Tone 8 Irmos of Ode 7: "The youth that came from Judea..." (Отроцы еврейстии в пещи / Иже от Иудеи дошедше).
 
 [^1242]: Troparion to the Guardian Angel seeking his unceasing defense throughout life.
 
@@ -2490,7 +2490,7 @@
 
 [^1244]: Theotokion concluding Ode 7 with the ancestral refrain: "Blessed art Thou, O God of our fathers."
 
-[^1245]: Tone 8 Heirmos of Ode 8: "Him that is clothed in scarlet..."
+[^1245]: Tone 8 Irmos of Ode 8: "Him that is clothed in scarlet..."
 
 [^1246]: Troparion to Christ for the preservation of His servant.
 
@@ -2498,7 +2498,7 @@
 
 [^1248]: Theotokion concluding Ode 8 from leaf p568 onto p569.
 
-[^1249]: Tone 8 Heirmos of Ode 9: "Truly we confess Thee to be the Theotokos..." (Воистину Богородицу Тя исповедуем).
+[^1249]: Tone 8 Irmos of Ode 9: "Truly we confess Thee to be the Theotokos..." (Воистину Богородицу Тя исповедуем).
 
 [^1250]: Penitential troparion pleading for union with the righteous before the Holy Table.
 
@@ -2608,7 +2608,7 @@
 
 [^1303]: Church Slavonic: `канонъ покая[ненъ] ємꙋ же краегранеси : ѡч҃ию моєю плачь прийди • іс҃ꙋ глаⷭ҇ ѕ҃ пѣⷭ а҃ ірмосꙋ:~` (Rubric: Acrostic Penitential Canon, Tone 6. Acrostic in Church Slavonic: `Очию моею плачь прийди` = "Let weeping come unto mine eyes").
 
-[^1304]: Church Slavonic: `[Ч]ювьственыи фараѡнъ • потоплены бысть съ невѣгласьствомь • іи҃ль же прошедъ посрѣди моря • въпиѧше гв҃и б҃ꙋ нашему • поемъ іако прославися` (Heirmos of Ode 1: "The sensible Pharaoh was drowned with his folly; but Israel, having passed through the midst of the sea, cried aloud unto the Lord our God: Let us sing, for He is glorified!").
+[^1304]: Church Slavonic: `[Ч]ювьственыи фараѡнъ • потоплены бысть съ невѣгласьствомь • іи҃ль же прошедъ посрѣди моря • въпиѧше гв҃и б҃ꙋ нашему • поемъ іако прославися` (Irmos of Ode 1: "The sensible Pharaoh was drowned with his folly; but Israel, having passed through the midst of the sea, cried aloud unto the Lord our God: Let us sing, for He is glorified!").
 
 [^1305]: Church Slavonic: `[В]ъпашаго х҃е въ роукы разбоиникъ лютыхъ и ранами дш҃етлѣннами • и полоумр҃тва бывша` (Allusion to the Parable of the Good Samaritan, Luke 10:30-35: "As I have fallen, O Christ, into the hands of cruel thieves and soul-corrupting wounds, and am become half-dead").
 
@@ -2632,7 +2632,7 @@
 
 [^1315]: Church Slavonic: `и рождьшаа тя чистаа оущедри люди съгрѣшившаꙗ ти` ("and of Her that purely bore Thee, have compassion on the people that have sinned against Thee").
 
-[^1316]: Church Slavonic: `пѣⷭ г҃ ірⷨос • [Н]а твердѣмь вѣры твоеѧ камени • помыслъ оукрѣпи дша моє ѡутверди г҃и` (Heirmos of Ode 3: "Upon the firm rock of Thy faith, establish the mind of my soul, establish [it], O Lord").
+[^1316]: Church Slavonic: `пѣⷭ г҃ ірⷨос • [Н]а твердѣмь вѣры твоеѧ камени • помыслъ оукрѣпи дша моє ѡутверди г҃и` (Irmos of Ode 3: "Upon the firm rock of Thy faith, establish the mind of my soul, establish [it], O Lord").
 
 [^1317]: Church Slavonic: `тя бо имѣю бл҃же прибѣжище и оутвръженіе` ("for Thee, O Good One, have I as refuge and establishment").
 
@@ -2660,7 +2660,7 @@
 
 [^1329]: Church Slavonic: `бц҃ • [С]ъгрѣшивша мя х҃е, бц҃а ради твоея и ап҃лъ ѡбративъ се и помилоуй и ѡгня вѣчнаго сп҃се свободи` ("When I have sinned, O Christ, for the sake of Thy Theotokos and Apostles, convert me, have mercy, and deliver me, O Savior, from eternal fire").
 
-[^1330]: Church Slavonic: `пѣⷭ д҃ ірⷨос • [П]окрыла нб҃са добродѣтели ти х҃е • твоего хвалениа въся исполньшася` (Habakkuk 3:3; Heirmos of Ode 4: "Thy virtue hath covered the heavens, O Christ, and all things are full of Thy praise").
+[^1330]: Church Slavonic: `пѣⷭ д҃ ірⷨос • [П]окрыла нб҃са добродѣтели ти х҃е • твоего хвалениа въся исполньшася` (Habakkuk 3:3; Irmos of Ode 4: "Thy virtue hath covered the heavens, O Christ, and all things are full of Thy praise").
 
 [^1331]: Church Slavonic: `[Н]е ѡсоуди мене х҃е съгрѣшьша ти много иꙗ ѡбычною ти млⷣтію вл҃ко оущедри` ("Condemn me not, O Christ, who have sinned greatly against Thee, but in Thine accustomed mercy, O Master, show compassion").
 
@@ -2676,7 +2676,7 @@
 
 [^1337]: Church Slavonic: `ты бо намъ пречистаꙗ и всенепорочнаꙗ благословеннаꙗ источникъ приснотекоущии родила єси` ("for thou, O all-pure, all-blameless, blessed one, didst bear for us the ever-flowing Spring").
 
-[^1338]: Church Slavonic: `пѣⷭ є҃ ірⷨос • [И]же свѣтъ възсиꙗваꙗ мирови х҃е • просвѣти срⷣце моє • ѿ нощи тебѣ припадающа сп҃си мя` (Isaiah 26:9; Heirmos of Ode 5: "O Christ Who shinest light upon the world, enlighten my heart; save me who fall before Thee from the night").
+[^1338]: Church Slavonic: `пѣⷭ є҃ ірⷨос • [И]же свѣтъ възсиꙗваꙗ мирови х҃е • просвѣти срⷣце моє • ѿ нощи тебѣ припадающа сп҃си мя` (Isaiah 26:9; Irmos of Ode 5: "O Christ Who shinest light upon the world, enlighten my heart; save me who fall before Thee from the night").
 
 [^1339]: Church Slavonic: `іс҃ꙋ • [В]ъздыханіе іакоже мытарь стѧжихъ • и злыхъ ѡшоуєхся` (Luke 18:13: "I have acquired sighing as the Publican, and have turned away from evils").
 
@@ -2698,7 +2698,7 @@
 
 [^1348]: Church Slavonic: `бц҃ • [Н]б҃ную дверь въспоемъ мр҃ію єюже вси въходѧть грѣшніи • къ входомъ прощеніа` ("Let us hymn Mary the heavenly door, through which all sinners enter unto the entrances of forgiveness").
 
-[^1349]: Church Slavonic: `пѣⷭ ѕ҃ ірⷨо • [К]ытомь пожретъ грѣховныимъ възыскаю ти х҃е • іако прⷪрка іѡна ѡтла възведи` (Jonah 2:1-10; Heirmos of Ode 6: "Swallowed by the whale of sin, I call upon Thee, O Christ: as the Prophet Jonah, bring me up from corruption!").
+[^1349]: Church Slavonic: `пѣⷭ ѕ҃ ірⷨо • [К]ытомь пожретъ грѣховныимъ възыскаю ти х҃е • іако прⷪрка іѡна ѡтла възведи` (Jonah 2:1-10; Irmos of Ode 6: "Swallowed by the whale of sin, I call upon Thee, O Christ: as the Prophet Jonah, bring me up from corruption!").
 
 [^1350]: Church Slavonic: `іс҃ꙋ • [В]ъ ѡчивыи слѣпыꙗ • дш҃а моєꙗ ѡчи ѡвръзи • іако да свѣтвоноу узрю • и страстени тмы избавлию` (John 9:1-7: "Thou Who didst give sight to the blind, open the eyes of my soul, that I may see Thy light and be delivered from the darkness of passions").
 

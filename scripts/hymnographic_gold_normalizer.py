@@ -846,11 +846,11 @@ class HymnographicNormalizer:
         leaf_num: int = 0
     ) -> Tuple[str, Optional[Dict[str, Any]]]:
         """
-        Normalizes a weekday *Heirmos:* incipit so its opening words match the Sunday parent Heirmos
-        when they share the same Slavonic Heirmos.
+        Normalizes a weekday *Irmos:* / legacy *Heirmos:* incipit so its opening words match
+        the Sunday parent Irmos when they share the same Slavonic Irmos, emitting canonical `*Irmos:*`.
         """
         m = re.match(
-            r"^\*?(?:Another\s+(?:Canon|Heirmos)(?:\s*\[[^\]]+\])?[\.:]\s*)?(?:Tone\s+\d+[\.,]\s*)?(?:Ode\s+\d+[\.,]\s*)?Heirmos:\s*([^\*\n]+?)\s*\*?$",
+            r"^\*?(?:Another\s+(?:Canon|H?e?irmos)(?:\s*\[[^\]]+\])?[\.:]\s*)?(?:Tone\s+\d+[\.,]\s*)?(?:Ode\s+\d+[\.,]\s*)?(?:Heirmos|Irmos):\s*([^\*\n]+?)\s*\*?$",
             line.strip(),
             re.IGNORECASE
         )
@@ -870,8 +870,8 @@ class HymnographicNormalizer:
                     fn_suffix = f" {fn_m.group(1)}" if fn_m else ""
                     clean_line = re.sub(r"\[\^\d+\]", "", line).strip().strip("*")
                     normalized_core = re.sub(
-                        r"(Heirmos:\s*)(.+)$",
-                        rf"\1{sunday_opening}...",
+                        r"(?:Heirmos|Irmos):\s*(.+)$",
+                        f"Irmos: {sunday_opening}...",
                         clean_line,
                         flags=re.IGNORECASE
                     )
@@ -1733,8 +1733,8 @@ def process_monument_cohorts(
                 norm_lines.append(norm_l)
                 continue
 
-            # 3. Check Weekday Heirmos
-            if "Heirmos:" in c_line:
+            # 3. Check Weekday Irmos / legacy Heirmos
+            if "Irmos:" in c_line or "Heirmos:" in c_line:
                 norm_l, event = normalizer.normalize_weekday_heirmos_line(
                     c_line, current_tone, current_ode, c_idx, curr_c_leaf
                 )
@@ -2084,7 +2084,7 @@ def generate_father_paul_digest(
         "",
         "---",
         "",
-        "## 3. Sunday Canon Heirmoi (Attested 8-Tone Cycle: Tones 1–8, Odes 1, 3–9)",
+        "## 3. Sunday Canon Irmoi (Attested 8-Tone Cycle: Tones 1–8, Odes 1, 3–9)",
         ""
     ])
 
@@ -2098,7 +2098,7 @@ def generate_father_paul_digest(
                 loc_str = f"{dyn_h.get('leaf', '')} ({dyn_h.get('locus', '')})"
                 slav_inc = (dyn_h.get("slavonic_diplomatic") or dyn_h.get("slavonic_text") or h.get("slavonic_incipit", ""))[:75].strip()
                 eng_raw = dyn_h.get("english_cohort_translation") or dyn_h.get("english_text") or h.get("english_full", "")
-                eng_full = re.sub(r"^\*?[^\*:]*Heirmos:\*?\s*", "", eng_raw).strip()
+                eng_full = re.sub(r"^\*?[^\*:]*H?e?irmos:\*?\s*", "", eng_raw, flags=re.IGNORECASE).strip()
                 attested_rows.append(
                     f"| Ode {h['ode']} | `{loc_str}` | *{slav_inc}* | {eng_full} |"
                 )
@@ -2106,7 +2106,7 @@ def generate_father_paul_digest(
                 unattested_heirmoi.append(f"Tone {tone_num} Ode {h['ode']}")
         if attested_rows:
             lines.extend([
-                f"### Tone {tone_num} Canon Heirmoi",
+                f"### Tone {tone_num} Canon Irmoi",
                 "",
                 f"| Ode | Locus | {pub_year} Church Slavonic Incipit | {short_title} Translation |",
                 "| :---: | :---: | :--- | :--- |",
@@ -2375,7 +2375,7 @@ def refresh_monument_primitives_and_drift_companions(
                     all_drift_events.append(event)
                 norm_lines.append(norm_l)
                 continue
-            if "Heirmos:" in c_line:
+            if "Irmos:" in c_line or "Heirmos:" in c_line:
                 norm_l, event = normalizer.normalize_weekday_heirmos_line(
                     c_line, current_tone, current_ode, c_idx, curr_c_leaf
                 )

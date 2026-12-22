@@ -28,7 +28,7 @@ Emulating the humble-mindedness of the glorious Anthony, as with a medicine thro
 *Service to the Venerable Agapitus*
 
 *Canon to the Venerable One.*
-*Tone 6. Ode 1. Heirmos:*[^236]
+*Tone 6. Ode 1. Irmos:*[^236]
 As on dry land did Israel walk through the abyss with their footsteps, and beholding Pharaoh the pursuer submerged, cried aloud: Let us sing a song of victory unto God!
 
 *Troparia:*
@@ -44,7 +44,7 @@ Thou didst appear an angel unto the earthly and a heavenly man, and didst acquir
 *Both now: Theotokion:*
 O thou who art ever glorified by the earthly and the heavenly powers: on this present day preserve from all assaults them that make bold to bring praise unto thee, that we may sing of thee who art full of grace.
 
-*Ode 3. Heirmos:*[^237]
+*Ode 3. Irmos:*[^237]
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
 *Troparia:*
@@ -69,7 +69,7 @@ Freely having received from God the gift of healing, freely dost thou grant heal
 *Glory, both now: Theotokion:*
 Running unto thy loving-kindness in sorrows, we pray, O all-immaculate one: for the sake of thy eternal servant, grant speedy healing unto us that are held fast by sicknesses.
 
-*Ode 4. Heirmos:*[^238]
+*Ode 4. Irmos:*[^238]
 Christ is my power, God and Lord, the honorable Church divinely sings, crying from a pure mind, keeping festival in the Lord.
 
 *Troparia:*
@@ -87,7 +87,7 @@ Rejoice, O vessel that didst bear the Myrrh which healed the human race: quicken
 
 *Service to the Venerable Agapitus*
 
-*Ode 5. Heirmos:*[^241]
+*Ode 5. Irmos:*[^241]
 Enlighten with the love of Thy divine light, O Good One, the souls of them that rise early unto Thee with love, I pray, that they may know Thee, O Word of God, as the true God, Who callest them forth from the darkness of sin.
 
 *Troparia:*
@@ -103,7 +103,7 @@ Having received healing through thee, O all-blessed one, the prince understood t
 *Both now: Theotokion:*
 We praise thee, O most pure Virgin, for thou openest unto us the doors of thy mercy, and grantest unto all an ungrudging wellspring of healings, delivering us from the venom of sin.
 
-*Ode 6. Heirmos:*[^243]
+*Ode 6. Irmos:*[^243]
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Greatly-merciful One!
 
 *Troparia:*
@@ -124,7 +124,7 @@ O Word Who didst dwell in thy womb, O all-immaculate Virgin: Thou didst deify th
 *Kontakion, Tone 6:*[^246]
 Being an excellent physician, O marvelous one, thou wast shown to be ungrudging in thy faith, reproving the unbelief of the Armenian and bringing him unto piety; and being thyself near unto death, thou didst ask from God prolongation of life, and having convinced him by this wonder, didst bring him unto Christ; before Whom standing in gladness, pray for us, O venerable one.
 
-*Ode 7. Heirmos:*[^247]
+*Ode 7. Irmos:*[^247]
 An angel made the furnace produce dew for the venerable youths, while the burning command of God consumed the Chaldeans, persuading the tyrant to cry aloud: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -140,7 +140,7 @@ Having gathered the fruits of thy labors with gladness, as a good husbandman, by
 *Both now: Theotokion:*
 Unto thy haven do we flee, O Bride of God, Virgin, carried along by the waves of worldly passions, which do thou calm, that we may sing unto thee: Rejoice, haven of worldly voyagings.
 
-*Ode 8. Heirmos:*[^248]
+*Ode 8. Irmos:*[^248]
 From the flame Thou didst pour forth dew for the venerable ones, and burned up the sacrifice of the righteous one with water: for Thou doest all things, O Christ, only by Thy willing: Thee do we supremely exalt unto all ages.
 
 *Service to the Venerable Agapitus*
@@ -158,7 +158,7 @@ From the light resembling flame, grant rays of grace by the mouth, O Christ God;
 *Both now: Theotokion:*
 O thou who didst enlighten the world by thy most pure childbirth: disperse the gloom of my evil deeds, pouring forth upon me for the doing of good the rich mercy of thy compassions, that I may supremely exalt thee, the Mother of God, unto ages.
 
-*Ode 9. Heirmos:*[^249]
+*Ode 9. Irmos:*[^249]
 It is impossible for men to see God, upon Whom the ranks of angels dare not gaze; yet through thee, O all-pure one, the Word was made flesh and appeared unto men: Whom magnifying, with the heavenly hosts we call thee blessed.
 
 *Troparia:*
@@ -205,20 +205,20 @@ Endless is Thy grace, O Christ the King, and great is the gift which Thou hast g
 [^233]: Fol. 77v (p82): June 1 marks the commemoration of our Venerable Father Agapitus of the Caves, Unmercenary Physician (†ca. 1095), who healed the sick without fee using monastic herbs and prayers, famously curing Prince Vladimir Monomakh of Chernihiv.
 [^234]: Fol. 77v (p82): The melodic model is the Tone 4 prosomoion "As one valiant among martyrs" (*Ꙗ҆́кѡ до́блѧ* / *Ὡς γενναῖον ἐν μάρτυσιν*).
 [^235]: Fol. 78r (p82): The troparion highlights Agapitus's ascetic reliance on the vegetable diet of Saint Anthony of the Caves (*ꙁе́лїемъ снѣ́днымъ*) as a vehicle of miraculous healing, and his conversion of the Armenian physician who converted to Orthodoxy and was tonsured as a Caves monk after Agapitus's death.
-[^236]: Fol. 78v (p83): Canon of Saint Agapitus, Tone 6, Ode 1 Heirmos: "Ꙗ҆́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ І҆и҃ль..." (*Ὡς ἐν ἠπείρῳ πεζεύσας ὁ Ἰσραήλ*).
-[^237]: Fol. 78v (p83): Ode 3 Heirmos: "Нѣ́сть ст҃ъ, ꙗ҆́коже ты̀ Гдⷭ҇и Бж҃е мо́й..." (*Οὐκ ἔστιν ἅγιος ὡς σύ, Κύριε ὁ Θεός μου*).
-[^238]: Fol. 79r (p83): Ode 4 Heirmos: "Хрїсто́съ моѧ̀ си́ла, Бг҃ъ и҆ Гдⷭ҇ь..." (*Χριστός μου δύναμις, Θεὸς καὶ Κύριος*).
+[^236]: Fol. 78v (p83): Canon of Saint Agapitus, Tone 6, Ode 1 Irmos: "Ꙗ҆́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ І҆и҃ль..." (*Ὡς ἐν ἠπείρῳ πεζεύσας ὁ Ἰσραήλ*).
+[^237]: Fol. 78v (p83): Ode 3 Irmos: "Нѣ́сть ст҃ъ, ꙗ҆́коже ты̀ Гдⷭ҇и Бж҃е мо́й..." (*Οὐκ ἔστιν ἅγιος ὡς σύ, Κύριε ὁ Θεός μου*).
+[^238]: Fol. 79r (p83): Ode 4 Irmos: "Хрїсто́съ моѧ̀ си́ла, Бг҃ъ и҆ Гдⷭ҇ь..." (*Χριστός μου δύναμις, Θεὸς καὶ Κύριος*).
 [^239]: Fol. 79r (p83): Reference to Discourse 27 of the Kyiv Caves Paterikon, where the Armenian physician predicted that a sick boyar would die within eight days; Agapitus healed the boyar with monastery herbs, rebuking the Armenian for presuming to know the divine boundary between life and death.
 [^240]: Fol. 79r (p83): According to the Paterikon, the envious Armenian gave Agapitus a deadly poison, but the saint drank it and remained unharmed, fulfilling Christ's promise in Mark 16:18 ("if they drink any deadly thing, it shall not hurt them").
-[^241]: Fol. 79v (p84): Canon of Saint Agapitus, Tone 6, Ode 5 Heirmos: "Бж҃їимъ свѣ́томъ твои́мъ Бл҃же..." (*Τῷ θείῳ φέγγει σου, Ἀγαθέ*).
+[^241]: Fol. 79v (p84): Canon of Saint Agapitus, Tone 6, Ode 5 Irmos: "Бж҃їимъ свѣ́томъ твои́мъ Бл҃же..." (*Τῷ θείῳ φέγγει σου, Ἀγαθέ*).
 [^242]: Fol. 79v (p84): Referring to the miraculous healing of Prince Vladimir Vsevolodovich Monomakh (†1125), Prince of Chernihiv (and later Grand Prince of Kyiv), who was dying of an illness that the Armenian physician could not cure. Saint Agapitus sent him herbs boiled in monastery soup through Igumen John, which instantly cured the prince.
-[^243]: Fol. 79v (p84): Ode 6 Heirmos: "Жите́йское мо́ре воздвиза́емое зрѧ̀..." (*Τοῦ βίου τὴν θάλασσαν, ὑψουμένην καθορῶν*).
+[^243]: Fol. 79v (p84): Ode 6 Irmos: "Жите́йское мо́ре воздвиза́емое зрѧ̀..." (*Τοῦ βίου τὴν θάλασσαν, ὑψουμένην καθορῶν*).
 [^244]: Fol. 79v (p84): When Prince Vladimir Monomakh came in person to the Caves Monastery with rich gifts of gold and silver to reward Agapitus, the saint refused to receive them and threw the gold before the gate of his cell, telling the prince to distribute it to the poor.
 [^245]: Fol. 79v (p84): When Saint Agapitus fell sick, the Armenian physician came to his cell, took his pulse, and announced that he would die within three days; Agapitus answered that God had revealed to him that he would depart only after three months, which came to pass exactly as prophesied.
 [^246]: Fol. 80r (p84): Kontakion, Tone 6, emphasizing Agapitus's victorious contest against the Armenian physician and his post-mortem conversion of the Armenian to the Orthodox Christian faith and monastic habit.
-[^247]: Fol. 80r (p84): Ode 7 Heirmos: "Росода́тельнꙋ ᲂу҆́бѡ пе́щь содѣ́ла а҆́гг҃лъ..." (*Δροσοβόλον μὲν τὴν κάμινον εἰργάσατο*).
-[^248]: Fol. 80r (p84): Ode 8 Heirmos: "И҆зъ пла́мене прпⷣбнымъ ро́сꙋ и҆сточи́лъ є҆сѝ..." (*Ἐκ φλογὸς τοῖς ὁσίοις δρόσον ἐπήγασας*).
-[^249]: Fol. 80v (p85): Ode 9 Heirmos: "Бг҃а человѣ́кѡмъ невозмо́жно ви́дѣти..." (*Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον*).
+[^247]: Fol. 80r (p84): Ode 7 Irmos: "Росода́тельнꙋ ᲂу҆́бѡ пе́щь содѣ́ла а҆́гг҃лъ..." (*Δροσοβόλον μὲν τὴν κάμινον εἰργάσατο*).
+[^248]: Fol. 80r (p84): Ode 8 Irmos: "И҆зъ пла́мене прпⷣбнымъ ро́сꙋ и҆сточи́лъ є҆сѝ..." (*Ἐκ φλογὸς τοῖς ὁσίοις δρόσον ἐπήγασας*).
+[^249]: Fol. 80v (p85): Ode 9 Irmos: "Бг҃а человѣ́кѡмъ невозмо́жно ви́дѣти..." (*Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον*).
 [^250]: Fol. 81r (p85): Exapostilarion to Saint Agapitus, summarizing his ascetic flight from worldly vanity to spiritual riches.
 [^251]: Fol. 81r (p85): The melodic model is the Tone 4 prosomoion "Thou hast given a sign" (*Да́лъ є҆сѝ зна́менїе* / *Ἔδωκας σημείωσιν*).
 [^252]: Fol. 81v (p86): The Doxastikon (*Сла́ва*) at the Praises highlights the ongoing bodily incorruption and wonderworking power of Saint Agapitus's relics in the Near Caves (Saint Anthony's Caves).

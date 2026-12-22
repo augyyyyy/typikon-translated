@@ -108,7 +108,7 @@
 
 [^53]: The printed Slavonic text reads `сла́ва та̀ ра́достнѡ` ("praising thee joyfully"), where `сла́ва` is an epigraphic error in the Pochaiv print for `сла́вѧ` (participial "glorifying/praising thee").
 
-[^54]: Both Saint Symeon and Saint Acacius are titled in the printed rubric as `прпⷡднагѡ` ("our venerable father"). Saint Symeon of Persia was Bishop of Seleucia-Ctesiphon and was martyred by beheading under King Shapur II of Persia on Good Friday in 341 (or 344), along with over a thousand fellow Christians and clergy; he is therefore celebrated as a Hieromartyr. Saint Acacius was Bishop of Melitene in Armenia (5th century), an outspoken defender of Orthodoxy at the Third Ecumenical Council in Ephesus (431) against Nestorius, and renowned as a wonderworker.
+[^54]: Both Saint Symeon and Saint Acacius are titled in the printed rubric as `прпⷡднагѡ` ("our venerable father"). Saint Symeon of Persia was Bishop of Seleucia-Ctesiphon and was martyred by beheading under King Shapur II of Persia on Great Friday in 341 (or 344), along with over a thousand fellow Christians and clergy; he is therefore celebrated as a Hieromartyr. Saint Acacius was Bishop of Melitene in Armenia (5th century), an outspoken defender of Orthodoxy at the Third Ecumenical Council in Ephesus (431) against Nestorius, and renowned as a wonderworker.
 
 [^55]: The printed Slavonic text reads `нѣ̑маѧ` ("speechless/mute things"), an apparent compositor error for `нб҃снаѧ` (*небе́снаѧ*, "heavenly things"), parallel to the antitheses: "earthly/heavenly, transient/enduring, corruptible/incorruptible" (cf. Greek τὰ οὐράνια τοῖς ἐπιγείοις).
 
@@ -130,7 +130,7 @@
 
 [^64]: Slavonic: `по́дъ а҆ка́кїе` (or `впре́дъ` / `па́ки`). The troparion recalls the miracle in the Life of Saint Acacius where a swarm of biting flies or gnats plagued the sick; upon the saint's prayer and command, they vanished and never returned.
 
-[^65]: Saint Symeon of Persia was martyred together with about a hundred fellow Christians, priests, and deacons (according to one tradition, 100 martyrs on Good Friday; in another expanded account, up to 1,000 or 1,150 during the week). The Slavonic term `сточи́сленное` translates the Greek ἑκατοντάριθμον ("hundred-numbered").
+[^65]: Saint Symeon of Persia was martyred together with about a hundred fellow Christians, priests, and deacons (according to one tradition, 100 martyrs on Great Friday; in another expanded account, up to 1,000 or 1,150 during the week). The Slavonic term `сточи́сленное` translates the Greek ἑκατοντάριθμον ("hundred-numbered").
 
 [^66]: The Life of Saint Acacius records that while he was praying near a marsh or river, the loud croaking of frogs disturbed the divine service. Acacius addressed the frogs, bidding them be silent and not interrupt prayer to God, and they remained mute.
 
@@ -166,7 +166,7 @@
 
 [^82]: The six companion martyrs of St. Januarius: the deacons Socius and Proculus, the lector Desiderius, Faustus, Eutychius, and Acutius.
 
-[^83]: The Heirmos of Tone 4 Ode 1 invokes the Greek *tristatai* (Exodus 14:7, LXX: τριστάτας), the Egyptian chariot officers/captains drowned in the Red Sea, here allegorized as the tripartite faculties of the soul (*rational, irascible, concupiscent*).
+[^83]: The Irmos of Tone 4 Ode 1 invokes the Greek *tristatai* (Exodus 14:7, LXX: τριστάτας), the Egyptian chariot officers/captains drowned in the Red Sea, here allegorized as the tripartite faculties of the soul (*rational, irascible, concupiscent*).
 
 [^84]: St. Januarius and his companions were thrown to wild beasts in the Flavian Amphitheatre at Pozzuoli, but the beasts refused to touch them, echoing Daniel in the lions' den (Daniel 6:16–22).
 
@@ -236,9 +236,9 @@
 
 [^117]: Paschal Katavasia of the Fifth Ode (Tone 1).
 
-[^118]: Ode 6 Heirmos of the First Canon of Saint George, composed by Theophanes (Tone 2).
+[^118]: Ode 6 Irmos of the First Canon of Saint George, composed by Theophanes (Tone 2).
 
-[^119]: Ode 6 Heirmos of the Second Canon of Saint George, composed by Cosmas (Tone 4).
+[^119]: Ode 6 Irmos of the Second Canon of Saint George, composed by Cosmas (Tone 4).
 
 [^120]: Paschal Katavasia of the Sixth Ode (Tone 1).
 
@@ -246,23 +246,23 @@
 
 [^122]: Ikos of Saint George.
 
-[^123]: Ode 7 Heirmos of the First Canon of Saint George, Tone 2.
+[^123]: Ode 7 Irmos of the First Canon of Saint George, Tone 2.
 
 [^124]: The printed Slavonic text has the defective contraction 'мꙋ́нкъ' for 'мꙋ́ченикъ' ('martyr').
 
-[^125]: Ode 7 Heirmos of the Second Canon of Saint George, Tone 4.
+[^125]: Ode 7 Irmos of the Second Canon of Saint George, Tone 4.
 
 [^126]: Paschal Katavasia of the Seventh Ode (Tone 1).
 
-[^127]: Ode 8 Heirmos of the First Canon of Saint George, Tone 2.
+[^127]: Ode 8 Irmos of the First Canon of Saint George, Tone 2.
 
-[^128]: Ode 8 Heirmos of the Second Canon of Saint George, Tone 4.
+[^128]: Ode 8 Irmos of the Second Canon of Saint George, Tone 4.
 
 [^129]: Paschal Katavasia of the Eighth Ode (Tone 1).
 
-[^130]: Ode 9 Heirmos of the First Canon of Saint George, composed by Theophanes (Tone 2).
+[^130]: Ode 9 Irmos of the First Canon of Saint George, composed by Theophanes (Tone 2).
 
-[^131]: Ode 9 Heirmos of the Second Canon of Saint George, composed by Cosmas (Tone 4).
+[^131]: Ode 9 Irmos of the Second Canon of Saint George, composed by Cosmas (Tone 4).
 
 [^132]: Paschal Katavasia of the Ninth Ode (Tone 1).
 
@@ -306,27 +306,27 @@
 
 [^152]: The printed Slavonic text reads 'по́мѧсъ' (pomias), an epigraphic corruption or archaic Hellenism for 'по́мпꙋ' (Greek πομπή, 'pomp/procession').
 
-[^153]: Ode 1 Heirmos of the Canon to Saint Sabbas Stratelates, Tone 2 (echoing Exodus 15:1).
+[^153]: Ode 1 Irmos of the Canon to Saint Sabbas Stratelates, Tone 2 (echoing Exodus 15:1).
 
-[^154]: Ode 3 Heirmos, Tone 2.
+[^154]: Ode 3 Irmos, Tone 2.
 
 [^155]: Sessional Hymn to Saint Sabbas Stratelates, Tone 4.
 
 [^156]: Psalm 37:5 [LXX 37:4]: "for mine iniquities are gone over my head."
 
-[^157]: Ode 4 Heirmos, Tone 2 (echoing Habakkuk 3:2).
+[^157]: Ode 4 Irmos, Tone 2 (echoing Habakkuk 3:2).
 
-[^158]: Ode 5 Heirmos, Tone 2 (echoing Isaiah 26:9).
+[^158]: Ode 5 Irmos, Tone 2 (echoing Isaiah 26:9).
 
-[^159]: Ode 6 Heirmos of the Canon to Saint Sabbas Stratelates, Tone 2 (echoing Jonah 2:3).
+[^159]: Ode 6 Irmos of the Canon to Saint Sabbas Stratelates, Tone 2 (echoing Jonah 2:3).
 
 [^160]: Kontakion to Saint Sabbas Stratelates, Tone 4.
 
-[^161]: Ode 7 Heirmos, Tone 2 (echoing Daniel 3:1–23).
+[^161]: Ode 7 Irmos, Tone 2 (echoing Daniel 3:1–23).
 
-[^162]: Ode 8 Heirmos, Tone 2 (echoing Daniel 3:49–50).
+[^162]: Ode 8 Irmos, Tone 2 (echoing Daniel 3:49–50).
 
-[^163]: Ode 9 Heirmos, Tone 2.
+[^163]: Ode 9 Irmos, Tone 2.
 
 [^164]: Psalm 63:8 [LXX 63:7]: "the arrows of children have become their wounds."
 
@@ -344,21 +344,21 @@
 
 [^171]: Luke 10:16–21 (Matins Gospel for an Apostle, Section 50).
 
-[^172]: Ode 1 Heirmos of the Canon to the Holy Apostle Mark, Tone 1 (echoing Exodus 15:6).
+[^172]: Ode 1 Irmos of the Canon to the Holy Apostle Mark, Tone 1 (echoing Exodus 15:6).
 
 [^173]: Paschal Katavasia of the Third Ode (Tone 1).
 
-[^174]: Ode 3 Heirmos, Tone 1.
+[^174]: Ode 3 Irmos, Tone 1.
 
-[^175]: Ode 4 Heirmos, Tone 1 (echoing Habakkuk 3:2–3).
+[^175]: Ode 4 Irmos, Tone 1 (echoing Habakkuk 3:2–3).
 
 [^176]: Isaiah 52:7 / Romans 10:15: "How beautiful upon the mountains are the feet of him that brings good tidings, that publishes peace."
 
 [^177]: Isaiah 19:1: "Behold, the Lord rides upon a swift cloud, and shall come into Egypt: and the idols of Egypt shall be moved at his presence."
 
-[^178]: Ode 5 Heirmos, Tone 1.
+[^178]: Ode 5 Irmos, Tone 1.
 
-[^179]: Ode 6 Heirmos, Tone 1 (echoing Psalm 43:23 [LXX 43:22]).
+[^179]: Ode 6 Irmos, Tone 1 (echoing Psalm 43:23 [LXX 43:22]).
 
 [^180]: Reference to the prophecy of Isaiah 19:19: “In that day shall there be an altar to the Lord in the midst of the land of Egypt, and a pillar at the border thereof to the Lord.” The hymnographer poetically identifies the Holy Gospel according to Mark as this prophetic pillar in Egypt, where St. Mark founded the Church of Alexandria.
 
@@ -398,7 +398,7 @@
 
 [^198]: Slavonic *Девѧтѝ мч҃нкѡвъ кра́снїи, по́лкъ сщ҃енныи* (*The fair regiment of the nine martyrs*), directly preserving the ninefold number contrary to the printed numeral in the heading.
 
-[^199]: Ode 1 Heirmos: Slavonic *Трїста́ты крѣ́пкїѧ...* echoing Exodus 15:4 (Greek τριστάτας, captains or chariot officers).
+[^199]: Ode 1 Irmos: Slavonic *Трїста́ты крѣ́пкїѧ...* echoing Exodus 15:4 (Greek τριστάτας, captains or chariot officers).
 
 [^200]: Slavonic *во́днагѡ трꙋ́да* (dropsy / edema, from Greek ὑδεριῶντα).
 

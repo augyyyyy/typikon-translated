@@ -9,7 +9,7 @@
 
 *Both now:* Gabriel of old brought unto thee the joy of good tidings, O pure Virgin, and the ancient mother's mourning was loosed by thy childbirth; therefore having thyself cleansed the despondency of my soul, show me forth unashamed by thy prayers.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *A stone uncut by hands was cut from an unhewn mountain, from thee, O Virgin, the cornerstone, Christ, Who joined together the severed natures. Therefore rejoicing, we magnify thee, O Theotokos.*
 
 *Troparion 1:* Manifest thy help speedily, O Virgin Theotokos; incline thine ear earnestly, and give ear unto those who cry out fervently, and change our bitter afflictions, delivering us by thy prayers.
@@ -74,7 +74,7 @@ O all-immaculate Virgin, who gavest birth to the transcendent God, with the Bodi
 
 *(Whose acrostic is: Save me, O Savior, as the prodigal of old). A creation of Joseph.*
 
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 *Thou Who wast born of the Virgin, drown, I pray Thee, the tripartite part of my soul in the depth of dispassion, as of old the mighty trireme commanders, that in the mortification of the body, as upon a timbrel, I may sing a triumphal song unto Thee.*
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
@@ -91,7 +91,7 @@ O all-immaculate Virgin, who gavest birth to the transcendent God, with the Bodi
 
 *Another Canon, to the Holy Bodiless Angels.*
 
-*Tone 4. The Heirmos the same:*
+*Tone 4. The Irmos the same:*
 
 *Troparion 1 (Twice):* As pure minds, O Angels, standing before the great and first Mind, and being filled with divine radiance, illuminate me with your beam, as ye hymn the all-causing Word, O all-glorious-
 
@@ -104,7 +104,7 @@ O all-immaculate Virgin, who gavest birth to the transcendent God, with the Bodi
 
 *Theotokion:* Having alone received in thy womb the Word, Whom the angelic hosts glorify unceasingly, illuminate my soul, loosing sinful, dark evil-thinking, O All-immaculate One, and enlightening me with the understanding of the Spirit.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *From the height Thou didst voluntarily descend upon the earth, O Thou Who art above every principality, and didst raise up from the nethermost hades humble human nature; for there is none holy besides Thee, O Lover of mankind.*
 
 *Troparion 1:* In the night of life, the darkness of passions hath encompassed me; O Christ God, Who art the unsetting Light, illuminating me with the rays of repentance, save me as the Lover of mankind, that I may glorify Thee.
@@ -117,7 +117,7 @@ O all-immaculate Virgin, who gavest birth to the transcendent God, with the Bodi
 
 *Theotokion:* O Mary, being the Sovereign Lady, as having given birth to the Lord of all: make me free and enlighten me, who am dominated by the passions of my mind and blackened with malice.
 
-*Another [Canon], The Heirmos the same:*`
+*Another [Canon], The Irmos the same:*`
 
 *Troparion 1 (Twice):* O Christ, Who art hymned by choirs above the world, through their order grant the assemblies of the faithful to hymn Thee with godly wisdom, O Word! For there is none holy besides Thee, O Lover of mankind.* (Twice)
 
@@ -128,7 +128,7 @@ O all-immaculate Virgin, who gavest birth to the transcendent God, with the Bodi
 
 *Theotokion:* Having given birth to Christ, Who crowns all with blessings, O pure Mother, thou didst most radiantly dissolve Eve's ancient curse; for there is no helper besides thee, O Most Pure One.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *He Who sits in glory upon the throne of the Godhead, Jesus the transcendent God, came on a light cloud, by an incorrupt hand, and saved those who cry: Glory to Thy power, O Christ!*
 
 *Troparion 1:* As before the most righteous Judge, I now fall down before Thee, O Lord: have pity on me, condemned and despairing, and deliver me from Thy righteous sentence, and vouchsafe unto me the standing of the elect.
@@ -141,7 +141,7 @@ O all-immaculate Virgin, who gavest birth to the transcendent God, with the Bodi
 
 *Theotokion:* Upon thee, as rain, Jesus the abyss of wisdom came down, having found thee alone pure, O Virgin Mother of God, and by divine grace He stopped the grievous torrents of ungodliness.
 
-*Another [Canon], The Heirmos the same:*
+*Another [Canon], The Irmos the same:*
 
 *Troparion 1:* By Thine incomprehensible power Thou didst bring the heavenly minds from non-existence, O transcendent Word of God, and didst adorn them with Thine ineffable glory, as they cry: Glory to Thy power, O Christ!
 
@@ -156,7 +156,7 @@ Thy ministering Brightnesses were vouchsafed to behold the fair beauty of Thy fa
 
 *Theotokion:* The Queen Virgin, adorned with a golden vesture, now stands before the Son the King, she who is incomparably higher than the Angels, who cry: Glory to Thy power, O Christ!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Now will I arise, prophetically said God; now will I be glorified, now will I be exalted, having received from the Virgin him that fell, and raising him to the noetic light of My Godhead.*
 
 *Troparion 1:* O how shall I, condemned, appear before Thee, the Judge and God of all, and be reproved concerning all the evil things that I have foolishly and willfully committed, and have made myself wholly unprofitable!
@@ -169,7 +169,7 @@ Thy ministering Brightnesses were vouchsafed to behold the fair beauty of Thy fa
 
 *Theotokion:* Prophetic voices foretold thy wonders, calling thee a mountain, O Most Pure One, and a gate, and a radiant lampstand, from which in truth a marvelous light enlightens the whole world, O Pure One.
 
-*Another [Canon], The Heirmos the same:*
+*Another [Canon], The Irmos the same:*
 
 *Troparion 1 (Twice):* With trembling the Cherubim and Seraphim with the Thrones, and the divine Archangels, and Dominions, and Powers, and Principalities, and Authorities with the Angels glorify the honorable one and threefold Godhead.* (Twice)
 
@@ -182,7 +182,7 @@ Now preserve Thy Church with Archangelic hosts, as it glorifies Thee with orthod
 
 ...delivering mankind from corruption.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I have come into the depths of the sea, and a storm of many sins hath overwhelmed me; but as God, lead my life up from the abyss, O Plenteous in mercy.*
 
 *Troparion 1:* Being dead I understand not, feeling nothing, wretched that I am, and ever bearing a defiled conscience; O God my Creator, destroy me not utterly to the end.
@@ -195,7 +195,7 @@ Now preserve Thy Church with Archangelic hosts, as it glorifies Thee with orthod
 
 *Theotokion:* My heart, darkened by the murky assaults of sin, illuminate with the light that is in thee, O unwedded Bride of God, who gavest birth to Christ the Sun.
 
-*Another [Canon], The Heirmos the same:*
+*Another [Canon], The Irmos the same:*
 
 *Troparion 1 (Twice):* Ye angelic hosts that stand around the Sovereign Lady, and purely enjoy the radiance of the radiant Beginning: enlighten those who hymn you with faith.* (Twice)
 
@@ -203,7 +203,7 @@ Now preserve Thy Church with Archangelic hosts, as it glorifies Thee with orthod
 
 *Theotokion:* As Thou Who restest upon exalted thrones, O Christ, and preservest all things by divine providence, Thou didst rest, O Master, upon the virginal arm.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The three youths in Babylon, turning the tyrant's command into folly, cried out in the midst of the flame: Blessed art Thou, O Lord God of our fathers!*
 
 *Troparion 1:* To whom shall I liken thee, O my wretched soul? Woe is me! loving unfitting things, and not seeking the good? Therefore before the end hasten to show forth good examples.
@@ -221,7 +221,7 @@ Grant me a shower of tears, O Christ, that from my grievous-
 
 *Theotokion:* Thou alone remainest a virgin after childbirth, O Sovereign Lady, shining with virginal beauty; thou alone didst escape maternal pangs; for thou alone gavest birth to God, the Deliverer of our souls.
 
-*Another [Canon], The Heirmos the same:*
+*Another [Canon], The Irmos the same:*
 
 *Troparion 1 (Twice):* Having noetic witnesses of the things committed, even the Angels, let us choose a pure life, O my soul, crying aloud: Blessed art Thou, O Lord God of our fathers!* (Twice)
 
@@ -229,7 +229,7 @@ Grant me a shower of tears, O Christ, that from my grievous-
 
 *Theotokion:* Thou manifestly transcendest the ranks of all the Bodiless Powers, O Virgin, as having given birth to the Creator and Lord. Blessed, O Most Pure One, is the fruit of thy womb.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *O almighty Deliverer of all, coming down in the midst of the flame Thou didst bedew those who acted piously, and didst teach them to sing: All ye works, bless, praise the Lord!*
 
 *Troparion 1:* I have appeared like unto beasts, having bowed myself down unto irrational passions; O Word of God, transcendent and unoriginate, turn me and save me as I cry: Bless the Lord, all ye works of the Lord!
@@ -245,7 +245,7 @@ Grant me a shower of tears, O Christ, that from my grievous-
 
 *Theotokion:* All creation blesses thy childbirth, which hath crowned us with blessings and delivered us from the curse, O only All-blessed and Most Glorious One, who hast bestowed grace upon our race.
 
-*Another [Canon], The Heirmos the same:*
+*Another [Canon], The Irmos the same:*
 
 *Troparion 1 (Twice):* As Thou art immortal life, Thou didst creatively make the Angels to partake of immortal life, and didst teach them to sing: Bless the Lord, praise Him.* (Twice)
 
@@ -253,7 +253,7 @@ Grant me a shower of tears, O Christ, that from my grievous-
 
 *Theotokion:* The legal types foreshadowed thee, O All-blessed One, who gavest birth to God Who is united to material flesh, Who before was immaterial by divine nature. Let us bless thy childbirth, O Virgin.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Eve through the disease of disobedience introduced the curse; but thou, O Virgin Theotokos, through the blossoming of pregnancy didst bud forth blessing unto the world. Therefore we all magnify thee.*
 
 *Troparion 1:* Behold the time of repentance! Why are we slothful? Why are we sunk in sleep? Let us depart from despondency; let us adorn our lamps, as it is written, with the oil of well-doing, that we may not remain weeping outside the doors.
@@ -271,7 +271,7 @@ The all-honorable shrine of Thy venerable Martyrs, O Lord, illuminated by the ra
 
 *Theotokion:* With the beams from the light that is in thee, O Bride of God, enlighten my soul, and raise it up lying in the pit of destruction, crushing the enemies that ever afflict my heart and urge me on to passions.
 
-*Another [Canon], The Heirmos:*
+*Another [Canon], The Irmos:*
 *The hidden ineffable mystery of God is accomplished manifestly in thee, O most pure Virgin! For God was incarnate of thee because of mercy; therefore as the Theotokos we magnify thee.*
 
 *Troparion 1:* Hymning the Father of the Mind, and the Son and the Spirit proceeding, O Angels! earnestly strive now to send down upon us the gifts of divine grace.

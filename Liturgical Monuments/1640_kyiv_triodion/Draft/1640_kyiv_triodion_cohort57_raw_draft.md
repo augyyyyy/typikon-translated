@@ -52,8 +52,8 @@ The mouth of an understanding man shall be praised by a man, but the hard-hearte
 *Cross-Theotokion:* Beholding Thee stretched out dead upon the Cross, O Christ, the all-immaculate Mother cried aloud: O My Son, co-unoriginate with the Father and the Spirit, what is this Thine ineffable dispensation, whereby Thou hast saved the creation of Thine immaculate hands, O Compassionate One!
 
 *Canon of the Cross. A work of Kyr Theophanes. Bearing this acrostic: Let us bow down before the all-honorable Wood.*[^1487]
-*Tone 4, Ode 1. Heirmos: "I will open my mouth" (Ѽве́рзꙋ ᲂу҆ста̀):*[^1488]
-*Ode 1. Heirmos:* Let us bow down in worship before the Holy Tree, whereon Christ stretched out His palms, conquering the opposing principalities, having cleansed ourselves by fasting, unto the praise and glory of the Almighty!
+*Tone 4, Ode 1. Irmos: "I will open my mouth" (Ѽве́рзꙋ ᲂу҆ста̀):*[^1488]
+*Ode 1. Irmos:* Let us bow down in worship before the Holy Tree, whereon Christ stretched out His palms, conquering the opposing principalities, having cleansed ourselves by fasting, unto the praise and glory of the Almighty!
 
 *Troparion:* The Cross is seen lying before us, granting sanctification, the saving...
 
@@ -65,8 +65,8 @@ The mouth of an understanding man shall be praised by a man, but the hard-hearte
 
 *Theotokion:* Beholding Thy lifting up upon the Cross, O Lover of mankind, she that bore Thee cried aloud with lamentation: How is He seen judged, Who desires to judge all? Seeing Him hanging, the Lord of glory!
 
-*Tone 4, Ode 3. Heirmos: "Thy hymnographers, O Theotokos" (Твоѧ̀ пѣвцы̀):*[^1489]
-*Ode 3. Heirmos:* Having washed our hearts with the water of the fast, let us faithfully embrace the Tree of the Cross, whereon Christ hung, pouring forth for us the water of immortality, His Cross!
+*Tone 4, Ode 3. Irmos: "Thy hymnographers, O Theotokos" (Твоѧ̀ пѣвцы̀):*[^1489]
+*Ode 3. Irmos:* Having washed our hearts with the water of the fast, let us faithfully embrace the Tree of the Cross, whereon Christ hung, pouring forth for us the water of immortality, His Cross!
 
 *Troparion:* Winged with the sail of the Cross, the saving ship, lo, through fasting we reach mid-voyage; O Messiah Jesus our God, pilot us thereby through Thy Passion unto the havens!
 
@@ -74,8 +74,8 @@ The mouth of an understanding man shall be praised by a man, but the hard-hearte
 
 *Theotokion:* By Thine own will Thou becamest man, being God and Creator of all; and now seeing Thee hanging upon the Cross, I behold Thee, O My Son, Christ! she that bore Thee said, and her heart was consumed with sorrow!
 
-*Triodion Canon. Tone 6, Ode 3. Heirmos: "Being Lord of all" (Гдⷭ҇ь сы́й всѣ́мъ):*[^1491]
-*Ode 3. Heirmos:* Being Lord of all and Creator God, Thou wast lifted up upon the Cross in the midst of the earth, raising up unto Thyself fallen human nature, through the malice and counsel of the enemy. Therefore we faithfully glorify Thee, being confirmed by Thy Passion!
+*Triodion Canon. Tone 6, Ode 3. Irmos: "Being Lord of all" (Гдⷭ҇ь сы́й всѣ́мъ):*[^1491]
+*Ode 3. Irmos:* Being Lord of all and Creator God, Thou wast lifted up upon the Cross in the midst of the earth, raising up unto Thyself fallen human nature, through the malice and counsel of the enemy. Therefore we faithfully glorify Thee, being confirmed by Thy Passion!
 
 === LEAF p566 ===
 
@@ -85,8 +85,8 @@ The mouth of an understanding man shall be praised by a man, but the hard-hearte
 
 *Theotokion:* Thou didst come forth from the unwedded Virgin, O Christ, taking from her an intelligent and animate flesh; and by Thy Cross Thou didst cast down the enemy, and didst renew again corrupt human nature: therefore we glorify Thy tender compassion!
 
-*Tone 1, Ode 3. Another Heirmos: "Establish, O Lord, Thy Church" (Оу҆твердѝ Гдⷭ҇и цр҃ковь):*[^1493]
-*Ode 3. Another Heirmos:* Clap your hands, all ye nations, with songs, beholding the worshipful Tree whereon Christ was suspended and the devil was wounded!
+*Tone 1, Ode 3. Another Irmos: "Establish, O Lord, Thy Church" (Оу҆твердѝ Гдⷭ҇и цр҃ковь):*[^1493]
+*Ode 3. Another Irmos:* Clap your hands, all ye nations, with songs, beholding the worshipful Tree whereon Christ was suspended and the devil was wounded!
 
 *Troparion:* Life-bearing joy is set forth today; come, let us bow down with fear before the Precious Cross of Christ, that we may receive the Holy Spirit!
 
@@ -99,7 +99,7 @@ The mouth of an understanding man shall be praised by a man, but the hard-hearte
 
 === LEAF p567 ===
 
-*Ode 3. Heirmos:* Establish, O Lord, Thy Church, which Thou hast acquired by the power of Thy Cross; for thereby Thou hast conquered the enemy and enlightened the universe!
+*Ode 3. Irmos:* Establish, O Lord, Thy Church, which Thou hast acquired by the power of Thy Cross; for thereby Thou hast conquered the enemy and enlightened the universe!
 
 *Sessional Hymn, Tone 6, Automelon:*
 *Sessional Hymn:* Today the prophetic word is fulfilled: for behold, we bow down in worship at the place where Thy feet stood, O Lord;[^1494] and having tasted of the Tree of salvation, we have obtained deliverance from the passions that arise from sins, through the intercessions of the Theotokos, O only Lover of mankind!
@@ -110,8 +110,8 @@ The mouth of an understanding man shall be praised by a man, but the hard-hearte
 *Both now:*
 *Sessional Hymn:* No sooner was the Tree of Thy Cross set up, O Christ, than the foundations of death were shaken, O Lord! For him whom Hades swallowed with desire, he let go with trembling; Thou hast shown us Thy salvation, O Holy One, and we glorify Thee, O Son of God; have mercy on us!
 
-*Tone 4, Ode 4. Heirmos: "He Who sits in glory" (Сѣдѧ́й въ сла́вѣ):*[^1495]
-*Ode 4. Heirmos:* Prefiguring the sign of the Cross, stretching out his hands crosswise of old, the glorious Jacob blessed his grandsons,[^1496] signifying the saving blessing coming upon us all!
+*Tone 4, Ode 4. Irmos: "He Who sits in glory" (Сѣдѧ́й въ сла́вѣ):*[^1495]
+*Ode 4. Irmos:* Prefiguring the sign of the Cross, stretching out his hands crosswise of old, the glorious Jacob blessed his grandsons,[^1496] signifying the saving blessing coming upon us all!
 
 *Troparion:* Preserved by the sign of the Cross, and kissing with joy of spirit the wood lying before us, let us go forth unto the saving Passions, having put to death the destructive passions of the flesh!
 
@@ -119,8 +119,8 @@ The mouth of an understanding man shall be praised by a man, but the hard-hearte
 
 *Theotokion:* Visible unto me, Thou wast despised, Who art unapproachable unto the Angels, O Jesus my Son, Who didst borrow flesh from me; and now beholding Thee nailed unto the Tree, I lament! the Mother of Christ said.
 
-*Tone 4, Ode 5. Heirmos: "All things were amazed" (Оу҆диви́шася всѧ́ческая):*[^1497]
-*Ode 5. Heirmos:* Dead wast Thou, nailed unto the Cross, being life and salvation unto all...
+*Tone 4, Ode 5. Irmos: "All things were amazed" (Оу҆диви́шася всѧ́ческая):*[^1497]
+*Ode 5. Irmos:* Dead wast Thou, nailed unto the Cross, being life and salvation unto all...
 
 === LEAF p568 ===
 
@@ -132,8 +132,8 @@ The mouth of an understanding man shall be praised by a man, but the hard-hearte
 
 *Theotokion:* O ripe Cluster, how art Thou suspended upon the Tree? O Sun of glory, how art Thou lifted up? darkening the radiance of the sun, O Savior, by Thy Passion! The Ewe-lamb that bore Thee of old cried aloud unto Thee, exclaiming maternally:
 
-*Tone 4, Ode 6. Heirmos: "Prefiguring the three-day burial" (Возопѝ проѡбразꙋѧ):*[^1499]
-*Ode 6. Heirmos:* Shaken wast thou, O dwelling of Hades, when the Cross was set up; but unto the faithful thou hast been an unshakable confirmation and a firm protection, O all-honorable Cross of the Lord!
+*Tone 4, Ode 6. Irmos: "Prefiguring the three-day burial" (Возопѝ проѡбразꙋѧ):*[^1499]
+*Ode 6. Irmos:* Shaken wast thou, O dwelling of Hades, when the Cross was set up; but unto the faithful thou hast been an unshakable confirmation and a firm protection, O all-honorable Cross of the Lord!
 
 *Troparion:* Having become fruitful with virtues, let us embrace the life-bearing fruits of the divine Tree, which the fruitful Vine sprouted, having stretched Himself out upon it, O Jesus![^1500]
 
@@ -148,8 +148,8 @@ The mouth of an understanding man shall be praised by a man, but the hard-hearte
 *Tone 7, Kontakion, Automelon: "No longer does the fiery sword guard the gate of Eden" (Не ктомꙋ̀ пла́менное ѡ҆рꙋ́жїе):*[^1501]
 *And the Ikos: "Three crosses Pilate planted on Golgotha..." (see fol. 517).[^1502]*
 
-*Tone 4, Ode 7. Heirmos: "The godly youths did not worship creation" (Не послꙋжи́ша тва́ри):*[^1503]
-*Ode 7. Heirmos:* The axe of Elisha, which divided the Jordan, prefigured the Cross, O Christ,[^1504] whereby Thou didst draw up the nations from the abyss of vanity, who sing: Blessed art Thou, the Lord and God of our fathers!
+*Tone 4, Ode 7. Irmos: "The godly youths did not worship creation" (Не послꙋжи́ша тва́ри):*[^1503]
+*Ode 7. Irmos:* The axe of Elisha, which divided the Jordan, prefigured the Cross, O Christ,[^1504] whereby Thou didst draw up the nations from the abyss of vanity, who sing: Blessed art Thou, the Lord and God of our fathers!
 
 *Troparion:* Heavenly things rejoice with earthly things at the veneration of thy Cross; for through thee, O Almighty One, union was wrought for Angels and men, who cry aloud: Blessed art Thou, O Lord God!
 
@@ -157,8 +157,8 @@ The mouth of an understanding man shall be praised by a man, but the hard-hearte
 
 *Theotokion:* Without shaking the heavens, God took up His abode in thy womb, O chosen city of God; but when He was suspended upon the Cross, He shook creation: pray Him that I may be preserved upon His immovable rock!
 
-*Tone 4, Ode 8. Heirmos: "The godly children in the furnace" (Ѻ҆́троки бл҃гочести́выѧ):*[^1506]
-*Ode 8. Heirmos:* Thou didst stretch out Thy hands upon the Tree, tearing up sin with unrepressed hands; and Thou wast pierced with a spear, thereby wounding the combatant, O Lord; and Thou didst taste of gall, drying up sweet wickedness; and Thou wast given vinegar to drink, O Joy of all![^1507]
+*Tone 4, Ode 8. Irmos: "The godly children in the furnace" (Ѻ҆́троки бл҃гочести́выѧ):*[^1506]
+*Ode 8. Irmos:* Thou didst stretch out Thy hands upon the Tree, tearing up sin with unrepressed hands; and Thou wast pierced with a spear, thereby wounding the combatant, O Lord; and Thou didst taste of gall, drying up sweet wickedness; and Thou wast given vinegar to drink, O Joy of all![^1507]
 
 *Troparion:* With a pure mind and conscience, having brightly drawn near, let us bow down in worship; for the honorable and all-pure Tree lies before us, whereby Christ endured a dishonorable death, exchanging honor for those who had been grievously dishonored through transgression!
 
@@ -168,8 +168,8 @@ The mouth of an understanding man shall be praised by a man, but the hard-hearte
 
 *Theotokion:* Beholding Him lifted up, having neither form nor beauty in His Passion, Whom incarnate I knew as fairer than the sons of men,[^1508] even Thee, O only-begotten Son: the all-pure Virgin cried aloud: Show forth Thy glory, the salvation of all!
 
-*Tone 6, Ode 8. Another Heirmos: "In accordance with the ancestral law" (По зако́нꙋ ѻ҆́тчи):*[^1509]
-*Ode 8. Another Heirmos:* When at midday Thou wast crucified voluntarily in the midst of the earth, Thou didst tear out the ends of the world from the throat of the enemy, O Compassionate One. Therefore, in the middle week of the fast, bowing down before Thy glorious Cross, we cry aloud: Praise the Lord, and exalt Him above all!
+*Tone 6, Ode 8. Another Irmos: "In accordance with the ancestral law" (По зако́нꙋ ѻ҆́тчи):*[^1509]
+*Ode 8. Another Irmos:* When at midday Thou wast crucified voluntarily in the midst of the earth, Thou didst tear out the ends of the world from the throat of the enemy, O Compassionate One. Therefore, in the middle week of the fast, bowing down before Thy glorious Cross, we cry aloud: Praise the Lord, and exalt Him above all!
 
 *Troparion:* Token of joy, indestructible weapon, wall of the Church, boast of Martyrs, adornment of Apostles, confirmation of Hierarchs: strengthen my exhausted soul, vouchsafe me to bow down before thee, and to sing to thee, crying aloud: Praise the Lord, all ye works, and exalt Him above all unto the ages!
 

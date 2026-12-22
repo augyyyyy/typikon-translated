@@ -114,8 +114,8 @@ We thank thee always, O Birthgiver of God, and we magnify thee, O pure one, and 
 *After Psalm 50, Idiomelon Sticheron, Tone 6:*
 That which formerly on a platter rebuked the lawless uncleanness of Herod, and preached repentance unto all the faithful, the honorable head of the Baptist of Christ, having appeared from the earthly treasuries, lies before those who run to it with faith, and touch it with fear, and venerate it with spiritual love: granting remission of transgressions, by its petition it bestows things needful, and great mercy.
 
-*Canon of the Birthgiver of God, with the Heirmos on 6, and of the Forerunner on 8. Tone 6.*
-*Tone 6. Ode 1. Heirmos:*
+*Canon of the Birthgiver of God, with the Irmos on 6, and of the Forerunner on 8. Tone 6.*
+*Tone 6. Ode 1. Irmos:*
 Traversing the deep on foot as if on dry land, and beholding the pursuer Pharaoh drowned, Israel cried out: Let us sing a song of victory unto God!
 
 *Troparion:*
@@ -138,7 +138,7 @@ Having received in thy seedless womb thy Creator as He Himself willed, incarnate
 *Katavasia:*
 *I shall open my mouth...*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 There is none holy like Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession.
 
 *Troparion:*
@@ -164,7 +164,7 @@ Taking into his mind what was commanded mystically, the bodiless one stood with 
 **[Left Page — Fol. 203v]**
 ...O unwedded Bride!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Christ is my power, my God and Lord, the venerable Church divinely sings, crying out with a pure mind, keeping festival in the Lord.
 
 *Troparion:*
@@ -182,7 +182,7 @@ Pray thou that the city which ever honors thee, O Forerunner, may be made radian
 *Theotokion:*
 The tasting of the tree showed me to be dead; but the Tree of Life which appeared from thee, O all-pure one, has raised me up and made me an heir of Eden's delight.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 With Thy divine light, O Good One, enlighten with love, I pray, the souls of those who rise early unto Thee, that they may know Thee, O Word of God, the true God, Who callest them from the darkness of sin.
 
 *Troparion:*
@@ -197,7 +197,7 @@ Thou didst open the doors of the ungrudging divine fountain unto those who sing 
 *Theotokion:*
 Bearing the spiritual beauty of thy most fair soul, thou wast the Bride of God, sealed with virginity, O pure one, enlightening the world with the ray of purity.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Beholding the sea of life surging with the tempest of temptations, and fleeing to Thy calm haven, I cry unto Thee: Bring up my life from corruption...
 
 
@@ -224,7 +224,7 @@ O prophet of God and Forerunner of grace, having found thy head from the earth a
 *Ikos:*
 Having received witness from the Lord, O John, thou wast higher than all men; whence I tremble to offer thee songs of praise; yet compelled by love, I have dared to begin a hymn: therefore do thou vouchsafe to be a helper unto me,[^492] O all-praised one, that I may be able to crown thy holy head, O thrice-rich one! For thou preachest repentance in the world.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The angel made the furnace dew-bearing for the venerable children, but the burning command of God consumed the Chaldeans, persuading the tyrant to cry out: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -246,7 +246,7 @@ Truly blessed among cities is this city now, O ever-memorable one, having acquir
 *Theotokion:*
 Through thee, O Virgin Mother, the radiant light has shone upon the whole universe, for thou didst give birth unto God, the Creator of all: entreat Him, O all-pure one, to send down great mercy upon us, the faithful.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 From the flame Thou didst pour forth dew for the venerable children, and the sacrifice of the righteous one Thou didst consume with water; for Thou, O Christ, dost do all things by Thy will alone: Thee do we supremely exalt unto all ages!
 
 *Troparion:*
@@ -264,7 +264,7 @@ From the womb was he sanctified by the Holy Spirit, and appeared as a prophet wh
 *Theotokion:*
 The golden lampstand prefigured thee, who ineffably received the unapproachable Light, which by the knowledge of Him enlightens all things, Whom we supremely exalt unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 It is not possible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the Word incarnate was manifested unto men, Whom magnifying together with the heavenly hosts, we call thee blessed.
 
 *Troparion:*

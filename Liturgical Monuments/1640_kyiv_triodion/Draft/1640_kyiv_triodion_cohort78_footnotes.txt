@@ -1,4 +1,4 @@
-[^2401]: Tone 6, Ode 8 Heirmos incipit of the Four-Ode Canon: "The Creator of creation..." (Творца̀ тва́ри / *Ton demiourgon tes ktiseos*).
+[^2401]: Tone 6, Ode 8 Irmos incipit of the Four-Ode Canon: "The Creator of creation..." (Творца̀ тва́ри / *Ton demiourgon tes ktiseos*).
 [^2402]: Ode 8 troparion to the holy martyrs.
 [^2403]: Ode 8 troparion to the holy martyrs.
 [^2404]: Ode 8 biblical stichos (Dan. 3:56 LXX / Song of the Three Holy Children 34).
@@ -10,18 +10,18 @@
 [^2410]: Ode 8 troparion for the departed.
 [^2411]: Ode 8 biblical stichos before the Katavasia (Dan. 3:56 LXX).
 [^2412]: Ode 8 Katavasia, Tone 6: "The Creator of creation, before Whom the Angels tremble..."
-[^2413]: Ode 9 Heirmos, Tone 4: "Let every earthborn mortal leap for joy in spirit..." (Вся́къ земноро́дный / *Hapas gegeneis skirtato toi pneumati*).
+[^2413]: Ode 9 Irmos, Tone 4: "Let every earthborn mortal leap for joy in spirit..." (Вся́къ земноро́дный / *Hapas gegeneis skirtato toi pneumati*).
 [^2414]: Ode 9 troparion to the Most Holy Theotokos.
 [^2415]: Ode 9 troparion to the Most Holy Theotokos.
 [^2416]: Ode 9 troparion to the Most Holy Theotokos, continuing from folio 454r onto folio 454v.
 [^2417]: Ode 9 troparion to the Most Holy Theotokos.
 [^2418]: Ode 9 troparion to Christ God through the intercession of the Theotokos.
-[^2419]: Tone 6, Ode 9 Heirmos incipit: "It is not possible for man to see God..." (Бг҃а чл҃вѣ́кѡмъ неꙋдо́бъ / *Theon anthropois idein adynaton*).
+[^2419]: Tone 6, Ode 9 Irmos incipit: "It is not possible for man to see God..." (Бг҃а чл҃вѣ́кѡмъ неꙋдо́бъ / *Theon anthropois idein adynaton*).
 [^2420]: Ode 9 troparion to the holy martyrs.
 [^2421]: Ode 9 troparion to the holy martyrs.
 [^2422]: Ode 9 troparion for the departed faithful.
 [^2423]: Ode 9 Theotokion conclusion, completed on folio 455r.
-[^2424]: Tone 5, Ode 9 Heirmos incipit of the Four-Ode Canon: "Rejoice, O Isaiah..." (И҆са́іа ликꙋ́й / *Hesaia choreue*).
+[^2424]: Tone 5, Ode 9 Irmos incipit of the Four-Ode Canon: "Rejoice, O Isaiah..." (И҆са́іа ликꙋ́й / *Hesaia choreue*).
 [^2425]: Ode 9 troparion to the holy martyrs.
 [^2426]: Ode 9 troparion to the holy martyrs.
 [^2427]: Ode 9 Triadikon to the Holy Trinity.
@@ -64,26 +64,26 @@
 [^2464]: Typikon rubric cross-referencing chapters on coincidences of the Annunciation on folios 124-125 (physical leaves p247-p249).
 [^2465]: Matins rubric cross-referencing the full order of Sunday Matins given on folio 423 (physical leaf p745, Cohort 75).
 [^2466]: Distribution of Matins canons: Octoechos on 6, Triodion (Parable of the Rich Man and Lazarus) on 4, and St. Mary of Egypt on 4.
-[^2467]: Ode 1 Heirmos incipit, Tone 8: "Having crossed the water..." (Во́дꙋ проше́дъ / *Hygran diodeusas*).
+[^2467]: Ode 1 Irmos incipit, Tone 8: "Having crossed the water..." (Во́дꙋ проше́дъ / *Hygran diodeusas*).
 [^2468]: Ode 1 troparion on the Parable of the Rich Man and Lazarus (Luke 16:19-31).
 [^2469]: Ode 1 troparion on the Parable of the Rich Man and Lazarus.
 [^2470]: Ode 1 troparion on the Parable of the Rich Man and Lazarus.
 [^2471]: Ode 1 Theotokion, completed on folio 458r.
-[^2472]: Ode 1 Heirmos incipit of the Second Canon, Tone 6: "By a wave of the sea..." (Во́лною морско́ю / *Kymati thalasses*).
+[^2472]: Ode 1 Irmos incipit of the Second Canon, Tone 6: "By a wave of the sea..." (Во́лною морско́ю / *Kymati thalasses*).
 [^2473]: Ode 1 troparion to St. Mary of Egypt.
 [^2474]: Ode 1 troparion to St. Mary of Egypt.
 [^2475]: Ode 1 troparion to St. Mary of Egypt.
 [^2476]: Ode 1 Theotokion.
-[^2477]: Ode 3 Heirmos, Tone 8: "Thou art the confirmation..." (Ты̀ є҆сѝ оу҆твержде́ніе / *Sy ei to stereoma*).
+[^2477]: Ode 3 Irmos, Tone 8: "Thou art the confirmation..." (Ты̀ є҆сѝ оу҆твержде́ніе / *Sy ei to stereoma*).
 [^2478]: Ode 3 troparion on the Parable of the Rich Man and Lazarus.
 [^2479]: Ode 3 troparion on the Parable of the Rich Man and Lazarus.
 [^2480]: Ode 3 troparion on the Parable of the Rich Man and Lazarus.
 [^2481]: Ode 3 Theotokion.
-[^2482]: Ode 3 Heirmos incipit of the Second Canon, Tone 6: "Upon the waters..." (Тебѐ на вода́хъ / *Se ton epi hydaton*).
+[^2482]: Ode 3 Irmos incipit of the Second Canon, Tone 6: "Upon the waters..." (Тебѐ на вода́хъ / *Se ton epi hydaton*).
 [^2483]: Ode 3 troparion to St. Mary of Egypt, on folio 458v.
 [^2484]: Ode 3 troparion to St. Mary of Egypt.
 [^2485]: Ode 3 troparion to St. Mary of Egypt.
 [^2486]: Ode 3 Theotokion.
 [^2487]: Sessional Hymn (Kathisma / Sedalen), Tone 8, Podoben: "Of Wisdom and the Word" (Премꙋ́дрости и҆ сло́во / *Ten Sophian kai Logon*).
 [^2488]: Sessional Theotokion, Tone 8, to the same melody.
-[^2489]: Ode 4 Heirmos, Tone 8: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и / *Ekeikoa Kyrie*), Hab. 3:2 LXX.
+[^2489]: Ode 4 Irmos, Tone 8: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и / *Ekeikoa Kyrie*), Hab. 3:2 LXX.

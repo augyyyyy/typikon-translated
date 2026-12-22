@@ -38,7 +38,7 @@ Having ascended unto virtue, and having purified thy mind, thou didst attain unt
 
 *Canon of the Venerable Father, whose acrostic is:*
 *Thee, the man of God, I praise, O blessed one. By Lord Joseph.*
-*Tone 2. Ode 1. Heirmos:*
+*Tone 2. Ode 1. Irmos:*
 
 In the deep of old, the all-armed power overwhelmed the host of Pharaoh; but the Word incarnate hath abolished all-wicked sin, the most glorious Lord, for gloriously hath He been glorified.
 
@@ -51,7 +51,7 @@ In the deep of old, the all-armed power overwhelmed the host of Pharaoh; but the
 *Theotokion:* The co-unoriginate Son of God had thee, O Virgin, as the cause of His likeness unto us, having found thee alone pure above all creation, O immaculate one; therefore do all generations hymn thee and call thee blessed.
 
 === LEAF p103 ===
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 The desert, the barren church of the nations, hath blossomed as a lily, O Lord, by Thy coming, wherein my heart hath been established.
 
@@ -75,7 +75,7 @@ Inconceivable and incomprehensible is the dread mystery of God wrought concernin
 
 The unwedded pure one and Thy Mother, O Christ, beholding Thee dead, hanging upon the Cross, maternally weeping did say: What hath the lawless and ungrateful Jewish assembly rendered unto Thee, which enjoyed Thy many and great gifts, O my Son? I hymn Thy divine condescension.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Thou hast come from the Virgin, not an envoy nor an angel, but Thyself the Lord incarnate, and hast saved all of me, a man; therefore do I cry unto Thee: Glory to Thy power, O Lord.
 
@@ -91,7 +91,7 @@ Thou hast come from the Virgin, not an envoy nor an angel, but Thyself the Lord 
 
 *Theotokion:* O Virgin who didst bear the milk-fed Creator, satiate now my suffering and distressed heart with all understanding and divine compunction, I pray thee.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Thou hast been a mediator between God and men, O Christ God; for through Thee, O Master, we have access from the night of ignorance unto Thy Father, the Origin of light.
 
@@ -103,7 +103,7 @@ Thou hast been a mediator between God and men, O Christ God; for through Thee, O
 
 *Theotokion:* He Who dwells in the light took up His abode within thy holy womb, O pure one, building up again the world that was lost in the darkness of folly; Whom do thou pray to enlighten all who sing of thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Rolling in the deep of sin, I call upon the unfathomable deep of Thy tender mercy: from corruption, O God, bring me up.
 
@@ -124,7 +124,7 @@ Having regarded the house of thy parents as an alien dwelling, thou didst abide 
 
 *Ikos:* With life and words thou wast adorned, and the Church of Christ thou didst magnify by thy life, causing father and mother, emperor and people to celebrate; and having preserved that which is according to the image of God by deeds, O venerable Alexis, thou didst shine forth in the world by thy chastity; therefore the grace of thy virtues irradiates all who in faith celebrate thy memory, O father; for thou wast revealed as the joy of angels and men.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The God-opposing decree of the lawless tyrant raised a high flame; but Christ spread spiritual dew over the pious youths: He Who is blessed and supremely glorified.
 
@@ -136,7 +136,7 @@ The God-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 
 *Theotokion:* Thou wast the minister of a great mystery, O all-immaculate one; for thou didst incarnate God Who delivered us from great evils, who magnify thee, O pure, blessed one, full of divine grace.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The fiery furnace of old in Babylon divided its operation by divine command, consuming the Chaldeans, but bedewing the faithful who sang: Bless the Lord, all ye works of the Lord.
 
@@ -151,7 +151,7 @@ The fiery furnace of old in Babylon divided its operation by divine command, con
 
 *Theotokion:* Renewing us who of old were corrupted through transgression, the Lover of mankind was incorruptibly incarnate from thy most pure womb, O all-immaculate one, and delivered all from the corruptions of sin, O Bride of God.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 The Son of the unoriginate Father, God and Lord, incarnate of the Virgin hath appeared unto us, to enlighten the darkened and to gather the scattered; therefore the all-hymned Birthgiver of God do we magnify.
 
@@ -189,7 +189,7 @@ Beholding Thee nailed upon the Cross, O Lord, the ewe-lamb and Thy Mother marvel
 
 *Canon, whose acrostic is:*
 *Cyril do I praise, the president of Jerusalem. By Lord Theophanes.*
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 
 The three captains of old, O Thou Who wast born of the Virgin, in the deep of dispassion do Thou drown, I pray, the tripartite part of my soul, that unto Thee as on a timbrel, in the mortification of the body, I may sing a song of victory.
 
@@ -202,7 +202,7 @@ The three captains of old, O Thou Who wast born of the Virgin, in the deep of di
 
 *Theotokion:* From the weight of passions, from the tempest of thoughts, from the arrows of the crafty one, from every assault of the adversary, do thou save, O pure Mother of God, the souls of those who hymn thy ineffable childbearing, O all-immaculate one.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 As the barren church of the nations hath brought forth, and the assembly multiple in children hath grown weak, unto our marvelous God let us cry aloud: Holy art Thou, O Lord.
 
@@ -230,7 +230,7 @@ As a Virgin and alone among women, who without seed didst bear God in the flesh,
 
 Beholding the Lamb and Shepherd and Deliverer upon the Cross, the ewe-lamb exclaimed weeping, and bitterly sobbing cried aloud: The world indeed rejoices, receiving deliverance through Thee; but my womb burns, beholding Thy crucifixion which Thou endurest for the tender mercy of Thy loving-kindness, O long-suffering Lord, abyss of mercy and inexhaustible fountain: have mercy, and grant remission of transgressions unto those who sing in faith of Thy divine passions.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Thy virtue hath covered the heavens, and the earth is full of Thy glory, O Christ; therefore in faith do we cry: Glory to Thy power, O Lord.
 
@@ -242,7 +242,7 @@ Thy virtue hath covered the heavens, and the earth is full of Thy glory, O Chris
 
 *Theotokion:* As higher than all creations, O pure one, thou didst conceive the Creator of creation; and having borne Him beyond nature, Who renewed our nature.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Thou, my Lord, hast come into the world as light, a holy light turning from gloomy ignorance those who hymn Thee in faith.
 
@@ -252,7 +252,7 @@ Thou, my Lord, hast come into the world as light, a holy light turning from gloo
 
 *Theotokion:* The night of passions and the blackness of evils covers my soul, O all-pure one; do thou who didst bear the Giver of light illumine me, I pray.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Prefiguring the three-day burial, the Prophet Jonah cried out, praying in the sea-monster: From corruption deliver me, O Jesus, King of powers.
 
@@ -269,7 +269,7 @@ Prefiguring the three-day burial, the Prophet Jonah cried out, praying in the se
 
 By thy tongue, O wise one, with divine inspirations, thou didst enlighten thy people to honor the Trinity, single and undivided in essence, yet divided in persons; therefore rejoicing, we celebrate thy all-holy memory, putting thee forward as an intercessor with God.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The three youths in Babylon, turning the tyrant's command into folly, cried in the midst of the flame: Blessed art Thou, O Lord God of our fathers.
 
@@ -281,7 +281,7 @@ The three youths in Babylon, turning the tyrant's command into folly, cried in t
 
 *Theotokion:* He hath sanctified thee, the Holy One Who borrowed flesh for Himself from thy flesh, O Birthgiver of God, the Lord God of our fathers Who lives in the saints.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 O almighty Deliverer of all, having descended, Thou didst bedew those who acted piously in the midst of the flame, and didst teach them to sing: Bless the Lord, all ye works, sing ye the Lord.
 

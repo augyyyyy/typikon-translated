@@ -26,7 +26,7 @@
 
 [^128]: Jeremiah 7:11 (LXX) and Matthew 21:13: 'My house shall be called the house of prayer; but ye have made it a den of thieves.'
 
-[^129]: On Great Feasts of the Lord, the Magnificat (*Chestneyshuyu* / 'More honorable than the Cherubim') is replaced at Ode 9 by the festal refrain (*Pripiv*) and the Heirmos.
+[^129]: On Great Feasts of the Lord, the Magnificat (*Chestneyshuyu* / 'More honorable than the Cherubim') is replaced at Ode 9 by the festal refrain (*Pripiv*) and the Irmos.
 
 [^130]: Psalm 117:26–27 (LXX): 'God is the Lord, and He hath appeared unto us: establish the feast with thick branches, even unto the horns of the altar.' Scriptural basis for Ode 9.
 
@@ -36,7 +36,7 @@
 
 [^133]: Isaiah 59:7–8 (LXX) and Romans 3:15: 'Their feet run to evil, and they are swift to shed innocent blood: their thoughts are thoughts of iniquity.'
 
-[^134]: Rubric indicating that on Palm Sunday the Exapostilarion (Photogogikon) is omitted, proceeding straight to *Svyat Gospod Boh nash* ('Holy is the Lord our God') in Tone 4, followed immediately by the Praises (Lauds).
+[^134]: Rubric indicating that on Palm Sunday the Exapostilarion (Photogogikon) is omitted, proceeding straight to *Svyat Gospod Boh nash* ('Holy is the Lord our God') in Tone 4, followed immediately by the Praises (Praises).
 
 [^135]: Isaiah 6:1–5 (LXX) and John 12:41: Isaiah's vision of the Lord of Hosts enthroned upon high, interpreted patristically as the pre-incarnate glory of Christ.
 
@@ -76,7 +76,7 @@
 
 [^153]: The Compline Triode (*Tripesnets*) of Great and Holy Monday, composed by Saint Andrew of Crete (Odes 1, 8, and 9), combining the themes of the Patriarch Joseph as a type of Christ and the barren fig tree cursed by the Lord (Matthew 21:18–22).
 
-[^154]: Exodus 15:1–3 (LXX): Canticle of Moses at the Red Sea, the foundational Heirmos theme for Ode 1.
+[^154]: Exodus 15:1–3 (LXX): Canticle of Moses at the Red Sea, the foundational Irmos theme for Ode 1.
 
 [^155]: Genesis 39: The chastity of Joseph resisting the solicitations of Potiphar's wife, celebrated throughout Holy Week as the icon of spiritual purity.
 
@@ -100,7 +100,7 @@
 
 [^165]: John 10:11 ('I am the good shepherd: the good shepherd giveth his life for the sheep') and the Stavrotheotokion lament of the Mother of God.
 
-[^166]: The Heirmos of Ode 9 (*Chuzhde yest' materyam devstvo*), one of Saint Cosmas / Saint Andrew's most renowned Byzantine theotokia on the hypostatic mystery of the Virgin Motherhood.
+[^166]: The Irmos of Ode 9 (*Chuzhde yest' materyam devstvo*), one of Saint Cosmas / Saint Andrew's most renowned Byzantine theotokia on the hypostatic mystery of the Virgin Motherhood.
 
 [^167]: Matthew 21:18–19 and John 6:35 ('I am the bread of life: he that cometh to Me shall never hunger').
 
@@ -126,7 +126,7 @@
 
 [^178]: The Matins Triode for Great and Holy Monday, composed by Saint Cosmas the Melodist (Bishop of Maiuma, d. c. 760), bearing the acrostic Τῇ Δευτέρᾳ ('On the Second Day', i.e. Monday).
 
-[^179]: Exodus 15:1 (LXX): The canticle of the crossing of the Red Sea, heirmos for Ode 1.
+[^179]: Exodus 15:1 (LXX): The canticle of the crossing of the Red Sea, irmos for Ode 1.
 
 [^180]: Philippians 2:6–7: 'Who, being in the form of God, thought it not robbery to be equal with God: but made Himself of no reputation, and took upon Him the form of a servant.'
 

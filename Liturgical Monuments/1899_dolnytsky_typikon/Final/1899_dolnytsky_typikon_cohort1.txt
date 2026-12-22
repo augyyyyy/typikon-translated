@@ -163,9 +163,9 @@ the cross; and at **\"Glory...\"** all three make the Entrance with the censer t
 
 first Deacon with his back to the Priest, and the second Deacon with his back to the first Deacon. And after the Stichera have been chanted, the first Deacon, having traced a cross with the censer, proclaims: **\"Wisdom! Stand upright!\"** And thus, while **\"O Joyful Light\"** (*Свѣте тихій*) is being chanted, the Deacons enter into the Sanctuary, and cense the Holy Table on its four sides, and all the rest, as at **\"Lord, I have cried.\"**[^11] After the Deacons, the Priest also enters into the Sanctuary, and waits before the steps until the Deacons, having censed all things, return into the Sanctuary and take their stand together with him before the steps of the Altar, having made a bow toward the Holy Mysteries."
 
-**4. The Prokimenon and Readings**
+**4. The Prokeimenon and Readings**
 
-"After the chanting of **\"O Joyful Light,\"** when the Deacons have approached the Holy Doors, the first of them, looking toward the people, proclaims: **\"Let us be attentive!\"** The Priest also, turning by his right side toward the people, signs them crosswise with his right hand, arranged in the manner of the Liturgical blessing, chanting: **\"Peace be unto all!\"**; and at the end the second Deacon, likewise toward the people: **\"Wisdom! Let us be attentive!\"** And thus, while the Prokimenon is being chanted with the recitation of its verses, all three turn toward the Altar; and the Priest, having bowed profoundly toward the Holy Mysteries, goes by the right side behind the Altar, and sits there during the Readings; but the Deacons remain by the Holy Doors, and before the title of each Reading the first of them proclaims toward the people: **\"Wisdom!\"**, and after the title the second proclaims: **\"Let us be attentive!\"**, likewise toward the people. But if there are no Deacons, the Priest proclaims all these from his place."
+"After the chanting of **\"O Joyful Light,\"** when the Deacons have approached the Holy Doors, the first of them, looking toward the people, proclaims: **\"Let us be attentive!\"** The Priest also, turning by his right side toward the people, signs them crosswise with his right hand, arranged in the manner of the Liturgical blessing, chanting: **\"Peace be unto all!\"**; and at the end the second Deacon, likewise toward the people: **\"Wisdom! Let us be attentive!\"** And thus, while the Prokeimenon is being chanted with the recitation of its verses, all three turn toward the Altar; and the Priest, having bowed profoundly toward the Holy Mysteries, goes by the right side behind the Altar, and sits there during the Readings; but the Deacons remain by the Holy Doors, and before the title of each Reading the first of them proclaims toward the people: **\"Wisdom!\"**, and after the title the second proclaims: **\"Let us be attentive!\"**, likewise toward the people. But if there are no Deacons, the Priest proclaims all these from his place."
 
 ---
 
@@ -173,7 +173,7 @@ first Deacon with his back to the Priest, and the second Deacon with his back to
 
 **5. From "Let us all say" unto the Litiya**
 
-"At the conclusion of the Readings, the Priest having come before the steps, and all three having bowed toward the Holy Mysteries, the Priest goes up to the Altar; while the Deacons go before the Iconostas, and the first of them chants the Litany: **\"Let us all say,\"** and the second, after **\"Vouchsafe, O Lord,\"** chants the Litany: **\"Let us complete...\"**; their exclamations are chanted by the Priest. And after the first exclamation of the Litany **\"Let us complete,\"** the Priest chanting: **\"Peace be unto all,\"** signs the people with his right hand, as before the Prokimenon; and at the prayer of the bowing of heads, the sacred ministers and all the people bow their heads.[^12]"
+"At the conclusion of the Readings, the Priest having come before the steps, and all three having bowed toward the Holy Mysteries, the Priest goes up to the Altar; while the Deacons go before the Iconostas, and the first of them chants the Litany: **\"Let us all say,\"** and the second, after **\"Vouchsafe, O Lord,\"** chants the Litany: **\"Let us complete...\"**; their exclamations are chanted by the Priest. And after the first exclamation of the Litany **\"Let us complete,\"** the Priest chanting: **\"Peace be unto all,\"** signs the people with his right hand, as before the Prokeimenon; and at the prayer of the bowing of heads, the sacred ministers and all the people bow their heads.[^12]"
 
 **6. The Litiya**
 
@@ -217,7 +217,7 @@ these loaves ☩, wheat ☩, wine ☩, and oil ☩,\"** signing with the cross e
 1. Whenever they are censed;
 2. From the beginning until the Introductory Psalm (Psalm 103);
 3. During the chanting of the first two verses of the Psalm: **\"Lord, I have cried;\"**
-4. From **\"Glory... Now and forever...\"** of the Stichera at **\"Lord, I have cried,\"** even unto the end of the Prokimenon;
+4. From **\"Glory... Now and forever...\"** of the Stichera at **\"Lord, I have cried,\"** even unto the end of the Prokeimenon;
 5. At **\"Vouchsafe, O Lord;\"**
 6. At the Litiya prayer: **\"O Master, abundant in mercy,\"** at which also we bow our heads, as also at the secret prayer of the Litany **\"Let us complete;\"**
 7. From **\"Now Thou dost dismiss Thy servant\"** even unto the end of Vespers."

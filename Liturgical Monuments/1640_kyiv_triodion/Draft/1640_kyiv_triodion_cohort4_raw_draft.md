@@ -70,7 +70,7 @@ My Maker and Redeemer, Christ the Lord, O Most Pure One, having come forth from 
 
 *AT MATINS. After the Sessional Hymn, we read in the Commentary:*[^94] *the Gospel according to Luke concerning the Prodigal Son.*[^95] *After Psalm 50: Reading for the day of Chrysostom:*[^96] *"Beloved, listen to Christ Himself." And we chant the Polyeleos,*[^97] *the customary two psalms; and we add unto them also the third psalm, Psalm 136: "By the rivers of Babylon" (Ps. 136:1–9 [LXX Ps. 136:1–9 / MT Ps. 137:1–9]),*[^98] *with the beautiful Alleluia. And a reading from the same Homily of Chrysostom. Hypakoe, and the rest, as indicated in the preceding Sunday.*  
 *Canons, 3: Octoechos on 4; and Triodion on 6, the work of Joseph.*[^99]  
-*Ode 1, Tone 2. Heirmos: Moses' song...*[^100]
+*Ode 1, Tone 2. Irmos: Moses' song...*[^100]
 
 *Troparion:* O Jesus God, receive now also me repenting, even as the prodigal son, who have lived my entire life in slothfulness, and have provoked Thee to anger.
 
@@ -82,17 +82,17 @@ My Maker and Redeemer, Christ the Lord, O Most Pure One, having come forth from 
 *Both now...*  
 *Theotokion:* Having shown forth upon me all Thy goodness, O God, overlook the multitude of my transgressions, as the Benefactor, through the divine entreaties of Thy Mother.
 
-*And the other Heirmoi of the Canons that are recited:*  
-*Ode 1. Heirmos:* Moses' Song...
+*And the other Irmoi of the Canons that are recited:*  
+*Ode 1. Irmos:* Moses' Song...
 
 === LEAF p35 ===
 
 *Sunday of the Prodigal Son.*
 
-*Ode 1. Alternate Heirmos:* Having taken up Moses' Song, cry aloud, O soul: He was my helper and protector unto salvation; this is my God, and I will glorify Him (Exod. 15:1–2).[^101]  
+*Ode 1. Alternate Irmos:* Having taken up Moses' Song, cry aloud, O soul: He was my helper and protector unto salvation; this is my God, and I will glorify Him (Exod. 15:1–2).[^101]  
 *Or:* I shall open my mouth... (Tone 4).[^102]
 
-*Ode 3. Heirmos: My barren mind...*[^103]  
+*Ode 3. Irmos: My barren mind...*[^103]  
 *Troparion:* I have become utterly outside myself, deliriously cleaving unto the inventors of passions; but receive me, O Christ, even as the prodigal.
 
 *Troparion:* Emulating the voice of the prodigal, I cry: "I have sinned, O Father!" As him, therefore, embrace me also now, and cast me not away.
@@ -103,7 +103,7 @@ My Maker and Redeemer, Christ the Lord, O Most Pure One, having come forth from 
 *Both now...*  
 *Theotokion:* O fair among women, enrich me also with fair forms of virtue, who am impoverished by many sins, O Pure One, that I may glorify thee.
 
-*Ode 3. Heirmos:* Make my barren mind fruitful, O God, appearing as my good Cultivator and Planter of good things by Thy tender mercy.
+*Ode 3. Irmos:* Make my barren mind fruitful, O God, appearing as my good Cultivator and Planter of good things by Thy tender mercy.
 
 *Sessional Hymn, Tone 1, Podoben: "The soldiers keeping watch" (Гро́бъ тво́й):*[^104]  
 Hasten to open unto me the Father's embraces! Prodigally have I spent my life; but looking upon the inexhaustible wealth of Thy compassions, O Savior, despise not now my impoverished heart. For unto Thee, O Lord, in compunction I cry: "I have sinned, O Father, against heaven and before Thee!" (Luke 15:18, 21).[^105]
@@ -111,7 +111,7 @@ Hasten to open unto me the Father's embraces! Prodigally have I spent my life; b
 *Glory... The same. Both now... Theotokion:*  
 O undefiled, pure Virgin Mother of God, only protectress and shelter of the faithful: deliver from perils, afflictions, and cruel circumstances all who place their hope in thee, O Virgin, and save our souls through thy divine prayers.
 
-*Ode 4. Heirmos: Foreseeing Thy birth from the Virgin...*[^106]  
+*Ode 4. Irmos: Foreseeing Thy birth from the Virgin...*[^106]  
 *Troparion:* The wealth of good things which Thou gavest me, O heavenly Father, have I evilly squandered, being enslaved unto alien citizens; therefore I cry unto Thee: "I have sinned against Thee! Receive me as the prodigal of old, stretching forth Thine embraces unto me!"
 
 *Troparion:* I have been enslaved unto every malice, having wretchedly bowed down unto the workers of passions, and have become outside myself through lack of humility: have compassion...
@@ -128,9 +128,9 @@ O undefiled, pure Virgin Mother of God, only protectress and shelter of the fait
 *Both now...*  
 *Theotokion:* As the help of mercy, the firm hope for all Christians, and the pure refuge of the saved: save me, O Virgin, by thy motherly supplications, and vouchsafe me the life to come.
 
-*Ode 4. Heirmos:* Foreseeing Thy birth from the Virgin, the Prophet preached, crying aloud: "I heard report of Thee, and was afraid; for from Teman, and from the Holy Mount overshadowed, art Thou come, O Christ" (Hab. 3:2–3).[^107]
+*Ode 4. Irmos:* Foreseeing Thy birth from the Virgin, the Prophet preached, crying aloud: "I heard report of Thee, and was afraid; for from Teman, and from the Holy Mount overshadowed, art Thou come, O Christ" (Hab. 3:2–3).[^107]
 
-*Ode 5. Heirmos: The night having passed...*[^108]  
+*Ode 5. Irmos: The night having passed...*[^108]  
 *Troparion:* I was enslaved unto alien citizens, and departed into a corrupting country, and was filled with shame; but now, turning back, I cry unto Thee, O Compassionate One: "I have sinned against Thee!"
 
 *Troparion:* Open unto me now Thy fatherly tender-heartedness, who turn back from evils, O heavenly Father, and cast me not away, Who hast exceeding great mercy.
@@ -141,9 +141,9 @@ O undefiled, pure Virgin Mother of God, only protectress and shelter of the fait
 *Both now...*  
 *Theotokion:* O all-holy Virgin full of grace, who didst bear the cleansing of all: lighten the heavy burden of my transgressions through thy prayers.
 
-*Ode 5. Heirmos:* The night having passed, the day hath drawn near, and the Light hath shone forth upon the world; therefore the angelic ranks hymn Thee, and glorify Thee, O Lord God.
+*Ode 5. Irmos:* The night having passed, the day hath drawn near, and the Light hath shone forth upon the world; therefore the angelic ranks hymn Thee, and glorify Thee, O Lord God.
 
-*Ode 6. Heirmos:* The depth of transgressions compasses me continually, and the tempestuous surge of sins overwhelms me: pilot me unto the haven of life, O Christ God, and save me, O King of glory![^109]
+*Ode 6. Irmos:* The depth of transgressions compasses me continually, and the tempestuous surge of sins overwhelms me: pilot me unto the haven of life, O Christ God, and save me, O King of glory![^109]
 
 === LEAF p37 ===
 
@@ -157,7 +157,7 @@ O undefiled, pure Virgin Mother of God, only protectress and shelter of the fait
 *Both now...*  
 *Theotokion:* Having given birth unto the Savior and Master Christ, vouchsafe me salvation, O Virgin, who am destitute of all good things, O pure Maiden, that I may hymn thy great wonders.
 
-*Ode 6. Heirmos:* In the depth of sins am I held fast, O Savior, and in the abyss of life am I tossed about; but as Jonah from the monster, lead me up also from the passions, and save me (Jonah 2:1–10).[^110]
+*Ode 6. Irmos:* In the depth of sins am I held fast, O Savior, and in the abyss of life am I tossed about; but as Jonah from the monster, lead me up also from the passions, and save me (Jonah 2:1–10).[^110]
 
 *Kontakion, Tone 3, Podoben: "Today the Virgin" (Дѣ́ва дне́сь):*[^111]  
 From Thy fatherly glory have I senselessly departed, having squandered in evil ways the riches which Thou didst deliver unto me; therefore do I offer unto Thee the voice of the prodigal: "I have sinned before Thee, O compassionate Father! Receive me repenting, and make me as one of Thy hired servants" (Luke 15:18–19).[^112]
@@ -190,7 +190,7 @@ Two, therefore, are the sons of the Man—that is, of the God-Man, the Word: the
 
 Through Thine ineffable love for mankind, O Christ our God, have mercy on us. Amen.
 
-*Ode 7. Heirmos: Likening themselves unto the Cherubim...*[^116]  
+*Ode 7. Irmos: Likening themselves unto the Cherubim...*[^116]  
 *Troparion:* Unto bodily pleasures have I bowed down most wretchedly, and have been utterly enslaved unto passionate inventions, and have become estranged from Thee, O Lover of mankind; but now I cry with the voice of the prodigal: "I have sinned, O Christ, despise me not, as Thou alone art plenteous in mercy!"
 
 *Troparion:* I cry aloud: "I have sinned!" in no wise daring to look up unto the height of heaven, O King of all, for in folly have I alone provoked Thee to anger, having rejected Thy commandments; therefore, as Thou alone art good, cast me not away from Thy presence!
@@ -207,9 +207,9 @@ Through Thine ineffable love for mankind, O Christ our God, have mercy on us. Am
 *Both now...*  
 *Theotokion:* Having appeared more radiant than the Cherubim and Seraphim, O Mother of God, and of all the heavenly hosts, with them entreat Him Whom thou didst incarnate—the divine Word of the unoriginate Father, O all-immaculate one—that we all may be accounted worthy of eternal good things.
 
-*Ode 7. Heirmos:* Likening themselves unto the Cherubim, the Children in the furnace held choral dance, singing: "Blessed art Thou, O God, for in truth and in judgment hast Thou brought all these things upon us by reason of our sins, Who art supremely hymned and supremely blessed unto all ages!" (Dan. 3:27–28).[^117]
+*Ode 7. Irmos:* Likening themselves unto the Cherubim, the Children in the furnace held choral dance, singing: "Blessed art Thou, O God, for in truth and in judgment hast Thou brought all these things upon us by reason of our sins, Who art supremely hymned and supremely blessed unto all ages!" (Dan. 3:27–28).[^117]
 
-*Ode 8. Heirmos: In the bush unto Moses...*[^118]  
+*Ode 8. Irmos: In the bush unto Moses...*[^118]  
 *Troparion:* O Thou Who camest down upon the earth to save the world by voluntary poverty through Thine abundant tender mercy: save me, who am now impoverished of every good deed, as Thou art merciful!
 
 *Troparion:* Having departed far from Thy commandments, I have been enslaved all-wretchedly unto delusion; yet receive me who now turn back, as the prodigal of old, who fall down before Thee, O heavenly Father!
@@ -220,7 +220,7 @@ Through Thine ineffable love for mankind, O Christ our God, have mercy on us. Am
 *Both now...*  
 *Theotokion:* O pure Birthgiver of God, only restoration of the fallen: restore me also, who am utterly crushed and brought low by all manner of sins.
 
-*Ode 8. Heirmos:* Him Who prefigured the virgin wonder unto Moses in the bush on Mount Sinai of old: praise ye, bless, and supremely exalt unto all ages! (Exod. 3:2; Dan. 3:57).[^119]
+*Ode 8. Irmos:* Him Who prefigured the virgin wonder unto Moses in the bush on Mount Sinai of old: praise ye, bless, and supremely exalt unto all ages! (Exod. 3:2; Dan. 3:57).[^119]
 
-*Ode 9. Heirmos: Who among the earthborn hath heard...*[^120]  
+*Ode 9. Irmos: Who among the earthborn hath heard...*[^120]  
 *Troparion:* Behold, O Christ, the sorrow of my heart! Behold my turning back! Behold my tears, O Savior, and despise me not; but embrace me again by reason of Thy tender mercy, numbering me among the multitude of the saved, that with thanksgiving I may hymn Thy mercy!

@@ -10,7 +10,7 @@ Tripped up by the assaults of the serpent, I ever lie in an awful fall, O Savior
 *Theotokion:*
 Standing before Thy Cross, O Lord, the Maiden who knew not wedlock, beholding Thy wounds, O Master, was wounded and said: Woe is me, O Child! Having escaped pangs at Thy Nativity, now am I painfully wounded.
 
-*Another [Canon], by Lord Theodore, Tone 3. Heirmos:*[^717]
+*Another [Canon], by Lord Theodore, Tone 3. Irmos:*[^717]
 *Let us sing unto the Lord, Who has wrought marvelous wonders:*
 
 *Troparion:*
@@ -29,10 +29,10 @@ We sing of thee, O Virgin, pure Theotokos, the Cherubic chariot from whom God wa
 *Troparion:*
 Having reached the midpoint of the forty-stage stadium of the Fast,[^718] come, let us go in love with Christ unto the divine Passion, that having been crucified together with Him, we may be partakers of His Resurrection.
 
-*Heirmos:*
+*Irmos:*
 *Let us sing unto the Lord, Who has wrought marvelous wonders in the Red Sea; for with the deep He covered the adversaries, and saved Israel; unto Him alone let us sing, for He has been glorified.*
 
-*Ode 8. Heirmos: The furnace sevenfold:*[^719]
+*Ode 8. Irmos: The furnace sevenfold:*[^719]
 *Troparion:*
 Unto him that has acquired both soul and mind wounded by venomous passions, O Lord, have mercy; show compassion by Thy Cross, protect me by the drops poured forth from Thy ribs, that I may fervently sing: O ye priests, bless; ye people, supremely exalt Him unto all ages.
 
@@ -46,7 +46,7 @@ Bowed down by passions, tripped up by enemies, dragged along by evil custom, sho
 *Theotokion:*
 Painfully groaning, crying out with motherly anguish, and unable to endure the grief from within, thou didst gaze upon the Cross at the One born from thy womb, O Child, crying aloud: What sight is this? How art Thou suffering, Who art by nature impassible, wishing by all means to deliver the human race from corruption?
 
-*Another [Canon], Heirmos: The angels unceasingly:*[^721]
+*Another [Canon], Irmos: The angels unceasingly:*[^721]
 *Troparion:*
 Beholding the Cross of Christ set forth in church, come, brethren, let us bow down in worship having approached with fear and faith, crying aloud unto it: Thou hast blossomed forth life unto men, O light-bearer!
 
@@ -65,10 +65,10 @@ Rejoice, impassable gate! Rejoice, unburnt bush! Rejoice, golden jar! Rejoice, m
 Having reached the midpoint of the Fast, let us take courage in spirit toward what is to come with youthful vigor,[^723] running well with God, O brethren, so that we may also with joy behold the Pascha, when Christ has arisen!
 
 *We praise, we bless, we worship the Lord:*
-*Heirmos:*
+*Irmos:*
 *The angels unceasingly in the highest praise God; the heavens of heavens, earth, and mountains, and hills, and the abyss, and all the human race, with hymns bless Him as Creator and Deliverer, and supremely exalt Him unto all ages.*
 
-*Ode 9. Heirmos: Every ear trembled:*[^724]
+*Ode 9. Irmos: Every ear trembled:*[^724]
 *Troparion:*
 Blessing the grandsons of old, Jacob brightly prefigured the honorable Cross;[^725] by which do Thou bless us, O Merciful One, granting grace that bestows sanctification unto them that bow down before it, and that glorify Thee, the Deliverer of all.
 
@@ -82,7 +82,7 @@ Knowing Thee as the Judge awesome unto all, coming in the glory of the Godhead, 
 *Theotokion:*
 Beholding of old the Lamb nailed upon the Cross, and the brightness of the sun being darkened, the Ewe-lamb weeping, said: O Sun of glory, Jesus, Thou hast set, being put to death; but make the light of the Resurrection shine forth unto them that love Thee!
 
-*Another [Canon], Heirmos: On Mount Sinai:*[^726]
+*Another [Canon], Irmos: On Mount Sinai:*[^726]
 *Troparion:*
 At the place where the feet of Thee, the Master and God, stood,[^727] let us all bow down in worship today before the all-honorable Cross, as David of divinely eloquent utterance cries aloud; for He Who holds all things in His fist was lifted up upon it.
 
@@ -99,7 +99,7 @@ Who has ever heard of a childbearing Virgin, and a Mother without a husband? O M
 *Troparion:*
 Let all of us people offer grateful praise unto God, for beholding now the all-honorable Cross, we embrace it; understand, therefore, and submit yourselves at this, O demons! Ye barbarian nations, understand and submit yourselves, for God is with us![^728]
 
-*Heirmos:*
+*Irmos:*
 *On Mount Sinai Moses saw thee in the bush, having conceived without burning the Fire of the Godhead in thy womb; and Daniel saw thee as the mountain unhewn; and Isaiah cried aloud: A rod that budded from the root of David.*
 
 *Photagogicon of the Tone.*
@@ -121,14 +121,14 @@ Thou didst receive the Archangel's word, and didst show thyself to be the Cherub
 *At the Sixth Hour, Troparion of the Prophecy, Tone 7:*[^731]
 O Lord, reprove not the people that have sinned in Thine indignation, nor chasten us in Thy wrath, since Thou art good; for all the earth glorifies Thee, and we pray Thee: Spare us, O Holy One!
 
-*Prokimenon, Psalm 61, Tone 6:*[^732]
+*Prokeimenon, Psalm 61, Tone 6:*[^732]
 In God is my salvation and my glory.  
 *Verse:* Shall not my soul be subjected unto God?
 
 *Reading from the Prophecy of Isaiah (14:24–32):*[^733]  
 Thus says the Lord Sabaoth: As I have said, so will it be, and as I have purposed, so will it stand: [25] to destroy the Assyrians upon My land, and upon My mountains; and they will be for a trampling down, and their yoke will be taken away from them, and their glory will be taken away from their shoulders. [26] This is the purpose which the Lord has purposed upon the whole earth, and this is the hand stretched out over all the nations of the earth. [27] For what God the Holy One has purposed, who will bring to naught? And His high hand, who will turn it aside? [28] In the year that King Ahaz died, this word came to pass: [29] Rejoice not, all ye of alien race, because the yoke of him that smote you is broken; for out of the serpent's seed will come forth the offspring of asps, and from their offspring will come forth flying serpents. [30] And the poor will feed by Him, and needy men will rest in peace; and He will destroy thy seed with famine, and will kill thy remnant. [31] Howl, ye gates of cities! Let the cities cry out in confusion, all ye of alien race! For smoke is coming from the north, and there is none that will stand. [32] And what will the kings of the nations answer? That the Lord has founded Zion, and through Him the humble among His people will be saved.
 
-*Prokimenon, Psalm 62, Tone 4:*[^734]
+*Prokeimenon, Psalm 62, Tone 4:*[^734]
 Thus will I bless Thee in my life.  
 *Verse:* O God, my God, unto Thee do I rise early: my soul has thirsted for Thee.
 
@@ -147,7 +147,7 @@ Now bowing down in worship before the Cross, let us all cry aloud: Rejoice, Tree
 
 *And 6 Stichera of the Menaion.*  
 *Glory, both now, Theotokion.*  
-*Prokimenon, Psalm 63, Tone 6:*[^736]
+*Prokeimenon, Psalm 63, Tone 6:*[^736]
 Hear my voice, O God, when I pray unto Thee.  
 *Verse:* Deliver my soul from fear of the enemy.
 
@@ -157,7 +157,7 @@ The Lord God said: Having considered, I will not again curse the earth for the d
 === LEAF p276 ===
 (and upon all the cattle of the earth,) upon all the birds of heaven, and upon all that move upon the earth, and upon all the fish of the sea: into your hands have I delivered them. [3] And every moving thing that is alive will be food for you: as the green herb have I given you all things. [4] Only flesh with the blood of its life shall ye not eat. [5] For surely your blood of your lives will I require from the hand of every beast; and from the hand of man his brother will I require it. [6] Whoso sheds man's blood, in its place will his own be shed; for in the image of God made I man. [7] But as for you, increase and multiply, and fill the earth, and multiply upon it.
 
-*Prokimenon, Psalm 64, Tone 6:*[^738]
+*Prokeimenon, Psalm 64, Tone 6:*[^738]
 Hear us, O God our Savior.  
 *Verse:* Unto Thee is praise due, O God, in Zion.
 
@@ -194,7 +194,7 @@ Rejoice, thou who by the Angel didst receive the joy of the world! Rejoice, thou
 
 *Canon from the Menaion, and the present Triode by Lord Joseph.*  
 *And the biblical ode is sung.*  
-*Ode 2, Tone 8. Heirmos:*[^743]
+*Ode 2, Tone 8. Irmos:*[^743]
 *See, see that I am God, Who of old led Israel through the Red Sea, and fed, and saved him, and delivered him from the bitter bondage of Pharaoh.*
 
 *Troparion:*
@@ -210,7 +210,7 @@ Who will not weep aloud for thee? Who will not mourn for thee, O my soul, that d
 *Theotokion:*
 Having become flesh without change, O Virgin, thou didst bear Christ; Whom do thou fervently pray to transform from fleshly passions them that bow down before the Cross which He endured in the flesh.
 
-*Another [Canon], in the same tone. Heirmos: See:*[^745]
+*Another [Canon], in the same tone. Irmos: See:*[^745]
 *Troparion:*
 See, see that I am God, Who grant unto the world My Cross as a weapon of salvation, that men may now bow down before it, so that they who kiss it may render powerless the wiles of the enemy.
 
@@ -227,10 +227,10 @@ Unutterable is the wonder of thy Nativity, O Virgin Mother! For how dost thou bo
 *Troparion:*
 Moses the great prefigured Thee unto us, O Cross, having stretched out his hands and overcome Amalek;[^746] depicting thee in shadows and in the air, we turn away and conquer the malicious enemy, singing praise unto Christ.
 
-*Heirmos:*
+*Irmos:*
 *See, see that I am your God, born before all ages from the Father, and in these last days conceived without a man from the Virgin, and having loosed the sin of forefather Adam, as the Lover of mankind.*
 
-*Ode 8. Heirmos: He Who covers with waters:*[^747]
+*Ode 8. Irmos: He Who covers with waters:*[^747]
 *Troparion:*
 O God Who didst establish the foundations of all the earth, when lifted up upon the Wood, Thou didst grant unto all the faithful the immovable foundation, O Lord: the saving weapon of Thy Cross; before which we bow down in worship, and we supremely exalt Thee unto all ages.
 
@@ -244,7 +244,7 @@ Thou art the living and unchangeable Water unto eternal life, O Word; Thou, O Ma
 *Theotokion:*
 Thou, O holy pure Mother of God, didst give birth unto God Who rests in the saints as an intelligible overshadowing, Who sanctifies all the ends of the earth today, O Virgin, by divine veneration of the all-holy Wood upon which He was nailed in the flesh.
 
-*Another [Canon], Heirmos: Angels and the heavens:*[^749]
+*Another [Canon], Irmos: Angels and the heavens:*[^749]
 *Troparion:*
 Come, ye people, let us behold the life-bearing Wood now set forth, upon which Christ our God was affixed in the flesh; and singing with fear, let us bow down before it unto all ages.
 
@@ -263,10 +263,10 @@ Thou alone dost incorruptibly give birth, thou alone dost nurse an Infant withou
 Thou didst heal by a word the man born blind;[^751] open again my blinded eyes of the heart, that I may behold the light of Thy commandments, O Christ, unto all ages.
 
 *We praise, we bless, we worship the Lord:*  
-*Heirmos:*
+*Irmos:*
 *Angels and the heavens, bless Him Who sits upon the throne of glory and is unceasingly glorified as God; sing and supremely exalt Him unto all ages.*
 
-*Ode 9. Heirmos: Blessed be the Lord God:*[^752]
+*Ode 9. Irmos: Blessed be the Lord God:*[^752]
 *Troparion:*
 Blessed be the Lord God of Israel, Who by His Cross loosed the ancient curse and granted us this stronghold, a refuge and firm foundation, by which we now gore our enemies with horns.
 
@@ -280,8 +280,8 @@ Having wickedly imitated the haughtiness of the Pharisee, I was brought down in 
 All generations call thee blessed, O Pure One; for Jesus alone, born from thy womb, has done great things with thee, O Virgin Maiden, as He knows; pray thou Him that thy flock and people may be saved!
 
 === LEAF p280 ===
-*Another [Canon], the same Heirmos:*[^754]  
-*Heirmos:*
+*Another [Canon], the same Irmos:*[^754]  
+*Irmos:*
 *Blessed be the Lord God of Israel, Who by His Cross loosed the ancient curse, and set it forth unto us for veneration; kissing it faithfully and singing praise unto it, we unceasingly hymn Thy great mercy.*
 
 *Troparion:*
@@ -298,7 +298,7 @@ As Thy Ewe-lamb stood beside the Cross, O Jesus, beholding her Shepherd and Mast
 *Troparion:*
 As Thou didst save Manasseh when he repented, O God,[^757] save me also who repent bitterly with tears, and turn not away Thy servant; for I have turned aside my soul, like that Israel of old, living all my days in fornication.
 
-*Heirmos:*
+*Irmos:*
 *Blessed be the Lord God of Israel, Who has raised up a horn of salvation for us in the house of David His servant; wherein the Dayspring from on high has visited us, and has guided us into the way of peace.*
 
 *Photagogicon of the Tone.*

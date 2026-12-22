@@ -1,18 +1,18 @@
 [^117]: Paschal Katavasia of the Fifth Ode (Tone 1).
-[^118]: Ode 6 Heirmos of the First Canon of Saint George, composed by Theophanes (Tone 2).
-[^119]: Ode 6 Heirmos of the Second Canon of Saint George, composed by Cosmas (Tone 4).
+[^118]: Ode 6 Irmos of the First Canon of Saint George, composed by Theophanes (Tone 2).
+[^119]: Ode 6 Irmos of the Second Canon of Saint George, composed by Cosmas (Tone 4).
 [^120]: Paschal Katavasia of the Sixth Ode (Tone 1).
 [^121]: Kontakion of Saint George, composed by Romanos the Melodist, Tone 4.
 [^122]: Ikos of Saint George.
-[^123]: Ode 7 Heirmos of the First Canon of Saint George, Tone 2.
+[^123]: Ode 7 Irmos of the First Canon of Saint George, Tone 2.
 [^124]: The printed Slavonic text has the defective contraction 'мꙋ́нкъ' for 'мꙋ́ченикъ' ('martyr').
-[^125]: Ode 7 Heirmos of the Second Canon of Saint George, Tone 4.
+[^125]: Ode 7 Irmos of the Second Canon of Saint George, Tone 4.
 [^126]: Paschal Katavasia of the Seventh Ode (Tone 1).
-[^127]: Ode 8 Heirmos of the First Canon of Saint George, Tone 2.
-[^128]: Ode 8 Heirmos of the Second Canon of Saint George, Tone 4.
+[^127]: Ode 8 Irmos of the First Canon of Saint George, Tone 2.
+[^128]: Ode 8 Irmos of the Second Canon of Saint George, Tone 4.
 [^129]: Paschal Katavasia of the Eighth Ode (Tone 1).
-[^130]: Ode 9 Heirmos of the First Canon of Saint George, composed by Theophanes (Tone 2).
-[^131]: Ode 9 Heirmos of the Second Canon of Saint George, composed by Cosmas (Tone 4).
+[^130]: Ode 9 Irmos of the First Canon of Saint George, composed by Theophanes (Tone 2).
+[^131]: Ode 9 Irmos of the Second Canon of Saint George, composed by Cosmas (Tone 4).
 [^132]: Paschal Katavasia of the Ninth Ode (Tone 1).
 [^133]: Exapostilarion (Photogogicon) of Saint George, Tone 2.
 [^134]: Stichera at the Praises, Tone 2.

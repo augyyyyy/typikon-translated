@@ -12,10 +12,10 @@
 
 *It is fitting that the Ecclesiarch know: so that the dismissal of the Liturgy shall be at the 2nd hour of the night.*[^610] *And after the dismissal, we do not go out from the church, but each sits in his own place; and the cellarer distributes the blessed bread, and drink, a cup of wine.*[^611] *Then the Acts of the Holy Apostles are read.*[^612]
 
-*After the reading, the priest having given the blessing, we say the Trisagion; "Lord, have mercy" (12 times); "O come, let us worship..." (thrice); Psalm 50; then the Canon of Holy and Great Saturday, Tone 6: the heirmoi twice, and the troparia on 4...*
+*After the reading, the priest having given the blessing, we say the Trisagion; "Lord, have mercy" (12 times); "O come, let us worship..." (thrice); Psalm 50; then the Canon of Holy and Great Saturday, Tone 6: the irmoi twice, and the troparia on 4...*
 
 === LEAF p473 ===
-*...and again the heirmos once together. After Ode 3, Sessional hymn, and a reading; after Ode 6, Kontakion, Tone 2, and the Ikos of Saturday, and a reading. After the Canon, Trisagion; Troparion: "When Thou didst descend unto death, O Life Immortal..."; Little Litany, and Dismissal. And a reading.*
+*...and again the irmos once together. After Ode 3, Sessional hymn, and a reading; after Ode 6, Kontakion, Tone 2, and the Ikos of Saturday, and a reading. After the Canon, Trisagion; Troparion: "When Thou didst descend unto death, O Life Immortal..."; Little Litany, and Dismissal. And a reading.*
 
 *After the reading, the Ecclesiarch gives tapers unto the brethren.*[^613] *The candilaptis sounds the great semantron and the iron semantron.*[^614] *And we all go out into the narthex, except the candilaptis, for he lights all the candles and chandeliers, and prepares a vessel with fire, and sets it in the midst of the church, and places much incense near the Holy Doors; and he also suspends fire with incense in the sanctuary; and the church is censed.*[^615]
 
@@ -34,7 +34,7 @@
 
 *and the doors are opened, and the priest enters, with lampads preceding, and the Igumen entering, and the brethren singing: "and upon those in the tombs bestowing life."*[^617] *And having entered into the sanctuary, the priest says the Great Litany. And after the Exclamation, we begin: "This is the day of the Resurrection, let us be radiant, O people!..."*
 
-*And the priest at the beginning of the Canon censes. And there are sung the heirmoi on 4, and the troparia on 6, so that on whichever side the beginning shall be, the leader of that side begins, and then the choir of the right side...*
+*And the priest at the beginning of the Canon censes. And there are sung the irmoi on 4, and the troparia on 6, so that on whichever side the beginning shall be, the leader of that side begins, and then the choir of the right side...*
 
 === LEAF p475 ===
 *...at the 3rd ode again both sides balance out according to their order. And after each ode there is a Little Litany on that holy feast.*

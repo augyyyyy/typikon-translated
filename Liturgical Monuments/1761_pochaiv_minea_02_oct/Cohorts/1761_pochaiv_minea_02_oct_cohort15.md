@@ -11,7 +11,7 @@ Being openly divinized through all-form incline toward God, O holy ones, ye easi
 *Theotokion:*
 Thou hast openly undone the curse of Eve, our foremother, O pure one, having given birth unto the Firstfruit of blessing, O all-spotless Maiden unwedded, Whom the heavenly ranks bless: the praised God of our fathers, Who is supremely glorious.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 In the furnace the Israelite Children, as in a crucible, shone more brightly than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; sing and supremely exalt Him unto all ages![^496]
 
 *Troparia:*
@@ -24,7 +24,7 @@ The streams of thy suffering blood utterly drowned the torrents of godlessness, 
 *Theotokion:*
 The sacred choir of divine prophets proclaims thee to have become the Mother of God, O all-spotless one, unto Whom all of us cry: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The unconsumed burning bush showed forth an image of thy pure childbirth; and now we pray thee to quench the furnace of temptations that rages against us, that...[^497]
 
 === LEAF p142 === (Fol. 70)
@@ -77,7 +77,7 @@ Thy martyrs, O Lord, in their sufferings received imperishable crowns from Thee,
 === LEAF p144 === (Fol. 71)
 *Faithfully do I hymn the crown-bearing martyrs. Joseph's. Tone 4.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 I will open my mouth, and it shall be filled with the Spirit, and I will utter a word unto the Queen Mother; and I will appear radiantly keeping festival, and rejoicing I will sing her wonders.[^502]
 
 *Troparia:*
@@ -90,7 +90,7 @@ Clothed with Christ as with a breastplate, O blessed ones, in the body ye struck
 *Theotokion:*
 Let us sing of the all-spotless Maiden, who alone contained the pre-eternal Lord within her womb: for she became wider than the heavens, having given flesh unto God through goodness.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Theotokos, living and ungrudging fountain: strengthen those who spiritually assemble together in choir, who sing thy praises; and in thy divine glory vouchsafe them crowns of glory![^503]
 
 *Troparia:*
@@ -115,7 +115,7 @@ As a Virgin and sole among women, who barest God in the flesh without seed, all 
 *Stavrotheotokion:*
 The Ewe-lamb, beholding the Lamb, the Shepherd and Deliverer, upon the Cross, cried out weeping, and bitterly lamenting exclaimed: The world indeed rejoices, receiving deliverance; but my womb burns within me as I behold Thy crucifixion, which Thou endurest for the tender mercy of Thy lovingkindness, O longsuffering Lord! O abyss of mercy and inexhaustible fountain: take pity, and grant forgiveness of sins unto those who sing in faith of Thy divine passions!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Sitting in glory upon the throne of the Godhead upon a light cloud, Jesus the supremely divine came by an incorrupt hand, and saved those who cry aloud: Glory to Thy power, O Christ![^505]
 
 *Troparia:*
@@ -130,7 +130,7 @@ As noble soldiers, as unconquerable martyrs, as armor-bearers of Christ, and as 
 *Theotokion:*
 Without leaving the Father's bosom, O all-pure Theotokos, the Supremely Divine One sits within thy most pure womb, through goodness preparing a divine seat and an ever-abiding glory for all.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 All things were amazed at thy divine glory; for thou, O Virgin unwedded...[^506]
 
 === LEAF p146 === (Fol. 72)
@@ -148,7 +148,7 @@ Let Nazarius be sung, let Celsus be magnified, together with Protasius let noble
 *Theotokion:*
 The sword that of old guarded Eden, O pure one, turns its back before the faithful who are sealed with the honorable blood that flowed of old from the side, pierced by the spear, of Him Who shone forth from thee.[^507]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Celebrating this divine and all-honorable festival of the Mother of God, O ye God-wise: come, let us clap our hands, and glorify God Who was born of her![^508]
 
 *Troparia:*
@@ -171,7 +171,7 @@ Bright luminaries have ye appeared, O divine martyrs, illuminating creation with
 *Ikos:*
 As radiant and divine luminaries, standing ever before the great Light, O God-blessed martyrs, and always enlightened and divinized by the radiances of the never-setting Godhead emitted thence: spiritually enlighten those who celebrate your memory in faith, and deliver them from darkening, and passions, and perils, and malice, praying unceasingly for all of us!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The God-wise ones worshiped not the creature rather than the Creator, but manfully trampling underfoot the threat of fire, they rejoiced, singing: Blessed art Thou, O supremely praised Lord and God of our fathers![^510]
 
 *Troparia:*
@@ -184,7 +184,7 @@ Zealously passing through cities, O blessed ones, ye cleansed them, confessing C
 *Theotokion:*
 Having found thy womb to be a light-bearing palace, God made His abode therein, making sons of light of those who cry aloud, O all-spotless one: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Childbirth of the Theotokos saved the pious Children in the furnace: then prefigured, but now in reality, it rouses the whole universe to sing unto Thee: Ye works, sing unto the Lord, and supremely exalt Him unto all ages![^511]
 
 *Troparia:*
@@ -201,7 +201,7 @@ Having the valiant passion-bearers—Nazarius, Celsus, Protasius, and again Gerv
 *Theotokion:*
 Having united Himself unto thee in the flesh according to essence, He Who bestows being upon all: renew me wholly, who am wholly grown old through transgressions, O all-pure one! Therefore do we sing of thee as Virgin, and supremely exalt Him unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Eve indeed through the disease of disobedience brought in the curse; but thou, O Virgin Theotokos, through the sprout of childbirth didst blossom forth blessing unto the world; therefore do all of us magnify thee![^513]
 
 *Troparia:*

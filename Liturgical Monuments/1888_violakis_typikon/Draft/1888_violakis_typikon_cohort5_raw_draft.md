@@ -75,7 +75,7 @@ Note: The pages of the first column are those of the Typikon of G. Violakis [188
 | — Concerning Psalm 140 *Lord, I have cried*[^46] | 7 | 45 |
 | — Concerning the First Stichera of Vespers | 8 | 45 |
 | — Concerning the First Doxastikon of Vespers | 9 | 47 |
-| — Concerning the Prokimenon of Vespers | 9 | 49 |
+| — Concerning the Prokeimenon of Vespers | 9 | 49 |
 | — Concerning the Readings in Vespers | 10 | 49 |
 | — Concerning the Artoklasia [Blessing of the Loaves][^47] | 10 | 51 |
 | — Concerning the Aposticha of Vespers | 11 | 51 |
@@ -149,7 +149,7 @@ Note: The pages of the first column are those of the Typikon of G. Violakis [188
 
 | Service / Rubrical Section | Violakis Page | Work Page |
 | :--- | :---: | :---: |
-| — Concerning the Resurrectional Evlogitaria, the Hypakoe, the Anavathmoi, and the Prokimenon[^48] | 20 | 69 |
+| — Concerning the Resurrectional Evlogitaria, the Hypakoe, the Anavathmoi, and the Prokeimenon[^48] | 20 | 69 |
 | — Concerning the Canons[^49] | 20 | 69 |
 | — Concerning the Verses Chanted Before the Troparia of the Canons | 21 | 71 |
 | — Concerning the Sessional Hymn (*Kathisma*) of the Third Ode | 22 | 73 |

@@ -7,7 +7,7 @@ Having bound thy soul with the love of Christ, and wisely hated all earthly thin
 *Glory... Both now... Theotokion:*
 As the all-immaculate bride of the Creator, as the unwedded Mother of the Deliverer, as the receptacle of the Comforter, O all-hymned one: hasten to deliver me, who am a foul habitation of lawlessness and have knowingly become a plaything of demons, from their villainy, and make me a radiant dwelling of virtues, O light-bearing and incorrupt one; drive away the cloud of passions, and through thy prayers make me worthy of the supreme communion and of the unsetting light.[^1881]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard, O Lord, of Thy glorious dispensation, and I glorified Thine incomprehensible power, O Lover of mankind.[^1882]
 
 *Troparion:*
@@ -16,7 +16,7 @@ Lo, the divine mountain of the house of the Lord is exalted, the Mother of God, 
 *Troparion:*
 Apart from the laws of nature, O Virgin, having alone given birth unto the Benefactor of creation, thou wast deemed worthy of a divine calling.[^1884]
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who didst not leave the bosom of the Father and yet didst visit our poverty. Therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind.[^1885]
 
 *Troparion:*
@@ -37,7 +37,7 @@ Pray unto God Who was incarnate of thee, Who immutably remained what He was, nat
 *Katavasia:*
 Thy virtue hath covered the heavens, O Christ, for having come forth from the ark of Thy sanctification, Thine incorrupt Mother, Thou didst appear in the temple of Thy glory as an infant carried in arms, and all things were filled with Thy praise.[^1890]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 The coal revealed unto Isaiah, the Sun, hath shone forth from the virginal womb, granting the illumination of divine knowledge unto those that wandered in darkness.[^1891]
 
 *Troparion:*
@@ -46,7 +46,7 @@ Ye clouds of rejoicing, drop down sweetness! For a child hath been given unto th
 *Troparion:*
 Light hath shone forth upon my life and flesh, and destroyed the decay of sin: the Most High, Who in the end became incarnate of the Virgin without seed.[^1893]
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Why hast Thou cast me away from Thy presence, O unsetting Light, and an alien darkness hath enveloped me, the wretched one? But turn me back, and direct my ways unto the light of Thy commandments, I pray Thee.[^1894]
 
 *Troparion:*
@@ -62,7 +62,7 @@ Having thee as a rampart, and preserved by thy protection, boasting in thy divin
 When Isaiah beheld in a figure God exalted upon a throne, upborne by angels of glory, he cried: O wretched me! For I have foreseen God becoming incarnate, the unsetting Light, and ruling over peace.[^1898]
 
 === LEAF p283 ===
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Having heard the voice of suppliant words from an afflicted soul, O Master, deliver me from grievous things; for Thou alone art the Cause of our salvation.[^1899]
 
 *Troparion:*
@@ -71,7 +71,7 @@ Human nature, being in bondage to sin, O pure Lady, hath attained freedom throug
 *Troparion:*
 We all cry aloud unto thee, the true Mother of God: Deliver thy servants who have angered [Him]; for thou alone hast boldness toward thy Son.[^1901]
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 The abyss of sins and the storm of transgressions confound me, and drag me into the deep of violent despair; but stretch forth Thy mighty hand unto me, as unto Peter, O Pilot, and save me.[^1902]
 
 *Troparion:*
@@ -92,7 +92,7 @@ Having cast aside the turmoil of this life, thou didst finish thy life in silenc
 *Ikos:*
 Having heard the voice of Christ, thou didst walk after His commandments, having become stripped of worldly life; and thou didst cast away all anxieties of possessions, properties, and thy servants, and the love of thy sister, O God-bearing Anthony; and conversing most purely with God alone in the deserts, thou didst receive the grace of understanding: send this down unto me who praise thee in hymns, O Anthony, father of fathers.[^1908]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The most wise youths of old showed themselves as children, for from a God-received soul they sang, theologizing with their lips: O God of our fathers and our God,
 
 
@@ -108,7 +108,7 @@ Manifesting signs of the ineffable intertwining with thee, He wrestled with Jaco
 *Troparion:*
 Abominable is he who proclaims Thee not as the Virgin's only Son, One of the all-hymned Trinity, crying with undoubted mind and tongue: O supremely divine and supremely glorious God of our fathers![^1912]
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 The fire was ashamed before the condescension of God in Babylon of old; therefore the youths in the furnace, dancing with joyful step as in a flower garden, sang: Blessed art Thou, O God of our fathers![^1913]
 
 *Troparion:*
@@ -123,7 +123,7 @@ Let us praise the all-pure and all-holy Mary, for through her the grace of gifts
 *Katavasia:*
 Thee Who didst bedew the theologizing youths in the fire, and Who didst make Thine abode in the incorrupt Virgin, God the Word, we hymn, singing devoutly: Blessed is the God of our fathers![^1917]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Having despised the golden image, the thrice-blessed youths, beholding the immutable and living image of God, sang in the midst of the fire: Let all consecrated creation sing to the Lord, and exalt Him above all unto all ages![^1918]
 
 *Troparion:*
@@ -133,7 +133,7 @@ Through thee He was seen upon earth and lived among men, He Who is incomparable 
 Proclaiming thee truly pure, we glorify thee, O maiden; for thou didst bear One of the Trinity incarnate, unto Whom with the Father and the Spirit we all sing: Let all creation sing to the Lord, and exalt Him above all unto all ages![^1920]
 
 === LEAF p285 ===
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Sevenfold the Chaldean tyrant madly kindled the furnace for the godly, but beholding them saved by a greater power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, sing; ye people, exalt Him above all unto all ages![^1921]
 
 *Troparion:*
@@ -151,7 +151,7 @@ O all-pure Mother of God, cleanse the wounds and sinful sores of my soul, washin
 *Katavasia:*
 Joined together in the unendurable fire, the youths standing for piety, unharmed by the flame, sang a divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages![^1926]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thou art all desire, Thou art all sweetness, O Word of God, Son of the Virgin, Lord God of gods, Holy of holies; therefore with her that bare Thee, we all magnify Thee.[^1927]
 
 *Troparion:*
@@ -160,7 +160,7 @@ A rod of strength was given unto corruptible nature, the Word of God in thy womb
 *Troparion:*
 Whom Thou didst choose, O Master, receive Thy Mother praying with maternal care for us, and all things shall be filled with Thy goodness, that we all may magnify Thee as our Benefactor.[^1929]
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Heaven was dismayed at this, and the ends of the earth were astonished, that God appeared unto men
 
 === LEAF p286 ===
@@ -274,7 +274,7 @@ Having shone forth by the works of Orthodoxy, and quenched all false glory, ye b
 
 *At Matins: One Canon of the Octoechos, and two of the Saints.*
 *One Canon of Saint Athanasius, its acrostic being: "Unto Athanasius praise of Orthodoxy is made." Composition of Theophanes.*
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 The wonderworking rod of Moses, striking the sea in cruciform manner and dividing it of old, drowned Pharaoh, the driver of chariots, but saved Israel, the fugitive wayfarer, as he sang a hymn unto God.[^1958]
 
 *Troparion:*
@@ -296,7 +296,7 @@ Thou didst put to death the surge of carnal passions in youth, having acquired i
 Glorious things were spoken of thee from generation to generation, who didst contain God the Word in thy womb, yet remained pure, O Mother of God Mary; therefore we all honor thee, our protection after God.[^1963]
 
 *Another Canon of Saint Cyril, its acrostic being: "Cyril is the flute of divine visions." Composition of John. Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having traversed the deep of the Red Sea with dryshod steps, ancient Israel of old conquered the power of Amalek in the wilderness by the cruciform hands of Moses.[^1964]
 
 *Troparion:*

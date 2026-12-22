@@ -90,7 +90,7 @@
 
 [^44]: The Synaxarion for Palm Sunday (*Вхо́дъ Гдⷭ҇ень въ І҆ерꙋсали́мъ* / *Ἡ Κυριακὴ τῶν Βαΐων*) by Nikephoros Kallistos Xanthopoulos (ca. 1256–1335). It expounds the historical circumstances of the Lord's royal entry into Jerusalem six days before the Passover, the typology of the palms (*ва́їа*) as emblems of victory over death, and the foal of an ass as the prefiguration of the Gentile nations called from idolatrous irrationality into the Church of God.
 
-[^45]: At Ode 9 of the Matins Canon on Palm Sunday, the biblical canticle of the Theotokos (*Magnificat* / *Честнѣ́йшꙋю*) is omitted in accordance with the rubrics for Master Feasts of the Lord (*Владычніи праздники*), proceeding immediately to the festal heirmos.
+[^45]: At Ode 9 of the Matins Canon on Palm Sunday, the biblical canticle of the Theotokos (*Magnificat* / *Честнѣ́йшꙋю*) is omitted in accordance with the rubrics for Master Feasts of the Lord (*Владычніи праздники*), proceeding immediately to the festal irmos.
 
 [^46]: The Festive Antiphons of Palm Sunday at the Divine Liturgy are taken from Psalms 114, 115, and 117 (LXX). Each antiphon features its own proper festal refrain celebrating Christ's entry upon the foal.
 
@@ -198,7 +198,7 @@
 
 [^98]: Patristic tradition concerning the Upper Room (*го́рница по́стлана*): Xanthopoulos distinguishes the two suburban Bethany banquets from the Last Supper, noting that the furnished upper room inside Jerusalem on Mount Zion served not only for the Mystical Supper, but also as the refuge of the Apostles after the Crucifixion, the site of the post-Resurrection appearances, the touching of Saint Thomas, and the Descent of the Holy Spirit at Pentecost.
 
-[^99]: The Praises (Lauds) of Holy and Great Wednesday Matins: Four idiomel stichera in Tone 1, vividly contrasting the weeping harlot untying her hair and washing the Savior's feet with Judas Iscariot plotting betrayal and calculating thirty pieces of silver.
+[^99]: The Praises (Praises) of Holy and Great Wednesday Matins: Four idiomel stichera in Tone 1, vividly contrasting the weeping harlot untying her hair and washing the Savior's feet with Judas Iscariot plotting betrayal and calculating thirty pieces of silver.
 
 [^100]: The Aposticha of Holy and Great Wednesday Matins: Solemn idiomel stichera in Tone 6, meditating on Christ's boundless condescension in dining at the house of the Pharisee and accepting the sinful woman's tears, while Judas extends his hands to receive the price of blood.
 
@@ -250,19 +250,19 @@
 
 [^124]: The Canon of Holy and Great Thursday, composed by Saint Cosmas the Melodist, Bishop of Maiuma (ca. 675–752), set in Tone 6. The 1907 Lviv edition preserves the original Greek iambic acrostic: *Τῇ μακρᾷ πέμπτῃ μακρὸν ὕμνον ᾄδω* (*Тѝ макра̀ пе́мити макро́нъ Ѵ҆́мнонъ ᾄδᾄδω*, literally: "On Great Thursday I sing a long hymn"), rendered into Church Slavonic as *"Въ великїй Четвертокъ долгую пѣснь пою."*
 
-[^125]: The Canon of Holy and Great Thursday, composed by Saint Cosmas the Melodist, Bishop of Maiuma (ca. 675–752), set in Tone 6. The 1907 Lviv edition features an acrostic whose Greek original (*Τῇ μακρᾷ πέμπτῃ μακρὸν ὕμνον ᾄδω*, "On Great Thursday I sing a long hymn") is marked in the margin letter by letter. The Heirmos of Ode 1 draws a classical typological parallel between the miraculous dividing of the Red Sea by Moses' rod (Exodus 14) and Christ's voluntary Passion, through which believers pass unharmed while death and corruption are overwhelmed.
+[^125]: The Canon of Holy and Great Thursday, composed by Saint Cosmas the Melodist, Bishop of Maiuma (ca. 675–752), set in Tone 6. The 1907 Lviv edition features an acrostic whose Greek original (*Τῇ μακρᾷ πέμπτῃ μακρὸν ὕμνον ᾄδω*, "On Great Thursday I sing a long hymn") is marked in the margin letter by letter. The Irmos of Ode 1 draws a classical typological parallel between the miraculous dividing of the Red Sea by Moses' rod (Exodus 14) and Christ's voluntary Passion, through which believers pass unharmed while death and corruption are overwhelmed.
 
 [^126]: An explicit allusion to Proverbs 9:1: *"Wisdom hath builded Her house, She hath hewn out Her seven pillars; She hath killed Her beasts; She hath mingled Her wine; She hath also furnished Her table."* The Church Fathers universally interpret Holy Wisdom (*Премудрость Божия* / *Ἁγία Σοφία*) as the pre-eternal Word of God, Who took flesh in the womb of the Virgin Mary and prepared the Eucharistic banquet of the Mystical Supper.
 
-[^127]: The Heirmos of Ode 3 meditates on the Kenosis (self-emptying) of God the Word (Philippians 2:7), Who, being rich and impassible, impoverished Himself to unite fallen humanity to the divine nature, offering Himself as the true Paschal Lamb before His historical immolation on the Cross.
+[^127]: The Irmos of Ode 3 meditates on the Kenosis (self-emptying) of God the Word (Philippians 2:7), Who, being rich and impassible, impoverished Himself to unite fallen humanity to the divine nature, offering Himself as the true Paschal Lamb before His historical immolation on the Cross.
 
-[^128]: The Heirmos of Ode 4 takes its thematic imagery from the prophetic prayer of Habakkuk (Habakkuk 3:2 LXX), perceiving the divine economy of salvation as the manifestation of the Father's steadfast, unshakeable love in delivering His Only-begotten Son as the propitiation for the sins of the cosmos.
+[^128]: The Irmos of Ode 4 takes its thematic imagery from the prophetic prayer of Habakkuk (Habakkuk 3:2 LXX), perceiving the divine economy of salvation as the manifestation of the Father's steadfast, unshakeable love in delivering His Only-begotten Son as the propitiation for the sins of the cosmos.
 
 [^129]: A poetic meditation upon Christ's eschatological saying recorded in the Synoptic Gospels (Matthew 26:29; Mark 14:25; Luke 22:18): *"I will not drink henceforth of this fruit of the vine, until that day when I drink it new with you in My Father's Kingdom."* The troparion interprets this "new drink" as the eternal communion of the saints in the Kingdom of God, based upon the Patristic doctrine of theosis (deification): *"for as God I shall be with you who are gods"* (alluding to Psalm 81:6 LXX and John 10:34–35).
 
-[^130]: The Heirmos of Ode 5 celebrates the Sacred Washing of the Feet (the Mandatum, John 13:4–15), linking the cleansing of the Apostles' feet with the prophecy of Isaiah 52:7 LXX: *"How beautiful upon the mountains are the feet of him that brings good tidings, that publishes peace."*
+[^130]: The Irmos of Ode 5 celebrates the Sacred Washing of the Feet (the Mandatum, John 13:4–15), linking the cleansing of the Apostles' feet with the prophecy of Isaiah 52:7 LXX: *"How beautiful upon the mountains are the feet of him that brings good tidings, that publishes peace."*
 
-[^131]: The Heirmos of Ode 6 takes its imagery from Jonah's prayer from the belly of the sea monster (Jonah 2:2–7 LXX), the canonical type of Christ's descent into Hades and third-day Resurrection.
+[^131]: The Irmos of Ode 6 takes its imagery from Jonah's prayer from the belly of the sea monster (Jonah 2:2–7 LXX), the canonical type of Christ's descent into Hades and third-day Resurrection.
 
 [^132]: The Kontakion of Holy and Great Thursday, composed by Saint Romanos the Melodist (fl. early 6th century), set in Tone 2, Podoben: *"Seeking the highest"* (*Вы́шнихъ и҆щя̀* / *Τὰ ἄνω ζητῶν*). It contrasts Judas receiving the Eucharistic Bread with his hands while covertly extending those same hands to receive the blood-money of the thirty pieces of silver.
 
@@ -282,11 +282,11 @@
 
 [^140]: The Synaxarion addresses the complex harmonization between the Synoptic chronology (which describes the Last Supper as the Passover meal) and the Johannine chronology (John 18:28, indicating that the Jewish authorities postponed eating the Passover until Friday evening to complete Christ's trial and execution). Chrysostom argues that the Jewish leaders deliberately deferred their Passover meal in violation of the Law to carry out their murderous plot against Christ.
 
-[^141]: The Heirmos of Ode 7 invokes the biblical narrative of the Three Holy Children (Ananias, Azarias, and Misael) in the Babylonian furnace (Daniel 3), whose dew-moistened deliverance prefigures the divine protection of the Church in the midst of worldly persecution.
+[^141]: The Irmos of Ode 7 invokes the biblical narrative of the Three Holy Children (Ananias, Azarias, and Misael) in the Babylonian furnace (Daniel 3), whose dew-moistened deliverance prefigures the divine protection of the Church in the midst of worldly persecution.
 
-[^142]: The Heirmos of Ode 8 draws upon the biblical canticle of the Three Children (*Song of the Three Holy Children*, Daniel 3:57–88 LXX), whose steadfast refusal to bow to Nebuchadnezzar's golden image prefigures the Apostles' faithful communion with Christ on Mount Sion.
+[^142]: The Irmos of Ode 8 draws upon the biblical canticle of the Three Children (*Song of the Three Holy Children*, Daniel 3:57–88 LXX), whose steadfast refusal to bow to Nebuchadnezzar's golden image prefigures the Apostles' faithful communion with Christ on Mount Sion.
 
-[^143]: The Heirmos of Ode 9 (*Стра́нствїя Влады́чня* / *Ξενίας δεσποτικῆς*) is one of the most famous and sublime Eucharistic heirmoi in Byzantine hymnography. The Greek term *xenia* denotes both hospitality/welcoming of guests and a festive banquet, celebrating the Upper Room as the celestial chamber where believers participate in the divine life.
+[^143]: The Irmos of Ode 9 (*Стра́нствїя Влады́чня* / *Ξενίας δεσποτικῆς*) is one of the most famous and sublime Eucharistic irmoi in Byzantine hymnography. The Greek term *xenia* denotes both hospitality/welcoming of guests and a festive banquet, celebrating the Upper Room as the celestial chamber where believers participate in the divine life.
 
 [^144]: The second troparion of Ode 9 interprets Proverbs 8:22 (*"The Lord created me as the beginning of His ways..."*), the key proof-text exploited by the Arians, in an orthodox Christological sense: Christ's divine nature was begotten before all ages, whereas His human nature was created in time for the work of our salvation, allowing the incarnate Word to speak in human terms.
 
@@ -294,7 +294,7 @@
 
 [^146]: The famous Exapostilarion of Great Week (*Черто́гъ тво́й ви́ждꙋ* / *Τὸν νυμφῶνά σου βλέπω*), based upon the Parable of the Ten Virgins (Matthew 25:1–13) and the Wedding Feast (Matthew 22:11–14), is chanted for the final time at Matins of Holy and Great Thursday.
 
-[^147]: The first sticheron at the Praises (Lauds), Tone 2, vividly depicts the morning gathering of the Sanhedrin, contrasting the judicial pretensions of the mortal judges with the sovereign dignity of the divine Judge of all creation.
+[^147]: The first sticheron at the Praises (Praises), Tone 2, vividly depicts the morning gathering of the Sanhedrin, contrasting the judicial pretensions of the mortal judges with the sovereign dignity of the divine Judge of all creation.
 
 [^148]: The Doxastikon of the Praises (*Слава, и нынѣ*), Tone 2, directly cites the third Servant Song of Isaiah (Isaiah 50:6 LXX): *"I gave My back to scourges, and My cheeks to blows; and I turned not away My face from the shame of spittings."*
 
@@ -338,7 +338,7 @@
 
 [^168]: The Order of the Washing of Feet (*Чинъ Оумове́нїю но́гъ* / *Νιπτήρ* / *Niptēr*) on Holy and Great Thursday. An ancient ceremony attested as early as the 4th-century pilgrimage of Egeria and codified in the Byzantine imperial and monastic typika, commemorating Christ's self-emptying love in washing the feet of the twelve disciples at the Mystical Supper (John 13:1–17). In the Ruthenian Greek Catholic Church, the rite was celebrated with special episcopal solemnity in cathedral churches (such as St. George's Cathedral and the Dormition Church in Lviv), performed by the Metropolitan or Bishop vested in full episcopal vestments, assisted by twelve archpriests, priests, and deacons representing the Apostles.
 
-[^169]: The Heirmos of Ode 5 of the Holy Thursday Matins Canon by Saint Cosmas the Melodist (*Союзомъ любве свѧзуеми апли* / *Συνδέσμῳ ἀγάπης συνδεόμενοι οἱ Ἀπόστολοι*), Tone 6, chanted as the procession of clergy, led by the Hierarch, moves from the sanctuary to the elevated dais prepared in the center of the nave for the Foot-Washing.
+[^169]: The Irmos of Ode 5 of the Holy Thursday Matins Canon by Saint Cosmas the Melodist (*Союзомъ любве свѧзуеми апли* / *Συνδέσμῳ ἀγάπης συνδεόμενοι οἱ Ἀπόστολοι*), Tone 6, chanted as the procession of clergy, led by the Hierarch, moves from the sanctuary to the elevated dais prepared in the center of the nave for the Foot-Washing.
 
 [^170]: The Troparia and Stichera Idiomela of the Foot-Washing in Tone 1, meditating on the supreme theological paradox of the Kenosis: the transcendent Creator, Who holds the waters in the clouds and bridles the oceans, kneeling upon the pavement to wash the dust from the feet of mortal clay, thereby conferring a spiritual ladder of ascent over the hostile demonic powers.
 
@@ -404,7 +404,7 @@
 
 [^201]: The Eighth Passion Gospel: Luke 23:32–49 (section 114). The leading away of two evildoers to be put to death with Jesus at Calvary; Christ's prayer for His executioners: *"Father, forgive them; for they know not what they do"*; the dividing of His garments; the derision of the rulers and soldiers offering vinegar; the superscription in letters of Greek, Latin, and Hebrew; the dialogue of the two thieves, wherein the repentant thief confesses Christ's innocence and cries: *"Lord, remember me when Thou comest into Thy kingdom"*, receiving the Lord's divine promise: *"Truly I say unto thee, Today shalt thou be with Me in paradise"*; the darkness over all the earth until the ninth hour; the sun darkened and veil rent; Christ's final commendation: *"Father, into Thy hands I commend My spirit"*; and the centurion glorifying God and declaring: *"Certainly this was a righteous man."*
 
-[^202]: The Three-Ode Canon (Triodion / Tripesnets) of Great Friday Matins, composed by St. Cosmas the Melodist (Bishop of Maiuma, c. 675–752). Comprising Odes 5, 8, and 9 in Tone 6, the canon directly reflects Byzantine hymnographic structure for the Holy and Great Friday vigil. The rubric directs the heirmoi to be chanted twice and the troparia twelve times (interpolating the stichological refrains between the troparia), concluding with a joint katavasia by both choirs chanting the heirmos together.
+[^202]: The Three-Ode Canon (Triodion / Tripesnets) of Great Friday Matins, composed by St. Cosmas the Melodist (Bishop of Maiuma, c. 675–752). Comprising Odes 5, 8, and 9 in Tone 6, the canon directly reflects Byzantine hymnographic structure for the Holy and Great Friday vigil. The rubric directs the irmoi to be chanted twice and the troparia twelve times (interpolating the stichological refrains between the troparia), concluding with a joint katavasia by both choirs chanting the irmos together.
 
 [^203]: The acrostic (*краегране́сїе*) of St. Cosmas's Three-Ode Canon: *Проса́вватонъ те* (Greek: Προσάββατόν τε), signifying "And the eve of the Sabbath" (the day before the Sabbath, i.e., Friday). Across Odes 5, 8, and 9, the twelve troparia spell out this exact Greek acrostic in their original Byzantine verses, preserved here faithfully in Church Slavonic translation with the acrostic letters explicitly indicated in the margins: Ode 5 (`П`, `Р`, `О`), Ode 8 (`С`, `А`, `В`, `В`, `А`), and Ode 9 (`Т`, `О`, `Н`, `Т`, `Є`).
 
@@ -422,7 +422,7 @@
 
 [^210]: The Ninth Passion Gospel: John 19:25–37 (section 61). Standing by the Cross: His Mother, Mary the wife of Cleopas, and Mary Magdalene; Christ commending His Mother unto the beloved disciple John: *"Woman, behold thy son!"* and to the disciple: *"Behold thy mother!"*; Christ's cry: *"I thirst"*; the sponge filled with vinegar put upon hyssop and placed to His mouth; Christ's triumph: *"It is finished"*; bowing His head and giving up the ghost; the soldiers breaking the legs of the first and the other thief, but finding Jesus already dead, they broke not His legs, fulfilling Scripture (*"A bone of Him shall not be broken"*, Ex. 12:46, Ps. 33:21); one of the soldiers piercing His side with a lance, and forthwith blood and water coming out; and the testimony of the eyewitness disciple, fulfilling Zechariah 12:10 (*"They shall look on Him Whom they pierced"*).
 
-[^211]: The Doxastikon (Glory) of the Praises (Lauds) in Tone 6 (*Совлеко́ша съ менѐ ри̑зы моѧ̑* / *Ἐξέδυσάν με τὰ ἱμάτιά μου*). A prophetic monologue of the suffering Messiah, drawing directly upon Psalm 2:9 (*"Thou shalt dash them in pieces like a potter's vessel"*) and the gospel accounts of the Roman soldiers stripping Him, placing the scarlet robe upon Him, crowning Him with thorns, and placing the reed in His hand.
+[^211]: The Doxastikon (Glory) of the Praises (Praises) in Tone 6 (*Совлеко́ша съ менѐ ри̑зы моѧ̑* / *Ἐξέδυσάν με τὰ ἱμάτιά μου*). A prophetic monologue of the suffering Messiah, drawing directly upon Psalm 2:9 (*"Thou shalt dash them in pieces like a potter's vessel"*) and the gospel accounts of the Roman soldiers stripping Him, placing the scarlet robe upon Him, crowning Him with thorns, and placing the reed in His hand.
 
 [^212]: The Theotokion / Sticheron (Both now) of the Praises in Tone 6 (*Плещи̑ моѧ̑ да́хъ на ра̑ны* / *Τὸν νῶτόν μου ἔδωκα εἰς μάστιγας*). Drawing directly upon the Third Servant Song of Isaiah (Isaiah 50:6: *"I gave My back to the smiters, and My cheeks to them that plucked off the hair: I hid not My face from shame and spitting"*), this hymn confesses Christ's voluntary endurance of the tribunal of Pilate and the cross for the salvation of the world.
 
@@ -662,9 +662,9 @@
 
 [^330]: The angelic rhetorical question: The radiant Angel sitting within the tomb rebuking the Myrrh-bearing women: "Why mingle ye myrrh with compassionate tears, O disciples?" (Luke 24:5), commanding them to dry their tears and herald the Resurrection to the Apostles.
 
-[^331]: Codicological and liturgical authorship of the Holy Saturday Canon: The rubric on fol. 153 explicitly identifies the composite authorship of the canon: the Heirmoi of Odes 1–5 were composed by Kassia the Nun (Kassiane, ca. 810–865), while the Troparia of Odes 1–5 were written by Mark the Monk, Bishop of Idrus (Hydrus/Otranto in Apulia, 10th c.); the Heirmoi and Troparia of Odes 6–9 were composed by St. Cosmas of Maiuma (ca. 675–752).
+[^331]: Codicological and liturgical authorship of the Holy Saturday Canon: The rubric on fol. 153 explicitly identifies the composite authorship of the canon: the Irmoi of Odes 1–5 were composed by Kassia the Nun (Kassiane, ca. 810–865), while the Troparia of Odes 1–5 were written by Mark the Monk, Bishop of Idrus (Hydrus/Otranto in Apulia, 10th c.); the Irmoi and Troparia of Odes 6–9 were composed by St. Cosmas of Maiuma (ca. 675–752).
 
-[^332]: Epigraphic alphabetic acrostic of the Holy Saturday Canon: In the Greek original and preserved in Cyrillic transliteration in the margins of the 1907 Lviv edition (*Каѝ Си́меронъ дѐ Са́ккатонъ ме́лпѡ ме́га*), the acrostic reads: *Καὶ σήμερον δὲ Σάββατον μέλπω μέγα* ("And today also, I sing the Great Sabbath"). Mark of Idrus fitted his troparia in Odes 1–5 to complete the acrostic begun by Kassia's heirmoi, while Cosmas of Maiuma included both heirmoi and troparia in the acrostic for Odes 6–9.
+[^332]: Epigraphic alphabetic acrostic of the Holy Saturday Canon: In the Greek original and preserved in Cyrillic transliteration in the margins of the 1907 Lviv edition (*Каѝ Си́меронъ дѐ Са́ккатонъ ме́лпѡ ме́га*), the acrostic reads: *Καὶ σήμερον δὲ Σάββατον μέλπω μέγα* ("And today also, I sing the Great Sabbath"). Mark of Idrus fitted his troparia in Odes 1–5 to complete the acrostic begun by Kassia's irmoi, while Cosmas of Maiuma included both irmoi and troparia in the acrostic for Odes 6–9.
 
 [^333]: Patristic Christology of the three-day death: The phrase "By the power of the better part, Thy soul was separated from the flesh" (*Си́лою лꙋ́чшагѡ... ѿ пло́ти дꙋша̀ твоѧ̀ раздѣли́сѧ*) reflects the classic teaching of St. John of Damascus (*Exact Exposition of the Orthodox Faith* III.27): in Christ's death, His human soul was separated from His human body, yet His divine hypostasis remained inseparably united both to His soul in hades and to His body in the tomb.
 
@@ -676,9 +676,9 @@
 
 [^337]: Patristic soteriology refuting the Satanic ransom: The Synaxarion decisively rejects the notion that Christ's Blood was paid as a ransom to the devil (*Но ни Кро́ви же взѧ́тъ вра́гъ на́шъ дїа́волъ... ка́кѡ бо а҆́ще не то́чїю ѿ Бг҃а, но и҆ Бг҃а є҆го̀ разбо́йникъ дїа́волъ ꙗ҆́ти и҆мѧ́ше;*), affirming with St. Gregory the Theologian (*Oration 45.22*) that the sacrifice was offered solely to God the Father for human redemption.
 
-[^338]: Acrostic structure in Cosmas's odes: In Odes 7 and 8, the letters *Т-Ѡ-Н* and *М-Є-Л-П-Ѡ* are printed in the margins to continue the acrostic: *Σάββατον μέλπω* ("I sing the Sabbath"), demonstrating that Cosmas incorporated his Heirmoi into the structural sequence of the acrostic.
+[^338]: Acrostic structure in Cosmas's odes: In Odes 7 and 8, the letters *Т-Ѡ-Н* and *М-Є-Л-П-Ѡ* are printed in the margins to continue the acrostic: *Σάββατον μέλπω* ("I sing the Sabbath"), demonstrating that Cosmas incorporated his Irmoi into the structural sequence of the acrostic.
 
-[^339]: The Heirmos *Lament Me not, O Mother* (*Не рыда́й менѐ, Ма́ти* / *Μὴ ἐποδύρου μου Μῆτερ*): The poetic dialogue between Christ in the tomb and the Virgin Mary, which served as the liturgical and iconographic foundation for the celebrated icon of "Extreme Humility" (*Ἄκρα Ταπείνωσις*) across the Byzantine and Slavic traditions.
+[^339]: The Irmos *Lament Me not, O Mother* (*Не рыда́й менѐ, Ма́ти* / *Μὴ ἐποδύρου μου Μῆτερ*): The poetic dialogue between Christ in the tomb and the Virgin Mary, which served as the liturgical and iconographic foundation for the celebrated icon of "Extreme Humility" (*Ἄκρα Ταπείνωσις*) across the Byzantine and Slavic traditions.
 
 [^340]: Sabbath typology of the Creation and Redemption: The Doxastikon of Praises (*Дне́шнїй де́нь та́йнѡ, вели́кїй Мѡѷсе́й проѡбразова́ше*) directly connects Genesis 2:2-3 with Christ's bodily Sabbath rest in the tomb, inaugurating the eternal Sabbath (*σαββατισμός*, Hebrews 4:9-10) of the New Covenant.
 
@@ -748,9 +748,9 @@
 
 [^373]: The Canon of Holy Saturday Compline by Symeon Metaphrastes (the Logothete): Entitled "On the Bodily Burial of the Lord God and our Savior Jesus Christ, and on the Lamentation of the Most Holy Theotokos" in Tone 6. The rubric notes that this office and canon are absent from the Greek Triodion, which omits Compline on Holy Saturday evening, witnessing to a distinct Slavic liturgical development.
 
-[^374]: The Lamentation of the Theotokos at the Burial of Christ: Sharing its Heirmoi with the Great Saturday Matins Canon ("He Who in ancient times concealed..."), the troparia of this canon present the maternal grief of the Virgin Mary standing before the Cross, pleading with Joseph of Arimathea to approach Pilate and bury the Body of her Son.
+[^374]: The Lamentation of the Theotokos at the Burial of Christ: Sharing its Irmoi with the Great Saturday Matins Canon ("He Who in ancient times concealed..."), the troparia of this canon present the maternal grief of the Virgin Mary standing before the Cross, pleading with Joseph of Arimathea to approach Pilate and bury the Body of her Son.
 
-[^375]: Ode 6 Heirmos of Holy Saturday Compline: "Jonah was caught, but not held fast..." In this heirmos, the Prophet Jonah's three-day deliverance from the belly of the sea monster prefigures Christ's bodily rest in the tomb and His triumph over death. The concluding phrase quotes Jonah 2:9 (LXX: "They that observe vanities and lies have forsaken their own mercy"), addressed here directly to the Roman guard ("custodia") keeping watch over Christ's sepulchre.
+[^375]: Ode 6 Irmos of Holy Saturday Compline: "Jonah was caught, but not held fast..." In this irmos, the Prophet Jonah's three-day deliverance from the belly of the sea monster prefigures Christ's bodily rest in the tomb and His triumph over death. The concluding phrase quotes Jonah 2:9 (LXX: "They that observe vanities and lies have forsaken their own mercy"), addressed here directly to the Roman guard ("custodia") keeping watch over Christ's sepulchre.
 
 [^376]: The Holy Saturday Kontakion and Ikos in Tone 6: "He Who shut the abyss is beheld dead..." Traditionally ascribed to Saint Romanos the Melodist, this hymn contemplates the supreme theological antinomy of the Creator resting bodily in the tomb while hades groans below and the Jews plot to slander His Resurrection. The refrain proclaims Holy Saturday as the "most blessed Sabbath" (prefigured in Genesis 2:2-3), wherein Christ rests from all His works of recreation.
 
@@ -786,13 +786,13 @@
 
 [^392]: The ancient resurrectional hymn *Resurrectionem Christi cernentes* (Воскресе́нїе Хрⷭ҇то́во ви́дѣвше). Unlike throughout the rest of the liturgical year where it is chanted once during Sunday Matins, during the Paschal season it is chanted three times in succession at Matins, at the Paschal Hours, and at the Paschal Typika.
 
-[^393]: Ode 7 Heirmos of the Paschal Canon: "He Who delivered the youths from the furnace..." (Ѻ҆́троки ѿ пе́щи И҆зба́вивый). Based on the Song of the Three Holy Children in the Babylonian furnace (Daniel 3), this hymn contemplates the supreme mystery of the Incarnation: Christ, clothed in our human nature, voluntarily undergoes mortal suffering in order to vest our mortality with the beauty of incorruption.
+[^393]: Ode 7 Irmos of the Paschal Canon: "He Who delivered the youths from the furnace..." (Ѻ҆́троки ѿ пе́щи И҆зба́вивый). Based on the Song of the Three Holy Children in the Babylonian furnace (Daniel 3), this hymn contemplates the supreme mystery of the Incarnation: Christ, clothed in our human nature, voluntarily undergoes mortal suffering in order to vest our mortality with the beauty of incorruption.
 
-[^394]: Ode 8 Heirmos of the Paschal Canon: "This chosen and holy day..." (Се́й нарече́нный и҆ ст҃ы́й де́нь). Echoing Gregory the Theologian's Paschal Oration, this hymn proclaims the Day of the Resurrection as the "one of the Sabbaths" (mia ton sabbaton), the King and Lord of days, the "Feast of feasts and Triumph of triumphs."
+[^394]: Ode 8 Irmos of the Paschal Canon: "This chosen and holy day..." (Се́й нарече́нный и҆ ст҃ы́й де́нь). Echoing Gregory the Theologian's Paschal Oration, this hymn proclaims the Day of the Resurrection as the "one of the Sabbaths" (mia ton sabbaton), the King and Lord of days, the "Feast of feasts and Triumph of triumphs."
 
 [^395]: The Paschal Ode 9 Megalynarion: "The angel cried aloud unto Her that is full of grace..." (А҆́ггелъ вопїѧ́ше Бл҃года́тнѣй). This renowned ninth-ode refrain combines the Archangel Gabriel's greeting to the Mother of God with the joyful announcement of the third-day Resurrection of Her Son, bidding the human race to rejoice in the destruction of death.
 
-[^396]: Ode 9 Heirmos of the Paschal Canon: "Shine, shine, O New Jerusalem..." (Свѣти́сѧ свѣти́сѧ но́вый І҆ерꙋсали́ме). Drawing upon Isaiah 60:1 ("Arise, shine, for thy light is come, and the glory of the Lord is risen upon thee") and Revelation 21:2, this triumphant hymn celebrates the Church as the New Jerusalem and calls upon the Mother of God to exult in the bodily rising of Her Son.
+[^396]: Ode 9 Irmos of the Paschal Canon: "Shine, shine, O New Jerusalem..." (Свѣти́сѧ свѣти́сѧ но́вый І҆ерꙋсали́ме). Drawing upon Isaiah 60:1 ("Arise, shine, for thy light is come, and the glory of the Lord is risen upon thee") and Revelation 21:2, this triumphant hymn celebrates the Church as the New Jerusalem and calls upon the Mother of God to exult in the bodily rising of Her Son.
 
 [^397]: The Paschal Exapostilarion *Carne cum obdormivisses* (Пло́тїю оу҆сну́въ ꙗ҆́кѡ ме́ртвъ), an Automelon (having its own unique melody, traditionally assigned to Tone 3). It employs the poetic scriptural idiom of sleep for Christ's voluntary bodily death in the sepulchre, through which the forefather Adam is raised and mortality abolished.
 
@@ -898,7 +898,7 @@
 
 [^448]: The Polyeleos Megalynarion (Magnification) of Thomas Sunday: "We magnify Thee, O Christ Life-giver, Who for our sake didst descend into hades, and hast raised all with Thyself" (Велича́емъ тѧ̀ Живода́вче Хрⷭ҇тѐ). The eight appointed psalm verses are drawn from Psalm 92:1a, Psalm 106:16, Psalm 106:14, Psalm 77:65, Psalm 67:2 [68:1], Psalm 117:24 [118:24], Psalm 9:33 [10:12], and Psalm 29:13 [30:12].
 
-[^449]: The Canon of Thomas Sunday in Tone 1, composed by Saint John of Damascus ("John the Monk"), chanted with the heirmoi of the Paschal Canon ("The Day of Resurrection! Let us be radiant, O ye peoples...") as Katavasia. Following Ode 3 and the Hypakoe in Tone 6, the rubrics appoint the Patristic reading from Saint Gregory the Theologian: Oration 44, *In novam Dominicam* (PG 36:608-621; incipit: *Ѡ҆бновле́нїемъ чти́тисѧ дрѐвнїй зако́нъ* / "To honor renewals is an ancient law").
+[^449]: The Canon of Thomas Sunday in Tone 1, composed by Saint John of Damascus ("John the Monk"), chanted with the irmoi of the Paschal Canon ("The Day of Resurrection! Let us be radiant, O ye peoples...") as Katavasia. Following Ode 3 and the Hypakoe in Tone 6, the rubrics appoint the Patristic reading from Saint Gregory the Theologian: Oration 44, *In novam Dominicam* (PG 36:608-621; incipit: *Ѡ҆бновле́нїемъ чти́тисѧ дрѐвнїй зако́нъ* / "To honor renewals is an ancient law").
 
 [^450]: The Kontakion and Ikos of Thomas Sunday in Tone 8, composed by Saint Romanos the Melodist. The Ikos employs vivid theological imagery (*Кто̀ сохранѝ ᲂу҆чени́чꙋ дла́нь тогда̀ неѡпали́мꙋ...*): "Who preserved the disciple's hand unburnt at that time, when he approached the fiery Side of the Lord?", likening Thomas's hand to Moses' burning bush (Exodus 3:2) and the Three Holy Youths in the Babylonian furnace (Daniel 3), protected by divine power while touching the incandescent Godhead.
 
@@ -1034,7 +1034,7 @@
 
 [^516]: Printed folio 8 corresponds to physical leaf p13 (`Page_0013.jpg`), where Ode 4 of the Paschal Canon is printed in full.
 
-[^517]: The Heirmos of Ode 4 draws directly upon the prophetic prayer of Habakkuk (Hab. 3:2-3 LXX: "God shall come from Teman, and the Holy One from the thick and shady mountain").
+[^517]: The Irmos of Ode 4 draws directly upon the prophetic prayer of Habakkuk (Hab. 3:2-3 LXX: "God shall come from Teman, and the Holy One from the thick and shady mountain").
 
 [^518]: Printed folio 9 corresponds to physical leaf p14 (`Page_0014.jpg`), where Ode 5 of the Paschal Canon is printed in full.
 
@@ -1694,7 +1694,7 @@
 
 [^846]: Nikephoros Kallistos Xanthopoulos, Historia Ecclesiastica and Synaxarion; the translation of the well-curb and stone of Jacob's well from Samaria to Hagia Sophia in Constantinople under Justinian I is also attested in the 12th-century Russian pilgrimage account of Antony of Novgorod.
 
-[^847]: Daniel 3:19–50; internal cross-reference to the heirmos of Ode 7 of the First Canon of Mid-Pentecost (see fol. 367 / Physical Leaf p373).
+[^847]: Daniel 3:19–50; internal cross-reference to the irmos of Ode 7 of the First Canon of Mid-Pentecost (see fol. 367 / Physical Leaf p373).
 
 [^848]: John 4:7–26.
 
@@ -1710,7 +1710,7 @@
 
 [^854]: John 4:10–14.
 
-[^855]: Daniel 3:57–88; internal cross-reference to the heirmos of Ode 8 of the First Canon of Mid-Pentecost (see fol. 368 / Physical Leaf p374).
+[^855]: Daniel 3:57–88; internal cross-reference to the irmos of Ode 8 of the First Canon of Mid-Pentecost (see fol. 368 / Physical Leaf p374).
 
 [^856]: Isaiah 6:1–3; Matthew 27:39–44.
 
@@ -1728,7 +1728,7 @@
 
 [^863]: Isaiah 6:6–7.
 
-[^864]: Internal cross-reference to the heirmos of Ode 9 of the First Canon of Mid-Pentecost (see fol. 369 / Physical Leaf p375).
+[^864]: Internal cross-reference to the irmos of Ode 9 of the First Canon of Mid-Pentecost (see fol. 369 / Physical Leaf p375).
 
 [^865]: John 7:14–15.
 
@@ -1774,7 +1774,7 @@
 
 [^886]: Acts 11:19–26, 29–30 (Pericope 28) and John 4:5–42 (Pericope 12).
 
-[^887]: Heirmos of Ode 9 of the Paschal Canon; Isaiah 60:1; Revelation 21:2.
+[^887]: Irmos of Ode 9 of the Paschal Canon; Isaiah 60:1; Revelation 21:2.
 
 [^888]: Liturgical rubrics governing the Fifth Week after Pascha, coordinating the offices of the Samaritan Woman and Mid-Pentecost.
 
@@ -1828,7 +1828,7 @@
 
 [^913]: Psalm 18:6 (LXX) / Psalm 19:5 (MT); Mark 16:9.
 
-[^914]: Daniel 3:49-50; Song of the Three Holy Children 26-27; Ode 8 Heirmos of the Three-Ode Canon of Monday of the Samaritan Woman (Tone 4).
+[^914]: Daniel 3:49-50; Song of the Three Holy Children 26-27; Ode 8 Irmos of the Three-Ode Canon of Monday of the Samaritan Woman (Tone 4).
 
 [^915]: Psalm 87:10 (LXX) / 88:9; acrostic letter T (Tau / Τ) of the Greek acrostic *ΤΩ ΘΕΩ* (Ode 8).
 
@@ -1840,7 +1840,7 @@
 
 [^919]: Luke 1:28, 48; acrostic letter O (Omega / Ω) of the Greek acrostic *ΤΩ ΘΕΩ* (Ode 8).
 
-[^920]: Luke 1:42, 48; Genesis 3:16-17; Ode 9 Heirmos of Monday of the Samaritan Woman (Tone 4).
+[^920]: Luke 1:42, 48; Genesis 3:16-17; Ode 9 Irmos of Monday of the Samaritan Woman (Tone 4).
 
 [^921]: Matthew 27:45, 51; Luke 23:44-45; acrostic letter I (Eta / Η) of the Greek acrostic *ΗΜΩΝ* (Ode 9).
 
@@ -1914,7 +1914,7 @@
 
 [^956]: Acrostic of the Three-Ode Canon for Tuesday of the Samaritan Woman: *ΥΜΝΩΔΙΑ ΙΩΣΗΦ* ("The Hymnody of Joseph"), composed by St. Joseph the Hymnographer.
 
-[^957]: Deuteronomy 32:39; Exodus 16:4; 17:6; Ode 2 Heirmos (Tone 4).
+[^957]: Deuteronomy 32:39; Exodus 16:4; 17:6; Ode 2 Irmos (Tone 4).
 
 [^958]: Numbers 21:8-9; John 3:14-15; Genesis 3:15; acrostic letter Y (Upsilon / Υ) of *ΥΜΝΩΔΙΑ*.
 
@@ -1924,7 +1924,7 @@
 
 [^961]: Luke 1:46-47; acrostic letter O (Omega / Ω) of *ΥΜΝΩΔΙΑ*.
 
-[^962]: Daniel 3:57; Isaiah 6:2-3; Ode 8 Heirmos (Tone 4).
+[^962]: Daniel 3:57; Isaiah 6:2-3; Ode 8 Irmos (Tone 4).
 
 [^963]: Colossians 2:14; Galatians 3:13; acrostic letter D (Delta / Δ) of *ΔΙΑ ΙΩΣΗΦ*.
 
@@ -1934,7 +1934,7 @@
 
 [^966]: Psalm 44:2 (LXX) / 45:2; Genesis 1:26-27; acrostic letter I (Iota / Ι) of *ΙΩΣΗΦ*.
 
-[^967]: Luke 1:49-50; Ode 9 Heirmos (Tone 4).
+[^967]: Luke 1:49-50; Ode 9 Irmos (Tone 4).
 
 [^968]: Matthew 27:45, 51; Luke 23:44-45; acrostic letter O (Omega / Ω) of *ΙΩΣΗΦ*.
 
@@ -2034,7 +2034,7 @@
 
 [^1016]: Standard Matins Paschal rubric prescribing the chanting of the hymn "Having beheld the Resurrection of Christ" (*Воскресе́нїе Хрїсто́во ви́дѣвше*) followed by Psalm 50 [LXX 50 / MT 51]. Physical Leaf p421 (printed fol. 415r).
 
-[^1017]: Matins Canon distribution rubric: Canon of the Samaritan Woman chanted with its Heirmoi to 8, and the Canon of the Menaion of the day to 4. Physical Leaf p421 (printed fol. 415r).
+[^1017]: Matins Canon distribution rubric: Canon of the Samaritan Woman chanted with its Irmoi to 8, and the Canon of the Menaion of the day to 4. Physical Leaf p421 (printed fol. 415r).
 
 [^1018]: Matins hymnographic rubric prescribing the Kontakion and Ikos of the Samaritan Woman (from Ode 6) and the Exapostilarion of the Samaritan Woman following Ode 9. Physical Leaf p421 (printed fol. 415r).
 
@@ -2060,7 +2060,7 @@
 
 [^1029]: Matins Three-Ode Canon (Triodion) for Thursday of the Samaritan Woman, attributed to St. Joseph the Hymnographer. Physical Leaf p422 (printed fol. 416v). The rubric identifies the alphabetic acrostic in Greek: *ᾨδὴ Θεῷ πρέπει* ("A song befits God"), transcribed in Slavonic characters as Ѽдѣ̀ Ѳеѡ̀ прѣ́пеі, сі́есть: Пѣ́снь Бг҃ꙋ подоба́етъ.
 
-[^1030]: Thursday Triodion, Tone 4, Ode 4: Heirmos (*Любвѐ ра́ди Ще́дре твоегѡ̀ ѡ҆́браза*). Physical Leaf p422 (printed fol. 416v). Based on Habakkuk 3:2–19, celebrating Christ standing upon the Cross out of love for His image (mankind), whereby the heathen nations melted with awe.
+[^1030]: Thursday Triodion, Tone 4, Ode 4: Irmos (*Любвѐ ра́ди Ще́дре твоегѡ̀ ѡ҆́браза*). Physical Leaf p422 (printed fol. 416v). Based on Habakkuk 3:2–19, celebrating Christ standing upon the Cross out of love for His image (mankind), whereby the heathen nations melted with awe.
 
 [^1031]: Thursday Triodion, Ode 4: first troparion, bearing Greek acrostic initial Ὠ (Ѡ). Physical Leaf p422 (printed fol. 416v). The cosmic trembling of the earth, mountains, and hills upon witnessing the voluntary crucifixion of the Long-suffering Lord.
 
@@ -2070,7 +2070,7 @@
 
 [^1034]: Thursday Triodion, Ode 4: Theotokion (preceded by *Both now*), bearing Greek acrostic initial Θ (Ѳ), completing the word ᾨδὴ Θ-. Physical Leaf p422 (printed fol. 416v). Commemorating the Mother of God rejoicing with the Apostles upon beholding her Son arisen from the tomb.
 
-[^1035]: Thursday Triodion, Tone 4, Ode 8: Heirmos (*Всѧ̑ дѣла̀ Бж҃їѧ, и҆ всѧ̀ тва́рь, бл҃гослови́те Гдⷭ҇а*). Physical Leaf p423 (printed fol. 417r). Derived from the Song of the Three Holy Children (Daniel 3:57–88 [LXX]), summoning all creation to bless the Lord Who brought radiant light and eternal life unto the world from the earth.
+[^1035]: Thursday Triodion, Tone 4, Ode 8: Irmos (*Всѧ̑ дѣла̀ Бж҃їѧ, и҆ всѧ̀ тва́рь, бл҃гослови́те Гдⷭ҇а*). Physical Leaf p423 (printed fol. 417r). Derived from the Song of the Three Holy Children (Daniel 3:57–88 [LXX]), summoning all creation to bless the Lord Who brought radiant light and eternal life unto the world from the earth.
 
 [^1036]: Thursday Triodion, Ode 8: first troparion, bearing Greek acrostic initial ε (Є). Physical Leaf p423 (printed fol. 417r). The confession of the wise thief upon the cross, beholding the divine power and dread dispensation of the Master (Lk 23:42).
 
@@ -2080,7 +2080,7 @@
 
 [^1039]: Thursday Triodion, Ode 8: Theotokion (preceded by *Both now*), bearing Greek acrostic initial ρ (Р), completing -εῷ πρ-. Physical Leaf p423 (printed fol. 417r). Supplication unto the all-pure Virgin for deliverance from Gehenna and eternal condemnation, directing the soul unto the serene haven of life.
 
-[^1040]: Thursday Triodion, Tone 4, Ode 9: Heirmos (*Ка́мень нерꙋкосѣ́чный ѿ несѣко́мыѧ горы̀*). Physical Leaf p423 (printed fol. 417r). Typological interpretation of Daniel 2:34, 45, celebrating the virginal conception of Christ the cornerstone Who unified heavenly and earthly natures.
+[^1040]: Thursday Triodion, Tone 4, Ode 9: Irmos (*Ка́мень нерꙋкосѣ́чный ѿ несѣко́мыѧ горы̀*). Physical Leaf p423 (printed fol. 417r). Typological interpretation of Daniel 2:34, 45, celebrating the virginal conception of Christ the cornerstone Who unified heavenly and earthly natures.
 
 [^1041]: Thursday Triodion, Ode 9: first troparion, bearing Greek acrostic initial έ (Є). Physical Leaf p423 (printed fol. 417r). Christ stretching forth His holy hands upon the Cross to heal the destructive wound caused by Adam's outstretched hand unto the forbidden tree (Gen 3:6).
 
@@ -2128,7 +2128,7 @@
 
 [^1063]: Standard Matins Paschal rubric prescribing the hymn "Having beheld the Resurrection of Christ" (*Воскресе́нїе Хрїсто́во ви́дѣвше*) and Psalm 50 [LXX 50 / MT 51]. Physical Leaf p425 (printed fol. 419r).
 
-[^1064]: Canon distribution rubric for Friday Matins: Canon of the Samaritan Woman with its Heirmos to 8, and the Canon of the Menaion to 4. Physical Leaf p425 (printed fol. 419r).
+[^1064]: Canon distribution rubric for Friday Matins: Canon of the Samaritan Woman with its Irmos to 8, and the Canon of the Menaion to 4. Physical Leaf p425 (printed fol. 419r).
 
 [^1065]: Friday Matins, Stichera at the Praises, Tone 4 (Octoechos), chanted twice. Physical Leaf p426 (printed fol. 420v). Celebrating the Holy Cross as the divine banner given unto them that fear God (Ps 59:6 [LXX 59:6 / MT 60:4]), overthrowing the powers of darkness and restoring man unto ancient blessedness.
 
@@ -2152,7 +2152,7 @@
 
 [^1075]: Matins Three-Ode Canon (Triodion) for Friday of the Samaritan Woman, attributed to St. Joseph the Hymnographer. Physical Leaf p427 (printed fol. 421r). The heading identifies the Greek acrostic *Δόξα τῷ Θεῷ ἀμήν* ("Glory to God, Amen"), rendered in Slavonic transliteration as До́ѯа тѡ̀ Ѳеѡ̀ а҆ми́н, сі́есть: Сла́ва Бг҃ꙋ, а҆ми́нь.
 
-[^1076]: Friday Triodion, Tone 4, Ode 5: Heirmos (*Оу҆жасо́шасѧ всѧ́чєскаѧ ѡ҆ Бж҃ественнѣй сла́вѣ твое́й*). Physical Leaf p427 (printed fol. 421r). Isaiah 26:9, praising the wonder of the Virgin's womb containing the transcendent God and giving birth to the timeless Son.
+[^1076]: Friday Triodion, Tone 4, Ode 5: Irmos (*Оу҆жасо́шасѧ всѧ́чєскаѧ ѡ҆ Бж҃ественнѣй сла́вѣ твое́й*). Physical Leaf p427 (printed fol. 421r). Isaiah 26:9, praising the wonder of the Virgin's womb containing the transcendent God and giving birth to the timeless Son.
 
 [^1077]: Friday Triodion, Ode 5: first troparion, bearing Greek acrostic initial Δ (Д). Physical Leaf p427 (printed fol. 421r). Christ bound and nailed unto the Wood of the Cross to untie humanity from the shackles of sin and fasten souls unto His love.
 
@@ -2162,7 +2162,7 @@
 
 [^1080]: Friday Triodion, Ode 5: Theotokion (preceded by *Both now*), bearing Greek acrostic initial α (А), completing Δόξα (ДОѮА). Physical Leaf p427 (printed fol. 421r). The Mother of God beholding the risen Lord emerging from the tomb radiant as a bridegroom from his bridal chamber.
 
-[^1081]: Friday Triodion, Tone 4, Ode 8: Heirmos (*Ѻ҆́троки бл҃гочести́выѧ въ пещѝ*). Physical Leaf p427 (printed fol. 421r). Typology of the Three Youths in the Babylonian furnace (Dan 3), prefiguring the virginal birth and awakening the universe to praise the Lord.
+[^1081]: Friday Triodion, Tone 4, Ode 8: Irmos (*Ѻ҆́троки бл҃гочести́выѧ въ пещѝ*). Physical Leaf p427 (printed fol. 421r). Typology of the Three Youths in the Babylonian furnace (Dan 3), prefiguring the virginal birth and awakening the universe to praise the Lord.
 
 [^1082]: Friday Triodion, Ode 8: first troparion, bearing Greek acrostic initial τ (Т). Physical Leaf p427 (printed fol. 421r). Christ rebuilding human nature fallen in Adam by stretching out His hands upon the Tree and submitting to the piercing of His side.
 
@@ -2174,7 +2174,7 @@
 
 [^1086]: Friday Triodion, Ode 8: Theotokion (preceded by *Both now*), bearing Greek acrostic initial ῷ (Ѡ), completing τῷ Θεῷ (ТѠ ѲЄѠ). Physical Leaf p428 (printed fol. 422v). The Mother of God rejoicing in the Resurrection of Christ, Who arose leaving the sepulchral seals intact just as He preserved her virginity in childbirth.
 
-[^1087]: Friday Triodion, Tone 4, Ode 9: Heirmos (*Всѧ́къ земноро́дный да взыгра́етсѧ Дх҃омъ просвѣща́емь*). Physical Leaf p428 (printed fol. 422v). Universal festal summons for mortal men and bodiless angelic intellects to join in glorifying the all-holy Mother of God.
+[^1087]: Friday Triodion, Tone 4, Ode 9: Irmos (*Всѧ́къ земноро́дный да взыгра́етсѧ Дх҃омъ просвѣща́емь*). Physical Leaf p428 (printed fol. 422v). Universal festal summons for mortal men and bodiless angelic intellects to join in glorifying the all-holy Mother of God.
 
 [^1088]: Friday Triodion, Ode 9: first troparion, bearing Greek acrostic initial ἀ (А). Physical Leaf p428 (printed fol. 422v). Christ voluntarily ascending the height of the Cross to raise humanity from the pit of destruction, and entering the tomb to awaken the dead.
 
@@ -2252,7 +2252,7 @@
 
 [^1125]: Four-Ode Canon (Tetraodion) of Saturday of the Samaritan Woman, attributed to St. Joseph the Hymnographer. Physical Leaf p432 (printed fol. 426v). The acrostic in Greek verse is ᾌδω μέλος τέταρτον ("I sing the fourth song"), transcribed in Slavonic as ᾌдѡ ме́лос те́тартон, сі́есть: Пою̀ пѣ́нїе четве́ртое.
 
-[^1126]: Saturday Tetraodion, Tone 4, Ode 6: Heirmos (*Пожрꙋ́ ти со гла́сомъ хвале́нїѧ Гдⷭ҇и*), derived from Jonah 2:10 [LXX 2:10], the Church offering the sacrifice of praise cleansed by the blood from Christ's side. Physical Leaf p432 (printed fol. 426v).
+[^1126]: Saturday Tetraodion, Tone 4, Ode 6: Irmos (*Пожрꙋ́ ти со гла́сомъ хвале́нїѧ Гдⷭ҇и*), derived from Jonah 2:10 [LXX 2:10], the Church offering the sacrifice of praise cleansed by the blood from Christ's side. Physical Leaf p432 (printed fol. 426v).
 
 [^1127]: Saturday Tetraodion, Ode 6: first troparion, bearing Greek acrostic initial ᾌ (Slavonic А). Physical Leaf p432 (printed fol. 426v). Christ stretching forth His palms upon the Cross, crucifying the spiritual Amalek and delivering the world from bondage.
 
@@ -2262,7 +2262,7 @@
 
 [^1130]: Saturday Tetraodion, Ode 6: Theotokion (preceded by *Both now*), bearing Greek acrostic initial μ (Slavonic М), completing ᾌδω μ-. Physical Leaf p432 (printed fol. 426v). Consolation unto the Virgin Mother that her Son has arisen from the tomb as God.
 
-[^1131]: Saturday Tetraodion, Tone 4, Ode 7: Heirmos (*Спасы́й во ѻ҆гнѝ А҆враа́мскїѧ твоѧ̑ ѻ҆́троки*), from Daniel 3:26–56 [LXX], praising the God of the fathers Who delivered the three Hebrew children in the Babylonian furnace. Physical Leaf p432 (printed fol. 426v).
+[^1131]: Saturday Tetraodion, Tone 4, Ode 7: Irmos (*Спасы́й во ѻ҆гнѝ А҆враа́мскїѧ твоѧ̑ ѻ҆́троки*), from Daniel 3:26–56 [LXX], praising the God of the fathers Who delivered the three Hebrew children in the Babylonian furnace. Physical Leaf p432 (printed fol. 426v).
 
 [^1132]: Saturday Tetraodion, Ode 7: first troparion, bearing Greek acrostic initial έ (Slavonic Є). Physical Leaf p432 (printed fol. 426v). Christ suspended between two thieves at Golgotha, abolishing the dominion of darkness.
 
@@ -2272,7 +2272,7 @@
 
 [^1135]: Saturday Tetraodion, Ode 7: Theotokion (preceded by *Both now*), bearing Greek acrostic initial ς (Slavonic С), completing -έλος. Physical Leaf p432 (printed fol. 426v). The all-pure Virgin rejoicing to see her Son risen in glory from the tomb.
 
-[^1136]: Saturday Tetraodion, Tone 4, Ode 8: Heirmos (*Рꙋ́цѣ распросте́ръ Данїи́лъ*), from Daniel 6:16–23 and Daniel 3:57–88 [LXX], Daniel shutting the lions' mouths and the youth quenching the fiery furnace. Physical Leaf p432 (printed fol. 426v).
+[^1136]: Saturday Tetraodion, Tone 4, Ode 8: Irmos (*Рꙋ́цѣ распросте́ръ Данїи́лъ*), from Daniel 6:16–23 and Daniel 3:57–88 [LXX], Daniel shutting the lions' mouths and the youth quenching the fiery furnace. Physical Leaf p432 (printed fol. 426v).
 
 [^1137]: Saturday Tetraodion, Ode 8: first troparion, bearing Greek acrostic initial τ (Slavonic Т). Physical Leaf p433 (printed fol. 427r). Christ healing wounded humanity by His own wounds and bestowing immortality through His death.
 
@@ -2282,7 +2282,7 @@
 
 [^1140]: Saturday Tetraodion, Ode 8: Theotokion (preceded by *Both now*), bearing Greek acrostic initial α (Slavonic А), completing τέτα-. Physical Leaf p433 (printed fol. 427r). The incarnation of the Word from the Virgin Mary to reverse Adam's fall in Eden.
 
-[^1141]: Saturday Tetraodion, Tone 4, Ode 9: Heirmos (*Є҆́ѵа ᲂу҆́бѡ недꙋ́гомъ преслꙋша́нїѧ*), contrasting Eve's disobedience bringing the curse with the Virgin's childbearing blossoming blessing upon the world. Physical Leaf p433 (printed fol. 427r).
+[^1141]: Saturday Tetraodion, Tone 4, Ode 9: Irmos (*Є҆́ѵа ᲂу҆́бѡ недꙋ́гомъ преслꙋша́нїѧ*), contrasting Eve's disobedience bringing the curse with the Virgin's childbearing blossoming blessing upon the world. Physical Leaf p433 (printed fol. 427r).
 
 [^1142]: Saturday Tetraodion, Ode 9: first troparion, bearing Greek acrostic initial ρ (Slavonic Р). Physical Leaf p433 (printed fol. 427r). The cosmic portents at Christ's voluntary crucifixion: the rending of the veil and the darkening of the sun (Mt 27:51).
 
@@ -2410,9 +2410,9 @@
 
 [^1204]: Paschal Matins rubric prescribing the chanting of "Having beheld the Resurrection of Christ" thrice, followed by Psalm 50 [LXX 50 / MT 51]. Physical Leaf p440 (printed fol. 434v).
 
-[^1205]: Canon distribution rubric for Matins of the Sunday of the Blind Man: Paschal Canon with Heirmoi and Theotokia to 8, and the Canon of the Blind Man to 6. Physical Leaf p440 (printed fol. 434v).
+[^1205]: Canon distribution rubric for Matins of the Sunday of the Blind Man: Paschal Canon with Irmoi and Theotokia to 8, and the Canon of the Blind Man to 6. Physical Leaf p440 (printed fol. 434v).
 
-[^1206]: Canon of the Blind Man, Tone 5, Ode 1: Heirmos (*Зе́млю, на ню́же не возсїѧ̀*), celebrating Israel's passage through the Red Sea and entering the mountain of God's holiness (Ex 14–15). Physical Leaf p440 (printed fol. 434v).
+[^1206]: Canon of the Blind Man, Tone 5, Ode 1: Irmos (*Зе́млю, на ню́же не возсїѧ̀*), celebrating Israel's passage through the Red Sea and entering the mountain of God's holiness (Ex 14–15). Physical Leaf p440 (printed fol. 434v).
 
 [^1207]: Canon of the Blind Man, Ode 1, first troparion: Christ accepting voluntary crucifixion in the flesh and pouring forth blessing and life upon the world. Physical Leaf p440 (printed fol. 434v).
 
@@ -2428,7 +2428,7 @@
 
 [^1213]: Katavasia of Ode 1: Unto God the Savior, celebrating Israel's passage through the Red Sea and the drowning of Pharaoh (Ex 14-15); Katavasia of the Ascension (Tone 5). Physical Leaf p441 (printed p. 435 / fol. 435r).
 
-[^1214]: Canon of the Blind Man, Tone 5, Ode 3: Heirmos (*Дви́жимое се́рдце моѐ*), entreating the Lord to establish the tossed heart and guide it unto a calm haven. Physical Leaf p441 (printed p. 435 / fol. 435r).
+[^1214]: Canon of the Blind Man, Tone 5, Ode 3: Irmos (*Дви́жимое се́рдце моѐ*), entreating the Lord to establish the tossed heart and guide it unto a calm haven. Physical Leaf p441 (printed p. 435 / fol. 435r).
 
 [^1215]: Canon of the Blind Man, Ode 3, first troparion: Christ establishing wavering hearts by His precious Crucifixion in the flesh which shook all the earth. Physical Leaf p441 (printed p. 435 / fol. 435r).
 
@@ -2452,7 +2452,7 @@
 
 [^1225]: Rubric for the appointed patristic reading following the Sessional Hymn. Physical Leaf p441 (printed p. 435 / fol. 435r).
 
-[^1226]: Canon of the Blind Man, Tone 5, Ode 4: Heirmos (*Оу҆слы́шахъ Гд᷂ⷭи слꙋ́хъ тво́й*), Habakkuk 3:2, hearing the Lord's report and praising His dispensation. Physical Leaf p441 (printed p. 435 / fol. 435r).
+[^1226]: Canon of the Blind Man, Tone 5, Ode 4: Irmos (*Оу҆слы́шахъ Гд᷂ⷭи слꙋ́хъ тво́й*), Habakkuk 3:2, hearing the Lord's report and praising His dispensation. Physical Leaf p441 (printed p. 435 / fol. 435r).
 
 [^1227]: Canon of the Blind Man, Ode 4, first troparion: Christ the Life sacrificed in the flesh to revitalize fallen man slain by the tree. Physical Leaf p441 (printed p. 435 / fol. 435r).
 
@@ -2468,7 +2468,7 @@
 
 [^1233]: Katavasia of Ode 4: I heard the report of the power of the Cross... Ascension katavasia (Tone 5), celebrating the opening of paradise. Physical Leaf p442 (printed p. 436 / fol. 435v).
 
-[^1234]: Canon of the Blind Man, Tone 5, Ode 5: Heirmos (*Ѡ҆каѧ́нную дꙋ́шꙋ мою̀*), entreating the Noetic Sun to shine day-giving rays and separate night from light. Physical Leaf p442 (printed p. 436 / fol. 435v).
+[^1234]: Canon of the Blind Man, Tone 5, Ode 5: Irmos (*Ѡ҆каѧ́нную дꙋ́шꙋ мою̀*), entreating the Noetic Sun to shine day-giving rays and separate night from light. Physical Leaf p442 (printed p. 436 / fol. 435v).
 
 [^1235]: Canon of the Blind Man, Ode 5, first troparion: Christ ascending upon the Tree, lifting up all men, slaying the serpent, and enlivening His creation. Physical Leaf p442 (printed p. 436 / fol. 435v).
 
@@ -2484,7 +2484,7 @@
 
 [^1241]: Katavasia of Ode 5: Rising early at dawn, we cry unto Thee, O Lord... Ascension katavasia (Tone 5). Physical Leaf p442 (printed p. 436 / fol. 435v).
 
-[^1242]: Canon of the Blind Man, Tone 5, Ode 6: Heirmos (*Ꙗ҆́коже Прⷪ҇ро́ка ѿ ѕвѣ́рѧ*), prayer of Jonah (Jonah 2) to be delivered from uncontainable passions and look unto God's holy temple. Physical Leaf p443 (printed p. 437 / fol. 436r).
+[^1242]: Canon of the Blind Man, Tone 5, Ode 6: Irmos (*Ꙗ҆́коже Прⷪ҇ро́ка ѿ ѕвѣ́рѧ*), prayer of Jonah (Jonah 2) to be delivered from uncontainable passions and look unto God's holy temple. Physical Leaf p443 (printed p. 437 / fol. 436r).
 
 [^1243]: Canon of the Blind Man, Ode 6, first troparion: Christ crucified between robbers, delivering His faithful from soul-destroying passions. Physical Leaf p443 (printed p. 437 / fol. 436r).
 
@@ -2532,7 +2532,7 @@
 
 [^1265]: Concluding petition of the Synaxarion: Christ our God, Giver of light, have mercy on us and save us. Amen. Physical Leaf p444 (printed p. 438 / fol. 436v).
 
-[^1266]: Canon of the Blind Man, Tone 5, Ode 7: Heirmos (*Ѻ҆гнѧ̀ гаси́лище ѻ҆трокѡ́въ мл҃тва*), the prayer of the three children extinguishing the Babylonian furnace (Song of the Three Holy Children). Physical Leaf p444 (printed p. 438 / fol. 436v).
+[^1266]: Canon of the Blind Man, Tone 5, Ode 7: Irmos (*Ѻ҆гнѧ̀ гаси́лище ѻ҆трокѡ́въ мл҃тва*), the prayer of the three children extinguishing the Babylonian furnace (Song of the Three Holy Children). Physical Leaf p444 (printed p. 438 / fol. 436v).
 
 [^1267]: Canon of the Blind Man, Ode 7, first troparion: Christ lifted up upon the Tree, the sun darkening, creation shaking, and tombs opening. Physical Leaf p444 (printed p. 438 / fol. 436v).
 
@@ -2548,7 +2548,7 @@
 
 [^1273]: Katavasia of Ode 7: Saving the children that praised Thee in the fiery furnace: Blessed is the God of our Fathers (Ascension katavasia, Tone 5). Physical Leaf p445 (printed p. 439 / fol. 437r).
 
-[^1274]: Canon of the Blind Man, Tone 5, Ode 8: Heirmos (*А҆́гг҃лѡвъ со́нмъ, человѣ́кѡвъ собо́ръ*), Daniel 3:57–88, calling priests, Levites, and peoples to supremely exalt Christ the King. Physical Leaf p445 (printed p. 439 / fol. 437r).
+[^1274]: Canon of the Blind Man, Tone 5, Ode 8: Irmos (*А҆́гг҃лѡвъ со́нмъ, человѣ́кѡвъ собо́ръ*), Daniel 3:57–88, calling priests, Levites, and peoples to supremely exalt Christ the King. Physical Leaf p445 (printed p. 439 / fol. 437r).
 
 [^1275]: Canon of the Blind Man, Ode 8, first troparion: angelic ranks terrified seeing Christ hanging on the Cross while creation changed in dread. Physical Leaf p445 (printed p. 439 / fol. 437r).
 
@@ -2570,7 +2570,7 @@
 
 [^1284]: Paschal rubrical indicator omitting the Magnificat (*Честнѣ́йшꙋю не пое́мъ*) during Paschaltide. Physical Leaf p445 (printed p. 439 / fol. 437r).
 
-[^1285]: Canon of the Blind Man, Tone 5, Ode 9: Heirmos (*Ꙗ҆́кѡ сотворѝ тебѣ̀ вели́чїѧ Си́льный*), Luke 1:49, magnifying the pure Virgin Mother of the Creator. Physical Leaf p446 (printed p. 440 / fol. 437v).
+[^1285]: Canon of the Blind Man, Tone 5, Ode 9: Irmos (*Ꙗ҆́кѡ сотворѝ тебѣ̀ вели́чїѧ Си́льный*), Luke 1:49, magnifying the pure Virgin Mother of the Creator. Physical Leaf p446 (printed p. 440 / fol. 437v).
 
 [^1286]: Canon of the Blind Man, Ode 9, first troparion: Christ nailed to the tree of the Cross, vanquishing enemy principalities and destroying the primal curse. Physical Leaf p446 (printed p. 440 / fol. 437v).
 
@@ -2700,7 +2700,7 @@
 
 [^1349]: Matins rubric for the chanting of *Having beheld the Resurrection of Christ* and the reading of Psalm 50 (Ps. 51). Physical Leaf p451 (printed p. 446 / fol. 446r).
 
-[^1350]: Rubric for the appointed Canons: the Canon of the Blind Man with its heirmos to 8, and the Canon from the Menaion to 6. Physical Leaf p451 (printed p. 446 / fol. 446r).
+[^1350]: Rubric for the appointed Canons: the Canon of the Blind Man with its irmos to 8, and the Canon from the Menaion to 6. Physical Leaf p451 (printed p. 446 / fol. 446r).
 
 [^1351]: Rubric for the Kontakion and Exapostilarion of the Blind Man after Ode 6 and Ode 9. Physical Leaf p451 (printed p. 446 / fol. 446r).
 
@@ -2730,7 +2730,7 @@
 
 [^1364]: Title and acrostic rubric for the Three-Ode Canon of Monday of the Blind Man (*Трїпѣ́снецъ*), bearing the Greek acrostic *Δόξα Θεῷ πρέπει* ("Glory is fitting unto God"). Physical Leaf p453 (printed p. 448 / fol. 448r).
 
-[^1365]: Three-Ode Canon, Tone 5, Ode 1: Heirmos (*Пои́мъ Гд᷂ⷭви*), praising the Lord Who wrought wonders in the Red Sea (Ex 15:1). Physical Leaf p453 (printed p. 448 / fol. 448r).
+[^1365]: Three-Ode Canon, Tone 5, Ode 1: Irmos (*Пои́мъ Гд᷂ⷭви*), praising the Lord Who wrought wonders in the Red Sea (Ex 15:1). Physical Leaf p453 (printed p. 448 / fol. 448r).
 
 [^1366]: Three-Ode Canon, Ode 1, first troparion [Acrostic letter Δ / D]: deliverance from the ancient curse through Christ's precious Cross. Physical Leaf p453 (printed p. 448 / fol. 448r).
 
@@ -2740,7 +2740,7 @@
 
 [^1369]: Three-Ode Canon, Ode 1, Theotokion [Acrostic letter Α / A] (preceded by *Both now*): the Virgin as the East whence dawned the Sun of righteousness, dispelling ignorance. Physical Leaf p453 (printed p. 448 / fol. 448r).
 
-[^1370]: Three-Ode Canon, Tone 5, Ode 8: Heirmos (*Творца̀ тва́ри*), bidding all creatures praise and exalt the Creator Whom Angels revere. Physical Leaf p453 (printed p. 448 / fol. 448r).
+[^1370]: Three-Ode Canon, Tone 5, Ode 8: Irmos (*Творца̀ тва́ри*), bidding all creatures praise and exalt the Creator Whom Angels revere. Physical Leaf p453 (printed p. 448 / fol. 448r).
 
 [^1371]: Three-Ode Canon, Ode 8, first troparion [Acrostic letter Θ / Th]: the cosmic signs at the Crucifixion—the darkening of the sun, shaking of the earth, and splitting of rocks (Mt 27:51). Physical Leaf p453 (printed p. 448 / fol. 448r).
 
@@ -2752,7 +2752,7 @@
 
 [^1375]: Three-Ode Canon, Ode 8, Theotokion [Acrostic letter Ρ / R] (preceded by *Both now*): entreating the pure Mother of God to deliver her supplicants from eternal condemnation. Physical Leaf p453 (printed p. 448 / fol. 448r).
 
-[^1376]: Three-Ode Canon, Tone 5, Ode 9: Heirmos (*Тѧ̀ бл҃же́ннꙋю въ жена́хъ*), magnifying the Virgin blessed among women (Lk 1:42). Physical Leaf p453 (printed p. 448 / fol. 448r).
+[^1376]: Three-Ode Canon, Tone 5, Ode 9: Irmos (*Тѧ̀ бл҃же́ннꙋю въ жена́хъ*), magnifying the Virgin blessed among women (Lk 1:42). Physical Leaf p453 (printed p. 448 / fol. 448r).
 
 [^1377]: Three-Ode Canon, Ode 9, first troparion [Acrostic letter Ε / E]: Christ stretching out His hands upon the Cross to draw fallen man unto Himself from the deceits of the devil. Physical Leaf p453 (printed p. 448 / fol. 448r).
 
@@ -2810,7 +2810,7 @@
 
 [^1404]: Doxastikon rubric prescribing the repetition of the Sessional Hymn for *Glory... Both now...*. Physical Leaf p456 (printed p. 451 / fol. 451r).
 
-[^1405]: Rubric for the Canons at Matins: Canon of the Blind Man with its heirmos to 8, and the Canon of the Menaion to 6. Physical Leaf p456 (printed p. 451 / fol. 451r).
+[^1405]: Rubric for the Canons at Matins: Canon of the Blind Man with its irmos to 8, and the Canon of the Menaion to 6. Physical Leaf p456 (printed p. 451 / fol. 451r).
 
 [^1406]: Rubric for the Kontakion and Exapostilarion of the Blind Man. Physical Leaf p456 (printed p. 451 / fol. 451r).
 
@@ -2838,7 +2838,7 @@
 
 [^1418]: Title and acrostic heading for the Three-Ode Canon of Tuesday of the Blind Man composed by St. Joseph the Hymnographer, bearing the Greek acrostic *ᾨδὴ αὕτη Ἰωσήφ* ("This hymn is of Joseph"). Physical Leaf p458 (printed p. 452 / fol. 452r).
 
-[^1419]: Three-Ode Canon, Tone 5, Ode 2: Heirmos (*Ви́дите ви́дите*), God proclaiming His sovereign divinity and incarnation to save Adam from the serpent's deceit (Deut 32:39). Physical Leaf p458 (printed p. 452 / fol. 452r).
+[^1419]: Three-Ode Canon, Tone 5, Ode 2: Irmos (*Ви́дите ви́дите*), God proclaiming His sovereign divinity and incarnation to save Adam from the serpent's deceit (Deut 32:39). Physical Leaf p458 (printed p. 452 / fol. 452r).
 
 [^1420]: Three-Ode Canon, Ode 2, first troparion [Acrostic letter Ω / O]: Christ lifted up upon the Tree even as Moses lifted up the bronze serpent in the wilderness (Num 21:9; Jn 3:14), neutralizing the venom of the devil. Physical Leaf p458 (printed p. 452 / fol. 452r).
 
@@ -2848,7 +2848,7 @@
 
 [^1423]: Three-Ode Canon, Ode 2, Theotokion [Acrostic letter Α / A] (preceded by *Both now*): petition to the Lord born of the pure Virgin, crucified, buried, and risen, for the sending down of mercy. Physical Leaf p458 (printed p. 452 / fol. 452r).
 
-[^1424]: Three-Ode Canon, Tone 5, Ode 8: Heirmos (*Творца̀ тва́ри*), calling upon all peoples to praise and exalt the Creator forever. Physical Leaf p458 (printed p. 452 / fol. 452r).
+[^1424]: Three-Ode Canon, Tone 5, Ode 8: Irmos (*Творца̀ тва́ри*), calling upon all peoples to praise and exalt the Creator forever. Physical Leaf p458 (printed p. 452 / fol. 452r).
 
 [^1425]: Three-Ode Canon, Ode 8, first troparion [Acrostic letter Υ / Y]: hymning Christ's three-day Burial and radiant Resurrection with enduring faith. Physical Leaf p458 (printed p. 452 / fol. 452r).
 
@@ -2858,7 +2858,7 @@
 
 [^1428]: Three-Ode Canon, Ode 8, Theotokion [Acrostic letter Ι / I] (preceded by *Both now*): petitioning the Virgin Mother to intercede before the incarnate Word for mercy upon the humble. Physical Leaf p458 (printed p. 452 / fol. 452r).
 
-[^1429]: Three-Ode Canon, Tone 5, Ode 9: Heirmos (*Велича́емъ Хр᷂ⷭта̀*), magnifying Christ and His most pure Mother who gave Him birth in the flesh to deliver mankind from deceit and corruption. Physical Leaf p458 (printed p. 452 / fol. 452r).
+[^1429]: Three-Ode Canon, Tone 5, Ode 9: Irmos (*Велича́емъ Хр᷂ⷭта̀*), magnifying Christ and His most pure Mother who gave Him birth in the flesh to deliver mankind from deceit and corruption. Physical Leaf p458 (printed p. 452 / fol. 452r).
 
 [^1430]: Three-Ode Canon, Ode 9, first troparion [Acrostic letter Ω / O]: Christ led as a lamb to slaughter and binding demonic malice through His voluntary wounds. Physical Leaf p459 (printed p. 453 / fol. 453r).
 
@@ -2912,11 +2912,11 @@
 
 [^1455]: Sessional Hymn after the second Stichology, Tone 5 (repeated for *Glory... Both now...*): Christ, co-unoriginate with the Father and the Holy Spirit and robed in uncreated light, lovingly clothing Himself in human nature, banishing infirmities, and granting sight to the man blind from his mother's womb. Physical Leaf p461 (printed p. 455 / fol. 455r).
 
-[^1456]: Matins rubrics following the Sessional Hymns: reciting *Having beheld the Resurrection of Christ* and Psalm 50 (Ps. 51), followed by the appointment of three Canons: the Paschal Canon without Theotokia with its heirmos to 6, the Canon of the Blind Man to 4, and the Canon of the Forefeast of the Ascension to 4. Physical Leaf p462 (printed p. 456 / fol. 456r).
+[^1456]: Matins rubrics following the Sessional Hymns: reciting *Having beheld the Resurrection of Christ* and Psalm 50 (Ps. 51), followed by the appointment of three Canons: the Paschal Canon without Theotokia with its irmos to 6, the Canon of the Blind Man to 4, and the Canon of the Forefeast of the Ascension to 4. Physical Leaf p462 (printed p. 456 / fol. 456r).
 
 [^1457]: Heading and acrostic rubric for the Canon of the Forefeast of the Ascension, composed by Joseph the Hymnographer, bearing an alphabetical acrostic in Greek: *Канѡ́нъ предпра́зднствꙋ Вознесе́нїѧ, є҆гѡ́же краестро́чїе по а҆лфави́тꙋ*. Physical Leaf p462 (printed p. 456 / fol. 456r).
 
-[^1458]: Canon of the Forefeast, Tone 5, Ode 1: Heirmos (*Конѧ̀ и҆ вса́дника* / *The steed and the rider*), celebrating the overthrow of Pharaoh in the Red Sea (Ex. 15:1). Physical Leaf p462 (printed p. 456 / fol. 456r).
+[^1458]: Canon of the Forefeast, Tone 5, Ode 1: Irmos (*Конѧ̀ и҆ вса́дника* / *The steed and the rider*), celebrating the overthrow of Pharaoh in the Red Sea (Ex. 15:1). Physical Leaf p462 (printed p. 456 / fol. 456r).
 
 [^1459]: Canon of the Forefeast, Ode 1, first troparion [Acrostic letter A] (chanted twice): Christ ascending unto the Father and offering the human flesh He assumed from us, evoking a hymn of victory from the faithful. Physical Leaf p462 (printed p. 456 / fol. 456r).
 
@@ -2924,9 +2924,9 @@
 
 [^1461]: Canon of the Forefeast, Ode 1, third troparion [Acrostic letter G] (preceded by *Both now*): heaven and earth rejoicing mystically at Christ's Ascension, which reunited what was separated of old and broke down the barrier of enmity (Eph. 2:14). Physical Leaf p462 (printed p. 456 / fol. 456r).
 
-[^1462]: Katavasia rubric for Ode 1: directing the choir to sing the Heirmos of the Ascension (*Спаси́телю Бг҃ꙋ* / *Unto God the Savior*). Physical Leaf p462 (printed p. 456 / fol. 456r).
+[^1462]: Katavasia rubric for Ode 1: directing the choir to sing the Irmos of the Ascension (*Спаси́телю Бг҃ꙋ* / *Unto God the Savior*). Physical Leaf p462 (printed p. 456 / fol. 456r).
 
-[^1463]: Canon of the Forefeast, Tone 5, Ode 3: Heirmos (*Водрꙋзи́вый на ничесо́мже зе́млю* / *O Thou Who didst establish the earth upon nothing*), praising the Creator Who suspended the earth upon nothing (Job 26:7) and established the Church upon the rock of His commandments. Physical Leaf p462 (printed p. 456 / fol. 456r).
+[^1463]: Canon of the Forefeast, Tone 5, Ode 3: Irmos (*Водрꙋзи́вый на ничесо́мже зе́млю* / *O Thou Who didst establish the earth upon nothing*), praising the Creator Who suspended the earth upon nothing (Job 26:7) and established the Church upon the rock of His commandments. Physical Leaf p462 (printed p. 456 / fol. 456r).
 
 [^1464]: Canon of the Forefeast, Ode 3, first troparion [Acrostic letter D] (chanted twice): the Word binding death by His own death, rising on the third day, and ascending unto the heavenly heights while the incorporeal hosts praise His unutterable dispensation. Physical Leaf p462 (printed p. 456 / fol. 456r).
 
@@ -2934,7 +2934,7 @@
 
 [^1466]: Canon of the Forefeast, Ode 3, third troparion [Acrostic letter Z] (preceded by *Both now*): Christ the divine Word seeking the lost sheep upon earth (Lk. 15:4–6), uniting it unto the unwandering flock, and seating it in glory at the Father's right hand. Physical Leaf p462 (printed p. 456 / fol. 456r).
 
-[^1467]: Katavasia rubric for Ode 3: directing the choir to sing the Heirmos of the Ascension (*Си́лою Крⷭ҇та̀ твоегѡ̀ Хрⷭ҇тѐ* / *By the power of Thy Cross, O Christ*). Physical Leaf p462 (printed p. 456 / fol. 456r).
+[^1467]: Katavasia rubric for Ode 3: directing the choir to sing the Irmos of the Ascension (*Си́лою Крⷭ҇та̀ твоегѡ̀ Хрⷭ҇тѐ* / *By the power of Thy Cross, O Christ*). Physical Leaf p462 (printed p. 456 / fol. 456r).
 
 [^1468]: Rubric for the Kontakion and Ikos of the Blind Man after Ode 3 (*With spiritual eyes...*), referencing printed fol. 447 (Physical Leaf p453). Physical Leaf p463 (printed p. 457 / fol. 457r).
 
@@ -2942,7 +2942,7 @@
 
 [^1470]: Sessional Hymn of the Forefeast of the Ascension, Tone 1, Podoben: "While the soldiers were guarding Thy tomb" (preceded by *Glory... Both now...*): Christ's voluntary nativity, manifestation, Passion, Resurrection, and glorious Ascension elevating and glorifying human nature. Physical Leaf p463 (printed p. 457 / fol. 457r).
 
-[^1471]: Canon of the Forefeast, Tone 5, Ode 4: Heirmos (*Бж҃твенное твоѐ разꙋмѣ́въ* / *Perceiving Thy divine condescension*), Habakkuk contemplating the divine exhaustion and crying aloud: *Glory to Thy power, O Lord!* (Hab. 3:2). Physical Leaf p463 (printed p. 457 / fol. 457r).
+[^1471]: Canon of the Forefeast, Tone 5, Ode 4: Irmos (*Бж҃твенное твоѐ разꙋмѣ́въ* / *Perceiving Thy divine condescension*), Habakkuk contemplating the divine exhaustion and crying aloud: *Glory to Thy power, O Lord!* (Hab. 3:2). Physical Leaf p463 (printed p. 457 / fol. 457r).
 
 [^1472]: Canon of the Forefeast, Ode 4, first troparion [Acrostic letter H]: human nature, formerly condemned by sin, receiving divine compassion through Christ's assumption of flesh and hymning His Resurrection and Ascension with fear. Physical Leaf p463 (printed p. 457 / fol. 457r).
 
@@ -2952,9 +2952,9 @@
 
 [^1475]: Canon of the Forefeast, Ode 4, fourth troparion [Acrostic letter K] (preceded by *Both now*): summoning creation to clap hands as the risen Lord ascends into heaven and the Angels submit to Him as Creator and God. Physical Leaf p463 (printed p. 457 / fol. 457r).
 
-[^1476]: Katavasia rubric for Ode 4: Heirmos of the Ascension (*Оу҆слы́шахъ слꙋ́хъ си́лы Крⷭ҇та̀* / *I heard the report of the power of the Cross*). Physical Leaf p463 (printed p. 457 / fol. 457r).
+[^1476]: Katavasia rubric for Ode 4: Irmos of the Ascension (*Оу҆слы́шахъ слꙋ́хъ си́лы Крⷭ҇та̀* / *I heard the report of the power of the Cross*). Physical Leaf p463 (printed p. 457 / fol. 457r).
 
-[^1477]: Canon of the Forefeast, Tone 5, Ode 5: Heirmos (*Ѡ҆дѣѧ́йсѧ свѣ́томъ* / *O Thou Who clothest Thyself with light*), the prophet rising early to seek the Lord Who is clothed with light as with a garment (Ps. 103:2 LXX). Physical Leaf p463 (printed p. 457 / fol. 457r).
+[^1477]: Canon of the Forefeast, Tone 5, Ode 5: Irmos (*Ѡ҆дѣѧ́йсѧ свѣ́томъ* / *O Thou Who clothest Thyself with light*), the prophet rising early to seek the Lord Who is clothed with light as with a garment (Ps. 103:2 LXX). Physical Leaf p463 (printed p. 457 / fol. 457r).
 
 [^1478]: Canon of the Forefeast, Ode 5, first troparion [Acrostic letter L] (chanted twice): Christ abolishing the ancient condemnation of humanity, rising from the dead, and ascending to bestow the honor of session beside the Father upon those He loved. Physical Leaf p463 (printed p. 457 / fol. 457r).
 
@@ -2962,9 +2962,9 @@
 
 [^1480]: Canon of the Forefeast, Ode 5, third troparion [Acrostic letter N] (preceded by *Both now*): Christ fulfilling the predictions of the Law and the prophetic proclamations, ascending upon a receiving cloud unto the heavens. Physical Leaf p463 (printed p. 457 / fol. 457r).
 
-[^1481]: Katavasia rubric for Ode 5: Heirmos of the Ascension (*Оу҆́тренююще вопіе́мъ тѝ* / *Rising early we cry unto Thee*). Physical Leaf p464 (printed p. 458 / fol. 458r).
+[^1481]: Katavasia rubric for Ode 5: Irmos of the Ascension (*Оу҆́тренююще вопіе́мъ тѝ* / *Rising early we cry unto Thee*). Physical Leaf p464 (printed p. 458 / fol. 458r).
 
-[^1482]: Canon of the Forefeast, Tone 5, Ode 6: Heirmos (*Неи́стовствꙋющеесѧ бу́рею* / *Raging with a tempest*), the soul tossed by the tempest of passions praying to be brought up from corruption like Jonah from the sea monster (Jonah 2:3–7). Physical Leaf p464 (printed p. 458 / fol. 458r).
+[^1482]: Canon of the Forefeast, Tone 5, Ode 6: Irmos (*Неи́стовствꙋющеесѧ бу́рею* / *Raging with a tempest*), the soul tossed by the tempest of passions praying to be brought up from corruption like Jonah from the sea monster (Jonah 2:3–7). Physical Leaf p464 (printed p. 458 / fol. 458r).
 
 [^1483]: Canon of the Forefeast, Ode 6, first troparion [Acrostic letter X] (chanted twice): Christ appearing as a strange sight unto the Angels, bearing the form of a man in His awesome ascent. Physical Leaf p464 (printed p. 458 / fol. 458r).
 
@@ -2972,11 +2972,11 @@
 
 [^1485]: Canon of the Forefeast, Ode 6, third troparion [Acrostic letter P] (preceded by *Both now*): all nations called to cry aloud as Christ ascends with a shout and the sound of a divine trumpet unto the heavens, which He never abandoned. Physical Leaf p464 (printed p. 458 / fol. 458r).
 
-[^1486]: Katavasia rubric for Ode 6: Heirmos of the Ascension (*Ѡ҆бы́де мѧ̀ бе́здна* / *The abyss hath compassed me*). Physical Leaf p464 (printed p. 458 / fol. 458r).
+[^1486]: Katavasia rubric for Ode 6: Irmos of the Ascension (*Ѡ҆бы́де мѧ̀ бе́здна* / *The abyss hath compassed me*). Physical Leaf p464 (printed p. 458 / fol. 458r).
 
 [^1487]: Rubric for the Kontakion and Ikos of Pascha after Ode 6 (*Though Thou didst descend into the grave...*), referencing printed fol. 16 (Physical Leaf p22), followed by the reading of the Synaxarion from the Menaion. Physical Leaf p464 (printed p. 458 / fol. 458r).
 
-[^1488]: Canon of the Forefeast, Tone 5, Ode 7: Heirmos (*Превозноси́мый Ѻ҆тце́въ* / *The supremely exalted Lord of the fathers*), praising the God of the fathers Who quenched the fiery flame for the Three Holy Youths in Babylon (Dan. 3:26). Physical Leaf p464 (printed p. 458 / fol. 458r).
+[^1488]: Canon of the Forefeast, Tone 5, Ode 7: Irmos (*Превозноси́мый Ѻ҆тце́въ* / *The supremely exalted Lord of the fathers*), praising the God of the fathers Who quenched the fiery flame for the Three Holy Youths in Babylon (Dan. 3:26). Physical Leaf p464 (printed p. 458 / fol. 458r).
 
 [^1489]: Canon of the Forefeast, Ode 7, first troparion [Acrostic letter R]: Christ tearing asunder the middle wall of enmity by His Cross and Passion (Eph. 2:14), borne upon a cloud into the presence of His unoriginate Father. Physical Leaf p464 (printed p. 458 / fol. 458r).
 
@@ -2986,9 +2986,9 @@
 
 [^1492]: Canon of the Forefeast, Ode 7, fourth troparion [Acrostic letter Y] (preceded by *Both now*): the faithful harmoniously praising Christ's Crucifixion and Rising, and radiantly celebrating His venerable Ascension unto all ages. Physical Leaf p464 (printed p. 458 / fol. 458r).
 
-[^1493]: Katavasia rubric for Ode 7: Heirmos of the Ascension (*Въ пещѝ ѻ҆́гненнѣй* / *In the fiery furnace*). Physical Leaf p464 (printed p. 458 / fol. 458r).
+[^1493]: Katavasia rubric for Ode 7: Irmos of the Ascension (*Въ пещѝ ѻ҆́гненнѣй* / *In the fiery furnace*). Physical Leaf p464 (printed p. 458 / fol. 458r).
 
-[^1494]: Canon of the Forefeast, Tone 5, Ode 8: Heirmos (*Тебѣ̀ всесодѣ́телю* / *Unto Thee, the Fashioner of all*), calling the children in the furnace to sing and exalt the Creator of all unto the ages. Physical Leaf p464 (printed p. 458 / fol. 458r).
+[^1494]: Canon of the Forefeast, Tone 5, Ode 8: Irmos (*Тебѣ̀ всесодѣ́телю* / *Unto Thee, the Fashioner of all*), calling the children in the furnace to sing and exalt the Creator of all unto the ages. Physical Leaf p464 (printed p. 458 / fol. 458r).
 
 [^1495]: Canon of the Forefeast, Ode 8, first troparion [Acrostic letter Ph]: a radiant cloud receiving Christ, the Light of Light, from the Mount of Olives before the gaze of His divine Disciples. Physical Leaf p464 (printed p. 458 / fol. 458r).
 
@@ -2998,11 +2998,11 @@
 
 [^1498]: Canon of the Forefeast, Ode 8, fourth troparion [Acrostic letter O] (preceded by *Both now*): Christ appearing to the Disciples after His Resurrection, leading them to the Mount of Olives, and being lifted up on a radiant cloud into the heights. Physical Leaf p465 (printed p. 459 / fol. 459r).
 
-[^1499]: Katavasia rubric for Ode 8: Heirmos of the Ascension (*И҆з̾ Ѻ҆ц҃а̀ пре́жде вѣ́къ* / *Begotten of the Father before the ages*). Physical Leaf p465 (printed p. 459 / fol. 459r).
+[^1499]: Katavasia rubric for Ode 8: Irmos of the Ascension (*И҆з̾ Ѻ҆ц҃а̀ пре́жде вѣ́къ* / *Begotten of the Father before the ages*). Physical Leaf p465 (printed p. 459 / fol. 459r).
 
 [^1500]: Rubric omitting the Magnificat (*More honorable than the Cherubim...*) and prescribing the chanting of the Paschal refrains for Ode 9. Physical Leaf p465 (printed p. 459 / fol. 459r).
 
-[^1501]: Canon of the Forefeast, Tone 5, Ode 9: Heirmos (*И҆са́їе ликꙋ́й* / *Rejoice, O Isaiah*), the prophetic vision of the Virgin conceiving and bearing Emmanuel, God and Man (Isa. 7:14). Physical Leaf p465 (printed p. 459 / fol. 459r).
+[^1501]: Canon of the Forefeast, Tone 5, Ode 9: Irmos (*И҆са́їе ликꙋ́й* / *Rejoice, O Isaiah*), the prophetic vision of the Virgin conceiving and bearing Emmanuel, God and Man (Isa. 7:14). Physical Leaf p465 (printed p. 459 / fol. 459r).
 
 [^1502]: Canon of the Forefeast, Ode 9, first troparion: all creation celebrating Christ's Ascension, wherein He presented the human nature He assumed unto the Father in an unchangeable mystery. Physical Leaf p465 (printed p. 459 / fol. 459r).
 
@@ -3014,7 +3014,7 @@
 
 [^1506]: Canon of the Forefeast, Ode 9, Theotokion (preceded by *Both now*): praising the immaculate Virgin as the light-bearing chariot of the noetic Sun, bringing the light of divine knowledge to those sitting in darkness. Physical Leaf p465 (printed p. 459 / fol. 459r).
 
-[^1507]: Katavasia rubric for Ode 9: Heirmos of the Ascension (*Тѧ̀ па́че ᲂу҆ма̀* / *Thee who art beyond understanding*). Physical Leaf p465 (printed p. 459 / fol. 459r).
+[^1507]: Katavasia rubric for Ode 9: Irmos of the Ascension (*Тѧ̀ па́че ᲂу҆ма̀* / *Thee who art beyond understanding*). Physical Leaf p465 (printed p. 459 / fol. 459r).
 
 [^1508]: Rubric for the Exapostilaria: the Paschal Exapostilarion (*Having fallen asleep in the flesh...*) chanted twice, followed by the Exapostilarion of the Blind Man (*My spiritual eyes...*), referencing printed fol. 440 (Physical Leaf p446). Physical Leaf p465 (printed p. 459 / fol. 459r).
 
@@ -3198,9 +3198,9 @@
 
 [^1598]: Post-Gospel Idiomelon, Tone 6: the heavenly hosts marveled at the ascent of human nature in Christ, bidding the celestial gates to open, while the faithful look forward to His second coming in glory as Judge and almighty God. Physical Leaf p474 (printed p. 468 / fol. 468r).
 
-[^1599]: Heading and rubric appointing two Canons for the Ascension: the First Canon in Tone 5 by St. John the Monk (St. John Damascene) with heirmoi to 8, and the Second Canon in Tone 4 to 6. Physical Leaf p474 (printed p. 468 / fol. 468r).
+[^1599]: Heading and rubric appointing two Canons for the Ascension: the First Canon in Tone 5 by St. John the Monk (St. John Damascene) with irmoi to 8, and the Second Canon in Tone 4 to 6. Physical Leaf p474 (printed p. 468 / fol. 468r).
 
-[^1600]: First Canon of the Ascension, Tone 5, Ode 1: Heirmos (*Спаси́телю Бг҃ꙋ* / *Unto God the Savior*), praising the Lord Who led Israel through the Red Sea and overthrew Pharaoh (Ex. 14–15). Physical Leaf p474 (printed p. 468 / fol. 468r).
+[^1600]: First Canon of the Ascension, Tone 5, Ode 1: Irmos (*Спаси́телю Бг҃ꙋ* / *Unto God the Savior*), praising the Lord Who led Israel through the Red Sea and overthrew Pharaoh (Ex. 14–15). Physical Leaf p474 (printed p. 468 / fol. 468r).
 
 [^1601]: First Canon, Ode 1, first troparion: Christ ascending upon the shoulders of the Cherubim and seating humanity at the right hand of the Father. Physical Leaf p474 (printed p. 468 / fol. 468r).
 
@@ -3212,7 +3212,7 @@
 
 [^1605]: Heading and acrostic rubric for the Second Canon of the Ascension, composed by St. Joseph the Hymnographer, structured as an alphabetical acrostic through Ode 7, with Odes 8 and 9 bearing the acrostic name *Joseph*. Physical Leaf p474 (printed p. 468 / fol. 468r).
 
-[^1606]: Second Canon of the Ascension, Tone 4, Ode 1: Heirmos (*Ѿве́рзꙋ ᲂу҆ста̀ моѧ̑* / *I shall open my mouth*), invoking the Holy Spirit to praise the Queen Mother of God. Physical Leaf p475 (printed p. 469 / fol. 469r).
+[^1606]: Second Canon of the Ascension, Tone 4, Ode 1: Irmos (*Ѿве́рзꙋ ᲂу҆ста̀ моѧ̑* / *I shall open my mouth*), invoking the Holy Spirit to praise the Queen Mother of God. Physical Leaf p475 (printed p. 469 / fol. 469r).
 
 [^1607]: Second Canon, Ode 1, first troparion [Acrostic letter A]: Christ rising from the dead on the third day, appearing to the Eleven, and ascending upon a cloud unto the Father. Physical Leaf p475 (printed p. 469 / fol. 469r).
 
@@ -3224,7 +3224,7 @@
 
 [^1611]: Katavasia for Ode 1, from the Iambic Canon of Pentecost: Moses covered by the divine darkness on Sinai, receiving the divine law and beholding Him Who Is (Ex. 19; 33). Physical Leaf p475 (printed p. 469 / fol. 469r).
 
-[^1612]: First Canon of the Ascension, Tone 5, Ode 3: Heirmos (*Си́лою Крⷭ҇та̀ твоегѡ̀ Хрⷭ҇тѐ* / *By the power of Thy Cross, O Christ*), petitioning the Savior to establish our minds to hymn His saving Ascension. Physical Leaf p475 (printed p. 469 / fol. 469r).
+[^1612]: First Canon of the Ascension, Tone 5, Ode 3: Irmos (*Си́лою Крⷭ҇та̀ твоегѡ̀ Хрⷭ҇тѐ* / *By the power of Thy Cross, O Christ*), petitioning the Savior to establish our minds to hymn His saving Ascension. Physical Leaf p475 (printed p. 469 / fol. 469r).
 
 [^1613]: First Canon, Ode 3, first troparion: Christ the Giver of life ascending unto the Father and elevating humanity by His ineffable tender mercy. Physical Leaf p475 (printed p. 469 / fol. 469r).
 
@@ -3236,7 +3236,7 @@
 
 [^1617]: First Canon, Ode 3, Theotokion: prayer to the Pure Virgin to intercede with Christ that her hymn-singers may be delivered from demonic deception. Physical Leaf p475 (printed p. 469 / fol. 469r).
 
-[^1618]: Second Canon of the Ascension, Tone 4, Ode 3: Heirmos (*Твоѧ̑ пѣсносло́вцы Бцⷣе* / *Establish thy choir, O Theotokos*), asking the Mother of God to spiritually strengthen her assembly and crown them with glory. Physical Leaf p475 (printed p. 469 / fol. 469r).
+[^1618]: Second Canon of the Ascension, Tone 4, Ode 3: Irmos (*Твоѧ̑ пѣсносло́вцы Бцⷣе* / *Establish thy choir, O Theotokos*), asking the Mother of God to spiritually strengthen her assembly and crown them with glory. Physical Leaf p475 (printed p. 469 / fol. 469r).
 
 [^1619]: Second Canon, Ode 3, first troparion [Acrostic letter D]: the lower angelic powers calling upon the higher celestial gates to open for Christ the King clothed in earthly flesh. Physical Leaf p475 (printed p. 469 / fol. 469r).
 
@@ -3252,7 +3252,7 @@
 
 [^1625]: Rubric repeating the Sessional Hymn for *Glory... Both now...* and prescribing the festive Patristic reading. Physical Leaf p476 (printed p. 470 / fol. 470r).
 
-[^1626]: First Canon of the Ascension, Tone 5, Ode 4: Heirmos (*Оу҆слы́шахъ слꙋ́хъ си́лы Крⷭ҇та̀* / *I heard the report of the power of the Cross*), Habakkuk contemplating the reopening of paradise through the power of the Cross (Hab. 3:2). Physical Leaf p476 (printed p. 470 / fol. 470r).
+[^1626]: First Canon of the Ascension, Tone 5, Ode 4: Irmos (*Оу҆слы́шахъ слꙋ́хъ си́лы Крⷭ҇та̀* / *I heard the report of the power of the Cross*), Habakkuk contemplating the reopening of paradise through the power of the Cross (Hab. 3:2). Physical Leaf p476 (printed p. 470 / fol. 470r).
 
 [^1627]: First Canon, Ode 4, first troparion: Christ ascending in glory as King of Angels and sending the Comforter unto us from the Father. Physical Leaf p476 (printed p. 470 / fol. 470r).
 
@@ -3262,7 +3262,7 @@
 
 [^1630]: First Canon, Ode 4, Theotokion: praising the Virgin who gave birth without knowing maternal corruption, remaining a perpetual virgin and true Mother of God. Physical Leaf p476 (printed p. 470 / fol. 470r).
 
-[^1631]: Second Canon of the Ascension, Tone 4, Ode 4: Heirmos (*Сѣдѧ́й во сла́вѣ* / *Sitting in glory*), Jesus seated upon the throne of Godhead on a light cloud, saving all who glorify His divine power. Physical Leaf p476 (printed p. 470 / fol. 470r).
+[^1631]: Second Canon of the Ascension, Tone 4, Ode 4: Irmos (*Сѣдѧ́й во сла́вѣ* / *Sitting in glory*), Jesus seated upon the throne of Godhead on a light cloud, saving all who glorify His divine power. Physical Leaf p476 (printed p. 470 / fol. 470r).
 
 [^1632]: Second Canon, Ode 4, first troparion [Acrostic letter H]: Jesus blessing His beloved disciples upon the Mount of Olives and ascending upon a cloud to the Father's bosom, which He never abandoned. Physical Leaf p476 (printed p. 470 / fol. 470r).
 
@@ -3274,7 +3274,7 @@
 
 [^1636]: Katavasia for Ode 4, from the Iambic Canon of Pentecost: Christ the King of kings, Word proceeding from the uncaused Father, sending the Holy Spirit of equal majesty unto the Apostles. Physical Leaf p477 (printed p. 471 / fol. 471r).
 
-[^1637]: First Canon of the Ascension, Tone 5, Ode 5: Heirmos (*Оу҆́тренююще, вопїе́мъ тѝ Гдⷭ҇и* / *Rising early, we cry unto Thee, O Lord*), rising early to seek the Lord our God, besides Whom we know no other (Isa. 26:9 LXX). Physical Leaf p477 (printed p. 471 / fol. 471r).
+[^1637]: First Canon of the Ascension, Tone 5, Ode 5: Irmos (*Оу҆́тренююще, вопїе́мъ тѝ Гдⷭ҇и* / *Rising early, we cry unto Thee, O Lord*), rising early to seek the Lord our God, besides Whom we know no other (Isa. 26:9 LXX). Physical Leaf p477 (printed p. 471 / fol. 471r).
 
 [^1638]: First Canon, Ode 5, first troparion: the Merciful Christ filling all creation with joy as He arrives in the flesh before the celestial powers. Physical Leaf p477 (printed p. 471 / fol. 471r).
 
@@ -3284,7 +3284,7 @@
 
 [^1641]: First Canon, Ode 5, Theotokion: hymning the Mother of God who preserved her virginity intact after childbirth while bearing God the Word in the flesh. Physical Leaf p477 (printed p. 471 / fol. 471r).
 
-[^1642]: Second Canon of the Ascension, Tone 4, Ode 5: Heirmos (*Оу҆жасо́шасѧ всѧ́чєскаѧ* / *All things were amazed*), creation astounded at the Virgin bearing the timeless God in her womb and dispensing divine peace. Physical Leaf p477 (printed p. 471 / fol. 471r).
+[^1642]: Second Canon of the Ascension, Tone 4, Ode 5: Irmos (*Оу҆жасо́шасѧ всѧ́чєскаѧ* / *All things were amazed*), creation astounded at the Virgin bearing the timeless God in her womb and dispensing divine peace. Physical Leaf p477 (printed p. 471 / fol. 471r).
 
 [^1643]: Second Canon, Ode 5, first troparion [Acrostic letter K]: Christ putting death to death by His own Death, leading His beloved disciples to the Mount of Olives, and mounting upon a cloud unto the Father. Physical Leaf p477 (printed p. 471 / fol. 471r).
 
@@ -3296,7 +3296,7 @@
 
 [^1647]: Katavasia for Ode 5, from the Iambic Canon of Pentecost: the children of the Church receiving the fire-breathing dew of the Spirit as an absolving cleansing, the law of grace proceeding from Sion in tongues of fire (Isa. 2:3; Acts 2:3). Physical Leaf p477 (printed p. 471 / fol. 471r).
 
-[^1648]: First Canon of the Ascension, Tone 5, Ode 6: Heirmos (*Ѡ҆бы́де мѧ̀ бе́здна* / *The abyss compassed me*), Jonah in the sea monster praying to be delivered from corruption by the Lord's saving right hand (Jonah 2:3–7). Physical Leaf p477 (printed p. 471 / fol. 471r).
+[^1648]: First Canon of the Ascension, Tone 5, Ode 6: Irmos (*Ѡ҆бы́де мѧ̀ бе́здна* / *The abyss compassed me*), Jonah in the sea monster praying to be delivered from corruption by the Lord's saving right hand (Jonah 2:3–7). Physical Leaf p477 (printed p. 471 / fol. 471r).
 
 [^1649]: First Canon, Ode 6, first troparion: the Apostles rejoicing at seeing the Creator exalted into the heights with the hope of the Holy Spirit. Physical Leaf p477 (printed p. 471 / fol. 471r).
 
@@ -3306,7 +3306,7 @@
 
 [^1652]: First Canon, Ode 6, Theotokion: glorifying Mary as the unburnt Bush (Ex. 3:2), the holy Mountain (Dan. 2:34), the living Ladder (Gen. 28:12), and the heavenly Gate (Ezek. 44:2). Physical Leaf p478 (printed p. 472 / fol. 472r).
 
-[^1653]: Second Canon of the Ascension, Tone 4, Ode 6: Heirmos (*Бж҃е́ственное сїѐ и҆ всечестно́е* / *Celebrating this divine and all-honorable feast*), calling the godly-minded to clap hands and glorify God born of the Virgin. Physical Leaf p478 (printed p. 472 / fol. 472r).
+[^1653]: Second Canon of the Ascension, Tone 4, Ode 6: Irmos (*Бж҃е́ственное сїѐ и҆ всечестно́е* / *Celebrating this divine and all-honorable feast*), calling the godly-minded to clap hands and glorify God born of the Virgin. Physical Leaf p478 (printed p. 472 / fol. 472r).
 
 [^1654]: Second Canon, Ode 6, first troparion [Acrostic letter N]: the clouds dropping eternal joy from above as Christ ascends unto the Father borne upon a cloud as upon Cherubim. Physical Leaf p478 (printed p. 472 / fol. 472r).
 
@@ -3330,7 +3330,7 @@
 
 [^1664]: Concluding Synaxarion acclamation and prayer: *O Christ God, Who didst ascend in glory, have mercy on us. Amen.* Physical Leaf p479 (printed p. 473 / fol. 473r).
 
-[^1665]: First Canon of the Ascension, Tone 5, Ode 7: Heirmos (*Въ пещѝ ѻ҆́гненнѣй* / *In the fiery furnace*), praising the God of the fathers Who preserved the hymn-singing Hebrew youths in the flames of Babylon (Dan. 3:26). Physical Leaf p479 (printed p. 473 / fol. 473r).
+[^1665]: First Canon of the Ascension, Tone 5, Ode 7: Irmos (*Въ пещѝ ѻ҆́гненнѣй* / *In the fiery furnace*), praising the God of the fathers Who preserved the hymn-singing Hebrew youths in the flames of Babylon (Dan. 3:26). Physical Leaf p479 (printed p. 473 / fol. 473r).
 
 [^1666]: First Canon, Ode 7, first troparion: Christ ascending upon the clouds of light and working salvation for the world, praised as the God of our fathers. Physical Leaf p479 (printed p. 473 / fol. 473r).
 
@@ -3342,7 +3342,7 @@
 
 [^1670]: First Canon, Ode 7, Theotokion: praising the Lord incarnate of the Virgin, whom He revealed as the Mother of God. Physical Leaf p479 (printed p. 473 / fol. 473r).
 
-[^1671]: Second Canon of the Ascension, Tone 4, Ode 7: Heirmos (*Не послꙋжи́ша тва́ри* / *The godly-minded worshiped not the creature*), the Three Youths refusing idolatry and chanting praise to the God of the fathers in the Babylonian furnace (Dan. 3). Physical Leaf p479 (printed p. 473 / fol. 473r).
+[^1671]: Second Canon of the Ascension, Tone 4, Ode 7: Irmos (*Не послꙋжи́ша тва́ри* / *The godly-minded worshiped not the creature*), the Three Youths refusing idolatry and chanting praise to the God of the fathers in the Babylonian furnace (Dan. 3). Physical Leaf p479 (printed p. 473 / fol. 473r).
 
 [^1672]: Second Canon, Ode 7, first troparion [Acrostic letter P]: a radiant cloud receiving Christ the Light of Light from earth beyond comprehension, while the heavenly assemblies join the Apostles in praising God. Physical Leaf p479 (printed p. 473 / fol. 473r).
 
@@ -3354,7 +3354,7 @@
 
 [^1676]: Katavasia for Ode 7, from the Iambic Canon of Pentecost: contrasting the pagan organ music that commanded worship of the golden statue in Dura with the radiant grace of the Holy Spirit inspiring adoration of the unoriginate Trinity (Dan. 3:5). Physical Leaf p480 (printed p. 474 / fol. 474r).
 
-[^1677]: First Canon of the Ascension, Tone 5, Ode 8: Heirmos (*И҆зъ Ѻ҆ц҃а̀ пре́жде вѣ̑къ* / *Begotten of the Father before the ages*), calling priests and all people to praise the Son born before time and incarnate of the Virgin Mother. Physical Leaf p480 (printed p. 474 / fol. 474r).
+[^1677]: First Canon of the Ascension, Tone 5, Ode 8: Irmos (*И҆зъ Ѻ҆ц҃а̀ пре́жде вѣ̑къ* / *Begotten of the Father before the ages*), calling priests and all people to praise the Son born before time and incarnate of the Virgin Mother. Physical Leaf p480 (printed p. 474 / fol. 474r).
 
 [^1678]: First Canon, Ode 8, first troparion: Christ soaring up in two natures into heaven with glory and sitting with the Father, exalted unto all ages. Physical Leaf p480 (printed p. 474 / fol. 474r).
 
@@ -3364,7 +3364,7 @@
 
 [^1681]: First Canon, Ode 8, Theotokion: the pure Theotokos revealed as higher than the Cherubim, having carried in her womb the Lord Who is carried upon them. Physical Leaf p480 (printed p. 474 / fol. 474r).
 
-[^1682]: Second Canon of the Ascension, Tone 4, Ode 8: Heirmos (*Ѻ҆́троки бл҃гочести́выѧ* / *The Childbirth of the Theotokos*), the saving delivery of the Virgin prefigured in the preservation of the youths in the Babylonian furnace, inspiring the whole universe to praise the Lord. Physical Leaf p480 (printed p. 474 / fol. 474r).
+[^1682]: Second Canon of the Ascension, Tone 4, Ode 8: Irmos (*Ѻ҆́троки бл҃гочести́выѧ* / *The Childbirth of the Theotokos*), the saving delivery of the Virgin prefigured in the preservation of the youths in the Babylonian furnace, inspiring the whole universe to praise the Lord. Physical Leaf p480 (printed p. 474 / fol. 474r).
 
 [^1683]: Second Canon, Ode 8, first troparion [Acrostic letter T]: the Angels telling the Apostles that the ascending Christ shall return to judge all mankind as the sole Judge (Acts 1:11). Physical Leaf p480 (printed p. 474 / fol. 474r).
 
@@ -3380,7 +3380,7 @@
 
 [^1689]: Rubric appointing the festive refrains of Ode 9 of the Ascension in place of *More honorable than the Cherubim* (*Честнѣ́йшꙋю не пое́мъ*), beginning with the first refrain: *Magnify, O my soul, Christ the Giver of life, Who ascended from earth to heaven*. Physical Leaf p481 (printed p. 475 / fol. 475r).
 
-[^1690]: First Canon of the Ascension, Tone 5, Ode 9: Heirmos (*Тѧ̀ па́че ᲂу҆ма̀ и҆ словесѐ* / *Thee, the Mother of God beyond mind and word*), praising the Virgin who in time ineffably gave birth unto the Timeless One. Physical Leaf p481 (printed p. 475 / fol. 475r).
+[^1690]: First Canon of the Ascension, Tone 5, Ode 9: Irmos (*Тѧ̀ па́че ᲂу҆ма̀ и҆ словесѐ* / *Thee, the Mother of God beyond mind and word*), praising the Virgin who in time ineffably gave birth unto the Timeless One. Physical Leaf p481 (printed p. 475 / fol. 475r).
 
 [^1691]: First Canon, Ode 9, first troparion: the Angels leaping with awe and magnifying Christ the Redeemer as He is divinely exalted. Physical Leaf p481 (printed p. 475 / fol. 475r).
 
@@ -3394,7 +3394,7 @@
 
 [^1696]: Second refrain of Ode 9: *The Angels, beholding the ascension of the Master, were in awe, seeing how He was taken up with glory from earth unto the heights*. Physical Leaf p481 (printed p. 475 / fol. 475r).
 
-[^1697]: Second Canon of the Ascension, Tone 4, Ode 9: Heirmos (*Всѧ́къ земноро́дный* / *Let every earthborn mortal leap for joy*), calling all mortals and bodiless Minds to keep the sacred festival of the Mother of God. Physical Leaf p481 (printed p. 475 / fol. 475r).
+[^1697]: Second Canon of the Ascension, Tone 4, Ode 9: Irmos (*Всѧ́къ земноро́дный* / *Let every earthborn mortal leap for joy*), calling all mortals and bodiless Minds to keep the sacred festival of the Mother of God. Physical Leaf p481 (printed p. 475 / fol. 475r).
 
 [^1698]: Second Canon, Ode 9, first troparion [Acrostic letter Kh]: the incomprehensible gifts and fearful mystery of Christ ascending unto heaven and sending the Holy Spirit to enlighten the Disciples with fiery grace. Physical Leaf p481 (printed p. 475 / fol. 475r).
 
@@ -3468,7 +3468,7 @@
 
 [^1733]: Alleluia verses at Liturgy in Tone 2: *God is gone up with a shout...* and *Clap your hands, all ye nations...* (Ps. 46:5, 1 LXX). Physical Leaf p484 (printed p. 478 / fol. 478r).
 
-[^1734]: Rubric appointing the Gospel reading from St. Luke, pericope 121 (Lk. 24:36–53), recording the Lord's final blessing and Ascension into heaven; followed by the Zadostoinik rubric appointing the Heirmos of Ode 9 (*Тѧ̀ па́че ᲂу҆ма̀* / *Thee, beyond mind and word...*) throughout until the Apodosis. Physical Leaf p484 (printed p. 478 / fol. 478r).
+[^1734]: Rubric appointing the Gospel reading from St. Luke, pericope 121 (Lk. 24:36–53), recording the Lord's final blessing and Ascension into heaven; followed by the Zadostoinik rubric appointing the Irmos of Ode 9 (*Тѧ̀ па́че ᲂу҆ма̀* / *Thee, beyond mind and word...*) throughout until the Apodosis. Physical Leaf p484 (printed p. 478 / fol. 478r).
 
 [^1735]: Communion verse (*Koinonikon*) of the Ascension: *God is gone up with a shout, the Lord with the sound of a trumpet. Alleluia* (Ps. 46:5 LXX), chanted thrice. Physical Leaf p484 (printed p. 478 / fol. 478r).
 
@@ -3516,7 +3516,7 @@
 
 [^1757]: Sessional Hymn after the second stichology, Tone 8, Podoben: "The Wisdom and Word of God" (*Премꙋ́дрости сло́ва*): Christ ascending upon the clouds of heaven to sit at the right hand of the Father, awaiting the final consummation to judge the world as Righteous Judge. Physical Leaf p487 (printed p. 481 / fol. 481r).
 
-[^1758]: Rubrics governing the Canons at Matins on Friday: Psalm 50, Canon of the Feast with heirmos twice and troparia to 6 (alternating daily), and Canon of the Menaion to 4; with rubrics for Kontakia and Sessional Hymns after Odes 3 and 6, and Exapostilarion after Ode 9. Physical Leaf p487 (printed p. 481 / fol. 481r).
+[^1758]: Rubrics governing the Canons at Matins on Friday: Psalm 50, Canon of the Feast with irmos twice and troparia to 6 (alternating daily), and Canon of the Menaion to 4; with rubrics for Kontakia and Sessional Hymns after Odes 3 and 6, and Exapostilarion after Ode 9. Physical Leaf p487 (printed p. 481 / fol. 481r).
 
 [^1759]: Rubric for the Stichera at the Aposticha of Friday Matins, Tone 2, Podoben: "O House of Ephratha" (*До́ме Е҆ѵфра́ѳовъ*). Physical Leaf p487 (printed p. 481 / fol. 481r).
 
@@ -3536,7 +3536,7 @@
 
 [^1767]: Heading and rubric for the Three-Ode Canon (*Triodion*) for Friday after the Ascension, sung at Compline, Tone 4. Physical Leaf p488 (printed p. 482 / fol. 482r).
 
-[^1768]: Three-Ode Canon, Tone 4, Ode 5: Heirmos (*Нечести́вїи не ᲂу҆́зрѧтъ сла́вы твоеѧ̀* / *The ungodly shall not see Thy glory*), waking out of the night to hymn the Only-begotten, the Radiance of the Father's glory. Physical Leaf p488 (printed p. 482 / fol. 482r).
+[^1768]: Three-Ode Canon, Tone 4, Ode 5: Irmos (*Нечести́вїи не ᲂу҆́зрѧтъ сла́вы твоеѧ̀* / *The ungodly shall not see Thy glory*), waking out of the night to hymn the Only-begotten, the Radiance of the Father's glory. Physical Leaf p488 (printed p. 482 / fol. 482r).
 
 [^1769]: Ode 5, first troparion: Christ ascending into heaven without departing from the Father, sending the Comforter from heaven unto the Disciples. Physical Leaf p488 (printed p. 482 / fol. 482r).
 
@@ -3546,7 +3546,7 @@
 
 [^1772]: Ode 5, Theotokion (preceded by *Both now*): honoring the beauty of Jacob, the pure Mother of our God, with divine deeds and pious song. Physical Leaf p488 (printed p. 482 / fol. 482r).
 
-[^1773]: Three-Ode Canon, Tone 4, Ode 8: Heirmos (*И҆зба́вителю всѣ́хъ Всеси́льне* / *O Redeemer of all, Almighty One*), Who bedewed the youths in the furnace and taught all creation to praise the Lord. Physical Leaf p488 (printed p. 482 / fol. 482r).
+[^1773]: Three-Ode Canon, Tone 4, Ode 8: Irmos (*И҆зба́вителю всѣ́хъ Всеси́льне* / *O Redeemer of all, Almighty One*), Who bedewed the youths in the furnace and taught all creation to praise the Lord. Physical Leaf p488 (printed p. 482 / fol. 482r).
 
 [^1774]: Ode 8, first troparion: Christ borne upon the shoulders of the Cherubim and ascending in glory before the eyes of the Disciples. Physical Leaf p488 (printed p. 482 / fol. 482r).
 
@@ -3556,7 +3556,7 @@
 
 [^1777]: Ode 8, Theotokion (preceded by *Both now*): praising the Mother of God as the common Propitiation of the faithful, ready Help of mankind, and Bridge leading unto salvation. Physical Leaf p489 (printed p. 483 / fol. 483r).
 
-[^1778]: Three-Ode Canon, Tone 4, Ode 9: Heirmos (*Е҆́ѵа ᲂу҆́бѡ недꙋ́гомъ преслꙋша́нїа* / *Eve indeed through the affliction of disobedience*), contrasting Eve's curse with the blessing blossomed through the Virgin Mother of God. Physical Leaf p489 (printed p. 483 / fol. 483r).
+[^1778]: Three-Ode Canon, Tone 4, Ode 9: Irmos (*Е҆́ѵа ᲂу҆́бѡ недꙋ́гомъ преслꙋша́нїа* / *Eve indeed through the affliction of disobedience*), contrasting Eve's curse with the blessing blossomed through the Virgin Mother of God. Physical Leaf p489 (printed p. 483 / fol. 483r).
 
 [^1779]: Ode 9, first troparion: a cloud receiving Christ as a throne from the Mount of Olives as the Disciples plead not to be left as orphans (Jn. 14:18). Physical Leaf p489 (printed p. 483 / fol. 483r).
 
@@ -3600,7 +3600,7 @@
 
 [^1799]: Sessional Hymn after the second stichology, Tone 1, Podoben: "When the stone had been sealed": hades despoiled and the world enlightened at Christ's Resurrection, as He ascends holding all creation in His palm. Physical Leaf p491 (printed p. 485 / fol. 485r).
 
-[^1800]: Rubric for Psalm 50, the Canon of the Feast with its heirmoi to 8, the Canon of the Menaion to 4, and the Kontakion and Exapostilarion of the Feast. Physical Leaf p491 (printed p. 485 / fol. 485r).
+[^1800]: Rubric for Psalm 50, the Canon of the Feast with its irmoi to 8, the Canon of the Menaion to 4, and the Kontakion and Exapostilarion of the Feast. Physical Leaf p491 (printed p. 485 / fol. 485r).
 
 [^1801]: First Sticheron at the Aposticha of Saturday Matins, Tone 2, Podoben: "O House of Ephratha" (*До́ме Е҆ѵфра́ѳовъ*): Christ assuring His friends that He will not leave them as orphans but will send the Holy Spirit (Jn. 14:18). Physical Leaf p491 (printed p. 485 / fol. 485r).
 
@@ -3616,7 +3616,7 @@
 
 [^1807]: Rubric appointing the usual dismissal (*obychinyi otpust*) of Saturday Matins. Physical Leaf p492 (printed p. 486 / fol. 486r).
 
-[^1808]: Four-Ode Canon (*Chetveropesnets*) for Saturday after the Ascension, Tone 8, Ode 6: Heirmos (*Моли́твꙋ пролїю̀* / *I will pour out my prayer unto the Lord*). Physical Leaf p492 (printed p. 486 / fol. 486r).
+[^1808]: Four-Ode Canon (*Chetveropesnets*) for Saturday after the Ascension, Tone 8, Ode 6: Irmos (*Моли́твꙋ пролїю̀* / *I will pour out my prayer unto the Lord*). Physical Leaf p492 (printed p. 486 / fol. 486r).
 
 [^1809]: Four-Ode Canon, Ode 6, first troparion: Christ filling the earth with His glory, ascending in ineffable glory, and presenting our assumed flesh unto the Father. Physical Leaf p492 (printed p. 486 / fol. 486r).
 
@@ -3626,7 +3626,7 @@
 
 [^1812]: Four-Ode Canon, Ode 6, Theotokion (preceded by *Both now*): Christ having deified human nature through His birth from the Virgin, granting peace unto the Disciples. Physical Leaf p492 (printed p. 486 / fol. 486r).
 
-[^1813]: Four-Ode Canon, Tone 8, Ode 7: Heirmos (*Ѿтроцы є҆вре́йстїи* / *The Hebrew children boldly trod down the flame in the furnace*). Physical Leaf p492 (printed p. 486 / fol. 486r).
+[^1813]: Four-Ode Canon, Tone 8, Ode 7: Irmos (*Ѿтроцы є҆вре́йстїи* / *The Hebrew children boldly trod down the flame in the furnace*). Physical Leaf p492 (printed p. 486 / fol. 486r).
 
 [^1814]: Four-Ode Canon, Ode 7, first troparion: Christ enduring passion and death, rising on the third day, and ascending unto the heavens. Physical Leaf p492 (printed p. 486 / fol. 486r).
 
@@ -3636,7 +3636,7 @@
 
 [^1817]: Four-Ode Canon, Ode 7, Theotokion (preceded by *Both now*): the Word incarnate in the Virgin's womb without leaving the Father's bosom, delivering us from unreason. Physical Leaf p493 (printed p. 487 / fol. 487r).
 
-[^1818]: Four-Ode Canon, Tone 8, Ode 8: Heirmos (*Седмери́цею пе́щь* / *The Chaldean tyrant furiously heated the furnace sevenfold*). Physical Leaf p493 (printed p. 487 / fol. 487r).
+[^1818]: Four-Ode Canon, Tone 8, Ode 8: Irmos (*Седмери́цею пе́щь* / *The Chaldean tyrant furiously heated the furnace sevenfold*). Physical Leaf p493 (printed p. 487 / fol. 487r).
 
 [^1819]: Four-Ode Canon, Ode 8, first troparion: Christ configured in the alien nature of human flesh, ascending to appear before the Father's face while celestial hierarchies glorify Him. Physical Leaf p493 (printed p. 487 / fol. 487r).
 
@@ -3646,7 +3646,7 @@
 
 [^1822]: Four-Ode Canon, Ode 8, Theotokion (preceded by *Both now*): invoking the All-pure Theotokos to cleanse soul and sin through the healing fountain of her Childbearing. Physical Leaf p493 (printed p. 487 / fol. 487r).
 
-[^1823]: Four-Ode Canon, Tone 8, Ode 9: Heirmos (*Оу҆страши́сѧ всѧ́къ слꙋ́хъ* / *Every hearing was struck with awe*). Physical Leaf p493 (printed p. 487 / fol. 487r).
+[^1823]: Four-Ode Canon, Tone 8, Ode 9: Irmos (*Оу҆страши́сѧ всѧ́къ слꙋ́хъ* / *Every hearing was struck with awe*). Physical Leaf p493 (printed p. 487 / fol. 487r).
 
 [^1824]: Four-Ode Canon, Ode 9, first troparion: the spiritual gates lifted up as the King of glory enters unto the Father with mortal human nature. Physical Leaf p493 (printed p. 487 / fol. 487r).
 
@@ -3790,7 +3790,7 @@
 
 [^1894]: Matins Resurrection Gospel 10 (Jn. 21:1–14, pericope 96): The appearance of the risen Christ to His disciples by the Sea of Tiberias. Physical Leaf p502 (printed p. 496).
 
-[^1895]: Heirmos of Ode 1 of the Resurrection Canon, Tone 6 (*When Israel traversed the deep on foot as upon dry land...*): Recalling the crossing of the Red Sea and the drowning of Pharaoh as an archetype of Christ's Paschal victory. Physical Leaf p502 (printed p. 496).
+[^1895]: Irmos of Ode 1 of the Resurrection Canon, Tone 6 (*When Israel traversed the deep on foot as upon dry land...*): Recalling the crossing of the Red Sea and the drowning of Pharaoh as an archetype of Christ's Paschal victory. Physical Leaf p502 (printed p. 496).
 
 [^1896]: First Resurrection troparion of Ode 1, Tone 6: Christ fulfilling the Father's good pleasure by extending His hands upon the Cross. Physical Leaf p502 (printed p. 496).
 
@@ -3798,7 +3798,7 @@
 
 [^1898]: Theotokion of Ode 1 of the Resurrection Canon, Tone 6: The Mother of God receiving her Creator incarnate from her seedless womb, shown forth as Sovereign Lady of creatures. Physical Leaf p502 (printed p. 496).
 
-[^1899]: Heirmos of Ode 1 of the Canon of the Ascension, Tone 5 (*Unto God the Savior...*): Chanting a song of victory unto Christ Who ascended upon the shoulders of the Cherubim and seated mankind at the right hand of the Father. Physical Leaf p502 (printed p. 496).
+[^1899]: Irmos of Ode 1 of the Canon of the Ascension, Tone 5 (*Unto God the Savior...*): Chanting a song of victory unto Christ Who ascended upon the shoulders of the Cherubim and seated mankind at the right hand of the Father. Physical Leaf p502 (printed p. 496).
 
 [^1900]: First troparion of Ode 1 of the Canon of the Ascension, Tone 5: The angelic hosts marveling as they behold Christ the Mediator ascending in the flesh into the highest. Physical Leaf p502 (printed p. 496).
 
@@ -3814,9 +3814,9 @@
 
 [^1906]: Theotokion of Ode 1 of the Canon of the Fathers, Tone 6 (*Both now*): The all-honorable Queen standing before her Son and God, interceding for our spiritual salvation. Physical Leaf p503 (printed p. 497).
 
-[^1907]: Katavasia of Ode 1: Incipit of the first heirmos of the Iambic Canon of Pentecost (*Covered by divine darkness, the slow of tongue...*). Physical Leaf p503 (printed p. 497).
+[^1907]: Katavasia of Ode 1: Incipit of the first irmos of the Iambic Canon of Pentecost (*Covered by divine darkness, the slow of tongue...*). Physical Leaf p503 (printed p. 497).
 
-[^1908]: Heirmos of Ode 3 of the Resurrection Canon, Tone 6 (*There is none holy as Thou, O Lord my God...*): Based on the Canticle of Hannah (1 Sam. 2:2 / 1 Kgs. 2:2 LXX), exalting the horn of the faithful and establishing them upon the rock of confession. Physical Leaf p503 (printed p. 497).
+[^1908]: Irmos of Ode 3 of the Resurrection Canon, Tone 6 (*There is none holy as Thou, O Lord my God...*): Based on the Canticle of Hannah (1 Sam. 2:2 / 1 Kgs. 2:2 LXX), exalting the horn of the faithful and establishing them upon the rock of confession. Physical Leaf p503 (printed p. 497).
 
 [^1909]: First Resurrection troparion of Ode 3, Tone 6: Creation trembling at the crucifixion of God in the flesh, yet upheld by His sustaining hand. Physical Leaf p503 (printed p. 497).
 
@@ -3824,7 +3824,7 @@
 
 [^1911]: Theotokion of Ode 3 of the Resurrection Canon, Tone 6: The miraculous conception of God in the womb beyond the laws of nature, the Virgin remaining ever-Virgin. Physical Leaf p503 (printed p. 497).
 
-[^1912]: First troparion of Ode 3 of the Canon of the Ascension, Tone 5 (Heirmos: *By the power of Thy Cross, O Christ*): Christ ascending unto the Father and exalting human nature by His divine dispensation. Physical Leaf p503 (printed p. 497).
+[^1912]: First troparion of Ode 3 of the Canon of the Ascension, Tone 5 (Irmos: *By the power of Thy Cross, O Christ*): Christ ascending unto the Father and exalting human nature by His divine dispensation. Physical Leaf p503 (printed p. 497).
 
 [^1913]: Second troparion of Ode 3 of the Canon of the Ascension, Tone 5: The angelic ranks, seeing human nature ascending together with Christ, unceasingly marveling and praising Him. Physical Leaf p503 (printed p. 497).
 
@@ -3832,7 +3832,7 @@
 
 [^1915]: Theotokion of Ode 3 of the Canon of the Ascension, Tone 5: Prayer to the pure Virgin to deliver those who hymn her as Mother of God from the snare of the devil. Physical Leaf p504 (printed p. 498).
 
-[^1916]: First troparion of Ode 3 of the Canon of the Holy Fathers, Tone 6 (chanted twice; Heirmos: *There is none holy as Thou, O Lord*): Senseless Arius severed by the sword of the Fathers for blasphemously attributing flux, passion, and division to the divine Generation. Physical Leaf p504 (printed p. 498).
+[^1916]: First troparion of Ode 3 of the Canon of the Holy Fathers, Tone 6 (chanted twice; Irmos: *There is none holy as Thou, O Lord*): Senseless Arius severed by the sword of the Fathers for blasphemously attributing flux, passion, and division to the divine Generation. Physical Leaf p504 (printed p. 498).
 
 [^1917]: Second troparion of Ode 3 of the Canon of the Holy Fathers, Tone 6 (chanted twice): The Fathers typified by patriarch Abraham (Gen. 14), spiritually warring and overthrowing Christ's raging enemies by His power. Physical Leaf p504 (printed p. 498).
 
@@ -3840,7 +3840,7 @@
 
 [^1919]: Theotokion of Ode 3 of the Canon of the Fathers, Tone 6 (*Both now*): Earthly tongues failing to praise the Virgin worthily, from whom Christ the Life-Giver was pleased to be incarnate without seed. Physical Leaf p504 (printed p. 498).
 
-[^1920]: Katavasia of Ode 3: Incipit of the second heirmos of the Iambic Canon of Pentecost (*Burst asunder the bonds of the childless womb...*). Physical Leaf p504 (printed p. 498).
+[^1920]: Katavasia of Ode 3: Incipit of the second irmos of the Iambic Canon of Pentecost (*Burst asunder the bonds of the childless womb...*). Physical Leaf p504 (printed p. 498).
 
 [^1921]: Rubric directing the chanting of the Kontakion and Ikos of the Ascension (Tone 6: *Having fulfilled the dispensation for our sake...*), referring to folio 472 (Physical Leaf p478). Physical Leaf p504 (printed p. 498).
 
@@ -3850,7 +3850,7 @@
 
 [^1924]: Sessional Hymn of the Ascension (*Both now*), Tone 4, the same Podoben: Christ seated at the right hand of the Father without separation, promising the descent of the Holy Spirit to enlighten the faithful. Physical Leaf p504 (printed p. 498).
 
-[^1925]: Heirmos of Ode 4 of the Resurrection Canon, Tone 6 (*Christ is my power, God and Lord...*): The Church keeping festival and singing with a pure mind, based on the Canticle of Habakkuk (Hab. 3:2 LXX). Physical Leaf p504 (printed p. 498).
+[^1925]: Irmos of Ode 4 of the Resurrection Canon, Tone 6 (*Christ is my power, God and Lord...*): The Church keeping festival and singing with a pure mind, based on the Canticle of Habakkuk (Hab. 3:2 LXX). Physical Leaf p504 (printed p. 498).
 
 [^1926]: First Resurrection troparion of Ode 4, Tone 6: The Tree of life blossoming forth through the Cross, watered by Blood and water from Christ's incorruptible Side. Physical Leaf p504 (printed p. 498).
 
@@ -3858,7 +3858,7 @@
 
 [^1928]: Theotokion of Ode 4 of the Resurrection Canon, Tone 6: The incomprehensible and ineffable mystery of the Virgin's divine childbearing for earth and heaven. Physical Leaf p505 (printed p. 499).
 
-[^1929]: First troparion of Ode 4 of the Canon of the Ascension, Tone 5 (Heirmos: *I heard the report of the power of the Cross*): Christ ascending in glory and promising to send the Comforter from the Father. Physical Leaf p505 (printed p. 499).
+[^1929]: First troparion of Ode 4 of the Canon of the Ascension, Tone 5 (Irmos: *I heard the report of the power of the Cross*): Christ ascending in glory and promising to send the Comforter from the Father. Physical Leaf p505 (printed p. 499).
 
 [^1930]: Second troparion of Ode 4 of the Canon of the Ascension, Tone 5: The angelic hosts filled with wonder as the Savior ascends in the flesh to the Father. Physical Leaf p505 (printed p. 499).
 
@@ -3866,7 +3866,7 @@
 
 [^1932]: Theotokion of Ode 4 of the Canon of the Ascension, Tone 5: Mary truly becoming Mother while remaining Virgin, greeted with the archangelic "Rejoice." Physical Leaf p505 (printed p. 499).
 
-[^1933]: First troparion of Ode 4 of the Canon of the Holy Fathers, Tone 6 (chanted twice; Heirmos: *Christ is my power*): Arius expelled from the Church by synodical decree as a rotten, gangrenous limb. Physical Leaf p505 (printed p. 499).
+[^1933]: First troparion of Ode 4 of the Canon of the Holy Fathers, Tone 6 (chanted twice; Irmos: *Christ is my power*): Arius expelled from the Church by synodical decree as a rotten, gangrenous limb. Physical Leaf p505 (printed p. 499).
 
 [^1934]: Second troparion of Ode 4 of the Canon of the Holy Fathers, Tone 6 (chanted twice): The Fathers victorious over heretics, proclaiming the Son consubstantial with the Father and the Holy Spirit. Physical Leaf p505 (printed p. 499).
 
@@ -3874,9 +3874,9 @@
 
 [^1936]: Theotokion of Ode 4 of the Canon of the Fathers, Tone 6 (*Both now*): The tasting of the forbidden fruit brought death, but the Tree of Life born of the Virgin restores mankind to paradise. Physical Leaf p505 (printed p. 499).
 
-[^1937]: Katavasia of Ode 4: Incipit of the third heirmos of the Iambic Canon of Pentecost (*O King of kings, alone from the Alone...*). Physical Leaf p505 (printed p. 499).
+[^1937]: Katavasia of Ode 4: Incipit of the third irmos of the Iambic Canon of Pentecost (*O King of kings, alone from the Alone...*). Physical Leaf p505 (printed p. 499).
 
-[^1938]: Heirmos of Ode 5 of the Resurrection Canon, Tone 6 (*With Thy divine light, O Good One, illumine...*): Morning prayer based on Isaiah 26:9 LXX, calling upon Christ to dispel the darkness of sin. Physical Leaf p505 (printed p. 499).
+[^1938]: Irmos of Ode 5 of the Resurrection Canon, Tone 6 (*With Thy divine light, O Good One, illumine...*): Morning prayer based on Isaiah 26:9 LXX, calling upon Christ to dispel the darkness of sin. Physical Leaf p505 (printed p. 499).
 
 [^1939]: First Resurrection troparion of Ode 5, Tone 6: The Cherubim and flaming sword yielding before the Cross, granting the penitent thief entry into paradise (Lk. 23:43). Physical Leaf p505 (printed p. 499).
 
@@ -3884,7 +3884,7 @@
 
 [^1941]: Theotokion of Ode 5 of the Resurrection Canon, Tone 6: Confession of the Virgin as true Theotokos and invincible advocate for the salvation of the world. Physical Leaf p505 (printed p. 499).
 
-[^1942]: First troparion of Ode 5 of the Canon of the Ascension, Tone 5 (Heirmos: *Dawning early we cry aloud unto Thee, O Lord*): Christ filling all creation with joy and ascending in the flesh unto the celestial powers. Physical Leaf p506 (printed p. 500).
+[^1942]: First troparion of Ode 5 of the Canon of the Ascension, Tone 5 (Irmos: *Dawning early we cry aloud unto Thee, O Lord*): Christ filling all creation with joy and ascending in the flesh unto the celestial powers. Physical Leaf p506 (printed p. 500).
 
 [^1943]: Second troparion of Ode 5 of the Canon of the Ascension, Tone 5: The escorting Angels commanding the heavenly gates to be opened for the ascending King of glory. Physical Leaf p506 (printed p. 500).
 
@@ -3892,7 +3892,7 @@
 
 [^1945]: Theotokion of Ode 5 of the Canon of the Ascension, Tone 5: Hymning Mary as Virgin even after childbirth, having borne God the Word in the flesh. Physical Leaf p506 (printed p. 500).
 
-[^1946]: First troparion of Ode 5 of the Canon of the Holy Fathers, Tone 6 (chanted twice; Heirmos: *With Thy divine light*): Praising the feet of the heralds of peace (cf. Is. 52:7 / Rom. 10:15) who proclaim Christ as the Peace that surpasses all understanding (Phil. 4:7). Physical Leaf p506 (printed p. 500).
+[^1946]: First troparion of Ode 5 of the Canon of the Holy Fathers, Tone 6 (chanted twice; Irmos: *With Thy divine light*): Praising the feet of the heralds of peace (cf. Is. 52:7 / Rom. 10:15) who proclaim Christ as the Peace that surpasses all understanding (Phil. 4:7). Physical Leaf p506 (printed p. 500).
 
 [^1947]: Second troparion of Ode 5 of the Canon of the Holy Fathers, Tone 6 (chanted twice): The Fathers proclaiming Christ as the Wisdom, Power, and hypostatic Word of the Father. Physical Leaf p506 (printed p. 500).
 
@@ -3900,9 +3900,9 @@
 
 [^1949]: Theotokion of Ode 5 of the Canon of the Fathers, Tone 6 (*Both now*): The Mother of God as the golden lampstand bearing Christ, the Sun of righteousness, upon the world. Physical Leaf p506 (printed p. 500).
 
-[^1950]: Katavasia of Ode 5: Incipit of the fourth heirmos of the Iambic Canon of Pentecost (*The purifying cleansing of sins through the fire of the Spirit...*). Physical Leaf p506 (printed p. 500).
+[^1950]: Katavasia of Ode 5: Incipit of the fourth irmos of the Iambic Canon of Pentecost (*The purifying cleansing of sins through the fire of the Spirit...*). Physical Leaf p506 (printed p. 500).
 
-[^1951]: Heirmos of Ode 6 of the Resurrection Canon, Tone 6 (*Beholding the sea of life surging...*): Based on the prayer of Jonah (Jon. 2:2–9), crying unto Christ to lead life up from corruption. Physical Leaf p506 (printed p. 500).
+[^1951]: Irmos of Ode 6 of the Resurrection Canon, Tone 6 (*Beholding the sea of life surging...*): Based on the prayer of Jonah (Jon. 2:2–9), crying unto Christ to lead life up from corruption. Physical Leaf p506 (printed p. 500).
 
 [^1952]: First Resurrection troparion of Ode 6, Tone 6: The curse blotted out by the nails and the handwriting of Adam's debt torn asunder by the spear (Col. 2:14). Physical Leaf p506 (printed p. 500).
 
@@ -3910,7 +3910,7 @@
 
 [^1954]: Theotokion of Ode 6 of the Resurrection Canon, Tone 6: Invocation of the Mother of God, who bore the Helmsman of the universe, to calm the storm of sinful passions. Physical Leaf p506 (printed p. 500).
 
-[^1955]: First troparion of Ode 6 of the Canon of the Ascension, Tone 5 (Heirmos: *The deep encompassed me*): The Apostles leaping for joy and awed with holy fear as they behold the Creator ascending into heaven. Physical Leaf p506 (printed p. 500).
+[^1955]: First troparion of Ode 6 of the Canon of the Ascension, Tone 5 (Irmos: *The deep encompassed me*): The Apostles leaping for joy and awed with holy fear as they behold the Creator ascending into heaven. Physical Leaf p506 (printed p. 500).
 
 [^1956]: Second troparion of Ode 6 of the Canon of the Ascension, Tone 5: The Angels assuring the Apostles that Christ shall return in the flesh in the same manner as He ascended (Acts 1:11). Physical Leaf p506 (printed p. 500).
 
@@ -3918,7 +3918,7 @@
 
 [^1958]: Theotokion of Ode 6 of the Canon of the Ascension, Tone 5: Typological figures of the Theotokos as the burning Bush, the Holy Mountain, the heavenly Ladder, and the sealed Gate. Physical Leaf p507 (printed p. 501).
 
-[^1959]: First troparion of Ode 6 of the Canon of the Holy Fathers, Tone 6 (chanted twice; Heirmos: *Beholding the sea of life*): The heresiarch Arius, named after madness (*Areios*), suffering the miserable fate of Judas by bursting asunder (Acts 1:18). Physical Leaf p507 (printed p. 501).
+[^1959]: First troparion of Ode 6 of the Canon of the Holy Fathers, Tone 6 (chanted twice; Irmos: *Beholding the sea of life*): The heresiarch Arius, named after madness (*Areios*), suffering the miserable fate of Judas by bursting asunder (Acts 1:18). Physical Leaf p507 (printed p. 501).
 
 [^1960]: Second troparion of Ode 6 of the Canon of the Holy Fathers, Tone 6 (chanted twice): The synodical proclamation of the Son as the only-begotten Radiance (*apaugasma*) shining from the Father's essence before all ages. Physical Leaf p507 (printed p. 501).
 
@@ -3926,7 +3926,7 @@
 
 [^1962]: Theotokion of Ode 6 of the Canon of the Fathers, Tone 6 (*Both now*): Moses prefiguring the Virgin as the Ark of the Covenant, the Table of showbread, the Lampstand, and the golden Jar of manna (Heb. 9:4). Physical Leaf p507 (printed p. 501).
 
-[^1963]: Katavasia of Ode 6: Incipit of the fifth heirmos of the Iambic Canon of Pentecost (*A cleansing and salvation unto us, O Christ Master...*). Physical Leaf p507 (printed p. 501).
+[^1963]: Katavasia of Ode 6: Incipit of the fifth irmos of the Iambic Canon of Pentecost (*A cleansing and salvation unto us, O Christ Master...*). Physical Leaf p507 (printed p. 501).
 
 [^1964]: Kontakion of the Holy Fathers, Tone 8, Podoben: "As first-fruits of nature" (Ꙗ҆́кѡ нача́тки): The apostolic preaching and conciliar dogmas sealing the one robe of truth woven from heavenly theology. Physical Leaf p507 (printed p. 501).
 
@@ -3942,7 +3942,7 @@
 
 [^1970]: Concluding prayer of the Synaxarion invoking the intercessions of the 318 Holy Fathers of Nicaea. Physical Leaf p508 (printed p. 502).
 
-[^1971]: Heirmos of Ode 7 of the Resurrection Canon, Tone 6 (*The Angel made the furnace dew-yielding...*): Based on the Canticle of the Three Holy Youths (Dan. 3:49–50 LXX), the angel transforming the fiery furnace into a dewy breeze. Physical Leaf p509 (printed p. 503).
+[^1971]: Irmos of Ode 7 of the Resurrection Canon, Tone 6 (*The Angel made the furnace dew-yielding...*): Based on the Canticle of the Three Holy Youths (Dan. 3:49–50 LXX), the angel transforming the fiery furnace into a dewy breeze. Physical Leaf p509 (printed p. 503).
 
 [^1972]: First Resurrection troparion of Ode 7, Tone 6: The sun darkening at the crucifixion of the Creator, clothing nature in mourning (Mt. 27:45). Physical Leaf p509 (printed p. 503).
 
@@ -3950,7 +3950,7 @@
 
 [^1974]: Triadikon (Trinity hymn) of Ode 7, Tone 6: Glorifying the consubstantial, three-hypostatic Godhead, the boundless ocean of divine light. Physical Leaf p509 (printed p. 503).
 
-[^1975]: First troparion of Ode 7 of the Canon of the Ascension, Tone 5 (Heirmos: *In the fiery furnace*): Christ ascending upon radiant clouds to save the world. Physical Leaf p509 (printed p. 503).
+[^1975]: First troparion of Ode 7 of the Canon of the Ascension, Tone 5 (Irmos: *In the fiery furnace*): Christ ascending upon radiant clouds to save the world. Physical Leaf p509 (printed p. 503).
 
 [^1976]: Second troparion of Ode 7 of the Canon of the Ascension, Tone 5: Christ carrying straying human nature upon His shoulders and presenting it unto the Father. Physical Leaf p509 (printed p. 503).
 
@@ -3958,7 +3958,7 @@
 
 [^1978]: Theotokion of Ode 7 of the Canon of the Ascension, Tone 5: Christ presenting human nature, previously slain by sin but renewed through His incarnation, unto His Father. Physical Leaf p509 (printed p. 503).
 
-[^1979]: First troparion of Ode 7 of the Canon of the Holy Fathers, Tone 6 (Heirmos: *The Angel made the furnace dew-yielding*): The orthodox Fathers refuting Arius who blasphemously spoke against the transcendent height of the Son of God. Physical Leaf p509 (printed p. 503).
+[^1979]: First troparion of Ode 7 of the Canon of the Holy Fathers, Tone 6 (Irmos: *The Angel made the furnace dew-yielding*): The orthodox Fathers refuting Arius who blasphemously spoke against the transcendent height of the Son of God. Physical Leaf p509 (printed p. 503).
 
 [^1980]: Second troparion of Ode 7 of the Canon of the Holy Fathers, Tone 6 (chanted twice): The Fathers imitating the theology of St. John the Theologian (the "Son of Thunder", Mk. 3:17) and proclaiming the Word co-unoriginate with the Father. Physical Leaf p509 (printed p. 503).
 
@@ -3966,9 +3966,9 @@
 
 [^1982]: Theotokion of Ode 7 of the Canon of the Fathers, Tone 6 (*Both now*): The burning furnace which spared the three youths typifying the Virgin's womb unconsumed by the divine Fire. Physical Leaf p509 (printed p. 503).
 
-[^1983]: Katavasia of Ode 7: Incipit of the sixth heirmos of the Iambic Canon of Pentecost (*The concordant music of instruments sounded forth...*). Physical Leaf p509 (printed p. 503).
+[^1983]: Katavasia of Ode 7: Incipit of the sixth irmos of the Iambic Canon of Pentecost (*The concordant music of instruments sounded forth...*). Physical Leaf p509 (printed p. 503).
 
-[^1984]: Heirmos of Ode 8 of the Resurrection Canon, Tone 6 (*From the flame Thou didst pour forth dew for the venerable ones...*): God accomplishing His will effortlessly, dew poured in Babylon and Elijah's sacrifice consumed on Mount Carmel (1 Kgs. 18:38). Physical Leaf p510 (printed p. 504).
+[^1984]: Irmos of Ode 8 of the Resurrection Canon, Tone 6 (*From the flame Thou didst pour forth dew for the venerable ones...*): God accomplishing His will effortlessly, dew poured in Babylon and Elijah's sacrifice consumed on Mount Carmel (1 Kgs. 18:38). Physical Leaf p510 (printed p. 504).
 
 [^1985]: First Resurrection troparion of Ode 8, Tone 6: The ancient slayers of the prophets becoming the slayers of God through envy, lifting Christ upon the Cross. Physical Leaf p510 (printed p. 504).
 
@@ -3976,7 +3976,7 @@
 
 [^1987]: Theotokion of Ode 8 of the Resurrection Canon, Tone 6: Conceived from the radiant Word, the Transcendent One born of the Virgin by the indwelling of the Holy Spirit. Physical Leaf p510 (printed p. 504).
 
-[^1988]: First troparion of Ode 8 of the Canon of the Ascension, Tone 5 (Heirmos: *From the Father before the ages*): Priests and people exalting Christ the Life-Giver Who ascended in two natures into heaven and sits with the Father. Physical Leaf p510 (printed p. 504).
+[^1988]: First troparion of Ode 8 of the Canon of the Ascension, Tone 5 (Irmos: *From the Father before the ages*): Priests and people exalting Christ the Life-Giver Who ascended in two natures into heaven and sits with the Father. Physical Leaf p510 (printed p. 504).
 
 [^1989]: Second troparion of Ode 8 of the Canon of the Ascension, Tone 5: Christ redeeming creation from the bondage of idolatry and presenting it liberated unto the Father. Physical Leaf p510 (printed p. 504).
 
@@ -3984,7 +3984,7 @@
 
 [^1991]: Theotokion of Ode 8 of the Canon of the Ascension, Tone 5: Mary shown higher than the Cherubim by bearing in her womb Him Who is borne upon the angelic throne. Physical Leaf p510 (printed p. 504).
 
-[^1992]: First troparion of Ode 8 of the Canon of the Holy Fathers, Tone 6 (chanted twice; Heirmos: *From the flame Thou didst pour forth dew*): The faithful Shepherds enlightened by the radiance of the Godhead, confessing Christ as Maker and Lord. Physical Leaf p510 (printed p. 504).
+[^1992]: First troparion of Ode 8 of the Canon of the Holy Fathers, Tone 6 (chanted twice; Irmos: *From the flame Thou didst pour forth dew*): The faithful Shepherds enlightened by the radiance of the Godhead, confessing Christ as Maker and Lord. Physical Leaf p510 (printed p. 504).
 
 [^1993]: Second troparion of Ode 8 of the Canon of the Holy Fathers, Tone 6 (chanted twice): The conciliar college of Shepherds teaching all to worship the uncreated Trinity. Physical Leaf p510 (printed p. 504).
 
@@ -3992,11 +3992,11 @@
 
 [^1995]: Theotokion of Ode 8 of the Canon of the Fathers, Tone 6 (*Both now*): The Prophets foreseeing the Mother of the Word in types and shadows, Christ going forth in two natures. Physical Leaf p510 (printed p. 504).
 
-[^1996]: Concluding verse and rubric of Ode 8 (*We praise, bless, and worship the Lord...*) directing the chanting of the Katavasia of Ode 8 (the seventh heirmos of the Iambic Canon of Pentecost: *Looses the burning bonds...*). Physical Leaf p510 (printed p. 504).
+[^1996]: Concluding verse and rubric of Ode 8 (*We praise, bless, and worship the Lord...*) directing the chanting of the Katavasia of Ode 8 (the seventh irmos of the Iambic Canon of Pentecost: *Looses the burning bonds...*). Physical Leaf p510 (printed p. 504).
 
-[^1997]: Katavasia of Ode 8 of Matins for the Sunday of the Holy Fathers, citing the seventh heirmos of the Iambic Canon of Pentecost: *Looses the burning bonds of the flame...* Physical Leaf p511 (printed p. 505).
+[^1997]: Katavasia of Ode 8 of Matins for the Sunday of the Holy Fathers, citing the seventh irmos of the Iambic Canon of Pentecost: *Looses the burning bonds of the flame...* Physical Leaf p511 (printed p. 505).
 
-[^1998]: Heirmos of Ode 9 of the Resurrection Canon, Tone 6: God invisible to men and Angels, becoming visible through the Incarnation from the all-pure Virgin. Physical Leaf p511 (printed p. 505).
+[^1998]: Irmos of Ode 9 of the Resurrection Canon, Tone 6: God invisible to men and Angels, becoming visible through the Incarnation from the all-pure Virgin. Physical Leaf p511 (printed p. 505).
 
 [^1999]: First Resurrectional troparion of Ode 9, Tone 6: Christ remaining impassible in His divinity while partaking of suffering in the flesh to deliver mankind from passions. Physical Leaf p511 (printed p. 505).
 
@@ -4004,7 +4004,7 @@
 
 [^2001]: Triadikon of Ode 9, Tone 6: Confessing with pure lips the one indivisible and all-powerful Trinity: Father, Son, and Holy Spirit. Physical Leaf p511 (printed p. 505).
 
-[^2002]: Heirmos of Ode 9 of the Canon of the Ascension, Tone 4: Magnifying the Mother of God, who gave birth in time unto the Timeless One. Physical Leaf p511 (printed p. 505).
+[^2002]: Irmos of Ode 9 of the Canon of the Ascension, Tone 4: Magnifying the Mother of God, who gave birth in time unto the Timeless One. Physical Leaf p511 (printed p. 505).
 
 [^2003]: First troparion of Ode 9 of the Ascension Canon: The Apostles exulting with fear and joy as they behold Christ God ascending to heaven. Physical Leaf p511 (printed p. 505).
 
@@ -4014,7 +4014,7 @@
 
 [^2006]: Theotokion of Ode 9 of the Ascension Canon: The Virgin Mother magnifying her Son and God as He ascends from earth in the sight of the Apostles. Physical Leaf p511 (printed p. 505).
 
-[^2007]: Heirmos of Ode 9 of the Canon of the Holy Fathers, Tone 6: Repeating the melody and meter of the first canon's ninth heirmos. Physical Leaf p511 (printed p. 505).
+[^2007]: Irmos of Ode 9 of the Canon of the Holy Fathers, Tone 6: Repeating the melody and meter of the first canon's ninth irmos. Physical Leaf p511 (printed p. 505).
 
 [^2008]: First troparion of Ode 9 of the Canon of the Fathers, Tone 6 (chanted twice): Christ assembling the Holy Fathers as conciliar defenders armed with the power of the Spirit. Physical Leaf p511 (printed p. 505).
 
@@ -4024,7 +4024,7 @@
 
 [^2011]: Theotokion of Ode 9 of the Canon of the Fathers (*Both now*), Tone 6: The grant of resurrection to the dead through the Incarnation of Life from the Virgin. Physical Leaf p512 (printed p. 506).
 
-[^2012]: Katavasia of Ode 9 of Matins for the Sunday of the Holy Fathers, citing the ninth heirmos of the Iambic Canon of Pentecost: *Rejoice, O Queen, glory of mothers and virgins...* Physical Leaf p512 (printed p. 506).
+[^2012]: Katavasia of Ode 9 of Matins for the Sunday of the Holy Fathers, citing the ninth irmos of the Iambic Canon of Pentecost: *Rejoice, O Queen, glory of mothers and virgins...* Physical Leaf p512 (printed p. 506).
 
 [^2013]: Liturgical acclamation and psalm verse (*Exalt ye the Lord our God, and worship at His footstool; for He is holy*, Ps. 98:5 LXX) chanted thrice after the Canons in the tone of the Resurrection Exapostilarion. Physical Leaf p512 (printed p. 506).
 
@@ -4034,7 +4034,7 @@
 
 [^2016]: Exapostilarion of the Ascension (*Both now*): Christ ascending to sit beside the Father as the Angels herald His return to the primal glory. Physical Leaf p512 (printed p. 506).
 
-[^2017]: Rubric for the Praises (Lauds, Psa. 148–150 LXX): Setting 8 stichoi and combining 4 stichera of the Resurrection (Tone 6) with 4 of the Holy Fathers. Physical Leaf p512 (printed p. 506).
+[^2017]: Rubric for the Praises (Praises, Psa. 148–150 LXX): Setting 8 stichoi and combining 4 stichera of the Resurrection (Tone 6) with 4 of the Holy Fathers. Physical Leaf p512 (printed p. 506).
 
 [^2018]: First Resurrectional Sticheron at the Praises, Tone 6: Christ's Cross as the source of life and resurrection for His people. Physical Leaf p512 (printed p. 506).
 
@@ -4124,7 +4124,7 @@
 
 [^2061]: Doxasticon at the Aposticha of Matins (*Glory... Both now...*), Tone 6: Christ ascending from the Mount of Olives and seating His humanity at the right hand of the Father. Physical Leaf p517 (printed p. 511).
 
-[^2062]: Heirmos of Ode 1 of the Three-Ode Canon (Tripesnets) for Monday after the Sunday of the Holy Fathers, Tone 1 (Exod. 15:6): The victorious right hand of God delivering Israel through the Red Sea. Physical Leaf p517 (printed p. 511).
+[^2062]: Irmos of Ode 1 of the Three-Ode Canon (Tripesnets) for Monday after the Sunday of the Holy Fathers, Tone 1 (Exod. 15:6): The victorious right hand of God delivering Israel through the Red Sea. Physical Leaf p517 (printed p. 511).
 
 [^2063]: First troparion of Ode 1 of the Three-Ode Canon, Tone 1: The Angels who once could not fathom Christ's descent to earth now acclaiming Him as King of powers. Physical Leaf p517 (printed p. 511).
 
@@ -4134,7 +4134,7 @@
 
 [^2066]: Theotokion of Ode 1 of the Three-Ode Canon (*Both now*), Tone 1: The Mother of God exalted above the angelic ranks for clothing the Word in flesh. Physical Leaf p517 (printed p. 511).
 
-[^2067]: Heirmos of Ode 8 of the Three-Ode Canon, Tone 1: The Three Holy Children delivered from the fiery furnace in Babylon (Dan. 3). Physical Leaf p518 (printed p. 512).
+[^2067]: Irmos of Ode 8 of the Three-Ode Canon, Tone 1: The Three Holy Children delivered from the fiery furnace in Babylon (Dan. 3). Physical Leaf p518 (printed p. 512).
 
 [^2068]: First troparion of Ode 8 of the Three-Ode Canon, Tone 1: Christ ascending to the Father of light and promising the descent of the Holy Spirit. Physical Leaf p518 (printed p. 512).
 
@@ -4144,7 +4144,7 @@
 
 [^2071]: Theotokion of Ode 8 of the Three-Ode Canon (*Both now*), Tone 1: The Virgin as untilled field bringing forth the heavenly Bread of Life to feed all creation. Physical Leaf p518 (printed p. 512).
 
-[^2072]: Heirmos of Ode 9 of the Three-Ode Canon, Tone 1 (Exod. 3:2): The unburnt bush typifying the Virgin's virginal childbearing. Physical Leaf p518 (printed p. 512).
+[^2072]: Irmos of Ode 9 of the Three-Ode Canon, Tone 1 (Exod. 3:2): The unburnt bush typifying the Virgin's virginal childbearing. Physical Leaf p518 (printed p. 512).
 
 [^2073]: First troparion of Ode 9 of the Three-Ode Canon, Tone 1: Christ enduring passion and death, rising in glory, and ascending to His unoriginate Father. Physical Leaf p518 (printed p. 512).
 
@@ -4180,7 +4180,7 @@
 
 [^2089]: Sessional Hymn after the second stichology of Matins, Tone 3 (Melodic model: *Beholding the beauty of thy virginity*): Chanted twice; Christ deifying human nature and ascending into the heavens with great glory. Physical Leaf p520 (printed p. 514).
 
-[^2090]: Rubric at Matins of Tuesday after the Sunday of the Holy Fathers, prescribing Psalm 50, Canon of the Feast with heirmos to 10 and Menaion to 4, Kontakion, Exapostilarion, and Aposticha stichera of the Ascension. Note that the 1907 Lviv printer erroneously repeated the running headline *Во Вто́рникъ по Недѣ́ли ст҃ы́хъ Ѻ҆тє́цъ ве́черъ* at the top of folio 515 recto (Physical Leaf p521), whereas the page continues Tuesday Matins; the actual Tuesday evening service begins on folio 517 recto (Physical Leaf p523). Physical Leaf p521 (printed p. 515).
+[^2090]: Rubric at Matins of Tuesday after the Sunday of the Holy Fathers, prescribing Psalm 50, Canon of the Feast with irmos to 10 and Menaion to 4, Kontakion, Exapostilarion, and Aposticha stichera of the Ascension. Note that the 1907 Lviv printer erroneously repeated the running headline *Во Вто́рникъ по Недѣ́ли ст҃ы́хъ Ѻ҆тє́цъ ве́черъ* at the top of folio 515 recto (Physical Leaf p521), whereas the page continues Tuesday Matins; the actual Tuesday evening service begins on folio 517 recto (Physical Leaf p523). Physical Leaf p521 (printed p. 515).
 
 [^2091]: First Sticheron at the Aposticha of Matins, Tone 2 (Melodic model: *O House of Ephratha*): Christ reassuring His disciples that He will not leave them orphans, but will send the Holy Spirit. Physical Leaf p521 (printed p. 515).
 
@@ -4190,7 +4190,7 @@
 
 [^2094]: Doxasticon at the Aposticha of Matins (*Glory... Both now...*), Tone 6: Elaborate hymn depicting the clouds bearing Christ's flesh, the opening of celestial gates (Ps. 23:7 LXX), angelic rejoicing, and the Apostles' supplication for the guiding Holy Spirit. Physical Leaf p521 (printed p. 515).
 
-[^2095]: Three-Ode Canon [Tripesnets] for Tuesday after the Sunday of the Holy Fathers, Tone 2, Ode 2, Heirmos (Canticle of Moses, Deut. 32:39): God the Savior Who delivered Israel in the sea and wilderness, and drew fallen humanity to Himself through boundless mercy. Physical Leaf p521 (printed p. 515).
+[^2095]: Three-Ode Canon [Tripesnets] for Tuesday after the Sunday of the Holy Fathers, Tone 2, Ode 2, Irmos (Canticle of Moses, Deut. 32:39): God the Savior Who delivered Israel in the sea and wilderness, and drew fallen humanity to Himself through boundless mercy. Physical Leaf p521 (printed p. 515).
 
 [^2096]: Troparia of Ode 2 of the Three-Ode Canon, Tone 2: Christ's forty days of post-Resurrection presence with the disciples, His dread ascent upon the shoulder of the Cherubim, and the celestial powers announcing the entrance of the King of men into His eternal rest. Physical Leaf p521 (printed p. 515).
 
@@ -4198,11 +4198,11 @@
 
 [^2098]: Theotokion of Ode 2 (*Both now*), Tone 2: The Virgin as untilled earth bringing forth the Nourisher of all (Ps. 144:16 LXX), supplicated to establish hearts weakened by sin with the Bread of Life. Physical Leaf p522 (printed p. 516).
 
-[^2099]: Ode 8 of the Three-Ode Canon, Tone 2: Heirmos celebrating the Three Youths in the furnace (Dan. 3); followed by troparia commemorating the exaltation of Adam's nature, the prophet Elijah's ascension as a prophetic type, and the invitation for all nations to clap their hands (Ps. 46:2 LXX). Physical Leaf p522 (printed p. 516).
+[^2099]: Ode 8 of the Three-Ode Canon, Tone 2: Irmos celebrating the Three Youths in the furnace (Dan. 3); followed by troparia commemorating the exaltation of Adam's nature, the prophet Elijah's ascension as a prophetic type, and the invitation for all nations to clap their hands (Ps. 46:2 LXX). Physical Leaf p522 (printed p. 516).
 
 [^2100]: Triadicon of Ode 8 (*Both now*), Tone 2: Explicit Trinitarian confession of the uncreated Trinity, one in essence and divided into three hypostases (Father, Son, and co-unoriginate Spirit). Physical Leaf p522 (printed p. 516).
 
-[^2101]: Ode 9 of the Three-Ode Canon, Tone 2, Heirmos: Classical Byzantine Marian magnification declaring the inability of earthly tongues and angelic minds to hymn the Mother of God worthily. Physical Leaf p522 (printed p. 516).
+[^2101]: Ode 9 of the Three-Ode Canon, Tone 2, Irmos: Classical Byzantine Marian magnification declaring the inability of earthly tongues and angelic minds to hymn the Mother of God worthily. Physical Leaf p522 (printed p. 516).
 
 [^2102]: Troparia and Theotokion of Ode 9, Tone 2: The ascending Lord on the clouds, the promise of the ungrudging Comforter, the exaltation of fallen nature to the Father's Throne, and the Virgin Mother weeping at the passion of her Son Who had neither form nor comeliness (Isa. 53:2). Physical Leaf p522 (printed p. 516).
 
@@ -4220,19 +4220,19 @@
 
 [^2109]: Sessional Hymns after the 1st and 2nd Kathisma stichologies, Tone 4 (Melodic model: *Thou hast appeared*): The Disciples entreating the ascended Master not to leave them orphans, and the angelic minds commanding the gates to be opened before the Lord of glory. Physical Leaf p524 (printed p. 518).
 
-[^2110]: Rubric for Psalm 50, Canon of the Ascension with heirmos to 10 and Menaion to 4, Kontakion, Exapostilarion, and Stichera at the Aposticha of Matins. Physical Leaf p524 (printed p. 518).
+[^2110]: Rubric for Psalm 50, Canon of the Ascension with irmos to 10 and Menaion to 4, Kontakion, Exapostilarion, and Stichera at the Aposticha of Matins. Physical Leaf p524 (printed p. 518).
 
 [^2111]: Stichera at the Aposticha of Matins, Tone 6 (Melodic model: *Having risen on the third day*): Commemoration of the Virgin birth, voluntary Passion, third-day Resurrection, Ascension before the Apostles, and angelic marveling at the ascent. Physical Leaf p524 (printed p. 518).
 
 [^2112]: Doxasticon at the Aposticha of Matins (*Glory... Both now...*), Tone 6: Christ remaining inseparable from the Father's bosom while bodily ascending from Olivet to seat fallen nature upon the heavenly throne, filling the Theotokos and Apostles with joy. Physical Leaf p525 (printed p. 519).
 
-[^2113]: Three-Ode Canon [Tripesnets] for Wednesday after the Sunday of the Holy Fathers, Tone 3, Ode 3: Heirmos (1 Sam. 2:2) on the confirmation of the Church through the precious Blood; followed by troparia on the exaltation of human nature above the angels, the sending of the Comforter, and the Incarnation righting the fall of the first-created. Physical Leaf p525 (printed p. 519).
+[^2113]: Three-Ode Canon [Tripesnets] for Wednesday after the Sunday of the Holy Fathers, Tone 3, Ode 3: Irmos (1 Sam. 2:2) on the confirmation of the Church through the precious Blood; followed by troparia on the exaltation of human nature above the angels, the sending of the Comforter, and the Incarnation righting the fall of the first-created. Physical Leaf p525 (printed p. 519).
 
-[^2114]: Ode 8 of the Three-Ode Canon, Tone 3: Heirmos celebrating the Three Children unharmed in the furnace (Dan. 3); followed by troparia on the fulfillment of the divine dispensation, the angelic prophecy of the Second Coming, and the prayer of the Apostles for the descent of the Holy Spirit. Physical Leaf p525 (printed p. 519).
+[^2114]: Ode 8 of the Three-Ode Canon, Tone 3: Irmos celebrating the Three Children unharmed in the furnace (Dan. 3); followed by troparia on the fulfillment of the divine dispensation, the angelic prophecy of the Second Coming, and the prayer of the Apostles for the descent of the Holy Spirit. Physical Leaf p525 (printed p. 519).
 
 [^2115]: Theotokion of Ode 8 (*Both now*), Tone 3: Divine Wisdom building Her house (Prov. 9:1) within the pure and unwedded Virgin as the chosen vessel of Christ God. Physical Leaf p526 (printed p. 520).
 
-[^2116]: Ode 9 of the Three-Ode Canon, Tone 3, Heirmos: Prophetic typology of the shut sanctuary gate (Ezek. 44:2) through which the incorporeal God entered and from which He emerged clothed in human flesh while keeping the gate sealed. Physical Leaf p526 (printed p. 520).
+[^2116]: Ode 9 of the Three-Ode Canon, Tone 3, Irmos: Prophetic typology of the shut sanctuary gate (Ezek. 44:2) through which the incorporeal God entered and from which He emerged clothed in human flesh while keeping the gate sealed. Physical Leaf p526 (printed p. 520).
 
 [^2117]: Troparia and Theotokion of Ode 9, Tone 3: The Lord ascending in jubilation (Ps. 46:6 LXX), His parting mandate to teach all nations, the bestowal of peace, and the glorification of Mary as the Receptacle of Light. Physical Leaf p526 (printed p. 520).
 
@@ -4256,13 +4256,13 @@
 
 [^2127]: Doxasticon at the Aposticha of Matins (*Glory... Both now...*), Tone 7: The Disciples on Olivet trembling at the parting vision yet rejoicing in the expectation of the Holy Spirit. Physical Leaf p528 (printed p. 522).
 
-[^2128]: Three-Ode Canon [Tripesnets] for Thursday after the Sunday of the Holy Fathers, Tone 4, Ode 4: Heirmos (Hab. 3:3) on the divine Jesus coming upon a light cloud; followed by troparia on the deification of human nature, Elijah's chariot-ascent as figure, and angelic testimony. Physical Leaf p529 (printed p. 523).
+[^2128]: Three-Ode Canon [Tripesnets] for Thursday after the Sunday of the Holy Fathers, Tone 4, Ode 4: Irmos (Hab. 3:3) on the divine Jesus coming upon a light cloud; followed by troparia on the deification of human nature, Elijah's chariot-ascent as figure, and angelic testimony. Physical Leaf p529 (printed p. 523).
 
 [^2129]: Theotokion of Ode 4 (*Both now*), Tone 4: The unwedded Virgin renewing crushed human nature through the supernatural Incarnation of God. Physical Leaf p529 (printed p. 523).
 
-[^2130]: Ode 8 of the Three-Ode Canon, Tone 4: Heirmos celebrating the Three Youths saved in the furnace (Dan. 3); followed by troparia on Christ walking on the wings of the wind (Ps. 103:3 LXX), His forty-day post-Resurrection apparitions, the descent of the co-enthroned Spirit, and the shut gate of Ezekiel (Ezek. 44:2). Physical Leaf p529 (printed p. 523).
+[^2130]: Ode 8 of the Three-Ode Canon, Tone 4: Irmos celebrating the Three Youths saved in the furnace (Dan. 3); followed by troparia on Christ walking on the wings of the wind (Ps. 103:3 LXX), His forty-day post-Resurrection apparitions, the descent of the co-enthroned Spirit, and the shut gate of Ezekiel (Ezek. 44:2). Physical Leaf p529 (printed p. 523).
 
-[^2131]: Ode 9 of the Three-Ode Canon, Tone 4, Heirmos: Daniel's prophecy of the cornerstone cut without hands from the unhewn mountain (Dan. 2:34, 45), typifying the Virgin birth uniting divine and human natures. Physical Leaf p529 (printed p. 523).
+[^2131]: Ode 9 of the Three-Ode Canon, Tone 4, Irmos: Daniel's prophecy of the cornerstone cut without hands from the unhewn mountain (Dan. 2:34, 45), typifying the Virgin birth uniting divine and human natures. Physical Leaf p529 (printed p. 523).
 
 [^2132]: First troparion of Ode 9, Tone 4: Christ commanding His disciples to tarry in Jerusalem until endued with power from on high (Lk. 24:49) as He ascends to send the co-enthroned Comforter. Physical Leaf p529 (printed p. 523).
 
@@ -4272,13 +4272,13 @@
 
 [^2135]: Apodosis (Apodosis) of the Feast of the Ascension: Rubrics prescribing the repetition of the entire festal service of the Ascension without Old Testament readings and polyeleos, with Liturgy readings of the day, and transferring the Menaion service to Compline. Physical Leaf p530 (printed p. 524).
 
-[^2136]: Three-Ode Canon [Tripesnets] for Friday of the Seventh Week after Pascha, Tone 6, Ode 5: Heirmos (Isa. 26:9) of early morning prayer unto the Word Who emptied Himself; followed by troparia on the destruction of death and the disciples' prayer not to be left orphans. Physical Leaf p530 (printed p. 524).
+[^2136]: Three-Ode Canon [Tripesnets] for Friday of the Seventh Week after Pascha, Tone 6, Ode 5: Irmos (Isa. 26:9) of early morning prayer unto the Word Who emptied Himself; followed by troparia on the destruction of death and the disciples' prayer not to be left orphans. Physical Leaf p530 (printed p. 524).
 
 [^2137]: Troparion of Ode 5 (*Glory*) of the Three-Ode Canon [Tripesnets] for Friday of the Seventh Week after Pascha, Tone 6: Prophecy of the imminent descent of the Holy Spirit in tongues of fire to reveal the Apostles as fiery proclaimers of the Word. Physical Leaf p531 (printed p. 525).
 
 [^2138]: Theotokion of Ode 5 (*Both now*), Tone 6: The Incarnate Word taking human nature from the unwedded Maiden and bestowing her as a firm wall and shelter unto all who confess Him as God and man. Physical Leaf p531 (printed p. 525).
 
-[^2139]: Ode 8 of the Three-Ode Canon, Tone 6, Heirmos: The Three Holy Children in Babylon disregarding the tyrant's decree and singing unburnt in the furnace (Dan. 3:57). Physical Leaf p531 (printed p. 525).
+[^2139]: Ode 8 of the Three-Ode Canon, Tone 6, Irmos: The Three Holy Children in Babylon disregarding the tyrant's decree and singing unburnt in the furnace (Dan. 3:57). Physical Leaf p531 (printed p. 525).
 
 [^2140]: First troparion of Ode 8, Tone 6: Christ uniting divided humanity, conquering the adversary by His Passion, and ascending unto the Father. Physical Leaf p531 (printed p. 525).
 
@@ -4288,7 +4288,7 @@
 
 [^2143]: Theotokion of Ode 8 (*Both now*), Tone 6: The Virgin bringing forth the Lawgiver beyond natural laws, abolishing the shadow of the Law and delivering believers from the law of sin. Physical Leaf p531 (printed p. 525).
 
-[^2144]: Ode 9 of the Three-Ode Canon, Tone 6, Heirmos: Classical Byzantine Marian magnification declaring the inability of earthly tongues and heavenly minds to hymn the Theotokos worthily. Physical Leaf p531 (printed p. 525).
+[^2144]: Ode 9 of the Three-Ode Canon, Tone 6, Irmos: Classical Byzantine Marian magnification declaring the inability of earthly tongues and heavenly minds to hymn the Theotokos worthily. Physical Leaf p531 (printed p. 525).
 
 [^2145]: First troparion of Ode 9, Tone 6: Christ pitying rejected and mistreated human nature, ascending to the Father, and filling all creation with divine glory. Physical Leaf p531 (printed p. 525).
 
@@ -4362,7 +4362,7 @@
 
 [^2180]: Rubric for the Canons at Matins of Saturday of Souls: Canon of the monastery patron saint to 6 and the Canon by St. Theodore the Studite to 8, with an acrostic in the Triadica and Theotokia: "Of the unworthy Theodore." Physical Leaf p537 (printed p. 531).
 
-[^2181]: Ode 1 of the Canon, Tone 8, Heirmos: Moses' song of victory over Pharaoh at the Red Sea (Ex. 15). Physical Leaf p537 (printed p. 531).
+[^2181]: Ode 1 of the Canon, Tone 8, Irmos: Moses' song of victory over Pharaoh at the Red Sea (Ex. 15). Physical Leaf p537 (printed p. 531).
 
 [^2182]: Troparia 1-2 of Ode 1, Tone 8: Prayer for the dead of all ages to be saved from eternal fire, acknowledging God's all-wise preordination of the end and manner of each person's life. Physical Leaf p537 (printed p. 531).
 
@@ -4376,7 +4376,7 @@
 
 [^2187]: Theotokion of Ode 1 (*Both now*), Tone 8: Mary as a mystical Heaven upon earth from whom the Sun of righteousness hath shone forth. Physical Leaf p537 (printed p. 531).
 
-[^2188]: Ode 2 of the Canon, Tone 8, Heirmos (Canticle of Moses, Deut. 32:39): God the Word begotten before ages and born of the Virgin to destroy Adam's sin. Physical Leaf p537 (printed p. 531).
+[^2188]: Ode 2 of the Canon, Tone 8, Irmos (Canticle of Moses, Deut. 32:39): God the Word begotten before ages and born of the Virgin to destroy Adam's sin. Physical Leaf p537 (printed p. 531).
 
 [^2189]: Troparion 1 of Ode 2, Tone 8: The divine proclamation fixing the boundaries of earthly life and receiving the faithful unto incorruption. Physical Leaf p537 (printed p. 531).
 
@@ -4390,7 +4390,7 @@
 
 [^2194]: Theotokion of Ode 2 (*Both now*), Tone 8: The ineffable mystery of virgin motherhood known only to the supernatural Incarnate Word. Physical Leaf p538 (printed p. 532).
 
-[^2195]: Ode 3 of the Canon, Tone 8, Heirmos: Prayer unto the Word of God Who established the heavens to confirm the hearts of believers. Physical Leaf p538 (printed p. 532).
+[^2195]: Ode 3 of the Canon, Tone 8, Irmos: Prayer unto the Word of God Who established the heavens to confirm the hearts of believers. Physical Leaf p538 (printed p. 532).
 
 [^2196]: Troparia 1-2 of Ode 3, Tone 8: The heavenly crown of the righteous and prayer for those suddenly snatched away by lightnings, frost, or sudden strokes. Physical Leaf p538 (printed p. 532).
 
@@ -4404,7 +4404,7 @@
 
 [^2201]: Sessional Theotokion (*Both now*), Tone 5: Marian supplication for speedy protection, calm amid turbulent thoughts, and the lifting up of a fallen soul. Physical Leaf p539 (printed p. 533).
 
-[^2202]: Ode 4 of the Canon, Tone 8, Heirmos (Hab. 3:3): Habakkuk's vision of the Incarnate Word coming forth from the overshadowing mountain of the Theotokos. Physical Leaf p539 (printed p. 533).
+[^2202]: Ode 4 of the Canon, Tone 8, Irmos (Hab. 3:3): Habakkuk's vision of the Incarnate Word coming forth from the overshadowing mountain of the Theotokos. Physical Leaf p539 (printed p. 533).
 
 [^2203]: Troparion 1 of Ode 4, Tone 8: Comprehensive ancestral commemoration of fathers, forefathers, grandfathers, and great-grandfathers fallen asleep in faith. Physical Leaf p539 (printed p. 533).
 
@@ -4418,7 +4418,7 @@
 
 [^2208]: Theotokion of Ode 4 (*Both now*), Tone 8: The Virgin guiding souls battered by waves of sin safely into the spiritual port of salvation. Physical Leaf p539 (printed p. 533).
 
-[^2209]: Ode 5 of the Canon, Tone 8, Heirmos (Isa. 26:9): Early morning seeking of God Whose commandments are divine light illuminating the mind. Physical Leaf p539 (printed p. 533).
+[^2209]: Ode 5 of the Canon, Tone 8, Irmos (Isa. 26:9): Early morning seeking of God Whose commandments are divine light illuminating the mind. Physical Leaf p539 (printed p. 533).
 
 [^2210]: Troparion 1 of Ode 5, Tone 8: Universal supplication for each departed soul from the beginning of time to be granted rest with the saints. Physical Leaf p539 (printed p. 533).
 
@@ -4432,7 +4432,7 @@
 
 [^2215]: Theotokion of Ode 5 (*Both now*), Tone 8: Mary exalted above the fiery Seraphim, bearing Jesus the Savior Who deified human flesh. Physical Leaf p540 (printed p. 534).
 
-[^2216]: Ode 6 of the Canon, Tone 8, Heirmos (Jonah 2): Cry of the soul caught in the belly of sins, pleading for salvation like the Prophet Jonah. Physical Leaf p540 (printed p. 534).
+[^2216]: Ode 6 of the Canon, Tone 8, Irmos (Jonah 2): Cry of the soul caught in the belly of sins, pleading for salvation like the Prophet Jonah. Physical Leaf p540 (printed p. 534).
 
 [^2217]: Troparion 1 of Ode 6, Tone 8: Christ the Prince of life Who loosed the pangs of death through His Passion, besought to give rest unto His departed servants. Physical Leaf p540 (printed p. 534).
 
@@ -4452,7 +4452,7 @@
 
 [^2225]: Ikos of the Departed: Solemn meditation on mortality and the return of dust unto dust (Gen. 3:19), transforming funeral mourning into the song of Alleluia. Physical Leaf p540 (printed p. 534).
 
-[^2226]: Ode 7 of the Canon, Tone 8, Heirmos (Song of the Three Holy Children, Dan. 3:26): God Who laid the foundations of the earth and established the heavens. Physical Leaf p540 (printed p. 534).
+[^2226]: Ode 7 of the Canon, Tone 8, Irmos (Song of the Three Holy Children, Dan. 3:26): God Who laid the foundations of the earth and established the heavens. Physical Leaf p540 (printed p. 534).
 
 [^2227]: Troparion 1 of Ode 7, Tone 8: Performing the memory of the departed of all ages, praising the God of our fathers. Physical Leaf p540 (printed p. 534).
 
@@ -4468,7 +4468,7 @@
 
 [^2233]: Theotokion of Ode 7 (*Both now*), Tone 8: Praise of the Virgin Mary as the noetic Mountain of God (cf. Ps. 67:16-17 LXX; Hab. 3:3), in whom the Word took human flesh and spiritualized and deified mankind. The marginal letter *(D)* continues the acrostic. Physical Leaf p541 (printed p. 535).
 
-[^2234]: Ode 8 of the Funeral Canon, Tone 8, Heirmos: Moses upon Mount Horeb beholding the mystery of the unburnt bush as a prefiguration of the virgin birth of Christ (Ex. 3:2), commanding all creation to hymn the Lord unto all ages. Physical Leaf p541 (printed p. 535).
+[^2234]: Ode 8 of the Funeral Canon, Tone 8, Irmos: Moses upon Mount Horeb beholding the mystery of the unburnt bush as a prefiguration of the virgin birth of Christ (Ex. 3:2), commanding all creation to hymn the Lord unto all ages. Physical Leaf p541 (printed p. 535).
 
 [^2235]: Troparion 1 of Ode 8 of the Funeral Canon, Tone 8: Christ crushing the power and darkness of death by His glorious Resurrection from the tomb like the sun, making all who died in the faith sons of the Resurrection (cf. Lk. 20:36). Physical Leaf p541 (printed p. 535).
 
@@ -4482,7 +4482,7 @@
 
 [^2240]: Theotokion of Ode 8 (*Both now*), Tone 8: The Theotokos hailed as the mystical "sealed fountain" (Song of Songs 4:12) pouring forth the waters of immortality unto all the faithful. The marginal letter *(R)* completes the acrostic. Physical Leaf p541 (printed p. 535).
 
-[^2241]: Ode 9 of the Funeral Canon, Tone 8, Heirmos: Magnification of the virginal childbearing of Mary prefigured to the Lawgiver Moses in fire and the bush on Sinai for the salvation of the faithful. Physical Leaf p541 (printed p. 535).
+[^2241]: Ode 9 of the Funeral Canon, Tone 8, Irmos: Magnification of the virginal childbearing of Mary prefigured to the Lawgiver Moses in fire and the bush on Sinai for the salvation of the faithful. Physical Leaf p541 (printed p. 535).
 
 [^2242]: Troparion 1 of Ode 9 of the Funeral Canon, Tone 8: Petition for all who from the beginning of time have fallen asleep in faith and hope to dwell in the joy of the saints. Physical Leaf p541 (printed p. 535).
 
@@ -4502,7 +4502,7 @@
 
 [^2250]: Theotokion of the Exapostilarion, Tone 3: Entreaty to the Mother of God as the sweetness of angels, joy of the afflicted, and protectress of all Christians, delivering souls from eternal torments. Physical Leaf p542 (printed p. 536).
 
-[^2251]: First sticheron at the Praises (Lauds), Tone 6 (Melodic model: *Despairing on account of her life*): Solemn meditation on the dread hour of death and the terrifying tribunal of the Master, where unquenchable fire, outer darkness, and gnashing of teeth await the condemned. Physical Leaf p542 (printed p. 536).
+[^2251]: First sticheron at the Praises (Praises), Tone 6 (Melodic model: *Despairing on account of her life*): Solemn meditation on the dread hour of death and the terrifying tribunal of the Master, where unquenchable fire, outer darkness, and gnashing of teeth await the condemned. Physical Leaf p542 (printed p. 536).
 
 [^2252]: Second sticheron at the Praises, Tone 6 (Melodic model: *Despairing on account of her life*): Moving call to all the living to visit the graves and observe the fleeting vanity of bodily beauty, worldly wealth, and haughty ambition. Physical Leaf p542 (printed p. 536).
 
@@ -4634,11 +4634,11 @@
 
 [^2316]: Post-Gospel idiomelon: Tone 6, *Царю́ небе́сный* (*O Heavenly King*), sung in place of the customary Sunday post-Gospel sticheron *Воскре́съ І҆исоу́съ ѿ гро́ба*.
 
-[^2317]: Canon performance rubric: The two festal canons are chanted with their heirmoi doubled (sung twice each) by the alternating right and left choirs, and their troparia repeated to make 12.
+[^2317]: Canon performance rubric: The two festal canons are chanted with their irmoi doubled (sung twice each) by the alternating right and left choirs, and their troparia repeated to make 12.
 
 [^2318]: Authorship and acrostic of the First Canon: Attributed to St. Cosmas the Melodist (Bishop of Maiuma, c. 675–c. 752); the Greek acrostic *Πεντηκοστὴν ἑορτάζομεν* forms an alphabet of praises for Pentecost.
 
-[^2319]: Canon 1, Ode 1 Heirmos: Tone 7, referencing the defeat of Pharaoh in the Red Sea (Exod. 14:27-28; 15:1-19).
+[^2319]: Canon 1, Ode 1 Irmos: Tone 7, referencing the defeat of Pharaoh in the Red Sea (Exod. 14:27-28; 15:1-19).
 
 [^2320]: Canon 1, Ode 1, 1st troparion: Christ fulfilling the promise of sending the Comforter unto the Apostles.
 
@@ -4648,19 +4648,19 @@
 
 [^2323]: Authorship of the Second Canon: Attributed in the Slavic tradition to *Кѵ́ръ І҆ѡа́ннъ А҆ркалі́йскїй* (St. John of Damascus, c. 676–749), distinguished by its classical Greek iambic meter.
 
-[^2324]: Canon 2, Ode 1 Heirmos: Tone 4 iambic, referencing Moses veiled in the divine cloud on Mount Sinai receiving the Law (Exod. 19–20; 24:15-18).
+[^2324]: Canon 2, Ode 1 Irmos: Tone 4 iambic, referencing Moses veiled in the divine cloud on Mount Sinai receiving the Law (Exod. 19–20; 24:15-18).
 
 [^2325]: Canon 2, Ode 1, 1st troparion: Christ promising that He will pour out ungrudging grace upon His friends from the Father's throne.
 
 [^2326]: Canon 2, Ode 1, 2nd troparion: The descent of the Spirit in rushing wind and tongues of fire fulfilling the promise of Christ.
 
-[^2327]: Katavasia rubric: Both heirmoi of Ode 1 (Cosmas's *He Who broke battles* and John's *Covered by the divine darkness*) are sung by the choirs.
+[^2327]: Katavasia rubric: Both irmoi of Ode 1 (Cosmas's *He Who broke battles* and John's *Covered by the divine darkness*) are sung by the choirs.
 
-[^2328]: Canon 1, Ode 3 Heirmos: Tone 7, Christ commanding the disciples to abide in Jerusalem until clothed with power from on high (Luke 24:49; Acts 1:4-8).
+[^2328]: Canon 1, Ode 3 Irmos: Tone 7, Christ commanding the disciples to abide in Jerusalem until clothed with power from on high (Luke 24:49; Acts 1:4-8).
 
 [^2329]: Canon 1, Ode 3, 1st troparion: The contrast between the division of tongues at Babel (Gen. 11:7-9) and their divine unification at Pentecost.
 
-[^2330]: Canon 2, Ode 3 Heirmos: Tone 4 iambic, referencing the prayer of the Prophetess Hannah (1 Sam. 2:1-10; 1 Kgs. 2:1-10 LXX).
+[^2330]: Canon 2, Ode 3 Irmos: Tone 4 iambic, referencing the prayer of the Prophetess Hannah (1 Sam. 2:1-10; 1 Kgs. 2:1-10 LXX).
 
 [^2331]: Canon 2, Ode 3, 1st troparion: Incomprehensible wisdom of God making unlettered fishermen eloquent theologians.
 
@@ -4668,13 +4668,13 @@
 
 [^2333]: Sessional Hymn after Ode 3: Tone 8, *Повелѣ́нное та́йно*, praising the descent of the tongues of fire upon the Apostles in the Upper Room.
 
-[^2334]: Canon 1, Ode 4 Heirmos: Tone 7, citing Habakkuk 3:2 (LXX) regarding the saving coming of Christ.
+[^2334]: Canon 1, Ode 4 Irmos: Tone 7, citing Habakkuk 3:2 (LXX) regarding the saving coming of Christ.
 
 [^2335]: Canon 1, Ode 4, 1st troparion: The Holy Spirit speaking in the Prophets and now revealed to the Apostles.
 
 [^2336]: Canon 1, Ode 4, 2nd troparion: The division of tongues of fire as the sovereign manifestation of the Father's power.
 
-[^2337]: Canon 2, Ode 4 Heirmos: Tone 4 iambic, addressing Christ as King of kings and the proceeder from the Uncaused Father, sending the equal Spirit.
+[^2337]: Canon 2, Ode 4 Irmos: Tone 4 iambic, addressing Christ as King of kings and the proceeder from the Uncaused Father, sending the equal Spirit.
 
 [^2338]: Canon 2, Ode 4, 1st troparion: The bath of regeneration flowing from Christ's pierced side (John 19:34; Titus 3:5), sealed with the warmth of the Spirit.
 
@@ -4682,21 +4682,21 @@
 
 [^2340]: Canon 2, Ode 4, 3rd troparion: Ministers of the Trinity illuminated with divine fire unto salvation.
 
-[^2341]: Canon 1, Ode 5 Heirmos: Tone 7, citing Isaiah 26:18-19 (LXX) regarding the conception of the spirit of salvation.
+[^2341]: Canon 1, Ode 5 Irmos: Tone 7, citing Isaiah 26:18-19 (LXX) regarding the conception of the spirit of salvation.
 
 [^2342]: Canon 1, Ode 5, 1st troparion: The Good Spirit of wisdom proceeding from the Father and revealed through the Son.
 
-[^2343]: Canon 2, Ode 5 Heirmos: Tone 4 iambic, referencing the fire-inspired dew of the Spirit and the law going forth from Zion (Isa. 2:3).
+[^2343]: Canon 2, Ode 5 Irmos: Tone 4 iambic, referencing the fire-inspired dew of the Spirit and the law going forth from Zion (Isa. 2:3).
 
 [^2344]: Canon 2, Ode 5, 1st troparion: The Spirit proceeding unmastered from the Father and sealing the teaching of the Savior.
 
 [^2345]: Canon 2, Ode 5, 2nd troparion: The Word preparing the minds of the Apostles as a clean dwelling for the Light of the Spirit.
 
-[^2346]: Canon 1, Ode 6 Heirmos: Tone 7, the typological prayer of Jonah from the belly of the sea monster (Jonah 2:1-10).
+[^2346]: Canon 1, Ode 6 Irmos: Tone 7, the typological prayer of Jonah from the belly of the sea monster (Jonah 2:1-10).
 
 [^2347]: Canon 1, Ode 6, 1st troparion: Outpouring of the Spirit upon all flesh (Joel 2:28; Acts 2:17).
 
-[^2348]: Canon 2, Ode 6 Heirmos: Tone 4 iambic, Christ rising from the Virgin and snatching fallen Adam from corruption as Jonah was snatched from the sea beast.
+[^2348]: Canon 2, Ode 6 Irmos: Tone 4 iambic, Christ rising from the Virgin and snatching fallen Adam from corruption as Jonah was snatched from the sea beast.
 
 [^2349]: Canon 2, Ode 6, 1st troparion: Supplication for the Holy Spirit to burn up the defilements of the adversary and cleanse the mind.
 
@@ -4718,13 +4718,13 @@
 
 [^2358]: Patristic decision to dedicate the Monday of the Holy Spirit to the Third Person of the Trinity specifically, while Sunday honors the descent of the Spirit in the economy of the Trinity.
 
-[^2359]: Canon 1, Ode 7 Heirmos: Tone 7, citing Daniel 3:26-56 (the Three Holy Youths in the Babylonian furnace).
+[^2359]: Canon 1, Ode 7 Irmos: Tone 7, citing Daniel 3:26-56 (the Three Holy Youths in the Babylonian furnace).
 
 [^2360]: Canon 1, Ode 7, 1st troparion: The mocking accusation of drunkenness (Acts 2:13) refuted by the preaching of the Trinity.
 
 [^2361]: Canon 1, Ode 7, 2nd troparion: Orthodox theological confession of the Father, Word, and Spirit as one undivided dominion.
 
-[^2362]: Canon 2, Ode 7 Heirmos: Tone 4 iambic, the music of Nebuchadnezzar's orchestra (Dan. 3:5-7) contrasted with the harmonious praise of the Holy Trinity.
+[^2362]: Canon 2, Ode 7 Irmos: Tone 4 iambic, the music of Nebuchadnezzar's orchestra (Dan. 3:5-7) contrasted with the harmonious praise of the Holy Trinity.
 
 [^2363]: Canon 2, Ode 7, 1st troparion: Refutation of the foolish ones who mistook apostolic ecstasy for wine.
 
@@ -4732,13 +4732,13 @@
 
 [^2365]: Canon 2, Ode 7, 3rd troparion: The threefold grace revealing the Three Hypostases on the Lord's Day.
 
-[^2366]: Canon 1, Ode 8 Heirmos: Tone 7, the unburned bush of Sinai (Exod. 3:2) and the three youths in the furnace (Dan. 3:57).
+[^2366]: Canon 1, Ode 8 Irmos: Tone 7, the unburned bush of Sinai (Exod. 3:2) and the three youths in the furnace (Dan. 3:57).
 
 [^2367]: Canon 1, Ode 8, 1st troparion: The rushing blast from on high inspiring the fishermen to proclaim the wonders of God.
 
 [^2368]: Canon 1, Ode 8, 2nd troparion: Spiritual ascent unto Mount Zion and the city of the Living God (Heb. 12:22).
 
-[^2369]: Canon 2, Ode 8 Heirmos: Tone 4 iambic, the Threefold image of the Godhead bedewing the flame of the furnace.
+[^2369]: Canon 2, Ode 8 Irmos: Tone 4 iambic, the Threefold image of the Godhead bedewing the flame of the furnace.
 
 [^2370]: Canon 2, Ode 8, 1st troparion: The Holy Spirit bringing to remembrance all the saving words of Christ (John 14:26).
 
@@ -4748,7 +4748,7 @@
 
 [^2373]: Festal Refrain of Ode 9: *Велича́й дꙋшѐ моѧ̀, ѿ Ѻ҆ц҃а̀ и҆ Сн҃а и҆сходѧ́щаго ст҃а́го Дх҃а* (*Magnify, O my soul, the Holy Spirit, Who proceeds from the Father and the Son*). Note the historical Ruthenian / Uniate recension reading incorporating the *Filioque* clause, standard in the 1907 Lviv Stauropegion edition pursuant to the Union of Brest and Roman liturgical confirmations for the Greek Catholic Church.
 
-[^2374]: Canon 1, Ode 9 Heirmos: Tone 7, hymn of praise to the Virgin Theotokos who brought forth the Word without corruption.
+[^2374]: Canon 1, Ode 9 Irmos: Tone 7, hymn of praise to the Virgin Theotokos who brought forth the Word without corruption.
 
 [^2375]: Canon 1, Ode 9, 1st troparion: The ascent of Elijah in the fiery chariot (2 Kgs. 2:11; 4 Kgs. 2:11 LXX) prefiguring the descent of the fiery breath upon the Apostles.
 
@@ -4756,13 +4756,13 @@
 
 [^2377]: Second Festal Refrain of Ode 9: *Велича́й дꙋшѐ моѧ̀, въ трїе́хъ ли́цѣхъ сꙋ́щее є҆ди́но Бж҃ество̀* (*Magnify, O my soul, the One Godhead existing in three Persons*).
 
-[^2378]: Canon 2, Ode 9 Heirmos: Tone 4 iambic, *Ра́дꙋйсѧ Цр҃и́це* (*Rejoice, O Queen*), praising the Mother of God whose childbearing surpasses all human eloquence.
+[^2378]: Canon 2, Ode 9 Irmos: Tone 4 iambic, *Ра́дꙋйсѧ Цр҃и́це* (*Rejoice, O Queen*), praising the Mother of God whose childbearing surpasses all human eloquence.
 
 [^2379]: Canon 2, Ode 9, 1st troparion: The Virgin Mary bearing the healing Word Who now, seated at the right hand of the Father, sends the grace of the Spirit.
 
 [^2380]: Canon 2, Ode 9, 2nd troparion: The transformation of believers through the outbreathing of God-flowing grace.
 
-[^2381]: Katavasia rubric: Chanting both Heirmoi of Ode 9 together.
+[^2381]: Katavasia rubric: Chanting both Irmoi of Ode 9 together.
 
 [^2382]: Melodic model heading: *Tone 3, Podoben: "Having adorned the heavens with stars" (Не́бо ѕвѣзда́ми)*.
 
@@ -4770,7 +4770,7 @@
 
 [^2384]: Festal Exapostilarion 2: Trinitarian hymn proclaiming the Father, Word, and Spirit as uncreated Light.
 
-[^2385]: Praises (Lauds) 1st Idiomelon: Tone 2, St. Luke's account of the descent of the Spirit in Acts 2:1-4.
+[^2385]: Praises (Praises) 1st Idiomelon: Tone 2, St. Luke's account of the descent of the Spirit in Acts 2:1-4.
 
 [^2386]: Praises 2nd Idiomelon: Tone 2, dogmatic confession of the eternal, uncreated nature of the Holy Spirit, co-ranked with the Father and the Son.
 
@@ -4808,7 +4808,7 @@
 
 [^2403]: Liturgy Gospel: John 7:37-52; 8:12 (pericope 27), Christ preaching rivers of living water flowing from the believer's belly on the last great day of the Feast of Tabernacles.
 
-[^2404]: Liturgy Megalynarion replacement: The Heirmos of Ode 9 of the Iambic Canon (*Ра́дꙋйсѧ Цр҃и́це* / *Rejoice, O Queen*) is sung in place of *It is truly meet* (*Досто́йно є҆́сть*) until the Apodosis.
+[^2404]: Liturgy Megalynarion replacement: The Irmos of Ode 9 of the Iambic Canon (*Ра́дꙋйсѧ Цр҃и́це* / *Rejoice, O Queen*) is sung in place of *It is truly meet* (*Досто́йно є҆́сть*) until the Apodosis.
 
 [^2405]: Liturgy Communion Verse (Communion Hymn): Psalm 142:10 (LXX) (*Дх҃ъ тво́й бл҃гі́й наста́витъ мѧ̀ на зе́млю пра́вꙋ*).
 
@@ -5050,7 +5050,7 @@
 
 [^2524]: Rubric introducing the Canon to the Most Holy and Life-Creating Spirit (*Канѡ́нъ къ прест҃о́мꙋ Дх҃ꙋ*), composed by St. Theophanes the Branded (Graptos, c. 778–845), with the acrostic: *Дх҃а пою̀ Созда́вшаго всю̀ тва́рь* ("I sing the Spirit Who created all creation").
 
-[^2525]: Ode 1 Heirmos, Tone 1 (*Го́рькїѧ рабо́ты и҆зба́вльсѧ І҆и҃ль...*), recalling Israel's deliverance from Egyptian bondage through the Red Sea (Exod. 14:21-31).
+[^2525]: Ode 1 Irmos, Tone 1 (*Го́рькїѧ рабо́ты и҆зба́вльсѧ І҆и҃ль...*), recalling Israel's deliverance from Egyptian bondage through the Red Sea (Exod. 14:21-31).
 
 [^2526]: Appointed festal refrain for the canon troparia: *Сла́ва тебѣ̀ Бж҃е на́шъ, сла́ва тебѣ̀* ("Glory to Thee, our God, glory to Thee").
 
@@ -5062,7 +5062,7 @@
 
 [^2530]: Printed folio 567 (фѯ҃з). Ode 1, Theotokion (*Хра́мъ ꙗ҆́кѡ была̀ є҆сѝ Бж҃їй...*), addressing the Virgin as the temple of God overshadowed by the Holy Spirit (Luke 1:35).
 
-[^2531]: Ode 3 Heirmos, Tone 1 (*Пре́жде вѣ̑къ ѿ Ѻ҆ц҃а̀ рожде́нномꙋ...*), confessing the eternal generation of the Son and His virginal conception in the fullness of time.
+[^2531]: Ode 3 Irmos, Tone 1 (*Пре́жде вѣ̑къ ѿ Ѻ҆ц҃а̀ рожде́нномꙋ...*), confessing the eternal generation of the Son and His virginal conception in the fullness of time.
 
 [^2532]: Ode 3, first troparion (*И҆́мѧ по є҆стествꙋ̀...*), declaring that the Holy Spirit works by divine nature among the angelic orders, instructing them to chant the Trisagion.
 
@@ -5072,7 +5072,7 @@
 
 [^2535]: Ode 3, Theotokion (*Колеснѝца свѣтоно́снаѧ...*), praising the Theotokos as higher than the Cherubim, bearing the uncircumscribed God upon her arms.
 
-[^2536]: Ode 4 Heirmos, Tone 1 (*Же́злъ и҆з̾ ко́рене І҆ессе́ова...*), drawing upon the messianic prophecies of Isaiah 11:1 and Habakkuk 3:3 regarding the Incarnation of the Word from the Virgin.
+[^2536]: Ode 4 Irmos, Tone 1 (*Же́злъ и҆з̾ ко́рене І҆ессе́ова...*), drawing upon the messianic prophecies of Isaiah 11:1 and Habakkuk 3:3 regarding the Incarnation of the Word from the Virgin.
 
 [^2537]: Ode 4, first troparion (*Вели́каѧ да́рꙋй на́мъ Дх҃ъ всест҃ы́й...*), praising the Spirit as divine, benevolent, deifying, sanctifying, and self-governing.
 
@@ -5082,7 +5082,7 @@
 
 [^2540]: Ode 4, Theotokion (*Врата̀ оу҆́мнагѡ свѣ́та...*), invoking the Theotokos as the gate of spiritual light (cf. Ezek. 44:1-2) through whom Christ appeared in the flesh.
 
-[^2541]: Ode 5 Heirmos, Tone 1 (*Бг҃ъ сы́й ми́ра, Ѻ҆ц҃ъ щедро́тъ...*), quoting Isaiah 9:6 LXX (*Angel of Great Counsel*) and 2 Corinthians 1:3 (*Father of mercies*).
+[^2541]: Ode 5 Irmos, Tone 1 (*Бг҃ъ сы́й ми́ра, Ѻ҆ц҃ъ щедро́тъ...*), quoting Isaiah 9:6 LXX (*Angel of Great Counsel*) and 2 Corinthians 1:3 (*Father of mercies*).
 
 [^2542]: Ode 5, first troparion (*Ѽ Дш҃е премꙋ́дрости, и҆ стра́ха Бж҃їѧ...*), invoking the sevenfold gifts of the Spirit enumerated in Isaiah 11:2-3.
 
@@ -5092,7 +5092,7 @@
 
 [^2545]: Ode 5, Theotokion (*Кла́твꙋ Е҆́ѵинꙋ всѣ́хъ Мт҃ре...*), proclaiming the reversal of Eve's primal curse through the Virgin's virginal childbearing.
 
-[^2546]: Ode 6 Heirmos, Tone 1 (*И҆з̾ оу҆тро́бы І҆ѡ́нꙋ младе́нца...*), interpreting the preservation of Jonah in the whale's belly (Jonah 2:1-10) as a type of the virgin birth of Christ without violation of her virginity.
+[^2546]: Ode 6 Irmos, Tone 1 (*И҆з̾ оу҆тро́бы І҆ѡ́нꙋ младе́нца...*), interpreting the preservation of Jonah in the whale's belly (Jonah 2:1-10) as a type of the virgin birth of Christ without violation of her virginity.
 
 [^2547]: Ode 6, first troparion (*Твои̑мъ Оу҆чени́кѡмъ и҆сполнѧ́ѧ ѡ҆бѣща́нїе...*), celebrating the fulfillment of Christ's promise through the transmission of fiery tongues to teach the nations.
 
@@ -5104,7 +5104,7 @@
 
 [^2551]: Sessional Hymn of the Canon, Tone 8, Podoben: "The Wisdom and Word of God" (*Премꙋ́дрости сло́ва*), meditating on the descent of fiery tongues at Pentecost (Acts 2:1-13).
 
-[^2552]: Ode 7 Heirmos, Tone 1 (*Ѻ҆́троцы бл҃гоче́стїю совоспита́ни...*), invoking the steadfast faith of the Three Holy Children in the furnace of Babylon (Dan. 3:19-25).
+[^2552]: Ode 7 Irmos, Tone 1 (*Ѻ҆́троцы бл҃гоче́стїю совоспита́ни...*), invoking the steadfast faith of the Three Holy Children in the furnace of Babylon (Dan. 3:19-25).
 
 [^2553]: Printed folio 569 (фѯ҃ѳ). Ode 7, first troparion (*Ны́нѣ ѡ҆бѣтова́нїа Хрⷭ҇то́ва предложе́нїе...*), proclaiming the fulfillment of Christ's pledge through the manifestation of the Holy Spirit.
 
@@ -5114,7 +5114,7 @@
 
 [^2556]: Ode 7, Theotokion (*Ѻ҆́бразъ твоегѡ̀ Ржⷭ҇тва̀...*), seeing the unconsumed Three Youths in the furnace as a prefiguration of the Virgin bearing the uncontainable fire of Divinity.
 
-[^2557]: Ode 8 Heirmos, Tone 1 (*Чꙋ́да преесте́ственнагѡ росода́тельнаѧ...*), praising the dew-shedding furnace of Babylon (Dan. 3:49-50) as an image of the virginal womb preserving intact the divine fire.
+[^2557]: Ode 8 Irmos, Tone 1 (*Чꙋ́да преесте́ственнагѡ росода́тельнаѧ...*), praising the dew-shedding furnace of Babylon (Dan. 3:49-50) as an image of the virginal womb preserving intact the divine fire.
 
 [^2558]: Ode 8, first troparion (*Ст҃ы́й Дш҃е происходѧ́й ѿ Бг҃а...*), confessing the Holy Spirit's eternal procession and invoking His sanctifying illumination.
 
@@ -5124,7 +5124,7 @@
 
 [^2561]: Ode 8, Theotokion (*Кто̀ твоемꙋ̀ премно́жествꙋ...*), marveling at the voluntary poverty and condescension of the pre-eternal Word (2 Cor. 8:9).
 
-[^2562]: Ode 9 Heirmos, Tone 1 (*Ра́дꙋйсѧ дѣ́вственная Похвало̀...*), addressing the Theotokos as the pride of virginity and immaculate Mother magnified by all creation.
+[^2562]: Ode 9 Irmos, Tone 1 (*Ра́дꙋйсѧ дѣ́вственная Похвало̀...*), addressing the Theotokos as the pride of virginity and immaculate Mother magnified by all creation.
 
 [^2563]: Ode 9, first troparion (*Сѐ къ на́мъ Оу҆тѣ́шителѧ и҆но́го низпосла́лъ є҆сѝ...*), citing Christ's promise of "another Comforter" (John 14:16), consubstantial with the Word and co-enthroned with the Father.
 
@@ -5134,7 +5134,7 @@
 
 [^2566]: Ode 9, Theotokion (*Невѣ́сто Бж҃їѧ, Всенепоро́чнаѧ...*), beseeching the Bride of God to deliver her faithful servants from trials through her prayers.
 
-[^2567]: Rubrical directions concluding Compline: singing the ninth heirmos in place of *It is truly meet* (*Достойно есть*), followed by the Trisagion Prayers and the Festal Kontakion.
+[^2567]: Rubrical directions concluding Compline: singing the ninth irmos in place of *It is truly meet* (*Достойно есть*), followed by the Trisagion Prayers and the Festal Kontakion.
 
 [^2568]: Headpiece and rubrics for the Midnight Office (*на Полꙋ́нощницѣ*) of Bright Monday of the Holy Spirit (*Въ Понедѣ́лникъ ст҃а́гѡ Дх҃а*), noting that by some traditions the day is dedicated to the Life-Creating Trinity (*Живонача́льныѧ Трⷪ҇цы*); the customary memorial prayers for the departed are omitted throughout Bright Week and the post-festal period of Pentecost.
 
@@ -5146,7 +5146,7 @@
 
 [^2572]: Sessional Hymn following the Second Kathisma, Tone 4, same Podoben, depicting the outpouring of the Holy Spirit as fiery rivers bedewing the Apostles with grace through fire and water.
 
-[^2573]: Printed folio 571 (фѯ҃а). Rubric appointing both festal canons of Pentecost: the first canon by St. Cosmas of Maiuma in Tone 1 with its heirmos sung to 8, and the second (iambic) canon by St. John of Damascus in Tone 4 with its heirmos sung to 6; Katavasia: *Бж҃е́ственнымъ покрове́нъ* (*Covered by divine cloud*), sung jointly by both choirs.
+[^2573]: Printed folio 571 (фѯ҃а). Rubric appointing both festal canons of Pentecost: the first canon by St. Cosmas of Maiuma in Tone 1 with its irmos sung to 8, and the second (iambic) canon by St. John of Damascus in Tone 4 with its irmos sung to 6; Katavasia: *Бж҃е́ственнымъ покрове́нъ* (*Covered by divine cloud*), sung jointly by both choirs.
 
 [^2574]: Special Kontakion to the Most Holy Trinity appointed after Ode 3, Tone 3 (*Трⷪ҇це є҆диносꙋ́щнаѧ и҆ нераздѣ́льнаѧ...*), offering the angelic Trisagion unto the three-hypostatic Unity.
 
@@ -5258,7 +5258,7 @@
 
 [^2628]: The melodic model *Tone 4, Podoben: "Speedily anticipate" (Ско́рѡ предварѝ)* corresponds to the canonical Tone 4 incipit *Ταχὺ προκατάλαβε* / *Ско́рѡ предварѝ*.
 
-[^2629]: Following Psalm 50, the order prescribes the Canon of the feast in Tone 4 with its heirmoi to 8 troparia, combined with the Canon of the daily saint from the Menaion to 4 troparia.
+[^2629]: Following Psalm 50, the order prescribes the Canon of the feast in Tone 4 with its irmoi to 8 troparia, combined with the Canon of the daily saint from the Menaion to 4 troparia.
 
 [^2630]: The melodic model *Tone 2, Podoben: "O House of Ephratha" (До́ме Є҆ѵфра́ѳовъ)* corresponds to the canonical incipit *Οἶκος τοῦ Εὐφραθᾶ* / *До́ме Є҆ѵфра́ѳовъ*.
 
@@ -5268,13 +5268,13 @@
 
 [^2633]: Physical leaf p582 corresponds to printed folio 576 (`ф҃ѻѕ`). The Tuesday Matins Triodion (*Трипѣ́снецъ*) consists of Odes 2, 8, and 9 in Tone 2, celebrating the descent and hypostatic reality of the Holy Spirit.
 
-[^2634]: The Heirmos of Ode 2 cites the Second Canticle of Moses from Deuteronomy 32:4 (LXX): "God: His works are true, and all His ways are judgments."
+[^2634]: The Irmos of Ode 2 cites the Second Canticle of Moses from Deuteronomy 32:4 (LXX): "God: His works are true, and all His ways are judgments."
 
-[^2635]: The Heirmos of Ode 8 draws upon the Song of the Three Holy Children in the Babylonian furnace (Daniel 3:52-88 LXX).
+[^2635]: The Irmos of Ode 8 draws upon the Song of the Three Holy Children in the Babylonian furnace (Daniel 3:52-88 LXX).
 
 [^2636]: The phrase "another Comforter" (*И҆но́го Оу҆тѣ́шителѧ*) directly cites John 14:16 (*ἄλλον Παράκλητον*), highlighting the distinction of hypostases within the undivided Godhead.
 
-[^2637]: The Heirmos of Ode 9 reflects upon the Incarnation of God the Word from the Holy Virgin as the restoration of fallen Adam.
+[^2637]: The Irmos of Ode 9 reflects upon the Incarnation of God the Word from the Holy Virgin as the restoration of fallen Adam.
 
 [^2638]: This troparion invokes the sevenfold gifts of the Spirit enumerated in Isaiah 11:2 (LXX): the spirit of wisdom, understanding, counsel, might, knowledge, and piety.
 
@@ -5304,15 +5304,15 @@
 
 [^2651]: Physical leaf p585 corresponds to printed folio 579 (`ф҃ѳ` / `ф҃оѳ`). The solemn Doxasticon *Цр҃ю̀ нбⷭ҇ный* ("O Heavenly King"), the universal invocation of the Holy Spirit, concludes the Aposticha before the First Hour.
 
-[^2652]: The Wednesday Triodion begins with Ode 3, whose Heirmos draws upon the Canticle of Hannah (1 Kingdoms / 1 Samuel 2:2 LXX) and Acts 20:28.
+[^2652]: The Wednesday Triodion begins with Ode 3, whose Irmos draws upon the Canticle of Hannah (1 Kingdoms / 1 Samuel 2:2 LXX) and Acts 20:28.
 
 [^2653]: The Greek text underlying *показа̀ дне́сь А҆́пⷭ҇толы нѣ́ма* contrasts the prior silence of the disciples with their miraculous fluency in all languages through the Spirit.
 
-[^2654]: The Heirmos of Ode 8 echoes the Song of the Three Holy Children, praising God Who preserves His servants amid fire.
+[^2654]: The Irmos of Ode 8 echoes the Song of the Three Holy Children, praising God Who preserves His servants amid fire.
 
 [^2655]: Physical leaf p586 corresponds to printed folio 580 (`ф҃п`). The phrase "beauty of Jacob" (*І҆а́кѡвлю добро́тꙋ*) alludes to Psalm 46:5 (LXX) and Amos 8:7, applied typologically to the Mother of God.
 
-[^2656]: The Heirmos of Ode 9 cites the legal statute of the firstborn opening the womb (Exodus 13:2, Luke 2:23 LXX), fulfilled archetypally by the Incarnate Word.
+[^2656]: The Irmos of Ode 9 cites the legal statute of the firstborn opening the womb (Exodus 13:2, Luke 2:23 LXX), fulfilled archetypally by the Incarnate Word.
 
 [^2657]: The epithet *многочⷭ҇тна́го* ("most honorable" / "greatly valued") describes the precious gift of the Spirit given freely to the Church.
 
@@ -5338,19 +5338,19 @@
 
 [^2668]: Sessional hymn after the 2nd Kathisma in Tone 8, Podoben *Повелѣ́нное та́йнѡ* (*Τὸ προσταχθὲν μυστικῶς*), describing the bold witness of the disciples upon receiving the Spirit.
 
-[^2669]: The rubric prescribes the Canon of the feast in Tone 7 with the heirmos to 8, paired with the daily saint from the Menaion to 4.
+[^2669]: The rubric prescribes the Canon of the feast in Tone 7 with the irmos to 8, paired with the daily saint from the Menaion to 4.
 
 [^2670]: The Aposticha stichera are sung to *Tone 6, Podoben: "Having risen on the third day" (Тридне́внѡ)* (*Τριήμερος ἀνέστης Χριστέ*), here uniquely set to celebrate the fire-wrought transformation of the disciples' earthen tongues.
 
 [^2671]: Physical leaf p589 corresponds to printed folio 583 (`ф҃пг`). The Aposticha Doxasticon *Во дво́рѣхъ твои́хъ Гдⷭ҇и* draws upon Psalm 134:2 (LXX), bowing the knees of soul and body in adoration of the Holy Trinity.
 
-[^2672]: The Thursday Triodion features Odes 4, 8, and 9 in Tone 4. The Heirmos of Ode 4 draws upon Habakkuk 3:2-3 (LXX) and Isaiah 19:1.
+[^2672]: The Thursday Triodion features Odes 4, 8, and 9 in Tone 4. The Irmos of Ode 4 draws upon Habakkuk 3:2-3 (LXX) and Isaiah 19:1.
 
 [^2673]: The troparion emphasizes the divine transcendence of the Holy Spirit, Who surpasses all human intellect and swiftness of thought.
 
-[^2674]: The Heirmos of Ode 8 echoes the Song of the Youths in the furnace, praising the Almighty Redeemer.
+[^2674]: The Irmos of Ode 8 echoes the Song of the Youths in the furnace, praising the Almighty Redeemer.
 
-[^2675]: Physical leaf p590 corresponds to printed folio 584 (`ф҃пд`). The Heirmos of Ode 9 contrasts Eve's introduction of the curse through disobedience with Mary's blossoming of the universal blessing through the Incarnation.
+[^2675]: Physical leaf p590 corresponds to printed folio 584 (`ф҃пд`). The Irmos of Ode 9 contrasts Eve's introduction of the curse through disobedience with Mary's blossoming of the universal blessing through the Incarnation.
 
 [^2676]: The troparion directly references the Prophet Joel's vision of the Spirit poured out upon all flesh (Joel 2:28 LXX, Acts 2:17).
 
@@ -5386,15 +5386,15 @@
 
 [^2692]: Physical leaf p593 corresponds to printed folio 587 (`ф҃пз`). Friday Matins Triodion (*Трипѣ́снецъ*) consists of Odes 5, 8, and 9 in Tone 5, dedicated to the adoration and hypostatic reality of the Holy Spirit.
 
-[^2693]: The Heirmos of Ode 5 draws directly upon the creation psalmody of Psalm 103:2 (LXX): "Who clothest Thyself with light as with a garment."
+[^2693]: The Irmos of Ode 5 draws directly upon the creation psalmody of Psalm 103:2 (LXX): "Who clothest Thyself with light as with a garment."
 
 [^2694]: The theological formula *ѿ безна́чална Ѻ҆ц҃а̀ неслїѧ́ннѡ* ("unconfusedly from the unoriginate Father") articulates the eternal, hypostatic procession of the Third Person of the Holy Trinity from the Father alone, resting co-eternally upon the Son.
 
 [^2695]: The Marian titles *го́ро присѣ́ннаѧ, тꙋ́чнаѧ го́ро и҆ оу҆сыре́ннаѧ* ("mountain overshadowed, mountain fat and curdled") cite the typological prophecies of Psalm 67:16-17 and Habakkuk 3:3 (LXX).
 
-[^2696]: The Heirmos of Ode 8 draws upon the Canticle of the Three Holy Youths in the furnace of Babylon (Daniel 3:52-88 LXX).
+[^2696]: The Irmos of Ode 8 draws upon the Canticle of the Three Holy Youths in the furnace of Babylon (Daniel 3:52-88 LXX).
 
-[^2697]: The Heirmos of Ode 9 cites the Messianic Emmanuel prophecy of Isaiah 7:14 and the prophetic title "Dayspring" (*Восто́къ* / *Ἀνατολή*) from Zechariah 6:12 and Luke 1:78 (LXX).
+[^2697]: The Irmos of Ode 9 cites the Messianic Emmanuel prophecy of Isaiah 7:14 and the prophetic title "Dayspring" (*Восто́къ* / *Ἀνατολή*) from Zechariah 6:12 and Luke 1:78 (LXX).
 
 [^2698]: Physical leaf p594 corresponds to printed folio 588 (`ф҃пи`). Ode 9 of the Friday Triodion concludes, followed by comprehensive rubrics governing the Apodosis of Holy Pentecost on Friday evening and Saturday morning.
 
@@ -5402,25 +5402,25 @@
 
 [^2700]: The rubrics explicitly order Friday Vespers and Saturday Matins according to the liturgical pattern of the Apodosis of the Ascension, prescribing festive stichera and canons while omitting Polyeleos, Megalynarion, and Gospel.
 
-[^2701]: The Katavasia heirmos *Бж҃е́ственнымъ покрове́нъ* ("Covered by the divine darkness") is the celebrated opening of the iambic Pentecost canon composed by St. John of Damascus.
+[^2701]: The Katavasia irmos *Бж҃е́ственнымъ покрове́нъ* ("Covered by the divine darkness") is the celebrated opening of the iambic Pentecost canon composed by St. John of Damascus.
 
 [^2702]: Physical leaf p595 corresponds to printed folio 589 (`ф҃пѳ`). Saturday of Holy Pentecost Matins features the Four-Ode Canon (*Четверопѣ́снецъ*) in Tone 6, comprising Odes 6, 7, 8, and 9.
 
-[^2703]: The Heirmos of Ode 6 draws upon the prayer of the Prophet Jonah from the depths of the sea (Jonah 2:3-10 LXX), symbolizing the soul's deliverance from worldly tempests.
+[^2703]: The Irmos of Ode 6 draws upon the prayer of the Prophet Jonah from the depths of the sea (Jonah 2:3-10 LXX), symbolizing the soul's deliverance from worldly tempests.
 
 [^2704]: This troparion explicitly affirms that the Holy Spirit operated as the divine illuminator and sanctifier of the angelic celestial hosts before the creation of the material world.
 
-[^2705]: The Heirmos of Ode 7 recalls the miraculous Angel of the Lord who cooled the fiery Babylonian furnace with dew for Ananias, Azarias, and Misael (Daniel 3:49-50 LXX).
+[^2705]: The Irmos of Ode 7 recalls the miraculous Angel of the Lord who cooled the fiery Babylonian furnace with dew for Ananias, Azarias, and Misael (Daniel 3:49-50 LXX).
 
 [^2706]: The theological term *сво́йство бж҃тва̀* refers to the personal hypostatic property of the Holy Spirit, manifested in the fiery tongues at Pentecost.
 
-[^2707]: The Heirmos of Ode 8 references both the cooling of the Babylonian furnace and the miraculous sacrifice of the Prophet Elijah upon Mount Carmel, which was consumed by fire from heaven despite being drenched with water (3 Kingdoms / 1 Kings 18:33-38 LXX).
+[^2707]: The Irmos of Ode 8 references both the cooling of the Babylonian furnace and the miraculous sacrifice of the Prophet Elijah upon Mount Carmel, which was consumed by fire from heaven despite being drenched with water (3 Kingdoms / 1 Kings 18:33-38 LXX).
 
 [^2708]: Physical leaf p596 corresponds to printed folio 590 (`ф҃ч`). The Four-Ode Canon of Saturday Matins concludes with Odes 8 and 9, followed by the rubrics and scriptural pericopes for the Divine Liturgy of the Apodosis of Pentecost.
 
 [^2709]: The troparion invokes Psalm 50:12 (LXX): "Renew a right spirit within me."
 
-[^2710]: The Heirmos of Ode 9 meditates on the paradox of the invisible and unapproachable Godhead becoming visible to humanity through the Incarnation of the Word from the Virgin.
+[^2710]: The Irmos of Ode 9 meditates on the paradox of the invisible and unapproachable Godhead becoming visible to humanity through the Incarnation of the Word from the Virgin.
 
 [^2711]: The Divine Liturgy of the Apodosis of Pentecost prescribes Romans 1:7-12 (Pericope 74) as the Epistle and Matthew 5:42-48 (Pericope 5, the command to love enemies and be perfect as the Heavenly Father is perfect) as the Gospel.
 
@@ -5510,25 +5510,25 @@
 
 [^2754]: The rubric notes that from this Sunday of All Saints, the eleven weekly Resurrection Matins Gospels (*Є҆ѵⷢлїа воскр҃сна*) begin to be read in regular sequential cycle (*по ря́дꙋ*).
 
-[^2755]: The heirmos of Ode 1 in Tone 8 *Колесницегони́телѧ фараѡ́нѧ* ("Pharaoh the charioteer") is the classical Resurrection heirmos based on the Song of Moses (Exodus 15:1-19).
+[^2755]: The irmos of Ode 1 in Tone 8 *Колесницегони́телѧ фараѡ́нѧ* ("Pharaoh the charioteer") is the classical Resurrection irmos based on the Song of Moses (Exodus 15:1-19).
 
-[^2756]: The Cross-Resurrectional Canon (*Канѡ́нъ Крⷭ҇товоскре́сенъ*) uses the heirmos *Во́дꙋ проше́дъ* ("Having traversed the water"), focusing on Christ's harrowing of Hades and the exaltation of human nature upon the Father's throne.
+[^2756]: The Cross-Resurrectional Canon (*Канѡ́нъ Крⷭ҇товоскре́сенъ*) uses the irmos *Во́дꙋ проше́дъ* ("Having traversed the water"), focusing on Christ's harrowing of Hades and the exaltation of human nature upon the Father's throne.
 
 [^2757]: Physical leaf p607 corresponds to printed folio 601 (`ха`). Ode 1 concludes with the Canon of All Saints, carrying the Greek alphabetical acrostic: *Τῶν ἁγίων πάντων πολυώνυμα τάγματα μέλπω* ("I sing the multifold ranks of all the saints").
 
 [^2758]: The Katavasia for the Canons is taken from the Canon of the Annunciation/Akathist: *Ѡ҆тве́рзꙋ оу҆ста̀ моѧ̑* ("I shall open my mouth"), which serves as the general Katavasia throughout the liturgical year outside festive periods.
 
-[^2759]: The heirmos of Ode 3 in Tone 8 *Оу҆твержде́й въ нача́лѣ нб҃са̀* ("Thou Who in the beginning didst establish the heavens") is based on the Canticle of Hannah (1 Kingdoms / 1 Samuel 2:1-10 LXX).
+[^2759]: The irmos of Ode 3 in Tone 8 *Оу҆твержде́й въ нача́лѣ нб҃са̀* ("Thou Who in the beginning didst establish the heavens") is based on the Canticle of Hannah (1 Kingdoms / 1 Samuel 2:1-10 LXX).
 
 [^2760]: Physical leaf p608 corresponds to printed folio 602 (`хв`). Ode 3 of the canons concludes, followed by the Sessional Hymns of All Saints in Tone 8.
 
-[^2761]: The Cross-Resurrectional heirmos *Нбⷭ҇нагѡ крꙋ́га верхотво́рче* ("Fashioner of the vault of heaven") and Theotokion heirmos *Ты̀ є҆сѝ оу҆твержде́нїе* ("Thou art the establishment") complete the intermediate canons of Ode 3.
+[^2761]: The Cross-Resurrectional irmos *Нбⷭ҇нагѡ крꙋ́га верхотво́рче* ("Fashioner of the vault of heaven") and Theotokion irmos *Ты̀ є҆сѝ оу҆твержде́нїе* ("Thou art the establishment") complete the intermediate canons of Ode 3.
 
 [^2762]: In the Canon of All Saints, Ode 3 continues the acrostic with letters I, Ω, N, and Π, praising the holy pastors, teachers, and assemblies of righteous virgins.
 
 [^2763]: The Sessional Hymn in Tone 8 *Пра́ѻтецъ, Ѻ҆тє́цъ, Патрїа́рхъ* ("Celebrating the holy memory of Thy Forefathers, Fathers, Patriarchs...") serves as a comprehensive liturgical litany of all orders of sanctity.
 
-[^2764]: Physical leaf p609 corresponds to printed folio 603 (`хг`). Ode 4 of the canons begins with the Resurrection heirmos *Ты̀ моѧ̀ крѣ́пость Гдⷭ҇и* ("Thou art my strength, O Lord"), based on the Canticle of Habakkuk (Habakkuk 3:1-19 LXX).
+[^2764]: Physical leaf p609 corresponds to printed folio 603 (`хг`). Ode 4 of the canons begins with the Resurrection irmos *Ты̀ моѧ̀ крѣ́пость Гдⷭ҇и* ("Thou art my strength, O Lord"), based on the Canticle of Habakkuk (Habakkuk 3:1-19 LXX).
 
 [^2765]: The Marian troparion invokes the Virgin as the "untilled field" (*неѡра́ннаѧ Ни́во*) that brought forth the life-bearing ear of wheat (*кла́съ животво́рный*), echoing patristic Eucharistic typology.
 
@@ -5536,7 +5536,7 @@
 
 [^2767]: Physical leaf p610 corresponds to printed folio 604 (`хд`). Ode 4 concludes with the letters Ω and N, followed by Ode 5 of the four canons.
 
-[^2768]: The heirmos of Ode 5 in Tone 8 *Вскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ* ("Why hast Thou cast me off from Thy face") is based on the Canticle of Isaiah (Isaiah 26:9-20).
+[^2768]: The irmos of Ode 5 in Tone 8 *Вскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ* ("Why hast Thou cast me off from Thy face") is based on the Canticle of Isaiah (Isaiah 26:9-20).
 
 [^2769]: The Cross-Resurrectional troparion highlights Christ being clothed in mocking purple before His Passion, thereby clothing the shameful nakedness of fallen Adam.
 
@@ -5544,7 +5544,7 @@
 
 [^2771]: Physical leaf p611 corresponds to printed folio 605 (`х҃є`). Ode 5 of the Canon of All Saints concludes with the letters Λ and Y of the Greek acrostic, followed by Ode 6 of the four canons.
 
-[^2772]: The Resurrectional heirmos of Ode 6 in Tone 8 *Ѡ҆чи́сти мѧ̀ Сп҃се* ("Cleanse me, O Savior") reflects Jonah's prayer from the belly of the sea monster (Jonah 2:3-10 LXX).
+[^2772]: The Resurrectional irmos of Ode 6 in Tone 8 *Ѡ҆чи́сти мѧ̀ Сп҃се* ("Cleanse me, O Savior") reflects Jonah's prayer from the belly of the sea monster (Jonah 2:3-10 LXX).
 
 [^2773]: The Cross-Resurrectional troparion highlights Christ stretching out His hands upon the Cross to heal the unrestrained reaching forth of Adam's hand in Eden (Genesis 3:6).
 
@@ -5562,11 +5562,11 @@
 
 [^2780]: The nine ranks of sanctity enumerated in the Synaxarion mirror the nine celestial angelic choirs: Forefathers, Patriarchs, Prophets, Apostles, Martyrs, Hierarchs, Hieromartyrs and Venerable Martyrs, Venerables and Righteous, and holy Women, with the Most Holy Theotokos exalted above all creation.
 
-[^2781]: The Resurrectional heirmos of Ode 7 in Tone 8 *Бж҃їѧ снизхожде́нїа* ("God's condescension") is based on the Canticle of the Three Holy Children in the Babylonian furnace (Daniel 3:26-56 LXX).
+[^2781]: The Resurrectional irmos of Ode 7 in Tone 8 *Бж҃їѧ снизхожде́нїа* ("God's condescension") is based on the Canticle of the Three Holy Children in the Babylonian furnace (Daniel 3:26-56 LXX).
 
 [^2782]: Physical leaf p614 corresponds to printed folio 608 (`х҃и`). Ode 7 of the Canon of All Saints incorporates the letters T, A, Γ, M, A, T, A of the acrostic phrase *ΤΑΓΜΑΤΑ ΜΕΛΠΩ* ("I sing the ranks"), followed by Ode 8 of the four canons.
 
-[^2783]: The Resurrectional heirmos of Ode 8 in Tone 8 *Седмери́цею пе́щь* ("The Chaldean tyrant furiously heated the furnace sevenfold") continues the hymnography of Daniel 3:57-88 LXX (The Song of the Three Children).
+[^2783]: The Resurrectional irmos of Ode 8 in Tone 8 *Седмери́цею пе́щь* ("The Chaldean tyrant furiously heated the furnace sevenfold") continues the hymnography of Daniel 3:57-88 LXX (The Song of the Three Children).
 
 [^2784]: The Trinitarian troparion of Ode 8 articulates the orthodox dogma of the one uncreated essence (*є҆диноесте́ственно*) and three distinct Hypostases (*трїѵпоста́снагѡ є҆стества̀*): the unoriginate Father, the co-essential Word, and the co-reigning Spirit of one essence.
 
@@ -5576,7 +5576,7 @@
 
 [^2787]: The troparion of All Saints in Ode 8 affirms that by communion with God's deifying energies and illumination by His uncreated light, the saints become "gods by grace" through drawing near unto God (*бо́зи быва́ете, къ Бг҃ꙋ приближе́нїемъ*), reflecting classical patristic theosis (divinization; cf. Psalm 81:6 LXX, John 10:34-35).
 
-[^2788]: The Resurrectional heirmos of Ode 9 in Tone 8 *Оу҆жасе́ся ѡ҆ се́мъ нб҃о* ("Heaven was dismayed thereat") is based on the Canticle of the Theotokos (Magnificat, Luke 1:46-55) and Jeremiah 2:12 LXX.
+[^2788]: The Resurrectional irmos of Ode 9 in Tone 8 *Оу҆жасе́ся ѡ҆ се́мъ нб҃о* ("Heaven was dismayed thereat") is based on the Canticle of the Theotokos (Magnificat, Luke 1:46-55) and Jeremiah 2:12 LXX.
 
 [^2789]: The Christological troparion of Ode 9 confesses Christ in two natures unconfusedly and indivisibly united (*во двою̀ сꙋщество̀ нераздѣ́льнѡ и҆ неслїѧ́ннѡ*), directly expressing the Chalcedonian dogmatic definition.
 
@@ -5586,7 +5586,7 @@
 
 [^2792]: The 1st Resurrectional Exapostilarion *Со оу҆чени́ки взы́демъ на го́рꙋ Галїле́йскꙋю* ("Let us go up with the disciples into the mountain of Galilee") corresponds to the 1st Matins Gospel reading (Matthew 28:16-20), recalling Christ's Great Commission to baptize all nations in the name of the Holy Trinity.
 
-[^2793]: Physical leaf p617 corresponds to printed folio 611 (`х҃аі`). Matins proceeds with the Exapostilarion of All Saints, its Theotokion, and the Praises (Lauds, *На хвали́техъ*), comprising 4 Resurrectional stichera in Tone 8, 1 Anatolian sticheron in Tone 8, and 3 stichera of All Saints in Tone 4.
+[^2793]: Physical leaf p617 corresponds to printed folio 611 (`х҃аі`). Matins proceeds with the Exapostilarion of All Saints, its Theotokion, and the Praises (Praises, *На хвали́техъ*), comprising 4 Resurrectional stichera in Tone 8, 1 Anatolian sticheron in Tone 8, and 3 stichera of All Saints in Tone 4.
 
 [^2794]: The Exapostilarion of All Saints *Крⷭ҇ти́телѧ и҆ Предте́чꙋ* ("The Baptist and Forerunner, the Apostles, Prophets...") is chanted to the melodic model *Tone 2, Podoben: "Give ear, ye women" (Жены̀ оу҆слы́шите)*, although the incipit of the automelon is omitted in the printed heading of the 1907 edition.
 
@@ -5656,21 +5656,21 @@
 
 [^2827]: The Post-Gospel Sticheron in Tone 6 *Дне́сь А҆́ггли оу҆жаса́ются* describes the angels filled with awe beholding the incarnate God hidden within the Eucharistic species and received by mortals.
 
-[^2828]: The Canon of the Feast is composed in Tone 2 to the heirmos *Грядѣ́те лю́дїе* ("Come, O ye peoples, let us sing a song unto Christ God, Who divided the sea..."), with the festal refrain: *Сла́ва Хрⷭ҇тѐ Пло́ти твое́й и҆ Кро́ви* ("Glory, O Christ, to Thy Body and Blood!").
+[^2828]: The Canon of the Feast is composed in Tone 2 to the irmos *Грядѣ́те лю́дїе* ("Come, O ye peoples, let us sing a song unto Christ God, Who divided the sea..."), with the festal refrain: *Сла́ва Хрⷭ҇тѐ Пло́ти твое́й и҆ Кро́ви* ("Glory, O Christ, to Thy Body and Blood!").
 
 [^2829]: Physical leaf p626 corresponds to printed folio 620 (`х҃к`). Ode 3 of the Canon, Sessional Hymn in Tone 1 with its Theotokion, and Ode 4 (opening).
 
 [^2830]: The Sessional Hymn after Ode 3 is sung to the melodic model *Tone 1, Podoben: "The stone being sealed" (Ка́мени запеча́танꙋ)*, praying that communion of the Holy Mysteries be not unto judgment or condemnation (cf. 1 Corinthians 11:29).
 
-[^2831]: Ode 4 begins with the heirmos *Прише́лъ є҆сѝ ѿ Дв҃ы* ("Thou didst come forth from the Virgin, neither an envoy nor an angel..."), based on the Canticle of Habakkuk (Habakkuk 3).
+[^2831]: Ode 4 begins with the irmos *Прише́лъ є҆сѝ ѿ Дв҃ы* ("Thou didst come forth from the Virgin, neither an envoy nor an angel..."), based on the Canticle of Habakkuk (Habakkuk 3).
 
 [^2832]: In the third troparion of Ode 4, the communicant is portrayed standing with fear and trembling, eyes fixed on the Crucified Savior Whose outstretched hands bestow divine communion.
 
-[^2833]: Physical leaf p627 corresponds to printed folio 621 (`х҃ка`). Conclusion of Ode 4, Ode 5 with heirmos *Просвѣще́нїе во тмѣ̀ лежа́щихъ*, and Ode 6 with heirmos *Въ бе́зднѣ грѣхо́внѣй валя́ѧся*.
+[^2833]: Physical leaf p627 corresponds to printed folio 621 (`х҃ка`). Conclusion of Ode 4, Ode 5 with irmos *Просвѣще́нїе во тмѣ̀ лежа́щихъ*, and Ode 6 with irmos *Въ бе́зднѣ грѣхо́внѣй валя́ѧся*.
 
-[^2834]: The heirmos of Ode 5 *Просвѣще́нїе во тмѣ̀ лежа́щихъ* ("O illumination of them that lie in darkness...") is based on the Canticle of Isaiah (Isaiah 26:9–20). The second troparion invokes the burning coal of Isaiah 6:6–7 (*оу҆́гль*) to purge the darkened soul.
+[^2834]: The irmos of Ode 5 *Просвѣще́нїе во тмѣ̀ лежа́щихъ* ("O illumination of them that lie in darkness...") is based on the Canticle of Isaiah (Isaiah 26:9–20). The second troparion invokes the burning coal of Isaiah 6:6–7 (*оу҆́гль*) to purge the darkened soul.
 
-[^2835]: The heirmos of Ode 6 *Въ бе́зднѣ грѣхо́внѣй валя́ѧся* ("Wallowing in the abyss of sin...") reflects the Canticle of Jonah (Jonah 2).
+[^2835]: The irmos of Ode 6 *Въ бе́зднѣ грѣхо́внѣй валя́ѧся* ("Wallowing in the abyss of sin...") reflects the Canticle of Jonah (Jonah 2).
 
 [^2836]: The third troparion of Ode 6 implores Christ to grant the communicant to approach His Divine Mysteries with fear and trembling, receiving His true and holy Body and His true, holy, and precious Blood.
 
@@ -5684,21 +5684,21 @@
 
 [^2841]: Physical leaf p629 corresponds to printed folio 623 (`х҃кг`). Conclusion of the Synaxarion, followed by Ode 7 and Ode 8 of the Festive Canon.
 
-[^2842]: The heirmos of Ode 7 *Тѣ́лꙋ злато́мꙋ на по́ли Деи́рѣ слꙋжи́мꙋ* ("When the golden image was worshiped on the plain of Dura...") is based on the Canticle of the Three Holy Youths (Daniel 3:1–23).
+[^2842]: The irmos of Ode 7 *Тѣ́лꙋ злато́мꙋ на по́ли Деи́рѣ слꙋжи́мꙋ* ("When the golden image was worshiped on the plain of Dura...") is based on the Canticle of the Three Holy Youths (Daniel 3:1–23).
 
-[^2843]: The heirmos of Ode 8 *Ѽ подо́бїи зла́тѣ небре́гше* ("Disregarding the golden image, the thrice-blessed youths...") continues the theme of the Three Holy Children in the furnace (Daniel 3:57–88).
+[^2843]: The irmos of Ode 8 *Ѽ подо́бїи зла́тѣ небре́гше* ("Disregarding the golden image, the thrice-blessed youths...") continues the theme of the Three Holy Children in the furnace (Daniel 3:57–88).
 
 [^2844]: The third troparion of Ode 8 expresses the tremulous mystery of communion: "I shudder receiving Fire, lest I be burned as wax and as grass... How do I, who am clay, partake of the Divine Body and Blood, and am made incorruptible?"
 
-[^2845]: Physical leaf p630 corresponds to printed folio 624 (`х҃кд`). Katavasia of Ode 8, special Festal Megalynaria (refrains) for Ode 9, Ode 9 Heirmos and troparia, Katavasia of Ode 9, and the Exapostilarion (Photogogic) with its Theotokion.
+[^2845]: Physical leaf p630 corresponds to printed folio 624 (`х҃кд`). Katavasia of Ode 8, special Festal Megalynaria (refrains) for Ode 9, Ode 9 Irmos and troparia, Katavasia of Ode 9, and the Exapostilarion (Photogogic) with its Theotokion.
 
-[^2846]: Special refrains are prescribed for Ode 9: *Велича́й дꙋшѐ моѧ̀ Гдⷭ҇а...* and *Велича́й дꙋшѐ моѧ̀ Хрⷭ҇та̀ Бг҃а на́шего...* The heirmos of Ode 9 in Tone 2 *Ве́сь є҆сѝ жела́нїе, ве́сь сла́дость* ("Thou art all desire, Thou art all sweetness, O Word of God...") is based on the Song of Songs (Canticle of Canticles 5:16).
+[^2846]: Special refrains are prescribed for Ode 9: *Велича́й дꙋшѐ моѧ̀ Гдⷭ҇а...* and *Велича́й дꙋшѐ моѧ̀ Хрⷭ҇та̀ Бг҃а на́шего...* The irmos of Ode 9 in Tone 2 *Ве́сь є҆сѝ жела́нїе, ве́сь сла́дость* ("Thou art all desire, Thou art all sweetness, O Word of God...") is based on the Song of Songs (Canticle of Canticles 5:16).
 
 [^2847]: The Exapostilarion *Оу҆чени́кѡмъ сѣдѧ́щымъ на Та́йнѣй Ве́чери* ("While the disciples were sitting at the Mystical Supper...") recalls Christ lifting His eyes to heaven to God the Father, blessing, breaking, and giving the bread to His disciples.
 
 [^2848]: The Theotokion of the Exapostilarion meditates on the incarnational continuity of the Eucharist: the very same Christ now worshiped and received in the Holy Mysteries is He Whom the Virgin Mary bore in her maternal womb and held in her arms.
 
-[^2849]: Physical leaf p631 corresponds to printed folio 625 (`х҃кє`). Stichera at the Praises (Lauds) in Tone 1, Doxasticon in Tone 6, Dismissal of Matins, and the Opening of the Divine Liturgy with the Festal Antiphons.
+[^2849]: Physical leaf p631 corresponds to printed folio 625 (`х҃кє`). Stichera at the Praises (Praises) in Tone 1, Doxasticon in Tone 6, Dismissal of Matins, and the Opening of the Divine Liturgy with the Festal Antiphons.
 
 [^2850]: The Praises are sung to the melodic model *Tone 1, Podoben: "O marvelous wonder" (Ѡ҆ ди́вное чꙋ́до)*, beginning with an incipit evoking the Prologue of St. John's Gospel (John 1:14): "The Word was made Flesh, and dwelt among us, and we beheld His glory, the glory as of the Only-begotten of the Father."
 
@@ -5714,13 +5714,13 @@
 
 [^2856]: The Festal Entrance Verse is taken from Psalm 115:8 (LXX Ps. 115:8): "I will sacrifice unto Thee a sacrifice of praise, and will call upon the name of the Lord."
 
-[^2857]: Physical leaf p633 corresponds to printed folio 627 (`х҃кз`). Conclusion of the Liturgy of the Feast (Troparion, Kontakion, Prokeimenon, Epistle, Alleluia, Gospel, Heirmos of Ode 9 as Zadostoinik, Communion Hymn, Dismissal), followed by Great Vespers on Thursday Evening (First Day of the Octave).
+[^2857]: Physical leaf p633 corresponds to printed folio 627 (`х҃кз`). Conclusion of the Liturgy of the Feast (Troparion, Kontakion, Prokeimenon, Epistle, Alleluia, Gospel, Irmos of Ode 9 as Zadostoinik, Communion Hymn, Dismissal), followed by Great Vespers on Thursday Evening (First Day of the Octave).
 
 [^2858]: The Epistle pericope is 1 Corinthians 11:23–32 (Pericope 149), recounting the Apostle Paul's tradition of the institution of the Holy Eucharist at the Mystical Supper and the necessity of self-examination before partaking.
 
 [^2859]: The Gospel pericope is John 6:48–54 (Pericope 23), concluding Christ's discourse on the Bread of Life.
 
-[^2860]: In place of "It is truly meet" (*Досто́йно є҆́сть*), the Church prescribes the Heirmos of Ode 9 of the Festal Canon with its Refrain: *Ве́сь є҆сѝ жела́нїе* ("Thou art all desire...").
+[^2860]: In place of "It is truly meet" (*Досто́йно є҆́сть*), the Church prescribes the Irmos of Ode 9 of the Festal Canon with its Refrain: *Ве́сь є҆сѝ жела́нїе* ("Thou art all desire...").
 
 [^2861]: The Communion Verse (Communion Hymn) is John 6:56: "He that eats My Flesh, and drinks My Blood, abides in Me, and I in him. Alleluia."
 
@@ -5842,13 +5842,13 @@
 
 [^2920]: Psalm 82:17 [83:16]: "Fill their faces with dishonor; and they shall seek Thy name, O Lord" (Πλήρωσον τὰ πρόσωπα αὐτῶν ἀτιμίας / И҆спо́лни ли́ца и҆́хъ безче́стїѧ).
 
-[^2921]: Ode 4 Heirmos: Tone 6, based on Habakkuk 3:2.
+[^2921]: Ode 4 Irmos: Tone 6, based on Habakkuk 3:2.
 
 [^2922]: "the noble Joseph": Saint Joseph of Arimathea (ὁ εὐσχήμων Ἰωσήφ / бл҃гоѡбра́зный І҆ѡ́сифъ, Mark 15:43).
 
-[^2923]: Ode 5 Heirmos: Tone 6, based on Isaiah 26:9.
+[^2923]: Ode 5 Irmos: Tone 6, based on Isaiah 26:9.
 
-[^2924]: Ode 6 Heirmos: Tone 6, based on Jonah 2:3-7.
+[^2924]: Ode 6 Irmos: Tone 6, based on Jonah 2:3-7.
 
 [^2925]: Kontakion, Tone 8: Attributed to Saint Romanos the Melodist (fl. 6th c.), from his famous Kontakion *On the Crucifixion* (*Mary at the Cross*).
 
@@ -5874,15 +5874,15 @@
 
 [^2936]: Hebrews 12:2: "Looking unto Jesus the author and finisher of our faith" (ἀφορῶντες εἰς τὸν τῆς πίστεως ἀρχηγὸν καὶ τελειωτὴν Ἰησοῦν).
 
-[^2937]: Ode 7 Heirmos: Tone 6, based on the Prayer of the Three Holy Children in the Babylonian furnace (Daniel 3:49-50 [LXX]).
+[^2937]: Ode 7 Irmos: Tone 6, based on the Prayer of the Three Holy Children in the Babylonian furnace (Daniel 3:49-50 [LXX]).
 
 [^2938]: Luke 1:31-33: The Annunciation of the Archangel Gabriel to the Virgin Mary.
 
-[^2939]: Ode 8 Heirmos: Tone 6, based on the three youths in the furnace (Daniel 3) and the sacrifice of Elijah consumed with water upon Mount Carmel (1 Kings 18:38 [LXX 3 Kings 18:38]).
+[^2939]: Ode 8 Irmos: Tone 6, based on the three youths in the furnace (Daniel 3) and the sacrifice of Elijah consumed with water upon Mount Carmel (1 Kings 18:38 [LXX 3 Kings 18:38]).
 
 [^2940]: The printed Slavonic witness reads `волѧ́щꙋю`, an epigraphic error or misprint for `болѧ́щꙋю` ("grieving" / "in sorrow").
 
-[^2941]: Ode 9 Heirmos: Tone 6, canonical Byzantine Marian theophany heirmos.
+[^2941]: Ode 9 Irmos: Tone 6, canonical Byzantine Marian theophany irmos.
 
 [^2942]: Melodic model heading: Tone 6, Podoben: "The Angelic Powers" (А҆́гг҃лскїѧ предъиди́те Си́лы). Canonical incipit matching `data/liturgical_primitives_registry.json` (`POD.T6.ANGELSKIYA_SILY`).
 
@@ -5934,7 +5934,7 @@
 
 [^2966]: Physical Leaf p661 (Printed Folio 325r). The rubric governs the daytime Hours on Great Thursday when the Annunciation of the Mother of God coincides therewith. In Byzantine-Ruthenian practice, the monastic community processes outside the enclosure for the solemn reading of the Hours in the outer narthex, alternating the penitential Triodion Kontakia with the Festal Kontakion of the Annunciation.
 
-[^2967]: The replacement of the Cherubic Hymn and Communion Hymn by the Great Thursday Troparion "Of Thy mystical supper" (*Ве́чери твоеѧ̀ та́йныѧ*) is observed at the evening Liturgy of Saint Basil the Great, even when united with the Annunciation. In temples dedicated to the Annunciation, however, the Heirmos of the 9th Ode of the Feast (*"As unto an animated ark of God"*) replaces the customary Heirmos of Saint Basil (*"The Master's hospitality"*).
+[^2967]: The replacement of the Cherubic Hymn and Communion Hymn by the Great Thursday Troparion "Of Thy mystical supper" (*Ве́чери твоеѧ̀ та́йныѧ*) is observed at the evening Liturgy of Saint Basil the Great, even when united with the Annunciation. In temples dedicated to the Annunciation, however, the Irmos of the 9th Ode of the Feast (*"As unto an animated ark of God"*) replaces the customary Irmos of Saint Basil (*"The Master's hospitality"*).
 
 [^2968]: In the classical Studite and Ruthenian monastic Typika, the feast of the Annunciation softens the strict fasting rules of Great Week: wine and oil are permitted on Great Thursday evening and on Great Friday, though fish remains forbidden during Great Week.
 

@@ -2,7 +2,7 @@
 
 [^2138]: Theotokion of Ode 5 (*Both now*), Tone 6: The Incarnate Word taking human nature from the unwedded Maiden and bestowing her as a firm wall and shelter unto all who confess Him as God and man. Physical Leaf p531 (printed p. 525).
 
-[^2139]: Ode 8 of the Three-Ode Canon, Tone 6, Heirmos: The Three Holy Children in Babylon disregarding the tyrant's decree and singing unburnt in the furnace (Dan. 3:57). Physical Leaf p531 (printed p. 525).
+[^2139]: Ode 8 of the Three-Ode Canon, Tone 6, Irmos: The Three Holy Children in Babylon disregarding the tyrant's decree and singing unburnt in the furnace (Dan. 3:57). Physical Leaf p531 (printed p. 525).
 
 [^2140]: First troparion of Ode 8, Tone 6: Christ uniting divided humanity, conquering the adversary by His Passion, and ascending unto the Father. Physical Leaf p531 (printed p. 525).
 
@@ -12,7 +12,7 @@
 
 [^2143]: Theotokion of Ode 8 (*Both now*), Tone 6: The Virgin bringing forth the Lawgiver beyond natural laws, abolishing the shadow of the Law and delivering believers from the law of sin. Physical Leaf p531 (printed p. 525).
 
-[^2144]: Ode 9 of the Three-Ode Canon, Tone 6, Heirmos: Classical Byzantine Marian magnification declaring the inability of earthly tongues and heavenly minds to hymn the Theotokos worthily. Physical Leaf p531 (printed p. 525).
+[^2144]: Ode 9 of the Three-Ode Canon, Tone 6, Irmos: Classical Byzantine Marian magnification declaring the inability of earthly tongues and heavenly minds to hymn the Theotokos worthily. Physical Leaf p531 (printed p. 525).
 
 [^2145]: First troparion of Ode 9, Tone 6: Christ pitying rejected and mistreated human nature, ascending to the Father, and filling all creation with divine glory. Physical Leaf p531 (printed p. 525).
 
@@ -86,7 +86,7 @@
 
 [^2180]: Rubric for the Canons at Matins of Saturday of Souls: Canon of the monastery patron saint to 6 and the Canon by St. Theodore the Studite to 8, with an acrostic in the Triadica and Theotokia: "Of the unworthy Theodore." Physical Leaf p537 (printed p. 531).
 
-[^2181]: Ode 1 of the Canon, Tone 8, Heirmos: Moses' song of victory over Pharaoh at the Red Sea (Ex. 15). Physical Leaf p537 (printed p. 531).
+[^2181]: Ode 1 of the Canon, Tone 8, Irmos: Moses' song of victory over Pharaoh at the Red Sea (Ex. 15). Physical Leaf p537 (printed p. 531).
 
 [^2182]: Troparia 1-2 of Ode 1, Tone 8: Prayer for the dead of all ages to be saved from eternal fire, acknowledging God's all-wise preordination of the end and manner of each person's life. Physical Leaf p537 (printed p. 531).
 
@@ -100,7 +100,7 @@
 
 [^2187]: Theotokion of Ode 1 (*Both now*), Tone 8: Mary as a mystical Heaven upon earth from whom the Sun of righteousness hath shone forth. Physical Leaf p537 (printed p. 531).
 
-[^2188]: Ode 2 of the Canon, Tone 8, Heirmos (Canticle of Moses, Deut. 32:39): God the Word begotten before ages and born of the Virgin to destroy Adam's sin. Physical Leaf p537 (printed p. 531).
+[^2188]: Ode 2 of the Canon, Tone 8, Irmos (Canticle of Moses, Deut. 32:39): God the Word begotten before ages and born of the Virgin to destroy Adam's sin. Physical Leaf p537 (printed p. 531).
 
 [^2189]: Troparion 1 of Ode 2, Tone 8: The divine proclamation fixing the boundaries of earthly life and receiving the faithful unto incorruption. Physical Leaf p537 (printed p. 531).
 
@@ -114,7 +114,7 @@
 
 [^2194]: Theotokion of Ode 2 (*Both now*), Tone 8: The ineffable mystery of virgin motherhood known only to the supernatural Incarnate Word. Physical Leaf p538 (printed p. 532).
 
-[^2195]: Ode 3 of the Canon, Tone 8, Heirmos: Prayer unto the Word of God Who established the heavens to confirm the hearts of believers. Physical Leaf p538 (printed p. 532).
+[^2195]: Ode 3 of the Canon, Tone 8, Irmos: Prayer unto the Word of God Who established the heavens to confirm the hearts of believers. Physical Leaf p538 (printed p. 532).
 
 [^2196]: Troparia 1-2 of Ode 3, Tone 8: The heavenly crown of the righteous and prayer for those suddenly snatched away by lightnings, frost, or sudden strokes. Physical Leaf p538 (printed p. 532).
 
@@ -128,7 +128,7 @@
 
 [^2201]: Sessional Theotokion (*Both now*), Tone 5: Marian supplication for speedy protection, calm amid turbulent thoughts, and the lifting up of a fallen soul. Physical Leaf p539 (printed p. 533).
 
-[^2202]: Ode 4 of the Canon, Tone 8, Heirmos (Hab. 3:3): Habakkuk's vision of the Incarnate Word coming forth from the overshadowing mountain of the Theotokos. Physical Leaf p539 (printed p. 533).
+[^2202]: Ode 4 of the Canon, Tone 8, Irmos (Hab. 3:3): Habakkuk's vision of the Incarnate Word coming forth from the overshadowing mountain of the Theotokos. Physical Leaf p539 (printed p. 533).
 
 [^2203]: Troparion 1 of Ode 4, Tone 8: Comprehensive ancestral commemoration of fathers, forefathers, grandfathers, and great-grandfathers fallen asleep in faith. Physical Leaf p539 (printed p. 533).
 
@@ -142,7 +142,7 @@
 
 [^2208]: Theotokion of Ode 4 (*Both now*), Tone 8: The Virgin guiding souls battered by waves of sin safely into the spiritual port of salvation. Physical Leaf p539 (printed p. 533).
 
-[^2209]: Ode 5 of the Canon, Tone 8, Heirmos (Isa. 26:9): Early morning seeking of God Whose commandments are divine light illuminating the mind. Physical Leaf p539 (printed p. 533).
+[^2209]: Ode 5 of the Canon, Tone 8, Irmos (Isa. 26:9): Early morning seeking of God Whose commandments are divine light illuminating the mind. Physical Leaf p539 (printed p. 533).
 
 [^2210]: Troparion 1 of Ode 5, Tone 8: Universal supplication for each departed soul from the beginning of time to be granted rest with the saints. Physical Leaf p539 (printed p. 533).
 
@@ -156,7 +156,7 @@
 
 [^2215]: Theotokion of Ode 5 (*Both now*), Tone 8: Mary exalted above the fiery Seraphim, bearing Jesus the Savior Who deified human flesh. Physical Leaf p540 (printed p. 534).
 
-[^2216]: Ode 6 of the Canon, Tone 8, Heirmos (Jonah 2): Cry of the soul caught in the belly of sins, pleading for salvation like the Prophet Jonah. Physical Leaf p540 (printed p. 534).
+[^2216]: Ode 6 of the Canon, Tone 8, Irmos (Jonah 2): Cry of the soul caught in the belly of sins, pleading for salvation like the Prophet Jonah. Physical Leaf p540 (printed p. 534).
 
 [^2217]: Troparion 1 of Ode 6, Tone 8: Christ the Prince of life Who loosed the pangs of death through His Passion, besought to give rest unto His departed servants. Physical Leaf p540 (printed p. 534).
 
@@ -176,6 +176,6 @@
 
 [^2225]: Ikos of the Departed: Solemn meditation on mortality and the return of dust unto dust (Gen. 3:19), transforming funeral mourning into the song of Alleluia. Physical Leaf p540 (printed p. 534).
 
-[^2226]: Ode 7 of the Canon, Tone 8, Heirmos (Song of the Three Holy Children, Dan. 3:26): God Who laid the foundations of the earth and established the heavens. Physical Leaf p540 (printed p. 534).
+[^2226]: Ode 7 of the Canon, Tone 8, Irmos (Song of the Three Holy Children, Dan. 3:26): God Who laid the foundations of the earth and established the heavens. Physical Leaf p540 (printed p. 534).
 
 [^2227]: Troparion 1 of Ode 7, Tone 8: Performing the memory of the departed of all ages, praising the God of our fathers. Physical Leaf p540 (printed p. 534).

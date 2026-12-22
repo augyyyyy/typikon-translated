@@ -3,13 +3,13 @@
 [^237]: Reading from the Lausiac History (*Lavsaik*) of Palladius of Helenopolis, a monastic collection read during Lenten Matins.
 [^238]: Rubrics for singing the Biblical Odes (*Господеви поемъ* / *Let us sing unto the Lord*, Exod. 15:1) with the Canon of the Menaion and the Triodia of Joseph and Theodore the Studite.
 [^239]: Rubrical prescription concerning the omission of the Octoechos on weekdays throughout the Holy Forty Days (except on Sundays), singing only the Menaion and the Triodia of Joseph and Theodore the Studite.
-[^240]: Canon and Triodion by Lord Joseph the Hymnographer, Ode 1, Tone 2, Heirmos: "Come, ye peoples".
-[^241]: Triodion, Ode 8, Heirmos: "Into the fiery furnace".
-[^242]: Another Triodion, Ode 8, by Theodore the Studite, Heirmos: "Of old Who dewed the Hebrew youths in the flame".
+[^240]: Canon and Triodion by Lord Joseph the Hymnographer, Ode 1, Tone 2, Irmos: "Come, ye peoples".
+[^241]: Triodion, Ode 8, Irmos: "Into the fiery furnace".
+[^242]: Another Triodion, Ode 8, by Theodore the Studite, Irmos: "Of old Who dewed the Hebrew youths in the flame".
 [^243]: The Magnificat rubric (*И стихословится Честнѣйшая*) directing the chanting of the Canticle of the Theotokos ("My soul magnifies the Lord") with the refrain "More honorable than the Cherubim".
-[^244]: Triodion, Ode 9, Heirmos: "God the Word from God".
-[^245]: Another Triodion, Ode 9, by Theodore the Studite, Heirmos: "Her who supernaturally conceived in her womb".
-[^246]: Lenten rubrics for Lauds (*Хвалитны* / *The Praises*): on ordinary Lenten weekdays, stichera are omitted unless the Menaion provides stichera for a second saint, and the three Laudate psalms (Pss. 148, 149, 150) are recited smoothly without chanting.
+[^244]: Triodion, Ode 9, Irmos: "God the Word from God".
+[^245]: Another Triodion, Ode 9, by Theodore the Studite, Irmos: "Her who supernaturally conceived in her womb".
+[^246]: Lenten rubrics for Praises (*Хвалитны* / *The Praises*): on ordinary Lenten weekdays, stichera are omitted unless the Menaion provides stichera for a second saint, and the three Laudate psalms (Pss. 148, 149, 150) are recited smoothly without chanting.
 [^247]: Lenten Matins Aposticha self-governing sticheron (*самогласенъ*), Tone 5: "The Fast has arrived, mother of chastity".
 [^248]: Order of the 16 prostrations (metanias) with the Prayer of St. Ephrem the Syrian (*Господи и Владыко живота моего*): three great prostrations, twelve small metanias with "O God, cleanse me a sinner," and one final great prostration reciting the entire prayer.
 [^249]: Order of the First Hour in Great Lent: no kathisma on Mondays (or on Fridays at the First and Ninth Hours), with the Lenten troparion of the First Hour sung in Tone 6 ("In the morning give ear unto my voice") with three prostrations to the ground.

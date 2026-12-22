@@ -39,7 +39,7 @@ Having foolishly fled from Thy paternal glory, in evils I have squandered the ri
 
 *Meatfare Sunday [Sunday of the Last Judgment]:*[^516]
 *On Saturday evening: Stichera on 10: 3 Resurrectional, and 3 Anatolian, and in the Triodion 3 on 4; Entrance; Prokeimenon; 3 readings. On the Aposticha: Resurrectional, and alphabetical stichera; Glory, in the Triodion; Both now, Resurrectional; Troparion: "Theotokos Virgin, rejoice..."*
-*At Matins: "God is the Lord"; Troparion, Resurrectional; the ordinary psalmody [Kathismata], and the Polyeleos ["Many-merciful"]; Graduals of the tone; "Let every breath [praise the Lord]"; Sunday Gospel; Psalm 50; Resurrectional Sticheron. Canons: Resurrectional with the heirmos on 4, and of the Theotokos on 2, and in the Triodion on 8. After Ode 3, Sessional hymn in the Triodion. After Ode 6, Kontakion, Tone 1, Automelon:*"[^517]
+*At Matins: "God is the Lord"; Troparion, Resurrectional; the ordinary psalmody [Kathismata], and the Polyeleos ["Many-merciful"]; Graduals of the tone; "Let every breath [praise the Lord]"; Sunday Gospel; Psalm 50; Resurrectional Sticheron. Canons: Resurrectional with the irmos on 4, and of the Theotokos on 2, and in the Triodion on 8. After Ode 3, Sessional hymn in the Triodion. After Ode 6, Kontakion, Tone 1, Automelon:*"[^517]
 
 *Kontakion of Meatfare Sunday [Tone 1]:*
 When Thou shalt come upon earth with glory, O God, and all things tremble, and the river of fire flows before the judgment seat, and the books are opened: then deliver me from the unquenchable fire, and vouchsafe me to stand at Thy right hand, O righteous Judge![^518]
@@ -55,7 +55,7 @@ When Thou shalt come upon earth with glory, O God, and all things tremble, and t
 *...accounted on Saturday and Sunday is sung at Compline, or whenever the ecclesiarch wills.*[^521]
 
 *On Cheesefare Saturday: We celebrate the commemoration of all our venerable and God-bearing Fathers who shone forth in asceticism [fasting]:*[^522]
-*On Friday evening: Stichera on 6: in the Triodion 3, doubled. On the Aposticha: daily Automelon 2 and 4; Glory: and again "Monasticism..."; Both now, Theotokion; Troparion: "O God of our fathers..." twice. At Matins: "God is the Lord"; Troparion: "O God of our fathers..." twice; Glory, both now, Theotokion. Canon of the Saint of the temple, in the current tone, with the heirmos on 6, and of the Saints on 8; look also in the Kontakion. At Ode 6, Kontakion:*"[^523]
+*On Friday evening: Stichera on 6: in the Triodion 3, doubled. On the Aposticha: daily Automelon 2 and 4; Glory: and again "Monasticism..."; Both now, Theotokion; Troparion: "O God of our fathers..." twice. At Matins: "God is the Lord"; Troparion: "O God of our fathers..." twice; Glory, both now, Theotokion. Canon of the Saint of the temple, in the current tone, with the irmos on 6, and of the Saints on 8; look also in the Kontakion. At Ode 6, Kontakion:*"[^523]
 
 *Kontakion of the Venerable Fathers:*
 As preachers of piety and consumers of ungodliness, Thou hast enlightened the assembly of the God-bearers, knowing their loving cure;[^524] through their praisers in perfect humility, preserve them that glorify Thee and chant unto Thee!

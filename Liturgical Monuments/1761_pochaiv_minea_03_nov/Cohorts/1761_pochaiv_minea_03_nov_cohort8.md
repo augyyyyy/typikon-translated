@@ -171,9 +171,9 @@ O pure, all-immaculate, and unwedded Virgin Mother, who alone in time didst bear
 *After Psalm 50, Sticheron, Tone 6:*
 Thine angels, O Christ, standing before the throne of majesty in fear, and ever illuminated by Thy light-outpourings, are Thy chanters on high and ministers of Thy counsel; being sent forth from Thee, they impart enlightenment unto our souls!
 
-*Canon of the Birthgiver of God with the Heirmos on 6, Tone 8, the Heirmos twice: Let us sing unto the Lord, Who led His people... Written in the Oktoechos in the Eighth Tone, on Sunday at Matins, the third canon. And two canons of the Bodiless Hosts, on 8.*[^345]
+*Canon of the Birthgiver of God with the Irmos on 6, Tone 8, the Irmos twice: Let us sing unto the Lord, Who led His people... Written in the Oktoechos in the Eighth Tone, on Sunday at Matins, the third canon. And two canons of the Bodiless Hosts, on 8.*[^345]
 *The First Canon, the composition of John the Monk, of which the acrostic is: Let all us the God-wise celebrate the assembly of the bodiless.*[^346]
-*Tone 8. Ode 1. Heirmos:*[^347]
+*Tone 8. Ode 1. Irmos:*[^347]
 Let us the peoples send up a hymn unto our marvelous God, Who freed Israel from bondage, chanting a song of victory and crying aloud: We sing unto Thee, the only Master!
 
 *Troparia:*
@@ -193,7 +193,7 @@ Rejoice, Gabriel, beholder of mysteries of the incarnation of God; and Michael, 
 I tremble at the mystery of Thy condescension, O Christ: that being God by nature, Thou didst accept to be born of a Virgin as a man, that Thou mightest save the world from the bondage of the adversary!
 
 *Second Canon, the composition of the same John the Monk, in the same Tone.*
-*Ode 1. Heirmos:*[^348]
+*Ode 1. Irmos:*[^348]
 The marvel-working rod of Moses, striking the sea crosswise and dividing it, drowned Pharaoh the chariot-driver of old; and it saved Israel the fugitive, who traversed on foot, chanting a hymn unto God!
 
 *Troparia:*
@@ -207,7 +207,7 @@ Let us men rejoice spiritually today with the angels in joy: for Gabriel again n
 Thou dost bring forth, O most pure one, Him Who is above nature, the Father's Word Who dwelt in thee through the Holy Spirit: existing in two natures and wills, yet immutable in one Hypostasis, Whose form we also venerate!
 
 *Katavasia: I shall open my mouth...*[^349]
-*Ode 3. Heirmos:*[^350]
+*Ode 3. Irmos:*[^350]
 Plant Thy fear, O Lord, in the hearts of Thy servants, and be Thou our establishment, who in truth call upon Thee!
 
 *Troparia:*
@@ -226,7 +226,7 @@ As Thou art compassionate, Thou hast appointed angels as guardians unto men, and
 *Theotokion:*
 Ineffably didst thou conceive the Lord and Savior, O Bride of God, Who delivers from cruel afflictions us who call upon thee in truth!
 
-*Second Canon. Ode 3. Heirmos:*[^351]
+*Second Canon. Ode 3. Irmos:*[^351]
 Thou art the establishment of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee!
 
 *Troparia:*
@@ -245,7 +245,7 @@ Rulers of the heavenly hosts, and first-standing of the high-throned and fearful
 *Glory, and now, Theotokion:*
 O graced, pure, and blessed one: for the sake of the compassions of mercy of Him Who was born of thee, unceasingly entreat Him, together with the celestial hosts, the archangels, and all the bodiless ones, to grant us merciful forgiveness of sins and amendment of life before the end, that we may find mercy!
 
-*Ode 4. Heirmos:*[^353]
+*Ode 4. Irmos:*[^353]
 Thou didst mount horses, Thine apostles, O Lord, and didst take their reins into Thy hands; and Thy riding became salvation unto those who faithfully chant: Glory to Thy power, O Lord!
 
 *Troparia:*

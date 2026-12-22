@@ -125,7 +125,7 @@ The angelic hosts were upon Thy tomb, and the guards became as dead; and Mary st
 He Who called His Mother blessed, came unto the Passion by voluntary counsel, shining forth upon the Cross, seeking to search out Adam, and saying unto the Angels: Rejoice with Me, (fol. 91)[^109] for the lost coin has been found! O Thou Who hast wisely ordered all things, Lord, glory to Thee!
 
 *On Sunday at Midnight Office, Canon to the Holy and Life-Originating Trinity. The acrostic whereof is: A six-fold song I offer unto Thee, O Godhead:*
-*Ode 1, Tone 6. Heirmos: Traversing the deep on foot as on dry land...*
+*Ode 1, Tone 6. Irmos: Traversing the deep on foot as on dry land...*
 
 *Troparion:*
 We hymn the three God-originating Hypostases of the unitary essence, the unchangeable Form of the good God Who loves mankind, Who grants us cleansing of transgressions!
@@ -143,7 +143,7 @@ From thy womb came forth the noetic Sun, O Mother of God, illuminating us with t
 [Sunday.]
 ...Whom hymning, we piously call thee blessed!
 
-*Ode 3. Heirmos: There is none holy like unto Thee, O Lord my God...*
+*Ode 3. Irmos: There is none holy like unto Thee, O Lord my God...*
 
 *Troparion:*
 O tri-radiant God, Who hast adorned the heavenly ranks, Thou didst appoint them to sing unto Thee with thrice-holy voices; with them receive also us who hymn Thy goodness!
@@ -164,7 +164,7 @@ O Master God, look down from heaven and behold our lowliness, as Thou art genero
 (fol. 92)[^110]
 O pure Lady, look down, O Mother of God, behold the painfulness of our wounds, and take pity, O all-pure one, and heal the burning of conscience, bedewing it with thy mercy, and saying unto thy servants: I am with you, and none shall be against you!
 
-*Ode 4. Heirmos: Christ is my power, God and Lord, the venerable Church...*
+*Ode 4. Irmos: Christ is my power, God and Lord, the venerable Church...*
 
 *Troparion:*
 O tri-radiant Unity, Thou Who exaltest the mind: lift up swiftly the soul and heart of Thy singers, and vouchsafe them Thy radiance and brightness!
@@ -178,7 +178,7 @@ Having conceived before, Thou didst wisely establish the ranks of Angels as serv
 *Theotokion:*
 He Who by nature is uncreated, ever-existing God, taking upon Himself created human nature, formed it again in thy holy womb, O Mother of God, Ever-Virgin!
 
-*Ode 5. Heirmos: With Thy divine light, O Good One...*
+*Ode 5. Irmos: With Thy divine light, O Good One...*
 
 *Troparion:*
 Contemplating the God-originating nature, providential and saving of all, which is the Master, tri-radiant and yet...
@@ -196,7 +196,7 @@ Guide me by Thy beneficent rays, and lead me ever unto the well-pleasing of Thy 
 *Theotokion:*
 O unchangeable Word of God, Who upholdest and preservest all things by Thine almighty hand: protect and preserve those who glorify Thee, through the prayers of the Mother of God who bore Thee!
 
-*Ode 6. Heirmos: Beholding the sea of life surging...*
+*Ode 6. Irmos: Beholding the sea of life surging...*
 
 *Troparion:*
 Grant wisdom and understanding, O tri-radiant Principle of the Godhead, unto Thy singers, and vouchsafe that all may be illumined with the rays of the beauty of Thy beneficent goodness! *(Twice)*
@@ -214,7 +214,7 @@ O Father and Son, with the Holy Spirit: look upon us who worship Thee in faith a
 *Glory, both now. Theotokion:*
 Look upon us, O all-hymned Mother of God, shine forth enlightenment upon darkened hearts, and illumine thy flock, O all-pure one; for as much as thou wilt, thou art able to do, as thou art the Mother of thy Creator: and cry unto those who pray unto thee: I am with you, and none shall be against you!
 
-*Ode 7. Heirmos: The Angel made the furnace bedewing...*
+*Ode 7. Irmos: The Angel made the furnace bedewing...*
 
 *Troparion:*
 Establish in me a steadfast mind, O Unity tri-radiant in personal characters, so as to keep and observe Thy divine commandments, and ever to sing unto Thee with faith: Blessed art Thou, O God of our fathers!
@@ -232,7 +232,7 @@ As co-natural and co-ever-existing we glorify Thee, the one God according to ess
 *Both now:*
 The supersubstantial God accepted our mixture openly from thy pure womb, O all-pure one, in His love for mankind, and taught all to cry: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos: From the flame Thou didst pour forth dew for the holy youths...*
+*Ode 8. Irmos: From the flame Thou didst pour forth dew for the holy youths...*
 
 *Troparion:*
 Grant me swiftly cleansing of transgressions and deliverance from multiform passions, O co-formal Trinity, three-hypostatic Unity: that I may glorify Thee unto all ages!
@@ -246,7 +246,7 @@ From the Light, the ever-existing Father, the co-ever-existing Light, the begott
 *Both now:*
 Thou didst bring forth the Physician of mankind, O all-pure one, the almighty Word, (fol. 94)[^112] Christ the Lord, Who heals the ancestral wounds of all who supremely exalt Him unto the ages!
 
-*Ode 9. Heirmos: It is not possible for man to see God...*
+*Ode 9. Irmos: It is not possible for man to see God...*
 
 *Troparion:*
 The Cherubic ranks, O Master, unable to gaze upon the beauty of Thy glory, covering themselves with their wings, unceasingly cry out the Trinitarian hymn, glorifying the three-hypostatic dominion of Thy unitary Godhead!
@@ -327,7 +327,7 @@ O Lord, stir up Thy power, and come to save us!
 Let every breath praise the Lord. The Matins Resurrection Gospel.
 
 (fol. 96)[^114]
-*Resurrectional Canon, Tone 6. Ode 1. Heirmos:*
+*Resurrectional Canon, Tone 6. Ode 1. Irmos:*
 Traversing the deep on foot as on dry land, Israel beheld the pursuer Pharaoh drowning, and cried out: Let us sing a song of victory unto God!
 
 *Troparion:*
@@ -339,6 +339,6 @@ In fear, as a maidservant, death, having been commanded, drew near unto Thee, th
 *Theotokion:*
 Having received Thine own Creator, as He Himself willed, ineffably incarnate from thy seedless womb, O pure one, thou didst truly appear as the Lady of creation!
 
-*Another Canon [to the Theotokos]. Heirmos: By the wave of the sea...*
+*Another Canon [to the Theotokos]. Irmos: By the wave of the sea...*
 *Troparion:*
 In fear the gates of death open unto Thee, and the eternal bars are torn asunder; for by Thy venerable descent the dead of old arose, thankfully hymning Thy Resurrection, O Christ!

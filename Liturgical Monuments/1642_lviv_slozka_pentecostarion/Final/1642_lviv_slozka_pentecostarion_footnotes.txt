@@ -90,7 +90,7 @@
 
 [^44]: Saint John the Monk (Saint John Damascene, ca. 676–749), author of the Octoechos and the Paschal Canon. His second canon for Lazarus Saturday Matins is chanted to the famous heirmologic model *Crossing the water as on dry land* (*Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋхꙋ̀*).
 
-[^45]: Ode 3 Katavasia: *Tone 8, Heirmos: "O Lord, the Architect of the vault of heaven" (Небе́сному кру́гу верхотво́рче Го́споди)*, a classical heirmos attributed to Saint John of Damascus.
+[^45]: Ode 3 Katavasia: *Tone 8, Irmos: "O Lord, the Architect of the vault of heaven" (Небе́сному кру́гу верхотво́рче Го́споди)*, a classical irmos attributed to Saint John of Damascus.
 
 [^46]: Melodic model (*Podoben*): *Tone 4, Podoben: "Joseph marveled" (Оу҆диви́ся І҆ѡ́сифъ)*. A primary automelon of Tone 4 celebrating the mysteries of Christ's incarnation and resurrection.
 
@@ -98,7 +98,7 @@
 
 [^48]: Habakkuk 3:2 (LXX): 'O Lord, I have heard Thy report, and was afraid; O Lord, I considered Thy works, and was astonished.'
 
-[^49]: Second Canon Ode 4 Heirmos: *Tone 8, Heirmos: "Thou art my strength, O Lord" (Ты моѧ̀ крѣ́пость Го́споди)*, based on the Prayer of Habakkuk (Habakkuk 3:19 LXX).
+[^49]: Second Canon Ode 4 Irmos: *Tone 8, Irmos: "Thou art my strength, O Lord" (Ты моѧ̀ крѣ́пость Го́споди)*, based on the Prayer of Habakkuk (Habakkuk 3:19 LXX).
 
 [^50]: Psalm 42:2 (LXX) [Masoretic 43:2] and Psalm 87:15 (LXX) [Masoretic 88:14]: 'Therefore hast Thou cast me off? Why go I mourning while the enemy oppresses me?' Combined with Isaiah 26:9.
 
@@ -126,13 +126,13 @@
 
 [^62]: Daniel 3:26–27 (LXX): The prayer and thanksgiving of Azarias and the Hebrew children in the furnace of Babylon.
 
-[^63]: Second Canon Ode 7 Heirmos: *Tone 8, Heirmos: "The Youths that came from Judea" (Ѿ І҆оуде́а доше́дшїи)*, another classic heirmos composed by Saint John Damascene.
+[^63]: Second Canon Ode 7 Irmos: *Tone 8, Irmos: "The Youths that came from Judea" (Ѿ І҆оуде́а доше́дшїи)*, another classic irmos composed by Saint John Damascene.
 
 [^64]: Daniel 3:5–7, 18 (LXX): The refusal of the Three Youths to bow down before Nebuchadnezzar's golden image on the plain of Dura, despite the sound of the sackbut, psaltery, symphony, and all musical instruments.
 
-[^65]: Second Canon Ode 8 Heirmos: *Tone 8, Heirmos: "The King of Heaven, Whom the hosts of angels praise" (Царя́ Небе́снаго, Е҆го́же пою́тъ во́и а҆́нгельстїи)*.
+[^65]: Second Canon Ode 8 Irmos: *Tone 8, Irmos: "The King of Heaven, Whom the hosts of angels praise" (Царя́ Небе́снаго, Е҆го́же пою́тъ во́и а҆́нгельстїи)*.
 
-[^66]: Liturgical rubric: *Честнѣйшую не поемъ* ('More honorable than the Cherubim is not sung'). On Lazarus Saturday, the Canticle of the Theotokos (the Magnificat) is omitted at Ode 9, and the ninth ode of the feast is sung immediately with its festal heirmoi and troparia, an honor reserved for Dominical and major feasts in the Byzantine and Ruthenian rite.
+[^66]: Liturgical rubric: *Честнѣйшую не поемъ* ('More honorable than the Cherubim is not sung'). On Lazarus Saturday, the Canticle of the Theotokos (the Magnificat) is omitted at Ode 9, and the ninth ode of the feast is sung immediately with its festal irmoi and troparia, an honor reserved for Dominical and major feasts in the Byzantine and Ruthenian rite.
 
 [^67]: The Biblical Canticle of the Mother of God and Zacharias (Luke 1:46–55, 68–79 LXX); the ninth ode of the Byzantine canon. Saint Theophanes the Branded juxtaposes the miraculous childbearing of the Theotokos—who held the divine fire of the Godhead within her womb without being consumed, like the unburnt bush on Sinai (Exodus 3:2)—with Christ's divine power raising Lazarus from the corruption of the four-day tomb.
 
@@ -258,7 +258,7 @@
 
 [^128]: Jeremiah 7:11 (LXX) and Matthew 21:13: 'My house shall be called the house of prayer; but ye have made it a den of thieves.'
 
-[^129]: On Great Feasts of the Lord, the Magnificat (*Chestneyshuyu* / 'More honorable than the Cherubim') is replaced at Ode 9 by the festal refrain (*Pripiv*) and the Heirmos.
+[^129]: On Great Feasts of the Lord, the Magnificat (*Chestneyshuyu* / 'More honorable than the Cherubim') is replaced at Ode 9 by the festal refrain (*Pripiv*) and the Irmos.
 
 [^130]: Psalm 117:26–27 (LXX): 'God is the Lord, and He hath appeared unto us: establish the feast with thick branches, even unto the horns of the altar.' Scriptural basis for Ode 9.
 
@@ -268,7 +268,7 @@
 
 [^133]: Isaiah 59:7–8 (LXX) and Romans 3:15: 'Their feet run to evil, and they are swift to shed innocent blood: their thoughts are thoughts of iniquity.'
 
-[^134]: Rubric indicating that on Palm Sunday the Exapostilarion (Photogogikon) is omitted, proceeding straight to *Svyat Gospod Boh nash* ('Holy is the Lord our God') in Tone 4, followed immediately by the Praises (Lauds).
+[^134]: Rubric indicating that on Palm Sunday the Exapostilarion (Photogogikon) is omitted, proceeding straight to *Svyat Gospod Boh nash* ('Holy is the Lord our God') in Tone 4, followed immediately by the Praises (Praises).
 
 [^135]: Isaiah 6:1–5 (LXX) and John 12:41: Isaiah's vision of the Lord of Hosts enthroned upon high, interpreted patristically as the pre-incarnate glory of Christ.
 
@@ -308,7 +308,7 @@
 
 [^153]: The Compline Triode (*Tripesnets*) of Great and Holy Monday, composed by Saint Andrew of Crete (Odes 1, 8, and 9), combining the themes of the Patriarch Joseph as a type of Christ and the barren fig tree cursed by the Lord (Matthew 21:18–22).
 
-[^154]: Exodus 15:1–3 (LXX): Canticle of Moses at the Red Sea, the foundational Heirmos theme for Ode 1.
+[^154]: Exodus 15:1–3 (LXX): Canticle of Moses at the Red Sea, the foundational Irmos theme for Ode 1.
 
 [^155]: Genesis 39: The chastity of Joseph resisting the solicitations of Potiphar's wife, celebrated throughout Holy Week as the icon of spiritual purity.
 
@@ -332,7 +332,7 @@
 
 [^165]: John 10:11 ('I am the good shepherd: the good shepherd gives his life for the sheep') and the Stavrotheotokion lament of the Mother of God.
 
-[^166]: The Heirmos of Ode 9 (*Chuzhde yest' materyam devstvo*), one of Saint Cosmas / Saint Andrew's most renowned Byzantine theotokia on the hypostatic mystery of the Virgin Motherhood.
+[^166]: The Irmos of Ode 9 (*Chuzhde yest' materyam devstvo*), one of Saint Cosmas / Saint Andrew's most renowned Byzantine theotokia on the hypostatic mystery of the Virgin Motherhood.
 
 [^167]: Matthew 21:18–19 and John 6:35 ('I am the bread of life: he that comes to Me shall never hunger').
 
@@ -358,7 +358,7 @@
 
 [^178]: The Matins Triode for Great and Holy Monday, composed by Saint Cosmas the Melodist (Bishop of Maiuma, d. c. 760), bearing the acrostic Τῇ Δευτέρᾳ ('On the Second Day', i.e. Monday).
 
-[^179]: Exodus 15:1 (LXX): The canticle of the crossing of the Red Sea, heirmos for Ode 1.
+[^179]: Exodus 15:1 (LXX): The canticle of the crossing of the Red Sea, irmos for Ode 1.
 
 [^180]: Philippians 2:6–7: 'Who, being in the form of God, thought it not robbery to be equal with God: but made Himself of no reputation, and took upon Him the form of a servant.'
 
@@ -376,15 +376,15 @@
 
 [^187]: The closing doxological petition of the Synaxarion of Great and Holy Monday, emphasizing the moral purpose of the commemoration: striking compunction into the soul so that it may not remain barren like the fig tree.
 
-[^188]: Heirmos of Ode 8 of the Holy Monday Triode by Saint Cosmas the Melodist (Bishop of Maiuma, d. c. 760). The hymn is based on the canticle of the Three Holy Youths in the Babylonian furnace (Daniel 3:57–88 LXX).
+[^188]: Irmos of Ode 8 of the Holy Monday Triode by Saint Cosmas the Melodist (Bishop of Maiuma, d. c. 760). The hymn is based on the canticle of the Three Holy Youths in the Babylonian furnace (Daniel 3:57–88 LXX).
 
 [^189]: Melodic model and acrostic witness: The Monday Triode of Saint Cosmas carries the Greek acrostic Τῇ Δευτέρᾳ ('On the Second Day', i.e., Monday). In the 1642 Lviv edition, the acrostic is preserved and marked in the page margins by corresponding Cyrillic letters: leaf 40 records Т and Н (ΤΗ), while leaf 42 records marginal letters Т, Є, Р, and А (marking the second half of the Greek acrostic ΔΕΥΤΕΡΑ).
 
-[^190]: Ode 9 Heirmos of Saint Cosmas's Triode, meditating on the Incarnation of the Word through the Virgin Mary, and followed by troparia expounding Christ's instruction to the Apostles on servant leadership and voluntary humility (Mark 10:42–45; Luke 22:25–27).
+[^190]: Ode 9 Irmos of Saint Cosmas's Triode, meditating on the Incarnation of the Word through the Virgin Mary, and followed by troparia expounding Christ's instruction to the Apostles on servant leadership and voluntary humility (Mark 10:42–45; Luke 22:25–27).
 
 [^191]: The solemn Exapostilarion (Exaposteilarion) of the Bridegroom Matins (*Черто́гъ тво́й ви́ждꙋ*), sung on Great Monday, Tuesday, and Wednesday. The 1642 Slozka edition provides the exact monastic rubric: it is sung three times slowly and melodiously by the solo chanter (*Vanarkhist*, from Greek κανονάρχης / канонарх) standing in the center of the nave.
 
-[^192]: The Stichera Idiomela at the Praises (Lauds) of Holy Monday Matins, expounding Christ's solemn announcement to the Apostles as they ascend to Jerusalem for the Passion (Matthew 20:17–19; John 20:17).
+[^192]: The Stichera Idiomela at the Praises (Praises) of Holy Monday Matins, expounding Christ's solemn announcement to the Apostles as they ascend to Jerusalem for the Passion (Matthew 20:17–19; John 20:17).
 
 [^193]: The Aposticha of Holy Monday Matins, meditating on the ambitious petition of the mother of the sons of Zebedee (Salome) asking that James and John sit at Christ's right and left hand in His kingdom, and the Lord's reply concerning the cup of suffering (Matthew 20:20–28).
 
@@ -408,13 +408,13 @@
 
 [^203]: Ode 2 of Saint Andrew's Triode draws extensively upon the apocalyptic imagery and parables of the Olivet Discourse (Matthew 24–25): the two grinding at the mill, the faithful servant, the hidden talent, the midnight cry of the Bridegroom, and the Ten Virgins.
 
-[^204]: The second Heirmos and subsequent troparia of Ode 2 of the Compline Triode contain dense dogmatic theology asserting the eternal pre-existence, consubstantiality, and co-equality of the Son with the Father and the Holy Spirit before all creation.
+[^204]: The second Irmos and subsequent troparia of Ode 2 of the Compline Triode contain dense dogmatic theology asserting the eternal pre-existence, consubstantiality, and co-equality of the Son with the Father and the Holy Spirit before all creation.
 
 [^205]: Sessional Hymn (Sessional Hymn) of Compline, Tone 2, chanted to the melodic model (*Podoben*) "Compassion" (*Милосе́рдїя*), meditating upon Christ's voluntary descent into suffering to deliver humanity from the passions and the condemnation of Hades.
 
 [^206]: Ode 8 of the Compline Triode by Saint Andrew of Crete, urging the soul to awaken from spiritual apathy, to prepare oil for the bridal chamber, and to take heed of the suddenness of the Day of Judgment.
 
-[^207]: Ode 9 Heirmos of the Compline Triode, meditating upon the Theophany of the Burning Bush on Mount Sinai (Exodus 3:2) as an unconsumed type of the Virgin Birth, followed by troparia warning the soul through the Parable of the Budding Fig Tree (Matthew 24:32–33) and the approach of the Master's Passion.
+[^207]: Ode 9 Irmos of the Compline Triode, meditating upon the Theophany of the Burning Bush on Mount Sinai (Exodus 3:2) as an unconsumed type of the Virgin Birth, followed by troparia warning the soul through the Parable of the Budding Fig Tree (Matthew 24:32–33) and the approach of the Master's Passion.
 
 [^208]: The liturgical Typikon rubrics governing the concurrence (Markian chapter) of the Great Feast of the Annunciation of the Most Holy Theotokos (March 25) with Great and Holy Tuesday. Because the strict penitential character of Great Week coincides with the joyous dominical-theotokian celebration of the Incarnation, the 1642 Lviv edition provides detailed ceremonial regulations reconciling the two orders: on Monday evening, no censing at the opening of Vespers; the stichera at "Lord, I have cried" are divided equally (5 for Holy Tuesday and 5 for the Annunciation); the Entrance is made with the Holy Gospel; the Presanctified Liturgy is celebrated with three prostrations after "Let my prayer arise" and during the Great Entrance; and xerophagy is relaxed to allow cooked food with olive oil and wine at the refectory table.
 
@@ -444,7 +444,7 @@
 
 [^221]: Ode 9 of Saint Cosmas's Canon, meditating upon the Mother of God who contained within her womb the uncontainable God, bringing divine joy into the world. The troparia echo Christ's solemn injunction in the Olivet Discourse: "Watch, therefore, for ye know not what hour your Lord doth come" (Matthew 24:42), petitioning the Master to number the soul among the sheep at His right hand at the Dread Judgment.
 
-[^222]: The solemn Exapostilarion (Exaposteilarion) of Holy Week (*"Thy bridal chamber do I see adorned, O my Savior"*) chanted three times, followed by the Stichera Idiomela at the Praises (Lauds) in Tone 1 and Tone 2. The first sticheron (*"Into the splendors of Thy saints, how shall I enter being unworthy?"*) meditates upon the lack of a wedding garment (Matthew 22:11–14), while the second sticheron in Tone 2 repents of spiritual drowsiness and begs the Lord to dispel darkened slumber and unite the soul with the wise virgins.
+[^222]: The solemn Exapostilarion (Exaposteilarion) of Holy Week (*"Thy bridal chamber do I see adorned, O my Savior"*) chanted three times, followed by the Stichera Idiomela at the Praises (Praises) in Tone 1 and Tone 2. The first sticheron (*"Into the splendors of Thy saints, how shall I enter being unworthy?"*) meditates upon the lack of a wedding garment (Matthew 22:11–14), while the second sticheron in Tone 2 repents of spiritual drowsiness and begs the Lord to dispel darkened slumber and unite the soul with the wise virgins.
 
 [^223]: The Aposticha of Great Tuesday Matins, opening with the renowned Idiomelon in Tone 6: *"Come, ye faithful, let us labor eagerly for the Master; for He distributes riches unto His servants..."* The hymn translates the Parable of the Talents into concrete spiritual actions: one brings forth wisdom through good works, another accomplishes a radiant liturgical service, a third imparts orthodox doctrine to the untaught, and another distributes earthly wealth to the poor, that all may enter into the joy of the Lord.
 
@@ -464,9 +464,9 @@
 
 [^231]: The Sessional Hymn (Sessional Hymn) of Great Tuesday Compline, chanted in Tone 1 to the melodic model (*Podoben*) "The Angelic Choir" (*Ли́къ А҆́гглскїй* / Greek: *Χορὸς Ἀγγελικός*). The hymn describes the sinister gathering of the Jewish Sanhedrin, Herod, Pontius Pilate, Annas, and Caiaphas, who conspire together to condemn the universal Judge of all creation to death, marveling at the boundless longsuffering of Christ.
 
-[^232]: Ode 8 of Saint Andrew's Compline Triode, taking its heirmos from the Burning Bush seen by Moses on Mount Sinai (Exodus 3:2). The troparia contemplate Christ's voluntary concealment of the day and hour of the end to cultivate humility in man, urge the soul to guard its heart against the corruption of the flesh, beseech the Good Shepherd to deliver the soul from the place of the goats, celebrate Christ as our true Passover sacrificed for sins (1 Corinthians 5:7), and extol the blessed hands, tears, and lips of the repentant harlot who washed the feet of the Savior with costly myrrh.
+[^232]: Ode 8 of Saint Andrew's Compline Triode, taking its irmos from the Burning Bush seen by Moses on Mount Sinai (Exodus 3:2). The troparia contemplate Christ's voluntary concealment of the day and hour of the end to cultivate humility in man, urge the soul to guard its heart against the corruption of the flesh, beseech the Good Shepherd to deliver the soul from the place of the goats, celebrate Christ as our true Passover sacrificed for sins (1 Corinthians 5:7), and extol the blessed hands, tears, and lips of the repentant harlot who washed the feet of the Savior with costly myrrh.
 
-[^233]: Ode 9 Heirmos and troparia of Saint Andrew's Compline Triode, meditating upon the Virgin Mary who conceived the co-eternal Word of God beyond the laws of nature. The troparia remind the believer that the present life is the time for spiritual labor and commerce with the talent of grace, and portray Christ reclining at dinner in the house of Simon the Pharisee, offering the unbought wealth of His divine mercy to the woman weeping at His feet.
+[^233]: Ode 9 Irmos and troparia of Saint Andrew's Compline Triode, meditating upon the Virgin Mary who conceived the co-eternal Word of God beyond the laws of nature. The troparia remind the believer that the present life is the time for spiritual labor and commerce with the talent of grace, and portray Christ reclining at dinner in the house of Simon the Pharisee, offering the unbought wealth of His divine mercy to the woman weeping at His feet.
 
 [^234]: The concluding troparia of Ode 9 of the Compline Triode, giving voice to the dramatic monologue of the sinful woman: *"My hands are defiled, my lips are those of a harlot, my life is unclean, my members are corrupted; yet forgive and loose me, O Christ!"* She contrasts her perishable, earthly fragrance with Christ's heavenly, living ointment, begging the Savior, whose very Name is ointment poured forth (Song of Songs 1:3), to grant her remission of transgressions.
 
@@ -506,9 +506,9 @@
 
 [^252]: Citation of Saint Epiphanius of Cyprus (*Epifanii*) describing the alabaster jar (*alavastron* / *vykion*): a narrow-necked glass vessel made without handles, broken by the woman so that the entire contents would be poured forth without withholding a drop.
 
-[^253]: Saint Cosmas's Ode 8 Heirmos: referencing Daniel 3:19, the tyrant Nebuchadnezzar's decree heating the Babylonian furnace sevenfold, through which the Three Holy Youths walked unharmed.
+[^253]: Saint Cosmas's Ode 8 Irmos: referencing Daniel 3:19, the tyrant Nebuchadnezzar's decree heating the Babylonian furnace sevenfold, through which the Three Holy Youths walked unharmed.
 
-[^254]: Saint Cosmas's Ode 9 Heirmos: "With pure souls and undefiled lips, come, let us magnify the undefiled and most pure Mother of Emmanuel..."
+[^254]: Saint Cosmas's Ode 9 Irmos: "With pure souls and undefiled lips, come, let us magnify the undefiled and most pure Mother of Emmanuel..."
 
 [^255]: The Exapostilarion (Photogogikon) of Holy Week (*Chertog tvoi vizhdu*), chanted thrice: "I see Thy bridal chamber adorned, O my Savior, and I have no garment that I may enter therein; enlighten the vesture of my soul, O Giver of light, and save me."
 
@@ -532,17 +532,17 @@
 
 [^265]: Old Testament Lection of Job 2:3–10 concluding the Ninth Hour / Presanctified Liturgy of Great and Holy Wednesday. Satan's second trial of Job, the afflicted patriarch sitting upon the dunghill scraping his sores with a potsherd, Job's wife prompting him to speak a word against God and die, and Job's steadfast reply: "If we have received good things from the hand of the Lord, shall we not endure evil things?"
 
-[^266]: Liturgical rubric for the conclusion of the Liturgy of the Presanctified Gifts on Great and Holy Wednesday: the chanting of Matthew pericopa 108 (Matt. 26:6–16), three prostrations after the transfer of the Holy Gifts and at "Blessed be the name of the Lord," the Ninth Ode Heirmos at the refectory, and the solemn cessation of Church prostrations until the bells ring for the Matins of Pascha.
+[^266]: Liturgical rubric for the conclusion of the Liturgy of the Presanctified Gifts on Great and Holy Wednesday: the chanting of Matthew pericopa 108 (Matt. 26:6–16), three prostrations after the transfer of the Holy Gifts and at "Blessed be the name of the Lord," the Ninth Ode Irmos at the refectory, and the solemn cessation of Church prostrations until the bells ring for the Matins of Pascha.
 
 [^267]: Compline chanted in the Narthex (*v Prytvorê*): the Three-Ode Canon (Odes 4, 8, 9) composed by Saint Andrew of Crete (*Tvorenie Gdna Andrea*), Tone 6, contemplating the Upper Room, the preparation of the Passover, and Judas's hardened heart.
 
-[^268]: Ode 4 Heirmos of Saint Andrew's Triode: Habakkuk's prophetic vision of the Lord's coming from the Virgin (Habakkuk 3:2).
+[^268]: Ode 4 Irmos of Saint Andrew's Triode: Habakkuk's prophetic vision of the Lord's coming from the Virgin (Habakkuk 3:2).
 
 [^269]: Sessional Hymn of Compline (*Tone 4, Podoben: "Thou hast appeared today" [Iavylsia nynê / Iavylsia dnest]*): Christ mystically revealing His holy death to His disciples.
 
-[^270]: Ode 8 Heirmos: Daniel 3, the heavenly hosts, Cherubim and Seraphim trembling before the Creator.
+[^270]: Ode 8 Irmos: Daniel 3, the heavenly hosts, Cherubim and Seraphim trembling before the Creator.
 
-[^271]: Ode 9 Heirmos: The seedless conception and ineffable birth of Emmanuel from the unwedded Mother.
+[^271]: Ode 9 Irmos: The seedless conception and ineffable birth of Emmanuel from the unwedded Mother.
 
 [^272]: Liturgical rubric on the cessation of the Midnight Office (*Polunochnitsa*) in church from Great Thursday until Saint Thomas Sunday, appointing it to be recited privately in cells (*v Keliiakh*).
 
@@ -552,13 +552,13 @@
 
 [^275]: The Full Canon of Great and Holy Thursday by Saint Cosmas of Maiuma (*Tone 6*), bearing the Greek alphabetic acrostic *ΤΗΙ ΜΑΚΡΑΙ ΠΕΜΠΤΗΙ ΜΑΚΡΟΝ ΥΜΝΟΝ ΕΞΑΔΩ* ("On the Long Thursday I chant a long hymn"), rendered in Slavonic as *Въ До́лгїи Четверто́къ до́лгꙋю пѣ́снь воспою̀*.
 
-[^276]: Ode 1 Heirmos: Exodus 14, the dividing of the Red Sea by Moses's rod, making a dry path for the unarmed Israelites and a watery grave for the fully-armed Egyptians.
+[^276]: Ode 1 Irmos: Exodus 14, the dividing of the Red Sea by Moses's rod, making a dry path for the unarmed Israelites and a watery grave for the fully-armed Egyptians.
 
 [^277]: Sessional Hymns after Ode 3: Tone 1 (*Podoben: "The Soldiers standing guard at Thy Tomb" [Grob tvoi]*), Tone 3 (*Podoben: "Of the Divine Faith" [Bozhii vêrê]*), and Tone 4 (*Podoben: "Thou hast appeared today" [Iavylsia nynê]*), meditating on Christ girding Himself with a towel and washing the disciples' feet, Peter's initial refusal and subsequent obedience.
 
-[^278]: Ode 4 Heirmos: Habakkuk 3:2-3, the Prophet foreseeing the ineffable mystery of Christ's love and the Father sending His only-begotten Son as a propitiation into the world.
+[^278]: Ode 4 Irmos: Habakkuk 3:2-3, the Prophet foreseeing the ineffable mystery of Christ's love and the Father sending His only-begotten Son as a propitiation into the world.
 
-[^279]: Ode 5 Heirmos: The Apostles bound with the bond of divine love, offering themselves to Christ and having their feet washed to preach peace to all (Isaiah 52:7; Romans 10:15).
+[^279]: Ode 5 Irmos: The Apostles bound with the bond of divine love, offering themselves to Christ and having their feet washed to preach peace to all (Isaiah 52:7; Romans 10:15).
 
 [^280]: Kontakion of Great and Holy Thursday (*Tone 2, Podoben: "Seeking the highest" [Vyshnikh ishchia]*): Judas receiving the bread into his hands while secretly stretching them forth to take the price of the Creator.
 
@@ -576,11 +576,11 @@
 
 [^287]: The conclusion of the Synaxarion: Christ led before Annas and Caiaphas, the Sanhedrin shifting the feast of the Passover because of their murderous haste, and the dismissal prayer of the Synaxarion.
 
-[^288]: Ode 7 Heirmos: Daniel 3:23-26, the Three Holy Children in the Babylonian furnace, refreshed by the angel of dew and praising the God of their fathers.
+[^288]: Ode 7 Irmos: Daniel 3:23-26, the Three Holy Children in the Babylonian furnace, refreshed by the angel of dew and praising the God of their fathers.
 
-[^289]: Ode 8 Heirmos: The Three Youths despising the tyrant Nebuchadnezzar's decree for the sake of their ancestral laws.
+[^289]: Ode 8 Irmos: The Three Youths despising the tyrant Nebuchadnezzar's decree for the sake of their ancestral laws.
 
-[^290]: Ode 9 Heirmos: The hospitable banquet and the immortal Table in the Upper Room, inviting the faithful to draw near with exalted minds.
+[^290]: Ode 9 Irmos: The hospitable banquet and the immortal Table in the Upper Room, inviting the faithful to draw near with exalted minds.
 
 [^291]: The Exapostilarion (*Chertog tvoi*, chanted thrice): "I see Thy bridal chamber adorned, O my Savior..."
 
@@ -618,7 +618,7 @@
 
 [^308]: The solemn Order of the Washing of Feet (*Chyn Umyveniia Noh*), celebrated after the Ambo Prayer of the Liturgy of Saint Basil the Great: the Abbot vesting in full sacerdotal robes, accompanied by the candlebearer, deacon, and twelve designated monks representing the twelve Apostles, specifically including the Doorkeeper (*Bratar*) and the Economos (*Ikonom*).
 
-[^309]: The procession to the Footwashing while chanting Psalm 50 and the Heirmos and Troparia of Ode 5 of the Holy Thursday Canon (*Tone 6*), followed by four Stichera Idiomela (Tones 1, 2, 3, 8) contemplating the Creator of the universe girding Himself with a linen cloth to wash the clay feet of His servants.
+[^309]: The procession to the Footwashing while chanting Psalm 50 and the Irmos and Troparia of Ode 5 of the Holy Thursday Canon (*Tone 6*), followed by four Stichera Idiomela (Tones 1, 2, 3, 8) contemplating the Creator of the universe girding Himself with a linen cloth to wash the clay feet of His servants.
 
 [^310]: Tone 8 Footwashing Sticheron: solemn warning to Judas that it were better for him had he never been conceived in his mother's womb, pointing out the tragic irony of grieving over the spilt costly myrrh while shamelessly betraying the Righteous Blood of Christ.
 
@@ -664,9 +664,9 @@
 
 [^331]: The Beatitudes (*Blazhenny*, Tone 4) chanted with twelve Passion troparia at Holy Friday Matins, commemorating the good thief entering paradise through the wood of the Cross, and meditating on the life-giving stream of blood and water flowing from Christ's pierced side as the source of the four Holy Gospels.
 
-[^332]: Prokimenon (*Tone 4*): "They parted My garments among them, and upon My vesture did they cast lots" (Ps. 21:19 [LXX]), followed by the Seventh Passion Gospel: Matthew 27:33–54 (the crucifixion, darkness over all the earth, the tearing of the veil, and the centurion's confession), the reading from the Homilies of Saint John Chrysostom on Matthew, and the Eighth Passion Gospel: Luke 23:32–49.
+[^332]: Prokeimenon (*Tone 4*): "They parted My garments among them, and upon My vesture did they cast lots" (Ps. 21:19 [LXX]), followed by the Seventh Passion Gospel: Matthew 27:33–54 (the crucifixion, darkness over all the earth, the tearing of the veil, and the centurion's confession), the reading from the Homilies of Saint John Chrysostom on Matthew, and the Eighth Passion Gospel: Luke 23:32–49.
 
-[^333]: The Holy Friday Matins Canon Triode (*Tripysnets*, Tone 6) composed by Saint Cosmas of Maiuma (*Tvoriénie Hospodyna Kozmy*), with the poetic Greek acrostic *PRO SABBATON TE* ("Before the Sabbath"), Odes 5, 8, and 9: opening with Ode 5 Heirmos ("Early in the morning unto Thee do I rise, O Word of God...") and meditating on the disciples ascending Mount Olivet after the Mystical Supper.
+[^333]: The Holy Friday Matins Canon Triode (*Tripysnets*, Tone 6) composed by Saint Cosmas of Maiuma (*Tvoriénie Hospodyna Kozmy*), with the poetic Greek acrostic *PRO SABBATON TE* ("Before the Sabbath"), Odes 5, 8, and 9: opening with Ode 5 Irmos ("Early in the morning unto Thee do I rise, O Word of God...") and meditating on the disciples ascending Mount Olivet after the Mystical Supper.
 
 [^334]: Holy Friday Matins: the conclusion of Ode 5 of the Canon Triode (Saint Cosmas of Maiuma), followed by the Kontakion and Ikos (*Tone 8*), meditating upon the Virgin Mary weeping with disheveled hair as she follows her Son led to the slaughter, recalling the miracle of the wedding feast at Cana in Galilee.
 
@@ -682,9 +682,9 @@
 
 [^340]: Patristic typology of the Passion in the Synaxarion: Christ crucified on the sixth day and sixth hour corresponding to the creation and fall of Adam; the wood of the Cross answering the forbidden tree; the gall answering the taste of the fruit; the buffeting answering human freedom; the purple robe replacing the coats of skins; the pierced side answering Adam's rib; the water symbolizing Baptism, and the Blood signed as by a royal king.
 
-[^341]: Holy Friday Matins Canon Triode, Ode 8 (*Tone 6*): Heirmos ("The godly Children exposed the body of god-opposing malice...") and troparia on Christ admonishing the disciples to watch and pray in Gethsemane, warning Simon Peter of his impending threefold denial.
+[^341]: Holy Friday Matins Canon Triode, Ode 8 (*Tone 6*): Irmos ("The godly Children exposed the body of god-opposing malice...") and troparia on Christ admonishing the disciples to watch and pray in Gethsemane, warning Simon Peter of his impending threefold denial.
 
-[^342]: Holy Friday Matins Canon Triode, Ode 9 (*Tone 6*): Heirmos ("More honorable than the Cherubim...") and troparia on the lawless assembly dragging the Creator like a sheep to the slaughter, followed by the Passion Exapostilarion chanted thrice: "The Wise Thief didst Thou make worthy of Paradise in a single hour, O Lord..."
+[^342]: Holy Friday Matins Canon Triode, Ode 9 (*Tone 6*): Irmos ("More honorable than the Cherubim...") and troparia on the lawless assembly dragging the Creator like a sheep to the slaughter, followed by the Passion Exapostilarion chanted thrice: "The Wise Thief didst Thou make worthy of Paradise in a single hour, O Lord..."
 
 [^343]: The Ninth Passion Gospel: John 19:25–37 (Christ commending His Mother to the beloved disciple, "It is finished", the piercing of His side with the spear, and the fulfillment of the Scriptures: "A bone of Him shall not be broken" and "They shall look on Him Whom they pierced").
 
@@ -848,29 +848,29 @@
 
 [^423]: The rubrical placement of the Gospel reading at Holy Saturday Matins. The 1642 Slozka imprint specifies reading Section 114 of the Gospel of Saint Matthew (Matt. 27:62–66, the account of the Chief Priests petitioning Pilate for a military guard and sealing the sepulchre) or its Patristic commentary (*Tolkovanīe*) immediately after the Sessional Hymn, followed directly by Psalm 50 (*Miserere*). The rubric explicitly prohibits the chanting of the festive hymn "Having beheld the Resurrection of Christ" (*Въскрⷭ҇нїе Хв҃о, Не гле́мъ*), preserving the solemn expectant silence of the Sabbath before the nocturnal Paschal celebration.
 
-[^424]: The Canon of Great and Holy Saturday in Tone 6 is one of the supreme monuments of Byzantine hymnography, displaying a composite authorship spanning the 8th and 9th centuries. The initial rubrical inscription explicitly documents its threefold composition: Odes 1 through 5 were composed by Mark the Monk, Bishop of Hydrous (Otranto in southern Apulia, 9th c.); the Heirmoi were penned by the famed Byzantine poetess and hymnographer the Nun Kassia (Kassiane, c. 810–865); and Odes 6 through 9 were authored by Saint Cosmas the Melodist, Bishop of Maiuma (8th c.). The acrostic formed by the initial Greek letters of the troparia is recorded as *ΚΑΙ ΣΗΜΕΡΟΝ ΔΕ ΣΑΒΒΑΤΟΝ ΜΕΛΠΩ ΜΕΓΑ* ("And today I sing the Great Sabbath"), with individual Greek capital letters printed in the margins alongside each stanza.
+[^424]: The Canon of Great and Holy Saturday in Tone 6 is one of the supreme monuments of Byzantine hymnography, displaying a composite authorship spanning the 8th and 9th centuries. The initial rubrical inscription explicitly documents its threefold composition: Odes 1 through 5 were composed by Mark the Monk, Bishop of Hydrous (Otranto in southern Apulia, 9th c.); the Irmoi were penned by the famed Byzantine poetess and hymnographer the Nun Kassia (Kassiane, c. 810–865); and Odes 6 through 9 were authored by Saint Cosmas the Melodist, Bishop of Maiuma (8th c.). The acrostic formed by the initial Greek letters of the troparia is recorded as *ΚΑΙ ΣΗΜΕΡΟΝ ΔΕ ΣΑΒΒΑΤΟΝ ΜΕΛΠΩ ΜΕΓΑ* ("And today I sing the Great Sabbath"), with individual Greek capital letters printed in the margins alongside each stanza.
 
-[^425]: Ode 1 Heirmos ("Волно́ю Морско́ю скры́вшаго дре́вле..."): Kassia's masterwork in Tone 6, drawing an antinomic parallel between the Exodus and the Entombment. The surging waves of the Red Sea that submerged the tyrant Pharaoh of old are typologically mirrored by the earth covering the Savior; yet whereas the children of Israel were delivered through the sea, the spiritual children of those redeemed now bury their Deliverer in the ground, joining the maiden Miriam in chanting a triumphant song of praise.
+[^425]: Ode 1 Irmos ("Волно́ю Морско́ю скры́вшаго дре́вле..."): Kassia's masterwork in Tone 6, drawing an antinomic parallel between the Exodus and the Entombment. The surging waves of the Red Sea that submerged the tyrant Pharaoh of old are typologically mirrored by the earth covering the Savior; yet whereas the children of Israel were delivered through the sea, the spiritual children of those redeemed now bury their Deliverer in the ground, joining the maiden Miriam in chanting a triumphant song of praise.
 
-[^426]: Ode 3 Heirmos ("Тебѐ на вода́хъ повѣ́сившаго всю̀ зе́млю неѡдержи́мѡ..."): The cosmological paradox of Christ's burial. He Who suspended the entire cosmos upon the abyss of waters is suspended as a mortal corpse upon the Tree of Calvary, and voluntarily enclosed within a narrow rock-hewn sepulchre secured by clay seals, fulfilling the prophetic vision of Habakkuk and Job.
+[^426]: Ode 3 Irmos ("Тебѐ на вода́хъ повѣ́сившаго всю̀ зе́млю неѡдержи́мѡ..."): The cosmological paradox of Christ's burial. He Who suspended the entire cosmos upon the abyss of waters is suspended as a mortal corpse upon the Tree of Calvary, and voluntarily enclosed within a narrow rock-hewn sepulchre secured by clay seals, fulfilling the prophetic vision of Habakkuk and Job.
 
 [^427]: Sessional Hymn (*Сѣда́ленъ*) following Ode 3 in Tone 1, meditating upon the Roman watchmen struck with deadly stupor by the incandescent lightning of the Angel of the Lord rolling back the stone from the sepulchre.
 
-[^428]: Ode 4 Heirmos ("Е҆́же на Крⷭ҇тѣ̀ твоѐ Бж҃е́ственное смотре́нїе..."): Habakkuk's ecstatic vision of the divine condescension (*synkatabasis*). The troparia interpret Holy Saturday as the ultimate fulfillment of the Genesis Sabbath: having rested from the six days of cosmic creation on the seventh day, the Word of God now rests bodily in the grave on the Great Sabbath after accomplishing the new creation through His Cross, while His deified soul descends to destroy the infernal bastions of Hades.
+[^428]: Ode 4 Irmos ("Е҆́же на Крⷭ҇тѣ̀ твоѐ Бж҃е́ственное смотре́нїе..."): Habakkuk's ecstatic vision of the divine condescension (*synkatabasis*). The troparia interpret Holy Saturday as the ultimate fulfillment of the Genesis Sabbath: having rested from the six days of cosmic creation on the seventh day, the Word of God now rests bodily in the grave on the Great Sabbath after accomplishing the new creation through His Cross, while His deified soul descends to destroy the infernal bastions of Hades.
 
-[^429]: Ode 5 Heirmos ("Бг҃оѧвле́нїа твоегѡ̀ Хрⷭ҇те..."): Grounded in the eschatological vision of Isaiah 26:19 ("Thy dead men shall live, together with my dead body shall they arise"). Joseph of Arimathea is designated as the "noble counselor" (*бл҃гоѡбра́зный Совѣ́тникъ* / Greek: *εὐσχήμων βουλευτής*), whose pious action reflects the primordial, eternal counsel (*boulē*) of the Holy Trinity to redeem humanity through the voluntary death of the Son.
+[^429]: Ode 5 Irmos ("Бг҃оѧвле́нїа твоегѡ̀ Хрⷭ҇те..."): Grounded in the eschatological vision of Isaiah 26:19 ("Thy dead men shall live, together with my dead body shall they arise"). Joseph of Arimathea is designated as the "noble counselor" (*бл҃гоѡбра́зный Совѣ́тникъ* / Greek: *εὐσχήμων βουλευτής*), whose pious action reflects the primordial, eternal counsel (*boulē*) of the Holy Trinity to redeem humanity through the voluntary death of the Son.
 
-[^430]: The transitional inscription at Ode 6: *Творе́нїе Гїакѡ́смы* ("The Work of Saint Cosmas"), marking the boundary where the hymnography of Saint Cosmas of Maiuma begins. The Heirmos draws upon the sign of the Prophet Jonah (Jonah 2:1–10; Matthew 12:40), emerging untouched from the belly of the sea-monster as from a bridal chamber, and issues a solemn apostrophe to the Roman sepulchral guard (*Кꙋстѡді́а* / Latin: *custodia*), warning them that in serving the deceitful machinations of the Sanhedrin, they have forsaken the true mercy of God.
+[^430]: The transitional inscription at Ode 6: *Творе́нїе Гїакѡ́смы* ("The Work of Saint Cosmas"), marking the boundary where the hymnography of Saint Cosmas of Maiuma begins. The Irmos draws upon the sign of the Prophet Jonah (Jonah 2:1–10; Matthew 12:40), emerging untouched from the belly of the sea-monster as from a bridal chamber, and issues a solemn apostrophe to the Roman sepulchral guard (*Кꙋстѡді́а* / Latin: *custodia*), warning them that in serving the deceitful machinations of the Sanhedrin, they have forsaken the true mercy of God.
 
 [^431]: The Kontakion of Great and Holy Saturday in Tone 6, set to the automelon model *Τὴν ἄβυσσον ὁ κλείσας* ("He Who closed the abyss" / Church Slavonic witness: *Вкопне́ннаго* or *Бе́зднꙋ затвори́вый*). The text presents the cosmic antithesis between the infinite Creator Who bound the deep and His motionless corpse wrapped in spices and an earthen shroud, while the accompanying Ikos catalogues the universal convulsing of nature: the sun darkening, stars falling, rocks cleaving, and the graves of the holy saints opening in anticipation of the third-day Resurrection.
 
 [^432]: The Synaxarion of Great and Holy Saturday (*Сѷнаѯа́ръ, въ Ст҃ꙋ́ю и҆ Вели́кꙋю Сꙋббѡ́тꙋ*), traditionally attributed to Nicephorus Callistus Xanthopoulos (14th c.). The text offers a profound Patristic exposition of the Sabbath rest, the hypostatic union during death, the harrowing of Hades, and the dogmatic distinction between natural death as the separation of soul from body (*phthora* / *разрѣше́нїе дш҃и ѿ тѣ́ла*) and physical putrefaction / decomposition (*diaphthora* / *раста́ѧнїе пло́ти и҆ ꙋ҆де́съ*), from which Christ's body was preserved incorruptible in the tomb, fulfilling Psalm 15:10 ("Neither wilt Thou suffer Thine Holy One to see corruption").
 
-[^433]: Ode 7 Heirmos ("Неизрече́нное чꙋ́до, въ Пе́щи и҆зба́вивый Препⷣбныѧ Дѣ́ти..."): The typological parallel between the Three Holy Children delivered unburnt from the Babylonian fiery furnace (Daniel 3) and Christ lying lifeless in the rock tomb without seeing corruption, while the radiant fire of His Divinity invades and disarms the abyss of Hades.
+[^433]: Ode 7 Irmos ("Неизрече́нное чꙋ́до, въ Пе́щи и҆зба́вивый Препⷣбныѧ Дѣ́ти..."): The typological parallel between the Three Holy Children delivered unburnt from the Babylonian fiery furnace (Daniel 3) and Christ lying lifeless in the rock tomb without seeing corruption, while the radiant fire of His Divinity invades and disarms the abyss of Hades.
 
-[^434]: Ode 8 Heirmos ("Оу҆жасни́сѧ боѧ́сѧ Нб҃о..."): The universal summons to all celestial and terrestrial creatures to marvel at the burial of the Most High God. The rubric explicitly directs the complete omission of the Marian Magnificat (*Честнѣ́йшꙋю Херꙋвїмъ, напое́мъ* / "We do not sing 'More honorable than the Cherubim'"), moving directly into the Paschal dialogue of Ode 9.
+[^434]: Ode 8 Irmos ("Оу҆жасни́сѧ боѧ́сѧ Нб҃о..."): The universal summons to all celestial and terrestrial creatures to marvel at the burial of the Most High God. The rubric explicitly directs the complete omission of the Marian Magnificat (*Честнѣ́йшꙋю Херꙋвїмъ, напое́мъ* / "We do not sing 'More honorable than the Cherubim'"), moving directly into the Paschal dialogue of Ode 9.
 
-[^435]: Ode 9 Heirmos ("Не рыда́й менѐ Мт҃и, зрѧ́щи во Гро́бѣ..." / Greek: *Μὴ ἐποδύρου μου, Μῆτερ*): The celebrated hymn of comfort addressed by the entombed Savior to His sorrowing Mother. The troparia are structured as a dramatic dialogue between the Mother of God, who weeps at the sight of her dead and breathless Son, and Christ, Who assures her that His descent into the grave is the divine means of despoiling Hades and raising the fallen race of Adam and Eve in glory on the third day.
+[^435]: Ode 9 Irmos ("Не рыда́й менѐ Мт҃и, зрѧ́щи во Гро́бѣ..." / Greek: *Μὴ ἐποδύρου μου, Μῆτερ*): The celebrated hymn of comfort addressed by the entombed Savior to His sorrowing Mother. The troparia are structured as a dramatic dialogue between the Mother of God, who weeps at the sight of her dead and breathless Son, and Christ, Who assures her that His descent into the grave is the divine means of despoiling Hades and raising the fallen race of Adam and Eve in glory on the third day.
 
 [^436]: The Stichera Idiomela at the Praises (*На Хвали́техъ Стїхи́ры самогла́сны*) in Tones 2 and 6. The concluding Doxasticon (*Сла́ва*) in Tone 6 ("Дне́шнїй де́нь та́иннѡ, вели́кїй Мѡѷси́й проѡбразова́ше..."), composed by Saint Cosmas, provides the definitive liturgical synthesis of the Great Sabbath: Moses mystically prefigured this day when he declared that God rested from all His works, for Christ rested in the tomb through the dispensation of death, to rise again and grant eternal life to humanity.
 
@@ -970,7 +970,7 @@
 
 [^484]: The Ypakoë of Pascha (Tone 4): Sung after Ode 3 in place of the customary Kathisma/Sessional Hymn. The Greek term *Hypakoë* (*Ὑπακοή*, lit. "hearkening" or "reverent hearing") signifies a contemplative hymn commemorating the Holy Myrrh-bearing Women who went early to the tomb and heard the archangel proclaim that the Lord is risen.
 
-[^485]: The Patristic Reading from St. Gregory the Theologian: Oration 45 (*On Holy Pascha*, PG 36:623–664), opening with the prophetic stance of Habakkuk: "I will stand upon my watch..." (Habakkuk 2:1), directly echoing the opening heirmos of Ode 4.
+[^485]: The Patristic Reading from St. Gregory the Theologian: Oration 45 (*On Holy Pascha*, PG 36:623–664), opening with the prophetic stance of Habakkuk: "I will stand upon my watch..." (Habakkuk 2:1), directly echoing the opening irmos of Ode 4.
 
 [^486]: The Paschal Kontakion and Ikos (Tone 8): Attributed to St. Romanos the Melodist, chanted after Ode 6 of the Canon, celebrating Christ's voluntary descent into the grave as the Immortal Victor, breaking the power of Hades, and bringing the joyous proclamation to the Myrrh-bearers and the Apostles.
 
@@ -978,11 +978,11 @@
 
 [^488]: Woodcut Engraving of the Holy Myrrh-bearing Women and the Risen Christ: Folio 175 (p179) features a fine 17th-century Ruthenian woodcut engraving depicting the Myrrh-bearing Women arriving at the empty rock-hewn tomb greeted by the radiant Angel, while the adjacent scene portrays the appearance of the Risen Lord to St. Mary Magdalene in the garden, bearing the inscribed dialogue label *Раббуни!* ("Rabboni!").
 
-[^489]: Patristic Reckoning of the Three Days and Nights: The Synaxarion presents two classical patristic solutions for calculating the "three days and three nights" of Christ's entombment (Matthew 12:40): first, by civil synecdoche (where any portion of a 24-hour night-day cycle represents the whole period); and second, by reckoning the supernatural three-hour darkness on Good Friday (from the sixth to the ninth hour) as a separate night, followed by the return of light as an extra day.
+[^489]: Patristic Reckoning of the Three Days and Nights: The Synaxarion presents two classical patristic solutions for calculating the "three days and three nights" of Christ's entombment (Matthew 12:40): first, by civil synecdoche (where any portion of a 24-hour night-day cycle represents the whole period); and second, by reckoning the supernatural three-hour darkness on Great Friday (from the sixth to the ninth hour) as a separate night, followed by the return of light as an extra day.
 
 [^490]: The Hymn "Having Beheld the Resurrection of Christ": Sung thrice after the Synaxarion in the Ruthenian recension, followed by the Paschal sticheron *Jesus, having risen from the tomb, as He foretold, has given us eternal life and great mercy* (Tone 6).
 
-[^491]: Ode 9 Heirmos of the Paschal Canon: "Shine, shine, O New Jerusalem..." (*Свѣти́ся свѣти́ся но́вый І҆ерли́ме*), composed by St. John of Damascus based on Isaiah 60:1 ("Arise, shine, for thy light is come, and the glory of the Lord is risen upon thee").
+[^491]: Ode 9 Irmos of the Paschal Canon: "Shine, shine, O New Jerusalem..." (*Свѣти́ся свѣти́ся но́вый І҆ерли́ме*), composed by St. John of Damascus based on Isaiah 60:1 ("Arise, shine, for thy light is come, and the glory of the Lord is risen upon thee").
 
 [^492]: The Paschal Exapostilarion (Photogogikon / Svitylen): "Having fallen asleep in the flesh as a mortal, O King and Lord..." (*Пло́тїю ꙋ҆снꙋ́въ ꙗ҆́кѡ ме́ртвъ*), attributed to St. John of Damascus, chanted thrice to the model melody (*Podoben*) "Thou hast visited us" (*Посѣти́лъ ны*).
 
@@ -1062,7 +1062,7 @@
 
 [^530]: Typikon Chapter 105 (*Глава̀, р҃е*) in the 1642 Lviv Triodion: Comprehensive rubrical statute governing the concurrence of the Feast of the Holy Great-Martyr George (*Yurii*, April 23) when it coincides with the Sunday of Saint Thomas (Antipascha).
 
-[^531]: The Canon of Thomas Sunday, composed by St. John of Damascus (*І҆ѡа́нна Мона́ха*), Tone 1: With the poetic heirmos "Let us all sing a song of victory..." and the Paschal katavasia "The Day of Resurrection" (*Voskreseniia den*).
+[^531]: The Canon of Thomas Sunday, composed by St. John of Damascus (*І҆ѡа́нна Мона́ха*), Tone 1: With the poetic irmos "Let us all sing a song of victory..." and the Paschal katavasia "The Day of Resurrection" (*Voskreseniia den*).
 
 [^532]: Appointed Patristic homily after Ode 3 of Matins: St. Gregory the Theologian, Oratio 44 (*In novam Dominicam* / *Ѡ҆ бновле́нїа почита́ити* / "On the New Sunday: to honor renewal is an ancient law"), celebrating the renewal of the week and creation through the Resurrection.
 
@@ -1070,9 +1070,9 @@
 
 [^534]: Folk-etymological and anatomical gloss on the Greek name *Didymus* (*Близне́цъ* / Twin): The Synaxarion records the Byzantine tradition that Thomas had two joined fingers on his right hand from birth (the middle and index fingers), alongside the primary translation of the Aramaic name *T'oma* as "Twin".
 
-[^535]: The Heirmos of Ode 7: "When the musical harmony summoned the people to worship the image...", drawing upon the biblical narrative of the Three Holy Youths before Nebuchadnezzar's golden image in Babylon (Daniel 3:5–7) and the conversion of the fiery furnace into dew.
+[^535]: The Irmos of Ode 7: "When the musical harmony summoned the people to worship the image...", drawing upon the biblical narrative of the Three Holy Youths before Nebuchadnezzar's golden image in Babylon (Daniel 3:5–7) and the conversion of the fiery furnace into dew.
 
-[^536]: Katavasiai of Ode 7 and Ode 8 of Thomas Sunday: The Katavasia of Ode 7 is the Paschal Heirmos "The Children delivered from the furnace" (*Otroki ot peshchi*); for Ode 8, "This chosen and holy day" (*Sei ubo narechennyi*). The rubric notes that the Magnificat (*Chestneishuiu*) is omitted, moving directly to Ode 9.
+[^536]: Katavasiai of Ode 7 and Ode 8 of Thomas Sunday: The Katavasia of Ode 7 is the Paschal Irmos "The Children delivered from the furnace" (*Otroki ot peshchi*); for Ode 8, "This chosen and holy day" (*Sei ubo narechennyi*). The rubric notes that the Magnificat (*Chestneishuiu*) is omitted, moving directly to Ode 9.
 
 [^537]: The Exapostilarion (*Svitylen*) of Thomas Sunday Matins: Chanted in Tone 4 to the melody "Having Adorned the Heavens with Stars" (*Nebo zvezdami*): "Examining with thy hand the wounds of My members, be not faithless unto Me, O Thomas...", followed by the Doxastikon of the Praises ("After eight days from Thy rising, O Jesus, King...").
 
@@ -1106,7 +1106,7 @@
 
 [^552]: Acrostic of the Wednesday Paschaltide Beatitudes Triodion: Composed by St. Joseph the Hymnographer, bearing the Greek alphabetic acrostic `ΑΙΝΩ ΘΕΩ ΙΩΣΗΦ` (*Aino Theo Ioseph* / "Joseph hymns God"), transliterated directly into Cyrillic as `ДІНОѲЕѠНІѠСИФ` (with Slavonic explanation `Хвали́ Бг҃а І҆ѡ́сифъ`), with its troparia assigned to the Beatitudes verses across Odes 1, 8, and 9.
 
-[^553]: Katavasia Heirmos of Ode 8 on Wednesday Beatitudes: Chanted as "A marvelous wonder: the burning bush remained unconsumed" (*Chudo prevelie: v kupine neopalimoi*), celebrating the divine fire that does not burn mortal flesh, typologically connecting the bush seen by Moses with Thomas touching Christ's side.
+[^553]: Katavasia Irmos of Ode 8 on Wednesday Beatitudes: Chanted as "A marvelous wonder: the burning bush remained unconsumed" (*Chudo prevelie: v kupine neopalimoi*), celebrating the divine fire that does not burn mortal flesh, typologically connecting the bush seen by Moses with Thomas touching Christ's side.
 
 [^554]: Poetic accumulation of Paschal titles: In the Stichera of the Feast at Wednesday Vespers (Tone 2, Podoben: "When from the Tree"), the hymnographer piles up ecstatic epithets: "The present Feast is Pascha, mystical Pascha, divine Pascha, saving Pascha, Pascha leading us unto immortal life, Pascha taking away every sorrow from our midst, Pascha granting the grace of gladness unto the disciples", maintaining the festive Paschal atmosphere throughout the Afterfeast of Antipascha.
 
@@ -1154,7 +1154,7 @@
 
 [^576]: Genealogy of Salome and the Myrrh-bearing Women according to the Byzantine-Ruthenian Synaxarion: Preserving the ancient Eastern tradition recorded by St. Epiphanius of Salamis and Nikephoros Kallistos that Joseph the Betrothed had four sons (James the Brother of the Lord/the Less, Joses, Simeon, and Jude) and three daughters (Esther, Tamar, and Salome the wife of Zebedee) by his first marriage, thereby making John the Evangelist and James the sons of Zebedee relatives of the Lord according to the flesh.
 
-[^577]: Codicological folio cross-reference: The rubric refers to folio 133 (`сл҃г`), corresponding to physical leaf `p237` in this edition, where the Heirmoi, Troparia, and Theotokia of Ode 7 of the Paschal Canon of St. John of Damascus are printed.
+[^577]: Codicological folio cross-reference: The rubric refers to folio 133 (`сл҃г`), corresponding to physical leaf `p237` in this edition, where the Irmoi, Troparia, and Theotokia of Ode 7 of the Paschal Canon of St. John of Damascus are printed.
 
 [^578]: Third Matins Resurrection Gospel Sticheron (Eothinon 3), Tone 6 (*S myry prishedshim yazhe s Marieyu zhenam*): Attributed to Emperor Leo VI the Wise (886–912), based on the third Sunday Matins Resurrection Gospel reading from Mark 16:9–20 appointed for this Sunday.
 
@@ -1280,7 +1280,7 @@
 
 [^639]: Greek Alphabetic Acrostic of the Triodion Beatitudes for Thursday: The acrostic 'АІНЕСІС КѴРІѠ' transliterates the Byzantine Greek 'ΑΙΝΕΣΙΣ ΚΥΡΙΩ' (*Ainesis Kyrio* / 'Praise unto the Lord'), explicitly explained by the 1642 Slavonic rubric as 'Хвала̀ Гдⷭ҇ꙋ'.
 
-[^640]: On Thursday of the Fourth Week after Pascha, continuing the Triodion at the Beatitudes (acrostic: *Ainesis Kyrio*, "Praise unto the Lord"), Tone 3. The 1642 Slozka print gives troparia of Ode 1, Heirmos and troparia of Ode 8 (*И҆́же въ пла́мени*), and Ode 9 (*Тебѐ неѡпали́мꙋю кꙋпинꙋ̀*).
+[^640]: On Thursday of the Fourth Week after Pascha, continuing the Triodion at the Beatitudes (acrostic: *Ainesis Kyrio*, "Praise unto the Lord"), Tone 3. The 1642 Slozka print gives troparia of Ode 1, Irmos and troparia of Ode 8 (*И҆́же въ пла́мени*), and Ode 9 (*Тебѐ неѡпали́мꙋю кꙋпинꙋ̀*).
 
 [^641]: Thursday evening at "Lord, I have cried," Stichera of Mid-Pentecost, Tone 5, *Podoben: "Rejoice" (Ра́дꙋися).* The Ruthenian recension sets three prosomoia honoring the midpoint of the feast and the living water promised by Christ.
 
@@ -1290,7 +1290,7 @@
 
 [^644]: Friday of the Fourth Week at Matins, Aposticha Stichera, Tone 2, *Podoben: "O house of Ephratha" (До́ме є҆ѵфра́ѳовъ).*
 
-[^645]: Friday of the Fourth Week at the Beatitudes, Triodion whose Greek acrostic is *LOI DOISO THEOS* (ΛΟΙ ΔΩΣΩ ΘΕΩ, rendered into Church Slavonic as *Сла́ва тебѣ̀ Бж҃е*, "Glory to Thee, O God"), Tone 3, Ode 5, Heirmos: "As Isaiah saw" (*Ꙗ҆́кѡ ви́дѣ И҆са́і́а*).
+[^645]: Friday of the Fourth Week at the Beatitudes, Triodion whose Greek acrostic is *LOI DOISO THEOS* (ΛΟΙ ΔΩΣΩ ΘΕΩ, rendered into Church Slavonic as *Сла́ва тебѣ̀ Бж҃е*, "Glory to Thee, O God"), Tone 3, Ode 5, Irmos: "As Isaiah saw" (*Ꙗ҆́кѡ ви́дѣ И҆са́і́а*).
 
 [^646]: Friday evening at "Lord, I have cried," Stichera of Mid-Pentecost, Tone 4, *Podoben: "O heavenly orders" (Нб҃нымъ чи́нѡ).*
 
@@ -1338,7 +1338,7 @@
 
 [^668]: Physical leaf p280. Matins Canon of Mid-Pentecost, Tone 4, by St. Theophanes the Branded.
 
-[^669]: The 1642 Slozka codex preserves an explicit alternative rubrical provision: either the heirmos of the present Canon of the Samaritan Woman (Ode 1, Joseph) is sung as Katavasia, or following Greek typika (ꙗ҆́кѡже в Грє́ческомъ), both choirs assemble in the center to sing the Paschal Katavasia ("The Day of Resurrection").
+[^669]: The 1642 Slozka codex preserves an explicit alternative rubrical provision: either the irmos of the present Canon of the Samaritan Woman (Ode 1, Joseph) is sung as Katavasia, or following Greek typika (ꙗ҆́кѡже в Грє́ческомъ), both choirs assemble in the center to sing the Paschal Katavasia ("The Day of Resurrection").
 
 [^670]: The Canon of the Sunday of the Samaritan Woman is composed by St. Joseph the Hymnographer (c. 816–886), bearing the acrostic Творе́нїе І҆ѡ́сифово.
 
@@ -1352,7 +1352,7 @@
 
 [^675]: The Synaxarion details the martyrdom of St. Photina (identified with the Samaritan woman) under Emperor Nero alongside her seven sons (Victor/Photinus, Joses, et al.), the subsequent translation of her head by Emperor Justinian I to the Great Church of Hagia Sophia in Constantinople, and the veneration of the well-stone in the eastern exonarthex.
 
-[^676]: The rubric records Greek recensional practice (по зво́дꙋ гре́ческомꙋ): throughout the Paschal season, the Magnificat (Luke 1:46–55) with its refrain "More honorable than the Cherubim" is omitted at Ode 9 in favor of the festive heirmoi and troparia.
+[^676]: The rubric records Greek recensional practice (по зво́дꙋ гре́ческомꙋ): throughout the Paschal season, the Magnificat (Luke 1:46–55) with its refrain "More honorable than the Cherubim" is omitted at Ode 9 in favor of the festive irmoi and troparia.
 
 [^677]: Physical leaf p214. Exapostilarion of Holy Pascha: "Having fallen asleep in the flesh..."
 
@@ -1412,7 +1412,7 @@
 
 [^705]: Rubric governing the rare Paschal confluence when Key 30 [Л] occurs, requiring the service of the Holy Apostle and Evangelist John the Theologian (May 8) to be combined with the Sunday of the Blind Man, following the order specified on fols. 234-235 (physical leaves p238-p239).
 
-[^706]: The Greek acrostic printed in the 1642 Slozka edition transliterates the Greek: Κανὼν πέμπτος φωτὶ τῷ τριφαεῖ ("Fifth Canon unto the Thrice-radiant Light"). The Heirmos directs the reader to the Sunday Midnight Office of Tone 5 in the Octoechos.
+[^706]: The Greek acrostic printed in the 1642 Slozka edition transliterates the Greek: Κανὼν πέμπτος φωτὶ τῷ τριφαεῖ ("Fifth Canon unto the Thrice-radiant Light"). The Irmos directs the reader to the Sunday Midnight Office of Tone 5 in the Octoechos.
 
 [^707]: Refers to the homiletic commentary on John 9:1-38 by St. John Chrysostom (Homilies 56, 57, and 58 on the Gospel of John).
 
@@ -1522,7 +1522,7 @@
 
 [^760]: The 1642 text misidentifies the Gospel reading as "Еѵа́ггелїе ѿ Матѳе́а: зача́ло од҃", whereas the incipit "Воскре́съ І҆исоу́съ заꙋ́тра въ пе́рвꙋю сꙋббѡ́тꙋ" corresponds to Mark 16:9-20 (Pericope 71), which is the Third Resurrection Matins Gospel appointed for the Ascension.
 
-[^761]: First Canon of the Ascension (Tone 5), composed by St. John of Damascus ("Кѵ́ръ І҆ѡа́нна Мона́ха"), sung with the Heirmos twice and Troparia on 6.
+[^761]: First Canon of the Ascension (Tone 5), composed by St. John of Damascus ("Кѵ́ръ І҆ѡа́нна Мона́ха"), sung with the Irmos twice and Troparia on 6.
 
 [^762]: Second Canon of the Ascension (Tone 4), composed by St. Joseph the Hymnographer, bearing an alphabetical acrostic in Odes 1-7, and the Greek acrostic ὨΙΔΗ ІѠСИФ ("Song of Joseph") across Odes 8-9.
 
@@ -1546,7 +1546,7 @@
 
 [^772]: Acts 1:12; the rabbinic and patristic definition of a Sabbath day's journey as 2,000 cubits or 2,040 paces, derived from Joshua 3:4 (the distance prescribed between the Ark of the Covenant and the people of Israel).
 
-[^773]: Heirmos of Ode 7, Canon 2 (Tone 4): "Не послужи́ша тва́ри богому́дрїи па́че Зижди́теля..." ("The godly-minded youth worshipped not the creature rather than the Creator...").
+[^773]: Irmos of Ode 7, Canon 2 (Tone 4): "Не послужи́ша тва́ри богому́дрїи па́че Зижди́теля..." ("The godly-minded youth worshipped not the creature rather than the Creator...").
 
 [^774]: Katavasia of Ode 7 from the Iambic Canon of Pentecost (Tone 4): "The harmonious song of the pipes ordered reverence for the lifeless image made of gold..."
 
@@ -1618,17 +1618,17 @@
 
 [^808]: John 21:1–14 (10th Resurrection Matins Gospel, Pericope 65).
 
-[^809]: Heirmos of the Resurrection Canon in Tone 6, Ode 1 (Exodus 15:1–19).
+[^809]: Irmos of the Resurrection Canon in Tone 6, Ode 1 (Exodus 15:1–19).
 
-[^810]: Heirmos of the Canon of the Ascension in Tone 5, Ode 1 ("Unto God the Savior...").
+[^810]: Irmos of the Canon of the Ascension in Tone 5, Ode 1 ("Unto God the Savior...").
 
 [^811]: Canon of the Holy Fathers of the First Ecumenical Council in Tone 6, Ode 1, composed with the Greek acrostic: ΤΟΝ ΠΡΩΤΟΝ ΥΜΝΩ ΣΥΛΛΟΓΟΝ ΤΩΝ ΠΟΙΜΕΝΩΝ ("The first assembly of shepherds I praise").
 
 [^812]: Double Katavasia rubric: the 1642 Slozka prescribes the Katavasia of the Ascension ("Unto God the Savior..."), with an alternative option according to the Greek usage (the Iambic Pentecost Katavasia: "Covered by the divine cloud...").
 
-[^813]: Heirmos of the Resurrection Canon in Tone 6, Ode 3 (1 Samuel 2:2 / 1 Kings 2:2 LXX).
+[^813]: Irmos of the Resurrection Canon in Tone 6, Ode 3 (1 Samuel 2:2 / 1 Kings 2:2 LXX).
 
-[^814]: Heirmos of the Canon of the Ascension in Tone 5, Ode 3 ("By the power of Thy Cross...").
+[^814]: Irmos of the Canon of the Ascension in Tone 5, Ode 3 ("By the power of Thy Cross...").
 
 [^815]: Katavasia of Ascension Ode 3, with alternative option from the Iambic Pentecost Canon: "He that burst forth from the womb..." (Slavonic: Разве́рзе ᲂу҆тро́бꙋ).
 
@@ -1638,21 +1638,21 @@
 
 [^818]: Prosomoion model: Tone 4, "Thou hast appeared today" (Я҆ви́ся дне́сь / Greek: Ἐπεφάνης σήμερον).
 
-[^819]: Heirmos of the Resurrection Canon in Tone 6, Ode 4 (Habakkuk 3:2).
+[^819]: Irmos of the Resurrection Canon in Tone 6, Ode 4 (Habakkuk 3:2).
 
-[^820]: Heirmos of the Canon of the Ascension in Tone 5, Ode 4 (Habakkuk 3:2).
+[^820]: Irmos of the Canon of the Ascension in Tone 5, Ode 4 (Habakkuk 3:2).
 
 [^821]: Katavasia of Ascension Ode 4, with alternative option from the Iambic Pentecost Canon: "The King of kings..." (Slavonic: Цр҃ь цр҃емъ).
 
-[^822]: Heirmos of the Resurrection Canon in Tone 6, Ode 5 (Isaiah 26:9).
+[^822]: Irmos of the Resurrection Canon in Tone 6, Ode 5 (Isaiah 26:9).
 
-[^823]: Heirmos of the Canon of the Ascension in Tone 5, Ode 5 (Isaiah 26:9).
+[^823]: Irmos of the Canon of the Ascension in Tone 5, Ode 5 (Isaiah 26:9).
 
 [^824]: Katavasia of Ascension Ode 5, with alternative option from the Iambic Pentecost Canon: "A cleansing from the fire..." (Slavonic: И҆збавле́нїе ѡ҆чище́нїе).
 
-[^825]: Heirmos of the Resurrection Canon in Tone 6, Ode 6 (Jonah 2:3–10).
+[^825]: Irmos of the Resurrection Canon in Tone 6, Ode 6 (Jonah 2:3–10).
 
-[^826]: Heirmos of the Canon of the Ascension in Tone 5, Ode 6 (Jonah 2:3–10).
+[^826]: Irmos of the Canon of the Ascension in Tone 5, Ode 6 (Jonah 2:3–10).
 
 [^827]: Katavasia of Ascension Ode 6, with alternative option from the Iambic Pentecost Canon: "A cleansing..." (Slavonic: Ѡ҆чище́нїе).
 
@@ -1662,21 +1662,21 @@
 
 [^830]: Concluding prayer of the Synaxarion for the Sunday of the Holy Fathers.
 
-[^831]: Heirmos of the Resurrection Canon in Tone 6, Ode 7 (Daniel 3:26–56).
+[^831]: Irmos of the Resurrection Canon in Tone 6, Ode 7 (Daniel 3:26–56).
 
-[^832]: Heirmos of the Canon of the Ascension in Tone 5, Ode 7 (Daniel 3:26–56).
+[^832]: Irmos of the Canon of the Ascension in Tone 5, Ode 7 (Daniel 3:26–56).
 
 [^833]: Katavasia of Ascension Ode 7, with alternative option from the Iambic Pentecost Canon: "The harmonious pipe of divine wisdom..." (Slavonic: Согла́сная бг҃омꙋ́дрїе пища́лка).
 
-[^834]: Heirmos of the Resurrection Canon in Tone 6, Ode 8 (Daniel 3:57–88).
+[^834]: Irmos of the Resurrection Canon in Tone 6, Ode 8 (Daniel 3:57–88).
 
-[^835]: Heirmos of the Canon of the Ascension in Tone 5, Ode 8 (Daniel 3:57–88).
+[^835]: Irmos of the Canon of the Ascension in Tone 5, Ode 8 (Daniel 3:57–88).
 
 [^836]: Ascension Ode 8 Katavasia: the 1642 Slozka prescribes "Him who was begotten of the Father before the ages, the Son and God...", with the alternative option from the Iambic Pentecost Canon: "He that burst forth from the womb..." (Slavonic: Разве́рзе ᲂу҆тро́бꙋ; Greek: Ἔρρηξε γαστρός).
 
-[^837]: Heirmos of the Resurrection Canon in Tone 6, Ode 9 (1 Kings 19:11–12; 1 Timothy 6:16).
+[^837]: Irmos of the Resurrection Canon in Tone 6, Ode 9 (1 Kings 19:11–12; 1 Timothy 6:16).
 
-[^838]: Heirmos of the Canon of the Ascension in Tone 5, Ode 9 ("Thee who art beyond mind and word, Mother of God...").
+[^838]: Irmos of the Canon of the Ascension in Tone 5, Ode 9 ("Thee who art beyond mind and word, Mother of God...").
 
 [^839]: Katavasia of Ascension Ode 9 ("Thee who art beyond mind and word..."), with alternative option from the Iambic Pentecost Canon ("Strange and marvelous is the Virgin's womb...").
 
@@ -1724,11 +1724,11 @@
 
 [^861]: Prosomoion model: Tone 6, "The Angelic Powers" (Slavonic: А҆́гг҃льскїя си́лы; Greek: Αἱ ἀγγελικαὶ δυνάμεις).
 
-[^862]: Heirmos of the Ascension Canon, Tone 1, Ode 1 ("Thy victorious right hand...", Exodus 15:6).
+[^862]: Irmos of the Ascension Canon, Tone 1, Ode 1 ("Thy victorious right hand...", Exodus 15:6).
 
-[^863]: Heirmos of the Ascension Canon, Tone 1, Ode 8 ("Him who in the unoriginate light of the Father...", Daniel 3:57–88).
+[^863]: Irmos of the Ascension Canon, Tone 1, Ode 8 ("Him who in the unoriginate light of the Father...", Daniel 3:57–88).
 
-[^864]: Heirmos of the Ascension Canon, Tone 1, Ode 9 ("The image of thy pure childbearing...", Luke 1:46–55).
+[^864]: Irmos of the Ascension Canon, Tone 1, Ode 9 ("The image of thy pure childbearing...", Luke 1:46–55).
 
 [^865]: Prosomoion model: Tone 4, "Being called from on high" (Slavonic: Зва́нный свы́ше; Greek: Ὁ ἐξ ὑψίστου κληθείς).
 
@@ -1750,11 +1750,11 @@
 
 [^874]: Psalm 46:6.
 
-[^875]: Heirmos of the Triodion Canon, Tone 2, Ode 2 ("See, see that I am God...", Deuteronomy 32:39).
+[^875]: Irmos of the Triodion Canon, Tone 2, Ode 2 ("See, see that I am God...", Deuteronomy 32:39).
 
-[^876]: Heirmos of the Triodion Canon, Tone 2, Ode 8 ("Refusing to worship the golden image...", Daniel 3:57–88).
+[^876]: Irmos of the Triodion Canon, Tone 2, Ode 8 ("Refusing to worship the golden image...", Daniel 3:57–88).
 
-[^877]: Heirmos of the Triodion Canon, Tone 2, Ode 9 ("Every tongue is at a loss to praise thee as is meet...", Luke 1:46–55).
+[^877]: Irmos of the Triodion Canon, Tone 2, Ode 9 ("Every tongue is at a loss to praise thee as is meet...", Luke 1:46–55).
 
 [^878]: Prosomoion model: Tone 1, "As noble among the martyrs" (Slavonic: Ꙗ҆́кѡ до́блѧ; Greek: Ὡς γενναῖον ἐν μάρτυσιν).
 
@@ -1780,13 +1780,13 @@
 
 [^889]: Leaf 344 (`тм҃д`, physical leaf p349) contains the Idiomelon Sticheron of the Ascension in Tone 5 ("Come, ye faithful, let us praise the Ascension...").
 
-[^890]: Heirmos of the Triodion Canon, Tone 3, Ode 3 ("Thou art the confirmation of those who flee unto Thee, O Lord...", 1 Samuel 2:2 / 1 Kings 2:2 LXX).
+[^890]: Irmos of the Triodion Canon, Tone 3, Ode 3 ("Thou art the confirmation of those who flee unto Thee, O Lord...", 1 Samuel 2:2 / 1 Kings 2:2 LXX).
 
-[^891]: Heirmos of the Triodion Canon, Tone 3, Ode 8 ("In the unquenchable fire...", Daniel 3:57–88).
+[^891]: Irmos of the Triodion Canon, Tone 3, Ode 8 ("In the unquenchable fire...", Daniel 3:57–88).
 
 [^892]: Song of the Three Holy Children (Daniel 3:57).
 
-[^893]: Heirmos of the Triodion Canon, Tone 3, Ode 9 ("A new and divine marvel...", Luke 1:46–55).
+[^893]: Irmos of the Triodion Canon, Tone 3, Ode 9 ("A new and divine marvel...", Luke 1:46–55).
 
 [^894]: Prosomoion model: Tone 4, "Thou hast given a sign" (Slavonic: Да́лъ є҆сѝ зна́менїе; Greek: Ἔδωκας σημείωσιν).
 
@@ -1810,19 +1810,19 @@
 
 [^904]: Cross-reference to the Sessional Hymn of the Ascension appointed after the Polyeleos / Kathismata on the day of the feast.
 
-[^905]: Heirmos of the Ascension Canon, Tone 4, Ode 4 ("He that sits in glory upon the throne...", Habakkuk 3:2).
+[^905]: Irmos of the Ascension Canon, Tone 4, Ode 4 ("He that sits in glory upon the throne...", Habakkuk 3:2).
 
-[^906]: Leaf p381 (fol. 377r): Ode 9 Heirmos of the Ascension canon. The image of the "stone cut without hands" is drawn from LXX Daniel 2:34, 45.
+[^906]: Leaf p381 (fol. 377r): Ode 9 Irmos of the Ascension canon. The image of the "stone cut without hands" is drawn from LXX Daniel 2:34, 45.
 
 [^907]: Leaf p381 (fol. 377r): Rubrics for the Apodosis (Apodosis) of the Ascension on Friday of the Seventh Week after Pascha.
 
 [^908]: Folio 354 corresponds to physical leaf p358.
 
-[^909]: Leaf p381 (fol. 377r): Ode 5 Heirmos of the Friday Beatitudes canon, Tone 6.
+[^909]: Leaf p381 (fol. 377r): Ode 5 Irmos of the Friday Beatitudes canon, Tone 6.
 
-[^910]: Leaf p381 (fol. 377r): Ode 8 Heirmos of the Friday Beatitudes canon, Tone 6.
+[^910]: Leaf p381 (fol. 377r): Ode 8 Irmos of the Friday Beatitudes canon, Tone 6.
 
-[^911]: Leaf p382 (fol. 377v): Ode 9 Heirmos of the Friday Beatitudes canon, Tone 6.
+[^911]: Leaf p382 (fol. 377v): Ode 9 Irmos of the Friday Beatitudes canon, Tone 6.
 
 [^912]: Leaf p382 (fol. 378r): Memorial Saturday of the Seventh Week after Pascha (commonly called the Saturday of Souls before Pentecost).
 
@@ -1844,27 +1844,27 @@
 
 [^921]: Leaf p384 (fol. 380r): Patristic reading from the homily attributed to St. John Chrysostom on consolation for the dead and thanksgiving unto God.
 
-[^922]: Leaf p384 (fol. 380r): Ode 1 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (Exodus 15:1).
+[^922]: Leaf p384 (fol. 380r): Ode 1 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (Exodus 15:1).
 
-[^923]: Leaf p385 (fol. 380v): Ode 2 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Deuteronomy 32:39).
+[^923]: Leaf p385 (fol. 380v): Ode 2 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Deuteronomy 32:39).
 
-[^924]: Leaf p385 (fol. 381r): Ode 3 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8.
+[^924]: Leaf p385 (fol. 381r): Ode 3 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8.
 
 [^925]: Leaf p386 (fol. 381v): Melodic model (Podoben) *Tone 5, Podoben: "The Word co-unoriginate" (Собезнача́льное Сло́во):* corresponds to Greek *Τὸν συνάναρχον Λόγον*.
 
-[^926]: Leaf p386 (fol. 381v): Ode 4 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Habakkuk 3:2–3).
+[^926]: Leaf p386 (fol. 381v): Ode 4 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Habakkuk 3:2–3).
 
-[^927]: Leaf p386 (fol. 382r): Ode 5 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Isaiah 26:9).
+[^927]: Leaf p386 (fol. 382r): Ode 5 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Isaiah 26:9).
 
-[^928]: Leaf p387 (fol. 382v): Ode 6 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Jonah 2:1–3).
+[^928]: Leaf p387 (fol. 382v): Ode 6 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Jonah 2:1–3).
 
 [^929]: Leaf p387 (fol. 382v): Kontakion for the Departed in Tone 8 (*Преставле́нныя ѿ насъ...*), distinct from the later received Kontakion *Со святыми упокой*.
 
-[^930]: Leaf p387 (fol. 383r): Ode 7 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Daniel 3:26).
+[^930]: Leaf p387 (fol. 383r): Ode 7 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Daniel 3:26).
 
-[^931]: Leaf p387 (fol. 383r): Ode 8 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (Exodus 3:2).
+[^931]: Leaf p387 (fol. 383r): Ode 8 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (Exodus 3:2).
 
-[^932]: Leaf p388 (fol. 383v): Ode 9 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8.
+[^932]: Leaf p388 (fol. 383v): Ode 9 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8.
 
 [^933]: Leaf p388 (fol. 384r): Melodic model (Podoben) *Tone 3, Podoben: "He that adorned the heavens with stars" (Не́бо ѕвѣ́здами):* corresponds to Greek *Ὁ οὐρανὸν τοῖς ἄστροις*.
 
@@ -1920,43 +1920,43 @@
 
 [^959]: Leaf p394 (fol. 390r): Second Canon of Pentecost (Iambic) by St. John of Damascus, Tone 4.
 
-[^960]: Leaf p394 (fol. 390r): Ode 3 Heirmos of the First Canon (1 Kingdoms / 1 Samuel 2:2).
+[^960]: Leaf p394 (fol. 390r): Ode 3 Irmos of the First Canon (1 Kingdoms / 1 Samuel 2:2).
 
-[^961]: Leaf p395 (fol. 390v): Ode 3 Heirmos of the Second (Iambic) Canon (1 Kingdoms / 1 Samuel 2:1, 5).
+[^961]: Leaf p395 (fol. 390v): Ode 3 Irmos of the Second (Iambic) Canon (1 Kingdoms / 1 Samuel 2:1, 5).
 
 [^962]: Leaf p395 (fol. 390v): Hypakoe of Pentecost, Tone 8.
 
-[^963]: Leaf p395 (fol. 390v): Ode 4 Heirmos of the First Canon (LXX Habakkuk 3:2).
+[^963]: Leaf p395 (fol. 390v): Ode 4 Irmos of the First Canon (LXX Habakkuk 3:2).
 
-[^964]: Leaf p395 (fol. 390v): Ode 4 Heirmos of the Second (Iambic) Canon.
+[^964]: Leaf p395 (fol. 390v): Ode 4 Irmos of the Second (Iambic) Canon.
 
-[^965]: Leaf p395 (fol. 391r): Ode 5 Heirmos of the First Canon (LXX Isaiah 26:17–19).
+[^965]: Leaf p395 (fol. 391r): Ode 5 Irmos of the First Canon (LXX Isaiah 26:17–19).
 
-[^966]: Leaf p395 (fol. 391r): Ode 5 Heirmos of the Second (Iambic) Canon (LXX Isaiah 2:3).
+[^966]: Leaf p395 (fol. 391r): Ode 5 Irmos of the Second (Iambic) Canon (LXX Isaiah 2:3).
 
-[^967]: Leaf p395 (fol. 391r): Ode 6 Heirmos of the First Canon (LXX Jonah 2:1–3).
+[^967]: Leaf p395 (fol. 391r): Ode 6 Irmos of the First Canon (LXX Jonah 2:1–3).
 
-[^968]: Leaf p396 (fol. 391v): Ode 6 Heirmos of the Second (Iambic) Canon.
+[^968]: Leaf p396 (fol. 391v): Ode 6 Irmos of the Second (Iambic) Canon.
 
 [^969]: Leaf p396 (fol. 391v): Kontakion of Pentecost in Tone 8 (*Є҆гда̀ снизше́дъ ꙗ҆зы́ки размѣсѝ...*).
 
 [^970]: Leaf p396 (fol. 392r): Synaxarion of Holy Pentecost, detailing the Old Testament shadows (Passover, Feast of Weeks / Pentecost, Feast of Tabernacles) and their fulfillment in the New Testament descent of the Holy Spirit.
 
-[^971]: Leaf p397 (fol. 392v): Ode 7 Heirmos of the First Canon (LXX Daniel 3:23–26).
+[^971]: Leaf p397 (fol. 392v): Ode 7 Irmos of the First Canon (LXX Daniel 3:23–26).
 
-[^972]: Leaf p397 (fol. 392v): Ode 7 Heirmos of the Second (Iambic) Canon.
+[^972]: Leaf p397 (fol. 392v): Ode 7 Irmos of the Second (Iambic) Canon.
 
-[^973]: Leaf p397 (fol. 393r): Ode 8 Heirmos of the First Canon (Exodus 3:2; LXX Daniel 3:57).
+[^973]: Leaf p397 (fol. 393r): Ode 8 Irmos of the First Canon (Exodus 3:2; LXX Daniel 3:57).
 
-[^974]: Leaf p397 (fol. 393r): Ode 8 Heirmos of the Second (Iambic) Canon.
+[^974]: Leaf p397 (fol. 393r): Ode 8 Irmos of the Second (Iambic) Canon.
 
-[^975]: Leaf p398 (fol. 393v): Ode 9 Heirmos of the First Canon.
+[^975]: Leaf p398 (fol. 393v): Ode 9 Irmos of the First Canon.
 
-[^976]: Leaf p398 (fol. 393v): Ode 9 Heirmos of the Second (Iambic) Canon.
+[^976]: Leaf p398 (fol. 393v): Ode 9 Irmos of the Second (Iambic) Canon.
 
 [^977]: Leaf p398 (fol. 393v): Melodic model (Podoben) *Tone 3, Podoben: "He that adorned the heavens with stars" (Не́бо ѕвѣ́здами):* corresponds to Greek *Ὁ οὐρανὸν τοῖς ἄστροις*.
 
-[^978]: Leaf p398 (fol. 394r): Stichera at the Praises (Lauds) in Tone 4, based on the narrative of Acts 2:1–11.
+[^978]: Leaf p398 (fol. 394r): Stichera at the Praises (Praises) in Tone 4, based on the narrative of Acts 2:1–11.
 
 [^979]: Leaf p399 (fol. 394v): Liturgy Antiphons for the Feast of Pentecost based on LXX Psalms 18, 19, and 20.
 
@@ -2018,21 +2018,21 @@
 
 [^1008]: Leaf p408 (fol. 323v): Canon to the Most Holy and Life-Creating Spirit sung at Compline on Pentecost Sunday, composed by St. Theophanes the Branded (ca. 778–845), Tone 4.
 
-[^1009]: Leaf p408 (fol. 323v): Ode 1 Heirmos of the Compline Canon (Exodus 14:21–15:1).
+[^1009]: Leaf p408 (fol. 323v): Ode 1 Irmos of the Compline Canon (Exodus 14:21–15:1).
 
-[^1010]: Leaf p408 (fol. 324r): Ode 3 Heirmos of the Compline Canon (1 Kingdoms / 1 Samuel 2:10).
+[^1010]: Leaf p408 (fol. 324r): Ode 3 Irmos of the Compline Canon (1 Kingdoms / 1 Samuel 2:10).
 
-[^1011]: Leaf p408 (fol. 324r): Ode 4 Heirmos of the Compline Canon (LXX Isaiah 11:1; Habakkuk 3:2–3).
+[^1011]: Leaf p408 (fol. 324r): Ode 4 Irmos of the Compline Canon (LXX Isaiah 11:1; Habakkuk 3:2–3).
 
-[^1012]: Leaf p409 (fol. 324v): Ode 5 Heirmos of the Compline Canon (LXX Isaiah 9:6; 26:9).
+[^1012]: Leaf p409 (fol. 324v): Ode 5 Irmos of the Compline Canon (LXX Isaiah 9:6; 26:9).
 
-[^1013]: Leaf p409 (fol. 325r): Ode 6 Heirmos of the Compline Canon (LXX Jonah 2:1–10).
+[^1013]: Leaf p409 (fol. 325r): Ode 6 Irmos of the Compline Canon (LXX Jonah 2:1–10).
 
-[^1014]: Leaf p409 (fol. 325r): Ode 7 Heirmos of the Compline Canon (LXX Daniel 3:23–26).
+[^1014]: Leaf p409 (fol. 325r): Ode 7 Irmos of the Compline Canon (LXX Daniel 3:23–26).
 
-[^1015]: Leaf p410 (fol. 325v): Ode 8 Heirmos of the Compline Canon (Exodus 3:2; LXX Daniel 3:57).
+[^1015]: Leaf p410 (fol. 325v): Ode 8 Irmos of the Compline Canon (Exodus 3:2; LXX Daniel 3:57).
 
-[^1016]: Leaf p410 (fol. 326r): Ode 9 Heirmos of the Compline Canon (Luke 1:48).
+[^1016]: Leaf p410 (fol. 326r): Ode 9 Irmos of the Compline Canon (Luke 1:48).
 
 [^1017]: Leaf p410 (fol. 326r): Office of the Holy Spirit on Monday after Pentecost (Day of the Holy Spirit / *Понеде́лникъ Ст҃а́гѡ Дх҃а*).
 
@@ -2046,7 +2046,7 @@
 
 [^1022]: Leaf p412 (fol. 308r): Internal folio cross-reference `(see fol. 384)[^1022]` to the Doxasticon at the Praises on Pentecost Sunday (*Ꙗ҆зы́цы и҆ногда̀ размѣси́шася* / *Once the tongues were confounded*), located on physical leaf p388 (fol. 384r).
 
-[^1023]: Leaf p412 (fol. 308r): Liturgy rubrics on Monday of the Holy Spirit: Introit verse from LXX Psalm 20:14; Troparion *Tone 8: Blessed art Thou, O Christ our God*; Kontakion *Tone 8: When the Most High came down*; and Prokimenon from LXX Psalm 27:9, 1.
+[^1023]: Leaf p412 (fol. 308r): Liturgy rubrics on Monday of the Holy Spirit: Introit verse from LXX Psalm 20:14; Troparion *Tone 8: Blessed art Thou, O Christ our God*; Kontakion *Tone 8: When the Most High came down*; and Prokeimenon from LXX Psalm 27:9, 1.
 
 [^1024]: Leaf p413 (fol. 309r): Internal folio cross-reference `(at the Litiya, fol. 386)[^1024]` to the Pentecost Sunday Litiya Sticheron (*Пѧтдесѧ́тницꙋ пра́зднꙋемъ* / *We celebrate Pentecost*), located on physical leaf p390 (fol. 386r).
 
@@ -2064,7 +2064,7 @@
 
 [^1031]: Leaf p417 (fol. 313r): Ruthenian-Galician theological witness: *ѿ безна́чалнагѡ съверше́ннагѡ Ѻ҆ц҃а̀, и҆ Сно́мъ происходѧ́й* ("from the unoriginate perfect Father, and through the Son proceeding"), translating the Byzantine Greek *ἐκ Πατρὸς ἀνάρχου τελείου, καὶ δι' Υἱοῦ προιόν*, expressing the Eastern patristic economic/energetic manifestation of the Spirit through the Son (*per Filium*).
 
-[^1032]: Leaf p418 (fol. 314v): Internal folio cross-reference `(fol. 308)[^1032]` to the Lauds Sticheron on Monday of the Holy Spirit (*Въ дво́рѣхъ твои́хъ Гдⷭ҇и, вѣ́рнїи колѣ́на* / *In Thy courts, O Lord, the faithful bending the knees*), located on physical leaf p412 (fol. 308r).
+[^1032]: Leaf p418 (fol. 314v): Internal folio cross-reference `(fol. 308)[^1032]` to the Praises Sticheron on Monday of the Holy Spirit (*Въ дво́рѣхъ твои́хъ Гдⷭ҇и, вѣ́рнїи колѣ́на* / *In Thy courts, O Lord, the faithful bending the knees*), located on physical leaf p412 (fol. 308r).
 
 [^1033]: Leaf p419 (fol. 315v): Marginal rubric referencing the feast of the Third Finding of the Head of the Holy Prophet, Forerunner and Baptist John (celebrated May 25, here cross-referenced to `fol. 717` in the sanctoral appendix / Menaion section of the monument).
 
@@ -2074,7 +2074,7 @@
 
 [^1036]: Leaf p420 (fol. 316v): Internal folio cross-reference `(see on fol. 388)[^1036]` to the Pentecost Vespers Aposticha Doxasticon (*Е҆гда̀ дх҃ъ тво́й посла̀ є҆сѝ Гдⷭ҇и* / *When Thou didst send down Thy Spirit, O Lord*), located on physical leaf p392 (fol. 388r).
 
-[^1037]: Leaf p420 (fol. 316r): Beatitudes refrains of Ode 5, Heirmos *Ѡ҆дѣѧ́йся свѣ́томъ* (LXX Psalm 103:2; Daniel 7:9), drawing upon the prophetic imagery of the mountain of God from LXX Psalm 67:16–17 [MT 68:15–16] and Habakkuk 3:3.
+[^1037]: Leaf p420 (fol. 316r): Beatitudes refrains of Ode 5, Irmos *Ѡ҆дѣѧ́йся свѣ́томъ* (LXX Psalm 103:2; Daniel 7:9), drawing upon the prophetic imagery of the mountain of God from LXX Psalm 67:16–17 [MT 68:15–16] and Habakkuk 3:3.
 
 [^1038]: Leaf p421: In the 1642 Slozka Pentecostarion, the Saturday of the Apodosis of Pentecost specifies a Four-Ode Canon (Четверопѣ́снце) on the Beatitudes at the Divine Liturgy, comprising Odes 6, 7, 8, and 9 selected from the festive Pentecost canons.
 
@@ -2100,7 +2100,7 @@
 
 [^1049]: Leaf p428: The Canon of All Saints by Saint John of Damascus in Tone 8 bears the Cyrillic-transliterated Greek acrostic: 'ТОН А҆ГЇѠН ПАНТОН ПОЛѴОНѴМА ТАГМАГА МЕЛПѠ' (Ton hagion panton polyonyma tagmata melpo — 'I hymn the many-named ranks of all the saints').
 
-[^1050]: Leaf p430: Ode 5 Heirmos of the First Resurrection Canon in Tone 8: 'Why hast Thou cast me off from Thy presence, O Light unwaning...' (Вскꙋ́ю мя̀ є҆сѝ ѡ҆ри́нꙋлъ ѡ҆ лица̀ твое́го).
+[^1050]: Leaf p430: Ode 5 Irmos of the First Resurrection Canon in Tone 8: 'Why hast Thou cast me off from Thy presence, O Light unwaning...' (Вскꙋ́ю мя̀ є҆сѝ ѡ҆ри́нꙋлъ ѡ҆ лица̀ твое́го).
 
 [^1051]: Leaf p431: Ode 6 of the Matins Canons for the Sunday of All Saints features the classic fourfold poetic arrangement of the 1642 Lviv Slozka edition: First Canon (Resurrection, Tone 8), Second Canon (Stauro-anastasimos), Third Canon (Theotokion), and Fourth Canon (All Saints by St. John of Damascus).
 
@@ -2114,7 +2114,7 @@
 
 [^1056]: Leaf p434: In Ode 8, the 1642 Slozka Pentecostarion preserves the ancient liturgical practice of inserting the Biblical Canticle refrains from the Song of the Three Holy Youths ('Дѣ́ти бл҃гослови́те, Сщ҃е́нні́и въспо́ите, лю́дїе превъзноси́те въ вся̑ вѣ́ки') as alternating refrains between each troparion.
 
-[^1057]: Leaf p435: Ode 9 Heirmos and Troparia: The Christological stanzas in Ode 9 affirm the Chalcedonian dogma of Christ existing in two natures without confusion and without division ('въ двѣ́ сꙋще́ствѣ, нераздѣ́льнѡ и҆ не слїѧ́ннѡ'), suffering according to His human nature while remaining impassible as God.
+[^1057]: Leaf p435: Ode 9 Irmos and Troparia: The Christological stanzas in Ode 9 affirm the Chalcedonian dogma of Christ existing in two natures without confusion and without division ('въ двѣ́ сꙋще́ствѣ, нераздѣ́льнѡ и҆ не слїѧ́ннѡ'), suffering according to His human nature while remaining impassible as God.
 
 [^1058]: Leaf p436: The First Morning Gospel (Eothinon 1: Matthew 28:16–20) is commemorated in the Resurrectional Exapostilarion ('Съ ᲊч҃нки взы́демъ на Го́рꙋ Галїле́йскꙋю' / 'Let us go up with the disciples into the mountain of Galilee'), recounting the Great Commission given by the risen Christ on the mountain in Galilee.
 

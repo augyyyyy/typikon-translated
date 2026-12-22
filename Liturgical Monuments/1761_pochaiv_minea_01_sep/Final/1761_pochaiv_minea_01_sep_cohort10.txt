@@ -1,7 +1,7 @@
 === LEAF p91 === (Fol. 45r)
-*Two canons: the heirmoi of both canons twice, and the troparia onto twelve.*[^300]
+*Two canons: the irmoi of both canons twice, and the troparia onto twelve.*[^300]
 *The first canon, the creation of Lord John. Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Come, ye people, let us sing a song unto Christ God, Who divided the sea and guided the people whom He led forth from the bondage of Egypt, for He hath been glorified.[^301]
 
 *Troparion:*
@@ -14,7 +14,7 @@ Rejoice, O pure one, Mother and handmaid of Christ God, who art the mediatress o
 Today the bridge of life is born, whereby men, having found the recall from the fall of Hades, glorify Christ the Giver of life with hymns.[^304]
 
 *Another Canon, of Lord Andrew, Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Unto Him Who crushed wars with His arm, and led Israel through the Red Sea, let us sing, as unto our Deliverer and God, for He hath been glorified.[^305]
 
 *Troparion:*
@@ -41,7 +41,7 @@ Moses, having traced the Cross directly with his rod, divided the Red Sea for Is
 === LEAF p92 === (Fol. 45v)
 striking across, brought it together again over Pharaoh's chariots, having inscribed the invincible weapon. Therefore let us sing unto Christ our God, for He hath been glorified.[^312]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Establish us in Thee, O Lord, Who by the Tree didst slay sin, and plant Thy fear in the hearts of us who sing praise unto Thee.[^313]
 
 *Troparion:*
@@ -53,7 +53,7 @@ The Lord Who pours forth life unto all brought forth from a barren woman the Vir
 *Troparion:*
 Today let us sing praise unto Mary, the fruit of Anna, who bare the life-bearing cluster of grapes, as the Birthgiver of God, the mediatress of all and our helper.[^316]
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 My heart is established in the Lord, my horn is exalted in my God, my mouth is enlarged over mine enemies: I have rejoiced in Thy salvation.[^317]
 
 *Troparion:*
@@ -85,7 +85,7 @@ unto us, and from the righteous ones comes forth unto our glory. No longer is Ad
 
 *Glory, both now, the same.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the report of Thy dispensation, and I have glorified Thee, O only Lover of mankind.[^326]
 
 *Troparion:*
@@ -97,7 +97,7 @@ Christ hath shown thee, O Bride of God, as the praise and dominion of all who fa
 *Troparion:*
 O Sovereign Lady who knewest not wedlock, being delivered from transgressions by thy prayers, we all prudently call thee blessed.[^329]
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 The Prophet Habakkuk with noetic eyes foresaw Thy coming, O Lord; therefore he also cried aloud: God shall come from Teman. Glory to Thy power, glory to Thy condescension![^330]
 
 *Troparion:*
@@ -124,7 +124,7 @@ and the Word of the Father remains co-unoriginate, and having become incarnate, 
 *Katavasia:*
 I have heard, O Lord, the mystery of Thy dispensation, I have considered Thy works, and I have glorified Thy Godhead.[^337]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Having dispersed the shadowy gloom of enigmas, and having illumined the hearts of the faithful by the coming of the truth through the Maiden of God: do Thou also guide us by Thy light, O Christ.[^338]
 
 *Troparion:*
@@ -133,7 +133,7 @@ Let us, ye people, hymn the Cause of all, the Cause of Him Who was to be accordi
 *Troparion:*
 The budding of Aaron's dry rod showed forth unto Israel the pre-election; and now the radiant blossoming of those who sprouted forth shines forth most gloriously, the all-glorious birth from the barren woman.[^340]
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 O Lord our God, grant us peace; O Lord our God, possess us; O Lord, beside Thee we know no other, we call upon Thy name.[^341]
 
 *Troparion:*
@@ -160,7 +160,7 @@ O thrice-blessed Tree, whereon was crucified Christ the King and Lord, whereby h
 === LEAF p95 === (Fol. 47r)
 Who grants peace unto our souls.[^348]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 From the whale Jonah cried aloud unto the Lord: Lead me up from the depths of Hades, I pray, that as unto my Deliverer, with the voice of praise and in the spirit of truth, I may sacrifice unto Thee.[^349]
 
 *Troparion:*
@@ -169,7 +169,7 @@ In the affliction of barrenness, the God-wise parents of the Mother of God cried
 *Troparion:*
 The God-wise parents of the Mother of God received a worthy heavenly gift from God: a carriage higher than the Cherubim themselves, the birthgiver of the Word and Creator.[^351]
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 As the waters of the sea, O Lover of mankind, I am tossed by the billows of life. Therefore, as Jonah, so do I cry unto Thee: Lead up my life from corruption, O Compassionate Lord![^352]
 
 *Troparion:*
@@ -202,7 +202,7 @@ were loosed, O most pure one, in thy holy nativity. This do thy people also cele
 *Ikos:*
 The prayer together with the sighing of Joachim and Anna over their barrenness and childlessness was acceptable, and entered into the ears of the Lord, and sprouted forth a life-bearing Fruit for the world. For the one offered prayer upon the mountain, and the other bare reproach in the garden; yet with joy: The barren woman bears the Birthgiver of God, and the nourisher of our life![^361]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The bush that was unburnt by fire on the mountain, and the dew-bearing furnace of the Chaldeans, clearly prefigured thee, O Bride of God: for thou didst receive the Divine immaterial Fire unburnt in a material womb. Therefore unto Him Who was born of thee we sing: Blessed art Thou, O God of our fathers![^362]
 
 *Troparion:*
@@ -211,7 +211,7 @@ The lawgiver was restrained from understanding Thy presence in material manifest
 *Troparion:*
 As a mountain and a heavenly gate and a spiritual ladder did the divine choir call thee in a manner befitting God: for from thee a Stone was cut without hands of man, and a door through which the Lord passed, the God of our fathers, the God of wonders.[^364]
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 The Chaldean furnace, kindled with fire, was bedewed by the Spirit at the presence of God; the children sang: Blessed art Thou, O God of our fathers![^365]
 
 *Troparion:*
@@ -238,7 +238,7 @@ Thou alone hast most gloriously given birth unto God, O Virgin; thou hast renewe
 *Katavasia:*
 The senseless decree of the wicked tyrant, breathing forth threats and God-hated blasphemy, shook the people; yet the three youths were not dismayed by the beast-like rage nor the consuming fire: but as the dew-bearing wind blew against it, being in the midst of the fire they sang: O supremely praised God of our fathers and our God, blessed art Thou![^372]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 In the furnace of the youths Thou didst of old prefigure Thy Mother, O Lord; and this image delivered them from the fire as they entered unburnt; whom we hymn, who hath appeared today unto the ends of the earth through Thee, and we supremely exalt Him unto all ages.[^373]
 
 *Troparion:*
@@ -247,7 +247,7 @@ The tabernacle foreordained for our reconciliation unto God now begins to exist,
 *Troparion:*
 The transformation of barrenness hath loosed the world's barrenness of good things, and hath clearly shown forth the miracle of Christ Who came unto earthly beings; Whom we hymn, having received existence through Him out of nothing, and we supremely exalt Him unto all ages.[^375]
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Covering His chambers with waters, setting the sand as a boundary for the sea, and sustaining all things: the sun hymns Thee, the moon glorifies Thee, all creation offers a hymn unto Thee, as the Creator of all unto the ages.[^376]
 
 *Troparion:*
@@ -274,10 +274,10 @@ O newest tidings! God, the Son of a woman! O seedless childbearing! A husbandles
 *Katavasia:*
 Bless, ye youths, equal in number unto the Trinity, the Creator, God the Father; hymn the Word Who descended and transformed the fire into dew; and supremely exalt the All-Holy Spirit, Who grants life unto all, unto the ages.[^383]
 
-*At Ode 9, we do not sing "More honorable than the Cherubim," but before the heirmos and troparia we sing this refrain:*[^384]
+*At Ode 9, we do not sing "More honorable than the Cherubim," but before the irmos and troparia we sing this refrain:*[^384]
 *Refrain:* Magnify, O my soul, the most glorious nativity of the Mother of God.[^385]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Her who before the sun ineffably conceived God, the Luminary Who shone forth and came bodily unto us from virginal sides: O blessed and all-immaculate one, thee, O Birthgiver of God, do we magnify.[^386]
 
 *Troparion:*
@@ -291,7 +291,7 @@ The remover of the ancient sudden condemnation and restoration of our foremother
 *Another Refrain:*
 Magnify, O my soul, her who was born from a barren woman, the Virgin Mary.[^389]
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Virginity is alien to mothers, and childbearing is strange to virgins; yet in thee, O Birthgiver of God, both were accomplished. Therefore all the tribes of the earth unceasingly magnify thee.[^390]
 
 *Troparion:*
@@ -359,6 +359,6 @@ This is the day of the Lord: rejoice, ye people! For behold, the bridal chamber 
 *Alleluia, Tone 8:* Hear, O daughter, and see, and incline thine ear.[^412]
 *Verse: The rich among the people shall entreat thy countenance.*[^413]
 *Gospel according to Luke, Pericope 54 [Luke 10:38-42; 11:27-28].*[^414]
-*Instead of "It is truly meet," we sing the Heirmos: "Virginity is alien to mothers..." and until the Apodosis, with the refrain of the feast.*[^415]
+*Instead of "It is truly meet," we sing the Irmos: "Virginity is alien to mothers..." and until the Apodosis, with the refrain of the feast.*[^415]
 *Communion Verse:* I will take the cup of salvation, and call upon the name of the Lord [LXX Ps. 115:4].[^416]
 *And there is consolation for the brethren at the refectory, sufficient and spiritual.*[^417]

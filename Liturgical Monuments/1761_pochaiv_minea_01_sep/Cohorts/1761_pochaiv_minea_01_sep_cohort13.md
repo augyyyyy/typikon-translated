@@ -1,6 +1,6 @@
 === LEAF p121 === (Fol. 60r)
 *Joseph. Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 I shall open my mouth, and it shall be filled with the Spirit, and I shall utter a word unto the Queen Mother, and I shall be seen radiantly keeping festival, and rejoicing I shall sing her wonders.[^649]
 
 *Troparion:*
@@ -15,7 +15,7 @@ Strengthened by the all-powerful might of the Creator, the all-honorable maidens
 *Theotokion:*
 As an animate temple, as an incorrupt tabernacle, as the heavenly gate, as the divine table, as the palace and throne of the Master, let us honor the pure Mary with hymns.[^653]
 
-*Canon of the Feast. Ode 3. Heirmos:*
+*Canon of the Feast. Ode 3. Irmos:*
 My heart is established in the Lord, my horn is exalted in my God, my mouth is enlarged over mine enemies, I have rejoiced in Thy salvation.[^654]
 
 *Troparion:*
@@ -36,7 +36,7 @@ Thee do we worship, O Father unoriginate in essence; we sing Thy co-eternal Son,
 *Theotokion:*
 Having given birth unto the Giver of Light and the Author of human life, O pure Birthgiver of God, thou hast been revealed as the treasury of our life and the door of unapproachable light.[^660]
 
-*Another Canon. Ode 3. Heirmos:*
+*Another Canon. Ode 3. Irmos:*
 Not in wisdom, and power, and riches do we boast, but in Thee, the hypostatic Wisdom of the Father, O Christ: for there is none
 
 === LEAF p122 === (Fol. 60v)
@@ -63,7 +63,7 @@ The heavenly ranks of the bodiless powers were amazed at your manifold endurance
 *Glory, both now, of the Feast, the same Tone:*
 From the root of Jesse and from the loins of David, the Maiden of God Mary is born unto us today; for all things rejoice with gladness and are renewed. Rejoice together, heaven and earth; praise her, ye families of the nations! Joachim is glad and Anna keeps festival, crying aloud: The barren woman gives birth unto the Birthgiver of God and the nourisher of our life![^670]
 
-*Canon of the Feast. Ode 4. Heirmos:*
+*Canon of the Feast. Ode 4. Irmos:*
 The prophet Habakkuk with spiritual eyes foresaw Thy coming, O Lord; therefore he also cried aloud: God shall come from Theman! Glory to Thy power, glory to Thy condescension![^671]
 
 *Troparion:*
@@ -85,7 +85,7 @@ I glorify God unoriginate, the Father and the Son and the Holy Spirit, the uncre
 *Theotokion:*
 The Origin beyond origin takes an origin from thee, O Parent of God, by a bodily burden; and the Father's Word, co-unoriginate and co-ever-existing with the Spirit, having become incarnate, remains, preserving the divine dignity.[^677]
 
-*Another Canon. Ode 4. Heirmos:*
+*Another Canon. Ode 4. Irmos:*
 Sitting in glory upon the throne of the Godhead, Jesus, the God supreme, came upon a light cloud with an incorrupt hand, and saved them that cry: Glory to Thy power, O Christ![^678]
 
 *Troparion:*
@@ -100,7 +100,7 @@ Ye were adorned, O maidens, and radiantly glorified, having loved the supremely 
 *Theotokion:*
 Slain by the malice of the deceiver, O all-spotless one who barest Life, quicken me, for unto thee have I fled; and having fallen into the depth of sin, lead me up, as thou art merciful, O all-immaculate one.[^682]
 
-*Canon of the Feast. Ode 5. Heirmos:*
+*Canon of the Feast. Ode 5. Irmos:*
 O Lord our God, grant us peace; O Lord our God, possess us; O Lord, besides Thee we know none other...
 
 === LEAF p124 === (Fol. 61v)
@@ -124,7 +124,7 @@ Glory to Thee, O Holy Father, unbegotten God! Glory to Thee, O co-eternal Son, O
 *Theotokion:*
 Thy womb became the bearer of the Sun; thy purity remained unharmed as before, O Virgin: for Christ the Sun, like a Bridegroom from a bridal chamber, came forth from thee.[^689]
 
-*Another Canon. Ode 5. Heirmos:*
+*Another Canon. Ode 5. Irmos:*
 Thou, my Lord, didst come as Light into the world, the Holy Light Who turnest from gloomy ignorance them that sing Thy praise in faith.[^690]
 
 *Troparion:*
@@ -139,7 +139,7 @@ Let the thrice-radiant lamps, the three-roofed chamber, the dwelling-place of th
 *Theotokion:*
 Having found thee alone chosen and fair and spotless, the God-supreme Word is incarnate of thee, O thou full of God's grace![^694]
 
-*Canon of the Feast. Ode 6. Heirmos:*
+*Canon of the Feast. Ode 6. Irmos:*
 Like the waters of the sea, O Lover of mankind, I am tossed by the waves of this life; therefore like Jonah, so cry I unto Thee: Lead up my life from corruption, O compassionate Lord![^695]
 
 *Troparion:*
@@ -163,7 +163,7 @@ In thee the mystery of the Trinity is sung and glorified, O pure one: for the Fa
 *Theotokion:*
 Thou wast the golden censer: for the Fire took up His abode in thy womb, the Word from the Holy Spirit, and in human form was seen in thee, O pure Parent of God.[^701]
 
-*Another Canon. Ode 6. Heirmos:*
+*Another Canon. Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries out unto Thee, cleansed from the blood of demons by the blood that flowed from Thy side for mercy's sake.[^702]
 
 *Troparion:*
@@ -187,7 +187,7 @@ The prayer together with the sighing over the barrenness and childlessness of Jo
 === LEAF p126 === (Fol. 62v)
 ...pleasing: it entered into the ears of the Lord, and sprouted forth a life-bearing fruit for the world. For the one offered prayer on the mountain, and the other bore reproach in the garden, yet with joy: The barren woman gives birth unto the Birthgiver of God and the nourisher of our life![^708]
 
-*Canon of the Feast. Ode 7. Heirmos:*
+*Canon of the Feast. Ode 7. Irmos:*
 The Chaldean furnace, kindled with fire, was bedewed by the Spirit at the presence of God; the children sang: Blessed art Thou, O God of our fathers![^709]
 
 *Troparion:*
@@ -208,7 +208,7 @@ Let us glorify the Father, the Son, and the Spirit in the unity of the Godhead, 
 *Theotokion:*
 Thou alone didst give birth unto God most gloriously, O Virgin; thou didst renew nature by thy childbirth, O Mary; thou didst loose Eve from the ancestral curse, O pure Parent of God.[^715]
 
-*Another Canon. Ode 7. Heirmos:*
+*Another Canon. Ode 7. Irmos:*
 The Abrahamic children in Babylon of old trampled down the flame of the furnace, crying aloud in hymns: Blessed art Thou, O God of our fathers![^716]
 
 *Troparion:*
@@ -226,7 +226,7 @@ Supernaturally wast thou counted worthy, O Virgin, to give birth from thy womb u
 === LEAF p127 === (Fol. 63r)
 ...who builds up earthly men who sing in faith: Blessed art Thou, O God![^720]
 
-*Canon of the Feast. Ode 8. Heirmos:*
+*Canon of the Feast. Ode 8. Irmos:*
 He Who covers His chambers with waters, Who sets the sand as a bound to the sea and upholds all things: Thee the sun sings, Thee the moon glorifies, unto Thee all creation offers a hymn, as the Creator of all unto the ages.[^721]
 
 *Troparion:*
@@ -247,7 +247,7 @@ O Trinity beyond essence, Unity co-unoriginate: Thee the multitude of angels sin
 *Theotokion:*
 O most new hearing! God, the Son of a woman! O seedless childbirth! A mother without husband, and the One born is God! O fearful sight! O strange conception of a Virgin! O ineffable childbirth! Truly all things are beyond understanding and sight![^727]
 
-*Another Canon. Ode 8. Heirmos:*
+*Another Canon. Ode 8. Irmos:*
 O almighty Deliverer of all, having descended into the midst of the flame, Thou didst bedew them that were pious, and taughtest them to sing: Bless the Lord, all ye works, sing praise unto the Lord![^728]
 
 *Troparion:*
@@ -268,7 +268,7 @@ Ye obtained the Kingdom on high, reigning with Christ Jesus, variegated with the
 *Theotokion:*
 As the undefiled dwelling-place of God, Whom thou didst receive becoming incarnate, and known in two natures, O Maiden; unto Whom we sing: Bless the Lord, all ye works of the Lord![^733]
 
-*Canon of the Feast. Ode 9. Heirmos:*
+*Canon of the Feast. Ode 9. Irmos:*
 Alien unto mothers is virginity, and strange unto virgins is childbearing: in thee, O Birthgiver of God, both were accomplished. Therefore all the tribes of the earth unceasingly magnify thee.[^734]
 
 *Troparion:*
@@ -289,7 +289,7 @@ Alien is it unto the lawless to glorify the unoriginate Trinity, the Father, the
 *Theotokion:*
 Thou didst contain in thy womb, O Virgin Mother, One of the Trinity, Christ the King, Whom all creation sings, and before Whom the ranks on high tremble: Him implore, O all-blameless one, that our souls may be saved.[^740]
 
-*Another Canon. Ode 9. Heirmos:*
+*Another Canon. Ode 9. Irmos:*
 A corner-stone unhewn by hands was cut out from thee, O Virgin, the unquarried mountain, even Christ, Who joined together the sundered natures: therefore rejoicing, we magnify thee, O Birthgiver of God.[^741]
 
 === LEAF p129 === (Fol. 64r)

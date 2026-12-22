@@ -15,11 +15,11 @@ Thy good Spirit shall guide me in the land of uprightness (Ps. 142:10 LXX).[^231
 *"Having beheld the Resurrection of Christ" is not said, but straightway Psalm 50.*[^2315]  
 *Then, Glory:* Through the prayers of the Apostles... *Both now:* Through the prayers of the Theotokos... *Then the Verse:* Have mercy on me, O God...  
 *Sticheron, Tone 6:* O Heavenly King...[^2316]  
-*Two canons of the feast. The heirmoi of both canons are sung twice, and the troparia to 12.*  
-*One choir sings the first heirmos, and the other choir sings the other heirmos.*[^2317]  
+*Two canons of the feast. The irmoi of both canons are sung twice, and the troparia to 12.*  
+*One choir sings the first irmos, and the other choir sings the other irmos.*[^2317]  
 *The first canon, whose acrostic is:* "We celebrate Pentecost" (Πεντηκοστὴν ἑορτάζομεν).  
 *The composition of Kosmas the Monk.*[^2318]  
-*Tone 7. Ode 1. Heirmos:*  
+*Tone 7. Ode 1. Irmos:*  
 He Who broke battles with a lofty arm covered Pharaoh with chariots in the deep: let us sing unto Him, for He hath been glorified.[^2319]
 
 *Troparion:*  
@@ -41,7 +41,7 @@ That which was of old proclaimed by the Law and the Prophets is fulfilled: for t
 *The composition of Kyr John of Arklai.*[^2323]
 
 === LEAF p552 ===
-*Tone 4. Ode 1. Heirmos:*  
+*Tone 4. Ode 1. Irmos:*  
 Covered by the divine darkness, the slow-tongued one enunciated the God-written Law; for having shaken off the mire from the eye of the mind, he beholds Him Who Is, and is instructed in the knowledge of the Spirit, praising with divine songs.[^2324]
 
 *Troparion:*  
@@ -52,13 +52,13 @@ The most true Word, Who had passed beyond the boundary, gently makes perfect the
 
 *Katavasia:*  
 He Who broke battles... Covered by the divine darkness...[^2327]  
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Thou didst say unto the Disciples, O Christ: Tarry ye in Jerusalem until ye be endued with power from on high; and I will send another Comforter like unto Myself, My Spirit and the Father's, in Whom ye shall be established.[^2328]
 
 *Troparion:*  
 The power of the Divine Spirit, having come, divinely united into one harmony the tongues that of old had been divided when they evilly agreed together, instructing the faithful through the knowledge of the Trinity, in Whom we are established.[^2329]
 
-*Another Heirmos:*  
+*Another Irmos:*  
 The solitary prayer of the Prophetess Anna of old, bearing a contrite spirit unto the Mighty One and the God of knowledge, loosed the bonds of the barren womb, and the intolerable reproach of the mother blessed with children.[^2330]
 
 *Troparion:*  
@@ -72,7 +72,7 @@ The all-powerful, shining Light was proceeding from the Unbegotten Light, Whom t
 The lovers of the Savior were filled with joy, and they who formerly were afraid received boldness; for today the Holy Spirit came down from on high upon the house of the Disciples, and one spake one thing and another another unto the peoples; for the tongues, visibly divided as fire, rested upon them, and did not consume them, but rather bedewed them.[^2333]
 
 *Glory to the Father, and to the Son, and to the Holy Spirit, both now and for ever and unto ages of ages. Amen. The same.*  
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 Observing Thy coming in the latter days, O Christ, the Prophet cried aloud: I have heard of Thy power, O Lord, that Thou art come to save all Thine anointed ones.[^2334]
 
 *Troparion:*  
@@ -82,7 +82,7 @@ He Who spake in the Prophets, and was proclaimed beforehand by the Law unto the 
 Bearing the sign of the Godhead, the Spirit was divided in fire unto the Apostles, and appeared in strange tongues: for the Father's Divine Power that comes is sovereign.[^2336]
 
 === LEAF p553 ===
-*Another Heirmos:*  
+*Another Irmos:*  
 O King of kings, Who art One of the One, O Word Who didst proceed from the Uncaused Father, Thou hast truly sent unto the Apostles Thine equally powerful Spirit, as the Benefactor, unto those who sing: Glory to Thy dominion, O Lord.[^2337]
 
 *Troparion:*  
@@ -94,13 +94,13 @@ All bend the knee unto the Comforter, and unto the Son of the Father, and unto t
 *Troparion:*  
 May all who are ministers of the Thrice-Radiant Essence be filled with the Sovereign Godhead; for beyond nature Christ makes perfect as the Benefactor, and illuminates with fire unto salvation, granting all the grace of the Spirit.[^2340]
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 The Spirit of salvation, conceived through Thy fear in the womb of the Prophets, O Lord, and brought forth upon the earth, creates the hearts of the Apostles clean, and is renewed right within the faithful: for Thy commandments are light and peace.[^2341]
 
 *Troparion:*  
 This power which hath come today is the Good Spirit, the Spirit of God's wisdom, the Spirit Who proceeds from the Father, and through the Son is revealed unto us, the faithful, as the Giver, in whom He dwells by nature of holiness, in which He is beheld.[^2342]
 
-*Another Heirmos:*  
+*Another Irmos:*  
 Receive the fire-inspired dew of the Spirit, a liberating purification of sins, O radiant children of the Church; for now the Law hath gone forth from Zion, the fire-formed grace of the Spirit in tongues.[^2343]
 
 *Troparion:*  
@@ -109,13 +109,13 @@ Even as He was sovereignly well-pleased, the unmastered Spirit proceeds from the
 *Troparion:*  
 That He might heal the minds from sin, God the Word, the Supreme Origin, prepared the Apostles as a most pure house, in which the light of the Spirit, equally powerful and consubstantial, now makes His abode.[^2345]
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Sailing in the surge of worldly cares, overwhelmed with the ship by sins, and cast unto the soul-corrupting beast, like Jonah, O Christ, I cry unto Thee: Lead me up from the death-bearing deep.[^2346]
 
 *Troparion:*  
 From Thy Spirit upon all flesh, even as Thou didst say, Thou hast richly poured out, and all things are filled with the knowledge of Thee, O Lord: for from the Father the Son was incorruptly born, and the Undivided Spirit proceeded.[^2347]
 
-*Another Heirmos:*  
+*Another Irmos:*  
 A cleansing and salvation for us, O Master Christ, Thou didst shine forth from the Virgin, that like the Prophet Jonah from the belly of the sea beast, Thou mightest snatch the whole fallen Adam of all humanity from corruption.[^2348]
 
 *Troparion:*  
@@ -141,7 +141,7 @@ On this day, on the seventh Sunday after Pascha, we celebrate Holy Pentecost, an
 
 *Verse:* Through the prayers of the Apostles, O Christ, have mercy on us, amen.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 Cast into the fiery furnace, the venerable children changed the fire into dew by their exclamation, crying aloud thus: Blessed art Thou, O Lord, the God of our fathers.[^2359]
 
 *Troparion:*  
@@ -151,7 +151,7 @@ When the Apostles were proclaiming the marvelous things of God, the working of t
 In Orthodox manner we theologize the Undivided Nature: God the Unoriginate Father, the Word and the Spirit of the same dominion, crying: Blessed art Thou, O God of our fathers.[^2361]
 
 === LEAF p555 ===
-*Another Heirmos:*  
+*Another Irmos:*  
 The symphonious song of instruments sounded forth to honor the golden, lifeless idol; but the light-bearing grace of the Comforter inspires reverence to cry aloud: O Trinity, One, Equal in power, Unoriginate, blessed art Thou.[^2362]
 
 *Troparion:*  
@@ -163,7 +163,7 @@ The divine Joel, who beheld visions, thundered forth the divine teaching of the 
 *Troparion:*  
 The grace indeed divided the threefold beam, so that It might reveal three Hypostases, to be honored in the simplicity of dominion; but now, in the one Lord's day, blessed is the Son, the Father, and the Spirit.[^2365]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The bush that partook of the fire on Sinai without being consumed revealed God unto the slow-tongued and stammering Moses; and the zeal of God showed forth the three children in the fire to be unconquerable singers: All ye works of the Lord, praise the Lord, and supreme exalt Him unto all ages.[^2366]
 
 *Troparion:*  
@@ -172,7 +172,7 @@ When the violent, life-bearing blast of the All-Holy Spirit from on high was bor
 *Troparion:*  
 Ascending the mountain that is not to be touched, not fearing the terrible fire, come, let us stand upon Mount Zion, in the city of the Living God, now joining in choir with the spirit-bearing Disciples: All ye works of the Lord, praise the Lord, and supreme exalt Him unto all ages.[^2368]
 
-*Another Heirmos:*  
+*Another Irmos:*  
 The three-radiant image of the Godhead looses the bonds and bedews the flame; the children sing, and all created nature blesses the One Savior and Creator of all as the Benefactor.[^2369]
 
 *Troparion:*  
@@ -186,7 +186,7 @@ The spirit-filled mouths of the Prophets sang of Thy bodily coming, O King, and 
 
 *We do not sing the "More honorable than the Cherubim," but we sing the Refrain:*  
 Magnify, O my soul, the Holy Spirit, Who proceeds from the Father and the Son.[^2373]  
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Thou who without experience of corruption didst bring forth, and didst lend flesh unto the Word, the Fashioner of all, O Mother who knewest not man, O Virgin Theotokos, receptacle of the Uncontainable, dwelling-place of Thine Illimitable Maker: thee we magnify.[^2374]
 
 === LEAF p556 ===
@@ -198,7 +198,7 @@ A strange thing was heard of the Disciples contrary to the law of nature: for wh
 
 *Another Refrain:*  
 Magnify, O my soul, the One Godhead existing in three Persons.[^2377]  
-*Another Heirmos:*  
+*Another Irmos:*  
 Rejoice, O Queen, Virgin-motherly glory: for every facile and eloquent mouth cannot oratorically hymn thee worthily, and every mind is confounded in comprehending thy Childbearing: therefore with one accord we glorify thee.[^2378]
 
 *Troparion:*  
@@ -207,7 +207,7 @@ It was meet to sing of the Maiden naturally endued with life; for she alone conc
 *Troparion:*  
 Upon as many as the God-flowing grace hath breathed, shining, flashing, transformed by a strange, most majestic transformation, having recognized the equally powerful, indivisible wisdom, we glorify the Thrice-Radiant Essence.[^2380]
 
-*Then the Katavasia: both Heirmoi together.*[^2381]  
+*Then the Katavasia: both Irmoi together.*[^2381]  
 *Exapostilarion, Podoben: "Having adorned the heavens with stars" (Не́бо ѕвѣзда́ми):*[^2382]  
 All-Holy Spirit, Who proceedest from the Father, and through the Son art come unto the unlettered Disciples: save those who have acknowledged Thee as God, and have mercy upon all. *(Twice)*[^2383]
 
@@ -289,7 +289,7 @@ Their sound hath gone forth into all the earth, and their words unto the ends of
 *Alleluia, Tone 1:* By the Word of the Lord were the heavens established, and all the power of them by the Spirit of His mouth (Ps. 32:6 LXX).[^2402]  
 *Verse:* The Lord looked down from heaven; He beheld all the sons of men (Ps. 32:13 LXX).  
 *The Gospel according to John, Pericope 27 (John 7:37-52; 8:12):* On the last great day of the feast...[^2403]  
-*Instead of "It is truly meet," we sing until the Apodosis the Heirmos:* Rejoice, O Queen...[^2404]  
+*Instead of "It is truly meet," we sing until the Apodosis the Irmos:* Rejoice, O Queen...[^2404]  
 *Communion Verse:* Thy good Spirit shall guide me in the land of uprightness (Ps. 142:10 LXX): Alleluia, thrice.[^2405]  
 *And after the dismissal at the Liturgy, the 9th Hour is said according to custom.*[^2406]
 

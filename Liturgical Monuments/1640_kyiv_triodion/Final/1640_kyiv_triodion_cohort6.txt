@@ -23,13 +23,13 @@ O Thou Who for our sake didst endure the Cross and death, and didst slay Hades a
 *Glory... the same. Both now... Theotokion:*  
 Show forth thy swift protection, help, and mercy upon thy servants, and calm the waves of vain thoughts, O pure one; and raise up my fallen soul, O Birthgiver of God: for I know, yea, I know, O Virgin, that thou canst do whatsoever thou desirest!
 
-*And the reading.*[^158] *Ode 4. Heirmos:*
+*And the reading.*[^158] *Ode 4. Irmos:*
 
 === LEAF p52 ===
 
 *Meatfare Saturday.*
 
-*Ode 4. Heirmos:* O Word, the Prophet with godlike vision beheld the overshadowing mountain, the only Birthgiver of God, from whom Thou wast to become incarnate, and with trembling glorified Thy power (Hab. 3:3).[^159]
+*Ode 4. Irmos:* O Word, the Prophet with godlike vision beheld the overshadowing mountain, the only Birthgiver of God, from whom Thou wast to become incarnate, and with trembling glorified Thy power (Hab. 3:3).[^159]
 
 *Troparion:* Fathers and forefathers, grandfathers and great-grandfathers, from the first even unto the last, who have died in righteousness of law and in true faith: remember them all, O our Savior!
 
@@ -45,7 +45,7 @@ Marvellously the Godhead is one and three, entirely undivided according to each 
 *Both now... Theotokion:*  
 Direct us by thy prayers, steering us who are storm-tossed by the wave of sin into saving havens, O Mother of God, delivering us from all grievous tribulations!
 
-*Ode 5. Heirmos:* My spirit wakes early unto Thee, O God, for the commandments of Thy coming are light; therein enlighten our mind, O Master, and guide us into the path of life! (Isa. 26:9).[^160]
+*Ode 5. Irmos:* My spirit wakes early unto Thee, O God, for the commandments of Thy coming are light; therein enlighten our mind, O Master, and guide us into the path of life! (Isa. 26:9).[^160]
 
 *Troparion:* Making commemoration today of the departed who in piety died from the ages, O Lord, earnestly we cry unto Thee: give rest unto all with Thy Saints!
 
@@ -65,7 +65,7 @@ O co-enthroned, unoriginate Unity, oneness in division, having one nature conver
 *Both now... Theotokion:*  
 More honorable than the flame-formed Seraphim hast thou been revealed, O pure one, having borne Jesus the Savior, Who is inaccessible unto them, and Who by incarnation deified the earthly mixture of mortal men!
 
-*Ode 6. Heirmos:* Receive me, O Lover of mankind, who am held fast by my transgressions, and fall down before Thy compassions, even as the Prophet, O Lord, and save me! (Jonah 2:1–9).[^161]
+*Ode 6. Irmos:* Receive me, O Lover of mankind, who am held fast by my transgressions, and fall down before Thy compassions, even as the Prophet, O Lord, and save me! (Jonah 2:1–9).[^161]
 
 *Troparion:* Having dissolved the pangs of death, having risen, O Author of life and our God: give rest unto Thy servants who have reposed from the ages!
 
@@ -156,7 +156,7 @@ It is necessary to know this also: that baptized infants enjoy delight; but the 
 
 We celebrate the Third-day memorial, therefore—understand this both bodily and spiritually—because on the third day the appearance of the deceased man changes. The Ninth-day memorial, moreover, because at that time the whole form of the man dissolves, only the heart alone being preserved. The Fortieth-day memorial, furthermore, because at that time even the heart itself perishes. Seeing that birth also proceeds in the selfsame manner: for on the third day the heart is formed; on the ninth day it is knit into flesh; and on the fortieth day it is formed into the complete appearance.[^185] For these aforesaid reasons, therefore, we make commemoration for the souls: whom do Thou establish, O Master Christ, in the tabernacles—that is, the dwellings—of Thy righteous ones, and have mercy upon us, as Thou alone art immortal! Amen.
 
-*Ode 7. Heirmos:* In the beginning having founded the earth, and by Thy Word established the heavens, blessed art Thou unto the ages, O Lord God of our Fathers! (Ps. 101:26 [LXX Ps. 101:26 / MT Ps. 102:25]; Dan. 3:26, 52).[^186]
+*Ode 7. Irmos:* In the beginning having founded the earth, and by Thy Word established the heavens, blessed art Thou unto the ages, O Lord God of our Fathers! (Ps. 101:26 [LXX Ps. 101:26 / MT Ps. 102:25]; Dan. 3:26, 52).[^186]
 
 *Troparion:* Making commemoration of those who have departed in piety from the ages, we cry: Blessed art Thou unto the ages, O Lord God of our Fathers!
 
@@ -180,7 +180,7 @@ As the Godhead in three radiants, by the mingled unity of one light let the Fath
 *Both now... Theotokion:*  
 In virginity we sing a harmonious song unto thee, naming thee the Mountain of God, O Virgin, in whom the Word, having dwelt in flesh, deified us spiritually in Himself!
 
-*Ode 8. Heirmos:* Him Who was glorified on the holy mountain, and in the bush through fire revealed the mystery of the Ever-Virgin unto Moses: sing ye the Lord, and supremely exalt Him unto all ages! (Exod. 3:1–6; Dan. 3:56–88).[^187]
+*Ode 8. Irmos:* Him Who was glorified on the holy mountain, and in the bush through fire revealed the mystery of the Ever-Virgin unto Moses: sing ye the Lord, and supremely exalt Him unto all ages! (Exod. 3:1–6; Dan. 3:56–88).[^187]
 
 *Troparion:* O Thou Who of old didst crush the shadow of death, shining forth like the sun from the tomb: make all who have died in faith to be sons of Thy resurrection unto the ages, O Lord of glory!
 
@@ -197,5 +197,5 @@ In virginity we sing a harmonious song unto thee, naming thee the Mountain of Go
 A fountain sealed with the stream of life hast thou been revealed, O Virgin Birthgiver of God: for without man having borne the Lord, thou waterest the faithful with the water of immortality unto all ages! (Song of Sol. 4:12).[^189]
 
 *We praise, we bless, and we worship the Lord, singing and supremely exalting Him unto all ages.*  
-*Heirmos:* Him Who was glorified on the holy mountain...  
-*Ode 9. Heirmos:*
+*Irmos:* Him Who was glorified on the holy mountain...  
+*Ode 9. Irmos:*

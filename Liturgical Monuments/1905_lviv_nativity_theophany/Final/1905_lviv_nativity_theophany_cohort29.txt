@@ -1,14 +1,14 @@
 === LEAF p281 ===
 —drawing vessels of divine thirst, sweetly healing the disease of the world.[^965]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The voice of the Word, the lamp of the Light, the morning star of the Sun, the Forerunner, cries aloud in the wilderness unto all peoples: Repent, and purify yourselves beforehand; for behold, Christ is present, delivering the world from corruption.[^966]
 
 Born incorruptibly from God and the Father, Christ is incarnate without defilement from the Virgin; the Forerunner teaches that it is hard to loose the strap—the union of the Word with us—delivering the earthborn from deceit.[^967]
 
 With final fire Christ baptizes those who oppose and do not esteem Him as God; but by the Spirit He renews through water of grace those who acknowledge His Godhead, delivering [them] from transgressions.[^968]
 
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 With a most blessed voice the Father made known the Beloved, Whom He brought forth from the womb; yea, He says: This consubstantial Son, being radiant with light, has shone forth from the human race; [He is] My living Word, and by providence a man.[^969]
 
 From the belly of the deep monster, the prophet strangely tumbled within for three evenings; straightway he came forth, manifesting unto all in the last times the salvation of regeneration from the manslaying dragon.[^970]
@@ -24,7 +24,7 @@ Thou hast appeared today... (see p. 264)[^973]
 *Ikos:*
 Unto Galilee of the Gentiles, unto the country of Zebulun, and unto the land of Naphtali, as the prophet said: a great light, Christ, has shone forth unto those who were darkened; a radiant dawn has appeared, flashing forth from Bethlehem; yea rather, the Lord from Mary, the Sun of righteousness, shines rays upon the whole universe; therefore, all you who are naked from Adam, come, let us clothe ourselves in Him, that we may be warmed; for He covers the naked and enlightens those who are in darkness: Thou hast come and appeared, the unapproachable Light.[^974]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 When the godly youths were committed unto the fiery furnace, a rustling dewy wind preserved them unharmed, as did the descent of the angel of God; therefore, bedewed in the midst of the flame, they sang in thanksgiving: Blessed art Thou, O exceedingly praised Lord and God of our fathers.[^975]
 
 Even as in heaven, the angelic hosts stood in the Jordan with trembling and wonder, beholding so great a condescension of God: how He Who holds the firmament of the waters above stood clothed in flesh in the waters, the God of our fathers.[^976]
@@ -36,7 +36,7 @@ Of old the cloud and the sea prefigured the wonder of divine baptism, wherein th
 
 All we the faithful, in Whom we have received perfection, unceasingly blessing Him with the angels, let us glorify the Father, and the Son, and the Holy Spirit; for behold, the Trinity is consubstantial in hypostases, yet one God; unto Whom we sing: Blessed art Thou, O Lord God, unto ages.[^979]
 
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 He Who with a stream burned the heads of the dragons, and extinguished the high flame of the furnace holding the godly youths, has stilled the uncontrollable gloom born of sin, and washes away all things by the dew of the Spirit.[^980]
 
 Portraying Thee in image, Thou dost render terrible the Assyrian flame turned into dew; therefore, the water now, even as the flame, O Christ, burns the hidden harmful malice that clothes [the enemy], calling [us] back from the slippery path.[^981]
@@ -45,7 +45,7 @@ When the Jordan was divided of old, the people of Israel passed through on dry g
 
 We know of the all-destroying deluge of old, whereby Thou didst mercifully bring all things into corruption, O Thou Who workest most great and marvelous deeds; but now, O Christ, Thou hast drowned sin through Thy tender compassion and for human salvation![^983]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Babylonian furnace showed forth a most glorious mystery, pouring forth dew, because the Jordan was to receive with its streams—[^984]
 
 === LEAF p284 ===
@@ -57,7 +57,7 @@ When the Baptist heard the Master's words, he stretched forth his palm with trem
 
 A manifestation of the Trinity took place in the Jordan; for the supreme divine Nature Itself, the Father, proclaimed: This One Who is baptized is My beloved Son; and the Spirit came upon His peer; Whom the peoples bless and highly exalt unto all ages.[^988]
 
-*Second Canon. Heirmos:*
+*Second Canon. Irmos:*
 Creation is recognized as set free, and those previously darkened are [now] sons of light; the ruler of darkness alone groans; now let the inheritance of the Gentiles, formerly wretched, fervently bless the Cause.[^989]
 
 The three godlike youths, bedewed in the fire and illuminated with three all-radiant sanctities, clearly showed forth the transcendent Nature in human communion, mercifully burning up all destructive deceit by dew.[^990]
@@ -68,10 +68,10 @@ Let all earthly nature be whitened, now being led up unto heaven from the fall; 
 *At Ode 9 we do not sing "More honorable", but we sing the Refrains of Theophany:*
 Magnify, O my soul, the most pure Virgin Theotokos, more honorable than the heavenly hosts.[^992]
 
-*And the Heirmos:*
+*And the Irmos:*
 Every tongue is at a loss to praise [Thee] worthily, and even an intellect beyond this world is dazed in singing [praise] unto Thee, O Theotokos; yet, being good, accept our faith, for Thou knowest our divine love; for Thou art the protectress of Christians: Thee do we magnify.[^993]
 
-*Then the second choir sings the same refrain and the heirmos; the other six refrains are chanted to each troparion once:*
+*Then the second choir sings the same refrain and the irmos; the other six refrains are chanted to each troparion once:*
 Magnify, O my soul, Him Who seeks baptism from the Forerunner.[^994]
 Magnify, O my soul, Him Who has come to be baptized in the Jordan.[^995]
 
@@ -91,10 +91,10 @@ We the faithful are preserved by grace and by the seal; for as of old the Hebrew
 *Then the first choir sings the Refrain of the Second Canon:*
 Today the Master bows His neck beneath the hand of the Forerunner.[^1003]
 
-*Heirmos:*
+*Irmos:*
 O the marvels beyond comprehension of thy childbearing, all-pure Bride, blessed Mother! Having obtained all-perfect salvation through her, we worthily praise [Thee] as our Benefactor, bringing as a gift a song of thanksgiving.[^1004]
 
-*And the second choir likewise sings the refrain and the heirmos; and the other five refrains, each once:*
+*And the second choir likewise sings the refrain and the irmos; and the other five refrains, each once:*
 *Refrain:* Today John baptizes the Master in the streams of the Jordan.[^1005]
 *Refrain:* Today the Master buries human sin with the waters.[^1006]
 
@@ -108,10 +108,10 @@ We have come to know what was revealed unto Moses by the bush; come, let us beho
 
 Thou anointest human nature, perfecting it, O King without beginning, by communion of the Spirit, having washed it from gloom with pure streams; and having put to shame the exalted power, [Thou grantest us] now to dwell in unending life.[^1011]
 
-*Then both choirs, having come together, sing the first refrain of Theophany, and the heirmos:*
+*Then both choirs, having come together, sing the first refrain of Theophany, and the irmos:*
 Every tongue is at a loss...[^1012]
 
-*Then the refrain of the second canon, and the heirmos:*
+*Then the refrain of the second canon, and the irmos:*
 O the marvels beyond comprehension...[^1013]
 
 *Exapostilarion. Podoben: Thou hast visited us (Посѣти́лъ ны̀):*

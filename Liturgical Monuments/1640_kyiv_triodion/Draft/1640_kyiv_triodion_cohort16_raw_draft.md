@@ -1,6 +1,6 @@
 === LEAF p151 ===
 
-*Ode 3. Heirmos:* "There is none holy as the Lord, and none righteous as our God, Whom all creation hymns: there is none holy besides Thee, O Lord!" (1 Kings 2:2 [LXX 1 Reg. 2:2 / 1 Sam. 2:2]).
+*Ode 3. Irmos:* "There is none holy as the Lord, and none righteous as our God, Whom all creation hymns: there is none holy besides Thee, O Lord!" (1 Kings 2:2 [LXX 1 Reg. 2:2 / 1 Sam. 2:2]).
 
 *Troparion:* Entering into another paradise of the virtues of the marvelous Fathers, let us taste of their ever-living gift, of animate delight, faithfully praising them!
 
@@ -38,7 +38,7 @@
 
 *If it be a Temple of Christ, or of the Mother of God: Glory... Both now... Sessional Hymn of the Temple.*
 
-*Ode 4. Heirmos: "From the overshadowed mountain, O Word, the Prophet foresaw in divine contemplation the one Theotokos who was to give Thee flesh, and in trembling he glorified Thy power!" (Hab. 3:3).*
+*Ode 4. Irmos: "From the overshadowed mountain, O Word, the Prophet foresaw in divine contemplation the one Theotokos who was to give Thee flesh, and in trembling he glorified Thy power!" (Hab. 3:3).*
 
 *Troparion:* A luminary in the world was revealed the divine Hilarion; a spiritual mountain, great Justin;[^396]
 
@@ -70,7 +70,7 @@
 
 *Katavasia: "From the overshadowed mountain, O Word, the Prophet foresaw in divine contemplation the one Theotokos who was to give Thee flesh, and in trembling he glorified Thy power!" (Hab. 3:3).*
 
-*Ode 5. Heirmos: "From the darkness of passions, as from the deepest night, having delivered me, vouchsafe my spirit to awake early unto Thee, I pray, in the light of the day of Thy commandments, O Christ!"*
+*Ode 5. Irmos: "From the darkness of passions, as from the deepest night, having delivered me, vouchsafe my spirit to awake early unto Thee, I pray, in the light of the day of Thy commandments, O Christ!"*
 
 *Troparion:* Come, let us behold the ever-living flowers of Eden's paradise, the efforts of the Fathers cultivated by God, of which the Lord is the sole Husbandman!
 
@@ -94,7 +94,7 @@
 
 *Katavasia: "From the darkness of passions, as from the deepest night, having delivered me, vouchsafe my spirit to awake early unto Thee, I pray, in the light of the day of Thy commandments, O Christ!"*
 
-*Ode 6. Heirmos: "Receive me who am held fast by many sins, O Lover of mankind, falling down before Thy compassions, even as the Prophet Jonah, O Lord, and save me!" (Jonah 2:2).*
+*Ode 6. Irmos: "Receive me who am held fast by many sins, O Lover of mankind, falling down before Thy compassions, even as the Prophet Jonah, O Lord, and save me!" (Jonah 2:2).*
 
 *Troparion:* Marvelous and all-honorable are our Fathers, whose are the divine dispensations, whose are the wonders, whose are the healings! For who more than these hath shown the power of signs?[^408]
 
@@ -144,7 +144,7 @@ Concerning Cheesefare Week, some relate that the Emperor Heraclius instituted it
 
 ...and suffering harm from the sudden transition, find it burdensome and hard; likewise that we might not harm the constitution of our bodies, but gently and little by little depart from fat and luxurious foods; and refraining like unbridled horses, through meager and simple food or fodder, might receive and place upon ourselves the bridle of the fast. For even as on the side of the soul they achieved this through these parables, so likewise on the side of the body have they regulated it, cutting off little by little whatsoever hinders fasting. By the prayers of all Thy venerable ones, O Christ our God, have mercy on us, now and ever, and unto ages of ages. Amen.
 
-*Ode 7. Heirmos: "Thou Who didst bedew the children in the furnace, and didst preserve the Virgin who bore Thee after childbirth: blessed art Thou, O Lord God of our Fathers!" (Dan. 3:26, 52).*
+*Ode 7. Irmos: "Thou Who didst bedew the children in the furnace, and didst preserve the Virgin who bore Thee after childbirth: blessed art Thou, O Lord God of our Fathers!" (Dan. 3:26, 52).*
 
 *Troparion:* Come, let us offer songs as is due unto the women who lived venerably and equally unto the Angels, by whose prayers let us cry aloud: O God, save us all![^418]
 
@@ -170,7 +170,7 @@ Concerning Cheesefare Week, some relate that the Emperor Heraclius instituted it
 
 *Katavasia: "Thou Who didst bedew the children in the furnace, and didst preserve the Virgin who bore Thee after childbirth: blessed art Thou, O Lord God of our Fathers!" (Dan. 3:26, 52).*
 
-*Ode 8. Heirmos: "Him Who was glorified upon the holy mountain, and through fire in the bush made known unto Moses the mystery of the Ever-Virgin: hymn ye the Lord and supremely exalt Him unto all ages!" (Exod. 3:2).*
+*Ode 8. Irmos: "Him Who was glorified upon the holy mountain, and through fire in the bush made known unto Moses the mystery of the Ever-Virgin: hymn ye the Lord and supremely exalt Him unto all ages!" (Exod. 3:2).*
 
 *Troparion:* The shepherd and wise teachers, the hierarchs of Christ's Church, together with the venerable ones let us all chant, hymning and supremely exalting the Lord unto all ages![^425]
 
@@ -200,7 +200,7 @@ Concerning Cheesefare Week, some relate that the Emperor Heraclius instituted it
 
 *And the more honorable stichology [Magnificat, Luke 1:46–55].*
 
-*Ode 9. Heirmos: "Of Him Who was manifested in the bush and on the mountain, and Who in these latter times was incarnate of the Virgin for our salvation, let us magnify Him, the Lover of mankind!"*
+*Ode 9. Irmos: "Of Him Who was manifested in the bush and on the mountain, and Who in these latter times was incarnate of the Virgin for our salvation, let us magnify Him, the Lover of mankind!"*
 
 *Troparion:* Who shall tell of the boldness of Ambrose? Or how shall one utter the wisdom of Hierotheus? And the steadfastness according to faith of the God-bearing Alexanders?[^431]
 

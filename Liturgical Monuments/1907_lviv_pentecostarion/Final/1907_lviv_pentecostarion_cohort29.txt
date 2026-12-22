@@ -31,7 +31,7 @@ When Gabriel said unto thee: "Rejoice!", O Virgin, with that voice the Master of
 Unto the disciples hidden through fear of the Jews, and gathered in Zion, Thou didst enter unto them, O Good One, and didst stand in their midst though the doors were shut, causing them to rejoice; and Thou didst show them Thy hands and the wounds of Thy most pure Side, saying unto the disbelieving disciple: Bring hither thy hand and examine, for it is I Myself, Who suffered for thy sake!
 
 *And the reading. Then: "Having seen the Resurrection of Christ..." Psalm 50.*
-*Canon of the feast, with the heirmos, to 6; and of the Saint whose Temple it is, to 4; and of the Menaion, to 4.*
+*Canon of the feast, with the irmos, to 6; and of the Saint whose Temple it is, to 4; and of the Menaion, to 4.*
 *After Ode 3, Kontakion and Sessional Hymn of the Menaion. Glory... Both now and for ever and unto ages of ages. Amen. Of the feast.*
 *After Ode 6, Kontakion of the feast, and the Ikos.*
 *After Ode 9, Exapostilarion of the feast.*
@@ -72,7 +72,7 @@ While the disciples were doubting, on the eighth day the Savior stood in their m
 
 *On Saturday of Thomas Week, a Four-Ode Canon [Tetraodion],*[^494]
 *Whose acrostic is: Πρῶτον μέλπω μέλος, that is: "I chant the first song":*[^495]
-*Tone 1. Ode 6. Heirmos:*
+*Tone 1. Ode 6. Irmos:*
 
 The uttermost abyss hath surrounded us, there is none to deliver, we are counted as sheep for the slaughter; save Thy people, O our God: for Thou art the strength and restoration of the weak!
 
@@ -89,7 +89,7 @@ When the divinely wise women came early in the morning unto Thy tomb, O Christ, 
 Leaving thy womb unharmed, O Pure One, He was born as He was well pleased, and without breaking the seals of the tomb He arose as He willed: for He does all things good, as the Giver of life and Almighty!
 
 === LEAF p284 ===
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 We the faithful perceive thee, O Mother of God, as a spiritual furnace: for as the Supremely Exalted One saved the three children, so He wholly renewed the world in thy womb, the praised and supremely glorified God of our fathers!
 
@@ -105,7 +105,7 @@ Why seek ye the Living among the dead? said the appeared Angel unto the weeping 
 *Both now and for ever and unto ages of ages. Amen. Theotokion (Е):*
 Thou alone among women art full of grace, for at the voice of the Archangel thou didst joyfully bear the Giver of joy; therefore we honor thee, and cry unto thy Son: Blessed art Thou, O God of our fathers, the supremely praised!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 In the furnace the children of Israel, as in a crucible, shone forth with the beauty of piety purer than gold, saying: Bless the Lord, all ye works of the Lord; hymn the Lord, and supremely exalt Him unto all ages!
 
@@ -121,7 +121,7 @@ As Thou art the spiritual Myrrh, early in the morning the choir of women came to
 *Both now and for ever and unto ages of ages. Amen. Theotokion (М):*
 Unchangeably didst thou bear the Son of the Divine essence, O blessed Mary, though for our sake He appeared in flesh, as He was well pleased, unto Whom we cry aloud: Bless the Lord, all ye works of the Lord; hymn the Lord, and supremely exalt Him unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 The burning bush unconsumed showed forth an image of thy pure Childbearing; and now we pray thee to quench the furnace of afflictions that rages against us, that we may unceasingly magnify thee, O Mother of God!
 

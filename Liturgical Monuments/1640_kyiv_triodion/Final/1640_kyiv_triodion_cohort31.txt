@@ -6,7 +6,7 @@
 *If the Finding of the Honorable Head of John the Forerunner concur on the First Saturday of the Fast. Mark's Chapter 23.*[^796]  
 *On Friday evening: Customary Kathisma. At "Lord, I have cried," we sing 2 Idiomela of the day, and 1 Martyrikon; and of the Forerunner, 3 Prosomoia; and of Theodore, 4. Glory... unto Theodore; Both now... Theotokion in the 1st Tone. Entrance, Prokeimenon, and the Readings of the day and of the Forerunner. And the rest of the Presanctified Liturgy. 13 great prostrations:*[^797] *and after "Let my prayer arise," 3; and at "Blessed be the name of the Lord," 3.*  
 *After the dismissal of the Liturgy, we sing the Canon unto the holy Theodore over the Kolyvo.*  
-*At Compline we sing the Canon for the departed in the Tone of the week, and in the Menaion the canon of the day. Troparia as customary, and the Kontakion of the Forerunner. At Matins, at "God is the Lord": Troparion of the Forerunner, twice; Glory... unto Theodore; Both now... Theotokion in the 1st Tone. After the Kathismata, Sessional Hymns of the Forerunner, and the reading of the Forerunner. Polyeleos, and the Gradual Hymns (Antiphons of the Steps), and the Prokeimenon: "Let every breath"; Gospel of the Forerunner. After Psalm 50: Sticheron of the Forerunner. We sing "O Lord, have mercy" [to Psalm 50], not recite it. Canon of the Saint whose Temple it is, with the Heirmos, on 4; and of the Forerunner, on 4; and of Theodore, on 6. Katavasia: "I shall open my mouth." After Ode 3: Kontakion and Sessional Hymn of the Forerunner; Glory... Sessional Hymn of Theodore; Both now... Theotokion. After Ode 6: Kontakion of Theodore. After Ode 9: Exapostilarion of Theodore, and of the Forerunner. At the Praises: of the Forerunner, 3 Prosomoia; and of Theodore, 3 Prosomoia. Then the verse: "The righteous man shall be glad in the Lord" (Ps. 63:11 [LXX 63:11 / MT 64:10]).*[^798] *And we sing the Sticheron of the Forerunner, Idiomelon, Tone 6: "All-honored head..."; Glory... unto Theodore, Tone 6: "A double crown of consecration..."; Both now... "O Theotokos, thou art the vine..." Great Doxology. Troparion of the Forerunner; Glory... unto Theodore; Both now... Theotokion; and the Dismissal. And the customary procession to the Narthex, and Psalm 30 (Ps. 30 [LXX 30 / MT 31]).*[^799] *At the Hours: Troparion of the Forerunner; Glory... of Theodore; Both now... Theotokion of the Hour, changing the Kontakia alternately.*  
+*At Compline we sing the Canon for the departed in the Tone of the week, and in the Menaion the canon of the day. Troparia as customary, and the Kontakion of the Forerunner. At Matins, at "God is the Lord": Troparion of the Forerunner, twice; Glory... unto Theodore; Both now... Theotokion in the 1st Tone. After the Kathismata, Sessional Hymns of the Forerunner, and the reading of the Forerunner. Polyeleos, and the Gradual Hymns (Antiphons of the Steps), and the Prokeimenon: "Let every breath"; Gospel of the Forerunner. After Psalm 50: Sticheron of the Forerunner. We sing "O Lord, have mercy" [to Psalm 50], not recite it. Canon of the Saint whose Temple it is, with the Irmos, on 4; and of the Forerunner, on 4; and of Theodore, on 6. Katavasia: "I shall open my mouth." After Ode 3: Kontakion and Sessional Hymn of the Forerunner; Glory... Sessional Hymn of Theodore; Both now... Theotokion. After Ode 6: Kontakion of Theodore. After Ode 9: Exapostilarion of Theodore, and of the Forerunner. At the Praises: of the Forerunner, 3 Prosomoia; and of Theodore, 3 Prosomoia. Then the verse: "The righteous man shall be glad in the Lord" (Ps. 63:11 [LXX 63:11 / MT 64:10]).*[^798] *And we sing the Sticheron of the Forerunner, Idiomelon, Tone 6: "All-honored head..."; Glory... unto Theodore, Tone 6: "A double crown of consecration..."; Both now... "O Theotokos, thou art the vine..." Great Doxology. Troparion of the Forerunner; Glory... unto Theodore; Both now... Theotokion; and the Dismissal. And the customary procession to the Narthex, and Psalm 30 (Ps. 30 [LXX 30 / MT 31]).*[^799] *At the Hours: Troparion of the Forerunner; Glory... of Theodore; Both now... Theotokion of the Hour, changing the Kontakia alternately.*  
 *At the Liturgy: Beatitudes of the Forerunner, Ode 3, on 4; and of Theodore, Ode 6, on 4. After the Entrance: Troparion of the Forerunner, and of Theodore, and his Kontakion; Glory... of the Forerunner; Both now... Kontakion / Theotokion: "O Protectress of Christians."*
 
 === LEAF p302 ===
@@ -39,7 +39,7 @@
 *Tyro the renowned, the first glory of Saturdays.*[^805]  
 *In the first Troparia of the Canon, there is another Acrostic.*  
 *The Canon: The composition of John, Metropolitan of Euchaita.*[^806]  
-*Ode 1, Tone 4. Heirmos: "I shall open my mouth":*  
+*Ode 1, Tone 4. Irmos: "I shall open my mouth":*  
 *Theotokion:* Higher than all, He Who ineffably was born of thee made thee superior to all His chosen ones; therefore today, chanting of His crowned one, O all-hymned one, we begin with thee!  
 
 *Troparion:* Great among the martyrs, the radiant and renowned soldier, glorious in wonders from the ends of the earth unto its ends, the marvelous Theodore shall I hymn in songs!  
@@ -51,7 +51,7 @@
 === LEAF p304 ===
 *Troparion:* Goodly it is, though not yet fully ripe, to celebrate according to the law; for the Sovereign Lady who hath adorned all things hath appeared now also unto thy memory, communicating and sheltering it with her protection!  
 
-*Another Canon. By the same Metropolitan of Euchaita. Ode 1, Tone 6. Heirmos: "Having walked as on dry land":*[^807]  
+*Another Canon. By the same Metropolitan of Euchaita. Ode 1, Tone 6. Irmos: "Having walked as on dry land":*[^807]  
 *Troparion:* O God Who art truly marvelous in Thy saints, magnify Thy mercies in me, O Christ, granting me speech, that I may praise the marvelous deeds of Thy Martyr!  
 
 *Troparion:* Steadfastness in passions and endurance in labors didst thou display, O passion-bearer of Christ; and in turn, reveal thy speedy help unto us, O Theodore!  
@@ -64,7 +64,7 @@
 
 *Katavasia: "I shall open my mouth, and it shall be filled with the Spirit, and I shall utter speech unto the Queen Mother, and I shall appear radiant in celebration, and rejoice as I sing of her wonders."*  
 
-*Ode 3. Heirmos: "Establish Thy singers":*  
+*Ode 3. Irmos: "Establish Thy singers":*  
 *Theotokion:* Desiring to behold the day of Thy Son, O Sovereign Lady, the people named after Christ now celebrate beforehand in His likeness, bearing the example of thee and of thy glorious Passion-bearer!  
 
 *Troparion:* A fitting and proper gift unto thee, as from thy own, O Passion-bearer; for those whom thou thyself didst settle as partakers of all thy grace, with joy do we offer gifts of praises unto thee!  
@@ -81,7 +81,7 @@
 *Both now...*  
 *Theotokion:* All the earth was filled, O Virgin, with the knowledge of the Lord Who appeared unto the world from thee; but great is the grace of the divine martyrs, who confirmed the truth in their very selves!  
 
-*Another Heirmos: "There is none holy as Thou":*  
+*Another Irmos: "There is none holy as Thou":*  
 *Troparion:* He who formerly whispered deceitfully into the ears of Eve, and through her deceived Adam by guile, the same also now poured out the poison of malice unto deceit!  
 
 *Troparion:* He had a deceiver for this, who harbored fury against those who live uprightly; he sought a fitting time wherein to work abomination, the most lawless one strived!  
@@ -107,7 +107,7 @@
 
 *And the Martyrdom of Saint Theodore is read: concerning the miracles, the discourse of Nectarius, Archbishop of Constantinople, the beginning of which is: "Because of the great multitude of Thy goodness."*[^811]  
 
-*Ode 4. Heirmos: "He Who sits in glory":*  
+*Ode 4. Irmos: "He Who sits in glory":*  
 *Theotokion:* O new and most glorious mingling and compounding! Born as God-man, He united childhood with birthgiving; and honoring His champion, He mingled joy with the days of mourning!  
 
 *Troparion:* Behold how the soldier of Christ loved Christ! For he destroyed His enemies with zeal and fire, and fervently offered himself as a perfect, good sacrifice and an acceptable slaughter unto Him!  
@@ -122,7 +122,7 @@
 *Both now...*  
 *Theotokion:* Those who died together with the Master, being servants of life, and who rose together with Him, live with Him now unto the ages, and together they glorify the Mother of the Son, blessing the Father, and the Son, and the Holy Spirit!  
 
-*Another Heirmos: "Christ is my power":*  
+*Another Irmos: "Christ is my power":*  
 *Troparion:* The most impious one takes counsel, and considers how he might set up this terrible thing: for the wretched one intended to defile the people of Christ by means of abominable foods!  
 
 *Troparion:* He brought the lawless counsel into deed: for he commanded that the food of pure meals be forbidden, and that they substitute those things which he had defiled with blood!  
@@ -135,7 +135,7 @@
 
 *Katavasia: "He Who sits in glory upon the throne of the Godhead, Jesus the most divine, came on a light cloud from the most pure Virgin, and saved those who cry aloud: Glory to Thy power, O Christ!"*  
 
-*Ode 5. Heirmos: "All things were amazed":*  
+*Ode 5. Irmos: "All things were amazed":*  
 *Theotokion:* The gates of grace are opened today, and rest itself now foreshadows the Resurrection, so radiantly honoring the radiant Sovereign Lady and the glorious Martyr!
 
 === LEAF p308 ===
@@ -146,7 +146,7 @@
 *Both now...*  
 *Theotokion:* A strange wonder was wrought of old, O Maiden of God, and through the testimonies of martyrdom it received unquestioning faith; and that which is believed ever remains marveled at and faithfully worshiped!  
 
-*Another Heirmos: "With Thy divine light":*  
+*Another Irmos: "With Thy divine light":*  
 *Troparion:* The Archbishop of that time was in dismay,[^814] when he learned of the counsel of the impious one; with all-night hymns he entreated God not to despise the people of His inheritance utterly!  
 
 *Troparion:* But the speedy helper in truth, Who calls in truth and warmth, by no means despised the supplications, but wrought for them a most speedy release from the scheme!  
@@ -159,7 +159,7 @@
 *Katavasia: "All things were amazed at thy divine glory: for thou, O unwedded Virgin, didst hold in thy womb the God Who is over all, and didst bear the timeless Son, granting salvation unto all who hymn thee."*
 
 === LEAF p309 ===
-*Ode 6. Heirmos: "This divine and all-honored [feast]":*  
+*Ode 6. Irmos: "This divine and all-honored [feast]":*  
 *Troparion:* The friends and sons of Thy bridechamber cannot fast, O Savior;[^815] for they feast Thee, the Bridegroom, Who hast come with Thy Mother and with Thy friend, and they minister unto Thee!  
 
 *Troparion:* He who was evil of name apostatized from God Who saves, he apostatized also from understanding, and by craftiness rose up against the faith; but against this he found one great of name!  
@@ -169,7 +169,7 @@
 *Both now...*  
 *Theotokion:* Having been delivered today, O Sovereign Lady, from soul-corrupting ruin by the wonders of thy Passion-bearer, according to thy divine providence, we ascribe thanksgiving unto you both!  
 
-*Another Heirmos: "Beholding the sea of life":*  
+*Another Irmos: "Beholding the sea of life":*  
 *Troparion:* Dismayed at the strange vision of thee, the Archbishop replied: Who art thou, my lord? Tell me; instruct and teach me, how we may find speedy help!  
 
 *Troparion:* Theodore said: I am manifestly the Passion-bearer; and hear: having boiled wheat, distribute it to the people, and thus shall they be saved from the defiled food of the deceiver!  

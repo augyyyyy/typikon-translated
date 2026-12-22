@@ -6,7 +6,7 @@ With all thy soul, O father, thou didst love God, and didst turn away from appla
 *Theotokion:*
 Knowing thee with certainty to be the Virgin and Mother of God beyond expression, we sing unto thee in all piety, chanting with faith: Bless and highly exalt the Lord unto the ages!
 
-*Ode 9. Heirmos:*[^1144]
+*Ode 9. Irmos:*[^1144]
 A cornerstone was cut out from thee, an uncut mountain, O Virgin, even Christ, Who hath joined together the separated natures; therefore rejoicing, we magnify thee, O Theotokos!
 
 *Troparia:*
@@ -19,7 +19,7 @@ Ye dwell in the heavenly mansions with joy, gazing together upon the unsearchabl
 *Theotokion:*
 O birthgiver of God, pray unto God Whom thou didst bear for us who honor thee, who art wider than the heavens, and holier than the Cherubim, and more honorable together than all creation!
 
-*Another [Canon of the Venerable]. Ode 9. Heirmos:*[^1145]
+*Another [Canon of the Venerable]. Ode 9. Irmos:*[^1145]
 Let us, the people, gloriously honor the pure Theotokos, who received the fire of the Godhead in her womb without being consumed, and let us magnify her with hymns!
 
 *Troparia:*
@@ -150,7 +150,7 @@ Numbered with the ranks on high, O glorious one, having left the world...
 === LEAF p298 === (Fol. 148)
 ...and having desired Christ, O all-honorable Paraskeve, entreat peace and great mercy for us!
 
-*Canon of the Theotokos with the Heirmos to 6: Tone 8, Podoben: "Having Traversed the Water" (Во́дꙋ проше́дъ); and of the Saint, two Canons to 8. Tone 4. Ode 1. Heirmos:*[^1164]
+*Canon of the Theotokos with the Irmos to 6: Tone 8, Podoben: "Having Traversed the Water" (Во́дꙋ проше́дъ); and of the Saint, two Canons to 8. Tone 4. Ode 1. Irmos:*[^1164]
 I shall open my mouth, and it shall be filled with the Spirit, and I shall pour forth a word unto the Queen and Mother, and I shall appear radiant keeping festival, and rejoicing I shall sing her wonders!
 
 *Troparia:*
@@ -163,7 +163,7 @@ Having loved Christ the immortal Bridegroom, so that by faith thou wast shown fo
 *Theotokion:*
 O all-immaculate Virgin who didst bear Christ, and didst carry Him in thy womb, truly named: dissolve the darkness of my soul, and enlighten me, that I may sing unto thee!
 
-*Another Canon, Tone 8. Ode 1. Heirmos:*[^1165]
+*Another Canon, Tone 8. Ode 1. Irmos:*[^1165]
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone has been gloriously glorified!
 
 *Troparia:*
@@ -177,7 +177,7 @@ The Master desired thy beauty, O martyr, and led thee into the heavenly bridal c
 The race of Adam, having found paradise through thee beyond understanding, O Theotokos, worthily praises thee![^1166]
 
 *Katavasia: "I Shall Open My Mouth".*
-*Ode 3. Heirmos:*[^1167]
+*Ode 3. Irmos:*[^1167]
 The bow of the mighty is weakened, and the weak have girded themselves with strength; therefore my heart is established in the Lord!
 
 *Troparia:*
@@ -194,7 +194,7 @@ By the sprinkling of thy blood thou didst quench the fire of godlessness, O much
 *Theotokion:*
 The voices of Isaiah are piously fulfilled, for a virgin hath borne in the flesh Christ the Giver of life, the Savior of our souls!
 
-*Another Heirmos [Tone 8]:*[^1168]
+*Another Irmos [Tone 8]:*[^1168]
 Thou art the confirmation of those who flee unto Thee, O Lord; Thou art the light of those in darkness, and my spirit sings of Thee!
 
 *Troparia:*
@@ -223,7 +223,7 @@ O pure one, by thy divine childbirth thou hast renewed the mortal nature of eart
 === LEAF p300 === (Fol. 149)
 When Thy most pure Mother beheld Thee lifted up upon the Cross, O Word of God, weeping maternally she spoke: What is this new and strange wonder, O my Son? How dost Thou, the Life of all, taste death, wishing to give life unto the dead, as Thou art compassionate?
 
-*Ode 4. Heirmos:*[^1172]
+*Ode 4. Irmos:*[^1172]
 Sitting in glory upon the throne of the Godhead, Jesus, the transcendent God, came upon a light cloud, and with an incorruptible hand saved those who cry aloud: Glory to Thy power, O Christ!
 
 *Troparia:*
@@ -236,7 +236,7 @@ Having cast away all the light of the world, thou didst cleave unto God alone, O
 *Theotokion:*
 The Lord came down as dew upon a fleece into thy womb, even as the prophet spoke of old, O all-immaculate one, Whom thou didst bear in two natures; unto Whom we cry aloud: Glory to Thy power, O Lord![^1173]
 
-*Another Heirmos [Tone 8]:*[^1174]
+*Another Irmos [Tone 8]:*[^1174]
 I have heard, O Lord, the mystery of Thy dispensation, I understood Thy works, and I glorified Thy Godhead!
 
 *Troparia:*
@@ -249,7 +249,7 @@ Standing firmly at the judgment seat, the martyr cried aloud: With Christ my Bri
 *Theotokion:*
 Grant cleansing of our transgressions, for Thou art sinless, and give peace unto Thy people, as Thou art good, through the prayers of her who gave Thee birth!
 
-*Ode 5. Heirmos:*[^1175]
+*Ode 5. Irmos:*[^1175]
 Thou, my Lord, hast come as a light into the world, a holy light, turning from dark ignorance those who praise Thee with faith!
 
 *Troparia:*

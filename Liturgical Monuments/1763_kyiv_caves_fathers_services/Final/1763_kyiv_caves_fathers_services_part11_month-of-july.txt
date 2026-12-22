@@ -68,8 +68,8 @@ Fair among women, and only immaculate one, who by purity didst surpass the angel
 *Sticheron after the Gospel, Tone 6: What praise shall we bring unto thee:*
 *(see at the Aposticha, Glory).*
 
-*Canon of the Mother of God, with the Heirmos to 6, and of the Venerable One to 8.*
-*Canon to the Saint, Tone 8. Ode 1. Heirmos:*[^264]
+*Canon of the Mother of God, with the Irmos to 6, and of the Venerable One to 8.*
+*Canon to the Saint, Tone 8. Ode 1. Irmos:*[^264]
 Having traversed the water as dry land, and escaped the malice of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!
 
 *Troparia:*
@@ -87,7 +87,7 @@ Having departed far from the passionate world, O blessed one, thou didst run lik
 *Both now: Theotokion:*
 Being overwhelmed with the ship of soul in the sea of passions, I cry unto thee, O pure one: Help me by thy mercy, and deliver me from sinking; for thou art the ship for them that desire to be saved, and the calm haven of worldly voyagings.
 
-*Ode 3. Heirmos:*[^265]
+*Ode 3. Irmos:*[^265]
 Thou art the confirmation of them that run unto Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee.
 
 *Troparia:*
@@ -111,7 +111,7 @@ Emulating the beatitude of them that have not defiled themselves with women, tha
 *Glory, both now: Theotokion:*
 Not having emulated the beatitude of virgins, wretch that I am, having defiled the robe of my baptism with fornicating corruptions, I have departed far from Thy grace, O immaculate Lamb: O Son of God, for the sake of the sufferings of Thy saints and of the all-pure Mother of God, grant me correction and have mercy on me.
 
-*Ode 4. Heirmos:*[^268]
+*Ode 4. Irmos:*[^268]
 Thou hast set toward us a steadfast love, O Lord: for Thou didst give Thine Only-begotten Son unto death for our sake; therefore giving thanks we cry unto Thee: Glory to Thy power, O Lord!
 
 *Troparia:*
@@ -127,7 +127,7 @@ Desiring to subdue thy fierce and untamed body as a wild beast, thou didst bind 
 *Both now: Theotokion:*
 Unable to quiet the passions of much intemperance that rise up against me, unto thee do I flee, O Lady: do thou, O all-pure one, subdue their impurity, and save me from their assault.
 
-*Ode 5. Heirmos:*[^271]
+*Ode 5. Irmos:*[^271]
 Thou didst appear invisible upon the earth, and didst willingly dwell with men, O Incomprehensible One; and rising early unto Thee, we sing of Thee, O Lover of mankind.
 
 *Troparia:*
@@ -145,7 +145,7 @@ Satan prepared to strike thee with the venom of asps in weakness, O blessed one;
 *Both now: Theotokion:*
 The ashen venom of passionate assaults, wherewith the enemy wounds my heart: heal with the medicine of thy mercy, O all-immaculate Virgin, that being saved from them, I may desire to bring forth fruit of repentance.
 
-*Ode 6. Heirmos:*[^274]
+*Ode 6. Irmos:*[^274]
 The lowest abyss of sins has surrounded me, and my spirit fails; but stretch forth Thy high arm, O Master, and save me as Thou didst Peter, O Guide!
 
 *Troparia:*
@@ -169,7 +169,7 @@ Being an unconquerable pillar of chastity in battles of contention, as a vigilan
 *Ikos:*[^277]
 Having loved the divine commandments of Christ, O venerable one, and hated the pleasures of this world, thou didst come eagerly unto Him, and wast a radiant beacon, enlightening the ends of the earth with spiritual radiance; therefore falling down I pray thee: Enlighten my spiritual eyes to sing of thy ascetic struggles, thy fasting, vigilance, tears, sicknesses, and the exhaustion of thy body, for the sake of the blessed future life, which thou now enjoyest: pray unceasingly for us all.
 
-*Ode 7. Heirmos:*[^278]
+*Ode 7. Irmos:*[^278]
 Even as of old Thou didst bedew the three pious youths in the Chaldean flame with the bright fire of the Godhead: illuminate us also who cry: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -185,7 +185,7 @@ As a most wise Master, Thy Son, O Virgin, permits me who am slothful to be const
 
 *To John the Much-Suffering*
 
-*Ode 8. Heirmos:*[^279]
+*Ode 8. Irmos:*[^279]
 United with the unbearable fire, the youths standing for piety, unharmed by the flame, sang a divine song: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -201,7 +201,7 @@ The Master Who grants noetic gladness unto the dispassionate granted it unto the
 *Both now: Theotokion:*
 O Virgin who without passions didst conceive, and without fleshly lust didst bear the Word of God: destroy the assaults that begin in the darkness of the evil one, that having escaped foulness, I may be vouchsafed to sing of the Lord unto ages.
 
-*Ode 9. Heirmos:*[^282]
+*Ode 9. Irmos:*[^282]
 A new wonder and divinely-befitting: for through the shut door of the virgin the Lord plainly passes, naked in His entrance, and God was shown forth flesh-bearing in His departure, and the door remains shut: her ineffably do we magnify as the Mother of God.
 
 *Troparia:*
@@ -316,7 +316,7 @@ O All-Holy Sovereign Lady, more honorable than all creation: turn not away thy f
 *After Psalm 50, Sticheron, Tone 6: Come, ye assemblies of feast-lovers:*
 *(see above in the service at "Lord, I have cried").*
 
-*Canon to the Venerable One, Tone 2. Ode 1. Heirmos:*[^310]
+*Canon to the Venerable One, Tone 2. Ode 1. Irmos:*[^310]
 Come, ye people, let us sing a song unto Christ God, Who divided the sea, and guided the people whom He led forth from the bondage of Egypt, for He is glorified!
 
 *Troparia:*
@@ -334,7 +334,7 @@ For a certain time thou didst hide thyself for fear, O venerable one, showing fo
 *Both now: Theotokion:*
 O Sovereign Queen who canst do all things from God: stand up speedily for them that offer supplication unto thee, and behold how many soul-destroyers have risen up against us; whom do thou utterly destroy by the cast of thy power, that we may unceasingly cry unto thee: For great and terrible unto our enemies is thy name, gloriously glorified!
 
-*Ode 3. Heirmos:*[^314]
+*Ode 3. Irmos:*[^314]
 Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies, for my spirit rejoices when I sing: There is none holy as our God, and none righteous besides Thee, O Lord!
 
 *Troparia:*
@@ -360,7 +360,7 @@ The adulteress, being scorched with the fire of thy beauty, hastened unto a dece
 *Glory, both now: Theotokion:*
 O thou that didst receive the Divine Fire unscorched into thy most pure womb: upon me who am burned by the fire of passions, sprinkle at least a drop of thy grace, O Sovereign Lady, that I may unceasingly sing: Save me, for unto thee, my Sovereign Lady, do I flee!
 
-*Ode 4. Heirmos:*[^321]
+*Ode 4. Irmos:*[^321]
 Thou didst come from a Virgin, not an intercessor, nor an angel, but the Lord Himself incarnate, and didst save me, the whole man. Therefore I cry unto Thee: Glory to Thy power, O Lord!
 
 *Troparia:*
@@ -380,7 +380,7 @@ The enemy, having found a second Egyptian woman, sought to ensnare the blessed o
 *Both now: Theotokion:*
 The Heavenly King, desiring thy beauty, by the counsel of the Father and the overshadowing of the All-Holy Spirit, came down as rain upon the fleece into thy most pure womb, O Virgin; raise up again the fallen beauty of my mind, O Sovereign Lady, that I may unceasingly sing unto thee: Glory to Thy power, O Lady Mother of God![^327]
 
-*Ode 5. Heirmos:*[^328]
+*Ode 5. Irmos:*[^328]
 O Lord, Giver of light and Creator of the ages: guide us in the light of Thy commandments, for besides Thee we know no other God!
 
 *Troparia:*
@@ -400,7 +400,7 @@ Thou didst mock the folly of the adulteress when she commanded thee to ride open
 *Both now: Theotokion:*
 Put to shame the rejoicing enemy who hath ensnared us with the pleasures of sin-loving, O Lady, and gladden us who are imperiled in the storm of worldly prayers; and grant help to reach the calm haven of thy protection, for besides thee we know no other helper in sorrow.
 
-*Ode 6. Heirmos:*[^334]
+*Ode 6. Irmos:*[^334]
 Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy compassion: Lead me up from corruption, O God!
 
 *Troparia:*
@@ -423,7 +423,7 @@ Ever do I stand before the world-loving prince, and as a captive hear judgment a
 *Kontakion, Tone 3:*[^340]
 Seeking the One God in the highest, thou didst despise all earthly things; taking no care for thy body, thou didst manfully surrender thyself unto torments; hunger, thirst, and bonds, being shut up in prison, thou didst gallantly endure; cuttings, shedding of blood, and the cutting off of members for the sake of thy chaste virginity thou didst manfully bear. And now standing before the All-Holy Trinity with the choirs of virgins, pray that from all temptations they may be delivered who cry unto thee: Rejoice, Moses, our most blessed father!
 
-*Ode 7. Heirmos:*[^341]
+*Ode 7. Irmos:*[^341]
 The God-opposing decree of the lawless tyrant raised a high flame; but Christ spread a spiritual dew for the pious youths, He Who is blessed and supremely praised!
 
 *Troparia:*
@@ -443,7 +443,7 @@ Having received grievous cuttings and the severing of members, O father, thou wa
 *Both now: Theotokion:*
 Having fallen into grievous misfortunes, I am in no wise able to lift myself up; do thou, my Sovereign Lady, reach forth thy strong hand unto me, and set me again upon my feet, that I may walk straight in Thy paths, crying unto thee: From generation to generation, blessed be thy name!
 
-*Ode 8. Heirmos:*[^346]
+*Ode 8. Irmos:*[^346]
 Unto God Who descended into the fiery furnace for the Hebrew children, and turned the flame into dew: sing, ye works, as the Lord, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -463,7 +463,7 @@ Desiring to hide thy purity brighter than the sun, O father, thou didst dwell in
 *Both now: Theotokion:*
 Thinking to hide the shame of my sin before the All-Seeing Eye, burned daily with carnal scorching, I add iniquity unto iniquity. But before my deeds are exposed before the angelic and human assembly, help me, O pure one, to escape this madness, that I may glorify thy name unto all ages.
 
-*Ode 9. Heirmos:*[^352]
+*Ode 9. Irmos:*[^352]
 God the Word from God, Who by ineffable wisdom came to renew Adam who had fallen grievously into corruption by food, ineffably incarnate of the Holy Virgin for our sake: Him, ye faithful, let us magnify with songs in one accord!
 
 *Troparia:*
@@ -520,25 +520,25 @@ As a true follower of Christ and faithful hearer of His Gospel, we praise thee t
 [^261]: Fol. 83r (p87): Melodic model: Tone 8 prosomoion "That which was commanded mystically" (*Повелѣ́нное та́инственнѡ* / *Τὸ προσταχθὲν μυστικῶς*).
 [^262]: Fol. 83v (p88): Melodic model: Tone 8 prosomoion "The Word co-unoriginate" (*Собеꙁнача́лное Сло́во* / *Τὸν συνάναρχον Λόγον*).
 [^263]: Fol. 83v (p88): LXX Psalm 67:36, 27 versification.
-[^264]: Fol. 83v (p88): Canon of Saint John the Much-Suffering, Tone 8, Ode 1 Heirmos: "Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ..." (*Ὑγρὰν διοδεύσας ὡσεὶ ξηράν*).
-[^265]: Fol. 84r (p88): Ode 3 Heirmos: "Ты̀ є҆сѝ ᲂу҆твержде́нїе притека́ющихъ къ тебѣ̀ Гдⷭ҇и..." (*Σὺ εἶ τὸ στερέωμα τῶν προστρεχόντων σοι, Κύριε*).
+[^264]: Fol. 83v (p88): Canon of Saint John the Much-Suffering, Tone 8, Ode 1 Irmos: "Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ..." (*Ὑγρὰν διοδεύσας ὡσεὶ ξηράν*).
+[^265]: Fol. 84r (p88): Ode 3 Irmos: "Ты̀ є҆сѝ ᲂу҆твержде́нїе притека́ющихъ къ тебѣ̀ Гдⷭ҇и..." (*Σὺ εἶ τὸ στερέωμα τῶν προστρεχόντων σοι, Κύριε*).
 [^266]: Fol. 84r (p88): Reference to Discourse 29 of the Kyiv Caves Paterikon, where Saint John the Much-Suffering shut himself in the Near Cave beside the relics of Saint Anthony to pray against temptations of the flesh; a divine voice issued from Anthony's tomb directing him to persevere in silence and reclusion.
 [^267]: Fol. 84v (p89): Sessional Hymn, Tone 8, citing Revelation 14:4 ("These are they which were not defiled with women; for they are virgins. These are they which follow the Lamb wherever He goes").
-[^268]: Fol. 84v (p89): Canon of Saint John the Much-Suffering, Tone 8, Ode 4 Heirmos: "Положи́лъ є҆сѝ къ на́мъ тве́рдꙋю любо́вь Гдⷭ҇и..." (*Ἔθου πρὸς ἡμᾶς κραταιὰν ἀγάπησιν, Κύριε*).
+[^268]: Fol. 84v (p89): Canon of Saint John the Much-Suffering, Tone 8, Ode 4 Irmos: "Положи́лъ є҆сѝ къ на́мъ тве́рдꙋю любо́вь Гдⷭ҇и..." (*Ἔθου πρὸς ἡμᾶς κραταιὰν ἀγάπησιν, Κύριε*).
 [^269]: Fol. 84v (p89): Discourse 29 of the Kyiv Caves Paterikon relates that to overcome fleshly heat, Saint John spent three years in extreme cold, stripping himself naked in the winter freeze and binding his body with heavy iron chains.
 [^270]: Fol. 84v (p89): The iron chains (*вериги*) of Saint John the Much-Suffering, worn throughout his thirty years of ascetic confinement in the cave, are preserved as miraculous relics in the Kyiv Caves Lavra.
-[^271]: Fol. 84v (p89): Ode 5 Heirmos: "На землѝ неви́димый ꙗ҆ви́лсѧ є҆сѝ..." (*Ἐπὶ γῆς ἀόρατος ὤφθης*).
+[^271]: Fol. 84v (p89): Ode 5 Irmos: "На землѝ неви́димый ꙗ҆ви́лсѧ є҆сѝ..." (*Ἐπὶ γῆς ἀόρατος ὤφθης*).
 [^272]: Fol. 84v (p89): For the forty days of Great Lent, Saint John dug a deep pit in the floor of the cave, stepped into it, and had himself covered with earth up to his breast and shoulders, enduring intense pain and demonic apparitions while praying unceasingly.
 [^273]: Fol. 85r (p89): Paterikon narrative: On the night of Holy Pascha, a huge demonic serpent appeared in the cave, spewing flames and sparks, and attempted to devour the ascetic in his earthen pit.
-[^274]: Fol. 85r (p89): Ode 6 Heirmos: "Бе́ꙁдна послѣ́днѧѧ грѣхѡ́въ ѡ҆бы́де мѧ̀..." (*Ἄβυσσος ἐσχάτη ἁμαρτιῶν ἐκύκλωσέ με*).
+[^274]: Fol. 85r (p89): Ode 6 Irmos: "Бе́ꙁдна послѣ́днѧѧ грѣхѡ́въ ѡ҆бы́де мѧ̀..." (*Ἄβυσσος ἐσχάτη ἁμαρτιῶν ἐκύκλωσέ με*).
 [^275]: Fol. 85r (p89): The serpent took Saint John's head into its jaws, scorching his hair and beard; the saint cried out to Christ, whereupon a flash of divine lightning drove the monster away.
 [^276]: Fol. 85v (p90): Kontakion, Tone 8 to Saint John the Much-Suffering, praising his lifelong victory over spiritual and physical warfare.
 [^277]: Fol. 85v (p90): Ikos to Saint John, summarizing his ascetic regime of prolonged reclusion, fasting, tears, and bodily exhaustion.
-[^278]: Fol. 85v (p90): Ode 7 Heirmos: "Ꙗ҆́коже дре́вле бл҃гочести́выѧ три̑ ѻ҆́троки ѡ҆роси́лъ є҆сѝ..." (*Ὥσπερ πάλαι τοὺς εὐσεβεῖς τρεῖς παῖδας ἐδρόσισας*).
-[^279]: Fol. 86r (p90): Ode 8 Heirmos: "И҆нтерпѣ́нномꙋ ѻ҆гню̀ соедини́вшесѧ..." (*Τῷ ἀστέκτῳ πυρὶ ἑνωθέντες*).
+[^278]: Fol. 85v (p90): Ode 7 Irmos: "Ꙗ҆́коже дре́вле бл҃гочести́выѧ три̑ ѻ҆́троки ѡ҆роси́лъ є҆сѝ..." (*Ὥσπερ πάλαι τοὺς εὐσεβεῖς τρεῖς παῖδας ἐδρόσισας*).
+[^279]: Fol. 86r (p90): Ode 8 Irmos: "И҆нтерпѣ́нномꙋ ѻ҆гню̀ соедини́вшесѧ..." (*Τῷ ἀστέκτῳ πυρὶ ἑνωθέντες*).
 [^280]: Fol. 86r (p90): Paterikon account: After years of torment, a divine voice told Saint John to pray to the newly reposed monk Saint Moses the Hungarian (†1043), who had preserved perfect chastity during seven years of severe captivity in Poland.
 [^281]: Fol. 86r (p90): John went to Saint Moses's tomb in the cave, took a bone from the relics, and touched it to his ailing body, after which all carnal passion was permanently extinguished and divine light enveloped his cell.
-[^282]: Fol. 86r (p90): Ode 9 Heirmos: "Но́вое чꙋ́до и҆ Бг҃олѣ́пное..." (*Καινὸν θαῦμα καὶ θεοπρεπές*).
+[^282]: Fol. 86r (p90): Ode 9 Irmos: "Но́вое чꙋ́до и҆ Бг҃олѣ́пное..." (*Καινὸν θαῦμα καὶ θεοπρεπές*).
 [^283]: Fol. 86v (p91): Theotokion concluding Ode 9 of the Canon to Saint John the Much-Suffering.
 [^284]: Fol. 86v (p91): Exapostilarion (Свѣти́ленъ) to Saint John the Much-Suffering, reflecting on Psalm 125:5 ("They that sow in tears shall reap in joy").
 [^285]: Fol. 86v (p91): Stichera at the Praises, Tone 4. Podoben model: "Thou hast given a sign" (*Ἔδωκας σημείωσιν*).
@@ -566,49 +566,49 @@ As a true follower of Christ and faithful hearer of His Gospel, we praise thee t
 [^307]: Fol. 89r (p93): LXX Psalm 115:6.
 [^308]: Fol. 89r (p93): LXX Psalm 115:3.
 [^309]: Fol. 89r (p93): Common Matins Gospel for a Venerable Monastic: Matthew composite section 43 (Matt. 11:27–30).
-[^310]: Fol. 89r (p93): Canon to Saint Moses the Hungarian, Tone 2, Ode 1 Heirmos: "Грѧди́те лю́дїе, пои́мъ пѣ́снь..." (*Δεῦτε λαοί, ᾄσωμεν ᾆσμα*).
+[^310]: Fol. 89r (p93): Canon to Saint Moses the Hungarian, Tone 2, Ode 1 Irmos: "Грѧди́те лю́дїе, пои́мъ пѣ́снь..." (*Δεῦτε λαοί, ᾄσωμεν ᾆσμα*).
 [^311]: Fol. 89r (p93): Job 1:21 ("The Lord gave, and the Lord has taken away; blessed be the name of the Lord").
 [^312]: Fol. 89r (p93): Reference to Kyiv Caves Paterikon Discourse 30: Moses escaped the 1015 fratricidal massacre by Svyatopolk the Accursed and reported Prince Boris's martyrdom to Yaroslav's sister Predslava in Kyiv.
 [^313]: Fol. 89v (p94): Moses initially fled to Kyiv after Prince Boris was killed, concealing himself until God called him to witness through suffering.
-[^314]: Fol. 89v (p94): Ode 3 Heirmos: "На ка́мени мѧ̀ вѣ́ры ᲂу҆тверди́въ..." (*Ἐν πέτρᾳ με τῆς πίστεως στερεώσας*).
+[^314]: Fol. 89v (p94): Ode 3 Irmos: "На ка́мени мѧ̀ вѣ́ры ᲂу҆тверди́въ..." (*Ἐν πέτρᾳ με τῆς πίστεως στερεώσας*).
 [^315]: Fol. 89v (p94): In 1018, King Bolesław I the Brave captured Kyiv and took Moses captive to Poland, where he was bound in chains for five years.
 [^316]: Fol. 89v (p94): Allusion to the Prayer of Azariah (Dan. 3:27; LXX Dan. 3:31: "Righteous art thou in all that thou hast done to us").
 [^317]: Fol. 89v (p94): Discourse 30 of the Kyiv Caves Paterikon relates that a wealthy Polish noblewoman fell in love with Moses upon seeing his youthful beauty in chains.
 [^318]: Fol. 89v (p94): Moses's steadfast resistance to the noblewoman, citing biblical examples of men led into ruin through women (e.g. Adam, Samson, Solomon).
 [^319]: Fol. 90r (p94): Moses declared himself bought with the precious Blood of Christ (1 Cor. 6:20; 7:23), refusing to trade spiritual freedom for worldly comfort.
 [^320]: Fol. 90r (p94): Sessional Hymn after Ode 3, Tone 5.
-[^321]: Fol. 90r (p94): Ode 4 Heirmos: "Прише́лъ є҆сѝ ѿ Дѣ́вы, не хода́тай..." (*Ἐλήλυθας ἐκ Παρθένου, οὐ πρέσβυς*).
+[^321]: Fol. 90r (p94): Ode 4 Irmos: "Прише́лъ є҆сѝ ѿ Дѣ́вы, не хода́тай..." (*Ἐλήλυθας ἐκ Παρθένου, οὐ πρέσβυς*).
 [^322]: Fol. 90r (p94): LXX Psalm 22:4 ("For though I should walk in the midst of the shadow of death, I will fear no evils: for Thou art with me"). The noblewoman paid a large ransom to purchase Moses from his captor and brought him into her estate.
 [^323]: Fol. 90r (p94): Typological parallel between Christ being sold for thirty pieces of silver and Moses being purchased to be subjected to carnal temptation and physical torture.
 [^324]: Fol. 90v (p95): In the noblewoman's palace, Moses refused rich clothing and delicacies, choosing coarse sackcloth, dry bread, and water to quell carnal passions.
 [^325]: Fol. 90v (p95): Gen. 39:12 (Joseph leaving his garment in the hand of Potiphar's wife).
 [^326]: Fol. 90v (p95): The Polish noblewoman is likened to Potiphar's wife, the "Egyptian woman" of the Book of Genesis.
 [^327]: Fol. 90v (p95): LXX Psalm 71:6 ("He shall come down like rain upon a fleece").
-[^328]: Fol. 90v (p95): Ode 5 Heirmos: "Свѣ́та пода́телю и҆ вѣкѡ́мъ тво́рче Гдⷭ҇и..." (*Ὁ τοῦ φωτὸς χορηγός, καὶ τῶν αἰώνων ποιητής*).
+[^328]: Fol. 90v (p95): Ode 5 Irmos: "Свѣ́та пода́телю и҆ вѣкѡ́мъ тво́рче Гдⷭ҇и..." (*Ὁ τοῦ φωτὸς χορηγός, καὶ τῶν αἰώνων ποιητής*).
 [^329]: Fol. 90v (p95): When Moses repeatedly refused her propositions, the noblewoman had him thrown into a dark dungeon and starved.
 [^330]: Fol. 90v (p95): Allusion to 1 Kings 17:4–6 (Elijah fed by ravens) and the Life of Saint Paul of Thebes; one of the noblewoman's servants took pity on Moses and brought him secret sustenance.
 [^331]: Fol. 90v (p95): Friends and fellow captives urged Moses to yield to the noblewoman's desires and become ruler over her vast estates, which he firmly rejected.
 [^332]: Fol. 91r (p95): Having achieved mastery over carnal passions through extreme ascetical endurance, Saint Moses is invoked throughout Eastern Slavic monasticism as a heavenly patron against sins of the flesh.
 [^333]: Fol. 91r (p95): The noblewoman attempted to force Moses into luxurious clothing and seated him beside her in a chariot to tour her lands, but he openly derided the vain spectacle.
-[^334]: Fol. 91r (p95): Ode 6 Heirmos: "Въ бе́зднѣ грѣхо́внѣй валя́ѧсѧ..." (*Ἐν ἀβύσσῳ πταισμάτων κυκλούμενος*).
+[^334]: Fol. 91r (p95): Ode 6 Irmos: "Въ бе́зднѣ грѣхо́внѣй валя́ѧсѧ..." (*Ἐν ἀβύσσῳ πταισμάτων κυκλούμενος*).
 [^335]: Fol. 91r (p95): While imprisoned in Poland, a traveling priest-monk from Mount Athos visited Moses and secretly tonsured him into the monastic schema.
 [^336]: Fol. 91r (p95): Enraged by his monastic tonsure, the noblewoman ordered Moses stretched out upon the ground and severely flogged with rods until his blood saturated the soil.
 [^337]: Fol. 91r (p95): Rom. 8:35, 38–39 ("Who shall separate us from the love of Christ? Shall tribulation, or distress, or persecution, or famine, or nakedness, or peril, or sword?").
 [^338]: Fol. 91v (p96): Moses was brought before King Bolesław I, whom he warned that both the king and the noblewoman would soon face sudden divine judgment (fulfilled in the Polish civil uprising of 1030–1031).
 [^339]: Fol. 91v (p96): Theotokion of Ode 6, reflecting on internal spiritual warfare as a court before an earthly prince.
 [^340]: Fol. 91v (p96): Kontakion, Tone 3 to Saint Moses the Hungarian.
-[^341]: Fol. 91v (p96): Ode 7 Heirmos: "Бг҃опроти́вное велѣ́нїе..." (*Ἀντίθεον πρόσταγμα*).
+[^341]: Fol. 91v (p96): Ode 7 Irmos: "Бг҃опроти́вное велѣ́нїе..." (*Ἀντίθεον πρόσταγμα*).
 [^342]: Fol. 91v (p96): Allusion to Dan. 3:52 ("Blessed art thou, O Lord God of our fathers").
 [^343]: Fol. 92r (p96): LXX Psalm 15:8 ("I foresaw the Lord always before my face, for He is on my right hand, that I should not be moved").
 [^344]: Fol. 92r (p96): Paterikon account: The noblewoman commanded that Moses be given one hundred lashes daily with cudgels to break his resolve.
 [^345]: Fol. 92r (p96): Finally, the noblewoman ordered Moses castrated; left for dead, he miraculously survived and recovered his strength.
-[^346]: Fol. 92r (p96): Ode 8 Heirmos: "Въ пе́щь ѻ҆́гненнꙋю ко ѻ҆трокѡ́мъ є҆вре́йскимъ..." (*Εἰς τὴν κάμινον τὴν πυρὸς καταβάντα*).
+[^346]: Fol. 92r (p96): Ode 8 Irmos: "Въ пе́щь ѻ҆́гненнꙋю ко ѻ҆трокѡ́мъ є҆вре́йскимъ..." (*Εἰς τὴν κάμινον τὴν πυρὸς καταβάντα*).
 [^347]: Fol. 92r (p96): LXX Psalm 69:2 ("O God, draw nigh unto my help: O Lord, make haste to help me").
 [^348]: Fol. 92r (p96): King Bolesław expelled monastics from Poland; soon thereafter, Bolesław died suddenly in 1025, and violent revolts engulfed Poland.
 [^349]: Fol. 92r (p96): During the Polish rebellion, peasants and servants revolted against the nobility; the noblewoman who tormented Moses was killed by her own serfs.
 [^350]: Fol. 92v (p97): Moses escaped Poland and arrived in Kyiv, where Saint Anthony received him into the Caves monastery; Moses bore the scars of his torture as marks of Christ (Gal. 6:17).
 [^351]: Fol. 92v (p97): Moses lived ten years in seclusion in the Kyiv Caves, renowned as a spiritual physician for those struggling with carnal passions.
-[^352]: Fol. 92v (p97): Ode 9 Heirmos: "Ѿ Бг҃а Бг҃а Сло́ва..." (*Τὸν ἐκ Θεοῦ Θεὸν Λόγον*).
+[^352]: Fol. 92v (p97): Ode 9 Irmos: "Ѿ Бг҃а Бг҃а Сло́ва..." (*Τὸν ἐκ Θεοῦ Θεὸν Λόγον*).
 [^353]: Fol. 92v (p97): Paterikon account: A monk struggling with carnal temptations came to Moses; the saint touched him with his staff, and all lustful desires immediately vanished.
 [^354]: Fol. 92v (p97): Matt. 5:8 ("Blessed are the pure in heart: for they shall see God").
 [^355]: Fol. 92v (p97): Allusion to the healing of Saint John the Much-Suffering through the relics of Saint Moses (cf. Discourse 29).

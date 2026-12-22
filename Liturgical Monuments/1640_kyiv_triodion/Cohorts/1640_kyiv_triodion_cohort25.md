@@ -4,7 +4,7 @@
 
 *Theotokion:* Preserve thy city, O all-pure Mother of God; for reigning faithfully in thee, in thee it is also made strong, and conquering through thee, it is delivered from every trial, and takes the enemy captive, and maintains obedience.
 
-*Then both choirs sing the Heirmos:* Conception without seed...[^639] *And a prostration to the ground. After this: "When I called upon Thee..." and the rest of the order of Great Compline.*[^640]
+*Then both choirs sing the Irmos:* Conception without seed...[^639] *And a prostration to the ground. After this: "When I called upon Thee..." and the rest of the order of Great Compline.*[^640]
 
 ## Wednesday of the First Week of Great Lent
 
@@ -26,7 +26,7 @@ The light-creating season of abstinence which Thou hast now sanctified and grant
 *Stavrotheotokion:* Preserved by the precious Cross of thy Son, O pure Sovereign Lady Mother of God, we all easily cast down every assault of the adversary; therefore, as is our duty, we bless thee as the Mother of Light and the only hope of our souls.
 
 *Then, Reading in the Lausaic History.*[^642] *Psalm 50. Canon in the Menaion, and the Triodion. We recite Ode 3 of the Psalter.*[^643] *Joseph:*
-*Ode 3, Tone 2. Heirmos:* The desert has blossomed [as a lily, O Lord, the barren Church of the Gentiles by Thy coming, wherein my heart is established!] (Isa. 35:1–2; 1 Kings [1 Sam.] 2:1)[^644]
+*Ode 3, Tone 2. Irmos:* The desert has blossomed [as a lily, O Lord, the barren Church of the Gentiles by Thy coming, wherein my heart is established!] (Isa. 35:1–2; 1 Kings [1 Sam.] 2:1)[^644]
 *Troparion 1:* Let us crucify our members through abstinence, and be watchful in prayers as it is written, and let us follow the manner of life of Him Who suffered and put passions to death! (Gal. 5:24; 1 Pet. 4:1–2)
 
 *Troparion 2:* Having vomited forth bitter sin, let us now hasten to well-please Christ, Who willingly tasted gall, and Who by the Cross cast down the author of evil! (Matt. 27:34)
@@ -35,7 +35,7 @@ The light-creating season of abstinence which Thou hast now sanctified and grant
 
 *Theotokion:* O Sovereign Lady who rulest over all creatures, in that thou didst bear the Master: deliver me from the servitude of the deceitful one who fights against me!
 
-*Another Canon [by St. Theodore the Studite]. Ode 3, the same Tone. Heirmos:* Establish us in Thee, [O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who hymn Thee!]
+*Another Canon [by St. Theodore the Studite]. Ode 3, the same Tone. Irmos:* Establish us in Thee, [O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who hymn Thee!]
 *Troparion 1:* The Tree of the Cross made abstinence blossom for the world; kissing it with love, let us enjoy the rich fruit of Christ's divine commandments!
 
 *Troparion 2:* Bearing now the restraint of passions, let us crucify the flesh, O Lord, and show all its mortal mindedness dead through divine life! (Rom. 8:6)
@@ -51,9 +51,9 @@ The light-creating season of abstinence which Thou hast now sanctified and grant
 *Glory to Thee, our God, glory to Thee.*
 *Troparion:* I hymn Thy Crucifixion and the Piercing of Thy divine Side, O Christ, from which I ever draw forth the drink of immortality and am cleansed! (John 19:34)
 
-*Heirmos:* Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who hymn Thee!
+*Irmos:* Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who hymn Thee!
 
-*Ode 8. Heirmos:* The furnace of fire [once in Babylon, dividing its action by the divine decree, burned the Chaldeans, but bedewed the faithful who sang: "Bless the Lord, all ye works of the Lord!"] (Dan. 3:46–50)[^645]
+*Ode 8. Irmos:* The furnace of fire [once in Babylon, dividing its action by the divine decree, burned the Chaldeans, but bedewed the faithful who sang: "Bless the Lord, all ye works of the Lord!"] (Dan. 3:46–50)[^645]
 *Troparion 1:* The furnace of passions inflames my soul, but quench it with the dew of Thy mercy, O Thou Who didst pour forth drops of immortality from Thy incorruptible side when Thou wast crucified, O Benefactor, by reason of Thine abundant condescension! (John 19:34)
 
 *Troparion 2:* By Thy lifting up upon the Cross, O Christ, Thou hast raised us who had fallen into wickedness; therefore raise me up who have slipped into the abyss of sin, and establish me upon the rock of salvation, that I may glorify Thy dominion! (Ps. 39:3)
@@ -62,7 +62,7 @@ The light-creating season of abstinence which Thou hast now sanctified and grant
 
 *Theotokion:* Thee, the radiant candle and lampstand wherein the Fire of the Godhead dwelt, enlightening those held by nighttime corruption, O undefiled one: all of us honor, blessing thy blessed childbirth!
 
-*Another Canon [by St. Theodore the Studite]. Ode 8. Heirmos:* In the bush unto Moses [on Mount Sinai, Thou Who didst prefigure of old the miracle of the Virgin: hymn, bless, and highly exalt unto all ages!] (Exod. 3:2)
+*Another Canon [by St. Theodore the Studite]. Ode 8. Irmos:* In the bush unto Moses [on Mount Sinai, Thou Who didst prefigure of old the miracle of the Virgin: hymn, bless, and highly exalt unto all ages!] (Exod. 3:2)
 *Troparion 1:* Him Who was crucified on the Tree between thieves, and was pierced with a spear...
 
 === LEAF p244 ===
@@ -80,9 +80,9 @@ The light-creating season of abstinence which Thou hast now sanctified and grant
 *Troparion:* O Cross of Christ, who didst guide the thief unto faith: make me also worthy to run well through the course of the Fast, to come beforehand unto the veneration of thee, and to be quickened! (Luke 23:40–43)
 
 *Verse: We praise, we bless, and we worship the Lord.*
-*Heirmos:* Him Who in the bush unto Moses on Mount Sinai prefigured of old the miracle of the Virgin: hymn, bless, and highly exalt unto all ages! (Exod. 3:2)
+*Irmos:* Him Who in the bush unto Moses on Mount Sinai prefigured of old the miracle of the Virgin: hymn, bless, and highly exalt unto all ages! (Exod. 3:2)
 
-*Ode 9. Heirmos:* Of the unoriginate Begetter [the Son, God and Lord, becoming incarnate of the Virgin, appeared unto us to enlighten the darkened and to gather together the scattered: therefore the all-praised Mother of God do we magnify!][^646]
+*Ode 9. Irmos:* Of the unoriginate Begetter [the Son, God and Lord, becoming incarnate of the Virgin, appeared unto us to enlighten the darkened and to gather together the scattered: therefore the all-praised Mother of God do we magnify!][^646]
 *Troparion 1:* Shining brighter than the sun, the Fast, an abundant-beaming grace, proclaims unto all the rays of the Cross, and the dawn of the precious Passion, and the saving day of the Resurrection!
 
 *Troparion 2:* Let us love purity, let us flee fornication, let us gird our loins with chastity, that we may appear honorable unto Him Who is honored and Who alone dwells in purity unto ages, the Savior of our souls! (1 Pet. 1:13; 1 Cor. 6:18)
@@ -95,7 +95,7 @@ The light-creating season of abstinence which Thou hast now sanctified and grant
 
 O Maiden Virgin who didst bear Christ the Lord, the most righteous and only well-entreated Judge: deliver me from judgment, and from fire, and from torment, which the enjoyment of sin procures for me!
 
-*Another Canon [by St. Theodore the Studite]. Ode 9. Heirmos:* Pure and most pure [Mother and Virgin, in songs of praise let all of us, the faithful, magnify the Mother of God with gratitude!][^647]
+*Another Canon [by St. Theodore the Studite]. Ode 9. Irmos:* Pure and most pure [Mother and Virgin, in songs of praise let all of us, the faithful, magnify the Mother of God with gratitude!][^647]
 *Troparion 1:* O Thy loving-kindness! For Thou didst endure the Cross, the Nails, and the Spear, O Lord, for my sake who was condemned to corruption; therefore do I hymn Thee, O Christ! (John 19:34)
 
 *Troparion 2:* Worshipping the Cross, the Reed, the Nails, the Spear, and Thy life-giving Passions, all we the people magnify Thee in songs!
@@ -109,7 +109,7 @@ O Maiden Virgin who didst bear Christ the Lord, the most righteous and only well
 *Glory to Thee, our God, glory to Thee.*
 *Troparion:* Strengthening me also by Thy Cross, O Lord: grant me, O Good One, to finish the course of the Fast with blessed strength!
 
-*Heirmos:* Pure and most pure Mother and Virgin, in songs of praise let all of us, the faithful, magnify the Mother of God with gratitude!
+*Irmos:* Pure and most pure Mother and Virgin, in songs of praise let all of us, the faithful, magnify the Mother of God with gratitude!
 *Then: "It is truly meet to bless thee."*[^648]
 
 *At the Aposticha, Idiomelon Stichera, Tone 8:*

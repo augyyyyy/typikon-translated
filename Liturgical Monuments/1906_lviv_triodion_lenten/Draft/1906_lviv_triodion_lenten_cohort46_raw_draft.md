@@ -1,5 +1,5 @@
 === LEAF p451 ===
-*Ode 8, Tone 4. Heirmos: "The earth and all that is therein:"*[^1230]
+*Ode 8, Tone 4. Irmos: "The earth and all that is therein:"*[^1230]
 
 *Troparion:*
 Possessing the Resurrection and the Life, O beloved women, why weep ye bitterly? The Benefactor of all comes to give life unto His close friend, proclaiming through His own Resurrection the rising of all!
@@ -14,7 +14,7 @@ As Thou drewest near unto Bethphage, the enemy of hades felt the treading of Thy
 The sacred voices of the prophets proclaim thee prefiguratively, O Virgin: a door, and a mountain, and a tabernacle, a holy land, a radiant cloud, from which upon those who are in darkness and sitting in the shadow, the Sun hath shone forth, the only Giver of Light!
 
 *Another Canon by Lord Theodore.*
-*Tone 8. Heirmos: "The Angels and the heavens:"*[^1231]
+*Tone 8. Irmos: "The Angels and the heavens:"*[^1231]
 
 *Troparion:*
 The pair of disciples was sent to bring the beast of burden unto Him Who rides upon the clouds, Whom all creation hymns and exalts above all unto all ages!
@@ -32,10 +32,10 @@ Alone undefiled, thou givest birth; alone unespoused, thou sucklest an Infant; a
 Let us all prepare to receive Christ in a twofold manner, with the gardens of virtues and visibly with branches, as He is borne upon a colt: Whom we exalt above all unto all ages!
 
 *We praise, bless, and worship the Lord:*
-*Heirmos:*
+*Irmos:*
 *Ye Angels and heavens, bless Him Who sits upon the throne of glory and is unceasingly glorified as God, hymn Him, and exalt Him above all unto the ages!*
 
-*Ode 9, Tone 4. Heirmos: "For He that is mighty hath done to me:"*[^1232]
+*Ode 9, Tone 4. Irmos: "For He that is mighty hath done to me:"*[^1232]
 
 *Troparion:*
 Behold, Thou hast foretold, O Jesus: Let us go up unto the Holy City, and into the hands of murderers I shall truly be delivered unto the Cross, to be slain in the flesh!
@@ -51,7 +51,7 @@ Let us bring branches of chastity unto Christ, Who humbled Himself in the flesh 
 Awesome is thy childbirth, O Theotokos, Mother of Christ; therefore, we faithfully call thee blessed and reverently glorify thee, generations of generations unto the ages, amen!
 
 *Another Canon by Lord Theodore.*
-*Tone 8. Heirmos: "That which was prefigured on the mountain:"*[^1233]
+*Tone 8. Irmos: "That which was prefigured on the mountain:"*[^1233]
 
 *Troparion:*
 Sending forth the disciples now, Christ said: Having loosed the colt for Me, bring it that I may sit upon it, that I may loose the Gentiles from irrationality, and subject them as the Son unto the Father!
@@ -68,7 +68,7 @@ Rejoice, palace of the King of all, through whom the Heavenly Kingdom was opened
 *Refrain: Glory to Thee, our God, glory to Thee.*
 Ye that dwell in deserts, and mountains, and caves, come, gather together with us as branch-bearers, to meet the King and Master: for He comes to save our souls!
 
-*Heirmos:*
+*Irmos:*
 *That which was prefigured on the mountain unto the lawgiver in the fire and the burning bush, the Childbirth of the Ever-Virgin, unto the salvation of us the faithful, with unceasing hymns we magnify!*
 
 *Exaposteilarion of the Tone.*[^1234]

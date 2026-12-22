@@ -5,7 +5,7 @@ Sweet-fragranced unto Christ by the vow of virtues wast Thou shown to be a cense
 *Theotokion:*
 Finding thee fair and good among women,[^301] O all-holy one, the most-fair Word took up abode in thy most holy womb, enlightening all the choirs of singers[^302] that cry aloud: Blessed art Thou, O Lord God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Earth, and all that is therein, sea, and all springs, heavens of heavens, light and darkness, frost and heat, sons of men, priests: bless ye the Lord, and supremely exalt Him unto the ages![^303]*
 
 *Troparion:*
@@ -20,7 +20,7 @@ Having emulated the angelic life by unceasing prayers, Christ showed thee forth,
 *Theotokion:*
 O holy land, from whom Christ sprouted forth as the ear of life, and nourished human nature that was melting away with the famine of ancient wickedness, O all-spotless Mother of God: therefore we hymn thee unto the ages!
 
-*Another Canon, Heirmos [Ode 8]:*
+*Another Canon, Irmos [Ode 8]:*
 *Unto God Who descended into the fiery furnace unto the Hebrew children, and changed the flame into dew: sing, ye works, as unto the Lord, and supremely exalt Him unto all ages![^307]*
 
 *Troparion:*
@@ -41,7 +41,7 @@ Thou didst settle on Mount Athos, even as of old on Mount Carmel, O God-wise Pet
 *Theotokion:*
 Having a despondent mind, and a soul weighed down with pleasures, unto thee do I flee, O pure Parent of God, crying aloud unto thee: Raise me up and save me, despaired and condemned!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *For He that is mighty hath done to me great things, and holy is His name, and His mercy is from generation to generation on them that fear Him![^311]*
 
 *Troparion:*
@@ -56,7 +56,7 @@ Deliver continually by thy supplications them that celebrate thy holy festival w
 *Theotokion:*
 Having acquired thee as hope and a wall, O all-pure one, we trust to obtain good things through thy prayers, O pure one, which Christ promised, Who was incarnate of thee for our sake!
 
-*Another Canon, Heirmos [Ode 9]:*
+*Another Canon, Irmos [Ode 9]:*
 *God the Word of God, Who by ineffable wisdom came to renew Adam, who by eating had fallen grievously into corruption, and was ineffably incarnate of the Holy Virgin for our sake: with one accord, ye faithful, in songs do we magnify![^314]*
 
 *Troparion:*
@@ -233,8 +233,8 @@ Without seed thou alone didst give birth unto God, a wonder beyond the mind, O V
 *After Psalm 50, Sticheron, Tone 6:*
 Venerable Father, thou gavest no sleep unto thine eyes, nor slumber unto thine eyelids,[^348] until thou didst free soul and body from passions, and preparedst thyself as a dwelling-place for the Spirit: for Christ, coming with the Father, made an abode with thee;[^349] and thou wast a minister of the consubstantial Trinity, O great preacher Onuphrius: pray thou for our souls!
 
-*Canon of the Mother of God, with the Heirmos on 6; and of the Saint on 8.*
-*Tone 4. Ode 1. Heirmos:*
+*Canon of the Mother of God, with the Irmos on 6; and of the Saint on 8.*
+*Tone 4. Ode 1. Irmos:*
 *He that is mighty in battles cast Pharaoh's chariots and his power into the sea; let us sing a new song, for He is glorified![^350]*
 
 *Troparion:*
@@ -249,7 +249,7 @@ Guided by a pillar of divine light,[^351] thou didst leave passionate Egypt, and
 *Theotokion:*
 Thou didst give birth unto Him Who was begotten of the Father before thee, yet thou didst remain incorrupt and a Virgin after childbearing: therefore do we confess thee as true Mother of God, O all-hymned one!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thou Who establishest the thunder and createst the spirit, establish me, O Lord, that I may truly hymn Thee and do Thy will, for there is none holy as Thou, O our God![^352]*
 
 *Troparion:*

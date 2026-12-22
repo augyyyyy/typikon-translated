@@ -2169,7 +2169,7 @@ Great is the name! *And we say:* Of the Holy Trinity. *And again with the bread 
 *And the Deacon reads:* All generations bless thee, O Virgin Birthgiver of God... *Written in the Midnight Office (see fol. 24).[^337] And after this, the clerics chant:*
 All generations bless thee, O Virgin Birthgiver of God, most blessed and most undefiled Mother of our God: thee, O Birthgiver of God, all generations bless, for thou dost pray for us to Christ our God.
 *Then:* It is truly meet... *(see fol. 74).[^338]* And: More honorable than the Cherubim... *(see fol. 22).[^339]*
-*But if it be a Feast of the Lord: we chant the Heirmos of the 9th Ode.*
+*But if it be a Feast of the Lord: we chant the Irmos of the 9th Ode.*
 *Then the Priest says:* (cont. on fol. 106v) *Thanksgiving*
 
 Unto the abundant supplications of our most blessed Lady, the Birthgiver of God and Ever-Virgin Mary.
@@ -2840,7 +2840,7 @@ from so many dangers? Who would have preserved us free until now? We will not de
 
 *Then, Psalm 50:* Have mercy on me, O God, according to Thy great mercy: *written, (see fol. 6)*[^452]
 
-*After this, The Supplicatory Canon to the Most Holy Theotokos. The composition of Kyr Theophanes.[^453] Tone 8. Ode 1. Heirmos:*
+*After this, The Supplicatory Canon to the Most Holy Theotokos. The composition of Kyr Theophanes.[^453] Tone 8. Ode 1. Irmos:*
 
 *Having passed through the water as upon dry land, and having escaped the evil of Egypt, the Israelite cried aloud: Unto our Deliverer and God let us sing!*
 
@@ -2868,7 +2868,7 @@ an unbreakable rampart and protectress.
 
 *This Katavasia is sung after each Ode.*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 *O Lord, Vault-Framer of the heavenly dome and Builder of the Church, do Thou establish me in Thy love, O Summit of desires and Confirmation of the faithful, O only Lover of mankind.*
 
@@ -2900,7 +2900,7 @@ As the all-immaculate bride of the Creator, as the unwedded Mother, the receptac
 
 and undefiled one; disperse the cloud of passions, and vouchsafe me by thy prayers to partake of what is highest and of the never-setting light.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 *I have heard, O Lord, the mystery of Thy dispensation; I have considered Thy works, and glorified Thy Divinity.*
 
@@ -2920,7 +2920,7 @@ Lying in sins upon the bed of my sickness, as thou art a lover of mankind, help 
 
 *Katavasia:* Save from dangers...
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 *Enlighten us by Thy commandments, O Lord, and by Thy high arm; and grant Thy peace unto us, O only Lover of mankind.*
 
@@ -2942,7 +2942,7 @@ Heal the infirmity of my soul, O pure one, having visited it with thy visitation
 
 *Katavasia:* Save from dangers...
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 *My prayer will I pour out unto the Lord, and unto Him will I declare my sorrow; for my soul is filled with evils, and my life has drawn near unto hades; but like Jonah I pray: From corruption, O my God, raise me up.*
 
@@ -3024,7 +3024,7 @@ Save, O God, Thy people: *in its entirety unto the end.*
 
 **Priest, exclamation:** By the mercy and compassions: (cont. on fol. 157r) *To the Theotokos. [Fol. 157r]*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 *The youth who came from Judea to Babylon of old, established by faith, trampled upon the flame of the furnace, crying: Blessed art Thou, O God of our fathers!*
 
@@ -3046,7 +3046,7 @@ Bodily infirmities and spiritual sins, O Mother of God, vouchsafe to heal for th
 
 *Save thy servants from perils, O Virgin Theotokos:*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 *The King of heaven, Whom all the angelic hosts praise: praise ye and supremely exalt Him unto all ages![^464]*
 
@@ -3068,7 +3068,7 @@ Thou drivest away the assaults of temptations and the onslaughts of passions, O 
 
 *Save thy servants from perils, O Virgin Theotokos:*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 *Truly confessing thee to be the Theotokos, saved through thee, O pure Virgin, together with the heavenly hosts do we magnify thee.[^465]*
 
@@ -4353,9 +4353,9 @@ Likewise, Troparia and Kontakia to the Rus' Saints.[^545]
 
 [^252]: Fol. 22r corresponds to physical leaf p43, where the hymn 'More honorable than the Cherubim' is printed in full.
 
-[^253]: The Psalter verses of the Praises (Lauds / Chvalitny) begin here with Psalm 148.
+[^253]: The Psalter verses of the Praises (Praises / Chvalitny) begin here with Psalm 148.
 
-[^254]: The printed heading mistakenly numbers this psalm as 'рм҃д' (Psalm 144) instead of 'рм҃ѳ' (Psalm 149), the second psalm of the Praises (Lauds / Chvalitny).
+[^254]: The printed heading mistakenly numbers this psalm as 'рм҃д' (Psalm 144) instead of 'рм҃ѳ' (Psalm 149), the second psalm of the Praises (Praises / Chvalitny).
 
 [^255]: The rubric distinguishes the festal singing of the Great Doxology from the Lenten/daily recitation of the Doxology preceded by the doxological acclamation 'To Thee glory is due...' and accompanied by 3 prostrations (metanias).
 
@@ -4775,9 +4775,9 @@ Likewise, Troparia and Kontakia to the Rus' Saints.[^545]
 
 [^463]: Sticheron Tone 6, Melodic Model (*Podoben*): *Having laid aside all earthly hope* (*Все отложше* / *Ὅλην ἀποθέμενοι*), prescribed after the Gospel and Psalm 50 in the Paraklesis.
 
-[^464]: Ode 8 Heirmos, Tone 8: *The King of heaven, Whom all the angelic hosts praise* (*Τὸν Βασιλέα τῶν οὐρανῶν* / *Царя́ небе́снаго, є҆го́же пою́тъ*), from the Canon of the Paraklesis.
+[^464]: Ode 8 Irmos, Tone 8: *The King of heaven, Whom all the angelic hosts praise* (*Τὸν Βασιλέα τῶν οὐρανῶν* / *Царя́ небе́снаго, є҆го́же пою́тъ*), from the Canon of the Paraklesis.
 
-[^465]: Ode 9 Heirmos, Tone 8: *Truly confessing thee to be the Theotokos* (*Κυρίως Θεοτόκον, σὲ ὁμολογοῦμεν* / *Вои́стинну Богоро́дицу тя̀ и҆сповѣ́дающе*).
+[^465]: Ode 9 Irmos, Tone 8: *Truly confessing thee to be the Theotokos* (*Κυρίως Θεοτόκον, σὲ ὁμολογοῦμεν* / *Вои́стинну Богоро́дицу тя̀ и҆сповѣ́дающе*).
 
 [^466]: Katabasia / Megalynarion (*О пресвѣтлый Облаче Мати Божїа*), an ancient Kievan and Ruthenian variant Katabasia chanted after Ode 9 of the Paraklesis.
 

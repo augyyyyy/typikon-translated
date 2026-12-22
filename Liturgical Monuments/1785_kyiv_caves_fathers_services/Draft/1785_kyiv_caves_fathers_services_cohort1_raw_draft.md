@@ -180,8 +180,8 @@ Who shall tell the mighty acts of the Lord... (seek on "Lord, I Call").
 
 === LEAF p8 ===
 *(Left page — Folio 3 verso, running header: SERVICE TO THE VENERABLE OF THE CAVES:)*
-*The Canon of the Theotokos with the Heirmos, to 6; and of the Venerable, to 8.*
-*Tone 8, Ode 1. Heirmos:*
+*The Canon of the Theotokos with the Irmos, to 6; and of the Venerable, to 8.*
+*Tone 8, Ode 1. Irmos:*
 Let us send up a song, O ye people, unto our marvelous God, Who delivered Israel from servitude, singing a song of victory and crying aloud: let us sing unto Thee, the only Master!
 
 *Troparia:*
@@ -203,7 +203,7 @@ Offering praise unto Thee, O Most Holy Father, we bring forward as intercessor t
 *Both now... Theotokion:*
 O thou who didst bring the human race unto its primal nobility through thy holy childbearing: lead me, who have been dishonored by the deceits of demons, unto noetic glory, that I may unceasingly sing unto thee: Rejoice, O glory of the Orthodox, pure Virgin Mother!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 There is none holy as the Lord, and none righteous as our God, of Whom all creation sings: there is none righteous above Thee, O Lord.
 
 *Troparia:*
@@ -234,7 +234,7 @@ I venture to honor the synaxis of the God-bearing fathers, the noetic stars that
 *Glory... Both now... Theotokion:*
 Rejoice, O Mother of the unsetting Star and dawn of the mystical day, for through thee have we beheld the Light and Sun of true righteousness, illuminated by whose rays we unceasingly sing of thee, O Maiden, who alone art blessed!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 The Prophet in divine vision perceived Thee, O Word, intending to become incarnate from the overshadowed mountain, the only Theotokos, and with fear glorified Thy power.
 
 
@@ -258,7 +258,7 @@ In one essence we glorify the Tri-hypostatic Godhead, Father, and Son, and Most 
 *Both now... Theotokion:*
 Having hope in thee, I fear not the assaults of demons; and having gained boldness in thee, I withstand the terrors of Satan, knowing that thou art the Good One Who through thunder terrifies the enemies.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Delivering me from the gloom of passions as from deep night, make my spirit worthy to keep early vigil, I pray Thee, in the light of the day of Thy commandments, O Christ!
 
 *Troparia:*
@@ -283,7 +283,7 @@ Guided by the Spirit, named a son of the Most High, John was illuminated through
 *Both now... Theotokion:*
 All thy glory is within, O King's Daughter: adorned and arrayed, thou standest before the most pure throne; whence shining brighter than the sun, look down upon us with the rays of thy goodness, that we may unceasingly sing of thy power, O Virgin Mother!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Encompassed with many sins, receive me, O Lover of mankind, who fall down before Thy compassions, as Thou didst the Prophet, O Lord, and save me!
 
 *Troparia:*
@@ -315,7 +315,7 @@ Beholding with noetic eyes the choir of ascetics gathered in mind, come, O peopl
 *Ikos:*
 Who can praise Thy saints one by one, O Good One? I will number them and they shall be multiplied above the sand; but do Thou Thyself, O Master Christ, Who countest the multitude of the stars and callest them all by name, receive the prayers of them all for us, and show Thy compassions upon Thy people: for we know that they have much boldness before Thy majesty, and intercede with Thee as unceasing pleaders for our souls!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 O Hebrew children in the furnace, Who didst preserve for her who bore Thee her virginity after childbearing: blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -340,7 +340,7 @@ The Holy Spirit assists our spirit, O God-bearing fathers, for ye are the childr
 *Both now... Theotokion:*
 The Holy Spirit came upon Thee, and the power of the Most High overshadowed Thee, showing Thee to be an honorable Mother even after childbearing: delivered through whom from the servitude of the stranger, all generations bless Thee, for the blessed God of our fathers hath beatified Thee!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Who was glorified on the holy mountain, and in the bush revealed unto Moses the mystery of the Ever-Virgin through fire: praise the Lord, and supremely exalt Him unto all ages!
 
 *Troparia:*

@@ -2,10 +2,10 @@
 
 ...Behold, Christ has prepared Himself to stand before Jerusalem; all ye who dwell in the mountains and in the deserts, assemble yourselves, ye monks, to meet Him with joy, with all your branch-bearing![^2992]
 
-*Heirmos:*
+*Irmos:*
 *Dispel the darkness of my soul, O Giver of light, Christ God, Who didst drive away the prince of darkness from the depths of the abyss; and grant unto me the light of Thy commandments, O Word, that waking at dawn I may glorify Thee!*[^2993]
 
-*Ode 8. Heirmos: Earth and all that is therein...*[^2994]
+*Ode 8. Irmos: Earth and all that is therein...*[^2994]
 
 *Troparion:*
 Having the resurrection and the life, why weep ye bitterly, O affectionate women? He goes to revive His close friend, by His resurrection proclaiming the rising of all, the only Benefactor![^2995]
@@ -19,7 +19,7 @@ When Thou wast drawing near to Bethany, Hades, the enemy, perceived the tread of
 *Theotokion:*
 Sacred voices of the Prophets proclaim thee figuratively: Door, and Mountain, and Shadow, Holy Earth, Radiant Cloud, from whom upon them that are in darkness and sitting in the shadow, has shone forth the Sun of righteousness, O Virgin, the only Giver of light![^2998]
 
-*Another [Canon]. Heirmos: Angels and the heavens upon the throne...*[^2999]
+*Another [Canon]. Irmos: Angels and the heavens upon the throne...*[^2999]
 
 *Troparion:*
 A pair of disciples is sent to bring the colt unto Him Who sits upon the clouds, Whom they hymn and supremely exalt unto the ages![^3000]
@@ -41,10 +41,10 @@ Thou alone corruptionlessly givest birth; thou alone dost nurse an Infant, being
 *Glory to Thee, our God, glory to Thee.*
 With plantations of virtues, and sensibly with branches, as twofold let us all prepare to receive Christ, borne upon a colt, Whom we supremely exalt unto all ages![^3004]
 
-*We praise, bless, and worship the Lord, singing the Heirmos:*
+*We praise, bless, and worship the Lord, singing the Irmos:*
 *Ye Angels and Heavens, bless, hymn, and supremely exalt unto all ages Him Who sits upon the throne of glory, and is unceasingly glorified as God!*[^3005]
 
-*Ode 9. Heirmos: For He that is mighty has done to me...*[^3006]
+*Ode 9. Irmos: For He that is mighty has done to me...*[^3006]
 
 *Troparion:*
 Behold, He has proclaimed beforehand: We go up with Jesus to the Holy City; into the hands of murderers I shall truly be betrayed to the Cross, and I shall be slain in the flesh![^3007]
@@ -62,7 +62,7 @@ Awesome is thy childbearing, O Mother of God, Mother of Christ; therefore...[^30
 
 ...therefore all generations of generations faithfully bless thee and purely glorify thee unto ages. Amen.[^3011]
 
-*Another [Canon]. Heirmos: That which was made manifest upon the mountain...*[^3012]
+*Another [Canon]. Irmos: That which was made manifest upon the mountain...*[^3012]
 
 *Troparion:*
 Now sending the disciples, Christ said: Having untied the colt for Me, bring it for Me to sit upon, that I may break down the irrationality of the nations, and subdue them as the Son to the Father![^3013]
@@ -80,7 +80,7 @@ Rejoice, Palace of the King of all, through whom the Heavenly Kingdom was opened
 *Glory to Thee, our God, glory to Thee.*
 Ye that are in deserts, and mountains, and dens, come, gather yourselves together with us bearing branches, to meet the King and Master, for He comes to save our souls![^3017]
 
-*Katavasia Heirmos:*
+*Katavasia Irmos:*
 *That which was made manifest upon the Mountain to the Lawgiver through fire and the bush: the birthgiving of her that has come for the salvation of us faithful, with unceasing hymns we magnify!*[^3018]
 
 *Then: It is truly meet... Say the Exapostilarion, Tone 2.*[^3019]

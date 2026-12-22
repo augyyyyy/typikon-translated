@@ -5,7 +5,7 @@ Clothed in material flesh through the immaterial fire of the Godhead, the Lord, 
 *Troparion of the Feast:*
 Washing away the filth of men, He is cleansed with them in the Jordan; having willed to be made like unto them while remaining that which He was, the Lord Who enlightens those in darkness: for He is glorified!
 
-*Another Canon of Saint Gregory,[^1233] Tone 5. Ode 1. Heirmos:*
+*Another Canon of Saint Gregory,[^1233] Tone 5. Ode 1. Irmos:*
 The horse and rider in the Red Sea, He that shatters battles with an exalted arm, Christ cast out; but Israel He saved, as they sang a song of victory.[^1234]
 
 *Troparion:*
@@ -23,7 +23,7 @@ By thy rich and wise word, O sacred initiate of mysteries, thou didst teach the 
 *Theotokion:*
 Let faith alone be accounted, and not demonstration, for thy sacred wonders surpassing understanding, O Virgin Mother of God; for thou didst give birth unto the incomprehensible God the Word, Who clothed Himself in humanity.
 
-*Another Canon of Saint Dometian,[^1236] Tone 1. Ode 1. Heirmos:*
+*Another Canon of Saint Dometian,[^1236] Tone 1. Ode 1. Irmos:*
 Thy victorious right hand is glorified in power in a manner befitting God; for it, O Immortal One, being all-powerful, shattered the adversaries, fashioning anew for the Israelites a path through the deep.[^1237]
 
 *Troparion:*
@@ -41,7 +41,7 @@ Wonderful Dometian, being lifted up little by little from the earth, came, walki
 *Theotokion:*
 Steeped in the births of the flesh, the union which the Lord received He fashioned into humanity from thy virginal blood, invincible against the battle lines of adversaries.
 
-*Canon of the Feast. Ode 3. Heirmos:*
+*Canon of the Feast. Ode 3. Irmos:*
 The Lord Who gives strength unto our kings, and exalts the horn of His anointed ones, is born of the Virgin, and comes unto baptism; unto Him let us, the faithful, cry aloud: There is none holy as our God![^1239]
 
 *Troparion of the Feast:*
@@ -50,7 +50,7 @@ Rejoice today, O Church of Christ, she that formerly was barren and grievously c
 *Troparion of the Feast:*
 With a great voice the Forerunner cries out in the wilderness: Prepare the ways for Christ, and make straight the paths for our God, crying out in faith: There is none holy as our God![^1241]
 
-*Canon of Saint Gregory. Ode 3. Heirmos:*
+*Canon of Saint Gregory. Ode 3. Irmos:*
 Thou Who didst establish the earth upon nothing by Thy command, and didst suspend what gravitates uncontrollably, establish Thy Church upon the immovable rock of Thy commandments, O Christ, Who alone art good and the Lover of mankind.[^1242]
 
 *Troparion:*
@@ -68,7 +68,7 @@ Traversing the boundary of the virtues, O Gregory, and setting ascents in thy he
 *Theotokion:*
 Thou, O Mother of God, didst ineffably give birth unto Him Who shone forth from the incorrupt Father, without maternal pangs; therefore we orthodoxly proclaim thee to be the Birthgiver of God, who didst bear the incarnate Word.
 
-*Canon of Saint Dometian. Ode 3. Heirmos:*
+*Canon of Saint Dometian. Ode 3. Irmos:*
 Thou Who alone knowest the weakness of human nature, and mercifully...
 
 === LEAF p203 ===
@@ -105,7 +105,7 @@ Adorned, O father, with the God-given anointing of the priesthood, thou didst ma
 *Both now... of the Feast, the same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже):*
 Unto Him Who was born of the Virgin Mary, and baptized in the Jordan by John: the Spirit descended upon Him, seen in the form of a dove. Therefore the Prophet with the angels cried aloud, saying: Glory to Thy coming, O Christ; glory to Thy kingdom; glory to Thy dispensation, O Thou Who alone art the Lover of mankind!
 
-*Canon of the Feast. Ode 4. Heirmos:*
+*Canon of the Feast. Ode 4. Irmos:*
 I heard, O Lord, Thy voice which Thou didst speak, the voice of one crying in the wilderness,[^1248] when Thou didst thunder over many waters, bearing witness unto Thy Son; being wholly filled with the Spirit Who had descended, he cried aloud: Thou art Christ, the Wisdom and Power of God![^1249]
 
 *Troparion of the Feast:*
@@ -117,7 +117,7 @@ Moses, having shown the divine reverence which he possessed, drew near unto Thee
 *Troparion of the Feast:*
 Performing the spiritual wisely and honored with speech, I am ashamed before inanimate things; for if I baptize Thee, a mountain smoking with fire shall accuse me, and the sea that fled in twain, and this Jordan that turned back:[^1252] for Thou art Christ, the Wisdom and Power of God!
 
-*Canon of Saint Gregory. Ode 4. Heirmos:*
+*Canon of Saint Gregory. Ode 4. Irmos:*
 Perceiving Thine emptyings befitting God, Habakkuk cried out unto Thee with trembling, O Christ, looking ahead: Thou hast come for the salvation of Thy people, to save Thine anointed ones![^1253]
 
 *Troparion:*
@@ -135,7 +135,7 @@ Christ the Good, showing forth all the forms of the virtues in mysteries...
 *Theotokion:*
 Without confusion didst thou conceive incorruptibly in thy womb, and didst give birth before travail, and after childbirth didst remain a virgin, having borne God in the flesh.
 
-*Canon of Saint Dometian. Ode 4. Heirmos:*
+*Canon of Saint Dometian. Ode 4. Irmos:*
 Habakkuk, having perceived with farsighted eyes the mountain overshadowed by God's grace, proclaimed that the Holy One of Israel should come forth from thee, for our salvation and renewal.[^1256]
 
 *Troparion:*
@@ -150,7 +150,7 @@ Having broken away from all malice and with diligence from temporal love, O fath
 *Theotokion:*
 The Word, being invisible God, having received visible human nature from a woman, accomplishes and cleanses in the river; He Who is a stranger to sin cleanses the transgressions of the fallen.
 
-*Canon of the Feast. Ode 5. Heirmos:*
+*Canon of the Feast. Ode 5. Irmos:*
 Jesus, the Prince of Life, comes to loose the condemnation of Adam the first-formed; and needing no cleansing, as He is God, He cleanses the fallen one in the Jordan: wherein having slain the enmity, He grants peace which surpasses all understanding.[^1259]
 
 *Troparion of the Feast:*
@@ -159,7 +159,7 @@ When countless multitudes assembled to be baptized by John, he himself stood in 
 *Troparion of the Feast:*
 The Husbandman and Creator, standing in their midst, tests the hearts of all as He alone can do; and taking the purifying winnowing-fan in His hand, He all-wisely separates the threshing floor of the whole world: burning the unfruitful, He grants eternal life unto the fruitful.[^1261]
 
-*Canon of Saint Gregory. Ode 5. Heirmos:*
+*Canon of Saint Gregory. Ode 5. Irmos:*
 Thou Who clothest Thyself with light as with a garment, I awake early unto Thee, and unto Thee...
 
 === LEAF p206 ===
@@ -177,7 +177,7 @@ Most exceedingly didst thou refute the most godless Macedonius, who shamelessly 
 *Theotokion:*
 Having seedlessly given birth unto Christ, our Righteousness and Redemption, O Mother of God, thou didst make free from the curse the nature of our forefather.[^1265]
 
-*Canon of Saint Dometian. Ode 5. Heirmos:*
+*Canon of Saint Dometian. Ode 5. Irmos:*
 Thou Who hast enlightened the ends of the world with the radiance of Thy coming, O Christ, and illuminated them with Thy Cross, enlighten the hearts of those who orthodoxly hymn Thee with the light of the knowledge of God.
 
 *Troparion:*
@@ -192,7 +192,7 @@ Unto those who preached one composite nature in Christ, O speaker of divine thin
 *Theotokion:*
 Elisha sweetened the bitterness of the waters with salt; and Thy Son and God, O Mother of God, baptizing in water, took away the bitterness and pain of sin.[^1268]
 
-*Canon of the Feast. Ode 6. Heirmos:*
+*Canon of the Feast. Ode 6. Irmos:*
 The voice of the Word, the lamp of the Light, the dayspring of the Sun, the Forerunner in the wilderness cries aloud unto all people: Repent and be purified beforehand! For lo, Christ stands present, delivering the world from corruption.[^1269]
 
 *Troparion of the Feast:*
@@ -205,7 +205,7 @@ With the final fire Christ baptizes the adversaries, but not...
 === LEAF p207 ===
 ...not those who confess Him to be God; but by the Spirit He renews with the water of grace those who understand His Godhead, delivering them from transgressions.[^1271]
 
-*Canon of Saint Gregory. Ode 6. Heirmos:*
+*Canon of Saint Gregory. Ode 6. Irmos:*
 Raging with a soul-corrupting tempest, O Master Christ: calm the sea of passions, and bring me up from corruption, as Thou art compassionate.[^1272]
 
 *Troparion:*
@@ -220,7 +220,7 @@ Deeming the indivisible union of the Trinity to be a confusion, the god-fighting
 *Theotokion:*
 A Virgin gave birth, and having given birth remained pure: carrying in her arms Him Who upholds all things, as truly having carried Him, O Virgin Mother.
 
-*Canon of Saint Dometian. Ode 6. Heirmos:*
+*Canon of Saint Dometian. Ode 6. Irmos:*
 The uttermost deep hath compassed us, and there is none to deliver; we are accounted as sheep for the slaughter; save Thy people, O our God: for Thou art the strength of the weak and their restoration.[^1275]
 
 *Troparion:*
@@ -241,7 +241,7 @@ I am fallen into slothfulness, wretched as I am, and have fallen asleep unto dea
 === LEAF p208 ===
 ...the Glory of the universe worthily glorified, as a most faithful servant, as an all-wise teacher, as a friend and initiate, and as a steward of His traditions; whereof thou didst well preserve the anointing undefiled, O all-wise Gregory.[^1278]
 
-*Canon of the Feast. Ode 7. Heirmos:*
+*Canon of the Feast. Ode 7. Irmos:*
 When the pious youths were cast into the fiery furnace, the dewy breeze of the Spirit and the descent of the angel of God preserved them unharmed; therefore, bedewed in the flame, they sang thankfully: Blessed art Thou, O Lord God of our fathers, praised above all![^1279]
 
 *Troparion of the Feast:*
@@ -253,7 +253,7 @@ The cloud and the sea of old prefigured the marvel of divine baptism, wherein th
 *Troparion of the Feast:*
 All ye faithful, wherein we have received perfection, theologizing unceasingly with the angels, let us glorify the Father, and the Son, and the Holy Spirit; for lo, the Trinity is in consubstantial hypostases, yet one God, unto Whom we sing: Blessed art Thou, O Lord God, unto ages![^1282]
 
-*Canon of Saint Gregory. Ode 7. Heirmos:*
+*Canon of Saint Gregory. Ode 7. Irmos:*
 The Lord God of the fathers, praised above all, quenched the flame and bedewed the youths as they sang in unison: Blessed art Thou, O God![^1283]
 
 *Troparion:*
@@ -268,7 +268,7 @@ Thou didst proclaim the Father as the primal Mind and Cause, the Begetter of the
 *Theotokion:*
 O all-immaculate one, thou didst give birth unto the incarnate God, one hypostasis in two natures: unto Whom we all sing: Blessed art Thou, O God![^1285]
 
-*Canon of Saint Dometian. Ode 7. Heirmos:*
+*Canon of Saint Dometian. Ode 7. Irmos:*
 Let us, the faithful, contemplate thee as a spiritual furnace, O Mother of God; for as He that is praised above all saved the three youths, so the praised and supremely glorified God of the fathers renewed the whole world within thy womb.[^1286]
 
 === LEAF p209 ===
@@ -286,7 +286,7 @@ Divine Dometian cast down impious heresies, the teachings of Severus; and he mar
 *Theotokion:*
 Not departing from the Father's nature, the divine Word became incarnate of the Virgin; for He kept her unharmed, remaining undefiled in childbirth; and Christ receives the testimony from the Father, He that is supremely glorified unto ages.[^1289]
 
-*Canon of the Feast. Ode 8. Heirmos:*
+*Canon of the Feast. Ode 8. Irmos:*
 A most glorious mystery did the furnace of Babylon reveal, pouring forth dew, showing that the Jordan was about to receive the immaterial Fire in its streams, and to embrace the Creator baptized in the flesh: Whom people bless and exalt supremely unto all ages![^1290]
 
 *Troparion of the Feast:*
@@ -298,7 +298,7 @@ When the Baptist heard the Master's words, he stretched forth his hand with trem
 *Troparion of the Feast:*
 The manifestation of the Trinity took place at the Jordan; for the most divine Nature Itself, even the Father, cried aloud: "This is My beloved Son Who is baptized!" And the Spirit came unto His equal: Whom people bless and exalt supremely unto all ages![^1292]
 
-*Canon of Saint Gregory. Ode 8. Heirmos:*
+*Canon of Saint Gregory. Ode 8. Irmos:*
 Unto Thee, the Creator of all, the youths in the furnace, weaving a universal choir, sang: All ye works of the Lord, hymn the Lord, and exalt Him supremely unto all ages![^1293]
 
 *Troparion:*
@@ -319,7 +319,7 @@ The intelligible Light, having made His abode in thee, O father, set thee as an 
 *Theotokion:*
 Having given birth beyond understanding unto the Lord by a God-man word, and remaining a virgin: all ye works, let us worthily bless and exalt Him supremely unto all ages!
 
-*Canon of Saint Dometian. Ode 8. Heirmos:*
+*Canon of Saint Dometian. Ode 8. Irmos:*
 The youths of Israel in the furnace, shining brighter than gold with the beauty of piety in the furnace, said: Bless the Lord, all ye works of the Lord; hymn the Lord, and exalt Him supremely unto all ages![^1296]
 
 *Troparion:*
@@ -334,7 +334,7 @@ Thou wast an inexhaustible fountain of healings, O Dometian, a wellspring of dri
 *Theotokion:*
 The youths prefigured thee figuratively in the furnace, O Virgin, and Moses foreshadowed thee in the bush; and David, beholding thee who gavest birth without a man unto an Infant, the Lord of glory: Whom we exalt supremely unto all ages![^1299]
 
-*Canon of the Feast. Ode 9. Heirmos:*
+*Canon of the Feast. Ode 9. Irmos:*
 Every tongue is at a loss to praise thee worthily, and even an otherworldly mind is dazed to hymn thee, O Mother of God; yet being good, accept our faith, for thou knowest our divine love: for thou art the protectress of Christians, and thee do we magnify![^1300]
 
 *Troparion of the Feast:*

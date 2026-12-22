@@ -3,7 +3,7 @@
 Beholding her own Lamb upon the Cross, the unblemished Lady, lacking form or comeliness, weeping cried aloud: Woe is me! Whither hath Thy comeliness set, O sweetest One? Whither Thy magnificence? Whither the shining grace of Thy form, O my most beloved Son?
 
 *The Canon, whose acrostic is: "I will praise divine Theophylact in hymns." A work of Lord Theophanes.[^55] Tone 4.*  
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone is gloriously glorified.
 
@@ -19,7 +19,7 @@ To obtain the promised things, O blessed one, thou didst trample upon all earthl
 
 He Who was well-pleased to be born from thy womb, O Bride of God, is all desire: sweetness is He, and unwaning Light.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou art the confirmation of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.
 
@@ -51,7 +51,7 @@ Having fallen into multifaceted trials from enemies visible and invisible, held 
 
 The ewe-lamb, beholding the Lamb and Shepherd and Deliverer upon the Cross, cried aloud weeping, and bitterly wailing, shouted: The world indeed rejoices, receiving deliverance through Thee, but my womb burns, beholding Thy crucifixion which Thou endurest for the tender mercy of Thy loving-kindness, O long-suffering Lord! O abyss of mercy and inexhaustible fountain, have compassion, and grant remission of sins unto those who in faith hymn Thy divine passions!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I have heard, O Lord, the mystery of Thy dispensation, I considered Thy works, and I glorified Thy Godhead.
 
@@ -67,7 +67,7 @@ Waiting patiently thou didst endure, having venerated the image of Him Who set t
 
 Having been delivered from the debt of sin by thy childbearing, O all-unblemished one, with joy we send up a hymn unto thee, O Bride of God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Rising early we cry aloud unto Thee: Save us, O Lord, for Thou art our God, and we know no other besides Thee.
 
@@ -85,7 +85,7 @@ Having traversed the narrow path, O Theophylact, thou didst attain unto the broa
 
 Those who do not know thee as the Birthgiver of God, O Mother of God, shall not see the Light that was born of thee, O all-pure one.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Grant me a radiant robe, Thou Who deckest Thyself with light as with a garment, O greatly merciful Christ our God.
 
@@ -105,7 +105,7 @@ Comely beyond all the sons of men is Thy Son, O all-pure one, in the beauty of t
 
 Thou didst appear as a radiant luminary at the ends of the earth, O hierarch Theophylact: having proclaimed the Word consubstantial with the Father and the Spirit, thou didst elucidate the council of the divine fathers, and wast shown forth as a well-pleaser of the Trinity; before Whom standing, pray unceasingly for us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Hebrew youths in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages.
 
@@ -121,7 +121,7 @@ He Who fashioned the hearts of men singly,[^57] O God-bearer, knew the divine na
 
 Unto thee do I now flee, O Birthgiver of God, and unto thy covering and divine protection, praying to be delivered from grievous transgressions, O blessed, all-pure one, who didst bear God in the flesh.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The Chaldean tyrant furiously kindled the furnace sevenfold for the godly; but seeing them saved by a higher power, he cried aloud unto the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye people, supreme exalt Him unto all ages!
 
@@ -138,7 +138,7 @@ Radiantly is thy memory celebrated now, O God-bearer, shining with the light of 
 
 O most pure Mother of God, destroy the wounds of my soul and the sinful arrows, having borne God Who is over all from virginal and unwedded loins, O pure Maiden; Whom youths bless, priests hymn, and people supreme exalt unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Truly do we confess thee to be the Birthgiver of God, saved through thee, O pure Virgin, magnifying thee with the bodiless choirs.
 
@@ -250,7 +250,7 @@ David prophetically cried aloud in the Psalms: "We went through fire and water, 
 === LEAF p49 === (Fol. 24r)
 
 *The first Canon, whose acrostic is: "I hymn the God-crowned regiment of martyrs." A work of John the Monk.[^68] Tone 2.*  
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Come, ye people, let us sing a song unto Christ God, Who divided the sea and guided the people whom He brought out of Egyptian bondage, for He is glorified.
 
@@ -266,7 +266,7 @@ Those who are in Christ, having hated the flesh and the world, put off the old m
 
 Who can worthily tell of thy conception surpassing reason? For thou didst bear God in the flesh, O all-pure one, Who appeared as the Savior of us all.
 
-*Another Canon, whose acrostic is: "I hymn the God-crowned regiment of martyrs." A work of Lord Theophanes.[^69] Tone 2, the same Heirmos.*  
+*Another Canon, whose acrostic is: "I hymn the God-crowned regiment of martyrs." A work of Lord Theophanes.[^69] Tone 2, the same Irmos.*  
 *Troparia:*
 
 O forty martyrs, through your prayers make good things bountiful unto us now, who with pure love of heart call upon you!
@@ -280,7 +280,7 @@ O indestructible ramparts of piety and unshakable bulwarks of the Church, ye for
 Supernaturally thou didst bear the Creator and Lord Who is over all, Who became flesh for the sake of us men, O Virgin Birthgiver of God, unwedded Mother!
 
 *Katavasia: "I will open my mouth..."*  
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who hymn Thee!
 
@@ -298,7 +298,7 @@ Being unsparingly struck with stones by the tyrant's command, the stones, by the
 
 Without seed thou didst conceive God in thy womb, and didst bear Him ineffably incarnate, upon Whom the heavenly hosts dare not gaze, O pure Ever-Virgin!
 
-*Another Canon, the same Heirmos:*  
+*Another Canon, the same Irmos:*  
 *Troparia:*
 
 O martial host of martyrs and united choir, crown-bearing martyrs, standing before the Sovereign Lady, ever save those who praise you!
@@ -319,7 +319,7 @@ Having assembled as soldiers for Christ, O martyrs, having cast down the enemy t
 
 Having fallen into multifaceted trials from enemies visible and invisible, held fast by the tempest of my numberless sins, and fleeing unto thy warm protection and covering, O pure one, I take refuge in the haven of thy goodness; therefore, O all-pure one, fervently entreat Him Who was incarnate from thee without seed on behalf of all thy servants who unceasingly pray unto thee, O all-pure Birthgiver of God, entreating Him ever to grant remission of sins unto those who worthily hymn thy glory.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I have heard, O Lord, the report of Thy dispensation, and I glorified Thee, O only Lover of mankind!
 

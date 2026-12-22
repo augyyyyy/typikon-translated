@@ -7,18 +7,18 @@
 [^38]: Tone 8 melodic model (*Podoben*) *Премꙋ́дрости и҆ ра́зꙋма* (*Of Wisdom and Understanding*, Greek *Τὴν σοφίαν καὶ λόγον*).
 [^39]: Matthew pericope 34 (Matthew 9:36–10:8), the appointed Matins Gospel for an Apostle, recounting Christ's compassion for the multitude and His commissioning of the Twelve Apostles with power over unclean spirits and infirmities.
 [^40]: The rubrical distribution for the Matins Canons: four troparia are sung from the canon of the Theotokos (drawn from the Oktoechos or the Theotokion appendix), and eight troparia are sung from the canon of the Apostle.
-[^41]: Ode 1 Heirmos of Tone 8, *Пѣ́снь возсле́мъ лю́дїе* (*Let us send up a song, O ye peoples*, Greek *ᾎσμα ἀναπέμψωμεν λαοί*).
-[^42]: Ode 3 Heirmos of Tone 8, *Нѣ́сть ст҃ъ ꙗ҆́кѡ Гдⷭ҇ь* (*There is none holy like the Lord*, Greek *Οὐκ ἔστιν ἅγιος ὡς ὁ Κύριος*).
+[^41]: Ode 1 Irmos of Tone 8, *Пѣ́снь возсле́мъ лю́дїе* (*Let us send up a song, O ye peoples*, Greek *ᾎσμα ἀναπέμψωμεν λαοί*).
+[^42]: Ode 3 Irmos of Tone 8, *Нѣ́сть ст҃ъ ꙗ҆́кѡ Гдⷭ҇ь* (*There is none holy like the Lord*, Greek *Οὐκ ἔστιν ἅγιος ὡς ὁ Κύριος*).
 [^43]: Tone 3 melodic model (*Podoben*) *Бж҃е́ственныя вѣ́ры* (*Of the divine faith*, Greek *Θείας πίστεως*).
 [^44]: The Cross-Theotokion (*Staurotheotokion*) appointed following the Kathisma/Sessional Hymn after Ode 3 when the service is sung without a Polyeleos on Wednesday or Friday.
-[^45]: Ode 4 Heirmos of Tone 8, *И҆з̾ горы̀ приосѣне́нныя Сло́ве* (*From the mountain overshadowed, O Word*, Greek *Ἐξ ὄρους κατασκίου, Λόγε*).
-[^46]: Ode 5 Heirmos of Tone 8, *Ѡ҆ но́щи невѣ́дѣнїя* (*Out of the night of ignorance*, Greek *Ἐκ νυκτὸς ἀγνοίας*).
-[^47]: Ode 6 Heirmos of Tone 8, *Ри́зꙋ мнѣ̀ пода́ждь свѣ́тлꙋ* (*Grant me a robe of light*, Greek *Χιτῶνά μοι παράσχου φωτεινόν*).
+[^45]: Ode 4 Irmos of Tone 8, *И҆з̾ горы̀ приосѣне́нныя Сло́ве* (*From the mountain overshadowed, O Word*, Greek *Ἐξ ὄρους κατασκίου, Λόγε*).
+[^46]: Ode 5 Irmos of Tone 8, *Ѡ҆ но́щи невѣ́дѣнїя* (*Out of the night of ignorance*, Greek *Ἐκ νυκτὸς ἀγνοίας*).
+[^47]: Ode 6 Irmos of Tone 8, *Ри́зꙋ мнѣ̀ пода́ждь свѣ́тлꙋ* (*Grant me a robe of light*, Greek *Χιτῶνά μοι παράσχου φωτεινόν*).
 [^48]: The proper kontakion of the commemorated apostle is taken from the Menaion when appointed in the Typikon; otherwise the general kontakion of Tone 4 (*Ꙗ҆́кѡ ѕвѣздꙋ̀ пресвѣ́тлꙋю* / *As a most radiant star*) is sung.
 [^49]: Tone 4 melodic model (*Podoben*) *Ꙗ҆ви́лся є҆сѝ дне́сь* (*Thou hast appeared today*, Greek *Ἐπεφάνης σήμερον*).
-[^50]: Ode 7 Heirmos of Tone 8, *Ѻ҆́троцы є҆вре́йстїи въ пещѝ* (*The Hebrew youths in the furnace*, Greek *Παῖδες Ἑβραίων ἐν καμίνῳ*).
-[^51]: Ode 8 Heirmos of Tone 8, *Мꙋсікі́йскимъ ѻ҆рга́нѡмъ согласꙋ́ющимъ* (*While the musical instruments sounded in harmony*, Greek *Μουσικῶν ὀργάνων συμφωνούντων*).
-[^52]: Ode 9 Heirmos of Tone 8, *Вои́стиннꙋ Бцⷢ҇у тя̀ и҆сповѣ́дꙋемъ* (*Truly we confess thee to be the Birthgiver of God*, Greek *Κυρίως Θεοτόκον*).
+[^50]: Ode 7 Irmos of Tone 8, *Ѻ҆́троцы є҆вре́йстїи въ пещѝ* (*The Hebrew youths in the furnace*, Greek *Παῖδες Ἑβραίων ἐν καμίνῳ*).
+[^51]: Ode 8 Irmos of Tone 8, *Мꙋсікі́йскимъ ѻ҆рга́нѡмъ согласꙋ́ющимъ* (*While the musical instruments sounded in harmony*, Greek *Μουσικῶν ὀργάνων συμφωνούντων*).
+[^52]: Ode 9 Irmos of Tone 8, *Вои́стиннꙋ Бцⷢ҇у тя̀ и҆сповѣ́дꙋемъ* (*Truly we confess thee to be the Birthgiver of God*, Greek *Κυρίως Θεοτόκον*).
 [^53]: Melodic model (*Podoben*) of the Exapostilarion, *Дх҃омъ прозря̀* (*Having seen in spirit*).
 [^54]: Tone 4 melodic model (*Podoben*) *Ꙗ҆́кѡ до́блѧ въ мꙋ́ченицѣхъ* (*As one noble among the martyrs*, Greek *Ὡς γενναῖον ἐν μάρτυσιν*).
 [^55]: 1 Corinthians pericope 131 (1 Corinthians 4:9–16), the appointed Divine Liturgy Epistle for an Apostle, depicting the apostolic calling as "fools for Christ's sake" and "the offscouring of all things."
@@ -37,12 +37,12 @@
 [^68]: Tone 3 melodic model (*Podoben*) *Бж҃е́ственныя вѣ́ры* (*Of the divine faith*, Greek *Θείας πίστεως*).
 [^69]: Luke pericope 50 (Luke 10:1–15), the appointed Matins Gospel for the Apostles, recounting Christ's commissioning of the Seventy Disciples to preach the Kingdom of God.
 [^70]: The rubrical distribution for the Matins Canons: four troparia are sung from the canon of the Theotokos and eight from the canon of the Apostles.
-[^71]: Ode 1 Heirmos of Tone 4, *Мо́ря чермнꙋ́ю пꙋчи́нꙋ* (*Having traversed the deep of the Red Sea*, Greek *Ἄισομαί σοι Κύριε* / *Θαλάσσης τὸ ἐρυθραῖον πέλαγος*).
-[^72]: Ode 3 Heirmos of Tone 4, *Весели́тся ѡ҆ тебѣ̀ цр҃ковь твоѧ̀ Хрⷭ҇тѐ* (*Thy Church rejoices in Thee, O Christ*, Greek *Εὐφραίνεται ἐπὶ σοὶ ἡ Ἐκκλησία σου*).
+[^71]: Ode 1 Irmos of Tone 4, *Мо́ря чермнꙋ́ю пꙋчи́нꙋ* (*Having traversed the deep of the Red Sea*, Greek *Ἄισομαί σοι Κύριε* / *Θαλάσσης τὸ ἐρυθραῖον πέλαγος*).
+[^72]: Ode 3 Irmos of Tone 4, *Весели́тся ѡ҆ тебѣ̀ цр҃ковь твоѧ̀ Хрⷭ҇тѐ* (*Thy Church rejoices in Thee, O Christ*, Greek *Εὐφραίνεται ἐπὶ σοὶ ἡ Ἐκκλησία σου*).
 [^73]: Tone 8 melodic model (*Podoben*) *Премꙋ́дрости и҆ ра́зꙋма* (*Of Wisdom and Understanding*, Greek *Τὴν σοφίαν καὶ λόγον*).
 [^74]: Cross-Theotokion (*Staurotheotokion*) following the Kathisma/Sessional Hymn after Ode 3.
-[^75]: Ode 4 Heirmos of Tone 4, *Вознесе́на тя̀ ви́дѣвши цр҃ковь* (*Beholding Thee lifted up upon the Cross*, Greek *Ἐπαρθέντα σε ἰδοῦσα ἡ Ἐκκλησία*).
-[^76]: Ode 5 Heirmos of Tone 4, *Ты̀ Гдⷭ҇и мо́й свѣ́тъ въ мі́ръ прише́лъ є҆сѝ* (*Thou, O my Lord, didst come into the world as a light*, Greek *Σὺ Κύριέ μου φῶς εἰς τὸν κόσμον ἐλήλυθας*).
-[^77]: Ode 6 Heirmos of Tone 4, *Пожрꙋ́ ти со гла́сомъ хвале́нїя Гдⷭ҇и* (*I will sacrifice unto Thee with the voice of praise, O Lord*, Greek *Θύσω σοι, μετὰ φωνῆς αἰνέσεως Κύριε*).
+[^75]: Ode 4 Irmos of Tone 4, *Вознесе́на тя̀ ви́дѣвши цр҃ковь* (*Beholding Thee lifted up upon the Cross*, Greek *Ἐπαρθέντα σε ἰδοῦσα ἡ Ἐκκλησία*).
+[^76]: Ode 5 Irmos of Tone 4, *Ты̀ Гдⷭ҇и мо́й свѣ́тъ въ мі́ръ прише́лъ є҆сѝ* (*Thou, O my Lord, didst come into the world as a light*, Greek *Σὺ Κύριέ μου φῶς εἰς τὸν κόσμον ἐλήλυθας*).
+[^77]: Ode 6 Irmos of Tone 4, *Пожрꙋ́ ти со гла́сомъ хвале́нїя Гдⷭ҇и* (*I will sacrifice unto Thee with the voice of praise, O Lord*, Greek *Θύσω σοι, μετὰ φωνῆς αἰνέσεως Κύριε*).
 [^78]: When the Menaion appoints a proper kontakion for the commemorated apostles, it is sung; otherwise the general kontakion of Tone 4 (*Ло́зїе ꙗ҆ви́стеся* / *Ye appeared as branches*) is used.
 [^79]: The common dismissal kontakion for Two and Many Apostles, Tone 4 (*Ло́зїе ꙗ҆ви́стеся Хрⷭ҇то́ва вїногра́да мꙋ́дрїи* / *Ye appeared as branches of the vine of Christ, O wise ones*).

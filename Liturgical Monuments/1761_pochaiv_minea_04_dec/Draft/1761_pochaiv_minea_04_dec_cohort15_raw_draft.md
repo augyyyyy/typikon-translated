@@ -51,7 +51,7 @@ Beholding Christ, the Lover of mankind, crucified, O all-pure one, and His side 
 
 *Tone 6. By Theophanes.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Traversing the deep on foot as if upon dry land with footsteps, Israel, beholding Pharaoh the persecutor drowning, cried aloud: Let us sing a song of victory unto God!
 
@@ -67,7 +67,7 @@ Having in a manner befitting God exposed the deceit of godlessness, O passion-be
 
 The uncircumscribable Word, circumscribed in the body, thou didst bear, O pure one; Whom pray to deliver from afflictions and from the onset of passions those who glorify thee.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
@@ -99,7 +99,7 @@ Tossed by passionate surges, I, senseless, O pure one, cry unto thee fervently: 
 
 The Virgin and Ewe-lamb, beholding upon the Cross the Lamb Who was born of her without seed, and pierced with a spear, wounded with the arrows of grief, cried out, painfully exclaiming: What is this new mystery? How dost Thou die, Who art the only Lord of life? Therefore arise, raising up the fallen forefather.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Christ is my power, God and Lord, the honorable Church sings in a manner befitting God, crying out from a pure mind: feasting in the Lord!
 
@@ -115,7 +115,7 @@ Adorned with wounds of contests, thou didst make thy soul brighter than the radi
 
 A husbandless Mother, an immaculate Virgin, an undefiled Maiden, we know thee alone among women: O blessed Mary, the restoration of men.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 With Thy divine light, O Good One, illuminate, I pray, the souls of those who awake early unto Thee with love, to know Thee, O Word of God, as the true God, Who callest us from the gloom of sin.
 
@@ -134,7 +134,7 @@ Loving to die for Christ Who openly loved thee, O martyr Philemon, thou didst ac
 
 Save those who from the soul piously confess thee as the Birthgiver of God: for we have acquired thee as an invincible protectress, the true Birthgiver of God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Beholding the sea of life surging with the tempest of temptations, I flee unto Thy calm haven, crying unto Thee: Lead up my life from corruption, O Most Merciful One!
 
@@ -154,7 +154,7 @@ He Who is higher than all noetic, as God, and visible creation, being incarnate 
 
 Champions of the pious faith, having spat upon the wicked tormentor, ye exposed his beast-like bloodshed; and ye conquered his furious opposition, strengthened by the help of Christ, O Thyrsus and Leucius, praying for us with those who suffered with you.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The angel made the furnace dew-bearing unto the pious youths, but the command of God burning the Chaldeans persuaded the tormentor to cry: Blessed art Thou, O God of our fathers!
 
@@ -173,7 +173,7 @@ Ye shook the foundations of deceit, showing forth an unshakable resolve and a co
 
 Beyond word is thy conception, O Bride of God, for thou didst bear God the Word, Who delivers every man from irrationality, and grants a word to cry: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Out of the flame Thou didst pour forth dew unto the pious, and didst consume the sacrifice of the righteous with water: for Thou dost all things, O Christ, only by willing: Thee do we supremely exalt unto all ages!
 
@@ -189,7 +189,7 @@ Having shown forth the enemy's power sunken by the depth of thy courage and endu
 
 Confessing thee as the true Birthgiver of God, as the angel we cry unto thee: Rejoice! For thou alone didst bear joy upon the earth, O rejoiced one, pure, blessed.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 It is not possible for men to see God, upon Whom the angelic ranks dare not gaze; but through thee, O all-pure one, the incarnate Word was manifested unto men: Whom magnifying, together with the heavenly hosts, we call thee blessed!
 
@@ -252,7 +252,7 @@ As a fellow-converser with the bodiless hosts, and a companion of all the venera
 
 
 === LEAF p149 ===
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Let us all sing a song of victory unto God Who wrought marvelous wonders with a high arm, and saved Israel, for He hath been glorified!
 
@@ -270,7 +270,7 @@ As a fiery throne thou bearest the Creator; as an animate bridal chamber and a f
 
 *Another Canon, of the Venerable, in the same Tone.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Christ is born, glorify Him! Christ from heaven, meet Him! Christ on earth, be ye exalted! Sing unto the Lord, all the earth, and with gladness sing praises, O ye people, for He hath been glorified!
 
@@ -286,7 +286,7 @@ By most numerous labors thou didst obtain the Kingdom on high, living as one bod
 
 Taking my corruptible flesh from thy blood, O Bride of God, the Bodiless One of His own will lay in a manger: this flesh which He assumed, the All-Good One, God's Mother, deifies through His union therewith.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Let my heart be established in Thy will, O Christ God, Who didst establish the second heaven above the waters, and founded the earth upon the waters, O Almighty One!
 
@@ -305,7 +305,7 @@ Shown forth as the most sacred among priests, and the most steadfast martyr amon
 
 Thou didst bud forth Christ as the rod of strength, wherewith we are established: for the rod of Aaron that once budded prefigured thee, O unwrought earth, pure dove, ever-virgin.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 Unto the Son begotten of the Father incorruptibly before the ages, and in the last times incarnate of the Virgin without seed, unto Christ God let us cry aloud: Thou Who hast exalted our horn, holy art Thou, O Lord!
 

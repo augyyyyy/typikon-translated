@@ -23,7 +23,7 @@ O venerable one, the multitude of monks having formed a choir in praise at thy m
 O venerable and wonderworking father Prochor, who in famine didst feed the hungry with bread from herbs and salt from ashes: do thou also nourish us with spiritual food, praying Christ God for our souls!
 
 *Canon, Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The wonderworking rod of Moses, striking the sea crosswise and dividing it, once engulfed the chariot-driver Pharaoh, but saved the fleeing Israelite as a foot-traveler, as he sang a song unto God![^209]
 
 *(Right page — Folio 59 recto, running header: TO PROCHOR THE WONDERWORKER OF THE CAVES:)*
@@ -40,7 +40,7 @@ Having taken upon thyself the good yoke of abstinence, O divinely-wise one, thou
 *Both now... Theotokion:*
 O Mother of God, guide us who walk in the broad way and run by pleasures into the abyss of hell, unto the narrow way leading unto blessed life: for behold, thy gathered servants today fall down before thee, offering prayers!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Christ, Who in the beginning established the heavens with understanding, and founded the earth upon the waters: establish me upon the rock of Thy commandments, for there is none holy save Thee, the only Lover of mankind![^210]
 
 *Troparia:*
@@ -63,7 +63,7 @@ Emulating the great fathers, thou didst dearly love the utmost asceticism, for b
 *Glory... Both now... Theotokion:*
 We call thee blessed who didst bless the human race, and we glorify thee who didst transcend all creation, honoring in hymns thy seedless conception and thine ineffable childbearing, O Mother, Mother, pure Virgin!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who leaving not the Father's bosom, didst visit our poverty: therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind![^211]
 
 *Troparia:*
@@ -80,7 +80,7 @@ Not secretly, but openly bringing hymns of praise, fainting with spiritual hunge
 Who that flees unto thee departs from thee ashamed, O pure Virgin? Or who that asks receives not of thy goodness, O Lady? Therefore we also, believing and confessing this, offer supplication unto thee, O Queen: grant unto us thy compassions, as being the good Mother of the Good One!
 
 *(Right page — Folio 60 recto, running header: TO PROCHOR THE WONDERWORKER OF THE CAVES:)*
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Why hast Thou cast me off from Thy presence, O unwaning Light, and why hath a strange darkness covered me, the wretched one? But turn me back, and guide my paths unto the light of Thy commandments, I pray Thee![^212]
 
 *Troparia:*
@@ -96,7 +96,7 @@ Many enemies hating us have risen up against us, striving to deprive us of spiri
 *Both now... Theotokion:*
 The adversary enemy, envying thy flock, ever stirs up war against us; but do thou, O most pure one, as Mother of the Holy King, forbid him, and direct our paths unto the commandments of the Lord, we pray thee!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee: for unto Thee have I cried, and give ear unto me, O God of my salvation![^213]
 
 *Troparia:*
@@ -116,7 +116,7 @@ A night of slothfulness holds me fast, and I walk in the darkness of estrangemen
 *Kontakion, Tone 2:*
 Wasting thy flesh with the abstinence of herbs, O holy one, being deprived of human food, herbs and grass were in place of bread for thee, and thou wast fed with ashes as with salt, O wonderworking Prochor; seeing which, the Lord transformed the herbs into bread and the ashes into salt, wherewith thou didst feed a multitude of the hungry; therefore we honor and bless thee![^214]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The fire of the descent of God in Babylon was once ashamed; therefore the youths in the furnace, dancing with joyful foot as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers![^215]
 
 *Troparia:*
@@ -133,7 +133,7 @@ Having lived in holiness and ordered this life well, thou didst reach a blessed 
 I have not emulated those who lived in holiness, but have spent my life in slothfulness; drawing near unto the end and reflecting upon it, unto whom wilt thou look, O my soul? Having the Mother of God as mine only hope, cry aloud: O Lady, help me, and deliver me from eternal condemnation!
 
 *(Right page — Folio 61 recto, running header: TO PROCHOR THE WONDERWORKER OF THE CAVES:)*
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Chaldean tormentor furiously kindled the furnace sevenfold for the godly; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, sing; ye people, exalt Him unto all ages![^216]
 
 *Troparia:*
@@ -149,7 +149,7 @@ Thy joyful departure to dwell with the heavenly ones filled all with mourning ev
 *Both now... Theotokion:*
 O thou who didst bear the cause of our joy and the rejoicing of all the venerable ones, by thine intercession account me worthy of eternal joy, O Mother of God, and account me worthy to glorify thy loving-kindness unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Heaven was amazed at this, and the ends of the earth marveled, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the hierarchies of angels and men magnify thee, O Mother of God![^217]
 
 *Troparia:*
@@ -207,7 +207,7 @@ Desiring to enjoy the splendors of the saints, thou didst settle in a dark cave,
 *Glory... Both now... Theotokion.*
 
 *Canon to the Venerable One, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 O Thou Who wast born of the Virgin, drown, I pray Thee, the threefold part of my soul in the depth of dispassion, as Thou didst the mighty captains of three,[^220] that like a timbrel in the mortification of the body I may sing a song of victory unto Thee!
 
 *Troparia:*
@@ -224,7 +224,7 @@ Thou didst distribute thy possessions unto the poor, O blessed one, and didst no
 *Both now... Theotokion:*
 Burdened with the yoke of sin, I come unto thee, O Mother of God, praying: take away my passionate torment, that at least from henceforth I may amend myself by repentance, and offer warm prayers and my contrite song unto thee, O Lady!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 From the heights Thou camest down willingly upon earth, O Thou Who art above all principality, and hast raised up lowly human nature from nethermost hell: for there is none holy save Thee, O Lover of mankind![^221]
 
 *Troparia:*
@@ -247,7 +247,7 @@ Mortifying thy flesh by abstinence, thou didst disregard corruptible food, satis
 *Glory... Both now... Theotokion:*
 Darkened by the sleep of slothfulness, I stretch forth my soul unto thee, O pure one; by thy wakeful prayer and unsearchable goodness raise me up unto hymnody, and grant help unto me who am in warfare!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 For the sake of the love of Thine image, O Bountiful One, Thou didst stand upon Thy Cross, and the nations melted away: for Thou, O Lover of mankind, art my strength and praise![^223]
 
 *Troparia:*
@@ -262,7 +262,7 @@ Wishing to darken thy mind, O holy one, the devil came with a darkness of bright
 Having a mind darkened by passions, I am held fast by many sins; but unto thee do I pray, who beyond mind didst bear the Light of the whole world: take up the weapon of thy power, O Mother of God, and stand by me for help, that I may see the light of true knowledge of God!
 
 *(Right page — Folio 64 recto, running header: TO ISAAC THE RECLUSE OF THE CAVES:)*
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Make the light of Thy commandments to shine upon me, O Lord, for my spirit rises early unto Thee, and sings to Thee: for Thou art our God, unto Thee I flee, O King of peace![^224]
 
 *Troparia:*
@@ -278,7 +278,7 @@ The venerable fathers carried thee out before the cave, terrified by the enemy's
 *Both now... Theotokion:*
 Having a heart wounded by the darkness of demonic assaults, unto thee do I pray, O Lady: apply the good plaster of mercy unto it, and save my darkened soul from falling: for thee alone do I have as a swift visitation, O Queen of light!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Engulfed in the tempest of sin, as in the belly of the sea-monster, with the Prophet I cry unto Thee: Lead up my life from corruption, O Lord, and save me![^225]
 
 *Troparia:*
@@ -298,7 +298,7 @@ Glory to thee, O Mother of God, refuge of the faithful: for through thee the fal
 *Kontakion, Tone 5:*
 Having cast down the deception of the enemy, and shone forth radiantly in fasting, come, ye faithful, let us praise Isaac the victorious, who shone forth as gold in temptations, and enlightens the hearts of those who faithfully flee unto him, praying unceasingly unto the Lord for our souls![^226]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Deliver us not up unto the end for Thy name's sake, and destroy not Thy covenant, and take not away Thy mercy from us, O Lord God of our fathers, praised above all unto ages![^227]
 
 *Troparia:*
@@ -315,7 +315,7 @@ Having formerly found grace after the demonic deception, again thou didst attain
 *Both now... Theotokion:*
 Darkened by holy folly through demonic wiles, and doing things unseemly, I transgress the commandments of my Lord; but do thou, O pure Mother, grant me understanding, that I may discern the right way, and escaping the hand of Belial who hunts me, I may praise thee unto the ages!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Who was nailed in the flesh upon the Cross, and showed forth a weapon of salvation unto us: ye youths, exalt Christ our God unto all ages![^228]
 
 *Troparia:*
@@ -328,7 +328,7 @@ Many times the demons assaulted thee, O father, calling thee their own, because 
 *Both now... Theotokion:*
 Tempted by the assaults of fierce passions, unto thy protection do I flee, O all-immaculate Virgin: for the sake of thy venerable Isaac, cover me, and save me from these assaults, that I may exalt thee with Christ unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 All of us magnify Thy love for mankind, O Christ our Savior, the glory of Thy servants and crown of the faithful, Who hast magnified the memory of her that bare Thee![^229]
 
 *Troparia:*
@@ -375,24 +375,24 @@ Save Thy servants from misfortunes, O most holy Mother of God!
 ### Notes
 
 [^208]: Saint Prochor the Lebednik (Orache-Eater / Goosefoot-Eater), monk of the Kyiv Caves Monastery (d. February 10, 1107). During the severe famine in Rus' brought on by Polovtsian raids, he gathered wild orache (*Atriplex*, Church Slavonic *loboda*), rubbed it into flour with his hands, and baked loaves to feed the starving inhabitants of Kyiv; during the salt embargo imposed by Prince Svyatopolk Izyaslavich, he miraculously transformed wood ashes into pure salt. See Kyiv Caves Paterikon, Discourse 31.
-[^209]: Melodic model: Tone 8 Heirmos: *The chariot-driver Pharaoh* (Колесницегонителя Фараона). Exod. 15:1–19.
-[^210]: Melodic model: Tone 8 Heirmos: *O Lord, Who in the beginning established the heavens* (Утверждей в начале небеса). 1 Sam. (1 Kgs.) 2:2.
-[^211]: Melodic model: Tone 8 Heirmos: *Thou art my strength, O Lord* (Ты моя крепость, Господи). Hab. 3:2.
-[^212]: Melodic model: Tone 8 Heirmos: *Why hast Thou cast me off from Thy presence* (Вскую мя отринул еси). Ps. 42 (43):2.
-[^213]: Melodic model: Tone 8 Heirmos: *Cleanse me, O Savior, for many are mine iniquities* (Очисти мя, Спасе). Jonah 2:3.
+[^209]: Melodic model: Tone 8 Irmos: *The chariot-driver Pharaoh* (Колесницегонителя Фараона). Exod. 15:1–19.
+[^210]: Melodic model: Tone 8 Irmos: *O Lord, Who in the beginning established the heavens* (Утверждей в начале небеса). 1 Sam. (1 Kgs.) 2:2.
+[^211]: Melodic model: Tone 8 Irmos: *Thou art my strength, O Lord* (Ты моя крепость, Господи). Hab. 3:2.
+[^212]: Melodic model: Tone 8 Irmos: *Why hast Thou cast me off from Thy presence* (Вскую мя отринул еси). Ps. 42 (43):2.
+[^213]: Melodic model: Tone 8 Irmos: *Cleanse me, O Savior, for many are mine iniquities* (Очисти мя, Спасе). Jonah 2:3.
 [^214]: Kontakion to the Venerable Prochor of the Caves, Tone 2, commemorating his miraculous ascetic fast on wild orache and the transformation of ashes into salt during the Kyiv famine and embargo.
-[^215]: Melodic model: Tone 8 Heirmos: *The fire of the descent of God in Babylon was once ashamed* (Божия снизхождения огнь устыдеся). Dan. 3:49–50.
-[^216]: Melodic model: Tone 8 Heirmos: *The Chaldean tormentor furiously kindled the furnace sevenfold* (Седмерицею пещь халдейский мучитель). Dan. 3:19–23.
-[^217]: Melodic model: Tone 8 Heirmos: *Heaven was amazed at this* (Ужасеся о сем небо).
+[^215]: Melodic model: Tone 8 Irmos: *The fire of the descent of God in Babylon was once ashamed* (Божия снизхождения огнь устыдеся). Dan. 3:49–50.
+[^216]: Melodic model: Tone 8 Irmos: *The Chaldean tormentor furiously kindled the furnace sevenfold* (Седмерицею пещь халдейский мучитель). Dan. 3:19–23.
+[^217]: Melodic model: Tone 8 Irmos: *Heaven was amazed at this* (Ужасеся о сем небо).
 [^218]: Saint Isaac the Recluse of the Caves (d. February 14, ca. 1090). Formerly a wealthy merchant of Toropets named Chern, he gave away his wealth to the poor and monasteries, came to the Kyiv Caves, and was tonsured by Saint Antony. He entered strict reclusion in a tiny cave cell; after seven years, the adversary appeared to him disguised as Christ surrounded by demons in angelic splendor. Deceived into prostrating before the demon, Isaac fell gravely ill and paralyzed for two years, lovingly nursed by Saints Antony and Theodosius. Upon his miraculous recovery, he adopted holy folly (*yurodstvo*), endured the severe cold of winter, and gained complete power over the demons. See Kyiv Caves Paterikon, Discourse 36.
 [^219]: Melodic model: Tone 8 Podoben: *O most marvelous wonder* (О преславнаго чудесе).
-[^220]: Melodic model: Tone 4 Heirmos: *The three captains of strength, O Thou born of the Virgin* (Тристаты крепкия). Exod. 15:4.
-[^221]: Melodic model: Tone 4 Heirmos: *From the heights Thou camest down willingly upon earth* (Из высоты снизшел еси).
+[^220]: Melodic model: Tone 4 Irmos: *The three captains of strength, O Thou born of the Virgin* (Тристаты крепкия). Exod. 15:4.
+[^221]: Melodic model: Tone 4 Irmos: *From the heights Thou camest down willingly upon earth* (Из высоты снизшел еси).
 [^222]: St. Isaac's ascetic habit: after surviving demonic deception and recovering from two years of paralysis, he purchased an untanned goatskin, stitched it tightly over his coarse haircloth undergarment (*milot*), and let it shrink and dry onto his flesh, wearing it constantly without removal as an instrument of mortification. See Kyiv Caves Paterikon, Discourse 36.
-[^223]: Melodic model: Tone 4 Heirmos: *For the sake of the love of Thine image, O Bountiful One* (Любве ради щедре твоего образа). Hab. 3:2–3.
-[^224]: Melodic model: Tone 4 Heirmos: *Make the light of Thy commandments to shine upon me, O Lord* (Возсияй ми Господи свет повелений твоих). Isa. 26:9.
-[^225]: Melodic model: Tone 4 Heirmos: *Engulfed in the tempest of sin* (Бурею греховною погружаемь). Jonah 2:3–7.
+[^223]: Melodic model: Tone 4 Irmos: *For the sake of the love of Thine image, O Bountiful One* (Любве ради щедре твоего образа). Hab. 3:2–3.
+[^224]: Melodic model: Tone 4 Irmos: *Make the light of Thy commandments to shine upon me, O Lord* (Возсияй ми Господи свет повелений твоих). Isa. 26:9.
+[^225]: Melodic model: Tone 4 Irmos: *Engulfed in the tempest of sin* (Бурею греховною погружаемь). Jonah 2:3–7.
 [^226]: Kontakion to the Venerable Isaac the Recluse of the Caves, Tone 5, commemorating his victory over demonic delusion through voluntary self-abasement, holy folly (*yurodstvo*), and severe reclusion.
-[^227]: Melodic model: Tone 4 Heirmos: *Deliver us not up unto the end for Thy name's sake* (Не предаждь нас до конца). Prayer of Azarias / Song of the Three Holy Children (Dan. 3:34–35, LXX).
-[^228]: Melodic model: Tone 4 Heirmos: *Him Who was nailed in the flesh upon the Cross* (На кресте плотию пригвожденнаго).
-[^229]: Melodic model: Tone 4 Heirmos: *All of us magnify Thy love for mankind, O Christ our Savior* (Величаем вси человеколюбие твое).
+[^227]: Melodic model: Tone 4 Irmos: *Deliver us not up unto the end for Thy name's sake* (Не предаждь нас до конца). Prayer of Azarias / Song of the Three Holy Children (Dan. 3:34–35, LXX).
+[^228]: Melodic model: Tone 4 Irmos: *Him Who was nailed in the flesh upon the Cross* (На кресте плотию пригвожденнаго).
+[^229]: Melodic model: Tone 4 Irmos: *All of us magnify Thy love for mankind, O Christ our Savior* (Величаем вси человеколюбие твое).

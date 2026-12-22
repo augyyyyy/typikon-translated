@@ -8,7 +8,7 @@ Thou didst offer all thy desire unto God, desiring Him, seeking Him, following H
 *Theotokion:*
 O pure one, in youth thou didst bear as an infant Him Who timelessly shone forth from the unoriginate Father before the ages: Whom implore for the world, O bride of God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Calm the sea of passions raging with a soulish storm, O Master Christ, and lead me up from corruption, as Thou art compassionate![^2158]
 
 *Troparion:*
@@ -29,7 +29,7 @@ Desiring to obtain the life on high, thou didst diligently forsake earthly sweet
 *Ikos:*
 Gladdened in gladness and joy of soul, let us arise diligently to hear the most glorious word: for this narrative surpasses every mind, and strikes with awe, how a woman, dwelling in the midst of men, conquered Beliar, and trampled down the fire of pleasures, and was not burned at all; for desiring Christ, the undefiled one despised a temporal betrothed.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The supremely exalted Lord of the fathers quenched the flame, and bedewed the youths as they sang in unison: Blessed art Thou, O God![^2160]
 
 *Troparion:*
@@ -48,7 +48,7 @@ Thou didst make thy heart a dwelling of the Holy Spirit, O venerable one, Who st
 *Theotokion:*
 O all-undefiled one, thou didst bear the incorporeal God clothed in the body, Who delivers us as with fear we chant in song: Blessed art Thou, O God!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Unto Thee, the Creator of all, the youths in the furnace, having woven a universal choir, sang: All ye works, hymn the Lord, and exalt Him supremely unto all ages![^2162]
 
 *Troparion:*
@@ -63,7 +63,7 @@ Thou hast ascended unto the everlasting mansions in truth, having obtained the d
 *Theotokion:*
 All-chosen, all-adorned, whom God loved, whom He chose, wast thou shown forth, O Virgin ever most glorified: therefore we hymn thee always as the Birthgiver of God.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Rejoice, O Isaiah! The Virgin had in womb, and bare a Son, Emmanuel, both God and man; Orient is His name: Whom magnifying, we call the Virgin blessed.[^2163]
 
 *Troparion:*
@@ -250,11 +250,11 @@ Their sound is gone out into all the earth, and their words unto the ends of the
 *Sticheron, Tone 2:*
 O theologian and virgin, beloved disciple of the Savior: by thy prayers save us, we pray, from every harm: for we are thy flock.
 
-*Canon of the Birthgiver of God with the Heirmos on 6; and of the apostle, both canons on 8.*
+*Canon of the Birthgiver of God with the Irmos on 6; and of the apostle, both canons on 8.*
 
 *Canon of the Birthgiver of God, Tone 2.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The weapon-bearing power of old overwhelmed the whole army of Pharaoh in the deep; and the incarnate Word destroyed all-wicked sin: the supremely glorified Lord, for gloriously has He been glorified![^2194]
 
 *Troparion:*

@@ -50,7 +50,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 ## SUNDAY MIDNIGHT OFFICE (TONE 1)
 
-*At Matins, Canon to the Holy and Life-Creating Trinity, Tone 1. Ode 1. Heirmos: Thy victorious [right hand]...*
+*At Matins, Canon to the Holy and Life-Creating Trinity, Tone 1. Ode 1. Irmos: Thy victorious [right hand]...*
 
 *Troparion 1:* The Seraphim glorify unceasingly the unoriginate and co-eternal Principle in Three Persons,[^8] the unsearchable Godhead, which every tongue faithfully glorifies with hymns.
 
@@ -60,7 +60,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* The unoriginate Father, the co-equal Son, and the co-enthroned Holy Spirit, let us hymn in the manner of the Seraphim; let us glorify the One God in Trinity: Holy, Holy, Holy! Worshipped and hymned in unity, and worshipped in three Persons as One.
 
-*Ode 3. Heirmos: Thou Who alone knowest the weakness of human...*
+*Ode 3. Irmos: Thou Who alone knowest the weakness of human...*
 
 *Troparion 1:* Of old Thou didst manifestly appear unto Abraham as three Hypostases in one [p8LA] hypostatic essence of the Godhead, prefiguring the truest theology, and the only-begotten Son is faithfully hymned in the Trinity of Father, Son, and Holy Spirit.
 
@@ -74,7 +74,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Glory... Both now... Theotokion:* Behold my salvation, O Virgin Theotokos! In the day of His second coming, may He not reprove in anger my secret transgressions, nor set me with the portion of the goats; but may He have compassion on me through thy prayers, O all-immaculate Virgin!
 
-*Ode 4. Heirmos: Habakkuk discerning the mountain overshadowed by grace...*
+*Ode 4. Irmos: Habakkuk discerning the mountain overshadowed by grace...*
 
 *Troparion 1:* Shine upon me, O divine thrice-radiant Light, Thy gracious beam, and with the beauty of the eyes of the heart [p9LA] purify the mind, and fill me with that divine brightness which is beyond understanding, by Thy light-bestowing and radiant grace!
 
@@ -84,7 +84,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* Thou didst bear One of the Trinity, O all-pure One, God made man beyond understanding, Who illumined the earthly essence, the thrice-radiant Godhead, shining with unwaning light!
 
-*Ode 5. Heirmos: Illumine with the radiant dawn...*
+*Ode 5. Irmos: Illumine with the radiant dawn...*
 
 *Troparion 1:* Before all, Thou didst establish the angels in the midst of creation; by the inaccessible rays of Thy beauty and by Thy many-lighted beams, illumine those who right-believingly hymn Thee, O Trinity of single dominion!
 
@@ -94,7 +94,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* The sayings of the holy prophets prefigured concerning thee, O all-pure One, thy divine childbearing, ineffable and unspeakable, whereby we [p10LA] have mystically learned to know the one all-creative Godhead in three Persons.
 
-*Ode 6. Heirmos: The lowest abyss hath compassed us about, and...*
+*Ode 6. Irmos: The lowest abyss hath compassed us about, and...*
 
 *Troparion 1:* Possessing equal dignity and power, O superessential Trinity, in the essence of Thy will, Thou art a simple and undivided Unity; do Thou, therefore, preserve us by Thy power!
 
@@ -108,7 +108,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* O Mother of God, who didst bear One of the Trinity, most fair paradise and salvation of the earth, protect with thy shelter those who blessedly hymn thee; for thou didst bring forth, as the prophets foretold, and thou didst carry Him Who upholds all things.
 
-*Ode 7. Heirmos: Thee, O Mother of God, we faithful perceive...*
+*Ode 7. Irmos: Thee, O Mother of God, we faithful perceive...*
 
 *Troparion 1:* The illumination of the Word and consubstantial brightness of God the Almighty [p11LA] Who didst promise graciously to make Thine abode, mercifully together with Thy Father and with the Holy Spirit, and hast shown [us] fearful unto demons.[^9]
 
@@ -118,7 +118,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* He Who is seated co-enthroned upon the Cherubim, the Upholder of all things, made His abode in thy womb, O all-pure One, appearing as God and the Lover of mankind; and by thy prayers preserve us who hymn thee!
 
-*Ode 8. Heirmos: A marvelous wonder...*[^10]
+*Ode 8. Irmos: A marvelous wonder...*[^10]
 
 *Troparion 1:* O Lord abundant in grace, all-tri-hypostatic Almighty Ruler, Who hast stretched out the heavens like a skin, and didst fashion the earth and the deep by Thy potent majesty: likewise strengthen us also in love and faith, O Lover of mankind, that we may hymn Thee unto the ages!
 
@@ -128,7 +128,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* He Who hath exalted us unto the heavens, Thine immutable Son, O Virgin Theotokos, assumed human nature through the multitude of His mercy, and delivered us from the ancient curse; unto Whom, giving thanks, let us cry aloud: Let all creation bless the Lord!
 
-*Ode 9. Heirmos: The type of thy pure childbearing...*
+*Ode 9. Irmos: The type of thy pure childbearing...*
 
 *Troparion 1:* Save Thy creation, both visible and spiritual servants of Thine, from demonic assault and malice; teach [us] to honor the consubstantial Trinity, and preserve Thine own flock ever unharmed!
 
@@ -246,7 +246,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 > **Priest:** "By the mercy and compassions and love for mankind of Thine only-begotten Son, with Whom Thou art blessed, together with Thine all-holy, good, and life-creating Spirit, now and ever, and unto ages of ages. Amen."
 
-*The Resurrectional Canon, Tone 1. Ode 1. Heirmos: Thy triumphant right hand hath been glorified in power in a manner befitting God; for it, being immortal and almighty, hath shattered adversaries, renewing for the Israelites a path through the deep; for He is glorified!*[^13][^14]
+*The Resurrectional Canon, Tone 1. Ode 1. Irmos: Thy triumphant right hand hath been glorified in power in a manner befitting God; for it, being immortal and almighty, hath shattered adversaries, renewing for the Israelites a path through the deep; for He is glorified!*[^13][^14]
 
 *Troparion 1:* Having from the beginning fashioned me from clay in a manner befitting God with Thine immaculate hands, Thou didst stretch out Thy hands upon the Cross, recalling from the earth my corruptible body which Thou hadst taken from the Virgin; for He is glorified!
 
@@ -254,7 +254,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* Rejoice, O fountain of grace! Rejoice, O ladder and heavenly gate! Rejoice, O lampstand and golden urn, and mountain uncut, who didst bear Christ, the Giver of life, unto the world!
 
-*Another Canon, of the Cross and Resurrection. Heirmos: Christ is born, give ye glory...*
+*Another Canon, of the Cross and Resurrection. Irmos: Christ is born, give ye glory...*
 
 *Troparion 1:* Christ is made visible, [p18LA] being incarnate; Christ is exalted, humbling Himself; Christ makes me passionless, suffering in the flesh as the Giver of life according to nature; therefore let us sing a hymn of praise, for He is glorified!
 
@@ -262,7 +262,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* In thy virginity thou didst conceive; in virginity thou didst bear Christ; incarnate from thee, O all-pure One, one in Hypostasis, yet known in two natures as our Savior; for He is glorified!
 
-*Another Canon, to the Theotokos, Tone 1. Heirmos: Having escaped from bondage...*
+*Another Canon, to the Theotokos, Tone 1. Irmos: Having escaped from bondage...*
 
 *Troparion 1:* Unto the young Child, our weakness brings a fitting hymn: Hail, O thou full of grace, as Gabriel mystically taught us: Rejoice, O Theotokos and Virgin, unwedded Mother!
 
@@ -272,7 +272,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Katavasia: I shall open my mouth...*
 
-*Ode 3. Heirmos: O Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein: gird me with power from on high, that I may cry aloud unto Thee, O animate and holy Church: Holy art Thou, the animate temple of Thine ineffable glory, O Lover of mankind!*
+*Ode 3. Irmos: O Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein: gird me with power from on high, that I may cry aloud unto Thee, O animate and holy Church: Holy art Thou, the animate temple of Thine ineffable glory, O Lover of mankind!*
 
 *Troparion 1:* Being good unto us, Thou didst have compassion on the fallen, [p19LA] and wast well-pleased to come down unto me; and by Thy Crucifixion Thou didst raise me up, to cry aloud unto Thee: Holy art Thou, the God of glory, ineffable in goodness!
 
@@ -280,7 +280,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* Having conceived God in thy womb, O Virgin, by the all-holy Spirit, thou didst remain unconsumed; for as the bush unburnt yet burning was revealed of old unto Moses the lawgiver, it clearly prefigured thee who received the unendurable Fire!
 
-*Another Canon, of the Cross and Resurrection. Heirmos: To Him Who before the ages was born of the Father...*
+*Another Canon, of the Cross and Resurrection. Irmos: To Him Who before the ages was born of the Father...*
 
 *Troparion 1:* Unto Him Who took upon His shoulders the slain sheep, and destroyed its transgression by the Tree, unto Christ God let us cry aloud: Thou Who hast exalted our horn, holy art Thou, O Lord!
 
@@ -288,7 +288,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* Unto Christ God, Who of His own will was incarnate of the Virgin without seed, and Who preserved her after childbearing by divine power, let us worthily cry aloud unto Christ God: Thou Who hast exalted our horn, holy art Thou, O Lord!
 
-*Another Canon, to the Theotokos. Heirmos: The same.*
+*Another Canon, to the Theotokos. Irmos: The same.*
 
 *Troparion 1:* A light cloud do we truly name thee, O Virgin, instructed of old by prophetic words; for the Lord came upon thee to destroy the man-made illusions of Egypt, and to enlighten those who served them not!
 
@@ -298,7 +298,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Katavasia: O Mother of God, living and bountiful fountain, establish those who hymn thee...*
 
-*Ode 4. Heirmos: Perceiving thee with prophetic eyes as a mountain overshadowed by divine grace, Habakkuk foretold that the Holy One of Israel should come forth from thee, unto our salvation and renewal!*
+*Ode 4. Irmos: Perceiving thee with prophetic eyes as a mountain overshadowed by divine grace, Habakkuk foretold that the Holy One of Israel should come forth from thee, unto our salvation and renewal!*
 
 *Troparion 1:* Who is this stranger coming from Edom, wearing a crown of thorns, clad in garments dyed red, hanging upon the Tree? He is the Holy One of Israel, unto our salvation and renewal![^15]
 
@@ -306,7 +306,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* We know thee, O Virgin, as the Tree of Life; for not as an inedible fruit bringing death unto mankind, but from thee sprouted forth Life and enjoyment of eternal sweetness, unto our salvation and renewal!
 
-*Another Canon, of the Cross and Resurrection. Heirmos: The same.*
+*Another Canon, of the Cross and Resurrection. Irmos: The same.*
 
 *Troparion 1:* Who is this beautiful One coming from Edom, His garments reddened from the vineyard of Bozrah? Beautiful as God, yet as an earthly man wearing a bodily vesture stained with blood; unto Whom we sing: Glory to Thy power, O Lord!
 
@@ -314,7 +314,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* The ancient unpaid debt, O all-hymned One, for the sake of the wounded, the New Adam, coming from thee before conception, an animate temple of flesh; and from thee came forth Christ, being One, twofold in nature, and restoring shattered men.
 
-*Another canon, to the Theotokos. Heirmos the same [Thou art the mountain overshadowed]:*
+*Another canon, to the Theotokos. Irmos the same [Thou art the mountain overshadowed]:*
 
 *Troparion:* Hear marvelously, and give ear, O earth: for the daughter of fallen, transgressing Adam becomes again the Mother of her own Creator, for our salvation and recall!
 
@@ -324,7 +324,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Katavasia: He Who sits in glory...*[^17]
 
-*Ode 5. Heirmos: By the illumination of Thy coming, O Christ, and the enlightenment of Thy Cross which hath shone upon the ends [of the earth], enlighten the hearts of those who praise Thee in true faith with the light of Thy divine knowledge!*
+*Ode 5. Irmos: By the illumination of Thy coming, O Christ, and the enlightenment of Thy Cross which hath shone upon the ends [of the earth], enlighten the hearts of those who praise Thee in true faith with the light of Thy divine knowledge!*
 
 *Troparion:* The Jews put Thee to death in the flesh upon the Tree, as the Great Shepherd of the sheep; but Thou, like sheep, didst deliver from the dominion of death the dead who had been laid in Hades.
 
@@ -332,7 +332,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* Despise not the petitions of those who ask in faith, O all-praised One, but accept them, and offer these unto thy God, O all-pure One, unto God the only Benefactor; for we have acquired thee as our mediatress!
 
-*Another canon, of the Cross and Resurrection. Heirmos: Being God of peace, Father of mercies...*[^18]
+*Another canon, of the Cross and Resurrection. Irmos: Being God of peace, Father of mercies...*[^18]
 
 *Troparion:* O the depth of the riches and of the wisdom of God! The Lord, the wise Creator, hath delivered us from the craft of the enemy: having suffered willingly in the infirmity of the flesh, by His own might, as the Giver of life, He raised up the dead!
 
@@ -340,7 +340,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* As the Holy of holies, O pure Virgin, thou didst holily give birth unto the Holy One Who sanctifies all things, Christ the Redeemer; therefore we devoutly proclaim thee as Queen and Mistress of all, as Mother of the Creator of creation!
 
-*Another canon, to the Theotokos. Heirmos the same:*
+*Another canon, to the Theotokos. Irmos the same:*
 
 *Troparion:* The heavenly powers made merry beholding thee, and with them the races of mankind rejoice in the resurrection; for they were united together through thy childbearing, O Virgin Theotokos, whom we worthily glorify!
 
@@ -348,7 +348,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Troparion:* Let every human tongue be moved unto true adornment, glorifying holily the Virgin who is manifested, chanting her wonders with faith!
 
-[p23LA] *Ode 6. Heirmos: The lowest abyss hath compassed us, and there is none to deliver; we are accounted as sheep for the slaughter. Save Thy people, O our God, for Thou art the strength and the restoration of the infirm!*[^19]
+[p23LA] *Ode 6. Irmos: The lowest abyss hath compassed us, and there is none to deliver; we are accounted as sheep for the slaughter. Save Thy people, O our God, for Thou art the strength and the restoration of the infirm!*[^19]
 
 *Troparion:* Through transgression the first-created man was grievously wounded, but by Thy wound are we healed, wherewith Thou wast wounded for our sake, O Christ; for Thou art the strength and the restoration of the infirm!
 
@@ -356,7 +356,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* The forefathers of our race rejoice in thee, O pure Virgin, having regained through thee Eden, which they had lost through transgression; for thou, O pure One, art [Virgin] before childbearing and after childbearing!
 
-*Another canon, of the Cross and Resurrection. Heirmos: The womb of Jonah...*[^20]
+*Another canon, of the Cross and Resurrection. Irmos: The womb of Jonah...*[^20]
 
 *Troparion:* Being an immaterial and impassible Mind, Christ united Himself to the human mind, mediating unto life the nature of the flesh, and was immutably united unto all things, that being crucified He might grant salvation unto all our world!
 
@@ -364,7 +364,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* Without leaving the bosom of His unoriginate Parent, He makes His abode in the bosom of the pure Virgin; and He becomes without mother [in Heaven] and is incarnate without father [on earth], Christ God reigning in righteousness: for incomprehensible is this, and fearful His ineffable birth!
 
-[p24LA] *Another canon, to the Theotokos. Heirmos the same:*
+[p24LA] *Another canon, to the Theotokos. Irmos the same:*
 
 *Troparion:* The heavenly ranks of Thrones in slavish trembling hymn thy childbearing, marvelling worthily at thy seedless childbearing, O Ever-Virgin; for thou, O pure One, art [Virgin] before childbearing and after childbearing!
 
@@ -374,7 +374,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Katavasia: Celebrating this divine and all-honorable feast... And the Kontakion of the Saint of the day, or to the Theotokos: O Protection of Christians that cannot be put to shame...*[^21]
 
-*Ode 7. Heirmos: We, the faithful, perceive thee to be a spiritual furnace, O Theotokos; for as the Supremely Exalted One saved the three youths, so hath He wholly renewed the world in thy womb, the praised God of our fathers, and blessed art thou!*
+*Ode 7. Irmos: We, the faithful, perceive thee to be a spiritual furnace, O Theotokos; for as the Supremely Exalted One saved the three youths, so hath He wholly renewed the world in thy womb, the praised God of our fathers, and blessed art thou!*
 
 *Troparion:* The earth was dismayed and the sun hid itself; the light was restrained, the divine veil of the temple was rent, and the rocks were split; for the Righteous One hung upon the Cross, the praised God of our fathers!
 
@@ -382,7 +382,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* Rejoice, fount of grace of living water! Rejoice, paradise of delight! Rejoice, wall of the faithful! Rejoice, unwedded one! Rejoice, glory of the universe, from whom shone forth the praised God of our fathers!
 
-*Another canon, of the Cross and Resurrection. Heirmos: The youths reared in piety...*
+*Another canon, of the Cross and Resurrection. Irmos: The youths reared in piety...*
 
 [p25LA] *Troparion:* Of old the earth was cursed, crimsoned by the blood of Abel from a brother-slaying hand; but now, sprinkled with the God-flowing Blood of God, it leaps and chants: Blessed art Thou, O God of our fathers!
 
@@ -390,7 +390,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* Manifesting His two-fold birth clearly, for supernatural is Christ's, Who wrought divine things with mighty operation, it belongs unto the one Christ the Giver of life unto all ages!
 
-*Another canon, to the Theotokos. Heirmos the same:*
+*Another canon, to the Theotokos. Irmos the same:*
 
 *Troparion:* Rejoice, O pure One! For clothed in Adam's skin, out of thee in truth came forth the Shepherd, the Supremely Exalted One in humanity, by reason of His incomprehensible mercy: praised is the God of our fathers, and blessed art thou!
 
@@ -400,7 +400,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Katavasia: The divinely-wise youths worshipped not creation...*[^22]
 
-*Ode 8. Heirmos: In the furnace the children of Israel, as in a crucible, shone with the beauty of piety purer than gold, saying: Bless the Lord, all ye works of the Lord; hymn and exalt Him above all forever!*
+*Ode 8. Irmos: In the furnace the children of Israel, as in a crucible, shone with the beauty of piety purer than gold, saying: Bless the Lord, all ye works of the Lord; hymn and exalt Him above all forever!*
 
 *Troparion:* Creating and transforming all things by Thy will, turning the shadow of death [p26LA] into eternal life by Thy Passion in fitting majesty: bless Thee unceasingly all works as Lord, hymn and exalt Him above all forever!
 
@@ -408,7 +408,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* Rejoice, throne of God and wall of the faithful! Rejoice, through whom Christ, the Light in darkness, hath shone forth! Therefore, blessing thee, we cry aloud: Bless, all ye works of the Lord, the Lord!
 
-*Another canon, of the Cross and Resurrection. Heirmos: A wonder most great...*[^23]
+*Another canon, of the Cross and Resurrection. Irmos: A wonder most great...*[^23]
 
 *Troparion:* Standing around the acceptable and adored place whereon the all-pure feet of Christ stood, and the Tree whereon the divine hands of the Giver of life were stretched out for the salvation of earthly beings, and the life-bearing tomb, we chant: Let all creation bless the Lord!
 
@@ -416,7 +416,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* The rich Word, glorified by angelic doxology, having become poor for our sake, chose thee for maternity, the beauty of Jacob, O blessed and pure one; therefore, chanting we cry aloud: Let all creation bless the Lord and exalt Him above all forever!
 
-*Another canon, to the Theotokos. Heirmos the same:*
+*Another canon, to the Theotokos. Irmos the same:*
 
 *Troparion:* As light-radiant bridal chamber, from which into light Christ the Master came forth as a bridegroom, we hymn thee, crying aloud unceasingly: Bless the Virgin, all ye works of the Lord, and exalt her above all forever!
 
@@ -424,7 +424,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Katavasia: The pious youths in the furnace...*[^24]
 
-*Ode 9. Heirmos: The burning bush showed forth unconsumed the image of thy pure childbearing; and now we pray thee to quench the furnace of temptations raging fiercely against us, that we may unceasingly magnify thee, O Theotokos!*
+*Ode 9. Irmos: The burning bush showed forth unconsumed the image of thy pure childbearing; and now we pray thee to quench the furnace of temptations raging fiercely against us, that we may unceasingly magnify thee, O Theotokos!*
 
 *Troparion:* O how the lawless and disobedient people, taking evil counsel, acquitted the unrighteous and impious one, but nailed to the Cross the Righteous One, the Lord of glory, Whom worthily we magnify!
 
@@ -432,7 +432,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* Thou hast budded forth, O Virgin, from the root of David, the prophet and forefather of God; and truly hast thou glorified David, since thou hast given birth unto the foretold Lord of glory, Whom worthily we magnify!
 
-*Another canon, of the Cross and Resurrection. Heirmos: A strange and most glorious mystery...*[^25]
+*Another canon, of the Cross and Resurrection. Irmos: A strange and most glorious mystery...*[^25]
 
 *Troparion:* Thy Cross is glorified by Thine ineffable power, O Lord; for that which appeared weak in Thee proved mightier than all things: whereby the mighty were cast down, and the lowly upon earth are exalted unto Heaven!
 
@@ -440,7 +440,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Triadikon:* The unoriginate and undivided Essence, glorified in three Hypostases, [p28LA] with one divine principle, one Godhead: Father, Son, and Holy Spirit; placing divine hope in Whom, [the faithful] are saved!
 
-*Another canon, to the Theotokos. Heirmos: Ineffable mystery...*[^26]
+*Another canon, to the Theotokos. Irmos: Ineffable mystery...*[^26]
 
 *Troparion:* Every rule of praise, O all-pure One, is surpassed by the majesty of thy glory; yet, O Sovereign Lady, accept with goodness this zeal offered unto thee by thine unworthy servants who pray!
 
@@ -548,7 +548,7 @@ The Lord said unto His disciples: Every one who shall confess Me before men, him
 [^7]: Slavonic: *съпрѣносꙋ́щна* (consubstantial / co-eternal; Greek: συναΐδιον).
 [^8]: Slavonic: *Единотрисъставное начало* (singular tri-hypostatic Principle / Unity in Three Persons).
 [^9]: Slavonic: *же ѡбѣщае котовѣ · блг̃тно всели · сотвори бл̃госр̃дно со ѡ̃це[м] т̃кои и со ст̃ы[м] д̃хо[м] · и страшна вѣсѡ покавша*. The text on Leaf p11 exhibits characteristic archaic Cyrillic incunabula typesetting and vernacular Ruthenian dialectal phonology, including the interchange of voiced and unvoiced velars (*котовѣ* for *готовѣ*), bilabial/labiodental phonetic writing (*вѣсѡ* for *бѣсом*), and omission of internal syllables (*покавша* for *показавша*).
-[^10]: Slavonic: *Чюприкве:–*. The printed incipit represents an extreme typographical contraction in Fiol's 1491 edition for the Heirmos *Чудо преславное* (or *В пещь огненную ко отроком еврейским снизшедшаго*), indicating the melody for Ode 8 of the Triadikos Canon.
+[^10]: Slavonic: *Чюприкве:–*. The printed incipit represents an extreme typographical contraction in Fiol's 1491 edition for the Irmos *Чудо преславное* (or *В пещь огненную ко отроком еврейским снизшедшаго*), indicating the melody for Ode 8 of the Triadikos Canon.
 [^11]: Slavonic: *И пото ч̃тее въпра зна пл̃н · и листꙋзающесѧ на лозтрни · речеть попь: Бл̃кнь б̃ъ нашь*. The compressed rubric marks the conclusion of the Sunday Midnight Office and the formal entry into the Royal Office opening Sunday Matins, directing the reader to read the prescribed liturgical portion before the priest intones the blessing.
 [^12]: Slavonic: *Еще мл̃исѧ ѡ великом кн̃зи і і̃к · Еще мл̃олиесѧ ѡ архиеп̃пѣ · і і̃лк и лнеп̃пе · і і̃к*. The prayer for the Grand Prince (*великий князь*) and the local hierarch reflects the political reality of the Grand Duchy of Lithuania and the Polish-Lithuanian realm under Casimir IV Jagiellon in 1491, printed with the blank placeholder formula *і̃к* (*имярек* / *nomen nescio*).
 [^13]: Slavonic: *та кано въскрнь · гл̃ ·а̃· п̃ѣ ·а̃· ір̃м*. In the Ruthenian and Byzantine Sunday Matins tradition, three distinct canons are chanted together: the primary Canon of the Resurrection (*канон воскресен*), the Canon of the Cross and Resurrection (*канон крестовоскресен*), and the Canon to the Most Holy Theotokos (*канон Богородичен*), followed by the Katavasiai.
@@ -556,15 +556,15 @@ The Lord said unto His disciples: Every one who shall confess Me before men, him
 [^15]: The hymnographic stanzas in Ode 4 of both the Resurrectional and Cross-Resurrection canons draw directly on the Messianic prophecy of Isaiah 63:1–3 ("Who is this that comes from Edom, with dyed garments from Bozrah?"), typologically interpreting the blood-stained vestments of the traveler as Christ's Passion and triumph upon the Cross.
 [^16]: Slavonic: *вь странныи пѫть своею кръвїю · въ съвръшениѧ ꙗвъ и иде сѣнь · прѣтеча намъ бывъ ст̃аа:–*. Concluding stanza of Ode 4 in the Canon of the Cross and Resurrection, drawing typologically upon Hebrews 6:20 and 9:11–12 regarding Christ entering the heavenly Holy of Holies as our Forerunner.
 [^17]: Slavonic: *катава̃ · Сѣдѧи въ славѣ ·*. The printed incipit indicates the Katavasia of Ode 4 (*Сѣдяй в славѣ на престолѣ Божества, на облацѣ легцѣ пріиде Іисус Пребожественный...*), drawn from the Canon to the Most Holy Theotokos.
-[^18]: Slavonic: *інь кр̃тꙋ ір̃мо Б̃ъ сыи мира ѡ̃ц*. The printed incipit marks the Heirmos for Ode 5 of the Canon of the Cross and Resurrection (*Бог сый мира, Отец щедрот, великаго совѣта Твоего Ангела, мир подавающа, послал еси нам...*, Isaiah 9:6).
-[^19]: Slavonic: *п̃ѣ ·ѕ̃· ір̃мо · Ѡ́биде на послѣднаѧ бездна · н̃бн̃съ бавлающаго...*. Fiol's 1491 text reflects characteristic dialectal and typographical compression (*н̃бн̃съ бавлающаго* for *нѣсть избавляющаго*; *х̃осꙋ* for *вмѣнихомся*; *ѡ́ бе̃нышь* for *Боже наш*), corresponding to the standard Heirmos of Ode 6 (Tone 1): *Обыде нас последняя бездна, нѣсть избавляющаго, вмѣнихомся яко овчата заколенія: спаси люди Твоя, Боже наш...* (Jonah 2:6, Psalm 43:23 LXX).
-[^20]: Slavonic: *інь кр̃тꙋ ір̃мо ꙋтроба*. The abridged rubric denotes the Heirmos of Ode 6 for the Canon of the Cross and Resurrection (*Утробу Ионину во звѣри водном...* or *Иону из глубины преисподнія извел еси...*).
+[^18]: Slavonic: *інь кр̃тꙋ ір̃мо Б̃ъ сыи мира ѡ̃ц*. The printed incipit marks the Irmos for Ode 5 of the Canon of the Cross and Resurrection (*Бог сый мира, Отец щедрот, великаго совѣта Твоего Ангела, мир подавающа, послал еси нам...*, Isaiah 9:6).
+[^19]: Slavonic: *п̃ѣ ·ѕ̃· ір̃мо · Ѡ́биде на послѣднаѧ бездна · н̃бн̃съ бавлающаго...*. Fiol's 1491 text reflects characteristic dialectal and typographical compression (*н̃бн̃съ бавлающаго* for *нѣсть избавляющаго*; *х̃осꙋ* for *вмѣнихомся*; *ѡ́ бе̃нышь* for *Боже наш*), corresponding to the standard Irmos of Ode 6 (Tone 1): *Обыде нас последняя бездна, нѣсть избавляющаго, вмѣнихомся яко овчата заколенія: спаси люди Твоя, Боже наш...* (Jonah 2:6, Psalm 43:23 LXX).
+[^20]: Slavonic: *інь кр̃тꙋ ір̃мо ꙋтроба*. The abridged rubric denotes the Irmos of Ode 6 for the Canon of the Cross and Resurrection (*Утробу Ионину во звѣри водном...* or *Иону из глубины преисподнія извел еси...*).
 [^21]: Slavonic: *катава̃ · Бж̃твное сїе всѐ ко [то (red ink)] · цꙋ иже в д̃нь и ли бци · Застоупнице хр̃тїанѡ̃*. This composite rubric directs the Katavasia of Ode 6 (*Божественное сіе и всечестное совершающе празднество богомудріи Богоматере...*) followed by either the Sunday Kontakion of the day (Tone 1, *Воскресл еси яко Бог из гроба во славѣ...*) or the universal Marian Kontakion (*Заступнице христиан непостыдная...*).
 [^22]: Slavonic: *катва̃ непослꙋ ·*. Contracted typographical incipit for the Katavasia of Ode 7: *Не послужиша твари богомудріи паче Создавшаго, но огненное прещеніе мужески поправше, радовахуся поюще: препѣтый отцев Господь и Бог, благословен еси* (Romans 1:25, Daniel 3).
-[^23]: Slavonic: *інь кр̃тꙋ ір̃мо Чю̃ прѣвелнее:–*. In modern orthography: *Чудо превеликое в пещи...*, designating the melodic model Heirmos for Ode 8 of the Canon of the Cross and Resurrection.
+[^23]: Slavonic: *інь кр̃тꙋ ір̃мо Чю̃ прѣвелнее:–*. In modern orthography: *Чудо превеликое в пещи...*, designating the melodic model Irmos for Ode 8 of the Canon of the Cross and Resurrection.
 [^24]: Slavonic: *катав̃ Ѡ́трокы бл̃агочьстивыѧ :~*. Contracted incipit for the Katavasia of Ode 8: *Отроки благочестивыя в пещи Рождество Богородичо спасло есть, тогда убо образуемое, нынѣ же дѣйствуемое, вселенную всю воздвизает пѣти Тебѣ: Господа пойте, дѣла, и превозносите Его во вся вѣки* (Daniel 3).
-[^25]: Slavonic: *інь кр̃тꙋ ір̃мо таинство*. Abbreviated incipit for the Heirmos of Ode 9 in the Canon of the Cross and Resurrection: *Таинство странное и преславное вижду: небо вертеп, престол херувимскій Дѣву...* (or *Таинство странное вижду и преславное...*).
-[^26]: Slavonic: *інь б̃ци ір̃мо неизреченнаа ·*. Incipit designating the Marian Heirmos of Ode 9: *Неизреченное Девы таинство...* or *Любити убо нам яко безбѣдное страхом удобиѣ молчаніе...*.
+[^25]: Slavonic: *інь кр̃тꙋ ір̃мо таинство*. Abbreviated incipit for the Irmos of Ode 9 in the Canon of the Cross and Resurrection: *Таинство странное и преславное вижду: небо вертеп, престол херувимскій Дѣву...* (or *Таинство странное вижду и преславное...*).
+[^26]: Slavonic: *інь б̃ци ір̃мо неизреченнаа ·*. Incipit designating the Marian Irmos of Ode 9: *Неизреченное Девы таинство...* or *Любити убо нам яко безбѣдное страхом удобиѣ молчаніе...*.
 [^27]: Slavonic: *кава̃ · Всѧкыи землень да по · се ѡ̃ктеа · И аа г̃а с̃ты г̃ь по се̃ свѣ · на хвали · ст̃ры въскрны по́е на и̃ · гл̃ ·а̃·*. The sequence outlines the conclusion of the Matins Canon with the Katavasia of Ode 9 (*Всяк земнородный да взыграется Духом просвѣщаем...*), the Little Litany, the thrice-chanted solemn dialogue *Свят Господь Бог наш*, the Exapostilarion (*Свѣтилен*), and the Praises (*Lauds*) with 8 resurrectional stichera in Tone 1.
 [^28]: Slavonic: *Та сла̃ ст̃ра е̃ѵл̃каа · рѧдовнаа · і н̃ · Б̃: Прѣбл̃вена е̃си бц̃е · И сла̃сло в̃е : ѡ̃пꙋ в н̃е бл̃а на гл̃ ·а̃·*. Directs the conclusion of Sunday Matins (*Glory: The appointed Evangelical Sticheron; Both now: Most blessed art thou, O Virgin Theotokos; Great Doxology; Dismissal*) and the immediate opening of the Sunday Divine Liturgy Beatitudes in Tone 1 (*Во Царствіи Твоем помяни нас, Господи...*).
 [^29]: Slavonic: *про̃ гл̃ ·а̃· Боуди г̃и мл̃ть твоа · с̃ · Вл видѣша ѡлга ·*. The primary Prokeimenon is Psalm 32:22 LXX (*Буди, Господи, милость Твоя на нас, якоже уповахом на Тя*). The printed verse is an epigraphic corruption or variant witness in Fiol's typesetting representing Psalm 97:3 LXX (*Видѣша вси концы земли спасеніе Бога нашего*), combined here with the Tone 1 Liturgy Prokeimenon.

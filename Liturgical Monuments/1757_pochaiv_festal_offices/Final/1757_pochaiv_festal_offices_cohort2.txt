@@ -134,7 +134,7 @@ In those days, Jeremiah wept over Jerusalem, and said: Let us search out our way
 
 *After the Gospel, Sticheron, Tone 6:* O only undefiled Ewe-lamb, Virgin Birthgiver of God, beholding Him Who was incarnate of thy pure blood hanging upon the Cross of His own will, the Maiden cried aloud with bitter tears: O my guileless Son, I hymn Thy passionless dispensation.
 
-*Canon to the Birthgiver of God, Tone 8. Ode 1. Heirmos: Tracing a cross, Moses with his rod: Refrain: Most Holy Birthgiver of God, save us.*
+*Canon to the Birthgiver of God, Tone 8. Ode 1. Irmos: Tracing a cross, Moses with his rod: Refrain: Most Holy Birthgiver of God, save us.*
 
 When she saw her Son and Lord nailed upon the Cross, the pure Virgin, tearing herself, cried out bitterly, groaning with the other women, and said:
 
@@ -148,7 +148,7 @@ Now am I bereft of my hope, my joy and gladness, my Son and Lord! Woe is me! wit
 
 *Katavasia: I shall open my mouth:*
 
-*Ode 3. Heirmos: As a figure of the mystery:*
+*Ode 3. Irmos: As a figure of the mystery:*
 
 For fear of the Jews Peter hid himself, and all the faithful fled, forsaking Christ, the Virgin lamenting said.
 
@@ -164,7 +164,7 @@ Behold, my sweet light, my good hope and life, my God is extinguished upon the C
 
 *Glory... Now and ever... The same.*
 
-*Ode 4. Heirmos: I have heard, O Lord, the mystery of Thy dispensation:*
+*Ode 4. Irmos: I have heard, O Lord, the mystery of Thy dispensation:*
 
 O unwaning Sun, pre-eternal God and Creator of all creatures, O Lord, how dost Thou endure suffering upon the Cross? the pure one weeping said.
 
@@ -176,7 +176,7 @@ Seeing Thee wounded and without glory, naked upon the Tree, O my Child, I am con
 
 *Katavasia: He Who sits in glory:*
 
-*Ode 5. Heirmos: O thrice-blessed Tree:*
+*Ode 5. Irmos: O thrice-blessed Tree:*
 
 Joseph was torn with grief and wept, and wondering together with Nicodemus took Him down, and having kissed the all-pure Body, wept and groaned, and sang unto Him as God.
 
@@ -195,7 +195,7 @@ Sorrows, afflictions, and groanings have overtaken me, woe is me! the pure one b
 
 *Katavasia: All creation was astonished:*
 
-*Ode 6. Heirmos: In the belly of the aquatic beast:*
+*Ode 6. Irmos: In the belly of the aquatic beast:*
 
 I behold Thee as a corpse, O Lover of mankind, Who didst vivify the dead; sorely grieving, I am wounded in my womb: I would fain die with Thee, the all-pure one said: for I cannot bear in my soul to see Thee dead.
 
@@ -211,7 +211,7 @@ I consider, O Master, that no more shall I hear Thy sweet voice, nor see the bea
 
 *Ikos:* Beholding her Lamb dragged unto slaughter, Mary followed with disheveled hair with the other women, crying thus: Whither goest Thou, Child? For what cause dost Thou accomplish this swift course? Is there perhaps another wedding again in Cana of Galilee, and dost Thou now make haste thither, to make wine for them from water? Shall I go with Thee, Child, or shall I rather wait for Thee? Give me a word, O Word, pass me not by in silence, Who didst keep me pure: for Thou art my Son and my God.
 
-*Ode 7. Heirmos: The mindless decree of the ungodly tyrant:*
+*Ode 7. Irmos: The mindless decree of the ungodly tyrant:*
 
 Where, O my Son and God, is the former annunciation, which Gabriel spoke unto me, naming Thee King and Son of the Most High God? But now I behold Thee, my sweet light, naked and wounded as a corpse.
 
@@ -223,7 +223,7 @@ Fainting and lamenting, the blameless one said unto the myrrh-bearing women: Lam
 
 *Katavasia: The godly-minded worshiped not creation:*
 
-*Ode 8. Heirmos: Bless the Lord, ye children equal in number to the Trinity:*
+*Ode 8. Irmos: Bless the Lord, ye children equal in number to the Trinity:*
 
 Seeing the Virgin weeping, Joseph was wholly torn with grief, and cried out bitterly: How shall I, Thy servant, now bury Thee, my God! In what manner of winding-sheets shall I wrap Thy Body?
 
@@ -239,15 +239,15 @@ I will not depart from Thy tomb, my Child, nor will I, Thy handmaid, cease shedd
 
 *Katavasia: The godly youth in the furnace:*
 
-*Ode 9. Before the Heirmos we sing the Refrain:*
+*Ode 9. Before the Irmos we sing the Refrain:*
 
 *Magnify, O my soul, the Virgin Mary who suffered together with the Lord at His Cross.*
 
-*Heirmos: A mystery art thou, O Birthgiver of God:*
+*Irmos: A mystery art thou, O Birthgiver of God:*
 
 *Another Refrain: The Angels seeing the sorrow of the all-pure one were astonished, how the Virgin suffers in tears.*
 
-*Another Heirmos: Because of the eating from the tree:*
+*Another Irmos: Because of the eating from the tree:*
 
 Joy shall never henceforth touch me, (the blameless one said weeping:) my light and my joy hath set into the tomb; but I will not leave Him alone, here will I die and be buried with Him.
 
@@ -446,9 +446,9 @@ A radiant luminary didst thou appear, O Hieromartyr Josaphat: for as a good shep
 
 *If it be not Sunday, Gradual Antiphon, Tone 4, 1st Antiphon. Prokeimenon, Tone 4: Precious in the sight of the Lord is the death of His saints. Verse: What shall I render unto the Lord for all that He hath rendered unto me? Gospel from John, pericope 35 from the half [John 10:1–9].[^60] After Psalm 50, Glory: Through the prayers of the Blessed Hieromartyr Josaphat, O merciful One, blot out the multitude of my transgressions. Now and ever: Through the prayers of the Most Holy Birthgiver of God: Then the Sticheron to the Saint, Tone 6: "A lawful priest even unto thy demise": written at "Lord, I have cried": see fol. 13v.[^61]*
 
-*If it fall on a Sunday: Resurrection Antiphons, Prokeimenon, Gospel, and the rest are sung: then the Resurrection Canon with Heirmoi, and of the Birthgiver of God, and of the Feast, and to the Saint, according to the Typikon. Katavasia: of the Feast. But if on another day, we sing the Canons of the Feast and to the Saint.*
+*If it fall on a Sunday: Resurrection Antiphons, Prokeimenon, Gospel, and the rest are sung: then the Resurrection Canon with Irmoi, and of the Birthgiver of God, and of the Feast, and to the Saint, according to the Typikon. Katavasia: of the Feast. But if on another day, we sing the Canons of the Feast and to the Saint.*
 
-*Canon to the Holy Hieromartyr Josaphat, Tone 2. Ode 1. Heirmos: Come, ye people, let us sing a song unto Christ:* Refrain: *Blessed Hieromartyr Josaphat, pray unto God for us.*
+*Canon to the Holy Hieromartyr Josaphat, Tone 2. Ode 1. Irmos: Come, ye people, let us sing a song unto Christ:* Refrain: *Blessed Hieromartyr Josaphat, pray unto God for us.*
 
 As a divinely shining star, the spiritual Sun showed thee forth upon the height of His Church: for thou didst enlighten the universe with thy sufferings and wonders.
 
@@ -458,7 +458,7 @@ Thou didst shine forth radiantly in the Church of Christ with a double brightnes
 
 O all-pure Birthgiver of God, who beyond nature gavest birth unto the co-eternal and pre-eternal Word, we hymn thee. *Katavasia: Tracing a cross, Moses with his rod:*
 
-*Ode 3. Heirmos: Establishing me upon the rock of faith:*
+*Ode 3. Irmos: Establishing me upon the rock of faith:*
 
 An undefiled sacrifice, streaming and bloodless, offering unto the Lord, thou didst also immaculately offer thyself unto slaughter by blood, O Hieromartyr Josaphat.
 
@@ -480,7 +480,7 @@ Grant us help by thy prayers, O all-pure one, driving away the assaults of fierc
 
 *Glory... Now and ever... of the Feast, Tone and Podoben: The same (Гла́съ и҆ подо́бенъ то́йже).* In thee, O thrice-blessed and life-giving Cross, the people rejoicing celebrate with immaterial choirs: ranks of hierarchs reverently sing praise, the multitude of monastics and ascetics bow down, and Christ Who was crucified we all glorify.
 
-*Ode 4. Heirmos: I have heard, O Lord, the report of Thy coming:*
+*Ode 4. Irmos: I have heard, O Lord, the report of Thy coming:*
 
 Thou didst guide the flock of Christ unto the light of unity, O Hieromartyr, and drovest away the darkness of schisms; and having suffered for unity, receiving the martyr's crown, thou criedst: Glory to Thy power, O Lord!
 
@@ -490,7 +490,7 @@ Walking by the path of virtue, O Josaphat, thou reachedst the mansions on high, 
 
 Enlighten my darkened soul with thy light, O all-pure one, who didst bear the light of one hypostasis. *Katavasia: I have heard, O Lord, the mystery of Thy dispensation:*
 
-*Ode 5. Heirmos: O Giver of light and Creator of ages:*
+*Ode 5. Irmos: O Giver of light and Creator of ages:*
 
 God is my light and the giver of understanding, cried Josaphat before the schismatics, not fearing their threats: therefore struck on the head with a halberd,[^62] he now rejoices in the everlasting light of the Lord.
 
@@ -500,7 +500,7 @@ Thou fleddest from those who kissed thee deceitfully unto the nest of the mute, 
 
 Still the turbulent storm of my passions, O Birthgiver of God, who didst bear God, the Sustainer and Lord. *Katavasia: O thrice-blessed Tree:*
 
-*Ode 6. Heirmos: Held fast in the abyss of sins:*
+*Ode 6. Irmos: Held fast in the abyss of sins:*
 
 Into the depth of the river Dvina did the lawless schismatic people cast thy holy relics,[^63] yet a pillar from heaven showed them as immaterial: and the people taking them with joy, gave thanks unto God for great signs and wonders.
 
@@ -518,7 +518,7 @@ A temple of God, the Ark, an animate bridal chamber, and the Heavenly Gate do we
 
 *Ikos:* As an angel didst thou appear upon earth, clothed in flesh, proclaiming the ineffable mysteries of God: and thou instructedst us to cry unto thee, O divinely speaking one, these things: Rejoice, whereby the darkness of schismatics was darkened; Rejoice, whereby the light of unity arose; Rejoice, angel of the uncreated Godhead; Rejoice, true reprover of created and material deceit; Rejoice, for thou didst well declare the glory of God; Rejoice, sun that appeared as a luminary; Rejoice, cup that dispenses divine drink; Rejoice, for thou receivedst the martyr's crown; Rejoice, for in the heavens thou standest before the Holy Trinity, and dancest with the angels; Rejoice, for with the martyrs thou art glad; Rejoice, whereby truth blossoms forth; Rejoice, unshakable pillar of unity!
 
-*Ode 7. Heirmos: The furnace of old bubbling with fire:*
+*Ode 7. Irmos: The furnace of old bubbling with fire:*
 
 With drops of thy blood, O all-glorious one, thou quenchedst the deceitful furnace of the schismatics, and in life wast established crying: Blessed art Thou, O God of our fathers!
 
@@ -528,7 +528,7 @@ By thy words and dogmas was the united faith sealed, and the fury of joy of the 
 
 A rod didst thou bud forth, O all-blessed Virgin, from the root of Jesse, bearing the fruit of salvation unto those who cry with faith unto thy Son: O God of our fathers, blessed art Thou! *Katavasia: The mindless decree of the ungodly tyrant:*
 
-*Ode 8. Heirmos: The fiery furnace of old:*
+*Ode 8. Irmos: The fiery furnace of old:*
 
 With praises is thy memory celebrated, O divinely speaking one, for from divine inspiration thou learnedst the knowledge of things that are, and knewest beforehand thy suffering and departure to the highest: and angels conducted thy soul unto heaven, joyfully singing unto the Creator: Bless the Lord, all ye works of the Lord, and exalt Him unto ages.
 
@@ -544,7 +544,7 @@ By thy hand and by thy wise voices is the concord of schismatics vanquished and 
 
 Beyond nature thou gavest birth, O Virgin, unto the Creator and Savior, God the Word, Whom we exalt unto all ages. *Katavasia: Bless the Lord, ye children equal in number to the Trinity:*
 
-*Ode 9. Heirmos: God, God the Word:*
+*Ode 9. Irmos: God, God the Word:*
 
 Being wholly filled with supreme wisdom, O all-glorious one, thou enlightenedst the world with the light of unity; thou conceivedst the divine fear, and broughtest forth the words of the Spirit: therefore thou becamest the most radiant dwelling of the Holy Trinity: therefore we bless thee.
 

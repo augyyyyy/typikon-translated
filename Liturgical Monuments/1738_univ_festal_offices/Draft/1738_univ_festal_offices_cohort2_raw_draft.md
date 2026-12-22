@@ -89,7 +89,7 @@ Lift up thine eyes, O Adam, and rejoice leaping for joy; for behold, the Manna t
 # OFFICE OF THE FEAST OF THE COMPASSION OF THE MOST HOLY THEOTOKOS[^23]
 
 *Canon to the Theotokos, Tone 8.*  
-*Ode 1. Heirmos:* Moses inscribed the Cross...  
+*Ode 1. Irmos:* Moses inscribed the Cross...  
 *Refrain:* Most Holy Theotokos, save us.  
 
 *Troparion 1:*  
@@ -102,9 +102,9 @@ When the Pure Virgin beheld suspended upon the Cross Her Son and Lord, tearing H
 *Both now...*  
 *Troparion 3:*  
 "Now am I bereaved of my solace, joy, and gladness, of my Son and Lord; woe is me with sickness in heart!" the Pure One weeping said.  
-*Katavasia. Heirmos: "I shall open my mouth..."*  
+*Katavasia. Irmos: "I shall open my mouth..."*  
 
-*Ode 3. Heirmos:* The rod is taken as an image of the mystery...  
+*Ode 3. Irmos:* The rod is taken as an image of the mystery...  
 *Refrain:* Most Holy Theotokos, save us.  
 
 *Troparion 1:*  
@@ -127,7 +127,7 @@ The flock which Thy Son and God acquired, O All-Pure One, sprinkling it with His
 
 *Glory... Both now... The same.*  
 
-*Ode 4. Heirmos:* I have heard, O Lord, the mystery of Thy dispensation...  
+*Ode 4. Irmos:* I have heard, O Lord, the mystery of Thy dispensation...  
 *Refrain:* Most Holy Theotokos, save us.  
 
 *Troparion 1:*  
@@ -150,7 +150,7 @@ Seeing Pilate weeping bitterly, Joseph was moved, and weeping drew near unto Pil
 "Beholding Thee wounded and without glory, naked upon the Tree, O my Child, my heart is consumed with grief as I lament," the Virgin Mother declared.  
 *Katavasia: "He that sits in glory..."*  
 
-*Ode 5. Heirmos:* The rejected Tree...  
+*Ode 5. Irmos:* The rejected Tree...  
 *Refrain:* Most Holy Theotokos, save us.  
 
 *Troparion 1:*  
@@ -168,7 +168,7 @@ Tearing his clothes and lamenting even more, together with Nicodemus Joseph took
 "Pains and sorrows and sighings have overtaken me, woe is me!" the Pure One weeping bitterly said, seeing Thee, my beloved Child, naked and wounded and anointed with bruises, dead.  
 *Katavasia: "All creation was amazed..."*  
 
-*Ode 6. Heirmos:* The monster in the watery belly...  
+*Ode 6. Irmos:* The monster in the watery belly...  
 *Refrain:* Most Holy Theotokos, save us.  
 
 *Troparion 1:*  
@@ -194,7 +194,7 @@ Beholding Thee nailed upon the Cross, O Jesus, and accepting passions of Thine o
 *Ikos:*  
 Beholding Her own Lamb drawn unto slaughter, Mary followed with outspread tears together with the other women, crying aloud thus: "Whither goest Thou, Child? For what cause dost Thou complete this swift course? Is there yet another marriage in Cana of Galilee, and dost Thou now hasten thither, that Thou mayest make wine for them from water? Shall I go with Thee, Child, or shall I rather wait for Thee? Give Me a word, O WORD, go not past Me in silence, Who hast preserved Me pure: for Thou art my Son and my God."  
 
-*Ode 7. Heirmos:* The senseless decree of the wicked tyrant...  
+*Ode 7. Irmos:* The senseless decree of the wicked tyrant...  
 *Refrain:* Most Holy Theotokos, save us.  
 
 *Troparion 1:*  
@@ -212,7 +212,7 @@ With the other Myrrh-bearing Women, the blameless one bitterly weeping, beholdin
 Fainting and lamenting, the Blameless One said unto the Myrrh-bearers: "Lament with me and weep with me, for behold, my sweet Light, your Teacher, is delivered unto the Tomb."  
 *Katavasia: "The godly youths worshipped not creation..."*  
 
-*Ode 8. Heirmos:* Bless the Lord, ye children equal in number to the Trinity...  
+*Ode 8. Irmos:* Bless the Lord, ye children equal in number to the Trinity...  
 *Refrain:* Most Holy Theotokos, save us.  
 
 *Troparion 1:*  
@@ -236,9 +236,9 @@ Beyond mind and understanding was the strange sight of Thee, the Lord Who uphold
 "Neither from Thy tomb shall I depart, O my Child, nor shall I, thy handmaid, cease shedding tears, until I also go down into Hades: for I cannot endure separation from Thee, O my Son."  
 *Katavasia: "The pious children in the furnace..."*  
 
-*Ode 9. Before the Heirmos, we sing the Refrain:*  
+*Ode 9. Before the Irmos, we sing the Refrain:*  
 *Magnify, O my soul, the Virgin Mary standing by the Cross of the Lord.*  
-*Heirmos:* A mystery art thou, O Theotokos, Paradise...  
+*Irmos:* A mystery art thou, O Theotokos, Paradise...  
 *Other Refrain:*  
 *The Angels, seeing the affliction of the All-Pure, were amazed: how the Virgin suffers together with Her Son.*  
 
@@ -454,10 +454,10 @@ Having cast down the haughtiness of schismatic enemies, as a good Shepherd and m
 
 *If it be not Sunday, the Gradual Hymns, Tone 4, 1st Antiphon. Prokeimenon, Tone 4: Precious in the sight of the Lord is the death of His saint and His venerable one. Verse: What shall I render unto the Lord for all that He has rendered unto me? The Gospel from John, Pericope 35 from the half: "I am the Door...". After Psalm 50: Glory... Through the prayers of the Blessed Hieromartyr Josaphat, cleanse the multitude of our transgressions; Both now... Through the prayers of the Ever-Virgin Theotokos...*  
 *Then the Sticheron unto the Saint, Tone 6: "A Lawful Priest", (see fol. 13v)[^26] at "Lord, I have cried".*  
-*If it occur on a Sunday: the Resurrection Antiphons, Prokeimenon, Gospel, and the rest are sung; we sing the Resurrection Canon with the Heirmos, and of the Theotokos, then of the Feast and of the Saint, Katavasia of the Feast. But if on another day, we sing the Canon of the Feast of the Exaltation, and of the Saint.*  
+*If it occur on a Sunday: the Resurrection Antiphons, Prokeimenon, Gospel, and the rest are sung; we sing the Resurrection Canon with the Irmos, and of the Theotokos, then of the Feast and of the Saint, Katavasia of the Feast. But if on another day, we sing the Canon of the Feast of the Exaltation, and of the Saint.*  
 
 *Canon to the Hieromartyr Josaphat*  
-*Tone 2. Ode 1. Heirmos:* Come, ye peoples, let us sing a song unto Christ...  
+*Tone 2. Ode 1. Irmos:* Come, ye peoples, let us sing a song unto Christ...  
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  
@@ -478,7 +478,7 @@ Thou didst shine forth radiantly in the Church of Christ with concordant teachin
 O Most Holy Theotokos, who beyond nature didst bear the pre-eternal and transcendent Word Who became incarnate: we praise thee.  
 *Katavasia: "Moses inscribed the Cross..."*  
 
-*Ode 3. Heirmos:* Establish me upon the rock of faith...  
+*Ode 3. Irmos:* Establish me upon the rock of faith...  
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  
@@ -499,7 +499,7 @@ Grant us help by thy prayers, O All-Pure, driving away the assaults of bitter af
 Thou didst burn up the error of the schismatics, O Hieromartyr Josaphat; well didst thou multiply the faith through union, and enlighten the world; whereby thou wast shown forth a sign-bearer and sufferer, a pillar of the Church, and a true Shepherd: pray unceasingly unto Christ, that all of us may be saved.  
 *Glory... Both now... Of the Feast of the Exaltation, Tone 4: "Thou hast made manifest the form of the Cross in extremities..."*  
 
-*Ode 4. Heirmos:* I have heard the report of Thy coming...  
+*Ode 4. Irmos:* I have heard the report of Thy coming...  
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  
@@ -517,7 +517,7 @@ Enlighten my darkened soul, O All-Pure, with thy light, as having borne the cons
 
 **[Right Page — Fol. 17r]**
 
-*Ode 5. Heirmos:* O Giver of light and Creator of the ages...  
+*Ode 5. Irmos:* O Giver of light and Creator of the ages...  
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  
@@ -533,7 +533,7 @@ Thou didst escape from the nets of them that hunt thee unto the heavenly nests; 
 Calm the unsteady storm of my passions, O Theotokos, who didst bear God the Sustainer and Lord.  
 *Katavasia: "O thrice-blessed Tree..."*  
 
-*Ode 6. Heirmos:* Held fast in the depth of sin...  
+*Ode 6. Irmos:* Held fast in the depth of sin...  
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  
@@ -559,7 +559,7 @@ Illuminated from thy youth with a fiery dawn from the crucified Christ, thou was
 *Ikos:*  
 As an Angel didst Thou appear upon earth, clad in flesh, proclaiming the ineffable mysteries of God; Thou didst confirm us to sing unto Thee, O speaker of divine words, these things: Rejoice, through whom the darkness of apostates was confounded! Rejoice, mirror of the light of union! Rejoice, Angel of the transcendent Godhead! Rejoice, true reprover of their agreements! Rejoice, for well hast Thou accomplished the glory of God! Rejoice, who hast shown forth the radiant sun! Rejoice, dispenser of the cup of divine drink! Rejoice, for Thou hast received the martyrs' crown! Rejoice, for in the heavens before the throne of the Holy Trinity Thou dancest with the Angels! Rejoice, for Thou rejoicest with the Martyrs! Rejoice, through whom the truth is glorified! Rejoice, unshakable pillar of union!  
 
-*Ode 7. Heirmos:* He Who the furnace of old...  
+*Ode 7. Irmos:* He Who the furnace of old...  
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  
@@ -575,7 +575,7 @@ By thy words and dogmas the united faith was sealed, and the bitterness of schis
 Thou hast budded forth a Rod from the root of Jesse, O all-hymned Virgin, bearing fruit that blossoms for the holy ones who in faith cry aloud unto thy Son: Blessed art Thou, O God of our fathers!  
 *Katavasia: "The senseless decree of the wicked tyrant..."*  
 
-*Ode 8. Heirmos:* The fiery furnace of old...  
+*Ode 8. Irmos:* The fiery furnace of old...  
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  
@@ -595,7 +595,7 @@ smoke their rotten folly vanished away, through thy thunder-voiced and theologic
 Supernaturally thou didst bear the Creator and Savior, God the Word, O Virgin, Whom we exalt unto all ages.  
 *Katavasia: "Bless the Lord, ye children equal in number to the Trinity..."*  
 
-*Ode 9. Heirmos:* God the Word, Who is from God...  
+*Ode 9. Irmos:* God the Word, Who is from God...  
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  

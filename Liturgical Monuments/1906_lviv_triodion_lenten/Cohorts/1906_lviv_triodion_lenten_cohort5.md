@@ -1,12 +1,12 @@
 === LEAF p41 ===
 Having sanctified the fasting season by Thy power, O Christ, save us all from the snares of the enemy, who worship Thee.
 
-*Heirmos:*
+*Irmos:*
 *Show my barren mind to be fruitful, O God, Cultivator of good things, Planter of blessings, through Thy tender-heartedness.*
 
 *Sessional hymn of the Menaion to the Saint. Glory, and now and ever: Stavrotheotokion.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I heard report of Thee, and was afraid; I understood Thy works, and was filled with awe, O Lord.*
 
 Abraham through virtue and hospitality received the Trinity, having come in the likeness of Angels.[^108]
@@ -19,7 +19,7 @@ Come, let us weep together in tears, crying aloud in faith: "O God, cleanse us w
 *Now and ever, Theotokion:*
 O Mother immaculate, blessed, pure Virgin, pray for peace unto Thy Son and our God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou Who didst cause the light to shine forth, and didst enlighten the morning, and didst show the day: glory to Thee, glory to Thee, O Jesus, Son of God.*
 
 Moses, having fasted of old on Mount Sinai, was shown to be a beholder of God; and Elijah was taken up on a fiery chariot.[^109]
@@ -32,7 +32,7 @@ Daniel fasted before, and the three Youths together, having broken the jaws of t
 *Now and ever, Theotokion:*
 O pure Birthgiver of God, who didst bear God incorruptibly in thy womb, preserve thy flock and keep it unharmed.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *As Thou didst deliver the Prophet Jonah from the sea monster, O Christ God: so also lead me up from the depth of transgressions, and save me, O only Lover of mankind.*
 
 Honorable fasting saved Jonah of old in the sea monster; let us therefore fast from the heart, and flee the corruption of Gehenna.[^112]
@@ -47,7 +47,7 @@ O thou who didst ineffably give birth unto the Savior of the world, Christ our G
 
 *Kontakion of the Saint; if the Saint has no kontakion, we say the Martyrion of the Tone, which is also the Sessional Hymn.*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *O God of our fathers, put us not to shame, but grant us with boldness to cry aloud unto Thee: Blessed art Thou, O God of our fathers.*
 
 Let us also be as that Daniel, who of old by fasting subdued the roaring lions in the pit.
@@ -63,7 +63,7 @@ Let us also fast with a pure heart, and let us cleanse the body, and in every wa
 *Now and ever, Theotokion:*
 O Virgin, pure Mother, cease not to entreat the pre-eternal Word incarnate of thee, that our souls may be saved.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Christ the King, Whom the captive Youths confessed in the furnace, saying with a great voice: All ye works, sing unto the Lord.*
 
 Joseph, having fasted before, escaped mingling with the unlawful woman, and obtained a kingdom; therefore let us also quench by fasting the inflamed darts of the enemy Beliar.[^113]
@@ -75,7 +75,7 @@ Let us also preserve their virtues: the fortitude of Job, the guilelessness of J
 *Theotokion:*
 Christ the King, Whom the Virgin Mary bore for us, and after childbearing remained a pure Virgin: all ye works of the Lord, sing unto the Lord, and exalt Him unto the ages.
 
-*Then another triodion. Heirmos: "Into the fiery furnace:"*
+*Then another triodion. Irmos: "Into the fiery furnace:"*
 
 Moses, raising his palms cruciformly on the mountain, conquered enemies; and Thou, O Savior, having stretched forth Thy hands upon the Cross, didst put to death the all-ruinous tyranny of hades.[^114]
 
@@ -92,7 +92,7 @@ The most noble fast, venerable in pre-purifying honors, gently receives the suff
 *Theotokion:*
 Open unto us who knock and invoke thy mercy, O swift refuge of men, steadfast helper of all, O Virgin, and certain protectress of those in distress.
 
-*Another. Heirmos: "In the bush unto Moses:"*
+*Another. Irmos: "In the bush unto Moses:"*
 
 O Master of all, Who wast lifted up upon the Cross, Thou didst call back Adam with Eve, and didst lead them into Paradise, O Christ Savior, who praise Thee unto all ages.
 
@@ -113,12 +113,12 @@ O Cross, hope of the faithful, weapon of kings, glory of priests, strength of mo
 
 *We praise, we bless, and we worship the Lord.*
 
-*Heirmos:*
+*Irmos:*
 *Unto Him Who of old prefigured a wonder unto Moses in the bush on Mount Sinai, sing, bless, and exalt Him unto all ages.*
 
 *And "More honorable" is chanted.*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *We all magnify Thy love for mankind, O Christ our Savior: the glory of Thy servants and crown of the faithful, Who hast magnified the memory of her who gave Thee birth.*
 
 Moses, parting the sea in Egypt, led the people through, and nourished them in the impassable wilderness, working wonders by fasting.[^117]
@@ -130,7 +130,7 @@ That Gideon, with only three hundred water-lapping men, conquers the foreigners 
 *Theotokion:*
 Rejoice, all-honorable Pure One, boast of virginity, confirmation of Angels, helper of men, joy of the world, Mary, both Mother and handmaid of our God.
 
-*Then the triodion. Heirmos: "From God, God the Word:"*
+*Then the triodion. Irmos: "From God, God the Word:"*
 
 Having stretched forth Thy divine palms upon the Cross, Thou didst gather together those who before were scattered, O Redeemer; and through mediation Thou didst offer human nature, once condemned, as a gift unto the Father; therefore we sing of Thy most pure crucifixion.
 
@@ -145,7 +145,7 @@ The most noble path of virtues is opened, the racecourse of divine fastings, thi
 *Theotokion:*
 By thy most swift prayer, by thy generous protection, by thy sovereign help, O pure Lady, preserve now thy faithful servants from every assault of the adversary, and save us from passions, transgressions, and afflictions.
 
-*Another. Heirmos: "Supernaturally in the flesh:"*
+*Another. Irmos: "Supernaturally in the flesh:"*
 
 Having been willingly nailed upon the wood of the Cross, Thou didst deliver us all from the curse of the Law; therefore as is due we magnify Thee, O Christ.
 
@@ -164,7 +164,7 @@ Glory to Thee, our God, glory to Thee!
 
 Account those who kiss thee worthy, O Cross, by thy power to pass through the fasting season in peace, and deliver them from the bondage of the enemy.
 
-*Heirmos:*
+*Irmos:*
 *Her who supernaturally conceived in her womb in the flesh the Word Who shone forth agelessly from the Father, in unceasing hymns let us, the faithful, magnify.*
 
 *Photagogicon in the Octoechos of the Tone, thrice: Trinity Hymn.*
@@ -241,7 +241,7 @@ Unto those who possess unwavering hope in thee, O pure Virgin, being a protectio
 
 *Then we read the discourse of Saint Anastasius, Abbot of Mount Sinai, and Psalm 50.*
 
-*The canons we chant of the Octoechos and the Menaion. But in those odes in which we chant triodia, we omit such odes of the Octoechos. Triodion. Composition of Lord Joseph, Tone 4. Ode 4. Heirmos: "The Prophet heard:"*
+*The canons we chant of the Octoechos and the Menaion. But in those odes in which we chant triodia, we omit such odes of the Octoechos. Triodion. Composition of Lord Joseph, Tone 4. Ode 4. Irmos: "The Prophet heard:"*
 Thy disciples, O Lord, shone forth in the world as a ray of divine knowledge, and darkened the deceit of delusion, having dispelled the darkness; by their prayers, O Compassionate One, save those who praise Thee.
 
 The vestibules of the Fast receive those who run watchfully, crowned with the fair fruits of ascetic labors; with hymns and mystical songs, O faithful, let us all assemble diligently.
@@ -253,7 +253,7 @@ My life has been consumed in malice and all manner of uncleanness; but unto Thee
 *Theotokion:*
 Thou didst conceive beyond word, and didst give birth beyond nature, O Birthgiver of God, unto the Sovereign Master of creation; Whom entreat unceasingly, that we who call thee blessed may be delivered from all wrath.
 
-*Another, Tone 2: Heirmos: "Thou hast come from the Virgin:"*
+*Another, Tone 2: Irmos: "Thou hast come from the Virgin:"*
 Having dispelled the mist of intemperance, O Apostles, by the splendors of your teachings, ye enlightened all sinners and righteous through abstinence, as all-praised ones.
 
 As radiant pearls of the Word, O Apostles, ye adorned all the ends of the earth with abstinence, truly beautifying the nobility of our souls.
@@ -268,10 +268,10 @@ I, wretched one, have sinned more than all men, and have not repented, having si
 *Now and ever, Theotokion:*
 We all, the faithful, know thee as a harbor of salvation and an unbreakable wall, O Lady Mother of God: for by thy prayers thou dost deliver our souls from afflictions.
 
-*Then the Heirmos:*
+*Then the Irmos:*
 *Thou hast come from the Virgin, neither a mediator nor an Angel, but Thyself incarnate, O Lord, and hast saved me, the whole man; therefore I cry unto Thee: Glory to Thy power, O Lord.*
 
-*Ode 8. Heirmos: "Great works, O Master:"*
+*Ode 8. Irmos: "Great works, O Master:"*
 The whole earth, O Lord, was filled with Thy praise: for the divine utterance of Thy divine disciples traversed it all, turning it from the depth of ignorance unto knowledge, singing: Bless the Lord, all ye works of the Lord.
 
 The divine grace of repentance has appeared, bringing salvation unto those who enjoy it, victory over struggles, sweats, and sicknesses; run therefore, O my soul, unto thy Master, seeking to receive forgiveness of thy many transgressions.
@@ -283,7 +283,7 @@ By the fast of oblivion, living peaceably in good works, nourish the Lord, O sou
 *Theotokion:*
 O holy Mother of God, Sovereign Lady, who excellest in all things, receiving the supplications of thy servants, deliver me from darkness and unquenchable fire, cleansing the multitude of my evils through thine intercession and thy single divine prayer.
 
-*Another. Heirmos: "The Youths were terrified:"*
+*Another. Irmos: "The Youths were terrified:"*
 Christ, having appeared as light, gave Apostles unto the ends of the whole inhabited earth, saying: "Go, teach among the nations, that ye may see Me living in the flesh by abstinence, and trampling down all the power of the enemy, and showing men how to sing rightly."
 
 Thou didst take, O Christ, the coming abstinence as a purification for men, and a cutting off of passions; therefore Thine Apostles were well-pleasing, and appeared as bright luminaries upon earth, proclaiming the Lord in three Persons, and in one Essence, unto all who sing of Him.
@@ -300,12 +300,12 @@ Blessed was the womb of the Mother of God, for it received the Word, Who was min
 === LEAF p49 ===
 *We praise, we bless, and we worship the Lord.*
 
-*Heirmos:*
+*Irmos:*
 *The fire that was nourished in measureless matter and unwearied shrank back, terrified at the pious Youths, their undefiled body conforming to their soul; and unto the ever-living flame a song of ages was sung: Sing unto the Lord, all ye works, and exalt Him unto all ages.*
 
 *And "More honorable" is chanted.*
 
-*Ode 9. Heirmos: "For He hath done to me:"*
+*Ode 9. Irmos: "For He hath done to me:"*
 Ye were sent as an immaterial flame unto the world, delivering it from the depth of sins; with joy we praise Him Who strengthened you as His Apostles.
 
 As salt unto the whole world that had grown foolish of old, Christ sent you forth, O wise ones, to bring it unto knowledge of Him; we praise you in faith.
@@ -317,7 +317,7 @@ Bound as with unbreakable chains of my passions, I groan and cry aloud unto Thee
 *Theotokion:*
 Since God showed thee, O pure Virgin, as a help unto the human race, cease not diligently to entreat Him for us, the faithful.
 
-*Another. Heirmos: "The Incomprehensible God:"*
+*Another. Irmos: "The Incomprehensible God:"*
 The fast showed forth the choir of the Apostles, shining unto the whole inhabited earth, and enlightening the world with divine splendor.
 
 The choir of Thy disciples, O Jesus, Lover of mankind, taught the gentile nations to treasure up the wealth of abstinence.
@@ -330,7 +330,7 @@ With the voice of the Prodigal I cry aloud unto Thee, O Lord: "Father, I have si
 *Now and ever, Theotokion:*
 Having borne God in thy womb as a man, and having poured forth life unto the world, we praise thee, O all-holy Virgin.
 
-*Heirmos:*
+*Irmos:*
 *Her who contained in her womb the Incomprehensible God, and brought forth joy unto the world, we praise thee, O Virgin Mother of God.*
 
 *Exapostilarion of the Tone.*
@@ -377,4 +377,4 @@ As thou hast compassion upon our lowliness, and lookest upon earthborn men prone
 
 *Then we read the discourse of the great Basil on fasting, of which the beginning is: "Blow the trumpet at the new moon:"*[^130]
 
-*Then Psalm 50. And the canons of the Octoechos, of the Menaion, and of the Triodion. In those odes in which we chant triodia, such odes of the Octoechos and of the Menaion are omitted: for the triodia have two heirmoi.*
+*Then Psalm 50. And the canons of the Octoechos, of the Menaion, and of the Triodion. In those odes in which we chant triodia, such odes of the Octoechos and of the Menaion are omitted: for the triodia have two irmoi.*

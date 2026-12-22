@@ -149,7 +149,7 @@ The women fervently brought myrrh unto the tomb, O Savior; they gladdened their 
 
 *And a reading. Then: "Having beheld the Resurrection of Christ...", once.*
 
-*The Canon of the Myrrh-bearing Women, with the heirmoi to 8, and the Menaion to 4.*[^533]
+*The Canon of the Myrrh-bearing Women, with the irmoi to 8, and the Menaion to 4.*[^533]
 
 *After Ode 3, the Sessional Hymn of the saint.*
 
@@ -207,7 +207,7 @@ The women poured out myrrh with tears upon Thy tomb, and their mouths were fille
 === LEAF p307 ===
 *On Monday of the Myrrh-bearing Women, the Three-Ode Canon, whose acrostic is: ᾍδει τάδε Ἰωσήφ, that is: Joseph sings these.*[^536]
 
-*Tone 2. Ode 1. Heirmos:*
+*Tone 2. Ode 1. Irmos:*
 Come, O ye peoples, let us chant a song unto Christ God, Who divided the sea and guided the people whom He led forth from the bondage of Egypt: for He hath been glorified!
 
 *Troparion [A]:*
@@ -222,7 +222,7 @@ In a new tomb of old did the righteous Joseph lay Thee, Who by Thy Resurrection 
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Ἰ]:*
 Thou didst behold Christ risen from the dead, the Sun of righteousness, O woman full of divine grace, made joyful of God: pray Him to enlighten the hearts of all who hymn thee!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Unto God Who descended into the fiery furnace unto the Hebrew children, and changed the flame into dew, chant, ye works, as unto the Lord, and supremely exalt Him unto all ages!
 
 *Troparion [τ]:*
@@ -241,7 +241,7 @@ We glorify the One God, in three Hypostases, yet in one Nature: Father, and Word
 With sacred voices let us hymn in song the Mother of God, as truly holier than the hosts on high, and the divine bridge which leads men over unto celestial choirs!
 
 === LEAF p308 ===
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 God the Word of God, Who by unutterable wisdom came to renew Adam, who fell grievously into corruption through eating, and Who for our sake was ineffably incarnate of the Holy Virgin: let us the faithful magnify with one mind in songs!
 
 *Troparion [ω]:*
@@ -326,6 +326,6 @@ The Myrrh-bearing women having come early in the morning and seen the tomb empty
 
 *Then: "Having beheld the Resurrection of Christ..." Psalm 50.*
 
-*The Canon of the Myrrh-bearing Women, with the heirmoi, to 8; and the Menaion to 4.*
+*The Canon of the Myrrh-bearing Women, with the irmoi, to 8; and the Menaion to 4.*
 
 *The Kontakion and Exapostilarion of the feast.*

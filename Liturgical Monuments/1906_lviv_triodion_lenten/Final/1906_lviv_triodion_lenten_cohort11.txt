@@ -12,7 +12,7 @@ O divine Blossom sprung from the Root, Ark, and Candlestick, and all-golden Jar,
 
 *Canon from the Menaion and the Triodion. Ode 2, Tone 2:*[^300]
 *And the second canticle of the Psalter is chanted.*
-*Heirmos:*
+*Irmos:*
 See, see that I am He Who saved in the sea, and nourished the people of Israel in the wilderness, and brought forth water from the rock for men, that bearing him that fell of old into corruption, I might draw him unto Myself through ineffable mercy.
 
 Be sober, be watchful, sigh, weep, cast off by fasting the whole burden of sin, O soul; flee the fire through fervent repentance, and tear the lamentable garment of passions by weeping, receiving divine vesture.
@@ -24,7 +24,7 @@ Woe is me! What shall I become? What shall I do, having committed sin, and yet n
 *Theotokion:*
 O Untilled Earth, who didst bud forth the Nourisher of all, Who opens His hand and satisfies every living thing with divine strength according to His good pleasure: establish with the Bread of life the hearts melted away with the satiety of our grievous transgressions.
 
-*Another [canon]. Tone 2. Heirmos: See, see:*
+*Another [canon]. Tone 2. Irmos: See, see:*
 Come, let us descend into the mire of the soul, rendering prayers unto the Lord and crying aloud: Our Father, Who art in heaven, remit and forgive our debts, as Thou alone art compassionate.
 
 Showing our soul serene toward the fast, let us not cloud the changes of daily life, that the rectifications of piety may blossom forth for us.
@@ -39,10 +39,10 @@ We hymn thee, the all-virtuous glory of our race; for through thee we have been 
 *Glory to Thee, our God, glory to Thee.*
 Who quenched the fire? Who stopped the mouths of the beasts? Fasting, which delivered the youths from the furnace, and saved the Prophet Daniel from the lions: let us also embrace it, brethren!
 
-*Heirmos:*
+*Irmos:*
 See, see that I am God, Who of His own will was clothed in flesh, that He might save Adam, who fell through deception into transgression by the serpent.
 
-*Ode 8. Heirmos: In the bush to Moses:*[^301]
+*Ode 8. Irmos: In the bush to Moses:*[^301]
 Cast off sleep, O soul, from grievous sloth, and keep watch zealously unto the divine commandments: the torch-bearing Bridegroom draws near, make haste to go forth to meet Him.
 
 Grievously wounded by the weapon of pleasures, heal me, O Word, with the medicine of the compassions of Thy tender-hearted beckoning, that I may thankfully glorify Thee unto ages.
@@ -52,7 +52,7 @@ Abstain, O soul, from harmful passions, from envy and hatred, and from all malic
 *Theotokion:*
 O Pure Mother of God, heal the festerings of my soul, the passions of my heart, and the aberration of my mind, as the only helper of sinners and wall of those that are overthrown.
 
-*Another [canon]. Heirmos: Creator of creation:*
+*Another [canon]. Irmos: Creator of creation:*
 Having given wings to our souls by abstinence, let us all offer acceptable prayers unto the Lord in the heavens.
 
 Having received the spirit of compunction, let us weep for the deliverance of our souls, singing praises unto Christ unto the ages.
@@ -69,10 +69,10 @@ Having spurned the food of the rich man, come, let us fast with Lazarus, that th
 
 === LEAF p103 ===
 *We praise, we bless, and we worship the Lord:*
-*Heirmos:*
+*Irmos:*
 The Creator of creation, Whom the angels dread, hymn, O ye people, and highly exalt Him unto all ages.
 
-*Ode 9. Heirmos: Who from among the earthborn has heard:*[^302]
+*Ode 9. Irmos: Who from among the earthborn has heard:*[^302]
 Who from among the earthborn has stumbled thus, and ever so provoked God to anger? Who followed the impulses of malice, and became an abode of sin, as I, the wretched one? But, O God, Leader of mercy, do Thou show compassion upon me.
 
 O angelic powers of godlike form, pray unto God Who is easily entreated, that He may save my soul, which is tossed upon the deep of the pleasures of this life and the surges of the passions, and is in danger from the assaults of the adversary spirits.
@@ -82,7 +82,7 @@ Come, O soul, winged with lightness, arise from downward-dragging malice through
 *Theotokion:*
 Who can utter praise worthy of hearing for thee who didst bear, beyond understanding, the praised God the Word and Lord, Whom the angelic ranks praise? Implore Him, therefore, O unwedded Virgin, on behalf of the people that have sinned.
 
-*Another [canon]. Heirmos: Rejoice, O Isaiah:*
+*Another [canon]. Irmos: Rejoice, O Isaiah:*
 An acceptable time, a day of salvation: let us offer unto God the gifts of virtues, wherein casting off the works of darkness, brethren, let us put on the armor of light, even as Paul cries aloud.
 
 Come, even as the Lord slew the enemy by fasting, so let us also crush his arrows and snares, each saying: "Get thee behind me, Satan," whenever he seeks to tempt us.
@@ -96,7 +96,7 @@ Beyond understanding is thy childbearing, O Mother of God; for without man was c
 *Glory to Thee, our God, glory to Thee.*
 Having applied ourselves to prayer upon high through fasting, let us also with a pure heart behold God, receiving inwardly the tablets of the commandments, like Moses, gleaming with glory by the countenance of His love.
 
-*Heirmos:*
+*Irmos:*
 Rejoice, O Isaiah, the Virgin held in womb, and bore a Son, Emmanuel, both God and Man, Dayspring is His name; Whom magnifying, we call the Virgin blessed.
 
 *Exapostilarion. At the Aposticha, self-governing sticheron of the day, Tone 3:*[^303]
@@ -178,7 +178,7 @@ O marvelous wonder! O new mystery! O dreadful undertaking! cried the Virgin, whe
 
 *After the saying of the psalm: "O God, attend unto my help:"*
 *We sing the Great Canon.*
-*Ode 1, Tone 6. Heirmos, twice: "A Helper and Protector:"*
+*Ode 1, Tone 6. Irmos, twice: "A Helper and Protector:"*
 
 *Troparion:*
 Surpassing the murder of Cain, by deliberate choice I have become a murderer of the conscience of my soul, having quickened the flesh, and warred against her by my wicked deeds.
@@ -204,7 +204,7 @@ O Transubstantial Trinity, worshipped in Unity, take from me the heavy burden of
 *Now and ever, and unto ages of ages. Amen. Theotokion:*
 O Mother of God, hope and protection of those that hymn thee, take from me the heavy burden of sin, and as Pure Mistress, accept me in repentance.
 
-*Ode 2, Tone 6. Heirmos:*[^308]
+*Ode 2, Tone 6. Irmos:*[^308]
 Give ear, O heaven, and I will speak, and I will hymn Christ Who came in the flesh from the Virgin.
 
 *Troparion:*
@@ -244,7 +244,7 @@ Thee, One in three Persons, the God of all do I hymn: the Father, and the Son, a
 *Now and ever, and unto ages of ages. Amen. Theotokion:*
 O Most Pure Virgin Mother of God, alone all-hymned, pray fervently that we may be saved.
 
-*Ode 3, Tone 6. Heirmos:*[^309]
+*Ode 3, Tone 6. Irmos:*[^309]
 Establish, O Lord, my wavering heart upon the rock of Thy commandments, for Thou alone art holy and the Lord.
 
 *Troparion:*
@@ -272,7 +272,7 @@ Simple, uncreated Trinity, unoriginate Essence, hymned in a Trinity of Hypostase
 Without father from eternity, in time, O Mother of God, thou didst bear the Son without knowing man: a strange marvel, remaining a virgin while suckling.
 
 === LEAF p109 ===
-*Ode 4, Tone 6. Heirmos: The prophet heard:*[^310]
+*Ode 4, Tone 6. Irmos: The prophet heard:*[^310]
 Keep watch, O my soul! Excel like the great Patriarch of old, that thou mayest acquire action with contemplation, that thou mayest be a mind seeing God, and reach the unsetting darkness in vision, and become a great merchant.
 
 *Troparion:*
@@ -296,7 +296,7 @@ Undivided in Essence, unconfused in Persons do I proclaim Thee in theology, O on
 *Now and ever, and unto ages of ages. Amen. Theotokion:*
 Both childbearing and virgin, thou remainest in both natures a Virgin: He that is born renews the laws of nature, and the womb brings forth without childbed travail. Where God wills, the order of nature is overcome; for He does whatsoever He wills.
 
-*Ode 5, Tone 6. Heirmos: Early out of the night waking early:*[^311]
+*Ode 5, Tone 6. Irmos: Early out of the night waking early:*[^311]
 Thou hast heard, O soul, of the ark of Moses, borne by the waters and river waves, fleeing of old as in a bridal chamber from the deeds of Pharaoh's bitter counsel.
 
 *Troparion:*
@@ -321,7 +321,7 @@ Thee, O Trinity, do we glorify, the one God: Holy, Holy, Holy art Thou, Father, 
 *Now and ever, and unto ages of ages. Amen. Theotokion:*
 From thee was He clothed in my substance, O incorrupt, unwedded Virgin Mother, God Who created the ages; and He united human nature unto Himself.
 
-*Ode 6, Tone 6. Heirmos: I cried with my whole heart:*[^312]
+*Ode 6, Tone 6. Irmos: I cried with my whole heart:*[^312]
 The surges of my transgressions, O Savior, returning as in the Red Sea, have suddenly overwhelmed me, as once the Egyptians and their captains.
 
 *Troparion:*
@@ -348,7 +348,7 @@ Thy womb bore God for us, formed in our likeness: implore Him as Creator of all,
 *Kontakion, Tone 6:*
 My soul, my soul, arise! Why sleepest thou? The end draws near, and thou shalt be confounded; awake therefore, that He may spare thee, even Christ God, Who is everywhere present and fills all things.
 
-*Ode 7, Tone 6. Heirmos: We have sinned, we have transgressed:*[^313]
+*Ode 7, Tone 6. Irmos: We have sinned, we have transgressed:*[^313]
 When the Ark was being carried upon the wagon, and the ox turned aside, Uzzah merely touched it, and made trial of the wrath of God: fleeing that man's presumption, O soul, reverence divine things with honor.
 
 *Troparion:*

@@ -26,7 +26,7 @@ Thou knowest the weakness of my humble body, the wounds of my soul, the sighing 
 *On Wednesday at Compline,*[^41]  
 *Canon of Supplication to the Most Holy Theotokos.*
 
-*Ode 1, Tone 3. Heirmos:*
+*Ode 1, Tone 3. Irmos:*
 He Who of old by divine beckoning gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, exceedingly glorified; unto Him alone let us sing, for He has been glorified.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -51,7 +51,7 @@ I bear the barren fig tree [of fruitlessness],[^42] I fear sudden cutting down: 
 *Theotokion:*
 As an undefiled Temple of the King, cleanse, O Most Pure One, my heart defiled with unseemly passions, by thy mercy: and enrich [it] with chastity and pure living, and with deeds, O Full of the Grace of God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou Who didst bring all things from non-existence, which are built by the Word and accomplished by the Spirit, O Almighty Most High, establish me in Thy love.
 
 *Troparion:*
@@ -72,7 +72,7 @@ Deliver me, O Theotokos, from every impending calamity and from the sinful storm
 
 **[Right Page — Fol. 72r]**
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou hast placed Thy steadfast love toward us, O Lord, for Thou didst deliver Thine Only-Begotten Son unto death for our sake: therefore we cry unto Thee thankfully: glory to Thy power, O Lord!
 
 *Troparion:*
@@ -95,7 +95,7 @@ By the wave of temptations and tempests I am wholly submerged through crafty tho
 
 **[Left Page — Fol. 72v]**
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 As Isaiah figuratively beheld God upon an exalted throne, borne on high by the angels of glory, he cried: Woe is me, wretched one! For I have foreseen God incarnate, the Never-Setting Light, and Lord of peace.
 
 *Troparion:*
@@ -116,7 +116,7 @@ O Virgin, who didst give peace unto the world and salvation unto all, having bro
 
 **[Right Page — Fol. 73r]**
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The uttermost abyss of sins has surrounded me, and my spirit fails; but stretching forth Thy high arm, O Master, save me, O Helmsman, even as Peter.
 
 *Troparion:*
@@ -147,7 +147,7 @@ Behold, my life has passed away in great negligence, O Most Pure One, and now I 
 
 ...I am terrified by my enemies, lest they tear my soul in pieces, O All-Immaculate One, and cast [it] down into the depth of perdition; but have compassion upon thy servant, O Virgin, and deliver me from their affliction.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 As of old Thou didst bedew the three pious youths in the Chaldean flame, with the radiant fire of Godhead illuminate us also, as we cry: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -170,7 +170,7 @@ From the burden of passions, and the depth of sorrows, and worldly temptations, 
 
 ...dispassion and joyful gladness, who cry: Thou alone art full of the grace of God!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Having quenched the flame of material fire with the immaterial, the divine youths sang: Bless the Lord, all ye works of the Lord, praise and exalt Him above all unto all ages!
 
 *Troparion:*
@@ -193,7 +193,7 @@ O thou who didst bear the King and Savior, the Prince of Peace: implore Him to s
 
 **[Left Page — Fol. 74v]**
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thee, the unburnt bush, and holy Virgin, Mother of the Light, Theotokos, the hope of us all, do we magnify.
 
 *Troparion:*
@@ -223,7 +223,7 @@ Daniel the Prophet foresaw thy Childbirth, O Virgin; he foresaw [it] clearly in 
 *On Thursday at Compline,*[^44]  
 *Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 3. Heirmos:*
+*Ode 1, Tone 3. Irmos:*
 He Who of old by divine beckoning gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, exceedingly glorified; unto Him alone let us sing, for He has been glorified.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -250,7 +250,7 @@ Equal in working unto the Father, thou didst bring forth the Word, Who renewed t
 *Theotokion:*
 Grant me cleansing of transgressions, O Virgin, by whatsoever divine prayers of thine: for thou hast powerful prayer, O Sovereign Lady; and deliver those who sing thy praise from transgressions, and passions, and sorrows, and tribulations.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou Who didst bring all things from non-existence, which are built by the Word and accomplished by the Spirit, O Almighty Most High, establish me in Thy love.
 
 *Troparion:*
@@ -271,7 +271,7 @@ I implore thy tender mercies, open [them] unto me, O Most Pure Theotokos, and ap
 
 **[Right Page — Fol. 76r]**
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou hast placed Thy steadfast love toward us, O Lord, for Thou didst deliver Thine Only-Begotten Son unto death for our sake. Therefore we cry unto Thee thankfully: glory to Thy power, O Lord!
 
 *Troparion:*
@@ -290,7 +290,7 @@ Thou didst bring forth beyond word the Word of the Father, releasing men from ev
 *Theotokion:*
 Consecrated by tabernacles, being wholly full of light, thou ever pourest forth healing unto us from thy palm, gushing fragrant myrrh unto all, O All-Immaculate Bride of God!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 As Isaiah figuratively beheld God upon an exalted throne, borne on high by the angels of glory, he cried: Woe is me, wretched one!...
 
 
@@ -316,7 +316,7 @@ Cleanse my mind, O Virgin, and enlighten my soul, and make me a partaker of divi
 *Theotokion:*
 As thou art the Divine Vine, O Virgin, who didst bud forth the beautiful Cluster that gives unto souls the drink of immortality, O Most Holy Maiden: do thou give me to drink of His sweetness, and take away the drunkenness of pleasures, and save me.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 O Compassionate One Who didst come at the end of the ages, unto me who am about to sink in tempestuous temptations, crying unceasingly: save me, O Savior, even as Thou didst save the Prophet from the beast!
 
 **[Right Page — Fol. 77r]**
@@ -346,7 +346,7 @@ Thine Unwedded and Pure Mother, O Christ, beholding Thee dead and hanging upon t
 
 **[Left Page — Fol. 77v]**
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The three youths in the furnace, prefiguring the Trinity, trod down the fiery threat, and praising sang: Blessed art Thou, O Lord God of our fathers!
 
 *Troparion:*
@@ -365,7 +365,7 @@ Burned by the fire of sin, I have died, and I offer a barren soul, and cry unto 
 *Theotokion:*
 O strange mystery! O marvelous understanding! How God appeared upon earth as man; as He knows, as He wills, as He is well-pleased, and works even as He wills.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Gathered together in the unstable fire, the youths standing for piety, unharmed by the flame, sang the divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages!
 
 **[Right Page — Fol. 78r]**
@@ -386,7 +386,7 @@ Having found me clothed in a beautiful garment, the workers of malice stripped m
 *Theotokion:*
 Him before Whom every creature trembles, Him didst thou hold in thine arms, O Pure One, Who through tenderheartedness appeared sitting as an Infant: implore Him to save all that cry in faith: We exalt thee, O Most Pure One, unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 In the shadowy writing of the Law we believers perceive a figure: for every male child that opens the womb is holy to God. Therefore the First-born Word of the Unoriginate Father, the Son first-born from an unwedded Mother, do we magnify.
 
 *Troparion:*
@@ -422,7 +422,7 @@ Having found thee fair in soul, fair in thoughts, and fair in body, the Most Fai
 *On Friday at Compline,*[^46]  
 *Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 3. Heirmos:*
+*Ode 1, Tone 3. Irmos:*
 He Who of old by divine beckoning gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, exceedingly glorified; unto Him alone let us sing, for He has been glorified.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -447,7 +447,7 @@ I have stripped myself of the garment of gladness, falling into sorrow and infir
 *Theotokion:*
 Having acquired thee as a steadfast Protectress, O Bride of God, I flee beneath thy protection, praying: Despise me not, thy servant, weighed down by many passions, infirmities, and sorrows: but heal me by thy prayers, O Mother of God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou Who didst bring all things from non-existence, which are built by the Word and accomplished by the Spirit, O Almighty Most High, establish me in Thy love.
 
 *Troparion:*
@@ -466,7 +466,7 @@ The abyss of thy compassions, poured out everywhere, O Sovereign Lady, for the s
 *Theotokion:*
 Having taken [humanity] from the first-fruits of our nature, O Bride of God, Thy Son and Lord unites those that sing thy praise, through thy prayers.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou hast placed Thy steadfast love toward us, O Lord, for Thou didst deliver Thine Only-Begotten Son unto death for our sake. Therefore we cry unto Thee thankfully: glory to Thy power, O Lord!
 
 **[Right Page — Fol. 80r]**
@@ -487,7 +487,7 @@ Deliver me who have fallen into grievous passions, and grant me the garment of g
 *Theotokion:*
 Thou hast been shown forth as another Heaven, O Theotokos, having ineffably shone forth the Sun of righteousness upon earth, O Pure One, through Whom the Ever-Existing Light of divine knowledge has shone upon us.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Unto Thee I rise early, O Creator of all, Who art Peace surpassing every mind: for Thy commandments are light; guide me in them!
 
 *Troparion:*

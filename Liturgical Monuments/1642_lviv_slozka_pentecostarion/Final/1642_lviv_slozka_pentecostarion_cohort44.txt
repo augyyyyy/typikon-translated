@@ -6,21 +6,21 @@ Having risen from mortal dust, Thou hast built up again my fallen nature, and ha
 *Both now... Theotokion:*
 Having maternal boldness before Thy Son, O all-pure one, disdain not His kindred providence concerning us, we pray thee; for thee alone do we Christians present unto the Master as a merciful propitiation!
 
-*Second Canon, Ode 5. Heirmos: Enlighten us:*
+*Second Canon, Ode 5. Irmos: Enlighten us:*
 *Troparion:*
 Guide us unto the light by the power of Thy Cross, O Christ: for unto Thee do we fall down; grant Thy peace unto us, O Lover of mankind!
 
 *Troparion:*
 Steer our life, O most good One, as we hymn Thy rising, and grant peace unto us, O Lover of mankind!
 
-*Third Canon, Ode 5. Heirmos: Rising early we cry unto Thee:*
+*Third Canon, Ode 5. Irmos: Rising early we cry unto Thee:*
 *Troparion:*
 Calm the unsteady storm of our passions, O thou that didst bear God, our Helmsman and Lord!
 
 *Troparion:*
 The ranks of angels and the assemblies of the earthly serve thy childbearing, O all-pure Mother of God!
 
-*Fourth Canon (All Saints), Ode 5. Heirmos: Why hast Thou cast me off:*
+*Fourth Canon (All Saints), Ode 5. Irmos: Why hast Thou cast me off:*
 *Troparion:*
 Ye were counted worthy to foresee what was to come, even as the divine Prophets; and having cultivated the nobility of the soul, ye were purified through a spotless life, bearing Him, being enlightened by the power of the Spirit! *(Twice)*
 
@@ -34,7 +34,7 @@ Radiantly beholding today the triumph of Thy saints through Thy brightness, O Sa
 *Both now... Theotokion:*
 Having loved thy marvelous childbearing, God-loving women accounted the transient fair things of life as nothing, desiring solely the brightness and divine illumination of eternal life!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation![^1051]*
 
 *Troparion:*
@@ -46,7 +46,7 @@ Having had compassion on Zion, Thou didst shine forth from the tomb, having made
 *Both now... Theotokion:*
 May we be delivered from grievous transgressions by thy supplications, O pure Mother of God, and may we obtain the divine illumination, O all-pure one, of the Son of God Who was ineffably incarnate of thee!
 
-*Second Canon, Ode 6. Heirmos: I will pour out my prayer:*
+*Second Canon, Ode 6. Irmos: I will pour out my prayer:*
 *Troparion:*
 Thou didst stretch forth Thy palms upon the Cross, healing the hand of the first-fashioned man that had been unrestrainedly stretched forth in Eden; and of Thine own will Thou didst taste of gall, and hast saved, O Christ, as Thou art mighty, those who hymn Thy rising, O Savior!
 
@@ -55,14 +55,14 @@ Becoming the Deliverer from death and from the ancient condemnation, that He mig
 
 === LEAF p432 ===
 
-*Third Canon, Ode 6. Heirmos: Grant me a robe of light:*
+*Third Canon, Ode 6. Irmos: Grant me a robe of light:*
 *Troparion:*
 As the Temple of God and Ark, the animate Bridal Chamber, and the Heavenly Gate, do we faithful hymn thee, O Mother of God!
 
 *Troparion:*
 Thy childbearing, O Mary, Bride of God, which destroyed idol shrines as God, is worshiped together with the Father and the Spirit!
 
-*Fourth Canon (All Saints), Ode 6. Heirmos: Cleanse me, O Savior:*
+*Fourth Canon (All Saints), Ode 6. Irmos: Cleanse me, O Savior:*
 *Troparion:*
 Having found Thee, O Master, as the precious and elect cornerstone set in Zion, the unshakable foundation, the saints built up themselves as elect stones upon Thee! *(Twice)*
 
@@ -94,7 +94,7 @@ In heaven with them do I desire to be.
 
 *...and to gather the saints celebrated on each day into one day, that it might be made manifest that they all strove for the sake of the one Christ, and all ran the race of the same virtue; and thus all, as servants of the one God, were worthily crowned, establishing this Church, filling the heavenly world, and urging us also to engage in an equal contest with them, diverse and manifold though it be, striving with all zeal according to the power each possesses. In honor of all these saints from the ages, the ever-memorable Emperor Leo the Wise built a great and most magnificent church, near the Church of the Holy Apostles within the city of Constantine.[^1054] At first, as they say, he was building it for Empress Theophano his wife, who had been completely well-pleasing unto God; and it was a most glorious church in the midst of tiles and within the churches. But the Church did not allow the fulfillment of this intention, submitting rather to common counsel: for they deemed it inappropriate that a church should immediately receive such an honor, and be dedicated as a church of such surpassing beauty and distinction, for one who only yesterday and before three days had reposed, even though she had been well-pleasing unto God. The wise Emperor therefore acquiesced in this, and dedicated the church erected for the whole Church unto all the saints throughout all the earth, saying: 'If Theophano also be holy, let her be numbered together with all these!' And I deem that from that time above all, the celebration of the present feast had its origin, having not existed previously. For this reason it is placed at the end of the Triodion, as if enclosing all the feasts with a fence: for ecclesiastical good order and ritual, though begun from above, was gradually established in greater perfection, as was fitting; but in the days of this Emperor it was brought unto perfection and assumed the form that its orders and ritual now possess. The Triodion, to speak in brief, carefully contains within itself a continuous account of all that God hath done for us in ineffable words: the devil's fall from on high, the first parable of Adam's expulsion and transgression, the entire dispensation of God the Word for our sake, and how by the Holy Spirit we were brought back up unto heaven and filled up that fallen rank, which is made known through all the saints. And let it be known that today we celebrate all those whom the Holy Spirit hath sanctified by grace: I mean the surpassing divine minds, the nine manifest angelic orders—namely, Cherubim, Seraphim, Thrones, Dominions, Powers, Authorities, Principalities, Archangels, Angels—Forefathers and Patriarchs, Prophets, Holy Apostles, Hieromartyrs and Venerable Martyrs, the Venerable and the Righteous, and the choirs of all holy Women, and all other nameless saints. And with them, above all and in all and with all the saints, let our Most Pure Lady and Sovereign, incomparably higher than all the Angelic Ranks, the Mother of God, Mary Ever-Virgin, be commemorated! By whose prayers, O Christ God, and those of all Thy saints who have been from the ages, have mercy on us and save us, as Thou alone art good and the Lover of mankind, now and ever and unto ages of ages. Amen.*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *At God's descent, the fire was put to shame in Babylon of old; therefore the youths in the furnace, dancing with glad feet as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers!*
 
 *Troparion:*
@@ -106,7 +106,7 @@ By Thy divine descent the nethermost parts were filled with light, and the darkn
 *Triadikon:*
 In Whom, as the one Lord, do we hymn Thee, orthodoxly glorifying the Father together with the one only-begotten Son, knowing also the one upright Spirit proceeding from Thee, substantial and co-eternal![^1055]
 
-*Second Canon, Ode 7. Heirmos: He Who from Judea:*
+*Second Canon, Ode 7. Irmos: He Who from Judea:*
 *Troparion:*
 Prophetically hast Thou wrought salvation in the midst of the earth, O God; for being lifted up upon the tree, Thou didst call all who cry in faith: Blessed art Thou, O God of our fathers!
 
@@ -115,14 +115,14 @@ Having risen from the tomb as from sleep, O compassionate One, Thou didst delive
 
 === LEAF p434 ===
 
-*Third Canon, Ode 7. The same Heirmos:*
+*Third Canon, Ode 7. The same Irmos:*
 *Troparion:*
 Incarnate of a virgin's womb, Thou didst appear for our salvation; therefore, knowing thy Mother as Mother of God, we cry in thanksgiving: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
 Thou didst sprout forth as a rod from the root of Jesse, O Virgin, bearing all-blessed fruit, a saving flower, for those who cry in faith unto thy Son: Blessed art Thou, O God of our fathers!
 
-*Fourth Canon (All Saints), Ode 7. Heirmos: At God's descent:*
+*Fourth Canon (All Saints), Ode 7. Irmos: At God's descent:*
 *Troparion:*
 The ranks of the saints, unceasingly hymning Him Who rests in the saints, now enjoy divine sweetness, and rejoicing they dance, singing: Blessed art Thou, O God of our fathers! *(Twice)*
 
@@ -139,7 +139,7 @@ Rejoicing, we sing of the assembly of all Thy saints gathered from everywhere, r
 *Both now... Theotokion:*
 Forming a divine choir, all ye maidens, cry aloud with a great voice unto Mary, the All-Pure and Spotless Mother of God: Rejoice, thou that pourest forth for us the fountain of joy!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Sevenfold did the Chaldean tyrant kindle the furnace in his rage for the pious youths today; but having seen them saved by a higher power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages![^1056]*
 
 *Troparion:*
@@ -151,14 +151,14 @@ The Crucified One hath risen! The great and historic fall hath been completely r
 *Triadikon:*
 The thrice-radiant Godhead shining in a single beam from the one thrice-illumined essence, the unoriginate Begetter, the Word consubstantial with the Father, and the co-reigning, consubstantial Spirit: ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
-*Second Canon, Ode 8. Heirmos: The conquerors of the tyrant:*
+*Second Canon, Ode 8. Irmos: The conquerors of the tyrant:*
 *Troparion:*
 Unto Him Who stretched forth His hands on the tree for me, calling the naked man to warm him with His own goodly nakedness: bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages!
 
 *Troparion:*
 Unto Him Who raised me up when I had fallen from the nethermost Hades, and honored me with the height of the throne and the glory of the Begetter: bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages!
 
-*Third Canon, Ode 8. Heirmos: The King of heaven:*
+*Third Canon, Ode 8. Irmos: The King of heaven:*
 *Troparion:*
 Quench the adversary's kindled and flaming arrows against us, that we may hymn thee, O pure one, unto the ages!
 
@@ -167,7 +167,7 @@ Beyond nature hast thou borne the Creator and Savior, God the Word, O Virgin; th
 
 === LEAF p435 ===
 
-*Fourth Canon (All Saints), Ode 8. Heirmos: Sevenfold did the Chaldean tyrant kindle:*
+*Fourth Canon (All Saints), Ode 8. Irmos: Sevenfold did the Chaldean tyrant kindle:*
 *Troparion:*
 Rejoice, ye Martyrs and Prophets with the Apostles, an honorable assembly of Hieromartyrs, Righteous and Venerable, and divine Teachers, crying aloud with the company of Myrrh-bearing Women: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages! *(Twice)*
 
@@ -182,9 +182,9 @@ Having appeared as multi-radiant stars, O holy ones, ye illumine the heaven of t
 Having reposed, all God-wise women hymn in the Spirit with gladness the All-Pure Virgin, true Mother of God, who hath delivered us from the curse of our foremother Eve; reverently standing before her, sing praise unto her fruit unto the ages!
 
 *We praise, we bless, and we worship the Lord.*
-*Heirmos: The pious youths:*
+*Irmos: The pious youths:*
 *Then we chant: More honorable than the Cherubim:*
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Heaven was amazed at this, and the ends of the earth were struck with awe, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore do the ranks of angels and men magnify thee as Mother of God!*
 
 *Troparion:*
@@ -196,21 +196,21 @@ Having descended unto Thy servants as the Most High, having become man by nature
 *Both now... Theotokion:*
 Thou hast been revealed, O Virgin Mother of God, having borne in the flesh beyond nature the good Word Whom the Father uttered from His heart before all ages, as He is good; Whom we now understand to be higher than bodily forms, even though He clothed Himself in a body!
 
-*Second Canon, Ode 9. Heirmos: Be struck with awe:*
+*Second Canon, Ode 9. Irmos: Be struck with awe:*
 *Troparion:*
 Beholding the Son of God by nature, Who was conceived in thy womb, O Mother of God, and became man for our sake, suffering upon the Cross according to human nature, yet remaining impassible as God, we magnify Thee!
 
 *Troparion:*
 Grievous darkness was destroyed from Hades; for Thou, O Christ, Sun of Righteousness, didst shine forth, enlightening all the ends of the earth with the rays of Thy Godhead: heavenly Man, earthly God, Whom we magnify in two natures!
 
-*Third Canon, Ode 9. Heirmos: Truly Mother of God:*
+*Third Canon, Ode 9. Irmos: Truly Mother of God:*
 *Troparion:*
 Full of joy and gladness is thy memory, pouring forth healings for those who come, who piously proclaim thee as Mother of God!
 
 *Troparion:*
 With hymns do we extol thee, O full of grace, and unceasingly do we cry aloud unto thee the 'Rejoice': for thou hast poured forth joy unto all!
 
-*Fourth Canon (All Saints), Ode 9. Heirmos: Heaven was amazed at this:*
+*Fourth Canon (All Saints), Ode 9. Irmos: Heaven was amazed at this:*
 
 === LEAF p436 ===
 

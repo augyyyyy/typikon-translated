@@ -55,9 +55,9 @@ O Lord, stir up Thy might, and come to save us. (Ps. 79:3 LXX [Ps. 80:2])
 
 *Then: Having beheld the Resurrection of Christ... Psalm 50. And the rest as usual.*
 
-*The Canons: The Resurrection Canon, with the heirmos, to 4; of the Ascension, to 4; and of the Holy Fathers, to 6.*
+*The Canons: The Resurrection Canon, with the irmos, to 4; of the Ascension, to 4; and of the Holy Fathers, to 6.*
 
-*Resurrection Canon, Tone 6. Ode 1. Heirmos:*  
+*Resurrection Canon, Tone 6. Ode 1. Irmos:*  
 When Israel traversed the deep on foot as upon dry land, seeing Pharaoh the pursuer drowned, he cried aloud: Let us sing unto God a song of victory![^1895]
 
 *Troparion:*  
@@ -69,7 +69,7 @@ Death, having been commanded, approached Thee, the Master of life, in fear as a 
 *Theotokion:*  
 Having received Thy Creator, as He Himself willed, incarnate beyond understanding from thy seedless womb, O pure Lady, thou hast truly been shown forth as Sovereign Lady of creatures.[^1898]
 
-*Canon of the Ascension, Tone 5. Ode 1. Heirmos: Unto God the Savior:*  
+*Canon of the Ascension, Tone 5. Ode 1. Irmos: Unto God the Savior:*  
 Let all of us people sing a song of victory unto Christ, Who ascended in glory upon the shoulders of the Cherubim, and seated us at the right hand of the Father: for He hath been glorified![^1899]
 
 *Troparion:*  
@@ -86,7 +86,7 @@ O all-pure Mother of God, unceasingly pray unto God, Who was incarnate from thee
 *Τὸν πρῶτον ὑμνῶ σύλλογον τῶν ποιμένων: that is:*  
 *I sing the first assembly of the shepherds.*
 
-*Tone 6. Ode 1. Heirmos: When Israel traversed the deep on foot:*
+*Tone 6. Ode 1. Irmos: When Israel traversed the deep on foot:*
 
 *Troparion:*  
 Praising the all-holy Council of the holy Fathers, crying aloud unto its all-holy prophecy within me, I pray Thee, O Christ, that I may be preserved. *Twice.*[^1903]
@@ -102,7 +102,7 @@ All-adorned with divine glory, the Honorable Queen stands before her Son and God
 
 *Katavasia: Covered by the divine darkness:*[^1907]
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.[^1908]
 
 *Troparion:*  
@@ -114,7 +114,7 @@ Death, having been destroyed by death, lies wretched and breathless; for not end
 *Theotokion:*  
 The miracle of thy divine Childbearing, O pure Lady, surpasses every order of nature; for thou didst conceive God in thy womb beyond nature, and having given birth, thou remainest ever-Virgin.[^1911]
 
-*Another Heirmos: By the power of Thy Cross, O Christ:*
+*Another Irmos: By the power of Thy Cross, O Christ:*
 
 *Troparion:*  
 Thou hast ascended unto the Father, O Life-Giver Christ, and hast exalted our race, O Lover of mankind, by Thine ineffable dispensation.[^1912]
@@ -129,7 +129,7 @@ The choirs of Angels were amazed, O Christ, seeing Thee ascended with the body, 
 *Theotokion:*  
 Unceasingly pray, O pure Lady, unto Him Who came forth from thy womb, that we who sing of thee as Mother of God may be delivered from the deception of the devil.[^1915]
 
-*Another Heirmos: There is none holy as Thou, O Lord:*
+*Another Irmos: There is none holy as Thou, O Lord:*
 
 *Troparion:*  
 Mad Arius, impiously attributing flux, passion, and division unto the divine Generation, is cut off by the cutting sword of the Fathers. *Twice.*[^1916]
@@ -156,7 +156,7 @@ The radiant city of Nicaea today summoned to itself from all the earth three hun
 *Both now and for ever and unto ages of ages. Amen. Of the Ascension, the same Podoben (Подо́бенъ то́йже):*  
 Having ascended into the heavens in glory, and having sat down at the right hand of the Father, Thou wast in no wise separated, O Christ Lover of mankind; and having promised to send the Holy Spirit unto Thy most wise Disciples, and having illumined our minds, grant enlightenment, that we may unceasingly praise Thee, O Master.[^1924]
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 Christ is my power, God and Lord: the honorable Church piously sings, crying aloud: from a pure mind keeping festival in the Lord.[^1925]
 
 *Troparion:*  
@@ -169,7 +169,7 @@ No longer does the serpent falsely propose deification unto me: for Christ, the 
 *Theotokion:*  
 Truly unutterable and incomprehensible are the mysteries of thy divinely-befitting Childbearing, O Ever-Virgin Mother of God, for those on earth and in heaven.[^1928]
 
-*Another Heirmos: I heard the report of the power of the Cross:*
+*Another Irmos: I heard the report of the power of the Cross:*
 
 *Troparion:*  
 Thou didst ascend in glory, O King of Angels, having sent the Comforter unto us from the Father; therefore we cry: Glory to Thy Ascension, O Christ![^1929]
@@ -183,7 +183,7 @@ The angelic Powers cried unto the higher ranks: Lift up the gates for Christ our
 *Theotokion:*  
 The Virgin gave birth and knew not motherly travail; for she is indeed Mother, yet remained Virgin; singing unto whom, we cry: Rejoice, O Theotokos![^1932]
 
-*Another Heirmos: Christ is my power:*
+*Another Irmos: Christ is my power:*
 
 *Troparion:*  
 Arius, who adulterated the Orthodox faith with senseless mind, was driven out from the Church by the judgments of the Fathers as a rotten and ill-named member. *Twice.*[^1933]
@@ -199,7 +199,7 @@ The tasting of the garden showed me dead, but the Tree of Life which appeared fr
 
 *Katavasia: O King of kings:*[^1937]
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 With Thy divine light, O Good One, illumine, I pray, the souls of those who dawn early with longing unto Thee, that they may know Thee, O Word of God, the true God, calling them from the darkness of sin.[^1938]
 
 *Troparion:*  
@@ -212,7 +212,7 @@ No longer do I fear the return into the earth, O Master Christ: for from the ear
 Save those who from the soul confess thee as Theotokos, O good Sovereign Lady of the world: for we have thee as invincible advocate, the true Mother of God.[^1941]
 
 === LEAF p506 ===
-*Another Heirmos: Dawning early we cry aloud unto Thee, O Lord:*
+*Another Irmos: Dawning early we cry aloud unto Thee, O Lord:*
 
 *Troparion:*  
 Having filled all things with joy, O Merciful One, Thou camest with the flesh unto the heavenly Hosts.[^1942]
@@ -226,7 +226,7 @@ The Apostles, seeing the Savior lifted up, cried with trembling unto our King: G
 *Theotokion:*  
 We sing of thee as Virgin after childbearing, O Theotokos; for thou didst bear God the Word in the flesh for the world.[^1945]
 
-*Another Heirmos: With Thy divine light:*
+*Another Irmos: With Thy divine light:*
 
 *Troparion:*  
 Beautiful indeed are the feet of those who now proclaim Thee as Peace Which surpasses all understanding of all Angels and men, O Christ, and Who unitest the world by a multitude of peace. *Twice.*[^1946]
@@ -242,7 +242,7 @@ Knowing thee, O all-pure Lady, as a radiant lampstand illumining Christ, the Sun
 
 *Katavasia: The purifying cleansing:*[^1950]
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Most Merciful One![^1951]
 
 *Troparion:*  
@@ -254,7 +254,7 @@ Adam was brought down, tripped by deceit, unto the pit of hades; but being God b
 *Theotokion:*  
 O all-pure Sovereign Lady, who didst give birth unto the Lord the Helmsman of men, drive away the unstable and cruel tumult of my passions, and grant stillness unto my heart.[^1954]
 
-*Another Heirmos: The deep encompassed me:*
+*Another Irmos: The deep encompassed me:*
 
 *Troparion:*  
 The Apostles leaped for joy, beholding the Creator taken up into the height today; and with hope of the Spirit, and with fear they cried: Glory to Thine Ascent![^1955]
@@ -269,7 +269,7 @@ When certain Powers saw Thee, our Savior, taken up into the height with the body
 *Theotokion:*  
 As the unburnt Bush, and the Mountain, and the ensouled Ladder, and the heavenly Gate, we worthily glorify thee, O glorious Mary, the boast of the Orthodox.[^1958]
 
-*Another Heirmos: Beholding the sea of life:*
+*Another Irmos: Beholding the sea of life:*
 
 *Troparion:*  
 The sower of tares, who was named after madness, could not hide from ineffable Providence; for having rivaled Judas, like him that all-evil one burst asunder. *Twice.*[^1959]
@@ -307,7 +307,7 @@ On this same day, on the Seventh Sunday after Pascha, we celebrate the first Cou
 *Through the prayers of the three hundred and eighteen God-bearing Fathers, O Christ our God, have mercy on us. Amen.*[^1970]
 
 === LEAF p509 ===
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The Angel made the furnace dew-yielding for the venerable youths, but the burning command of God consumed the Chaldeans, persuading the tyrant to cry: Blessed art Thou, O God of our fathers![^1971]
 
 *Troparion:*  
@@ -319,7 +319,7 @@ The lowest regions were clothed in light by Thy descent, O Christ, and the Foref
 *Trinity:*  
 Singing of the Three-hypostatic Nature, Which reigns and rules over all, the abyss of goodness and boundless Light, let us faithful cry aloud: Blessed art Thou, O God of our fathers![^1974]
 
-*Another Heirmos: In the fiery furnace:*
+*Another Irmos: In the fiery furnace:*
 
 *Troparion:*  
 O Thou Who didst ascend upon the clouds of light and didst save the world, blessed is the God of our fathers![^1975]
@@ -333,7 +333,7 @@ O Thou Who didst ascend in the flesh unto the incorporeal Father, blessed is the
 *Theotokion:*  
 Having taken our nature which was slain by sin, Thou didst bring it, O Savior, unto Thine own Father.[^1978]
 
-*Another Heirmos: Dew-yielding:*
+*Another Irmos: Dew-yielding:*
 
 *Troparion:*  
 Ye conquer him who is named after madness, Arius who raged grievously, and spoke unrighteous things against the height: for it was appointed to cry unto the Son of God: Blessed art Thou, O God of our fathers![^1979]
@@ -350,7 +350,7 @@ The furnace did not burn the three youths, prefiguring thy Childbearing: for the
 *Katavasia: The concordant music of instruments sounded forth:*[^1983]
 
 === LEAF p510 ===
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 From the flame Thou didst pour forth dew for the venerable ones, and with water didst burn the sacrifice of the righteous one; for Thou dost accomplish all things, O Christ, by the mere act of willing: Thee do we exalt supremely unto all ages![^1984]
 
 *Troparion:*  
@@ -362,7 +362,7 @@ Thou didst not leave the heavenly spheres, and having descended unto hades, Thou
 *Theotokion:*  
 From the light-bestowing Word Thou didst conceive, and ineffably gavest birth unto the Transcendent One: for the divine Spirit dwelt in thee, O Virgin; therefore we sing unto thee unto all ages.[^1987]
 
-*Another Heirmos: From the Father before the ages:*
+*Another Irmos: From the Father before the ages:*
 
 *Troparion:*  
 O priests, sing, and ye people, exalt supremely unto all ages Christ the Life-Giver, Who ascended into the heavens in glory in two essences, and sits with the Father.[^1988]
@@ -376,7 +376,7 @@ O priests, sing, and ye people, exalt supremely unto all ages Him Who by His des
 *Theotokion:*  
 Thou hast been shown higher than the Cherubim, O pure Theotokos, having carried in thy womb Him Who is borne by them: Whom together with the incorporeal hosts, we mortals glorify unto all ages.[^1991]
 
-*Another Heirmos: From the flame for the venerable ones:*
+*Another Irmos: From the flame for the venerable ones:*
 
 *Troparion:*  
 Illumined by the rays of Thy Godhead, Thy good Shepherds confessed Thee to be the Maker of all and Lord by essence: Whom we exalt supremely unto all ages. *Twice.*[^1992]

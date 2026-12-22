@@ -12,7 +12,7 @@
 === LEAF p142 ===
 *Theotokion:* O Thou Who didst call Thy Mother blessed, Thou camest to Thy Passion by Thine Own will, ascending upon the Cross and shining forth upon the Cross, desiring to seek out Adam, saying unto the Angels: "Rejoice together with Me, for the lost drachma is found!" O Thou Who hast ordered all things in wisdom, Lord, glory to Thee!
 
-*Canon to the Holy and Life-Originating Trinity, Tone 6. Ode 1. Heirmos:* As Israel walked on dry land...
+*Canon to the Holy and Life-Originating Trinity, Tone 6. Ode 1. Irmos:* As Israel walked on dry land...
 
 *Troparion:* Let us hymn the thrice-hypostatic Godhead of the unified Deity, the unchangeable Image: O good God, Lover of mankind,[^153] grant unto us cleansing of our transgressions!
 
@@ -22,7 +22,7 @@
 
 *Theotokion:* From thy womb came forth the Noetic Sun, O Mother of God, and shone upon us the thrice-radiant ray of the Godhead; singing of Whom, we piously call thee blessed.
 
-*Ode 3. Heirmos:* There is none holy like Thee, O Lord my God...
+*Ode 3. Irmos:* There is none holy like Thee, O Lord my God...
 
 *Troparion:* O Thrice-radiant One, having adorned the heavenly ranks, Thou hast ordained that they sing to Thee with thrice-holy voices: together with them receive us also, as we sing of Thy goodness!
 
@@ -37,7 +37,7 @@
 
 *Glory... Both now... Theotokion:* O pure Virgin, look down from heaven and behold the grievous wounds of our passions, and have compassion, O most pure one, and heal [our] hidden infirmity, distilling thy mercy upon thy servants: if thou art with us, none shall be against us!
 
-*Ode 4. Heirmos:* Christ is my power...
+*Ode 4. Irmos:* Christ is my power...
 
 *Troparion:* Elevating our thoughts, O Thrice-radiant Unity, quickly lift up the soul and heart of Thy singers, and make them worthy of Thine illumination and brightness!
 
@@ -50,7 +50,7 @@
 === LEAF p144 ===
 ...in thy womb, O Mother of God, Ever-Virgin!
 
-*Ode 5. Heirmos:* By Thy divine light, O Good One...
+*Ode 5. Irmos:* By Thy divine light, O Good One...
 
 *Troparion:* Having recognized the Principle of Godhead to be by nature providential and saving for all, O Master, Thrice-radiant yet One: unto Thee do we rise early, asking forgiveness of transgressions!
 
@@ -60,7 +60,7 @@
 
 *Theotokion:* O unchangeable Word of God, Who upholdest and preservest all things by Thine almighty hand: preserve and protect us who magnify Thee, by the prayers of the Mother of God who bore Thee!
 
-*Ode 6. Heirmos:* Beholding the sea of life...
+*Ode 6. Irmos:* Beholding the sea of life...
 
 *Troparion:* Grant wisdom and understanding unto Thy singers, O Thrice-radiant Principle of Godhead, and vouchsafe that the rays of the beauty and light-giving brightness of Thy goodness may illumine us all!
 
@@ -77,7 +77,7 @@
 
 *Glory... Both now... Theotokion:* O Virgin, look upon us, O all-hymned Mother of God; enlighten with light our darkened hearts, preserve thy flock, O most pure one; for as much as thou wilt, thou art able, as being the Mother of thy Creator, for those who call upon thee and love thee: if thou art with us, none shall be against us!
 
-*Ode 7. Heirmos:* The angel made the furnace produce dew...
+*Ode 7. Irmos:* The angel made the furnace produce dew...
 
 *Troparion:* Grant me manly understanding, O Unity of thrice-radiant form, to keep and preserve Thy divine commandments, ever to sing unto Thee faithfully: Blessed is the God of our fathers!
 
@@ -87,7 +87,7 @@
 
 *Theotokion:* The co-eternal God, having assumed our composite nature immaculately within thy womb, O pure one, appeared in love for mankind, and taught all to sing: Blessed is the God of our fathers!
 
-*Ode 8. Heirmos:* From the flame Thou didst pour forth dew for the venerable...
+*Ode 8. Irmos:* From the flame Thou didst pour forth dew for the venerable...
 
 *Troparion:* Cleansing of transgressions quickly grant unto me, and from manifold passions...
 
@@ -100,7 +100,7 @@
 
 *Theotokion:* Thou hast borne the Physician of mankind, O immaculate one, the almighty Word, Christ and Lord, Who heals the primal curse of our forefather: Whom we supremely exalt unto the ages!
 
-*Ode 9. Heirmos:* It is not possible for man to see God...
+*Ode 9. Irmos:* It is not possible for man to see God...
 
 *Troparion:* Unable to behold the beauty of Thy glory, O Master, the cherubic ranks, covering themselves with wings, unceasingly cry out a threefold hymn to the Thrice-hypostatic [Godhead], and glorify the single dominion of Thy Godhead's Principle!
 
@@ -165,7 +165,7 @@
 
 *Let every breath. The Resurrection Gospel. Then: "Having beheld the Resurrection of Christ." Psalm 50: "Have mercy on me, O God." And the refrains, and the rest.*
 
-*Resurrection Canon, Tone 6. Ode 1. Heirmos:* As Israel walked on dry land through the deep with their feet, beholding the pursuer Pharaoh drowned, they cried: Let us sing a song of victory unto God, for He is glorified!
+*Resurrection Canon, Tone 6. Ode 1. Irmos:* As Israel walked on dry land through the deep with their feet, beholding the pursuer Pharaoh drowned, they cried: Let us sing a song of victory unto God, for He is glorified!
 
 *Troparion:* Stretching out Thy palms upon the Cross, Thou didst fulfill the Father's good pleasure, O Lord Jesus, [Creator] of all things: therefore let us all sing a song of victory unto Thee!
 
@@ -173,7 +173,7 @@
 
 *Theotokion:* Having received Thine Own Creator, as He Himself willed, incarnate beyond understanding from thy seedless womb, thou hast truly appeared as Sovereign Lady of creation!
 
-*Another Canon, of the Cross. Heirmos:* By the wave of the sea...
+*Another Canon, of the Cross. Irmos:* By the wave of the sea...
 
 *Troparion:* Thee, Who by the wood of the Cross didst abolish the ancient curse,[^159] pouring forth salvation unto men and healing of passions, having for our sake assumed human nature: Thee, our Savior, do we glorify!
 
@@ -182,7 +182,7 @@
 *Theotokion:* Inexhaustible treasure of virginity for mankind, having borne the Creator, Christ: Whom earthly beings having found, rejoicing, unceasingly glorify thee!
 
 === LEAF p150 ===
-*Canon to the Theotokos. Ode 1. Heirmos: The same.*
+*Canon to the Theotokos. Ode 1. Irmos: The same.*
 
 *Troparion:* Eve made me partaker of the ancient disobedience and by tasting brought in the curse; which thou, O most pure one, hast destroyed, having borne the Beginning of blessing, the Savior!
 
@@ -190,7 +190,7 @@
 
 *Troparion:* The Expectation of the nations brought forth from thee, even as [the prophets] mystically foresaw with noetic eyes: God Who has delivered us through thy mediation!
 
-*Resurrection Canon. Ode 3. Heirmos:* There is none holy like Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established them upon the rock of Thy confession!
+*Resurrection Canon. Ode 3. Irmos:* There is none holy like Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established them upon the rock of Thy confession!
 
 *Troparion:* Beholding God crucified in the flesh, all creation dissolved in fear; yet by the hand of Him Who holds all things, Who was crucified for our sake, it was firmly sustained!
 
@@ -198,7 +198,7 @@
 
 *Theotokion:* The miracle of thy divine childbirth, O pure one, surpasses every order of nature: for beyond nature thou didst conceive God in thy womb, and having given birth, thou remainest ever a Virgin!
 
-*Another Canon, of the Cross. Ode 3. Heirmos: Thee, Who suspended [the earth] upon the waters...*
+*Another Canon, of the Cross. Ode 3. Irmos: Thee, Who suspended [the earth] upon the waters...*
 
 *Troparion:* Thou didst ascend upon the height of the Cross, and didst despoil all the power of the strong one; the Cross gave the gift to understand Thy mystery: and there is none holy besides Thee, O Lord![^160]
 

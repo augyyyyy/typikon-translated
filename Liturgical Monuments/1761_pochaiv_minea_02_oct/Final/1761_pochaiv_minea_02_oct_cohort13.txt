@@ -6,7 +6,7 @@ Now is the time of rejoicing, now hath the day of salvation appeared: let us rej
 *Theotokion:*
 For the sake of the tender compassion of His mercy, the Son of God was born unwedded of the Virgin: bearing what was alien as His own, and by this form He is seen voluntarily circumscribed,[^434] Who according to His essence is uncircumscribed.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the abyss of evils, I pray Thee; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation!
 
 *Troparia:*
@@ -23,7 +23,7 @@ The Son Who shone forth unutterably from the Father was born of a woman, twofold
 *Ikos:*
 The all-bountiful God, willing ever to raise us up unto the most perfect remembrance of His becoming man, delivered this means unto men: to depict His form in the colors of honorable icons; that seeing these before our eyes, we may believe what we have heard by the word, clearly understanding the deed and the name, the portrayal and the sufferings of the holy men, and Christ the Crown-giver bestowing crowns upon the holy sufferers and martyrs; for the sake of which the Church, holding fast the true faith yet more clearly, reverently kisses the icon of Christ’s becoming man.[^438]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 At God’s condescension, the fire was ashamed in Babylon of old; therefore the children in the furnace, dancing with joyful foot as in a meadow of flowers, sang aloud:
 
 === LEAF p122 === (Fol. 60)
@@ -39,7 +39,7 @@ The Light hath shone forth, darkness is far removed, the impious are driven away
 *Theotokion:*
 O all-immaculate Lady, only hope of salvation for all, who in fearful manner didst give birth unto Christ the King of kings: bearing Him as an infant in thine arms, thou art co-worshipped together in depiction,[^442] even as the fathers say.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Sevenfold did the Chaldean tyrant frantically kindle the furnace for the godly; but seeing them saved by a higher power, he cried aloud unto the Creator and Deliverer: Ye children, bless; ye priests, sing praises; ye people, supreme exalt Him unto all ages![^443]
 
 *Troparia:*
@@ -55,7 +55,7 @@ The Creator is fashioned as an infant of His own will for mercy’s sake, from t
 === LEAF p123 ===
 ...being God by nature.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 At this the heaven was appalled, and the ends of the earth were amazed, that God hath appeared in the flesh unto men, and that thy womb became more spacious than the heavens; therefore the hierarchies of angels and men magnify thee, the Birthgiver of God![^447]
 
 *Troparia:*
@@ -147,7 +147,7 @@ At the achievements of the holy martyrs the heavenly hosts were exceedingly amaz
 Guide of Orthodoxy, teacher of piety and purity, light of the inhabited earth, divinely-inspired adornment of hierarchs, O Cosmas most wise: by thy teachings thou hast enlightened all, O spiritual lyre; pray unto Christ God that our souls may be saved!
 
 *Both now, Theotokion, or Stavrotheotokion. At Matins, Canon of the Octoechos, 1; and of the Saints, 2. Canon of the Martyrs: whereof the acrostic is: "I sing the glory of Thy martyrs, O Savior." A work of Joseph. Tone 8.[^462]*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 He that drove the charioteer Pharaoh plunged him into the deep of old, when the wonder-working rod of Moses struck the sea crosswise and divided it; but he saved Israel the fugitive, that went on foot, as he sang a song unto God.
 
 *Troparia:*
@@ -166,7 +166,7 @@ The Word, co-unoriginate with the Father and the Holy Spirit, willed to dwell wi
 ...and without wedlock became flesh; and having suffered voluntarily, He ordered the divine armies of martyrs to suffer through faith.
 
 *Another Canon of the Venerable One: whereof the acrostic is: "Wisely let us praise Cosmas the hymnographer." Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Traversing the Red Sea’s abyss with dry feet of old, Israel on foot vanquished the power of Amalek in the wilderness by Moses’ hands stretched out crosswise.
 
 *Troparia:*
@@ -179,7 +179,7 @@ As a most wise lover of wisdom, wisely didst thou purify thy soul, O Cosmas of w
 *Theotokion:*
 Let us sing of Mary the immaculate and pure Maiden, reverently and with one accord glorifying her as the Mother of God: Rejoice, O pure Bride of God, blessed Virgin Mother!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Lord, supreme Creator of the heavenly vault and Builder of the Church: do Thou establish me in Thy love, O summit of desires, firm support of the faithful, O only Lover of mankind!
 
 *Troparia:*
@@ -198,7 +198,7 @@ As good, as fair, and as chosen, O pure one...
 === LEAF p129 ===
 ...the Word Who brought all things into being chose thee, and the Superessential One willed to dwell within thy spotless and God-welcoming womb.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, my refuge and confirmation!
 
 *Troparia:*
@@ -229,7 +229,7 @@ Having unburnt conceived Wisdom and the Word in thy womb, O Mother of God, thou 
 *Stavrotheotokion:*
 Beholding upon the Cross the Lamb, Shepherd, and Deliverer, the Ewe-lamb exclaimed weeping, and bitterly wailing cried aloud: The world indeed rejoices, receiving deliverance through Thee; but mine inward parts are consumed with fire, beholding Thy Crucifixion which Thou endurest for the tender compassion of Thy mercy, O longsuffering Lord! O Abyss of mercy and inexhaustible Wellspring, have compassion, and grant remission of offenses unto those who sing with faith of Thy divine passions![^467]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who leaving not the bosom of the Father, didst visit our poverty; therefore with the Prophet Habakkuk I cry aloud unto Thee: Glory to Thy power, O Lover of mankind![^468]
 
 *Troparia:*

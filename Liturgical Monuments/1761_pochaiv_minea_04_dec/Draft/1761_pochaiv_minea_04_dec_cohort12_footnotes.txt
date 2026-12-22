@@ -1,7 +1,7 @@
 [^95]: Fol. 55r.
 [^96]: The printed Slavonic text has the typographical erratum 'чистѣ́йшла' for 'чистѣ́йшая'.
 [^97]: Fol. 55v.
-[^98]: The printed Slavonic text contains a dittography in the rubric/heirmos: 'ѿ ненеискꙋсому́жныѧ' for 'ѿ неискꙋсому́жныѧ'.
+[^98]: The printed Slavonic text contains a dittography in the rubric/irmos: 'ѿ ненеискꙋсому́жныѧ' for 'ѿ неискꙋсому́жныѧ'.
 [^99]: Fol. 56r.
 [^100]: Fol. 56v.
 [^101]: Fol. 57r.

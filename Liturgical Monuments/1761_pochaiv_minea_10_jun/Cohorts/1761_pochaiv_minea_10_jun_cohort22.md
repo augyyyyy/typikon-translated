@@ -204,9 +204,9 @@ As the all-immaculate bride of the Creator, as the unwedded Mother of the Redeem
 The true heralds of piety and most radiant stars of the Church, let us honor with laudable songs: Peter the rock of the faith, and Paul the true teacher and initiate of Christ's mysteries; for having sown the true word in the hearts of the faithful, they bestow fruitfulness upon all, and they pray unto Christ God that our souls may be saved.
 
 *Two Canons, the composition of John of Damascus.*[^911]
-*The First, of the Holy Apostle Peter, Tone 4, with the Heirmos on 8: the Heirmos twice, Troparia on 6.*
+*The First, of the Holy Apostle Peter, Tone 4, with the Irmos on 8: the Irmos twice, Troparia on 6.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 There is none like unto Thee, O all-glorious Lord, for with a strong hand Thou hast delivered the people whom Thou hast acquired, O Lover of mankind.
 
 *Troparia:*
@@ -220,7 +220,7 @@ Neither flesh nor blood, but the Father inspired thee, O Apostle, to declare Chr
 Let us hymn the holy mountain, the most exalted chariot, the Mother of God, and true Virgin after childbirth.
 
 *Another Canon, of the Holy Apostle Paul, Troparia on 6. Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 That which was cut severed the unseverable, and the sun beheld the earth which it had not seen; the water drowned the fierce enemy, and Israel traversed the impassable; and a song was sung: Let us sing unto the Lord, for He is gloriously glorified!
 
 *Troparia:*
@@ -238,7 +238,7 @@ O pure Mother of God the Almighty, having sprung from a royal tribe, O Sovereign
 
 *Katavasia:* I shall open my mouth...[^912]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 We boast not in wisdom, nor in power, nor in wealth, but in Thee, the Father's hypostatic Wisdom, O Christ; for there is none holy save Thee, O Lover of mankind.
 
 *Troparia:*
@@ -251,7 +251,7 @@ As greater than angels, Peter was in the flesh; for Christ God said that in His 
 *Theotokion:*
 O unwedded one, who didst bear God in the flesh: establish me who am bowed down by passionate assaults; for there is none pure, save thee, as a helper.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Thou art the confirmation of those who flee unto Thee, O Lord; Thou art the light of those in darkness, and my spirit hymns Thee.
 
 *Troparia:*

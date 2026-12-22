@@ -34,7 +34,7 @@
 
 [^16]: Saint Barbara the Great-Martyr of Heliopolis (beheaded c. 306 under Emperor Maximian) and Saint John of Damascus (John Damascene, c. 676–749), Monk of the Lavra of Saint Sabbas the Sanctified, Father and Doctor of the Church, celebrated together on December 4.
 
-[^17]: The Matins canon pairs the Canon of Saint Barbara (composed by Saint John of Damascus, Tone 2, Heirmos: *In the deep of old*) with the Canon of Saint John Damascene (composed by Saint Theophanes the Branded, same Tone and Heirmos).
+[^17]: The Matins canon pairs the Canon of Saint Barbara (composed by Saint John of Damascus, Tone 2, Irmos: *In the deep of old*) with the Canon of Saint John Damascene (composed by Saint Theophanes the Branded, same Tone and Irmos).
 
 [^18]: The Church Slavonic reads *ѡ҆фїе́на*, transliterating/adapting the Greek participle *ὀφθεῖσα* (*having appeared* / *seen*).
 
@@ -196,7 +196,7 @@
 
 [^97]: Fol. 55v.
 
-[^98]: The printed Slavonic text contains a dittography in the rubric/heirmos: 'ѿ ненеискꙋсому́жныѧ' for 'ѿ неискꙋсому́жныѧ'.
+[^98]: The printed Slavonic text contains a dittography in the rubric/irmos: 'ѿ ненеискꙋсому́жныѧ' for 'ѿ неискꙋсому́жныѧ'.
 
 [^99]: Fol. 56r.
 
@@ -468,17 +468,17 @@
 
 [^233]: Common Troparion of a Holy Woman Martyr.
 
-[^234]: The Forefeast Compline Canon for December 22, composed by St. Joseph the Hymnographer, is uniquely modeled upon the heirmoi and themes of the Great Thursday Canon ("I sing the long song of Great Thursday") by St. Cosmas of Maiuma, drawing theological typologies between Christ's Nativity and His Mystical Supper and Passion.
+[^234]: The Forefeast Compline Canon for December 22, composed by St. Joseph the Hymnographer, is uniquely modeled upon the irmoi and themes of the Great Thursday Canon ("I sing the long song of Great Thursday") by St. Cosmas of Maiuma, drawing theological typologies between Christ's Nativity and His Mystical Supper and Passion.
 
-[^235]: Heirmos of Ode 1 of the Canon of Great and Holy Thursday (Exod. 14:21–28).
+[^235]: Irmos of Ode 1 of the Canon of Great and Holy Thursday (Exod. 14:21–28).
 
-[^236]: Habakkuk 3:2–3; Heirmos of Ode 4 of the Canon of Great and Holy Thursday.
+[^236]: Habakkuk 3:2–3; Irmos of Ode 4 of the Canon of Great and Holy Thursday.
 
 [^237]: Psalm 71:6 (LXX) [Ps. 72:6 Masoretic]: "He shall come down like rain upon the fleece; as raindrops that drop upon the earth."
 
 [^238]: 2 Samuel 23:14–17 [2 Kings 23:14–17 LXX]; 1 Chronicles 11:16–19: David longingly exclaimed, "Oh that one would give me drink of the water of the well of Bethlehem, which is by the gate!" But when his three mighty men broke through the host of the Philistines and drew water out of the well of Bethlehem, David would not drink thereof, but poured it out unto the Lord.
 
-[^239]: Jonah 2:3–7; Heirmos of Ode 6 of the Canon of Great and Holy Thursday.
+[^239]: Jonah 2:3–7; Irmos of Ode 6 of the Canon of Great and Holy Thursday.
 
 [^240]: Matthew 12:30; Luke 11:23: "He that is not with Me is against Me: and he that gathers not with Me scatters."
 
@@ -886,7 +886,7 @@
 
 [^442]: Ps. 144:13 [LXX] / Ps. 145:13 [Masoretic].
 
-[^443]: Ps. 76:14 [LXX] / Ps. 77:13 [Masoretic] (Great Prokimenon, Tone 7).
+[^443]: Ps. 76:14 [LXX] / Ps. 77:13 [Masoretic] (Great Prokeimenon, Tone 7).
 
 [^444]: Gen. 1:1–8a [LXX].
 
@@ -964,7 +964,7 @@
 
 [^481]: Matthew 2:7, 11, 12, 16.
 
-[^482]: Folio 325 exhibits paper deterioration and a tear at the lower margin. Missing words of the Heirmos and troparion are restored in brackets in accordance with the standard Ruthenian Menaion text.
+[^482]: Folio 325 exhibits paper deterioration and a tear at the lower margin. Missing words of the Irmos and troparion are restored in brackets in accordance with the standard Ruthenian Menaion text.
 
 [^483]: Luke 1:78–79.
 
@@ -1092,7 +1092,7 @@
 
 [^545]: Habakkuk 3:2: "O Lord, I have heard Thy report, and was afraid: O Lord, I considered Thy works, and was amazed."
 
-[^546]: Heirmos of Ode 5, Tone 4.
+[^546]: Irmos of Ode 5, Tone 4.
 
 [^547]: Cf. Psalm 71:6 LXX (72:6 Masoretic): "He shall come down like rain upon a fleece."
 
@@ -1112,7 +1112,7 @@
 
 [^555]: Daniel 3:57.
 
-[^556]: Heirmos of Ode 9, Tone 4.
+[^556]: Irmos of Ode 9, Tone 4.
 
 [^557]: Exapostilarion of the Holy Ancestors of God, Tone 2.
 
@@ -1160,9 +1160,9 @@
 
 [^579]: Sessional hymn after the 2nd Kathisma at Matins, Tone 4.
 
-[^580]: Opening Heirmos of the first Canon of the Nativity of Christ by St. Cosmas of Maiuma, Tone 1.
+[^580]: Opening Irmos of the first Canon of the Nativity of Christ by St. Cosmas of Maiuma, Tone 1.
 
-[^581]: Heirmos of Ode 1 of the Canon of the Protomartyr Stephen, composed by St. John of Damascus, Tone 5 (Exodus 15:1–3).
+[^581]: Irmos of Ode 1 of the Canon of the Protomartyr Stephen, composed by St. John of Damascus, Tone 5 (Exodus 15:1–3).
 
 [^582]: First troparion of the Canon of St. Stephen.
 
@@ -1170,7 +1170,7 @@
 
 [^584]: Colossians 3:9; Ephesians 4:22 ("putting off the old man").
 
-[^585]: Heirmos of Ode 1 of the Canon of St. Theodore the Branded, composed by his brother St. Theophanes the Hymnographer, Tone 4 (Exodus 14, 17:11). The acrostic reads: "I weave close praises for thee, my brother. Theophanes."
+[^585]: Irmos of Ode 1 of the Canon of St. Theodore the Branded, composed by his brother St. Theophanes the Hymnographer, Tone 4 (Exodus 14, 17:11). The acrostic reads: "I weave close praises for thee, my brother. Theophanes."
 
 [^586]: Genesis 3:24. The inscription branded upon Theodore's face causes the cherub with the flaming sword guarding paradise to yield.
 
@@ -1180,59 +1180,59 @@
 
 [^589]: The "beast-like heresy" refers to the Iconoclast persecution, particularly under Emperor Theophilos.
 
-[^590]: Heirmos of Ode 3 of the First Canon of the Nativity (Tone 1), composed by St. Cosmas of Maiuma.
+[^590]: Irmos of Ode 3 of the First Canon of the Nativity (Tone 1), composed by St. Cosmas of Maiuma.
 
-[^591]: Heirmos of Ode 3 of the Canon to the Holy Protomartyr Stephen (Tone 5), composed by St. John of Damascus.
+[^591]: Irmos of Ode 3 of the Canon to the Holy Protomartyr Stephen (Tone 5), composed by St. John of Damascus.
 
-[^592]: Heirmos of Ode 3 of the Canon to the Venerable Theodore the Branded (Tone 4), composed by his brother St. Theophanes the Branded.
+[^592]: Irmos of Ode 3 of the Canon to the Venerable Theodore the Branded (Tone 4), composed by his brother St. Theophanes the Branded.
 
 [^593]: The printed Slavonic text reads "видлеемѣ" (Bethlehem), reflecting the standard Pochaiv vocalization.
 
 [^594]: The celebrated Nativity Kontakion composed by St. Romanos the Melodist.
 
-[^595]: Heirmos of Ode 4 of the First Canon of the Nativity (Tone 1), by St. Cosmas of Maiuma.
+[^595]: Irmos of Ode 4 of the First Canon of the Nativity (Tone 1), by St. Cosmas of Maiuma.
 
-[^596]: Heirmos of Ode 4 of the Canon to St. Stephen (Tone 5), by St. John of Damascus.
+[^596]: Irmos of Ode 4 of the Canon to St. Stephen (Tone 5), by St. John of Damascus.
 
-[^597]: Heirmos of Ode 4 of the Canon to St. Theodore Graptos (Tone 4).
+[^597]: Irmos of Ode 4 of the Canon to St. Theodore Graptos (Tone 4).
 
 [^598]: Refers to the twelve iambic verses branded upon the foreheads and faces of St. Theodore and St. Theophanes by the Iconoclast emperor.
 
-[^599]: Heirmos of Ode 5 of the First Canon of the Nativity (Tone 1), by St. Cosmas of Maiuma.
+[^599]: Irmos of Ode 5 of the First Canon of the Nativity (Tone 1), by St. Cosmas of Maiuma.
 
-[^600]: Heirmos of Ode 5 of the Canon to St. Stephen (Tone 5), by St. John of Damascus.
+[^600]: Irmos of Ode 5 of the Canon to St. Stephen (Tone 5), by St. John of Damascus.
 
-[^601]: Heirmos of Ode 5 of the Canon to St. Theodore Graptos (Tone 4).
+[^601]: Irmos of Ode 5 of the Canon to St. Theodore Graptos (Tone 4).
 
-[^602]: Heirmos of Ode 6 of the First Canon of the Nativity (Tone 1), by St. Cosmas of Maiuma.
+[^602]: Irmos of Ode 6 of the First Canon of the Nativity (Tone 1), by St. Cosmas of Maiuma.
 
-[^603]: Heirmos of Ode 6 of the Canon to St. Stephen (Tone 5), by St. John of Damascus.
+[^603]: Irmos of Ode 6 of the Canon to St. Stephen (Tone 5), by St. John of Damascus.
 
-[^604]: Heirmos of Ode 6 of the Canon to St. Theodore Graptos (Tone 4).
+[^604]: Irmos of Ode 6 of the Canon to St. Theodore Graptos (Tone 4).
 
 [^605]: Kontakion to the Holy Protomartyr Stephen, traditionally attributed to St. Romanos the Melodist.
 
-[^606]: Heirmos of Ode 7 of the First Canon of the Nativity (Tone 1), by St. Cosmas of Maiuma.
+[^606]: Irmos of Ode 7 of the First Canon of the Nativity (Tone 1), by St. Cosmas of Maiuma.
 
-[^607]: Heirmos of Ode 7 of the Canon to St. Stephen (Tone 5), by St. John of Damascus.
+[^607]: Irmos of Ode 7 of the Canon to St. Stephen (Tone 5), by St. John of Damascus.
 
 [^608]: Alludes to Saul (Paul) consenting to the stoning of Stephen (Acts 8:1) and his subsequent apostolic mission to the Gentiles.
 
-[^609]: Heirmos of Ode 7 of the Canon to St. Theodore Graptos (Tone 4).
+[^609]: Irmos of Ode 7 of the Canon to St. Theodore Graptos (Tone 4).
 
-[^610]: Heirmos of Ode 8 of the First Canon of the Nativity (Tone 1), by St. Cosmas of Maiuma.
+[^610]: Irmos of Ode 8 of the First Canon of the Nativity (Tone 1), by St. Cosmas of Maiuma.
 
-[^611]: Heirmos of Ode 8 of the Canon to St. Stephen (Tone 5), by St. John of Damascus.
+[^611]: Irmos of Ode 8 of the Canon to St. Stephen (Tone 5), by St. John of Damascus.
 
-[^612]: Heirmos of Ode 8 of the Canon to St. Theodore Graptos (Tone 4).
+[^612]: Irmos of Ode 8 of the Canon to St. Theodore Graptos (Tone 4).
 
 [^613]: Wordplay on the name of the Iconoclast Emperor Theophilos or the local magistrate, contrasting heretical fury with Christian fortitude.
 
-[^614]: Heirmos of Ode 9 of the First Canon of the Nativity (Tone 1), by St. Cosmas of Maiuma.
+[^614]: Irmos of Ode 9 of the First Canon of the Nativity (Tone 1), by St. Cosmas of Maiuma.
 
-[^615]: Heirmos of Ode 9 of the Canon to St. Stephen (Tone 5), by St. John of Damascus.
+[^615]: Irmos of Ode 9 of the Canon to St. Stephen (Tone 5), by St. John of Damascus.
 
-[^616]: Heirmos of Ode 9 of the Canon to St. Theodore Graptos (Tone 4).
+[^616]: Irmos of Ode 9 of the Canon to St. Theodore Graptos (Tone 4).
 
 [^617]: In this troparion, St. Theophanes the Hymnographer directly addresses his reposed brother St. Theodore Graptos, asking for his heavenly intercession.
 
@@ -1252,25 +1252,25 @@
 
 [^625]: Iambic Canon of the Nativity of Christ (Ode 1, Tone 1), attributed in the Pochaiv Menaion to "Cyr John" (St. John of Damascus). In Greek: Ἔσωσε λαόν, θαυματουργῶν Δεσπότης...
 
-[^626]: Ode 3 Heirmos of the Iambic Canon of the Nativity of Christ. In Greek: Νεῦσον πρὸς ὕμνους οἰκετῶν, Εὐεργέτα...
+[^626]: Ode 3 Irmos of the Iambic Canon of the Nativity of Christ. In Greek: Νεῦσον πρὸς ὕμνους οἰκετῶν, Εὐεργέτα...
 
 [^627]: The Kontakion of the Holy 20,000 Martyrs of Nicomedia, Tone 2, compares the whole-burnt offering of the martyrs to the gifts of the Persian Magi (gold, frankincense, and myrrh).
 
-[^628]: Ode 4 Heirmos of the Iambic Canon of the Nativity of Christ. In Greek: Γένους βροτείου τὴν ἀνάπλασιν πάλαι...
+[^628]: Ode 4 Irmos of the Iambic Canon of the Nativity of Christ. In Greek: Γένους βροτείου τὴν ἀνάπλασιν πάλαι...
 
-[^629]: Ode 5 Heirmos of the Iambic Canon of the Nativity of Christ. In Greek: Ἐκ νυκτὸς ἔργων ἐσκοτισμένης πλάνης...
+[^629]: Ode 5 Irmos of the Iambic Canon of the Nativity of Christ. In Greek: Ἐκ νυκτὸς ἔργων ἐσκοτισμένης πλάνης...
 
-[^630]: Ode 6 Heirmos of the Iambic Canon of the Nativity of Christ. In Greek: Ναίων Ἰωνᾶς ἐν μυχοῖς θαλαττίοις...
+[^630]: Ode 6 Irmos of the Iambic Canon of the Nativity of Christ. In Greek: Ναίων Ἰωνᾶς ἐν μυχοῖς θαλαττίοις...
 
 [^631]: Hieromartyr Anthimus, Bishop of Nicomedia, was the archpastor of the Church of Nicomedia during the Diocletian/Maximian persecution; commemorated on September 3, he is praised here for having sent his flock before him to heaven through their fiery contest.
 
 [^632]: The famous Kontakion of the Nativity of Christ by St. Romanos the Melodist (Tone 3, idiomelon).
 
-[^633]: Ode 8 Heirmos of the Iambic Canon of the Nativity of Christ. In Greek: Μήτραν ἀφλέκτως εἰκονίζουσι κόρης...
+[^633]: Ode 8 Irmos of the Iambic Canon of the Nativity of Christ. In Greek: Μήτραν ἀφλέκτως εἰκονίζουσι κόρης...
 
 [^634]: Slavonic "ши́пцы" (Greek ῥόδα / ἄνθη), meaning wild roses or briars; the hymn poetically compares the holy martyrs walking unharmed in the midst of the furnace to blossoming sweet-scented rosebushes.
 
-[^635]: Ode 9 Heirmos of the Iambic Canon of the Nativity of Christ by St. John of Damascus (Tone 1). In Greek: Στέργειν μὲν ἡμᾶς ὡς ἀκίνδυνον φόβῳ / ῥᾷον σιωπήν, τῷ πόθῳ δὲ Παρθένε, / ὕμνους ὑφαίνειν συντόνως τεθηγμένους, / ἐργῶδές ἐστιν· ἀλλὰ καὶ Μήτηρ, σθένος, / ὅση πέφυκεν ἡ προαίρεσις, δίδου.
+[^635]: Ode 9 Irmos of the Iambic Canon of the Nativity of Christ by St. John of Damascus (Tone 1). In Greek: Στέργειν μὲν ἡμᾶς ὡς ἀκίνδυνον φόβῳ / ῥᾷον σιωπήν, τῷ πόθῳ δὲ Παρθένε, / ὕμνους ὑφαίνειν συντόνως τεθηγμένους, / ἐργῶδές ἐστιν· ἀλλὰ καὶ Μήτηρ, σθένος, / ὅση πέφυκεν ἡ προαίρεσις, δίδου.
 
 [^636]: The archival scan advances directly from leaf 371 (folio 171r) to leaf 372 (folio 172r), omitting folio 171v in capture (which contained the conclusion of Ode 9 of the Holy 20,000 Martyrs, the Exapostilarion, and the opening Praises stichera of Dec. 28). Leaf 372 opens mid-sentence at the doxological conclusion of the Praises (*...glory to God in the highest, and on earth peace: for the expectation of the nations is come; having come He saved us from the enemy's bondage*), followed by the Divine Liturgy rubrics.
 
@@ -1286,13 +1286,13 @@
 
 [^642]: Canon of the Nativity of Christ by St. Cosmas of Maiuma (Ode 1, Tone 1). Heirmos in Greek: Χριστὸς γεννᾶται, δοξάσατε...
 
-[^643]: Canon of the Holy 14,000 Innocents (Ode 1, Tone 4). Attributed in Byzantine tradition to St. Andrew of Crete. Heirmos: *Преруби́въ пучи́ну чермну́ю...*
+[^643]: Canon of the Holy 14,000 Innocents (Ode 1, Tone 4). Attributed in Byzantine tradition to St. Andrew of Crete. Irmos: *Преруби́въ пучи́ну чермну́ю...*
 
-[^644]: Canon of Venerable Father Marcellus, Abbot of the Acoemetae (Ode 1, Tone 6). Heirmos: *Ꙗ҆́кѡ по су́ху...*
+[^644]: Canon of Venerable Father Marcellus, Abbot of the Acoemetae (Ode 1, Tone 6). Irmos: *Ꙗ҆́кѡ по су́ху...*
 
-[^645]: Ode 3 Heirmos of the Nativity Canon by St. Cosmas of Maiuma (Tone 1). In Greek: Τῷ πρὸ τῶν αἰώνων, ἐκ Πατρὸς γεννηθέντι ἀρρεύστως Υἱῷ...
+[^645]: Ode 3 Irmos of the Nativity Canon by St. Cosmas of Maiuma (Tone 1). In Greek: Τῷ πρὸ τῶν αἰώνων, ἐκ Πατρὸς γεννηθέντι ἀρρεύστως Υἱῷ...
 
-[^646]: Ode 3 Heirmos of the Canon of the Holy Innocents (Tone 4). In Greek: Ὁ στερεῶν βροντήν, καὶ κτίζων πνεῦμα... (Amos 4:13).
+[^646]: Ode 3 Irmos of the Canon of the Holy Innocents (Tone 4). In Greek: Ὁ στερεῶν βροντήν, καὶ κτίζων πνεῦμα... (Amos 4:13).
 
 [^647]: The celebrated Kontakion of the Nativity of Christ by St. Romanos the Melodist (Tone 3, idiomelon).
 
@@ -1300,41 +1300,41 @@
 
 [^649]: Sessional hymn of the Feast of the Nativity, Tone 4. Podoben: "Joseph marveled" (Оу҆диви́ся і҆ѡ́сифъ).
 
-[^650]: Ode 4 Heirmos of the Nativity Canon by St. Cosmas of Maiuma (Tone 1). In Greek: Ῥάβδος ἐκ τῆς ῥίζης Ἰεσσαί...
+[^650]: Ode 4 Irmos of the Nativity Canon by St. Cosmas of Maiuma (Tone 1). In Greek: Ῥάβδος ἐκ τῆς ῥίζης Ἰεσσαί...
 
-[^651]: Ode 4 Heirmos of the Canon of the Holy Innocents (Tone 4). Habakkuk 3:2.
+[^651]: Ode 4 Irmos of the Canon of the Holy Innocents (Tone 4). Habakkuk 3:2.
 
-[^652]: Ode 4 Heirmos of the Canon of Venerable Marcellus (Tone 6). In Greek: Χριστός μου δύναμις, Θεὸς καὶ Κύριος...
+[^652]: Ode 4 Irmos of the Canon of Venerable Marcellus (Tone 6). In Greek: Χριστός μου δύναμις, Θεὸς καὶ Κύριος...
 
-[^653]: Ode 5 Heirmos of the Nativity Canon by St. Cosmas of Maiuma (Tone 1). In Greek: Θεὸς ὢν εἰρήνης, Πατὴρ οἰκτιρμῶν... (Isaiah 9:6).
+[^653]: Ode 5 Irmos of the Nativity Canon by St. Cosmas of Maiuma (Tone 1). In Greek: Θεὸς ὢν εἰρήνης, Πατὴρ οἰκτιρμῶν... (Isaiah 9:6).
 
-[^654]: Ode 5 Heirmos of the Canon of the Holy Innocents (Tone 4).
+[^654]: Ode 5 Irmos of the Canon of the Holy Innocents (Tone 4).
 
-[^655]: Ode 5 Heirmos of the Canon of Venerable Marcellus (Tone 6). In Greek: Τῷ θείῳ φέγγει σου Ἀγαθέ...
+[^655]: Ode 5 Irmos of the Canon of Venerable Marcellus (Tone 6). In Greek: Τῷ θείῳ φέγγει σου Ἀγαθέ...
 
-[^656]: Ode 6 Heirmos of the Nativity Canon by St. Cosmas of Maiuma (Tone 1). In Greek: Σπλάγχνων Ἰωνᾶν, ἔμβρυον ἀπήμεσεν...
+[^656]: Ode 6 Irmos of the Nativity Canon by St. Cosmas of Maiuma (Tone 1). In Greek: Σπλάγχνων Ἰωνᾶν, ἔμβρυον ἀπήμεσεν...
 
-[^657]: Ode 6 Heirmos of the Canon of the Holy Innocents (Tone 4).
+[^657]: Ode 6 Irmos of the Canon of the Holy Innocents (Tone 4).
 
-[^658]: Ode 6 Heirmos of the Canon of Venerable Marcellus (Tone 6). In Greek: Τοῦ βίου τὴν θάλασσαν...
+[^658]: Ode 6 Irmos of the Canon of Venerable Marcellus (Tone 6). In Greek: Τοῦ βίου τὴν θάλασσαν...
 
-[^659]: Ode 7 Heirmos of the Nativity Canon by St. Cosmas of Maiuma (Tone 1). In Greek: Οἱ παῖδες εὐσεβείᾳ συντραφέντες...
+[^659]: Ode 7 Irmos of the Nativity Canon by St. Cosmas of Maiuma (Tone 1). In Greek: Οἱ παῖδες εὐσεβείᾳ συντραφέντες...
 
-[^660]: Ode 7 Heirmos of the Canon of the Holy Innocents (Tone 4). Daniel 3:52–56.
+[^660]: Ode 7 Irmos of the Canon of the Holy Innocents (Tone 4). Daniel 3:52–56.
 
-[^661]: Ode 7 Heirmos of the Canon of Venerable Marcellus (Tone 6). In Greek: Δροσοβόλον μὲν τὴν κάμινον εἰργάσατο...
+[^661]: Ode 7 Irmos of the Canon of Venerable Marcellus (Tone 6). In Greek: Δροσοβόλον μὲν τὴν κάμινον εἰργάσατο...
 
-[^662]: Ode 8 Heirmos of the Nativity Canon by St. Cosmas of Maiuma (Tone 1). In Greek: Θαύματος ὑπερφυοῦς ἡ δροσοβόλος...
+[^662]: Ode 8 Irmos of the Nativity Canon by St. Cosmas of Maiuma (Tone 1). In Greek: Θαύματος ὑπερφυοῦς ἡ δροσοβόλος...
 
-[^663]: Ode 8 Heirmos of the Canon of the Holy Innocents (Tone 4).
+[^663]: Ode 8 Irmos of the Canon of the Holy Innocents (Tone 4).
 
-[^664]: Ode 8 Heirmos of the Canon of Venerable Marcellus (Tone 6). In Greek: Ἐκ φλογὸς τοῖς ὁσίοις δρόσον ἐπήγασας... (1 Kings 18:38).
+[^664]: Ode 8 Irmos of the Canon of Venerable Marcellus (Tone 6). In Greek: Ἐκ φλογὸς τοῖς ὁσίοις δρόσον ἐπήγασας... (1 Kings 18:38).
 
-[^665]: Ode 9 Heirmos of the Nativity Canon by St. Cosmas of Maiuma (Tone 1). In Greek: Μυστήριον ξένον, ὁρῶ καὶ παράδοξον...
+[^665]: Ode 9 Irmos of the Nativity Canon by St. Cosmas of Maiuma (Tone 1). In Greek: Μυστήριον ξένον, ὁρῶ καὶ παράδοξον...
 
-[^666]: Ode 9 Heirmos of the Canon of the Holy Innocents (Tone 4). Luke 1:49–50 (The Magnificat).
+[^666]: Ode 9 Irmos of the Canon of the Holy Innocents (Tone 4). Luke 1:49–50 (The Magnificat).
 
-[^667]: Ode 9 Heirmos of the Canon of Venerable Marcellus (Tone 6). In Greek: Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον...
+[^667]: Ode 9 Irmos of the Canon of Venerable Marcellus (Tone 6). In Greek: Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον...
 
 [^668]: Exapostilarion of the Holy Innocents, Tone 2. Podoben: "The Cross is the preserver" (Кре́стъ храни́тель).
 
@@ -1348,23 +1348,23 @@
 
 [^673]: Aposticha Stichera of the Forefeast of the Circumcision / Afterfeast of the Nativity, Tone 2. Podoben: "O House of Ephratha" (До́ме Евфра́ѳовъ).
 
-[^674]: Ode 1 Heirmos of the Canon of St. Zoticus (Tone 8). In Greek: ᾌσωμεν τῷ Κυρίῳ, τῷ διαγαγόντι τὸν λαὸν αὐτοῦ... (Exodus 15:1).
+[^674]: Ode 1 Irmos of the Canon of St. Zoticus (Tone 8). In Greek: ᾌσωμεν τῷ Κυρίῳ, τῷ διαγαγόντι τὸν λαὸν αὐτοῦ... (Exodus 15:1).
 
-[^675]: Ode 3 Heirmos of the Canon of St. Zoticus (Tone 8). In Greek: Σὺ εἶ τὸ στερέωμα τῶν προστρεχόντων σοι, Κύριε...
+[^675]: Ode 3 Irmos of the Canon of St. Zoticus (Tone 8). In Greek: Σὺ εἶ τὸ στερέωμα τῶν προστρεχόντων σοι, Κύριε...
 
-[^676]: Ode 4 Heirmos of the Canon of St. Zoticus (Tone 8). In Greek: Εἰσακήκοα, Κύριε, τῆς οἰκονομίας σου τὸ μυστήριον... (Habakkuk 3:2).
+[^676]: Ode 4 Irmos of the Canon of St. Zoticus (Tone 8). In Greek: Εἰσακήκοα, Κύριε, τῆς οἰκονομίας σου τὸ μυστήριον... (Habakkuk 3:2).
 
-[^677]: Ode 5 Heirmos of the Canon of St. Zoticus (Tone 8). In Greek: Φώτισον ἡμᾶς τοῖς προστάγμασί σου, Κύριε... (Isaiah 26:9).
+[^677]: Ode 5 Irmos of the Canon of St. Zoticus (Tone 8). In Greek: Φώτισον ἡμᾶς τοῖς προστάγμασί σου, Κύριε... (Isaiah 26:9).
 
-[^678]: Ode 6 Heirmos of the Canon of St. Zoticus (Tone 8). In Greek: Ἅβυσσος ἁμαρτιῶν, καὶ πταισμάτων χειμών... (Matthew 14:30–31).
+[^678]: Ode 6 Irmos of the Canon of St. Zoticus (Tone 8). In Greek: Ἅβυσσος ἁμαρτιῶν, καὶ πταισμάτων χειμών... (Matthew 14:30–31).
 
 [^679]: Sessional Hymn of St. Zoticus, Tone 5. Podoben: "The Word co-beginningless" (Собезнача́льное Сло́во).
 
-[^680]: Ode 7 Heirmos of the Canon of St. Zoticus (Tone 8). In Greek: Παῖδες Ἑβραίων ἐν καμίνῳ... (Daniel 3).
+[^680]: Ode 7 Irmos of the Canon of St. Zoticus (Tone 8). In Greek: Παῖδες Ἑβραίων ἐν καμίνῳ... (Daniel 3).
 
-[^681]: Ode 8 Heirmos of the Canon of St. Zoticus (Tone 8). In Greek: Ἑπταπλασίως κάμινον τῶν Χαλδαίων ὁ τύραννος... (Daniel 3:19).
+[^681]: Ode 8 Irmos of the Canon of St. Zoticus (Tone 8). In Greek: Ἑπταπλασίως κάμινον τῶν Χαλδαίων ὁ τύραννος... (Daniel 3:19).
 
-[^682]: Heirmos of Ode 9, Canon of St. Zoticus (Compline), Tone 8: "Heaven was astonished at this..." (Slavonic: Оу҆жасе́ся ѡ҆ се́мъ нб҃о; Greek: Ἐξέστη ἐπὶ τούτῳ ὁ οὐρανός). Heirmologion Ode 9, Tone 8.
+[^682]: Irmos of Ode 9, Canon of St. Zoticus (Compline), Tone 8: "Heaven was astonished at this..." (Slavonic: Оу҆жасе́ся ѡ҆ се́мъ нб҃о; Greek: Ἐξέστη ἐπὶ τούτῳ ὁ οὐρανός). Irmologion Ode 9, Tone 8.
 
 [^683]: Melodic model (podoben): "On the third day" (Slavonic: Тридне́венъ; Greek: Τριήμερος ἀνέστης). Tone 6.
 
@@ -1374,61 +1374,61 @@
 
 [^686]: Melodic model (podoben): "Of Wisdom" (Slavonic: Премꙋ́дрости; Greek: Τὴν Σοφίαν καὶ Λόγον). Tone 8.
 
-[^687]: Heirmos of Ode 1, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "The Master Who works wonders saved the people..." (Slavonic: Спасѐ лю́ди чꙋдодѣ́йствꙋѧй влⷣка; Greek: Ἔσωσε λαόν, θαυματουργῶν Δεσπότης).
+[^687]: Irmos of Ode 1, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "The Master Who works wonders saved the people..." (Slavonic: Спасѐ лю́ди чꙋдодѣ́йствꙋѧй влⷣка; Greek: Ἔσωσε λαόν, θαυματουργῶν Δεσπότης).
 
-[^688]: Heirmos of Ode 1, Canon of the Holy Martyr Anysia, Tone 4: "Traversing the Red Sea's deep..." (Slavonic: Мо́рѧ чермнꙋ́ю пꙋчи́нꙋ; Greek: Θαλάσσης τὸ ἐρυθραῖον πέλαγος). Heirmologion Ode 1, Tone 4.
+[^688]: Irmos of Ode 1, Canon of the Holy Martyr Anysia, Tone 4: "Traversing the Red Sea's deep..." (Slavonic: Мо́рѧ чермнꙋ́ю пꙋчи́нꙋ; Greek: Θαλάσσης τὸ ἐρυθραῖον πέλαγος). Irmologion Ode 1, Tone 4.
 
-[^689]: Heirmos of Ode 1, Canon of the Venerable Melania, Tone 4: "I shall open my mouth..." (Slavonic: Ѿве́рзꙋ оу҆ста̀ моѧ̑; Greek: Ἀνοίξω τὸ στόμα μου). Heirmologion Ode 1, Tone 4.
+[^689]: Irmos of Ode 1, Canon of the Venerable Melania, Tone 4: "I shall open my mouth..." (Slavonic: Ѿве́рзꙋ оу҆ста̀ моѧ̑; Greek: Ἀνοίξω τὸ στόμα μου). Irmologion Ode 1, Tone 4.
 
-[^690]: Heirmos of Ode 3, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "Look down upon the singing of Thy servants..." (Slavonic: При́зри на пѣ́нїѧ рабѡ́въ бл҃годѣ́телю; Greek: Νεῦσον πρὸς ὕμνους οἰκετῶν, Εὐεργέτα).
+[^690]: Irmos of Ode 3, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "Look down upon the singing of Thy servants..." (Slavonic: При́зри на пѣ́нїѧ рабѡ́въ бл҃годѣ́телю; Greek: Νεῦσον πρὸς ὕμνους οἰκετῶν, Εὐεργέτα).
 
-[^691]: Heirmos of Ode 3, Canon of the Holy Martyr Anysia, Tone 4: "Thy Church rejoices in Thee, O Christ..." (Slavonic: Весели́тсѧ ѡ҆ тебѣ̀ цр҃ковь твоѧ̀ хрⷭ҇тѐ; Greek: Εὐφραίνεται ἐπὶ σοὶ ἡ Ἐκκλησία σου, Χριστέ). Heirmologion Ode 3, Tone 4.
+[^691]: Irmos of Ode 3, Canon of the Holy Martyr Anysia, Tone 4: "Thy Church rejoices in Thee, O Christ..." (Slavonic: Весели́тсѧ ѡ҆ тебѣ̀ цр҃ковь твоѧ̀ хрⷭ҇тѐ; Greek: Εὐφραίνεται ἐπὶ σοὶ ἡ Ἐκκλησία σου, Χριστέ). Irmologion Ode 3, Tone 4.
 
-[^692]: Heirmos of Ode 3, Canon of the Venerable Melania, Tone 4: "Not in wisdom, nor in power..." (Slavonic: Не мꙋ́дростїю, и҆ си́лою, и҆ бога́тствомъ хва́лимсѧ; Greek: Οὐκ ἐν σοφίᾳ, καὶ δυνάμει καὶ πλούτῳ καυχώμεθα). Heirmologion Ode 3, Tone 4.
+[^692]: Irmos of Ode 3, Canon of the Venerable Melania, Tone 4: "Not in wisdom, nor in power..." (Slavonic: Не мꙋ́дростїю, и҆ си́лою, и҆ бога́тствомъ хва́лимсѧ; Greek: Οὐκ ἐν σοφίᾳ, καὶ δυνάμει καὶ πλούτῳ καυχώμεθα). Irmologion Ode 3, Tone 4.
 
 [^693]: Melodic model (podoben): "Thou Who wast lifted up upon the Cross" (Slavonic: Вознесы́йсѧ на крⷭ҇тъ; Greek: Ὁ ὑψωθεὶς ἐν τῷ Σταυρῷ). Tone 4.
 
 [^694]: Melodic model (podoben): "Thou didst quickly anticipate" (Slavonic: Ско́рѡ предварѝ; Greek: Ταχὺ προκατάλαβε). Tone 4.
 
-[^695]: Heirmos of Ode 4, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "Singing of old, the Prophet Habakkuk..." (Slavonic: Ро́да человѣ́ча ѡ҆бновле́нїе; Greek: Γένους βροτείου τὴν ἀνάπλασιν πάλαι).
+[^695]: Irmos of Ode 4, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "Singing of old, the Prophet Habakkuk..." (Slavonic: Ро́да человѣ́ча ѡ҆бновле́нїе; Greek: Γένους βροτείου τὴν ἀνάπλασιν πάλαι).
 
-[^696]: Heirmos of Ode 4, Canon of the Holy Martyr Anysia, Tone 4: "Beholding Thee lifted up upon the Cross..." (Slavonic: Вознесе́на тѧ̀ ви́дѣвши це́рковь на крⷭ҇тѣ̀; Greek: Ἐπαρθέντα σε ἰδοῦσα ἡ Ἐκκλησία). Heirmologion Ode 4, Tone 4.
+[^696]: Irmos of Ode 4, Canon of the Holy Martyr Anysia, Tone 4: "Beholding Thee lifted up upon the Cross..." (Slavonic: Вознесе́на тѧ̀ ви́дѣвши це́рковь на крⷭ҇тѣ̀; Greek: Ἐπαρθέντα σε ἰδοῦσα ἡ Ἐκκλησία). Irmologion Ode 4, Tone 4.
 
-[^697]: Heirmos of Ode 4, Canon of the Venerable Melania, Tone 4: "He Who sits in glory..." (Slavonic: Сѣдѧ́й во сла́вѣ; Greek: Ὁ καθήμενος ἐν δόξῃ). Heirmologion Ode 4, Tone 4.
+[^697]: Irmos of Ode 4, Canon of the Venerable Melania, Tone 4: "He Who sits in glory..." (Slavonic: Сѣдѧ́й во сла́вѣ; Greek: Ὁ καθήμενος ἐν δόξῃ). Irmologion Ode 4, Tone 4.
 
-[^698]: Heirmos of Ode 5, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "Out of the night of works of darkened delusion..." (Slavonic: И҆з̾ но́щи дѣ́лъ ѡ҆мраче́нныѧ пре́лести; Greek: Ἐκ νυκτὸς ἔργων ἐσκοτισμένης πλάνης).
+[^698]: Irmos of Ode 5, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "Out of the night of works of darkened delusion..." (Slavonic: И҆з̾ но́щи дѣ́лъ ѡ҆мраче́нныѧ пре́лести; Greek: Ἐκ νυκτὸς ἔργων ἐσκοτισμένης πλάνης).
 
-[^699]: Heirmos of Ode 5, Canon of the Holy Martyr Anysia, Tone 4: "Thou, my Lord, hast come into the world as light..." (Slavonic: Ты̀ гдⷭ҇и мо́й свѣ́тъ въ мі́ръ пришелъ є҆сѝ; Greek: Σὺ Κύριέ μου φῶς εἰς τὸν κόσμον ἐλήλυθας). Heirmologion Ode 5, Tone 4.
+[^699]: Irmos of Ode 5, Canon of the Holy Martyr Anysia, Tone 4: "Thou, my Lord, hast come into the world as light..." (Slavonic: Ты̀ гдⷭ҇и мо́й свѣ́тъ въ мі́ръ пришелъ є҆сѝ; Greek: Σὺ Κύριέ μου φῶς εἰς τὸν κόσμον ἐλήλυθας). Irmologion Ode 5, Tone 4.
 
-[^700]: Heirmos of Ode 5, Canon of the Venerable Melania, Tone 4: "The ungodly shall not see Thy glory, O Christ..." (Slavonic: Нечести́вїи не оу҆́зрѧтъ сла́вы твоеѧ̀ хрⷭ҇тѐ; Greek: Οὐκ ὄψονται οἱ ἀσεβεῖς τὴν δόξαν σου Χριστέ). Heirmologion Ode 5, Tone 4.
+[^700]: Irmos of Ode 5, Canon of the Venerable Melania, Tone 4: "The ungodly shall not see Thy glory, O Christ..." (Slavonic: Нечести́вїи не оу҆́зрѧтъ сла́вы твоеѧ̀ хрⷭ҇тѐ; Greek: Οὐκ ὄψονται οἱ ἀσεβεῖς τὴν δόξαν σου Χριστέ). Irmologion Ode 5, Tone 4.
 
-[^701]: Heirmos of Ode 6, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "Abiding in the depths of the sea..." (Slavonic: Ѡ҆бита́ѧ їѡ́на въ преиспо́днихъ морски́хъ; Greek: Ναίων Ἰωνᾶς ἐν μυχοῖς θαλασσίοις).
+[^701]: Irmos of Ode 6, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "Abiding in the depths of the sea..." (Slavonic: Ѡ҆бита́ѧ їѡ́на въ преиспо́днихъ морски́хъ; Greek: Ναίων Ἰωνᾶς ἐν μυχοῖς θαλασσίοις).
 
-[^702]: Heirmos of Ode 6, Canon of the Holy Martyr Anysia, Tone 4: "I shall sacrifice unto Thee with the voice of praise, O Lord..." (Slavonic: Пожрꙋ́ ти со гла́сомъ хвале́нїа гдⷭ҇и; Greek: Θύσω σοι, μετὰ φωνῆς αἰνέσεως Κύριε). Heirmologion Ode 6, Tone 4.
+[^702]: Irmos of Ode 6, Canon of the Holy Martyr Anysia, Tone 4: "I shall sacrifice unto Thee with the voice of praise, O Lord..." (Slavonic: Пожрꙋ́ ти со гла́сомъ хвале́нїа гдⷭ҇и; Greek: Θύσω σοι, μετὰ φωνῆς αἰνέσεως Κύριε). Irmologion Ode 6, Tone 4.
 
-[^703]: Heirmos of Ode 6, Canon of the Venerable Melania, Tone 4: "Dryshod didst thou pass through the tempest of life..." (Slavonic: Немо́креннѡ жите́йское прешла̀ є҆сѝ ѡ҆бурева́нїе; Greek: Ἀβρόχως τοῦ βίου διελήλυθας τὸν κλύδωνα). Adapted to the Heirmologion melody of Tone 4.
+[^703]: Irmos of Ode 6, Canon of the Venerable Melania, Tone 4: "Dryshod didst thou pass through the tempest of life..." (Slavonic: Немо́креннѡ жите́йское прешла̀ є҆сѝ ѡ҆бурева́нїе; Greek: Ἀβρόχως τοῦ βίου διελήλυθας τὸν κλύδωνα). Adapted to the Irmologion melody of Tone 4.
 
 [^704]: Melodic model (podoben): "Today the Virgin" (Slavonic: Дѣ́ва дне́сь; Greek: Ἡ Παρθένος σήμερον). Tone 3. The celebrated kontakion of the Nativity by St. Romanos the Melodist.
 
-[^705]: Heirmos of Ode 7, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "The youths caught by love in their hearts..." (Slavonic: Се́рдца любо́вїю оу҆ловле́нїи ѻ҆́троцы; Greek: Τῷ παντάνακτος ἐξεφαύλισαν πόθῳ).
+[^705]: Irmos of Ode 7, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "The youths caught by love in their hearts..." (Slavonic: Се́рдца любо́вїю оу҆ловле́нїи ѻ҆́троцы; Greek: Τῷ παντάνακτος ἐξεφαύλισαν πόθῳ).
 
-[^706]: Heirmos of Ode 7, Canon of the Holy Martyr Anysia, Tone 4: "Thou Who in the fire didst save Thy Abrahamic children..." (Slavonic: Спасы́й во ѻ҆гнѝ а҆враа́мскїѧ твоѧ̑ ѻ҆́троки; Greek: Ὁ ἐν πυρὶ τοὺς Ἀβραμιαίους σου Παῖδας διασώσας). Heirmologion Ode 7, Tone 4.
+[^706]: Irmos of Ode 7, Canon of the Holy Martyr Anysia, Tone 4: "Thou Who in the fire didst save Thy Abrahamic children..." (Slavonic: Спасы́й во ѻ҆гнѝ а҆враа́мскїѧ твоѧ̑ ѻ҆́троки; Greek: Ὁ ἐν πυρὶ τοὺς Ἀβραμιαίους σου Παῖδας διασώσας). Irmologion Ode 7, Tone 4.
 
-[^707]: Tone 4 Heirmologion melody: "Thou Who in the fire didst save..." (Slavonic: Спасы́й во ѻ҆гнѝ).
+[^707]: Tone 4 Irmologion melody: "Thou Who in the fire didst save..." (Slavonic: Спасы́й во ѻ҆гнѝ).
 
-[^708]: Heirmos of Ode 8, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "The youths who were bedewed in the furnace of old prefigure the sealed womb..." (Slavonic: Оу҆тро́бꙋ неѡпа́льнѡ ѡ҆бразꙋ́ютъ ѻ҆трокови́цы; Greek: Μήτραν ἀφλέκτως εἰκονίζουσι Κόρης).
+[^708]: Irmos of Ode 8, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "The youths who were bedewed in the furnace of old prefigure the sealed womb..." (Slavonic: Оу҆тро́бꙋ неѡпа́льнѡ ѡ҆бразꙋ́ютъ ѻ҆трокови́цы; Greek: Μήτραν ἀφλέκτως εἰκονίζουσι Κόρης).
 
-[^709]: Heirmos of Ode 8, Canon of the Holy Martyr Anysia, Tone 4: "Stretching forth his hands, Daniel shut the lions' mouths..." (Slavonic: Рꙋ́цѣ распросте́ръ данїи́лъ; Greek: Χεῖρας ἐκπετάσας Δανιήλ). Heirmologion Ode 8, Tone 4.
+[^709]: Irmos of Ode 8, Canon of the Holy Martyr Anysia, Tone 4: "Stretching forth his hands, Daniel shut the lions' mouths..." (Slavonic: Рꙋ́цѣ распросте́ръ данїи́лъ; Greek: Χεῖρας ἐκπετάσας Δανιήλ). Irmologion Ode 8, Tone 4.
 
-[^710]: Heirmos of Ode 8, Canon of the Venerable Melania, Tone 4: "The childbearing of the Mother of God saved the pious youths in the furnace..." (Slavonic: Ѻ҆́троки бл҃гочести̑выѧ въ пещѝ, ржⷭ҇тво̀ бг҃оро́дичо спасло̀ є҆́сть; Greek: Παῖδας εὐαγεῖς ἐν τῇ καμίνῳ, ὁ τόκος τῆς Θεοτόκου διεσώσατο). Heirmologion Ode 8, Tone 4.
+[^710]: Irmos of Ode 8, Canon of the Venerable Melania, Tone 4: "The childbearing of the Mother of God saved the pious youths in the furnace..." (Slavonic: Ѻ҆́троки бл҃гочести̑выѧ въ пещѝ, ржⷭ҇тво̀ бг҃оро́дичо спасло̀ є҆́сть; Greek: Παῖδας εὐαγεῖς ἐν τῇ καμίνῳ, ὁ τόκος τῆς Θεοτόκου διεσώσατο). Irmologion Ode 8, Tone 4.
 
-[^711]: Heirmos of Ode 8, Canon of the Venerable Melania, Tone 4 (continuation from p400): "The childbearing of the Mother of God saved the pious youths in the furnace: then prefigured, but now active..." (Slavonic: Ѻ҆́троки бл҃гочести̑выѧ въ пещѝ, ржⷭ҇тво̀ бг҃оро́дичо спасло̀ є҆́сть. Тогда̀ оу҆́бѡ ѡ҆бразꙋ́емое, ны́нѣ же дѣ́йствоемое; Greek: Παῖδας εὐαγεῖς ἐν τῇ καμίνῳ, ὁ τόκος τῆς Θεοτόκου διεσώσατο). Heirmologion Ode 8, Tone 4.
+[^711]: Irmos of Ode 8, Canon of the Venerable Melania, Tone 4 (continuation from p400): "The childbearing of the Mother of God saved the pious youths in the furnace: then prefigured, but now active..." (Slavonic: Ѻ҆́троки бл҃гочести̑выѧ въ пещѝ, ржⷭ҇тво̀ бг҃оро́дичо спасло̀ є҆́сть. Тогда̀ оу҆́бѡ ѡ҆бразꙋ́емое, ны́нѣ же дѣ́йствоемое; Greek: Παῖδας εὐαγεῖς ἐν τῇ καμίνῳ, ὁ τόκος τῆς Θεοτόκου διεσώσατο). Irmologion Ode 8, Tone 4.
 
-[^712]: Heirmos of Ode 9, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "It is easier for us, on account of fear, to love silence as free from peril..." (Slavonic: Люби́ти оу҆́бѡ на́мъ, ꙗ҆́кѡ безбѣ́дное стра́хомъ оу҆добѣ́е молча́нїе; Greek: Στέργειν μὲν ἡμᾶς ὡς ἀκίνδυνον φόβῳ).
+[^712]: Irmos of Ode 9, Second (Iambic) Canon of the Nativity of Christ, Tone 1, by St. John of Damascus: "It is easier for us, on account of fear, to love silence as free from peril..." (Slavonic: Люби́ти оу҆́бѡ на́мъ, ꙗ҆́кѡ безбѣ́дное стра́хомъ оу҆добѣ́е молча́нїе; Greek: Στέργειν μὲν ἡμᾶς ὡς ἀκίνδυνον φόβῳ).
 
-[^713]: Heirmos of Ode 9, Canon of the Holy Martyr Anysia, Tone 4: "A cornerstone was cut without hands from an uncut mountain..." (Slavonic: Ка́мень нерꙋкосѣ́чный ѿ несѣко́мыѧ горы̀ тебѐ дв҃о; Greek: Λίθος ἀχειρότμητος ὄρους, ἐξ ἀλαξεύτου σου Παρθένε). Heirmologion Ode 9, Tone 4.
+[^713]: Irmos of Ode 9, Canon of the Holy Martyr Anysia, Tone 4: "A cornerstone was cut without hands from an uncut mountain..." (Slavonic: Ка́мень нерꙋкосѣ́чный ѿ несѣко́мыѧ горы̀ тебѐ дв҃о; Greek: Λίθος ἀχειρότμητος ὄρους, ἐξ ἀλαξεύτου σου Παρθένε). Irmologion Ode 9, Tone 4.
 
-[^714]: Heirmos of Ode 9, Canon of the Venerable Melania, Tone 4: "Eve through the disease of disobedience brought in the curse..." (Slavonic: Є҆́ѵа оу҆́бѡ недꙋ́гомъ преслꙋша́нїа, кла́твꙋ всели́ла є҆́сть; Greek: Ἡ μὲν διὰ τοῦ ἰοῦ τῆς παρακοῆς). Heirmologion Ode 9, Tone 4.
+[^714]: Irmos of Ode 9, Canon of the Venerable Melania, Tone 4: "Eve through the disease of disobedience brought in the curse..." (Slavonic: Є҆́ѵа оу҆́бѡ недꙋ́гомъ преслꙋша́нїа, кла́твꙋ всели́ла є҆́сть; Greek: Ἡ μὲν διὰ τοῦ ἰοῦ τῆς παρακοῆς). Irmologion Ode 9, Tone 4.
 
 [^715]: Exapostilarion (Photogogikon) of the Nativity of Christ, Tone 3: "Our Savior, the Dayspring from on high, has visited us..." (Slavonic: Посѣти́лъ ны̀ є҆́сть свы́ше сп҃съ на́шъ, восто́къ восто́ковъ; Greek: Ἐπεσκέψατο ἡμᾶς, ἐξ ὕψους ὁ Σωτὴρ ἡμῶν). Luke 1:78.
 

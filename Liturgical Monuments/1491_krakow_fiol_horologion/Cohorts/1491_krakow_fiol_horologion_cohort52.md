@@ -47,9 +47,9 @@ The preaching of the Apostles and the doctrines of the Fathers confirmed the one
 
 *On Thursday of the 7th Week [Eve of the Apodosis of Ascension], in the evening: the customary stichology; Stichera of the feast on 6; Glory, Both now, Tone 6:* "Without departing from the Father's bosom..."; *at the Aposticha: of the feast; Glory, Both now, Tone 6:* "God is gone up with a shout..."; *Troparion of the feast. The office of the Saint is chanted at Compline.*
 
-*On Friday of the 7th Week [Apodosis of Ascension]:*[^818] *At Matins: Troparion of the feast, thrice; Sessional hymns of the feast; Canons two of the feast: one of Tone 5 with its heirmos on 8; another of Tone 4 without heirmoi on 6; Katavasia:* "Covered by the divine cloud..." [Tone 4]; *after Ode 3: Sessional hymn; after Ode 6: Kontakion and Ikos; "More honorable than the Cherubim" is not chanted. Exapostilarion of the feast, thrice.*
+*On Friday of the 7th Week [Apodosis of Ascension]:*[^818] *At Matins: Troparion of the feast, thrice; Sessional hymns of the feast; Canons two of the feast: one of Tone 5 with its irmos on 8; another of Tone 4 without irmoi on 6; Katavasia:* "Covered by the divine cloud..." [Tone 4]; *after Ode 3: Sessional hymn; after Ode 6: Kontakion and Ikos; "More honorable than the Cherubim" is not chanted. Exapostilarion of the feast, thrice.*
 *At the Praises: of the feast, Podoben, 3 on 4:* "Princes of the people..."; *Glory, Both now, Tone 2:* "Born as [Thou didst will]..."; *Great Doxology; Troparion of the feast.*
-*At the Liturgy: From both canons, Ode 9 from both on 8 with the heirmos; Troparion of the feast; Glory, Both now, Kontakion; Alleluia; Communion verse of the feast; Epistle and Gospel of the day.*
+*At the Liturgy: From both canons, Ode 9 from both on 8 with the irmos; Troparion of the feast; Glory, Both now, Kontakion; Alleluia; Communion verse of the feast; Epistle and Gospel of the day.*
 
 *On Saturday of the 7th Week [Soul Saturday before Pentecost], we celebrate the commemoration of all who from the ages have fallen asleep, Orthodox Christians, our fathers and brethren.*[^819] *The entire office at Vespers and at Matins is chanted as it is written for Meatfare Saturday.*
 
@@ -72,7 +72,7 @@ Blessed art Thou, O Christ our God, Who didst reveal the fishermen to be most wi
 *...and Polyeleos; Sessional hymns of the feast; Anavathmoi of Tone 4, 1st Antiphon. Prokeimenon:* "Thy good Spirit shall lead me in the land of uprightness!" [Ps. 142:10b]. *Verse:* "A clean heart create in me, O God, and a right spirit renew within me!" [Ps. 50:12].
 *Gospel 9 [John 20:19–31]:* "When it was late on that same day...", *ending:* "...may hold fast."[^822]
 *Psalm 50; Sticheron of the feast; but "Having beheld the Resurrection of Christ" is not said.*
-*Canons two of the feast: one of Tone 7 and the other of Tone 4; heirmoi twice and troparia on 4, and again the heirmos together. After Ode 3: Sessional hymn of the feast; after Ode 6: Kontakion, Tone 8:*
+*Canons two of the feast: one of Tone 7 and the other of Tone 4; irmoi twice and troparia on 4, and again the irmos together. After Ode 3: Sessional hymn of the feast; after Ode 6: Kontakion, Tone 8:*
 When the Most High descended and confused the tongues, He divided the nations; but when He distributed the tongues of fire, He called all to unity: therefore with one voice we glorify the all-holy Spirit![^823]
 
 *"More honorable than the Cherubim" we do not stichologize. Exapostilarion of the two canons, thrice. At the Praises: Idiomela 3, Tone 4 on 6:* "Marvelous things today..."; *Glory, Both now, Tone 6:* "O Heavenly King..."; *Great Doxology; Troparion of the feast; and Dismissal.*

@@ -2,7 +2,7 @@
 
 ## Theotokion Canons Sung According to the Typikon, on Memories of Celebrated Saints, Before Their Canons
 *First Canon*
-*Ode 1, Tone 2. Heirmos:*
+*Ode 1, Tone 2. Irmos:*
 Traversing the untrodden, unfamiliar, unwetted pathway of the sea, chosen Israel cried aloud: Let us sing unto the Lord, for He is greatly glorified![^677]
 *Refrain: Most holy Mother of God, save us!*
 *Troparion 1:*
@@ -12,25 +12,25 @@ The power of the Most High, the perfect Hypostasis, the Wisdom of God *Theotokio
 having become incarnate of thee, O all-pure one, conversed with men: for He is greatly glorified!
 *Troparion 3:*
 The Sun of Righteousness passed through the impassable, sealed door of thy womb, O pure one, and shone forth upon the world: for He is greatly glorified!
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The bow of the mighty is broken by Thy dominion, O Christ, and the weak are girded with strength.[^678]
 *Troparion 1:*
 He Who is higher than every time, as the Creator of the times, was voluntarily formed as an infant from thee, O Virgin.
 *Troparion 2:*
 Let us hymn the womb more spacious than the heavens, through which Adam, rejoicing, lives in the heavens.
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard, O Lord, Thy glorious dispensation, and I glorified Thine incomprehensible power, O Lover of mankind.[^679]
 *Troparion 1:*
 Behold, the divine mountain of the house of the Lord is exalted higher than the powers, most manifestly as the Mother of God.
 *Troparion 2:*
 Apart from the laws of nature, having alone given birth unto the Master of creation, O Virgin, thou wast accounted worthy of the divine calling.
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 The coal revealed to Isaiah, the Sun, shone forth from the virginal womb, granting the enlightenment of the knowledge of God unto those who had wandered in darkness.[^680]
 *Troparion 1:*
 Ye clouds, drop down the sweetness of gladness upon those on earth: for a young Child is given, Who exists before the ages, our God incarnate of the Virgin.
 *Troparion 2:*
 A light shone forth upon my life and flesh, and destroyed the gloom of sin, the Most High having become incarnate in the last times of the Virgin without seed.
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Having heard the voice of supplicatory words from a suffering soul, O Master, deliver me from grievous things: for Thou alone art the Author of our salvation.[^681]
 
 *Theotokion Canons*
@@ -38,7 +38,7 @@ Having heard the voice of supplicatory words from a suffering soul, O Master, de
 Human nature, in bondage to sin, O pure Sovereign Lady, obtained freedom through thee: for thy Son, as a lamb, is slain for all.
 *Troparion 2:*
 We all cry out unto thee, true Mother of God: deliver thy servants who have provoked anger, for thou alone hast boldness before thy Son.
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Luminaries were shown forth of old in the most philosophic youths, for from a God-receiving soul, theologizing with their lips, they sang: O supremely divine God of our fathers and our God, blessed art Thou![^682]
 *Troparion 1:*
 Jacob indeed in the night beheld God incarnate as in an enigma; but from thee He appeared visibly unto us who sing: The supremely divine God of our fathers, and supremely glorified!
@@ -46,7 +46,7 @@ Jacob indeed in the night beheld God incarnate as in an enigma; but from thee He
 Manifesting the signs of the ineffable condescension in thee, He wrestled with Jacob, by which He was voluntarily united unto men, O pure one: the supremely divine God of our fathers, and supremely glorified!
 *Troparion 3:*
 Abominable is he who proclaims not Thee, the only Son of the Virgin, of the all-hymned Trinity, with unhesitating faith and with his tongue crying aloud: The supremely divine God of our fathers, and supremely glorified!
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Disregarding the golden likeness, the thrice-blessed youths, seeing the immutable and living image of God, sang in the midst of the fire: Let all united creation sing the Lord, and supremely exalt Him unto all ages![^683]
 *Troparion 1:*
 He was seen on earth through thee, and lived with men, Who is incomparable in goodness and in power, unto Whom singing we all the faithful cry: Let all united creation sing the Lord, and supremely exalt Him unto all ages!
@@ -54,14 +54,14 @@ He was seen on earth through thee, and lived with men, Who is incomparable in go
 Truly proclaiming thee as pure, we glorify thee as the Mother of God: for thou didst bear One of the Trinity incarnate, unto Whom with the Father and the Spirit we all sing: Let all creation sing the Lord, and supremely exalt Him unto all ages!
 
 *Theotokion Canons*
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thou art all desire, Thou art all sweetness, O Word of God, Son of the Virgin, God of gods, O Lord of the holy, ever-existing: therefore we all magnify Thee together with her who gave Thee birth.[^684]
 *Troparion 1:*
 A rod of strength was given unto corrupt nature, the Word of God in thy womb, O pure one, and raised it up, which had slipped down unto hades. Therefore we magnify thee, O all-pure one, as the Mother of God.
 *Troparion 2:*
 Whom Thou didst choose, O Master, accept graciously as an intercessor, Thy Mother on our behalf, and let all things be filled with Thy goodness: that we all may magnify Thee as Benefactor.
 *Second Canon*
-*Ode 1, Tone 8. Heirmos:*
+*Ode 1, Tone 8. Irmos:*
 Having traversed the water as dry land, and escaped the Egyptian evil, the Israelite cried aloud: Let us sing unto our Deliverer and God![^685]
 *Refrain: Most holy Mother of God, save us!*
 *Troparion 1:*
@@ -72,7 +72,7 @@ The assaults of passions trouble me, filling my soul with much despondency: calm
 Unto thee who didst bear the Savior and God, I pray, O Virgin, that I may be delivered from dire afflictions: for unto thee now fleeing, I stretch forth both soul and understanding.
 *Troparion 4:*
 Diseased in body and in soul, vouchsafe me divine visitation and providence from thee, O only Mother of God, as thou art good and the parent of the Good.
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Lord, Supreme Creator of the heavenly vault and Builder of the Church: do Thou confirm me in Thy love, O Summit of desire, firm foundation of the faithful, *Theotokion Canons*
 O only Lover of mankind.[^686]
 *Troparion 1:*
@@ -83,7 +83,7 @@ I pray thee, O Virgin, dispel the turmoil of my soul and the storm of my grief: 
 Having given birth unto the Benefactor, the Author of good things, pour forth the wealth of beneficence unto all: for thou canst do all things, as having given birth unto Christ Who is mighty in strength, O divinely blessed one!
 *Troparion 4:*
 Tested by grievous ailments and painful passions, O Virgin, do thou help me: for I know thee to be an inexhaustible and unfailing treasury of healings, O all-immaculate one!
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation, I considered Thy works, and I glorified Thy Divinity.[^687]
 *Troparion 1:*
 Having given birth unto the Lord the Pilot, calm the turmoil of my passions and the tempest of my transgressions, O Bride of God!
@@ -93,7 +93,7 @@ Grant unto me who call upon the abyss of thy tender compassion, O thou that dids
 Enjoying thy gifts, O all-pure one, we sing a thanksgiving hymn, knowing thee to be the Mother of God.
 *Troparion 4:*
 As I lie upon the bed of my illness and infirmity, help me as a lover of goodness, O Mother of God, only Ever-Virgin!
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Enlighten us by Thy commandments, O Lord, and by Thine arm on high grant us Thy peace, O Lover of mankind.[^688]
 *Troparion 1:*
 Fill my heart with gladness, O pure one, giving thine incorrupt joy, O thou that didst give birth unto the Author of gladness!
@@ -104,7 +104,7 @@ and peace, which surpasses all understanding.
 Dispel the mist of my transgressions, O Bride of God, by the enlightenment of thy radiance, O thou that didst bear the divine and pre-eternal Light!
 *Troparion 4:*
 Heal, O pure one, the infirmity of my soul, having accounted me worthy of thy visitation, and grant me health by thy prayers!
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will pour out my prayer unto the Lord, and unto Him will I declare my sorrows, for my soul is full of evils, and my life hath drawn near unto hades; and like Jonah I pray: Lead me up from corruption, O God![^689]
 *Troparion 1:*
 As He hath saved from death and corruption, having given Himself over unto death, my nature that had been held by corruption and death: O Virgin, pray thy Lord and Son to deliver me from the malice of the enemies!
@@ -114,7 +114,7 @@ I know thee, O Virgin, as the protectress of life and a firm guardian, dispellin
 We have acquired thee as a wall of refuge, and the all-perfect salvation of our souls, and spacious relief in afflictions, O Maiden, and in thy light we ever rejoice: O Sovereign Lady, do thou even now save us from passions and dangers!
 *Troparion 4:*
 Now I lie diseased upon my bed, and there is no healing for my flesh: but unto thee who didst bear God and the Savior of the world, and the Deliverer from diseases, I pray, O good one: Raise me up from the corruption of illnesses!
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The youths who came from Judea in Babylon of old, through faith in the Trinity, trod down the flame of the furnace, singing: O God of our fathers, blessed art Thou![^690]
 *Troparion 1:*
 Having willed to accomplish our salvation, O Savior, Thou didst dwell in the womb *Theotokion Canons*
@@ -125,7 +125,7 @@ Entreat the Lover of mercy, Whom thou didst bear, O pure Mother, that those who 
 Thou didst show forth her that bare Thee as a treasury of salvation, a fountain of incorruption, a pillar of strength, and a door of repentance unto those who cry aloud: O God of our fathers, blessed art Thou!
 *Troparion 4:*
 Vouchsafe to heal the bodily weaknesses and soul-afflicting ailments of those who with love draw near unto thy shelter, O Virgin Birthgiver of God, who didst bear Christ the Savior for us!
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Praise the King of heaven, Whom the angelic hosts hymn, and supremely exalt Him unto all ages![^691]
 *Troparion 1:*
 Despise not those who require the help that comes from thee, O Virgin, who hymn and supremely exalt thee unto ages!
@@ -135,7 +135,7 @@ Thou healest the infirmity of my soul and bodily pains, O Virgin, that I may glo
 Thou pourest forth the wealth of healings unto those who faithfully hymn thee, O Virgin, and supremely exalt thine ineffable childbearing!
 *Troparion 4:*
 Thou drivest away the assaults of temptations and the onslaughts of passions, O Virgin: therefore we hymn thee unto all ages!
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Truly we confess thee as the Mother of God, who through thee have been saved, O pure Virgin, magnifying thee with the bodiless choirs.[^692]
 *Troparion 1:*
 Turn not away from the stream of my tears, O Virgin, who didst bear Christ, Who hath taken away every tear from every face!
@@ -646,22 +646,22 @@ O all-pure Virgin, save us by thy prayers, stirring maternal compassion toward t
 
 ### Notes
 
-[^677]: Heirmos of Tone 2, Ode 1: "Traversing the untrodden, unfamiliar, unwetted pathway of the sea..." (Нетрѣ́нꙋ, неѡбы́чнꙋ, немо́креннѡ морскꙋ́ю ше́ствовавъ стезю̀...).
-[^678]: Heirmos of Tone 2, Ode 3: "The bow of the mighty is broken..." (Лꙋ́къ сокрꙋши́ся си́льныхъ...), citing 1 Samuel (1 Kingdoms LXX) 2:4.
-[^679]: Heirmos of Tone 2, Ode 4: "I heard, O Lord, Thy glorious dispensation..." (Оу҆слы́шахъ Гдⷭ҇и сла́вное твоѐ смотре́нїе...), echoing Habakkuk 3:2 LXX.
-[^680]: Heirmos of Tone 2, Ode 5: "The coal revealed to Isaiah..." (Оу҆́гль И҆са́їи проѧвле́нся...), referencing Isaiah 6:6.
-[^681]: Heirmos of Tone 2, Ode 6: "Having heard the voice of supplicatory words..." (Гла́съ глаго́лъ моле́бныхъ...).
-[^682]: Heirmos of Tone 2, Ode 7: "Luminaries were shown forth of old in the most philosophic youths..." (Свѣти́лища ꙗ҆ви́шася ѻ҆́троцы любомꙋ́дреннѣйшїи дре́вле...).
-[^683]: Heirmos of Tone 2, Ode 8: "Disregarding the golden likeness..." (Ѡ҆ подо́бїи зла́тѣ небре́гше требл҃же́ннїи ю҆́ноши...).
-[^684]: Heirmos of Tone 2, Ode 9: "Thou art all desire, Thou art all sweetness..." (Ве́сь є҆сѝ жела́нїе, ве́сь сла́дость...), referencing Song of Songs 5:16.
-[^685]: Heirmos of Tone 8, Ode 1: "Having traversed the water as dry land..." (Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ...), from the famous Supplicatory Canon (Paraklesis) to the Theotokos.
-[^686]: Heirmos of Tone 8, Ode 3: "O Lord, Supreme Creator of the heavenly vault..." (Нб҃снагѡ крꙋ́га верхотво́рче Гдⷭ҇и...).
-[^687]: Heirmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
-[^688]: Heirmos of Tone 8, Ode 5: "Enlighten us by Thy commandments, O Lord..." (Просвѣти́ на́съ повелѣ́нїи твои́ми Гдⷭ҇и...).
-[^689]: Heirmos of Tone 8, Ode 6: "I will pour out my prayer unto the Lord..." (Мл҃твꙋ пролїю̀ ко Гдⷭ҇ꙋ...), referencing Jonah 2:2–7.
-[^690]: Heirmos of Tone 8, Ode 7: "The youths who came from Judea in Babylon of old..." (Ѿ І҆ꙋде́и доше́дше ѻ҆́троцы...).
-[^691]: Heirmos of Tone 8, Ode 8: "Praise the King of heaven..." (Цр҃ѧ̀ нбⷭ҇наго, є҆го́же пою́тъ во́и А҆́гг҃лстїи...).
-[^692]: Heirmos of Tone 8, Ode 9: "Truly we confess thee as the Mother of God..." (Вои́стиннꙋ Бцⷣꙋ тѧ̀ и҆сповѣ́дꙋемъ...).
+[^677]: Irmos of Tone 2, Ode 1: "Traversing the untrodden, unfamiliar, unwetted pathway of the sea..." (Нетрѣ́нꙋ, неѡбы́чнꙋ, немо́креннѡ морскꙋ́ю ше́ствовавъ стезю̀...).
+[^678]: Irmos of Tone 2, Ode 3: "The bow of the mighty is broken..." (Лꙋ́къ сокрꙋши́ся си́льныхъ...), citing 1 Samuel (1 Kingdoms LXX) 2:4.
+[^679]: Irmos of Tone 2, Ode 4: "I heard, O Lord, Thy glorious dispensation..." (Оу҆слы́шахъ Гдⷭ҇и сла́вное твоѐ смотре́нїе...), echoing Habakkuk 3:2 LXX.
+[^680]: Irmos of Tone 2, Ode 5: "The coal revealed to Isaiah..." (Оу҆́гль И҆са́їи проѧвле́нся...), referencing Isaiah 6:6.
+[^681]: Irmos of Tone 2, Ode 6: "Having heard the voice of supplicatory words..." (Гла́съ глаго́лъ моле́бныхъ...).
+[^682]: Irmos of Tone 2, Ode 7: "Luminaries were shown forth of old in the most philosophic youths..." (Свѣти́лища ꙗ҆ви́шася ѻ҆́троцы любомꙋ́дреннѣйшїи дре́вле...).
+[^683]: Irmos of Tone 2, Ode 8: "Disregarding the golden likeness..." (Ѡ҆ подо́бїи зла́тѣ небре́гше требл҃же́ннїи ю҆́ноши...).
+[^684]: Irmos of Tone 2, Ode 9: "Thou art all desire, Thou art all sweetness..." (Ве́сь є҆сѝ жела́нїе, ве́сь сла́дость...), referencing Song of Songs 5:16.
+[^685]: Irmos of Tone 8, Ode 1: "Having traversed the water as dry land..." (Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ...), from the famous Supplicatory Canon (Paraklesis) to the Theotokos.
+[^686]: Irmos of Tone 8, Ode 3: "O Lord, Supreme Creator of the heavenly vault..." (Нб҃снагѡ крꙋ́га верхотво́рче Гдⷭ҇и...).
+[^687]: Irmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
+[^688]: Irmos of Tone 8, Ode 5: "Enlighten us by Thy commandments, O Lord..." (Просвѣти́ на́съ повелѣ́нїи твои́ми Гдⷭ҇и...).
+[^689]: Irmos of Tone 8, Ode 6: "I will pour out my prayer unto the Lord..." (Мл҃твꙋ пролїю̀ ко Гдⷭ҇ꙋ...), referencing Jonah 2:2–7.
+[^690]: Irmos of Tone 8, Ode 7: "The youths who came from Judea in Babylon of old..." (Ѿ І҆ꙋде́и доше́дше ѻ҆́троцы...).
+[^691]: Irmos of Tone 8, Ode 8: "Praise the King of heaven..." (Цр҃ѧ̀ нбⷭ҇наго, є҆го́же пою́тъ во́и А҆́гг҃лстїи...).
+[^692]: Irmos of Tone 8, Ode 9: "Truly we confess thee as the Mother of God..." (Вои́стиннꙋ Бцⷣꙋ тѧ̀ и҆сповѣ́дꙋемъ...).
 [^693]: Tone 1 Sunday Dogmatikon Theotokion at "Lord, I Have Cried": "The glory of all the world..." (Всемї́рнꙋю сла́вꙋ...).
 [^694]: Tone 1 Sunday Aposticha Theotokion: "Behold, the prophecy of Isaiah is fulfilled..." (Сѐ и҆спо́лнися И҆са́їино прорече́нїе...), referencing Isaiah 7:14.
 [^695]: Tone 2 Sunday Dogmatikon Theotokion at "Lord, I Have Cried": "The shadow of the Law passed away..." (Пре́йде сѣ́нь зако́ннаѧ...).

@@ -111,9 +111,9 @@ At that time: Jesus called unto Him His disciples, and gave them power against u
 
 *Stavrotheotokion:* Beholding Thee hanged, O Christ, She that bore Thee cried aloud: What is this strange mystery which in mind I behold, O Son? How dost Thou die in the flesh upon the Tree, hanged, O Life of all?
 
-*On Friday, Canon to the Cross and to the Mother of God, Tone 6. Ode 1. Heirmos:*
+*On Friday, Canon to the Cross and to the Mother of God, Tone 6. Ode 1. Irmos:*
 
-*Heirmos:* He Who of old covered the pursuing tyrant with the surge of the sea, the children of the saved buried beneath the earth; but let us, as the handmaidens, sing unto the Lord, for gloriously hath He been glorified!
+*Irmos:* He Who of old covered the pursuing tyrant with the surge of the sea, the children of the saved buried beneath the earth; but let us, as the handmaidens, sing unto the Lord, for gloriously hath He been glorified!
 
 *Troparion 1 (Cross):* By Thy Passion Thou hast honored dishonored human nature; therefore with fear we honor Thee, and we magnify Thy dominion, for gloriously hath He been glorified!
 
@@ -122,7 +122,7 @@ At that time: Jesus called unto Him His disciples, and gave them power against u
 *Martyricon:* The blood-drinking beasts ye truly conquered, O all-praised Martyrs, and the threatening of the fire ye quenched by the dew of God's grace![^315]
 
 === LEAF p278 ===
-*Another Canon to the Most Holy Theotokos, Tone 6. Ode 1. Heirmos: A helper and protector...*
+*Another Canon to the Most Holy Theotokos, Tone 6. Ode 1. Irmos: A helper and protector...*
 
 *Troparion 1 (Theotokos):* The overshadowed mountain, the Prophet Habakkuk foresaw in the Spirit; praying, O pure one, visit me shaken by passions, and from the net of death and troubling evils deliver me!
 
@@ -134,9 +134,9 @@ At that time: Jesus called unto Him His disciples, and gave them power against u
 
 *Katavasia:* A helper and protector was He unto me for salvation: this is my God, and I will glorify Him; the God of my father, and I will exalt Him, for gloriously hath He been glorified!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
-*Heirmos:* Thee, Who didst hang the whole earth unheld upon the waters, the creation beholding suspended upon Calvary was seized with terror, crying: There is none holy save Thee, O Lord!
+*Irmos:* Thee, Who didst hang the whole earth unheld upon the waters, the creation beholding suspended upon Calvary was seized with terror, crying: There is none holy save Thee, O Lord!
 
 *Troparion 1 (Cross):* Thee, Who didst hang the whole earth unheld upon the waters, raised upon the Tree and having Thy side pierced, the sun beholding was darkened, knowing Thee as enlightenment unto all the ends of the earth, O Lord!
 
@@ -147,7 +147,7 @@ At that time: Jesus called unto Him His disciples, and gave them power against u
 
 *Martyricon:* When the angelic hosts beheld the Martyrs slain for the Lamb and being cut limb from limb, they marveled how, being in the body, they conquered the incorporeal foes; and the passion-bearers received the crowns of victory!
 
-*Another Canon to the Mother of God. Ode 3. Heirmos: By Thee, O Christ, the heavens are established...*
+*Another Canon to the Mother of God. Ode 3. Irmos: By Thee, O Christ, the heavens are established...*
 
 *Troparion 1 (Theotokos):* Him Who is infinite in mercy and rich in bounties, God Who is merciful, O All-pure One, beseech to have mercy upon us afflicted!
 
@@ -159,9 +159,9 @@ At that time: Jesus called unto Him His disciples, and gave them power against u
 
 *Katavasia:* By Thee, O Christ, all the heavens are established, O Word of God and Power: they declare Thine ineffable glory, the work of Thine all-creating hand; for there is none holy save Thee, O Lord!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
-*Heirmos:* Foreseeing Thy divine dispensation upon the Cross, Habakkuk cried out in terror: Thou, O Good One, hast cut down the might of the strong, promising to hades as Almighty!
+*Irmos:* Foreseeing Thy divine dispensation upon the Cross, Habakkuk cried out in terror: Thou, O Good One, hast cut down the might of the strong, promising to hades as Almighty!
 
 *Troparion 1 (Cross):* Having stretched out Thy hands, O Lord, the net of the enemy did not hold...[^317]
 
@@ -172,7 +172,7 @@ At that time: Jesus called unto Him His disciples, and gave them power against u
 
 *Martyricon:* Having received the beloved divine fire in your rational soul, O wise ones, ye quenched the fire of godlessness; shining forth as Christ's archers, ye were shown forth radiant!
 
-*Another Canon to the Mother of God. Ode 4. Heirmos: The Prophet having heard...*
+*Another Canon to the Mother of God. Ode 4. Irmos: The Prophet having heard...*
 
 *Troparion 1 (Theotokos):* Beyond word thou didst bear the Word of the Father, Who looses the irrationality of men; entreat Him diligently, O only Virgin, to set free him that is enslaved to irrational passions!
 
@@ -184,6 +184,6 @@ At that time: Jesus called unto Him His disciples, and gave them power against u
 
 *Katavasia:* The Prophet, having heard of Thy coming, O Lord, was afraid that Thou shouldst be born of a Virgin and appear unto men, and he said: I have heard Thy report, and was afraid; glory to Thy power, O Lord!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
-*Heirmos:* Thy manifestation, O Christ, which mercifully came to pass toward us, Isaiah beholding as the unwaning Light, rising early from the night [cried aloud]...[^318]
+*Irmos:* Thy manifestation, O Christ, which mercifully came to pass toward us, Isaiah beholding as the unwaning Light, rising early from the night [cried aloud]...[^318]

@@ -14,7 +14,7 @@ Thou hast been the chamber of the Holy Spirit, O Mother of God, from whom the Ma
 *The entire service is of the Feast, except for the Polyeleos, the Gradual Antiphons, and the Gospel. The Great Doxology. The First Hour, and the Dismissal. The service of the saint of the day is chanted at Compline (see on fol. 497).*
 
 *On Saturday of the same week, at the Liturgy:*  
-*At the Beatitudes, a Four-Ode Canon[^1038]: Tone 6, Ode 6, Heirmos: The sea of life...*  
+*At the Beatitudes, a Four-Ode Canon[^1038]: Tone 6, Ode 6, Irmos: The sea of life...*  
 *Troparion:*  
 Thou didst beforehand work the sanctification of gifts in the apostolic hosts, enlightening them with the lightning-flashes of the Godhead, O Holy Spirit, and building them into a habitation of holiness!
 
@@ -27,7 +27,7 @@ Being lifted up from the earth by reason of divine virtues, the apostles of Chri
 *Theotokion:*  
 The Holy Spirit, having come upon thee, O honorable temple of virginity, fashioned from afar an all-holy house for the Son of the Most High, O blessed one!
 
-*Ode 7. Heirmos: He Who made the furnace sprinkle dew...*  
+*Ode 7. Irmos: He Who made the furnace sprinkle dew...*  
 *Troparion:*  
 The unoriginate Father and Begetter, and the one Son before the ages, and the proceeding Holy Spirit, we the faithful harmoniously glorify unceasingly: Blessed is the God of our fathers!
 
@@ -40,7 +40,7 @@ With the heavens shaken by Thy co-honored Spirit, Thou hast established Thy disc
 *Theotokion:*  
 By the incarnation of the Word, honoring the divine Light, the Holy Spirit overshadowed thee, O most pure one, and brightly fashioned thee a divine ark: Blessed art thou who didst bear God in the flesh!
 
-*Ode 8. Heirmos: Out of the flame for the saints...*  
+*Ode 8. Irmos: Out of the flame for the saints...*  
 *Troparion:*  
 Him Who ineffably proceeds from the Father and rests inconfusedly upon the Son, the honorable and all-powerful Spirit, we exalt above all unto the ages!
 
@@ -53,7 +53,7 @@ Thou Who didst call those dwelling in the graves and dost renew the face of all 
 *Theotokion:*  
 Thou wast revealed as an earthly heaven, O pure one, having contained the Heavenly Word in thy womb, whereby He approached holy ones in the flesh upon the earth, Whom we exalt above all unto the ages!
 
-*Ode 9. Heirmos: God cannot be seen by men...*
+*Ode 9. Irmos: God cannot be seen by men...*
 
 === LEAF p422 ===
 *Troparion:*  
@@ -237,9 +237,9 @@ Through the Holy Spirit, as by a single cause, all things are held together in p
 
 === LEAF p428 ===
 *Having beheld the Resurrection of Christ... Psalm 50. Through the prayers of the holy Apostles... and: Through the prayers of the Mother of God... Sticheron: Jesus, having risen from the tomb...*  
-*Three Canons: of the Resurrection with its Heirmos, for 4; the second Resurrection Canon, for 2; of the Mother of God, for 2; and of All Saints, for 6.*
+*Three Canons: of the Resurrection with its Irmos, for 4; the second Resurrection Canon, for 2; of the Mother of God, for 2; and of All Saints, for 6.*
 
-*Canon of the Resurrection, Tone 8, Ode 1. Heirmos:*  
+*Canon of the Resurrection, Tone 8, Ode 1. Irmos:*  
 *Having armed Pharaoh, the wonder-working rod of Moses submerged him of old, striking the sea crosswise and dividing it; but it saved Israel that fled on foot, as they sent up a hymn unto God!*
 
 *Troparion:*  
@@ -251,14 +251,14 @@ How magnificent the angel now appeared unto the women, bearing bright and natura
 *Theotokion:*  
 Glorious things were spoken of thee from generation to generation, O Mary Mother of God, who didst contain God the Word in thy womb, remaining pure: therefore we all honor thee, our true protection after God!
 
-*Second Canon of the Resurrection, Ode 1. Heirmos: Having traversed the water...*  
+*Second Canon of the Resurrection, Ode 1. Irmos: Having traversed the water...*  
 *Troparion:*  
 The gates of weeping were affrighted, and the gatekeepers of Hades trembled, beholding Him Who is on high above all nature descend into the nethermost parts!
 
 *Troparion:*  
 The angelic ranks marveled, beholding fallen human nature, which had been shut up in the nethermost parts of the earth, seated upon the Father's throne!
 
-*Another Canon to the Most Holy Mother of God, Ode 1. Heirmos: Let us sing unto the Lord...*  
+*Another Canon to the Most Holy Mother of God, Ode 1. Irmos: Let us sing unto the Lord...*  
 *Troparion:*  
 O most pure Mother of God, who supernaturally didst bear the co-eternal and all-divine Word made flesh, we sing unto thee!
 
@@ -266,7 +266,7 @@ O most pure Mother of God, who supernaturally didst bear the co-eternal and all-
 O Virgin, who didst bud forth Christ the life-bearing Cluster of Grapes, dripping sweetness of salvation unto all the world, thou hast borne Him!
 
 *Canon of All Saints, whereof the acrostic is: TON HAGION PANTON POLYONYMA TAGMATA MELPO, which is: I hymn the many-named ranks of all the saints.[^1049] By John of Damascus.*  
-*Tone 8, Ode 1. Heirmos: Having armed Pharaoh...*  
+*Tone 8, Ode 1. Irmos: Having armed Pharaoh...*  
 *Troparion:*  
 As I hymn the ranks of Thy saints, I pray that my soul may be illuminated by Thy light through their prayers; for Thou art the unapproachable Light, driving away the darkness of ignorance, O Word of God, Giver of light, O Christ! *(Twice)*
 
@@ -285,7 +285,7 @@ Having assumed a manly resolve, O all-pure Virgin, the holy maidens firmly follo
 
 *Katavasia: I shall open my mouth...*
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 *Thou Who in the beginning didst establish the heavens by understanding, and didst found the earth upon the waters: establish me upon the rock of the Church, O Christ, for there is none holy save Thee, O only Lover of mankind!*
 
 === LEAF p429 ===
@@ -298,21 +298,21 @@ The light of the Resurrection shone forth unto those sitting in darkness and the
 *Theotokion:*  
 Thou hast been shown higher than the Cherubim and Seraphim, O Mother of God; for thou alone, O undefiled one, didst receive the uncontainable God in thy womb: therefore all we the faithful bless thee, O pure one, in hymns!
 
-*Second Canon, Ode 3. Heirmos: O Lord, Builder of the vault of heaven...*  
+*Second Canon, Ode 3. Irmos: O Lord, Builder of the vault of heaven...*  
 *Troparion:*  
 Him that previously was disobedient to the commandment of the Lord, Thou didst bring near unto Thyself Who didst create me; taking his form upon Thyself and instructing him by Thine own obedience, Thou hast restored him by Thy crucifixion!
 
 *Troparion:*  
 Foreseeing all things by Thy wisdom, O Lord, and having established the nethermost parts by understanding, Thou didst not deem it unworthy by Thy descent, O Word of God, to raise up him who was fashioned according to Thine image!
 
-*Third Canon, Ode 3. Heirmos: Thou art the affirmation...*  
+*Third Canon, Ode 3. Irmos: Thou art the affirmation...*  
 *Troparion:*  
 Grant us help by thy prayers, O all-pure one, repelling the assaults of grievous adversities!
 
 *Troparion:*  
 Thou hast been the restoration of Eve our foremother, having given birth to the Prince of Life for the world, Christ, O Mother of God!
 
-*Fourth Canon (All Saints), Ode 3. Heirmos: The heavens were established...*  
+*Fourth Canon (All Saints), Ode 3. Irmos: The heavens were established...*  
 *Troparion:*  
 Holily robed as hierarchs and pastors, and having pastored Thy rational flock in a manner pleasing to Thee, O Christ, they worthily adorned the word of teaching, being truly enriched from above! *(Twice)*
 
@@ -335,7 +335,7 @@ Celebrating the holy memory of the Forefathers, Fathers, Patriarchs, Apostles, M
 *Both now... Theotokion:*  
 Heavenly Gate and Ark, All-Holy Mountain, and radiant Cloud, unburnt Bush of sufferings, rational Paradise and restoration of Eve, great vessel of the whole universe; for salvation was wrought in thee for the world, and remission of ancient transgressions: therefore we cry unto thee: Entreat Christ God to grant remission of sins unto those who piously worship thy most holy childbearing!
 
-*Ode 4. Heirmos: Thou art my Lord, O Christ, Thou art my strength...*
+*Ode 4. Irmos: Thou art my Lord, O Christ, Thou art my strength...*
 
 === LEAF p430 ===
 *leaving not the Father's bosom, visiting our poverty according to Thy mercy: therefore with the Prophet Habakkuk I cry: Glory to Thy power, O Lover of mankind!*
@@ -349,21 +349,21 @@ Who that beholds, O Master, doth not now marvel at Thee Who hast destroyed death
 *Theotokion:*  
 Thou art the boast of the faithful, O unwedded Bride; thou art the intercessor, thou art the refuge of Christians, a wall and a haven; for thou dost bear supplications unto thy Son, O all-blameless one, and dost save from perils those who acknowledge thee in faith and love as the pure Mother of God!
 
-*Second Canon, Ode 4. Heirmos: I have heard, O Lord...*  
+*Second Canon, Ode 4. Irmos: I have heard, O Lord...*  
 *Troparion:*  
 The children of the lawless nailed Thee upon the Cross, O Christ God; whereby Thou hast saved those who glorify Thy sufferings, as Thou art merciful!
 
 *Troparion:*  
 Having risen from the tomb, Thou didst raise with Thyself all the dead that were in Hades; and Thou didst enlighten them, as Thou art compassionate, who glorify Thy Resurrection!
 
-*Third Canon, Ode 4. The same Heirmos.*  
+*Third Canon, Ode 4. The same Irmos.*  
 *Troparion:*  
 The bush that sprouted with living branches and remained unburnt, the heaven that gives life unto the world: O Mother of God, save those who sing unto thee!
 
 *Troparion:*  
 Enlightened, we all praise thee as Mother of God, O all-pure one: for thou hast ever given birth to the Sun of Righteousness, O Virgin!
 
-*Fourth Canon (All Saints), Ode 4. Heirmos: Thou art my Lord, O Christ...*  
+*Fourth Canon (All Saints), Ode 4. Irmos: Thou art my Lord, O Christ...*  
 *Troparion:*  
 The assembly of Thy saints was gathered together for the sake of Thy love, enjoying Thee; and truly and purely in gladness their unbroken choir celebrates with the angels, through Thee, the Cause, the God of all, and the Lord! *(Twice)*
 
@@ -380,7 +380,7 @@ As the champions of Christ, O martyrs, ye steadfastly and bravely endured extrem
 *Both now... Theotokion:*  
 Thou hast been the Bride of God, O Mother of God; for thou hast bodily borne for us His pre-eternal Word: in Whom the holy women also lived, and being adorned through thee with all-various honors, they corrected the fall of our foremother!
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 *Why hast Thou cast me off from Thy presence, O Light unwaning, and alien darkness hath covered me, the wretched one? But turn me and guide my steps unto the light of Thy commandments, I pray Thee![^1050]*
 
 *Troparion:*  

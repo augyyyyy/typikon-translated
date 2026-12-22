@@ -69,9 +69,9 @@ Rejoice, thou that receivedst the joy of the world from the angel! Rejoice, thou
 *After Psalm 50, Sticheron, Tone 8:*
 Let every tongue be moved unto the praising of the fair bride of Christ, the pure dove gilded by the Holy Spirit: for having loved the wilderness life, she became a converser with angels, the boast of virgins, whom the angels praised, and we, the human generations, calling her blessed, cry aloud: Rejoice, O protectress of those in perils, and haven of the tempest-tossed, O all-blessed Parasceve! For thou didst follow Christ thy Bridegroom, Who grants great mercy unto the world.[^532]
 
-*Canon of the Theotokos with the Heirmos on 6; and two canons of the venerable woman on 8.*
+*Canon of the Theotokos with the Irmos on 6; and two canons of the venerable woman on 8.*
 
-*Tone 6. Ode 1. Heirmos:*
+*Tone 6. Ode 1. Irmos:*
 Having traversed the deep on foot as on dry land, Israel, beholding the pursuer Pharaoh engulfed, cried aloud: Let us sing a song of victory unto God![^533]
 
 *Troparia:*
@@ -86,7 +86,7 @@ Having illumined thy soul with divine radiances, O Parasceve, thou didst burn up
 *Theotokion:*
 With the radiant beams of Thy Son, O Birthgiver of God, enlighten my darkened soul, and by thy mediations, O pure one, calm the turmoil of passions.
 
-*Second Canon, Tone 8. Ode 1. Heirmos:*
+*Second Canon, Tone 8. Ode 1. Irmos:*
 Having traversed the water as dry land, and escaped the Egyptian malice, the Israelite cried aloud: Unto our Redeemer and God let us sing![^534]
 
 *Troparia:*
@@ -101,7 +101,7 @@ The angelic ranks and the human generations praise thee unceasingly, O unwedded 
 
 *Katavasia: "I shall open my mouth."*
 
-*Canon 1. Ode 3. Heirmos:*
+*Canon 1. Ode 3. Irmos:*
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.[^535]
 
 *Troparia:*
@@ -114,7 +114,7 @@ Thou didst ascend unto the mountain of divine virtues, O Parasceve, and having e
 *Theotokion:*
 Behold, the ladder of Jacob, which he once saw set up, upon which God was confirmed, was shown forth light-bearing and pure, being a Virgin.
 
-*Canon 2. Ode 3. Heirmos:*
+*Canon 2. Ode 3. Irmos:*
 Thou art the establishment of those that flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.[^536]
 
 === LEAF p156 === (Fol. 77)
@@ -137,7 +137,7 @@ Stretching forth thine all-pure hands, O Virgin Mother, shelter those who hope i
 *Stavrotheotokion:*
 Beholding Thy Son lifted up upon the Tree, O all-pure one, torn in maternal womb, sorrowfully didst thou cry aloud: Woe is me! How hast Thou set, O my timeless Light?[^538]
 
-*Canon 1. Ode 4. Heirmos:*
+*Canon 1. Ode 4. Irmos:*
 Christ is my power, God and Lord, the venerable Church godly sings, crying aloud from a pure mind, keeping festival in the Lord.[^539]
 
 *Troparia:*
@@ -150,7 +150,7 @@ Shining with the righteous deeds of life, O glorious one, thou wast shown forth 
 *Theotokion:*
 An all-radiant lampstand, a divine table, a dwelling of God, an ark, and a rod that blossomed forth Christ unto the world, hast thou appeared, O Virgin Mother.
 
-*Canon 2. Ode 4. Heirmos:*
+*Canon 2. Ode 4. Irmos:*
 I heard, O Lord, the mystery of Thy dispensation; I considered Thy works, and glorified Thy Godhead.[^540]
 
 *Troparion:*
@@ -165,7 +165,7 @@ By all-night vigilance, and fervent prayers and groanings, thou didst wither the
 *Theotokion:*
 Christ, Whom thou didst bear, O all-pure Virgin: pray Him to grant remission of transgressions unto thy servants.
 
-*Canon 1. Ode 5. Heirmos:*
+*Canon 1. Ode 5. Irmos:*
 With Thy divine light, O Good One, enlighten with love the souls of those who rise early at dawn unto Thee, I pray Thee, that they may know Thee, O Word of God, as the true God, Who callest them from the darkness of sin.[^541]
 
 *Troparia:*
@@ -178,7 +178,7 @@ Thou wast shown forth, O mother Parasceve, radiant with light: a guide of the wa
 *Theotokion:*
 The beauty of Jacob, which God loved and chose to dwell in, the glory of earthborn and refuge of sinners, hast thou appeared, O Birthgiver of God.
 
-*Canon 2. Ode 5. Heirmos:*
+*Canon 2. Ode 5. Irmos:*
 Rising early at dawn, we cry aloud unto Thee: O Lord, save us! For Thou art our God, besides Thee we know no other.[^542]
 
 *Troparia:*
@@ -191,7 +191,7 @@ They buried thy body as incorruptible: for as one bodiless didst thou live, O br
 *Theotokion:*
 We hymn thee as Virgin after childbirth, O Birthgiver of God: for in the flesh thou didst bear God unto the world.
 
-*Canon 1. Ode 6. Heirmos:*
+*Canon 1. Ode 6. Irmos:*
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven I cry aloud unto Thee: Lead up my life from corruption, O Most Merciful One![^543]
 
 *Troparion:*
@@ -207,7 +207,7 @@ The inscribed, all-honorable, and holy icon dost thou lovingly kiss; and the wri
 *Theotokion:*
 God, Who by His will constituted all things and sustains the universe, is held in the depiction of the body in thine arms, O all-pure one, He Who by His divine essence is uncircumscribed.
 
-*Canon 2. Ode 6. Heirmos:*
+*Canon 2. Ode 6. Irmos:*
 I will pour out my prayer unto the Lord, and unto Him will I declare my griefs; for my soul is filled with evils, and my life has drawn near unto Hades; and like Jonah I pray: Lead me up from corruption, O God![^545]
 
 *Troparia:*
@@ -229,7 +229,7 @@ Come, ye assembly of ascetics; come, ye lovers of purity; come, ye feast-lovers 
 === LEAF p159 ===
 ...healings: for she has found the grace of wonders by the divine decree!
 
-*Canon 1. Ode 7. Heirmos:*
+*Canon 1. Ode 7. Irmos:*
 The Angel made the furnace pour forth dew for the holy Children, but the command of God consuming the Chaldeans persuaded the tyrant to cry: Blessed art Thou, O God of our fathers![^549]
 
 *Troparia:*
@@ -242,7 +242,7 @@ With the rivers of thy honey-flowing words, O Parasceve, thou fillest with divin
 *Theotokion:*
 A great mystery was wrought in thee, O Virgin Mother: the Son of God was incarnate of thy womb and appeared unto all; unto Whom rejoicing we sing: Blessed art Thou, O God of our fathers!
 
-*Canon 2. Ode 7. Heirmos:*
+*Canon 2. Ode 7. Irmos:*
 The Hebrew Children boldly trampled upon the flame in the furnace and changed the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages![^550]
 
 *Troparia:*
@@ -255,7 +255,7 @@ Thou art found to be a restoration of the lame, O mother: for he who limped in h
 *Theotokion:*
 Behold, her whom the great Isaiah foretold through the Holy Spirit: having conceived God in thy womb, thou didst give birth, and blessed is the fruit of thy womb, O all-pure one!
 
-*Canon 1. Ode 8. Heirmos:*
+*Canon 1. Ode 8. Irmos:*
 Out of the flame didst Thou pour forth dew for the venerable ones, and by water didst Thou burn up the sacrifice of the righteous: for Thou doest all things, O Christ, simply by willing them; Thee do we supremely exalt unto all ages![^552]`
 
 *Troparia:*
@@ -271,7 +271,7 @@ A vessel of the myrrh of the All-Holy Spirit didst Thou appear, O mother, by the
 *Theotokion:*
 A fertile mountain of God, which the Prophet David anciently made clear under prophetic inspiration, wast thou shown forth, O Virgin, from which was cut out the cornerstone Christ, and He shattered the power of idols: Whom unceasingly we hymn and supremely exalt unto all ages.
 
-*Canon 2. Ode 8. Heirmos:*
+*Canon 2. Ode 8. Irmos:*
 The Heavenly King, Whom the angelic hosts hymn, praise ye and supremely exalt unto all ages![^553]
 
 *Troparia:*
@@ -284,7 +284,7 @@ Unto him that was paralyzed for many years, the precious one granted healing of 
 *Theotokion:*
 The Lord Who descended from heaven and dwelt in the virginal womb: hymn and supremely exalt Him unto all ages!
 
-*Canon 1. Ode 9. Heirmos:*
+*Canon 1. Ode 9. Irmos:*
 It is impossible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the Word Incarnate was shown forth unto men: Whom magnifying with the heavenly hosts, we call thee blessed.[^555]
 
 *Troparia:*

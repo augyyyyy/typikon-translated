@@ -27,7 +27,7 @@ After **"It is truly right"**: the Kontakion to the Saint, **"Glory... Now and f
 1. At **"God is the Lord"**: the Troparion of the Indiction twice, **"Glory..."** to the Saint, **"Now and forever..."** the Synaxis of the Mother of God.
 2. After the 1st Kathisma-Reading: the Sessional Hymn of the Indiction, **"Glory..."** to the Saint, **"Now and forever..."** of the Indiction.
 3. After the 2nd Kathisma-Reading: the Sessional Hymn to the Saint, **"Glory..."** to Callista, **"Now and forever..."** the Theotokion; and immediately Psalm 50 and the Canon.
-4. Three Canons, on 14: of the Indiction with the Heirmos on 6, and of the Martyrs on 4, and to the Saint on 4. The Katavasia of the row: **"A cross did Moses trace"** (*Кре́стъ начерта́въ*). — After the 3rd Ode, the Sessional Hymn of the Indiction, and to the Saint, **"Glory..."** to the Martyrs, **"Now and forever..."** the Theotokion; after the 6th, the Kontakion-Ikos to the Saint; after the 9th, the Exaposteilarion of the Indiction, **"Glory..."** to the Saint, **"Now and forever..."** of the Indiction.
+4. Three Canons, on 14: of the Indiction with the Irmos on 6, and of the Martyrs on 4, and to the Saint on 4. The Katavasia of the row: **"A cross did Moses trace"** (*Кре́стъ начерта́въ*). — After the 3rd Ode, the Sessional Hymn of the Indiction, and to the Saint, **"Glory..."** to the Martyrs, **"Now and forever..."** the Theotokion; after the 6th, the Kontakion-Ikos to the Saint; after the 9th, the Exaposteilarion of the Indiction, **"Glory..."** to the Saint, **"Now and forever..."** of the Indiction.
 5. At the Praises (*Хвали́техъ*), 4 Stichera, all to the Indiction; **"Glory..."** to the Saint, **"Now and forever..."** to the Indiction.
 6. After the Great Doxology: the Troparion of the Indiction, **"Glory..."** to the Saint, **"Now and forever..."** of the Synaxis.[^245]
 7. The Great Dismissal, with the commemorations of the Saints, as at Vespers.
@@ -57,7 +57,7 @@ After **"It is truly right,"** the Kontakion to the Saint, **"Glory... Now and f
 **At Great Matins**
 1. At **"God is the Lord"**: the Resurrectional Troparion twice, **"Glory..."** to the Saint, **"Now and forever..."** to the Indiction.
 2. After the Kathisma-Readings: the Sessional Hymns of the Oktoechos, and all the rest even unto the Canon, Resurrectional as usual.
-3. Four Canons, on 14: that is, of the Oktoechos, Resurrectional with the Heirmos on 4, and Marian on 2; then of the Menaion, of the Indiction on 4, and to the Saint on 4. The Katavasia of the row: **"A cross did Moses trace"** (*Кре́стъ начерта́въ*). After the 3rd Ode, the Kontakion of the Indiction, and the Kontakion-Ikos to the Saint; then the Sessional Hymn to the Saint twice, **"Glory... Now and forever..."** of the Indiction; after the 6th, the Resurrectional Kontakion-Ikos; after the 9th, the Resurrectional Exaposteilarion, **"Glory..."** to the Saint, **"Now and forever..."** to the Indiction.
+3. Four Canons, on 14: that is, of the Oktoechos, Resurrectional with the Irmos on 4, and Marian on 2; then of the Menaion, of the Indiction on 4, and to the Saint on 4. The Katavasia of the row: **"A cross did Moses trace"** (*Кре́стъ начерта́въ*). After the 3rd Ode, the Kontakion of the Indiction, and the Kontakion-Ikos to the Saint; then the Sessional Hymn to the Saint twice, **"Glory... Now and forever..."** of the Indiction; after the 6th, the Resurrectional Kontakion-Ikos; after the 9th, the Resurrectional Exaposteilarion, **"Glory..."** to the Saint, **"Now and forever..."** to the Indiction.
 4. At the Praises (*Хвали́техъ*), 8 Stichera: 4 Resurrectional; and of the Indiction 3, the third with its own refrain; and to the Saint 1, with his refrain; **"Glory..."** the Gospel Sticheron, **"Now and forever..." "Most blessed art thou"** (*Преблагослове́нна есѝ*).
 5. After the Great Doxology, one of the two usual Resurrectional Troparia.
 6. The Great Dismissal, with the commemorations as at Vespers.
@@ -79,7 +79,7 @@ At all [the Hours], the Resurrectional Troparion; then **"Glory..."** at the 1st
 
 **A. In the Forefeast of the Nativity of the Most Holy Mother of God**
 1. After the Entrance, the Troparion; **"Glory... Now and forever..."** the Kontakion of the Forefeast.
-2. The Prokimenon-Alleluia and Epistle-Gospel of the Saturday before the Exaltation (then the Epistle-Gospel of the row, according to the Slavonic Typika alone); the Communion Hymn of the day of the week.[^248]
+2. The Prokeimenon-Alleluia and Epistle-Gospel of the Saturday before the Exaltation (then the Epistle-Gospel of the row, according to the Slavonic Typika alone); the Communion Hymn of the day of the week.[^248]
 
 **B. On the Feast of the Nativity of the Most Holy Mother of God**
 The Saturday is transferred to the Forefeast of the Exaltation (September 13). Seek the Order below in Case E.
@@ -89,11 +89,11 @@ All things as above in the Forefeast; only the Communion Hymn of the Feast.
 
 **D. At the Apodosis of the Feast of the Nativity of the Most Holy Mother of God**
 1. After the Entrance, the Troparion; **"Glory... Now and forever..."** the Kontakion of the Feast.
-2. The Prokimenon, Alleluia, and Communion Hymn of the Feast alone (of the Saturday is omitted); the Epistle-Gospel first of the Saturday before the Exaltation, then of the Feast.[^249]
+2. The Prokeimenon, Alleluia, and Communion Hymn of the Feast alone (of the Saturday is omitted); the Epistle-Gospel first of the Saturday before the Exaltation, then of the Feast.[^249]
 
 <sup class="folio-badge">[p. 131]</sup> **E. In the Forefeast of the Exaltation**
 1. After the Entrance, the Troparion of the Dedication, and of the Forefeast; **"Glory... Now and forever..."** the Kontakion of the Dedication. If, however, in thy edition there be also a Kontakion of the Forefeast, then there will be: **"Glory..."** the Kontakion of the Dedication, **"Now and forever..."** of the Forefeast.
-2. The Prokimenon, Alleluia, and Communion Hymn of the Dedication alone (of the Saturday is omitted). The Epistle-Gospel first of the Dedication, then of the Saturday before the Exaltation. The Communion Hymn of the Dedication.[^250]
+2. The Prokeimenon, Alleluia, and Communion Hymn of the Dedication alone (of the Saturday is omitted). The Epistle-Gospel first of the Dedication, then of the Saturday before the Exaltation. The Communion Hymn of the Dedication.[^250]
 
 **Order of Sunday Before the Exaltation**
 
@@ -101,11 +101,11 @@ All things as above in the Forefeast; only the Communion Hymn of the Feast.
 
 **A. In the Forefeast of the Nativity of the Most Holy Mother of God**
 1. After the Entrance, the Resurrectional Troparion and of the Forefeast; **"Glory..."** the Resurrectional Kontakion, **"Now and forever..."** the Kontakion of the Forefeast.
-2. The Prokimenon and Alleluia of the Sunday before the Exaltation (the Resurrectional is omitted). The Epistle-Gospel of the Sunday before the Exaltation (and the row of the Sunday under the pericope); the Communion Hymn: **"Praise the Lord"** (*Хвали́те*).[^251]
+2. The Prokeimenon and Alleluia of the Sunday before the Exaltation (the Resurrectional is omitted). The Epistle-Gospel of the Sunday before the Exaltation (and the row of the Sunday under the pericope); the Communion Hymn: **"Praise the Lord"** (*Хвали́те*).[^251]
 
 **B. On the Feast of the Nativity of the Most Holy Mother of God**
 1. After the Entrance, the Resurrectional Troparion and of the Feast; **"Glory..."** the Resurrectional Kontakion, **"Now and forever..."** of the Feast.
-2. The Prokimenon and Alleluia first of the Sunday before the Exaltation, then of the Feast (the Resurrectional of the Tone is omitted).
+2. The Prokeimenon and Alleluia first of the Sunday before the Exaltation, then of the Feast (the Resurrectional of the Tone is omitted).
 
 <sup class="folio-badge">[p. 132]</sup> The Epistle-Gospel first of the Sunday before the Exaltation (and the row under the pericope), then to the Feast. The Communion Hymn: **"Praise the Lord"** (*Хвали́те*), and of the Feast.[^252]
 
@@ -126,7 +126,7 @@ All things even as above in the Forefeast; only the Communion Hymn: **"Praise th
 **At Great Vespers**
 1. The Kathisma of the row (and not **"Blessed is the man"**).
 2. At **"Lord, I have cried,"** 6 Stichera: to the Dedication, 3; and to the Saint, 3; **"Glory..."** to the Dedication, **"Now and forever..."** of the Forefeast. (On Friday evening, **"Now and forever..."** the 1st Theotokion of the current Tone [the Dogmatikon]).
-3. The Prokimenon of the day, and three Readings of the Dedication.
+3. The Prokeimenon of the day, and three Readings of the Dedication.
 4. The Aposticha of the Forefeast; only the Doxastikon of the Dedication.
 5. After the Trisagion, the Troparion of the Dedication, **"Glory..."** to the Saint, **"Now and forever..."** of the Forefeast.
 6. The Great Dismissal, with the commemoration of the Saint.
@@ -166,7 +166,7 @@ After **"It is truly right,"** the Kontakion of the Dedication, **"Glory... Now 
 **At Great Matins**
 1. At **"God is the Lord"**: the Resurrectional Troparion twice, **"Glory..."** of the Dedication, **"Now and forever..."** of the Forefeast.
 2. All the rest unto the Canon, Resurrectional; only in place of the Resurrectional Theotokia Sessional Hymns, the Sessional Hymns of the Dedication are sung.
-3. Four Canons, on 14: the Resurrectional with the Heirmos on 4, and Marian on 2, and of the Dedication on 4, and of the Forefeast on 4. — The Katavasia of the row: **"A cross did Moses trace"** (*Кре́стъ начерта́въ*). After the 3rd Ode, the Kontakion-Ikos and Sessional Hymn of the Dedication, **"Glory... Now and forever..."** the Sessional Hymn of the Forefeast; after the 6th, the Resurrectional Kontakion-Ikos; after the 9th, the Resurrectional Exaposteilarion, **"Glory..."** of the Dedication, **"Now and forever..."** of the Forefeast.
+3. Four Canons, on 14: the Resurrectional with the Irmos on 4, and Marian on 2, and of the Dedication on 4, and of the Forefeast on 4. — The Katavasia of the row: **"A cross did Moses trace"** (*Кре́стъ начерта́въ*). After the 3rd Ode, the Kontakion-Ikos and Sessional Hymn of the Dedication, **"Glory... Now and forever..."** the Sessional Hymn of the Forefeast; after the 6th, the Resurrectional Kontakion-Ikos; after the 9th, the Resurrectional Exaposteilarion, **"Glory..."** of the Dedication, **"Now and forever..."** of the Forefeast.
 4. At the Praises (*Хвали́техъ*), 8 Stichera: 4 Resurrectional, and 4 of the Dedication with two proper refrains; **"Glory..."** the Gospel Sticheron, **"Now and forever..." "Most blessed art thou"** (*Преблагослове́нна есѝ*).
 
 <sup class="folio-badge">[p. 136]</sup> 5. After the Great Doxology, one of the two usual Resurrectional Troparia.
@@ -177,7 +177,7 @@ At all [the Hours], the Resurrectional Troparion; then **"Glory..."** at the 1st
 
 **At the Divine Liturgy**
 1. After the Entrance, the Resurrectional Troparion, and of the Dedication, and of the Forefeast; the Resurrectional Kontakion, **"Glory..."** of the Dedication, **"Now and forever..."** of the Forefeast.
-2. The Prokimenon, Alleluia, Epistle, and Gospel first of the Sunday before the Exaltation (the Epistle-Gospel of the row under the pericope), then of the Dedication; the Communion Hymn: **"Praise the Lord"** (*Хвали́те*), and of the Dedication.
+2. The Prokeimenon, Alleluia, Epistle, and Gospel first of the Sunday before the Exaltation (the Epistle-Gospel of the row under the pericope), then of the Dedication; the Communion Hymn: **"Praise the Lord"** (*Хвали́те*), and of the Dedication.
 
 **September 14**
 **The Universal Exaltation of the Precious Cross**
@@ -217,10 +217,10 @@ Epistle and Gospel of the Saturday after the Exaltation (the pericope of the day
 
 **Sunday after the Exaltation**
 **At the Liturgy**
-1. Prokimenon and Alleluia of the Feast.
+1. Prokeimenon and Alleluia of the Feast.
 2. Epistle and Gospel of the Sunday after the Exaltation.
 3. Kinonikon: *Praise the Lord* and of the Feast.[^270]  
-*Note.* If a Polyeleos Saint occurs, there is the Troparion: Resurrectional, and of the Feast, and of the Saint; Kontakion: Resurrectional, *Glory...* of the Saint, *Now and forever...* of the Feast. Prokimenon and Alleluia: Resurrectional of the Tone, and of the Saint. Epistle and Gospel of the Sunday after the Exaltation, then of the Saint. Kinonikon: *Praise the Lord*, and of the Saint.[^271]
+*Note.* If a Polyeleos Saint occurs, there is the Troparion: Resurrectional, and of the Feast, and of the Saint; Kontakion: Resurrectional, *Glory...* of the Saint, *Now and forever...* of the Feast. Prokeimenon and Alleluia: Resurrectional of the Tone, and of the Saint. Epistle and Gospel of the Sunday after the Exaltation, then of the Saint. Kinonikon: *Praise the Lord*, and of the Saint.[^271]
 
 **At the Apodosis of the Feast of the Exaltation**
 **The Removal of the Precious Cross from the Tetrapod**
@@ -272,9 +272,9 @@ If, however, there is no Vigil, then at Compline after the Trisagion, the Kontak
 **At Matins**
 1. At *God is the Lord*: Troparion of the Earthquake twice, *Glory...* of the Saint, *Now and forever...* of the Earthquake.
 2. After the Kathismata, all Sessional Hymns of the Saint only.
-3. Polyeleos of the Saint, then Megalynarion and Sessional Hymn of the Saint; Anavathmoi: 1st Antiphon of Tone 4; Prokimenon, Alleluia, Gospel, and Sticheron after Psalm 50 of the Saint only.
+3. Polyeleos of the Saint, then Megalynarion and Sessional Hymn of the Saint; Anavathmoi: 1st Antiphon of Tone 4; Prokeimenon, Alleluia, Gospel, and Sticheron after Psalm 50 of the Saint only.
 
-<sup class="folio-badge">[p. 150]</sup> 4. Two Canons: of the Earthquake with the Heirmos on 6, and of the Saint on 8. Katavasia: *I shall open my mouth...* After Ode 3, Kontakion-Ikos and Sessional Hymn of the Earthquake, *Glory... Now and forever...* of the Saint. After Ode 6, Kontakion-Ikos of the Saint. After Ode 9, Exapostilarion of the Saint twice, *Glory... Now and forever...* of the Earthquake.
+<sup class="folio-badge">[p. 150]</sup> 4. Two Canons: of the Earthquake with the Irmos on 6, and of the Saint on 8. Katavasia: *I shall open my mouth...* After Ode 3, Kontakion-Ikos and Sessional Hymn of the Earthquake, *Glory... Now and forever...* of the Saint. After Ode 6, Kontakion-Ikos of the Saint. After Ode 9, Exapostilarion of the Saint twice, *Glory... Now and forever...* of the Earthquake.
 5. At the Praises, Stichera of the Saint only on 4, *Glory...* of the Saint, *Now and forever...* of the Earthquake.  
 After the Doxology, Troparion of the Saint, *Glory... Now and forever...* of the Earthquake.
 
@@ -283,10 +283,10 @@ Troparion of the Earthquake, *Glory...* of the Saint; Kontakia alternating: at t
 
 **At the Liturgy**
 1. After the Entrance, Troparion of the Earthquake, then of the Saint; Kontakion of the Earthquake, *Glory...* of the Saint, *Now and forever...*: *Steadfast Protectress of Christians...*
-2. Prokimenon, Epistle, Alleluia, Gospel, and Kinonikon first of the Earthquake, then of the Saint.[^274]
+2. Prokeimenon, Epistle, Alleluia, Gospel, and Kinonikon first of the Earthquake, then of the Saint.[^274]
 
 **B. On Sunday**
-If October 26 occurs on Sunday, then at Great Vespers the entire service is chanted according to the rule of a Vigil Saint on Sunday, with this exception, however, that at *Lord, I have cried* we do not chant the Stichera of the Earthquake, but only Resurrectional 4, and of the Saint 6; *Glory...* of the Saint, *Now and forever...* 1st Theotokion of the Tone. All Old Testament Readings of the Saint only. At the Litiya, Aposticha, and Blessing of the Loaves, all as on weekdays. At Matins, all according to the rule of a Vigil Saint on Sun- -day; only the Canons: Resurrectional with the Heirmos on 4, and of the Earthquake on 4, and of the Saint on 6. After Ode 3, Kontakion-Ikos and Sessional Hymn of the Saint; after Ode 6, Resurrectional Kontakion-Ikos; after Ode 9, Resurrectional Exapostilarion, *Glory...* of the Saint, *Now and forever...* of the Earthquake.
+If October 26 occurs on Sunday, then at Great Vespers the entire service is chanted according to the rule of a Vigil Saint on Sunday, with this exception, however, that at *Lord, I have cried* we do not chant the Stichera of the Earthquake, but only Resurrectional 4, and of the Saint 6; *Glory...* of the Saint, *Now and forever...* 1st Theotokion of the Tone. All Old Testament Readings of the Saint only. At the Litiya, Aposticha, and Blessing of the Loaves, all as on weekdays. At Matins, all according to the rule of a Vigil Saint on Sun- -day; only the Canons: Resurrectional with the Irmos on 4, and of the Earthquake on 4, and of the Saint on 6. After Ode 3, Kontakion-Ikos and Sessional Hymn of the Saint; after Ode 6, Resurrectional Kontakion-Ikos; after Ode 9, Resurrectional Exapostilarion, *Glory...* of the Saint, *Now and forever...* of the Earthquake.
 
 **At the Hours**
 At all, Resurrectional Troparion, then *Glory...* at the 1st and 6th of the Earthquake, at the 3rd and 9th of the Saint; and Kontakia alternating, that is, at the 1st and 6th of the Earthquake, at the 3rd and 9th of the Saint.[^275]
@@ -318,7 +318,7 @@ We celebrate an All-Night Vigil, and chant *Blessed is the man*; and the entire 
 **At Great Vespers**
 1. Kathisma *Blessed is the man*, according to the Typikon the 1st Antiphon.
 2. At *Lord, I have cried*, 6 Stichera: to the Saint [Catherine] 3, and to the Saint [Mercurius] 3; *Glory...* of the Saint [Catherine], *Now and forever...* of the Feast.
-3. After the Prokimenon, 3 Old Testament Readings of the Saint.
+3. After the Prokeimenon, 3 Old Testament Readings of the Saint.
 4. Aposticha of the Feast, with the Doxastikon of the Saint.
 5. Troparion of the Saint [Catherine], *Glory...* of the Saint [Mercurius], *Now and forever...* of the Feast.[^281]
 
@@ -329,7 +329,7 @@ After the Canon, Kontakion of the Saint [Catherine], *Glory... Now and forever..
 1. At *God is the Lord*: Troparion of the Feast once, and of the Saint [Catherine] once, *Glory...* of the Saint [Mercurius], *Now and forever...* of the Feast.
 2. Sessional Hymns: all three of the Saint with *Glory... Now and forever...* of the Feast. Polyeleos, and all the rest even unto the Canon, all of the Saint only.
 
-<sup class="folio-badge">[p. 155]</sup> 3. Three Canons: of the Feast with the Heirmos on 4, and of the Saint [Catherine] on 6, and of the Saint [Mercurius] on 4. Katavasia of the Feast: *Christ is born...* After Ode 3, Kontakion and Sessional Hymn of the Saint [Mercurius], *Glory...* of the Saint [Catherine], *Now and forever...* of the Feast. After Ode 6, Kontakion-Ikos of the Saint [Catherine]. After Ode 9, Exapostilarion of the Saint [Catherine], *Glory...* of the Saint [Mercurius], *Now and forever...* of the Feast.
+<sup class="folio-badge">[p. 155]</sup> 3. Three Canons: of the Feast with the Irmos on 4, and of the Saint [Catherine] on 6, and of the Saint [Mercurius] on 4. Katavasia of the Feast: *Christ is born...* After Ode 3, Kontakion and Sessional Hymn of the Saint [Mercurius], *Glory...* of the Saint [Catherine], *Now and forever...* of the Feast. After Ode 6, Kontakion-Ikos of the Saint [Catherine]. After Ode 9, Exapostilarion of the Saint [Catherine], *Glory...* of the Saint [Mercurius], *Now and forever...* of the Feast.
 4. At the Praises, 6 Stichera: of the Saint [Catherine] 3, and of the Saint [Mercurius] 3; *Glory...* of the Saint [Catherine], *Now and forever...* of the Feast.  
 After the Great Doxology, Troparion of the Saint [Catherine], *Glory...* of the Saint [Mercurius], *Now and forever...* of the Feast.
 
@@ -338,7 +338,7 @@ At all, Troparion of the Feast, then *Glory...* at the 1st and 6th of the Saint 
 
 **At the Liturgy**
 After the Entrance, Troparion of the Feast, and of the Saint [Catherine], and of the Saint [Mercurius]; then Kontakion of the Saint [Catherine], *Glory...* of the Saint [Mercurius], *Now and forever...* of the Feast.  
-Prokimenon, Epistle, Alleluia, and Gospel for both Saints together. Kinonikon of the Feast and of the Saints. — If, however, the Epistle and Gospel of the day also are taken, then the Prokimenon and Alleluia are first of the Feast, then of the Saints; and the Epistle and Gospel first of the day, then of the Saints.
+Prokeimenon, Epistle, Alleluia, and Gospel for both Saints together. Kinonikon of the Feast and of the Saints. — If, however, the Epistle and Gospel of the day also are taken, then the Prokeimenon and Alleluia are first of the Feast, then of the Saints; and the Epistle and Gospel first of the day, then of the Saints.
 
 **B. On Sunday**
 If November 24 occurs on Sunday, the service of St. Mercurius is taken at Compline, or transferred to another day according to the discretion of the Superior; and the service is chanted: Resurrectional, and of the Feast, and of the Saint [Catherine], according to the general rule of a Polyeleos Saint with an Afterfeast on Sunday.
@@ -459,7 +459,7 @@ And the Sunday of the Forefathers, therefore, restricts the service of a Non-Pol
 1. *Blessed is the man*, as usual.
 2. At *Lord, I have cried*, 10 Stichera: Resurrectional 3, and of the Conception 3, and of the Forefathers 4; *Glory...* of the Forefathers, *Now and forever...* 1st Theotokion (Dogmatikon) of the current Tone.
 
-<sup class="folio-badge">[p. 168]</sup> 3. After the Prokimenon there are no Old Testament Readings.
+<sup class="folio-badge">[p. 168]</sup> 3. After the Prokeimenon there are no Old Testament Readings.
 4. At the Aposticha, Resurrectional Stichera; *Glory...* of the Forefathers, *Now and forever...* of the Feast.
 5. After the Trisagion, Resurrectional Troparion; *Glory...* of the Forefathers, *Now and forever...* of the Feast.
 
@@ -469,7 +469,7 @@ After the Canon, Kontakion of the Forefathers; *Glory... Now and forever...* Kon
 **At Great Matins**
 1. At *God is the Lord*: Resurrectional Troparion twice; *Glory...* of the Forefathers, *Now and forever...* of the Feast.
 2. All the rest unto the Canon is Resurrectional according to custom; only after the Hypakoe of the Tone is there the Sessional Hymn of the Forefathers.
-3. Canons 3, on 14: Resurrectional with the Heirmos on 4, and of the Conception on 4, and of the Forefathers on 6. Katavasia: *Christ is born*. — After the 3rd Ode, Kontakion and Ikos of the Conception, and Hypakoe of the Forefathers; *Glory... Now and forever...* Sessional Hymn of the Conception; after the 6th Ode, Kontakion and Ikos of the Forefathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Forefathers, *Now and forever...* of the Conception.
+3. Canons 3, on 14: Resurrectional with the Irmos on 4, and of the Conception on 4, and of the Forefathers on 6. Katavasia: *Christ is born*. — After the 3rd Ode, Kontakion and Ikos of the Conception, and Hypakoe of the Forefathers; *Glory... Now and forever...* Sessional Hymn of the Conception; after the 6th Ode, Kontakion and Ikos of the Forefathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Forefathers, *Now and forever...* of the Conception.
 4. At the Praises, 8 Stichera: Resurrectional 4, and of the Forefathers 4; *Glory...* of the Forefathers, *Now and forever... Most blessed art thou*.
 5. After the Great Doxology, one of the two Resurrectional Troparia.
 6. After the Dismissal, *Glory... Now and forever...* Evangelical Sticheron.
@@ -479,7 +479,7 @@ At all the Hours, Resurrectional Troparion; then *Glory...* at the 1st and 6th o
 
 <sup class="folio-badge">[p. 169]</sup> **At the Liturgy**
 1. Troparion: Resurrectional, and of the Conception, and of the Forefathers; *Glory...* Kontakion of the Forefathers, *Now and forever...* of the Conception.
-2. Prokimenon, Epistle, Alleluia, and Gospel: in the Afterfeast only of the Forefathers, but at the Apodosis of the Feast, both of the Feast and of the Forefathers.
+2. Prokeimenon, Epistle, Alleluia, and Gospel: in the Afterfeast only of the Forefathers, but at the Apodosis of the Feast, both of the Feast and of the Forefathers.
 Communion Hymn of the Sunday (*Praise the Lord*) and of the Forefathers; at the Apodosis of the Feast, of the Feast and of the Forefathers.[^299]
 
 **Rubric: 2. Sunday of the Holy Forefathers on December 13 with the Service of the Holy Martyrs Eustratius and Companions**
@@ -489,7 +489,7 @@ When the service of these Martyrs occurs on weekdays, then their office is accor
 
 **At Great Vespers**
 1. At *Lord, I have cried*, 10 Stichera: Resurrectional 3, of the Forefathers 4, and of the Martyrs 3; *Glory...* of the Forefathers, *Now and forever...* 1st Theotokion of the Tone.
-2. After the Prokimenon, three Old Testament Readings of the Martyrs.
+2. After the Prokeimenon, three Old Testament Readings of the Martyrs.
 3. At the Aposticha, Resurrectional Stichera; *Glory...* of the Forefathers, *Now and forever...* of the Feast.
 4. After the final Trisagion, Resurrectional Troparion; *Glory...* of the Martyrs, *Now and forever...* of the Forefathers.
 
@@ -499,7 +499,7 @@ After *It is truly right*, Kontakion of the Martyrs; *Glory... Now and forever..
 **At Great Matins**
 1. At *God is the Lord*: Resurrectional Troparion twice; *Glory...* of the Martyrs, *Now and forever...* of the Forefathers.
 2. After the Polyeleos with the Megalynarion and the Angelic Host, the Hypakoe of the Tone, and all three Sessional Hymns of the Martyrs.
-3. Canons 3, on 14: Resurrectional with the Heirmos on 4, of the Martyrs on 4, and of the Forefathers on 6. After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Martyrs; *Glory... Now and forever...* Hypakoe of the Forefathers; after the 6th Ode, Kontakion and Ikos of the Forefathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Martyrs, *Now and forever...* Theotokion of the Forefathers.
+3. Canons 3, on 14: Resurrectional with the Irmos on 4, of the Martyrs on 4, and of the Forefathers on 6. After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Martyrs; *Glory... Now and forever...* Hypakoe of the Forefathers; after the 6th Ode, Kontakion and Ikos of the Forefathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Martyrs, *Now and forever...* Theotokion of the Forefathers.
 4. At the Praises, 8 Stichera: Resurrectional 3, of the Forefathers 2, and of the Martyrs with the Doxastikon 3; *Glory...* of the Forefathers, *Now and forever... Most blessed art thou*.
 5. All the rest as usual on Sunday.
 6. After the Dismissal of Matins, *Glory... Now and forever...* Evangelical Sticheron.
@@ -509,7 +509,7 @@ At all the Hours, Resurrectional Troparion; then *Glory...* at the 1st and 6th o
 
 <sup class="folio-badge">[p. 171]</sup> **At the Liturgy**
 1. Troparion: Resurrectional, and of the Forefathers, and of the Martyrs; *Glory...* Kontakion of the Martyrs, *Now and forever...* of the Forefathers.
-2. Prokimenon, Epistle, Alleluia, and Gospel: first of the Forefathers, then of the Martyrs.
+2. Prokeimenon, Epistle, Alleluia, and Gospel: first of the Forefathers, then of the Martyrs.
 3. Communion Hymn: *Praise the Lord*, and of the Martyrs.
 
 **Rubric: 3. Sunday of the Holy Forefathers on December 17 with the Holy Prophet Daniel and the Three Children**
@@ -528,7 +528,7 @@ Kontakion of the Forefathers alone (as with a Polyeleos Saint).
 1. At *God is the Lord*: Resurrectional Troparion twice; *Glory...* to the Children, *Now and forever...* of the Forefathers.
 2. All the rest unto the Canon is Resurrectional according to custom, only after the Resurrectional Hypakoe is there the Sessional Hymn of the Forefathers.
 
-<sup class="folio-badge">[p. 172]</sup> 3. Canons 4, on 14: Resurrectional with the Heirmos on 4, of Daniel on 3, of the Children on 3, and of the Forefathers on 4. Katavasia of the current order (*Christ is born*). After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Prophet; *Glory...* Sessional Hymn of the Children, *Now and forever...* Hypakoe of the Forefathers; after the 6th Ode, Kontakion and Ikos of the Forefathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Prophet, *Now and forever...* of the Forefathers: *The Great Sun*.
+<sup class="folio-badge">[p. 172]</sup> 3. Canons 4, on 14: Resurrectional with the Irmos on 4, of Daniel on 3, of the Children on 3, and of the Forefathers on 4. Katavasia of the current order (*Christ is born*). After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Prophet; *Glory...* Sessional Hymn of the Children, *Now and forever...* Hypakoe of the Forefathers; after the 6th Ode, Kontakion and Ikos of the Forefathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Prophet, *Now and forever...* of the Forefathers: *The Great Sun*.
 4. At the Praises, 8 Stichera: Resurrectional 4, and of the Forefathers with their two refrains; *Glory...* of the Forefathers, *Now and forever... Most blessed art thou*.
 5. After the Great Doxology, one of the two Resurrectional Troparia.
 6. After the Dismissal, *Glory... Now and forever...* Evangelical Sticheron.
@@ -538,18 +538,18 @@ At all the Hours, Resurrectional Troparion; then *Glory...* at the 1st and 6th o
 
 **At the Liturgy**
 1. Troparion: Resurrectional and to the Children; *Glory...* to Daniel, *Now and forever...* of the Forefathers.
-2. Prokimenon, Epistle, Alleluia, and Gospel of the Fathers only (according to the ancient Typikon, likewise also to the Saints, but today we are constrained to take them only for Polyeleos Saints).
+2. Prokeimenon, Epistle, Alleluia, and Gospel of the Fathers only (according to the ancient Typikon, likewise also to the Saints, but today we are constrained to take them only for Polyeleos Saints).
 3. Communion Hymn: *Praise the Lord*, and of the Forefathers.
 
 **Saturday before the Nativity of Christ**
 *From December 18 unto December 24 inclusive.*
 
 *Note.*  
-This Saturday can occur before or after the Sunday of the Fathers, and outside or inside the Forefeast of the Nativity, (which begins on December 20), and it has nothing proper in the divine service except the Prokimenon, Alleluia, Epistle, Gospel, and Communion Hymn at the Liturgy, as also do the Saturdays after the Nativity, before the Enlightenment, and after the Enlightenment.
+This Saturday can occur before or after the Sunday of the Fathers, and outside or inside the Forefeast of the Nativity, (which begins on December 20), and it has nothing proper in the divine service except the Prokeimenon, Alleluia, Epistle, Gospel, and Communion Hymn at the Liturgy, as also do the Saturdays after the Nativity, before the Enlightenment, and after the Enlightenment.
 
 **Order at the Liturgy**
 1. After the Entrance, outside the Forefeast, the Troparion of the day: *Apostles, Prophets...*; *Glory... Now and forever...* Kontakion of the day: *As first-fruits...* Inside the Forefeast: Troparion of the Forefeast; *Glory... Now and forever...* Kontakion of the Forefeast, or Troparion and Kontakion of the Eve (Paramon), if it occurs on the Eve.
-2. Prokimenon, Alleluia, and Communion Hymn of the day (Saturday). Epistle and Gospel of the Saturday before the Nativity of Christ (to the Galatians, pericope 75; from Luke, pericope 72), likewise also on the Eve of the Nativity of Christ, if it occurs on Saturday.[^301]
+2. Prokeimenon, Alleluia, and Communion Hymn of the day (Saturday). Epistle and Gospel of the Saturday before the Nativity of Christ (to the Galatians, pericope 75; from Luke, pericope 72), likewise also on the Eve of the Nativity of Christ, if it occurs on Saturday.[^301]
 
 **Sunday before the Nativity of Christ of the Holy Fathers**
 
@@ -575,7 +575,7 @@ After the Canon, Kontakion of the Fathers alone.
 1. At *God is the Lord*: Resurrectional Troparion twice; *Glory...* of the Fathers, *Now and forever...* Resurrectional Theotokion according to the Tone of the Troparion of the Fathers.
 2. All the rest unto the Canon is Resurrectional according to custom, only after the Polyeleos with the Angelic Host, following the Resurrectional Hypakoe, is there the Sessional Hymn of the Fathers with their Theotokion.[^302]
 
-<sup class="folio-badge">[p. 175]</sup> 3. Canons 4: Resurrectional with the Heirmos on 4, and Cross-Resurrectional on 2, and of the Theotokos on 2, and of the Fathers on 6. Katavasia of the current order (*Christ is born*). After the 3rd Ode, Hypakoe of the Fathers; after the 6th Ode, Kontakion and Ikos of the Fathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Fathers, *Now and forever...* their Theotokion.
+<sup class="folio-badge">[p. 175]</sup> 3. Canons 4: Resurrectional with the Irmos on 4, and Cross-Resurrectional on 2, and of the Theotokos on 2, and of the Fathers on 6. Katavasia of the current order (*Christ is born*). After the 3rd Ode, Hypakoe of the Fathers; after the 6th Ode, Kontakion and Ikos of the Fathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Fathers, *Now and forever...* their Theotokion.
 4. At the Praises, 8 Stichera: Resurrectional 4, and of the Fathers 4 with their two refrains; *Glory...* of the Fathers, *Now and forever... Most blessed art thou*.
 5. All the rest as usual on Sunday.
 6. After the Dismissal of Matins, *Glory... Now and forever...* Evangelical Sticheron.
@@ -584,7 +584,7 @@ After the Canon, Kontakion of the Fathers alone.
 At all the Hours, Resurrectional Troparion; *Glory...* of the Fathers; Kontakion of the Fathers only.
 
 **At the Liturgy**
-After the Entrance, Troparion: Resurrectional and of the Fathers; *Glory... Now and forever...* Kontakion of the Fathers. Prokimenon, Epistle, Alleluia, and Gospel of the Fathers only,[^303] and Communion Hymn of Sunday and of the Fathers.
+After the Entrance, Troparion: Resurrectional and of the Fathers; *Glory... Now and forever...* Kontakion of the Fathers. Prokeimenon, Epistle, Alleluia, and Gospel of the Fathers only,[^303] and Communion Hymn of Sunday and of the Fathers.
 
 **Rubric: 2. Sunday of the Holy Fathers, December 20, 21, 22, 23**
 
@@ -602,7 +602,7 @@ After the Canon, Kontakion of the Fathers; *Glory... Now and forever...* Kontaki
 **At Great Matins**
 1. At *God is the Lord*: Resurrectional Troparion twice; *Glory...* of the Fathers, *Now and forever...* of the Forefeast.
 2. All the rest unto the Canon is Resurrectional according to custom, with the *Blameless* (Psalm 118).
-3. Canons 3, on 14: Resurrectional with the Heirmos on 4, and of the Forefeast on 4, and of the Fathers on 6. (After the Heirmos of each Ode of the Canon of the Fathers, the first two Troparia are Resurrectional, which are here omitted, and are taken only if the Sunday of the Holy Fathers occurs on the very Eve, December 24; for then the Resurrectional Canon of the Oktoechos is not taken, but in its place these two Resurrectional Troparia of the Canon of the Fathers). Katavasia of the current order: *Christ is born*. After the 3rd Ode, Hypakoe of the Fathers; after the 6th Ode, Kontakion and Ikos of the Fathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Fathers, *Now and forever...* of the Forefeast.
+3. Canons 3, on 14: Resurrectional with the Irmos on 4, and of the Forefeast on 4, and of the Fathers on 6. (After the Irmos of each Ode of the Canon of the Fathers, the first two Troparia are Resurrectional, which are here omitted, and are taken only if the Sunday of the Holy Fathers occurs on the very Eve, December 24; for then the Resurrectional Canon of the Oktoechos is not taken, but in its place these two Resurrectional Troparia of the Canon of the Fathers). Katavasia of the current order: *Christ is born*. After the 3rd Ode, Hypakoe of the Fathers; after the 6th Ode, Kontakion and Ikos of the Fathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Fathers, *Now and forever...* of the Forefeast.
 4. At the Praises, 8 Stichera: Resurrectional 4, and of the Fathers 4 with their two refrains; *Glory...* of the Fathers, *Now and forever... Most blessed art thou*.
 5. All the rest as usual on Sunday; only after the Dismissal of Matins, *Glory... Now and forever...* Evangelical Sticheron.
 
@@ -611,7 +611,7 @@ At all the Hours, Resurrectional Troparion; *Glory...* of the Fathers; Kontakia 
 
 **At the Liturgy**
 1. Troparion: Resurrectional, and of the Fathers, and of the Forefeast; *Glory...* Kontakion of the Fathers, *Now and forever...* Kontakion of the Forefeast.
-2. Prokimenon, Epistle, Alleluia, and Gospel of the Fathers only; Communion Hymn: *Praise the Lord*, and of the Fathers.[^305]
+2. Prokeimenon, Epistle, Alleluia, and Gospel of the Fathers only; Communion Hymn: *Praise the Lord*, and of the Fathers.[^305]
 
 **Rubric: 3. Sunday of the Holy Fathers on the Eve (Paramon) of the Nativity of Christ, December 24**
 
@@ -644,9 +644,9 @@ The Forefeast of the Nativity of Christ occupies five days, and that of Theophan
 At *Lord, I have cried*, on Saturday evening preceding the Sunday of the Holy Fathers, in place of the 1st Theotokion (Dogmatikon), the Sticheron of the Forefeast is taken. Likewise also at the Apodosis of the Nativity of Christ, if it occurs on Sunday, the Sticheron of the Feast is taken.[^307]
 
 **At Compline**
-From December 20 unto January 14, that is, unto the Apodosis of Theophany, the Theotokos Canon of the Oktoechos is omitted; during the Forefeast of the Nativity of Christ and of Theophany, the Canon of the Forefeast is taken, sometimes a single Triodion (December 22, 23); sometimes a single Triodion, and another with it, a Diodion (December 20; January 2); sometimes two Triodia (January 3); sometimes an Ogdoadion (December 22, 24, and January 4, 5). And these Canons are taken thus: if there is only a single Canon, the Heirmoi of each of its Odes are taken twice, the Troparia on 6, and again the same Heirmos once at the Katavasia; but if there are two Canons, only the Heirmoi of the first Canon are taken twice, while the Heirmoi of the second Canon are taken only once, and this only at the end of each of its Odes;
+From December 20 unto January 14, that is, unto the Apodosis of Theophany, the Theotokos Canon of the Oktoechos is omitted; during the Forefeast of the Nativity of Christ and of Theophany, the Canon of the Forefeast is taken, sometimes a single Triodion (December 22, 23); sometimes a single Triodion, and another with it, a Diodion (December 20; January 2); sometimes two Triodia (January 3); sometimes an Ogdoadion (December 22, 24, and January 4, 5). And these Canons are taken thus: if there is only a single Canon, the Irmoi of each of its Odes are taken twice, the Troparia on 6, and again the same Irmos once at the Katavasia; but if there are two Canons, only the Irmoi of the first Canon are taken twice, while the Irmoi of the second Canon are taken only once, and this only at the end of each of its Odes;
 
-<sup class="folio-badge">[p. 180]</sup> and the Troparia of both Canons together on 6. The refrain to the Troparia of the Canon will be: *Glory to Thee, our God, glory to Thee*; *Glory...* at the penultimate, *Now and forever...* at the last, only at the 8th Ode in place of *Glory...* we chant: *Let us bless the Father, and the Son, and the Holy Spirit, the Lord*,[^308] and before the Katavasia we chant the refrain: *We praise, we bless, and we worship the Lord*, as at Matins. And the Katavasia is chanted by both choirs together, with a metania at its conclusion at the 8th and 9th Odes; likewise also after the Heirmos of the 9th Ode before the Troparia a metania is made.[^309] In other respects, after the 3rd, 6th, and 9th Odes the Canon has nothing. After the Canon: either *It is truly right*, as the Moscow Typikon has on December 20, or only the Heirmos of the 9th Ode, as the Pochaiv and Lviv Anthologion (*Трефоло́гїй*) have on January 2.
+<sup class="folio-badge">[p. 180]</sup> and the Troparia of both Canons together on 6. The refrain to the Troparia of the Canon will be: *Glory to Thee, our God, glory to Thee*; *Glory...* at the penultimate, *Now and forever...* at the last, only at the 8th Ode in place of *Glory...* we chant: *Let us bless the Father, and the Son, and the Holy Spirit, the Lord*,[^308] and before the Katavasia we chant the refrain: *We praise, we bless, and we worship the Lord*, as at Matins. And the Katavasia is chanted by both choirs together, with a metania at its conclusion at the 8th and 9th Odes; likewise also after the Irmos of the 9th Ode before the Troparia a metania is made.[^309] In other respects, after the 3rd, 6th, and 9th Odes the Canon has nothing. After the Canon: either *It is truly right*, as the Moscow Typikon has on December 20, or only the Irmos of the 9th Ode, as the Pochaiv and Lviv Anthologion (*Трефоло́гїй*) have on January 2.
 
 **At Matins**
 At the Praises, Stichera of the Forefeast on 4; Small Doxology, and afterwards in its proper place also the Stichera at the Aposticha.[^310]
@@ -683,13 +683,13 @@ The time having arrived, the Priest enters the church, approaches the Holy Table
 
 When after the Troparion of the Forefeast *He Who was enrolled* the Theotokion is also read at times, then three Idiomel Stichera[^318] are sung by the Choirs on 6, that is, each twice; and the first Sticheron indeed is sung the first and second time without a Refrain; the second, the first time with its own Refrain, and the second time with another proper Refrain; the third, the first time with the Refrain *Glory...*, and the second time with the Refrain *Both now...*. And the aforesaid four Refrains are the same at all the Hours. At the 9th Hour the third Sticheron is taken thrice, that is, the first time it is read by the Canonarch in the midst of the church loudly and devoutly, without a Refrain; then the second time by one Choir with the Refrain *Glory...*, and the third time by the other with the Refrain *Both now...*.[^319]
 
-After the singing of the three Stichera, there are 3 Readings: the first, of the Prophecy with its Prokimenon; the second, of the Apostle without a Prokimenon and without Alleluia; the third, of the Gospel, beginn- -ing the same from **"Wisdom! Stand upright! Let us hear..."**, and so forth.
+After the singing of the three Stichera, there are 3 Readings: the first, of the Prophecy with its Prokeimenon; the second, of the Apostle without a Prokeimenon and without Alleluia; the third, of the Gospel, beginn- -ing the same from **"Wisdom! Stand upright! Let us hear..."**, and so forth.
 
-All these are performed with the following actions: as the Stichera are concluding, the Priest vests in phelonion, and coming before the steps of the Altar, makes a profound metania, opens the Holy Doors, and exclaims: **"Let us attend! Peace be to all!"** (blessing the people) **"Wisdom! Let us attend!"**; and the Choirs sing the Prokimenon. At its conclusion, the Priest, having said **"Wisdom!"** before the title of the Prophecy, and **"Let us attend!"** before the reading, waits before the steps of the Altar until the reading of the Prophecy is completed; and when this is finished, having said **"Wisdom!"** and **"Let us attend!"** for the reading of the Apostle according to custom, and having put incense into the censer with the short prayer: *We offer incense unto Thee*, and having blessed the incense with the words: *Blessed is our God*, he censes all things according to custom, that is, the Holy Table on its four sides, the Iconostas, the Choirs, and the people;[^320] and so at the conclusion of the Apostle together with the censing, as the candle-bearers go out before the analogion, he approaches the Holy Table, bows, takes the Holy Gospel, and having placed it upon the analogion, begins to chant the Gospel from **"Wisdom! Stand upright!"**. After the chanting of the Gospel, the Priest, having kissed the beginning of the reading and left the Gospel there, enters the sanctuary, closes the Holy Doors, bows profoundly to the Holy Mysteries, goes into the Vestry, divests of the phelonion, comes out by the side doors before the Holy Doors at **"Thou Who at all times"**, and remains there until the conclusion of the Hour.
+All these are performed with the following actions: as the Stichera are concluding, the Priest vests in phelonion, and coming before the steps of the Altar, makes a profound metania, opens the Holy Doors, and exclaims: **"Let us attend! Peace be to all!"** (blessing the people) **"Wisdom! Let us attend!"**; and the Choirs sing the Prokeimenon. At its conclusion, the Priest, having said **"Wisdom!"** before the title of the Prophecy, and **"Let us attend!"** before the reading, waits before the steps of the Altar until the reading of the Prophecy is completed; and when this is finished, having said **"Wisdom!"** and **"Let us attend!"** for the reading of the Apostle according to custom, and having put incense into the censer with the short prayer: *We offer incense unto Thee*, and having blessed the incense with the words: *Blessed is our God*, he censes all things according to custom, that is, the Holy Table on its four sides, the Iconostas, the Choirs, and the people;[^320] and so at the conclusion of the Apostle together with the censing, as the candle-bearers go out before the analogion, he approaches the Holy Table, bows, takes the Holy Gospel, and having placed it upon the analogion, begins to chant the Gospel from **"Wisdom! Stand upright!"**. After the chanting of the Gospel, the Priest, having kissed the beginning of the reading and left the Gospel there, enters the sanctuary, closes the Holy Doors, bows profoundly to the Holy Mysteries, goes into the Vestry, divests of the phelonion, comes out by the side doors before the Holy Doors at **"Thou Who at all times"**, and remains there until the conclusion of the Hour.
 
 *Note.* Since we sing all the Hours together, it suffices to say the short prayer for blessing the incense only at the 1st Hour, and at the others only **"Blessed is our God"**, as at Great Vespers with Vigil.
 
-The Deacons, if there be any, vest before the beginning of the 1st Hour in dalmatics with the orarion, and remain vested until the end of the Typika (*Obidnytsia*). At the Prokimena they go before the steps of the Altar together with the Priest, and all three having made a profound metania to the Holy Mysteries, they open the Holy Doors; and the right Deacon having exclaimed: **"Let us attend!"**, and the left, after the Priest's blessing of peace: **"Wisdom! Let us attend!"**, then for the 1st and 2nd Reading the right Deacon exclaims: **"Wisdom!"**, and the left: **"Let us attend!"**; they cense all things according to custom, as at the beginning of the Liturgy. At the conclusion of the Apostle together with the censing, both Deacons stand with the Priest before the steps of the Altar, and all three having bowed equally to the Holy Mysteries, they go out from the sanctuary: the Priest with the Gospel through the middle doors, and the Deacons, having exchanged sides, through the side doors unto the analogion; and as the right Deacon exclaims: **"Wisdom! Stand upright! Let us hear..."**, and the Priest: **"The reading from the Holy Gospel according to [Name]"**, and the left Deacon: **"Let us attend!"**, the Priest chants the Gospel; at its conclusion, the Priest kisses the beginning of the reading first himself, then the right Deacon, and after him the left; and the Deacons, having bowed profoundly, return by their doors into the sanctuary, and together with the Priest close the Holy Doors; all three having bowed profoundly and equally to the Holy Mysteries, the Deacons depart to their places, and the Priest goes before the Iconostas at **"Thou Who at all times"**.
+The Deacons, if there be any, vest before the beginning of the 1st Hour in dalmatics with the orarion, and remain vested until the end of the Typika (*Obidnytsia*). At the Prokeimena they go before the steps of the Altar together with the Priest, and all three having made a profound metania to the Holy Mysteries, they open the Holy Doors; and the right Deacon having exclaimed: **"Let us attend!"**, and the left, after the Priest's blessing of peace: **"Wisdom! Let us attend!"**, then for the 1st and 2nd Reading the right Deacon exclaims: **"Wisdom!"**, and the left: **"Let us attend!"**; they cense all things according to custom, as at the beginning of the Liturgy. At the conclusion of the Apostle together with the censing, both Deacons stand with the Priest before the steps of the Altar, and all three having bowed equally to the Holy Mysteries, they go out from the sanctuary: the Priest with the Gospel through the middle doors, and the Deacons, having exchanged sides, through the side doors unto the analogion; and as the right Deacon exclaims: **"Wisdom! Stand upright! Let us hear..."**, and the Priest: **"The reading from the Holy Gospel according to [Name]"**, and the left Deacon: **"Let us attend!"**, the Priest chants the Gospel; at its conclusion, the Priest kisses the beginning of the reading first himself, then the right Deacon, and after him the left; and the Deacons, having bowed profoundly, return by their doors into the sanctuary, and together with the Priest close the Holy Doors; all three having bowed profoundly and equally to the Holy Mysteries, the Deacons depart to their places, and the Priest goes before the Iconostas at **"Thou Who at all times"**.
 
 If a Bishop or other dignitaries happen to be present, the Deacons must cense them before the Choirs, and neither the Priest nor the Deacons kiss the Gospel before the Bishop and dignitaries; and on this account both Deacons carry the Gospel open together for them to kiss, then to the Priest standing in the Holy Doors, who when he kisses it, they also kiss the same, and place it upon the analogion; and having bowed profoundly to the Holy Mysteries, they return, each by his own doors, into the sanctuary.
 
@@ -745,15 +745,15 @@ Now we set forth three detailed Orders of Service: one for the case of Vespers w
 2. After **"Blessed is the kingdom"**, immediately after **"Amen"** we say **"O Heavenly King"** and the rest with the Trisagion, as customarily, up to and including **"Come, let us worship"**.[^324]
 3. At the Proemial Psalm the Priest, standing at the Holy Table, reads the customary Prayers of Vespers with uncovered head, and afterwards says from thence the Litany: **"In peace let us pray to the Lord"**; but if there be also a Deacon, he goes out for it before the Holy Doors.
 4. There is no Kathisma **"Blessed is the man"** (for this is taken only on Saturday evening toward Sunday, or on Sunday evening toward Monday), nor the Little Litany, but immediately **"Lord, I have cried"** with censing according to custom.
-5. At **"Lord, I have cried"**, Stichera on 8; **"Glory... Both now..."**, Sticheron from the Heirmologion; but if not, then to the Tone of the Idiomela.
+5. At **"Lord, I have cried"**, Stichera on 8; **"Glory... Both now..."**, Sticheron from the Irmologion; but if not, then to the Tone of the Idiomela.
 
 <sup class="folio-badge">[p. 192]</sup> 6. Entrance with the Gospel, with the customary prayer of the Entrance. If there be Deacons, the first of them, who is at the right hand of the Priest, carries the Gospel, while the second precedes with the censer, and they perform therewith all things as at the Entrance with the Gospel at the Liturgy.
-7. The Prokimenon of the day from the Horologion; only on Friday evening toward Saturday is there the Great Prokimenon of the Feast, appointed on the day of the Feast itself at Vespers toward December 26. Having pronounced before the steps of the Altar: **"Let us attend! Peace be to all! Wisdom! Let us attend!"**, and the Prokimenon being sung, the Priest, having gone behind the Holy Table, sits there during the Readings in his place. The Deacons, if there be any, remain at the Holy Doors, and from thence exclaim in order: **"Wisdom!"** and **"Let us attend!"**, raising the orarion toward the people, as was laid down in the Order of the All-Night Vigil.
+7. The Prokeimenon of the day from the Horologion; only on Friday evening toward Saturday is there the Great Prokeimenon of the Feast, appointed on the day of the Feast itself at Vespers toward December 26. Having pronounced before the steps of the Altar: **"Let us attend! Peace be to all! Wisdom! Let us attend!"**, and the Prokeimenon being sung, the Priest, having gone behind the Holy Table, sits there during the Readings in his place. The Deacons, if there be any, remain at the Holy Doors, and from thence exclaim in order: **"Wisdom!"** and **"Let us attend!"**, raising the orarion toward the people, as was laid down in the Order of the All-Night Vigil.
 8. The Readings are 8, and at Theophany 13. After the first three and after the other three Readings of both Feasts there is a proper Troparion with its own Verses, of which there will be three,[^325] besides **"Glory... Both now..."**; and the Troparion indeed is sung entire only twice, that is, once before the first verse, and once before the last verse, that is, before **"Both now..."**; while after the other verses only from the middle.[^326]
 9. Upon the conclusion of the Readings, the Little Litany (which the Deacon, if there be one, chants before the Holy Doors) with the exclamation of the Trisagion; and immediately the Trisagion, and from thence the Liturgy of Basil in order.
 
 <sup class="folio-badge">[p. 193]</sup> 10. The Apostle for the Nativity of Christ: to the Hebrews, pericope 303: **"At sundry times"**; Gospel from Luke, pericope 5: **"There went out a decree"**. At Theophany: to the Corinthians, pericope 143: **"For though I be free"**; Gospel from Luke, pericope 9: **"In the fifteenth year"**.
-11. In place of **"It is truly right"**, we sing **"All of creation rejoices in thee"**; or, according to the later Typikon of our Sluzhebniks, the Heirmos of the 9th Ode of the Canon appointed at Compline of the Eve.
+11. In place of **"It is truly right"**, we sing **"All of creation rejoices in thee"**; or, according to the later Typikon of our Sluzhebniks, the Irmos of the 9th Ode of the Canon appointed at Compline of the Eve.
 12. Communion Hymn: **"Praise the Lord from the heavens"**.
 13. After the Ambo Prayer: **"Blessed be the name of the Lord"** with Psalm 33: **"I will bless the Lord"**.
 14. After the Dismissal, both Choirs having assembled together in the midst of the church, sing together the Troparion, **"Glory... Both now..."**, and Kontakion of the Feast.
@@ -766,11 +766,11 @@ The Deacons, if there be any, go out with the Priest before the Holy Doors, and 
 
 <sup class="folio-badge">[p. 194]</sup> 2. During the Proemial Psalm the Priest, standing before the Holy Doors, says the Prayers of Vespers according to custom with head uncovered, the Deacons standing by him; and upon the completion of the Psalm, one of them (the right) says the Great Litany, and the Priest its exclamation; and having thus bowed profoundly and equally, they depart into the sanctuary; but if there be no Deacons, the Priest himself says the Litany.
 3. **"Blessed is the man"**,[^328] and the Little Litany, for which the second Deacon goes out before the Holy Doors, and the Priest gives the exclamation from his place. If there be no Deacon, the Priest himself, according to local custom, reads the Litany secretly, sitting in his place, while the Choir sings its responses.
-4. At **"Lord, I have cried"**, the customary censing by the Priest or by the Deacons, if there be any; Stichera on 8, and **"Glory... Both now..."** from the Heirmologion, or to the Tone of the Idiomela.
+4. At **"Lord, I have cried"**, the customary censing by the Priest or by the Deacons, if there be any; Stichera on 8, and **"Glory... Both now..."** from the Irmologion, or to the Tone of the Idiomela.
 5. At **"Glory... Both now..."**, Entrance with the Gospel, which the first Deacon carries, if there be one, the other preceding with the censer; and the Priest says the customary prayer of the Entrance which is at Vespers, and blesses the Entrance as also at the Liturgy.
 6. Upon the completion of the Stichera, the Deacon exclaims, if there be one, and if not, then the Priest himself: **"Wisdom! Stand upright!"**, elevating the Gospel; and as **"O Joyful Light"** is sung, the Priest or the Deacon carrying the Gospel enters, and behind him also the Priest, through the middle doors into the sanctuary; and having placed the Gospel upon the Holy Table, he censes all things according to custom, and stands before the steps of the Altar.
-7. After the singing of **"O Joyful Light"**, the Priest having exclaimed with the Deacons, if there be any: **"Let us attend! Peace be to all! Wisdom! Let us attend!"**, and the daily Prokimenon being sung, goes behind the Holy Table unto his place, while the Deacons remain at the Holy Doors, exclaiming: **"Wisdom!"** and **"Let us attend!"** for all the Readings, which at the Nativity of Christ are 8, and at Theophany 13, with the proper Troparion and its Verses after the first three and after the other three Readings.
-8. Upon the conclusion of the Readings, the Priest having returned before the steps of the Altar, or the 1st Deacon, if there be one, having gone out before the Holy Doors, says the Little Litany, and the Priest the exclamation of the Trisagion; however, the Trisagion is not sung, but immediately after the exclamation there is said: **"Let us attend! Peace be to all! Wisdom! Let us attend!"**, and the Prokimenon of the Feast is sung; and after **"Wisdom! Let us attend!"**, the Apostle to the Galatians, pericope 207: **"I speak after the manner of men"**; Gospel from Matthew, pericope 53: **"The kingdom of heaven is like to a grain of mustard seed"**.[^329] (At Theophany: to the Corinthians, pericope 143 from the middle: **"Brethren, I would not that ye should be ignorant"**; Gospel from Luke, pericope 9: **"In the fifteenth year"**). And this Gospel the Priest himself reads[^330] from the Holy Doors; the Deacons, if there be any: the first of them says: **"Wisdom! Stand upright! Let us hear the Holy Gospel"**; the Priest: **"The reading from the Holy Gospel according to [Name]"**; and the second: **"Let us attend!"**.
+7. After the singing of **"O Joyful Light"**, the Priest having exclaimed with the Deacons, if there be any: **"Let us attend! Peace be to all! Wisdom! Let us attend!"**, and the daily Prokeimenon being sung, goes behind the Holy Table unto his place, while the Deacons remain at the Holy Doors, exclaiming: **"Wisdom!"** and **"Let us attend!"** for all the Readings, which at the Nativity of Christ are 8, and at Theophany 13, with the proper Troparion and its Verses after the first three and after the other three Readings.
+8. Upon the conclusion of the Readings, the Priest having returned before the steps of the Altar, or the 1st Deacon, if there be one, having gone out before the Holy Doors, says the Little Litany, and the Priest the exclamation of the Trisagion; however, the Trisagion is not sung, but immediately after the exclamation there is said: **"Let us attend! Peace be to all! Wisdom! Let us attend!"**, and the Prokeimenon of the Feast is sung; and after **"Wisdom! Let us attend!"**, the Apostle to the Galatians, pericope 207: **"I speak after the manner of men"**; Gospel from Matthew, pericope 53: **"The kingdom of heaven is like to a grain of mustard seed"**.[^329] (At Theophany: to the Corinthians, pericope 143 from the middle: **"Brethren, I would not that ye should be ignorant"**; Gospel from Luke, pericope 9: **"In the fifteenth year"**). And this Gospel the Priest himself reads[^330] from the Holy Doors; the Deacons, if there be any: the first of them says: **"Wisdom! Stand upright! Let us hear the Holy Gospel"**; the Priest: **"The reading from the Holy Gospel according to [Name]"**; and the second: **"Let us attend!"**.
 9. After the singing of the Gospel, the Priest, having kissed the beginning of the Gospel reading, and given it to the first Deacon to kiss, then to the other, departs unto the Holy Table, and having placed the Holy Gospel upon it, stands there; while the Deacons, having bowed profoundly before the steps of the Altar, go out each by his own doors before the Holy Doors, and having bowed again profoundly, first the second Deacon says: **"Let us all say"**, then the first, after **"Vouchsafe, O Lord"**, the Litany: **"Let us complete"**. If there be no Deacons, the Priest himself chants the Litanies from the sanctuary; and immediately after the second exclamation of the Litany *Let us complete*, the Great Dismissal of the Feast itself takes place. (At Theophany there is no Dismissal here, but after the Blessing of Water).
 10. After the Dismissal, both Choirs having gathered together in the midst of the church, sing together the Troparion, **"Glory... Both now..."**, and Kontakion of the Feast; and at the end the sacred ministers, having closed the Holy Doors and bowed profoundly, depart unto the Vestry.
 
@@ -794,7 +794,7 @@ All of the Feast; in place of the Trisagion we sing at the Liturgy: **"All of yo
 1. The service of the Hieromartyr is sung at Compline, on another day.
 2. St. Joseph has nothing in divine worship, except a single Troparion and Kontakion, and this only in our small Horologia and Sluzhebniks;
 
-<sup class="folio-badge">[p. 199]</sup> and the Synaxis of the Most Holy Theotokos likewise has little. Vespers of this day indeed occurs with an Entrance, not for the sake of the Synaxis, but for the sake of the Great Festal Prokimenon. Matins from the beginning even unto the Canon is of the lesser rank, and from the Canon unto the end of the greater rank.
+<sup class="folio-badge">[p. 199]</sup> and the Synaxis of the Most Holy Theotokos likewise has little. Vespers of this day indeed occurs with an Entrance, not for the sake of the Synaxis, but for the sake of the Great Festal Prokeimenon. Matins from the beginning even unto the Canon is of the lesser rank, and from the Canon unto the end of the greater rank.
 3. Although the divine worship of this day, as also of the following day, does not have an All-Night Vigil, nor a Polyeleos, nevertheless our custom, approved by the Synods of Zamosc (*Titulo de Jejuniis et Festis*) and of Lviv (Title IV, Chap. 6), commands to abstain through the first three days of this Feast from servile works and to attend divine services; for to this they reckon December 25, 26, and 27.
 4. The Synaxis of the Most Holy Theotokos has three cases: for it may occur: (1) on a weekday except Monday; (2) on Monday; (3) on Sunday. The reason why the Synaxis of the Most Holy Theotokos has a special Typikon for Monday is this: that in this case the service of the Synaxis has to be joined with the service of the Sunday after the Nativity, which is of the Holy God-ancestors, David the King, Joseph the Betrothed, and James the Brother of the Lord according to the flesh. For if the Synaxis occurs on Monday, then the Sunday after the Nativity would fall on January 1, that is, already after the Apodosis of the Feast, which occurs on December 31; and on this account according to the Typikon it is transferred back to December 26. We set forth the Typikon for all three aforesaid cases.
 
@@ -803,7 +803,7 @@ All of the Feast; in place of the Trisagion we sing at the Liturgy: **"All of yo
 **At Vespers**
 1. Kathisma there is none.
 2. At **"Lord, I have cried"**, Stichera of the Feast on 6; and **"Glory... Both now..."**, of the Feast.
-3. After the Entrance, the Great Prokimenon of the Feast: **"Who is a god so great as our God?"**.
+3. After the Entrance, the Great Prokeimenon of the Feast: **"Who is a god so great as our God?"**.
 4. Aposticha of the Feast.
 5. At the conclusion, Troparion to St. Joseph; **"Glory... Both now..."**, of the Feast.
 
@@ -830,9 +830,9 @@ At all the Hours, Troparion of the Feast; **"Glory..."**, of the Betrothed; and 
 **At the Divine Liturgy**
 1. The first two Antiphons of the Feast, but the third is the daily one with the Refrain of the Feast, likewise also **"Come, let us worship"** with the Refrain of the Feast.
 2. After the Entrance, Troparion of the Feast and of the Betrothed; **"Glory..."**, Kontakion of the Betrothed; **"Both now..."**, Kontakion of the Synaxis of the Most Holy Theotokos. — Trisagion.
-3. All the rest of the Synaxis of the Most Holy Theotokos, only in place of **"It is truly right"**, Heirmos of the Feast; and Communion Hymn of the Feast.
+3. All the rest of the Synaxis of the Most Holy Theotokos, only in place of **"It is truly right"**, Irmos of the Feast; and Communion Hymn of the Feast.
 
-*Note.* If the Synaxis of the Most Holy Theotokos occurs on Saturday, then the Prokimenon, and Apostle and Gospel are first for the Saturday after the Nativity, then for the Synaxis; and the Alleluia both for the Saturday and for the Synaxis is the same and single: **"Arise, O Lord"**; and the Communion Hymn of the Feast and for the Saturday.[^338]
+*Note.* If the Synaxis of the Most Holy Theotokos occurs on Saturday, then the Prokeimenon, and Apostle and Gospel are first for the Saturday after the Nativity, then for the Synaxis; and the Alleluia both for the Saturday and for the Synaxis is the same and single: **"Arise, O Lord"**; and the Communion Hymn of the Feast and for the Saturday.[^338]
 
 **2. Synaxis of the Most Holy Theotokos on Monday**
 *Together with the Service of the Saints of the Sunday after the Nativity.*
@@ -842,7 +842,7 @@ At all the Hours, Troparion of the Feast; **"Glory..."**, of the Betrothed; and 
 **At Vespers**
 1. Kathisma there is none.
 2. At **"Lord, I have cried"**, Stichera on 6: that is, to the Feast 3, and to the God-ancestors 3; **"Glory..."**, to the God-ancestors; **"Both now..."**, to the Feast.
-3. After the Entrance, Prokimenon of the Feast, and **"Let us all say"**.
+3. After the Entrance, Prokeimenon of the Feast, and **"Let us all say"**.
 4. Aposticha of the Feast, only the Doxastikon to the God-ancestors.
 5. At the conclusion: Troparion to the God-ancestors; **"Glory... Both now..."**, of the Feast.
 6. Great Festal Dismissal with commemoration of the Synaxis and of the Saints.
@@ -856,7 +856,7 @@ After the 1st Trisagion, Troparion of the Nativity; after the 2nd, Kontakion of 
 **At Matins**
 1. At **"God is the Lord"**: Troparion of the Feast twice; **"Glory..."**, to the God-ancestors; **"Both now..."**, of the Feast.
 2. Two regular Kathismata with Sessional Hymns of the Feast, then Psalm 50, and immediately the Canon.
-3. 3 Canons on 14: the first of the Feast with the Heirmos on 6, the Heirmos twice; then the second of the Feast on 4, and of the God-ancestors on 4. Katavasia of the Feast after each Ode. After the 3rd Ode, Kontakion-Ikos of the Synaxis, then Sessional Hymn of the God-ancestors; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion-Ikos of the God-ancestors; at the 9th Ode, in place of **"More honorable than the Cherubim"**, the Heirmos of the Canon of the Feast with the Refrains of the Feast; after the 9th Ode, Exaposteilarion of the God-ancestors; **"Glory... Both now..."**, of the Feast.
+3. 3 Canons on 14: the first of the Feast with the Irmos on 6, the Irmos twice; then the second of the Feast on 4, and of the God-ancestors on 4. Katavasia of the Feast after each Ode. After the 3rd Ode, Kontakion-Ikos of the Synaxis, then Sessional Hymn of the God-ancestors; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion-Ikos of the God-ancestors; at the 9th Ode, in place of **"More honorable than the Cherubim"**, the Irmos of the Canon of the Feast with the Refrains of the Feast; after the 9th Ode, Exaposteilarion of the God-ancestors; **"Glory... Both now..."**, of the Feast.
 4. At the Praises: Stichera of the Feast 4; **"Glory..."**, to the God-ancestors; **"Both now..."**, of the Feast.
 5. After the Great Doxology, Troparion to the God-ancestors; **"Glory... Both now..."**, of the Feast.
 6. Great Dismissal of the Feast, with commemorations as at Vespers.
@@ -866,7 +866,7 @@ At all the Hours, Troparion of the Feast, then **"Glory..."**, to the God-ancest
 
 **At the Divine Liturgy**
 1. After the Entrance, Troparion of the Feast and of the God-ancestors; **"Glory..."**, Kontakion of the God-ancestors; **"Both now..."**, of the Synaxis.
-2. Prokimenon and Apostle first for the Synaxis, then for the Fathers; Alleluia and Gospel for the Synaxis and the God-ancestors one (from Matthew, pericope 4).
+2. Prokeimenon and Apostle first for the Synaxis, then for the Fathers; Alleluia and Gospel for the Synaxis and the God-ancestors one (from Matthew, pericope 4).
 3. Communion Hymn of the Feast and of the God-ancestors.
 
 **3. Synaxis of the Most Holy Theotokos on Sunday**
@@ -881,19 +881,19 @@ The service of the Synaxis is omitted, and the Kontakion and Troparion of St. Jo
 *With the Synaxis of the Most Holy Theotokos.*
 
 **At the Divine Liturgy**
-Prokimenon and Apostle and Gospel first for the Saturday after the Nativity, then for the Synaxis; Alleluia for the Saturday and for the Synaxis is one; Communion Hymn to the Feast and for the Saturday.
+Prokeimenon and Apostle and Gospel first for the Saturday after the Nativity, then for the Synaxis; Alleluia for the Saturday and for the Synaxis is one; Communion Hymn to the Feast and for the Saturday.
 Antiphons, Troparia, and the rest, see December 26 here on page 199.
 
 **2. Saturday after the Nativity, December 27, 28, 29, 30**
 
 **At the Divine Liturgy**
-Prokimenon, Apostle, Gospel, and Communion Hymn for the Saturday after the Nativity. Only if this Saturday occurs on December 30, then the Apostle and Gospel are also taken for the Saturday before Theophany in the 2nd place.[^339]
+Prokeimenon, Apostle, Gospel, and Communion Hymn for the Saturday after the Nativity. Only if this Saturday occurs on December 30, then the Apostle and Gospel are also taken for the Saturday before Theophany in the 2nd place.[^339]
 
 <sup class="folio-badge">[p. 205]</sup> **3. Saturday after the Nativity, December 31**
 *With the Apodosis of the Feast of the Nativity.*
 
 **At the Divine Liturgy**
-Prokimenon, Alleluia, and Communion Hymn only of the Feast; but the Apostle and Gospel first for the Saturday after the Nativity, then for the Saturday before Theophany.[^340] All the rest only of the Feast, according to the general rule of the Apodosis of a Feast of the Lord on a weekday.
+Prokeimenon, Alleluia, and Communion Hymn only of the Feast; but the Apostle and Gospel first for the Saturday after the Nativity, then for the Saturday before Theophany.[^340] All the rest only of the Feast, according to the general rule of the Apodosis of a Feast of the Lord on a weekday.
 
 ## Sunday after the Nativity of Christ
 *Of the Holy and Righteous God-ancestors Joseph the Betrothed, and David the King, and James the Brother of the Lord.*
@@ -909,7 +909,7 @@ All according to the Typikon of the following case, with the exception only of t
 
 **At Great Vespers**
 1. At **"Lord, I have cried"**, Stichera on 10: of the Resurrection 3, and of the Feast 4, and of the Saints 3; **"Glory..."**, of the Saints; **"Both now..."**, the 1st Theotokion of the Tone.
-2. Prokimenon of the day: **"The Lord is King"**; Readings there are none.
+2. Prokeimenon of the day: **"The Lord is King"**; Readings there are none.
 3. Aposticha of the Resurrection; **"Glory..."**, of the Saints; **"Both now..."**, of the Feast.
 4. At the conclusion: Troparion of the Resurrection; **"Glory..."**, of the Saints; **"Both now..."**, of the Feast.
 5. Great Dismissal with commemoration of the Service of the Resurrection, and of the Feast, and of the Saints.
@@ -932,7 +932,7 @@ The Triadic Canon of the Tone.
 At all the Hours, Troparion of the Resurrection, then **"Glory..."** at the 1st and 6th Hour of the Feast, at the 3rd and 9th Hour to the Saints; Kontakia: at the 1st and 6th Hour of the Feast, at the 3rd and 9th Hour to the Saints.
 
 **At the Divine Liturgy**
-After the Entrance, Troparion of the Resurrection, and of the Feast, and of the Saints; **"Glory..."**, Kontakion of the Saints; **"Both now..."**, of the Feast. All the rest only to the Saints, except the Prokimenon, which according to the Slavonic Typika will be first of the Resurrection of the Tone, then of the Saints; and the Communion Hymn will be **"Praise the Lord"** and of the Saints.[^341]
+After the Entrance, Troparion of the Resurrection, and of the Feast, and of the Saints; **"Glory..."**, Kontakion of the Saints; **"Both now..."**, of the Feast. All the rest only to the Saints, except the Prokeimenon, which according to the Slavonic Typika will be first of the Resurrection of the Tone, then of the Saints; and the Communion Hymn will be **"Praise the Lord"** and of the Saints.[^341]
 
 **3. Sunday after the Nativity, December 31**
 *With the Apodosis of the Feast of the Nativity.*
@@ -982,7 +982,7 @@ Regarding the 2nd question, that is, what is to be done with that Saturday or Su
 **Typikon for the Saturdays and Sundays Between the Nativity of Christ and Theophany**
 
 **Saturday**
-A Saturday, if between the Nativity and Theophany there be only one, then this may occur either within or outside the Feast of the Nativity of Christ: within the Feast, namely on December 30 or 31, as in the 1st and 2nd rows; outside the Feast, namely on January 1, as in the 7th row. When, therefore, it occurs within the Feast, then the Apostle and Gospel will be first for the Saturday after the Nativity, then for the Saturday before Theophany; but the Prokimenon, Alleluia, and Communion Hymn on December 30 will be only for the Saturday after the Nativity; while on December 31, that is, on the Apodosis of the Feast, it will be only of the Feast. When, however, it occurs outside the Feast, as in the 7th row, that is, on January 1, then the Apostle and Gospel will be first for the Circumcision, then for the Saturday before Theophany; but the Prokimenon, Alleluia, and Communion Hymn only for the Circumcision, because the Saturday does not have these. And for the Saturday after the Nativity, the Apostle and Gospel are taken on the Apodosis of the Feast, December 31; but the Prokimenon, Alleluia, and Communion Hymn only of the Feast.
+A Saturday, if between the Nativity and Theophany there be only one, then this may occur either within or outside the Feast of the Nativity of Christ: within the Feast, namely on December 30 or 31, as in the 1st and 2nd rows; outside the Feast, namely on January 1, as in the 7th row. When, therefore, it occurs within the Feast, then the Apostle and Gospel will be first for the Saturday after the Nativity, then for the Saturday before Theophany; but the Prokeimenon, Alleluia, and Communion Hymn on December 30 will be only for the Saturday after the Nativity; while on December 31, that is, on the Apodosis of the Feast, it will be only of the Feast. When, however, it occurs outside the Feast, as in the 7th row, that is, on January 1, then the Apostle and Gospel will be first for the Circumcision, then for the Saturday before Theophany; but the Prokeimenon, Alleluia, and Communion Hymn only for the Circumcision, because the Saturday does not have these. And for the Saturday after the Nativity, the Apostle and Gospel are taken on the Apodosis of the Feast, December 31; but the Prokeimenon, Alleluia, and Communion Hymn only of the Feast.
 
 **Sunday**
 A Sunday, if between the Nativity and Theophany there be only one, then, similarly as also the Saturday, it occurs either within the Feast, that is, on December 30 or 31, as in the 3rd and 2nd rows, or outside the Feast, that is, on January 1 with the Circumcision, as in the 1st row. And if, therefore, it occurs within the Feast, then the Sunday after the Nativity is taken on December 30 or 31, according to the Typikon set forth here on pages 204 and 205; while for the Sunday before Theophany, it is taken on January 1 in the first place, then of the Circumcision, and all the rest according to the Typikon that is to be set forth for January 1 when it occurs on Sunday. But if a single Sunday occurs on January 1, as in the 1st row, then the Sunday after the Nativity is taken on December 26 with the Synaxis of the Most Holy Theotokos, according to the Typikon here on page 203.[^342]
@@ -1012,7 +1012,7 @@ After the Trisagion, Kontakion to the Saints; **"Glory... Both now..."**, Kontak
 <sup class="folio-badge">[p. 214]</sup> **At Great Matins**
 1. At **"God is the Lord"**, Troparion of the Resurrection twice; **"Glory..."**, to the Saints; **"Both now..."**, of the Feast.
 2. All the rest even unto the Canon is of the Resurrection, according to custom.
-3. 4 Canons on 14: of the Resurrection with the Heirmos on 4, and of the Saints on 4, and both Canons of the Feast on 6. Katavasia of the Feast, the Heirmos of the first Canon. After the 3rd Ode, Kontakion-Ikos and Sessional Hymn of the Saints; **"Glory... Both now..."**, Sessional Hymn of the Feast; after the 6th Ode, Kontakion-Ikos of the Feast; at the 9th Ode, **"More honorable than the Cherubim"**; after the 9th Ode, **"Holy is the Lord our God"**, and Exaposteilarion of the Resurrection; **"Glory..."**, of the Saints; **"Both now..."**, of the Feast.
+3. 4 Canons on 14: of the Resurrection with the Irmos on 4, and of the Saints on 4, and both Canons of the Feast on 6. Katavasia of the Feast, the Irmos of the first Canon. After the 3rd Ode, Kontakion-Ikos and Sessional Hymn of the Saints; **"Glory... Both now..."**, Sessional Hymn of the Feast; after the 6th Ode, Kontakion-Ikos of the Feast; at the 9th Ode, **"More honorable than the Cherubim"**; after the 9th Ode, **"Holy is the Lord our God"**, and Exaposteilarion of the Resurrection; **"Glory..."**, of the Saints; **"Both now..."**, of the Feast.
 4. At the Praises, Stichera indeed: of the Resurrection 4, and of the Feast 4; **"Glory..."**, of the Saints; **"Both now..."**: **"Most blessed art thou"**.
 5. After the Trisagion, Troparion of the Resurrection, one of the two customary ones.
 6. After the Dismissal, **"Glory... Both now..."**, Gospel Sticheron.
@@ -1022,7 +1022,7 @@ At all the Hours, Troparion of the Resurrection, then **"Glory..."** at the 1st 
 
 **At the Divine Liturgy**
 1. Troparion of the Resurrection and of the Feast and of the Saints; **"Glory..."**, Kontakion of the Saints; **"Both now..."**, of the Feast.
-2. Prokimenon of the Feast and of the Saints; Alleluia only of the Feast; Apostle and Gospel only of the Saints.
+2. Prokeimenon of the Feast and of the Saints; Alleluia only of the Feast; Apostle and Gospel only of the Saints.
 3. Communion Hymn **"Praise the Lord"** and of the Feast.[^343]
 
 ## January
@@ -1041,7 +1041,7 @@ Stichera at **"Lord, I have cried"** and at the Aposticha to Basil; **"Both now.
 <sup class="folio-badge">[p. 216]</sup> **At Great Vespers**
 1. **"Blessed is the man"**, according to custom (according to the Typikon, the 1st Antiphon).
 2. At **"Lord, I have cried"**, Stichera indeed: of the Feast 4, and of Basil 4; **"Glory..."**, of Basil; **"Both now..."**, of the Feast.
-3. Prokimenon of the day, and 3 Readings: that is, of the Feast 2, and to the Saint 1.
+3. Prokeimenon of the day, and 3 Readings: that is, of the Feast 2, and to the Saint 1.
 4. At the Litiya and at the Aposticha, Stichera of Basil; only **"Both now..."**, of the Feast.
 5. At the blessing of the loaves: Troparion to Basil twice, and of the Feast once.[^346]
 
@@ -1049,7 +1049,7 @@ Stichera at **"Lord, I have cried"** and at the Aposticha to Basil; **"Both now.
 1. At **"God is the Lord"**: Troparion of the Feast twice; **"Glory..."**, to the Saint; **"Both now..."**, of the Feast.
 2. Two regular Kathismata, with Sessional Hymns of Basil; **"Both now..."**, of the Feast.
 3. Polyeleos with Megalynaria, if thou hast them printed in the Psalter on January 1, and Sessional Hymn to the Saint; only **"Both now..."**, of the Feast; Gradual of Tone 4, 1st Antiphon, and all the rest even unto the Canon to Basil.
-4. 2 Canons on 12: of the Feast with the Heirmos on 4, the Heirmos twice; and of the Saint on 8. Regular Katavasia, each Choir its own Heirmos. After the 3rd Ode, Sessional Hymn of Basil; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion-Ikos of Basil; at the 9th Ode, in place of **"More honorable than the Cherubim"**, Refrains of the Feast and of the Saint; after the 9th Ode, Exaposteilarion of the Saint; **"Glory... Both now..."**, of the Feast.
+4. 2 Canons on 12: of the Feast with the Irmos on 4, the Irmos twice; and of the Saint on 8. Regular Katavasia, each Choir its own Irmos. After the 3rd Ode, Sessional Hymn of Basil; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion-Ikos of Basil; at the 9th Ode, in place of **"More honorable than the Cherubim"**, Refrains of the Feast and of the Saint; after the 9th Ode, Exaposteilarion of the Saint; **"Glory... Both now..."**, of the Feast.
 5. At the Praises, Stichera on 6: to the Feast 3, and to the Saint 3; **"Glory..."**, to the Saint; **"Both now..."**, to the Feast.
 6. After the Great Doxology, Troparion of Basil; **"Glory... Both now..."**, of the Feast.
 7. Great Festal Dismissal with commemoration of Basil.
@@ -1060,11 +1060,11 @@ At all the Hours, Troparion of the Feast; **"Glory..."**, of Basil; Kontakia: at
 **At the Divine Liturgy of Basil**
 1. Daily Antiphons: **"It is good to give praise"**.
 2. Troparion of the Circumcision and to the Saint; **"Glory..."**, Kontakion to the Saint; **"Both now..."**, of the Circumcision.
-3. Prokimenon, Apostle and Gospel, and Communion Hymn of the Circumcision and to the Saint; Alleluia of the Circumcision and to the Saint, one.[^347]
-4. In place of **"It is truly right"** we sing **"All of creation rejoices in thee"**, but according to the new Typikon of our Sluzhebnik the Heirmos of the 9th Ode of the Feast.
+3. Prokeimenon, Apostle and Gospel, and Communion Hymn of the Circumcision and to the Saint; Alleluia of the Circumcision and to the Saint, one.[^347]
+4. In place of **"It is truly right"** we sing **"All of creation rejoices in thee"**, but according to the new Typikon of our Sluzhebnik the Irmos of the 9th Ode of the Feast.
 
 **Notes**
-1. If the Nativity of Christ, and consequently also January 1, occurs on Monday or Tuesday, then the Sunday before Theophany has no place, as is seen in the Table here on page 206, and then the later Slavonic Typika[^348] appoint the Prokimenon, Apostle, Alleluia, and Gospel, and Communion Hymn of that Sunday on January 1 with the Circumcision, according to the Typikon about to be set forth immediately for the case of January 1 on Sunday: that is, then the Sunday before Theophany takes the first place, then the Circumcision, while the Apostle and Gospel of Basil fall away.
+1. If the Nativity of Christ, and consequently also January 1, occurs on Monday or Tuesday, then the Sunday before Theophany has no place, as is seen in the Table here on page 206, and then the later Slavonic Typika[^348] appoint the Prokeimenon, Apostle, Alleluia, and Gospel, and Communion Hymn of that Sunday on January 1 with the Circumcision, according to the Typikon about to be set forth immediately for the case of January 1 on Sunday: that is, then the Sunday before Theophany takes the first place, then the Circumcision, while the Apostle and Gospel of Basil fall away.
 2. If January 1 occurs on Saturday, then after the Apostle and Gospel of the Circumcision there is read the Apostle and Gospel for the Saturday before Theophany, without Basil.[^349] The rest as indicated above.
 
 **2. January 1 on Sunday**
@@ -1077,7 +1077,7 @@ At all the Hours, Troparion of the Feast; **"Glory..."**, of Basil; Kontakia: at
 **At Great Vespers**
 1. **"Blessed is the man"**, according to custom.
 2. At **"Lord, I have cried"**, Stichera on 10: of the Resurrection 3, and of the Feast 3, and of the Saint 4; **"Glory..."**, of the Saint; **"Both now..."**, the 1st Theotokion of the Tone.
-3. Prokimenon: **"The Lord is King"**, and 3 Readings (of the Circumcision 2, and of Basil 1).
+3. Prokeimenon: **"The Lord is King"**, and 3 Readings (of the Circumcision 2, and of Basil 1).
 4. At the Litiya, Stichera of the Saint; only **"Both now..."**, of the Feast.
 
 <sup class="folio-badge">[p. 219]</sup> 5. Aposticha of the Resurrection; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
@@ -1086,7 +1086,7 @@ At all the Hours, Troparion of the Feast; **"Glory..."**, of Basil; Kontakia: at
 **At Great Matins**
 1. At **"God is the Lord"**: Troparion of the Resurrection twice; **"Glory..."**, to the Saint; **"Both now..."**, to the Feast.
 2. Two regular Kathismata, and all the rest even unto the Canon is of the Resurrection, according to custom; nevertheless after the Polyeleos with Megalynaria (if thou hast them), and with the Angelic Host, there will be all three Sessional Hymns of the Saint; only **"Both now..."**, of the Feast.
-3. 3 Canons on 14: of the Resurrection with the Heirmos on 4, and of the Feast on 4, and of the Saint on 6. Regular Katavasia of two heirmoi, each Choir its own Heirmos. After the 3rd Ode, Kontakion-Ikos of the Feast and Sessional Hymn of the Saint; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion-Ikos of the Saint; at the 9th Ode, **"More honorable than the Cherubim"**; after the 9th Ode, **"Holy is the Lord our God"**, and Exaposteilarion of the Resurrection; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
+3. 3 Canons on 14: of the Resurrection with the Irmos on 4, and of the Feast on 4, and of the Saint on 6. Regular Katavasia of two irmoi, each Choir its own Irmos. After the 3rd Ode, Kontakion-Ikos of the Feast and Sessional Hymn of the Saint; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion-Ikos of the Saint; at the 9th Ode, **"More honorable than the Cherubim"**; after the 9th Ode, **"Holy is the Lord our God"**, and Exaposteilarion of the Resurrection; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
 4. At the Praises, Stichera indeed: of the Resurrection 4, and of the Saint 4 with his two Refrains; **"Glory..."**, Gospel Sticheron; **"Both now..."**: **"Most blessed art thou"**.
 5. After the Trisagion, Troparion of the Resurrection, one of the two customary ones.
 
@@ -1096,7 +1096,7 @@ At all the Hours, Troparion of the Resurrection, then **"Glory..."** at the 1st 
 **At the Divine Liturgy of Basil**
 1. After the Entrance: Troparion of the Resurrection, and of the Feast, and of the Saint; **"Glory..."**, Kontakion of the Saint; **"Both now..."**, of the Feast.
 
-<sup class="folio-badge">[p. 220]</sup> 2. Prokimenon of the Sunday before Theophany, and of the Saint; Alleluia of the Sunday before Theophany and of the Feast; Apostle and Gospel of the Sunday before Theophany; then of the Feast, without Basil.
+<sup class="folio-badge">[p. 220]</sup> 2. Prokeimenon of the Sunday before Theophany, and of the Saint; Alleluia of the Sunday before Theophany and of the Feast; Apostle and Gospel of the Sunday before Theophany; then of the Feast, without Basil.
 3. Communion Hymn **"Praise the Lord"**, and of the Saint.[^350]
 
 ## January 2, 3, 4, and 5: Forefeast of Theophany
@@ -1107,7 +1107,7 @@ All according to the Typikon of the Forefeast of the Nativity of Christ on page 
 
 **At the Divine Liturgy**
 1. After the Entrance: Troparion; **"Glory... Both now..."**, Kontakion of the Forefeast.
-2. Prokimenon, Alleluia, and Communion Hymn of the day; Apostle and Gospel for the Saturday before Theophany.
+2. Prokeimenon, Alleluia, and Communion Hymn of the day; Apostle and Gospel for the Saturday before Theophany.
 
 **Sunday before Theophany**
 *Within the Forefeast of Theophany.*
@@ -1115,7 +1115,7 @@ All according to the Typikon of the Forefeast of the Nativity of Christ on page 
 **At the Divine Liturgy**
 1. After the Entrance: Troparion of the Resurrection and of the Forefeast; **"Glory..."**, Kontakion of the Resurrection; **"Both now..."**, of the Forefeast.
 
-<sup class="folio-badge">[p. 221]</sup> 2. Prokimenon, Alleluia, and Communion Hymn of the day; Apostle and Gospel of the Sunday before Theophany; Communion Hymn: **"Praise the Lord"** (*Хвалите*).
+<sup class="folio-badge">[p. 221]</sup> 2. Prokeimenon, Alleluia, and Communion Hymn of the day; Apostle and Gospel of the Sunday before Theophany; Communion Hymn: **"Praise the Lord"** (*Хвалите*).
 
 **The Eve of Theophany**
 All according to the Typikon of the Eve of the Nativity of Christ, here on page 179.
@@ -1129,7 +1129,7 @@ All according to the Typikon of the Feast of the Nativity of Christ, here on pag
 **Typikon**
 After the Prayer behind the Ambo, but if it is Saturday or Sunday, then after the Dismissal of Vespers, the church Cross-bearer, having stood with the Cross between two candle-bearers in the midst of the Temple, and before him the Church Server with the Trikiria, with the Censer and with the incense boat, the Deacon having taken the Holy Gospel from the Holy Table, and the Priest in his right hand the Precious Cross, and having bowed deeply toward the Holy Mysteries, go forth through the Royal Doors, first the Deacon with the Gospel, and after him also the Priest with the Cross, vested in all the sacred vestments of their order, and while the choir sings the Troparia of the Cross of the Lord,[^352] all follow into the Church Narthex; and when they arrive there, the Deacon places the Holy Gospel, and the Priest the Cross on a table covered with a cloth, or with a clean linen, upon which is also a spacious vessel with water, and immediately the Priest censes from the four sides of the table, and the bystanders according to rank.
 
-After the conclusion of the Troparia follow the three Readings of the Prophecy, then the Apostle with its Prokimenon, and Alleluia, during which the Deacons cense the water from the four sides of the Tetrapod, and the Priest and the bystanders according to rank; after this the Priest himself reads the Gospel, the first Deacon having proclaimed beforehand: **"Wisdom! Stand aright!"** and the rest, and the second: **"Let us be attentive!"**
+After the conclusion of the Troparia follow the three Readings of the Prophecy, then the Apostle with its Prokeimenon, and Alleluia, during which the Deacons cense the water from the four sides of the Tetrapod, and the Priest and the bystanders according to rank; after this the Priest himself reads the Gospel, the first Deacon having proclaimed beforehand: **"Wisdom! Stand aright!"** and the rest, and the second: **"Let us be attentive!"**
 
 After the chanting of the Gospel, the Deacon says the Ektenia: **"In peace let us pray to the Lord"**, during the recitation of which the Priest reads secretly the prayer: **"Lord Jesus Christ"**; and after the prayer he does not exclaim, but says to himself: **"Amen"**; and when **"Commemorating our most holy, most pure"** is said, the Priest begins this prayer in a loud voice: **"Great art Thou, O Lord"**,[^353] but the prayer **"O Trinity transcendent in essence"**, since in only certain editions it is found, he may omit, the *Euchologion* of Benedict consenting thereto, although our Typika do not grant dispensation for this.[^354]
 
@@ -1143,13 +1143,13 @@ After the conclusion of this prayer the Choir: **"Amen"**, the Priest: **"Peace 
 All according to the Typikon of December 25, here on page 194.
 
 **January 7: Synaxis of the Holy Prophet, Forerunner and Baptist John**
-This Synaxis can occur either on weekdays, or on Sunday. His service has the form of a Saint on 6 without Polyeleos, however with Great Doxology; Vespers is with an Entrance for the sake of the Great Festal Prokimenon; Matins from the beginning unto the Canon is of the lesser form, but from the Canon unto the end of the greater form. Behold the Typikon for both cases.
+This Synaxis can occur either on weekdays, or on Sunday. His service has the form of a Saint on 6 without Polyeleos, however with Great Doxology; Vespers is with an Entrance for the sake of the Great Festal Prokeimenon; Matins from the beginning unto the Canon is of the lesser form, but from the Canon unto the end of the greater form. Behold the Typikon for both cases.
 
 **1. Synaxis of the Forerunner on Weekdays**
 **At Vespers**
 1. Kathisma is omitted, for the sake of the labor of the past vigil.
 2. At **"Lord, I have cried"**, Stichera on 6: of the Feast 3, and of the Forerunner 3; **"Glory..."**, of the Forerunner; **"Both now..."**, of the Feast.
-3. Entrance, and Great Prokimenon of the Feast, and **"Let us all say"**.
+3. Entrance, and Great Prokeimenon of the Feast, and **"Let us all say"**.
 
 <sup class="folio-badge">[p. 226]</sup> 4. Aposticha of the Feast, only the Doxastikon of the Forerunner.
 5. At the conclusion: Troparion of the Forerunner; **"Glory... Both now..."**, of the Feast.
@@ -1164,7 +1164,7 @@ After the 1st Trisagion, Troparion of the Feast; and after the 2nd, Kontakion of
 **At Matins**
 1. At **"God is the Lord"**: Troparion of the Feast twice; **"Glory..."**, of the Forerunner; **"Both now..."**, of the Feast.
 2. Two regular Kathismata with Sessional Hymns of the Feast; and immediately Psalm 50 and the Canon.
-3. 3 Canons on 14: the first of the Feast with the Heirmos on 6, then the other of the Feast with the Heirmos on 4, the Heirmoi of both Canons twice, and of the Forerunner on 4. Katavasia after each Ode: the Heirmoi of both Canons of the Feast. After the 3rd Ode, Kontakion-Ikos of the Feast, and Sessional Hymn of the Feast, together also with that of the Forerunner; after the 6th Ode, Kontakion-Ikos of the Forerunner; at the 9th Ode, in place of **"More honorable than the Cherubim"**, the Refrains of the Feast and of the Forerunner; after the 9th Ode, Exaposteilarion of the Forerunner; **"Glory... Both now..."**, of the Feast.
+3. 3 Canons on 14: the first of the Feast with the Irmos on 6, then the other of the Feast with the Irmos on 4, the Irmoi of both Canons twice, and of the Forerunner on 4. Katavasia after each Ode: the Irmoi of both Canons of the Feast. After the 3rd Ode, Kontakion-Ikos of the Feast, and Sessional Hymn of the Feast, together also with that of the Forerunner; after the 6th Ode, Kontakion-Ikos of the Forerunner; at the 9th Ode, in place of **"More honorable than the Cherubim"**, the Refrains of the Feast and of the Forerunner; after the 9th Ode, Exaposteilarion of the Forerunner; **"Glory... Both now..."**, of the Feast.
 
 <sup class="folio-badge">[p. 227]</sup> 4. At the Praises, Stichera on 4, all of the Feast; **"Glory..."**, of the Forerunner; **"Both now..."**, of the Feast.
 5. After the Great Doxology, Troparion of the Forerunner; **"Glory... Both now..."**, of the Feast.
@@ -1175,10 +1175,10 @@ At all the Hours, Troparion of the Feast, then **"Glory..."**, of the Synaxis. K
 
 **At the Divine Liturgy**
 1. Troparion of the Feast and of the Forerunner; **"Glory..."**, Kontakion of the Forerunner; **"Both now..."**, of the Feast.
-2. Prokimenon, Apostle, Alleluia, and Gospel of the Forerunner.
+2. Prokeimenon, Apostle, Alleluia, and Gospel of the Forerunner.
 3. Communion Hymn of the Feast and of the Forerunner.
 
-*Note.* If the Synaxis of the Forerunner occurs on Saturday, then the Prokimenon, Alleluia, and Communion Hymn will be of the Feast and of the Forerunner; but the Apostle and Gospel of the Saturday after Theophany, then of the Forerunner.
+*Note.* If the Synaxis of the Forerunner occurs on Saturday, then the Prokeimenon, Alleluia, and Communion Hymn will be of the Feast and of the Forerunner; but the Apostle and Gospel of the Saturday after Theophany, then of the Forerunner.
 
 **2. Synaxis of the Forerunner on Sunday**
 **At Great Vespers**
@@ -1196,7 +1196,7 @@ Triadicon Canon of the Tone.
 **At Great Matins**
 1. At **"God is the Lord"**, Troparion Sunday twice; **"Glory..."**, of the Forerunner; **"Both now..."**, of the Feast.
 2. All the rest even unto the Canon is Sunday.
-3. 4 Canons on 14: Sunday with the Heirmos on 4, and of the Feast both Canons on 6, and of the Forerunner on 4. Katavasia of the Feast. After the 3rd Ode, Kontakion-Ikos of the Feast, and Sessional Hymn of the Forerunner; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion-Ikos of the Forerunner; at the 9th Ode, **"More honorable than the Cherubim"**; after the 9th Ode, Exaposteilarion Sunday; **"Glory..."**, of the Forerunner; **"Both now..."**, of the Feast.
+3. 4 Canons on 14: Sunday with the Irmos on 4, and of the Feast both Canons on 6, and of the Forerunner on 4. Katavasia of the Feast. After the 3rd Ode, Kontakion-Ikos of the Feast, and Sessional Hymn of the Forerunner; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion-Ikos of the Forerunner; at the 9th Ode, **"More honorable than the Cherubim"**; after the 9th Ode, Exaposteilarion Sunday; **"Glory..."**, of the Forerunner; **"Both now..."**, of the Feast.
 4. At the Praises, Stichera on 8: Sunday 4, and of the Feast 4 with their Refrains, and the Doxastikon of the Forerunner with its proper Refrain; then **"Glory..."**, Gospel Sticheron; **"Both now..."**, **"Most blessed art thou"**.
 5. After the Trisagion, Troparion Sunday, one of the two customary ones.
 
@@ -1210,17 +1210,17 @@ At all the Hours, Troparion Sunday, then **"Glory..."** at the 1st and 6th Hour 
 **Saturday after Theophany**
 **At the Divine Liturgy**
 **1. Outside the Synaxis of the Forerunner**
-1. Prokimenon, Alleluia, and Communion Hymn of the Feast.
+1. Prokeimenon, Alleluia, and Communion Hymn of the Feast.
 2. Apostle and Gospel of the Saturday after Theophany.
 
 **2. Within the Synaxis of the Forerunner**
-1. Prokimenon, Alleluia, and Communion Hymn of the Feast and of the Forerunner.
+1. Prokeimenon, Alleluia, and Communion Hymn of the Feast and of the Forerunner.
 2. Apostle and Gospel of the Saturday after Theophany and of the Forerunner.
 
 **Sunday after Theophany**
 **At the Divine Liturgy**
 **1. Outside the Synaxis of the Forerunner and Outside the Sunday of the Publican and the Pharisee**
-1. Prokimenon, Apostle, Alleluia, and Gospel only of the Sunday after Theophany.[^363]
+1. Prokeimenon, Apostle, Alleluia, and Gospel only of the Sunday after Theophany.[^363]
 2. Communion Hymn: **"Praise the Lord"** (*Хвалите*) and of the Feast.
 
 <sup class="folio-badge">[p. 230]</sup> **2. With the Synaxis of the Forerunner**
@@ -1228,7 +1228,7 @@ See the Typikon here above on page 227, concerning the Synaxis of the Forerunner
 
 **3. With the Sunday of the Publican and the Pharisee**
 1. Troparion Sunday and of the Feast; **"Glory..."**, Kontakion of the Publican; **"Both now..."**, Kontakion of the Feast.
-2. Prokimenon and Alleluia of the Sunday after Theophany; Apostle and Gospel first of the Sunday after Theophany, then of the Sunday of the Publican.
+2. Prokeimenon and Alleluia of the Sunday after Theophany; Apostle and Gospel first of the Sunday after Theophany, then of the Sunday of the Publican.
 3. Communion Hymn: **"Praise the Lord"** (*Хвалите*) and of the Feast.[^364]
 
 **January 11: Our Venerable Father Theodosius**
@@ -1250,7 +1250,7 @@ After **"It is truly right"**, Kontakion of the Feast; **"Glory... Both now..."*
 **At Great Matins**
 1. At **"God is the Lord"**, Troparion Sunday twice; **"Glory... Both now..."**, of the Feast.
 2. All the rest even unto the Canon is Sunday according to custom; only after Psalm 50 at **"Glory..."** we sing: **"Open unto me the doors of repentance"**, at **"Both now..."**: **"Guide me in the paths of salvation"**; at **"Have mercy upon me, O God"**: **"When I ponder the multitude of evil deeds I have done"**.
-3. 4 Canons on 14: Sunday with the Heirmos on 4, and of the Triodion on 4, and of the Feast both Canons on 6. Katavasia of the Feast. After the 3rd Ode, Kontakion-Ikos, and Sessional Hymn of the Triodion; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion-Ikos of the Feast; at the 9th Ode, **"More honorable than the Cherubim"**; after the 9th Ode, Exaposteilarion Sunday; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast.
+3. 4 Canons on 14: Sunday with the Irmos on 4, and of the Triodion on 4, and of the Feast both Canons on 6. Katavasia of the Feast. After the 3rd Ode, Kontakion-Ikos, and Sessional Hymn of the Triodion; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion-Ikos of the Feast; at the 9th Ode, **"More honorable than the Cherubim"**; after the 9th Ode, Exaposteilarion Sunday; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast.
 4. At the Praises, Stichera on 8: Sunday 4, and of the Feast with the Doxastikon 4; **"Glory..."**, of the Triodion; **"Both now..."**, **"Most blessed art thou"**.
 5. After the Great Doxology, Troparion Sunday, one of the two customary ones.
 6. After the Dismissal of Matins, **"Glory... Both now..."**, Gospel Sticheron.
@@ -1260,7 +1260,7 @@ At all the Hours, Troparion Sunday; **"Glory..."**, of the Feast; and the Kontak
 
 **At the Divine Liturgy**
 1. Troparion Sunday and of the Feast; **"Glory..."**, Kontakion of the Triodion; **"Both now..."**, of the Feast.
-2. Prokimenon and Alleluia of the Tone and of the Feast; Apostle and Gospel of the Sunday of the Publican.
+2. Prokeimenon and Alleluia of the Tone and of the Feast; Apostle and Gospel of the Sunday of the Publican.
 3. Communion Hymn: **"Praise the Lord"** (*Хвалите*) and of the Feast.
 
 <sup class="folio-badge">[p. 233]</sup> **Commemorations in January:**
@@ -1309,7 +1309,7 @@ All as outside the Triodion.
 
 **At Great Matins**
 1. From the beginning even unto the Canon, all according to the general Typikon of a Saint with Vigil on Sunday, only if it is the Sunday of the Prodigal Son or Meat-fare Sunday, we append to the Polyeleos also Psalm 136: **"By the rivers of Babylon"**, and after Psalm 50 we sing: **"Open unto me the doors of repentance"** and the rest, with the Sticheron: **"When I ponder the multitude of evil deeds I have done"**.[^368]
-2. 4 Canons on 14: Sunday with the Heirmos on 4, and of the Mother of God (which is in the regular Oktoechos) on 2, and of the Triodion on 4, and of the Saints on 4. (If it is Meat-fare Sunday, then Sunday on 4, and of the Triodion on 6, and of the Saints on 4). Regular Katavasia: **"The One Who traversed the deep"** (*Сушу глубородительную*). After the 3rd Ode, Kontakion-Ikos, and Sessional Hymn of the Saints; **"Both now..."**, of the Triodion; after the 6th Ode, Kontakion-Ikos of the Triodion; at the 9th Ode, **"More honorable than the Cherubim"**; after the 9th Ode, **"Holy is the Lord our God"**, and Exaposteilarion Sunday; **"Glory..."**, of the Saints; **"Both now..."**, of the Triodion.
+2. 4 Canons on 14: Sunday with the Irmos on 4, and of the Mother of God (which is in the regular Oktoechos) on 2, and of the Triodion on 4, and of the Saints on 4. (If it is Meat-fare Sunday, then Sunday on 4, and of the Triodion on 6, and of the Saints on 4). Regular Katavasia: **"The One Who traversed the deep"** (*Сушу глубородительную*). After the 3rd Ode, Kontakion-Ikos, and Sessional Hymn of the Saints; **"Both now..."**, of the Triodion; after the 6th Ode, Kontakion-Ikos of the Triodion; at the 9th Ode, **"More honorable than the Cherubim"**; after the 9th Ode, **"Holy is the Lord our God"**, and Exaposteilarion Sunday; **"Glory..."**, of the Saints; **"Both now..."**, of the Triodion.
 3. At the Praises, Stichera on 8: Sunday 4, and of the Saints with the Doxastikon 4, with their two Refrains. (On Meat-fare Sunday, after the Stichera of the Saints with their Refrains we say the Refrain: **"Arise, O Lord"**, and the Sticheron of the Triodion); **"Glory..."**, of the Triodion; **"Both now..."**, **"Most blessed art thou"**.
 4. After the Great Doxology, Troparion Sunday, one of the two.
 5. After the Dismissal of Matins, **"Glory... Both now..."**, Gospel Sticheron.
@@ -1319,7 +1319,7 @@ At all the Hours, Troparion Sunday; **"Glory..."**, of the Saints. Kontakia: at 
 
 **At the Divine Liturgy**
 1. Troparion Sunday and of the Saints; then Kontakion Sunday; **"Glory..."**, of the Saints; **"Both now..."**, Kontakion of the Triodion. (Thus the Typika of the Slavic Menaia; but the Greek Typika and those of our Sluzhebniks do not appoint the Sunday Kontakion).
-2. Prokimenon and Alleluia of the Sunday Tone (On Meat-fare and Cheese-fare Sunday it will be the proper one and of the Saints).
+2. Prokeimenon and Alleluia of the Sunday Tone (On Meat-fare and Cheese-fare Sunday it will be the proper one and of the Saints).
 
 <sup class="folio-badge">[p. 238]</sup> 3. Apostle and Gospel of the Sunday and of the Saints.
 4. Communion Hymn: **"Praise the Lord"** (*Хвалите*) and of the Saints.
@@ -1372,7 +1372,7 @@ Kontakion of the Forefeast; **"Glory... Both now..."**, Kontakion of the Triodio
 1. At **"God is the Lord"** (*Богъ Господь*), Troparion of the Resurrection twice; **"Glory... Both now..."**, of the Forefeast.
 2. All the rest up to the Canon is of the Resurrection according to custom; only on the Sunday of the Prodigal Son, Meat-fare, and Cheese-fare Sunday we add to the Polyeleos Psalm 136, **"By the rivers of Babylon"** (*На рѣкахъ Вавѵлонскихъ*), and before the Canon we sing **"Open to me the doors of repentance"** (*Покаянія отверзи ми*).
 
-<sup class="folio-badge">[p. 242]</sup> 3. 4 Canons for 14: of the Resurrection with the Heirmos for 4, of the Theotokos for 2, of the Forefeast for 4, and of the Triodion for 4. Katavasia of the Feast.
+<sup class="folio-badge">[p. 242]</sup> 3. 4 Canons for 14: of the Resurrection with the Irmos for 4, of the Theotokos for 2, of the Forefeast for 4, and of the Triodion for 4. Katavasia of the Feast.
 On Meat-fare Sunday: 3 Canons: of the Resurrection for 4, of the Forefeast for 4, and of the Triodion for 6. Katavasia of the Triodion.
 After the 3rd Ode, Kontakion and Ikos of the Forefeast, and Sessional Hymn of the Triodion; **"Glory... Both now..."**, of the Forefeast. After the 6th Ode, Kontakion and Ikos of the Triodion. After the 9th Ode, Exapostilarion of the Resurrection; **"Glory..."**, of the Triodion; **"Both now..."**, of the Forefeast.
 4. At the Praises, 8 Stichera: 5 of the Octoechos and 3 of the Triodion with their verses. (On Meat-fare Sunday: 4 of the Octoechos and 4 of the Triodion); **"Glory..."**, of the Triodion; **"Both now..."**, **"O Most Blessed"** (*Преблагословенна*).
@@ -1384,14 +1384,14 @@ At all the Hours, Troparion of the Resurrection; **"Glory..."**, of the Forefeas
 
 **At the Divine Liturgy**
 1. Troparion of the Resurrection and of the Forefeast; **"Glory..."**, Kontakion of the Triodion; **"Both now..."**, of the Forefeast.
-2. Prokimenon and Alleluia of the Tone; Apostle, Gospel, and Communion Hymn of the day.
-(On Meat-fare Sunday: Prokimenon and Alleluia of the Triodion; Communion Hymn: **"Praise the Lord"** (*Хвалите*) and of the Triodion.)
+2. Prokeimenon and Alleluia of the Tone; Apostle, Gospel, and Communion Hymn of the day.
+(On Meat-fare Sunday: Prokeimenon and Alleluia of the Triodion; Communion Hymn: **"Praise the Lord"** (*Хвалите*) and of the Triodion.)
 
 <sup class="folio-badge">[p. 243]</sup> **2. Forefeast of the Meeting on Meat-fare Saturday**
 When the Forefeast of the Meeting occurs on Meat-fare Saturday, we then sing the service of the Forefeast beforehand on Friday together with the Holy Unmercenaries Cyrus and John and the Martyr Tryphon,[^372] according to the general Typikon for two Saints for 4 with a Forefeast; only at **"Lord, I have cried"** (*Господи воззвахъ*) there are 3 Stichera of the Forefeast and 3 to the Holy Unmercenaries; while the Stichera of Tryphon are taken on the morrow at the Praises for 4; **"Glory... Both now..."**, of the Forefeast;[^373] after them, at the Aposticha, Stichera of the Forefeast with their verses. On Meat-fare Saturday itself we sing the customary Office for the Departed.
 
 **3. Forefeast of the Meeting on Cheese-fare Monday, Tuesday, and Thursday**
-All according to the general Typikon of a Saint for 6 in the Forefeast, only at the Aposticha of Vespers, and likewise of Matins, there are no Stichera of the Forefeast, but the Idiomelon of the day from the Triodion twice, and the Martyr's hymn, with the customary verses, then **"Glory... Both now..."**, of the Forefeast. And at Matins after the 2nd Kathisma there is no Sessional Hymn of the Fore- -feast, but of the Triodion; and the Canon, where the Triode occurs, is of the Forefeast with the Heirmos for 4, of the Saint three Troparia for 2, and of the Triodion for 8.[^374] Katavasia after the 3rd, 6th, 8th, and 9th Odes is the Heirmos of the Canon of the Saint; and in general, in whichever Odes the Triode occurs, there is the Katavasia of the Triodion.
+All according to the general Typikon of a Saint for 6 in the Forefeast, only at the Aposticha of Vespers, and likewise of Matins, there are no Stichera of the Forefeast, but the Idiomelon of the day from the Triodion twice, and the Martyr's hymn, with the customary verses, then **"Glory... Both now..."**, of the Forefeast. And at Matins after the 2nd Kathisma there is no Sessional Hymn of the Fore- -feast, but of the Triodion; and the Canon, where the Triode occurs, is of the Forefeast with the Irmos for 4, of the Saint three Troparia for 2, and of the Triodion for 8.[^374] Katavasia after the 3rd, 6th, 8th, and 9th Odes is the Irmos of the Canon of the Saint; and in general, in whichever Odes the Triode occurs, there is the Katavasia of the Triodion.
 
 **4. Forefeast of the Meeting on Cheese-fare Wednesday and Friday**
 All as in the preceding case, however:
@@ -1405,7 +1405,7 @@ The service of the Holy Martyr Tryphon is sung at Compline, or whenever the Supe
 **At Vespers**
 1. Kathisma of the day.[^375]
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 6 Stichera: 3 of the Forefeast and 3 of the Saints; **"Glory..."**, of the Saints; **"Both now..."**, Dogmatikon Theotokion of the Tone that is concluding (1st Theotokion).
-3. After the Prokimenon of the day, one Reading of the Triodion, and the Prokimenon of the Triodion, without the Ektenia: **"Let us all say"** (*Рцѣмъ вси*).[^376]
+3. After the Prokeimenon of the day, one Reading of the Triodion, and the Prokeimenon of the Triodion, without the Ektenia: **"Let us all say"** (*Рцѣмъ вси*).[^376]
 4. Aposticha of the Triodion; **"Glory..."**, of the Fathers; **"Both now..."**, of the Forefeast.
 5. At the conclusion: Troparion of the Fathers; **"Glory... Both now..."**, of the Forefeast.
 6. Ektenia: **"Have mercy on us, O God"** (*Помилуй насъ Боже*).
@@ -1417,7 +1417,7 @@ After the Canon, Kontakion of the Fathers; **"Glory... Both now..."**, Kontakion
 1. At **"God is the Lord"** (*Богъ Господь*), Troparion of the Forefeast twice; **"Glory..."**, of the Fathers; **"Both now..."**, of the Forefeast.
 
 <sup class="folio-badge">[p. 246]</sup> 2. Two Kathismata of the day with Sessional Hymns of the Fathers; **"Glory... Both now..."**, of the Forefeast.
-3. Two Canons for 14: of the Forefeast for 6, and of the Fathers for 8. Katavasia after each Ode is the Heirmos of the Triodion. After the 3rd Ode, Kontakion and Ikos of the Forefeast, and Sessional Hymn of the Fathers; **"Glory... Both now..."**, of the Forefeast. After the 6th Ode, Kontakion and Ikos of the Fathers. After the 9th Ode, Exapostilarion of the Fathers; **"Glory... Both now..."**, of the Forefeast.
+3. Two Canons for 14: of the Forefeast for 6, and of the Fathers for 8. Katavasia after each Ode is the Irmos of the Triodion. After the 3rd Ode, Kontakion and Ikos of the Forefeast, and Sessional Hymn of the Fathers; **"Glory... Both now..."**, of the Forefeast. After the 6th Ode, Kontakion and Ikos of the Fathers. After the 9th Ode, Exapostilarion of the Fathers; **"Glory... Both now..."**, of the Forefeast.
 4. At the Praises, Stichera of the Fathers for 4; **"Glory..."**, of the Fathers; **"Both now..."**, of the Forefeast.
 5. Great Doxology, and Troparion of the Fathers; **"Glory... Both now..."**, of the Forefeast.
 
@@ -1476,14 +1476,14 @@ All as in the preceding case, only at the conclusion of Vespers, of Matins, and 
 **5. The Meeting on Cheese-fare Saturday**
 **At Small Vespers**
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), Stichera of the Feast for 4.
-2. After the Prokimenon of the day, Old Testament Reading (*Paremia*), and Prokimenon of the Triodion.
+2. After the Prokeimenon of the day, Old Testament Reading (*Paremia*), and Prokeimenon of the Triodion.
 3. Aposticha of the Triodion; **"Glory... Both now..."**, of the Feast.
 4. At the conclusion, Troparion of the Fathers; **"Glory... Both now..."**, of the Feast.
 
 **At Great Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*), according to custom.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Feast and 4 of the Fathers; **"Glory..."**, of the Fathers; **"Both now..."**, of the Feast.
-3. Prokimenon of the day, and 3 Readings of the Feast.[^377]
+3. Prokeimenon of the day, and 3 Readings of the Feast.[^377]
 4. At the Litiya, Stichera of the Feast.[^378]
 
 <sup class="folio-badge">[p. 250]</sup> 5. Aposticha of the Feast, only the Doxastikon of the Fathers.
@@ -1521,7 +1521,7 @@ All according to the Typikon of the Forefeast here on page 239, only:
 1. At Matins: the last Canon is of the Feast, and the penultimate of the Triodion. (In the Forefeast, the last is of the Triodion, and the penultimate of the Feast).
 
 <sup class="folio-badge">[p. 252]</sup> And at the Praises here on Meat-fare Sunday there are not only 8 Stichera, but also a 9th with the verse **"Arise, O Lord"** (*Воскресни Господи*).
-2. At the Divine Liturgy: instead of **"It is truly right"** (*Достойно есть*), we sing here the Heirmos of the Feast; all the rest as in the Forefeast here on page 240.
+2. At the Divine Liturgy: instead of **"It is truly right"** (*Достойно есть*), we sing here the Irmos of the Feast; all the rest as in the Forefeast here on page 240.
 
 **2. Afterfeast of the Meeting on Meat-fare Saturday**
 The service of the Afterfeast is omitted.
@@ -1539,9 +1539,9 @@ All according to the Typikon of the Forefeast here on page 242, only:
 
 <sup class="folio-badge">[p. 253]</sup> 1. At Vespers at **"Lord, I have cried"** (*Господи воззвахъ*), instead of the Dogmatikon Theotokion of the Tone that yields, the Typika appoint here the Sticheron of the Feast.[^381]
 2. At Compline the said Typika appoint here only the Kontakion of the Feast, whereas in the Forefeast they appoint first the Kontakion of the Fathers, then **"Glory... Both now..."**, of the Feast; we judge, however, that here also it ought to be thus.
-3. At Matins, the said Typika appoint here the Katavasia of the Feast, whereas in the Forefeast they appoint the Katavasia of the Triodion; however, if in the Afterfeasts of other Feasts at Small Matins the Katavasia of the Feast is not taken, but the Heirmos of the last Canon, then here also it ought to be thus.
+3. At Matins, the said Typika appoint here the Katavasia of the Feast, whereas in the Forefeast they appoint the Katavasia of the Triodion; however, if in the Afterfeasts of other Feasts at Small Matins the Katavasia of the Feast is not taken, but the Irmos of the last Canon, then here also it ought to be thus.
 At the Praises we sing here 6 Stichera: 3 of the Feast and 3 of the Fathers (in the Forefeast only 4, all of the Fathers).
-4. At the Divine Liturgy there are here the Prokimenon, Alleluia, and Communion Hymn of the Feast and of the Fathers, whereas in the Forefeast of the day and of the Fathers; the Apostle and Gospel both here and there are of the day and of the Fathers.
+4. At the Divine Liturgy there are here the Prokeimenon, Alleluia, and Communion Hymn of the Feast and of the Fathers, whereas in the Forefeast of the day and of the Fathers; the Apostle and Gospel both here and there are of the day and of the Fathers.
 
 <sup class="folio-badge">[p. 254]</sup> **Apodosis of the Feast of the Meeting**
 *Note.* This Apodosis can occur either within or outside the Triodion. Within the Triodion, if the Triodion occurs on one of the 30 days from January 11 to February 9 inclusive; outside the Triodion, if it occurs in the other five days from February 10 to February 14. And if it occurs outside the Triodion, then the Apodosis takes place on February 9, according to the general Typikon of the Apodosis of a Feast of the Mother of God; and in this case the Afterfeast has 7 days inclusive with the Apodosis. If however it occurs within the Triodion, then the number of days of the Afterfeast can be reduced from 7 to 6, 5, 4, 3, 2, 1, or 0, and this on account of the various services of the Triodion with which it coincides. However, this reduction does not always take place within the Triodion, but only when the Apodosis of the Feast coincides with certain services of the Triodion which cannot admit the Festal services. Such are: Meat-fare Saturday (All Souls' Day); Meat-fare Sunday, which is of the Dread Judgment; Cheese-fare Wednesday and Friday, which have an entirely fasting Typikon; and Monday of the 1st Week of the Fast, onto which the 9th day of February can fall, and in part also Cheese-fare Sunday. In general, one can establish the rule that when Pascha occurs on the days from April 8 and later, while the Triodion begins from January 28 and later, then the Apodosis of the Meeting takes place on February 9, that is, on the 7th day after the Feast. But when in a given year the Apodosis of the Feast occurs not at its proper time, but earlier, and when the Apodosis does not occur at all, the following Table shows, drawn up according to the directions of the Slavic Menaia.
@@ -1583,7 +1583,7 @@ At **"Lord, I have cried"** (*Господи воззвахъ*), 3 Stichera of t
 2. At the Praises, 8 Stichera: 4 of the Resurrection and 4 of the Feast, then the Idiomelon of the Triodion with the verse **"Arise, O Lord"** (*Воскресни Господи*), afterwards **"Glory..."**, of the Triodion; **"Both now..."**, **"O Most Blessed"** (*Преблагословенна*).
 
 **At the Divine Liturgy**
-Prokimenon, Apostle, Alleluia, Gospel, and Communion Hymn of the Sunday and of the Feast; but Cheese-fare Sunday has its proper Prokimenon, and then the resurrectional Prokimenon of the Tone is omitted.
+Prokeimenon, Apostle, Alleluia, Gospel, and Communion Hymn of the Sunday and of the Feast; but Cheese-fare Sunday has its proper Prokeimenon, and then the resurrectional Prokeimenon of the Tone is omitted.
 Communion Hymn: **"Praise the Lord"** (*Хвалите*) and of the Feast.[^384]
 
 <sup class="folio-badge">[p. 257]</sup> **2. Apodosis of the Meeting on Cheese-fare Tuesday and Thursday**
@@ -1658,7 +1658,7 @@ At all the Hours: Troparion of the Resurrection; **"Glory..."**, of the Forerunn
 **At Vespers**
 1. Kathisma of the day; only on Sunday evening, **"Blessed is the man"** (*Блаженъ мужъ*) (according to the Typikon, the 1st Antiphon).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 6 Stichera, all of the Forerunner; **"Glory..."**, of the Forerunner; **"Both now..."**, Dogmatikon Theotokion of the Tone (1st Theotokion) of the inheriting Tone.
-3. Entrance,[^386] Prokimenon of the day from the Horologion, and 3 Readings of the Forerunner. (On Wednesday evening: Prokimenon of the day, and Paremia of the Triodion, and Prokimenon of the Triodion, and 3 Paremias of the Forerunner); and immediately **"Vouchsafe, O Lord"** (*Сподоби Господи*) without **"Let us all say"** (*Рцемъ вси*), the Priest having removed his Phelonion after the completion of the Readings, and having closed the Holy Doors.[^387]
+3. Entrance,[^386] Prokeimenon of the day from the Horologion, and 3 Readings of the Forerunner. (On Wednesday evening: Prokeimenon of the day, and Paremia of the Triodion, and Prokeimenon of the Triodion, and 3 Paremias of the Forerunner); and immediately **"Vouchsafe, O Lord"** (*Сподоби Господи*) without **"Let us all say"** (*Рцемъ вси*), the Priest having removed his Phelonion after the completion of the Readings, and having closed the Holy Doors.[^387]
 
 <sup class="folio-badge">[p. 262]</sup> 4. Aposticha of the Triodion; **"Glory..."**, of the Forerunner; **"Both now..."**, its Theotokion.
 5. Troparion of the Forerunner; **"Glory... Both now..."**, Sunday Theotokion according to the Tone of the Troparion.
@@ -1688,7 +1688,7 @@ The service of the Forerunner is transferred back to Cheese-fare Tuesday or Thur
 **At Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*) (according to the Typikon, the 1st Antiphon).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 6 Stichera: 3 of the Forerunner and 3 to the Fathers; **"Glory..."**, of the Forerunner; **"Both now..."**, Dogmatikon Theotokion of the Tone (1st Theotokion) of the departing Tone.
-3. After the Entrance, Prokimenon of the day, and Paremia of the Triodion, Prokimenon of the Triodion, and 3 Readings of the Forerunner; and immediately after the Readings, the Priest having removed his Phelonion and having closed the Holy Doors, **"Vouchsafe, O Lord"** (*Сподоби Господи*).
+3. After the Entrance, Prokeimenon of the day, and Paremia of the Triodion, Prokeimenon of the Triodion, and 3 Readings of the Forerunner; and immediately after the Readings, the Priest having removed his Phelonion and having closed the Holy Doors, **"Vouchsafe, O Lord"** (*Сподоби Господи*).
 4. Aposticha of the Triodion, and one Sticheron of the Forerunner with his verse; **"Glory..."**, to the Fathers; **"Both now..."**, their Theotokion.
 5. Troparion of the Forerunner; **"Glory..."**, to the Fathers; **"Both now..."**, Sunday Theotokion according to the Tone of the inheriting Tone.
 6. Ektenia: **"Have mercy on us, O God"** (*Помилуй насъ Боже*), and 3 great prostrations.
@@ -1699,7 +1699,7 @@ After **"It is truly right"** (*Достойно есть*), Kontakion of the Fo
 
 <sup class="folio-badge">[p. 264]</sup> **At Matins**
 1. At **"God is the Lord"** (*Богъ Господь*), Troparion of the Forerunner twice; **"Glory..."**, to the Fathers; **"Both now..."**, Sunday Theotokion according to the Tone of the Fathers.
-2. After the two regular Kathismata, Sessional Hymns to the Fathers, then the Polyeleos with the Magnifications, and all the rest up to the Canon only of the Forerunner, that is, all three Sessional Hymns, the Graduals, Prokimenon, Gospel, and Sticheron.
+2. After the two regular Kathismata, Sessional Hymns to the Fathers, then the Polyeleos with the Magnifications, and all the rest up to the Canon only of the Forerunner, that is, all three Sessional Hymns, the Graduals, Prokeimenon, Gospel, and Sticheron.
 3. 2 Canons for 14: of the Forerunner for 6, and to the Fathers for 8. Katavasia of the Triodion. After the 3rd Ode, Kontakion and Ikos, and Sessional Hymn of the Forerunner; **"Glory..."**, to the Fathers; **"Both now..."**, their Theotokion; after the 6th Ode, Kontakion and Ikos to the Fathers; after the 9th Ode, Exapostilarion of the Forerunner; **"Glory..."**, to the Fathers; **"Both now..."**, their Theotokion.
 4. At the Praises, 6 Stichera: 3 of the Forerunner, and 3 to the Fathers; **"Glory..."**, to the Fathers; **"Both now..."**, their Theotokion.
 5. Great Doxology; Troparion of the Forerunner; **"Glory..."**, to the Fathers; **"Both now..."**, Sunday Theotokion according to the Tone of the Fathers.
@@ -1718,7 +1718,7 @@ If it occurs on Monday, its service is transferred to Cheese-fare Sunday; if on 
 **At Vespers**
 1. Kathisma of the day: 18.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 3 of the Triodion, 3 of the Forerunner, and 4 of Theodore; **"Glory..."**, of Theodore; **"Both now..."**, Dogmatikon Theotokion of the Tone (1st Theotokion) of the departing Tone.
-3. After the Entrance, Prokimenon of the Triodion, and one Reading of the Triodion, and the second Prokimenon of the Triodion, then **"The Light of Christ"** (*Свѣтъ Христовъ*) with the candle, and the second Reading of the Triodion, then 3 Readings of the Forerunner, and **"Let my prayer be set forth"** (*Да исправится*), and the rest of the Presanctified.[^389]
+3. After the Entrance, Prokeimenon of the Triodion, and one Reading of the Triodion, and the second Prokeimenon of the Triodion, then **"The Light of Christ"** (*Свѣтъ Христовъ*) with the candle, and the second Reading of the Triodion, then 3 Readings of the Forerunner, and **"Let my prayer be set forth"** (*Да исправится*), and the rest of the Presanctified.[^389]
 If there is no Liturgy of the Presanctified, all is performed according to the Typikon of Cheese-fare Saturday here on page 261.[^390]
 
 **At Compline**
@@ -1734,7 +1734,7 @@ All according to the Typikon of Cheese-fare Saturday here on page 262, only:
 
 **At Great Vespers**
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 3 of the Resurrection, 4 of the Triodion, and 3 of the Forerunner; **"Glory..."**, of the Triodion; **"Both now..."**, Dogmatikon Theotokion of the Tone (1st Theotokion).
-2. Prokimenon of the day, and 3 Readings of the Forerunner.
+2. Prokeimenon of the day, and 3 Readings of the Forerunner.
 3. Aposticha of the Resurrection; **"Glory..."**, of the Forerunner; **"Both now..."**, of the Triodion.
 4. At the conclusion: Troparion of the Resurrection; **"Glory..."**, of the Forerunner; **"Both now..."**, **"To Your Most Pure Image"** (*Пречистому образу*).
 
@@ -1762,7 +1762,7 @@ At all the Hours, Troparion of the Resurrection, then **"Glory..."**: at the 1st
 **On Sunday evening, when the Feast occurs on Monday:**
 1. **"Blessed is the man"** (*Блаженъ мужъ*) (according to the Typikon, the 1st Antiphon).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 4 of the Triodion, and 6 of the Forerunner; **"Glory..."**, of the Forerunner; **"Both now..."**, Dogmatikon Theotokion of the Tone (1st Theotokion) of the inheriting Tone.
-3. Entrance, Great Prokimenon of the Triodion, and 3 Readings of the Forerunner, and immediately **"Vouchsafe, O Lord"** (*Сподоби Господи*).
+3. Entrance, Great Prokeimenon of the Triodion, and 3 Readings of the Forerunner, and immediately **"Vouchsafe, O Lord"** (*Сподоби Господи*).
 4. Aposticha of the Triodion; **"Glory..."**, of the Forerunner; **"Both now..."**, Theotokion from the Sunday Aposticha according to the Tone of the inheriting Tone.
 5. After **"Now You dismiss"** (*Нынѣ отпущаеши*), Troparion of the Forerunner; **"Glory... Both now..."**, Sunday Theotokion according to the Tone of the Troparion.
 6. Ektenia: **"Have mercy on us, O God"** (*Помилуй насъ Боже*), and 3 great prostrations without the prayer, and the Great Dismissal.
@@ -1771,12 +1771,12 @@ At all the Hours, Troparion of the Resurrection, then **"Glory..."**: at the 1st
 All according to the Typikon written above for Sunday evening, only:
 1. Instead of **"Blessed is the man"** (*Блаженъ мужъ*), there is the Kathisma of the day.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), there are only 6 Stichera: 3 of the Triodion, and 3 of the Forerunner; **"Glory..."**, of the Forerunner; **"Both now..."**, Dogmatikon Theotokion of the Tone (1st Theotokion) of the inheriting Tone.
-3. After the Entrance with **"O Gladsome Light"** (*Свѣте тихій*), there are two Paremias of the Triodion, each with its own Prokimenon, then 3 Readings of the Forerunner.
+3. After the Entrance with **"O Gladsome Light"** (*Свѣте тихій*), there are two Paremias of the Triodion, each with its own Prokeimenon, then 3 Readings of the Forerunner.
 4. After the three prostrations which follow the Ektenia **"Have mercy on us, O God"** (*Помилуй насъ Боже*), there is the conclusion of the Typika (Obidnytsia), that is, **"All-Holy Trinity"** (*Всесвятая Троице*), **"Blessed be the name of the Lord"** (*Буди имя Господне*), **"I will bless the Lord"** (*Благословлю Господа*), **"It is truly right"** (*Достойно есть*), and Dismissal.[^394]
 
 <sup class="folio-badge">[p. 270]</sup> **On Wednesday evening, when the Feast occurs on Thursday:**
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), there are 10 Stichera: 6 of the Triodion, and 4 of the Forerunner; **"Glory..."**, of the Forerunner; **"Both now..."**, Dogmatikon Theotokion of the Tone (1st Theotokion) of the inheriting Tone.
-2. Immediately after the Readings of the Forerunner, **"Let my prayer be set forth"** (*Да исправится*), and in order the Liturgy of the Presanctified. If however the Finding occurs on Wednesday, then on Wednesday after **"Let my prayer be set forth"** (*Да исправится*) there is also the Prokimenon, Alleluia, and Apostle-Gospel of the Forerunner, and Communion Hymn **"Taste and see"** (*Вкусите*) and of the Forerunner. If the Finding occurs on Thursday, then on Wednesday evening there is no Apostle-Gospel of the Forerunner, but on the morrow on Thursday.
+2. Immediately after the Readings of the Forerunner, **"Let my prayer be set forth"** (*Да исправится*), and in order the Liturgy of the Presanctified. If however the Finding occurs on Wednesday, then on Wednesday after **"Let my prayer be set forth"** (*Да исправится*) there is also the Prokeimenon, Alleluia, and Apostle-Gospel of the Forerunner, and Communion Hymn **"Taste and see"** (*Вкусите*) and of the Forerunner. If the Finding occurs on Thursday, then on Wednesday evening there is no Apostle-Gospel of the Forerunner, but on the morrow on Thursday.
 
 **At Compline**
 1. On Sunday, Small Compline; after **"It is truly right"** (*Достойно есть*), Kontakion of the Forerunner.
@@ -1795,7 +1795,7 @@ All according to the general Typikon of a Saint with a Polyeleos just as outside
 Kontakion of the Temple; **"Glory..."**, Kontakion of the Forerunner; **"Both now..."**, **"O Protection of Christians"** (*Заступнице*); if however it is a Temple of the Mother of God, then after the Kontakion of the Forerunner: **"Glory... Both now..."**, Kontakion of the Temple. After **"More honorable than the Cherubim"** (*Честнѣйшую*), 3 great prostrations, then **"All-Holy Trinity"** (*Всесвятая Троице*), and Dismissal.
 
 **10. Finding of the Precious Head on the Second and Third Saturday of the Fast**
-All according to the general Typikon of a Saint with a Polyeleos on Saturday, only on Friday evening at Vespers there is the Kathisma of the day, and at **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Triodion, and 4 of the Forerunner; and before the Readings of the Forerunner there are two Paremias of the Triodion with their Prokimena, and with **"The Light of Christ"** (*Свѣтъ Христовъ*), then **"Let my prayer be set forth"** (*Да исправится*), and in order the Service of the Presanctified.
+All according to the general Typikon of a Saint with a Polyeleos on Saturday, only on Friday evening at Vespers there is the Kathisma of the day, and at **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Triodion, and 4 of the Forerunner; and before the Readings of the Forerunner there are two Paremias of the Triodion with their Prokeimena, and with **"The Light of Christ"** (*Свѣтъ Христовъ*), then **"Let my prayer be set forth"** (*Да исправится*), and in order the Service of the Presanctified.
 
 <sup class="folio-badge">[p. 272]</sup> **11. Finding of the Precious Head on the Second Sunday of the Fast**
 All according to the general Typikon of a Saint with a Polyeleos on Sunday, only:
@@ -1893,7 +1893,7 @@ It has the following 10 cases:
 Vespers is celebrated in one way on Sunday evening, in another way on Monday, Tuesday, and Thursday evening, and in another way on Wednesday evening.
 
 **A. On Sunday evening, when the Forefeast is on Monday:**
-All according to the general Typikon of the other Sunday evenings of the Holy Forty Days, with the Great Prokimenon, only:
+All according to the general Typikon of the other Sunday evenings of the Holy Forty Days, with the Great Prokeimenon, only:
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), after the 6 Stichera which are in the Triodion, there are 4 of the Forefeast; **"Glory... Both now..."**, of the Forefeast; and at the Aposticha, after the Stichera of the Triodion: **"Glory... Both now..."**, of the Forefeast.
 
 **B. On Monday, Tuesday, and Thursday evening, when the Forefeast is on Tuesday, Wednesday, and Friday:**
@@ -1975,7 +1975,7 @@ All according to the Lenten Typikon of these days, only:
 All is according to the Lenten Typikon.
 
 **At Matins**
-1. Canon of the Triodion for 6, and of the Forefeast for 4; but where the Triode occurs, the Canon of the Cross for 4, of the Forefeast for 2, and the Triode for 8. Katavasia after the 3rd, 8th, and 9th[^401] Odes: the Heirmos of the Triode; but after the 6th Ode: the Heirmos of the Forefeast, for this is the last Canon. After the 3rd Ode, Kontakion of the Forefeast and Sessional Hymn of the Cross; **"Glory... Both now..."**, of the Forefeast; after the 6th Ode, Kontakion and Ikos of the Cross; after the 9th Ode, Lenten Trinity Exaposteilarion of the Tone, then of the Cross with its Stavrotheotokion.[^402]
+1. Canon of the Triodion for 6, and of the Forefeast for 4; but where the Triode occurs, the Canon of the Cross for 4, of the Forefeast for 2, and the Triode for 8. Katavasia after the 3rd, 8th, and 9th[^401] Odes: the Irmos of the Triode; but after the 6th Ode: the Irmos of the Forefeast, for this is the last Canon. After the 3rd Ode, Kontakion of the Forefeast and Sessional Hymn of the Cross; **"Glory... Both now..."**, of the Forefeast; after the 6th Ode, Kontakion and Ikos of the Cross; after the 9th Ode, Lenten Trinity Exaposteilarion of the Tone, then of the Cross with its Stavrotheotokion.[^402]
 2. At the Praises, 4 Stichera of the Cross, those remaining written at **"Lord, I have cried"** (*Господи воззвахъ*), that is, the last 3 for 4; **"Glory... Both now..."** will again need to be taken from **"Lord, I have cried"** (*Господи воззвахъ*).[^403]
 3. At the Aposticha, Stichera of the Triodion; **"Glory..."**, of the Cross; **"Both now..."**, of the Forefeast.
 
@@ -2069,19 +2069,19 @@ The Aposticha will be of the Triodion; and **"Glory... Both now..."**, of the Fe
 **At Great Vespers with All-Night Vigil**
 1. **"Blessed is the man"** (*Блаженъ мужъ*).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 3 of the Triodion, and 7 of the Feast; **"Glory... Both now..."**, of the Feast.
-3. After the Entrance, Prokimenon of the day from the Horologion, and 3 Readings of the Feast,[^406] and the rest of Vespers with the Blessing of Loaves, according to the usual Typikon of Feasts of the Mother of God.
+3. After the Entrance, Prokeimenon of the day from the Horologion, and 3 Readings of the Feast,[^406] and the rest of Vespers with the Blessing of Loaves, according to the usual Typikon of Feasts of the Mother of God.
 
 **B. On Monday, Tuesday, and Thursday Evening**
 **At Great Vespers without the Presanctified**
 1. There is no Kathisma.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 8 Stichera: 3 of the Triodion, and 5 of the Feast; **"Glory... Both now..."**, of the Feast.
-3. After the Entrance, Prokimenon of the day from the Horologion, and the Readings of the day and 3 of the Feast,[^407] and immediately **"Vouchsafe, O Lord"** (*Сподоби Господи*). At the Aposticha, Idiomelon of the day twice and Martyr's hymn with the usual verses; **"Glory... Both now..."**, of the Feast. After **"Now You dismiss"** (*Нынѣ отпущаеши*), Troparion of the Feast. Ektenia, and 3 great prostrations, and the Great Dismissal with commemoration of the Feast.
+3. After the Entrance, Prokeimenon of the day from the Horologion, and the Readings of the day and 3 of the Feast,[^407] and immediately **"Vouchsafe, O Lord"** (*Сподоби Господи*). At the Aposticha, Idiomelon of the day twice and Martyr's hymn with the usual verses; **"Glory... Both now..."**, of the Feast. After **"Now You dismiss"** (*Нынѣ отпущаеши*), Troparion of the Feast. Ektenia, and 3 great prostrations, and the Great Dismissal with commemoration of the Feast.
 
 **C. On Wednesday Evening**
 **At Vespers with the Presanctified**
 1. There is no Kathisma.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 5 of the Triodion, and 5 of the Feast; **"Glory... Both now..."**, of the Feast.
-3. After the Entrance, 2 Readings of the Triodion with their Prokimena, and 3 of the Feast; then **"Let my prayer be set forth"** (*Да исправится*), and the rest of the Presanctified.
+3. After the Entrance, 2 Readings of the Triodion with their Prokeimena, and 3 of the Feast; then **"Let my prayer be set forth"** (*Да исправится*), and the rest of the Presanctified.
 
 **At Great Compline with All-Night Vigil**
 All is according to the general Typikon of Great Compline with an All-Night Vigil here on page 26, that is: after the 1st Trisagion, Troparion of the Feast; after the 2nd, Kontakion of the Feast. At the Litiya and at the Aposticha, Stichera of the Feast; and at the Blessing of Loaves, Troparion of the Feast thrice.
@@ -2089,7 +2089,7 @@ All is according to the general Typikon of Great Compline with an All-Night Vigi
 **At Great Matins**
 All is according to the general Typikon of a Feast of the Mother of God, only:
 1. After the 1st Kathisma-reading, there will be the Sessional Hymn of the Triodion, without Ektenias.
-2. Canon of the Feast, Heirmoi twice, Troparia for 12; but where the Triode occurs, there will be 2 Canons for 14, that is: of the Feast with the Heirmos for 6, and the Triode for 8, and Katavasia: the Heirmos of the Triode. At the 9th Ode, to the Heirmos and to the Troparia of the Festal Canon we sing their proper Refrains; but to the Troparia of the Triode: **"Glory to Thee, our God, glory to Thee"** (*Слава Тебѣ, Боже нашъ, слава Тебѣ*); then as Katavasia we sing the Heirmos of the Triodion, and of the Feast: the Refrain and the Heirmos, both choirs together.
+2. Canon of the Feast, Irmoi twice, Troparia for 12; but where the Triode occurs, there will be 2 Canons for 14, that is: of the Feast with the Irmos for 6, and the Triode for 8, and Katavasia: the Irmos of the Triode. At the 9th Ode, to the Irmos and to the Troparia of the Festal Canon we sing their proper Refrains; but to the Troparia of the Triode: **"Glory to Thee, our God, glory to Thee"** (*Слава Тебѣ, Боже нашъ, слава Тебѣ*); then as Katavasia we sing the Irmos of the Triodion, and of the Feast: the Refrain and the Irmos, both choirs together.
 
 <sup class="folio-badge">[p. 288]</sup> 3. After the Stichera at the Praises, the Small Doxology; Aposticha of the Triodion; **"Glory... Both now..."**, of the Feast. **"It is good to give praise"** (*Благо есть*) once, and after **"Our Father"** (*Отче нашъ*), Troparion of the Feast, and the Ektenia: **"Have mercy on us, O God"** (*Помилуй насъ Боже*), and 3 great prostrations, and this Matins concludes as daily, without a Dismissal.
 
@@ -2105,12 +2105,12 @@ All is according to the Lenten Typikon, without prostrations, except three great
 **At the Divine Liturgy with Vespers**
 1. There is no Kathisma, nor prostrations.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 11 Stichera: 5 of the Triodion, 3 of the Feast, and 3 of the Archangel Gabriel, the last of which has its proper refrain; **"Glory... Both now..."**, of the Feast.
-3. Entrance with the Gospel; Readings: 2 of the Triodion with their Prokimena, and 2 of the Feast;[^408] and after the Little Ektenia, Exclamation of the Trisagion, and in order the Divine Liturgy of Chrysostom, at which all is of the Feast; in place of **"It is truly right"** (*Достойно есть*), the Heirmos of the 9th Ode of the Canon.
+3. Entrance with the Gospel; Readings: 2 of the Triodion with their Prokeimena, and 2 of the Feast;[^408] and after the Little Ektenia, Exclamation of the Trisagion, and in order the Divine Liturgy of Chrysostom, at which all is of the Feast; in place of **"It is truly right"** (*Достойно есть*), the Irmos of the 9th Ode of the Canon.
 
 <sup class="folio-badge">[p. 289]</sup> **If on Account of Great Necessity There is No Divine Liturgy[^409]**
 **At Vespers**
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 3 Prosomoia of the Triodion, 4 of the Feast, and 3 of the Archangel; **"Glory... Both now..."**, of the Feast.
-2. Entrance with the Gospel; 2 Readings of the Triodion with Prokimena, and 2 of the Feast, then Prokimenon, Apostle, and Gospel of the Feast, and immediately **"Vouchsafe, O Lord"** (*Сподоби Господи*).
+2. Entrance with the Gospel; 2 Readings of the Triodion with Prokeimena, and 2 of the Feast, then Prokeimenon, Apostle, and Gospel of the Feast, and immediately **"Vouchsafe, O Lord"** (*Сподоби Господи*).
 3. Aposticha of the Triodion; **"Glory... Both now..."**, of the Feast.
 4. After **"Now You dismiss"** (*Нынѣ отпущаеши*), Troparion of the Archangel; **"Glory... Both now..."**, of the Feast.
 5. Ektenia: **"Have mercy on us, O God"** (*Помилуй насъ Боже*), and 3 great prostrations, and the Dismissal (the Great one).
@@ -2124,7 +2124,7 @@ We sing Small Compline without a Canon, but immediately after the Creed, **"It i
 1. There is no Kathisma.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: Idiomelon of the Triodion twice, and 8 of the Feast; **"Glory... Both now..."**, of the Feast.
 
-<sup class="folio-badge">[p. 290]</sup> 3. 7 Readings: 2 of the Triodion with their Prokimena, and 5 of the Feast; then **"Let my prayer be set forth"** (*Да исправится*), and in order the Liturgy of the Presanctified.
+<sup class="folio-badge">[p. 290]</sup> 3. 7 Readings: 2 of the Triodion with their Prokeimena, and 5 of the Feast; then **"Let my prayer be set forth"** (*Да исправится*), and in order the Liturgy of the Presanctified.
 
 **At the All-Night Vigil**
 1. Great Compline, according to the Typikon appointed here on page 285.
@@ -2161,7 +2161,7 @@ At all the Hours: Troparion of the Resurrection; **"Glory..."** at the 1st and 6
 **At the Divine Liturgy**
 1. Troparion of the Resurrection, of the Cross, and of the Feast; **"Glory..."**, Kontakion of the Cross; **"Both now..."**, of the Feast.
 
-<sup class="folio-badge">[p. 292]</sup> 2. In place of the Trisagion: **"Before Thy Cross we bow down, O Master, and Thy holy Resurrection we glorify"** (*Кресту Твоему*); and in place of **"It is truly right"** (*Достойно есть*), the Heirmos of the Feast.
+<sup class="folio-badge">[p. 292]</sup> 2. In place of the Trisagion: **"Before Thy Cross we bow down, O Master, and Thy holy Resurrection we glorify"** (*Кресту Твоему*); and in place of **"It is truly right"** (*Достойно есть*), the Irmos of the Feast.
 3. All the rest first of the Feast, then of the Cross.
 
 **4. The Annunciation on Wednesday of the Cross-veneration**
@@ -2197,7 +2197,7 @@ The Service of the Forefeast is sung on the preceding Wednesday; and the Saint o
 **At Vespers with the Presanctified**
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 2 of the Triodion, and 8 of the Feast; **"Glory... Both now..."**, of the Feast.
 
-<sup class="folio-badge">[p. 294]</sup> 2. After the Entrance, 7 Readings: 2 of the Triodion with their Prokimena, and 5 of the Feast; then **"Let my prayer be set forth"** (*Да исправится*), and the rest of the Presanctified.[^414]
+<sup class="folio-badge">[p. 294]</sup> 2. After the Entrance, 7 Readings: 2 of the Triodion with their Prokeimena, and 5 of the Feast; then **"Let my prayer be set forth"** (*Да исправится*), and the rest of the Presanctified.[^414]
 
 **At Great Compline with All-Night Vigil**
 All is according to the general Typikon appointed here on page 26.
@@ -2212,7 +2212,7 @@ All is according to the general Typikon of a Feast of the Mother of God, only:
 **At Vespers with the Presanctified**
 1. On Friday evening there is no Kathisma.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: Idiomelon of the Triodion twice, 3 of the Feast, and 5 of Lazarus; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast.
-3. After the Entrance, 2 Readings of the Triodion with their Prokimena, and 5 of the Feast, and the rest of the Presanctified.
+3. After the Entrance, 2 Readings of the Triodion with their Prokeimena, and 5 of the Feast, and the rest of the Presanctified.
 
 **At Great Compline with All-Night Vigil**
 All is according to the general Typikon of Great Compline with an All-Night Vigil, only:
@@ -2223,7 +2223,7 @@ All is according to the general Typikon of Great Compline with an All-Night Vigi
 **At Great Matins**
 1. At **"God is the Lord"** (*Богъ Господь*), Troparion of the Feast twice; **"Glory..."**, of Lazarus; **"Both now..."**, of the Feast.
 2. After the first two Kathismata: Sessional Hymn of the Triodion; **"Glory... Both now..."**, of the Feast; all the rest up to the Canon is of the Feast, only before Psalm 50 we say **"Having beheld the Resurrection of Christ"** (*Воскресение Христово*).
-3. 3 Canons for 14: of the Feast for 6, and both Canons of Lazarus for 8; likewise also the Tetraode for 8, beginning it from the 6th Ode; for where the Tetraode enters, there the other Canons of the Triodion cease. Katavasia: Heirmos of the 2nd Canon of Lazarus. After the 3rd Ode, Kontakion and Ikos, and Sessional Hymn of Lazarus; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode, **"More honorable than the Cherubim"** (*Честнѣйшую*) is not sung, but the Refrain of the Feast; to the Canons of the Triodion, however, we chant the refrain: **"Glory to Thee, our God, glory to Thee"** (*Слава Тебѣ, Боже нашъ, слава Тебѣ*); after the 9th Ode, Exaposteilarion of the Feast; **"Glory... Both now..."**, of Lazarus.
+3. 3 Canons for 14: of the Feast for 6, and both Canons of Lazarus for 8; likewise also the Tetraode for 8, beginning it from the 6th Ode; for where the Tetraode enters, there the other Canons of the Triodion cease. Katavasia: Irmos of the 2nd Canon of Lazarus. After the 3rd Ode, Kontakion and Ikos, and Sessional Hymn of Lazarus; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode, **"More honorable than the Cherubim"** (*Честнѣйшую*) is not sung, but the Refrain of the Feast; to the Canons of the Triodion, however, we chant the refrain: **"Glory to Thee, our God, glory to Thee"** (*Слава Тебѣ, Боже нашъ, слава Тебѣ*); after the 9th Ode, Exaposteilarion of the Feast; **"Glory... Both now..."**, of Lazarus.
 4. At the Praises, 8 Stichera: 3 of the Feast, and 5 of Lazarus, with two Resurrectional verses; **"Glory..."**, of Lazarus; **"Both now..."**, of the Feast.
 5. After the Great Doxology, Troparion of the Feast; **"Glory... Both now..."**, of Lazarus.
 
@@ -2233,7 +2233,7 @@ At all the Hours: Troparion of the Feast; **"Glory..."**, of Lazarus; Kontakia: 
 <sup class="folio-badge">[p. 296]</sup> **At the Divine Liturgy**
 1. Troparion of the Feast and of Lazarus; **"Glory..."**, Kontakion of Lazarus; **"Both now..."**, of the Feast.
 2. In place of the Trisagion: **"As many as have been baptized into Christ have put on Christ. Alleluia"** (*Елицы во Христа крестистеся*).
-3. All the rest first of the Feast, then of Lazarus, only in place of **"It is truly right"** (*Достойно есть*), the Heirmos of the Feast.
+3. All the rest first of the Feast, then of Lazarus, only in place of **"It is truly right"** (*Достойно есть*), the Irmos of the Feast.
 
 **10. The Annunciation on the Sunday of Palms (Palm Sunday)**
 
@@ -2244,7 +2244,7 @@ At all the Hours: Troparion of the Feast; **"Glory..."**, of Lazarus; Kontakia: 
 **At Great Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*) (according to the Typikon, all three Antiphons).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Feast, and 4 of the Palms; **"Glory..."**, of the Palms; **"Both now..."**, of the Feast.
-3. After the Prokimenon of the day, 5 Readings of the Feast, and 3 of the Palms.
+3. After the Prokeimenon of the day, 5 Readings of the Feast, and 3 of the Palms.
 4. At the Litiya, Stichera: 3 of the Feast, and 3 of the Palms; **"Glory..."**, of the Palms; **"Both now..."**, of the Feast.
 5. At the Aposticha, Stichera of the Palms, only **"Both now..."**, of the Feast.
 6. At the Blessing of Loaves: Troparion of the Feast twice, and of the Palms once.
@@ -2253,7 +2253,7 @@ At all the Hours: Troparion of the Feast; **"Glory..."**, of Lazarus; Kontakia: 
 1. At **"God is the Lord"** (*Богъ Господь*), Troparion of the Feast twice; **"Glory... Both now..."**, of Lazarus.
 
 <sup class="folio-badge">[p. 297]</sup> 2. After the first two Kathismata, Sessional Hymn of the Palms; **"Glory... Both now..."**, of the Feast; after the Polyeleos, Sessional Hymn of the Feast; all the rest up to the Canon is only of the Palms, with the distribution of palms as usual.
-3. 2 Canons for 16: of the Feast with the Heirmos for 8, and of the Palms with the Heirmos for 8; (the Heirmoi twice). Katavasia of both Canons, each Choir its own Heirmos. — After the 3rd Ode, Kontakion and Ikos, and Sessional Hymn (Hypakoe) of the Palms; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode, in place of **"More honorable than the Cherubim"** (*Честнѣйшую*), Refrain of the Feast; but the refrain to the Troparia of the Palms is: **"Glory to Thee, our God, glory to Thee"** (*Слава Тебѣ, Боже нашъ, слава Тебѣ*); after the 9th Ode, **"Holy is the Lord our God"** (*Святъ Господь Богъ нашъ*) in Tone 1, and Exaposteilarion of the Feast.
+3. 2 Canons for 16: of the Feast with the Irmos for 8, and of the Palms with the Irmos for 8; (the Irmoi twice). Katavasia of both Canons, each Choir its own Irmos. — After the 3rd Ode, Kontakion and Ikos, and Sessional Hymn (Hypakoe) of the Palms; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode, in place of **"More honorable than the Cherubim"** (*Честнѣйшую*), Refrain of the Feast; but the refrain to the Troparia of the Palms is: **"Glory to Thee, our God, glory to Thee"** (*Слава Тебѣ, Боже нашъ, слава Тебѣ*); after the 9th Ode, **"Holy is the Lord our God"** (*Святъ Господь Богъ нашъ*) in Tone 1, and Exaposteilarion of the Feast.
 4. At the Praises, 6 Stichera: 3 of the Feast, and 3 of the Palms; **"Glory..."**, of the Feast; **"Both now..."**, of the Palms.
 5. After the Great Doxology, Troparion of Lazarus; **"Glory... Both now..."**, of the Feast.
 
@@ -2262,7 +2262,7 @@ At all the Hours, Troparion of the Feast; **"Glory..."**, of Lazarus; Kontakia: 
 
 **At the Divine Liturgy**
 1. At the Entrance, Introit: **"Proclaim good tidings"** (*Благовѣстите*); Troparion of the Feast and of Lazarus; **"Glory..."**, Kontakion of the Palms; **"Both now..."**, of the Feast.
-2. Prokimenon of the Palms and of the Feast; Apostle, Alleluia, Gospel, and Communion Hymn of the Feast and of the Palms. In place of **"It is truly right"** (*Достойно есть*), the Heirmos of the Palms.
+2. Prokeimenon of the Palms and of the Feast; Apostle, Alleluia, Gospel, and Communion Hymn of the Feast and of the Palms. In place of **"It is truly right"** (*Достойно есть*), the Irmos of the Palms.
 
 <sup class="folio-badge">[p. 298]</sup> **11. The Annunciation on Great Monday, Great Tuesday, and Great Wednesday**
 It is done differently on Sunday evening, and differently on Monday and Tuesday evening: for on Sunday evening there are two Vespers: one small at its proper time, and the other great with Matins; whereas on Monday and Tuesday evening there is only one Great Vespers with the Presanctified, and afterwards at its proper time the All-Night Vigil with Great Compline. We will set forth the Typikon first for Sunday evening, then for Monday and Tuesday. But before all things we call to mind that at the Dismissals commemoration ought to be made of the Passion Service and of the Annunciation.
@@ -2274,7 +2274,7 @@ All is of the Feast; the Stichera at the Aposticha we take from Great Vespers.
 **At Great Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*) (the 1st Antiphon).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Feast, and 4 of the Palms; **"Glory..."**, of the Palms; **"Both now..."**, of the Feast.
-3. After the Entrance, the usual Prokimenon of the day, and 3 Readings of the Feast.
+3. After the Entrance, the usual Prokeimenon of the day, and 3 Readings of the Feast.
 4. At the Litiya, Stichera of the Feast; and at the Aposticha, Stichera of the Triodion, only **"Both now..."**, of the Feast.
 5. At the Blessing of Loaves, Troparion of the Feast thrice.
 
@@ -2282,7 +2282,7 @@ All is of the Feast; the Stichera at the Aposticha we take from Great Vespers.
 **At Vespers with the Presanctified**
 1. There is no Kathisma.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 5 of the Triodion, and 5 of the Feast; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast.
-3. Entrance with the Gospel; 5 Readings: 2 of the Triodion with their Prokimena, and 3 of the Feast.
+3. Entrance with the Gospel; 5 Readings: 2 of the Triodion with their Prokeimena, and 3 of the Feast.
 
 <sup class="folio-badge">[p. 299]</sup> 4. **"Let my prayer be set forth"** (*Да исправится*), and 3 prostrations, and Gospel of the day, and in order the Service of the Presanctified.
 
@@ -2293,7 +2293,7 @@ All is according to the general Typikon of Great Compline with an All-Night Vigi
 1. At **"God is the Lord"** (*Богъ Господь*), Troparion of the Feast thrice.
 2. After the first two Kathismata, Sessional Hymns of the Triodion; after the 3rd, Little Ektenia and Sessional Hymn of the Feast; then Polyeleos with Magnifications, and Sessional Hymn of the Feast after the Polyeleos.[^416] All the rest up to the Canon is of the Feast, as usual.
 
-<sup class="folio-badge">[p. 300]</sup> 3. Canon of the Feast with the Heirmos for 14, the Heirmos twice, the Troparia for 12; Katavasia of the Feast; but where the Diode or Triode enters, there the Canon of the Feast with the Heirmos for 6, and the Diode or Triode for 8; and Katavasia: the Heirmos of the Triodion; after the 3rd Ode, Kontakion and Ikos of the Triodion, and Sessional Hymn of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode, in place of **"More honorable than the Cherubim"** (*Честнѣйшую*), Refrain of the Feast; to the Troparia of the Diode or Triode, however: **"Glory to Thee, our God, glory to Thee"** (*Слава Тебѣ, Боже нашъ, слава Тебѣ*). The Katavasia will be the Heirmos of the Triodion, then, according to the Pochaiv Typikon and the Russian ones, the Refrain and the Heirmos of the Feast. After the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast.
+<sup class="folio-badge">[p. 300]</sup> 3. Canon of the Feast with the Irmos for 14, the Irmos twice, the Troparia for 12; Katavasia of the Feast; but where the Diode or Triode enters, there the Canon of the Feast with the Irmos for 6, and the Diode or Triode for 8; and Katavasia: the Irmos of the Triodion; after the 3rd Ode, Kontakion and Ikos of the Triodion, and Sessional Hymn of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode, in place of **"More honorable than the Cherubim"** (*Честнѣйшую*), Refrain of the Feast; to the Troparia of the Diode or Triode, however: **"Glory to Thee, our God, glory to Thee"** (*Слава Тебѣ, Боже нашъ, слава Тебѣ*). The Katavasia will be the Irmos of the Triodion, then, according to the Pochaiv Typikon and the Russian ones, the Refrain and the Irmos of the Feast. After the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast.
 4. At the Praises, 4 Stichera, all of the Feast; **"Glory..."**, of the Feast; **"Both now..."**, of the Triodion.
 5. After the Small Doxology, at the Aposticha, Stichera of the Triodion with the usual verses of the Horologion; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast.
 6. **"It is good to give praise"** (*Благо есть*) once, and after the Trisagion, Troparion of the Feast, and after **"Have mercy on us, O God"** (*Помилуй насъ Боже*), 3 great prostrations, and there is no Dismissal, but the conclusion is as of Daily Matins.
@@ -2310,12 +2310,12 @@ All is according to the Typikon of the Triodion of these days with Kathismata, w
 **At Vespers**
 1. There is no Kathisma.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 5 of the Triodion, and 5 of the Feast; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast.
-3. After the Entrance with the Gospel, 4 Readings: 2 of the Triodion with their Prokimena, and 2 of the Feast; and after the Little Ektenia, the Exclamation of the Trisagion and the Trisagion; and in order the Divine Liturgy of St. John Chrysostom, in which all is of the Feast, only the Gospel is first of the Feast, then of the day. In place of **"It is truly right"** (*Достойно есть*), the Heirmos of the Feast.
+3. After the Entrance with the Gospel, 4 Readings: 2 of the Triodion with their Prokeimena, and 2 of the Feast; and after the Little Ektenia, the Exclamation of the Trisagion and the Trisagion; and in order the Divine Liturgy of St. John Chrysostom, in which all is of the Feast, only the Gospel is first of the Feast, then of the day. In place of **"It is truly right"** (*Достойно есть*), the Irmos of the Feast.
 
 > **Note:** If on account of great necessity there should be no Divine Liturgy, follow the Typikon of the Menaion which is found at the end of the Flowery Triodion, in the case of the Annunciation on Great Monday; and it is as follows:
 > 1. There is no Kathisma.
 > 2. At **"Lord, I have cried"** (*Господи воззвахъ*), Stichera for 10: the first 5 of the Triodion, repeating the first two, and 5 of the Feast; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast.
-> 3. After the Entrance with the Gospel, two Readings of the Triodion, each with its Prokimenon, and two of the Feast; then the Prokimenon, Epistle, Alleluia, and Gospel of the Feast, and Gospel of the day; and immediately the Priest closes the Holy Doors, and having vested down, **"Vouchsafe, O Lord"** (*Сподоби Господи*).
+> 3. After the Entrance with the Gospel, two Readings of the Triodion, each with its Prokeimenon, and two of the Feast; then the Prokeimenon, Epistle, Alleluia, and Gospel of the Feast, and Gospel of the day; and immediately the Priest closes the Holy Doors, and having vested down, **"Vouchsafe, O Lord"** (*Сподоби Господи*).
 > 4. At the Aposticha, the last two Stichera of the Triodion from **"Lord, I have cried"** (*Господи воззвахъ*), repeating the first, with the two usual verses of the Horologion; **"Glory..."**, of the Triodion, the 4th from **"Lord, I have cried"** (*Господи воззвахъ*): **"Lord, as Thou goest to Thy passion"** (*Господи грядый ко страданію*); **"Both now..."**, of the Feast.
 
 > <sup class="folio-badge">[p. 302]</sup> 5. After **"Now lettest Thou Thy servant depart"** (*Нынѣ отпущаеши*), Troparion of the Feast, and the Ektenia: **"Have mercy on us, O God"** (*Помилуй насъ Боже*); and the Dismissal (the greater one with commemoration of the Passion and of the Feast).
@@ -2328,13 +2328,13 @@ All is just as on Monday and Tuesday evening here on page 296.
 **At Great Matins**
 1. At **"God is the Lord"** (*Богъ Господь*), Troparion of the Feast twice; **"Glory... Both now..."**, of the day: **"When the glorious disciples"** (*Егда славніи*); and immediately
 2. Polyeleos, and all the rest up to the Canon is of the Feast, according to the general Typikon of a Feast of the Mother of God.
-3. 2 Canons for 16: of the Feast with the Heirmos for 8, the Heirmos twice; and of the Triodion with the Heirmos for 8, the Heirmos twice; Katavasia of the Triodion. All the rest up to the end of Matins is according to the Typikon of Monday, Tuesday, and Wednesday here on page 298; only at the conclusion, Troparion of the day; **"Glory... Both now..."**, of the Feast; and **"Have mercy on us, O God"** (*Помилуй насъ Боже*) without prostrations.[^417]
+3. 2 Canons for 16: of the Feast with the Irmos for 8, the Irmos twice; and of the Triodion with the Irmos for 8, the Irmos twice; Katavasia of the Triodion. All the rest up to the end of Matins is according to the Typikon of Monday, Tuesday, and Wednesday here on page 298; only at the conclusion, Troparion of the day; **"Glory... Both now..."**, of the Feast; and **"Have mercy on us, O God"** (*Помилуй насъ Боже*) without prostrations.[^417]
 
 **At the Hours**
 At all the Hours: Troparion of the Feast; **"Glory..."**, of the day: **"When the glorious disciples"** (*Егда славніи*); Kontakia: at the 1st and 6th, of the Feast; at the 3rd and 9th, of the day; at the 1st Hour, before **"Order my steps"** (*Стопы моя*), the Troparion of the Prophecy and the Paremia. At the Beatitudes, Kontakion of the Feast, and after **"All-Holy Trinity"** (*Всесвятая Троице*), the Dismissal.
 
 **At the Divine Liturgy with Vespers**
-All is according to the Typikon set forth for Monday, Tuesday, and Wednesday, here on page 299; only in place of the Divine Liturgy of St. John Chrysostom will be that of St. Basil the Great, in which all is first of the day, then of the Feast. In place of **"All of creation rejoices in thee"** (*О тебѣ радуется*), we sing the Heirmos of the Canon of the Triodion;[^418] and in place of the Cherubic Hymn, the Communion Hymn, and **"Let our mouths be filled"** (*Да исполнятся*), we sing the Troparion: **"Of Thy Mystical Supper"** (*Вечери твоея*).
+All is according to the Typikon set forth for Monday, Tuesday, and Wednesday, here on page 299; only in place of the Divine Liturgy of St. John Chrysostom will be that of St. Basil the Great, in which all is first of the day, then of the Feast. In place of **"All of creation rejoices in thee"** (*О тебѣ радуется*), we sing the Irmos of the Canon of the Triodion;[^418] and in place of the Cherubic Hymn, the Communion Hymn, and **"Let our mouths be filled"** (*Да исполнятся*), we sing the Troparion: **"Of Thy Mystical Supper"** (*Вечери твоея*).
 
 **13. The Annunciation on Great Friday**
 
@@ -2342,7 +2342,7 @@ All is according to the Typikon set forth for Monday, Tuesday, and Wednesday, he
 **At Vespers with the Divine Liturgy**
 1. There is no Kathisma.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 5 of the Triodion, and 5 of the Feast; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast. — Entrance with the Gospel.
-3. 6 Readings: 3 of the Triodion, the first 2 with their Prokimena, and 3 of the Feast; then the Little Ektenia, and the Exclamation of the Trisagion and the Trisagion; and in order the Divine Liturgy of St. Basil, in which all is only of the day.
+3. 6 Readings: 3 of the Triodion, the first 2 with their Prokeimena, and 3 of the Feast; then the Little Ektenia, and the Exclamation of the Trisagion and the Trisagion; and in order the Divine Liturgy of St. Basil, in which all is only of the day.
 
 **At Small Compline**
 After **"It is truly right"** (*Достойно есть*), Kontakion of the day; **"Glory... Both now..."**, Kontakion of the Feast.
@@ -2352,7 +2352,7 @@ All is according to the Typikon of the Triodion; only:
 
 <sup class="folio-badge">[p. 304]</sup> 1. At **"God is the Lord"** (*Богъ Господь*): Troparion of the Feast twice; **"Glory... Both now..."**, of the day (**"When the glorious disciples"** (*Егда славніи*)).
 2. After the 6th Gospel, the Gradual Hymn of the 4th Tone, and all the rest up to the Canon is of the Feast, according to the general Typikon of Feasts of the Mother of God; only after the Gospel of the Feast is read also the 7th Passion Gospel.
-3. Canon of the Feast with the Heirmos for 14, the Heirmos twice, the Troparia for 12; Katavasia of the Feast; but where the Triode enters, there the Canon of the Feast for 6, and the Triode for 8, and Katavasia of the Triode. — After the 3rd Ode, Kontakion and Ikos of the day; **"Glory... Both now..."**, Sessional Hymn of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode, in place of **"More honorable than the Cherubim"** (*Честнѣйшую*), Refrain of the Feast; after the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the day; **"Both now..."**, of the Feast.
+3. Canon of the Feast with the Irmos for 14, the Irmos twice, the Troparia for 12; Katavasia of the Feast; but where the Triode enters, there the Canon of the Feast for 6, and the Triode for 8, and Katavasia of the Triode. — After the 3rd Ode, Kontakion and Ikos of the day; **"Glory... Both now..."**, Sessional Hymn of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode, in place of **"More honorable than the Cherubim"** (*Честнѣйшую*), Refrain of the Feast; after the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the day; **"Both now..."**, of the Feast.
 4. At the Praises, Stichera of the Triodion, only **"Both now..."**, of the Feast; and at the Aposticha, Stichera of the Feast, only **"Glory..."**, of the Triodion.
 5. After **"Our Father"** (*Отче нашъ*): Troparion of the Triodion: **"Thou hast redeemed us"** (*Искупилъ ны еси*); **"Glory... Both now..."**, of the Feast.
 6. After the Ektenia, the Dismissal proper to Friday, with commemoration of the Annunciation.
@@ -2364,7 +2364,7 @@ All is according to their Typikon; only at all of them, Troparion of the Feast; 
 1. There is no Kathisma.
 
 <sup class="folio-badge">[p. 305]</sup> 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Triodion, and 4 of the Feast; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast. — Entrance with the Gospel.
-3. 5 Readings: 3 of the Triodion, the first 2 with their Prokimena, and 2 of the Feast; and immediately the Little Ektenia with the Exclamation of the Trisagion; and in order the Divine Liturgy of St. John Chrysostom, in which all is first of the Feast, then of the day; Communion Hymn only of the Feast. In place of **"It is truly right"** (*Достойно есть*), the Heirmos of the Feast.
+3. 5 Readings: 3 of the Triodion, the first 2 with their Prokeimena, and 2 of the Feast; and immediately the Little Ektenia with the Exclamation of the Trisagion; and in order the Divine Liturgy of St. John Chrysostom, in which all is first of the Feast, then of the day; Communion Hymn only of the Feast. In place of **"It is truly right"** (*Достойно есть*), the Irmos of the Feast.
 
 **14. The Annunciation on Great Saturday**
 
@@ -2372,7 +2372,7 @@ All is according to their Typikon; only at all of them, Troparion of the Feast; 
 **At Vespers**
 All is according to the Typikon of Great Friday; only:
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Triodion, and 4 of the Feast; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast.
-2. After the Entrance with the Gospel, 8 Readings: 3 of the Triodion, the first 2 with their Prokimena, and 5 of the Feast; and immediately the Prokimenon of the day of the Triodion, likewise the Epistle, Alleluia, and Gospel of the day.
+2. After the Entrance with the Gospel, 8 Readings: 3 of the Triodion, the first 2 with their Prokeimena, and 5 of the Feast; and immediately the Prokeimenon of the day of the Triodion, likewise the Epistle, Alleluia, and Gospel of the day.
 3. At the Aposticha, Stichera of the Triodion, only **"Glory..."**, of the Feast.
 4. At the conclusion, according to the Typikon of the Triodion, Troparion of the Feast; then **"Glory... Both now..."**: **"The noble Joseph"** (*Благообразный Іѡсифъ*); but since according to present custom the bringing out of the Plashchanytsia takes place, and we sing the Troparion **"The noble Joseph"** (*Благообразный Іѡсифъ*) after its placement in the prepared tomb, on this account it suffices to sing here only the Troparion of the Feast, and after the carrying out of the Plashchanytsia, the Troparion **"The noble Joseph"** (*Благообразный Іѡсифъ*).
 
@@ -2385,7 +2385,7 @@ Kontakion of the day; **"Glory... Both now..."**, Kontakion of the Feast.
 All is according to the Typikon of the Triodion; only:
 1. At **"God is the Lord"** (*Богъ Господь*), Troparia: **"The noble Joseph"** (*Благообразный Іѡсифъ*) once; **"When Thou didst descend"** (*Егда снизшелъ еси*) once; **"Glory..."**, to the Myrrh-bearers; **"Both now..."**, of the Feast.
 2. After the Sessional Hymn of the Triodion which precedes the Canon, we sing the Polyeleos, and all the rest up to the Canon is of the Feast, according to the general Typikon of a Feast of the Mother of God.
-3. 2 Canons for 16: of the Feast with the Heirmos for 8, the Heirmoi twice, the Troparia for 6; and of the Triodion with the Heirmos for 8, the Heirmoi twice. Katavasia of the Triodion. — After the 3rd Ode, Kontakion and Ikos, and Sessional Hymn of the Triodion; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode, in place of **"More honorable than the Cherubim"** (*Честнѣйшую*), Refrain of the Feast, and after the Katavasia of the Triodion, Refrain and Heirmos of the Feast; after the 9th Ode, **"Holy is the Lord our God"** (*Святъ Господь Богъ нашъ*), and Exaposteilarion of the Feast.
+3. 2 Canons for 16: of the Feast with the Irmos for 8, the Irmoi twice, the Troparia for 6; and of the Triodion with the Irmos for 8, the Irmoi twice. Katavasia of the Triodion. — After the 3rd Ode, Kontakion and Ikos, and Sessional Hymn of the Triodion; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode, in place of **"More honorable than the Cherubim"** (*Честнѣйшую*), Refrain of the Feast, and after the Katavasia of the Triodion, Refrain and Irmos of the Feast; after the 9th Ode, **"Holy is the Lord our God"** (*Святъ Господь Богъ нашъ*), and Exaposteilarion of the Feast.
 4. At the Praises, 7 Stichera: 3 of the Triodion, and 3 of the Feast; then the Idiomelon of the Feast with its verse; **"Glory..."**, of the Triodion; **"Both now..."**: **"Most blessed art thou"** (*Преблагословенна*).
 
 **At the Hours**
@@ -2395,14 +2395,14 @@ At the Beatitudes, Kontakion of the day; **"Glory... Both now..."**, Kontakion o
 <sup class="folio-badge">[p. 307]</sup> **At Vespers with the Divine Liturgy of St. Basil**
 1. There is no Kathisma.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Triodion, and 4 of the Feast; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast.
-3. After the Entrance with the Gospel, there is no Prokimenon, but immediately the Priest: "Wisdom!"; and the Reader: the Readings of the day according to their order; and after their completion, the Little Ektenia, and the Exclamation of the Trisagion, and **"As many of you as have been baptized"** (*Елицы*); and in order the Divine Liturgy of St. Basil, in which all is first of the day, then of the Feast. In place of the Cherubic Hymn, **"Let all mortal flesh keep silence"** (*Да молчитъ*); and in place of **"All of creation rejoices in thee"** (*О тебѣ радуется*), the Heirmos of the day: **"Weep not for Me"** (*Не рыдай Мене*).
+3. After the Entrance with the Gospel, there is no Prokeimenon, but immediately the Priest: "Wisdom!"; and the Reader: the Readings of the day according to their order; and after their completion, the Little Ektenia, and the Exclamation of the Trisagion, and **"As many of you as have been baptized"** (*Елицы*); and in order the Divine Liturgy of St. Basil, in which all is first of the day, then of the Feast. In place of the Cherubic Hymn, **"Let all mortal flesh keep silence"** (*Да молчитъ*); and in place of **"All of creation rejoices in thee"** (*О тебѣ радуется*), the Irmos of the day: **"Weep not for Me"** (*Не рыдай Мене*).
 
 **15. The Annunciation on Pascha Sunday**
 
 **On Saturday**
 1. There is no Kathisma.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Triodion, and 4 of the Feast; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast.
-3. After the Entrance with the Gospel, there is no Prokimenon, but the Priest: "Wisdom!"; and the Reader: the first Reading of the Triodion, then 5 of the Feast, and the remaining Readings of the Triodion; and after the Little Ektenia, the Exclamation of the Trisagion, and **"As many of you as have been baptized"** (*Елицы*); and in order the Divine Liturgy of St. Basil, in which all is first of the day, then of the Feast. In place of the Cherubic Hymn, **"Let all mortal flesh keep silence"** (*Да молчитъ*); and in place of **"All of creation rejoices in thee"** (*О тебѣ радуется*), the Heirmos of the day: **"Weep not for Me, O Mother"** (*Не рыдай Мене мати*).
+3. After the Entrance with the Gospel, there is no Prokeimenon, but the Priest: "Wisdom!"; and the Reader: the first Reading of the Triodion, then 5 of the Feast, and the remaining Readings of the Triodion; and after the Little Ektenia, the Exclamation of the Trisagion, and **"As many of you as have been baptized"** (*Елицы*); and in order the Divine Liturgy of St. Basil, in which all is first of the day, then of the Feast. In place of the Cherubic Hymn, **"Let all mortal flesh keep silence"** (*Да молчитъ*); and in place of **"All of creation rejoices in thee"** (*О тебѣ радуется*), the Irmos of the day: **"Weep not for Me, O Mother"** (*Не рыдай Мене мати*).
 
 **At Small Compline**
 After **"It is truly right"** (*Достойно есть*), Kontakion of the Triodion; **"Glory... Both now..."**, of the Feast.[^420]
@@ -2413,25 +2413,25 @@ After Psalm 50 [LXX], the Canon of Matins of the Annunciation for 6, and of Grea
 **At Paschal Matins**
 All is according to the Typikon of the Triodion, only:
 1. After the verses **"Let God arise"** (*Да воскреснетъ Богъ*), we do not add **"Glory... Both now..."** to the Troparion **"Christ is risen"** (*Христосъ воскресе*); but after the last verse, when the Choir has sung **"Christ is risen"** (*Христосъ воскресе*) once, and the Priest the same to the middle, and all taking it up: **"And upon those in the tombs"** (*И сущимъ во гробѣхъ*), we enter into the Temple; and when the Priest has entered into the Sanctuary, we sing: **"Glory..."**, Troparion of the Feast; **"Both now..."**, the same.
-2. The Canon of Pascha with the Heirmos for 8, and of the Annunciation with the Heirmos for 8. Katavasia of Pascha. — After the 3rd Ode, Kontakion, Ikos, and Hypakoe of Pascha; after the 6th Ode, Kontakion and Ikos of the Feast; then the Prokimenon of the Feast, **"Let every breath"** (*Всякое дыханіе*), the Gospel of the Feast: **"Having seen the Resurrection of Christ"** (*Воскресеніе Христово*) thrice, and the Sticheron: **"Jesus having risen from the tomb"** (*Воскресъ Іисусъ отъ гроба*) thrice. At the 9th Ode, Refrains of Pascha and of the Feast; and the Exaposteilarion of Pascha and of the Feast with the refrain **"Glory... Both now..."**
+2. The Canon of Pascha with the Irmos for 8, and of the Annunciation with the Irmos for 8. Katavasia of Pascha. — After the 3rd Ode, Kontakion, Ikos, and Hypakoe of Pascha; after the 6th Ode, Kontakion and Ikos of the Feast; then the Prokeimenon of the Feast, **"Let every breath"** (*Всякое дыханіе*), the Gospel of the Feast: **"Having seen the Resurrection of Christ"** (*Воскресеніе Христово*) thrice, and the Sticheron: **"Jesus having risen from the tomb"** (*Воскресъ Іисусъ отъ гроба*) thrice. At the 9th Ode, Refrains of Pascha and of the Feast; and the Exaposteilarion of Pascha and of the Feast with the refrain **"Glory... Both now..."**
 3. At the Praises, 8 Stichera: Resurrectional for 4, and of the Feast for 4 with their verses; then the Paschal Stichera: **"Let God arise"** (*Да воскреснетъ Богъ*); **"Glory..."**, of the Feast; **"Both now..."**, of Pascha: **"The day of Resurrection"** (*Воскресенія день*); and after **"Christ is risen"** (*Христосъ воскресе*), the Ektenia: **"Have mercy on us, O God"** (*Помилуй насъ Боже*), and **"Let us complete"** (*Исполнимъ*), and the Paschal Dismissal with commemoration of the Annunciation.
 
 The Hours: according to the Typikon of Pascha.
 
 <sup class="folio-badge">[p. 309]</sup> **At the Divine Liturgy**
 1. Troparion **"Christ is risen"** (*Христосъ воскресе*) thrice; **"Glory..."**, Troparion of the Feast; **"Both now..."**, Kontakion of Pascha.
-2. All the rest is first of Pascha, then of the Feast; only at the Gospel of the Feast bells are not rung. In place of **"It is truly right"** (*Достойно есть*): **"The Angel cried"** (*Ангелъ вопіяше*) with the Heirmos of Pascha.
+2. All the rest is first of Pascha, then of the Feast; only at the Gospel of the Feast bells are not rung. In place of **"It is truly right"** (*Достойно есть*): **"The Angel cried"** (*Ангелъ вопіяше*) with the Irmos of Pascha.
 
 **16. The Annunciation on Bright Monday, Bright Tuesday, and Bright Wednesday**
 
 All is according to the Typikon of the Triodion of these days, only:
 
 **At Small Vespers**
-1. The Stichera at **"Lord, I have cried"** (*Господи воззвахъ*) and at the Aposticha are taken according to the general Typikon of a Feast of the Mother of God on a Sunday. The Prokimenon will be the great one: **"Who is God so great"** (*Кто Богъ велій*); and at the Aposticha, after the Doxastikon of the Feast will be **"Both now..."**: **"The day of Resurrection"** (*Воскресенія день*); then **"Christ is risen"** (*Христосъ воскресе*) thrice; **"Glory... Both now..."**, Troparion of the Feast; and **"Have mercy on us, O God"** (*Помилуй насъ Боже*), and Dismissal.
+1. The Stichera at **"Lord, I have cried"** (*Господи воззвахъ*) and at the Aposticha are taken according to the general Typikon of a Feast of the Mother of God on a Sunday. The Prokeimenon will be the great one: **"Who is God so great"** (*Кто Богъ велій*); and at the Aposticha, after the Doxastikon of the Feast will be **"Both now..."**: **"The day of Resurrection"** (*Воскресенія день*); then **"Christ is risen"** (*Христосъ воскресе*) thrice; **"Glory... Both now..."**, Troparion of the Feast; and **"Have mercy on us, O God"** (*Помилуй насъ Боже*), and Dismissal.
 
 **At Great Vespers**
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 4 of the Triodion, and 6 of the Feast; **"Glory... Both now..."**, of the Feast.
-2. After the Great Prokimenon, 5 Readings of the Feast; and, if it is Sunday evening, then after **"And that we may be accounted worthy"** (*И о еже сподобитися намъ*), the usual Paschal Gospel is read.
+2. After the Great Prokeimenon, 5 Readings of the Feast; and, if it is Sunday evening, then after **"And that we may be accounted worthy"** (*И о еже сподобитися намъ*), the usual Paschal Gospel is read.
 3. At the Litiya, Stichera of the Feast; and at the Aposticha, Stichera of the Triodion; **"Glory..."**, of the Feast; **"Both now..."**: **"The day of Resurrection"** (*Воскресенія день*); and after **"Christ is risen"** (*Христосъ воскресе*) thrice, Troparion of the Feast thrice with the Blessing of Loaves.
 
 <sup class="folio-badge">[p. 310]</sup> 4. In place of **"Blessed be the name of the Lord"** (*Буди имя Господне*): **"Christ is risen"** (*Христосъ воскресе*) thrice, and Psalm 33 [LXX]: **"I will bless the Lord at all times"** (*Благословлю Господа*).[^421]
@@ -2439,7 +2439,7 @@ All is according to the Typikon of the Triodion of these days, only:
 **At Matins**
 1. At the beginning, after the completion of the verses **"Let God arise"** (*Да воскреснетъ Богъ*), we do not say **"Glory... Both now..."**, Troparion **"Christ is risen"** (*Христосъ воскресе*), but **"Glory..."**, Troparion of the Annunciation; **"Both now..."**, the same.
 2. After the Ektenia: **"In peace let us pray to the Lord"** (*Миромъ Господу помолимся*), Polyeleos with Magnifications, and Sessional Hymn after the Polyeleos, and Gradual Hymn of the 4th Tone 1st Antiphon, and all the rest up to the Canon is according to the general Typikon of a Feast of the Mother of God on a Sunday, only **"Having seen the Resurrection of Christ"** (*Воскресеніе Христово*) thrice, while Psalm 50 [LXX] is omitted.
-3. Canon of Pascha with the Heirmos for 6, and of the Feast with the Heirmos for 8. Katavasia of the Feast. After the 3rd Ode, Kontakion and Ikos of Pascha, and Sessional Hymn of the Feast, and all the rest as in the preceding case on page 306.
+3. Canon of Pascha with the Irmos for 6, and of the Feast with the Irmos for 8. Katavasia of the Feast. After the 3rd Ode, Kontakion and Ikos of Pascha, and Sessional Hymn of the Feast, and all the rest as in the preceding case on page 306.
 4. At the Praises, 6 Stichera: 3 of the Triodion, then the Stichera of Pascha with the Doxastikon of the Annunciation; **"Both now..."**: **"The day of Resurrection"** (*Воскресенія день*); and after **"Christ is risen"** (*Христосъ воскресе*) thrice, **"Glory... Both now..."**, Troparion of the Annunciation; then two Ektenias, and the Paschal Dismissal with commemoration of the Annunciation.
 
 The Hours of Pascha.
@@ -2474,7 +2474,7 @@ We sing Small Compline on account of the labor of the preceding vigil, without a
 
 **At Matins**
 All is according to the general Lenten Typikon, only:
-1. 2 Canons: of the Feast with the Heirmos for 6, and of the Archangel for 6; Katavasia of the Feast;[^423] but when the Triode arrives, then the Canon of the Feast together with that of the Archangel with the Heirmos for 6, and the Triode for 8. Katavasia: the Heirmos of the Triodion. After the 3rd Ode, Sessional Hymn; and after the 6th, Kontakion of the Archangel.
+1. 2 Canons: of the Feast with the Irmos for 6, and of the Archangel for 6; Katavasia of the Feast;[^423] but when the Triode arrives, then the Canon of the Feast together with that of the Archangel with the Irmos for 6, and the Triode for 8. Katavasia: the Irmos of the Triodion. After the 3rd Ode, Sessional Hymn; and after the 6th, Kontakion of the Archangel.
 2. At the Praises, 4 Stichera of the Archangel; **"Glory... Both now..."**, of the Feast.
 
 **At the Hours and at the Beatitudes**
@@ -2492,7 +2492,7 @@ Small Compline is sung according to the Typikon here on page 287.
 <sup class="folio-badge">[p. 313]</sup> **At Matins**
 1. At **"God is the Lord"** (*Богъ Господь*): Troparion of the Feast twice; **"Glory..."**, of the Archangel; **"Both now..."**, of the Feast.
 2. After the Kathismata, Sessional Hymn of the Feast.
-3. 2 Canons: of the Feast for 8, and of the Archangel for 6. Katavasia of the Feast. (The Tetraode is not sung here, but we sing it in advance at Compline).[^424] After the 3rd Ode, Kontakion and Ikos of the Archangel, and his Sessional Hymn; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode, in place of **"More honorable than the Cherubim"** (*Честнѣйшую*), Refrain and Heirmos of the Feast; after the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the Archangel; **"Both now..."**, of the Feast.
+3. 2 Canons: of the Feast for 8, and of the Archangel for 6. Katavasia of the Feast. (The Tetraode is not sung here, but we sing it in advance at Compline).[^424] After the 3rd Ode, Kontakion and Ikos of the Archangel, and his Sessional Hymn; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode, in place of **"More honorable than the Cherubim"** (*Честнѣйшую*), Refrain and Irmos of the Feast; after the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the Archangel; **"Both now..."**, of the Feast.
 4. At the Praises, 6 Stichera: 3 of the Feast, and 3 of the Archangel; **"Glory... Both now..."**, of the Feast.
 5. After the Great Doxology, Troparion of the Archangel; **"Glory... Both now..."**, of the Feast.
 
@@ -2501,7 +2501,7 @@ At all the Hours, Troparion of the Feast and of the Archangel; Kontakia: at the 
 
 **At the Divine Liturgy**
 1. Troparion of the Feast and of the Archangel; **"Glory..."**, Kontakion of the Archangel; **"Both now..."**, of the Feast.
-2. Prokimenon, Alleluia, and Communion Hymn of the Feast; Epistle and Gospel of the day and of the Feast; in place of **"It is truly right"** (*Достойно есть*), the Heirmos of the Feast.
+2. Prokeimenon, Alleluia, and Communion Hymn of the Feast; Epistle and Gospel of the day and of the Feast; in place of **"It is truly right"** (*Достойно есть*), the Irmos of the Feast.
 
 <sup class="folio-badge">[p. 314]</sup> **3. Apodosis of the Annunciation on the Sunday of the Cross-veneration (3rd of the Fast)**
 
@@ -2513,7 +2513,7 @@ All is sung according to the Typikon of the Forefeast on the Sunday of the Cross
 2. At the Praises, 8 Stichera: Resurrectional for 3, of the Cross for 2, and of the Feast for 3 with their verses; then the Idiomelon of the Triodion with its verse; **"Glory..."**, the same; **"Both now..."**: **"Most blessed art thou"** (*Преблагословенна*).
 
 **At the Divine Liturgy**
-1. Prokimenon, Epistle, Alleluia, Gospel, and Communion Hymn first of the Cross, then of the Feast.
+1. Prokeimenon, Epistle, Alleluia, Gospel, and Communion Hymn first of the Cross, then of the Feast.
 2. In place of **"It is truly right"** (*Достойно есть*): **"All of creation rejoices in thee"** (*О тебѣ радуется*).
 
 **4. Apodosis of the Annunciation on Wednesday of the Cross-veneration**
@@ -2524,13 +2524,13 @@ The Service of the Archangel we sing on another day, or at Compline; the Service
 **On Tuesday Evening**
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Triodion, and 4 of the Feast; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast.
 
-<sup class="folio-badge">[p. 315]</sup> 2. After the Entrance, two Readings of the Triodion with their Prokimena, and the first two of the five Festal ones appointed at Vespers of yesterday; then the Little Ektenia with the Exclamation of the Trisagion, and thence in order the Divine Liturgy of St. John Chrysostom.
+<sup class="folio-badge">[p. 315]</sup> 2. After the Entrance, two Readings of the Triodion with their Prokeimena, and the first two of the five Festal ones appointed at Vespers of yesterday; then the Little Ektenia with the Exclamation of the Trisagion, and thence in order the Divine Liturgy of St. John Chrysostom.
 
 **At Compline**
 According to the Typikon set forth here on page 287.
 
 **At Matins**
-1. 2 Canons for 10: of the Feast for 6, and of the Cross for 4; but where the Triode enters, there the Canons will be 4 for 14, that is: of the Feast for 4, of the Cross for 2, and two Triodes for 8; then Katavasia: the Heirmos of the Triode.[^425] After the 3rd Ode, Kontakion and Ikos of the Feast, then Sessional Hymn of the Cross; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Cross; at the 9th Ode, **"More honorable than the Cherubim"** (*Честнѣйшую*); after the 9th Ode, Lenten Trinity Exaposteilarion.
+1. 2 Canons for 10: of the Feast for 6, and of the Cross for 4; but where the Triode enters, there the Canons will be 4 for 14, that is: of the Feast for 4, of the Cross for 2, and two Triodes for 8; then Katavasia: the Irmos of the Triode.[^425] After the 3rd Ode, Kontakion and Ikos of the Feast, then Sessional Hymn of the Cross; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Cross; at the 9th Ode, **"More honorable than the Cherubim"** (*Честнѣйшую*); after the 9th Ode, Lenten Trinity Exaposteilarion.
 2. At the Praises and at the Aposticha, Stichera of the Triodion, only at the Praises: **"Glory... Both now..."**, of the Feast.
 
 **5. Apodosis of the Annunciation on the 4th and 5th Sundays of the Fast**
@@ -2549,7 +2549,7 @@ After **"It is truly right"** (*Достойно есть*): Kontakion of the Tr
 In place of the Resurrectional Kontakion will be the Kontakion of the Triodion.
 
 **At the Divine Liturgy**
-Prokimenon, Epistle, Alleluia, Gospel, and Communion Hymn of the Sunday and of the Feast.
+Prokeimenon, Epistle, Alleluia, Gospel, and Communion Hymn of the Sunday and of the Feast.
 
 **6. Apodosis of the Annunciation on Thursday of the 5th Week of the Fast (Great Canon)**
 
@@ -2560,14 +2560,14 @@ The Great Canon is transferred back to Tuesday. Here is sung the Service of the 
 **On Friday Evening**
 **At Vespers with the Liturgy of St. John Chrysostom**
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), Stichera for 10: Idiomelon of the day of the Triodion twice, and of the Feast for 8; **"Glory..."**, of the Akathist; **"Both now..."**, of the Feast.
-2. After the Entrance, two Readings of the Triodion with their Prokimena, and two Readings of the Feast; and immediately the Little Ektenia with the Exclamation of the Trisagion, and the Trisagion, and in order the Divine Liturgy of St. John Chrysostom, in which all is of the Feast.
+2. After the Entrance, two Readings of the Triodion with their Prokeimena, and two Readings of the Feast; and immediately the Little Ektenia with the Exclamation of the Trisagion, and the Trisagion, and in order the Divine Liturgy of St. John Chrysostom, in which all is of the Feast.
 
 **Small Compline**
 Without a Canon[^426] and without prostrations. After **"It is truly right"** (*Достойно есть*), Kontakion of the Feast of the Annunciation.[^427]
 
 **At Matins**
 All is according to the Typikon of Akathist Saturday, only:
-1. 2 Canons: of the Feast for 6, and of the Akathist for 8. The Tetraode we sing in advance at Compline. At the 9th Ode, we do not sing **"More honorable than the Cherubim"** (*Честнѣйшую*), but the Refrain and Heirmos of the Feast (of the Annunciation); after the 9th Ode, Exaposteilarion of the Feast.
+1. 2 Canons: of the Feast for 6, and of the Akathist for 8. The Tetraode we sing in advance at Compline. At the 9th Ode, we do not sing **"More honorable than the Cherubim"** (*Честнѣйшую*), but the Refrain and Irmos of the Feast (of the Annunciation); after the 9th Ode, Exaposteilarion of the Feast.
 2. At the Praises, Stichera of the Akathist for 4; **"Glory... Both now..."**, of the Feast.
 3. After the Great Doxology, Troparion of the Feast.
 
@@ -2576,7 +2576,7 @@ At all the Hours, Troparion and Kontakion only of the Feast.
 
 <sup class="folio-badge">[p. 318]</sup> **At the Divine Liturgy**
 1. Troparion of the Feast; **"Glory... Both now..."**, Kontakion of the Feast.
-2. All the rest is of the Mother of God of Akathist Saturday; only Epistle and Gospel first of the day, then of Akathist Saturday; and in place of **"It is truly right"** (*Достойно есть*), the Heirmos of the Feast.
+2. All the rest is of the Mother of God of Akathist Saturday; only Epistle and Gospel first of the day, then of Akathist Saturday; and in place of **"It is truly right"** (*Достойно есть*), the Irmos of the Feast.
 
 > **Note concerning the Apodosis of the Annunciation:**  
 > If the Apodosis of the Annunciation occurs on Lazarus Saturday, or later, then there is no Apodosis.
@@ -2604,19 +2604,19 @@ All is according to the Typikon of the Triodion of these days, only:
 **At Small Vespers**
 1. **"Blessed is our God"** (*Благословенъ Богъ нашъ*); **"Christ is risen"** (*Христосъ воскресе*) thrice, with the verses **"Let God arise"** (*Да воскреснетъ Богъ*).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), Resurrectional Stichera of the Octoechos of the current Tone, 4; **"Glory..."**, of the Saint; **"Both now..."**, Theotokion from Small Vespers of the Octoechos, according to the Tone of the Doxastikon.
-3. Great Prokimenon of the day.
+3. Great Prokeimenon of the day.
 4. At the Aposticha, one Resurrectional Sticheron of the Octoechos, then the Stichera of the Saint from Great Vespers, only **"Both now..."**, of Pascha: **"The day of Resurrection"** (*Воскресенія день*); **"Christ is risen"** (*Христосъ воскресе*) thrice; and immediately Troparion of the Saint; **"Glory... Both now..."**, Resurrectional Theotokion according to the Tone of the Saint; **"Have mercy on us, O God"** (*Помилуй насъ Боже*), and Dismissal.
 
 **At Great Vespers**
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 4 of the Triodion, and 6 of the Saint; **"Glory..."**, of the Saint; **"Both now..."**, 1st Theotokion according to the Tone of the Doxastikon.
 
-<sup class="folio-badge">[p. 320]</sup> 2. After the Great Prokimenon of the Triodion, 3 Readings of the Saint; and if it is the very day of Pascha, then the Priest reads the Gospel of Pascha, from **"And that we may be accounted worthy"** (*И о еже сподобитися намъ*).
+<sup class="folio-badge">[p. 320]</sup> 2. After the Great Prokeimenon of the Triodion, 3 Readings of the Saint; and if it is the very day of Pascha, then the Priest reads the Gospel of Pascha, from **"And that we may be accounted worthy"** (*И о еже сподобитися намъ*).
 3. At the Litiya, Stichera of the Saint.
 4. At the Aposticha, one Resurrectional Sticheron, then the Stichera of Pascha, and after the Stichera of Pascha will be the Doxastikon of the Saint; **"Both now..."**: **"The day of Resurrection"** (*Воскресенія день*); and after **"Christ is risen"** (*Христосъ воскресе*) thrice, we sing the Troparion of the Saint twice, and **"O Theotokos and Virgin"** (*Богородице Дѣво*) once, and the Blessing of Loaves takes place: **"Christ is risen"** (*Христосъ воскресе*) thrice, and **"I will bless the Lord"** (*Благословлю Господа*).
 
 **At Matins**
 1. At the beginning, after the 4 verses **"Let God arise"** (*Да воскреснетъ Богъ*), etc., **"Glory..."**, Troparion of the Saint; **"Both now..."**, Resurrectional Theotokion according to the Tone of the Troparion of the Saint. The Ektenia: **"In peace let us pray to the Lord"** (*Миромъ Господу помолимся*), and immediately the Polyeleos, and all up to the Canon is of the Saint, only after Psalm 50 [LXX], **"Having seen the Resurrection of Christ"** (*Воскресеніе Христово*) thrice.
-2. The Canon of Pascha with the Heirmos for 8, and of the Saint for 6. Katavasia of Pascha. After the 3rd Ode, Kontakion and Ikos of Pascha; after the 6th Ode, Kontakion and Ikos of the Saint, and **"Jesus having risen from the tomb"** (*Воскресъ Іисусъ отъ гроба*); after the 9th Ode, Exaposteilarion of Pascha; **"Glory..."**, of the Saint; **"Both now..."**, of Pascha.
+2. The Canon of Pascha with the Irmos for 8, and of the Saint for 6. Katavasia of Pascha. After the 3rd Ode, Kontakion and Ikos of Pascha; after the 6th Ode, Kontakion and Ikos of the Saint, and **"Jesus having risen from the tomb"** (*Воскресъ Іисусъ отъ гроба*); after the 9th Ode, Exaposteilarion of Pascha; **"Glory..."**, of the Saint; **"Both now..."**, of Pascha.
 3. At the Praises, 6 Stichera: 3 of the Triodion, and 3 of the Saint; then the Stichera of Pascha with their verses; **"Glory..."**, of the Saint; **"Both now..."**, of Pascha: **"The day of Resurrection"** (*Воскресенія день*); and after **"Christ is risen"** (*Христосъ воскресе*) thrice, **"Glory..."**, Troparion of the Saint; **"Both now..."**, Resurrectional Theotokion according to the Tone of the Saint; two Ektenias, and Dismissal.
 
 The Hours of Pascha.
@@ -2692,7 +2692,7 @@ All is of the Saint, only **"Both now..."**, of the Feast, at **"Lord, I have cr
 **At Great Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*) (according to the Typikon, the 1st Antiphon).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 8 Stichera: 4 of the Feast, and 4 of the Saint; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
-3. After the daily Prokimenon, 6 Readings: 3 of the Feast, and 3 of the Saint.
+3. After the daily Prokeimenon, 6 Readings: 3 of the Feast, and 3 of the Saint.
 4. At the Litiya, Stichera of the Saint, only **"Both now..."**, of the Feast[^432].
 5. Aposticha of the Feast, only the Doxastikon of the Saint.
 6. At the Blessing of Loaves, Troparion of the Feast twice, and of the Saint once.
@@ -2700,7 +2700,7 @@ All is of the Saint, only **"Both now..."**, of the Feast, at **"Lord, I have cr
 **At Great Matins**
 1. From the beginning even unto the Canon, all is according to the general Typikon of a Saint with Polyeleos within a Feast, only the first two Sessional Hymns will be of the Feast, and after the Polyeleos all three Sessional Hymns of the Saint; after the Gospel, **"Having seen the Resurrection of Christ"** (*Воскресеніе Христово*) once[^433].
 
-<sup class="folio-badge">[p. 326]</sup> 2. 3 Canons for 14: first of the Feast for 6, of the Saint for 4, and second of the Feast for 4. Katavasia: the Heirmos of the last Canon. After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Saint; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode we do not sing **"More honorable than the Cherubim"** (*Честнѣйшую*)[^434]; after the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
+<sup class="folio-badge">[p. 326]</sup> 2. 3 Canons for 14: first of the Feast for 6, of the Saint for 4, and second of the Feast for 4. Katavasia: the Irmos of the last Canon. After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Saint; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode we do not sing **"More honorable than the Cherubim"** (*Честнѣйшую*)[^434]; after the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
 3. At the Praises, 6 Stichera: 3 of the Feast, and 3 of the Saint; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
 4. After the Great Doxology, Troparion of the Saint; **"Glory... Both now..."**, of the Feast.
 
@@ -2721,7 +2721,7 @@ Thou hast the Typikon within the Order of Service with our additions, that is:
 **At Great Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*) (according to the Typikon, the 1st Antiphon).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 8 Stichera: 3 of the Feast, and 5 of the Saint; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
-3. After the Prokimenon of the day, 3 Readings of the Saint.
+3. After the Prokeimenon of the day, 3 Readings of the Saint.
 4. At the Litiya and at the Aposticha, Stichera of the Saint, only **"Both now..."**, of the Feast.
 5. At the Blessing of Loaves, Troparion of the Saint twice, and **"O Theotokos and Virgin"** (*Богородице Дѣво*) once.
 
@@ -2787,7 +2787,7 @@ After **"It is truly right"** (*Достойно есть*), Kontakion of the Cr
 **At Matins**
 All is of the Feast, only:
 1. At **"God is the Lord"** (*Богъ Господь*): Troparion of the Feast twice; **"Glory... Both now..."**, of the Cross.
-2. 2 Canons for 12: of the Feast with the Heirmos for 6, and of the Cross for 6. Katavasia after the 3rd, 6th, 8th, and 9th Ode: the Heirmos of the Canon of the Cross. After the 3rd Ode, Kontakion and Ikos of the Feast, and Sessional Hymn of the Cross; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Cross; after the 9th Ode, Exaposteilarion of the Cross; **"Glory... Both now..."**, of the Feast.
+2. 2 Canons for 12: of the Feast with the Irmos for 6, and of the Cross for 6. Katavasia after the 3rd, 6th, 8th, and 9th Ode: the Irmos of the Canon of the Cross. After the 3rd Ode, Kontakion and Ikos of the Feast, and Sessional Hymn of the Cross; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Cross; after the 9th Ode, Exaposteilarion of the Cross; **"Glory... Both now..."**, of the Feast.
 3. At the conclusion: Troparia as at Vespers.
 
 **At the Hours**
@@ -2827,7 +2827,7 @@ All is of the Theologian, only at **"Lord, I have cried"** (*Господи во
 **At Great Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*) as usual.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Feast, and 4 of the Apostle; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast.
-3. Prokimenon of the day, and 3 Readings of the Apostle.
+3. Prokeimenon of the day, and 3 Readings of the Apostle.
 4. At the Litiya, Stichera of the Apostle, only **"Both now..."**, of the Feast.
 5. At the Aposticha, one Resurrectional Sticheron, then the Stichera of Pascha; **"Glory..."**, of the Apostle; **"Both now..."**, of Pascha; and **"Christ is risen"** (*Христосъ воскресе*) once.
 6. At the Blessing of Loaves, Troparion of the Apostle twice; and **"O Theotokos and Virgin"** (*Богородице Дѣво*) once.
@@ -2844,7 +2844,7 @@ At all [the Hours]: Resurrectional Troparion; **"Glory..."**, of the Apostle; Ko
 
 **At the Divine Liturgy**
 1. Resurrectional Troparion and of the Apostle; **"Glory..."**, Kontakion of the Apostle; **"Both now..."**, of Pascha.
-2. Prokimenon, Alleluia, and Communion Hymn of Pascha and of the Apostle; Epistle-Gospel of the day and of the Apostle.
+2. Prokeimenon, Alleluia, and Communion Hymn of Pascha and of the Apostle; Epistle-Gospel of the day and of the Apostle.
 
 **5. John the Theologian on Thursday of Ascension**
 The Service of Saint Arsenius is sung on another day according to the judgment of the ecclesiarches.
@@ -2856,7 +2856,7 @@ The Service of Saint Arsenius is sung on another day according to the judgment o
 <sup class="folio-badge">[p. 336]</sup> **At Great Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*) as usual.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Feast, and 4 of the Apostle; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast.
-3. Prokimenon of the day, and 3 Readings of the Feast, and 3 of the Apostle.
+3. Prokeimenon of the day, and 3 Readings of the Feast, and 3 of the Apostle.
 4. At the Litiya, Stichera of the Feast and of the Apostle; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast.
 5. Aposticha of the Feast, only the Doxastikon of the Apostle.
 6. At the Blessing of Loaves, Troparion of the Feast twice, and of the Apostle once.
@@ -2864,7 +2864,7 @@ The Service of Saint Arsenius is sung on another day according to the judgment o
 **At Great Matins**
 1. At **"God is the Lord"** (*Богъ Господь*): Troparion of the Feast twice; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast.
 2. All the rest up to the Canon is only of the Feast.
-3. 3 Canons for 14: first of the Feast with the Heirmos for 6, of the Apostle for 4, and second of the Feast for 4. Katavasia of the row. After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Apostle; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode we do not sing **"More honorable than the Cherubim"** (*Честнѣйшую*), but the Refrain of the Feast; to the Troparia of the Apostle: **"Holy Apostle and Evangelist John the Theologian, pray to God for us"** (*Святый Апостоле и Еѵаггелисте Іѡанне Богослове, моли Бога о насъ*); after the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast.
+3. 3 Canons for 14: first of the Feast with the Irmos for 6, of the Apostle for 4, and second of the Feast for 4. Katavasia of the row. After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Apostle; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode we do not sing **"More honorable than the Cherubim"** (*Честнѣйшую*), but the Refrain of the Feast; to the Troparia of the Apostle: **"Holy Apostle and Evangelist John the Theologian, pray to God for us"** (*Святый Апостоле и Еѵаггелисте Іѡанне Богослове, моли Бога о насъ*); after the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast.
 4. At the Praises, 6 Stichera: 3 of the Feast, and 3 of the Apostle; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast.
 5. After the Great Doxology: Troparion of the Apostle; **"Glory... Both now..."**, of the Feast.
 
@@ -2885,7 +2885,7 @@ The Service of the Ascension is omitted, and there is sung the Resurrectional, o
 
 **At Great Vespers**
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 3 Resurrectional, 4 of the Fathers, and 3 of the Apostle[^439]; **"Glory..."**, of the Fathers; **"Both now..."**, 1st Theotokion of the current Tone.
-2. Prokimenon of the day, and 3 Readings of the Fathers, and 3 of the Apostle.
+2. Prokeimenon of the day, and 3 Readings of the Fathers, and 3 of the Apostle.
 
 <sup class="folio-badge">[p. 338]</sup> 3. At the Litiya: Doxastikon Sticheron of the Fathers, and the Stichera of the Apostle; **"Glory..."**, of the Apostle; **"Both now..."**, of the Ascension.
 4. Resurrectional Aposticha; **"Glory..."**, of the Fathers; **"Both now..."**, of the Ascension.
@@ -2894,7 +2894,7 @@ The Service of the Ascension is omitted, and there is sung the Resurrectional, o
 **At Great Matins**
 1. At **"God is the Lord"** (*Богъ Господь*), Resurrectional Troparion once, and of the Fathers; **"Glory..."**, of the Apostle; **"Both now..."**, Resurrectional Theotokion according to the Tone of the Apostle[^440].
 2. All the rest up to the Canon is Resurrectional as usual, only in place of the Blameless [Kathisma 17] there will be the Polyeleos with the Magnifications, and after the Hypakoe, all three Sessional Hymns of the Apostle.
-3. 3 Canons for 14: Resurrectional with the Heirmos for 4, of the Apostle for 4, and of the Fathers for 6. Katavasia of the row. After the 3rd Ode, Kontakion and Ikos of the Apostle, and Sessional Hymn of the Fathers; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast[^441]; after the 6th Ode, Kontakion and Ikos of the Fathers; after the 9th Ode, **"Holy is the Lord our God"** (*Святъ Господь Богъ нашъ*), and Resurrectional Exaposteilarion and of the Fathers; **"Glory..."**, of the Apostle; **"Both now..."**, Theotokion (of the Resurrectional Exaposteilarion[^442]).
+3. 3 Canons for 14: Resurrectional with the Irmos for 4, of the Apostle for 4, and of the Fathers for 6. Katavasia of the row. After the 3rd Ode, Kontakion and Ikos of the Apostle, and Sessional Hymn of the Fathers; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast[^441]; after the 6th Ode, Kontakion and Ikos of the Fathers; after the 9th Ode, **"Holy is the Lord our God"** (*Святъ Господь Богъ нашъ*), and Resurrectional Exaposteilarion and of the Fathers; **"Glory..."**, of the Apostle; **"Both now..."**, Theotokion (of the Resurrectional Exaposteilarion[^442]).
 4. At the Praises, 8 Stichera: 3 Resurrectional, 2 of the Fathers, and 3 of the Apostle, with the Doxastikon; **"Glory..."**, of the Fathers; **"Both now..."**: **"Most blessed art Thou"** (*Преблагословенна*).
 5. After the Great Doxology, the Resurrectional Troparion, one of the two usual ones.
 6. After the Dismissal of Matins, **"Glory... Both now..."**, the Evangelical Sticheron.
@@ -2904,7 +2904,7 @@ At all [the Hours], Resurrectional Troparion, then **"Glory..."** at the 1st and
 
 **At the Divine Liturgy**
 1. Resurrectional Troparion, and of the Fathers, and of the Apostle, then Kontakion of the Fathers; **"Glory..."**, of the Apostle; **"Both now..."**, of the Ascension[^444].
-2. Prokimenon, Epistle, Alleluia, and Gospel first of the Fathers, then of the Theologian; Communion Hymn **"Praise the Lord from the heavens"** (*Хвалите Господа съ небесъ*) and of the Theologian.
+2. Prokeimenon, Epistle, Alleluia, and Gospel first of the Fathers, then of the Theologian; Communion Hymn **"Praise the Lord from the heavens"** (*Хвалите Господа съ небесъ*) and of the Theologian.
 
 ## May 9
 **The Translation of the Relics of Our Father Saint Nicholas**
@@ -2969,14 +2969,14 @@ The Service of the Holy Emperors begins with Friday after the Sunday of the Para
 **At Great Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Feast, and 4 of the Saint; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
-3. Prokimenon of the day, and 3 Readings of the Saint.
+3. Prokeimenon of the day, and 3 Readings of the Saint.
 4. Aposticha of the Feast; only the Doxastikon of the Saint.
 5. Troparion of the Saint; **"Glory... Both now..."**, of the Feast.
 
 **At Great Matins**
 1. At **"God is the Lord"** (*Богъ Господь*), Troparion of the Feast twice; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
 2. The first two Sessional Hymns of the Feast; after the Polyeleos with the Magnifications, two Sessional Hymns of the Saint, then **"Glory..."**, his Sessional Hymn after the Polyeleos; **"Both now..."**, of the Feast. All the rest up to the Canon is of the Saint.
-3. 3 Canons for 14: the first of the Feast with the Heirmos for 6, and of the Saint for 4, and the second of the Feast for 4. Katavasia of the day. After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Saint; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode we do not sing **"More honorable than the Cherubim"** (*Честнѣйшую*), but the Refrain of the Feast; and to the Troparia of the Saint we chant his usual Refrain; after the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
+3. 3 Canons for 14: the first of the Feast with the Irmos for 6, and of the Saint for 4, and the second of the Feast for 4. Katavasia of the day. After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Saint; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode we do not sing **"More honorable than the Cherubim"** (*Честнѣйшую*), but the Refrain of the Feast; and to the Troparia of the Saint we chant his usual Refrain; after the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
 4. At the Praises, 6 Stichera: 3 of the Feast, and 3 of the Saint, with his two verses; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
 5. After the Great Doxology, Troparion of the Saint; **"Glory... Both now..."**, of the Feast.
 
@@ -2985,7 +2985,7 @@ At all [the Hours], Troparion of the Feast; **"Glory..."**, of the Saint; Kontak
 
 **At the Divine Liturgy**
 1. Troparion of the Feast and of the Saint; **"Glory..."**, Kontakion of the Saint; **"Both now..."**, of the Feast.
-2. Prokimenon, Alleluia, and Communion Hymn of the Feast and of the Saint; Epistle and Gospel of the day and of the Saint.
+2. Prokeimenon, Alleluia, and Communion Hymn of the Feast and of the Saint; Epistle and Gospel of the day and of the Saint.
 
 **June** <a id="june"></a>
 
@@ -3019,7 +3019,7 @@ They have the following 11 cases:
 **and June 29: The Holy Preeminent Apostles Peter and Paul**
 
 These two Feasts, as also the Beheading of the Precious Head of the Forerunner, have the general Typikon of a Saint with Vigil; nevertheless they surpass a Saint with Vigil in the following points:
-1. At Matins, before their Canon, the Canon of the Theotokos is not taken, but only their two Canons for 14: the Heirmos of the 1st Canon twice, then the Troparia of both Canons for 12, that is, 6 of the one, and 6 of the other.
+1. At Matins, before their Canon, the Canon of the Theotokos is not taken, but only their two Canons for 14: the Irmos of the 1st Canon twice, then the Troparia of both Canons for 12, that is, 6 of the one, and 6 of the other.
 2. At the Divine Liturgy, the Epistle and Gospel are read only of the Feast; but that of the day is read a day earlier, as on the Dominical and Marian Feasts.
 3. Their Service is not celebrated on a single day, but on two; nevertheless on the second day their Service is of daily rank, and joined with the Service of the Octoechos and of the Saint of the day, so that the Octoechos occupies the first place, the Forerunner or the Preeminent Apostles the second, according to the Typikon of a Saint for 4, and the Saint of the day the third. It is fitting also to take their Troparion and Kontakion of the second day likewise at the Hours and at the Divine Liturgy.
 
@@ -3036,7 +3036,7 @@ For the 2nd case, that is, on the Sunday of the Eucharist, by decree of the Syno
 
 For the 3rd case, that is, at the Apodosis of the Eucharist, the Order is according to the Typikon of the Finding of the Head of the Forerunner, May 25, when this occurs at the Apodosis of the Ascension or of the Descent of the Holy Spirit, here on p. 340. Nevertheless, since here there is an All-Night Vigil, which the Finding does not have, on this account here at Small Vespers after the Stichera at **"Lord, I have cried"** (*Господи воззвахъ*) and at the Aposticha is sung **"Both now..."**, the Sticheron of the Feast; after the Troparion of the Saints: **"Glory... Both now..."**, Troparion of the Feast; likewise also at the Litiya, the Stichera of the Saints with **"Both now..."** of the Feast; at the Blessing of Loaves, the Troparion of the Saints twice, and **"O Theotokos and Virgin"** (*Богородице Дѣво*) once[^447].
 
-With respect to the Feast of the Compassion, with which these Saints can collide, according to our opinion (for the Typikon contains nothing), the Order is to be according to the Typikon of the Theologian of May 8, when he occurs on the Feast of the Ascension, here on p. 333. Nevertheless, since the Compassion does not have an All-Night Vigil, on this account at Small Vespers all is sung only of the Saints; at Great Matins all the Sessional Hymns will be of the Saints; **"Glory... Both now..."**, of the Feast; all the rest up to the Canon is only of the Saints; the Canon of the Feast with the Heirmos for 6, and of the Saints for 8. If June 25 and 30, that is, the second day of the Feast of these Saints, occurs with the Compassion of the Most Holy Theotokos, then their Service is taken at Compline.
+With respect to the Feast of the Compassion, with which these Saints can collide, according to our opinion (for the Typikon contains nothing), the Order is to be according to the Typikon of the Theologian of May 8, when he occurs on the Feast of the Ascension, here on p. 333. Nevertheless, since the Compassion does not have an All-Night Vigil, on this account at Small Vespers all is sung only of the Saints; at Great Matins all the Sessional Hymns will be of the Saints; **"Glory... Both now..."**, of the Feast; all the rest up to the Canon is only of the Saints; the Canon of the Feast with the Irmos for 6, and of the Saints for 8. If June 25 and 30, that is, the second day of the Feast of these Saints, occurs with the Compassion of the Most Holy Theotokos, then their Service is taken at Compline.
 
 **July** <a id="july"></a>
 
@@ -3096,7 +3096,7 @@ After **"It is truly right"** (*Достойно есть*), the Kontakion of th
 **At Matins**
 1. At **"God is the Lord"** (*Богъ Господь*), Troparion of the Cross twice; **"Glory..."**, of the Saint; **"Both now..."**, of the Cross.
 2. Both Sessional Hymns of the Octoechos.
-3. 3 Canons for 14: one of the Octoechos for 6, and of the Cross for 4, and of the Saint for 4. Katavasia after the 3rd, 6th, 8th, and 9th Ode, the Heirmos of the last Canon. After the 3rd Ode, Sessional Hymn of the Saint; **"Glory... Both now..."**, of the Forefeast[^458]; after the 6th Ode, Kontakion and Ikos of the Saint; after the 9th Ode, Exaposteilarion of the Octoechos; **"Glory..."**, of the Saint; **"Both now..."**, of the Cross.
+3. 3 Canons for 14: one of the Octoechos for 6, and of the Cross for 4, and of the Saint for 4. Katavasia after the 3rd, 6th, 8th, and 9th Ode, the Irmos of the last Canon. After the 3rd Ode, Sessional Hymn of the Saint; **"Glory... Both now..."**, of the Forefeast[^458]; after the 6th Ode, Kontakion and Ikos of the Saint; after the 9th Ode, Exaposteilarion of the Octoechos; **"Glory..."**, of the Saint; **"Both now..."**, of the Cross.
 4. Aposticha of the Octoechos; **"Glory..."**, of the Saint; **"Both now..."**, of the Cross.
 5. At the conclusion, Troparion of the Saint; **"Glory... Both now..."**, of the Cross.
 
@@ -3127,7 +3127,7 @@ All is as on the Forefeast of July 31 here on p. 349; however:
 **2. On Sunday**
 All is according to the general Typikon of an Afterfeast with a Saint without Polyeleos on Sunday, here on p. 50, only:
 1. On Saturday evening after the Dismissal of Vespers occurs the bringing forth of the Precious Cross from the Skevophylakion unto the Holy Table; at Matins, during the Great Doxology, from the Holy Table unto the Tetrapod, according to the Typikon of September 14; however, after the exclamation **"Wisdom! Stand aright!"** (*Премудрость прости*), in place of the Troparion **"Save, O Lord, Thy people"** (*Спаси Господи*), we sing one of the two usual Resurrectional Troparia, during which it is fitting for the Priest to cense the Precious Cross from the four sides, and after this immediately to make the veneration of the Precious Cross, while singing the Troparion **"Before Thy Cross we bow down in worship, O Master"** ((*Кресту твоему*) (*покланяемся*)); or before the veneration to take up also the Order of the Blessing of Water, according to the Typikon set down here for weekdays in item 5.
-2. At the Divine Liturgy: The entire Service is taken first of Sunday, then of the Cross; but of the Saints, since they do not have a Polyeleos, we usually omit; but if anyone wills to take this also, then the Prokimena, Alleluias, and Communion Hymns will be only two: of the Cross and of the Saints; the Epistles and Gospels, however, three: of the day, of the Cross, and of the Saints[^462].
+2. At the Divine Liturgy: The entire Service is taken first of Sunday, then of the Cross; but of the Saints, since they do not have a Polyeleos, we usually omit; but if anyone wills to take this also, then the Prokeimena, Alleluias, and Communion Hymns will be only two: of the Cross and of the Saints; the Epistles and Gospels, however, three: of the day, of the Cross, and of the Saints[^462].
 
 **August 6: The Transfiguration of Our Lord**
 
@@ -3166,7 +3166,7 @@ After **"It is truly right"** (*Достойно есть*), Kontakion of the Im
 **At Matins**
 1. At **"God is the Lord"** (*Богъ Господь*), Troparion of the Image twice; **"Glory... Both now..."**, of the Feast.
 2. After the first and second Kathisma, Sessional Hymn of the Image; **"Glory... Both now..."**, of the Dormition.
-3. 2 Canons for 12: of the Dormition with the Heirmos for 6, and of the Image for 6; Katavasia of the Dormition, after each Ode. After the 3rd Ode, Kontakion and Ikos of the Dormition, and Sessional Hymn of the Image;
+3. 2 Canons for 12: of the Dormition with the Irmos for 6, and of the Image for 6; Katavasia of the Dormition, after each Ode. After the 3rd Ode, Kontakion and Ikos of the Dormition, and Sessional Hymn of the Image;
 
 <sup class="folio-badge">[p. 359]</sup> **"Glory... Both now..."**, of the Dormition; after the 6th Ode, Kontakion and Ikos of the Image; after the 9th Ode, Exaposteilarion of the Image; **"Glory... Both now..."**, of the Dormition.
 4. At the Praises, 4 Stichera of the Image; **"Glory..."**, of the Image; **"Both now..."**, of the Dormition.
@@ -3178,7 +3178,7 @@ At all [the Hours], Troparion of the Image; **"Glory..."**, of the Dormition. Ko
 
 **At the Divine Liturgy**
 1. Troparion of the Image and of the Dormition; **"Glory..."**, Kontakion of the Image; **"Both now..."**, of the Dormition.
-2. Prokimenon, Alleluia, and Communion Hymn only of the Image; Epistle and Gospel of the Image, then of the day.
+2. Prokeimenon, Alleluia, and Communion Hymn only of the Image; Epistle and Gospel of the Image, then of the day.
 
 **2. On Sunday**
 
@@ -3195,7 +3195,7 @@ After **"It is truly right"** (*Достойно есть*), Kontakion of the Im
 **At Great Matins**
 1. At **"God is the Lord"** (*Богъ Господь*), Resurrectional Troparion twice; **"Glory..."**, of the Image; **"Both now..."**, of the Dormition.
 2. All the rest up to the Canon is Resurrectional as usual.
-3. 3 Canons for 14: Resurrectional with the Heirmos for 4, and of the Dormition for 4, and of the Image for 6. Katavasia of the day. After the 3rd Ode, Kontakion and Ikos of the Dormition, and Sessional Hymn of the Image; **"Glory... Both now..."**, of the Dormition; after the 6th Ode, Kontakion and Ikos of the Image; after the 9th Ode, **"Holy is the Lord our God"** (*Святъ Господь Богъ нашъ*), then Resurrectional Exaposteilarion; **"Glory..."**, of the Image; **"Both now..."**, of the Dormition.
+3. 3 Canons for 14: Resurrectional with the Irmos for 4, and of the Dormition for 4, and of the Image for 6. Katavasia of the day. After the 3rd Ode, Kontakion and Ikos of the Dormition, and Sessional Hymn of the Image; **"Glory... Both now..."**, of the Dormition; after the 6th Ode, Kontakion and Ikos of the Image; after the 9th Ode, **"Holy is the Lord our God"** (*Святъ Господь Богъ нашъ*), then Resurrectional Exaposteilarion; **"Glory..."**, of the Image; **"Both now..."**, of the Dormition.
 4. At the Praises, 8 Stichera: 4 Resurrectional, and 4 of the Image, with their two verses; **"Glory..."**, Evangelical Sticheron; **"Both now..."**: **"Most blessed art Thou"** (*Преблагословенна*).
 5. After the Great Doxology, one of the two usual Resurrectional Troparia.
 6. The Dismissal, as at Vespers.
@@ -3255,7 +3255,7 @@ All according to the Typikon of the Deposition of the Robe, July 2, here on p. 3
 [^271]: Menaion, Sept. 15.
 [^272]: *Eparchial Tidings* (*Вѣдомости Єпарх.*) of Sept. 4, 1898, No. XVI, p. 149.
 [^273]: Thus our Pochaiv Menaion, and the *Tserkovne Oko*, and the Moscow Typikon. In our Sluzhebniks and Horologia, however, and in the Greco-Venetian Menaion of 1755, it is commanded to take the Service of the Holy Fathers on the Sunday following October 11 — understand, if October 11 occurs on a weekday; similarly in the latest Greco-Venetian Menaion (1884) and in the new Constantinopolitan Typikon it is commanded to take it on the very day of October 11 if it is a Sunday, and if not, on the following Sunday. What then shall we say to these things? We consider that all these rubrics are good; nevertheless, it is not fitting that the liturgical books of one and the same ecclesiastical province contain discordant rubrics. For if the rubric of our Menaion is accepted, let the same be placed also in the Sluzhebniks and Horologia; and if we accept the rubric of the latter, let the same be set down also in the Menaion. And if we adhere to the rubric of the Menaion, it is necessary to place a notice already on October 8, so that the reader may take heed regarding the coming Sunday. Understand these same things concerning the Service of the Holy Fathers of the First Six Councils on July 16, which both our Menaia and the Greek ones send backward even unto July 13 if it occurs on Wednesday; yet the Greek Menaia act inconsistently with their own rubric for October 11, for if from July 16 they send this Service backward, they ought to send it backward from October 11 also. To us it seems that it would be simpler not to send these Services backward, but to take them on the very day of October 11 and July 16 if they occur on a Sunday, and if not, on the following Sunday.
-[^274]: According to the Typikon of our Menaion, the Moscow Typikon, and the *Tserkovne Oko*, all first of the Earthquake, then of the Saint. Our Sluzhebniks, however, generally do not appoint the divine service of the Earthquake, but only of St. Demetrius; while the Greco-Venetian Menaion of 1884 appoints all of the Saint only, and only the Prokimenon and Alleluia of the Earthquake.
+[^274]: According to the Typikon of our Menaion, the Moscow Typikon, and the *Tserkovne Oko*, all first of the Earthquake, then of the Saint. Our Sluzhebniks, however, generally do not appoint the divine service of the Earthquake, but only of St. Demetrius; while the Greco-Venetian Menaion of 1884 appoints all of the Saint only, and only the Prokeimenon and Alleluia of the Earthquake.
 [^275]: Thus the Typika both Greek and Slavonic; but since these are taken from the Greek, which generally do not have Resurrectional Kontakia, while the Slavonic do have them, for this reason we think that for Slavs it is necessary to take also the Resurrectional Kontakion in alternation with the other two, that is, at the 1st Resurrectional; at the 3rd of the Earthquake; at the 6th of the Saint; at the 9th again Resurrectional.
 [^276]: According to the Typikon of our Menaion, the Moscow Typikon, and the *Tserkovne Oko*: Troparion: Resurrectional, and of the Earthquake, and of the Saint. Kontakion: Resurrectional, *Glory...* of the Saint, *Now and forever...* of the Earthquake. All the rest of the Earthquake, then of the Saint; regular Epistle and Gospel of the day subjoined. The Greek Menaion of 1755 indicates nothing of the Earthquake.
 [^277]: It would have been better to transfer it to November 21, so that with the change of the Calendar, there would be no confusion in the newly published Church Books. For already in this year 1900, the 31st day of October corresponds not to the 21st, but to the 13th of November.
@@ -3301,7 +3301,7 @@ All according to the Typikon of the Deposition of the Robe, July 2, here on p. 3
 [^317]: In the general Slavonic Typika, *Come, let us worship* with the preceding 12 *Lord, have mercy*, and *Glory... Both now...* is not mentioned, but is in every way presupposed; for in the Greek ones it is explicitly appointed, as also in certain Slavonic ones.
 [^318]: In the Slavonic Typika these Stichera are called Troparia, but in the Greek ones Idiomela (*Ἰδιόμελα*).
 [^319]: Thus has our Pochaiv Menaion. In the Lviv Anthologion (*Трефоло́гїй*) of 1643, and in the manuscript Festal Menaion of 1736, the same Sticheron is sung once by the Canonarch with the Refrain *Glory...*, then “sweetly with compunction by both Choirs, the right side one verse, and the left side the same,” and after this at the end *Both now...* the whole Sticheron once. The Graeco-Venetian Menaion of 1755 has it as does ours, yet places *Glory...* at the reading of the Canonarch. Other Typika take even the third Sticheron only twice; however, the new Constantinopolitan Typikon and the new Graeco-Venetian Menaion appoint before it the Refrain *Glory... Both now...*, then the Sticheron read by the Canonarch *εὐλαβῶς καὶ μεγαλοφώνως* [devoutly and loudly] (*Menaion*: *μετὰ μέλους* [with melody]), and at the end the same Sticheron a second time by both Choirs together. The Russian Typika take this Sticheron the first time without a Refrain, read by the Canonarch or Deacon with the addition of the Polychronion to the Emperor (in Constantinople: *λέγει τὸ ἐγκώμιον τοῦ Πατριάρχου* [he says the encomium of the Patriarch]). The verse *We worship Thy Nativity*, sung thrice, according to the Typikon of the inner Russian monasteries is sung each time higher, and highest of all *Show unto us also Thy divine Theophanies*, as the *Tserkovne Oko* says.
-[^320]: The Greek Typika say nothing concerning the vestments of the sacred ministers, nor concerning censing. Our Menaion and the Moscow Typikon appoint censing at the beginning of each Hour, only at the 9th Hour do they appoint censing before the Prokimenon.
+[^320]: The Greek Typika say nothing concerning the vestments of the sacred ministers, nor concerning censing. Our Menaion and the Moscow Typikon appoint censing at the beginning of each Hour, only at the 9th Hour do they appoint censing before the Prokeimenon.
 [^321]: The ancient Lviv Prayer Book appoints the Festal Dismissal; however, since in all other cases Festal Dismissals begin from the Vespers of the Feast, on this account the *Tserkovne Oko* and the Pochaiv Menaion better prescribe the Dismissal of the day, with commemoration also, as we deem, of the Saint occurring on that day.
 [^322]: According to our common Typika and the Russian ones, Vespers with the Liturgy of Basil on the Eve of the Nativity of Christ begins at the seventh hour of the day (one in the afternoon), while on the Eve of Theophany at the fifth hour of the day (eleven before noon according to present reckoning); according to other more ancient ones in both cases: *περὶ ὥραν δεκάτην τῆς ἡμέρας* [around the tenth hour of the day] (four in the afternoon). The All-Night Vigil according to the general Slavonic ones, among which is the *Tserkovne Oko*, is at the tenth hour of the night (that is, toward morning); according to other more ancient ones, on the Eve of the Nativity: *περὶ ὥραν πρώτην τῆς νυκτὸς* [around the first hour of the night], and of Theophany: *περὶ ὥραν δευτέραν τῆς νυκτὸς* [around the second hour of the night]. In the Patriarchate of Constantinople, Vespers begins immediately after the Royal 9th Hour.
 [^323]: According to the Slavonic Typika and in the Greek Typikon, the Priest performs the Proskomide when *Lord, I have cried* begins.
@@ -3323,15 +3323,15 @@ All according to the Typikon of the Deposition of the Robe, July 2, here on p. 3
 [^339]: The Moscow Typikon joins also the regular reading (understand: if there be no omission); according to the ancient Typikon it would be proper to join also the reading to the Saint, if he has anything, nevertheless to a Saint without Polyeleos among us they do not customarily take it.
 [^340]: Typikon of the Slavonic Menaia at the end of December 26, when the Nativity of Christ occurs on Sunday.
 [^341]: In Mark's Chapter 23 of the *Tserkovne Oko* and in the Moscow Typikon, the regular Apostle and Gospel of the Sunday is under the pericopes; nevertheless it is understood, if there be no omission.
-[^342]: The Greek Menaia and Typika provide a Typikon only for two cases of Saturdays and Sundays between the Nativity and Theophany, that is: 1: for two Saturdays and two Sundays; 2: for one Saturday and one Sunday, and for that single Saturday and Sunday they provide the following Typikon: *Εἰ δὲ τύχῃ ἓν Σάββατον καὶ μία Κυριακὴ, ἀναγινώσκεται τῷ μὲν Σαββάτῳ, Σαββάτῳ μετὰ τὴν Χριστοῦ γέννησιν, τῇ δὲ Κυριακῇ, Κυριακῇ πρὸ τῶν Φώτων* [If however there happen to be one Saturday and one Sunday, there is read on the Saturday, that of the Saturday after the Nativity of Christ, and on the Sunday, that of the Sunday before the Lights (Theophany)]. And this Typikon indeed suffices for the case of a single Saturday with a single Sunday, because then this Saturday occurs within the limit of December (the 31st), and the Sunday within the limit of January (the 1st); nevertheless it does not suffice for a single Saturday with two Sundays, nor for a single Sunday with two Saturdays, because then this Saturday occurs within the limit of January (the 1st), as in the 6th row, while the Sunday within the limit of December (the 30th), as in the 3rd row; and just as it is not customary, according to the Greek Typikon itself, to read the Apostle and Gospel of the Sunday after the Nativity beyond the limit of the Feast of the Nativity, in January, but it must be transferred back to December 26, *διὰ τὸ ἀρχὴν λαμβάνειν τὸν Ἰαννουάριον μῆνα, καὶ τὴν τῶν Χριστοῦ Γεννῶν ἑορτὴν ἀποδίδοσθαι* [because the month of January takes its beginning, and the feast of the Nativity of Christ is concluded (undergoes Apodosis)]: so it is not customary to read the Apostle and Gospel of the Sunday before Theophany within the limit of the Feast of the Nativity, or the Apostle and Gospel of the Saturday after the Nativity within the limit of January. On this account it is no wonder if the Slavs supplemented the missing Typika for themselves. Nevertheless the Typika of our Menaion and the Russian ones set forth on December 26 for the Saturdays and Sundays between the Nativity and Theophany, probably through the negligence of copyists, are in certain points poorly drafted, and require correction, in our opinion thus: The Typikon of the first case: *If the Nativity occurs on Sunday*, ought to conclude thus: “as appears in the present Chapter in the order, when the Circumcision and Basil occur on Sunday” (as in the following case). The Typikon of the third case: *If the Nativity is on Tuesday*, from the words: “And for the Sunday” even unto the end, ought to be: “And for the Sunday which is before Theophany, we read the Prokimenon, Apostle, Alleluia, and Gospel on January 1, as will be indicated in the order, when the Circumcision and Basil occur on Sunday.” The Typikon of the fifth case from the words: “and on the morrow, we read the Prokimenon, Apostle, Alleluia, and Gospel first of the Sunday before Theophany, then of the Saint” and the rest as there. For that which the Typikon commands to read in this case at Matins two Gospels, one of the Sunday, and the other regular, we do not know whence it has this, because except for a single regular Sunday Gospel at Matins we know none, for the Sunday before Theophany has nothing at Matins.
+[^342]: The Greek Menaia and Typika provide a Typikon only for two cases of Saturdays and Sundays between the Nativity and Theophany, that is: 1: for two Saturdays and two Sundays; 2: for one Saturday and one Sunday, and for that single Saturday and Sunday they provide the following Typikon: *Εἰ δὲ τύχῃ ἓν Σάββατον καὶ μία Κυριακὴ, ἀναγινώσκεται τῷ μὲν Σαββάτῳ, Σαββάτῳ μετὰ τὴν Χριστοῦ γέννησιν, τῇ δὲ Κυριακῇ, Κυριακῇ πρὸ τῶν Φώτων* [If however there happen to be one Saturday and one Sunday, there is read on the Saturday, that of the Saturday after the Nativity of Christ, and on the Sunday, that of the Sunday before the Lights (Theophany)]. And this Typikon indeed suffices for the case of a single Saturday with a single Sunday, because then this Saturday occurs within the limit of December (the 31st), and the Sunday within the limit of January (the 1st); nevertheless it does not suffice for a single Saturday with two Sundays, nor for a single Sunday with two Saturdays, because then this Saturday occurs within the limit of January (the 1st), as in the 6th row, while the Sunday within the limit of December (the 30th), as in the 3rd row; and just as it is not customary, according to the Greek Typikon itself, to read the Apostle and Gospel of the Sunday after the Nativity beyond the limit of the Feast of the Nativity, in January, but it must be transferred back to December 26, *διὰ τὸ ἀρχὴν λαμβάνειν τὸν Ἰαννουάριον μῆνα, καὶ τὴν τῶν Χριστοῦ Γεννῶν ἑορτὴν ἀποδίδοσθαι* [because the month of January takes its beginning, and the feast of the Nativity of Christ is concluded (undergoes Apodosis)]: so it is not customary to read the Apostle and Gospel of the Sunday before Theophany within the limit of the Feast of the Nativity, or the Apostle and Gospel of the Saturday after the Nativity within the limit of January. On this account it is no wonder if the Slavs supplemented the missing Typika for themselves. Nevertheless the Typika of our Menaion and the Russian ones set forth on December 26 for the Saturdays and Sundays between the Nativity and Theophany, probably through the negligence of copyists, are in certain points poorly drafted, and require correction, in our opinion thus: The Typikon of the first case: *If the Nativity occurs on Sunday*, ought to conclude thus: “as appears in the present Chapter in the order, when the Circumcision and Basil occur on Sunday” (as in the following case). The Typikon of the third case: *If the Nativity is on Tuesday*, from the words: “And for the Sunday” even unto the end, ought to be: “And for the Sunday which is before Theophany, we read the Prokeimenon, Apostle, Alleluia, and Gospel on January 1, as will be indicated in the order, when the Circumcision and Basil occur on Sunday.” The Typikon of the fifth case from the words: “and on the morrow, we read the Prokeimenon, Apostle, Alleluia, and Gospel first of the Sunday before Theophany, then of the Saint” and the rest as there. For that which the Typikon commands to read in this case at Matins two Gospels, one of the Sunday, and the other regular, we do not know whence it has this, because except for a single regular Sunday Gospel at Matins we know none, for the Sunday before Theophany has nothing at Matins.
 [^343]: Menaion, December 31.
 [^344]: Likewise also in Russia the Official Church celebrates the beginning of the civil year, as Nikolsky writes in the *Posobie*, saying: “On January 1 among us (from 1700 to the 20th century) the beginning of the new year is celebrated.”
 [^345]: The Moscow Typikon appoints the Aposticha to the Circumcision, even if the Temple were dedicated to Basil.
 [^346]: Since the ancient Typika do not appoint a Vigil, they also do not indicate Troparia at the blessing of the loaves; and to sing the Troparion to the Saint twice, and *Glory... Both now...* to the Feast, as the Pochaiv Anthologion has, does not correspond to the pattern according to which Troparia are taken at the Vigil. — “If there is no Vigil, at Compline Kontakion to the Saint; *Glory... Both now...* of the Feast. At Midnight Office after the 1st Trisagion, Troparion of the Feast; after the 2nd, Kontakion of the Feast; the prayers *Remember, O Lord* we do not say, but 12 *Lord, have mercy*, and the Dismissal.” Thus the Slavonic Menaia.
-[^347]: Thus have the later editions, namely our Pochaiv and the Russian ones; but the most ancient Greek ones, namely the *Euchologion* of Benedict, and of the Slavonic the Ostromir Gospel, the *Tserkovne Oko*, and manuscripts have the Prokimenon only to the Saint, and the Apostle and Gospel only to the Circumcision; the Prokimenon therefore of the Feast and the Apostle and Gospel to the Saint is a later addition of the Slavs. Yet today the time has arrived not for the addition of new prayers, but for the abbreviation of ancient ones. The ancient Typikon, however, has this: that at Matins the Gospel is taken to the Saint, and at the Liturgy to the Circumcision.
+[^347]: Thus have the later editions, namely our Pochaiv and the Russian ones; but the most ancient Greek ones, namely the *Euchologion* of Benedict, and of the Slavonic the Ostromir Gospel, the *Tserkovne Oko*, and manuscripts have the Prokeimenon only to the Saint, and the Apostle and Gospel only to the Circumcision; the Prokeimenon therefore of the Feast and the Apostle and Gospel to the Saint is a later addition of the Slavs. Yet today the time has arrived not for the addition of new prayers, but for the abbreviation of ancient ones. The ancient Typikon, however, has this: that at Matins the Gospel is taken to the Saint, and at the Liturgy to the Circumcision.
 [^348]: Menaion, Instruction of December 26, Pochaiv and Moscow.
 [^349]: Menaion, Pochaiv and Moscow, in the Instruction of December 26.
-[^350]: In place of *All of creation rejoices in thee* our Sluzhebniks take the Heirmos of the 9th Ode of the Festal Canon.
+[^350]: In place of *All of creation rejoices in thee* our Sluzhebniks take the Irmos of the 9th Ode of the Festal Canon.
 [^351]: From the Typikon of the Menaion and of the *Tserkovne Oko*, which we gave on page 196 in the Note, it would be concluded that on the Eve of Theophany there is no fast; however, from another Typikon of the same Menaion and *Tserkovne Oko* appointed on the Eve of Theophany it follows that also on the Eve of Theophany there is a fast without alteration just as on the Eve of the Nativity of Christ, except for Saturday and Sunday, that is, with eating once and abstinence from dairy (*naklo*) and fish, and on Saturday and Sunday with eating twice with the same abstinence. How these agree with each other, we do not see.
 [^352]: We sing these Troparia as Idiomela, as in Greek Typika they are called Ἰδιόμελα.
 [^353]: The *Euchologion* of Benedict concludes this Ektenia with the exclamation *For Thou art merciful*; while the Greek *Euchologion* of Cardinal Julian in the Grottaferrata Monastery places this Ektenia in an abbreviated form.
@@ -3344,7 +3344,7 @@ All according to the Typikon of the Deposition of the Robe, July 2, here on p. 3
 [^360]: Thus our Typika, and the Russian ones.
 [^361]: Our Typika and the Russian ones.
 [^362]: If there is no omission (*otstupka*), our Menaion commands to read the regular pericope under the pericope (*pod zachalo*), that is, in the second place together with the Sunday after Theophany, then of the Saint (according to the Typikon of the Afterfeast of the Nativity of the Most Holy Theotokos on the Sunday before the Exaltation).
-[^363]: The Moscow Typikon takes also the Prokimenon of the Feast in the second place; however our Menaion omits it, because the Prokimenon of the Sunday after Theophany takes the place of the Prokimenon of the Feast. But the *Tserkovne Oko* takes the regular Apostle and Gospel under the chapter (*pod glavu*), understand if there is no omission. The Menaion takes also for the Saint whatever he has, according to the Typikon indicated above concerning the Synaxis of the Forerunner here on page 227; however, for a Saint without Polyeleos today among us they take nothing. Our Menaion and the Moscow Typikon and another Manuscript which we possess take the Communion Hymn first of the Feast, then *Praise the Lord*; however if on the Sunday after the Exaltation they appoint first *Praise the Lord* then of the Feast, then here also it ought to be thus. Thus it is done also at the Apodosis of the Transfiguration and the Dormition.
+[^363]: The Moscow Typikon takes also the Prokeimenon of the Feast in the second place; however our Menaion omits it, because the Prokeimenon of the Sunday after Theophany takes the place of the Prokeimenon of the Feast. But the *Tserkovne Oko* takes the regular Apostle and Gospel under the chapter (*pod glavu*), understand if there is no omission. The Menaion takes also for the Saint whatever he has, according to the Typikon indicated above concerning the Synaxis of the Forerunner here on page 227; however, for a Saint without Polyeleos today among us they take nothing. Our Menaion and the Moscow Typikon and another Manuscript which we possess take the Communion Hymn first of the Feast, then *Praise the Lord*; however if on the Sunday after the Exaltation they appoint first *Praise the Lord* then of the Feast, then here also it ought to be thus. Thus it is done also at the Apodosis of the Transfiguration and the Dormition.
 [^364]: Our Sluzhebnik on the Sunday of the Publican and the Pharisee.
 [^365]: The Typikon of Constantinople joins the service of St. Theodosius with the service of the Sunday and the Feast; however, since in this case three Apostles and Gospels would collide, that is, of the Sunday after Theophany, of the Publican, and of the Saint, for this reason the Slavic Typika better transfer the service of Theodosius to another day. But the said Typikon of Constantinople takes at the Liturgy the Apostle only of the Sunday after Theophany, the Gospel only of the Triodion, while for the Saint it is completely omitted.
 [^366]: Similarly also on the Sunday of the Publican with the Apodosis of Theophany, after the Kontakion of the Feast, the Kontakion of the Triodion is taken with *Glory... Both now...*, here on page 229.
@@ -3370,12 +3370,12 @@ All according to the Typikon of the Deposition of the Robe, July 2, here on p. 3
 [^386]: Our general Typika and the Russian ones and the Typikon of the Lviv University Cathedral do not mention an Entrance; however, our manuscript Typikon mentions it, and if not even the days of the Forty Days exclude the Entrance of the Forerunner, how much less does Cheese-fare Week.
 [^387]: Concerning the removal of the Phelonion, the Typika say nothing; however, since from the end of the Readings this Vespers takes on the character of a daily service, on this account from then on it is to be celebrated in daily vestments. This also has place at Matins, which up to the end of the Praises is of greater solemnity, but from the Doxology is of lesser solemnity.
 [^388]: Our manuscript Typikon and another of the Lviv University Cathedral do not transfer the service of the Forerunner to another day, but sing it with the Triodion, just as on the fast days of the other weeks. Thus also the *Tserkovne Oko* for February 24; Mark's Chapter 61, however, transfers it to Cheese-fare Sunday only from Monday.
-[^389]: Our manuscript Typikon places the second Reading of the Triodion with its Prokimenon after the third Reading of the Forerunner.
+[^389]: Our manuscript Typikon places the second Reading of the Triodion with its Prokeimenon after the third Reading of the Forerunner.
 [^390]: Only here do our Typika and the Russian ones omit the Entrance, whereas on Cheese-fare Saturday they take it; concerning which discrepancy we spoke in Note 2 on page 259.
 [^391]: The Pochaiv and Russian Menaia.
 [^392]: Since the daily Gospel of this Saturday contains something concerning the Fast, on this account our Typika and the Russian ones take here the Apostle and Gospel of the day first, and of Theodore under one pericope, then of the Forerunner; whereas on Cheese-fare Saturday they take first of the Forerunner, then to the Fathers, and of the day under one pericope. Our manuscript Typikon takes only of the day and of the Forerunner; for in the Greek Typikon no more than two Apostles and Gospels are ever taken at the Divine Liturgy, nor is one read under the pericope of another.
 [^393]: The general Typika conclude the Troparia with the Sunday Theotokion; however, the *Tserkovne Oko* (in the 1st Sunday of the Fast) leaves it aside, and concludes with the Icon, because that is of the Lord.
-[^394]: According to the Typikon of the Menaion for February 24, when this Feast occurs on one of the fast days of the Forty Days, Vespers with the Presanctified ought to be celebrated both on the Eve of the Feast and on the day of the Feast itself; on the Eve with the Readings, and on the Feast itself with the Apostle and Gospel of the Forerunner. However, among us now the custom is maintained to celebrate the Service of the Presanctified only on Wednesdays and Fridays, and on the other three fast days the Liturgy of Chrysostom, after which in Cathedral Churches the three last Hours with the Typika are sung as well, and Vespers at the 11th hour. And where on Monday, Tuesday, and Thursday the Liturgy of Chrysostom is not used, nor is there a Liturgy of the Presanctified, then on the Eve of the Feast Vespers takes place according to the Typikon previously indicated; on the day of the Feast itself, according to the Direction of the *Tserkovne Oko* (in Mark's Chapter 62) and of the manuscript Typikon which we possess (February 24), there must be a Liturgy of the Presanctified, even if it is neither Wednesday nor Friday, and at it after *Let my prayer be set forth* the Prokimenon, Alleluia, and Apostle-Gospel of the Forerunner are to be taken, and the Communion Hymn *Taste and see* and of the Forerunner. If however out of necessity a Liturgy cannot be celebrated, then we deem that after the Readings of the Forerunner there ought to be the Prokimenon and Apostle-Gospel of the Forerunner, just as the Typikon has concerning the Annunciation.
+[^394]: According to the Typikon of the Menaion for February 24, when this Feast occurs on one of the fast days of the Forty Days, Vespers with the Presanctified ought to be celebrated both on the Eve of the Feast and on the day of the Feast itself; on the Eve with the Readings, and on the Feast itself with the Apostle and Gospel of the Forerunner. However, among us now the custom is maintained to celebrate the Service of the Presanctified only on Wednesdays and Fridays, and on the other three fast days the Liturgy of Chrysostom, after which in Cathedral Churches the three last Hours with the Typika are sung as well, and Vespers at the 11th hour. And where on Monday, Tuesday, and Thursday the Liturgy of Chrysostom is not used, nor is there a Liturgy of the Presanctified, then on the Eve of the Feast Vespers takes place according to the Typikon previously indicated; on the day of the Feast itself, according to the Direction of the *Tserkovne Oko* (in Mark's Chapter 62) and of the manuscript Typikon which we possess (February 24), there must be a Liturgy of the Presanctified, even if it is neither Wednesday nor Friday, and at it after *Let my prayer be set forth* the Prokeimenon, Alleluia, and Apostle-Gospel of the Forerunner are to be taken, and the Communion Hymn *Taste and see* and of the Forerunner. If however out of necessity a Liturgy cannot be celebrated, then we deem that after the Readings of the Forerunner there ought to be the Prokeimenon and Apostle-Gospel of the Forerunner, just as the Typikon has concerning the Annunciation.
 [^395]: Thus the Moscow Typikon; although according to the Slavic Typikon it takes the Temple as well.
 [^396]: The Pochaiv and Russian Menaia.
 [^397]: [In the original printed edition, this note is marked 2) in the apparatus while note 1) is placed above it; the texts are inverted by the typesetter.] The Manuscript Typikon and the *Tserkovne Oko* in Mark's Chapter 78 sing the service of the 40 Martyrs with the service of Akathist Saturday; likewise also the Typikon of Constantinople and the new Graeco-Venetian Menaion.
@@ -3389,7 +3389,7 @@ All according to the Typikon of the Deposition of the Robe, July 2, here on p. 3
 [^405]: The Typika mention the Troparia only at "God is the Lord"; we, however, in accordance with the Typikon at "God is the Lord," have appointed the Troparia and Kontakia throughout the entire Divine Service. The *Tserkovne Oko*, since it does not appoint the Troparion of the Forefeast at "God is the Lord," but only of the Akathist, therefore according to it elsewhere also only the Troparion of the Akathist would be taken.
 [^406]: The manuscript Typikon which we possess takes the second Reading of the Triodion after the completion of the Festal ones.
 [^407]: This Feast has five Readings, of which the two relating more closely to this Feast: "Moses entered" [Exodus 3:1–8] and "The Lord created Me" [Proverbs 8:22–30], are read at Vespers on the morrow with the complete Divine Liturgy; but all 5 are read together at Vespers when the morning day will be Saturday or Sunday, which do not have the Divine Liturgy with Vespers.
-[^408]: Our manuscript Typikon takes the second Reading of the Triodion with its Prokimenon after the completion of the Readings of the Feast.
+[^408]: Our manuscript Typikon takes the second Reading of the Triodion with its Prokeimenon after the completion of the Readings of the Feast.
 [^409]: According to the Typikon of our Menaion and the Russian ones.
 [^410]: Our manuscript Typikon adds also 3 prostrations at the final Trisagion; whereas the Typika of our Menaion and the Russian ones, and the *Tserkovne Oko*, appoint 3 prostrations also at "Glory to God in the highest," and after the Trisagion, and again after the final Trisagion.
 [^411]: Our manuscript Typikon takes the Resurrectional ones, as usual (Mark's Chapter 32).
@@ -3399,14 +3399,14 @@ All according to the Typikon of the Deposition of the Robe, July 2, here on p. 3
 [^415]: The Typikon is silent here concerning the Troparion and Kontakion; however, it is done thus in the case of Lazarus Saturday.
 [^416]: Since here there are 4 Kathismata, that is, 3 regular ones and the Polyeleos, it is asked which Ektenias ought to be said here; for the general Typikon has only that. Furthermore, since the Feast has three Sessional Hymns, but here only two are appointed, which two of the three are to be sung here? Concerning the Ektenias: since our Typikon and the Russian ones mention an Ektenia after the 3rd Kathisma, it follows thence that after the 1st and 2nd Kathismata there are no Ektenias, which the Pochaiv Triodion also excludes after the 1st Kathisma before the Sessional Hymn of the Triodion for March 25; and under such a supposition two Little Ektenias ought to be said: one before the Sessional Hymn after the Polyeleos, with the exclamation: "For Holy art Thou," and the other before the Sessional Hymn of the 3rd Kathisma, with the exclamation: "For Thou art good," or "For Thine is the dominion," according to preference. However, since not saying Little Ektenias at Matins on weekdays is found only in the Russian and Romanian Typika, but is not observed among us, on this account we deem that here only after the 1st Kathisma an Ektenia is not to be said, but after the 2nd it is to be said with the exclamation: "For Thine is the dominion," and after the 3rd with the exclamation: "For Thou art good." Of the two Sessional Hymns of the Feast, let the one after the Polyeleos be taken, and another from the first two, according to preference.
 [^417]: The Pochaiv and Russian Typika appoint here a Dismissal, but the others by no means.
-[^418]: The Pochaiv Typikon of 1780 adds: In the Temple of the Annunciation, the Refrain and Heirmos of the Feast.
+[^418]: The Pochaiv Typikon of 1780 adds: In the Temple of the Annunciation, the Refrain and Irmos of the Feast.
 [^419]: The *Tserkovne Oko*, Chapter 96, and the manuscript [Typikon], Mark's Chapter 44.
 [^420]: Even though the Typikon is silent concerning this. For the rest, according to the Greek Triodion and others, except the Pochaiv one (which says concerning Compline: "if it takes place"), there is to be no Compline.
 [^421]: Even though the Typikon is silent concerning this.
 [^422]: The Typikon has also 3 prostrations at "Glory to God in the highest," and after the Trisagion, and at the final Trisagion; however, small ones [bows].
 [^423]: Even though the Menaion is silent here, nevertheless it has it thus on Friday of the 3rd Week of the Fast.
 [^424]: We deem [it is said] on Friday, and not on Thursday as the *Tserkovne Oko* has at the end of Mark's Chapter 74, because on Thursday there is Great Compline with an All-Night Vigil, without a Canon. It will be better in this case to omit the Tetraode altogether, as this rule is a superfluous invention of the Slavs.
-[^425]: Concerning the Katavasia in the Odes where the Triode does not enter, the Typika are silent. Even if according to the general rule of the Apodosis of Feasts the Katavasia ought to be of the Feast, and that after every Ode, nevertheless we deem that the Katavasia of the Feast in this case has no greater force than during the Afterfeast, because the Festal Service in this Apodosis has little. We deem therefore that the Katavasia in this case is to be only after the 3rd, 6th, 8th, and 9th Odes, and that is the Heirmos of the last Canon, that is, after the 3rd, 8th, and 9th the Heirmos of the Triode, and after the 6th of the Cross.
+[^425]: Concerning the Katavasia in the Odes where the Triode does not enter, the Typika are silent. Even if according to the general rule of the Apodosis of Feasts the Katavasia ought to be of the Feast, and that after every Ode, nevertheless we deem that the Katavasia of the Feast in this case has no greater force than during the Afterfeast, because the Festal Service in this Apodosis has little. We deem therefore that the Katavasia in this case is to be only after the 3rd, 6th, 8th, and 9th Odes, and that is the Irmos of the last Canon, that is, after the 3rd, 8th, and 9th the Irmos of the Triode, and after the 6th of the Cross.
 [^426]: According to our Typika and the Russian ones, the morning Tetraode is sung here.
 [^427]: Concerning the Troparia here at Compline, and afterwards at the Divine Liturgy, the Typika say nothing; nevertheless, since at the Hours they appoint only those of the Feast of the Annunciation, so also here it will suffice to take only those of the Feast, for both the Akathist Service and that of the Feast are concerning the Annunciation.
 [^428]: We have extracted the Typikon from Chapter 74, Mark's Chapter of the *Tserkovne Oko*, because our Menaion and the Russian ones do not appoint in this case a Typikon with an All-Night Vigil.

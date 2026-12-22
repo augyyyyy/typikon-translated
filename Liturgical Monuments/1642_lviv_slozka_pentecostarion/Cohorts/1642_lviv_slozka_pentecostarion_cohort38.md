@@ -5,7 +5,7 @@
 
 *Katavasia: Him who was begotten of the Father before the ages, the Son and God, and in these latter times became incarnate of the Virgin Mother: ye priests praise, ye people exalt Him supremely unto the ages! Or: "He that burst forth from the womb..."*[^836]
 
-*Ode 9. Canon of the Resurrection, Tone 6. Heirmos:*
+*Ode 9. Canon of the Resurrection, Tone 6. Irmos:*
 *It is not possible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O most pure one, the incarnate Word was seen by us: Whom magnifying, with the heavenly hosts we call thee blessed.*[^837]
 
 *Troparia:*
@@ -16,7 +16,7 @@ Having received the corruption of death, Thou didst preserve Thy body untouched 
 *Triadicon:*
 God the Father, and the co-unoriginate Son, let all us earthly ones glorify with honorable lips; and the ineffable and most glorious power of the All-Holy Spirit let us revere: for there is one almighty, undivided Trinity!
 
-*Canon of the Ascension, Tone 5, Ode 9. Heirmos: Thee who art beyond mind and word...*[^838]
+*Canon of the Ascension, Tone 5, Ode 9. Irmos: Thee who art beyond mind and word...*[^838]
 
 *Troparia:*
 Beholding Thee, the Redeemer of the world, Christ God, divinely taken up on high, the apostles magnified Thee, leaping with fear!
@@ -30,7 +30,7 @@ Thee who didst descend even unto the lowest parts of the earth, and didst save m
 *Theotokion:*
 Rejoice, O Mother of God, Mother of Christ God! For beholding Him whom thou didst bear being taken up today from earth with the apostles, thou didst magnify Him!
 
-*Canon of the Holy Fathers, Tone 6, Ode 9. Heirmos: It is not possible for men to see God...*
+*Canon of the Holy Fathers, Tone 6, Ode 9. Irmos: It is not possible for men to see God...*
 
 *Troparia:*
 The assembly of champions was found gathered by mighty power, the shepherds of the Spirit, theologizing the Word pre-eternal, co-unoriginate and co-enthroned with the Father: Whom now, O sacred ones, with the heavenly hosts, praise ye evermore! *(Twice)*
@@ -147,7 +147,7 @@ From on high unto earth didst Thou descend, O my Christ, and immediately from ea
 *After the Second Kathisma, Sessional Hymn, Tone 8, Podoben: "Of wisdom" (Премꙋ́дрости):*[^860]
 Seated upon the heavenly clouds, having left peace unto those on earth, Thou didst ascend and sit at the right hand of the Father, as being consubstantial with Him and the Spirit; for even though Thou didst appear in the flesh, yet Thou didst remain unchangeable: therefore Thou awaitest the end of the dispensation, when Thou shalt come to judge all things! O righteous Lord, spare our souls, granting remission of transgressions, as a merciful God, unto Thy servants! *Glory... Both now... the same.*
 
-*Canon of the Feast, with Heirmos, on 8; and in the Menaion, on 4. Exapostilarion of the Feast.*
+*Canon of the Feast, with Irmos, on 8; and in the Menaion, on 4. Exapostilarion of the Feast.*
 
 *At the Aposticha: Stichera, Tone 6, Podoben: "The Angelic Powers" (А҆́гг҃льскїя си́лы):*[^861]
 Having assumed me entirely, O Christ, ineffably whole, apart from sin, Thou didst unite me unto the divine nature, suffering neither confusion, nor alteration, nor division: glory to Thy fearful descent, and to Thy sufferings, and Resurrection, and Ascension, whereby our nature that had fallen of old hath been renewed!
@@ -160,7 +160,7 @@ With lamentation and joy, the company of Thy disciples, standing together on the
 Thou didst come unto the Mount of Olives, O Thou who hast mercy on the human race, and a cloud received Thee from the eyes of Thy disciples, who trembled indeed at the sight, but rejoiced at the expectation of the Holy Spirit: confirming them wherewith, O Savior, have mercy on us!
 
 *At the Beatitudes, the Triodion, Tone 1.*
-*Ode 1. Heirmos: Thy victorious right hand...*[^862]
+*Ode 1. Irmos: Thy victorious right hand...*[^862]
 *Troparia:*
 Thine all-glorious descent upon earth, which the angels understood not then, they now recognize as Thou ascendest into the heavens, saying: Who is this King of glory?
 
@@ -171,7 +171,7 @@ Placing Thine ascension upon clouds, by Thy sovereign will incomprehensibly, fro
 *Theotokion:*
 Truly hast thou surpassed the ranks of heavenly angels, O pure one, having in the flesh given birth unto the Word of the Father: Whom now pray thou earnestly, O all-immaculate one, that we be delivered from irrational deeds!
 
-*Ode 8. Heirmos: Him who in the unoriginate light of the Father...*[^863]
+*Ode 8. Irmos: Him who in the unoriginate light of the Father...*[^863]
 *Troparia:*
 Unto Him who ascended in glory unto the unoriginate radiant Father, and sent down the Holy Spirit unto the apostles: praise, bless, and exalt Him supremely unto the ages!
 
@@ -183,7 +183,7 @@ Sing and make melody unto the Lord, shout with fear, ye earthly creatures; for H
 Having without tillage brought forth the heavenly Ear of grain that nourishes the ends of the earth by divine power, fill my earthen soul that hungers for Him!
 
 === LEAF p375 ===
-*Ode 9. Heirmos: The image of thy pure childbearing...*[^864]
+*Ode 9. Irmos: The image of thy pure childbearing...*[^864]
 
 *Troparia:*
 Passion, and Crucifixion, and death didst Thou endure for us, O sinless One, and having risen in God-befitting manner, Thou didst ascend unto Thine unoriginate Father and Word: therefore we worship Thee, incomprehensible Godhead!
@@ -247,7 +247,7 @@ Blessed are they who have tuned themselves with the lute of virtue; for by deeds
 Today in the heavens the high powers, beholding our nature, marveled at the strange manner of the ascent: they were perplexed, saying one to another: "Who is this that is come?" Beholding their Master, they commanded the gates to be lifted up for Him: with them also let us unceasingly praise Him who with the flesh comes again thence, as God to judge all and the whole world! *Glory... Both now... Tone 5:*
 
 *At the Beatitudes, the Triodion, Tone 2.*
-*Ode 2. Heirmos: See, see that I am God...*[^875]
+*Ode 2. Irmos: See, see that I am God...*[^875]
 *Troparia:*
 Abiding with the disciples during forty days after the divine rising from the tomb, O Savior, promising to send them the divine Spirit, in such manner Thou didst ascend in glory, carried strangely upon the shoulders of the Cherubim!
 
@@ -258,7 +258,7 @@ Thou who makest darkness Thy hiding-place, for the bodiless nature, God who walk
 *Theotokion:*
 Untilled earth, who didst sprout the Nourisher of all, who opens His hand and by divine strength fills every living creature with favor: strengthen with the Bread of life hearts enfeebled by the surfeit of our evil transgressions!
 
-*Ode 8. Heirmos: Refusing to worship the golden image...*[^876]
+*Ode 8. Irmos: Refusing to worship the golden image...*[^876]
 *Troparia:*
 Having assumed Adam's nature and deified it, the Word ascended unto His Father, the Primal Origin of light, while all the bodiless ranks marveled and cried aloud: Praise the Lord, and exalt Him supremely unto the ages!
 
@@ -270,7 +270,7 @@ Praise God, shout, ye nations, and clap your hands, sing in unison: with glory C
 *Triadicon:*
 Glorify all the Father, and the co-unoriginate Son, and the Spirit, the uncreated Trinity: united in nature, yet singing Them divided in Persons, let all common creation praise the Lord, and exalt Him supremely unto the ages!
 
-*Ode 9. Heirmos: Every tongue is at a loss to praise thee as is meet...*[^877]
+*Ode 9. Irmos: Every tongue is at a loss to praise thee as is meet...*[^877]
 
 *Troparia:*
 "Who is this that now ascends with glory upon the clouds?" the highest ranks said, crying aloud unto them: "Lift up the noetic gates! He is the only God who hath united earthly things with heaven; unto Him let us bring majesty and glory with fear!"
@@ -335,7 +335,7 @@ Even as Thou didst send Thy Comforter Spirit from on high unto the disciples, so
 "Come, ye faithful, let us praise the Ascension..." (see fol. 344)[^889].
 
 *At the Beatitudes, the Triodion, Tone 3.*
-*Ode 3. Heirmos: Thou art the confirmation of those who flee unto Thee, O Lord...*[^890]
+*Ode 3. Irmos: Thou art the confirmation of those who flee unto Thee, O Lord...*[^890]
 *Troparia:*
 Human nature, condemned and corrupted by transgression, Thou hast raised up, O Master, higher than the angels, as Thou art compassionate!
 
@@ -346,7 +346,7 @@ Having ascended into the heavens, O all-good Master, Thou didst send the true Co
 *Theotokion:*
 Incarnate from thee, O pure one, came forth the Word, righting the fall of the first-fashioned through the compassion of His mercies!
 
-*Ode 8. Heirmos: In the unquenchable fire...*[^891]
+*Ode 8. Irmos: In the unquenchable fire...*[^891]
 
 === LEAF p379 ===
 Having accomplished by almighty power the dispensation for us, O God, Thou didst ascend while Thy disciples gazed, and cried unto Thee with fear: Bless the Lord, all ye works of the Lord![^892]
@@ -358,7 +358,7 @@ Having accomplished by almighty power the dispensation for us, O God, Thou didst
 *Theotokion:*
 From thee the Wisdom of God built for Himself a temple, and became incarnate by ineffable descent, O Maiden who knewest not wedlock; for thou alone among all generations wast chosen to be the dwelling-place of Christ God!
 
-*Ode 9. Heirmos: A new and divine marvel...*[^893]
+*Ode 9. Irmos: A new and divine marvel...*[^893]
 
 *Troparia:*
 Ascending with glory amid shouting, as the prophet spoke of old: "The Lord and God hath gone up! Sing unto Him, ye nations, sing with faith, and praise Him with trembling, for He hath wrought unsearchable and ineffable things!"
@@ -423,7 +423,7 @@ Beholding Thee carried upon a cloud, with the apostles the Mother of God sings G
 "Thou didst come unto the Mount of Olives..." (see today)[^904]. *Then: "It is good to give thanks unto the Lord..." The First Hour, and the Dismissal.*
 
 *At the Beatitudes, the Triodion, Tone 4.*
-*Ode 4. Heirmos: He that sits in glory upon the throne...*[^905]
+*Ode 4. Irmos: He that sits in glory upon the throne...*[^905]
 *Troparia:*
 Inaccessible by nature, becoming accessible unto me, clothed with my nature, Thou didst enlighten all my being, and by Thine Ascension didst lead it up, far above every principality and power!
 
@@ -432,4 +432,4 @@ Elijah the charioteer passed into hearing, prefiguring of old Thy divine Ascensi
 While the disciples were terrified at the fearful taking up and marveled, the divine angels proclaimed: "Ye men of Galilee, as ye see, so again shall Jesus come to judge all!"
 
 *Theotokion:*
-Having renewed crushed human nature, O most pure one, which had bowed down to corruption, having incarnated God and given birth beyond nature, O unwedded Maiden, unto Him we cry: Glory to Thy power, O Lord! *Ode 8. Heirmos: The children walking...*
+Having renewed crushed human nature, O most pure one, which had bowed down to corruption, having incarnated God and given birth beyond nature, O unwedded Maiden, unto Him we cry: Glory to Thy power, O Lord! *Ode 8. Irmos: The children walking...*

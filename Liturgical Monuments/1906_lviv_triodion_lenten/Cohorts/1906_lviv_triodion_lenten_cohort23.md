@@ -1,5 +1,5 @@
 === LEAF p221 ===
-*Tone 8. Ode 8. Another canon [by Lord Theodore]. Heirmos: "Who coverest with waters" (Покрыва́ѧй вода́ми):*[^565]  
+*Tone 8. Ode 8. Another canon [by Lord Theodore]. Irmos: "Who coverest with waters" (Покрыва́ѧй вода́ми):*[^565]  
 **"Who coverest with waters..."**
 
 *Troparia:*  
@@ -18,10 +18,10 @@ She who gave Thee birth, having supernaturally escaped pangs at Thy Nativity, ca
 When Thou shalt come in Thy glory to judge all the earth, with thousands and myriads of Thy hosts: then spare me, O Lord, remit and deliver me from condemnation; put me not to shame, nor condemn me to eternal fire.
 
 *We praise, we bless, we worship the Lord, singing and exalting Him unto all ages.*  
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 Who coverest Thine upper chambers with waters, Who settest the sand as a bound for the sea, and Who upholdest all things: Thee the sun hymns, Thee the moon glorifies, unto Thee all creation brings a hymn, as the Creator of all unto the ages.
 
-*Ode 9. Heirmos: "That which was prefigured" (Проꙗвле́нное):*[^566]  
+*Ode 9. Irmos: "That which was prefigured" (Проꙗвле́нное):*[^566]  
 **"That which was prefigured..."**
 
 *Troparia:*  
@@ -34,7 +34,7 @@ Fast, O my soul, from wickedness and deceit; refrain from wrath, anger, and ever
 *Theotokion:*  
 Thou art our weapon and wall, O Theotokos; thou art the protection of those who flee unto thee; thee do we now move to prayer, that we may be delivered from our enemies.
 
-*Another canon [by Lord Theodore], the same Tone. Ode 9. Heirmos: "We magnify thee" (Велича́емъ тѧ̀):*[^567]  
+*Another canon [by Lord Theodore], the same Tone. Ode 9. Irmos: "We magnify thee" (Велича́емъ тѧ̀):*[^567]  
 *Troparion:*  
 Let us offer pure fasting and the putting away of evils, as acceptable gifts unto Christ our God.
 
@@ -51,7 +51,7 @@ O Virgin Mother of God, bridal chamber of the heavenly King Christ: save by thy 
 *Troparion:*  
 Daniel tamed the wild beasts in the den with the bridle of abstinence; let us also by fasting afflict the passions.
 
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 We magnify thee, the all-immaculate Mother of Christ our God, whom the Holy Spirit overshadowed.
 
 *Exapostilarion of the Tone:*  
@@ -145,7 +145,7 @@ Rejoicing in fasting, glad in hymns, and renewing through prayers our mastery ov
 O divinely blessed unwedded Mother, heal my ailing soul, for I am grievously held fast by transgressions, O Theotokos; therefore I cry unto thee with sighing of my heart: receive me, O all-immaculate one, who have sinned much, that with boldness I may cry unto thee: Rejoice, O dwelling-place of God!
 
 *Canon from the Menaion, and the present triodion by Lord Joseph. And the biblical ode is chanted.*  
-*Ode 2, Tone 1. Heirmos: "See, see, that I am God" (Ви́дите ви́дите, ꙗ҆́кѡ Бг҃ъ а҆́зъ є҆́смь):*[^580]  
+*Ode 2, Tone 1. Irmos: "See, see, that I am God" (Ви́дите ви́дите, ꙗ҆́кѡ Бг҃ъ а҆́зъ є҆́смь):*[^580]  
 See, see, that I am God, Who commanded Moses to lead the enslaved people of Israel in the wilderness, and saved them as mighty by My power!
 
 *Troparia:*  
@@ -158,7 +158,7 @@ Having stripped off the defiled garment of incontinence, let us clothe ourselves
 *Theotokion:*  
 Save me, save me, O thou who gavest birth to the Savior! Behold my affliction, O pure one, which the multitude of my measureless evils causes all the days to my wretched soul from despair.
 
-*Another canon by Lord Theodore, Tone 3. Ode 2. Heirmos: "See, see, that I am He" (Ви́дите ви́дите, ꙗ҆́кѡ а҆́зъ є҆́смь):*[^581]  
+*Another canon by Lord Theodore, Tone 3. Ode 2. Irmos: "See, see, that I am He" (Ви́дите ви́дите, ꙗ҆́кѡ а҆́зъ є҆́смь):*[^581]  
 *Troparia:*  
 See, see, that I am He, Who gushed forth salvation for you as God: which, through abstinence, all ye earthly draw forth!
 
@@ -174,10 +174,10 @@ Entreat the Savior unceasingly, O all-immaculate one, that those who confess the
 *Troparion:*  
 Great art Thou, O Lord, and marvelous are Thy works, for in the den Thou didst of old show forth Daniel uneaten by the lions, protected by fasting!
 
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 See, see, that I am the Savior of the world, the true Light, the Fountain of life, the Son of God!
 
-*Ode 8. Heirmos: "Him before Whom tremble" (Е҆гѡ́же ᲂу҆жаса́ютсѧ):*[^582]  
+*Ode 8. Irmos: "Him before Whom tremble" (Е҆гѡ́же ᲂу҆жаса́ютсѧ):*[^582]  
 **"Him before Whom tremble..."**
 
 *Troparia:*  
@@ -191,7 +191,7 @@ Let us love the fast, the mother of virtues; let us hate food, the parent of pas
 *Theotokion:*  
 Entreat the Judge Whom thou didst bear, O Virgin Mary, to have compassion upon me in the hour of judgment, O pure one, and to save me who am condemned, O sole protectress of the human race.
 
-*Another canon [by Lord Theodore]. Tone 3. Ode 8. Heirmos: "Into the flame unto the youths" (Въ пла́мень ко ѻ҆трокѡ́мъ):*[^583]  
+*Another canon [by Lord Theodore]. Tone 3. Ode 8. Irmos: "Into the flame unto the youths" (Въ пла́мень ко ѻ҆трокѡ́мъ):*[^583]  
 *Troparia:*  
 Having received the all-radiant grace of the fasts, let us shine forth with virtues, showing gentle countenances and gentle habits of soul's disposition.
 
@@ -209,10 +209,10 @@ Thou bearest a child while remaining a virgin, O only one full of divine joy; a 
 Let none of us be encompassed with despondency and sluggishness, O brethren! It is the time of labor, the hour of triumph: who is wise then to gain all ages in a single day?
 
 *We praise, we bless, we worship the Lord:*  
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 Who descended into the flame unto the Hebrew youths by divine power, and appeared as Lord: bless Him, ye works of creation, and exalt Him unto all ages!
 
-*Ode 9. Heirmos: "The light-bearing cloud" (Свѣтоно́сный ѻ҆́блакъ):*[^584]  
+*Ode 9. Irmos: "The light-bearing cloud" (Свѣтоно́сный ѻ҆́блакъ):*[^584]  
 **"The light-bearing cloud..."**
 
 *Troparia:*  
@@ -226,7 +226,7 @@ Like the publican I groan, like the harlot I shed tears, like the thief I cry al
 *Theotokion:*  
 The uncut mountain, the impassable door, higher than the heavens and all creation, the beauty of Jacob, the all-golden jar, the bridge, and the Mother of the Creator: the Virgin let us bless, ye faithful!
 
-*Another canon [by Lord Theodore], Tone 3. Ode 9. Heirmos: "On Mount Sinai" (На Сїна́йстѣй горѣ̀):*[^585]  
+*Another canon [by Lord Theodore], Tone 3. Ode 9. Irmos: "On Mount Sinai" (На Сїна́йстѣй горѣ̀):*[^585]  
 *Troparia:*  
 Having understood the present days, sacred above all others, let us send up prayers unto God with a pure conscience, frequently bowing our knees and saying: O Lord, receive the supplications and prayers of Thy servants unceasingly!
 
@@ -242,7 +242,7 @@ Who hath heard of a virgin mother, and a mother without a husband? Mary, thou wo
 *Troparion:*  
 Since Thy wrath is unbearable against sinners, who henceforth shall endure, O Lord, this threatening? Having measureless mercy, save me by Thy loving-kindness, not according to my many and cruel deeds!
 
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 On Mount Sinai Moses saw thee in the bush, having conceived in thy womb without burning the Fire of the Godhead; and Daniel saw thee as the uncut mountain; a rod that budded, Isaiah cried aloud, from the root of David.
 
 *Exapostilarion of the Tone.*  

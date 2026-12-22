@@ -254,7 +254,7 @@ O pre-eternal and unoriginate God, having assumed human nature, Thou didst come 
 
 *Sticheron after the Gospel, Tone 6:* Today the Angels are astonished, beholding Thee, the Incarnate God, hidden in the Mysteries, and worshiped with fear by man, and giving Thyself for food: with them also we who are on earth hymn Thee as the Lover of mankind, saying: Vouchsafe us to partake of Thine all-pure Flesh and Blood, O merciful Lord.
 
-*Canon, Tone 4. Ode 1. Heirmos:* Come, ye people, let us sing a song unto Christ God:[^17]
+*Canon, Tone 4. Ode 1. Irmos:* Come, ye people, let us sing a song unto Christ God:[^17]
 
 *Refrain: Glory to Thy Flesh and Blood, O Christ!*
 
@@ -268,13 +268,13 @@ Vouchsafe me, O Master, to receive and drink with longing and faith Thine all-pu
 
 *Katavasia: I shall open my mouth:*
 
-*Ode 3. Heirmos:* On the rock...
+*Ode 3. Irmos:* On the rock...
 
 === LEAF p6 ===
 
 **[Left Page — Fol. 3v]**
 
-*Heirmos:* Establish me upon the rock of faith:
+*Irmos:* Establish me upon the rock of faith:
 
 Grant me drops of tears, O Christ, purifying the defilement of my heart; that cleansed with a good conscience, in faith and fear I may approach, O Master, unto the communion of Thy divine Gifts.
 
@@ -292,7 +292,7 @@ O Lord and Master, instead of the lamb according to the commandment of Moses, Th
 
 *Glory... Now and ever... Theotokion:* O Mother and Virgin, Birthgiver of God, entreat the Lamb and Shepherd, the Son Whom thou didst bear, that He may save and enlighten our souls.
 
-*Ode 4. Heirmos:* Thou didst come forth from the Virgin, neither an envoy:
+*Ode 4. Irmos:* Thou didst come forth from the Virgin, neither an envoy:
 
 Being incarnate, O most merciful One, Thou didst desire for our sake to be slain as a sheep for the sins of men: therefore I pray Thee, purify my transgressions also.
 
@@ -304,7 +304,7 @@ Heal the wounds of my soul, O Lord, and sanctify all of me; and vouchsafe me, wr
 
 *Katavasia: He Who sits in glory:*
 
-*Ode 5. Heirmos:* O light of those who lie in darkness:
+*Ode 5. Irmos:* O light of those who lie in darkness:
 
 As Thou didst foretell, O Christ, so may it be unto Thy base servant: abide in me, as Thou hast promised; for behold, I eat Thy divine Body, and drink Thy Blood.
 
@@ -316,7 +316,7 @@ O Word of God and God, may Thy divine Body be a coal unto me for the illuminatio
 
 *Katavasia: All creation was astonished:*
 
-*Ode 6. Heirmos:* Held fast in the abyss of sins:
+*Ode 6. Irmos:* Held fast in the abyss of sins:
 
 **[Right Page — Fol. 4r]**
 
@@ -334,7 +334,7 @@ May I be estranged from passions, and vouchsafed to possess an increase of grace
 
 *Ikos:* Approaching the mystical Table with fear, all of us, let us receive with pure souls the divine Bread, the cup of salvation; let us bow down low in our consciences, that we may enjoy eternal life, by the prayers of the Mother of God.
 
-*Ode 7. Heirmos:* The youth of old in Babylon:
+*Ode 7. Irmos:* The youth of old in Babylon:
 
 May the communion of Thine immortal Mysteries now, O Christ, I pray, be unto me a fountain of good things, light, life, and dispassion, serving as an advocate for advancement and increase of the most divine virtue, O only good One, that I may glorify Thee.
 
@@ -346,7 +346,7 @@ That I may be delivered from passions, enemies, necessities, and every tribulati
 
 *Katavasia: The godly-minded worshiped not creation:*
 
-*Ode 8. Heirmos:* Scorning the golden idol:
+*Ode 8. Irmos:* Scorning the golden idol:
 
 Vouchsafe me, O God my Savior, now to become a partaker of Thy heavenly, awesome, and holy Mysteries, and of Thy divine and mystical Supper.
 
@@ -365,11 +365,11 @@ Having fled unto Thy compassion, O good One, with fear I cry unto Thee: Abide in
 
 *Katavasia: The godly youth in the furnace:*
 
-*Ode 9. Before the Heirmos we sing the Refrain:*
+*Ode 9. Before the Irmos we sing the Refrain:*
 
 *Magnify, O my soul, the Lord, Who mystically gave His Flesh for food. Another Refrain: Magnify, O my soul, Christ God, Who gave His Flesh unto men for salvation.*
 
-*Heirmos: Thou art all desire:*
+*Irmos: Thou art all desire:*
 
 Christ is present: see and perceive that He Who of old was the Lord, for our sake and following us, offered Himself once as a sacrifice unto His Father; and is now ever slain for those who receive communion.
 
@@ -459,7 +459,7 @@ of old, with trumpet sounds in the thick cloud, wrote the tablets of the Law: Wh
 
 *Gospel from John, pericope 23 [John 6:35–39].[^24]*
 
-*In place of "It is truly meet", we sing with the Refrain the Heirmos: "Thou art all desire".*
+*In place of "It is truly meet", we sing with the Refrain the Irmos: "Thou art all desire".*
 
 *Communion Verse: He that eats My Flesh and drinks My Blood abides in Me and I in him [John 6:56].[^25] Dismissal as at yesterday's Vespers.*
 

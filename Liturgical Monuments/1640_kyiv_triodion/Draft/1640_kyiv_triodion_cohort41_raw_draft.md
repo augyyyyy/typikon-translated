@@ -48,7 +48,7 @@ My son, drink waters out of thine own vessels, and out of thine own wells of a s
 
 *Triodion [Canon of Three Odes], of Kyr Joseph, Tone 3. Ode 4:*[^1169]
 
-*Ode 4, Tone 3. Heirmos: In the years Thou art known:*
+*Ode 4, Tone 3. Irmos: In the years Thou art known:*
 
 *Troparion:* Having quenched the drunkenness of soul-corrupting pleasures with the water of contrition, let us enrich ourselves through fasting!
 
@@ -61,7 +61,7 @@ My son, drink waters out of thine own vessels, and out of thine own wells of a s
 
 *Another Triodion [Canon of Three Odes], of Kyr Theodore, Tone 6. Ode 4:*[^1170]
 
-*Ode 4, Tone 6. Heirmos: Having heard, the Prophet:*
+*Ode 4, Tone 6. Irmos: Having heard, the Prophet:*
 
 *Troparion:* O twelveness of the Apostles: Peter, Paul, James, and John, Andrew, Bartholomew, Philip, Thomas, and Matthew, and James with Simon, and Jude: offer prayers unto Christ, that we may be saved!
 
@@ -73,10 +73,10 @@ My son, drink waters out of thine own vessels, and out of thine own wells of a s
 
 *Troparion:* Ye are the light of the world, even as Christ said unto you, by the shining of the Word; but pray, O Apostles, that we may magnanimously pass through the stadium of abstinence, and worship His Resurrection! (Matt. 5:14).
 
-*Heirmos:* The Prophet heard of Thy coming, O Lord, and was afraid: that Thou wast to be born of a Virgin and appear unto men, and he said: I heard the report of Thee and was afraid: glory to Thy power! (Hab. 3:2).
+*Irmos:* The Prophet heard of Thy coming, O Lord, and was afraid: that Thou wast to be born of a Virgin and appear unto men, and he said: I heard the report of Thee and was afraid: glory to Thy power! (Hab. 3:2).
 
 === LEAF p406 ===
-*Ode 8, Tone 3. Heirmos: Unto the children in the flame:*[^1171]
+*Ode 8, Tone 3. Irmos: Unto the children in the flame:*[^1171]
 
 *Troparion:* Having been slain by many sins, I bring a dead soul into life; therefore have compassion upon me by your life-bearing prayers, O God-beholders, disciples of the Savior!
 
@@ -86,7 +86,7 @@ My son, drink waters out of thine own vessels, and out of thine own wells of a s
 
 *Theotokion:* Moses foresaw thee as the bush burning with fire, O Virgin Mother of God; therefore quench the furnace of my passions, and snatch me from the fire of Gehenna, and save me!
 
-*Another Heirmos, Tone 6: "Him Whom the hosts..." (Е҆́гоже во́инства):*[^1172]
+*Another Irmos, Tone 6: "Him Whom the hosts..." (Е҆́гоже во́инства):*[^1172]
 
 *Troparion:* As a twelve-tribed offspring from Jacob, another twelveness of Apostles from Thee appeared in the world, O Christ, through whom every faithful one was begotten in the word, hymning Thee unto the ages!
 
@@ -101,9 +101,9 @@ My son, drink waters out of thine own vessels, and out of thine own wells of a s
 
 *We praise, bless, and worship the Lord.*
 
-*Heirmos:* Him Whom the heavenly hosts glorify, and before Whom Cherubim and Seraphim tremble: let every breath and creation hymn, bless, and supreme-exalt unto all ages!
+*Irmos:* Him Whom the heavenly hosts glorify, and before Whom Cherubim and Seraphim tremble: let every breath and creation hymn, bless, and supreme-exalt unto all ages!
 
-*Ode 9, Tone 3. Heirmos: On Mount Sinai:*[^1173]
+*Ode 9, Tone 3. Irmos: On Mount Sinai:*[^1173]
 
 *Troparion:* Having become rivers of the spiritual fountain, and piously gushing forth living water unto pure hearts, dry up the streams of my sin by your prayers, O Apostles, and guide me unto the path of salvation!
 
@@ -113,7 +113,7 @@ My son, drink waters out of thine own vessels, and out of thine own wells of a s
 
 *Theotokion:* Virginity and childbearing met together beyond nature in thee, O ark of honorable sanctification, pure Virgin Mother; therefore with faith I cry unto thee: Wholly sanctify me, wholly deliver me from every working of the passions that afflict me!
 
-*Another Heirmos, Tone 6: "The seedless conception..." (Безсѣ́мена зача́тїѧ):*[^1174]
+*Another Irmos, Tone 6: "The seedless conception..." (Безсѣ́мена зача́тїѧ):*[^1174]
 
 *Troparion:* In the world as bodiless, and in the flesh as Angels, bearing the one consubstantial Word, ye drew the nations unto the one faith of Christ, having by understanding refuted the wise and rhetors as foolish, O all-blessed Apostles!
 
@@ -128,7 +128,7 @@ My son, drink waters out of thine own vessels, and out of thine own wells of a s
 
 *Troparion:* By the power of the Spirit having gone unto kings and princes, ye in no wise feared fire, nor sword; ye conquered every deceit, and save men, being soldiers of the Lord, O all-blessed Apostles!
 
-*Heirmos:* A seedless conception, an ineffable childbearing: of an unwedded Mother, an incorrupt offspring! The birth of God makes nature anew: therefore all generations orthodoxly magnify thee as Mother and Bride of God!
+*Irmos:* A seedless conception, an ineffable childbearing: of an unwedded Mother, an incorrupt offspring! The birth of God makes nature anew: therefore all generations orthodoxly magnify thee as Mother and Bride of God!
 
 *And "It is truly meet...". Exapostilarion, Tone...*[^1175]
 

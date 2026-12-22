@@ -13,7 +13,7 @@ The Master, heeding thy patience, O father, holily adorned thee with greater won
 *Theotokion:*
 In a manner befitting a mother, thou hast given birth unto the Creator of all, and hast borne in thy hands, as a cherubic throne, Him Who upholds all things, O unwedded Maiden.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Whom the Angels and the hosts of God dread as Creator and Lord, hymn, O priests; glorify, O youths; bless, O peoples, and supremely exalt unto all ages.
 
 *Troparion:*
@@ -28,7 +28,7 @@ Mary, the all-pure and animate tabernacle, is brought today into the house of Go
 *Troparion:*
 As the saving gate, and the spiritual mountain, as the animate ladder, let us the faithful truly honor the Virgin and Mother of God, who is blessed by the hands of priests.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Daniel, having stretched forth his hands, stopped the gaping mouths of the lions in the pit; and the youths, lovers of piety, girded with virtue, quenched the power of fire, crying aloud: Bless the Lord, all ye works of the Lord.
 
 *Troparion:*
@@ -46,7 +46,7 @@ He Who grants life unto all, as a faithful and divinely speaking hierarch...
 *Theotokion:*
 The Son is now manifestly revealed from the tribe of Judah as Ruler and Leader; for thou, O all-immaculate one, hast given birth unto Him, the very Expectation of the nations, Christ, unto Whom we sing: Bless the Lord, all ye works of the Lord.[^1033]
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Thou Who coverest Thy high chambers with waters, Who settest the sand as a bound for the sea, and Who upholdest all things: the sun sings of Thee, the moon glorifies Thee, all creation brings a hymn unto Thee, as the Creator of all unto the ages.
 
 *Troparion:*
@@ -61,7 +61,7 @@ As a most bright star hast thou truly appeared upon the height of the Church, O 
 *Theotokion:*
 Thy most glorious childbearing astonishes our minds, O only blessed one; for God received flesh from thee, remaining what He was, O Theotokos, unchangeable in essence, Whom we supremely exalt unto the ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The light-bearing cloud, upon which the Master of all descended as rain from heaven upon the fleece, and was incarnate for our sake, becoming man, the Unoriginate: all of us magnify as the pure Mother of our God.
 
 *Troparion:*
@@ -76,7 +76,7 @@ With the Angel, let us the faithful fittingly cry aloud the "Rejoice!" unto the 
 *Troparion:*
 O Holy of holies and Mother of God Mary, by thy prayers, O pure one, deliver from the snares of the enemy, and from every heresy and affliction, us who faithfully venerate the icon of thy holy countenance.[^1035]
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 A cornerstone was cut out from thee, the unquarried mountain, O Virgin, without hands: Christ, Who joined together the separated natures. Rejoicing therefore, we magnify thee, O Theotokos.
 
 *Troparion:*
@@ -91,7 +91,7 @@ Grant me abundant grace, as with a fervent heart I weave praises unto thee, O di
 *Theotokion:*
 Thou hast indeed appeared as the granddaughter of Adam, yet art known as the Mother of God; for from the ages thou wast beloved, holier than all creation, O blessed all-pure one. Therefore do we all magnify thee.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Blessed is the Lord God of Israel, Who hath raised up a horn of salvation for us in the house of His servant David; wherein the Dayspring from on high hath visited us, and hath guided us into the way of peace.
 
 *Troparion:*
@@ -215,10 +215,10 @@ Being the Holy of Holies, O Theotokos, thou wast worthily brought to dwell in th
 
 *Glory, Both now, the same.*
 
-*Canon of the Feast, Tone 4, with the Heirmos on 6; and of both Saints, on 8.*
+*Canon of the Feast, Tone 4, with the Irmos on 6; and of both Saints, on 8.*
 
 *Canon of the Feast, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 I shall open my mouth, and it shall be filled with the Spirit, and I shall utter a word unto the Queen and Mother; and I shall appear brightly keeping festival, and rejoicing I shall sing of her entrance.
 
 *Troparion:*
@@ -237,7 +237,7 @@ The glorious door, impassable to thoughts, having opened the doors of the temple
 
 *Canon of the Holy Martyr [Catherine], whereof the acrostic is: "I hymn in song the ever-memorable Catherine." By Theophanes. Tone 8.*[^1041]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The rod of Moses, working a wonder of old, striking the sea crosswise and dividing it, drowned the chariot-driving Pharaoh; and it saved Israel as a fugitive travelling on foot, as he sang a song unto God.
 
 *Troparion:*
@@ -257,7 +257,7 @@ He who proclaims thee to be the Theotokos, O all-pure one, has the repudiation o
 
 *Another Canon, of the Martyr [Mercurius], whereof the acrostic is: "May the strength of Mercurius protect me." By Joseph. Tone 8.*[^1043]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 That which was cut severed the unquarried element, and the sun beheld the earth which it had not seen; the water drowned the fierce enemy, and Israel traversed the impassable deep. And a song was sung: Let us sing unto the Lord, for gloriously hath He been glorified!
 
 *Troparion:*
@@ -275,7 +275,7 @@ Thou didst fiercely rebuke the speech of the tyrant, being adorned with the conf
 *Theotokion:*
 From the Virgin Maiden didst Thou appear, being incarnate for our sake, having become man like unto us; and Thou dost reveal Mercurius, Thy valiant sufferer, as a faithful witness of Thy passions, who fervently sings unto Thee: Let us sing unto the Lord, for gloriously hath He been glorified!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Establish thy singers, O Theotokos, living and inexhaustible fountain, who have formed a spiritual choir; and in thine honorable entrance vouchsafe unto them crowns of glory.
 
 *Troparion:*
@@ -290,7 +290,7 @@ She through whom transgression of old came forth unto the human race, from her h
 *Troparion:*
 The angelic hosts dance, and the multitude of all men; and before thy face today, O all-pure one, the priests run before thee, proclaiming thy wonders in the house of God.
 
-*Another Canon [of St. Catherine]. Heirmos:*
+*Another Canon [of St. Catherine]. Irmos:*
 Thou Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters: establish me, O Christ, upon the rock of Thy commandments, for there is none holy save Thee, O only Lover of mankind.
 
 *Troparion:*

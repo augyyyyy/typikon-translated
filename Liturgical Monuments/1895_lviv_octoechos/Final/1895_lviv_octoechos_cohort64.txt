@@ -1,7 +1,7 @@
 === LEAF p631 ===
 *Both now... Theotokion:* Death draws near unto my soul, and the temptations of those that hate me have surrounded me like asps to destroy me; but do thou thyself save me, O Mother of God.
 
-*Ode 3. Heirmos:* My mouth hath opened wide against mine enemies, for my heart is established in the Lord.
+*Ode 3. Irmos:* My mouth hath opened wide against mine enemies, for my heart is established in the Lord.
 
 *Troparion 1:* My soul that is deadened by transgressions, O Mother of God who didst bear the Life, do thou quicken.
 
@@ -11,7 +11,7 @@
 
 *Both now... Theotokion:* O thou who grantest salvation unto the world through thy divine Nativity, deliver me from perils.
 
-*Ode 4. Heirmos:* The Prophet heard of Thy coming, O Lord, and was afraid, that Thou wast about to be born of a Virgin and appear unto men, and he said: I heard the report of Thee, and was afraid; glory to Thy power, O Lord.
+*Ode 4. Irmos:* The Prophet heard of Thy coming, O Lord, and was afraid, that Thou wast about to be born of a Virgin and appear unto men, and he said: I heard the report of Thee, and was afraid; glory to Thy power, O Lord.
 
 *Troparion 1:* The strength of my soul hath failed through poverty, O Mother of God, and grievous darkening hath fallen upon me, having its onset from transgressions; look down, as the light-bearing cloud of God, and enlighten me, I pray thee.
 
@@ -21,7 +21,7 @@
 
 *Both now... Theotokion:* From great and diverse transgressions and afflictions thou ever savest me; therefore, as having borne the Lord, O Virgin, I pray thee, and unto thee do I flee, the unconquerable help of the afflicted: bring me out of perils by thy supplications.
 
-*Ode 5. Heirmos:* O Christ, Who didst cause the light to shine upon the world, enlighten my heart that cries unto Thee from the night, and save me.
+*Ode 5. Irmos:* O Christ, Who didst cause the light to shine upon the world, enlighten my heart that cries unto Thee from the night, and save me.
 
 *Troparion 1:* As the shelter of salvation we glorify thee, O all-immaculate Mother of the Word, not fearing the plottings of men.
 
@@ -32,7 +32,7 @@
 
 *Both now... Theotokion:* Diligently do I fall down before thee, praying: as the Mother of my Creator, set me free from the perils that hold me fast.
 
-*Ode 6. Heirmos:* Devoured by the sea-monster of sin, I cry unto Thee, O Christ: As the prophet, set me free from corruption.
+*Ode 6. Irmos:* Devoured by the sea-monster of sin, I cry unto Thee, O Christ: As the prophet, set me free from corruption.
 
 *Troparion 1:* Having received the taste of bitterness, I have become estranged from divine sweetness, O All-Pure One! Therefore I cry unto thee: Grant me help.
 
@@ -46,7 +46,7 @@
 *Sessional Hymn, Tone 6:*
 Unashamed protectress of Christians, unwavering mediatress with the Creator, despise not the voices of sinners in prayer, but in thy goodness anticipate us for our help who faithfully cry unto thee: hasten unto prayer and speed unto supplication, ever interceding, O Mother of God, for those who honor thee.
 
-*Ode 7. Heirmos:* The angel made the furnace a source of dew for the holy children, but the command of God burning up the Chaldeans persuaded the tyrant to cry: Blessed art Thou, O God of our fathers.
+*Ode 7. Irmos:* The angel made the furnace a source of dew for the holy children, but the command of God burning up the Chaldeans persuaded the tyrant to cry: Blessed art Thou, O God of our fathers.
 
 *Troparion 1:* Temptations have now surrounded my soul like fat bullocks; O most holy Virgin, do thou thyself set me free from them.
 
@@ -57,7 +57,7 @@ Unashamed protectress of Christians, unwavering mediatress with the Creator, des
 === LEAF p633 ===
 *Both now... Theotokion:* By thine intercession we are delivered from perils and sorrows, and we find great and inexhaustible riches.
 
-*Ode 8. Heirmos:* Out of the flame Thou didst pour forth dew for the holy children, and the sacrifice of the righteous man with the water Thou didst consume with fire; for Thou doest all things, O Christ, merely by willing them; Thee do we highly exalt unto all ages.
+*Ode 8. Irmos:* Out of the flame Thou didst pour forth dew for the holy children, and the sacrifice of the righteous man with the water Thou didst consume with fire; for Thou doest all things, O Christ, merely by willing them; Thee do we highly exalt unto all ages.
 
 *Troparion 1:* I am consumed by the malicious afflictions of men, and I pray thee, O Mother of God: Deliver me from their vain counsel.
 
@@ -67,7 +67,7 @@ Unashamed protectress of Christians, unwavering mediatress with the Creator, des
 
 *Both now... Theotokion:* Being deceived in character and without excuse, I cry unto the Mother of God: Deliver me from all evils.
 
-*Ode 9. Heirmos:* O Virgin who didst receive from the angel the greeting "Rejoice," and didst bear thine own Creator, save those who magnify thee.
+*Ode 9. Irmos:* O Virgin who didst receive from the angel the greeting "Rejoice," and didst bear thine own Creator, save those who magnify thee.
 
 *Troparion 1:* Be merciful unto me, O Mother of God, in the sorrows of life, and save from perils him that now flees unto thee.
 
@@ -81,7 +81,7 @@ Unashamed protectress of Christians, unwavering mediatress with the Creator, des
 
 *On Sunday Morning at the Midnight Office.*
 *Canon to the Most Holy and Life-Originating Trinity. (Whose acrostic is: "A sixth hymn I offer unto Thee, O Divinity"). The work of Metrophanes.*
-*Tone 6. Ode 1. Heirmos:* Having walked on foot upon the deep with dryshod steps as upon dry land, Israel, beholding Pharaoh the pursuer drowned, cried: Let us sing a song of victory unto God.
+*Tone 6. Ode 1. Irmos:* Having walked on foot upon the deep with dryshod steps as upon dry land, Israel, beholding Pharaoh the pursuer drowned, cried: Let us sing a song of victory unto God.
 *Refrain: Most Holy Trinity, our God, glory to Thee.*
 *Troparion 1:* Three hypostases we hymn originating in God, the unchangeable form of a single nature, the good Lover of mankind, Who grants unto us the cleansing of transgressions.
 
@@ -92,7 +92,7 @@ Unashamed protectress of Christians, unwavering mediatress with the Creator, des
 
 *Both now... Theotokion:* From thy womb came forth the spiritual Sun, O Mother of God, and shone upon us with the rays of the thrice-radiant Godhead; Whom hymning, with piety we call thee blessed.
 
-*Ode 3. Heirmos:* There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
+*Ode 3. Irmos:* There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
 *Troparion 1:* Having adorned the heavenly ranks, O thrice-radiant God, Thou hast ordained that they should sing unto Thee with thrice-holy voices; with them receive also us who hymn Thy goodness.
 
@@ -112,7 +112,7 @@ O pure Lady, look down, O Mother of God; behold the pains of our wounds and have
 === LEAF p635 ===
 am with you, and none can be against you.
 
-*Ode 4. Heirmos:* Christ is my power, God and Lord, the venerable Church sings in godly manner, crying out from a pure mind, keeping festival in the Lord.
+*Ode 4. Irmos:* Christ is my power, God and Lord, the venerable Church sings in godly manner, crying out from a pure mind, keeping festival in the Lord.
 
 *Troparion 1:* O Thou Who liftest up the mind, O thrice-radiant Unity: speedily elevate the soul and heart of Thy chanters, and vouchsafe them Thy radiance and brightness.
 
@@ -122,7 +122,7 @@ am with you, and none can be against you.
 
 *Both now... Theotokion:* He Who by nature is uncreated God, co-eternal, taking upon Himself created human nature, reshaped it in thy holy womb, O Mother of God, Ever-Virgin.
 
-*Ode 5. Heirmos:* With Thy divine light, O Good One, illumine in love the souls of those who awake early unto Thee, I pray: that they may know Thee, O Word of God, as the true God, calling them back from the darkness of sin.
+*Ode 5. Irmos:* With Thy divine light, O Good One, illumine in love the souls of those who awake early unto Thee, I pray: that they may know Thee, O Word of God, as the true God, calling them back from the darkness of sin.
 
 *Troparion 1:* Meditating upon the divine Nature, providential and saving of all things, O Master, thrice-radiant and yet one, unto Thee do we awake early, asking forgiveness of transgressions.
 
@@ -132,7 +132,7 @@ am with you, and none can be against you.
 
 *Both now... Theotokion:* O Word of God Who upholdest and preservest all things by Thine almighty hand, immutable One: preserve and keep those who glorify Thee, through the prayers of the Mother of God who bore Thee.
 
-*Ode 6. Heirmos:* Beholding the sea of life surging with the tempest of temptations, fleeing to Thy calm haven I cry unto Thee: Lead up my life from corruption, O Greatly-Merciful One.
+*Ode 6. Irmos:* Beholding the sea of life surging with the tempest of temptations, fleeing to Thy calm haven I cry unto Thee: Lead up my life from corruption, O Greatly-Merciful One.
 
 *Troparion 1:* Wisdom and understanding, O thrice-radiant Principle of Divinity, grant unto Thy chanters, and with the beauties
 
@@ -150,7 +150,7 @@ O Father and Son with the Holy Spirit, look down upon us who with faith worship 
 *Glory... both now... Theotokion:*
 Look down upon us, O all-praised Mother of God; cause enlightenment to dawn upon darkened hearts, and illumine thy flock, O All-Pure One! For whatsoever thou wilt, thou canst do, as being the Mother of thy Creator; and cry aloud unto those who pray to thee: I am with you, and none can be against you.
 
-*Ode 7. Heirmos:* The angel made the furnace a source of dew for the holy children, but the command of God burning up the Chaldeans persuaded the tyrant to cry: Blessed art Thou, O God of our fathers.
+*Ode 7. Irmos:* The angel made the furnace a source of dew for the holy children, but the command of God burning up the Chaldeans persuaded the tyrant to cry: Blessed art Thou, O God of our fathers.
 
 *Troparion 1:* Establish a steadfast mind in me, O Unity thrice-radiant in Thy characters, that I may keep and observe Thy divine commandments, and ever sing unto Thee with faith: Blessed art Thou, O God of our fathers.
 
@@ -163,7 +163,7 @@ Look down upon us, O all-praised Mother of God; cause enlightenment to dawn upon
 === LEAF p637 ===
 cry: Blessed art Thou, O God of our fathers.
 
-*Ode 8. Heirmos:* Out of the flame Thou didst pour forth dew for the holy children, and the sacrifice of the righteous man with the water Thou didst consume with fire; for Thou doest all things, O Christ, merely by willing them; Thee do we highly exalt unto all ages.
+*Ode 8. Irmos:* Out of the flame Thou didst pour forth dew for the holy children, and the sacrifice of the righteous man with the water Thou didst consume with fire; for Thou doest all things, O Christ, merely by willing them; Thee do we highly exalt unto all ages.
 
 *Troparion 1:* Cleansing of transgressions speedily grant unto me, and deliverance from manifold passions, O harmonious Trinity, Unity in three hypostases! That I may glorify Thee unto all ages.
 
@@ -173,7 +173,7 @@ cry: Blessed art Thou, O God of our fathers.
 
 *Both now... Theotokion:* A Physician for men hast thou borne, O All-Pure One: Christ the Lord, the all-powerful Word, Who heals the ancestral wounds of all that highly exalt Him unto the ages.
 
-*Ode 9. Heirmos:* It is impossible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O All-Pure One, the incarnate Word was shown forth unto men; Whom magnifying together with the heavenly hosts, we call thee blessed.
+*Ode 9. Irmos:* It is impossible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O All-Pure One, the incarnate Word was shown forth unto men; Whom magnifying together with the heavenly hosts, we call thee blessed.
 
 *Troparion 1:* The ranks of the Cherubim, O Master, unable to gaze upon the beauty of Thy glory, covering themselves with their wings, unceasingly cry the thrice-holy hymn, glorifying the dominion of Thy single, thrice-radiant Principle of Divinity.
 
@@ -237,20 +237,20 @@ O Lord, stir up Thy might, and come to save us.
 
 === LEAF p640 ===
 *Resurrection Canon.*
-*Tone 6. Ode 1. Heirmos:* Having walked on foot upon the deep with dryshod steps as upon dry land, Israel, beholding Pharaoh the pursuer drowned, cried: Let us sing a song of victory unto God.
+*Tone 6. Ode 1. Irmos:* Having walked on foot upon the deep with dryshod steps as upon dry land, Israel, beholding Pharaoh the pursuer drowned, cried: Let us sing a song of victory unto God.
 *Refrain: Glory to Thy holy Resurrection, O Lord.*
 *Troparion 1:* With outstretched hands upon the Cross, O good Jesus, Thou didst fulfill the Father's good pleasure in all things: therefore a song of victory do we all sing unto Thee.
 *Troparion 2:* With fear before Thee as a handmaid, death when commanded drew near unto the Master of life, Who through it grants unto us unending life and resurrection.
 *Theotokion:* Having received thine own Creator, as He Himself willed, incarnate beyond comprehension from thy seedless womb, O Pure One, thou hast truly been shown forth the Lady of creation.
 
 *Another Canon, of the Cross and Resurrection.*
-*Tone 6. Ode 1. Heirmos:* He Who with a wave of the sea hid the pursuing tyrant of old, the children of the saved hid beneath the earth; but let us, as the maidens, sing unto the Lord: For He hath been greatly glorified.
+*Tone 6. Ode 1. Irmos:* He Who with a wave of the sea hid the pursuing tyrant of old, the children of the saved hid beneath the earth; but let us, as the maidens, sing unto the Lord: For He hath been greatly glorified.
 *Troparion 1:* With fear the gates of death open unto Thee, and the eternal bars are shattered: for by Thy venerable descent, the dead of old rose again, thankfully singing Thy Resurrection, O Christ.
 *Troparion 2:* In the lowest pit wast Thou laid, O Christ, having become dead; and Thou didst put to death the slayer, and the prisoners who were in hades didst Thou set free, who glorify Thy venerable Resurrection, O Master.
 *Theotokion:* Rejoice, light-bearing tabernacle and candlestick, church, and table, and holy mountain! Rejoice, palace of glory, and throne of our God! Rejoice, insurmountable wall, unto us who hymn thee.
 
 *Another Canon, to the Most Holy Theotokos.*
 *(Whose acrostic is: "O Mother of God, grant me unstinted grace").*
-*Tone 6. Ode 1. Heirmos: Having walked on foot upon the deep:*
+*Tone 6. Ode 1. Irmos: Having walked on foot upon the deep:*
 *Troparion 1:* Having partaken of the food of disobedience from the tree, Eve brought in the curse; but this hast thou dissolved, O Pure One, having borne Christ, the Firstfruit of blessing.
 *Troparion 2:* O thou who didst bear Christ, the Pearl from divine lightning: the gloom of my passions, and of transgressions...*

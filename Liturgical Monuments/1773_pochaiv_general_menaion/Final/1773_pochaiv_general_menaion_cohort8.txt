@@ -109,7 +109,7 @@ Having preserved that which is according to the image unharmed, O venerable fath
 
 *If thou celebratest with Polyeleos.*  
 *Canon of the Theotokos on 4, and of the Venerable-Martyr on 8.*[^384]  
-*Tone 6. Ode 1. Heirmos:*[^385]  
+*Tone 6. Ode 1. Irmos:*[^385]  
 Traversing the deep on foot as on dry land, Israel, beholding the pursuer Pharaoh drowned, cried aloud: Let us sing a song of victory unto God!  
 *Troparion 1:*  
 From worldly temptations and from passions that distress me, calm my mind, O venerable sufferer, and vouchsafe me to keep thy memory in quietness unto thy praise.  
@@ -120,7 +120,7 @@ Having quenched the tormentor's flame with the streams of thy blood, O pious mar
 *Theotokion:*  
 Having given birth unto the uncontainable Word contained in thy womb, O tabernacle containing God: free me from the cruel tempests of evils that oppress me, O pure one!
 
-*Ode 3. Heirmos:*[^386]  
+*Ode 3. Irmos:*[^386]  
 There is none holy like Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession.  
 *Troparion 1:*  
 Thou wast strengthened by the power of God, stepping forth unto struggles with boldness, O most blessed one, enduring diseases and tormenting sufferings, O passion-bearer, our venerable father!  
@@ -142,7 +142,7 @@ Joseph was amazed, beholding that which was beyond nature, and called to mind th
 *Cross-Theotokion:*  
 Thoughts from many hearts are revealed, wounding my mind with the spear of Thy sufferings in Thy voluntary crucifixion: O Child, whoever beholds my weeping and the tearing of my flesh shall know Thee to be the most true God: O Word, I hymn Thy compassion, for the sake of which Thou endurest crucifixion!
 
-*Ode 4. Heirmos:*[^389]  
+*Ode 4. Irmos:*[^389]  
 Christ is my power, God and Lord, the venerable Church sings in a manner becoming God, crying out from a pure mind, feasting in the Lord.  
 *Troparion 1:*  
 Lawfully didst thou fast, lawfully didst thou suffer, and lawfully wast thou crowned, being strengthened by the Word of God, and keeping thyself unharmed, O most blessed one.  
@@ -153,7 +153,7 @@ By sacred rite, as a holy voluntary slaughter, thou wast brought, O [Name], unto
 *Theotokion:*  
 Thou didst remain a Virgin after childbirth, even as thou wast before birth: for thou gavest birth unto God the Word, Who delivered us from corruption through thy mediation, O all-immaculate one.
 
-*Ode 5. Heirmos:*[^390]  
+*Ode 5. Irmos:*[^390]  
 With Thy divine light, O Good One, enlighten in love, I pray, the souls of those who rise early unto Thee, that they may know Thee, O Word of God, to be the true God, calling them from the darkness of sins.  
 *Troparion 1:*  
 The enemy was wounded by the weapon of the great endurance of the valiant-minded martyr; and he was trampled under his feet, and was shown forth as a laughing-stock, being put to shame.  
@@ -164,7 +164,7 @@ With martyric crowns and ascetic labors our only God, the Rewarder of labors, Wh
 *Theotokion:*  
 Understanding from afar mysteriously, the prophet-like God-beholding choir, O Maiden, Bride of God, foresignified thee in sacred images, perceiving the ineffable depth of thy divine childbearing.
 
-*Ode 6. Heirmos:*[^391]  
+*Ode 6. Irmos:*[^391]  
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven I cry unto Thee: Lead up my life from corruption, O most Merciful One!  
 *Troparion 1:*  
 Thou didst sit upon the waters, steered by the Life-originating hand, O our father, and wast preserved, wherein the persecutor's decrees were drowned through thine earnest prayer, O sacred one.  
@@ -184,7 +184,7 @@ As a pious and proven faster, and an honored sufferer by free choice, and a conf
 *Ikos:*  
 Emulating the sufferings of the Lord, O most blessed one, thou didst desire to die for Him; thou didst destroy the deceit of idolatrous priesthood; manfully having struggled against the enemies, thou didst cast down their malicious snares and craftiness, and received the crown of honor, O [Name], venerable sufferer: therefore in faith we flee unto thy shelter, and cry unto thee: Deliver us from visible and invisible enemies, for thou hast trampled the serpent!
 
-*Ode 7. Heirmos:*[^395]  
+*Ode 7. Irmos:*[^395]  
 The angel made the furnace drop dew for the venerable youths, but the burning command of God consumed the Chaldeans, persuading the tormentor to cry out: Blessed art Thou, O God of our fathers!  
 *Troparion 1:*  
 Having turned thy mind away from affection toward the flesh, O blessed one, being burned with fire and consumed, O wise one, thou didst sing the song of the youths: Blessed is the God of our fathers!  
@@ -195,7 +195,7 @@ Thy demise was revealed unto thee, O most blessed [Name], by the all-working wil
 *Theotokion:*  
 Raise me up who am held by despondency, O all-pure one, unto the doing of God's deeds, strengthening me against the enemies who ever cruelly fight against me and entice me with contrary thoughts.
 
-*Ode 8. Heirmos:*[^396]  
+*Ode 8. Irmos:*[^396]  
 From the flame Thou didst pour forth dew for the venerable ones, and with water didst burn the sacrifice of the righteous one; for Thou dost all things, O Christ, only by willing: Thee do we exalt unto all ages!  
 *Troparion 1:*  
 Adorned with ascetic beauties and worn out by the pain of wounds, thou wast shown forth unto the Bestower of victory, O all-glorious one, having received from Him the trophies of victory.  
@@ -206,7 +206,7 @@ Vouchsafe me the mercy of God, O God-blessed martyr, and deliver from temptation
 *Theotokion:*  
 Rejoice, O holy mountain traversed by God; rejoice, manifestation of sacred mysteries and fearful report and visible sight of the heavens; rejoice, O Virgin, raising up of the fallen!
 
-*Ode 9. Heirmos:*[^397]  
+*Ode 9. Irmos:*[^397]  
 It is not possible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the Word incarnate was shown forth unto men: Whom magnifying, with the heavenly hosts we call thee blessed.  
 *Troparion 1:*  
 Thou hast attained unto the ultimate beauty and sweetness, O our God-wise father [Name], and wast near unto God, singing with the bodiless hosts: Holy, holy, holy art Thou, O Trinity all-working and all-powerful!
@@ -322,7 +322,7 @@ With most radiant beams, O venerable ones, having enlightened your souls light-b
 
 *If thou celebratest with Polyeleos.*  
 *Canon of the Theotokos on 4, and of the Venerable-Martyrs on 8.*[^414]  
-*Tone 4. Ode 1. Heirmos:*[^415]  
+*Tone 4. Ode 1. Irmos:*[^415]  
 Traversing the red deep of the sea with unwetted feet, Israel of old, by the cross-shaped hands of Moses, conquered the power of Amalek in the wilderness.  
 *Troparion 1:*  
 Having become light-beaming through fasting, O most blessed ones, ye were shown forth as God-beholding luminaries by the shedding of your blood: therefore ye rejoice with the ascetics and martyrs of Christ.  
@@ -333,7 +333,7 @@ O venerable fathers, ye were sacrificed for Christ, having lived ascetically; we
 *Theotokion:*  
 Being Lord by nature, uncontainable by all, He was contained in thee, O Virgin Mother of God, having become earthly for mercy's sake, that He might save earthly ones by His ineffable mercy.
 
-*Ode 3. Heirmos:*[^416]  
+*Ode 3. Irmos:*[^416]  
 Not in wisdom and power and wealth do we boast, but in Thee, the hypostatic Wisdom of the Father, O Christ: for there is none holy save Thee, O Lover of mankind!  
 *Troparion 1:*  
 Having well-pleased God with a contrite conscience, ye crushed the enemy's...

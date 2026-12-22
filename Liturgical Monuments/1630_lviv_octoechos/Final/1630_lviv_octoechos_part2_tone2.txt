@@ -64,7 +64,7 @@ All beyond comprehension, all all-glorious are thy mysteries, O Theotokos: seale
 
 *Composition of Metrophanes.*[^48]
 
-*Ode 1, Tone 2. Heirmos:*
+*Ode 1, Tone 2. Irmos:*
 
 *He Who submerged of old in the deep: let us hymn the three-personed, single-principled essence of the Godhead, singing: Possessing essentially an inexhaustible abyss of mercy: have compassion and save those who bow down before Thee, as Thou art the Lover of mankind!*
 
@@ -76,7 +76,7 @@ Divinely granting me brightness, O three-radiant Unity, single in principle: hea
 
 The stream of actions of our nature, having suffered unworthily and slipped into corruption, O most pure Virgin: the Lord the Word, being incarnate from thy womb, lovingly recalled and mystically taught the all-bright Godhead!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 *Establish me upon the rock of faith: the Godhead, first principle of nature, glorifying Thee with equal honor in three Persons; for Thou, proceeding as Life from Life, art without corruption our only God, and none is holy save Thee, O Lord!*
 
@@ -98,7 +98,7 @@ O Holy Trinity, have mercy on that which Thou hast created, and deliver us from 
 
 Thy servants are filled with many wounds, wounded by invisible arrows, and lying upon the bed of despair we cry unto thee, O Sovereign Lady, praying unceasingly on our behalf, who run unto thee in faith!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 *I hymn Thee, having heard, O Lord, Thy report... to understand the mystical ranks: even as the bodiless Angels cry unto Thee with fear, O unoriginate Trinity: so we also with clay tongues cry unto Thee: Creator of creation...*
 
@@ -110,7 +110,7 @@ Of the primordial Unity, let us praise the unconfused three Persons, having indi
 
 The Creator found thee alone from the ages as a pure and all-immaculate temple, O Virgin Theotokos; dwelling in thee, He formed human nature, as He is the Lover of mankind!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 *Enlightenment of those lying in darkness: as the greatness of Thy providence over all things, extending rays of salvation unto me, O King of peace: preserve us in Thy faith, for Thou art the Life and Peace of all!*
 
@@ -122,7 +122,7 @@ Not altering the natural and co-eternal glory, O single Holy Trinity: grant unto
 
 Being one by nature, yet tried in all things: calling unto the union of the one Dominion
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 *Held fast in the abyss of sin, O Creator of mercy, have mercy: Thou Who art the calm of the faithful, O God of three suns: save us from innumerable transgressions and from passions!*
 
@@ -142,7 +142,7 @@ O Christ God, only Most Good, Who didst pour out Thy blood for our sake, being h
 
 O pure one, have mercy on thy servants, and deliver from fire and every torment those who cry day and night unto thy Son, O most pure one: despise not thy flock, by thy prayers, O Mother of Christ!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 *Concerning the golden image on the plain of Dura: The Prophets establish that the angelic Godhead is unchanging, O Lord Who alone art immutable and in three Persons: show my heart also ever unchanging, that I may fervently glorify Thee and piously hymn Thee!*
 
@@ -154,7 +154,7 @@ Illuminated by three-radiant rays, O Most Holy Trinity, in one dominion preserve
 
 Restoring us and raising us up unto heavenly things without departure: He Who out of ineffable love for mankind became man from the Virgin's womb loved thee, and deified man, and sits with the Father upon the throne of glory!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 *In the likeness of gold: O ever-existing Trinity, co-eternal, unoriginate, sole ruler, unchanging unto ages: apart from Thy light-bearers, destroy all the evil assaults of adversaries and disturbances among men; keep Thy servants unharmed ever, O Lord of all!*
 
@@ -162,7 +162,7 @@ Ever-existing and Almighty, uncircumscribed, three-sunned Monarchy, Who didst co
 
 Directing righteousness and wisdom: by Thy standings, therefore, singing unto God, and radiant, O most pure one: bless all ye works, hymn and highly exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 *He Who before the sun was God, the Luminary... of the unoriginate Light: by His radiance the Son, Light and natural, shone forth with light; ineffably born of the earth, together appearing without departure...*
 
@@ -238,7 +238,7 @@ Arise, O Lord my God, in the commandment which Thou hast commanded: and the cong
 
 *THE RESURRECTIONAL CANON*[^51]
 
-*Ode 1. Tone 2. Heirmos:*
+*Ode 1. Tone 2. Irmos:*
 
 *The all-conquering power submerged the entire Pharaonic cavalry in the deep of old; and the incarnate Word abolished the prevailing sin, the all-glorious Lord: for He is gloriously glorified.*
 
@@ -252,7 +252,7 @@ Having appeared higher than all visible and invisible creation, O pure and ever-
 
 *Another Canon, Cross-Resurrectional.*
 
-*Ode 1. Tone 2. Heirmos:*
+*Ode 1. Tone 2. Irmos:*
 
 *Having traversed an untrodden, uncustomary, waterless sea path, the chosen Israel cried aloud: "Let us sing unto the Lord, for He is gloriously glorified!"*
 
@@ -262,7 +262,7 @@ Thou hast become the strength of the infirm, the Resurrection of the fallen, and
 
 The angelic [ranks marvelled at thy childbearing, which is] beyond [nature: for thou didst give birth unto God and the Lord.]
 
-*[Another: Heirmos...]*
+*[Another: Irmos...]*
 
 [f. 39vA] ...obtain: for thy Son is slaughtered as a Lamb for all.
 
@@ -276,7 +276,7 @@ Thou didst arise from the tomb, O all-powerful Savior: and Hades, beholding this
 
 Thou art the Light of the darkened, Thou art the Resurrection of all, and the Life of men: and Thou didst raise all up with Thyself. Thou didst overthrow the power of death, O Savior, and didst shatter the gates of Hades, O Word; and the dead, beholding this wonder, were astonished, and all creation together rejoices in Thy Resurrection, O Lover of mankind. Therefore, we all glorify and hymn Thy condescension. And the world, O my Savior, unceasingly hymns Thee.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 *The god-opposing decree of the lawless tyrant raised a high flame. But Christ spread a spiritual dew upon the pious children: Blessed and highly glorified is the God of our fathers.*
 
@@ -288,7 +288,7 @@ Thou art the Light of the darkened, Thou art the Resurrection of all, and the Li
 
 We know thee to be holier than the holy, for thou alone didst bear the immutable God, O undefiled Virgin, unwedded Mother: for unto all the faithful thou hast poured forth incorruption by thy divine childbirth.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *The all-wise youths were revealed as orators of old; for from a god-inspired soul they theologized, singing: "O God of our fathers, transcendent in divinity, blessed art Thou!"*
 
@@ -300,7 +300,7 @@ Thou didst save him who was wounded by the tongue through the envy of the man-sl
 
 Walking in the shadow of death, Thou hast called me unto the light: having encompassed dark-visaged Hades with the radiance of divinity: O God of our fathers, transcendent in divinity, blessed art Thou!
 
-*Another: The same Heirmos:*
+*Another: The same Irmos:*
 
 Jacob beheld in the night, as in an enigma, God incarnate: and from thee He appeared in brightness unto them that sing: "O God of our fathers, transcendent in divinity, blessed art Thou!"
 
@@ -308,7 +308,7 @@ Jacob beheld in the night, as in an enigma, God incarnate: and from thee He appe
 
 Abominable is he who preaches Thee not as the Son of the Father and the Virgin, having sung away the Greeks, crying with unhesitating faith and tongue: "O God of our fathers, transcendent in divinity, blessed art Thou!"
 
-*Ode 8. Heirmos:*[^53]
+*Ode 8. Irmos:*[^53]
 
 *The fiery furnace in Babylon once divided its operation by the divine decree: burning the Chaldeans, yet cooling the faithful as they sang: "Bless the Lord, all ye works of the Lord!"*
 
@@ -320,7 +320,7 @@ Thou hast clothed my mortal nature in immortality by Thy Resurrection, O Compass
 
 Having conceived in thy womb without seed the inseparable Father, an impossible bridal chamber, thou didst bear ineffably, O most pure Mother of God; therefore we hymn thee as the salvation of us all.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *The thrice-rich youths did not bow down unto the golden image, beholding the unchangeable living image of God; in the midst of the flames, singing together: "Let all creation praise the Lord, and supreme exalt Him unto all ages!"*
 
@@ -330,13 +330,13 @@ Having conceived in thy womb without seed the inseparable Father, an impossible 
 
 Having descended into the nethermost parts, O Word of God, to deliver from corruption man whom Thou didst fashion, O Christ, by Thy divine power, and having made him incorruptible, Thou didst make him a partaker of Thine ever-existing glory: "Let all creation praise the Lord, and supreme exalt Him unto all ages!"
 
-*Another: The same Heirmos:*
+*Another: The same Irmos:*
 
 He was seen upon the earth through thee, and lived among men, He Who is ineffable in goodness and power; unto Whom all of us the faithful sing, crying: "Let all creation praise the Lord, and supreme exalt Him unto all ages!"
 
 Truly preaching thee as pure, we glorify thee, O Theotokos; for thou alone didst bear the Incarnate One of the Trinity; unto Whom with the Father and the Spirit we all sing: "Let all creation praise the Lord, and supreme exalt Him unto all ages!"
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 *The Lord, Who is co-unoriginate with the Father, having become incarnate from the Virgin, hath appeared unto us: to enlighten the darkened, and to gather together the dispersed; therefore the all-hymned Theotokos do we magnify.*
 
@@ -348,7 +348,7 @@ Being crucified, Thou didst cast down the mighty, as Thou art all-powerful; and 
 
 Singing in Orthodox faith the Trinity consubstantial, a Unity in three Persons, we the faithful glorify: the indivisible, super-divine Nature, the thrice-radiant, unwaning Dawn, the single incorruptible Light that hath shone forth upon us.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *Thou art wholly desire, Thou art all sweetness, O Word of God, Son of the Virgin, God of gods, O all-holy Lord of the holy; therefore all of us with her that bare Thee do magnify Thee.*
 
@@ -356,7 +356,7 @@ The knees of the heavenly ones bow unto Thee, O Jesus: and of the earthly, as un
 
 [Him Whom] Thou didst snatch from the hands of the [bonds of fetters, the Great One, do Thou now also deliver us from the present tormenting hands: that being so delivered we may magnify Thee.]
 
-*The same Heirmos:*
+*The same Irmos:*
 
 [An image of strength is given unto corrupt nature, the Word of God in thy womb, O pure Virgin; and having raised this up again, which had slipped down unto Hades: therefore all of us magnify thee as the Theotokos.]
 
@@ -496,7 +496,7 @@ O unwedded and pure Theotokos, who without seed didst bear the Master of all: Hi
 
 *THE CANON OF REPENTANCE*[^60]
 
-*Ode 1. Tone 2. Heirmos:*
+*Ode 1. Tone 2. Irmos:*
 
 *Come, ye people, let us sing a song unto Christ God, Who divided the sea and led the people whom He had brought out of Egyptian bondage: for He is glorified.*
 
@@ -514,7 +514,7 @@ O Maiden who didst bear the Wellspring of dispassion: heal me who am wounded by 
 
 *Composition of Theophanes.*
 
-*Ode 1. Tone 2. Heirmos:*
+*Ode 1. Tone 2. Irmos:*
 
 *Having traversed an untrodden, uncustomary, waterless sea path...*
 
@@ -526,7 +526,7 @@ The Angels appeared as light-bearers, showing forth the immaterial and natural, 
 
 The angelic ranks serve thy childbearing which is beyond nature, rejoicing, O pure one: for thou didst bear their God and Lord.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 [f. 43vB] *Establish us in Thyself, O Lord, Who by the Tree didst put transgressions to death: and plant Thy fear in our hearts, as Thou art the Lover of mankind.*
 
@@ -540,7 +540,7 @@ Having strengthened your weakness by divine power, O noble Passion-bearers: ye s
 
 O Mary, golden Censer: drive away the stench of my passions, and establish me who am shaken by the assaults of the deceitful adversary!
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *The bow of the mighty is broken by Thy dominion, O Christ: and the weak are girded with strength.*
 
@@ -550,7 +550,7 @@ Standing now with supreme longing before Christ: O Angels, pray ye that all of u
 
 Having received a temporal beginning, truly from thee: He Who is the Maker of the ages, O Mother ever-Virgin.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 *I hymn Thee, for by hearing, O Lord, I heard...*
 
@@ -566,7 +566,7 @@ Honoring one Nature, and the Trinity in Persons, the uncreated Godhead: not hono
 
 He is incarnate of thy pure blood, and is united unto men by His will, O all-immaculate Lady: and He receives the penitent who of old were submerged in sins, being inclined by thy supplications, O pure one.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *I heard, O Lord, of Thy glorious dispensation: I bring unto Thee the bodiless intercessors; receiving whom in Thy compassion, as Thou art tender-hearted, deliver me from sins!*
 
@@ -574,7 +574,7 @@ Drawing near unto the All-causing Mind, the divine minds being purified, are ill
 
 Perceiving thee from afar, O Virgin, carrying upon thy hands God incarnate, Isaiah foretold.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 *O Giver of light and Creator of the ages, Lord, in the light of Thy commandments guide Thou us: for beside Thee, we know no other God.*
 
@@ -588,7 +588,7 @@ As stars of manifold light, sending forth the radiance of endurance, and enlight
 
 Newly as an Infant unto us, thou didst bear the pre-eternal Son, twofold in wills and operations: as man, and together as God, O all-hymned one.
 
-*Another [Canon]. Heirmos: The coal of Isaiah...*
+*Another [Canon]. Irmos: The coal of Isaiah...*
 
 [f. 44vA] ...Seraphim, with brightness, with the exalted Thrones: god-like do they enlighten the rest.
 
@@ -596,7 +596,7 @@ As the Giver of all effusion of light, Thou hast drawn Thine illumination, O Wor
 
 Joy unto thee, which looses the lamentation of the ancestors, Gabriel, the sacred Archangel, having flown down from heaven, proclaimed, O pure Bride of God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 *Held fast in the deep of sin, I call upon the unfathomable abyss of Thy loving-kindness: lead me up from corruption, O my God!*
 
@@ -610,7 +610,7 @@ As noble, as fair, as honorable: ye were united unto the fair Benefactor; ever p
 
 From all generations He chose thee, the beauty of Jacob, which the Creator loved, O all-immaculate one; and having shone forth from thee, He appeared.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 [f. 44vB] ...having hearkened unto my soul, O Master, deliver me from fierce things: for Thou alone art the cause of our salvation.
 
@@ -620,7 +620,7 @@ Strengthened by divine power, the Seraphim, calling with unceasing voices the th
 
 As the Lord swore in truth of old unto David: having come forth from thy womb He fulfilled it; for thou, O Maiden, didst bear Him Who reigns over heaven and earth.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 *Unto the golden image worshipped in the plain of Dura, Thy three youths took no heed of the godless command; but cast into the midst of the flames, being bedewed they sang: "Blessed is the God of our fathers!"*
 
@@ -632,7 +632,7 @@ Neither fierce beasts, nor the threats of torturers, nor fire, nor wounds, nor t
 
 A dwelling of immaterial Light was thy womb, with splendors of divine understanding, which set fire unto godlessness, O all-pure Bride of God, Maiden; Whom singing we call: "Blessed is the God of our fathers!"
 
-*Another [Canon]. Heirmos: The youths were revealed as orators:*
+*Another [Canon]. Irmos: The youths were revealed as orators:*
 
 Around the throne of Thine ineffable glory, the immaterial minds ever dancing, with unceasing mouths sing: "O God of our fathers, transcendent in divinity, blessed art Thou!"
 
@@ -640,7 +640,7 @@ When the angelic ranks beheld Thee being carried up unto heaven with the flesh, 
 
 Gabriel, showing thee, O Maiden, to be the beginning of the Law and the Prophets, cried aloud: "Behold, thou alone, all-hymned one, dost give birth unto the God Who is transcendent in divinity unto our fathers and us!"
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 *Unto God Who descended into the fiery furnace unto the Hebrew children, and changed the flame into coolness: sing, all ye works, as unto the Lord, and supreme exalt Him unto all ages!*
 
@@ -654,7 +654,7 @@ Not bowing their knees unto idols, ye were cast into the furnace of wounds of ol
 
 My wretched soul, grown weak through many assaults of the evil one, O Mother of God, make healthy by thy healing supplications, O Virgin, that I may glorify thee unto all ages!
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *The thrice-rich youths took no heed of the golden image, beholding the unchangeable living image; but in the midst of the flames they sang: "Let all creation praise the Lord, and supreme exalt Him unto all ages!"*
 
@@ -666,7 +666,7 @@ Rejoicing brightly, let us sing the divine song of the Bodiless Hosts, without f
 
 Righteousness, which wisely governs all things, worthily loved thee, the all-pure Virgin; ineffably, O all-holy Theotokos, having dwelt within thee: Whom unceasingly glorifying, as Lord and Master we supreme exalt Him unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 *The Word of God, God of God, Who by ineffable wisdom came to renew Adam, who fell grievously into corruption through eating: ineffably incarnate of the Holy Virgin for our sake, we the faithful magnify in songs of one mind.*
 
@@ -680,7 +680,7 @@ Having appeared like lamps of solar radiance, by the rays of your sufferings ye 
 
 Spare me, O Lord, spare me when Thou art about to judge: and condemn me not unto fire, neither reprove me in Thy wrath; the Virgin who bare Thee, O Christ, entreats Thee, and the multitude of Angels, and the assembly of Martyrs.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *Thou art wholly desire, Thou art all sweetness, O Word of God, Son of the Virgin, God of gods, O all-holy Lord of the holy; therefore all of us with her that bare Thee do magnify Thee.*
 
@@ -810,7 +810,7 @@ O fervent Protectress of Christians: pray unceasingly unto thy Son, O Theotokos,
 
 *Composition of Joseph.*
 
-*Ode 1. Tone 2. Heirmos:*
+*Ode 1. Tone 2. Irmos:*
 
 *Having received the song of Moses, cry aloud, O soul: "A Helper and a Protector is He become unto me for salvation: this is my God, and I will glorify Him!"*
 
@@ -826,7 +826,7 @@ O fiery Tongs, which Isaiah once beheld: burn up the material passions of my hea
 
 *Another Canon, of the Forerunner.*
 
-*Composition of Joseph. Heirmos:*
+*Composition of Joseph. Irmos:*
 
 *The all-conquering power submerged the entire Pharaonic cavalry in the deep of old...*
 
@@ -838,7 +838,7 @@ In the river, O all-wise one, thou didst once submerge the abyss, with grace tha
 
 Thou wast a kinsman of the pure Virgin who bare God incarnate, O blessed Forerunner: with her we honor thee and pray, who now live in thy divine temple: make us temples of the Spirit!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 *Show my barren mind to be fruitful, O God: Cultivator of souls, and Planter of good things, by Thy loving-kindness.*
 
@@ -852,7 +852,7 @@ That ye might be deemed worthy of the ever-existing blessings in heaven, O Passi
 
 Mother-like thou dost feed with milk the Nourisher of all, and thou carriest Him upon thine arm, O pure one, Who ever holds all things in His hand.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *Having established me upon the rock of faith, Thou hast enlarged my mouth against my enemies; for my spirit rejoiced when singing: "There is none holy as our God, and none righteous beside Thee, O Lord!"*
 
@@ -864,7 +864,7 @@ Pray that they who with love built the temple of God may obtain the life above; 
 
 The Forerunner, carried in his mother's womb, leaped and worshipped the Lord carried in thy womb, O Virgin full of divine joy: pray Him to deliver us from all sorrow.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 *Foreseeing Thy childbearing from the Virgin, the Prophet proclaimed, crying: "I heard Thy report and was afraid; for from Teman, from the holy shadowed mountain, art Thou come, O Christ!"*
 
@@ -878,7 +878,7 @@ By the shedding of your blood, O blessed ones, ye stopped the blood that was onc
 
 Taught by the Spirit, the glorious choir of Prophets prefigured thy mystery which is beyond understanding, O Theotokos, in manifold forms with sacred figures; whose fulfillment we behold from afar.
 
-*Another [Canon]. Heirmos: He came:*
+*Another [Canon]. Irmos: He came:*
 
 Unto Him Who bowed the heavens and mingled with men, thou didst bow thy head with thy right hand, O most rich one: by which preserve me, keeping my heart in peace.
 
@@ -890,7 +890,7 @@ Having built thyself as a temple of the Queen and Lady: thou hast now departed u
 
 [f. 48vA] Look down upon me who am sick, O all-immaculate one, and loose my fierce passions which are difficult to heal: that I may magnify thee who hast magnified all mankind!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 *Drive away the gloom of my soul, O my Savior, and enlighten me with the light of Thy commandments, as the only King of peace.*
 
@@ -904,7 +904,7 @@ Separating their mind from the love of the flesh by faith, the Passion-bearers l
 
 Daniel beheld thee in the Spirit as a great mountain, O Theotokos: from which the Stone was cut out, crushing the idols of demons.
 
-*Another [Canon]. Heirmos: Illumination:*
+*Another [Canon]. Irmos: Illumination:*
 
 In the streams of Jordan's water of incorruption, O Forerunner, having baptized Christ: pray Him to dry up the outpourings of my passions, and to inherit the torrents of delight, and the fair joy of the righteous.
 
@@ -916,7 +916,7 @@ Grant me time for repentance, O Benefactor, unto me who have spent all the past 
 
 By the snare and hunting of the deceitful one I was put to death, O all-immaculate Lady: make me alive, O Theotokos who didst bear the Life constituted for all: that I may piously hymn thee, the all-hymned one.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 *Held fast in the deep of sin, O Savior, and tempest-tossed in the sea of life: but as the Prophet Jonah, lead me up from the deep of passions, and save me!*
 
@@ -932,7 +932,7 @@ The bodiless angelic choirs marveled at your endurance in the flesh, and praised
 
 As a Table containing the mystical Bread, of Which having eaten, we hunger no more, O all-hymned one: knowing thee in truth as the Mother and Nourisher of Christ, the God of all.
 
-*Heirmos: Held fast in the abyss of sin, O...*
+*Irmos: Held fast in the abyss of sin, O...*
 
 Thou who didst proclaim the voice of the Word: pray that our voices may be received, and forgiveness of sins be granted unto them that sing unto thee in love.
 
@@ -942,7 +942,7 @@ O glorious Forerunner, pray Him Whom thou didst baptize with thine own hand, to 
 
 Slothful slumber holds me fast; sinful sleep weighs down my heart: by thy divine intercession, O all-pure one, raise me up and save me!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 *The youths resembling the Cherubim danced in the furnace, crying aloud: "Blessed art Thou, O God, for in truth and judgment hast Thou brought all these things upon us for our sins: all-hymned and highly glorified unto all ages!"*
 
@@ -956,7 +956,7 @@ Having their eyes gouged out, and the cutting off of hands and feet: the gloriou
 
 The Cherubim glorify, the Seraphim hymn, the Thrones, Authorities, and Dominions unceasingly: thy childbearing which is beyond understanding, O all-hymned Mary: for thou alone didst bear God in the flesh; pray Him, O pure one, to save all of us who honor thee in love.
 
-*Another [Canon]. Heirmos: The god-opposing [decree]:*
+*Another [Canon]. Irmos: The god-opposing [decree]:*
 
 Root out with the axe of thy prayer, cutting down the instigator of the passions of my heart; plant, O Forerunner, the fear of divine dispassion, estranging me from ignorance toward God, and from every malice.
 
@@ -966,7 +966,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "A barren womb bears thee, O Virgin, who didst bear the Word incarnate in thy womb; Whom by divine leaping the great Forerunner recognized in the womb as the enlightenment of the barren: and rejoicing, he bowed down in worship."
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 *"In the bush unto Moses on Mount Sinai, Him Who prefigured the virgin wonder of old: praise ye, bless, and highly exalt unto all ages!"*
 
@@ -982,7 +982,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "That God might deify us, He was incarnate of thy pure blood, and became earthly, O Virgin Theotokos: Whom pray thou ever for them that hymn thee."
 
-*Another Canon [to the Forerunner]. Heirmos:*
+*Another Canon [to the Forerunner]. Irmos:*
 
 *"The fiery furnace of old in Babylon divided its operation by the divine command, burning the Chaldeans, but cooling the faithful who sang: 'Bless the Lord, all ye works of the Lord!' "*
 
@@ -996,7 +996,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Having borne the Most High God in the flesh: raise me up from the corruption of passions which afflict me and have grievously wounded me entirely, O all-pure one, and enrich me with divine virtues: that being saved, I may hymn thee."
 
-[f. 50rA] *Ode 9. Heirmos:*
+[f. 50rA] *Ode 9. Irmos:*
 
 *"Who of earthborn men hath ever heard such a thing, or who hath ever seen, that a Virgin was found having conceived in the womb, and without pain gave birth to an Infant? Such is thy wonder: and thee, O pure Theotokos Mary, do we magnify!"*
 
@@ -1010,7 +1010,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "With radiant beams, from Him Who shone forth unto us from thy womb and abolished the night of godlessness," [f. 50rB] "...O all-immaculate Mother Mary: enlighten all who honor thee in faith, and deliver them from the ineffable darkness and from condemnation."
 
-*Another Canon [to the Forerunner]. Heirmos: The Lord, Who is co-unoriginate with the Father...*
+*Another Canon [to the Forerunner]. Irmos: The Lord, Who is co-unoriginate with the Father...*
 
 "Deliver me from the mire of sin, O Lord, sinless and only abundantly merciful One, by the entreaties of the Baptist: who proclaimed Thee unto the whole world as the Lamb of God Who takes away the sins of men."
 
@@ -1142,7 +1142,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 *Work of Joseph.*[^70]
 
-*Ode 1. Tone 2. Heirmos:*
+*Ode 1. Tone 2. Irmos:*
 
 *"In the deep of old He drowned:"*
 
@@ -1158,7 +1158,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 *ANOTHER CANON TO THE MOST HOLY THEOTOKOS*
 
-*Tone 2. Heirmos:*
+*Tone 2. Irmos:*
 
 *"Come, ye peoples, let us sing a song unto Christ God, Who divided the sea and led the people whom He brought out of the bondage of Egypt: for He hath been glorified!"*
 
@@ -1170,7 +1170,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Thou didst bear the Redemption for our sins, the Benefactor and Lord; having changed the mortality of our forefather Adam, thou didst raise our nature unto the heavens."
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 *"The barren church of the gentiles hath blossomed like a lily by Thy coming, O Lord: wherein my heart hath been established."*
 
@@ -1184,7 +1184,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Beholding the Giver of life lifted up upon the Tree, and of His own will dying, Who bestows life upon all: the all-immaculate one cried aloud in her maternal heart."
 
-[f. 52vA] *Another [Canon]. Heirmos:*
+[f. 52vA] *Another [Canon]. Irmos:*
 
 *"Establish us in Thee, O Lord:"*
 
@@ -1196,7 +1196,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Be thou a confirmation, a refuge, and a protection, O Virgin Theotokos, unto them that flee unto thee in faith, and proclaim thee as the Mother of God."
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 *"Thy coming from the Virgin:"*
 
@@ -1210,7 +1210,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 [f. 52vB] "From thy womb the paternal Effulgence, Christ, shone forth; and being crucified, He enlightened the universe, O unwedded Maiden, and abolished the demonic darkness."
 
-*Another [Canon]. Same Heirmos:*
+*Another [Canon]. Same Irmos:*
 
 "Rain down upon me a drop of compunction, O Lady, taking away all the burning heat of my heart, and checking the turbid streams of my slumber."
 
@@ -1220,7 +1220,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Refresh me, O Maiden, by repentance, and rain down upon my heart which burns with the heat of passions, pouring out upon us the oil of healing, even thy mercies."
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 *"Mediator between God and men:"*
 
@@ -1236,7 +1236,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Thou wast shown forth incorrupt after childbirth, O pure Virgin, for God was incarnate and born of thee; beholding Whom crucified, unable to bear it, she cried aloud in maternal grief."
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *"O Giver of light and of the ages:"*
 
@@ -1248,7 +1248,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Be thou our protectress, salvation, and hope, O Lady, unto Christians: save them that ever faithfully hymn thee in love, O all-praised Virgin."
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 *"In the sea-monster, Jonah cried aloud: 'Lead me up from the depth of Hades, O Master, that as unto the Deliverer, in the voice of praise and in the spirit of truth, I may sacrifice unto Thee!' "*
 
@@ -1264,7 +1264,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "We hymn thee, O all-praised one, who didst bear the all-hymned God, Who upon the Tree destroyed the adversary enemy: and delivered us who hymn His sufferings."
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *"Held fast in the deep of sin:"*
 
@@ -1276,7 +1276,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Despise not our supplications, O pure one, who" [f. 53vA] "...hast placed the hope of thy servants upon thee: for thou art a refuge, O Lady, and comfort unto our souls."
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 *"The god-opposing decree:"*
 
@@ -1292,7 +1292,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Beholding the Cluster of grapes which thou didst cultivate without tillage, O pure one, hanging upon the Tree, she cried aloud: 'O sweet Wonder, drip forth sweet wine, whereby the drunkenness of passions may be taken away!' "
 
-*Another [Canon]. Same Heirmos:*
+*Another [Canon]. Same Irmos:*
 
 "My strength, and hymn, and salvation, and sure protection, and unassailable wall art thou, O Lady: conquer the demons that war against me," [f. 53vB] "...who ever seek to put my soul to death."
 
@@ -1302,7 +1302,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "The furnace prefigured thy childbirth, O all-immaculate one, for it burned not the Children; even as the divine Fire burned not thy womb; therefore pray thou to deliver thy servants from eternal fire."
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 *"The fiery furnace of old:"*
 
@@ -1320,7 +1320,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Desiring to take flesh from thy womb, the Invisible One becomes visible; and He Who is the curse endured crucifixion and is called a curse, delivering all from the curse, even thy Son, O Lady full of divine joy!"
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *"Unto Him Who of old bedewed the Hebrew Children in the fire, and wondrously burned the Chaldeans: let us sing praises, saying: 'Bless the Lord, all ye works of the Lord; praise and highly exalt Him unto all ages!' "*
 
@@ -1334,7 +1334,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "The ripe Cluster of life hast thou brought forth, O pure one: for thou art the Vine that waters the earth with good things; hymning which, we cry aloud: 'Bless the Lord, all ye works of the Lord; praise and highly exalt Him unto all ages!' "
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 *"The Son of the Father without beginning, God and Lord:"*
 
@@ -1350,7 +1350,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Thou hast renewed the corrupted nature of our forefathers, having supernaturally given birth while remaining a virgin unto the Creator of all nature: Whom beholding hanging upon the Cross of old, the all-pure Virgin Mother cried aloud."
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *"God the Word from God, Who by ineffable wisdom came to renew Adam, who had fallen grievously through the eating of corruption: ineffably incarnate of the holy Virgin for our sake:"*
 
@@ -1484,7 +1484,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 *Work of Theophanes.*[^74]
 
-*Ode 1. Tone 2. Heirmos:*
+*Ode 1. Tone 2. Irmos:*
 
 *"In the deep of old He drowned:"*
 
@@ -1502,7 +1502,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 *Work of Joseph.*
 
-*Ode 1. Tone 2. Heirmos:*
+*Ode 1. Tone 2. Irmos:*
 
 *"Come, ye peoples, let us sing a song:"*
 
@@ -1516,7 +1516,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Deliver me from bodily sicknesses, and heal the unfathomable wounds of my soul, and snatch me from eternal fire, O only full of grace!"
 
-*Ode 3. Heirmos incipit:*
+*Ode 3. Irmos incipit:*
 
 *"The barren church hath blossomed:"*
 
@@ -1532,7 +1532,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Entreat the all-good God, O all-pure one, with all the Apostles: that they who honor thee may be delivered from every harm, distress, and peril."
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *"Establish us in Thee, O Lord, Who by the Tree didst put sin to death: and plant Thy fear in our hearts, as Thou art the Lover of mankind."*
 
@@ -1548,7 +1548,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "My strength, and joy, and gladness, and steadfast wall, and protectress art thou, O all-immaculate one, delivering me from temptations and perils."
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 [f. 56vB] *"Thy coming from the Virgin:"*
 
@@ -1564,7 +1564,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "O all-hymned one, who didst bear the all-praised God: pray with the Apostles for them that hymn thee, that we may be delivered from sins, perils, and afflictions."
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *"I hymn Thee, for by hearing, O Lord:"*
 
@@ -1580,7 +1580,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "O holy Lady Theotokos: sanctify and preserve me night and day: and direct me unto salvation, who fall into many sins and am cast down by demonic assaults."
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 *"Mediator between God and men:"*
 
@@ -1596,7 +1596,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "With thy light illuminate me who lie in darkness, O Dwelling-place of light: and pray with the Apostles, O all-immaculate one, to deliver me from every necessity."
 
-*Another [Canon]. Heirmos: O Giver of light:*
+*Another [Canon]. Irmos: O Giver of light:*
 
 *Canon to Saint Nicholas:*
 
@@ -1610,7 +1610,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "O pure Mother of God, who art good: stand by and deliver me who am held by many passions, that being saved, I may hymn thee with soul, heart, and tongue."
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 *"In the deep of sin:"*
 
@@ -1626,7 +1626,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "With all the heavenly powers, with the Prophets, Apostles, and Martyrs: entreat thy Son for our sake, O Virgin Bride of God."
 
-*Another [Canon]. Same Heirmos:*
+*Another [Canon]. Same Irmos:*
 
 *Canon to Saint Nicholas:*
 
@@ -1642,7 +1642,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Unto me who call upon thee at every time, O all-pure one: may I find thee as a helper, delivering me from great distress and from dread torments."
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 *"The god-opposing decree:"*
 
@@ -1658,7 +1658,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Unconsumed by the fire of the Godhead, having ineffably given birth, O Virgin unwedded Maiden: therefore pray with the Apostles, O pure one: to free me from the eternal flame, who glorify thee."
 
-*Another [Canon]. Heirmos: Unto the golden image:*
+*Another [Canon]. Irmos: Unto the golden image:*
 
 *Canon to Saint Nicholas:*
 
@@ -1672,7 +1672,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Thee alone do I offer as my helper, O all-pure one; unto thee who hast been given unto me as the guardian of all my life; despise me not, thy servant, my only protectress, but save me who sing unto thee: 'Blessed art Thou, O God of our fathers!' "
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 *"The fiery furnace of old:"*
 
@@ -1688,7 +1688,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "The furnace which burned not the Children of old prefigured thy childbirth, O all-immaculate Virgin;" [f. 58rA] "...therefore I entreat thee: pray with the Apostles, in the time of judgment, to deliver me from the fire of Gehenna."
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *"Into the fiery furnace with the Children:"*
 
@@ -1706,7 +1706,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Beyond nature by thy childbirth, O Theotokos, thou hast magnified us who were brought low by great and countless evils; therefore we entreat thee, O all-pure one: magnify thy rich mercies toward us."
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 *"The Son of the Father without beginning:"*
 
@@ -1724,7 +1724,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "The Apostles, O all-pure one, preached thy Son unto all the world as God and man; therefore with them pray thou that they who magnify thee in faith may be delivered from torments on the dread day of judgment."
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *"God the Word from God, Who by ineffable wisdom came to renew Adam, who had fallen grievously through the eating of corruption: ineffably incarnate of the holy Virgin for our sake: with one accord we the faithful magnify Him in hymns!"*
 
@@ -1868,7 +1868,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 *The Composition of Joseph. Tone 2.*[^78]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 *"Traversing the untrodden, unaccustomed, unwetted path of the sea, chosen Israel cried aloud: 'Let us sing unto the Lord, for gloriously is He glorified!' "*
 
@@ -1888,7 +1888,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "The word of the honored Prophet is fulfilled: for a sword pierced through thy heart, O Lady, when thou didst behold thy Son pierced upon the Cross."
 
-*Another Canon, to the Most Holy Theotokos. Tone 2. Heirmos:*
+*Another Canon, to the Most Holy Theotokos. Tone 2. Irmos:*
 
 *"Come, ye peoples, let us sing:"*
 
@@ -1900,7 +1900,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Thou art my fervent cleansing, O Lady; unto thee do I flee [f. 60vA] and I shall obtain the salvation of my soul; for thou art able to save every soul, being the Mother of God."
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 *"Establishing me upon the rock of faith, Thou hast enlarged my mouth against mine enemies: for my spirit hath rejoiced to sing: 'None is holy as our God, and none is righteous save Thee, O Lord!' "*
 
@@ -1920,7 +1920,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "With the mouths of the bodiless ranks: for thou gavest birth unto the Master of all in the flesh, Who loosed all who were bound by the tree, O Maiden unwedded of God, and bound the faithful in His love."
 
-*Another [Canon]. Heirmos: The same.*
+*Another [Canon]. Irmos: The same.*
 
 [f. 60vB] "Thou didst bear the King without beginning, O Virgin Mother, Who took on flesh incorruptibly: Him therefore entreat, as the Lover of mankind, to save His servant from every tribulation and from future condemnation."
 
@@ -1930,7 +1930,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Having spent my life in slothfulness, and defiled my heart with passions, I come unto thee, O Lady, in compunction of soul, and pray: 'Have compassion and save me, establishing me in the paths of repentance!' "
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 *"Thou camest forth from the Virgin, neither an ambassador nor an angel, but Thou Thyself, O Lord, incarnate, and hast saved all of me, a man. Therefore I cry unto Thee: 'Glory to Thy power, O Lord!' "*
 
@@ -1950,7 +1950,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "The Most High was incarnate of thy most pure blood; Whom beholding unjustly lifted up upon the Tree, the all-pure one groaned, weeping, and magnified His loving-kindness."
 
-*Another [Canon]. Heirmos: I have heard by report:*
+*Another [Canon]. Irmos: I have heard by report:*
 
 "Heard in truth: giving birth beyond nature unto the praised Word of God; and I pray: heal the mortal diseases of my soul, and deliver me from cruel condemnation."
 
@@ -1960,7 +1960,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Enlighten my mind by prayer, O all-pure Lady; still the waves of my passionate heart, consuming carnal desires, and guiding me unto the divine haven."
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 [f. 61rB] *"A live Coal having formerly appeared unto Isaiah, the Sun hath shone forth from the virginal womb, granting the enlightenment of the knowledge of God unto them that were astray in darkness."*
 
@@ -1978,7 +1978,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "He Who is carried in God-befitting manner upon the shoulders of the Cherubim in heaven, in truth, O all-pure one, sits upon thine arms, and being crucified, He delivered all from corruption."
 
-*Another [Canon]. Heirmos: Enlightenment:*
+*Another [Canon]. Irmos: Enlightenment:*
 
 "Slain by the snares and traps of the deceitful one: quicken me, O all-immaculate Lady Theotokos, who gavest birth unto the hypostatic Life of all, that I may piously hymn thee unto ages."
 
@@ -1988,7 +1988,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "O Bride of God, in whom the one divine Word made His abode, enlightening the whole inhabited earth: cause the ray of true repentance to shine upon me, illuminating the darkness of my passions, O all-immaculate one."
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 *"Hearing the voice of prayerful words from an aching soul, O Master: deliver me from cruel things; for Thou alone art the cause of our salvation!"*
 
@@ -2008,7 +2008,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "That He might deify man, God is born of the incorrupt Virgin, and is crucified, [f. 61vB] and tastes death: putting to death by the Cross him that slew me of old."
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *"Held fast in the abyss of sins, I ever flee unto thee; save me by thy prayers and preserve me: for whatsoever thou desirest, thou canst also perform, as the Mother of Him Who strengthens all."*
 
@@ -2018,7 +2018,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Having conceived the all-pure Lamb Who takes away the sins of the world, thou gavest Him birth, O all-immaculate one: cease not to pray that He grant me forgiveness of sins."
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 *"The God-opposing command of the lawless tyrant raised a high flame: but Christ spread spiritual dew upon the God-fearing children, He Who is blessed and supremely praised, the God of our fathers!"*
 
@@ -2038,7 +2038,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "The ensouled Palace of the womb and the fiery-radiant Throne was the Virgin shown to be; seated upon which, He raised up all men from the first fall, and honored them by sitting together with the Father."
 
-*Another [Canon]. Heirmos: The same.*
+*Another [Canon]. Irmos: The same.*
 
 "Having given birth unto our hypostatic Life, and having destroyed death by death: deaden the passions of my heart, and grant me fountains of tears, O pure one, that I may ever glorify thee."
 
@@ -2048,7 +2048,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "An all-pure conception and an incorrupt [f. 62rB] childbearing didst thou alone display, remaining a Virgin: for having conceived Christ, the pure God Who is over all, Who became man, thou art the salvation and redemption of the faithful."
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 *"Unto the golden image the thrice-blessed youths bowed not down: seeing the immutable living image of God, in the midst of the flame they sang: 'Let all creation sing unto the Lord, and highly exalt Him unto all ages!' "*
 
@@ -2068,7 +2068,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "The immaculate Ewe-lamb, the adornment of Prophets and Martyrs: beholding Thee, the Word without beginning, lifted up as a Lamb upon the Tree, wept bitterly and said: 'Let all ensouled creation sing unto the Lord, and highly exalt Him unto all ages!' "
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *"Unto Him Who descended into the fiery furnace unto the Hebrew children, and turned the flame into dew, God: sing, all ye works of the Lord, and highly exalt Him unto all ages!"*
 
@@ -2080,7 +2080,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "From the unquenchable fire, and the flame of sins, and the fire of passions and Gehenna, and the assault of demons, snatch me at the hour of death, O only Mother of God, protectress of the faithful."
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 *"Every tongue is at a loss to praise thee as is meet, and even a transcendent mind is dazed to sing [f. 62vB] thee, O Theotokos; yet, being good, accept our faith, for thou knowest our divine love; for thou art the protectress of Christians, and thee do we magnify!"*
 
@@ -2100,7 +2100,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "The radiant beauty of the natural course withdrew, when it beheld Thee, the Sun of righteousness, lifted up upon the Cross of Thine own will; and the Virgin, with the virginal disciple, cried aloud with weeping: 'Woe is me!' crying: 'What is this strange sight?' "
 
-[f. 63rA] *Another [Canon]. Heirmos: He Who was begotten without beginning:*
+[f. 63rA] *Another [Canon]. Irmos: He Who was begotten without beginning:*
 
 "The Lord Who loves mankind, the only abundantly Merciful One, beyond mind and Word didst thou bear; Him entreat, O Virgin, at the dread hour of judgment, to deliver thy servant from eternal fire."
 
@@ -2222,7 +2222,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 *The Composition of Joseph. Tone 2.*[^82]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 *"Taking up the song of Moses, cry aloud, O my soul: 'A helper and protector was He unto me for salvation: this is my God, and I will glorify Him!' "*
 
@@ -2236,7 +2236,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Having striven valiantly in fasting, and patiently cast down the enemy, the honored women stand before thee, O Mother of God, rejoicing."
 
-*Another Canon, for the Departed. Tone 2. Ode 1. Heirmos:*
+*Another Canon, for the Departed. Tone 2. Ode 1. Irmos:*
 
 *"Traversing the untrodden wave:"*
 
@@ -2248,7 +2248,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Establishing the wavering of my mind, O Mother of God, strengthen me by the divine commandments of Him Who came forth from thy sanctified womb, O Lady, and destroyed the gloomy kingdom of Hades."
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 *"Show my barren mind to be fruitful, O God, Husbandman of souls and Planter of good things, by Thy tender compassion."*
 
@@ -2262,7 +2262,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "With all the Prophets and sacred women, fervently entreat God now, O Virgin, Who was born of thee, to have compassion upon us."
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *"Establishing me upon the rock of faith, Thou hast enlarged my mouth against mine enemies; for my spirit hath rejoiced to sing: 'None is holy as our God, and none is righteous save Thee, O Lord!' "*
 
@@ -2274,7 +2274,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Me who was dead and returned unto the earth: thou didst resurrect, having given birth unto the Giver of life; thou didst raise me up from the lowest Hades, O most immaculate one, who with faith glorify and honor thee, O all-hymned Lady."
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 *"Foreseeing Thy birth from the Virgin, the Prophet proclaimed, crying aloud: 'I have heard Thy report and was afraid: for from the south, from the holy shadowed mountain, Thou art come, O Christ!' "*
 
@@ -2288,7 +2288,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Desiring divine deadness, which truly mediated unending life, the honored women were vouchsafed it, O all-pure Lady Mother of God, entreating thy Son and God on our behalf."
 
-*Another [Canon]. Heirmos: I sing unto Thee, hearing:*
+*Another [Canon]. Irmos: I sing unto Thee, hearing:*
 
 "Having lived in repentance and love, and in Orthodox understanding: vouchsafe Thy servants Thy glory which is beyond mind, O Christ, through Thy great love for mankind and the supplications of Thine elect Martyrs."
 
@@ -2298,7 +2298,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Thou didst not hide the shadow of mystery and ancient wretchedness; for thou gavest birth unto the Creator Who is able to fill us who were cast down by transgressions, O Mother of God, only Virgin Mother."
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 *"Having dispelled the gloom of my soul, O my Savior: enlighten me with the light of Thy commandments, as Thou art the only King of peace!"*
 
@@ -2312,7 +2312,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "O all-pure Virgin, boast of Martyrs, and of Venerables and Righteous ones: deliver me from every torment of the evil one."
 
-*Another [Canon]. Heirmos: Giver of light:*
+*Another [Canon]. Irmos: Giver of light:*
 
 "Having slain us and laid us in corruption, Thou didst raise us from the gloomy recesses of Hades, and didst number us, O Good One, and unite us with the armies of the holy Angels."
 
@@ -2322,7 +2322,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Beneath thy protection, hoping in thee, we are saved, O Mother of God; for thou gavest birth unto the Giver of life, Who quickens all things of His own will."
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 *"Held fast in the depth of sin, O Savior, and tempest-tossed in the sea of life: yet as Jonah from the sea-monster, so lead me up from passions, and save me!"*
 
@@ -2336,7 +2336,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Holy Theotokos, cleanse our thoughts and strengthen our mind, and save [f. 66rA] us unwounded from the arrows of the evil one, who unceasingly glorify thy greatness."
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *"Held fast in the abyss of sins, I call upon the unfathomable abyss of Thy tender compassion: lead me up from corruption, O my God!"*
 
@@ -2346,7 +2346,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Show thyself delivering fervently them that call upon thee, O all-pure one full of grace, who gavest birth unto God Who hath dominion over life and death."
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 *"Imitating the Cherubim, the Children rejoiced in the furnace, singing: 'Blessed art Thou, O God, for in truth and judgment hast Thou brought all these things upon us because of our sins, Thou Who art supremely hymned and glorified unto all ages!' "*
 
@@ -2360,7 +2360,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "With the Martyrs, O all-pure one, with the Venerable Fathers, and all the Prophets, with the holy Women: entreat Him Who alone rests in the saints, to cleanse all of us who glorify thee with sacred voices, O pure one, unto all ages."
 
-*Another [Canon]. Heirmos: The God-opposing command:*
+*Another [Canon]. Irmos: The God-opposing command:*
 
 "Thou Who art in heaven, having descended to save the human race that was deceived of old, O Lord: therefore the Martyrs entreat Thee: give rest in the land of the meek unto these whom Thou hast translated from the earth, O Savior."
 
@@ -2370,7 +2370,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 [f. 66vA] Thou wast a lamp of divine glory, carrying the radiance, O Maiden, of Him Who appeared unto us in the flesh by the Spirit, and destroyed the gloom of Hades by the brightness of His Godhead, O full of God's joy!"
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 *"Unto Him Who prefigured of old the virgin wonder unto Moses in the bush on Mount Sinai: sing, bless, and highly exalt Him unto all ages!' "*
 
@@ -2384,7 +2384,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "O pure Mother of God, together with all the holy Prophets, and Martyrs, and ascetic Women, and Hieromartyrs: pray the Savior to have compassion upon us."
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *"The fiery furnace of old in Babylon divided its operation by the divine command: burning the Chaldeans, but cooling the faithful [f. 66vB] who sang: 'Bless the Lord, all ye works of the Lord!' "*
 
@@ -2396,7 +2396,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Great and dreadful is the mystery of thy birthgiving, O Mother of God; for thou gavest birth unto God, Whom death could not endure, and the grave could not corrupt: therefore all nations glorify thee, O all-pure one."
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 *"Unto Him Who shone forth from the Father before all ages, the Word conceived in the womb beyond nature in the flesh: in unceasing hymns do we the faithful magnify!"*
 
@@ -2410,7 +2410,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Having given birth in the flesh unto the tenderly compassionate God, together with all the saints ever entreat Him to save us from perils, O pure Virgin Mother."
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 *"She who shone forth before the sun, the Dayspring, Who came unto us in the flesh from her womb, having ineffably incarnate God: O blessed and all-pure one, thee, O Theotokos, do we magnify!"*
 
@@ -2422,7 +2422,7 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 
 "Thee who art worthy do we the faithful now bless: following thy God-inspired words, for Thou alone didst bear God for the earthborn, [f. 67rB] Who destroyed the power of death, O Virgin Mother."
 
-*AT THE PRAISES (LAUDS): STICHERA TO THE MARTYRS*
+*AT THE PRAISES (PRAISES): STICHERA TO THE MARTYRS*
 
 *Tone 2:*[^83]
 
@@ -2495,9 +2495,9 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 [^50]: Folio 39r — Liturgical Apparatus: Tone 2 Sunday Matins Anabathmoi and Resurrectional Prokeimenon. The Gradual Antiphons of Tone 2 (*"На небо очи пущаю моего сердца..."*, LXX Psalm 122:1; *"Аще не Господь бы былъ въ насъ..."*, LXX Psalm 123:1; *"Надѣющіися на Господа..."*, LXX Psalm 124:1) culminate in the Sunday Matins Prokeimenon from LXX Psalm 9:33 (*"Воскресни, Господи Боже мой..."*).
 [^51]: Folio 39r — Codicological and Typographical Structure: Canon Selection and Abridgement. Tone 2 Sunday Matins features the Resurrectional Canon by Saint John of Damascus (*"Во глубинѣ потопи древле..."*) paired with the Cross-Resurrectional Canon (*"Нетренну не обычну..."*). The 1630 Lviv print sets Ode 1 on Folio 39r, then transitions directly across the leaf to Folio 39v where the pre-Kontakion Theotokion of Ode 6 leads immediately into the Resurrectional Kontakion and Ikos, followed by Odes 7, 8, and 9. Physical continuity of Leaf 39 (recto on p41, verso on p42) proves this is the intended typographic layout rather than a missing gathering.
 [^52]: Folio 39v — Hymnographic Realia: Sunday Resurrectional Kontakion and Ikos in Tone 2. Composed by Saint Romanos the Melodist, the Kontakion (*"Воскреслъ еси отъ гроба, Спасе всесильне..."*) and Ikos (*"Ты еси свѣтъ омраченнымъ..."*) proclaim Christ's descent into Hades, the shattering of the infernal gates, and the liberation of Adam and all humanity.
-[^53]: Folio 40r — Typikon Rubrics: Tone 2 Sunday Matins Ode 8 and 9 Heirmoi. The Heirmoi of Odes 8 (*"Пещь огненная иногда въ Вавулонѣ..."*) and 9 (*"Безначална Родителя и Господь..."*) frame the concluding glorification of the Incarnation, contrasting the Three Youths in the Babylonian furnace with the immaterial light revealed in Christ.
+[^53]: Folio 40r — Typikon Rubrics: Tone 2 Sunday Matins Ode 8 and 9 Irmoi. The Irmoi of Odes 8 (*"Пещь огненная иногда въ Вавулонѣ..."*) and 9 (*"Безначална Родителя и Господь..."*) frame the concluding glorification of the Incarnation, contrasting the Three Youths in the Babylonian furnace with the immaterial light revealed in Christ.
 [^54]: Folio 40v — Codicological Apparatus: Omission of Printed Folio 41. In this exemplar, printed Folio 42 (`мв҃`) immediately follows Folio 40v (`м`), omitting Folio 41 (`ма҃`) in the printed foliation numbering sequence. The liturgical text is strictly continuous without omission or lacuna between the conclusion of Tone 2 Sunday Matins Ode 9 on Folio 40v and the Sunday Praises (*"Всяко дыханіе..."*) on Folio 42r.
-[^55]: Folio 40v — Hymnographic Apparatus: Sunday Praises (Ainoi / Lauds) and Eastern Stichera. The Praises in Tone 2 open with the Resurrectional Stichera (*"Всяко дыханіе и вся тварь..."*), followed by the Anatolian (Eastern) Stichera recounting the Myrrh-bearing women at the sepulchre and the angelic proclamation of the Resurrection.
+[^55]: Folio 40v — Hymnographic Apparatus: Sunday Praises (Ainoi / Praises) and Eastern Stichera. The Praises in Tone 2 open with the Resurrectional Stichera (*"Всяко дыханіе и вся тварь..."*), followed by the Anatolian (Eastern) Stichera recounting the Myrrh-bearing women at the sepulchre and the angelic proclamation of the Resurrection.
 [^57]: Folio 42r — Typikon Rubrics: Sunday Vespers for Monday (Incipient Weekday Cycle). Following the Divine Liturgy Beatitudes, Folio 42r initiates Sunday evening Vespers for Monday (*"Въ Недѣлю, въ вечеръ, на Господи, воззвахъ..."*) with Penitential Stichera (*"Имѣяй благоутробія источникъ..."*) modeled on the Podoben *"Егда отъ древа"*.
 [^56]: Folio 42r — Liturgical Structure: Sunday Divine Liturgy Beatitudes (Makarismoi). Folio 42r introduces the Sunday Beatitudes in Tone 2 (*"Гласъ Ти приносимъ разбойничь..."*), commemorating the confession of the Good Thief and linking the Cross to Paradise.
 [^58]: Folio 42v — Hymnographic Apparatus: Monday Midnight Office and Vespers Stichera to the Bodiless Powers. The liturgical cycle transitions to the weekly commemoration of the Holy Angels and Bodiless Hosts (*"Престоли, Херувими, и Серафими..."*), invoking the nine angelic ranks as unceasing celebrants around the Divine Throne.
@@ -2508,11 +2508,11 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 [^63]: Folio 46v — Typikon Rubrics: Tuesday Matins Kathisma Sessional Hymns. Tuesday Matins continues the cycle of repentance while weaving in petitions to the Forerunner, Apostles, and Martyrs (*"Апостоли, Пророцы, и Мученицы..."*).
 [^64]: Folio 47r — Hymnographic Realia: Tuesday Matins Canon of Compunction and Canon to the Forerunner by Saint Joseph the Hymnographer. Tuesday Matins pairs the Penitential Canon of Compunction (*"Канонъ умиленія, Твореніе Іѡсифово"*, Heirmos *"Моѵсейскую пѣснь воспріимши..."*) with the Canon to the Holy Forerunner (*"Инъ канонъ Предтечи, Твореніе Іѡсифово"*, Heirmos *"Во глубинѣ потопи древле..."*).
 [^65]: Folio 49r — Paleographical Apparatus: Colophon and Transition to Tuesday Canon Odes 7–9. Folio 49r presents the concluding troparia of Ode 6 and the opening of Ode 7 for Tuesday Matins, bearing the catchword *"въ втор[окъ]"* indicating continuity into the completion of the Tuesday Matins hymnody in Cohort 6.
-[^66]: Folio 49v — Hymnographic Realia: Tuesday Matins Canon of Repentance and Canon to the Forerunner (Odes 8–9). Completing the Tuesday Matins hymnody begun in Cohort 5, Folio 49v presents Ode 8 with the Penitential Heirmos *"Въ купинѣ Мѡѵсею..."* (*"In the bush unto Moses..."*) and the second Canon to the Holy Forerunner (*"Пещь ѻгненна аногда въ Вавулѡнѣ..."*), meditating upon Saint John's baptism of Christ in the Jordan streams and entreating tears of repentance.
+[^66]: Folio 49v — Hymnographic Realia: Tuesday Matins Canon of Repentance and Canon to the Forerunner (Odes 8–9). Completing the Tuesday Matins hymnody begun in Cohort 5, Folio 49v presents Ode 8 with the Penitential Irmos *"Въ купинѣ Мѡѵсею..."* (*"In the bush unto Moses..."*) and the second Canon to the Holy Forerunner (*"Пещь ѻгненна аногда въ Вавулѡнѣ..."*), meditating upon Saint John's baptism of Christ in the Jordan streams and entreating tears of repentance.
 [^67]: Folio 50v — Typikon Rubrics: Tuesday Matins Aposticha and Beatitudes. Tuesday Matins concludes with penitential Aposticha (*"Содѣянныхъ моихъ зѡлъ помышляю..."*), the Martyrikon honoring the holy Martyrs as an unassailable wall of intercession, and the weekday Beatitudes (Blazhenna) with Troparia invoking the Thief's confession (*"Гласъ ти приноси разбойничь..."*).
 [^68]: Folio 50v — Hymnographic Structure: Tuesday Vespers for Wednesday (Precious Cross & Theotokos). Tuesday evening initiates the liturgical commemoration of the Precious Cross with Stichera at *"Lord, I call"* set to the celebrated Automelon / Podoben *"When from the Tree"* (*"Егда ѿ древа..."*), depicting the cosmic convulsions at the Crucifixion (the darkening of luminaries, earthquake, rending of the temple veil) paired with the Compassion of the Mother of God (Stavrotheotokia).
 [^69]: Folio 51v — Typikon Rubrics: Wednesday Matins Kathisma Sessional Hymns (Sedalna) of the Precious Cross. Following the first, second, and third poetic Kathismata of the Psalter, Wednesday Matins appoints Sessional Hymns honoring the Cross (*"Спасенїе содѣлалъ посредѣ земля, Христе Боже..."*), reflecting on Christ spreading His immaculate hands upon the Wood to gather the dispersed nations.
-[^70]: Folio 51v — Hymnographic Realia: Wednesday Matins Canons of the Precious Cross and Theotokos. Wednesday Matins features the Canon to the Precious and Life-Giving Cross composed by Saint Joseph the Hymnographer (*"Твореніе Їѡсифово"*, Heirmos *"Въ глубинѣ потопи древле..."*) interwoven with the Canon to the Most Holy Theotokos (Heirmos *"Грядѣте людїе, поемъ пѣснь..."*).
+[^70]: Folio 51v — Hymnographic Realia: Wednesday Matins Canons of the Precious Cross and Theotokos. Wednesday Matins features the Canon to the Precious and Life-Giving Cross composed by Saint Joseph the Hymnographer (*"Твореніе Їѡсифово"*, Heirmos *"Въ глубинѣ потопи древле..."*) interwoven with the Canon to the Most Holy Theotokos (Irmos *"Грядѣте людїе, поемъ пѣснь..."*).
 [^71]: Folio 54v — Typikon Rubrics: Wednesday Matins Aposticha and Beatitudes. Wednesday Matins concludes with the Aposticha of the Cross (*"Креста твоего древо, Христе Боже, древо животное показа намъ..."*) and the weekday Beatitudes commemorating the Crucifixion and Adam's redemption.
 [^72]: Folio 55r — Typikon Rubrics: Wednesday Vespers for Thursday (Holy Apostles & Saint Nicholas). Folio 55r bears a woodcut headpiece introducing Wednesday evening Vespers for Thursday, opening the weekly cycle dedicated to the Holy Apostles and Saint Nicholas of Myra with Stichera to the Podoben *"When from the Tree"* (*"Всю напоисте землю, якоже рѣки..."*).
 [^73]: Folio 55v — Typikon Rubrics: Thursday Matins Kathisma Sessional Hymns to the Apostles and Saint Nicholas. Thursday Matins appoints Sessional Hymns after each Kathisma praising the fishermen who caught the nations in the net of the Spirit (*"Иже оумꙋдривый ловца паче рыторовъ..."*), followed by the Martyrikon and Theotokion.
@@ -2520,10 +2520,10 @@ Root out with the axe of thy prayer, cutting down the instigator of the passions
 [^75]: Folio 58v — Typikon Rubrics: Thursday Matins Aposticha and Beatitudes. Concluding the Matins office of the Apostles and Saint Nicholas, the Aposticha celebrate the apostolic preachers whose names are magnified throughout the universe, followed by the Beatitudes commemorating their nets sweeping the earth.
 [^76]: Folio 59r — Typikon Rubrics: Thursday Vespers for Friday (Precious Cross and Stavrotheotokia). Folio 59r opens Thursday evening Vespers for Friday with a woodcut headpiece and the solemn Stichera of the Precious Cross (*"Сыне, къ кресту пригвожденъ бывъ..."*) and the heart-rending laments of the Virgin at the foot of the Cross (*Stavrotheotokia*).
 [^77]: Folio 59v — Typikon Rubrics: Friday Matins Kathisma Sessional Hymns (Sedalna) of the Precious Cross. Following the first, second, and third poetic Kathismata of the Psalter, Friday Matins appoints Sessional Hymns honoring the Crucifixion (*"Спасенїе содѣ́лалъ посредѣ́ землѧ̀, Хе҃ Бж҃е..."*), meditating upon Christ spreading His immaculate palms upon the Cross to gather the dispersed nations, paired with Stavrotheotokia evoking the Virgin Mother's bitter weeping at the sight of the Life of all dying upon the Tree.
-[^78]: Folio 60r — Hymnographic Realia: Friday Matins Canons to the Precious Cross and Theotokos. Folio 60r presents the Canon to the Precious and Life-Giving Cross composed by Saint Joseph the Hymnographer (*"Творе́ніе Їѡ́сифово"*, Heirmos *"Нетре́нꙋ, не ѡбы́чнꙋ..."* / *"Traversing the untrodden..."*), interweaving strophes to the Cross and holy Martyrs with the second Canon to the Most Holy Theotokos (Heirmos *"Грядѣ́те лю́дїе, пои́мъ..."* / *"Come, ye peoples, let us sing..."*).
+[^78]: Folio 60r — Hymnographic Realia: Friday Matins Canons to the Precious Cross and Theotokos. Folio 60r presents the Canon to the Precious and Life-Giving Cross composed by Saint Joseph the Hymnographer (*"Творе́ніе Їѡ́сифово"*, Heirmos *"Нетре́нꙋ, не ѡбы́чнꙋ..."* / *"Traversing the untrodden..."*), interweaving strophes to the Cross and holy Martyrs with the second Canon to the Most Holy Theotokos (Irmos *"Грядѣ́те лю́дїе, пои́мъ..."* / *"Come, ye peoples, let us sing..."*).
 [^79]: Folio 63r — Typikon Rubrics: Friday Matins Aposticha and Beatitudes. Friday Matins concludes with the Aposticha of the Cross (*"Крⷭтъ тво́й дре́во Хе҃ Бж҃е, дре́во живо́тное показа́лъ еси́ на́мъ..."*) and the weekday Beatitudes (Blazhenna) with Troparia commemorating the Crucifixion upon Golgotha, the Thief's confession, and the triumph over Hades.
 [^80]: Folio 63v — Typikon Rubrics: Friday Evening Vespers for Saturday (Commemoration of All Saints and the Departed). Friday evening initiates the weekly liturgical commemoration of All Saints, holy Martyrs, Hierarchs, Venerables, and the faithful departed, opening with a woodcut headpiece and Stichera at *"Lord, I call"* set to the Automelon / Podoben *"When from the Tree"* (*"Пло́ть предаю́ще ра́намъ..."*).
 [^81]: Folio 64r — Typikon Rubrics: Saturday Matins Kathisma Sessional Hymns (Sedalna). Following the first and second Kathisma readings of the Psalter, Saturday Matins appoints Sessional Hymns for the holy Martyrs, Apostles, Prophets, Hierarchs, and the Departed (*"Помяни́ Гдⷭи ꙗ́кѡ бл҃гъ рабы́ своѧ̀..."*), entreating peaceful rest for all who have fallen asleep in the hope of resurrection.
 [^82]: Folio 64r — Hymnographic Realia: Saturday Matins Canons to All Saints and the Departed. Folio 64r introduces the Canon to All Saints, Hierarchs, Venerable Fathers, and the Departed composed by Saint Joseph the Hymnographer (*"Творе́ніе Їѡ́сифово"*, Heirmos *"Моѵсе́йскꙋю пѣ́снь воспрїи́мши..."*), interwoven with the second Canon for the Dead (*"Дрꙋгі́й Кано́нъ оусо́пшымъ"*, Heirmos *"Непроходи́мо волня́щееся..."*).
-[^83]: Folio 67r — Typikon Rubrics: Saturday Matins Lauds (Ainoi) and Aposticha for the Departed (*Stichera Hymns for the Departed (Поко́инъ)*). Saturday Matins concludes with Stichera at the Praises praising the Martyrs whose relics are venerated by Kings and Hierarchs (quoting Psalm 115:6 [LXX 115:6 / MT 116:15]), followed by the funeral Aposticha (*"Стремле́нїе сме́ртное и тлю̀..."*) praying for the dead of the earth.
+[^83]: Folio 67r — Typikon Rubrics: Saturday Matins Praises (Ainoi) and Aposticha for the Departed (*Stichera Hymns for the Departed (Поко́инъ)*). Saturday Matins concludes with Stichera at the Praises praising the Martyrs whose relics are venerated by Kings and Hierarchs (quoting Psalm 115:6 [LXX 115:6 / MT 116:15]), followed by the funeral Aposticha (*"Стремле́нїе сме́ртное и тлю̀..."*) praying for the dead of the earth.
 [^84]: Folio 67v — Codicological Apparatus & Epigraphic Transition: Conclusion of Tone 2 (*"КОНЕ́ЦЪ ВТОРО́МУ ГЛА́Сꙋ"*) and Folio 68 Lacuna. Folio 67v marks the solemn conclusion of the Second Tone with a large decorative woodcut tailpiece. In this exemplar, Folio 68 is wanting (lacuna) between Folio 67v (Leaf p69 Left) and Folio 69r (Leaf p69 Right). The missing leaf originally contained the Saturday Liturgy dismissal and the opening of Tone 3 Little Vespers (Mala Vechirnia). Folio 69r begins directly with Tone 3 Saturday Great Vespers.

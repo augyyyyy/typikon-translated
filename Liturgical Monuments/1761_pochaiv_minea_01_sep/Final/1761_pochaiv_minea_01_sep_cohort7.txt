@@ -1,7 +1,7 @@
 === LEAF p61 === (Fol. 30r)
 The ranks of angels and of men, O unwedded Mother, praise thee unceasingly; for thou didst bear their Creator as an Infant in thine arms.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters: establish me, O Christ, upon the rock of Thy commandments; for there is none holy beyond Thee, O Thou Who alone lovest mankind.
 
@@ -19,7 +19,7 @@ Thou didst cast down the wiles of the enemy, O sufferer, thy mind having been es
 
 Co-ever-existing with the Father and sharing His throne, God the Word, desiring to renew the forefather, hypostatically assumed him from thee, O pure one, having found thee, His Mother, as a rampart for all.[^102]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.
 
@@ -37,7 +37,7 @@ The gods whom ye serve, having mouths, speak not, O Eudoxius, thou didst cry alo
 
 Grant us cleansing of our sins of ignorance, as Thou art sinless, and give peace unto Thy world, O God, by the prayers of her that bare Thee.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Enlighten us by Thy commandments, O Lord, and by Thy high arm grant Thy peace unto us, O Thou Who lovest mankind.
 
@@ -59,7 +59,7 @@ I fear neither sword nor fire, Eudoxius cried unto the tormentor: for behold, I 
 
 Heal the infirmity of my passions, O pure one, having accounted me worthy of thy visitation; and grant me health by thy supplications.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Cleanse me, O Savior, for many are my iniquities, and lead me up from the depth of evils, I pray; for unto Thee have I cried, and hear me, O God of my salvation!
 
@@ -81,7 +81,7 @@ May we be delivered from grievous transgressions by thy prayers, O pure Mother o
 
 Having gathered another wealth, and having brought it unto the poor, thou didst disperse it and gavest thy bread unto the hungry; and for this cause, having acquired incorruptible life, thou didst shine forth by the confession of Christ. Therefore, having acted manly and suffered lawfully, thou didst receive from God the crown of thy labors, O passion-bearer Eudoxius. Entreat Christ God to grant remission of sins unto those who honor thy holy memory with love.[^111]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Children coming from Judea in Babylon of old trampled underfoot the flame of the furnace by their faith in the Trinity, singing: Blessed art Thou, O God of our fathers!
 
@@ -103,7 +103,7 @@ Kindled with the love of divine longing, O martyr Eudoxius, thou didst loathe th
 
 Desiring to renew him who fell through deceit, the all-good God is incarnate and born of the Virgin, and deifies humanity.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Sevenfold did the Chaldean tyrant madly kindle the furnace for the godly; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supreme exalt Him unto all ages!
 
@@ -121,7 +121,7 @@ Thou didst destroy the noetic serpent by the aid of the heavenly King, O gloriou
 
 The Thrice-radiant Godhead shining in a single beam from one three-hypostatic nature: the unoriginate Begetter, the Word consubstantial with the Father, and the co-reigning Spirit of one essence: ye children, bless; ye priests, hymn; ye people, supreme exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Heaven was astonished thereat, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens. Therefore the ranks of angels and men magnify thee as the Mother of God.
 
@@ -162,7 +162,7 @@ Woe is me, my sweetest Child! What are these things? Thou sufferest unjustly, O 
 
 *At Matins, both Canons of the Octoechos, without the martyrs; and the Canon of the Archangel on 6, whose acrostic is: "I sing of the first of the bodiless minds: Joseph." Tone 4.*[^125]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 I will open my mouth, and it will be filled with the Spirit, and I will pour forth a word unto the Queen and Mother, and I will appear radiantly keeping festival, and I will joyfully sing her wonders.
 
@@ -178,7 +178,7 @@ Anticipating the heavenly minds in spirit, O Michael, thou hast been given most 
 
 O all-immaculate Virgin, who art the majesty of angels and the help of men: do thou help me who sail upon the sea, ever falling into the tempest of sin and being in peril.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Not in wisdom, nor in power, nor in wealth do we boast, but in Thee, the Father's hypostatic Wisdom, O Christ; for there is none holy beyond Thee, O Thou Who lovest mankind.
 
@@ -214,7 +214,7 @@ O hope of Christians, all-holy Virgin, Whom beyond mind and word thou didst bear
 
 Beholding the Lamb and Shepherd hanging dead upon the Wood, the spotless Ewe-lamb wept and spoke, crying out maternally: How shall I endure Thy descent beyond words, O my Son, and Thy voluntary passions, O all-good God?[^134]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 He Who sits in glory upon the throne of the Godhead, Jesus the most divine, came upon a light cloud, and with an incorruptible hand saved those who cry: Glory to Thy power, O Christ!
 
@@ -230,7 +230,7 @@ We magnify the Creator and Lord of all, Who out of compassion gave us the radian
 
 In spirit, O Virgin, the one who was divinely manifested through the Spirit spoke of old of the most glorious wonder of thy childbirth, seeing thee most clearly as the overshadowed mountain, from which the Holy God came forth, being incarnate.[^138]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 The ungodly shall not see Thy glory, O Christ; but waking early out of the night, we hymn Thee, O Only-begotten One, the radiance of the Father's glory
 
@@ -251,7 +251,7 @@ Adorned with grace is thy divine temple; for having come into it, O Michael, chi
 
 God showed thee to be higher than the noetic angels, having taken up His abode in thy womb, O pure and all-immaculate one; Whom do thou ever entreat to have compassion upon those who hymn thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Prefiguring the three-day burial, the Prophet Jonah prayed in the belly of the sea monster: Deliver me from corruption, O Jesus, King of powers!
 
@@ -279,7 +279,7 @@ Thou hast said in Thy scriptures, O Lover of mankind, that the multitude of ange
 === LEAF p68 === (Fol. 33v)
 hosts.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 Thou Who in the fire didst save Thy Children of Abraham, and didst slay the Chaldeans whom justice righteously snared: O highly praised Lord God of our fathers, blessed art Thou!
 
@@ -295,7 +295,7 @@ Being fair, all-comely, and God-beholding, Thou wast a leader beyond mind of the
 
 Truly seeing the co-ever-existing Word of the great Mind ineffably and dreadfully taking up His abode in thee, O Virgin, the Archangel Gabriel cried aloud: Rejoice, blessed throne of the Most High!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Almighty Deliverer of all, having descended, Thou didst bedew those who practiced piety in the midst of the flame, and didst teach them to sing: All ye works, bless and hymn the Lord!
 
@@ -311,7 +311,7 @@ As good helmsmen, O Archangels, save my soulish ship from the storm of sins, fal
 
 The divine archangel, having appeared as the adorner of the bride, cried unto thee: Rejoice, unwedded Bride of God, glory of angels, and salvation and protection of men!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Eve through the disease of disobedience introduced the curse; but thou, O Virgin Mother of God, through the bud of thy pregnancy didst blossom forth blessing unto the world: therefore we all magnify thee.
 

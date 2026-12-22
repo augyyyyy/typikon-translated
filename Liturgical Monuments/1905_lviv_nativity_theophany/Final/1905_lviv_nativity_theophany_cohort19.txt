@@ -119,8 +119,8 @@ come that they might have life, and that they might have it more abundantly. I a
 Grace was poured out upon thy lips, venerable father, and thou becamest a shepherd of Christ's Church, teaching the rational sheep to believe in the consubstantial Trinity in one Godhead.[^603]
 
 *Canon.*[^604]
-*The Heirmos twice; and Troparia on 4.*
-*Tone 2. Ode 1. — Heirmos:*[^605]
+*The Irmos twice; and Troparia on 4.*
+*Tone 2. Ode 1. — Irmos:*[^605]
 Come, ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He brought out of Egyptian bondage, for He has been glorified.[^606]
 
 *Troparia of the Circumcision:*
@@ -132,7 +132,7 @@ voluntary poverty; for on this day Thou wast circumcised in the flesh according 
 Christ accepts circumcision on the eighth day of His nativity; and today He folds up the shadow, shining forth the light of the new grace.[^608]
 
 *Another Canon of the Hierarch Basil, on 8.*[^609]
-*Tone and Heirmos the same.*
+*Tone and Irmos the same.*
 It were fitting for thy voice to come, O Basil, unto those who desire to begin thy praises; but O father, receiving our supplication, bestow grace bountifully upon us.[^610]
 
 Thou didst walk the harsh path of the virtues, and didst attain unto the smooth and unopposed heavenly ascent, and becamest a pattern unto all, O Basil.[^611]

@@ -8,7 +8,7 @@ Thou hast found unstolen wealth, an abiding and unfailing dignity, and hast rece
 *Theotokion:*
 Having conceived, O Virgin, the Son Who is ever understood as co-abiding with the Unoriginate Father, thou didst give birth unto Him incarnate, to save those who cry in faith: Blessed is the God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Creation is recognized as free, and the sons of light who were formerly darkened; the ruler of darkness alone groans. Now let the former wretched whole heritage of the nations earnestly bless the Author.[^1200]
 
 *Troparion of the Feast:*
@@ -17,7 +17,7 @@ The three God-seers, bedewed in the fire and illuminated with three all-radiant 
 *Troparion of the Feast:*
 Let every earthly nature be made white, being led up now from the fall unto heaven; for washed by flowing streams, it hath escaped from former sins through the Word by Whom all things are preserved, being most radiantly cleansed.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Sevenfold the Chaldean tormentor furiously kindled the furnace for the pious; but seeing them saved by a higher power, he cried unto the Creator and Redeemer: Ye youths, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
 *Troparion of the Saint:*
@@ -35,7 +35,7 @@ Raise up my soul, which is slain by falls, through thy martyr's boldness, by a d
 *Theotokion:*
 Rejoice, thou through whom we have found eternal joy! Rejoice, thou who didst loose Eve's grief, turning Adam's lamentation into brightness! Rejoice, thou who didst give birth unto God incarnate, O Virgin Mother of God, mediatress of the faithful who supremely exalt thee unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Beyond the mind are the marvels of thy childbearing, O all-pure Bride, blessed Mother! By whom having obtained all-perfect salvation, we worthily praise thee as Benefactress, bringing as a gift a song of thanksgiving.
 
 *Troparion of the Feast:*
@@ -44,7 +44,7 @@ We have learned what was shown unto Moses by the bush; come, let us behold the t
 *Troparion of the Feast:*
 Anointing and perfecting human nature, O King without beginning, by communion with the Spirit, having washed it with pure streams and from darkness, Thou hast put the exalted arrogance to shame, to restore it now unto an unceasing life.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Every hearing was awestruck at the ineffable condescension of God: how the Most High willingly came down even unto the flesh, being made man from a virgin's womb. Therefore we the faithful magnify the all-pure Mother of God.
 
 *Troparion of the Saint:*
@@ -140,7 +140,7 @@ O God of our fathers, Who dealest ever with us according to Thy meekness, take n
 When Thou wast baptized in the Jordan, O Lord, the worship of the Trinity was made manifest; for the voice of the Parent bore witness unto Thee, calling Thee His beloved Son, and the Spirit in the form of a dove confirmed the certainty of the word. O Christ God Who hast appeared and enlightened the world, glory to Thee!
 
 *The Office of the Venerable Marcian is chanted at Compline.*
-*Canon, Tone 4. Ode 1. Heirmos:*
+*Canon, Tone 4. Ode 1. Irmos:*
 Let us all sing a song of victory unto God, Who hath wrought marvelous wonders with an high arm, and saved Israel: for He is glorified!
 
 *Troparion of the Saint:*
@@ -152,7 +152,7 @@ Christ, being baptized, cleanses our weakness that had rotted through passions; 
 *Theotokion:*
 Thou didst remain a Virgin after childbearing, for thou didst give birth unto God, Whom the great Forerunner baptized in the streams of the Jordan with great trembling, O all-pure Mother of God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Let my heart be established in Thy will, O Christ God, Who didst establish the second heaven above the waters, and didst found the earth upon the waters, O All-Powerful One!
 
 *Troparion of the Saint:*
@@ -169,7 +169,7 @@ Thou didst build a sacred church for the godly-wise Anastasia,[^1217] adorning i
 *Theotokion:*
 He Who was born of thee, O Ever-Virgin, as He is tender-hearted, drowns the sin of the forefather in the river Jordan; Whom the Forerunner, having been commanded to baptize, was in dread.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Foreseeing through the Spirit the incarnation of the Word, O Prophet Habakkuk, thou didst preach, crying aloud: "When the years draw near, Thou shalt be known; when the time is come, Thou shalt show Thyself. Glory to Thy power, O Lord!"[^1218]
 
 *Troparion of the Saint:*
@@ -184,7 +184,7 @@ Thy life, adorned with the beauty of divine virtues, enlightens the faithful; an
 *Theotokion:*
 Thou didst give birth unto the Wellspring of salvation, Christ, Who sanctifies the fountains by His baptism; Whom Jordan seeing turned back with fear, and John baptizing was dismayed, O pure, all-hymned Virgin!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Grant us Thy peace, O Son of God, for other than Thee we know no God; Thy Name we name, for Thou art the God of the living and of the dead.[^1221]
 
 *Troparion of the Saint:*
@@ -202,7 +202,7 @@ Thou didst pacify the turmoils of the passions, O venerable one, through thy min
 *Theotokion:*
 A Virgin after childbearing hast thou appeared, truly pure, for thou didst give birth unto God, Whom John washes in the waters of the Jordan, unto the renewal of the world.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Imitating the Prophet Jonah, I cry aloud: Deliver my life from corruption, O Good One, and save me, O Savior of the world, who cry: Glory to Thee!
 
 *Troparion of the Saint:*
@@ -220,7 +220,7 @@ O Virgin, thou dost suckle the Nourisher of all, Whom the Forerunner seeing leap
 *Sessional Hymn, Tone 8, Podoben: "Of Wisdom" (Премꙋ́дрости):*
 Having searched the sacred Scriptures from childhood, O God-bearer Marcian, thou didst shine forth divinely, preaching the Son and Word of piety as consubstantial with the Father, and the Divine Spirit as sharing His throne. Therefore thou didst refute the impiety of Arius and Macedonius,[^1226] and didst make clear the faith to be glorified in orthodox manner. Pray unto Christ God to grant remission of sins unto those who honor thy memory with love.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 By an image in the furnace, O Savior, the fire neither touched nor distressed Thy youths; then the three, as with one mouth, sang and blessed, saying: Blessed is the God of our fathers!
 
 *Troparion of the Saint:*
@@ -236,7 +236,7 @@ The flaming sword that guards the Tree of Life grants its back unto thee, O wise
 *Theotokion:*
 Without burning thy womb, Christ is born in a godly manner of thee, O pure one; Whom John seeing cried aloud: "Jesus is baptized, the salvation and redemption of the faithful!"
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Whom the angels and all the hosts dread as Creator and Lord, hymn, ye priests; glorify, ye youths; bless, ye people, and supremely exalt Him unto all ages!
 
 *Troparion of the Saint:*
@@ -251,7 +251,7 @@ Thou didst acquire self-mastery and unceasing prayer, elevating humility, and tr
 *Theotokion:*
 Thou containest beyond understanding Him Who cannot be contained, O Virgin; Whom when the Forerunner was about to baptize, he cried in dread and trembling: "Being Fire, O Christ, burn me not, who hymn Thee with love!"
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The life-receiving, ever-flowing fountain, the light-bearing lamp of grace, the living temple, the all-pure tabernacle, more spacious than heaven and earth, the Mother of God, we the faithful magnify!
 
 *Troparion of the Saint:*
@@ -289,7 +289,7 @@ The time of redemption: Christ hath appeared unto us in the river Jordan! Come, 
 *Glory... Both now... the same.*
 
 *Canon of the Feast on 6, and of the Saints, two canons.*
-*Canon of the Feast, Tone 2. Ode 1. Heirmos:*
+*Canon of the Feast, Tone 2. Ode 1. Irmos:*
 He uncovered the bottom of the deep, and leads His own on dry land, having covered the adversaries therein, the Lord mighty in battles: for He is glorified![^1232]
 
 *Troparion of the Feast:*

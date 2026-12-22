@@ -8,7 +8,7 @@ As Thou hast brought forth the Creator and King of all, O all-immaculate, pure M
 
 I weep for myself when I come to the recollection of my many transgressions and of the unquenchable fire; and I pray: Grant me time for repentance, O all-immaculate one!
 
-*Ode 5. Heirmos: Early in the morning we cry unto Thee, O Lord...* [^264]
+*Ode 5. Irmos: Early in the morning we cry unto Thee, O Lord...* [^264]
 
 Perceiving Thee lifted up upon the Stone, O Christ, the stones were split, and the foundations of the earth were shaken.
 
@@ -26,7 +26,7 @@ Swords cut your bodies in pieces, but the spirit of divine love ye held uncut, O
 
 Beholding the Master lifted up upon the Cross, weeping, she cried aloud, the Virgin Mother all-immaculate.
 
-*Another Canon, same Heirmos:*
+*Another Canon, same Irmos:*
 
 Having received wounds over all my body through sins, heal me, O Sovereign Lady, by the herb of thy tender mercy!
 
@@ -36,7 +36,7 @@ Have mercy and show compassion, O Sovereign Lady, upon my soul, and deliver me f
 
 Look upon me and give ear, O Sovereign Lady, unto my voice, and by my supplication deliver me from eternal torment.
 
-*Ode 6. Heirmos: The abyss hath surrounded me...*
+*Ode 6. Irmos: The abyss hath surrounded me...*
 
 === LEAF p262 ===
 
@@ -62,7 +62,7 @@ A sword pierced Thy heart, O all-immaculate one (Luke 2:35), when Thou didst beh
 
 ...and His divine side being pierced with a spear.
 
-*Another Canon, same Heirmos:*
+*Another Canon, same Irmos:*
 
 An abyss of transgressions hath surrounded me, casting me down, O pure one, into the depth of despair; therefore lead me up from the nethermost hades, who glorify thee.
 
@@ -72,7 +72,7 @@ Purify, O Lover of mankind, by the prayers of her who purely gave Thee birth, an
 
 Departing from communion in evil deeds, yet ever grieving my Master with falsehood, O all-immaculate Sovereign Lady, do thou grant me amendment!
 
-*Ode 7. Heirmos: In the furnace of fire...* [^265]
+*Ode 7. Irmos: In the furnace of fire...* [^265]
 
 That we might be delivered from voluptuous sin...
 
@@ -96,7 +96,7 @@ With voluntary impulse daring unto suffering, the passion-bearers showed themsel
 
 After childbirth, O pure one, even as before childbirth, thou remainest; for God was thy Child, that He might deify mankind.
 
-*Another Canon, same Heirmos:*
+*Another Canon, same Irmos:*
 
 O pure Mother of God, despise me not who ever flee with faith beneath thy protection.
 
@@ -108,7 +108,7 @@ Drying up the pasture of my passions, grant me to pour forth drops of tears, O M
 
 Unto thee do I flee in faith, and thee do I invoke, O pure one; deliver me, O Virgin, from eternal fire.
 
-*Ode 8. Heirmos: Him Who from the Father before the ages...* [^266]
+*Ode 8. Irmos: Him Who from the Father before the ages...* [^266]
 
 O exceedingly good One Who healest the curse of the tree by the Tree, and pourest forth deliverance unto mankind: Thee do we hymn, O Savior, and Thee do we glorify unto ages of ages!
 
@@ -128,7 +128,7 @@ The glorious passion-bearers, flashing forth like the sun, dispelled the clouds 
 
 As a bridal conductor unto Thee, O Virgin, Gabriel was sent, crying aloud unto Thee: Rejoice, O most radiant palace of Christ the King of all, dwelling wherein He deified mankind!
 
-*Another Canon, same Heirmos:*
+*Another Canon, same Irmos:*
 
 Being in perplexity of both heart and mind, not fearing the chastisement of Gehenna, I sin unceasingly; but do thou, O Virgin, resolve my perplexity, and deliver me from fire!
 
@@ -142,7 +142,7 @@ Since Thy prayer is never put to shame, O all-immaculate...
 
 By bodily sicknesses, and passionate tumults, and cruel wounds of soul I am grievously consumed; O Thou who alone didst give birth to the Benefactor, make me whole by Thy supplications!
 
-*Ode 9. Heirmos: Thee Who beyond mind...* [^267]
+*Ode 9. Irmos: Thee Who beyond mind...* [^267]
 
 The strength and dominion of the enemy was taken away, O only mighty Lord, when Thou wast lifted up upon the Cross, and didst bathe Thy fingers in blood thereon.
 
@@ -162,7 +162,7 @@ The enemies were wounded with wounds when they smote you with manifold torments,
 
 Light hath shone forth unto us from Thee, O pure one, even Christ; and being crucified, He enlightened all creation and drove away ignorant darkness.
 
-*Another Canon, same Heirmos:*
+*Another Canon, same Irmos:*
 
 Grant me tears of repentance, O all-immaculate one, that I may weep for my cruel and unacceptable deeds before the arrival of the end of my life.
 
@@ -316,7 +316,7 @@ Truly all things are vanity, and life is but a shadow and a dream (Ecclesiastes 
 
 From the heart and from the depths of my being do I ever send sighs unto thee; I pray for thy favorable intercession, O all-immaculate one: have mercy on my passionate soul, entreat the merciful God to deliver me from judgment and the lake of fire, O only blessed one!
 
-*Canon to the Holy Martyrs, Hierarchs, and Venerable Monks, Tone 6. Ode 1. Heirmos: He Who marvelously drowned Pharaoh...* [^273]
+*Canon to the Holy Martyrs, Hierarchs, and Venerable Monks, Tone 6. Ode 1. Irmos: He Who marvelously drowned Pharaoh...* [^273]
 
 With enlightened mind ye enlightened those in darkness, and putting to shame the impious tormentors, O martyrs, ye clearly became victors and arrived unto the unwaning light.
 
@@ -336,6 +336,6 @@ O Christ, Who in the beginning didst fashion man from the earth: we pray Thee, g
 
 More holy than the Cherubim and Seraphim wast Thou shown to be, O pure one, having given birth to the Creator of creation; unceasingly pray Him to show compassion unto Thy servants who glorify Thee.
 
-*Another Canon for the Departed, Tone 8 [Tone 6], Ode 1. Heirmos: Having traversed the water...* [^274]
+*Another Canon for the Departed, Tone 8 [Tone 6], Ode 1. Irmos: Having traversed the water...* [^274]
 
 Imitating Christ's death by death, and His Passion by passions...

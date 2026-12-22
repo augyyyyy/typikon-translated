@@ -5,7 +5,7 @@
 
 *Troparion:* A Virgin after childbearing: He Who dwelt in thee, O Virgin, and was born of thee without seed, the Word, yet remained with the Father; and in childbearing He preserved thee a Virgin, as Master and Creator.
 
-*Resurrection Canon, Tone 4. Ode 5. Heirmos:*
+*Resurrection Canon, Tone 4. Ode 5. Irmos:*
 
 Thou, O Lord, art my light, come into the world, a holy Light turning from the darkness of ignorance those who sing praise unto Thee in faith!
 
@@ -15,7 +15,7 @@ Thou, O Lord, art my light, come into the world, a holy Light turning from the d
 
 *Theotokion:* Thee as an invincible weapon against enemies do we set forth; thee as the fortress and hope of our salvation do we possess, O Bride of God!
 
-*Another Canon to the Cross. Heirmos: All things were astonished...*
+*Another Canon to the Cross. Irmos: All things were astonished...*
 
 *Troparion:* Senseless Hades received Thee wholly into his mouth, seeing Thee nailed upon the Tree and pierced with a spear, thinking Thee a mere man without living soul; but his teeth were crushed by Thy divine might! He beheld the temple of Thy body destroyed, yet the tomb corrupted [Thee] not, being laid therein by Thine own will; he took both into his grasp, soul and...
 
@@ -24,7 +24,7 @@ Thou, O Lord, art my light, come into the world, a holy Light turning from the d
 
 *Theotokion:* Fulfilled and brought to an end were the prophetic sayings: for thou, O Virgin, without knowing a man's bed, didst receive in thy womb God Who is over all, and didst give birth unto the ageless Son, granting peace unto all that sing praise unto thee!
 
-*Another Canon to the Mother of God. Heirmos: Arisen...*
+*Another Canon to the Mother of God. Irmos: Arisen...*
 
 *Troparion:* As a house of glory, and the holy mountain of God, a Bride, a bridal chamber, a temple of sanctification, God the Savior lived in thee, making us upright and all-immaculate.
 
@@ -32,7 +32,7 @@ Thou, O Lord, art my light, come into the world, a holy Light turning from the d
 
 *Troparion:* The virginal womb put to shame the tyrant's mind; for as an Infant He touched with His hand the asp's soul-destroying den, and cast down the proud apostate, subduing him under the feet of our faithful Prince!
 
-*Ode 6. Heirmos: I shall sacrifice unto Thee with a voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that mercifully flowed from Thy side!*
+*Ode 6. Irmos: I shall sacrifice unto Thee with a voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that mercifully flowed from Thy side!*
 
 *Troparion:* Thou didst ascend upon the Cross, having girded Thyself with power, grappling with the tyrant; casting him down from the heights, Thou didst raise Adam up together with Thee by Thine invincible might!
 
@@ -43,7 +43,7 @@ Thou, O Lord, art my light, come into the world, a holy Light turning from the d
 === LEAF p103 ===
 ...marvels more marvelous, that as a Virgin in thy womb thou didst unwedded receive the Word Who holds all things together, containing Him without constraint![^114]
 
-*Another Canon to the Cross. Heirmos: I shall sacrifice...*
+*Another Canon to the Cross. Irmos: I shall sacrifice...*
 
 *Troparion:* The senseless one opened his throat and swallowed me, enlarging his jaws; but having descended, O Christ, Thou didst bring up my life, O Lover of mankind!
 
@@ -51,7 +51,7 @@ Thou, O Lord, art my light, come into the world, a holy Light turning from the d
 
 *Theotokion:* A dwelling of the unapproachable Light of the Godhead wast thou shown forth, O pure Maiden, which the heavenly ranks cannot behold without trembling!
 
-*Another Canon to the Mother of God. Heirmos: The same.*
+*Another Canon to the Mother of God. Irmos: The same.*
 
 *Troparion:* Of old the deceitful serpent took me captive and put me to death through my foremother Eve; but now He that fashioned me, for thy sake hath recalled me from corruption!
 
@@ -59,7 +59,7 @@ Thou, O Lord, art my light, come into the world, a holy Light turning from the d
 
 *Theotokion:* O all-praised, the thought of the Apostles and praise of martyrs, the fair and marvelous proclamation of prophets: together with them pray that we be delivered from every affliction!
 
-*Ode 7. Heirmos: In the furnace of fire the Abrahamite children of old, burned rather with longing for piety than with the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!*
+*Ode 7. Irmos: In the furnace of fire the Abrahamite children of old, burned rather with longing for piety than with the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!*
 
 *Troparion:* Unto incorruption was mankind led up by the divine shed Blood, singing with thanksgiving: Blessed art Thou in the temple of Thy...
 
@@ -70,7 +70,7 @@ Thou, O Lord, art my light, come into the world, a holy Light turning from the d
 
 *Theotokion:* Rejoice, consecrated divine dwelling of the Most High! For through thee was joy given unto those that cry unto thee, O Mother of God: Blessed art thou among women, O all-immaculate Sovereign Lady!
 
-*Another Canon to the Cross. Heirmos: They served not the creature...*
+*Another Canon to the Cross. Irmos: They served not the creature...*
 
 *Troparion:* Humbled upon the Tree, O Christ, pouring out Thy blood upon the earth, Thou didst cast down the adversary: O all-praised God of our fathers, blessed art Thou!
 
@@ -78,7 +78,7 @@ Thou, O Lord, art my light, come into the world, a holy Light turning from the d
 
 *Trinity Troparion:* Following the divine word, we glorify one Godhead in three Persons indivisible, in one flame: O all-praised God of our fathers, blessed art Thou!
 
-*Another Canon to the Mother of God. Heirmos: ...*
+*Another Canon to the Mother of God. Irmos: ...*
 
 *Troparion:* Virginal love draws me unto singing, the fire within my heart, to sing unto the Virgin Mother: Blessed art thou...
 
@@ -86,7 +86,7 @@ Thou, O Lord, art my light, come into the world, a holy Light turning from the d
 
 *Theotokion:* Thou wast shown forth as the orient of the noetic Sun Who appeared bodily, enlightening all, O Mother of God, Sovereign Lady ever-blessed!
 
-*Ode 8. Heirmos: Daniel, stretching out his hands, stopped the yawning mouths of lions in the pit; and the children, lovers of piety, having girded themselves with virtue, quenched the power of fire...*
+*Ode 8. Irmos: Daniel, stretching out his hands, stopped the yawning mouths of lions in the pit; and the children, lovers of piety, having girded themselves with virtue, quenched the power of fire...*
 
 === LEAF p105 ===
 ...crying aloud: Bless the Lord, all ye works of the Lord, praise the Lord![^116]
@@ -97,7 +97,7 @@ Thou, O Lord, art my light, come into the world, a holy Light turning from the d
 
 *Theotokion:* Thou alone among all generations wast shown forth, O Virgin, all-pure Mother; thou wast the habitation of the Godhead, O all-immaculate, unconsumed by the fire of the divine Light: therefore do all of us bless thee, O Mary, Bride of God!
 
-*Another Canon to the Cross. Heirmos: The Children...*
+*Another Canon to the Cross. Irmos: The Children...*
 
 *Troparion:* Beholding the unjust slaying, creation wept in terror, the sun was clothed in darkness; and we unceasingly cry aloud unto Thee: Bless the Lord, all ye works of the Lord, praise the Lord!
 
@@ -105,7 +105,7 @@ Thou, O Lord, art my light, come into the world, a holy Light turning from the d
 
 *Trinity Troparion:* Knowing one God... we proclaim Thee the Word of the unoriginate Father... the Holy Spirit as Witness, worshiping the Trinity together: Bless the Lord!
 
-*Another Canon to the Mother of God. Heirmos: The same.*
+*Another Canon to the Mother of God. Irmos: The same.*
 
 *Troparion:* He that fashioned thee from the rib of Adam is incarnate of thy virginity, singing unto Whom...
 
@@ -116,7 +116,7 @@ Thou, O Lord, art my light, come into the world, a holy Light turning from the d
 
 *Troparion:* The Children equal in number, O Savior... the virginal company trampled the flame, the youths crying: Bless the Lord!
 
-*Ode 9. Heirmos: A cornerstone was cut out from an unhewn mountain, from thee, O Virgin, even Christ, Who hath joined together the separated natures: therefore rejoicing do we magnify thee, O Mother of God!*
+*Ode 9. Irmos: A cornerstone was cut out from an unhewn mountain, from thee, O Virgin, even Christ, Who hath joined together the separated natures: therefore rejoicing do we magnify thee, O Mother of God!*
 
 *Troparion:* Restoring me wholly, O Savior, having endured crucifixion in the flesh, O Christ, only Merciful One!
 
@@ -124,7 +124,7 @@ Thou, O Lord, art my light, come into the world, a holy Light turning from the d
 
 *Trinity Troparion:* The unity of the divine essence in three Hypostases: the unoriginate Father, the Word, and the divine Spirit do we praise, the incarnate Word, one God in two natures!
 
-*Another Canon to the Cross. Heirmos: As an animate ark...*
+*Another Canon to the Cross. Irmos: As an animate ark...*
 
 *Troparion:* Thou didst ascend, O Christ, upon the Tree of the Cross, and didst call all nations, willing to save the corrupt nature of Adam; therefore with thanksgiving we cry unto Thee: Glory to Thy Crucifixion, O Lord!
 
@@ -135,7 +135,7 @@ Thou, O Lord, art my light, come into the world, a holy Light turning from the d
 
 *Theotokion:* Through thee, O pure Mother of God, have we known the God of all, and we have become sons of the Most High, ever crying unto thee: Rejoice, thou that art full of grace, the Lord is with thee!
 
-*Another Canon to the Mother of God. Heirmos: The same.*
+*Another Canon to the Mother of God. Irmos: The same.*
 
 *Troparion:* Passing as a lily clothed in purity, O most pure one, by the Holy Spirit, shining in the midst of thorns and filling with fragrance those who sincerely magnify thee!
 

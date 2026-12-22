@@ -1,6 +1,6 @@
 [^836]: Ascension Ode 8 Katavasia: the 1642 Slozka prescribes "Him who was begotten of the Father before the ages, the Son and God...", with the alternative option from the Iambic Pentecost Canon: "He that burst forth from the womb..." (Slavonic: Разве́рзе ᲂу҆тро́бꙋ; Greek: Ἔρρηξε γαστρός).
-[^837]: Heirmos of the Resurrection Canon in Tone 6, Ode 9 (1 Kings 19:11–12; 1 Timothy 6:16).
-[^838]: Heirmos of the Canon of the Ascension in Tone 5, Ode 9 ("Thee who art beyond mind and word, Mother of God...").
+[^837]: Irmos of the Resurrection Canon in Tone 6, Ode 9 (1 Kings 19:11–12; 1 Timothy 6:16).
+[^838]: Irmos of the Canon of the Ascension in Tone 5, Ode 9 ("Thee who art beyond mind and word, Mother of God...").
 [^839]: Katavasia of Ascension Ode 9 ("Thee who art beyond mind and word..."), with alternative option from the Iambic Pentecost Canon ("Strange and marvelous is the Virgin's womb...").
 [^840]: Tenth Resurrection Matins Exapostilarion (John 21:1–14).
 [^841]: Concluding line of the Ascension Theotokion / Exapostilarion at Matins, continued from leaf p371.
@@ -24,9 +24,9 @@
 [^859]: Typikon rubric terminating the liturgical commemoration of the Holy Fathers of the First Council at Sunday Vespers, and maintaining the Afterfeast of the Ascension through Friday.
 [^860]: Prosomoion model: Tone 8, "Of wisdom" (Slavonic: Премꙋ́дрости; Greek: Τὴν Σοφίαν καὶ Λόγον).
 [^861]: Prosomoion model: Tone 6, "The Angelic Powers" (Slavonic: А҆́гг҃льскїя си́лы; Greek: Αἱ ἀγγελικαὶ δυνάμεις).
-[^862]: Heirmos of the Ascension Canon, Tone 1, Ode 1 ("Thy victorious right hand...", Exodus 15:6).
-[^863]: Heirmos of the Ascension Canon, Tone 1, Ode 8 ("Him who in the unoriginate light of the Father...", Daniel 3:57–88).
-[^864]: Heirmos of the Ascension Canon, Tone 1, Ode 9 ("The image of thy pure childbearing...", Luke 1:46–55).
+[^862]: Irmos of the Ascension Canon, Tone 1, Ode 1 ("Thy victorious right hand...", Exodus 15:6).
+[^863]: Irmos of the Ascension Canon, Tone 1, Ode 8 ("Him who in the unoriginate light of the Father...", Daniel 3:57–88).
+[^864]: Irmos of the Ascension Canon, Tone 1, Ode 9 ("The image of thy pure childbearing...", Luke 1:46–55).
 [^865]: Prosomoion model: Tone 4, "Being called from on high" (Slavonic: Зва́нный свы́ше; Greek: Ὁ ἐξ ὑψίστου κληθείς).
 [^866]: Leaf 344 (`тм҃д`, physical leaf p349) contains the Idiomelon Sticheron of the Ascension in Tone 5 ("Come, ye faithful, let us praise the Ascension...").
 [^867]: Prosomoion model: Tone 6, "Having risen on the third day" (Slavonic: Тридне́венъ въскре́слъ є҆сѝ; Greek: Τριήμερος ἀνέστης).
@@ -37,9 +37,9 @@
 [^872]: Prosomoion model: Tone 2, "O House of Ephratha" (Slavonic: До́ме є҆ѵфра́ѳовъ; Greek: Οἶκος τοῦ Ἐφραθᾶ).
 [^873]: Psalm 46:2.
 [^874]: Psalm 46:6.
-[^875]: Heirmos of the Triodion Canon, Tone 2, Ode 2 ("See, see that I am God...", Deuteronomy 32:39).
-[^876]: Heirmos of the Triodion Canon, Tone 2, Ode 8 ("Refusing to worship the golden image...", Daniel 3:57–88).
-[^877]: Heirmos of the Triodion Canon, Tone 2, Ode 9 ("Every tongue is at a loss to praise thee as is meet...", Luke 1:46–55).
+[^875]: Irmos of the Triodion Canon, Tone 2, Ode 2 ("See, see that I am God...", Deuteronomy 32:39).
+[^876]: Irmos of the Triodion Canon, Tone 2, Ode 8 ("Refusing to worship the golden image...", Daniel 3:57–88).
+[^877]: Irmos of the Triodion Canon, Tone 2, Ode 9 ("Every tongue is at a loss to praise thee as is meet...", Luke 1:46–55).
 [^878]: Prosomoion model: Tone 1, "As noble among the martyrs" (Slavonic: Ꙗ҆́кѡ до́блѧ; Greek: Ὡς γενναῖον ἐν μάρτυσιν).
 [^879]: Idiomelon Sticheron of the Ascension in Tone 4 ("When Thou wast taken up in glory, O Christ God...").
 [^880]: Prosomoion model: Tone 1, "Joy of the heavenly ranks" (Slavonic: Небе́снымъ чи́номъ; Greek: Τῶν οὐρανίων ταγμάτων).
@@ -52,10 +52,10 @@
 [^887]: Psalm 46:2.
 [^888]: Psalm 46:6.
 [^889]: Leaf 344 (`тм҃д`, physical leaf p349) contains the Idiomelon Sticheron of the Ascension in Tone 5 ("Come, ye faithful, let us praise the Ascension...").
-[^890]: Heirmos of the Triodion Canon, Tone 3, Ode 3 ("Thou art the confirmation of those who flee unto Thee, O Lord...", 1 Samuel 2:2 / 1 Kings 2:2 LXX).
-[^891]: Heirmos of the Triodion Canon, Tone 3, Ode 8 ("In the unquenchable fire...", Daniel 3:57–88).
+[^890]: Irmos of the Triodion Canon, Tone 3, Ode 3 ("Thou art the confirmation of those who flee unto Thee, O Lord...", 1 Samuel 2:2 / 1 Kings 2:2 LXX).
+[^891]: Irmos of the Triodion Canon, Tone 3, Ode 8 ("In the unquenchable fire...", Daniel 3:57–88).
 [^892]: Song of the Three Holy Children (Daniel 3:57).
-[^893]: Heirmos of the Triodion Canon, Tone 3, Ode 9 ("A new and divine marvel...", Luke 1:46–55).
+[^893]: Irmos of the Triodion Canon, Tone 3, Ode 9 ("A new and divine marvel...", Luke 1:46–55).
 [^894]: Prosomoion model: Tone 4, "Thou hast given a sign" (Slavonic: Да́лъ є҆сѝ зна́менїе; Greek: Ἔδωκας σημείωσιν).
 [^895]: Leaf 348 (`тм҃и`, physical leaf p353) contains the Idiomelon Sticheron of the Ascension in Tone 1 ("Thine angels, O Lord, said unto the apostles...").
 [^896]: Prosomoion model: Tone 2, "O House of Ephratha" (Slavonic: До́ме є҆ѵфра́ѳовъ; Greek: Οἶκος τοῦ Ἐφραθᾶ).
@@ -67,4 +67,4 @@
 [^902]: Psalm 46:2.
 [^903]: Psalm 46:6.
 [^904]: Cross-reference to the Sessional Hymn of the Ascension appointed after the Polyeleos / Kathismata on the day of the feast.
-[^905]: Heirmos of the Ascension Canon, Tone 4, Ode 4 ("He that sits in glory upon the throne...", Habakkuk 3:2).
+[^905]: Irmos of the Ascension Canon, Tone 4, Ode 4 ("He that sits in glory upon the throne...", Habakkuk 3:2).

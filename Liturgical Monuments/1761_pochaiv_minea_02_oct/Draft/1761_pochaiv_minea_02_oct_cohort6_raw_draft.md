@@ -13,7 +13,7 @@ When the undefiled Ewe beheld her Lamb of His own will being led unto the slaugh
 Having learned goodness and being sober in all things, clothed with a good conscience as befits a sacred minister, thou didst draw ineffable mysteries from the chosen vessel; and having kept the faith, thou didst finish an equal course, O hieromartyr Hierotheus:[^91] pray unto Christ God that our souls may be saved.
 
 *Glory, now and ever, Theotokion or Stavrotheotokion:*
-*At Matins, both Canons of the Octoechos, and the Canon of the Saint on 4. Whose acrostic is: We honor thy light-bearing memory, O all-blessed one. A composition of Theophanes. Tone 8. Ode 1. Heirmos:*[^92]
+*At Matins, both Canons of the Octoechos, and the Canon of the Saint on 4. Whose acrostic is: We honor thy light-bearing memory, O all-blessed one. A composition of Theophanes. Tone 8. Ode 1. Irmos:*[^92]
 Having passed through the water as if it were dry land, and having escaped from the evil of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!
 
 *Troparion:*
@@ -29,7 +29,7 @@ Wounded by spiritual love and by divine words, unto the Master of all in the kno
 *Theotokion:*
 Having become the God-befitting receptacle of the unwaning Light, O pure Virgin: cleanse me from the defilements of every sin and from corruptions, as thou art good.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Lord, Supreme Architect of the heavenly vault and Builder of the Church, do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind!
 
 *Troparion:*
@@ -59,7 +59,7 @@ Fervent protectress and invincible, sure and unashamed hope, rampart and shelter
 *Stavrotheotokion:*
 Beholding Thee upon the Cross, O Christ, hanging of Thine own will in the midst of thieves, Thy Mother, maternally torn in her inward parts, cried aloud: O sinless Son, how art Thou unjustly nailed to the Cross as an evildoer, wishing as the tender-hearted One to make alive the race of mankind?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing; Who, without leaving the bosom of the Father, didst visit our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind![^95]
 
 *Troparion:*
@@ -74,7 +74,7 @@ Clearly beholding divine things most brightly, O father, far surpassing all the 
 *Theotokion:*
 Thou, O all-pure one, didst give birth unto the uncontainable God Who contained Himself within thy womb; as a pure maiden adorned with virginal brightnesses, O all-blessed one; therefore as the true Theotokos do we piously praise thee, and we all glorify thy childbirth.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Why hast Thou cast me away from Thy face, O unwaning Light, and an alien darkness has covered me, the wretched one? But turn me back, and direct my paths toward the light of Thy commandments, I pray Thee!
 
 *Troparion:*
@@ -92,7 +92,7 @@ Shining with most abundant rays by supernatural illumination, by the assurance o
 *Theotokion:*
 Without knowing man, O Virgin, thou didst conceive from virginal blood the Word Who is uncircumscribed by the nature of the Godhead, Who for the sake of us men contained Himself, fashioned beyond word and law and nature, O Maiden.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are my iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and give ear unto me, O God of my salvation!
 
 *Troparion:*
@@ -113,7 +113,7 @@ As an unshakable pillar, O Hierotheus, thou wast not terrified by the threats of
 *Ikos:*
 Obeying Thy law, O Christ, Thy disciples, proclaiming unto all among the Gentiles the word of Thy divine coming, ordain the faithful as pastors and preachers in all the churches; therefore they appointed him also as pastor, whom Thou didst choose from infancy, and having enlightened him as blameless before Thee, and having willed to raise him unto this, and having entrusted Thy flock unto him, Thou didst show him forth as a witness of Thy Kingdom, praying for all of us.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 At the condescension of God, the fire was put to shame in Babylon of old; therefore the youths in...
 
 === LEAF p55 ===
@@ -131,7 +131,7 @@ Known as a Unity in the Godhead, thou didst theologize upon the Trinity in Perso
 *Theotokion:*
 Beyond the laws of nature, O Virgin Mother, thou didst give birth unto the Sovereign of all things visible and intelligible, O pure one, Whom we hymn, crying in harmony: Blessed is the God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Chaldean tyrant furiously heated the furnace sevenfold for the pious;[^98] but having seen them saved by a higher power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye people, supreme exalt Him unto all ages!
 
 *Troparion:*
@@ -147,7 +147,7 @@ Most abundant grace filled thee with most divine inspiration and tested love of 
 My soul, slain by sins and harmed by venomous biting, O all-pure one, do thou raise up to cry aloud, having without wedlock and beyond nature given birth unto God Who is able to make all things alive: Ye children, bless; ye priests, hymn; ye people, supreme exalt Him unto all ages!
 
 === LEAF p56 === (Fol. 27)
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Heaven was dismayed thereat, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the hierarchies of angels and men magnify thee as the Theotokos!
 
 *Troparion:*
@@ -195,7 +195,7 @@ Thy lamb Charitina, O Jesus, cries aloud with a great voice: Thee, my Bridegroom
 === LEAF p58 === (Fol. 28)
 ...in Thee; and I die for Thee, that I may also live with Thee; but as a blameless sacrifice accept me who have lovingly sacrificed myself unto Thee; by her prayers, as Thou art merciful, save our souls![^103]
 
-*At Matins, both Canons of the Octoechos, and the Canon of the Saint on 4. Whose acrostic is: With love I sing the grace of Charitina. Joseph. Tone 4. Ode 1. Heirmos:*[^104]
+*At Matins, both Canons of the Octoechos, and the Canon of the Saint on 4. Whose acrostic is: With love I sing the grace of Charitina. Joseph. Tone 4. Ode 1. Irmos:*[^104]
 Having traversed the watery deep of the Red Sea with dryshod feet, ancient Israel of old, by the cross-shaped hands of Moses, conquered the power of Amalek in the wilderness.[^105]
 
 *Troparion:*
@@ -210,7 +210,7 @@ Knowing Thee, O Master, to be lifted up upon the Cross, Thy glorious martyr endu
 *Theotokion:*
 A spacious dwelling of the divine nature wast thou, O pure Mother of God; therefore Charitina, loving thee and having virgin-like followed after thee, is brought unto thy Son.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and refuge, and confirmation!
 
 *Troparion:*
@@ -237,7 +237,7 @@ Joseph marveled, beholding that which was beyond nature, and he pondered in his 
 *Stavrotheotokion:*
 Beholding upon the Cross the Lamb born seedlessly of her, pierced with a spear, the Virgin and Ewe, wounded with the arrows of grief, cried out, exclaiming painfully: What is this new mystery? How dost Thou die, Who alone art the Lord of life? Therefore arise, raising up the fallen forefather!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her order, worthily crying: Glory to Thy power, O Lord![^107]
 
 *Troparion:*
@@ -252,7 +252,7 @@ Thy heart being inflamed with desire for the Bridegroom, O valiant-minded one, b
 *Theotokion:*
 Thou didst give birth unto the incarnate Word of God, O pure Mother of God; Whom Charitina having most warmly loved, set herself in battle array against fire and manifold torments.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, my Lord, art come into the world as a light, a holy Light turning from the dark gloom of ignorance those who hymn Thee in faith!
 
 *Troparion:*
@@ -267,7 +267,7 @@ Prefiguring Thy nails and slaughter, O Lord, I endure the pain of heated spikes,
 *Theotokion:*
 An earthly mind cannot understand thy supernatural conception, O Virgin Mother and Maiden; for thou didst give birth unto God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side![^111]
 
 *Troparion:*
@@ -285,7 +285,7 @@ Having found thee, O Virgin, to be her strength and confirmation, Charitina the 
 *Kontakion, Tone 2, Podoben: "Seeking the highest" (Вы́шнихъ и҆щя̀):*
 Having confirmed thy soul with faith by a strong mind, O Charitina, thou didst openly put to shame the adversary that taunted thee, and didst stand before Christ, O all-blessed one; wearing a purple robe of thy blood, and ever rejoicing with the angels, pray for us, O passion-bearer![^113]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace, the Abrahamic youths, scorched rather by love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord![^114]
 
 *Troparion:*

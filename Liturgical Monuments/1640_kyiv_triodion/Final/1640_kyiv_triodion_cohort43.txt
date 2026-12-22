@@ -69,7 +69,7 @@ My son, keep the laws of thy father, and forsake not the instruction of thy moth
 *After the 1st Trisagion, Troparion: Apostles, Prophets: Glory: Remember, O Lord: Both now: Theotokion: Holy Mother: look on Saturday, the same. After the 2nd Trisagion: Have mercy on us, O Lord: After "It is truly meet": after the Trisagion, Kontakion: With the Saints give rest: (see fol. 40)[^1211]. Glory... Both now: Kontakion: To thee, the Champion Leader: look on the Saturday of the Akathist. But if it be a Temple of the Mother of God: Glory... Both now: Kontakion of the Temple.*
 
 *If the Finding of the Precious Head of the Forerunner, or the Forty Martyrs, occur on the Second, Third, or Fourth Saturday of the Fast:*  
-*On Friday evening, as always, without change. But at Compline on Friday we sing the Four-Ode Canon of the Saturday. At Matins, the entire service of the saint according to custom, and the Polyeleos. Canons: in the Oktoechos on 4, Temple with Heirmoi on 4, and Forerunner on 6. Katavasia: I will open my mouth: And the rest of the service, see the Typikon. Great Doxology. At the Liturgy, the service of the day and of the Forerunner.*
+*On Friday evening, as always, without change. But at Compline on Friday we sing the Four-Ode Canon of the Saturday. At Matins, the entire service of the saint according to custom, and the Polyeleos. Canons: in the Oktoechos on 4, Temple with Irmoi on 4, and Forerunner on 6. Katavasia: I will open my mouth: And the rest of the service, see the Typikon. Great Doxology. At the Liturgy, the service of the day and of the Forerunner.*
 
 === LEAF p426 ===
 ## Saturday of the Second Week of Great Lent
@@ -94,18 +94,18 @@ My son, keep the laws of thy father, and forsake not the instruction of thy moth
 
 *Then the Sessional hymns for the departed: Rest, O our Savior: and its Theotokion (see fol. 34)[^1214]. And a reading from the Hexaemeron of Chrysostom, the first book. Then Psalm 50.*
 
-*And we sing the Canon: from the Menaion of the saint with the Heirmos on 6. We sing the Heirmos once, and 2 Troparia. And of the Saint whose Temple it is, on 4. (If it be a Temple of Christ, or of the Mother of God, we sing the Canon of the Temple with the Heirmos on 6, and from the Menaion of the saint on 4.) And in the Oktoechos on 4, until Ode 6. The Biblical Odes are not chanted from the beginning.*
+*And we sing the Canon: from the Menaion of the saint with the Irmos on 6. We sing the Irmos once, and 2 Troparia. And of the Saint whose Temple it is, on 4. (If it be a Temple of Christ, or of the Mother of God, we sing the Canon of the Temple with the Irmos on 6, and from the Menaion of the saint on 4.) And in the Oktoechos on 4, until Ode 6. The Biblical Odes are not chanted from the beginning.*
 
 *From Ode 6, the Four-Ode Canons come in, and the Canons of the Temple and the Oktoechos are omitted.*
 
-*And the Canons are sung thus: from the Menaion with the Heirmos on 6. And the Heirmos is said for the day that has begun, and the second Troparion, and we keep the verses, and...*
+*And the Canons are sung thus: from the Menaion with the Irmos on 6. And the Irmos is said for the day that has begun, and the second Troparion, and we keep the verses, and...*
 
 === LEAF p427 ===
-*...we begin from: "Then were they in haste," since the Heirmos and one Troparion are sung without verse. And of the Temple, on 4. From Ode 6 the Four-Ode Canons begin, and the Odes are sung according to the order. The Sixth Ode of the Psalter we do not say, but we sing it all in the refrains. The Canons from the Menaion of the saint precede with the Heirmos on 6. We place at Ode 6: from "The waters were poured out." And at Ode 7: from "Blessed art Thou, O Lord God of our fathers." Likewise also at Ode 8: from "Bless, all ye fowls." So also at Ode 9: from "The oath which He sware unto Abraham."*
+*...we begin from: "Then were they in haste," since the Irmos and one Troparion are sung without verse. And of the Temple, on 4. From Ode 6 the Four-Ode Canons begin, and the Odes are sung according to the order. The Sixth Ode of the Psalter we do not say, but we sing it all in the refrains. The Canons from the Menaion of the saint precede with the Irmos on 6. We place at Ode 6: from "The waters were poured out." And at Ode 7: from "Blessed art Thou, O Lord God of our fathers." Likewise also at Ode 8: from "Bless, all ye fowls." So also at Ode 9: from "The oath which He sware unto Abraham."*
 
 *Four-Ode Canon, by Kyr Joseph, whose acrostic is: "This song is of Joseph." The Biblical Odes are chanted.*
 
-*Tone 8. Ode 6. Heirmos:* I will pour out my prayer unto the Lord, and to Him will I declare my sorrows, for my soul is filled with evils, and my life hath drawn near unto Hades, and like Jonah I pray: Lead me up from corruption, O God!
+*Tone 8. Ode 6. Irmos:* I will pour out my prayer unto the Lord, and to Him will I declare my sorrows, for my soul is filled with evils, and my life hath drawn near unto Hades, and like Jonah I pray: Lead me up from corruption, O God!
 
 *Troparion:* The saints, because of their manifold torments, were vouchsafed, O Savior, to cast down many myriads of enemies, and obtained many of Thy good things: through their prayers, since Thou art good, cleanse mine abundant transgressions!
 
@@ -115,7 +115,7 @@ My son, keep the laws of thy father, and forsake not the instruction of thy moth
 
 *Theotokion:* Strengthen me, O Maiden, to fast and to depart from every sin, who ineffably gavest birth to the mighty and sinless Word incarnate, and grant me, O all-immaculate one, a cleansing tear for my defilements!
 
-*Another Heirmos, by Kyr Theodore the Studite. For both choirs, by one in order. Tone 3:* The depth of passions hath risen against me...
+*Another Irmos, by Kyr Theodore the Studite. For both choirs, by one in order. Tone 3:* The depth of passions hath risen against me...
 
 === LEAF p428 ===
 *Troparion:* As we celebrate the memory of the Martyrs divinely, O lovers of the Martyrs, come, let us rejoice, crowning them with hymns, and blessing Christ the Arbiter of the contest!
@@ -141,12 +141,12 @@ My son, keep the laws of thy father, and forsake not the instruction of thy moth
 
 *Troparion for the Departed:* Thou Who art to judge the world with all, before myriads of Angels: vouchsafe them that have fallen asleep in faith to stand uncondemned before Thee, O all-compassionate One!
 
-*Heirmos [Katavasia]:* The depth of passions hath risen against me, and the tempest of contrary winds: but preventing me, save me, O Savior, and deliver me from corruption, even as Thou didst save the Prophet from the beast! (Jonah 2:1–11).
+*Irmos [Katavasia]:* The depth of passions hath risen against me, and the tempest of contrary winds: but preventing me, save me, O Savior, and deliver me from corruption, even as Thou didst save the Prophet from the beast! (Jonah 2:1–11).
 
 *Then, the litany for the departed. Kontakion: With the saints give rest: Oikos: Thou alone art immortal: (see fol. 40)[^1216]. And we read the Prologue. Ode 7.*
 
 === LEAF p429 ===
-*Tone 8. Ode 7. Heirmos:* The Hebrew children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying: Blessed art Thou, O Lord God, forever!
+*Tone 8. Ode 7. Irmos:* The Hebrew children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying: Blessed art Thou, O Lord God, forever!
 
 *Troparion:* With showers of your blood, O glorious ones, ye quenched the flame of deceit: deliver us from the fire to come, O passion-bearers of the Lord, by your prayers unto Christ!
 
@@ -156,7 +156,7 @@ My son, keep the laws of thy father, and forsake not the instruction of thy moth
 
 *Theotokion:* A hymn I offer unto thee, O Virgin: despise me not who am held fast by evils, but grant me, O pure one, perfect amendment through fasting and a life of goodly conduct!
 
-*Another Heirmos. Tone 3:* The flame was transformed into dew...
+*Another Irmos. Tone 3:* The flame was transformed into dew...
 
 *Troparion:* Accounting fire, sword, and wild beasts as sweetness, O passion-bearers, ye astonished your murderers, singing unto the God of our fathers!
 
@@ -181,9 +181,9 @@ My son, keep the laws of thy father, and forsake not the instruction of thy moth
 
 *Troparion for the Departed:* Knowing the deeds of men, do Thou Who art God give rest unto those who have departed unto Thee in faith, pardoning their voluntary and involuntary transgressions!
 
-*Heirmos [Katavasia]:* Thou Who didst dew the flame of the furnace, and didst save the Children unconsumed: blessed art Thou forever, O Lord God of our fathers!
+*Irmos [Katavasia]:* Thou Who didst dew the flame of the furnace, and didst save the Children unconsumed: blessed art Thou forever, O Lord God of our fathers!
 
-*Tone 8. Ode 8. Heirmos:* The conquerors of the tyrant and the flame, having by Thy grace kept Thy commandments exceedingly, the Children cried out: Bless the Lord, all ye works of the Lord, and exalt Him above all forever!
+*Tone 8. Ode 8. Irmos:* The conquerors of the tyrant and the flame, having by Thy grace kept Thy commandments exceedingly, the Children cried out: Bless the Lord, all ye works of the Lord, and exalt Him above all forever!
 
 *Troparion:* Having endured kinds of torments in the weakness of the flesh, ye were revealed as physicians to the sick, O passion-bearers: therefore I cry out: heal my ailing soul during this time of the fast for the sake of repentance!
 
@@ -193,6 +193,6 @@ My son, keep the laws of thy father, and forsake not the instruction of thy moth
 
 *Theotokion:* Ezekiel foresaw thee as the closed gate, O pure one, who openest the gates of repentance unto all who despair: therefore I pray thee, open the paths that lead unto that rest! (Ezek. 44:2).
 
-*Another Heirmos, by Kyr Theodore. Tone 3:* From the unoriginate Father...
+*Another Irmos, by Kyr Theodore. Tone 3:* From the unoriginate Father...
 
 *Troparion:* Having diversely endured wounds from many arrows, some being consumed by fire, and others burned...

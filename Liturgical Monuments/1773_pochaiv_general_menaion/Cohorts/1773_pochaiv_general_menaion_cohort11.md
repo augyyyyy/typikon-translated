@@ -105,7 +105,7 @@ O Good One, Who for our sake wast born of the Virgin, and didst endure crucifixi
 By outpourings of tears ye quenched the burning of carnal pleasures; and having kindled the desire of divine longing, ye loved Christ the King, to be united without passion unto Him: therefore now ye have entered understandingly into the bridal chamber, to pray unto the Lover for those who honor you!  
 *If thou celebratest with the Polyeleos:*  
 *Canon of the Mother of God on 4, and of the Venerable Women on 8.*  
-*Tone 8, Ode 1. Heirmos:*[^523]  
+*Tone 8, Ode 1. Irmos:*[^523]  
 The charioteer Pharaoh did the wonderworking staff of Moses once drown of old, striking crosswise and dividing the sea; but it saved the fleeing people of Israel as they traveled on foot, chanting a song unto God.  
 *Troparion 1:*  
 Through carnal weakness ye cast down the strong enemy, and ye ever draw near unto God, O venerable women, praying that He grant saving strength unto us all!  
@@ -115,7 +115,7 @@ Ye were wounded by the Bridegroom's beauty, and after Him ye clave according to 
 Having withered carnal beauties with ascetic labors, ye adorned your souls: and with Christ the Bridegroom ye entered into radiant bridal chambers, O venerable ones!  
 *Theotokion:*  
 Thy womb was shown forth as a light-resembling bridal chamber, O Virgin, for the sake of mercy, of the Lord Who was bodily incarnate of thee, and Who enlightened all things with the beams of the knowledge of God!  
-*Ode 3. Heirmos:*[^524]  
+*Ode 3. Irmos:*[^524]  
 O Lord, Maker of the vault of heaven and Builder of the Church: do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind!  
 *Troparion 1:*  
 Ye despised bodily beauties, O most honorable ones, and accounted fleeting glory as a dream: but in humility and fasting ye sought God, O God-blessed ones!  
@@ -135,7 +135,7 @@ Having taken up Christ's Cross upon your shoulders, ye followed Him with ascetic
 We have known the Father's Word, Christ our God, Who was incarnate of thee, O Virgin Mother of God, only pure one, only blessed one: therefore unceasingly hymning thee, we magnify thee!  
 *Cross-Theotokion:*  
 She who in the latter times bare in the flesh Him Who was begotten of the unoriginate Father, beholding Thee hanging upon the Cross, O Christ, cried aloud: Woe is me, O most beloved Jesus! How art Thou, Who art glorified as God by angels, now willingly crucified by lawless men, O Son? I hymn Thee, O Long-suffering One!  
-*Ode 4. Heirmos:*[^525]  
+*Ode 4. Irmos:*[^525]  
 I have heard, O Lord, the mystery of Thy dispensation, I understood Thy works, and I glorified Thy Godhead.  
 *Troparion 1:*  
 The venerable women behold the all-pure beauty of their beloved Bridegroom, having withered carnal beauty through self-restraint.  
@@ -145,7 +145,7 @@ Having cast off slumber from the eyelids of the soul, O sacred women, ye put to 
 Your radiant festival, shining with the light of God the Spirit, enlightens our souls, who honor you with faith, O venerable ones!  
 *Theotokion:*  
 Having loved Thee, O Lord, Who wast incarnate of the most pure Virgin, the venerable ones ran after the fragrance of Thy myrrh, being wounded by Thy divine love!  
-*Ode 5. Heirmos:*[^526]  
+*Ode 5. Irmos:*[^526]  
 Why hast Thou cast me off from Thy presence, O never-setting Light, and an alien darkness has covered me, the wretched one? But turn me back, and unto the light of Thy commandments direct my paths, I pray Thee!  
 *Troparion 1:*  
 Loosing all infirmities by the power of the Holy Spirit, ye drive away painful gloom with the marvelous beams of your wonders; and unto the great light of the heavenly kingdom ye guide the faithful, O all-honorable ones!  
@@ -155,7 +155,7 @@ Having died unto the world, ye inherited immortal life, and were counted worthy 
 Scorning fleeting and decaying life, and leaving it unto those upon earth, ye bound yourselves with spiritual love, O blessed ones: therefore now ye dwell where the habitations of the righteous are!  
 *Theotokion:*  
 God the Word of God willingly took up His abode in an unwedded womb, and was seen as man, Who preserved thee as a virgin, O all-pure one: Whom the maidens desiring, followed Him in asceticism by a radiant life!  
-*Ode 6. Heirmos:*[^527]  
+*Ode 6. Irmos:*[^527]  
 I shall pour out my prayer unto the Lord, and unto Him shall I declare my griefs, for my soul is filled with evils, and my life has drawn near unto Hades; and like Jonah I pray: Lead me up from corruption, O God!  
 *Troparion 1:*  
 Having acquired self-restraint and a humble heart, vigilance with almsgiving, understanding and faith, and perfect love, O sacred women, ye became a temple of God, and an inexhaustible fountain of wonders!  
@@ -174,7 +174,7 @@ I know thee to be the intercessor of life and a steadfast guardian, O Virgin, wh
 Having worn out your bodies with fasting, and entreating the Creator with watchful prayers for your sins, that ye might receive perfect forgiveness; and having received divine remission and the heavenly kingdom: entreat Christ God for us all!  
 *Ikos:*  
 O Thou Who shuttest the abyss and openest it; Who liftest up water in the clouds and givest rain upon the face of the earth: do Thou, O God, grant unto my barren soul well-ordered speech for the opening of my lips, and clear utterance unto a stammering tongue, that I may worthily hymn Thy venerable ones, whom Thou Thyself hast glorified: for for Thy sake they despised the fair things of this world, and wore out their flesh, and by Thy might conquered the devil, and received from Thee crowns of endurance; and now, standing in the heavens with all the saints, they entreat unceasingly for us all!  
-*Ode 7. Heirmos:*[^528]  
+*Ode 7. Irmos:*[^528]  
 The children who came down from Judea in Babylon once trampled upon the furnace's flame by faith in the Trinity, chanting: O God of our fathers, blessed art Thou!  
 *Troparion 1:*  
 Having through love exchanged decaying glory for incorruptible glory, O venerable ones, whereof enjoying evermore, rejoicing and making merry they chant: Blessed is the God of our fathers!  
@@ -184,7 +184,7 @@ Having appeared as many-lighted stars, enlightening the souls of the faithful wi
 Ye appeared as a river of healing, drowning the sea of passions of those who strive to be saved: Blessed is the God of our fathers!  
 *Theotokion:*  
 Deliver my wretched soul from the bonds of sin, O Mother of God, and yoke me unto the perfect love of God, that with faith I may glorify thee and chant unto ages!  
-*Ode 8. Heirmos:*[^529]  
+*Ode 8. Irmos:*[^529]  
 Having become conquerors of the tyrant and the flame by Thy grace, strictly attending unto Thy commandments, the children cried: Bless the Lord, all ye works of the Lord!  
 *Troparion 1:*  
 By reason, O virgins, ye subjected senseless passions, and unto the Word the Bridegroom ye were spiritually united, chanting: Bless the Lord, all ye works of the Lord, and exalt Him above all unto ages!  
@@ -194,7 +194,7 @@ Having been crucified unto the world, and wounded by divine love, O sacred virgi
 By mind, O venerable ones, ye conquered foolish desires, and unto the Word the Bridegroom ye were betrothed without blemish, O honorable ones, chanting: Bless the Lord, all ye works of the Lord, and exalt Him above all unto ages!  
 *Theotokion:*  
 Having given birth unto Jesus incarnate from thy pure blood, O all-pure Virgin Mother, thou hast gathered all virgins together, crying with them: Bless the Lord, all ye works of the Lord, and exalt Him above all unto ages!  
-*Ode 9. Heirmos:*[^530]  
+*Ode 9. Irmos:*[^530]  
 Truly we confess thee to be the Mother of God, who are saved by thee, O pure Virgin, magnifying thee with the bodiless choirs.  
 *Troparion 1:*  
 Fair ewe-lambs, and God-proclaiming turtledoves, and swallows...
@@ -308,7 +308,7 @@ As the all-immaculate bride of the Creator, as the unwedded Mother of the Delive
 *Written at the Aposticha, Glory.*  
 *If thou celebratest with the Polyeleos:*  
 *Canon of the Mother of God on 4, and of the Venerable-Martyr on 8.*  
-*Tone 8, Ode 1. Heirmos:*[^555]  
+*Tone 8, Ode 1. Irmos:*[^555]  
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone is gloriously glorified.  
 *Troparion 1:*  
 Unto those who honor this thy light-bearing memory, O God-wise one, grant me enlightenment, driving away the darkness of my soul!  

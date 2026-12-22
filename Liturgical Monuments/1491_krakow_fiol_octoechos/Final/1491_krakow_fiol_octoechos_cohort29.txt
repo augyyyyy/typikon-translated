@@ -7,7 +7,7 @@
 
 *Martyricon:* Following the Passion of the Master, the choirs of martyrs, being nailed upon the tree, lift up their hands together; and their feet are stretched out for torments, guided along divine paths!
 
-*Another Canon to the Most Holy Theotokos. Ode 5. Heirmos: Rising early from the night...*
+*Another Canon to the Most Holy Theotokos. Ode 5. Irmos: Rising early from the night...*
 
 *Troparion 1 (Theotokos):* Shining brightly in purity, thou becamest the receptacle of God, O all-hymned one; for thou alone wast shown forth unto the Merciful One, bearing Him in thine arms as an Infant!
 
@@ -22,9 +22,9 @@
 
 *Katavasia:* Rising early from the night, enlighten us, we pray, and guide us in Thy commandments, and teach us, O Savior, to do Thy will!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
-*Heirmos:* Jonah was seized, but not held fast in the belly of the whale; bearing the image of Thee Who didst suffer and wast given over to burial, he came forth from the monster as from a bridal chamber, and cried out unto the watch: Ye that observe vanity and lies have forsaken your own mercy!
+*Irmos:* Jonah was seized, but not held fast in the belly of the whale; bearing the image of Thee Who didst suffer and wast given over to burial, he came forth from the monster as from a bridal chamber, and cried out unto the watch: Ye that observe vanity and lies have forsaken your own mercy!
 
 *Troparion 1 (Cross):* Stretching out Thy hands of old in the image of the Cross, as on a pillar the Most High appeared unto us, delivering mankind from the ancient curse; Thou didst pour forth life and incorruption: Thee, O Savior, the only Creator, we glorify!
 
@@ -32,7 +32,7 @@
 
 *Martyricon:* Sheltered by the Cross, O archers, ye pulled down the deceitful walls, and removed unto the city on high, adorned with a victorious crown; therefore we call you blessed!
 
-*Another Canon to the Most Holy Theotokos. Ode 6. Heirmos: The lowest abyss...*
+*Another Canon to the Most Holy Theotokos. Ode 6. Irmos: The lowest abyss...*
 
 *Troparion 1 (Theotokos):* Great Moses among the Prophets prefigured thee: ark and table, lampstand and vessel of manna, symbolically revealing the incarnation of the Most High Who is of thee, O Virgin Mother!
 
@@ -49,9 +49,9 @@
 
 *Kontakion of the Cross, Tone 4, Podoben: "Thou Who wast lifted up upon the Cross" (Вознесыйся на Крестъ):* Thou Who wast lifted up upon the Cross of Thine own will, grant Thy compassions unto Thy new community that is named after Thee, O Christ God; make glad our faithful rulers by Thy power, granting them victories over their adversaries, having Thine alliance, a weapon of peace, an invincible trophy!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
-*Heirmos:* An ineffable wonder: He that delivered the holy children from the flame in the furnace, is laid breathless in a new tomb, for the salvation of us who sing: Blessed art Thou, O God our Deliverer!
+*Irmos:* An ineffable wonder: He that delivered the holy children from the flame in the furnace, is laid breathless in a new tomb, for the salvation of us who sing: Blessed art Thou, O God our Deliverer!
 
 *Troparion 1 (Cross):* When the Hebrew council condemned Thee upon the Cross, the earth, beholding Thee, was terrified; the sun hid its light, and the saints in darkness, seeing it, sang: Blessed art Thou, O God our Deliverer!
 
@@ -62,7 +62,7 @@
 
 *Martyricon:* Binding all day long the malice [of the tyrants], O all-lauded ones, ye endured rivers of wounds and unjust deaths, desiring the life on high, singing: Blessed art Thou, O God our Deliverer!
 
-*Another Canon to the Most Holy Theotokos. Ode 7. Heirmos: Destructive darkness...*
+*Another Canon to the Most Holy Theotokos. Ode 7. Irmos: Destructive darkness...*
 
 *Troparion 1 (Theotokos):* Thou wast shown forth as the resting place of the divine nature, thou alone blessed one; for God Who sits upon the shoulders of the Cherubim, thou didst bear in thine arms, crying: Blessed is the God of our fathers!
 
@@ -72,9 +72,9 @@
 
 *Katavasia:* Having heard the song of the holy children in the fiery furnace, Thou didst cool the flame, O Savior: Blessed art Thou, O Lord God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
-*Heirmos:* Be astonished and fear, O heaven, and let the foundations of the earth be shaken! For behold, He Who dwells in the highest is numbered among the dead, and takes up His abode in a small tomb: ye children, bless; ye priests, sing; and supremely exalt Him throughout all ages!
+*Irmos:* Be astonished and fear, O heaven, and let the foundations of the earth be shaken! For behold, He Who dwells in the highest is numbered among the dead, and takes up His abode in a small tomb: ye children, bless; ye priests, sing; and supremely exalt Him throughout all ages!
 
 *Troparion 1 (Cross):* Thou drinkest the cup, O Christ, which in gall [Thou wast offered] in the Passion on the Cross; Thou pourest forth forgiveness from Thy life-bearing side unto those deadened through the rib [of Adam], crying and singing: Ye children, bless; ye priests, sing; and supremely exalt Him throughout all ages!
 
@@ -85,7 +85,7 @@
 
 *Martyricon:* Precious before the Lord was your death shown forth, O martyrs of Christ; partakers of many sufferings were ye, and partakers of the passionless counsel were ye shown to be: pray for us who faithfully sing of you!
 
-*Another Canon to the Most Holy Theotokos. Ode 8. Heirmos: Him Whom the heavenly hosts glorify...*
+*Another Canon to the Most Holy Theotokos. Ode 8. Irmos: Him Whom the heavenly hosts glorify...*
 
 *Troparion 1 (Theotokos):* By the union of the Word with the clay of man, a divine resting place wast thou shown forth, O all-pure one, making radiant the brightness of the Godhead unto me, Christ Whom we supremely exalt unto the ages!
 
@@ -97,7 +97,7 @@
 
 *Katavasia:* We praise, we bless, and we worship the Lord. Him Whom the heavenly hosts glorify, and before Whom the Cherubim and Seraphim tremble, let every breath and all creation sing, bless, and supremely exalt Him throughout all ages!
 
-*Ode 9. Heirmos: Weep not for Me, O Mother, beholding in the tomb...*[^323]
+*Ode 9. Irmos: Weep not for Me, O Mother, beholding in the tomb...*[^323]
 
 === LEAF p286 ===
 ...the Son Whom thou didst conceive in the flesh without seed; for I shall arise and be glorified, and as God I shall unceasingly exalt in glory them that magnify thee with faith and love!
@@ -108,7 +108,7 @@
 
 *Martyricon:* Being bound, O holy ones, and cast into prison, and cruelly dismembered limb by limb, bound unto wheels, and given as food unto wild beasts, ye did not deny Christ, the Master of all!
 
-*Another Canon to the Most Holy Theotokos. Ode 9. Heirmos: He that [bore] joy...*
+*Another Canon to the Most Holy Theotokos. Ode 9. Irmos: He that [bore] joy...*
 
 *Troparion 1 (Theotokos):* The Star shining with rays of the Godhead out of Jacob shone forth upon them that were held in darkness, through thee now, O all-pure one: Christ God, the incarnate Word, by Whom being enlightened, with songs we unceasingly magnify thee!
 

@@ -4,7 +4,7 @@
 
 *Both now:* With the Martyrs, with the Angels, and with the Apostles, O all-immaculate one, entreat Thy Son and Lord to save Thy servants from assaults, perils, and griefs.
 
-*Ode 8. Heirmos:* Imitating the youths in the furnace, having received the spiritual dew, with faith we call out: Bless the Lord, all ye works of the Lord!
+*Ode 8. Irmos:* Imitating the youths in the furnace, having received the spiritual dew, with faith we call out: Bless the Lord, all ye works of the Lord!
 
 *Troparion 1:* Be thou a help unto me, O most holy Virgin, who flee unto thee and cry aloud with faith: Have mercy, O pure one, and grant me cleansing of sins before the end; and at the hour of demise grant salvation, and after demise bestow rest.
 
@@ -14,7 +14,7 @@
 
 *Both now:* As an offering from us, who wast given unto the Master as from the beginning of nature, accept our supplications, O all-pure one, rendering unto us thy help as fair gifts, that unceasingly we may hymn Him Who was born of thee, and highly exalt Him unto the ages.
 
-*Ode 9. Heirmos:* Mother of God and Virgin, having given birth and remaining a virgin still, this is not a work of nature, but of God's condescension; therefore as the only one accounted worthy of the marvels of God, Thee do we ever magnify.
+*Ode 9. Irmos:* Mother of God and Virgin, having given birth and remaining a virgin still, this is not a work of nature, but of God's condescension; therefore as the only one accounted worthy of the marvels of God, Thee do we ever magnify.
 
 *Troparion 1:* Under Thy protection, O Virgin, have I now fled; tempest-tossed by a multitude of transgressions and perishing, save me, O Thou Who didst bear the Savior and Creator, and deliver me from eternal condemnation.
 
@@ -62,7 +62,7 @@
 
 *(Whose acrostic is: With choirs I sing of shepherds and martyrs, I, Joseph.)*
 
-*Tone 7. Ode 1. Heirmos:* Unto God Who aided Moses in Egypt to lead Israel forth, unto Him alone let us sing, for He is gloriously glorified.
+*Tone 7. Ode 1. Irmos:* Unto God Who aided Moses in Egypt to lead Israel forth, unto Him alone let us sing, for He is gloriously glorified.
 
 *Refrain: Holy Martyrs, pray to God for us.*
 
@@ -86,7 +86,7 @@
 
 *(A work of Theophanes.)*
 
-*Tone 7. Ode 1. Heirmos:* At Thy nod the once fluid watery nature was changed into an earthly form, O Lord; therefore, having journeyed on dry land...
+*Tone 7. Ode 1. Irmos:* At Thy nod the once fluid watery nature was changed into an earthly form, O Lord; therefore, having journeyed on dry land...
 
 === LEAF p854 ===
 ...Israel, having journeyed on dry land, sings unto Thee a hymn of victory.
@@ -103,7 +103,7 @@
 
 *Both now: Theotokion:* Thou didst set upright the ancestral mother's fall, O all-pure one, having given birth unto the Lord Word, Who raised her up and breathed life into those in the tombs by divine authority.
 
-*Ode 3. Heirmos:* Thou Who didst establish the heavens by Thy word, and strengthen the earth's foundation upon many waters: establish Thou my mind in Thy will, O Lover of mankind.
+*Ode 3. Irmos:* Thou Who didst establish the heavens by Thy word, and strengthen the earth's foundation upon many waters: establish Thou my mind in Thy will, O Lover of mankind.
 
 *Refrain: Holy Martyrs, pray to God for us.*
 
@@ -125,7 +125,7 @@
 
 === LEAF p855 ===
 
-*Canon to the Departed. Ode 3. Heirmos:* In the beginning having established the heavens by Thy all-powerful Word, O Lord Savior, and all their host by the all-effective and divine Spirit: establish me upon the immovable rock of the confession of Thee.
+*Canon to the Departed. Ode 3. Irmos:* In the beginning having established the heavens by Thy all-powerful Word, O Lord Savior, and all their host by the all-effective and divine Spirit: establish me upon the immovable rock of the confession of Thee.
 
 *Troparion 1:* Youthful and steadfast endurance the choirs of martyrs manfully showed forth; for they yielded up the onslaught of wounds and the stripes of torments, desiring Thine incorruptible glory and beauty, O Savior.
 
@@ -135,7 +135,7 @@
 
 *Both now: Theotokion:* The laws of nature were dissolved in thee, who didst conceive the incomprehensible Word, O pure one; and the divine law was given unto us, granting remission of transgressions unto all who are in despair, by the grace of divine goodness.
 
-*Ode 4. Heirmos:* Perceiving Thy coming in the flesh, O Christ, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Perceiving Thy coming in the flesh, O Christ, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord!
 
 *Troparion 1:* Strengthened by love for the Lord, the Martyrs enfeebled the power of the enemy; therefore are they called blessed.
 
@@ -147,7 +147,7 @@
 
 *Both now: Theotokion:* Entreat God, Whom Thou didst bear, O all-hymned one, that Thy flock may be delivered from all temptations and afflictions.
 
-*Canon to the Departed. Ode 4. Heirmos:* Not having left the Father's bosom, and having come down to earth, O Christ God, I have heard the mystery...
+*Canon to the Departed. Ode 4. Irmos:* Not having left the Father's bosom, and having come down to earth, O Christ God, I have heard the mystery...
 
 === LEAF p856 ===
 ...of Thy dispensation, and I have glorified Thee, the only Lover of mankind.
@@ -160,7 +160,7 @@
 
 *Both now: Theotokion:* He Who left not the Father's bosom, Christ, took up His dwelling in the virginal womb, and hath delivered from death those who call Thee blessed, O Mother of God, only all-hymned one.
 
-*Ode 5. Heirmos:* My spirit rises early unto Thee, O God, for Thou art light, and Thy commandments have become healing unto Thy servants, O Lover of mankind.
+*Ode 5. Irmos:* My spirit rises early unto Thee, O God, for Thou art light, and Thy commandments have become healing unto Thy servants, O Lover of mankind.
 
 *Troparion 1:* Ye took no thought for bodily wounds, O valiant sufferers, and by your divine wounds ye heal the wounds and sufferings of all.
 
@@ -172,7 +172,7 @@
 
 *Both now: Theotokion:* Having been shown forth as an indestructible bridal chamber unto God, entreat Him, O all-holy Virgin, to make me an inhabitant of the noetic bridal chamber.
 
-*Canon to the Departed. Ode 5. Heirmos:* O Lord my God, rising early from the night I pray unto Thee: grant me remission of my transgressions, and direct my paths unto the light of Thy commandments, I pray Thee.
+*Canon to the Departed. Ode 5. Irmos:* O Lord my God, rising early from the night I pray unto Thee: grant me remission of my transgressions, and direct my paths unto the light of Thy commandments, I pray Thee.
 
 *Troparion 1:* Clothed brightly with life-bearing death, woven through martyrdom, all-praised Martyrs, entreat divine rest for the souls of those who have fallen asleep before...
 
@@ -185,7 +185,7 @@
 
 *Both now: Theotokion:* O Lady Mother of God, grant loosening of my transgressions, and bestow upon me forgiveness of my sins, O thou who didst bear the hypostatic Life unto the world, O all-immaculate one.
 
-*Ode 6. Heirmos:* Jonah cried out from the belly of Hades: Lead my life up from corruption! And we cry aloud unto Thee: O almighty Savior, have mercy upon us!
+*Ode 6. Irmos:* Jonah cried out from the belly of Hades: Lead my life up from corruption! And we cry aloud unto Thee: O almighty Savior, have mercy upon us!
 
 *Troparion 1:* Ye cast down the haughtiness of the enemy, being lifted up unto God in sufferings, O all-glorious warriors, and became heavenly citizens.
 
@@ -197,7 +197,7 @@
 
 *Both now: Theotokion:* Sanctify thy servants, O most holy Virgin, who didst bear the most holy Word in the flesh, Whom every breath hymns, sanctifying them.
 
-*Canon to the Departed. Ode 6. Heirmos:* Voyaging amid the turmoil of worldly cares, submerged with my ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry aloud unto Thee, O Christ: Lead me up from the deadly deep!
+*Canon to the Departed. Ode 6. Irmos:* Voyaging amid the turmoil of worldly cares, submerged with my ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry aloud unto Thee, O Christ: Lead me up from the deadly deep!
 
 *Troparion 1:* The choir of martyrs, having steadfastly endured intolerable pains, inherited painless delight, receiving the crowns of righteousness from the life-bearing right hand. *(Twice)*
 
@@ -208,7 +208,7 @@
 
 *Both now: Theotokion:* He Who by divine will and creative power composed all things out of non-being came forth from thy womb, O pure one, and with God-originating brightness hath enlightened those that were in the darkness of death.
 
-*Ode 7. Heirmos:* Being in the Chaldean furnace, the children of Abraham rejoiced with the Angel, saying: Blessed art Thou, O God of our fathers!
+*Ode 7. Irmos:* Being in the Chaldean furnace, the children of Abraham rejoiced with the Angel, saying: Blessed art Thou, O God of our fathers!
 
 *Troparion 1:* By the streams of their blood the passion-bearers quenched the flame of impiety, singing: Blessed art Thou, O God of our fathers!
 
@@ -220,7 +220,7 @@
 
 *Both now: Theotokion:* As more honorable than the Angels do we hymn the Theotokos, crying: Blessed art Thou, O God of our fathers!
 
-*Canon to the Departed. Ode 7. Heirmos:* The children showed the fiery furnace of old to be dew-dropping, hymning the one God and saying: The highly exalted and most glorious God of our fathers.
+*Canon to the Departed. Ode 7. Irmos:* The children showed the fiery furnace of old to be dew-dropping, hymning the one God and saying: The highly exalted and most glorious God of our fathers.
 
 *Troparion 1:* Wearing crowns, the choirs of martyrs clearly stand round Christ the King in mind, with the angelic choirs, calling out: Blessed art Thou, O God of our fathers!
 
@@ -233,7 +233,7 @@
 === LEAF p859 ===
 ...is the fruit of thy womb, O all-pure one!
 
-*Ode 8. Heirmos:* Imitating the youths in the furnace, having received the spiritual dew, with faith we call out: Bless the Lord, all ye works of the Lord!
+*Ode 8. Irmos:* Imitating the youths in the furnace, having received the spiritual dew, with faith we call out: Bless the Lord, all ye works of the Lord!
 
 *Troparion 1:* Ye cast down the temples of idols, O all-glorious ones, and made yourselves temples unto the Spirit, O passion-bearers, having finished your course bravely.
 
@@ -245,7 +245,7 @@
 
 *Both now: Theotokion:* The assembly of all women who sought the Lord by fasting and suffering prays unceasingly unto Thy divine person, O all-pure one.
 
-*Canon to the Departed. Ode 8. Heirmos:* The only beginningless King of glory, Whom the heavenly Powers bless, and before Whom the angelic ranks tremble: sing praise, ye priests, and highly exalt Him, ye people, unto all ages!
+*Canon to the Departed. Ode 8. Irmos:* The only beginningless King of glory, Whom the heavenly Powers bless, and before Whom the angelic ranks tremble: sing praise, ye priests, and highly exalt Him, ye people, unto all ages!
 
 *Troparion 1:* Looking unto the heavenly glory of Christ's coming, the Martyrs took no thought for earthly glory, piously singing of Him as King unto all ages.
 
@@ -257,7 +257,7 @@
 
 *My soul doth magnify the Lord:*
 
-*Ode 9. Heirmos:* Mother beyond nature, and Virgin according to nature, the only blessed one among women, with hymns do we the faithful magnify the Theotokos.
+*Ode 9. Irmos:* Mother beyond nature, and Virgin according to nature, the only blessed one among women, with hymns do we the faithful magnify the Theotokos.
 
 === LEAF p860 ===
 
@@ -271,7 +271,7 @@
 
 *Both now: Theotokion:* Loving sin as I do, I tremble before the fearful judgment seat of Him Who was born of thee, O pure one: wherein, as thou art good, preserve me uncondemned.
 
-*Canon to the Departed. Ode 9. Heirmos:* Mother of God and Virgin, having given birth and remaining a virgin still, this is not a work of nature, but of God's condescension; therefore as the only one accounted worthy of the marvels of God, Thee do we ever magnify.
+*Canon to the Departed. Ode 9. Irmos:* Mother of God and Virgin, having given birth and remaining a virgin still, this is not a work of nature, but of God's condescension; therefore as the only one accounted worthy of the marvels of God, Thee do we ever magnify.
 
 *Troparion 1:* Manifestly the valiant martyrs enlighten the world, being pillars of the faith, an unshakable bulwark for the churches, and ramparts of piety; them do we the faithful worthily call blessed.
 

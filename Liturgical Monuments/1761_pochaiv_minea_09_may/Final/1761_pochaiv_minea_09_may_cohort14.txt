@@ -18,7 +18,7 @@ O cloud of the noetic Sun,[^235] wrought-gold lampstand of the divine Light,[^23
 *Stavrotheotokion:*
 Beholding the Lamb and Shepherd and Deliverer upon the Cross,[^237] the ewe-lamb cried aloud weeping, and bitterly lamenting she cried: The world indeed rejoices receiving deliverance through Thee; but my heart burns beholding Thy crucifixion, which Thou endurest for the sake of the mercy of Thy lovingkindness, O long-suffering Lord! O abyss of mercy and inexhaustible fountain, have mercy and grant remission of transgressions unto those who in faith hymn Thy divine passions!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Thou hast come from a Virgin, not an ambassador nor an angel, but Thyself the Lord incarnate, and hast saved me, the whole man. Therefore I cry unto Thee: Glory to Thy power, O Lord![^238]*
 
 *Troparion:*
@@ -39,7 +39,7 @@ Wounded with love, O blessed one, thou didst extinguish the attachment of the fl
 *Theotokion:*
 We all, the faithful, know thee as the haven of salvation and an immovable wall, O Birthgiver of God, Sovereign Lady; for by thy prayers thou deliverest our souls from misfortunes.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou hast become a mediator between God and men, O Christ God; for through Thee, O Master, from the night of ignorance we have access unto Thy Father, the Source of Light.[^240]*
 
 *Troparion:*
@@ -54,7 +54,7 @@ Having strengthened the mind by the keeping of the commandments, O Pachomius, by
 *Theotokion:*
 Pray unto thy Son and Lord, O pure Virgin, to grant deliverance unto captives from adverse circumstances, and peace unto those who put their hope in thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Wallowing in the abyss of sins, I call upon the unfathomable abyss of Thy lovingkindness: from corruption, O God, lead me up![^242]*
 
 *Troparion:*
@@ -78,7 +78,7 @@ A radiant beacon thou didst appear at the ends of the earth, and didst make citi
 *Ikos:*
 The all-radiant memory of the blessed one has appeared as another day of salvation unto us, by the brightness of abstinence driving away the deep night of the passions, and shining radiantly with beneficent action, wherein a clear and bright star appeared. In faith let us offer hymns with gladness unto the divine Pachomius; for looking down from on high he enlightens us and gives unfailing peace, praying unceasingly for us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The ungodly command of the lawless tyrant raised a high flame; but Christ spread out spiritual dew unto the pious youths: He Who is blessed and supremely glorified![^245]*
 
 *Troparion:*
@@ -93,7 +93,7 @@ Having acquired orthodox wisdom, thou didst preach the Trinity in three Persons,
 *Theotokion:*
 We know thee as holier than the holy ones, as having alone given birth unto the immutable God, O undefiled Virgin, unwedded Mother; for unto all the faithful thou didst pour forth incorruption by thy divine childbearing.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The fiery furnace in Babylon of old divided its action by divine command, burning the Chaldeans, but bedewing the faithful who sing: Bless the Lord, all ye works of the Lord![^247]*
 
 
@@ -110,7 +110,7 @@ Christ Who beyond comprehension was begotten of the unbegotten Father before the
 *Theotokion:*
 Piously we name thee the gate of light, O Virgin Mother of God; for the Father's Radiance united to the grossness of flesh thou didst bear beyond nature, O all-pure one:[^249] Whom all works of the Lord hymn, as the Lord.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *The Son of the unoriginate Begetter, God and Lord, incarnate of a Virgin has appeared unto us, to enlighten the darkened and to gather together the dispersed. Therefore the all-hymned Birthgiver of God we magnify![^250]*
 
 *Troparion:*
@@ -164,7 +164,7 @@ A dweller of the desert, an angel in the body, and a wonderworker thou wast show
 *Canon, whose acrostic is: "I hymn thee to God as a sanctified gift."*
 
 *Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Of old an almighty power laid low the whole host of Pharaoh in the deep; and the incarnate Word consumed all-wicked sin: the supremely glorified Lord, for gloriously is He glorified![^259]*
 
 *Troparion:*
@@ -176,7 +176,7 @@ Meditating diligently upon the pure law, O father, thou wast all pure and immacu
 *Theotokion:*
 Having put thyself to death unto the world, O father, piously walking an angel-like life upon earth, thou didst follow Him Who shone forth from the virginal womb, taking thy cross upon thy shoulder, O God-wise and all-blessed one.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *The desert has blossomed like a lily, O Lord: the barren Church of the gentiles, through Thy coming, wherein my heart is established![^260]*
 
 *Troparion:*
@@ -206,7 +206,7 @@ A divine tabernacle of the Word thou wast,[^262] O only all-pure Virgin Mother, 
 *Stavrotheotokion:*
 The undefiled ewe-lamb of the Word, the incorrupt Virgin Mother, beholding Him Who sprouted from her without pain suspended upon the Cross, lamenting as a mother, cried aloud: Woe is me, O my Child! How dost Thou suffer willingly, desiring to deliver man from the passions of dishonor?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Thou hast come from a Virgin, not an ambassador nor an angel, but Thyself the Lord incarnate, and hast saved me, the whole man. Therefore I cry unto Thee: Glory to Thy power, O Lord![^263]*
 
 *Troparion:*
@@ -221,7 +221,7 @@ The Ethiopian settlements, the demonic hordes, were terrified at thy patience an
 *Theotokion:*
 In ecstasy the heads of the mighty were cut off in fear of thy childbearing,[^264] O all-immaculate Birthgiver of God; and the assembly of the venerable was worthily amazed by divine grace.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou hast become a mediator between God and men, O Christ God: for through Thee, O Master, from the night of ignorance we have access unto Thy Father, the Source of Light.[^265]*
 
 === LEAF p138 === (Fol. 69v)
@@ -234,7 +234,7 @@ Truly as a light thou wast upon earth, O Theodore, having lived a blameless life
 *Theotokion:*
 Watering thy heart with the stream of ascetic tears, thou didst show it forth fruitful unto Christ, Who shone forth from the holy Virgin, Mother of God, O most wealthy Theodore.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Wallowing in the abyss of sins, I call upon the unfathomable abyss of Thy lovingkindness: from corruption, O God, lead me up![^266]*
 
 *Troparion:*
@@ -248,7 +248,7 @@ Thou art a light cloud, O pure one,[^267] whereon sitting the almighty Lord came
 
 *Kontakion and Ikos of the Feast.*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The ungodly command of the lawless tyrant raised a high flame; but Christ spread out spiritual dew unto the pious youths: He Who is blessed and supremely glorified![^268]*
 
 *Troparion:*
@@ -260,7 +260,7 @@ In no way receiving the poison of the soul-corrupting serpent, O most blessed Th
 *Theotokion:*
 The Holy of holies, Who rests in the saints, thou didst holily bear, O all-immaculate Virgin: Him Who for the sake of much mercy became man from thee, the Word previously bodiless incarnate.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The fiery furnace in Babylon of old divided its action by divine command, burning the Chaldeans, but bedewing the faithful who sing: Bless the Lord, all ye works of the Lord![^270]*
 
 *Troparion:*
@@ -275,7 +275,7 @@ Having become a steadfast martyr against sin, resisting even unto blood, O God-w
 *Theotokion:*
 From thee, O Mother of God, shone forth unto us the bright Sun of righteousness,[^272] enlightening all things with the radiance of Godhead, having become incarnate: Whom now we hymn: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *The Son of the unoriginate Begetter, God and Lord, incarnate of a Virgin has appeared unto us, to enlighten the darkened and to gather together the dispersed. Therefore the all-hymned Birthgiver of God we magnify![^273]*
 
 *Troparion:*
@@ -308,7 +308,7 @@ Holy Apostles, entreat the merciful God to grant remission of transgressions unt
 *Whose acrostic is: "Praise I offer to the wise Andronicus."*
 
 *Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Let us sing unto the Lord, Who led His people through the Red Sea: for He alone is gloriously glorified![^277]*
 
 *Troparion:*
@@ -323,7 +323,7 @@ To cleanse diseases, to drive away evil spirits, thou didst receive divine grace
 *Theotokion:*
 Rain down upon me, O Virgin, deliverance from all transgressions and amendment of life, by thine intercession and grace.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *There is none holy as the Lord, and there is none righteous as our God, Whom all creation hymns: there is none righteous besides Thee, O Lord![^278]*
 
 *Troparion:*

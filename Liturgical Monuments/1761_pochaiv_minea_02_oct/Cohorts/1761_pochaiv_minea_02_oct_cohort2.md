@@ -12,7 +12,7 @@ In prayers most fervent intercessor, and unto those who ask a most speedy hearer
 *Ikos:*
 By the illumination of Thy radiance, O Christ, having enlightened the darkness of my heart and my blindness, grant me word, that with pure mind I may praise the God-radiant virtues of the apostle and the sufferings of the blessed one; for Thou art the fountain of wisdom and the giver of good things, O abundantly-merciful One. Therefore, having clarified my tongue, receive this sung praise, O Thou Who alone restest among the saints.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The youths having come from Judea in Babylon of old, by faith in the Trinity trampled down the flame of the furnace, singing: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -25,7 +25,7 @@ Neither hiding by the craft of death, but through love of the flock, seeing the 
 *Theotokion:*
 Incarnate of a virginal womb, Thou didst appear, O Christ, for our salvation. Therefore, knowing Thy Mother to be the Theotokos, we cry in orthodox manner: Blessed art Thou, O God of our fathers!
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 The youths in Babylon feared not the flame of the furnace, but cast into the midst of the flame, being dewed, sang: Blessed art Thou, O Lord God of our fathers!
 
 === LEAF p12 === (Fol. 5)
@@ -38,7 +38,7 @@ The proclamation of thy words filled the universe, and taught mankind to sing be
 *Theotokion:*
 Now all pious generations bless thee, O pure Theotokos, as thou didst foretell, and glorify in faith: Blessed, O all-pure one, is the fruit of thy womb!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Chaldean tyrant furiously heated the furnace sevenfold for the pious; but having seen them saved by a greater power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -57,7 +57,7 @@ O all-holy Theotokos, saving in necessities and warmly interceding for all who a
 === LEAF p13 ===
 ...before the end, giving [it], lest the deathly night seize me sleeping, that I may duly glorify thee unto the ages.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 In Babylon the blessed youths, braving dangers for the laws of the fathers, spat upon the senseless decree of the ruler; and united with the fire by which they were not burned, they sang a worthy song to the Almighty: Hymn the Lord, all ye works, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -70,7 +70,7 @@ By the sublime utterance of thy divine and sweetest words, O most blessed Romanu
 *Theotokion:*
 Having deceived me with the promise of equality with God, the most crafty, man-killing serpent snatched me away like a captive from the sweetness of paradise; but the Master by nature, the Son of God, having become incarnate, came forth from the Virgin Mary, and deifying me, took me up to the height, Whom we supremely exalt unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thee, the unwedded Mother of God the Most High; thee who beyond understanding didst bear by the Word the truly God, who hast become [higher than] the most pure Powers: with unceasing hymns of glory we magnify!
 
 *Troparia:*
@@ -87,7 +87,7 @@ Higher than human dignity was thine, O blessed Ananias; for thou wast a beloved 
 *Theotokion:*
 O all-pure and most blameless one, vessel of sweet fragrance: entreat Christ Whom thou didst bear, to grant unto our King victory over enemies,[^17] and to grant relief from the yoke of servitude unto thy people; for thee do we unceasingly magnify.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 Ineffable is the birth of the seedless conception, the incorrupt fruit of the unwedded Mother; for the birth renews natures. Therefore all generations in orthodox manner magnify thee as the Mother unwedded of God.
 
 *Troparia:*

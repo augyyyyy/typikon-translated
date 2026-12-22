@@ -2,7 +2,7 @@
 *Both now and ever: Theotokion.*  
 As God-proclaiming trumpets, the prophets proclaim thee, O All-Pure One, as the Mother of God, who at the end of the ages gavest birth, having been taught from on high the divine mysteries concerning thee.[^388]
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 **"Who didst establish upon nothing..."**[^389]
 
 *Troparia:*  
@@ -16,7 +16,7 @@ As divine and noetic chalices of understanding, the prophets inebriated the whol
 *Both now and ever: Theotokion:*  
 The mystery commanded of old, O Virgin, and foreknown before the ages by God Who knows all things, having reached its fulfillment in the latter time within thy womb, O All-Immaculate One, has been revealed.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 **"Thy divine..."**[^390]
 
 *Troparia:*  
@@ -30,7 +30,7 @@ Enlightened by divine wisdom, O divine ones, by God's grace ye foresaw the bring
 *Both now and ever: Theotokion:*  
 Beholding God incarnate, having stood upon the divine watchtower, ye were accounted worthy, O all-opulent ones, to see Him coming from the Mountain, the Virgin.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 **"Thou that clothest Thyself with light..."**[^391]
 
 *Troparia:*  
@@ -45,7 +45,7 @@ Having become dwellings of God, Who works things surpassing nature, ye have Him 
 His all-wise counsel and ancient decree has God revealed unto you, O prophets of truth, being born of the Virgin, as He alone is merciful.
 
 === LEAF p172 ===
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 **"Raging with the tempest..."**[^392]
 
 *Troparia:*  
@@ -62,7 +62,7 @@ Possessing thoughts that behold God, the prophets, O Sovereign Lady, foreannounc
 *Sessional Hymn, Tone 2, Automelon:*[^393]  
 The prophetic choir with Moses and Aaron rejoices today with gladness, as the end of prophecy arrives: the Cross shines forth, whereby Thou hast saved us; through their prayers, O Christ God, have mercy on us.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 **"The supremely exalted God of our fathers..."**[^394]
 
 *Troparia:*  
@@ -74,7 +74,7 @@ Shining as beacons, having perfumed the earth with the blossoms of virtue, O off
 *Both now and ever: Theotokion:*  
 Thou didst transcend the laws of nature, O Sovereign Lady, having given birth unto the Lord Who rules over the laws, unto Whom we all sing: Blessed art Thou, O God!
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 **"Unto Thee, the Creator of all..."**[^395]
 
 *Troparia:*  
@@ -88,7 +88,7 @@ Ye all clearly became noetic vessels of sweet fragrance for the Spirit, O prophe
 *Both now and ever: Theotokion:*  
 The unoriginate Dawn from the Father hast thou borne, O Virgin, through the assumption of flesh; therefore: Rejoice! we unceasingly cry unto thee, and we supremely exalt thee, O Pure One, unto the ages.
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 **"Rejoice, O Isaiah..."**[^396]
 
 *Troparia:*  
@@ -135,7 +135,7 @@ The beginning of salvation was Gabriel's greeting unto the Virgin; for hearing "
 *Canon of the Menaion, and the Triodion three-canto ode by Lord Joseph.*[^400]  
 *And the canticles are chanted.*
 
-*Ode 1, Tone 4. Heirmos:*  
+*Ode 1, Tone 4. Irmos:*  
 **"The mighty captains..."**[^401]
 
 *Troparia:*  
@@ -148,7 +148,7 @@ Wounded in soul by the weapon of sin, and stricken in heart with bitter sores, O
 *Theotokion:*  
 O undefiled tabernacle, most holy Virgin, cleanse me who am defiled by the assaults of grievous passions with the fountain of thy mercy; and grant me the shower of compunction, O Sovereign Lady, consuming the flame of sin.
 
-*Another canon, by Lord Theodore, Tone 2. Heirmos:*[^402]  
+*Another canon, by Lord Theodore, Tone 2. Irmos:*[^402]  
 **"He was my helper and protector..."**
 
 *Troparia:*  
@@ -168,7 +168,7 @@ How shall I endure Thy wrath, O my Christ, when Thou comest unto judgment? What 
 *Katavasia:*  
 He was my helper and protector unto salvation; He is my God, and I will glorify Him, the God of my father, and I will exalt Him; for gloriously has He been glorified.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 **"O Redeemer of all..."**[^403]
 
 *Troparia:*  
@@ -183,7 +183,7 @@ By abstinence let us mortify the passions, by fasting let us wing the spirit unt
 *Theotokion:*  
 The Most High, having taken up His abode within thy womb, showed thee to be more spacious than the heavens, and an unconquerable intercession for those who cry aloud, O Virgin: Bless the Lord, all ye works, sing praise unto the Lord.
 
-*Another canon. Heirmos:*  
+*Another canon. Irmos:*  
 **"Whom the heavenly hosts glorify..."**[^404]
 
 *Troparia:*  
@@ -204,7 +204,7 @@ No one who drank water became demented, yet Noah appeared naked, being drunken w
 *Katavasia:*  
 Whom the heavenly hosts glorify, and Cherubim and Seraphim tremble before, let every breath and creation sing, bless, and supremely exalt unto all ages.
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 **"Eve, indeed, through the disease..."**[^405]
 
 *Troparia:*  
@@ -217,7 +217,7 @@ I have not acquired good deeds, I have defiled the garment which I received of d
 *Theotokion:*  
 O Mother of the Lord of all, set me free who am enslaved by every sin, O Virgin, who hast given birth unto the Deliverer of our souls; for beyond word hast thou borne the substantial Goodness.
 
-*Another canon. Heirmos:*  
+*Another canon. Irmos:*  
 **"The ineffable Childbirth of a seedless conception..."**[^406]
 
 *Troparia:*  

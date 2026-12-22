@@ -46,9 +46,9 @@ A fearful thing it is to fall into the hands of the living God...
 
 ## ON THE SUNDAY OF PALMS, AT COMPLINE
 
-*We say Small Compline, whereon we sing the tri-ode of lord Andrew of Crete. The heirmos twice. The troparia, as many as there be. And the final heirmos by both choirs together. In like manner do we also on the remaining evenings of Great Week, at Compline.*[^51]
+*We say Small Compline, whereon we sing the tri-ode of lord Andrew of Crete. The irmos twice. The troparia, as many as there be. And the final irmos by both choirs together. In like manner do we also on the remaining evenings of Great Week, at Compline.*[^51]
 
-*Ode 1, Tone 8. Heirmos:*
+*Ode 1, Tone 8. Irmos:*
 Unto Him Who broke wars with His arm, and led Israel through the Red Sea, let us sing unto Him, as unto our Redeemer God, for He is glorified!
 
 *Troparion:*
@@ -86,7 +86,7 @@ Let not the condemnation of the fig tree anticipate thee; but strive, O my soul,
 === LEAF p43 ===
 *[Running header: At Compline / p. 35]*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Unto Him Who was glorified on the holy mountain, and by fire in the bush revealed unto Moses the mystery of the Ever-Virgin, sing unto the Lord, and exalt Him above all for ever!
 
 *Troparion:*
@@ -123,9 +123,9 @@ The Mother of God prays Thee, O Christ; the assembly of Thine Apostles prays The
 
 *We praise, we bless, and we worship the Lord.*
 
-*Heirmos: "Unto Him Who was glorified on the holy mountain..."*
+*Irmos: "Unto Him Who was glorified on the holy mountain..."*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Virginity is alien to mothers, and childbearing is strange to virgins; but in thee, O Mother of God, both were accomplished; therefore all the families of the earth unceasingly magnify thee.
 
 *Troparion:*
@@ -163,7 +163,7 @@ It is alien to the lawless to glorify Thee, the unoriginate Essence, Father, and
 *Both now... Theotokion:*
 We draw near unto prayer, O Mother of God: by thy prayers and those of Thine Apostles, make us partakers, O Master, of Thy good things, and count us worthy, O Savior, of the brightness of Thy Resurrection.
 
-*And again the same heirmos: "Virginity is alien to mothers."*
+*And again the same irmos: "Virginity is alien to mothers."*
 
 *Then also the rest according to custom, and the Dismissal.*
 
@@ -219,11 +219,11 @@ The present day brings light as the beginning of the Lord's Sufferings; come, th
 
 *After this, Psalm 50. Then: "O God, save Thy people;" "Lord, have mercy," 12 times.*
 
-*The Tri-ode, the composition of lord Cosmas, the acrostic whereof is: Τῇ δευτέρᾳ, that is: "On the second day," which is Monday. The heirmos twice, the troparia unto 12.*[^58]
+*The Tri-ode, the composition of lord Cosmas, the acrostic whereof is: Τῇ δευτέρᾳ, that is: "On the second day," which is Monday. The irmos twice, the troparia unto 12.*[^58]
 
-*Refrain: Glory to Thee, our God, glory to Thee. (This throughout the whole week). The final heirmos by both choirs together:*
+*Refrain: Glory to Thee, our God, glory to Thee. (This throughout the whole week). The final irmos by both choirs together:*
 
-*Tone 2. Ode 1. Heirmos [Acrostic: T]:*
+*Tone 2. Ode 1. Irmos [Acrostic: T]:*
 Unto Him Who by His divine command dried up the impassable surging sea, and guided the pedestrian people to march on foot through it, let us sing unto the Lord, for He is gloriously glorified!
 
 *Troparion [Acrostic: H / Slavonic (*И*)]:*
@@ -260,7 +260,7 @@ Here also we make commemoration of the withered fig tree: for the divine Evangel
 
 By the prayers of Joseph the All-Comely, O Christ God, have mercy on us. Amen.
 
-*Ode 8. Heirmos [Acrostic: E]:*
+*Ode 8. Irmos [Acrostic: E]:*
 The unwearied fire, nourished in boundless fuel, was terrified by the devout youths, whose undefiled body was conformed unto the soul, and drew back; and as the flame dried up before the ever-living One, an everlasting hymn was sung: All ye works of the Lord, sing unto the Lord, and exalt Him above all for ever!
 
 *Troparion [Acrostic: Y / Slavonic (*В*)]:*
@@ -271,11 +271,11 @@ The unwearied fire, nourished in boundless fuel, was terrified by the devout you
 
 *We praise, we bless, and we worship the Lord.*
 
-*And again the Heirmos: "The unwearied fire..."*
+*And again the Irmos: "The unwearied fire..."*
 
 *"More honorable than the Cherubim" is not sung.*
 
-*Ode 9. Heirmos [Acrostic: E]:*
+*Ode 9. Irmos [Acrostic: E]:*
 Thou hast magnified, O Christ, the Theotokos who bare Thee, from whom, O our Creator, Thou didst clothe Thyself in a body of like passions with us, for the loosed forgiveness of our transgressions; blessing her, all generations, we magnify Thee!
 
 *Troparion [Acrostic: R / Slavonic (*С*)]:*
@@ -287,7 +287,7 @@ Thou hast magnified, O Christ, the Theotokos who bare Thee, from whom, O our Cre
 *Troparion [Acrostic: A]:*
 "Looking upon Me," Thou didst say, O Lord, unto Thy disciples: "Mind not high things, but condescend to men of low estate [Rom. 12:16]; drink ye the cup which I drink, that in the Kingdom of the Father ye may be glorified together with Me."
 
-*Then the heirmos: "Thou hast magnified, O Christ..." And prostrations unto the earth.*
+*Then the irmos: "Thou hast magnified, O Christ..." And prostrations unto the earth.*
 
 *The Exapostilarion [Tone 3], thrice, slowly and with sweet singing.*
 

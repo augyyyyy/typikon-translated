@@ -8,7 +8,7 @@
 *Glory to Thee, our God, glory to Thee.*
 *Troparion:* For Thy wrath is unendurable against sinners; who then can endure the threat of Thy anger, O Lord? Having measureless mercy, receive me through Thy compassion, O Son, and not according to my many and grievous deeds!
 
-*Heirmos:* On Mount Sinai Moses beheld thee in the bush unburned, having conceived the fire of the Godhead in thy womb (Ex. 3:2); and Daniel beheld thee as the unhewn mountain (Dan. 2:34–35, 45); while Isaiah called thee the rod budded forth from the root of David! (Isa. 11:1).
+*Irmos:* On Mount Sinai Moses beheld thee in the bush unburned, having conceived the fire of the Godhead in thy womb (Ex. 3:2); and Daniel beheld thee as the unhewn mountain (Dan. 2:34–35, 45); while Isaiah called thee the rod budded forth from the root of David! (Isa. 11:1).
 
 *At the Aposticha: Stichera Idiomela, Tone 7:*
 I have sinned! To confess unto Thee, O Lord, prodigal that I am, I dare not lift up my eyes unto heaven; for having fallen from thence, I became wretched: I have sinned against heaven and before Thee, and am not worthy to be called Thy son![^1287] (Luke 15:18, 21). I condemn myself; I have no need of accusers, nor yet of witnesses: I have my prodigality that convicts me, I have my wicked life that rebukes me, I have my shame and nakedness! And as for the handwriting of my hands wherewith I am clothed...[^1288]
@@ -128,7 +128,7 @@ Passing through the radiant feast of the Fast, we cry aloud: Preserve all men in
 The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the Tree, weeping bitterly, said: O my Son, what is this strange mystery? O Thou that grantest eternal life unto all, how diest Thou voluntarily upon the Cross by a shameful death?
 
 *Triodion of Kyr Joseph. Tone 3.*
-*Ode 3. Heirmos: "The confirmation" (Утвержденіе):*[^1300]
+*Ode 3. Irmos: "The confirmation" (Утвержденіе):*[^1300]
 *Troparion:* Being crucified with Him Who was crucified for our sake, let us put to death all our carnal members in fastings, supplications, and prayers! (Rom. 6:6; Col. 3:5).
 
 *Troparion:* O Lord, Who didst uproot the thorns of sin by Thy Cross: tear up the thorny thoughts of my mind!
@@ -138,7 +138,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 *Theotokion:* The Word came forth incarnate from thee, O all-immaculate one, setting right the fall of our forebears through the loving-kindness of His tender mercies!
 
 *Another Canon, of Kyr Theodore.*
-*Ode 3, Tone 2. Heirmos: "Establish us in Thyself, O Lord" (Утверди насъ съ собою):*
+*Ode 3, Tone 2. Irmos: "Establish us in Thyself, O Lord" (Утверди насъ съ собою):*
 *Troparion:* Thy life-giving Cross, O Lord, is a seal of salvation unto me; for thereby abolishing the adversary, I hymn Thee as the mighty God!
 
 *Troparion:* The Tree of the Cross bare for the world the fruit of everlasting life, whereof tasting, O Christ, we are delivered from death!
@@ -151,9 +151,9 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 *Glory to Thee, our God, glory to Thee.*
 *Troparion:* The grace of the Cross, shining forth upon the world, summons us unto Thy divine Sufferings, O compassionate Christ: vouchsafe us to venerate them in faith!
 
-*Heirmos:* Establish us in Thyself, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in our hearts, in that Thou art the Lover of mankind!
+*Irmos:* Establish us in Thyself, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in our hearts, in that Thou art the Lover of mankind!
 
-*Ode 8. Heirmos: "Unto Him Who walked upon the unstable waters" (Непостоянному):*[^1301]
+*Ode 8. Irmos: "Unto Him Who walked upon the unstable waters" (Непостоянному):*[^1301]
 *Troparion:* Having by the Cross exposed the principalities and dark powers (Col. 2:15), O Giver of light, when Thou comest with authority to judge all the world, expose not my secret deeds, O Word, that I may glorify Thy manifold compassion!
 
 *Troparion:* Being judged, O Judge, Thou didst stand before the judgment-seat, condemning enmity by Thy Cross, O longsuffering and righteous Judge: therefore deliver from eternal condemnation them that cry with fear and supreme exalt Thy love for mankind!
@@ -165,7 +165,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 === LEAF p480 ===
 ...uncorrupt, an incorruptible dwelling-place for the Word!
 
-*Another Heirmos: "In the bush unto Moses" (Въ купинѣ Мѡѵсеи):*[^1302]
+*Another Irmos: "In the bush unto Moses" (Въ купинѣ Мѡѵсеи):*[^1302]
 *Troparion:* Upholding all things by Thy word (Heb. 1:3), for my sake Thou endurest all things: buffetings, and spitting, and the Cross, O Christ: I praise the greatness of Thy love for mankind unto all ages!
 
 *Troparion:* Thou art slain as a lamb, O Christ, pierced in Thy side (John 19:34; Isa. 53:7), that Thou mayest save me, the straying sheep, from the snare of the devil, and number me in Thy good sheepfold unto the ages! (Luke 15:4–6; John 10:14–16).
@@ -179,9 +179,9 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 *Troparion:* In Thy Cross, O Christ, the saints boast, kings are strengthened, and every believer is enlightened: vouchsafe me to behold it, to venerate it, and to hymn it unto the ages!
 
 *We praise, we bless, we worship the Lord, singing:*
-*Heirmos:* Unto Him Who prefigured of old in the bush on Mount Sinai the wonder of the Virgin unto Moses: sing, bless, and supreme exalt Him unto all ages! (Ex. 3:2; Dan. 3:57).
+*Irmos:* Unto Him Who prefigured of old in the bush on Mount Sinai the wonder of the Virgin unto Moses: sing, bless, and supreme exalt Him unto all ages! (Ex. 3:2; Dan. 3:57).
 
-*Ode 9. Heirmos: "In the shadow of the law" (Въ законѣ сѣни):*[^1303]
+*Ode 9. Irmos: "In the shadow of the law" (Въ законѣ сѣни):*[^1303]
 *Troparion:* Moses set the serpent upon the tree, prefiguring Thee, O Jesus, voluntarily lifted up upon the Cross (Num. 21:8–9; John 3:14–15), Who didst pour out the venomous malice of the evil one, and didst draw men unto Thyself, O Lover of mankind! (John 12:32).
 
 *Troparion:* Cleanse with Thy fire, kindling with fear...

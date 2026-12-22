@@ -39,7 +39,7 @@ Let us all praise in hymns Christ's Apostle and disciple in his memory; for havi
 
 *Glory... Both now and for ever and unto ages of ages. Amen. The same.*
 *Then: "Having beheld the Resurrection of Christ..." Psalm 50.*
-*Canon of the feast with the Heirmos to 8; and of the Menaion to 4.*
+*Canon of the feast with the Irmos to 8; and of the Menaion to 4.*
 *After the Sixth Ode, Sessional Hymn of the Menaion; Kontakion and Exaposteilarion of the feast.*
 *At the Praises, stichera to 4.*
 
@@ -78,7 +78,7 @@ When the doors were shut, Thou camest, O Christ, unto the disciples; then Thomas
 *On Tuesday of Thomas Week, Triodion.*
 *Tone 1. Whose acrostic is: Ψαλῶ Θεῷ Ἰωσήφ, that is: I Joseph will sing unto God.*[^467]
 
-*Ode 2. Heirmos:*
+*Ode 2. Irmos:*
 
 See, see that I am God, Who commanded Moses to guide the enslaved people of Israel in the wilderness, and saved them as mighty by My power!
 
@@ -100,7 +100,7 @@ O Word co-beginningless, enthroned together with the unoriginate Father, Who was
 O thy wonders! O fearful hearing! For in the flesh thou bearest God, Who hath dissolved the bonds of death and delivered men from corruption, O pure, God-graced Lady!
 
 === LEAF p264 ===
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Him Whom the Angels and all the hosts dread as Creator and Lord: praise, ye priests; glorify, ye children; bless, ye peoples, and supremely exalt Him unto all ages!
 
@@ -121,7 +121,7 @@ Thou didst appear, O Christ, having risen from the tomb, unto the godly women th
 
 Having seen Him Whom thou barest, God, risen from the dead, thou wast shown forth full of joy, O Virgin Mary; Him therefore implore, O pure one, utterly to consume every sorrow of our heart!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 The light-bearing cloud, whereon the Master of all descended as rain from heaven upon the fleece, and was incarnate for our sake, having become man, the Unoriginate: all of us magnify as the pure Mother of our God!
 
@@ -212,7 +212,7 @@ The Twin Thomas, having touched with his hand the unendurable ribs, was not burn
 
 *Glory... Both now and for ever and unto ages of ages. Amen. The same.*
 *Having beheld the Resurrection of Christ... Psalm 50.*
-*Canon of the feast with the Heirmos to 8; and of the Menaion to 4.*
+*Canon of the feast with the Irmos to 8; and of the Menaion to 4.*
 *After the Sixth Ode, Sessional Hymn of the Menaion; Kontakion and Exaposteilarion of the feast.*
 *At the Praises, the present Cross-stichera to 4.*
 *Tone 1:*
@@ -252,7 +252,7 @@ Behold for me thoughtfully the transformation of the world, and adorn that which
 *On Wednesday of Thomas Week, Triodion.*
 *Whose acrostic is: Αἰνῶ Θεόν, Ἰωσήφ, that is: I praise God, Joseph.*[^475]
 
-*Tone 1. Ode 3. Heirmos:*
+*Tone 1. Ode 3. Irmos:*
 
 Unto the Son begotten incorruptibly of the Father before the ages, and in these last days incarnate without seed of the Virgin, Christ God, let us cry aloud: Thou Who hast exalted our horn, holy art Thou, O Lord!
 
@@ -273,7 +273,7 @@ Now be ye not amazed! the Angel cried aloud unto the women: Go ye rather zealous
 
 Thou wast shown forth higher than the Angels, O pure Virgin, having incarnate God Who was crucified and buried, and Who poured forth incorruption for the dead: Him do thou entreat to save us that hymn thee!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The dew-bearing furnace prefigured an image of a supernatural wonder; for it burned not the youths whom it had received, even as neither did the fire of the Godhead burn the Virgin's womb into which it entered; therefore chanting let us sing: Let all creation bless the Lord, and supremely exalt Him unto all ages!
 
@@ -295,7 +295,7 @@ The women having come early unto the tomb beheld a shining Angel, who said: The 
 
 Thy Son, O pure one, wrought slaying unto hades, even as He said before, having risen from the dead; Him do thou entreat, that deliverance from corrupting sin and torment may be granted unto all that cry aloud with faith: Let all creation bless the Lord, and supremely exalt Him unto ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 A strange and most glorious mystery do I behold: heaven, the cave; the Cherubic throne, the Virgin; the manger, the receptacle: wherein reclined the Uncontainable, Christ God, Whom chanting we magnify!
 

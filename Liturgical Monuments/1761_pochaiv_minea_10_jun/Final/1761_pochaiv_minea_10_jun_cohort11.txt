@@ -11,7 +11,7 @@ Looking from on high, the angelic choir marveled at thy patience, O glorious vir
 *Theotokion:*
 That God might become man, God was seen as man, O Virgin, being ineffably born from thy womb, and remaining unchanged as that which He was.
 
-*Another Heirmos [Canon of St. Triphyllius]:*
+*Another Irmos [Canon of St. Triphyllius]:*
 *Wallowing in the abyss of sins, I call upon the unsearchable abyss of Thy tender mercy: bring me up from corruption, O God![^391]*
 
 *Troparion:*
@@ -30,7 +30,7 @@ Thou art higher than the celestial powers and more holy, O all-immaculate one, h
 *Tone 2, Podoben: "Seeking the highest" (Вы́шнихъ и҆щѧ̀):*
 Having pre-cleansed thy soul with the beauties of thy virginity, thou didst ascend unto the heights by martyrdom, O all-honored Aquilina, wounded with love for Christ thy Bridegroom, before Whom thou standest rejoicing with the angels; with them cease not to pray for us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The Hebrew children in the furnace boldly trod down the flame and changed the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages![^393]*
 
 *Troparion:*
@@ -45,7 +45,7 @@ Bearing an undefiled body, and united unto the Lord in heart, thou didst stand b
 *Triadikon:*
 With hymns do we sacredly revere the divine Monarchy, in persons indeed gloriously three-hypostatic, yet simple in nature, crying: O Lord God, blessed art Thou unto the ages!
 
-*Another Heirmos [Canon of St. Triphyllius]:*
+*Another Irmos [Canon of St. Triphyllius]:*
 *The most wise children did not serve the golden image, but went into the flame of their own accord, and scoffed at their gods; in the midst of the flame they cried out, and an angel bedewed them: the prayer of your mouths has already been heard![^394]*
 
 *Troparion:*
@@ -60,7 +60,7 @@ The living spring of thy tears, O wise and most glorious one, amazes all, for en
 *Theotokion:*
 O steadfast haven, dread intercessor, and invincible wall unto them that are in distress amid necessities and afflicted in tribulations: having entreaties unto thy Son, O Mother of God, save thy servants from manifold temptations!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The God-speaking children in the furnace, treading down the flame with fire, sang: Bless the Lord, all ye works of the Lord![^395]*
 
 *Troparion:*
@@ -76,7 +76,7 @@ Thy holy body, lying in the tomb, O most glorious Aquilina, heals manifold disea
 Beyond speech thou didst give birth unto the incorruptible Word, Who delivered us from all corruption; therefore do all we glorify thee, O Virgin!
 
 === LEAF p103 === (Fol. 51r)
-*Another Heirmos [Canon of St. Triphyllius]:*
+*Another Irmos [Canon of St. Triphyllius]:*
 *Unto God Who descended into the fiery furnace unto the Hebrew children, and changed the flame into dew, sing, ye works, as unto the Lord, and exalt Him above all unto all ages![^396]*
 
 *Troparion:*
@@ -91,7 +91,7 @@ The angelic choirs marveled at thy fasting, O wise one, and the demonic hordes t
 *Theotokion:*
 Forget not the voice of thy suppliants, O dread intercessor; but by thy prayers snatch us away from every disease and from the threatening of God; for thy maternal prayer inclines God!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Truly do we confess thee to be the Mother of God, who have been saved through thee, O pure Virgin, magnifying thee with the bodiless choirs.[^397]*
 
 *Troparion:*
@@ -109,7 +109,7 @@ Thy most glorious memory joyfully summons all, O Aquilina, to sing of thy glorio
 *Theotokion:*
 We cry unto thee the voice of the angels, O all-pure one: Rejoice, salvation of all men, and divine crowner of the glorious martyrs!
 
-*Another Heirmos [Canon of St. Triphyllius]:*
+*Another Irmos [Canon of St. Triphyllius]:*
 *God the Word, Who from God with ineffable wisdom came to renew Adam, who had grievously fallen into corruption through eating, and Who was ineffably incarnate for our sake of the Holy Virgin: with one mind do we faithful magnify Him in hymns![^398]*
 
 *Troparion:*
@@ -180,7 +180,7 @@ The truth of things revealed thee unto thy flock as a rule of faith, an icon of 
 *At Matins, one Canon of the Octoechos, and two of the saints, to 8.*
 *Canon of the Prophet, whose acrostic is:*
 *I sing joyfully of the grace of Elisha.*
-*Tone 5. Ode 1. Heirmos:*
+*Tone 5. Ode 1. Irmos:*
 *Unto God the Savior, Who guided the people through the sea with dry feet, and drowned Pharaoh with all his host, unto Him alone let us sing, for He has been glorified![^404]*
 
 *Troparion:*
@@ -199,7 +199,7 @@ O all-pure Mother of God, [entreat] God Who was incarnate from thee, and was not
 ...[O all-pure Mother of God, entreat] God [Who was incarnate from thee, and was not separated from the bosom of the Father], unceasingly to save from every affliction those whom He created.
 
 *Another Canon of St. Methodius.*
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 *Thou Who didst strike Egypt and drown the tyrant Pharaoh in the sea, didst save the people from bondage, who sang with Moses a song of victory: for He has been glorified![^406]*
 
 *Troparion:*
@@ -214,7 +214,7 @@ Thy divine mouth was an ever-flowing river unto the Church, truly drying up the 
 *Theotokion:*
 Let us honor in hymns the animate tabernacle, the ark, the table, and the mountain from which the Stone was cut without hands of man, the Lord of all—all-pure Mary!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *By the power of Thy Cross, O Christ, establish my mind, that I may hymn and glorify Thy saving Ascension![^407]*
 
 *Troparion:*
@@ -229,7 +229,7 @@ Standing before Elijah with weeping, and rending thy garment, with his mantle th
 *Theotokion:*
 Unceasingly entreat Him Who came forth from thy loins, O pure one, to deliver from the deceit of the devil them that hymn thee, O Bride of God!
 
-*Another Heirmos [Canon of St. Methodius]:*
+*Another Irmos [Canon of St. Methodius]:*
 *Thou Who makest the thunder firm and createst the wind: establish me, O Lord, that I may truly hymn Thee and do Thy will; for there is none holy as Thou, O our God![^409]*
 
 *Troparion:*
@@ -266,7 +266,7 @@ Stretching forth thine all-pure hands, O Virgin Mother, protect thy people that 
 *Stavrotheotokion:*
 Beholding thy Son lifted up upon the wood, O all-pure one, torn in maternal compassion, thou didst plaintively cry: Woe is me! How hast Thou set, O my timeless Light?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I heard, O Lord, of Thy Resurrection from the tomb, and I glorified Thine invincible power![^411]*
 
 *Troparion:*
@@ -285,7 +285,7 @@ The tongue moved by the Spirit cannot keep silent concerning thy marvelous achie
 *Theotokion:*
 Truly do we glorify thee, O unwedded Mother of God, and unto thy haven do we faithful flee!
 
-*Another Heirmos [Canon of St. Methodius]:*
+*Another Irmos [Canon of St. Methodius]:*
 *I heard report of Thee, O God, and I was afraid; I understood Thy works, and was filled with dread, O Lord, for the earth is full of Thy praise![^412]*
 
 *Troparion:*
@@ -300,7 +300,7 @@ Having pierced with the noetic lance of the divine Word the insolence of impiety
 *Theotokion:*
 Rejoice, O noetic gate, through which by an ineffable word the King of Heaven passed, and keeping thee blameless, left thee sealed again!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Waking at dawn we cry unto Thee, O Lord, save us; for Thou art our God, and we know no other save Thee![^413]*
 
 *Troparion:*
@@ -315,7 +315,7 @@ Dead unto sin, as standing alive before the Lord, O prophet, they were accounted
 *Theotokion:*
 Cease not to pray unto Him Whom thou gavest birth, O Mother of God, to save our souls who hymn thee, O all-pure one!
 
-*Another Heirmos [Canon of St. Methodius]:*
+*Another Irmos [Canon of St. Methodius]:*
 *Shine forth upon me, O Lord, the light of Thy commandments, for unto Thee my spirit wakes at dawn and hymns Thee; for Thou art our God, and unto Thee do I flee, O King of peace![^414]*
 
 *Troparion:*
@@ -331,7 +331,7 @@ Bearing streams of tears in all-night standings like pearls, O venerable one, by
 *Theotokion:*
 By thy prayers thou deliverest from every adversity them that flee beneath thy protection, O Mary, Mother of God; for after God, thou art the intercessor and hope of them that honor thee!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *The abyss surrounded me, the sea-monster became a tomb unto me; yet I cried unto Thee, the Lover of mankind, and Thy right hand saved me, O Lord![^416]*
 
 *Troparion:*
@@ -346,7 +346,7 @@ The honorable woman, sustained by faith, O prophet, received release from barren
 *Theotokion:*
 As the unburnt bush, and the mountain, and the animate ladder, and the heavenly gate, do we worthily glorify thee, O glorious Mary, boast of the Orthodox!
 
-*Another Heirmos [Canon of St. Methodius]:*
+*Another Irmos [Canon of St. Methodius]:*
 *The tempest of thoughts having overtaken me, pulls me down into the depth of immeasurable sins; but Thou, O good Helmsman, anticipate and steer me, as Thou didst the Prophet, and save me![^420]*
 
 *Troparion:*

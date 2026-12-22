@@ -70,7 +70,7 @@ Today the hill of the Caves rejoices, possessing thy relics like a priceless tre
 
 *To Eustratius of the Caves*
 
-*Canon to the Venerable-Martyr, Tone 1. Ode 1. Heirmos:*[^162]
+*Canon to the Venerable-Martyr, Tone 1. Ode 1. Irmos:*[^162]
 Thy victorious right hand has been divinely glorified in power, O Immortal One: for being almighty, it shattered adversaries, fashioning a new path through the deep for the Israelites.
 
 *Troparia:*
@@ -86,7 +86,7 @@ Departing from the voluptuous Egypt of this world, upon the all-honorable Cross 
 *Both now: Theotokion:*
 Departing from this voluptuous world as from Egypt, I return unto former things, pleasing myself by feeding on husks: grant me, O Virgin Bride of God, to turn away at least a little from these, that being free I may bring praise unto thee, singing a victorious song.
 
-*Ode 3. Heirmos:*[^163]
+*Ode 3. Irmos:*[^163]
 O Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein, gird me from on high with power, that I may cry aloud unto Thee: Holy art Thou, O animate temple of Thine ineffable glory, O Lover of mankind!
 
 *Troparia:*
@@ -110,7 +110,7 @@ Come, ye people, let us hymn the memory of the victorious sufferer, passing the 
 *Glory, both now: Theotokion:*
 Having a passionate life in the world, I find myself tossed by deadly winds; O thou that didst bear Christ the Helmsman, direct my life unto the calm haven, I pray, and grant me thy rich mercy.
 
-*Ode 4. Heirmos:*[^165]
+*Ode 4. Irmos:*[^165]
 Beholding with foresighted eyes thee as a mountain overshadowed by the grace of God, Habakkuk proclaimed that the Holy One of Israel should come forth from thee, for our salvation and renewal.
 
 *Troparia:*
@@ -128,7 +128,7 @@ Shut up in prison with other Christians, and tormented with hunger, O holy one, 
 *Both now: Theotokion:*
 Having been taken captive by noetic enemies, and being already near the prison of hades, unto thee, O Compassionate One, do I cry aloud: O Mother of God, when thou shalt stir up the captivity of my soul, then shall my tongue be filled with joy, and shall sing: Thy Son is risen, for He is almighty.
 
-*Ode 5. Heirmos:*[^166]
+*Ode 5. Irmos:*[^166]
 O Christ Who didst enlighten the ends of the world with the radiance of Thy coming, and illuminated them with Thy Cross: enlighten with the light of Thy divine knowledge the hearts of them that sing of Thee in orthodox manner.
 
 *Troparia:*
@@ -144,7 +144,7 @@ The wretched one, seeing that by the death of all the prisoners in the dungeon h
 *Both now: Theotokion:*
 O all-blessed Virgin, have compassion by thy grace upon my soul that perishes in sin, and satisfy it with angelic bread, and water it from the stream of the Church's sweetness, that I may find peace, a comfort for my soul.
 
-*Ode 6. Heirmos:*[^167]
+*Ode 6. Irmos:*[^167]
 The lowest abyss has surrounded us, and there is none to deliver; we are accounted as sheep for the slaughter *Service to the Holy Venerable-Martyr*
 
 ...we are accounted as sheep for the slaughter: save Thy people, O our God, for Thou art the strength of the weak and their restoration.
@@ -165,7 +165,7 @@ Thou that didst destroy the ancestral curse by thy blessed childbirth, O pure Mo
 *Kontakion, Tone 8:*[^168]
 As a zealot of the Master's passions and an agreeable follower of the ascetics, having instructed the captives by thy teaching, thou didst bring them unto Christ, O Eustratius; and deliver us who are captive unto passions by thy supplications, and show us to be emulators of thine honorable life, who cry aloud: Rejoice, thou that didst sweetly drink the cup of Christ's sufferings!
 
-*Ode 7. Heirmos:*[^169]
+*Ode 7. Irmos:*[^169]
 Thee, O Mother of God, we the faithful perceive as a noetic furnace: for as the Supremely Exalted One saved the three youths, so the Almighty One renewed the world in thy womb, the praised and supremely glorified God of our fathers.
 
 *Troparia:*
@@ -183,7 +183,7 @@ Thy words were sharp arrows unto the lawless ones, wherewith being pierced they 
 *Both now: Theotokion:*
 Pierced with the spear of sin by fierce Belial, make haste to apply the plaster of thy mercy, O Virgin Mother and Bride of God, that being healed I may ever sing unto thee, O Lady: Blessed art thou!
 
-*Ode 8. Heirmos:*[^170]
+*Ode 8. Irmos:*[^170]
 In the furnace the Israelite youths, as in a smelter, shone purer than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; sing and supremely exalt Him unto all ages.
 
 *Troparia:*
@@ -201,7 +201,7 @@ O priceless treasure of the most precious Jesus, who didst proceed from maternal
 
 ...here, and in the unwaning light unto the ages.
 
-*Ode 9. Heirmos:*[^171]
+*Ode 9. Irmos:*[^171]
 The unburnt bush showed forth an image of thy pure childbirth: and now we pray thee to extinguish the furnace of temptations against us, that we may unceasingly magnify thee, O Mother of God.
 
 *Troparia:*
@@ -254,15 +254,15 @@ The Cherub, seeing thee ascending unto heavenly realms on a fiery chariot, with 
 [^159]: Podoben model incipit: Slavonic 'Собеꙁнача́лное сло́во' (Tone 5), canonical Byzantine Greek 'Τὸν συνάναρχον Λόγον'.
 [^160]: Podoben model incipit: Slavonic 'Ско́рѡ предварѝ' (Tone 1), canonical Byzantine Greek 'Ταχὺ προκατάλαβε'.
 [^161]: Psalm 115:3 (Psalm 116:12 LXX).
-[^162]: Heirmos of Ode 1 (Canon to St. Eustratius): Exodus 15:6, 15:1–19 (Song of Moses at the Red Sea).
-[^163]: Heirmos of Ode 3 (Canon to St. Eustratius): 1 Samuel 2:1–10 (1 Kings 2:1–10 LXX; Song of Hannah).
+[^162]: Irmos of Ode 1 (Canon to St. Eustratius): Exodus 15:6, 15:1–19 (Song of Moses at the Red Sea).
+[^163]: Irmos of Ode 3 (Canon to St. Eustratius): 1 Samuel 2:1–10 (1 Kings 2:1–10 LXX; Song of Hannah).
 [^164]: Sessional Hymn to St. Eustratius, Tone 5.
-[^165]: Heirmos of Ode 4 (Canon to St. Eustratius): Habakkuk 3:1–19 (The Prayer of Habakkuk).
-[^166]: Heirmos of Ode 5 (Canon to St. Eustratius): Isaiah 26:9.
-[^167]: Heirmos of Ode 6 (Canon to St. Eustratius): Jonah 2:1–10 (The Prayer of Jonah).
+[^165]: Irmos of Ode 4 (Canon to St. Eustratius): Habakkuk 3:1–19 (The Prayer of Habakkuk).
+[^166]: Irmos of Ode 5 (Canon to St. Eustratius): Isaiah 26:9.
+[^167]: Irmos of Ode 6 (Canon to St. Eustratius): Jonah 2:1–10 (The Prayer of Jonah).
 [^168]: Kontakion to St. Eustratius, Tone 8.
-[^169]: Heirmos of Ode 7 (Canon to St. Eustratius): Daniel 3:26–56 (The Three Holy Children in the Furnace).
-[^170]: Heirmos of Ode 8 (Canon to St. Eustratius): Daniel 3:57–88 (The Song of the Three Youths).
-[^171]: Heirmos of Ode 9 (Canon to St. Eustratius): Exodus 3:2 (The Burning Bush).
+[^169]: Irmos of Ode 7 (Canon to St. Eustratius): Daniel 3:26–56 (The Three Holy Children in the Furnace).
+[^170]: Irmos of Ode 8 (Canon to St. Eustratius): Daniel 3:57–88 (The Song of the Three Youths).
+[^171]: Irmos of Ode 9 (Canon to St. Eustratius): Exodus 3:2 (The Burning Bush).
 [^172]: Reference to the Byzantine Emperor (Alexis I Comnenus), who ordered the punishment of the Jewish merchant and his conspirators in Korsun/Chersonesus after the martyrdom of St. Eustratius, fulfilling the saint's prophecy; Paterikon Discourse 29.
 [^173]: Woodcut engraving of Saint Niphont, Bishop of Novgorod (*С: Нїфо́нтъ Епⷭ҇копъ Новгородскій*), Discourse 14 of the Kyiv-Pechersk Paterikon. Tonsured at the Kyiv Caves Monastery where he shone in obedience and asceticism, he was consecrated Bishop of Novgorod in 1130. A zealous champion of canonical Orthodoxy, he refused to sanction the uncanonical marriage of Prince Svyatoslav Olgovich, firmly withstood Prince Izyaslav Mstislavich's attempt to appoint Clement Smolyatich as Metropolitan of Kyiv without the blessing of the Ecumenical Patriarch of Constantinople, and suffered imprisonment in the Caves for his fidelity to the canons. Returning to the Caves before his death, he was granted a vision of St. Theodosius shortly before falling asleep in the Lord on April 8, 1156; his incorrupt relics repose in the Near Caves.

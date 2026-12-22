@@ -17,7 +17,7 @@ A pillar of endurance hast thou been, rivaling the forebears, O venerable one: J
 
 With songs I honor Daniel the Stylite. By Joseph. Tone 8.
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone hath been gloriously glorified.
 
@@ -33,7 +33,7 @@ Having submitted to the laws of the Master, O father, thou hast put the flesh to
 
 Having become wholly man, He remained that which He was even after the Incarnation: the unchangeable Lord Who was born of thee, O Birthgiver of God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 O Lord, Maker of the celestial vault and Builder of the Church: Do Thou establish me in Thy love, O Summit of desires, Firm Foundation of the faithful, O only Lover of mankind.
 
@@ -64,7 +64,7 @@ O Hope of Christians, O all-holy Virgin, Whom thou didst bear as God beyond unde
 
 The undefiled Ewe-lamb, beholding the Lamb and Shepherd suspended dead upon the Tree, weeping, cried aloud, maternally lamenting: How shall I endure Thine ineffable descent, O my Son, and Thy voluntary sufferings, O all-good God?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Thou art my strength, O Lord, Thou art also my power; Thou art my God, Thou art my rejoicing, Who hast not left the bosom of the Father, and hast visited our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
@@ -83,7 +83,7 @@ The laws of nature are renewed in thee; for [thou didst bear] the Lawgiver...
 === LEAF p103 ===
 ...for thou hast borne the Word, beyond cause and beyond word, truly most pure one, Who hath delivered the human race from irrationality, of those who faithfully sing: Glory to Thy power, O Lover of mankind!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Why hast Thou cast me away from Thy face, O Light unwaning, and a strange darkness hath covered me, the wretched one? But turn me back, and guide my paths toward the light of Thy commandments, I pray Thee.
 
@@ -99,7 +99,7 @@ Illumined with a celestial ray, O father, and with divine splendor, thou didst d
 
 Having borne the Master, thou hast been revealed as higher than the celestial hosts, and thou hast divinized the nature of earthly beings, O Maiden Bride of God; therefore, as the most true Birthgiver of God, with soul and tongue we, the faithful, glorify thee, O Virgin.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the abyss of evils, I pray Thee; for unto Thee have I cried, and do Thou hear me, O God of my salvation.
 
@@ -124,7 +124,7 @@ As a star of manifold light, ascending upon the pillar, O blessed one, thou dids
 
 An unclean song is offered for the praise of thy struggles, O father, for I have not a clean heart, since I have shamefully defiled it; but do thou grant me speech, O holy one, cleanly to hymn thy life, at which the angels also were truly astonished; for thou wast as if bodiless, having received the unwaning light of understanding.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Hebrew youths in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages!
 
@@ -140,7 +140,7 @@ Dispel the mist of my passions through the brightness of thy prayer, O all-bless
 
 Be merciful unto me, O Virgin, and heal me who am wounded by the weapon of sin through the medicine of thy prayer, as I cry aloud: Blessed is the Fruit of thy womb!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Sevenfold did the Chaldean tormentor furiously kindle the furnace for the pious ones; but seeing them saved by a higher power, he cried aloud unto the Creator and Redeemer: Youths, bless; priests, hymn; people, supremely exalt Him unto all ages!
 
@@ -159,7 +159,7 @@ A new Job hast thou appeared, O right marvelous Daniel, beset by a multitude of 
 
 Holding the orthodox mind of the Fathers, O all-holy Sovereign Lady, and following thy words, O all-undefiled one, we now call thee blessed, for thou didst bear for us the blessed God; Whom we hymn in two natures and in one Hypostasis, crying aloud: Youths, bless; priests, hymn; people, supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Every hearing was awestruck at the ineffable condescension of God, how the Most High willingly came down even unto the flesh, being made man from a virginal womb; therefore, O most pure Birthgiver of God, we, the faithful, magnify thee.
 
@@ -253,7 +253,7 @@ With unceasing songs we call thee blessed, O Virgin, for thou didst bear One of 
 
 *At Matins, on "God is the Lord," the Resurrection troparion, twice; Glory..., Both now, of the Forefathers. After the 1st and after the 2nd Kathisma, the Resurrection sessional hymns; and the reading in the Commentary Gospel, the sequence of the Sunday. Thereafter the Polyeleos; and the Resurrection troparia: "The angelic assembly." Then the Hypakoe of the Tone; and the Sessional Hymn of the Forefathers; and a reading. The Anavathmoi, and the Prokeimenon of the Tone. "Let every breath." The Resurrection Gospel; and "Having beheld the Resurrection of Christ." Psalm 50. The Resurrection Sticheron.*
 
-*The Resurrection Canon, with the Heirmos unto 4; and of the Children unto 4, Tone 8; and of the Forefathers unto 6, Tone 6. Katavasia: "Christ is born." After Ode 3, the Hypakoe of the Forefathers, once, Tone 2: "Into the dew for the children." After Ode 6, the Kontakion of the Forefathers, Tone 6: "Disdaining the image made by hands;" and the Ikos. After Ode 9, the Resurrection Exapostilarion; Glory... of the Forefathers; Both now, Theotokion. At the Praises, the Resurrection stichera, 4; and of the Holy Forefathers, 4, Tone 2, Podoben: "O House of Ephratha" (До́ме є҆ѵфра́ѳовъ):*
+*The Resurrection Canon, with the Irmos unto 4; and of the Children unto 4, Tone 8; and of the Forefathers unto 6, Tone 6. Katavasia: "Christ is born." After Ode 3, the Hypakoe of the Forefathers, once, Tone 2: "Into the dew for the children." After Ode 6, the Kontakion of the Forefathers, Tone 6: "Disdaining the image made by hands;" and the Ikos. After Ode 9, the Resurrection Exapostilarion; Glory... of the Forefathers; Both now, Theotokion. At the Praises, the Resurrection stichera, 4; and of the Holy Forefathers, 4, Tone 2, Podoben: "O House of Ephratha" (До́ме є҆ѵфра́ѳовъ):*
 
 *Glory... of the Forefathers, Tone 7:*
 
@@ -322,7 +322,7 @@ A thankful praise, as is due, like the widow with those two mites, do I offer un
 
 I sing of the three youths and of great Daniel. By Theophanes. Tone 8.
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Having traversed the water as dry land, and escaped the Egyptian evil, the Israelite cried aloud: Let us sing unto our Redeemer and God!
 
@@ -342,7 +342,7 @@ The serpent's poison that was bitterly poured into Eve's ears dost thou heal, O 
 
 To the Fathers I fittingly now offer praise. By Joseph. Tone 1.
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Christ is born, glorify Him! Christ from heaven, go forth to meet Him! Christ on earth, be ye lifted up! Sing unto the Lord, all the earth, and with gladness sing praise, O ye people, for He hath been glorified!
 

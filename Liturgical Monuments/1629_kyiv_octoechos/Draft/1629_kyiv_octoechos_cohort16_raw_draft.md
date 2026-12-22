@@ -32,7 +32,7 @@ Having descended into Hades, O Christ, Thou didst take death captive, and having
 Thou didst appear fearful, O Lord, even as Thou layest in the tomb as one asleep; but having risen on the third day as One mighty, Thou didst raise Adam with Thyself, who glorifies Thy almighty uprising, O Lord, Lover of mankind.
 *Glory, and now. Theotokion:*
 Beneath thy shelter, O Sovereign Lady, all we who are born of earth flee, crying unto thee: O Theotokos, our hope, deliver us from our countless transgressions, and save our souls!
-*On Sunday at the Midnight Office, Canon to the Holy and Life-Originating Trinity, Tone 7. Ode 1. Heirmos: By Thy beck:*
+*On Sunday at the Midnight Office, Canon to the Holy and Life-Originating Trinity, Tone 7. Ode 1. Irmos: By Thy beck:*
 Open Thou the spiritual lips of my heart and these material lips to Thy praise, O Thrice-Radiant One, unique Godhead of all, that I may sing unto Thee...
 
 === LEAF p153 ===
@@ -44,7 +44,7 @@ That Thou mightest show forth the co-eternal power of Thy goodness, O unfathomab
 O unoriginate Mind, Who didst beget the co-eternal Word, and didst cause the co-unoriginate Spirit to shine forth: make us worthy to worship the one God, connatural in essence and tri-hypostatic!
 *Theotokion:*
 Thou didst appear unto Moses at the bush, O Word of God, as a consuming fire, yet leaving it unconsumed, prefiguring Thine incarnation from the Virgin, whereby Thou didst refashion mankind.
-*Ode 3. Heirmos: In the beginning, the heavens:*
+*Ode 3. Irmos: In the beginning, the heavens:*
 Hymning Thee as the single, thrice-radiant, and all-creative Master, we ask deliverance from sins and...
 
 **[Right Page — Fol. 151r]**
@@ -64,7 +64,7 @@ Unchangeably likened in all things unto men, O Word of God, Thou didst come fort
 Have mercy, O Holy Trinity, upon Thy servants who have sinned; and accept those who repent unto Thee, O Compassionate One, and vouchsafe them forgiveness!
 *Glory, and now. Theotokion:*
 Comfort our souls afflicted by sins, O all-pure Theotokos, and deliver from transgressions those who hymn thee, O Bride of God!
-*Ode 4. Heirmos: Leaving not the bosom of the Father:*
+*Ode 4. Irmos: Leaving not the bosom of the Father:*
 All-sustaining, thrice-radiant Unity, divine Principle and Savior of all: preserve and save Thy cantors now from sorrow, passions, and every constraint!
 Through symbolic utterances knowing of Thy incomprehensible, thrice-radiant Godhead, we sing unto Thee, O Lord and Lover of mankind, and we glorify Thy power.
 *Glory:*
@@ -74,7 +74,7 @@ Through symbolic utterances knowing of Thy incomprehensible, thrice-radiant Godh
 On earth as in heaven, together with the bodiless choirs, indivisibly we distinguish Thee, and in love we glorify Thee: O Unity Trinity, as reigning piously over all that exists!
 *And now. Theotokion:*
 Not departing from the Father's glory, the super-essential One willingly came down into our lowliness, became incarnate, and raised us unto divine glory, as He is merciful.
-*Ode 5. Heirmos: Night without light:*
+*Ode 5. Irmos: Night without light:*
 O primordial Nature of Light, Trinity in images, Unity in lights, glory, and power: establish us in Thy love! *(Twice)*
 *Glory:*
 Mind, Word, and Spirit, glorifying the one divine Principle and tri-personal Nature, we pray to be delivered from temptations and all affliction.
@@ -86,7 +86,7 @@ Taking shape in human nature from the holy Virgin, O Word of God, Thou didst tea
 **[Left Page — Fol. 152v]**
 
 ...unto the Trinity in unity, connatural and sharing one throne. [^158]
-*Ode 6. Heirmos: Swimming in the surge:*
+*Ode 6. Irmos: Swimming in the surge:*
 The dominion of equal glory, the monarchical divine Principle, being tri-hypostatic and immutable, one with another we glorify, having distinction only by the existential properties belonging to each. *(Twice)*
 *Glory:*
 The noetic ranks of angelic splendors praise the tri-personal divine Principle; and with them we too, with earthen lips, sing unto Thee, the Creator of all, as one, and faithfully glorify Thee.
@@ -100,7 +100,7 @@ O consubstantial Trinity, tri-hypostatic Unity...
 ...have mercy on those whom Thou hast created, O Intangible One, burning away the wickedness of our souls and enlightening the hearts of those who hymn Thy compassion: O God, glory to Thee!
 *Glory, and now. Theotokion:*
 Brighter than fire and more active than flame, O Mother of goodness, our Sovereign Lady: burning away the sins of men and enlightening the hearts of those who hymn thy great deeds, O woman full of divine grace!
-*Ode 7. Heirmos: He Who in the furnace:*
+*Ode 7. Irmos: He Who in the furnace:*
 Ever shining with beam-radiant splendors, O Thrice-Radiant God, inaccessible and super-essential Unity: save those who piously believe in Thee, O Master, and who worship Thee!
 Obedient to the voice of the divine prophets, Thee alone, the God of all, we glorify in three Persons, thus crying: Blessed...
 
@@ -113,7 +113,7 @@ Obedient to the voice of the divine prophets, Thee alone, the God of all, we glo
 With earthen lips, using the songs of the immaterial ranks, we sing unto Thee, O Holy Trinity, crying in unity of essence: Blessed art Thou, O Lord God of our fathers!
 *Theotokion:*
 That He Who fashioned man might renew him again, O all-pure one, having become visibly incarnate from thee, He deified mankind who thus cry out: Blessed art Thou, O Lord God of our fathers!
-*Ode 8. Heirmos: Unconsumed by fire:*
+*Ode 8. Irmos: Unconsumed by fire:*
 Vouchsafe the hearts of Thy cantors to be illumined with light-bestowing rays of the thrice-radiant Sun, and grant now unto all, as far as it is possible, ever to behold Thy beauty, O Unity Trinity, who with fitting faith warmly and gloriously hymn Thy majesty.
 Thou upholdest all things, O Triune and Single...
 
@@ -123,7 +123,7 @@ Thou upholdest all things, O Triune and Single...
 Make me a temple of Thy thrice-radiant ray, O Benefactor, Lover of mankind; and by communion and Thy overshadowing, show me inaccessible to invisible foes and bodily passions, O Sovereign Master, my monarchical God, O Lord of glory, that I may warmly sing unto ages of ages!
 *Theotokion:*
 The primordial Light, having shone forth from thy womb, O all-pure Mother of God, illumined the whole world with tri-radiant light, and revealed the earth as another heaven, singing: Bless the Lord, all ye works of the Lord, and exalt Him above all unto ages of ages!
-*Ode 9. Heirmos: Mother of God and Virgin:*
+*Ode 9. Irmos: Mother of God and Virgin:*
 To exalt and hymn Thee worthily, Whom...
 
 === LEAF p157 ===
@@ -181,7 +181,7 @@ They that fear the Lord have found the ways of life: now and ever are they beati
 Seeing thy offspring around thy table like young shoots, rejoice and be glad, bringing them unto Christ, O Chief of Shepherds!
 In the Holy Spirit is the depth of gifts, the riches of glory, and the great depth of judgments: equal in glory with the Father and the Son, and worshipped together as God.
 *Then the Prokeimenon, Tone 7: Arise, O Lord my God! Verse: I will praise Thee, O Lord, with my whole heart. "Let every breath praise the Lord." Verse: Praise God in His saints. The Gospel.*
-*Sunday Resurrection Canon, Tone 7. Ode 1. Heirmos:*
+*Sunday Resurrection Canon, Tone 7. Ode 1. Irmos:*
 
 **[Right Page — Fol. 157r]**
 
@@ -190,7 +190,7 @@ The tyranny of death was condemned by the Tree, through the unrighteous death ad
 Hades drew near unto Thee, but unable to crush Thy body with its teeth, its jaws were shattered; and Thou, O Savior, having destroyed the pangs of death, didst rise on the third day.
 *Theotokion:*
 The pangs of foremother Eve were loosed: escaping childbearing pangs, thou didst give birth without wedlock; therefore, knowing thee clearly as the all-pure Theotokos, all we glorify thee.
-*Second Canon, Cross-Resurrection. Ode 1. Heirmos: Like the former:*
+*Second Canon, Cross-Resurrection. Ode 1. Irmos: Like the former:*
 
 === LEAF p160 ===
 
@@ -200,7 +200,7 @@ Christ poured forth two life-bearing streams for me upon the Cross from His pier
 Dwelling in the tomb and rising on the third day, Christ granted incorruption unto the dead who awaited Him: let us sing unto Him, for He is glorified!
 *Theotokion:*
 Thou wast revealed as alone a virgin even after childbearing; for thou didst give birth to the Creator of the world: let us sing unto Him, for He is glorified!
-*Another Canon, to the Most Holy Theotokos, Tone 7. Ode 1. Heirmos: By Thy beck, into an earthen:*
+*Another Canon, to the Most Holy Theotokos, Tone 7. Ode 1. Irmos: By Thy beck, into an earthen:*
 Having given birth to the abyss of compassion, O Virgin, illumine my soul with thy light-bearing radiance, that I may worthily hymn the abyss of thy wonders!
 Seeing the sinful arrows wounding us, O Word, as the Benefactor Thou didst have mercy; therefore, ineffably united...
 
@@ -208,7 +208,7 @@ Seeing the sinful arrows wounding us, O Word, as the Benefactor Thou didst have 
 
 ...to flesh from thee, O all-pure one, is the super-divine One.
 Corruptible and frail human nature was held fast by death; but thou, O Sovereign Lady, having conceived the Life, didst lead it up from incorruption unto life.
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 In the beginning, O Lord and Savior, by Thine almighty Word Thou didst establish the heavens, and all their host by the all-creating divine Spirit: establish me upon the immovable rock of Thy confession!
 Having mounted upon the Tree of Thine own will, O merciful Savior, Thou didst suffer for our sake, and didst endure the wound that mediated humility and salvation unto the faithful, through which we were reconciled unto Thy merciful Father.
 Thou cleansest me from the wound, O Christ, who was wounded in soul by the serpent's bite, and Thou hast shown forth light unto those who of old...

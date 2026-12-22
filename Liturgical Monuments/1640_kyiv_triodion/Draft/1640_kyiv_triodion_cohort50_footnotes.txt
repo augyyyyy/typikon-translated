@@ -1,8 +1,8 @@
-[^1315]: Ode 4 Heirmos incipit and text: *Ode 4 Heirmos: "The Prophet heard" (Услыша пророк)*: Greek: Ἀκήκοεν ὁ Προφήτης (Hab. 3:2 LXX; Tone 6 Triode of Kyr Theodore).
-[^1316]: Ode 8 Heirmos: *Ode 8, Tone 6. Heirmos: "From the flame for the saints" (Из пламене святым)*: Greek: Ἐκ φλογὸς τοῖς Ὁσίοις (Tone 6, Ode 8 Heirmos by St. Joseph the Hymnographer).
-[^1317]: Ode 8 Heirmos: *Another Heirmos, of Kyr Theodore. The same Tone [Tone 6], Heirmos: "Thy singing children" (Пѣнии твои отроци)*: Greek: Οἱ ὑμνῳδοί σου παῖδες ἐν τῇ καμίνῳ (Tone 6, Ode 8 Heirmos by St. Theodore the Studite).
-[^1318]: Ode 9 Heirmos: *Ode 9, Tone 6. Heirmos: "God cannot be seen of men" (Бога человѣком)*: Greek: Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον (Tone 6, Ode 9 Heirmos by St. Joseph the Hymnographer).
-[^1319]: Ode 9 Heirmos: *Another Heirmos, of Kyr Theodore. The same Tone [Tone 6], Heirmos: "Conception without seed" (Безсѣменна зачатіа)*: Greek: Ἀσπόρου συλλήψεως (Tone 6, Ode 9 Heirmos by St. Theodore the Studite).
+[^1315]: Ode 4 Irmos incipit and text: *Ode 4 Irmos: "The Prophet heard" (Услыша пророк)*: Greek: Ἀκήκοεν ὁ Προφήτης (Hab. 3:2 LXX; Tone 6 Triode of Kyr Theodore).
+[^1316]: Ode 8 Irmos: *Ode 8, Tone 6. Irmos: "From the flame for the saints" (Из пламене святым)*: Greek: Ἐκ φλογὸς τοῖς Ὁσίοις (Tone 6, Ode 8 Heirmos by St. Joseph the Hymnographer).
+[^1317]: Ode 8 Irmos: *Another Irmos, of Kyr Theodore. The same Tone [Tone 6], Irmos: "Thy singing children" (Пѣнии твои отроци)*: Greek: Οἱ ὑμνῳδοί σου παῖδες ἐν τῇ καμίνῳ (Tone 6, Ode 8 Heirmos by St. Theodore the Studite).
+[^1318]: Ode 9 Irmos: *Ode 9, Tone 6. Irmos: "God cannot be seen of men" (Бога человѣком)*: Greek: Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον (Tone 6, Ode 9 Heirmos by St. Joseph the Hymnographer).
+[^1319]: Ode 9 Irmos: *Another Irmos, of Kyr Theodore. The same Tone [Tone 6], Irmos: "Conception without seed" (Безсѣменна зачатіа)*: Greek: Ἀσπόρου συλλήψεως (Tone 6, Ode 9 Heirmos by St. Theodore the Studite).
 [^1320]: Podoben model: *Tone 5, Podoben: "Rejoice, O container of ascetics" (Радуйся постником)*: Greek: Χαίροις ἀσκητικῶν (Stichera Prosomoia of Kyr Joseph).
 [^1321]: Podoben model: *Tone 1, Podoben: "A cloud of light" (Ѡ́блакъ тя)*: Greek: Νεφέλην σε φωτὸς (Prosomoion of St. Theodore the Studite).
 [^1322]: Woodcut engraving: Noah's Ark on the waters of the Deluge with Cyrillic inscription: *Пото́пъ го́рькагѡ мі́ра Непослу́шный ѡ҆сꙋжда́етъ* ("The Deluge condemns the disobedience of the bitter world"), depicting the Ark with animals and rain falling from clouds onto drowning mankind.

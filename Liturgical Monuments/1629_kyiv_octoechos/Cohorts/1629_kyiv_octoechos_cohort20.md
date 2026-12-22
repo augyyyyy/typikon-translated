@@ -4,7 +4,7 @@
 
 and knowing the upright Spirit proceeding from Thee, consubstantial and co-eternal.[^194]
 
-*Another Heirmos [Cross-Resurrection]: He Who came from Judea:*
+*Another Irmos [Cross-Resurrection]: He Who came from Judea:*
 
 God wrought salvation in the midst of the earth (Psalm 73:12 LXX), prophetically we cry: lifted up upon the Wood, He called all who cry in faith: Blessed art Thou, O God of our fathers!
 
@@ -14,7 +14,7 @@ Having risen from the tomb as from sleep, O bountiful One, Thou hast despoiled H
 
 We worship the Father, and we honor the good Son, and the Holy Spirit, confessing the three consubstantial Persons of the one God, crying: Blessed art Thou, O God of our fathers!
 
-*Theotokion: Heirmos, the same:*
+*Theotokion: Irmos, the same:*
 
 Incarnate from virginal loins, Thou appearedst for our salvation; therefore knowing Thy Mother to be the Theotokos, thankfully we cry: Blessed art Thou, O God of our fathers!
 
@@ -24,7 +24,7 @@ The Rod from the root of Jesse budded forth the all-blessed Fruit, O Virgin, bea
 
 Fill all with wisdom and divine strength, O hypostatic Wisdom of the Most High, for the sake of the Mother of God, who cry in faith: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Sevenfold the furnace did the Chaldean tyrant fiercely kindle for the pious ones with greater power; but having seen them saved, unto the Creator and Deliverer he cried: Children, bless; priests, hymn; ye people, supreme in glory exalt Him unto all ages (Daniel 3:57 LXX)!
 
@@ -42,7 +42,7 @@ The Crucified is risen, the boastful one is fallen; he who fell and was crushed 
 
 The tri-radiant Godhead shining in a single beam, from the one tri-hypostatic nature of the unoriginate Begetter: the co-natural Word unto the Father, and the co-reigning consubstantial Spirit: children, bless; priests, sing; ye people, supreme in glory exalt Him unto all ages!
 
-*Another Heirmos [Cross-Resurrection]: Victors over enemies:*
+*Another Irmos [Cross-Resurrection]: Victors over enemies:*
 
 Who stretched out His hands unto me upon the Tree,
 
@@ -56,7 +56,7 @@ Who raised me up from nethermost Hades when I was fallen, and honored me with th
 
 Hymning the tri-hypostatic Godhead in three Persons, ineffably, indivisibly, in one essence and glory: Bless all ye works of the Lord, and supreme in glory exalt Him unto all ages!
 
-*Another Heirmos [Theotokos]: The King of heaven, Whom hymn:*
+*Another Irmos [Theotokos]: The King of heaven, Whom hymn:*
 
 Quench the inflamed and fiery arrows of our adversaries against us, that we may hymn thee, O pure one, unto all ages!
 
@@ -70,7 +70,7 @@ therefore we hymn thee, O pure one, unto all ages!
 
 A bright and light-bearing lamp did He show thee forth unto the world: the unapproachable Light Who took up His abode in thee, O pure Virgin: therefore we hymn thee unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Let heaven be astonished at this, and let the ends of the earth tremble (Jeremiah 2:12 LXX): that God appeared in the flesh unto men, and thy womb became more spacious than the heavens; therefore, O Theotokos, the hierarchic ranks of angels and men do magnify thee.
 
@@ -86,7 +86,7 @@ The Son, God the Most High, consubstantial with the Father according to divine n
 
 Appearing from the Virgin, the Mother of God, beyond nature having brought forth the good Word in the flesh: Whom the Father uttered from His heart before all ages as He is good: Whom now also we perceive as transcendent above bodily forms, even though He clothed Himself in a body.
 
-*Another Heirmos [Cross-Resurrection]: Every ear was terrified:*
+*Another Irmos [Cross-Resurrection]: Every ear was terrified:*
 
 We know Thee as the Son of God, conceived by nature in the womb of the Mother of God, and having become man for our sake; and beholding Thee upon the Cross, suffering indeed by human nature, yet impassible as God
 
@@ -102,7 +102,7 @@ The grievous darkness of Hades was destroyed, for Christ, the Sun of Righteousne
 
 Direct and save and reign, O Son of the Mother of God, subjecting the Ishmaelite people that wage war against us unto the Christ-loving king;[^197] having as an invincible weapon Thy Cross set up with the spear, O all-powerful One!
 
-*Another Heirmos [Theotokos]: All [generations]:*
+*Another Irmos [Theotokos]: All [generations]:*
 
 Full of joy and gladness is thy memory unto those who draw near, pouring out healings unto those who piously proclaim thee as the Mother of God.
 
@@ -112,7 +112,7 @@ With psalms do we sing unto thee, O full of grace, and unceasingly we cry unto t
 
 Beautiful did thy Fruit bud forth, O Mother of God, not corruption unto those who partake, but the Mediator of life unto those who faithfully magnify thee.
 
-*At the Praises (Lauds), Stichera of the Resurrection, Tone 8:*
+*At the Praises (Praises), Stichera of the Resurrection, Tone 8:*
 
 O Lord, though Thou stoodest before the judgment seat to be judged by Pilate, yet Thou didst not depart from the throne where Thou sittest with the Father; and rising from the dead, Thou hast freed the world from the bondage of the alien, as Thou art bountiful and Lover of mankind.
 
@@ -242,7 +242,7 @@ Fearful is Thy judgment seat and righteous, and my deeds are grievous; but do Th
 
 Unwedded pure Theotokos Virgin, sole intercessor and protection of the faithful: deliver from afflictions, and sorrows, and all grievous circumstances those who have hope in thee, O Maiden, and save our souls by thy divine prayers!
 
-*On Monday, Canon of Repentance, Tone 1. Ode 1. Heirmos: Thy victorious [right hand]:*[^202]
+*On Monday, Canon of Repentance, Tone 1. Ode 1. Irmos: Thy victorious [right hand]:*[^202]
 
 Blot out the multitude of my sins according to the abundance of Thy mercies, O Christ, I pray Thee, and grant me the thought of turning, that I may glorify Thy bounties which surpass the mind!
 
@@ -260,7 +260,7 @@ Gloriously bearing within yourselves the fire of divine love, O holy ones, ye fe
 
 The ranks of the bodiless sing with us unto thee, O all-hymned Virgin, for thou didst bear in thy womb incarnate Him Who cannot be contained, remaining a virgin even as before His birth, O Bride!
 
-*Another Canon to the Bodiless Powers. Ode 1. Heirmos: The same:*
+*Another Canon to the Bodiless Powers. Ode 1. Irmos: The same:*
 
 **[Right Page — Fol. 198r]**
 
@@ -270,6 +270,6 @@ Mirrors of the divine-originate Light and of the tri-personal radiance, receivin
 
 He Who adorned the supreme powers as Commander of the ranks, took up His abode within thy womb, O unwedded Mother of God, which is higher than the Cherubim, and He became flesh without change.
 
-*Ode 3. Heirmos: Thou Who alone knowest:*[^203]
+*Ode 3. Irmos: Thou Who alone knowest:*[^203]
 
 Awake and arise, O my soul, and cry out: I have sinned unto Him Who alone knows thy secret things, and bring forth fruits of repentance, that the bountiful Lord may take compassion upon thee, a sinner, and deliver thee from the eternal fire!

@@ -24,8 +24,8 @@
 [^2166]: Stavrotheotokion following the Sessional Hymn of the Cross.
 [^2167]: Sessional Hymn following the Third Kathisma stichology at Matins.
 [^2168]: Stavrotheotokion following the third Sessional Hymn.
-[^2169]: Cf. Psalm 103:2 (LXX): "Who stretchest out the heavens like a curtain" (ἐκτείνων τὸν οὐρανὸν ὡσεὶ δέρριν / Пропный небо яко кожу). The heirmos of Ode 5 of the triode by St. Joseph the Hymnographer continues onto physical leaf 724.
-[^2170]: Ode 5, Heirmos concluding clause, by St. Joseph the Hymnographer.
+[^2169]: Cf. Psalm 103:2 (LXX): "Who stretchest out the heavens like a curtain" (ἐκτείνων τὸν οὐρανὸν ὡσεὶ δέρριν / Пропный небо яко кожу). The irmos of Ode 5 of the triode by St. Joseph the Hymnographer continues onto physical leaf 724.
+[^2170]: Ode 5, Irmos concluding clause, by St. Joseph the Hymnographer.
 [^2171]: Ode 5, first troparion by St. Joseph.
 [^2172]: Ode 5, second troparion by St. Joseph.
 [^2173]: Ode 5, Theotokion by St. Joseph.
@@ -34,7 +34,7 @@
 [^2176]: Ode 5, Triadikon (hymn to the Holy Trinity) by St. Theodore.
 [^2177]: Ode 5, Theotokion by St. Theodore.
 [^2178]: Ode 5, troparion of the Precious Cross concluding clause.
-[^2179]: Ode 5, Heirmos by St. Theodore the Studite (repeated at the end as katavasia). Cf. Isaiah 26:9.
+[^2179]: Ode 5, Irmos by St. Theodore the Studite (repeated at the end as katavasia). Cf. Isaiah 26:9.
 [^2180]: Ode 8, first troparion by St. Joseph the Hymnographer.
 [^2181]: Ode 8, second troparion by St. Joseph.
 [^2182]: Ode 8, third troparion by St. Joseph.
@@ -44,7 +44,7 @@
 [^2186]: Ode 8, Triadikon by St. Theodore the Studite.
 [^2187]: Ode 8, Theotokion by St. Theodore.
 [^2188]: Ode 8, troparion of the Precious Cross.
-[^2189]: Ode 8, Heirmos by St. Theodore the Studite (katavasia).
+[^2189]: Ode 8, Irmos by St. Theodore the Studite (katavasia).
 [^2190]: Ode 9, first troparion by St. Joseph the Hymnographer. Cf. 3 Kings (1 Kings) 19:11–12 (the gentle breeze / subtle whirlwind).
 [^2191]: Ode 9, second troparion by St. Joseph. Cf. Numbers 21:8–9 and John 3:14 (the bronze serpent lifted up on the wood).
 [^2192]: Ode 9, third troparion by St. Joseph.
@@ -54,7 +54,7 @@
 [^2196]: Ode 9, Triadikon by St. Theodore.
 [^2197]: Ode 9, Theotokion by St. Theodore.
 [^2198]: Ode 9, troparion of the Holy Passion of Christ.
-[^2199]: Ode 9, Heirmos by St. Theodore the Studite (katavasia).
+[^2199]: Ode 9, Irmos by St. Theodore the Studite (katavasia).
 [^2200]: Aposticha Idiomelon of Matins, Tone 8, allegorizing the Parable of the Good Samaritan (Luke 10:30–37).
 [^2201]: Martyrikon of the Aposticha, Tone 8.
 [^2202]: Stavrotheotokion of the Aposticha.

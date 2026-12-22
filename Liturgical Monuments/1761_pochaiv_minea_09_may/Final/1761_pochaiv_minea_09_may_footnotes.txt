@@ -110,7 +110,7 @@
 
 [^54]: An epigraphic witness to Constantinople ('great among cities and reigning over all'), where St. Acacius the Centurion was martyred. Emperor Constantine subsequently erected a celebrated martyrium church in his honor at the *Heptaskalon*, which was regarded as one of the chief protective shrines and 'crowns' of the imperial capital.
 
-[^55]: On May 7, the Menaion prescribes the Matins canon of the luminous apparition of the Precious Cross to be combined with the canon of the prevailing festal period from the Pentecostarion (e.g., Mid-Pentecost or Pascha), appointing the Pentecostarion canon with the heirmos to 6, and the canon of the Precious Cross to 6.
+[^55]: On May 7, the Menaion prescribes the Matins canon of the luminous apparition of the Precious Cross to be combined with the canon of the prevailing festal period from the Pentecostarion (e.g., Mid-Pentecost or Pascha), appointing the Pentecostarion canon with the irmos to 6, and the canon of the Precious Cross to 6.
 
 [^56]: The Ikos of May 7 links the 351 A.D. apparition of the Cross over Jerusalem to the historic vision of Constantine the Great before the Battle of the Milvian Bridge (312 A.D.), proclaiming the Cross as the perpetual protective sign and 'weapon of peace' granted to the Christian empire.
 
@@ -166,7 +166,7 @@
 
 [^82]: Psalm 88:6 (LXX) / Psalm 89:5: 'The heavens shall confess Thy wonders, O Lord; and Thy truth in the congregation of the saints.'
 
-[^83]: In the Byzantine liturgical tradition, 'More honorable than the Cherubim' is omitted at Ode 9 throughout the Paschal season and during Major feasts of the Lord, being replaced by the Festal Refrains and the Heirmos of Ode 9.
+[^83]: In the Byzantine liturgical tradition, 'More honorable than the Cherubim' is omitted at Ode 9 throughout the Paschal season and during Major feasts of the Lord, being replaced by the Festal Refrains and the Irmos of Ode 9.
 
 [^84]: The liturgical reading from the Apocalypse of St. John is traditionally appointed to be read during the All-Night Vigil of the Apostle at the Blessing of the Loaves (Artoklasia), in keeping with the ancient monastic practice of reading his Revelation.
 
@@ -328,21 +328,21 @@
 
 [^163]: Matthew 10:1–8 (Pericope 34).
 
-[^164]: Heirmos of Ode 1, based on Psalm 44:2 (LXX): "My heart hath poured forth a good word; I speak of my works unto the king."
+[^164]: Irmos of Ode 1, based on Psalm 44:2 (LXX): "My heart hath poured forth a good word; I speak of my works unto the king."
 
-[^165]: Heirmos of Ode 3, based on 1 Kings (1 Samuel) 2:2–3 (LXX) and Jeremiah 9:23–24.
+[^165]: Irmos of Ode 3, based on 1 Kings (1 Samuel) 2:2–3 (LXX) and Jeremiah 9:23–24.
 
-[^166]: Heirmos of Ode 4, based on Isaiah 19:1: "Behold, the Lord sits on a swift cloud, and shall come into Egypt," and Habakkuk 3:2 (LXX).
+[^166]: Irmos of Ode 4, based on Isaiah 19:1: "Behold, the Lord sits on a swift cloud, and shall come into Egypt," and Habakkuk 3:2 (LXX).
 
-[^167]: Heirmos of Ode 5, based on John 12:46: "I am come a light into the world, that whosoever believes on Me should not abide in darkness."
+[^167]: Irmos of Ode 5, based on John 12:46: "I am come a light into the world, that whosoever believes on Me should not abide in darkness."
 
-[^168]: Heirmos of Ode 6, based on Jonah 2:10 (LXX) and John 19:34.
+[^168]: Irmos of Ode 6, based on Jonah 2:10 (LXX) and John 19:34.
 
-[^169]: Daniel 3:22, 26 (LXX): Heirmos of Ode 7.
+[^169]: Daniel 3:22, 26 (LXX): Irmos of Ode 7.
 
-[^170]: Heirmos of Ode 8.
+[^170]: Irmos of Ode 8.
 
-[^171]: Heirmos of Ode 9.
+[^171]: Irmos of Ode 9.
 
 [^172]: Psalm 63:11 (LXX): "The righteous man shall be glad in the Lord, and shall hope in Him."
 
@@ -616,7 +616,7 @@
 
 [^307]: Leaf p161 opens mid-troparion completing the final Ode 9 troparion of the Canon to Holy Martyr Thalelaeus begun on physical leaf p160 (Page_0160.jpg).
 
-[^308]: Leaf p162 concludes mid-phrase at the end of the first half of the Ode 9 Heirmos (дв҃и́ческагѡ [чре́ва]), completed on leaf p163 (Page_0163.jpg).
+[^308]: Leaf p162 concludes mid-phrase at the end of the first half of the Ode 9 Irmos (дв҃и́ческагѡ [чре́ва]), completed on leaf p163 (Page_0163.jpg).
 
 [^309]: Slavonic: Ст҃ы́хъ вели́кихъ цре́й, и҆ равноапо́столѡвъ, кѡнстанти́на, и҆ є҆ле́ны. The imperial titles are translated diplomatically according to Master Translation Standard MTS-1.
 
@@ -672,17 +672,17 @@
 
 [^335]: The initial phrase of this alternate Theotokion is printed partly in red ink in the margin: "Гла́сы велича́ю та̀ * ра́достными чи́стаѧ" ("With voices I magnify thee, with joyful lips, O Pure One...").
 
-[^336]: Ode 1 Heirmos: cf. Exodus 15:1–19 (Song of Moses).
+[^336]: Ode 1 Irmos: cf. Exodus 15:1–19 (Song of Moses).
 
-[^337]: Ode 3 Heirmos: cf. 1 Samuel 2:1–2 (Song of Hannah, LXX 1 Kingdoms 2:1–2).
+[^337]: Ode 3 Irmos: cf. 1 Samuel 2:1–2 (Song of Hannah, LXX 1 Kingdoms 2:1–2).
 
-[^338]: Ode 4 Heirmos: cf. Habakkuk 3:1–19 (Song of Habakkuk, LXX).
+[^338]: Ode 4 Irmos: cf. Habakkuk 3:1–19 (Song of Habakkuk, LXX).
 
 [^339]: Psalm 44:2 (LXX): "My tongue is the pen of a quickly writing scribe."
 
 [^340]: 1 Corinthians 4:9: "For we are made a spectacle unto the world, and to angels, and to men."
 
-[^341]: Ode 6 Heirmos: cf. Jonah 2:2–9 (Song of Jonah).
+[^341]: Ode 6 Irmos: cf. Jonah 2:2–9 (Song of Jonah).
 
 [^342]: St. Michael opposed the iconoclasts, who were associated by Orthodox defenders with the heresy of Mani (the Manichaeans) for denying the physical reality and depictability of Christ's incarnate human nature.
 
@@ -704,19 +704,19 @@
 
 [^351]: In the hagiographical tradition of St. Simeon Stylites the Younger, an angel of the Lord appeared to him during his childhood, instructing him in ascetic life and the way of angelic contemplation.
 
-[^352]: Ode 4 Heirmos: cf. Habakkuk 3:1–19 (Song of Habakkuk, LXX).
+[^352]: Ode 4 Irmos: cf. Habakkuk 3:1–19 (Song of Habakkuk, LXX).
 
 [^353]: Song of Songs 2:2: "As the lily among thorns, so is my love among the daughters."
 
 [^354]: Physical leaf p190 (Fol. 95v) concludes mid-sentence at the end of the first stanza of the Ikos with the catchword "принесо́мъ" ("let us offer"), completed on physical leaf p191 in Cohort 20.
 
-[^355]: Ode 7 Heirmos: cf. Daniel 3:19–25, 49–50; Song of the Three Holy Youths (LXX Daniel 3:26–45, 52–56).
+[^355]: Ode 7 Irmos: cf. Daniel 3:19–25, 49–50; Song of the Three Holy Youths (LXX Daniel 3:26–45, 52–56).
 
 [^356]: St. Simeon established his monastery upon the mountain called the Marvelous Mountain (Mons Admirabilis, or Marvelous Mountain), situated southwest of Antioch near Seleucia Pieria.
 
-[^357]: Ode 8 Heirmos: cf. Daniel 3:19–20; Song of the Three Holy Youths (LXX Daniel 3:57–88).
+[^357]: Ode 8 Irmos: cf. Daniel 3:19–20; Song of the Three Holy Youths (LXX Daniel 3:57–88).
 
-[^358]: Ode 9 Heirmos: cf. Habakkuk 3:2; Luke 1:48.
+[^358]: Ode 9 Irmos: cf. Habakkuk 3:2; Luke 1:48.
 
 [^359]: An allusion to the Gospel miracle of the multiplication of loaves (Matthew 14:15–21; 15:32–38) mirrored in the life of St. Simeon, who multiplied wheat in the monastery's empty granaries during a time of famine.
 
@@ -740,11 +740,11 @@
 
 [^369]: Psalm 131:1 (LXX).
 
-[^370]: Fol. 99r–99v (physical leaves p197–p198) contains a physical paper repair patch at the lower outer corner, partially obscuring the printed Theotokion on Fol. 99r (col. 2) and the initial of the Ode 1 Heirmos on Fol. 99v (col. 1). The bracketed portions are editorially restored from the surviving letter-traces visible beneath the repair tissue and the standard Slavonic text of the Theotokion and Heirmos.
+[^370]: Fol. 99r–99v (physical leaves p197–p198) contains a physical paper repair patch at the lower outer corner, partially obscuring the printed Theotokion on Fol. 99r (col. 2) and the initial of the Ode 1 Irmos on Fol. 99v (col. 1). The bracketed portions are editorially restored from the surviving letter-traces visible beneath the repair tissue and the standard Slavonic text of the Theotokion and Irmos.
 
 [^371]: John 1:29: "Behold the Lamb of God, which takes away the sin of the world."
 
-[^372]: Ode 1 Heirmos: cf. Exodus 14:21–28; 15:1–19.
+[^372]: Ode 1 Irmos: cf. Exodus 14:21–28; 15:1–19.
 
 [^373]: Luke 1:20, 64: Zechariah's dumbness was loosed at the naming of John.
 
@@ -754,23 +754,23 @@
 
 [^376]: The translation of the head to Constantinople ("the imperial city").
 
-[^377]: Ode 3 Heirmos: an ancient byzantine heirmos composed by St. John Damascene.
+[^377]: Ode 3 Irmos: an ancient byzantine irmos composed by St. John Damascene.
 
 [^378]: The contrast between Salome's wanton dance before Herod (Matthew 14:6–11) and the reverent entry of the Baptist's head into the church at Constantinople carried by Patriarch Ignatius.
 
 [^379]: Emperor Michael III and Patriarch Ignatius met the procession carrying the head of the Baptist into the capital city.
 
-[^380]: Ode 4 Heirmos: cf. Habakkuk 3:2 (LXX).
+[^380]: Ode 4 Irmos: cf. Habakkuk 3:2 (LXX).
 
 [^381]: Luke 1:17: "And he shall go before Him in the spirit and power of Elias."
 
-[^382]: Ode 5 Heirmos: cf. Psalm 42:2; Isaiah 26:9.
+[^382]: Ode 5 Irmos: cf. Psalm 42:2; Isaiah 26:9.
 
 [^383]: Comana in Pontus (Cappadocia), where the precious head had been concealed during the period of iconoclastic persecution before its third finding ca. 850.
 
 [^384]: "The hierarch sharing the name of the God-bearer" (*бг҃оно́сца тезоимени́тый*) designates Patriarch Ignatius of Constantinople (847–858, 867–877), named after St. Ignatius the God-bearer (Theophoros) of Antioch.
 
-[^385]: Ode 6 Heirmos: cf. Jonah 2:2–9.
+[^385]: Ode 6 Irmos: cf. Jonah 2:2–9.
 
 [^386]: The reference to the "bitter winter of heresies" (*є҆ресе́й разорѝ го́рькꙋю зи́мꙋ*) commemorates the final overthrow of the iconoclast heresy in 843 under Empress Theodora and the subsequent flourishing of veneration of relics and icons.
 

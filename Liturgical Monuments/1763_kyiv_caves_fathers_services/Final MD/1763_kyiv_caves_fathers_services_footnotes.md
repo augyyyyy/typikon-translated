@@ -116,11 +116,11 @@
 
 [^57]: Ps. 33:18 [LXX] (Ps. 34:17): "The righteous cried, and the Lord heard them, and delivered them out of all their afflictions."
 
-[^58]: Heirmos of Ode 7: Dan. 3:26–56 (Song of the Three Holy Children in the Babylonian furnace).
+[^58]: Irmos of Ode 7: Dan. 3:26–56 (Song of the Three Holy Children in the Babylonian furnace).
 
-[^59]: Heirmos of Ode 8: Dan. 3:57–88 (The Song of the Three Youths).
+[^59]: Irmos of Ode 8: Dan. 3:57–88 (The Song of the Three Youths).
 
-[^60]: Heirmos of Ode 9: Theotokion heirmos depicting the Mother of God as spiritual heaven, cherubic throne, and radiant bridal chamber.
+[^60]: Irmos of Ode 9: Theotokion irmos depicting the Mother of God as spiritual heaven, cherubic throne, and radiant bridal chamber.
 
 [^61]: Podoben model incipit: Slavonic 'Да́лъ є҆сѝ зна́менїе' (Ps. 59:6 [LXX]); Tone 4.
 
@@ -130,19 +130,19 @@
 
 [^64]: Podoben model incipit: Slavonic 'Ꙗ҆́кѡ до́блѧ' (Tone 4), canonical Greek 'Ὡς γενναῖον ἐν μάρτυσιν'.
 
-[^65]: Heirmos of Ode 1: Exodus 15:1–19 (The Song of Moses at the Red Sea).
+[^65]: Irmos of Ode 1: Exodus 15:1–19 (The Song of Moses at the Red Sea).
 
-[^66]: Heirmos of Ode 3: Psalm 117:22 [LXX] (118:22 MT); Matt. 21:42.
+[^66]: Irmos of Ode 3: Psalm 117:22 [LXX] (118:22 MT); Matt. 21:42.
 
-[^67]: Heirmos of Ode 4: Habakkuk 3:11.
+[^67]: Irmos of Ode 4: Habakkuk 3:11.
 
-[^68]: Heirmos of Ode 5: Isaiah 26:12.
+[^68]: Irmos of Ode 5: Isaiah 26:12.
 
-[^69]: Heirmos of Ode 6: Jonah 2:3–7.
+[^69]: Irmos of Ode 6: Jonah 2:3–7.
 
-[^70]: Heirmos of Ode 7: Daniel 3:19–24 (The three youths in the furnace).
+[^70]: Irmos of Ode 7: Daniel 3:19–24 (The three youths in the furnace).
 
-[^71]: Heirmos of Ode 8: Daniel 3:57.
+[^71]: Irmos of Ode 8: Daniel 3:57.
 
 [^72]: Woodcut engraving of Saint Nikon the Dry of the Caves. Discourses 21 and 22 of the Kyiv-Pechersk Paterikon recount that during a Polovtsian raid on Kyiv in 1096, Nikon was captured and held in bondage for three years, starved, scorched with fire, and dried out like wood (hence 'the Dry'), until he was invisibly transported by an angel into the Dormition Church of the Kyiv-Pechersk Lavra.
 
@@ -150,21 +150,21 @@
 
 [^74]: Podoben model incipit: Slavonic 'Да́лъ є҆сѝ зна́менїе' (Ps. 59:6 [LXX]); Tone 4.
 
-[^75]: Heirmos of Ode 1: Exodus 15:1–2; Song of Moses (Ps. 117:14; Ex. 15:2).
+[^75]: Irmos of Ode 1: Exodus 15:1–2; Song of Moses (Ps. 117:14; Ex. 15:2).
 
-[^76]: Heirmos of Ode 3: 1 Samuel 2:1–5 (1 Kings 2:1–5 LXX; Song of Hannah).
+[^76]: Irmos of Ode 3: 1 Samuel 2:1–5 (1 Kings 2:1–5 LXX; Song of Hannah).
 
-[^77]: Heirmos of Ode 4: Habakkuk 3:2–13.
+[^77]: Irmos of Ode 4: Habakkuk 3:2–13.
 
-[^78]: Heirmos of Ode 5: Isaiah 26:9.
+[^78]: Irmos of Ode 5: Isaiah 26:9.
 
-[^79]: Heirmos of Ode 6: Jonah 2:2–9.
+[^79]: Irmos of Ode 6: Jonah 2:2–9.
 
-[^80]: Heirmos of Ode 7: Daniel 3:26–56.
+[^80]: Irmos of Ode 7: Daniel 3:26–56.
 
-[^81]: Heirmos of Ode 8: Daniel 3:57–88.
+[^81]: Irmos of Ode 8: Daniel 3:57–88.
 
-[^82]: Heirmos of Ode 9: Theotokion heirmos contrasting Eve's curse with the blessing brought by the Mother of God.
+[^82]: Irmos of Ode 9: Theotokion irmos contrasting Eve's curse with the blessing brought by the Mother of God.
 
 [^83]: Woodcut engraving of Saint Mark the Grave-Digger of the Caves (Discourse 24 of the Kyiv-Pechersk Paterikon). St. Mark spent thirty years digging graves for the brethren in the Caves of Kyiv, endowed with miraculous power over the dead to command them to turn over, pour oil upon themselves, or wait until morning before burial.
 
@@ -176,21 +176,21 @@
 
 [^87]: Paremia readings at Vespers: the rubric directs the reader to the Feast of the Procession of the Honorable Wood of the Life-Giving Cross on August 1 (fol. 1v of the 1763 edition), where three Old Testament readings are appointed (Exodus 15:22–16:1, Proverbs 3:11–18, Isaiah 60:11–16).
 
-[^88]: Heirmos of Ode 1: Exodus 15:1–19 (The Song of Moses at the Red Sea).
+[^88]: Irmos of Ode 1: Exodus 15:1–19 (The Song of Moses at the Red Sea).
 
-[^89]: Heirmos of Ode 3: 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah).
+[^89]: Irmos of Ode 3: 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah).
 
-[^90]: Heirmos of Ode 4: Habakkuk 3:1–13 (The Prayer of Habakkuk).
+[^90]: Irmos of Ode 4: Habakkuk 3:1–13 (The Prayer of Habakkuk).
 
-[^91]: Heirmos of Ode 5: Isaiah 26:9–12.
+[^91]: Irmos of Ode 5: Isaiah 26:9–12.
 
-[^92]: Heirmos of Ode 6: Jonah 2:1–10 (The Prayer of Jonah).
+[^92]: Irmos of Ode 6: Jonah 2:1–10 (The Prayer of Jonah).
 
-[^93]: Heirmos of Ode 7: Dan. 3:26–56 (Song of the Three Holy Children in the Babylonian furnace).
+[^93]: Irmos of Ode 7: Dan. 3:26–56 (Song of the Three Holy Children in the Babylonian furnace).
 
-[^94]: Heirmos of Ode 8: Dan. 3:57–88 (The Song of the Three Youths).
+[^94]: Irmos of Ode 8: Dan. 3:57–88 (The Song of the Three Youths).
 
-[^95]: Heirmos of Ode 9: Theotokion heirmos to the Mother of God as the luminary of the unwaning Light.
+[^95]: Irmos of Ode 9: Theotokion irmos to the Mother of God as the luminary of the unwaning Light.
 
 [^96]: Woodcut engraving of Saint Gregory the Wonderworker of the Caves (*Прⷣ: Григо́рїй Чꙋдотво́рецъ Пече́рскїй*). According to Discourse 25 of the Kyiv-Pechersk Paterikon, St. Gregory was gifted with discernment and prophecy; when Prince Rostislav Vsevolodovich was marching on an expedition against the Polovtsi in 1093, his servants mocked the elder, who prophesied that the prince and his warriors would drown in the Stuhna River. Enraged, Rostislav had Gregory bound hand and foot with a heavy stone tied around his neck and cast into the Dnipro River. The prophecy was fulfilled shortly thereafter at the Battle of the Stuhna.
 
@@ -200,21 +200,21 @@
 
 [^99]: Internal folio cross-reference in the Kyiv 1763 edition: the three Old Testament readings at Vespers are located on Fol. 30v (physical leaf p35, Cohort 4), prescribed for Ven. Anthony and the monastic fathers (Wisdom of Solomon 5:15–6:3, Wisdom of Solomon 3:1–9, Wisdom of Solomon 4:7–15).
 
-[^100]: Heirmos of Ode 1: Exodus 15:1–19; Theophany Heirmos, Tone 2: 'Глꙋбины̀ ѿкры́лъ є҆́сть дно̀' (Cosmas of Maiuma).
+[^100]: Irmos of Ode 1: Exodus 15:1–19; Theophany Irmos, Tone 2: 'Глꙋбины̀ ѿкры́лъ є҆́сть дно̀' (Cosmas of Maiuma).
 
-[^101]: Heirmos of Ode 3: 1 Samuel 2:10 (1 Kings 2:10 LXX; Song of Hannah); Theophany Heirmos, Tone 2: 'Крѣ́пость даѧ́й цр҃є́мъ на́шымъ гдⷭ҇ь'.
+[^101]: Irmos of Ode 3: 1 Samuel 2:10 (1 Kings 2:10 LXX; Song of Hannah); Theophany Irmos, Tone 2: 'Крѣ́пость даѧ́й цр҃є́мъ на́шымъ гдⷭ҇ь'.
 
-[^102]: Heirmos of Ode 4: Habakkuk 3:1–19; Theophany Heirmos, Tone 2: 'Оу҆слы́шахъ гдⷭ҇и гла́съ тво́й'.
+[^102]: Irmos of Ode 4: Habakkuk 3:1–19; Theophany Irmos, Tone 2: 'Оу҆слы́шахъ гдⷭ҇и гла́съ тво́й'.
 
-[^103]: Heirmos of Ode 5: Isaiah 26:9; Theophany Heirmos, Tone 2: 'І҆и҃съ живота̀ нача́лникъ'.
+[^103]: Irmos of Ode 5: Isaiah 26:9; Theophany Irmos, Tone 2: 'І҆и҃съ живота̀ нача́лникъ'.
 
-[^104]: Heirmos of Ode 6: Jonah 2:1–10; Theophany Heirmos, Tone 2: 'Гла́съ словесѐ, свѣти́льникъ свѣ́та'.
+[^104]: Irmos of Ode 6: Jonah 2:1–10; Theophany Irmos, Tone 2: 'Гла́съ словесѐ, свѣти́льникъ свѣ́та'.
 
-[^105]: Heirmos of Ode 7: Daniel 3:26–56; Theophany Heirmos, Tone 2: 'Ю҆́ношы бл҃гочести̑выѧ'.
+[^105]: Irmos of Ode 7: Daniel 3:26–56; Theophany Irmos, Tone 2: 'Ю҆́ношы бл҃гочести̑выѧ'.
 
-[^106]: Heirmos of Ode 8: Daniel 3:57–88; Theophany Heirmos, Tone 2: 'Та́йнꙋ пресла́внꙋю вавѷлѡ́нскаѧ показа̀ пе́щь'.
+[^106]: Irmos of Ode 8: Daniel 3:57–88; Theophany Irmos, Tone 2: 'Та́йнꙋ пресла́внꙋю вавѷлѡ́нскаѧ показа̀ пе́щь'.
 
-[^107]: Heirmos of Ode 9: Theotokion Heirmos of Theophany, Tone 2: 'Недоумѣва́етъ вся́къ ѧ҆зы́къ бл҃гохвали́ти по достоѧ́нїю' (Cosmas of Maiuma).
+[^107]: Irmos of Ode 9: Theotokion Irmos of Theophany, Tone 2: 'Недоумѣва́етъ вся́къ ѧ҆зы́къ бл҃гохвали́ти по достоѧ́нїю' (Cosmas of Maiuma).
 
 [^108]: Podoben model incipit: Slavonic 'Нб҃ныхъ чинѡ́въ' (Tone 1), canonical Greek 'Τῶν οὐρανίων ταγμάτων'.
 
@@ -236,19 +236,19 @@
 
 [^117]: Podoben model incipit: Slavonic 'Собеꙁнача́лное сло́во' (Tone 5), canonical Byzantine Greek 'Τὸν συνάναρχον Λόγον'.
 
-[^118]: Heirmos of Ode 1: Exodus 15:1–19 (The Song of Moses at the Red Sea).
+[^118]: Irmos of Ode 1: Exodus 15:1–19 (The Song of Moses at the Red Sea).
 
-[^119]: Heirmos of Ode 3: 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah).
+[^119]: Irmos of Ode 3: 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah).
 
-[^120]: Heirmos of Ode 4: Habakkuk 3:1–19 (The Prayer of Habakkuk).
+[^120]: Irmos of Ode 4: Habakkuk 3:1–19 (The Prayer of Habakkuk).
 
-[^121]: Heirmos of Ode 5: Isaiah 26:9–12.
+[^121]: Irmos of Ode 5: Isaiah 26:9–12.
 
-[^122]: Heirmos of Ode 6: Jonah 2:1–10 (The Prayer of Jonah).
+[^122]: Irmos of Ode 6: Jonah 2:1–10 (The Prayer of Jonah).
 
-[^123]: Heirmos of Ode 7: Daniel 3:1–24 (The Three Holy Children in the Babylonian Furnace).
+[^123]: Irmos of Ode 7: Daniel 3:1–24 (The Three Holy Children in the Babylonian Furnace).
 
-[^124]: Heirmos of Ode 8: Daniel 3:57–88 (The Song of the Three Youths).
+[^124]: Irmos of Ode 8: Daniel 3:57–88 (The Song of the Three Youths).
 
 [^125]: Podoben model incipit: Slavonic 'Нб҃ныхъ чинѡ́въ' (Tone 4, adaptation of Tone 1 model), canonical Byzantine Greek 'Τῶν οὐρανίων ταγμάτων'.
 
@@ -258,21 +258,21 @@
 
 [^128]: Podoben model incipit: Slavonic 'Да́лъ є҆сѝ ꙁна́менїе' (Tone 4), canonical Byzantine Greek 'Ἔδωκας σημείωσιν'.
 
-[^129]: Heirmos of Ode 1: Exodus 15:1–19 (The Song of Moses at the Red Sea).
+[^129]: Irmos of Ode 1: Exodus 15:1–19 (The Song of Moses at the Red Sea).
 
-[^130]: Heirmos of Ode 3: 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah) and Psalm 103:2 / 135:5–6 (LXX).
+[^130]: Irmos of Ode 3: 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah) and Psalm 103:2 / 135:5–6 (LXX).
 
-[^131]: Heirmos of Ode 4: Habakkuk 3:1–19 (The Prayer of Habakkuk).
+[^131]: Irmos of Ode 4: Habakkuk 3:1–19 (The Prayer of Habakkuk).
 
-[^132]: Heirmos of Ode 5: Psalm 42:2 / 87:14; Isaiah 26:9.
+[^132]: Irmos of Ode 5: Psalm 42:2 / 87:14; Isaiah 26:9.
 
-[^133]: Heirmos of Ode 6: Jonah 2:1–10 (The Prayer of Jonah).
+[^133]: Irmos of Ode 6: Jonah 2:1–10 (The Prayer of Jonah).
 
-[^134]: Heirmos of Ode 7: Daniel 3:26–56 (The Three Holy Children in the Babylonian Furnace).
+[^134]: Irmos of Ode 7: Daniel 3:26–56 (The Three Holy Children in the Babylonian Furnace).
 
-[^135]: Heirmos of Ode 8 (Canon to St. Prokhor): Daniel 3:57–88 (The Song of the Three Holy Children in the Furnace).
+[^135]: Irmos of Ode 8 (Canon to St. Prokhor): Daniel 3:57–88 (The Song of the Three Holy Children in the Furnace).
 
-[^136]: Heirmos of Ode 9 (Canon to St. Prokhor): Luke 1:46–55 (The Magnificat).
+[^136]: Irmos of Ode 9 (Canon to St. Prokhor): Luke 1:46–55 (The Magnificat).
 
 [^137]: Psalm 149:5 (LXX).
 
@@ -282,23 +282,23 @@
 
 [^140]: Podoben model incipit: Slavonic 'Ѡ҆ пресла́внагѡ чꙋдесѐ' (Tone 8), canonical Byzantine Greek 'Ὢ τοῦ παραδόξου θαύματος'.
 
-[^141]: Heirmos of Ode 1 (Canon to St. Isaac): Exodus 15:4, 15:1–19 (The Song of Moses at the Red Sea).
+[^141]: Irmos of Ode 1 (Canon to St. Isaac): Exodus 15:4, 15:1–19 (The Song of Moses at the Red Sea).
 
-[^142]: Heirmos of Ode 3 (Canon to St. Isaac): 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah) and Habakkuk 3:3.
+[^142]: Irmos of Ode 3 (Canon to St. Isaac): 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah) and Habakkuk 3:3.
 
 [^143]: Sessional Hymn to St. Isaac, Tone 8.
 
-[^144]: Heirmos of Ode 4 (Canon to St. Isaac): Habakkuk 3:1–19 (The Prayer of Habakkuk).
+[^144]: Irmos of Ode 4 (Canon to St. Isaac): Habakkuk 3:1–19 (The Prayer of Habakkuk).
 
-[^145]: Heirmos of Ode 5 (Canon to St. Isaac): Isaiah 26:9.
+[^145]: Irmos of Ode 5 (Canon to St. Isaac): Isaiah 26:9.
 
-[^146]: Heirmos of Ode 6 (Canon to St. Isaac): Jonah 2:1–10.
+[^146]: Irmos of Ode 6 (Canon to St. Isaac): Jonah 2:1–10.
 
-[^147]: Heirmos of Ode 7 (Canon to St. Isaac): Daniel 3:34–35, 3:26–56.
+[^147]: Irmos of Ode 7 (Canon to St. Isaac): Daniel 3:34–35, 3:26–56.
 
-[^148]: Heirmos of Ode 8 (Canon to St. Isaac): Daniel 3:57–88.
+[^148]: Irmos of Ode 8 (Canon to St. Isaac): Daniel 3:57–88.
 
-[^149]: Heirmos of Ode 9 (Canon to St. Isaac): Luke 1:46–55.
+[^149]: Irmos of Ode 9 (Canon to St. Isaac): Luke 1:46–55.
 
 [^150]: Psalm 67:36 (Psalm 68:35 LXX).
 
@@ -324,25 +324,25 @@
 
 [^161]: Psalm 115:3 (Psalm 116:12 LXX).
 
-[^162]: Heirmos of Ode 1 (Canon to St. Eustratius): Exodus 15:6, 15:1–19 (Song of Moses at the Red Sea).
+[^162]: Irmos of Ode 1 (Canon to St. Eustratius): Exodus 15:6, 15:1–19 (Song of Moses at the Red Sea).
 
-[^163]: Heirmos of Ode 3 (Canon to St. Eustratius): 1 Samuel 2:1–10 (1 Kings 2:1–10 LXX; Song of Hannah).
+[^163]: Irmos of Ode 3 (Canon to St. Eustratius): 1 Samuel 2:1–10 (1 Kings 2:1–10 LXX; Song of Hannah).
 
 [^164]: Sessional Hymn to St. Eustratius, Tone 5.
 
-[^165]: Heirmos of Ode 4 (Canon to St. Eustratius): Habakkuk 3:1–19 (The Prayer of Habakkuk).
+[^165]: Irmos of Ode 4 (Canon to St. Eustratius): Habakkuk 3:1–19 (The Prayer of Habakkuk).
 
-[^166]: Heirmos of Ode 5 (Canon to St. Eustratius): Isaiah 26:9.
+[^166]: Irmos of Ode 5 (Canon to St. Eustratius): Isaiah 26:9.
 
-[^167]: Heirmos of Ode 6 (Canon to St. Eustratius): Jonah 2:1–10 (The Prayer of Jonah).
+[^167]: Irmos of Ode 6 (Canon to St. Eustratius): Jonah 2:1–10 (The Prayer of Jonah).
 
 [^168]: Kontakion to St. Eustratius, Tone 8.
 
-[^169]: Heirmos of Ode 7 (Canon to St. Eustratius): Daniel 3:26–56 (The Three Holy Children in the Furnace).
+[^169]: Irmos of Ode 7 (Canon to St. Eustratius): Daniel 3:26–56 (The Three Holy Children in the Furnace).
 
-[^170]: Heirmos of Ode 8 (Canon to St. Eustratius): Daniel 3:57–88 (The Song of the Three Youths).
+[^170]: Irmos of Ode 8 (Canon to St. Eustratius): Daniel 3:57–88 (The Song of the Three Youths).
 
-[^171]: Heirmos of Ode 9 (Canon to St. Eustratius): Exodus 3:2 (The Burning Bush).
+[^171]: Irmos of Ode 9 (Canon to St. Eustratius): Exodus 3:2 (The Burning Bush).
 
 [^172]: Reference to the Byzantine Emperor (Alexis I Comnenus), who ordered the punishment of the Jewish merchant and his conspirators in Korsun/Chersonesus after the martyrdom of St. Eustratius, fulfilling the saint's prophecy; Paterikon Discourse 29.
 
@@ -354,19 +354,19 @@
 
 [^176]: Paterikon Discourse 14 recounts that three days before his death in the Kyiv Caves, St. Niphont had a marvelous vision of St. Theodosius of the Caves, who appeared to him holding a scroll and welcoming him into the heavenly habitations.
 
-[^177]: Heirmos of Ode 1 (Canon to St. Niphont): Exodus 15:6, 15:1–19 (The Song of Moses at the Red Sea).
+[^177]: Irmos of Ode 1 (Canon to St. Niphont): Exodus 15:6, 15:1–19 (The Song of Moses at the Red Sea).
 
-[^178]: Heirmos of Ode 3 (Canon to St. Niphont): 1 Samuel 2:1–10 (1 Kings 2:1–10 LXX; Song of Hannah) and Habakkuk 3:3.
+[^178]: Irmos of Ode 3 (Canon to St. Niphont): 1 Samuel 2:1–10 (1 Kings 2:1–10 LXX; Song of Hannah) and Habakkuk 3:3.
 
 [^179]: Sessional Hymn to St. Niphont, Tone 4.
 
-[^180]: Heirmos of Ode 4 (Canon to St. Niphont): Habakkuk 3:3, 3:1–19 (The Prayer of Habakkuk).
+[^180]: Irmos of Ode 4 (Canon to St. Niphont): Habakkuk 3:3, 3:1–19 (The Prayer of Habakkuk).
 
 [^181]: St. Niphont repeatedly reconciled warring Rus' princes (including the princes of Kyiv, Chernihiv, and Novgorod in 1135 and 1141), preventing bloodshed and defending civil peace.
 
 [^182]: Psalm 118:46 (Psalm 119:46 LXX). St. Niphont courageously rebuked Prince Svyatoslav Olgovich of Novgorod when the prince sought to contract an uncanonical marriage, refusing to crown him or allow his clergy to perform the ceremony.
 
-[^183]: Heirmos of Ode 5 (Canon to St. Niphont): Isaiah 26:9.
+[^183]: Irmos of Ode 5 (Canon to St. Niphont): Isaiah 26:9.
 
 [^184]: St. Theodore the Studite (759–826), renowned champion of ecclesiastical independence and defender of the sacred canons against imperial and uncanonical ecclesiastical usurpations.
 
@@ -374,7 +374,7 @@
 
 [^186]: To bypass the requirement of patriarchal consecration, Onuphrius, Bishop of Chernihiv, proposed consecrating Clement Smolyatich using the relic of the head of St. Clement of Rome, preserved in Kyiv. St. Niphont protested that this was entirely uncanonical and contrary to apostolic tradition.
 
-[^187]: Heirmos of Ode 6 (Canon to St. Niphont): Jonah 2:1–10; Psalm 43:23 (Psalm 44:22 LXX).
+[^187]: Irmos of Ode 6 (Canon to St. Niphont): Jonah 2:1–10; Psalm 43:23 (Psalm 44:22 LXX).
 
 [^188]: Prince Izyaslav detained St. Niphont in Kyiv and confined him to the Kyiv Caves Monastery, forbidding him to return to his see in Novgorod until Prince Yuri Dolgoruky took Kyiv.
 
@@ -384,17 +384,17 @@
 
 [^191]: Reference to Constantine I, consecrated Metropolitan of Kyiv by the Patriarch of Constantinople in 1156, whom St. Niphont was traveling to meet when he fell ill and reposed in the Kyiv Caves.
 
-[^192]: Heirmos of Ode 7 (Canon to St. Niphont): Daniel 3:26–56 (The Three Holy Children in the Furnace).
+[^192]: Irmos of Ode 7 (Canon to St. Niphont): Daniel 3:26–56 (The Three Holy Children in the Furnace).
 
 [^193]: Prince Yuri Vladimirovich Dolgoruky, Grand Prince of Kyiv (1149–1151, 1155–1157), who drove out Prince Izyaslav Mstislavich and restored St. Niphont with great honor to the see of Novgorod.
 
-[^194]: Heirmos of Ode 8 (Canon to St. Niphont): Daniel 3:57–88 (The Song of the Three Holy Children).
+[^194]: Irmos of Ode 8 (Canon to St. Niphont): Daniel 3:57–88 (The Song of the Three Holy Children).
 
 [^195]: Patriarch Michael II Kourkouas (or his successor Nicholas IV Mouzalon) sent an encyclical to Rus' praising Bishop Niphont's unbending fortitude, likening him to the ancient holy fathers.
 
 [^196]: An allegorical allusion to the Great Church of the Kyiv Caves Monastery, revealed by the Mother of God (the mystical Dove) to St. Anthony and St. Theodosius.
 
-[^197]: Heirmos of Ode 9 (Canon to St. Niphont): Exodus 3:2 (The Burning Bush).
+[^197]: Irmos of Ode 9 (Canon to St. Niphont): Exodus 3:2 (The Burning Bush).
 
 [^198]: Isaiah 8:18; Hebrews 2:13; Paterikon Discourse 14.
 
@@ -428,9 +428,9 @@
 
 [^213]: John 10:9–16 (The Good Shepherd pericope).
 
-[^214]: Heirmos of Ode 1 (Canon to St. Simon): Exodus 15:1–19, 15:4 (The Song of Moses at the Red Sea).
+[^214]: Irmos of Ode 1 (Canon to St. Simon): Exodus 15:1–19, 15:4 (The Song of Moses at the Red Sea).
 
-[^215]: Heirmos of Ode 3 (Canon to St. Simon): 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah).
+[^215]: Irmos of Ode 3 (Canon to St. Simon): 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah).
 
 [^216]: Philippians 2:8.
 
@@ -438,23 +438,23 @@
 
 [^218]: Sessional Hymn to St. Simon, Tone 8.
 
-[^219]: Heirmos of Ode 4 (Canon to St. Simon): Habakkuk 3:1–19 (The Prayer of Habakkuk).
+[^219]: Irmos of Ode 4 (Canon to St. Simon): Habakkuk 3:1–19 (The Prayer of Habakkuk).
 
-[^220]: Heirmos of Ode 5 (Canon to St. Simon): Psalm 87:15 (Psalm 88:14 LXX); Isaiah 26:9.
+[^220]: Irmos of Ode 5 (Canon to St. Simon): Psalm 87:15 (Psalm 88:14 LXX); Isaiah 26:9.
 
 [^221]: John 21:15–17 (The commissioning of Simon Peter: "Feed My sheep").
 
-[^222]: Heirmos of Ode 6 (Canon to St. Simon): Jonah 2:1–10 (The Prayer of Jonah).
+[^222]: Irmos of Ode 6 (Canon to St. Simon): Jonah 2:1–10 (The Prayer of Jonah).
 
 [^223]: Kontakion to St. Simon, Bishop of Vladimir and Suzdal, Tone 8.
 
 [^224]: Reference to St. Simon's famous testament in Paterikon Discourse 13, wherein he begged to be buried in the Kyiv Caves near St. Anthony and St. Theodosius rather than in his glorious cathedral in Vladimir.
 
-[^225]: Heirmos of Ode 7 (Canon to St. Simon): Daniel 3:26–56 (The Three Holy Children in the Babylonian Furnace).
+[^225]: Irmos of Ode 7 (Canon to St. Simon): Daniel 3:26–56 (The Three Holy Children in the Babylonian Furnace).
 
 [^226]: Allusion to St. Simon's composition of the foundational discourses of the Kyiv-Pechersk Paterikon.
 
-[^227]: Heirmos of Ode 8 (Canon to St. Simon): Daniel 3:19–30, 57–88 (The Song of the Three Youths in the Sevenfold Furnace).
+[^227]: Irmos of Ode 8 (Canon to St. Simon): Daniel 3:19–30, 57–88 (The Song of the Three Youths in the Sevenfold Furnace).
 
 [^228]: Psalm 83:11 (Psalm 84:10 LXX): "For better is one day in Thy courts than a thousand elsewhere. I chose rather to be cast down in the house of my God than to dwell in the tents of sinners." Quoted by St. Simon in Paterikon Discourse 13.
 
@@ -472,21 +472,21 @@
 
 [^235]: Fol. 78r (p82): The troparion highlights Agapitus's ascetic reliance on the vegetable diet of Saint Anthony of the Caves (*ꙁе́лїемъ снѣ́днымъ*) as a vehicle of miraculous healing, and his conversion of the Armenian physician who converted to Orthodoxy and was tonsured as a Caves monk after Agapitus's death.
 
-[^236]: Fol. 78v (p83): Canon of Saint Agapitus, Tone 6, Ode 1 Heirmos: "Ꙗ҆́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ І҆и҃ль..." (*Ὡς ἐν ἠπείρῳ πεζεύσας ὁ Ἰσραήλ*).
+[^236]: Fol. 78v (p83): Canon of Saint Agapitus, Tone 6, Ode 1 Irmos: "Ꙗ҆́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ І҆и҃ль..." (*Ὡς ἐν ἠπείρῳ πεζεύσας ὁ Ἰσραήλ*).
 
-[^237]: Fol. 78v (p83): Ode 3 Heirmos: "Нѣ́сть ст҃ъ, ꙗ҆́коже ты̀ Гдⷭ҇и Бж҃е мо́й..." (*Οὐκ ἔστιν ἅγιος ὡς σύ, Κύριε ὁ Θεός μου*).
+[^237]: Fol. 78v (p83): Ode 3 Irmos: "Нѣ́сть ст҃ъ, ꙗ҆́коже ты̀ Гдⷭ҇и Бж҃е мо́й..." (*Οὐκ ἔστιν ἅγιος ὡς σύ, Κύριε ὁ Θεός μου*).
 
-[^238]: Fol. 79r (p83): Ode 4 Heirmos: "Хрїсто́съ моѧ̀ си́ла, Бг҃ъ и҆ Гдⷭ҇ь..." (*Χριστός μου δύναμις, Θεὸς καὶ Κύριος*).
+[^238]: Fol. 79r (p83): Ode 4 Irmos: "Хрїсто́съ моѧ̀ си́ла, Бг҃ъ и҆ Гдⷭ҇ь..." (*Χριστός μου δύναμις, Θεὸς καὶ Κύριος*).
 
 [^239]: Fol. 79r (p83): Reference to Discourse 27 of the Kyiv Caves Paterikon, where the Armenian physician predicted that a sick boyar would die within eight days; Agapitus healed the boyar with monastery herbs, rebuking the Armenian for presuming to know the divine boundary between life and death.
 
 [^240]: Fol. 79r (p83): According to the Paterikon, the envious Armenian gave Agapitus a deadly poison, but the saint drank it and remained unharmed, fulfilling Christ's promise in Mark 16:18 ("if they drink any deadly thing, it shall not hurt them").
 
-[^241]: Fol. 79v (p84): Canon of Saint Agapitus, Tone 6, Ode 5 Heirmos: "Бж҃їимъ свѣ́томъ твои́мъ Бл҃же..." (*Τῷ θείῳ φέγγει σου, Ἀγαθέ*).
+[^241]: Fol. 79v (p84): Canon of Saint Agapitus, Tone 6, Ode 5 Irmos: "Бж҃їимъ свѣ́томъ твои́мъ Бл҃же..." (*Τῷ θείῳ φέγγει σου, Ἀγαθέ*).
 
 [^242]: Fol. 79v (p84): Referring to the miraculous healing of Prince Vladimir Vsevolodovich Monomakh (†1125), Prince of Chernihiv (and later Grand Prince of Kyiv), who was dying of an illness that the Armenian physician could not cure. Saint Agapitus sent him herbs boiled in monastery soup through Igumen John, which instantly cured the prince.
 
-[^243]: Fol. 79v (p84): Ode 6 Heirmos: "Жите́йское мо́ре воздвиза́емое зрѧ̀..." (*Τοῦ βίου τὴν θάλασσαν, ὑψουμένην καθορῶν*).
+[^243]: Fol. 79v (p84): Ode 6 Irmos: "Жите́йское мо́ре воздвиза́емое зрѧ̀..." (*Τοῦ βίου τὴν θάλασσαν, ὑψουμένην καθορῶν*).
 
 [^244]: Fol. 79v (p84): When Prince Vladimir Monomakh came in person to the Caves Monastery with rich gifts of gold and silver to reward Agapitus, the saint refused to receive them and threw the gold before the gate of his cell, telling the prince to distribute it to the poor.
 
@@ -494,11 +494,11 @@
 
 [^246]: Fol. 80r (p84): Kontakion, Tone 6, emphasizing Agapitus's victorious contest against the Armenian physician and his post-mortem conversion of the Armenian to the Orthodox Christian faith and monastic habit.
 
-[^247]: Fol. 80r (p84): Ode 7 Heirmos: "Росода́тельнꙋ ᲂу҆́бѡ пе́щь содѣ́ла а҆́гг҃лъ..." (*Δροσοβόλον μὲν τὴν κάμινον εἰργάσατο*).
+[^247]: Fol. 80r (p84): Ode 7 Irmos: "Росода́тельнꙋ ᲂу҆́бѡ пе́щь содѣ́ла а҆́гг҃лъ..." (*Δροσοβόλον μὲν τὴν κάμινον εἰργάσατο*).
 
-[^248]: Fol. 80r (p84): Ode 8 Heirmos: "И҆зъ пла́мене прпⷣбнымъ ро́сꙋ и҆сточи́лъ є҆сѝ..." (*Ἐκ φλογὸς τοῖς ὁσίοις δρόσον ἐπήγασας*).
+[^248]: Fol. 80r (p84): Ode 8 Irmos: "И҆зъ пла́мене прпⷣбнымъ ро́сꙋ и҆сточи́лъ є҆сѝ..." (*Ἐκ φλογὸς τοῖς ὁσίοις δρόσον ἐπήγασας*).
 
-[^249]: Fol. 80v (p85): Ode 9 Heirmos: "Бг҃а человѣ́кѡмъ невозмо́жно ви́дѣти..." (*Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον*).
+[^249]: Fol. 80v (p85): Ode 9 Irmos: "Бг҃а человѣ́кѡмъ невозмо́жно ви́дѣти..." (*Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον*).
 
 [^250]: Fol. 81r (p85): Exapostilarion to Saint Agapitus, summarizing his ascetic flight from worldly vanity to spiritual riches.
 
@@ -528,27 +528,27 @@
 
 [^263]: Fol. 83v (p88): LXX Psalm 67:36, 27 versification.
 
-[^264]: Fol. 83v (p88): Canon of Saint John the Much-Suffering, Tone 8, Ode 1 Heirmos: "Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ..." (*Ὑγρὰν διοδεύσας ὡσεὶ ξηράν*).
+[^264]: Fol. 83v (p88): Canon of Saint John the Much-Suffering, Tone 8, Ode 1 Irmos: "Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ..." (*Ὑγρὰν διοδεύσας ὡσεὶ ξηράν*).
 
-[^265]: Fol. 84r (p88): Ode 3 Heirmos: "Ты̀ є҆сѝ ᲂу҆твержде́нїе притека́ющихъ къ тебѣ̀ Гдⷭ҇и..." (*Σὺ εἶ τὸ στερέωμα τῶν προστρεχόντων σοι, Κύριε*).
+[^265]: Fol. 84r (p88): Ode 3 Irmos: "Ты̀ є҆сѝ ᲂу҆твержде́нїе притека́ющихъ къ тебѣ̀ Гдⷭ҇и..." (*Σὺ εἶ τὸ στερέωμα τῶν προστρεχόντων σοι, Κύριε*).
 
 [^266]: Fol. 84r (p88): Reference to Discourse 29 of the Kyiv Caves Paterikon, where Saint John the Much-Suffering shut himself in the Near Cave beside the relics of Saint Anthony to pray against temptations of the flesh; a divine voice issued from Anthony's tomb directing him to persevere in silence and reclusion.
 
 [^267]: Fol. 84v (p89): Sessional Hymn, Tone 8, citing Revelation 14:4 ("These are they which were not defiled with women; for they are virgins. These are they which follow the Lamb wherever He goes").
 
-[^268]: Fol. 84v (p89): Canon of Saint John the Much-Suffering, Tone 8, Ode 4 Heirmos: "Положи́лъ є҆сѝ къ на́мъ тве́рдꙋю любо́вь Гдⷭ҇и..." (*Ἔθου πρὸς ἡμᾶς κραταιὰν ἀγάπησιν, Κύριε*).
+[^268]: Fol. 84v (p89): Canon of Saint John the Much-Suffering, Tone 8, Ode 4 Irmos: "Положи́лъ є҆сѝ къ на́мъ тве́рдꙋю любо́вь Гдⷭ҇и..." (*Ἔθου πρὸς ἡμᾶς κραταιὰν ἀγάπησιν, Κύριε*).
 
 [^269]: Fol. 84v (p89): Discourse 29 of the Kyiv Caves Paterikon relates that to overcome fleshly heat, Saint John spent three years in extreme cold, stripping himself naked in the winter freeze and binding his body with heavy iron chains.
 
 [^270]: Fol. 84v (p89): The iron chains (*вериги*) of Saint John the Much-Suffering, worn throughout his thirty years of ascetic confinement in the cave, are preserved as miraculous relics in the Kyiv Caves Lavra.
 
-[^271]: Fol. 84v (p89): Ode 5 Heirmos: "На землѝ неви́димый ꙗ҆ви́лсѧ є҆сѝ..." (*Ἐπὶ γῆς ἀόρατος ὤφθης*).
+[^271]: Fol. 84v (p89): Ode 5 Irmos: "На землѝ неви́димый ꙗ҆ви́лсѧ є҆сѝ..." (*Ἐπὶ γῆς ἀόρατος ὤφθης*).
 
 [^272]: Fol. 84v (p89): For the forty days of Great Lent, Saint John dug a deep pit in the floor of the cave, stepped into it, and had himself covered with earth up to his breast and shoulders, enduring intense pain and demonic apparitions while praying unceasingly.
 
 [^273]: Fol. 85r (p89): Paterikon narrative: On the night of Holy Pascha, a huge demonic serpent appeared in the cave, spewing flames and sparks, and attempted to devour the ascetic in his earthen pit.
 
-[^274]: Fol. 85r (p89): Ode 6 Heirmos: "Бе́ꙁдна послѣ́днѧѧ грѣхѡ́въ ѡ҆бы́де мѧ̀..." (*Ἄβυσσος ἐσχάτη ἁμαρτιῶν ἐκύκλωσέ με*).
+[^274]: Fol. 85r (p89): Ode 6 Irmos: "Бе́ꙁдна послѣ́днѧѧ грѣхѡ́въ ѡ҆бы́де мѧ̀..." (*Ἄβυσσος ἐσχάτη ἁμαρτιῶν ἐκύκλωσέ με*).
 
 [^275]: Fol. 85r (p89): The serpent took Saint John's head into its jaws, scorching his hair and beard; the saint cried out to Christ, whereupon a flash of divine lightning drove the monster away.
 
@@ -556,15 +556,15 @@
 
 [^277]: Fol. 85v (p90): Ikos to Saint John, summarizing his ascetic regime of prolonged reclusion, fasting, tears, and bodily exhaustion.
 
-[^278]: Fol. 85v (p90): Ode 7 Heirmos: "Ꙗ҆́коже дре́вле бл҃гочести́выѧ три̑ ѻ҆́троки ѡ҆роси́лъ є҆сѝ..." (*Ὥσπερ πάλαι τοὺς εὐσεβεῖς τρεῖς παῖδας ἐδρόσισας*).
+[^278]: Fol. 85v (p90): Ode 7 Irmos: "Ꙗ҆́коже дре́вле бл҃гочести́выѧ три̑ ѻ҆́троки ѡ҆роси́лъ є҆сѝ..." (*Ὥσπερ πάλαι τοὺς εὐσεβεῖς τρεῖς παῖδας ἐδρόσισας*).
 
-[^279]: Fol. 86r (p90): Ode 8 Heirmos: "И҆нтерпѣ́нномꙋ ѻ҆гню̀ соедини́вшесѧ..." (*Τῷ ἀστέκτῳ πυρὶ ἑνωθέντες*).
+[^279]: Fol. 86r (p90): Ode 8 Irmos: "И҆нтерпѣ́нномꙋ ѻ҆гню̀ соедини́вшесѧ..." (*Τῷ ἀστέκτῳ πυρὶ ἑνωθέντες*).
 
 [^280]: Fol. 86r (p90): Paterikon account: After years of torment, a divine voice told Saint John to pray to the newly reposed monk Saint Moses the Hungarian (†1043), who had preserved perfect chastity during seven years of severe captivity in Poland.
 
 [^281]: Fol. 86r (p90): John went to Saint Moses's tomb in the cave, took a bone from the relics, and touched it to his ailing body, after which all carnal passion was permanently extinguished and divine light enveloped his cell.
 
-[^282]: Fol. 86r (p90): Ode 9 Heirmos: "Но́вое чꙋ́до и҆ Бг҃олѣ́пное..." (*Καινὸν θαῦμα καὶ θεοπρεπές*).
+[^282]: Fol. 86r (p90): Ode 9 Irmos: "Но́вое чꙋ́до и҆ Бг҃олѣ́пное..." (*Καινὸν θαῦμα καὶ θεοπρεπές*).
 
 [^283]: Fol. 86v (p91): Theotokion concluding Ode 9 of the Canon to Saint John the Much-Suffering.
 
@@ -620,7 +620,7 @@
 
 [^309]: Fol. 89r (p93): Common Matins Gospel for a Venerable Monastic: Matthew composite section 43 (Matt. 11:27–30).
 
-[^310]: Fol. 89r (p93): Canon to Saint Moses the Hungarian, Tone 2, Ode 1 Heirmos: "Грѧди́те лю́дїе, пои́мъ пѣ́снь..." (*Δεῦτε λαοί, ᾄσωμεν ᾆσμα*).
+[^310]: Fol. 89r (p93): Canon to Saint Moses the Hungarian, Tone 2, Ode 1 Irmos: "Грѧди́те лю́дїе, пои́мъ пѣ́снь..." (*Δεῦτε λαοί, ᾄσωμεν ᾆσμα*).
 
 [^311]: Fol. 89r (p93): Job 1:21 ("The Lord gave, and the Lord has taken away; blessed be the name of the Lord").
 
@@ -628,7 +628,7 @@
 
 [^313]: Fol. 89v (p94): Moses initially fled to Kyiv after Prince Boris was killed, concealing himself until God called him to witness through suffering.
 
-[^314]: Fol. 89v (p94): Ode 3 Heirmos: "На ка́мени мѧ̀ вѣ́ры ᲂу҆тверди́въ..." (*Ἐν πέτρᾳ με τῆς πίστεως στερεώσας*).
+[^314]: Fol. 89v (p94): Ode 3 Irmos: "На ка́мени мѧ̀ вѣ́ры ᲂу҆тверди́въ..." (*Ἐν πέτρᾳ με τῆς πίστεως στερεώσας*).
 
 [^315]: Fol. 89v (p94): In 1018, King Bolesław I the Brave captured Kyiv and took Moses captive to Poland, where he was bound in chains for five years.
 
@@ -642,7 +642,7 @@
 
 [^320]: Fol. 90r (p94): Sessional Hymn after Ode 3, Tone 5.
 
-[^321]: Fol. 90r (p94): Ode 4 Heirmos: "Прише́лъ є҆сѝ ѿ Дѣ́вы, не хода́тай..." (*Ἐλήλυθας ἐκ Παρθένου, οὐ πρέσβυς*).
+[^321]: Fol. 90r (p94): Ode 4 Irmos: "Прише́лъ є҆сѝ ѿ Дѣ́вы, не хода́тай..." (*Ἐλήλυθας ἐκ Παρθένου, οὐ πρέσβυς*).
 
 [^322]: Fol. 90r (p94): LXX Psalm 22:4 ("For though I should walk in the midst of the shadow of death, I will fear no evils: for Thou art with me"). The noblewoman paid a large ransom to purchase Moses from his captor and brought him into her estate.
 
@@ -656,7 +656,7 @@
 
 [^327]: Fol. 90v (p95): LXX Psalm 71:6 ("He shall come down like rain upon a fleece").
 
-[^328]: Fol. 90v (p95): Ode 5 Heirmos: "Свѣ́та пода́телю и҆ вѣкѡ́мъ тво́рче Гдⷭ҇и..." (*Ὁ τοῦ φωτὸς χορηγός, καὶ τῶν αἰώνων ποιητής*).
+[^328]: Fol. 90v (p95): Ode 5 Irmos: "Свѣ́та пода́телю и҆ вѣкѡ́мъ тво́рче Гдⷭ҇и..." (*Ὁ τοῦ φωτὸς χορηγός, καὶ τῶν αἰώνων ποιητής*).
 
 [^329]: Fol. 90v (p95): When Moses repeatedly refused her propositions, the noblewoman had him thrown into a dark dungeon and starved.
 
@@ -668,7 +668,7 @@
 
 [^333]: Fol. 91r (p95): The noblewoman attempted to force Moses into luxurious clothing and seated him beside her in a chariot to tour her lands, but he openly derided the vain spectacle.
 
-[^334]: Fol. 91r (p95): Ode 6 Heirmos: "Въ бе́зднѣ грѣхо́внѣй валя́ѧсѧ..." (*Ἐν ἀβύσσῳ πταισμάτων κυκλούμενος*).
+[^334]: Fol. 91r (p95): Ode 6 Irmos: "Въ бе́зднѣ грѣхо́внѣй валя́ѧсѧ..." (*Ἐν ἀβύσσῳ πταισμάτων κυκλούμενος*).
 
 [^335]: Fol. 91r (p95): While imprisoned in Poland, a traveling priest-monk from Mount Athos visited Moses and secretly tonsured him into the monastic schema.
 
@@ -682,7 +682,7 @@
 
 [^340]: Fol. 91v (p96): Kontakion, Tone 3 to Saint Moses the Hungarian.
 
-[^341]: Fol. 91v (p96): Ode 7 Heirmos: "Бг҃опроти́вное велѣ́нїе..." (*Ἀντίθεον πρόσταγμα*).
+[^341]: Fol. 91v (p96): Ode 7 Irmos: "Бг҃опроти́вное велѣ́нїе..." (*Ἀντίθεον πρόσταγμα*).
 
 [^342]: Fol. 91v (p96): Allusion to Dan. 3:52 ("Blessed art thou, O Lord God of our fathers").
 
@@ -692,7 +692,7 @@
 
 [^345]: Fol. 92r (p96): Finally, the noblewoman ordered Moses castrated; left for dead, he miraculously survived and recovered his strength.
 
-[^346]: Fol. 92r (p96): Ode 8 Heirmos: "Въ пе́щь ѻ҆́гненнꙋю ко ѻ҆трокѡ́мъ є҆вре́йскимъ..." (*Εἰς τὴν κάμινον τὴν πυρὸς καταβάντα*).
+[^346]: Fol. 92r (p96): Ode 8 Irmos: "Въ пе́щь ѻ҆́гненнꙋю ко ѻ҆трокѡ́мъ є҆вре́йскимъ..." (*Εἰς τὴν κάμινον τὴν πυρὸς καταβάντα*).
 
 [^347]: Fol. 92r (p96): LXX Psalm 69:2 ("O God, draw nigh unto my help: O Lord, make haste to help me").
 
@@ -704,7 +704,7 @@
 
 [^351]: Fol. 92v (p97): Moses lived ten years in seclusion in the Kyiv Caves, renowned as a spiritual physician for those struggling with carnal passions.
 
-[^352]: Fol. 92v (p97): Ode 9 Heirmos: "Ѿ Бг҃а Бг҃а Сло́ва..." (*Τὸν ἐκ Θεοῦ Θεὸν Λόγον*).
+[^352]: Fol. 92v (p97): Ode 9 Irmos: "Ѿ Бг҃а Бг҃а Сло́ва..." (*Τὸν ἐκ Θεοῦ Θεὸν Λόγον*).
 
 [^353]: Fol. 92v (p97): Paterikon account: A monk struggling with carnal temptations came to Moses; the saint touched him with his staff, and all lustful desires immediately vanished.
 
@@ -774,13 +774,13 @@
 
 [^386]: Fol. 95v (p100): Common Matins Gospel for a Venerable Monastic (Matt. 11:27–30).
 
-[^387]: Fol. 95v (p100): Canon to Saint Pimen the Much-Ailing, Tone 2, Ode 1 Heirmos: "Во глубинѣ́ постла̀ и҆ногда̀..." (*Ἐν βυθῷ κατέστρωσέ ποτε*).
+[^387]: Fol. 95v (p100): Canon to Saint Pimen the Much-Ailing, Tone 2, Ode 1 Irmos: "Во глубинѣ́ постла̀ и҆ногда̀..." (*Ἐν βυθῷ κατέστρωσέ ποτε*).
 
 [^388]: Fol. 95v (p100): Typological parallel between Israel crossing the Red Sea dryshod (Exod. 14) and Pimen traversing the sea of worldly passions unharmed by sin.
 
 [^389]: Fol. 96r (p100): Matt. 14:30–31 (Christ stretching forth His hand to save the sinking Peter).
 
-[^390]: Fol. 96r (p100): Ode 3 Heirmos: "Процвѣла̀ є҆́сть пꙋсты́нѧ..." (*Ἐξήνθησεν ἡ ἔρημος*).
+[^390]: Fol. 96r (p100): Ode 3 Irmos: "Процвѣла̀ є҆́сть пꙋсты́нѧ..." (*Ἐξήνθησεν ἡ ἔρημος*).
 
 [^391]: Fol. 96r (p100): Isaiah 35:1 ("The wilderness shall blossom as the lily").
 
@@ -794,19 +794,19 @@
 
 [^396]: Fol. 96r (p100): Traditional liturgical troparion formula: "A mother's prayer avails much unto the winning over of the Master" (*Πολλὰ ἰσχύει δέησις μητρός*).
 
-[^397]: Fol. 96r (p100): Ode 4 Heirmos: "Пою́ тѧ, слꙋ́хомъ бо Гдⷭ҇и ᲂу҆слы́шахъ..." (*ᾌδω σοι, ἀκοῇ γὰρ Κύριε εἰσακήκοα*).
+[^397]: Fol. 96r (p100): Ode 4 Irmos: "Пою́ тѧ, слꙋ́хомъ бо Гдⷭ҇и ᲂу҆слы́шахъ..." (*ᾌδω σοι, ἀκοῇ γὰρ Κύριε εἰσακήκοα*).
 
 [^398]: In the 1763 Church Slavonic text: `вели́чїю неѕло́бїе`, where `вели́чїю` functions intensively/adverbially for `вели́кое неѕло́бїе` (thy great innocence).
 
 [^399]: Cf. Revelation 7:17 and 21:4: "God shall wipe away every tear from their eyes."
 
-[^400]: Heirmos of Ode 5, Tone 2; cf. 1 Timothy 2:5.
+[^400]: Irmos of Ode 5, Tone 2; cf. 1 Timothy 2:5.
 
 [^401]: The Caves monastery of Kyiv.
 
 [^402]: An episode from Discourse 34 of the Kyiv Caves Patericon: St. Pimen the Much-Ailing foresaw the death of a negligent monk who had assumed the great schema without spiritual labor; after death, the monk's schema remained intact in the tomb as an enduring witness of his reproof.
 
-[^403]: Heirmos of Ode 6, Tone 2; cf. Jonah 2:2–6.
+[^403]: Irmos of Ode 6, Tone 2; cf. Jonah 2:2–6.
 
 [^404]: Cf. 1 John 5:19: "The whole world lies in evil."
 
@@ -816,17 +816,17 @@
 
 [^407]: Ikos of St. Pimen, commemorating his twenty years of unmurmuring patience on the bed of sickness.
 
-[^408]: Heirmos of Ode 7, Tone 2; cf. Daniel 3.
+[^408]: Irmos of Ode 7, Tone 2; cf. Daniel 3.
 
 [^409]: James 4:4: "Whosoever therefore will be a friend of the world is the enemy of God."
 
 [^410]: Romans 7:19: "For the good that I would I do not: but the evil which I would not, that I do."
 
-[^411]: Heirmos of Ode 8, Tone 2; cf. Daniel 3:19–27.
+[^411]: Irmos of Ode 8, Tone 2; cf. Daniel 3:19–27.
 
 [^412]: Cf. Job 1:22: "In all this Job sinned not, nor charged God foolishly."
 
-[^413]: Heirmos of Ode 9, Tone 2.
+[^413]: Irmos of Ode 9, Tone 2.
 
 [^414]: Cf. Matthew 22:11–12 and Revelation 19:9: the garment of the wedding feast of the Lamb.
 
@@ -880,7 +880,7 @@
 
 [^439]: Matthew 10:32 ff., Slavic pericope 38.
 
-[^440]: Heirmos of Ode 1, Tone 2.
+[^440]: Irmos of Ode 1, Tone 2.
 
 [^441]: Discourse 33 of the Kyiv Caves Patericon: St. Theodore gave away all his immense earthly wealth to the poor before becoming a monk.
 
@@ -890,7 +890,7 @@
 
 [^444]: 1 Corinthians 7:31: "For the fashion of this world passes away."
 
-[^445]: Heirmos of Ode 3, Tone 2; cf. 1 Samuel 2:4 [LXX 1 Kings 2:4].
+[^445]: Irmos of Ode 3, Tone 2; cf. 1 Samuel 2:4 [LXX 1 Kings 2:4].
 
 [^446]: Ephesians 6:17: the sword of the Spirit, the word of God.
 
@@ -904,7 +904,7 @@
 
 [^451]: 1 Corinthians 15:33: "Evil communications corrupt good manners."
 
-[^452]: Heirmos of Ode 4, Tone 2; cf. Habakkuk 3:2 [LXX].
+[^452]: Irmos of Ode 4, Tone 2; cf. Habakkuk 3:2 [LXX].
 
 [^453]: 1 Timothy 6:9: "They that will be rich fall into temptation and a snare." In the Patericon, the demon noticed that Theodore failed to seal his speech with the Jesus Prayer.
 
@@ -916,7 +916,7 @@
 
 [^457]: Matthew 6:25.
 
-[^458]: Heirmos of Ode 5, Tone 2; cf. Isaiah 6:6.
+[^458]: Irmos of Ode 5, Tone 2; cf. Isaiah 6:6.
 
 [^459]: Theodore, ashamed to abandon his vows yet tempted by the hoard of gold, sought to remain in the cave while succumbing to the demon's bidding.
 
@@ -924,7 +924,7 @@
 
 [^461]: Discourse 33 of the Kyiv Caves Patericon: Theodore, deceived by the demon in Basil's likeness, drove away the true Basil when he returned.
 
-[^462]: Heirmos of Ode 6, Tone 2.
+[^462]: Irmos of Ode 6, Tone 2.
 
 [^463]: Cf. Job 1:21: Job's prayer; and the formula demanded by Theodore: "The Lord Jesus Christ is the Author of our salvation!"
 
@@ -938,7 +938,7 @@
 
 [^468]: Ikos of the Venerable-Martyrs.
 
-[^469]: Heirmos of Ode 7, Tone 2; cf. Daniel 3:1–23.
+[^469]: Irmos of Ode 7, Tone 2; cf. Daniel 3:1–23.
 
 [^470]: Patristic practice of manifestation of thoughts (discretio / rozsudzhennia).
 
@@ -950,7 +950,7 @@
 
 [^474]: Prophecy of the demons in the Patericon that they would incite Prince Mstislav Svyatopolkovych to torture the saints.
 
-[^475]: Heirmos of Ode 8, Tone 2; cf. Daniel 3.
+[^475]: Irmos of Ode 8, Tone 2; cf. Daniel 3.
 
 [^476]: Incitement of Prince Mstislav against St. Theodore regarding the hidden Varangian treasure.
 
@@ -960,7 +960,7 @@
 
 [^479]: Matthew 25:25–26: parable of the buried talent.
 
-[^480]: Heirmos of Ode 9, Tone 2.
+[^480]: Irmos of Ode 9, Tone 2.
 
 [^481]: Philippians 1:23: "Having a desire to depart, and to be with Christ."
 
@@ -992,7 +992,7 @@
 
 [^495]: Troparion to St. Alypius the Iconographer of the Caves, Tone 8: *Зрими изобразуя святых на дщицах...* Alypius (Alipius) reposed c. 1114.
 
-[^496]: Heirmos of Ode 1, Tone 8: *Пѣснь возсылаемъ людїе...* (Heirmologion Tone 8).
+[^496]: Irmos of Ode 1, Tone 8: *Пѣснь возсылаемъ людїе...* (Irmologion Tone 8).
 
 [^497]: Historical note on the expansion of the Kyiv-Pechersk monastic community under Hegumen Theodosius (reposed 1074) and Hegumen Nikon (reposed 1088).
 
@@ -1000,7 +1000,7 @@
 
 [^499]: Allusion to the miracle during the decoration of the sanctuary altar when a white dove, symbolizing the Holy Spirit, flew from the mouth of the icon of the Theotokos.
 
-[^500]: Heirmos of Ode 3, Tone 8: *Нѣсть святъ, яко Господь...* (1 Samuel [1 Kings LXX] 2:2).
+[^500]: Irmos of Ode 3, Tone 8: *Нѣсть святъ, яко Господь...* (1 Samuel [1 Kings LXX] 2:2).
 
 [^501]: Refers to the miraculous depiction of the icon of the Dormition in the sanctuary of the Great Church of the Kyiv-Pechersk Lavra.
 
@@ -1010,19 +1010,19 @@
 
 [^504]: Sessional Hymn to St. Alypius, Tone 4: *Божїя славы зрителя...*
 
-[^505]: Heirmos of Ode 4, Tone 8: *Изъ горы приосѣненныя, Слове...* (Habakkuk [Habacuc LXX] 3:3).
+[^505]: Irmos of Ode 4, Tone 8: *Изъ горы приосѣненныя, Слове...* (Habakkuk [Habacuc LXX] 3:3).
 
 [^506]: The Kyiv Caves Paterikon records that St. Alypius refused payment for painting icons, dividing whatever patrons freely gave into three portions: for icon paints and wood, for alms to the poor, and for the monastery treasury.
 
 [^507]: Scriptural allusion to the Apostle Paul's words in 2 Thessalonians 3:8 and Acts 20:34, as well as the Parable of the Laborers in the Vineyard (Matthew 20:1–16).
 
-[^508]: Heirmos of Ode 5, Tone 8: *Утренююще вопїемъ ти Господи...* (Isaiah 26:9).
+[^508]: Irmos of Ode 5, Tone 8: *Утренююще вопїемъ ти Господи...* (Isaiah 26:9).
 
 [^509]: Explicit celebration of the tripartite division of earnings practiced by St. Alypius throughout his monastic life.
 
 [^510]: Scriptural allusion to Luke 9:62: "No man, having put his hand to the plow, and looking back, is fit for the kingdom of God."
 
-[^511]: Heirmos of Ode 6, Tone 8: *Ризу мнѣ подаждь свѣтлу...* (Psalm 103 [104]:2).
+[^511]: Irmos of Ode 6, Tone 8: *Ризу мнѣ подаждь свѣтлу...* (Psalm 103 [104]:2).
 
 [^512]: Historical reference to Hegumen Nikon ordaining Alypius as a hieromonk on account of his exemplary asceticism and virtues.
 
@@ -1030,7 +1030,7 @@
 
 [^514]: Kontakion to St. Alypius, Tone 2: *Отъ юности божественное въ себѣ имѣя начертанїе...*
 
-[^515]: Heirmos of Ode 7, Tone 8: *Отроцы еврейстїи въ пещи...* (Daniel 3).
+[^515]: Irmos of Ode 7, Tone 8: *Отроцы еврейстїи въ пещи...* (Daniel 3).
 
 [^516]: The Kyiv man, before coming to St. Alypius, had squandered his wealth on physicians and magicians who only aggravated his leprosy; his repentance brought immediate healing.
 
@@ -1040,7 +1040,7 @@
 
 [^519]: Biblical typological parallel: the cleansing of Naaman the Syrian by the Prophet Elisha in the Jordan River (4 Kings [2 Kings] 5).
 
-[^520]: Heirmos of Ode 8, Tone 8: *На горѣ святѣй прославльшася...* (Exodus 3:2).
+[^520]: Irmos of Ode 8, Tone 8: *На горѣ святѣй прославльшася...* (Exodus 3:2).
 
 [^521]: Narrative of a client who commissioned seven icons from St. Alypius; two slanderous monks stole the boards and accused Alypius of neglect before Prince Vladimir Monomakh, yet Alypius bore their deceit with total meekness.
 
@@ -1048,7 +1048,7 @@
 
 [^523]: The vindication of St. Alypius: an angel miraculously painted the seven icons and brought them directly to the patron, confounding the slanderers.
 
-[^524]: Heirmos of Ode 9, Tone 8: *Тя неискусобрачную Матерь Бога вышняго...*
+[^524]: Irmos of Ode 9, Tone 8: *Тя неискусобрачную Матерь Бога вышняго...*
 
 [^525]: Miracle of the great fire in Podil (Kyiv) in 1124: while the wooden church was reduced to ashes, the icons painted by Alypius were recovered completely untouched by fire.
 
@@ -1084,13 +1084,13 @@
 
 [^541]: Troparion to Saints Kuksha and Pimen, Tone 3: *Мученическою кровїю священне Кукшо...*
 
-[^542]: Heirmos of Ode 1, Tone 4: *Моря чермную пучину...* (Exodus 14–15; Heirmologion Tone 4).
+[^542]: Irmos of Ode 1, Tone 4: *Моря чермную пучину...* (Exodus 14–15; Irmologion Tone 4).
 
 [^543]: Scriptural citation of Psalm 115:6 [LXX 115:5]: "Precious in the sight of the Lord is the death of His saints."
 
 [^544]: The hymnographer pairs the martyred St. Kuksha and his disciple with St. Pimen the Faster, invoking them as a triple intercessory shield against the world, the flesh, and the devil.
 
-[^545]: Heirmos of Ode 3, Tone 4: *Веселится о тебѣ церковь твоя Христе...* (1 Samuel [1 Kings LXX] 2:1).
+[^545]: Irmos of Ode 3, Tone 4: *Веселится о тебѣ церковь твоя Христе...* (1 Samuel [1 Kings LXX] 2:1).
 
 [^546]: The Kyiv Caves Lavra is praised as the mother and nurturer of both martyrs and ascetic luminaries.
 
@@ -1098,19 +1098,19 @@
 
 [^548]: Sessional Hymn to Saints Kuksha and Pimen, Tone 2: *Дары любве отцы твои прїемше...*
 
-[^549]: Heirmos of Ode 4, Tone 4: *Вознесена тя видѣвши церковь...* (Habakkuk [Habacuc LXX] 3:11).
+[^549]: Irmos of Ode 4, Tone 4: *Вознесена тя видѣвши церковь...* (Habakkuk [Habacuc LXX] 3:11).
 
 [^550]: Miracle of St. Kuksha recorded in the Paterikon: during a severe drought among the Vyatichi, he prayed and brought down rain from heaven, causing the pagans to accept Christ.
 
 [^551]: St. Pimen the Faster was endowed with clairvoyance; on the exact day and hour Kuksha was slain hundreds of versts away, Pimen cried out in the Caves church: "Our brother Kuksha has been slain this day!"
 
-[^552]: Heirmos of Ode 5, Tone 4: *Ты Господи мой свѣтъ въ міръ пришелъ еси...* (John 12:46).
+[^552]: Irmos of Ode 5, Tone 4: *Ты Господи мой свѣтъ въ міръ пришелъ еси...* (John 12:46).
 
 [^553]: Miracle of St. Kuksha: the saint dried up a pagan sacred lake and drove out demonic apparitions that had held the Vyatichi in fear.
 
 [^554]: St. Pimen the Faster was renowned for curing physical and spiritual diseases by his word of prayer and holy water.
 
-[^555]: Heirmos of Ode 6, Tone 4: *Пожру ти со гласомъ хваленїя Господи...* (Jonah 2:10 [LXX 2:9]).
+[^555]: Irmos of Ode 6, Tone 4: *Пожру ти со гласомъ хваленїя Господи...* (Jonah 2:10 [LXX 2:9]).
 
 [^556]: Metaphorical reference to the abolition of bloody pagan sacrifices among the Vyatichi following their conversion to Christianity.
 
@@ -1118,17 +1118,17 @@
 
 [^558]: Kontakion to Saints Kuksha and Pimen, Tone 3: *Свѣтила мѵрская сошедшеся...*
 
-[^559]: Heirmos of Ode 7, Tone 4: *Въ пещи авраамстїи отроцы...* (Daniel 3; Heirmologion Tone 4).
+[^559]: Irmos of Ode 7, Tone 4: *Въ пещи авраамстїи отроцы...* (Daniel 3; Irmologion Tone 4).
 
 [^560]: Discourse 33 of the Kyiv Caves Paterikon recounts that St. Pimen the Faster, gifted with clairvoyance, announced St. Kuksha's martyrdom in the midst of the Caves church at the very moment Kuksha was beheaded by the Vyatichi hundreds of versts away.
 
 [^561]: Immediately after prophesying Kuksha's martyrdom and the hour of the sacrifice, St. Pimen foretold his own death, lay down in his cell, and reposed in peace on the same day (August 27).
 
-[^562]: Heirmos of Ode 8, Tone 4: *Руцѣ распростеръ Данїилъ...* (Daniel 6, 3).
+[^562]: Irmos of Ode 8, Tone 4: *Руцѣ распростеръ Данїилъ...* (Daniel 6, 3).
 
 [^563]: Elliptical syntax in the printed Slavonic text (*яже скорымъ твоимъ моленїемъ ко Владыцѣ*); the governing imperative verb [deliver us] is elided and supplied in brackets.
 
-[^564]: Heirmos of Ode 9, Tone 4: *Камень нерукосѣчный...* (Daniel 2:34, 45).
+[^564]: Irmos of Ode 9, Tone 4: *Камень нерукосѣчный...* (Daniel 2:34, 45).
 
 [^565]: Scriptural citation of 1 Peter 2:8 and Isaiah 8:14 concerning Christ as a stone of stumbling unto unbelievers.
 
@@ -1220,7 +1220,7 @@
 
 [^609]: Matins post-Gospel Sticheron (idiomelon): repeating the Doxastikon of "Lord, I have cried" from Fol. 115v.
 
-[^610]: Heirmos of Ode 1, Canon of the Far Caves Fathers, Tone 8 (Heirmologion Tone 8: *Во́дꙋ прошéдъ ꙗ҆́кѡ сꙋ́шꙋ* / Greek: *Ὑγρὰν διοδεύσας ὡσεὶ ξηράν*).
+[^610]: Irmos of Ode 1, Canon of the Far Caves Fathers, Tone 8 (Irmologion Tone 8: *Во́дꙋ прошéдъ ꙗ҆́кѡ сꙋ́шꙋ* / Greek: *Ὑγρὰν διοδεύσας ὡσεὶ ξηράν*).
 
 [^611]: Opening troparion of Ode 1 to the Venerable Fathers of the Far Caves.
 
@@ -1234,7 +1234,7 @@
 
 [^616]: St. Silvan (Silouan) the Schemamonk, keeper of the monastery gardens (13th–14th c., commemorated July 10 / Aug 28).
 
-[^617]: Heirmos of Ode 3, Canon of the Far Caves Fathers, Tone 8 (*Небе́снагѡ крꙋ́га верхотво́рче Гдⷭ҇и* / Greek: *Οὐρανίας ἁψῖδος ὀροφοποιὲ Κύριε*).
+[^617]: Irmos of Ode 3, Canon of the Far Caves Fathers, Tone 8 (*Небе́снагѡ крꙋ́га верхотво́рче Гдⷭ҇и* / Greek: *Οὐρανίας ἁψῖδος ὀροφοποιὲ Κύριε*).
 
 [^618]: St. Agathon the Wonderworker of the Far Caves (13th–14th c., commemorated Feb 20 / Aug 28).
 
@@ -1256,7 +1256,7 @@
 
 [^627]: Sessional Hymn after Ode 3, Tone 2.
 
-[^628]: Heirmos of Ode 4, Tone 8 (*Оу҆слы́шахъ Гдⷭ҇и смотре́нїѧ твоегѡ̀ та́инство* / Greek: *Εἰσακήκοα Κύριε τῆς οἰκονομίας σου τὸ μυστήριον*).
+[^628]: Irmos of Ode 4, Tone 8 (*Оу҆слы́шахъ Гдⷭ҇и смотре́нїѧ твоегѡ̀ та́инство* / Greek: *Εἰσακήκοα Κύριε τῆς οἰκονομίας σου τὸ μυστήριον*).
 
 [^629]: St. Hilarion the Schemamonk of the Far Caves (11th c., Metropolitan of Kyiv and companion of St. Theodosius, commemorated Oct 21 / Aug 28).
 
@@ -1268,7 +1268,7 @@
 
 [^633]: St. Athanasius the Recluse of the Far Caves (reposed c. 1176, commemorated Dec 2 / Aug 28).
 
-[^634]: Heirmos of Ode 5, Tone 8 (*Просвѣти́ на́съ повелѣ́нїи твои́ми Гдⷭ҇и* / Greek: *Φώτισον ἡμᾶς τοῖς προστάγμασί σου Κύριε*).
+[^634]: Irmos of Ode 5, Tone 8 (*Просвѣти́ на́съ повелѣ́нїи твои́ми Гдⷭ҇и* / Greek: *Φώτισον ἡμᾶς τοῖς προστάγμασί σου Κύριε*).
 
 [^635]: St. Sisoes the Schemamonk of the Far Caves (13th c., commemorated July 6 / Aug 28).
 
@@ -1286,7 +1286,7 @@
 
 [^642]: Cf. Ps. 48:8 (LXX).
 
-[^643]: Heirmos of Ode 6, Tone 8 (*Мл҃твꙋ пролїю̀ ко Гдⷭ҇ꙋ* / Greek: *Τὴν δέησιν ἐκχεῶ πρὸς Κύριον*).
+[^643]: Irmos of Ode 6, Tone 8 (*Мл҃твꙋ пролїю̀ ко Гдⷭ҇ꙋ* / Greek: *Τὴν δέησιν ἐκχεῶ πρὸς Κύριον*).
 
 [^644]: St. Zechariah the Faster of the Far Caves (13th–14th c., commemorated March 24 / Aug 28).
 
@@ -1300,7 +1300,7 @@
 
 [^649]: Ikos to the Venerable Fathers of the Far Caves.
 
-[^650]: Heirmos of Ode 7, Tone 8 (*Оу҆де́и доше́дше ѻ҆́троцы* / Greek: *Οἱ ἐκ τῆς Ἰουδαίας καταντήσαντες παῖδες*).
+[^650]: Irmos of Ode 7, Tone 8 (*Оу҆де́и доше́дше ѻ҆́троцы* / Greek: *Οἱ ἐκ τῆς Ἰουδαίας καταντήσαντες παῖδες*).
 
 [^651]: St. Ammon the Recluse (Oct 4 / Aug 28) and St. Mardarius the Recluse (Dec 13 / Aug 28) of the Far Caves.
 
@@ -1310,7 +1310,7 @@
 
 [^654]: St. Martyrius the Deacon of the Far Caves (13th–14th c., commemorated Oct 25 / Aug 28).
 
-[^655]: Heirmos of Ode 8, Tone 8 (*Цр҃ѧ̀ нб҃снагѡ* / Greek: *Τὸν Βασιλέα τῶν οὐρανῶν*).
+[^655]: Irmos of Ode 8, Tone 8 (*Цр҃ѧ̀ нб҃снагѡ* / Greek: *Τὸν Βασιλέα τῶν οὐρανῶν*).
 
 [^656]: St. Evagrius the Silent of the Far Caves (14th c., commemorated Aug 28).
 
@@ -1322,7 +1322,7 @@
 
 [^660]: Song of the Three Holy Children / Dan. 3:56 (LXX), the standard versicle introducing Ode 8.
 
-[^661]: Heirmos of Ode 9, Tone 8 (*Вои́стиннꙋ Бц҃ꙋ тя̀ и҆сповѣ́дꙋемъ* / Greek: *Κυρίως Θεοτόκον σὲ ὁμολογοῦμεν*).
+[^661]: Irmos of Ode 9, Tone 8 (*Вои́стиннꙋ Бц҃ꙋ тя̀ и҆сповѣ́дꙋемъ* / Greek: *Κυρίως Θεοτόκον σὲ ὁμολογοῦμεν*).
 
 [^662]: Exapostilarion (Photogogikon) of the Far Caves Fathers.
 
@@ -1362,13 +1362,13 @@
 
 [^680]: Stichera at the Praises for a Venerable Father (when Polyeleos is appointed), Tone 6.
 
-[^681]: Heirmos of Ode 1, Common Canon to a Venerable Father, Tone 8 (*Во́дꙋ прошéдъ ꙗ҆́кѡ сꙋ́шꙋ* / Greek: *Ὑγρὰν διοδεύσας ὡσεὶ ξηράν*).
+[^681]: Irmos of Ode 1, Common Canon to a Venerable Father, Tone 8 (*Во́дꙋ прошéдъ ꙗ҆́кѡ сꙋ́шꙋ* / Greek: *Ὑγρὰν διοδεύσας ὡσεὶ ξηράν*).
 
-[^682]: Heirmos of Ode 3, Common Canon to a Venerable Father, Tone 8 (*Ты́ є҆сѝ ᲂу҆твержде́нїе* / Greek: *Σὺ εἶ τὸ στερέωμα τῶν προστρεχόντων σοι Κύριε*).
+[^682]: Irmos of Ode 3, Common Canon to a Venerable Father, Tone 8 (*Ты́ є҆сѝ ᲂу҆твержде́нїе* / Greek: *Σὺ εἶ τὸ στερέωμα τῶν προστρεχόντων σοι Κύριε*).
 
-[^683]: Heirmos of Ode 4 (printed with the incipit of Ode 5: *Оу҆́треннююще вопїе́мъ тѝ Гдⷭ҇и* / Greek: *Ὀρθρίζοντες βοῶμέν σοι Κύριε*). Note the physical leaf inks this heirmos under the heading *Пѣ́снь, д҃*.
+[^683]: Irmos of Ode 4 (printed with the incipit of Ode 5: *Оу҆́треннююще вопїе́мъ тѝ Гдⷭ҇и* / Greek: *Ὀρθρίζοντες βοῶμέν σοι Κύριε*). Note the physical leaf inks this irmos under the heading *Пѣ́снь, д҃*.
 
-[^684]: Heirmos of Ode 6, Tone 8 (*Мл҃твꙋ пролїю̀ ко Гдⷭ҇ꙋ* / Greek: *Τὴν δέησιν ἐκχεῶ πρὸς Κύριον*).
+[^684]: Irmos of Ode 6, Tone 8 (*Мл҃твꙋ пролїю̀ ко Гдⷭ҇ꙋ* / Greek: *Τὴν δέησιν ἐκχεῶ πρὸς Κύριον*).
 
 [^685]: Tone 2 Kontakion model: "Seeking the things on high" (*Вы́шнихъ и҆ща̀* / Greek: *Τὰ ἄνω ζητῶν*).
 
@@ -1376,9 +1376,9 @@
 
 [^687]: Ikos of the Common Service to a Venerable Father.
 
-[^688]: Heirmos of Ode 7, Tone 8 (*Ѿ І҆ꙋде́и доше́дше ѻ҆́троцы* / Greek: *Οἱ ἐκ τῆς Ἰουδαίας καταντήσαντες παῖδες*).
+[^688]: Irmos of Ode 7, Tone 8 (*Ѿ І҆ꙋде́и доше́дше ѻ҆́троцы* / Greek: *Οἱ ἐκ τῆς Ἰουδαίας καταντήσαντες παῖδες*).
 
-[^689]: Heirmos of Ode 8, Tone 8 (*Оу҆страши́сѧ ѡ҆троко́въ* / Greek: *Ἑπταπλασίως κάμινον*).
+[^689]: Irmos of Ode 8, Tone 8 (*Оу҆страши́сѧ ѡ҆троко́въ* / Greek: *Ἑπταπλασίως κάμινον*).
 
 [^690]: Exapostilarion model: "Give ear, ye women" (*Жены́ ᲂу҆слы́шите* / Greek: *Γυναῖκες ἀκουτίσθητε*).
 

@@ -25,7 +25,7 @@
   },
   "verification_tier": "schema_valid",
   "ready_for_ingest": true,
-  "corpus_schema": "5.0.0",
+  "corpus_schema": "5.1.0",
   "corpus_type": "EUCHOLOGION_LITURGIKON_PROPERS_BILINGUAL_COMPLETE",
   "source_provenance": {
     "source_dir": "Liturgical Monuments/1604_striatyn_balaban_liturgikon/Source Text",
@@ -53,7 +53,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "ATTESTED_FULL",
-      "alignment_method": "NW_DIRECT",
+      "alignment_method": "SUB_SLICED_1_TO_K",
       "verbatim_book_heading": "PART I: ORDER OF THE DIVINE LITURGY AND DIACONATE :: Order of the Divine Liturgy, and likewise of the Diaconate:*[^29]",
       "verbatim_section_rubric": "*At the Liturgy, after the exclamation: \"Let us attend: The Holy Things for the holy,\" when thou fillest the holy chalice,*",
       "internal_coordinates": {
@@ -90,9 +90,9 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_1",
       "local_slot_suffix": "_1",
-      "slavonic_diplomatic": "По Ѻ҆́ч҃е на́ · І҆ере́и · Ꙗ҆́ко твоѐ є҆́стъ црⷭ҇тво · та̀ гл҃ют тропа́ рїа сїа̀ · Поми́лꙋй на́съ г҃и поми́лꙋй на́съ · въсѧ́кого бо ѿвѣ́та не доумѣ́юще · сїю́ ти мл҃твꙋ",
+      "slavonic_diplomatic": "І҆ере́и · Ꙗ҆́ко твоѐ є҆́стъ црⷭ҇тво · та̀ гл҃ют тропа́ рїа сїа̀ · Поми́лꙋй на́съ г҃и поми́лꙋй на́съ · въсѧ́кого бо ѿвѣ́та не доумѣ́юще · сїю́ ти мл҃твꙋ",
       "english_cohort_translation": "\"Have mercy on us, O Lord, have mercy on us; for, lacking all defense, we sinners offer this supplication unto Thee as Master: have mercy on us.\"",
-      "slavonic_text": "По Ѻ҆́ч҃е на́ · І҆ере́и · Ꙗ҆́ко твоѐ є҆́стъ црⷭ҇тво · та̀ гл҃ют тропа́ рїа сїа̀ · Поми́лꙋй на́съ г҃и поми́лꙋй на́съ · въсѧ́кого бо ѿвѣ́та не доумѣ́юще · сїю́ ти мл҃твꙋ",
+      "slavonic_text": "І҆ере́и · Ꙗ҆́ко твоѐ є҆́стъ црⷭ҇тво · та̀ гл҃ют тропа́ рїа сїа̀ · Поми́лꙋй на́съ г҃и поми́лꙋй на́съ · въсѧ́кого бо ѿвѣ́та не доумѣ́юще · сїю́ ти мл҃твꙋ",
       "english_text": "\"Have mercy on us, O Lord, have mercy on us; for, lacking all defense, we sinners offer this supplication unto Thee as Master: have mercy on us.\"",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Source Text/1604_striatyn_balaban_liturgikon_cohort2_source.txt",
@@ -100,7 +100,9 @@
         "source_format": "TEXT_LINES",
         "start_line": 31,
         "end_line": 35,
-        "verbatim_source": "По Ѻ҆́ч҃е на́ · І҆ере́и · Ꙗ҆́ко твоѐ\nє҆́стъ црⷭ҇тво · та̀ гл҃ют тропа́\nрїа сїа̀ · Поми́лꙋй на́съ г҃и поми́лꙋй\nна́съ · въсѧ́кого бо ѿвѣ́та не\nдоумѣ́юще · сїю́ ти мл҃твꙋ"
+        "verbatim_source": "І҆ере́и · Ꙗ҆́ко твоѐ є҆́стъ црⷭ҇тво · та̀ гл҃ют тропа́ рїа сїа̀ · Поми́лꙋй на́съ г҃и поми́лꙋй на́съ · въсѧ́кого бо ѿвѣ́та не доумѣ́юще · сїю́ ти мл҃твꙋ",
+        "slice_index": 2,
+        "slice_total": 2
       },
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Cohorts/1604_striatyn_balaban_liturgikon_cohort2.md",
@@ -130,7 +132,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "ATTESTED_FULL",
-      "alignment_method": "NW_DIRECT",
+      "alignment_method": "SUB_SLICED_1_TO_K",
       "verbatim_book_heading": "PART I: ORDER OF THE DIVINE LITURGY AND DIACONATE :: Order of the Divine Liturgy, and likewise of the Diaconate:*[^29]",
       "verbatim_section_rubric": "*At the Liturgy, after the exclamation: \"Let us attend: The Holy Things for the holy,\" when thou fillest the holy chalice,*",
       "internal_coordinates": {
@@ -167,9 +169,9 @@
       "doxology_tag": "BOTH_NOW",
       "stamford_slug_suffix": "_both_now",
       "local_slot_suffix": "_both_now",
-      "slavonic_diplomatic": "ва́емъ · И҆ нн҃ѣ · Млⷭ҇рдїа две́ ри ѿве́рзи на́мъ бл҃гослове́ннаѧ бц҃е · надѣ́ющеисѧ на тѧ̀ да не поги́бнемъ · но да и҆зба́ вимсѧ тобо́ю ѿ бѣ́дъ · ты́ бо є҆сѝ сп҃се́нїе ро́доу хрⷭ҇тїа́нскомꙋ ·",
+      "slavonic_diplomatic": "Млⷭ҇рдїа две́ ри ѿве́рзи на́мъ бл҃гослове́ннаѧ бц҃е · надѣ́ющеисѧ на тѧ̀ да не поги́бнемъ · но да и҆зба́ вимсѧ тобо́ю ѿ бѣ́дъ · ты́ бо є҆сѝ сп҃се́нїе ро́доу хрⷭ҇тїа́нскомꙋ ·",
       "english_cohort_translation": "*Troparion:* \"Open unto us the doors of compassion, O blessed Theotokos, that hoping in thee we may not perish, but through thee may be delivered from adversities; for thou art the salvation of the Christian race.\"[^34]",
-      "slavonic_text": "ва́емъ · И҆ нн҃ѣ · Млⷭ҇рдїа две́ ри ѿве́рзи на́мъ бл҃гослове́ннаѧ бц҃е · надѣ́ющеисѧ на тѧ̀ да не поги́бнемъ · но да и҆зба́ вимсѧ тобо́ю ѿ бѣ́дъ · ты́ бо є҆сѝ сп҃се́нїе ро́доу хрⷭ҇тїа́нскомꙋ ·",
+      "slavonic_text": "Млⷭ҇рдїа две́ ри ѿве́рзи на́мъ бл҃гослове́ннаѧ бц҃е · надѣ́ющеисѧ на тѧ̀ да не поги́бнемъ · но да и҆зба́ вимсѧ тобо́ю ѿ бѣ́дъ · ты́ бо є҆сѝ сп҃се́нїе ро́доу хрⷭ҇тїа́нскомꙋ ·",
       "english_text": "*Troparion:* \"Open unto us the doors of compassion, O blessed Theotokos, that hoping in thee we may not perish, but through thee may be delivered from adversities; for thou art the salvation of the Christian race.\"[^34]",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Source Text/1604_striatyn_balaban_liturgikon_cohort2_source.txt",
@@ -177,7 +179,9 @@
         "source_format": "TEXT_LINES",
         "start_line": 60,
         "end_line": 65,
-        "verbatim_source": "ва́емъ · И҆ нн҃ѣ · Млⷭ҇рдїа две́\nри ѿве́рзи на́мъ бл҃гослове́ннаѧ\nбц҃е · надѣ́ющеисѧ на тѧ̀ да\nне поги́бнемъ · но да и҆зба́\nвимсѧ тобо́ю ѿ бѣ́дъ · ты́ бо\nє҆сѝ сп҃се́нїе ро́доу хрⷭ҇тїа́нскомꙋ ·"
+        "verbatim_source": "Млⷭ҇рдїа две́ ри ѿве́рзи на́мъ бл҃гослове́ннаѧ бц҃е · надѣ́ющеисѧ на тѧ̀ да не поги́бнемъ · но да и҆зба́ вимсѧ тобо́ю ѿ бѣ́дъ · ты́ бо є҆сѝ сп҃се́нїе ро́доу хрⷭ҇тїа́нскомꙋ ·",
+        "slice_index": 2,
+        "slice_total": 2
       },
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Cohorts/1604_striatyn_balaban_liturgikon_cohort2.md",
@@ -244,9 +248,9 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_2",
       "local_slot_suffix": "_2",
-      "slavonic_diplomatic": "Та̀ цѣлꙋ́ют и҆ ко́нꙋ бг҃оро́дичнꙋ , гл҃ю ще тропа́рь съ · Млⷭ҇рдїа сꙋ щи исто́чникъ , ма́ти сп҃а Проскоми́дїа ·",
+      "slavonic_diplomatic": "Млⷭ҇рдїа сꙋ щи исто́чникъ , ма́ти сп҃а Проскоми́дїа ·",
       "english_cohort_translation": "\"As thou art a fountain of compassion, O Mother of the Savior,[^38] ...vouchsafe us [thy mercy], O Theotokos; look upon the people who have sinned; show forth as ever thy power; for hoping in thee, we cry: 'Rejoice!' as once did Gabriel, the archistrategos of the bodiless hosts.\"",
-      "slavonic_text": "Та̀ цѣлꙋ́ют и҆ ко́нꙋ бг҃оро́дичнꙋ , гл҃ю ще тропа́рь съ · Млⷭ҇рдїа сꙋ щи исто́чникъ , ма́ти сп҃а Проскоми́дїа ·",
+      "slavonic_text": "Млⷭ҇рдїа сꙋ щи исто́чникъ , ма́ти сп҃а Проскоми́дїа ·",
       "english_text": "\"As thou art a fountain of compassion, O Mother of the Savior,[^38] ...vouchsafe us [thy mercy], O Theotokos; look upon the people who have sinned; show forth as ever thy power; for hoping in thee, we cry: 'Rejoice!' as once did Gabriel, the archistrategos of the bodiless hosts.\"",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Source Text/1604_striatyn_balaban_liturgikon_cohort2_source.txt",
@@ -254,7 +258,7 @@
         "source_format": "TEXT_LINES",
         "start_line": 102,
         "end_line": 114,
-        "verbatim_source": "тѣ́мъ бл҃годарѧ́ще въпїе́м\nти · ра́дости всѧ̀ и҆спо́лни\nвыи сп҃се на́шъ , прише́дый\nсп҃сти ми́ръ :~ Та̀ цѣлꙋ́ют и҆\nко́нꙋ бг҃оро́дичнꙋ , гл҃ю\nще тропа́рь съ · Млⷭ҇рдїа сꙋ\nщи исто́чникъ , ма́ти сп҃а\n\n=== LEAF p14 ===\n\n**[Left Page — Fol. 4v (стр. к҃з)]**\n\nПроскоми́дїа ·",
+        "verbatim_source": "Млⷭ҇рдїа сꙋ щи исто́чникъ , ма́ти сп҃а Проскоми́дїа ·",
         "slice_index": 2,
         "slice_total": 2
       },
@@ -286,7 +290,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "ATTESTED_FULL",
-      "alignment_method": "UNALIGNED",
+      "alignment_method": "MERGED_K_TO_1",
       "verbatim_book_heading": "PART I: ORDER OF THE DIVINE LITURGY AND DIACONATE :: THE DIVINE LITURGY OF OUR FATHER AMONG THE SAINTS JOHN CHRYSOSTOM",
       "verbatim_section_rubric": "*And if it happen that a bishop be in the church, or an archimandrite, the deacon carries the Holy Gospel unto them, and they kiss it; likewise also whomsoever he blesses. But if he does not bless...*[^168] *...then the priest himself does this. And after the conclusion of the last, third antiphon,[^169] or of the Beatitudes: the deacon goes into the middle, and standing before the priest, having raised his hands a little, showing forth the Holy Gospel, proclaims with a loud voice:*",
       "internal_coordinates": {
@@ -323,11 +327,18 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_1",
       "local_slot_suffix": "_1",
-      "slavonic_diplomatic": "",
+      "slavonic_diplomatic": "млѧ́щесѧ въ себѣ̀ и҆ гл҃юще ·\n[Инициал Г]дⷵи и҆́же прⷵты́й дх҃ъ въ тре́тїй ча́съ а҆пл҃ѡмъ посла́въ, того̀ бл҃гы́й не ѿ имѝ ѿ на́съ · Сти́хъ ·",
       "english_cohort_translation": "*Troparion of the Third Hour:*[^267] **Priest and Deacon:** \"O Lord, Who didst send down Thy Most Holy Spirit at the third hour upon Thine Apostles: take Him not away from us, O Good One, but renew Him in us who pray unto Thee.\"",
-      "slavonic_text": "",
+      "slavonic_text": "млѧ́щесѧ въ себѣ̀ и҆ гл҃юще ·\n[Инициал Г]дⷵи и҆́же прⷵты́й дх҃ъ въ тре́тїй ча́съ а҆пл҃ѡмъ посла́въ, того̀ бл҃гы́й не ѿ имѝ ѿ на́съ · Сти́хъ ·",
       "english_text": "*Troparion of the Third Hour:*[^267] **Priest and Deacon:** \"O Lord, Who didst send down Thy Most Holy Spirit at the third hour upon Thine Apostles: take Him not away from us, O Good One, but renew Him in us who pray unto Thee.\"",
-      "slavonic_provenance": null,
+      "slavonic_provenance": {
+        "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Source Text/1604_striatyn_balaban_liturgikon_cohort9_source.txt",
+        "source_sha256": "dab63bd1e1c664b0fe341160f61c7f01befddf4c1f90bcce38581f6de409684c",
+        "source_format": "TEXT_LINES",
+        "start_line": 264,
+        "end_line": 268,
+        "verbatim_source": "млѧ́щесѧ въ себѣ̀ и҆ гл҃юще ·\n[Инициал Г]дⷵи и҆́же прⷵты́й дх҃ъ въ тре́тїй ча́съ а҆пл҃ѡмъ посла́въ, того̀ бл҃гы́й не ѿ имѝ ѿ на́съ · Сти́хъ ·"
+      },
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Cohorts/1604_striatyn_balaban_liturgikon_cohort9.md",
         "source_sha256": "23740209319809bc54927e4789379e4766ed219828b064597815d5969ce85a28",
@@ -356,7 +367,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "ATTESTED_FULL",
-      "alignment_method": "NW_DIRECT",
+      "alignment_method": "MERGED_K_TO_1",
       "verbatim_book_heading": "PART I: ORDER OF THE DIVINE LITURGY AND DIACONATE :: THE DIVINE LITURGY OF OUR FATHER AMONG THE SAINTS JOHN CHRYSOSTOM",
       "verbatim_section_rubric": "*And if it happen that a bishop be in the church, or an archimandrite, the deacon carries the Holy Gospel unto them, and they kiss it; likewise also whomsoever he blesses. But if he does not bless...*[^168] *...then the priest himself does this. And after the conclusion of the last, third antiphon,[^169] or of the Beatitudes: the deacon goes into the middle, and standing before the priest, having raised his hands a little, showing forth the Holy Gospel, proclaims with a loud voice:*",
       "internal_coordinates": {
@@ -393,17 +404,17 @@
       "doxology_tag": "BOTH_NOW",
       "stamford_slug_suffix": "_both_now",
       "local_slot_suffix": "_both_now",
-      "slavonic_diplomatic": "Бг҃ороди́чен · подо́бетъжде : Застꙋ́пнице хрⷵтїа́нѡ[м]",
+      "slavonic_diplomatic": "Бг҃ороди́чен · подо́бетъжде : Застꙋ́пнице хрⷵтїа́нѡ[м]\nнепосты́днаа · хода́та- ице къ тво́рцꙋ непрело́жнаа ·\nне пре́зри грѣ́шны[х] моле́бнаго гла́са · но предварѝ ꙗ҆́ко бл҃гаа на по́мощъ на́шоу · вѣ́рно къ- пїю́щи[м] ти ꙋ҆скорѝ на мл҃твꙋ, и҆ потщи́сѧ на ꙋ҆моле́нїе ·",
       "english_cohort_translation": "*Theotokion, same melody:* **Choir / Reader:** \"O Protection of Christians unashamed, Mediatrix before the Creator unwavering, despise not the voices of sinners in prayer, but precede, as thou art good, to our help who faithfully cry unto thee: make haste to prayer, and speed to supplication,[^389]",
-      "slavonic_text": "Бг҃ороди́чен · подо́бетъжде : Застꙋ́пнице хрⷵтїа́нѡ[м]",
+      "slavonic_text": "Бг҃ороди́чен · подо́бетъжде : Застꙋ́пнице хрⷵтїа́нѡ[м]\nнепосты́днаа · хода́та- ице къ тво́рцꙋ непрело́жнаа ·\nне пре́зри грѣ́шны[х] моле́бнаго гла́са · но предварѝ ꙗ҆́ко бл҃гаа на по́мощъ на́шоу · вѣ́рно къ- пїю́щи[м] ти ꙋ҆скорѝ на мл҃твꙋ, и҆ потщи́сѧ на ꙋ҆моле́нїе ·",
       "english_text": "*Theotokion, same melody:* **Choir / Reader:** \"O Protection of Christians unashamed, Mediatrix before the Creator unwavering, despise not the voices of sinners in prayer, but precede, as thou art good, to our help who faithfully cry unto thee: make haste to prayer, and speed to supplication,[^389]",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Source Text/1604_striatyn_balaban_liturgikon_cohort12_source.txt",
         "source_sha256": "2dfb95731d5b07e4366840b8c558853e52cca102462b4ab9e08a2d5760abc25a",
         "source_format": "TEXT_LINES",
         "start_line": 263,
-        "end_line": 264,
-        "verbatim_source": "Бг҃ороди́чен · подо́бетъжде :\nЗастꙋ́пнице хрⷵтїа́нѡ[м]"
+        "end_line": 271,
+        "verbatim_source": "Бг҃ороди́чен · подо́бетъжде : Застꙋ́пнице хрⷵтїа́нѡ[м]\nнепосты́днаа · хода́та- ице къ тво́рцꙋ непрело́жнаа ·\nне пре́зри грѣ́шны[х] моле́бнаго гла́са · но предварѝ ꙗ҆́ко бл҃гаа на по́мощъ на́шоу · вѣ́рно къ- пїю́щи[м] ти ꙋ҆скорѝ на мл҃твꙋ, и҆ потщи́сѧ на ꙋ҆моле́нїе ·"
       },
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Cohorts/1604_striatyn_balaban_liturgikon_cohort12.md",
@@ -433,7 +444,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "ATTESTED_FULL",
-      "alignment_method": "NW_DIRECT",
+      "alignment_method": "SECTION_ANCHORED_NW",
       "verbatim_book_heading": "PART II: THE DIVINE LITURGY OF SAINT BASIL THE GREAT :: And the rest as in the Liturgy of Chrysostom",
       "verbatim_section_rubric": "*And the priest and the deacon likewise do here as at the Liturgy of Chrysostom; the priest says secretly:*[^473]",
       "internal_coordinates": {
@@ -510,7 +521,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "ATTESTED_FULL",
-      "alignment_method": "NW_DIRECT",
+      "alignment_method": "MERGED_K_TO_1",
       "verbatim_book_heading": "PART II: THE DIVINE LITURGY OF SAINT BASIL THE GREAT :: And the rest as in the Liturgy of Chrysostom",
       "verbatim_section_rubric": "*Glory... Kontakion, Tone 4:*",
       "internal_coordinates": {
@@ -547,17 +558,17 @@
       "doxology_tag": "GLORY",
       "stamford_slug_suffix": "_glory",
       "local_slot_suffix": "_glory",
-      "slavonic_diplomatic": "цр҃ьское сщ҃енїе , ѿче прпⷣбне васи́лїе молѝ х҃а б҃а сп҃стисѧ дꙋшамъ на́шимъ : ~ Сл҃ · Ко гла́ д҃ ·",
+      "slavonic_diplomatic": "ѿ васи́лїа вели́каго ·\nцр҃ьское сщ҃енїе , ѿче прпⷣбне васи́лїе молѝ х҃а б҃а сп҃стисѧ дꙋшамъ на́шимъ : ~ Сл҃ · Ко гла́ д҃ ·",
       "english_cohort_translation": "*Tone 4, Podoben: \"Thou hast appeared today\" (Ꙗ҆ви́сѧ дне́сь):* \"Thou wast revealed as an unshakable foundation of the Church, dispensing unto all men of the earth an inviolable wealth, sealing them with thy teachings, O heavenly-revealed, venerable Basil.\"",
-      "slavonic_text": "цр҃ьское сщ҃енїе , ѿче прпⷣбне васи́лїе молѝ х҃а б҃а сп҃стисѧ дꙋшамъ на́шимъ : ~ Сл҃ · Ко гла́ д҃ ·",
+      "slavonic_text": "ѿ васи́лїа вели́каго ·\nцр҃ьское сщ҃енїе , ѿче прпⷣбне васи́лїе молѝ х҃а б҃а сп҃стисѧ дꙋшамъ на́шимъ : ~ Сл҃ · Ко гла́ д҃ ·",
       "english_text": "*Tone 4, Podoben: \"Thou hast appeared today\" (Ꙗ҆ви́сѧ дне́сь):* \"Thou wast revealed as an unshakable foundation of the Church, dispensing unto all men of the earth an inviolable wealth, sealing them with thy teachings, O heavenly-revealed, venerable Basil.\"",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Source Text/1604_striatyn_balaban_liturgikon_cohort18_source.txt",
         "source_sha256": "ab1d2c669a828a5b5e0dd9a23d3c44d78d1da5e21773139c081101be958bfc5b",
         "source_format": "TEXT_LINES",
-        "start_line": 187,
+        "start_line": 185,
         "end_line": 187,
-        "verbatim_source": "цр҃ьское сщ҃енїе , ѿче прпⷣбне васи́лїе молѝ х҃а б҃а сп҃стисѧ дꙋшамъ на́шимъ : ~ Сл҃ · Ко гла́ д҃ ·"
+        "verbatim_source": "ѿ васи́лїа вели́каго ·\nцр҃ьское сщ҃енїе , ѿче прпⷣбне васи́лїе молѝ х҃а б҃а сп҃стисѧ дꙋшамъ на́шимъ : ~ Сл҃ · Ко гла́ д҃ ·"
       },
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Cohorts/1604_striatyn_balaban_liturgikon_cohort18.md",
@@ -587,7 +598,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "INCIPIT_ONLY_POINTER",
-      "alignment_method": "NW_DIRECT",
+      "alignment_method": "SECTION_ANCHORED_NW",
       "verbatim_book_heading": "PART II: THE DIVINE LITURGY OF SAINT BASIL THE GREAT :: And the rest as in the Liturgy of Chrysostom",
       "verbatim_section_rubric": "*Glory... Kontakion, Tone 4:*",
       "internal_coordinates": {
@@ -664,7 +675,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "ATTESTED_FULL",
-      "alignment_method": "NW_DIRECT",
+      "alignment_method": "SUB_SLICED_1_TO_K",
       "verbatim_book_heading": "PART III: THE DIVINE LITURGY OF THE PRESANCTIFIED GIFTS :: While the priest is praying, the deacon says the diaconal petitions, as at the Liturgy of Saint John Chrysostom:*[^563]",
       "verbatim_section_rubric": "*While the priest is praying, the deacon says the diaconal petitions, as at the Liturgy of Saint John Chrysostom:*[^563]",
       "internal_coordinates": {
@@ -701,9 +712,9 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_1",
       "local_slot_suffix": "_1",
-      "slavonic_diplomatic": "равосла́вїю наста́вни че бл҃гоче́стїа ᲂу҆чи́телю и҆ чистотѣ̀ : въселе́ннѣ́и свѣ́- тилниче : а҆рхїереѡⷭ бг҃одх҃но- ве́нное ᲂу҆добре́нїе : грїго́рїе премꙋ́дре : ᲂу҆че́нми свои́ми въсѧ̑ просвѣти́лъ є҆сѝ цѣвни́- це дх҃овнаѧ : мл҃и х҃а б҃а , сп҃тисѧ дꙋша́мъ на́шимъ : - Сла́ : И҆ нн҃ѣ : Бг҃оро́дичен ·",
+      "slavonic_diplomatic": "равосла́вїю наста́вни че бл҃гоче́стїа ᲂу҆чи́телю и҆ чистотѣ̀ : въселе́ннѣ́и свѣ́- тилниче : а҆рхїереѡⷭ бг҃одх҃но- ве́нное ᲂу҆добре́нїе : грїго́рїе премꙋ́дре : ᲂу҆че́нми свои́ми въсѧ̑ просвѣти́лъ є҆сѝ цѣвни́- це дх҃овнаѧ : мл҃и х҃а б҃а , сп҃тисѧ дꙋша́мъ на́шимъ : - Сла́ :",
       "english_cohort_translation": "**Choir:** \"O teacher of Orthodoxy, instructor of piety and purity, luminary of the universe, God-inspired adornment of hierarchs, O all-wise Gregory: by thy teachings thou hast enlightened all, O spiritual harp; entreat Christ God that our souls may be saved.\"",
-      "slavonic_text": "равосла́вїю наста́вни че бл҃гоче́стїа ᲂу҆чи́телю и҆ чистотѣ̀ : въселе́ннѣ́и свѣ́- тилниче : а҆рхїереѡⷭ бг҃одх҃но- ве́нное ᲂу҆добре́нїе : грїго́рїе премꙋ́дре : ᲂу҆че́нми свои́ми въсѧ̑ просвѣти́лъ є҆сѝ цѣвни́- це дх҃овнаѧ : мл҃и х҃а б҃а , сп҃тисѧ дꙋша́мъ на́шимъ : - Сла́ : И҆ нн҃ѣ : Бг҃оро́дичен ·",
+      "slavonic_text": "равосла́вїю наста́вни че бл҃гоче́стїа ᲂу҆чи́телю и҆ чистотѣ̀ : въселе́ннѣ́и свѣ́- тилниче : а҆рхїереѡⷭ бг҃одх҃но- ве́нное ᲂу҆добре́нїе : грїго́рїе премꙋ́дре : ᲂу҆че́нми свои́ми въсѧ̑ просвѣти́лъ є҆сѝ цѣвни́- це дх҃овнаѧ : мл҃и х҃а б҃а , сп҃тисѧ дꙋша́мъ на́шимъ : - Сла́ :",
       "english_text": "**Choir:** \"O teacher of Orthodoxy, instructor of piety and purity, luminary of the universe, God-inspired adornment of hierarchs, O all-wise Gregory: by thy teachings thou hast enlightened all, O spiritual harp; entreat Christ God that our souls may be saved.\"",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Source Text/1604_striatyn_balaban_liturgikon_cohort22_source.txt",
@@ -711,7 +722,9 @@
         "source_format": "TEXT_LINES",
         "start_line": 198,
         "end_line": 207,
-        "verbatim_source": "равосла́вїю наста́вни\nче бл҃гоче́стїа ᲂу҆чи́телю\nи҆ чистотѣ̀ : въселе́ннѣ́и свѣ́-\nтилниче : а҆рхїереѡⷭ бг҃одх҃но-\nве́нное ᲂу҆добре́нїе : грїго́рїе\nпремꙋ́дре : ᲂу҆че́нми свои́ми\nвъсѧ̑ просвѣти́лъ є҆сѝ цѣвни́-\nце дх҃овнаѧ : мл҃и х҃а б҃а ,\nсп҃тисѧ дꙋша́мъ на́шимъ : -\nСла́ : И҆ нн҃ѣ : Бг҃оро́дичен ·"
+        "verbatim_source": "равосла́вїю наста́вни че бл҃гоче́стїа ᲂу҆чи́телю и҆ чистотѣ̀ : въселе́ннѣ́и свѣ́- тилниче : а҆рхїереѡⷭ бг҃одх҃но- ве́нное ᲂу҆добре́нїе : грїго́рїе премꙋ́дре : ᲂу҆че́нми свои́ми въсѧ̑ просвѣти́лъ є҆сѝ цѣвни́- це дх҃овнаѧ : мл҃и х҃а б҃а , сп҃тисѧ дꙋша́мъ на́шимъ : - Сла́ :",
+        "slice_index": 1,
+        "slice_total": 2
       },
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Cohorts/1604_striatyn_balaban_liturgikon_cohort22.md",
@@ -741,7 +754,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "INCIPIT_ONLY_POINTER",
-      "alignment_method": "NW_DIRECT",
+      "alignment_method": "SECTION_ANCHORED_NW",
       "verbatim_book_heading": "PART IV: LITURGICAL APPENDICES AND OFFICES :: At Matins* *And he censes the holy table and the whole church. And the choir says",
       "verbatim_section_rubric": "*At Great Vespers [and the Concluding Offices]*",
       "internal_coordinates": {
@@ -778,17 +791,17 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_1",
       "local_slot_suffix": "_1",
-      "slavonic_diplomatic": "въсегда̀ нн҃ѣ , и҆ при́сно и҆ въ вѣ́ки вѣ́кѡ[мъ] ·",
+      "slavonic_diplomatic": "Ѿ нашъ · възгла́ · Ꙗ҆́ко твоє́ є҆́ црⷭтво · Тро́ · Сп҃си г҃и лю́ди своѧ̀ · Сла́ · Възнесе́сѧ на крⷭтъ · І҆ нн҃ · Бг҃о · Пре́стате- лнице стра́ · І҆ере́йже · въше́[дъ]",
       "english_cohort_translation": "**Choir:** \"O Lord, save Thy people, and bless Thine inheritance...\"[^656]",
-      "slavonic_text": "въсегда̀ нн҃ѣ , и҆ при́сно и҆ въ вѣ́ки вѣ́кѡ[мъ] ·",
+      "slavonic_text": "Ѿ нашъ · възгла́ · Ꙗ҆́ко твоє́ є҆́ црⷭтво · Тро́ · Сп҃си г҃и лю́ди своѧ̀ · Сла́ · Възнесе́сѧ на крⷭтъ · І҆ нн҃ · Бг҃о · Пре́стате- лнице стра́ · І҆ере́йже · въше́[дъ]",
       "english_text": "**Choir:** \"O Lord, save Thy people, and bless Thine inheritance...\"[^656]",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Source Text/1604_striatyn_balaban_liturgikon_cohort25_source.txt",
         "source_sha256": "6ae1b5e08eb2cd53be9377095b9f4541008d3d703b0aef29c6f05649adb70785",
         "source_format": "TEXT_LINES",
-        "start_line": 124,
-        "end_line": 125,
-        "verbatim_source": "въсегда̀ нн҃ѣ , и҆ при́сно\nи҆ въ вѣ́ки вѣ́кѡ[мъ] ·"
+        "start_line": 136,
+        "end_line": 140,
+        "verbatim_source": "Ѿ нашъ · възгла́ · Ꙗ҆́ко твоє́ є҆́ црⷭтво · Тро́ · Сп҃си г҃и лю́ди своѧ̀ · Сла́ · Възнесе́сѧ на крⷭтъ · І҆ нн҃ · Бг҃о · Пре́стате- лнице стра́ · І҆ере́йже · въше́[дъ]"
       },
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Cohorts/1604_striatyn_balaban_liturgikon_cohort25.md",
@@ -818,7 +831,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "INCIPIT_ONLY_POINTER",
-      "alignment_method": "NW_DIRECT",
+      "alignment_method": "SECTION_ANCHORED_NW",
       "verbatim_book_heading": "PART IV: LITURGICAL APPENDICES AND OFFICES :: At Matins* *And he censes the holy table and the whole church. And the choir says",
       "verbatim_section_rubric": "*At Great Vespers [and the Concluding Offices]*",
       "internal_coordinates": {
@@ -855,17 +868,17 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_2",
       "local_slot_suffix": "_2",
-      "slavonic_diplomatic": "ᲊслы́ши тѧ̀ г҃ь · И҆́нъ · Г҃и си́- лою твое́ю · Сла́ · І҆ нн҃ · Тр҃то́є ·",
+      "slavonic_diplomatic": "къ ѡ҆лтарꙋ̀ гле́тъ · Поми́лꙋй на́ б҃е · Є҆щѐ мо́лимсѧ ѡ҆ вели́ко[мъ]",
       "english_cohort_translation": "*Theotokion:* **Choir:** \"O Champion Dread and unashamed...\"[^658]",
-      "slavonic_text": "ᲊслы́ши тѧ̀ г҃ь · И҆́нъ · Г҃и си́- лою твое́ю · Сла́ · І҆ нн҃ · Тр҃то́є ·",
+      "slavonic_text": "къ ѡ҆лтарꙋ̀ гле́тъ · Поми́лꙋй на́ б҃е · Є҆щѐ мо́лимсѧ ѡ҆ вели́ко[мъ]",
       "english_text": "*Theotokion:* **Choir:** \"O Champion Dread and unashamed...\"[^658]",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Source Text/1604_striatyn_balaban_liturgikon_cohort25_source.txt",
         "source_sha256": "6ae1b5e08eb2cd53be9377095b9f4541008d3d703b0aef29c6f05649adb70785",
         "source_format": "TEXT_LINES",
-        "start_line": 134,
-        "end_line": 135,
-        "verbatim_source": "ᲊслы́ши тѧ̀ г҃ь · И҆́нъ · Г҃и си́-\nлою твое́ю · Сла́ · І҆ нн҃ · Тр҃то́є ·"
+        "start_line": 141,
+        "end_line": 142,
+        "verbatim_source": "къ ѡ҆лтарꙋ̀ гле́тъ · Поми́лꙋй на́ б҃е · Є҆щѐ мо́лимсѧ ѡ҆ вели́ко[мъ]"
       },
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Cohorts/1604_striatyn_balaban_liturgikon_cohort25.md",
@@ -895,7 +908,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "INCIPIT_ONLY_POINTER",
-      "alignment_method": "NW_DIRECT",
+      "alignment_method": "SUB_SLICED_1_TO_K",
       "verbatim_book_heading": "PART IV: LITURGICAL APPENDICES AND OFFICES :: At Matins",
       "verbatim_section_rubric": "*After the second Kathisma, the litany. Exclamation:*",
       "internal_coordinates": {
@@ -932,9 +945,9 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_1",
       "local_slot_suffix": "_1",
-      "slavonic_diplomatic": "и҆ въсю̀ цр҃ковь · ли́кѡ́веже пою́тъ трⷪ҇со́рѣ · А҆́гг҃льскы́й собо́ръ · По конци́ же · є҆кте- нїа ма́ · се , и҆ по г҃ ка́ · възгла́ ·",
+      "slavonic_diplomatic": "и҆ въсю̀ цр҃ковь · ли́кѡ́веже пою́тъ трⷪ҇со́рѣ · А҆́гг҃льскы́й собо́ръ ·",
       "english_cohort_translation": "**Choir:** \"The assembly of the Angels was amazed, beholding Thee numbered among the dead...\"",
-      "slavonic_text": "и҆ въсю̀ цр҃ковь · ли́кѡ́веже пою́тъ трⷪ҇со́рѣ · А҆́гг҃льскы́й собо́ръ · По конци́ же · є҆кте- нїа ма́ · се , и҆ по г҃ ка́ · възгла́ ·",
+      "slavonic_text": "и҆ въсю̀ цр҃ковь · ли́кѡ́веже пою́тъ трⷪ҇со́рѣ · А҆́гг҃льскы́й собо́ръ ·",
       "english_text": "**Choir:** \"The assembly of the Angels was amazed, beholding Thee numbered among the dead...\"",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Source Text/1604_striatyn_balaban_liturgikon_cohort25_source.txt",
@@ -942,7 +955,9 @@
         "source_format": "TEXT_LINES",
         "start_line": 210,
         "end_line": 213,
-        "verbatim_source": "и҆ въсю̀ цр҃ковь · ли́кѡ́веже\nпою́тъ трⷪ҇со́рѣ · А҆́гг҃льскы́й\nсобо́ръ · По конци́ же · є҆кте-\nнїа ма́ · се , и҆ по г҃ ка́ · възгла́ ·"
+        "verbatim_source": "и҆ въсю̀ цр҃ковь · ли́кѡ́веже пою́тъ трⷪ҇со́рѣ · А҆́гг҃льскы́й собо́ръ ·",
+        "slice_index": 1,
+        "slice_total": 2
       },
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Cohorts/1604_striatyn_balaban_liturgikon_cohort25.md",

@@ -2,22 +2,22 @@
 [^674]: Epistle to the Corinthians: 1 Corinthians 4:9–16 (Pericope 131).
 [^675]: Gospel according to Mark: Mark 8:34–9:1 (Pericope 37).
 [^676]: Psalm 111:6b–7a (LXX).
-[^677]: Heirmos of Tone 2, Ode 1: "Traversing the untrodden, unfamiliar, unwetted pathway of the sea..." (Нетрѣ́нꙋ, неѡбы́чнꙋ, немо́креннѡ морскꙋ́ю ше́ствовавъ стезю̀...).
-[^678]: Heirmos of Tone 2, Ode 3: "The bow of the mighty is broken..." (Лꙋ́къ сокрꙋши́ся си́льныхъ...), citing 1 Samuel (1 Kingdoms LXX) 2:4.
-[^679]: Heirmos of Tone 2, Ode 4: "I heard, O Lord, Thy glorious dispensation..." (Оу҆слы́шахъ Гдⷭ҇и сла́вное твоѐ смотре́нїе...), echoing Habakkuk 3:2 LXX.
-[^680]: Heirmos of Tone 2, Ode 5: "The coal revealed to Isaiah..." (Оу҆́гль И҆са́їи проѧвле́нся...), referencing Isaiah 6:6.
-[^681]: Heirmos of Tone 2, Ode 6: "Having heard the voice of supplicatory words..." (Гла́съ глаго́лъ моле́бныхъ...).
-[^682]: Heirmos of Tone 2, Ode 7: "Luminaries were shown forth of old in the most philosophic youths..." (Свѣти́лища ꙗ҆ви́шася ѻ҆́троцы любомꙋ́дреннѣйшїи дре́вле...).
-[^683]: Heirmos of Tone 2, Ode 8: "Disregarding the golden likeness..." (Ѡ҆ подо́бїи зла́тѣ небре́гше требл҃же́ннїи ю҆́ноши...).
-[^684]: Heirmos of Tone 2, Ode 9: "Thou art all desire, Thou art all sweetness..." (Ве́сь є҆сѝ жела́нїе, ве́сь сла́дость...), referencing Song of Songs 5:16.
-[^685]: Heirmos of Tone 8, Ode 1: "Having traversed the water as dry land..." (Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ...), from the famous Supplicatory Canon (Paraklesis) to the Theotokos.
-[^686]: Heirmos of Tone 8, Ode 3: "O Lord, Supreme Creator of the heavenly vault..." (Нб҃снагѡ крꙋ́га верхотво́рче Гдⷭ҇и...).
-[^687]: Heirmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
-[^688]: Heirmos of Tone 8, Ode 5: "Enlighten us by Thy commandments, O Lord..." (Просвѣти́ на́съ повелѣ́нїи твои́ми Гдⷭ҇и...).
-[^689]: Heirmos of Tone 8, Ode 6: "I will pour out my prayer unto the Lord..." (Мл҃твꙋ пролїю̀ ко Гдⷭ҇ꙋ...), referencing Jonah 2:2–7.
-[^690]: Heirmos of Tone 8, Ode 7: "The youths who came from Judea in Babylon of old..." (Ѿ І҆ꙋде́и доше́дше ѻ҆́троцы...).
-[^691]: Heirmos of Tone 8, Ode 8: "Praise the King of heaven..." (Цр҃ѧ̀ нбⷭ҇наго, є҆го́же пою́тъ во́и А҆́гг҃лстїи...).
-[^692]: Heirmos of Tone 8, Ode 9: "Truly we confess thee as the Mother of God..." (Вои́стиннꙋ Бцⷣꙋ тѧ̀ и҆сповѣ́дꙋемъ...).
+[^677]: Irmos of Tone 2, Ode 1: "Traversing the untrodden, unfamiliar, unwetted pathway of the sea..." (Нетрѣ́нꙋ, неѡбы́чнꙋ, немо́креннѡ морскꙋ́ю ше́ствовавъ стезю̀...).
+[^678]: Irmos of Tone 2, Ode 3: "The bow of the mighty is broken..." (Лꙋ́къ сокрꙋши́ся си́льныхъ...), citing 1 Samuel (1 Kingdoms LXX) 2:4.
+[^679]: Irmos of Tone 2, Ode 4: "I heard, O Lord, Thy glorious dispensation..." (Оу҆слы́шахъ Гдⷭ҇и сла́вное твоѐ смотре́нїе...), echoing Habakkuk 3:2 LXX.
+[^680]: Irmos of Tone 2, Ode 5: "The coal revealed to Isaiah..." (Оу҆́гль И҆са́їи проѧвле́нся...), referencing Isaiah 6:6.
+[^681]: Irmos of Tone 2, Ode 6: "Having heard the voice of supplicatory words..." (Гла́съ глаго́лъ моле́бныхъ...).
+[^682]: Irmos of Tone 2, Ode 7: "Luminaries were shown forth of old in the most philosophic youths..." (Свѣти́лища ꙗ҆ви́шася ѻ҆́троцы любомꙋ́дреннѣйшїи дре́вле...).
+[^683]: Irmos of Tone 2, Ode 8: "Disregarding the golden likeness..." (Ѡ҆ подо́бїи зла́тѣ небре́гше требл҃же́ннїи ю҆́ноши...).
+[^684]: Irmos of Tone 2, Ode 9: "Thou art all desire, Thou art all sweetness..." (Ве́сь є҆сѝ жела́нїе, ве́сь сла́дость...), referencing Song of Songs 5:16.
+[^685]: Irmos of Tone 8, Ode 1: "Having traversed the water as dry land..." (Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ...), from the famous Supplicatory Canon (Paraklesis) to the Theotokos.
+[^686]: Irmos of Tone 8, Ode 3: "O Lord, Supreme Creator of the heavenly vault..." (Нб҃снагѡ крꙋ́га верхотво́рче Гдⷭ҇и...).
+[^687]: Irmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
+[^688]: Irmos of Tone 8, Ode 5: "Enlighten us by Thy commandments, O Lord..." (Просвѣти́ на́съ повелѣ́нїи твои́ми Гдⷭ҇и...).
+[^689]: Irmos of Tone 8, Ode 6: "I will pour out my prayer unto the Lord..." (Мл҃твꙋ пролїю̀ ко Гдⷭ҇ꙋ...), referencing Jonah 2:2–7.
+[^690]: Irmos of Tone 8, Ode 7: "The youths who came from Judea in Babylon of old..." (Ѿ І҆ꙋде́и доше́дше ѻ҆́троцы...).
+[^691]: Irmos of Tone 8, Ode 8: "Praise the King of heaven..." (Цр҃ѧ̀ нбⷭ҇наго, є҆го́же пою́тъ во́и А҆́гг҃лстїи...).
+[^692]: Irmos of Tone 8, Ode 9: "Truly we confess thee as the Mother of God..." (Вои́стиннꙋ Бцⷣꙋ тѧ̀ и҆сповѣ́дꙋемъ...).
 [^693]: Tone 1 Sunday Dogmatikon Theotokion at "Lord, I Have Cried": "The glory of all the world..." (Всемї́рнꙋю сла́вꙋ...).
 [^694]: Tone 1 Sunday Aposticha Theotokion: "Behold, the prophecy of Isaiah is fulfilled..." (Сѐ и҆спо́лнися И҆са́їино прорече́нїе...), referencing Isaiah 7:14.
 [^695]: Tone 2 Sunday Dogmatikon Theotokion at "Lord, I Have Cried": "The shadow of the Law passed away..." (Пре́йде сѣ́нь зако́ннаѧ...).

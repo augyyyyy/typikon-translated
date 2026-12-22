@@ -100,8 +100,8 @@ O Thou Who didst descend from heaven unto the earthly realms, and didst raise wi
 *Then the verse: "Have mercy on me, O God, according to Thy great mercy..." And we sing the present automelic sticheron, Tone 6:*[^1597]  
 Today in the heavens, the higher Powers, seeing our nature, marveling at the strange manner of its ascent, were in perplexity, saying one to another: Who is this that comes? But seeing their Master, they commanded the heavenly gates to be lifted up: with them let us ceaselessly hymn Him Who with the flesh is coming again from thence, as the Judge of all and almighty God![^1598]
 
-*CANONS: Tone 5, with the heirmoi to 8; and Tone 4, to 6; the work of John the Monk.*[^1599]  
-*Tone 5. Ode 1. Heirmos:*  
+*CANONS: Tone 5, with the irmoi to 8; and Tone 4, to 6; the work of John the Monk.*[^1599]  
+*Tone 5. Ode 1. Irmos:*  
 Unto God the Savior, Who guided the people in the sea with dry feet, and drowned Pharaoh with all his army, unto Him alone let us sing: for He hath been glorified![^1600]
 
 *Troparion:*  
@@ -119,7 +119,7 @@ O most pure Mother of God, ceaselessly pray unto God, Who was incarnate of thee 
 *Another Canon, of lord Joseph, whereof the acrostic is by the alphabet; and in the eighth and ninth odes: Ode of Joseph, that is: the song of Joseph.*[^1605]
 
 === LEAF p475 ===
-*Tone 4. Ode 1. Heirmos:*  
+*Tone 4. Ode 1. Irmos:*  
 I shall open my mouth, and it shall be filled with the Spirit, and I shall utter a word unto the Queen Mother, and I shall be seen radiantly keeping festival, and rejoicing I shall sing her wonders.[^1606]
 
 *Troparion [A]:*  
@@ -137,7 +137,7 @@ Thou didst give birth unto the Master of all, O all-immaculate Lady, Who accepte
 *Katavasia:*  
 Covered by the divine darkness, the slow-tongued one set forth the God-inscribed law: for shaking off the mire from the eye of his mind, he sees the Existing One, and is initiated into the knowledge of the Spirit, praising Him with divine songs.[^1611]
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 By the power of Thy Cross, O Christ, establish my mind to hymn and glorify Thy saving Ascension.[^1612]
 
 *Troparion:*  
@@ -155,7 +155,7 @@ Human nature fallen into corruption Thou didst raise up, O Christ, and by Thine 
 *Theotokion:*  
 Ceaselessly pray, O Pure One, unto Him Who came forth from thy womb, that they who hymn thee as the Mother of God may be delivered from the deceit of the devil.[^1617]
 
-*Another Heirmos:*  
+*Another Irmos:*  
 Establish thy choir, O Theotokos, living and abundant Fountain, who have assembled themselves together spiritually, and in thy divine glory account them worthy of crowns of glory.[^1618]
 
 *Troparion [D]:*  
@@ -179,7 +179,7 @@ Having mounted upon the clouds of heaven, leaving peace unto those on earth, Tho
 
 *Glory to the Father, and to the Son, and to the Holy Spirit, both now and for ever and unto ages of ages. Amen. (The same). And the reading of the Feast.*[^1625]
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 I heard the report of the power of the Cross, that paradise was opened thereby, and I cried aloud: Glory to Thy power, O Lord![^1626]
 
 *Troparion:*  
@@ -194,7 +194,7 @@ The angelic Powers cried unto the higher ranks: Lift up the gates for Christ our
 *Theotokion:*  
 A Virgin gave birth and knew not a mother's travail; yet she is truly a Mother, and remained a Virgin: whom hymning, we cry aloud: Rejoice, O Theotokos![^1630]
 
-*Another Heirmos:*  
+*Another Irmos:*  
 Sitting in glory upon the throne of Godhead, on a light cloud, Jesus the most divine hath come, and by His incorrupt hand hath saved them that cry: Glory to Thy power, O Christ![^1631]
 
 *Troparion [H]:*  
@@ -213,7 +213,7 @@ Blessed was thy womb, O all-immaculate one, for thou wast accounted worthy ineff
 *Katavasia:*  
 O King of kings, One from the Only One, Word Who didst proceed from the uncaused Father, Thou hast truly sent unto the Apostles Thine equally powerful Spirit as Benefactor, while they sing: Glory to Thy dominion, O Lord![^1636]
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Rising early, we cry unto Thee, O Lord: Save us, for Thou art our God, and we know no other besides Thee.[^1637]
 
 *Troparion:*  
@@ -228,7 +228,7 @@ The Apostles, seeing the Savior lifted up, cried with trembling unto our King: G
 *Theotokion:*  
 We hymn thee as Virgin after childbirth, O Theotokos, for thou didst bear God the Word in the flesh unto the world.[^1641]
 
-*Another Heirmos:*  
+*Another Irmos:*  
 All things were amazed at thy divine glory: for thou, O unwedded Virgin, didst hold in thy womb the God Who is over all, and didst bear the timeless Son, granting peace unto all that hymn thee.[^1642]
 
 *Troparion [K]:*  
@@ -246,7 +246,7 @@ Having preserved thee an incorrupt Virgin after childbirth, Christ goes up unto 
 *Katavasia:*  
 Receive the fire-breathing dew of the Spirit as an absolving purification from sins, O radiant children of the Church: for now from Sion hath gone forth the law, the grace of the Spirit in tongues of fire.[^1647]
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 The abyss compassed me, the whale became a grave unto me; but I cried unto Thee, the Lover of mankind, and Thy right hand saved me, O Lord.[^1648]
 
 *Troparion:*  
@@ -262,7 +262,7 @@ When the heavenly Powers saw Thee, our Savior, taken up unto the height with the
 *Theotokion:*  
 We worthily glorify thee, O glorious Mary, praise of the Orthodox, as the unburnt Bush, and the Mountain, and the living Ladder, and the heavenly Gate.[^1652]
 
-*Another Heirmos:*  
+*Another Irmos:*  
 Celebrating this divine and all-honorable feast of the Mother of God, come, ye godly-minded, let us clap our hands, and glorify God Who was born of her.[^1653]
 
 *Troparion [N]:*  
@@ -297,7 +297,7 @@ On this same day, on Thursday of the Sixth Week after Pascha, we celebrate the A
 
 *O Christ God, Who didst ascend in glory, have mercy on us. Amen.*[^1664]
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 O Thou Who didst save the hymn-singing youths in the fiery furnace, blessed is the God of our fathers![^1665]
 
 *Troparion:*  
@@ -315,7 +315,7 @@ Having taken our nature which was slain by sin, Thou didst bring it, O Savior, u
 *Theotokion:*  
 O Thou Who wast born of the Virgin, whom Thou didst make the Mother of God, blessed is the God of our fathers![^1670]
 
-*Another Heirmos:*  
+*Another Irmos:*  
 The godly-minded worshiped not the creature rather than the Creator, but manfully trampling upon the threat of fire, they rejoiced, singing: Blessed art Thou, O Lord God of our fathers, praised above all![^1671]
 
 *Troparion [P]:*  
@@ -334,7 +334,7 @@ O most glorious wonders! How didst thou contain the uncontainable God, O thou wh
 *Katavasia:*  
 The harmonious organ song resounded to venerate the golden-fashioned soulless idol; but the light-bearing grace of the Comforter honors the crying aloud: O Trinity, One, equal in power, unoriginate, blessed art Thou![^1676]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Unto the Son and God, begotten of the Father before the ages, and incarnate in latter times of the Virgin Mother, ye priests hymn, ye people supremely exalt unto all ages![^1677]
 
 *Troparion:*  
@@ -349,7 +349,7 @@ Unto Him Who by His descent cast down the adversary, and by His ascent lifted up
 *Theotokion:*  
 Thou hast appeared higher than the Cherubim, O pure Theotokos, having carried in thy womb Him Who is borne by them: Whom, with the incorporeal beings, we men glorify unto all ages![^1681]
 
-*Another Heirmos:*  
+*Another Irmos:*  
 The Childbirth of the Theotokos saved the godly youths in the furnace: then prefigured, but now in act, it moves all the world to sing unto Thee: Hymn the Lord, all ye works, and supremely exalt Him unto all ages![^1682]
 
 *Troparion [T]:*  

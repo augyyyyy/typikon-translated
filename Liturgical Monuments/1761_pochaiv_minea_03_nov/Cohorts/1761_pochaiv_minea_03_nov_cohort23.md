@@ -5,7 +5,7 @@
 *Theotokion:*
 Having received the divine Coal within thy womb beyond understanding, O all-immaculate one, truly thou wast not burned; for from afar the bush prefigured thy childbearing in image, unto our salvation and renewal.
 
-*Ode 5, Tone 4. Heirmos:*[^866]
+*Ode 5, Tone 4. Irmos:*[^866]
 *All things were amazed at thy divine glory; for thou, O Virgin who knewest not wedlock, didst hold in thy womb the God Who is over all, and didst give birth to the timeless Son, granting peace unto all who hymn thee.*
 
 *Troparion:*
@@ -21,7 +21,7 @@ The All-Holy Spirit sanctified thee wholly, as thou didst abide within the templ
 Placing all my hope in thee, O Maiden, I flee unto thy compassions; show my fallen soul to be without share in demonic harm, weakened as it is by the deluges of pleasures.
 
 *Canon of the Venerable Gregory.*
-*Ode 5, Tone 8. Heirmos:*[^867]
+*Ode 5, Tone 8. Irmos:*[^867]
 *Why hast Thou cast me away from Thy face, O Never-Setting Light, and a strange darkness hath covered me, the wretched one? But turn me back, and direct my ways unto the light of Thy commandments, I pray Thee!*
 
 *Troparion:*
@@ -41,7 +41,7 @@ O protectress...
 ...of the world, Mother and Ever-Virgin, guide me, and lead me along the right path, and direct my thought unto the paths of righteousness, guiding aright the goings of my soul.
 
 *Canon of Saint Proclus.*
-*Ode 5, Tone 4. Heirmos:*[^870]
+*Ode 5, Tone 4. Irmos:*[^870]
 *O Christ, Who hast enlightened the ends of the world with the brightness of Thy coming, and hast illumined them with Thy Cross: enlighten the hearts of those who orthodoxly hymn Thee with the light of Thy divine knowledge.*
 
 *Troparion:*
@@ -56,7 +56,7 @@ Being filled with Paul's teachings, and having seen his vision, O all-chosen one
 *Theotokion:*
 God, coming forth in flesh from the Virgin's womb, suffered neither alteration nor confusion; but what He was, He remained: God and man, immutably revealed in His operations.
 
-*Ode 6, Tone 4. Heirmos:*[^873]
+*Ode 6, Tone 4. Irmos:*[^873]
 *Celebrating this divine and all-honorable feast of the Mother of God, O ye divinely wise, come, let us clap our hands, and glorify God Who was born of her!*
 
 *Troparion:*
@@ -72,7 +72,7 @@ The palace full of glory, the proclamation of the great prophets, the holy thron
 I hymn thy conception, O Maiden, I hymn also thine ineffable childbearing, I hymn also thy protection, by which we are delivered from every harm, who flee unto thy calm haven.
 
 *Canon of the Venerable Gregory.*
-*Ode 6, Tone 8. Heirmos:*[^874]
+*Ode 6, Tone 8. Irmos:*[^874]
 *Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation!*
 
 *Troparion:*
@@ -92,7 +92,7 @@ Like a pure mirror, thou wast enriched with the divine dawn; as a sacred vessel,
 O Mary, pure palace, through thy prayers cleanse me who was previously an unclean den of thieves, and show me forth as a holy temple unto Him Who was born of thee.
 
 *Canon of Saint Proclus.*
-*Ode 6, Tone 4. Heirmos:*[^875]
+*Ode 6, Tone 4. Irmos:*[^875]
 *The uttermost abyss hath surrounded us, there is none to deliver; we are counted as sheep for the slaughter. Save Thy people, O our God; for Thou art the strength of the weak and their restoration!*
 
 *Troparion:*
@@ -118,7 +118,7 @@ The Maker of all, Creator and Master, having inclined Himself through His ineffa
 
 ...since He is God by nature and merciful; therefore He accepts Mary as Mediatress, and as a Virgin and the pure sanctuary of the mystery, from her He willed to bear our nature: She is the heavenly tabernacle!
 
-*Ode 7, Tone 4. Heirmos:*[^878]
+*Ode 7, Tone 4. Irmos:*[^878]
 *The divinely wise worshipped not the creature rather than the Creator, but valiantly trampling down the threat of fire, they rejoiced, singing: Blessed art Thou, O all-hymned Lord and God of the fathers!*
 
 *Troparion:*
@@ -134,7 +134,7 @@ All the souls of the righteous beneath the earth have proclaimed thee the good t
 Fair as thou art, thou didst bring forth the Comely One Who restores our deformity unto the first image, O all-immaculate Maiden, unto Whom we also sing: Blessed art Thou, O Lord and God of the fathers!
 
 *Canon of the Venerable Gregory.*
-*Ode 7, Tone 8. Heirmos:*[^879]
+*Ode 7, Tone 8. Irmos:*[^879]
 *Before God's condescension the fire was ashamed in Babylon of old; therefore the children in the furnace, dancing with joyful step as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers!*
 
 *Troparion:*
@@ -150,7 +150,7 @@ Thou didst put to sleep the surge of passions by vigilant standpoints; and havin
 Having become dead through sin and perishing, O pure Virgin who didst bear Life, quicken and save me, and snatch me from Gehenna, as I sing: Blessed is the God of our fathers!
 
 *Canon of Saint Proclus.*
-*Ode 7, Tone 4. Heirmos:*[^880]
+*Ode 7, Tone 4. Irmos:*[^880]
 *Thee, the spiritual furnace, O Mother of God, do we the faithful contemplate; for just as the Highly Exalted One saved the three children...*
 
 === LEAF p225 ===
@@ -169,7 +169,7 @@ Having kindled spiritual fire in thy thoughts, thou didst burn up the brushwood-
 *Theotokion:*
 Thou bearest God clothed in flesh upon thine arms, O pure one, as the Cherubic Throne, Him Who upholds all things by the word of His power; unto Whom we sing, rejoicing: O all-hymned and supremely glorified God of the fathers, blessed art Thou!
 
-*Ode 8, Tone 4. Heirmos:*[^881]
+*Ode 8, Tone 4. Irmos:*[^881]
 *Give ear, O Maiden, pure Virgin; let Gabriel speak the ancient, true counsel of the Most High: Be ready for God's reception; for through thee the Incomprehensible hath dwelt with men; therefore rejoicing I cry: Bless the Lord, all ye works of the Lord!*
 
 *Troparion:*
@@ -195,7 +195,7 @@ Thy soul, O pure Maiden, shall manifestly become the teacher of ineffable words,
 We joyfully sing unto thee, O pure Maiden, the greeting of Gabriel: Rejoice, the sole cause of the joy of all! Rejoice, cleansing of souls! For thou didst bear our redemption and the fashioning of those who hymn Him: Bless the Lord, all ye works of the Lord!
 
 *Canon of the Venerable Gregory.*
-*Ode 8, Tone 8. Heirmos:*[^882]
+*Ode 8, Tone 8. Irmos:*[^882]
 *Sevenfold did the Chaldean tyrant frantically kindle the furnace for the godly ones; but seeing them saved by a higher power, he cried unto the Creator and Redeemer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!*
 
 *Troparion:*
@@ -211,7 +211,7 @@ Having heard the angelic hymnody while still walking in thy mortal body, O Grego
 Having brought forth the Judge and Lord beyond word, O all-holy one, entreat Him as thy Son: in the hour of judgment, to deliver from condemnation and fire, from unillumined darkness, and from the gnashing of teeth, those who in faith devoutly sing: Ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
 *Canon of Saint Proclus.*
-*Ode 8, Tone 4. Heirmos:*[^883]
+*Ode 8, Tone 4. Irmos:*[^883]
 *The children having come forth from the furnace...*
 
 === LEAF p227 ===
@@ -230,7 +230,7 @@ Truly thou wast shown to be a divine harp uttering proclamation unto those who r
 *Theotokion:*
 Having preserved the signs of thy virginity unharmed, O Virgin, the Master, God, came forth from thee beyond understanding, in order to save those who cry aloud: Hymn the Lord, and supremely exalt Him unto all ages!
 
-*Ode 9, Tone 4. Heirmos:*[^884]
+*Ode 9, Tone 4. Irmos:*[^884]
 *Let every earthborn mortal leap for joy, enlightened in spirit; and let the nature of immaterial bodiless minds celebrate, honoring the sacred festival of the Mother of God, and let them cry aloud: Rejoice, O all-blessed Mother of God, pure Ever-Virgin!*
 
 *Troparion:*
@@ -251,7 +251,7 @@ Behold, the day of salvation hath dawned for those in the night of fierce evils:
 Enlighten the eyes of my soul, O pure one who didst bear the Light, lest the deepest darkness of sin overtake me, nor the abyss of despair cover me; but do thou thyself save me and guide me unto the haven of divine desire.
 
 *Canon of the Venerable Gregory.*
-*Ode 9, Tone 8. Heirmos:*[^886]
+*Ode 9, Tone 8. Irmos:*[^886]
 *Every ear trembled at the ineffable condescension of God: how the Most High of His own will came down even unto the flesh, becoming man from the virginal womb; therefore, we the faithful magnify the all-pure Mother of God!*
 
 *Troparion:*
@@ -270,7 +270,7 @@ The shrine wherein thy precious and much-suffering body lies pours forth for us 
 We the faithful joyfully offer thee Gabriel's salutation: Rejoice, O paradise, who didst sprout forth the Tree of Life! Rejoice, release from the curse, crowning of the martyrs, praise of the venerable, and steadfast foundation of pious men!
 
 *Canon of Saint Proclus.*
-*Ode 9, Tone 4. Heirmos:*[^888]
+*Ode 9, Tone 4. Irmos:*[^888]
 *The unburnt burning bush showed forth an image of thy pure childbearing. And now we pray thee to quench the furnace of assaults that rages against us, that we may unceasingly magnify thee, O Mother of God!*
 
 *Troparion:*

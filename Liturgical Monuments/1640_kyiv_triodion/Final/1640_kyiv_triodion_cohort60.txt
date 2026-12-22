@@ -9,7 +9,7 @@
 
 *Psalm 50, and the Canon to the Precious Cross, which is appointed to be sung at Compline:*[^1582]
 *Canon, whose Acrostic is: "Let all extol the Tree that is worshipped":*[^1583]
-*Ode 1, Tone 8. Heirmos: "Having armed Pharaoh" (Воѡрꙋже́нна Фараѡ́на):*[^1584]
+*Ode 1, Tone 8. Irmos: "Having armed Pharaoh" (Воѡрꙋже́нна Фараѡ́на):*[^1584]
 *Troparion:* Drawing near today unto the Cross of the Lord with pure mind and pious understanding, come, let us bow down! For it lies before us, bestowing cleansing and salvation, radiance, glory, and mercy upon those who bow down before it.
 
 *Troparion:* The life-bestowing Cross, lying before us and beheld by our eyes, pours forth the luminous radiance of grace. Come, let us draw near and receive...
@@ -24,7 +24,7 @@
 *Theotokion:*
 *Theotokion:* "When I ineffably gave birth to Thee, O Child, I escaped all pangs; yet how have all pangs now been fulfilled!" cried the all-pure Virgin, weeping: "For I behold Thee hanging upon the Tree like an evildoer, Who didst suspend the earth upon nothing!"[^1586]
 
-*Ode 3. Heirmos: "Thou art the confirmation" (Оу҆твержде́нїе):*[^1587]
+*Ode 3. Irmos: "Thou art the confirmation" (Оу҆твержде́нїе):*[^1587]
 *Troparion:* The Cross, the bestower of all good things, is seen and bowed down to, and all creation celebrates with joy, enlightened by the grace of our God, Who of His own will was lifted up upon it.
 
 *Troparion:* Illumined by the light of the rays of the Cross at the mid-point of sacred abstinence, let us flee the darkness of sin, and let us cry aloud: O compassionate Lord, the Enlightenment of all, glory to Thee!
@@ -40,7 +40,7 @@
 
 *Glory, both now: in the same Tone:* Today the prophetic word is fulfilled;[^1588] for behold, we bow down in the place where Thy feet stood, O Lord; and having tasted of the Tree of salvation, we have obtained deliverance from the passions that spring from sins, through the prayers of the Theotokos, O only Lover of mankind!
 
-*Ode 4. Heirmos: "Thou art my strength, O Christ" (Ты́ ми Хрїсте́ Гдⷭ҇ь):*[^1589]
+*Ode 4. Irmos: "Thou art my strength, O Christ" (Ты́ ми Хрїсте́ Гдⷭ҇ь):*[^1589]
 *Troparion:* A mighty protection and setting-aright for men, an unconquerable weapon of faith, the saving Cross is beheld lying before us, and it sanctifies and enlightens in grace the hearts of all who approach with faith.
 
 *Troparion:* Lying before us at the mid-point of abstinence, in the midst of all, the all-good, precious Cross—at the center of the earth,[^1590] upon which Thou wast lifted up of Thine own will, O Lover of mankind—enlightens the world by its veneration and drives away the demonic hosts.
@@ -52,7 +52,7 @@
 === LEAF p594 ===
 *Theotokion:* "From a virginal womb I gave birth to Thee, O Child; and beholding Thee hanging upon the Tree, I am at a loss, and I comprehend not the height of the mystery and the depth of Thy great judgments!" cried the all-pure one, whom with unceasing voices as the Mother of God we magnify.
 
-*Ode 5. Heirmos: "Why hast Thou cast me off" (Въскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ):*[^1591]
+*Ode 5. Irmos: "Why hast Thou cast me off" (Въскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ):*[^1591]
 *Troparion:* Shout aloud, ye nations! Sing and chant, ye peoples, leap for joy unto God Who has given the Cross as an unshakable confirmation, enjoying which now in the season of abstinence, we nourish both soul and mind!
 
 *Troparion:* All the noetic hosts honor thee, O all-precious Cross, and we mortals, bowing down before thee today with clay lips, draw forth sanctification and salvation in love, glorifying Him Who was nailed upon thee!
@@ -62,7 +62,7 @@
 *Theotokion:*
 *Theotokion:* Beholding Him Who for goodness' sake was born of thee beyond understanding, O all-immaculate one, hanging upon the Cross, thou wast consumed in thy womb and didst say: "Woe is me, O Divine Child, how dost Thou suffer beyond all! I bow down before Thy compassion, O Lord!"
 
-*Triodion. Tone 4, Ode 5. Heirmos: "All things were amazed" (Оу҆диви́шася вся́ческая):*[^1592]
+*Triodion. Tone 4, Ode 5. Irmos: "All things were amazed" (Оу҆диви́шася вся́ческая):*[^1592]
 *Troparion:* The luminaries hid their light, beholding Thee, the only Righteous One, nailed unjustly to the Tree, O Long-suffering One, and by Thy might putting to shame the dark powers of the crafty one, O Savior!
 
 === LEAF p595 ===
@@ -73,7 +73,7 @@
 *Theotokion:*
 *Theotokion:* When the Virgin Vine beheld the Cluster of Grapes[^1594] Whom she had brought forth hanging upon the Tree, she cried: "O Child, drop down sweetness, destroying the drunkenness of the enemies who crucified Thee, Who art long-suffering throughout the ages!"
 
-*Another Heirmos, in the same Tone: "Rising early from the night" (И҆з но́щи ᲂу҆́треннююще):*[^1595]
+*Another Irmos, in the same Tone: "Rising early from the night" (И҆з но́щи ᲂу҆́треннююще):*[^1595]
 *Troparion:* Today Thy Cross lies before us, the Tree of life that is worshipped, and the world rejoices at the visitation of the Spirit, kissing it.
 
 *Troparion:* Beholding Thy Cross lying before us, the heavenly ministers hymn Thee, O Lord, and demons tremble, unable to endure Thy dominion.
@@ -88,9 +88,9 @@
 O Son of God, Who wast crucified upon the cypress, the pine, and the cedar,[^1596] sanctify us all, and vouchsafe us to behold Thy life-bearing Passion!
 
 === LEAF p596 ===
-*Heirmos:* Enlighten me as I rise early from the night, O life-creating Cross of Christ, as with fear I bow down before thee, ever thirsting for the saving day!
+*Irmos:* Enlighten me as I rise early from the night, O life-creating Cross of Christ, as with fear I bow down before thee, ever thirsting for the saving day!
 
-*Ode 6. Heirmos: "Cleanse me, O Savior" (Ѡ҆чи́сти мѧ Сп҃се):*[^1597]
+*Ode 6. Irmos: "Cleanse me, O Savior" (Ѡ҆чи́сти мѧ Сп҃се):*[^1597]
 *Troparion:* When the Cross was planted upon the earth, the downfall of the demons came to pass; and beholding it now gloriously lying before us and kissing it, we arise from our sinful falls.
 
 *Troparion:* Exalting Thee, O Christ, as King and Lord, we kiss Thy Cross which Thou hast granted us as an unbreakable rampart, rejoicing at the mid-point of divine abstinence.
@@ -105,7 +105,7 @@ O Son of God, Who wast crucified upon the cypress, the pine, and the cedar,[^159
 
 *Ikos:* Three crosses did Pilate plant on Golgotha: two for the thieves, and one for the Giver of life, Whom Hades beheld and said to those below: "O my servants and my power! Who has driven nails into my heart? A wooden spear has suddenly pierced me, and I am torn asunder; I am in pain in my inward parts, and my belly is wounded; my senses consume my spirit, and I am constrained to vomit forth Adam and those with Adam, who were given to me by a tree; for a Tree leads them again into Paradise!"[^1599]
 
-*Ode 7. Heirmos: "The coming down of God" (Бж҃їя сохожде́нїя):*[^1600]
+*Ode 7. Irmos: "The coming down of God" (Бж҃їя сохожде́нїя):*[^1600]
 *Troparion:* He Who is before time, bearing flesh in time appears, and heals our temporal passions...
 
 === LEAF p597 ===
@@ -120,7 +120,7 @@ O Son of God, Who wast crucified upon the cypress, the pine, and the cedar,[^159
 *Theotokion:*
 *Theotokion:* By thy prayer, O Lady, who didst crush all the wiles of the adversary, enlarge the narrowness of my mind, and guide me upon the narrow path to walk unto the spaciousness of life, O Mother of God![^1602]
 
-*Ode 8. Heirmos: "Sevenfold" (Се́дмъ седми́цею):*[^1603]
+*Ode 8. Irmos: "Sevenfold" (Се́дмъ седми́цею):*[^1603]
 *Troparion:* With a piece of wood of old the divine Elisha drew forth the axe-head from the river,[^1604] prefiguring thee from afar, O all-precious Cross; for from the depth of deception we have been brought up by thee unto sure faith, and we have been vouchsafed to see this present day, and to bow down before thee in faith, embracing salvation!
 
 *Troparion:* Jacob prefigured thee from afar most clearly in his blessings, O all-precious Cross;...
@@ -135,7 +135,7 @@ O Son of God, Who wast crucified upon the cypress, the pine, and the cedar,[^159
 *Theotokion:*
 *Theotokion:* "Beholding Thee now hanging like a gentle Lamb, nailed to the Cross by the lawless, O My Son Who art before all eternity, I am consumed with weeping and seized by maternal pangs!" cried the all-pure one, whom with unceasing voices we dutifully hymn unto all ages!
 
-*Another Heirmos: "The pious youths" (Ѻ҆́троки бл҃гочти́выя):*[^1606]
+*Another Irmos: "The pious youths" (Ѻ҆́троки бл҃гочти́выя):*[^1606]
 *Troparion:* Beholding the Passion of Thee, the Passionless One, creation suffered with Thee, O Long-suffering One: the sun was darkened, the rocks were rent, and all the earth quaked, calling out in fear: "Praise the Lord, ye works, and highly exalt Him unto all ages!"[^1607]
 
 *Troparion:* Rebuke the fierce beasts of passion that afflict me inwardly, O my compassionate God, O Savior Who didst endure dishonorable mockery, struck with a reed, O Christ, desiring to honor all those who had been dishonored by the ancient transgression!
@@ -148,7 +148,7 @@ O Son of God, Who wast crucified upon the cypress, the pine, and the cedar,[^159
 *Theotokion:*
 *Theotokion:* "Having given birth to Thee without travail, I am subjected to pangs at Thy crucifixion; my womb is burned within me, for Thou hast been nailed with nails and pierced in the side with a spear, O Long-suffering One!" cried the All-pure Virgin, whom with one accord we hymn as the Theotokos.
 
-*Another Heirmos: "All the works of God" (Вся̑ дѣла̀ Бж҃їя):*[^1608]
+*Another Irmos: "All the works of God" (Вся̑ дѣла̀ Бж҃їя):*[^1608]
 *Troparion:* Let the mountains spiritually drop down righteousness, and let the hills rejoice,[^1609] beholding the Wood of the Cross bowed down to, which we highly exalt, O Christ, unto the ages!
 
 *Troparion:* The ends of the earth rejoice at the veneration of Thy Cross, O Lover of mankind; the Angels in the heavens keep festival today, highly exalting Thee, O Christ, unto the ages!
@@ -162,10 +162,10 @@ O Son of God, Who wast crucified upon the cypress, the pine, and the cedar,[^159
 *Troparion:* Glory to Thee, our God, glory to Thee!
 Fearful is the grace of Thy Cross, for it casts down the demonic ranks and bestows streams of healings upon men; therefore we hymn Thee, O Christ, unto the ages!
 
-*Heirmos:* Bless the Lord, all ye works of God and all creation; ye venerable and humble in heart, sing, ye peoples, and highly exalt Him unto the ages!
+*Irmos:* Bless the Lord, all ye works of God and all creation; ye venerable and humble in heart, sing, ye peoples, and highly exalt Him unto the ages!
 
 === LEAF p600 ===
-*Ode 9. Heirmos: "Be astonished, therefore" (Оу҆диви́ся ᲂу҆́бѡ):*[^1610]
+*Ode 9. Irmos: "Be astonished, therefore" (Оу҆диви́ся ᲂу҆́бѡ):*[^1610]
 *Troparion:* Thou hast healed my crushing, O All-good One, being nailed of old upon the Cross with nails in both Thy hands and feet, pierced in the ribs, given vinegar and gall to drink, Thou the gladness of all, sweetness, glory, and eternal redemption!
 
 *Troparion:* Fairer than sapphire and gold, shining like the sun hast thou proved, O divine Cross: while lying circumscribed by place and surrounded with awe on every side by the noetic Powers, yet by the divine rays of thy power thou dost enlighten the fullness of the universe!
@@ -177,5 +177,5 @@ Fearful is the grace of Thy Cross, for it casts down the demonic ranks and besto
 *Theotokion:*
 *Theotokion:* "Without corruption I gave birth from my womb unto Thee, Whom the Father begat before the ages, and how art Thou subject unto corruption? Men tear Thee asunder, O Son, dig into Thy ribs with a spear, and nail Thy hands and feet inhumanly!" cried the all-pure one, whom worthily we magnify.
 
-*Another Heirmos: "Let every earthborn mortal" (Вся́къ земноро́дный):*[^1612]
+*Another Irmos: "Let every earthborn mortal" (Вся́къ земноро́дный):*[^1612]
 *Troparion:* By the Wood of the Cross Thou hast withered the flame of sin, O Christ...

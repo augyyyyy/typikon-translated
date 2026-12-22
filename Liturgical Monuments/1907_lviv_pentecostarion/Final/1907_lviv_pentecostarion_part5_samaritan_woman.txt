@@ -199,12 +199,12 @@ Arise, O Lord, help us, and redeem us for Thy name's sake.[^771]
 *The Gospel according to John, 7th Matins Resurrection Gospel: "On the first day of the week..."*[^773]  
 *Having beheld the Resurrection of Christ: Thrice. Psalm 50. And the rest.*
 
-*Then the CANONS: Of Pascha, with the heirmoi and Theotokia, to 6; of Mid-Pentecost, to 4; and of the Samaritan Woman, to 4.*  
+*Then the CANONS: Of Pascha, with the irmoi and Theotokia, to 6; of Mid-Pentecost, to 4; and of the Samaritan Woman, to 4.*  
 *Katavasia: The day of Resurrection:*  
-*Canon of Pascha, Tone 1. Ode 1. Heirmos: The day of Resurrection:*  
+*Canon of Pascha, Tone 1. Ode 1. Irmos: The day of Resurrection:*  
 *Second Canon of Mid-Pentecost.*  
 *The work of Andrew of Crete.*[^774]  
-*Tone 8. Ode 1. Heirmos:*  
+*Tone 8. Ode 1. Irmos:*  
 Thou hast congealed the sea:
 
 *Troparion:*
@@ -220,7 +220,7 @@ Being the ever-flowing stream of true life, O Lord, Thou art our Resurrection; w
 Thou alone didst contain thy Creator in thy womb, O Mother of God, and didst ineffably bear Him in the flesh, and didst remain a Virgin, thy virginity being in no wise defiled; therefore, O Pure One, as thy Son and God, unceasingly pray unto Him ever for thy flock!
 
 *Another Canon, of the Samaritan Woman. The work of Joseph.*[^778]  
-*Tone 4. Ode 1. Heirmos:*  
+*Tone 4. Ode 1. Irmos:*  
 Thou Who didst smite Egypt, and didst drown Pharaoh the tormentor in the sea, didst save the people from servitude, who sang a song of victory after the manner of Moses: For He is glorified![^779]
 
 *Troparion:*
@@ -241,7 +241,7 @@ O Trinity, O Father, Son, and Spirit, save those who honor and glorify Thee with
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 Rejoice, O Fiery Throne; rejoice, O all-golden Lampstand; rejoice, O Cloud of light; rejoice, O Palace of the Word, and living Table, who didst worthily bear Christ, the Bread of life![^783]
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 My heart was established:[^784]
 
 *Troparion:*
@@ -256,7 +256,7 @@ Even if ye believe not His words, ye Jews, believe the works of the Master; why 
 *Theotokion:*
 Being One of the Trinity, Thou wast seen as flesh, without changing Thy essence, O Lord, nor burning the incorrupt womb of her that bore Thee, being wholly God and fire!
 
-*Another, Heirmos:*  
+*Another, Irmos:*  
 My heart was established in the Lord, Who gives prayer unto him that prays; for the bow of the mighty hath grown weak, and the feeble have girded themselves with strength.[^788]
 
 *Troparion:*
@@ -284,7 +284,7 @@ Let heaven rejoice, let earthly things be glad, for Christ hath appeared from th
 *Glory, both now and for ever and unto ages of ages. Amen. Tone 4, the same Podoben (Подо́бенъ то́йже):*  
 O Bestower of wisdom and Master, Thou didst present Thyself at the lawful feast, and sitting in the temple, Thou didst teach, saying thus unto all: Come, ye that thirst, drink the water which I now give, whereby all men shall enjoy life from God and delight![^796]
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 The Prophet Habakkuk:[^797]
 
 *Troparion:*
@@ -299,7 +299,7 @@ One work have I shown you, and ye all already marvel, cried Christ unto the Jews
 *Troparion:*
 Many works have I done, and for which work do ye stone Me with stones? cried Christ rebuking the Jews: Is it because I made an entire man whole by a word? Judge not according to appearance, O men![^801]
 
-*Another Heirmos:*  
+*Another Irmos:*  
 I heard Thy report, O God, and was afraid; I considered Thy works and was terrified, O Lord; for the earth is full of Thy praise.[^802]
 
 *Troparion:*
@@ -320,7 +320,7 @@ O transcendent Trinity, Father, Word, and Divine Spirit, of one power, co-unorig
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 The lawgiver of old beheld thee as the unburned bush, and Daniel contemplated the holy mountain, O only Virgin Mother, Sovereign Lady![^806]
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 O Lord our God, peace:[^807]
 
 *Troparion:*
@@ -335,7 +335,7 @@ Praise we send up unto Thy Kingdom, and hymnody we offer unto Thee, Who didst ap
 *Theotokion:*
 Thy womb became a Holy Table, having the Heavenly Bread; of which whosoever eats dies not, even as the Nourisher of all hath said, O Mother of God![^809]
 
-*Another, Heirmos:*  
+*Another, Irmos:*  
 Make the light of Thy commandments shine upon me, O Lord, for unto Thee my spirit rises early and sings unto Thee; for Thou art our God, and unto Thee do I flee, O King of peace![^810]
 
 *Troparion:*
@@ -356,7 +356,7 @@ The three-hypostatic Monad, the consubstantial Trinity, the Father, the Word, an
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 Thee do we name the Gate impassable, and the Field untilled, and the Ark bearing the Manna and the Jar, and the Lampstand, and the Censer of immaterial coal, O Pure One![^814]
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 As the waters of the sea:[^815]
 
 *Troparion:*
@@ -371,7 +371,7 @@ The unoriginate Son became originate, having assumed our nature, He became man, 
 *Theotokion:*
 A Virgin after childbirth we hymn thee, a Virgin and Mother we glorify thee, thee alone, O Pure Maiden, Bride of God; for from thee truly God was incarnate, having renewed us!
 
-*Another. Heirmos:*  
+*Another. Irmos:*  
 Let not the waterflood drown me, neither let the deep swallow me up; for I am cast into the depths of the heart of the sea of my evils; therefore I cry as Jonah: Let my life arise from corruption unto Thee, O God![^819]
 
 *Troparion:*
@@ -430,7 +430,7 @@ Be it known also that the well-curb of that well, that is, its mouth, Emperor Ju
 
 By the intercessions of Thy martyr Photina, O Christ God, have mercy on us. Amen.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The Chaldean furnace...[^847]
 
 *Troparion:*  
@@ -445,9 +445,9 @@ Eating the Bread of the Lord's Flesh, and receiving the Blood from His pierced S
 *Theotokion:*  
 In thy womb thou didst contain the uncontainable Word, from thy breasts thou didst suckle the Nourisher of the world, in thine embrace thou didst bear our Creator, O pure Mother of God!
 
-*Another. Heirmos:*
+*Another. Irmos:*
 
-*Another. Heirmos:*  
+*Another. Irmos:*  
 Forsake us not utterly for Thy name's sake, neither disannul Thou Thy covenant, and cause not Thy mercy to depart from us, O Lord, the God of our fathers, praised and exalted above all unto the ages![^850]
 
 *Troparion:*  
@@ -468,7 +468,7 @@ We hymn the Father, and the Son, and the divine Spirit: the Trinity indivisible 
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 After thy dread childbirth, O pure Virgin, thou hast remained preserved, O holy Mother of God; therefore all the angelic choirs and all the generations of mankind hymn thee with unceasing voices, O pure dwelling-place of the Incomprehensible One!
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Angels and the heavens upon the Throne...[^855]
 
 *Troparion:*  
@@ -483,7 +483,7 @@ When the feast was at Mid-point, as it is written, the Wisdom of God stood in th
 *Theotokion:*  
 How gavest thou birth, speak, unto Him Who shone forth timelessly from the Father, and is hymned with the Holy Spirit? Even as He Who is One of all, Who was well-pleased to be born of thee, O Mother of God!
 
-*Another. Heirmos:*  
+*Another. Irmos:*  
 With Thy majestic hand hast Thou framed all things in wisdom, and again hast Thou established the base of the earth as Thou knowest, setting the foundation upon the boundless waters; therefore we all cry aloud, chanting: Bless the Lord, all ye works of the Lord, unceasingly![^858]
 
 *Troparion:*  
@@ -510,7 +510,7 @@ With a live coal was Isaiah cleansed, prefiguring the spiritual Coal Who is inca
 *and the Katavasia.*  
 *More honorable than the Cherubim is not sung.*
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Alien to mothers is virginity...[^864]
 
 *Troparion:*  
@@ -525,7 +525,7 @@ The carnal Jew, understanding the Scriptures according to the flesh, is stumbled
 *Theotokion:*  
 Thou didst contain in thy womb, O Virgin Mother, One of the Trinity, Christ the Giver of life, Whom all creation hymns, and before Whom the heavenly thrones do tremble: entreat Him, O all-blessed Lady, to save our souls!
 
-*Another. Heirmos:*  
+*Another. Irmos:*  
 He hath showed strength with His arm, for He hath put down the mighty from their thrones and exalted the humble, the God of Israel, wherein the Dayspring from on high hath visited us, and hath guided us into the way of peace![^868]
 
 *Troparion:*  
@@ -615,7 +615,7 @@ Bend Thy bow, and proceed prosperously, and reign: for the sake of truth and mee
 
 *Gospel from John, Pericope 12 [John 4:5–42]: Jesus comes to a city of Samaria...*
 
-*Instead of "It is truly meet," we chant the Heirmos: Shine, shine, O new Jerusalem...*[^887]  
+*Instead of "It is truly meet," we chant the Irmos: Shine, shine, O new Jerusalem...*[^887]  
 *Kinonikon [Communion Hymn]: Receive the Body of Christ... Another: Praise the Lord from the heavens...*
 
 *The service of the saint of the Menaion is chanted at Compline.*  
@@ -676,7 +676,7 @@ The Wisdom and Word of the Father, Who also gave to the Apostles the divine word
 *Twice.*
 
 *Then: Having beheld the Resurrection of Christ... Psalm 50. Then,*  
-*The Canon of the Feast of Mid-Pentecost with the Heirmos to 8, and of the Menaion to 4.*  
+*The Canon of the Feast of Mid-Pentecost with the Irmos to 8, and of the Menaion to 4.*  
 *Kontakion and Exapostilarion of the Feast of Mid-Pentecost.*
 
 *At the Praises, we set 4 verses, and chant the Resurrection sticheron.*  
@@ -707,7 +707,7 @@ Having cleansed the treasuries of our thoughts, and having brightened the spirit
 *On Monday of the Samaritan Woman, the Three-Ode Canon,*  
 *whose acrostic is: Doxa to Theo hemon [Δόξα τῷ Θεῷ ἡμῶν], that is: Glory to our God.*[^908]
 
-*Tone 4. Ode 1. Heirmos:*  
+*Tone 4. Ode 1. Irmos:*  
 O Thou Who wast born of the Virgin, drown, I pray Thee, the three parts of my soul in the depth of dispassion, even as the mighty captains; that unto Thee, as upon a timbrel, in the mortification of the body, I may chant a song of victory![^909]
 
 *Troparion [Acrostic letter D]:*  
@@ -723,7 +723,7 @@ Marveling at the vision and the appearance, the choir of the Myrrh-bearing women
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter A]:*  
 Thou didst shine forth, O Pure One, as a bridegroom marvelously fair from the dead, He Who was incarnate from thy womb through goodness beyond understanding; therefore, having beheld Him with the Apostles, thou didst glorify His third-day Resurrection![^913]
 
-*Tone 4. Ode 8. Heirmos:*  
+*Tone 4. Ode 8. Irmos:*  
 O All-powerful Redeemer of all, having descended into the midst of the flame, Thou didst dew the pious youths, and didst teach them to sing: All ye works, bless and praise the Lord![^914]
 
 *Troparion [Acrostic letter T]:*  
@@ -742,7 +742,7 @@ After forty days, O Christ, taking up Thine abode as it were with the wise and h
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter O]:*  
 How marvelous is Thy childbearing, O Undefiled One, whereby we all have been delivered from the fearful fall, crying aloud: Rejoice, the restoration of the fallen world![^919]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Eve indeed, through the disease of disobedience, brought in the curse; but thou, O Virgin Theotokos, through the shoot of thy childbearing, didst make blessing to blossom forth unto the world; therefore do we all magnify thee![^920]
 
 *Troparion [Acrostic letter I]:*  
@@ -811,7 +811,7 @@ Pouring forth the water of wisdom and life unto the world, Thou callest all men,
 
 *Having beheld the Resurrection of Christ... Psalm 50.*[^943]
 
-*Canon of the Feast of Mid-Pentecost with the Heirmos to 8; and of the Menaion to 4.*[^944]
+*Canon of the Feast of Mid-Pentecost with the Irmos to 8; and of the Menaion to 4.*[^944]
 
 *Kontakion, and Ikos, and Exapostilarion of the Feast of Mid-Pentecost.*[^945]
 
@@ -844,7 +844,7 @@ When the feast of Pascha was half over, Thou didst enter into the sanctuary of t
 *On Tuesday of the Samaritan Woman, the Three-Ode Canon,*  
 *whose acrostic is: Hymnodia Joseph [ΥΜΝΩΔΙΑ ΙΩΣΗΦ], that is: The Hymnody of Joseph.*[^956]
 
-*Tone 4. Ode 2. Heirmos:*  
+*Tone 4. Ode 2. Irmos:*  
 See, see, that I am God, Who put to death and make alive, Who gave water from the uncut rock, and rained down manna for food unto the people of Israel, for I am mighty![^957]
 
 *Troparion [Acrostic letter Y]:*  
@@ -860,7 +860,7 @@ Them that were diseased Thou didst heal by Thy word, the paralytics didst Thou s
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter O]:*  
 He Who is transcendent God appeared, being incarnate ineffably from thy blood, O All-honorable One; and being reckoned among the dead, He Who is the Life of all arose with sovereign might: beholding Whom, thou wast filled with joy, magnifying Him.[^961]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 In fiery flame the Cherubim and Seraphim stand before Thee, O Lord, and all creation chants a beauteous hymn unto Thee: Sing, bless, and highly exalt Christ, the only Creator, unto all ages, ye people![^962]
 
 *Troparion [Acrostic letter D]:*  
@@ -876,7 +876,7 @@ We hymn Thy precious Crucifixion, O compassionate Jesus, we glorify Thy Burial, 
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter I]:*  
 Beholding Jesus, Whom thou didst bear incarnate beyond utterance, O Pure Lady, arisen from the dead, thou didst cry aloud: How fair is Thy beauty, O My Son, for the sake of which Adam hath now ascended unto his ancient beauty![^966]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 For He that is mighty hath magnified me, and holy is His name, and His mercy is on them that fear Him from generation to generation.[^967]
 
 *Troparion [Acrostic letter O]:*  
@@ -928,7 +928,7 @@ When the feast was half over, as Thou wast teaching, O Savior, the Jews said: Ho
 
 *Having beheld the Resurrection of Christ... Psalm 50.*[^986]
 
-*And the Canons: of Tone 4, with the Heirmos to 8; and of Tone 8, to 6.*[^987]
+*And the Canons: of Tone 4, with the Irmos to 8; and of Tone 8, to 6.*[^987]
 
 *Kontakion, and Ikos, and Exapostilarion of the Feast.*[^988]
 
@@ -1004,7 +1004,7 @@ As unto the faithful Samaritan woman, O Lord, Thou didst open the fountain of Th
 
 *Having beheld the Resurrection of Christ... Psalm 50.*[^1016]
 
-*Canon of the Samaritan Woman with the Heirmoi to 8; and of the Menaion to 4.*[^1017]
+*Canon of the Samaritan Woman with the Irmoi to 8; and of the Menaion to 4.*[^1017]
 
 *Kontakion and Ikos of the Samaritan Woman, and Exapostilarion of the Samaritan Woman.*[^1018]
 
@@ -1037,7 +1037,7 @@ Let heaven and earth rejoice brightly today, for Christ hath appeared, being inc
 *On Thursday of the Samaritan Woman, the Three-Ode Canon,*  
 *whose acrostic is: Ode Theo prepei [ᾨΔΗ ΘΕΩ ΠΡΕΠΕΙ], that is: A song befits God.*[^1029]
 
-*Tone 4. Ode 4. Heirmos:*  
+*Tone 4. Ode 4. Irmos:*  
 For the sake of the love of Thine image, O Compassionate One, Thou didst stand upon Thy Cross, and the nations melted away: for Thou, O Lover of mankind, art my strength and my praise.[^1030]
 
 *Troparion [Acrostic letter O]:*  
@@ -1053,7 +1053,7 @@ The senseless Jewish assembly, beholding Thee, O Compassionate One, giving eyes 
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter Th]:*  
 Beholding Thy Son arisen from the tomb, O Virgin, with the Apostles thou didst rejoice in Him, O Pure One: with them do we glorify thee.[^1034]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 All ye works of God, and all creation, bless the Lord: for unto men from the earth hath light shone forth, and hath enlightened the whole universe, and granted eternal life unto the world; hymn, ye people, and exalt Him above all for ever![^1035]
 
 *Troparion [Acrostic letter E]:*  
@@ -1069,7 +1069,7 @@ Even as of old Thou didst grant light unto the man blind from birth, O Giver of 
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter R]:*  
 Deliver me from the fire of Gehenna and eternal condemnation, O Pure One; calm the fierce storm of my thoughts, and direct me unto the quiet harbor of life.[^1039]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 A cornerstone cut without hand from an unhewn mountain, even from thee, O Virgin, was cut: Christ, Who joined together the sundered natures; therefore rejoicing, we magnify thee, O Theotokos![^1040]
 
 *Troparion [Acrostic letter E]:*  
@@ -1137,7 +1137,7 @@ Having come to draw water customarily from the earthly and corruptible well, the
 
 *Then, Having beheld the Resurrection of Christ... and Psalm 50.*[^1063]
 
-*Canon of the Samaritan Woman with the Heirmos to 8; and of the Menaion to 4.*[^1064]
+*Canon of the Samaritan Woman with the Irmos to 8; and of the Menaion to 4.*[^1064]
 
 *At the Praises, stichera of the Octoechos.*  
 *Tone 4:*  
@@ -1168,7 +1168,7 @@ When Thou didst appear in the flesh, O Christ God, for Thine ineffable dispensat
 *On Friday of the Samaritan Woman, the Three-Ode Canon,*  
 *whose acrostic is: Doxa to Theo, amin [ΔΟΞΑ ΤΩ ΘΕΩ ΑΜΗΝ], that is: Glory to God, Amen.*[^1075]
 
-*Tone 4. Ode 5. Heirmos:*  
+*Tone 4. Ode 5. Irmos:*  
 All things were amazed at thy Divine glory: for thou, O Virgin who hast not known wedlock, didst hold in thy womb the God over all, and didst bear the timeless Son, granting peace unto all who hymn thee.[^1076]
 
 *Troparion [Acrostic letter D]:*  
@@ -1184,7 +1184,7 @@ Marvelously an Angel appears unto the women, sitting within the tomb, and cried 
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter A]:*  
 O holy All-immaculate One, who didst bear the Holy One Who rests among the saints: when thou didst behold Him shining forth from the tomb as a bridegroom from a chamber, with hymns didst thou magnify His condescension.[^1080]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The Offspring of the Theotokos saved the pious youths in the furnace: then indeed being prefigured, but now being realized, He stirs up the whole universe to sing unto Thee: Hymn the Lord, all ye works, and exalt Him above all for ever![^1081]
 
 *Troparion [Acrostic letter T]:*  
@@ -1203,7 +1203,7 @@ Thee do I glorify as One in Essence, and I proclaim Thee a Trinity in Persons, o
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter O]:*  
 Even as God appeared from thee, O Virgin, without violating in any way the tokens of virginity, so did He arise, leaving the seals of the stone undisturbed: Whom beholding, thou wast filled with joy, blessing His Divine power for ever![^1086]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Let every earth-born mortal leap for joy, enlightened by the Spirit; and let the nature of the bodiless minds keep festival, honoring the sacred festival of the Mother of God, and let it cry aloud: Rejoice, O most blessed Theotokos, Pure Ever-Virgin![^1087]
 
 *Troparion [Acrostic letter A]:*  
@@ -1304,7 +1304,7 @@ Thus says the Lord unto the Samaritan woman: If thou hadst known the gift of God
 
 *On Saturday of the Samaritan Woman, the Four-Ode Canon, whose acrostic is: ᾌδω μέλος τέταρτον, that is: I sing the fourth song.*[^1125]
 
-*Tone 4, Ode 6. Heirmos:*  
+*Tone 4, Ode 6. Irmos:*  
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed through mercy from Thy side.[^1126]
 
 *Troparion [Acrostic letter A]:*  
@@ -1320,7 +1320,7 @@ When the women came unto the tomb to anoint Thee, the priceless Myrrh, an Angel 
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter M]:*  
 No longer weep, O Virgin Mother of God, for thy Son is risen as God from the tomb on the third day: but rejoice, and entreat Him that our souls may be saved.[^1130]
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 Thou Who didst save Thy children of Abraham in the fire and didst slay the Chaldeans whom justice righteously snared, O all-hymned Lord, the God of our fathers, blessed art Thou![^1131]
 
 *Troparion [Acrostic letter E]:*  
@@ -1336,7 +1336,7 @@ The Angel, radiant in apparel, cried unto the mourning women: Why do ye seek wit
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter S]:*  
 He Who upholds all creation and the ends of the earth took flesh from thee, O Pure One, and was pleased to die for our sake: Whom beholding risen in glory from the tomb, rejoice thou![^1135]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Daniel, stretching forth his hands, shut the open mouths of the lions in the pit; and the young men, lovers of piety, girt with virtue, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord![^1136]
 
 *Troparion [Acrostic letter T]:*  
@@ -1352,7 +1352,7 @@ Having bound the tormentor by Thy descent, O Christ, being laid in the tomb Thou
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter A]:*  
 Desiring to loose the misfortune of Adam fallen in Eden, O Almighty Lord, Thou didst become incarnate of thee, O All-immaculate One, and wast crucified and buried, and didst rise, saving us who hymn thee with love, O Mary Bride of God.[^1140]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Eve indeed, through the disease of disobedience, brought in the curse: but thou, O Virgin Theotokos, through the blossoming of thy pregnancy, didst blossom forth blessing unto the world: therefore do we all magnify thee.[^1141]
 
 *Troparion [Acrostic letter R]:*  
@@ -1487,7 +1487,7 @@ Beholding Thy Son dead and naked hanging upon the Tree, thou didst cry aloud: bu
 [^844]: John 4:39–43; John 21:25.
 [^845]: Traditional hagiography of the Great-martyr Photina (Svetlana) the Samaritan Woman, commemorated on February 26 and the Fourth Sunday of Pascha; according to Nikephoros Kallistos Xanthopoulos, she and her sons suffered martyrdom under Nero. The Slavonic text "въ дво́ю фа́нꙋ привѧза́нїи и҆ расторгнꙋ́ти" translates the Greek "εἰς δύο πίτυας προσδεθεῖσα, καὶ διασπασθεῖσα, τελειοῦται" (tied to two bent pine trees and torn asunder).
 [^846]: Nikephoros Kallistos Xanthopoulos, Historia Ecclesiastica and Synaxarion; the translation of the well-curb and stone of Jacob's well from Samaria to Hagia Sophia in Constantinople under Justinian I is also attested in the 12th-century Russian pilgrimage account of Antony of Novgorod.
-[^847]: Daniel 3:19–50; internal cross-reference to the heirmos of Ode 7 of the First Canon of Mid-Pentecost (see fol. 367 / Physical Leaf p373).
+[^847]: Daniel 3:19–50; internal cross-reference to the irmos of Ode 7 of the First Canon of Mid-Pentecost (see fol. 367 / Physical Leaf p373).
 [^848]: John 4:7–26.
 [^849]: John 6:53–56; John 19:34.
 [^850]: Daniel 3:34–35 (LXX) / Song of the Three Holy Children 11–12.
@@ -1495,7 +1495,7 @@ Beholding Thy Son dead and naked hanging upon the Tree, thou didst cry aloud: bu
 [^852]: 1 Peter 3:19; Ephesians 4:9–10.
 [^853]: Luke 24:5; Mark 16:5–7; Matthew 28:5–7.
 [^854]: John 4:10–14.
-[^855]: Daniel 3:57–88; internal cross-reference to the heirmos of Ode 8 of the First Canon of Mid-Pentecost (see fol. 368 / Physical Leaf p374).
+[^855]: Daniel 3:57–88; internal cross-reference to the irmos of Ode 8 of the First Canon of Mid-Pentecost (see fol. 368 / Physical Leaf p374).
 [^856]: Isaiah 6:1–3; Matthew 27:39–44.
 [^857]: John 7:14.
 [^858]: Job 38:4–6; Psalm 103:2–5 (LXX) / Psalm 104:2–5 (MT); Daniel 3:57.
@@ -1504,7 +1504,7 @@ Beholding Thy Son dead and naked hanging upon the Tree, thou didst cry aloud: bu
 [^861]: Isaiah 9:2; Matthew 4:16; Luke 1:79.
 [^862]: John 4:6–14.
 [^863]: Isaiah 6:6–7.
-[^864]: Internal cross-reference to the heirmos of Ode 9 of the First Canon of Mid-Pentecost (see fol. 369 / Physical Leaf p375).
+[^864]: Internal cross-reference to the irmos of Ode 9 of the First Canon of Mid-Pentecost (see fol. 369 / Physical Leaf p375).
 [^865]: John 7:14–15.
 [^866]: John 7:21–24; John 10:31–39.
 [^867]: 1 Corinthians 2:14; 2 Corinthians 3:6.
@@ -1527,7 +1527,7 @@ Beholding Thy Son dead and naked hanging upon the Tree, thou didst cry aloud: bu
 [^884]: Genesis 3:23–24; Luke 23:42–43; Tone 8 Beatitudes troparia.
 [^885]: Matthew 27:62–66; Matthew 28:11–15.
 [^886]: Acts 11:19–26, 29–30 (Pericope 28) and John 4:5–42 (Pericope 12).
-[^887]: Heirmos of Ode 9 of the Paschal Canon; Isaiah 60:1; Revelation 21:2.
+[^887]: Irmos of Ode 9 of the Paschal Canon; Isaiah 60:1; Revelation 21:2.
 [^888]: Liturgical rubrics governing the Fifth Week after Pascha, coordinating the offices of the Samaritan Woman and Mid-Pentecost.
 [^889]: John 7:14; Acts 2:1–4.
 [^890]: John 7:37–38.
@@ -1554,13 +1554,13 @@ Beholding Thy Son dead and naked hanging upon the Tree, thou didst cry aloud: bu
 [^911]: Matthew 20:18–19; 1 Peter 3:19.
 [^912]: Mark 16:5–10; Matthew 28:5–7.
 [^913]: Psalm 18:6 (LXX) / Psalm 19:5 (MT); Mark 16:9.
-[^914]: Daniel 3:49-50; Song of the Three Holy Children 26-27; Ode 8 Heirmos of the Three-Ode Canon of Monday of the Samaritan Woman (Tone 4).
+[^914]: Daniel 3:49-50; Song of the Three Holy Children 26-27; Ode 8 Irmos of the Three-Ode Canon of Monday of the Samaritan Woman (Tone 4).
 [^915]: Psalm 87:10 (LXX) / 88:9; acrostic letter T (Tau / Τ) of the Greek acrostic *ΤΩ ΘΕΩ* (Ode 8).
 [^916]: Matthew 27:52-53; Song of the Three Holy Children / Daniel 3:57; acrostic letter O (Omega / Ω) of the Greek acrostic *ΤΩ ΘΕΩ* (Ode 8).
 [^917]: John 9:1-38; Matthew 27:1-2; acrostic letter Th (Theta / Θ) of the Greek acrostic *ΤΩ ΘΕΩ* (Ode 8).
 [^918]: Acts 1:3; acrostic letter E (Epsilon / Ε) of the Greek acrostic *ΤΩ ΘΕΩ* (Ode 8).
 [^919]: Luke 1:28, 48; acrostic letter O (Omega / Ω) of the Greek acrostic *ΤΩ ΘΕΩ* (Ode 8).
-[^920]: Luke 1:42, 48; Genesis 3:16-17; Ode 9 Heirmos of Monday of the Samaritan Woman (Tone 4).
+[^920]: Luke 1:42, 48; Genesis 3:16-17; Ode 9 Irmos of Monday of the Samaritan Woman (Tone 4).
 [^921]: Matthew 27:45, 51; Luke 23:44-45; acrostic letter I (Eta / Η) of the Greek acrostic *ΗΜΩΝ* (Ode 9).
 [^922]: Matthew 27:59-60; John 19:38-42; acrostic letter M (Mu / Μ) of the Greek acrostic *ΗΜΩΝ* (Ode 9).
 [^923]: Matthew 28:10, 19; Mark 16:15; acrostic letter O (Omega / Ω) of the Greek acrostic *ΗΜΩΝ* (Ode 9).
@@ -1597,17 +1597,17 @@ Beholding Thy Son dead and naked hanging upon the Tree, thou didst cry aloud: bu
 [^954]: Hebrews 1:1-3; John 1:9.
 [^955]: John 7:14; 8:12; Doxasticon of Mid-Pentecost at the Aposticha (Tone 8).
 [^956]: Acrostic of the Three-Ode Canon for Tuesday of the Samaritan Woman: *ΥΜΝΩΔΙΑ ΙΩΣΗΦ* ("The Hymnody of Joseph"), composed by St. Joseph the Hymnographer.
-[^957]: Deuteronomy 32:39; Exodus 16:4; 17:6; Ode 2 Heirmos (Tone 4).
+[^957]: Deuteronomy 32:39; Exodus 16:4; 17:6; Ode 2 Irmos (Tone 4).
 [^958]: Numbers 21:8-9; John 3:14-15; Genesis 3:15; acrostic letter Y (Upsilon / Υ) of *ΥΜΝΩΔΙΑ*.
 [^959]: Matthew 28:1-6; Mark 16:1-6; Luke 24:1-5; acrostic letter M (Mu / Μ) of *ΥΜΝΩΔΙΑ*.
 [^960]: Matthew 9:2-7; John 5:5-9; 11:43-44; acrostic letter N (Nu / Ν) of *ΥΜΝΩΔΙΑ*.
 [^961]: Luke 1:46-47; acrostic letter O (Omega / Ω) of *ΥΜΝΩΔΙΑ*.
-[^962]: Daniel 3:57; Isaiah 6:2-3; Ode 8 Heirmos (Tone 4).
+[^962]: Daniel 3:57; Isaiah 6:2-3; Ode 8 Irmos (Tone 4).
 [^963]: Colossians 2:14; Galatians 3:13; acrostic letter D (Delta / Δ) of *ΔΙΑ ΙΩΣΗΦ*.
 [^964]: Matthew 28:18-20; acrostic letter I (Iota / Ι) of *ΔΙΑ ΙΩΣΗΦ*.
 [^965]: 1 Peter 3:18-19; acrostic letter A (Alpha / Α) of *ΔΙΑ ΙΩΣΗΦ*.
 [^966]: Psalm 44:2 (LXX) / 45:2; Genesis 1:26-27; acrostic letter I (Iota / Ι) of *ΙΩΣΗΦ*.
-[^967]: Luke 1:49-50; Ode 9 Heirmos (Tone 4).
+[^967]: Luke 1:49-50; Ode 9 Irmos (Tone 4).
 [^968]: Matthew 27:45, 51; Luke 23:44-45; acrostic letter O (Omega / Ω) of *ΙΩΣΗΦ*.
 [^969]: Psalm 106:16 (LXX) / 107:16; Ephesians 4:8; acrostic letter S (Sigma / Σ) of *ΙΩΣΗΦ*.
 [^970]: Psalm 95:11 (LXX) / 96:11; acrostic letter E (Eta / Η) of *ΙΩΣΗΦ*.
@@ -1657,7 +1657,7 @@ Beholding Thy Son dead and naked hanging upon the Tree, thou didst cry aloud: bu
 [^1014]: Sessional Hymn following the Second Stichology, Tone 7, Podoben: "Hope of the world" (Оу҆пова́нїе мі́рꙋ). Physical Leaf p421 (printed fol. 415r). Commemorating Christ's revelation of the fountain of Godhead and divine knowledge unto the Samaritan woman (cf. Jn 4:10–14).
 [^1015]: Sessional Hymn following the Second Stichology: Doxology refrain rubric indicating the repetition of the Sessional Hymn after "Glory... both now...". Physical Leaf p421 (printed fol. 415r).
 [^1016]: Standard Matins Paschal rubric prescribing the chanting of the hymn "Having beheld the Resurrection of Christ" (*Воскресе́нїе Хрїсто́во ви́дѣвше*) followed by Psalm 50 [LXX 50 / MT 51]. Physical Leaf p421 (printed fol. 415r).
-[^1017]: Matins Canon distribution rubric: Canon of the Samaritan Woman chanted with its Heirmoi to 8, and the Canon of the Menaion of the day to 4. Physical Leaf p421 (printed fol. 415r).
+[^1017]: Matins Canon distribution rubric: Canon of the Samaritan Woman chanted with its Irmoi to 8, and the Canon of the Menaion of the day to 4. Physical Leaf p421 (printed fol. 415r).
 [^1018]: Matins hymnographic rubric prescribing the Kontakion and Ikos of the Samaritan Woman (from Ode 6) and the Exapostilarion of the Samaritan Woman following Ode 9. Physical Leaf p421 (printed fol. 415r).
 [^1019]: Stichera at the Praises, Tone 4 (Resurrectional from the Octoechos), chanted twice. Physical Leaf p421 (printed fol. 415r). Confessing the undivided incarnation of the only-begotten Word of God and His voluntary Passion in the flesh while remaining impassible in His divine nature.
 [^1020]: Stichera at the Praises, Tone 4 (Octoechos), second sticheron. Physical Leaf p421 (printed fol. 415r). The printed Church Slavonic text contains the typographical slip Пекни́жныѧ for Некни́жныѧ (unlettered / illiterate, Greek ἀγραμμάτους), celebrating the Holy Spirit's empowerment of the unlettered Apostles to confound worldly deceit through diverse tongues.
@@ -1670,17 +1670,17 @@ Beholding Thy Son dead and naked hanging upon the Tree, thou didst cry aloud: bu
 [^1027]: Stichera at the Aposticha, Tone 4, Podoben: "As one valiant among martyrs" (Ꙗ҆́кѡ до́блѧ): third sticheron. Physical Leaf p422 (printed fol. 416v). Christ, the ever-flowing Fountain and immortal Life, sits beside the well while the disciples seek nourishment, snaring the Samaritan woman to enlighten her spiritual eyes.
 [^1028]: Stichera at the Aposticha: Doxastikon, Tone 3 (*Сла́ва, и҆ ны́нѣ*). Physical Leaf p422 (printed fol. 416v). Cosmic hymn of joy celebrating the Incarnation of Christ, Who clothes the clouds with waters yet condescends to ask a cup of water from the Samaritan woman in order to free humanity from the ancestral curse.
 [^1029]: Matins Three-Ode Canon (Triodion) for Thursday of the Samaritan Woman, attributed to St. Joseph the Hymnographer. Physical Leaf p422 (printed fol. 416v). The rubric identifies the alphabetic acrostic in Greek: *ᾨδὴ Θεῷ πρέπει* ("A song befits God"), transcribed in Slavonic characters as Ѽдѣ̀ Ѳеѡ̀ прѣ́пеі, сі́есть: Пѣ́снь Бг҃ꙋ подоба́етъ.
-[^1030]: Thursday Triodion, Tone 4, Ode 4: Heirmos (*Любвѐ ра́ди Ще́дре твоегѡ̀ ѡ҆́браза*). Physical Leaf p422 (printed fol. 416v). Based on Habakkuk 3:2–19, celebrating Christ standing upon the Cross out of love for His image (mankind), whereby the heathen nations melted with awe.
+[^1030]: Thursday Triodion, Tone 4, Ode 4: Irmos (*Любвѐ ра́ди Ще́дре твоегѡ̀ ѡ҆́браза*). Physical Leaf p422 (printed fol. 416v). Based on Habakkuk 3:2–19, celebrating Christ standing upon the Cross out of love for His image (mankind), whereby the heathen nations melted with awe.
 [^1031]: Thursday Triodion, Ode 4: first troparion, bearing Greek acrostic initial Ὠ (Ѡ). Physical Leaf p422 (printed fol. 416v). The cosmic trembling of the earth, mountains, and hills upon witnessing the voluntary crucifixion of the Long-suffering Lord.
 [^1032]: Thursday Triodion, Ode 4: second troparion, bearing Greek acrostic initial δ (д). Physical Leaf p422 (printed fol. 416v). Hades terrorized by the descent of the Savior, compelled to yield up the imprisoned dead who hymn His ineffable power.
 [^1033]: Thursday Triodion, Ode 4: third troparion (preceded by *Glory*), bearing Greek acrostic initial ὴ (И). Physical Leaf p422 (printed fol. 416v). Denunciation of the ungrateful Jewish council that condemned unto death the Author of Life and Resurrection, Who had opened the eyes of the blind.
 [^1034]: Thursday Triodion, Ode 4: Theotokion (preceded by *Both now*), bearing Greek acrostic initial Θ (Ѳ), completing the word ᾨδὴ Θ-. Physical Leaf p422 (printed fol. 416v). Commemorating the Mother of God rejoicing with the Apostles upon beholding her Son arisen from the tomb.
-[^1035]: Thursday Triodion, Tone 4, Ode 8: Heirmos (*Всѧ̑ дѣла̀ Бж҃їѧ, и҆ всѧ̀ тва́рь, бл҃гослови́те Гдⷭ҇а*). Physical Leaf p423 (printed fol. 417r). Derived from the Song of the Three Holy Children (Daniel 3:57–88 [LXX]), summoning all creation to bless the Lord Who brought radiant light and eternal life unto the world from the earth.
+[^1035]: Thursday Triodion, Tone 4, Ode 8: Irmos (*Всѧ̑ дѣла̀ Бж҃їѧ, и҆ всѧ̀ тва́рь, бл҃гослови́те Гдⷭ҇а*). Physical Leaf p423 (printed fol. 417r). Derived from the Song of the Three Holy Children (Daniel 3:57–88 [LXX]), summoning all creation to bless the Lord Who brought radiant light and eternal life unto the world from the earth.
 [^1036]: Thursday Triodion, Ode 8: first troparion, bearing Greek acrostic initial ε (Є). Physical Leaf p423 (printed fol. 417r). The confession of the wise thief upon the cross, beholding the divine power and dread dispensation of the Master (Lk 23:42).
 [^1037]: Thursday Triodion, Ode 8: second troparion, bearing Greek acrostic initial ω (Ѡ). Physical Leaf p423 (printed fol. 417r). Christ's merciful greeting ("Rejoice!") unto the Myrrh-bearing women, transforming the primordial sorrow of Eve into joy through His Resurrection.
 [^1038]: Thursday Triodion, Ode 8: third troparion (preceded by *Glory*), bearing Greek acrostic initial π (П). Physical Leaf p423 (printed fol. 417r). Petition unto Jesus the Giver of light, Who healed the man blind from birth (Jn 9:1–7), to open the eyes of the chanter's heart to comprehend His divine precepts.
 [^1039]: Thursday Triodion, Ode 8: Theotokion (preceded by *Both now*), bearing Greek acrostic initial ρ (Р), completing -εῷ πρ-. Physical Leaf p423 (printed fol. 417r). Supplication unto the all-pure Virgin for deliverance from Gehenna and eternal condemnation, directing the soul unto the serene haven of life.
-[^1040]: Thursday Triodion, Tone 4, Ode 9: Heirmos (*Ка́мень нерꙋкосѣ́чный ѿ несѣко́мыѧ горы̀*). Physical Leaf p423 (printed fol. 417r). Typological interpretation of Daniel 2:34, 45, celebrating the virginal conception of Christ the cornerstone Who unified heavenly and earthly natures.
+[^1040]: Thursday Triodion, Tone 4, Ode 9: Irmos (*Ка́мень нерꙋкосѣ́чный ѿ несѣко́мыѧ горы̀*). Physical Leaf p423 (printed fol. 417r). Typological interpretation of Daniel 2:34, 45, celebrating the virginal conception of Christ the cornerstone Who unified heavenly and earthly natures.
 [^1041]: Thursday Triodion, Ode 9: first troparion, bearing Greek acrostic initial έ (Є). Physical Leaf p423 (printed fol. 417r). Christ stretching forth His holy hands upon the Cross to heal the destructive wound caused by Adam's outstretched hand unto the forbidden tree (Gen 3:6).
 [^1042]: Thursday Triodion, Ode 9: second troparion, bearing Greek acrostic initial π (П). Physical Leaf p423 (printed fol. 417r). Shattering the gates and bars of death, and despoiling the kingdoms of hades through the third-day Resurrection.
 [^1043]: Thursday Triodion, Ode 9: third troparion (preceded by *Glory*), bearing Greek acrostic initial ε (Є). Physical Leaf p423 (printed fol. 417r). The risen Christ's apostolic mandate to traverse the world in faith and preach the dread and ineffable mysteries (cf. Mt 28:19; Mk 16:15).
@@ -1704,7 +1704,7 @@ Beholding Thy Son dead and naked hanging upon the Tree, thou didst cry aloud: bu
 [^1061]: Sessional Hymn following the Second Stichology, Tone 4, Podoben: "Speedily anticipate" (Ско́рѡ предварѝ). Physical Leaf p425 (printed fol. 419r). The Samaritan woman arriving at Jacob's well to draw physical water, encountering Christ the living Spring Who refreshes those scorched by the passions of this world.
 [^1062]: Sessional Hymn following the Second Stichology: Doxology rubric indicating the repetition of the festal Sessional Hymn after "Glory... both now...". Physical Leaf p425 (printed fol. 419r).
 [^1063]: Standard Matins Paschal rubric prescribing the hymn "Having beheld the Resurrection of Christ" (*Воскресе́нїе Хрїсто́во ви́дѣвше*) and Psalm 50 [LXX 50 / MT 51]. Physical Leaf p425 (printed fol. 419r).
-[^1064]: Canon distribution rubric for Friday Matins: Canon of the Samaritan Woman with its Heirmos to 8, and the Canon of the Menaion to 4. Physical Leaf p425 (printed fol. 419r).
+[^1064]: Canon distribution rubric for Friday Matins: Canon of the Samaritan Woman with its Irmos to 8, and the Canon of the Menaion to 4. Physical Leaf p425 (printed fol. 419r).
 [^1065]: Friday Matins, Stichera at the Praises, Tone 4 (Octoechos), chanted twice. Physical Leaf p426 (printed fol. 420v). Celebrating the Holy Cross as the divine banner given unto them that fear God (Ps 59:6 [LXX 59:6 / MT 60:4]), overthrowing the powers of darkness and restoring man unto ancient blessedness.
 [^1066]: Stichera at the Praises, Tone 4 (Octoechos), second sticheron. Physical Leaf p426 (printed fol. 420v). Entreating Christ the Savior, by His Cross and Resurrection, to guide the faithful unto truth, rescue them from enemy snares, and raise them from the fall of sin.
 [^1067]: Stichera at the Praises, Tone 4: Martyrikon (*Мꙋ́чениченъ*). Physical Leaf p426 (printed fol. 420v). Citing Psalm 115:6 [LXX 115:6 / MT 116:15] ("Precious in the sight of the Lord is the death of His saints"), praising the passion-bearers who endured sword, fire, and ice for the hope of celestial rewards.
@@ -1716,18 +1716,18 @@ Beholding Thy Son dead and naked hanging upon the Tree, thou didst cry aloud: bu
 [^1073]: Stichera at the Aposticha, Tone 4, Podoben: "As one valiant among martyrs" (Ꙗ҆́кѡ до́блѧ): third sticheron. Physical Leaf p426 (printed fol. 420v). Contrast between the corruptible well of Jacob and the divine stream of Christ entering the heart of the Samaritan woman, bedewing the burning heat of worldly passions.
 [^1074]: Stichera at the Aposticha: Doxastikon, Tone 8 (*Сла́ва, и҆ ны́нѣ*). Physical Leaf p426 (printed fol. 420v). Full text of the Aposticha Doxastikon, recounting the Samaritan woman's abandonment of her waterpot and her urgent appeal to the citizens of Sychar to behold the Knower of hearts (Jn 4:28–29).
 [^1075]: Matins Three-Ode Canon (Triodion) for Friday of the Samaritan Woman, attributed to St. Joseph the Hymnographer. Physical Leaf p427 (printed fol. 421r). The heading identifies the Greek acrostic *Δόξα τῷ Θεῷ ἀμήν* ("Glory to God, Amen"), rendered in Slavonic transliteration as До́ѯа тѡ̀ Ѳеѡ̀ а҆ми́н, сі́есть: Сла́ва Бг҃ꙋ, а҆ми́нь.
-[^1076]: Friday Triodion, Tone 4, Ode 5: Heirmos (*Оу҆жасо́шасѧ всѧ́чєскаѧ ѡ҆ Бж҃ественнѣй сла́вѣ твое́й*). Physical Leaf p427 (printed fol. 421r). Isaiah 26:9, praising the wonder of the Virgin's womb containing the transcendent God and giving birth to the timeless Son.
+[^1076]: Friday Triodion, Tone 4, Ode 5: Irmos (*Оу҆жасо́шасѧ всѧ́чєскаѧ ѡ҆ Бж҃ественнѣй сла́вѣ твое́й*). Physical Leaf p427 (printed fol. 421r). Isaiah 26:9, praising the wonder of the Virgin's womb containing the transcendent God and giving birth to the timeless Son.
 [^1077]: Friday Triodion, Ode 5: first troparion, bearing Greek acrostic initial Δ (Д). Physical Leaf p427 (printed fol. 421r). Christ bound and nailed unto the Wood of the Cross to untie humanity from the shackles of sin and fasten souls unto His love.
 [^1078]: Friday Triodion, Ode 5: second troparion, bearing Greek acrostic initial ό (О). Physical Leaf p427 (printed fol. 421r). Adam rejoicing in hades upon Christ's appearance, freed from his ancient sentence and ancestral chains.
 [^1079]: Friday Triodion, Ode 5: third troparion (preceded by *Glory*), bearing Greek acrostic initial ξ (Ѯ). Physical Leaf p427 (printed fol. 421r). The Angel appearing within the empty sepulchre unto the Myrrh-bearing women, proclaiming that Christ is risen, having slain death.
 [^1080]: Friday Triodion, Ode 5: Theotokion (preceded by *Both now*), bearing Greek acrostic initial α (А), completing Δόξα (ДОѮА). Physical Leaf p427 (printed fol. 421r). The Mother of God beholding the risen Lord emerging from the tomb radiant as a bridegroom from his bridal chamber.
-[^1081]: Friday Triodion, Tone 4, Ode 8: Heirmos (*Ѻ҆́троки бл҃гочести́выѧ въ пещѝ*). Physical Leaf p427 (printed fol. 421r). Typology of the Three Youths in the Babylonian furnace (Dan 3), prefiguring the virginal birth and awakening the universe to praise the Lord.
+[^1081]: Friday Triodion, Tone 4, Ode 8: Irmos (*Ѻ҆́троки бл҃гочести́выѧ въ пещѝ*). Physical Leaf p427 (printed fol. 421r). Typology of the Three Youths in the Babylonian furnace (Dan 3), prefiguring the virginal birth and awakening the universe to praise the Lord.
 [^1082]: Friday Triodion, Ode 8: first troparion, bearing Greek acrostic initial τ (Т). Physical Leaf p427 (printed fol. 421r). Christ rebuilding human nature fallen in Adam by stretching out His hands upon the Tree and submitting to the piercing of His side.
 [^1083]: Friday Triodion, Ode 8: second troparion, bearing Greek acrostic initial ῷ (Ѡ). Physical Leaf p427 (printed fol. 421r). Hades terror-stricken by Christ's descent into its depths, compelled to surrender all the captive dead who unite in blessing the Lord.
 [^1084]: Friday Triodion, Ode 8: third troparion, bearing Greek acrostic initial Θ (Ѳ). Physical Leaf p427 (printed fol. 421r). The Angel sitting upon the tombstone directing the weeping Myrrh-bearers to proclaim the Resurrection unto the disciples.
 [^1085]: Friday Triodion, Ode 8: Troparion to the Holy Trinity (preceded by *Glory*), bearing Greek acrostic initial ε (Є). Physical Leaf p427 (printed fol. 421r). Doxological confession of the consubstantial Trinity in three hypostases: the unoriginate Father, the Son, and the Holy Spirit.
 [^1086]: Friday Triodion, Ode 8: Theotokion (preceded by *Both now*), bearing Greek acrostic initial ῷ (Ѡ), completing τῷ Θεῷ (ТѠ ѲЄѠ). Physical Leaf p428 (printed fol. 422v). The Mother of God rejoicing in the Resurrection of Christ, Who arose leaving the sepulchral seals intact just as He preserved her virginity in childbirth.
-[^1087]: Friday Triodion, Tone 4, Ode 9: Heirmos (*Всѧ́къ земноро́дный да взыгра́етсѧ Дх҃омъ просвѣща́емь*). Physical Leaf p428 (printed fol. 422v). Universal festal summons for mortal men and bodiless angelic intellects to join in glorifying the all-holy Mother of God.
+[^1087]: Friday Triodion, Tone 4, Ode 9: Irmos (*Всѧ́къ земноро́дный да взыгра́етсѧ Дх҃омъ просвѣща́емь*). Physical Leaf p428 (printed fol. 422v). Universal festal summons for mortal men and bodiless angelic intellects to join in glorifying the all-holy Mother of God.
 [^1088]: Friday Triodion, Ode 9: first troparion, bearing Greek acrostic initial ἀ (А). Physical Leaf p428 (printed fol. 422v). Christ voluntarily ascending the height of the Cross to raise humanity from the pit of destruction, and entering the tomb to awaken the dead.
 [^1089]: Friday Triodion, Ode 9: second troparion, bearing Greek acrostic initial μ (М). Physical Leaf p428 (printed fol. 422v). The holy Myrrh-bearing women bringing spices unto the Author of life, and running to console the mourning Apostles with news of the Resurrection.
 [^1090]: Friday Triodion, Ode 9: third troparion (preceded by *Glory*), bearing Greek acrostic initial ή (И). Physical Leaf p428 (printed fol. 422v). Christ the radiant Sun illuminating the darkness of hades with His divine Soul, liberating the souls bound from the ages.
@@ -1766,22 +1766,22 @@ Beholding Thy Son dead and naked hanging upon the Tree, thou didst cry aloud: bu
 [^1123]: Stichera at the Aposticha, Tone 4, Podoben: "As one valiant among martyrs": third sticheron, the Samaritan woman questioning Christ concerning His lack of a vessel, Whom He led to confess Him as God of all creation. Physical Leaf p431 (printed fol. 425r).
 [^1124]: Stichera at the Aposticha: Doxastikon, Tone 6 (*Сла́ва, и҆ ны́нѣ*), recalling the words of the Lord unto the Samaritan woman concerning the living water of eternal life (Jn 4:10). Physical Leaf p431 (printed fol. 425r).
 [^1125]: Four-Ode Canon (Tetraodion) of Saturday of the Samaritan Woman, attributed to St. Joseph the Hymnographer. Physical Leaf p432 (printed fol. 426v). The acrostic in Greek verse is ᾌδω μέλος τέταρτον ("I sing the fourth song"), transcribed in Slavonic as ᾌдѡ ме́лос те́тартон, сі́есть: Пою̀ пѣ́нїе четве́ртое.
-[^1126]: Saturday Tetraodion, Tone 4, Ode 6: Heirmos (*Пожрꙋ́ ти со гла́сомъ хвале́нїѧ Гдⷭ҇и*), derived from Jonah 2:10 [LXX 2:10], the Church offering the sacrifice of praise cleansed by the blood from Christ's side. Physical Leaf p432 (printed fol. 426v).
+[^1126]: Saturday Tetraodion, Tone 4, Ode 6: Irmos (*Пожрꙋ́ ти со гла́сомъ хвале́нїѧ Гдⷭ҇и*), derived from Jonah 2:10 [LXX 2:10], the Church offering the sacrifice of praise cleansed by the blood from Christ's side. Physical Leaf p432 (printed fol. 426v).
 [^1127]: Saturday Tetraodion, Ode 6: first troparion, bearing Greek acrostic initial ᾌ (Slavonic А). Physical Leaf p432 (printed fol. 426v). Christ stretching forth His palms upon the Cross, crucifying the spiritual Amalek and delivering the world from bondage.
 [^1128]: Saturday Tetraodion, Ode 6: second troparion, bearing Greek acrostic initial δ (Slavonic Д). Physical Leaf p432 (printed fol. 426v). Christ shattering hades and raising the imprisoned captives on the third day by His divine power.
 [^1129]: Saturday Tetraodion, Ode 6: third troparion (preceded by *Glory*), bearing Greek acrostic initial ω (Slavonic Ѡ). Physical Leaf p432 (printed fol. 426v). The Angel announcing unto the Myrrh-bearing women that the Lord Whom they seek is risen.
 [^1130]: Saturday Tetraodion, Ode 6: Theotokion (preceded by *Both now*), bearing Greek acrostic initial μ (Slavonic М), completing ᾌδω μ-. Physical Leaf p432 (printed fol. 426v). Consolation unto the Virgin Mother that her Son has arisen from the tomb as God.
-[^1131]: Saturday Tetraodion, Tone 4, Ode 7: Heirmos (*Спасы́й во ѻ҆гнѝ А҆враа́мскїѧ твоѧ̑ ѻ҆́троки*), from Daniel 3:26–56 [LXX], praising the God of the fathers Who delivered the three Hebrew children in the Babylonian furnace. Physical Leaf p432 (printed fol. 426v).
+[^1131]: Saturday Tetraodion, Tone 4, Ode 7: Irmos (*Спасы́й во ѻ҆гнѝ А҆враа́мскїѧ твоѧ̑ ѻ҆́троки*), from Daniel 3:26–56 [LXX], praising the God of the fathers Who delivered the three Hebrew children in the Babylonian furnace. Physical Leaf p432 (printed fol. 426v).
 [^1132]: Saturday Tetraodion, Ode 7: first troparion, bearing Greek acrostic initial έ (Slavonic Є). Physical Leaf p432 (printed fol. 426v). Christ suspended between two thieves at Golgotha, abolishing the dominion of darkness.
 [^1133]: Saturday Tetraodion, Ode 7: second troparion, bearing Greek acrostic initial λ (Slavonic Л). Physical Leaf p432 (printed fol. 426v). Christ pierced in the side with a lance, pouring forth the ever-flowing stream of His divine blood.
 [^1134]: Saturday Tetraodion, Ode 7: third troparion (preceded by *Glory*), bearing Greek acrostic initial ο (Slavonic О). Physical Leaf p432 (printed fol. 426v). The Angel in radiant raiment asking the women why they seek the living among the dead.
 [^1135]: Saturday Tetraodion, Ode 7: Theotokion (preceded by *Both now*), bearing Greek acrostic initial ς (Slavonic С), completing -έλος. Physical Leaf p432 (printed fol. 426v). The all-pure Virgin rejoicing to see her Son risen in glory from the tomb.
-[^1136]: Saturday Tetraodion, Tone 4, Ode 8: Heirmos (*Рꙋ́цѣ распросте́ръ Данїи́лъ*), from Daniel 6:16–23 and Daniel 3:57–88 [LXX], Daniel shutting the lions' mouths and the youth quenching the fiery furnace. Physical Leaf p432 (printed fol. 426v).
+[^1136]: Saturday Tetraodion, Tone 4, Ode 8: Irmos (*Рꙋ́цѣ распросте́ръ Данїи́лъ*), from Daniel 6:16–23 and Daniel 3:57–88 [LXX], Daniel shutting the lions' mouths and the youth quenching the fiery furnace. Physical Leaf p432 (printed fol. 426v).
 [^1137]: Saturday Tetraodion, Ode 8: first troparion, bearing Greek acrostic initial τ (Slavonic Т). Physical Leaf p433 (printed fol. 427r). Christ healing wounded humanity by His own wounds and bestowing immortality through His death.
 [^1138]: Saturday Tetraodion, Ode 8: second troparion, bearing Greek acrostic initial έ (Slavonic Є). Physical Leaf p433 (printed fol. 427r). Summoning all earthly and heavenly beings to rejoice in the Giver of life Who is risen from the tomb.
 [^1139]: Saturday Tetraodion, Ode 8: third troparion (preceded by *Glory*), bearing Greek acrostic initial τ (Slavonic Т). Physical Leaf p433 (printed fol. 427r). Christ binding the tormentor by His descent and resurrecting all the dead.
 [^1140]: Saturday Tetraodion, Ode 8: Theotokion (preceded by *Both now*), bearing Greek acrostic initial α (Slavonic А), completing τέτα-. Physical Leaf p433 (printed fol. 427r). The incarnation of the Word from the Virgin Mary to reverse Adam's fall in Eden.
-[^1141]: Saturday Tetraodion, Tone 4, Ode 9: Heirmos (*Є҆́ѵа ᲂу҆́бѡ недꙋ́гомъ преслꙋша́нїѧ*), contrasting Eve's disobedience bringing the curse with the Virgin's childbearing blossoming blessing upon the world. Physical Leaf p433 (printed fol. 427r).
+[^1141]: Saturday Tetraodion, Tone 4, Ode 9: Irmos (*Є҆́ѵа ᲂу҆́бѡ недꙋ́гомъ преслꙋша́нїѧ*), contrasting Eve's disobedience bringing the curse with the Virgin's childbearing blossoming blessing upon the world. Physical Leaf p433 (printed fol. 427r).
 [^1142]: Saturday Tetraodion, Ode 9: first troparion, bearing Greek acrostic initial ρ (Slavonic Р). Physical Leaf p433 (printed fol. 427r). The cosmic portents at Christ's voluntary crucifixion: the rending of the veil and the darkening of the sun (Mt 27:51).
 [^1143]: Saturday Tetraodion, Ode 9: second troparion, bearing Greek acrostic initial τ (Slavonic Т). Physical Leaf p433 (printed fol. 427r). Christ pierced upon the Tree to heal Adam's ancient wound caused by transgression in Eden.
 [^1144]: Saturday Tetraodion, Ode 9: third troparion (preceded by *Glory*), bearing Greek acrostic initial ο (Slavonic О). Physical Leaf p433 (printed fol. 427r). The Master Who holds creation in His palm condescending to be numbered among the dead to save mankind from the serpent's sting.

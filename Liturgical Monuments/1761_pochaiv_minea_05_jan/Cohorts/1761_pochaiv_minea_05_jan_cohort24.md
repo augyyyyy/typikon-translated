@@ -11,11 +11,11 @@ Christ is baptized, Who enlightens the world; from on high the Father bare witne
 
 *Glory... Both now... The same.*
 
-*The Canon of the Feast with the Heirmos unto 8, and of the Saint unto 4.*
+*The Canon of the Feast with the Irmos unto 8, and of the Saint unto 4.*
 
 *Canon of the Feast, Tone 2.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 He laid bare the bottom of the deep, and leads His own dry-shod; having covered the adversaries therein, the Lord mighty in battle, for He hath been glorified.[^1398]
 
 *Troparion:*
@@ -29,7 +29,7 @@ Washing away the filth of men, cleansed with them in the Jordan, having willed t
 
 *Canon of the Saint, the Work of Ignatius, Tone 2.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Come, O ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He brought out of the bondage of Egypt, for He hath been glorified.[^1401]
 
 *Troparion:*
@@ -45,7 +45,7 @@ Fearlessly, O martyr, thou didst encounter wounds, ailments, and manifold beatin
 *Theotokion:*
 O Maiden, who gavest birth unto the Fountain of passionlessness, heal me that am wounded with passions, and snatch me from eternal fire, O only one full of God's grace.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The Lord, Who gives strength unto our kings and exalts the horn of His anointed, is born of the Virgin, and comes unto baptism; let us the faithful cry aloud unto Him: There is none holy like our God.[^1403]
 
 *Troparion:*
@@ -54,7 +54,7 @@ Rejoice today, O Church of Christ, which before wast barren and bitterly childle
 *Troparion:*
 With a great voice the Forerunner cries in the wilderness: Prepare the ways for Christ, and make straight the paths for our God, crying out in faith: There is none holy like our God.[^1405]
 
-*Another [Canon of the Saint]. Heirmos:*
+*Another [Canon of the Saint]. Irmos:*
 Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies; for my spirit rejoiced when singing: There is none holy like our God, and there is none righteous beside Thee, O Lord.[^1406]
 
 *Troparion:*
@@ -80,7 +80,7 @@ Having accomplished a twofold struggle on earth, O martyr, thou wast accounted w
 *Glory... Both now... The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже):*
 He Who clothes Himself with light as with a garment, Christ our God, is clothed with Jordan's streams. When the Father of one throne bare witness from on high, and the Spirit of glory came below, He it is that enlightens and sanctifies us.[^1413]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard, O Lord, Thy voice which Thou didst utter, the voice of one crying in the wilderness, for Thou didst thunder over many waters, bearing witness unto Thy Son; being wholly filled with the Spirit that came down, he cried aloud: Thou art Christ, the Wisdom and Power of God.[^1414]
 
 *Troparion:*
@@ -92,7 +92,7 @@ Having the divine reverence that Moses had when he met with Thee; for as he unde
 *Troparion:*
 Performing what is spiritual wisely, and being honored with reason, I am ashamed before soulless things; for if I baptize Thee, the smoking mountain accuses me, and the sea that fled divided in two, and this Jordan that turned back; for Thou art Christ, the Wisdom and Power of God.[^1417]
 
-*Another [Canon of the Saint]. Heirmos:*
+*Another [Canon of the Saint]. Irmos:*
 I sing unto Thee, for by hearing I have heard Thee, O Lord, and was afraid; for Thou comest unto me, seeking me that was lost; therefore I glorify Thy great condescension unto me, O most Merciful One.[^1418]
 
 *Troparion:*
@@ -111,7 +111,7 @@ Lawfully preaching Christ, thou didst conquer the lawless; and thou didst offer 
 *Theotokion:*
 Guide me unto a calm haven, O all-blameless Bride of God; for the storm tosses me, and the turbulence of sin bitterly; shaken by the winds of the evil spirits that afflict me.[^1421]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Jesus, the Prince of life, comes to loose the condemnation of Adam the first-formed; and though as God He needs no cleansing, He cleanses the fallen one in the Jordan; wherein having slain the enmity, He grants the peace that passes all understanding.[^1422]
 
 *Troparion:*
@@ -120,7 +120,7 @@ When people without number came together to be baptized by John, He Himself stoo
 *Troparion:*
 The Husbandman and Creator standing in the midst, as the only One, searches the hearts of all; and taking the purifying fan in His hand, He most wisely separates the threshing-floor of the world, burning the barren, and granting eternal life unto the fruitful.[^1424]
 
-*Another [Canon of the Saint]. Heirmos:*
+*Another [Canon of the Saint]. Irmos:*
 The Enlightenment of those that lie in darkness, the Salvation of the despairing, O Christ my Savior: unto Thee I rise early, O King of peace; enlighten me with Thy radiance, for beside Thee I know no other God.[^1425]
 
 *Troparion:*
@@ -137,7 +137,7 @@ Thou shinest with radiant beams, being illuminated with the light-effusion of th
 === LEAF p235 ===
 O radiant cloud of the Sun, shine forth a beam upon me, drive away the darkness of my transgressions, stretch out a hand unto me who have fallen into the mire of sin; raise me that am prostrate, O only restoration of fallen Adam.[^1429]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The voice of the Word, the candlestick of the Light, the morning star, the Forerunner, cries in the wilderness unto all peoples: Repent and be cleansed beforehand; for behold, Christ stands present, delivering the world from corruption.[^1430]
 
 *Troparion:*
@@ -146,7 +146,7 @@ Born incorruptibly of God the Father, Christ is incarnate without defilement of 
 *Troparion:*
 With final fire Christ baptizes the adversaries who think Him not to be God; but by the Spirit He renews with the water of grace those who acknowledge His Godhead, delivering them from transgressions.[^1432]
 
-*Another [Canon of the Saint]. Heirmos:*
+*Another [Canon of the Saint]. Irmos:*
 Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy lovingkindness; from corruption, O God, lead me up.[^1433]
 
 *Troparion:*
@@ -170,7 +170,7 @@ Unto Galilee of the Gentiles, unto the country of Zabulon, and unto the land of 
 === LEAF p236 ===
 the darkened; Thou hast come and hast appeared, the Light Unapproachable.[^1439]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The whistling wind of dew and the descent of the angel of God preserved unharmed the pious youths that had communion with the fiery furnace; therefore, bedewed in the flame, they sang with thanksgiving: Blessed art Thou, O Lord God of our fathers, and praised above all![^1440]
 
 *Troparion:*
@@ -182,7 +182,7 @@ The cloud of old and the sea prefigured the marvel of divine baptism, wherein th
 *Troparion:*
 All we the faithful in Whom we received perfection, theologizing unceasingly with the angels, let us glorify the Father, and the Son, and the Holy Spirit; for behold, the Trinity is consubstantial in hypostases, yet one God, unto Whom we sing: Blessed art Thou, O Lord God, unto ages![^1443]
 
-*Another [Canon of the Saint]. Heirmos:*
+*Another [Canon of the Saint]. Irmos:*
 The contrary command of the lawless tyrant raised a high flame; but Christ spread spiritual dew upon the pious children, He Who is blessed and supremely glorified.[^1444]
 
 *Troparion:*
@@ -197,7 +197,7 @@ The savagery of the wild beasts was subjected unto thee; thou didst pass unharme
 *Theotokion:*
 Having given birth unto Hypostatic Life for us, Who by death manifestly abolished death: put to death the passions of our flesh, for those that honor thee with faith, O pure one, as the Birthgiver of God and all-hymned![^1448]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The furnace of Babylon showed forth a preeminent mystery, which gushed forth dew, as if with streams
 
 
@@ -213,7 +213,7 @@ When the Baptist heard the Master's words, he stretched forth his hand with trem
 *Troparion:*
 The manifestation of the Trinity took place in the Jordan; for the supreme divine Nature Itself, the Father, proclaimed: This One being baptized is My beloved Son; and the Spirit came unto His like: Whom the peoples bless and supremely exalt unto all ages.[^1452]
 
-*Another [Canon of the Saint]. Heirmos:*
+*Another [Canon of the Saint]. Irmos:*
 Him Who descended into the fiery furnace unto the Hebrew children, and changed the flame into dew, praise ye God as Lord, O all ye works, and supremely exalt Him unto all ages.[^1453]
 
 *Troparion:*
@@ -228,7 +228,7 @@ The breaking of thy limbs crushed the craftiness of the enemies; the shedding of
 *Theotokion:*
 Save and have compassion upon us, O thou who beyond word didst bear for us God the compassionate Savior; taking away the burning heat of fiery thoughts and passions by thy prayers, O pure and supremely glorified one.[^1457]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Every tongue is at a loss to praise thee worthily, and even an angelical mind is dazed when singing of thee, O Theotokos; yet being good, accept our faith, for thou knowest our divine love; for thou art the protectress of Christians: thee we magnify.[^1458]
 
 === LEAF p238 ===
@@ -241,7 +241,7 @@ Isaiah says: Wash ye, be ye clean; put away wickednesses before the Lord; ye tha
 *Troparion:*
 We the faithful are preserved by grace and by the seal; for as the Hebrews escaped the destroyer of old because the lintel was sprinkled, so also this divine bath of regeneration shall be an exodus for us; and thence we shall behold the Trinity, the Unwaning Light.[^1461]
 
-*Another [Canon of the Saint]. Heirmos:*
+*Another [Canon of the Saint]. Irmos:*
 God the Word, of God, Who by ineffable wisdom came to renew Adam, who had bitterly fallen through eating into corruption; Who for our sake was ineffably incarnate of the Holy Virgin: let us the faithful magnify Him with one mind in hymns.[^1462]
 
 *Troparion:*

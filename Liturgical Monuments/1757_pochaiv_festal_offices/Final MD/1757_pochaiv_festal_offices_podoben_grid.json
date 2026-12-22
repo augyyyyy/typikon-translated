@@ -513,7 +513,7 @@
       "normalized_rubric": "*Sessional Hymn to the Saint, Tone 4. Podoben: \"Speedily anticipate\" (Ско́рѡ предварѝ):* Thou didst burn up the deception of schismatics, O Hieromartyr Josaphat; thou didst clarify the faith well by unity, and enlightenedst the world, therefore a wonderworking sufferer didst thou appear, a pillar of the Church, and a true shepherd: pray unceasingly unto Christ, that we all may be saved.",
       "prescribed_model": "Speedily anticipate",
       "model_id": "POD.T4.SKORO_PREDVARI",
-      "governed_hymn_opening": "*Ode 4. Heirmos: I have heard, O Lord, the report..."
+      "governed_hymn_opening": "*Ode 4. Irmos: I have heard, O Lord, the report..."
     },
     {
       "index": 27,
@@ -527,7 +527,7 @@
       "normalized_rubric": "*Glory... Now and ever... of the Feast, Tone and Podoben: The same (Гла́съ и҆ подо́бенъ то́йже).* In thee, O thrice-blessed and life-giving Cross, the people rejoicing celebrate with immaterial choirs: ranks of hierarchs reverently sing praise, the multitude of monastics and ascetics bow down, and Christ Who was crucified we all glorify.",
       "prescribed_model": "Speedily anticipate",
       "model_id": "POD.T4.SKORO_PREDVARI",
-      "governed_hymn_opening": "*Ode 4. Heirmos: I have heard, O Lord, the report...",
+      "governed_hymn_opening": "*Ode 4. Irmos: I have heard, O Lord, the report...",
       "resolved_via_backref": true
     }
   ]

@@ -109,7 +109,7 @@ Rejoicing in the Fast, delighting in hymns, and surrounding all passions with th
 *Glory... Both now... Theotokion:* O divinely-blessed Mother unwedded, heal my diseased soul, for I am grievously held fast by transgressions, O Mother of God! Therefore with the sighing of my heart I cry unto thee: receive me, O all-immaculate one, who have sinned much, that with boldness I may cry unto thee: Rejoice, O dwelling-place of God!
 
 *Triodion of Kyr Joseph.*
-*Ode 2, Tone 4. Heirmos:*
+*Ode 2, Tone 4. Irmos:*
 See, see, that I am God, Who commanded Moses to lead out in the wilderness the dispersed people of Israel, and saved them as the Mighty One by My power![^1281] (Deut. 32:39; Ex. 3:10).
 
 *Troparion:* Merciful, O Lord of mercy, be merciful unto me! Plead my cause, O righteous Judge, accepting my small sighing in exchange for Thy great tenderheartedness, O Christ, and despise me not!
@@ -122,7 +122,7 @@ See, see, that I am God, Who commanded Moses to lead out in the wilderness the d
 *Theotokion:* Save me, save me, O thou that didst bear the Savior! Behold my grief, O pure one, for a multitude of measureless evils daily besets my wretched soul unto despair!
 
 *Another Canon, of Kyr Theodore.*
-*Ode 2, Tone 3. Heirmos:*
+*Ode 2, Tone 3. Irmos:*
 See, see that I am God, Who as God have poured forth salvation unto you, which all ye earthborn may draw forth through abstinence! (Deut. 32:39).
 
 *Troparion:* See, see that I am He, Who have appointed for you the sacred time and holy course of the Fast for spiritual nourishment!
@@ -134,9 +134,9 @@ See, see that I am God, Who as God have poured forth salvation unto you, which a
 *Glory to Thee, our God, glory to Thee.*
 *Troparion:* Great art Thou, O Lord, and marvelous are Thy works! For in the den of old Thou didst show forth Daniel uneaten by the lions, protected by the Fast! (Dan. 6:16–23).
 
-*Heirmos:* See, see that I am the Savior of the world, the true Light, the Fountain of Life, the Son of God! (John 8:12; 4:14).
+*Irmos:* See, see that I am the Savior of the world, the true Light, the Fountain of Life, the Son of God! (John 8:12; 4:14).
 
-*Ode 8. Heirmos: "Him at Whom the angels tremble" (Егоже ужасаются):*[^1282]
+*Ode 8. Irmos: "Him at Whom the angels tremble" (Егоже ужасаются):*[^1282]
 *Troparion:* I weep and lament, meditating upon the hour wherein I am to...
 
 === LEAF p469 ===
@@ -148,7 +148,7 @@ See, see that I am God, Who as God have poured forth salvation unto you, which a
 
 *Theotokion:* Entreat the Judge Whom thou hast borne, O Virgin Mary, that He may show compassion upon me in the hour of judgment, O pure one, and save the condemned, O thou only intercessor for the human race!
 
-*Another Heirmos: "Unto the children in the flame" (Во пламени к дѣтем):*[^1283]
+*Another Irmos: "Unto the children in the flame" (Во пламени к дѣтем):*[^1283]
 *Troparion:* Having received the all-radiant grace of the Fast, let us shine with virtues, showing forth serene countenances and gentle ways in our inward soul's disposition!
 
 *Troparion:* Having fasted, Elisha restored the child of the Shunammite alive; by this let us understand, brethren, how good is the Fast, how great, how joyous a grace! (4 Kings 4:32–37 LXX [2 Kings 4]).
@@ -164,9 +164,9 @@ See, see that I am God, Who as God have poured forth salvation unto you, which a
 *Troparion:* Let none of us, O brethren, be encompassed by despondency and sloth! It is the time for labor, the hour of triumph! Who would not choose to labor in a single day, so as to gain all the ages?
 
 *We praise, we bless, we worship the Lord.*
-*Heirmos:* Him Who descended unto the Hebrew children in the flame by divine power, and appeared as Lord: praise Him, ye priests, and supreme exalt Him unto all ages! (Dan. 3:50, 57).
+*Irmos:* Him Who descended unto the Hebrew children in the flame by divine power, and appeared as Lord: praise Him, ye priests, and supreme exalt Him unto all ages! (Dan. 3:50, 57).
 
-*Ode 9. Heirmos: "The light-bearing cloud" (Свѣтоносный облакъ):*[^1284]
+*Ode 9. Irmos: "The light-bearing cloud" (Свѣтоносный облакъ):*[^1284]
 *Troparion:* Having fallen into the abyss of sin, into the deep of despair, into the tempest of thoughts and the storm of passions, I cry aloud: O abyss of mercy, help me by Thy tenderheartedness, and rain down upon me the cleansing of sins!
 
 *Troparion:* By fasting let us cleanse the body, by abstinence the spirit, and by tears the soul, O ye faithful; and let us radiantly behold the honors of the Pure One, gazing upon the saving Passions which the Passionless One endured for our sake!
@@ -175,7 +175,7 @@ See, see that I am God, Who as God have poured forth salvation unto you, which a
 
 *Theotokion:* The unhewn mountain (Dan. 2:34–35, 45), the impassable gate (Ezek. 44:1–3), higher than the heavens and all creation, the excellency of Jacob (Ps. 46:5 LXX [47:4]), the all-golden urn (Heb. 9:4), the bridge and Mother of the Creator: her, the Virgin, let us call blessed, O ye faithful!
 
-*Another Heirmos: "On Mount Sinai" (На сїнаетстѣй горѣ):*[^1285]
+*Another Irmos: "On Mount Sinai" (На сїнаетстѣй горѣ):*[^1285]
 *Troparion:* Having understood the present days to be sacred above all others, let us sing prayers unto God with a pure conscience, often bending our knees and saying: O Lord, accept the entreaties and supplications of Thy servants continually!
 
 *Troparion:* The people sat down, as it is written, to eat and drink, and ro... (Ex. 32:6; 1 Cor. 10:7).

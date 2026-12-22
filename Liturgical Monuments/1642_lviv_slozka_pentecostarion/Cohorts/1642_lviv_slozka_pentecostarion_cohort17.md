@@ -156,8 +156,8 @@ Behold, the prophecy of Isaiah is fulfilled: for as a Virgin thou didst give bir
 *Having risen from the Refectory, we begin Small Compline.*[^475]  
 *At which we sing the Canon.*  
 *(This Canon is not in the Greek edition, nor does it appoint Compline).*  
-*On the Bodily Burial of the Lord God and our Savior Jesus Christ, and on the Lamentation of the Mother of God. A work of Symeon the Logothete. With the Heirmos, to 6, in Tone 6:*  
-*Ode 1. Heirmos: He Who with a wave of the sea... (see fol. 138).*  
+*On the Bodily Burial of the Lord God and our Savior Jesus Christ, and on the Lamentation of the Mother of God. A work of Symeon the Logothete. With the Irmos, to 6, in Tone 6:*  
+*Ode 1. Irmos: He Who with a wave of the sea... (see fol. 138).*  
 *Refrain:* Glory to Thee, our God, glory to Thee!  
 *Troparion:* Desiring to make alive Thine own creation, my Savior, Thou wast suspended upon the Cross and wounded with nails; while Thy blameless Mother standing by was consumed in heart, O Master, beholding the streams of Thy blood.  
 *Troparion:* Having bowed Thy divine neck, my Savior, as God-man Thou didst fall asleep on the Tree; and all creation trembled, and the heavenly ranks of Angels recognized Thee, beholding Thee suffering in the flesh.  
@@ -165,8 +165,8 @@ Behold, the prophecy of Isaiah is fulfilled: for as a Virgin thou didst give bir
 *Troparion:* The Mother, desiring secretly to approach Thy secret disciple Joseph, prayed unto him, weeping in secret, that he might ask for Thine immaculate Body from Pilate the unjust judge.  
 *Both now:*  
 *Theotokion:* Approach Pilate, having unquestioning hope; ask for the immaculate Body of Christ God, and taking It down from the Tree, hide It in thy tomb, lest the pitiless ones again pierce His side!  
-*Then the Heirmos, both choirs together.*  
-*Ode 3. Heirmos: Thee, Who upon the waters...*  
+*Then the Irmos, both choirs together.*  
+*Ode 3. Irmos: Thee, Who upon the waters...*  
 *Troparion:* None dares to ask for the immaculate Body, hanging visible upon the Tree, breathless, dead,
 
 === LEAF p170 ===
@@ -177,21 +177,21 @@ and wounded, and assailed with revilings, and especially pierced in the side.
 *Troparion:* When Joseph saw Thy weeping Mother, O my Christ, hearing her painful words, he was moved with compassion, and wept with her, and made haste quickly to ask for Thine immaculate Body.  
 *Both now:*  
 *Theotokion:* Looking upon Thy commandment, Pilate grants Thy divine Body; and taking It down from the Tree with Nicodemus, Joseph bowed toward the earth, and the earth shook, and Hades surrendered its dead in haste.  
-*Ode 4. Heirmos: Foreseeing Thy divine...*  
+*Ode 4. Irmos: Foreseeing Thy divine...*  
 *Troparion:* Embracing Thee, O all-blameless one, she kissed the wounds of Thine immaculate members, saying: "I will die with Thee, for I cannot bear, O Child, to behold the pouring forth of Thine all-pure blood!"  
 *Troparion:* Receiving Thee, she that bore Thee laid Thee upon her knees, O Christ, and weeping, kissed Thy hands, wiping away from Thy side the dripping divine blood, O Master!  
 *Glory:*  
 *Troparion:* Kissing the speechless mouth, she that bore Thee, O Christ, pressed Thee to herself and weeping, kissed Thee, both man and God!  
 *Both now:*  
 *Theotokion:* The Persian kings brought Thee gifts, O Master, worshipping Thee as God; but now Nicodemus brings burial ointments, O Child, as for a mortal! How shall I bury Thee, O my Christ?  
-*Ode 5. Heirmos: Rising early unto Thee...*  
+*Ode 5. Irmos: Rising early unto Thee...*  
 *Troparion:* "I cannot bear, O Child, to hold Thee breathless, Whom I long held playing as a babe in my arms! If Thou descendest unto Adam into Hades, I also will descend with Thee, to learn Thy mysteries!"  
 *Troparion:* "Weep not, O Mother," Christ spoke divinely unto her that bore Him, "for thou shalt see Me risen again, and radiantly proclaiming 'Rejoice!' unto thee, and raising up Adam with Eve!"  
 *Glory:*  
 *Troparion:* "How shall I endure, O Child, the pains of my womb, kissing Thy face which gazed from the Tree, which formerly I saw shining with beautiful comeliness, and enlightening the blind by Thy divine behest?"  
 *Both now:*  
 *Theotokion:* "Shall I rather go down to see Thy glory in Hades, O my Son, and ascend again? For I cannot bear to hold Thy lifeless body motionless, and to kiss Thy wounded members!"  
-*Ode 6. Heirmos: Held fast, but not consumed...*  
+*Ode 6. Irmos: Held fast, but not consumed...*  
 *Troparion:* "How hast thou denied the Savior, O Peter, Whom thou didst confess as Christ, the Son of the living God, and hast left Him alone upon the Tree, crucified, without breath and without form; neither hast thou made haste quickly to hide His Body in a tomb?" the pure Mother wept and spoke.  
 *Troparion:* "Give me a word, O sweetest Word and Teacher!" the pure one cried unto Thee with weeping; "I cannot bear to lay Thee in the tomb without breath, O my Son, Who art free among the dead! Behold how Thine own Mother weeps without ceasing; for a burning sword has pierced my heart!"  
 *Glory:*

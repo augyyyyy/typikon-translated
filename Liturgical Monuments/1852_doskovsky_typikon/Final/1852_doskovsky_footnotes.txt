@@ -220,7 +220,7 @@
 
 [^109]: The ceremonial unction with blessed oil (*помазованіе елеемъ*) from the lamp of the feast, administered to the faithful at the conclusion of Matins (or following the Gospel) during the chanting of the Eothinon sticheron, after which the First Hour is read in the narthex.
 
-[^110]: The rubrics governing Afterfeasts (*Попразднство / Внутрь праздника*) falling on Sunday: combining the Sunday Resurrection office with the Afterfeast and a simple saint, including the replacement of the Axion Estin (*Достойно есть*) with the Festal Zadostoinik (9th Ode Heirmos and Refrain).
+[^110]: The rubrics governing Afterfeasts (*Попразднство / Внутрь праздника*) falling on Sunday: combining the Sunday Resurrection office with the Afterfeast and a simple saint, including the replacement of the Axion Estin (*Достойно есть*) with the Festal Zadostoinik (9th Ode Irmos and Refrain).
 
 [^111]: The Christological Entrance response clauses (*Входное*) at the Divine Liturgy during Afterfeasts of Dominical Feasts, replacing the standard Sunday refrain with the festal mystery: *"Who wast crucified in the flesh"* (*плотію распныйся*) or *"Who wast born of a Virgin"* (*Рождейся отъ Дѣвы*).
 
@@ -236,7 +236,7 @@
 
 [^117]: The distribution of troparia and kontakia at the Little Hours on the Apodosis of a feast falling on a Sunday: the Resurrection Troparion is chanted first, followed at "Glory" by the troparion of the feast; following the Lord's Prayer ("Our Father..."), the Resurrection Kontakion and the Festal Kontakion are alternated across the 1st, 3rd, 6th, and 9th Hours.
 
-[^118]: The liturgical substitution at the Divine Liturgy on the Apodosis of a feast on Sunday: in place of the customary hymn to the Mother of God, the *Axion Estin* (*Достойно есть*), there is chanted the Festal Zadostoinik, consisting of the Heirmos of the 9th Ode of the festal canon.
+[^118]: The liturgical substitution at the Divine Liturgy on the Apodosis of a feast on Sunday: in place of the customary hymn to the Mother of God, the *Axion Estin* (*Достойно есть*), there is chanted the Festal Zadostoinik, consisting of the Irmos of the 9th Ode of the festal canon.
 
 [^119]: The Feast of the Temple Patron (*Храмъ свята́го*) falling on a Sunday: celebrated with the complete solemnity of an All-Night Vigil harmonized with the Sunday Resurrection office, with the distinctive rubric that at Matins the Prokeimenon, the Gospel, and the post-Gospel Sticheron are taken exclusively from the Temple patron rather than the Resurrection cycle.
 
@@ -252,7 +252,7 @@
 
 [^125]: The Compline order on weekdays: the sequence of patronal and daily troparia is determined by the church dedication (Christ/Theotokos vs. Saint), followed by the ancient Ruthenian Compline petitions: *"O God of our fathers..."* (*Боже отецъ нашихъ*), *"Who in all the world..."* (*Иже во всемъ мірѣ*), the Kontakion of the Departed (*"With the saints give rest..."*), and the Theotokion.
 
-[^126]: The Matins canon rubrics on weekdays for a Simple Saint: both Octoechos canons are combined with their Heirmos to 8, and the Saint's canon to 4; the Katavasia (the Heirmos of the saint's canon) is chanted only after Odes 3, 6, 8, and 9, rather than after every individual ode.
+[^126]: The Matins canon rubrics on weekdays for a Simple Saint: both Octoechos canons are combined with their Irmos to 8, and the Saint's canon to 4; the Katavasia (the Irmos of the saint's canon) is chanted only after Odes 3, 6, 8, and 9, rather than after every individual ode.
 
 [^127]: The distribution of troparia and kontakia at the Little Hours on weekdays: the commemorations are apportioned sequentially among the Day (1st Hour), the Saint (3rd and 9th Hours), and the Temple Patron (6th Hour), maintaining daily liturgical continuity.
 
@@ -264,7 +264,7 @@
 
 [^131]: The liturgical priority of scriptural readings on Saturdays: when a saint with an appointed service falls on a Saturday, the Saint's Epistle, Gospel, Prokeimenon, and Communion Hymn precede the daily Saturday pericopes, reversing the ordinary weekday sequence.
 
-[^132]: The order for a Saint "sung to six" (marked with ⁘ in the Horologion) on weekdays: 6 stichera are chanted to the saint at "Lord, I have cried", the Martyria are omitted from the Octoechos canons at Matins, and the Katavasia (the Heirmos of the saint's canon) is chanted after Odes 3, 6, 8, and 9.
+[^132]: The order for a Saint "sung to six" (marked with ⁘ in the Horologion) on weekdays: 6 stichera are chanted to the saint at "Lord, I have cried", the Martyria are omitted from the Octoechos canons at Matins, and the Katavasia (the Irmos of the saint's canon) is chanted after Odes 3, 6, 8, and 9.
 
 [^133]: The weekday order for a Saint having a Polyeleos (*О святыхъ имущихъ полѵелей*): the Octoechos is completely suppressed in favor of the Anthologion or Menaion; *Blessed is the man* (the first Kathisma of the Psalter) is appointed at Vespers on Sunday evening and throughout the week; and the Theotokion at "Now and forever" at "Lord, I have cried" is taken as the Dogmatikon in the tone of the Saint's Doxastikon (or the outgoing Sunday tone on Friday eve).
 
@@ -280,9 +280,9 @@
 
 [^139]: The rubric for Dominical and Theotokos Feasts falling on weekdays incorporates the full ceremonial apparatus set forth on leaf 91 (Cohort 5), specifying that for Feasts of the Theotokos, the Typika and Beatitudes (Odes 3 and 6) are sung at the Divine Liturgy rather than festal antiphons.
 
-[^140]: The Katavasia assignment during a weekday Afterfeast: the Heirmos of the saint's canon is chanted as Katavasia after Odes 3, 6, 8, and 9; the typographical error in the 1852 text citing "д҃" (the 4th) for the Little Hours is noted as referring to the 6th or 9th Hour alternation.
+[^140]: The Katavasia assignment during a weekday Afterfeast: the Irmos of the saint's canon is chanted as Katavasia after Odes 3, 6, 8, and 9; the typographical error in the 1852 text citing "д҃" (the 4th) for the Little Hours is noted as referring to the 6th or 9th Hour alternation.
 
-[^141]: The Ruthenian liturgical custom regarding the Divine Liturgy during Afterfeasts on weekdays: distinguishing between Afterfeasts of Dominical Feasts (where some traditions chant festal antiphons until the Apodosis) and Afterfeasts of the Theotokos (which retain daily antiphons/Beatitudes), with the 9th Ode Heirmos and festal refrain universally replacing the *Axion Estin* (*Достойно есть*).
+[^141]: The Ruthenian liturgical custom regarding the Divine Liturgy during Afterfeasts on weekdays: distinguishing between Afterfeasts of Dominical Feasts (where some traditions chant festal antiphons until the Apodosis) and Afterfeasts of the Theotokos (which retain daily antiphons/Beatitudes), with the 9th Ode Irmos and festal refrain universally replacing the *Axion Estin* (*Достойно есть*).
 
 [^142]: The concurrence of an Afterfeast with a Polyeleos Saint on a weekday: stichera at "Lord, I have cried" are set to 8 (3 Feast + 5 Saint), and at Matins the Polyeleos and Megalynarion are chanted for the saint, followed by the Festal Sessional Hymn and Graduals of Tone 4.
 
@@ -400,7 +400,7 @@
 
 [^199]: The rubrics governing the Feast of the Annunciation of the Most Holy Theotokos (March 25) when coinciding with the 3rd (Veneration of the Cross), 4th (St. John Climacus), or 5th (St. Mary of Egypt) Sunday of Great Lent: on Saturday afternoon Little Vespers is chanted according to the Triodion, followed at night by Great Vespers with Litiya and an All-Night Vigil uniting the Sunday Resurrectional and festal propers.
 
-[^200]: Liturgical order of the Divine Liturgy when the Annunciation coincides with a Lenten Sunday: the Divine Liturgy of St. Basil the Great is celebrated without alteration; the festal heirmos of Ode 9, *As of an animate ark* (*Ꙗ҆́кѡ ѡ҆дꙋшевле́ннꙋ*), replaces the megalynarion *In thee rejoices* (*О тебѣ̀ ра́дꙋется*); on the 3rd Sunday of Lent (Veneration of the Cross), the hymn *Thy Cross do we adore* (*Крестꙋ̀ Твое́мꙋ*) replaces the Trisagion.
+[^200]: Liturgical order of the Divine Liturgy when the Annunciation coincides with a Lenten Sunday: the Divine Liturgy of St. Basil the Great is celebrated without alteration; the festal irmos of Ode 9, *As of an animate ark* (*Ꙗ҆́кѡ ѡ҆дꙋшевле́ннꙋ*), replaces the megalynarion *In thee rejoices* (*О тебѣ̀ ра́дꙋется*); on the 3rd Sunday of Lent (Veneration of the Cross), the hymn *Thy Cross do we adore* (*Крестꙋ̀ Твое́мꙋ*) replaces the Trisagion.
 
 [^201]: Annunciation occurring on fasting weekdays (Tuesday through Friday) of the 4th, 5th, or 6th Week of Great Lent: if falling on Wednesday or Friday, Vespers on the Eve is celebrated without a Kathisma, including three Old Testament readings (Genesis 28:10–17, Ezekiel 43:27–44:4, and Proverbs 9:1–11), concluding with *Let my prayer be set forth*, three great prostrations, and the Liturgy of the Presanctified Gifts; if falling on Tuesday or Thursday (without a Presanctified Liturgy on the Eve), Great Compline with Litiya and Vigil prayers is sung before sunrise, followed by Matins and the Divine Liturgy of St. John Chrysostom celebrated in conjunction with Vespers.
 
@@ -466,7 +466,7 @@
 
 [^232]: The Canticles of Moses (*Пѣсни Моѵсеовы*) and the distribution of canons during Great Lent: the nine Biblical Odes from the Psalter are chanted in full, interweaving the canons of the Octoechos, Menaion, and the Triodion triodia by St. Joseph the Hymnographer and St. Theodore the Studite. Doskovsky explicitly preserves the comparative typikon gloss noting that under the Greek Typika (*по греческимъ тѵпикомъ*), the Octoechos is suppressed entirely on Lenten weekdays in favor of the Menaion and Triodion.
 
-[^233]: The weekly Katavasia schema for Lenten weekdays: because full festive Katavasias are not sung, the heirmos of the concluding Ode of the Triodion serves as the Katavasia. Doskovsky outlines the precise Ode distribution: Monday (Odes 1, 3, 6, 8, 9), Tuesday (2, 3, 6, 8, 9), Wednesday (3, 6, 8, 9), Thursday (4, 6, 8, 9), Friday (3, 5, 6, 8, 9), and Saturday (3, 6, 7, 8, 9).
+[^233]: The weekly Katavasia schema for Lenten weekdays: because full festive Katavasias are not sung, the irmos of the concluding Ode of the Triodion serves as the Katavasia. Doskovsky outlines the precise Ode distribution: Monday (Odes 1, 3, 6, 8, 9), Tuesday (2, 3, 6, 8, 9), Wednesday (3, 6, 8, 9), Thursday (4, 6, 8, 9), Friday (3, 5, 6, 8, 9), and Saturday (3, 6, 7, 8, 9).
 
 [^234]: The Lenten First Hour joined immediately to Matins: characterized by the omission of the Kathisma on Clean Monday, the solemn chanting in the center of the church of the 6th Tone Prokeimenon *In the morning hear my voice, O my King and my God* (*Заутра услыши гласъ мой*) accompanied by solemn genuflections to the earth, the chanted biblical verses *Order my steps according to Thy word*, and the final 16 prostrations with the Prayer of St. Ephrem.
 
@@ -554,7 +554,7 @@
 
 [^276]: Paschal Matins is dominated by the Golden Paschal Canon of Saint John of Damascus in Tone 1 (*Voskreseniya den*). At each ode, the celebrant censes the entire church and greets the faithful with the joyful Paschal acclamation: *Christ is risen!* (*Khristos voskrese!*), to which they respond: *Indeed He is risen!* (*Voistynu voskrese!*). At the conclusion of the Paschal Stichera (*Paskha sviashchennaya*), the liturgical Kiss of Peace (*Khristosovaniye*) is exchanged, during which the faithful venerate the Holy Cross, the Gospel, and the icons, and receive the pastoral blessing.
 
-[^277]: The Paschal Divine Liturgy of Saint John Chrysostom is celebrated with special Paschal Antiphons and the baptismal hymn *As many of you as have been baptized into Christ* (Galatians 3:27) in place of the Trisagion. The Prologue of the Gospel of Saint John (John 1:1–17) is proclaimed in various languages, accompanied by the ringing of church bells at every verse, proclaiming the universal scope of the Gospel of the Resurrection. In place of the Megalynarion *It is truly right*, the Paschal Heirmos *The angel cried unto her that is full of grace* (*Angel vopiyashe*) is sung. At the conclusion of the Liturgy, the special Paschal Bread (*Artos*) and Easter foods (dairy, eggs, and meats) are solemnly blessed.
+[^277]: The Paschal Divine Liturgy of Saint John Chrysostom is celebrated with special Paschal Antiphons and the baptismal hymn *As many of you as have been baptized into Christ* (Galatians 3:27) in place of the Trisagion. The Prologue of the Gospel of Saint John (John 1:1–17) is proclaimed in various languages, accompanied by the ringing of church bells at every verse, proclaiming the universal scope of the Gospel of the Resurrection. In place of the Megalynarion *It is truly right*, the Paschal Irmos *The angel cried unto her that is full of grace* (*Angel vopiyashe*) is sung. At the conclusion of the Liturgy, the special Paschal Bread (*Artos*) and Easter foods (dairy, eggs, and meats) are solemnly blessed.
 
 [^278]: The ancient Byzantine and Ruthenian rubric prescribes that the Royal Doors and deacon's doors of the iconostasis remain open continuously throughout the entirety of Bright Week, day and night, including during the communion of the clergy in the sanctuary. This venerable custom manifests that through Christ's Resurrection and triumph over Hades, the veil of the temple is rent in twain, death is overcome, and the gates of the heavenly Paradise are thrown open unceasingly unto all believers.
 
@@ -568,7 +568,7 @@
 
 [^283]: On Wednesday of the Sixth Week after Pascha, the Apodosis (Apodosis, Church Slavonic *Otdaniye*) of Pascha is observed. The entire liturgical cycle of Pascha—Vespers, Matins with the Golden Canon, and the Divine Liturgy—is repeated in its full festal splendor with open Royal Doors and the Dismissal with the Cross. At the conclusion of the Divine Liturgy, the *Plashchanytsia* is solemnly removed from the Holy Altar Table, where it has rested since the night of Great Saturday, and returned to the church vestry.
 
-[^284]: The Great Feast of the Ascension of Our Lord Jesus Christ (*Vozneseniye Hospodne*) occurs on the fortieth day after Pascha. At the Divine Liturgy, the proper festal antiphons are sung, and the Ninth Ode Heirmos, *Thou Who art higher than mind and beyond comprehension, Mother of God* (*Tia pache uma*), replaces *It is truly right*. The feast has an afterfeast of eight days, concluding with its Apodosis on Friday of the Seventh Week after Pascha.
+[^284]: The Great Feast of the Ascension of Our Lord Jesus Christ (*Vozneseniye Hospodne*) occurs on the fortieth day after Pascha. At the Divine Liturgy, the proper festal antiphons are sung, and the Ninth Ode Irmos, *Thou Who art higher than mind and beyond comprehension, Mother of God* (*Tia pache uma*), replaces *It is truly right*. The feast has an afterfeast of eight days, concluding with its Apodosis on Friday of the Seventh Week after Pascha.
 
 [^285]: The Seventh Sunday after Pascha commemorates the 318 Holy God-Bearing Fathers of the First Ecumenical Council of Nicaea (325 AD), who defended the divinity of the Son and formulated the first seven articles of the Nicene Creed. At the Divine Liturgy, the customary Sunday Prokeimenon is replaced by the Canticle of the Fathers from Daniel 3:26: *Blessed art Thou, O Lord, the God of our fathers, and praised and glorified is Thy name unto the ages* (*Blahosloven yesi, Hospodi Bozhe otets nashykh*).
 

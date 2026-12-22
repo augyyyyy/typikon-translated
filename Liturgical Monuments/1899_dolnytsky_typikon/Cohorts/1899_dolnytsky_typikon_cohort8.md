@@ -32,10 +32,10 @@ Epistle and Gospel of the Saturday after the Exaltation (the pericope of the day
 
 **Sunday after the Exaltation**
 **At the Liturgy**
-1. Prokimenon and Alleluia of the Feast.
+1. Prokeimenon and Alleluia of the Feast.
 2. Epistle and Gospel of the Sunday after the Exaltation.
 3. Kinonikon: *Praise the Lord* and of the Feast.[^270]  
-*Note.* If a Polyeleos Saint occurs, there is the Troparion: Resurrectional, and of the Feast, and of the Saint; Kontakion: Resurrectional, *Glory...* of the Saint, *Now and forever...* of the Feast. Prokimenon and Alleluia: Resurrectional of the Tone, and of the Saint. Epistle and Gospel of the Sunday after the Exaltation, then of the Saint. Kinonikon: *Praise the Lord*, and of the Saint.[^271]
+*Note.* If a Polyeleos Saint occurs, there is the Troparion: Resurrectional, and of the Feast, and of the Saint; Kontakion: Resurrectional, *Glory...* of the Saint, *Now and forever...* of the Feast. Prokeimenon and Alleluia: Resurrectional of the Tone, and of the Saint. Epistle and Gospel of the Sunday after the Exaltation, then of the Saint. Kinonikon: *Praise the Lord*, and of the Saint.[^271]
 
 **At the Apodosis of the Feast of the Exaltation**
 **The Removal of the Precious Cross from the Tetrapod**
@@ -111,13 +111,13 @@ If, however, there is no Vigil, then at Compline after the Trisagion, the Kontak
 **At Matins**
 1. At *God is the Lord*: Troparion of the Earthquake twice, *Glory...* of the Saint, *Now and forever...* of the Earthquake.
 2. After the Kathismata, all Sessional Hymns of the Saint only.
-3. Polyeleos of the Saint, then Megalynarion and Sessional Hymn of the Saint; Anavathmoi: 1st Antiphon of Tone 4; Prokimenon, Alleluia, Gospel, and Sticheron after Psalm 50 of the Saint only.
+3. Polyeleos of the Saint, then Megalynarion and Sessional Hymn of the Saint; Anavathmoi: 1st Antiphon of Tone 4; Prokeimenon, Alleluia, Gospel, and Sticheron after Psalm 50 of the Saint only.
 
 ---
 
 === LEAF p150 ===
 
-4. Two Canons: of the Earthquake with the Heirmos on 6, and of the Saint on 8. Katavasia: *I shall open my mouth...* After Ode 3, Kontakion-Ikos and Sessional Hymn of the Earthquake, *Glory... Now and forever...* of the Saint. After Ode 6, Kontakion-Ikos of the Saint. After Ode 9, Exapostilarion of the Saint twice, *Glory... Now and forever...* of the Earthquake.
+4. Two Canons: of the Earthquake with the Irmos on 6, and of the Saint on 8. Katavasia: *I shall open my mouth...* After Ode 3, Kontakion-Ikos and Sessional Hymn of the Earthquake, *Glory... Now and forever...* of the Saint. After Ode 6, Kontakion-Ikos of the Saint. After Ode 9, Exapostilarion of the Saint twice, *Glory... Now and forever...* of the Earthquake.
 5. At the Praises, Stichera of the Saint only on 4, *Glory...* of the Saint, *Now and forever...* of the Earthquake.  
 After the Doxology, Troparion of the Saint, *Glory... Now and forever...* of the Earthquake.
 
@@ -126,7 +126,7 @@ Troparion of the Earthquake, *Glory...* of the Saint; Kontakia alternating: at t
 
 **At the Liturgy**
 1. After the Entrance, Troparion of the Earthquake, then of the Saint; Kontakion of the Earthquake, *Glory...* of the Saint, *Now and forever...*: *Steadfast Protectress of Christians...*
-2. Prokimenon, Epistle, Alleluia, Gospel, and Kinonikon first of the Earthquake, then of the Saint.[^274]
+2. Prokeimenon, Epistle, Alleluia, Gospel, and Kinonikon first of the Earthquake, then of the Saint.[^274]
 
 **B. On Sunday**
 If October 26 occurs on Sunday, then at Great Vespers the entire service is chanted according to the rule of a Vigil Saint on Sunday, with this exception, however, that at *Lord, I have cried* we do not chant the Stichera of the Earthquake, but only Resurrectional 4, and of the Saint 6; *Glory...* of the Saint, *Now and forever...* 1st Theotokion of the Tone. All Old Testament Readings of the Saint only. At the Litiya, Aposticha, and Blessing of the Loaves, all as on weekdays. At Matins, all according to the rule of a Vigil Saint on Sun-
@@ -135,7 +135,7 @@ If October 26 occurs on Sunday, then at Great Vespers the entire service is chan
 
 === LEAF p151 ===
 
--day; only the Canons: Resurrectional with the Heirmos on 4, and of the Earthquake on 4, and of the Saint on 6. After Ode 3, Kontakion-Ikos and Sessional Hymn of the Saint; after Ode 6, Resurrectional Kontakion-Ikos; after Ode 9, Resurrectional Exapostilarion, *Glory...* of the Saint, *Now and forever...* of the Earthquake.
+-day; only the Canons: Resurrectional with the Irmos on 4, and of the Earthquake on 4, and of the Saint on 6. After Ode 3, Kontakion-Ikos and Sessional Hymn of the Saint; after Ode 6, Resurrectional Kontakion-Ikos; after Ode 9, Resurrectional Exapostilarion, *Glory...* of the Saint, *Now and forever...* of the Earthquake.
 
 **At the Hours**
 At all, Resurrectional Troparion, then *Glory...* at the 1st and 6th of the Earthquake, at the 3rd and 9th of the Saint; and Kontakia alternating, that is, at the 1st and 6th of the Earthquake, at the 3rd and 9th of the Saint.[^275]
@@ -179,7 +179,7 @@ We celebrate an All-Night Vigil, and chant *Blessed is the man*; and the entire 
 **At Great Vespers**
 1. Kathisma *Blessed is the man*, according to the Typikon the 1st Antiphon.
 2. At *Lord, I have cried*, 6 Stichera: to the Saint [Catherine] 3, and to the Saint [Mercurius] 3; *Glory...* of the Saint [Catherine], *Now and forever...* of the Feast.
-3. After the Prokimenon, 3 Old Testament Readings of the Saint.
+3. After the Prokeimenon, 3 Old Testament Readings of the Saint.
 4. Aposticha of the Feast, with the Doxastikon of the Saint.
 5. Troparion of the Saint [Catherine], *Glory...* of the Saint [Mercurius], *Now and forever...* of the Feast.[^281]
 
@@ -194,7 +194,7 @@ After the Canon, Kontakion of the Saint [Catherine], *Glory... Now and forever..
 
 === LEAF p155 ===
 
-3. Three Canons: of the Feast with the Heirmos on 4, and of the Saint [Catherine] on 6, and of the Saint [Mercurius] on 4. Katavasia of the Feast: *Christ is born...* After Ode 3, Kontakion and Sessional Hymn of the Saint [Mercurius], *Glory...* of the Saint [Catherine], *Now and forever...* of the Feast. After Ode 6, Kontakion-Ikos of the Saint [Catherine]. After Ode 9, Exapostilarion of the Saint [Catherine], *Glory...* of the Saint [Mercurius], *Now and forever...* of the Feast.
+3. Three Canons: of the Feast with the Irmos on 4, and of the Saint [Catherine] on 6, and of the Saint [Mercurius] on 4. Katavasia of the Feast: *Christ is born...* After Ode 3, Kontakion and Sessional Hymn of the Saint [Mercurius], *Glory...* of the Saint [Catherine], *Now and forever...* of the Feast. After Ode 6, Kontakion-Ikos of the Saint [Catherine]. After Ode 9, Exapostilarion of the Saint [Catherine], *Glory...* of the Saint [Mercurius], *Now and forever...* of the Feast.
 4. At the Praises, 6 Stichera: of the Saint [Catherine] 3, and of the Saint [Mercurius] 3; *Glory...* of the Saint [Catherine], *Now and forever...* of the Feast.  
 After the Great Doxology, Troparion of the Saint [Catherine], *Glory...* of the Saint [Mercurius], *Now and forever...* of the Feast.
 
@@ -203,7 +203,7 @@ At all, Troparion of the Feast, then *Glory...* at the 1st and 6th of the Saint 
 
 **At the Liturgy**
 After the Entrance, Troparion of the Feast, and of the Saint [Catherine], and of the Saint [Mercurius]; then Kontakion of the Saint [Catherine], *Glory...* of the Saint [Mercurius], *Now and forever...* of the Feast.  
-Prokimenon, Epistle, Alleluia, and Gospel for both Saints together. Kinonikon of the Feast and of the Saints. — If, however, the Epistle and Gospel of the day also are taken, then the Prokimenon and Alleluia are first of the Feast, then of the Saints; and the Epistle and Gospel first of the day, then of the Saints.
+Prokeimenon, Epistle, Alleluia, and Gospel for both Saints together. Kinonikon of the Feast and of the Saints. — If, however, the Epistle and Gospel of the day also are taken, then the Prokeimenon and Alleluia are first of the Feast, then of the Saints; and the Epistle and Gospel first of the day, then of the Saints.
 
 **B. On Sunday**
 If November 24 occurs on Sunday, the service of St. Mercurius is taken at Compline, or transferred to another

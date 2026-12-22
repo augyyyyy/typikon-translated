@@ -126,9 +126,9 @@ Gabriel was sent unto the Virgin Mary, and announced unto her the ineffable joy,
 
 Gabriel announces good tidings unto her that is full of grace today: Rejoice, unwedded Mother, who hast not known wedlock! Marvel not at my strange aspect, nor be affrighted, for I am an Archangel. The serpent deceived Eve of old; but now I announce good tidings of joy unto thee, and thou shalt remain incorrupt, and shalt bear the Lord, O most pure one!
 
-*Canon of the Feast, the heirmoi twice, and the troparia unto 12. Katavasia of the Feast, both choirs together. And where there is a triodion, there we sing the Canon of the Feast with the heirmos unto 6, and the triodion unto 8. Katavasia: the heirmos of the Triodion, both choirs together. The Canon, the composition of Lord Theophanes,[^347] the acrostic whereof is according to the alphabet, unto the 9th Ode.*
+*Canon of the Feast, the irmoi twice, and the troparia unto 12. Katavasia of the Feast, both choirs together. And where there is a triodion, there we sing the Canon of the Feast with the irmos unto 6, and the triodion unto 8. Katavasia: the irmos of the Triodion, both choirs together. The Canon, the composition of Lord Theophanes,[^347] the acrostic whereof is according to the alphabet, unto the 9th Ode.*
 
-*Ode 1, Tone 4. Heirmos:*
+*Ode 1, Tone 4. Irmos:*
 
 I shall open my mouth, and it will be filled with the Spirit, and I shall pour forth a word unto the Queen Mother, and I shall appear radiantly keeping festival, and rejoicing I shall sing her wonders.
 
@@ -149,7 +149,7 @@ Thou thinkest that I speak deceitfully, as I suppose; and I rejoice beholding th
 === LEAF p156 ===
 Take courage, O Sovereign Lady, for when God wills, even most marvelous things are easily accomplished.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Establish thy singers spiritually, O Birthgiver of God, living and unstinting fountain, who have formed a choir for thee; and in thy divine glory vouchsafe them crowns of glory.
 
@@ -177,7 +177,7 @@ The Word of God is now come down upon earth; the angel stood before the Virgin, 
 
 The Archistrategos Gabriel was sent from heaven by God; swiftly he stood before the animate city, speaking clearly unto her: Thou shalt receive the Creator in thy womb, O Virgin, and shalt bear Him unchanged in the flesh. Therefore am I sent to announce unto thee the strange birth, O pure one, and I stand crying unto thee: Rejoice, Bride unwedded!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 He Who sits in glory upon the throne of the Godhead, upon a light cloud, Jesus the most divine is come, by an incorrupt hand, and has saved them that cry: Glory, O Christ, to Thy power!
 
@@ -201,7 +201,7 @@ Illumined by the radiance of God the Ruler of all, O preacher of truth, speak th
 
 With fear as a servant before a queen, with trembling, O Maiden, do I now stand, being in awe to gaze upon thee. For as the rain upon the fleece,[^351] the Father's Word shall descend upon thee, as He was well pleased.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 All things were amazed at thy divine glory: for thou, O Virgin who hast not known wedlock, didst hold in thy womb the God Who is over all, and didst bear the timeless Son, Who grants peace unto all that sing thy praise.
 
@@ -221,7 +221,7 @@ He Whom nothing can contain and Whom none can see, how can He dwell in a virgin'
 
 Unto thy forefather David He promised to seat of the fruit of thy womb upon the throne of his kingdom;[^352] and the beauty of Jacob He chose as His own spiritual dwelling-place.[^353]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Prefiguring the three-day burial, the Prophet Jonah cried out, praying in the sea monster: Deliver me from corruption, O Jesus, King of powers!
 
@@ -265,7 +265,7 @@ Rejoice, through whom creation is renewed;
 Rejoice, through whom we worship the Creator!
 Rejoice, Bride unwedded!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The God-wise ones did not worship creation rather than the Creator,[^355] but having manfully trampled down the threat of fire, they rejoiced, singing: Blessed art Thou, the highly hymned Lord and God of our fathers!
 
@@ -289,7 +289,7 @@ As a radiant candlestick and a God-fashioned bridal-chamber do I now behold thee
 === LEAF p159 ===
 ...human nature!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Give ear, O Maiden, pure Virgin; let Gabriel declare the ancient and true counsel of the Most High: be thou prepared for the reception of God; for through thee He Whom nothing can contain has lived with men. Therefore also rejoicing I cry aloud: Bless the Lord, all ye works of the Lord!
 
@@ -319,11 +319,11 @@ Thou appearest unto me as a speaker of truth, said the Virgin: for thou art come
 
 *O earth, announce good tidings of great joy; praise the glory of God, ye heavens!*
 
-*Then the Heirmos:*
+*Then the Irmos:*
 
 *As the animate ark of God...*
 
-*In like manner the 2nd choir sings the Refrain and the Heirmos;...*
+*In like manner the 2nd choir sings the Refrain and the Irmos;...*
 
 === LEAF p160 ===
 *...and unto the remaining troparia of the Feast, the same Refrain.*
@@ -334,7 +334,7 @@ Thou appearest unto me as a speaker of truth, said the Virgin: for thou art come
 
 *Unto the theotokia we sing the Refrain of the Feast.*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 As the animate ark of God, let no hand of the profane touch it in any wise; but let the lips of the faithful unceasingly, chanting the angel's voice unto the Birthgiver of God, cry aloud with joy: Rejoice, thou full of grace, the Lord is with thee!
 
@@ -350,7 +350,7 @@ A marvelous sign did the bush and fire show unto Moses who was initiated into sa
 
 Daniel called thee the spiritual mountain;[^357] and Isaiah the parent of God;[^358] Gideon sees thee as the fleece;[^359] and David calls thee the sanctification;[^360] and another calls thee the gate;[^361] while Gabriel cries aloud unto thee: Rejoice, thou full of grace, the Lord is with thee!
 
-*Then the Heirmos of the Triodion; and the Refrain and Heirmos of the Feast, both choirs together.*
+*Then the Irmos of the Triodion; and the Refrain and Irmos of the Feast, both choirs together.*
 
 *Exapostilarion, Podoben: "Let us go up with the disciples" (Со оу҆чени́ки):*
 

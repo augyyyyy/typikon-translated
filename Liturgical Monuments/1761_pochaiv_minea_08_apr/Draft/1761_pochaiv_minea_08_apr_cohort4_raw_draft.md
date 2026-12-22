@@ -7,7 +7,7 @@ Thessalonica honors your bonds and wounds and struggles; for ye were shown forth
 
 Without changing His nature, Christ put on the whole man from thee, O Sovereign Lady joyful in God; Whose Passion Theodulus and Agathopus steadfastly depicted, crying: All ye works of the Lord, bless ye the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 A cornerstone cut without hand from an uncut mountain—even thee, O Virgin—was Christ, Who joined together the parted natures; therefore rejoicing, we magnify thee, O Birthgiver of God.
 
@@ -53,7 +53,7 @@ A rule of faith and image of meekness, a teacher of temperance did the reality o
 
 *Canon, whose acrostic is: "I marvel at wonderworking Eutychius." By Theophanes. Tone 6:*[^21]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Traversing the deep on foot as on dry land, Israel, beholding the pursuer Pharaoh drowned, cried: Let us sing a song of victory unto God!
 
@@ -69,7 +69,7 @@ Having made thy mind the ruler, O venerable one, thou didst restrain the tyranny
 
 Having received thy Creator beyond understanding incarnate from thy seedless womb even as He willed, O pure one, thou wast truly revealed as the Sovereign Lady of creation.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
@@ -101,7 +101,7 @@ Thou wast the divine tabernacle of the Word, O only all-pure Virgin Mother, who 
 
 The undefiled ewe-lamb of the Word, the incorrupt Virgin Mother, beholding Him Who sprang without travail from her suspended upon the Cross, maternally lamenting cried: Woe is me, my Child! How sufferest Thou willingly, wishing to deliver mankind from the passions of dishonor?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Christ is my power, God and Lord, the honorable Church divinely sings, crying out with a pure mind, keeping festival in the Lord.
 
@@ -117,7 +117,7 @@ Having exalted them, Christ set the steps of thy soul upon the rock of His truth
 
 Truly unutterable and incomprehensible unto those upon earth and in heaven, O Ever-Virgin Birthgiver of God, are the mysteries of thy divinely becoming childbearing.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 With Thy divine light, O Good One, illumine with love, I pray, the souls of those who awake early unto Thee, that they may know Thee, O Word of God, the true God, Who callest them from the gloom of sins.
 
@@ -134,7 +134,7 @@ Thy soul was filled with divine waters, O father; it truly poured forth rivers o
 
 Save those who from the soul confess thee as the Birthgiver of God, O good and well-famed one; for we have acquired thee as an invincible protection, who art truly the Birthgiver of God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Beholding the sea of life surging with the storm of temptations, fleeing unto Thy calm haven I cry unto Thee: Lead up my life from corruption, O Most Merciful One!
 
@@ -154,7 +154,7 @@ O all-pure, tenderhearted Sovereign Lady, who didst bear for mankind the Helmsma
 
 All ye people singing faithfully, with love let us call divine Eutychius blessed, as a great shepherd, and minister, and all-wise teacher, and expeller of heresies; for he prays unto the Lord for us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Angel indeed made the furnace drop dew for the venerable youths, while the command of God consuming the Chaldeans persuaded the tormentor to cry: Blessed art Thou, O God of our fathers!
 
@@ -171,7 +171,7 @@ The streams of thy tears, O father, quenched the fiery burning of carnal pleasur
 We men have known thee, O all-undefiled one and Ever-Virgin Mother, as salvation; for the Son Who is inseparable from the bosom of the Father took flesh from thee; therefore blessed art thou unto generations of generations.
 
 === LEAF p36 === (Fol. 17v)
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Out of the flame Thou didst pour forth dew for the venerable ones, and the sacrifice of the righteous one Thou didst consume with water; for Thou doest all things, O Christ, only by willing; Thee do we exalt unto all ages.
 
@@ -191,7 +191,7 @@ The one nature of the Trinity, the innumerable power surpassing all times and th
 
 In giving birth thou didst escape travail, O pure one, and having given birth thou didst again remain a Virgin; for Jesus, God and man, makes thee Mother of God; Whom we exalt unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 It is impossible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O all-pure one, the incarnate Word was revealed unto men, Whom magnifying together with the heavenly hosts, we call thee blessed.
 
@@ -232,7 +232,7 @@ Rejoice, unburnt bush, [who didst bear] the Angel of Great Counsel; rejoice, O t
 When the ewe-lamb and undefiled Sovereign Lady beheld her Lamb upon the Cross having neither form nor comeliness: Woe is me! she cried, lamenting: Whither has Thy beauty departed, O Sweetest One? Where is Thy majesty? Where is the shining grace of Thy form, O my most beloved Son?
 
 *Canon, Tone 8.*  
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Let us send up a hymn, ye people, unto our marvelous God, Who delivered Israel from bondage, singing a song of victory and crying: Let us sing unto Thee, the only Master!
 
@@ -249,7 +249,7 @@ Taking thy cross upon thy shoulders, Thou didst forsake earthly beauties unto th
 
 Having thy protection as a weapon, and a firm haven, and a wall, and a stronghold, and a divine foundation, and a bridge, and a shelter, O Bride of God, we are delivered from all perils.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 There is none holy as the Lord, and none righteous as our God, Whom all creation hymns: there is none righteous above Thee, O Lord.
 
@@ -281,7 +281,7 @@ As a Virgin and the only one among women, who didst bear God in the flesh withou
 
 The ewe-lamb, beholding her Lamb and Shepherd and Deliverer upon the Cross, cried out weeping, and bitterly lamenting exclaimed: The world indeed rejoices, receiving deliverance through Thee; but my womb burns, beholding Thy crucifixion, which Thou endurest for the tender mercy of Thy loving-kindness, O longsuffering Lord, abyss of mercy, and inexhaustible fountain; have compassion and grant remission of transgressions unto those who hymn Thy divine Passion in faith!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 From the overshadowed mountain—the only Birthgiver of God—the prophet divinely foresaw Thee about to become incarnate, O Word, and with fear he glorified Thy power.
 
@@ -297,7 +297,7 @@ Armed with the spiritual sling, as another Goliath thou didst cast down the prou
 
 Hope and protection of the world, O Birthgiver of God, pray unto Him Who was incarnate of thee on behalf of thy servants; for having acquired thee as a holy place of propitiation, we are delivered from sin.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 O Thou Who hast enlightened the ends of the earth from the night of ignorance by the knowledge of God, illumine me with the dawn of Thy love for mankind, O Lord!
 
@@ -316,7 +316,7 @@ Having conceived the heavenly Master in thy womb...
 === LEAF p40 === (Fol. 19v)
 ...O all-undefiled one, thou wast higher than the heavens and all creation.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Grant me a radiant robe, Thou Who clothest Thyself with light as with a garment, O Most Merciful Christ our God!
 
@@ -332,7 +332,7 @@ Having put to death the carnal pleasures, thou didst live in the Spirit; and rai
 
 In thy womb, in time, beyond all speech, O Ever-Virgin, thou didst conceive the Word, God the Word, Who shone forth timelessly from the Father.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 Thou Who didst dew the youths in the furnace, and didst preserve after childbearing the Virgin who bare Thee: Blessed art Thou, O God of our fathers!
 
@@ -348,7 +348,7 @@ Clothed worthily, thou didst enter into the bridal chamber of the Kingdom on hig
 
 The heavenly hosts worthily attend thee as the Mother of the Life of all, and hymn thee, O Sovereign Lady, as the protection of our souls.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The God-proclaiming youths in the furnace, trampling the flame together with the fire, sang: Bless the Lord, all ye works of the Lord!
 

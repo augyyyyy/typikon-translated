@@ -9,7 +9,7 @@
 
 *Both now:* Cruelly engulfed in the deep of sorrows and by the tempest of immeasurable tribulations, stretch forth to me the hand of salvation, and lead me forth from the depth of evils, O Lady.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Theotokos, thou living and plentiful fountain: spiritually establish those united as a choir who sing thy praises; and in thy divine glory, vouchsafe unto them crowns of glory.*
 
 *Troparion 1:* Thou sprinklest streams of healings everywhere upon the sick, O Virgin; for the Lord of mercy, Who was born of thee beyond all understanding, showed thee forth, O Lady, as a fountain of tender-heartedness.
@@ -20,7 +20,7 @@
 
 *Both now:* Have mercy, O only Mother of God, have mercy, and have compassion on my wretched soul which is drowned by crafty demons and passions; and before the time of my death, have compassion to cleanse it.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Perceiving the unsearchable divine counsel of Thine incarnation from a Virgin, O Thou Most High, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord!*
 
 *Troparion 1:* Desiring thee as one who was of royal root and loins, the King of all made thee higher than the Cherubim and Seraphim, having wholly taken up His abode within thee, O Theotokos.
@@ -36,7 +36,7 @@
 
 *Both now:* I am perplexed, and I weep, and I groan because of my impassioned thoughts, and I pray thee: as thou art the fountain of mercy, deliver me from my sicknesses, leading me unto divine compunction.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *All things were amazed at thy divine glory; for thou, O Virgin who knewest not wedlock, didst hold in thy womb the God over all, and didst give birth to the timeless Son, Who grants peace unto all that hymn thee.*
 
 *Troparion 1:* Thou pourest forth waters of healings ever, O Virgin, unto all that are sick, as thou art an animate cloud of Christ the King. Therefore I fervently pray thee: send down the dew of healing unto me who am sick.
@@ -47,7 +47,7 @@
 
 *Both now:* O ripe cluster of grapes, how dost Thou hang upon the Tree? O Sun of glory, how hast Thou been lifted up, Who didst darken the sun's light in Thy Passion, O Savior? The Ewe-lamb who bore Thee cried of old unto Thee, weeping aloud as a mother.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I have entered into the depths of the sea, and the tempest of many sins hath overwhelmed me; but as God, lead up my life from the abyss, O Many-merciful One.*
 
 *Troparion 1:* The King of all and our God took upon Himself the form of a servant from thee, O Virgin, and showed thee forth as the Theotokos higher than the Cherubim and the dread Seraphim.
@@ -66,7 +66,7 @@
 *Sessional Hymn, Tone 4:*
 O Virgin all-immaculate, Mother of Christ God, a sword passed through thy most-holy soul when thou beheldest Thy Son and God crucified of His own will. Cease not to pray Him, O Most-blessed One, to grant us the remission of transgressions.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The godly-minded children worshipped not creation rather than the Creator, but having manly trampled upon the threat of fire, they rejoiced, singing: Blessed art Thou, O all-hymned Lord and God of our fathers!*
 
 *Troparion 1:* All my strength is dried up like a potsherd through the passions, and lo, I have drawn near unto Hades and its all-destructive bonds; anticipate me, O Mother of God, and snatch me from the sorrows that encompass me by the hand of thy mercy.
@@ -77,7 +77,7 @@ O Virgin all-immaculate, Mother of Christ God, a sword passed through thy most-h
 
 *Both now:* The aggravated sicknesses of my wounds from my boundless transgressions lead unto soul and bodily death; but snatch me away, O Lady, as thou art mighty, from all sorrows and diseases.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The childbearing of the Theotokos saved the pious youths in the furnace: then prefigured, but now in act, it rouses all the world to sing unto Thee: Hymn the Lord, all ye works, and exalt Him above all unto all ages.*
 
 *Troparion 1:* Having acquired a furnace of thorn-bearing passions, I am pierced by their stings; therefore have I despaired, being choked by bonds and...
@@ -93,7 +93,7 @@ O Virgin all-immaculate, Mother of Christ God, a sword passed through thy most-h
 
 *Both now:* In the hour of my end, O Virgin, snatch me away from demonic hands, and condemnation, and reckoning, and the dread examination, and the bitter toll-houses, and the cruel prince, and the eternal fire, O Mother of God.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Let every earthborn mortal leap for joy in spirit, being enlightened, and let the nature of the bodiless minds celebrate, honoring the sacred festival of the Mother of God, and let it cry aloud: Rejoice, O all-blessed Theotokos, pure Ever-virgin!*
 
 *Troparion 1:* The earthly race was exalted by thy childbearing, having received adoption as sons through the divine union; and the heavenly multitude rejoices together with earthly men, duly hymning thee, O Pure One, as being the Mother of our God, and the refuge of all the world.
@@ -151,7 +151,7 @@ O Virgin all-immaculate, Mother of Christ God, a sword passed through thy most-h
 *Canon to the Precious and Life-Giving Cross, and to the Holy Martyrs.*
 *(Whose acrostic is: The Cross is a weapon unto salvation.) A composition of Joseph.*
 
-*Tone 4, Ode 1. Heirmos:*
+*Tone 4, Ode 1. Irmos:*
 *Traversing with dry feet the deep of the Red Sea, ancient Israel conquered the power of Amalek in the wilderness through Moses' hands held in the form of a cross.*
 
 *Refrain: Glory, O Lord, to Thy Cross and crucifixion.*
@@ -173,7 +173,7 @@ O Virgin all-immaculate, Mother of Christ God, a sword passed through thy most-h
 
 *Another Canon, to the Most-holy Theotokos.*
 *(Whose acrostic is: Unto the Virgin Theotokos I offer supplication.)*
-*Tone 4, Ode 1. The Heirmos is the same.*
+*Tone 4, Ode 1. The Irmos is the same.*
 
 *Troparion 1:* As thou art purer than all creation, O Most-pure One, cleanse by thy pure prayer my heart which is grievously defiled with impure passions, O Theotokos. (Twice)
 
@@ -181,7 +181,7 @@ O Virgin all-immaculate, Mother of Christ God, a sword passed through thy most-h
 
 *Troparion 3:* O thou who alone didst free the human race from the curse beyond all understanding by thy childbearing, free me who am enslaved to the fleshly passions by thy supplications, O Most-pure One.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and refuge, and confirmation.*
 
 *Troparion 1:* Being lifted up upon the Cross, Thou didst raise up those cast down into corruption, O Christ our God, and didst cast down the enemy, O Master.
@@ -197,7 +197,7 @@ O Virgin all-immaculate, Mother of Christ God, a sword passed through thy most-h
 === LEAF p448 ===
 *On Wednesday at Matins, Tone 4.*
 
-*Another [Canon], The Heirmos:*
+*Another [Canon], The Irmos:*
 *We boast not in wisdom, nor in power, nor in riches, but in Thee, the hypostatic Wisdom of the Father, O Christ; for there is none holy save Thee, O Lover of mankind.*
 
 *Troparion 1:* O Lady higher than the Cherubim, I pray thee: show my mind, which hath fallen down through the assaults of the serpent, higher than the bodily passions. (Twice)
@@ -206,7 +206,7 @@ O Virgin all-immaculate, Mother of Christ God, a sword passed through thy most-h
 
 *Troparion 3:* By Thy compassions change my unmerciful ways, and by Thy mercy, O Christ, save me who am unmerciful, through the supplications of her that bore Thee.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her station, duly crying aloud: Glory to Thy power, O Lord!*
 
 *Troparion 1:* Seeing Thee, the Sun of glory, lifted up upon the Tree of Thine own will, the sun clothed itself in darkness, and the rocks were split, and the veil of the temple was rent in twain.
@@ -219,7 +219,7 @@ O Virgin all-immaculate, Mother of Christ God, a sword passed through thy most-h
 
 *Theotokion:* She who in time gave birth to the Timeless One, and who alone kept her virginity undefiled, when she beheld the Lord lifted up upon the Tree, rent her soul with sorrows.
 
-*Another [Canon], The Heirmos is the same:*
+*Another [Canon], The Irmos is the same:*
 *Troparion 1:* Being the divine house of sanctification of Him Who emptied Himself for the benefaction of His creation, O Most-pure One, sanctify my soul and enlighten my thoughts. (Twice)
 
 *Troparion 2:* My mind is tossed about by the wind of malice, and by slothfulness...
@@ -231,7 +231,7 @@ O Virgin all-immaculate, Mother of Christ God, a sword passed through thy most-h
 
 *Troparion 3:* O animate heavenly palace of the King, now do I pray thee, O Virgin: by thy prayers show me forth as a house of the Holy Trinity, who have become a den of robbers.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou, O Lord, art my light, a holy light which is come into the world, turning those who hymn Thee in faith away from the darkness of ignorance.*
 
 *Troparion 1:* By Thy pierced ribs, Thou pourest forth divine streams of incorruption unto me, O Master, who through the transgression of the rib slipped into captivity.
@@ -244,7 +244,7 @@ O Virgin all-immaculate, Mother of Christ God, a sword passed through thy most-h
 
 *Theotokion:* He Who alone is good, having entered into thy incorruptible womb, O Most-pure One, was manifested becoming incarnate and was crucified, that He might deliver us from corruption.
 
-*Another [Canon], The Heirmos:*
+*Another [Canon], The Irmos:*
 *The ungodly shall not see Thy glory, O Christ, but we, rising early from the night, hymn Thee, O Only-begotten One, the radiance of the Father's glory of the Godhead, O Lover of mankind.*
 
 *Troparion 1:* O Ewe-lamb who didst bear the Lamb of God, seek out my soul that was seduced by the assault of the serpent and wanders, O Lady, upon the mountains of transgression.
@@ -258,7 +258,7 @@ O Virgin all-immaculate, Mother of Christ God, a sword passed through thy most-h
 === LEAF p450 ===
 *On Wednesday at Matins, Tone 4.*
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries out unto Thee, having been cleansed from the blood of demons by the Blood which flowed for mercy's sake from Thy ribs.*
 
 *Troparion 1:* Being above all honor, Thou didst endure to be dishonored, that Thou mightest honor me who was evilly dishonored, and save me by the Cross, O Lover of mankind.
@@ -271,7 +271,7 @@ O Virgin all-immaculate, Mother of Christ God, a sword passed through thy most-h
 
 *Theotokion:* The gathering of the transgressors nailed Thee with nails upon the Cross, and with the sword of sorrow I now rend my heart, O my Son! the Virgin cried, weeping.
 
-*Another [Canon], The Heirmos is the same:*
+*Another [Canon], The Irmos is the same:*
 *Troparion 1:* Thy childbearing became the destroyer of death, O Virgin, and life and redemption unto the dying. For the sake of this I pray thee: raise up my slain soul.
 
 *Troparion 2:* Stretch forth unto me a hand of help, O Lover of mankind, who am storm-tossed in the surge of life, through the supplications of Thy Mother and of the innumerable powers on high.
@@ -280,7 +280,7 @@ O Virgin all-immaculate, Mother of Christ God, a sword passed through thy most-h
 
 *Troparion 4:* Lull to sleep the impassioned movements of the body, and make my carnal wantonness subject unto the mind like a colt, having put them to sleep, O Pure One, by the slumber of thy prayers.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *In the Persian furnace, Abraham's children, inflamed rather by love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!*
 
 *Troparion 1:* Being willing, Thou wast stretched naked upon the Tree, O only Immortal One, Who clothest...

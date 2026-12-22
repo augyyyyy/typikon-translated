@@ -107,9 +107,9 @@
 *When Augustus reigned alone upon earth, the polyarchy of men came to an end; and when Thou wast made man of the pure Virgin, the polytheism of idols was brought to naught. Cities came under one earthly kingdom, and nations believed in one dominion of the Godhead. The peoples were enrolled by the decree of Caesar; we the faithful were enrolled in the name of the Godhead, of Thee our God Who became man. Great is Thy mercy, O Lord, glory to Thee!*
 *Entrance with the Gospel.*
 *O Joyful Light:*
-*Prokimenon of the day:*
+*Prokeimenon of the day:*
 *And the readings according to their order, with their troparia and their verses.*
-*If the Eve of the Nativity of Christ fall on a Friday, the Prokimenon is chanted:*
+*If the Eve of the Nativity of Christ fall on a Friday, the Prokeimenon is chanted:*
 *Who is a great god like our God?*[^443]
 *With its verses.*
 *And that of the day is omitted.*

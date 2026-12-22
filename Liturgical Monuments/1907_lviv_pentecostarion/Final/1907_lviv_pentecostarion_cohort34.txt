@@ -17,7 +17,7 @@ The choir of Thy disciples rejoices in unison with the Myrrh-bearing women; for 
 
 *"Having beheld the Resurrection of Christ..." Psalm 50.*
 
-*The Canon of the Myrrh-bearers, with the heirmos, to 6; and of the temple saint, to 4; and of the Menaion saint, to 4.*[^557]
+*The Canon of the Myrrh-bearers, with the irmos, to 6; and of the temple saint, to 4; and of the Menaion saint, to 4.*[^557]
 
 *The Kontakion and Exapostilarion of the Myrrh-bearers.*
 
@@ -60,7 +60,7 @@ Joseph asked for the Body of Jesus, and laid It in his own new tomb; for it was 
 
 *On Saturday of the Myrrh-bearers, the Four-Ode Canon.*[^559]
 
-*Tone 2. Ode 6. Heirmos:*
+*Tone 2. Ode 6. Irmos:*
 
 "Lead me up from the depths!" Jonah cried aloud unto Thee, being an image of the Burial and the Resurrection which Thou hast bestowed upon us, O Almighty Savior!
 
@@ -79,7 +79,7 @@ Let all creation rejoice, for Christ hath arisen from the tomb, taking hades cap
 
 Though thou didst give birth to an Infant, yet thou didst remain a Virgin, even as thou wast before giving birth, O pure Virgin Theotokos: for He Who was born renewed nature as God!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 "O Thou Who extinguished of old the all-blazing furnace, and bedewed the youths with spiritual moisture: Blessed art Thou, O God of our fathers!"
 
@@ -97,7 +97,7 @@ By Thy three-day death and life-bearing Burial, Thou hast granted eternal life u
 
 Unto thee, the only mediatress of joy, it is fitting to receive from the Angel the "Rejoice!", which we faithful cry aloud unto thee, O Mary Ever-Virgin!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 "The unwearied fire, which was nurtured in boundless matter, stood in fear before the pious youths—whose unblemished bodies were fashioned in harmony with their souls—and withdrew from them; and as the ever-living flame was cleft, an everlasting song was sung: Hymn the Lord, all ye works, and exalt Him above all unto all ages!"
 
@@ -116,7 +116,7 @@ Our life was hidden in Thee, O Christ the Word, Who didst suffer in the flesh an
 
 Through thee our ancestral mother received release from the ancient condemnation: no longer does she give birth in sorrow, for thou hast given birth to Christ, O Mother of God; therefore we worthily call thee blessed, singing praise unto Him Who was born of thee without seed, and exalting Him above all unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 "Thou hast magnified her that gave Thee birth, O Christ, the Theotokos, from whom, O our Creator, Thou didst clothe Thyself in a body of like passions with us, which released us from our transgressions: calling her blessed, all generations, we magnify Thee!"
 

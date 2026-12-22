@@ -76,8 +76,8 @@ God stood in the congregation of gods, and in the midst He judges gods.[^428]
 He will give strength and power unto His people; blessed is God.[^429]
 *Glory: Both now: Alleluia (3).*
 *Canon.*[^430]
-*First Canon of the Feast, with the Heirmos for 6: "Christ is born..." (see p. 103);[^431] and two Canons of the Saints for 8.*
-*Canon of the Apostle, Tone 7. Ode 1. Heirmos:*[^432]
+*First Canon of the Feast, with the Irmos for 6: "Christ is born..." (see p. 103);[^431] and two Canons of the Saints for 8.*
+*Canon of the Apostle, Tone 7. Ode 1. Irmos:*[^432]
 He Who shatters battles with a high arm, Christ shook horse and rider into the Red Sea; but He saved Israel as they sang a song of victory.
 *Troparia:*
 Come, with crowns of hymns let us gloriously crown the church of Christ's first-martyr; and crowned by the divine grace of Stephen, let us sing a song of victory.
@@ -87,7 +87,7 @@ Thou wast worthily called to the aid of Christ's Apostles, and didst become a fa
 === LEAF p158 ===
 *Theotokion:*[^434]
 For mankind's sake, O Christ, having assumed man from the Virgin, Thou wast swaddled as an infant; and Thy first-martyr, pelted by the hurling of stones, puts off the old man.
-*Another Canon, of the Venerable, Tone 4. Ode 1. Heirmos:*[^435]
+*Another Canon, of the Venerable, Tone 4. Ode 1. Irmos:*[^435]
 Having traversed the deep of the Red Sea with dry feet, ancient Israel of old conquered the power of Amalek in the wilderness by Moses' hands stretched out in the form of a cross.
 *Troparia:*
 Seeing the inscription upon thy venerable face, the cherubim step back from the tree of life; and the flaming sword most reverently turns its back unto thee, O all-wise Theodore.[^436]
@@ -98,7 +98,7 @@ Adorned with all wisdom, O father Theodore, thou didst openly rebuke the champio
 Thou wast the receptacle of transcendent Wisdom, O most pure Mother of God, the sole salvation and hymn of the faithful; for unto us thou hast today given birth to divine redemption.
 
 === LEAF p159 ===
-*Ode 3. Heirmos:*[^440]
+*Ode 3. Irmos:*[^440]
 O Thou Who by Thy command didst establish the earth upon nothing, and didst suspend what by gravity is held by no support; on the immovable rock of Thy commandments, O Christ, establish Thy Church, O Thou Who alone art good and the Lover of mankind.
 *Troparia:*
 Lawfully, as a soldier of Christ, did Stephen array himself against the murderers of God; clad in His invincible power, he rebuked all the evil opposition of the lawless.[^441]
@@ -106,7 +106,7 @@ Kindled with zeal for Christ's love and stripped for contests, filled with faith
 As a preacher of the hidden and truly divine life, having as it were forgotten the present life, the first-martyr preferred a victorious death for the truth, O Master.[^443]
 *Theotokion:*
 For our sake the Master entered into the earthly cave in a manner of condescension; and Stephen, the leader of the martyrs, departs from human heaviness, conquered by the love of the Master.
-*Another Canon. Heirmos:*[^444]
+*Another Canon. Irmos:*[^444]
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and refuge, and foundation.
 *Troparia:*
 Having nothing wherewith to contradict thy teachings, O venerable one, he who was full of Hellenic madness turned unto wounds.[^445]

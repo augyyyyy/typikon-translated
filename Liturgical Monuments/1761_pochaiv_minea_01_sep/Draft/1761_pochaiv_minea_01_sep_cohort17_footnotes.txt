@@ -1,6 +1,6 @@
 [^1069]: Physical leaf p161 (Fol. 80r). Concluding phrase of the third troparion of Ode 9 of the Canon of the Forefeast of the Cross, completing the text begun on p160.
 [^1070]: Physical leaf p161 (Fol. 80r). Theotokion concluding Ode 9 of the Canon of the Forefeast.
-[^1071]: Physical leaf p161 (Fol. 80r). Ode 9 Heirmos of the Canon of the Holy Hieromartyr Cornelius the Centurion (Tone 2).
+[^1071]: Physical leaf p161 (Fol. 80r). Ode 9 Irmos of the Canon of the Holy Hieromartyr Cornelius the Centurion (Tone 2).
 [^1072]: Physical leaf p161 (Fol. 80r). First troparion of Ode 9 of the Canon of the Holy Hieromartyr Cornelius.
 [^1073]: Physical leaf p161 (Fol. 80r). Second troparion of Ode 9 of the Canon of the Holy Hieromartyr Cornelius.
 [^1074]: Physical leaf p161 (Fol. 80r). Third troparion of Ode 9 of the Canon of the Holy Hieromartyr Cornelius.
@@ -8,7 +8,7 @@
 [^1076]: Physical leaf p161 (Fol. 80r). Theotokion concluding Ode 9 of the Canon of the Holy Hieromartyr Cornelius.
 [^1077]: Physical leaf p161 (Fol. 80r). Exapostilarion (Svetilen) of the Dedication of the Church of the Holy Resurrection in Jerusalem.
 [^1078]: Physical leaf p161 (Fol. 80r). Doxastikon (Glory, now and ever) of the Exapostilarion, of the Forefeast of the Holy Cross.
-[^1079]: Physical leaf p162 (Fol. 80v). First sticheron at the Praises (Lauds) for the Dedication of the Church of the Holy Resurrection, Tone 4.
+[^1079]: Physical leaf p162 (Fol. 80v). First sticheron at the Praises (Praises) for the Dedication of the Church of the Holy Resurrection, Tone 4.
 [^1080]: Physical leaf p162 (Fol. 80v). Second sticheron at the Praises for the Dedication.
 [^1081]: Physical leaf p162 (Fol. 80v). Third sticheron at the Praises for the Dedication (concerning the Holy Cross).
 [^1082]: Physical leaf p162 (Fol. 80v). Fourth sticheron at the Praises (first idiomelon by St. John of Damascus / John the Monk), Tone 4.

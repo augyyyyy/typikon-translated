@@ -7,7 +7,7 @@
 
 *Sessional Hymn, Tone 7:* Under thy protection all we earthborn flee: deliver our souls from the eternal fire, O Good One.
 
-*Ode 7. Heirmos:* Of old the youths showed forth the fiery furnace to be dropping dew, praising the one God, and saying: O God of the fathers, supremely exalted and exceedingly glorious [cf. Dan. 3:49–50].
+*Ode 7. Irmos:* Of old the youths showed forth the fiery furnace to be dropping dew, praising the one God, and saying: O God of the fathers, supremely exalted and exceedingly glorious [cf. Dan. 3:49–50].
 
 *Troparion 1:* Raise up my mind, weighed down by sleep, O all-immaculate one, unto good deeds, that I may call thee blessed who art more honorable than all creation.
 
@@ -17,7 +17,7 @@
 
 *Both now:* The divine dew, having gone forth from thee, O all-immaculate one, bedews them that are languishing in the burning heat of sin; therefore I pray thee: bedew my languishing soul.
 
-*Ode 8. Heirmos:* The bush that held communion with the fire on Sinai without being consumed made God known unto Moses, slow of tongue and of an impediment in his speech; and the zeal of God showed forth the three children in the fire to be unconquerable singers: Praise the Lord, all ye works of the Lord, and supremely exalt Him unto all ages [cf. Exod. 3:2; 4:10; Dan. 3:57].
+*Ode 8. Irmos:* The bush that held communion with the fire on Sinai without being consumed made God known unto Moses, slow of tongue and of an impediment in his speech; and the zeal of God showed forth the three children in the fire to be unconquerable singers: Praise the Lord, all ye works of the Lord, and supremely exalt Him unto all ages [cf. Exod. 3:2; 4:10; Dan. 3:57].
 
 *Troparion 1:* The bush on Sinai that communed with the fire without being burned showed forth thy strange childbearing unto Moses the God-seer; therefore, having marveled at thy strange childbearing, O Pure One, he cried aloud: Rejoice! Praise the Lord, all ye works of the Lord, and supremely exalt Him unto the ages [cf. Exod. 3:2].
 
@@ -30,7 +30,7 @@
 
 *Both now:* Being inclined by His love for mankind, O Mother of God, thy Son, as He is good, gave thee as help against enemies and as healing of passions unto them that call with faith: Praise the Lord, all ye works of the Lord, and supremely exalt Him unto all ages.
 
-*Ode 9. Heirmos:* Thee who without trial of corruption didst give birth, and didst lend flesh unto the Word, the all-craftsman, O Mother unwedded, Virgin Mother of God: receptacle of the Uncontainable, dwelling-place of thine uncontainable Creator, we magnify thee.
+*Ode 9. Irmos:* Thee who without trial of corruption didst give birth, and didst lend flesh unto the Word, the all-craftsman, O Mother unwedded, Virgin Mother of God: receptacle of the Uncontainable, dwelling-place of thine uncontainable Creator, we magnify thee.
 
 *Troparion 1:* The unstolen wealth of thy virginity, O Mother in the flesh, thou wast revealed as the Mother of the Almighty, O unwedded Bride, Virgin Mother of God: having nurtured as an infant Him Who nurtures and sanctifies the whole world as Creator.
 
@@ -77,7 +77,7 @@
 *Glory... Both now... Theotokion:* O Virgin, the joy of the world, unceasingly implore thy Son together with the Apostles to grant forgiveness of our transgressions and amendment of life.
 
 *Canon to the holy, glorious, and all-praised Apostles. A creation of Theophanes.*
-*Tone 7. Ode 1. Heirmos:* By Thy nod the water's nature, before easily molded, was transformed into an earthy form, O Lord; therefore Israel, having journeyed on foot dryshod, sings unto Thee a song of victory [cf. Exod. 14:21–22, 29].
+*Tone 7. Ode 1. Irmos:* By Thy nod the water's nature, before easily molded, was transformed into an earthy form, O Lord; therefore Israel, having journeyed on foot dryshod, sings unto Thee a song of victory [cf. Exod. 14:21–22, 29].
 
 *Refrain: Holy Apostles, pray to God for us.*
 
@@ -90,7 +90,7 @@
 *Theotokion:* O most pure Mother of God, together with the incorporeal Angels, and the Prophets, and the Martyrs, and the Apostles, pray that we may receive forgiveness of transgressions, O Virgin, and rich mercy.
 
 *Second Canon to the holy wonderworker Nicholas. (Whose acrostic is: Accept, Nicholas, the seventh supplication of Joseph.)*
-*Tone 7. Ode 1. Heirmos:* Unto God Who aided Moses in Egypt to bring forth Israel, unto Him alone let us sing, for He hath been glorified [cf. Exod. 15:1].
+*Tone 7. Ode 1. Irmos:* Unto God Who aided Moses in Egypt to bring forth Israel, unto Him alone let us sing, for He hath been glorified [cf. Exod. 15:1].
 
 *Troparion 1:* Having passed through a glorified life upon earth, O Nicholas, make them that glorify thee partakers of the glory that is there.
 
@@ -101,7 +101,7 @@
 *Theotokion:* He Who made the immaterial servants was born of thee, O Mother of God, because of ineffable mercy, and became visible unto men.
 
 === LEAF p825 ===
-*Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. LXX Ps. 32:6].
+*Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. LXX Ps. 32:6].
 
 *Troparion 1:* As the heavens declare the glory of God, as said the prophet, ye proclaim it, O divine disciples, explaining His divine incarnation and sufferings openly, O wise ones, whereby ye deliver all from passions, death, and corruption [cf. LXX Ps. 18:2].
 
@@ -111,7 +111,7 @@
 
 *Theotokion:* O Word, Who didst establish the heavenly hosts, Who gavest grace unto the Prophets, and the Disciples, and unto all the Martyrs: by their prayers, O God, and those of Thy most pure Mother, save all, and show bounty, as Thou art compassionate [cf. LXX Ps. 32:6].
 
-*Canon to Nicholas. Ode 3. Heirmos:* O Lover of mankind, Who didst establish the heavens by a word, and didst establish the foundation of the earth upon many waters: establish my mind in Thy will [cf. LXX Ps. 32:6; 103:2, 5].
+*Canon to Nicholas. Ode 3. Irmos:* O Lover of mankind, Who didst establish the heavens by a word, and didst establish the foundation of the earth upon many waters: establish my mind in Thy will [cf. LXX Ps. 32:6; 103:2, 5].
 
 *Troparion 1:* Offering supplications for the world, save us from every necessity and countless afflictions, holy Nicholas.
 
@@ -121,7 +121,7 @@
 
 *Theotokion:* O Tongs, who didst receive the divine Coal within thy divine womb without being burned in any wise: burn up our transgressions, O Pure One [cf. Isa. 6:6].
 
-*Ode 4. Heirmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God: I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
+*Ode 4. Irmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God: I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* The Son Who is co-enthroned with the Father, having become incarnate upon earth as...
 
@@ -134,7 +134,7 @@
 
 *Theotokion:* Chosen Mother of God, together with the holy Angels, and Martyrs, and Prophets, pray that we may be delivered from misfortunes, and afflictions, and transgressions.
 
-*Canon to Nicholas. Ode 4. Heirmos:* The heavens have been covered by Thy dispensation, O Christ God, with the virtue of Thine ineffable wisdom, O Lover of mankind [cf. Hab. 3:3].
+*Canon to Nicholas. Ode 4. Irmos:* The heavens have been covered by Thy dispensation, O Christ God, with the virtue of Thine ineffable wisdom, O Lover of mankind [cf. Hab. 3:3].
 
 *Troparion 1:* By thy wisdom having blackened the mind of Arius that was darkened by heresy, O Nicholas, thou didst enlighten them that were deceived by him.
 
@@ -144,7 +144,7 @@
 
 *Theotokion:* Thou didst bear in the flesh the Timeless One; implore Him, O all-immaculate one, to deliver us who sing of thee from evils of many years.
 
-*Ode 5. Heirmos:* O Lord my God, rising early from the night unto Thee I pray: grant me forgiveness of my transgressions, and direct my paths unto the light of Thy commandments, I pray [cf. Isa. 26:9].
+*Ode 5. Irmos:* O Lord my God, rising early from the night unto Thee I pray: grant me forgiveness of my transgressions, and direct my paths unto the light of Thy commandments, I pray [cf. Isa. 26:9].
 
 *Troparion 1:* O Lord my God, Who of old didst bestow peace upon Thine Apostles: by their prayers grant peace unto all, and forgiveness of transgressions [cf. John 14:27; 20:19, 21].
 
@@ -157,7 +157,7 @@
 === LEAF p827 ===
 ...prayers, and those of Thine Apostles, grant me cleansing of transgressions, and deliver me from future torment.
 
-*Canon to Nicholas. Ode 5. Heirmos:* My spirit rises early unto Thee, O God, for Thou art light, and Thy commandments have become healings unto Thy servants, O Lover of mankind [cf. Isa. 26:9].
+*Canon to Nicholas. Ode 5. Irmos:* My spirit rises early unto Thee, O God, for Thou art light, and Thy commandments have become healings unto Thy servants, O Lover of mankind [cf. Isa. 26:9].
 
 *Troparion 1:* The counsels of undisciplined men that are ever stirred up against us, O father Nicholas, make of no effect by thy prayers.
 
@@ -167,7 +167,7 @@
 
 *Theotokion:* Mary, Lady of all creation, completely set free my humble heart from the enemy who shamelessly seeks to dominate it, O Mother of God.
 
-*Ode 6. Heirmos:* Sailing in the surge of worldly cares, overwhelmed with the ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry unto Thee, O Christ: Bring me up from the death-bearing abyss! [cf. Jonah 2:3–7].
+*Ode 6. Irmos:* Sailing in the surge of worldly cares, overwhelmed with the ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry unto Thee, O Christ: Bring me up from the death-bearing abyss! [cf. Jonah 2:3–7].
 
 *Troparion 1:* Having become divine disciples of Wisdom Itself, they made foolish the Greek philosophy, and destroyed the sophist of malice; and them that were wandering in ignorance, the all-wise ones enlightened with the light of piety [cf. 1 Cor. 1:20].
 
@@ -177,7 +177,7 @@
 
 *Theotokion:* O thou who didst bear the Light: enlighten my soul that is darkened by passions, and pray with the Apostles, and with the Prophets and Martyrs, that I may be delivered from every sin, every harm, and all malice of the enemy.
 
-*Canon to Nicholas. Ode 6. Heirmos:* Jonah cried aloud from the belly of hades: Bring up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy upon us [cf. Jonah 2:3, 7].
+*Canon to Nicholas. Ode 6. Irmos:* Jonah cried aloud from the belly of hades: Bring up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy upon us [cf. Jonah 2:3, 7].
 
 === LEAF p828 ===
 *Troparion 1:* Thou didst destroy the unjust sentence of death, and by thy mercy, O Father Nicholas, didst save them that were about to die, as a fervent helper unto them that call upon thee [cf. the deliverance of the three innocent men from execution].
@@ -188,7 +188,7 @@
 
 *Theotokion:* Heal my wretched soul that is incurably sick with worldly deceptions, O all-immaculate one, and the besetment of many sins.
 
-*Ode 7. Heirmos:* Of old the youths showed forth the fiery furnace to be dropping dew, praising the one God, and saying: O God of the fathers, supremely exalted and exceedingly glorious [cf. Dan. 3:49–50].
+*Ode 7. Irmos:* Of old the youths showed forth the fiery furnace to be dropping dew, praising the one God, and saying: O God of the fathers, supremely exalted and exceedingly glorious [cf. Dan. 3:49–50].
 
 *Troparion 1:* Of old ye quenched the furnace of bitter godlessness with the dew of divine preaching, O glorious Apostles, crying aloud: O God of the fathers, supremely exalted and exceedingly glorious.
 
@@ -198,7 +198,7 @@
 
 *Theotokion:* With the Angels, with the Martyrs, with the Venerable, and the Apostles, O all-immaculate one, implore thy Son and Lord, that Thy servants may be saved from all manner of assaults and afflictions.
 
-*Canon to Nicholas. Ode 7. Heirmos:* Thou didst bedew the burning furnace, O Savior, and didst save the children who sang and said: Blessed art Thou unto the ages, O Lord God of our fathers [cf. Dan. 3:49–50, 52].
+*Canon to Nicholas. Ode 7. Irmos:* Thou didst bedew the burning furnace, O Savior, and didst save the children who sang and said: Blessed art Thou unto the ages, O Lord God of our fathers [cf. Dan. 3:49–50, 52].
 
 *Troparion 1:* Having become the beauty of the Church, O wise Nicholas, deliver me from all the ugliness of disgraceful passions, ever praying unto the Benefactor of the whole world, O hierarch.
 
@@ -209,7 +209,7 @@
 
 *Theotokion:* Every tongue glorifies thee with faith, O Pure One, who art the glory and boast of our race, and the guide of the wandering, O all-blessed Mother of God.
 
-*Ode 8. Heirmos:* The bush that held communion with the fire on Sinai without being consumed made God known unto Moses, slow of tongue and of an impediment in his speech; and the zeal of God showed forth the three children in the fire to be unconquerable singers: Praise the Lord, all ye works of the Lord, and supremely exalt Him unto all ages [cf. Exod. 3:2; 4:10; Dan. 3:57].
+*Ode 8. Irmos:* The bush that held communion with the fire on Sinai without being consumed made God known unto Moses, slow of tongue and of an impediment in his speech; and the zeal of God showed forth the three children in the fire to be unconquerable singers: Praise the Lord, all ye works of the Lord, and supremely exalt Him unto all ages [cf. Exod. 3:2; 4:10; Dan. 3:57].
 
 *Troparion 1:* Having been kindled as coals with the noetic fire, the disciples of Christ burned up all the idol delusion like reed, and enlightened the souls of the faithful who cry aloud: Praise the Lord, all ye works of the Lord, and supremely exalt Him unto all ages.
 
@@ -219,7 +219,7 @@
 
 *Theotokion:* Having unburningly borne the Fire, thou wast preserved, O most pure Virgin; therefore implore Him Whom thou didst bear, together with the incorporeal Choirs and the Apostles, that they who sing with faith may be saved: Praise the Lord, all ye works of the Lord, and supremely exalt Him unto all ages.
 
-*Canon to Nicholas. Ode 8. Heirmos:* Imitating the children in the furnace, having received the spiritual dew, we cry aloud in faith: Bless the Lord, all ye works of the Lord [cf. Dan. 3:49–50, 57].
+*Canon to Nicholas. Ode 8. Irmos:* Imitating the children in the furnace, having received the spiritual dew, we cry aloud in faith: Bless the Lord, all ye works of the Lord [cf. Dan. 3:49–50, 57].
 
 *Troparion 1:* In Myra thy body, fragrant with myrrh, O all-holy Nicholas, lying in the tomb, pours forth myrrh unto them that draw near, and stays infirmities in men.
 
@@ -234,7 +234,7 @@
 
 *My soul magnifies the Lord:*
 
-*Ode 9. Heirmos:* Thee who without trial of corruption didst give birth, and didst lend flesh unto the Word, the all-craftsman, O Mother unwedded, Virgin Mother of God: receptacle of the Uncontainable, dwelling-place of thine uncontainable Creator, we magnify thee.
+*Ode 9. Irmos:* Thee who without trial of corruption didst give birth, and didst lend flesh unto the Word, the all-craftsman, O Mother unwedded, Virgin Mother of God: receptacle of the Uncontainable, dwelling-place of thine uncontainable Creator, we magnify thee.
 
 *Troparion 1:* The Word of God the Father showed you forth as sons of the light and of the day; having loved Him, O divine Apostles, lights of the universe, destroyers of demons, guides of the wandering, ye were shown forth as firm foundations of the Church [cf. 1 Thess. 5:5; Eph. 2:20].
 
@@ -246,6 +246,6 @@
 
 *Theotokion:* That Thou send me not into the fire prepared for me, the Virgin who bare Thee implores Thee, and the divine incorporeal Choirs, the Apostles, Prophets, and Martyrs, Hierarchs, and the spirits of the righteous, O all-bountiful, Most Merciful One [cf. Matt. 25:41].
 
-*Canon to Nicholas. Ode 9. Heirmos:* Mother beyond nature, and Virgin according to nature, the only blessed one among women: with hymns we the faithful magnify the Mother of God [cf. Luke 1:28, 42].
+*Canon to Nicholas. Ode 9. Irmos:* Mother beyond nature, and Virgin according to nature, the only blessed one among women: with hymns we the faithful magnify the Mother of God [cf. Luke 1:28, 42].
 
 *Troparion 1:* Having followed the manners of the holy Apostles, thou didst inherit their thrones, as a venerable hierarch, praiseworthy Nicholas.

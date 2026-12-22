@@ -154,11 +154,11 @@ May He Who for the sake of us men and for our salvation, endured in the flesh th
 
 *The Canon on the Crucifixion of the Lord, and on the Lament of the Most Holy Theotokos.*[^277]
 
-*The Heirmoi twice, troparia to 6; and at the end the Heirmos by both choirs together.*
+*The Irmoi twice, troparia to 6; and at the end the Irmos by both choirs together.*
 
 *The work of Symeon the Metaphrast.*[^278]
 
-*Tone 6. Ode 1. Heirmos:*
+*Tone 6. Ode 1. Irmos:*
 
 Traversing the deep on foot as if on dry land, Israel, seeing their pursuer Pharaoh drowned, cried out: Let us sing a song of victory unto God!
 
@@ -184,7 +184,7 @@ Willingly, my Son and Creator, dost Thou endure cruel death upon the Tree, the V
 
 Now am I deprived of my hope, joy, and gladness, of my Son and Lord: woe is me, I suffer sorrow of heart, said the pure Virgin, weeping.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 There is none holy like Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
@@ -210,7 +210,7 @@ I see my bowels taken down from the Tree into the hands wherewith I held Thee as
 
 Lo, my sweet Light, my Hope and good Life, my God is extinguished upon the Cross, and I burn within my bowels, the Virgin said, groaning.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Christ is my power, God and Lord, the venerable Church sings in godly manner, crying from a pure mind, keeping festival in the Lord.
 
@@ -234,7 +234,7 @@ Seeing the All-Pure shedding bitter tears, Joseph was troubled, and weeping went
 
 Seeing Thee wounded, and without glory, naked upon the Tree, my Child, I burn within my bowels, lamenting as a Mother, the Virgin uttered.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 With Thy divine light, O Good One, illumine with love the souls of them that rise early unto Thee, I pray, that they may know Thee, O Word of God, the true God, Who callest them from the darkness of sin.
 
@@ -260,7 +260,7 @@ Pains and sorrows and sighings have found me, woe is me! the pure Virgin said, w
 
 === LEAF p148 ===
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Beholding the sea of life surging with the tempest of temptations, fleeing to Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Most Merciful One!
 
@@ -292,7 +292,7 @@ Come, let us all hymn Him Who was crucified for our sake; for Mary beheld Him up
 
 Seeing her own Lamb drawn unto the slaughter, Mary followed with hair disheveled, together with the other women, crying thus: Whither goest Thou, Child? For what cause dost Thou accomplish this swift course? Is there again another marriage in Cana, and dost Thou now hasten thither, that Thou mayest make wine for them from water? Shall I go with Thee, Child, or shall I rather wait for Thee? Give me a word, O Word; pass me not by in silence, Thou Who didst keep me pure: for Thou art my Son and my God.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 An Angel made the furnace sprinkle dew for the righteous youths, but the command of God consuming the Chaldeans persuaded the tyrant to cry: Blessed art Thou, O God of our fathers!
 
@@ -318,7 +318,7 @@ Weeping bitterly with the other myrrh-bearing women, and seeing Christ borne awa
 
 Fainting and weeping, the Blameless Virgin said unto the myrrh-bearing women: Mourn with me, and weep bitterly with me; for behold, my sweet Light and your Teacher is delivered unto the tomb!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Out of the flame didst Thou drop dew upon the righteous, and the sacrifice of the just didst Thou consume with water; for Thou doest all things, O Christ, merely by willing: Thee do we exalt unto all the ages!
 
@@ -342,7 +342,7 @@ A strange and most glorious mystery do I see, the Virgin cried unto her Son and 
 
 Neither will I arise from Thy tomb, my Child, nor will I cease shedding tears, Thine handmaid, until I also descend into hades; for I cannot bear separation from Thee, my Son!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 God cannot be seen of men, upon Whom the ranks of Angels dare not gaze; but through thee, O All-Pure, was the Word incarnate made visible unto men: Whom magnifying, with the heavenly hosts we call thee blessed.
 
@@ -368,7 +368,7 @@ O how the abyss of compassion is hidden from thee! the Lord said secretly unto H
 
 I will hymn Thy mercy, O Lover of mankind, and I worship the riches of Thy compassion, O Master: for willing to save Thy creation, Thou hast undergone death, said the All-Pure; but by Thy Resurrection, O Savior, have mercy on us all.
 
-*Then, instead of "It is truly meet," the Heirmos:*
+*Then, instead of "It is truly meet," the Irmos:*
 
 *God cannot be seen of men...*
 

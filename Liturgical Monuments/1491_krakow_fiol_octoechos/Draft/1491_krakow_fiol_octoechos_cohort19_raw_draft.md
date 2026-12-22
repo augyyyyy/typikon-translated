@@ -5,7 +5,7 @@
 
 *Theotokion:* Thy pure and most immaculate childbirth, O Virgin, cleansed the defiled and unclean parts of the universe, and became the cause of our reconciliation[^199] unto God, O most pure one; therefore we hymn thee as Theotokos: "All ye works of the Lord, hymn the Lord, and supremely exalt Him!"
 
-*Another Canon of the Cross. Heirmos: The Children being called...*
+*Another Canon of the Cross. Irmos: The Children being called...*
 
 *Troparion:* Without beginning unto all, O Holy Trinity; for without time was the beginning of being: the Begetter God and Father, not prior in time unto the Son and not prior unto the Spirit; and appearing worshipped as Three in one Essence, and of one Godhead indivisible, is not God praised unto ages: "All ye works of the Lord, hymn the Lord!"
 
@@ -13,7 +13,7 @@
 
 *Theotokion:* O Virgin, who didst cause Christ, the Luminary before the sun, to shine forth upon the world, and delivering from corruption, enlightening with the knowledge of God those who cry: "Supremely exalted art Thou unto ages!"
 
-*Another Canon to the Most Holy Theotokos. Same Heirmos:*
+*Another Canon to the Most Holy Theotokos. Same Irmos:*
 
 *Troparion:* With the light of thy childbirth, [thou didst strangely and timelessly illumine] the universe...
 
@@ -24,7 +24,7 @@
 
 *Troparion:* With the rays of thy light make radiant those who hymn thee, O pure Theotokos, Birthgiver of Light; for thou wast shown forth as the dwelling-place of Light, brightly enlightening those who ever cry: "All ye works of the Lord, hymn the Lord!"
 
-*Ode 9. Heirmos:* Rejoice, radiant Bride, Mother of the Giver of light! Rejoice, thou who didst contain in thy womb Him Who cannot be contained! Rejoice, thou who art more honorable than the Cherubim themselves, having given birth unto the Savior of our souls!
+*Ode 9. Irmos:* Rejoice, radiant Bride, Mother of the Giver of light! Rejoice, thou who didst contain in thy womb Him Who cannot be contained! Rejoice, thou who art more honorable than the Cherubim themselves, having given birth unto the Savior of our souls!
 
 *Troparion:* With the saving Blood, His own precious Blood, wherewith He redeemed us who had fallen through deceit, and destroyed the deceitful torment of the fierce enemy: therefore we unceasingly magnify Thee!
 
@@ -32,7 +32,7 @@
 
 *Theotokion:* We have thee as a calm haven, O Theotokos, unto which we flee when laboring in life, being delivered by thy prayer from the enemy's assaults, and we remain unharmed!
 
-*Another Canon of the Cross. Heirmos: Incorrupt...*[^201] Ye that ascribe suffering unto the Godhead, be ashamed, ye...
+*Another Canon of the Cross. Irmos: Incorrupt...*[^201] Ye that ascribe suffering unto the Godhead, be ashamed, ye...
 
 === LEAF p183 ===
 ...[fools];[^202] for [He is] God of glory, crucified in the flesh, yet not crucified in the essence of the Godhead, Whom in two natures we magnify!
@@ -41,7 +41,7 @@
 
 *Troparion:* Not by Godhead is the Trinity [divided], but by Hypostases; nor by confusion of Persons; but honoring one Godhead we understand division, and again making distinction, Which we unceasingly magnify!
 
-*Another Canon to the Theotokos. Same Heirmos:*
+*Another Canon to the Theotokos. Same Irmos:*
 
 *Troparion:* Thou wast shown forth as the Mediatress of eternal joy and gladness unto us, O Ever-Virgin Maiden, having given birth unto the Redeemer; in spirit and in truth worshipping Him as God Who delivers [us]!
 

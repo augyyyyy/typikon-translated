@@ -49,7 +49,7 @@
 *Glory..., Tone 5:*
 *Come, Christ-bearing people, let us behold a wonder that astonishes and takes hold of every mind; and singing piously, ye faithful, let us worship: today the Maiden great with child comes unto Bethlehem to give birth unto the Lord, and the angelic choirs run before. And seeing this, Joseph the Betrothed cried out: "What is this strange mystery in thee, O Virgin? And how art thou about to give birth, O Heifer that hast not known the yoke?"*
 *Both now..., again the same troparion.*
-*Then the Prokimenon, Tone 4:*
+*Then the Prokeimenon, Tone 4:*
 *From the womb before the morning star have I begotten Thee; the Lord has sworn and will not repent.*[^406]
 *Verse: The Lord said unto My Lord: Sit Thou at My right hand.*[^407]
 *And the Paroemia.*
@@ -120,7 +120,7 @@
 
 === LEAF p300 ===
 *At the Ninth Hour, the deacon censes the entire church.*
-*Then the Prokimenon, Tone 4:*
+*Then the Prokeimenon, Tone 4:*
 *A man shall say: Mother Zion; and a Man was born in her.*[^420]
 *Verse: His foundations are in the holy mountains.*[^421]
 *The Reading from the Prophecy of Isaiah (Chapter 9):*[^422]

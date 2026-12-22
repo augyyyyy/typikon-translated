@@ -44,42 +44,42 @@
 [^2794]: Stavrotheotokion, Tone 2, Podoben: *Being the wellspring of loving-kindness* (*Милосе́рдїѧ* / Greek: Τῆς εὐσπλαγχνίας ὑπάρχουσα).
 [^2795]: Sessional Hymn of Sir Theodore the Studite, Tone 3, Podoben: *Beholding the beauty of thy virginity* (*Красотѣ̀* / Greek: Τὴν ὡραιότητα). Completes on f. 396r (p815).
 [^2796]: Stavrotheotokion: *Неискꙋсобра́чнаѧ Чⷭ҇таѧ, и҆ Мт҃и твоѧ̀ Хрⷭ҇ѐ...*
-[^2797]: Ode 3 Heirmos of Sir Joseph, Tone 2: *Си́лою крⷭ҇та̀ твое́гѡ, ᲂу҆твердѝ ᲂу҆́мъ мо́й...* (incipit: *Непло́днаго мѝ ᲂу҆ма̀* / Greek: Τὸν ἄγονον μοῦ νοῦν).
+[^2797]: Ode 3 Irmos of Sir Joseph, Tone 2: *Си́лою крⷭ҇та̀ твое́гѡ, ᲂу҆твердѝ ᲂу҆́мъ мо́й...* (incipit: *Непло́днаго мѝ ᲂу҆ма̀* / Greek: Τὸν ἄγονον μοῦ νοῦν).
 [^2798]: Troparion of Sir Joseph, Ode 3: *ᲊны́нїѧ дрема́нїемъ, на ѡ҆́дрѣ спѧ́ща мѧ̀...*
 [^2799]: Troparion of Sir Joseph, Ode 3: *Просвѣти́вшесѧ дꙋша́ми, посто́мъ чи́сти...*
 [^2800]: Troparion of Sir Joseph, Ode 3: *Злобо́ю вра́жїею, дꙋ́шꙋ ᲂу҆мертви́хъ...*
 [^2801]: Theotokion of Sir Joseph, Ode 3: *Неѡпали́вшаѧсѧ ѻ҆гне́мъ Бж҃тва̀ Чⷭ҇таѧ...*
-[^2802]: Model incipit of Sir Theodore the Studite's Ode 3 Heirmos, Tone 3: *Непло́дная душѐ...* (Greek: Στεῖρα ψυχὴ καὶ ἄτεκνε).
+[^2802]: Model incipit of Sir Theodore the Studite's Ode 3 Irmos, Tone 3: *Непло́дная душѐ...* (Greek: Στεῖρα ψυχὴ καὶ ἄτεκνε).
 [^2803]: Troparion of Sir Theodore, Ode 3: *Дне́сь Ла́зарь ᲂу҆ме́ръ, не ᲂу҆таи́сѧ...*
 [^2804]: Troparion of Sir Theodore, Ode 3: *Въ І҆ꙋде́ю Гдⷭ҇и па́кы и҆тѝ ре́къ...* (John 11:16).
 [^2805]: Triadicon of Sir Theodore, Ode 3: *Трⷪ҇це є҆диносꙋ́щнаѧ, Вседержа́вный О҆́ч҃е...*
 [^2806]: Theotokion of Sir Theodore, Ode 3: *Дѣ́во Мт҃и Прⷱ҇чтаѧ, ко́реню І҆ессе́овъ...* (Isa. 11:1).
 [^2807]: Troparion of Sir Theodore, Ode 3: *Ра́дꙋйсѧ Сїѡ́не нн҃ѣ, грѧде́тъ цр҃ь тво́й кро́токъ...* (Zech. 9:9; Matt. 21:5).
-[^2808]: Katavasia Heirmos of Sir Theodore, Tone 3: *Непло́днаѧ дꙋшѐ и҆ безча́днаѧ, стѧжѝ пло́дъ...* (1 Sam. / 1 Kgs 2:2).
-[^2809]: Model incipit of Sir Joseph's Ode 8 Heirmos, Tone 2: *Въ кꙋпинѣ̀...* (Greek: Ἐν τῇ βάτῳ).
+[^2808]: Katavasia Irmos of Sir Theodore, Tone 3: *Непло́днаѧ дꙋшѐ и҆ безча́днаѧ, стѧжѝ пло́дъ...* (1 Sam. / 1 Kgs 2:2).
+[^2809]: Model incipit of Sir Joseph's Ode 8 Irmos, Tone 2: *Въ кꙋпинѣ̀...* (Greek: Ἐν τῇ βάτῳ).
 [^2810]: Troparion of Sir Joseph, Ode 8: *Смѣре́нныѧ ми дш҃а тя́жкїй ка́мень...*
 [^2811]: Troparion of Sir Joseph, Ode 8: *Сме́рть дрꙋ́га твое́гѡ, предсказа́лъ є҆сѝ дрꙋгѡ́мъ...* (John 11:11-14).
 [^2812]: Troparion of Sir Joseph, Ode 8: *Въ І҆ꙋде́ю па́кы Хрⷭ҇ѐ грѧде́ши...*
 [^2813]: Theotokion of Sir Joseph, Ode 8: *Въ тебѣ̀ Дв҃це чⷭ҇таѧ ви́дѣна бы́ша...* Completes on f. 397r (p817).
-[^2814]: Model incipit of Sir Theodore's Ode 8 Heirmos, Tone 3: *И҆з̾ Ѻ҆ц҃а̀ бе́з̾ Мт҃ре...* (Greek: Τὸν ἐκ Πατρὸς ἀμήτορα).
+[^2814]: Model incipit of Sir Theodore's Ode 8 Irmos, Tone 3: *И҆з̾ Ѻ҆ц҃а̀ бе́з̾ Мт҃ре...* (Greek: Τὸν ἐκ Πατρὸς ἀμήτορα).
 [^2815]: Troparion of Sir Theodore, Ode 8: *Ла́заръ дне́сь ᲂу҆ме́рый, и҆зно́ситсѧ дрꙋ́гъ Хв҃ъ...*
 [^2816]: Troparion of Sir Theodore, Ode 8: *Ꙗ҆́кѡ и҆з̾ го́ры Є҆леѡ́нскїѧ, ѿ высоты̀ млⷭ҇тыней...*
 [^2817]: Triadicon of Sir Theodore, Ode 8: *Трїсоста́внаѧ є҆дини́це, Ѻ҆́че, и҆ Сн҃е, и҆ Дш҃е живы́й...*
 [^2818]: Theotokion of Sir Theodore, Ode 8: *Се всѝ ро́ди бл҃жи́мъ тѧ̀ Прⷱ҇чтаѧ...* (Luke 1:48).
 [^2819]: Troparion of Sir Theodore, Ode 8: *Съ Ѿро́ки и҆ мы̀ ᲂу҆сря́щимъ Хрⷭ҇а̀ Бг҃а...*
-[^2820]: Katavasia Heirmos of Sir Theodore, Tone 3: *И҆з̾ безна́чална Ѻ҆ц҃а̀ роже́нна пре́жде вѣ̑къ Бг҃а...*
-[^2821]: Model incipit of Sir Joseph's Ode 9 Heirmos, Tone 2: *Земнорѡ́дный кто̀...* (Greek: Τίς τῶν γηγενῶν).
+[^2820]: Katavasia Irmos of Sir Theodore, Tone 3: *И҆з̾ безна́чална Ѻ҆ц҃а̀ роже́нна пре́жде вѣ̑къ Бг҃а...*
+[^2821]: Model incipit of Sir Joseph's Ode 9 Irmos, Tone 2: *Земнорѡ́дный кто̀...* (Greek: Τίς τῶν γηγενῶν).
 [^2822]: Troparion of Sir Joseph, Ode 9: *Данїи́лъ по́стомъ ѡ҆гражде́нъ, заградѝ ᲂу҆ста̀ звѣ́ремъ...* (Dan. 6:22). Completes on f. 397v (p818).
 [^2823]: Troparion of Sir Joseph, Ode 9: *Сло́ве Бж҃їй ᲂу҆мерщвле́ннꙋю грѣха́ми дш҃ꙋ мою̀...*
 [^2824]: Troparion of Sir Joseph, Ode 9: *Нб҃о ꙗ҆́кѡ прⷭ҇тлъ и҆мѣ́ѧй, и҆ подно́жїе зе́млю...* (Isa. 66:1; Matt. 21:16).
 [^2825]: Theotokion of Sir Joseph, Ode 9: *Въ жена́хъ ты є҆ди́на ᲂу҆краси́ласѧ є҆сѝ, Ѽ пречꙋ́днаѧ чⷭ҇таѧ...* (Ps. 44:3 [MT 45:2]).
-[^2826]: Model incipit of Sir Theodore's Ode 9 Heirmos, Tone 3: *На Сїна́итстѣй горѣ̀...* (Greek: Ἐν Σιναίῳ τῷ ὄρει).
+[^2826]: Model incipit of Sir Theodore's Ode 9 Irmos, Tone 3: *На Сїна́итстѣй горѣ̀...* (Greek: Ἐν Σιναίῳ τῷ ὄρει).
 [^2827]: Troparion of Sir Theodore, Ode 9: *Надгро́бныѧ сле́зы и҆злива́ета Ла́заревы се́стры...* (John 11:15).
 [^2828]: Troparion of Sir Theodore, Ode 9: *Па́ки грѧде́тъ к тебѣ̀, ᲂу҆бі́йце І҆ꙋде́е Хрⷭ҇то́съ...* (John 11:8).
 [^2829]: Triadicon of Sir Theodore, Ode 9: *Бж҃тво́мъ є҆ди́ница, и҆ трⷪ҇ца є҆́стствомъ...* Completes on f. 398r (p819).
 [^2830]: Theotokion of Sir Theodore, Ode 9: *Ѿтроча̀ ражда́ющꙋю Дв҃ꙋ кто слы́ша...*
 [^2831]: Troparion of Sir Theodore, Ode 9: *Ѽ Фи́нїкъ вѣ́тви спле́тше мы́сленѡ...* (Ps. 117:26 [MT 118:26]; Matt. 21:9).
-[^2832]: Katavasia Heirmos of Sir Theodore, Tone 3: *На Сїна́йстѣй горѣ̀, видѣ́ тя въ кꙋпинѣ̀ Мѡѷсе́й...* (Ex. 3:2; Dan. 2:34; Isa. 11:1).
+[^2832]: Katavasia Irmos of Sir Theodore, Tone 3: *На Сїна́йстѣй горѣ̀, видѣ́ тя въ кꙋпинѣ̀ Мѡѷсе́й...* (Ex. 3:2; Dan. 2:34; Isa. 11:1).
 [^2833]: Rubric cueing the hymn to the Theotokos "It is truly meet" (*Досто́йно є҆́стъ*) and the Exapostilarion of the Tone at the conclusion of Matins.
 [^2834]: Aposticha Idiomelon, Tone 4: *І҆и҃ль въ Порфѵ́рꙋ, и҆ червлени́цꙋ ѡ҆блача́шеся...* Rich typological composition comparing Israel's rejection of Christ to the Dives and Lazarus parable (Luke 16:19-31).
 [^2835]: Verses for the Lenten Aposticha: Psalm 89:14, 17 (MT 90:14, 17).

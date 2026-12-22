@@ -31,8 +31,8 @@ I flee unto thy protection, O Holy Virgin Theotokos; I know that I shall obtain 
 *Glory: the same. Both now: Theotokion:*
 *Theotokion:* Rejoice, thou who through the Angel didst receive joy for the world! Rejoice, thou who didst bear thy Creator and Lord! Rejoice, thou who wast vouchsafed to be the Mother of God!
 
-*Triodion [Triōdion], by Kyr Joseph. Tone 8. Ode 2. Heirmos: "See, see that I am God" (Ви́дите ви́дите, ꙗ҆́кѡ а҆́зъ є҆́смъ Бг҃ъ):*[^1453]
-*Heirmos:* See, see that I am God, Who of old led Israel through the Red Sea, and saved and nourished them, and freed them from the bitter bondage of Pharaoh (Exod. 14:21–31)!
+*Triodion [Triōdion], by Kyr Joseph. Tone 8. Ode 2. Irmos: "See, see that I am God" (Ви́дите ви́дите, ꙗ҆́кѡ а҆́зъ є҆́смъ Бг҃ъ):*[^1453]
+*Irmos:* See, see that I am God, Who of old led Israel through the Red Sea, and saved and nourished them, and freed them from the bitter bondage of Pharaoh (Exod. 14:21–31)!
 
 === LEAF p553 ===
 *Troparion:* Before the Cross set in the midst of creation, whereon Thou didst suffer, O Messiah, Word of God, on this mid-fast day we bow down in worship with faith, entreating to behold also Thy Resurrection!
@@ -43,7 +43,7 @@ I flee unto thy protection, O Holy Virgin Theotokos; I know that I shall obtain 
 
 *Theotokion:* Having become flesh unchangeably, O Virgin, thou bringest forth Christ; Him do thou fervently implore to deliver from carnal passions those who bow down before the Cross whereon He suffered in the flesh!
 
-*Another Canon, by Kyr Theodore. Tone the same [Tone 8]. Heirmos: "See, see that I am God" (Ви́дите ви́дите ꙗ҆́кѡ):*[^1455]
+*Another Canon, by Kyr Theodore. Tone the same [Tone 8]. Irmos: "See, see that I am God" (Ви́дите ви́дите ꙗ҆́кѡ):*[^1455]
 *Troparion:* "See, see that I am God, Who have granted My Cross unto the world, the weapon of salvation, that men may now bow down in worship before it, so that they who kiss it may bring to naught the wiles of the enemy!"
 
 *Troparion:* Great art Thou, O Lord, and Most-merciful, in that Thou hast granted us now to bow down before Thy life-creating Cross, whereon Thy hands and feet were nailed, and whereon the blood was poured forth from Thy pure ribs, welling forth life (John 19:34)!
@@ -59,10 +59,10 @@ I flee unto thy protection, O Holy Virgin Theotokos; I know that I shall obtain 
 *Glory to Thee, our God, glory to Thee.*
 *Troparion:* The great Moses prefigured thee unto us, O Cross, stretching out his hands and conquering Amalek (Exod. 17:11–12);[^1456] and picturing thee upon the walls and in the air, we turn back and conquer the evil-originating enemy, hymning Christ in song!
 
-*Katavasia: Heirmos:*
-*Heirmos:* See, see that I am your God, begotten before the ages without a mother, and born of the Virgin in the last times without a man, Who have loosed the sin of Adam the forefather, as I am the Lover of mankind!
+*Katavasia: Irmos:*
+*Irmos:* See, see that I am your God, begotten before the ages without a mother, and born of the Virgin in the last times without a man, Who have loosed the sin of Adam the forefather, as I am the Lover of mankind!
 
-*Ode 8. Heirmos: "He Who covers with waters" (Покрыва́ѧй вода́ми):*[^1457]
+*Ode 8. Irmos: "He Who covers with waters" (Покрыва́ѧй вода́ми):*[^1457]
 *Troparion:* Having shaken the foundations of all the earth when as God Thou wast lifted up upon the Tree, Thou hast granted unto the faithful, O Lord, an immovable confirmation: the saving weapon of Thy Cross; and bowing down in worship before it, we supremely exalt Thee unto all ages!
 
 *Troparion:* Beholding the Tree of the Cross shining more brightly than the dawn of the sun, come, let us who are enlightened by the fast now embrace it, drawing forth the light-bearing grace that drives away darkness and sanctifies the hearts of all the faithful!
@@ -72,7 +72,7 @@ I flee unto thy protection, O Holy Virgin Theotokos; I know that I shall obtain 
 *Theotokion:* As a noetic sanctification, O pure Holy Mother of God, thou bringest forth God Who rests among the saints, Who today sanctifies all the ends of the earth through the divine veneration of the most holy Tree, whereon He was nailed in the flesh, O Virgin!
 
 === LEAF p555 ===
-*Another Heirmos [Tone 8, Ode 8]: "Angels and the heavens" (А҆́гг҃ли и҆ нб҃са̀):*[^1458]
+*Another Irmos [Tone 8, Ode 8]: "Angels and the heavens" (А҆́гг҃ли и҆ нб҃са̀):*[^1458]
 *Troparion:* Come, ye people, let us behold the life-bearing Tree now being worshipped, whereon our God was nailed in the flesh; and singing with fear, let us bow down before it unto all ages!
 
 *Troparion:* The three-part Cross do we hymn as the image of the Trinity,[^1459] and bowing down in worship with fear let us cry aloud, blessing, hymning, and supremely exalting Christ unto the ages!
@@ -87,10 +87,10 @@ I flee unto thy protection, O Holy Virgin Theotokos; I know that I shall obtain 
 *Troparion:* Thou Who didst give sight by Thy Word unto him who was blind from birth (John 9:1–7), open again the blinded eyes of my heart, that I may behold the light of Thy commandments, O Christ, unto the ages!
 
 *We praise, we bless, and we bow down in worship before the Lord.*
-*Katavasia: Heirmos:*
-*Heirmos:* Him Who is borne upon the throne of glory, and unceasingly glorified as God by the Angels and the heavens, bless, hymn, and supremely exalt unto the ages!
+*Katavasia: Irmos:*
+*Irmos:* Him Who is borne upon the throne of glory, and unceasingly glorified as God by the Angels and the heavens, bless, hymn, and supremely exalt unto the ages!
 
-*Ode 9. Heirmos: "Blessed be the Lord God" (Бл҃гослове́нъ Гдⷭ҇ь Бг҃ъ):*[^1460]
+*Ode 9. Irmos: "Blessed be the Lord God" (Бл҃гослове́нъ Гдⷭ҇ь Бг҃ъ):*[^1460]
 *Troparion:* Blessed is the Lord God of Israel, Who by His Cross hath destroyed the ancient curse (Gal. 3:13), and hath granted us its dominion, refuge, and firm foundation, whereby with its horns we now gore our enemies (Ps. 43:6 LXX; Deut. 33:17)![^1461]
 
 *Troparion:* As with cords I am bound fast by measureless evils, and Thy saving paths, O Christ, I will not to understand by my own will; do Thou convert me by Thy Cross,...
@@ -102,7 +102,7 @@ I flee unto thy protection, O Holy Virgin Theotokos; I know that I shall obtain 
 
 *Theotokion:* All generations call thee blessed, O pure one (Luke 1:48); for Jesus alone, born of thy womb, as He Himself knows, hath wrought great things for thee, O Virgin; Him do thou implore that thy flock and people may be saved!
 
-*Another Heirmos [Tone 8, Ode 9]: "Blessed be the Lord God" (Бл҃гослове́нъ Гдⷭ҇ь Бг҃ъ):*[^1463]
+*Another Irmos [Tone 8, Ode 9]: "Blessed be the Lord God" (Бл҃гослове́нъ Гдⷭ҇ь Бг҃ъ):*[^1463]
 *Troparion:* Blessed is the Lord God of Israel, Who by His Cross hath destroyed the ancient curse, and hath set it forth unto us now for veneration; kissing it faithfully and singing praises unto it, we unceasingly praise Thy great mercy!
 
 *Troparion:* Thou art the praise of the Church, O precious Cross, the weapon of sovereigns, and unto all the world the dispenser of humility from God, O Cross, the joy of the Orthodox, and the guardian of the inhabited earth; preserve and sanctify those who bow down before thee!
@@ -118,8 +118,8 @@ I flee unto thy protection, O Holy Virgin Theotokos; I know that I shall obtain 
 === LEAF p557 ===
 *Troparion:* Even as Thou didst save Manasseh who repented (2 Chr. 33:12–13; Pr. Man.),[^1465] O God, save me also, who bitterly repent with tears, and cast not away Thy servant; for I have bent down my soul, living prodigally all my days like that Prodigal Son (Luke 15:11–32)![^1466]
 
-*Katavasia: Heirmos:*
-*Heirmos:* Blessed be the Lord God of Israel, Who hath raised up a horn of salvation for us in the house of His servant David; wherein the Dayspring from on high hath visited us, and guided our feet into the way of peace (Luke 1:68–69, 78–79)!
+*Katavasia: Irmos:*
+*Irmos:* Blessed be the Lord God of Israel, Who hath raised up a horn of salvation for us in the house of His servant David; wherein the Dayspring from on high hath visited us, and guided our feet into the way of peace (Luke 1:68–69, 78–79)!
 
 *Exaposteilarion: In the Tone of the Oktoechos.*
 

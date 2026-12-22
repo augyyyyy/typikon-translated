@@ -1,7 +1,7 @@
 === LEAF p271 ===
 ...exalt Him unto the ages.
 
-*Another [Canon]. The Heirmos the same:*
+*Another [Canon]. The Irmos the same:*
 *Troparia:*
 By the sprinkling of thy blood, the alien fire of delusion was extinguished; sicknesses were driven away, and demons vanished through thy supplication unto God, O Apostle Titus. Therefore we praise thee as a divine servant of Christ the King of all.
 
@@ -12,7 +12,7 @@ Having become a most honorable receptacle of light, thou didst enlighten the wor
 *Theotokion:*
 The sword that turned of old now turns its back to me, O Virgin,[^851] for thou hast borne the Word clothed in flesh and understood in two natures, before Whom the angelic ranks tremble and whom earthly beings glorify unto the ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Let every earthborn mortal leap for joy, enlightened in spirit; and let the nature of the bodiless minds celebrate, honoring the sacred festival of the Mother of God, and let them cry aloud: Rejoice, O all-blessed Theotokos, pure Ever-Virgin!
 
 *Troparia:*
@@ -25,7 +25,7 @@ Thy most radiant and illustrious memory hath shone forth upon us, enlightening a
 *Theotokion:*
 Put to death our carnal mortifications, O pure Birthgiver of God; calm the tempest of our passions, quiet our turmoil, and establish with divine thoughts the hearts of those who honor thee with faith, O pure one, our unashamed Protectress.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Eve indeed, through the disease of disobedience, brought in the curse; but thou, O Virgin Theotokos, through the sprout of the bearing in thy womb—
 
 === LEAF p272 ===
@@ -90,7 +90,7 @@ Standing by the Cross of thy Son and God, and beholding His longsuffering, the p
 Thy martyrs, O Lord, in their sufferings received incorruptible crowns from Thee, our God. For having Thy strength, they cast down the tormentors and crushed the powerless insolence of the demons. By their supplications save our souls.
 
 *At Matins, both Canons of the Octoechos, and of the Saints to 4, Tone 6.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Traversing the deep on foot as on dry land, Israel, beholding the pursuer Pharaoh drowned, cried aloud: Let us sing unto God a song of victory!
 
 *Troparia:*
@@ -103,7 +103,7 @@ Delighting in lips dripping with the sweetness of divine understanding, O Adrian
 *Theotokion:*
 Having received thy Creator from thy seedless womb, incarnate beyond understanding as He Himself willed, O pure one, thou hast truly appeared as the Lady of creatures.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession.
 
 *Troparia:*
@@ -132,7 +132,7 @@ Tempest-tossed by passionate billows, I, conscious of my sins, cry warmly unto t
 *Stavrotheotokion:*
 The Virgin and Ewe, beholding upon the Cross the Lamb born seedlessly from her, pierced by a spear, wounded by the arrows of grief, cried out weeping in pain: What is this new mystery? How dost Thou die, Who art the only Lord of life? Therefore arise, raising up our fallen forefather.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Christ is my power, God and Lord, the venerable Church sings in a manner befitting God, crying out from a pure mind, keeping feast in the Lord.
 
 *Troparia:*
@@ -145,7 +145,7 @@ With thy blood thou didst dye for thyself a garment of incorruption, having stri
 *Theotokion:*
 Truly ineffable and incomprehensible to those on earth and in heaven, O Theotokos, Ever-Virgin, are the mysteries of thy divinely-magnificent childbirth.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 With Thy divine light, O Good One, illumine in love, I pray Thee, the souls of those who awake early unto Thee, that they may know Thee, O Word of God, as true—
 
 === LEAF p276 ===
@@ -161,7 +161,7 @@ The dew of thy venerable words became truly a healing of pains unto thy spouse, 
 *Theotokion:*
 Confessing thee from our soul as the Theotokos, O good Lady of the world, save us; for we have thee as an invincible protection, the true Birthgiver of God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Greatly-Merciful One!
 
 *Troparia:*
@@ -183,7 +183,7 @@ Having valiantly desired Christ the King, nailed in the flesh upon the mighty tr
 === LEAF p277 ===
 ...rejoicing of the martyrs, O Christ!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The angel made the furnace a source of dew for the venerable youths, while the command of God, consuming the Chaldeans, persuaded the tormentor to cry out: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -196,7 +196,7 @@ Having hidden the martyr's hand[^855] as a precious treasure, thou didst not sur
 *Theotokion:*
 The existing prophets openly proclaimed the mystery of thy honorable childbirth, O pure one; and now we, beholding the fulfillment from afar, piously bless thee.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Out of the flame Thou didst pour dew for the venerable ones, and with water didst burn up the sacrifice of the righteous one; for Thou dost all things, O Christ, merely by willing them: Thee we exalt unto all ages.
 
 *Troparia:*
@@ -209,7 +209,7 @@ Having shattered the snares of demons and desired the beauty of Christ, thou was
 *Theotokion:*
 Thou didst conceive the Word from the Light-giver of light, and ineffably gavest birth to the Transubstantial One; for the Spirit of God dwelt within thee, O Virgin. Therefore we sing of thee, O pure one, unto the ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 It is not possible for men to see God, upon Whom the angelic ranks dare not gaze; but through thee, O all-pure one, the incarnate Word appeared unto men, Whom magnifying, together with the heavenly hosts, we call thee blessed.
 
 *Troparion:*
@@ -267,7 +267,7 @@ With the streams of thy tears thou didst cultivate the barren desert, and by sig
 
 *At Matins, both Canons of the Octoechos, and of the Saint to 4.*
 *A creation of Theophanes. Tone 8.*
-*Ode 1. Heirmos: Let us sing...*
+*Ode 1. Irmos: Let us sing...*
 
 === LEAF p280 ===
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone hath been gloriously glorified.
@@ -282,7 +282,7 @@ Bearing thy cross upon thy shoulder, O father, thou didst follow with love Him W
 *Theotokion:*
 The transcendent Word saves me by His goodness, having willed to become incarnate from thy womb, O pure Virgin Mother.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou art the confirmation of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee.
 
 *Troparia:*
@@ -304,5 +304,5 @@ Not departing from the divine essence, having become flesh in thy womb; but God 
 *Stavrotheotokion:*
 The undefiled Ewe of the Word, the incorrupt Virgin Mother, beholding suspended upon the Cross Him Who sprouted without travail from her, weeping in fitting maternal grief, cried aloud: Woe is me, O my Child! How dost Thou suffer willingly, desiring to deliver man from the passions of dishonor?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation; I understood...

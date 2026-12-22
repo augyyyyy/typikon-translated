@@ -15,7 +15,7 @@ Kissing Thy voiceless mouth, She who bare Thee, O Christ, pressing Thee to herse
 
 Persian kings brought gifts unto Thee, O Master, worshipping Thee as God; but now, O Child, Nicodemus brings ointments for burial as unto a mortal. How shall I bury Thee, O my God?
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Early in the morning I wake unto Thee, Who for mercy's sake didst empty Thyself without change, and even unto suffering didst impassibly condescend, O Word of God: grant peace unto me who am fallen, O Lover of mankind!
 
@@ -35,7 +35,7 @@ How can I bear the pangs of my inward parts, O Child, kissing Thine eyes extingu
 
 Shall I rather descend into hades to behold Thy glory, O my Son, and ascend again with Thee? For I cannot bear to hold Thy breathless Body motionless, and to kiss Thy wounded members.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Jonah was caught, but not held fast in the belly of the sea monster; for bearing an image of Thee, Who didst suffer and wast given over to burial, he came forth from the monster as from a bridal chamber, and he cried aloud unto the guard: Ye that observe vanity and falsehood, ye have forsaken this mercy![^375]
 
@@ -66,7 +66,7 @@ He Who shut the abyss is beheld dead, and wrapped in myrrh and a winding-sheet, 
 
 He Who upholds all things was lifted up upon the Cross, and all creation laments, beholding Him hanging naked upon the Tree: the sun hid its rays, and the stars withdrew their light; the earth with great fear was shaken, and the sea fled, and the rocks were rent; and many tombs were opened, and the bodies of holy men arose; hades groans below, the Jews take counsel to slander the Resurrection of Christ, and the women cry aloud: This is the most blessed Sabbath, wherein Christ, having fallen asleep, shall rise again on the third day!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 Ineffable wonder! He Who delivered the holy youths from the flame in the furnace is laid dead and breathless in a tomb, for the salvation of us who sing: Blessed art Thou, O God our Redeemer!
 
@@ -87,7 +87,7 @@ Addressing the revealer of the mysteries of Thy Nativity, O Master, the Virgin w
 How did the lawless people have no pity, O sweetest Child, beholding Thee hanging naked upon the Tree, but like savage wild beasts pierced Thy divine ribs? How was shaken creation not dissolved? Yet manifestly all things were held together by Thy hand, O Word!
 
 === LEAF p203 ===
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Be astonished and afraid, O heaven, and let the foundations of the earth be shaken! For lo, He that dwells in the highest is numbered among the dead, and is lodged as a stranger in a small tomb: Him do ye children bless, ye priests praise, ye people exalt supremely unto all ages!
 
@@ -107,7 +107,7 @@ Give ear, O heaven and earth, and lend an ear to my maternal lamentations! For l
 
 While the Pure One thus cried aloud: Would that I might hear the voice of sweetest Jesus, and the lips divinely moving, and see Thine eyes shining brightly, beautiful in splendor; that I might see Thee risen again, O my Son, and be filled with joy instead of bitterness!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Weep not for Me, O Mother, beholding in the tomb the Son Whom thou didst conceive in the womb without seed; for I shall arise and be glorified, and as God I shall unceasingly exalt in glory them that magnify thee with faith and love.
 
@@ -127,7 +127,7 @@ Go, O Child, into hades, to raise up as God with Adam those sprung from Adam who
 
 O all-blessed Mother! weeping before the gates of the tomb, shed tears no longer; for I shall arise and be glorified, and having radiantly proclaimed "Rejoice!" unto thee, I will bestow ineffable joy, having ascended into the heavens.
 
-*Then in place of "It is truly meet": Heirmos: Weep not for Me, O Mother:*
+*Then in place of "It is truly meet": Irmos: Weep not for Me, O Mother:*
 
 === LEAF p204 ===
 *Then the Trisagion; and after "Our Father": Kontakion: He Who shut the abyss; and the rest as usual. And the Dismissal.*
@@ -140,13 +140,13 @@ O all-blessed Mother! weeping before the gates of the tomb, shed tears no longer
 
 *And straightway, the priest having given the blessing, we say the Trisagion; and after "Our Father": "Lord, have mercy" (12 times).*
 *Glory, both now: "Come, let us worship" (thrice).*
-*Then Psalm 50 [51], and the Canon of Great Saturday Matins in Tone 6: "He Who in ancient times concealed..." The Heirmos twice, and the troparia to 12. And at the end, the Heirmos by both choirs together.*
+*Then Psalm 50 [51], and the Canon of Great Saturday Matins in Tone 6: "He Who in ancient times concealed..." The Irmos twice, and the troparia to 12. And at the end, the Irmos by both choirs together.*
 *After Ode 3, the Sessional Hymn: "Thy tomb, O Savior..." Glory, both now: the same.*
 *And the homily of Saint Epiphanius of Cyprus[^379] is read, whose beginning is: "What is this great silence today?"*
 *After Ode 6, the Kontakion and Ikos of Great Saturday.*
 *Then a reading from the words of Chrysostom, from Matthew, at the end of the commentary on the Gospel, or the sermon on the Resurrection from John.*
 *Then Ode 7.*
-*After Ode 9, at the end, the Heirmos by both choirs together, and a prostration to the ground.*
+*After Ode 9, at the end, the Irmos by both choirs together, and a prostration to the ground.*
 *And after the conclusion of the Canon, the Trisagion; and after "Our Father": Troparion: "When Thou didst descend unto death..."*
 
 === LEAF p205 ===
@@ -281,9 +281,9 @@ And upon those in the tombs bestowing life.
 === LEAF p209 ===
 *And the superior begins the Canon, the creation of master John of Damascus. Tone 1:*[^387]
 
-*Heirmos: It is the day of Resurrection. The heirmoi to 8, and the troparia to 12, with the refrain: "Christ is risen from the dead." And again at the end each choir chants the Heirmos. And at the end, at the coming together, the katavasia, the same Heirmos: It is the day of Resurrection; and after it: Christ is risen... in full, thrice. And let the superior always make the beginning of the Canon at each ode, whether the right or left choir happens to begin. And at the beginning of the Canon he censes the holy icons, and both choirs, and the brethren according to order. And after each ode there is a Little Litany outside the sanctuary, as we said, on this holy day. The exclamation within the sanctuary from the priest. After Ode 1 the right choir chants; after Ode 3 the left choir chants. In this manner we chant also at the other odes.*
+*Irmos: It is the day of Resurrection. The irmoi to 8, and the troparia to 12, with the refrain: "Christ is risen from the dead." And again at the end each choir chants the Irmos. And at the end, at the coming together, the katavasia, the same Irmos: It is the day of Resurrection; and after it: Christ is risen... in full, thrice. And let the superior always make the beginning of the Canon at each ode, whether the right or left choir happens to begin. And at the beginning of the Canon he censes the holy icons, and both choirs, and the brethren according to order. And after each ode there is a Little Litany outside the sanctuary, as we said, on this holy day. The exclamation within the sanctuary from the priest. After Ode 1 the right choir chants; after Ode 3 the left choir chants. In this manner we chant also at the other odes.*
 
-*The Canon, Tone 1. Ode 1. Heirmos:*
+*The Canon, Tone 1. Ode 1. Irmos:*
 
 It is the day of Resurrection! Let us be illumined, O ye people! Pascha, the Pascha of the Lord! For from death unto life, and from earth unto heaven, hath Christ God brought us over, as we sing the song of victory!
 
@@ -303,7 +303,7 @@ Let the heavens worthily rejoice, and let the earth be glad, and let the whole w
 
 **Choir:** Amen.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Come, let us drink a new drink, not miraculously brought forth from a barren rock, but the Fountain of incorruption springing from the tomb of Christ, in Whom we are established.
 
@@ -328,7 +328,7 @@ When they that were with Mary came before the dawn and found the stone rolled aw
 *And a reading in Gregory the Theologian, whose beginning is: "Upon my watch will I stand."[^389] And after the reading, the brethren light their tapers again.*
 
 === LEAF p210 ===
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Let Habakkuk the divine speaker stand with us upon divine watch, and show forth the light-bearing angel who clearly says: Today salvation is come to the world, for Christ is risen as almighty!
 
@@ -350,7 +350,7 @@ David the forefather of God leaped, dancing before the symbolic ark; and beholdi
 
 **Choir:** Amen.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Let us awake early in the deep dawn, and instead of myrrh let us bring a hymn unto the Master; and we shall behold Christ, the Sun of Righteousness, causing life to dawn for all!
 
@@ -368,7 +368,7 @@ Bearing tapers, let us go forth to meet Christ proceeding from the tomb as a Bri
 
 **Choir:** Amen.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Thou didst descend into the deepest parts of the earth, and didst shatter the eternal bars that held the fettered, O Christ; and on the third day, as Jonah from the whale, Thou didst arise from the tomb!
 

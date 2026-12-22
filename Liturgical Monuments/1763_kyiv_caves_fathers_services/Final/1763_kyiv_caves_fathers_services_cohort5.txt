@@ -63,7 +63,7 @@ Who can recount as is meet thy labors and ascetic feats...
 *Service to the Venerable Fathers*
 
 *Canon of the Feast, on 6; and of the Venerable, on 6.*
-*Tone 4. Ode 1. Heirmos:*[^88]
+*Tone 4. Ode 1. Irmos:*[^88]
 Chant, all ye peoples, unto Him that delivered Israel from the bitter servitude of Pharaoh, and guided them with unwetted feet through the deep of the sea, a song of victory: for He is glorified!
 
 *Troparia:*
@@ -79,7 +79,7 @@ For the sake of love toward all didst thou labor, meticulously preparing graves,
 *Both now:*
 Who can worthily praise thee, the most glorious Mother of God, in all generations! Therefore neither do I dare beyond my mind, but bring only the angelic greeting: Rejoice!
 
-*Ode 3. Heirmos:*[^89]
+*Ode 3. Irmos:*[^89]
 Establish me, O Christ, upon the immovable rock of Thy commandments, and enlighten me with the light of Thy countenance: for there is none holy above Thee, O Lover of mankind.
 
 *Troparia:*
@@ -106,7 +106,7 @@ Living by abstinence, thou didst subdue natural passions unto the spirit, being 
 *Glory, both now: Theotokion:*
 Having conceived beyond nature, and beyond nature given birth unto thy Creator and God, pray for us who constantly sin, that being liberated, we may sing to thee with love, O pure Virgin Mother.
 
-*Ode 4. Heirmos:*[^90]
+*Ode 4. Irmos:*[^90]
 Foreseeing from on high the radiance of the mystery of Thy dispensation, O Christ, Habakkuk divinely beholding it cried out clearly: Thou hast gone forth for the salvation of Thy people, O Lover of mankind!
 
 *Troparia:*
@@ -129,7 +129,7 @@ The prayer of Thy humble cave-dweller, O Lord, passed through the clouds: whom w
 *Both now:*
 Thou that didst give birth unto the eternal Life, and through Him that was condemned didst quicken all: quicken us that are deadened by the venom of sin, and have compassion through the oil of thy mercy, that we may cry unto thee, O Sovereign Lady: Thou art the cause and deliverance of our life.
 
-*Ode 5. Heirmos:*[^91]
+*Ode 5. Irmos:*[^91]
 Rising early from the night we hymn Thee, O Christ, Co-beginningless with the Father and Savior of our souls: grant peace unto the world, O Lover of mankind.
 
 *Troparia:*
@@ -148,7 +148,7 @@ A strange wonder, how within thy flesh-bearing womb thou didst receive the divin
 **[Right Page — Fol. 39r]**
 *To Mark and Theophilus*
 
-*Ode 6. Heirmos:*[^92]
+*Ode 6. Irmos:*[^92]
 Thou didst save the Prophet from the whale, O Lover of mankind: lead me up also from the depth of transgressions, I pray Thee.
 
 *Troparia:*
@@ -178,7 +178,7 @@ Crying unto the Creator of angels and of all creation, and having ever served Hi
 
 ...rejoice, thou that didst make the dead John move from his place; rejoice, thou that didst guide Theophilus unto salvation! Rejoice, thou that didst acquire nothing upon earth; rejoice, thou that hast imperishable riches in heaven! Rejoice, thou that didst satisfy thy humble body with a single prosphora and moderate water with a cup; rejoice, thou that by thy cross didst heal many passions! Rejoice, thou that grantest help in necessities unto all who have recourse to thy tomb; rejoice, O Mark, healer of our infirmities!
 
-*Ode 7. Heirmos:*[^93]
+*Ode 7. Irmos:*[^93]
 When the holy servers heard the concord of the tormentor's people agreeing together, hearing the youths of David singing songs, they destroyed the tormentor's impious command, and changed the flame into dew, singing the hymn: Supremely exalted God of our fathers and our God, blessed art Thou!
 
 *Troparia:*
@@ -194,7 +194,7 @@ For the comfort of him that sorrowed, thou didst announce unto him, O father, th
 *Both now:*
 Being in the sorrow of my despair, I have no comfort; therefore unto thee, O Sovereign Lady of the world, do I flee, saying: O my joy, deliver me from them that have compassed me about, for many dogs have surrounded me, and there is none that can deliver me; rejoice, O blessed Virgin!
 
-*Ode 8. Heirmos:*[^94]
+*Ode 8. Irmos:*[^94]
 Unto Him that preserved the children from the flame of the burning fiery furnace, and descended unto them in the appearance of an angel, chant unto the Lord, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -216,7 +216,7 @@ O hospitable Light, Holy Trinity, Thou didst fulfill the promise of Thy servant 
 *Both now:*
 Thou that didst give birth unto the true Light, O all-pure one, me who wander in sinful darkness and have no vision of repentance, enlighten by thy grace: for thou art radiant, swiftly showing forth light unto them that are in darkness, O Virgin Mother of God.
 
-*Ode 9. Heirmos:*[^95]
+*Ode 9. Irmos:*[^95]
 Thee, the luminary of the Light and Mother of God, the most marvelous glory and higher than all creatures, in hymns do we magnify.
 
 *Troparia:*
@@ -347,8 +347,8 @@ Precious in the sight of the Lord is the death of His venerable ones.
 *After the 50th Psalm, the Evening Sticheron, Tone 8:*
 The host of monastics...
 
-*Canon of the Feast, with the heirmos, on 6; and of the Venerable, on 6, Tone 2.*
-*Ode 1. Heirmos:*[^100]
+*Canon of the Feast, with the irmos, on 6; and of the Venerable, on 6, Tone 2.*
+*Ode 1. Irmos:*[^100]
 He uncovered the bottom of the deep, and on dry land leads His own, having covered in it the adversaries, the Lord strong in battles: for He is glorified!
 
 *Troparia:*
@@ -364,7 +364,7 @@ For the sake of the many ascetic feats and labors wrought by thee, which through
 *Both now:*
 For the sake of the prayers of thy servant, wall me about by thy power, O pure Virgin, and show me unapproachable unto enemies: for thou didst give birth unto the unapproachable God, Who in human nature for my sake now stands naked at the Jordan.
 
-*Ode 3. Heirmos:*[^101]
+*Ode 3. Irmos:*[^101]
 The Lord Who gives strength unto our kings, and exalts the horn of His anointed, is born of the Virgin, and comes unto baptism: unto Him let us, the faithful, cry out: There is none holy as our God!
 
 === LEAF p48 ===
@@ -392,7 +392,7 @@ The divine light shining around thee drove away its beams, and pursued them that
 *Glory, both now: Of the Feast.*
 Jesus born of the Virgin Mary, and baptized in Jordan by John: the Holy Spirit descended upon Him in the form of a dove: therefore the Prophet with the angels cried out: Glory to Thy coming, O Christ; glory to Thy kingdom; glory to Thy dispensation, O only Lover of mankind!
 
-*Ode 4. Heirmos:*[^102]
+*Ode 4. Irmos:*[^102]
 I heard, O Lord, Thy voice which Thou didst speak, the voice of one crying in the wilderness, when Thou didst thunder over many waters, bearing witness unto Thy Son, wholly being filled with the Spirit that descended, he cried out: Thou art Christ, the wisdom and power of God!
 
 **[Right Page — Fol. 44r]**
@@ -411,7 +411,7 @@ Unto God didst thou commit the judgment of them that grieved thee, Whose vengean
 *Both now:*
 A fierce adversary, conscience contending with me concerning sins, with which I did not come to agreement by correction when I was on the path of life, now has dragged me unto the Judge, that I may receive judgment according to deeds, and not go forth thence until I have reckoned unto the last farthing. Woe is me! Who shall deliver me from this evil, if thou, O pure one, grant me not help?
 
-*Ode 5. Heirmos:*[^103]
+*Ode 5. Irmos:*[^103]
 Jesus the Author of life comes to loose the condemnation of Adam the first-formed; needing no purification as God, He cleanses the fallen in Jordan: wherein having lulled to sleep enmity, He grants the peace that surpasses all understanding.
 
 *Troparia:*
@@ -434,7 +434,7 @@ They that expected to hide their evil-doing, having this plunder and the convict
 *Both now:*
 I desired to hide myself from the all-seeing God by mine evil deeds, but the conviction that exists in my inward parts, like a great burden, uncovers my shame: knowing not what else to do, I cry unto thee: Have mercy on me, O compassionate Mother, even though shame has covered my face.
 
-*Ode 6. Heirmos:*[^104]
+*Ode 6. Irmos:*[^104]
 The voice of the Word, the candlestick of the Light, the dayspring of the Sun, the Forerunner in the wilderness cries out repentance unto all peoples, and says: Cleanse yourselves beforehand, for lo, Christ stands by, delivering the world from corruption!
 
 *Troparia:*
@@ -456,7 +456,7 @@ Drawn by mine own will, I fell into the pit of destruction, and I have no hope o
 *Kontakion, Tone 7:*
 Forbidding the lawless to do lawlessness, thou wast cast by them into the streams of the river, O Gregory worthy of wonder; where receiving a blessed end, now with the angels thou standest before the Master's throne: pray thou for our souls.
 
-*Ode 7. Heirmos:*[^105]
+*Ode 7. Irmos:*[^105]
 The godly youths that had communion with the burning fiery furnace, the whistling dew-bearing spirit preserved unharmed, and the descent of God's angel: therefore bedewed in the flame, thankfully they chanted: O supremely praised Lord and God of our fathers, blessed art Thou!
 
 *Troparia:*
@@ -472,7 +472,7 @@ The sting of death is sin, which kills a man, and there is no healing for this u
 *Both now:*
 Being the intelligible book, O Mary Bride of God, in which by the finger of the all-holy Spirit the Father's Word was written, vouchsafe all of us, O blessed one, to be written in the books of the living.
 
-*Ode 8. Heirmos:*[^106]
+*Ode 8. Irmos:*[^106]
 A most glorious mystery did the Babylonian furnace show forth, pouring forth dew; even as Jordan was to receive with its streams the immaterial fire, and to embrace the Creator baptized in the flesh: Whom the peoples bless, and supremely exalt unto all ages!
 
 *Troparia:*
@@ -496,7 +496,7 @@ Seeing that nothing was hidden from thee, O father, falling down they asked forg
 *Both now:*
 Having eaten of the unblessed fruit, I faint with spiritual death: beholding thee therefore, the Mother of life, I stretch forth my voice: add unto me the life-giving weeping of repentance, that coming a little to myself, I may find life, and supremely exalt thee, O Mother of God, unto all ages.
 
-*Ode 9. Heirmos:*[^107]
+*Ode 9. Irmos:*[^107]
 Every tongue is at a loss to praise thee as is meet, and an intellect transcendent is dazed to sing of thee, O Mother of God: but being good, accept our faith; for thou knowest our divine love: for thou art the protectress of Christians: thee do we magnify.
 
 *Troparia:*

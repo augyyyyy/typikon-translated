@@ -1,6 +1,6 @@
 === LEAF p401 ===
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Every tongue is at a loss to praise thee worthily, and even an intellect beyond this world is dazed to hymn thee, O Birthgiver of God; nevertheless, being good, accept our faith, for thou knowest our divine love; for thou art the protectress of Christians: thee do we magnify.[^2875]
 
 *Troparion:*
@@ -18,7 +18,7 @@ The lamp hath arrived from Comana to be placed upon the lampstand; the adornment
 *Theotokion:*
 With the most radiant lightnings of Him Who was ineffably born of thee, O Maiden, holy Birthgiver of God, enlighten my soul, darkened by material transgressions, O all-pure one, and unwilling to do good; that I may unceasingly proclaim thy greatness.[^2880]
 
-*Another. Heirmos:*
+*Another. Irmos:*
 A new and God-befitting wonder: for the Lord openly passes through the shut virginal portal; bare at His entrance, God hath appeared flesh-bearing at His going forth, and the door remains shut; her do we ineffably magnify as the Mother of God.[^2881]
 
 *Troparion:*
@@ -97,7 +97,7 @@ With the streams of thy tears thou didst cultivate the barren desert, and by sig
 
 *At Matins, both canons of the Octoechos, and of the Saint on 6.*
 *Whose acrostic is: "I honor Ephrem, the noetic Euphrates." A composition of Theophanes.*
-*Tone 6. Ode 1. Heirmos:*
+*Tone 6. Ode 1. Irmos:*
 *Traversing the deep on foot as on dry land...*[^2905]
 
 === LEAF p405 ===
@@ -114,7 +114,7 @@ Having quenched the flame of passions with torrents of tears, thou wast an honor
 *Theotokion:*
 Having incorruptibly received the Word in thy womb, thou didst give birth unto Him Who delivers from corruption those who ever serve Him, O pure Virgin Mother, truly the gate of life.[^2909]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.[^2910]
 
 *Troparion:*
@@ -135,14 +135,14 @@ As a treasury of wisdom of the mysteries of Christ and a cup of divine contritio
 *Glory... Both now..., Theotokion:*
 Fervent and unconquerable protectress, certain and unashamed hope, rampart, shelter, and haven of those who flee unto thee, O ever-virgin pure one: pray with the angels unto thy Son and God to give peace unto the world, and salvation, and great mercy.[^2916]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 === LEAF p406 ===
 
 *Stavrotheotokion:*
 By the Cross of thy Son, O woman full of the grace of God, all idolatrous delusion hath been abolished, and the power of demons hath been trampled down; therefore do we, the faithful, ever hymn and bless thee as is meet, and confessing thee to be truly the Birthgiver of God, we magnify thee.[^2917]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Christ is my power, my God and Lord, the honorable Church sings in a God-befitting manner, crying out from a pure mind, keeping festival in the Lord.[^2918]
 
 *Troparion:*
@@ -160,7 +160,7 @@ Having been strengthened by the grace of the Almighty, thou didst take the field
 *Theotokion:*
 As a divine temple, as a holy mountain, as a fountain of incorruption, as the only chosen one for God our Creator, let us bless the Virgin.[^2923]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 With Thy divine light, O Good One, enlighten with love the souls of those who rise early unto Thee, I pray, that they may know Thee, O Word of God, the true God, Who callest them from the gloom of sin.[^2924]
 
 *Troparion:*
@@ -175,12 +175,12 @@ Truly wast thou a capacious temple of the Trinity, O father, variegated with gra
 *Theotokion:*
 The tasting of the tree in Eden showed me dead through the wicked assault of the serpent; but thou, having given birth unto Christ the Giver of life, hast quickened me, O only woman full of the grace of God.[^2928]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 
 === LEAF p407 ===
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Beholding the sea of life surging with the tempest of temptations, and fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Greatly Merciful One.[^2929]
 
 *Troparion:*
@@ -201,7 +201,7 @@ Ever foreseeing the hour of judgment, thou didst weep bitterly, O Ephrem, as a l
 *Ikos:*
 Distill the waters of thy grace into my soul, washing it from every defilement of impurity; that having been cleansed from these, and having completed the remaining time of life zealously and spiritually in all things, it may delight in the divine sweetness whereof thou hast partaken, and wherewith thou hast watered all who are burned by the passions; for behold, by thy words thou dost rouse the slothful unto repentance.[^2935]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The angel made the furnace dew-yielding for the venerable youths, but the command of God, consuming the Chaldeans, persuaded the tyrant to cry: Blessed art Thou, O God of our fathers.[^2936]
 
 *Troparion:*
@@ -215,7 +215,7 @@ Beyond word is thy conception, O Bride of God, for thou didst bear God the Word,
 
 === LEAF p408 ===
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 From the flame Thou didst pour forth dew for the venerable ones, and the sacrifice of the righteous one Thou didst consume with water; for Thou, O Christ, doest all things solely by willing: Thee do we exalt above all unto all ages.[^2940]
 
 *Troparion:*
@@ -227,7 +227,7 @@ Besprinkled with the streams of divine dogmas, flowing as another river from Ede
 *Theotokion:*
 Confessing thee to be the true Birthgiver of God, with angelic voice we cry unto thee with faith: Rejoice; for thou alone didst bear Joy upon earth, O woman full of grace, ever-blessed one.[^2943]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 It is impossible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the Word incarnate hath appeared unto men; Whom magnifying, with the heavenly hosts we bless thee.[^2944]
 
 *Troparion:*

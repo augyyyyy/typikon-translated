@@ -4,7 +4,7 @@ Enlightened by the Divine Spirit, thou didst proclaim with boldness the traditio
 *Glory... Both now... of the Feast, Tone 3, Podoben: "Beholding the beauty of thy virginity" (Красотѣ̀ дѣ́тва):*[^237]
 The radiance of Thy divine glory, as far as they were able, Thou didst show forth, O Word of God, unto Thy disciples, when transfigured upon Mount Tabor; whereby we also have been enlightened who sing unto Thee, O only immutable and immortal Lord. For unto Thee with faith we cry: Glory, O Christ, unto Thy kingdom!
 
-*Ode 4. Heirmos:*[^238]
+*Ode 4. Irmos:*[^238]
 From Thy flesh rays of Divinity went forth unto the prophets and apostles; therefore their leaders, singing, cried out: Glory to Thy power, O Lord!
 
 *Troparia:*
@@ -14,7 +14,7 @@ The sensible sun was hidden by the radiance of the Divinity, as on Mount Tabor i
 
 The immaterial Fire was seen, not consuming bodily matter, as Thou didst appear unto Moses and Elijah and the apostles, O Master, being One of two perfect natures.
 
-*Another [Canon of the Saint]. Heirmos:*[^239]
+*Another [Canon of the Saint]. Irmos:*[^239]
 Having perceived with farsighted eyes the mountain overshadowed by the grace of God, Habakkuk proclaimed that the Holy One of Israel would come forth from thee, for our salvation and renewal.
 
 *Troparia:*
@@ -28,7 +28,7 @@ Lawfully thou wast shown to be sanctified from childhood, having been enlightene
 He Who is higher than every conceivable creation, performing upon earth the mystery of life-originating divine creation which is beyond understanding, having adorned thee with the splendors of virginity, took up His abode in thy womb, O all-pure one.
 
 === LEAF p92 ===
-*Ode 5. Heirmos:*[^240]
+*Ode 5. Irmos:*[^240]
 Why hast Thou cast me off from Thy presence, O Light unwaning, and a strange darkness hath enveloped me, the wretched one? But turn me back, and direct my paths toward the light of Thy commandments, I pray Thee.
 
 *Troparia:*
@@ -38,7 +38,7 @@ Having created man with invisible hands according to Thine own image, O Christ, 
 
 Mingled without confusion, Thou didst show us the burning coal of Divinity, consuming sins and enlightening souls, upon Mount Tabor; and Thou didst astonish Moses, Elijah, and the foremost disciples.
 
-*Another [Canon of the Saint]. Heirmos:*[^241]
+*Another [Canon of the Saint]. Irmos:*[^241]
 Being the God of peace and Father of mercies, Thou hast sent unto us the Angel of Thy great Counsel, granting peace; therefore, having been guided to the light of divine knowledge, waking early out of the night, we glorify Thee, O Lover of mankind.
 
 *Troparia:*
@@ -51,7 +51,7 @@ Having put to death the carnal mind of thy flesh in ascetic labors, O exceedingl
 *Theotokion:*
 O Holy of Holies, pure Virgin, thou didst give birth unto the Holy of Holies Who sanctifies all, Christ the Deliverer; therefore we proclaim thee Queen and Lady of all, as Mother of the Creator of creation.
 
-*Ode 6. Heirmos:*[^242]
+*Ode 6. Irmos:*[^242]
 Cleanse me, O Savior, for many are my iniquities, and bring me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou hear me, O God of my salvation.
 
 *Troparia:*
@@ -64,7 +64,7 @@ The shadow of the law hath passed away and grown weak, and Christ the Truth is m
 
 The pillar of fire most clearly prefigured Christ transfigured, and the cloud manifestly prefigured the grace of the Spirit that overshadowed upon Tabor.
 
-*Another [Canon of the Saint]. Heirmos:*[^243]
+*Another [Canon of the Saint]. Irmos:*[^243]
 The sea monster spat forth Jonah from its belly like a babe, just as it had received him; and the Word, having dwelt in the Virgin and taken flesh, came forth, having preserved her incorrupt. For from that which suffered no corruption, He preserved her who bare Him unharmed.
 
 *Troparia:*
@@ -83,7 +83,7 @@ Thou wast transfigured upon the mountain, and as far as they were able, Thy disc
 *Ikos:*[^245]
 Awake, ye sluggards, who are ever bowed down to the earth, thoughts of my soul; arise and be lifted up unto the height of divine ascent! Let us run with Peter and the sons of Zebedee, and together with them reach Mount Tabor, that we may see with them the glory of our God; and let us hear the voice which they heard from on high, and they proclaimed the Father's Radiance.
 
-*Ode 7. Heirmos:*[^246]
+*Ode 7. Irmos:*[^246]
 The Hebrew children in the furnace boldly trod down the flame
 
 
@@ -98,7 +98,7 @@ Now things unheard of have been heard; for the Son of the Virgin without a fathe
 
 Not by adoption wast Thou the Son of the Most High, but being Beloved by nature, existing before, Thou hast drawn near unto us without change: Blessed art Thou, O Lord God, unto the ages!
 
-*Another [Canon of the Saint]. Heirmos:*[^247]
+*Another [Canon of the Saint]. Irmos:*[^247]
 Thee, the noetic furnace, O Mother of God, do we the faithful consider; for as the Exalted One saved the three children, so He renewed the world, wholly in thy womb, the praised and most glorious God of our fathers.
 
 Thou art truly the beautiful adornment of the elements, O father; for having reigned over the passions, thou wast revealed as an unshakable pillar, O worthy of wonder, a bulwark of the Church, magnifying the praised and most glorious God.
@@ -110,7 +110,7 @@ Radiantly didst thou stand, O father, before the tribunal of the tormentor for C
 *Theotokion:*
 Wonderfully dost thou remain a virgin, having given birth unto the Creator of all, Who rests upon the throne of the Cherubim, O only all-blessed one, Virgin Mother all-hymned, [praising] the praised and most glorious God of our fathers.
 
-*Ode 8. Heirmos:*[^248]
+*Ode 8. Irmos:*[^248]
 The Chaldean tormentor furiously heated the furnace sevenfold for the godly; but having seen them saved by a higher power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
 Having heard Thee testified to by the Father, O Master, and being unable to endure the brightness of Thy countenance, which was firmer than human aspect, Thy disciples fell prone upon the earth
@@ -124,7 +124,7 @@ As One Who rules over heaven, and has dominion over the earth, and holds power o
 
 Having left on earth the sorrows that bring forth despondency, O Lover of mankind, the chosen of the apostles, as they followed Thee unto the divine way of life that is translated from the earth, and having obtained Thy theophany as was worthy, sang: Ye people, supremely exalt Him unto the ages!
 
-*Another [Canon of the Saint]. Heirmos:*[^249]
+*Another [Canon of the Saint]. Irmos:*[^249]
 The dew-yielding furnace prefigured the image of a supernatural wonder; for it burned not the youths whom it had received, as neither did the fire of the Divinity consume the womb of the Virgin wherein it entered; therefore chanting, let us sing: Let all creation bless the Lord, and supremely exalt Him unto all ages!
 
 With noetic fire thou didst burn up all the brushwood furnace of heresy by divine invocation, just as Elijah slew the shameful priests with the spiritual sword; and now thou singest, rejoicing: Let all creation bless the Lord, and supremely exalt Him unto all ages!
@@ -139,7 +139,7 @@ There is no blemish in thy beauty, O Virgin; for thou alone hast been shown fort
 === LEAF p96 ===
 we sing: Let all creation bless the Lord, and supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:*[^250]
+*Ode 9. Irmos:*[^250]
 Every ear was terrified at the ineffable condescension of God, that the Most High willingly came down even unto the flesh, being made man from the virginal womb; therefore, O all-pure Mother of God, we the faithful magnify thee.
 
 That Thou mightest show forth manifestly Thine ineffable second coming, that Thou mightest be revealed as the Most High God, standing in the midst of the gods, the apostles, on Tabor, Thou didst ineffably illumine Moses and Elijah; therefore, O Christ, we all magnify Thee.
@@ -148,7 +148,7 @@ Come and submit yourselves unto Me, ye people; having ascended the holy and vene
 
 Thou didst attract me with love, O Savior, and didst transform me by Thy divine desire; but burn up my sins with immaterial fire, and vouchsafe that I may be filled with Thy delight, that leaping with joy I may magnify both Thy majesties, O Good One.
 
-*Another [Canon of the Saint]. Heirmos:*[^251]
+*Another [Canon of the Saint]. Irmos:*[^251]
 The unconsumed burning bush showed forth the type of thy pure childbearing, and now we pray thee to quench the furnace of temptations that rages against us, that we may unceasingly magnify thee, O Mother of God.
 
 Thou hast found the recompense of thy labors, being now counted worthy to dwell in the heavenly mansions, O God-bearing Emilian, with the divine armies of martyrs, like a divine pillar, O most marvelous hieromartyr.
@@ -179,7 +179,7 @@ Come, ye earthborn, let us zealously ascend Mount Tabor, to behold Christ transf
 *Glory... Both now... Tone 4:*[^254]
 Beholding the uncontainable effusion of Thy light and the unapproachable nature of Thy Divinity, on the mount of the Transfiguration, O beginningless Christ, the chosen among the apostles were transformed with divine awe; and overshadowed by a radiant cloud, they heard the Father's voice confirming the mystery of Thine incarnation: that even after Thine incarnation Thou art the One Only-begotten Son and Savior of the world.
 
-*At the Liturgy: The Beatitudes of the Feast, Ode 3 of both canons, with the heirmos, to 6.*[^255]
+*At the Liturgy: The Beatitudes of the Feast, Ode 3 of both canons, with the irmos, to 6.*[^255]
 
 *In the same month, on the 9th day: The Holy Apostle Matthias.*[^256]
 

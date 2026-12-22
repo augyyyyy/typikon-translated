@@ -9,7 +9,7 @@ Beyond human nature and beyond word, O God-loving disciples, the Word, having as
 *Theotokion:*
 O shut Gate of God, through which the Most High alone passed, guide me unto the divine paths, and open unto me the doors of grace; for unto thee do I flee, O Virgin, the only protectress of mankind!
 
-*Ode 9. Heirmos: A stone cut without hands...*[^906]
+*Ode 9. Irmos: A stone cut without hands...*[^906]
 
 *Troparia:*
 "Until ye be clothed with power from on high," Thou didst say unto the disciples, "tarry ye gathered together; for behold, I am taken up, and I will send you the Comforter Who is co-enthroned with the Father!"
@@ -30,7 +30,7 @@ Spare me, O Christ, when Thou comest with glory to judge the world, dispelling t
 
 *At the Beatitudes, the Triodion, Tone 6.*
 
-*Ode 5. Heirmos: Rising early unto Thee...*[^909]
+*Ode 5. Irmos: Rising early unto Thee...*[^909]
 
 *Troparia:*
 Having overthrown the dominion of death by divine power, Thou didst rise on the third day, O my Christ, and didst ascend with glory unto the heavenly places, while Thy disciples sang praises unto Thee as God and Lover of mankind!
@@ -43,7 +43,7 @@ Clothed in human nature, having renewed the corrupted, O Word, for the sake of b
 
 *Theotokion:*
 
-*Ode 8. Heirmos: According to the Father's law...*[^910]
+*Ode 8. Irmos: According to the Father's law...*[^910]
 Having united the separated by Thy tender mercy, O Word all-good,
 
 === LEAF p382 ===
@@ -56,7 +56,7 @@ Having had mercy, O Savior, upon those whom Thou didst love, rescuing them from 
 *Theotokion:*
 Beyond the laws of nature, O Virgin, having given birth unto the Lawgiver, Who put on the renewal of the law and bestowed the brightness of grace: therefore, O pure one, free me who am now sorely overcome by the law of sin, that I may sing: "Praise the Lord, all ye works, and supremely exalt Him unto the ages!"
 
-*Ode 9. Heirmos: Every tongue is at a loss...*[^911]
+*Ode 9. Irmos: Every tongue is at a loss...*[^911]
 
 *Troparia:*
 Having had mercy on cast-off and afflicted human nature, O Thou Who alone art merciful and loving of mankind in grace, Thou didst take upon Thyself human flesh, and by Thy mighty suffering as Savior didst ascend, O Christ, on high unto the Father, having filled all things with glory!
@@ -153,9 +153,9 @@ Give rest, O our Savior, with the righteous unto Thy servants, and settle them i
 *Glory... Both now... Theotokion:*
 O Christ God, Who didst shine forth unto the world from the Virgin, and through her hast shown us to be sons of light, have mercy on us!
 
-*Then the Reading from the same homily. Psalm 50 [LXX Ps. 50]. Then we sing the Stichology... Canon to the Saint of the Temple with its Heirmos on 6; and the present Canon on 8, the composition of our venerable father Sir Theodore the Studite, Tone 8.*
+*Then the Reading from the same homily. Psalm 50 [LXX Ps. 50]. Then we sing the Stichology... Canon to the Saint of the Temple with its Irmos on 6; and the present Canon on 8, the composition of our venerable father Sir Theodore the Studite, Tone 8.*
 
-*Ode 1. Heirmos: Let us send up a song, ye people, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying: Let us sing unto Thee, the only Master!*[^922]
+*Ode 1. Irmos: Let us send up a song, ye people, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying: Let us sing unto Thee, the only Master!*[^922]
 *Refrain: Give rest, O Lord, to the souls of Thy departed servants.*
 
 *Troparia:*
@@ -180,7 +180,7 @@ Truly thou hast been shown to be a heaven upon earth, greater than the heaven on
 
 *Katavasia: "Let us send up a song..."*
 
-*Ode 2. With this Heirmos on 8. If in the Psalter we do not sing this ode, we say the rest. Heirmos: See, see that I am your God, born before the ages of the Father, and in these latter days incarnate without man of the Virgin, and having destroyed the sin of our forefather Adam, as Lover of mankind!*[^923]
+*Ode 2. With this Irmos on 8. If in the Psalter we do not sing this ode, we say the rest. Irmos: See, see that I am your God, born before the ages of the Father, and in these latter days incarnate without man of the Virgin, and having destroyed the sin of our forefather Adam, as Lover of mankind!*[^923]
 
 *Troparia:*
 "See, see that I am your God," Who by righteous judgment of old set the boundaries of life, receiving into incorruption from corruption all who have fallen asleep in the hope of everlasting resurrection!
@@ -199,7 +199,7 @@ O ineffable wonder of thy childbearing, O Virgin Mother! How dost thou give birt
 
 *Katavasia: "See, see..."*
 
-*Ode 3. Heirmos: O Word of God, Who with Thine hand didst establish the heavens in the light of Thy true knowledge: establish also the hearts of us that place our hope in Thee!*[^924]
+*Ode 3. Irmos: O Word of God, Who with Thine hand didst establish the heavens in the light of Thy true knowledge: establish also the hearts of us that place our hope in Thee!*[^924]
 
 *Troparia:*
 Account those who have completed the course of life in pious glory worthy, O God, to be clothed with the crown of the righteous, and to enjoy heavenly blessings!
@@ -229,7 +229,7 @@ Show thy speedy protection, help, and mercy upon thy servants, and calm the wave
 
 *And the Reading.*
 
-*Ode 4. Heirmos: Looking from the mountain overshadowed, O Word, the Prophet foresaw in divine vision that from the alone Mother of God Thou wouldst become incarnate, and with trembling he glorified Thy power!*[^926]
+*Ode 4. Irmos: Looking from the mountain overshadowed, O Word, the Prophet foresaw in divine vision that from the alone Mother of God Thou wouldst become incarnate, and with trembling he glorified Thy power!*[^926]
 
 *Troparia:*
 Fathers and forefathers, grandfathers and great-grandfathers, from the first even unto the last who died in the lawful covenant and in the right faith: remember them all, O our Savior!
@@ -246,7 +246,7 @@ Wondrously as one and three-radiant, in each Person indivisibly: for the Father,
 *Theotokion:*
 Direct us by thy prayers, steering those assailed by the tempest of sin into saving havens, O Mother of God, delivering us from every distress!
 
-*Ode 5. Heirmos: Early in the morning my spirit seeks Thee, O God, for Thy commandments are light at Thy Coming: in them therefore enlighten our mind, O Master, and guide us upon the paths of life!*[^927]
+*Ode 5. Irmos: Early in the morning my spirit seeks Thee, O God, for Thy commandments are light at Thy Coming: in them therefore enlighten our mind, O Master, and guide us upon the paths of life!*[^927]
 
 *Troparia:*
 Making commemoration today of each of the dead who have lived piously from the ages, O Lord, we earnestly cry unto Thee: Give rest unto all with Thy saints!
@@ -264,7 +264,7 @@ Co-enthroned, unoriginate Unity, unique division, possessing one nature in three
 *Theotokion:*
 More honorable than the fiery-visaged Seraphim hast thou been shown to be, O pure one, having borne the inaccessible Jesus the Savior, Who by incarnation deified the commingling of earthborn mortals!
 
-*Ode 6. Heirmos: Held fast by many transgressions and falling down before Thy compassions, receive me as the Prophet, O Lord, and save me, O Lover of mankind!*[^928]
+*Ode 6. Irmos: Held fast by many transgressions and falling down before Thy compassions, receive me as the Prophet, O Lord, and save me, O Lover of mankind!*[^928]
 
 *Troparia:*
 Having loosed the pains of death by Thy suffering, O Prince of Life, our God: give rest unto Thy servants who have fallen asleep from the ages!
@@ -289,7 +289,7 @@ Settle in the tabernacles of the elect those who have been translated from among
 *Ikos:*
 Thou alone art immortal, Who didst fashion and make man; for we mortals were formed from the earth, and unto the same earth shall we return, as Thou didst command, Who didst fashion me and say unto me: "Dust thou art, and unto dust shalt thou return," whither all we mortals go, making our funeral weeping a song: Alleluia!
 
-*Ode 7. Heirmos: In the beginning Who didst lay the foundations of the earth, and didst establish the heavens by Thy word: blessed art Thou unto the ages, O Lord God of our fathers!*[^930]
+*Ode 7. Irmos: In the beginning Who didst lay the foundations of the earth, and didst establish the heavens by Thy word: blessed art Thou unto the ages, O Lord God of our fathers!*[^930]
 
 *Troparia:*
 Making commemoration of those who have departed from the ages in piety, we cry aloud: Blessed art Thou unto the ages, O Lord God of our fathers!
@@ -308,7 +308,7 @@ As by three suns let the Godhead of the one Light in three Hypostases be hymned:
 *Both now... Theotokion:*
 With one accord we sing unto thee the song of David, calling thee the Mountain of God, O Virgin, in which the Word dwelt in the flesh, deifying us spiritually within Himself!
 
-*Ode 8. Heirmos: Him Who was glorified on the holy mountain, and in the bush revealed the mystery of the Ever-Virgin by fire unto Moses: praise the Lord, and supremely exalt Him unto all the ages!*[^931]
+*Ode 8. Irmos: Him Who was glorified on the holy mountain, and in the bush revealed the mystery of the Ever-Virgin by fire unto Moses: praise the Lord, and supremely exalt Him unto all the ages!*[^931]
 
 *Troparia:*
 Having shattered first the shadow of death, shining forth
@@ -328,9 +328,9 @@ I hymn Thee as Unity in essence, and I honor Thee as three Persons: Father, Son,
 *Theotokion:*
 A stream of living water and a sealed fountain hast thou been shown to be, O Virgin Mother of God: for having given birth unto the Lord without man, thou waterest the faithful with the water of immortality unto all the ages!
 
-*We praise, we bless... Heirmos: "Him Who was glorified on the holy mountain..."*
+*We praise, we bless... Irmos: "Him Who was glorified on the holy mountain..."*
 
-*Ode 9. Heirmos: The childbearing of the Ever-Virgin, manifested of old on the mountain unto the Lawgiver by fire and the bush, for the salvation of us the faithful, we magnify with unceasing hymns!*[^932]
+*Ode 9. Irmos: The childbearing of the Ever-Virgin, manifested of old on the mountain unto the Lawgiver by fire and the bush, for the salvation of us the faithful, we magnify with unceasing hymns!*[^932]
 
 *Troparia:*
 Where the dwelling of those that rejoice is, of Thy saints, O Lord: account worthy all who have fallen asleep from the ages in faith and in hope to rejoice!

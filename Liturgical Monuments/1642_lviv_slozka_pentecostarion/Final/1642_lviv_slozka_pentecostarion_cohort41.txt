@@ -117,7 +117,7 @@ Now are the apostles of Christ clothed with power from on high: for the Comforte
 
 *ON THE SAME PENTECOST SUNDAY. AT COMPLINE.*  
 *We sing the Canon to the Holy Spirit. The composition of Theophanes. Tone 4.*[^1008]  
-*Ode 1. Heirmos:*[^1009]  
+*Ode 1. Irmos:*[^1009]  
 Israel, having escaped the slavery of the people, traversed the impassable sea as dry land; and beholding the enemy drowned, sings a hymn unto God the Benefactor, Who works wonders with a high arm, for He has been glorified!
 
 *Troparion:*  
@@ -133,7 +133,7 @@ O Fountain of life, Who art found to be a stream of divine grace, O Holy Spirit 
 *Both now... Theotokion:*  
 Thou wast indeed the temple of God by the descent of the Spirit, by Whose creative power He granted strength unto Thy childbearing, O full of grace. Rejoice, O thou who gavest birth in the flesh unto the unoriginate Word!
 
-*Ode 3. Heirmos:*[^1010]  
+*Ode 3. Irmos:*[^1010]  
 Unto the Son begotten incorruptibly of the Father before the ages, and in these latter times incarnate of the Virgin without seed, unto Christ God let us cry aloud: Thou Who hast exalted our horn, holy art Thou, O Lord!
 
 *Troparion:*  
@@ -149,7 +149,7 @@ The one Goodness and Godhead, one Power, one Beginning, and one Kingdom of the H
 *Both now... Theotokion:*  
 O chariot-bearing and radiant Habitation, all-pure One, thou wast higher than the Cherubim, having borne God upon thine arms: therefore with one voice we hymn thee, O pure One: Rejoice, all-blessed Maiden!
 
-*Ode 4. Heirmos:*[^1011]  
+*Ode 4. Irmos:*[^1011]  
 A rod from the root of Jesse, and a blossom from it, O Christ, Thou hast budded forth from the Virgin; from the mountain overshadowed and densely forested Thou art come, incarnate from an unwedded Mother, O immaterial God: glory to Thy power, O Lord!
 
 *Troparion:*  
@@ -168,7 +168,7 @@ The depths of the future did the All-Holy Spirit teach through the tongues of th
 *Both now... Theotokion:*  
 We call thee the Gate of the noetic Light, O Mother of God, through which Christ entered unto us, fair in the divine beauty of Godhead in the flesh; covered with that garment, He Who was invisible as God has now become visible like unto us!
 
-*Ode 5. Heirmos:*[^1012]  
+*Ode 5. Irmos:*[^1012]  
 Being the God of peace and the Father of bounties, Thou hast sent unto us the Angel of Thy great counsel, granting peace: therefore, guided unto the light of the knowledge of God, watching early out of the night, we glorify Thee, O Lover of mankind!
 
 *Troparion:*  
@@ -184,7 +184,7 @@ Of old He Who inscribed the Law for Moses clearly sets forth the commandments of
 *Both now... Theotokion:*  
 Thou hast annulled the curse of Eve, the mother of all, by thy childbearing, O Virgin, having shone forth Christ as a blessing unto the world: therefore rejoicing with lips and disposition, confessing thee truly as the Theotokos, we bless thee!
 
-*Ode 6. Heirmos:*[^1013]  
+*Ode 6. Irmos:*[^1013]  
 The sea monster spewed out Jonah unharmed from its belly as an infant, just as it had received him; and the Word, having dwelt in the Virgin and taken flesh, came forth preserving her incorrupt: for He Who suffered no corruption Himself preserved her who bare Him uninjured!
 
 *Troparion:*  
@@ -200,7 +200,7 @@ Save, O Comforter, those who faithfully hymn Thy divine coming, Who proceedest t
 *Both now... Theotokion:*  
 The abyss of prophecies mystically taught concerning thee, foreseeing the mystery of the ineffable and divine incarnation of God the Word, proclaimed thee as Virgin Mother: for thou hast revealed the truest and ancient Light!
 
-*Ode 7. Heirmos:*[^1014]  
+*Ode 7. Irmos:*[^1014]  
 The Children nurtured in piety, disregarding the ungodly command, feared not the threat of fire; but standing in the midst of the flame, they sang: Blessed art Thou, O God of our fathers!
 
 *Troparion:*  
@@ -219,7 +219,7 @@ At the breath of the Holy Spirit carried from on high, the apostles of Christ pr
 *Both now... Theotokion:*  
 The three Children in the furnace prefigured the image of thy childbearing: for as they remained unconsumed by the fire, so wast thou preserved pure, having received in thy womb the unendurable Fire, the blessed God of our fathers!
 
-*Ode 8. Heirmos:*[^1015]  
+*Ode 8. Irmos:*[^1015]  
 The prefigured image of a supernatural wonder: for the furnace burned not the youths whom it received. So neither did the Fire of the Godhead burn the Virgin's womb into which it entered: therefore let us sing: Let all creation bless the Lord, and exalt Him above all unto the ages!
 
 *Troparion:*  
@@ -235,7 +235,7 @@ True and life-creating is the Spirit, self-moved, self-governing, distributing t
 *Both now... Theotokion:*  
 Who marvels not at the exceeding multitude of Thy compassions, O unoriginate Word? For for our sake, being rich, Thou didst become poor, and didst dwell in the womb of the holy Virgin: therefore singing, we cry: Let all creation bless the Lord, and exalt Him above all unto the ages!
 
-*Ode 9. Heirmos:*[^1016]  
+*Ode 9. Irmos:*[^1016]  
 Rejoice, virgin glory! Rejoice, all-pure Mother: whom all creation magnifies with divine hymns!
 
 *Troparion:*  

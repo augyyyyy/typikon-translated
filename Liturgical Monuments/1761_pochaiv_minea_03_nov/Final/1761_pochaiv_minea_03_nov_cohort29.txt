@@ -7,7 +7,7 @@ For he who whispered equal status with God into Eve’s ear is now trampled down
 *Theotokion:*
 My deadened mind raise up, O only all-blameless Mother of God, by the operation of the Life that appeared unto the world from thee, destroying the wounds and arrows of sin.
 
-*Another Heirmos:*
+*Another Irmos:*
 Thou art the affirmation of those who run to Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee.
 
 *Troparion:*
@@ -42,7 +42,7 @@ The martyr Mercurius, having struggled, put the deceitful one to shame and becam
 *Both now, of the Feast. The same Tone:*
 Virgin, go before into the temple of God, and rejoicing receive our Queen, and cry aloud to her: Enter, Lady, enter into the temple of the King, whose glory is understood in a hidden manner, from whom Christ the Light will pour forth unto us all.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 The unsearchable divine counsel concerning the Incarnation of Thee, the Most High, from the Virgin, the prophet Habakkuk, beholding from afar, cried: Glory to Thy power, O Lord![^1047]
 
 *Troparion:*
@@ -57,7 +57,7 @@ All the earth, seeing marvelous and strange things, how the Virgin, receiving fo
 *Troparion:*
 Having appeared as the temple, palace, and animate heaven, O Bride of God of the King, today thou art led into the temple of the Law, being preserved for Him, O most pure one.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Thou art my strength, O Lord, Thou art both my power; Thou art my God, Thou art my rejoicing, Who hast not left the Father’s bosom and hast visited our poverty. Therefore with the prophet Habakkuk I cry to Thee: Glory to Thy power, O Lover of mankind![^1048]
 
 *Troparion:*
@@ -76,7 +76,7 @@ The divinely glorious and light-bearing solemnity of thy glorious memory, O all-
 *Theotokion:*
 Now cast down the strength of those who reject the veneration of the icon, O maiden, that honors thee and the One incarnate from thee surpassing the mind Who hath enlightened all the world, and all the saints; and enlighten those who honor thee in faith, O only all-hymned one.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 I heard, O Lord, the mystery of Thy Dispensation; I considered Thy works, and I glorified Thy Divinity.
 
 *Troparion:*
@@ -91,7 +91,7 @@ Having resisted against sin even unto blood, O glorious one, thou wast shown for
 *Theotokion:*
 Upon thee, O Ever-Virgin, the saving Word descended as a shower, and dried up the floods of polytheism.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 All things were amazed at thy venerable entry; for thou, O Virgin who knewest not wedlock, didst go within into the temple of God as the purest temple, granting peace to all who hymn thee.
 
 *Troparion:*
@@ -108,7 +108,7 @@ Surpassing the mind are thy wonders, O all-venerable one! Strange is thy birth, 
 *Troparion:*
 Being a many-lighted lampstand, O Bride of God, today thou hast shone forth in the house of the Lord, and thou illuminest us with the precious gifts of thy wonders, O pure one, all-hymned Mother of God.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Why hast Thou cast me off from Thy face, O Light unwaning, and alien darkness hath covered me, the wretched one? But turn me back, and unto the light of Thy commandments direct my ways, I pray.
 
 *Troparion:*
@@ -123,7 +123,7 @@ An all-radiant maiden didst thou appear, having loved the One Desired One, and h
 *Theotokion:*
 Knowing thee all to be truly the Mother of God, O most pure Sovereign Lady, and knowing God the Word born of thee, we proclaim Him made known in two essences, in two sovereign wills, O Mother and Bride of God.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Rising early at dawn we cry to Thee: Save us, O Lord, for Thou art our God, besides Thee we know no other.
 
 *Troparion:*
@@ -139,7 +139,7 @@ Having become a partaker of the passions of thy Master, thou didst share in His 
 Put to death, O Virgin, the sin dwelling in me, having given birth to the Life that put death to death.
 
 === LEAF p285 ===
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Celebrating this divine and all-honorable feast of the Mother of God, come, O ye divinely wise, let us clap our hands and glorify the God born of her.
 
 *Troparion:*
@@ -154,7 +154,7 @@ As a house of holy grace, wherein lie the treasures of the unutterable divine Di
 *Troparion:*
 Receiving thee, who art seen to be the Church, O Bride of God, the temple was illuminated and drew near to better things, beholding in thee the fulfillment of what was foretold.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 The abyss of sins and the storm of transgressions trouble me, and drag me into the deep of grievous despair; but stretch forth Thy strong hand to me as to Peter, O Helmsman, and save me!
 
 *Troparion:*
@@ -169,7 +169,7 @@ Firmly enduring the pains of wounds, thou didst cast down to the earth him who o
 *Theotokion:*
 By thy supplications, O Virgin Mother of God, make the Judge, Thy Son, merciful to me on the day of judgment, and make Him a deliverer from cruel things, O Mother; for in thee alone do I place my hopes.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 I will pour out my prayer unto the Lord, and to Him will I proclaim my griefs; for my soul is filled with evils, and my life hath drawn near unto Hades; and like Jonah I pray: Lead me up from corruption, O God!
 
 *Troparion:*
@@ -193,7 +193,7 @@ Form a sacred choir divinely now, ye lovers of the martyrs, honoring the all-wis
 *Ikos:*
 Having received wisdom from God from childhood, O martyr, and having thoroughly learned all the external wisdom: having known therefrom the movement and creation of the elements according to reason, and having known Him Who from the beginning made these by His Word, she offered thanksgiving unto Him by night and by day; having cast down the idols and those who foolishly served them, and having subdued the intellect of the rhetoricians.[^1051]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The divinely wise served not the creation rather than the Creator, but having manly trampled upon the threat of fire, they rejoiced, singing: Blessed art Thou, the all-hymned Lord and God of our fathers![^1052]
 
 *Troparion:*
@@ -208,7 +208,7 @@ The scripture hath passed away, and the Law hath failed like a shadow, and the r
 *Troparion:*
 Heaven and earth and the nether regions submit unto Thy birthgiving, O all-venerable one, as unto the Creator and God; and every earthly tongue confesses that the Lord hath appeared as the Savior of our souls.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 === LEAF p287 ===
 At the condescension of God, the fire was put to shame in Babylon of old; therefore the youths in the furnace, dancing with joyful step as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers!
 
@@ -224,7 +224,7 @@ The maiden following after thee was led to thee, beheaded with the sword, imitat
 *Theotokion:*
 The Holy of holies dwelt holily in thee, O pure Virgin Mother of God; incarnate from thee He is born in order to save those who cry in faith: Blessed is the God of our fathers!
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 The Hebrew children in the furnace boldly trampled upon the flame and changed the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages!
 
 *Troparion:*
@@ -242,7 +242,7 @@ Mingling thy blood with the precious blood of the Master, the Lover of mankind, 
 *Theotokion:*
 The angelic ranks are astonished at the depth of thy mystery, O Mother of God; for God appeared incarnate from thee, unto Whom we sing: Blessed art Thou, O Lord God, unto the ages!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Give ear, O maiden, pure Virgin, and let Gabriel declare the ancient, true counsel of the Most High: be ready for the reception of God, for through thee the Incomprehensible
 
 === LEAF p288 ===
@@ -260,7 +260,7 @@ I was the handmaid of God, Anna answered him, calling upon Him in faith and pray
 *Troparion:*
 A lawful deed in truth is this, the priest said unto her; but I marvel greatly at the strange matter, beholding her led into the house of God, who most gloriously surpasses the holy places by grace. Therefore also rejoicing I cry: Bless the Lord, all ye works of the Lord!
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Sevenfold did the Chaldean tyrant furiously kindle the furnace for the godly; but seeing them saved by a greater power, he cried to the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye people, supreme exalt Him unto all ages!
 
 *Troparion:*
@@ -280,7 +280,7 @@ With subtle words the tyrant sought, and with coaxing speech the cruel one decei
 *Theotokion:*
 More holy wast thou, O all-blameless Mother of God, than the otherworldly angelic ranks; for thou gavest birth to their Creator and Lord from a virginal and unwedded womb: in two natures, without confusion and without change, God incarnate in one Person.
 
-*Another [Canon]. The same Heirmos:*
+*Another [Canon]. The same Irmos:*
 The choir of sufferers received thee as an addition, having become adorned and radiant with the honorable beauties of thy most pure sufferings and of thy pious and honorable witness; and now thou criest unceasingly: Ye priests, bless; ye people, supremely exalt Christ unto the ages!
 
 *Troparion:*
@@ -292,7 +292,7 @@ Having finished thy course by the sword, O all-blessed Mercurius, and having obt
 *Theotokion:*
 As thou art the cause of our restoration, O most pure one, all we the faithful sing to thee: for beyond all cause thou gavest birth to God, the Cause of all, Who by His lovingkindness rebuilt the image that had been crushed by malice, O only most blessed and full of grace!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 As she is the animate Ark of God, let no hand of the profane in any way touch her; but let the lips of the faithful, unceasingly singing the voice of the angel to the Mother of God, cry aloud with joy: Truly thou art more exalted than all, O pure Virgin![^1056]
 
 *Troparion:*
@@ -310,7 +310,7 @@ Most gloriously the Law prefigured thee, O pure one, as the tabernacle and the d
 *Troparion:*
 Singing of thee David proclaimed, calling thee the King's daughter, standing at the right hand of God in the beauty of virtues, seeing thee adorned; therefore prophesying he cried: Truly thou art more exalted than all, O pure Virgin![^1058]
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Heaven was amazed thereat, and the ends of the earth were astonished, that God hath appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the hierarchies of angels and men magnify thee, O Mother of God.
 
 *Troparion:*
@@ -328,5 +328,5 @@ Now keeping festival within the heavenly bridal chambers with virginal choirs, i
 *Theotokion:*
 Thou didst appear, O Virgin Mother of God, having supernaturally given birth in the flesh to the Good Word, Whom the Father poured forth from His heart before all ages as Good; Whom we now understand to be higher even than bodies, though He was clothed in a body.[^1060]
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 Every hearing was terrified at the ineffable condescension of God: how the Most High voluntarily descended even unto the flesh, becoming man from a virginal womb; therefore, O most pure Mother of God, we the faithful magnify thee.

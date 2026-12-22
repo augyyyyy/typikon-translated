@@ -4,7 +4,7 @@
 
 [^200]: CS: 'колемь' (instrumental of 'колъ' / 'копие', lance/spear; Greek: λόγχῃ).
 
-[^201]: CS rubric: 'інь кр̃тоу и́ етленнаи : ~'. Krakow typographical error for the incipit of the Heirmos: 'Нетлѣннаꙗ' / 'Неистлѣннаа' (Greek: Ἄφθορον ἐν γαστρὶ συλλαβοῦσα).
+[^201]: CS rubric: 'інь кр̃тоу и́ етленнаи : ~'. Krakow typographical error for the incipit of the Irmos: 'Нетлѣннаꙗ' / 'Неистлѣннаа' (Greek: Ἄφθορον ἐν γαστρὶ συλλαβοῦσα).
 
 [^202]: CS: 'м̃тоуже мл̃ж-рїн'. A corrupted Krakow contraction for 'мудрители' (Greek: ματαιόφρονες / disputers/fools), warning against the Theopaschite heresy.
 

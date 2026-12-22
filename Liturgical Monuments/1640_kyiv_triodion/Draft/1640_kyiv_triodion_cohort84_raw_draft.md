@@ -5,7 +5,7 @@
 *Theotokion:*
 In two wills and essences hast thou given birth for us unto the Father's only-begotten Son, O Virgin, Who became man, that the supremely divine One might show us to be partakers of the divine nature, O most pure one![^2936]
 
-*Another [Canon], by Sir Theodore. Tone 6, Ode 9. Heirmos: Conception without seed...*[^2937]
+*Another [Canon], by Sir Theodore. Tone 6, Ode 9. Irmos: Conception without seed...*[^2937]
 *Troparion:*
 Lazarus spends a second day in the tomb today, and over him Mary and Martha shed tears as his devoted sisters; but Christ comes unto him with the divine Apostles, to show forth a great sign![^2938]
 
@@ -26,7 +26,7 @@ The Lord comes to sit upon a colt, even as it is written. Ye peoples, prepare yo
 
 ...with palms, as the Conqueror of death, Who raised Lazarus from Hades![^2943]
 
-*Katavasia Heirmos:*
+*Katavasia Irmos:*
 *The ineffable birthgiving of a conception without seed, of an unwedded Mother; the corruption-free reception of God renews nature in birthgiving; therefore all generations orthodoxly magnify thee as the Bride of God and Mother!*[^2944]
 *Then: It is truly meet... Say the Exapostilarion.*
 
@@ -219,7 +219,7 @@ A pair of disciples is sent today to bring the colt unto the Master of all; He c
 *Glory... the same. Both now... Stavrotheotokion:*
 Standing by the cross of her Son, the pure one wept bitterly, crying aloud with songs: How have the Hebrew children brought Thee, O Son, to the judgment seat of Pilate—Thee Who art unceasingly glorified with angelic hymns? I sing praise unto Thy manifold and ineffable tender mercy![^2980]
 
-*Triode Canon, by Sir Joseph. Tone 4, Ode 5. Heirmos: Shine forth upon me, O Lord, the light...*[^2981]
+*Triode Canon, by Sir Joseph. Tone 4, Ode 5. Irmos: Shine forth upon me, O Lord, the light...*[^2981]
 
 === LEAF p840 ===
 
@@ -235,7 +235,7 @@ Subjecting the corruptible body unto the mind through fasting and prayers, ye mo
 *Theotokion:*
 With the sprinkling of thy mercy water my mind, O all-immaculate one, which is dried up by the flame of sin, and rekindle the extinguished lamp of my heart, O Gate of Light![^2985]
 
-*Another [Canon], by Sir Theodore. Tone 8, Ode 5. Heirmos: Dispel the darkness of my soul...*[^2986]
+*Another [Canon], by Sir Theodore. Tone 8, Ode 5. Irmos: Dispel the darkness of my soul...*[^2986]
 *Troparion:*
 When Thou wast about to reach Bethany, O Christ, Thou dost send a pair of Thy disciples to bring Thee the colt whereon no man ever sat; for except Thee, O Savior, none has subdued the irrational nations.[^2987]
 

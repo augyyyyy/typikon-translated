@@ -43,7 +43,7 @@ With beam-like radiances didst thou darken the enemy, having purely suffered, O 
 *Troparion, Tone 4:*
 Thy martyrs, O Lord, in their sufferings received incorruptible crowns from Thee, our God; for possessing Thy strength, they cast down the tormentors and crushed the powerless audacities of the demons: through their supplications, save our souls.
 
-*The Canon, whose acrostic is: I honor the sufferings of Timothy and Maura. A composition of Joseph.[^15] Tone 6. Ode 1. Heirmos:*
+*The Canon, whose acrostic is: I honor the sufferings of Timothy and Maura. A composition of Joseph.[^15] Tone 6. Ode 1. Irmos:*
 *Having traversed the deep on foot as if upon dry land, Israel, beholding the pursuer Pharaoh engulfed, cried aloud: Let us sing a song of victory unto God!*
 
 *Troparion:*
@@ -63,7 +63,7 @@ Strange dogmas and things foreign to the Church of Christ didst thou banish, the
 *Theotokion:*
 In time didst thou, who alone knewest no wedlock, give birth in the flesh to the timeless Word Who was formerly bodiless, O Virgin. Unto Him do we sing, crying with one accord: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The Chaldean tyrant furiously kindled the furnace sevenfold for the godly; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supreme exalt Him unto all ages!*
 
 *Troparion:*
@@ -78,7 +78,7 @@ Most radiantly didst thou display the hierarchy, O god-receptive initiate of hea
 *Theotokion:*
 A receptacle of the Unwaning Light wast thou, O all-pure one: for He became light unto those in darkness and shadow, enlightening all things with the grace of the knowledge of God; Whom we the faithful unceasingly sing unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Heaven was struck with awe at this, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens. Therefore the ranks of angels and men magnify thee, the Mother of God.*
 
 
@@ -124,7 +124,7 @@ O all-good Lady, who didst give birth in the flesh to the all-good God, sweeten 
 
 *Kontakion and Ikos of the Feast.*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The angel made the furnace a bed of dew for the venerable children, whereas the command of God, consuming the Chaldeans, persuaded the tyrant to cry: Blessed art Thou, O God of our fathers!*
 
 *Troparion:*
@@ -139,7 +139,7 @@ Having despised earthly things, the divine martyrs inherited the dwelling on hig
 *Theotokion:*
 O all-hymned Virgin, who didst give birth to the all-hymned God, show those who hymn thee to be partakers of the Light, and deliver them from Gehenna and fire, and from every harm of the enemy, through thy prayers.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Out of the flame didst Thou pour forth dew for the venerable ones, and with water didst Thou consume the sacrifice of the righteous one; for Thou dost accomplish all things, O Christ, merely by willing them: Thee do we supreme exalt unto all ages!*
 
 *Troparion:*
@@ -160,7 +160,7 @@ Thou wast adorned, O Virgin, having given birth to Christ the Lord, the most fai
 === LEAF p16 === (Fol. 8v)
 all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *It is not possible for men to behold God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the incarnate Word was made manifest unto men: Whom magnifying, together with the heavenly hosts, we bless thee.*
 
 *Troparion:*
@@ -203,7 +203,7 @@ Fearing not bodily afflictions, nor being terrified of tortures, nor of the fire
 *Theotokion:*
 The transcendent Word, having taken essence from thy pure blood, deified us and delivered us from corruption, O pure one: therefore we the faithful ever glorify thee.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.*
 
 *Troparion:*
@@ -228,7 +228,7 @@ Having honored God, they darkened delusion, the wise Timothy and the glorious Ma
 
 *Glory, both now, of the Feast.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Christ is my power, God and Lord, the honorable Church sings in god-befitting manner, crying aloud out of a pure mind, feasting in the Lord.*
 
 *Troparion:*
@@ -251,7 +251,7 @@ Ye truly abhorred the unstable course of fleeting things, O blessed ones, and ga
 *Theotokion:*
 O tabernacle of purity, sovereign dwelling-place of all, and fulfillment of all the prophets, O pure Virgin rejoiced by God, show mercy unto those who hymn thee.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *With Thy divine light, O Good One, illuminate the souls of those who lovingly rise early unto Thee, I pray Thee, to know Thee, O Word of God, the true God, Who callest us out of the darkness of sin.*
 
 *Troparion:*
@@ -266,7 +266,7 @@ Having confessed Thee as the One Lord Jesus, Who with Thy hand didst fashion man
 *Theotokion:*
 Calm the storm of my thoughts, the uprising of passions, and the tempest of tribulations, O Virgin rejoiced by God, and save me who hymn thy majesty.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven, I cry unto Thee: Bring up my life from corruption, O Plenteous in Mercy!*
 
 *Troparion:*

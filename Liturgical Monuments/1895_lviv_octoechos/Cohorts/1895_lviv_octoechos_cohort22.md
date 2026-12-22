@@ -1,7 +1,7 @@
 === LEAF p211 ===
 *On Wednesday at Compline, Tone 2.*
 
-*Ode 8. Heirmos (continued):* ...turned into dew: hymn God as Lord, all ye works, and supreme exalt Him unto all ages.
+*Ode 8. Irmos (continued):* ...turned into dew: hymn God as Lord, all ye works, and supreme exalt Him unto all ages.
 
 *Troparion 1:* Now mine intellect fails, having fallen into the depth of dishonor, for on every side I am encompassed by diverse evils; but do thou, O Virgin, heal me, clothing me with the light of dispassion.
 
@@ -13,7 +13,7 @@
 *Both now...*
 *Troparion 4:* Thou dost ever pour forth streams of healings unto us the faithful, O Pure One; receiving their ungrudging grace, we hymn thy Childbearing, O Pure One, and supreme exalt Him unto all ages.
 
-*Ode 9. Heirmos:* God the Word of God, who by ineffable wisdom came to renew Adam who by eating had grievously fallen into corruption, and who was ineffably incarnate for our sake of the holy Virgin: Him do we the faithful with one mind magnify in songs.
+*Ode 9. Irmos:* God the Word of God, who by ineffable wisdom came to renew Adam who by eating had grievously fallen into corruption, and who was ineffably incarnate for our sake of the holy Virgin: Him do we the faithful with one mind magnify in songs.
 
 *Troparion 1:* O Maiden blessed of God, all my hope have I fervently placed upon thee: save me, O Mother of the true Life, and pray, O Pure One, that I who magnify thee in songs with faith and love may be filled with the perpetual food.
 
@@ -66,7 +66,7 @@
 
 *Canon to the Holy Apostles.*
 *The work of Theophanes.*
-*Ode 1, Tone 2. Heirmos:* In ancient times, the overly-armed power laid low the whole host of Pharaoh in the deep; and the incarnate Word destroyed all-wicked sin, the all-glorified Lord: for gloriously hath He been glorified.
+*Ode 1, Tone 2. Irmos:* In ancient times, the overly-armed power laid low the whole host of Pharaoh in the deep; and the incarnate Word destroyed all-wicked sin, the all-glorified Lord: for gloriously hath He been glorified.
 
 *Verse: Holy Apostles, pray to God for us.*
 *Troparion 1:* Having become lightning-flashes of the divine Light through faith, O light-bearing Apostles of the Savior: enlighten me wholly, who am darkened by the blackness of pleasures and have passed all my life in slothfulness. *(Twice)*
@@ -79,7 +79,7 @@
 
 *Another Canon, to the Holy and Great Wonderworker Nicholas.*
 *(Whose acrostic is: Accept a loving prayer, O Nicholas.) The work of Joseph.*
-*Tone 2. Ode 1. Heirmos:* Come, ye peoples, let us sing a song unto Christ God, who divided the people [sea], whom He brought forth out of Egyptian bondage: for He hath been glorified.
+*Tone 2. Ode 1. Irmos:* Come, ye peoples, let us sing a song unto Christ God, who divided the people [sea], whom He brought forth out of Egyptian bondage: for He hath been glorified.
 
 === LEAF p214 ===
 *On Thursday at Matins, Tone 2.*
@@ -94,7 +94,7 @@
 
 *Theotokion:* Deliver me from bodily sicknesses, and heal the unfathomed wounds of my soul, and snatch me from eternal fire, O sole One graced of God.
 
-*Ode 3. Heirmos:* The wilderness, the barren church of the nations, hath blossomed like a lily by Thy coming, O Lord, wherein my heart is established.
+*Ode 3. Irmos:* The wilderness, the barren church of the nations, hath blossomed like a lily by Thy coming, O Lord, wherein my heart is established.
 
 *Verse: Holy Apostles, pray to God for us.*
 *Troparion 1:* Having acquired the Father's Wisdom by the Spirit as your instructress, O holy ones: ye made foolish the Hellenic wisdom, O all-marvelous eyewitnesses of God. *(Twice)*
@@ -105,7 +105,7 @@
 
 *Theotokion:* Beseech the all-good God, O Most Pure One, together with all the Apostles, that they who honor thee may be delivered from all harm, and adversity, and perils.
 
-*Another [Canon], Ode 3. Heirmos:* Establish us in Thee, O Lord, who by the Tree didst slay sin, and plant Thy fear in the hearts of us who hymn Thee.
+*Another [Canon], Ode 3. Irmos:* Establish us in Thee, O Lord, who by the Tree didst slay sin, and plant Thy fear in the hearts of us who hymn Thee.
 
 *Verse: Holy hierarch Nicholas, pray to God for us.*
 *Troparion 1:* Being the Fountain of healings, O Savior: cure the passions of my soul, and preserve my life, keeping me Thy servant unharmed.
@@ -121,7 +121,7 @@
 
 *Theotokion:* My strength, and joy, and gladness, and a firm wall and protectress art thou, O All-Spotless One, delivering me from temptations and perils.
 
-*Ode 4. Heirmos:* Thou didst come from the Virgin, not an ambassador, nor an angel, but Thyself, O Lord, incarnate, and didst save me, the whole man; therefore I cry unto Thee: Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Thou didst come from the Virgin, not an ambassador, nor an angel, but Thyself, O Lord, incarnate, and didst save me, the whole man; therefore I cry unto Thee: Glory to Thy power, O Lord!
 
 *Verse: Holy Apostles, pray to God for us.*
 *Troparion 1:* Hungering ever, and wasting away with famine: fill me with the food of salvation, O sole Lover of mankind, by the divine supplications of the Apostles who proclaimed Thee in all the world. *(Twice)*
@@ -132,7 +132,7 @@
 
 *Theotokion:* O all-hymned one, who didst give birth unto the all-hymned God: together with the Apostles entreat Him on behalf of them that hymn thee, that we may be delivered from sins, and perils, and affliction.
 
-*Another [Canon], Ode 4. Heirmos:* I sing unto Thee, for I heard the report of Thee, O Lord, and was afraid; for Thou comest unto me, seeking me that was lost; therefore do I glorify Thy great condescension toward me, O Many-Merciful One.
+*Another [Canon], Ode 4. Irmos:* I sing unto Thee, for I heard the report of Thee, O Lord, and was afraid; for Thou comest unto me, seeking me that was lost; therefore do I glorify Thy great condescension toward me, O Many-Merciful One.
 
 *Verse: Holy hierarch Nicholas, pray to God for us.*
 *Troparion 1:* Having adorned the throne with virtues, O Nicholas, thou wast revealed as an honorable ornament unto hierarchs; therefore I pray thee: adorn the uncomeliness of my soul, and save me from worldly snares.
@@ -146,7 +146,7 @@
 === LEAF p216 ===
 *On Thursday at Matins, Tone 2.*
 
-*Ode 5. Heirmos:* Thou wast a Mediator between God and men, O Christ God; for through Thee, O Master, we have been brought from the night of ignorance unto Thy Father, the Source of Light.
+*Ode 5. Irmos:* Thou wast a Mediator between God and men, O Christ God; for through Thee, O Master, we have been brought from the night of ignorance unto Thy Father, the Source of Light.
 
 *Verse: Holy Apostles, pray to God for us.*
 *Troparion 1:* The Great Shepherd sent forth His divine disciples amidst wolves as sheep, transforming them by the divine power of baptism and the beauty of their words. *(Twice)*
@@ -157,7 +157,7 @@
 
 *Theotokion:* With thy light enlighten me that lie in darkness, O dwelling-place of Light; and together with the Apostles pray, O All-Spotless One, to deliver me from every distress by thy supplications.
 
-*Another [Canon], Ode 5. Heirmos:* O Giver of light and Creator of the ages, O Lord: guide us in the light of Thy commandments; for we know no other God save Thee.
+*Another [Canon], Ode 5. Irmos:* O Giver of light and Creator of the ages, O Lord: guide us in the light of Thy commandments; for we know no other God save Thee.
 
 *Verse: Holy hierarch Nicholas, pray to God for us.*
 *Troparion 1:* O fulfiller of the Law of God: entreat the good God that I may keep the divine laws, and deliver me from lawless enemies and from demonic harm, O all-blessed Nicholas.
@@ -168,7 +168,7 @@
 
 *Theotokion:* O pure Mother of the Lord: standing before me, as thou art good, deliver me who am possessed by many passions from them, that being saved I may hymn thee with soul and heart and tongue.
 
-*Ode 6. Heirmos:* Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy loving-kindness: Lead me up from corruption, O God!
+*Ode 6. Irmos:* Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy loving-kindness: Lead me up from corruption, O God!
 
 *Verse: Holy Apostles, pray to God for us.*
 *Troparion 1:* Bearing the Living Water: give drink, I pray, unto my soul that melts away with the heat of sin, O Disciples of the Savior. *(Twice)*
@@ -182,7 +182,7 @@
 
 *Theotokion:* Together with all the heavenly Powers, with the Prophets, and Apostles, and Martyrs, entreat thy Son on our behalf, O Bride of God.
 
-*Another [Canon], Ode 6. The same Heirmos:* Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy loving-kindness: Lead me up from corruption, O God.
+*Another [Canon], Ode 6. The same Irmos:* Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy loving-kindness: Lead me up from corruption, O God.
 
 *Verse: Holy hierarch Nicholas, pray to God for us.*
 *Troparion 1:* Having been primate of the people of Myra, O Nicholas, and having perfumed the assemblies of the faithful with thy good deeds: deliver me from the foul stench of transgression.
@@ -193,7 +193,7 @@
 
 *Theotokion:* At all times I call upon thee, O Most Pure One, that I may find thee a helper, delivering me from all affliction and dreadful torments.
 
-*Ode 7. Heirmos:* The command contrary to God of the lawless tyrant raised a high flame; but Christ spread forth spiritual dew unto the pious youths, He that is blessed and all-glorified.
+*Ode 7. Irmos:* The command contrary to God of the lawless tyrant raised a high flame; but Christ spread forth spiritual dew unto the pious youths, He that is blessed and all-glorified.
 
 *Verse: Holy Apostles, pray to God for us.*
 *Troparion 1:* Being ignited with the fire of the divine Spirit, O Apostles, ye extinguished the coals of delusion, and kindled the divine desire in the minds of all the faithful; therefore with loud voice we honor you. *(Twice)*
@@ -209,7 +209,7 @@
 
 *Theotokion (continued):* ...who knewest not wedlock; therefore together with the Apostles pray, O Pure One, to deliver me from eternal flame who glorify thee.
 
-*Another [Canon], Ode 7. Heirmos:* When the golden image was worshipped on the plain of Dura, Thy three youths disregarded the ungodly decree; cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers!
+*Another [Canon], Ode 7. Irmos:* When the golden image was worshipped on the plain of Dura, Thy three youths disregarded the ungodly decree; cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers!
 
 *Verse: Holy hierarch Nicholas, pray to God for us.*
 *Troparion 1:* Every day I am mingled with the fire of temptations, O Father Nicholas; I pass amidst snares like a bird, fleeing beneath thy generous shelter; preserve me unharmed, entreating the good God and Lord.
@@ -220,7 +220,7 @@
 
 *Theotokion:* Thee alone do I have as a helper, O Most Pure One; thee do I inscribe as guardian of my whole life; despise me not, thy servant, O sole protectress of the world, but save me who sing: Blessed is the God of our fathers!
 
-*Ode 8. Heirmos:* In ancient times the fiery furnace in Babylon divided its operation by the command of God, consuming the Chaldeans, but bedewing the faithful who sang: Bless the Lord, all ye works of the Lord!
+*Ode 8. Irmos:* In ancient times the fiery furnace in Babylon divided its operation by the command of God, consuming the Chaldeans, but bedewing the faithful who sang: Bless the Lord, all ye works of the Lord!
 
 *Verse: Holy Apostles, pray to God for us.*
 *Troparion 1:* Coming upon you bodily in the form of fire, the All-Holy Spirit made you as luminaries, consuming godlessness indeed, but enlightening all that are pious, O divine Apostles of the Word. *(Twice)*
@@ -234,7 +234,7 @@
 
 *Theotokion:* In ancient times the furnace that burned not the children prefigured thy Childbearing, O all-spotless Virgin; therefore do I pray thee: together with the Apostles and with all the Prophets, pray that I may be delivered from the fire of Gehenna.
 
-*Another [Canon], Ode 8. Heirmos:* Hymn Him as Lord, all ye works, and supreme exalt Him unto all ages: God, who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew!
+*Another [Canon], Ode 8. Irmos:* Hymn Him as Lord, all ye works, and supreme exalt Him unto all ages: God, who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew!
 
 *Verse: Holy hierarch Nicholas, pray to God for us.*
 *Troparion 1:* Having received power from God to bind and to loose, O godly-wise Father Nicholas: loose the bonds of my sins by thy prayers, and bind me unto the divine love of the Master who willed to become man.
@@ -247,7 +247,7 @@
 
 *Theotokion:* By thy supernatural childbearing, O Birthgiver of God, thou didst magnify us who were brought low by great, countless evils; therefore do we pray thee, O Most Pure One: magnify in us thy rich mercies.
 
-*Ode 9. Heirmos:* The Son of the Unoriginate Begetter, God and Lord, incarnate of the Virgin, hath appeared unto us, to enlighten them that are in darkness and to gather the scattered; therefore do we magnify the all-hymned Theotokos.
+*Ode 9. Irmos:* The Son of the Unoriginate Begetter, God and Lord, incarnate of the Virgin, hath appeared unto us, to enlighten them that are in darkness and to gather the scattered; therefore do we magnify the all-hymned Theotokos.
 
 *Verse: Holy Apostles, pray to God for us.*
 *Troparion 1:* Return me, O Lord, who am condemned, who am uncorrected, who have disregarded Thy commandments, and have followed demonic delusion unto the harm of my mind, through the prayers of Thine Apostles. *(Twice)*
@@ -263,7 +263,7 @@
 
 *Theotokion:* The Apostles proclaimed thy Son throughout all the world, O Most Pure One, as God and man; therefore with them entreat Him that in the dread day of judgment they who magnify thee in faith may be delivered from torments.
 
-*Another [Canon], Ode 9. Heirmos:* God the Word of God, who by ineffable wisdom came to renew Adam who by eating had grievously fallen into corruption, and who was ineffably incarnate for our sake of the holy Virgin: Him do we the faithful with one mind magnify in songs.
+*Another [Canon], Ode 9. Irmos:* God the Word of God, who by ineffable wisdom came to renew Adam who by eating had grievously fallen into corruption, and who was ineffably incarnate for our sake of the holy Virgin: Him do we the faithful with one mind magnify in songs.
 
 *Verse: Holy hierarch Nicholas, pray to God for us.*
 *Troparion 1:* A rule of priesthood and a pattern of meekness do I know thee to be, O wise Nicholas! The tempest of passions and perils that rises up against me every day: calm by thy prayers, and preserve me unharmed, O most sacred father.

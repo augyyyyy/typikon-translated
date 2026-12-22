@@ -38,7 +38,7 @@ All beyond thought, all all-glorious are thy...
 
 *Ode 1:*
 
-*Heirmos:* Of old, the all-armed power drowned the whole host of Pharaoh in the deep; and the Incarnate Word consumed all-wicked sin: the all-glorious Lord, for gloriously hath He been glorified.[^37]
+*Irmos:* Of old, the all-armed power drowned the whole host of Pharaoh in the deep; and the Incarnate Word consumed all-wicked sin: the all-glorious Lord, for gloriously hath He been glorified.[^37]
 
 *Troparia:*
 Let us sing hymns unto the Triune and unique beginning nature of the Godhead, crying: O abyss of mercy,
@@ -62,7 +62,7 @@ shone forth in love for mankind, and mystically taught us the tri-radiant divine
 
 *Ode 3:*
 
-*Heirmos:* Establish me upon the rock of faith...
+*Irmos:* Establish me upon the rock of faith...
 
 *Troparia:*
 By the equality of the divinely sovereign nature, I glorify the equally honored Persons of the Trinity: for proceeding as Life from Life, Thou art sinless, our only God; and there is none holy besides Thee, O Lord!
@@ -87,7 +87,7 @@ Filled with many wounds, thy servants, by the invisible arrows of the destroyer,
 
 *Ode 4:*
 
-*Heirmos:* Covered by the report...
+*Irmos:* Covered by the report...
 
 *Troparia:*
 Not even the immaterial angelic ranks can comprehend Thee, O Unity, Trinity without beginning;
@@ -107,7 +107,7 @@ A pure and all-pure temple did the Creator find thee alone clearly from the ages
 
 *Ode 5:*
 
-*Heirmos:* Thou Who art the Enlightenment...
+*Irmos:* Thou Who art the Enlightenment...
 
 *Troparia:*
 As Thou extendest in every way upon all beings the peace-giving and saving rays of Thy providence,
@@ -129,7 +129,7 @@ Being by essence the Upholder of all ages, O Virgin Mother, God the Word was ine
 
 *Ode 6:*
 
-*Heirmos:* Held fast in the abyss of sins...
+*Irmos:* Held fast in the abyss of sins...
 
 *Troparia:*
 O Thou Who willest mercy, have compassion on those who believe in Thee, O three-sunned God; deliver us from transgressions, and save us from passions and afflictions!
@@ -153,7 +153,7 @@ unto thy Son, O all-pure one; despise not Thy flock, O Christ, through the praye
 
 *Ode 7:*
 
-*Heirmos:* From the golden image...
+*Irmos:* From the golden image...
 
 *Troparia:*
 Thou ever appointest the angelic hosts unto immutability, O Lord Who alone art immutable and tri-hypostatic: show forth also my heart to be ever unswerving, that I may fervently glorify Thee and piously hymn Thee!
@@ -173,7 +173,7 @@ Guiding us and lifting us up unto the heavens unerringly who love thee, He Who f
 
 *Ode 8:*
 
-*Heirmos:* Of the image...
+*Irmos:* Of the image...
 
 *Troparia:*
 Unapproachable Trinity, co-eternal, unoriginate, divinely sovereign, immutable unto the ages except in Light-bearing properties: bring to naught all evil counsel of adversaries and turmoil of demons, keeping me ever unharmed, O Lord of all!
@@ -191,7 +191,7 @@ Righteousness and Wisdom, guiding all things, loved thee worthily, O all-honored
 
 *Ode 9:*
 
-*Heirmos:* Him Who before the sun...
+*Irmos:* Him Who before the sun...
 
 *Troparia:*
 From the unoriginate Light, the co-unoriginate Son shone forth as Light, and the consubstantial Light, the Holy Spirit,
@@ -271,7 +271,7 @@ for Christ shall not leave the rod of sinners upon His lot.
 
 Through the Holy Spirit gushes forth all wisdom, thence grace unto the Apostles; and through sufferings the Martyrs are crowned, and the Prophets behold mysteries.
 
-*Prokimenon, Tone 2:* Arise, O Lord my God, in the commandment which Thou hast commanded, and the congregation of the peoples shall surround Thee.  
+*Prokeimenon, Tone 2:* Arise, O Lord my God, in the commandment which Thou hast commanded, and the congregation of the peoples shall surround Thee.  
 *Verse:* O Lord my God, in Thee have I put my hope, save me.  
 *Then:* Let every breath praise the Lord. *Verse:* Praise God in His saints.  
 *The Gospel.*
@@ -279,7 +279,7 @@ Through the Holy Spirit gushes forth all wisdom, thence grace unto the Apostles;
 
 *Ode 1:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:*[^43]
+*Canon of the Resurrection, Tone 2. Irmos:*[^43]
 Of old, the all-armed power drowned the whole host of Pharaoh in the deep; and the Incarnate Word consumed all-wicked sin: the all-glorious Lord, for gloriously hath He been glorified.
 
 *Refrain: Glory, O Lord, to Thy Resurrection.*
@@ -300,7 +300,7 @@ Thou hast appeared higher than all visible and invisible creation, O pure, ever-
 
 *Ode 1:*
 
-*Heirmos:* Traversing an untrodden, unaccustomed, pathless sea without wetting foot, chosen Israel cried aloud: Let us sing unto the Lord, for gloriously hath He been glorified!
+*Irmos:* Traversing an untrodden, unaccustomed, pathless sea without wetting foot, chosen Israel cried aloud: Let us sing unto the Lord, for gloriously hath He been glorified!
 
 *Troparia:*
 Power unto the weak, resurrection unto the fallen,
@@ -320,7 +320,7 @@ The angelic ranks minister with rejoicing unto thy childbirth beyond nature, O p
 
 *Ode 1:*
 
-*Heirmos: The same.*
+*Irmos: The same.*
 The immaterial ladder of old, and the strange solidifying of the pathway of the sea, foreshadowed thy childbirth, O pure one, which we hymn, O Lady, for gloriously hath He been glorified!
 
 The Power of the Most High, the perfect Essence, the Wisdom of God, having become incarnate from thee, O pure one, drew near unto mankind, for gloriously hath He been glorified!
@@ -331,7 +331,7 @@ The Sun of righteousness passed through the impenetrable, closed gate of thy wom
 
 *Ode 3:*
 
-*Canon of the Resurrection, Tone 2. Heirmos:*
+*Canon of the Resurrection, Tone 2. Irmos:*
 The desert of the barren church of the Gentiles hath blossomed as a lily at Thy coming, O Lord; wherein my heart hath been established!
 
 *Troparia:*

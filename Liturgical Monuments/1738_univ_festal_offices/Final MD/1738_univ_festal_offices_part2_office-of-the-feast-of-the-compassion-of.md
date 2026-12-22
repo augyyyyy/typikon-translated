@@ -1,7 +1,7 @@
 # OFFICE OF THE FEAST OF THE COMPASSION OF THE MOST HOLY THEOTOKOS [^23]
 
 *Canon to the Theotokos, Tone 8.*  
-*Ode 1. Heirmos:* Moses inscribed the Cross...  
+*Ode 1. Irmos:* Moses inscribed the Cross...  
 *Refrain:* Most Holy Theotokos, save us.  
 
 *Troparion 1:*  
@@ -14,9 +14,9 @@ When the Pure Virgin beheld suspended upon the Cross Her Son and Lord, tearing H
 *Both now...*  
 *Troparion 3:*  
 "Now am I bereaved of my solace, joy, and gladness, of my Son and Lord; woe is me with sickness in heart!" the Pure One weeping said.  
-*Katavasia. Heirmos: "I shall open my mouth..."*  
+*Katavasia. Irmos: "I shall open my mouth..."*  
 
-*Ode 3. Heirmos:* The rod is taken as an image of the mystery...  
+*Ode 3. Irmos:* The rod is taken as an image of the mystery...  
 *Refrain:* Most Holy Theotokos, save us.  
 
 *Troparion 1:*  
@@ -39,7 +39,7 @@ The flock which Thy Son and God acquired, O All-Pure One, sprinkling it with His
 
 *Glory... Both now... The same.*  
 
-*Ode 4. Heirmos:* I have heard, O Lord, the mystery of Thy dispensation...  
+*Ode 4. Irmos:* I have heard, O Lord, the mystery of Thy dispensation...  
 *Refrain:* Most Holy Theotokos, save us.  
 
 *Troparion 1:*  
@@ -57,7 +57,7 @@ Seeing Pilate weeping bitterly, Joseph was moved, and weeping drew near unto Pil
 "Beholding Thee wounded and without glory, naked upon the Tree, O my Child, my heart is consumed with grief as I lament," the Virgin Mother declared.  
 *Katavasia: "He that sits in glory..."*  
 
-*Ode 5. Heirmos:* The rejected Tree...  
+*Ode 5. Irmos:* The rejected Tree...  
 *Refrain:* Most Holy Theotokos, save us.  
 
 *Troparion 1:*  
@@ -75,7 +75,7 @@ Tearing his clothes and lamenting even more, together with Nicodemus Joseph took
 "Pains and sorrows and sighings have overtaken me, woe is me!" the Pure One weeping bitterly said, seeing Thee, my beloved Child, naked and wounded and anointed with bruises, dead.  
 *Katavasia: "All creation was amazed..."*  
 
-*Ode 6. Heirmos:* The monster in the watery belly...  
+*Ode 6. Irmos:* The monster in the watery belly...  
 *Refrain:* Most Holy Theotokos, save us.  
 
 *Troparion 1:*  
@@ -97,7 +97,7 @@ Beholding Thee nailed upon the Cross, O Jesus, and accepting passions of Thine o
 *Ikos:*  
 Beholding Her own Lamb drawn unto slaughter, Mary followed with outspread tears together with the other women, crying aloud thus: "Whither goest Thou, Child? For what cause dost Thou complete this swift course? Is there yet another marriage in Cana of Galilee, and dost Thou now hasten thither, that Thou mayest make wine for them from water? Shall I go with Thee, Child, or shall I rather wait for Thee? Give Me a word, O WORD, go not past Me in silence, Who hast preserved Me pure: for Thou art my Son and my God."  
 
-*Ode 7. Heirmos:* The senseless decree of the wicked tyrant...  
+*Ode 7. Irmos:* The senseless decree of the wicked tyrant...  
 *Refrain:* Most Holy Theotokos, save us.  
 
 *Troparion 1:*  
@@ -115,7 +115,7 @@ With the other Myrrh-bearing Women, the blameless one bitterly weeping, beholdin
 Fainting and lamenting, the Blameless One said unto the Myrrh-bearers: "Lament with me and weep with me, for behold, my sweet Light, your Teacher, is delivered unto the Tomb."  
 *Katavasia: "The godly youths worshipped not creation..."*  
 
-*Ode 8. Heirmos:* Bless the Lord, ye children equal in number to the Trinity...  
+*Ode 8. Irmos:* Bless the Lord, ye children equal in number to the Trinity...  
 *Refrain:* Most Holy Theotokos, save us.  
 
 *Troparion 1:*  
@@ -135,9 +135,9 @@ Beyond mind and understanding was the strange sight of Thee, the Lord Who uphold
 "Neither from Thy tomb shall I depart, O my Child, nor shall I, thy handmaid, cease shedding tears, until I also go down into Hades: for I cannot endure separation from Thee, O my Son."  
 *Katavasia: "The pious children in the furnace..."*  
 
-*Ode 9. Before the Heirmos, we sing the Refrain:*  
+*Ode 9. Before the Irmos, we sing the Refrain:*  
 *Magnify, O my soul, the Virgin Mary standing by the Cross of the Lord.*  
-*Heirmos:* A mystery art thou, O Theotokos, Paradise...  
+*Irmos:* A mystery art thou, O Theotokos, Paradise...  
 *Other Refrain:*  
 *The Angels, seeing the affliction of the All-Pure, were amazed: how the Virgin suffers together with Her Son.*  
 

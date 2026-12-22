@@ -105,7 +105,7 @@ The Lord said unto the Judeans who came unto Him: My Flesh is food indeed, and M
 Today the Angels are filled with awe, beholding Thee, the incarnate God, concealed within the Mysteries, worshiped with fear by men, and given for food: with them we also, mortals of the earth, hymn Thee, the Sovereign Lover of mankind, saying: Vouchsafe us to partake of Thy most pure Body and Blood, O compassionate Lord!
 
 *CANON*
-*Tone 2. Ode 1. Heirmos:*[^2828]
+*Tone 2. Ode 1. Irmos:*[^2828]
 Come, O ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He brought out of Egyptian bondage, for He hath been glorified!
 
 *Refrain: Glory, O Christ, to Thy Body and Blood!*
@@ -128,7 +128,7 @@ O good earth, blessed Bride of God, who didst sprout the unplowed and saving Ear
 I shall open my mouth, and it shall be filled with the Spirit, and I shall utter speech unto the Queen and Mother; and I shall be seen radiantly keeping festival, and rejoicing I shall sing her wonders!
 
 === LEAF p626 ===
-*Ode 3. Heirmos:*[^2829]
+*Ode 3. Irmos:*[^2829]
 Having established me upon the rock of faith, Thou didst open wide my mouth against my enemies; for my spirit rejoiced in chanting: There is none holy as our God, and there is none righteous beside Thee, O Lord!
 
 *Refrain: Glory, O Christ, to Thy Body and Blood!*
@@ -157,7 +157,7 @@ Eating the lamb with Thy disciples, O Master, according to the commandment of Mo
 *Theotokion:*
 O Virgin Mother of God, entreat the Lamb and Shepherd, the Son Whom thou didst bear, that He may save and enlighten our souls!
 
-*Ode 4. Heirmos:*[^2831]
+*Ode 4. Irmos:*[^2831]
 Thou didst come from the Virgin, neither an envoy nor an angel, but Thou Thyself incarnate, O Lord, and hast saved me, the whole man: therefore I cry unto Thee: Glory to Thy power, O Lord!
 
 *Refrain: Glory, O Christ, to Thy Body and Blood!*
@@ -181,7 +181,7 @@ Make Thy compassionate Son merciful unto me, O Sovereign Lady, and preserve me, 
 *Katavasia:*
 He Who sits in glory upon the throne of the Godhead, Jesus the most divine, hath come upon a light cloud, and with His incorrupt hand hath saved those who cry: Glory to Thy power, O Christ!
 
-*Ode 5. Heirmos:*[^2834]
+*Ode 5. Irmos:*[^2834]
 O Illumination of them that lie in darkness, Salvation of the despairing, O Christ my Savior, unto Thee I rise early, O King of peace: enlighten me with Thy brightness, for beside Thee I know no other God!
 
 *Refrain: Glory, O Christ, to Thy Body and Blood!*
@@ -203,7 +203,7 @@ O Mary, Mother of God, pure dwelling of sweet fragrance, by thy prayers make me 
 *Katavasia:*
 All things were amazed at thy divine glory: for thou, O Virgin who knewest not wedlock, didst hold in thy womb the God over all, and didst give birth to the timeless Son, granting peace unto all who hymn thee.
 
-*Ode 6. Heirmos:*[^2835]
+*Ode 6. Irmos:*[^2835]
 Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy compassion: bring me up from corruption, O God!
 
 *Refrain: Glory, O Christ, to Thy Body and Blood!*
@@ -241,7 +241,7 @@ For what? Is not that judged to be a worthy reason for this matter, unto which e
 === LEAF p629 ===
 ...of disobedience; but we, being children of the Catholic Church, piously and devoutly honor Christ the Lord Who is secretly present in this Mystery, so that having inherited the blessing, we may be vouchsafed to behold Him openly, face to face in heaven: unto Whom be glory unto the ages. Amen.[^2841]
 
-*Ode 7. Heirmos:*[^2842]
+*Ode 7. Irmos:*[^2842]
 When the golden image was worshiped on the plain of Dura, Thy three youths disregarded the ungodly command; cast into the midst of the fire, they sang bedewed: Blessed art Thou, O God of our fathers!
 
 *Refrain: Glory, O Christ, to Thy Body and Blood!*
@@ -263,7 +263,7 @@ O thou who didst bear Christ the Savior beyond comprehension, O full of God's gr
 *Katavasia:*
 The God-wise youths worshiped not the creature rather than the Creator, but valiantly trampling upon the threat of fire, they rejoiced, singing: Blessed art Thou, O all-hymned Lord and God!
 
-*Ode 8. Heirmos:*[^2843]
+*Ode 8. Irmos:*[^2843]
 Disregarding the golden image, the thrice-blessed youths, beholding the unchanging and living image of God, sang in the midst of the fire: Let all the creation that hath received being hymn the Lord, and exalt Him unto all ages!
 
 *Refrain: Glory, O Christ, to Thy Body and Blood!*
@@ -292,7 +292,7 @@ The Childbearing of the Mother of God saved the pious youths in the furnace: the
 *Another Refrain:*
 *Magnify, O my soul, Christ our God, Who gave His Flesh for the salvation of men.*
 
-*Ode 9. Heirmos:*[^2846]
+*Ode 9. Irmos:*[^2846]
 Thou art all desire, Thou art all sweetness, O Word of God, Son of the Virgin, God of gods, O Lord, Most Holy of the holy: therefore Thee with her that bore Thee do all we magnify!
 
 *Refrain: Magnify, O my soul, the Lord Who gave His own Flesh for mystical food.*

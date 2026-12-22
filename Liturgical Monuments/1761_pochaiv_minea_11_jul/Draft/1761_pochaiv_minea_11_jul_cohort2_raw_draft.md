@@ -159,8 +159,8 @@ Today thy people celebrate the deposition of thy precious robe, O all-hymned one
 *Sticheron, Tone 6:*
 Marvelous are the celebrations of the Orthodox! Assembled today, let us faithfully sing with the psalms, saying: "Arise, O Lord, into Thy rest, Thou and the ark of Thy sanctuary,"[^15] for Thou, O Word, hast granted us the robe of Thy most pure Mother as victory. Through her prayers, O All-Powerful One, make the world peaceful, and save our souls!
 
-*Two canons: the first with the Heirmos on 8, whose acrostic is: "I honor the robe of the most pure Virgin," the work of Joseph.[^16] Tone 4.*
-*Ode 1. Heirmos:*
+*Two canons: the first with the Irmos on 8, whose acrostic is: "I honor the robe of the most pure Virgin," the work of Joseph.[^16] Tone 4.*
+*Ode 1. Irmos:*
 Having been born of the Virgin, drown, I pray, the threefold part of my soul in the depth of dispassion, O Mighty Conqueror of captains, that unto Thee as on a timbrel, in the mortification of the body, I may sing a song of victory.
 
 *Troparion:*
@@ -176,7 +176,7 @@ Truly a precious treasure hast thou granted unto those who faithfully honor thee
 O undefiled Ewe-lamb, who didst bear the Lamb of God beyond nature, thou hast given unto us thy precious robe, truly and ever cleansing the defilements and spots of those who venerate it, O all-blameless one.
 
 *Another canon on 4, the work of the same; same Tone [Tone 4].*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Israel of old, traversing the deep of the Red Sea on dryshod feet, overcame the power of Amalek in the wilderness by the cross-shaped stretching forth of Moses' hands
 
 === LEAF p19 ===
@@ -193,7 +193,7 @@ Truly more honorable than the ancient Ark, O Mother of God, thy shrine has appea
 
 *Katavasia: I will open my mouth...*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 As the barren church from the gentiles has brought forth, and the synagogue great in children has grown weak, let us cry aloud unto our marvelous God: Holy art Thou, O Lord!
 
 *Troparion:*
@@ -208,7 +208,7 @@ Him Who clothes all heaven with clouds, O pure one, thou didst swaddle with thy 
 *Troparion:*
 A gratuitous healing unto the sick is this divine church; for it has acquired thy robe, O pure one, an ever-flowing fountain pouring forth healings, O all-blameless one.
 
-*Another [canon]. Heirmos:*
+*Another [canon]. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying: Thou art my strength, O Lord, my refuge and confirmation!
 
 *Troparion:*
@@ -227,7 +227,7 @@ Rivers of wonders, O Mother of God, proceeding from thine all-honorable shrine, 
 === LEAF p20 ===
 ...saying: Rejoice, only hope of those who sing of thee!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 For the sake of the love of Thine image, O Compassionate One, Thou didst stand upon Thy Cross, and the nations melted away; for Thou, O Lover of mankind, art my strength and my praise.
 
 *Troparion:*
@@ -242,7 +242,7 @@ Thy robe, as pouring forth incorruption and having become a garment of glory unt
 *Troparion:*
 O all-blameless and only blessed one, who didst appear holier than the Cherubim, save the souls of us who faithfully honor thee from every adversity!
 
-*Another [canon]. Heirmos:*
+*Another [canon]. Irmos:*
 Seeing Thee raised upon the Cross, O Sun of righteousness, the Church stood in her order, worthily crying aloud: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -254,7 +254,7 @@ Thy divine and pure robe, O Mother of God, lifts us from earth unto heaven, infl
 *Troparion:*
 Behold inexhaustible grace! Come, all ye with contrite heart, draw forth the divine streams pouring forth unstintingly, O lovers of the feast, from thine honored shrine, O all-hymned one!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, my Lord, hast come into the world as light, a holy light turning those who faithfully hymn Thee from dark ignorance.
 
 *Troparion:*
@@ -269,6 +269,6 @@ Sanctify our souls and bodies, who with faith honor thy holy robe, O most pure o
 *Troparion:*
 Show us forth as temples of God Who dwelt in thee, O Mother of God, in thy divine temple, who faithfully call thee blessed.
 
-*Another [canon]. The Heirmos the same.*
+*Another [canon]. The Irmos the same.*
 *Troparion:*
 Thou, O Lord, hast magnified Thy Mother; Thou hast exalted her above all the noetic powers...

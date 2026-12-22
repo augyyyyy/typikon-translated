@@ -116,9 +116,9 @@ Having received the Word from the angel into thy womb, and having given birth to
 *After Psalm 50, Sticheron, Tone 6:*
 Having forsaken country, race, and possessions... *(Look at Great Vespers, folio 205 on the reverse).*[^750]
 
-*Canon of the Theotokos, Tone 8, with the Heirmos unto 6; and of the Saint, two Canons unto 8. Tone 2.*
+*Canon of the Theotokos, Tone 8, with the Irmos unto 6; and of the Saint, two Canons unto 8. Tone 2.*
 
-*Ode 1, Tone 2. Heirmos:*
+*Ode 1, Tone 2. Irmos:*
 Of old, the overwhelmingly equipped power cast Pharaoh's whole host into the deep; and the incarnate Word destroyed all-wicked sin, the most glorious Lord, for gloriously has He been glorified.
 
 *Troparion:*
@@ -130,7 +130,7 @@ Truly the glory of Thy martyrs has surpassed every bound of praises, O Lover of 
 *Troparion:*
 From a thorny root sprang forth a most beautiful rose, perfuming the Church of Christ, and having reddened herself with the purple of suffering by blood, O glorious Barbara, whom we worthily hymn.
 
-*Second Canon of the Saint, Tone 8. Ode 1. Heirmos:*
+*Second Canon of the Saint, Tone 8. Ode 1. Irmos:*
 Having traversed the water as dry land, and escaped Egyptian evil, the Israelite cried: "Let us sing unto our Deliverer and God!"
 
 *Troparion:*
@@ -145,7 +145,7 @@ Emulating Him Who drowned the crafty dragon in the water, by thy suffering blood
 *And now, Theotokion:*
 Grant me, O all-pure one, the purifying water of tears, and having cleansed me from the mire of lawlessness, present me pure, O Bearer of God, unto Thy Son and God.
 
-*Ode 3, Tone 2. Heirmos:*
+*Ode 3, Tone 2. Irmos:*
 The desert has blossomed as a lily, O Lord, the barren church of the nations, by Thy coming, wherein my heart has been established.
 
 *Troparion:*
@@ -157,7 +157,7 @@ Neither beauty of pleasure, nor flower of comeliness, nor wealth, nor youthful p
 *Troparion:*
 In the face of perfect contests, nothing proved a hindrance to womanly weakness, nor youth of age, O Christ; for she was strengthened by Thy invisible power.
 
-*Second Canon of the Saint, Tone 8. Ode 3. Heirmos:*
+*Second Canon of the Saint, Tone 8. Ode 3. Irmos:*
 Celestial vault's supreme Creator, O Lord, and Builder of the Church, do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind.
 
 *Troparion:*
@@ -178,7 +178,7 @@ In thy suffering thou didst astonish all, in that thou didst endure the scourgin
 *Glory, and now, Theotokion:*
 Thou wast the divine tabernacle of the Word, O only all-pure Mother and Virgin, who by purity didst surpass the angels: me, who beyond all have become dust, defiled by fleshly trespasses, do thou purify with the divine waters of thy prayers, granting great mercy, O pure one.
 
-*Ode 4, Tone 2. Heirmos:*
+*Ode 4, Tone 2. Irmos:*
 Thou didst come from the Virgin, neither mediator nor angel, but Thyself, O Lord, incarnate, and didst save me, whole man; therefore I cry unto Thee: "Glory to Thy power, O Lord!"
 
 *Troparion:*
@@ -190,7 +190,7 @@ The foremother, deceived of old by the wiles of the deceiver, was cast out from 
 *Troparion:*
 By Thy Cross Thou didst destroy the power of death; therefore, not sparing her body, O Christ, the maiden Barbara most valiantly endured wounds with a steadfast mind.
 
-*Second Canon of the Saint, Tone 8. Ode 4. Heirmos:*
+*Second Canon of the Saint, Tone 8. Ode 4. Irmos:*
 I heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and I glorified Thy Godhead.
 
 *Troparion:*
@@ -205,7 +205,7 @@ Hearing the paternal threats and enduring torments from him, O Barbara, thou did
 *And now, Theotokion:*
 Give ear, O all-pure Lady, unto my supplication, and deliver me from evil things, and vouchsafe that I may hear the voice of the blessed calling into the Kingdom.
 
-*Ode 5, Tone 2. Heirmos:*
+*Ode 5, Tone 2. Irmos:*
 Thou becamest a Mediator between God and men, O Christ God; for through Thee, O Master, we have access from the night of ignorance unto Thy Father, the Source of Light.
 
 *Troparion:*
@@ -217,7 +217,7 @@ Kindled with zeal for the holy God, the all-praised Barbara spat upon the defile
 *Troparion:*
 Fleeing the fury of thy cruel father, O Barbara, the mountain straightway cleft asunder and received thee, even as of old it did the ever-memorable protomartyr Thecla, when Christ worked wonders.[^752]
 
-*Second Canon of the Saint, Tone 8. Ode 5. Heirmos:*
+*Second Canon of the Saint, Tone 8. Ode 5. Irmos:*
 Illumine us with Thy commandments, O Lord, and with Thy high arm grant Thy peace unto us, O only Lover of mankind.
 
 *Troparion:*
@@ -232,7 +232,7 @@ Illumine me, O Barbara, who am darkened by the mist of sin and make me to be sho
 *And now, Theotokion:*
 Thou didst illumine darkened nature, O Theotokos, having given birth to the true Light; therefore, having illumined me with light, deliver me from dark enemies.
 
-*Ode 6, Tone 2. Heirmos:*
+*Ode 6, Tone 2. Irmos:*
 Held fast in the depth of sins, O Savior, and tempest-tossed in the abyss of life, yet even as Thou didst Jonah from the beast, lead me also up from passions, and save me.
 
 *Troparion:*
@@ -244,7 +244,7 @@ Thou didst refute the deceit of the godless by God-wise word, O glorious Barbara
 *Troparion:*
 To be scraped unsparingly with wounds, and her ribs to be severely rubbed with haircloth for Christ's sake, the blameless passion-bearer surrendered her body.
 
-*Second Canon of the Saint, Tone 8. Ode 6. Heirmos:*
+*Second Canon of the Saint, Tone 8. Ode 6. Irmos:*
 I will pour out my prayer unto the Lord, and unto Him will I declare my afflictions; for my soul is filled with evils, and my life has drawn near unto Hades, and I pray like Jonah: "Lead me up from corruption, O my God!"
 
 *Troparion:*
@@ -265,7 +265,7 @@ Having followed God piously hymned in Trinity, O passion-bearer, thou didst tram
 *Ikos:*
 Assembling, let us worthily honor Barbara, who was betrothed unto Christ through martyrdom; that, having been delivered through her prayers from soul-corrupting pestilence, destruction, earthquake, and ruin,[^753] we may pass our life in peace, being vouchsafed with all the saints who from the ages have well-pleased God to walk in the light, and to sing with them: "Thou hast made marvelous Thy mercies, O Savior, unto all men who confess in faith: We venerate the Trinity, the one Godhead!"
 
-*Ode 7, Tone 2. Heirmos:*
+*Ode 7, Tone 2. Irmos:*
 The God-opposing decree of the lawless tormentor raised a high flame; but Christ spread spiritual dew over the pious children, He Who is blessed and supremely glorified.
 
 *Troparion:*
@@ -277,7 +277,7 @@ With unbearable wounds, while thy whole body was scraped and reddened with drops
 *Troparion:*
 O inhuman and unmerciful cruelty of the tormentors, and surpassing godlessness! For as in a butchery they cruelly cut off the martyr's breasts with swords,[^754] while she fixed her mind upon Christ the Contender.
 
-*Second Canon of the Saint, Tone 8. Ode 7. Heirmos:*
+*Second Canon of the Saint, Tone 8. Ode 7. Irmos:*
 The Hebrew children boldly trampled upon the flame in the furnace, and changing the fire into dew, they cried: "Blessed art Thou, O Lord God, unto the ages!"
 
 *Troparion:*
@@ -294,7 +294,7 @@ The Hebrew children I also emulate, O Barbara: I praise Christ Who gave thee str
 *And now, Theotokion:*
 At thy childbearing, who remained a virgin even after childbirth, I marvel, O Theotokos. Make marvelous therefore upon me also the mercy of thy Son, that, having found mercy through thee, I may sing: "Blessed is God Who blessed thee as His Mother unto the ages!"
 
-*Ode 8, Tone 2. Heirmos:*
+*Ode 8, Tone 2. Irmos:*
 Of old, the fiery furnace in Babylon divided its operation by the divine command, burning the Chaldeans, but bedewing the faithful as they sang: "Bless the Lord, all ye works of the Lord!"
 
 *Troparion:*
@@ -306,7 +306,7 @@ Clearly was Thy prophecy shown fulfilled, O Christ; for a father betrays his chi
 *Troparion:*
 A radiant angel clothed thee, venerable Barbara, with light-bearing raiment when thou wast stripped naked for Christ's sake, as a bride going through passions; for thou didst strip off garments, O martyr, having received divine transformation.
 
-*Second Canon of the Saint, Tone 8. Ode 8. Heirmos:*
+*Second Canon of the Saint, Tone 8. Ode 8. Irmos:*
 Having become conquerors over the enemy and the flame by grace, the children, striving zealously for the commandment, sang: "Bless the Lord, all ye works of the Lord, and supremely exalt Him unto the ages!"
 
 *Troparion:*
@@ -321,7 +321,7 @@ Thou hast appeared as conqueress of thy cruel father, O martyr; for he was cast 
 *And now, Theotokion:*
 Conquer, O all-pure one, the enemies visible and invisible who strive to cast us down, and deliver me from all passions, that I may celebrate and sing: "Bless the Lord, all ye works of the Lord, and supremely exalt Him unto the ages!"
 
-*Ode 9, Tone 2. Heirmos:*
+*Ode 9, Tone 2. Irmos:*
 The Son of the unoriginate Father, God and Lord, having become incarnate of the Virgin, has appeared unto us, to illumine the darkened and gather the dispersed; therefore the all-hymned Theotokos do we magnify.
 
 *Troparion:*
@@ -333,7 +333,7 @@ United now unto thy Bridegroom, Christ the King of all, and shining with the glo
 *Troparion:*
 Christ has fulfilled thy petition, O passion-bearer Barbara, granting healings unto those who celebrate thy annual memory with faith; for truly thy praised wonderworkings have surpassed the sand of the sea.
 
-*Second Canon of the Saint, Tone 8. Ode 9. Heirmos:*
+*Second Canon of the Saint, Tone 8. Ode 9. Irmos:*
 Truly confessing thee as Theotokos, saved through thee, O pure Virgin, with the heavenly hosts do we magnify thee.
 
 *Troparion:*

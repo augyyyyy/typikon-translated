@@ -5,7 +5,7 @@ I sing also of the Holy Spirit, Who shone forth together with the Father and the
 *Now and ever:*
 *Theotokion:* We worship thy supernatural childbearing, not dividing according to nature the glory of Thy Child, O Theotokos; for He Who is one in Person is confessed twofold in natures.[^2014]
 
-*Ode 7. Heirmos:*[^2015]
+*Ode 7. Irmos:*[^2015]
 We have sinned, we have committed iniquity, we have done unrighteously before Thee; neither have we kept, nor have we done as Thou hast commanded us; yet deliver us not up to the end, O God of the fathers!
 
 *Troparion:* I have sinned, I have committed iniquity, and I have rejected Thy commandment, for in sins was I brought forth, and I have added wounds to my sores; but do Thou Thyself have mercy on me as Thou art compassionate, O God of the fathers![^2016]
@@ -69,7 +69,7 @@ We have sinned, we have committed iniquity, we have done unrighteously before Th
 *Troparion:* We hymn thee, we bless thee, we worship thee, O Mother of God, for from the undivided Trinity thou didst bring forth Christ God, and thou thyself hast opened heavenly realms unto us that dwell on earth![^2040]
 
 *Triodion without Prostrations.*
-*Tone 8. Ode 8. Heirmos:*[^2041]
+*Tone 8. Ode 8. Irmos:*[^2041]
 The unoriginate King of glory, Whom the heavenly hosts tremble before, and the angelic ranks quake at: sing, ye consecrated people, and exalt Him above all forever!
 
 *To the Apostles:*
@@ -86,7 +86,7 @@ material passions, kindling now within me zeal for divine love, O Apostles![^204
 *Theotokion:*
 *Troparion:* Thou didst contain Him Who is uncontainable by nature; thou didst bear Him Who bears all things; thou didst suckle, O pure Virgin Theotokos, Christ the Giver of life, Who nourishes creation![^2045]
 
-*Another Triodion. Same Heirmos.*
+*Another Triodion. Same Irmos.*
 *To the Apostles:*
 *Troparion:* Having built the whole Church of Christ by the sovereign artistry of the Spirit, O Apostles of Christ, bless Christ within her unto the ages![^2046]
 
@@ -101,7 +101,7 @@ material passions, kindling now within me zeal for divine love, O Apostles![^204
 *Troparion:* As the honorable and exalted throne let us unceasingly praise the Mother of God, O ye people, who alone after childbearing is Mother and Virgin![^2050]
 
 *Of the Great Canon.*
-*Ode 8. Tone 6. Heirmos:*[^2051]
+*Ode 8. Tone 6. Irmos:*[^2051]
 Him Whom the heavenly hosts glorify, and Cherubim and Seraphim tremble before: let every breath and creature sing, bless, and exalt Him above all unto all ages!
 
 *Troparion:* Have mercy on me who have sinned, O Savior; raise up my
@@ -172,9 +172,9 @@ of Zion with lamentations and seeking tears; emulate his tearful life, and thou 
 *Troparion:* As from dipping, O all-pure one, the noetic purple shell of Emmanuel, His flesh, was woven within thy womb; therefore we truly honor thee as Theotokos![^2076]
 
 *We praise, we bless, we worship the Lord.*
-*And again the Heirmos.*
+*And again the Irmos.*
 
-*Triodion. Ode 9, without Prostrations. Heirmos:*[^2077]
+*Triodion. Ode 9, without Prostrations. Irmos:*[^2077]
 Truly we confess thee to be the Mother of God, saved through thee, O pure Virgin; with the bodiless choirs we magnify thee!
 
 *To the Apostles:*
@@ -187,7 +187,7 @@ Truly we confess thee to be the Mother of God, saved through thee, O pure Virgin
 *Theotokion:*
 *Troparion:* As thou didst give birth unto Joy, grant me weeping, whereby I may be able to find divine comfort, O Sovereign Lady, in the coming day![^2081]
 
-*Another Heirmos:*[^2082]
+*Another Irmos:*[^2082]
 All generations magnify thee, the Mediatress of heaven and earth, for in thee dwelt bodily the fullness of the Godhead, O Virgin!
 
 *To the Apostles:*
@@ -205,7 +205,7 @@ All generations magnify thee, the Mediatress of heaven and earth, for in thee dw
 *Theotokion:*
 *Troparion:* As thou didst bear a child and remain a virgin, all generations call thee blessed, for through thee we were delivered from the curse; for thou hast brought forth for us joy, God and the Lord![^2087]
 
-*Of the Great Canon. Tone 6. Ode 9. Heirmos:*[^2088]
+*Of the Great Canon. Tone 6. Ode 9. Irmos:*[^2088]
 A seedless conception, a childbearing past telling; an uncorrupt birth of a mother who knew not man; for the birth of God renews natures; therefore all generations orthodoxly magnify thee as Mother and Bride of God!
 
 *Troparion:* The mind is covered with wounds, the body is stricken with sickness, the spirit ails, speech has grown weak, life is deadened, the end is at the doors; therefore, O my wretched soul, what wilt thou do when the Judge comes to examine thy deeds?[^2089]

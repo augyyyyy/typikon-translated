@@ -13,7 +13,7 @@ Words of life didst thou pour forth unto the faithful, and being unjustly envied
 *Theotokion:*  
 The height and depth of thine ineffable childbearing, who can recount, O Maiden? For beyond all word and understanding thou didst give birth unto God, Who delivered men from corruption; therefore, as is due, all we the faithful call thee blessed.[^2777]  
 
-*Another Canon. Heirmos:*  
+*Another Canon. Irmos:*  
 O Most High Almighty, Who from non-being didst bring forth all things, created by the Word and perfected by the Spirit: establish me in Thy love.[^2778]  
 
 *Troparion:*  
@@ -40,7 +40,7 @@ Having learned wisdom from on high, and the grace of words from God, Thou didst 
 *Glory... Both now... Theotokion:*  
 Having conceived One of the Trinity supernaturally, O Virgin, thou didst marvelously bear Him beyond word and thought, and didst make human nature, which had been cast out of old, a partaker of the Divine Nature; therefore, having come together, all we who are saved by thy childbearing, O all-immaculate one, following thy words, as is due do call thee blessed, praying Christ God to grant remission of transgressions unto those who glorify thee with faith as His Mother.[^2785]  
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who, without leaving the Father’s bosom, didst visit our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind![^2786]  
 
 *Troparion:*  
@@ -55,7 +55,7 @@ Thou art the glory of men, and honor and praise, and the crown and diadem of ang
 *Troparion:*  
 Honorable couch which Solomon prefigured, surrounded by sixty mighty men: rejoice, O Virgin, gilded ark of the noetic sanctuary; rejoice, divine tongs; rejoice, fire-bearing bush; rejoice, door, and ladder, and bridge.[^2790]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 Foreseeing Thine ineffable mystery, O Christ, the Prophet proclaimed: Thou hast established a steadfast love of strength, O Compassionate One; for as good, Thou hast sent Thine Only-begotten Son into the world as a cleansing.[^2791]  
 
 === LEAF p393 ===
@@ -74,7 +74,7 @@ Blessed wast thou shown to be for righteousness’ sake, O venerable one, driven
 *Theotokion:*  
 From thee, O Virgin, salvation came and was revealed unto the world; from thee Christ our redemption shone forth; therefore, as is due, we hymn thee, O pure boast of all the sacred, and holy propitiatory of the faithful.[^2796]  
 
-*Another Canon. Heirmos:*  
+*Another Canon. Irmos:*  
 Thou hast established a steadfast love toward us, O Lord, for Thou didst give Thine Only-begotten Son unto death for us; therefore we cry unto Thee giving thanks: Glory to Thy power, O Lord![^2797]  
 
 *Troparion:*  
@@ -94,7 +94,7 @@ The noetic ranks praise thee with songs, O Maiden; for Him Whom they cannot beho
 
 
 === LEAF p394 ===
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Why hast Thou cast me away from Thy presence, O Unwaning Light, and an alien darkness hath covered me, the wretched one? But turn me back, and unto the light of Thy commandments direct my ways, I pray.[^2803]  
 
 *Troparion:*  
@@ -109,7 +109,7 @@ Rejoice, mystical myrrh-treasury, welling forth sweet-smelling myrrh; rejoice, d
 *Troparion:*  
 Rejoice, impassable gate, through which Christ alone passed; rejoice, thou that by thy childbearing didst open the gates of Paradise; rejoice, through whom the heavens rejoice and the earth exults, having joined the things on high with those below.[^2807]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 Bound by the bond of love, the Apostles, having committed themselves unto Christ Who rules over all, had their beautiful feet washed, proclaiming peace unto all.[^2808]  
 
 *Troparion:*  
@@ -125,7 +125,7 @@ As from a fruitful horn, thou didst offer the wine of compunction; and rebuking 
 Him Whom the hosts of the bodiless cannot behold, O Sovereign Lady, thou didst carry in thine embrace as an infant, Who was contained in thee and became poor in flesh through tender mercy, that He might enrich the world that had become impoverished.[^2812]  
 
 === LEAF p395 ===
-*Another Canon. Heirmos:*  
+*Another Canon. Irmos:*  
 Unto Thee I rise early, O Creator of all, Who transcendest all understanding in peace; for Thy commandments are light, wherein guide Thou me.[^2813]  
 
 *Troparion:*  
@@ -143,7 +143,7 @@ Make Him Who came forth from thy womb merciful unto me, O all-immaculate one, th
 *Katavasia:*  
 *When Isaiah saw [symbolically]:*[^2818]  
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 I will pour out my prayer unto the Lord, and unto Him will I declare my sorrows, for my soul is filled with evils, and my life hath drawn near unto hades; and like Jonah I pray: From corruption, O God, lead me up.[^2819]  
 
 *Troparion:*  
@@ -158,7 +158,7 @@ Rejoice, gold-gleaming candlestick; rejoice, ark capable of containing God; rejo
 *Troparion:*  
 Rejoice, all-pure, all-immaculate one, choice flower of nature; rejoice, common honor of the human race; and God-given grace, that didst honor dishonored human nature by thy childbearing: rejoice.[^2823]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 The uttermost abyss of sins hath encompassed me, and no longer enduring its surging, like Jonah I cry unto Thee, O Master: From corruption lead me up.[^2824]  
 
 === LEAF p396 ===
@@ -174,7 +174,7 @@ Blessed is the tomb that contains thy venerable body, for it hath been enriched 
 *Theotokion:*  
 Having given birth unto the Most High, O all-pure Bride of God, thou dost raise up to the heavens our nature that lay below; therefore, as is due, we glorify thee.[^2828]  
 
-*Another Canon. Heirmos:*  
+*Another Canon. Irmos:*  
 The uttermost abyss of sins hath encompassed me, and my spirit fails; but stretch out Thy high arm, O Master, and save me, O Helmsman, even as Peter.[^2829]  
 
 *Troparion:*  
@@ -202,7 +202,7 @@ The lamp of my deeds was dark, O John Chrysostom, and I am terrified at the meet
 === LEAF p397 ===
 ...that I may worthily hymn thy glorious return, even as formerly, taking courage, I glorified thy falling asleep, O John Chrysostom.[^2836]  
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The fire was ashamed before the condescension of God in Babylon of old; therefore the Children in the furnace, dancing with rejoicing foot as in a meadow, sang: Blessed art Thou, O God of our fathers![^2837]  
 
 *Troparion:*  
@@ -217,7 +217,7 @@ A God-planted flower garden, a sweet-smelling garden tilled by God hast thou app
 *Troparion:*  
 O all-pure Sovereign Lady, deliver me from the dishonor of passions, that joyfully I may cry unto thee: Rejoice; rejoice, fount of holiness; rejoice, treasury of all purity; rejoice, receptacle of God; rejoice, dwelling place of Christ.[^2841]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 The Children in Babylon feared not the flame of the furnace, but cast into the midst of the flame, being bedewed they sang: Blessed art Thou, O Lord God of our fathers![^2842]  
 
 *Troparion:*  
@@ -233,7 +233,7 @@ Having returned, O venerable one, thou didst reconcile those who were at varianc
 Thou didst bear One of the supersubstantial Trinity, O all-pure one, Jesus Christ; Whom entreat, in His ineffable tender mercy, O all-immaculate one, to forgive my manifold transgressions.[^2846]  
 
 === LEAF p398 ===
-*Another Canon. Heirmos:*  
+*Another Canon. Irmos:*  
 As of old Thou didst bedew the three pious Children in the Chaldean flame, with the radiant fire of the Godhead enlighten us also, who cry aloud: Blessed art Thou, O God of our fathers![^2847]  
 
 *Troparion:*  
@@ -251,7 +251,7 @@ As a certain mystical tongs, carrying the noetic Coal, thou comest to the temple
 *Katavasia:*  
 *Thee Who in the fire didst bedew:*[^2852]  
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Bless, ye Children equal in number to the Trinity, God the Father, the Creator; hymn the Word Who descended and changed the fire into dew; and supremely exalt the All-Holy Spirit, Who gives life unto all, unto the ages.[^2853]  
 
 *Troparion:*  
@@ -267,7 +267,7 @@ Thou wast adorned, having given birth unto God, Christ Who is fair in beauties b
 *Troparion:*  
 Rejoice, O Birthgiver of God, the mountain which Daniel foresaw unhewn, from which the cornerstone was cut off; rejoice, tongs that received God, carrying the Coal; rejoice, thou that art holier than the immaterial angels; rejoice, most honorable of creation.[^2857]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 For the sake of ancestral laws, the blessed youths in Babylon, braving danger, spat upon the foolish command of the ruler; and united with the fire wherein they were not burned, they sang a worthy hymn unto the Almighty: Hymn the Lord, ye works, and supremely exalt Him unto all ages.[^2858]  
 
 *Troparion:*  
@@ -285,7 +285,7 @@ Unoriginate Father, and co-unoriginate Son, and Divine Spirit, indivisible Trini
 *Theotokion:*  
 The human mind cannot comprehend the mystery of thine ineffable childbearing, O Maiden, which is beyond mind and word; for God was revealed in the flesh from thee, saving those who had fallen into corruption, and raising up to the first dignity those who sing: Hymn the Lord, ye works, and supremely exalt Him unto all ages.[^2863]  
 
-*Another Canon. Heirmos:*  
+*Another Canon. Irmos:*  
 Joined to the unbearable fire, the youths standing for piety, unharmed by the flame, sang the divine song: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages.[^2864]  
 
 === LEAF p400 ===
@@ -304,7 +304,7 @@ I behold Thee in maternal arms, yet I know Thee to be unapproachable in the esse
 *Katavasia:*  
 *In the unbearable fire:*[^2869]  
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Every ear was dismayed at the ineffable condescension of God, that the Most High willingly came down even unto the flesh, being made man from a virginal womb; therefore, the all-pure Birthgiver of God, we the faithful do magnify.[^2870]  
 
 *Troparion:*  

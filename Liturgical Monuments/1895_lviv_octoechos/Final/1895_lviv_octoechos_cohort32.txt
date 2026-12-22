@@ -9,7 +9,7 @@
 
 *Canon 1, Ode 9, Theotokion:* The Prophet foresaw thee as a light-bearing cloud, from which the great Sun, Christ God, appeared unto us, and illumined those who were formerly darkened. Him do thou entreat, O Gracious Lady, to drive away the clouds of my passions, and to illumine me with divine light.
 
-*Another Heirmos:*
+*Another Irmos:*
 *In the shadow and the letter of the Law, we the faithful see a figure: Every male that opens the womb is holy to God. Therefore the firstborn Word of the unoriginate Father, the Son Who is the firstborn of an unwedded Mother, do we magnify.*
 
 *Canon 2, Ode 9, Troparion 1:* Stooping down into the legal shadow and seeing the wealth of the radiant dawn of divine grace, thou dost illumine the ends of the earth, O Wise One, and dost drive away the darkness of foolishness, O Prophet; therefore do we honor thee.
@@ -102,7 +102,7 @@ Moses, prefiguring the Cross upon the mountain, lifting up his hands on high, co
 *On Tuesday at Compline, Tone 3.*
 *Canon to the Most Holy Theotokos, Tone 3.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *He Who of old gathered the waters into one gathering by His divine nod, and divided the sea for the people of Israel: this is our God, and He is exceedingly glorified; to Him alone let us sing, for He has been glorified.*
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -114,7 +114,7 @@ Moses, prefiguring the Cross upon the mountain, lifting up his hands on high, co
 
 *Both now:* For the sake of the mercy of thy loving-kindness, O Sovereign Lady of all, have mercy on my wretched soul, and deliver me from the everlasting fire and demonic assault, who now flee under thy protection, O Theotokos.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thou Who didst bring all things out of nothingness, creating them by the Word and perfecting them by the Spirit: O Almighty Master, establish me in Thy love.*
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -129,7 +129,7 @@ Moses, prefiguring the Cross upon the mountain, lifting up his hands on high, co
 === LEAF p316 ===
 *On Tuesday at Compline, Tone 3.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Thou hast shown firm love toward us, O Lord; for Thou gavest Thine Only-begotten Son unto death for us. Therefore we cry unto Thee with thanksgiving: Glory to Thy power, O Lord.*
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -141,7 +141,7 @@ Moses, prefiguring the Cross upon the mountain, lifting up his hands on high, co
 
 *Both now:* A dark night of passions holds me fast, wretched that I am; but with thy light, O Gracious Lady, scatter the clouds of my soul, and guide me unto the light of God's commandments, O All-immaculate One.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *As Isaiah in a figure beheld God lifted up upon a throne, borne aloft by the Angels of glory, "O wretched am I," cried he; "for I have foreseen God incarnate, the never-setting Light, and Him Who rules over the world."*
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -153,7 +153,7 @@ Moses, prefiguring the Cross upon the mountain, lifting up his hands on high, co
 
 *Both now: Stavrotheotokion:* Bereaved, O my Son, of bridal raiment is Thy divine Church, clothed with the holy blood from Thy ribs; but I bear mournful pains, beholding Thy sufferings upon the Cross, the Mother of the Word weeping cried aloud.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *The uttermost abyss of sins has compassed me, and my spirit fails; but stretch...*
 
 === LEAF p317 ===
@@ -174,7 +174,7 @@ Moses, prefiguring the Cross upon the mountain, lifting up his hands on high, co
 *Sessional Hymn, Tone 3:*
 Having acquired the Cross of thy Son as a rod of strength, O Theotokos, thereby do we cast down the insolence of the enemies, unceasingly magnifying thee with love.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Of old, the three youths bowed not down to the golden image, the Persian idol, singing in the midst of the furnace: Blessed art Thou, O God of our fathers.*
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -186,7 +186,7 @@ Having acquired the Cross of thy Son as a rod of strength, O Theotokos, thereby 
 
 *Both now:* The human race prays to thee, O Theotokos and Lady: have mercy on thy servants who with faith cry aloud unto thy Son: Blessed art Thou, O God of our fathers.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *United with unendurable fire, the youths, champions of piety, remained unharmed by the flame and sang the divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all for ever.*
 
 === LEAF p318 ===
@@ -201,7 +201,7 @@ Having acquired the Cross of thy Son as a rod of strength, O Theotokos, thereby 
 
 *Both now:* When by the commandment of God my soul is about to depart from this life, snatch me away from the snare of the hunters, O Most Pure One, who cry: Bless the Lord, all ye works of the Lord, sing and exalt Him above all for ever.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *In the shadow and the letter of the Law, we the faithful see a figure: Every male that opens the womb is holy to God. Therefore the firstborn Word of the unoriginate Father, the Son Who is the firstborn of an unwedded Mother, do we magnify.*
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -255,7 +255,7 @@ Having accepted crucifixion and death, Thou didst pour forth immortal life for u
 *Canon of the Precious and Life-Giving Cross.*
 *(Whose acrostic is: Sicknesses hast Thou stilled for men by Thy sicknesses, O Word.)*
 *A Work of Joseph.*
-*Tone 3, Ode 1. Heirmos:*
+*Tone 3, Ode 1. Irmos:*
 *He Who of old gathered the waters into one gathering by His divine nod, and divided the sea for the people of Israel: this is our God, and He is exceedingly glorified; to Him alone let us sing, for He has been glorified.*
 
 *Refrain: Glory, O Lord, to Thy Cross and Crucifixion.*

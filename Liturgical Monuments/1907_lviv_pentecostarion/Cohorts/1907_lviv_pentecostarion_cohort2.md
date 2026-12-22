@@ -31,7 +31,7 @@ And she hath tasted that it is good to labor, and her lamp goes not out all the 
 
 *And after Compline we chant the present Canon, the composition of the holy father, lord Andrew of Crete, the Hierosolymite.*[^22]
 
-*Tone 1. Ode 1. Heirmos:*
+*Tone 1. Ode 1. Irmos:*
 Let us all chant a song of victory unto God, Who hath wrought marvelous wonders with an high arm, and saved Israel, for He is glorified.
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
@@ -68,7 +68,7 @@ Let us glorify the Father, the Son, and the Spirit, the Undivided Trinity in uni
 *Theotokion:*
 Without mutation, O Virgin Mother, hast Thou given birth unto the Creator of nature, Who through the Holy Spirit according to the Father's good pleasure became that which we are, without alteration or confusion.
 
-*Ode 2. Heirmos:*
+*Ode 2. Irmos:*
 Give ear, O heaven, and I will speak, and will praise Christ, the only Lover of mankind.
 
 *Troparion:*
@@ -94,7 +94,7 @@ The Jewish multitudes were struck with terror, when calling aloud, O Savior, Tho
 *Theotokion:*
 The storehouses of Hades were shaken, as Lazarus below was straightway animated at that time by the voice of Him Who gave him life.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The stone which the builders rejected hath become the head of the corner; this is the stone upon which Christ hath established the Church, which He redeemed from the nations.
 
 *Troparion:*
@@ -126,7 +126,7 @@ Though Thou wast incarnate, I know Thee as One of the Trinity, and as One I glor
 *Theotokion:*
 A strange and fearful vision of the dispensation, which the unerring prophets foresaw: the Virgin Mother of God, who conceived without seed, and without corruption gave birth unto God, yet remained pure after childbirth.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 The sun was taken up, and the moon stood in its order; Thou wast lifted up upon the Tree, O Long-suffering One, and upon it hast Thou established Thy Church.
 
 *Troparion:*
@@ -167,7 +167,7 @@ Without beginning hast Thou shone forth from Thy Father, as One of the Trinity, 
 *Theotokion:*
 Seedless was the conception of the Sovereign Lady, and birthgiving apart from corrupt passion: for God, working wonders of His own, emptied Himself, that He might be united unto us.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Give us Thy peace, O Son of God, for other God beside Thee we know not, and Thy name do we name, for Thou art the God of the living and of the dead.
 
 *Troparion:*
@@ -196,7 +196,7 @@ O Trinity pre-unoriginate, co-beginningless, equal in honor: Father Almighty, an
 *Theotokion:*
 He Who is before all essence, taking flesh from it, entered into thy most pure womb and sanctified it, O Pure One: the Word from the Father, worshipped in the Trinity, and God with the Spirit.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Thou didst cast me into the depths of the heart of the sea, and didst save me, O Savior, from the bondage of death, and hast loosed the bonds of mine iniquities.
 
 *Troparion:*
@@ -226,7 +226,7 @@ Holy Trinity, I glorify Thy tender compassion, and with the Angels I chant the T
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*
 Into thy most pure womb the Word entered, and preserved it pure again after childbirth, O Mother of God, a wonder truly most glorious.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The fire touched not nor troubled Thy youths in the furnace, O Savior; then the three, as with one mouth, chanted and blessed, saying: Blessed is the God of our fathers!
 
 *Troparion:*
@@ -259,7 +259,7 @@ Let us chant a Trinitarian song, glorifying the unoriginate Father, and the Son,
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*
 As One of the Trinity do we glorify Thee, O Christ, for having become incarnate of the Virgin, without change Thou didst endure all things as man, not departing from Thy Father's nature, O Jesus, even though Thou wast united unto us.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Ye heavens of heavens, and the waters that are above the heavens, bless, chant the Lord, and exalt Him above all unto all ages.
 
 *Troparion:*
@@ -287,7 +287,7 @@ With the Father and the Son I glorify the Spirit, and with unceasing voice I cry
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*
 Thee do I bless, and I bow down before Him Who was born of the Virgin, Who departed not from the throne of Thy holy glory.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 He hath wrought strength with His arm: for He hath put down the mighty from their seats, and exalted the humble, the God of Israel, in which the Dayspring from on high hath visited us, and hath guided us into the way of peace.
 
 *Troparion:*
@@ -321,7 +321,7 @@ All-Holy Trinity: Father unoriginate God, co-unoriginate Son, and divine Word, g
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*
 O Jesus, Who in wisdom didst make all things, and wast clothed in me entirely from the Virgin, and abidest ever wholly in the bosom of the Father: having sent down Thy Holy Spirit upon Thy flock as God, O Christ, enlighten us!
 
-*Instead of "It is truly right", the Heirmos: He hath wrought strength with His arm:*
+*Instead of "It is truly right", the Irmos: He hath wrought strength with His arm:*
 
 *[Ornamental decorative headpiece with angelic medallion]*
 
@@ -357,9 +357,9 @@ Coming unto Bethany, O Fountain of wisdom and foreknowledge, Thou didst inquire 
 
 *The Gospel is not read, except in a temple of Saint Lazarus. And we make the Reading, the commentary on the Gospel according to John for that day, chapters 33 and 34.*[^26]
 
-*Two Canons, the composition of lord Theophanes up to the sixth ode; and from thence we begin the Four-Ode Canon. The first Canon with the Heirmos to 8; the second to 6.*[^27]
+*Two Canons, the composition of lord Theophanes up to the sixth ode; and from thence we begin the Four-Ode Canon. The first Canon with the Irmos to 8; the second to 6.*[^27]
 
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 Let us chant unto the Lord, Who led His people through the Red Sea, for He alone is gloriously glorified.
 
 *Troparion:*
@@ -376,7 +376,7 @@ Today Bethany foretells the Resurrection of Christ the Giver of life, keeping fe
 
 *The Second Canon, the composition of John the Monk.*[^28]
 
-*Tone 8. Heirmos: Having passed through the water:*
+*Tone 8. Irmos: Having passed through the water:*
 
 *Troparion:*
 Thou Who aforetime didst bring all creation from non-existence, and knowest the hidden things of hearts, dost foretell as Master unto the disciples the falling asleep of Lazarus.
@@ -398,7 +398,7 @@ The ranks of angels and men, O unwedded Mother, praise thee unceasingly: for Tho
 *Katavasia:*
 Having passed through the water as dry land, and escaped from the evil of Egypt, the Israelite cried aloud: Let us chant unto our Deliverer and God!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou art the establishment of them that run unto Thee, O Lord; Thou art the Light of the darkened, and my spirit chants unto Thee.
 
 *Troparion:*
@@ -413,7 +413,7 @@ Passing from place to place as having become man, Thou appearedst circumscribed,
 *Troparion:*
 Thou didst raise Lazarus by Thy divine word, O Christ; and raise me also, I pray Thee, who am dead through many transgressions.
 
-*Another. Heirmos: Of the celestial vault:*
+*Another. Irmos: Of the celestial vault:*
 
 *Troparion:*
 Standing before the tomb, O wonder-working Lord, in Bethany Thou didst shed tears over Lazarus according to the law of nature, confirming Thy flesh, O Jesus my God, which Thou didst take upon Thee.

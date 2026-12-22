@@ -48,7 +48,7 @@ Setting forth the fast as a mystical table, He commands us richly to be filled: 
 *Glory... both now... Theotokion:* From every threat and affliction of man, save us, O all-pure Virgin; for we possess Thee as protection and intercession, who flee unto Thee, O Mother of God, and unto our God Who was born of Thee: do Thou entreat Him to deliver us from tribulations and afflictions!
 
 *Triode Canon, by Sir Joseph, Tone 8. And the Biblical Ode of the Psalter is chanted.*[^1115]  
-*Ode 2. Heirmos:* See, see that I am your God, begotten of the Father before the ages, and born of the Virgin in the last times without a husband, and Who dissolved the sin of forefather Adam, as the Lover of mankind![^1116]
+*Ode 2. Irmos:* See, see that I am your God, begotten of the Father before the ages, and born of the Virgin in the last times without a husband, and Who dissolved the sin of forefather Adam, as the Lover of mankind![^1116]
 
 *Troparion:* Sigh, shed tears, O my soul, turn, repent! The hour draws near, the Judge is at the doors; make ready for the defense, and cry aloud: I have sinned against Thee, O Compassionate, Merciful, and Good One, have compassion on me!
 
@@ -59,7 +59,7 @@ Setting forth the fast as a mystical table, He commands us richly to be filled: 
 
 *Theotokion:* O all-immaculate one, who alone didst bear the unoriginate Word incarnate of Thee without change, remaining after childbirth the unwedded Virgin: pray Thou for all, that our life may be delivered from corruption!
 
-*Another Heirmos, by Theodore, Same Tone [Tone 8]. Heirmos:* See, see...[^1117]
+*Another Irmos, by Theodore, Same Tone [Tone 8]. Irmos:* See, see...[^1117]
 
 *Troparion:* We have seen, we have known that good for us is the season unto repentance which Thou hast appointed. But in this season, O God, receive our prayers, and direct them before Thee, O Compassionate One, as good incense, as an acceptable sacrifice!
 
@@ -76,9 +76,9 @@ Setting forth the fast as a mystical table, He commands us richly to be filled: 
 
 *Troparion:* Thou didst deliver the Ninevites who repented and fasted from the threatening wrath; but the Sodomites who strayed in satiety Thou didst burn with fire: yet deliver me, O Christ, from their condemnation!
 
-*Heirmos:* See, see that I am your God, Who have sanctified for you an acceptable beginning, a tithing from the days of the whole year; and this have I given unto My people for the deliverance from passions, as a beginning unto salvation![^1119]
+*Irmos:* See, see that I am your God, Who have sanctified for you an acceptable beginning, a tithing from the days of the whole year; and this have I given unto My people for the deliverance from passions, as a beginning unto salvation![^1119]
 
-*Ode 8. Heirmos:* God-fearing children in the furnace...[^1120]
+*Ode 8. Irmos:* God-fearing children in the furnace...[^1120]
 
 *Troparion:* O Thou Who didst justify the Publican when he sighed, Who didst have compassion on the harlot weeping from her heart: save and have compassion, O Savior, on the souls of them that sing to Thee!
 
@@ -88,7 +88,7 @@ Setting forth the fast as a mystical table, He commands us richly to be filled: 
 
 *Theotokion:* The unhewn mountain, the Virgin, the light-bearing lampstand, the well-traversed ladder, the receptacle of God: let us, the faithful, bless her!
 
-*Another Heirmos. Tone 8. Heirmos:* On the holy Mountain...[^1121]
+*Another Irmos. Tone 8. Irmos:* On the holy Mountain...[^1121]
 
 *Troparion:* On the appointed day of abstinence, come, let us all sound the trumpet in songs, that being feasted with divine sweetness, we may sing hymns and supremely exalt Him unto all ages!
 
@@ -109,9 +109,9 @@ Setting forth the fast as a mystical table, He commands us richly to be filled: 
 
 *We praise, we bless, and we worship the Lord.*
 
-*Heirmos:* Him Who was glorified on the holy mountain, and in the bush through fire revealed unto Moses the mystery of the Ever-Virgin: sing and supremely exalt the Lord unto all ages![^1123]
+*Irmos:* Him Who was glorified on the holy mountain, and in the bush through fire revealed unto Moses the mystery of the Ever-Virgin: sing and supremely exalt the Lord unto all ages![^1123]
 
-*Ode 9. Heirmos:* The [One] manifest on the mountain...[^1124]
+*Ode 9. Irmos:* The [One] manifest on the mountain...[^1124]
 
 *Troparion:* The good fast that enriches hearts divinely sprouts the ripe ear of virtues; let us love it, receiving cleansing in these holy days!
 
@@ -121,7 +121,7 @@ Setting forth the fast as a mystical table, He commands us richly to be filled: 
 
 *Theotokion:* Royal chariot, bright cloud, fertile mountain, curdled mountain, unwedded one, ark of manna, O Virgin: heal Thou the passions of our souls!
 
-*The same Heirmos.*
+*The same Irmos.*
 
 === LEAF p388 ===
 *Troparion:* Let us fast a true fast unto the Lord, as abstinence from foods, estrangement from anger of the tongue, and lying, and every other passion, that in purity we may behold Pascha!
@@ -136,7 +136,7 @@ Setting forth the fast as a mystical table, He commands us richly to be filled: 
 
 *Troparion:* Thou, O Fast, didst nurture Samuel as fruit; thou didst nurse Samson the great warrior; thou dost perfect Priests and Prophets; do thou sanctify us, O venerable Fast![^1125]
 
-*Katavasia. Heirmos:* The childbearing of the Ever-Virgin manifest on the mountain unto the Lawgiver in fire and the bush, for the salvation of us the faithful, with unceasing hymns we magnify![^1126]
+*Katavasia. Irmos:* The childbearing of the Ever-Virgin manifest on the mountain unto the Lawgiver in fire and the bush, for the salvation of us the faithful, with unceasing hymns we magnify![^1126]
 
 *Exapostilarion [Photogogic], Tone.*[^1127]
 

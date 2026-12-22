@@ -62,7 +62,7 @@
 
 [^30]: *Thy struggles, O Theoctistus, I recount. By Theophanes (Твоѧ̑ по́двиги ѽ ѳеокті́сте сказу́ю. Деофа́ново)*: The acrostic of the second canon explicitly names its author, Saint Theophanes the Branded (Graptos, ca. 778–845). In the Greek Menaion, the acrostic reads: *Τὰ σὰ παλαίσματα, Θεόκτιστε, φράζω. Θεοφάνους*.
 
-[^31]: *Ode 4. Heirmos: Thou didst mount upon horses... (Сѣ́лъ є҆сѝ на ко́ни...)*: An allusive liturgical citation of the Prophet Habakkuk's canticle: 'Thou didst mount upon Thine horses, and Thy chariots were salvation' (Habakkuk 3:8).
+[^31]: *Ode 4. Irmos: Thou didst mount upon horses... (Сѣ́лъ є҆сѝ на ко́ни...)*: An allusive liturgical citation of the Prophet Habakkuk's canticle: 'Thou didst mount upon Thine horses, and Thy chariots were salvation' (Habakkuk 3:8).
 
 [^32]: *In the tomb a saint buried thy body, one who was bright namesake of good cheer (Во гро́бѣ тѣ́ло твоѐ ст҃ъ погребѐ, и҆ бл҃году́шїѧ свѣ́тлый тезоимени́тъ)*: An explicit allusion to Saint Euthymius the Great, whose Greek name *Εὐθύμιος* derives from *εὔθυμος* ('of good cheer', 'encouraging', Slavonic *бл҃годꙋ́шїе*). When Saint Theoctistus reposed in extreme old age (ca. 451/467), Saint Euthymius came to the monastery and presided over his burial, as recorded in Cyril of Scythopolis's *Life of Saint Euthymius*.
 
@@ -600,9 +600,9 @@
 
 [^299]: Physical leaf p90 (Fol. 44v). Post-Gospel idiomelon sticheron after Psalm 50, Tone 6.
 
-[^300]: Physical leaf p91 (Fol. 45r). Rubric prescribing two canons for the feast of the Nativity of the Theotokos: the first by St. John Damascene (Tone 2), and the second by St. Andrew of Crete (Tone 8), with heirmoi sung twice and troparia totaling twelve per ode.
+[^300]: Physical leaf p91 (Fol. 45r). Rubric prescribing two canons for the feast of the Nativity of the Theotokos: the first by St. John Damascene (Tone 2), and the second by St. Andrew of Crete (Tone 8), with irmoi sung twice and troparia totaling twelve per ode.
 
-[^301]: Physical leaf p91 (Fol. 45r). Ode 1, Heirmos of the first canon (Tone 2). Allusion to Exodus 14-15 and the passing through the Red Sea.
+[^301]: Physical leaf p91 (Fol. 45r). Ode 1, Irmos of the first canon (Tone 2). Allusion to Exodus 14-15 and the passing through the Red Sea.
 
 [^302]: Physical leaf p91 (Fol. 45r). First troparion of Ode 1, first canon.
 
@@ -610,7 +610,7 @@
 
 [^304]: Physical leaf p91 (Fol. 45r). Third troparion of Ode 1, first canon.
 
-[^305]: Physical leaf p91 (Fol. 45r). Ode 1, Heirmos of the second canon (Tone 8), by St. Andrew of Crete.
+[^305]: Physical leaf p91 (Fol. 45r). Ode 1, Irmos of the second canon (Tone 8), by St. Andrew of Crete.
 
 [^306]: Physical leaf p91 (Fol. 45r). First troparion of Ode 1, second canon. Allusion to Isaiah 11:1.
 
@@ -626,7 +626,7 @@
 
 [^312]: Physical leaf p92 (Fol. 45v). Katavasia of the Exaltation of the Cross for Ode 1 (Tone 8), commencing on leaf p91 (Fol. 45r) and concluding on leaf p92 (Fol. 45v).
 
-[^313]: Physical leaf p92 (Fol. 45v). Ode 3, Heirmos of the first canon (Tone 2).
+[^313]: Physical leaf p92 (Fol. 45v). Ode 3, Irmos of the first canon (Tone 2).
 
 [^314]: Physical leaf p92 (Fol. 45v). First troparion of Ode 3, first canon, addressed to Joachim and Anna.
 
@@ -634,7 +634,7 @@
 
 [^316]: Physical leaf p92 (Fol. 45v). Third troparion of Ode 3, first canon.
 
-[^317]: Physical leaf p92 (Fol. 45v). Ode 3, Heirmos of the second canon (Tone 8). Scriptural citation of 1 Kingdoms 2:1 (1 Samuel 2:1).
+[^317]: Physical leaf p92 (Fol. 45v). Ode 3, Irmos of the second canon (Tone 8). Scriptural citation of 1 Kingdoms 2:1 (1 Samuel 2:1).
 
 [^318]: Physical leaf p92 (Fol. 45v). First troparion of Ode 3, second canon.
 
@@ -652,7 +652,7 @@
 
 [^325]: Physical leaf p93 (Fol. 46r). Sessional Hymn after Ode 3, Tone 4 prosomoion to the model *Joseph was amazed* (*Оудивися Иосиф*), commencing on leaf p92 (Fol. 45v) and concluding on leaf p93 (Fol. 46r).
 
-[^326]: Physical leaf p93 (Fol. 46r). Ode 4, Heirmos of the first canon (Tone 2). Allusion to Habakkuk 3:2.
+[^326]: Physical leaf p93 (Fol. 46r). Ode 4, Irmos of the first canon (Tone 2). Allusion to Habakkuk 3:2.
 
 [^327]: Physical leaf p93 (Fol. 46r). First troparion of Ode 4, first canon.
 
@@ -660,7 +660,7 @@
 
 [^329]: Physical leaf p93 (Fol. 46r). Third troparion of Ode 4, first canon.
 
-[^330]: Physical leaf p93 (Fol. 46r). Ode 4, Heirmos of the second canon (Tone 8). Scriptural citation of Habakkuk 3:3 (LXX).
+[^330]: Physical leaf p93 (Fol. 46r). Ode 4, Irmos of the second canon (Tone 8). Scriptural citation of Habakkuk 3:3 (LXX).
 
 [^331]: Physical leaf p93 (Fol. 46r). First troparion of Ode 4, second canon. Scriptural citation of Genesis 49:9 (Jacob's blessing of Judah).
 
@@ -676,13 +676,13 @@
 
 [^337]: Physical leaf p94 (Fol. 46v). Katavasia of the Cross for Ode 4 (Tone 8). Scriptural allusion to Habakkuk 3:2.
 
-[^338]: Physical leaf p94 (Fol. 46v). Ode 5, Heirmos of the first canon (Tone 2).
+[^338]: Physical leaf p94 (Fol. 46v). Ode 5, Irmos of the first canon (Tone 2).
 
 [^339]: Physical leaf p94 (Fol. 46v). First troparion of Ode 5, first canon.
 
 [^340]: Physical leaf p94 (Fol. 46v). Second troparion of Ode 5, first canon. Allusion to Numbers 17:8.
 
-[^341]: Physical leaf p94 (Fol. 46v). Ode 5, Heirmos of the second canon (Tone 8). Scriptural citation of Isaiah 26:12-13 (LXX).
+[^341]: Physical leaf p94 (Fol. 46v). Ode 5, Irmos of the second canon (Tone 8). Scriptural citation of Isaiah 26:12-13 (LXX).
 
 [^342]: Physical leaf p94 (Fol. 46v). First troparion of Ode 5, second canon.
 
@@ -698,13 +698,13 @@
 
 [^348]: Physical leaf p95 (Fol. 47r). Katavasia of the Cross for Ode 5 (Tone 8), commencing on leaf p94 (Fol. 46v) and concluding on leaf p95 (Fol. 47r).
 
-[^349]: Physical leaf p95 (Fol. 47r). Ode 6, Heirmos of the first canon (Tone 2). Scriptural citation of Jonah 2:2-9.
+[^349]: Physical leaf p95 (Fol. 47r). Ode 6, Irmos of the first canon (Tone 2). Scriptural citation of Jonah 2:2-9.
 
 [^350]: Physical leaf p95 (Fol. 47r). First troparion of Ode 6, first canon.
 
 [^351]: Physical leaf p95 (Fol. 47r). Second troparion of Ode 6, first canon.
 
-[^352]: Physical leaf p95 (Fol. 47r). Ode 6, Heirmos of the second canon (Tone 8). Scriptural allusion to Jonah 2:6.
+[^352]: Physical leaf p95 (Fol. 47r). Ode 6, Irmos of the second canon (Tone 8). Scriptural allusion to Jonah 2:6.
 
 [^353]: Physical leaf p95 (Fol. 47r). First troparion of Ode 6, second canon.
 
@@ -724,13 +724,13 @@
 
 [^361]: Physical leaf p96 (Fol. 47v). Festal Ikos of the Nativity of the Theotokos, Tone 4.
 
-[^362]: Physical leaf p96 (Fol. 47v). Ode 7, Heirmos of the first canon (Tone 2). Typological imagery of the burning bush (Exodus 3:2) and the Babylonian furnace (Daniel 3).
+[^362]: Physical leaf p96 (Fol. 47v). Ode 7, Irmos of the first canon (Tone 2). Typological imagery of the burning bush (Exodus 3:2) and the Babylonian furnace (Daniel 3).
 
 [^363]: Physical leaf p96 (Fol. 47v). First troparion of Ode 7, first canon.
 
 [^364]: Physical leaf p96 (Fol. 47v). Second troparion of Ode 7, first canon. Allusions to Daniel 2:34 (uncut mountain stone) and Ezekiel 44:2 (shut east gate).
 
-[^365]: Physical leaf p96 (Fol. 47v). Ode 7, Heirmos of the second canon (Tone 8). Allusion to Daniel 3:26-28.
+[^365]: Physical leaf p96 (Fol. 47v). Ode 7, Irmos of the second canon (Tone 8). Allusion to Daniel 3:26-28.
 
 [^366]: Physical leaf p96 (Fol. 47v). First troparion of Ode 7, second canon.
 
@@ -746,13 +746,13 @@
 
 [^372]: Physical leaf p97 (Fol. 48r). Katavasia of the Cross for Ode 7 (Tone 8). Typological allusion to Daniel 3:20-50.
 
-[^373]: Physical leaf p97 (Fol. 48r). Ode 8, Heirmos of the first canon (Tone 2).
+[^373]: Physical leaf p97 (Fol. 48r). Ode 8, Irmos of the first canon (Tone 2).
 
 [^374]: Physical leaf p97 (Fol. 48r). First troparion of Ode 8, first canon.
 
 [^375]: Physical leaf p97 (Fol. 48r). Second troparion of Ode 8, first canon.
 
-[^376]: Physical leaf p97 (Fol. 48r). Ode 8, Heirmos of the second canon (Tone 8). Scriptural citations of Psalm 103:2-3 [LXX] / Psalm 104:2-3 [MT] and Jeremiah 5:22.
+[^376]: Physical leaf p97 (Fol. 48r). Ode 8, Irmos of the second canon (Tone 8). Scriptural citations of Psalm 103:2-3 [LXX] / Psalm 104:2-3 [MT] and Jeremiah 5:22.
 
 [^377]: Physical leaf p97 (Fol. 48r). First troparion of Ode 8, second canon.
 
@@ -772,7 +772,7 @@
 
 [^385]: Physical leaf p98 (Fol. 48v). Primary festal refrain at Ode 9 for the first canon.
 
-[^386]: Physical leaf p98 (Fol. 48v). Ode 9, Heirmos of the first canon (Tone 2).
+[^386]: Physical leaf p98 (Fol. 48v). Ode 9, Irmos of the first canon (Tone 2).
 
 [^387]: Physical leaf p98 (Fol. 48v). First troparion of Ode 9, first canon. Typological allusion to the water from the rock (Exodus 17:6; Numbers 20:11).
 
@@ -780,7 +780,7 @@
 
 [^389]: Physical leaf p98 (Fol. 48v). Second festal refrain at Ode 9 for the second canon.
 
-[^390]: Physical leaf p98 (Fol. 48v). Ode 9, Heirmos of the second canon (Tone 8).
+[^390]: Physical leaf p98 (Fol. 48v). Ode 9, Irmos of the second canon (Tone 8).
 
 [^391]: Physical leaf p99 (Fol. 49r). Concluding phrase of the first troparion of Ode 9, second canon, continued from leaf p98 (Fol. 48v).
 
@@ -830,7 +830,7 @@
 
 [^414]: Physical leaf p100 (Fol. 49v). Gospel pericope for the Mother of God: Luke 10:38-42; 11:27-28 (pericope 54).
 
-[^415]: Physical leaf p100 (Fol. 49v). Zadostoinik rubric: singing the Heirmos of Ode 9 of the second canon (*Virginity is alien to mothers...*) with the festal refrain until the Apodosis (Apodosis) of the feast on September 12.
+[^415]: Physical leaf p100 (Fol. 49v). Zadostoinik rubric: singing the Irmos of Ode 9 of the second canon (*Virginity is alien to mothers...*) with the festal refrain until the Apodosis (Apodosis) of the feast on September 12.
 
 [^416]: Physical leaf p100 (Fol. 49v). Communion hymn (*Koinonikon*) for feasts of the Theotokos: Psalm 115:4 [LXX] / Psalm 116:13 [MT].
 
@@ -940,7 +940,7 @@
 
 [^469]: Rubric assigning the canon to the Holy Martyr Severian to Compline.
 
-[^470]: Ode 1 Heirmos of the Canon to Martyr Severian in Tone 8.
+[^470]: Ode 1 Irmos of the Canon to Martyr Severian in Tone 8.
 
 [^471]: Ode 1, first troparion to Martyr Severian.
 
@@ -950,7 +950,7 @@
 
 [^474]: Ode 1 Theotokion of the Canon to Martyr Severian.
 
-[^475]: Ode 3 Heirmos of the Canon to Martyr Severian in Tone 8.
+[^475]: Ode 3 Irmos of the Canon to Martyr Severian in Tone 8.
 
 [^476]: Ode 3, first troparion to Martyr Severian.
 
@@ -960,7 +960,7 @@
 
 [^479]: Ode 3 Theotokion of the Canon to Martyr Severian, citing the Song of Songs (Cant. 4:7).
 
-[^480]: Ode 4 Heirmos of the Canon to Martyr Severian in Tone 8.
+[^480]: Ode 4 Irmos of the Canon to Martyr Severian in Tone 8.
 
 [^481]: Ode 4, first troparion to Martyr Severian.
 
@@ -970,7 +970,7 @@
 
 [^484]: Ode 4 Theotokion of the Canon to Martyr Severian.
 
-[^485]: Ode 5 Heirmos of the Canon to Martyr Severian in Tone 8.
+[^485]: Ode 5 Irmos of the Canon to Martyr Severian in Tone 8.
 
 [^486]: Ode 5, first troparion to Martyr Severian.
 
@@ -980,7 +980,7 @@
 
 [^489]: Ode 5 Theotokion of the Canon to Martyr Severian.
 
-[^490]: Ode 6 Heirmos of the Canon to Martyr Severian in Tone 8.
+[^490]: Ode 6 Irmos of the Canon to Martyr Severian in Tone 8.
 
 [^491]: Ode 6, first troparion to Martyr Severian.
 
@@ -994,7 +994,7 @@
 
 [^496]: Sessional Hymn text in Tone 4.
 
-[^497]: Ode 7 Heirmos of the Canon to Martyr Severian in Tone 8.
+[^497]: Ode 7 Irmos of the Canon to Martyr Severian in Tone 8.
 
 [^498]: Ode 7, first troparion to Martyr Severian.
 
@@ -1004,7 +1004,7 @@
 
 [^501]: Ode 7 Theotokion of the Canon to Martyr Severian.
 
-[^502]: Ode 8 Heirmos of the Canon to Martyr Severian in Tone 8.
+[^502]: Ode 8 Irmos of the Canon to Martyr Severian in Tone 8.
 
 [^503]: Ode 8, first troparion to Martyr Severian.
 
@@ -1014,7 +1014,7 @@
 
 [^506]: Ode 8 Theotokion of the Canon to Martyr Severian.
 
-[^507]: Ode 9 Heirmos of the Canon to Martyr Severian in Tone 8.
+[^507]: Ode 9 Irmos of the Canon to Martyr Severian in Tone 8.
 
 [^508]: Ode 9, first troparion to Martyr Severian.
 
@@ -1048,7 +1048,7 @@
 
 [^523]: Rubric for the Canons at Matins on September 9.
 
-[^524]: Ode 1 Heirmos of the Canon of the Feast in Tone 2, composed by Lord John.
+[^524]: Ode 1 Irmos of the Canon of the Feast in Tone 2, composed by Lord John.
 
 [^525]: Ode 1, first troparion of the feast.
 
@@ -1058,7 +1058,7 @@
 
 [^528]: Announcement of the Canon to the Holy Ancestors of God Joachim and Anna in Tone 2 with its alphabetical acrostic.
 
-[^529]: Ode 1 Heirmos of the Canon to the Saints in Tone 2.
+[^529]: Ode 1 Irmos of the Canon to the Saints in Tone 2.
 
 [^530]: Ode 1, first troparion to the Saints.
 
@@ -1070,7 +1070,7 @@
 
 [^534]: Completes the Theotokion of Ode 1 of the Canon of the Ancestors of God, continued from the previous leaf (Fol. 54v).
 
-[^535]: Ode 3 Heirmos of the Canon of the Feast of the Nativity of the Theotokos (Tone 2).
+[^535]: Ode 3 Irmos of the Canon of the Feast of the Nativity of the Theotokos (Tone 2).
 
 [^536]: Ode 3, first Troparion of the Festal Canon.
 
@@ -1078,7 +1078,7 @@
 
 [^538]: Ode 3, third Troparion of the Festal Canon.
 
-[^539]: Ode 3 Heirmos of the Canon of the Holy Ancestors of God Joachim and Anna (Tone 2).
+[^539]: Ode 3 Irmos of the Canon of the Holy Ancestors of God Joachim and Anna (Tone 2).
 
 [^540]: Ode 3, first Troparion of the Canon of the Ancestors of God.
 
@@ -1096,7 +1096,7 @@
 
 [^547]: Sessional Hymn of the Holy Ancestors of God Joachim and Anna, Tone 2.
 
-[^548]: Ode 4 Heirmos of the Festal Canon (Tone 2).
+[^548]: Ode 4 Irmos of the Festal Canon (Tone 2).
 
 [^549]: Ode 4, first Troparion of the Festal Canon.
 
@@ -1104,7 +1104,7 @@
 
 [^551]: Ode 4, third Troparion of the Festal Canon. The Slavonic text displays a typographical dittography in "Ненеисковѣ́рꙋчнаѧ".
 
-[^552]: Ode 4 Heirmos of the Canon of the Ancestors of God (Tone 2).
+[^552]: Ode 4 Irmos of the Canon of the Ancestors of God (Tone 2).
 
 [^553]: Ode 4, first Troparion of the Canon of the Ancestors of God.
 
@@ -1116,13 +1116,13 @@
 
 [^557]: Ode 4, Theotokion of the Canon of the Ancestors of God.
 
-[^558]: Ode 5 Heirmos of the Festal Canon (Tone 2).
+[^558]: Ode 5 Irmos of the Festal Canon (Tone 2).
 
 [^559]: Ode 5, first Troparion of the Festal Canon.
 
 [^560]: Ode 5, second Troparion of the Festal Canon.
 
-[^561]: Ode 5 Heirmos of the Canon of the Ancestors of God (Tone 2).
+[^561]: Ode 5 Irmos of the Canon of the Ancestors of God (Tone 2).
 
 [^562]: Ode 5, first Troparion of the Canon of the Ancestors of God.
 
@@ -1134,13 +1134,13 @@
 
 [^566]: Ode 5, Theotokion of the Canon of the Ancestors of God.
 
-[^567]: Ode 6 Heirmos of the Festal Canon (Tone 2).
+[^567]: Ode 6 Irmos of the Festal Canon (Tone 2).
 
 [^568]: Ode 6, first Troparion of the Festal Canon.
 
 [^569]: Ode 6, second Troparion of the Festal Canon, continued and concluded from Fol. 56r.
 
-[^570]: Ode 6 Heirmos of the Canon of the Ancestors of God (Tone 2).
+[^570]: Ode 6 Irmos of the Canon of the Ancestors of God (Tone 2).
 
 [^571]: Ode 6, first Troparion of the Canon of the Ancestors of God.
 
@@ -1154,13 +1154,13 @@
 
 [^576]: Ikos of the Holy Ancestors of God Joachim and Anna.
 
-[^577]: Ode 7 Heirmos of the Festal Canon (Tone 2).
+[^577]: Ode 7 Irmos of the Festal Canon (Tone 2).
 
 [^578]: Ode 7, first Troparion of the Festal Canon.
 
 [^579]: Ode 7, second Troparion of the Festal Canon, spanning Fol. 56v to Fol. 57r.
 
-[^580]: Ode 7 Heirmos of the Canon of the Ancestors of God (Tone 2).
+[^580]: Ode 7 Irmos of the Canon of the Ancestors of God (Tone 2).
 
 [^581]: Ode 7, first Troparion of the Canon of the Ancestors of God.
 
@@ -1170,13 +1170,13 @@
 
 [^584]: Ode 7, Theotokion of the Canon of the Ancestors of God.
 
-[^585]: Ode 8 Heirmos of the Festal Canon (Tone 2).
+[^585]: Ode 8 Irmos of the Festal Canon (Tone 2).
 
 [^586]: Ode 8, first Troparion of the Festal Canon.
 
 [^587]: Ode 8, second Troparion of the Festal Canon.
 
-[^588]: Ode 8 Heirmos of the Canon of the Ancestors of God (Tone 2).
+[^588]: Ode 8 Irmos of the Canon of the Ancestors of God (Tone 2).
 
 [^589]: Ode 8, first Troparion of the Canon of the Ancestors of God, spanning Fol. 57r to Fol. 57v.
 
@@ -1188,13 +1188,13 @@
 
 [^593]: Ode 8, Theotokion of the Canon of the Ancestors of God.
 
-[^594]: Ode 9 Heirmos of the Festal Canon (Tone 2).
+[^594]: Ode 9 Irmos of the Festal Canon (Tone 2).
 
 [^595]: Ode 9, first Troparion of the Festal Canon.
 
 [^596]: Ode 9, second Troparion of the Festal Canon.
 
-[^597]: Ode 9 Heirmos of the Canon of the Ancestors of God (Tone 2).
+[^597]: Ode 9 Irmos of the Canon of the Ancestors of God (Tone 2).
 
 [^598]: Ode 9, first Troparion of the Canon of the Ancestors of God.
 
@@ -1282,7 +1282,7 @@
 
 [^640]: Matins Canon appointment rubric.
 
-[^641]: Ode 1 Heirmos of the Festal Canon (Tone 8).
+[^641]: Ode 1 Irmos of the Festal Canon (Tone 8).
 
 [^642]: Ode 1, first Troparion of the Festal Canon.
 
@@ -1298,7 +1298,7 @@
 
 [^648]: Acrostic rubric for the Canon of the Holy Martyrs Menodora, Metrodora, and Nymphodora by Joseph the Hymnographer.
 
-[^649]: Heirmos of Ode 1 of the Canon of the Martyrs: Tone 4, Heirmos: *Ѿве́рзꙋ оу҆ста̀ моѧ̑* (I shall open my mouth).
+[^649]: Irmos of Ode 1 of the Canon of the Martyrs: Tone 4, Irmos: *Ѿве́рзꙋ оу҆ста̀ моѧ̑* (I shall open my mouth).
 
 [^650]: Troparion of the Martyrs, Tone 4.
 
@@ -1308,7 +1308,7 @@
 
 [^653]: Theotokion of Ode 1, Tone 4.
 
-[^654]: Heirmos of Ode 3 of the Canon of the Feast: Tone 8, *Оу҆тверди́сѧ срⷣце мое́ во гдⷭ҇ѣ* (My heart is established in the Lord; 1 Sam. / 1 Kgs. 2:1).
+[^654]: Irmos of Ode 3 of the Canon of the Feast: Tone 8, *Оу҆тверди́сѧ срⷣце мое́ во гдⷭ҇ѣ* (My heart is established in the Lord; 1 Sam. / 1 Kgs. 2:1).
 
 [^655]: Troparion of the Feast, Ode 3, Tone 8.
 
@@ -1322,7 +1322,7 @@
 
 [^660]: Theotokion of Ode 3, Tone 8.
 
-[^661]: Concluding line of Ode 3 Heirmos of the Canon of the Martyrs: Tone 4, *нѣ́сть бо ст҃ъ, па́че тебѐ чл҃вѣколю́бче* (for there is none holy above Thee, O Lover of mankind).
+[^661]: Concluding line of Ode 3 Irmos of the Canon of the Martyrs: Tone 4, *нѣ́сть бо ст҃ъ, па́че тебѐ чл҃вѣколю́бче* (for there is none holy above Thee, O Lover of mankind).
 
 [^662]: Troparion of the Martyrs, Ode 3, Tone 4.
 
@@ -1342,7 +1342,7 @@
 
 [^670]: Sessional Hymn of the Feast, Tone 4.
 
-[^671]: Heirmos of Ode 4 of the Canon of the Feast: Tone 8, *Проро́къ а҆ввако́умъ* (The prophet Habakkuk; Hab. 3:2–3).
+[^671]: Irmos of Ode 4 of the Canon of the Feast: Tone 8, *Проро́къ а҆ввако́умъ* (The prophet Habakkuk; Hab. 3:2–3).
 
 [^672]: Troparion of the Feast, Ode 4, Tone 8; citing Jacob's blessing of Judah (Gen. 49:9).
 
@@ -1356,7 +1356,7 @@
 
 [^677]: Theotokion of Ode 4, Tone 8.
 
-[^678]: Heirmos of Ode 4 of the Canon of the Martyrs: Tone 4, *Сѣдѧ́й въ сла́вѣ* (Sitting in glory).
+[^678]: Irmos of Ode 4 of the Canon of the Martyrs: Tone 4, *Сѣдѧ́й въ сла́вѣ* (Sitting in glory).
 
 [^679]: Troparion of the Martyrs, Ode 4, Tone 4.
 
@@ -1366,7 +1366,7 @@
 
 [^682]: Theotokion of Ode 4, Tone 4.
 
-[^683]: Concluding phrase of Ode 5 Heirmos of the Canon of the Feast: Tone 8, *и҆́мѧ твоѐ и҆менꙋ́емъ* (Thy Name do we name; cf. Isa. 26:13).
+[^683]: Concluding phrase of Ode 5 Irmos of the Canon of the Feast: Tone 8, *и҆́мѧ твоѐ и҆менꙋ́емъ* (Thy Name do we name; cf. Isa. 26:13).
 
 [^684]: Troparion of the Feast, Ode 5, Tone 8.
 
@@ -1380,7 +1380,7 @@
 
 [^689]: Theotokion of Ode 5, Tone 8.
 
-[^690]: Heirmos of Ode 5 of the Canon of the Martyrs: Tone 4, *Ты́ гдⷭ҇и мо́й свѣ́тъ* (Thou, my Lord, didst come as Light).
+[^690]: Irmos of Ode 5 of the Canon of the Martyrs: Tone 4, *Ты́ гдⷭ҇и мо́й свѣ́тъ* (Thou, my Lord, didst come as Light).
 
 [^691]: Troparion of the Martyrs, Ode 5, Tone 4.
 
@@ -1390,7 +1390,7 @@
 
 [^694]: Theotokion of Ode 5, Tone 4.
 
-[^695]: Heirmos of Ode 6 of the Canon of the Feast: Tone 8, *Ꙗ҆́кѡ во́ды морскі́ѧ* (Like the waters of the sea; cf. Jonah 2:1–7).
+[^695]: Irmos of Ode 6 of the Canon of the Feast: Tone 8, *Ꙗ҆́кѡ во́ды морскі́ѧ* (Like the waters of the sea; cf. Jonah 2:1–7).
 
 [^696]: Concluding phrase of Troparion of the Feast, Ode 6, Tone 8: *и҆ оу҆гото́ватисѧ въ мт҃рь є҆мꙋ̀* (and to be prepared to be His Mother).
 
@@ -1404,7 +1404,7 @@
 
 [^701]: Theotokion of Ode 6, Tone 8.
 
-[^702]: Heirmos of Ode 6 of the Canon of the Martyrs: Tone 4, *Пожрꙋ́ ти со гла́сомъ хвале́нїѧ* (I will sacrifice unto Thee with the voice of praise; cf. Jonah 2:10).
+[^702]: Irmos of Ode 6 of the Canon of the Martyrs: Tone 4, *Пожрꙋ́ ти со гла́сомъ хвале́нїѧ* (I will sacrifice unto Thee with the voice of praise; cf. Jonah 2:10).
 
 [^703]: Troparion of the Martyrs, Ode 6, Tone 4.
 
@@ -1418,7 +1418,7 @@
 
 [^708]: Ikos of the Feast, Tone 4.
 
-[^709]: Heirmos of Ode 7 of the Canon of the Feast: Tone 8, *Халде́йска пе́щь* (The Chaldean furnace; cf. Dan. 3).
+[^709]: Irmos of Ode 7 of the Canon of the Feast: Tone 8, *Халде́йска пе́щь* (The Chaldean furnace; cf. Dan. 3).
 
 [^710]: Troparion of the Feast, Ode 7, Tone 8.
 
@@ -1432,7 +1432,7 @@
 
 [^715]: Theotokion of Ode 7, Tone 8.
 
-[^716]: Heirmos of Ode 7 of the Canon of the Martyrs: Tone 4, *А҆враа́мстїи и҆ногда̀ въ вавѷлѡ́нѣ ѻ҆́троцы* (The Abrahamic children in Babylon of old).
+[^716]: Irmos of Ode 7 of the Canon of the Martyrs: Tone 4, *А҆враа́мстїи и҆ногда̀ въ вавѷлѡ́нѣ ѻ҆́троцы* (The Abrahamic children in Babylon of old).
 
 [^717]: Troparion of the Martyrs, Ode 7, Tone 4.
 
@@ -1442,7 +1442,7 @@
 
 [^720]: Concluding phrase of Theotokion of Ode 7 of the Canon of the Martyrs: Tone 4, *земны̑ѧ назида́юща, пою́щыѧ вѣ́рою: бж҃е бл҃гослове́нъ є҆сѝ* (Who builds up earthly men who sing in faith: Blessed art Thou, O God!).
 
-[^721]: Heirmos of Ode 8 of the Canon of the Feast: Tone 8, *Покрыва́ѧй вода́ми превы́спреннѧѧ своѧ̑* (He Who covers His chambers with waters; cf. LXX Ps. 103:2–3).
+[^721]: Irmos of Ode 8 of the Canon of the Feast: Tone 8, *Покрыва́ѧй вода́ми превы́спреннѧѧ своѧ̑* (He Who covers His chambers with waters; cf. LXX Ps. 103:2–3).
 
 [^722]: Troparion of the Feast, Ode 8, Tone 8.
 
@@ -1456,7 +1456,7 @@
 
 [^727]: Theotokion of Ode 8, Tone 8.
 
-[^728]: Heirmos of Ode 8 of the Canon of the Martyrs: Tone 4, *И҆зба́вителю всѣ́хъ всеси́лне* (O almighty Deliverer of all).
+[^728]: Irmos of Ode 8 of the Canon of the Martyrs: Tone 4, *И҆зба́вителю всѣ́хъ всеси́лне* (O almighty Deliverer of all).
 
 [^729]: Troparion of the Martyrs, Ode 8, Tone 4.
 
@@ -1468,7 +1468,7 @@
 
 [^733]: Theotokion of Ode 8, Tone 4.
 
-[^734]: Heirmos of Ode 9 of the Canon of the Feast: Tone 8, *Чꙋ́жде ма́теремъ дѣ́вство* (Alien unto mothers is virginity).
+[^734]: Irmos of Ode 9 of the Canon of the Feast: Tone 8, *Чꙋ́жде ма́теремъ дѣ́вство* (Alien unto mothers is virginity).
 
 [^735]: Troparion of the Feast, Ode 9, Tone 8.
 
@@ -1482,7 +1482,7 @@
 
 [^740]: Theotokion of Ode 9, Tone 8.
 
-[^741]: Heirmos of Ode 9 of the Canon of the Martyrs: Tone 4, *Ка́мень нерꙋкосѣ́чный* (A corner-stone unhewn by hands; Dan. 2:34, 45).
+[^741]: Irmos of Ode 9 of the Canon of the Martyrs: Tone 4, *Ка́мень нерꙋкосѣ́чный* (A corner-stone unhewn by hands; Dan. 2:34, 45).
 
 [^742]: Troparion of the Martyrs, Ode 9, Tone 4.
 
@@ -1560,7 +1560,7 @@
 
 [^779]: Physical leaf p132 (Fol. 65v). Canon distribution rubric: Canon of the Feast on 6, Canon of Venerable Theodora on 4, Canon of Hieromartyr Autonomus on 4.
 
-[^780]: Physical leaf p132 (Fol. 65v). Canon of the Feast, Ode 1 Heirmos (*Грѧди́те лю́дїе*), Tone 2.
+[^780]: Physical leaf p132 (Fol. 65v). Canon of the Feast, Ode 1 Irmos (*Грѧди́те лю́дїе*), Tone 2.
 
 [^781]: Physical leaf p132 (Fol. 65v). Canon of the Feast, Ode 1, Troparion 1.
 
@@ -1568,7 +1568,7 @@
 
 [^783]: Physical leaf p132 (Fol. 65v). Canon of the Feast, Ode 1, Troparion 3.
 
-[^784]: Physical leaf p132 (Fol. 65v). Canon of Venerable Theodora, Ode 1 Heirmos (*Ѿве́рзꙋ оу҆ста̀ моѧ̑*), Tone 4.
+[^784]: Physical leaf p132 (Fol. 65v). Canon of Venerable Theodora, Ode 1 Irmos (*Ѿве́рзꙋ оу҆ста̀ моѧ̑*), Tone 4.
 
 [^785]: Physical leaf p132 (Fol. 65v). Canon of Venerable Theodora, Ode 1, Troparion 1.
 
@@ -1582,7 +1582,7 @@
 
 [^790]: Physical leaf p133 (Fol. 66r). Acrostic heading for the Canon of Hieromartyr Autonomus in the Slavonic source: *Зако́нное бг҃омꙋ́дре соверши́лъ є҆сѝ тече́нїе* ("Lawfully, O God-wise one, hast thou finished thy course"), Tone 8.
 
-[^791]: Physical leaf p133 (Fol. 66r). Canon of Hieromartyr Autonomus, Ode 1 Heirmos (*Во́дꙋ проше́дъ*), Tone 8.
+[^791]: Physical leaf p133 (Fol. 66r). Canon of Hieromartyr Autonomus, Ode 1 Irmos (*Во́дꙋ проше́дъ*), Tone 8.
 
 [^792]: Physical leaf p133 (Fol. 66r). Canon of Hieromartyr Autonomus, Ode 1, Troparion 1.
 
@@ -1592,7 +1592,7 @@
 
 [^795]: Physical leaf p133 (Fol. 66r). Canon of Hieromartyr Autonomus, Ode 1, Theotokion.
 
-[^796]: Physical leaf p133 (Fol. 66r). Canon of the Feast, Ode 3 Heirmos (*Оу҆твердѝ на́съ въ тебѣ̀ гдⷭ҇и*), Tone 2.
+[^796]: Physical leaf p133 (Fol. 66r). Canon of the Feast, Ode 3 Irmos (*Оу҆твердѝ на́съ въ тебѣ̀ гдⷭ҇и*), Tone 2.
 
 [^797]: Physical leaf p133 (Fol. 66r). Canon of the Feast, Ode 3, Troparion 1.
 
@@ -1600,7 +1600,7 @@
 
 [^799]: Physical leaf p133 (Fol. 66r). Canon of the Feast, Ode 3, Troparion 3.
 
-[^800]: Physical leaf p133 (Fol. 66r). Canon of Venerable Theodora, Ode 3 Heirmos (*Твоѧ̑ пѣсносло́вцы бцⷣе*), Tone 4.
+[^800]: Physical leaf p133 (Fol. 66r). Canon of Venerable Theodora, Ode 3 Irmos (*Твоѧ̑ пѣсносло́вцы бцⷣе*), Tone 4.
 
 [^801]: Physical leaf p134 (Fol. 66v). Canon of Venerable Theodora, Ode 3, Troparion 1, concluded from physical leaf p133.
 
@@ -1610,7 +1610,7 @@
 
 [^804]: Physical leaf p134 (Fol. 66v). Canon of Venerable Theodora, Ode 3, Theotokion.
 
-[^805]: Physical leaf p134 (Fol. 66v). Canon of Hieromartyr Autonomus, Ode 3 Heirmos (*Ты̀ є҆сѝ оу҆твержде́нїе*), Tone 8.
+[^805]: Physical leaf p134 (Fol. 66v). Canon of Hieromartyr Autonomus, Ode 3 Irmos (*Ты̀ є҆сѝ оу҆твержде́нїе*), Tone 8.
 
 [^806]: Physical leaf p134 (Fol. 66v). Canon of Hieromartyr Autonomus, Ode 3, Troparion 1.
 
@@ -1630,7 +1630,7 @@
 
 [^814]: Physical leaf p135 (Fol. 67r). Sessional Hymn of the Afterfeast, Tone 5. The printed text reads *по є҆зѣ́* (typographical error for *по ꙗ҆́звѣ* or *по є҆стествꙋ̀*).
 
-[^815]: Physical leaf p135 (Fol. 67r). Canon of the Feast, Ode 4 Heirmos (*Оу҆слы́шахъ гдⷭ҇и*), Tone 2.
+[^815]: Physical leaf p135 (Fol. 67r). Canon of the Feast, Ode 4 Irmos (*Оу҆слы́шахъ гдⷭ҇и*), Tone 2.
 
 [^816]: Physical leaf p135 (Fol. 67r). Canon of the Feast, Ode 4, Troparion 1.
 
@@ -1638,7 +1638,7 @@
 
 [^818]: Physical leaf p135 (Fol. 67r). Canon of the Feast, Ode 4, Theotokion.
 
-[^819]: Physical leaf p135 (Fol. 67r). Canon of Venerable Theodora, Ode 4 Heirmos (*Неизслѣ́дный бж҃їй совѣ́тъ*), Tone 4.
+[^819]: Physical leaf p135 (Fol. 67r). Canon of Venerable Theodora, Ode 4 Irmos (*Неизслѣ́дный бж҃їй совѣ́тъ*), Tone 4.
 
 [^820]: Physical leaf p135 (Fol. 67r). Canon of Venerable Theodora, Ode 4, Troparion 1.
 
@@ -1648,7 +1648,7 @@
 
 [^823]: Physical leaf p135 (Fol. 67r). Canon of Venerable Theodora, Ode 4, Theotokion.
 
-[^824]: Physical leaf p136 (Fol. 67v). Canon of Hieromartyr Autonomus, Ode 4 Heirmos (*Оу҆слы́шахъ гдⷭ҇и*), Tone 8, concluded from physical leaf p135.
+[^824]: Physical leaf p136 (Fol. 67v). Canon of Hieromartyr Autonomus, Ode 4 Irmos (*Оу҆слы́шахъ гдⷭ҇и*), Tone 8, concluded from physical leaf p135.
 
 [^825]: Physical leaf p136 (Fol. 67v). Canon of Hieromartyr Autonomus, Ode 4, Troparion 1.
 
@@ -1660,13 +1660,13 @@
 
 [^829]: Physical leaf p136 (Fol. 67v). Canon of Hieromartyr Autonomus, Ode 4, Theotokion.
 
-[^830]: Physical leaf p136 (Fol. 67v). Canon of the Feast, Ode 5 Heirmos (*Сѣ́ннопи́санный мра́къ*), Tone 2.
+[^830]: Physical leaf p136 (Fol. 67v). Canon of the Feast, Ode 5 Irmos (*Сѣ́ннопи́санный мра́къ*), Tone 2.
 
 [^831]: Physical leaf p136 (Fol. 67v). Canon of the Feast, Ode 5, Troparion 1.
 
 [^832]: Physical leaf p136 (Fol. 67v). Canon of the Feast, Ode 5, Troparion 2.
 
-[^833]: Physical leaf p136 (Fol. 67v). Canon of Venerable Theodora, Ode 5 Heirmos (*Оу҆жасо́шасѧ всѧ́чєскаѧ*), Tone 4.
+[^833]: Physical leaf p136 (Fol. 67v). Canon of Venerable Theodora, Ode 5 Irmos (*Оу҆жасо́шасѧ всѧ́чєскаѧ*), Tone 4.
 
 [^834]: Physical leaf p136 (Fol. 67v). Canon of Venerable Theodora, Ode 5, Troparion 1.
 
@@ -1676,7 +1676,7 @@
 
 [^837]: Physical leaf p137 (Fol. 68r). Canon of Venerable Theodora, Ode 5, Theotokion.
 
-[^838]: Physical leaf p137 (Fol. 68r). Canon of Hieromartyr Autonomus, Ode 5 Heirmos (*Просвѣти́ насъ*), Tone 8.
+[^838]: Physical leaf p137 (Fol. 68r). Canon of Hieromartyr Autonomus, Ode 5 Irmos (*Просвѣти́ насъ*), Tone 8.
 
 [^839]: Physical leaf p137 (Fol. 68r). Canon of Hieromartyr Autonomus, Ode 5, Troparion 1.
 
@@ -1686,13 +1686,13 @@
 
 [^842]: Physical leaf p137 (Fol. 68r). Canon of Hieromartyr Autonomus, Ode 5, Theotokion.
 
-[^843]: Physical leaf p137 (Fol. 68r). Canon of the Feast, Ode 6 Heirmos (*Ко гдⷭ҇ꙋ ѿ ки́та*), Tone 2.
+[^843]: Physical leaf p137 (Fol. 68r). Canon of the Feast, Ode 6 Irmos (*Ко гдⷭ҇ꙋ ѿ ки́та*), Tone 2.
 
 [^844]: Physical leaf p137 (Fol. 68r). Canon of the Feast, Ode 6, Troparion 1.
 
 [^845]: Physical leaf p137 (Fol. 68r). Canon of the Feast, Ode 6, Troparion 2.
 
-[^846]: Physical leaf p137 (Fol. 68r). Canon of Venerable Theodora, Ode 6 Heirmos (*Бж҃е́ственное сїѐ и҆ всечⷭ҇тно́е*), Tone 4.
+[^846]: Physical leaf p137 (Fol. 68r). Canon of Venerable Theodora, Ode 6 Irmos (*Бж҃е́ственное сїѐ и҆ всечⷭ҇тно́е*), Tone 4.
 
 [^847]: Physical leaf p137 (Fol. 68r). Canon of Venerable Theodora, Ode 6, Troparion 1.
 
@@ -1702,7 +1702,7 @@
 
 [^850]: Physical leaf p138 (Fol. 68v). Canon of Venerable Theodora, Ode 6, Theotokion, concluded from physical leaf p137.
 
-[^851]: Physical leaf p138 (Fol. 68v). Canon of Hieromartyr Autonomus, Ode 6 Heirmos (*Ѡ҆чи́сти мѧ сп҃се*), Tone 8.
+[^851]: Physical leaf p138 (Fol. 68v). Canon of Hieromartyr Autonomus, Ode 6 Irmos (*Ѡ҆чи́сти мѧ сп҃се*), Tone 8.
 
 [^852]: Physical leaf p138 (Fol. 68v). Canon of Hieromartyr Autonomus, Ode 6, Troparion 1.
 
@@ -1716,13 +1716,13 @@
 
 [^857]: Physical leaf p138 (Fol. 68v). Ikos of the Feast of the Nativity of the Theotokos.
 
-[^858]: Physical leaf p138 (Fol. 68v). Canon of the Feast, Ode 7 Heirmos (*Кꙋпина̀ въ горѣ̀*), Tone 2.
+[^858]: Physical leaf p138 (Fol. 68v). Canon of the Feast, Ode 7 Irmos (*Кꙋпина̀ въ горѣ̀*), Tone 2.
 
 [^859]: Physical leaf p139 (Fol. 69r). Canon of the Feast, Ode 7, Troparion 1, concluded from physical leaf p138.
 
 [^860]: Physical leaf p139 (Fol. 69r). Canon of the Feast, Ode 7, Troparion 2.
 
-[^861]: Physical leaf p139 (Fol. 69r). Canon of Venerable Theodora, Ode 7 Heirmos (*Не послꙋжи́ша тва́ри*), Tone 4.
+[^861]: Physical leaf p139 (Fol. 69r). Canon of Venerable Theodora, Ode 7 Irmos (*Не послꙋжи́ша тва́ри*), Tone 4.
 
 [^862]: Physical leaf p139 (Fol. 69r). Canon of Venerable Theodora, Ode 7, Troparion 1. The printed text reads *свѣ́тное* (likely a typographical variant for *ѕвѣ́рное*, bestial/wild).
 
@@ -1732,7 +1732,7 @@
 
 [^865]: Physical leaf p139 (Fol. 69r). Canon of Venerable Theodora, Ode 7, Theotokion.
 
-[^866]: Physical leaf p139 (Fol. 69r). Canon of Hieromartyr Autonomus, Ode 7 Heirmos (*Ѿ і҆ꙋде́и доше́дше*), Tone 8.
+[^866]: Physical leaf p139 (Fol. 69r). Canon of Hieromartyr Autonomus, Ode 7 Irmos (*Ѿ і҆ꙋде́и доше́дше*), Tone 8.
 
 [^867]: Physical leaf p139 (Fol. 69r). Canon of Hieromartyr Autonomus, Ode 7, Troparion 1.
 
@@ -1742,13 +1742,13 @@
 
 [^870]: Physical leaf p140 (Fol. 69v). Canon of Hieromartyr Autonomus, Ode 7, Theotokion, concluded from physical leaf p139. The printed text reads *снотворе́нїа* (typographical error for *сынотворе́нїа*, adoption as sons).
 
-[^871]: Physical leaf p140 (Fol. 69v). Canon of the Feast, Ode 8 Heirmos (*Въ пе́щи ѻ҆троче́стѣй*), Tone 2.
+[^871]: Physical leaf p140 (Fol. 69v). Canon of the Feast, Ode 8 Irmos (*Въ пе́щи ѻ҆троче́стѣй*), Tone 2.
 
 [^872]: Physical leaf p140 (Fol. 69v). Canon of the Feast, Ode 8, Troparion 1.
 
 [^873]: Physical leaf p140 (Fol. 69v). Canon of the Feast, Ode 8, Troparion 2.
 
-[^874]: Physical leaf p140 (Fol. 69v). Canon of Venerable Theodora, Ode 8 Heirmos (*Ѻ҆́троки бл҃гочести̑выѧ*), Tone 4.
+[^874]: Physical leaf p140 (Fol. 69v). Canon of Venerable Theodora, Ode 8 Irmos (*Ѻ҆́троки бл҃гочести̑выѧ*), Tone 4.
 
 [^875]: Physical leaf p140 (Fol. 69v). Canon of Venerable Theodora, Ode 8, Troparion 1.
 
@@ -1762,7 +1762,7 @@
 
 [^880]: Concluding lines of the Theotokion of Ode 8 of the Canon to Venerable Mother Theodora of Alexandria, continuing across the leaf turn from fol. 69v (p140).
 
-[^881]: Heirmos of Ode 8 of the Canon to Holy Hieromartyr Autonomus, Tone 2.
+[^881]: Irmos of Ode 8 of the Canon to Holy Hieromartyr Autonomus, Tone 2.
 
 [^882]: Troparion of St. Autonomus, Ode 8.
 
@@ -1772,13 +1772,13 @@
 
 [^885]: Theotokion of Ode 8 of the Canon to St. Autonomus, printed with the rubric incipit "Бг҃оро́:".
 
-[^886]: Heirmos of Ode 9 of the first Canon of the Feast of the Nativity of the Theotokos, Tone 2.
+[^886]: Irmos of Ode 9 of the first Canon of the Feast of the Nativity of the Theotokos, Tone 2.
 
 [^887]: Troparion of the Feast, Ode 9.
 
 [^888]: Troparion of the Feast, Ode 9.
 
-[^889]: Heirmos of Ode 9 of the Canon to Venerable Mother Theodora of Alexandria, Tone 8.
+[^889]: Irmos of Ode 9 of the Canon to Venerable Mother Theodora of Alexandria, Tone 8.
 
 [^890]: Troparion of St. Theodora, Ode 9.
 
@@ -1790,7 +1790,7 @@
 
 [^894]: Theotokion of Ode 9 of the Canon to St. Theodora.
 
-[^895]: Heirmos of Ode 9 of the Canon to Holy Hieromartyr Autonomus, Tone 2.
+[^895]: Irmos of Ode 9 of the Canon to Holy Hieromartyr Autonomus, Tone 2.
 
 [^896]: Troparion of St. Autonomus, Ode 9.
 
@@ -1892,7 +1892,7 @@
 
 [^945]: Sessional Hymn after the second Kathisma at Matins, Tone 4.
 
-[^946]: Heirmos of Ode 1 of the Canon of the Dedication, Tone 4, composed by St. John of Damascus.
+[^946]: Irmos of Ode 1 of the Canon of the Dedication, Tone 4, composed by St. John of Damascus.
 
 [^947]: First troparion of Ode 1 of the Canon of the Dedication.
 
@@ -1902,7 +1902,7 @@
 
 [^950]: Theotokion of Ode 1 of the Canon of the Dedication.
 
-[^951]: Heirmos of Ode 1 of the Alphabetical Forefeast Canon, Tone 4, composed by St. Joseph the Hymnographer (Exodus 15:4).
+[^951]: Irmos of Ode 1 of the Alphabetical Forefeast Canon, Tone 4, composed by St. Joseph the Hymnographer (Exodus 15:4).
 
 [^952]: First troparion of Ode 1 of the Forefeast Canon.
 
@@ -1912,7 +1912,7 @@
 
 [^955]: Theotokion appended to Ode 1 of the Forefeast Canon, despite the initial rubric specifying that this canon is without Theotokia.
 
-[^956]: Title rubric and Heirmos of Ode 1 of the Canon to Holy Hieromartyr Cornelius the Centurion, Tone 2, composed by St. Joseph the Hymnographer.
+[^956]: Title rubric and Irmos of Ode 1 of the Canon to Holy Hieromartyr Cornelius the Centurion, Tone 2, composed by St. Joseph the Hymnographer.
 
 [^957]: First troparion of Ode 1 to St. Cornelius.
 
@@ -1922,9 +1922,9 @@
 
 [^960]: Theotokion of Ode 1 of the Canon to St. Cornelius.
 
-[^961]: Katavasia rubric directing the chanting of the Heirmos of Ode 1 of the Canon of the Exaltation of the Precious Cross ("Крⷭ҇тъ начерта́въ").
+[^961]: Katavasia rubric directing the chanting of the Irmos of Ode 1 of the Canon of the Exaltation of the Precious Cross ("Крⷭ҇тъ начерта́въ").
 
-[^962]: Heirmos of Ode 3 of the Canon of the Dedication, Tone 4 (1 Sam. / 1 Kgs 2:2 LXX).
+[^962]: Irmos of Ode 3 of the Canon of the Dedication, Tone 4 (1 Sam. / 1 Kgs 2:2 LXX).
 
 [^963]: First troparion of Ode 3 of the Canon of the Dedication.
 
@@ -1934,7 +1934,7 @@
 
 [^966]: Theotokion of Ode 3 of the Canon of the Dedication.
 
-[^967]: Heirmos of Ode 3 of the Forefeast Canon, Tone 4 (Jeremiah 9:23).
+[^967]: Irmos of Ode 3 of the Forefeast Canon, Tone 4 (Jeremiah 9:23).
 
 [^968]: First troparion of Ode 3 of the Forefeast Canon.
 
@@ -1944,7 +1944,7 @@
 
 [^971]: Theotokion of Ode 3 of the Forefeast Canon.
 
-[^972]: Heirmos of Ode 3 of the Canon to St. Cornelius, Tone 2 (Job 26:7).
+[^972]: Irmos of Ode 3 of the Canon to St. Cornelius, Tone 2 (Job 26:7).
 
 [^973]: First troparion of Ode 3 to St. Cornelius, referring to the descent of the Holy Spirit on Cornelius and his household (Acts 10:44–48).
 
@@ -1962,7 +1962,7 @@
 
 [^980]: Sessional Hymn of the Forefeast of the Exaltation of the Holy Cross (Both now), Tone 4.
 
-[^981]: Concluding phrase of the Heirmos of Ode 4 of the Canon of the Dedication, Tone 4 (Habakkuk 3:2–11), continuing across the leaf turn from fol. 76r (p153).
+[^981]: Concluding phrase of the Irmos of Ode 4 of the Canon of the Dedication, Tone 4 (Habakkuk 3:2–11), continuing across the leaf turn from fol. 76r (p153).
 
 [^982]: First troparion of Ode 4 of the Canon of the Dedication, contrasting the bloodless sacrifice of Christ with the animal sacrifices of the Old Covenant.
 
@@ -1972,7 +1972,7 @@
 
 [^985]: Theotokion of Ode 4 of the Canon of the Dedication.
 
-[^986]: Heirmos of Ode 4 of the Forefeast Canon, Tone 4.
+[^986]: Irmos of Ode 4 of the Forefeast Canon, Tone 4.
 
 [^987]: First troparion of Ode 4 of the Forefeast Canon.
 
@@ -1982,7 +1982,7 @@
 
 [^990]: Theotokion of Ode 4 of the Forefeast Canon.
 
-[^991]: Heirmos of Ode 4 of the Canon to St. Cornelius, Tone 2 (Habakkuk 3:13).
+[^991]: Irmos of Ode 4 of the Canon to St. Cornelius, Tone 2 (Habakkuk 3:13).
 
 [^992]: First troparion of Ode 4 to St. Cornelius.
 
@@ -1992,7 +1992,7 @@
 
 [^995]: Theotokion of Ode 4 to St. Cornelius.
 
-[^996]: Heirmos of Ode 5 of the Canon of the Dedication, Tone 4 (John 12:46).
+[^996]: Irmos of Ode 5 of the Canon of the Dedication, Tone 4 (John 12:46).
 
 [^997]: First troparion of Ode 5 of the Canon of the Dedication (Exodus 25:9, 40).
 
@@ -2002,7 +2002,7 @@
 
 [^1000]: Theotokion of Ode 5 of the Canon of the Dedication.
 
-[^1001]: Heirmos of Ode 5 of the Forefeast Canon, Tone 4.
+[^1001]: Irmos of Ode 5 of the Forefeast Canon, Tone 4.
 
 [^1002]: First troparion of Ode 5 of the Forefeast Canon.
 
@@ -2012,7 +2012,7 @@
 
 [^1005]: Theotokion of Ode 5 of the Forefeast Canon.
 
-[^1006]: Heirmos of Ode 5 of the Canon to St. Cornelius, Tone 2 (Ps. 103:2 LXX).
+[^1006]: Irmos of Ode 5 of the Canon to St. Cornelius, Tone 2 (Ps. 103:2 LXX).
 
 [^1007]: First troparion of Ode 5 to St. Cornelius.
 
@@ -2022,7 +2022,7 @@
 
 [^1010]: Theotokion of Ode 5 to St. Cornelius.
 
-[^1011]: Heirmos of Ode 6 of the Canon of the Dedication, Tone 4 (Jonah 2:10).
+[^1011]: Irmos of Ode 6 of the Canon of the Dedication, Tone 4 (Jonah 2:10).
 
 [^1012]: First troparion of Ode 6 of the Canon of the Dedication.
 
@@ -2032,7 +2032,7 @@
 
 [^1015]: Theotokion of Ode 6 of the Canon of the Dedication.
 
-[^1016]: Heirmos of Ode 6 of the Forefeast Canon, Tone 4 (Jonah 2:6).
+[^1016]: Irmos of Ode 6 of the Forefeast Canon, Tone 4 (Jonah 2:6).
 
 [^1017]: First troparion of Ode 6 of the Forefeast Canon (John 19:34).
 
@@ -2042,7 +2042,7 @@
 
 [^1020]: Theotokion of Ode 6 of the Forefeast Canon.
 
-[^1021]: Heirmos of Ode 6 of the Canon to St. Cornelius, Tone 2 (Jonah 2:3).
+[^1021]: Irmos of Ode 6 of the Canon to St. Cornelius, Tone 2 (Jonah 2:3).
 
 [^1022]: First troparion of Ode 6 to St. Cornelius, describing the vision of the angel in Acts 10:3–6.
 
@@ -2056,7 +2056,7 @@
 
 [^1027]: Ikos of the Dedication, contrasting Solomon's sacrifices at the dedication of the First Temple (1 Kings 8) with Christ's bloodless offering.
 
-[^1028]: Heirmos of Ode 7 of the Canon of the Dedication, Tone 4 (Daniel 3:26–28).
+[^1028]: Irmos of Ode 7 of the Canon of the Dedication, Tone 4 (Daniel 3:26–28).
 
 [^1029]: First troparion of Ode 7 of the Canon of the Dedication.
 
@@ -2066,7 +2066,7 @@
 
 [^1032]: Theotokion of Ode 7 of the Canon of the Dedication (Luke 1:42).
 
-[^1033]: Concluding phrase of the Heirmos of Ode 7 of the Forefeast Canon, Tone 4, continuing across the leaf turn from fol. 78r (p157).
+[^1033]: Concluding phrase of the Irmos of Ode 7 of the Forefeast Canon, Tone 4, continuing across the leaf turn from fol. 78r (p157).
 
 [^1034]: First troparion of Ode 7 of the Forefeast Canon, referencing Jacob's blessing of Ephraim and Manasseh with crossed hands (Genesis 48:13–14).
 
@@ -2076,7 +2076,7 @@
 
 [^1037]: Theotokion of Ode 7 of the Forefeast Canon.
 
-[^1038]: Heirmos of Ode 7 of the Canon to St. Cornelius, Tone 2.
+[^1038]: Irmos of Ode 7 of the Canon to St. Cornelius, Tone 2.
 
 [^1039]: First troparion of Ode 7 to St. Cornelius, celebrating him as the firstfruits of the Gentiles (Acts 10).
 
@@ -2090,7 +2090,7 @@
 
 [^1044]: Theotokion of Ode 7 of the Canon to St. Cornelius.
 
-[^1045]: Heirmos of Ode 8 of the Canon of the Dedication, Tone 4 (Daniel 6:16–22; Daniel 3:57).
+[^1045]: Irmos of Ode 8 of the Canon of the Dedication, Tone 4 (Daniel 6:16–22; Daniel 3:57).
 
 [^1046]: Concluding phrase of the first troparion of Ode 8 of the Canon of the Dedication, continuing across the leaf turn from fol. 78v (p158).
 
@@ -2100,7 +2100,7 @@
 
 [^1049]: Theotokion of Ode 8 of the Canon of the Dedication.
 
-[^1050]: Heirmos of Ode 8 of the Forefeast Canon, Tone 4 (Daniel 3:57).
+[^1050]: Irmos of Ode 8 of the Forefeast Canon, Tone 4 (Daniel 3:57).
 
 [^1051]: First troparion of Ode 8 of the Forefeast Canon.
 
@@ -2110,7 +2110,7 @@
 
 [^1054]: Theotokion of Ode 8 of the Forefeast Canon.
 
-[^1055]: Heirmos of Ode 8 of the Canon to St. Cornelius, Tone 2.
+[^1055]: Irmos of Ode 8 of the Canon to St. Cornelius, Tone 2.
 
 [^1056]: First troparion of Ode 8 to St. Cornelius.
 
@@ -2122,7 +2122,7 @@
 
 [^1060]: Theotokion of Ode 8 of the Canon to St. Cornelius.
 
-[^1061]: Heirmos of Ode 9 of the Canon of the Dedication, Tone 4 (Daniel 2:34, 45).
+[^1061]: Irmos of Ode 9 of the Canon of the Dedication, Tone 4 (Daniel 2:34, 45).
 
 [^1062]: First troparion of Ode 9 of the Canon of the Dedication (Ps. 44:10, 14 LXX).
 
@@ -2132,7 +2132,7 @@
 
 [^1065]: Theotokion of Ode 9 of the Canon of the Dedication.
 
-[^1066]: Heirmos of Ode 9 of the Forefeast Canon, Tone 4.
+[^1066]: Irmos of Ode 9 of the Forefeast Canon, Tone 4.
 
 [^1067]: First troparion of Ode 9 of the Forefeast Canon.
 
@@ -2142,7 +2142,7 @@
 
 [^1070]: Physical leaf p161 (Fol. 80r). Theotokion concluding Ode 9 of the Canon of the Forefeast.
 
-[^1071]: Physical leaf p161 (Fol. 80r). Ode 9 Heirmos of the Canon of the Holy Hieromartyr Cornelius the Centurion (Tone 2).
+[^1071]: Physical leaf p161 (Fol. 80r). Ode 9 Irmos of the Canon of the Holy Hieromartyr Cornelius the Centurion (Tone 2).
 
 [^1072]: Physical leaf p161 (Fol. 80r). First troparion of Ode 9 of the Canon of the Holy Hieromartyr Cornelius.
 
@@ -2158,7 +2158,7 @@
 
 [^1078]: Physical leaf p161 (Fol. 80r). Doxastikon (Glory, now and ever) of the Exapostilarion, of the Forefeast of the Holy Cross.
 
-[^1079]: Physical leaf p162 (Fol. 80v). First sticheron at the Praises (Lauds) for the Dedication of the Church of the Holy Resurrection, Tone 4.
+[^1079]: Physical leaf p162 (Fol. 80v). First sticheron at the Praises (Praises) for the Dedication of the Church of the Holy Resurrection, Tone 4.
 
 [^1080]: Physical leaf p162 (Fol. 80v). Second sticheron at the Praises for the Dedication.
 
@@ -2298,7 +2298,7 @@
 
 [^1148]: Church Slavonic: *Крⷭ҇те хрⷭ҇то́въ, хрⷭ҇тїа́нъ оу҆пова́нїе...* Post-Gospel Sticheron on Tone 6.
 
-[^1149]: Church Slavonic: *Крⷭ҇тъ начерта́въ мѡѷсе́й...* Heirmos of Ode 1 of the Canon of the Exaltation of the Holy Cross, composed by Saint Cosmas the Melodist (of Maiuma).
+[^1149]: Church Slavonic: *Крⷭ҇тъ начерта́въ мѡѷсе́й...* Irmos of Ode 1 of the Canon of the Exaltation of the Holy Cross, composed by Saint Cosmas the Melodist (of Maiuma).
 
 [^1150]: Church Slavonic: *Ѡ҆́бразъ дре́вле мѡѷсе́й...* First troparion of Ode 1 of the Canon of the Cross.
 
@@ -2306,7 +2306,7 @@
 
 [^1152]: Church Slavonic: *Показа̀ нб҃о крⷭ҇та̀ побѣ́дꙋ...* Third troparion of Ode 1, commemorating Saint Constantine's celestial vision of the sign of the Cross.
 
-[^1153]: Church Slavonic: *Же́злъ во ѡ҆́бразъ та́йны прїе́млетсѧ...* Heirmos of Ode 3, drawing upon the typology of Aaron's rod that budded (Numbers 17:8).
+[^1153]: Church Slavonic: *Же́злъ во ѡ҆́бразъ та́йны прїе́млетсѧ...* Irmos of Ode 3, drawing upon the typology of Aaron's rod that budded (Numbers 17:8).
 
 [^1154]: Church Slavonic: *Ꙗ҆́кѡ и҆спꙋстѝ оу҆дарѧ́емь во́дꙋ...* First troparion of Ode 3, referencing the rock struck by Moses at Horeb (Exodus 17:6).
 
@@ -2314,7 +2314,7 @@
 
 [^1156]: Church Slavonic: *Въ тебѣ̀ требл҃же́нне и҆ жизнода́вче крⷭ҇те...* Sessional Hymn after Ode 3, Tone 4, modeled on *Ско́рѡ предварѝ*.
 
-[^1157]: Church Slavonic: *Оу҆слы́шахъ гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...* Heirmos of Ode 4, drawing from the biblical canticle of Habakkuk 3:2.
+[^1157]: Church Slavonic: *Оу҆слы́шахъ гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...* Irmos of Ode 4, drawing from the biblical canticle of Habakkuk 3:2.
 
 [^1158]: Church Slavonic: *Горькоро́дныѧ преложѝ дре́вомъ мѡѷсе́й...* First troparion of Ode 4, referencing Marah (Exodus 15:23–25).
 
@@ -2324,7 +2324,7 @@
 
 [^1161]: Church Slavonic: *Чꙋ́днѡ простира́емь, со́лнечныѧ лꙋчы̀ и҆спꙋща́ше крⷭ҇тъ...* Fourth troparion of Ode 4, referencing Psalm 18:2 (LXX) and the luminous apparition of the Cross in the heavens.
 
-[^1162]: Church Slavonic: *Ѡ҆ требл҃же́нное дре́во...* Heirmos of Ode 5.
+[^1162]: Church Slavonic: *Ѡ҆ требл҃же́нное дре́во...* Irmos of Ode 5.
 
 [^1163]: Church Slavonic: *Тебѐ приснопѣ́тое дре́во...* First troparion of Ode 5, referencing Genesis 3:24 and the flaming sword at Eden.
 
@@ -2332,7 +2332,7 @@
 
 [^1165]: Church Slavonic: *Зарѧ́ми нетлѣ́нными ꙗ҆́вльсѧ бж҃твенный крⷭ҇тъ...* Third troparion of Ode 5.
 
-[^1166]: Church Slavonic: *Во́днагѡ ѕвѣ́рѧ во оу҆тро́бѣ...* Heirmos of Ode 6, typologically interpreting Jonah's three days in the whale (Jonah 2) as a cruciform prefiguration.
+[^1166]: Church Slavonic: *Во́днагѡ ѕвѣ́рѧ во оу҆тро́бѣ...* Irmos of Ode 6, typologically interpreting Jonah's three days in the whale (Jonah 2) as a cruciform prefiguration.
 
 [^1167]: Church Slavonic: *Ста́ростїю преклони́всѧ...* First troparion of Ode 6, referencing Jacob crossing his hands to bless Ephraim and Manasseh (Genesis 48:13–19).
 
@@ -2342,7 +2342,7 @@
 
 [^1170]: Church Slavonic: *И҆́же до тре́тїѧгѡ нб҃сѐ восхище́нъ бы́сть...* Ikos of the Feast, citing 2 Corinthians 12:2–4 and Galatians 6:14.
 
-[^1171]: Church Slavonic: *Безꙋ́мное велѣ́нїе мꙋчи́телѧ...* Heirmos of Ode 7, referencing the Three Holy Youths in the fiery furnace (Daniel 3).
+[^1171]: Church Slavonic: *Безꙋ́мное велѣ́нїе мꙋчи́телѧ...* Irmos of Ode 7, referencing the Three Holy Youths in the fiery furnace (Daniel 3).
 
 [^1172]: Church Slavonic: *Дре́ва вкꙋси́въ пе́рвый въ человѣ́цѣхъ...* First troparion of Ode 7.
 
@@ -2350,7 +2350,7 @@
 
 [^1174]: Church Slavonic: *Же́злъ ѡ҆б̾е́млетъ кра́й і҆ѡ́сифова...* Third troparion of Ode 7, referencing Genesis 47:31 and Hebrews 11:21 (Jacob worshipping leaning on the top of his staff).
 
-[^1175]: Church Slavonic: *Бл҃гослови́те ѻ҆́троцы...* Heirmos of Ode 8.
+[^1175]: Church Slavonic: *Бл҃гослови́те ѻ҆́троцы...* Irmos of Ode 8.
 
 [^1176]: Church Slavonic: *тесѧ хрⷭ҇то́вꙋ крⷭ҇тꙋ̀...* Conclusion of the first troparion of Ode 8.
 
@@ -2360,7 +2360,7 @@
 
 [^1179]: Church Slavonic: *Велича́й дꙋшѐ моѧ̀, пречестны́й крⷭ҇тъ гдⷭ҇нь.* Festal Megalynarion (refrain) sung at Ode 9 in place of the *Magnificat* (*Честнѣ́йшꙋю*).
 
-[^1180]: Church Slavonic: *Та́инъ є҆сѝ бцⷣе ра́й...* Heirmos of Ode 9 of the first Canon of the Cross.
+[^1180]: Church Slavonic: *Та́инъ є҆сѝ бцⷣе ра́й...* Irmos of Ode 9 of the first Canon of the Cross.
 
 [^1181]: Church Slavonic: *Да возра́дꙋютсѧ древа̀ дꙋбра́внаѧ всѧ̑...* First troparion of Ode 9, drawing from Psalm 95:12 (LXX): "Then shall all the trees of the forest rejoice."
 
@@ -2368,7 +2368,7 @@
 
 [^1183]: Church Slavonic: *Велича́й дꙋшѐ моѧ̀, животворѧ́щагѡ крⷭ҇та̀ гдⷭ҇нѧ воздвиже́нїе.* Second festal refrain at Ode 9, accompanying the second canon.
 
-[^1184]: Church Slavonic: *Снѣ́дїю дре́ва, ро́дꙋ прибы́вшаѧ сме́рть...* Heirmos of Ode 9 of the second Canon of the Cross.
+[^1184]: Church Slavonic: *Снѣ́дїю дре́ва, ро́дꙋ прибы́вшаѧ сме́рть...* Irmos of Ode 9 of the second Canon of the Cross.
 
 [^1185]: Church Slavonic: *Го́рести оу҆бі́йственныѧ, ꙗ҆́же ѿ дре́ва...* First troparion of the second canon at Ode 9.
 
@@ -2472,7 +2472,7 @@
 
 [^1235]: p. 187 (Fol. 93r). Second Kathisma Sessional Hymn of the Exaltation in Tone 3, Podoben 'At the beauty of thy virginity', meditating on the darkening of the sun (Luke 23:44-45) and the repentance of the Good Thief (Luke 23:42-43).
 
-[^1236]: p. 187 (Fol. 93r). Festal Canon of the Exaltation of the Cross in Tone 8, composed by St. Cosmas the Melodist. Ode 1 Heirmos, interpreting Moses parting and closing the Red Sea (Ex. 14:21-28) crosswise with his staff.
+[^1236]: p. 187 (Fol. 93r). Festal Canon of the Exaltation of the Cross in Tone 8, composed by St. Cosmas the Melodist. Ode 1 Irmos, interpreting Moses parting and closing the Red Sea (Ex. 14:21-28) crosswise with his staff.
 
 [^1237]: p. 187 (Fol. 93r). Ode 1, First Festal Troparion: Moses praying with hands outstretched as a cross during the battle with Amalek (Ex. 17:11-12).
 
@@ -2482,7 +2482,7 @@
 
 [^1240]: p. 188 (Fol. 93v). Canon of the Holy Great-Martyr Nicetas in Tone 4, composed by St. Theophanes the Branded, with an alphabetic acrostic in Greek and Church Slavonic reading 'Побѣ́ды тѧ̀ пою̀, тезоимени́таго нїки́ту' ('I sing of thee, named after victory, Nicetas').
 
-[^1241]: p. 188 (Fol. 93v). Ode 1 Heirmos of the Canon of St. Nicetas in Tone 4.
+[^1241]: p. 188 (Fol. 93v). Ode 1 Irmos of the Canon of St. Nicetas in Tone 4.
 
 [^1242]: p. 188 (Fol. 93v). Ode 1, First Troparion of St. Nicetas.
 
@@ -2492,13 +2492,13 @@
 
 [^1245]: p. 188 (Fol. 93v). Ode 1, Theotokion of the Canon of St. Nicetas.
 
-[^1246]: p. 188 (Fol. 93v). Ode 3 Heirmos of the Festal Canon of the Exaltation in Tone 8, interpreting Aaron's budding rod (Num. 17:8) as a type of the blossoming Tree of the Cross.
+[^1246]: p. 188 (Fol. 93v). Ode 3 Irmos of the Festal Canon of the Exaltation in Tone 8, interpreting Aaron's budding rod (Num. 17:8) as a type of the blossoming Tree of the Cross.
 
 [^1247]: p. 188 (Fol. 93v). Ode 3, First Festal Troparion: the water struck from the flinty rock in the desert (Ex. 17:6; Num. 20:11; 1 Cor. 10:4).
 
 [^1248]: p. 188 (Fol. 93v). Ode 3, Second Festal Troparion: the blood and water flowing from the side of the crucified Christ (John 19:34).
 
-[^1249]: p. 188 (Fol. 93v). Ode 3 Heirmos of the Canon of St. Nicetas in Tone 4.
+[^1249]: p. 188 (Fol. 93v). Ode 3 Irmos of the Canon of St. Nicetas in Tone 4.
 
 [^1250]: p. 188 (Fol. 93v). Ode 3, First Troparion of St. Nicetas.
 
@@ -2516,7 +2516,7 @@
 
 [^1257]: p. 189 (Fol. 94r). Sessional Hymn (Glory, Both now) of the Exaltation in Tone 4, meditating on Moses' intercession (Ex. 17:11) and the piercing of Hades.
 
-[^1258]: p. 189 (Fol. 94r). Ode 4 Heirmos of the Festal Canon of the Exaltation in Tone 8, based on Habakkuk 3:2 (LXX).
+[^1258]: p. 189 (Fol. 94r). Ode 4 Irmos of the Festal Canon of the Exaltation in Tone 8, based on Habakkuk 3:2 (LXX).
 
 [^1259]: p. 189 (Fol. 94r). Ode 4, First Festal Troparion: the sweetening of the bitter waters of Marah by the tree (Ex. 15:23-25).
 
@@ -2526,7 +2526,7 @@
 
 [^1262]: p. 190 (Fol. 94v). Ode 4, Fourth Festal Troparion: the cosmic sign of the Cross in the heavens, echoing Psalm 18:2 (LXX).
 
-[^1263]: p. 190 (Fol. 94v). Ode 4 Heirmos of the Canon of St. Nicetas in Tone 4, based on Habakkuk 3:11 (LXX).
+[^1263]: p. 190 (Fol. 94v). Ode 4 Irmos of the Canon of St. Nicetas in Tone 4, based on Habakkuk 3:11 (LXX).
 
 [^1264]: p. 190 (Fol. 94v). Ode 4, First Troparion of St. Nicetas.
 
@@ -2536,7 +2536,7 @@
 
 [^1267]: p. 190 (Fol. 94v). Ode 4, Theotokion of the Canon of St. Nicetas.
 
-[^1268]: p. 190 (Fol. 94v). Ode 5 Heirmos of the Festal Canon of the Exaltation in Tone 8.
+[^1268]: p. 190 (Fol. 94v). Ode 5 Irmos of the Festal Canon of the Exaltation in Tone 8.
 
 [^1269]: p. 190 (Fol. 94v). Ode 5, First Festal Troparion: the turning flaming sword at the gate of Eden (Gen. 3:24) yielding to the Cross.
 
@@ -2544,7 +2544,7 @@
 
 [^1271]: p. 190 (Fol. 94v). Ode 5, Third Festal Troparion: the illumination of the Gentile nations by the light of the Cross.
 
-[^1272]: p. 190 (Fol. 94v). Ode 5 Heirmos of the Canon of St. Nicetas in Tone 4, based on Isaiah 9:2 and John 12:46.
+[^1272]: p. 190 (Fol. 94v). Ode 5 Irmos of the Canon of St. Nicetas in Tone 4, based on Isaiah 9:2 and John 12:46.
 
 [^1273]: Physical leaf p191 (Fol. 95r). Troparion conclusion from Ode 5 of the Saint's Canon, completing the sentence begun on p190 (Fol. 94v).
 
@@ -2554,13 +2554,13 @@
 
 [^1276]: Physical leaf p191 (Fol. 95r). Theotokion from Ode 5 of the Canon of the Saint.
 
-[^1277]: Physical leaf p191 (Fol. 95r). Heirmos from Ode 6 of the Canon of the Exaltation of the Cross (Tone 8).
+[^1277]: Physical leaf p191 (Fol. 95r). Irmos from Ode 6 of the Canon of the Exaltation of the Cross (Tone 8).
 
 [^1278]: Physical leaf p191 (Fol. 95r). First troparion from Ode 6 of the Canon of the Exaltation of the Cross.
 
 [^1279]: Physical leaf p191 (Fol. 95r). Second troparion from Ode 6 of the Canon of the Exaltation of the Cross.
 
-[^1280]: Physical leaf p191 (Fol. 95r). Heirmos from Ode 6 of the Canon of the Saint (Tone 4).
+[^1280]: Physical leaf p191 (Fol. 95r). Irmos from Ode 6 of the Canon of the Saint (Tone 4).
 
 [^1281]: Physical leaf p191 (Fol. 95r). First troparion from Ode 6 of the Canon of the Saint.
 
@@ -2572,7 +2572,7 @@
 
 [^1285]: Physical leaf p192 (Fol. 95v). Ikos of St. Nicetas the Great-Martyr.
 
-[^1286]: Physical leaf p192 (Fol. 95v). Heirmos from Ode 7 of the Canon of the Exaltation of the Cross (Tone 8).
+[^1286]: Physical leaf p192 (Fol. 95v). Irmos from Ode 7 of the Canon of the Exaltation of the Cross (Tone 8).
 
 [^1287]: Physical leaf p192 (Fol. 95v). First troparion from Ode 7 of the Canon of the Exaltation of the Cross.
 
@@ -2580,7 +2580,7 @@
 
 [^1289]: Physical leaf p192 (Fol. 95v). Third troparion from Ode 7 of the Canon of the Exaltation of the Cross.
 
-[^1290]: Physical leaf p192 (Fol. 95v). Heirmos from Ode 7 of the Canon of the Saint (Tone 4).
+[^1290]: Physical leaf p192 (Fol. 95v). Irmos from Ode 7 of the Canon of the Saint (Tone 4).
 
 [^1291]: Physical leaf p193 (Fol. 96r). First troparion from Ode 7 of the Canon of the Saint.
 
@@ -2588,7 +2588,7 @@
 
 [^1293]: Physical leaf p193 (Fol. 96r). Theotokion from Ode 7 of the Canon of the Saint.
 
-[^1294]: Physical leaf p193 (Fol. 96r). Heirmos from Ode 8 of the Canon of the Exaltation of the Cross (Tone 8).
+[^1294]: Physical leaf p193 (Fol. 96r). Irmos from Ode 8 of the Canon of the Exaltation of the Cross (Tone 8).
 
 [^1295]: Physical leaf p193 (Fol. 96r). First troparion from Ode 8 of the Canon of the Exaltation of the Cross.
 
@@ -2596,7 +2596,7 @@
 
 [^1297]: Physical leaf p193 (Fol. 96r). Third troparion from Ode 8 of the Canon of the Exaltation of the Cross.
 
-[^1298]: Physical leaf p193 (Fol. 96r). Heirmos from Ode 8 of the Canon of the Saint (Tone 4).
+[^1298]: Physical leaf p193 (Fol. 96r). Irmos from Ode 8 of the Canon of the Saint (Tone 4).
 
 [^1299]: Physical leaf p193 (Fol. 96r). First troparion from Ode 8 of the Canon of the Saint.
 
@@ -2606,13 +2606,13 @@
 
 [^1302]: Physical leaf p194 (Fol. 96v). Theotokion from Ode 8 of the Canon of the Saint.
 
-[^1303]: Physical leaf p194 (Fol. 96v). Heirmos from Ode 9 of the Canon of the Exaltation of the Cross (Tone 8).
+[^1303]: Physical leaf p194 (Fol. 96v). Irmos from Ode 9 of the Canon of the Exaltation of the Cross (Tone 8).
 
 [^1304]: Physical leaf p194 (Fol. 96v). First troparion from Ode 9 of the Canon of the Exaltation of the Cross.
 
 [^1305]: Physical leaf p194 (Fol. 96v). Second troparion from Ode 9 of the Canon of the Exaltation of the Cross.
 
-[^1306]: Physical leaf p194 (Fol. 96v). Heirmos from Ode 9 of the Canon of the Saint (Tone 4).
+[^1306]: Physical leaf p194 (Fol. 96v). Irmos from Ode 9 of the Canon of the Saint (Tone 4).
 
 [^1307]: Physical leaf p194 (Fol. 96v). First troparion from Ode 9 of the Canon of the Saint.
 
@@ -2688,7 +2688,7 @@
 
 [^1343]: Physical leaf p200 (Fol. 99v). Sessional Hymn after the second Kathisma reading, Tone 6, Podoben: "Hope of the world". The printed text witnesses "бл҃гоче́стнѡ" (piously).
 
-[^1344]: Physical leaf p200 (Fol. 99v). Heirmos from Ode 1 of the Canon of the Exaltation of the Cross (Tone 8).
+[^1344]: Physical leaf p200 (Fol. 99v). Irmos from Ode 1 of the Canon of the Exaltation of the Cross (Tone 8).
 
 [^1345]: Physical leaf p201 (Fol. 100r). Conclusion of the first troparion from Ode 1 of the Canon of the Exaltation of the Cross, completing the stanza begun on p200 (Fol. 99v).
 
@@ -2696,7 +2696,7 @@
 
 [^1347]: Physical leaf p201 (Fol. 100r). Third troparion from Ode 1 of the Canon of the Exaltation of the Cross.
 
-[^1348]: Physical leaf p201 (Fol. 100r). Heirmos from Ode 1 of the Canon of St. Euphemia the Great-Martyr (Tone 8).
+[^1348]: Physical leaf p201 (Fol. 100r). Irmos from Ode 1 of the Canon of St. Euphemia the Great-Martyr (Tone 8).
 
 [^1349]: Physical leaf p201 (Fol. 100r). First troparion from Ode 1 of the Canon of the Saint.
 
@@ -2706,13 +2706,13 @@
 
 [^1352]: Physical leaf p201 (Fol. 100r). Theotokion from Ode 1 of the Canon of the Saint.
 
-[^1353]: Physical leaf p201 (Fol. 100r). Heirmos from Ode 3 of the Canon of the Exaltation of the Cross (Tone 8).
+[^1353]: Physical leaf p201 (Fol. 100r). Irmos from Ode 3 of the Canon of the Exaltation of the Cross (Tone 8).
 
 [^1354]: Physical leaf p201 (Fol. 100r). First troparion from Ode 3 of the Canon of the Exaltation of the Cross.
 
 [^1355]: Physical leaf p201 (Fol. 100r). Second troparion from Ode 3 of the Canon of the Exaltation of the Cross.
 
-[^1356]: Physical leaf p201 (Fol. 100r). Heirmos from Ode 3 of the Canon of the Saint (Tone 8).
+[^1356]: Physical leaf p201 (Fol. 100r). Irmos from Ode 3 of the Canon of the Saint (Tone 8).
 
 [^1357]: Physical leaf p202 (Fol. 100v). Conclusion of the first troparion from Ode 3 of the Canon of the Saint, completing the stanza begun on p201 (Fol. 100r).
 
@@ -2728,7 +2728,7 @@
 
 [^1363]: Physical leaf p202 (Fol. 100v). Sessional Hymn of the Exaltation of the Cross, Tone 8.
 
-[^1364]: Physical leaf p202 (Fol. 100v). Heirmos from Ode 4 of the Canon of the Exaltation of the Cross (Tone 8).
+[^1364]: Physical leaf p202 (Fol. 100v). Irmos from Ode 4 of the Canon of the Exaltation of the Cross (Tone 8).
 
 [^1365]: Physical leaf p203 (Fol. 101r). First troparion from Ode 4 of the Canon of the Exaltation of the Cross.
 
@@ -2748,7 +2748,7 @@
 
 [^1373]: Physical leaf p203 (Fol. 101r). Theotokion from Ode 4 of the Canon of the Saint.
 
-[^1374]: Physical leaf p203 (Fol. 101r). Heirmos from Ode 5 of the Canon of the Exaltation of the Cross (Tone 8).
+[^1374]: Physical leaf p203 (Fol. 101r). Irmos from Ode 5 of the Canon of the Exaltation of the Cross (Tone 8).
 
 [^1375]: Physical leaf p203 (Fol. 101r). First troparion from Ode 5 of the Canon of the Exaltation of the Cross.
 
@@ -2756,7 +2756,7 @@
 
 [^1377]: Physical leaf p204 (Fol. 101v). Conclusion of the third troparion from Ode 5 of the Canon of the Exaltation of the Cross, completing the stanza begun on p203 (Fol. 101r).
 
-[^1378]: Physical leaf p204 (Fol. 101v). Heirmos from Ode 5 of the Canon of the Saint (Tone 8).
+[^1378]: Physical leaf p204 (Fol. 101v). Irmos from Ode 5 of the Canon of the Saint (Tone 8).
 
 [^1379]: Physical leaf p204 (Fol. 101v). First troparion from Ode 5 of the Canon of the Saint.
 
@@ -2766,13 +2766,13 @@
 
 [^1382]: Physical leaf p204 (Fol. 101v). Theotokion from Ode 5 of the Canon of the Saint.
 
-[^1383]: Physical leaf p204 (Fol. 101v). Heirmos from Ode 6 of the Canon of the Exaltation of the Cross (Tone 8).
+[^1383]: Physical leaf p204 (Fol. 101v). Irmos from Ode 6 of the Canon of the Exaltation of the Cross (Tone 8).
 
 [^1384]: Physical leaf p204 (Fol. 101v). First troparion from Ode 6 of the Canon of the Exaltation of the Cross.
 
 [^1385]: Physical leaf p204 (Fol. 101v). Second troparion from Ode 6 of the Canon of the Exaltation of the Cross.
 
-[^1386]: Physical leaf p204 (Fol. 101v). Heirmos from Ode 6 of the Canon of the Saint (Tone 8).
+[^1386]: Physical leaf p204 (Fol. 101v). Irmos from Ode 6 of the Canon of the Saint (Tone 8).
 
 [^1387]: Physical leaf p204 (Fol. 101v). First troparion from Ode 6 of the Canon of the Saint.
 
@@ -2786,7 +2786,7 @@
 
 [^1392]: Physical leaf p205 (Fol. 102r). Ikos of St. Euphemia the Great-Martyr.
 
-[^1393]: Physical leaf p205 (Fol. 102r). Heirmos from Ode 7 of the Canon of the Exaltation of the Cross (Tone 8).
+[^1393]: Physical leaf p205 (Fol. 102r). Irmos from Ode 7 of the Canon of the Exaltation of the Cross (Tone 8).
 
 [^1394]: Physical leaf p205 (Fol. 102r). First troparion from Ode 7 of the Canon of the Exaltation of the Cross.
 
@@ -2794,7 +2794,7 @@
 
 [^1396]: Physical leaf p205 (Fol. 102r). Third troparion from Ode 7 of the Canon of the Exaltation of the Cross.
 
-[^1397]: Physical leaf p205 (Fol. 102r). Heirmos from Ode 7 of the Canon of the Saint (Tone 8).
+[^1397]: Physical leaf p205 (Fol. 102r). Irmos from Ode 7 of the Canon of the Saint (Tone 8).
 
 [^1398]: Physical leaf p206 (Fol. 102v). First troparion from Ode 7 of the Canon of the Saint.
 
@@ -2806,7 +2806,7 @@
 
 [^1402]: Physical leaf p206 (Fol. 102v). Theotokion from Ode 7 of the Canon of the Saint.
 
-[^1403]: Physical leaf p206 (Fol. 102v). Heirmos from Ode 8 of the Canon of the Exaltation of the Cross (Tone 8).
+[^1403]: Physical leaf p206 (Fol. 102v). Irmos from Ode 8 of the Canon of the Exaltation of the Cross (Tone 8).
 
 [^1404]: Physical leaf p206 (Fol. 102v). First troparion from Ode 8 of the Canon of the Exaltation of the Cross.
 
@@ -2814,7 +2814,7 @@
 
 [^1406]: Physical leaf p206 (Fol. 102v). Third troparion from Ode 8 of the Canon of the Exaltation of the Cross.
 
-[^1407]: Physical leaf p206 (Fol. 102v). Heirmos from Ode 8 of the Canon of the Saint (Tone 8).
+[^1407]: Physical leaf p206 (Fol. 102v). Irmos from Ode 8 of the Canon of the Saint (Tone 8).
 
 [^1408]: Physical leaf p206 (Fol. 102v). First troparion from Ode 8 of the Canon of the Saint.
 
@@ -2826,7 +2826,7 @@
 
 [^1412]: Physical leaf p207 (Fol. 103r). Theotokion from Ode 8 of the Canon of the Saint.
 
-[^1413]: Physical leaf p207 (Fol. 103r). Heirmos from Ode 9 of the Canon of the Exaltation of the Cross (Tone 8).
+[^1413]: Physical leaf p207 (Fol. 103r). Irmos from Ode 9 of the Canon of the Exaltation of the Cross (Tone 8).
 
 [^1414]: Physical leaf p207 (Fol. 103r). First troparion from Ode 9 of the Canon of the Exaltation of the Cross.
 
@@ -2834,7 +2834,7 @@
 
 [^1416]: Physical leaf p207 (Fol. 103r). Third troparion from Ode 9 of the Canon of the Exaltation of the Cross.
 
-[^1417]: Physical leaf p207 (Fol. 103r). Heirmos from Ode 9 of the Canon of the Saint (Tone 8).
+[^1417]: Physical leaf p207 (Fol. 103r). Irmos from Ode 9 of the Canon of the Saint (Tone 8).
 
 [^1418]: Physical leaf p207 (Fol. 103r). First troparion from Ode 9 of the Canon of the Saint.
 
@@ -2940,7 +2940,7 @@
 
 [^1469]: Rubrics for the Canon of Matins.
 
-[^1470]: Canon to the Hieromartyr Josaphat, Ode 1, Tone 6, Heirmos: "Come, ye peoples..." (`Грѧди́те лю́дїе`).
+[^1470]: Canon to the Hieromartyr Josaphat, Ode 1, Tone 6, Irmos: "Come, ye peoples..." (`Грѧди́те лю́дїе`).
 
 [^1471]: Ode 1, Troparion 1 of the Saint.
 
@@ -2952,7 +2952,7 @@
 
 [^1475]: Katavasia of the Cross, Ode 1, Tone 8: "Tracing a cross upright with his rod..." (`Кр҇тъ начерта́въ мѡѷсе́й`).
 
-[^1476]: Ode 3, Tone 6, Heirmos: "Having established me upon the rock of faith..." (`На ка́мени мѧ̀ вѣ́ры оу҆тверди́въ`).
+[^1476]: Ode 3, Tone 6, Irmos: "Having established me upon the rock of faith..." (`На ка́мени мѧ̀ вѣ́ры оу҆тверди́въ`).
 
 [^1477]: Ode 3, Troparion 1 of the Saint.
 
@@ -2972,7 +2972,7 @@
 
 [^1485]: Sessional Hymn of the Feast, Tone 4: "In thee, O thrice-blessed and life-giving Cross..." (`Ѡ҆ тебѣ̀ требл҃же́нне и҆ жизнода́вче кр҇те`).
 
-[^1486]: Ode 4, Tone 6, Heirmos: "I heard the report of Thy coming, O Christ..." (`Оу҆слы́шахъ слꙋ́хъ`).
+[^1486]: Ode 4, Tone 6, Irmos: "I heard the report of Thy coming, O Christ..." (`Оу҆слы́шахъ слꙋ́хъ`).
 
 [^1487]: Ode 4, Troparion 1 of the Saint. The physical print has `мꙋ́ченнческій` for `мꙋ́ченическій`.
 
@@ -2986,7 +2986,7 @@
 
 [^1492]: Habakkuk 3:2. Katavasia of Ode 4, Tone 8, Feast of the Universal Exaltation of the Precious and Life-Giving Cross.
 
-[^1493]: Heirmos of Ode 5, Tone 6.
+[^1493]: Irmos of Ode 5, Tone 6.
 
 [^1494]: Church Slavonic: ѻ҆ско́рдомъ (*oskordom*) — a woodsman's axe or broad-headed hatchet, the weapon by which the anti-Union mob dealt St. Josaphat the mortal blow to his skull in Vitebsk on November 12, 1623.
 
@@ -2994,7 +2994,7 @@
 
 [^1496]: Katavasia of Ode 5, Tone 8, Feast of the Exaltation of the Cross.
 
-[^1497]: Heirmos of Ode 6, Tone 6.
+[^1497]: Irmos of Ode 6, Tone 6.
 
 [^1498]: Church Slavonic: рѣкѝ дзви́ны — the Western Dvina (Dzvina) River in Vitebsk, into which the murderers dragged and cast the martyr's weighted body.
 
@@ -3008,7 +3008,7 @@
 
 [^1503]: Ikos of St. Josaphat, structured with the classical twelve acclamatory strophes (*Rejoice...*).
 
-[^1504]: Heirmos of Ode 7, Tone 6 (Dan. 3:26–28).
+[^1504]: Irmos of Ode 7, Tone 6 (Dan. 3:26–28).
 
 [^1505]: Church Slavonic: плꙋчꙋ́нꙋ — variant or misprint for пꙋчи́нꙋ (*puchynu*, the stormy deep / abyss / surges).
 
@@ -3016,13 +3016,13 @@
 
 [^1507]: Katavasia of Ode 7, Tone 8, Feast of the Exaltation of the Cross (Dan. 3:19–24).
 
-[^1508]: Heirmos of Ode 8, Tone 6 (Dan. 3:57).
+[^1508]: Irmos of Ode 8, Tone 6 (Dan. 3:57).
 
 [^1509]: Church Slavonic: пра́вилнымъ и҆звѣ́ствомъ — canonical certitude or synodal decree.
 
 [^1510]: Katavasia of Ode 8, Tone 8, Feast of the Exaltation of the Cross.
 
-[^1511]: Heirmos of Ode 9, Tone 6.
+[^1511]: Irmos of Ode 9, Tone 6.
 
 [^1512]: Supplication for the Polish monarch (King Augustus III, r. 1734–1763) embedded within the Theotokion of Ode 9.
 
@@ -3080,7 +3080,7 @@
 
 [^1539]: Sessional Hymn after the 2nd Kathisma, Tone 4, model *Skoro predvari*.
 
-[^1540]: Ode 1 Heirmos of the Canon of the Exaltation: Tone 8, Moses parting the Red Sea with his rod (Exod. 14:16, 21–28).
+[^1540]: Ode 1 Irmos of the Canon of the Exaltation: Tone 8, Moses parting the Red Sea with his rod (Exod. 14:16, 21–28).
 
 [^1541]: Exodus 17:8–13.
 
@@ -3088,7 +3088,7 @@
 
 [^1543]: The heavenly vision of the Cross granted to Emperor Constantine the Great prior to the Battle of the Milvian Bridge (312).
 
-[^1544]: Ode 1 Heirmos of the Canon to the Holy Martyrs Sophia, Faith, Hope, and Love: Tone 1, by St. Theophanes the Branded (*Theophanovo*), with alphabetic acrostic in Greek.
+[^1544]: Ode 1 Irmos of the Canon to the Holy Martyrs Sophia, Faith, Hope, and Love: Tone 1, by St. Theophanes the Branded (*Theophanovo*), with alphabetic acrostic in Greek.
 
 [^1545]: Theological invocation of Christ the Wisdom of God (1 Cor. 1:24) in honor of St. Sophia and her daughters.
 
@@ -3098,13 +3098,13 @@
 
 [^1548]: Theotokion of Ode 1 (Phil. 2:6–7).
 
-[^1549]: Ode 3 Heirmos of the Feast of the Exaltation: Tone 8, Aaron's rod budding (Num. 17:8).
+[^1549]: Ode 3 Irmos of the Feast of the Exaltation: Tone 8, Aaron's rod budding (Num. 17:8).
 
 [^1550]: Exodus 17:6; Numbers 20:11.
 
 [^1551]: John 19:34.
 
-[^1552]: Ode 3 Heirmos of the Canon of the Martyrs: Tone 1, model *Yedine vyediy*.
+[^1552]: Ode 3 Irmos of the Canon of the Martyrs: Tone 1, model *Yedine vyediy*.
 
 [^1553]: Matthew 10:19–20; Luke 21:14–15.
 
@@ -3118,7 +3118,7 @@
 
 [^1558]: St. Paul's boast concerning the Cross of the Lord reflects Galatians 6:14.
 
-[^1559]: Ode 4 Heirmos of the Exaltation of the Precious Cross, quoting Habakkuk 3:2.
+[^1559]: Ode 4 Irmos of the Exaltation of the Precious Cross, quoting Habakkuk 3:2.
 
 [^1560]: The sweetening of the bitter waters of Marah by the wood cast in by Moses (Exodus 15:23–25) is a classical patristic type of the Cross.
 
@@ -3128,7 +3128,7 @@
 
 [^1563]: Citing Psalm 18:2 [LXX Ps. 18:1]: "The heavens declare the glory of God."
 
-[^1564]: Ode 4 Heirmos of the Canon of the Martyrs, Tone 1, invoking Habakkuk 3:3.
+[^1564]: Ode 4 Irmos of the Canon of the Martyrs, Tone 1, invoking Habakkuk 3:3.
 
 [^1565]: The three maiden daughters of Sophia—Faith (Pistis/Vira), Hope (Elpis/Nadezhda), and Love (Agape/Liubov)—suffered in Rome under Emperor Hadrian.
 
@@ -3136,7 +3136,7 @@
 
 [^1567]: Alluding to Genesis 49:10: "The expectation of the nations."
 
-[^1568]: Ode 5 Heirmos of the Exaltation of the Cross, Tone 8.
+[^1568]: Ode 5 Irmos of the Exaltation of the Cross, Tone 8.
 
 [^1569]: Referring to the fiery turning sword placed to guard the way of the Tree of Life in Eden (Genesis 3:24).
 
@@ -3144,7 +3144,7 @@
 
 [^1571]: The Cross is praised as the divine instrument drawing the Gentiles unto the knowledge of Christ.
 
-[^1572]: Ode 5 Heirmos of the Canon of the Martyrs, Tone 1.
+[^1572]: Ode 5 Irmos of the Canon of the Martyrs, Tone 1.
 
 [^1573]: The martyrdom of the holy virgin sisters before the Roman tribunal.
 
@@ -3152,13 +3152,13 @@
 
 [^1575]: The holy martyrs rejected the enticements and bribes of the judge, desiring only Christ.
 
-[^1576]: Ode 6 Heirmos of the Exaltation of the Cross, Tone 8, evoking the sign of Jonah (Jonah 2; Matthew 12:40).
+[^1576]: Ode 6 Irmos of the Exaltation of the Cross, Tone 8, evoking the sign of Jonah (Jonah 2; Matthew 12:40).
 
 [^1577]: The patriarch Jacob crossing his arms to bless Joseph's sons Ephraim and Manasseh (Genesis 48:14) is a classical prefiguration of the Cross.
 
 [^1578]: Genesis 48:17–19, where Jacob preferentially blesses Ephraim, the younger, prefiguring the New Testament Church superseding the elder synagogue.
 
-[^1579]: Ode 6 Heirmos of the Canon of the Martyrs, Tone 1, citing Psalm 43:23 [LXX Ps. 43:22].
+[^1579]: Ode 6 Irmos of the Canon of the Martyrs, Tone 1, citing Psalm 43:23 [LXX Ps. 43:22].
 
 [^1580]: The three sisters reflect the mystical number of the Holy Trinity.
 
@@ -3172,7 +3172,7 @@
 
 [^1585]: The Ikos brings together St. Paul's heavenly vision (2 Corinthians 12:2–4) and his confession of the Cross (Galatians 6:14).
 
-[^1586]: Ode 7 Heirmos of the Exaltation of the Cross, Tone 8, reflecting Daniel 3.
+[^1586]: Ode 7 Irmos of the Exaltation of the Cross, Tone 8, reflecting Daniel 3.
 
 [^1587]: The tree of the knowledge of good and evil brought bodily corruption and death unto Adam and his descendants (Genesis 3:6, 19).
 
@@ -3180,7 +3180,7 @@
 
 [^1589]: Genesis 47:31 and Hebrews 11:21: "By faith Jacob, when he was a dying, blessed both the sons of Joseph; and worshipped, leaning upon the top of his staff."
 
-[^1590]: Ode 7 Heirmos of the Canon of the Martyrs, Tone 1.
+[^1590]: Ode 7 Irmos of the Canon of the Martyrs, Tone 1.
 
 [^1591]: The three martyrs confessed the consubstantial Trinity before their heathen tormentors.
 
@@ -3190,7 +3190,7 @@
 
 [^1594]: The Virgin Theotokos is praised as having held God in her embrace.
 
-[^1595]: Ode 8 Heirmos of the Exaltation of the Cross, Tone 8.
+[^1595]: Ode 8 Irmos of the Exaltation of the Cross, Tone 8.
 
 [^1596]: The cosmic significance of the Exaltation of the Cross, uniting heaven and earth.
 
@@ -3198,7 +3198,7 @@
 
 [^1598]: The Cross is praised as the protector of Christian rulers and the scatterer of hostile nations.
 
-[^1599]: Ode 8 Heirmos of the Canon of the Martyrs, Tone 1.
+[^1599]: Ode 8 Irmos of the Canon of the Martyrs, Tone 1.
 
 [^1600]: The three virgin martyrs are acclaimed as radiant witnesses to the resurrection.
 
@@ -3206,13 +3206,13 @@
 
 [^1602]: The Mother of God is prefigured as the untilled earth that bore the bread of life.
 
-[^1603]: Ode 9 Heirmos of the Exaltation of the Cross, Tone 8.
+[^1603]: Ode 9 Irmos of the Exaltation of the Cross, Tone 8.
 
 [^1604]: Citing Psalm 95:12 [LXX Ps. 95:12]: "Then shall all the trees of the wood rejoice before the Lord."
 
 [^1605]: Alluding to Psalm 74:11 [LXX Ps. 74:10]: "All the horns of the ungodly also will I break, but the horns of the righteous shall be exalted."
 
-[^1606]: Ode 9 Heirmos of the Canon of the Martyrs, Tone 1, citing the burning bush of Exodus 3:2.
+[^1606]: Ode 9 Irmos of the Canon of the Martyrs, Tone 1, citing the burning bush of Exodus 3:2.
 
 [^1607]: An invocation of the namesakes of the theological virtues (1 Corinthians 13:13).
 
@@ -3260,7 +3260,7 @@
 
 [^1629]: Sessional Hymn after the 2nd Kathisma reading, Tone 6, citing the piercing of Christ's side (John 19:34) and the canceling of the bond (Colossians 2:14).
 
-[^1630]: Ode 1 Heirmos of the Canon of the Exaltation of the Precious Cross, Tone 8, by St. Cosmas of Maiuma.
+[^1630]: Ode 1 Irmos of the Canon of the Exaltation of the Precious Cross, Tone 8, by St. Cosmas of Maiuma.
 
 [^1631]: Moses stretching out his hands to support Israel against Amalek (Exodus 17:11–12) is the primary Old Testament type of the Cross.
 
@@ -3268,7 +3268,7 @@
 
 [^1633]: Commemorating the appearance of the Cross in the sky to the Emperor Constantine before the Battle of the Milvian Bridge.
 
-[^1634]: Ode 1 Heirmos of the Canon of St. Eumenius, Tone 2, composed by St. Joseph the Hymnographer with acrostic.
+[^1634]: Ode 1 Irmos of the Canon of St. Eumenius, Tone 2, composed by St. Joseph the Hymnographer with acrostic.
 
 [^1635]: Troparion of St. Eumenius, petitioning his intercession before Christ.
 
@@ -3278,13 +3278,13 @@
 
 [^1638]: The mystery of the Incarnation of the Word in two perfect natures (divine and human), fulfilling the prophecies.
 
-[^1639]: Ode 3 Heirmos of the Exaltation of the Cross, Tone 8, citing the blossoming of Aaron's rod (Numbers 17:8) and the fruitfulness of the barren Church (Isaiah 54:1).
+[^1639]: Ode 3 Irmos of the Exaltation of the Cross, Tone 8, citing the blossoming of Aaron's rod (Numbers 17:8) and the fruitfulness of the barren Church (Isaiah 54:1).
 
 [^1640]: Moses striking the rock in the wilderness (Exodus 17:6; Numbers 20:11; 1 Corinthians 10:4) as a type of Christ and the Church.
 
 [^1641]: The piercing of Christ's side (John 19:34; 1 John 5:6–8) as the source of baptism and the Eucharist.
 
-[^1642]: Ode 3 Heirmos of the Canon of St. Eumenius, Tone 2.
+[^1642]: Ode 3 Irmos of the Canon of St. Eumenius, Tone 2.
 
 [^1643]: The patristic metaphor of the virtuous hierarch as a spiritual bee gathering the honey of virtues (cf. St. Basil the Great, *Address to Young Men*).
 
@@ -3300,7 +3300,7 @@
 
 [^1649]: Sessional Hymn of the Afterfeast of the Exaltation, Tone 5.
 
-[^1650]: Ode 4 Heirmos of the Exaltation of the Cross, Tone 8, citing Habakkuk 3:2.
+[^1650]: Ode 4 Irmos of the Exaltation of the Cross, Tone 8, citing Habakkuk 3:2.
 
 [^1651]: The sweetening of the waters of Marah (Exodus 15:23–25) prefiguring the calling of the Gentiles.
 
@@ -3310,7 +3310,7 @@
 
 [^1654]: Citing Psalm 18:2 [LXX Ps. 18:1]: "The heavens declare the glory of God."
 
-[^1655]: Ode 4 Heirmos of the Canon of St. Eumenius, Tone 2, echoing Habakkuk 3:2.
+[^1655]: Ode 4 Irmos of the Canon of St. Eumenius, Tone 2, echoing Habakkuk 3:2.
 
 [^1656]: The saint's contemplation and liturgical life in the temples of God.
 
@@ -3320,7 +3320,7 @@
 
 [^1659]: The Old Testament prophecies foretelling the virgin birth of Christ.
 
-[^1660]: Ode 5 Heirmos of the Exaltation of the Cross, Tone 8.
+[^1660]: Ode 5 Irmos of the Exaltation of the Cross, Tone 8.
 
 [^1661]: The flaming turning sword guarding Eden (Genesis 3:24) yielding before the Cross.
 
@@ -3328,7 +3328,7 @@
 
 [^1663]: The illumination of the Gentile nations through the preaching of the Cross.
 
-[^1664]: Ode 5 Heirmos of the Canon of St. Eumenius, Tone 2, citing Isaiah 26:9, 13.
+[^1664]: Ode 5 Irmos of the Canon of St. Eumenius, Tone 2, citing Isaiah 26:9, 13.
 
 [^1665]: St. Eumenius was celebrated as a peacemaker between rulers and civil authorities.
 
@@ -3338,13 +3338,13 @@
 
 [^1668]: An explicit Dyothelite theological formula: Christ possesses two natural wills and operations (divine and human), affirming the definition of the Sixth Ecumenical Council (Constantinople III, 680–681).
 
-[^1669]: Ode 6 Heirmos of the Exaltation of the Cross, Tone 8, evoking Jonah as a type of Christ's three-day burial and resurrection (Jonah 2; Matthew 12:40).
+[^1669]: Ode 6 Irmos of the Exaltation of the Cross, Tone 8, evoking Jonah as a type of Christ's three-day burial and resurrection (Jonah 2; Matthew 12:40).
 
 [^1670]: Jacob crossing his hands to bless Ephraim and Manasseh (Genesis 48:14), canceling the handwriting of ordinances (Colossians 2:14).
 
 [^1671]: Jacob blessing Joseph's sons Ephraim and Manasseh with crossed hands (Genesis 48:14, 19).
 
-[^1672]: Ode 6 Heirmos of the Canon of St. Eumenius, Tone 2, invoking Jonah 2:2–3.
+[^1672]: Ode 6 Irmos of the Canon of St. Eumenius, Tone 2, invoking Jonah 2:2–3.
 
 [^1673]: St. Eumenius distributed imperial gifts to the poor, counting gold as dirt.
 
@@ -3360,7 +3360,7 @@
 
 [^1679]: St. Paul's third-heaven revelation (2 Corinthians 12:2–4) and boast in the Cross of Christ (Galatians 6:14).
 
-[^1680]: Ode 7 Heirmos of the Exaltation of the Cross, Tone 8, citing Daniel 3.
+[^1680]: Ode 7 Irmos of the Exaltation of the Cross, Tone 8, citing Daniel 3.
 
 [^1681]: The ancestral fall of Adam through the forbidden fruit and bodily mortality (Genesis 3:6, 19; Romans 5:12).
 
@@ -3368,7 +3368,7 @@
 
 [^1683]: Israel blessing the top of Joseph's staff (Genesis 47:31; Hebrews 11:21) prefiguring the victory of the Cross.
 
-[^1684]: Ode 7 Heirmos of the Canon of St. Eumenius, Tone 2, reflecting Daniel 3.
+[^1684]: Ode 7 Irmos of the Canon of St. Eumenius, Tone 2, reflecting Daniel 3.
 
 [^1685]: In his extreme old age, St. Eumenius undertook arduous pastoral travels to strengthen the churches.
 
@@ -3378,7 +3378,7 @@
 
 [^1688]: Citing Luke 1:42: "Blessed is the fruit of thy womb."
 
-[^1689]: Ode 8 Heirmos of the Exaltation of the Cross, Tone 8, reflecting the Song of the Three Holy Children (Daniel 3:57ff.).
+[^1689]: Ode 8 Irmos of the Exaltation of the Cross, Tone 8, reflecting the Song of the Three Holy Children (Daniel 3:57ff.).
 
 [^1690]: The cosmic exaltation of the Cross sprinkled with the Savior's blood.
 
@@ -3386,7 +3386,7 @@
 
 [^1692]: The Cross as the divine standard granting victory unto Christian sovereigns over barbarian onslaughts.
 
-[^1693]: Ode 8 Heirmos of the Canon of St. Eumenius, Tone 2.
+[^1693]: Ode 8 Irmos of the Canon of St. Eumenius, Tone 2.
 
 [^1694]: St. Eumenius finished his course in the Egyptian Thebaid (2 Timothy 4:7; Job 5:26).
 
@@ -3396,7 +3396,7 @@
 
 [^1697]: Ezekiel 44:2: the shut gate through which the Lord alone passes, prefiguring the perpetual virginity of the Mother of God.
 
-[^1698]: Ode 9 Heirmos of the Exaltation of the Cross, Tone 8.
+[^1698]: Ode 9 Irmos of the Exaltation of the Cross, Tone 8.
 
 [^1699]: Troparion of Ode 9 of the Feast, citing the sweetening of Marah (Exodus 15:23–25).
 
@@ -3404,7 +3404,7 @@
 
 [^1701]: The celestial appearance of the Cross unto Emperor Constantine with the inscription *In this sign conquer*.
 
-[^1702]: Ode 9 Heirmos of the Canon of St. Eumenius, Tone 2.
+[^1702]: Ode 9 Irmos of the Canon of St. Eumenius, Tone 2.
 
 [^1703]: St. Eumenius ascending from virtue to virtue (Psalm 83:8 [LXX Ps. 83:7]).
 
@@ -3456,7 +3456,7 @@
 
 [^1727]: Sessional Hymn after the 2nd Kathisma reading, Tone 4.
 
-[^1728]: Ode 1 Heirmos of the Canon of the Exaltation of the Precious Cross, Tone 8, composed by St. Cosmas of Maiuma.
+[^1728]: Ode 1 Irmos of the Canon of the Exaltation of the Precious Cross, Tone 8, composed by St. Cosmas of Maiuma.
 
 [^1729]: Troparion of Ode 1 of the Canon of the Exaltation, prefiguring the Cross in Moses' outstretched arms during the battle with Amalek (Exodus 17:11–12).
 
@@ -3464,7 +3464,7 @@
 
 [^1731]: Troparion of Ode 1 of the Canon of the Exaltation, commemorating the vision of the Cross granted to Emperor Constantine the Great ("In this sign conquer").
 
-[^1732]: Ode 1 Heirmos of the Canon of the Holy Martyrs Trophimus, Sabbatius, and Dorymedon, Tone 8, composed by St. Joseph the Hymnographer, referencing the crossing of the Red Sea (Exodus 14:21–28).
+[^1732]: Ode 1 Irmos of the Canon of the Holy Martyrs Trophimus, Sabbatius, and Dorymedon, Tone 8, composed by St. Joseph the Hymnographer, referencing the crossing of the Red Sea (Exodus 14:21–28).
 
 [^1733]: Troparion 1 of Ode 1 of the Canon of the Martyrs, invoking the holy martyrs to illumine the hymnographer's mind.
 
@@ -3474,13 +3474,13 @@
 
 [^1736]: Theotokion of Ode 1 of the Canon of the Martyrs, addressing the Virgin Mary as the door of the Light.
 
-[^1737]: Ode 3 Heirmos of the Canon of the Exaltation, Tone 8, citing Aaron's rod budding as a prefiguration of the Cross (Numbers 17:1–8).
+[^1737]: Ode 3 Irmos of the Canon of the Exaltation, Tone 8, citing Aaron's rod budding as a prefiguration of the Cross (Numbers 17:1–8).
 
 [^1738]: Troparion 1 of Ode 3 of the Canon of the Exaltation, referencing Moses striking the rock in the wilderness (Exodus 17:6; Numbers 20:11).
 
 [^1739]: Troparion 2 of Ode 3 of the Canon of the Exaltation, recalling the piercing of Christ's side with the soldier's lance (John 19:34).
 
-[^1740]: Ode 3 Heirmos of the Canon of the Martyrs, Tone 8, referencing Psalm 135:5–6 (LXX Ps. 135:5–6).
+[^1740]: Ode 3 Irmos of the Canon of the Martyrs, Tone 8, referencing Psalm 135:5–6 (LXX Ps. 135:5–6).
 
 [^1741]: Troparion 1 of Ode 3 of the Canon of the Martyrs, praising their steadfastness under torture.
 
@@ -3496,7 +3496,7 @@
 
 [^1747]: Festal Sessional Hymn of the Cross after Ode 3, Tone 4, citing Isaiah 66:1 and Psalm 98:5 (LXX Ps. 98:5).
 
-[^1748]: Ode 4 Heirmos of the Canon of the Exaltation, Tone 8, citing Habakkuk 3:2.
+[^1748]: Ode 4 Irmos of the Canon of the Exaltation, Tone 8, citing Habakkuk 3:2.
 
 [^1749]: Troparion 1 of Ode 4 of the Canon of the Exaltation, recalling Moses sweetening the waters of Marah (Exodus 15:23–25).
 
@@ -3506,7 +3506,7 @@
 
 [^1752]: Troparion 4 of Ode 4 of the Canon of the Exaltation, citing Psalm 18:1 (LXX Ps. 18:1).
 
-[^1753]: Ode 4 Heirmos of the Canon of the Martyrs, Tone 8, citing Habakkuk 3:2.
+[^1753]: Ode 4 Irmos of the Canon of the Martyrs, Tone 8, citing Habakkuk 3:2.
 
 [^1754]: Troparion 1 of Ode 4 of the Canon of the Martyrs, describing their hanging upon the tree and scraping with iron claws.
 
@@ -3516,13 +3516,13 @@
 
 [^1757]: Theotokion of Ode 4 of the Canon of the Martyrs.
 
-[^1758]: Ode 5 Heirmos of the Canon of the Exaltation, Tone 8, praising the thrice-blessed Tree of the Cross.
+[^1758]: Ode 5 Irmos of the Canon of the Exaltation, Tone 8, praising the thrice-blessed Tree of the Cross.
 
 [^1759]: Troparion 2 of Ode 5 of the Canon of the Exaltation, citing Philippians 2:10 on all knee bowing to Christ.
 
 [^1760]: Troparion 3 of Ode 5 of the Canon of the Exaltation, celebrating the illumination of the Gentiles by the Cross.
 
-[^1761]: Ode 5 Heirmos of the Canon of the Martyrs, Tone 8, citing Psalm 42:2 (LXX Ps. 42:2).
+[^1761]: Ode 5 Irmos of the Canon of the Martyrs, Tone 8, citing Psalm 42:2 (LXX Ps. 42:2).
 
 [^1762]: Troparion 1 of Ode 5 of the Canon of the Martyrs, praising their detachment from bodily passions.
 
@@ -3532,13 +3532,13 @@
 
 [^1765]: Theotokion of Ode 5 of the Canon of the Martyrs.
 
-[^1766]: Ode 6 Heirmos of the Canon of the Exaltation, Tone 8, citing Jonah in the belly of the whale (Jonah 2:1–10) as a prefiguration of Christ's Cross and three-day burial.
+[^1766]: Ode 6 Irmos of the Canon of the Exaltation, Tone 8, citing Jonah in the belly of the whale (Jonah 2:1–10) as a prefiguration of Christ's Cross and three-day burial.
 
 [^1767]: Troparion 1 of Ode 6 of the Canon of the Exaltation, referencing Jacob crossing his hands to bless Ephraim and Manasseh (Genesis 48:13–14).
 
 [^1768]: Troparion 2 of Ode 6 of the Canon of the Exaltation, completing the typological interpretation of Jacob blessing the younger son above the elder (Genesis 48:14–19).
 
-[^1769]: Ode 6 Heirmos of the Canon of the Martyrs, Tone 8, citing Psalm 129:1–2 (LXX Ps. 129:1–2).
+[^1769]: Ode 6 Irmos of the Canon of the Martyrs, Tone 8, citing Psalm 129:1–2 (LXX Ps. 129:1–2).
 
 [^1770]: Troparion 1 of Ode 6 of the Canon of the Martyrs, praising their safe navigation across the sea of torments.
 
@@ -3552,7 +3552,7 @@
 
 [^1775]: Ikos of the Exaltation of the Cross, quoting the Apostle Paul caught up to the third heaven (2 Corinthians 12:2–4) and his epistle to the Galatians (Galatians 6:14).
 
-[^1776]: Ode 7 Heirmos of the Canon of the Exaltation, Tone 8, referencing the Three Holy Children in the Babylonian furnace (Daniel 3:1–28).
+[^1776]: Ode 7 Irmos of the Canon of the Exaltation, Tone 8, referencing the Three Holy Children in the Babylonian furnace (Daniel 3:1–28).
 
 [^1777]: Troparion 1 of Ode 7 of the Canon of the Exaltation, contrasting the tasting of the tree in Genesis 3 with salvation through the Tree of the Cross.
 
@@ -3560,7 +3560,7 @@
 
 [^1779]: Troparion 3 of Ode 7 of the Canon of the Exaltation, citing Jacob leaning upon the top of Joseph's staff (Genesis 47:31; Hebrews 11:21).
 
-[^1780]: Ode 7 Heirmos of the Canon of the Martyrs, Tone 8, celebrating the condescension of God in the furnace of Babylon (Daniel 3:24–28).
+[^1780]: Ode 7 Irmos of the Canon of the Martyrs, Tone 8, celebrating the condescension of God in the furnace of Babylon (Daniel 3:24–28).
 
 [^1781]: Troparion 1 of Ode 7 of the Canon of the Martyrs, recounting the torture of St. Dorymedon with red-hot spits and scraping of ribs.
 
@@ -3568,7 +3568,7 @@
 
 [^1783]: Troparion 3 of Ode 7 of the Canon of the Martyrs, addressing the martyric trinity united with the heavenly hosts (Hebrews 12:22).
 
-[^1784]: Ode 8 Heirmos of the Canon of the Exaltation, Tone 8, praising the Holy Trinity and the Holy Spirit Who gives life unto all.
+[^1784]: Ode 8 Irmos of the Canon of the Exaltation, Tone 8, praising the Holy Trinity and the Holy Spirit Who gives life unto all.
 
 [^1785]: Troparion 1 of Ode 8 of the Canon of the Exaltation, celebrating the recall of the earthborn through the Cross of Christ.
 
@@ -3576,7 +3576,7 @@
 
 [^1787]: Troparion 3 of Ode 8 of the Canon of the Exaltation, citing Psalm 67:31 (LXX Ps. 67:31) on scattering the nations that delight in war.
 
-[^1788]: Ode 8 Heirmos of the Canon of the Martyrs, Tone 8, referencing King Nebuchadnezzar kindling the furnace sevenfold in Babylon (Daniel 3:19).
+[^1788]: Ode 8 Irmos of the Canon of the Martyrs, Tone 8, referencing King Nebuchadnezzar kindling the furnace sevenfold in Babylon (Daniel 3:19).
 
 [^1789]: Troparion 1 of Ode 8 of the Canon of the Martyrs, describing their martyric nakedness and citing Psalm 108:29 (LXX Ps. 108:29).
 
@@ -3586,13 +3586,13 @@
 
 [^1792]: Theotokion of Ode 8 of the Canon of the Martyrs, praising the Virgin Mother of God.
 
-[^1793]: Ode 9 Heirmos of the Canon of the Exaltation, Tone 8, venerating the Theotokos as the mystical paradise wherein the Tree of the Cross was planted (Genesis 2:9).
+[^1793]: Ode 9 Irmos of the Canon of the Exaltation, Tone 8, venerating the Theotokos as the mystical paradise wherein the Tree of the Cross was planted (Genesis 2:9).
 
 [^1794]: Troparion 1 of Ode 9 of the Canon of the Exaltation, citing Psalm 95:12 (LXX Ps. 95:12): "Then shall all the trees of the wood rejoice."
 
 [^1795]: Troparion 2 of Ode 9 of the Canon of the Exaltation, citing Psalm 74:10 (LXX Ps. 74:10): "All the horns of the wicked will I break."
 
-[^1796]: Ode 9 Heirmos of the Canon of the Martyrs, Tone 8, citing 1 Timothy 3:16 on God manifested in the flesh.
+[^1796]: Ode 9 Irmos of the Canon of the Martyrs, Tone 8, citing 1 Timothy 3:16 on God manifested in the flesh.
 
 [^1797]: Troparion 1 of Ode 9 of the Canon of the Martyrs, commemorating the preservation of the saints before wild beasts in the arena.
 
@@ -3652,7 +3652,7 @@
 
 [^1825]: Matins Sessional Hymn after the Second Kathisma, Tone 8, Podoben: "He is risen from the dead," contrasting the tree of knowledge in Eden (Genesis 2:9) with the Tree of the Cross (Psalm 73:12; LXX Ps. 73:12).
 
-[^1826]: Ode 1 Heirmos of the Canon of the Exaltation of the Cross, Tone 8, composed by St. Cosmas the Melodist, referencing Moses parting the Red Sea with his rod (Exodus 14:21–28).
+[^1826]: Ode 1 Irmos of the Canon of the Exaltation of the Cross, Tone 8, composed by St. Cosmas the Melodist, referencing Moses parting the Red Sea with his rod (Exodus 14:21–28).
 
 [^1827]: Troparion 1 of Ode 1 of the Canon of the Exaltation, commencing on leaf p262 and concluding on leaf p263, referencing Moses' cruciform prayer against Amalek (Exodus 17:11–12).
 
@@ -3662,7 +3662,7 @@
 
 [^1830]: Heading and acrostic of the Canon of the Holy Great-martyr Eustathius, Tone 4, composed by St. Theophanes the Branded.
 
-[^1831]: Ode 1 Heirmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, referencing the crossing of the Red Sea and Moses' victory over Amalek (Exodus 14:21–22; 17:11–12).
+[^1831]: Ode 1 Irmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, referencing the crossing of the Red Sea and Moses' victory over Amalek (Exodus 14:21–22; 17:11–12).
 
 [^1832]: Troparion 1 of Ode 1 of the Canon of the Saint, invoking St. Eustathius to calm the hymnographer's passions.
 
@@ -3672,13 +3672,13 @@
 
 [^1835]: Theotokion of Ode 1 of the Canon of the Saint, praising the Virgin Mother of God.
 
-[^1836]: Ode 3 Heirmos of the Canon of the Exaltation of the Cross, Tone 8, referencing Aaron's rod budding as a type of the Cross (Numbers 17:1–8) and the fruitful Church (Isaiah 54:1; Galatians 4:27).
+[^1836]: Ode 3 Irmos of the Canon of the Exaltation of the Cross, Tone 8, referencing Aaron's rod budding as a type of the Cross (Numbers 17:1–8) and the fruitful Church (Isaiah 54:1; Galatians 4:27).
 
 [^1837]: Troparion 1 of Ode 3 of the Canon of the Exaltation, citing Moses striking the rock in the wilderness (Exodus 17:6; Numbers 20:11).
 
 [^1838]: Troparion 2 of Ode 3 of the Canon of the Exaltation, concluding from leaf p263, citing John 19:34.
 
-[^1839]: Ode 3 Heirmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, quoting 1 Samuel 2:2 (LXX 1 Kings 2:2).
+[^1839]: Ode 3 Irmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, quoting 1 Samuel 2:2 (LXX 1 Kings 2:2).
 
 [^1840]: Troparion 1 of Ode 3 of the Canon of the Saint, praising his steadfast endurance under severe affliction.
 
@@ -3696,7 +3696,7 @@
 
 [^1847]: Festal Sessional Hymn after Ode 3, Tone 8, concluding from leaf p264, recounting Empress Helen's exhortation to Emperor Constantine.
 
-[^1848]: Ode 4 Heirmos of the Canon of the Exaltation, Tone 8, citing Habakkuk 3:2.
+[^1848]: Ode 4 Irmos of the Canon of the Exaltation, Tone 8, citing Habakkuk 3:2.
 
 [^1849]: Troparion 1 of Ode 4 of the Canon of the Exaltation, recalling Moses sweetening the waters of Marah (Exodus 15:23–25).
 
@@ -3706,7 +3706,7 @@
 
 [^1852]: Troparion 4 of Ode 4 of the Canon of the Exaltation, citing Psalm 18:1 (LXX Ps. 18:1).
 
-[^1853]: Ode 4 Heirmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, citing Habakkuk 3:11 on the sun standing in its course.
+[^1853]: Ode 4 Irmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, citing Habakkuk 3:11 on the sun standing in its course.
 
 [^1854]: Troparion 1 of Ode 4 of the Canon of the Saint, commemorating St. Theopiste preserved in chastity during her captivity.
 
@@ -3716,7 +3716,7 @@
 
 [^1857]: Theotokion of Ode 4 of the Canon of the Saint, addressing the Ever-Virgin Theotokos.
 
-[^1858]: Ode 5 Heirmos of the Canon of the Exaltation, Tone 8, praising the thrice-blessed Tree of the Cross.
+[^1858]: Ode 5 Irmos of the Canon of the Exaltation, Tone 8, praising the thrice-blessed Tree of the Cross.
 
 [^1859]: Troparion 1 of Ode 5 of the Canon of the Exaltation, concluding from leaf p265, referencing the cherubim guarding Eden with a flaming sword (Genesis 3:24).
 
@@ -3724,7 +3724,7 @@
 
 [^1861]: Troparion 3 of Ode 5 of the Canon of the Exaltation, celebrating the illumination of the Gentiles by the Cross.
 
-[^1862]: Ode 5 Heirmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, citing John 12:46 on Christ coming as a light into the world.
+[^1862]: Ode 5 Irmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, citing John 12:46 on Christ coming as a light into the world.
 
 [^1863]: Troparion 1 of Ode 5 of the Canon of the Saint, comparing St. Eustathius' blamelessness and patience to Job (Job 1:1).
 
@@ -3732,13 +3732,13 @@
 
 [^1865]: Theotokion of Ode 5 of the Canon of the Saint, invoking the Virgin Mary to heal the soul's affliction.
 
-[^1866]: Ode 6 Heirmos of the Canon of the Exaltation, Tone 8, citing Jonah in the belly of the whale (Jonah 2:1–10) as a prefiguration of Christ's Cross and three-day burial.
+[^1866]: Ode 6 Irmos of the Canon of the Exaltation, Tone 8, citing Jonah in the belly of the whale (Jonah 2:1–10) as a prefiguration of Christ's Cross and three-day burial.
 
 [^1867]: Troparion 1 of Ode 6 of the Canon of the Exaltation, referencing Jacob crossing his hands to bless Ephraim and Manasseh (Genesis 48:13–14).
 
 [^1868]: Troparion 2 of Ode 6 of the Canon of the Exaltation, completing the typological interpretation of Jacob blessing the younger son above the elder (Genesis 48:14–19).
 
-[^1869]: Ode 6 Heirmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, citing Jonah 2:9 and John 19:34.
+[^1869]: Ode 6 Irmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, citing Jonah 2:9 and John 19:34.
 
 [^1870]: Troparion 1 of Ode 6 of the Canon of the Saint, praising St. Eustathius adorned with the royal purple of his blood.
 
@@ -3750,7 +3750,7 @@
 
 [^1874]: Ikos of the Holy Great-martyr Eustathius, invoking Christ to inspire praise for the holy passion-bearer.
 
-[^1875]: Ode 7 Heirmos of the Canon of the Exaltation, Tone 8, referencing the Three Holy Children in the Babylonian furnace (Daniel 3:1–28).
+[^1875]: Ode 7 Irmos of the Canon of the Exaltation, Tone 8, referencing the Three Holy Children in the Babylonian furnace (Daniel 3:1–28).
 
 [^1876]: Troparion 1 of Ode 7 of the Canon of the Exaltation, contrasting the tasting of the tree in Genesis 3 with salvation through the Tree of the Cross.
 
@@ -3758,7 +3758,7 @@
 
 [^1878]: Troparion 3 of Ode 7 of the Canon of the Exaltation, concluding from leaf p267, citing Jacob leaning upon the top of Joseph's staff (Genesis 47:31; Hebrews 11:21).
 
-[^1879]: Ode 7 Heirmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, quoting Daniel 3:52.
+[^1879]: Ode 7 Irmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, quoting Daniel 3:52.
 
 [^1880]: Troparion 1 of Ode 7 of the Canon of the Saint, commemorating the martyrdom of St. Eustathius, St. Theopiste, and their sons inside the red-hot brazen bull under Emperor Hadrian.
 
@@ -3766,7 +3766,7 @@
 
 [^1882]: Theotokion of Ode 7 of the Canon of the Saint, addressing the Theotokos higher than the heavenly powers.
 
-[^1883]: Ode 8 Heirmos of the Canon of the Exaltation, Tone 8, praising the Holy Trinity and the Holy Spirit Who gives life unto all.
+[^1883]: Ode 8 Irmos of the Canon of the Exaltation, Tone 8, praising the Holy Trinity and the Holy Spirit Who gives life unto all.
 
 [^1884]: Troparion 1 of Ode 8 of the Canon of the Exaltation, celebrating the recall of the earthborn through the Cross of Christ.
 
@@ -3774,7 +3774,7 @@
 
 [^1886]: Troparion 3 of Ode 8 of the Canon of the Exaltation, citing Psalm 67:31 (LXX Ps. 67:31) on scattering the nations that delight in war.
 
-[^1887]: Ode 8 Heirmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, citing Daniel in the lions' den (Daniel 6:16–22) and the Three Children in the furnace (Daniel 3:19–27; Song of the Three Children 1:35).
+[^1887]: Ode 8 Irmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, citing Daniel in the lions' den (Daniel 6:16–22) and the Three Children in the furnace (Daniel 3:19–27; Song of the Three Children 1:35).
 
 [^1888]: Troparion 1 of Ode 8 of the Canon of the Saint, praising the four martyrs as a harmonious choir of true witnesses.
 
@@ -3784,7 +3784,7 @@
 
 [^1891]: Theotokion of Ode 8 of the Canon of the Saint, citing the prophecy of the rod from the root of Jesse (Isaiah 11:1).
 
-[^1892]: Ode 9 Heirmos of the Canon of the Exaltation, Tone 8, venerating the Theotokos through whom the ancestral curse of Genesis 3 was undone.
+[^1892]: Ode 9 Irmos of the Canon of the Exaltation, Tone 8, venerating the Theotokos through whom the ancestral curse of Genesis 3 was undone.
 
 [^1893]: Troparion 1 of Ode 9 of the Canon of the Exaltation, citing the sweetening of the waters of Marah (Exodus 15:23–25) as a type of the Cross.
 
@@ -3792,7 +3792,7 @@
 
 [^1895]: Troparion 3 of Ode 9 of the Canon of the Exaltation, commemorating the vision of the radiant Cross in the sky granted to Emperor Constantine.
 
-[^1896]: Ode 9 Heirmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, citing Daniel 2:34, 45 on the stone cut out of the mountain without hands.
+[^1896]: Ode 9 Irmos of the Canon of the Holy Great-martyr Eustathius, Tone 4, citing Daniel 2:34, 45 on the stone cut out of the mountain without hands.
 
 [^1897]: Troparion 1 of Ode 9 of the Canon of the Saint, concluding from leaf p269, invoking St. Eustathius' intercession before the Trinity.
 
@@ -3836,7 +3836,7 @@
 
 [^1917]: Rubrics governing the occurrence of the Apodosis on a Saturday, specifying the chanting of the Resurrection Dogmatic Theotokion of the Tone at the entrance of Vespers.
 
-[^1918]: Heirmoi of Ode 9 of the two festal canons of the Exaltation of the Cross: the first canon composed by St. Cosmas the Melodist (*Та́инъ є҆сѝ бцⷣе ра́й*), and the second canon by St. John Damascene (*Снѣ́дїю дре́ва*).
+[^1918]: Irmoi of Ode 9 of the two festal canons of the Exaltation of the Cross: the first canon composed by St. Cosmas the Melodist (*Та́инъ є҆сѝ бцⷣе ра́й*), and the second canon by St. John Damascene (*Снѣ́дїю дре́ва*).
 
 [^1919]: At the Liturgy on the Apodosis, the ninth ode of the festal canon is appointed for the Beatitudes on 8; the ordinary readings of the day (epistle and gospel) are read.
 
@@ -3854,7 +3854,7 @@
 
 [^1926]: Typikon rule governing the polyeleos on all Sundays from the autumn equinox until December 20 (the Forefeast of the Nativity).
 
-[^1927]: Prescriptions for the Katavasia: beginning on September 22, the Heirmoi of the Annunciation Canon (*Ѿве́рзꙋ оу҆́ста моѧ̑* / *I shall open my mouth*) are chanted until the Forefeast of the Entry of the Theotokos (November 20/21).
+[^1927]: Prescriptions for the Katavasia: beginning on September 22, the Irmoi of the Annunciation Canon (*Ѿве́рзꙋ оу҆́ста моѧ̑* / *I shall open my mouth*) are chanted until the Forefeast of the Entry of the Theotokos (November 20/21).
 
 [^1928]: September 22 commemorates: (1) St. Phocas, Hieromartyr and Bishop of Sinope (d. 117); (2) the holy Prophet Jonah (8th c. BC); (3) St. Jonah the Presbyter (9th c.), father of the iconodules St. Theophanes the Hymnographer and St. Theodore the Branded (*Graptoi*); and (4) St. Quadratus of the Seventy (transferred from Sept. 21).
 
@@ -3874,7 +3874,7 @@
 
 [^1936]: The joint canon for the Prophet Jonah and the Venerable Jonah the Presbyter is transferred to Compline because the Apostle Quadratus and Hieromartyr Phocas occupy the primary offices of Vespers and Matins.
 
-[^1937]: Heirmos of Ode 1, Tone 2, celebrating the overthrow of Pharaoh in the Red Sea (Ex. 15:1–19).
+[^1937]: Irmos of Ode 1, Tone 2, celebrating the overthrow of Pharaoh in the Red Sea (Ex. 15:1–19).
 
 [^1938]: Allusion to the mission of the Prophet Jonah to Nineveh (Jonah 3:1–10).
 
@@ -3882,7 +3882,7 @@
 
 [^1940]: Christ as the Sun of Righteousness (Mal. 4:2), invisible in His divinity before the ages, yet circumscribed according to His human nature in the Incarnation.
 
-[^1941]: Ode 3 Heirmos, based on the Prayer of Hannah (1 Sam. 2:1–2 LXX / 1 Kings 2:1–2).
+[^1941]: Ode 3 Irmos, based on the Prayer of Hannah (1 Sam. 2:1–2 LXX / 1 Kings 2:1–2).
 
 [^1942]: Jonah's reluctance to preach to Nineveh stemmed patristically from his prophetic foreknowledge that the Gentiles would accept repentance while Israel would reject it, provoking his sorrow.
 
@@ -3890,7 +3890,7 @@
 
 [^1944]: St. Jonah consecrated his two sons, Theophanes and Theodore, to the service of Christ and the monastic life in the Lavra of St. Sabbas.
 
-[^1945]: Ode 4 Heirmos, based on the Prayer of Habakkuk (Hab. 3:2–19 LXX).
+[^1945]: Ode 4 Irmos, based on the Prayer of Habakkuk (Hab. 3:2–19 LXX).
 
 [^1946]: Jonah 1:17 (2:1 LXX) and Matt. 12:40: the three days and three nights in the belly of the whale as a type of the three-day burial and Resurrection of Christ.
 
@@ -3898,7 +3898,7 @@
 
 [^1948]: Commending St. Jonah's hospitality (Gen. 18:1–8) and his transition from the married priesthood to the monastic life with his sons.
 
-[^1949]: Ode 5 Heirmos, based on the Prayer of Isaiah (Isa. 26:9–20).
+[^1949]: Ode 5 Irmos, based on the Prayer of Isaiah (Isa. 26:9–20).
 
 [^1950]: Typological fulfillment of Jonah's three days in Christ's entombed body in the stone sepulchre (Matt. 12:40; 27:60).
 
@@ -3908,7 +3908,7 @@
 
 [^1953]: Chalcedonian Christological confession of the one Hypostasis in two essences (natures) born of the Virgin Mary.
 
-[^1954]: Ode 6 Heirmos, based on the Prayer of Jonah from the belly of the fish (Jonah 2:1–9 LXX).
+[^1954]: Ode 6 Irmos, based on the Prayer of Jonah from the belly of the fish (Jonah 2:1–9 LXX).
 
 [^1955]: Deliverance from the spiritual sea monster (the devil/serpent) patterned after Jonah's miraculous preservation.
 
@@ -3918,7 +3918,7 @@
 
 [^1958]: Sessional Hymn, Tone 4, Podoben *Speedily anticipate* (Ско́рѡ предварѝ), drawing directly on Jonah 2:6 (2:7 LXX): 'Let my life ascend from corruption, O Lord my God.'
 
-[^1959]: Ode 7 Heirmos, based on the Prayer of the Three Holy Youths in the Babylonian furnace (Dan. 3:26–45).
+[^1959]: Ode 7 Irmos, based on the Prayer of the Three Holy Youths in the Babylonian furnace (Dan. 3:26–45).
 
 [^1960]: Jonah 4:6: the Lord God appointed a gourd (plant/vine) to shadow Jonah's head from the fierce sun.
 
@@ -3928,11 +3928,11 @@
 
 [^1963]: The Virgin Mary as the radiant cloud carrying Christ the Sun of Righteousness (cf. Isa. 19:1).
 
-[^1964]: Ode 8 Heirmos, based on the Song of the Three Holy Youths (Dan. 3:52–88).
+[^1964]: Ode 8 Irmos, based on the Song of the Three Holy Youths (Dan. 3:52–88).
 
 [^1965]: Jonah's outstretched hands in the whale's belly forming a cross, prefiguring Christ's Crucifixion and Resurrection (Jonah 2:1–9).
 
-[^1966]: Ode 9 Heirmos, based on the Magnificat and the Benedictus (Luke 1:46–55, 68–79).
+[^1966]: Ode 9 Irmos, based on the Magnificat and the Benedictus (Luke 1:46–55, 68–79).
 
 [^1967]: The sign of the Prophet Jonah as the supreme typological pledge of Christ's third-day Resurrection (Matt. 12:39–40; Luke 11:29–30). The hymnography of Ode 9 continues across the leaf boundary onto fol. 140v (leaf p281).
 
@@ -3954,7 +3954,7 @@
 
 [^1976]: Canon of the holy Apostle Quadratus of the Seventy, Bishop of Athens and Magnesia, composed in Tone 2 with an acrostic.
 
-[^1977]: Ode 1 Heirmos of the Canon of the Apostle, referencing the Exodus through the Red Sea (Exod. 14:21–31).
+[^1977]: Ode 1 Irmos of the Canon of the Apostle, referencing the Exodus through the Red Sea (Exod. 14:21–31).
 
 [^1978]: St. Quadratus presenting his apostolic crown before the King of glory.
 
@@ -3966,7 +3966,7 @@
 
 [^1982]: Canon of the holy Hieromartyr Phocas, Bishop of Sinope, composed by St. Joseph the Hymnographer in Tone 4.
 
-[^1983]: Ode 1 Heirmos of the Canon of the Hieromartyr, drawing on Israel's victory over Amalek through Moses' outstretched arms (Exod. 17:11–12).
+[^1983]: Ode 1 Irmos of the Canon of the Hieromartyr, drawing on Israel's victory over Amalek through Moses' outstretched arms (Exod. 17:11–12).
 
 [^1984]: Invocation of St. Phocas's pastoral and martyric intercession.
 
@@ -3976,7 +3976,7 @@
 
 [^1987]: The Incarnation looses the primal ancestral curse of Adam and Eve.
 
-[^1988]: Ode 3 Heirmos conclusion of the Canon of the Apostle, bridging from fol. 141r (leaf p282) onto fol. 141v (leaf p283).
+[^1988]: Ode 3 Irmos conclusion of the Canon of the Apostle, bridging from fol. 141r (leaf p282) onto fol. 141v (leaf p283).
 
 [^1989]: Miracles wrought by Apostle Quadratus confirming the preaching of the Gospel.
 
@@ -3986,7 +3986,7 @@
 
 [^1992]: The divine fire of the Godhead enclosed within the Virgin's womb without burning her (cf. the Burning Bush, Exod. 3:2).
 
-[^1993]: Ode 3 Heirmos of the Canon of Hieromartyr Phocas, Tone 4.
+[^1993]: Ode 3 Irmos of the Canon of Hieromartyr Phocas, Tone 4.
 
 [^1994]: St. Phocas's healing miracles delivering Sinope from pestilence and demonic delusions.
 
@@ -4014,7 +4014,7 @@
 
 [^2006]: Stavrotheotokion lamenting the Crucified Savior, sung on Wednesday or Friday.
 
-[^2007]: Ode 4 Heirmos of the Canon of Apostle Quadratus, based on the prophetic prayer of Habakkuk (Hab. 3:2 LXX).
+[^2007]: Ode 4 Irmos of the Canon of Apostle Quadratus, based on the prophetic prayer of Habakkuk (Hab. 3:2 LXX).
 
 [^2008]: Metaphor of apostolic asceticism: cultivating the heart and uprooting vices with the sickle of divine words.
 
@@ -4026,7 +4026,7 @@
 
 [^2012]: The Word of God taking flesh from the all-pure blood of the Virgin Mary to renew fallen human nature.
 
-[^2013]: Ode 4 Heirmos of the Canon of Hieromartyr Phocas, Tone 4, based on Habakkuk 3:11.
+[^2013]: Ode 4 Irmos of the Canon of Hieromartyr Phocas, Tone 4, based on Habakkuk 3:11.
 
 [^2014]: Conclusion of the first troparion of Ode 4 for St. Phocas, bridging from fol. 142r (leaf p284) onto fol. 142v (leaf p285).
 
@@ -4034,7 +4034,7 @@
 
 [^2016]: St. Phocas as the celestial patron and haven of mariners and seafarers across the Black Sea and Mediterranean.
 
-[^2017]: Ode 5 Heirmos of the Canon of the Apostle, based on Isaiah 26:9.
+[^2017]: Ode 5 Irmos of the Canon of the Apostle, based on Isaiah 26:9.
 
 [^2018]: Christ purifying defiled souls through the apostolic preaching and intercessions of St. Quadratus.
 
@@ -4044,7 +4044,7 @@
 
 [^2021]: The orthodox confession of Christ existing in two natures, begotten of the Father before the ages and born of the Virgin in time.
 
-[^2022]: Ode 5 Heirmos of the Canon of Hieromartyr Phocas, Tone 4, based on John 8:12 and 12:46.
+[^2022]: Ode 5 Irmos of the Canon of Hieromartyr Phocas, Tone 4, based on John 8:12 and 12:46.
 
 [^2023]: St. Phocas treading the steep path of martyrdom according to the divine will.
 
@@ -4054,7 +4054,7 @@
 
 [^2026]: Conclusion of the Ode 5 Theotokion of St. Phocas, bridging from fol. 142v (leaf p285) onto fol. 143r (leaf p286); cf. Proverbs 9:1.
 
-[^2027]: Ode 6 Heirmos of the Canon of the Apostle, based on Jonah 2:2.
+[^2027]: Ode 6 Irmos of the Canon of the Apostle, based on Jonah 2:2.
 
 [^2028]: Apostle Quadratus as a mystical heaven proclaiming the glory of God (Ps. 18:2 LXX).
 
@@ -4064,7 +4064,7 @@
 
 [^2031]: The Mother of God revealed as a living, earthly heaven through whom divine light illumined humanity.
 
-[^2032]: Ode 6 Heirmos of the Canon of Hieromartyr Phocas, Tone 4, based on Jonah 2:9.
+[^2032]: Ode 6 Irmos of the Canon of Hieromartyr Phocas, Tone 4, based on Jonah 2:9.
 
 [^2033]: St. Phocas quenching the sea of heathenism and pouring out spiritual healings upon believers.
 
@@ -4080,7 +4080,7 @@
 
 [^2039]: Conclusion of the Ikos of Apostle Quadratus, bridging from fol. 143r (leaf p286) onto fol. 143v (leaf p287).
 
-[^2040]: Ode 7 Heirmos of the Canon of the Apostle, based on Daniel 3:1–23.
+[^2040]: Ode 7 Irmos of the Canon of the Apostle, based on Daniel 3:1–23.
 
 [^2041]: Apostle Quadratus elevating his spiritual flock above demonic affliction through theology.
 
@@ -4090,7 +4090,7 @@
 
 [^2044]: Theotokion honoring the Mother of God through whom the curse of Eve was repealed.
 
-[^2045]: Ode 7 Heirmos of the Canon of Hieromartyr Phocas, Tone 4, based on the Song of the Three Children.
+[^2045]: Ode 7 Irmos of the Canon of Hieromartyr Phocas, Tone 4, based on the Song of the Three Children.
 
 [^2046]: St. Phocas willingly offering himself like a spotless lamb to Christ the Good Shepherd.
 
@@ -4100,7 +4100,7 @@
 
 [^2049]: Supplication to the Theotokos for the renewal and restoration of a soul battered by sin.
 
-[^2050]: Ode 8 Heirmos of the Canon of the Apostle, based on the Song of the Three Holy Youths (Dan. 3:52–88).
+[^2050]: Ode 8 Irmos of the Canon of the Apostle, based on the Song of the Three Holy Youths (Dan. 3:52–88).
 
 [^2051]: Quadratus standing firmly upon Christ, the spiritual Rock (cf. 1 Cor. 10:4).
 
@@ -4110,7 +4110,7 @@
 
 [^2054]: The ancient Old Testament prophecies prefiguring the Divine Maternity of the Virgin Mary.
 
-[^2055]: Ode 8 Heirmos of the Canon of Hieromartyr Phocas, Tone 4, based on Daniel 6:22 and Daniel 3.
+[^2055]: Ode 8 Irmos of the Canon of Hieromartyr Phocas, Tone 4, based on Daniel 6:22 and Daniel 3.
 
 [^2056]: St. Phocas's pastoral eloquence reclaiming sinners ensnared by the primordial serpent (Satan); cf. Psalm 44:3 (LXX).
 
@@ -4122,7 +4122,7 @@
 
 [^2060]: Old Testament tabernacle typology applied to the Mother of God (Exod. 25:31–40; Heb. 9:1–5).
 
-[^2061]: Ode 9 Heirmos of the Canon of Apostle Quadratus, praising the Incarnation of God the Word.
+[^2061]: Ode 9 Irmos of the Canon of Apostle Quadratus, praising the Incarnation of God the Word.
 
 [^2062]: Apostle Quadratus interceding for universal peace before the throne of Christ.
 
@@ -4132,7 +4132,7 @@
 
 [^2065]: Eschatological prayer to Christ through the intercessions of the Theotokos, apostles, prophets, and martyrs (cf. Ps. 6:2 LXX).
 
-[^2066]: Ode 9 Heirmos of the Canon of Hieromartyr Phocas, Tone 4, based on Daniel 2:34, 45 (the uncut stone cut out from the mountain).
+[^2066]: Ode 9 Irmos of the Canon of Hieromartyr Phocas, Tone 4, based on Daniel 2:34, 45 (the uncut stone cut out from the mountain).
 
 [^2067]: Liturgical invitation to praise the memory of St. Phocas the bishop and shepherd.
 
@@ -4178,31 +4178,31 @@
 
 [^2088]: Cf. Luke 1:41–44.
 
-[^2089]: Heirmos of Ode 1, Canon of the Forerunner, Tone 6, by St. John of Damascus (referencing Exod. 14:21–31).
+[^2089]: Irmos of Ode 1, Canon of the Forerunner, Tone 6, by St. John of Damascus (referencing Exod. 14:21–31).
 
 [^2090]: Katavasia of the Theotokos, Tone 4 (Opening of the Akathist Canon).
 
-[^2091]: Heirmos of Ode 3, Canon of the Forerunner, Tone 6 (referencing 1 Sam. 2:1–2, LXX 1 Kings 2:1–2).
+[^2091]: Irmos of Ode 3, Canon of the Forerunner, Tone 6 (referencing 1 Sam. 2:1–2, LXX 1 Kings 2:1–2).
 
 [^2092]: Cf. Matthew 3:10 and Luke 3:9.
 
-[^2093]: Heirmos of Ode 4, Canon of the Forerunner, Tone 6 (referencing Habakkuk 3:2).
+[^2093]: Irmos of Ode 4, Canon of the Forerunner, Tone 6 (referencing Habakkuk 3:2).
 
-[^2094]: Heirmos of Ode 5, Canon of the Forerunner, Tone 6 (referencing Isaiah 26:9).
+[^2094]: Irmos of Ode 5, Canon of the Forerunner, Tone 6 (referencing Isaiah 26:9).
 
-[^2095]: Heirmos of Ode 6, Canon of the Forerunner, Tone 6 (referencing Jonah 2:2–9).
+[^2095]: Irmos of Ode 6, Canon of the Forerunner, Tone 6 (referencing Jonah 2:2–9).
 
 [^2096]: Luke 1:18–20.
 
 [^2097]: Cf. Luke 1:8–17.
 
-[^2098]: Heirmos of Ode 7, Canon of the Forerunner, Tone 6 (referencing Daniel 3:49–50).
+[^2098]: Irmos of Ode 7, Canon of the Forerunner, Tone 6 (referencing Daniel 3:49–50).
 
 [^2099]: Slavonic: *Оу҆́нѣ є҆лїсаве́ти примѣша́ласѧ* (*Uně Elisaveti priměshalasya*), an archaic rendering reflecting the Greek poetic diction.
 
-[^2100]: Heirmos of Ode 8, Canon of the Forerunner, Tone 6 (referencing Daniel 3 and 1 Kings 18:38, LXX 3 Kings 18:38).
+[^2100]: Irmos of Ode 8, Canon of the Forerunner, Tone 6 (referencing Daniel 3 and 1 Kings 18:38, LXX 3 Kings 18:38).
 
-[^2101]: Heirmos of Ode 9, Canon of the Forerunner, Tone 6.
+[^2101]: Irmos of Ode 9, Canon of the Forerunner, Tone 6.
 
 [^2102]: Theotokion at the Praises, affirming the perpetual virginity of the Theotokos before, in, and after childbearing.
 
@@ -4232,25 +4232,25 @@
 
 [^2115]: Canon of St. Thekla, Tone 8, composed by St. John the Monk (John Damascene).
 
-[^2116]: Heirmos of Ode 1, Canon of St. Thekla, Tone 8 (referencing Exod. 15:1–19).
+[^2116]: Irmos of Ode 1, Canon of St. Thekla, Tone 8 (referencing Exod. 15:1–19).
 
-[^2117]: Heirmos of Ode 3, Canon of St. Thekla, Tone 8.
+[^2117]: Irmos of Ode 3, Canon of St. Thekla, Tone 8.
 
 [^2118]: An allusion to the *Acts of Paul and Thekla*, wherein Thekla's mother, Theocleia, sought in vain to dissuade her daughter from embracing Christian virginity and following the Apostle Paul.
 
 [^2119]: Kontakion of St. Thekla, Tone 8. The reference to taming the fury of the bull reflects the episode in the arena of Antioch of Pisidia, where wild bulls and fierce beasts were loosed against her.
 
-[^2120]: Heirmos of Ode 4, Canon of St. Thekla, Tone 8 (referencing Habakkuk 3:2).
+[^2120]: Irmos of Ode 4, Canon of St. Thekla, Tone 8 (referencing Habakkuk 3:2).
 
 [^2121]: Thamyris was the wealthy pagan suitor of Iconium to whom Thekla was betrothed prior to her conversion by St. Paul.
 
 [^2122]: Malachi 4:2 (LXX 3:20). The printed Slavonic has the typographical omission of *сѡ́лнце* (*Solntse*, "Sun"), reading *родила̀ єсѝ пра́вды* (*rodila esi pravdy*, "[hast borne the Sun] of righteousness").
 
-[^2123]: Heirmos of Ode 5, Canon of St. Thekla, Tone 8 (referencing Isaiah 26:9).
+[^2123]: Irmos of Ode 5, Canon of St. Thekla, Tone 8 (referencing Isaiah 26:9).
 
 [^2124]: An allusion to the miracle recorded in the *Acts of Paul and Thekla*: when Thekla was placed upon the pyre to be burned alive, a sudden storm cloud appeared, and rain and hail quenched the flames while preserving the martyr unhurt.
 
-[^2125]: Heirmos of Ode 6, Canon of St. Thekla, Tone 8 (referencing Jonah 2:2–9).
+[^2125]: Irmos of Ode 6, Canon of St. Thekla, Tone 8 (referencing Jonah 2:2–9).
 
 [^2126]: Reference to Thekla bribing the prison guards with her gold bracelets and silver mirror to enter Paul's dungeon by night and listen to his instruction.
 
@@ -4258,13 +4258,13 @@
 
 [^2128]: Second Kontakion of St. Thekla, Tone 2.
 
-[^2129]: Heirmos of Ode 7, Canon of St. Thekla, Tone 8 (referencing Daniel 3).
+[^2129]: Irmos of Ode 7, Canon of St. Thekla, Tone 8 (referencing Daniel 3).
 
 [^2130]: Isaiah 11:1.
 
-[^2131]: Heirmos of Ode 8, Canon of St. Thekla, Tone 8 (referencing Daniel 3).
+[^2131]: Irmos of Ode 8, Canon of St. Thekla, Tone 8 (referencing Daniel 3).
 
-[^2132]: Heirmos of Ode 9, Canon of St. Thekla, Tone 8.
+[^2132]: Irmos of Ode 9, Canon of St. Thekla, Tone 8.
 
 [^2133]: Slavonic *вѣ́жливѣ* (*vězhlivě*, "reverently" / "courteously"). The miracle refers to the rock opening to shelter Thekla when pursued by pagan men in Seleucia.
 
@@ -4302,31 +4302,31 @@
 
 [^2150]: Canon of St. Euphrosyne, Tone 5, composed by St. Joseph the Hymnographer (9th century), bearing the acrostic: *Ποθοῦσαν ᾄσμασιν ὑμνῶ σε τὴν εὔφρονα* ("With songs I praise thee who art worthy of gladness").
 
-[^2151]: Heirmos of Ode 1, Canon of St. Euphrosyne, Tone 5 (referencing Exod. 15:1–19).
+[^2151]: Irmos of Ode 1, Canon of St. Euphrosyne, Tone 5 (referencing Exod. 15:1–19).
 
-[^2152]: Heirmos of Ode 3, Canon of St. Euphrosyne, Tone 5 (referencing Job 26:7).
+[^2152]: Irmos of Ode 3, Canon of St. Euphrosyne, Tone 5 (referencing Job 26:7).
 
-[^2153]: Heirmos of Ode 4, Canon of St. Euphrosyne, Tone 5 (referencing Habakkuk 3:2).
+[^2153]: Irmos of Ode 4, Canon of St. Euphrosyne, Tone 5 (referencing Habakkuk 3:2).
 
 [^2154]: Psalm 91:13 (LXX 91:12).
 
 [^2155]: Slavonic typographical error: the printed text reads *и҆з̾ два̀ ро́ждшагѡся* (*iz dva rozhdshagosya*), an obvious erratum for *и҆з̾ дв҃ы ро́ждшагѡся* (*iz Dvy rozhdshagosya*, "of Him Who was born of the Virgin").
 
-[^2156]: Heirmos of Ode 5, Canon of St. Euphrosyne, Tone 5 (referencing Psalm 103:2, LXX).
+[^2156]: Irmos of Ode 5, Canon of St. Euphrosyne, Tone 5 (referencing Psalm 103:2, LXX).
 
 [^2157]: Slavonic: *ꙗ҆́кѡ ка́мень смара́гдъ* (*yako kamen' smaragd*, "like an emerald stone"), a direct play on her assumed monastic name *Smaragdus*.
 
-[^2158]: Ode 6 Heirmos: Неистовствꙋ́ющееся бꙋ́рею (Raging with a soulish storm). Cf. Heirmologion, Tone 5, Ode 6.
+[^2158]: Ode 6 Irmos: Неистовствꙋ́ющееся бꙋ́рею (Raging with a soulish storm). Cf. Irmologion, Tone 5, Ode 6.
 
 [^2159]: Kontakion of St. Euphrosyne, Tone 2. Podoben: Вы́шнихъ и҆щѧ̀ (Seeking the highest).
 
-[^2160]: Ode 7 Heirmos: Превозноси́мый ѻ҆тце́въ гдⷭ҇ь (The supremely exalted Lord of the fathers). Cf. Song of the Three Holy Children (Dan. 3:26, 52).
+[^2160]: Ode 7 Irmos: Превозноси́мый ѻ҆тце́въ гдⷭ҇ь (The supremely exalted Lord of the fathers). Cf. Song of the Three Holy Children (Dan. 3:26, 52).
 
 [^2161]: "Light shone forth for thee, his spouse": Church Slavonic тогѡ̀ сопрꙋ́зѣ. The saint, dwelling in disguise in the monastery, lived in spiritual companionship and devotion.
 
-[^2162]: Ode 8 Heirmos: Тебѣ̀ вседѣ́телю, въ пещѝ ѻ҆́троцы (Unto Thee, the Creator of all, the youths in the furnace). Cf. Dan. 3:57ff.
+[^2162]: Ode 8 Irmos: Тебѣ̀ вседѣ́телю, въ пещѝ ѻ҆́троцы (Unto Thee, the Creator of all, the youths in the furnace). Cf. Dan. 3:57ff.
 
-[^2163]: Ode 9 Heirmos: И҆са́їе ликꙋ́й (Rejoice, O Isaiah). Cf. Isa. 7:14, Mt. 1:23.
+[^2163]: Ode 9 Irmos: И҆са́їе ликꙋ́й (Rejoice, O Isaiah). Cf. Isa. 7:14, Mt. 1:23.
 
 [^2164]: Exapostilarion Podoben: Дꙋ́хомъ во ст҃или́щи (By the Spirit in the sanctuary).
 
@@ -4388,7 +4388,7 @@
 
 [^2193]: Matins Gospel reading: John 21:15–25 (Pericope 67).
 
-[^2194]: Ode 1 Heirmos: Во глꙋбинѣ̀ постла̀ и҆ногда̀ (The weapon-bearing power of old overwhelmed). Cf. Exod. 15:1–19; Heirmologion, Tone 2, Ode 1.
+[^2194]: Ode 1 Irmos: Во глꙋбинѣ̀ постла̀ и҆ногда̀ (The weapon-bearing power of old overwhelmed). Cf. Exod. 15:1–19; Irmologion, Tone 2, Ode 1.
 
 [^2195]: Scriptural allusion: Ps. 44:10 LXX ('At Thy right hand stood the queen in a vesture inwoven with gold').
 
@@ -4396,7 +4396,7 @@
 
 [^2197]: The Slavonic acrostic is: *Моле́нїа бж҃е́ственномꙋ таи́нникꙋ несꙋ̀* ("I offer supplications to the divine initiate of mysteries"), corresponding to the Greek: Μέλπω σε θεῖον μύστην ("I hymn thee, O divine initiate of mysteries"), composed by St. Joseph the Hymnographer.
 
-[^2198]: Although rubricated as *И́нъ. Ірмо́съ то́йже* ("Another. The same Heirmos"), this stanza is the first troparion of the apostle, concluding with the refrain of the Heirmos (*въ не́йже оу҆тверди́ся моѐ се́рдце*).
+[^2198]: Although rubricated as *И́нъ. Ірмо́съ то́йже* ("Another. The same Irmos"), this stanza is the first troparion of the apostle, concluding with the refrain of the Irmos (*въ не́йже оу҆тверди́ся моѐ се́рдце*).
 
 [^2199]: The Church Slavonic phrase *исходя́ща из̾ безнача́лнагѡ Ѻ҆ц҃а̀: и почива́юща въ Сн҃ѣ неисхо́днѡ* ("proceeding from the unoriginate Father and abiding in the Son unceasingly") represents the classical patristic pneumatological formula of St. John of Damascus (*De Fide Orthodoxa* I.8) and St. Tarasius of Constantinople, affirming the Father as the sole eternal cause (*aitia*) while asserting the eternal resting and shining forth of the Spirit through the Son.
 
@@ -4554,23 +4554,23 @@
 
 [^2276]: Matins, Canon of the Saint, Stavrotheotokion following the Sessional Hymn: the Virgin's lament beholding Christ hanging willingly upon the Cross.
 
-[^2277]: Matins, Canon of the Saint, Ode 4 Heirmos: Habakkuk's prophetic vision of the Divine Word coming upon a swift cloud (Habakkuk 3:1–19).
+[^2277]: Matins, Canon of the Saint, Ode 4 Irmos: Habakkuk's prophetic vision of the Divine Word coming upon a swift cloud (Habakkuk 3:1–19).
 
-[^2278]: Matins, Canon of the Saint, Ode 5 Heirmos: the prayer of Isaiah for divine illumination and peace (Isaiah 26:9–20).
+[^2278]: Matins, Canon of the Saint, Ode 5 Irmos: the prayer of Isaiah for divine illumination and peace (Isaiah 26:9–20).
 
-[^2279]: Matins, Canon of the Saint, Ode 6 Heirmos: the prayer of the Prophet Jonah from the belly of the sea-monster prefiguring Christ's three-day burial (Jonah 2:1–10).
+[^2279]: Matins, Canon of the Saint, Ode 6 Irmos: the prayer of the Prophet Jonah from the belly of the sea-monster prefiguring Christ's three-day burial (Jonah 2:1–10).
 
 [^2280]: Matins, Canon of the Saint, Ode 6 Troparion: referencing the conversion of the pagan Armenian King Tiridates (Trdat III) the Great, who had sentenced St. Gregory to the pit of Khor Virap and martyred the virgin-martyrs Rhipsime and Gaiana, but was subsequently struck with madness (transformed like a wild boar) until healed and baptized by St. Gregory in 301 AD.
 
 [^2281]: Matins, Kontakion of the Saint, Tone 2, Podoben: "The firm" (Тве́рдыя): honoring St. Gregory as the universal luminary and champion of the truth.
 
-[^2282]: Matins, Canon of the Saint, Ode 7 Heirmos: the Three Holy Children trampling upon the Babylonian furnace flame (Daniel 3:26–45).
+[^2282]: Matins, Canon of the Saint, Ode 7 Irmos: the Three Holy Children trampling upon the Babylonian furnace flame (Daniel 3:26–45).
 
 [^2283]: Matins, Canon of the Saint, Ode 7 Theotokion completion (physical leaf p363, Fol. 181r): the holy virgin-martyrs under St. Rhipsime crowned as victors and brought unto Christ.
 
-[^2284]: Matins, Canon of the Saint, Ode 8 Heirmos: the Song of the Three Children in the Babylonian furnace (Daniel 3:57–88).
+[^2284]: Matins, Canon of the Saint, Ode 8 Irmos: the Song of the Three Children in the Babylonian furnace (Daniel 3:57–88).
 
-[^2285]: Matins, Canon of the Saint, Ode 9 Heirmos: the Magnificat typology contrasting Eve's disobedience with the blessing blossoming through the Virgin's childbearing.
+[^2285]: Matins, Canon of the Saint, Ode 9 Irmos: the Magnificat typology contrasting Eve's disobedience with the blessing blossoming through the Virgin's childbearing.
 
 [^2286]: Matins, Canon of the Saint, Ode 9 Troparion: honoring the steadfast suffering of the holy virgin-martyrs Rhipsime, Gaiana, and their 35 companions martyred in Armenia under King Tiridates.
 

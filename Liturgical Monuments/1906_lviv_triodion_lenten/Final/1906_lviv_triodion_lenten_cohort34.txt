@@ -85,7 +85,7 @@ Having obtained thine invincible mercy in grievous troubles, I am delivered from
 *Canon from the Menaion, and the present Triodion [triode] by Lord Joseph.*  
 *And the biblical canticle is recited.*
 
-*Ode 2, Tone 3. Heirmos:*[^980]  
+*Ode 2, Tone 3. Irmos:*[^980]  
 Give ear, O earth and heaven, and give ear unto my words; for upon earth I will tell the wonders of God.
 
 *Troparia:*  
@@ -101,7 +101,7 @@ Having cast off the rottenness of sin with the salt of divine virtues, O my soul
 *Theotokion:*  
 Christ found rest in Thee, the only Blessed One, and took His flesh from Thee.
 
-*Another Canon, by Lord Theodore, Tone 2. Heirmos: "Give ear, ye people":*[^981]  
+*Another Canon, by Lord Theodore, Tone 2. Irmos: "Give ear, ye people":*[^981]  
 *Troparia:*  
 *Glory to Thee, our God, glory to Thee.*  
 Pure fasting, prayers, tears, contemplation of divine things, and having gathered every other virtue, let us now offer unto the Master Christ!
@@ -118,10 +118,10 @@ Thy childbearing, O Pure One, was awesome; for it is God Who became man, begotte
 *Glory to Thee, our God, glory to Thee.*  
 Thou didst heal the woman with the issue of blood through the touching of the hem of Thy garment, O my Christ; make me also whole from passions, who touch the mercy of Thy pity in faith!
 
-*Heirmos:*  
+*Irmos:*  
 Give ear, ye people, unto the signs of the deeds of My divine power, and thereby understand that I alone am God of all!
 
-*Ode 8, Tone 3. Heirmos: "Incessantly by angels":*[^982]  
+*Ode 8, Tone 3. Irmos: "Incessantly by angels":*[^982]  
 *Troparia:*  
 *Glory to Thee, our God, glory to Thee.*  
 Lying in wait secretly all the days, the all-crafty one seeks to seize me and make me his prey: deliver me from his malice, O Savior, Who didst save Jonah from the whale!
@@ -139,7 +139,7 @@ Ever blinded by the darkening of sin, I cannot comprehend Thy wonders, O Lord: o
 *Theotokion:*  
 With the sprinklings of thy mercies, O undefiled Ever-Virgin, wash away the passionate defilements of my heart, granting me streams of tears that bestow purity and cleansing of soul!
 
-*Another Canon, by Lord Theodore, Tone 2. Heirmos: "Of old Him Who bedewed":*[^983]  
+*Another Canon, by Lord Theodore, Tone 2. Irmos: "Of old Him Who bedewed":*[^983]  
 *Troparia:*  
 *Glory to Thee, our God, glory to Thee.*  
 The fire is not quenched, and the worm, it is said, dies not: fear the threatening, O my soul, well-pleasing Christ! that thou mayest find delight where the dwelling of all those who rejoice is.
@@ -158,10 +158,10 @@ O Mary, called of God, truly the cleansing of the faithful, for from thee remiss
 Open the ears of my soul which have grown deaf, O Christ, and make clear my tongue, as of old Thou didst for him that had an impediment in his speech and was deaf: that giving ear to Thy words I may sing, and praise Thee with my tongue unto ages!
 
 *We praise, we bless, and we worship the Lord, singing and supremely exalting Him unto all ages.*  
-*Heirmos:*  
+*Irmos:*  
 Him Who of old bedewed the Hebrew Children in the flame, and Who as Lord gloriously consumed the Chaldeans therein, let us praise, saying: Bless and supremely exalt Him unto all ages!
 
-*Ode 9, Tone 3. Heirmos: "Thee, the unconsumed":*[^984]  
+*Ode 9, Tone 3. Irmos: "Thee, the unconsumed":*[^984]  
 *Troparia:*  
 *Glory to Thee, our God, glory to Thee.*  
 Bearing in mind the flame of the unquenchable fire, with fervent thought of repentance let us now draw near to the fire, consuming the passions!
@@ -178,7 +178,7 @@ Reflecting upon the fearful judgment-seat, O my all-wretched soul, prepare thy w
 *Theotokion:*  
 My soul, darkened by the blackness of lusts, do thou enlighten, O Pure One who didst bear the Light: that in love and faith I may ever magnify thee!
 
-*Another Canon, by Lord Theodore, Tone 2. Heirmos: "Supernaturally in the flesh":*[^985]  
+*Another Canon, by Lord Theodore, Tone 2. Irmos: "Supernaturally in the flesh":*[^985]  
 *Troparia:*  
 *Glory to Thee, our God, glory to Thee.*  
 Let us present every member of our flesh unto Christ as weapons of righteousness, lifting up, as it is said, holy hands without wrath and disputings!
@@ -195,7 +195,7 @@ As a pure mother thou bearest a child, and as a virgin dost suckle: how dost tho
 *Glory to Thee, our God, glory to Thee.*  
 Heal me, defiled in soul by robber-like passions, O my Christ, pouring out Thy mercy, even as Thou didst unto him that fell into the hands of robbers!
 
-*Heirmos:*  
+*Irmos:*  
 Thee Who didst supernaturally conceive in the womb in the flesh the Word Who before all ages shone forth from the Father, in unceasing hymns do we, the faithful, magnify!
 
 *Exaposteilarion of the tone.*  

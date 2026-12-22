@@ -99,9 +99,9 @@ the Creator and Lord! Therefore the angelic and human race worthily glorify thy 
 *After Psalm 50, Sticheron, Tone 4:*
 Upon a fiery chariot, upon a cloud wast thou taken up, and into a radiant realm wast thou translated, O Elijah the Thesbite, having put to shame the shameful prophets! O thou who by a word didst bind the heavens, so also loose our offenses by thy prayers unto the Lord, and save our souls!
 
-*Canon of the Mother of God with the heirmos on 6, Tone 8: "Having traversed the water..." And of the prophet, two canons on 8.*
+*Canon of the Mother of God with the irmos on 6, Tone 8: "Having traversed the water..." And of the prophet, two canons on 8.*
 *First Canon, Tone 2.*
-*Ode 1. Heirmos:* Let us sing unto the Lord, Who of old guided the people in the sea, and plunged Pharaoh with all his army into it, a song of victory, for He has been glorified!
+*Ode 1. Irmos:* Let us sing unto the Lord, Who of old guided the people in the sea, and plunged Pharaoh with all his army into it, a song of victory, for He has been glorified!
 
 *Troparion 1:* Desiring to see the fire-breathing power of the wonders of Elijah, the strength of the Spirit of the fire-radiant and honorable tongue, we are worthily gathered together!
 
@@ -112,7 +112,7 @@ Upon a fiery chariot, upon a cloud wast thou taken up, and into a radiant realm 
 *Theotokion:* Let us sing unto the Lord Who was born of the Virgin, and Who renewed the world, and for her sake granted us divine life, a song of victory, for He has been glorified!
 
 *Another Canon (Canon 2), the work of the Hieromonk Pachomius. Its acrostic: "I sing praise unto great Elijah."[^472] Tone 8.*
-*Ode 1. Heirmos:* Having traversed the water as on dry land, and having escaped the evil of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!
+*Ode 1. Irmos:* Having traversed the water as on dry land, and having escaped the evil of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!
 
 *Troparion 1:* An instrument didst thou appear, struck by the divine plectrum,[^473] O most marvelous prophet, hymning the all-knowing God
 
@@ -127,7 +127,7 @@ unto the Avenger Who renders righteous vengeance unto all according to their wor
 *Theotokion:* Let us, the faithful, worthily hasten to hymn in songs the Mother of Christ, as having born the Savior of all, Who reigns over life and death!
 
 *Katavasia: "I will open my mouth..."*
-*Ode 3. Heirmos:* Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies; for my spirit rejoiced when singing: There is none holy as our God, and none righteous more than Thee, O Lord!
+*Ode 3. Irmos:* Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies; for my spirit rejoiced when singing: There is none holy as our God, and none righteous more than Thee, O Lord!
 
 *Troparion 1 (Canon 1):* An excellent provider art Thou, O prophet, unto Whom the ravens brought thy food, the only One Who fills every living thing with favor; unto Whom we all cry: Thou art our God, and there is none holy more than Thee, O Lord!
 
@@ -137,7 +137,7 @@ unto the Avenger Who renders righteous vengeance unto all according to their wor
 
 *Theotokion:* Thou alone above all who have lived from of old wast accounted worthy of great things, and things surpassing nature: for God, Whom all creation cannot contain, thou didst receive in thy womb, and didst incarnate. Therefore we all honor thee as Mother of God!
 
-*Another Canon (Canon 2). Ode 3. Heirmos:* O Lord, Maker of the vault of heaven, and Builder of the Church, do Thou establish me in Thy love, O Summit of desire, Confirmation of the faithful, O only Lover of mankind!
+*Another Canon (Canon 2). Ode 3. Irmos:* O Lord, Maker of the vault of heaven, and Builder of the Church, do Thou establish me in Thy love, O Summit of desire, Confirmation of the faithful, O only Lover of mankind!
 
 *Troparion 1:* All dost thou mercifully instruct, O prophet, and all dost thou have mercy upon who with faith flee into thy temple; and they who ask help from thee have by no means failed!
 
@@ -158,7 +158,7 @@ The fountain of wonders, the adornment of the prophets, let us all the faithful 
 *Glory... Both now... Theotokion:*
 Having fallen into manifold temptations from enemies visible and invisible, held fast by the tempest of mine innumerable offenses: and as unto my fervent protection and shelter, O pure one, I flee unto the haven of thy goodness. Therefore, O all-immaculate one, pray fervently unto Him Who was incarnate of thee without seed on behalf of all thy servants, who unceasingly pray unto thee, O all-immaculate Mother of God; ever entreating Him: to grant remission of offenses unto those who worthily hymn thy glory!
 
-*Ode 4. Heirmos:* I heard, O Lord, the report of Thy dispensation, and I glorified Thee, O only Lover of mankind!
+*Ode 4. Irmos:* I heard, O Lord, the report of Thy dispensation, and I glorified Thee, O only Lover of mankind!
 
 *Troparion 1 (Canon 1):* A root-cutter of malice truly didst thou appear, O wise prophet, and a planter of virtue; therefore we call thee blessed!
 
@@ -170,7 +170,7 @@ Having fallen into manifold temptations from enemies visible and invisible, held
 
 *Theotokion:* We pray thee, O pure one, who didst conceive God without seed, ever to pray for thy servants!
 
-*Another Canon (Canon 2). Ode 4. Heirmos:* I heard, O Lord, Thy report, and I was afraid, for by an ineffable counsel, being the ever-existing God, Thou didst come forth from the Virgin, having become incarnate. Glory to Thy condescension, O Christ; glory to Thy power!
+*Another Canon (Canon 2). Ode 4. Irmos:* I heard, O Lord, Thy report, and I was afraid, for by an ineffable counsel, being the ever-existing God, Thou didst come forth from the Virgin, having become incarnate. Glory to Thy condescension, O Christ; glory to Thy power!
 
 *Troparion 1:* The Lord crowned thee as a most wise prophet, and granted thee grace to foretell things to come as though present; therefore now beholding the fulfillment of thy words: with praises
 
@@ -184,7 +184,7 @@ continually do we call thee blessed as a true prophet!
 
 *Theotokion:* Having acquired thee, O cause of our salvation, as our hope and confirmation, and an indestructible wall of salvation, we are delivered from every malice!
 
-*Ode 5. Heirmos:* O Giver of light and Creator of the ages, O Lord, in the light of Thy commandments guide us: for beside Thee we know no other God!
+*Ode 5. Irmos:* O Giver of light and Creator of the ages, O Lord, in the light of Thy commandments guide us: for beside Thee we know no other God!
 
 *Troparion 1 (Canon 1):* The paternal law showed thee forth as an all-true champion, a worker of wonders, turning back the elements of nature, O Elijah, and consuming the soaked sacrifice with waters!
 
@@ -194,7 +194,7 @@ continually do we call thee blessed as a true prophet!
 
 *Theotokion:* Unto thee who didst bear Christ the Creator of all, we cry aloud: Rejoice, O pure one! Rejoice, thou who didst cause the light to shine forth upon us! Rejoice, thou who didst contain the uncontainable God!
 
-*Another Canon (Canon 2). Ode 5. Heirmos:* Why hast Thou cast me off from Thy face, O Light never-setting, and an alien darkness has covered me, the wretched one? But turn me back, and unto the light of Thy commandments direct my ways, I pray Thee!
+*Another Canon (Canon 2). Ode 5. Irmos:* Why hast Thou cast me off from Thy face, O Light never-setting, and an alien darkness has covered me, the wretched one? But turn me back, and unto the light of Thy commandments direct my ways, I pray Thee!
 
 *Troparion 1:* Having truly acquired the never-setting radiance that shone forth of divine grace, and a most divine mind, O prophet Elijah, thou dost stir up the pious unto song!
 

@@ -177,7 +177,7 @@ Lazarus who died has spent two days [in the tomb] today, and over him his kinswo
 *Glory... the same. Both now... Theotokion:*
 O Holy Lady, Mother of our God, as having ineffably given birth unto Him, the Creator of all, pray with the holy Apostles unto His goodness everywhere, that He may deliver us from passions, and grant us remission of iniquities![^2905]
 
-*Triodion, by Sir Joseph. Tone 2, Ode 4. Heirmos: Perceiving Thy divine [emptying]...*[^2906]
+*Triodion, by Sir Joseph. Tone 2, Ode 4. Irmos: Perceiving Thy divine [emptying]...*[^2906]
 *Troparion:*
 With the ray of your consolation, enlighten those who are shut up in the shadow of sin, O ye light-bearers, Apostles who piously praise you![^2907]
 
@@ -193,7 +193,7 @@ Thou didst foretell the falling asleep of Lazarus, whom after a little while hav
 *Theotokion:*
 The divine water of immortality and life has poured forth from thee, O all-immaculate Mother of God, tasting whereof, O pure one, they are delivered from deadly thirst![^2911]
 
-*Another [Canon], by Sir Theodore. Tone 6, Ode 4. Heirmos: I have heard, O Lord, the report of Thee...*[^2912]
+*Another [Canon], by Sir Theodore. Tone 6, Ode 4. Irmos: I have heard, O Lord, the report of Thee...*[^2912]
 *Troparion:*
 Lazarus is buried; and at the tomb those with Martha now weep and lament, desiring to stand before Thee, the Giver of life.[^2913]
 
@@ -212,10 +212,10 @@ Thou hast given birth in time unto the ageless Son of the Father, O Mother of Go
 *Glory to Thee, our God, glory to Thee.*
 Assemble yourselves, come ye that are in the wildernesses and caves, to meet Him Who comes upon a colt, speaking of His glory in hymns![^2917]
 
-*Katavasia Heirmos:*
+*Katavasia Irmos:*
 *I have heard, O Lord, the report of Thee, and I was afraid; I understood Thy works, and was filled with wonder. Glory to Thy power, O Lord!*[^2918]
 
-*Ode 8. Heirmos: Unto Thee the Creator of all...*[^2919]
+*Ode 8. Irmos: Unto Thee the Creator of all...*[^2919]
 *Troparion:*
 Entreat the all-compassionate One to take away the heavy stone from my heart, O ye God-preaching Apostles of the Lord, who have shown yourselves to be stones of the Cornerstone![^2920]
 
@@ -228,7 +228,7 @@ Being meek in soul and humble in disposition through grace, let us receive the m
 *Theotokion:*
 The Prophet sees thee, O all-immaculate one, as an enlightened Gate of Light; for thou dost ineffably give birth unto the Giver of light, Who made Himself like unto us, Whom we exalt unto all ages![^2923]
 
-*Another [Canon], by Sir Theodore. Ode 8. Heirmos: Thy venerable Children...*[^2924]
+*Another [Canon], by Sir Theodore. Ode 8. Irmos: Thy venerable Children...*[^2924]
 
 === LEAF p830 ===
 
@@ -249,11 +249,11 @@ Cease not ever to entreat Him Whom thou hast ineffably borne, O Virgin, as the L
 *Glory to Thee, our God, glory to Thee.*
 Let us prepare virtues as branches, and as palms, for the meeting of the King Christ, crying aloud: Bless, praise, and highly exalt Him unto all ages![^2929]
 
-*Katavasia Heirmos:*
+*Katavasia Irmos:*
 *We praise, bless, and worship the Lord, saying:*
 *Thy venerable Children in the furnace were made like unto the Cherubim, crying aloud the Thrice-Holy hymn: Bless, praise, and highly exalt [the Lord] unto all ages!*[^2930]
 
-*Ode 9. Heirmos: Rejoice, O Isaiah...*[^2931]
+*Ode 9. Irmos: Rejoice, O Isaiah...*[^2931]
 *Troparion:*
 Deliver me from deceitful friendship, O Master Christ, Who didst show forth Thine own disciples as friends, with whom having gone, Thou didst raise up Thy friend, faithful Lazarus, O Savior, who piously praise Thee![^2932]
 

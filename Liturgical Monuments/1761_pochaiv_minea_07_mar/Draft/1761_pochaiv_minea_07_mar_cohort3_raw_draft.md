@@ -9,7 +9,7 @@ Filled with the living waters of the Spirit, thou didst pour forth rivers of won
 
 As a shower the Word incarnate came down upon thee, O Birthgiver of God, unto the enlightenment of our souls.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and give ear unto me, O God of my salvation.
 
@@ -29,7 +29,7 @@ The radiant brightness of the Father settled in thee, O pure one, and being born
 
 Having been inflamed with love for the highest, thou didst prefer the harshness of the wilderness of Jordan above all the sweets of the world; therefore the wild beast was obedient unto thee even unto death, O father, dutifully serving thee, and piteously died upon thy tomb,[^20] God having thus glorified thee: beseeching Him, remember us also, O father Gerasimus.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Hebrew youths in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages!
 
@@ -48,7 +48,7 @@ The fire of the Godhead in no wise consumed thee, O Virgin Birthgiver of God; fo
 === LEAF p22 === (Fol. 10v)
 ...consumed.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The God-speaking youths in the furnace, trampling the flame with the fire, sang: Bless the Lord, all ye works of the Lord!
 
@@ -64,7 +64,7 @@ Thou didst clothe thyself in the garment of incorruption by putting off the pass
 
 Having found thee as a sweet-smelling lily in the valleys of life, O all-pure one, the transcendent One breathed sweet fragrance into the world through thee.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Every hearing was struck with awe at the ineffable condescension of God, that the Most High voluntarily descended even unto the flesh, being made man from the virginal womb; therefore, O faithful, we magnify the all-pure Birthgiver of God.
 
@@ -106,7 +106,7 @@ Beholding Thee nailed upon the Cross, O Jesus, and voluntarily accepting the pas
 
 *Canon, the acrostic whereof is: "I sing Conon the crown-bearing martyr."*[^22]  
 *Tone 6.*  
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Traversing the deep on foot as if on dry land, Israel, seeing the persecutor Pharaoh...
 
@@ -126,7 +126,7 @@ Observing the divine laws, O venerable one, thou didst openly abhor Hellenic law
 
 Adorned with the beauty of virtues, O all-undefiled one, thou didst bear Him Who is fairer than all the children of men, Who wisely adorns us with His own beauties.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
@@ -155,7 +155,7 @@ Fallen into manifold temptations from enemies visible and invisible, and overtak
 
 Beholding the Lamb and Shepherd and Redeemer upon the Cross, the Ewe-lamb cried aloud weeping, and bitterly lamenting, cried: The world indeed rejoices, receiving redemption through Thee, but my womb burns, beholding Thy crucifixion which Thou endurest through loving-kindness of mercy, O long-suffering Lord. O abyss of mercy and inexhaustible fountain, have compassion, and grant remission of transgressions unto those who hymn Thy divine passions with faith.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Christ is my power, God and Lord, the venerable Church sings in a manner becoming God, crying aloud with a pure mind, feasting in the Lord.
 
@@ -171,7 +171,7 @@ When thou wast seven years of age, the All-good God gave thee great Michael as a
 
 Holy Birthgiver of God, who didst bear the all-holy Word incarnate, grant illumination unto my soul, guiding my mind that is tossed about by trackless ways.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 With Thy divine light, O Good One, illumine the souls of those who rise early unto Thee with love, I pray Thee, to know Thee, O Word of God, as the true God, Who callest them from the gloom of sin.
 
@@ -190,7 +190,7 @@ Being quickened by grace, thou didst endure the drops of wounds, adorning thysel
 
 Being delivered through thee, O all-pure one, from every ancestral curse, we have received a blessing; therefore we bless and magnify thee, and with love we honor and call thee blessed.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven I cry aloud unto Thee: Lead up my life from corruption, O Most Merciful One!
 
@@ -210,7 +210,7 @@ The Lord looked upon thee, and through thee wrought visitation unto those who ha
 
 Having lived in purity on earth like an angel, therefore thou wast deemed worthy to be a companion of angels, and didst lead thy parents to the knowledge of Christ;[^24] and having confessed the one God in Trinity, thou didst suffer even unto blood, O martyr Conon: pray unceasingly unto Him for all of us.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The angel made the furnace to drop dew for the venerable youths, but the command of God consuming the Chaldeans persuaded the tormentor to cry aloud: Blessed art Thou, O God of our fathers!
 
@@ -232,7 +232,7 @@ Thou wast terrible unto all the demons, commanding them to submit to thy sacred 
 
 Having created all things by His will, He truly willed to dwell in thy most undefiled womb, O Birthgiver of God; for God alone is glorified in the counsels of the saints, being great and terrible.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Out of the flame Thou didst pour forth dew for the venerable ones, and didst consume the sacrifice of the righteous one with water; for Thou doest all things, O Christ, merely by willing them: Thee do we supreme-exalt unto all ages.
 
@@ -248,7 +248,7 @@ Draw health from all diseases, ye who approach the shrine of the venerable one i
 
 Offer supplication unto God the Creator, to save our souls, O full of God's grace, and to deliver us from the domination of passions and the temptation of malicious men.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 It is not possible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the Word incarnate was manifested unto men: Whom magnifying, with the heavenly hosts we call thee blessed.
 
@@ -304,7 +304,7 @@ A God-crowned troop of newly-manifested martyrs, an undefiled slaughter offered 
 Thy martyrs, O Lord, in their sufferings received incorruptible crowns from Thee, our God; for having Thy strength, they cast down the tormentors and crushed the feeble insolence of the demons: through their prayers save our souls.
 
 *At Matins, the Canon, a work of Ignatius.*[^31] *Tone 4.*  
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Having passed through the water as if dry land, and escaped the evil of Egypt, the Israelite cried aloud: Let us sing unto our Redeemer and God!
 
@@ -323,7 +323,7 @@ In hymns let us, O faithful, praise Theodore, Callistus, and Bassoes, and Theoph
 
 The deceiver and enemy poured soul-corrupting venom into the ears of Eve; but having born Christ, O Mother of God, thou hast healed his hurt.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 O Lord, Creator of the vault of heaven, and Builder of the Church: do Thou confirm me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind!
 

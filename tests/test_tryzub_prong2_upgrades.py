@@ -5,7 +5,7 @@ Unit & Integration Tests for Tryzub Prong 2 Wave 1 Upgrades
 ===========================================================
 Covers:
   1. codex_registry.json v3.0.0 (136 monuments, 3-Rank Native Hierarchy, SGC-06b foil segregation, Gate-0 deferral).
-  2. v5.0.0 1:1 SGC-02 FOOTNOTE_CRITICAL_APPARATUS conservation and preserved body physical_unit_id format.
+  2. v5.1.0 1:1 SGC-02 FOOTNOTE_CRITICAL_APPARATUS conservation and preserved body physical_unit_id format.
   3. Stateful ditto resolution in parse_markdown_table_with_ditto().
   4. Span-scoped UCS decoding (Hirmos-ieUcs + MPD-EvangelieUCS) preserving non-UCS spans.
   5. Idempotent 36-repository archival sigla normalization.
@@ -66,7 +66,7 @@ def test_v5_footnote_critical_apparatus_sgc02_and_body_id_stability() -> None:
         / "1899_dolnytsky_typikon_atomic_corpus.json"
     )
     payload = json.loads(corpus_path.read_text(encoding="utf-8"))
-    assert payload["corpus_schema"] == "5.0.0"
+    assert payload["corpus_schema"] == "5.1.0"
 
     units = payload["units"]
     fn_units = [u for u in units if u["unit_class"] == "FOOTNOTE_CRITICAL_APPARATUS"]

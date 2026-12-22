@@ -94,7 +94,7 @@ The Lord said: "I am the door: by Me if anyone enter in, he shall be saved, and 
 
 *Theotokion:* As the treasury of our resurrection, O all-praised one, lead up from the pit and depth of transgressions those who hope in thee: for thou didst save those guilty of sin, having given birth unto our Salvation; who before childbirth wast a Virgin, and in childbirth a Virgin, and after childbirth still a Virgin!
 
-*At Midnight Office, Canon to the Holy Trinity, Tone 7. Ode 1. Heirmos:* By Thy nod the nature of the waters, previously fluid, was transformed upon earth; therefore Israel, having marched dry-shod, sings unto Thee a song of victory!
+*At Midnight Office, Canon to the Holy Trinity, Tone 7. Ode 1. Irmos:* By Thy nod the nature of the waters, previously fluid, was transformed upon earth; therefore Israel, having marched dry-shod, sings unto Thee a song of victory!
 
 *Troparion:* Circumcise the eyes of my understanding, and my heart and clay lips, O all-holy Trinity of all, that I may joyfully sing praise unto Thee, the Giver of ages!
 
@@ -107,7 +107,7 @@ The Lord said: "I am the door: by Me if anyone enter in, he shall be saved, and 
 
 *Theotokion:* In the bush of old, the divine Word appeared unto Moses as a purifying fire, yet burned it not, prefiguring the incarnation from the Virgin, whereby He renewed the earthborn!
 
-*Ode 3. Heirmos: In the beginning...*
+*Ode 3. Irmos: In the beginning...*
 
 *Troparion:* Hymning the single, thrice-radiant, and all-creating Master, we ask forgiveness of transgressions: O almighty God, despise not those who faithfully glorify Thy goodness!
 
@@ -124,7 +124,7 @@ The Lord said: "I am the door: by Me if anyone enter in, he shall be saved, and 
 === LEAF p168 ===
 ...From malice and transgressions deliver our souls, O most pure Mother of God, and cleanse from sins those who sing of thee, [having given birth unto] the unchangeable God![^181]
 
-*Ode 4. Heirmos: Foreseeing Thy coming...*[^182]
+*Ode 4. Irmos: Foreseeing Thy coming...*[^182]
 
 *Troparion:* All-sustaining, thrice-radiant, divine Unity, the Savior of all: preserve now Thy singers, and save them from afflictions and all malice!
 
@@ -134,7 +134,7 @@ The Lord said: "I am the door: by Me if anyone enter in, he shall be saved, and 
 
 *Theotokion:* Without departing from the Father's glory, Thou didst descend into our lowest estate, incarnate as the transcendent God, and hast exalted us unto divine glory, as Thou art merciful!
 
-*Ode 5. Heirmos:* Light-originating Essence, Trinity in Unity: strengthen us in Thy love![^183]
+*Ode 5. Irmos:* Light-originating Essence, Trinity in Unity: strengthen us in Thy love![^183]
 
 *Troparion:* The Mind, the Word, and the Spirit: one Godhead and thrice-radiant Unity; deliver from temptations and eternal sorrows those who glorify Thee!
 
@@ -145,7 +145,7 @@ The Lord said: "I am the door: by Me if anyone enter in, he shall be saved, and 
 === LEAF p169 ===
 ...praising thee!
 
-*Ode 6. Heirmos:* With equal glory and dominion, the Monarchy of the Godhead, existing immutable in three hypostases, having the distinctions of glory within Itself, according to the natural properties of each![^184]
+*Ode 6. Irmos:* With equal glory and dominion, the Monarchy of the Godhead, existing immutable in three hypostases, having the distinctions of glory within Itself, according to the natural properties of each![^184]
 
 *Troparion:* The noetic ranks of angelic orders praise the thrice-radiant Godhead; with them also we, with clay lips, sing of the one Creator of all things, crying aloud and faithfully glorifying!
 
@@ -157,7 +157,7 @@ The Lord said: "I am the door: by Me if anyone enter in, he shall be saved, and 
 
 *Glory... Both now... Theotokion:* Brighter than fire and more active than flame is the mercy of thy goodness, O Sovereign Lady, burning away the sins of men and enlightening the hearts of those that sing of thee, magnifying thy greatness, O thou who hast been gladdened by God!
 
-*Ode 7. Heirmos: He Who in the fiery furnace...*
+*Ode 7. Irmos: He Who in the fiery furnace...*
 
 *Troparion:* Following the words of the divine prophets, we glorify Thee alone as the one God in threefold form, crying thus:...
 
@@ -170,7 +170,7 @@ The Lord said: "I am the door: by Me if anyone enter in, he shall be saved, and 
 
 *Theotokion:* The Creator and Builder of the earthly creation, O most pure one, manifestly became incarnate of thee, and men, made alive, cry aloud: Blessed is the fruit of thy womb, O most pure one![^185]
 
-*Ode 8. Heirmos: Unconsumed by the fire...*
+*Ode 8. Irmos: Unconsumed by the fire...*
 
 *Troparion:* Thou Who upholdest all creation, O Trinity in Unity, ruling over all, Who embracest the whole earth: preserve those whom Thou hast drawn by Thy love, who ever cry: All ye works of the Lord, bless the Lord!
 

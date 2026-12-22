@@ -43,7 +43,7 @@ After **"It is truly right"** (*Достойно есть*), the Kontakion of th
 === LEAF p363 ===
 
 2. All the rest up to the Canon is Resurrectional as usual, only after Psalm 50, in place of **"Glory: Through the prayers of the holy Apostles..."** and the rest, on all Sundays of the Lenten Triodion we sing **"Glory: Open to me the doors of repentance..."**, **"Both now: Guide me onto the paths of salvation..."**; and after the verse **"Have mercy on me, O God..."**, the Sticheron: **"When I ponder the multitude of evil things I have done..."**
-3. 4 Canons for 14: Resurrectional of the Octoechos with the Heirmos for 4, and Cross-Resurrectional for 2, and of the Mother of God for 2, and of the Triodion for 6. Katavasia of the day: **"I will open my mouth"** (*Отверзу уста моя*). — After the 3rd Ode, Sessional Hymn of the Triodion; after the 6th Ode, Kontakion and Ikos of the Triodion; after the 9th Ode, **"Holy is the Lord our God"** (*Святъ Господь Богъ нашъ*), and Resurrectional Exaposteilarion; **"Glory..."**, of the Triodion; **"Both now..."**, its Theotokion.
+3. 4 Canons for 14: Resurrectional of the Octoechos with the Irmos for 4, and Cross-Resurrectional for 2, and of the Mother of God for 2, and of the Triodion for 6. Katavasia of the day: **"I will open my mouth"** (*Отверзу уста моя*). — After the 3rd Ode, Sessional Hymn of the Triodion; after the 6th Ode, Kontakion and Ikos of the Triodion; after the 9th Ode, **"Holy is the Lord our God"** (*Святъ Господь Богъ нашъ*), and Resurrectional Exaposteilarion; **"Glory..."**, of the Triodion; **"Both now..."**, its Theotokion.
 4. At the Praises, 8 Stichera: 4 of the Octoechos, and 4 of the Triodion with the two Resurrectional verses; **"Glory..."**, of the Triodion; **"Both now: Most blessed art thou"** (*Преблагословенна еси*).
 5. All the rest to the end of Matins, as is usual on all Sundays.
 6. After the Dismissal of Matins: **"Glory... Both now..."**, Evangelical Sticheron. (Thus we sing on all Sundays even unto the Sunday of All Saints, as the Typikon says; nevertheless, on the Sunday of All Saints itself, and on the Sunday of the Myrrh-bearers, the Typikon appoints the Evangelical Sticheron in its proper place).
@@ -58,7 +58,7 @@ At all [the Hours], the Resurrectional Troparion, and the Kontakion of the Triod
 
 === LEAF p364 ===
 
-2. Prokimenon and Alleluia of the Resurrection Tone.
+2. Prokeimenon and Alleluia of the Resurrection Tone.
 3. Apostle and Gospel of the Sunday.
 4. Communion Hymn: **"Praise the Lord"** (*Хвалите*).
 
@@ -82,7 +82,7 @@ Matins we read only two Kathismata. We do likewise also in Cheesefare Week, exce
 
 *Notes.*
 1. The Service of the Saint of the day is transferred to the preceding Compline, or to another day, and the Saturday Service of the Octoechos and that of the Triodion remain.
-2. At Vespers in place of the Prokimenon, and at Matins in place of **"God is the Lord"** (*Богъ Господь*), we sing Alleluia.
+2. At Vespers in place of the Prokeimenon, and at Matins in place of **"God is the Lord"** (*Богъ Господь*), we sing Alleluia.
 
 **Typikon** <a id="typikon"></a>
 
@@ -95,7 +95,7 @@ Matins we read only two Kathismata. We do likewise also in Cheesefare Week, exce
 
 === LEAF p366 ===
 
-4. In place of the daily Prokimenon, we sing Alleluia in Tone 8, with two Funeral verses.
+4. In place of the daily Prokeimenon, we sing Alleluia in Tone 8, with two Funeral verses.
 5. Aposticha of the Octoechos of the current Tone; **"Glory..."**, of the Triodion; **"Both now..."**, likewise of the Triodion.
 6. At the conclusion, the Troparion for the departed: **"O Thou Who with wisdom profound"** (*Глубиною мудрости*); **"Glory... Both now..."**, its Theotokion: **"In Thee we have a wall"** (*Тебе и стѣну*).
 7. **"Have mercy on us, O God"** (*Помилуй насъ Боже*) and the Dismissal for the departed, and **"In blessed falling asleep"** (*Въ блаженномъ успеніи*).
@@ -115,7 +115,7 @@ Matins we read only two Kathismata. We do likewise also in Cheesefare Week, exce
 
 4. Kathisma 16 of the day, the Small Litany, and Sessional Hymn of the Octoechos of the current Tone.
 5. All the rest up to the Canon as at the Parastas, namely the 17th Kathisma (the *Amomoi* / Blameless) with their verses, divided into two Stases, of which the first concludes with the Litany for the departed, and the second with the Funeral Troparia: **"The Choir of the Saints"** (*Святыхъ Ликъ*), then the Litany for the departed, and at the end both the Funeral Sessional Hymn and Psalm 50.
-6. 2 Canons for 14: of the Temple for 6, and in the Triodion for 8. Katavasia after each Ode: the Heirmos of the Canon of the Triodion. After the 3rd Ode, the usual Litany and Sessional Hymn of the Triodion; after the 6th Ode, the usual Litany and Kontakion and Ikos of the Triodion; after the 9th Ode, the usual Litany and Exaposteilarion of the Triodion. The Refrain to the Troparia of the Canon of the Temple is the usual one according to the nature of the Canon; and to the Troparia of the Canon of the Triodion: **"Give rest, O Lord, to the souls of Thy departed servants."**
+6. 2 Canons for 14: of the Temple for 6, and in the Triodion for 8. Katavasia after each Ode: the Irmos of the Canon of the Triodion. After the 3rd Ode, the usual Litany and Sessional Hymn of the Triodion; after the 6th Ode, the usual Litany and Kontakion and Ikos of the Triodion; after the 9th Ode, the usual Litany and Exaposteilarion of the Triodion. The Refrain to the Troparia of the Canon of the Temple is the usual one according to the nature of the Canon; and to the Troparia of the Canon of the Triodion: **"Give rest, O Lord, to the souls of Thy departed servants."**
 7. At the Praises, 4 Stichera of the Triodion; and **"Glory... Both now..."**, of the Triodion.
 8. Small Doxology.
 9. Aposticha of the Octoechos; **"Glory... Both now..."**, of the Triodion.
@@ -140,7 +140,7 @@ We sing all according to the Typikon of the Sunday of the Prodigal Son, here on 
 
 *Notes.*
 1. The Synod of Lviv grants dispensation for this Week, except for Monday, Wednesday, and Friday, from meat, under the condition of 5 Our Fathers and 5 Hail Marys for the Laity, and Psalm 50 for the Clergy; on the other 3 days according to the Typikon we observe the fast with dairy (*naklo*).
-2. The Office of this Week draws near to the Lenten type, but gradually. For Monday, Tuesday, and Thursday have only certain parts in the Triodion, while the other parts are filled by the Octoechos and the Menaion; Wednesday and Friday, however, have a fuller Office in the Triodion, of Lenten character with prostrations (*poklony*);[^478] while Saturday and Sunday, although they have a complete Service in the Triodion, are nevertheless not of Lenten character, just as neither are the Saturdays and Sundays of all the Weeks of the Great Forty Days. The parts which Monday, Tuesday, and Thursday have in the Triodion are: 1. The Aposticha at Vespers and at Matins; 2. The 2nd Sessional Hymn at Matins before the Canon; 3. The Triodion-Canon (*Trypisnets*), usually doubled, that is, with two Heirmoi.
+2. The Office of this Week draws near to the Lenten type, but gradually. For Monday, Tuesday, and Thursday have only certain parts in the Triodion, while the other parts are filled by the Octoechos and the Menaion; Wednesday and Friday, however, have a fuller Office in the Triodion, of Lenten character with prostrations (*poklony*);[^478] while Saturday and Sunday, although they have a complete Service in the Triodion, are nevertheless not of Lenten character, just as neither are the Saturdays and Sundays of all the Weeks of the Great Forty Days. The parts which Monday, Tuesday, and Thursday have in the Triodion are: 1. The Aposticha at Vespers and at Matins; 2. The 2nd Sessional Hymn at Matins before the Canon; 3. The Triodion-Canon (*Trypisnets*), usually doubled, that is, with two Irmoi.
 
 The Odes of the Triodion-Canon on the first five days of this Week, as also of all the Weeks of the Great Forty Days, follow thus:
 - On Monday: Ode 1, 8, and 9.
@@ -166,13 +166,13 @@ The Canon of the Mother of God is omitted.[^480]
 
 **At Matins**
 1. The 2nd Sessional Hymn in place of the Octoechos is of the Triodion.
-2. The Canons, where there is no Triodion-Canon, are two of the Octoechos, and one of the Saint, as usual; but where there is a Triodion-Canon, both Canons of the Octoechos are omitted, and the Canon of the Saint is sung, whether of one or of two together (if there are two), with the Heirmos for 6,[^481] and both Canons of the Triodion-Canon for 8.[^482] Katavasia is after the 3rd,
+2. The Canons, where there is no Triodion-Canon, are two of the Octoechos, and one of the Saint, as usual; but where there is a Triodion-Canon, both Canons of the Octoechos are omitted, and the Canon of the Saint is sung, whether of one or of two together (if there are two), with the Irmos for 6,[^481] and both Canons of the Triodion-Canon for 8.[^482] Katavasia is after the 3rd,
 
 ---
 
 === LEAF p370 ===
 
-6th, 8th, and 9th Odes, and also wherever there is a Triodion-Canon, always the Heirmos of the last Canon.
+6th, 8th, and 9th Odes, and also wherever there is a Triodion-Canon, always the Irmos of the last Canon.
 3. Aposticha of the Triodion with the usual Refrains of the Horologion.
 
 **Cheesefare Wednesday and Friday**
@@ -239,13 +239,13 @@ We make prostrations according to the Typikon of Lenten Matins: 1. At the **"All
 1. From the beginning even unto the end of the Litany **"In peace let us pray to the Lord"**, all as is usual on all days.
 2. In place of **"God is the Lord"** (*Богъ Господь*), we sing Alleluia in the current Tone of the Octoechos, and the Triadica of the Tone.
 3. Two Kathismata with the usual prostrations at the *Glories*; after the 1st Kathisma, Sessional Hymn of the Octoechos; after the 2nd, Sessional Hymn of the Triodion, then Psalm 50, and immediately the Canon.[^496]
-4. 3 Canons for 14: the first of the Octoechos (the second of the Octoechos is omitted) with the Heirmos for 6, and of the Menaion
+4. 3 Canons for 14: the first of the Octoechos (the second of the Octoechos is omitted) with the Irmos for 6, and of the Menaion
 
 ---
 
 === LEAF p375 ===
 
-for the Saint for 4, and of the Triodion for 4. In whichever Odes the Triodion-Canon arrives, we sing the Canon of the Triodion for 6, and both Canons of the Triodion-Canon together for 8, and yet one additional Troparion with the Refrain: **"Glory to Thee, our God, glory to Thee"**, and afterwards for the Katavasia the Heirmos of the second Triodion-Canon; and in whichever Odes there is no Triodion-Canon, we deem that the Katavasia will be the Heirmos of the last Canon, namely of the Triodion, after each Ode, as the Triodion has on Cheesefare Friday: for these two days have one and the same Typikon, although on Wednesday it is not set forth precisely. The Canon of the Octoechos and of the Menaion, in these Odes according to the Typikon of the Greek Triodia, is omitted.[^497] The Slavic Typika, however, for which the Greek length is not sufficient, transfer the Odes of the Canon of the Menaion to the preceding Odes, in which the Triodion-Canon has no place, and they sing on Wednesday Ode 1 of the Octoechos with the Heirmos for 4, and of the Menaion Odes 1 and 3 (without Theotokia) for 6, and of the Triodion for 4; on Friday, Ode 4 of the Octoechos for 4, and of the Menaion Odes 4 and 5 for 6, and of the Triodion for 4. Similarly also Ode 6 of the Octoechos for 4, and of the Menaion Odes 6 and 8 for 6, and of the Triodion for 4. Likewise also Ode 6 of the Octoechos for 4, and of the Menaion Odes 7 and 8 for 6, and of the Triodion for 4. The Biblical Canticles from the Psalter we do not say.[^498] To the Troparia of the Canons we chant the general Refrains (on p. 30). After the 3rd Ode, Sessional Hymn to the Saint; after the 6th Ode, Kontakion to the Saint; if not, we say the Martyr's Troparion of the Octoechos of the current Tone, set at the end of the Triodion after the Sessional Hymns of Matins. Moreover, in our present-day Horologia,
+for the Saint for 4, and of the Triodion for 4. In whichever Odes the Triodion-Canon arrives, we sing the Canon of the Triodion for 6, and both Canons of the Triodion-Canon together for 8, and yet one additional Troparion with the Refrain: **"Glory to Thee, our God, glory to Thee"**, and afterwards for the Katavasia the Irmos of the second Triodion-Canon; and in whichever Odes there is no Triodion-Canon, we deem that the Katavasia will be the Irmos of the last Canon, namely of the Triodion, after each Ode, as the Triodion has on Cheesefare Friday: for these two days have one and the same Typikon, although on Wednesday it is not set forth precisely. The Canon of the Octoechos and of the Menaion, in these Odes according to the Typikon of the Greek Triodia, is omitted.[^497] The Slavic Typika, however, for which the Greek length is not sufficient, transfer the Odes of the Canon of the Menaion to the preceding Odes, in which the Triodion-Canon has no place, and they sing on Wednesday Ode 1 of the Octoechos with the Irmos for 4, and of the Menaion Odes 1 and 3 (without Theotokia) for 6, and of the Triodion for 4; on Friday, Ode 4 of the Octoechos for 4, and of the Menaion Odes 4 and 5 for 6, and of the Triodion for 4. Similarly also Ode 6 of the Octoechos for 4, and of the Menaion Odes 6 and 8 for 6, and of the Triodion for 4. Likewise also Ode 6 of the Octoechos for 4, and of the Menaion Odes 7 and 8 for 6, and of the Triodion for 4. The Biblical Canticles from the Psalter we do not say.[^498] To the Troparia of the Canons we chant the general Refrains (on p. 30). After the 3rd Ode, Sessional Hymn to the Saint; after the 6th Ode, Kontakion to the Saint; if not, we say the Martyr's Troparion of the Octoechos of the current Tone, set at the end of the Triodion after the Sessional Hymns of Matins. Moreover, in our present-day Horologia,
 
 ---
 
@@ -259,13 +259,13 @@ Kontakia are appointed for all Saints.[^499] After the 9th Ode, the Triadicon Ex
 **At the Hours**
 All according to the Lenten Typikon of the Holy Forty Days, except for the reading of the Psalter, which is omitted here. It will be therefore:
 1. 3 small prostrations: at **"Come, let us worship"**, at the Trisagia, at the **"Alleluia"** which follows the Three Psalms, at **"What shall we call thee"**; and at the Prayer of St. Ephrem 16 usual ones.[^500]
-2. At the conclusion of the Three Psalms with **"Alleluia"**, the Troparion is sung, also called the Prokimenon, with two Verses, in the Tone of the Prokimenon. "And the appointed Reader (or Priest) sings in the midst of the church: The Troparion: **"In the morning..."** (*Заутра*, at the 1st Hour, and at the other Hours another proper one); and we sing aloud the same, and make a prostration to the ground. Likewise also at the other two verses, and again the same Tro-
+2. At the conclusion of the Three Psalms with **"Alleluia"**, the Troparion is sung, also called the Prokeimenon, with two Verses, in the Tone of the Prokeimenon. "And the appointed Reader (or Priest) sings in the midst of the church: The Troparion: **"In the morning..."** (*Заутра*, at the 1st Hour, and at the other Hours another proper one); and we sing aloud the same, and make a prostration to the ground. Likewise also at the other two verses, and again the same Tro-
 
 ---
 
 === LEAF p377 ===
 
-parion.[^501] This kneeling the Choir makes 3 times: once after singing the Troparion before the Verse, and once after singing the Troparion after the 1st verse, and once after singing the Troparion after the 2nd verse.[^502] After singing the Troparion with its Verses we say **"Glory... Both now..."**, Theotokion, and 3 prostrations. (At the 6th Hour, immediately after the Theotokion, there is the Troparion of the Prophecy, and one Reading of the Prophecy between two Prokimena in the Triodion).
+parion.[^501] This kneeling the Choir makes 3 times: once after singing the Troparion before the Verse, and once after singing the Troparion after the 1st verse, and once after singing the Troparion after the 2nd verse.[^502] After singing the Troparion with its Verses we say **"Glory... Both now..."**, Theotokion, and 3 prostrations. (At the 6th Hour, immediately after the Theotokion, there is the Troparion of the Prophecy, and one Reading of the Prophecy between two Prokeimena in the Triodion).
 3. Then we sing: **"Order my steps"** (*Стопы моя*) in 4 Verses, namely:
 **"Order my steps"** twice, **"Deliver me"** twice, **"Make Thy face to shine"** twice, and **"Let my mouth be filled"** 3 times. These Verses are only at the 1st Hour; at the other [Hours], only a single Troparion without Verses.
 4. After the Trisagion in place of the Kontakion, the Lenten Troparia that are in the Horologion are said.
@@ -293,8 +293,8 @@ On Wednesday evening for Thursday, and on Friday evening for Saturday.
 1. The beginning is from **"Come, let us worship"**.
 2. The Kathisma of the day.
 3. At **"Lord, I have cried"** (*Господи воззвахъ*), 6 Stichera: 3 of the Octoechos, and 3 of the Menaion; **"Glory..."**, of the Saint, if he has one; **"Both now..."**, the usual Theotokion according to the Tone and the day. (On Friday, all 6 Stichera of the Triodion, and the 1st Theotokion of the departing Tone).
-4. In place of the daily Prokimenon, we sing two Prokimena of the Triodion, and in their midst one Reading of the Triodion (Thus likewise also on Friday).
-5. After the 2nd Prokimenon, immediately **"Vouchsafe, O Lord"** (*Сподоби*).
+4. In place of the daily Prokeimenon, we sing two Prokeimena of the Triodion, and in their midst one Reading of the Triodion (Thus likewise also on Friday).
+5. After the 2nd Prokeimenon, immediately **"Vouchsafe, O Lord"** (*Сподоби*).
 6. Aposticha of the Triodion.
 7. After **"Now lettest Thou Thy servant depart"**, Troparion to the Saint; **"Glory... Both now..."**, Dismissal Theotokion according to its Tone and the
 
@@ -337,7 +337,7 @@ On Friday evening, all according to the Typikon of Wednesday evening, here on p.
 **At Matins**
 1. At **"God is the Lord"** (*Богъ Господь*), Troparion of the Fathers twice; **"Glory... Both now..."**, Resurrectional Theotokion according to the Tone of the Troparion of the Fathers.
 2. Two Kathismata with Sessional Hymns of the Triodion, Psalm 50, and immediately the Canon.
-3. 2 Canons for 14: of the Holy Temple with the Heirmos for 6, and in the Triodion of the Fathers for 8. Katavasia: the Heirmos of the Canon of the Fathers. We chant the usual Refrains. (To the Canon of the Fathers: **"Venerable Fathers, pray to God for us"**).[^509]
+3. 2 Canons for 14: of the Holy Temple with the Irmos for 6, and in the Triodion of the Fathers for 8. Katavasia: the Irmos of the Canon of the Fathers. We chant the usual Refrains. (To the Canon of the Fathers: **"Venerable Fathers, pray to God for us"**).[^509]
 After the 3rd Ode, Sessional Hymn of the Fathers; after the 6th Ode, Kontakion and Ikos of the Fathers; after the 9th Ode, Exaposteilarion of the Fathers.
 4. At the Praises, 4 Stichera of the Fathers; **"Glory..."**, of the Fathers; **"Both now: O Theotokos, thou art the true Vine"** (*Богородице, Ты еси лоза*).
 5. After the Great Doxology, Troparion to the Fathers; **"Glory... Both now..."**, Theotokion from the Resurrectional ones according to the Tone of the Fathers.

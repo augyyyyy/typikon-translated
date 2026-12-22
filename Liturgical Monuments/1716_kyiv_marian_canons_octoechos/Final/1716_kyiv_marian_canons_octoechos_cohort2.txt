@@ -19,7 +19,7 @@ I am the summit of desire; love Me!"
 *Heavenly King... Trisagion, and after Our Father... Lord, have mercy (12 times). Glory... Both now... Come, let us worship (3 times). Psalm 50: Have mercy on me, O God... Psalm 69: O God, attend unto my help... Psalm 142: O Lord, hear my prayer... After this: Glory to God in the highest... Vouchsafe, O Lord, this night... Then: I believe in one God...*
 *After this, we chant the Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 1. Heirmos:*
+*Ode 1, Tone 1. Irmos:*
 Delivered from bitter bondage, Israel passed through the impassable as upon dry land; beholding the enemy drowned, in gladness he sings a hymn unto God Who works wonders with a high arm, for He has been glorified.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -47,7 +47,7 @@ Heal the secret transgressions of my soul with the medicine of compassion, and c
 *Theotokion:*
 The virginal womb, having given birth to Christ, destroyed the ancient man-slaying pasture. Therefore all creation rejoices with me, O Most Pure, seeing that it is brought to life; and with one accord it hymns thy Son and God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Let not the mortal boast in his own wisdom, nor in his wealth; but in the faith of the Lord, crying out with Orthodox faith unto Christ God, and singing continually: Establish me, O Master, upon the rock of Thy commandments.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -70,7 +70,7 @@ Having stretched forth Thy mighty hand from heaven, O King of all, Christ my Jes
 *Theotokion:*
 Isaiah of old, purified by the coal of the Spirit, openly cried out that a Son should be born of thy womb, O most rich Virgin; Whom in these latter times thou hast borne without man for my sake.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Habakkuk of old heard Thy marvelous report, O Christ, and in fear cried out: God shall come from the south, and the Holy One from the dense, overshadowing mountain, to save His anointed ones: glory to Thy power, O Lord!
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -98,7 +98,7 @@ and I reckon the arrows of the enemy to be ineffectual like those of infants, O 
 *Theotokion:*
 The power of the Highest overshadowed thee, O Virgin, by the descent of the Divine Spirit; and then, beyond nature, the Lord of all, having quickened flesh and soul, united them unto Himself, remaining in the same nature.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Shine forth Thy never-setting light, O Christ, in the hearts of those who faithfully hymn Thee; grant us Thy peace, which surpasses understanding: that running from the night of ignorance unto the day of Thy commandments, we may glorify Thee, O Lover of mankind.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -123,7 +123,7 @@ passions; that living now in quietness of soul for the remainder of my life, I m
 *Theotokion:*
 Tell us, how dost thou carry God in thine arms? And how dost thou suckle Him Who holds all things in His hand, O all-blessed Virgin? "I remain pure" (she said) "even after childbirth, having given birth to Christ God, taking away the debt of Adam and the ancestral mother."
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I am held fast by measureless passions, and sin is cast upon me like a great whale; but bring me up from corruption, O Christ God, as of old Thou didst Jonah, and by Thy holiness grant me dispassion, that with the voice of praise I may sacrifice unto Thee in a true spirit.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -154,7 +154,7 @@ Of old the choir of divine prophets proclaimed the images of thy childbirth, O V
 *Lord, have mercy (3 times). Glory... Both now... Sessional Hymn, Tone 1:*
 We all know thee as the Mother of God, who truly appeared as a virgin even after childbirth, fleeing with love unto thy goodness; for we sinners have thee as a protectress, and in temptations we have obtained salvation in thee, the only All-Immaculate One.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The holy youths having shown themselves of old as for God in godliness, passed through the inconstant furnace flame as in a bridal chamber, singing with one accord the hymn: Blessed art Thou, O God of our fathers!
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -179,7 +179,7 @@ I have grown old in passions, and worn away by unceasing assaults, and having re
 *Theotokion:*
 Serving the Trinity in unity in the Orthodox faith, and proclaiming thee in songs, O all-pure Mother, as having given birth to God in the flesh, we mortals divinely sing: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The furnace moist with dew showed of old the image of a wonder beyond nature, for the fire did not consume the young children, displaying the seedless, divine birth-giving of Christ from the Virgin; therefore, singing, let us sing: Let all creation bless the Lord, and exalt Him above all forever!
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -207,7 +207,7 @@ Grant me speedily painless healing in cruel afflictions, O Birthgiver of God; fo
 *Theotokion:*
 Aaron's rod, which budded of old, prefigured thee, O Virgin; for thou alone didst bring forth an offshoot without man, having received the heavenly rain into thy womb. Therefore rejoicing in thee, O Theotokos, as our due, we all sing with one accord and exalt thee unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The mystery of the Virgin is ineffable: for she was revealed as heaven, the Cherubic Throne, and the light-bearing bridal chamber of Christ God the Almighty; her do we all piously magnify as the Theotokos.
 
 **[Right Page — Fol. 5r]**
@@ -241,7 +241,7 @@ Reconcile the world, O Christ, through the prayers of the pure Maid of God, cast
 *As was indicated on Saturday at Small Compline.*
 *Supplicatory Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 1. Heirmos:*
+*Ode 1, Tone 1. Irmos:*
 Thy victorious right hand has been divinely glorified in power; for it, O Immortal One, as all-powerful, shattered the adversaries, renewing for the Israelites a path through the deep.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -266,7 +266,7 @@ Still the assault of circumstances and the storm of temptations, O All-Immaculat
 
 Creator and our God, granting me the grace of salvation and purification.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou Who alone knowest the weakness of human nature, and didst mercifully clothe Thyself therein, gird me with power from on high to sing unto Thee, O Holy One: The animate Church of Thine ineffable glory, O Lover of mankind.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -292,7 +292,7 @@ A seedless conception, O pure one, and an ineffable childbirth; for God was He W
 
 **[Left Page — Fol. 6v]**
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Habakkuk perceiving with foresighted eyes the mountain overshadowed by divine grace, proclaimed that the Holy One of Israel was to come forth from thee, for our salvation and renewal.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -313,7 +313,7 @@ Hear my painful voice, O All-Immaculate One, which from the depth of my soul I b
 *Theotokion:*
 O Sovereign Lady of the world, Theotokos, help me; for the all-wicked enemy desires vehemently to swallow me up by cruel memories and thoughts which separate me from God; therefore leave me not, neither despise me.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou Who didst enlighten the ends of the world with the radiance of Thy coming, O Christ, and didst make them resound by Thy Cross: enlighten with the light of Thy divine knowledge the hearts of those who hymn Thee in the Orthodox faith.
 
 **[Right Page — Fol. 7r]**
@@ -336,7 +336,7 @@ Cleanse my wretched soul defiled by passions with the sprinkling of thy divine m
 *Theotokion:*
 In my life thou art my steadfast guidance, delivering me from the tempest of many circumstances; and at my departure, I pray thee, stand by me, saving me, O Mother of Christ God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The lowest abyss has surrounded us, there is none to deliver, we are accounted as sheep for the slaughter; save Thy people, O our God, for Thou art the strength of the weak and their restoration.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -365,7 +365,7 @@ Have mercy, O Pure One, upon my humble soul, anticipate and snatch it away, resc
 *Tone 1, Podoben: "While the soldiers were guarding Thy tomb" (Гро́бъ тво́й Сп҃се):*
 We all have acquired thee as a protectress before God, O Pure One, and we flee unto thy holy Church, asking help from thee continually, O Virgin; deliver therefore those who bless thee from the surrounding malice, and snatch them from the dreadful condemnation.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 We the faithful understand thee, O Theotokos, to be a spiritual furnace; for as the Most Exalted One saved the three youths, so has He Who is praised and supremely glorified, the God of our fathers, renewed the whole of me, man, in thy womb.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -388,7 +388,7 @@ I have placed all the hope of my salvation in thee, for I have acquired thee as 
 *Theotokion:*
 Thou wast the Orient of the Sun of glory, O Sovereign Lady, Pure One; for by His appearing through thee He delivered all from darkness, ignorance, and foul transgressions. Therefore I cry unto thee: Deliver me from the outer darkness.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 In the furnace the children of Israel, as in a crucible, shone with the beauty of godliness purer than gold, saying: Bless the Lord, all ye works of the Lord, sing and exalt Him above all forever.
 
 *(Manuscript inscription at foot: "Belongs to the library of the Trinity-St. Sergius Lavra. In the year 1859.")*[^11]
@@ -414,7 +414,7 @@ Having ineffably conceived the Creator of all and God: save me from every tempta
 *Theotokion:*
 Thou didst bear the Creator and God of all, O Virgin Mother; pray Him to grant purification of transgressions, deliverance from sorrows and temptations, and freedom from eternal fire unto those who unceasingly glorify thy glory.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The burning bush showed the image of thy pure childbirth unburnt; and now we pray thee to quench the furnace of temptations raging against us, that we may unceasingly magnify thee, O Theotokos.
 
 **[Right Page — Fol. 9r]**
@@ -447,7 +447,7 @@ Receive my tearful prayer now, and grant me remission of transgressions and of m
 *On Monday at Small Compline,*[^12]
 *Supplicatory Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 1. Heirmos:*
+*Ode 1, Tone 1. Irmos:*
 Let us all sing a song of victory unto God Who wrought marvelous wonders with a high arm, and saved Israel, for He has been glorified.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -468,7 +468,7 @@ David the singer hymns thy childbirth, and Isaiah supremely praises thy most pur
 *Theotokion:*
 The Church proclaims thy childbirth, O Virgin Bride of God, with Orthodox teachings and divine deeds, for it venerates the icon of the incarnation of thy Son.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The stone which the builders rejected has become the head of the corner; this is the stone whereon Christ has established His Church, which He redeemed from the nations.
 
 **[Right Page — Fol. 10r]**
@@ -489,7 +489,7 @@ The storm of transgressions is loosed for the world through thee, O All-Pure Mar
 *Theotokion:*
 Thy virginity was hymned by prophets of old, that thou shouldest give birth in time unto the Timeless One, the Word beyond word, One of the Trinity, Christ our God, Whose icons the Church honors, O pure Mother.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Foreseeing in the Spirit the incarnation of the Word, the Prophet Habakkuk proclaimed, crying out: When the years draw near, Thou shalt be known; when the time comes, Thou shalt appear; glory to Thy power, O Lord!
 
 *Troparion:*

@@ -6,7 +6,7 @@ Having clothed my mortal nature, O Giver of Life, with the investiture of immort
 *Both now and for ever and unto ages of ages. Amen. Theotokion (O):*[^628]
 Knowing thee, O Virgin, to be the root, fountain, and cause of incorruption, all we the faithful honor thee with praises: for thou didst pour forth hypostatic immortality unto us.
 
-*Another Canon. Ode 9. Heirmos:*
+*Another Canon. Ode 9. Irmos:*
 Virginity is foreign to mothers...
 
 *Troparion 1:*
@@ -80,7 +80,7 @@ Great is our Lord, and great is His power, and of His understanding there is no 
 
 === LEAF p373 ===
 
-*At the Liturgy we sing, as also at the Apodosis of Mid-Pentecost, instead of "It is truly meet," the heirmos: "Virginity is foreign to mothers..." But on the other days we sing: "Shine, shine [O new Jerusalem]..." even until the Apodosis.*
+*At the Liturgy we sing, as also at the Apodosis of Mid-Pentecost, instead of "It is truly meet," the irmos: "Virginity is foreign to mothers..." But on the other days we sing: "Shine, shine [O new Jerusalem]..." even until the Apodosis.*
 
 *Communion Hymn:*
 He that eats My Flesh, and drinks My Blood, abides in Me, and I in him, says the Lord. Alleluia. *(Thrice)*[^644]
@@ -162,7 +162,7 @@ Standing in the midst of the sanctuary, as the feast was divinely halfway throug
 
 *"Having beheld the Resurrection of Christ..." Psalm 50.*
 
-*Canon of the Feast of Mid-Pentecost with heirmoi, on 8; and of the Menaion, on 4.*
+*Canon of the Feast of Mid-Pentecost with irmoi, on 8; and of the Menaion, on 4.*
 
 *Kontakion, and the exaposteilarion of Mid-Pentecost.*
 
@@ -199,7 +199,7 @@ As the feast was halfway through, before Thy Passion and glorious Resurrection, 
 *On Thursday after Mid-Pentecost, the Triodion,*
 *Whose acrostic is: Αἴνεσις Κυρίῳ, that is: Praise unto the Lord:*[^665]
 
-*Tone 3. Ode 4. Heirmos:*[^666]
+*Tone 3. Ode 4. Irmos:*[^666]
 Habakkuk foresaw the overshadowed mountain, even thy most pure womb, O Pure One; therefore he cried aloud: God shall come from Theman, and the Holy One from the mountain overshadowed and densely wooded.
 
 *Troparion 1 (A):*
@@ -214,7 +214,7 @@ Cleansing by Thy command those that came unto Thee with diverse diseases, O Word
 *Both now and for ever and unto ages of ages. Amen. Theotokion (E):*
 Upon thee the Wisdom of the Unoriginate Father came down as rain upon the fleece, O Pure One; and having become incarnate without change, He showed forth unto us the paths of life, who know thee to be a Virgin after childbearing and a Mother.[^669]
 
-*Ode 8. Heirmos:*[^670]
+*Ode 8. Irmos:*[^670]
 Him Who descended in divine power into the flame unto the Hebrew youths, and was revealed as Lord: ye priests, bless; and exalt above all unto all ages.
 
 *Troparion 1 (S):*
@@ -231,7 +231,7 @@ Unto the whole world, O Theotokos Mary, thou art a refuge: deliver me from vile 
 
 === LEAF p378 ===
 
-*Ode 9. Heirmos:*[^674]
+*Ode 9. Irmos:*[^674]
 Thee, the unburnt bush, and holy Virgin, Mother of Light, and Theotokos, the hope of us all, do we magnify.
 
 *Troparion 1 (Y):*
@@ -311,5 +311,5 @@ Pouring forth unto the world the water of wisdom and life, Thou callest all, O S
 *Glory to the Father, and to the Son, and to the Holy Spirit, both now and for ever and unto ages of ages. Amen. The same.*
 
 *Then: "Having beheld the Resurrection of Christ..." Psalm 50. Then,*
-*The Canon of Mid-Pentecost with heirmoi, on 8; and of the Menaion, on 4.*
+*The Canon of Mid-Pentecost with irmoi, on 8; and of the Menaion, on 4.*
 *Kontakion, and the exaposteilarion of the Feast of Mid-Pentecost.*

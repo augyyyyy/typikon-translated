@@ -1,11 +1,11 @@
 === LEAF p191 ===
-*Katavasia: the First Choir sings the Heirmos:*
+*Katavasia: the First Choir sings the Irmos:*
 The Lord mighty in battle uncovered the bottom of the deep, and led His own across dry land; in it He covered their adversaries, for He has been glorified.[^616]
 
-*The Second Choir:* *Heirmos:*
+*The Second Choir:* *Irmos:*
 Israel traversed the surging storm of the sea, which immediately appeared as dry land; but the dark deep, a watery tomb, covered together the Egyptian captains, by the mighty strength of the Master's right hand.[^617]
 
-*Ode 3. — Heirmos:*
+*Ode 3. — Irmos:*
 Establish us in Thee, O Lord, Who by the Tree didst put sin to death; and plant Thy fear in the hearts of us who sing unto Thee.[^618]
 
 *Troparia of the Circumcision:*
@@ -44,7 +44,7 @@ divine teachings; therefore, having passed through the gloom by the cloud of the
 *Glory; Both now: Of the Circumcision: Tone 4. Podoben: "Thou hast appeared today..." (Ꙗ҆ви́лсѧ є҆сѝ дне́сь):*
 As being an abyss of love for mankind, Thou didst clothe Thyself, O Master, in the form of a servant, and wast circumcised in the flesh, granting unto all people Thy great mercy.[^630]
 
-*Ode 4. — Heirmos:*
+*Ode 4. — Irmos:*
 I have heard, O Lord, the report of Thy dispensation, and I glorified Thee, O only Lover of mankind.[^631]
 
 *Troparia of the Circumcision:*
@@ -71,7 +71,7 @@ I have heard, O Lord, Thy voice which Thou didst speak, the voice of one crying 
 *The Second Choir:*
 Purified by the fire of mystical vision, singing of the renewal of mankind, the prophet proclaims with a voice inspired by the Spirit, disclosing the incarnation of the ineffable Word, by Whom the dominions of the mighty were shattered.[^640]
 
-*Ode 5. — Heirmos:*
+*Ode 5. — Irmos:*
 O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for we know no other God besides Thee.[^641]
 
 *Troparia of the Circumcision:*
@@ -99,7 +99,7 @@ Jesus, the Prince of Life, comes to loose the condemnation of Adam the first-for
 Washed clean by the purification of the Spirit from the dark and defiled poison of the enemy, we have attained unto a new, unerring path, leading unto inaccessible joy, accessible only unto those with whom God has been reconciled.[^650]
 
 === LEAF p196 ===
-*Ode 6. — Heirmos:*
+*Ode 6. — Irmos:*
 A great abyss of sins surrounds me, and imitating the prophet I cry unto Thee: Bring me up from corruption, O Lord.[^651]
 
 *Troparia of the Circumcision:*
@@ -132,7 +132,7 @@ Thou wast shown forth as an unshakable foundation of the Church, dispensing unto
 *Ikos:*
 A cup of chaste sobriety, the mouth of wisdom, and the pinnacle of teachings, Basil the Great mentally shines forth upon all; come therefore, let us stand in the house of God, fervently gazing, delighting in this saint's wonders, enlightened as by a ray of his life, refreshed by a pure spirit, imitating his faith, warmth, and humility, whereby he was shown to be a dwelling of the divine nature; unto whom crying aloud we sing: O heavenly-manifest Basil, venerable one.[^662]
 
-*Ode 7. — Heirmos:*
+*Ode 7. — Irmos:*
 When the golden image was worshiped on the plain of Dura, Thy three youths disregarded the godless com-
 
 === LEAF p198 ===
@@ -164,7 +164,7 @@ The sounding of the dew-laden wind and the descent of the angel of God preserved
 *The Second Choir:*
 He who quenched the lofty flame of the furnace which bore the godly youths, and washed away all the intractable murky gloom of sin with the dew of the Spirit, has consumed the heads of the dragons in the stream.[^673]
 
-*Ode 8. — Heirmos:*
+*Ode 8. — Irmos:*
 Bless the Lord, ye works, as Lord, and supremely exalt Him unto all ages: God the Word, Who by ineffable wisdom composed all things, and brought them from non-existence into being.[^674]
 
 *Troparia of the Circumcision:*

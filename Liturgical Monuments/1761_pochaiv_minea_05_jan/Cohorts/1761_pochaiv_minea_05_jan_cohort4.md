@@ -11,7 +11,7 @@ Whom the Law spoke of of old, and the holy choir of prophets, Christ comes, rene
 *Troparion:*  
 "Marvelous and dreadful things do I behold today," said John; "for now the Fountain of immortality comes to ask divine baptism from a small drop."  
 
-*Another [Canon of the Saint]. Heirmos:*  
+*Another [Canon of the Saint]. Irmos:*  
 Why hast Thou cast me away from Thy countenance, O Light unsetting, and an alien darkness hath covered me, accursed one? But turn me, and direct my paths unto the light of Thy commandments, I pray Thee![^107]  
 
 *Troparion:*  
@@ -23,7 +23,7 @@ Thy heart, O father, was blameless in the ordinances of the common Master, for W
 *Theotokion:*  
 Rejoice, thou who alone broughtest forth the All-powerful One, Who became poor in the flesh! Rejoice, restoration of the fallen world, all-immaculate one! Rejoice, loiter of sorrow! Rejoice, salvation of the faithful! Rejoice, most high throne of God!  
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 The uttermost abyss of sins hath encompassed me, but as the prophet Jonah, O Lord, O Lord, bring up my life from corruption![^109]  
 
 *Troparion:*  
@@ -35,7 +35,7 @@ Being an abyss of righteousness, O Christ, Thou now comest forward unto the rive
 *Troparion:*  
 "Streams of the river, how shall they contain Thee, Who art truly the Stream of incorruption, O Christ?" cried the Forerunner; "Glory to Thy boundless compassion!"  
 
-*Another [Canon of the Saint]. Heirmos:*  
+*Another [Canon of the Saint]. Irmos:*  
 I will pour out my prayer unto the Lord, and unto Him will I declare my afflictions, for my soul is filled with evils...
 
 === LEAF p32 ===
@@ -63,7 +63,7 @@ Being in the streams of the Jordan today, the Lord cries aloud unto John: "Fear 
 *Ikos:*  
 "I demand not of thee, O Baptist, to overstep the boundaries; I say not unto thee: Tell Me what thou sayest unto the lawless, and teachest sinners; only baptize Me in silence, and wait for what comes from baptism; for on this account thou shalt receive a dignity which was not given unto the angels; for I will make thee greater than all the prophets. For none of them saw Me plainly, but in types and shadows and enigmas; but thou hast seen Me standing before thee: for I am come to save Adam, the first-formed."[^113]  
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 When the golden image was worshiped on the plain of Dura, Thy three youths disregarded the ungodly command; cast into the midst of the fire, being bedewed, they sang: Blessed art Thou, O God of our fathers![^114]  
 
 *Troparion:*  
@@ -79,7 +79,7 @@ Clothing me in a holy garment, O Christ, who had been stripped bare by the couns
 *Troparion:*  
 Thou hast kindled Thy precious flesh as a lamp in the midst of the Jordan, O Christ, and hast sought out the image buried by passions and sin, and having found it, Thou didst adorn it by Thy baptism, O Good One; therefore we sing unto Thee.[^115]  
 
-*Another [Canon of the Saint]. Heirmos:*  
+*Another [Canon of the Saint]. Irmos:*  
 The youths who arrived from Judea in Babylon of old trampled down the flame of the furnace by their faith in the Trinity, singing: O God of our fathers, blessed art Thou![^116]  
 
 *Troparion:*  
@@ -97,7 +97,7 @@ O glorious pillar, enlightened by the spiritual dawn, destroy the darkness of ma
 *Theotokion:*  
 O most marvelous Maiden, thou didst bring forth Him Who exists before all ages, Who was made like unto us out of extreme compassion, that He might save those who sing: O God of our fathers, blessed art Thou!  
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Unto God Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew: hymn the Lord as works, and exalt Him supreme unto all ages![^119]  
 
 *Troparion:*  
@@ -112,13 +112,13 @@ Seeking to dry up the streams of the enemy's malice, and to calm the sea of pass
 *Troparion:*  
 O Creator of hours and years, having come under years out of compassion, Who didst shine forth timelessly from the Father without beginning: Thou art come to wash away the sins of all committed in time, in the streams of the Jordan.  
 
-*Another [Canon of the Saint]. Heirmos:*  
+*Another [Canon of the Saint]. Irmos:*  
 
 === LEAF p34 ===
 [Fol. 16v]
 *Month of January*
 
-*Saint's Canon. Heirmos:*  
+*Saint's Canon. Irmos:*  
 Having become victors over the tyrant and the flame by Thy grace, cleaving earnestly unto Thy commandments, the youths cried aloud: Bless the Lord, all ye works of the Lord![^122]  
 
 *Troparion:*  
@@ -136,7 +136,7 @@ By divine virtues, O father, thou didst make fair thy heart, being wholly adorne
 *Theotokion:*  
 Following thy divine words, all human generations, we bless thee, the all-blessed one, and we sing: Bless the Lord, all ye works of the Lord![^125]  
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 God the Word of God, Who by ineffable wisdom came to renew Adam, who had grievously fallen into corruption through eating, ineffably incarnate for our sake of the Holy Virgin: with one mind, ye faithful, in hymns we magnify Him.[^126]  
 
 *Troparion:*  
@@ -160,7 +160,7 @@ The voice of one crying was heard in desolate hearts: "Be glad, Christ is come, 
 
 ...that all things might be sanctified: the sea, the springs and rivers, the valleys and marshes, and the whole world under the sun.[^130]  
 
-*Another [Canon of the Saint]. Heirmos:*  
+*Another [Canon of the Saint]. Irmos:*  
 Truly we confess thee as the Birthgiver of God, saved through thee, O pure Virgin, magnifying thee with the bodiless choirs.[^131]  
 
 *Troparion:*  
@@ -294,10 +294,10 @@ Thy martyr, O Lord, Gordius, in his suffering received an incorruptible crown fr
 Make ready, O Zebulun, and adorn thyself, O Naphtali! O river Jordan, halt; receive, leaping for joy, the Master Who comes to be baptized! Be glad, Adam with our first mother; hide not yourselves as in paradise of old: for seeing you naked, He hath appeared, that He may clothe you in the first garment; Christ hath appeared, willing to renew the whole creation.[^160]  
 
 *At Compline, the Triodion [Trepesnets].*  
-*The Heirmoi twice; the Troparia to 6.*  
+*The Irmoi twice; the Troparia to 6.*  
 *Tone 2:*  
 *Whose acrostic is: I sing on the fourth.*  
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Having established me on the rock of faith, Thou hast enlarged my mouth against my enemies; for my spirit rejoiced to sing: There is none holy as our God, and none righteous beside Thee, O Lord![^161]  
 
 *Troparion:*  
@@ -309,7 +309,7 @@ Cruel was Herod's counsel, who first slew the age of infants, filling Bethlehem 
 *Another Triodion, Ode 5.*  
 *Tone 6.*  
 *Whose acrostic is: And the fore-sabbath.*  
-*Heirmos:*  
+*Irmos:*  
 Early in the morning I rise unto Thee Who out of compassion didst empty Thyself without change, and willedst to be baptized by the hand of a servant, O Word of God: grant peace unto me who am fallen, O Lover of mankind![^163]
 
 === LEAF p40 ===
@@ -322,7 +322,7 @@ Having purified our minds and having advanced by the communion of the mystery of
 *Troparion:*  
 Behold, ye friends, the voice of the Word, the lamp of the Sun, the friend of the Bridegroom, crying unto the people: "Repent!" and make haste to be cleansed for the meeting of the Creator.[^164]  
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 When the tyrant's voice prevailed, the furnace was heated sevenfold of old; wherein the youths were not burned, having trampled upon the king's decree, but cried aloud: Bless the Lord, all ye works of the Lord, and exalt Him supreme unto all ages![^165]  
 
 *Troparion:*  
@@ -334,7 +334,7 @@ Christ comes taking away every tear from every face, painlessly calming the pain
 *Troparion:*  
 Souls are sacredly ministered to by the God-given bath of baptism, and by the fire of the Spirit which cleanses passions and consumes all the matter of defiled malice; granting grace to cry aloud in compunction: We exalt Thee supreme, O Christ, unto the ages!  
 
-*Another [Triodion]. Heirmos:*  
+*Another [Triodion]. Irmos:*  
 Unto the pillar of malice...  
 
 *Troparion:*  

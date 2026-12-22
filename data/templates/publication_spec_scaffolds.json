@@ -1,8 +1,8 @@
 {
   "engine_codified_decisions": {
     "melodic_models_podobny": "3-Layer Canonical Standard enforced by hymnographic_gold_normalizer.py: *Tone N, Podoben: \"<Canonical English Incipit>\" (<Slavonic Witness>):* (never transliterated-first or square-bracketed).",
-    "heading_and_rubric_hierarchy": "H1 (#) reserved strictly for Part landmarks in publication_spec; H2 (##) allowed only for primary printed day/service headpieces when H1 & H2 is enabled in flash_execution_guardrails; all sub-services, hours, canons, odes, heirmoi, troparia, and rubrics rendered as inline italics (*...*), never ### or ####.",
-    "canon_and_stanza_typography": "Structured Liturgical Stanzas: each Heirmos, Troparion, Theotokion, and Sticheron is a distinct paragraph preceded by its inline italic role tag (*Ode N. Heirmos:*, *Troparion:*, *Theotokion:*). Litany/dialogue speakers in bold (**Priest:**, **Deacon:**, **Choir:**).",
+    "heading_and_rubric_hierarchy": "H1 (#) reserved strictly for Part landmarks in publication_spec; H2 (##) allowed only for primary printed day/service headpieces when H1 & H2 is enabled in flash_execution_guardrails; all sub-services, hours, canons, odes, irmoi, troparia, and rubrics rendered as inline italics (*...*), never ### or ####.",
+    "canon_and_stanza_typography": "Structured Liturgical Stanzas: each Irmos, Troparion, Theotokion, and Sticheron is a distinct paragraph preceded by its inline italic role tag (*Ode N. Irmos:*, *Troparion:*, *Theotokion:*). Litany/dialogue speakers in bold (**Priest:**, **Deacon:**, **Choir:**).",
     "recensional_variants_and_homilies": "100% Epigraphic Fidelity (Rule 16): translate the physical print strictly as inked without silent harmonization to Nikonian or standard modern editions; document significant recensional variants in footnotes [^N].",
     "front_matter_paratext_and_titulature": "Baroque heraldic virshi rendered in formal rhythmic unrhymed verse with heraldic notes; Early Modern Ruthenian (prosta mova) prefaces rendered in elevated 17th-century theological prose with marginal citations mapped to [^N]; Imperial, Papal, and Archiepiscopal titulature rendered in full diplomatic translation.",
     "modular_part_slicing_and_appendices": "Follow physical leaf order 100% (Part 0 front matter, Part 1..K primary liturgical divisions/Tones) and isolate distinct rear appendices (Parastas, Hagiography, Typikon/Gospel Pillars) into their own dedicated final Part.",
@@ -101,7 +101,7 @@
       },
       "prompt_guardrails": [
         "Enforce the 3-Layer Melodic Model (Podoben) Standard: *Tone N, Podoben: \"<Canonical English Incipit>\" (<Slavonic Witness>):*.",
-        "Format every Ode, Heirmos, Troparion, and Theotokion as an inline italic role tag (*Ode N. Heirmos:*, *Troparion:*, *Theotokion:*), never as ### or #### headings.",
+        "Format every Ode, Irmos, Troparion, and Theotokion as an inline italic role tag (*Ode N. Irmos:*, *Troparion:*, *Theotokion:*), never as ### or #### headings.",
         "When consolidated Weekday Offices follow Tone 8, emit `# WEEKDAY OCTOECHOS` at their opening leaf."
       ],
       "parts": [
@@ -372,10 +372,10 @@
     "irmologion": {
       "default_genre_register": "hymnographic",
       "recommended_cohort_size": 10,
-      "canonical_h1_instruction": "Emit H1 (`# ...`) at the opening of each Tone (`# TONE 1`..`# TONE 8`) or major Festal/Theotokarion section (`# FESTAL HEIRMOI`, `# DOGMATIKA AND THEOTOKIA`, `# LITURGICAL CHANTS`).",
+      "canonical_h1_instruction": "Emit H1 (`# ...`) at the opening of each Tone (`# TONE 1`..`# TONE 8`) or major Festal/Theotokarion section (`# FESTAL IRMOI`, `# DOGMATIKA AND THEOTOKIA`, `# LITURGICAL CHANTS`).",
       "allowed_h1_patterns": [
         "^#\\s+(?:THE\\s+)?(?:PREFACE|FOREWORD|TO\\s+THE\\s+READER)",
-        "^#\\s+(?:THE\\s+)?(?:PART\\s+[IVXLCDM\\d]+|TONE\\s+\\d+|BEGINNING\\s+OF\\s+TONE\\s+\\d+|FESTAL\\s+HEIRMOI|DOGMATIKA|LITURGICAL\\s+CHANTS|APPENDIX)"
+        "^#\\s+(?:THE\\s+)?(?:PART\\s+[IVXLCDM\\d]+|TONE\\s+\\d+|BEGINNING\\s+OF\\s+TONE\\s+\\d+|FESTAL\\s+(?:IRMOI|HEIRMOI)|DOGMATIKA|LITURGICAL\\s+CHANTS|APPENDIX)"
       ],
       "gate_policy": {
         "sgc02_min_ratio": 0.5,
@@ -391,7 +391,7 @@
       },
       "prompt_guardrails": [
         "Preserve colometric breathing/phrase asterisks (*) in Source Text/ and render clean English punctuation in Draft/.",
-        "Format every Ode and Heirmos role tag as inline italics (`*Ode 1. Heirmos:*`)."
+        "Format every Ode and Irmos role tag as inline italics (`*Ode 1. Irmos:*`)."
       ],
       "parts": [
         {
@@ -403,7 +403,7 @@
         {
           "id": "part1",
           "suffix": "part1_tone1.md",
-          "title": "TONE 1: HEIRMOI AND CHANTS",
+          "title": "TONE 1: IRMOI AND CHANTS",
           "start_landmark": "^#+\\s*(?:TONE\\s+(?:1|I|FIRST)|BEGINNING\\s+OF\\s+TONE\\s+1|PART\\s+I)\\b"
         }
       ]

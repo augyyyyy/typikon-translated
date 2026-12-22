@@ -10,7 +10,7 @@ They who wounded thy body as thou didst emulate the life of the bodiless powers,
 *Theotokion:*
 O bride of God, who didst give birth unto the Master and Helmsman: calm the tumult of my passions, and the tempest of my transgressions!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Why hast Thou cast me away from Thy presence, O Light never-setting, and alien darkness has covered me, the wretched one? But convert me, and unto the light of Thy commandments direct my paths, I pray Thee![^204]*
 
 *Troparion:*
@@ -25,7 +25,7 @@ With heavenly food angels fed thee in prison, O martyr; for thou didst desire th
 *Theotokion:*
 Having motherly boldness toward thy Son, O all-pure one, disregard not, we pray, the kindred providence that is over us; for as Christians we mercifully offer thee as the sole cleansing before the Master.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Cleanse me, O Savior, for many are my transgressions, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and give ear unto me, O God of my salvation![^205]*
 
 *Troparion:*
@@ -43,7 +43,7 @@ Bearing as a new babe Him Who is God before the ages, incarnate from thee, O all
 
 *Kontakion and Ikos of the Feast.*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The Judean youths who came of old to Babylon, by faith in the Trinity trampled the flame of the furnace, singing: Blessed art Thou, O God of our fathers![^207]*
 
 *Troparion:*
@@ -58,7 +58,7 @@ Cast into the furnace, thou wast not burned; for He Who saved the three youths i
 *Theotokion:*
 As an animate ark thou didst receive the unoriginate Word; as a holy temple thou didst contain the Creator; as a fiery throne thou bearest the Master of all creation, O Mother of God.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The Chaldean tyrant furiously kindled the furnace sevenfold for the godly; but having seen them saved by a greater power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, sing praises; ye people, supremely exalt Him unto all ages![^209]*
 
 *Troparion:*
@@ -76,7 +76,7 @@ Even as Daniel shut the mouths of the wild beasts,[^210] by the divine hymns of 
 *Theotokion:*
 Following thy voice, O all-pure one, we call thee blessed, the blessed one who didst truly bear in the flesh Him Who is blessed, Who dwells in unapproachable light, the Giver of light, Giver of life, and Master: Whom, ye youths, bless; ye priests, sing praises; ye people, supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Every ear was terrified at the ineffable condescension of God: how the Most High willingly came down even unto the flesh, having become man from a virginal womb. Therefore, the faithful, we magnify the all-pure Birthgiver of God.*
 
 *Troparion:*
@@ -115,7 +115,7 @@ Thy martyr Isidore, O Lord, in his suffering received an incorruptible crown fro
 *Glory... Both now... of the Feast.*
 
 *Canon, Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Having passed through the water as upon dry land, and having escaped the evil of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God![^212]*
 
 *Troparion:*
@@ -133,7 +133,7 @@ Having lawfully ordered thy life, O martyr Isidore, as...
 *Theotokion:*
 Having truly given birth in nature unto God, thou art truly named the Birthgiver of God, bearing the title corresponding unto each through divine childbearing, O pure one.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thou art the confirmation of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee![^213]*
 
 *Troparion:*
@@ -156,7 +156,7 @@ Rousing thyself against the serpent, thou didst set up a trophy of victory, O ma
 
 *Glory... Both now... of the Feast.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, not leaving the Father's bosom and visiting our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind![^214]*
 
 *Troparion:*
@@ -174,7 +174,7 @@ Following the death of the Master, for His sake thou didst endure passions; ther
 *Theotokion:*
 Becoming incarnate, He renews all mankind, O all-pure one; united unto him, not leaving the Father's bosom, He willed to dwell in thy womb; and having willingly become poor through the wealth of His mercy, He enriched the world with divinity.[^216]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Why hast Thou cast me away from Thy presence, O Light never-setting, and alien darkness has covered me, the wretched one? But convert me, and unto the light of Thy commandments direct my paths, I pray Thee![^217]*
 
 *Troparion:*
@@ -189,7 +189,7 @@ The Church of Christ is adorned with thy honorable blood, O blessed one, and is 
 *Theotokion:*
 Human nature, defiled by the first transgression and grievously corrupted and deadened, thou didst raise up, having given birth beyond understanding unto the Source of immortality, O all-blameless Sovereign Lady, Birthgiver of God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will pour out my prayer unto the Lord, and unto Him will I proclaim my griefs, for my soul is filled with evils, and my life has drawn near unto hades, and like Jonah I pray: Lead me up from corruption, O God![^219]*
 
 *Troparion:*
@@ -210,7 +210,7 @@ O Mary, dwelling place of the Master, shining radiantly like a lily with the bri
 
 *Kontakion and Ikos of the Feast.*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The Hebrew youths in the furnace boldly trampled the flame, and transformed the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages![^222]*
 
 *Troparion:*
@@ -222,7 +222,7 @@ O thy most noble struggles, whereby thou didst destroy the delusion of idols, an
 *Theotokion:*
 Heal the wounds of my transgressions with the oil of thy mercy, O Sovereign Lady Virgin, for him who cries: Blessed, O all-pure one, is the fruit of thy womb![^223]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The Chaldean tyrant furiously kindled the furnace sevenfold for the godly; but having seen them saved by a greater power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, sing praises; ye people, supremely exalt Him unto all ages![^224]*
 
 *Troparion:*
@@ -240,7 +240,7 @@ Thy body was shown forth radiant unto those who love thee, borne in escort by th
 *Theotokion:*
 Childish tongues cannot praise thee, O Parent of God, Mary, bride of God; for thou didst bear God Who is over all, O pure maiden, from a virginal and unwedded womb: Whom the youths bless, the priests praise in hymn, and the people supremely exalt unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Heaven was terrified at this, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens. Therefore the ranks of angels and men magnify thee as the Birthgiver of God.*
 
 *Troparion:*
@@ -284,11 +284,11 @@ O venerable father, into all the earth has gone out the sound of thy righteous d
 *Troparion, Tone 8:*
 With the streams of thy tears thou didst cultivate the barren desert, and by sighings from the depth thou didst bring forth fruit a hundredfold in thy labors; and thou wast a beacon unto the universe, shining with wonders, O Pachomius our father: pray unto Christ God that our souls may be saved![^230]
 
-*Canon of the Feast, with the Heirmos, to 6; and of the Saint, to 6.*
+*Canon of the Feast, with the Irmos, to 6; and of the Saint, to 6.*
 *Whose acrostic is: "To Pachomius lovingly gives praise."*
 
 *Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Of old an almighty power laid low the whole host of Pharaoh in the deep; and the incarnate Word consumed all-wicked sin: the supremely glorified Lord, for gloriously is He glorified![^231]*
 
 *Troparion:*
@@ -303,7 +303,7 @@ Thou didst fill the heavenly ranks with joy, O wise one, having known the Creato
 *Theotokion:*
 Thou wast higher, O pure Ever-Virgin, than all invisible and visible creation; for thou didst bear the Creator, even as He was well pleased to become incarnate in thy womb: Whom do thou pray with boldness to save our souls!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *The desert has blossomed like a lily, O Lord: the barren Church of the gentiles, through Thy coming, wherein my heart is established![^232]*
 
 *Troparion:*

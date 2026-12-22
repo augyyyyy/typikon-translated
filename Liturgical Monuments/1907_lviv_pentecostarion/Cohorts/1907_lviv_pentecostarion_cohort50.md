@@ -15,7 +15,7 @@ Hades having been despoiled by Thee, O Giver of life, and the world having been 
 
 *Glory to the Father, and to the Son, and to the Holy Spirit, both now and for ever and unto ages of ages. Amen. The same.*
 
-*And Psalm 50. The Canon of the Feast with its heirmoi to 8, and of the Menaion to 4. Kontakion and Exapostilarion of the Feast.*[^1800]
+*And Psalm 50. The Canon of the Feast with its irmoi to 8, and of the Menaion to 4. Kontakion and Exapostilarion of the Feast.*[^1800]
 
 *At the Aposticha, stichera.*  
 *Tone 2, Podoben: "O House of Ephratha" (До́ме Е҆ѵфра́ѳовъ):*  
@@ -34,7 +34,7 @@ Thou didst ascend in glory from earth unto the heavens, filling all things with 
 *And the usual dismissal.*[^1807]
 
 *On Saturday after the Ascension, the Four-Ode Canon.*  
-*Tone 8, Ode 6. Heirmos:*  
+*Tone 8, Ode 6. Irmos:*  
 I will pour out my prayer unto the Lord, and unto Him will I declare my sorrows; for my soul is filled with evils, and my life hath drawn near unto hades, and like Jonah I pray: Lead me up from corruption, O God![^1808]
 
 *Troparion:*  
@@ -51,7 +51,7 @@ Beholding the fearful ascent of the Word, the Disciples cried aloud: Send down u
 *Theotokion:*  
 Thou hast deified human nature, being ineffably born of the Virgin, O consubstantial Word of the Father, and hast ascended with glory: grant peace unto Thy Disciples, and unto the world rich mercy.[^1812]
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The Hebrew children boldly trod down the flame in the furnace, and changed the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages![^1813]
 
 *Troparion:*  
@@ -69,7 +69,7 @@ Clap your hands, all ye nations, shout unto God with rejoicing: Christ hath asce
 *Theotokion:*  
 Without emptying the Father's bosom, the Word was incarnate in thy womb, delivering us from unreason, O Virgin, who sing unto the Lord God unto the ages.[^1817]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The Chaldean tyrant furiously heated the furnace sevenfold for the godly; but seeing them saved by a higher Power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye peoples, supremely exalt Him unto all ages![^1818]
 
 *Troparion:*  
@@ -86,7 +86,7 @@ Having accomplished all things, O Lord, as immutable God, Thou didst ascend unto
 *Theotokion:*  
 O All-pure Mother of God, cleanse the wounds of my soul and the sores of my sin, pouring forth the fountain from the ribs of Thy Childbearing, and cleansing them with the streams that flow therefrom: for unto thee do I cry, and unto thee do I fall down, and thee do I invoke, the only Savior-protectress.[^1822]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Every hearing was struck with awe at the ineffable condescension of God, how the Most High willingly came down even unto the flesh, having become man from a Virgin womb: therefore we faithful magnify the all-pure Theotokos.[^1823]
 
 *Troparion:*  

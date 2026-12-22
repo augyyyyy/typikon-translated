@@ -66,7 +66,7 @@ It was as on this day, that the sons and daughters of Job were drinking wine in 
 
 *Whereon we chant the Tri-ode, the composition of the lord Andrew of Crete.*[^88]
 
-*Tone 2. Ode 3. Heirmos:*  
+*Tone 2. Ode 3. Irmos:*  
 My barren mind, show Thou forth fruitful, O God, Cultivator of the good, Planter of blessings, by Thy tender-hearted compassion!
 
 *Troparia:*  
@@ -94,7 +94,7 @@ The Ewe-lamb that bare Thee, the Shepherd and the Lamb, ever prays, O Jesus God,
 Lo, the crafty council in truth gathered furiously, to condemn as a convict Him Who sits on high, as the Judge of all and the Lord; now Herod and Annas, together also with Caiaphas, gather with Pilate to examine the One Long-suffering Lord.
 
 === LEAF p65 ===
-*Tone 2. Ode 8. Heirmos:*  
+*Tone 2. Ode 8. Irmos:*  
 Him Who in the bush to Moses prefigured the wonder of the Virgin of old on Mount Sinai: praise, bless, and exalt Him above all unto all ages!
 
 *Troparia:*  
@@ -121,9 +121,9 @@ With the Father, the Son, and the Holy Spirit, we glorify the Holy Trinity in on
 Through the prayers, O Savior, of Thine all-pure Mother and of Thine Apostles, send down Thy mercies richly upon us, and grant Thy peace unto Thy people.
 
 *We praise, we bless, and we worship the Lord.*  
-*And again the Heirmos: Him Who in the bush to Moses...*
+*And again the Irmos: Him Who in the bush to Moses...*
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 The Word Who pre-shone timelessly from the Father, supernaturally conceived in the womb according to the flesh, in unceasing hymns do we, the faithful, magnify!
 
 *Troparia:*  
@@ -180,9 +180,9 @@ At that time, the people that was with Jesus bore witness when He called Lazarus
 Even as the Father said unto Me, so I speak.
 
 *Psalm 50. And the Tri-ode, the composition of the lord Cosmas, whose acrostic is: "On Wednesday I sing" [Τετράδι ψάλλω / (* (* (*Тетра́ди ѱалѡ̂*)*)*)].*[^93]  
-*That is: On Wednesday I sing. The Heirmoi twice, and the troparia on 12. The last Heirmos by both choirs together.*
+*That is: On Wednesday I sing. The Irmoi twice, and the troparia on 12. The last Irmos by both choirs together.*
 
-*Tone 2. Ode 3. Heirmos:*  
+*Tone 2. Ode 3. Irmos:*  
 Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies; for my spirit rejoiced when singing: There is none holy as our God, and there is none righteous beside Thee, O Lord!
 
 *Troparia:*  
@@ -208,7 +208,7 @@ On Holy and Great Wednesday, the most divine Fathers commanded that commemoratio
 === LEAF p69 ===
 seems to me, and in truth, to be more certain according to the Golden-tongued: that these two women are accounted: one indeed, as has been said, among three Evangelists, being a harlot and a sinner, who poured myrrh upon Christ's head; and the other in John, Mary the sister of Lazarus, who brought and poured it upon the divine feet of Christ themselves. Other suppers were those in Bethany, and another was the Mystical Supper. And clearly from those things after the account concerning this harlot, the Savior sends the disciples to the city to prepare the Passover: "Go," saying, "into the city to such a man, and say: The Master says, With thee I will keep the Passover with My disciples." And again: "And there shall meet you a man bearing a pitcher of water, and he will show you a large upper room furnished; there make ready for us." And they having gone, he says, found even as He had commanded them, and made ready the Passover, as the legal Passover was near at hand, which He also came and accomplished with the disciples, as the divine Chrysostom says. Thereafter, when the supper was taking place, that is, the Mystical Supper, and the divine washing had been accomplished in the midst, having reclined again, He delivers our Pascha upon the table itself, even as John the Golden-mouthed relates; and these things are thus. But the divine John, and with him Mark, the divine Evangelists, also added the kind of myrrh, naming it genuine [pistic] and costly. For they thought to call it pistic, that is, genuine, unadulterated and unmingled, and trusted unto purity; or perhaps it was a certain name of the most excellent and first myrrh. Mark also adds that from haste the woman broke the vessel, as being narrow-mouthed, which he also calls an alabaster box; and this vessel is of glass, as sacred Epiphanius says, made without a handle, which is also called a bikion.[^97] And that myrrh was composed of many kinds, but especially of these: myrrh, fragrant cinnamon flower, that is, aromatic reed, and oil. But do Thou, Who wast anointed with spiritual myrrh, O Christ God, free us from the passions that assault us, and have mercy on us, for Thou alone art holy and the Lover of mankind. Amen.
 
-*Tone 2. Ode 8. Heirmos:*  
+*Tone 2. Ode 8. Irmos:*  
 When the tyrant's command prevailed, the furnace was heated sevenfold of old, wherein the Youths were not consumed, having trampled down the king's decree, but they cried aloud: Praise the Lord, all ye works of the Lord, and exalt Him above all unto all ages!
 
 *Troparia:*  
@@ -219,11 +219,11 @@ With tears she that was guilty of sins washes the feet of the Creator, and wipes
 Redemption is sacredly accomplished for the woman of good character, from the saving bowels of compassion and the fountain of tears, wherein having washed herself through confession, she was not ashamed, but cried aloud: Praise the Lord, all ye works of the Lord, and exalt Him above all unto all ages!
 
 *We praise, we bless, and we worship the Lord.*  
-*And again the Heirmos: When the tyrant's command prevailed...*
+*And again the Irmos: When the tyrant's command prevailed...*
 
 *We do not sing the Magnificat.*
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 With pure souls and undefiled lips, come, let us magnify the undefiled and most pure Mother of Emmanuel, through whom we bring prayer unto Him that was born of her: Spare our souls, O Christ God, and save us!
 
 *Troparia:*  
@@ -234,7 +234,7 @@ Going unto the lawless rulers, he says: "What will you give me? and I will deliv
 O ungodly one of blinding avarice, whence thou didst obtain forgetfulness that the world is in nowise equal in worth unto a soul, even as thou wast taught; for through despair thou didst hang thyself, O betrayer of the Godhead: Spare our souls, O Christ God, and save us!
 
 === LEAF p70 ===
-*And again the Heirmos: With pure souls and undefiled lips...*
+*And again the Irmos: With pure souls and undefiled lips...*
 
 *Exapostilarion, thrice, as is customary:*  
 Thy bridal chamber I behold adorned, O my Savior, and I have no wedding garment that I may enter therein; enlighten the vesture of my soul, O Giver of light, and save me.

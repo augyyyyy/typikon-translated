@@ -43,7 +43,7 @@ Having previously practiced asceticism upon the mountain, thou didst destroy the
 *At Matins, one canon of the Oktoechos, and two of the saints. Canon of the Prophet.*
 *Whose acrostic is:*
 *I sing the God-inspired words of Hosea. By Theophanes. Tone 1.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Unto God Who helped Moses in Egypt, and through him drowned Pharaoh with his whole army, let us sing a song of victory: for He hath been glorified![^641]
 
 *Troparia:*
@@ -62,7 +62,7 @@ The Father manifestly called out of Egypt Christ Who appeared of the Virgin for 
 *Another Canon of the Venerable One.*
 *Whose acrostic is:*
 *I sing with love of him who is named after courage. By Joseph. Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Of old the overwhelmingly armed power strewed the entire army of Pharaoh upon the deep; and the incarnate Word destroyed all-wicked sin: the all-glorified Lord, for He hath been gloriously glorified![^645]
 
 *Troparia:*
@@ -75,7 +75,7 @@ Bound by the love of Christ, O father, having taken up thy cross rejoicing from 
 *Theotokion:*
 Ever burdening my soul with the sleep of despondency, I flee unto the goodness of thy protection, O all-pure one: rouse me unto the vigilance of repentance, delivering me then from everlasting torment!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Establish me, O Christ, upon the immovable rock of Thy commandments, and enlighten me with the light of Thy countenance: for there is none holy above Thee, O Lover of mankind![^647]
 
 *Troparia:*
@@ -92,7 +92,7 @@ Rejoice, O pure Virgin, who conceived the incarnate Word...[^649]
 === LEAF p184 === (Fol. 91)
 ...Who delivered us from delusion by His holy blood and body.[^650]
 
-*Another [Canon]. Ode 3. Heirmos:*
+*Another [Canon]. Ode 3. Irmos:*
 Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies; for my spirit was made glad to sing: There is none holy as our God, and there is none righteous above Thee, O Lord![^651]
 
 *Troparia:*
@@ -122,7 +122,7 @@ From the daily fast and sufferings let us faithful worthily praise him as a prea
 *Stavrotheotokion:*
 Seeing Thee upon the Cross, O Christ, she who bore Thee in the flesh in the last times, Who was begotten of the unoriginate Father, cried aloud: Woe is me, O most beloved Jesus! How art Thou, Who art glorified as God by the angels, now willingly crucified by lawless men, O Son? I sing of Thee, O Long-suffering One!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I understood Thine economy, O Almighty One, and with fear I glorified Thee, O Savior![^656]
 
 *Troparia:*
@@ -135,7 +135,7 @@ Standing before the Judge of all as a divine prophet: deliver me from passions b
 *Theotokion:*
 Thou hast surpassed the angelic ranks, O Ever-virgin, having borne their Creator in thy womb!
 
-*Another [Canon]. Ode 4. Heirmos:*
+*Another [Canon]. Ode 4. Irmos:*
 Thou camest forth from the Virgin, neither an ambassador nor an angel, but Thyself, O Lord, incarnate, and Thou savedst me, whole man; therefore I cry unto Thee: Glory to Thy power, O Lord![^657]
 
 *Troparia:*
@@ -148,7 +148,7 @@ Him that was diseased, the all-wicked one, with the accursed heresy, O venerable
 *Theotokion:*
 As one fruitful, O all-hymned Maiden, thou didst bring forth the grain of grace which nourishes all who orthodoxly honor thee as the good one, and the Word incarnate of thee, O all-blameless one!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Rising early from the night, we sing unto Thee, O Christ God, Who becamest poor for our sake, and in the flesh enduredst the Cross and death![^659]
 
 *Troparia:*
@@ -164,7 +164,7 @@ Snatch me away from the depth of sins by thy prayers, O prophet Hosea, having bl
 *Theotokion:*
 The Lord of all and King of all, co-unoriginate with the Father, was born under time of thee, O Virgin Mother of God, and was shown forth in the flesh!
 
-*Another [Canon]. Ode 5. Heirmos:*
+*Another [Canon]. Ode 5. Irmos:*
 Enlightenment of those lying in darkness, salvation of the despairing, O Christ my Savior, unto Thee I rise early, O King of peace; enlighten me with Thy radiance, for I know no other God besides Thee![^663]
 
 *Troparia:*
@@ -177,7 +177,7 @@ Having youthfully acted valiantly, O all-blessed one, against demons and against
 *Theotokion:*
 Bearing in thine embrace Christ, Whom having ineffably borne, thou embracest the Word Who bowed down unto those who were wretchedly enslaved unto the evil one, O all-blameless Maiden; therefore we faithful ever call thee blessed!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Thou didst save the prophet from the whale, O Lover of mankind; and bring me up from the depth of transgressions, I pray Thee![^664]
 
 *Troparia:*
@@ -190,7 +190,7 @@ Thou didst show forth the removal of the things of the Law, the falling away of 
 *Theotokion:*
 From thy womb shone forth God the Word, O all-blameless one, ineffably wrapped in flesh for our sake as One full of tender mercy!
 
-*Another [Canon]. Ode 6. Heirmos:*
+*Another [Canon]. Ode 6. Irmos:*
 Wallowing in the abyss of sin, the unfathomable...[^666]
 
 
@@ -226,7 +226,7 @@ Rejoice, dwelling-place of the faithful, O father!
 Rejoice, our advocate and deliverer!
 Rejoice, O father ever-memorable![^669]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Abrahamic youths in the furnace, having prefigured the Trinity, changed the fiery flame into dew, and singing cried aloud: Blessed art Thou, O God of our fathers![^670]
 
 *Troparia:*
@@ -242,7 +242,7 @@ O Hosea, thou didst preach Christ unto us as a fount pouring forth waters of sal
 *Theotokion:*
 Shining forth from the unoriginate Father, He was incarnate of thee, O Maiden Mother of God, for the sake of ineffable mercy, unto Whom singing we cry aloud: Blessed art Thou, O God of our fathers!
 
-*Another [Canon]. Ode 7. Heirmos:*
+*Another [Canon]. Ode 7. Irmos:*
 The God-opposing decree of the lawless tormentor raised the flame high; but Christ spread spiritual dew over the pious youths: He Who is blessed and supremely glorified![^674]
 
 *Troparia:*
@@ -255,7 +255,7 @@ Thy mind being adorned with the most divine motions, O Andrew worthy of wonder, 
 *Theotokion:*
 A temple of the living God wast thou, O all-hymned Virgin, in which He Who dwells in the heavens ineffably made His abode, and for His goodness' sake was well-pleased to become Man!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Who preserved the children in the fiery flame of the burning furnace, and descended unto them in the form of an angel: sing unto the Lord, and supremely exalt Him unto all ages![^676]
 
 *Troparia:*
@@ -272,7 +272,7 @@ God the Word, co-eternal with the Father, appeared incarnate of the holy Virgin 
 === LEAF p189 ===
 ...sing unto the Lord, and supremely exalt Him unto all ages![^679]
 
-*Another [Canon]. Ode 8. Heirmos:*
+*Another [Canon]. Ode 8. Irmos:*
 Of old in Babylon the fiery furnace divided its action by the command of God, consuming the Chaldeans, but bedewing the faithful who sang: Bless the Lord, all ye works of the Lord![^680]
 
 *Troparia:*
@@ -285,7 +285,7 @@ With miracles thou waterest the faithful as with waters, and drivest away the sp
 *Theotokion:*
 Thou wast shown forth more spacious than the heavens, O Virgin, having contained in thy womb God Who cannot be contained by all; entreat Him, O pure Lady, to deliver from soul-corrupting constraint those who piously sing of thee!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Rejoice, praise of virginity; rejoice, all-pure Mother, whom all creation magnifies with divine songs![^681]
 
 *Troparia:*
@@ -298,7 +298,7 @@ With praises, O Hosea, thou standest before the Master praising Him with the ang
 *Theotokion:*
 Desiring to save man, the Savior and Lord was clothed in our flesh of the all-pure Virgin!
 
-*Another [Canon]. Ode 9. Heirmos:*
+*Another [Canon]. Ode 9. Irmos:*
 The Son of the unoriginate Father, God and Lord, incarnate of the Virgin appeared unto us to enlighten the darkened and to gather together the dispersed; therefore we magnify the all-hymned Mother of God![^682]
 
 *Troparia:*

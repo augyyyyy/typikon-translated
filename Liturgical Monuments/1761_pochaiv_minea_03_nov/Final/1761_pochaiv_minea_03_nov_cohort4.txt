@@ -14,7 +14,7 @@ Offered as a lamb, depicting the death of the Good Chief Shepherd, thou didst of
 *Theotokion:*
 Save us from dangers and sorrows, O all-immaculate Theotokos, and deliver us from future torments by thy supplications!
 
-*Ode 6, Canon of the Martyrs. Heirmos:*
+*Ode 6, Canon of the Martyrs. Irmos:*
 "I will sacrifice unto Thee with the voice of praise, O Lord," the Church cries aloud unto Thee, having been cleansed from the demons' blood by the blood which for mercy's sake flowed from Thy side.[^114]
 
 *Troparion:*
@@ -29,7 +29,7 @@ Unmercifully wounded with rods, thou didst rejoice, having the Cross of the Lord
 *Theotokion:*
 The bush prefigured the great mystery, surpassing understanding, of thy childbirth, being wholly wrapped with fire yet in no wise consumed, O all-hymned Virgin!
 
-*Canon of Saint George. Heirmos:*
+*Canon of Saint George. Irmos:*
 I have entered into the depths of the sea, and the tempest of my many sins has engulfed me; but as God, lead up my life from the depth, O Plenteous in mercy![^117]
 
 *Troparion:*
@@ -66,7 +66,7 @@ Rejoice, unto whom every faithful one flees for refuge!
 Rejoice, through whom the Creator is praised!
 Rejoice, O martyr George!
 
-*Ode 7, Canon of the Martyrs. Heirmos:*
+*Ode 7, Canon of the Martyrs. Irmos:*
 Thou Who savedst Thy children of Abraham in the fire, and slewest the Chaldeans, whom justice righteously condemned: O supremely hymned Lord God of our fathers, blessed art Thou![^120]
 
 *Troparion:*
@@ -81,7 +81,7 @@ Acepsimas, Joseph, and Aeithalas, three luminaries of the all-honorable Trinity,
 *Theotokion:*
 Blessed is the Fruit of thy blessed womb, Whom the heavenly powers and the assemblies of earthly beings bless, Who delivered us from the first curse, O blessed one!
 
-*Canon of Saint George. Heirmos:*
+*Canon of Saint George. Irmos:*
 The three youths in Babylon, turning the tyrant's command into folly, cried aloud in the midst of the flame: Blessed art Thou, O Lord God of our fathers![^121]
 
 *Troparion:*
@@ -100,7 +100,7 @@ Thou gavest thy limbs zealously to be cut in pieces for Christ, yet thou didst r
 *Theotokion:*
 All creation offers praise unto God, Who was born of thy most pure womb, O all-undefiled Maiden, and Who delivered us all from the ancient curse.
 
-*Ode 8, Canon of the Martyrs. Heirmos:*
+*Ode 8, Canon of the Martyrs. Irmos:*
 The childbirth of the Theotokos saved the pious children in the furnace: then prefigured, but now fulfilled, it moves the whole inhabited earth to sing unto Thee: Hymn the Lord, O ye works, and supremely exalt Him unto all ages![^122]
 
 *Troparion:*
@@ -115,7 +115,7 @@ Neither fire, nor wounds, nor beasts, nor sword, nor pit, nor death could separa
 *Theotokion:*
 The only unwedded Mother, and the only one surpassing all creation, the most holy mountain, the all-golden table, the Theotokos, praising in hymns we cry: Hymn the Lord, O ye works, and supremely exalt Him unto all ages!
 
-*Canon of Saint George. Heirmos:*
+*Canon of Saint George. Irmos:*
 O Almighty Deliverer of all, having descended, Thou didst bedew in the midst of the flame those who acted piously, and didst teach them to sing: All ye works, bless and hymn the Lord![^125]
 
 *Troparion:*
@@ -135,7 +135,7 @@ By the sprinkling of thy blood, O George, thou didst quench the coals of decepti
 *Theotokion:*
 Thou didst bud forth from the root of Jesse, and didst uproot the wicked root, having sprouted the Creator of creation, O Maiden, unto Whom we sing: Bless the Lord, all ye works of the Lord![^126]
 
-*Ode 9, Canon of the Martyrs. Heirmos:*
+*Ode 9, Canon of the Martyrs. Irmos:*
 A cornerstone was cut out from thee, the unhewn mountain, O Virgin, even Christ, without hands, Who united the divided natures. Therefore, rejoicing, we magnify thee, O Theotokos![^127]
 
 *Troparion:*
@@ -150,7 +150,7 @@ Adorned, you now stand before the Life-originating Trinity, and enlightened with
 *Theotokion:*
 Save me from despair, O Virgin who conceived the Savior and bore Him in the flesh! For weighed down with the burden of sins, in pain of heart I cry unto thee: Make haste to help thy servant!
 
-*Canon of Saint George. Heirmos:*
+*Canon of Saint George. Irmos:*
 Eve, through the disease of disobedience, brought in the curse; but thou, O Virgin Theotokos, through the budding fruit of thy gestation, didst blossom forth blessing unto the world. Therefore we all magnify thee![^129]
 
 *Troparion:*
@@ -257,7 +257,7 @@ Thy martyr, O Lord, Nicander, in his suffering received an incorruptible crown f
 *Canon of the Venerable One.*
 *Whose Acrostic is:*
 *The Forerunner praises thee as an imitator. Joseph.*[^154]
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 I will open my mouth, and it shall be filled with the Spirit, and I will utter a word unto the Queen Mother; and I will be seen keeping festival radiantly, and rejoicing I will sing of her wonders.[^155]
 
 *Troparion:*
@@ -272,7 +272,7 @@ An obedient humility didst thou possess, O Joannicius; therefore we pray thee, O
 *Theotokion:*
 Thou art the restoration of the fallen and the confirmation of those that stand, O all-undefiled one; therefore I pray thee: set upright my mind that has fallen through sin, O Sovereign Lady, that I may glorify thee!
 
-*Canon of the Martyrs, Tone 4. Ode 1. Heirmos:*
+*Canon of the Martyrs, Tone 4. Ode 1. Irmos:*
 The choirs of Israel, having passed through the Red Sea and the watery deep with dryshod feet, seeing the horsemen, the captains of the enemy, submerged therein, sang with gladness: Let us sing unto our God, for He has been glorified![^156]
 
 *Troparion:*
@@ -294,7 +294,7 @@ Having run the path of martyrdom, visibly manifesting true joy therein, you were
 *Theotokion:*
 He Who is uncircumscribed in the Father's bosom is bodily circumscribed in a mother's bosom, even Christ, Who after childbirth preserved her truly a Virgin beyond understanding; unto Whom we cry aloud with a loud voice: Let us sing unto our God, for He has been glorified![^158]
 
-*Ode 3, Canon of the Venerable One. Heirmos:*
+*Ode 3, Canon of the Venerable One. Irmos:*
 Establish Thy singers, O Theotokos, thou living and inexhaustible Fountain, who have formed a spiritual choir; and in thy divine glory vouchsafe unto them crowns of glory![^159]
 
 *Troparion:*
@@ -309,7 +309,7 @@ Shaken by varied passions, we run in faith unto thy protection, O Joannicius; th
 *Theotokion:*
 By the sprinkling of thy mercy, O Virgin, quench the coals of my passions, O divinely graced one; and kindle the extinguished lamp of my heart, O all-golden lampstand, all-undefiled one![^162]
 
-*Canon of the Martyrs. Heirmos:*
+*Canon of the Martyrs. Irmos:*
 "As the barren woman from the nations has given birth, the Church, and the assembly that was rich in children has waxed feeble," unto our marvelous God let us cry aloud: Holy art Thou, O Lord![^163]
 
 *Troparion:*
@@ -342,7 +342,7 @@ By thy divine childbirth, O pure one, thou didst renew the mortal essence of ear
 *Stavrotheotokion:*
 A sword pierced thy most holy soul,[^170] O all-undefiled Mother of Christ God, when thou beheldest Thy Son and God voluntarily crucified: Whom do thou not cease to entreat, O blessed one, to grant us remission of transgressions!
 
-*Ode 4, Canon of the Venerable One. Heirmos:*
+*Ode 4, Canon of the Venerable One. Irmos:*
 Perceiving the unsearchable divine counsel of Thine incarnation from the Virgin, O Thou Most High, the Prophet Habbakuk cried aloud: Glory to Thy power, O Lord![^171]
 
 *Troparion:*

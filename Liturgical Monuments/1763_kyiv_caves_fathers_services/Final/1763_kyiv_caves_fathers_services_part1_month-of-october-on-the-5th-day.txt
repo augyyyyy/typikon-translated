@@ -16,7 +16,7 @@ Bright and radiant hath shone forth today your memory, O our blessed fathers; fo
 *Troparion, Tone 4:*
 Having illumined your hearts with the light of the commandments of Christ, ye drove away the passionate gloom; therefore did ye three-numbered fathers, Damian, Jeremiah with Matthew, become a dwelling of the Trinity, from Whom having received grace, ye heal the infirm, announce things to come, and being partakers with the angels, pray unto Christ God to grant us communion with the saints!
 *CANON*
-*Tone 2. Ode 1. Heirmos:*
+*Tone 2. Ode 1. Irmos:*
 *Unto God the Savior, Who guided the people in the sea with dry feet, and drowned Pharaoh with all his host, unto Him alone let us sing: for He hath been glorified.*
 *Troparia:*
 Unto God the Savior let us offer praise, glorifying His favorite, all-blessed Damian, the wise physician of the infirm; and let us cry aloud unto Him Who gave such gifts: for He hath been glorified!
@@ -28,7 +28,7 @@ Standing now with the rest before God the Savior, as having boldness, pray throu
 The all-seeing eye of God, beholding thy pure heart, O blessed Matthew, gave thee the gift to know the secrets of men and to reveal them for the profit of all, that guided by thee we may sing unto God: for He hath been glorified!
 *Both now... Theotokion:*
 O noetic Sun, holy and consecrated Virgin, illumine our minds darkened by passions and pleasures, that enlightened by thee, we may sing unto God: for He hath been glorified!
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *By the power of Thy Cross, O Christ, establish my mind, that I may hymn and glorify Thy saving Ascension.*
 *Troparia:*
 Strengthened by the power of God, thou wast gentle and silent, O blessed one, ever with warm prayers unto God, and exercising thyself in diligent reading of the Holy Scriptures, and thereby being established in the Lord.
@@ -44,7 +44,7 @@ The cunning demons who transform themselves into manifold forms and work in our 
 As having received twofold grace from God, Thou healest twofold passions: spiritual ones through diligent prayers, and bodily ones through anointing with holy oil; do Thou heal us who suffer from both ailments, and drive away the passions that oppress us, and pray unto Christ God that those who honor thy holy dormition may obtain everlasting life.
 *Glory: Both now... Theotokion:*
 All-spotless Bride, spacious dwelling of the Word of God: cleanse me who am a foul dwelling of passions, and show me forth as a radiant habitation of virtues, drive away the darkness of iniquities, and by thy prayers count me worthy to partake of the Unwaning Light, that I may sing of thine ineffable mercy!
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I heard the report of the power of the Cross, that Paradise was opened thereby, and I cried aloud: Glory to Thy power, O Lord!*
 *Troparia:*
 Thou didst appear as a sweet-smelling cluster of the vineyard of the Mother of God, watered by the dew of the teachings of the venerable fathers, and didst distil the wine of healings unto all who flee unto thee with faith, O Damian, servant of God.
@@ -54,7 +54,7 @@ As a foreseer of human thoughts, thou didst observe those turning their backs un
 With hidden eyes, O Matthew, thou didst once behold in church a demon walking about in the likeness of a warrior, and casting sticky flowers upon the brothers' cloaks, so that, darkened with sleep, they would depart before the blessing; therefore didst thou instruct them to depart without laziness and to wall themselves about with the weapon of the Cross.
 *Both now... Theotokion:*
 Encompassed by demonic legions and assailed by flattering passions, strengthen me, O Mother of God, and grant me grace to conquer their deceptive wiles, that I may flee beneath thy pure help!
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Rising early, we cry unto Thee, O Lord: Save us! For Thou art our God, and beside Thee we know no other.*
 *Troparia:*
 Seeing those who came in sickness, thy blessed instructor Theodosius commanded thee to offer prayer; and thou, being humble and obedient *To Damian, Jeremiah, and Matthew.*
@@ -65,7 +65,7 @@ Through the clairvoyance given unto thee by God, thou didst see wondrously, O bl
 Thou didst never go forth from the church before the conclusion of the singing, but wast always the last, having an insatiable desire to abide in the doxology of God; therefore God glorified thee before angels and men, O God-bearing Matthew!
 *Both now... Theotokion:*
 Knowing thee to be the holy mountain of God and the house of glory of the Most High, O pure Virgin, falling down in humility I pray: lead me up unto the height of a virtuous life, and make me a pure temple for the reception of divine gifts!
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Cleanse me, for the abyss of my sins seethes within me; yet I cried aloud unto Thee, O Lover of mankind, and Thy right hand saved me, O Lord.*
 *Troparia:*
 Having lived upon earth along the right paths, at thine end thou didst mingle thy prayer unto the Crowner with tears, asking of His goodness that He deprive thee not of the Heavenly Kingdom and the fellowship of thy father, the venerable Theodosius.
@@ -80,7 +80,7 @@ Deliver me, O Sovereign Lady, from the assaults of demonic passions, lest those 
 As the ancient prophets, having received the grace of prophecy, unerringly foresaw by the Spirit and foretold things about to come to pass, so also in our life did ye foretell the evils coming upon us because of our sins; and now, that evils may not overtake us, entreat from Christ God the amendment of our deeds and great mercy!
 *Ikos:*
 Having imitated your namesakes, and having lived angelically upon earth, ye were counted worthy of great gifts, O Jeremiah and Matthew; for foretelling things to come, ye brought many unto correction, put all the demons to shame, and astonished men; and now, living after this temporal life in the endless one with the choirs of angels, ask from Christ God the amendment of our deeds and great mercy!
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Thou Who didst save the hymn-singing children in the fiery furnace: Blessed art Thou, O God of our fathers.*
 *Troparia:*
 An angel of God stood before thee, O master, father Damian, in the likeness of the venerable Theodosius, and falling upon thy breast kissed thee lovingly, as one beloved of God, and together with angels, and thou didst sing: Blessed is the God of our fathers!
@@ -92,7 +92,7 @@ Having love for true salvation, O Matthew, thou didst reveal all hidden things f
 ...sins, and to sing: Blessed is the God of our fathers!
 *Both now... Theotokion:*
 Delivered through thee from all demonic assaults, O most pure one, unceasingly unto Him Who was born of thee do we cry: Blessed is the God of our fathers!
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Him Who was begotten of the Father before the ages as Son and God, and in these latter times was incarnate of the Virgin Mother: praise Him, O ye priests, and exalt Him above all, O ye people, unto all ages.*
 *Troparia:*
 When he who was sent unto thee from the Father in brightness appeared, thou didst recognize him to be thy instructor, the God-bearing Theodosius; and having called him, thou didst make known that he stood speaking, and what he promised thee, O Damian; and he marveled at what was told, and exalted the Lord above all unto the ages.
@@ -103,7 +103,7 @@ All thy knowledge was for the instruction of those being saved, O venerable Matt
 After many revelations thou didst depart in deep old age, O Matthew, to stand with uncovered face before the throne of God; pray also for us, O father, that through thee we also may be counted worthy to behold the Lord, and to exalt Him with praises unto the ages!
 *Both now... Theotokion:*
 Being one in essence of the Trinity, Christ the Word took up His abode in thy womb, O pure Virgin, and appeared in the flesh consubstantial with us: Whom blessing, we exalt Him above all unto the ages!
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Thee Who beyond mind and word art the Mother of God, Who in time didst ineffably bear the Timeless One, we the faithful magnify with one mind.*
 *Troparia:*
 What shall I call thee, this blessed place? A heavenly firmament, whereon the trinity of fathers shines like stars through wonders, and illumines those who celebrate their honored memory and devoutly bless them with hymns!
@@ -120,7 +120,7 @@ Thy temple here is holy, and marvelous in truth; for being thyself the temple of
 Having lived holily upon earth, ye are holy in heaven also, and with the angelic choirs ye stand before God: from Whom having received the reward of your labors, forget us not, but taking us by the hand, guide us into the right way, that through your intercession we may find mercy on the day of judgment.
 
 *To Damian, Jeremiah, and Matthew.*
-*At the Praises (Lauds): Stichera.*
+*At the Praises (Praises): Stichera.*
 *Tone 3. Podoben: "Thou hast Given a Sign" (Да́лъ є҆сѝ зна́менїе):*
 A radiant reception-vessel of the All-Holy Spirit were ye, O all-blessed fathers, and enlightened by Him, in God-beholding manner ye were enriched with the gift of prophecy, and acquired foreknowledge of things to come and true understanding; therefore do we pray you: pray for us unto Jesus the Lover of mankind and Savior of our souls.
 As true prophets, by unerring indications ye foretold all things about to come to pass, and proclaimed them, O hymn-singing fathers: Matthew and Jeremiah, with Damian worthy of wonder; for we know that the Holy Spirit enlightens pure hearts and grants the grace of revelation; therefore we glorify Jesus the Lover of mankind and Savior of our souls Who glorified you.

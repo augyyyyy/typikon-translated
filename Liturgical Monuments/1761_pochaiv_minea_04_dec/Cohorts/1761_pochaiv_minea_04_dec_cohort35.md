@@ -31,7 +31,7 @@ The Virgin has given birth unto the Creator of all things, and the Magi come to 
 
 The prophetic choir celebrates divinely; for the wonder that came to pass in thee, O Virgin: for thou hast borne upon earth God incarnate. Therefore the angels sing with the shepherds, and the Magi with faith cry aloud with Joseph: Wonders unto David the God-ancestor![^544]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Preaching Thy coming, Thy manifestation on earth, O Christ God, the prophet cried aloud with gladness: Glory to Thy power,...[^545]
 
@@ -48,7 +48,7 @@ The Lord Who appeared in the flesh from the Virgin has glorified together your m
 
 Surpassing the ranks of the Cherubim, and having borne in the flesh God Who is carried in hands: Rejoice, unwedded Mother of God!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 O Thou Who hast shone forth light, and illuminated the morning, and displayed the day: Glory to Thee, glory to Thee, O Jesus, Son of God![^546]
 
@@ -64,7 +64,7 @@ Him Whom the prophet David divinely inspired called the rain upon the fleece, Ja
 
 With unceasing voice creation offers the angel's greeting unto thee, O Virgin: Rejoice, pure Mother of Jesus, Son of God!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Prefiguring the three-day burial, the prophet Jonah cried aloud, praying in the whale: Deliver me from corruption, O Jesus, King of hosts![^548]
 
@@ -91,7 +91,7 @@ Today the divine David is filled with gladness, and Joseph with James offers pra
 
 By an ineffable counsel the Bodiless One is born in the flesh; the Uncircumscribed One is now circumscribed by a body, and He preserves both essences without change; He Who is by nature without beginning and alone eternal receives a beginning; He Who is all-perfect is seen as an infant; He Who carries all things is carried in hands. Therefore as God He crowns by His Nativity those honored through kinship with Him; and glorifying them in faith, we cry aloud unceasingly: O Compassionate One, save those who honor Thee![^552]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Abrahamic children of old in Babylon trampled down the furnace flame, crying aloud with hymns: Blessed art Thou, O God of our fathers![^553]
 
@@ -107,7 +107,7 @@ The king among prophets and prophet among kings, with godly-wise James, cries al
 
 In the unburnt bush and in the dew-giving furnace thou wast prefigured, O most pure Mother; without seed thou hast given birth unto God incarnate, O ever-blessed one.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Christ the King, Whom the captive youths confessed, speaking in the furnace with a great voice: Praise the Lord, all ye works![^555]
 
@@ -124,7 +124,7 @@ Unto Christ Who was born of the Virgin, and Who magnified the memory of David, a
 Christ the King, Whom the Mother of God Mary bore for us, and remained a pure Virgin after childbirth: Praise the Lord, all ye works, and supremely exalt Him unto all ages!
 
 *At Ode 9, we sing: More honorable than the Cherubim.*
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 === LEAF p344 ===
 Moses saw the unburnt bush upon the mountain; Joseph heard the ineffable birth within the cave, O undefiled Virgin, unwedded Mother; with hymns we magnify thee, O Mother of God![^556]
@@ -254,8 +254,8 @@ The seedless conception brings forth the Deliverer; and the Magi come to worship
 How was the Incomprehensible One everywhere contained in a womb? How was He Who is in the Father's bosom held in a Mother's arms? Entirely as He knows, as He willed, and as He was well pleased! For being bodiless He was incarnate voluntarily, and He Who is became what He was not for our sake; and without departing from His nature He partook of our compound nature. In twofold nature Christ was born, desiring to fulfill the world on high.[^579]
 
 *Glory, Both now, the same.*
-*First Canon of the Feast, with the heirmos on 6; and of the Saints, two canons, on 8.*
-*Canon of the Feast, Tone 1. Ode 1. Heirmos:*
+*First Canon of the Feast, with the irmos on 6; and of the Saints, two canons, on 8.*
+*Canon of the Feast, Tone 1. Ode 1. Irmos:*
 
 Christ is born, glorify Him! Christ from heaven, go ye forth to meet Him! Christ upon earth, be ye lifted up! Sing unto the Lord, all the earth, and praise Him with gladness, O ye peoples, for He has been glorified![^580]
 
@@ -270,7 +270,7 @@ Beholding man perishing, whom He had created with His hands, the Maker bowed the
 
 The Wisdom, Word, and Power, being the Son and Radiance of the Father, Christ God, hidden from the powers both of heaven and earth, and having become man, has renewed us, for He has been glorified.
 
-*Canon of the Apostle. The work of John of Damascus, Tone 5. Ode 1. Heirmos:*
+*Canon of the Apostle. The work of John of Damascus, Tone 5. Ode 1. Irmos:*
 
 The horse and his rider into the Red Sea, He Who shatters wars with a high arm, Christ shook out; but He saved Israel, singing a song of victory.[^581]
 
@@ -286,7 +286,7 @@ Thou wast worthily summoned to the assistance of the apostles of Christ, and was
 
 Thou indeed for men's sake, O Christ, having assumed humanity from the Virgin, wast swaddled as an infant; and Thy protomartyr, assailed by the hurling of stones, hastens to strip off the body.[^584]
 
-*Another Canon of the Venerable One, the acrostic of which is: "I weave close praises for thee, my brother. Theophanes." Tone 4. Ode 1. Heirmos:*
+*Another Canon of the Venerable One, the acrostic of which is: "I weave close praises for thee, my brother. Theophanes." Tone 4. Ode 1. Irmos:*
 
 Israel of old traversed the Red Sea's deep with unwetted feet, and by Moses' arms outstretched in the form of a cross, overcame the power of Amalek in the wilderness.[^585]
 

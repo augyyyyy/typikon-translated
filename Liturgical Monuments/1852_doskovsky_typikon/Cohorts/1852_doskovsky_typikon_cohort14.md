@@ -14,7 +14,7 @@
 [According to the ancients, Trinity Day]
 
 *The entire service of the feast is unchanged, as set down in order in the Triodion. At Matins, after the Gospel, we do not say* **"Having beheld the Resurrection of Christ"** (*Воскресенїе хрⷭ҇то́во*).  
-*At the Divine Liturgy, the Antiphons of the feast. Instead of the Trisagion:* **"All of you who have been baptized into Christ have put on Christ. Alleluia"** (*Е҆ли́цы во Хрⷭ҇та̀ крⷭ҇ти́стеся*). *Instead of* **"It is truly right"** (*Достойно есть*), *we chant both on the feast and unto the Apodosis the Heirmos:* **"Rejoice, O Queen, boasting of virgins and mothers; for no fluent and eloquent tongue hath speech sufficient to praise Thee worthily..."** (*Ра́дꙋйся цари́це*).
+*At the Divine Liturgy, the Antiphons of the feast. Instead of the Trisagion:* **"All of you who have been baptized into Christ have put on Christ. Alleluia"** (*Е҆ли́цы во Хрⷭ҇та̀ крⷭ҇ти́стеся*). *Instead of* **"It is truly right"** (*Достойно есть*), *we chant both on the feast and unto the Apodosis the Irmos:* **"Rejoice, O Queen, boasting of virgins and mothers; for no fluent and eloquent tongue hath speech sufficient to praise Thee worthily..."** (*Ра́дꙋйся цари́це*).
 
 ☞ *Be it known that on this Sunday of Holy Pentecost, immediately after the Dismissal of the Liturgy, without departing from the church, we begin Vespers, for the sake of the kneeling and the calling down of the Holy Spirit.*[^288]
 
@@ -86,7 +86,7 @@
 
 **Concerning the Daily Katavasia**
 
-*Katavasia (that is, the festal heirmoi wherewith the odes of the canon at Matins are concluded) is chanted on Sundays, Feasts of the Lord and Theotokian Feasts, and of celebrated Saints.*  
+*Katavasia (that is, the festal irmoi wherewith the odes of the canon at Matins are concluded) is chanted on Sundays, Feasts of the Lord and Theotokian Feasts, and of celebrated Saints.*  
 *From September 1 until the Feast of the Elevation of the Holy Cross:* **"The Cross did Moses inscribe..."** (*Кре́стъ начерта́въ*) [Tone 8].  
 *From the Elevation of the Holy Cross until November 21:* **"I shall open my mouth, and it will be filled with the Spirit..."** (*Ѿве́рзꙋ ѹ҆ста̀ моѧ̀*) [Tone 4].  
 *From November 21 until December 31:* **"Christ is born, give ye glory; Christ comes from heaven, meet Him..."** (*Хрⷭ҇то́съ ражда́ется*) [Tone 1].  

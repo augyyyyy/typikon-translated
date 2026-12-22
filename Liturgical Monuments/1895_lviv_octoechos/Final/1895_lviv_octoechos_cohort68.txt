@@ -43,8 +43,8 @@
 
 *Glory... both now... Theotokion:* Him Who before the ages was begotten of the Father without a mother, the Son and Word of God, in these latter times hast thou, O Birthgiver of Good, brought forth incarnate from thy pure blood without a man; Him do thou entreat, to grant us forgiveness of sins before the end.
 
-*Penitential Canon to our Lord Jesus Christ, and to the Holy Martyrs. By Lord Joseph. Tone 6. Ode 1. Heirmos:*
-*Heirmos:* He was unto me a helper and protector for salvation; this is my God, and I will glorify Him; the God of my father, and I will exalt Him: for gloriously hath He been glorified.
+*Penitential Canon to our Lord Jesus Christ, and to the Holy Martyrs. By Lord Joseph. Tone 6. Ode 1. Irmos:*
+*Irmos:* He was unto me a helper and protector for salvation; this is my God, and I will glorify Him; the God of my father, and I will exalt Him: for gloriously hath He been glorified.
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
 
@@ -61,8 +61,8 @@
 
 *Theotokion:* Thou wast shown forth as the gate of life, having shut the gates of death by thy childbearing, O Pure One; thou wast shown forth as the chosen earth, through which human nature was lifted up from earth unto heaven.
 
-*Another Canon, to the Holy Forerunner John. By Joseph. Tone 6. Ode 1. Heirmos:*
-*Heirmos:* The sensible Pharaoh was drowned with all his host, but Israel, passing through the midst of the sea, cried aloud: Let us sing unto the Lord our God, for He hath been glorified.
+*Another Canon, to the Holy Forerunner John. By Joseph. Tone 6. Ode 1. Irmos:*
+*Irmos:* The sensible Pharaoh was drowned with all his host, but Israel, passing through the midst of the sea, cried aloud: Let us sing unto the Lord our God, for He hath been glorified.
 
 *Troparion 1:* A divine Angel foretold thy birth unto thy father, O Angel of God; together with him remember us, that we may find mercy in the day of judgment, O holy Forerunner.
 
@@ -72,7 +72,7 @@
 
 *Theotokion:* By deceit the crafty enemy unceasingly hunts me; snatch me from his snaring, O All-Immaculate One, and guide me, O Theotokos, to do the Master's divine will.
 
-*Tone 6. Ode 3. Heirmos:* Establish upon the rock of Thy commandments, O Lord, my wavering heart, for Thou alone art holy and Lord.
+*Tone 6. Ode 3. Irmos:* Establish upon the rock of Thy commandments, O Lord, my wavering heart, for Thou alone art holy and Lord.
 
 *Troparion 1:* Look down upon me with Thy merciful eye, when I am about to stand before Thee and be judged, O Lord Who alone art easily reconciled.
 
@@ -85,7 +85,7 @@
 === LEAF p674 ===
 *Theotokion:* Thou didst conceive, O Most Holy One, Him Who holds the whole world; therefore I pray thee: Deliver me from every torment that holds me fast.
 
-*Canon to the Forerunner. Heirmos:* Having founded the thought of my soul upon the firm rock of Thy faith, establish me, O Lord; for I have Thee, O Good One, as refuge and establishment.
+*Canon to the Forerunner. Irmos:* Having founded the thought of my soul upon the firm rock of Thy faith, establish me, O Lord; for I have Thee, O Good One, as refuge and establishment.
 
 *Troparion 1:* Grant me now return from the straying way, and stretch forth thy hand unto me, O blessed Forerunner, who am ever sailing in the deep of evils.
 
@@ -95,7 +95,7 @@
 
 *Theotokion:* Thou wast shown forth as the throne of God, O Theotokos, whereon Christ, sitting in the flesh, raised up men from the first fall, who sing unto thee with joyful voices.
 
-*Tone 6. Ode 4. Heirmos:* The Prophet heard of Thy coming, O Lord, and was afraid, that Thou wast about to be born of a Virgin and appear unto men, and he said: I heard report of Thee and was afraid; glory to Thy power, O Lord.
+*Tone 6. Ode 4. Irmos:* The Prophet heard of Thy coming, O Lord, and was afraid, that Thou wast about to be born of a Virgin and appear unto men, and he said: I heard report of Thee and was afraid; glory to Thy power, O Lord.
 
 *Troparion 1:* Grant me streams of tears drying up the fountains of my passions, and washing away all mire of sin, O Compassionate and Plenteous in mercy, and quenching the eternal, unquenchable flame of Gehenna's fire.
 
@@ -110,7 +110,7 @@
 
 *Theotokion:* Of old [the Prophet] foresaw thee, O Maiden, as a seven-branched lampstand bearing the fire of the knowledge of God, shining upon those who are in distress in the darkness of ignorance; therefore I cry unto thee, O All-Immaculate One: Enlighten me, I pray.
 
-*Canon to the Forerunner. Heirmos:* I heard report of Thee and was afraid; I understood Thy works and was in dread. Glory to Thy power, O Lord.
+*Canon to the Forerunner. Irmos:* I heard report of Thee and was afraid; I understood Thy works and was in dread. Glory to Thy power, O Lord.
 
 *Troparion 1:* Heal my heart wounded upon the robbers' paths, I pray thee, O Forerunner, by the effective medicine of thy divine prayers.
 
@@ -120,7 +120,7 @@
 
 *Theotokion:* Condemn me not, O Lord, according to my deeds, but show Thyself merciful unto me, O All-Merciful One: She that bare Thee entreats Thee together with the Baptist.
 
-*Tone 6. Ode 5. Heirmos:* Rising early from the night, O Lover of mankind, enlighten me, I pray, and guide me in Thy commandments, and teach me, O Savior, to do Thy will.
+*Tone 6. Ode 5. Irmos:* Rising early from the night, O Lover of mankind, enlighten me, I pray, and guide me in Thy commandments, and teach me, O Savior, to do Thy will.
 
 *Troparion 1:* Behold, I am he that hid Thy talent, O Christ, Thy slothful servant who have been made idle by the wicked deeds of passions; therefore send me not into the fire.
 
@@ -133,7 +133,7 @@
 *Theotokion:* O impassable gate! Open unto me, I pray, the gates of true repentance; and show me the path of repentance, O Pure One, guide of all.
 
 === LEAF p676 ===
-*Canon to the Forerunner. Heirmos:* Early I rise unto Thee, O Word of God, Who for mercy's sake didst unchangeably empty Thyself, and without passion didst stoop down even unto sufferings: grant peace unto me who have fallen, O Lover of mankind.
+*Canon to the Forerunner. Irmos:* Early I rise unto Thee, O Word of God, Who for mercy's sake didst unchangeably empty Thyself, and without passion didst stoop down even unto sufferings: grant peace unto me who have fallen, O Lover of mankind.
 
 *Troparion 1:* Thou wast a temple of the Holy Trinity, and we who are gathered in this holy temple of thine, with fervent faith entreat thee, O Forerunner: Deliver us from temptations and afflictions, O all-praised one.
 
@@ -143,7 +143,7 @@
 
 *Theotokion:* Adorned with divine rays, O Virgin, thou gavest birth unto Him Who is fair in beauty; Him do thou ever entreat, to save from corruption us who in faith and love glorify thee.
 
-*Tone 6. Ode 6. Heirmos:* I cried with my whole heart unto the merciful God, and He heard me from the lowest hades, and brought up my life from corruption.
+*Tone 6. Ode 6. Irmos:* I cried with my whole heart unto the merciful God, and He heard me from the lowest hades, and brought up my life from corruption.
 
 *Troparion 1:* Show me not forth as a rejoicing for demons in the dread day, O Christ Jesus, that I may not hear then the voice that sends me away into the fire of Gehenna.
 
@@ -155,7 +155,7 @@
 
 *Theotokion:* Thou wast shown forth as a temple unto God, O All-Immaculate One, in which He holy dwelt, deifying human nature, having made the faithful temples unto Himself.
 
-*Canon to the Forerunner. Heirmos:* The lowest abyss of sins has compassed me about, and enduring no longer its surging, as Jonah unto the Master I cry unto Thee...
+*Canon to the Forerunner. Irmos:* The lowest abyss of sins has compassed me about, and enduring no longer its surging, as Jonah unto the Master I cry unto Thee...
 
 === LEAF p677 ===
 ...Lead me up from corruption.
@@ -168,7 +168,7 @@
 
 *Theotokion:* A song of thanksgiving we offer unto thee now, O Virgin; through thee, O Pure One, having been saved from the ancient curse, we bear fruit in every blessing.
 
-*Tone 6. Ode 7. Heirmos:* We have sinned, we have transgressed, we have done unrighteously before Thee, neither kept nor done as Thou hast commanded us; but give us not up utterly, O God of the fathers.
+*Tone 6. Ode 7. Irmos:* We have sinned, we have transgressed, we have done unrighteously before Thee, neither kept nor done as Thou hast commanded us; but give us not up utterly, O God of the fathers.
 
 *Troparion 1:* I look upon Thy measureless mercy, who have immeasurably sinned; I know Thy tender compassion; I know Thy longsuffering and meekness. Grant me fruits of repentance, O compassionate Christ, and save me.
 
@@ -180,7 +180,7 @@
 
 *Theotokion:* Without seed didst thou sprout forth Him Whom the Father incorruptibly begat; thou remainedst a Virgin after childbearing, even as before childbearing. Therefore art thou called blessed, and unceasingly glorified, O All-Pure One, as being the Mother of God.
 
-*Canon to the Forerunner. Heirmos:* The Children in Babylon feared not the flame of the furnace, but cast into the midst of the flame...
+*Canon to the Forerunner. Irmos:* The Children in Babylon feared not the flame of the furnace, but cast into the midst of the flame...
 
 === LEAF p678 ===
 ...being bedewed they sang: Blessed art Thou, O Lord God of our fathers.
@@ -193,7 +193,7 @@
 
 *Theotokion:* Him before Whom the heavenly ranks stand with trembling, hast thou brought forth, O Pure One, Who for goodness' sake united Himself unto men; Him do thou fervently entreat, to have compassion upon thy servants.
 
-*Tone 6. Ode 8. Heirmos:* Him Whom the heavenly hosts glorify, and before Whom the Cherubim and Seraphim tremble: let every breath and creation sing, bless, and supremely exalt unto all ages.
+*Tone 6. Ode 8. Irmos:* Him Whom the heavenly hosts glorify, and before Whom the Cherubim and Seraphim tremble: let every breath and creation sing, bless, and supremely exalt unto all ages.
 
 *Troparion 1:* I look upon the great mercy of Thy compassions, O Christ, having sinned more than David; and I cry with him: O only Merciful One, have mercy upon me swiftly.
 
@@ -205,7 +205,7 @@
 
 *Theotokion:* A new Babe hast thou brought forth for us, Him Who is Ancient of Days, Who shows new paths upon earth and renews nature that had grown old, O unwedded, blessed Maiden.
 
-*Canon to the Forerunner. Heirmos:* In Babylon the blessed youths, imperiled for the ancestral laws...
+*Canon to the Forerunner. Irmos:* In Babylon the blessed youths, imperiled for the ancestral laws...
 
 === LEAF p679 ===
 ...spat upon the senseless decree of him that reigned; and joined together, not consumed by the fire, they sang a worthy song unto the Sovereign Ruler: Sing, ye works, unto the Lord, and supremely exalt Him unto all ages.
@@ -219,7 +219,7 @@
 *Theotokion:* Preserve my mind in humility, O Maiden full of God's grace, who by thy childbearing didst crush demonic arrogance; and raise me up from the dunghill of passions, and satisfy me who hunger for thy grace, singing: Sing, ye works, unto the Lord, and supremely exalt Him unto all ages.
 
 *Canticle of the Theotokos: My soul doth magnify the Lord.*
-*Tone 6. Ode 9. Heirmos:* The birth from a seedless conception is ineffable, the fruit of an unwedded Mother is incorrupt; for the birth of God renews nature. Therefore all generations rightly magnify thee as the Mother unwedded of God.
+*Tone 6. Ode 9. Irmos:* The birth from a seedless conception is ineffable, the fruit of an unwedded Mother is incorrupt; for the birth of God renews nature. Therefore all generations rightly magnify thee as the Mother unwedded of God.
 
 *Troparion 1:* O Jesus Lover of mankind, Who alone knowest our weakness, for Thou didst clothe Thyself with it for mercy's sake, desiring to cleanse it: therefore cleanse the wicked defilements and suppurations of my evils, and save me.
 
@@ -234,7 +234,7 @@
 
 *Theotokion:* We offer the Archangel's voice unto thee, O All-Pure, Blessed One: Rejoice, thou that didst contain the uncontainable God; rejoice, loosening of the curse, and bringing in of blessing; rejoice, who alone didst open the door of Paradise.
 
-*Canon to the Forerunner. Heirmos:* Come, ye faithful, with lofty minds let us enjoy the Master's hospitality and the immortal table in the upper place, having learned the word of Him Who ascended from the Word, Whom we magnify.
+*Canon to the Forerunner. Irmos:* Come, ye faithful, with lofty minds let us enjoy the Master's hospitality and the immortal table in the upper place, having learned the word of Him Who ascended from the Word, Whom we magnify.
 
 *Troparion 1:* Heal my mind grievously wounded by the love of worldly pleasures, and calm the storm that exceedingly troubles me, and show me the upright paths of repentance, O Forerunner of the Lord.
 

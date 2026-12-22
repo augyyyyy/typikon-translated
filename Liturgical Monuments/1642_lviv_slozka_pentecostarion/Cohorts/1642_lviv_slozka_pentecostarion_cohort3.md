@@ -1,6 +1,6 @@
 === LEAF p21 ===
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Let us, O peoples, honor the pure and glorious Mother of God, who received the fire of the Godhead in her womb without being consumed; and with unceasing hymns let us magnify her.[^67]
 
 *Troparion:*
@@ -9,7 +9,7 @@ Beholding the four-day dead man walking, the people marveled at the wonder, and 
 *Troparion:*
 Pre-assuring Thy glorious resurrection, O my Savior, Thou didst deliver from Hades Lazarus, four days dead, who magnifies Thee in hymns.
 
-*Another Heirmos: "Thee, the true Mother of God" (Въи́стиннꙋ Бцⷣꙋ тя̀):*
+*Another Irmos: "Thee, the true Mother of God" (Въи́стиннꙋ Бцⷣꙋ тя̀):*
 *Troparion:*
 Honoring Thine own Father and showing that Thou art not opposed to God, Thou makest prayer, O Christ, having raised the four-day dead by Thine own sovereign authority.
 
@@ -256,7 +256,7 @@ Today the grace of the Holy Spirit hath gathered us together; and taking up Thy 
 === LEAF p28 ===
 
 *And the brethren kiss the Holy Gospel, and then approach and make reverence to the Superior, who distributes palm branches; and the Ecclesiarch distributes candles unto all. Sticheron of Palm Sunday, Tone 6: Today the grace of the Holy Spirit hath gathered us together...*
-*Then the Canon of the Feast with the Heirmos on 8, and of Palm Sunday with the Heirmos on 8. Katavasia: the Heirmoi of both Canons, each choir chanting its own Heirmos. After Ode 3, Kontakion and Sessional Hymn of Palm Sunday; Glory... Both now... Sessional Hymn of the Feast, and the Reading of the Feast: "Again joy..." After Ode 6, Kontakion of the Feast. At Ode 9, "More honorable than the Cherubim" is not sung, but only the Refrain of the Feast: "Proclaim, O earth, great gladness..." Holy is the Lord our God, in Tone 1. Exapostilarion of the Feast, in Tone 6. At the Praises, Stichera of the Feast, 3, and of Palm Sunday, 3; Glory... of the Feast, Tone 8: Let the heavens be glad... Both now... Tone 6: Six days before Pascha... The Great Doxology. Troparion: By raising Lazarus from the dead... Glory... Both now... of the Feast. We sing the Prokeimenon of the Feast: Proclaim the good tidings from day to day... and the Gospel of the Feast. Then the Litany, the Catechesis of St. Theodore the Studite; after which we chant the First Hour in the narthex, and the Dismissal.*
+*Then the Canon of the Feast with the Irmos on 8, and of Palm Sunday with the Irmos on 8. Katavasia: the Irmoi of both Canons, each choir chanting its own Irmos. After Ode 3, Kontakion and Sessional Hymn of Palm Sunday; Glory... Both now... Sessional Hymn of the Feast, and the Reading of the Feast: "Again joy..." After Ode 6, Kontakion of the Feast. At Ode 9, "More honorable than the Cherubim" is not sung, but only the Refrain of the Feast: "Proclaim, O earth, great gladness..." Holy is the Lord our God, in Tone 1. Exapostilarion of the Feast, in Tone 6. At the Praises, Stichera of the Feast, 3, and of Palm Sunday, 3; Glory... of the Feast, Tone 8: Let the heavens be glad... Both now... Tone 6: Six days before Pascha... The Great Doxology. Troparion: By raising Lazarus from the dead... Glory... Both now... of the Feast. We sing the Prokeimenon of the Feast: Proclaim the good tidings from day to day... and the Gospel of the Feast. Then the Litany, the Catechesis of St. Theodore the Studite; after which we chant the First Hour in the narthex, and the Dismissal.*
 *At the appointed hour, we make the Procession outside the Monastery, and sing the idiomela of the Feast and of Palm Sunday. And returning, we chant the Hours. At the Hours, Troparion of the Feast; Glory... By raising Lazarus from the dead... Both now... Theotokion of the Hours. Trisagion; and after the Our Father, we alternate the Kontakia.*
 *At the Divine Liturgy: The Beatitudes of the Feast, Ode 3 on 4, and of Palm Sunday, Ode 6 on 4. After the Entrance, the Entrance Verse: Blessed is He that comes in the name of the Lord! Troparion of the Feast, and of Palm Sunday: By raising Lazarus from the dead... Glory... Kontakion: Sitting on high upon the throne... Both now... Kontakion of the Feast. Then the Trisagion. Prokeimenon of Palm Sunday, and of the Feast. Epistle of the Feast, and of Palm Sunday. Alleluia, and Gospel, and Communion Hymn of the Feast, and of Palm Sunday.*
 
@@ -301,8 +301,8 @@ Today Christ enters into the town of Bethany, sitting upon a foal, destroying th
 *The Priest says the prayer: O God, save Thy people... Lord, have mercy (12 times); and after the exultation:*
 
 *The Canon of Palm Sunday*
-*Heirmos chanted twice, Troparia on 12. Katavasia: both choirs chant the Heirmos together. The composition of Lord Cosmas, bearing the acrostic: "Hosanna unto Christ the Blessed God."*[^109]
-*Tone 4. Ode 1. Heirmos:*
+*Irmos chanted twice, Troparia on 12. Katavasia: both choirs chant the Irmos together. The composition of Lord Cosmas, bearing the acrostic: "Hosanna unto Christ the Blessed God."*[^109]
+*Tone 4. Ode 1. Irmos:*
 The springs of the deep were seen, lacking moisture, and the uncovered foundations of the billowing sea were revealed: for by Thy nod Thou didst rebuke its tempest, and didst save Thy chosen people, as they sang a song of victory unto Thee, O Lord![^110]
 
 *Troparion 1:*
@@ -314,7 +314,7 @@ Out of the mouth of innocent babes and sucklings Thou didst perfect praise for T
 The Church of the righteous offers praise unto Thee, O Christ, Who dwellest in Zion; and in Thee, their Creator, Israel rejoices: and the mountains, the stone-hearted Gentiles who were contrary, are made glad before Thy face, singing a song of victory unto Thee, O Lord!
 *Katavasia: The springs of the deep... both choirs together.*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The hard rock, flowing when cleft at Thy command, poured forth drink for the people of Israel; but Thou, O Christ, art the Rock and Life, wherein the Church is established, crying aloud: "Hosanna! Blessed art Thou that comest!"[^111]
 
 *Troparion 1:*
@@ -326,7 +326,7 @@ Sing in a manner worthy of God in Zion, O ye people, and offer prayer unto Chris
 *Hypakoe, Tone 8:*
 Singing first with branches, the unbelieving Jews afterward seized Christ God with staves: but we, honoring Him unceasingly with unwavering faith as our Benefactor, ever cry aloud unto Him: Blessed art Thou that comest to recall Adam!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Christ our God Who comes openly shall come and shall not delay, from the shaded and dense mountain, the Virgin who bore Him without knowing man, as the Prophet said of old: therefore we all cry aloud: Glory to Thy power, O Lord![^112]
 
 *Troparion 1:*
@@ -338,7 +338,7 @@ Reigning unto the ages in strength, the Lord comes clothed with majesty; the bea
 *Troparion 3:*
 He Who measured heaven with a span and the earth with the palm of His hand, the Lord is come! For He hath chosen Zion, wherein He was well pleased to dwell and reign, and He loved the people who faithfully sing: Glory to Thy power, O Lord!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Get thee up into the mountain, O thou that bringest good tidings unto Zion, and lift up thy voice with strength, thou that preachest unto Jerusalem: glorious things are spoken of thee, O city of God: peace upon Israel, and salvation unto the nations![^113]
 
 *Troparion 1:*
@@ -347,5 +347,5 @@ God Who sittest on high upon the Cherubim and beholdest the humble: He comes in 
 *Troparion 2:*
 O Zion, holy mountain of God, and Jerusalem, lift up thine eyes round about, and behold thy children gathered unto thee! For behold, they are come from afar to worship thy King: peace upon Israel, and salvation unto the nations!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The spirits of the righteous cried aloud in gladness: now is the New Covenant established for the world, and let the people be renewed by the sprinkling of divine blood![^114]

@@ -76,7 +76,7 @@ Having clearly received the grace of the Holy Spirit, being a fellow-partaker of
 
 *If thou celebratest with Polyeleos:*  
 *Canon of the Birthgiver of God to 4; and of the Saint to 8.*[^40]  
-*Tone 8. Ode 1. Heirmos:*[^41]  
+*Tone 8. Ode 1. Irmos:*[^41]  
 Let us send up a song, O ye peoples, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying aloud: Let us sing unto Thee, the only Master!
 
 === LEAF p13 ===
@@ -93,7 +93,7 @@ Having received the all-spiritual ray that came down upon thee from heaven, O ap
 *Theotokion:*  
 Having shown forth my mortal and corruptible nature as immortal and incorruptible, O Savior, Thou didst dwell in the womb of the holy, all-pure Virgin without knowing wedlock, being formed into human nature.
 
-*Ode 3. Heirmos:*[^42]  
+*Ode 3. Irmos:*[^42]  
 There is none holy like the Lord, and none righteous like our God, Whom all creation hymns: there is none righteous above Thee, O Lord.
 
 *Troparion 1:*  
@@ -118,7 +118,7 @@ Wheresoever a man finds salvation, thither with good reason does he flee; and wh
 *Cross-Theotokion:*[^44]  
 Having acquired the Cross of thy Son as a rod of strength, O Birthgiver of God, thereby do we cast down the boastings of the enemy, incessantly magnifying thee with love.
 
-*Ode 4. Heirmos:*[^45]  
+*Ode 4. Irmos:*[^45]  
 Foreseeing Thee, O Word, about to become incarnate from the mountain overshadowed, the only Birthgiver of God, the prophet beheld Thee with God-seeing eye, and with fear glorified Thy power.
 
 *Troparion 1:*  
@@ -133,7 +133,7 @@ As a disciple of incorruptible life: put to death our indwelling sin by the life
 *Theotokion:*  
 Equal to Thy Father in essence, Thou wast made equal to men in nature, receiving our flesh, O Master, from the all-pure Virgin.
 
-*Ode 5. Heirmos:*[^46]  
+*Ode 5. Irmos:*[^46]  
 Out of the night of ignorance, having enlightened the ends of the earth with the knowledge of God: illuminate me with the dawn of Thy love for mankind, O Lord.
 
 *Troparion 1:*  
@@ -151,7 +151,7 @@ Having a pure mind toward God in brightness, Thou didst acquire a clean heart, a
 *Theotokion:*  
 The first law ceased by thy childbearing, O Virgin; and grace flourished, and righteousness shone forth.
 
-*Ode 6. Heirmos:*[^47]  
+*Ode 6. Irmos:*[^47]  
 Grant me a robe of light, O Thou Who deckest Thyself with light as with a garment, O most merciful Christ our God.
 
 *Troparion 1:*  
@@ -174,7 +174,7 @@ As a most radiant star the Church has ever acquired thee, O apostle [Name], bein
 *Ikos:*  
 Grant me a stream of speech, O Lord Who didst make the watery nature, and strengthen my heart, O Compassionate One, Who didst establish the earth by Thy word; and enlighten my thought, O Thou Who deckest Thyself with light as with a garment: that I may speak and sing what is meet, worthily to honor Thine apostle, O Thou Who art plenteous in mercy.
 
-*Ode 7. Heirmos:*[^50]  
+*Ode 7. Irmos:*[^50]  
 The Hebrew youths in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto ages.
 
 *Troparion 1:*  
@@ -189,7 +189,7 @@ Clothed with wisdom, irradiated with grace, adorned with peaceful beauty, O God-
 *Theotokion:*  
 By the deceit of fair appearance the serpent once cast out the forebears; but unto the Son, O Mother of God, thou didst cry aloud: Blessed is the fruit of thy womb, O all-pure one.
 
-*Ode 8. Heirmos:*[^51]  
+*Ode 8. Irmos:*[^51]  
 While the musical instruments sounded in harmony, and countless peoples fell down in worship to the image in Dura, the three youths, refusing to obey, praised the Lord and glorified Him unto all ages.
 
 *Troparion 1:*  
@@ -206,7 +206,7 @@ A holy disciple, taught truly in heavenly mysteries, thou didst traverse the uni
 *Theotokion:*  
 No mind can declare thy childbearing, O Parent of God, and speech is powerless to utter it: for having conceived God, thou didst bear Him, O Virgin, Whom we supremely exalt unto all ages.
 
-*Ode 9. Heirmos:*[^52]  
+*Ode 9. Irmos:*[^52]  
 Truly we confess thee to be the Birthgiver of God, who through thee are saved, O pure Virgin, with the bodiless choirs magnifying thee.
 
 *Troparion 1:*  
@@ -381,7 +381,7 @@ The all-honored feast of the apostles has arrived for the Church of Christ, medi
 
 *If thou celebratest with Polyeleos:*  
 *Canon of the Birthgiver of God to 4; and of the Saints to 8.*[^70]  
-*Tone 4. Ode 1. Heirmos:*[^71]  
+*Tone 4. Ode 1. Irmos:*[^71]  
 Having traversed the deep of the Red Sea on foot with dryshod steps, ancient Israel of old, by Moses' hands stretched out in the form of a cross, vanquished the power of Amalek in the wilderness.
 
 *Troparion 1:*  
@@ -399,7 +399,7 @@ Taught heavenly wisdom, O most glorious apostles of Christ, truly wise, ye manif
 *Theotokion:*  
 Thou didst bear, O all-pure one, One of the most divine Trinity, Who appeared in the flesh from thee according to our nature, by the good pleasure of Him Who begot Him, and by the operation of the All-Holy Spirit, O Virgin Mother.
 
-*Ode 3. Heirmos:*[^72]  
+*Ode 3. Irmos:*[^72]  
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and my refuge and my foundation!
 
 *Troparion 1:*  
@@ -428,7 +428,7 @@ The Ewe-lamb, beholding the Lamb and Shepherd and Deliverer upon the Cross, crie
 
 ...grant remission of sins unto them that in faith hymn Thy divine sufferings.
 
-*Ode 4. Heirmos:*[^75]  
+*Ode 4. Irmos:*[^75]  
 Beholding Thee lifted up upon the Cross, O Sun of Righteousness, the Church stood in her place, worthily crying aloud: Glory to Thy power, O Lord!
 
 *Troparion 1:*  
@@ -446,7 +446,7 @@ Having Thy Cross as a rod of strength, Thine eyewitnesses of glorious life, O Wo
 *Theotokion:*  
 Adorned with diverse effusions of light like an animate heaven, bearing Thee, O Christ, King of kings, the all-pure Maiden is now glorified as the Birthgiver of God.
 
-*Ode 5. Heirmos:*[^76]  
+*Ode 5. Irmos:*[^76]  
 Thou, O my Lord, didst come into the world as a light, a holy light turning from the dark gloom of ignorance them that in faith hymn Thee.
 
 *Troparion 1:*  
@@ -461,7 +461,7 @@ The apostles revealed unto us the Trinitarian brilliance in the unity of the God
 *Theotokion:*  
 Thee do we set forth as an unconquerable weapon against our enemies; thee have we acquired as our foundation and the hope of our salvation, O Bride of God.
 
-*Ode 6. Heirmos:*[^77]  
+*Ode 6. Irmos:*[^77]  
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries aloud unto Thee, having been cleansed from the blood of demons by the blood that for mercy's sake flowed from Thy side.
 
 *Troparion 1:*  

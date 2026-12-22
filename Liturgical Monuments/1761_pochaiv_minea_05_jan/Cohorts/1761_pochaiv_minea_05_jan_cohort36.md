@@ -28,7 +28,7 @@ When the blameless Virgin beheld the Lamb lifted up upon the Cross, weeping she 
 In thee, O mother, was preserved that which was according to the image; for having taken up the Cross, thou didst follow Christ, and by thy deeds thou didst teach to despise the flesh, for it passes away, but to care for the soul, a thing immortal: therefore, O venerable Xenia, thy spirit rejoices together with the angels.[^2368]
 
 *At Matins, both Canons of the Octoechos; and of the Saint on 4, Tone 8.*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Let us send up a hymn, ye people, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying aloud: We sing unto Thee, the only Master.[^2369]
 
 *Troparion:*  
@@ -43,7 +43,7 @@ Having strangely perceived the life that abides in the heavens and never passes 
 *Theotokion:*  
 With hymns let us, the faithful, praise the all-honorable Mary, the joyous Mother of God, the divine protection, the calm haven, the salvation of all the faithful.[^2374]
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 O Lord, Who didst establish the heavens by Thy word, and didst found the earth upon many waters: establish me unto the singing of Thy glorification.[^2375]
 
 *Troparion:*  
@@ -69,7 +69,7 @@ Having fallen into manifold temptations from visible and invisible enemies, held
 *Stavrotheotokion:*  
 The Ewe-lamb, beholding the Lamb and Shepherd and Deliverer upon the Cross, cried out weeping and bitterly lamenting, exclaiming: "The world indeed rejoices, receiving redemption through Thee, but my womb burns beholding Thy Crucifixion, which Thou dost endure through tender compassion of mercy, O long-suffering Lord, Abyss of mercy and inexhaustible Fountain: have mercy and grant remission of transgressions unto those who with faith hymn Thy divine sufferings!"[^2382]
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 From the overshadowing mountain, O Word—from the only Birthgiver of God—the prophet divinely foresaw Thee about to become incarnate, and with fear glorified Thy power.[^2383]
 
 *Troparion:*  
@@ -85,7 +85,7 @@ Wetting thy bed with tears, O venerable one, and eating bread with ashes, thou d
 *Theotokion:*  
 Rejoice from us, O holy Birthgiver of God; rejoice, thou who didst bring forth joy unto the world; rejoice, thou only defense of mankind: blessed and pure Birthgiver of God.[^2387]
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Dispel the gloom of my soul, O Giver of light, Christ God, having driven away the primal darkness of the abyss, and grant unto me the light of Thy commandments, O Word, that rising early I may glorify Thee.[^2388]
 
 *Troparion:*  
@@ -100,7 +100,7 @@ A most beautiful turtledove, a most radiant swallow, and a spiritual nightingale
 *Theotokion:*  
 Motherless on high, unto those below in the latter times thou dost give birth without a father unto Him Who shared our nature, O Virgin, through His great tender mercy: entreat Him to save from corruption those who hymn thee.[^2392]
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Cleanse me, O Savior, for many are mine iniquities, and bring me up from the depth of evils, I pray Thee: for unto Thee have I cried, and give ear unto me, O God of my salvation.[^2393]
 
 *Troparion:*  
@@ -121,7 +121,7 @@ He Who sits uncircumscribably upon the shoulders of the Cherubim, dwelt circumsc
 *Kontakion, Tone 2, Podoben: "The shedding of thy blood" (Крове́й твои́хъ):*  
 Celebrating thy marvelously strange memory, O Xenia, we who honor thee with love hymn Christ, Who in all things grants thee power of healings: pray thou unto Him unceasingly on behalf of us all.[^2398]
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 O Thou Who didst bedew the youths in the furnace, and didst preserve the Virgin who bore Thee after childbirth: blessed art Thou, O God of our fathers.[^2399]
 
 *Troparion:*  
@@ -136,7 +136,7 @@ Thou didst lull to sleep soul-destroying passions in many vigils, O blessed one,
 *Theotokion:*  
 Praying unceasingly unto Him Who was incarnate from thee beyond understanding, O all-hymned Birthgiver of God, cease not to deliver our souls from the snares of the enemy.[^2403]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 O Thou Who coverest Thy chambers with waters, Who settest the sand as a boundary for the sea, and holdest all things: the sun sings of Thee, the moon glorifies Thee, all creation offers a hymn unto Thee, as the Creator of all, unto the ages.[^2404]
 
 *Troparion:*  
@@ -154,7 +154,7 @@ The Father's Word chose thee alone as the beauty of Jacob, and dwelt within thee
 === LEAF p356 ===
 ...passed through, He Who is fairer than all sons of men, O all-honorable one, cleansing our darkened nature.[^2408]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Blessed is the Lord God of Israel, Who has raised up a horn of salvation for us in the house of His servant David, whereby the Dayspring from on high has visited us, and has guided us into the way of peace.[^2409]
 
 *Troparion:*  

@@ -227,9 +227,9 @@ Upon the conclusion of the 2nd Kathisma, after the Little Litany, the Choir sing
 Then immediately rising, we say: **"Lord, have mercy"** (thrice). **"Glory to the Father, and to the Son, and to the Holy Spirit, now and forever, and unto the ages of ages. Amen."**  
 Psalm 50: **"Have mercy on me, O God, according to Thy great mercy..."**  
 Thereupon they sing the Nine-Ode Canons, customarily three: from the Octoechos, and to the Saint from the General Menaion; the troparia in the canons they read with appropriate refrains in such manner that all shall be upon 14, with **"Glory..."** and **"Now and forever..."**.[^60]  
-The Heirmos of the 1st canon only is sung. The Heirmoi from the canon of the Saint are taken for the Katavasia only after Odes 3, 6, 8, and 9. [The order of daily Matins is arranged in the Horologion].  
+The Irmos of the 1st canon only is sung. The Irmoi from the canon of the Saint are taken for the Katavasia only after Odes 3, 6, 8, and 9. [The order of daily Matins is arranged in the Horologion].  
 — After Ode 3: the Little Litany, and the Sessional Hymn from the General Menaion, **"Glory to the Father, and to the Son, and to the Holy Spirit, now and forever, and unto the ages of ages. Amen:"** Theotokion.  
-After Ode 6: the Heirmos, the Little Litany, and the Kontakion of the Saint
+After Ode 6: the Irmos, the Little Litany, and the Kontakion of the Saint
 
 === LEAF p26 ===
 
@@ -240,7 +240,7 @@ In place of **"Glory..."** at Ode 8 we say:
 **"We bless the Father, and the Son, and the Holy Spirit, God."**  
 At the end of Ode 8 before the Katavasia, the Choir says in the tone of the canon of the Saint:  
 **"We praise, we bless, we hymn, and we worship the Lord:"**  
-and all bow, and they sing the Heirmos of Ode 8 of the canon of the Saint from the General Menaion, as Katavasia.  
+and all bow, and they sing the Irmos of Ode 8 of the canon of the Saint from the General Menaion, as Katavasia.  
 Then the Priest after Ode 8 in the epitrachelion exclaims:  
 **"The Theotokos and Mother of the Light let us magnify in hymns!"**  
 And the Choir chants Ode 9, singing with a loud voice:  

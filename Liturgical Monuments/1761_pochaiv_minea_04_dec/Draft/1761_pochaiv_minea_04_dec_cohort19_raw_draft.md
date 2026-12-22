@@ -5,7 +5,7 @@
 
 *At the Aposticha, Sunday stichera in alphabetical order. Glory of the saints, Tone 2: "Rejoice, ye venerable prophets" (Ра́дꙋйтеся проро́цы честні́и); Both now: "O new wonder!" (Чу́десе нова́гѡ!). At the blessing of the loaves, the troparion: "O Birthgiver of God and Virgin," twice; and of the Fathers, Tone 2: "Great are the achievements of faith," once. And: "Blessed be the name of the Lord," thrice. Psalm 33: "I will bless the Lord," unto: "shall not be deprived of any good thing." And a reading in the Commentary on the Apostolic Epistles. At Matins, at "God is the Lord," the Sunday troparion twice; Glory, of the Fathers: "Great are the achievements of faith;" Both now, Theotokion: "All beyond comprehension." After the Kathismata, the Sunday Sessional Hymns with their Theotokia. And a reading in the Commentary Gospel for the Sunday before the Nativity of Christ, according to Matthew: "The book of the genealogy of Jesus Christ;" Polyeleos, and the troparia: "The angelic choir." Litany; and the Sessional Hymn of the Fathers, Tone 8: "Of Abraham, Isaac, and Jacob;" Glory, Both now, Theotokion: "A song of thanksgiving;" and we read the Sunday Gospel in course. Gradual, and the Prokeimenon of the Tone. "Let every breath." The Sunday Gospel. And "Having beheld the Resurrection of Christ." After Psalm 50, the Sunday sticheron.*
 
-*The Sunday Canon with the Heirmos to 4; and the Cross-Resurrection to 2; and of the Birthgiver of God to 2; and of the Fathers to 6, Tone 6. Katavasia: "Christ is born." After Ode 3, the Hypakoe, Tone 8; and a reading. After Ode 6, the Kontakion, Tone 6: "The handwritten image." After Ode 9, the Sunday Exapostilarion; Glory, of the Fathers; Both now, Theotokion.*
+*The Sunday Canon with the Irmos to 4; and the Cross-Resurrection to 2; and of the Birthgiver of God to 2; and of the Fathers to 6, Tone 6. Katavasia: "Christ is born." After Ode 3, the Hypakoe, Tone 8; and a reading. After Ode 6, the Kontakion, Tone 6: "The handwritten image." After Ode 9, the Sunday Exapostilarion; Glory, of the Fathers; Both now, Theotokion.*
 
 *At the Praises, the Sunday stichera, 3; and Anatolian, 1; and of the Fathers, to 4, Tone 5, Podoben: "Rejoice" (Ра́дꙋйсѧ); with their refrains: 1st: "Blessed art Thou, O Lord God of our fathers;" 2nd: "For Thou art righteous." Glory of the Fathers, Tone 8: "The concord of lawful teachings" (Зако́нныхъ ꙋ҆че́нїй согла́сїе); Both now: "Thou art supremely blessed;" The Great Doxology. After the Trisagion, the Sunday troparion; litanies, and the dismissal. But the Gospel Sticheron we sing in the narthex. And the First Hour, and the final dismissal. At the Liturgy, the Beatitudes of the Tone to 6; and of the Fathers, Ode 3, to 4. After the Entrance, the Sunday troparion, and of the Fathers; Glory, Both now, Kontakion of the Fathers. Prokeimenon, Tone 4, Song of the Fathers: "Blessed art Thou, O Lord God of our fathers." Epistle to the Hebrews, Pericope 328 [Heb. 11:9–10, 17–23, 32–40];[^180] Gospel according to Matthew, the first pericope [Matt. 1:1–25]; and the one in course is omitted. Communion Hymn: "Praise the Lord from the heavens;" another: "Rejoice in the Lord, O ye righteous."*
 
@@ -111,15 +111,15 @@ A dutiful praise of thanksgiving, even as that widow her two mites, do I offer u
 *Gradual, and the Prokeimenon of the Tone.*
 
 === LEAF p188 ===
-*Two Canons, of the Fathers to 8; the Heirmoi twice, troparia to 6; wherein two Sunday troparia precede. Therefore, if on the 24th day, it is not sung in the Octoechos, and of the Forefeast to 6.*
-*The Sunday Canon, Tone 6. Ode 1. Heirmos:*
+*Two Canons, of the Fathers to 8; the Irmoi twice, troparia to 6; wherein two Sunday troparia precede. Therefore, if on the 24th day, it is not sung in the Octoechos, and of the Forefeast to 6.*
+*The Sunday Canon, Tone 6. Ode 1. Irmos:*
 Unto Him Who of old hid the pursuer and tyrant with the wave of the sea, the children of the saved hid beneath the earth; but let us, as maidens, sing unto the Lord, for He is gloriously glorified.
 
 The gates of death are opened unto Thee with fear, and the eternal bars are shattered; for by Thy precious descent the ancient dead arose, singing with gladness: O Christ, Thy Resurrection!
 
 He Who is the Judge stands willing before Pilate's tribunal, unto unlawful judgment as one condemned; and God, before Whom earthly and heavenly beings tremble, is struck in the face by an unjust hand.
 
-*Canon of the Fathers. If the Sunday of the Holy Fathers falls outside the 20th, the Canon of the Octoechos is Sunday with the Heirmos to 4; and Cross-Resurrection to 2; and of the Birthgiver of God, 2; and of the Fathers is read from here to 6. Likewise also in the other odes of the Fathers.*
+*Canon of the Fathers. If the Sunday of the Holy Fathers falls outside the 20th, the Canon of the Octoechos is Sunday with the Irmos to 4; and Cross-Resurrection to 2; and of the Birthgiver of God, 2; and of the Fathers is read from here to 6. Likewise also in the other odes of the Fathers.*
 Today the assembly of the divine Fathers keeps the Forefeast of the Nativity of Christ brightly, and this the most glorious grace delineates beforehand; for Abraham is an image of the Law, and the children also.
 
 Of old, sacred Abraham received the one Tri-hypostatic Godhead; and now the Father's co-enthroned Word, gloriously praised, comes unto the children by the Divine Spirit.
@@ -131,7 +131,7 @@ Abraham was delivered from the hand of the unrighteous, and of old the divine ch
 *Theotokion:*
 O Mother who knewest not wedlock, Virgin incorrupt, graced of God, we bless thee; for from the race of Abraham and the tribe of David didst thou blossom forth; and thou gavest birth unto Christ Who was foretold of old by the prophets.
 
-*Canon of the Forefeast. (If outside the 20th of the month, it is omitted.) Tone 1. Ode 1. Heirmos: "Christ is born..."*
+*Canon of the Forefeast. (If outside the 20th of the month, it is omitted.) Tone 1. Ode 1. Irmos: "Christ is born..."*
 
 === LEAF p189 ===
 ...Christ is born, give ye glory! Christ comes from heaven, meet ye Him! Christ is on earth, be ye exalted! Sing unto the Lord, all the earth, and praise Him with gladness, O ye people, for He is glorified!
@@ -144,7 +144,7 @@ Ye mountains and hills, leap for joy; ye God-proclaiming prophets, dance; ye peo
 The Rich One becomes poor, enriching those who were impoverished by malice; God is known as man from the Virgin who knew not wedlock, without change: let us all praise Him in hymns, for He is glorified!
 
 *Katavasia: "Christ is born..."*
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Beholding Thee hanging upon the Skull, Who suspended the whole earth without support upon the waters, creation was shaken with great awe, crying aloud: None is holy save Thee, O Lord!
 
 Having remained three days in the tomb, Thou didst raise up the dead of ages by Thy life-giving rising; and loosed from condemnation, they rejoiced with gladness, crying aloud: Behold, Thou art come, our Deliverance, O Lord!
@@ -164,7 +164,7 @@ Conception without passion, reception beyond words was the manner of thy childbe
 === LEAF p190 ===
 ...God the Word, the Son of God.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Unto the Son begotten of the Father without corruption before the ages, and in the latter days incarnate without seed of the Virgin, let us cry aloud unto Christ God: Thou Who hast lifted up our horn, holy art Thou, O Lord!
 
 He Who before the ages was begotten of the Father beyond understanding, in the end took flesh from the Virgin as He Himself knows, desiring to renew mankind, which had decayed through the counsel of the deceitful serpent.
@@ -178,7 +178,7 @@ Holier than the angels and all creation, she now bears in the flesh without seed
 *Hypakoe, Tone 8:*
 An angel bedewed the furnace of the children; and now he loosed the weeping of the women, saying: Why do ye bring myrrh? Whom seek ye in the tomb? Christ God is risen, for He is the life and salvation of the human race.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Foreseeing Thy divine emptying upon the Cross, Habakkuk cried aloud in terror: Thou didst cut off the power of the mighty, O Good One, joining Thyself unto those in hades, as the Almighty!
 
 Thy divine descent into hades, O Christ God, appeared as life unto the dead; for Thou, O Good One, didst bind below the dominion of the enemy, and opened a path to heaven unto men.

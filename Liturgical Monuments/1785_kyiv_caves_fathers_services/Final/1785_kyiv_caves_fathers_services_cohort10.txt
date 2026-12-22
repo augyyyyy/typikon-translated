@@ -11,7 +11,7 @@ Having found the ladder of virtues, thou didst ascend unto the mountain of dispa
 *Glory... Both now... Theotokion:*
 Having thee as the hope of salvation and a helper in necessities, O Virgin Bride of God, we shall not fear the assaults of enemies, but in thee we take courage; for thou art our strength and establishment.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who didst not leave the Father's bosom and didst visit our poverty; therefore with the prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind![^358]
 *Troparia:*
 Thou, O venerable one, through knowledge and deed didst draw near unto the noetic Light, and wast shown forth radiant in life; guided whereunto, many glorified God, saying: Glory to Thy power, O Lover of mankind!
@@ -24,7 +24,7 @@ The citizens of Suzdal also come out to meet thee, composing choirs of spiritual
 *Both now... Theotokion:*
 Being the Mother of the Good Shepherd, gather thy rational sheep scattered by the noetic wolf, and do thou thyself, O Sovereign Lady, shepherd us, that no longer may the wolf of hades dare to draw near unto thy flock!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Why hast Thou cast me off from Thy face, O unwaning Light, and an alien darkness hath covered me, the wretched one? But turn me back, and direct my ways unto the light of Thy commandments, I pray![^360]
 *Troparia:*
 Unto thee, O Simon, as unto that beloved disciple of His, Simon, the Chief of pastors, Jesus, entrusted the shepherding of the sheep;[^361] which having received, thou didst well guide unto the heavenly height: whereunto also direct my ways by thy prayers!
@@ -35,7 +35,7 @@ With the staff of governance thou didst well manage the flock entrusted unto the
 *Both now... Theotokion:*
 Maddened is the nature of the earthborn by my transgressive life: O Virgin Mary, weaving a net for our eyes wandering over earthly things, lead us up unto the higher things and unto the seeking of them, we pray thee, direct our ways!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are my iniquities, and lead me up from the depth of evils, I pray; for unto Thee have I cried, and give ear unto me, O God of my salvation![^362]
 *Troparia:*
 Sanctified by the grace of the Holy Spirit, as an initiate entrusted with the throne of God upon earth, O Simon, thou didst minister in holiness and righteousness; unto thee who now dwellest with faithful servants in the joy of thy Lord, I pray: be thou an intercessor for me unto God concerning my salvation!
@@ -53,7 +53,7 @@ By slothfulness have I lost action, and by darkening of passions have I lost kno
 *Kontakion, Tone 2:*[^363]
 Though thou wast worthily clothed in the vesture of hierarchs, yet not exalting thyself thereby, thou didst desire rather to be cast down as sweepings before the gates of the Lavra of the Caves, O humble-minded Simon;[^364] therefore not as sweepings outside the gates, but as a treasure within the holy cave wast thou accounted worthy to be laid; and now standing before the Lord in heaven, pray for us who honor Thee!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The fire was put to shame of old in Babylon by the condescension of God; therefore the children, dancing with joyful foot in the furnace as in a meadow, sang: Blessed art Thou, O God of our fathers![^365]
 *Troparia:*
 The grace of God worked in thee, O hierarch; for there went forth continually from thy mouth streams of holy teachings, watering the hearts of the slothful, who having sprouted fruits of virtues by thy sprinkling, cried: Blessed is the God of our fathers!
@@ -67,7 +67,7 @@ Like a wise bee having gathered the noetic flowers, the lives of the venerable, 
 *Both now... Theotokion:*
 My heart is faint from passions, and my lips are filled with bitterness: do thou, O Sovereign Lady, who didst bring forth sweetest Jesus, sweeten my soul with thy grace, that I may sing: Rejoice, dwelling of holy sweetness, and blessing of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Chaldean tyrant furiously kindled the furnace sevenfold for the godly; but having seen them saved by a greater power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages![^367]
 *Troparia:*
 By the sevenfold gifts of the Spirit thou didst crush the head of the seven-headed serpent, O father, and wounded, he trembles unto this day at thy name; which remembering on this present day, concerning thee we cry: Ye people, supremely exalt Christ unto the ages!
@@ -80,7 +80,7 @@ By thy assistance, O pure one, I came unto the co-dwelling of the fathers of the
 
 === LEAF p93 ===
 *(Left page — Folio 88 verso, running header: SERVICE TO THE HIERARCH:)*
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Heaven was terrified at this, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the ranks of angels and men magnify thee, the Mother of God.[^369]
 *Troparia:*
 We marvel at thy holy life, O all-blessed Simon; we glorify thy struggles, and honor also thy memory, which now with the angels we magnify.
@@ -137,7 +137,7 @@ Emulating the humble-mindedness of the God-bearing Anthony, as with medicine Tho
 === LEAF p95 ===
 *(Left page — Folio 90 verso, running header: SERVICE TO THE VENERABLE AGAPITUS:)*
 *Canon to the Venerable One, Tone 6.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Traversing the deep on foot as on dry land, and seeing the pursuer Pharaoh drowned, Israel cried: Let us sing a song of victory unto God![^376]
 *Troparia:*
 As Thou didst valiantly enable the mute to speak uprightly by a touch, so also, O my Christ, loose Thou my tongue and open my mind, that hymning with love, I may offer praise unto the memory of Thy favorite!
@@ -148,7 +148,7 @@ Following the earthly angel and heavenly man, thou thyself didst acquire the ang
 *Both now... Theotokion:*
 O Virgin ever praised by earthly and heavenly hosts, preserve from all assaults those who dare to offer praise unto thee on this present day, that we may ever hymn thee, O woman full of the grace of God!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession![^378]
 *Troparia:*
 Through many years thou didst pass through manifold labors, O Agapitus, struggling in vigil and fasting, until thou wast shown forth of one mind with thine instructor, and wast established by him upon the rock of a steadfast life.
@@ -166,7 +166,7 @@ Freely having received the gift of healing from God, thou grantest healing freel
 *Glory... Both now... Theotokion:*
 Fleeing unto thy loving-kindness in sorrows, we pray thee, O all-immaculate one: for the sake of thy venerable one, grant swift healing unto us who are held by infirmities!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Christ is my power, God and Lord, the honorable Church divinely sings, crying aloud from a pure mind, keeping festival in the Lord![^380]
 *Troparia:*
 Fleeing this world, Christ chose thee to put the wise to shame; which also came to pass in thee, O all-blessed father: for by grace and not by cunning didst thou put the most wise physician to shame; therefore keeping festival in the Lord, we glorify thee![^381]
@@ -179,7 +179,7 @@ Rejoice, O vessel that didst bear the myrrh that healed the human race! Give lif
 
 === LEAF p96 ===
 *(Left page — Folio 91 verso, running header: SERVICE TO THE VENERABLE AGAPITUS:)*
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 With Thy divine light, O Good One, illuminate with love the souls of those who rise early unto Thee, I pray, to know Thee, O Word of God, as the true God, Who callest them from the darkness of sin![^385]
 *Troparia:*
 Having received the grace of healing from God, Thou didst heal the prince,[^386] who though he was treated by the Armenian physician, obtained no relief; but having tasted of thine herb, he was delivered from his infirmity!
@@ -190,7 +190,7 @@ The prince having received healing through thee, O all-blessed one, understood t
 *Both now... Theotokion:*
 We praise thee, O most pure Virgin, for thou openest unto us the doors of thy mercy, and grantest unto all an unstinting fountain of healing, delivering from the poison of sin!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Beholding the sea of life surging with the storm of temptations, and fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Most Merciful One![^388]
 *Troparia:*
 Having forsaken all corruptible things of this world, thou didst cast out the gold brought unto thee before the doors of thy cell, O blessed one, fleeing the snares of the money-loving enemy, and didst crush his soul-destroying head![^389]
@@ -206,7 +206,7 @@ The Word Who dwelt in thy womb, O all-immaculate Virgin, settled the human race 
 *Kontakion, Tone 6:*[^392]
 Being an excellent physician, O marvelous one, displaying thy unquestioned faith, and reproving the Armenian's unbelief, and bringing him unto piety: when thou thyself wast near unto death, thou didst ask of God a lengthening of life, and having convinced him by this wonder, didst bring him unto Christ; before Whom standing in gladness, pray for us, O venerable one!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 An angel made the furnace dew-dropping for the venerable youths, but the command of God consuming the Chaldeans persuaded the tyrant to cry: Blessed art Thou, O God of our fathers![^393]
 *Troparia:*
 Having the gift from on high to heal infirmities, O venerable one, heal me who am sick through negligence of good deeds, as once thou didst heal him that was brought in sickness, granting him health by prayer, and didst sing: Blessed is the God of our fathers!
@@ -219,7 +219,7 @@ Fleeing unto thy haven, O Virgin Bride of God, tossed by the waves of worldly pa
 
 === LEAF p97 ===
 *(Left page — Folio 92 verso, running header: SERVICE TO THE VENERABLE AGAPITUS:)*
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Thou didst cause dew to drop from the flame for the venerable ones, and didst consume the sacrifice of the righteous with water; for Thou doest all things, O Christ, merely by willing them: Thee do we supremely exalt unto all ages![^394]
 *Troparia:*
 Thou wast a most marvelous physician, O father, healing bodily diseases while living in the flesh in this life, and after thy falling asleep granting spiritual medicine, as thou didst show forth this upon the Armenian, granting healing unto his soul and instruction unto piety![^395]
@@ -230,7 +230,7 @@ O Christ God, Who grantest streams of grace of flame-like light unto the saints,
 *Both now... Theotokion:*
 O thou who didst enlighten the world by thy most pure childbearing, dispel the darkness of my evildoing, pouring out upon me the rich mercy of thy compassions unto well-doing, that I may supremely exalt thee, the Mother of God, unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 It is impossible for men to see God, upon Whom the angelic ranks dare not gaze; but through thee, O all-pure one, the Word was made manifest unto men incarnate: Whom magnifying, with the heavenly hosts we call thee blessed![^397]
 *Troparia:*
 The people possessing a divinely-gifted healer, let no one go unto vain physicians who harm property and health; but let him that is in need come with faith unto the reliquary of the God-bearing father, and he shall receive healing freely!

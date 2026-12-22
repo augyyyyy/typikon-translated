@@ -54,7 +54,7 @@ Thus says the Lord Almighty: The fast of the fourth month, and the fast of the f
 
 *If, however, an All-Night Vigil is not celebrated: then at Great Vespers all is performed according to that which was written above. And the Reading of the day and of the Feast. At the Aposticha: of the Feast; then Verse of the Fathers: "Precious in the sight of the Lord is the death of His saints" (Ps. 115:6 [LXX 115:6 / MT 116:15]), and we sing the Idiomelon, Tone 8: "Multitudes of monastics..."; then Glory... Idiomelon in the Triodion; Both now... of the Feast.*
 
-*At Matins: At "God is the Lord," Troparion of the Feast (Twice); Glory... of the Fathers; Both now... of the Feast. After the Kathismata: Sessional hymns of the Feast, and Reading of the Feast. Polyeleos, and Megalynarion of the Feast. Sessional hymns of the Feast, all together. Glory... Both now... Theotokion. And Reading of the Feast. Hymns of Ascent (Anavathmoi), the 1st Antiphon of Tone 4. Prokeimenon of the Feast: "Let every breath..." Gospel of the Feast. After Psalm 50: Sticheron of the Feast. Canon of the Feast with its Heirmoi on 8, and of the Fathers on 6...*
+*At Matins: At "God is the Lord," Troparion of the Feast (Twice); Glory... of the Fathers; Both now... of the Feast. After the Kathismata: Sessional hymns of the Feast, and Reading of the Feast. Polyeleos, and Megalynarion of the Feast. Sessional hymns of the Feast, all together. Glory... Both now... Theotokion. And Reading of the Feast. Hymns of Ascent (Anavathmoi), the 1st Antiphon of Tone 4. Prokeimenon of the Feast: "Let every breath..." Gospel of the Feast. After Psalm 50: Sticheron of the Feast. Canon of the Feast with its Irmoi on 8, and of the Fathers on 6...*
 
 === LEAF p144 ===
 
@@ -69,7 +69,7 @@ Thus says the Lord Almighty: The fast of the fourth month, and the fast of the f
 
 *On Friday of Cheesefare at Vespers: At "Lord, I have cried," Stichera of the Feast, 3; and of the Fathers, 3. Glory... of the Fathers. Both now... of the Feast. Prokeimenon of the day, and the Old Testament Reading (Paroemia), and after it the Prokeimenon: "Let Israel hope in the Lord..." (Ps. 130:3). At the Aposticha: in the Triodion, the Idiomelon of the day (twice), and for the Martyrs. Glory... of the Fathers. Both now... of the Feast. Troparion of the Fathers; Glory... Both now... of the Feast.*
 
-*AT MATINS. At "God is the Lord," Troparion of the Feast (twice); Glory... of the Fathers; Both now... of the Feast. After the Kathismata: Sessional hymns of the Feast. Canon of the Feast with the Heirmos on 8, and of the Fathers on 6. Katavasia of the Feast. After Ode 3: Kontakion and Ikos of the Fathers, and their Sessional hymns; Glory... Both now... of the Feast. After Ode 6: Kontakion and Ikos of the Feast. At Ode 9: we sing "More honorable than the Cherubim..." Exapostilarion of the Feast; Glory... of the Fathers; Both now... of the Feast. At the Praises: Stichera of the Feast, 3; and of the Fathers, 3. Glory... of the Fathers; Both now... of the Feast. Great Doxology. Troparion of the Fathers; Glory... Both now... of the Feast. And the customary exit into the narthex; and the First Hour; and final Dismissal.*
+*AT MATINS. At "God is the Lord," Troparion of the Feast (twice); Glory... of the Fathers; Both now... of the Feast. After the Kathismata: Sessional hymns of the Feast. Canon of the Feast with the Irmos on 8, and of the Fathers on 6. Katavasia of the Feast. After Ode 3: Kontakion and Ikos of the Fathers, and their Sessional hymns; Glory... Both now... of the Feast. After Ode 6: Kontakion and Ikos of the Feast. At Ode 9: we sing "More honorable than the Cherubim..." Exapostilarion of the Feast; Glory... of the Fathers; Both now... of the Feast. At the Praises: Stichera of the Feast, 3; and of the Fathers, 3. Glory... of the Fathers; Both now... of the Feast. Great Doxology. Troparion of the Fathers; Glory... Both now... of the Feast. And the customary exit into the narthex; and the First Hour; and final Dismissal.*
 
 *AT THE LITURGY. The Beatitudes of the Feast: Ode 4, on 4; and of the Fathers: Ode 6, on 4. After the Entrance: Troparion of the Feast, and of the Fathers. Glory... Kontakion of the Fathers. Both now... Kontakion of the Feast. Prokeimenon of the Feast, and of the Fathers. Epistle of the day, and of the Fathers. Alleluia of the Feast, and of the Fathers. Gospel of the day, and of the Fathers. Communion Hymn of the Feast, and of the Fathers.*
 
@@ -82,7 +82,7 @@ Thus says the Lord Almighty: The fast of the fourth month, and the fast of the f
 
 *After Vespers, we sing in the narthex the Canon for the Departed in the Tone of the Octoechos, which is in turn; or at Compline.*
 
-*AT MATINS. At "God is the Lord," Troparion of the Forerunner (twice); Glory... of the Fathers; Both now... Dismissal Theotokion: "The mystery hidden from all ages..." After the Kathismata: Sessional hymns of the Fathers, and their Theotokia; and Reading of the Forerunner, and of the Fathers. Polyeleos, and Sessional hymns of the Forerunner, all together; Glory... Both now... Theotokion; and Reading of the Forerunner. Hymns of Ascent (Anavathmoi), the 1st Antiphon of Tone 4. Prokeimenon: "Let every breath..." and Gospel of the Forerunner. Psalm 50. Sticheron of the Forerunner. But the Biblical Odes in the Psalter we do not say, but we sing "Unto the Lord..." Canon of the Forerunner with the Heirmos on 6, and of the Fathers on 8. Katavasia: Heirmos of the Triodion. Stichology of the Biblical Odes is taken according to the Triodion, but that which is the Canticle in the Psalter is not recited. After Ode 3: Kontakion and Ikos of the Forerunner; then his Sessional hymn; Glory... of the Fathers; Both now... Theotokion; and Reading of the Forerunner. After Ode 6: Kontakion and Ikos of the Fathers; and we read the Prologue. After Ode 9: Exapostilarion of the Forerunner; Glory... of the Fathers; Both now... Theotokion. At the Praises: Stichera of the Forerunner, 3; and of the Fathers, 3. Glory... of the Fathers; Both now... Theotokion. Great Doxology. Troparion of the Forerunner; Glory... of the Fathers; Both now... Theotokion; and exit into the narthex; and the First Hour. At the Hours: Troparion of the Forerunner; Glory... of the Fathers; Both now... Theotokion of the Hours. After the "Our Father": Kontakion of the Forerunner; and at the other Hour, Kontakion of the Fathers: thus are the Troparia said at all the Hours, and the Kontakia alternate.*
+*AT MATINS. At "God is the Lord," Troparion of the Forerunner (twice); Glory... of the Fathers; Both now... Dismissal Theotokion: "The mystery hidden from all ages..." After the Kathismata: Sessional hymns of the Fathers, and their Theotokia; and Reading of the Forerunner, and of the Fathers. Polyeleos, and Sessional hymns of the Forerunner, all together; Glory... Both now... Theotokion; and Reading of the Forerunner. Hymns of Ascent (Anavathmoi), the 1st Antiphon of Tone 4. Prokeimenon: "Let every breath..." and Gospel of the Forerunner. Psalm 50. Sticheron of the Forerunner. But the Biblical Odes in the Psalter we do not say, but we sing "Unto the Lord..." Canon of the Forerunner with the Irmos on 6, and of the Fathers on 8. Katavasia: Irmos of the Triodion. Stichology of the Biblical Odes is taken according to the Triodion, but that which is the Canticle in the Psalter is not recited. After Ode 3: Kontakion and Ikos of the Forerunner; then his Sessional hymn; Glory... of the Fathers; Both now... Theotokion; and Reading of the Forerunner. After Ode 6: Kontakion and Ikos of the Fathers; and we read the Prologue. After Ode 9: Exapostilarion of the Forerunner; Glory... of the Fathers; Both now... Theotokion. At the Praises: Stichera of the Forerunner, 3; and of the Fathers, 3. Glory... of the Fathers; Both now... Theotokion. Great Doxology. Troparion of the Forerunner; Glory... of the Fathers; Both now... Theotokion; and exit into the narthex; and the First Hour. At the Hours: Troparion of the Forerunner; Glory... of the Fathers; Both now... Theotokion of the Hours. After the "Our Father": Kontakion of the Forerunner; and at the other Hour, Kontakion of the Fathers: thus are the Troparia said at all the Hours, and the Kontakia alternate.*
 
 *AT THE LITURGY. The Beatitudes of the Forerunner: Ode 3, on 4; and of the Fathers: Ode 6, on 4. After the Entrance: Troparion of the Temple, and of the Forerunner, and of the Fathers. Kontakion of the Temple, and of the Forerunner; Glory... Kontakion of the Fathers; Both now... Kontakion of the Mother of God: "Steadfast Protectress..."*
 
@@ -116,15 +116,15 @@ Thus says the Lord Almighty: The fast of the fourth month, and the fast of the f
 
 *We recite also the Biblical Odes which are in the Psalter: "Let us sing unto the Lord..."*[^341]
 
-*CANON of the Saint to whom the Temple is dedicated, in the current Tone, with the Heirmos, on 6; and of the Holy Fathers, on 8.*
+*CANON of the Saint to whom the Temple is dedicated, in the current Tone, with the Irmos, on 6; and of the Holy Fathers, on 8.*
 
 *Canon of the Holy Fathers. The work of Theodore the Studite. Tone 8.*[^342]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 === LEAF p148 ===
 
-*Ode 1. Heirmos:* Let us send up a song, ye peoples, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying aloud: Let us sing unto Thee, the only Master! (Exod. 15:1).
+*Ode 1. Irmos:* Let us send up a song, ye peoples, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying aloud: Let us sing unto Thee, the only Master! (Exod. 15:1).
 
 *Troparion:* In spiritual songs, let us in concord hymn our divine fathers who shone forth in fasting, whom Egypt, the Thebaid, and Libya brought forth, every place, and city, and land![^343]
 
@@ -150,7 +150,7 @@ Thus says the Lord Almighty: The fast of the fourth month, and the fast of the f
 
 *Both now... Theotokion:* Rejoice, most holy Temple, dew-covered fleece, sealed fountain of immortal streams! (Judg. 6:37–40; Song of Songs 4:12). Keep Thine own city unconquerable against all that wage war against it, O Sovereign Lady!
 
-*Katavasia: Heirmos of the present Canon: "Let us send up a song, ye peoples..."*
+*Katavasia: Irmos of the present Canon: "Let us send up a song, ye peoples..."*
 
 *Ode 2. Which is sung without Stichology, but unto each Troparion the Refrain:*
 
@@ -158,7 +158,7 @@ Thus says the Lord Almighty: The fast of the fourth month, and the fast of the f
 
 *Here the Second Canticle of the Psalter is recited.*[^369]
 
-*Ode 2. Heirmos:* See, see that I am your God, begotten of the Father before the ages, and born of the Virgin in the latter times without man, having dissolved the sin of our forefather Adam, as Lover of mankind! (Deut. 32:39).
+*Ode 2. Irmos:* See, see that I am your God, begotten of the Father before the ages, and born of the Virgin in the latter times without man, having dissolved the sin of our forefather Adam, as Lover of mankind! (Deut. 32:39).
 
 *Troparion:* With sweet fragrance are we now filled, running as into another paradise, planted of God by the virtues of the ascetics: in which they blossomed through abstinences and tears, bearing varied fruit of life unto God, the most venerable!
 

@@ -74,7 +74,7 @@ Honorable Virgin and honorable glory of the Angels, when thou didst stand by the
 
 *At the 4th Ode, Sessional Hymn in the Menaion.*
 
-*Triode, by Lord Joseph. Tone 1, Ode 5. Heirmos: "O Thou Who didst enlighten" (Просвѣще́нїе сїѧ́):*
+*Triode, by Lord Joseph. Tone 1, Ode 5. Irmos: "O Thou Who didst enlighten" (Просвѣще́нїе сїѧ́):*
 O Thou Who didst stretch out the heaven like a curtain,[^2169] Thou didst stretch out Thy palms upon
 
 === LEAF p724 ===
@@ -87,7 +87,7 @@ the Cross, O Jesus, all-good Lord; therefore I pray Thee, show compassion unto m
 
 *Theotokion:* Beholding Thee lifted up upon the Cross, the all-immaculate Virgin wept, consumed in her womb, and said: "Because of the tender mercy of Thy compassions, O Lord, Thou hast endured the Passions, granting dispassion unto all!"[^2173]
 
-*Another Heirmos, by Lord Theodore. Tone 6. Heirmos: "Rising early from the night" (И҆з̾ но́щи ᲂу҆́тренююще):*
+*Another Irmos, by Lord Theodore. Tone 6. Irmos: "Rising early from the night" (И҆з̾ но́щи ᲂу҆́тренююще):*
 *Troparion:* Upon the Cross, O Lover of mankind, Thou didst spread out Thy hands, and the Jews nailed Thee with nails and pierced Thy side with a spear, and Thou dost endure all things, O Christ, that we may be saved.[^2174]
 
 *Troparion:* By eating of the tree, Adam once died; but again through the Tree of the Cross he found life, through which he enjoys the delight of the food of compassions inside Paradise.[^2175]
@@ -103,9 +103,9 @@ the Cross, O Jesus, all-good Lord; therefore I pray Thee, show compassion unto m
 *(fol. 713)*
 O Master; for thereby Thou hast delivered us from corruption, who through Thy Passions, O Christ, were slain.[^2178]
 
-*Heirmos:* Rising early out of the night, O Lover of mankind, enlighten me, and guide me in Thy commandments, and teach me, O Savior, to do Thy will.[^2179]
+*Irmos:* Rising early out of the night, O Lover of mankind, enlighten me, and guide me in Thy commandments, and teach me, O Savior, to do Thy will.[^2179]
 
-*Ode 8. Heirmos: "The wonder that surpasses nature" (Чꙋ́да преесте́ственнагѡ):*
+*Ode 8. Irmos: "The wonder that surpasses nature" (Чꙋ́да преесте́ственнагѡ):*
 *Troparion:* Thou hast blunted the sting of the subtle one, O Savior, being nailed with nails upon the Tree; clothed with a crown of thorns, Thou hast uprooted the thorns of the reproach of transgression; therefore singing unto Thee, we cry aloud: Let all creation bless the Lord, and exalt Him above all unto all ages![^2180]
 
 *Troparion:* Thou didst stretch out Thy palms upon the Cross, O Christ, gathering mankind to knowledge of Thyself, and Thou didst endure having Thy side pierced with a spear, pouring forth for us the fountain of salvation, as we sing: Let all creation bless the Lord, and exalt Him above all unto all ages![^2181]
@@ -114,7 +114,7 @@ O Master; for thereby Thou hast delivered us from corruption, who through Thy Pa
 
 *Theotokion:* As the divine Jar containing the Manna of the Godhead we have known thee, O Maiden, Ark and Table, Candlestick, Throne of God, and Palace, and Bridge leading unto divine life them that sing: Let all creation bless the Lord, and exalt Him above all unto all ages![^2183]
 
-*Another Heirmos. "The song of the children" (Ѻ҆тро́ческꙋю пѣ́снь):*
+*Another Irmos. "The song of the children" (Ѻ҆тро́ческꙋю пѣ́снь):*
 *Troparion:* Christ is crucified, and I am brought to life; sing with the children: Bless the Lord, all ye works of the Lord, sing and exalt Him above all unto all ages![^2184]
 
 *Troparion:* The world, delivered from corruption by Thy Crucifixion, sings with the children: Bless the Lord, all ye works of the Lord, sing and exalt Him above all unto all ages![^2185]
@@ -131,9 +131,9 @@ O Trinity equal in glory, co-eternal Unity, Father, and Son, and Spirit, save th
 *Refrain:* Glory to Thee, our God, glory to Thee.
 *Troparion:* I sing of Thy Cross, whereby Thou hast saved me, O Christ; sing with the children: Bless the Lord, all ye works of the Lord![^2188]
 
-*Heirmos:* Emulating the song of the children, cry aloud, sing with the youths: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages![^2189]
+*Irmos:* Emulating the song of the children, cry aloud, sing with the youths: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages![^2189]
 
-*Ode 9. Heirmos: "The image of the pure childbearing" (Ѻ҆́бразъ ч(ис)та́гѡ):*
+*Ode 9. Irmos: "The image of the pure childbearing" (Ѻ҆́бразъ ч(ис)та́гѡ):*
 *Troparion:* Elijah beheld the Lord in a subtle whirlwind, having first refined the flesh by prayers and fasting; whom emulating, O my soul, cast away the grossness of pleasures, that thou mayest see Him Who is desired.[^2190]
 
 *Troparion:* Moses of old lifted up the serpent upon the tree, O Savior, prefiguring Thy lifting up, which was upon the Cross, O all-good One, against the venomous malice of the serpent; whereby Thou hast delivered all nations that worship Thee.[^2191]
@@ -142,7 +142,7 @@ O Trinity equal in glory, co-eternal Unity, Father, and Son, and Spirit, save th
 
 *Theotokion:* O Lady higher than all, show me to be above the passions of malice, who glorify thee as true Theotokos, and sing of thy childbearing, O pure one, revered beyond comprehension, O thou full of God's grace![^2193]
 
-*Another Heirmos. "Seedless conception" (Безсѣ́менна зача́тїа):*
+*Another Irmos. "Seedless conception" (Безсѣ́менна зача́тїа):*
 *Troparion:* Thou art crucified and dost save me; Thou diest and givest me life. O the tender compassion, O the love for mankind
 
 === LEAF p727 ===
@@ -158,7 +158,7 @@ of Thine! Who hath seen, or who hath heard of a Master accepting a shameful deat
 *Refrain:* Glory to Thee, our God, glory to Thee.
 *Troparion:* For our sake each of Thy members received suffering: Thy head the blows, Thy cheeks the slapping, Thy hands the nailing, Thy side the spear, and the Crucifixion on the Cross; but glory to Thine unutterable tender compassion, O our Savior![^2198]
 
-*Heirmos:* Seedless conception, ineffable childbearing, of a mother that knew no man, an undefiled gestation; for the birth of God renews nature; therefore all generations, as Mother unwedded of God, orthodoxly magnify thee.[^2199]
+*Irmos:* Seedless conception, ineffable childbearing, of a mother that knew no man, an undefiled gestation; for the birth of God renews nature; therefore all generations, as Mother unwedded of God, orthodoxly magnify thee.[^2199]
 
 *Then: It is truly meet:*
 *Photogogikon.*

@@ -1,6 +1,6 @@
 === LEAF p211 ===
 *(Fol. 104r)*
-*Tone 4. Ode 1. Heirmos:*[^621]
+*Tone 4. Ode 1. Irmos:*[^621]
 I will open my mouth, and it shall be filled with the Spirit, and I will utter a word unto the Queen Mother; and I will be seen celebrating radiantly, and rejoicing I will sing her dormition.
 
 *Troparion:*
@@ -10,7 +10,7 @@ Ye virgin maidens, with Miriam the prophetess,[^622] cry aloud now an exodus-son
 Worthily, as an ensouled heaven, did the celestial, most pure and divine tabernacles receive thee; and thou didst stand radiantly adorned, as an all-immaculate bride, before the King and God.
 
 *And of the Saint, on 4. Whose acrostic is: With songs I praise thee, Andrew the General. The work of Joseph. The same Tone:*[^624]
-*Ode 1. Heirmos:*[^625]
+*Ode 1. Irmos:*[^625]
 Having traversed on foot with dryshod steps the deep of the Red Sea, ancient Israel conquered the power of Amalek in the wilderness by the cross-shaped hands of Moses.
 
 *Troparion:*
@@ -25,7 +25,7 @@ Having put to death earthly thoughts, O much-suffering martyr, thou didst manful
 *Theotokion:*
 He Who for His exceedingly great goodness was truly clothed in flesh from thee, O all-immaculate one, for the salvation of all men, God together and man, is known twofold in nature.
 
-*Ode 3. Heirmos:*[^627]
+*Ode 3. Irmos:*[^627]
 O Mother of God, living and bountiful fountain: establish those who form a spiritual choir unto thee, who sing thy praise; in thy divine memory vouchsafe them crowns of glory.
 
 *Troparion:*
@@ -34,7 +34,7 @@ Having been produced from mortal loins, conforming unto nature, O pure one, she 
 *Troparion:*
 The choir of theologians from the ends of the earth, and from on high the multitudes of angels, came unto Zion by the almighty nod of God, worthily ministering unto thy burial, O Lady.
 
-*Another Canon. Ode 3. Heirmos:*[^628]
+*Another Canon. Ode 3. Irmos:*[^628]
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and refuge, and confirmation.
 
 *Troparion:*
@@ -62,7 +62,7 @@ Strengthening thy soul with courage, O martyr, thou didst destroy the strong cru
 *Glory... Both now... of the Feast, Tone 4 [Tone 1], Podoben: "While the stone was sealed" (Ка́мени запеча́танꙋ):*[^629]
 The choir of divine apostles was gathered together, to bury thee reverently, O all-immaculate Mother of God; and with them the angelic ranks sang thy translation, crying aloud with highest praise. With them we also, leaping with joy in love, O pure one, bring praise unto thee, the faithful with voices of song, and we cry aloud: Rejoice, O protectress of those who ever honor thee.
 
-*Ode 4. Heirmos:*[^630]
+*Ode 4. Irmos:*[^630]
 Perceiving the unsearchable divine counsel of Thine incarnation from the Virgin, O Thou Most High, the prophet Habakkuk cried aloud: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -74,7 +74,7 @@ If her incomprehensible Fruit, by Whom the heavens were made, willingly accepted
 *Troparion:*
 At thy translation, O Mother of God, the angelic hosts with fear and joy covered thy most spacious and God-receiving body with sacred wings.
 
-*Another Canon. Ode 4. Heirmos:*[^631]
+*Another Canon. Ode 4. Irmos:*[^631]
 Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her order, worthily crying aloud: Glory to Thy power...
 
 === LEAF p213 ===
@@ -96,7 +96,7 @@ We praise thee, the champion of the faith, as an unconquered sufferer and partak
 *Theotokion:*
 We praise thee, the boast of martyrs and salvation of the faithful, all the generations of mankind, O all-immaculate one: for thou didst bear God, remaining an incorrupt Virgin.
 
-*Ode 5. Heirmos:*[^632]
+*Ode 5. Irmos:*[^632]
 All creation was amazed at thine honorable dormition: for thou, O Virgin who hast not known wedlock, hast been translated from earth unto the eternal mansions and unto endless life, granting salvation unto all who sing thy praise.
 
 *Troparion:*
@@ -105,7 +105,7 @@ Let the trumpets of the theologians sound today; and let the eloquent tongue of 
 *Troparion:*
 It was fitting that the chosen vessel,[^633] wholly astounded by the departure-song unto thee, O Virgin, wholly consecrated unto God, should be acceptable unto all as God-pleasing, being truly shown forth as such, O Mother of God, all-hymned one.
 
-*Another Canon. Ode 5. Heirmos:*[^634]
+*Another Canon. Ode 5. Irmos:*[^634]
 Thou, my Lord, hast come into the world as a light, a holy Light turning from the dark gloom of ignorance those who sing Thy praise in faith.
 
 *Troparion:*
@@ -120,7 +120,7 @@ For the praise of thy miracles, and the radiance of the divine grace of thine ho
 *Theotokion:*
 The weapons of the enemy have now utterly failed,[^636] since thou, O Mother of God, didst give birth unto Him Who was pierced with a spear and renewed the world.
 
-*Ode 6. Heirmos:*[^637]
+*Ode 6. Irmos:*[^637]
 Divine...
 
 === LEAF p214 ===
@@ -133,7 +133,7 @@ Life dawned forth from thee, without destroying the keys of virginity; how then 
 *Troparion:*
 Having been the temple of Life, thou didst obtain everlasting life: for by death thou hast passed over unto life, having given birth unto the hypostatic Life.
 
-*Another Canon. Ode 6. Heirmos:*[^638]
+*Another Canon. Ode 6. Irmos:*[^638]
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries aloud unto Thee, having been cleansed from the blood of demons by the blood that for mercy's sake flowed from Thy ribs.
 
 *Troparion:*
@@ -154,7 +154,7 @@ The tomb and mortality could not hold the Mother of God, unslumbering in interce
 *Ikos:*
 Surround my thoughts with a rampart, O my Christ, for I dare to sing the wall of the world, Thy pure Mother; strengthen me upon the pillar of words, and defend me in difficult thoughts: for Thou fulfillest the supplications of those who cry aloud and ask in faith. Grant me therefore a profitable tongue and an unashamed mind: for every gift of radiance is sent down from Thee, O Giver of light, Who didst dwell in the virginal womb.
 
-*Ode 7. Heirmos:*[^640]
+*Ode 7. Irmos:*[^640]
 The divinely wise served not creation more than the Creator, but manfully trampling upon the threatening fire, they rejoiced, singing: Blessed art Thou, O all-hymned Lord and God of our fathers!
 
 *Troparion:*
@@ -170,7 +170,7 @@ Let the heavenly mountains blow the spiritual trumpet; let the hills rejoice, an
 *Troparion:*
 The all-sacred translation of Thy divine and incorrupt Mother gathered together the ranks of the transcendent celestial hosts on high, to make merry with those on earth singing unto Thee: Blessed art Thou, O God!
 
-*Another Canon. Ode 7. Heirmos:*[^643]
+*Another Canon. Ode 7. Irmos:*[^643]
 In the Persian furnace the Abrahamite youths, burned more with love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
 *Troparion:*
@@ -185,7 +185,7 @@ With divine zeal having dyed for thyself a purple robe with thy blood, O martyr,
 *Theotokion:*
 Having manifestly deified men beyond nature by thy divine giving of birth, O Virgin, in that thou didst ineffably give flesh unto God: blessed art thou among women, O all-immaculate Lady.
 
-*Ode 8. Heirmos:*[^645]
+*Ode 8. Irmos:*[^645]
 The Offspring of the Mother of God saved the pious youths in the furnace: then prefigured, but now in reality, It stirs up the whole universe to sing unto Thee: Praise the Lord, ye works, and supremely exalt Him unto all ages!
 
 *Troparion:*
@@ -199,7 +199,7 @@ O wonders beyond understanding of the Ever-Virgin and Mother of God! For settlin
 
 === LEAF p216 ===
 *(Fol. 106v)*
-*Another Canon. Ode 8. Heirmos:*[^646]
+*Another Canon. Ode 8. Irmos:*[^646]
 Stretching out his hands, Daniel stopped the gaping mouths of lions in the pit; and girded with virtue, the youths, lovers of piety, quenched the power of fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -214,7 +214,7 @@ Fleeing unto the divine temple, let us receive the light of the divine martyr; a
 *Theotokion:*
 O holy Virgin, who holily didst bear the most holy God, Whom all the holy martyrs confessed at the judgment-seat: send down sanctification and enlightenment unto us who cry aloud: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*[^647]
+*Ode 9. Irmos:*[^647]
 Let every earthborn mortal leap for joy, enlightened by the Spirit; and let the nature of immaterial minds celebrate, honoring the sacred translation of the Mother of God, and let them cry aloud: Rejoice, O all-blessed Mother of God, pure Ever-Virgin!
 
 *Troparion:*
@@ -226,7 +226,7 @@ Come, ye faithful, let us draw near unto the tomb of God's Mother, and let us em
 *Troparion:*
 Receive from us an exodus-song, O Mother of the living God, and overshadow us with thy light-bearing and divine grace: granting victories unto the king,[^649] peace unto the Christ-loving people, remission unto those who sing, and salvation unto our souls.
 
-*Another Canon. Ode 9. Heirmos:*[^650]
+*Another Canon. Ode 9. Irmos:*[^650]
 A cornerstone was cut out without hands from thee, the unhewn mountain, O Virgin, even Christ, Who joined together the sundered natures; therefore rejoicing, we magnify thee, O Mother of God.
 
 *Troparion:*
@@ -264,7 +264,7 @@ When thou didst pass over unto Him Who was born of thee, O Virgin, the apostles 
 *Glory... Both now... Tone 2:*
 Sing, ye peoples, sing unto the Mother of our God: for today she commits her all-radiant soul into the most pure hands of Him Who became incarnate of her without seed; Whom she also prays unceasingly to grant peace unto the universe and great mercy.
 
-*At the Liturgy: The Beatitudes of the Feast, Ode 5 of both Canons, with the heirmos on 6.*
+*At the Liturgy: The Beatitudes of the Feast, Ode 5 of both Canons, with the irmos on 6.*
 *Prokeimenon, Tone 4: Unto the saints that are in His earth, the Lord has been marvelous in all His will in them.*[^655]
 *Verse: I foresaw the Lord always before me, for He is at my right hand.*[^656]
 *Epistle to the Ephesians, pericope 233 [Eph. 6:10–17].*[^657]
@@ -328,7 +328,7 @@ Shown forth upon earth as more spacious than the heavens, having given birth in 
 *After the 2nd Kathisma, Sessional Hymn, Tone 6, Podoben: "Co-unoriginate Word" (Собезнача́льное Сло́во):*[^671]
 The multitudes of angels glorify thee, and the race of men faithfully sings thy praise, in that thou hast been translated from earth unto Him Who was born of thee, O pure Mother of God. And now we fervently pray thee, that those who celebrate thy translation in faith, O Virgin, may be delivered from tribulations. *Glory... Both now... the same.*
 
-*Canon of the Feast, with the heirmos on 8, Tone 1. Ode 1. Heirmos:*[^672]
+*Canon of the Feast, with the irmos on 8, Tone 1. Ode 1. Irmos:*[^672]
 Adorned with divine glory, thy sacred and glorious memory, O Virgin, has gathered all the faithful unto gladness, Miriam leading the way with dances and timbrels, singing unto Thine Only-begotten: For gloriously has He been glorified!
 
 *Troparion:*
@@ -338,7 +338,7 @@ Let the immaterial ranks escort thy divine body, made immaterial unto Zion; and 
 Thou didst bear away the prizes of victory over nature, O pure one, having given birth unto God; yet imitating thy Creator and Son, beyond nature thou submittest unto natural laws; therefore having died, thou dost rise again with thy Son, living eternally.
 
 *Another Canon of the Saint, on 4. Whose acrostic is: I sing the glory of the seer Samuel. The work of Joseph. Tone 4:*[^673]
-*Ode 1. Heirmos:*[^674]
+*Ode 1. Irmos:*[^674]
 O Thou Who wast born of the Virgin, drown the tripartite soul in the depth of dispassion, I pray Thee, [as Thou didst drown] the mighty captains,[^675] that unto Thee as upon a timbrel, in the mortification of the body, I may sing a song of victory.
 
 *Troparion:*

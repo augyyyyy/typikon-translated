@@ -22,7 +22,7 @@ Beholding Thee, Christ the Lover of mankind, lifted upon the cross, and Thy side
 Thy lamb Agrippina, O Jesus, cries aloud with a great voice: Thee, O my Bridegroom, do I love, and seeking Thee I endure suffering, and am crucified and buried with Thy baptism; and I suffer for Thy sake, that I may reign in Thee, and I die for Thee, that I may also live with Thee; but as a blameless sacrifice, accept me who with love have sacrificed myself unto Thee.[^633] By her prayers, as Thou art merciful, save our souls!
 
 *The Canon, whose acrostic is: "I praise Christ's bride Agrippina." Tone 4.[^634]*
-*Ode 1, Tone 4. Heirmos:*
+*Ode 1, Tone 4. Irmos:*
 *I will open my mouth, and it shall be filled with the Spirit, and I will utter a word...*
 
 === LEAF p162 ===
@@ -43,7 +43,7 @@ Governed by the hand of thy Master, thou didst cross the unstable sea of impiety
 *Theotokion:*
 The Daystar has shone forth in the hearts of them that with faith honor thee as the Mother of God, O all-immaculate one; and the light-bearing day, even Christ Who shone forth from thy womb, O all-hymned one, has illuminated them!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *The bow of the mighty has grown weak, and the feeble have girded themselves with power; therefore my heart is established in the Lord.[^636]*
 
 *Troparion:*
@@ -74,7 +74,7 @@ O only one who gavest birth to the Creator of all, only one who didst adorn huma
 *Staurotheotokion:*
 When Thine all-pure Mother beheld Thee lifted up upon the cross, O Word of God, she wept maternally and spoke: What is this new and strange wonder, O my Son? How dost Thou, the Life of all, taste death, desiring to bring the dead to life, as Thou art compassionate?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Sitting in glory upon the throne of the Godhead, Jesus the most divine came upon a light cloud, by His incorruptible palm, and saved them that cry: Glory, O Christ, to Thy power![^638]*
 
 *Troparion:*
@@ -92,7 +92,7 @@ Who shall declare the courage of Bassa and Agrippina, pure in mind, who establis
 *Theotokion:*
 The Virgin Queen, adorned with a golden garment, now stands before the King, her Son, surpassing the angels beyond comparison, crying: Glory, O Christ, to Thy power!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou, O my Lord, didst come as a light into the world, a holy light, turning back from gloomy ignorance them that hymn Thee with faith.[^639]*
 
 *Troparion:*
@@ -109,7 +109,7 @@ Having a radiant mind filled with prophecy, thou, O glorious Bassa, wast account
 === LEAF p164 ===
 ...O Mother of God, heal the affliction of my soul, who didst bear the most good Word Who blesses all!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries aloud unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side.[^640]*
 
 *Troparion:*
@@ -131,7 +131,7 @@ Having now received the words of Gabriel, O all-immaculate Virgin, we cry aloud:
 *Tone 4, Podoben: "Thou hast appeared today" (Ꙗ҆ви́лсѧ є҆сѝ):*
 The light-bearing day of thy radiant contests has arrived, on which the divine Church, honoring them, summons all joyfully to cry aloud unto thee: Rejoice, O virgin and martyr Agrippina, all-honorable![^642]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Thou Who didst save Thy children of Abraham in the fire, and didst slay the Chaldeans whom justice righteously ensnared: Blessed art Thou, O all-hymned Lord God of our fathers![^643]*
 
 *Troparion:*
@@ -152,7 +152,7 @@ With steadfast purpose bearing thy steadfast body unto sufferings, thou didst in
 *Theotokion:*
 Having given birth unto God, thou dost remain a virgin after childbearing, and dost maternally nourish with milk the Nourisher of the world, as is meet, O all-immaculate one; unto Whom singing we cry: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The pious children in the furnace the childbearing of the Birthgiver of God saved; then indeed prefigured, but now in actuality, it moves the whole universe to sing unto Thee: Hymn the Lord, all ye works, and exalt Him above all unto all ages![^645]*
 
 *Troparion:*
@@ -170,7 +170,7 @@ Desiring to behold the beauty of the Lord and to visit His temple, having mounte
 *Theotokion:*
 The bush which of old prefigured the strange mystery of thy childbearing remained unconsumed, O all-immaculate one; for thou didst give birth to the fire of the Godhead, and didst remain unburnt, O Maiden; therefore do we hymn thee unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *A stone cut without hands from the unquarried mountain, even thee, O Virgin, was cut off as the cornerstone, even Christ Who joined together the parted natures; therefore rejoicing do we magnify thee, O Birthgiver of God![^646]*
 
 *Troparion:*

@@ -108,9 +108,9 @@ The Lord shall reign for ever, Thy God, O Zion, unto generation and generation (
 *From this day we begin to read the resurrectional Matins Gospels in order.*[^2754]  
 *"Having beheld the Resurrection of Christ..." And Psalm 50.*  
 *Glory: "Through the prayers of the holy Apostles..." Both now: "Through the prayers of the Theotokos..." Sticheron, Tone 6: "Jesus having risen from the tomb..."*  
-*Canons, 4: Resurrectional with its heirmos, for 4; Cross-Resurrectional, for 2; of the Theotokos, for 2; and of All Saints, for 6.*  
+*Canons, 4: Resurrectional with its irmos, for 4; Cross-Resurrectional, for 2; of the Theotokos, for 2; and of All Saints, for 6.*  
 *Resurrectional Canon.*  
-*Tone 8. Ode 1. Heirmos:*  
+*Tone 8. Ode 1. Irmos:*  
 Striking crosswise and dividing the sea, the rod of Moses, working wonders of old, engulfed Pharaoh the charioteer; but it saved Israel the fugitive, who marched on foot, singing a hymn unto God.[^2755]  
 *Troparion:*  
 How shall we not marvel at Christ's almighty Godhead? Which pours forth dispassion and incorruption unto all the faithful from His sufferings, and from His holy side causes a wellspring of immortality to drop down, and from the tomb life everlasting.  
@@ -119,13 +119,13 @@ As comely an Angel now appeared unto the women, bearing luminous natural images 
 *Theotokion:*  
 Glorious things were spoken of thee throughout generations of generations, O thou that containedst God the Word within thy womb, yet remainedst pure, O Virgin Mary: therefore we all honor thee, our intercession after God.  
 *Cross-Resurrectional Canon.*  
-*Heirmos: Having traversed the water (Во́дꙋ проше́дъ):*[^2756]  
+*Irmos: Having traversed the water (Во́дꙋ проше́дъ):*[^2756]  
 *Troparion:*  
 The gates of pain were lifted up, and the gatekeepers of Hades were terrified, beholding Him Who descended unto the lowest regions, Who on high is beyond all nature.  
 *Troparion:*  
 The angelic ranks marveled, beholding seated upon the Father's throne fallen human nature, which had been shut up in the subterranean depths of the earth.  
 *Another Canon, to the Most-Holy Theotokos.*  
-*Heirmos: Let us sing unto the Lord (Пои́мъ Гдⷭ҇ви):*  
+*Irmos: Let us sing unto the Lord (Пои́мъ Гдⷭ҇ви):*  
 *Troparion:*  
 O most-pure Theotokos, who gavest birth beyond nature to the incarnate, everlasting, and pre-essential Word, we sing unto thee.  
 *Troparion:*  
@@ -133,7 +133,7 @@ The Virgin brought forth Christ, the life-bearing cluster of grapes, dropping do
 
 === LEAF p607 ===
 *Canon of All Saints, whose acrostic is: Τῶν ἁγίων πάντων πολυώνυμα τάγματα μέλπω, that is: I sing the multifold ranks of all the saints.*[^2757]  
-*Tone 8. Heirmos: Pharaoh the charioteer (Колесницегони́телѧ Фараѡ́на):*  
+*Tone 8. Irmos: Pharaoh the charioteer (Колесницегони́телѧ Фараѡ́на):*  
 *Troparion [T]:*  
 Singing the ranks of Thy saints, I pray that my soul may be illumined with Thy light through their prayers: for Thou art unapproachable Light, driving away the gloom of ignorance by Thy splendors, O Word of God, Christ the Giver of Light. *(Twice)*  
 *Troparion [Ω]:*  
@@ -146,7 +146,7 @@ Rejoicing, the valiant Martyrs took up Thy Cross, and unswervingly imitating Thy
 The maidens, O All-Pure one, manifestly took up a manly resolve: for unswervingly imitating the sufferings of the martyrs, and in psalmic manner following after thee unto Thy Son, O Virgin, divinely rejoicing together, they were brought unto the King of all.  
 *Katavasia:*[^2758]  
 I shall open my mouth, and it shall be filled with the Spirit, and I shall utter a word unto the Queen Mother, and I shall be seen radiantly celebrating, and rejoicing I shall sing her wonders.  
-*Ode 3. Heirmos:*[^2759]  
+*Ode 3. Irmos:*[^2759]  
 Thou Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters, establish me, O Christ, upon the rock of the Church; for there is none holy save Thee, O Thou alone Lover of mankind.  
 *Troparion:*  
 Adam, who was condemned by the tasting of sin, Thou hast justified by the saving Passion of Thy flesh, O Christ: for Thou Thyself wast free from the trial of death, O Sinless One.  
@@ -157,19 +157,19 @@ Thou wast revealed higher than the Cherubim and Seraphim, O Theotokos; for thou 
 
 === LEAF p608 ===
 *Another Canon [Cross-Resurrectional].*[^2760]  
-*Heirmos: Fashioner of the vault of heaven (Нбⷭ҇нагѡ крꙋ́га верхотво́рче):*[^2761]  
+*Irmos: Fashioner of the vault of heaven (Нбⷭ҇нагѡ крꙋ́га верхотво́рче):*[^2761]  
 *Troparion:*  
 When I had rejected the commandment of old, O Lord, and was cast out from Thee, Thou didst make [Thyself] into that in which I was fashioned; and learning obedience, Thou didst fashion me anew unto Thyself by the Crucifixion.  
 *Troparion:*  
 Foreknowing all things in wisdom, O Lord, and having established the nethermost parts by Thine understanding, by Thy condescension Thou didst vouchsafe, O Word of God, to raise up that which is according to Thine image.  
 *Another Canon [of the Theotokos].*  
-*Heirmos: Thou art the establishment (Ты̀ є҆сѝ оу҆твержде́нїе):*  
+*Irmos: Thou art the establishment (Ты̀ є҆сѝ оу҆твержде́нїе):*  
 *Troparion:*  
 Grant us help by thy prayers, O All-Pure one, repelling the assaults of grievous afflictions.  
 *Troparion:*  
 Thou wast the restoration of Eve our foremother, having given birth, O Theotokos, unto the Author of life for the world, Christ.  
 *Canon of All Saints.*[^2762]  
-*Heirmos: Thou Who in the beginning didst establish the heavens (Оу҆твержде́й въ нача́лѣ нб҃са̀):*  
+*Irmos: Thou Who in the beginning didst establish the heavens (Оу҆твержде́й въ нача́лѣ нб҃са̀):*  
 *Troparion [I]:*  
 Vested in sacred priesthood, Priests and Pastors, wisely shepherding it, O Christ, worthily adorned the word of teaching, being truly enriched from on high. *(Twice)*  
 *Troparion [Ω]:*  
@@ -186,7 +186,7 @@ Let us hymn the Heavenly Gate and Ark, the All-Holy Mountain, the Radiant Cloud,
 
 === LEAF p609 ===
 —and remission of ancient transgressions; therefore we cry unto her: Pray to thy Son, that remission of transgressions be granted unto those who piously worship thine all-holy Nativity.  
-*Ode 4. Heirmos:*[^2764]  
+*Ode 4. Irmos:*[^2764]  
 Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who leftest not the bosom of the Father and visitedst our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!  
 *Troparion:*  
 When I was an enemy, Thou didst love me exceedingly: by a marvelous emptying Thou camest down unto the earth, O compassionate Savior, not rejecting my uttermost humiliation, and remaining on the height of Thy most pure glory, Thou didst glorify him who before was dishonored.  
@@ -195,19 +195,19 @@ Beholding this, O Sovereign Master, who is not astonished now that death is dest
 *Theotokion:*  
 Thou art the boast of the faithful, O unwedded Bride; thou art intercessor, thou also the refuge of Christians, wall and haven: for thou bearest entreaties unto thy Son, O All-Immaculate one, and savest from perils those who with faith and love acknowledge thee as the pure Theotokos.  
 *Another Canon [Cross-Resurrectional].*  
-*Heirmos: I heard, O Lord (Оу҆слы́шахъ Гдⷭ҇и):*  
+*Irmos: I heard, O Lord (Оу҆слы́шахъ Гдⷭ҇и):*  
 *Troparion:*  
 The children of the lawless nailed Thee upon the Cross, O Christ God; whereby as Compassionate Thou savedst those who glorify Thy sufferings.  
 *Troparion:*  
 Risen from the tomb, Thou raisedst up with Thyself all the dead who were in Hades, and as Compassionate Thou enlightenedst those who glorify Thy Resurrection.  
 *Another Canon [of the Theotokos].*  
-*Heirmos, the same:*  
+*Irmos, the same:*  
 *Troparion:*  
 O untilled field, that broughtest forth the life-bearing ear of wheat, Who grants life unto the world, O Theotokos: save those who sing unto thee.[^2765]  
 *Troparion:*  
 Being enlightened, we all proclaim thee as Theotokos, O All-Pure one; for thou gavest birth unto the Sun of righteousness, O Ever-Virgin.  
 *Canon of All Saints.*[^2766]  
-*Heirmos: Thou art my strength, O Lord (Ты̀ моѧ̀ крѣ́пость Гдⷭ҇и):*  
+*Irmos: Thou art my strength, O Lord (Ты̀ моѧ̀ крѣ́пость Гдⷭ҇и):*  
 *Troparion [Α]:*  
 The congregation of Thy saints hath gathered in love, and enjoying Thee truly and purely in gladness, an indissoluble choir joined in chorus with the Angels, in Thee, O All-Seeing One, God of all and Lord. *(Twice)*  
 *Troparion [N]:*  
@@ -220,7 +220,7 @@ All wisdom of the flesh ye truly subjected unto the spirit, O God-bearers, ascet
 As Martyrs of Christ the First Martyr, ye endured grievous torments: patiently and valiantly, as though suffering in alien bodies, O glorious ones; and now shown forth as heirs of the Kingdom, ye pour forth healings unto the faithful.  
 *Both now, Theotokion [N]:*  
 Thou wast the Bride of God, O Mother of God, for thou gavest birth unto His pre-eternal Word in the flesh for us: unto Whom also the women having lived holy lives, and through thee having adorned themselves with manifold sufferings, corrected the foremother's fall.  
-*Ode 5. Heirmos:*[^2768]  
+*Ode 5. Irmos:*[^2768]  
 Why hast Thou cast me off from Thy face, O unsetting Light, and an alien darkness hath covered me, the wretched one? But turn me back, and guide my ways unto the light of Thy commandments, I pray Thee.  
 *Troparion:*  
 Thou didst endure being clothed in purple, mocked before Thy Passion, O Savior, covering the unseemly nakedness of the first-formed, and naked wast Thou nailed upon the Cross in the flesh, stripping off, O Christ, the garment of mortification.[^2769]  
@@ -229,19 +229,19 @@ From the dust of death, rising Thou didst fashion anew my fallen essence, and di
 *Theotokion:*  
 Having maternal boldness toward thy Son, O All-Pure one, despise not the kindred providence for us, we pray thee: for thee alone do we Christians present unto the Sovereign Master as a propitiatory cleansing.  
 *Another Canon [Cross-Resurrectional].*  
-*Heirmos: Enlighten us (Просвѣти́ на́съ):*  
+*Irmos: Enlighten us (Просвѣти́ на́съ):*  
 *Troparion:*  
 Guide us in the light by the power of Thy Cross, O Christ: for thereby we fall down before Thee; grant us peace, O Lover of mankind.  
 *Troparion:*  
 Steer our life, as Thou art All-Good, who sing Thy Resurrection, and grant us peace, O Lover of mankind.  
 *Another Canon [of the Theotokos].*  
-*Heirmos: Rising early at dawn we cry unto Thee (Оу҆́тренююще вопїе́мъ тѝ):*  
+*Irmos: Rising early at dawn we cry unto Thee (Оу҆́тренююще вопїе́мъ тѝ):*  
 *Troparion:*  
 Calm the intolerable tempest of my passions, O thou that gavest birth unto God, the Steersman and Lord.  
 *Troparion:*  
 The angelic ranks and the assembly of men serve thy childbearing, O most-pure Theotokos.  
 *Canon of All Saints.*[^2770]  
-*Heirmos: Why hast Thou cast me off (Вскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ):*  
+*Irmos: Why hast Thou cast me off (Вскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ):*  
 *Troparion [Π]:*  
 Ye were accounted worthy to foresee things to come even as the divine Prophets, and desiring nobility of soul to be cleansed by a pure life, O God-bearers, ye were illuminated by spiritual power. *(Twice)*  
 *Troparion [Ο]:*  

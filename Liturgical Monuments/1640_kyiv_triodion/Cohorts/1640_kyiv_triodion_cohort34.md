@@ -17,7 +17,7 @@ When therefore all had quickly assembled in the Church with candles, the Empress
 
 And from that time forth, those holy Confessors established that each year in like manner this holy assembly should take place, lest perchance we fall again into that same godlessness. O unchangeable Image of the Father, through the prayers of Thy holy Confessors, have mercy on us, now and ever, and unto ages of ages. Amen.
 
-*Ode 7. Heirmos: "The children did not obey":*[^889]  
+*Ode 7. Irmos: "The children did not obey":*[^889]  
 Let the angelic host join in dance with the splendor of the Church with divine love, singing in a God-acceptable manner: Blessed art Thou in the temple of Thy glory, O Lord!
 
 *Troparion:* The Church of the firstborn and the festive assembly rejoices, beholding now the divine people singing in unison: Blessed art Thou in the temple of Thy glory, O Lord!
@@ -28,7 +28,7 @@ Let the angelic host join in dance with the splendor of the Church with divine l
 
 *Katavasia: In the furnace the Persian children of Abraham, bedewed with love of piety rather than with flame, cried out: Blessed art Thou in the temple of Thy glory, O Lord!*
 
-*Ode 8. Heirmos: "Stretching out his hands":*[^890]  
+*Ode 8. Irmos: "Stretching out his hands":*[^890]  
 Preserving the ancestral laws of the Church, we depict images, and kiss them with lips, and heart, and desire—of Christ, and of His Saints, crying: Bless the Lord, all ye works of the Lord!
 
 === LEAF p334 ===
@@ -40,7 +40,7 @@ Preserving the ancestral laws of the Church, we depict images, and kiss them wit
 
 *Katavasia: Daniel, stretching out his hands, stopped the mouths of the lions in the pit; and the young men, lovers of piety, girded about with virtue, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord!*
 
-*Ode 9. Heirmos: "A stone cut without hands":*[^892]  
+*Ode 9. Irmos: "A stone cut without hands":*[^892]  
 Beholding again the honorable Church adorned with the sacred inscriptions of images, let us all run with devotion, and let us cry aloud unto Christ: We magnify Thee, O Savior!
 
 *Troparion:* Having acquired Thy Cross, and honorable Icons, and the representations of the Saints as honor and glory, O Church, with gladness, O Master, and with joy do we magnify Thee!
@@ -86,7 +86,7 @@ Moses received the Law in the time of abstinence, and drew the people; Elijah by
 
 *Be it known that after the Dismissal of Matins we pray together, with the holy Woods of the Cross and honorable Icons, and we go forth unto an appointed place where it is proper to read the Conciliar Decree. And as we go and as we return, we chant the present Canon. The composition of the holy Father Theodore the Studite.*[^899]
 
-*Ode 1, Tone 6. Heirmos: "He is my helper and protector":*  
+*Ode 1, Tone 6. Irmos: "He is my helper and protector":*  
 Let us the faithful sing a thankful song unto God the Benefactor of all; for He hath raised up a horn of salvation: a mighty kingdom, the champion of Orthodoxy!
 
 *Troparion:* In truth divine grace hath appeared unto the universe; glory and honor have shone forth; the Church claps her hands, having received a vesture for her nakedness!
@@ -106,7 +106,7 @@ Let us the faithful sing a thankful song unto God the Benefactor of all; for He 
 
 *Theotokion:* Clothed from thee, O Virgin, in an imperial vesture, God appeared unto men in human form, twofold in nature: Whose appearance of countenance we hold in veneration!
 
-*Ode 3. Heirmos: "Establish, O Lord, upon the rock":*  
+*Ode 3. Irmos: "Establish, O Lord, upon the rock":*  
 Be glad, all ye choirs of Fathers and Apostles, beholding the veneration of the Icons which ye manifestly handed down!
 
 *Troparion:* "I have received my beauty, and have clothed myself in my vesture," let the all-immaculate Church sing, which John had stripped bare!
@@ -128,7 +128,7 @@ Be glad, all ye choirs of Fathers and Apostles, beholding the veneration of the 
 
 *Both now... Theotokion:* In truth do we confess thee, O Sovereign Lady, as having given birth unto God, heeding not the words of Nestorius, but the ancestral commands!
 
-*Ode 4. Heirmos: "The Prophet heard":*  
+*Ode 4. Irmos: "The Prophet heard":*  
 Rejoice, O Church, and every city and country in gladness! Let the wilderness dwellings now be opened, and let the virgin relics be adorned, and let the representations of the Martyrs be worthily venerated![^903]
 
 *Troparion:* Christ summons you: assemble now with love, O divine Fathers, and recount in apostolic manner the form of His Incarnation, the wonders and the Passions, as the divine Gospel writes!
@@ -150,7 +150,7 @@ Rejoice, O Church, and every city and country in gladness! Let the wilderness dw
 
 *Theotokion:* Holier than the holy, and higher than all creatures, hast thou alone appeared, O Virgin Mother, having given birth unto Thine own Creator: therefore do we hold thy holy image, O Mother of God, in veneration![^906]
 
-*Ode 5. Heirmos: "Rising early from the night, O Lover of mankind":*  
+*Ode 5. Irmos: "Rising early from the night, O Lover of mankind":*  
 Christ hath conquered, let the earth dance! The tumult hath ceased, the weeping of Christ's servants hath ceased, and the faith hath spread everywhere in the world!
 
 *Troparion:* Gazing upon the Icon, honoring the Crucifixion, we love and kiss Christ and His signs, and we bow down before them, not honoring them as gods!

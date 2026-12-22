@@ -2,7 +2,7 @@
 **[Right Page — Fol. 131r]**
 art Christ, the Wisdom and Power of God!"[^821]
 
-*Another, Heirmos [Iambic]:*
+*Another, Irmos [Iambic]:*
 Cleansed by the fire of mystical contemplation, the prophet, singing the renewal of mortal men, lifts up his voice, inspired by the Spirit, revealing the incarnation of the ineffable Word, by Whom the dominion of the mighty was shattered.[^822]
 
 *Troparion:*
@@ -14,7 +14,7 @@ Having clearly foreseen the renown Word Himself, the herald cries aloud unto cre
 *Troparion:*
 Carrying within Himself life-giving pasture, God the Word catches the dragons, rushing upon their nests with many snares; and having overthrown him who wounded the universal race of man, having destroyed him, He delivers creation.[^825]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Jesus, the Prince of Life,[^826] comes to loose the condemnation of Adam the first-formed; and needing no purification as God, He cleanses the fallen in the Jordan, wherein, having slain the enmity, He grants the peace that surpasses all understanding.[^827]
 
 *Troparion:*
@@ -23,7 +23,7 @@ When countless multitudes came together to be baptized by John, he himself stood
 *Troparion:*
 The Husbandman and Creator, standing in the midst as one of all, searches the hearts; and taking the purifying winnowing-fan in His hand,[^829] He all-wisely separates the universal threshing floor, burning the unfruitfulness, while unto the fruitful He grants eternal life.
 
-*Another, Heirmos [Iambic]:*
+*Another, Irmos [Iambic]:*
 Washed by the cleansing of the Spirit from the venom of the dark and defiled enemy, we have attained unto a new, unerring path, leading unto inaccessible joy, accessible only unto those with whom God has been reconciled.
 
 *Troparion:*
@@ -34,7 +34,7 @@ Having seen him whom He fashioned with His fingers bound in the darkness of tran
 *Troparion:*
 With piety let us eagerly run unto the pure fountains of saving streams, beholding the Word from the incorrupt Virgin, bringing drawing-vessels for our divine thirst, sweetly healing the sickness of the world.[^832]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The voice of the Word, the lamp of the Light,[^833] the morning star, the Forerunner of the Sun, cries aloud in the wilderness unto all the peoples: "Repent and be cleansed beforehand; for behold, Christ is present, delivering the world from corruption!"[^834]
 
 *Troparion:*
@@ -43,7 +43,7 @@ Born incorruptibly from God and the Father, Christ is incarnate without defileme
 *Troparion:*
 With final fire Christ baptizes the adversaries who acknowledge Him not as God;[^836] but by the Spirit He renews through the water of grace those who recognize His Godhead, delivering them from transgressions.
 
-*Another, Heirmos [Iambic]:*
+*Another, Irmos [Iambic]:*
 With an all-blessed voice the Father revealed the Beloved Whom He brought forth from the womb:[^837] "Yea," He says, "this My Son, being of one essence and radiant with light, has sprung forth from the human race, My living Word, and a mortal man by divine providence!"[^838]
 
 *Troparion:*
@@ -62,7 +62,7 @@ Unto Galilee of the Gentiles, unto the country of Zebulun and the land of Naphta
 **[Right Page — Fol. 132r]**
 the darkened: Thou hast come and hast appeared, the Inaccessible Light!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 When the pious youths were cast into the fiery furnace, the moist, whistling breath of the wind and the descent of the angel of God preserved them unharmed;[^845] therefore, bedewed in the midst of the flame, they gratefully sang: "O most praised Lord and God of our fathers, blessed art Thou!"[^846]
 
 *Troparion:*
@@ -74,7 +74,7 @@ Of old the cloud and the sea prefigured the marvel of divine baptism, wherein th
 *Troparion:*
 All we faithful, in Whom we have received perfection, theologizing ceaselessly with the angels, let us glorify the Father, and the Son, and the Holy Spirit; for behold, the Trinity is consubstantial in hypostases, yet one God, unto Whom we sing: "Blessed art Thou, O Lord God, unto ages!"
 
-*Another, Heirmos [Iambic]:*
+*Another, Irmos [Iambic]:*
 He Who quenched the soaring flame of the furnace that enclosed the pious youths has burned up the heads of the dragons in the stream,[^849] and washes away all the uncontrollable gloom of sin with the dew of the Spirit.
 
 *Troparion:*
@@ -86,7 +86,7 @@ When the Jordan was divided of old, the people of Israel passed through on dry g
 *Troparion:*
 The all-destroying deluge of old washed away [the ungodly], mercifully purposing to bring them to corruption, working strange and purging wonders; but now, O Christ, having drowned sin out of loving-kindness, Thou hast wrought human salvation![^852]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Babylonian furnace showed forth a marvelous mystery, pouring forth dew, because the Jordan was to receive in its streams the immaterial Fire, and to encompass the Creator baptized in the flesh; Whom the peoples bless and supreme-exalt unto all ages![^853]
 
 === LEAF p144 ===
@@ -100,7 +100,7 @@ When the Baptist heard the words of the Master, with trembling he stretched fort
 *Troparion:*
 The manifestation of the Trinity took place in the Jordan; for the supreme-divine Nature Itself—the Father proclaimed: "This He Who is baptized is My beloved Son!"[^855] and the Spirit came upon His Equal; Whom the peoples bless and supreme-exalt unto all ages!
 
-*Another, Heirmos [Iambic]:*
+*Another, Irmos [Iambic]:*
 Creation is known to be set free, and they who were formerly darkened are now sons of light; the champion of darkness alone groans; now let the formerly wretched inheritance of the Gentiles eagerly bless the Author of its salvation.[^856]
 
 *Troparion:*
@@ -113,10 +113,10 @@ Let every earthly nature be clothed in white, now lifted up from its fall unto h
 *Refrain:*
 *Magnify, O my soul, the most honorable Virgin, the all-pure Birthgiver of God, higher than the hosts on high!*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Every tongue is at a loss to praise thee according to thy worth, and even an intellect beyond this world is dazed in singing thy praise, O Birthgiver of God; nevertheless, since thou art good, accept our faith, for thou knowest our divine longing; for thou art the protectress of Christians, and thee do we magnify![^859]
 
-*Then the second choir sings the same refrain and heirmos. And the remaining six refrains are sung once before each troparion:*
+*Then the second choir sings the same refrain and irmos. And the remaining six refrains are sung once before each troparion:*
 *Refrain:*
 *Magnify, O my soul, Him Who asks baptism of the Forerunner!*
 
@@ -152,10 +152,10 @@ We the faithful are preserved by grace and by the seal; for as of old the Hebrew
 *Refrain:*
 *Today the Master bows His neck beneath the hand of the Forerunner!*
 
-*Another, Heirmos [Iambic]:*
+*Another, Irmos [Iambic]:*
 O marvels of thy childbearing surpassing understanding, O all-pure Bride, blessed Mother! Through whom having obtained all-perfect salvation, we worthily praise Him as our Benefactor, bringing as a gift a song of thanksgiving.[^866]
 
-*And the second choir likewise sings the refrain and the heirmos; and the other five refrains, one of them twice:*
+*And the second choir likewise sings the refrain and the irmos; and the other five refrains, one of them twice:*
 *Refrain:*
 *Today John baptizes the Master in the streams of the Jordan!*
 
@@ -177,7 +177,7 @@ We have known that which was shown unto Moses in the bush,[^867] now accomplishe
 *Troparion:*
 O King without beginning, by the communion of the Spirit Thou hast anointed and made perfect the human essence, having washed it from darkness with clean streams; and Thou hast put to shame the exalted might of the foe, now transforming us unto unending life.
 
-*Then both choirs, having come together, sing the first refrain of the feast and the heirmos: "Every tongue is at a loss..." Then the refrain of the second canon and the heirmos: "O marvels of thy childbearing..." And a prostration.*
+*Then both choirs, having come together, sing the first refrain of the feast and the irmos: "Every tongue is at a loss..." Then the refrain of the second canon and the irmos: "O marvels of thy childbearing..." And a prostration.*
 
 === LEAF p146 ===
 **[Left Page — Fol. 133v]**

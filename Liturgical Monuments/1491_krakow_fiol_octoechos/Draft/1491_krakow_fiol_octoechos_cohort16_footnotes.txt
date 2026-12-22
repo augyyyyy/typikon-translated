@@ -2,7 +2,7 @@
 [^162]: Corrupted and compressed typesetting in Fiol: *Тлѣнноую плътньную прⷭ҇таꙗ болѣтни не чревати не изреченно пріимъ бл҃гы. и бѣстъ лѧ съхрани въю. въчно себе възаль ѥⷭ҇* (corresponding to standard Church Slavonic *Тлѣнную плоть нашу, Пречистая, безболѣзненно и безчревно неизреченно пріимъ Благій, и цѣлу тя сохранивъ, вѣчно Себѣ сочета*).
 [^163]: Epigraphic misprint in Fiol: *єдедлю побѣдѫ* for *древнюю побѣду* (ancient victory).
 [^164]: Slavonic *лѣпный отпустъ* (*ты бо лѣпныи ѡпоусть дарова*), an archaic rendering of the fitting dismissal/release granted to the departed righteous from Hades.
-[^165]: Heavily compressed and scrambled typesetting in Fiol: *къ звѣри всѣль срⷣцемь лыон* representing the Heirmos incipit of Ode 6 (*Къ звѣрю вселивыйся сердцемъ Іона* / *Иже въ китѣ Іона*).
+[^165]: Heavily compressed and scrambled typesetting in Fiol: *къ звѣри всѣль срⷣцемь лыон* representing the Irmos incipit of Ode 6 (*Къ звѣрю вселивыйся сердцемъ Іона* / *Иже въ китѣ Іона*).
 [^166]: Abbreviated liturgical rubric in Fiol: *ко[ндакъ] з[астоупни]* (*Кондакъ: Заступнице христіаномъ непостыдная...*).
 [^167]: Epigraphically compressed typesetting in Fiol: *Тобою на дв҃це свѣвъ сна. телны пода ѡпоусть...* (*Тобою намъ, Дѣво, свѣтъ возсія, спасительный подаде отпустъ...*).
 [^168]: Scrambled typesetting in Fiol: *богатьство нестѫщне мадоко* for *богатство истощися адово* (*and the wealth of Hades was despoiled* / cf. *богатство неистощимое*).

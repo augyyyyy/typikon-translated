@@ -235,7 +235,7 @@ The spotless Ewe-lamb, beholding the Lamb and Shepherd hanging dead upon the Tre
 O only Immaculate Ewe-lamb, Virgin Birthgiver of God, beholding Him Who was incarnate of thy pure blood hanging voluntarily upon the Cross, the Maiden cried aloud with bitter tears: O my gentle Son, I praise Thy most awesome dispensation!
 
 *CANON OF THE BIRTHGIVER OF GOD, TONE 8*
-*Ode 1. Heirmos: Tracing a cross with his staff, Moses...*
+*Ode 1. Irmos: Tracing a cross with his staff, Moses...*
 *Refrain: Most Holy Birthgiver of God, save us.*
 *Troparion 1:*
 When the Pure Virgin saw her Son and Lord nailed upon the Cross, torn with grief she cried aloud bitterly, groaning with the other women and saying:
@@ -249,9 +249,9 @@ Now do I behold Thee, my beloved and desired Child, hanging upon the Cross, and 
 Voluntarily, O my Son and Creator, Thou endurest a bitter death upon the Tree, said the Virgin, standing by the Cross with the beloved disciple.
 *Now and ever... Theotokion:*
 Now am I deprived of my hope, my joy, and my gladness, of my Son and my Lord: woe is me, sorrowful in heart! the Pure one wept and said.
-*Katavasia. Heirmos: I shall open my mouth...*
+*Katavasia. Irmos: I shall open my mouth...*
 
-*Ode 3. Heirmos: The rod was received as a type of the mystery...*
+*Ode 3. Irmos: The rod was received as a type of the mystery...*
 *Troparion 1:*
 For fear of the Jews Peter hid himself, and all the faithful fled away, leaving Christ, said the Virgin, weeping aloud.
 *Troparion 2:*
@@ -265,7 +265,7 @@ Behold, my sweet Light, my hope, and my good Life, my God is extinguished upon t
 *Sessional Hymn, Tone 4:*
 The flock which Thy Son and God acquired, sprinkling it with His Blood, O Most Pure one: deliver from perils by thy venerable prayers, driving away visible and invisible enemies like beasts; and fill their faces with dishonor, even as David the hymnodist proclaimed of old, O Pure one.[^33] Glory... Now and ever... The same.
 
-*Ode 4. Heirmos: I heard, O Lord, the mystery of Thy dispensation...*
+*Ode 4. Irmos: I heard, O Lord, the mystery of Thy dispensation...*
 *Troparion 1:*
 O unwaning Sun, Pre-eternal God, and Creator of all creation, O Lord, how dost Thou endure suffering upon the Cross? the Pure one wept and said.
 *Troparion 2:*
@@ -278,7 +278,7 @@ Seeing the Most Pure one weeping bitterly, Joseph was troubled, and weeping went
 Seeing Thee wounded, and without glory, naked upon the Tree, O my Child, I am burned in my inward parts, lamenting as a Mother, the Virgin proclaimed.
 *Katavasia: He Who sits in glory...*
 
-*Ode 5. Heirmos: Rising early we cry unto Thee, O Lord...*
+*Ode 5. Irmos: Rising early we cry unto Thee, O Lord...*
 *Troparion 1:*
 Rent with grief, lamenting, and wondering together with Nicodemus, noble Joseph took down and kissed the Most Pure Body, lamenting and groaning, and hymning Him as God.
 *Troparion 2:*
@@ -289,7 +289,7 @@ One only hope and life, O Master, my Son and my God, in the light of mine eyes h
 Sorrows and griefs and sighings have overtaken me; woe is me! the Pure one cried aloud, weeping bitterly, seeing Thee, my beloved Child, naked, solitary, and a corpse anointed with spices.
 *Katavasia: All creation was astonished...*
 
-*Ode 6. Heirmos: In the belly of the sea-monster...*
+*Ode 6. Irmos: In the belly of the sea-monster...*
 *Troparion 1:*
 I behold Thee a corpse, O Lover of mankind, Who didst give life unto the dead, torn bitterly and wounded in my inward parts; I would fain die with Thee, said the Most Pure one: for I cannot bear to see Thee dead without breath.
 *Troparion 2:*
@@ -310,7 +310,7 @@ Beholding Thee nailed upon the Cross, O Jesus, and voluntarily accepting sufferi
 *Ikos:*
 Beholding her own Lamb led unto slaughter, Mary followed with disheveled hair together with the other women, crying aloud thus: Whither goest Thou, my Child? Why dost Thou finish this swift course? Is there another marriage feast again in Cana of Galilee, and dost Thou now make haste thither to make wine for them? Shall I go with Thee, my Child, or rather wait for Thee? Speak a word unto me, O Word, pass me not by in silence, Thou Who didst keep me chaste! For Thou art my Son and my God.[^34]
 
-*Ode 7. Heirmos: The godless command of the iniquitous tyrant...*
+*Ode 7. Irmos: The godless command of the iniquitous tyrant...*
 *Troparion 1:*
 Where, O my Son and God, is that ancient Annunciation which Gabriel spake unto me, calling me pure and naming Thee the Son of the Most High God? But now I behold Thee, my sweet Light, naked and a wounded corpse!
 *Troparion 2:*
@@ -321,7 +321,7 @@ With the other Myrrh-bearing Women the immaculate one wept bitterly, and seeing 
 Fainting and lamenting, the Immaculate one said unto the Myrrh-bearers: Weep with me and mourn bitterly, for behold, my sweet Light and your Teacher is delivered unto the Tomb!
 *Katavasia: The godly children did not serve creation rather than the Creator...*
 
-*Ode 8. Heirmos: Bless the Lord, ye children equal in number to the Trinity...*
+*Ode 8. Irmos: Bless the Lord, ye children equal in number to the Trinity...*
 *Troparion 1:*
 Seeing the Virgin lamenting, Joseph was wholly rent with grief, and cried aloud bitterly: How shall I now bury Thee, O my God, I Thy servant? With what winding-sheets shall I wrap Thy Body?
 *Troparion 2:*
@@ -332,11 +332,11 @@ A strange and most glorious mystery do I behold! cried the Virgin unto her Son a
 I will not rise from Thy tomb, my Child, nor will I Thy servant cease pouring forth tears, until I also descend into hades; for I cannot bear to be separated from Thee, O my Son!
 *Katavasia: The pious youths in the furnace...*
 
-*Ode 9. Before the Heirmos, we sing the Refrain:*
+*Ode 9. Before the Irmos, we sing the Refrain:*
 *Refrain: Magnify, O my soul, the Virgin Mary who suffered together with the Lord at His Cross.*
-*Heirmos: Thou art a mystical paradise, O Birthgiver of God...*
+*Irmos: Thou art a mystical paradise, O Birthgiver of God...*
 *Another Refrain: The angels, seeing the sorrow of the Most Pure one, were astonished at how the Virgin suffers together with her Son.*
-*Another Heirmos: For the sake of the eating of the tree...*
+*Another Irmos: For the sake of the eating of the tree...*
 *Troparion 1:*
 Joy shall never touch me henceforth, said the immaculate one, weeping; my Light and my joy hath set into the tomb; but I will not leave Him alone, here will I die and be buried with Him!
 *Troparion 2:*

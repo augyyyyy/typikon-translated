@@ -78,7 +78,7 @@ As rays did Christ the Sun of righteousness send you forth, O glorious apostles,
 
 Unashamed hope of those who trust in Thee, who alone beyond nature didst bear in the flesh Christ our God: pray Him with the holy apostles to grant cleansing of transgressions unto the inhabited world, and unto us all amendment of life before the end.
 
-*Then, Canon to the Holy Apostles. Tone 4. Ode 1. Heirmos: The Red Sea...* [^246]
+*Then, Canon to the Holy Apostles. Tone 4. Ode 1. Irmos: The Red Sea...* [^246]
 
 As divine instruments of the Comforter, sounding forth His voice ever by divine inspirations, the glorious apostles of Christ have chanted unto us a truly saving song.
 
@@ -96,7 +96,7 @@ Ye who by the Word released the tongues of the nations from irrationality, O apo
 
 Thou didst remain incorruptibly a Virgin after childbirth, having borne beyond word Him Who for our sake was revealed like unto us: Him do Thou fervently pray to enlighten our souls.
 
-*Another Canon to Saint Nicholas. Ode 1. Heirmos: The captains of old...* [^247]
+*Another Canon to Saint Nicholas. Ode 1. Irmos: The captains of old...* [^247]
 
 Having inherited the sorrowless life, O father, and being ever filled with spiritual joy: dispel, I pray thee, every sorrow from my soul, that rejoicing I may glorify thee, O most sacred father Nicholas.
 
@@ -110,7 +110,7 @@ Ever sailing over the deep of corruptible life amid the assaults of all manner o
 
 Possessing unsleeping prayer, O Pure One, lull to sleep our soul-destroying passions by thy sacred intercessions, granting divine and saving vigilance unto the fulfilling of God's will.
 
-*Ode 3. Heirmos: Thy Church rejoices in Thee...*
+*Ode 3. Irmos: Thy Church rejoices in Thee...*
 
 The streams of Thy spiritual rivers, O Master, the disciples, have holily gladdened Thy city, O God.
 
@@ -126,7 +126,7 @@ O Christ Who hast established Thy spiritual heavens, establish me by their praye
 
 As a Mother does she pray Thee, O Sovereign Master, together with the choirs of the disciples—even she who purely gave birth to Thee: grant us Thy mercies.
 
-*Another [Canon to Saint Nicholas], Ode 3. Heirmos: Not in wisdom...* [^248]
+*Another [Canon to Saint Nicholas], Ode 3. Irmos: Not in wisdom...* [^248]
 
 A weapon didst thou appear, slaying the warring enemies; keep us uninjured from their temptations, O Nicholas, fulfilling the divine will.
 
@@ -142,7 +142,7 @@ Thee having acquired as protectress, O all-immaculate Virgin...
 
 ...turn our sorrow into joy, and deliver us from sorrows and those things that bring forth death.
 
-*Ode 4. Heirmos: Beholding Thee lifted up, the Church...*
+*Ode 4. Irmos: Beholding Thee lifted up, the Church...*
 
 Thou didst bring Thine elect steeds upon the sea, O Lover of mankind, troubling the waters of heresy, and proclaiming unto all Thy true knowledge.
 
@@ -160,7 +160,7 @@ My soul, embittered by venom through the bite of the adversary, heal with effica
 
 ...O Christ, by the prayers of Her who bore Thee, and of Thy sacred apostles.
 
-*Another [Canon to Saint Nicholas], Ode 4. Heirmos: He Who sits in glory...* [^249]
+*Another [Canon to Saint Nicholas], Ode 4. Irmos: He Who sits in glory...* [^249]
 
 Thy most glorious life hath revealed thee everywhere as most glorious, glorified by divine wonders, an adornment of chief hierarchs and a boast unto all who honor thee with joyful songs, O Nicholas.
 
@@ -178,7 +178,7 @@ Dwelling in the heavens, O Nicholas, amidst invisible joys, thou comest unto all
 
 The angelic hosts, struck with awe, O all-immaculate Lady, hymn the majesty of thy divine childbirth; with them, O Virgin Lady, pray that all may be saved who honor and bless thee in faith.
 
-*Ode 5. Heirmos: Thou, O Lord, art my light...*
+*Ode 5. Irmos: Thou, O Lord, art my light...*
 
 As branches of the living Vine, blossoming with clusters, the glorious apostles have watered all with the wine of spiritual joy.
 
@@ -194,7 +194,7 @@ Deliver us from spiritual transgressions, and from the judgment to come, and fro
 
 Save me, O God, as Lover of mankind, save me by the supplications of Her who ineffably bore Thee, and of all Thy divine apostles.
 
-*Another [Canon to Saint Nicholas], Ode 5. Heirmos: The ungodly shall not see...* [^250]
+*Another [Canon to Saint Nicholas], Ode 5. Irmos: The ungodly shall not see...* [^250]
 
 Thou didst set like the sun in the West, O wise father, and hast dawned in the East with the radiant splendors of thy miracles, enlightening the whole earth beneath the sun, O father Nicholas.
 
@@ -210,7 +210,7 @@ Having my soul crushed by worldly passions, I call upon thee for help...
 
 Beholding Thee with spiritual eyes, O undefiled and pure Virgin, Isaiah cried aloud: "Behold, from a Virgin Child of God the Lord shall be born for the regeneration of mankind!"
 
-*Ode 6. Heirmos: I will sacrifice unto Thee with the voice of praise...*
+*Ode 6. Irmos: I will sacrifice unto Thee with the voice of praise...*
 
 The divinely chosen sheep of the Good Shepherd, scattered throughout the world, by faith transformed the wolf-like savagery of the nations into sheep-like gentleness.
 
@@ -228,7 +228,7 @@ Wounded was I by the weapon of pleasure, and I am dead...
 
 Calm the raging tempest of my soul, O God of all, Who art compassionate, by the prayers of the Mother of God who bore Thee, and of Thine apostles and martyrs.
 
-*Another [Canon to Saint Nicholas], Ode 6. Heirmos: I came into the depths of the sea...* [^251]
+*Another [Canon to Saint Nicholas], Ode 6. Irmos: I came into the depths of the sea...* [^251]
 
 Strengthened by the might of the Savior, O divinely wise father, thou wast able to destroy the invisible foe; from his cruel harm deliver us by thy supplications, O father Nicholas.
 
@@ -242,7 +242,7 @@ As of old the commanders doomed unjustly to die were delivered by thy prayers, s
 
 Thy people and thy city pray thee, O Mother of God: deliver us from every calamity, O all-pure Sovereign Lady, and from eternal condemnation there.
 
-*Ode 7. Heirmos: In the furnace, the children of Abraham...*
+*Ode 7. Irmos: In the furnace, the children of Abraham...*
 
 By the swiftness of the most holy preaching, O guileless apostles of Christ, ye destroyed the winter of delusion, and with the knowledge of God do ye warm the minds of the faithful.
 
@@ -258,7 +258,7 @@ Corrupted as I am by carnal indecencies, O glorious disciples of the incorruptib
 
 Choirs of angels, choirs of martyrs and apostles, ever pray Thee, O Word: in the multitude of Thy tender compassions have mercy on all, for the sake of the Mother of God, as Thou art merciful.
 
-*Another [Canon to Saint Nicholas], Ode 7. Heirmos: The youths...* [^252]
+*Another [Canon to Saint Nicholas], Ode 7. Irmos: The youths...* [^252]
 
 O holy Nicholas, pray the one holy God Who rests in the saints to sanctify us, and to send down upon us His rich mercies.
 
@@ -272,7 +272,7 @@ Lull to sleep the rebellions of passions in my soul by thy vigilant prayer, gran
 
 **[Right Page — Fol. 247r]**
 
-*Ode 8. Heirmos: Stretching out his hands, Daniel...*
+*Ode 8. Irmos: Stretching out his hands, Daniel...*
 
 Fire-breathing mouths of Christ, who closed the mouths of godlessness, and scattered saving preaching everywhere: deliver from the mouth of the spiritual wolf those who cry: "Bless the Lord, all ye works of the Lord!"
 
@@ -290,7 +290,7 @@ O Mary, Lady of all: me who am held in bondage by the serpent...
 
 ...and who sin continually, liberate me by thy prayers, and make me a servant to live purely unto Christ, that I may chant: "Bless the Lord, all ye works of the Lord!"
 
-*Another [Canon to Saint Nicholas], Ode 8. Heirmos: O Redeemer of all...* [^253]
+*Another [Canon to Saint Nicholas], Ode 8. Irmos: O Redeemer of all...* [^253]
 
 With divine eloquence, O Nicholas, didst thou manifestly stop the open mouths of the lawless, and didst deliver many from the ruinous heresy of Arius, who chant in orthodox fashion: "Bless the Lord, all ye works of the Lord!"
 
@@ -308,7 +308,7 @@ In orthodox manner, O faithful, let us worship the uncreated Holy Trinity, cryin
 
 Vouchsafe me thy mercy, O blessed Sovereign Lady, who didst give birth to the good and merciful God; and standing before me in the hour of judgment, deliver me from condemnation there.
 
-*Ode 9. Heirmos: A stone cut out without hand from a mountain...*
+*Ode 9. Irmos: A stone cut out without hand from a mountain...*
 
 Having received authority from Christ to bind and to loose: loose the bond of my transgressions, and bind me unto the love of God, and make me a partaker of the kingdom, O divine apostles.
 

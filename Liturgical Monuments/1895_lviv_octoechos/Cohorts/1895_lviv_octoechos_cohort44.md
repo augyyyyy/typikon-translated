@@ -6,7 +6,7 @@ While yet abiding in the flesh, thou didst show forth the life of the Bodiless P
 *Theotokion:*
 Through thee mercy was shown unto the world, which had become unprofitable through transgression, O Virgin Mother! Therefore in songful hymns it duly blesses thee.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I heard Thy report, O God, and was afraid; I understood Thy works, and was filled with dread, O Lord, for the earth is full of Thy praise.*
 
 *Troparion 1:* I have been stripped bare of virtues, and have clothed myself with malice, and lo, I am filled with shame; O Jesus, Lover of mankind, enlighten me with divine garments.
@@ -20,7 +20,7 @@ Through thee mercy was shown unto the world, which had become unprofitable throu
 *Theotokion:*
 I call upon thee as salvation in every time and place: despise me not, O All-immaculate One, who didst give birth to God, the Redeemer together and my Savior.
 
-*Another [Canon], The Heirmos:*
+*Another [Canon], The Irmos:*
 *For the sake of love of Thine image, O Compassionate One, Thou didst stand upon Thy Cross, and the nations melted away; for Thou, O Lover of mankind, art my strength and praise.*
 
 *Troparion 1:* Knowing thee as a turtledove proclaiming the true spring unto the world with all-true words, we ever bless thee, O glorious Forerunner.
@@ -35,7 +35,7 @@ I call upon thee as salvation in every time and place: despise me not, O All-imm
 *Theotokion:*
 Thy Son was made known unto us as cleansing and redemption, O Virgin! Pray Him to save the souls of those who bless thee in compunction.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Shine forth upon me, O Lord, the light of Thy commandments, for my spirit seeks Thee early at dawn and hymns Thee; for Thou art our God, and unto Thee do I flee, O King of peace.*
 
 *Troparion 1:* Upon me who spend a corruptible life in despondency, and who am darkened all the day long by the delusions of the deceiver, have compassion, O Jesus, and guide me unto the light of repentance and life.
@@ -49,7 +49,7 @@ Thy Son was made known unto us as cleansing and redemption, O Virgin! Pray Him t
 *Theotokion:*
 Shine forth upon me, O Lady, the dawn of thy mercy, unto me who am in the darkness of my transgressions, O Virgin, and guide me unto the light of repentance, O Most-pure One, that with faith I may hymn thee.
 
-*Another [Canon], The Heirmos:*
+*Another [Canon], The Irmos:*
 *Send down upon us Thy enlightenment, O Lord, and loose us from the gloom of transgressions, O Good One, granting us Thy peace.*
 
 *Troparion 1:* When I am inflamed by the assaults of passions as with wilderness coals, O thou nursling of the wilderness, by the dew of thy prayers preserve me unharmed from their injury.
@@ -61,7 +61,7 @@ Shine forth upon me, O Lady, the dawn of thy mercy, unto me who am in the darkne
 *Theotokion:*
 God loved thee as the beauty of Jacob, O Virgin Maiden, adorning through thee all things that were formerly darkened by transgression.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Into the deep of life by my deeds I descended even unto Hades; but as Jonah from the whale...*
 
 === LEAF p433 ===
@@ -80,7 +80,7 @@ God loved thee as the beauty of Jacob, O Virgin Maiden, adorning through thee al
 *Theotokion:*
 All-pure Virgin, protectress and shelter of all the faithful, stand by me and deliver me from the future threatening and fearful judgment-seat in the hour of judgment, that with faith I may ever hymn thee.
 
-*Another [Canon], The Heirmos:*
+*Another [Canon], The Irmos:*
 *I came into the depths of the sea, and a storm of many sins hath overwhelmed me; but as God, lead up my life from the depth, O Plenteous in mercy.*
 
 *Troparion 1:* Thou didst stand baptizing in the currents the Master Who takes away the sins of all men; cease not to pray Him, O Forerunner, to have compassion on our souls.
@@ -92,7 +92,7 @@ All-pure Virgin, protectress and shelter of all the faithful, stand by me and de
 *Theotokion:*
 The figures of the Law were made clear by thy fearful childbearing, O Bride of God! And beholding now their fulfillment, O Lady, we duly honor thee.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The children of Abraham, not bowing down unto the golden image, were tested as gold in a furnace; in the fiery furnace, as in a bright bridal chamber, they danced, singing: Blessed art Thou, O God of our fathers.*
 
 === LEAF p434 ===
@@ -109,7 +109,7 @@ The figures of the Law were made clear by thy fearful childbearing, O Bride of G
 *Theotokion:*
 Having borne in the flesh the Savior and God, the Redeemer and Master, O most-pure Lady! pray Him unceasingly, O Most-pure One, that having received release from cruel sins and forgiveness of many transgressions, we may glorify His compassions which transcend the mind.
 
-*Another [Canon], The Heirmos:*
+*Another [Canon], The Irmos:*
 *The children of Abraham once in Babylon trampled upon the furnace flame, crying in hymns: O God of our fathers, blessed art Thou.*
 
 *Troparion 1:* Thou wast shown to be the greatest of all born of women, O Prophet of God; deliver me who sin greatly, by thy most great prayer, from the great flame and from eternal darkness, that I may bless thee.
@@ -124,7 +124,7 @@ Having borne in the flesh the Savior and God, the Redeemer and Master, O most-pu
 *Theotokion:*
 From the assault and portion of the evil one, O Virgin, and from demonic bondage, preserve thy servants, who ever glorify thee with soul and tongue.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *In flaming fire Cherubim and Seraphim stand before Thee, O Lord, and all creation sings unto Thee a fair song: Hymn, bless, and exalt above all, ye people, Christ, the only Creator, unto all ages.*
 
 *Troparion 1:* I have not abided in Thy fear, I have not obeyed Thy commandments, and Thy will have I never done; what shall I, wretched one, become? As Thou art the Lover of mankind, have compassion on me freely, O Savior, and cast me not away.
@@ -138,7 +138,7 @@ From the assault and portion of the evil one, O Virgin, and from demonic bondage
 *Theotokion:*
 Thy womb, O All-immaculate One, was shown to be a heap of wheat upon the honorable threshing-floor, bearing for the world the Wheat of life that nourishes all things; therefore, as the cause of all good things, we the faithful duly bless thee.
 
-*Another [Canon], The Heirmos:*
+*Another [Canon], The Irmos:*
 *O Almighty Redeemer of all, having descended into the midst of the flame, Thou didst bedew the godly ones, and didst teach them to sing: Bless the Lord, all ye works, hymn the Lord.*
 
 *Troparion 1:* Upon me who am held fast by the sleep of despondency and darkened by the gloom of malice, set me upright by thy radiant prayer, O Forerunner, and grant me to walk becomingly as in the day of virtues.
@@ -157,7 +157,7 @@ As thou art the wellspring of our renewal, renew me wholly who am crushed by the
 
 *Then: My soul magnifies the Lord:*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *He hath shown strength with His arm; for the God of Israel hath put down the mighty from their thrones, and exalted them of low degree; wherewith the Dayspring from on high hath visited us, and hath guided us into the way of peace.*
 
 *Troparion 1:* Lo, the mystical bridal chamber is opened, and the wise, having adorned their lamps with the oil of virtues, enter in bright; cast off the sleep of despondency, O my soul, that thou mayest enter in with Christ, bearing a lamp.
@@ -171,7 +171,7 @@ As thou art the wellspring of our renewal, renew me wholly who am crushed by the
 *Theotokion:*
 O goodness-loving Maiden, who didst bear the goodness-loving God, I cry unto thee: Make blessed my wretched soul, grievously afflicted by passions and the assaults of cunning demons, that with faith I may hymn thee, the hope of all.
 
-*Another [Canon], The Heirmos:*
+*Another [Canon], The Irmos:*
 *Eve indeed, through the disease of disobedience, brought in the curse; but thou, O Virgin Theotokos, through the blossoming of childbearing, didst bud forth blessing unto the world; therefore we all magnify thee.*
 
 === LEAF p437 ===
@@ -281,7 +281,7 @@ Weep not for Me, O Mother, beholding hanging upon the Tree Thy Son and God, Who 
 
 *On Tuesday at Compline:*
 *Canon to the Most-holy Theotokos, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *I shall open my mouth, and it will be filled with the Spirit, and I will utter a word unto the Queen Mother, and I shall appear brightly keeping festival, and I shall sing rejoicing in her wonders.*
 
 *Refrain: Most-holy Lady Theotokos, save us.*

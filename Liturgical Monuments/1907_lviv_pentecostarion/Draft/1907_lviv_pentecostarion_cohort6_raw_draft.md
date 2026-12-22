@@ -84,7 +84,7 @@ There was a certain man in the land of Ausitis [Uz], whose name was Job; and tha
 
 *We say Great Compline; at Compline, the Tri-ode of the Lord Andrew of Crete.*[^74]
 
-*Ode 2, Tone 8. Heirmos:*
+*Ode 2, Tone 8. Irmos:*
 Attend, O heaven, and I will speak, and will hymn Christ, Who was born of the Virgin for our salvation.
 
 *Troparia:*
@@ -97,7 +97,7 @@ Prepare thyself, O my soul, for the departure: the coming of the inexorable Judg
 *Theotokion:*
 O All-Pure Virgin Theotokos, alone all-immaculate, entreat Thy Son on behalf of Thy servants.
 
-*Another Heirmos, in the same Tone:*
+*Another Irmos, in the same Tone:*
 See, see that I am God, Who of old led Israel through the Red Sea, and fed, and saved him, and delivered him from the bitter bondage of Pharaoh.
 
 *Troparia:*
@@ -123,7 +123,7 @@ A holy habitation hast thou shown thyself to be, O Virgin of God: for in thee th
 *Sessional Hymn, Tone 2, Podoben: "Being the wellspring of loving-kindness" (Милосе́рдїя сꙋ́щи):*
 Moved by compassion, O Christ our Benefactor, Thou goest forth willingly to suffer, desiring to deliver us from the passions and from condemnation in hades; therefore we hymn Thy venerable Sufferings, and we glorify, O Savior, Thy supreme condescension unto all.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Ye Angels and heavens, bless, hymn, and exalt Him above all for ever, Who sits upon the throne of glory, and is unceasingly glorified as God.
 
 *Troparia:*
@@ -147,9 +147,9 @@ God is one, even the Trinity: neither hath the Father lost His proper characteri
 By the intercessions of the Mother of God, O God, receive our prayer, and send down Thy mercies richly upon all, and grant Thy peace unto Thy people.
 
 *We praise, we bless, and we worship the Lord, hymning and exalting Him above all unto all ages.*  
-*Then the Heirmos: "Ye Angels and heavens upon the throne..."*
+*Then the Irmos: "Ye Angels and heavens upon the throne..."*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The Nativity of the Ever-Virgin, prefigured on the mountain unto the Lawgiver in fire and the bush, for the salvation of us the faithful, with unceasing hymns do we magnify.
 
 *Troparia:*
@@ -173,7 +173,7 @@ O Holy Unity, Trinity one Godhead, and Trinity Unity God, three-hypostatic Natur
 *Both now... Theotokion:*
 Receive Thine own Mother, O Christ, in prayer, that by her intercessions Thou mayest give peace unto the world, and establish the scepters of kingdoms, and gather Thy Churches into one.
 
-*Heirmos of the 9th Ode: "The Nativity of the Ever-Virgin..." instead of "It is truly meet." And a prostration to the ground.*
+*Irmos of the 9th Ode: "The Nativity of the Ever-Virgin..." instead of "It is truly meet." And a prostration to the ground.*
 
 *Trisagion. And after "Our Father:" the Kontakion of the day. Then: "O Lord of hosts, be with us;" and the rest as customary. And the Dismissal.*
 
@@ -225,10 +225,10 @@ Why dost thou despond, O my wretched soul? Why dost thou imagine unseasonably un
 On Holy and Great Tuesday, we make commemoration of the Parable of the Ten Virgins. For such parables the Lord, going up to Jerusalem and journeying unto His Passion, spoke unto His disciples, and there are parables which He extended also unto the Jews. The Parable of the Ten Virgins, turning it unto almsgiving, He spoke, at the same time teaching that all should be prepared before the end. For He told them much concerning virginity, and concerning eunuchs; and virginity hath great glory, for it is truly great. But lest anyone, fulfilling this work, should neglect other virtues, and especially almsgiving, whereby the lamp of virginity is enlightened, the Holy Gospel introduces this parable. And five it calls wise, as having joined with virginity also the abundant and rich oil of almsgiving; but five it calls foolish, as they also indeed possessed virginity, but had an incomparable lack of almsgiving. On this account they are called foolish, because having accomplished the greater, they neglected the lesser, and differed in nothing from harlots: for the latter indeed were overcome by the flesh, but the former by possessions. And the night of this present life passing away, all the virgins slumbered, that is to say, they died: for sleep is called death. And while they were sleeping, a cry arose at midnight; and those indeed who had brought oil in abundance, the doors being opened, entered with the Bridegroom; but the foolish, having an insufficient supply of oil, sought it after their sleep. But the wise, though wishing to give, were unable, and before entering answered, saying: "Lest perhaps there should not be enough for us and you, go you to them that sell, that is to say, to the poor, and buy; but with difficulty, for after death this is impossible." Which also Abraham shows concerning the rich man and Lazarus, saying: "There is an impassable gulf, so that they cannot cross over from hence thither." But the foolish, having come unenlightened, cry aloud thus, knocking at the gate: "Lord, Lord, open unto us!" But the Lord Himself through Himself gives that dread answer: "Depart," saying, "I know you not; for how will you see the Bridegroom, not having the bridal gift, even almsgiving itself?" On account of this figure, therefore, the Parable of the Ten Virgins was appointed by the God-bearing Fathers to be placed here, instructing us ever to watch and to be prepared for the meeting of the true Bridegroom, by good works, and especially by almsgiving; because the day and hour of the end are unknown: even as through Joseph we acquire chastity, and through the fig tree we ever bring forth spiritual fruit. For he who accomplishes one single and greatest deed, but neglects others, and especially almsgiving, shall not enter with Christ into eternal rest, but returns back put to shame. For nothing is more mournful, and more full of disgrace, than virginity overcome by possessions.[^79] But, O Christ the Bridegroom, unite us with the wise virgins, and number us with Thy chosen flock, and have mercy on us. Amen.
 
 *Then the Di-ode, whose acrostic is: "And on the Third Day." The composition of the Lord Cosmas.*[^80]  
-*The Heirmos twice, and the troparia on 12.*  
-*The last Heirmos by both choirs together.*
+*The Irmos twice, and the troparia on 12.*  
+*The last Irmos by both choirs together.*
 
-*Tone 2. Ode 8. Heirmos:*
+*Tone 2. Ode 8. Irmos:*
 The venerable Three Youths, not having obeyed the command of the tyrant, cast into the furnace, confessed God, singing: "Bless the Lord, all ye works of the Lord!"
 
 *Troparia:*
@@ -239,11 +239,11 @@ May the abundant oil of our soul suffice in the vessels, so that not spending th
 
 As many of you as have received a talent from God, an equally powerful grace, by the help of Christ Who gave it, increase it, singing: "Bless the Lord, all ye works of the Lord!"
 
-*We praise, we bless, and we worship the Lord. And again the Heirmos: "The venerable Three Youths..."*
+*We praise, we bless, and we worship the Lord. And again the Irmos: "The venerable Three Youths..."*
 
 *We do not sing the Magnificat.*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thou who didst contain in thy womb God Whom nothing can contain, and didst bear Joy unto the world: thee do we hymn, O Virgin Theotokos!
 
 *Troparia:*
@@ -251,7 +251,7 @@ Unto the disciples, O Good One, Thou didst say: "Watch, for in what hour the Lor
 
 In Thy second and dread coming, O Master, number me with the sheep on Thy right hand, overlooking the multitude of my transgressions.
 
-*And again instead of "It is truly meet," the Heirmos: "Thou who didst contain in thy womb..."*
+*And again instead of "It is truly meet," the Irmos: "Thou who didst contain in thy womb..."*
 
 *Exapostilarion, thrice:*[^81]  
 Thy bridal chamber I behold adorned, O my Savior, and I have no wedding garment that I may enter therein; enlighten the vesture of my soul, O Giver of light, and save me.

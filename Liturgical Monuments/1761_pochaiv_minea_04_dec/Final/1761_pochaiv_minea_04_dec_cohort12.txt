@@ -11,7 +11,7 @@ Let us give ear unto the divine sayings proclaiming Christ's manifestation: for 
 
 *Christ is born:*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou art the confirmation of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.
 
@@ -27,7 +27,7 @@ The three youths sing a worldwide and manifold praise, marvelously dew-sprinkled
 
 That Thou mightest show us, O Master, the Childbirth from a virginal body, Thou dost save the youthful bodies in the furnace.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 Unto the Son begotten of the Father incorruptibly before the ages, and in these latter days incarnate without seed of the Virgin, unto Christ God let us cry aloud: Thou Who hast exalted our horn, holy art Thou, O Lord!
 
@@ -54,7 +54,7 @@ Now the Expectation of the nations comes forth from the Virgin; and closed Bethl
 
 The fire was turned into dew for the children, and weeping was turned into joy for the women; for an angel ministered in both wonders: changing the furnace into rest for the former, and proclaiming the three-day Resurrection unto the latter. O Author of our life, Lord, glory to Thee!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I have heard, O Lord, the mystery of Thy dispensation; I have considered Thy works, and glorified Thy divinity.
 
@@ -70,7 +70,7 @@ The harmony of organs and all-melodious musical songs drew not the valiant ones,
 
 With songs, O all-hymned one, the children in Babylon honor Thy super-divine Son, Whom they recognized in the furnace.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 A rod from the root of Jesse, and a flower from it, O Christ, hast Thou blossomed forth from the Virgin; from the mountain praised and overshadowed in the thicket hast Thou come, incarnate of her that knew not a husband, O immaterial One and God: Glory to Thy power, O Lord![^98]
 
@@ -95,7 +95,7 @@ Now our Deliverance reclines in a manger, and in swaddling bands...
 
 *A rod from the root of Jesse.*
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Why hast Thou cast me away from Thy presence, O Light unwaning, and a strange darkness hath covered me, the wretched one? But turn me back, and guide my paths toward the light of Thy commandments, I pray Thee.
 
@@ -111,7 +111,7 @@ Your assembly, O children, was adorned more than a sapphire stone, as a golden r
 
 Daniel manifestly portrayed thee beforehand as a divine mountain, O Virgin; and the three youths, seeing the flame dew-sprinkled, hymn thy divine childbirth in song, as Savior, Creator, and Lord.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 O God of peace and Father of mercies, Thou hast sent unto us the Angel of Thy Great Counsel, Who grants peace; therefore, guided toward the light of the knowledge of God, watching early from the night, we glorify Thee, O Lover of mankind.
 
@@ -135,7 +135,7 @@ He Who is full empties Himself in the flesh for our sake, and He Who is without 
 
 *God being of peace:*
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 The abyss of sins and the storm of transgressions troubles me, and drags me into the depth of violent despair; but stretch forth Thy strong hand unto me, as unto Peter, O Helmsman, and save me!
 
@@ -149,7 +149,7 @@ Daniel, having of old clothed himself in life-bearing mortification, slew by foo
 
 Entreat Thy Son, O Virgin Birthgiver of God, to be a merciful Judge unto me in the day of judgment, through thy prayers, and a Deliverer from cruel things, O Mother; for in thee alone do I place my hope.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 From the belly the sea monster vomited Jonah like an infant, such as it had received; and the Word, having dwelt in the Virgin and taken flesh, came forth, having preserved her incorrupt; for He suffered no corruption, and kept her who bare Him uninjured.
 
@@ -180,7 +180,7 @@ Disdaining the image made by hands, but protected by the uncircumscribed Essence
 
 Stretch forth Thy hand, whereby of old the Egyptians who fought against them and the Hebrews who were fought against received trial; leave us not, lest death that thirsts for us devour us, and Satan who hates us; but draw near unto us, and spare our souls, as Thou didst once spare Thy children who were in Babylon, who unceasingly glorified Thee, and who for Thy sake were cast into the furnace, and from it cried aloud unto Thee: Make haste, O Compassionate One, and speed, as Thou art merciful, to our help, for Thou canst do so if Thou willest!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The pious children in Babylon bowed not down to the golden image, but dew-sprinkled in the midst of the fiery vapor, they sang a hymn, saying: Blessed art Thou, O God of our fathers and of us, Who art supremely exalted!
 
@@ -196,7 +196,7 @@ Beholding the three cast into the furnace, when the king saw the appearance of t
 
 Having a mind illuminated with divine radiance, O godly-blessed Daniel, thou didst clearly foresee the Virgin's Childbirth, depicted by mystical figures, crying aloud: Blessed art Thou, O God of our fathers!
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 The youths reared together in piety, having disdained the impious command, feared not the fiery threat, but standing in the midst of the flame, they sang: Blessed art Thou, O God of our fathers!
 
@@ -217,7 +217,7 @@ Behold, as the Prophet foretold, the unwedded one hath conceived God in her womb
 
 *The youths reared together in piety:*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Sevenfold did the Chaldean tormentor furiously kindle the furnace for the godly ones; but seeing them saved by a higher power, he cried aloud unto the Creator and Redeemer: Youths, bless; priests, hymn; people, supremely exalt Him unto all ages!
 
@@ -233,7 +233,7 @@ Having youthfully quenched the burning furnace, and shut the jaws of the lions, 
 
 The most wise Daniel mystically instructs, O most pure one, and the three godly-wise youths depict beforehand thy Childbirth, seeing in figures Him Who ineffably came forth from thy womb; Whom the children bless, the priests hymn, and the people supremely exalt unto all ages.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 
 === LEAF p117 ===
@@ -253,7 +253,7 @@ Thou hast appeared, O Christ, taking flesh from virginal blood through the ineff
 
 *Of a wonder beyond nature:*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Truly we confess thee as Birthgiver of God, being saved through thee, O pure Virgin, magnifying thee with the bodiless choirs.
 
@@ -272,7 +272,7 @@ Thou hast halted the pasture of death, O Virgin, having given birth unto the Giv
 === LEAF p118 ===
 ...and the Lord, Who quickens those who magnify thee in faith.[^106]
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 
 A strange and most glorious mystery do I behold: heaven is the cave; the cherubic throne, the Virgin; the manger, the receptacle wherein reclined the Uncontainable Christ God, Whom chanting we magnify!
 

@@ -2,7 +2,7 @@
 *Theotokion (continued):*
 A Child is given unto us from the Prophetess,[^99] born without travail of the Birthgiver of God, Whose government is upon His shoulder,[^100] as the divine Isaiah proclaimed.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thy enlightenment, O Lord, send down upon us, and from the gloom of transgressions deliver us, O Good One, granting Thy peace.*
 
 *Troparion:*
@@ -23,7 +23,7 @@ Having manifestly chosen another delight rather than that of earth, O wise Chris
 *Theotokion:*
 Purely seated upon a cloud, O Lord, Mother sung of in hymns, Isaiah clearly saw Thee casting down the Egyptian idols.[^101]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Prefiguring the three-day burial, the Prophet Jonah, praying in the sea-monster, cried aloud: From corruption deliver me, O Jesus, King of powers!*
 
 *Troparion:*
@@ -54,7 +54,7 @@ Having received the gift of prophecy, O prophet-martyr, God-proclaiming Isaiah, 
 *Ikos:*
 Come, all ye faithful who are in the regions, let us worthily praise Isaiah, marvelous among the prophets: for having received the culmination of prophecy, he enlightens the world, having proclaimed unto all together the mystery of the divine union, crying out with all of them: God is with us, invisible![^106] Behold, the Virgin shall conceive in the womb!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The Abrahamic children of old in Babylon trampled down the furnace flame, crying aloud with hymns: Blessed art Thou, O God of our fathers!*
 
 *Troparion:*
@@ -75,7 +75,7 @@ Christopher smoothed down the flame of impiety with the dew of piety, calling ou
 *Theotokion:*
 Having seen the birthgiving transcending nature and the brightness of purity, Isaiah cried aloud: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *In Babylon the children, inflamed with divine zeal, manfully trampled down the threat of the tormentor and the flame, and cast into the midst of the fire, being bedewed, they sang: Bless the Lord, all ye works of the Lord!*
 
 *Troparion:*
@@ -97,7 +97,7 @@ Beautifully arrayed now in a royal purple robe dyed with thy blood, O martyr, in
 *Theotokion:*
 The Virgin Maiden, Mother of God, holds as an infant the Word Who gives life unto all and hath created all things, as Isaiah said beforehand,[^109] and rejoicing she cried out: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Eve indeed, through the affliction of disobedience, brought in the curse; but thou, O Virgin Birthgiver of God, through the bud of thy childbearing, didst cause blessing to blossom forth upon the world: therefore we all magnify thee.*
 
 *Troparion:*
@@ -146,7 +146,7 @@ The adornment of hierarchs and glory of the fathers, the fountain of wonders and
 
 *Both now... of the Feast.*
 
-*Entrance. Prokimenon of the day; and the Readings.*
+*Entrance. Prokeimenon of the day; and the Readings.*
 
 *The Reading from Proverbs. [Chapter 10, Composite]:*[^112]
 The memory of the righteous is with praise, and the blessing of the Lord is upon his head. Blessed is the man that finds wisdom, and the mortal that knows understanding; for it is better to buy her than treasures of gold and silver. And she is more honorable than precious stones, and nothing honorable is worthy of her. For length of days and years of life are in her right hand, and in her left hand are riches and glory. Out of her mouth proceeds righteousness, and she bears law and mercy upon her tongue. Hear me, therefore, O children, for I will speak honorable things; and blessed is the man that shall keep my ways: for my goings forth are the goings forth of life, and desire is prepared from the Lord. For this cause I entreat you, and put forth my voice unto the sons of men: for I, wisdom, have built; counsel, understanding, and knowledge have I called upon. Counsel is mine, and security; mine is understanding, and mine is strength. I love them that love me, and those that seek me shall find grace. Understand craftiness, therefore, ye simple ones, and apply your hearts, ye uninstructed. Listen unto me yet again, for I will speak honorable things; and I will open right things from my lips, for my throat shall meditate truth, and lying lips are an abomination before me. All the words of my mouth are with righteousness; there is nothing crooked or perverse in them. They are all right to them that understand, and plain to them that find knowledge. For I will teach you the truth, that your hope may be in the Lord, and ye may be filled with the Spirit.
@@ -225,20 +225,20 @@ Being perfect in thyself through life, thou wast revealed as a hierarch of God t
 O unwedded, pure Virgin Birthgiver of God, sole protection and shelter of the faithful: deliver from misfortunes, sorrows, and cruel circumstances all those who have their hope in thee, O Maiden, and save our souls by thy divine supplications!
 
 *Graduals, the 1st Antiphon of Tone 4.*
-*Prokimenon, Tone 4:*
+*Prokeimenon, Tone 4:*
 *Honorable in the sight of the Lord is the death of His venerable ones.*
 *Verse: What shall I render unto the Lord for all that He hath rendered unto me?[^124]*
 
 === LEAF p89 === (Fol. 45r)
-*Prokimenon Verse (continued):*
+*Prokeimenon Verse (continued):*
 *...unto me? "Let every breath..." Gospel according to John, pericope 35, from the midpoint [John 10:9–16].[^125]*
 
 *After Psalm 50, Sticheron, Tone 6:*
 Heir of God, joint-partaker with Christ, minister of the Lord, Holy Nicholas: according to thy name, so also is thy life; for gray hair judged understanding,[^126] the brightness of thy face bore witness, the inward guilelessness attested gentleness, thy word was quiet, thy life glorious, and thy dormition with the saints: pray for our souls!
 
-*Canon of the Feast with the heirmos, for 6; and of the Saint, for 8.*
+*Canon of the Feast with the irmos, for 6; and of the Saint, for 8.*
 *Canon of the Saint, Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Let us send up a song, O ye peoples, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying aloud: Let us sing unto Thee, the only Master!*
 
 *Troparion:*
@@ -254,7 +254,7 @@ O shepherd of the flock of Christ, father, thou art sent unto other sheep, unto 
 Having once been far off, we gentile peoples, through thy childbearing, O Birthgiver of God, have drawn near unto God: for thou didst bring forth Him Who deified me and freed me from the ancient curse by His blood.
 
 *Another Canon of Nicholas, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *I will open my mouth, and it shall be filled with the Spirit, and I will utter a word for the Queen and Mother; and I will be seen radiantly keeping festival, and rejoicing I will sing her wonders.*
 
 *Troparion:*
@@ -270,7 +270,7 @@ Having found divine wisdom, thou didst put to good use the talent entrusted to t
 *Theotokion:*
 The Pre-eternal is conceived, and the Perfect is made new; from the Maiden a Child is born, Whom thou didst proclaim in two essences, but in one Hypostasis, O God-blessed one.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Lord, Builder of the vault of heaven and Founder of the Church: do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O Thou Who alone art the Lover of mankind!*
 
 *Troparion:*
@@ -285,7 +285,7 @@ The city of Bari indeed received thy body, but thy spirit is in the Jerusalem on
 *Theotokion:*
 Ask enlightenment for me, O all-pure Sovereign Lady, who am darkened by many sins, O thou who didst bring forth the Light for the whole world; and drive far away the dark mist of passions, O only God-blessed one!
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 *Establish Thy singers, O Birthgiver of God, thou living and plentiful fountain, who have gathered as a spiritual choir; and in Thy divine glory vouchsafe them crowns of glory!*
 
 *Troparion:*

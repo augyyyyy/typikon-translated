@@ -131,7 +131,7 @@ Casting down the haughtiness of the enemies who caused dissension, as a good she
 
 *CANON*
 *To the Holy Hieromartyr Josaphat.*
-*Tone 2. Ode 1. Heirmos: Come, ye peoples, let us sing a song unto Christ...*
+*Tone 2. Ode 1. Irmos: Come, ye peoples, let us sing a song unto Christ...*
 *Refrain: Blessed Hieromartyr Josaphat, pray unto God for us.*
 *Troparion 1:*
 As a divinely-shining star, the spiritual Sun hath revealed thee upon the height of His Church; for by thy sufferings and wonders thou didst illumine the inhabited earth.
@@ -142,7 +142,7 @@ Radiantly hast thou shone forth in the Church of Christ with divinely-wise brigh
 *Theotokion:*
 O Most Pure Birthgiver of God, who beyond nature didst bear the pre-eternal and transcendent Word Who became incarnate, we hymn thee.
 *Katavasia: Inscribing the Cross, Moses...*
-*Ode 3. Heirmos: Establish me upon the rock of faith...* [continues to next leaf]
+*Ode 3. Irmos: Establish me upon the rock of faith...* [continues to next leaf]
 
 === LEAF p26 ===
 
@@ -160,7 +160,7 @@ Grant us help by thy prayers, O Most Pure one, driving away the assaults of crue
 Thou didst consume the deceit of them that cause dissension, O Hieromartyr Josaphat, nobly clarifying the faith through union and illuminating the world; whence thou didst appear as a wonderworking sufferer, a pillar of the Church, and a true shepherd: pray unceasingly unto Christ that we all may be saved.
 *Glory... Now and ever... Of the Feast of the Elevation, Tone 4.*
 
-*Ode 4. Heirmos: I heard report of Thy coming...*
+*Ode 4. Irmos: I heard report of Thy coming...*
 *Troparion 1:*
 Guiding the flock of Christ unto the light of union, O Hieromartyr, thou didst drive away the darkness of dissension; and having suffered for the Union, receiving the crown of martyrdom, thou didst cry aloud: Glory to Thy power, O Lord!
 *Troparion 2:*
@@ -171,7 +171,7 @@ Walking upon the path of virtue, O Josaphat, thou didst attain unto the mansions
 Illumine my darkened soul, O Pure Lady, with thy light, who didst bear the Light consubstantial.
 *Katavasia: I heard, O Lord...*
 
-*Ode 5. Heirmos: O Giver of light...*
+*Ode 5. Irmos: O Giver of light...*
 *Troparion 1:*
 God is my light and the giver of understanding, cried Josaphat before them that cause dissension, not fearing their threats; therefore, being struck in the head with an axe,[^44] he now rejoices in the Lord in unsetting light.
 *Troparion 2:*
@@ -182,7 +182,7 @@ Thou didst escape from the nets of them that hunted thee unto the heavenly nests
 Assuage the unstable tempest of my passions, O Birthgiver of God, who didst bear God, the Nourisher and Lord.
 *Katavasia: O thrice-blessed Tree...*
 
-*Ode 6. Heirmos: Held fast in the depth of sins...*
+*Ode 6. Irmos: Held fast in the depth of sins...*
 *Troparion 1:*
 Into the depths of the river Dvina did the foolish people who cause dissension cast thy holy relics;[^45] but a pillar of light appeared from Heaven and showed them unharmed; and the people of the Union, finding thee and taking thee with joy, gave thanks unto God Who showed forth signs and wonders.
 *Troparion 2:*
@@ -204,7 +204,7 @@ Illumined from youth by a fiery ray from the crucified Christ, resembling the an
 *Ikos:*
 As an angel upon earth didst thou appear, clothed in flesh, proclaiming the unutterable Mysteries of God; and thou didst console us to sing unto thee, O divinely-speaking father, these praises: Rejoice, through whom the darkness of the divided is darkened! Rejoice, through whom the light of union hath shone forth! Rejoice, angel of the manifold dwellership of God! Rejoice, true guide of them that are called and are in the shadows! Rejoice, for thou didst nobly declare the glory of God! Rejoice, luminary who hast shown forth the sun! Rejoice, cup and giver of divine drink! Rejoice, for thou hast received the martyr's crown! Rejoice, for standing in Heaven before the Holy Trinity thou dost dance with the angels! Rejoice, for thou art glad with the martyrs! Rejoice, through whom the truth shines forth! Rejoice, unshaken pillar of the Union!
 
-*Ode 7. Heirmos: That which was a boiling furnace of old...*
+*Ode 7. Irmos: That which was a boiling furnace of old...*
 *Troparion 1:*
 By the drops of thy blood, O all-glorious one, thou didst quench the deceitful furnace of them that cause dissension, and hast settled upon the water of life, crying aloud: Blessed art Thou, O God of our fathers!
 *Troparion 2:*
@@ -215,7 +215,7 @@ By thy words and doctrines the united faith was sealed, and the fury of dissensi
 A rod hast thou budded, O Virgin, from the root of Jesse, O all-blessed one, bearing a flowering Fruit that saves by faith them that cry aloud unto thy Son: Blessed art Thou, O God of our fathers!
 *Katavasia: The godless command of the iniquitous tyrant...*
 
-*Ode 8. Heirmos: The fiery furnace of old...*
+*Ode 8. Irmos: The fiery furnace of old...*
 *Troparion 1:*
 With praises is thy memory celebrated, O godbearer, for from divine inspiration thou didst seek out knowledge of the things to come; and having foreseen thy suffering and departure unto the Most High, the angels carried thy soul into the Heavens, while the creators of hymns sing joyfully: Bless the Lord, all ye works of the Lord, and exalt Him above all unto ages!
 *Troparion 2:*
@@ -226,7 +226,7 @@ Vanquished now and confounded is the assembly of them that cause dissension by t
 Beyond nature didst thou bear God the Word, the Creator and Savior, O Virgin, Whom we exalt above all unto all ages.
 *Katavasia: Bless the Lord, ye children equal in number to the Trinity...*
 
-*Ode 9. Heirmos: He Who is from God, God the Word...*
+*Ode 9. Irmos: He Who is from God, God the Word...*
 *Troparion 1:*
 Being wholly filled with the highest wisdom, O all-glorious one, thou didst shine forth as a luminary of union; thou didst conceive divine fear, and didst bring forth the words of the Spirit, whence thou wast a most radiant dwelling of the Holy Trinity: therefore we call thee blessed.
 *Troparion 2:*

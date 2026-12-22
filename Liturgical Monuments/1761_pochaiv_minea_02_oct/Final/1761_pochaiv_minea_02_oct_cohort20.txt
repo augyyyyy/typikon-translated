@@ -80,8 +80,8 @@ Having thee as our hope and protection, O Mother of God, we shall not fear the a
 *After Psalm 50, Sticheron, Tone 2:*
 Having journeyed after the Resurrection, O all-sacred Luke, with Cleopas unto the city of Emmaus, as Thou wast conversing, the Lord stood before you, unrecognized in form; and straightway receiving the giving of bread, Thou didst recognize the Savior: Whom do Thou pray to grant us great mercy!
 
-*Canon of the Theotokos with the Heirmos on 6, and of the Apostle on 8, Tone 8.*
-*Ode 1. Heirmos:*
+*Canon of the Theotokos with the Irmos on 6, and of the Apostle on 8, Tone 8.*
+*Ode 1. Irmos:*
 Let us send up a hymn, O ye people, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying aloud: Let us sing unto Thee, the only Master![^696]
 
 *Troparia:*
@@ -95,7 +95,7 @@ Illumined with the lightning of the Spirit, O Luke, and by the purity of thy lif
 Rejoice, all-holy temple, fleece bedewed of God, sealed fountain of the immortal stream: preserve thy flock, O Lady, uncaptured by all adversaries!
 
 *Katavasia: "I shall open my mouth..."*
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 === LEAF p195 ===
 There is none holy as the Lord, and there is none righteous as our God, Whom all creation praises: there is none righteous above Thee, O Lord![^697]
@@ -116,7 +116,7 @@ Having been shown to be a companion of Paul, thou didst patiently endure diverse
 *Glory, both now, Theotokion:*
 O cloud of the spiritual Sun, golden lamp of the divine Light: unblemished, undefiled, all-immaculate Lady, I pray thee: enlighten my soul, darkened by the blindness of passions, with the beam of dispassion; and wash my defiled heart with streams of compunction and tears of repentance; and cleanse me from the mire of my deeds, that with love I may cry unto thee: O Mother of God, Ever-Virgin, pray to Christ God that He grant me remission of transgressions; for I, thy servant, have thee as my hope!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 From the overshadowing mountain, O Word, the prophet divinely foresaw Thee about to become incarnate of the only Mother of God, and with fear he glorified Thy power![^698]
 
 *Troparia:*
@@ -132,7 +132,7 @@ Heal the passions of souls together with those of bodies of those who sing of th
 *Theotokion:*
 O Bride of God, Mary, Mother of God, deliver me from grievous transgressions and tribulations; and by thy prayers guide me unto the calm haven of salvation!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Rising early we cry aloud unto Thee: O Lord, save us; for Thou art our God, and we know none other beside Thee![^701]
 
 *Troparia:*
@@ -145,7 +145,7 @@ Ascending the mountain of virtues, O all-blessed one, thou didst proclaim the Go
 *Theotokion:*
 O unwedded Virgin Mary, Mother of God, bring to vanity the hopes of our enemies, and make glad those who sing of thee!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Grant me a robe of light, O Thou Who clothest Thyself with light as with a garment, O most merciful Christ our God![^702]
 
 *Troparia:*
@@ -168,7 +168,7 @@ Enriched with knowledge from on high from the benevolent hand, thou wast entrust
 === LEAF p197 ===
 ...thou didst show thyself, O Luke, as a lawgiver more than Moses. By the finger of God, as tablets inscribed by God composed by thee through the Spirit, thou didst elucidate the divine faith; therefore Christ also glorified thee, Who alone knows the secrets of hearts![^705]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The pious youths in Babylon bowed not down to the golden image, but bedewed in the midst of the fiery furnace, sang a hymn, saying: Blessed art Thou, O God of our fathers and our God, Who art exalted above all![^706]
 
 *Troparia:*
@@ -181,7 +181,7 @@ Sending forth light-bearing rays, appearing as dawn in the night, seeking devout
 *Theotokion:*
 Having a life enlightened by the word of wisdom, O Luke, beholder of God, thou didst clearly record the Virgin's childbearing, and didst lovingly depict it in icons: before which we faithfully prostrate, glorifying Christ!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Who was glorified on the holy mountain, and by fire in the bush revealed unto Moses the mystery of the Ever-Virgin: praise the Lord and exalt Him above all unto all ages![^707]
 
 *Troparia:*
@@ -194,7 +194,7 @@ As the Light of the world, Christ, the Radiance of the Father's essence, the Lor
 *Theotokion:*
 The Lord Who dwelt in the womb of the Virgin, and of her awesomely and beyond word renewed ancient Adam, let us sing and glorify unto ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 === LEAF p198 === (Fol. 98)
 Thee, the Mother of God the Most High, who knewest not wedlock: thee, who above mind didst truly give birth through the word unto God, higher than the all-pure powers, with unceasing glorifications do we magnify![^708]

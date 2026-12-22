@@ -5,7 +5,7 @@
 *Katavasia:*[^117]
 *Let us wake at early dawn:*
 
-*Ode 6. Heirmos:*[^118]
+*Ode 6. Irmos:*[^118]
 Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy compassion: bring me up from corruption, O God!
 
 *Troparion:*
@@ -20,7 +20,7 @@ Deified by those divine archetypes, and receiving the radiance of miracles, thou
 *Theotokion:*
 Now I flee unto thee, O all-immaculate one: save me by thy supplications, and preserve me; for whatever thou desirest, thou canst do, as the Mother of the Almighty.
 
-*Another Heirmos:*[^119]
+*Another Irmos:*[^119]
 Foreshadowing the three-day burial, the Prophet Jonah cried out, praying in the belly of the whale: Deliver me from corruption, O Jesus, King of hosts!
 
 *Troparion:*
@@ -48,7 +48,7 @@ Desiring Christ the King, Who laid down His life for the life of the world, the 
 **[Left Page — Fol. 65v]**
 ...Therefore let us all also hymn with faith the divine George as a fervent intercessor, as a glorious servant of Christ, clearly imitating his Master, and coming to everyone who prays; for he ever hastens and prays the Savior to grant unto all the forgiveness of transgressions.
 
-*Ode 7. Heirmos:*[^123]
+*Ode 7. Irmos:*[^123]
 The godless decree of the lawless tormentor raised up a lofty flame; but Christ spread out spiritual dew unto the pious children, being blessed and supremely glorified!
 
 *Troparion:*
@@ -63,7 +63,7 @@ Wisely cultivating the divine seed, thou didst multiply it, having watered it wi
 *Theotokion:*
 A Virgin thou didst remain even after giving birth, for thou didst bear God Who nourishes all things, Who through ineffable mercy and abundant compassion became man, O pure one: pray Him now that we all may be saved.
 
-*Another Heirmos:*[^125]
+*Another Irmos:*[^125]
 The Abrahamic children once in Babylon trampled upon the flame of the furnace, crying out with hymns: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -83,7 +83,7 @@ Higher than all creatures art thou, as having borne the Creator and Lord. Theref
 
 === LEAF p133 ===
 **[Right Page — Fol. 66r]**
-*Ode 8. Heirmos:*[^127]
+*Ode 8. Irmos:*[^127]
 The fiery furnace once in Babylon divided its operation by the divine command, burning up the Chaldeans, but bedewing the faithful, who sang: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -98,7 +98,7 @@ Variously adorned with an intelligible crown, and beautified with a diadem of th
 *Theotokion:*
 Him Who was timelessly begotten of the Father, and shone forth before the ages, Who made all things visible and invisible, thou didst bear, O Virgin Mother. Therefore all nations glorify thee as the Mother of God.
 
-*Another Heirmos:*[^128]
+*Another Irmos:*[^128]
 Rejoicing after the condemnation of the tormentor, that they might not serve all the vile gods, but the living God, the children dared the fire; and being bedewed by the angel, they sang the hymn: Praise the Lord, ye works of the Lord, and supremely exalt Him unto all ages!
 
 *Troparion:*
@@ -120,7 +120,7 @@ He Who created thee from the rib of Adam was incarnate of thy virginity, even th
 *Katavasia:*[^129]
 *This chosen and holy day:*
 
-*Ode 9. Heirmos:*[^130]
+*Ode 9. Irmos:*[^130]
 The Son of the unoriginate Father, God and the Lord, being incarnate of the Virgin, hath appeared unto us, to enlighten them that are darkened, to gather the dispersed: therefore we magnify the all-hymned Mother of God!
 
 *Troparion:*
@@ -135,7 +135,7 @@ The earth concealed thee, and heaven received thee, and the gate of paradise was
 *Theotokion:*
 The tabernacle of testimony prefigured thee, O all-immaculate one, wherein were the tablets, the urn, and the golden ark; for as it did, so thou also didst contain in thy womb the unoriginate Word being incarnate, O Mother of God.
 
-*Another Heirmos:*[^131]
+*Another Irmos:*[^131]
 Born of earthborn mortals, yet having given birth to the Creator, our boast, O pure Mother of God: thee, as reigning over creation, do we magnify!
 
 *Troparion:*
@@ -219,7 +219,7 @@ Beginning from the day of Great Friday, and extending unto Thursday of the 5th W
 
 *If the feast of the Great-Martyr George falls on one of the days of Bright Week:*
 At Vespers, at "Lord, I have cried," Stichera of the Resurrection, 3; and of the Saint, 3. Glory, of the Saint, Tone 6: "Worthily named" (*Досто́йнѡ и҆мени*); Both now and ever, the 1st Theotokion of the Tone. Entrance. "O gladsome Light." Prokeimenon of the day. And the 3 Readings of the Saint. If it be on the evening of Pascha Sunday itself, the priest says, "And that we may be accounted worthy," and the rest. Behold: And the Gospel is read according to the order. At the Aposticha, the Sticheron of the Resurrection; then the Paschal Stichera, with their verses. Glory, of the Saint, Tone 4: "O spiritual adamant" (*Раꙁꙋ́мнагѡ а҆дама́нта*); Both now and ever, of Pascha, Tone 5: "The day of Resurrection"; "Christ is risen," thrice. Glory, Troparion of the Saint; Both now and ever, the 1st Theotokion of the Tone. Priest: "Wisdom." And the Dismissal.
-At Matins, after "Christ is risen" and after the 4 verses: Glory, Troparion of the Saint; Both now and ever, the 1st Theotokion of the Tone. Then the customary Litany, and the Polyeleos. Then, Sessional hymn of the Saint, 2; Glory, both now and ever, Theotokion; and reading. Then the Gradual, 1st Antiphon of Tone 4. Prokeimenon, "Let every breath"; Gospel of the Saint. "Having beheld the Resurrection of Christ," thrice; Glory, "Through the prayers of the Passion-Bearer"; Both now and ever, "Through the prayers of the Theotokos." Then the verse: "The righteous man shall be glad in the Lord, and shall hope in Him." And we sing the Idiomelon Sticheron of the Saint, Tone 6: "Today the whole universe"; Then the priest says: "O God, save Thy people"; and we, "Lord, have mercy," 12 times. After the exclamation, the Paschal Canon with the Heirmos on 8; and of the Saint, on 6. Paschal Katavasia, both choirs together. After Ode 3, Kontakion of Pascha, and Ikos, and reading. After Ode 6, Kontakion of the Saint, and Ikos, and reading. "Jesus having risen," thrice: we sing on both choirs. After Ode 9, Exapostilarion of Pascha. Glory, of the Saint; Both now and ever, of Pascha. At the Praises, Stichera of the Resurrection, 3; and of the Saint, 3. Then the Paschal Stichera, with their verses. Glory, of the Saint; Both now and ever, of Pascha: "The day of Resurrection"; "Christ is risen," thrice. Glory, Troparion of the Saint; Both now and ever, the 1st Theotokion. Litanies, and the Dismissal. The Hours are sung of Pascha according to the custom. At the Liturgy, Antiphons of Pascha. After the Entrance, "Christ is risen...
+At Matins, after "Christ is risen" and after the 4 verses: Glory, Troparion of the Saint; Both now and ever, the 1st Theotokion of the Tone. Then the customary Litany, and the Polyeleos. Then, Sessional hymn of the Saint, 2; Glory, both now and ever, Theotokion; and reading. Then the Gradual, 1st Antiphon of Tone 4. Prokeimenon, "Let every breath"; Gospel of the Saint. "Having beheld the Resurrection of Christ," thrice; Glory, "Through the prayers of the Passion-Bearer"; Both now and ever, "Through the prayers of the Theotokos." Then the verse: "The righteous man shall be glad in the Lord, and shall hope in Him." And we sing the Idiomelon Sticheron of the Saint, Tone 6: "Today the whole universe"; Then the priest says: "O God, save Thy people"; and we, "Lord, have mercy," 12 times. After the exclamation, the Paschal Canon with the Irmos on 8; and of the Saint, on 6. Paschal Katavasia, both choirs together. After Ode 3, Kontakion of Pascha, and Ikos, and reading. After Ode 6, Kontakion of the Saint, and Ikos, and reading. "Jesus having risen," thrice: we sing on both choirs. After Ode 9, Exapostilarion of Pascha. Glory, of the Saint; Both now and ever, of Pascha. At the Praises, Stichera of the Resurrection, 3; and of the Saint, 3. Then the Paschal Stichera, with their verses. Glory, of the Saint; Both now and ever, of Pascha: "The day of Resurrection"; "Christ is risen," thrice. Glory, Troparion of the Saint; Both now and ever, the 1st Theotokion. Litanies, and the Dismissal. The Hours are sung of Pascha according to the custom. At the Liturgy, Antiphons of Pascha. After the Entrance, "Christ is risen...
 
 === LEAF p138 ===
 **[Left Page — Fol. 68v]**
@@ -228,7 +228,7 @@ At Matins, after "Christ is risen" and after the 4 verses: Glory, Troparion of t
 *Concerning the memory of Saint George: If it falls on Thomas Sunday:*[^146]
 On Saturday of Bright Week, at Small Vespers: At "Lord, I have cried," Stichera of the Feast, on 4. Glory, of the Saint; Both now and ever, of the Feast. At the Aposticha, Stichera of the Saint, with his verses, from Great Vespers. Glory, of the Saint; Both now and ever, of the Feast. Troparion of the Saint; Glory, both now and ever, of the Feast. Small Litany, and Dismissal.
 At Great Vespers, after the customary Kathisma: At "Lord, I have cried," Stichera of the Feast, on 6; and of the Saint, on 4. Glory, of the Saint; Both now and ever, of the Feast. Entrance, and the Readings of the Saint. At the Litiya, Stichera of the Feast, and of the Saint. Glory, of the Saint; Both now and ever, of the Feast. At the Aposticha, of the Feast. Glory, of the Saint; Both now and ever, of the Feast. At the Blessing of the Loaves, Troparion of the Feast, twice; and of the Saint, once; and reading in the Acts of the Apostles.
-At Matins, at "God is the Lord," Troparion of the Feast, twice; Glory, of the Saint; Both now and ever, of the Feast. After the Kathismata, Sessional hymns of the Feast; and reading. Polyeleos, and Sessional hymn; and reading of the Feast. Gradual, 1st Antiphon of Tone 4. Prokeimenon, "Let every breath"; Gospel of the Feast: Matthew, Section 116: "The eleven disciples."[^147] "Having beheld the Resurrection of Christ," thrice. Psalm 50. Glory, "Through the prayers of the Apostles"; Both now and ever, "Through the prayers of the Theotokos"; Sticheron: "Jesus having risen." Canon of the Feast with the Heirmos, on 8; and of the Saint, on 6. Paschal Katavasia: "The day of Resurrection," both choirs together. After Ode 3, Kontakion of the Saint, and Ikos, and Sessional hymn, twice; Glory, both now and ever, of the Feast. And reading in the Theologian, whereof the beginning is: "It is an ancient statute to celebrate renewals."[^148] After Ode 6, Kontakion of the Feast, and Ikos; and reading. After Ode 9 we sing: "Holy is the Lord our God," in Tone 1. Exapostilarion of the Feast; Glory, of the Saint; Both now and ever, of the Feast. At the Praises, Stichera of the Feast, 3; and of the Saint, 3. We sing also the Idiomelon of the Saint: "Let the eyelids of men remember righteous things," with his verse: "The righteous man shall be glad in the Lord." Glory, of the Feast; Both now and ever: "Most blessed art thou, O Virgin Theotokos." Great Doxology. After the Trisagion, Troparion of the Saint; Glory, both now and ever, of the Feast. Litanies, and the Dismissal, and the Studite Catechesis. The customary procession. Glory, both now and ever, the Gospel Sticheron. And the First Hour in the narthex...
+At Matins, at "God is the Lord," Troparion of the Feast, twice; Glory, of the Saint; Both now and ever, of the Feast. After the Kathismata, Sessional hymns of the Feast; and reading. Polyeleos, and Sessional hymn; and reading of the Feast. Gradual, 1st Antiphon of Tone 4. Prokeimenon, "Let every breath"; Gospel of the Feast: Matthew, Section 116: "The eleven disciples."[^147] "Having beheld the Resurrection of Christ," thrice. Psalm 50. Glory, "Through the prayers of the Apostles"; Both now and ever, "Through the prayers of the Theotokos"; Sticheron: "Jesus having risen." Canon of the Feast with the Irmos, on 8; and of the Saint, on 6. Paschal Katavasia: "The day of Resurrection," both choirs together. After Ode 3, Kontakion of the Saint, and Ikos, and Sessional hymn, twice; Glory, both now and ever, of the Feast. And reading in the Theologian, whereof the beginning is: "It is an ancient statute to celebrate renewals."[^148] After Ode 6, Kontakion of the Feast, and Ikos; and reading. After Ode 9 we sing: "Holy is the Lord our God," in Tone 1. Exapostilarion of the Feast; Glory, of the Saint; Both now and ever, of the Feast. At the Praises, Stichera of the Feast, 3; and of the Saint, 3. We sing also the Idiomelon of the Saint: "Let the eyelids of men remember righteous things," with his verse: "The righteous man shall be glad in the Lord." Glory, of the Feast; Both now and ever: "Most blessed art thou, O Virgin Theotokos." Great Doxology. After the Trisagion, Troparion of the Saint; Glory, both now and ever, of the Feast. Litanies, and the Dismissal, and the Studite Catechesis. The customary procession. Glory, both now and ever, the Gospel Sticheron. And the First Hour in the narthex...
 
 === LEAF p139 ===
 **[Right Page — Fol. 69r]**
@@ -239,7 +239,7 @@ At the Liturgy: The Beatitudes of the Feast, Ode 3, on 4; and of the Saint, Ode 
 On Saturday, at Small Vespers: At "Lord, I have cried," Stichera of the Resurrection, 4; Glory, of the Saint; Both now and ever, Theotokion. At the Aposticha, Sticheron of the Resurrection, and of the Saint from the Aposticha of Great Vespers, with his verses. Glory, of the Saint; Both now and ever, Theotokion. Troparion of the Resurrection; Glory, of the Saint; Both now and ever, Theotokion. Small Litany, and Dismissal.
 At Great Vespers, after the customary Kathisma: At "Lord, I have cried," Stichera of the Resurrection of the Tone, 3; and of the Feast, 3; and of the Saint, 4. Glory, of the Feast, Idiomelon of the Triodion; Both now and ever, the 1st Theotokion of the Tone. Entrance. Prokeimenon of the day; and the Readings of the Saint, 3. At the Litiya, Sticheron of the temple, and the Idiomela of the Saint. Glory, of the Saint; Both now and ever, of the Feast. At the Aposticha, Sticheron of the Resurrection, and of Pascha. Glory, of the Saint; Both now and ever, of the Triodion. At the Blessing of the Loaves, Troparion: "O Theotokos and Virgin," twice; and of the Saint, once; and reading in the Acts of the Apostles.
 If it is the Sunday of the Myrrh-bearers: At "God is the Lord," Troparion of the Resurrection: Behold: "When Thou didst descend unto death," 1; "The noble Joseph," 1; Glory, of George; Both now and ever, "Unto the Myrrh-bearing Women."
-If it is another Sunday: Troparion of the Resurrection, twice; Glory, of the Saint; Behold: Both now and ever, the 1st Theotokion in the same Tone. After the Kathismata, Sessional hymns of the Resurrection, and their Theotokia; and reading in the Commentary Gospel. Polyeleos, and both Sessional hymns of the Saint; Glory, Sessional hymn after the Polyeleos; Both now and ever, Theotokion; and reading of the Saint. Gradual, and Prokeimenon of the Tone. "Let every breath"; Gospel of the Resurrection. "Having beheld the Resurrection of Christ," thrice. Psalm 50. Sticheron of the Resurrection. Canon of Pascha, with the Heirmos and with their Theotokia, on 6; and of the Saint, on 4; and of the Triodion, on 4. And we sing thus: at each Ode, Troparion of the Resurrection, 1; and of the Feast, one; and the Triadicon, and the Theotokion. Katavasia: "The day of Resurrection." After Ode 3, Kontakion of the Saint, and Ikos, and Sessional hymn...
+If it is another Sunday: Troparion of the Resurrection, twice; Glory, of the Saint; Behold: Both now and ever, the 1st Theotokion in the same Tone. After the Kathismata, Sessional hymns of the Resurrection, and their Theotokia; and reading in the Commentary Gospel. Polyeleos, and both Sessional hymns of the Saint; Glory, Sessional hymn after the Polyeleos; Both now and ever, Theotokion; and reading of the Saint. Gradual, and Prokeimenon of the Tone. "Let every breath"; Gospel of the Resurrection. "Having beheld the Resurrection of Christ," thrice. Psalm 50. Sticheron of the Resurrection. Canon of Pascha, with the Irmos and with their Theotokia, on 6; and of the Saint, on 4; and of the Triodion, on 4. And we sing thus: at each Ode, Troparion of the Resurrection, 1; and of the Feast, one; and the Triadicon, and the Theotokion. Katavasia: "The day of Resurrection." After Ode 3, Kontakion of the Saint, and Ikos, and Sessional hymn...
 
 === LEAF p140 ===
 **[Left Page — Fol. 69v]**
@@ -248,4 +248,4 @@ At the Liturgy: The Beatitudes of the Tone, on 4; and of the Triodion, Ode 3, on
 
 *If the feast of the holy Great-Martyr George falls on Wednesday of Mid-Pentecost:*[^150]
 On Tuesday evening, we sing "Blessed is the man," the first antiphon. At "Lord, I have cried," Stichera of the Feast, 3; and of the Saint, 3. Glory, of the Saint; Both now and ever, of the Feast. Entrance. Prokeimenon of the day; and the Readings of the Feast, 3; and of the Saint, 3. At the Aposticha, Stichera of the Feast, with their verses. Glory, of the Saint; Both now and ever, of the Feast. After the Trisagion, Troparion of the Saint; Glory, both now and ever, of the Feast; and the Dismissal.
-At Matins, at "God is the Lord," Troparion of the Feast, twice; Glory, of the Saint; Both now and ever, of the Feast. After the Kathismata, Sessional hymns; and reading of the Feast. Polyeleos, and all the Sessional hymns of the Saint; and reading. Gradual, 1st Antiphon of Tone 4. Prokeimenon, "Let every breath"; Gospel of the Saint. "Having beheld the Resurrection of Christ," once. Psalm 50. Sticheron of the Saint. First Canon of the Feast, Tone 4, with the Heirmos on 6; and of the Saint, on 4; and the other Canon of the Feast, Tone 8, on 4. Katavasia, the Heirmos of the last Canon of the Feast, both choirs together. After Ode 3, Kontakion of the Saint, and Ikos, and his Sessional hymn, twice; Glory, both now and ever, of the Feast. After Ode 6, Kontakion of the Feast, and Ikos. At Ode 9, "More honorable than the Cherubim" is not sung. Exapostilarion of the Feast; Glory, of the Saint; Both now and ever, of the Feast. At the Praises, Stichera of the Feast, 3; and of the Saint, 3. Glory, of the Saint; Both now and ever, of the Feast. Great Doxology. After the Trisagion, Troparion of the Saint; Glory, both now and ever, of the Feast; then the litanies, and the Dismissal.
+At Matins, at "God is the Lord," Troparion of the Feast, twice; Glory, of the Saint; Both now and ever, of the Feast. After the Kathismata, Sessional hymns; and reading of the Feast. Polyeleos, and all the Sessional hymns of the Saint; and reading. Gradual, 1st Antiphon of Tone 4. Prokeimenon, "Let every breath"; Gospel of the Saint. "Having beheld the Resurrection of Christ," once. Psalm 50. Sticheron of the Saint. First Canon of the Feast, Tone 4, with the Irmos on 6; and of the Saint, on 4; and the other Canon of the Feast, Tone 8, on 4. Katavasia, the Irmos of the last Canon of the Feast, both choirs together. After Ode 3, Kontakion of the Saint, and Ikos, and his Sessional hymn, twice; Glory, both now and ever, of the Feast. After Ode 6, Kontakion of the Feast, and Ikos. At Ode 9, "More honorable than the Cherubim" is not sung. Exapostilarion of the Feast; Glory, of the Saint; Both now and ever, of the Feast. At the Praises, Stichera of the Feast, 3; and of the Saint, 3. Glory, of the Saint; Both now and ever, of the Feast. Great Doxology. After the Trisagion, Troparion of the Saint; Glory, both now and ever, of the Feast; then the litanies, and the Dismissal.

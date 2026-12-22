@@ -24,8 +24,8 @@ Blessed art Thou, O Christ our God, Who hast revealed the fishermen most wise, h
 
 ## ON THE SUNDAY OF HOLY PENTECOST, AT COMPLINE[^2523]
 
-*We sing the Canon to the Most Holy Spirit, the composition of Theophanes. Heirmoi twice, troparia to 6, whereof the acrostic is: "I sing the Spirit Who created all creation."*[^2524]  
-*Ode 1, Tone 1. Heirmos:*  
+*We sing the Canon to the Most Holy Spirit, the composition of Theophanes. Irmoi twice, troparia to 6, whereof the acrostic is: "I sing the Spirit Who created all creation."*[^2524]  
+*Ode 1, Tone 1. Irmos:*  
 Israel, having been delivered from bitter slavery, passed through the impassable as dry land, beholding the enemy drowned, and sings a song unto God as Benefactor, Who works wonders with an exalted arm, for He is glorified.[^2525]  
 *Refrain: Glory to Thee, our God, glory to Thee.*[^2526]  
 *Troparion:*  
@@ -38,7 +38,7 @@ O Believed Fountain of life, and stream of natural goodness, O divine Holy Spiri
 === LEAF p573 ===
 *Both now, Theotokion:*  
 As thou wast the temple of God, by the descent of the Spirit, by the effective power upon thee of Him Who grants generative power, O Full of grace, through which thou didst bear in the flesh the Word unoriginate.[^2530]  
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Unto the Son begotten of the Father incorruptibly before the ages, and in these latter days incarnate of the Virgin without seed, unto Christ God let us cry aloud: Thou Who hast exalted our horn, holy art Thou, O Lord.[^2531]  
 *Troparion:*  
 Having by nature a holy power of will, working as God among the supramundane noetic beings, the Holy Spirit teaches unceasingly to cry: Holy art Thou, O Lord.[^2532]  
@@ -48,7 +48,7 @@ With unceasing songs we harmoniously glorify the grace of the Spirit that shone 
 Wise in mind, we hymn one Authority, and one Godhead, and Power, one Origin and Kingdom of the Holy Trinity, crying in a threefold voice: Holy art Thou, O Lord.[^2534]  
 *Both now, Theotokion:*  
 A light-bearing chariot and radiant dwelling-place, O Most Pure, thou wast higher than the Cherubim, having borne God upon thine arms; therefore we all cry unto thee, O Pure One: Rejoice, O All-Blessed.[^2535]  
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 A rod from the root of Jesse, and a flower from it, O Christ, Thou didst sprout from the Virgin; from the mountain overshadowed, praised, and dense with woods, Thou hast come, incarnate of her that knew not man, O Immaterial One and God: glory to Thy power, O Lord.[^2536]  
 *Troparion:*  
 Bestowing great things upon us, the All-Holy Spirit came down upon the Apostles as divine, as good, as filling all things, as deifying, as sanctifying, as the Creator of all, sovereign, and self-governing.[^2537]  
@@ -58,7 +58,7 @@ Having sat upon the Father's throne, O Christ, Thou didst send down the Comforte
 The All-Holy Spirit taught the tongue of the Prophets of old to speak of things to come, and now co-abiding substantially in the sound of a more violent wind, He proclaims the majesty of God through the tongues of the all-wise Apostles.[^2539]  
 *Both now, Theotokion:*  
 The gate of noetic light we name thee, O Mother of God, through which Christ entered unto us, and appeared fair with the lightning-flashes of the Godhead, covered in a bodily garment, invisible as God, but now seen according to our likeness.[^2540]  
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Being the God of peace, the Father of mercies, Thou hast sent unto us the Angel of Thy great counsel, granting peace; therefore, having been guided unto the light of the knowledge of God, watching early from the night, we glorify Thee, O Lover of mankind.[^2541]  
 *Troparion:*  
 O Spirit of wisdom and fear of God, of truth, counsel, and understanding, Who grantest peace, dwell within us, that being cleansed by Thy dwelling, watching early from the night, we may glorify Thee, O Lover of mankind.[^2542]
@@ -70,7 +70,7 @@ O Thou Who upholdest all things, and art Lord of all, preserve without falling t
 He Who inscribed the Law of old for Moses, sets forth clearly the commandments of the New Covenant and the law of grace, having written them upon the hearts of the Apostles, the Divine Comforter having come upon them, as He is the Lover of mankind.[^2544]  
 *Both now, Theotokion:*  
 By thy childbearing, O Virgin, thou hast abolished the curse of Eve, the mother of all, having shone forth blessing unto the world, Christ; therefore rejoicing, with lips and mind confessing thee to be truly the Mother of God, we bless thee.[^2545]  
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 From the belly the sea monster vomited forth Jonah as an infant, just as it received him; and the Word, having dwelt in the Virgin and taken flesh, came forth, preserving her incorrupt; for of that which He suffered no corruption, He preserved her that bore Him uninjured.[^2546]  
 *Troparion:*  
 Fulfilling the promise unto Thy Disciples, O Christ, Thou didst send them the Spirit, bestowing the working of great wonders, and granting fire-like tongues, that they may fill the flocks of the Gentiles with Thy knowledge.[^2547]  
@@ -82,7 +82,7 @@ Save, O Comforter, those who faithfully hymn Thy God-befitting coming, and clean
 The whole choir of the prophets, mystically taught by God, foretold the mystery of the ineffable and divine Incarnation of God the Word from thee, O Virgin Mother; for thou didst make manifest the most true and ancient counsel.[^2550]  
 *Sessional Hymn, Tone 8, Podoben: "The Wisdom and Word of God" (Премꙋ́дрости сло́ва):*  
 The All-Holy Spirit, having now descended upon the Apostles in fiery form, filled the gatherings of the nations with awe; for as they spoke with fiery tongues, O Lover of mankind, each heard his own language; therefore the wonder was known unto the unbelieving as drunkenness, but unto the faithful truly as saving; for this cause we glorify Thy dominion, O Christ God, asking that remission of offenses be richly sent down upon Thy servants.[^2551]  
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The Children brought up together in piety, disregarding the ungodly command, were not afraid of the threat of fire, but standing in the midst of the flame, sang: Blessed art Thou, O God of the fathers.[^2552]
 
 === LEAF p575 ===
@@ -94,7 +94,7 @@ Of old, indeed, the senseless accord of languages was divided, but now they have
 At the wind of the Holy Spirit borne from on high, the Apostles of Christ gloriously proclaimed the majesty of God, singing in harmony: Blessed art Thou, O God of the fathers.[^2555]  
 *Both now, Theotokion:*  
 The three Children in the furnace showed forth the image of thy childbirth; for they remained unharmed by the fire: for thou wast preserved, O Pure One, having received into thy womb the unendurable Fire, the blessed God of our fathers.[^2556]  
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The dew-shedding furnace depicted the image of a preternatural wonder; for it burned not the youths whom it received, just as the Fire of the Godhead burned not the womb of the Virgin into which It entered; therefore singing let us sing: Let all creation bless the Lord, and exalt Him above all for ever.[^2557]  
 *Troparion:*  
 O Holy Spirit Who proceedest from God, grant light unto all that believe in Thee; for Thou art holy, and the Bestower of holiness unto men; therefore singing let us sing: Let all creation bless the Lord, and exalt Him above all for ever.[^2558]  
@@ -104,7 +104,7 @@ As Benefactor, O Giver, Thou grantest the gift of goodness unto those who hymn T
 The Lord and Life-Creator is the Spirit, self-moved, self-governing, dividing the distributions of gifts as He wills, co-eternal, self-commanding, unoriginate; therefore singing let us sing: Let all creation bless the Lord, and exalt Him above all for ever.[^2560]  
 *Both now, Theotokion:*  
 Who marvels not at the multitude of Thy tender compassions, O Unoriginate Word? For for our sakes Thou didst become poor, being rich, and didst dwell in the womb of the holy Virgin; therefore singing let us sing: Let all creation bless the Lord, and exalt Him above all for ever.[^2561]  
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Rejoice, virgin glory; rejoice, most pure Mother, whom all creation magnifies with divine songs.[^2562]  
 *Troparion:*  
 Lo, Thou hast sent down unto us another Comforter, consubstantial with Thee, O Word, and co-enthroned with Thy Father.[^2563]  
@@ -116,7 +116,7 @@ Save from temptation, O Comforter, those who acknowledge Thee to be God, and glo
 Come unto us, O Comforter, filling with Thy comfort those who theologically speak of Thine ineffable glory.[^2565]  
 *Both now, Theotokion:*  
 O Bride of God, All-Blameless, deliver from temptations by thy prayers those who glorify thee and honor thee worthily.[^2566]  
-*In place of "It is truly meet," we sing the same Heirmos.*  
+*In place of "It is truly meet," we sing the same Irmos.*  
 *After the Trisagion, the Kontakion of the feast.*[^2567]  
 *On Monday of the Holy Spirit (and according to others: of the Life-Creating Trinity), at the Midnight Office:*[^2568]  
 *After the 1st Trisagion, we say the Troparion of the feast.*  
@@ -133,7 +133,7 @@ The post-festal, O ye faithful, and final feast let us celebrate brightly; this 
 The Fountain of the Spirit, having come upon the earth, dividing Itself noetically into fiery rivers, bedewed the Apostles, enlightening them; and the fire became for them a bedewing cloud, enlightening them and raining down flame, through which we have received grace by fire and by water: the light of the Comforter has come, and enlightened the world. (Twice)[^2572]
 
 === LEAF p577 ===
-*Then both canons of the feast: that of Tone 1 with the heirmos to 8, and that of Tone 4 with the heirmos to 6.*  
+*Then both canons of the feast: that of Tone 1 with the irmos to 8, and that of Tone 4 with the irmos to 6.*  
 *Katavasia: "Covered by divine cloud," both choirs together.*[^2573]  
 *After Ode 3, Kontakion to the Holy Trinity, Tone 3:*  
 O Trinity consubstantial and indivisible, Unity three-hypostatic and co-eternal: unto Thee as God we cry the angelic song: Holy, Holy, Holy art Thou, our God, praised in the Trinity, have mercy on us.[^2574]  

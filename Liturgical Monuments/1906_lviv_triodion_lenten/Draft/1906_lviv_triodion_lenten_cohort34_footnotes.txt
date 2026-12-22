@@ -18,12 +18,12 @@
 [^977]: Tuesday Matins Sessional Hymn by St. Joseph the Hymnographer, Tone 3, Podoben: "Of the divine faith" (Бж҃е́ственныѧ вѣ́ры / Θείας πίστεως).
 [^978]: Tuesday Matins Sessional Hymn by St. Theodore the Studite, Tone 2, Podoben: "Most blessed art thou" (Пребл҃гослове́нна є҆сѝ / Ὑπερευλογημένη ὑπάρχεις).
 [^979]: Sessional Theotokion, Tone 2, Podoben: "Unto Thy most pure icon" (Пречи́стомꙋ / Τὴν ἄχραντον εἰκόνα σου).
-[^980]: Ode 2 Heirmos of the Tuesday Matins Triode by St. Joseph the Hymnographer, Tone 3: 'Give ear, O earth and heaven' (Вонмѝ землѐ и҆ не́бо / Πρόσεχε γῆ καὶ οὐρανέ), based on the biblical canticle of Moses in Deuteronomy 32.
-[^981]: Ode 2 Heirmos of the Tuesday Matins Triode by St. Theodore the Studite, Tone 2: 'Give ear, ye people' (Внемли́те лю́дїе / Προσέχετε λαοί).
-[^982]: Ode 8 Heirmos of the Tuesday Matins Triode by St. Joseph the Hymnographer, Tone 3: 'Incessantly by angels' (А҆́гг҃льми немо́лчнѡ / Ἀγγέλοις ἀσιγήτως).
-[^983]: Ode 8 Heirmos of the Tuesday Matins Triode by St. Theodore the Studite, Tone 2: 'Of old Him Who bedewed' (Дре́вле ѡ҆роси́вшаго / Τὸν πάλαι δροσίσαντα).
-[^984]: Ode 9 Heirmos of the Tuesday Matins Triode by St. Joseph the Hymnographer, Tone 3: 'Thee, the unconsumed' (Тебѐ неѡпали́мꙋю / Σὲ τὴν ἀκατάφλεκτον).
-[^985]: Ode 9 Heirmos of the Tuesday Matins Triode by St. Theodore the Studite, Tone 2: 'Supernaturally in the flesh' (Преесте́ственнѡ пло́тїю / Ὑπερφυῶς σαρκί).
+[^980]: Ode 2 Irmos of the Tuesday Matins Triode by St. Joseph the Hymnographer, Tone 3: 'Give ear, O earth and heaven' (Вонмѝ землѐ и҆ не́бо / Πρόσεχε γῆ καὶ οὐρανέ), based on the biblical canticle of Moses in Deuteronomy 32.
+[^981]: Ode 2 Irmos of the Tuesday Matins Triode by St. Theodore the Studite, Tone 2: 'Give ear, ye people' (Внемли́те лю́дїе / Προσέχετε λαοί).
+[^982]: Ode 8 Irmos of the Tuesday Matins Triode by St. Joseph the Hymnographer, Tone 3: 'Incessantly by angels' (А҆́гг҃льми немо́лчнѡ / Ἀγγέλοις ἀσιγήτως).
+[^983]: Ode 8 Irmos of the Tuesday Matins Triode by St. Theodore the Studite, Tone 2: 'Of old Him Who bedewed' (Дре́вле ѡ҆роси́вшаго / Τὸν πάλαι δροσίσαντα).
+[^984]: Ode 9 Irmos of the Tuesday Matins Triode by St. Joseph the Hymnographer, Tone 3: 'Thee, the unconsumed' (Тебѐ неѡпали́мꙋю / Σὲ τὴν ἀκατάφλεκτον).
+[^985]: Ode 9 Irmos of the Tuesday Matins Triode by St. Theodore the Studite, Tone 2: 'Supernaturally in the flesh' (Преесте́ственнѡ пло́тїю / Ὑπερφυῶς σαρκί).
 [^986]: Tuesday Matins Aposticha Idiomelon, Tone 7.
 [^987]: Martyrikon of Tone 7.
 [^988]: Appointed Daytime Kathismata for Tuesday of the Fifth Week of the Great Fast: Kathisma 14 (Psalms 101–104 [LXX 101–104]) at the First Hour, Kathisma 15 (Psalms 105–108 [LXX 105–108]) at the Third Hour, and Kathisma 16 (Psalms 109–117 [LXX 109–117]) at the Sixth Hour.

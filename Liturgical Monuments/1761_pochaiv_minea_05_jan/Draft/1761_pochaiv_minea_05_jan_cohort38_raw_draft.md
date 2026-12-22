@@ -1,7 +1,7 @@
 === LEAF p371 ===
 ...and wisdom: that I may offer unto thee thine own from thine own, and from the riches of thy virtues may find cause therefor, and may crown thy precious and holy head, crying out with the faithful: Rejoice, O father, most supreme mind of theology![^2578]  
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The youths having come from Judea in Babylon of old, by faith in the Trinity trampled down the flame of the furnace, singing: Blessed art Thou, O God of our fathers.[^2579]  
 
 *Troparion:*  
@@ -13,7 +13,7 @@ Thou hast budded forth as a rod from the root of Jesse, O Virgin most blessed, b
 *Troparion:*  
 O hypostatic Wisdom of the Most High, fill with all divine wisdom and power those who with faith sing unto thee, O Birthgiver of God: Blessed art Thou, O God of our fathers.[^2582]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 The youths nurtured together in piety, having disregarded the ungodly command, were not afraid of the threat of fire, but standing in the midst of the flame, sang: Blessed art Thou, O God of our fathers.[^2583]  
 
 *Troparion:*  
@@ -28,7 +28,7 @@ Having opened the cataracts of the abyss of thy wise dogmas, and having made to 
 *Theotokion:*  
 Having descended like dew upon the fleece, the River of peace, the Fountain of goodness, He that numbers the raindrops, took up His dwelling in thy womb: Blessed art Thou, O God of our fathers.[^2589]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 They passed through the unbearable flame of the furnace as through a bridal chamber, the holy youths who of old manifestly showed themselves forth for piety's sake, and harmoniously chanting a hymn, they sang: Blessed art Thou, O God of our fathers.[^2590]  
 
 === LEAF p372 ===
@@ -44,7 +44,7 @@ The forefather is put to death, having untimely tasted of sweetness; but thou, h
 *Katavasia:*  
 *Unto Thee Who didst bedew the youths in the fire...*[^2594]  
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The King of heaven, Whom the angelic hosts hymn, praise ye and supremely exalt unto all ages.[^2595]  
 
 *Troparion:*  
@@ -56,7 +56,7 @@ Supernaturally hast thou given birth unto the Creator and Savior, God the Word, 
 *Troparion:*  
 The unapproachable Light that took up His dwelling in thee, O Virgin, hath shown thee forth to be an illuminating and gold-gleaming candlestick unto all ages.[^2598]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 The furnace pouring forth dew prefigured the image of a supernatural wonder; for it burned not the youths whom it received, even as neither did the Fire of the Godhead burn the womb of the Virgin into which It entered. Therefore in praise let us sing: Let all creation bless the Lord, and supremely exalt Him unto all ages.[^2599]  
 
 *Troparion:*  
@@ -75,7 +75,7 @@ Having become an initiate of the tri-hypostatic monarchy and of the Godhead exis
 *Theotokion:*  
 The opulent Word Who is glorified by archangelic hymnody became poor for our sake, having chosen thee as His Mother, the blessed beauty of Jacob. Therefore in praise we sing: Let all creation bless the Lord, and supremely exalt Him unto all ages.[^2604]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 The youths who defiled not themselves with the food of the king's table of old entered rejoicing into the fire, and bedewed in the flame, they zealously sang: Bless the Lord, all ye works of the Lord.[^2605]  
 
 *Troparion:*  
@@ -90,7 +90,7 @@ The gold-appearing candlestick prefigured thy divine childbearing, O undefiled a
 *Katavasia:*  
 *Unto the unbearable fire...*[^2609]  
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 In truth do we confess thee to be the Birthgiver of God, who are saved through thee, O pure Virgin, magnifying thee with the bodiless choirs.[^2610]  
 
 *Troparion:*  
@@ -102,7 +102,7 @@ With psalms do we hymn thee, O full of grace, and unceasingly cry out "Rejoice!"
 *Troparion:*  
 Fair did thy fruit bud forth, O Birthgiver of God, mediating not corruption, but life unto those who partake thereof, who magnify thee with faith.[^2613]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 The burning bush unconsumed revealed the image of thy pure childbearing, and now we pray thee to extinguish the raging furnace of temptations that assaults us: that we may unceasingly magnify thee, O Birthgiver of God.[^2614]  
 
 *Troparion:*  
@@ -120,7 +120,7 @@ Thou hast fought the good fight, contending for the Sovereign Trinity, and hast 
 *Theotokion:*  
 O thy dreadful wonder! For thou, O Virgin Birthgiver of God, having given birth unto God the Word, hast ineffably revealed the mystery hidden before generations and before ages in God Who made all things.[^2618]  
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 Thou who didst piously open the supreme depth of divine incomprehensibility, and who by mind didst raise up the unhewn stone unto the God-originating Trinity, O all-blessed father, we magnify thee.[^2619]  
 
 *Troparion:*  
@@ -191,7 +191,7 @@ O God of our fathers, Who dealest ever with us according to Thy gentleness, turn
 
 *At Matins, both Canons of the Octoechos; and the Canon of the Saints, on 4. Whose acrostic is: "I sing Xenophon with his spouse and children. A work of Theophanes." Tone 2.*[^2653]  
 
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Come, ye peoples, let us sing a hymn unto Christ God, Who divided the sea and guided the people whom He brought out of the bondage of Egypt, for He hath been glorified.[^2654]  
 
 *Troparion:*  
@@ -206,7 +206,7 @@ Thou didst show thy house unto all as a new tabernacle of Abraham; therefore, O 
 *Theotokion:*  
 Wholly taking up His dwelling in thee, O all-immaculate one, renewing all of me, man, He that shone forth from the Father before all ages, the unoriginate Word.[^2658]  
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies; for my spirit hath rejoiced...  
 
 === LEAF p378 ===
@@ -239,7 +239,7 @@ Beholding the Lamb, the Shepherd, and the Deliverer upon the Cross, the Ewe-lamb
 === LEAF p379 ===
 ...out of tender compassion of mercy, O longsuffering Lord, abyss of mercy and inexhaustible wellspring; have compassion and grant remission of transgressions unto those who hymn Thy divine passions with faith.[^2669]  
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 I heard, O Lord, the report of Thy dispensation, and I glorified Thee, Who alone art the Lover of mankind.[^2670]  
 
 *Troparion:*  
@@ -254,7 +254,7 @@ Having been gloriously delivered from the worldly abyss, O venerable ones, ye ca
 *Theotokion:*  
 Delivered by the Blood poured forth from the rib of thy Son, O Mother of God, we all call thee blessed.[^2674]  
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for besides Thee we know no other God.[^2675]  
 
 *Troparion:*  
@@ -269,7 +269,7 @@ He that provids for thee, Who of old reclined in the embrace of Simeon the divin
 *Theotokion:*  
 Thou didst supernaturally give birth unto the unoriginate Son, Who is co-eternal with the Father, incarnate from thee, O all-immaculate Maiden; therefore do we proclaim thee to be the pure Birthgiver of God.[^2679]  
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Wallowing in the abyss of sin, I call upon the fathomless abyss of Thy tender mercy: Bring me up from corruption, O God.[^2680]  
 
 *Troparion:*  
@@ -290,7 +290,7 @@ Having fled the sea of this life, righteous Xenophon, with his honorable spouse,
 *Ikos:*[^2687]  
 In a God-befitting manner didst thou walk the early path, O Xenophon, together with thy spouse; ye forgot nature, even as the bodiless ones manifestly appeared upon earth; therefore the gates of heaven were opened unto you, and with the angels ye dance, having become divine laborers of the vineyard of the Lord, together with your children: pray therefore unto Christ to grant the dawn of illumination unto our darkened hearts, as we celebrate your light-bearing memory, magnifying Christ the Crown-giver.[^2688]  
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The god-opposing command of the lawless tyrant raised up a high flame; but Christ spread a spiritual dew upon the pious children, He Who is blessed and supremely glorified.[^2689]  
 
 *Troparion:*  
@@ -302,7 +302,7 @@ Beholding the zeal of piety, having accepted your desire, and having looked upon
 *Theotokion:*  
 Hope that puts not to shame, certain hope, and unshakable wall, protection and helper be thou unto me who hope in thee, O all-immaculate one; for upon thee, O pure one, do I place all the hope of my salvation.[^2692]  
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The fiery furnace in Babylon of old divided its action by divine command, burning the Chaldeans, but bedewing the faithful who sang: Bless the Lord, all ye works of the Lord.[^2693]  
 
 *Troparion:*  

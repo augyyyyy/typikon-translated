@@ -4,7 +4,7 @@
 *Stavrotheotokion:*
 Beholding the Lamb and Shepherd and Deliverer upon the Cross, the Ewe-lamb wept and cried out, and bitterly lamenting, she cried aloud: The world indeed rejoices, receiving deliverance through Thee, but my inward parts are on fire, beholding Thy crucifixion which Thou dost endure out of tender mercy, O longsuffering Lord! O abyss of mercy, and inexhaustible wellspring: have compassion, and grant remission of sins unto them that in faith hymn Thy divine passions!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Beholding Thee lifted up upon the Cross, O Sun of righteousness, the Church stood in her station, worthily crying aloud: Glory to Thy power, O Lord!*
 
 *Troparion:*
@@ -19,7 +19,7 @@ With youthful vigor didst thou oppose [the heretics], O Nikephoros, with the pio
 *Theotokion:*
 Having borne the Word of God incarnate Who before was bodiless, O all-immaculate one, thou who art full of grace hast renewed the world. Therefore, as the Bride of God, with Orthodox faith we honor thee.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou, my Lord, hast come into the world as Light, a holy Light turning from gloomy ignorance them that hymn Thee with faith.*
 
 *Troparion:*
@@ -37,7 +37,7 @@ confirmation.
 *Theotokion:*
 Thou wast the release from the ancestral mother's curse, O all-immaculate one, having conceived Him Who crowned us with divine blessings.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will sacrifice unto Thee with a voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side.*
 
 *Troparion:*
@@ -58,7 +58,7 @@ Having received from God a crown of victory from heaven, O exceedingly glorious 
 *Ikos:*
 Like a city of God called from heaven upon a mountain, the great hierarch appeared as an established pillar, preserving the world by his prayers; having conquered the ranks of the godless, he remained unharmed, unentangled by the arrows of the foes, carrying within his heart the King and Lord of all. Therefore he also gave clarity unto them that honor Christ on an icon: from the height of virtues and the pillar of deeds, with a sling he hurls against the ranks of the foes, and opens the doors unto the merciful, who in faith sing praise unto him as the hierarch and teacher of Christ.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *In the Persian furnace the Children of Abraham, burning with the love of piety rather than with flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!*
 
 *Troparion:*
@@ -74,7 +74,7 @@ Having the wealth of wisdom and a divine life, thou didst pass beyond all sense 
 *Theotokion:*
 Neither dividing the united nor confusing [them], we glorify the one Christ, the Word incarnate of thee, crying aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The childbearing of the Theotokos saved the pious Children in the furnace: then indeed prefigured, but now in deed, it stirs up the whole universe to sing unto Thee: Hymn the Lord, O ye works, and exalt Him above all unto all ages!*
 
 *Troparion:*
@@ -89,7 +89,7 @@ That thou mightest attain the heavenly inheritance and unchangeable glory, O glo
 *Theotokion:*
 As a single pure dove did the spiritual Bridegroom find thee, O all-immaculate one; a most fragrant lily, a most comely blossom, and a light-bearing bridal chamber, He led thee in as His bride. Therefore do we hymn thee as Virgin, and exalt thee above all unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *A cornerstone cut without hand from an uncut mountain,[^14] O Virgin, was Christ, Who joined together the severed natures. Therefore rejoicing, we magnify thee, O Theotokos.*
 
 *Troparion:*
@@ -139,7 +139,7 @@ Woe is me, what shall become of me, having defiled mind and soul and body with t
 When the Ewe-lamb and spotless Lady beheld her Lamb upon the Cross having neither form nor comeliness, weeping she said: Woe is me! Whither hath Thy beauty departed, O sweetest One? Whither Thy majesty? Whither the gleaming grace of Thy countenance, O my most beloved Son?
 
 *Canon, whose acrostic is: "I sing the glory of the Martyr Lucillian." Tone 8.*[^18]
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Traversing the water as dry land, and escaping from Egyptian evil, the Israelite cried aloud: Let us sing unto our Deliverer and God!*
 
 *Troparion:*
@@ -155,7 +155,7 @@ Desiring the tormentor's beheading rather than all earthly glory, O divinely ble
 *Theotokion:*
 The ladder which Jacob saw, O Theotokos, art thou; for through thee the Word was united unto them that are upon the earth, and drew up human nature unto the height.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thou art the confirmation of them that flee unto Thee, O Lord; Thou art the Light of the darkened, and my spirit sings praise unto Thee.*
 
 *Troparion:*
@@ -179,7 +179,7 @@ O Hope of Christians, all-holy Virgin, whom thou didst bear as God beyond mind a
 *Stavrotheotokion:*
 Beholding Thee, O Christ, stretched out dead upon the Cross, the all-immaculate Mother cried aloud: O my Son, co-unoriginate with the Father and the Spirit, what is this Thine ineffable dispensation, whereby Thou hast saved the tender creation of Thine all-pure hands?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I have heard, O Lord, the mystery of Thy dispensation, I have understood Thy works, and I have glorified Thy Godhead.*
 
 *Troparion:*
@@ -198,7 +198,7 @@ Having gained thee, O glorious martyr, as the destroyer of deceit and the expell
 *Theotokion:*
 Beyond understanding is the mystery of thy childbearing, O Ever-Virgin; for having conceived God in thy womb, by an ineffable word thou didst bring Him forth.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Enlighten us by Thy commandments, O Lord, and by Thy high arm grant us Thy peace, O Lover of mankind.*
 
 *Troparion:*
@@ -213,7 +213,7 @@ Having the words of life in thy heart, O wise one, by thine opposition thou dids
 *Theotokion:*
 An unassailable wall, and a haven, and confirmation, and hope, O pure Mother of God, and having thee as a divine armor, we are saved.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Cleanse me, O Savior, for many are mine iniquities; and lead me up from the abyss of evils, I pray Thee: for unto Thee have I cried, and hear me, O God of my salvation!*
 
 *Troparion:*
@@ -228,7 +228,7 @@ Beholding thine unbending mind, immovable as Mount Zion,[^20] the enemy could no
 *Theotokion:*
 Truly thou didst conceive the Divine Word in thy womb, and Him beyond nature didst thou bear, O all-pure one. Make Him merciful through thy prayers, to deliver thy servants from all tribulations.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The Children that came from Judea in Babylon of old, by faith in the Trinity trampled the flame of the furnace, singing: O God of our fathers, blessed art Thou!*
 
 *Troparion:*
@@ -243,7 +243,7 @@ Upon the rock of divine confession thou didst establish thy feet, appearing unsh
 *Theotokion:*
 We have all been delivered from passions and tribulations, and adversities, and multifaceted sicknesses, O Virgin, by thy supplications, O all-pure Mother of God, crying aloud: O God of our fathers, blessed art Thou!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The King of heaven, Whom the angelic hosts hymn, praise ye and exalt Him above all unto all ages!*
 
 *Troparion:*
@@ -255,7 +255,7 @@ Adorned with the beauty of the honorable confession of Christ, the sufferers wor
 *Theotokion:*
 Bow down with sicknesses and fallen, raise me up, O Mother of God, that I may glorify thee unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *We magnify thee, the all-immaculate Mother of Christ our God, whom the Holy Spirit overshadowed.*
 
 *Troparion:*
@@ -300,7 +300,7 @@ A rule of faith and image of meekness, a teacher of abstinence hath the truth of
 *Canon, whose acrostic is: "I sing the glory of great Metrophanes." Tone 6.*[^27]
 
 === LEAF p20 === (Fol. 9v)
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Traversing the deep dryshod with his feet as on dry land, Israel, beholding the pursuer Pharaoh drowned, cried aloud: Let us sing a song of victory unto God!*
 
 *Troparion:*
@@ -315,7 +315,7 @@ Enriched with divine understanding, thou didst gush forth the living word from t
 *Theotokion:*
 The sacred prophetic choir made manifest from afar that thou, O pure one, wast to be the true Parent of God, higher than the Cherubim and all creation.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *There is none holy like Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession.*
 
 *Troparion:*

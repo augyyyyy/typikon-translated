@@ -70,7 +70,7 @@
 | Incense | 80 | Lambadarios | 91 |
 | Introductory Psalm | 80 | Lambaduchos | 91 |
 | Irinika | 80 | Lamplighting Psalms | 91 |
-| Heirmos (*Irmos*) | 80 | Lance or Spear | 91 |
+| Irmos (*Irmos*) | 80 | Lance or Spear | 91 |
 | Isapostolos | 80 | Apodosis (*Leave-taking*) | 91 |
 | *Isodikon | 81 | Lenten Triodion | 91 |
 | Isodos | 81 | Lipsana, ta | 92 |
@@ -172,7 +172,7 @@
 | Profitologion | 115 | Ripidion (Liturgical Fan) | 123 |
 | Introductory Psalm (*Proimiakos Psalmos*) | 115 | Rite | 123 |
 | Rector (*Proistamenos*) | 115 | *Royal Doors (*Royal Door*) | 123 |
-| Prokimenon | 115 | Royal Gate (Holy Doors) | 123 |
+| Prokeimenon | 115 | Royal Gate (Holy Doors) | 123 |
 | Prosphora (*Prosfora*) | 116 | Royal Office | 123 |
 | Veneration / Prostration (*Proskinisis*) | 116 | Rubrics | 124 |
 | Unto the Lord (*Pros Kyrion, Ta*) | 116 | | |

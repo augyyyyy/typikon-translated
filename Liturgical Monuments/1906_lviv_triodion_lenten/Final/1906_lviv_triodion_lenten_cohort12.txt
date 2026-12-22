@@ -14,7 +14,7 @@ O simple, undivided Trinity, consubstantial and of one nature, Lights and Light,
 *Now and ever, and unto ages of ages. Amen. Theotokion:*
 We hymn thee, we bless thee, we worship thee, O Birthgiver of God; for thou didst bear one of the undivided Trinity, Christ God, and thou thyself hast opened heavenly things unto us who dwell upon the earth.
 
-*Ode 8, Tone 6. Heirmos: Him Whom the heavenly hosts glorify:*[^314]
+*Ode 8, Tone 6. Irmos: Him Whom the heavenly hosts glorify:*[^314]
 Emulating Uzziah, O soul, thou hast acquired his leprosy doubled within thyself; for thou thinkest unseemly things and committest lawless deeds: leave what thou hast, and hasten unto repentance.
 
 *Troparion:*
@@ -38,7 +38,7 @@ Unoriginate Father, co-unoriginate Son, gracious Comforter, upright Spirit: Bege
 *Now and ever, and unto ages of ages. Amen. Theotokion:*
 As from the sprinkling of purple dye, O Most Pure One, within thy womb was woven the spiritual purple robe of Emmanuel, His flesh; therefore as truly the Mother of God do we venerate thee.
 
-*Ode 9, Tone 6. Heirmos: Seedless conception:*
+*Ode 9, Tone 6. Irmos: Seedless conception:*
 Christ was tempted; the devil tempted Him, showing stones that they might become bread; he led Him up into a high mountain to see all the kingdoms of the world in an instant: fear the snare, O soul, be sober, pray at every hour unto God!
 
 === LEAF p112 ===
@@ -66,7 +66,7 @@ Preserve thy city, O pure Mother of God; for in thee does it faithfully reign, a
 *To Saint Andrew:*
 Honorable Andrew, most thrice-blessed Father, shepherd of Crete, cease not to pray for those who hymn thee, that we all may be delivered from wrath, affliction, corruption, and boundless transgressions, who faithfully venerate thy memory.
 
-*Then both choirs sing the Heirmos: Seedless conception:*
+*Then both choirs sing the Irmos: Seedless conception:*
 *And the rest of the order of Compline.*
 
 === LEAF p113 ===
@@ -92,7 +92,7 @@ Preserved by the precious Cross of Thy Son, O pure Sovereign Lady, Mother of God
 
 *Psalm 50. Canon from the Menaion, and the Triodion Three-Ode Canon, Tone 2.*
 
-*Ode 3. Heirmos: The desert hath blossomed:*
+*Ode 3. Irmos: The desert hath blossomed:*
 Crucifying voluptuous desires through abstinence, let us be sober in prayers, as it is written, and let us walk in the footsteps of Him Who suffered and put the passions to death.
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
@@ -107,7 +107,7 @@ Habit having taken hold of sin draws me unto complete destruction; but deliver T
 *Theotokion:*
 O Sovereign Lady, who rulest over all creatures, because thou hast borne the Master, free me from the servitude of the deceiver and only adversary.
 
-*Another Ode, same Tone. Heirmos: Establish us:*
+*Another Ode, same Tone. Irmos: Establish us:*
 The tree of the Cross of abstinence has blossomed forth unto the world; embracing it with love, let us enjoy the fullness of fruits of Christ's divine commandments.
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
@@ -122,10 +122,10 @@ Thy birthgiving, O Pure One, was fearful: for God is He Who became incarnate, un
 *Refrain: Glory to Thee, our God, glory to Thee.*
 I hymn the Crucifixion and the piercing of Thy divine ribs, from which I ever draw the drink of immortality, O Christ, and am sanctified.
 
-*Heirmos:*
+*Irmos:*
 Establish us in Thee, O Lord, Who by the Tree didst put sin to death; and plant Thy fear in the hearts of us who hymn Thee.
 
-*Ode 8, Tone 2. Heirmos: Once in Babylon the fiery furnace:*[^317]
+*Ode 8, Tone 2. Irmos: Once in Babylon the fiery furnace:*[^317]
 The furnace of passions inflames my soul, but quench it with the dew of Thy mercy, O Savior, Who didst pour forth streams of dispassion from Thine incorruptible ribs, being crucified, O Benefactor, by reason of Thine abundant condescension.
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
@@ -137,7 +137,7 @@ Having cleansed the purulence of passions from my heart with Thy spear, O Christ
 *Theotokion:*
 Enlighten those held by night in corruption, O Undefiled One, who art the radiant candle and lampstand wherein the Fire of the Godhead made its dwelling: we all honor and bless thy blessed Childbearing.
 
-*Another Ode. Heirmos: In the bush to Moses:*
+*Another Ode. Irmos: In the bush to Moses:*
 Hymn, bless, and exalt throughout all ages Him Who was crucified upon the Tree between the thieves, and pierced with a spear in His life-giving ribs!
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
@@ -159,10 +159,10 @@ O Cross of Christ, who didst guide the thief unto faith, vouchsafe me also by fa
 
 *Let us praise, bless, and worship the Lord, singing and exalting Him throughout all ages.*
 
-*Heirmos:*
+*Irmos:*
 Hymn, bless, and exalt throughout all ages Him Who once on Mount Sinai prefigured in the bush the wonder of the Virgin unto Moses!
 
-*Ode 9, Tone 2. Heirmos: The unoriginate Father:*[^318]
+*Ode 9, Tone 2. Irmos: The unoriginate Father:*[^318]
 The Fast shining brighter than the sun, a grace of many lights, proclaims unto all the rays of the Cross, the radiant gleams of the precious Sufferings, and the saving day of the Resurrection.
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
@@ -174,7 +174,7 @@ Nail my flesh to Thy fear, O Christ, Who didst nail the sin of Adam unto the Cro
 *Theotokion:*
 O Virgin who didst bear the most righteous Judge and only benevolent Christ the Lord: deliver me from the judgment, O Maiden, and from the fire and torment which the enjoyment of sin procures for me.
 
-*Another Ode. Heirmos: Pure and most pure:*
+*Another Ode. Irmos: Pure and most pure:*
 O Thine abundant compassion! For Thou didst endure the Cross, the nails, and the spear, O Lord, for the sake of me who was condemned to corruption; therefore I hymn Thee, O Christ.
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
@@ -189,7 +189,7 @@ Rejoice, propitiation of the world, O Mother of God, unto whom we sinners fleein
 *Refrain: Glory to Thee, our God, glory to Thee.*
 Strengthening me also by Thy Cross, O Lord, grant me to complete the choir of the fasts, easily finishing its course.
 
-*Heirmos:*
+*Irmos:*
 Pure and most pure Mother and Virgin: in songs of hymns let all the faithful piously magnify thee as the Mother of God!
 
 *Photagogicon.*
@@ -353,7 +353,7 @@ For the Lord gives wisdom, and from His face come knowledge and understanding; a
 
 *We make at each troparion 3 metanias, saying also the verse:*
 *Troparion:*
-*Ode 1, Tone 6. Heirmos, twice: A helper and a protector:*
+*Ode 1, Tone 6. Irmos, twice: A helper and a protector:*
 From my youth, O Christ, have I transgressed Thy commandments; completely passionate and careless, I have passed my life in sloth; therefore I cry unto Thee, O Savior: at least at the end, save me!
 
 *Troparion:*

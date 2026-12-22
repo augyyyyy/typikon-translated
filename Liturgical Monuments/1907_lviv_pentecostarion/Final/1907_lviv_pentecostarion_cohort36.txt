@@ -19,7 +19,7 @@ Those who were paralyzed found the all-healing cure of the paralytic, yet being 
 *Glory... both now and for ever and unto ages of ages. Amen. The same.*
 
 *Then: Having beheld the Resurrection of Christ... Psalm 50. Then:*
-*The Canon of the Paralytic, with the heirmoi, to 8; and of the Menaion, to 6.*[^592]
+*The Canon of the Paralytic, with the irmoi, to 8; and of the Menaion, to 6.*[^592]
 *The Kontakion and Exapostilarion of the Paralytic.*
 
 *At the Praises, we set 6 verses, and we sing the following stichera from the Octoechos.*
@@ -64,7 +64,7 @@ Jesus went up to Jerusalem, to the Sheep Pool, called Bethesda in Hebrew, having
 *On Monday of the Fourth Week after Pascha, the Triode, whose acrostic is: Anestē ho Sōtēr, that is:*[^595]
 *The Savior is Risen.*
 
-*Tone 3. Ode 1. Heirmos:*
+*Tone 3. Ode 1. Irmos:*
 Israel of old passed through the sea divided by the rod as through a wilderness, and manifestly prepared paths in the likeness of the Cross; therefore let us sing in praise unto our marvelous God, for He has been glorified!
 
 *A. Troparion:*
@@ -82,7 +82,7 @@ Why seek ye the Living among the dead? said the radiant Angel appearing of old t
 *S. Theotokion:*
 Beholding Him Who was ineffably incarnate from thy most pure blood, O Theotokos, and Who willingly accepted death in the flesh for our sake, risen from the tomb, thou didst magnify Him, glorifying Him with joy!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Babylonian furnace did not burn the Children, nor did the fire of the Godhead consume the Virgin; therefore with the Children let us, the faithful, cry aloud: Bless the Lord, all ye works of the Lord!
 
 *T. Troparion:*
@@ -99,7 +99,7 @@ The Lord has arisen! Let us all cry aloud, and clap our hands with faith, and fo
 *S. Theotokion:*
 Thou didst conceive, O All-immaculate One, Him Who upholds all things, and gavest birth to Him in the flesh, Who led death captive by His three-day death: Him do thou entreat to put to death the passions of my soul, and to save me!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Her that was prefigured upon Sinai in the bush and in the fire unto Moses the Lawgiver, and that conceived the Fire of the Godhead unburnt in her womb, the all-radiant and unquenchable lamp, the true Theotokos, honoring her in hymns we magnify!
 
 *Ō. Troparion:*
@@ -192,7 +192,7 @@ Those who were paralyzed found the all-healing cure of the paralytic, yet being 
 *Glory... both now and for ever and unto ages of ages. Amen. The same.*
 
 *Having beheld the Resurrection of Christ... Psalm 50.*
-*The Canon of the Paralytic, with the heirmos, to 8; and of the Menaion, to 6.*
+*The Canon of the Paralytic, with the irmos, to 8; and of the Menaion, to 6.*
 *The Kontakion and Exapostilarion of the Paralytic.*
 
 *At the Praises, we set 6 verses, repeating the first.*
@@ -239,7 +239,7 @@ steps down before me and receives healing, while I lie ailing! And straightway t
 *On Tuesday of the Paralytic, the Triode, whose acrostic is: Psalmōdia Iōsēph, that is:*[^605]
 *The Psalmody of Joseph.*
 
-*Tone 3. Ode 2. Heirmos:*[^606]
+*Tone 3. Ode 2. Irmos:*[^606]
 As the shower upon the herb, and as the frost upon the grass, so let my words come down upon the earth!
 
 *Ps. Troparion:*
@@ -259,7 +259,7 @@ Hastening to anoint Thee, the women went unto the tomb; and seeing Him risen, th
 *Ō. Theotokion:*
 As a morning Sun, bearing Him upon thine arm, O Virgin, thou hast shone forth upon us who are in darkness!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 God, Who is unceasingly glorified in the highest by Angels, let the heavens of heavens, the earth, and the mountains, and the hills, and the abyss, and all the human race bless in hymns as Creator and Deliverer, and exalt Him above all unto all ages!
 
 *D. Troparion:*
@@ -277,7 +277,7 @@ O all-devouring hades, where is thy sting? Where is thy victory, O death? Thou h
 *I. Theotokion:*
 That God might deify humanity, He became man of thee, O all-immaculate, pure Maiden: Whom thou didst behold, more beautiful than all, come forth from the tomb as Conqueror of hades, and thou wast filled with joy!
 
-*Ode 9. Heirmos:*[^607]
+*Ode 9. Irmos:*[^607]
 Upon Mount Sinai Moses beheld thee in the bush, having conceived the Fire of the Godhead unburnt in thy womb; and Daniel beheld thee as the unhewn mountain; a budded rod, cried Isaiah, from the root of Jesse!
 
 *Ō. Troparion:*

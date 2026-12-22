@@ -5,7 +5,7 @@
 *Both now... Theotokion:*
 Truly did the venerable one of God foresee thee, that thou dost ever assist the people living in the world: we pray thee, O Sovereign Lady, help us also who are infirm, that being girded with strength through thee, we may be able to bless the Lord unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *A stone cut out without hands from an uncut mountain, O Virgin, was Christ the cornerstone, Who joined the disparate natures together; therefore, rejoicing, we magnify thee, O Theotokos!*[^688]
 
 *Troparia:*
@@ -128,8 +128,8 @@ As the only blessed one among women, and the praise and adornment of Adam, an un
 *After Psalm 50, Sticheron: Standing before the throne of the Thrice-Radiant Godhead... seek at "Lord, I have cried."*
 
 *(Ornamental divider band)*
-*Canon of the Theotokos, with the Heirmos, to 6; and of the Venerable Ones, to 8.*[^709]
-*Tone 8. Ode 1. Heirmos:*
+*Canon of the Theotokos, with the Irmos, to 6; and of the Venerable Ones, to 8.*[^709]
+*Tone 8. Ode 1. Irmos:*
 *Traversing the water as dry land, and fleeing from the malice of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!*[^710]
 
 *Troparia:*
@@ -152,7 +152,7 @@ O Venerable Silvanus, lover of purity and keeper of the gardens, who by prayer d
 *Both now... Theotokion:*
 Surrounded by many thieves, I am ever insensible, and enemies rob me of the fruit of repentance: but by thy vigilant prayer and untold goodness, O Mother of God, deliver me, I pray!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Lord, Supreme Creator of the celestial firmament and Builder of the Church: do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind!*
 
 *Troparia:*
@@ -181,7 +181,7 @@ Who is able to praise the pure life and labors of the venerable Pechersk fathers
 *Glory... Both now... Theotokion:*
 Being the fountain of tender-heartedness, account us worthy of mercy, O Theotokos; look down upon a people that has sinned, manifest thy power as ever; for putting our trust in thee, we cry aloud unto thee: Rejoice! even as once did Gabriel, the supreme commander of the bodiless powers!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Godhead!*[^721]
 
 *Troparia:*
@@ -207,7 +207,7 @@ Glory to thee, O pure boast of the Orthodox; for the human race glorifies thee t
 *(Left page — Folio 140 verso, running header: SERVICE TO THE VENERABLE FATHERS OF THE CAVES)*
 ...and falling down cries aloud: For thy glory, O Theotokos, has stretched forth unto all for salvation!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Enlighten us by Thy commandments, O Lord, and by Thy high arm grant Thy peace unto us, O Lover of mankind!*[^728]
 
 *Troparia:*
@@ -230,7 +230,7 @@ I have fallen into the hands of spiritual enemies, and am bound by them with hea
 I am bound with many cords of passions, and have no hope of release: but have mercy on me, as the Mother of the Most High God, and loose me from them; for after God, Thou alone art able to loose sinful bonds!
 
 *(Right page — Folio 141 recto, running header: IN THE FAR CAVE)*
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will pour out my prayer unto the Lord, and unto Him will I proclaim my sorrows, for my soul is filled with evils, and my life has drawn near unto hades, and like Jonah I pray: Lead me up from corruption, O God!*[^735]
 
 *Troparia:*
@@ -262,7 +262,7 @@ Chosen from all generations, holy venerable favorites of God of the Caves, havin
 *Ikos:*
 Who is able to praise Thy saints one by one, O Good One? For they are multiplied more than the sand; but do Thou Thyself, O Master Christ, Who numberest the multitude of the stars, and callest them all by their names, receive all their supplications for us, and manifest Thy compassions upon Thy people; for we know that they have great boldness before Thy majesty, and intercede unto Thee as our constant prayerful advocates for our souls!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The youths coming from Judea in Babylon once by faith in the Trinity trampled down the flame of the furnace, singing: O God of our fathers, blessed art Thou!*[^741]
 
 *Troparia:*
@@ -287,7 +287,7 @@ Glorify with glory those who glorify Thy saints, O all-good Trinity, which Thou 
 *Both now... Theotokion:*
 O Mother and Queen full of joy, make those who bring joyful hymns unto thee worthy of eternal joys, and open the gates of paradise unto the whole Christian race that ever sings unto thee: Blessed art thou, O Theotokos!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The King of heaven, Whom the angelic hosts hymn: praise and supremely exalt Him unto all ages!*[^747]
 
 *Troparia:*
@@ -312,7 +312,7 @@ Traversing the enclosure of the holy cave in mind, I behold upon its firmament a
 *Both now... Theotokion:*
 Driven by the dragon that rules the world, I have fled unto thine enclosure, O pure one: protect me therefore beneath the shelter of thy mercy, and deliver me from that beast, that being saved, I may supremely exalt thee, the Mother of God, unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Truly do we confess thee as the Theotokos, saved through thee, O pure Virgin, with the bodiless choirs magnifying thee!*[^751]
 
 *Troparia:*
@@ -474,7 +474,7 @@ O Venerable Father, into all the earth has gone forth the proclamation of thy co
 
 *(Right page — Folio 146 recto, running header: COMMON SERVICE TO A VENERABLE MONK)*
 *If thou celebrate with the Polyeleos: Canon of the Theotokos to 4; and of the Saint to 8.*
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 *Traversing the water as dry land, and fleeing from the malice of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!*[^777]
 
 *Troparia:*
@@ -490,7 +490,7 @@ A good conscience thou didst possess, and a heart's eye looking unto God; theref
 *Both now... Theotokion:*
 Assuage the passions of my flesh, and the improper movements of my mind, I pray thee, O all-pure Virgin, and correct me who have gone astray in mind!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thou art the confirmation of those that flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee!*[^779]
 
 *Troparia:*

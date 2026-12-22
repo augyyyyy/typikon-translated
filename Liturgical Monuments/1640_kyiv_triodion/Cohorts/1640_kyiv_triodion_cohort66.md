@@ -2,7 +2,7 @@
 *(fol. 638)*
 ...heal my soul, O my Christ, pouring out Thy mercy, even as for him who fell into the hands of thieves![^1775]
 
-*Heirmos:* Thee Who beyond nature in the flesh didst conceive in the womb the Word Who shone forth timelessly from the Father, in unceasing hymns we, the faithful, magnify![^1776]
+*Irmos:* Thee Who beyond nature in the flesh didst conceive in the womb the Word Who shone forth timelessly from the Father, in unceasing hymns we, the faithful, magnify![^1776]
 
 *Then the Exapostilarion, Tone...*
 
@@ -133,7 +133,7 @@ Let us hymn the all-holy Tree of the Cross, ever worshipping Thine utter goodnes
 The undefiled Ewe, beholding the Shepherd lifted up upon the Tree, weeping cried aloud with a mother's grief: O Son, an ungrateful people has condemned Thee unto death, in return for Thy spreading a cloud for their passage! Woe is me, who was once great and now am childless! But arise, and be the Sun of all, glorifying Thyself in holy earthborn men![^1807]
 
 *Triodion by Lord Joseph, Tone 8.*
-*Ode 3. Heirmos: "O Maker of the vault of heaven" (Не́бномꙋ крꙋ́гꙋ):*[^1808]
+*Ode 3. Irmos: "O Maker of the vault of heaven" (Не́бномꙋ крꙋ́гꙋ):*[^1808]
 *Troparion:* Condemning enmity, Thou didst stretch out Thy hands upon the Cross, O righteous Judge: Now therefore save me, the prodigal, who am condemned by transgressions, O Savior, who have embittered Thee, the longsuffering One!
 
 *Troparion:* I have desired a brutish life producing passions; I have departed from Thy commandments, O all-good Savior, enslaved by foreign and unclean citizens: But now receive me turning back, and save me!
@@ -143,7 +143,7 @@ The undefiled Ewe, beholding the Shepherd lifted up upon the Tree, weeping cried
 *Theotokion:*
 Saving door unto God, bridge for Christians, protectress, O all-pure Sovereign Lady! Guide me who am surrounded by the sorrows of life and mistreated, O Maiden!
 
-*Another Canon [Theodore], Tone 2. Ode 3. Heirmos: "My barren mind" (Непло́днаго ми ꙋ҆ма̀):*[^1809]
+*Another Canon [Theodore], Tone 2. Ode 3. Irmos: "My barren mind" (Непло́днаго ми ꙋ҆ма̀):*[^1809]
 *Troparion:* Through the compassions of Thy tender mercies, having ascended the Cross, Thou hast drawn me out from the pit of passions, and hast exalted me, O Christ, unto heavenly realms.
 
 *Troparion:* Thou didst stretch out Thy palms upon the Cross, O Jesus, and didst gather Thy nations that were far off from Thee, to stand near unto Thy dominion.
@@ -160,7 +160,7 @@ Who among the earthborn can worthily praise thee, O Virgin Mother? For among wom
 
 *Katavasia: "Show my barren mind to be fruitful, O God, Husbandman of souls and Planter of good things, by Thy tender mercy!"*[^1811]
 
-*Triodion [Theodore], Tone 2. Ode 8. Heirmos: "Seven times as much" (Се́дмъ седми́цею):*[^1812]
+*Triodion [Theodore], Tone 2. Ode 8. Irmos: "Seven times as much" (Се́дмъ седми́цею):*[^1812]
 *Troparion:* Looking upon me with Thine unslumbering eye, have compassion on me who am possessed by the slumber of despondency, and who serve sleep upon the pleasurable bed of passions, O Thou Who didst bow Thy head upon the Cross, and willingly fell asleep, and didst dispel the darkness of sin, O Christ, being the Light of righteousness!
 
 *Troparion:* Adorned with enriching gifts from baptism, I loved evil servitude, and I, wretched one, became a stranger to virtues, having departed into a far country of malice: Therefore turn me back and receive me, O Savior, protecting me by Thy Cross unto all ages!

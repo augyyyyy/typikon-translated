@@ -23,7 +23,7 @@ from the dead, Thou didst raise with Thyself them that have acknowledged Thee as
 
 *Twice. Glory... Both now... Theotokion:* Thee who didst mediate salvation for our race, we hymn, O Virgin Birthgiver of God; for having accepted the suffering of the Cross in the flesh assumed from thee, thy Son and our God has delivered us from corruption, as the Lover of mankind.
 
-*Canon to the Holy and Life-Originating Trinity, Tone 3. Ode 1. Heirmos: He Who of old gathered the waters...[^73]*
+*Canon to the Holy and Life-Originating Trinity, Tone 3. Ode 1. Irmos: He Who of old gathered the waters...[^73]*
 
 *Troparion:* Incomprehensible sole Sovereign Dominion, unoriginate, eternal, all-seeing God: make us worthy of the thrice-radiant shining of Thy glory, that angels and men may now magnify Thee and unceasingly hymn Thee with thrice-holy songs from angelic mouths.
 
@@ -36,7 +36,7 @@ the assemblies of mankind, and faithfully glorify Thee with faithful mouths.
 
 *Theotokion:* As Lover of mankind by nature, having assumed human nature, God the Word, the all-beginning Trinity, light of sole origin, glorified everywhere in the one Godhead, revealed Himself in thee who didst bear Him, O undefiled Virgin.
 
-*Ode 3. Heirmos: He Who from non-being...*
+*Ode 3. Irmos: He Who from non-being...*
 He Who of old commanded the universe to be established from non-being, having instructed us typologically, prefigured the Trinitarian hypostasis of the sole Godhead, the Sovereign Dominion.
 
 *Troparion:* Corruptible nature of earth hymns Thee, the one thrice-radiant ineffable Creator, crying aloud: O Master, deliver me who am wholly afflicted!
@@ -52,7 +52,7 @@ those who glorify Thy dominion, as Thou alone art merciful, knowing the weakness
 
 *Twice. Glory... Both now... Theotokion:* The incomprehensible, uncircumscribed, and consubstantial Word of the invisible Father, thou didst mystically contain within thy womb; through thy birthgiving we have known how to glorify in the world the one and undivided Godhead of the Trinity; therefore with thanksgiving we cry unto thee: Rejoice, full of grace, the Lord is with thee!
 
-*Ode 4. Heirmos: Thou hast placed toward us...[^75]*
+*Ode 4. Irmos: Thou hast placed toward us...[^75]*
 *Troparion:* A twofold-numbered shoot from the Father as from a root, the Son sprouted forth, and the upright Spirit; undivided sproutings planted by God and flowers equal in power, as three-hypostatic divine luminaries.
 
 *Troparion:* The assemblies of noetic beings unceasingly hymn Thee, the uncircumscribed God; with them we also glorify Thee, saying: O supersubstantial Trinity, preserve Thy servants, as Thou art merciful!
@@ -61,7 +61,7 @@ those who glorify Thy dominion, as Thou alone art merciful, knowing the weakness
 
 *Theotokion:* Look down upon me who am infirm, O undefiled one, and destroy my grievous and incurable passions, that I may magnify thee who hast magnified all mankind.
 
-*Ode 5. Heirmos: As Isaiah saw...*
+*Ode 5. Irmos: As Isaiah saw...*
 As Isaiah saw typologically God upon a throne high and lifted up, receiving gifts of glory from angels, "O wretched me!" he cried aloud: "I have foreseen God becoming incarnate, the unwaning Light, ruling over the world!"
 
 === LEAF p65 ===
@@ -71,7 +71,7 @@ As Isaiah saw typologically God upon a throne high and lifted up, receiving gift
 
 *Theotokion:* O light-bearing bridal chamber of God, having come forth from the pure Virgin, we hymn with love and bless Christ Who was born of thee in two essences and wills, One of the Trinity unto glory.
 
-*Ode 6. Heirmos: The abyssal...[^76]*
+*Ode 6. Irmos: The abyssal...[^76]*
 *Troparion:* Abraham, being a stranger, was made worthy typologically to receive God in three hypostases under the forms of men.
 
 *Troparion:* Direct the hands of Thy servants toward the unapproachable Light, O Trinity, unwaning Sun; and grant the illumination of Thy glory unto our souls, as far as it is possible to behold Thine ineffable glory.
@@ -87,14 +87,14 @@ ray of the Godhead, all may glorify thee, the all-hymned Lady.
 
 *Glory... Both now... Theotokion:* Grant me sighing, O Lady, as unto the publican, and tears as unto the harlot, that offering these unto thee, I may cry aloud: Have mercy on me, O all-merciful one, and drive away my affliction by thy goodness, and grant me showers of compunction; for unto thee have I fled, O all-merciful one!
 
-*Ode 7. Heirmos: As of old...*
+*Ode 7. Irmos: As of old...*
 *Troparion:* Show me to be a temple of Thy thrice-radiant and all-luminous Godhead, O Master, free from evil sinful darkening and passions, O Light-giver, truly with us: Blessed art Thou!
 
 *Troparion:* We proclaim the one radiance of the Godhead in three hypostases, of the Father, and of the Son, and of the Holy Spirit, in undivided properties: Blessed art Thou!
 
 *Theotokion:* Thou didst appear upon earth, having become man, the Creator of all, in a manner befitting God, having come forth from the pure Virgin, from her most pure womb, and Thou hast deified us: Blessed, O all-pure one, is the fruit of thy womb!
 
-*Ode 8. Heirmos: Incomparably...*
+*Ode 8. Irmos: Incomparably...*
 *Troparion:* From the unoriginate Father as from a root, the Word and the Spirit, being co-unoriginate, having appeared as the sproutings of the supersubstantial divine Origin, reveal the Trinity: one glory and power,
 
 === LEAF p67 ===
@@ -104,7 +104,7 @@ which we hymn and glorify unto all ages.
 
 *Theotokion:* The foretold prophetic riddles, having seen thy giving birth from afar, glorify Thee, O Birthgiver of God; for without seed, beyond nature, Thou didst give birth, O Lady; and in harmony we hymn Him, glorifying the Lord Who was born of Thee.
 
-*Ode 9. Heirmos: A new marvel...[^78]*
+*Ode 9. Irmos: A new marvel...[^78]*
 *Troparion:* Beholding the thrice-radiant glory, the God-beholding bodiless ranks, as they soar with wings desiring the heights, and as they fan around the unapproachable Light, cry unceasingly; with them we also glorify in harmony: O sole Trinity, we glorify Thee!
 
 *Troparion:* With unchanging love, having received from Thee upon earth an intelligent and rational soul, hymning Thee, O Master, God Almighty, one essential nature in truth, and in three persons: as many as praise Thee, preserve this soul from the whole heart, O Merciful One, as Thou art almighty!
@@ -157,7 +157,7 @@ every creature: let us serve Him, for He is God, even as the Father and the Word
 *Psalm 50.*
 *Singing one by one, or as the superior commands to do, with refrains.*
 
-*On Sunday, Canon of the Resurrection, Tone 3. Ode 1. Heirmos:*
+*On Sunday, Canon of the Resurrection, Tone 3. Ode 1. Irmos:*
 He Who of old by divine beckoning gathered the waters into one gathering, and divided the sea for the people of Israel: He is our God, most glorious; unto Him alone let us sing, for He is glorified!
 
 *Troparion:* Having condemned the earth to bring forth thorns unto the transgressor in sweat, this our God in the flesh received a crown of thorns from the hand of lawless men; and having dissolved the curse, He glorified it.

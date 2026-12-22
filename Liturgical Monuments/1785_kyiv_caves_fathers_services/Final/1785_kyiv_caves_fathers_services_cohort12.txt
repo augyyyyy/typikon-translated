@@ -64,7 +64,7 @@ O all-pure Sovereign Lady, more honorable than all creation, turn not thy face a
 *Come, ye assemblies of feast-lovers... (Seek at Vespers on "Lord, I have cried").*
 *(Ornamental vignette)*
 *Canon to the Venerable One, Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Come, O ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He brought out of the bondage of Egypt; for He is glorified![^514]
 *Troparia:*
 Come, O ye peoples, let us offer praise unto God, Who glorifies His pleased one and showed him forth unconquered in all temptations, and let us sing unto Him a hymn: for He is gloriously glorified!
@@ -76,7 +76,7 @@ Saved from death by the hand of God, thou didst come unto Kyiv, unto Predslava, 
 For a certain time thou didst hide thyself for fear, O venerable one, displaying human weakness in thyself, until the Lord hid thee as a luminary, for an example unto all who endure the narrow way, which thou didst preserve pure through many temptations, singing: O my God, be Thou gloriously glorified in my weak flesh!
 *Both now... Theotokion:*
 O Queen who canst do all things through God, speedily stand before those who offer supplication unto thee, and behold how many murderers of souls have risen up against us; destroy them utterly with the arrows of thy power, that we may unceasingly cry unto thee: for thy name is gloriously glorified, great and terrible unto our enemies!
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies: for my spirit hath rejoiced in singing: There is none holy as our God, and there is none righteous beside Thee, O Lord![^517]
 *Troparia:*
 Having established the senses of thy soul upon the firm rock of faith, thou didst go into captivity, having hope in Jesus alone, Who endured the most grievous wounds and the Cross, that He would deliver thee from the snare of the fowler; therefore in every place thou didst sing: There is none righteous beside Thee, O Lord!
@@ -96,7 +96,7 @@ Beholding me caught by the enemy with the snares of grievous transgressions, and
 The wanton woman, ever burned with the fire of thy beauty, hastened unto evil counsel: for she reasoned that if she bought thee with a price from him who captured thee, she could easily incline thee unto her will; but thou, O venerable one, having the fear of God in thy heart, didst unceasingly cry out: Save me, O God, from such madness, and unto Thee my Master do I flee!
 *Glory... Both now... Theotokion:*
 Having received the Divine Fire unconsumed into thy most pure womb, sprinkle me who am burned with the fire of passions with at least a drop of thy grace, O Lady, that unceasingly I may sing: Save me, for unto thee my Sovereign Lady do I flee!
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou hast come from the Virgin, neither an ambassador nor an angel, but the Lord Himself incarnate, and Thou hast saved me, whole man; therefore I cry unto Thee: Glory to Thy power, O Lord![^520]
 *Troparia:*
 The woman, burned with passion, having gone unto him who captured thee, O blessed one, gave a price for thee, and taking thee, loosed thy chains, desiring to bind thy soul with sinful bonds; but thou, guarding thyself with the Cross, didst enter into her house, remembering after the manner of the Psalm: Yea, though I walk through the midst of the shadow of death, I will fear no evils, for God is with me; unto Whose power be glory![^521]
@@ -109,7 +109,7 @@ Behold another Joseph, O brethren: for even as he left his garments in the hand 
 Finding another Egyptian, the enemy attempted to ensnare the blessed one: for he could not bear to look upon the purity of his heart nor the beauty of his face, at which the angels also marveled, crying: Glory to Thy power, O Lord!
 *Both now... Theotokion:*
 Desiring thy beauty, the supreme King, by the counsel of the Father and the overshadowing of the All-Holy Spirit, came down as rain upon the fleece into thy most pure womb, O Virgin; raise up again the fallen beauty of my mind, O Sovereign Lady, that I may unceasingly sing unto thee: Glory to thy power, O Lady Birthgiver of God!
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O Lord, Giver of light and Creator of the ages, guide us in the light of Thy commandments: for beside Thee we know no other God![^523]
 *Troparia:*
 The senseless woman, unable to deprive thee of the mental light, strove to take away the sensible light, O venerable one: therefore she cast thee into a dark prison, where she tormented thee with hunger and thirst; but thou didst cry out: O my God, forsake me not, for beside Thee I know no other!
@@ -123,7 +123,7 @@ Thou didst seek not corruptible dominion, but to rule over the passions of the f
 Thou didst laugh at the madness of the wanton woman, when she commanded her servants to lead thee around in glory through the streets and to magnify thee as their master; but with a loud voice thou didst utter words of chastity: "In vain does he labor who commanded you to do this, for beside God I will know nothing!"
 *Both now... Theotokion:*
 Put to shame the enemy who rejoices that he hath ensnared me, O Lady, and gladden us who are distressed in the tempest of worldly turmoil, and grant us help to reach the calm haven of thy protection: for beside thee we know no other helper in sorrow!
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Wallowing in the abyss of sin, I call upon the fathomless abyss of Thy compassion: Lead me up from corruption, O God![^525]
 *Troparia:*
 Thou didst not sink into the abyss of passions, nor didst thou dip thy wounds into defilements, O venerable one; therefore, guided by God, a monk secretly clothed thee in the angelic habit, and taught thee how to keep it spotless, and neither to fear terror nor to turn thy back unto enemies: for God is He Who delivers His servants from corruption![^526]
@@ -139,7 +139,7 @@ The woman, seeing herself put to shame by thee, O father, presented thee unto th
 I stand ever before the merciful Duke, and as a captive I hear judgment against myself, that wanton passions may work upon me whatever they will; having received power over me, they strip me in my senses, and by force continually drag me to commit fornication with them in thought; but before the axe of death cut me down in this world, O pure Mother of the peaceful Heavenly King, drive them away, and deliver me from corruption, O Birthgiver of God!
 *Kontakion, Tone 3:*[^528]
 Seeking on high the one God, thou didst despise all earthly things, and taking no care for thy body, thou didst manfully give thyself over unto torments; hunger, thirst, and bonds, being shut up in prison, thou didst valiantly endure: beatings, the shedding of blood, and the cutting off of thy members for the sake of thy pure virginity thou didst manfully bear;[^529] and standing now with virginal choirs before the All-Holy Trinity, pray that all may be delivered from temptations who cry unto thee: Rejoice, O Moses, our most blessed father!
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The ungodly decree of the lawless tyrant raised a high flame; but Christ spread a spiritual dew upon the godly youths, He Who is blessed and supremely praised![^530]
 *Troparia:*
 Having received the ungodly command from the duke, the wanton woman dragged thee without shame unto defiled mingling, desiring to be satisfied with thy beauty, surpassing in purity, at which the angels also marveled, crying unto Him Who wrought this in thee: Blessed art Thou, O God the Creator!
@@ -154,7 +154,7 @@ The wanton woman, wishing to soften the steadfastness of thy mind, commanded tha
 Receiving grievous beatings and the cutting off of thy members, O holy one, thou wast as dead, lying scarcely alive; but thou didst sever the head of him who stood near, showing him dead and powerless, and didst cry out: Blessed art Thou, O my God, my strength!
 *Both now... Theotokion:*
 Having fallen into grievous misfortunes, I am in no wise able to lift myself up; stretch forth thy strong hand unto me, O Sovereign Lady, and set me again upon my feet, that I may walk in the straight ways of the Lord, crying unto thee: From generation to generation blessed be thy name!
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Unto God, Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew: hymn the Lord, all ye works, and exalt Him unto all ages![^532]
 *Troparia:*
 Dragged into the fiery furnace of lustful sin, thou didst call upon the one God, O blessed one, saying after David: O God, give heed unto my help; and having stepped upon the flame, thou didst remain unconsumed, burning rather the head of the multifaceted enemy, who willed not to sing the Lord unto the ages![^533]
@@ -168,7 +168,7 @@ Having rendered praise unto God Who freed Thee, Thou didst come into the cave un
 Wishing to conceal thy purity, brighter than the sun, O father, thou didst dwell in the dark cave, wherein thou didst adorn it with fasting and all-night standings; therefore God again made known concerning thee how great grace thou hast to assist all in temptations, that His name may be glorified unto the ages!
 *Both now... Theotokion:*
 Thinking to hide the shame of my sin before the all-seeing eye, burned every day with fleshly kindle, I add iniquity unto iniquity; but before my deeds are exposed before the assembly of angels and men, help me, O pure one, to escape such madness, that I may glorify thy name unto the ages!
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Unto God the Word, Who came by ineffable wisdom to renew Adam who by eating had fallen grievously into corruption, and was ineffably incarnate of the Holy Virgin for our sake: with one mind let us, the faithful, magnify Him in songs![^536]
 *Troparia:*
 God the Word, Who came down from God, glorified thee while yet in this life with wonderworking gifts, O holy one: for when a certain brother was warring against wantonness, at the touch of thy staff his passions were deadened, and having received from thee the commandment never to converse with a woman, which he did, he lived the rest of his years in peace, magnifying thee!
@@ -256,7 +256,7 @@ Thy many diseases, O blessed Pimen, became the cause of health for many: being s
 *After Psalm 50, Sticheron: Come, ye choirs of monastics... (Seek at "Lord, I have cried").*
 *(Ornamental headpiece bar)*
 *Canon to the Venerable One, Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 In the deep of old, the overwhelming power laid low the whole Pharaohite army; and the Word incarnate hath abolished all-evil sin: supremely glorified is the Lord, for He is gloriously glorified![^554]
 *Troparia:*
 Held fast by the deep of perplexity, I pray Thee, O Jesus, Deep of Wisdom: elevate my mind, and stir my tongue, to praise the great endurance of Thy pleased one, Pimen!
@@ -269,7 +269,7 @@ Unto me who am drowning in the deep of evils, O Sovereign Lady, stretch forth th
 === LEAF p120 ===
 *(Left page — Folio 115 verso, running header: SERVICE TO THE VENERABLE ONE)*
 ...stretch forth the hand of help, as Thy Son did unto Peter, and guide me unto the haven of salvation!
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The wilderness hath blossomed as a lily, O Lord, the barren church of the nations, by Thy coming, wherein my heart hath been established![^555]
 *Troparia:*
 The Caves Monastery hath blossomed with venerable fathers, even as an orchard with fragrant lilies; in the midst of whom thou also, O venerable one, didst blossom fair by thy stance in life, and after thy falling asleep by incorruption!
@@ -282,7 +282,7 @@ O sweet-scented Flower, all-pure Virgin: drive away the stench of my sin, and sh
 Radiant was thy prayer unto God, O holy one, when the Caves fathers were praying for thy healing, while thou didst ask the Lord for the increase of diseases for thyself, and the supplication of thee alone prevailed over the prayers of all;[^557] we know therefore that even now thy holy prayers can do much!
 *Glory... Both now... Theotokion:*
 A Mother's prayer can do much toward winning the Master's favor; pray Him therefore for us, O Virgin Mother, and make known our sorrow unto Him, that giving ear unto thee, He may be merciful unto us, and having turned sorrow into joy, grant life eternal!
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I hymn Thee, O Lord, for I heard Thy report and was afraid: for Thou comest unto me, seeking me who am gone astray; therefore I glorify Thy great condescension toward me, O Plenteous in mercy![^558]
 *Troparia:*
 Grant us by thy prayers, O venerable father, to sing and glorify God worthily, that we may ever call thee blessed!
@@ -294,7 +294,7 @@ The fathers who were near heard angelic singings at midnight, when they who ente
 Fervently I sing unto thee, O father; I bless thy singing, I magnify thy guilelessness and meekness, I praise thine endurance, I marvel at thine incorruption, and I bow down before thy healing relics!
 *Both now... Theotokion:*
 Save thy hymnographers from eternal weeping, delivering them, O all-hymned Mother: with thy veil wipe away every tear from mine eyes, and account me worthy of eternal joy!
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Having become a mediator between God and men, O Christ God: for through Thee, O Master, we have access from the night of ignorance unto the Father, the Author of Light![^559]
 *Troparia:*
 Through thine intercession, O holy one, preserve from every assault of the enemy the monastery in which thou didst live in a God-pleasing manner, and be a helper unto monastics, for in thy prayers do we hope!
@@ -303,7 +303,7 @@ Be an intercessor for me unto the righteous Judge, O blessed one: for I have bee
 Intercede for salvation for me who am despairing, O blessed one; guide a sinner unto repentance, O venerable one; grant amendment unto the perverse, O father, that I may not be put to shame, trusting in thy prayers!
 *Both now... Theotokion:*
 O Mediatrix before the Creator, all-pure Virgin: cleanse me who am all defiled with sins through thy prayers, for placing all my hope in thee, I shall not be put to shame forever!
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Wallowing in the abyss of sin, I call upon the fathomless abyss of Thy compassion: Lead me up from corruption, O God![^561]
 *Troparia:*
 The whole world lies in the abyss of evils; therefore Thou didst renounce it, that in God Thou mightest please God: account me also worthy to please Him, O pleased one of God!

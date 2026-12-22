@@ -68,7 +68,7 @@ For the sake of the mercy of Thy compassion, O Good One, Thou didst come to save
 
 Fervent Protectress of Christians, pray unceasingly unto thy Son, O Theotokos, to deliver us from every malice and bitterness of the adversary, and to grant us forgiveness wherein we have sinned, for the tender compassion of His mercies, through thy prayers, O Mother Virgin! *Then Psalm 50.*
 
-*Canon of Compunction, Tone 2. Ode 1: Heirmos:*
+*Canon of Compunction, Tone 2. Ode 1: Irmos:*
 
 Taking up the song of Moses, cry aloud, O soul: He was unto me a Helper and Protector for salvation; this is my God, and I will glorify Him (Exodus 15:2)!
 
@@ -88,7 +88,7 @@ Shown forth as mighty against the enemies by divine power, ye cast down their po
 
 O tongs bearing the burning coal which Isaiah once beheld (Isaiah 6:6), burn up the material passions of my heart, O Virgin Mother, and destroy them utterly!
 
-*Another Canon to the Holy Prophet and Forerunner John. Ode 1: Heirmos: Of old He drowned in the deep:*[^217]
+*Another Canon to the Holy Prophet and Forerunner John. Ode 1: Irmos: Of old He drowned in the deep:*[^217]
 
 **[Right Page — Fol. 212r]**
 
@@ -104,7 +104,7 @@ The kinsman of the pure Virgin who bore God incarnate...
 
 **[Left Page — Fol. 212v]**
 
-...thou wast, O blessed Forerunner; therefore we honor and pray thee: living now in thy heavenly temple, make us also temples of the Holy Spirit (1 Corinthians 6:19)! *Ode 3: Heirmos:*[^218]
+...thou wast, O blessed Forerunner; therefore we honor and pray thee: living now in thy heavenly temple, make us also temples of the Holy Spirit (1 Corinthians 6:19)! *Ode 3: Irmos:*[^218]
 
 Make my barren mind fruitful, O God, O Husbandman of souls and Planter of good things by Thy tender mercy!
 
@@ -118,7 +118,7 @@ Having well imitated the sufferings of Christ in divine manners, O venerable pas
 
 That ye might be vouchsafed the everlasting good things in the heavens, O passion-bearers, ye steadfastly endured every temptation of afflictions on earth! *Theotokion:*
 
-In motherly manner thou sucklest the Nourisher of all, and holdest Him in thy arms, O pure one, Who upholds all things by His hand! *Another Heirmos: On the rock [of faith]:*
+In motherly manner thou sucklest the Nourisher of all, and holdest Him in thy arms, O pure one, Who upholds all things by His hand! *Another Irmos: On the rock [of faith]:*
 
 Heal the wounds of my soul, and illumine my mind darkened by slothfulness through thy divine mediation, O Forerunner of the Lord, and deliver me from all hostile assaults, I pray!
 
@@ -132,7 +132,7 @@ Pray that he who built this divine temple unto thee with love may attain unto li
 
 The Forerunner rejoiced while being carried in his mother's womb, and bowed down before the Lord carried in thy womb, O woman full of grace (Luke 1:41, 44); pray Him to deliver us from all affliction!
 
-*Ode 4: Heirmos:*[^219]
+*Ode 4: Irmos:*[^219]
 
 Foreseeing Thy birth from the Virgin, the prophet proclaimed, crying: I heard report of Thee and was afraid, for from the south, from the holy and overshadowed mountain art Thou come, O Christ (Habakkuk 3:2–3)!
 
@@ -158,7 +158,7 @@ Taught by the Spirit, the glorious prophetic choir...
 
 **[Left Page — Fol. 214v]**
 
-...the glorious prophetic choir, in diverse manners prefigured through sacred figures thy mystery that is beyond mind, O Theotokos, the fulfillment whereof we behold from afar. *Another Heirmos: Having come:*
+...the glorious prophetic choir, in diverse manners prefigured through sacred figures thy mystery that is beyond mind, O Theotokos, the fulfillment whereof we behold from afar. *Another Irmos: Having come:*
 
 Unto Him Who bowed down the heavens and mingled with men (Psalm 17:9), thou didst bow down His head with thy right hand, O most rich one; by which keep me, preserving my heart in humility!
 
@@ -174,7 +174,7 @@ Having prepared for thyself a temple unto the Master and King...
 
 Look upon me who am diseased, O all-immaculate one, and loose my grievous and hard-to-heal passions, that I may magnify thee who hast magnified all mankind!
 
-*Ode 5: Heirmos:*
+*Ode 5: Irmos:*
 
 Having driven away the darkness of my soul, O my Savior, illumine me with the light of Thy commandments, O only King of humility!
 
@@ -192,7 +192,7 @@ Having despised earthly and trampled-upon glory...
 
 Severing the mind by faith from the love of the flesh, ye gladly embraced torments, O passion-bearers, being made Christ's own! *Theotokion:*
 
-Daniel in the Spirit beheld thee as a great mountain, O Theotokos, from which was cut without hands the Stone (Daniel 2:34–35, 45) that crushed the idols of the demons. *Another Heirmos: Illumination:*[^221]
+Daniel in the Spirit beheld thee as a great mountain, O Theotokos, from which was cut without hands the Stone (Daniel 2:34–35, 45) that crushed the idols of the demons. *Another Irmos: Illumination:*[^221]
 
 Having baptized Christ in the streams of the Jordan, waters of incorruption, O Forerunner, pray Him to dry up the outpourings of my passions, and grant me to inherit the torrent of delight (Psalm 35:9) and the beautiful rejoicing of the righteous!
 
@@ -208,7 +208,7 @@ Grant me time for repentance, O Benefactor, unto me who have passed all my life 
 
 By the assault and snare of the deceitful one have I been slain; O all-immaculate Lady, revive me, who didst bear, O Theotokos, the Hypostatic Life of all, that I may piously hymn thee, the all-praised one!
 
-*Ode 6: Heirmos:*
+*Ode 6: Irmos:*
 
 I am held fast in the depth of sin, O Savior, and tossed by the tempest in the sea of life...
 
@@ -232,7 +232,7 @@ Drenched with streams of your blood, having your eyes put out, O martyrs, and fr
 
 As a table containing the mystical Bread (John 6:32–51), eating of Whom we hunger no more, O all-praised one, knowing thee to be the Mother and true Nourisher of Christ, the God of all!
 
-*Another Heirmos: Held fast in the abyss of sin:*
+*Another Irmos: Held fast in the abyss of sin:*
 
 Preaching the voice of the Word, ask that He receive the voices of all, and grant forgiveness of sins unto those who praise thee with love!
 
@@ -246,7 +246,7 @@ Slothful slumber holds me fast, sinful sleep weighs down my heart...
 
 **[Left Page — Fol. 217v]**
 
-...by thy vigilant mediation, O most pure one, arouse and save me! *Ode 7: Heirmos:*[^223]
+...by thy vigilant mediation, O most pure one, arouse and save me! *Ode 7: Irmos:*[^223]
 
 Imitating the Cherubim, the Children danced in the furnace, crying: Blessed art Thou, O God, for in truth and judgment hast Thou brought all these things upon us for our sins (Daniel 3:27–28), O Thou Who art all-hymned and glorified unto all ages!
 

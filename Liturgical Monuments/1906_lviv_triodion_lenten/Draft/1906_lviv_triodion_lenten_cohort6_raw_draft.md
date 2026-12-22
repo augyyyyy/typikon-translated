@@ -1,7 +1,7 @@
 === LEAF p51 ===
 *Canon of the Triodion. Work of sir Joseph.*
 
-*Ode 1, Tone 8. Heirmos: "Crossing the water:"*
+*Ode 1, Tone 8. Irmos: "Crossing the water:"*
 
 The divine time of abstinence has shone forth upon all, the illumination of repentance, taking away the darkness of transgressions; let us receive it with an eager heart.
 
@@ -15,9 +15,9 @@ Principalities, Authorities, and Cherubim, and all ye Powers, pray that we may c
 
 Holy Virgin, sole protection of the faithful, grant thy prayer as a helper unto all during the time of fasting, who know thee as the pure Mother of God.
 
-*Heirmos: "Crossing the water:"*
+*Irmos: "Crossing the water:"*
 
-*Ode 3. Heirmos: "Of the heavenly vault:"*
+*Ode 3. Irmos: "Of the heavenly vault:"*
 
 Let us flee all-destroying passions of the soul by the bestowal of the fast, and let us show forth fruits of compunction, having formerly provoked the tender-hearted God by our sins.
 
@@ -31,12 +31,12 @@ O divinely speaking Prophets, God-beholding Martyrs, and divine disciples of the
 
 As thou art the cause of all good things, O Sovereign Lady, we all diligently entreat thee: that through thy mediation we may enter together into the fasting struggle, and that a saving end may be granted unto it.
 
-*Heirmos:*
+*Irmos:*
 *Creator of the vault of heaven, O Lord, and Builder of the Church: do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind.*
 
 *Then the Sessional hymn of the Menaion, and the Stavrotheotokion.*
 
-*Ode 4. Heirmos: "I heard, O Lord, of Thy dispensation:"*
+*Ode 4. Irmos: "I heard, O Lord, of Thy dispensation:"*
 
 As the dawn leaning down, the grace of fasting now sets before us the season of repentance, releasing the darkness of debts.
 
@@ -50,10 +50,10 @@ Heavenly Angels, entreat the Giver of grace that He may receive our contrite rep
 
 Pure mercy seat of sinners, holy Sovereign Lady, through thy mediation tear up the handwriting of my transgressions.[^132]
 
-*Heirmos:*
+*Irmos:*
 *I heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and I glorified Thy Godhead.*
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Why hast Thou cast me off from Thy presence, O Light unwaning, and alien darkness has covered me, the wretched one? But turn me back, and guide my paths unto the light of Thy commandments, I pray Thee.*
 
 Making the present day the beginning of purity of life, let us, the faithful, eagerly prepare ourselves for ascetic struggles, offering bodily afflictions and spiritual fruitfulness unto the Master of all.
@@ -69,7 +69,7 @@ Desiring to enter through the door of fasting, we pray thee, O Door of God, to e
 
 *Then the Triodion of sir Joseph.*
 
-*Ode 5, Tone 6. Heirmos: "With Thy divine light, O Good One:"*
+*Ode 5, Tone 6. Irmos: "With Thy divine light, O Good One:"*
 
 Having nailed Thy hands to the Cross, pierced in the ribs with a spear, O Lover of mankind, Thou didst tear up the handwriting of fallen Adam; therefore, O Giver of life, we glorify Thee with hymns.[^134]
 
@@ -85,7 +85,7 @@ Fasting, tears, prayer, and a humble disposition let us offer unto Him Who humbl
 
 With thy radiant beamings, O good Sovereign Lady of the world, drive away the darkness of my soul and the night of my sin, that I may eagerly hymn and bless thee.
 
-*Another canon, Tone 8. Heirmos: "Why hast Thou cast me off:"*
+*Another canon, Tone 8. Irmos: "Why hast Thou cast me off:"*
 
 I worship Thy Cross, O Lord, Lover of mankind, whereby Thou didst save me, and I hymn Thy saving and divine Passions, O Master, through which I was delivered from painful passions, O Word, passing across unharmed unto life.
 
@@ -103,9 +103,9 @@ Thou art the hope of the ends of the earth, the joy of thy servants, O pure Virg
 
 Make straight Thy right path, O Lord, for all Thy servants who honor it with love, establish the course of the fast, and account us worthy of being led unto what is better in Thy holy kingdom.
 
-*Heirmos: "Why hast Thou cast me off:"*
+*Irmos: "Why hast Thou cast me off:"*
 
-*Ode 6. Heirmos: "Cleanse me, O Savior:"*
+*Ode 6. Irmos: "Cleanse me, O Savior:"*
 
 Having fasted, the Redeemer determined the present time for us as a purifier of the defilements of the soul; let us the faithful draw near with a fervent heart, that we may receive remission.
 
@@ -120,13 +120,13 @@ By the entreaties of Thy heralds, and prophets, martyrs, and Thine Apostles, ven
 
 O pure one, who alone didst establish the weak state of human nature by thy divine Childbearing, appear as a helper unto me as I enter into the divine course of the fast.
 
-*Heirmos:*
+*Irmos:*
 *Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee: for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation.*
 
 *Kontakion of the Saint.*
 *If the Saint has no kontakion, we say the Martyrion of the Tone.*
 
-*Ode 7. Heirmos: "The Hebrew children in the furnace:"*
+*Ode 7. Irmos: "The Hebrew children in the furnace:"*
 
 Of old Elijah was carried upon a fiery chariot, having been enlightened by fasting, O my soul; emulating him, put to death the lusts of the flesh by abstinence.[^136]
 
@@ -140,10 +140,10 @@ Fasting, having fenced about the Children, preserved them unconsumed by the fire
 
 O only Help of men, be a helper unto us thy servants in the time of abstinence, that pleasing God through repentance, we may receive the heavenly kingdom.
 
-*Heirmos:*
+*Irmos:*
 *The Hebrew Children in the furnace boldly trod down the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages.*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The Chaldean tyrant furiously kindled the furnace sevenfold for the godly; but seeing them saved by a superior power, he cried aloud unto the Creator and Redeemer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages.*
 
 Let us eagerly kindle the furnace of repentance, and let us burn therein all bodily pleasures; and that we may not experience the future fire, let us ask of Him Who is rich in mercy, crying aloud: Ye priests, bless; ye people, supremely exalt Him unto all ages.
@@ -157,7 +157,7 @@ Ranks of Angels, gathering of martyrs, holy choir of divine Apostles, assembly o
 All-pure Birthgiver of God, unto thee we flee: have compassion on us through thy good prayer, and grant Thy Son and Lord to be well-reconciled unto all of us in the season of the fast now being introduced, unto the salvation of the faithful who hymn thee unto all ages.
 
 === LEAF p54 ===
-*Triodion. Heirmos: "For the laws of the fathers:"*
+*Triodion. Irmos: "For the laws of the fathers:"*
 
 Having not kept our paternal inheritance, we have been enslaved unto sinful laws; but stretching forth Thy palms upon the divine Cross, Thou didst grant freedom unto them all: have mercy on us, O Merciful One, who come unto Thee with faith in these holy days, supremely exalting Thee unto all ages.
 
@@ -173,7 +173,7 @@ Having cast away the law of fasting, we slipped into the abyss of sin, and have 
 
 Restoration of the falling, mediatress for sinners, refreshment of strangers, consolation of the afflicted, O most holy Virgin: dissolve the sorrow of my soul, O pure one, and pray that consolation from on high be given me from God, as I eagerly hymn and supremely exalt thee unto all ages.
 
-*Another canon. Heirmos: "Angels and heavens:"*
+*Another canon. Irmos: "Angels and heavens:"*
 
 Seeing Thee nailed in the flesh upon the Cross, O Compassionate One, the nature of created things was altered: the light of day turned into darkness, the earth moved, and all things were shaken.
 
@@ -195,10 +195,10 @@ Having accepted our repentance as Thou art good by nature, deliver us, O Lord, f
 
 *We praise, we bless, we worship the Lord.*
 
-*Heirmos:*
+*Irmos:*
 *Angels and heavens, bless, hymn, and supremely exalt Him unto all ages, Who sits upon the throne of glory and is unceasingly glorified as God.*
 
-*And the "More honorable" is sung. Ode 9. Heirmos:*
+*And the "More honorable" is sung. Ode 9. Irmos:*
 *Heaven was struck with awe at this, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the ranks of angels and men magnify thee as the Mother of God.*
 
 === LEAF p55 ===
@@ -214,7 +214,7 @@ Divine multitude of all the Angels, and praiseworthy choirs of the saints, dilig
 
 Blessed Virgin, who didst bear the good Savior: comfort all of us, O Sovereign Lady, who are maltreated by boundless passions and thoughts, and weighed down with intolerable burdens of sins; that we may fittingly magnify thee as the Mother of God.
 
-*Another canon. Heirmos: "Every nature is at a loss:"*
+*Another canon. Irmos: "Every nature is at a loss:"*
 
 Every nature of angels and men is at a loss to give thanks for Thy tender-heartedness, O Benefactor: for willingly in the flesh Thou didst become poor for our sake, and wast stretched out upon the Tree for us, having become a curse, that Thou mightest take away the first curse of mankind.[^140]
 
@@ -228,7 +228,7 @@ Having willingly stretched out Thy hands upon the Tree, Thou didst gather togeth
 
 Protection of all who trust in thee, being a vigilant protectress in tribulations, O Mother of God: deliver us from eternal Gehenna and from the impending bitter torments, that we may fittingly hymn thy greatness.
 
-*Another canon. Heirmos: "Virginity is foreign to mothers:"*
+*Another canon. Irmos: "Virginity is foreign to mothers:"*
 
 We worship Thy wounds, O Giver of life, whereby we have been delivered from the passions of sin; by Thy precious Cross we are known to be sealed, unto salvation and protection from every assault of the enemy.
 

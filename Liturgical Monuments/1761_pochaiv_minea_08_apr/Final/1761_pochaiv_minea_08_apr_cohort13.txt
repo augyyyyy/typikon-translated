@@ -171,7 +171,7 @@ Today the whole universe is enlightened by the rays of the passion-bearer, and t
 
 *Canon of the Feast, on 6; and two canons of the Saint, on 8.*
 *The Canon of the Saint, the work of Kyros Theophanes. Tone 2.*[^112]
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 In the deep of old, the overwhelming power laid low the whole host of Pharaoh; but the incarnate Word destroyed all-wicked sin, the most-glorified Lord, for gloriously has He been glorified.
 
 *Troparion:*
@@ -190,7 +190,7 @@ Having now received the blessed life hidden in Christ, O George, for which thou 
 Thou wast a noetic heaven, O Mother of God, who didst contain in thy womb the Heavenly Word, through Whom all things were made: heaven and earth, and the things higher than these; therefore with boldness pray to save those who sing of thee.
 
 *Another Canon, the work of Kyros Cosmas. Tone 4.*[^113]
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having passed through the Red Sea with unwetted feet, and having chased away the watery deep, seeing the captains and enemy horsemen drowned therein, they sang with gladness: Let us sing unto our God, for He has been glorified!
 
 *Troparion:*
@@ -209,7 +209,7 @@ The rod of Aaron that budded, which was of Jesse, prefigured thee, O all-pure on
 *Katavasia:*[^114]
 *It is the Day of Resurrection, let us be radiant, O ye people!*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The wilderness has blossomed as a lily, O Lord, the barren church of the nations, by Thy coming, wherein my heart has been established.
 
 *Troparion:*
@@ -224,7 +224,7 @@ Confirmed by hope and love, and fenced about with faith, O George, and strengthe
 *Theotokion:*
 Thou hast given birth unto Him Who has enlightened the ends of the earth, O all-immaculate one, the Bodiless One with flesh, and co-unoriginate with the Father before all things: therefore in faith we honor thee as the Mother of God.
 
-*Another Heirmos:*
+*Another Irmos:*
 As the barren church of the nations has brought forth, and the synagogue great in children has grown weak, unto our marvelous God let us cry aloud: Holy art Thou, O Lord!
 
 *Troparion:*
@@ -255,7 +255,7 @@ Distributing earthly wealth on earth unto all, O wise martyr, thou didst inherit
 
 *Both now, of the Feast.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou didst come from the Virgin, neither an intercessor nor an angel, but Thyself, O Lord, incarnate, and didst save me, all of man; therefore I cry unto Thee: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -270,7 +270,7 @@ Thou didst shine forth as a light-bearing star, O George, through courage of sou
 *Theotokion:*
 Thou didst give birth unto the Essential Salvation, O Virgin, which by the riches of goodness and natural benignity saves man, and rebuilds the corrupted image.
 
-*Another Heirmos:*
+*Another Irmos:*
 I heard of Thy truly right glorious dispensation, O Christ: that being immortal God, Thou didst liken Thyself unto mortal men, and didst remain what Thou wast; and therefore I glorify Thy power!
 
 *Troparion:*
@@ -290,7 +290,7 @@ Thee, Ever-Virgin, and truly only Mother of God, do we glorify, whom the bush mi
 *Katavasia:*[^116]
 *Upon the divine watch:*
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O Enlightenment of them that lie in darkness, Salvation of the despairing, O Christ my Savior: early I seek Thee, O King of peace; enlighten me with Thy radiance, for beside Thee I know no other God!
 
 *Troparion:*
@@ -305,7 +305,7 @@ Deliver us from every necessity, as an intercessor, driving away sinful and peri
 *Theotokion:*
 Thou didst pay the debt of the first mother Eve, O Mother of God; for thou didst clothe in flesh the Savior of the world Who was born of thee. Therefore we all call thee blessed, O Virgin full of grace, all-immaculate one.
 
-*Another Heirmos:*
+*Another Irmos:*
 Thy enlightenment, O Lord, send down upon us, and loose us from the mist of transgressions, O Good One, and grant Thy peace!
 
 *Troparion:*

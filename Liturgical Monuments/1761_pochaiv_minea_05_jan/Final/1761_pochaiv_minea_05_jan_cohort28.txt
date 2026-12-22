@@ -16,7 +16,7 @@ Let us praise the supreme and chief of the apostles, the divine disciple of trut
 *Ikos:*
 What tongue of men can worthily praise the glorious and great disciple of the Lord? For whom the divine Word blessedly beatified, what mind shall praise? Yet what anyone possesses according to his strength, it is right to offer unto God, and this I also attempt to do. But O lovers of the feast, let us piously crown the first-enthroned with hymns, receiving remission of transgressions.[^1797]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Of old in Babylon, the Abrahamic youths trampled upon the flame of the furnace, crying aloud with hymns: Blessed art Thou, O God of our fathers.[^1798]
 
 *Troparion:*
@@ -35,7 +35,7 @@ Thou wast the glory of Christ; Him thou didst glorify with thy members, O all-gl
 He Who descended upon the earth like rain, O Virgin, watered all the earth with the knowledge of God, and showed thee, O honorable one, more honorable than all the angels.[^1803]
 
 === LEAF p272 ===
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 O almighty Redeemer of all, having descended unto those who acted piously in the midst of the flame, Thou didst dew them and didst teach them to sing: Bless the Lord, all ye works, sing [unto the Lord].[^1804]
 
 *Troparion:*
@@ -56,7 +56,7 @@ Even as the celestial ranks, let us cry aloud with thrice-holy voices, glorifyin
 *Theotokion:*
 The prophet prefigured thee as the noetic lampstand, O Mother of God, bearing the divine candle that enlightens those previously darkened by many obscurement of evils.[^1810]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thy childbearing was revealed incorrupt: God came forth from thy loins, He appeared on earth bearing flesh, and lived among men; therefore, O Birthgiver of God, we all magnify thee.[^1811]
 
 *Troparion:*
@@ -232,7 +232,7 @@ Venerable father, into all the earth hath gone forth the sound of thy right deed
 
 *The Canon of the Birthgiver of God, whose acrostic is: "I sing praise to the life-bearing Maiden." A creation of John Damascene, Tone 2.*[^1858]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Walking untrodden, unaccustomed, unwetted along the path of the sea, chosen Israel cried aloud: Let us sing unto the Lord, for He is gloriously glorified![^1859]
 
 *Troparion:*
@@ -246,7 +246,7 @@ The Sun of righteousness, O pure one, passed through the impassable door of the 
 
 *The Canon of the Venerable One, whose acrostic is: "Fittingly to praise the divine Anthony." A creation of Theophanes, Tone 8.*[^1863]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The wonderworking rod of Moses of old drowned the chariot-driver Pharaoh, having struck cruciformly and divided the sea, yet saved fugitive Israel going on foot, singing a hymn unto God.[^1864]
 
 *Troparion:*
@@ -267,7 +267,7 @@ As the Mother of God, having boldness toward the Only-Begotten Word born of thee
 *Katavasia:*
 The sun of old shone upon dry ground born of the deep, for the water became firm like a wall on both sides unto the people traversing the sea on foot and singing in a manner pleasing unto God: Let us sing unto the Lord, for He is gloriously glorified![^1869]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The bow of the mighty was broken by Thy dominion, O Christ, and the weak girded themselves with strength.[^1870]
 
 *Troparion:*
@@ -276,7 +276,7 @@ He Who is higher than all time, as Creator of the times, was voluntarily fashion
 *Troparion:*
 Thy womb became more spacious than the heavens, through which Adam lives rejoicing in the heavens.[^1872]
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 O Thou Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters: establish me, O Christ, upon the rock of Thy commandments, for there is none holy save Thee, O Thou only Lover of mankind.[^1873]
 
 *Troparion:*

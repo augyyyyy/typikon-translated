@@ -8,7 +8,7 @@ Having a mortal body, Thou, the Life, didst partake of death: for the sake of th
 *Troparion:*
 Remember, O Christ, the flock which Thou didst acquire by Thy Passion: accepting the prayerful entreaties of Thy supremely glorified Mother; and having visited the afflicted, deliver it by Thy power, O Lord!
 
-*Another Heirmos [Cross-Resurrection]: Strange and ineffable is Thy birth...*
+*Another Irmos [Cross-Resurrection]: Strange and ineffable is Thy birth...*
 *Troparion:*
 O Lover of mankind, Who didst fashion man according to Thine own image: when he was put to death on account of the sin of transgression, being crucified upon the Place of the Skull, Thou didst save him.
 
@@ -18,7 +18,7 @@ The dead whom death had devoured it surrendered, and Thou didst destroy the corr
 *Theotokion:*
 O Pure Mary, Golden Censer: without composition, as One of the Trinity having descended into thee, God the Word, having become incarnate, filled the world with sweet fragrance.
 
-*Another Heirmos [to the Most Holy Theotokos]:*
+*Another Irmos [to the Most Holy Theotokos]:*
 O Master Who didst set the mountains by the measure of divine wisdom: Thou, the Stone cut without hands from the Virgin, [didst appear]: Glory to Thy power, O Lover of mankind!
 
 *Troparion:* (fol. 47)[^65]
@@ -27,7 +27,7 @@ Thou didst heal our diseased nature, O Master, having joined whole that which wa
 *Troparion:*
 Thou art my portion, O Lord, and desired inheritance, O Word, Who hast joined me from the Virgin unto Thine own Hypostasis, having become substantial in the flesh.
 
-*Ode 5. Heirmos: Unto Thee I rise early in the morning, O Creator of all...*
+*Ode 5. Irmos: Unto Thee I rise early in the morning, O Creator of all...*
 Unto Thee I rise early in the morning, O Creator of all, which surpasses every mind of the world; for Thy commandments are light: guide me therein.
 
 *Troparion:*
@@ -39,7 +39,7 @@ Grant Thy peace unto Thy churches, O Christ, by the unconquerable power of Thy C
 *Theotokion:*
 O Holy Tabernacle and more spacious than the heavens, as having received the everywhere-incomprehensible Creator, the Word of God, thou alone wast shown forth, O Ever-Virgin.
 
-*Another Heirmos [Cross-Resurrection]: He Who was invisible on earth was seen...*
+*Another Irmos [Cross-Resurrection]: He Who was invisible on earth was seen...*
 *Troparion:*
 Pierced in Thy side by a spear, O my Christ...
 
@@ -56,7 +56,7 @@ The Word of God, Thy Son, O Virgin, the Word of God, is the Creator of first-for
 *Theotokion:*
 Equal to the Father is Thy Son, O Virgin, the Word of God: a perfect Hypostasis in two natures, Jesus, Lord and God, perfect [God] and man.
 
-*Ode 6. Heirmos: The uttermost abyss of sins hath surrounded me...*
+*Ode 6. Irmos: The uttermost abyss of sins hath surrounded me...*
 The uttermost abyss of sins hath surrounded me, and my spirit fails; but having stretched forth Thine exalted arm, O Master, save me, O Pilot, as Thou didst Peter.
 
 *Troparion:*
@@ -71,7 +71,7 @@ The slayer suffered slaying when he beheld him that was slain made alive by Thy 
 *Theotokion:*
 O Most Pure Lady, who alone beyond understanding didst mediate between the Creator and men: pray Thy Son that He may be merciful unto Thy sinful servants, and a champion.
 
-*Another Heirmos [Cross-Resurrection]: The dwelling of Jonah in the nethermost parts of Hades...*
+*Another Irmos [Cross-Resurrection]: The dwelling of Jonah in the nethermost parts of Hades...*
 The dwelling of Jonah in the nethermost parts of Hades was a figurative image: bring up my life from corruption, O Lover of mankind.
 
 *Troparion:*
@@ -80,7 +80,7 @@ Having been tried by Thy wounds, wounded by Hades, Thou didst raise him up by th
 *Troparion:*
 The gates of Hades open unto Thee in fear, O Christ, and the vessels of the enemy are plundered; therefore the women met Thee, receiving joy instead of sorrow.
 
-*Another Heirmos [to the Most Holy Theotokos]:*
+*Another Irmos [to the Most Holy Theotokos]:*
 He Who is inseparable in form is conformed unto that which is ours from the incorrupt Virgin; having become [man] in form and in matter, He was not changed in His Divinity, [becoming] man.
 
 *Theotokion:*
@@ -96,7 +96,7 @@ Thou didst arise today from the tomb, O Merciful One, and didst lead us forth fr
 *Ikos:*
 Let heaven and earth dance today, and let them hymn Christ God with one mind, for He hath raised the prisoners from the tombs; all creation rejoices together, offering worthy hymns unto the Creator of all and our Redeemer, for having today led men forth from Hades as the Giver of life, He carried them up to heaven with Himself, and cast down the haughty liftings of the enemy, and smashes the gates of Hades by the divine dominion of His power.
 
-*Ode 7. Heirmos: As of old Thou didst refresh the three pious youths in the Chaldean flame...*
+*Ode 7. Irmos: As of old Thou didst refresh the three pious youths in the Chaldean flame...*
 As of old Thou didst refresh the three pious youths in the Chaldean flame, illuminating them with the bright fire of the Godhead, as they cried: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -111,7 +111,7 @@ When Thy side was pierced, O Christ, a drop of the God-flowing, life-creating Bl
 *Troparion:*
 Let us glorify the Good Spirit together with the Father, and with the Only-Begotten Son, we the faithful honoring one Principle and one Godhead in Three [Persons], crying: Blessed art Thou, O God of our fathers!
 
-*Another Heirmos [Cross-Resurrection]: The proud tormentor became a plaything unto the youths...*
+*Another Irmos [Cross-Resurrection]: The proud tormentor became a plaything unto the youths...*
 The proud tormentor became a plaything unto the youths; for trampling upon the sevenfold flame like dust, they sang: Blessed art Thou, O Lord, God of our fathers!
 
 *Troparion:*
@@ -123,7 +123,7 @@ Having received Him Who is mighty in Godhead, the Giver of incorruption, fearful
 *Theotokion:*
 Thou wast shown forth as a priceless treasure of blessing, O Most Pure Lady, unto those who with pure heart confess thee to be the Mother of God; for of thee was incarnate the God of our fathers.
 
-*Another Heirmos [to the Most Holy Theotokos]:*
+*Another Irmos [to the Most Holy Theotokos]:*
 
 === LEAF p54 ===
 [Sunday.]
@@ -135,7 +135,7 @@ Death reigned; but partaking of it from the Virgin, Thou didst destroy it, havin
 *Theotokion:*
 We all have acknowledged thee who didst bear God to be the Mother of God; for thou didst bear of thee One of the Trinity Who was incarnate: Blessed, O Most Pure Lady, is the fruit of thy womb!
 
-*Ode 8. Heirmos: United in the unendurable fire...*
+*Ode 8. Irmos: United in the unendurable fire...*
 United in the unendurable fire, the youths who stood for piety, unharmed by the flame, sang the divine hymn: Bless the Lord, all ye works of the Lord; sing and exalt Him supremely unto all ages!
 
 *Troparion:*
@@ -147,7 +147,7 @@ Thou didst arise from the tomb, O Christ, and by divine power Thou didst set upr
 *Theotokion:* (fol. 50)[^68]
 Thou wast revealed as the Temple of God, an animate dwelling and Ark; for, O Mother of God, Most Pure Lady, thou didst reconcile the Creator unto men; and worthily, all ye works, we hymn and exalt thee supremely unto all ages!
 
-*Another Heirmos [Cross-Resurrection]: The God-bearing youths extinguished the material fire's flame...*
+*Another Irmos [Cross-Resurrection]: The God-bearing youths extinguished the material fire's flame...*
 The God-bearing youths extinguished the material fire's flame in immaterial manner, and sang: Bless the Lord, all ye works of the Lord, and exalt Him supremely unto ages!
 
 *Troparion:*
@@ -159,7 +159,7 @@ Thou didst fall asleep as mortal, and didst arise as immortal, O Savior, and Tho
 *Troparion:*
 Let us piously serve the Tri-hypostatic Godhead, united ineffably, and let us sing: Bless the Lord, all ye works of the Lord, sing and exalt Him supremely unto ages!
 
-*Another Heirmos [to the Most Holy Theotokos]:*
+*Another Irmos [to the Most Holy Theotokos]:*
 As Mother, thou didst surpass the noetic ranks...
 
 === LEAF p55 ===
@@ -169,7 +169,7 @@ As Mother, thou didst surpass the noetic ranks...
 *Troparion:*
 Thou didst show forth natural beauty most excellent, flesh radiant with Godhead: We bless thy childbearing, O Blessed Virgin, and exalt [thee] supremely unto all ages!
 
-*Ode 9. Heirmos: A new and divinely fitting wonder: the virginal door being shut...*
+*Ode 9. Irmos: A new and divinely fitting wonder: the virginal door being shut...*
 A new and divinely fitting wonder: the virginal door being shut, the Lord manifestly passes through; naked at His entering, and God appeared bearing flesh at His coming forth, and the door remains shut: her unceasingly as Mother of God we magnify.
 
 *Troparion:*
@@ -181,7 +181,7 @@ From mortal corruption Thou didst save the Forefather, O Christ, being laid dead
 *Theotokion:* (fol. 51)[^69]
 A receptacle of Light did He show thee forth, O Pure One: God, Who was ineffably and unchangeably incarnate of thee, having lifted up Adam's essence upon the Cross, having become the Firstborn from the dead; and He abides in the highest, together glorified with the Father and the Divine Spirit.
 
-*Another Heirmos [Cross-Resurrection]: Wounded by the sweet arrow of thy most pure childbearing, O Pure One...*
+*Another Irmos [Cross-Resurrection]: Wounded by the sweet arrow of thy most pure childbearing, O Pure One...*
 Wounded by the sweet arrow of thy most pure childbearing, O Pure One, and marveling at thy most amiable beauty, with angelic hymns worthily as Mother of God we magnify thee.
 
 *Troparion:*
@@ -190,7 +190,7 @@ Honor unto men, [delivering] all from ignominious death, Thou didst pour forth, 
 *Troparion:*
 Thou didst save me, having arisen from the tomb, O Christ, and from torment, and didst lead me unto Thy Father and Begetter, and didst seat me at His right hand: O tender compassion of Thy mercy, O Lord!
 
-*Another Heirmos [to the Most Holy Theotokos], the same:*
+*Another Irmos [to the Most Holy Theotokos], the same:*
 Full satiation of thy praises, O Virgin, can never be for the pious faithful; for receiving desire upon desire, ever divine and spiritual, as Mother of God we magnify thee.
 
 === LEAF p56 ===

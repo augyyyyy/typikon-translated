@@ -2,7 +2,7 @@
 [Sunday.]
 ...divine and holy dwelling of the Most High! Rejoice, for through thee joy is given, O Mother of God, unto those who cry unto thee: Blessed art thou among women, all-immaculate Lady!
 
-*Another Heirmos [Cross-Resurrection]: He Who bears all things...*
+*Another Irmos [Cross-Resurrection]: He Who bears all things...*
 
 *Troparion:*
 Thou didst humble, being lifted up upon the Tree, the lofty eye and the exalted brow, casting them down unto the earth, and Thou didst save man! O supremely hymned Lord and God of our fathers, blessed art Thou!
@@ -13,7 +13,7 @@ By Thy power, Thou didst exalt our horn, unto us who give ear unto Thee, Who did
 *Troparion:*
 Following the divine decrees, we glorify the one Godhead as in three Lights, unconfused, indivisible, an everlasting flame enlightening all creation that cries: O supremely hymned Lord and God of our fathers, blessed art Thou!
 
-*Another Heirmos [to the Most Holy Theotokos]: The three youths in Babylon...*
+*Another Irmos [to the Most Holy Theotokos]: The three youths in Babylon...*
 
 *Troparion:*
 Virginal love draws me unto singing, the fire which is in my heart, to cry unto the Mother: Rejoice, blessed one, the Lord of hosts is with thee!
@@ -24,7 +24,7 @@ Thou wast revealed higher than creation, having borne the Creator (fol. 67)[^85]
 *Triadikon:*
 Honoring Thee as one Lordship in three illuminations, indivisibly I hymn the Tri-hypostatic Nature: O Blessed One, to praise Thee Who governest all things!
 
-*Ode 8. Heirmos: Daniel, stretching out his hands, stopped the open mouths of the lions in the pit; and the Children, lovers of piety, girded about with virtue, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord; sing and supremely exalt Him unto the ages!*
+*Ode 8. Irmos: Daniel, stretching out his hands, stopped the open mouths of the lions in the pit; and the Children, lovers of piety, girded about with virtue, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord; sing and supremely exalt Him unto the ages!*
 
 *Troparion:*
 Stretching out Thy hands upon the Cross, Thou didst gather all the nations unto Thyself, and as Master Thou didst reveal one Church, earthly and heavenly, singing unto Thee, in harmony crying: Bless the Lord, all ye works of the Lord; sing and supremely exalt Him unto the ages!
@@ -39,7 +39,7 @@ Thou alone in all generations, O Most Pure Virgin, wast shown to be the Mother..
 [Sunday.]
 ...of God; thou becamest the dwelling of the Godhead, all-immaculate one, unconsumed by the fire of the unapproachable Light; therefore all of us bless thee, O Mary, Bride of God!
 
-*Another Heirmos [Cross-Resurrection]: The godly youths in the furnace...*
+*Another Irmos [Cross-Resurrection]: The godly youths in the furnace...*
 
 *Troparion:*
 Beholding Thine unjust slaying, creation darkened and lamented; for as the earth was shaken, the sun was clothed in darkness as in a crimson robe; but we sing of Thee, O Christ, and supremely exalt Thee unto all ages!
@@ -50,7 +50,7 @@ Descending unto me even unto Hades, and making the Resurrection a way for all, T
 *Triadikon:*
 We glorify the first Mind and Cause of all, the Father alone, Who has no cause; and the Word Who is co-unoriginate, and the Comforter Spirit, the one God of all, bowing down before the equally unoriginate Trinity, and supremely exalting It unto all ages!
 
-*Another Heirmos [to the Most Holy Theotokos]: Almighty Redeemer of all...*
+*Another Irmos [to the Most Holy Theotokos]: Almighty Redeemer of all...*
 
 *Troparion:*
 He Who fashioned the frame of Adam is incarnate from thy virginity, the Lord of all, Whom hymning (fol. 68)[^86] we cry: Bless the Lord, all ye works of the Lord; sing and supremely exalt Him unto all ages!
@@ -61,7 +61,7 @@ In the tent Abraham beheld the mystery concerning thee, O Mother of God; for he 
 *Triadikon:*
 The prefiguration of thy virginity saved those equal in number to the Trinity; for in virginal bodies they trampled the flame, O Maiden, crying: Bless the Lord, all ye works of the Lord; sing and supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos: A cornerstone uncut by hands was cut out from thee, an uncut mountain, O Virgin, even Christ, Who joined together the separated natures; therefore rejoicing, we magnify thee, O Mother of God!*
+*Ode 9. Irmos: A cornerstone uncut by hands was cut out from thee, an uncut mountain, O Virgin, even Christ, Who joined together the separated natures; therefore rejoicing, we magnify thee, O Mother of God!*
 
 *Troparion:*
 Whole as I was, Thou didst wholly assume me in unconfused union, granting salvation unto my whole being, O my God, through Thy Passion, which Thou didst endure bodily upon the Cross, by reason of Thy manifold tender compassion!
@@ -74,7 +74,7 @@ Thy Disciples, beholding Thy tomb opened and the God-bearing Shroud [Plashchanyt
 *Triadikon:*
 ...Bowing down before the unity of the divine essence, yet Three Persons of the Trinity, in unconfused Hypostases, all we faithful now piously magnifying glorify the equal in power and equally honored!
 
-*Another Heirmos [Cross-Resurrection]: The Savior, born of earth...*
+*Another Irmos [Cross-Resurrection]: The Savior, born of earth...*
 
 *Troparion:*
 Deceitfully creeping, the serpent dragged me captive from Eden; but the Almighty Lord, crushing the adversary upon the firm Rock of Cranium [Calvary] as if an infant, through the Tree of the Cross opened unto me an entrance into the sweetness [of Paradise]!
@@ -85,7 +85,7 @@ Having now laid waste the strong fortresses of the enemy, and plundered his weal
 *Troparion:*
 Come, visiting the affliction of Thy poor people, and by Thy merciful and mighty right hand strengthen the Cross-bearing King against the boastful enemies, and protect Thy choice heritage, as Thou art the Lover of mankind!
 
-*Another Heirmos [to the Most Holy Theotokos]: The mystery of God, O Most Pure One...*
+*Another Irmos [to the Most Holy Theotokos]: The mystery of God, O Most Pure One...*
 
 *Troparion:* (fol. 69)[^87]
 We behold thee, O Most Pure One, as a lily adorned with a vesture dyed in the purple of the Divine Spirit, shining in the midst of thorns and filling with fragrance those who sincerely magnify thee!
@@ -242,7 +242,7 @@ Rejoice, impassable gate of the Lord! Rejoice, rampart and protection of those w
 [Sunday.]
 *On Sunday at the Midnight Office, Canon to the Most Holy and Life-Originating Trinity, the work of Mitrophanes.*
 
-*Ode 1. Heirmos: The horse and the rider in the Red Sea...*
+*Ode 1. Irmos: The horse and the rider in the Red Sea...*
 
 *Troparion:*
 Hymning the dominion of the unitary and tri-solar countenance, we cry: Enlighten our mind, O almighty God, and raise it up, O Master, unto Thine ineffable glory!
@@ -256,7 +256,7 @@ Grant unto my soul the divine drink of Thy love, sweet and light-producing, O Tr
 *Theotokion:*
 As rain upon the fleece, noiselessly from heaven did the divine Rain descend into thy womb, O Virgin, and saved all withered human nature, O Most Pure One!
 
-*Ode 3. Heirmos: O Thou Who didst establish the earth upon nothing by Thy command...* (fol. 75)[^93]
+*Ode 3. Irmos: O Thou Who didst establish the earth upon nothing by Thy command...* (fol. 75)[^93]
 
 *Troparion:*
 Having endowed noetic beings with reason, Thou didst establish them as unceasing singers of Thy Godhead, O Tri-radiant God and Creator of all; yet receive also the entreaty and supplication of us clay and earthborn, as Thou art tenderhearted!
@@ -280,7 +280,7 @@ Merciful art Thou, O indivisible Trinity, for Thou hast mercy upon...
 *Glory, both now. Theotokion:*
 O all-holy Virgin, have mercy upon us who run with faith unto thee, the tenderhearted, and who ask for thy warm protection; for as good, thou art able to save all, as being the Mother of God, the Most High, through thy maternal prayers, O ever Grace-bestowed!
 
-*Ode 4. Heirmos: Having understood Thy divine condescension...*
+*Ode 4. Irmos: Having understood Thy divine condescension...*
 
 *Troparion:*
 Daniel was mystically initiated into the tri-radiant [light] of the one Lordship, having beheld Christ the Judge coming unto the Father, and manifesting the vision of the Spirit!
@@ -294,7 +294,7 @@ One authority and one Lordship in three properties indivisibly we glorify: O Fat
 *Theotokion:* (fol. 76)[^94]
 An honorable and overshadowing mountain, which Habakkuk beheld of old, from whence the Holy One came forth, an unapproachable visible birth did he proclaim of thy conception, O Virgin!
 
-*Ode 5. Heirmos: O Thou Who clothest Thyself with light as with a garment...*
+*Ode 5. Irmos: O Thou Who clothest Thyself with light as with a garment...*
 
 *Troparion:*
 O Thou Who out of goodness didst create man and fashion him according to Thine own image: dwell within me, O my tri-radiant God, as Thou art good and tenderhearted!
@@ -308,7 +308,7 @@ O indivisible Light of Thy nature, divided in characters, tri-radiant and unwani
 *Theotokion:*
 When of old the Prophet beheld thee, O pure and all-holy one, as a gate facing toward the never-setting Light, he immediately recognized thee as the dwelling-place of God!
 
-*Ode 6. Heirmos: Tossing in a soul-corrupting tempest, O Master Christ...*
+*Ode 6. Irmos: Tossing in a soul-corrupting tempest, O Master Christ...*
 
 *Troparion:*
 Being the Tri-radiant Godhead in Persons, Thou art unitary as conforming and equal in operation...

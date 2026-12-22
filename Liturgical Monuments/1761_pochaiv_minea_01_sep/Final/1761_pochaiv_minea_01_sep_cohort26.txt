@@ -7,7 +7,7 @@ Moses placed upon a pillar the remedy, deliverance from the pestilential and ven
 *Troparion:*
 The heaven showed forth the victory of the Cross unto the ruler of piety and God-wise emperor [Constantine], wherein the rage of malicious enemies was cast down, deceit was overturned, and the divine faith was spread unto the ends of the earth: therefore let us sing unto Christ our God, for He has been glorified![^1731]
 
-*Another Canon, of the Saints, whereof the Acrostic is: "I sing the thrice-radiant splendor of the martyrs. Joseph." Tone 8. Ode 1. Heirmos:*
+*Another Canon, of the Saints, whereof the Acrostic is: "I sing the thrice-radiant splendor of the martyrs. Joseph." Tone 8. Ode 1. Irmos:*
 The chariot-driver Pharaoh was plunged into the deep of old by the wonderworking rod of Moses, which struck in the figure of the Cross and divided the sea [Exod. 14:21–28]; but it saved fugitive Israel, fleeing on foot, who sang a song unto God.[^1732]
 
 *Troparion:*
@@ -22,7 +22,7 @@ Strength was granted unto you from God the Almighty to cast down all the might o
 *Theotokion:*
 Radiantly illuminated by the pouring-forth of thy luminiferous graces, O thou who alone art rejoiced by God, door of the Light, the valiant martyrs, singing thy praises, passed through the deepest darkness of intolerable sufferings.[^1736]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The rod is accepted as a figure of the mystery, for by its budding it chooses the priest [Num. 17:1–8]; and for the Church, formerly barren, the Tree of the Cross has now blossomed forth, for her power and confirmation.[^1737]
 
 *Troparion:*
@@ -32,7 +32,7 @@ As the struck rock poured forth water for a disobedient and hard-hearted people 
 *Troparion:*
 When His most pure side was pierced with a spear [John 19:34], water and blood flowed forth, renewing the covenant and washing away sin: for the Cross is the boast of the faithful, and the strength and confirmation of kings.[^1739]
 
-*Canon of the Saints, Tone 8. Ode 3. Heirmos:*
+*Canon of the Saints, Tone 8. Ode 3. Irmos:*
 O Thou Who in the beginning didst establish the heavens with understanding, and founded the earth upon the waters [Ps. 135:5–6; LXX Ps. 135:5–6]: establish me upon the rock of Thy commandments, O Christ, for there is none holy besides Thee, O only Lover of mankind.[^1740]
 
 *Troparion:*
@@ -56,7 +56,7 @@ Having manfully endured the pains of torments, ye have now passed together unto 
 *Glory, Both now, of the Cross, the same Tone:*
 On high, as God having heaven as Thy throne and the earth as Thy footstool [Isa. 66:1; LXX Isa. 66:1], O Christ Savior, Thou hast shown forth the Cross unto us as the footstool of Thy feet [Ps. 98:5; LXX Ps. 98:5]: we all worship this in Davidic fashion, having it as a guardian and helper, and faithfully glorify Thee.[^1747]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard, O Lord, the mystery of Thy dispensation; I considered Thy works, and I glorified Thy Divinity.[^1748]
 
 === LEAF p253 ===
@@ -72,7 +72,7 @@ The four-part host of the people sacrosanctly encamped, going before in the figu
 *Troparion:*
 Marvelously extended, the Cross emitted sun-like rays, and the heavens declared the glory of our God [Ps. 18:1; LXX Ps. 18:1].[^1752]
 
-*Canon of the Saints, Ode 4. Heirmos:*
+*Canon of the Saints, Ode 4. Irmos:*
 Thou art my strength, O Lord, Thou art also my power; Thou art my God, Thou art my rejoicing, Who leaving not the bosom of the Father, didst visit our poverty: therefore with the Prophet Habakkuk I cry unto Thee [Hab. 3:2]: Glory to Thy power, O Lover of mankind![^1753]
 
 *Troparion:*
@@ -87,7 +87,7 @@ Having endured torments with youthful vigor, O Sabbatius, rejoicing thou didst d
 *Theotokion:*
 Calling upon thee as helper, O most pure Virgin, as upon a pure royal palace, the threefold company of the martyrs destroyed the temples of the demons, and transferred unto the temple of heavenly glory, ever honoring thee with praises.[^1757]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O thrice-blessed Tree, whereon Christ the King and Lord was crucified, through which he that deceived by a tree fell, caught in the snare by thee, when God was nailed in the flesh, Who grants peace unto our souls![^1758]
 
 *Troparion:*
@@ -103,7 +103,7 @@ The adverse powers beneath the earth are terrified at the figure of the Cross tr
 *Troparion:*
 Appearing with incorruptible rays, the divine Cross, having shone forth divine light upon the darkened nations that wandered in deceit, unites them unto Christ Who was nailed upon it, Who grants peace unto our souls![^1760]
 
-*Canon of the Saints, Ode 5. Heirmos:*
+*Canon of the Saints, Ode 5. Irmos:*
 Why hast Thou cast me off from Thy countenance, O unwaning Light [Ps. 42:2; LXX Ps. 42:2], and an alien darkness has covered me, a wretch? But turn me back, and direct my ways unto the light of Thy commandments, I pray Thee.[^1761]
 
 *Troparion:*
@@ -118,7 +118,7 @@ Officiating the divine mysteries, O much-suffering Trophimus, thou didst trample
 *Theotokion:*
 Calling upon the holy, God-rejoiced, and all-immaculate Virgin for help, the mighty warriors passed through the heaviness of torments and the surge of wounds with unswerving mind.[^1765]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 In the belly of the aquatic beast, Jonah, stretching forth his hands in the form of a cross, clearly prefigured the saving Passion [Jonah 2:1–10]; and coming forth on the third day, he depicted the transcendent Resurrection of Christ God nailed in the flesh, Who illumined the world by His three-day Resurrection.[^1766]
 
 *Troparion:*
@@ -130,7 +130,7 @@ Bowed down with old age and weighed down by infirmity, Jacob straightened himsel
 *Troparion:*
 Placing his hands upon the youths, divine Israel revealed their heads in the form of a cross [Gen. 48:14], that the people serving the law possessed elder glory: though supposed to have been mistaken, he altered not the life-bearing figure; for the newly established people of Christ God cried aloud that they would surpass them, being protected by the Cross.[^1768]
 
-*Canon of the Saints, Ode 6. Heirmos:*
+*Canon of the Saints, Ode 6. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities, and bring me up from the depth of evils, I pray Thee [Ps. 129:1–2; LXX Ps. 129:1–2]; for unto Thee have I cried, and do Thou hear me, O God of my salvation![^1769]
 
 *Troparion:*
@@ -151,7 +151,7 @@ Thou Who of Thine own will wast lifted up upon the Cross, bestow Thy compassions
 *Ikos:*
 He that was caught up into paradise unto the third heaven, and heard ineffable and divine words which it is not lawful for human tongues to speak [2 Cor. 12:2–4], what writes he unto the Galatians, as ye lovers of the scriptures have read and known? "Far be it from me to glory," he says, "save only in the Cross of the Lord [Gal. 6:14], whereon having suffered, He slew the passions." That same Cross of the Lord we all therefore steadfastly hold as our boast; for this saving Tree is for us the weapon of peace, an unconquerable trophy.[^1775]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The senseless decree of the blasphemous tyrant...
 
 === LEAF p256 ===
@@ -166,7 +166,7 @@ Disobedience annulled the divine commandment, and the tree brought death unto me
 *Troparion:*
 Beholding things to come, Israel grasped the top of Joseph's staff [Gen. 47:31; Heb. 11:21], revealing beforehand the royal power, and manifesting how the most glorious Cross shall prevail; for it is the victorious boast of kings, and light unto those who cry in faith: Blessed art Thou, O all-hymned God of our fathers and of us![^1779]
 
-*Canon of the Saints, Ode 7. Heirmos:*
+*Canon of the Saints, Ode 7. Irmos:*
 The fire was ashamed of the condescension of God in Babylon of old; therefore the youths in the furnace, dancing with rejoicing foot as in a meadow of flowers, sang [Dan. 3:24–28]: Blessed art Thou, O God of our fathers![^1780]
 
 *Troparion:*
@@ -185,7 +185,7 @@ Being the Sovereign Lady, purer than all creation, thou didst receive the Word W
 === LEAF p257 ===
 ...whom the valiant martyrs having loved, endured multitudes of torments.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Bless God the Father and Creator, ye youths equal in number to the Trinity; hymn the Word Who came down and turned the fire into dew; and supremely exalt the all-holy Spirit Who gives life unto all, unto the ages![^1784]
 
 *Troparion:*
@@ -197,7 +197,7 @@ Ye earthborn, stewards of grace, with your hands hieratically exalt the Cross wh
 *Troparion:*
 Rejoice, ye who were fore-chosen by divine decree! Ye faithful Christian rulers, boast in the victorious weapon, having received the precious Cross from God: for through it the tribes that seek boldness in warfare are scattered unto the ages [Ps. 67:31; LXX Ps. 67:31].[^1787]
 
-*Canon of the Saints, Ode 8. Heirmos:*
+*Canon of the Saints, Ode 8. Irmos:*
 The Chaldean tyrant madly kindled the furnace sevenfold for the pious [Dan. 3:19]; but seeing them saved by a better power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages![^1788]
 
 *Troparion:*
@@ -215,7 +215,7 @@ As a young child, O most pure Virgin, thou didst bring forth Christ our God, Who
 === LEAF p258 ===
 ...Whom confessing, the valiant martyrs sacrosanctly suffered; with them, O all-holy one, peoples, tribes, and tongues bless thee in faith unto all ages.[^1792]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thou art a mystical paradise, O Birthgiver of God, who without tilling didst blossom forth Christ, through Whom the life-bearing Tree of the Cross was planted upon earth [Gen. 2:9]: therefore as it is now exalted, worshiping it, we magnify thee![^1793]
 
 *Troparion:*
@@ -224,7 +224,7 @@ Let all the trees of the wood rejoice, for their nature has been sanctified by H
 *Troparion:*
 The sacred horn and head has arisen for all the God-wise, even the Cross, through which all the horns of sinners are spiritually broken [Ps. 74:10; LXX Ps. 74:10]: therefore as it is now exalted, worshiping it, we magnify thee![^1795]
 
-*Canon of the Saints, Ode 9. Heirmos:*
+*Canon of the Saints, Ode 9. Irmos:*
 Heaven was astonished at this, and the ends of the earth were amazed, that God appeared unto men in the flesh [1 Tim. 3:16], and thy womb became more spacious than the heavens: therefore the hierarchies of angels and men magnify thee, O Birthgiver of God.[^1796]
 
 *Troparion:*

@@ -52,7 +52,7 @@ Grant consolation unto thy servants, O all-blameless one, calming the fierce ass
 
 [f. 76rA] *Canon to the Holy and Life-Originating Trinity, Tone 4:*
 
-*Ode 1. Heirmos: The Red Sea:*
+*Ode 1. Irmos: The Red Sea:*
 
 Let us glorify the God-originating Trinity in hypostases, unique in nature, three, co-eternal, sharing one throne; and praying, let us say: Save by faith those that honor Thee.[^81]
 
@@ -64,7 +64,7 @@ Beholding the beauty of Thine unapproachable glory, O tri-hypostatic Unity, the 
 
 Ineffably hast thou given birth unto the Creator of all, O most pure one, Who delivers men from the ancient curse and from mortal corruption; and through thee have we come to know the one tri-hypostatic God.
 
-[f. 76vA] *Ode 3. Heirmos: Neither by wisdom, nor by power, nor by riches:*
+[f. 76vA] *Ode 3. Irmos: Neither by wisdom, nor by power, nor by riches:*
 
 Power from on high didst Thou give unto Thy holy apostles, O Christ, when Thou didst send the Comforter from the Father: Thou hast revealed the one tri-hypostatic nature.
 
@@ -88,7 +88,7 @@ He Who alone by a beckoning and by the most pure counsel of Thy Father and the S
 
 We hymn thee, O Bride of God, Mother of Christ God, glorifying thine incomprehensible childbearing, whereby we have been delivered from the deceit of the devil and from all perils, O Sovereign Lady, Mother of God; therefore in faith we cry out: Have mercy on thy flock, O only all-hymned one!
 
-*Ode 4. Heirmos: Sitting in glory:*
+*Ode 4. Irmos: Sitting in glory:*
 
 O super-essential Trinity, in the unity of the Godhead and Lordship, with the Seraphim we glorify Thee as an indivisible nature, as unconfused, as equally powerful: O God incomprehensible in glory!
 
@@ -100,7 +100,7 @@ Divided ineffably in the Persons of the Godhead, and united by the dominion of o
 
 Seen of old typologically, the incarnation of the Word from thee was foretold, O Virgin; but later appearing unto men, He truly manifested the tri-hypostatic monarchy.
 
-*Ode 5. Heirmos: All things were amazed:*
+*Ode 5. Irmos: All things were amazed:*
 
 The wings of the all-effecting Godhead understood the one unapproachable essence; and the three life-originating Hypostases we hymn as equals, the Father, and the Son, and the Holy Spirit: a co-eternal existence.
 
@@ -112,7 +112,7 @@ O thrice-radiant Light of Thine essential light, shine upon me, O unique Godhead
 
 Wishing to deify man who of old had decayed, whom for His goodness He had created, thy Son, O Virgin, showing forth the image of the divine likeness, became Man from thee, and proclaimed the one tri-hypostatic divine Principle.
 
-*Ode 6. Heirmos: The abyss:*
+*Ode 6. Irmos: The abyss:*
 
 The Father revealed sonship by voice, and the Spirit was seen when Christ was baptized; therefore we glorify the one and threefold divine Principle.
 
@@ -134,7 +134,7 @@ Incomprehensible and unapproachable God, Who art alone by nature good and mercif
 
 We thy servants shall never cease, O Virgin, thankfully to hymn thine acts of mercy from the heart, O Sovereign Lady, crying out and saying: O most holy Virgin, anticipate and deliver us from invisible enemies, and from perils and every threat; for thou art our protection.
 
-*Ode 7. Heirmos: In the fiery furnace the Persian children of...*
+*Ode 7. Irmos: In the fiery furnace the Persian children of...*
 
 Imitating the ordered heavenly natures and the noetic ranks in right belief, all we earthborn glorify the one Godhead in three equally-active Persons.
 
@@ -144,7 +144,7 @@ The utterances of the holy prophets of old typologically showed Thee forth as th
 
 The Word, Who by essence is invisible and all-effecting, was revealed unto men as Man from the pure Mother of God, calling man to communion with Thy Godhead, O Christ.
 
-[f. 79vA] *Ode 8. Heirmos: Spreading out his hands, Daniel:*
+[f. 79vA] *Ode 8. Irmos: Spreading out his hands, Daniel:*
 
 O Light unique and thrice-radiant, unoriginate Essence, unfathomable Beauty: take up Thine abode in my soul, and show me forth as a luminous and pure temple of Thy Godhead, as I cry aloud: Bless the Lord, all ye works of the Lord; hymn and exalt Him above all unto all ages![^85]
 
@@ -152,7 +152,7 @@ From diverse passions, O indivisible Trinity, unconfused Unity, deliver me from 
 
 The super-essential Mind, the Father; and the con-formable Word; and the co-enthroned Spirit: one essence, power, and being, super-essential, ineffable, majestic Trinity in Unity: preserve Thy flock through the prayers of the Mother of God, as the only Lover of mankind.
 
-[f. 80rA] *Ode 9. Heirmos: Let every earthborn mortal:*
+[f. 80rA] *Ode 9. Irmos: Let every earthborn mortal:*
 
 Unto Thee I direct all my heart and mind, and all love of both soul and body, unto my Creator and Deliverer, O Sovereign Three-Sun Light; and I cry unto Thee: Save me Thy servant from tribulations and all afflictions!
 
@@ -226,7 +226,7 @@ By the Holy Spirit is the wealth of divine knowledge, contemplation, and wisdom;
 
 *Prokeimenon, Tone 4:* Arise, O Lord, help us, and redeem us for Thy name's sake. *Verse:* O God, with our ears have we heard. *Let every breath praise the Lord. Verse:* Praise God in His saints. *The Gospel.*
 
-*Canon of the Resurrection, Tone 4. Ode 1. Heirmos:*
+*Canon of the Resurrection, Tone 4. Ode 1. Irmos:*
 
 Traversing the depth of the Red Sea of old with dry feet, Israel, by the cross-wise stretched hands of Moses, overcame the power of Amalek in the wilderness.
 
@@ -240,7 +240,7 @@ Thou wast lifted up upon the most pure wood of the Cross, setting right our fall
 
 Without seed, by the Father's will, from the divine Spirit of God thou didst conceive the Son, and in the flesh gavest birth unto Him Who from the Father was without mother, and for our sake from thee without father.
 
-*Another Canon, of the Cross and Resurrection, Tone 4. Ode 1. Heirmos: I shall open my mouth:*
+*Another Canon, of the Cross and Resurrection, Tone 4. Ode 1. Irmos: I shall open my mouth:*
 
 Healing the brokenness of mankind, O Lord, by this Thy divine blood Thou didst renew it, and didst shatter the one strong in might who of old had shattered Thy creation.
 
@@ -250,13 +250,13 @@ Resurrection came unto the dead by reason of His putting to death; for power was
 
 Fair and exalted above the heavenly hosts was thy divine ensouled temple, O Virgin, when in thy womb thou didst carry the holy mountain of our God.[^89]
 
-*Another Canon to the Most Holy Mother of God, the same Tone. Heirmos: The captains:*
+*Another Canon to the Most Holy Mother of God, the same Tone. Irmos: The captains:*
 
 The peoples were shaken, the nations were troubled, and mighty kingdoms yielded, O pure one, from awe at thy childbearing; for my King came, cast down the tormentor, and delivered the world from corruption.
 
 Descending unto men, O Christ, Who dwellest on high, Thou didst sanctify Thine abode and showed it forth unshaken; for after childbirth the only Virgin vessel preserved the Creator Whom she bare.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thy church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, my refuge and my firm support!
 
@@ -270,7 +270,7 @@ The living tree, the true noetic vine, hangs upon the wood, pouring forth incorr
 
 Thou alone upon earth wast made the mediatress of blessings beyond nature, Mother of God; therefore do we cry unto thee: Rejoice!
 
-*Another Canon (of the Cross and Resurrection). Ode 3. Heirmos: Thy singers:*
+*Another Canon (of the Cross and Resurrection). Ode 3. Irmos: Thy singers:*
 
 The serpent plunged his venom-filled fangs into me, O Savior; but Thou, O Almighty Lord, didst shatter them with the nails of Thy hands; for there is none holy among the saints save Thee, O Lord.
 
@@ -280,13 +280,13 @@ Thou wast seen voluntarily in the tomb, O Lover of mankind, dead yet life-giving
 
 Thou wast shown forth as the unplowed furrow, having brought forth the living ear of wheat, the mediator of immortality unto all who partake of Him Who rests as Holy among the saints.
 
-[f. 84vA] *Another Canon (to the Theotokos). Ode 3. Heirmos: He Who is on high:*
+[f. 84vA] *Another Canon (to the Theotokos). Ode 3. Irmos: He Who is on high:*
 
 The essence of earthly mortals is purified, having conversed with the unendurable divine fire; for mystically, O all-pure Virgin, within thee was the Bread baked by Him Who preserved thee unharmed.[^90]
 
 Who is this who truly is close unto God, having surpassed the angelic ranks, shining alone through the beauty of maidenhood as the Mother of the Almighty?
 
-*Canon of the Resurrection. Ode 4. Heirmos:*
+*Canon of the Resurrection. Ode 4. Irmos:*
 
 Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the church stood in her order, worthily crying aloud: Glory to Thy power, O Lord!
 
@@ -300,7 +300,7 @@ Having tasted of the sinless and life-creating body of Thine, death was worthily
 
 Without knowing wedlock didst thou give birth, O Virgin, and after childbirth wast shown forth still a Virgin; therefore with frail voices, with undoubting faith, we cry unto thee: Rejoice, O Sovereign Lady!
 
-*Another Canon (of the Cross and Resurrection). Ode 4. Heirmos: Unto the inscrutable divine counsel:*
+*Another Canon (of the Cross and Resurrection). Ode 4. Irmos: Unto the inscrutable divine counsel:*
 
 The lawful Israel did not recognize Thee, O Christ, the God Who gave the Law; but as lawless, transgressing the law, unworthy of the legislation, nailed Thee to the Cross.
 
@@ -310,7 +310,7 @@ Thy deified soul, O Savior, despoiled the treasuries of Hades and raised the sou
 
 Thee, the truly ever-virgin, the only Mother of God, do we glorify: whom Moses prefigured in the bush that was mingled with fire unconsumed, O most pure one.[^91]
 
-*Another Canon (to the Theotokos). Ode 4. The same Heirmos:*
+*Another Canon (to the Theotokos). Ode 4. The same Irmos:*
 
 Bearing our corruption, the Invisible One became visible, being in the fullness of invisible Godhead, and taking form from thee, O Virgin, to save from the alien one those who know thee as the pure Mother of God.
 
@@ -318,7 +318,7 @@ Materially the Virgin received the Immaterial One in the midst of matter, become
 
 He Who took up His abode in thee, a virgin, after childbirth remained Word and God, born without seed; and in childbirth He preserved thee a Virgin, as Master and Creator.
 
-[f. 86rA] *Canon of the Resurrection. Ode 5. Heirmos:*
+[f. 86rA] *Canon of the Resurrection. Ode 5. Irmos:*
 
 Thou, my Lord, art a light come into the world: a holy light turning those that hymn Thee in faith from the darkness of ignorance.
 
@@ -332,7 +332,7 @@ Thou didst take away from me, O Christ, the condemnation of transgressions; Thou
 
 Thee we set forth as an invincible weapon against enemies; thee have we acquired as the confirmation and hope of our salvation, O Bride of God.
 
-[f. 86vA] *Another Canon (of the Cross and Resurrection). Ode 5. Heirmos: All things were amazed:*
+[f. 86vA] *Another Canon (of the Cross and Resurrection). Ode 5. Irmos: All things were amazed:*
 
 Senseless Hades received Thee wholly into his mouth; for beholding Thee nailed to the Cross and pierced with a spear, lifeless, the living God, he deemed Thee mere man; yet he recognized Thee when he experienced the might of Thy Godhead.[^92]
 
@@ -342,7 +342,7 @@ The tomb and Hades shared the destroyed temple of Thy body, O Lover of mankind; 
 
 Behold, now is fulfilled the prophetic utterance; for thou, unwedded Virgin, didst receive in thy womb God Who is over all, and gavest birth unto the timeless Son, Who grants peace unto all who hymn thee.
 
-*Another Canon (to the Theotokos). Ode 5. Heirmos: Now will I arise prophetically:*
+*Another Canon (to the Theotokos). Ode 5. Irmos: Now will I arise prophetically:*
 
 A house of glory and a holy mountain of God, O pure one; a bride, a bridal chamber, a temple of sanctification: in thee the Son of God made His dwelling, and made for us an everlasting paradise of delight.
 
@@ -350,7 +350,7 @@ A house of glory and a holy mountain of God, O pure one; a bride, a bridal chamb
 
 The virginal womb put to shame the understanding of the tyrants; for as an Infant He explored with His hand the soul-destroying hole of the asp, and casting down the proud apostate, made him a footstool for the faithful.
 
-*Canon of the Resurrection. Ode 6. Heirmos:*
+*Canon of the Resurrection. Ode 6. Irmos:*
 
 I will sacrifice unto Thee with the voice of praise, O Lord, the church cries out unto Thee, having been cleansed from the blood of demons by the blood that flowed in mercy from Thy side.
 
@@ -364,7 +364,7 @@ Thou didst ascend upon the Cross, girded with power, and wrestling with the torm
 
 O wonder newest of all wonders! For the Virgin in her womb received without knowing man Him Who upholds all things by His word, and contained Him without constriction.
 
-*Another Canon (of the Cross and Resurrection). Ode 6. Heirmos: We traversed the depths of the sea:*
+*Another Canon (of the Cross and Resurrection). Ode 6. Irmos: We traversed the depths of the sea:*
 
 Hades opened his gullet and dilated it, senseless one, and swallowed down me and my soul; but Thou, O Christ, descending, didst raise up my life, as the Lover of mankind.
 
@@ -374,13 +374,13 @@ Death perished by death; for He Who died is risen, granting me incorruption; and
 
 A tranquil haven of unendurable Godhead was shown forth in thy pure womb, O Mother of God, which without fear the heavenly hosts cannot behold.
 
-*Another Canon (to the Theotokos). Ode 6. The same Heirmos:*
+*Another Canon (to the Theotokos). Ode 6. The same Irmos:*
 
 Of old the serpent beguiled and slew me because of my foremother Eve; but now, O pure one, He Who created me recalled me from incorruption for thy sake.
 
 The abyss of ineffable loving-kindness, O Maiden, showed thee forth as an abyss chosen for miracles; for from thee, with the lightning of the Godhead, shone forth the pearl, Christ.
 
-*Canon of the Resurrection. Ode 7. Heirmos:*
+*Canon of the Resurrection. Ode 7. Irmos:*
 
 In the Persian furnace, the Abrahamic children, rather burned by love of true piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord! [f. 88vA] blessed art Thou in the temple of Thy glory, O Lord.[^94]
 
@@ -392,7 +392,7 @@ As life-bearing, as truly fairer than paradise, and brighter than any royal brid
 
 Rejoice, O sanctified, divine dwelling-place of the Most High! For through thee joy is given unto those who cry unto thee, O Theotokos: Blessed art thou among women, O all-immaculate Sovereign Lady.
 
-*Canon of the Cross and Resurrection. Another Heirmos: Disobedient...:*
+*Canon of the Cross and Resurrection. Another Irmos: Disobedient...:*
 
 Being lifted up upon the Wood, Thou didst humble the lofty eye, casting down exalted pride unto the earth; and Thou didst save man, O praised God of our fathers: Blessed art Thou!
 
@@ -402,7 +402,7 @@ Being lifted up upon the Wood, Thou didst humble the lofty eye, casting down exa
 
 Following the divine utterances, we glorify the one Godhead as in three lights, unmingled, indivisible, and as one flame: O praised God of our fathers: Blessed art Thou!
 
-*Canon to the Theotokos. Another Heirmos: The three youths...:*
+*Canon to the Theotokos. Another Irmos: The three youths...:*
 
 Virginal love draws me unto hymning, and the fire has stirred me up to cry aloud unto the Mother and Virgin: Blessed art thou, the Lord of hosts is with thee!
 
@@ -414,7 +414,7 @@ I revere one Lordship in three hypostases, indivisible, and I sing the tri-hypos
 
 [f. 89vA] Blessed art Thou, O Lord God of our fathers![^95]
 
-*Ode 8. Heirmos: Spreading out his hands, Daniel:*
+*Ode 8. Irmos: Spreading out his hands, Daniel:*
 
 Spreading out his hands, Daniel shut the lions' gaping mouths in the pit; and, girded with virtue, the youths, lovers of piety, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
@@ -428,7 +428,7 @@ Appearing white-robed unto the women, radiant with unapproachable light, the Ang
 
 Thou alone among all generations, O most pure Virgin, wast revealed as Mother unto God; thou becamest the dwelling of the Godhead, O all-immaculate one, unconsumed by the fire of unapproachable Light. Therefore do we all bless thee, O Mary, Bride of God.
 
-*Canon of the Cross and Resurrection. Another Heirmos: The pious youths in the furnace...:*
+*Canon of the Cross and Resurrection. Another Irmos: The pious youths in the furnace...:*
 
 Beholding Thine unjust slaughter, creation was darkened and wept; for while the earth was shaken, the sun was clothed in darkness as in a dark mantle; yet we hymn Thee, O Christ, and exalt Thee above all unto all ages.
 
@@ -438,7 +438,7 @@ Having descended with me even unto Hades, Thou didst make the Resurrection a pat
 
 Proclaiming Thee as the primal Mind and the Cause of all, the only uncaused God of all, the unoriginate Begetter of the Word, and the Projector of the Spirit, and the Creator of all: we bow down before the harmonious Trinity and exalt Thee above all unto all ages.[^96]
 
-*Canon to the Theotokos. Another Heirmos: Redeemer of all...:*
+*Canon to the Theotokos. Another Irmos: Redeemer of all...:*
 
 He Who fashioned thee from the rib of Adam, the Cause of all, is incarnate of thy virginity; hymning Whom, we cry aloud: Bless the Lord, all ye works of the Lord; sing and exalt Him above all unto all ages!
 
@@ -448,7 +448,7 @@ In shadow Abraham beheld the mystery concerning thee, O Theotokos; for he receiv
 
 O Savior, the youths prefigured the virginity of Thy equal-numbered Trinity; for with virginal body they trampled the flame, crying: Bless the Lord, all ye works of the Lord; sing and exalt Him above all unto all ages!
 
-[f. 91rA] *Ode 9. Heirmos: A stone cut without hands:*
+[f. 91rA] *Ode 9. Irmos: A stone cut without hands:*
 
 A cornerstone was cut without hands from an uncut mountain, even from thee, O Virgin: Christ, Who joined together the parted natures; therefore rejoicing, we magnify thee, O Theotokos.
 
@@ -462,7 +462,7 @@ Beholding Thy tomb opened, and the God-bearing burial-linens [Plashchanytsia] ma
 
 All we faithful praise the unity of the divine essence, yet the Trinity in Hypostases, in unconfused Persons: the Father supremely unoriginate, the Son, and the all-holy Spirit.[^97]
 
-*Canon of the Cross and Resurrection. Another Heirmos: Let every earthborn mortal leap for joy...:*
+*Canon of the Cross and Resurrection. Another Irmos: Let every earthborn mortal leap for joy...:*
 
 Creeping deceitfully, the serpent took me captive from Eden; yet the Lord Almighty, having dashed that serpent against the hard rock on the Place of the Skull like an infant, opened unto me once again the entrance of delight, by reason of the Wood of the Cross.
 
@@ -470,7 +470,7 @@ Thou didst lay waste the strong bulwarks of the enemy, and with Thine almighty h
 
 [f. 92rA] Come, visiting the affliction of Thy poor people; and with Thy merciful and mighty hand strengthen the cross-bearing king against blasphemous enemies, to deliver Thine elect inheritance, as the Lover of mankind.
 
-*Canon to the Theotokos. Another Heirmos: O most pure mystery of God...:*
+*Canon to the Theotokos. Another Irmos: O most pure mystery of God...:*
 
 We behold thee, O pure one, clothed like a lily, O all-immaculate one, shining in the midst of thorns through the Divine Spirit, and filling with fragrance those who sincerely magnify thee.
 
@@ -583,16 +583,16 @@ Rejoice, cloud of light! Rejoice, radiant lamp! Rejoice, urn wherein was the man
 [^86]: Fol. 80v–81r (Leaf p83). Transition from the Sunday Midnight Office to Sunday Matins (*На ѻ҆́ꙋтрни, на Бг҃ъ Гдⷭ҇ь*). The canonical Tone 4 Resurrection Troparion (*Свѣ́тлꙋю воскрⷭ҇нїѧ проповѣ́дь* / *Having learned the radiant proclamation of the Resurrection*) is paired with the universal Sunday Tone 4 Theotokion (*Є҆́же ѿвѣ́ка оу҆тае́нное* / *The mystery hidden from the ages*). Fol. 81r records the Sessional Hymns after the First and Second Kathismata (*Воззрѣ́вше на гро́бный вхо́дъ* and *Свое́ю во́лею распѧ́тїе претерпѣ́лъ є҆сѝ*).
 [^87]: Fol. 81v–82r (Leaf p84). Fol. 81v concludes the Second Kathisma with its Theotokion (*Оу҆диви́сѧ І҆҆ѡ́сифъ* / *Joseph was amazed*), which draws on Aaron's budding rod (Numbers 17:8) and Gideon's dew on the fleece (Judges 6:36–40) as prefigurations of the virginal conception. This is followed by the Tone 4 Hypakoe (*Па́же твое́го пресла́внаго воста́нїѧ*) and the Anabathmoi (Gradual Antiphons 1 and 2), grounded in Psalm 128 [LXX 127] and Psalm 129 [LXX 128].
 [^88]: Fol. 82v–83r (Leaf p85). Fol. 82v concludes the Anabathmoi with Antiphon 3 and gives the Sunday Matins Prokeimenon (*Воскрⷭ҇нѝ Гдⷭ҇и помозѝ на́мъ*, Psalm 43:26, 1 [LXX]). The Matins Canons begin with the Resurrection Canon of Tone 4 (*Мо́рѧ чермна́го пꙋчи́нꙋ* / *Traversing the depth of the Red Sea*, referencing Exodus 14–15 and Moses' cross-figured outstretched hands defeating Amalek in Exodus 17:11–12), followed on Fol. 83r by the second Canon of the Cross and Resurrection (*Ѿве́рзꙋ оу҆ста̀ моѧ̑*).
-[^89]: Fol. 83v–84r (Leaf p86). Fol. 83v introduces the third canon of Sunday Matins: the Canon to the Most Holy Theotokos in Tone 4 (*Триста́тыщѧ* / *The captains*). Ode 3 opens with the Resurrection heirmos (*Весели́тсѧ ѡ҆тебѣ̀, цр҃кви твоѧ̀ хрⷭ҇те* / 1 Kings [1 Samuel] 2:1–10). Fol. 84r provides Ode 3 of the Cross-Resurrection Canon (*Твоѧ̑ пѣ́вцы*) and the Theotokos Canon, developing the anti-demonic typology of Christ shattering the fangs of the serpent with the nails of the Cross.
+[^89]: Fol. 83v–84r (Leaf p86). Fol. 83v introduces the third canon of Sunday Matins: the Canon to the Most Holy Theotokos in Tone 4 (*Триста́тыщѧ* / *The captains*). Ode 3 opens with the Resurrection irmos (*Весели́тсѧ ѡ҆тебѣ̀, цр҃кви твоѧ̀ хрⷭ҇те* / 1 Kings [1 Samuel] 2:1–10). Fol. 84r provides Ode 3 of the Cross-Resurrection Canon (*Твоѧ̑ пѣ́вцы*) and the Theotokos Canon, developing the anti-demonic typology of Christ shattering the fangs of the serpent with the nails of the Cross.
 [^90]: Fol. 84v–85r (Leaf p87). Fol. 84v gives Ode 3 of the Theotokos Canon (*Свы́шнихъ*), followed by Ode 4 of the Resurrection Canon (*Воздви́женна тѧ̀ ви́дѣвши цр҃кви*, based on Habakkuk 3:11). Fol. 85r contains Ode 4 of the Cross-Resurrection Canon (*Неизслѣ́дному бж҃їю совѣ́тꙋ*), presenting the theological paradox of the Law-giving God nailed to the Cross by those who had received the Law.
 [^91]: Fol. 85v–86r (Leaf p88). Fol. 85v provides Ode 4 of the Theotokos Canon, affirming Christ's two distinct natures after the Incarnation (*во двѣ̀ сꙋ́щества̀, познава́етсѧ плотоно́сецъ бг҃ъ, и҆ зе́менъ превы́шше сꙋщества̀* — "known in two natures: God bearing flesh, and an earthly mortal above nature"). Fol. 86r opens Ode 5 of the Resurrection Canon (*Ты̀ ми гдⷭ҇и свѣ́тъ*, referencing Isaiah 26:9).
 [^92]: Fol. 86v–87r (Leaf p89). Fol. 86v contains Ode 5 of the Cross-Resurrection Canon (*Оу҆диви́шасѧ всѧ́ческаѧ*) and Ode 5 of the Theotokos Canon (*Нн҃ѣ воста́нꙋ пррⷦ҇чески*). Fol. 87r articulates the Chalcedonian and Dyothelite teaching on Christ's true human soul, reason, and will (*слове́снꙋ и҆ ѻ҆у҆́мнꙋ, ѡ҆дꙋшевленнꙋ . дѣ́йственꙋ, хоти́телнꙋ, самовла́стнꙋ*), followed by Ode 6 of the Resurrection Canon (*Пожрꙋ́ ти со гла́сомъ хвале́нїа*, based on Jonah 2:10 [LXX]).
-[^93]: Fol. 87v–88r (Leaf p90). Fol. 87v contains Ode 6 of the Cross-Resurrection Canon (*Прейдо́хомъ вогльбенны морскіѧ*). Fol. 88r completes Ode 6 and opens Ode 7 with the Heirmos *Во пе́щи а҆враа́мстїи сі́и дѣ́ти перси́дстѣй* (Daniel 3 / Song of the Three Holy Children), praising the steadfastness of the three youths in the furnace.
-[^94]: Fol. 88v–89r (Leaf p91). Sunday Matins, Canons of Tone 4 (Ode 7 concluded). The Resurrection Canon completes the heirmos *Во пе́щи а҆враа́мстїи* based on Daniel 3 / Song of the Three Holy Children. In the Triadikon of the Theotokos Canon on Fol. 89r, the phrase *во трїе́хъ свѣ́твахъ* represents a rare morphological variant in Ruthenian Cyrillic typography designating the three hypostatic lights or santities of the single divine essence (*Гдⷭ҇ьство є҆ди́но чтꙋ̀*).
-[^95]: Fol. 89v–90r (Leaf p92). Sunday Matins, Canons of Tone 4 (Ode 8). The Resurrection Heirmos *Рꙋ́цѣ распросте́ръ Данїи́лъ* draws upon Daniel 6:10–22 (Daniel in the lions' den) and the Song of the Three Holy Children. The troparion on Fol. 89v parallels Daniel's outstretched hands with Christ stretching out His hands upon the Cross to unite earthly and heavenly beings into one Church. Fol. 90r presents the second canon's heirmos *Ѻ҆тро́ки бл҃гочести́выѧ вопе́щи* and the imagery of the cosmic darkening at the Crucifixion (Matthew 27:45).
-[^96]: Fol. 90v–91r (Leaf p93). Sunday Matins, Canons of Tone 4 (Ode 8 concluded, Ode 9 begun). Fol. 90v features the Triadikon professing the Father as the unoriginate Source (*Ѻ҆у҆ма̀ пе́рваго и҆ вино́внаго всѣ̑мъ*) and Begetter of the Word and Projector of the Spirit (*преложи́телѧ дх҃ꙋ*). Ode 9 opens on Fol. 91r with the Heirmos *Ка́мень нерꙋкосѣ́чныѧ горы̀*, drawing upon Daniel 2:34–35, 45 (the unhewn stone cut from the mountain) as the classical Marian type of the virginal conception of Christ without human seed. Fol. 91r line 16 explicitly witnesses the liturgical realia loanword *плащени́ца* (*бг҃оносныѧ плащени́ца непра́жнены*), referring to the empty grave-linens/burial shroud of the risen Lord.
+[^93]: Fol. 87v–88r (Leaf p90). Fol. 87v contains Ode 6 of the Cross-Resurrection Canon (*Прейдо́хомъ вогльбенны морскіѧ*). Fol. 88r completes Ode 6 and opens Ode 7 with the Irmos *Во пе́щи а҆враа́мстїи сі́и дѣ́ти перси́дстѣй* (Daniel 3 / Song of the Three Holy Children), praising the steadfastness of the three youths in the furnace.
+[^94]: Fol. 88v–89r (Leaf p91). Sunday Matins, Canons of Tone 4 (Ode 7 concluded). The Resurrection Canon completes the irmos *Во пе́щи а҆враа́мстїи* based on Daniel 3 / Song of the Three Holy Children. In the Triadikon of the Theotokos Canon on Fol. 89r, the phrase *во трїе́хъ свѣ́твахъ* represents a rare morphological variant in Ruthenian Cyrillic typography designating the three hypostatic lights or santities of the single divine essence (*Гдⷭ҇ьство є҆ди́но чтꙋ̀*).
+[^95]: Fol. 89v–90r (Leaf p92). Sunday Matins, Canons of Tone 4 (Ode 8). The Resurrection Irmos *Рꙋ́цѣ распросте́ръ Данїи́лъ* draws upon Daniel 6:10–22 (Daniel in the lions' den) and the Song of the Three Holy Children. The troparion on Fol. 89v parallels Daniel's outstretched hands with Christ stretching out His hands upon the Cross to unite earthly and heavenly beings into one Church. Fol. 90r presents the second canon's irmos *Ѻ҆тро́ки бл҃гочести́выѧ вопе́щи* and the imagery of the cosmic darkening at the Crucifixion (Matthew 27:45).
+[^96]: Fol. 90v–91r (Leaf p93). Sunday Matins, Canons of Tone 4 (Ode 8 concluded, Ode 9 begun). Fol. 90v features the Triadikon professing the Father as the unoriginate Source (*Ѻ҆у҆ма̀ пе́рваго и҆ вино́внаго всѣ̑мъ*) and Begetter of the Word and Projector of the Spirit (*преложи́телѧ дх҃ꙋ*). Ode 9 opens on Fol. 91r with the Irmos *Ка́мень нерꙋкосѣ́чныѧ горы̀*, drawing upon Daniel 2:34–35, 45 (the unhewn stone cut from the mountain) as the classical Marian type of the virginal conception of Christ without human seed. Fol. 91r line 16 explicitly witnesses the liturgical realia loanword *плащени́ца* (*бг҃оносныѧ плащени́ца непра́жнены*), referring to the empty grave-linens/burial shroud of the risen Lord.
 [^97]: Fol. 91v–92r (Leaf p94). Sunday Matins, Canons of Tone 4 (Ode 9 concluded). The troparion on Fol. 91v interprets Golgotha typologically (*накра́нїевѣ же на тве́рдѣмъ ка́мени* — "upon the hard rock of the Place of the Skull"), contrasting the serpent's deceitful seduction of Adam in Eden with Christ dashing the ancient enemy against the rock of the Cross. Fol. 92r contains supplications for the cross-bearing ruler (*крⷭ҇тоно́снаго цр҃ѧ*) against blasphemous enemies, reflecting the standard Byzantine-Slavic imperial and regal petitions preserved in the 1629 Lavra imprint.
-[^98]: Fol. 92v–93r (Leaf p95). Transition to the Praises (Lauds / *На хвали́техъ*) of Sunday Matins, Tone 4. Fol. 92v records the first four Resurrection Stichera (*Ст҃ры воскр҃ . гла́ д҃*), beginning with *И҆́же распѧ́тїе претерпѣ́въ* and celebrating Christ's liberation of human nature from the demonic tyrant and the ancient curse. Fol. 93r introduces the Anatolian Stichera (*И҆́ны Стїхи̑ры, Восто́чны*), developing the Dyophysite paradox of Christ suffering and dying as man while rising and shattering Hades as God.
+[^98]: Fol. 92v–93r (Leaf p95). Transition to the Praises (Praises / *На хвали́техъ*) of Sunday Matins, Tone 4. Fol. 92v records the first four Resurrection Stichera (*Ст҃ры воскр҃ . гла́ д҃*), beginning with *И҆́же распѧ́тїе претерпѣ́въ* and celebrating Christ's liberation of human nature from the demonic tyrant and the ancient curse. Fol. 93r introduces the Anatolian Stichera (*И҆́ны Стїхи̑ры, Восто́чны*), developing the Dyophysite paradox of Christ suffering and dying as man while rising and shattering Hades as God.
 [^99]: Fol. 93v–94r (Leaf p96). Conclusion of Matins and opening of the Sunday Divine Liturgy Beatitudes (*В недѣ́лю на бл҃же́нна, Гла́съ д҃*). Fol. 93v contains the dramatic apologetic apostrophe against the unbelieving guards and authorities (*Гдѣ̀ є҆́стъ і҆́съ є҆го́же вомнѣ́нїсте стрещѝ; рцѣ́те і҆ꙋде́е*), asserting that even if human witnesses kept silence, the rolled-away stone of the sepulchre would cry aloud. Fol. 94r opens the Beatitude troparia with the classic liturgical antithesis between the tree of the Fall and the tree of the Cross (*Дре́ва ра́ди А҆да́мъ ра́ѧ бы́сть и҆зселе́нъ, дре́ва ра́ди крⷭ҇тнаго разбо́йникъ вра́й всели́сѧ*).
 [^100]: Fol. 94v–95r (Leaf p97). Sunday Beatitudes of Tone 4 concluded. Fol. 94v continues the troparia commemorating the holy Myrrh-bearing women arriving at the tomb with tears and departing with joy (*ра́дꙋйтесѧ*). Fol. 95r commemorates the post-Resurrection appearance of Christ unto the Apostles and the tactile verification of the wounds by the Apostle Thomas (*невѣ́рꙋющаго ѳѡмꙋ̀, ꙗ҆́звъ показа́нїемъ оу҆вѣ́рѧѧ*). The Beatitudes conclude with a Trinitarian doxology and Marian theotokion.
 [^101]: Fol. 95v–96r (Leaf p98). Transition to Sunday Vespers (Sunday Evening / *В недѣ́лю ве́черъ*). Fol. 95v concludes the Sunday Beatitude Theotokion and introduces the Penitential Stichera at "Lord, I have cried" (*на Гдⷭ҇и возва́хъ, Стїхи̑ры покаѧ́нны*) in Tone 4, following the prosomoion model *Да́лъ є҆сѝ зна́менїе*. The penitent invokes biblical archetypes of repentance: the thief, the prodigal son, King Manasseh, the sinful woman/harlot, the persecutor Saul/Paul, the publican, and the blasphemer/apostate (*ѡ҆ме́тникъ*). Fol. 96r introduces the Stichera to the Bodiless Powers (*И҆́ны стїхи̑ры Безпло́тнымъ а҆́ггеломъ*), modeled on *Ꙗ҆́кѡ до́блѧ*.

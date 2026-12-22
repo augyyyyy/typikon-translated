@@ -1,5 +1,5 @@
 === LEAF p411 ===
-*Tone 4. Ode 8. Heirmos:*  
+*Tone 4. Ode 8. Irmos:*  
 O All-powerful Redeemer of all, having descended into the midst of the flame, Thou didst dew the pious youths, and didst teach them to sing: All ye works, bless and praise the Lord![^914]
 
 *Troparion [Acrostic letter T]:*  
@@ -18,7 +18,7 @@ After forty days, O Christ, taking up Thine abode as it were with the wise and h
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter O]:*  
 How marvelous is Thy childbearing, O Undefiled One, whereby we all have been delivered from the fearful fall, crying aloud: Rejoice, the restoration of the fallen world![^919]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Eve indeed, through the disease of disobedience, brought in the curse; but thou, O Virgin Theotokos, through the shoot of thy childbearing, didst make blessing to blossom forth unto the world; therefore do we all magnify thee![^920]
 
 *Troparion [Acrostic letter I]:*  
@@ -90,7 +90,7 @@ Pouring forth the water of wisdom and life unto the world, Thou callest all men,
 
 *Having beheld the Resurrection of Christ... Psalm 50.*[^943]
 
-*Canon of the Feast of Mid-Pentecost with the Heirmos to 8; and of the Menaion to 4.*[^944]
+*Canon of the Feast of Mid-Pentecost with the Irmos to 8; and of the Menaion to 4.*[^944]
 
 *Kontakion, and Ikos, and Exapostilarion of the Feast of Mid-Pentecost.*[^945]
 
@@ -124,7 +124,7 @@ When the feast of Pascha was half over, Thou didst enter into the sanctuary of t
 *On Tuesday of the Samaritan Woman, the Three-Ode Canon,*  
 *whose acrostic is: Hymnodia Joseph [ΥΜΝΩΔΙΑ ΙΩΣΗΦ], that is: The Hymnody of Joseph.*[^956]
 
-*Tone 4. Ode 2. Heirmos:*  
+*Tone 4. Ode 2. Irmos:*  
 See, see, that I am God, Who put to death and make alive, Who gave water from the uncut rock, and rained down manna for food unto the people of Israel, for I am mighty![^957]
 
 *Troparion [Acrostic letter Y]:*  
@@ -141,7 +141,7 @@ Them that were diseased Thou didst heal by Thy word, the paralytics didst Thou s
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter O]:*  
 He Who is transcendent God appeared, being incarnate ineffably from thy blood, O All-honorable One; and being reckoned among the dead, He Who is the Life of all arose with sovereign might: beholding Whom, thou wast filled with joy, magnifying Him.[^961]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 In fiery flame the Cherubim and Seraphim stand before Thee, O Lord, and all creation chants a beauteous hymn unto Thee: Sing, bless, and highly exalt Christ, the only Creator, unto all ages, ye people![^962]
 
 *Troparion [Acrostic letter D]:*  
@@ -157,7 +157,7 @@ We hymn Thy precious Crucifixion, O compassionate Jesus, we glorify Thy Burial, 
 *Both now and for ever and unto ages of ages. Amen. Theotokion [Acrostic letter I]:*  
 Beholding Jesus, Whom thou didst bear incarnate beyond utterance, O Pure Lady, arisen from the dead, thou didst cry aloud: How fair is Thy beauty, O My Son, for the sake of which Adam hath now ascended unto his ancient beauty![^966]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 For He that is mighty hath magnified me, and holy is His name, and His mercy is on them that fear Him from generation to generation.[^967]
 
 *Troparion [Acrostic letter O]:*  
@@ -211,7 +211,7 @@ When the feast was half over, as Thou wast teaching, O Savior, the Jews said: Ho
 
 *Having beheld the Resurrection of Christ... Psalm 50.*[^986]
 
-*And the Canons: of Tone 4, with the Heirmos to 8; and of Tone 8, to 6.*[^987]
+*And the Canons: of Tone 4, with the Irmos to 8; and of Tone 8, to 6.*[^987]
 
 *Kontakion, and Ikos, and Exapostilarion of the Feast.*[^988]
 

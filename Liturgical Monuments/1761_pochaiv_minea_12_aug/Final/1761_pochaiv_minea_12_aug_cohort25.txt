@@ -68,12 +68,12 @@ Shown forth on earth more spacious than the heavens, as having given birth in th
 We celebrate thy dormition, O all-pure one, wherein Christ our God, Who was incarnate of thee, came with ineffable glory to receive thy spirit. Therefore, even though thou hast been translated, yet cease not, O Mother of God, by thy prayers to visit us who sing of thee.
 *Glory... Both now... Tone and Podoben the same (Гла́съ и҆ подо́бенъ то́йже).*
 
-*Canon of the Feast, with the Heirmos to 6; by Lord Cosmas, Tone 4. Ode 1. Heirmos:*
+*Canon of the Feast, with the Irmos to 6; by Lord Cosmas, Tone 4. Ode 1. Irmos:*
 
 === LEAF p244 ===
 *(Fol. 122v)*
 
-*Ode 1 [of the Feast]. Heirmos:*[^768]
+*Ode 1 [of the Feast]. Irmos:*[^768]
 Adorned with divine glory, thy sacred and glorious memory, O Virgin, hath gathered all the faithful unto gladness, Miriam leading with dances and timbrels, singing unto Thine Only-begotten: for gloriously hath He been glorified!
 
 *Troparion:*
@@ -83,7 +83,7 @@ Let the immaterial ranks escort thy divine body unto Zion; and the multitude of 
 Thou didst bear away the prizes of victory over nature, O pure one, having given birth to God. Yet, conforming to thy Creator and Son, beyond nature thou didst submit to natural laws: therefore, having died, thou dost arise, reigning with thy Son unto eternity.
 
 *And two Canons of the Saints, to 8.*
-*Canon of the Holy Martyr Agathonicus, the composition of Joseph, Tone 4. Ode 1. Heirmos:*[^769]
+*Canon of the Holy Martyr Agathonicus, the composition of Joseph, Tone 4. Ode 1. Irmos:*[^769]
 Let us all sing a song of victory unto God, Who hath wrought marvelous wonders with a high arm and saved Israel: for He hath been glorified!
 
 *Troparion:*
@@ -98,7 +98,7 @@ By thy word thou didst raise up those who had fallen unto others,[^770] and dids
 *Theotokion:*
 Surpassing wonders is the great wonder, O pure one, of the vision of thy childbirth: for thou givest birth unto Christ Who became in the likeness of flesh, without alteration and confusion.
 
-*Canon of the Holy Luppus, the composition of Joseph, Tone 4. Ode 1. Heirmos:*[^771]
+*Canon of the Holy Luppus, the composition of Joseph, Tone 4. Ode 1. Irmos:*[^771]
 Thou Who wast born of the Virgin, drown, I pray, in the depth of dispassion the three parts of my soul, like mighty captains; that unto Thee, as upon a timbrel, in the mortification of the body, I may sing a song of victory!
 
 *Troparion:*
@@ -118,7 +118,7 @@ Having filled thy heart with the water of life,[^772] like a divine river, O all
 *Theotokion:*
 As morning didst thou comely dawn from the east,[^773] O unwedded Sovereign Lady, Jesus the illumination of all and God, Who destroyed the night of polytheism and with unwaning radiances enlightens the world.
 
-*Ode 3 [of the Feast]. Heirmos:*[^774]
+*Ode 3 [of the Feast]. Irmos:*[^774]
 O creative and sustaining Wisdom and Power of God, Who upholdest all things: establish the Church immovable and unshaken, O Christ; for Thou alone art holy, resting in the saints!
 
 *Troparion:*
@@ -127,7 +127,7 @@ Beholding thee, O all-immaculate one, as a mortal woman, yet beyond nature also 
 *Troparion:*
 A judgment by cutting off overtook the insulting hands of the insolent one,[^775] God having preserved honor unto the living Ark by the glory of the Godhead, wherein the Word became flesh.
 
-*Another Canon [of St. Agathonicus]. Ode 3. Heirmos:*[^776]
+*Another Canon [of St. Agathonicus]. Ode 3. Irmos:*[^776]
 Let my heart be established in Thy will, O Christ God, Who didst establish the second heaven above the waters, and didst found the earth upon the waters, O All-powerful One!
 
 *Troparion:*
@@ -142,7 +142,7 @@ Having sailed over the abyss of wounds and bodily pains by the governance of Chr
 *Theotokion:*
 He Who is uncircumscribed by nature was fashioned of thee, having assumed our circumscription in the flesh, O Sovereign Lady, recognized in two natures and wills.[^777]
 
-*Another Canon [of St. Luppus]. Ode 3. Heirmos:*[^778]
+*Another Canon [of St. Luppus]. Ode 3. Irmos:*[^778]
 "As the barren one from the gentiles hath borne the Church, and the assembly that was rich in children hath grown weak, unto our marvelous God let us cry: Holy art Thou, O Lord!"
 
 *Troparion:*
@@ -177,7 +177,7 @@ Enlightened by suffering like gold in a furnace, thou didst shine forth the dawn
 *Both now... of the Feast, Tone the same [Tone 1], Podoben: "While the stone was sealed" (Камени запечатану):*[^783]
 The choir of divine Apostles gathered together to bury thee most venerably, O all-honored Mother of God; and with them the angelic ranks sang of thy translation, crying out most praiseworthily. With them we also the faithful, skipping with love, O pure one, offer praise unto thee with singing voices, and we cry: Rejoice, O protectress of those who ever honor thee!
 
-*Ode 4 [of the Feast]. Heirmos:*
+*Ode 4 [of the Feast]. Irmos:*
 
 === LEAF p247 ===
 *(Fol. 124r)*
@@ -193,7 +193,7 @@ Thy death was a passing over unto a life everlasting and better, O pure one: tra
 *Troparion:*
 The heavenly gates were lifted up, and the angels sang; and Christ received the vessel of His Mother's virginity: the Cherubim lifted thee up with gladness, and the Seraphim glorify thee rejoicing!
 
-*Another Canon [of St. Agathonicus]. Ode 4. Heirmos:*[^785]
+*Another Canon [of St. Agathonicus]. Ode 4. Irmos:*[^785]
 Foreseeing in spirit the incarnation of the Word, O prophet Habakkuk, thou didst preach, crying: When the years draw nigh, Thou shalt be known; when the time is come, Thou shalt be shown forth! Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -208,7 +208,7 @@ Having burnt thy mind as a whole burnt offering with the fire of divine love, O 
 *Theotokion:*
 He Who rides upon the back of the Cherubim, O pure one, having been incarnate as man of thee in God-befitting manner: in thine embrace He sits as an infant and becomes a babe, saving the first-formed who was anciently foolish of mind.
 
-*Another Canon [of St. Luppus]. Ode 4. Heirmos:*[^786]
+*Another Canon [of St. Luppus]. Ode 4. Irmos:*[^786]
 He Who sits in glory upon the throne of the Godhead, Jesus the most divine, hath come upon a light cloud, with an incorruptible palm, and hath saved those who cry: Glory to Thy power, O Christ!
 
 *Troparion:*
@@ -228,7 +228,7 @@ Being full of faith and wisdom and grace, in the midst of lawless men thou didst
 *Theotokion:*
 Upon thee like rain the Abyss of Wisdom, Jesus, came down, having found thee alone pure, O Virgin Mother of God; and He drowned the other streams of ungodliness by divine grace.
 
-*Ode 5 [of the Feast]. Heirmos:*[^788]
+*Ode 5 [of the Feast]. Irmos:*[^788]
 The divine and ineffable beauty of Thy virtues, O Christ, I will declare: for having shone forth from everlasting glory as co-eternal and hypostatic radiance, incarnate from a virginal womb, Thou hast shone forth as the Sun upon those in darkness and shadow!
 
 *Troparion:*
@@ -237,7 +237,7 @@ As upon a cloud, O Virgin, the Apostolic choir carried unto Zion from the ends [
 *Troparion:*
 More acceptable unto God than trumpets, the tongues of the God-proclaiming men most melodiously cried unto the Mother of God, sounding forth a funeral hymn in the Spirit: Rejoice, O incorruptible fountain of God's life-originating and saving incarnation for all!
 
-*Another Canon [of St. Agathonicus]. Ode 5. Heirmos:*[^789]
+*Another Canon [of St. Agathonicus]. Ode 5. Irmos:*[^789]
 A radiant light, everlasting, hath shone forth unto us who rise early in the morning concerning the judgments of Thy commandments, O Master, Lover of mankind, Christ our God!
 
 *Troparion:*
@@ -252,7 +252,7 @@ Rather than to live, thou didst choose to die, O glorious one, so that thou migh
 *Theotokion:*
 Foreseeing thy wonders by the divine Spirit, Isaiah cried aloud: For behold, in the womb thou shalt conceive the Uncontainable One, incarnate, O pure one![^790]
 
-*Another Canon [of St. Luppus]. Ode 5. Heirmos:*[^791]
+*Another Canon [of St. Luppus]. Ode 5. Irmos:*[^791]
 The ungodly shall not see Thy glory, O Christ; but we, rising early from the night, hymn Thee, O Only-begotten, Radiance of the Father's glory...
 
 === LEAF p249 ===
@@ -272,7 +272,7 @@ By the sprinklings of thy blood thou didst quench the idolatrous burning, O suff
 *Theotokion:*
 With a pure mind let us honor the pure Beauty of Jacob,[^792] adorned with divine deeds, and let us piously sing of her as the Mother of our God.
 
-*Ode 6 [of the Feast]. Heirmos:*[^793]
+*Ode 6 [of the Feast]. Irmos:*[^793]
 The internal fire of the sea monster born of the deep was a prefiguration of Thy three-day burial, whereof the Prophet Jonah was shown forth; for saved as he was previously sent forth, unharmed he cried: I will sacrifice unto Thee with a voice of thanksgiving, O Lord!
 
 *Troparion:*
@@ -281,7 +281,7 @@ Things beyond nature the King of all, God, grants unto thee: for as He preserved
 *Troparion:*
 Truly as a bright candlestick of the immaterial Light, a golden censer of the divine Coal, into the Holy of Holies He settled thee, O Virgin: the jar, and the rod, the God-inscribed tablet, the holy ark, the table of the Word of life, which thy childbirth is![^794]
 
-*Another Canon [of St. Agathonicus]. Ode 6. Heirmos:*[^795]
+*Another Canon [of St. Agathonicus]. Ode 6. Irmos:*[^795]
 Imitating the Prophet Jonah, I cry: Deliver my life from corruption, O Good One, and save me, O Savior of the world, who cry: Glory to Thee!
 
 *Troparion:*
@@ -301,7 +301,7 @@ Thou remainest a Virgin as before, even having given birth unto Christ, nourishi
 
 ...incomprehensible!
 
-*Another Canon [of St. Luppus]. Ode 6. Heirmos:*[^796]
+*Another Canon [of St. Luppus]. Ode 6. Irmos:*[^796]
 Prefiguring the three-day burial, the Prophet Jonah cried, praying in the sea-monster: Deliver me from corruption, O Jesus, King of powers!
 
 *Troparion:*
@@ -322,7 +322,7 @@ Neither the tomb nor death held fast the Mother of God, unsleeping in prayers an
 *Ikos:*
 Surround my thoughts, O my Christ, for I dare to praise the rampart of the world, Thy pure Mother; establish me upon the pillar of words, and protect me in heavy thoughts: for Thou fulfillest the petitions of those who cry and ask in faith. Grant me then a fitting tongue and unashamed thoughts; for every bestowing of radiance is sent down from Thee, the Light-Giver, Who didst dwell in the ever-virginal womb!
 
-*Ode 7 [of the Feast]. Heirmos:*[^799]
+*Ode 7 [of the Feast]. Irmos:*[^799]
 Divine desire opposing shameless wrath and fire, bedewed the fire and laughed at wrath, resounding against the musical instruments in the midst of the flame with the God-inspired rational three-stringed lute of the holy ones: O exceedingly glorified God of our fathers and our God, blessed art Thou!
 
 *Troparion:*

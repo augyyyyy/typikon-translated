@@ -1,7 +1,7 @@
 === LEAF p121 === (Fol. 60r)
 ...contrary to His likeness, He granted it its first dignity.[^458]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thou Who in the beginning didst establish the heavens in understanding, and founded the earth upon the waters: establish me, O Christ, upon the rock of Thy commandments; for none is holy save Thee, O Thou only Lover of mankind![^459]*
 
 *Troparion:*
@@ -26,7 +26,7 @@ O thou only one that gavest birth unto the Creator of all, thou only one that di
 *Stavrotheotokion:*
 A sword pierced thy most holy soul, O all-immaculate Mother of Christ God, when thou sawest thy Son and God willingly crucified; Whom cease not to entreat, O blessed one, to grant us forgiveness of transgressions.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who didst not leave the bosom of the Father, and visited our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind![^462]*
 
 === LEAF p122 === (Fol. 60v)
@@ -42,7 +42,7 @@ The island of Cyprus truly honors thy venerable memory, dancing in chorus with t
 *Theotokion:*
 Light shining forth from Light timelessly, O Son of the Father, in the last times Thou didst come forth from virginal loins, righting in Thyself the whole Adam who of old was slain; therefore truly honoring Thy Mother as the Mother of God, we the faithful proclaim her.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Why hast Thou cast me off from Thy face, O Never-setting Light, and an alien darkness has covered me, wretched that I am? But convert me, and guide my ways unto the light of Thy commandments, I pray Thee![^464]*
 
 *Troparion:*
@@ -57,7 +57,7 @@ Thou wast crucified unto the world like Paul, and the world was crucified unto t
 *Theotokion:*
 Fashioned like the heavens wast thou shown forth, O Mother, brighter than the sun; for who from of old has heard of a virgin giving suck? But upon thee all things have been accomplished in a manner befitting God, O Virgin Mother, who gavest birth unto thy Creator.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Cleanse me, O Savior, for many are mine iniquities, and bring me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou hear me, O God of my salvation![^465]*
 
 === LEAF p123 === (Fol. 61r)
@@ -77,7 +77,7 @@ The fruit of slaying of old in paradise was by nature for me; but thou, O divine
 *Tone 3, Podoben: "Today the Virgin" (Дѣ́ва дне́сь):*
 Abiding in God-pleasing ascetic fasting, O holy one, thou didst receive the power of the Comforter from on high, to cast down the delusions of idols, to save the people, to drive away demons, and to heal infirmities; therefore do we honor thee as a friend of God, O blessed Tikhon.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The Chaldean furnace enflamed with fire was bedewed by the Spirit, by the divine presence, and the children sang: Blessed art Thou, O God of our fathers![^466]*
 
 *Troparion:*
@@ -92,7 +92,7 @@ Come together, ye lovers of the feast, let us traverse Cyprus with mystical visi
 *Theotokion:*
 The Fruit of thy womb, O Virgin Mother of God, wells forth immortality unto them that partake of It; for having given birth unto God, thou didst loose the ancient debt.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Sevenfold did the Chaldean tyrant madly kindle the furnace for the godly ones; but seeing them saved by a better power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages![^468]*
 
 *Troparion:*
@@ -110,7 +110,7 @@ Thou wast a victorious one over all Christ's enemies, holding fast by the martyr
 *Theotokion:*
 Ever-present Sovereign Lady, helper of the world, mighty refuge of them that sorrow, only protectress of thy servants in distress: deliver thine inheritance from tribulations and various sorrows, that with faith we may cry: Rejoice, joy and salvation of the world!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Every ear trembled at the ineffable condescension of God, how the Most High willingly came down even unto the flesh, becoming man from the virginal womb; therefore, we the faithful magnify the All-pure Mother of God![^469]*
 
 *Troparion:*
@@ -151,7 +151,7 @@ Thy martyrs, O Lord, in their sufferings received incorruptible crowns from Thee
 
 === LEAF p126 === (Fol. 62v)
 *At Matins, both Canons of the Octoechos, and of the Saints to 4. Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Unto Him Who shook the tyranny of Pharaoh in the sea, and guided Israel through dry land, let us sing unto Christ, for He has been glorified unto the ages![^471]*
 
 *Troparion:*
@@ -166,7 +166,7 @@ Being equal in number to the Trinity, having suffered for Her sake, ye were crow
 *Theotokion:*
 The birth from the Virgin being above nature, He Who was born concealed Himself from the prince of darkness, even as it is written, and opened Eden unto them that confess her to be the Mother of God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *There is none holy as the Lord, and there is none righteous as our God, Whom all creation hymns: there is none righteous save Thee, O Lord![^472]*
 
 *Troparion:*
@@ -194,7 +194,7 @@ Guide us into the way of repentance, who have ever turned aside into the pathles
 *Stavrotheotokion:*
 Beholding Thee, O Christ, stretched out dead upon the Cross, the all-immaculate Mother cried: O my Son, co-unoriginate with the Father and the Spirit, what is this Thine ineffable dispensation, whereby Thou hast saved the creation of Thine all-pure hands, O Compassionate One?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *From the overshadowed mountain, O Word, even from the only Mother of God, the Prophet in God-beholding manner foresaw that Thou wouldest become incarnate, and with fear he glorified Thy power![^473]*
 
 *Troparion:*
@@ -209,7 +209,7 @@ Pray ye three as one unto the Trinity, that cleansing and remission of sins may 
 *Theotokion:*
 Thou wast truly shown forth as a beautiful palace of the King of all, the throne of the Most High, higher than creation, O Mother of God, and intercessor for our souls.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *From the night of ignorance, Thou Who didst enlighten the ends [of the earth] with the knowledge of God: enlighten me with the morning of Thy loving-kindness, O Lord![^474]*
 
 *Troparion:*
@@ -224,7 +224,7 @@ The bosom of Abraham received the martyr-souls, by whom, even as a depiction is 
 *Theotokion:*
 Having truly given birth unto One of the Trinity incarnate as God, O Mother of God: pray that thy servants may be delivered from tribulations.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Grant me a radiant robe, O Thou Who clothest Thyself with light as with a garment, O most merciful Christ our God![^475]*
 
 *Troparion:*
@@ -247,7 +247,7 @@ Wounded with the faith of Christ, O all-blessed ones, and having faithfully drun
 *Ikos:*
 O Jesus Giver of life, Who art from the beginning, manifestly illuminate me with Thy divine beauty, that I may hymn the martyrs who strove for Thee even unto death, and valiantly cast down all the enemy's strength, and rejected the idol-delusions, being strengthened by the power of the Cross; for having endured tortures, they received Trinitarian glory: do ye therefore pray unto Him for all!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Thou Who in the beginning didst found the earth, and established the heavens by Thy Word: Blessed art Thou unto the ages, O Lord God of our fathers![^476]*
 
 *Troparion:*
@@ -262,7 +262,7 @@ The three in the fire with Azariah escaped the Chaldean worship, and the three a
 *Theotokion:*
 Among women no virgin has given birth, save thee alone, O Virgin Mother of God; for the Infant had no father below and no mother above: for Christ was twofold.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Hymn the Lord Who was glorified on the holy mountain, and by fire in the bush revealed unto Moses the mystery of the Ever-Virgin, and supremely exalt Him unto all ages![^477]*
 
 *Troparion:*
@@ -280,7 +280,7 @@ O Christ, Thou didst account them that confess Thee to be the One Son of the Fat
 *Theotokion:*
 As having given birth unto One of the Trinity, cease not to pray, O Mother of God, that we may be delivered from our iniquities, and be accounted worthy of His manifestation and Kingdom.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *The birthgiving of the Ever-Virgin, manifested of old on the mountain unto the Lawgiver in the fire and the bush for the salvation of us the faithful, with unceasing hymns we magnify![^478]*
 
 *Troparion:*

@@ -8,7 +8,7 @@ Thou art an invincible wall unto us Christians, O Theotokos Virgin; for fleeing 
 *Stavrotheotokion:*
 The all-immaculate ewe-lamb and Mother of Christ God: a sword passed through thy most holy soul when thou didst behold thy Son and God voluntarily crucified; Whom, O all-blessed one, cease not to pray, that He may grant us forgiveness of transgressions!
 
-*Ode 4. Heirmos:*[^781]
+*Ode 4. Irmos:*[^781]
 *I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Godhead!*
 
 *Troparia:*
@@ -22,7 +22,7 @@ As a most comely sprout in the house of God thou didst blossom forth, O father, 
 *Both now... Theotokion:*
 O spiritual field, as from a furrow thou hast brought forth an ear of corn, Who nourishes all creation, the God of the universe, O Ever-Virgin!
 
-*Ode 5. Heirmos:*[^782]
+*Ode 5. Irmos:*[^782]
 *Rising early, we cry aloud unto Thee, O Lord, save us; for Thou art our God, besides Thee we know no other!*
 
 *Troparia:*
@@ -36,7 +36,7 @@ Having braced thy body by temperance and purity, thou didst reach the breadth of
 *Both now... Theotokion:*
 Heal the darkening of my ailing mind, O thou that didst bear Christ the Physician, O all-immaculate Sovereign Lady!
 
-*Ode 6. Heirmos:*[^783]
+*Ode 6. Irmos:*[^783]
 *I will pour out my prayer unto the Lord, and unto Him will I proclaim my sorrows, for my soul is filled with evils, and my life has drawn near unto hades, and like Jonah I pray: Lead me up from corruption, O God!*
 
 *Troparia:*
@@ -58,7 +58,7 @@ Having divinely armed thyself with spiritual purity, and holding unceasing praye
 *Ikos:*
 Having loved the divine commandments of Christ, O venerable one, and hated the enjoyment of this world, thou didst come fervently unto Him, and wast a luminary, enlightening the ends of the earth with spiritual radiance; therefore, falling down, I pray thee: Enlighten my spiritual eyes, to hymn thy struggles, fasting, and vigilance, and painful tears, and mortification of the body, for the sake of the blessed future life which thou now enjoyest: pray unceasingly for all of us!
 
-*Ode 7. Heirmos:*[^786]
+*Ode 7. Irmos:*[^786]
 *The youths coming from Judea in Babylon once by faith in the Trinity trampled down the flame of the furnace, singing: O God of our fathers, blessed art Thou!*
 
 *Troparia:*
@@ -76,7 +76,7 @@ Having enlightened thy heart, thou wast the leader of the sacred assembly, O fat
 *Both now... Theotokion:*
 Having born the pre-beginningless Word as a new Child, thou hast renewed us who are grown old through sin, O Virgin, and confirmed us to sing: O God of our fathers, blessed art Thou!
 
-*Ode 8. Heirmos:*[^787]
+*Ode 8. Irmos:*[^787]
 *The God-proclaiming youths in the furnace, trampling down the flame with the fire, sang: Bless the Lord, all ye works of the Lord!*
 
 *Troparia:*
@@ -90,7 +90,7 @@ By the grace that took up its abode in thy soul, O father, the unclean demonic s
 *Both now... Theotokion:*
 Thou art an inexhaustible water, O Virgin, drinking wherefrom we are all filled with grace, sanctified in soul and body!
 
-*Ode 9. Heirmos:*[^788]
+*Ode 9. Irmos:*[^788]
 *Every hearing was struck with awe at the ineffable condescension of God: that the Most High voluntarily descended even unto the flesh, from the virginal womb becoming man; therefore the faithful magnify the all-pure Theotokos!*
 
 *Troparia:*

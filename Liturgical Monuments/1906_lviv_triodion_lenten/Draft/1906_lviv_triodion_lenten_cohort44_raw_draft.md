@@ -5,7 +5,7 @@ Beyond understanding is thy childbirth, O Mother of God, for without a man was t
 *Glory to Thee, our God, glory to Thee.*
 Come, let us prepare for the meeting of the Lord, carrying unto Him the branches of virtues; for thus shall we receive Him, as in the city of Jerusalem, into our soul, worshiping and singing praises unto Him!
 
-*Heirmos:*
+*Irmos:*
 Rejoice, O Isaiah! The Virgin was with child, and brought forth a Son, Emmanuel, God and man, Dayspring is His name; Whom magnifying, we call the Virgin blessed!
 
 *Exapostilarion.*
@@ -104,7 +104,7 @@ Today Lazarus, having died, is buried, and his kinsfolk sing a lamentation; as t
 The pure one who knew not wedlock, Thy Mother, O Christ, beholding Thee hanging dead upon the Tree, weeping maternally, said: What hath the lawless, ungrateful assembly of the Jews repaid Thee, having enjoyed Thy many and great gifts, O my Son? I praise Thy divine condescension!
 
 *Canon from the Menaion, and the Triodion by Lord Joseph:*
-*Tone 2. Ode 3. Heirmos: "My barren mind:"*[^1191]
+*Tone 2. Ode 3. Irmos: "My barren mind:"*[^1191]
 *Troparion:*
 Having strengthened by the power of Thy Cross my mind, which hath grown faint through the assaults of the evil one, direct it unto Thy will, O Lord!
 
@@ -115,7 +115,7 @@ Illumined in our souls, purified by fasting, let us go forth to meet Christ as H
 *Theotokion:*
 O Pure One, who wast not consumed by the fire of the Godhead: burn up my material impulses of the passions, that with faith, O Pure One, I may glorify thee!
 
-*Another [Triodion by Lord Theodore], Tone 3. Heirmos: "O barren soul:"*
+*Another [Triodion by Lord Theodore], Tone 3. Irmos: "O barren soul:"*
 *Troparion:*
 Today Lazarus, having died, is not hidden from the all-seeing eye of Jesus; therefore He declares this unto His disciples, crying aloud: Lazarus our friend is fallen asleep; I go to raise him up!
 
@@ -131,10 +131,10 @@ O Virgin Mother all-pure, root of Jesse, from whom Christ shone forth, the life-
 *Glory to Thee, our God, glory to Thee.*
 Rejoice, O Zion! Now thy King comes meek, as the prophet cried aloud; and the foal bears Him in the flesh Who upholds all things with His hand; we sing of His dominion!
 
-*Heirmos:*
+*Irmos:*
 O barren and childless soul, acquire glorious fruit, and rejoicing cry aloud: I am established through Thee, O God; there is none holy, there is none righteous, save Thee, O Lord!
 
-*Ode 8. Heirmos: "Unto Moses in the bush:"*
+*Ode 8. Irmos: "Unto Moses in the bush:"*
 *Troparion:*
 Roll away, O Christ, the heavy stone of grievous despondency from my humble soul, and raise me up from the tomb of insensibility unto Thy glory, O Word!
 
@@ -145,7 +145,7 @@ Again Thou comest into Judea, O Christ, while they seek to kill Thee, the Tree o
 *Theotokion:*
 In thee, O Pure Virgin, were seen all the goings of God, Who preserved thy purity after childbirth sealed firmly unto all ages!
 
-*Another [Triodion], Ode 8. Heirmos: "Begotten of the unoriginate Father:"*[^1192]
+*Another [Triodion], Ode 8. Irmos: "Begotten of the unoriginate Father:"*[^1192]
 *Troparion:*
 Today Lazarus, having died, is carried out for burial, the friend of Christ, and all that are with Mary and Martha weep; and Christ comes unto him with joy, to show unto the people that He is the Life of all!
 
@@ -164,10 +164,10 @@ With the children let us also meet Christ our God, offering almsgiving instead o
 === LEAF p437 ===
 *We praise, we bless, we worship the Lord.*
 
-*Heirmos:*
+*Irmos:*
 Him Who was begotten of the unoriginate Father before the ages as God, and in these latter times was robed in the flesh from the Virgin, as perfect man and true God: praise, bless, and supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos: "Who among the earthborn:"*
+*Ode 9. Irmos: "Who among the earthborn:"*
 *Troparion:*
 Fenced by fasting, Daniel stopped the mouths of the beasts; emulating him, O my soul, drive away by the help of the Cross the serpent that roars like a lion and seeks to make every soul his food!
 
@@ -178,7 +178,7 @@ Having heaven as a throne and the earth as a footstool, the Word of God the Fath
 *Theotokion:*
 Among women thou alone wast adorned, O marvelous Pure One, having brought forth the most fair Word, Who appeared fairer than all men; therefore entreat Him, O Virgin, to cleanse the defilement of my heart!
 
-*Another [Triodion], Ode 9. Heirmos: "Upon Mount Sinai:"*[^1193]
+*Another [Triodion], Ode 9. Irmos: "Upon Mount Sinai:"*[^1193]
 *Troparion:*
 Lazarus' sisters pour forth funeral tears, beholding their kinsman today under the bitter stone; but my Christ, declaring this from afar, said unto His apostles: I rejoice for your sakes, for I was not there in the flesh!
 
@@ -194,7 +194,7 @@ Who hath heard of a childbearing Virgin, and a Mother without a husband? O Mary,
 Having mentally plaited palm branches of the date palms, let us visibly make a meeting for the King as He comes unto us: for blessed is He that comes in the name of the Lord and Father, as the true Son!
 
 === LEAF p438 ===
-*Heirmos:*
+*Irmos:*
 Upon Mount Sinai Moses beheld thee in the bush, who didst unconsumed conceive the fire of the Godhead in thy womb; and Daniel beheld thee as the unhewn mountain; Isaiah cried aloud: A rod sprouted from the root of Jesse!
 
 *Exapostilarion of the tone.*

@@ -6,7 +6,7 @@
 
 *Theotokion:* By thy speedy prayer and vigilant protection, by thy sovereign aid, O pure Lady, preserve now thy faithful servants from every adversary assault, and deceit, and transgressions, and save us from afflictions!
 
-*Tri-ode. Another Heirmos:* More than nature in the flesh...
+*Tri-ode. Another Irmos:* More than nature in the flesh...
 
 *Troparion:* Nailed willingly upon the Tree of the Cross, Thou didst deliver us all from the curse of the Law (Gal. 3:13): therefore as is due we magnify Thee, O Christ!
 
@@ -20,7 +20,7 @@
 
 *Troparion:* Kissing thee, O Cross, by thy power vouchsafe us to pass through the season of the fast in peace, and deliver us from the bondage of the enemy!
 
-*Heirmos:* Her who beyond nature conceived in the womb in the flesh the Word Who shone forth timelessly from the Father, the only Theotokos, we the faithful magnify!
+*Irmos:* Her who beyond nature conceived in the womb in the flesh the Word Who shone forth timelessly from the Father, the only Theotokos, we the faithful magnify!
 
 *Exapostilarion in the Octoechos: Trinity Hymns, Tone 3. After the Doxology ("Glory to God in the highest"):*
 
@@ -66,7 +66,7 @@ O Holy King, All-powerful, Whom all creation fears and trembles before: save us,
 
 *Glory... And we chant the end of the Troparion:* For Thou art able to forgive sins, as Thou art merciful. *Both now... Again we chant the same Troparion entire.*
 
-*First Prokimenon, Tone 6: O Lord, save Thy people, and bless Thine inheritance! (Ps. 27:9 [LXX]).*
+*First Prokeimenon, Tone 6: O Lord, save Thy people, and bless Thine inheritance! (Ps. 27:9 [LXX]).*
 
 *Verse: Unto Thee, O Lord, have I cried, O my God, be not silent unto me: (Ps. 27:1 [LXX]).*
 
@@ -82,15 +82,15 @@ Thus says the Lord: Turn ye unto Me with all your heart, and in fasting, and in 
 
 *Prophecy (continued):* ...with wine and oil. And I will restore unto you the years that the locust, and the caterpillar, and the rust, and the cankerworm have eaten, My great army which I sent among you. And eating ye shall eat and be satisfied, and shall praise the Name of the Lord your God, Who has dealt marvelously with you; and My people shall never be put to shame unto ages! (Joel 2:24b–26 [LXX]).
 
-*Second Prokimenon, Tone 7: The Lord will give strength unto His people, and will bless His people with peace! (Ps. 28:11 [LXX]).*
+*Second Prokeimenon, Tone 7: The Lord will give strength unto His people, and will bless His people with peace! (Ps. 28:11 [LXX]).*
 
 *Verse: Bring unto the Lord, ye sons of God, bring unto the Lord young rams: (Ps. 28:1 [LXX]).*
 
-*Be it known unto the Ecclesiarch, that he instruct the Paraecclesiarch, or the Canonarch, how to read the Prokimenon before the Paroimiai:[^278]*
+*Be it known unto the Ecclesiarch, that he instruct the Paraecclesiarch, or the Canonarch, how to read the Prokeimenon before the Paroimiai:[^278]*
 
 *When the Canonarch chants the Troparion at the Sixth Hour, when the Singers finish the Troparion, the Canonarch chants "Glory...", and the Singers chant the end of the Troparion. The Reader chants "Both now...", and the Singers chant the Troparion entire, which the Canonarch announced unto them.*
 
-*When thou chantest the Prokimenon for the Paroimiai: Do not say, "At Vespers, the Prokimenon..."; but only proclaim with a loud voice the Tone: whether Tone 1, or Tone 6, or whichever other Tone it be. Say not, "The Evening Prokimenon," but only whichever Tone it be.*
+*When thou chantest the Prokeimenon for the Paroimiai: Do not say, "At Vespers, the Prokeimenon..."; but only proclaim with a loud voice the Tone: whether Tone 1, or Tone 6, or whichever other Tone it be. Say not, "The Evening Prokeimenon," but only whichever Tone it be.*
 
 *Then: "O let Thy tender mercies speedily anticipate us..." (Ps. 78:8 [LXX]). Trisagion. And the rest of the customary Lenten office. And the Prayer: "O God and Lord of powers..." (of Saint Basil the Great). And together we sing also the Ninth Hour, and the Prayer: "O Master, Lord Jesus Christ our God..." We sing the Typika [Obednitsa]: At the Beatitudes, "In Thy Kingdom..." "Speedily hear..." Glory... Both now... "Remember us, O Lord..." and 3 prostrations. "The heavenly choir..." and the common prostrations; and after the "Our Father": Kontakion of the Temple, and to the Saint. Glory... Kontakion: "With the Saints give rest..." Both now... Kontakion: "O Protectress of Christians..." "Lord, have mercy," 40; Glory... Both now... "More honorable than the Cherubim..." 3 great common prostrations, and 12 other [light prostrations].*
 
@@ -100,9 +100,9 @@ Thus says the Lord: Turn ye unto Me with all your heart, and in fasting, and in 
 
 *On the same Wednesday of Cheesefare, at Vespers:*
 
-*Stichera as usual in the Octoechos and in the Menaion. Then the Prokimenon:*
+*Stichera as usual in the Octoechos and in the Menaion. Then the Prokeimenon:*
 
-*[The Reader only announces the Tone, and does not say the word "Prokimenon," even as was said above.]*
+*[The Reader only announces the Tone, and does not say the word "Prokeimenon," even as was said above.]*
 
 *Tone 4: O God, in Thy Name save me, and in Thy power judge me! (Ps. 53:3 [LXX / MT 53:1]).*
 
@@ -114,7 +114,7 @@ Thus says the Lord: Turn ye unto Me with all your heart, and in fasting, and in 
 
 Thus says the Lord: Let all the nations awake and go up to the Valley of Jehoshaphat: for there will I sit to judge all the heathen round about! Put ye in the sickles, for the harvest is ripe; come, tread, for the press is full, the vats overflow, for their wickedness is multiplied! (Joel 3:12–13 [LXX]). Voices resounded in the valley of judgment, for the day of the Lord is near in the valley of judgment! The sun and the moon shall be darkened, and the stars shall withdraw their shining (Joel 3:14–15 [LXX]). And the Lord shall cry out of Zion, and utter His voice from Jerusalem, and heaven and earth shall be shaken; but the Lord will spare His people, and strengthen the sons of Israel (Joel 3:16 [LXX]). And ye shall know that I am the Lord your God, Who dwell in Zion, My holy mountain: then shall Jerusalem be holy, and strangers shall no more pass through her (Joel 3:17 [LXX]). And it shall come to pass in that day, that the mountains shall drop down sweetness, and the hills shall flow with milk, and all the streams of Judah shall pour forth waters; and a fountain shall go forth from the house of the Lord, and water the valley of earthly measures (Joel 3:18 [LXX]). Egypt shall be a desolation, and Edom shall be a wilderness of destruction, for the injustices against the sons of Judah, because they shed righteous blood in their land (Joel 3:19 [LXX]). But Judah shall be inhabited unto ages, and Jerusalem from generation to generation (Joel 3:20 [LXX]). And I will avenge their blood, and will not leave it unpunished; and the Lord shall dwell in Zion! (Joel 3:21 [LXX]).
 
-*Then we sing with melody, instead of "Let my prayer be set forth," the Prokimenon, Tone 6: Let Israel hope in the Lord, from henceforth and unto the age! (Ps. 130:3 [LXX / MT 131:3]).*
+*Then we sing with melody, instead of "Let my prayer be set forth," the Prokeimenon, Tone 6: Let Israel hope in the Lord, from henceforth and unto the age! (Ps. 130:3 [LXX / MT 131:3]).*
 
 === LEAF p117 ===
 
@@ -140,7 +140,7 @@ Thus says the Lord: Let all the nations awake and go up to the Valley of Jehosha
 
 === LEAF p118 ===
 
-*Rubric (continued):* ...And we join also the Ninth Hour. Vespers also takes place in its own time without Liturgy, for the sake of the Feast. At Vespers: Prokimenon of the day, and the Reading of the Feast; then the Readings of the day; and again the Prokimenon with singing:* "Let Israel hope in the Lord..." *Eating takes place once in the day on these two days, even if a Feast should occur upon them, (see fol. 86)[^281].*
+*Rubric (continued):* ...And we join also the Ninth Hour. Vespers also takes place in its own time without Liturgy, for the sake of the Feast. At Vespers: Prokeimenon of the day, and the Reading of the Feast; then the Readings of the day; and again the Prokeimenon with singing:* "Let Israel hope in the Lord..." *Eating takes place once in the day on these two days, even if a Feast should occur upon them, (see fol. 86)[^281].*
 
 *If there be none of the three feasts aforesaid: We make the customary prostrations, which on Tuesday at the [Ninth] Hour [were begun]; at Vespers from the beginning. We sing the great Ambon-Psalm [Ps. 103]. At Matins on both these days, and at the Hours, we perform the prostrations and the Fast.*
 
@@ -164,7 +164,7 @@ Thus says the Lord: Let all the nations awake and go up to the Valley of Jehosha
 
 *Only at Matins: The 17th Kathisma [Neporochny] with its own Troparia, and the Hypakoe of the Tone, and the customary reading. Then: "Praise ye the Name of the Lord..." The 17th Kathisma with the Hierarchs' refrains [Pripivy]. And at each "Glory" at the end we sing: Glory... Both now... "Alleluia," thrice, with the Refrain. Sessional hymns to the Saints and Theotokion, and reading of the Hierarchs. And the rest in order together according to custom.*
 
-*On the Sunday of the Prodigal Son and Meatfare Sunday, we sing: "By the waters of Babylon" (Ps. 136 [LXX]). But Glory... Both now... "Alleluia" is not sung; but we sing the 17th Kathisma with the Hierarchs' refrains. The Resurrection Canon with the Heirmos, on 4; and in the Triodion, on 6; and to the Hierarchs, on 4, (see fol. 55)[^285]. Katavasia: "The sun once shone upon the dry land..."*
+*On the Sunday of the Prodigal Son and Meatfare Sunday, we sing: "By the waters of Babylon" (Ps. 136 [LXX]). But Glory... Both now... "Alleluia" is not sung; but we sing the 17th Kathisma with the Hierarchs' refrains. The Resurrection Canon with the Irmos, on 4; and in the Triodion, on 6; and to the Hierarchs, on 4, (see fol. 55)[^285]. Katavasia: "The sun once shone upon the dry land..."*
 
 *If the Three Holy Hierarchs fall on the Saturday before Meatfare: Then at Matins, after the customary two Stichologies, we sing: "Praise ye the Name of the Lord..." and the 17th Kathisma with the Hierarchs' refrains.*
 
@@ -194,11 +194,11 @@ Even as Moses led Israel out of bondage through the Red Sea (Exod. 14), having d
 
 *And we read in the Lenten Collectanea [Sobornik], the Homily of Saint Anastasius, Abbot of Mount Sinai, on the Sixth Psalm.[^289]*
 
-*Canons: We sing the customary [canons] in the Octoechos and in the Menaion, (see fol. 86)[^290]; in whichever Odes we sing the Triodion, the Odes of the Canon in the Octoechos and in the Menaion are omitted, because the Tri-ode has two Heirmoi.*
+*Canons: We sing the customary [canons] in the Octoechos and in the Menaion, (see fol. 86)[^290]; in whichever Odes we sing the Triodion, the Odes of the Canon in the Octoechos and in the Menaion are omitted, because the Tri-ode has two Irmoi.*
 
 *The creation of Lord Joseph.*
 
-*Tri-ode, Tone 4. Ode 4. Heirmos:* The Prophet heard of Thy coming, O Christ, and was afraid; he considered Thy works and was amazed: Glory to Thy power, O Lord! (Hab. 3:2 [LXX]).
+*Tri-ode, Tone 4. Ode 4. Irmos:* The Prophet heard of Thy coming, O Christ, and was afraid; he considered Thy works and was amazed: Glory to Thy power, O Lord! (Hab. 3:2 [LXX]).
 
 *Troparion:* The disciples of Christ shone forth in the world as the radiance of the knowledge of God, O Lord, and destroyed the deceit of impiety, dispelling the gloom: by their prayers show mercy unto those that hymn Thee!
 
@@ -210,4 +210,4 @@ Even as Moses led Israel out of bondage through the Red Sea (Exod. 14), having d
 
 *Theotokion:* Beyond word didst thou conceive, and beyond nature didst thou bring forth, O Parent of God, Him Who rules over creation: Him do thou ceaselessly entreat to deliver from all wrath us that call thee blessed!
 
-*Heirmos:* The Prophet heard of Thy coming, O Christ, and was afraid; he considered Thy works and was amazed: Glory to Thy power, glory, O Christ, to Thy descent! (Hab. 3:2 [LXX]).
+*Irmos:* The Prophet heard of Thy coming, O Christ, and was afraid; he considered Thy works and was amazed: Glory to Thy power, glory, O Christ, to Thy descent! (Hab. 3:2 [LXX]).

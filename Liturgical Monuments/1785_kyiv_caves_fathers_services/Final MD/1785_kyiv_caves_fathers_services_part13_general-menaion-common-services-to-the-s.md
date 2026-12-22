@@ -91,7 +91,7 @@ O Venerable Father, into all the earth has gone forth the proclamation of thy co
 
 *(Right page — Folio 146 recto, running header: COMMON SERVICE TO A VENERABLE MONK)*
 *If thou celebrate with the Polyeleos: Canon of the Theotokos to 4; and of the Saint to 8.*
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 *Traversing the water as dry land, and fleeing from the malice of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!*[^777]
 
 *Troparia:*
@@ -107,7 +107,7 @@ A good conscience thou didst possess, and a heart's eye looking unto God; theref
 *Both now... Theotokion:*
 Assuage the passions of my flesh, and the improper movements of my mind, I pray thee, O all-pure Virgin, and correct me who have gone astray in mind!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thou art the confirmation of those that flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee!*[^779]
 
 *Troparia:*
@@ -133,7 +133,7 @@ Thou art an invincible wall unto us Christians, O Theotokos Virgin; for fleeing 
 *Stavrotheotokion:*
 The all-immaculate ewe-lamb and Mother of Christ God: a sword passed through thy most holy soul when thou didst behold thy Son and God voluntarily crucified; Whom, O all-blessed one, cease not to pray, that He may grant us forgiveness of transgressions!
 
-*Ode 4. Heirmos:*[^781]
+*Ode 4. Irmos:*[^781]
 *I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Godhead!*
 
 *Troparia:*
@@ -147,7 +147,7 @@ As a most comely sprout in the house of God thou didst blossom forth, O father, 
 *Both now... Theotokion:*
 O spiritual field, as from a furrow thou hast brought forth an ear of corn, Who nourishes all creation, the God of the universe, O Ever-Virgin!
 
-*Ode 5. Heirmos:*[^782]
+*Ode 5. Irmos:*[^782]
 *Rising early, we cry aloud unto Thee, O Lord, save us; for Thou art our God, besides Thee we know no other!*
 
 *Troparia:*
@@ -161,7 +161,7 @@ Having braced thy body by temperance and purity, thou didst reach the breadth of
 *Both now... Theotokion:*
 Heal the darkening of my ailing mind, O thou that didst bear Christ the Physician, O all-immaculate Sovereign Lady!
 
-*Ode 6. Heirmos:*[^783]
+*Ode 6. Irmos:*[^783]
 *I will pour out my prayer unto the Lord, and unto Him will I proclaim my sorrows, for my soul is filled with evils, and my life has drawn near unto hades, and like Jonah I pray: Lead me up from corruption, O God!*
 
 *Troparia:*
@@ -183,7 +183,7 @@ Having divinely armed thyself with spiritual purity, and holding unceasing praye
 *Ikos:*
 Having loved the divine commandments of Christ, O venerable one, and hated the enjoyment of this world, thou didst come fervently unto Him, and wast a luminary, enlightening the ends of the earth with spiritual radiance; therefore, falling down, I pray thee: Enlighten my spiritual eyes, to hymn thy struggles, fasting, and vigilance, and painful tears, and mortification of the body, for the sake of the blessed future life which thou now enjoyest: pray unceasingly for all of us!
 
-*Ode 7. Heirmos:*[^786]
+*Ode 7. Irmos:*[^786]
 *The youths coming from Judea in Babylon once by faith in the Trinity trampled down the flame of the furnace, singing: O God of our fathers, blessed art Thou!*
 
 *Troparia:*
@@ -198,7 +198,7 @@ Having enlightened thy heart, thou wast the leader of the sacred assembly, O fat
 *Both now... Theotokion:*
 Having born the pre-beginningless Word as a new Child, thou hast renewed us who are grown old through sin, O Virgin, and confirmed us to sing: O God of our fathers, blessed art Thou!
 
-*Ode 8. Heirmos:*[^787]
+*Ode 8. Irmos:*[^787]
 *The God-proclaiming youths in the furnace, trampling down the flame with the fire, sang: Bless the Lord, all ye works of the Lord!*
 
 *Troparia:*
@@ -212,7 +212,7 @@ By the grace that took up its abode in thy soul, O father, the unclean demonic s
 *Both now... Theotokion:*
 Thou art an inexhaustible water, O Virgin, drinking wherefrom we are all filled with grace, sanctified in soul and body!
 
-*Ode 9. Heirmos:*[^788]
+*Ode 9. Irmos:*[^788]
 *Every hearing was struck with awe at the ineffable condescension of God: that the Most High voluntarily descended even unto the flesh, from the virginal womb becoming man; therefore the faithful magnify the all-pure Theotokos!*
 
 *Troparia:*
@@ -292,17 +292,17 @@ All my hope do I place upon thee, O Mother of God: preserve me beneath thy shelt
 [^774]: Polyeleos Megalynarion (Pripivalo) for a Venerable Monk: *Оу҆блажа́емъ тѧ̀ прпⷣбне ѻ҆́ч҃е [и҆́мⷬ҇къ]...*.
 [^775]: Sessional Hymn after the Polyeleos, Tone 4, Podoben: "Thy tomb, O Savior" (*Гро́бъ тво́й сп҃се*).
 [^776]: Matins Sticheron after Psalm 50, Tone 6: *Прпⷣбне ѻ҆́ч҃е, во всю̀ зе́млю и҆зы́де вѣща́нїе...*, citing Psalm 18:5 [LXX].
-[^777]: Common Matins Canon to a Venerable Monk, Tone 8, Ode 1 Heirmos: *Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ...*.
+[^777]: Common Matins Canon to a Venerable Monk, Tone 8, Ode 1 Irmos: *Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ...*.
 [^778]: Troparion to the Holy Trinity / Doxasticon of Ode 1, transcribing the printed text *вна́чѣ моли́твѣ твое́й* ("in reward of thy prayer").
-[^779]: Heirmos of Ode 3, Tone 8: *Ты̀ є҆сѝ оу҆твержде́нїе...*.
+[^779]: Irmos of Ode 3, Tone 8: *Ты̀ є҆сѝ оу҆твержде́нїе...*.
 [^780]: Sessional Hymn after Ode 3, Tone 3, Podoben: "Speedily anticipate" (*Ско́рѡ предварѝ*).
-[^781]: Heirmos of Ode 4, Tone 8: Biblical Canticle of Habakkuk (Habakkuk 3:2; LXX Hab. 3:2: *Κύριε, εἰσακήκοα τὴν ἀκοήν σου καὶ ἐφοβήθην, κατενόησα τὰ ἔργα σου καὶ ἐξέστην*).
-[^782]: Heirmos of Ode 5, Tone 8: Biblical Canticle of Isaiah (Isaiah 26:9, 13; LXX Isa. 26:9: *Ἐκ νυκτὸς ὀρθρίζει τὸ πνεῦμά μου πρὸς σέ, ὁ Θεός*).
-[^783]: Heirmos of Ode 6, Tone 8: Biblical Canticle of Jonah (Jonah 2:3–8; LXX Jon. 2:3: *Ἐβόησα ἐν θλίψει μου πρὸς Κύριον τὸν Θεόν μου*).
+[^781]: Irmos of Ode 4, Tone 8: Biblical Canticle of Habakkuk (Habakkuk 3:2; LXX Hab. 3:2: *Κύριε, εἰσακήκοα τὴν ἀκοήν σου καὶ ἐφοβήθην, κατενόησα τὰ ἔργα σου καὶ ἐξέστην*).
+[^782]: Irmos of Ode 5, Tone 8: Biblical Canticle of Isaiah (Isaiah 26:9, 13; LXX Isa. 26:9: *Ἐκ νυκτὸς ὀρθρίζει τὸ πνεῦμά μου πρὸς σέ, ὁ Θεός*).
+[^783]: Irmos of Ode 6, Tone 8: Biblical Canticle of Jonah (Jonah 2:3–8; LXX Jon. 2:3: *Ἐβόησα ἐν θλίψει μου πρὸς Κύριον τὸν Θεόν μου*).
 [^784]: Rubric directing the substitution of the Common Kontakion when no specific proper feast is assigned in the Typikon.
 [^785]: Melodic model (*podoben*): Tone 2, *Seeking the highest* (Вы́шнихъ и҆щѧ̀ / *Τὰ ἄνω ζητῶν*), the classic kontakion automelon of the Sunday of the Forefathers and general ascetics.
-[^786]: Heirmos of Ode 7, Tone 8: Song of the Three Holy Youths in Babylon (Daniel 3:26–56; LXX Dan. 3:28).
-[^787]: Heirmos of Ode 8, Tone 8: Song of the Three Holy Youths in Babylon (Daniel 3:57–88; LXX Dan. 3:57).
-[^788]: Heirmos of Ode 9, Tone 8: The Magnificat and Benedictus (Luke 1:46–55, 68–79).
+[^786]: Irmos of Ode 7, Tone 8: Song of the Three Holy Youths in Babylon (Daniel 3:26–56; LXX Dan. 3:28).
+[^787]: Irmos of Ode 8, Tone 8: Song of the Three Holy Youths in Babylon (Daniel 3:57–88; LXX Dan. 3:57).
+[^788]: Irmos of Ode 9, Tone 8: The Magnificat and Benedictus (Luke 1:46–55, 68–79).
 [^789]: Melodic model (*podoben*): Exapostilarion, *Give ear, ye women* (Жены̀ оуслы́шите / *Γυναῖκες ἀκουτίσθητε*). Biblical allusion to the palm tree of David (LXX Ps. 91:13: *δίκαιος ὡς φοῖνιξ ἀνθήσει*).
 [^790]: Stichera at the Praises (*Ainoi*), Tone 6 automela/prosomoia for a venerable father.

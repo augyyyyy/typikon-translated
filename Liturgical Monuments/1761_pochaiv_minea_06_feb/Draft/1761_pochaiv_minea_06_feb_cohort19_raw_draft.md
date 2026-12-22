@@ -5,7 +5,7 @@
 *Theotokion:*
 He Who accomplishes all things by His will, O all-immaculate and blessed one, having willed, dwelt in thy womb and appeared in the flesh; and He deified me, who was before corrupted by the evil counsel of the deceiver.[^418]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Every hearing was terrified at the ineffable condescension of God, that the Most High willingly came down even unto the flesh, having become man from a virgin's womb; therefore, O most pure Mother of God, we the faithful magnify thee.
 
 *Troparion:*
@@ -63,7 +63,7 @@ When the Ewe-lamb beheld her Lamb stretched out willingly upon the Tree of the C
 O God of our fathers, Who dealest ever with us according to Thy meekness, take not Thy mercy away from us, but by their prayers guide our life in peace.[^425]
 
 *Canon of the Venerable One, Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us sing unto the Lord, all ye peoples, Who drowned Pharaoh in the Red Sea, singing a triumphal song, for He hath been glorified.[^426]
 
 *Troparion:*
@@ -79,7 +79,7 @@ Fenced about with humility, O father, thou didst pass through the wiles of the e
 We honor with hymns the Mother of God, the maiden who remains a virgin, who ineffably conceived without seed in her womb God the Creator of all things, and truly gave birth to Him in the flesh.
 
 *Another Canon of the Hierarch, Tone 7.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Unto God Who aided Moses in Egypt to lead forth Israel, unto Him alone let us sing,...
 
 
@@ -99,7 +99,7 @@ Having become the mouth of the Word, thou didst cast forth a gulf of teachings, 
 *Theotokion:*
 Having beyond word given birth in the flesh unto the Prince of life by the Word, unceasingly pray that our souls may be saved.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou art my establishment, O Savior, my refuge and strength; establish my wavering heart in Thy fear, for there is none holy as Thou, our God.[^428]
 
 *Troparion:*
@@ -114,7 +114,7 @@ Thou wast an unwaning sun from the orient of thy deeds, O father, ever illuminat
 *Theotokion:*
 O holy Virgin, birthgiver of the King of kings, break asunder the bonds of my transgressions, and guide me unto the paths of repentance by thy prayers.
 
-*Another Heirmos:*
+*Another Irmos:*
 My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over mine enemies, I have rejoiced in Thy salvation.[^430]
 
 *Troparion:*
@@ -143,7 +143,7 @@ As an uncultivated vine, O Virgin, thou didst bud forth the most beautiful clust
 *Stavrotheotokion:*
 The unwedded pure one and Thy Mother, O Christ, beholding Thee dead, hanging upon the Cross, wept maternally, saying: What has the lawless and ungrateful Jewish assembly repaid Thee, which enjoyed Thy many and great gifts, O my Son? I praise Thy divine condescension![^434]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 From the overshadowed mountain, O Word, the Prophet divinely foresaw Thee about to become incarnate from the only Mother of God, and with fear he glorified Thy power.[^435]
 
 *Troparion:*
@@ -160,7 +160,7 @@ Thou wast like an unshakable pillar, ever praising God; in no way resting in sle
 *Theotokion:*
 As an animate heaven upon earth, O pure Mother, thou didst give birth unto the Child Who was incorruptibly begotten of the Father before all ages, the restoration of Christians.
 
-*Another Heirmos:*
+*Another Irmos:*
 Thy virtue hath covered the heavens, O Lord, and Thou hast filled all things with Thy praise; glory to Thy power, O Lover of mankind![^438]
 
 *Troparion:*
@@ -175,7 +175,7 @@ By thy words thou didst set a hedge around the Church, as for a vineyard of the 
 *Theotokion:*
 In the flesh, O pure Virgin, thou didst give birth unto the Word Who was without beginning before thee, and Who in thee became man beyond word from thee.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Dispel the darkness of my soul, O Christ God, Giver of light, having driven away the primordial darkness of the abyss; and grant me the light of Thy commandments, O Word, that rising early I may glorify Thee.[^440]
 
 *Troparion:*
@@ -190,7 +190,7 @@ The barren woman, having approached and asked not with a deceitful mind but with
 *Theotokion:*
 He Who dwells in the highest, having dwelt in thy womb, made thee wider than the heavens, O Mary, Mother of God; as thou art good, cease not to pray unto Him for all of us, O Bride!
 
-*Another Heirmos:*
+*Another Irmos:*
 My spirit seeks Thee early in the morning, O God, for Thou art light, and Thy commandments are healings for Thy servants, O Lover of mankind![^442]
 
 *Troparion:*
@@ -208,7 +208,7 @@ O Virgin, cease not to pray unto God Who was born of thee in the flesh,...
 **[Right Page — Fol. 197r]**
 ...in the flesh, that thy servants may be delivered from every tribulation.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray Thee, for unto Thee have I cried; and hear me, O God of my salvation![^443]
 
 *Troparion:*
@@ -223,7 +223,7 @@ Thou didst withdraw from human society, dwelling in the mountains, ever abiding 
 *Theotokion:*
 He Who invisibly sits upon the cherubic shoulders dwelt circumscribably in thy womb, in the flesh and not in the Godhead, and came forth from thee, saving me, O all-immaculate one.
 
-*Another Heirmos:*
+*Another Irmos:*
 Jonah cried out from the belly of hades: Lead up my life from corruption; and we cry unto Thee: O almighty Savior, have mercy on us![^446]
 
 *Troparion:*
@@ -239,7 +239,7 @@ Him Whom thou didst ineffably bear, our God, O Mother of God, cease not to entre
 *Kontakion, Tone 4, Podoben: "Thou hast appeared today" (Ꙗ҆ви́лсѧ є҆сѝ дне́сь):*
 Having shone forth from the east like a most radiant star, thou didst illuminate in the hearts of the faithful the virtues of thy miracles, O wonderworker and divinely blessed Timothy.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thou Who didst save the Children from the fire through an Angel, and turned the roaring furnace into dew: Blessed art Thou, O God of our fathers![^447]
 
 *Troparion:*
@@ -258,7 +258,7 @@ As one who hast found boldness, O blessed one, entreat remission of sins for tho
 *Theotokion:*
 Having all been delivered from the primal curse by thy most holy childbearing, O only blessed one, we call thee blessed, O undefiled Mother of God.
 
-*Another Heirmos:*
+*Another Irmos:*
 In the burning furnace of the Chaldeans, the Abrahamite Children danced, saying with the Angel: Blessed art Thou, O God of our fathers![^449]
 
 *Troparion:*
@@ -273,7 +273,7 @@ With the winnowing-fan of doctrine thou didst scatter the deceit of Arius like c
 *Theotokion:*
 Let us all honor the Mother of God, for she gave birth unto the Savior, crying aloud in faith: Rejoice, handmaiden and Mother of Christ our God!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 O Thou Who coverest Thy chambers with waters, Who settest the sand as a boundary for the sea, and upholdest all things: the sun sings of Thee, the moon glorifies Thee, all creation brings a song unto Thee, as the Creator of all unto ages![^452]
 
 *Troparion:*
@@ -288,7 +288,7 @@ Guileless in speech and free from malice, merciful and meek, and adorned with ri
 *Theotokion:*
 The Word of the Father chose thee alone as the beauty of Jacob, and dwelt in thy womb as He was well-pleased; He Who is more beautiful than all the sons of men came forth, O all-pure one, cleansing our darkened nature.[^454]
 
-*Another Heirmos:*
+*Another Irmos:*
 The only King of glory without beginning, Whom the heavenly hosts glorify,...
 
 
@@ -308,7 +308,7 @@ Through thy true confessions thou didst end thy life in the West; yet thou didst
 *Theotokion:*
 Praise Him Who created Adam according to His image, and came forth from his lineage, and saved the human race, ye priests, and people, highly exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Blessed is the Lord God of Israel, Who hath raised up a horn of salvation for us in the house of His servant David; wherein the Dayspring from on high hath visited us, and hath guided us into the way of peace.[^458]
 
 *Troparion:*
@@ -326,7 +326,7 @@ Thy precious shrine ever pours forth for us a stream of healing, O father, dryin
 *Theotokion:*
 Following thy words, all generations call thee blessed, and we ever bless thee; for thou, O most holy and pure one, didst truly give birth unto the blessed God, Who truly makes blessed all those who serve Him.[^461]
 
-*Another Heirmos:*
+*Another Irmos:*
 Her who is a Mother beyond nature, and according to nature a Virgin, the only one among women...
 
 === LEAF p190 ===

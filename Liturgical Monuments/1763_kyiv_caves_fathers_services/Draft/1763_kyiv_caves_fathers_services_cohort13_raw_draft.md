@@ -25,9 +25,9 @@ Having thee, O Virgin unwedded, as the only blessed one among women, and the boa
 *After Psalm 50, Sticheron:*
 *"Standing before the throne of the thrice-sunlit Godhead..." (seek at "Lord, I have cried").*[^609]
 *(Ornamental divider)*
-*Canon to the Mother of God, with the Heirmos, to 6;*
+*Canon to the Mother of God, with the Irmos, to 6;*
 *And to the Venerable Ones, to 8.*
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 *Having traversed the water as dry land, and having escaped the Egyptian evil, the Israelite cried aloud: Let us sing unto our Deliverer and God!*[^610]
 *Troparia:*
 *To the Venerable Fathers of the Far Caves:*
@@ -44,7 +44,7 @@ O Ignatius,[^615] shepherd of monastics and healer of the sick: help us who hono
 O thou who ever didst quench distress,[^616] lover of purity and keeper of the gardens: quench with thy prayer, O gracious one, them that wish to steal both the sensory and noetic fruits; and save us also from their assaults, as we pray!
 *Both now: Theotokion:*
 Encompassed by many thieves, I perceive them not ever, and the enemies rob me of the fruits of repentance; but by thy watchful prayer and immeasurable goodness, O Mother of God, deliver me, I pray!
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Lord, Creator of the celestial vault and Builder of the Church: do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind!*[^617]
 *Troparia:*
 The Creator of the heavenly and earthly circle created this place, and placed you therein as good citizens, O all-blessed fathers: number us into your inextinguishable habitation, and pray that we may reach the desired summit of mercy, we pray you!
@@ -72,7 +72,7 @@ Being a fountain of a multitude of mercies, O Mother of God, look down mercifull
 **[Right Page — Fol. 118r]**
 *Of the Far Cave*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Godhead.*[^628]
 *Troparia:*
 Following the steps of the ancient fathers, ye turned aside not even a little from their labors; therefore receiving on this day from Christ equal rewards of eternal life, with the angels ye glorify His eternal Godhead!
@@ -85,7 +85,7 @@ O unshakeable pillar, Athanasius the Recluse:[^633] being desirable in seclusion
 Glory to Thee, O Most Holy Trinity, Who hast glorified an earthly place, like unto the heavenly citizens; in whose memory, by the singing offered by us, we sinners praise Thee, O Father, Son, and Holy Spirit, with slavish veneration, and we extol Thy one Godhead!
 *Both now: Theotokion:*
 Glory to thee, O pure boast of the Orthodox: the human race with the angels doth glorify thee, and falling down cries aloud: for thy glory, O Mother of God, hath extended unto all for salvation!
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Enlighten us by Thy commandments, O Lord, and by Thy high arm grant Thy peace unto us, O Lover of mankind!*[^634]
 *Troparia:*
 They have enlightened all the Russian land by the grace given unto them,
@@ -105,7 +105,7 @@ I dare to honor the memory of the obedient one,[^641] and I marvel: for he endur
 I have fallen into the hands of spiritual enemies, and am bound by them with heavy bonds, from which a brother shall not deliver me;[^642] Thou, O Most Holy Trinity, as having shown compassion, remember Thy creation, and by Thy goodness free me from mortal bonds!
 *Both now: Theotokion:*
 I am bound with many cords of passions, and have no hope of release; but do thou have mercy upon me, as the Mother of the God on high, and loose me from them: for after God thou alone hast power to loose the cords of sinners!
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will pour out my prayer unto the Lord, and unto Him will I declare my sorrows; for my soul is filled with evils, and my life hath drawn near unto hades, and like Jonah I pray: Lead me up from corruption, O God!*[^643]
 
 **[Right Page — Fol. 119r]**
@@ -133,7 +133,7 @@ He that glorifies thee not, O All-Pure Virgin, let him not see the glory of eter
 O chosen servants of God from among generations, venerable Caves fathers, who have shone forth in virtues upon these mountains: the earth hath not concealed you, but heaven and the paradise habitation have opened unto you! Therefore we offer songs of praise in your memory unto God Who hath glorified you: and do ye, as having boldness, protect by your prayers them that honor your assembly from all perils, as our defenders and intercessors unto God!
 *Ikos:*[^649]
 Who is able to praise Thy saints one by one, O Good One? If I should number them, they would be multiplied more than the sand; but do Thou Thyself, O Master Christ, Who countest the multitude of the stars, and callest them all by name: accept all their supplications for us, and manifest Thy compassions upon Thy people; for we know that they have great boldness toward Thy majesty, and intercede unto Thee as our continual supplicants for our souls!
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The Hebrew youths in Babylon once trampled the flame of the furnace with faith in the Trinity, singing: Blessed art Thou, O God of our fathers!*[^650]
 *Troparia:*
 Thou art fertile and well-watered, O mount of the Caves, for among thy citizens the Highest was well-pleased to place His habitation; therefore we also sing with them: Blessed art Thou, O God of our fathers!
@@ -151,7 +151,7 @@ O beacon among deacons and model among the industrious, Martyrius,[^654] lover o
 O Most Holy Trinity, Who hast most gloriously glorified Thy saints with the glory which Thou preparedst from the age for Thy servants: make us also worthy to sing: Blessed art Thou, O God of our fathers!
 *Both now: Theotokion:*
 O Mother and Virgin, full of exceeding joy: make them that offer joyful hymns unto thee worthy of eternal joy, and open the gates of paradise unto all Christians as they ever sing unto thee: Blessed art thou, O Mother of God!
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The King of heaven, Whom the angelic hosts sing of: praise and highly exalt Him unto all ages!*[^655]
 *Troparia:*
 A dwelling of the Queen of heaven art thou, O sheltered mountain, which covers a multitude of saved venerable fathers; who, all having cleansed weapons, even prayers against the ruler of the world, sing a hymn unto God: Let us sing and highly exalt Him unto all ages!
@@ -171,7 +171,7 @@ With marvelous Joseph,[^659] all we saints honor your memory, and besides, your 
 I traverse in mind the enclosure of the holy cave, and behold upon its firmament a multitude of venerable fathers like stars, whom it is impossible to number; therefore rendering praise unto God for all of them, we pray that He may grant us to highly exalt Him with them unto all ages!
 *Both now: Theotokion:*
 Being pursued by the serpent that loves the world, I flee unto thine enclosure, O Pure One: protect me under the shelter of thy mercy, and deliver me from his savageries, that being saved, I may highly exalt thee, the Mother of God, unto all ages!
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Truly do we confess thee as the Mother of God, who are saved through thee, O pure Virgin, magnifying thee with the bodiless choirs.*[^661]
 *Troparia:*
 Truly of old this holy mountain was a sorrowful place of idols and a den of thieves, but now it is the house of God, and they that dwell therein are blessed, for it was cleansed by you, O God-bearing fathers: therefore we all magnify you!
@@ -271,7 +271,7 @@ O venerable father, into all the earth hath gone forth the sound of thy right de
 *If thou celebratest with a Polyeleos:*
 *Canon to the Mother of God, to 4;*
 *And to the Saint, to 8.*
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 *Having traversed the water as dry land, and having escaped the Egyptian evil, the Israelite cried aloud: Let us sing unto our Deliverer and God!*[^681]
 *Troparia:*
 Adorning thyself with good dispositions, thou didst cleave unto Christ from youth, having slain the carnal passions by temperance, and thou didst pass over unto life, O venerable one!
@@ -287,7 +287,7 @@ Still the passions of my flesh and the incurable motions of my mind, I pray thee
 **[Left Page — Fol. 123v]**
 *Service to a Venerable Father*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thou art the establishment of them that flee unto Thee, O Lord; Thou art the light of them that are darkened, and my spirit sings of Thee!*[^682]
 *Troparia:*
 Having sown thyself into eternal life, O venerable father, thou reapest the fruits of divine enjoyment, O ever-memorable one!
@@ -297,7 +297,7 @@ Thy shrine is shown forth as a fountain overflowing with the graces of the Holy 
 Thou didst lay aside carnal mindedness, and didst subject the body unto the mind by fasting, O venerable father!
 *Both now: Theotokion:*
 O spiritual heavens, as an ear of corn upon the furrows hast thou brought forth Him that feeds all creation, the God of all, O Ever-Virgin!
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Rising early we cry aloud unto Thee, O Lord, save us: for Thou art our God, besides Thee we know no other!*[^683]
 *Troparia:*
 With a cleansed mind, O all-glorious one, we cry aloud unto thee who art worthy of wonder: of ineffable Christ, the God of all of us!
@@ -306,7 +306,7 @@ As Elijah upon a chariot, O father, by thy virtues thou didst ascend unto heaven
 Having subdued thy body by temperance and purity, thou didst reach unto the spacious mansions on high, O father!
 *Both now: Theotokion:*
 Heal the darkening of my ailing mind, O all-immaculate Mother of God, who didst bear the Physician Christ!
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will pour out my prayer unto the Lord, and unto Him will I declare my sorrows; for my soul is filled with evils, and my life hath drawn near unto hades, and like Jonah I pray: Lead me up from corruption, O God!*[^684]
 *Troparia:*
 Having slain the serpent, thou didst slay the passions of thy flesh ever by temperance, O venerable one:
@@ -331,7 +331,7 @@ Having divinely armed thyself with purity of soul, and having pierced the demoni
 
 *Ikos:*[^687]
 Let us all hear how the venerable one obtained great gifts, and for this cause mortified his flesh: and made his heart pure by temperance and many ascetic deeds. And he became a temple of the Holy Spirit, and by His operation shone forth: for in heaven he stands with boldness before the throne of the Highest, praying Christ God unceasingly for all of us!
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The Hebrew youths in Babylon once trampled the flame of the furnace with faith in the Trinity, singing: Blessed art Thou, O God of our fathers!*[^688]
 *Troparia:*
 Illumined by divine grace, thou didst drive away the darkness of passions, and unto the people that honor thee thou wast manifestly shown forth as a light, as they sing: Blessed art Thou, O God of our fathers!
@@ -340,7 +340,7 @@ Thou didst drive away the winter of sin with fervent zeal toward God, and didst 
 Thou didst make thy heart pure, O father, and becamest a spiritual temple unto the Holy Trinity: before Whom standing, thou singest: Blessed art Thou, O God of our fathers!
 *Both now: Theotokion:*
 Willingly didst thou bear the timeless Son, Who is glorified with the Father and the Spirit; Whom do thou pray, O Pure One, that our souls may be saved!
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The furnace was terrified of the youths, and was consumed by fire, wherein the young men sang: Bless the Lord, all ye works of the Lord, and highly exalt Him unto all ages!*[^689]
 *Troparia:*
 Thy precious shrine abundantly gushes forth healing by the Spirit of God, and heals the passions of them that are heavily burdened, O father, who come unto thee, and it drives away fierce evil spirits; and it raises up the faithful to praise thy radiant ascetic deeds!

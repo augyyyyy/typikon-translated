@@ -5,7 +5,7 @@
 *After the 1st Kathisma: Sessional hymn of the Indiction; and Both now, again the same sessional hymn; and a reading from the Life of Saint Symeon.*  
 *After the 2nd Kathisma: [Sessional hymn] to Saint Symeon, and a reading.*  
 *After Psalm 50, we begin the canon; the [biblical] canticles are not said.*  
-*Canon of the Indiction, Tone 1: the heirmos twice, and the troparia on 4; to the Saint, 2 [troparia], with the heirmos on 4; to the holy women, on 4. Katavasia: "Having traced the Cross" (Крестъ начертавъ).*  
+*Canon of the Indiction, Tone 1: the irmos twice, and the troparia on 4; to the Saint, 2 [troparia], with the irmos on 4; to the holy women, on 4. Katavasia: "Having traced the Cross" (Крестъ начертавъ).*  
 *After Ode 3: [sessional hymn] to the holy women; Glory, to the Saint; Both now, of the Indiction.*  
 *After Ode 6: Kontakion [of Saint Symeon], Tone 2, Podoben: "Seeking the Highest" (Вышнихъ ищя):*  
 *Kontakion:*  

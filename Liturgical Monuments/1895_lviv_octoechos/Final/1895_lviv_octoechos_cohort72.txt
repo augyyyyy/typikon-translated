@@ -91,7 +91,7 @@ Beholding Thee crucified, O Christ, She that gave Thee birth cried aloud: What i
 
 *Canon to the Most Holy Theotokos (The acrostic whereof is: Grant me, O Virgin, tears of repentance):*
 
-*Tone 6. Ode 1. Heirmos:* Having walked upon dry land with footsteps along the deep, Israel, seeing the persecutor Pharaoh drowned, cried aloud: Let us sing a song of victory unto God.
+*Tone 6. Ode 1. Irmos:* Having walked upon dry land with footsteps along the deep, Israel, seeing the persecutor Pharaoh drowned, cried aloud: Let us sing a song of victory unto God.
 
 *Refrain: Most Holy Lady Birthgiver of God, save us.*
 
@@ -106,7 +106,7 @@ Beholding Thee crucified, O Christ, She that gave Thee birth cried aloud: What i
 
 *Both now:* Weep with sighing, O my soul, and wail utterly for thyself, falling down before the Mother of God, and saying: Deliver me who am guilty from fearful torment.
 
-*Ode 3. Heirmos:* There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
+*Ode 3. Irmos:* There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
 *Troparion 1:* There is none other like unto me in sinning, O most holy Pure One, being enslaved unto the evils of measureless thoughts; but hoping in thee, I pray: snatch me from these.
 
@@ -116,7 +116,7 @@ Beholding Thee crucified, O Christ, She that gave Thee birth cried aloud: What i
 
 *Both now:* Holy Birthgiver of God, deliver me who am guilty of every condemnation, as thou hast maternal boldness toward God, and count me worthy of His bridal chamber.
 
-*Ode 4. Heirmos:* Christ is my power, God and Lord, the honorable Church divinely sings, crying out with a pure mind, keeping festival in the Lord.
+*Ode 4. Irmos:* Christ is my power, God and Lord, the honorable Church divinely sings, crying out with a pure mind, keeping festival in the Lord.
 
 *Troparion 1:* Grant me a fount of tears, O Lady, that I may wash away the defilement of my humble soul, and find the beauty which I lost by the counsel of the serpent.
 
@@ -129,7 +129,7 @@ Beholding Thee crucified, O Christ, She that gave Thee birth cried aloud: What i
 === LEAF p715 ===
 ...fore I also cry unto thee: I have sinned, save me, O Pure One, by thy maternal supplications.
 
-*Ode 5. Heirmos:* With Thy divine light, O Good One, illumine with love the souls of those who rise early unto Thee, I pray Thee, to know Thee, O Word of God, the true God, Who callest us from the darkness of sin.
+*Ode 5. Irmos:* With Thy divine light, O Good One, illumine with love the souls of those who rise early unto Thee, I pray Thee, to know Thee, O Word of God, the true God, Who callest us from the darkness of sin.
 
 *Troparion 1:* Have mercy on me, O Pure One, who have placed all my hope in thee: and have compassion on him that calls unto thee in faith, overlooking all the cruel passions of my soul.
 
@@ -139,7 +139,7 @@ Beholding Thee crucified, O Christ, She that gave Thee birth cried aloud: What i
 
 *Both now:* I have thee alone as a refuge, and reconciliation toward God, who have squandered all my life in many transgressions; therefore, O Birthgiver of God, have compassion on me.
 
-*Ode 6. Heirmos:* Beholding the sea of life surging with the storm of temptations, having fled unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Most Merciful One.
+*Ode 6. Irmos:* Beholding the sea of life surging with the storm of temptations, having fled unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Most Merciful One.
 
 *Troparion 1:* Direct my slight sighing, O Lady, and the lifting up of my hands, as a fragrant sacrifice, and make me worthy to behold thy countenance with a pure conscience.
 
@@ -158,7 +158,7 @@ Pure Virgin and glorious, glory of Angels! when thou didst stand...
 === LEAF p716 ===
 ...by the Cross of thy Son and thy God, unable to endure the malice of enemies, thou criedst aloud, wailing with sighings, O only blessed one: How doth the Lover of mankind endure what is inflicted by all these?
 
-*Ode 7. Heirmos:* The children in Babylon feared not the flame of the furnace, but being cast into the midst of the flame, being bedewed, they sang: Blessed art Thou, O Lord God of our fathers.
+*Ode 7. Irmos:* The children in Babylon feared not the flame of the furnace, but being cast into the midst of the flame, being bedewed, they sang: Blessed art Thou, O Lord God of our fathers.
 
 *Troparion 1:* Arise, O my soul, from the evils which thou hast committed! why sleepest thou further? why liest thou down in the sleep of despondency? Cry aloud unto the Birthgiver of God: Most Holy One, help me.
 
@@ -168,7 +168,7 @@ Pure Virgin and glorious, glory of Angels! when thou didst stand...
 
 *Both now:* By the manifold evils of the soul-corrupter have I defiled soul and mind, I pray thee, O All-Pure One: despise me not, and snatch thy servant from his temptations.
 
-*Ode 8. Heirmos:* For the sake of the laws of their fathers, the blessed youths in Babylon, risking their lives, spat upon the senseless decree of the ruler; and joined together, being not burnt by the fire, they sang a worthy song unto the Almighty: Praise the Lord, all ye works, and supremely exalt Him unto all ages.
+*Ode 8. Irmos:* For the sake of the laws of their fathers, the blessed youths in Babylon, risking their lives, spat upon the senseless decree of the ruler; and joined together, being not burnt by the fire, they sang a worthy song unto the Almighty: Praise the Lord, all ye works, and supremely exalt Him unto all ages.
 
 *Troparion 1:* Having sinned beyond measure, and defiled my body in sins, senseless as I am, I reflect upon the day of unerring judgment, and in perplexity I fear, and am dismayed and tremble; therefore I fall down unto thy tender-heartedness, O Lady: cast me not away, but see my sorrow, and deliver me from every condemnation and manifold torments.
 
@@ -181,7 +181,7 @@ Pure Virgin and glorious, glory of Angels! when thou didst stand...
 
 *Both now:* Show the unabashed might of thy protection now; for as One indebted, thy Son will be inclined by maternal supplications, O Virgin. Anticipate therefore now in the hour of need, that I go not away unprepared, but may yet live, O all-hymned, pure Birthgiver of God.
 
-*Ode 9. Heirmos:* Weep not for Me, O Mother, beholding in the tomb the Son Whom thou didst conceive in the womb without seed; for I shall arise and be glorified, and as God I shall unceasingly exalt in glory those who in faith and love magnify thee.
+*Ode 9. Irmos:* Weep not for Me, O Mother, beholding in the tomb the Son Whom thou didst conceive in the womb without seed; for I shall arise and be glorified, and as God I shall unceasingly exalt in glory those who in faith and love magnify thee.
 
 *Troparion 1:* That I may obtain the glory on high, O Virgin, I pray thee: grant me relief, and deliver me from the myriad debts, overlooking all things, O All-Pure One, that were done in ignorance and with knowledge, together by day and by night: that rejoicing I may offer unto thee a thanksgiving song.
 
@@ -237,7 +237,7 @@ Light is ever for the righteous; for the Saints, being enlightened by Thee, shin
 
 *(The work of Theophanes.)*
 
-*Tone 6. Ode 1. Heirmos:* Him Who of old hid the pursuing tyrant beneath the wave of the sea, the children of the saved hid beneath the earth; but let us, as the maidens, sing unto the Lord: for gloriously hath He been glorified.
+*Tone 6. Ode 1. Irmos:* Him Who of old hid the pursuing tyrant beneath the wave of the sea, the children of the saved hid beneath the earth; but let us, as the maidens, sing unto the Lord: for gloriously hath He been glorified.
 
 *Refrain: Glory to Thee, O Lord, to Thy Cross and Crucifixion.*
 
@@ -253,7 +253,7 @@ Light is ever for the righteous; for the Saints, being enlightened by Thee, shin
 
 *Other Canon, to the Most Holy Theotokos.*
 
-*Tone and Heirmos the same.*
+*Tone and Irmos the same.*
 
 *Troparion 1:* Thou hast power to do whatsoever thou desirest; thou hast a Son...
 
@@ -266,7 +266,7 @@ Light is ever for the righteous; for the Saints, being enlightened by Thee, shin
 
 *Troparion 4:* O hope and protectress of the hopeless, shameless helper unto all: having opened unto me the heavenly doors, bring me unto thy Son, O Lady, and save me who am gone astray.
 
-*Ode 3. Heirmos:* Beholding Thee Who suspended all the earth without restraint upon the waters hanging upon the Place of the Skull, creation was shaken with great dismay, crying aloud: There is none holy save Thee, O Lord.
+*Ode 3. Irmos:* Beholding Thee Who suspended all the earth without restraint upon the waters hanging upon the Place of the Skull, creation was shaken with great dismay, crying aloud: There is none holy save Thee, O Lord.
 
 *Troparion 1:* Beholding Thee Who suspended all the earth without restraint upon the waters lifted up upon the Tree and pierced in the ribs, the sun was darkened, knowing Thee, O Lord, as the Enlightenment of all.
 

@@ -108,11 +108,11 @@ Thou hast been shown forth more spacious than the heavens, having borne thy Crea
 
 *At the Midnight Office, Canon to the Holy and Life-Creating Trinity:[^6]*
 
-*Ode 1. Tone 1. Heirmos: Thy victorious right hand.*
+*Ode 1. Tone 1. Irmos: Thy victorious right hand.*
 
 *Refrain: Most Holy Trinity, our God, glory to Thee.*
 
-The one Tri-hypostatic Origin, unoriginate, co-eternal, Creator of all, incomprehensible, the Seraphim glorify unceasingly, and every tongue faithfully lauds in hymns.
+The one Tri-hypostatic Origin, unoriginate, co-eternal, Creator of all, incomprehensible, the Seraphim glorify unceasingly, and every tongue faithfully praises in hymns.
 
 That Thou mightest reveal unto mankind Thy singular, thrice-shining Godhead: having fashioned man, Thou didst form him according to Thine image, giving him intellect, word, and spirit, as Lover of mankind.
 
@@ -128,7 +128,7 @@ Thou didst say unto Thy co-working Son and Spirit: Come, let Us go down and conf
 
 The unbegotten Mind, the Father, was figuratively proclaimed by the wise; and the Word, co-unoriginate, is the consubstantial Son; and the Holy Spirit is He Who fashioned the incarnation of man in the Virgin.
 
-*Ode 3. Heirmos: Who alone knowest.*
+*Ode 3. Irmos: Who alone knowest.*
 
 Thou of old didst manifestly appear unto Abraham as three hypostases, yet singular in the essence of the Godhead, figuratively showing forth the truest theology. And faithfully we hymn Thee, the one-originating and thrice-radiant God.
 
@@ -160,7 +160,7 @@ Glory to Thee.
 
 Have mercy on us who cry unto thee, O most pure and spotless one; who call upon thee by night and by day; cleanse our transgressions, for thou hast the Merciful One to hear thy supplications; with a mother's prayer, therefore, intercede and entreat Him.
 
-*Ode 4. Heirmos: Habakkuk, with prophetic eyes, perceived Thee as the mountain...*
+*Ode 4. Irmos: Habakkuk, with prophetic eyes, perceived Thee as the mountain...*
 
 Shine forth upon me, O divine, thrice-radiant illumination, with the rays of Thy beneficent beams; vouchsafe that with the eyes of the heart I may reflect the beauty of the divine splendor, transcending understanding, light-bestowing and sweet.
 
@@ -174,7 +174,7 @@ Even as Thou hast fashioned me according to Thine image and likeness, O divine, 
 
 Thou hast given birth unto One of the Trinity, O most pure one, the divine Son Who became incarnate for our sake from thee, and Who enlightens earthly things with the unwaning light and radiances of the thrice-shining Godhead.
 
-*Ode 5. Heirmos: Illumination.*
+*Ode 5. Irmos: Illumination.*
 
 O Sovereign Trinity, Who hast illuminated without intermediary the primal company of the Angels with the unapproachable rays of Thy goodness: with Thine own radiances enlighten those who sing of Thee in an Orthodox manner, as they chant unto Thee with right faith.
 
@@ -192,7 +192,7 @@ The Father, the Son, and the Holy Spirit, one nature and Godhead, we, the faithf
 
 The utterances of all the Prophets prefigured, O most pure one, thine ineffable and hard-to-explain childbearing, which we have come to know, being mystically taught of the singular and thrice-radiant Godhead.
 
-*Ode 6. Heirmos: The uttermost abyss hath encompassed us...*[^9]
+*Ode 6. Irmos: The uttermost abyss hath encompassed us...*[^9]
 
 As possessing equal power, O transcendent Trinity, in identity of will and desire: Thou art a simple and undivided Unity. Do Thou therefore preserve us by Thy power.
 
@@ -224,7 +224,7 @@ we glorify Thy grace.
 
 O Virgin, unto Him Who was ineffably born of thee, pray that He may relieve our hearts burdened with transgressions in the depth of despair; and raise us up from the despondency of grievous things, to glorify thee, O all-merciful one, the only hope of thy servants.
 
-*Ode 7. Heirmos: We, the faithful, discern thee, O Theotokos, to be a spiritual furnace...*
+*Ode 7. Irmos: We, the faithful, discern thee, O Theotokos, to be a spiritual furnace...*
 
 O Word of God, the consubstantial radiance of God the Ruler of all, even as Thou didst promise: make Thine abode, as beneficent, in me, as Thou art tender-hearted, together with Thy Father and Spirit; and make me fearsome unto demons and passions.
 
@@ -240,6 +240,6 @@ The unoriginate Father, the co-enthroned Son, and the Spirit we equally glorify 
 
 He Who is borne upon the Cherubic throne, the King of all things, took up His abode within thy virginal womb, O most pure one, delivering all from corruption, as Lover of mankind; but even now preserve me by thy prayers.
 
-*Ode 8. Heirmos: A miracle transcending nature was prefigured by the dew-bearing furnace...*
+*Ode 8. Irmos: A miracle transcending nature was prefigured by the dew-bearing furnace...*
 
 By Thy beneficent nodding, O Lord of all, Tri-hypostatic and Almighty, Thou didst stretch out the heavens like a skin, and didst separate the depth of the earth by Thine all-powerful hand. Therefore strengthen Thy servants also in Thy love and faith, O Lover of mankind, that we may hymn Thee unto all ages.

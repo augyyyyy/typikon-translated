@@ -1,7 +1,7 @@
 === LEAF p31 ===
 ...we the faithful call her blessed.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Why hast Thou cast me off from Thy countenance, O unwaning Light, and an alien darkness hath covered me, the wretched one? But turn me back, and unto the light of Thy commandments direct my ways, I pray Thee.[^49]
 
@@ -17,7 +17,7 @@ Rejoicing noetically with the angels, O blessed one, thou truly sanctifiest the 
 
 Having maternal boldness toward thy Son, O all-spotless one, despise not, we pray, the akin providence which is for us; for thee alone do we Christians favorably offer unto the Master as a propitiation.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and hear me, O God of my salvation.[^50]
 
@@ -42,7 +42,7 @@ First wast thou sown upon the earth by the heavenly Husbandman, O all-praised St
 === LEAF p32 ===
 ...Beholding the flowers of Paradise, filling the whole inhabited earth with their fair fragrance, and marveling at their strange sight, which in the winter's ice bloom even more, which is strange among flowers; and the martyr of Christ, who blossomed forth first, and became a door unto those who suffer lawfully, and blooming in the winter of torment, showed unto all who desire to suffer the unerring path, the good champion of the contest, who reached forth with beams of light, O crowned first-sufferer of the martyrs.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 At God's condescension, the fire was put to shame in Babylon of old; therefore the Children in the furnace, with joyful step, as in a meadow dancing, sang: Blessed art Thou, O God of our fathers.[^51]
 
@@ -58,7 +58,7 @@ Lawfully didst thou reprove the lawless, lawful imitator of the Savior, and dids
 
 In time conceiving without knowing wedlock the timeless Word, Who was previously bodiless, O pure one, by the assumption of flesh thou didst bring Him forth; unto Whom we sing, crying in concord: Blessed is the God of our fathers.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The Chaldean tyrant furiously kindled the furnace sevenfold for the godly; but seeing them saved by a better power, he cried out to the Creator and Deliverer: Ye Children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages![^52]
 
@@ -77,7 +77,7 @@ Into the hand of the Creator didst thou commit thy spirit, and the heavenly host
 
 Thou wast the vessel of the unwaning Light, O all-pure one; for thou didst bear the Light unto those in darkness and the shadow, enlightening all things by the grace of divine knowledge; unto Whom we the faithful unceasingly sing: Ye Children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Heaven was dismayed thereat, and the ends of the earth were astonished, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the ranks of angels and men magnify thee, O Theotokos.[^53]
 
@@ -184,7 +184,7 @@ O God of our fathers, Who dealest ever with us according to Thy meekness, remove
 
 *At Matins, both Canons of the Octoechos, and of the Saints, on 4. Whose acrostic is: "I shall sing the radiant stars of monks." Tone 8.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 That which was severed cut the unseverable, and the sun beheld earth which it had not seen; the water drowned the fierce enemy, and Israel traversed the impassable; and the hymn was sung: Let us sing unto the Lord, for gloriously is He glorified![^59]
 
@@ -203,7 +203,7 @@ Winged by sacred disciplines, O wise Father Dalmatus, and adorned with divine te
 
 O all-glorious one who didst bear God, change the dishonor of my passions, and grant me, O Virgin, a thought of compunction; and cause the illumination of repentance to shine, O pure one, in my mind, that I may magnify thee who hast magnified all.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 O Lord, supreme Builder of the heavenly vault and Architect of the Church, do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind.[^60]
 
@@ -236,7 +236,7 @@ As a Virgin and only one among women, who didst without seed bear God in the fle
 
 Beholding the Lamb and Shepherd and Redeemer upon the Cross, the Ewe-lamb exclaimed, weeping and bitterly lamenting, crying aloud: "The world indeed rejoices, receiving redemption through Thee, but my womb burns, beholding Thy crucifixion which Thou endurest for the sake of mercy of compassion, O longsuffering Lord. O abyss of mercy and inexhaustible fountain, have compassion, and grant remission of transgressions unto those who hymn with faith Thy divine sufferings."
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.[^62]
 
@@ -252,7 +252,7 @@ Having shone above all, the divine Council commanded thee to have care over all,
 
 By the slumber of slothfulness, a sinful sleep hath overtaken me, O pure one; by thy vigilant prayer, raise me up now unto repentance.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Why hast Thou cast me off from Thy countenance, O unwaning Light, and an alien darkness hath covered me, the wretched one? But turn me back, and unto the light of Thy commandments direct my ways, I pray Thee.[^63]
 
@@ -271,7 +271,7 @@ Having submitted to the divine laws, thou didst turn away from the law of sin un
 
 As the true Theotokos do all generations of generations glorify thee, who didst clearly become higher than the angels, O most holy Virgin; therefore I cry: Wash my soul which is defiled by passions.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 I will pour out my prayer unto the Lord, and unto Him will I declare my sorrows, for my soul is full of evils, and my life hath drawn near unto hades, and like Jonah I pray: Lead me up from corruption, O God![^64]
 
@@ -295,7 +295,7 @@ Having shone forth by fasting as luminaries, and having overthrown heresies by f
 
 Who among men is sufficient to tell the radiant virtues of the venerable fathers, and their contests and labors, their divine zeal, their boldness, pure life, and divine deeds, which they accomplished upon earth as angels? But nevertheless, honoring these things, let us faithfully sing unto them; for they radiantly stand before Him with the angelic choirs, unceasingly praying for us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 === LEAF p40 ===
 The Hebrew Children in the furnace boldly trampled upon the flame, and changed the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages![^66]
@@ -312,7 +312,7 @@ Having found a blessed end, ye live in the heavenly kingdom, and are united with
 
 Thou didst stay the stream of death, having given birth to the immortal God, O only pure Theotokos; unto Whom in faith we sing: Blessed art Thou, O Lord God, unto the ages!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The Chaldean tyrant furiously kindled the furnace sevenfold for the godly; but seeing them saved by a better power, he cried out to the Creator and Deliverer: Ye Children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages![^67]
 
@@ -328,6 +328,6 @@ Thou didst fast for three periods of forty days, and then didst sleep only so mu
 
 The Lord Who made His abode in thy spotless womb showed thee to be entirely pure and radiant; therefore, cleanse me who am defiled by bitter habits and harmful assaults of adversaries, O Virgin, and account me worthy to sing: Ye people, supremely exalt the Lord unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Every ear was terrified at the ineffable condescension of God, that the Most High willingly came down even unto the flesh...[^68]

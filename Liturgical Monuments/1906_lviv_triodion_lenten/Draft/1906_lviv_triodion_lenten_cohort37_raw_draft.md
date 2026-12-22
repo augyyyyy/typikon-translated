@@ -24,7 +24,7 @@ O simple, uncreated Trinity, beginningless nature, hymned in a Trinity of hypost
 *Both now... Theotokion:*  
 O Mother of God, who without knowing man hast given birth in time unto the timeless Son from the Father: a strange wonder, having remained a virgin while nursing!
 
-*Heirmos:*  
+*Irmos:*  
 Establish, O Lord, upon the rock...
 
 *Sessional Hymn, by Lord Joseph, Tone 8, Podoben: "Thou hast risen from the tomb" (Воскре́слъ є҆сѝ ѿ гро́ба):*[^1064]  
@@ -42,7 +42,7 @@ O God-chosen twelve-fold choir of the Apostles, offer now supplication unto Chri
 O Mother of God, together with the Apostles, entreat the incomprehensible Son and Word of God, Who was ineffably born of thee beyond comprehension, to grant pure peace unto the universe, and before the end to grant us forgiveness of transgressions, and for the sake of His extreme goodness, to make Thy servants worthy of the Heavenly Kingdom!
 
 *Then the Triodion, without prostrations.*[^1067]  
-*Ode 4, Tone 8. Heirmos:*[^1068]  
+*Ode 4, Tone 8. Irmos:*[^1068]  
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity!
 
 *Troparia:*  
@@ -55,7 +55,7 @@ With spiritual rain ye have watered the whole world under the sun, having driven
 *Theotokion:*  
 Save me who have humbled myself, having lived in high-mindedness, O all-pure Virgin, who gavest birth unto Him Who hath exalted our humbled nature!
 
-*Another Canon, in the same tone. Heirmos: I have heard, O Lord:*[^1070]  
+*Another Canon, in the same tone. Irmos: I have heard, O Lord:*[^1070]  
 *Troparia:*  
 O all-honorable assembly of the Apostles, praying unto the Creator of all: ask that He have mercy upon us who praise you!
 
@@ -72,7 +72,7 @@ Rejoice, O fiery-visaged Throne! Rejoice, O light-bearing Lampstand! Rejoice, O 
 === LEAF p363 ===
 *At Matins (continued):*
 
-*Ode 4 of the Great Canon. Another Heirmos:*[^1071]  
+*Ode 4 of the Great Canon. Another Irmos:*[^1071]  
 The prophet heard of Thy coming, O Lord, and was afraid: that Thou wast to be born of a Virgin and appear unto men, and he said: I have heard the report of Thee and was afraid: glory to Thy power, O Lord!
 
 *Troparia:*  
@@ -159,7 +159,7 @@ Undivided in essence, unconfused in persons, I theologize Thee, the one Trinitar
 *Both now... Theotokion:*  
 Thou both givest birth and remainest a virgin, and abidest in both manners a Virgin by nature: He Who is born renews the laws of nature, and the womb gives birth without having conceived: for where God wills, the order of nature is overcome; for He does whatsoever He wills!
 
-*Ode 5. Heirmos:*[^1077]  
+*Ode 5. Irmos:*[^1077]  
 Rising early from the night, O Lover of mankind, enlighten me, I pray Thee, and guide me in Thy commandments, and teach me, O Savior, to do Thy will!
 
 *Troparia:*  
@@ -230,7 +230,7 @@ Thee, the Trinity, we glorify, the one God: Holy, Holy, Holy art Thou, O Father,
 *Both now... Theotokion:*  
 From thee, O incorrupt, unwedded Virgin Mother, did God Who created the ages clothe Himself in my clay, and united unto Himself human nature!
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 I cried with my whole heart unto the compassionate God, and He heard me from the lowest hell, and brought up my life from corruption!
 
 *Troparia:*  

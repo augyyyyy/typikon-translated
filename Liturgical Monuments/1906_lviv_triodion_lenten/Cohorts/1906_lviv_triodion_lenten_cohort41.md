@@ -6,7 +6,7 @@ The great warrior of the bodiless Angels stood before thee in the city of Nazare
 
 *Glory, both now: the same. And again a reading.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *He Who sits in glory upon the throne of the Godhead:*
 
 [Σ] In voices of song, O Virgin, we cry aloud unto thee, O All-praised One: Rejoice, fertile mountain, curdled by the Spirit; rejoice, candlestick, and jar bearing the manna, sweetening the senses of all the pious!
@@ -22,7 +22,7 @@ The great warrior of the bodiless Angels stood before thee in the city of Nazare
 *Katavasia:*
 *He Who sits in glory upon the throne of the Godhead, Jesus the transcendent God, came on a light cloud, with His incorrupt hand, and saved those who cry: Glory to Thy power, O Christ!*
 
-*Ode 5. Heirmos: All things were amazed:*[^1143]
+*Ode 5. Irmos: All things were amazed:*[^1143]
 
 [Ε] Having given birth unto the Way of life, rejoice, O All-immaculate One, who didst save the world from the flood of sin; rejoice, Bride of God, dreadful report and telling; rejoice, dwelling-place of the Sovereign Master of creation!
 
@@ -40,7 +40,7 @@ The great warrior of the bodiless Angels stood before thee in the city of Nazare
 
 *Here follows the canon of the holy patron of the monastery.*[^1144]
 
-*Ode 6. Heirmos: This divine and all-honorable:*
+*Ode 6. Irmos: This divine and all-honorable:*
 
 [Π] Undefiled bridal chamber of the Word, cause of the deification of all, rejoice, O Most Pure One, proclamation of the Prophets; rejoice, adornment of the Apostles!
 
@@ -52,7 +52,7 @@ The great warrior of the bodiless Angels stood before thee in the city of Nazare
 
 *Then the Four-Ode Canon, whose acrostic is: This song is by Joseph:*
 
-*Ode 6, Tone 6. Heirmos: The sea of life surging with tempest:*
+*Ode 6, Tone 6. Irmos: The sea of life surging with tempest:*
 
 Having suffered, O martyrs, and rolling upon the ground like chosen stones, you utterly brought to an end all building of the enemy, and showed yourselves to be temples of the living God!
 
@@ -64,7 +64,7 @@ Make Thy servants, O Master, who have passed away from the earth unto Thee, the 
 *Theotokion:*
 O only All-praised One, pray to the all-hymned Word that remission of sins and a share of divine gifts may be granted unto those who faithfully hymn thee, O Virgin Mother!
 
-*Another Canon. Ode 6, Tone 5. Heirmos: Out of the whale, the Prophet:*[^1145]
+*Another Canon. Ode 6, Tone 5. Irmos: Out of the whale, the Prophet:*[^1145]
 
 Celebrating the memory of the martyrs, O Lord, we send up hymns today, rejoicing divinely!
 
@@ -139,7 +139,7 @@ For the sake of all these supernatural wonders of the All-Pure Mother of God, we
 
 By the prayers of Thine unconquerable Mother, our Champion, deliver us also, O Christ God, from surrounding afflictions, and have mercy upon us, for Thou alone art the Lover of mankind!
 
-*Ode 7. Heirmos: The godly-minded youths worshipped not creation:*[^1151]
+*Ode 7. Irmos: The godly-minded youths worshipped not creation:*[^1151]
 
 [Α] We hymn thee, crying aloud: Rejoice, chariot of the spiritual Sun; true Vine, who didst cultivate the ripe Cluster, distilling wine to gladden the souls of those who glorify thee in faith!
 
@@ -151,7 +151,7 @@ By the prayers of Thine unconquerable Mother, our Champion, deliver us also, O C
 
 [Ι] We, thy servants, pray thee and bow the knee of our heart: Incline thine ear, O Pure One, and save those continually submerged in sorrows, and preserve thy city, O Theotokos, from every capture by the enemy!
 
-*Another Canon. Ode 7, Tone 6. Heirmos: Dew-giving furnace:*
+*Another Canon. Ode 7, Tone 6. Irmos: Dew-giving furnace:*
 
 The all-radiant assembly of Thy divine martyrs, O Many-merciful One, now dwells in Thine unwaning light; by their prayers grant illumination and cleansing from sins unto all, O Christ!
 
@@ -163,7 +163,7 @@ Guide Thy servants who have traversed the tempestuous sea of this painful life u
 *Theotokion:*
 O Ever-Virgin who didst give birth unto the Lawgiver, pray that all transgressions may be taken away in this present season from those who have well chosen to crown themselves through diligence in the divine fast!
 
-*Another Canon. Ode 7, Tone 5. Heirmos: Blessed art Thou:*[^1152]
+*Another Canon. Ode 7, Tone 5. Irmos: Blessed art Thou:*[^1152]
 
 Blessed art Thou, O God, Who hast shown forth marvelous things through the martyrs suffering for Thy sake, all-hymned and all-glorified!
 
@@ -183,10 +183,10 @@ Blessed art Thou, O God, Who didst tame wild beasts and quench fire unto the glo
 
 Blessed art Thou, O God, Who hast translated from death unto unending life those who in life have served Thee in faith!
 
-*Heirmos:*
+*Irmos:*
 *Blessed art Thou, O God, Who beholdest the depths and sittest upon the throne of glory, all-hymned and all-glorious!*
 
-*Ode 8. Heirmos: The pious youths in the furnace:*
+*Ode 8. Irmos: The pious youths in the furnace:*
 
 [Ν] In thy womb thou didst receive the Word; Him Who bears all things thou didst bear; with milk thou didst nourish Him Who by His nod nourishes the whole universe, O Pure One; unto Whom we sing: Bless the Lord, all ye works, and exalt Him above all unto all ages!
 
@@ -199,7 +199,7 @@ Blessed art Thou, O God, Who hast translated from death unto unending life those
 
 [Η] Having given birth unto the Salvation of the world, through Whom we have been lifted up from the earth unto the height: Rejoice, All-Blessed One, protection and dominion, rampart and confirmation of those who sing, O Pure One: Bless the Lord, all ye works, and exalt Him above all unto all ages!
 
-*Another Canon. Ode 8, Tone 6. Heirmos: Out of the flame for the venerable:*[^1153]
+*Another Canon. Ode 8, Tone 6. Irmos: Out of the flame for the venerable:*[^1153]
 
 At the right achievement of the holy martyrs, the heavenly minds marvelled; by their prayers, O Master, show forth Thy mercies richly upon us, O Compassionate One!
 
@@ -211,7 +211,7 @@ O All-Good Word, vouchsafe the life that is in the heavens and holy brightness u
 *Theotokion:*
 By the prayers of Her who bare Thee, O Compassionate One, and of the holy martyrs, and of Thine Apostles, illuminate our souls, that we may glorify Thee in spiritual gladness unto ages of ages!
 
-*Another Canon. Ode 8, Tone 5. Heirmos: The Creator of creation, Whom the Angels dread:*
+*Another Canon. Ode 8, Tone 5. Irmos: The Creator of creation, Whom the Angels dread:*
 
 O holy choirs of martyrs, remember those who sing of you in love and exalt Christ unto ages of ages!
 
@@ -235,11 +235,11 @@ Vouchsafe Thy servants, O Lord, who have departed unto Thee in faith and hope, t
 
 *We praise, we bless, and we worship the Lord:*
 
-*Heirmos:*
+*Irmos:*
 *The Creator of creation, Whom the Angels dread, hymn, O ye people, and exalt Him above all unto all ages!*
 
 === LEAF p408 ===
-*Ode 9. Heirmos: Every earthborn mortal:*[^1154]
+*Ode 9. Irmos: Every earthborn mortal:*[^1154]
 
 [Ι] That we, the faithful, may cry unto thee: Rejoice! having through thee become partakers of everlasting joy, deliver us from afflictions, from barbarian captivity, and from every other wound coming upon sinning men by reason of the multitude of our transgressions, O Maiden!
 
@@ -251,7 +251,7 @@ Vouchsafe Thy servants, O Lord, who have departed unto Thee in faith and hope, t
 
 [Φ] Spare Thine inheritance, O God, overlooking all our sins now, having as an intercessor before Thee on this account Her who on earth bare Thee without seed, Who for Thy great mercy's sake wast pleased to take human form, O Christ!
 
-*Another Canon. Ode 9, Tone 6. Heirmos: God it is impossible for men to see:*
+*Another Canon. Ode 9, Tone 6. Irmos: God it is impossible for men to see:*
 
 Shining forth like light, like the sun, the martyrs illuminated the whole earth with the rays of piety and the beacons of miracles, and dispersed the darkness of polytheism; by their prayers, O God, have mercy upon us!
 
@@ -263,7 +263,7 @@ Let Thy goodness anticipate, O Lord, those who have departed from us by Thy drea
 *Theotokion:*
 At the Angel's voice, ineffably, O Theotokos, thou didst bear the Angel of the Father's Counsel; receive then the voices of thy servants which we offer in the season of the fast, and offer these unto God as incense!
 
-*Another Canon. Ode 9, Tone 5. Heirmos: Rejoice, O Isaiah:*
+*Another Canon. Ode 9, Tone 5. Irmos: Rejoice, O Isaiah:*
 
 Celebrating the triumph of the martyrs, today, O people, let us cry aloud in hymns, singing unto Christ the Arbiter of the contest, Who granted them victories over enemies, Whom in hymns we magnify!
 
@@ -284,13 +284,13 @@ Let us, O people, crown with hymns the valiant army of the King of all and God, 
 
 When Thou shalt raise up all Thy creation to be judged, O Christ, have mercy on Thy faithful servants whom Thou hast received, forgive them their transgressions in this life, and give them rest with Thy saints unto all ages!
 
-*Heirmos:*
+*Irmos:*
 *Rejoice, O Isaiah! The Virgin hath conceived in her womb and borne a Son, Emmanuel, both God and man; the Orient is His name; Whom magnifying, we call the Virgin blessed.*
 
 *Exapostilarion, Podoben: "Give ear, ye women" (Жены̀ ᲂу҆слы́шите):*[^1155]
 The mystery hidden from the ages is made known today: the divine God the Word, the Son of the Virgin Mary, becomes man through compassion, and Gabriel announces the joy of the Annunciation, with whom let us all cry aloud: Rejoice, O Mother of the Lord!
 
-*At the Praises [Lauds], let every breath praise the Lord. We set 4 verses, and we chant Stichera, Tone 4, Podoben: "As one valiant among martyrs" (Ꙗ҆́кѡ до́блѧ):*
+*At the Praises [Praises], let every breath praise the Lord. We set 4 verses, and we chant Stichera, Tone 4, Podoben: "As one valiant among martyrs" (Ꙗ҆́кѡ до́блѧ):*
 
 The Archangel Gabriel confirms the hidden mystery unknown to the Angels, and he comes now unto thee, the only undefiled and fair Dove, the recalling of our race, and he cries aloud unto thee, O All-Holy One: Hail! Prepare thyself by thy word to receive God the Word in thy womb! *(Twice)*
 

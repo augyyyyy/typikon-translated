@@ -5,7 +5,7 @@
 
 *Theotokion:* Thou art the refuge of Christians, O holy one, a rampart and divine protection, protectress unto all of us who hymn thee with love: deliver Thy servants from passions, O good one, that we may hymn thee and bless: Blessed art Thou, [O God] of our fathers!
 
-*Ode 8. Heirmos: The fiery furnace once...*[^47]
+*Ode 8. Irmos: The fiery furnace once...*[^47]
 
 *Troparion 1:* Knowing the uncreated and creative Trinity in three hypostases: O Father, Son, and Holy Spirit, by Whom all creation subsists, preserved by the word of God; therefore renew the first-formed [Adam] by Thy Resurrection!
 
@@ -18,7 +18,7 @@
 === LEAF p42 ===
 ...all who in song glorify Thee unto ages!
 
-*Ode 9. Heirmos: The God Who is a luminary before the sun...*
+*Ode 9. Irmos: The God Who is a luminary before the sun...*
 
 *Troparion 1:* Ruling over all and holding all things together, O most radiant Trinity, through prayers enlighten my darkened soul; O Word Who art unoriginate, absolve my transgressions, that glorifying Thy holy Resurrection, we may magnify Thee!
 
@@ -76,7 +76,7 @@ In iniquities let not those who live divinely stretch forth their hands; for Chr
 
 *On Sunday, Resurrection Canon, work of Cosmas the Monk, Tone 2:*[^52]
 
-*Ode 1. Heirmos: In the deep once Pharaoh's host was overwhelmed by the heavily armed power; but the Word made flesh destroyed sins by His almighty strength: the most glorious Lord, for He is glorified!*
+*Ode 1. Irmos: In the deep once Pharaoh's host was overwhelmed by the heavily armed power; but the Word made flesh destroyed sins by His almighty strength: the most glorious Lord, for He is glorified!*
 
 *Troparion 1:* The ruler of the world, O Good One, unto whom we were enrolled because we obeyed not Thy commandment, is condemned by Thy Cross: for drawing near unto Thee as unto one mortal, he fell from the dominion of his power, and was shown to be weak...
 
@@ -87,7 +87,7 @@ In iniquities let not those who live divinely stretch forth their hands; for Chr
 
 *Theotokion:* Shown to be higher than all creation, visible and invisible, O most pure one; for thou didst bear the Creator as He willed to become incarnate in thy womb: Whom entreat with boldness to save our souls!
 
-*Another Canon to the Cross, work of Sir John of Damascus. Ode 1. Heirmos: Come, ye people, let us sing a song...*[^53]
+*Another Canon to the Cross, work of Sir John of Damascus. Ode 1. Irmos: Come, ye people, let us sing a song...*[^53]
 
 *Troparion 1:* Borne upon the Cross willingly, O Christ God, Thou didst slay the destroyer, and pour shame upon his wickedness, and having renewed mankind: for He is glorified!
 
@@ -95,7 +95,7 @@ In iniquities let not those who live divinely stretch forth their hands; for Chr
 
 *Theotokion:* Who can worthily recount of thee the conception beyond word? For thou didst bear God in the flesh, O most pure one, Who appeared for our salvation!
 
-*Another Canon to the Most Holy Theotokos. Heirmos the same:*[^54]
+*Another Canon to the Most Holy Theotokos. Irmos the same:*[^54]
 
 *Troparion 1:* The immaterial ladder of old, and the path strangely made dry through the sea, foreshadowed thy childbearing, O pure Lady, which we sing: for He is glorified!
 
@@ -104,7 +104,7 @@ In iniquities let not those who live divinely stretch forth their hands; for Chr
 === LEAF p46 ===
 *Theotokion:* He passed through the impenetrable closed door of thy womb, the Sun of Righteousness, O most pure one, shining forth upon the world: for He is glorified!
 
-*Ode 3. Heirmos: The wilderness hath blossomed as a lily, O Lord, the barren Church of the Gentiles by Thy coming, wherein my heart is established.*[^55]
+*Ode 3. Irmos: The wilderness hath blossomed as a lily, O Lord, the barren Church of the Gentiles by Thy coming, wherein my heart is established.*[^55]
 
 *Troparion 1:* Creation was altered at Thy Passion, beholding Thee in humble form mocked by the lawless, Who didst establish all things by Thy divine nod!
 
@@ -112,7 +112,7 @@ In iniquities let not those who live divinely stretch forth their hands; for Chr
 
 *Theotokion:* The angelic ranks were filled with wonder, O most pure one, and human hearts were awed at thy childbearing; therefore we, the faithful, honor thee as Theotokos!
 
-*Another Canon to the Cross. Heirmos: Establish me upon the rock of faith...*
+*Another Canon to the Cross. Irmos: Establish me upon the rock of faith...*
 
 *Troparion 1:* Pouring forth water and blood together from the immortal fountain of the divine side, Thou hast given drink and made me glad, and I sing: There is none holy like our God!
 
@@ -120,7 +120,7 @@ In iniquities let not those who live divinely stretch forth their hands; for Chr
 
 *Theotokion:* Thou alone beyond all the earth wast granted great things above nature; for the God Whom no creation can contain, thou hast contained in thy womb; therefore we all acknowledge thee as Theotokos!
 
-*Another Canon to the Most Pure Theotokos. Heirmos the same:*
+*Another Canon to the Most Pure Theotokos. Irmos the same:*
 
 *Troparion 1:* He Who is above all times, as the Creator and Maker of time...
 
@@ -131,7 +131,7 @@ In iniquities let not those who live divinely stretch forth their hands; for Chr
 
 *Theotokion:* After childbearing, O undefiled one, thou didst remain even as before childbearing; for thou didst bear God Who saved man by the Tree, O most pure Lady and Protectress of our race!
 
-*Ode 4. Heirmos: Coming from the Virgin, neither an intercessor nor an angel, but Thou Thyself, O Lord, didst become incarnate and saved all of me, a man; therefore I cry unto Thee: Glory to Thy power, O Lord!*[^56]
+*Ode 4. Irmos: Coming from the Virgin, neither an intercessor nor an angel, but Thou Thyself, O Lord, didst become incarnate and saved all of me, a man; therefore I cry unto Thee: Glory to Thy power, O Lord!*[^56]
 
 *Troparion 1:* Standing before the tribunal as one condemned, my God, without crying out, O Lord, Thou didst send forth judgment unto the nations, and by Thy Passion, O Christ, Thou hast wrought salvation for the world!
 
@@ -139,7 +139,7 @@ In iniquities let not those who live divinely stretch forth their hands; for Chr
 
 *Theotokion:* Thee, the haven of salvation and unshakable wall, all we faithful [have acquired], O Lady Theotokos; for by thy prayers thou dost deliver our souls from afflictions!
 
-*Another Canon to the Cross. Heirmos: Hearing the report of Thee...*
+*Another Canon to the Cross. Irmos: Hearing the report of Thee...*
 
 *Troparion 1:* Alone as in a winepress, O Lord, Thou didst tread down Thine enemies; for seeing Thy manly raiment dyed with strength, the all-destroying enemy fell, and fallen Adam was raised up!
 
@@ -150,13 +150,13 @@ In iniquities let not those who live divinely stretch forth their hands; for Chr
 === LEAF p48 ===
 ...save those who praise thee, O blessed and all-pure Virgin!
 
-*Another Canon to the Theotokos. Heirmos: Lo, the divine mountain is exalted, the house of the Lord above the hosts, the Theotokos manifestly.*
+*Another Canon to the Theotokos. Irmos: Lo, the divine mountain is exalted, the house of the Lord above the hosts, the Theotokos manifestly.*
 
 *Troparion 1:* Transcending the laws of nature, having alone borne the Ruler of creation, thou wast accounted worthy of the divine calling!
 
 *Troparion 2:* Marvel! How the fire did not consume thy holy womb, prefiguring the bush of old, O pure one! Marvelous and awesome is thy childbearing, wherein the apostolic choir was magnified!
 
-*Ode 5. Heirmos: Thou wast a Mediator between God and men, O Christ God; through Thee, O Master, we have found access from the night of ignorance unto the primal light, Thy Father.*[^57]
+*Ode 5. Irmos: Thou wast a Mediator between God and men, O Christ God; through Thee, O Master, we have found access from the night of ignorance unto the primal light, Thy Father.*[^57]
 
 *Troparion 1:* As a cedar, O Christ, Thou didst crush the pride of enemies, O Master, willingly consenting to be lifted up in Thy flesh upon the cypress, the pine, and the cedar!
 
@@ -164,7 +164,7 @@ In iniquities let not those who live divinely stretch forth their hands; for Chr
 
 *Theotokion:* Entreat Thy Son and Lord, O pure Virgin, [granting] deliverance to the captive, and to bestow peace from adverse assaults upon those who hope in thee!
 
-*Another Canon to the Cross. Heirmos: Giver of light...*
+*Another Canon to the Cross. Irmos: Giver of light...*
 
 *Troparion 1:* Seeking the drachma lost in darkness, Thou didst find it, O Lord: for upon the Cross in the flesh Thou didst shine forth Thy light; desiring the resurrection of the fallen, Thou callest Thine own friends, saying: Rejoice with Me! Therefore we praise Thy Resurrection, O Christ...
 
@@ -173,7 +173,7 @@ In iniquities let not those who live divinely stretch forth their hands; for Chr
 
 *Theotokion:* Having given birth to Christ, the all-blessed Creator of all, rejoice, O pure one! Rejoice, thou who hast borne the Light for all! Rejoice, thou who didst contain the uncontainable God!
 
-*Another Canon to the Theotokos. Heirmos the same:*
+*Another Canon to the Theotokos. Irmos the same:*
 
 *Troparion 1:* Ye clouds, drop down the sweetness of gladness upon those on earth; for a Child is given, the Son Who is before ages, the Most High incarnate of the Virgin!
 
@@ -181,7 +181,7 @@ In iniquities let not those who live divinely stretch forth their hands; for Chr
 
 *Theotokion:* Thou wast adorned beyond all angelic majesty, having conceived God, the Creator of the angels, O most pure Mother, having taken flesh and being ensouled and incarnate, O undefiled one!
 
-*Ode 6. Heirmos: Held fast in the abyss of sins, I call upon the unfathomable abyss of Thy compassion: from corruption, O my God, raise me up!*[^58]
+*Ode 6. Irmos: Held fast in the abyss of sins, I call upon the unfathomable abyss of Thy compassion: from corruption, O my God, raise me up!*[^58]
 
 *Troparion 1:* As an evildoer the Righteous One was condemned, and with two lawless men is nailed to the Tree, granting remission unto the guilty by His own blood!
 
@@ -189,7 +189,7 @@ In iniquities let not those who live divinely stretch forth their hands; for Chr
 
 *Theotokion:* Without knowing man thou didst bear God, and dost remain ever-virgin, revealed as the true dawn of the Godhead, shining forth the images of thy God!
 
-*Another Canon to the Cross. Heirmos: Abyss of sins...*
+*Another Canon to the Cross. Irmos: Abyss of sins...*
 
 *Troparion 1:* Hades was abolished by Thy power, O Christ, and we earthborn were delivered from the nether...
 
@@ -200,7 +200,7 @@ In iniquities let not those who live divinely stretch forth their hands; for Chr
 
 *Theotokion:* A Son came forth from thee, O Theotokos, Who created thee before the ages, the Son before all creation: Whom entreat ever for the whole world!
 
-*Another Canon to the Most Pure Theotokos, the same [heirmos]:*
+*Another Canon to the Most Pure Theotokos, the same [irmos]:*
 
 *Troparion 1:* Human nature, enslaved to sin, O holy Lady, through thee received freedom; for thy Son as a lamb is slain for all!
 
@@ -210,7 +210,7 @@ In iniquities let not those who live divinely stretch forth their hands; for Chr
 
 *Kontakion of the day, if they have one; and the choir says [it].*[^59]
 
-*Ode 7. Heirmos: The god-opposing command of the lawless tyrant raised up a lofty flame; but Christ spread out spiritual dew upon the pious children: He is blessed, the God of our fathers!*
+*Ode 7. Irmos: The god-opposing command of the lawless tyrant raised up a lofty flame; but Christ spread out spiritual dew upon the pious children: He is blessed, the God of our fathers!*
 
 *Troparion 1:* Thou couldst not bear, O Master, to see the human race tormented by mortal sin; having come, O Savior, Thou hast renewed [it] by Thine own blood, having become truly man: Blessed and all-glorious is God!
 

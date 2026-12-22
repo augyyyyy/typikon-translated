@@ -1,7 +1,7 @@
 === LEAF p301 ===
 ...to be tormented; but bowing thy knees, shed tears for her, that He Who gave His Blood as a ransom may be inclined by thy prayers, and lead me forth from thence!
 
-*Another Heirmos, the same:*
+*Another Irmos, the same:*
 
 *Troparion (Martyrs):* Having unconquerable strength and invincible might, O Martyrs of Christ, ye reproached the godless decree of the tormentors, and were shown heirs of the heavenly Kingdom, being illuminated by the rays of the Trinity, O right-marvelous ones!
 

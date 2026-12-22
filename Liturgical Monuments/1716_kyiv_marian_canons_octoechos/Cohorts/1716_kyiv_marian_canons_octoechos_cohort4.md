@@ -5,7 +5,7 @@
 *On Thursday at Small Compline,*[^15]
 *Supplicatory Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 1. Heirmos:*
+*Ode 1, Tone 1. Irmos:*
 Having delivered Israel from cruel bondage, and led them through the impassable deep as on dry land, seeing the enemy drowned, they sing a song unto God in rejoicing, Who works wonders with a high arm: for He has been glorified.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -28,7 +28,7 @@ Beholding the Creator and thy Son upon the Cross, O All-Immaculate One, filled w
 
 **[Right Page — Fol. 21r]**
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Let not the mortal boast in his own wisdom nor in riches, but in the faith of the Lord, crying in Orthodox manner unto Christ God, and singing ever: Establish me upon the rock of Thy commandments, O Master.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -49,7 +49,7 @@ Having boldness unto Christ God as a Mother, O Pure One, pray ever that we may b
 *Theotokion:*
 Beholding her own Son lifted up upon the Cross, the All-Pure One cried aloud, and in heartache exclaimed, crying: O Son, what have the wicked and lawless done unto Thee, who were filled with Thy gifts!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Of old Habakkuk heard Thy marvelous report, O Christ, and with fear cried aloud: God shall come from Theman, and the Holy One from the mountain overshadowed by the dense forest, to save His anointed ones; glory to Thy power, O Lord!
 
 === LEAF p32 ===
@@ -72,7 +72,7 @@ Thee alone after God do we have as an end, a hope unashamed, and a protection, O
 *Theotokion:*
 Seeing the Son Whom thou didst bear without seed nailed to the Cross, the All-Immaculate One cried aloud as a Mother, and weeping said: What new and marvelous and incomprehensible wonder do I see happening unto Thee, O my Son!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Rising early at night, we praise Thee, O Christ God, Who becamest poor for our sake, and didst suffer Crucifixion and death in the flesh.
 
 **[Right Page — Fol. 22r]**
@@ -95,7 +95,7 @@ Unto us who are grievously sick together in soul and body with sinful passions, 
 *Theotokion:*
 Seeing her Son upon the Wood of the Cross, the All-Immaculate One was torn in her inward parts, and with tears cried aloud: I am filled with awe at Thy long-suffering, O my Son, beholding a new wonder: how Thou, being sinless, dost endure an unjust death!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cry with salvation from the sea monster, O Lover of mankind, and bring me up from the depth of sins, I pray Thee.
 
 *Troparion:*
@@ -127,7 +127,7 @@ Beholding the Lamb and Shepherd hanging dead upon the Tree, the Undefiled Ewe cr
 
 **[Right Page — Fol. 23r]**
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The youths nurtured in the faith of godliness took no heed of the ungodly command, and feared not the threat of fire, but standing in the midst of the flame they sang: Blessed art Thou, O God of our fathers!
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -148,7 +148,7 @@ Thou art the Protectress of all who are in the world, the Rampart of Christians,
 *Theotokion:*
 Seeing her Son hanging upon the Cross, the All-Pure Virgin was filled with awe and wonder, and said: How shall I endure seeing Thee slain, the Prince of life and Giver of life!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 A great wonder was prefigured by the dew-dropping furnace in an image: as it received them, it did not burn the youths, even so neither did the Divine Fire burn the Virgin into whom He entered pure; therefore singing we cry aloud: Let all creation bless the Lord, and exalt Him above all unto all ages!
 
 
@@ -174,7 +174,7 @@ Torn in maternal inward parts and filled with many tears, she who purely bore Th
 
 **[Right Page — Fol. 24r]**
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Ineffable is the Mystery of the Virgin: for she was shown to be the Heaven, the Cherubic Throne, and the Light-Bearing Bridal Chamber of Christ God the Almighty; whom in godliness as the Theotokos we all magnify.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -204,7 +204,7 @@ Knowing the seedless Birthgiving, when she beheld Thee, O Lover of mankind, hang
 *On Friday at Small Compline,*[^16]
 *Supplicatory Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 1. Heirmos:*
+*Ode 1, Tone 1. Irmos:*
 Let us all sing a song of victory unto God Who wrought marvelous wonders with a high arm, and saved Israel: for He has been glorified.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -225,7 +225,7 @@ O Unwedded Sovereign Lady, depart not, praying ever unto my Creator and God on b
 *Theotokion:*
 Animate Palace of the Womb, and Fire-Resembling Throne: together with the Holy Martyrs and the Apostles, pray Christ unceasingly to deliver us from tribulations.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The Stone which the builders rejected, the same has become the head of the corner: this is the Rock whereon Christ established His Church, which He redeemed from the nations.
 
 **[Right Page — Fol. 25r]**
@@ -248,7 +248,7 @@ Calm the cruel surges of the flesh, and quench the flame of passions, O Virgin, 
 *Theotokion:*
 Having come forth naturally from thee, O Theotokos, the Word was wholly clothed in Adam; pray Him therefore to deliver us from passions, various tribulations, and eternal fire.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Foreseeing in the Spirit the Incarnation of the Word, the Prophet Habakkuk proclaimed, saying: When the years draw near, Thou shalt be known; when the time comes, Thou shalt appear; glory to Thy power, O Lord!
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -273,7 +273,7 @@ Hope of the hopeless, Helper of the poor, Consolation of the weeping, Cleansing 
 *Theotokion:*
 O Pure and Blessed Virgin Mother, who alone didst change the curse of all: together with the Apostles, Martyrs, and Prophets, pray Him Who came forth from thy womb to save the souls of those who hymn thee.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Grant us Thy peace, O Son of God; for other than Thee we know no god, we name Thy Name, for Thou art the God of the living and of the dead.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -296,7 +296,7 @@ O thou who didst give birth to the Creator and Redeemer of all, deliver me from 
 *Theotokion:*
 Having appeared as a spiritual place of sanctification, wholly sanctify me, O Sovereign Lady, and pray together with the Saints and Wise Apostles to save me, O Virgin.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Imitating the type of Jonah I cry: O Good One, free my life from corruption, and save me, O Savior of the world, who cry: Glory to Thee!
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -325,7 +325,7 @@ Cast me not away, O Christ, abhor me not, O Savior; the Ewe that bore Thee in th
 *Lord, have mercy (3 times). Glory... Both now... Sessional Hymn, Tone 1:*
 The Prophets foretold thee, O All-Pure Maiden, as the Cloud of the ever-existing Divine Light, O Virgin, and Ark, and Lampstand, and Jar, and Unhewn Mountain; for from thee without seed came forth in the latter times Christ our God, even as the Father was well pleased.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 When the fire was harmless unto Thy children in the furnace, O Savior, and harmed them not, then the three, as with one mouth, sang and blessed, saying: Blessed is the God of our fathers!
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -348,7 +348,7 @@ We thy servants ever pray thee, O All-Pure and Spotless One, day and night prayi
 
 **[Right Page — Fol. 27r]**
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him at Whom angels and all hosts tremble as Creator and Lord, sing, ye priests; glorify, ye children; bless, ye peoples; and exalt Him above all unto all ages!
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -369,7 +369,7 @@ Great and ineffable is thy strength, O Virgin, having unconquerable divine compa
 *Theotokion:*
 As an animate Vineyard, O Virgin, thou didst put forth for us the ripe Cluster, which poured out the wine of remission and drove away the drunken stupor of sin.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The light-bearing cloud, wherein the Master of all descended from heaven like dew upon the fleece, and became incarnate for our sake, He Who is without beginning having become man: all of us magnify thee as the pure Mother of our God.
 
 === LEAF p38 ===
@@ -404,7 +404,7 @@ Impassable Door, Gate of Paradise, Path of those who are being saved, Way of sal
 *Supplicatory Canon to the Most Holy Theotokos.*
 *(Which let those who are slandered, in sorrows and in tribulations chant)*
 
-*Ode 1, Tone 2. Heirmos:*
+*Ode 1, Tone 2. Irmos:*
 In the deep of old, the overwhelming power drowned all Pharaoh's host; and the Incarnate Word consumed all-wicked sin: the supremely glorious Lord, for He has been glorified.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -432,7 +432,7 @@ Deliver us, we pray thee, who flee unto thee, O Theotokos, from enemies visible 
 *Theotokion:*
 Take away the reproach of men and the slanders of conspirators from me, O Theotokos, I pray thee, that with zeal I may glorify the Lord Whom thou didst nourish.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Establish us through Thyself, O Lord, Who by the Tree didst put transgressions to death, and plant Thy fear in our hearts, as Thou art the Lover of mankind.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -455,7 +455,7 @@ Unquenchable Lamp, Ray shining ever: enlighten me who am held fast by the night 
 
 **[Right Page — Fol. 29r]**
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard, O Lord, Thy glorious dispensation, and I glorified Thee, O Merciful One, Thine incomprehensible power.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -483,7 +483,7 @@ Subdue, O Sovereign Lady, the exalted neck of the enemies who boast greatly, and
 *Theotokion (continued):*
 and victory unto those who call upon thee, O Mother of God, granting speedy joy!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 The glowing coal having appeared, the Sun shone forth from the virginal womb, granting the enlightenment of the knowledge of God unto those who wander in darkness.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -504,7 +504,7 @@ The enemy has armed himself subtly against us, desiring to destroy us with his t
 *Theotokion:*
 Who shall recount the abyss of thy protections, O Pure One, and the strength of thy power? Therefore speedily anticipate us who are in distress.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Held fast in the abyss of sins, I call upon the unfathomable abyss of Thy tender mercy: bring me up from corruption, O my God!
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -530,7 +530,7 @@ Having given birth to the Incomprehensible Lord, thou wast shown to be a Virgin 
 *Lord, have mercy (3 times). Glory... Both now... Sessional Hymn, Tone 2:*
 Fervent prayer, and saving insurmountable rampart, fountain of mercy, refuge for the world: earnestly we cry unto thee: O Theotokos and Sovereign Lady, anticipate us, and deliver us from perils, who alone art a speedy protectress.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thy marvelous Nativity, O Christ, from the Virgin prefiguring clearly, Thou didst preserve the youths unburnt in the furnace, who sang in hymns: Blessed art Thou, O God of our fathers!
 
 *Verse: Most Holy Lady Theotokos, save us.*

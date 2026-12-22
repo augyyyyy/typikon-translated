@@ -8,7 +8,7 @@ By Thy wound heal the passions of my soul; by the piercing of Thy side stay the 
 *Theotokion:*  
 The fair Maiden gave birth unto Thee Who art fair in beauty; Whom beholding in suffering having neither form nor beauty, O Savior, weeping she said: Beyond understanding, O my Son, I marvel at Thy humility, whereby Thou savest humbled human nature!
 
-*Another Triode. Heirmos: "Shine, shine" (Свѣти́сѧ свѣти́сѧ):*[^800]  
+*Another Triode. Irmos: "Shine, shine" (Свѣти́сѧ свѣти́сѧ):*[^800]  
 Make ready, be radiant, all ye people of God, and beholding the Tree of the Cross lying forth, kiss it with fear, and receive joy, ever glorifying the Lord of glory Who was lifted up upon it!
 
 *Troparion:*  
@@ -24,7 +24,7 @@ Thou hast been shown forth, O Virgin, as the great mountain in which Christ took
 *Troparion:*  
 Divine scepter of the Church, O Cross, courage of the army! In reliance upon thee we vanquish the warriors; grant victories over the barbarians unto us who ever bow down before thee!
 
-*Heirmos:*  
+*Irmos:*  
 *O Mother and Virgin, and true Theotokos, who without seed gavest birth unto Christ our God, Who was lifted up in the flesh upon the Cross: thee do all we the faithful worthily magnify now together with Him.*[^802]
 
 *Photogogic of the tone, and the present Exapostilarion:*  
@@ -137,7 +137,7 @@ O Lord, we are Thy people, and the sheep of Thy pasture; turn us back who have g
 *Canon of the Menaion, and the present Triode by Lord Joseph.*  
 *And the canticle is recited.*
 
-*Ode 4, Tone 1. Heirmos: "On divine watch" (На бж҃е́ственнѣй стра́жи / Ἐπὶ τῆς θείας φυλακῆς):*[^825]  
+*Ode 4, Tone 1. Irmos: "On divine watch" (На бж҃е́ственнѣй стра́жи / Ἐπὶ τῆς θείας φυλακῆς):*[^825]  
 Bestow upon us sanctification-giving grace, O holy Cross, establishment and boast of the apostles! Thou liest forth today for veneration by all the universe, lightening for us the time of fasting.
 
 === LEAF p297 ===
@@ -150,7 +150,7 @@ With the divine plow of the Cross ye plowed the earth, O divine disciples, showi
 *Theotokion:*  
 O Mother of the Good God, sweeten my soul, which the evil one hath wretchedly afflicted by evil custom, having deceived me; that as the cause of salvation I may ever hymn thee who art much-praised!
 
-*Another Triode [by Lord Theodore], Tone 7. Heirmos: "Thy bodily coming, O Christ" (Пло́тское прише́ствїе твоѐ Хрⷭ҇тѐ):*[^827]  
+*Another Triode [by Lord Theodore], Tone 7. Irmos: "Thy bodily coming, O Christ" (Пло́тское прише́ствїе твоѐ Хрⷭ҇тѐ):*[^827]  
 The all-precious Cross is set forth today; let us approach, let us kiss it, for it is the horn of our salvation!
 
 *Troparion:*  
@@ -166,10 +166,10 @@ Thou gavest birth, O unwedded Maiden, unto God, O All-immaculate Lady, Who holds
 *Troparion:*  
 O apostles, intercessors of the world, pray that we also may be saved who hold fast the weapon, the Cross of Christ!
 
-*Heirmos:*  
+*Irmos:*  
 *Being assured of Thy bodily coming, O Christ, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord!*
 
-*Ode 8, Tone 1. Heirmos: "This chosen [and holy day]" (Сѐй нарече́нный / Αὕτη ἡ κλητὴ):*[^828]  
+*Ode 8, Tone 1. Irmos: "This chosen [and holy day]" (Сѐй нарече́нный / Αὕτη ἡ κλητὴ):*[^828]  
 Rejoice, O tripartite and divine Cross, upon which One of the Trinity, having borne flesh, was nailed! Deliver us who were plunged into the depth of impiety, who exalt Him above all forever!
 
 *Troparion:*  
@@ -182,7 +182,7 @@ Woe is me! What a fearsome throne is that one, whereon Thou, O Word, having sat,
 Without departing from the Father's bosom, Thou didst recline in the bosom of the Virgin, for the recalling of the human race, whose likeness, O Jesus, Thou didst bear in Thy tender mercy; therefore do we mortals sing of Thee forever!
 
 === LEAF p298 ===
-*Another Triode [by Lord Theodore], Tone 7. Heirmos: "The only unoriginate" (Е҆ди́наго безначя́льнаго / Τὸν μόνον ἄναρχον):*[^829]  
+*Another Triode [by Lord Theodore], Tone 7. Irmos: "The only unoriginate" (Е҆ди́наго безначя́льнаго / Τὸν μόνον ἄναρχον):*[^829]  
 We honor Thy Cross-bearing week as worthy of veneration, for in thee, bowing down before the precious Tree, we cry aloud: Bless, ye priests; ye people, exalt Him above all unto all ages!
 
 *Troparion:*  
@@ -200,10 +200,10 @@ Him Who fashioned Adam in His image, and Who came forth from his seed, and Who d
 O twelve-stringed harp of the Church, singing the word of wisdom: O apostles, for those who hymn you ask that they may behold the Passion of the Lord, and sing forever![^830]
 
 *We praise, bless, and worship the Lord, singing and exalting Him above all unto all ages.*  
-*Heirmos:*  
+*Irmos:*  
 *The only unoriginate King of glory, Whom the heavenly powers bless, and before Whom the angelic orders tremble: praise Him, ye priests; ye people, exalt Him above all unto all ages.*
 
-*Ode 9, Tone 1. Heirmos: "Shine, shine" (Свѣти́ся, свѣти́ся / Φωτίζου, φωτίζου):*[^831]  
+*Ode 9, Tone 1. Irmos: "Shine, shine" (Свѣти́ся, свѣти́ся / Φωτίζου, φωτίζου):*[^831]  
 Be clear, shine, O Church of God, with the rays of the Cross, which thou bearest lying forth unto all the faithful for veneration; and flee away, all ye demon host filled with darkness!
 
 *Troparion:*  
@@ -215,7 +215,7 @@ Divine foundations of the Church of Christ, preserve all things in the establish
 *Theotokion:*  
 O thou who didst receive joy at the archangel's voice, consume now the soul-destroying grief of my heart, and grant me, O Pure Lady, joy-producing mourning, that I may find divine consolation there!
 
-*Another Triode [by Lord Theodore], Tone 7. Heirmos: "Thee the most pure Mother and Virgin" (Тя̀ пречи́стꙋю Мт҃рь и҆ Дв҃ꙋ / Τὴν ὑπὲρ νοῦν):*[^832]  
+*Another Triode [by Lord Theodore], Tone 7. Irmos: "Thee the most pure Mother and Virgin" (Тя̀ пречи́стꙋю Мт҃рь и҆ Дв҃ꙋ / Τὴν ὑπὲρ νοῦν):*[^832]  
 Prefigured of old, thou didst sweeten the waters of Marah, O all-honorable Tree: sweeten thou my abstinence, O Cross of Christ, who art venerated today![^833]
 
 *Troparion:*  
@@ -232,7 +232,7 @@ Thee the glorious and only Theotokos, who didst contain in thy womb the uncontai
 *Troparion:*  
 Thee the fiery sound, the apostles, as having burned up every matter of deception and planted piety in the world, do we magnify in hymns![^834]
 
-*Heirmos:*  
+*Irmos:*  
 *Thee the most pure Mother and Virgin, who didst contain in thy womb the uncontainable Word, and didst bear Him in the flesh, do we magnify in hymns.*
 
 *Photogogic of the tone.*

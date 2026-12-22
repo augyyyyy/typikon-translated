@@ -5,7 +5,7 @@ Beholding the weapons of threat and the torturer of fire-bearing flame, having a
 *Theotokion:*
 Having in thy womb, in a manner befitting God, Him Who holds all things in His palm, O Mother of God,[^188] thou dost preserve them that cry: Blessed art thou among women, O all-immaculate one![^189]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Stretching forth his hands, Daniel shut the lions' gaping mouths in the den; and girded with virtue, the youths, lovers of piety, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord![^190]*
 
 *Troparion:*
@@ -20,7 +20,7 @@ Driving away diseases of men, with thine anointings thou dost perfume souls, O m
 *Theotokion:*
 As [our] nature received a glorious crown by thy divine childbearing, grant me to be a conqueror of enemies in battle, to be crowned with a bright crown of thy gifts, and to cry aloud: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Eve indeed, by the sickness of disobedience, brought in the curse; but thou, O Virgin Mother of God, by the blossoming of thy fruit-bearing, didst bud forth blessing unto the world; therefore all of us magnify thee![^192]*
 
 *Troparion:*
@@ -132,9 +132,9 @@ Into all the earth went forth the saving proclamation, O God-beholding Apostles,
 === LEAF p65 === (Fol. 32r)
 ...brought men enlightened by grace unto Christ: * therefore pray, * that peace and great mercy * may be granted unto our souls!
 
-*Canon of the Theotokos with the Heirmos on 6; and of the Apostles, two canons, on 8.*
+*Canon of the Theotokos with the Irmos on 6; and of the Apostles, two canons, on 8.*
 *Canon of the Holy Apostle Bartholomew, Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *The overpowering power once cast down the entire host of Pharaoh in the deep; and the incarnate Word abolished all-wicked sin, the most glorious Lord, for He has been gloriously glorified![^212]*
 
 *Troparion:*
@@ -149,7 +149,7 @@ Truly a God-bearing coal wast thou shown forth, kindled by the dawn of the Divin
 *Theotokion:*
 O pure one, tell us how thou dost suckle, and how thou wast a Mother, shining with the seals of virginity? Seek not the abyss, which is unapproachable by nature; God alone and Lord of all searched it out, Whom also I bore in the flesh!
 
-*Another Canon, of Saint Barnabas, Tone and Heirmos the same [Tone 2].*
+*Another Canon, of Saint Barnabas, Tone and Irmos the same [Tone 2].*
 *Troparion:*
 As thou art a good man, and wast shown forth as a son of consolation, drive away the affliction of my soul, and the soul-destroying sorrow of sin, that being filled with gladness, I may hymn thee!
 
@@ -164,7 +164,7 @@ The divine choir of maidens divinely hymns thee as the fair one among women, O M
 *Katavasia according to the Typikon.*
 
 === LEAF p66 === (Fol. 32v)
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *The desert blossomed like a lily, O Lord, the barren Church of the Gentiles, by Thy coming, wherein my heart is established![^216]*
 
 *Troparion:*
@@ -179,7 +179,7 @@ With the salt of grace thou didst stop the corrupting putrefaction of idols, O a
 *Theotokion:*
 Thee who alone art Virgin and Mother do we honor, as having become for us the mediatress of salvation, O spotless one, and delivering the world by thy prayers!
 
-*Another Canon, Heirmos the same:*
+*Another Canon, Irmos the same:*
 *Troparion:*
 A willing cloud carrying rain for us from the fountain of grace wast thou seen, O glorious Barnabas, watering the torrent of delight![^218]
 
@@ -209,7 +209,7 @@ By words wast thou shown forth, * declaring the heavenly glory of God,[^222] * b
 *Both now... of the Feast, or Theotokion:*
 As the all-immaculate bride of the Creator, * as the unwedded Mother of the Redeemer, * as the receptacle of the Comforter, O all-hymned one: * since I am a foul dwelling place of iniquity * and a plaything of demons, having come to awareness, * make haste to deliver me from their evildoing, * and make me a bright dwelling place of virtues, O light-bearing and incorruptible one; * drive away the cloud of passions, * and vouchsafe me to partake of things on high * and of the unwaning Light, * by thy prayers!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Thou hast come from the Virgin, neither an ambassador nor an angel, but Thyself, O Lord, incarnate, and hast saved me, whole man; therefore I cry unto Thee: Glory to Thy power, O Lord![^223]*
 
 *Troparion:*
@@ -224,7 +224,7 @@ Thou didst trouble the seas of the Gentiles, O Apostle, as an excellent horse, h
 *Theotokion:*
 Healing Eve's ancient transgression, the Super-Divine One took up abode in thee, the spotless and all-pure one, and renewed me, fallen man, entirely!
 
-*Another Canon, Heirmos the same:*
+*Another Canon, Irmos the same:*
 
 === LEAF p68 === (Fol. 33v)
 *Troparion:*
@@ -242,7 +242,7 @@ Having become a partaker of the sufferings of the Savior, O all-praised Barnabas
 *Theotokion:*
 The curse of Eve the foremother was abolished through thee, O all-immaculate one; for thou didst give birth unto the incarnate co-eternal Word, Who crowned the world with blessings!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou hast become a Mediator between God and men, O Christ God; for through Thee, O Master, we have access unto Thy Father, the Originator of light, out of the night of ignorance![^228]*
 
 *Troparion:*
@@ -257,7 +257,7 @@ Having drawn near unto the First Light, thou wast a second light, enlightened by
 *Theotokion:*
 Remembering thy words, we now call thee blessed;[^229] for through thee, O spotless one, we have found blessedness, and have been enriched with honorable, true life!
 
-*Another Canon, Heirmos the same:*
+*Another Canon, Irmos the same:*
 *Troparion:*
 Having passed beyond the shadow of the Law, and shining with grace, preaching the good tidings of the fulness of the Gentiles, thou didst enlighten them by the preaching of Christ, O God-wise Barnabas!
 
@@ -273,7 +273,7 @@ Fire in thy womb, Christ God, beyond word didst thou hold, O all-pure Mother of 
 === LEAF p69 === (Fol. 34r)
 ...even as Isaiah foretold;[^231] and beyond nature, O Birthgiver of God, didst thou give birth unto Him!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Wallowing in the abyss of sins, I invoke the unfathomable abyss of Thy compassion: from corruption, O God, raise me up![^232]*
 
 *Troparion:*
@@ -288,7 +288,7 @@ Having the Fountain of Wisdom, the unoriginate Word, as Teacher, O most glorious
 *Theotokion:*
 Beyond nature didst thou give birth, O Virgin, and remainest a Virgin, manifesting the images of the true Godhead of thy Son and God!
 
-*Another Canon, Heirmos the same:*
+*Another Canon, Irmos the same:*
 *Troparion:*
 Christ God, the Sun of Righteousness and Master, shone forth upon the world,[^234] flashing forth Barnabas and Paul as shining rays!
 
@@ -307,7 +307,7 @@ Thou wast shown forth as a great sun unto the universe * by the radiance of thy 
 *Ikos:*
 As a heaven declaring the glory of God wast thou seen by the Holy Spirit,[^237] O God-beholding Apostle, and like a bright sun wast thou shown forth unto the world, driving away deceitful gloom by divine grace; therefore I pray thee, and make my supplication: by thy divine rays enlighten the blinded pupils of my soul, O exceedingly wealthy one, and grant my opening lips a word to hymn thee on the day of thy memory, wherein every believer rejoicing praises thee, O Bartholomew, Apostle of the Lord!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The God-opposing decree of the lawless tyrant raised a high flame; but Christ spread spiritual dew over the pious youths, He Who is blessed and supremely praised![^238]*
 
 === LEAF p70 === (Fol. 34v)
@@ -323,7 +323,7 @@ With the color of virtues, O most blessed Bartholomew, thou didst portray the di
 *Theotokion:*
 Beholding hanging upon the Wood the ripe Cluster of grapes which thou didst bud forth uncultivated, O pure one,[^240] thou didst cry aloud: O sweet Child, distil for me the sweet wine,[^241] whereby the drunkenness of the passions is taken away!
 
-*Another Canon, Heirmos the same:*
+*Another Canon, Irmos the same:*
 *Troparion:*
 Thou didst proclaim, O Barnabas, Him Who rests in the holy of holies,[^242] the Son co-unoriginate with the Father and co-enthroned, Who became man, working salvation for us!
 
@@ -336,7 +336,7 @@ He that nurtured thee, O Barnabas, having sprouted the blossoming word of grace,
 *Theotokion:*
 Directing my life, O all-honorable one, guide me unto thy calm haven, thou that didst give birth unto God, the Fountain of good things, Who grants ungrudging goodness unto all the faithful!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The fiery furnace in Babylon once divided its action by divine command, burning the Chaldeans, but bedewing the faithful who sang: Bless the Lord, all ye works of the Lord![^244]*
 
 *Troparion:*

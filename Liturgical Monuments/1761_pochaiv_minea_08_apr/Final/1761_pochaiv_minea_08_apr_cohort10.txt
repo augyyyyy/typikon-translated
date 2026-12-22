@@ -32,7 +32,7 @@ even all who glorify and worship thee.
 
 "What is this visible sight that is seen with mine eyes, O Master? Bearing all creation, Thou art lifted up upon the Tree, and Thou diest, Who givest life unto all!" weeping, the Mother of God said when she beheld Him lifted up upon the Cross, God and man, Who shone forth ineffably from her.
 
-*Canon, Tone 8. Ode 1. Heirmos:*
+*Canon, Tone 8. Ode 1. Irmos:*
 
 The wonderworking rod of Moses, striking the sea crosswise and dividing it, once submerged Pharaoh the charioteer; but it saved Israel, the fleeing foot-traveler, as he sang a hymn unto God.
 
@@ -48,7 +48,7 @@ Desiring to obtain the good things that surpass the mind, O blessed one, thou di
 
 Co-eternal and only-begotten with the Father and the Spirit, the Word of God appeared from thee upon earth as man, O Virgin Mary, Mother of God, and saved all the world, who sing a hymn unto the Lord.[^69]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 O Christ, Who in the beginning didst establish the heavens with understanding and didst found the earth upon the waters: establish me upon the rock of Thy commandments, for none is holy save Thee, the only Lover of mankind!
 
@@ -77,7 +77,7 @@ O unwedded and pure Virgin Mother of God, sole intercessor and protection of the
 
 Beholding Thee dead, stretched out upon the Cross, O Christ, the all-immaculate Mother cried aloud: "O my Son, co-unoriginate with the Father and the Spirit, what is this ineffable dispensation of Thine, whereby Thou hast saved the creation of Thy most pure hands, O compassionate One?"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who without leaving the bosom of the Father hast visited our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
@@ -95,7 +95,7 @@ Thou art the praise of the faithful, O unwedded one, thou art the defense, thou 
 
 
 === LEAF p94 === (Fol. 46v)
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Why hast Thou cast me away from Thy presence, O unwaning Light, and an alien darkness hath enveloped me, the wretched one? But turn me back, I pray Thee, and direct my paths unto the light of Thy commandments!
 
@@ -111,7 +111,7 @@ Thou wast truly accounted worthy to dwell with the company of the fasting asceti
 
 Having conceived the uncreated Life and given birth unto the Redeemer and King for the world, raise me up who have been put to death by the sting of death and transgression, O Virgin, and guide me unto the light, O pure one.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depths of evils, I pray Thee; for unto Thee have I cried, and hear me, O God of my salvation!
 
@@ -132,7 +132,7 @@ A divine and truly all-honorable dwelling-place of God, let us piously hymn the 
 Having adorned thy life with abstinence, O Father, thou didst mortify the flesh; therefore also didst thou conquer the assaults of the enemy, O all-blessed one, and hast passed over unto God into painless and eternal life as a worthy heir, O John: unto Whom pray thou that we may be saved.
 
 === LEAF p95 === (Fol. 47r)
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The children who went down from Judea in Babylon of old trampled down the flame of the furnace by faith in the Trinity, singing: Blessed art Thou, O God of our fathers!
 
@@ -148,7 +148,7 @@ Having become full of spiritual days, like ripe wheat in the granaries on high G
 
 O thou who art the Lady of the world, who didst bear God incarnate: save my soul foolishly enslaved by unfitting sins, O blessed and pure one, that I may glorify thee.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The Chaldean tyrant furiously kindled the furnace sevenfold for the godly; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
@@ -165,7 +165,7 @@ Rejoicing, thou didst pass over unto ceaseless life, unto incorrupt joy, unto gl
 Overshadowed by the Spirit, O all-immaculate Mother of God, thou didst truly receive in thy womb the unoriginate and co-eternal Son, incarnate in thee, O pure one, as a benefaction for those who sing in faith: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
 === LEAF p96 === (Fol. 47v)
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Heaven was amazed at this, and the ends of the earth were astounded, that God appeared in the flesh unto men, and thy womb became more spacious than the heavens; therefore the hierarchies of angels and men magnify thee as Mother of God!
 
@@ -205,7 +205,7 @@ Unto whom hast thou become likened, O wretched soul, ever increasing in worse th
 
 When the all-pure one beheld suspended upon the Tree the Cluster of sweetest fruit which she had brought forth like a vine, pierced with a spear in His divine side, she said: "What is this, O my Son and my God? How dost Thou Who healest all infirmities and sufferings endure sufferings, being dispassionate according to Thy divine nature? Why have the ungrateful people rendered these things unto Thee, the Benefactor, instead of benefits?" cried the all-pure one: "Yet by His sufferings pray thou unceasingly that I may be freed from passions, that I may glorify thee!"
 
-*Canon, Tone 4. Ode 1. Heirmos:*
+*Canon, Tone 4. Ode 1. Irmos:*
 
 Traversing the deep of the Red Sea with dryshod feet, Israel of old conquered the power of Amalek in the wilderness by Moses' hands stretched out crosswise.
 
@@ -224,7 +224,7 @@ Having estranged thy mind from earthly things, O venerable one, thou didst faste
 
 From thee, O favored and all-immaculate one, Christ the Sun of righteousness appeared unto us, and with light enlightened those who formerly sat in dark realms.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thy Church rejoices in Thee, O Christ, crying: Thou art my strength, O Lord, my refuge and my foundation!
 
@@ -254,7 +254,7 @@ and in unison we cry unto thee: Pray thou unto Christ God to grant remission of 
 
 Beholding the Lamb and Shepherd and Deliverer upon the Cross, the Ewe-lamb cried out weeping, and bitterly lamenting, exclaimed: "The world indeed rejoices, receiving deliverance through Thee; but mine inward parts are aflame, beholding Thy crucifixion which Thou endurest in Thy loving-kindness of mercy, O longsuffering Lord, abyss of mercy, and inexhaustible fountain: take pity, and grant remission of transgressions unto those who sing in faith of Thy divine sufferings!"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 For the sake of love for Thine image, O compassionate One, Thou didst stand upon Thy Cross, and the nations melted away; for Thou, O Lover of mankind, art my strength and my praise!
 
@@ -270,7 +270,7 @@ Mortified unto all visible things by the life-giving Cause, thou didst live in a
 
 He Who dwelt beyond nature in thy God-receiving womb, O Virgin, the same also after childbearing preserved thee as a Virgin by divine power.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Thou, my Lord, hast come as a light into the world, a holy light turning back from dark ignorance those who sing of Thee in faith!
 
@@ -284,7 +284,7 @@ By the grace of God, in wisdom and teachings thou didst live, O God-manifest one
 
 All generations piously call thee blessed, O all-pure one, who didst bear Him Who is truly blessed beyond nature and word.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the demons' blood by the blood that flowed in mercy from Thy side!
 
@@ -301,7 +301,7 @@ Thou didst establish thy feet upon the rock of Christ, ascending by deeds of vir
 
 From the first curse of our mother Eve have we been delivered by thy childbearing: for having given birth unto Christ, O Virgin Mother, in place of this thou didst pour forth blessing unto all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 In the Persian furnace, the children of Abraham, burning with the love of piety rather than with the flame, cried out: Blessed art Thou in the temple of Thy glory, O Lord!
 
@@ -315,7 +315,7 @@ The Lord Who for our sake sojourned as a stranger upon earth, the same in thy pe
 
 Rejoice, O consecrated divine dwelling of the Most High: for through thee joy was given unto those who cry, O Mother of God: Blessed art thou among women, O all-immaculate Lady!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Stretching out his hands, Daniel shut the lions' mouths in the den; and girded with virtue, the children, lovers of piety, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord!
 
@@ -329,6 +329,6 @@ Thou hast passed over unto immortal life and unending blessedness, O venerable o
 
 Shaking off the mortal dust, we have become incorrupt through thy divine childbearing, O all-pure one: for thou didst bear the natural and true and eternal Life, O pure Mother of God; therefore all of us call thee blessed, O Mary, Bride of God!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 A cornerstone was cut out from thee, the unhewn mountain, O Virgin, not cut by hand of man: Christ, Who joined together the natures that had stood apart; therefore rejoicing

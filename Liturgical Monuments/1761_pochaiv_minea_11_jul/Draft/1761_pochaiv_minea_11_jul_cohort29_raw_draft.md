@@ -3,7 +3,7 @@
 *Theotokion:*
 As a fiery throne thou bearest the Master, O woman full of the grace of God; pray Him to save me, weighed down by the tempest of sin.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou Who didst enlighten the ends of the earth with the knowledge of God out of the night of ignorance: enlighten me with the dawn of Thy love for mankind, O Lord.
 
 *Troparion:*
@@ -18,7 +18,7 @@ Having suffered together for the venerable Trinity, the three martyrs now rejoic
 *Theotokion:*
 Having thee as protectress, refuge, and steadfast defense, all we, O Virgin, are delivered through thee from every affliction.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will pour out my prayer unto the Lord, and to Him will I declare my sorrows, for my soul is filled with evils, and my life has drawn near unto Hades; and like Jonah I pray: O God, lead me up from corruption.
 
 *Troparion:*
@@ -36,7 +36,7 @@ The tempest of measureless transgressions disquiets me and ever casts me down in
 *Kontakion, Tone 4, Podoben: "Thou Who wast lifted up" (Вознесы́йся):*
 Having lived piously as a hierarch, thou didst receive the crown of hieromartyrdom; having extinguished the idol-sacrifices, thou wast a good shepherd of Christ's flock, O most wise one, and a true teacher unto Panteleimon. Therefore we honor thee, crying out in hymns: Deliver us ever from perils by thy prayers, O Hermolaus, our father.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 === LEAF p282 ===
 *[Fol. 138r]*
@@ -54,7 +54,7 @@ Kindled with love for the divine Trinity, O glorious martyrs, ye quenched the fi
 *Theotokion:*
 O most pure Virgin, who gavest birth to God in the flesh: save thy people who cry aloud from every sin and sorrow: Blessed art Thou, O God of our fathers.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Sevenfold did the Chaldean tormentor furiously kindle the furnace for the godly ones; but having seen them saved by a higher power, he cried aloud to the Creator and Redeemer: Ye children, bless; ye priests, sing praises; ye people, exalt Him above all unto all ages.
 
 *Troparion:*
@@ -69,7 +69,7 @@ Strengthened by Christ, godly-wise Hermolaus revealed the mystery hidden from ge
 *Theotokion:*
 We sing of thee as the fair palace and radiant vessel of the King of all, O most pure Lady, praying: Show us to be temples of Him Who was born of thee and Who cleansed away all hostile malice, as we cry unceasingly: Ye people, exalt Christ above all unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 === LEAF p283 ===
 *[Fol. 138v]*
@@ -205,8 +205,8 @@ Having stretched forth thy most pure hands, O Virgin Mother, shelter those who h
 *After Psalm 50, Sticheron, Tone 6:*
 O divine physician, entreat merciful Christ now, O Panteleimon, to deliver me from passions and to have mercy upon me.
 
-*Canon of the Birthgiver of God, with the Heirmos, to 6; and of the Saint, to 8. A work of Theophanes, the acrostic whereof is: I sing of Panteleimon the most excellent martyr. Tone 2.*[^599]
-*Ode 1. Heirmos:*
+*Canon of the Birthgiver of God, with the Irmos, to 6; and of the Saint, to 8. A work of Theophanes, the acrostic whereof is: I sing of Panteleimon the most excellent martyr. Tone 2.*[^599]
+*Ode 1. Irmos:*
 The well-armed power of old laid flat the whole army of Pharaoh in the deep; and the Word made flesh destroyed all-evil sin. The supremely glorified Lord, for gloriously has He been glorified.
 
 *Troparion:*
@@ -225,7 +225,7 @@ Having made wisdom thy sister and being led as a partaker of life, thou wast hon
 *Theotokion:*
 By thy blessings, O most pure and chaste one, having given birth to Christ, Thou didst crown our nature that had become alienated from the Creator through disobedience, and didst deliver it from corruption. Therefore, rejoicing, all we, the faithful, call thee blessed.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The wilderness, the barren church of the nations, has blossomed like a lily at Thy coming, O Lord; in it has my heart been established.
 
 *Troparion:*
@@ -256,7 +256,7 @@ O martyr, thou didst listen to the words of wise Hermolaus, and immediately thou
 *Both now, Theotokion:*
 Tossed about by the tempests of passion, I, senseless one, O pure Lady, call upon thee fervently: despise me not, wretch that I am, to perish, for thou hast given birth to the abyss of mercy, and besides thee I have no hope; let me not appear as a rejoicing and laughingstock unto my enemies, having placed my hope upon thee; for thou art able to do whatever thou desirest, since thou art the Mother of God Who is over all.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou camest from the Virgin, not an intercessor nor an angel, but Thou Thyself, O Lord, incarnate, and didst save all me, mankind; therefore I cry unto Thee: Glory to Thy power, O Lord.
 
 *Troparion:*
@@ -274,7 +274,7 @@ He Who was held in the hands of the elder Simeon disposed thee, O Panteleimon, b
 *Theotokion:*
 Young maidens and virgins ran after thee, seeing thee as a Virgin, a Maiden, and a Mother; for thou alone didst unite both in one, O ineffable Bride of God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 The illumination of those lying in darkness, the salvation of the despairing, O Christ my Savior: unto Thee do I rise early, O King of peace; enlighten me with Thy radiance, for besides Thee I know no other God.
 
 *Troparion:*
@@ -293,7 +293,7 @@ By heavenly teaching the sufferer cast away the discordant utterance of the dece
 *Theotokion:*
 The sayings of the most wise, and all the most glorious riddles, and the prophecies of the prophets prefigured thee to be manifestly the Parent of God in the end of times; for besides thee we know no other pure one.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy tender mercy: O God, lead me up from corruption.
 
 *Troparion:*
@@ -314,5 +314,5 @@ Being an imitator of the Merciful One and having received from Him the grace of 
 *Ikos:*
 Let us, the Christ-lovers, piously sing of the memory of the unmercenary healer, the good sufferer, the faithful physician, that we may receive mercy, and especially those of us who have defiled our temples as I have; for he grants beloved healings unto souls and bodies. Let us make haste, therefore, O faithful brethren, to have his steadfastness in our hearts, which delivers from deceit those who cry aloud: Save us, O Lord.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The most wise children did not serve the golden image, but went themselves into the flame and mocked their gods; they cried aloud in the midst of the flame, and the angel bedewed them: The prayer of your lips has already been heard...

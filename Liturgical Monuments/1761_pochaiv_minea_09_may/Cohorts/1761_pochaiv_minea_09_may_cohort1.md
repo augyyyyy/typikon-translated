@@ -30,7 +30,7 @@ O beginningless Word of the Father, and my Son, enthroned together with the Spir
 Celebrating the memory of Thy Prophet Jeremiah, O Lord, therefore we pray Thee: save our souls.
 
 *Canon, Tone 8.*  
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Traversing the water as dry land, and having escaped the Egyptian evil, the Israelite cried aloud: Let us sing unto our Deliverer and God.
 
@@ -46,7 +46,7 @@ Having cleansed the perceptive faculty of thy mind from carnal defilements, thou
 
 Having taken up His abode within thee, O Virgin Birthgiver of God, and having beyond nature given birth in the flesh unto the Word of the Father upon earth, thou hast appeared as Sovereign Lady of all creation.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou art the establishment of them that run unto Thee, O Lord; Thou art the light of them that are darkened, and my spirit sings of Thee.
 
@@ -77,7 +77,7 @@ Into the deep of grievous despondency have I fallen; from the multitude of mine 
 
 Beholding the Lamb and Shepherd hanging upon the Cross, the undefiled ewe-lamb cried aloud: O my Child, what is this strange and unexpected sight? How is the Life of all condemned unto death in the likeness of mortals? But rise on the third day from the dead, O Word, as Thou hast said, that rejoicing I may glorify Thee.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I have heard, O Lord, the mystery of Thy dispensation, I have understood Thy works, and I have glorified Thy Divinity.
 
@@ -93,7 +93,7 @@ Having become a mediator by evident and divine illumination, by thy mediation ca
 
 Entreat God Whom thou didst bear, O all-pure Virgin, by thy prayers to grant forgiveness of transgressions.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Enlighten us by Thy commandments, O Lord, and by Thy high arm grant Thy peace unto us, O Lover of mankind.
 
@@ -109,7 +109,7 @@ Possessing pure spiritual ears, O glorious one, when the Spirit conversed with t
 
 Great and awesome is the mystery of the Virgin: for heaven, having shown forth God unto mankind through her on earth, maternally nurtured Him as an Infant.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 The abyss of sins and the storm of transgressions troubles me, and plunges me into the depth of violent despair; but stretch forth Thy strong hand unto me as unto Peter, O Pilot, and save me.
 
@@ -131,7 +131,7 @@ The Word Who was begotten bodiless of the Father before the ages, is born in the
 
 Having cleansed thy light-bearing heart by the Spirit, O great prophet and martyr, glorious Jeremiah, thou didst receive the gift of prophecy from on high, and didst cry aloud with a great voice among the nations: This is our God, and none other shall be compared unto Him, Who, having become incarnate, appeared upon the earth.[^4]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Hebrew children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages.
 
@@ -147,7 +147,7 @@ Writing down thy lamentations, O prophet, thou didst not darken divine gladness,
 
 To enter into the womb of the Virgin, as Thou wast well-pleased, desiring to save mankind, Thou didst clearly teach the prophets of the wonder: Blessed art Thou, O Lord God, unto the ages.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Having become conquerors over the tyrant and the flame by Thy grace, cleaving exceedingly unto Thy commandments, the children cried aloud: Bless the Lord, all ye works of the Lord.
 
@@ -164,7 +164,7 @@ Shining with the light of divine radiance, thou sendest flashes of brilliance un
 
 My nature the Giver of life received from thee, and cleansed it from former defilements, O Mother of God, Whom we hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all unto the ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Truly we confess thee to be the Birthgiver of God, being saved through thee, O pure Virgin, magnifying thee with the bodiless choirs.
 
@@ -227,8 +227,8 @@ Once again the gold-flowing Nile, who is named after immortality,[^8] having arr
 
 A pillar of Orthodoxy wast thou, confirming the Church with divine dogmas, O hieromartyr Athanasius; for having preached the Son as consubstantial with the Father, thou didst put Arius to shame, O venerable father: entreat Christ God to grant great mercy unto us.
 
-*Canon of the feast, with the Heirmos on 6; and of the Saint, on 6, the acrostic of which is: "Athanasius is the praise of Orthodoxy." A composition of Theophanes. Tone 8.*  
-*Ode 1. Heirmos:*
+*Canon of the feast, with the Irmos on 6; and of the Saint, on 6, the acrostic of which is: "Athanasius is the praise of Orthodoxy." A composition of Theophanes. Tone 8.*  
+*Ode 1. Irmos:*
 
 The rod of Moses, working a wonder of old, striking the sea crosswise and dividing it, drowned Pharaoh the chariot-driver, but saved fleeing Israel on foot, as they sang a song unto God.
 
@@ -249,7 +249,7 @@ In youth thou didst mortify the leaping of carnal passions, having in thy youth 
 
 Thou didst bear Him Who was incarnate for our sake, O all-immaculate one, Who before was bodiless, the beginningless Word of the Father, O virginal boast, receptacle of purity, and temple of cleansing, Sovereign Lady of the world, Bride of God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters: establish me, O Christ, upon the rock of Thy commandments; for there is none holy save Thee, O Thou only Lover of mankind.
 
@@ -271,7 +271,7 @@ Having learned the words of wisdom, and overthrown the deceit of Arius, thou did
 
 *Glory... Both now... of the feast.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Thou art my strength, O Lord, Thou art my power, Thou art my God...
 === LEAF p9 === (Fol. 5r)
@@ -291,7 +291,7 @@ By thy fiery tongue the akin division of Arius and the confusion of Sabellius we
 
 A new Adam in place of the first wast Thou from the Virgin, a Deliverer and Savior of all in place of the foremother, and true immortal Life in place of death. Therefore knowing her who bare Thee to be the Birthgiver of God, worthily do we bless her, O pure one.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Why hast Thou cast me off from Thy presence, O Light unwaning, and alien darkness has covered me, the wretched one? But convert me, and direct my paths unto the light of Thy commandments, I pray Thee.
 
@@ -310,7 +310,7 @@ Having acquired maternal boldness toward thy Son, O all-pure one...
 === LEAF p10 === (Fol. 5v)
 ...pure one, despise not our prayer for thy akin providence toward us; for unto the Master we Christians favorably offer thee as our only cleansing.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and give ear unto me, O God of my salvation.
 
@@ -334,7 +334,7 @@ Having planted the teachings of Orthodoxy, thou didst cut down the thorns of fal
 
 Pouring forth torrents of thy words, divine teachings unto the world, thou didst water the souls of the faithful, O Athanasius; and thou didst drown the champions of heresy like other Egyptians. Having written for us the God-inscribed law of Orthodoxy, showing forth that the Trinity is to be honored in one Godhead, by Which preserve us from invisible enemies, O deliverer: therefore we hymn thee, O Athanasius.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The fire was put to shame of old by God's condescension in Babylon; therefore the children in the furnace, dancing with joyful step as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers.
 

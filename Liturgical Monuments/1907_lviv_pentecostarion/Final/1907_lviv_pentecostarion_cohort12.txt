@@ -65,11 +65,11 @@ They parted My garments among them, and upon My vesture they cast lots.
 *From Luke, section 114 (Luke 23:32–49):*  
 *At that time, there were also two others led with Jesus: End: From Galilee, beholding these things.*
 
-*And immediately we sing the THREE-ODE CANON, the work of Lord Cosmas: the heirmoi twice, the troparia on 12; and at the end, the heirmos both choirs together.*[^202]  
+*And immediately we sing the THREE-ODE CANON, the work of Lord Cosmas: the irmoi twice, the troparia on 12; and at the end, the irmos both choirs together.*[^202]  
 *The acrostic, or edge-verse of the Three-Ode Canon is: Prosabbaton te: which is to say, And the eve of the Sabbath.*[^203]  
 *Tone 6.*
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Unto Thee I rise early at dawn, Who for Thy tender mercy's sake didst unchangeably empty Thyself, and without suffering didst bow down even unto sufferings, O Word of God: grant peace unto me who have fallen, O Lover of mankind!
 
 *Troparion:*  
@@ -101,7 +101,7 @@ On Holy and Great Friday we celebrate the holy, saving, and dread Sufferings of 
 === LEAF p116 ===
 ...was carried about, being seen as a marvelous wonder, which Solomon, out of honor for the forefather, covered with a multitude of stones with all his army. Therefore was that place called Lithostrotos, that is, the Pavement of Stone.[^207] Moreover, the most eminent of the saints say by tradition that Adam himself was buried there by an angel. Where the carcass is, there also the eagle came: Christ the eternal King, the New Adam, healing by the Tree the old Adam who fell by the tree. Through Thy supernatural and boundless compassions toward us, O Christ God, have mercy on us. Amen.[^208]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The pillar of God-opposing malice did the godly children expose; but against Christ the gathering of the lawless rages and counsels vain things, meditating to slay Him Who holds life in His palm: Whom all creation blesses, glorifying Him unto all ages!
 
 *Troparion:*  
@@ -116,7 +116,7 @@ The pillar of God-opposing malice did the godly children expose; but against Chr
 *Troparion:*  
 "Thou deniest, O Simon Peter, that which thou shalt quickly do, even as it was spoken; and a certain damsel coming unto thee shall terrify thee," the Lord said: "yet weeping bitterly, thou shalt find Me merciful: Whom all creation blesses, glorifying Him unto all ages!"
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 More honorable than the Cherubim, and beyond compare more glorious than the Seraphim, who without corruption gavest birth to God the Word, the very Theotokos, thee do we magnify!
 
 *Troparion:*  

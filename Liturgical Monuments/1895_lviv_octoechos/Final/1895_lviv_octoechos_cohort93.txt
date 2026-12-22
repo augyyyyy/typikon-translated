@@ -5,7 +5,7 @@ The virtue of the holy sufferers hath shone forth; every city is enriched throug
 *Theotokion:*  
 With the illuminating lightnings of the Son of God Who came forth from thy womb, O All-Immaculate, enlighten those who sing of thee in faith; and from unenlightened darkness and eternal torment deliver us by thine intercession.
 
-*Canon of the Forerunner. Ode 9. Heirmos:*  
+*Canon of the Forerunner. Ode 9. Irmos:*  
 The Nativity of the Ever-Virgin, prefigured on the mountain unto the lawgiver in the fire and the bush, for the salvation of us the faithful, in unceasing hymns we magnify.
 
 *Troparion 1:*  
@@ -105,7 +105,7 @@ O Lord, when the sun beheld Thee, the Sun of Righteousness, suspended upon the T
 
 *On Tuesday at Compline.*  
 *Canon to the Most Holy Theotokos.*  
-*Tone 8. Ode 1. Heirmos:*  
+*Tone 8. Ode 1. Irmos:*  
 Having traversed the water as dry land, and escaped the Egyptian evil, the Israelite cried aloud: Unto our Deliverer and God let us sing.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -125,7 +125,7 @@ Suffering in body and soul, vouchsafe me divine visitation and provi-...
 === LEAF p925 ===
 ...-dence from thee, O only Mother and Parent of God.
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Supreme Creator of the heavenly vault, O Lord, and Builder of the Church: do Thou establish me in Thy love, Summit of desires, Firm Support of the faithful, O only Lover of mankind.
 
 *Troparion 1:*  
@@ -140,7 +140,7 @@ Having borne the Benefactor, the Cause of good things, pour forth the wealth of 
 *Both now:*  
 When I am tried by cruel diseases and painful passions, O Virgin, do thou help me; for I know thee to be an inexhaustible, unfailing treasury of healings, O All-Immaculate.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 I have heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and glorified Thy Godhead.
 
 *Troparion 1:*  
@@ -155,7 +155,7 @@ Delighting in thy gifts, O All-Pure, we chant a song of thanksgiving, knowing th
 *Both now:*  
 As I lie upon the bed of my sickness and infirmity, as thou art a lover of goodness, help me, O Theotokos, only Ever-Virgin.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Enlighten us by Thy commandments, O Lord, and by Thine arm on high grant us Thy peace, O only Lover of mankind.
 
 *Troparion 1:*  
@@ -173,7 +173,7 @@ Dispel the gloom of my transgressions, O Bride of God, by the illumination of th
 *Both now:*  
 Heal the infirmity of my soul, O Pure One, having vouchsafed me thy visitation, and grant me health by thy prayers.
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 I will pour out my prayer unto the Lord, and unto Him will I declare my griefs; for my soul is filled with evils, and my life hath drawn near unto hades; and like Jonah I pray: Lead me up from corruption, O God.
 
 *Troparion 1:*  
@@ -192,7 +192,7 @@ Now I lie infirm upon a bed, and there is no healing for my flesh; but having bo
 *Sessional Hymn. Tone 8:*  
 Beholding the Lamb, and Shepherd, and Savior of the world upon the Cross, she that bare Thee said, shedding tears: The world indeed rejoices, receiving redemption; but my maternal heart burns, beholding Thy crucifixion, which Thou endurest for the sake of all, O my Son and my God.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The Children that went down from Judea in Babylon of old, by faith in the Trinity trampled upon the furnace flame, singing: Blessed art Thou, O God of our fathers.
 
 *Troparion 1:*  
@@ -208,7 +208,7 @@ A treasury of salvation, and fountain of incorruption, and pillar of strength, a
 *Both now:*  
 Vouchsafe to heal bodily weakness and diseases of soul, O Parent of God, of them that approach thy protection with love, O Virgin, who didst bear for us Christ the Savior.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The King of heaven, Whom the angelic hosts hymn: praise and supremely exalt Him unto all ages.
 
 *Troparion 1:*  
@@ -223,7 +223,7 @@ Thou pourest out wealth of healings unto them that faithfully hymn thee, O Virgi
 *Both now:*  
 Thou drivest away the assaults of temptations and the onslaughts of passions, O Virgin: therefore we sing of thee unto all ages.
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Truly confessing thee to be the Theotokos, who through thee are saved, O pure Virgin, with the bodiless choirs we magnify thee.
 
 *Troparion 1:*  
@@ -281,7 +281,7 @@ Being ever preserved by the Cross of thy Son and God, O Virgin, we overcome all 
 
 *Canon to the Precious and Life-Creating Cross.*  
 *(Whose acrostic without the Theotokia is: Thanksgiving unto God nailed to the Tree.) The work of Joseph.*  
-*Tone 8. Ode 1. Heirmos:*  
+*Tone 8. Ode 1. Irmos:*  
 The wonderworking rod of Moses of old plunged the charioteer Pharaoh into the deep, striking the sea crosswise and dividing it; yet it saved Israel, the fleeing wayfarer, as he sang a hymn unto God.
 
 *Refrain: Glory, O Lord, to Thy precious Cross.*
@@ -305,7 +305,7 @@ Manifestly strengthened by divine power, O Saints, ye manfully cast down the str
 Standing by Thy Cross, O Lord, the Unwedded Maiden, beholding Thy wounding, O Master, being wounded said: Woe is me, my Child! having escaped pains in Thy birth, now am I painfully torn with anguish.
 
 *Another Canon, to the Most Holy Theotokos.*  
-*Tone 8. Same Heirmos.*  
+*Tone 8. Same Irmos.*  
 *Refrain: Most Holy Lady Theotokos, save us.*
 
 *Troparion 1:*  

@@ -2,7 +2,7 @@
 *Katavasia:*
 *Tone 4:* I shall open my mouth, and it will be filled with the Spirit, and I will utter a word unto the Queen and Mother; and I will appear radiantly keeping festival, and I will sing rejoicing of her wonders.
 
-*Ode 3. First Canon of St. Theodore, Tone 4. Heirmos: "Thy hymn-singers":*[^360]
+*Ode 3. First Canon of St. Theodore, Tone 4. Irmos: "Thy hymn-singers":*[^360]
 
 *Troparion:*
 Desiring to see the day of Thy Son, the people named after Christ, in the image of this day, O Sovereign Lady, now celebrate its Forefeast, bearing Thee as proof, and Thy glorious passion-bearer.
@@ -22,7 +22,7 @@ The new apostate, having raged in a manner equal to the ancient cruel one, mixed
 *Theotokion:*
 All the earth, O Virgin, has been filled with the Spirit to know the Lord Who was revealed unto the world from thee; but great grace belongs unto the divine beams that have confirmed the truth by themselves.
 
-*Another Canon [Second Canon of St. Theodore, Tone 6]. Heirmos: "There is none holy":*
+*Another Canon [Second Canon of St. Theodore, Tone 6]. Irmos: "There is none holy":*
 
 *Troparion:*
 He who deceitfully whispered into the soul of Eve in the Church, and who by the same deceit deceived Adam, he also now poured out the venom of wickedness unto deceit.
@@ -49,7 +49,7 @@ Not swayed by the flatteries of Maximian, but showing courage in the words of Ch
 *Both now and ever, Theotokion, the same melody:*
 As the all-immaculate Bride of the Creator, as the unwedded Mother of the Redeemer, as the Receptacle of the Comforter, O All-holy One: since I am an unclean dwelling of iniquity and in my mind have become a plaything of demons, make haste to deliver me from their evil deeds, O thou who by virtue hast acquired a radiant dwelling, O incorruptible bearer of light: dispel the cloud of passions, and vouchsafe me heavenly radiance and the unwaning light, through thine intercessions.
 
-*Ode 4. First Canon, Tone 4. Heirmos: "He Who sits in glory":*
+*Ode 4. First Canon, Tone 4. Irmos: "He Who sits in glory":*
 
 *Troparion:*
 O new and most glorious commingling and blending! The God-Man Who was born united childbearing unto virginity; and, honoring His sufferer, He introduced gladness into the radiant days.
@@ -66,7 +66,7 @@ The bone of my God and Master was not broken, O the longsuffering of Him Who suf
 *Troparion to the Trinity:*
 The ministers who died with the Master of life and rose with Him live with Him eternally outside; and they glorify the Mother together with the Son, blessing Father, Son, and Holy Spirit.
 
-*Another Canon [Second Canon], Tone 6. Heirmos: "Christ is my power":*
+*Another Canon [Second Canon], Tone 6. Irmos: "Christ is my power":*
 
 *Troparion:*
 A most ungodly counsel does he devise, to see which is truly fearful; for the wretched one intended to defile the people of Christ with abominable provisions.
@@ -84,7 +84,7 @@ Thee who didst bear Him Who was begotten of the Father before the ages do we, th
 *Tone 4:* He Who sits in glory upon the throne of the Godhead, Jesus the most divine, has come upon a light cloud, with an incorruptible palm, and has saved those who cry: Glory to Thy power, O Christ!
 
 === LEAF p153 ===
-*Ode 5. First Canon, Tone 4. Heirmos: "All things were amazed":*[^362]
+*Ode 5. First Canon, Tone 4. Irmos: "All things were amazed":*[^362]
 
 *Troparion:*
 Today the portals of grace are opened, and rest itself now prefigures the resurrection: thus radiantly do we honor the radiant Sovereign Lady and the glorious martyr.
@@ -98,7 +98,7 @@ Thy bows and arrows are of no avail against the martyr, O enemy of the salvation
 *Theotokion:*
 A marvelous miracle was wrought of old, O Maiden of God, and through the testimonies of martyrdom it received unhesitating faith; and that which is believed ever abides wondered at and faithfully worshiped.
 
-*Another Canon [Second Canon], Tone 6. Heirmos: "By Thy divine light":*
+*Another Canon [Second Canon], Tone 6. Irmos: "By Thy divine light":*
 
 *Troparion:*
 The archbishop of that time was then wholly struck with terror when he learned the counsel of the ungodly one, and with all-night hymns he prayed unto God not to utterly despise the people of His inheritance.
@@ -115,7 +115,7 @@ No one who flees unto thy protection, O Sovereign Lady, will ever be put to sham
 *Katavasia:*
 *Tone 4:* All things were amazed at thy divine glory; for thou, O unwedded Virgin, didst hold in thy womb the God Who is over all, and didst bear the timeless Son, granting peace unto all who sing thy praise.
 
-*Ode 6. First Canon, Tone 4. Heirmos: "This divine and all-honorable":*
+*Ode 6. First Canon, Tone 4. Irmos: "This divine and all-honorable":*
 
 *Troparion:*
 The friends and sons of Thy bridal chamber, O Savior, cannot fast; for they entertain Thee, the Bridegroom, with Thy Mother and with Thy friend standing by, and they minister.
@@ -129,7 +129,7 @@ Having suffered, the wise one stood forth, and the valiant, fervent one engaged 
 *Theotokion:*
 Having been delivered today from soul-destroying calamity, O Sovereign Lady, by the miracles of thy passion-bearer, according to thy divine providence we offer thanksgiving unto both.
 
-*Another Canon [Second Canon], Tone 6. Heirmos: "The sea of life":*
+*Another Canon [Second Canon], Tone 6. Irmos: "The sea of life":*
 
 *Troparion:*
 Struck with terror at the strange sight of thee, the archbishop spoke in response: Who art Thou, O Lord, Who speakest unto me? Give me understanding and teach me how we may find most speedy help!
@@ -163,7 +163,7 @@ On this day, on the first Saturday of the fasts, we celebrate the most glorious 
 === LEAF p155 ===
 ...rejoicing. From that time, therefore, the faithful, even unto this day, renewing the miracle so that so great a deed of the martyr may not be forgotten by time, honor the great Theodore with kolyvo.[^364] This great martyr was tortured beforehand under Maximian by the impious Bryngas, after having been chosen earlier; and having burned their temple with fire and distributed its adornments unto the poor, he did not endure those who came unto him with words, wishing to turn him unto evil and offering counsel. Having suffered many things, he was cast into a great furnace that was heated; and having suffered nothing from it, he yielded His spirit unto God in the midst of it. Through His prayers, O Christ God, have mercy on us and save us. Amen.
 
-*Ode 7. First Canon, Tone 4. Heirmos: "The youths did not serve the creature":*
+*Ode 7. First Canon, Tone 4. Irmos: "The youths did not serve the creature":*
 
 *Troparion:*
 Thou didst say that the law does not apply unto Thy righteous ones, O righteous Master; therefore Thy Mother and this Thy marvelous servant today dissolve the laws of burial by the radiance of their memory.
@@ -177,7 +177,7 @@ Him who opposed the cruel serpents and prevailed over the soul-destroying and de
 *Theotokion:*
 The forefather indeed did not escape the soul-destroying food of the waking; but thy faithful people, instructed beforehand by thy martyr and having escaped the all-destructive food, offer saving sacrifices unto thee with him, O Sovereign Lady.
 
-*Another Canon [Second Canon], Tone 6. Heirmos: "O Thou Who didst make the furnace dewy":*
+*Another Canon [Second Canon], Tone 6. Irmos: "O Thou Who didst make the furnace dewy":*
 
 *Troparion:*
 Thou wast shown to be a dispenser of dew in sorrow and a cloud in burning heat, O most glorious one, and thou didst save from the furnace of torture those who cry, all ye faithful: Blessed art Thou, O God of our fathers!
@@ -194,7 +194,7 @@ Thy conception was beyond word, and thy childbearing beyond understanding, O all
 *Katavasia:*
 *Tone 4:* The godly-minded did not serve the creature rather than the Creator, but having courageously trampled down the threat of fire, they rejoiced, singing: Blessed art Thou, O Lord and God of our fathers, praised above all!
 
-*Ode 8. First Canon, Tone 4. Heirmos: "O Redeemer of all":*
+*Ode 8. First Canon, Tone 4. Irmos: "O Redeemer of all":*
 
 *Troparion:*
 She who filled heavenly and earthly things with joy through her childbearing, by a temporal shining bestows timely grace upon the eternal ones, weaving together radiant festive celebrations.
@@ -212,7 +212,7 @@ With clean provisions, the pure King and God abolished the uncleanness of the la
 *Theotokion:*
 The fervent death of the martyrs confirms thy mystery, O Maiden; for having believed in God Who was born, even though He willingly endured passion, the valiant ones sacrificed themselves.
 
-*Another Canon [Second Canon], Tone 6. Heirmos: "Out of the flame for the venerable ones":*
+*Another Canon [Second Canon], Tone 6. Irmos: "Out of the flame for the venerable ones":*
 
 *Troparion:*
 As thou wast delivered out of the flame, O Martyr Theodore, by divine power, so also now hast thou thyself saved us from the insidious lawless counsel by thy divine intercession.
@@ -229,7 +229,7 @@ The human mind is at a loss to tell the mystery of thy childbearing, O Pure One;
 *Katavasia:*
 *Tone 4:* The childbearing of the Theotokos saved the godly youths in the furnace, then prefigured, but now in reality; it moves the whole inhabited earth to sing unto Thee: Sing ye to the Lord, all ye works, and exalt Him above all unto all ages!
 
-*Ode 9. First Canon, Tone 4. Heirmos: "Thy childbearing was incorrupt":*
+*Ode 9. First Canon, Tone 4. Irmos: "Thy childbearing was incorrupt":*
 
 *Troparion:*
 The multitude assembles from every side unto the tabernacle of testimony; and the living grace, which pre-glorified him in the glory of all martyrs, do we magnify together with the Sovereign Lady of all.
@@ -243,7 +243,7 @@ They were thought of old to have died, but the men of faith show that they live 
 *Theotokion:*
 Bearing thee as a divine seal, the sealed book of God, I set thee upon my songs, and I gather praises in thee, O Virgin, thus glorifying thy martyr exceedingly.
 
-*Another Canon [Second Canon], Tone 6. Heirmos: "For man to see God is impossible":*
+*Another Canon [Second Canon], Tone 6. Irmos: "For man to see God is impossible":*
 
 *Troparion:*
 Well wast thou revealed as a champion, O most glorious one, and a mighty protection unto us who now honor thy honorable and eternal memory, and the accomplishments of thy sufferings, and the divine protection that came upon us.

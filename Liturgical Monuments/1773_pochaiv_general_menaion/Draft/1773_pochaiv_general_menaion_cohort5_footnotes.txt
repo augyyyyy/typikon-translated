@@ -17,18 +17,18 @@
 [^200]: Festal Theotokion hymn: *Ѡ҆ тебѣ̀ ра́дꙋетсѧ, Благода́тнаѧ, всѧ́каѧ тва́рь...*
 [^201]: The first antiphon of the Anabathmoi (*Степе́нна*) of Tone 4 (*Ѿ ю҆́ности моеѧ̀*).
 [^202]: Canon distribution rubric when celebrated with Polyeleos: Theotokos on 4, and the Saints on 8.
-[^203]: Ode 1 Heirmos, Tone 2: *Грѧди́те лю́дїе, пои́мъ пѣ́снь Хрїстꙋ̀ Бо́гꙋ...*
-[^204]: Ode 3 Heirmos, Tone 2: *Оу҆тверди́ на́съ въ тебѣ̀, Го́споди, дре́вомъ ᲂу҆мерщвле́й грѣ́хъ...*
+[^203]: Ode 1 Irmos, Tone 2: *Грѧди́те лю́дїе, пои́мъ пѣ́снь Хрїстꙋ̀ Бо́гꙋ...*
+[^204]: Ode 3 Irmos, Tone 2: *Оу҆тверди́ на́съ въ тебѣ̀, Го́споди, дре́вомъ ᲂу҆мерщвле́й грѣ́хъ...*
 [^205]: Melodic model (*Podoben*): *Ꙗ҆ви́лся є҆сѝ дне́сь* (Thou hast appeared today), Tone 4.
 [^206]: Cross-Theotokion for the Sessional hymn after Ode 3.
-[^207]: Ode 4 Heirmos, Tone 2: *Оу҆слы́шахъ, Го́споди, сла́вное твоѐ смотре́нїе...*
-[^208]: Ode 5 Heirmos, Tone 2: *Свѣ́та пода́телю, и҆ вѣкѡ́въ тво́рче, Го́споди...*
-[^209]: Ode 6 Heirmos, Tone 2: *Въ бе́зднѣ грѣхо́внѣй валя́яся, неизслѣ́днꙋю милосе́рдїя твоегѡ̀ призыва́ю бе́зднꙋ...*
+[^207]: Ode 4 Irmos, Tone 2: *Оу҆слы́шахъ, Го́споди, сла́вное твоѐ смотре́нїе...*
+[^208]: Ode 5 Irmos, Tone 2: *Свѣ́та пода́телю, и҆ вѣкѡ́въ тво́рче, Го́споди...*
+[^209]: Ode 6 Irmos, Tone 2: *Въ бе́зднѣ грѣхо́внѣй валя́яся, неизслѣ́днꙋю милосе́рдїя твоегѡ̀ призыва́ю бе́зднꙋ...*
 [^210]: Incipit rubric referring to the common kontakion in the Typikon (*во ᲂу҆ста́вѣ*).
 [^211]: Melodic model (*Podoben*): *Вы́шнихъ и҆щѧ̀* (Seeking the highest), Tone 2.
-[^212]: Ode 7 Heirmos, Tone 2: *Ѻ҆́бразꙋ злато́мꙋ на по́лѣ Деи́рѣ слꙋжи́мꙋ...*
-[^213]: Ode 8 Heirmos, Tone 2: *Въ кꙋпинѣ̀ Мѡѷсе́ю Дѣ́вы чꙋ́до, на Сїна́йстѣй горѣ̀...*
-[^214]: Ode 9 Heirmos, Tone 2: *Бо́га Бо́га Сло́ва, неизрече́нною мꙋ́дростїю прише́дшаго ѡ҆бнови́ти А҆да́ма...*
+[^212]: Ode 7 Irmos, Tone 2: *Ѻ҆́бразꙋ злато́мꙋ на по́лѣ Деи́рѣ слꙋжи́мꙋ...*
+[^213]: Ode 8 Irmos, Tone 2: *Въ кꙋпинѣ̀ Мѡѷсе́ю Дѣ́вы чꙋ́до, на Сїна́йстѣй горѣ̀...*
+[^214]: Ode 9 Irmos, Tone 2: *Бо́га Бо́га Сло́ва, неизрече́нною мꙋ́дростїю прише́дшаго ѡ҆бнови́ти А҆да́ма...*
 [^215]: Melodic model (*Podoben*): *Посѣти́лъ ны є҆́сть* (He has visited us), Tone 3.
 [^216]: Melodic model (*Podoben*): *Да́лъ є҆сѝ зна́менїе* (Thou hast given a sign), Tone 4.
 [^217]: Liturgy readings rubric for common monastics: Prokeimenon Tone 7 (Ps. 115:6, 3 LXX), Epistle Gal. pericope 213 (Gal. 5:22–6:2), Alleluia Tone 6 (Ps. 111:1–2 LXX), Gospel Matt. pericope 43 (Matt. 11:27–30) or Luke pericope 24 (Luke 6:17–23), Communion Hymn (Ps. 111:6 LXX).
@@ -51,8 +51,8 @@
 [^234]: Selected Psalm verses (*Полиеле́й*) for a Martyr (Ps. 45:1 LXX).
 [^235]: The first antiphon of the Anabathmoi (*Степе́нна*) of Tone 4 (*Ѿ ю҆́ности моеѧ̀*).
 [^236]: Canon distribution rubric when celebrated with Polyeleos: Theotokos on 4, and the Saint on 8.
-[^237]: Ode 1 Heirmos, Tone 5: *Коня̀ и҆ вса́дника въ мо́ре Чермно́е...*
-[^238]: Ode 3 Heirmos, Tone 5: *Водрꙋзи́вый на ничесо́мже зе́млю повелѣ́нїемъ твои́мъ...*
+[^237]: Ode 1 Irmos, Tone 5: *Коня̀ и҆ вса́дника въ мо́ре Чермно́е...*
+[^238]: Ode 3 Irmos, Tone 5: *Водрꙋзи́вый на ничесо́мже зе́млю повелѣ́нїемъ твои́мъ...*
 [^239]: Melodic model (*Podoben*): *Собезнача́льное Сло́во* (The Word co-unoriginate), Tone 5.
 [^240]: Cross-Theotokion for the Sessional hymn after Ode 3.
-[^241]: Ode 4 Heirmos, Tone 5: *Боже́ственное твоѐ разꙋмѣ́въ и҆стоща́нїе...*
+[^241]: Ode 4 Irmos, Tone 5: *Боже́ственное твоѐ разꙋмѣ́въ и҆стоща́нїе...*

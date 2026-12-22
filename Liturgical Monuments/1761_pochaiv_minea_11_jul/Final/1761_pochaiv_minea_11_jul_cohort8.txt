@@ -10,7 +10,7 @@ Having wisely exchanged corruptible warfare for things eternal, O Procopius, and
 *Theotokion:*
 By nature hast thou given birth unto the Creator, Who deified us beyond understanding through a true union, O all-hymned Mother of God; Whom do thou earnestly beseech to enlighten those who sing of thee.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Not in wisdom, and power, and riches do we boast, but in Thee, the hypostatic Wisdom of the Father, O Christ; for there is none holy save Thee, O Lover of mankind![^186]
 
 *Troparion:*
@@ -37,7 +37,7 @@ Beholding Thee, O Christ, stretched out dead upon the Cross, the all-spotless Mo
 === LEAF p72 ===
 ...creation of Thy most pure hands, O Merciful One?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Beholding Thee lifted up upon the Cross, O Sun of righteousness, the Church stood in her order, worthily crying aloud: Glory to Thy power, O Lord![^188]
 
 *Troparion:*
@@ -52,7 +52,7 @@ Beholding thy face enlightened by divine grace, they that were covered with the 
 *Theotokion:*
 Weighed down with the sleep of despondency, raise me up unto the morning of repentance by thy sleepless prayer, O Sovereign Lady, and save me, who didst alone give birth unto the Savior!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 The ungodly shall not behold Thy glory, O Christ, but we, rising early from the night, hymn Thee, O Only-begotten One, the Radiance of the Father's glory of Godhead, O Lover of mankind![^189]
 
 *Troparion:*
@@ -67,7 +67,7 @@ Their souls being inflamed with divine fire, they disregarded the body that was 
 *Theotokion:*
 Having conceived, thou didst give birth unto God Emmanuel, Who became flesh for the renewal of men, O all-undefiled, pure one; Whom do thou ever beseech to save our souls!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with a voice of praise, O Lord, the Church cries out unto Thee, having been cleansed from demonic blood by the blood that flowed through mercy from Thy side.[^192]
 
 *Troparion:*
@@ -89,7 +89,7 @@ Inflamed with divine zeal for Christ, and protected by the strength of the Cross
 *Ikos:*
 Grant me mouth of understanding, O pre-unoriginate Word, as I desire to sing of Thy champion Procopius; for Thou hast an unsearchable wealth of tender mercy, O my Christ, the abyss of Thy judgments: that having cleansed myself from the gloom of soul, and washed away every defilement of mind, I may become a temple by Thy divine works, and worthily sing of the struggle: advancing in faith and enlightening us.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace the Abrahamite youths, burned rather by love of piety than by flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord![^194]
 
 *Troparion:*
@@ -104,7 +104,7 @@ Receiving manifold wounds from the enemies, O blessed one, and scorched with fir
 *Theotokion:*
 By an incorrupt birth beyond nature is the Word born, Who by a word created all things, wishing to deliver from irrationality those who glorify His voluntary condescension.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Daniel, stretching out his hands, stopped the open mouths of the lions in the pit; and the youths, lovers of piety, girded with virtue, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord![^195]
 
 *Troparion:*
@@ -120,7 +120,7 @@ Having Christ as an unshakable Rock for a foundation, O all-blessed, glorious on
 *Theotokion:*
 All generations bless thee, O Maiden, even as thou didst foretell,[^196] who barest the blessed God, Who makes blessed those that faithfully follow His commandments and cry aloud: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 A cornerstone was cut out from thee, the unhewn mountain, O Virgin, without hands of man, even Christ, Who united the natures that were sundered; therefore rejoicing, we magnify thee, O Mother of God![^197]
 
 *Troparion:*
@@ -206,7 +206,7 @@ And as a sharer in their manner of life, and a successor upon their thrones dids
 
 === LEAF p78 ===
 *Canon, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 A triumphal song let us all sing unto God, Who wrought marvelous wonders with an exalted arm, and saved Israel, for He is glorified![^211]
 
 *Troparion:*
@@ -221,7 +221,7 @@ Proclaiming the Monad numbered in three, united in the same essence, thou didst 
 *Theotokion:*
 From thee has the Giver of light shone forth, enlightening the ends of the earth, Jesus the Lord, O pure Mother of God; through Whom they that were in darkness and shadow saw the light.[^212]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Let my heart be established in Thy will, O Christ God, Who didst establish the second heaven above the waters, and didst found the earth upon the waters, O All-powerful One![^213]
 
 *Troparion:*
@@ -248,7 +248,7 @@ Beholding thy Son lifted up upon the Tree, O all-pure one, torn in maternal hear
 === LEAF p79 ===
 ...Timeless Light!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Foreseeing in the Spirit the Incarnation of the Word, O Prophet Habakkuk, thou didst proclaim, crying aloud: When the years draw nigh, Thou shalt be known; when the time is come, Thou shalt be shown forth: Glory to Thy power, O Lord![^218]
 
 *Troparion:*
@@ -266,7 +266,7 @@ Thy life, shining with divine beauties, darkened all the assaults of demons; and
 *Theotokion:*
 Thou didst give birth, O pure one, unto the Word incarnate in two essences and wills, O Maiden, Who gloriously made known the ascents of salvation unto those enslaved by deceit, O pure, all-hymned Virgin![^222]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Grant Thy peace unto us, O Son of God, for other than Thee we know no God; we name Thy Name, for Thou art the God of the living and the dead![^223]
 
 *Troparion:*
@@ -281,7 +281,7 @@ The idol temple was sundered before thy face, and the door was opened unto the G
 *Theotokion:*
 As rain came down upon thy womb, O pure one, Christ; and He dried up the cloud of polytheism, and brought forth the water of the knowledge of God unto those who were in the deceitful flame.[^224]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Emulating the Prophet Jonah, I cry aloud: From corruption free my life, O Good One, and save me...
 
 === LEAF p80 ===
@@ -302,7 +302,7 @@ Weakened by the assaults of barren thoughts, lead me up unto the light of salvat
 *Kontakion, Tone 4, Podoben: "Thou Hast Appeared Today" (Ꙗ҆ви́лсѧ є҆сѝ дне́сь):*
 A radiant star unto the people of Taormina wast thou revealed to be, O Pancratius, and wast shown forth as a hiero-sufferer for Christ; standing before Whom now, pray for those who honor thee, O blessed one!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 When Thy youths were in the furnace, O Savior, the fire neither touched nor troubled them; then the three, as with one mouth, sang and blessed, saying: Blessed is the God of our fathers![^228]
 
 *Troparion:*
@@ -317,5 +317,5 @@ The Church's sacred Builder laid thee truly as an indivisible rock, a foundation
 *Theotokion:*
 Having found thee alone most pure, O all-spotless, most pure one, the Word of God, being born of thy womb, cleanses the faithful from defilement, O Bride of God, which adhered unto us from the intemperance of evils.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him at Whom the angels and all the hosts tremble as Creator and Lord: sing, ye priests; glorify, ye youths; bless, ye people, and supremely exalt Him unto all ages![^230]

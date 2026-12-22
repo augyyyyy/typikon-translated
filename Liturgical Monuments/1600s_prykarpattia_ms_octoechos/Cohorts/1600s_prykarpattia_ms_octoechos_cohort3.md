@@ -5,7 +5,7 @@
 *Troparion:*
 Being nailed of Thine own will unto the Tree of the Cross for our sake, O Lover of mankind, Thou didst tear up the handwriting of forefather Adam; therefore with him we all unceasingly sing: Blessed art Thou, O God of our fathers!
 
-*Another Heirmos (Theotokos): We, the faithful, understand thee to be a mystical furnace...*
+*Another Irmos (Theotokos): We, the faithful, understand thee to be a mystical furnace...*
 
 *Troparion:*
 Jacob prophetically perceived thee to be the Ladder, O Mother of God; for through thee the Exalted One appeared upon earth and lived among men, as He was well pleased: the God of our fathers Who is praised and exceedingly glorified.
@@ -16,7 +16,7 @@ Rejoice, O Pure Lady! From thee came forth the Shepherd, Who truly clothed Himse
 *Troparion:*
 Rejoice, O fountain of ever-living water! Rejoice, delight-filled paradise! Rejoice, wall of the faithful! Rejoice, unwedded one! Rejoice, joy of all the world, for whose sake the God of our fathers Who is praised and exceedingly glorified shone forth upon us!
 
-*Resurrection Canon. Ode 8. Heirmos:*
+*Resurrection Canon. Ode 8. Irmos:*
 In the furnace the children of Israel, as in a crucible, shone with the beauty of piety purer than gold (fol. 17),[^31] saying: Bless the Lord, all ye works of the Lord; sing and exceedingly exalt Him unto all ages!
 
 *Troparion:*
@@ -28,7 +28,7 @@ Thou didst destroy the affliction and misery in the gates and strongholds of Had
 *Theotokion:*
 Let us hymn Him Who shone forth without seed and beyond nature, having borne the Divine, precious Pearl, Christ, saying: Bless the Lord, all ye works of the Lord; sing and exceedingly exalt Him unto all ages!
 
-*Another Heirmos (Cross-Resurrection):*
+*Another Irmos (Cross-Resurrection):*
 Come, ye peoples, let us worship the place whereon the most pure feet stood, and where the Divine, life-creating hands of Christ were stretched forth upon the Tree for the salvation of all men; and standing around the life-giving Tomb, let us sing: Let every creature bless the Lord, and exceedingly exalt Him unto all ages!
 
 *Troparion:*
@@ -44,7 +44,7 @@ The purest Seraphim, theologizing in three sanctifications, and with fear servil
 *Theotokion:*
 Of old Aaron's rod prefigured thee beyond nature, O Virgin; for thou alone didst bear without union with man Him Who adorned the earth with flowers; therefore rejoicing, we, the faithful, truly glorify thee as Mother of God, and exceedingly exalt Him unto all ages.
 
-*Another Heirmos (Theotokos):*
+*Another Irmos (Theotokos):*
 The light-bearing bridal chamber, from which the Master of all, Christ, came forth as a Bridegroom, let us all hymn, crying aloud: All ye works of the Lord, we bless thee, O Virgin, and exceedingly exalt thee unto all ages!
 
 *Troparion:*
@@ -53,7 +53,7 @@ Rejoice, O Throne of God! Rejoice, wall of the faithful, from whom Christ the Li
 *Troparion:*
 Having borne the Lord, the Cause of salvation for us, entreat Him for all who diligently cry aloud, O All-Hymned Virgin: Bless the Lord, all ye works of the Lord; sing and exceedingly exalt Him unto all ages!
 
-*Resurrection Canon. Ode 9. Heirmos:*
+*Resurrection Canon. Ode 9. Irmos:*
 The burning bush showed forth unconsumed an image of thy pure childbearing; and now we pray thee to quench the furnace of temptations raging against us, that we may unceasingly magnify thee, O Mother of God.
 
 *Troparion:*
@@ -67,7 +67,7 @@ Save Thy people, O Lord, whom Thou didst acquire by Thy precious Blood, granting
 
 === LEAF p23 ===
 [Sunday.]
-*Another Heirmos (Cross-Resurrection):*
+*Another Irmos (Cross-Resurrection):*
 Thy Cross was glorified by Thine ineffable power, O Lord; for Thy weakness appeared greater than all strength, whereby the mighty were cast down unto the earth, and the poor are exalted unto heaven.
 
 *Troparion:*
@@ -79,7 +79,7 @@ The Unoriginate and uncircumscribed Nature is known in three hypostases of Divin
 *Theotokion:*
 Ineffable is the Mystery of the Virgin; for she was revealed as Heaven and Cherubic Throne, and the light-bearing bridal chamber of Christ God the Almighty; whom we piously magnify as Mother of God.
 
-*Another Heirmos (Theotokos):*
+*Another Irmos (Theotokos):*
 Every law of praise is overcome, O Most Pure Lady, by the greatness of thy glory; yet, O Sovereign Lady, from thy servants who are unworthy, who bring unto thee of good zeal, receive with goodness, O Mother of God, the song of praise unto thee.
 
 *Troparion:*
@@ -196,7 +196,7 @@ All thy mysteries are beyond comprehension, all are all-glorious, O Mother of Go
 *On Sunday, at the Midnight Office (fol. 23).*[^39]  
 *Canon to the Holy and Life-Originating Trinity, Tone 2.*
 
-*Ode 1. Heirmos: He Who of old drowned Pharaoh's army in the deep...*
+*Ode 1. Irmos: He Who of old drowned Pharaoh's army in the deep...*
 
 *Troparion:*
 Let us hymn with songs the Tri-hypostatic and monarchic Nature of the Godhead, saying: Possessing an inexhaustible, substantial abyss of mercy, have compassion and save those who worship Thee, as Lover of mankind.
@@ -214,7 +214,7 @@ The ancient corruption of our nature, which had suffered formlessness and slippe
 [Sunday.]
 ...O Most Pure Lady: God the Word, incarnate from thy womb, shone forth in love for mankind, and mystically taught us the Tri-radiant Divine Principle.
 
-*Ode 3. Heirmos: Establishing me upon the rock of faith...*
+*Ode 3. Irmos: Establishing me upon the rock of faith...*
 
 *Troparion:*
 In equality of nature, the Persons glorify Thee with equal honor as Divine Principle: for Life having proceeded from Life, without Thee there is no other Who is our God, and there is none holy besides Thee, O Lord.
@@ -234,7 +234,7 @@ O Holy Trinity, have mercy on those whom Thou hast created, and deliver them fro
 *Glory, both now. Theotokion:*
 Thy servants are filled with many wounds from the invisible arrows of the destroyer; and lying upon the bed of despair, we cry aloud, O Sovereign Lady: Despise not the prayer of us who flee unto thee in faith!
 
-*Ode 4. Heirmos: I hymn Thee, for I heard Thy report, O Lord...*
+*Ode 4. Irmos: I hymn Thee, for I heard Thy report, O Lord...*
 
 *Troparion:*
 Not even the immaterial angelic ranks are able to comprehend Thee, O Unoriginate Unity and Trinity; yet with mortal tongue we hymn Thy substantial goodness with fear, and faithfully glorify Thee.
@@ -252,7 +252,7 @@ We hymn the three unconfused Persons of the Primal Unity, possessing Their prope
 *Theotokion:*
 The Creator found thee alone manifestly to be a pure and all-blameless human temple, O Ever-Virgin Mother of God; taking up His abode in it, He refashioned human nature, as Lover of mankind.
 
-*Ode 5. Heirmos: O Enlightenment of those lying in darkness...*
+*Ode 5. Irmos: O Enlightenment of those lying in darkness...*
 
 *Troparion:*
 Bestowing peace in every way upon all creation through Thy providence, and stretching forth saving rays: O King of peace, preserve us in Thy peace, for Thou art life and peace unto all things.
@@ -266,7 +266,7 @@ O Holy Monarchy and Trinity, preserving the natural and co-eternal glory: vouchs
 *Theotokion:*
 God the Word, Who substantially upholds all the ages (fol. 25),[^41] was ineffably contained in thy womb, O Virgin Mother, calling men unto the unity of the One Lordship.
 
-*Ode 6. Heirmos: Held fast in the abyss of sins...*
+*Ode 6. Irmos: Held fast in the abyss of sins...*
 
 *Troparion:*
 Mother of the Creator, [entreat Him:] have mercy on those who believe in Thee, O Tri-solar God, and deliver from transgressions, and passions and distresses; save Thy servants.[^42]
@@ -287,7 +287,7 @@ O Pure Virgin, have mercy on thy servants, and deliver from fire and every torme
 [Sunday.]
 ...unto Thy Son, O Most Pure Lady; despise not thy flock. Through the prayers of her who bore Thee, O Christ, [save us]!
 
-*Ode 7. Heirmos: Unto the golden image set up in the plain of Dura...*
+*Ode 7. Irmos: Unto the golden image set up in the plain of Dura...*
 
 *Troparion:*
 Thou dost ever establish the angelic hosts in immutability, O Lord, Who art One, immutable and tri-hypostatic: establish therefore my heart also ever immutable, warmly to glorify Thee and blessedly to hymn Thee.
@@ -301,7 +301,7 @@ Illumined by Tri-radiant rays, O All-Holy Trinity in single dominion: preserve T
 *Theotokion:*
 Guiding us and lifting us unto heaven without failing, [save] those who love Thee: Thou Who through ineffable love for mankind didst become man in the Virgin's womb, and having deified man, sittest upon the throne of glory with the Father.
 
-*Ode 8. Heirmos: The children, disregarding the golden image... (fol. 26)*[^43]
+*Ode 8. Irmos: The children, disregarding the golden image... (fol. 26)*[^43]
 
 *Troparion:*
 O Unapproachable Trinity, co-eternal, co-unoriginate, of Divine origin, immutable in all things except the light-bearing hypostatic properties: utterly abolish the evil counsel of adversaries and demonic disturbances, preserving me unharmed ever, O Lord, in all things.

@@ -11,7 +11,7 @@
 
 *Theotokion:* Out of all generations Christ chose thee alone for Himself, O All-praised One, as an honorable and pure dwelling place; and having shone forth from thee like the sun, He enlightened all the earth.
 
-*Another [Canon], the Heirmos the same.*
+*Another [Canon], the Irmos the same.*
 *Troparion 1:* Having become the most eminent and glorious mediator between the Old and the New, O Baptist: intercede to renew me who am wholly grown old through sins, entreating Jesus, the Renewer of all things.
 
 *Troparion 2:* Thou wast shown forth upon earth legislating repentance, O Forerunner of Christ and Baptist! Strengthen all to accomplish it by thy prayers, that we may be delivered from immeasurable evils whereby we continually sin.
@@ -24,7 +24,7 @@
 *Both now... Theotokion:* Offer supplication unto God, O Most Pure One, that He may overlook our transgressions and countless sins, and deliver us from the tormenting eternal fire.
 
 === LEAF p62 ===
-*Ode 8. Heirmos:* Him before Whom the Angels and all the hosts tremble as Creator and Lord: praise, ye priests; glorify, ye children; bless, ye people; and supremely exalt Him unto all ages!
+*Ode 8. Irmos:* Him before Whom the Angels and all the hosts tremble as Creator and Lord: praise, ye priests; glorify, ye children; bless, ye people; and supremely exalt Him unto all ages!
 
 *Troparion 1:* The deceitful serpent by evil counsel hath made me naked of all virtues; clothe me now with the garment of virtues, O my Savior, Who didst lay bare the enemy's malice.
 
@@ -38,7 +38,7 @@
 
 *Theotokion:* Finding thee as a flower in the valleys of life, the Planter of all took up His dwelling within thee; with the fragrances of virtues and purity make us now sweet-smelling, O Mother of God.
 
-*Another [Canon]. Heirmos:* Him Who preserved the hymn-singing children in the furnace, and transformed the thundering flame of the furnace into dew: praise Christ God, and supremely exalt Him unto all ages!
+*Another [Canon]. Irmos:* Him Who preserved the hymn-singing children in the furnace, and transformed the thundering flame of the furnace into dew: praise Christ God, and supremely exalt Him unto all ages!
 
 *Troparion 1:* I alone have sinned more than all born on earth; I alone have become a transgressor of Thy laws, O Lord! Therefore for the sake of the Forerunner, have compassion and save me.
 
@@ -49,7 +49,7 @@
 *Theotokion:* Deliver me from improper sins, and from burning torment, and from tormenting darkness, gnashing of teeth, and the worm, O Virgin, sole protectress of the human race.
 
 === LEAF p63 ===
-*Ode 9. Heirmos:* The luminous cloud, wherein the Master of all descended as rain from heaven upon the fleece, and was incarnate for our sake, the Unoriginate becoming man: her do we all magnify as the pure Mother of our God.
+*Ode 9. Irmos:* The luminous cloud, wherein the Master of all descended as rain from heaven upon the fleece, and was incarnate for our sake, the Unoriginate becoming man: her do we all magnify as the pure Mother of our God.
 
 *Troparion 1:* Behold, the time of repentance and pure labor; behold the day: do bright works; flee the darkness of passions; drive away the sleep of evil despondency, O my soul, that thou mayest be a partaker of divine light.
 
@@ -63,7 +63,7 @@
 
 *Theotokion:* By the illuminating rays of the Word Who shone forth from thy holy womb, O Virgin Theotokos, and enlightened the ends of the earth: enlighten my soul, darkened by the blackness of pleasures and by the slothfulness of passions, that with faith I may sing of thee.
 
-*Another [Canon], the Heirmos the same.*
+*Another [Canon], the Irmos the same.*
 *Troparion 1:* Behold the lamp shining upon those who are in the darkness of life! Behold the sweetly speaking swallow, announcing spring unto all, Christ's great Forerunner, mediator between the Old and the New; by whose prayers may we be preserved evermore.
 
 *Troparion 2:* Having a multitude of sins, I present thee now as an intercessor, as the friend of the Bridegroom, and cry unto thee, O Baptist: Grant me forgiveness of debts, O All-blessed One, and rekindle the lamp of my soul, utterly extinguished by slothfulness.
@@ -163,7 +163,7 @@ When she beheld the Lamb lifted up upon the Cross, the blameless Virgin wept and
 *On Tuesday at Compline.*
 *Canon to the Most Holy Theotokos, Tone 1:*
 
-*Ode 1. Heirmos:* Thy victorious right hand hath in a manner becoming God been glorified in strength; for it, O Immortal One, being all-powerful, shattered the adversaries, fashioning a new path through the deep for the Israelites.
+*Ode 1. Irmos:* Thy victorious right hand hath in a manner becoming God been glorified in strength; for it, O Immortal One, being all-powerful, shattered the adversaries, fashioning a new path through the deep for the Israelites.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 
@@ -177,7 +177,7 @@ When she beheld the Lamb lifted up upon the Cross, the blameless Virgin wept and
 *Both now... Theotokion:*
 Grant us help, O Pure One, who are tempest-tossed by the tumult of afflictions; cast down the deceitful exaltations of our enemies, and grant salvation unto all who piously glorify thee.
 
-*Ode 3. Heirmos:* Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein: gird me with power from on high, that I may cry unto Thee: Holy is the living temple of Thine ineffable glory, O Lover of mankind!
+*Ode 3. Irmos:* Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein: gird me with power from on high, that I may cry unto Thee: Holy is the living temple of Thine ineffable glory, O Lover of mankind!
 
 === LEAF p68 ===
 *Troparion 1:* The Full empties Himself for our sake, and the Unoriginate receives a beginning from thee, O all-blameless Virgin, and the Invisible is seen; and He Who nourishes all things is nourished with milk, providing for the renewal of men.
@@ -190,7 +190,7 @@ Grant us help, O Pure One, who are tempest-tossed by the tumult of afflictions; 
 *Both now... Theotokion:*
 Having spent my life in slothfulness, I fall down before thee, O Most Pure One: by thy continual prayers unto God, raise up my mind, and wholly enlighten me who am blackened, with the brightness of repentance, that with faith and love I may glorify thee.
 
-*Ode 4. Heirmos:* Beholding thee with farsighted eyes as the mountain overshadowed by the grace of God, Habakkuk proclaimed that out of thee should come forth the Holy One of Israel, for our salvation and renewal.
+*Ode 4. Irmos:* Beholding thee with farsighted eyes as the mountain overshadowed by the grace of God, Habakkuk proclaimed that out of thee should come forth the Holy One of Israel, for our salvation and renewal.
 
 *Troparion 1:* We know thee as the divine palace of the Word, wherein taking up His dwelling in the flesh, He renewed us who were corrupted by passions; therefore, O Pure One, we honor thee as the Mother of God, and we glorify Him Who was born of thee.
 
@@ -203,7 +203,7 @@ Having spent my life in slothfulness, I fall down before thee, O Most Pure One: 
 Thou didst stem the torrent of death, having given birth unto Christ God, the Fountain of immortality, O Pure One; Him therefore entreat, O woman full of divine grace, to heal the death-bearing passions of my soul, and to save me.
 
 === LEAF p69 ===
-*Ode 5. Heirmos:* Thou Who by the radiance of Thy coming didst enlighten, O Christ, and by Thy Cross didst illumine the ends of the world: enlighten with the light of the knowledge of Thee the hearts of those who orthodoxly sing of Thee.
+*Ode 5. Irmos:* Thou Who by the radiance of Thy coming didst enlighten, O Christ, and by Thy Cross didst illumine the ends of the world: enlighten with the light of the knowledge of Thee the hearts of those who orthodoxly sing of Thee.
 
 *Troparion 1:* From thy womb shone forth the unwaning Sun, O All-immaculate One, and utterly destroyed the darkness, and made the earth radiant with divine understandings; therefore with faith do we sing of thee.
 
@@ -215,7 +215,7 @@ Thou didst stem the torrent of death, having given birth unto Christ God, the Fo
 *Both now... Theotokion:*
 Having clothed Himself in me, the Master came forth from thee, O All-immaculate One, and deified corrupted nature; Him entreat, O Mother of God, to make me stripped of every sin.
 
-*Ode 6. Heirmos:* The lowest abyss hath encompassed us; there is none to deliver; we were accounted as sheep for the slaughter; save Thy people, O our God! for Thou art the strength of the weak and the restoration.
+*Ode 6. Irmos:* The lowest abyss hath encompassed us; there is none to deliver; we were accounted as sheep for the slaughter; save Thy people, O our God! for Thou art the strength of the weak and the restoration.
 
 *Troparion 1:* Without seed didst thou conceive God within thy womb, and after strange childbirth thou didst remain a Virgin, O All-immaculate One! Therefore with praises do we glorify thee, who through thee, O Most Pure One, were delivered from the curse.
 
@@ -234,7 +234,7 @@ Possessing thy protection, O Most Pure One, and by thy prayers being delivered f
 === LEAF p70 ===
 *Sessional Hymn (continued):* ...as is our duty we all piously magnify thee.
 
-*Ode 7. Heirmos:* We the faithful perceive thee, O Theotokos, as a spiritual furnace; for even as the Supremely Exalted One saved the three children, He renewed the world wholly within thy womb, the praised and supremely glorified God of our fathers.
+*Ode 7. Irmos:* We the faithful perceive thee, O Theotokos, as a spiritual furnace; for even as the Supremely Exalted One saved the three children, He renewed the world wholly within thy womb, the praised and supremely glorified God of our fathers.
 
 *Troparion 1:* The shadows of the Law and the foreshadowings of the divinely speaking Prophets clearly preannounced thy seedless childbearing, O Most Pure and All-immaculate One! Singing whereof, we praise the hymned and supremely glorified God of our fathers.
 
@@ -246,7 +246,7 @@ Possessing thy protection, O Most Pure One, and by thy prayers being delivered f
 *Both now... Theotokion:*
 O Mother of God, help of the faithful, cleansing of sinners, dispenser of all good things: receive me in thy merciful tender-heartedness, as I fall down and come unto thee with weeping, asking forgiveness of my sins.
 
-*Ode 8. Heirmos:* In the furnace the children of Israel, as in a crucible, shone purer than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; praise and supremely exalt Him unto all ages!
+*Ode 8. Irmos:* In the furnace the children of Israel, as in a crucible, shone purer than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; praise and supremely exalt Him unto all ages!
 
 *Troparion 1:* The types of the Law and the foreshadowings of old clearly predicted thee, O Virgin, as the pure Mother of the Lord; and we, now seeing the fulfillment of realities, sing of thee in harmony, and glorify thee unto all ages.
 

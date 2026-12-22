@@ -7,7 +7,7 @@ I number together, I sing together, I glorify together, and I honor together wit
 *After the 2nd Stichology, Sessional Hymn, Tone 4, Podoben: "Speedily anticipate" (Ско́рѡ предварѝ):*[^2628]  
 The grace of the Spirit, having dreadfully descended from heaven in the form of fire, enlightened Christ's Disciples and showed them forth as luminaries, proclaiming the one power and one Lordship of the Holy Trinity, Which we glorify by faith.  
 *Glory, both now: the same.*  
-*Psalm 50. Canon of the feast, Tone 4, with the heirmos to 8, and of the Menaion to 4.*[^2629]  
+*Psalm 50. Canon of the feast, Tone 4, with the irmos to 8, and of the Menaion to 4.*[^2629]  
 *Kontakion and Exapostilarion of the feast.*  
 *At the Aposticha, stichera, Tone 2, Podoben: "O House of Ephratha" (До́ме Є҆ѵфра́ѳовъ):*[^2630]  
 Having enlightened their mind with the God-originating radiance, Thy Disciples, O Word, essentially received the Holy Spirit.  
@@ -20,7 +20,7 @@ The Holy Spirit provides all things: He pours forth prophecies, He perfects prie
 
 === LEAF p582 ===
 *On Tuesday of Holy Pentecost, the Triodion:*[^2633]  
-*Ode 2, Tone 2. Heirmos:*  
+*Ode 2, Tone 2. Irmos:*  
 God: His works are true, and all His ways are judgments (Deut. 32:4 LXX).[^2634]  
 *Troparion:*  
 O Right Spirit, guide onto right ways those who speak theologically of Thee.  
@@ -32,7 +32,7 @@ Being Life that makes alive and Light, O Comforter, save those who praise Thee.
 Being true God and Benefactor, O Comforter, save those who praise Thee.  
 *Both now, Theotokion:*  
 O Virgin Mother, Thou gavest birth to true God unto our salvation; pray Him on behalf of us all.  
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Praise ye God, Who descended into the fiery furnace unto the Hebrew youths and turned the flame into dew, as works of the Lord, and exalt Him supreme unto all ages.[^2635]  
 *Troparion:*  
 Unto the all-wise Disciples gathered in the upper room, tongues suddenly appeared divided, as of fire, and the sound of a violent wind was heard, while they exalted Christ supreme unto the ages.  
@@ -42,7 +42,7 @@ Another Comforter, Christ our Comforter, sent down unto us by grace, even the Sp
 The Wellspring of gifts, the Giver of good things, the other Comforter, having come unto Christ's Disciples, renewed their glory, having shone forth through them the light of piety.  
 *Both now, Theotokion:*  
 Him Who sits inseparably together in the bosom of the Father, Who dwelt within thy womb, O Pure One, we praise as Bride of God, and we exalt Him supreme unto the ages.  
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 God the Word of God, Who by ineffable wisdom came to renew Adam, who by eating fell grievously into corruption, and Who for our sake was ineffably incarnate of the Holy Virgin, we the faithful magnify with one accord in hymns.[^2637]  
 *Troparion:*  
 He that sanctifies the angelic choirs and pilots their ranks as God, He hath now come, having descended from heaven, and having made the all-wise Apostles most wise with divine lightnings, He sent them forth to the inhabited earth.  
@@ -99,7 +99,7 @@ O Heavenly King, Comforter, Spirit of truth, Who art everywhere present and fill
 *Then the 1st Hour, and the Dismissal.*  
 
 *On Wednesday of Holy Pentecost, the Triodion:*  
-*Ode 3, Tone 2. Heirmos:*  
+*Ode 3, Tone 2. Irmos:*  
 Thou Who art the confirmation of them that trust in Thee, confirm, O Lord, the Church which Thou didst purchase with Thy precious Blood.[^2652]  
 *Troparion:*  
 He Who confirmed the heavenly powers, the Comforter Spirit, today showed the Apostles not to be dumb.[^2653]  
@@ -109,7 +109,7 @@ The Spirit consubstantial, equal in power, co-enthroned, and of like form with t
 The undefiled, purest Spirit, the most pure Comforter, we speak of theologically, as ruling over all creation.  
 *Both now, Theotokion:*  
 A holy temple, and ark, and lampstand, O all-pure Lady, hast thou been, of the never-setting Light, having shone forth Christ unto those in darkness.  
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Joined unto the unbearable Fire, the youths standing for piety, unharmed by the flame, sang the divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him supreme unto all ages.[^2654]  
 *Troparion:*  
 We worship the one indivisible divine Essence in three Persons, singing of the single Sovereignty and Kingdom with godly wisdom: Bless the Lord, all ye works of the Lord.  
@@ -121,7 +121,7 @@ Spirit intellectual, Spirit divine, imparting qualities, all-richly distributing
 === LEAF p586 ===
 *Both now, Theotokion:*  
 The beauty of Jacob, even thee most comely in godly beauty, O all-pure Mother of God, He Who is fairer than all, God the Word, chose, unto Whom we sing: Bless the Lord, all ye works of the Lord.[^2655]  
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 In the shadow and the scriptures of the Law we see a type, O ye faithful: every male that opens the womb is holy unto God; therefore the firstborn Word of the unoriginate Father, the Son Who is the firstborn of a Mother that knew not man, we magnify.[^2656]  
 *Troparion:*  
 The most honorable and grace-moved Spirit we speak of theologically, Who of old in the Prophets pre-announced the present illumination and the all-rich outpouring of good gifts, distributed unto the Disciples and witnesses of the Word.[^2657]  
@@ -163,7 +163,7 @@ Now are fulfilled the prophetic foretellings; for He Who concealed these things 
 *After the 2nd Kathisma, Sessional Hymn, Tone 8, Podoben: "That which was commanded mystically" (Повелѣ́нное та́йнѡ):*[^2668]  
 The lovers of the Savior were filled with joy and received boldness, who formerly were fearful; for the Holy Spirit today came down from on high upon the house of the Disciples, and one spake one thing and another another unto the people; for tongues were visibly parted as fire, and consumed them not, but rather bedewed them.  
 *Glory, both now: the same.*  
-*Canon of the feast, Tone 7, with the heirmos to 8, and of the Saint in the Menaion to 4. After Ode 6, Exapostilarion of the feast, twice.*[^2669]  
+*Canon of the feast, Tone 7, with the irmos to 8, and of the Saint in the Menaion to 4. After Ode 6, Exapostilarion of the feast, twice.*[^2669]  
 *At the Aposticha, stichera, Tone 6, Podoben: "Having risen on the third day" (Тридне́внѡ):*[^2670]  
 The all-holy Spirit, consubstantial with the Father and the Word, having come upon the Disciples, made their earthen tongues to be of fire, enlightening them with divine grace.  
 *Verse: Create in me a clean heart, O God, and renew a right spirit within me (Ps. 50:12 LXX).*  
@@ -177,7 +177,7 @@ In Thy courts, O Lord, we the faithful, bowing the knees of our souls and bodies
 *Then the 1st Hour, and the Dismissal.*  
 
 *On Thursday of Holy Pentecost, the Triodion:*  
-*Ode 4, Tone 4. Heirmos:*  
+*Ode 4, Tone 4. Irmos:*  
 He that sits in glory upon the throne of the Godhead, upon a light cloud, Jesus the most divine, is come with incorrupt hand, and hath saved them that cry: Glory to Thy power, O Christ![^2672]  
 *Troparion:*  
 The pre-ordained decree of the true promise is fulfilled: the light-bearing grace came by Pentecost; the glory of the Comforter appeared unto them that cry: Glory to Thy power, O Christ!  
@@ -187,7 +187,7 @@ Incomprehensible is the all-holy Spirit: He surpasses every mind and the swiftne
 Without beginning of being, and without ceasing afterward, but ever-existing, an immeasurable abyss of wealth, the almighty, co-eternal Spirit is glorified together with the Father and the Only-Begotten Son.  
 *Both now, Theotokion:*  
 The all-holy Spirit overshadowed thee, O all-holy Maiden, having made thee a fair and divinely-befitting dwelling-place for the Incarnation of the Son, exalted above all.  
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 O Redeemer of all, Almighty One, descending into the midst of the flame, Thou didst bedew them that exercised piety, and didst teach them to sing: Bless the Lord, all ye works, praise ye the Lord.[^2674]  
 *Troparion:*  
 Disperse the mist of sorrow, O All-Good One, by Thy consolation, from them that piously praise Thee and faithfully cry: Bless the Lord, ye works of the Lord.  
@@ -199,7 +199,7 @@ As true God, the Comforter is faithfully worshipped and served by those who piou
 Having given birth to God incarnate, assuage the tumult of my passions, and enlighten my soul, vouchsafing me to sing: Bless the Lord, all ye works of the Lord.
 
 === LEAF p590 ===
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Eve, through the sickness of disobedience, brought in a curse; but thou, O Virgin Theotokos, through the blossoming of childbearing, didst cause blessing to bloom forth unto the world; therefore we all magnify thee.[^2675]  
 *Troparion:*  
 The divine gift of the Spirit was poured out upon all flesh that believed, even as the Prophet of old, rejoicing as a seer, foretold; and we, beholding now the fulfillment of the things foretold, are enlightened.[^2676]  

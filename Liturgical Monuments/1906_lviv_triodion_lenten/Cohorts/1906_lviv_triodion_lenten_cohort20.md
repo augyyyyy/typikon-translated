@@ -74,7 +74,7 @@ O Lord, be gracious unto us in this divine season; vouchsafe us ever to pour for
 O most immaculate Virgin, Mother of God, richly pour out upon us, O pure one, the fountain of mercy, and grant unto us forgiveness of transgressions; for thou art our intercession and divine protection.
 
 *The Canon from the Menaion, and the present Triodion of Lord Joseph.*  
-*Tone 3. Ode 4. Heirmos: "When Thou art angry at the rivers" (Е҆гда̀ въ рѣка́хъ прогнѣ́ваешисѧ):*[^471]  
+*Tone 3. Ode 4. Irmos: "When Thou art angry at the rivers" (Е҆гда̀ въ рѣка́хъ прогнѣ́ваешисѧ):*[^471]  
 **"When Thou art angry at the rivers..."**
 
 *Troparia:*  
@@ -85,7 +85,7 @@ Being coals of the immaterial fire, O divine apostles of the Savior, burn up the
 *Theotokion:*  
 O pure Virgin, who gavest birth to Life, who didst lend flesh unto Christ from thine own: mortify the passions of my flesh!
 
-*Another Triodion by Lord Theodore. Tone 6. Heirmos: "The prophet heard of Thy coming, O Lord" (Оу҆слы́ша проро́къ прише́ствїе твоѐ Гдⷭ҇и):*[^472]  
+*Another Triodion by Lord Theodore. Tone 6. Irmos: "The prophet heard of Thy coming, O Lord" (Оу҆слы́ша проро́къ прише́ствїе твоѐ Гдⷭ҇и):*[^472]  
 **"The prophet heard of Thy coming, O Lord..."**
 
 *Troparia:*  
@@ -103,10 +103,10 @@ Thou didst appear pure, having given birth to the Infant and preserved thy virgi
 Ye are the light of the world, as Christ said unto you, by the radiance of the word: but pray ye, O apostles, that we may magnanimously pass through the course of abstinence, and worship His Resurrection!
 
 === LEAF p195 ===
-*Heirmos:*  
+*Irmos:*  
 The prophet heard of Thy coming, O Lord, and was afraid, that Thou wast about to be born of a Virgin and appear unto men, and he said: I heard the report of Thee and was afraid: glory to Thy power, O Lord!
 
-*Ode 8. Heirmos: "In the flame unto the Children" (Въ пла́мени въ ѻ҆трокѡ́мъ):*[^473]  
+*Ode 8. Irmos: "In the flame unto the Children" (Въ пла́мени въ ѻ҆трокѡ́мъ):*[^473]  
 **"In the flame unto the Children..."**
 
 *Troparia:*  
@@ -119,7 +119,7 @@ Abstain from passions, and thou shalt be saved, O passionate soul: for setting a
 *Theotokion:*  
 Moses foresaw thee as the bush burning with fire, O Virgin Mother of God: therefore quench the furnace of my passions, and snatch me from the fire of Gehenna, and save me!
 
-*Another. Heirmos: "Him Whom the heavenly hosts glorify" (Е҆гѡ́же во́инства):*[^474]  
+*Another. Irmos: "Him Whom the heavenly hosts glorify" (Е҆гѡ́же во́инства):*[^474]  
 **"Him Whom the heavenly hosts glorify..."**
 
 *Troparia:*  
@@ -140,10 +140,10 @@ Mystics and fellow-enthroned ones of Christ, praying diligently for us sinners a
 
 *We praise, we bless, and we worship the Lord.*
 
-*Heirmos:*  
+*Irmos:*  
 Him Whom the heavenly hosts glorify, and Cherubim and Seraphim tremble before: let every breath and creature praise, bless, and supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos: "On Mount Sinai" (На Сїна́йстѣй горѣ̀):*[^475]  
+*Ode 9. Irmos: "On Mount Sinai" (На Сїна́йстѣй горѣ̀):*[^475]  
 **"On Mount Sinai..."**
 
 *Troparia:*  
@@ -158,7 +158,7 @@ The apostolic choir entreats Thee, O Jesus, King of all; the angelic ranks entre
 *Theotokion:*  
 Virginity and childbirth came together in thee beyond nature, O ark of honorable sanctification, pure Virgin Mother: therefore with faith I sing of thee: sanctify me wholly; deliver me wholly from every working of passions that afflict me!
 
-*Another. Heirmos: "Of the Seedless Conception" (Безсѣ́меннагѡ Зача́тїа):*[^477]  
+*Another. Irmos: "Of the Seedless Conception" (Безсѣ́меннагѡ Зача́тїа):*[^477]  
 **"Of the Seedless Conception..."**
 
 *Troparia:*  
@@ -175,7 +175,7 @@ The wonder of thy Childbirth astonishes me, O all-immaculate one: how dost thou 
 *Glory to Thee, our God, glory to Thee.*  
 Going forth by the power of the Spirit unto kings and princes, ye were in no way afraid of fire or sword: ye conquered every deceit, and ye save mankind, being generals of the Lord, O all-blessed apostles.
 
-*Heirmos:*  
+*Irmos:*  
 The ineffable childbirth of the Seedless Conception, the incorruptible Fruit of the unwedded Mother: for the Childbirth of God renews natures; therefore all generations orthodoxly magnify thee as the Bride-Mother of God.
 
 *The Photogogic of the Tone.*  

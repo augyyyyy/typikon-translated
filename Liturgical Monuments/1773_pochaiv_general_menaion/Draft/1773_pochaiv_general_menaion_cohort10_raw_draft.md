@@ -59,7 +59,7 @@ Having forsaken the enjoyment of food and the blossoming glory of the life that 
 *It is written at the Aposticha, Glory.*  
 *If thou celebratest with Polyeleos:*  
 *Canon of the Mother of God on 4, and of the female martyrs on 8.*  
-*Tone 4. Ode 1. Heirmos:*[^467]  
+*Tone 4. Ode 1. Irmos:*[^467]  
 I shall open my mouth, and it will be filled with the Spirit, and I shall pour forth a word unto the Queen Mother, and I shall appear brightly celebrating, and rejoicing I shall sing her wonders!  
 *Troparion 1:*  
 Ye fought stoutly against the adversary, O martyrs, first by fasting, and secondly by bloody sufferings: therefore with faith we honor your memory!  
@@ -73,7 +73,7 @@ Being strengthened by the grace of Him Who shone forth from thy womb, O all-imma
 === LEAF p93 ===
 
 ...from thy womb, O all-immaculate one, the virgin maidens dashed against the pains of martyrdom, and were brought after thee rejoicing!  
-*Ode 3. Heirmos:*[^468]  
+*Ode 3. Irmos:*[^468]  
 The bow of the mighty has grown weak, and the infirm have girded themselves with strength: therefore my heart is established in the Lord!  
 *Troparion 1:*  
 Strengthened by strong power from God, they trampled down the strength of the opposing adversary: and therefore as invincible victors they were glorified!  
@@ -89,7 +89,7 @@ Having gained you as fountains of miracles, we draw health abundantly, O all-pra
 Accept the prayers of thy servants, O Mother of God, and deliver us from every distress: for thou hast given birth unto Christ the Savior, the Deliverer of our souls!  
 *Cross-Theotokion:*  
 Possessing thy protection, O all-pure one, and by thy prayers being delivered from grievous things, being preserved everywhere by the Cross of thy Son, as is due we all piously magnify thee!  
-*Ode 4. Heirmos:*[^469]  
+*Ode 4. Irmos:*[^469]  
 He Who sits in glory upon the throne of Godhead, Jesus the most divine, came upon a light cloud, and with incorruptible hand saved those who cry: Glory to Thy power, O Christ!  
 *Troparion 1:*  
 Having endured torments and bodily wounds in diverse manners, the crushing of limbs, and burns, ye inherited the heavenly mansions, having tasted of the tree of life, O wonderfully esteemed ones!  
@@ -99,7 +99,7 @@ The heavenly powers marveled at the struggle of the blessed female martyrs: how 
 Having cast away all worldly vanity, ye cleaved unto God alone with your whole soul: therefore ye endured ascetic labors and torments, O patient brides of Christ!  
 *Theotokion:*  
 The Lord descended into thy womb, O all-immaculate one, as rain upon the fleece, as the prophet said of old, Whom thou hast given birth unto in two essences; unto Whom we cry: Glory to Thy power, O Christ!  
-*Ode 5. Heirmos:*[^470]  
+*Ode 5. Irmos:*[^470]  
 The ungodly shall not behold Thy glory, O Christ; but we, waking early from the night, hymn Thee, the Lover of mankind, the Only-mighty One, the Effulgence of the Father's glory of the Godhead!  
 *Troparion 1:*  
 As spotless ewe-lambs and as acceptable sacrifices ye were brought unto Christ the true Shepherd, perfect offerings and acceptable whole-burnt sacrifices!  
@@ -114,7 +114,7 @@ Possessing one mind in many bodies, with diverse...
 ...wounds scraped and burned with fire, the divinely wise ones confessed the one Lord of all, the Trinity!  
 *Theotokion:*  
 Raise me up who have fallen into the pit of passions, and guide me, O only all-immaculate one who gavest birth unto God and the Ruler Who by grace united those who were formerly divided!  
-*Ode 6. Heirmos:*[^471]  
+*Ode 6. Irmos:*[^471]  
 I shall sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the demonic blood by the blood which for mercy's sake flowed from Thy ribs!  
 *Troparion 1:*  
 Beholding the serpent broken and trampled under female feet, the foremother divinely rejoices, whom of old by subtlety he cast out of Paradise!  
@@ -130,7 +130,7 @@ Beholding the fulfillment of thy words, O Mother of God, we magnify thee on high
 We celebrate the memory of the passion-bearers of Christ, and asking help with faith that all may be delivered from every affliction, we cry aloud: Our God is with us, Who glorified them according as He was well pleased!  
 *Ikos:*  
 Having gained you as fountains of miracles, we draw health abundantly, O martyrs of Christ, honoring your pains, and divine zeal, and valiant wounds and struggles; and we celebrate your wonderfully esteemed memory, crying aloud: Our God is with us, Who glorified them according as He was well pleased!  
-*Ode 7. Heirmos:*[^473]  
+*Ode 7. Irmos:*[^473]  
 O Thou Who didst save Thy children of Abraham in the fire and didst slay the Chaldeans, whom justice righteously overtook: O all-hymned Lord God of our fathers, blessed art Thou!  
 *Troparion 1:*  
 Having the eyes of their heart set upon God and King Who saves, the ewe-lambs of Christ entered against all the subtle and malicious hosts, and conquered manfully, crying aloud: Blessed is the God of our fathers!  
@@ -140,7 +140,7 @@ Having all your desire directed toward the one Master, O female martyrs, ye acco
 Let us not faint, behold the bridal chamber is opened, but rather let us stand manfully: for Christ stretches forth crowns, and let us not spare our bodies! cried the valiant female martyrs in the judgment hall.  
 *Theotokion:*  
 Blessed is the Fruit of thy blessed womb, O pure one, Whom the heavenly hosts and assemblies of men bless, Who delivered us from the first curse, O blessed one!  
-*Ode 8. Heirmos:*[^474]  
+*Ode 8. Irmos:*[^474]  
 The birthgiving of the Mother of God saved the pious children in the furnace; then prefigured, but now fulfilled, it moves the whole inhabited world to sing unto Thee: Hymn the Lord, O ye works, and exalt Him above all unto all ages!  
 *Troparion 1:*  
 Ye clothed yourselves in radiant garments with the blood of martyrdom, having truly put off the man corrupted by sin, singing: Hymn the Lord, O ye works, and exalt Him above all unto ages!  
@@ -154,7 +154,7 @@ Enlightened by the divine brightnesses...
 As ewe-lambs, and as undefiled heifers, as God's doves, as voluntary offerings, ye were brought unto the Creator, O female martyrs, as an immaculate sacrifice, harmoniously singing: Hymn the Lord, O ye works, and exalt Him above all unto ages!  
 *Theotokion:*  
 The women passion-bearers ran after thee, longing for the fragrant myrrh of Thine only-begotten Son Who shone forth from thy womb, O all-pure Bride of God, who alone knewest not wedlock; and with thee they truly reign, hymning Christ unto ages!  
-*Ode 9. Heirmos:*[^475]  
+*Ode 9. Irmos:*[^475]  
 Eve by the disease of disobedience brought in the curse; but thou, O Virgin Mother of God, by the blossoming of thy bearing in the womb, didst make blessing to bud forth unto the world: therefore we all magnify thee!  
 *Troparion 1:*  
 The most glorious female martyrs grant drops of healings unto those in need as from a fountain, they assuage painful passions, and drive away hosts of demons; and the hearts of the godly they water unto the fruitful bearing of divine deeds!  
@@ -274,7 +274,7 @@ Marvelous is God in His saints, the God of Israel (Ps. 67:36).
 The snaring of the soul and the carnal passions thou didst cut down with the sword of abstinence, and mental sins thou didst choke by the silence of fasting; and with the streams of thy tears thou didst water the whole wilderness, and didst cause the fruits of repentance to bud forth for us: therefore we celebrate thy memory, O venerable one!  
 *If thou celebratest with Polyeleos:*  
 *Canon of the Mother of God on 4, and of the venerable woman on 8.*  
-*Tone 8. Ode 1. Heirmos:*[^489]  
+*Tone 8. Ode 1. Irmos:*[^489]  
 The wondrously working rod of Moses, striking the sea in the sign of the cross and dividing it, overwhelmed the charioteer Pharaoh of old; but it saved the fugitive, foot-travelling Israel, as he sang a hymn unto God!  
 *Troparion 1:*  
 Being wholly submerged in the storms of passions, and my soul being tossed by the surging tempest of thoughts, guide me by thy prayers unto the calm haven of Christ's will, O venerable [Name], that I may worthily hymn thee!  
@@ -284,7 +284,7 @@ Enlightened by divine virtues, O divinely blessed [Name], thou wast betrothed un
 Thou didst follow the instruction of the divine Fathers, O glorious [Name], and purely emulated their manner of life by abstinence, as one bodiless; and having lived in purity, virginity, and true humility, O venerable one!  
 *Theotokion:*  
 The divine jar and table that bare the Bread of life, the untilled field, the holy mountain, the Virgin Mother of God do we glorify with hymns!  
-*Ode 3. Heirmos:*[^490]  
+*Ode 3. Irmos:*[^490]  
 O Lord, Maker of the vault of heaven and Builder of the Church: do Thou establish me in Thy love, O summit of desire, foundation of the faithful, O only Lover of mankind!  
 *Troparion 1:*  
 Thou didst make thine abode in the light-radiant heavenly bridal chambers, having become a chosen bride unto the Almighty; thou pourest forth rivers of healings, O [Name], drying up the streams of our passions!  
@@ -305,7 +305,7 @@ Thou wast shown to be adorned with virgin beauties, through the sacred struggles
 Pure, all-immaculate, and unwedded one, who alone didst give birth in time unto the timeless Son and Word of God: pray Him together with the holy and honorable Apostles, Martyrs, Prophets, and Venerables, to grant us cleansing and great mercy!  
 *Cross-Theotokion:*  
 O all-immaculate Virgin, Mother of Christ God, a sword pierced thy most holy soul when thou beheldest Thy Son and God willingly crucified: Whom pray unceasingly, O blessed one, to grant us forgiveness of transgressions!  
-*Ode 4. Heirmos:*[^492]  
+*Ode 4. Irmos:*[^492]  
 I have heard, O Lord, the mystery of Thy dispensation, I understood Thy works, and I glorified Thy Godhead!  
 *Troparion 1:*  
 Thy radiant solemnity, shining with the light of God's Spirit, enlightens the souls of us who with faith hymn thee, O venerable [Name]!  
@@ -315,7 +315,7 @@ By divine miracles thou didst convince those who knew not God, and returnedst th
 Thou didst bring gifts unto Christ: the pure mortification of members, and the labors of abstinence; and in return thou didst receive the heavenly Kingdom, O [Name], and eternal delight!  
 *Theotokion:*  
 Having humbled me, save me who live in high-mindedness, O all-pure one who gavest birth unto Him Who lifted up our humbled nature!  
-*Ode 5. Heirmos:*[^493]  
+*Ode 5. Irmos:*[^493]  
 Waking early we cry unto Thee: O Lord, save us: for Thou art our God, besides Thee we know none other!  
 *Troparion 1:*  
 Thy hands venerably lifted up unto the Creator, O mother [Name], cast down the insolence of the enemy!  
@@ -325,7 +325,7 @@ The Most High, having upheld thy right hand, guided thee, O mother, unto His hea
 Having passed through the narrow path in fasting, thou didst run unto the breadth of Paradise, O all-honorable [Name]!  
 *Theotokion:*  
 Those who know thee not as Mother of God, O Mother of God, shall not see the Light that was born of thee, O all-pure one!  
-*Ode 6. Heirmos:*[^494]  
+*Ode 6. Irmos:*[^494]  
 Grant me a robe of light, O Thou Who clothest Thyself with light as with a garment, O greatly merciful Christ our God!  
 *Troparion 1:*  
 Having mortified bodily movements, thou didst greatly reign over passions, and now, O all-honorable [Name], thou dwellest in passionless splendors!  
@@ -345,7 +345,7 @@ Fairer than all sons of men is Thy Son, O all-pure one, in the beauty of the God
 For the love of the Lord, O venerable one, thou didst hate the desire for rest, having enlightened thy spirit through fasting: for thou stoutly conqueredst the beasts; but by thy prayers destroy the insolence of the adversaries!  
 *Ikos:*  
 Grant me a stream of the word, O my God, and make my mind a fountain of good order, and bless my tongue, that I may hymn Thine ewe-lamb, whom Thou hast crowned by Thy goodness: for unless Thou Thyself give me a worthy word, how shall I, being poor, bring a gift rich in words and deeds? Therefore grant me strength to declare her labors: for stoutly she conquered the beasts; but by her prayers destroy the insolence of the adversaries!  
-*Ode 7. Heirmos:*[^496]  
+*Ode 7. Irmos:*[^496]  
 The Hebrew children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying: Blessed art Thou, O Lord God, unto ages!  
 *Troparion 1:*  
 Thou caredst not for decaying beauty, O venerable [Name], beholding the recompenses and light that are there, and the unaging glory and beauty of God, and the divine habitation!  
@@ -355,7 +355,7 @@ Thou didst exchange the corruptible world for transcendent, unaging life; and te
 Thou didst acquire a God-loving mind, O [Name], and in the flesh wast likened unto the angels, keeping vigil with fervent love, and singing: Blessed art Thou, O Lord God, unto ages!  
 *Theotokion:*  
 Behold my affliction, O Virgin, which the multitude of mine evils has brought upon me, and snatch me from kinship with the fire, who cry aloud: Blessed art Thou, O Lord God, unto ages!  
-*Ode 8. Heirmos:*[^497]  
+*Ode 8. Irmos:*[^497]  
 The God-proclaiming children in the furnace, trampling the flame with fire, sang: Bless the Lord, all ye works of the Lord!  
 *Troparion 1:*  
 Adorned with the radiance of purity and enlightened by a pure life, O mother, thou standest before Thy Bridegroom Christ our God!  
@@ -365,7 +365,7 @@ Thy holy body, O venerable one, which is most gloriously hidden in the grave, he
 Thou didst offer thyself as a sacred sacrifice and radiant offering, O venerable mother [Name], like fragrant incense unto the Master of all, Christ our God!  
 *Theotokion:*  
 Without corruption, beyond word, thou gavest birth unto the Word Who delivers from all corruption: therefore with faith we magnify thee, O Virgin!  
-*Ode 9. Heirmos:*[^498]  
+*Ode 9. Irmos:*[^498]  
 Every ear was terrified at the ineffable condescension of God, how the Most High willingly came down even unto the flesh, becoming man from a virgin womb: therefore we the faithful magnify the all-pure Mother of God!  
 *Troparion 1:*  
 Thou didst desire the noetic beauty of the Bridegroom, and purely lovedst Him: Where restest Thou? Where feedest Thou? thou didst fervently cry: May I rest with Thee and delight in Thy splendors, magnifying Thy goodness!  

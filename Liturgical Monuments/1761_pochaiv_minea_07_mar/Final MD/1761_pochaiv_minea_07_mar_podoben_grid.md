@@ -125,7 +125,7 @@
 | 68 | `p123` (p123) | T4 | MONTH OF MARCH — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "*Glory, both now, Theotokion:* Alone having given birth unto the..." |
 | 69 | `p126` (p126) | T4 | MONTH OF MARCH — *Hymnographic Propers* | *Зва́нный свы́ше* | **Being called from on high** | "Adorned with the vesture of the priesthood, thou didst serve..." |
 | 70 | `p128` (p128) | T3 | MONTH OF MARCH — *Hymnographic Propers* | *Боже́ственныя вѣ́ры* | **Of the divine faith** | "*Glory, both now, Theotokion:* He was not separated from the..." |
-| 71 | `p130` (p130) | T8 | MONTH OF MARCH — *Hymnographic Propers* | *Взбра́нной* | **To thee, the Champion Leader** | "*Ode 7. Heirmos:* The angel made the furnace bedewing for..." |
+| 71 | `p130` (p130) | T8 | MONTH OF MARCH — *Hymnographic Propers* | *Взбра́нной* | **To thee, the Champion Leader** | "*Ode 7. Irmos:* The angel made the furnace bedewing for..." |
 | 72 | `p132` (p132) | T4 | MONTH OF MARCH — *Hymnographic Propers* | *Я́кѡ до́бля* | **As one valiant among martyrs** | "Bodily pleasures and the insubordination of the flesh thou didst..." |
 | 73 | `p134` (p134) | T4 | MONTH OF MARCH — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Having lived venerably, O Nicon, at first, thou didst gather..." |
 | 74 | `p137` (p137) | T4 | MONTH OF MARCH — *Hymnographic Propers* | *Я́кѡ до́бля* | **As one valiant among martyrs** | "The mystery hidden and unknown unto the angels, Archangel Gabriel..." |

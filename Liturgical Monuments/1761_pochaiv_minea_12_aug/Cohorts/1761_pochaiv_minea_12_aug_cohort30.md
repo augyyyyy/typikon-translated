@@ -86,8 +86,8 @@ The Father's Word descended upon earth, and a radiant angel said to the Theotoko
 *After Psalm 50, sticheron, Tone 6:*
 The disciple of the all-evil devil danced, and received thy head, O Forerunner, as a reward. O feast filled with bloodshed! Better had it been not to swear, O lawless Herod, grandson of lies! Even if thou didst swear, yet thou didst not swear well: better had it been to obtain life by lying than, having kept the truth, to sever the Forerunner's head! But we, worthily honoring the Baptist as the greatest among those born of women, call him blessed.
 
-*Two Canons: the first with the Heirmos to eight. By John the Monk, Tone 8:*
-*Ode 1. Heirmos:*
+*Two Canons: the first with the Irmos to eight. By John the Monk, Tone 8:*
+*Ode 1. Irmos:*
 *Traversing the water as dry land, and escaping the evil of Egypt, the Israelite cried aloud: Let us sing unto our Redeemer and God!*
 *Troparia:*
 Let us hymn the sacred Forerunner, who was revealed from a barren womb as a prophet unto Him Who was borne ineffably within the virginal womb.
@@ -103,7 +103,7 @@ The ranks of angels and men, O unwedded Mother, praise thee unceasingly; for tho
 
 === LEAF p296 ===
 *By Lord Andrew of Crete. The same Tone:*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *To Him Who shook down the tyranny of Pharaoh in the sea, and guided Israel through dry land, let us sing unto Christ: for He has been glorified unto ages!*
 *Troparia:*
 The fair adornment of the wilderness[^878], the fruit of Zechariah, and Elizabeth's offspring beyond all hope, commands the faithful to celebrate his venerable memory.
@@ -117,7 +117,7 @@ Thou didst bear, O pure Mother of God, the uncircumscribed Word of God, Who took
 
 *Katavasia: Moses, having inscribed the Cross...*[^879]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Lord, Supreme Creator of the celestial vault and Builder of the Church: do Thou establish me in Thy love, O Summit of desires, Firm Foundation of the faithful, O only Lover of mankind.*
 *Troparia:*
 As the mediator of the ancient things and the forerunner of the new evangelical proclamations, thou didst stand forth and rebuke the tyrant's lawless mingling; and rejoicing, thou didst receive a glorious death.
@@ -129,7 +129,7 @@ Enduring not the rebuke of thy God-bearing tongue, O glorious Forerunner, the sh
 *Theotokion:*
 Taking up Thine abode bodily within the Virgin, O Lord, Thou wast revealed to men as it was fitting that Thou shouldest be seen; and her Thou didst show forth as truly the Theotokos and help of the faithful, O only Lover of mankind.
 
-*Another Heirmos:*
+*Another Irmos:*
 *There is none holy as the Lord, and there is none righteous as our God, Whom all creation hymns: there is none righteous above Thee, O Lord.*
 *Troparia:*
 "A greater has not arisen among those born of women than John," cries Christ the Truth; for in the womb the creation recognized the Creator, and proclaimed Him with his mother's voice.
@@ -154,7 +154,7 @@ Having sprouted from a barren woman by the judgment of God, and having loosed th
 *Glory... Both now... Theotokion:*
 As the Virgin and unique among women, who without seed didst bear God in the flesh, all we generations of mankind call thee blessed: for the fire of the Godhead dwelt in thee, and as an infant thou dost nourish with milk the Creator and Lord. Therefore, both the angelic and human race, we worthily glorify thy most holy childbearing, and with one accord cry aloud to thee: Beseech Christ God to grant remission of transgressions unto those who venerate in faith thy most holy childbearing!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing, Who didst not leave the bosom of the Father, and didst visit our poverty. Therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!*
 *Troparia:*
 He that was subject to the torment of the Law could not endure the boldness of rebuke; nor could he that was corrupted with defiled pleasures endure the boldness of piety, but bound and kept him who, even before the end, was immaterially joined unto the heavenly choirs.
@@ -169,7 +169,7 @@ Truly in thee the divine voice lied not: for thou art the greatest among the pro
 *Theotokion:*
 Thou art the boast of the faithful, O unwedded one; thou art the protectress, thou art the refuge of Christians, a rampart and a haven: for unto thy Son thou bearest supplications, O all-immaculate one, and dost save from afflictions those that know thee with faith and love as the pure Theotokos.
 
-*Another Heirmos:*
+*Another Irmos:*
 *From the overshadowed mountain, O Word, the prophet perceived Thee Who wast to be incarnate of the only Theotokos, with divinely illuminated vision, and with fear he glorified Thy power.*
 *Troparia:*
 Thou didst make clear to us the Kingdom of Christ; thou didst show to the people the paths of repentance, and thou didst rebuke Herod who acted lawlessly, O great preacher, wise John!
@@ -185,7 +185,7 @@ Born of an immaculate Virgin Mother, Thou didst preserve her purity after childb
 
 *Katavasia: I have heard, O Lord...*[^882]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Therefore hast Thou cast me away from Thy face, O Light never-setting, and an alien darkness has covered me, the wretched one? But turn me back, and direct my ways to the light of Thy commandments, I pray.*
 *Troparia:*
 By her mother's instigations, as the price of a demonic dance, the fierce lion's whelp, the fiercest offspring, [demanded] the head of the Forerunner and preacher, which even the wild beasts themselves in the wilderness revered!
@@ -200,7 +200,7 @@ Unto him who willingly and heartily chose lawless cohabitation, at his birthday.
 *Theotokion:*
 Having a mother's boldness toward thy Son, O all-pure one, despise not, we pray, a kin-like care for us, since thee alone do Christians present unto the Master as a merciful propitiation.
 
-*Another Heirmos:*
+*Another Irmos:*
 *Having enlightened the ends of the earth from the night of ignorance through the knowledge of God, enlighten me with the morning dawn of Thy love for mankind, O Lord.*
 *Troparia:*
 The adornment of the wilderness and possession of the universe, the Forerunner, today prepares a spiritual banquet for us.
@@ -214,7 +214,7 @@ Rejoice, O divine Mountain, from which a stone was cut without hands: O all-pure
 
 *Katavasia: O thrice-blessed Tree...*[^883]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Cleanse me, O Savior, for many are my lawless deeds, and raise me up from the depths of evils, I pray; for unto Thee have I cried, and hear me, O God of my salvation!*
 *Troparia:*
 Witnessing concerning the commandments of the Law, O blessed one, by rebukes thou dost chastise him that acted lawlessly; for thou wast not a reed shaken by the blast of the enemy's winds.
@@ -226,7 +226,7 @@ Walking in the wilderness, clad in camel's hair: in both ways thou didst live ra
 *Theotokion:*
 That we may be delivered from grievous transgressions through thy prayers, O pure Mother of God, and that we may obtain the most radiant divine illumination of the Son of God, Who was ineffably incarnate of thee.
 
-*Another Heirmos:*
+*Another Irmos:*
 *As Thou didst deliver the prophet from the nethermost depths, O Christ God, so also deliver me from my sins, as Lover of mankind, and direct my life, I pray.*
 *Troparia:*
 The severing of thy venerable and all-praised head, O Forerunner of Christ...
@@ -249,7 +249,7 @@ The glorious beheading of the Forerunner was a divine dispensation, that he migh
 *Ikos:*
 Herod's birthday appeared unholy unto all, when in the midst of the feasters the head of the faster was set forth as food; sorrow was joined to joy, and bitter weeping was mingled with laughter; as carrying the Baptist's head upon a platter, the maiden entered before all, even as she had said. And because of the oath, weeping fell upon all who were then reclining with the king; for it gladdened neither them nor Herod himself: for it was said that they were grieved with a sorrow that was not true, but simulated and fleeting.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The fire was ashamed before God's condescension in Babylon of old; therefore the Children in the furnace, dancing with joyful step as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers!*
 *Troparia:*
 Held by lustful desire and inflamed[^885] with drunkenness, lawless Herod dashed against and broke himself upon the unbending pillar of self-control and the indestructible citadel of temperance, Christ's Baptist.

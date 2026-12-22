@@ -117,8 +117,8 @@ Have mercy on me, O God, according to Thy great mercy, and according to the mult
 *And the Sticheron, Tone 6:*[^165]
 Glory to God in the highest, and on earth peace; today Bethlehem receives Him Who sits ever with the Father; today the angels praise in godlike manner the newborn Infant: Glory to God in the highest, and on earth peace, good will among men!
 *The Canons:*[^166]
-*There are two Canons; the Heirmoi of both Canons are chanted twice, and the Troparia to twelve.*
-*First Canon, Tone 1. Ode 1. Heirmos:*[^167]
+*There are two Canons; the Irmoi of both Canons are chanted twice, and the Troparia to twelve.*
+*First Canon, Tone 1. Ode 1. Irmos:*[^167]
 Christ is born, give glory! Christ comes from heaven, go forth to meet Him! Christ is upon earth, be lifted up! Sing unto the Lord, all the earth, and praise Him with gladness, O you peoples; for He has been glorified!
 Him who was made in the image of God, but had fallen into corruption through transgression, and having entirely fallen away from the higher divine life was subject to decay, the wise Creator renews once again; for He has been glorified!
 Seeing man perishing, whom He had made with His own hands, the Creator bowed the heavens and came down; and He took all his nature from a pure, divine Virgin, having truly become incarnate; for He has been glorified!
@@ -126,12 +126,12 @@ The Wisdom, Word, and Power, being the Son of the Father and His Radiance, Chris
 
 === LEAF p109 ===
 as many as are above the world and as many as are upon earth, and having become man has renewed us; for He has been glorified!
-*Second Canon, the same Tone. Ode 1. Heirmos:*[^168]
+*Second Canon, the same Tone. Ode 1. Irmos:*[^168]
 Working marvels, the Master saved the people, of old turning the watery wave of the sea into dry land; and having of His own will been born of a Virgin, He sets for us a path leading to heaven; Whom, equal in essence to both the Father and to men, we glorify.
 The sanctified womb clearly brought forth the Word, prefigured unburnt by the bush: God mingled with human form, releasing Eve’s wretched womb from the bitter ancient curse; Whom we earthborn glorify.
 To the Magi the star clearly showed the Word, Who was before the sun, come to put an end to sins, in a poor cave, Thee the merciful One wrapped in swaddling clothes, Whom rejoicing they beheld as Himself both man and Lord.
-*Katavasia: The Heirmos of the first Canon by the first choir, and of the second by the second choir.*
-*Ode 3. Heirmos:*[^169]
+*Katavasia: The Irmos of the first Canon by the first choir, and of the second by the second choir.*
+*Ode 3. Irmos:*[^169]
 Unto the Son, begotten of the Father incorruptibly before the ages, and in these last times incarnate of the Virgin without seed, unto Christ God let us cry aloud: Thou Who hast exalted our horn, holy art Thou, O Lord!
 Adam, formed of dust, having partaken of the higher inbreathing, yet slipped into decay through woman’s deceit, seeing Christ born of a woman, cries out: Thou Who for my sake hast become like unto me, holy art Thou, O Lord!
 Having conformed Thyself to our lowly clay, O Christ, through the mingling, and by partaking of the baser flesh having imparted of the divine nature, earthly
@@ -139,7 +139,7 @@ Having conformed Thyself to our lowly clay, O Christ, through the mingling, and 
 === LEAF p110 ===
 becoming, yet remaining God; and having exalted our horn, holy art Thou, O Lord!
 Be glad, O Bethlehem, being king of the princes of Judah; for He that shepherds Israel, Who rides upon the shoulders of the Cherubim, has manifestly come forth from thee, Christ; and having exalted our horn, He has reigned over all.
-*Another Canon. Ode 3. Heirmos:*[^170]
+*Another Canon. Ode 3. Irmos:*[^170]
 Look down upon the hymns of Thy servants, O Benefactor, humbling the exalted pride of the enemy; and do Thou Who seest all things, O Good One, establish Thy singers high above sin, unmoved upon the foundation of faith.
 Accounted worthy beyond understanding to behold the most bountiful childbirth of the all-pure Bride, the choir of them that piped bowed down in marvelous manner; and the rank of the bodiless hosts sang of Christ the King, incarnate without seed.
 Reigning in the height of the heavens, by His tender mercy He accomplishes salvation for us, from the unwedded Maiden, being immaterial before; but in these last days the Word took gross flesh, that He might draw unto Himself fallen Adam, the first-formed man.

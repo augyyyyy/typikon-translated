@@ -84,7 +84,7 @@ As thou art a protection unto those who have unfailing hope in thee, O most pure
 *After Psalm 50, Sticheron, Tone 8:*
 Let us praise Andrew, the preacher of the faith and minister of the Word; for he catches men from the deep, holding the Cross in his hands instead of a fishing rod, and letting down power like a cord, he draws up souls from the enemy's deception, and brings an acceptable gift unto God continually. Let us, the faithful, praise him in the choir of Christ's disciples, that he may pray with them, that He may be merciful unto us in the Day of Judgment.
 
-*Canon of the Theotokos with the Heirmos to 6, Tone 4. Ode 1. Heirmos:*[^1195]
+*Canon of the Theotokos with the Irmos to 6, Tone 4. Ode 1. Irmos:*[^1195]
 Let us all sing a song of victory unto God, Who has wrought marvelous wonders with a high arm, and saved Israel, for He is glorified!
 
 *Troparia:*
@@ -96,7 +96,7 @@ O thou who gavest birth to the Light, my Redeemer, deliver me from the darkness 
 
 Drive away with thy light the darkenings of my mind, O all-praised one, who gavest birth to the Light that is beyond understanding, and grant me good things, that I may see the Light that has shone forth upon us from thee.
 
-*And two Canons of the Apostle, to 8. The First Canon, the Work of John the Monk, Tone 4. Ode 1. Heirmos:*[^1196]
+*And two Canons of the Apostle, to 8. The First Canon, the Work of John the Monk, Tone 4. Ode 1. Irmos:*[^1196]
 Thy victorious right hand has been glorified in power in a manner befitting God; for it, O Immortal One, as all-powerful, shattered the adversaries, forging a new way through the deep for the Israelites.
 
 *Troparion:*
@@ -113,7 +113,7 @@ With desire and unswerving love, having begun the steps of virtue, and ever medi
 *Theotokion:*
 Rejoice, fountain of grace! Rejoice, ladder and heavenly gate! Rejoice, candlestick and golden jar, and unhewn mountain, who didst bear Christ the Giver of life unto the world!
 
-*The Second Canon of the Apostle, the same Tone. Ode 1. Heirmos:*[^1197]
+*The Second Canon of the Apostle, the same Tone. Ode 1. Irmos:*[^1197]
 He Who as God guided Israel with a pillar of fire and of cloud, divided the sea and covered the chariots of Pharaoh with the deep. Let us sing a song of victory, for He alone is glorified!
 
 *Troparia:*
@@ -136,7 +136,7 @@ God becomes an infant from the Virgin, and renews those who were corrupted from 
 === LEAF p358 ===
 *Christ is born...*
 
-*Ode 3. Heirmos:*[^1198]
+*Ode 3. Irmos:*[^1198]
 Let my heart be established in Thy will, O Christ God, Who didst establish the second heaven above the waters, and didst found the earth upon the waters, O All-Powerful One!
 
 *Troparia of the Theotokos:*
@@ -148,7 +148,7 @@ By the fearful judgment seat, O pure one, and by that unquenchable fire, and by 
 
 Blessed is the Fruit of thy womb, O all-praised Virgin; for those who were corrupted by the fruit of the tree, through His Cross He has made partakers of incorruption, by divine grace.
 
-*Another. Heirmos:*[^1199]
+*Another. Irmos:*[^1199]
 Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein, gird me from on high with power to cry unto Thee, O Holy One: The animate temple of Thine ineffable glory, O Lover of mankind!
 
 *Troparia of Canon 1:*
@@ -161,7 +161,7 @@ With the net of the word from the deep of deception thou didst catch rational fi
 *Theotokion:*
 Having conceived God in thy womb by the All-Holy Spirit, O Virgin, thou didst remain unburnt; for the burning bush clearly prefigured thee unto the lawgiver Moses, unconsumed, having received the unendurable Fire.
 
-*Another [Canon 2]. Heirmos:*
+*Another [Canon 2]. Irmos:*
 Let my heart be established in Thy will, O Christ God, Who didst establish the second heaven above the waters, and didst found the earth upon the waters, O All-Powerful One!
 
 === LEAF p359 ===
@@ -191,7 +191,7 @@ Rejoice, fiery throne of God! Rejoice, maidenly royal seat, couch richly adorned
 === LEAF p360 ===
 ...chamber, scarlet-dyed mantle, adorned temple, lightning-bearing chariot, brightly-shining lamp! Rejoice, O Theotokos, twelve-walled city, golden-forged gate, radiant bridal chamber, brightly gilded table, tabernacle adorned by God! Rejoice, glorious Bride dropping sunlight! Rejoice, only beauty of my soul!
 
-*Ode 4. Heirmos:*[^1200]
+*Ode 4. Irmos:*[^1200]
 Foreseeing in spirit the incarnation of the Word, O Prophet Habakkuk, thou didst proclaim, crying: "When the years draw near, Thou shalt be known; when the time is come, Thou shalt be shown!" Glory to Thy power, O Lord!
 
 *Troparia of the Theotokos:*
@@ -203,7 +203,7 @@ Have mercy on me, O Theotokos, who alone gavest birth to the Fountain of mercy, 
 
 Having recognized thee as a mountain overshadowed, O pure one, the Prophet described thee beforehand by the Divine Spirit; cleanse by thy mediation, O Virgin, who art the only restoration of men, those who are consumed by the flame of many sins.
 
-*Another. Heirmos:*[^1201]
+*Another. Irmos:*[^1201]
 Perceiving with prophetic eyes the mountain overshadowed by the grace of God, Habakkuk proclaimed that the Holy One of Israel should come forth from thee, unto our salvation and renewal.
 
 *Troparia of Canon 1:*

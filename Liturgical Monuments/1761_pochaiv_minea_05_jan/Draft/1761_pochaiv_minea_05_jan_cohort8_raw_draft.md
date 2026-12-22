@@ -86,8 +86,8 @@ Having taken the form of a servant, Thou comest forward to be baptized by a serv
 Let the wilderness of Jordan rejoice, and let it blossom as a lily: for the voice of one crying hath been heard in it: "Prepare the way of the Lord!" For He Who established the mountains by scale, and the valleys by measure, Who fills all things as God, is baptized by a servant. He begins to become poor, He Who grants rich gifts. Eve heard: "In sorrow shalt thou bring forth children"; but now the Virgin hears: "Rejoice, thou full of grace, the Lord is with thee, Who hath great mercy!"[^504]  
 *Troparion, Tone 4:*  
 The river Jordan was turned back of old by the mantle of Elisha, when Elijah had been taken up, and the waters were divided hither and thither; and the wet path became dry for him, truly as a type of baptism, whereby we traverse the flowing path of life: Christ hath appeared in the Jordan to sanctify the waters.[^505]  
-*At Compline, the Canon, the acrostic whereof is: "Today also I sing of the Great Saturday." Heirmos twice, and Troparia on 6; and again the same Heirmos by both choirs together. Tone 6.*[^506]  
-*Ode 1. Heirmos:*  
+*At Compline, the Canon, the acrostic whereof is: "Today also I sing of the Great Saturday." Irmos twice, and Troparia on 6; and again the same Irmos by both choirs together. Tone 6.*[^506]  
+*Ode 1. Irmos:*  
 Him Who of old covered the pursuer and tyrant with the surge of the sea, the streams of Jordan hide and conceal, now washing Me...  
 
 === LEAF p75 ===
@@ -101,7 +101,7 @@ O Lord my God, we sing a light-named hymn and a forefeast song unto Thee, Who by
 Beholding Thee, the Pre-eternal One on high and newly revealed below, O Savior, transcendent and earthly beings were dismayed, and they sang of Thy condescension which surpasses speech.  
 *Troparion:*  
 That Thou mightest fill all things with Thy glory, Thou didst empty Thyself even unto the form of a servant; and now Thou bowest Thy head in a manner befitting a servant beneath the hand of a servant, compassionately cleansing my creation.  
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Beholding Thee, Who foundedst the whole earth upon the waters without restraint, concealed in the flesh in the waters, creation was gripped by great amazement, crying aloud: There is none holy besides Thee, O Lord![^509]  
 *Troparion:*  
 Thou didst show forth types of Thy Theophany of old through the prophets, but now Thou hast revealed hidden things by deeds, showing the mysteries unto men today, granting new regeneration.[^510]  
@@ -109,7 +109,7 @@ Thou didst show forth types of Thy Theophany of old through the prophets, but no
 The Jordan stretched forth its waters as shoulders, with trembling to receive the Creator baptized bodily in the flesh, and sanctifying all things, of them that cry: There is none holy besides Thee, O Lord!  
 *Troparion:*  
 As oil and provision for the journey unto salvation, Christ grants baptism unto them that perceive His divine illumination, who sing with joy: There is none holy besides Thee, O Lord, Lover of mankind!  
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 Foreseeing Thy coming unto baptism, Habakkuk was dismayed and cried aloud: Thou didst mount Thy horses upon the sea, O Savior, troubling many waters.[^511]  
 *Troparion:*  
 When Thou wast revealed in the body, the earth was sanctified, the waters were blessed, heaven was enlightened; and the race of men was delivered from the bitter tyranny of the enemy.[^512]  
@@ -117,7 +117,7 @@ When Thou wast revealed in the body, the earth was sanctified, the waters were b
 With a divine voice the Forerunner now comes from the wilderness unto the Jordan, saying: "Repent ye, for the Kingdom of Heaven is at hand!" summoning all unto the glory of God.  
 *Troparion:*  
 He Who turned the sea of old into dry land, and poured forth fountains from the flinty rock, now accomplishes the cleansing of transgressions in the streams of Jordan by the fire of the Spirit.  
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Isaiah, beholding the unwaning light of Thy Theophany which mercifully came to pass unto us, O Christ, rising early out of the night cried aloud: Come, ye that are enlightened, wash yourselves...[^513]  
 
 === LEAF p76 ===
@@ -131,7 +131,7 @@ Thou dost make new the earth-born, having become the new Adam, O Creator, perfor
 With the Spirit Thou dost make new souls, and with water Thou dost sanctify the composite body, building up man as a living being: for Thou providest suitable remedies for the twofold nature by Thy wise providence, as the Physician of bodies and souls.  
 *Troparion:*  
 Having surpassed the highest birth from the Father before all ages, Thou art come unto him that is born of the barren one, asking for baptism as man; but from water Thou hast mystically through the Spirit made the Church fruitful with many children, O Savior, which formerly was childless.  
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 The divine Baptist was gripped, but not held fast, by fear: for though hay shrinks from drawing near unto fire, yet having heard: "Suffer it to be so now", he ran, fulfilling the command as a servant; and at the divine voice testifying from on high, he heard of the Pre-eternal Son.[^515]  
 *Troparion:*  
 Thou wast enrolled, but not enslaved, obeying the Caesar's decree: for though giving us solace from bondage, Thou willingly obeyest and payest the didrachma; yet us who were sold of old by the law of sin hast Thou now freed, and accounted worthy of adoption.[^516]  
@@ -139,7 +139,7 @@ Thou wast enrolled, but not enslaved, obeying the Caesar's decree: for though gi
 Thou reignest, but not in a worldly manner, being King by nature: for though born according to the flesh of the seed of David, Thou didst accept the throne of this kingdom, O Savior; yet Thou hast the proper dominion of the Kingdom together with the Father always before all ages, and unto the ages with the Spirit.  
 *Troparion:*  
 The ruler of the world and of them that are in the waters was indeed proclaimed of old; but he is choked by Thy cleansing, and cast down as the lakeside legion of old; and the creation of Thy hands, O Savior, which was enslaved by him, hast Thou accounted worthy of deliverance by Thy mighty hand.  
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 An ineffable wonder! He Who delivered the venerable youths from the flame in the furnace bows His head, and asks for baptism from a servant, cleansing them that cry aloud: O God our Redeemer, blessed art Thou![^517]  
 *Troparion:*  
 The stream of Jordan was divided of old by the mantle, prefiguring...[^518]  
@@ -155,7 +155,7 @@ The rich stream, having received within itself the Creator being baptized, was s
 Significantly typifying the divine death, by threefold immersion in the water in baptism we rise together with Christ, partaking of His third-day resurrection, and crying aloud unto Christ: Blessed art Thou unto the ages![^521]  
 *Troparion:*  
 The one grace of the Father, the Son, and the Spirit accomplishes this, by a gift unto them that faithfully desire divine baptism, who have received the power of adoption to cry aloud: O God, blessed art Thou![^522]  
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Be dismayed with fear, O heaven, and let the foundations of the earth be shaken! For behold, He Who of old consumed with water the sacrifice of the righteous one most gloriously, is now clothed with water. Bless Him, ye youths; hymn Him, ye priests; exalt Him supreme, all ye people, unto all ages![^523]  
 *Troparion:*  
 Christ comes to grant redemption by baptism unto all the faithful: for through this He cleanses Adam, raises up him that was fallen, puts to shame the tyrant that cast him down, opens the heavens, brings down the Divine Spirit, and grants communion of incorruption.[^524]  
@@ -163,7 +163,7 @@ Christ comes to grant redemption by baptism unto all the faithful: for through t
 The deceit of the enemy hath ceased: for the voice of one crying in the wilderness cries: "Prepare the way of the Lord!" and commands: "Make all His paths straight!" For the valley is humbled, the nature of mortals is exalted, and the mountain and hill of the enemies are brought low.  
 *Troparion:*  
 O most marvelous gifts! O divine grace and ineffable love! For behold, with water He cleanses me, with fire He enlightens me, and with the Divine Spirit the Creator and Master perfects me, the Sinless One Who is now clothed in my nature in the Jordan.  
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Weep not, ye men guilty of evil deeds, choked by the snares of despair; but in peace of soul let us draw near unto Him Who cleanses all things, as the only Pure One, Who grants forgiveness through baptism.[^525]  
 *Troparion:*  
 After Thy marvelous birth from the Virgin preternaturally of old, Thou didst amaze all, O Word of God; and now we magnify Thee, as Thou accomplishest a great mystery most gloriously...[^526]  
@@ -177,7 +177,7 @@ After Thy marvelous birth from the Virgin preternaturally of old, Thou didst ama
 The earth was sanctified by Thy holy nativity, O Word, while the heavens declared Thy glory by a star; and now the nature of waters is blessed as Thou art baptized in the flesh; and the race of mortals ascends again unto its former nobility.  
 *Troparion:*  
 Let all the earth rejoice, let heaven be glad, let the world leap for joy, let rivers clap their hands, let fountains and lakes, deeps and seas rejoice together: for Christ comes to cleanse and save Adam by divine baptism.  
-*And again the Heirmos, and a prostration.*[^527]  
+*And again the Irmos, and a prostration.*[^527]  
 *At Matins, at "God is the Lord", the Troparion of the Forefeast, thrice.*  
 *After the first Kathisma, Sessional Hymn, Tone 4, Podoben: "The Angelic Choir" (Ли́къ а҆́ггелскїй):*  
 Rejoice, O river Jordan, for within thee the Creator of all comes willingly to receive baptism from a servant, as He is tender-hearted. Be glad, dance for joy, O Adam, and Eve our foremother: the Redemption of all is come, our Supremely Good God![^528]  
@@ -187,9 +187,9 @@ Being the Master and Stream of sweetness, He comes forward to be baptized in the
 Clothing the nakedness of Adam in the garment of glory, O Tender-hearted One, Thou desirest to be stripped naked in the flesh in the river Jordan. O most marvelous wonder! How shall the water receive Thee, O Master and Lord, Who coverest Thine upper chambers with waters, as it is written? All of us hymn Thy Theophany, O Jesus our Benefactor![^530]  
 *Glory... Both now... Podoben: "Of the Divine Faith" (Бж҃твенныѧ вѣ́ры):*  
 The Radiant Sun comes to enlighten in the Jordan, having shone forth from the Virgin as from a cloud, Christ our God: driving away the gloom of sin, and enlightening the ends of the world. Let us piously pray to receive His illumination, asking to receive great mercy.[^531]  
-*Three Canons: of the Forefeast with the Heirmos on 6; of the Martyrs on 4; and of the Venerable Mother on 4.*[^532]  
+*Three Canons: of the Forefeast with the Irmos on 6; of the Martyrs on 4; and of the Venerable Mother on 4.*[^532]  
 *Canon of the Forefeast, Tone 4.*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Delivered from bitter bondage, Israel traversed the impassable deep as dry land, beholding the enemy drowned, and sang a song unto God our Benefactor...[^533]  
 
 === LEAF p79 ===
@@ -204,7 +204,7 @@ Let the clouds drop down eternal gladness with rejoicing: Christ Jesus comes for
 *Troparion:*  
 Behold the Light appears, behold Cleansing is revealed, behold the Savior is at hand to cause divine rays to shine upon them that are in darkness: let us receive Him joyfully with pure thoughts.  
 *Another Canon, of the Martyrs, Tone 7.*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Let us sing a song of victory unto the Lord, Who submerged all Pharaoh's power in the sea: for gloriously hath He been glorified.[^535]  
 *Troparion:*  
 Come, ye faithful, let us celebrate in harmony the all-glorious memory of the sufferers, glorifying Christ in spiritual songs.  
@@ -215,7 +215,7 @@ The ungodly persecutor and stranger to Christ's faith, having wickedly raged aga
 *Theotokion:*  
 Save this flock which thou hast acquired, O Mother of God, from every distress, praying unto the Savior and our God.[^536]  
 *Another Canon, of the Venerable Mother, Tone 2.*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Come, ye people, let us sing a song unto Christ God, Who divided the sea and guided the people whom He led out of Egyptian bondage: for gloriously hath He been glorified.[^537]  
 *Troparion:*  
 I come to crown thy memory with songs, relying upon thee, foolish and wholly unclean as I am: but grant me a word of wisdom and understanding through thine intercessions.  
@@ -231,7 +231,7 @@ Remaining what He was, and incarnate of thy womb: He granted unto us what we wer
 *Month of January*
 
 ...having delivered us from transgressions, O Mother of God.[^539]  
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Let not the mortal boast in his wisdom or wealth, but with faith of the Lord crying orthodoxly unto Christ God, and singing ever: Establish me, O Master, upon the rock of Thy commandments![^540]  
 *Troparion:*  
 He Who sits before all ages with the Father and the Spirit, now in these last times incarnate of the Virgin as He knows, Christ comes unto baptism, granting immortality unto all through the divine bath.  
@@ -239,7 +239,7 @@ He Who sits before all ages with the Father and the Spirit, now in these last ti
 Desiring to bury our sins with water in the streams of Jordan, out of the tender compassion of His mercy, Christ God comes forward; and He builds up us who were corrupted, through baptism.  
 *Troparion:*  
 To cover the shameful nakedness of Adam our forefather, Thou willingly art stripped naked; and with the streams of Jordan Thou coverest Thyself, Who coverest Thine upper chambers with waters, O Christ, only Abundantly Merciful One.  
-*Another Canon [of the Martyrs]. Ode 3. Heirmos:*  
+*Another Canon [of the Martyrs]. Ode 3. Irmos:*  
 My heart is established in the Lord, my horn is exalted in my God, my mouth is enlarged against mine enemies, I have rejoiced in Thy salvation [LXX 1 Kings / 1 Sam. 2:1].[^541]  
 *Troparion:*  
 Let us praise the champions of piety and faith, the divine sufferers, Theopemptus and most glorious Theonas.  
@@ -249,7 +249,7 @@ Ye were shown forth as a rule, a model, and a pattern, O great-martyrs of Christ
 Emulating their virtuous life, the martyrs, standing together at the tribunal, cried aloud: "We are all Christians!"  
 *Theotokion:*  
 Thou wast born ineffably of the Virgin, Thou appearedst as Thou didst well-please, O Lover of mankind; and Thou hast renewed the world, O Lord.[^542]  
-*Another Canon [of the Venerable Mother]. Ode 3. Heirmos:*  
+*Another Canon [of the Venerable Mother]. Ode 3. Irmos:*  
 Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who sing of Thee.[^543]  
 *Troparion:*  
 Thou didst not spare thy flesh through many wounds, nor when utterly and unrestrainedly tormented unto the painful labors of abstinence, wherein the tempter was enfeebled.  

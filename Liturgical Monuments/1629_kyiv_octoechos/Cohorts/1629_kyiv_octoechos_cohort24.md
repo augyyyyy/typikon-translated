@@ -4,7 +4,7 @@
 
 bride weeping cried aloud: "The sweet Sun has set from my eyes, Who enlightens those in darkness!"
 
-*Another Canon [to the Mother of God], Same Heirmos:*
+*Another Canon [to the Mother of God], Same Irmos:*
 
 Deliver thy servant from Gehenna and all other torments in the hour of judgment, O all-immaculate Lady, and make him a partaker of the kingdom of thy Son and God.
 
@@ -14,7 +14,7 @@ Severely inflamed now with passions, I seek healing for my soul, O all-immaculat
 
 Slain in the heart of my soul, bring me to life from the multitude of the malice of the passions, O Sovereign Lady who gave birth ineffably to the Giver of life, Christ.
 
-*Ode 4. Heirmos: Thou hast placed us...* [^234]
+*Ode 4. Irmos: Thou hast placed us...* [^234]
 
 **[Right Page — Fol. 229r]**
 
@@ -34,7 +34,7 @@ Having acquired divine incorruption with corruptible bodies, O honorable ones, t
 
 A scroll did the Prophet of old behold thee to be, O Maiden, upon which the Word taking flesh was written by the Father's finger; and the handwriting of the forefather did He tear apart with the spear, O all-immaculate Lady.
 
-*Another Canon, Same Heirmos:*
+*Another Canon, Same Irmos:*
 
 When the Bridegroom comes in the night to judge the earth, then grant, O all-immaculate Lady, that I may go forth to meet Him with a radiant lamp, and worship His coming.
 
@@ -46,7 +46,7 @@ With the storm of temptations and surging billows am I wholly inundated by evil 
 
 When my soul is about to be separated from the flesh, then stand before me in prayer, O Maiden, and snatch me away from the assault of the demons who seek my destruction.
 
-*Ode 5. Heirmos: Invisible on earth...* [^235]
+*Ode 5. Irmos: Invisible on earth...* [^235]
 
 Invisible on earth wast Thou revealed, and willingly didst Thou live among men, O Incomprehensible One; and rising early at dawn unto Thee, we praise Thee, O Lover of mankind.
 
@@ -64,7 +64,7 @@ Strengthened by the power of God through faith, ye vanquished all the cruel migh
 
 Having given birth incorruptibly to Christ, Thou hast renewed our nature which of old was corrupted through transgression, O all-holy Sovereign Lady, protectress of our souls.
 
-*Another Canon, Same Heirmos:*
+*Another Canon, Same Irmos:*
 
 Behold, O Pure One, the affliction of my humble and passion-wracked soul; behold also the assaults of the bodiless enemies, and deliver me from their harm.
 
@@ -76,7 +76,7 @@ Let me not be rebuked by the wrath of Thy Son at the time of His coming, nor let
 
 **[Right Page — Fol. 231r]**
 
-*Ode 6. Heirmos: The lowest abyss...* [^236]
+*Ode 6. Irmos: The lowest abyss...* [^236]
 
 The serpent led me out of Eden, having deceitfully beguiled me with alluring food; but Christ, voluntarily lifted up upon the Tree, grants me again the ancient entrance.
 
@@ -94,7 +94,7 @@ Ye pour forth rivers of healings flowing from the inexhaustible fountain, and ye
 
 Beholding Him dead Who voluntarily was incarnate of Thy blood, the Word, O All-praised One, she cried aloud as a mother and magnified Him Who is the Cause of life: O Mother and Virgin Sovereign Lady!
 
-*Another Canon, Same Heirmos:*
+*Another Canon, Same Irmos:*
 
 By the waves of this life am I harmed in soul, and I the wretched one am continually inundated and buffeted ever by enemy winds; now do I cry unto thee: O Mother of God, help me!
 
@@ -106,7 +106,7 @@ I have fallen asleep unto the death of the soul, and in sins do I lie in despair
 
 Dry up the murky rivers of my evil deeds, O Mother of God, with streams of compunction, and direct me unto the waters of release in the day of judgment.
 
-*Ode 7. Heirmos: Formerly unto the image...* [^237]
+*Ode 7. Irmos: Formerly unto the image...* [^237]
 
 By Thy sufferings hast Thou stayed our sufferings, O Lover of mankind; and now hast Thou led those who piously venerate Thy honorable passions unto a painless life, O God of all.
 
@@ -126,7 +126,7 @@ Unconsumed by fires, having acquired a resolve hotter than flame, the crown-bear
 
 She stood beholding Christ lifted up upon the Cross, Whom Thou didst bear, O All-immaculate One, and she cried aloud: "Make me not childless, O Thou Who didst preserve my virginity even after birthgiving!"
 
-*Another Canon, Same Heirmos:*
+*Another Canon, Same Irmos:*
 
 As merciful Mother of God, make Thy servants worthy of mercy, O Sovereign Lady, who cry out in faith unto Thy Son: Blessed art Thou, O God of our fathers!
 
@@ -138,7 +138,7 @@ The human race entreats Thee, O Mother of God and Sovereign Lady: have mercy on 
 
 At the dread judgment-seat of Christ, when I am to be judged as guilty, appear unto me, O All-immaculate One, delivering me from every torment by Thy fervent intercession.
 
-*Ode 8. Heirmos: The furnace of Babylon burned not the children...* [^238]
+*Ode 8. Irmos: The furnace of Babylon burned not the children...* [^238]
 
 When Thou wast crucified, Paradise was opened once again, and the sword that turned against us turned its back, put to shame by the spear that pierced Thy holy ribs, O most merciful Christ.
 
@@ -156,7 +156,7 @@ He who formerly boasted to destroy earth and sea is seen lying as a laughingstoc
 
 In time didst thou give birth unto Him Who is above time, Who looses the temporal bonds of Adam the first-formed with His bonds, O All-immaculate One, and binds him with the bonds of His sweet love.
 
-*Another Canon, Heirmos: By unstable fire...*
+*Another Canon, Irmos: By unstable fire...*
 
 Cease not, O Pure One, to pray that those who revere Thee in compunction may be delivered from the snares of the devil, crying unto Thy Son: "Bless the Lord, all ye works of the Lord; sing and exalt Him above all forever!"
 
@@ -168,7 +168,7 @@ A dark night holds me fast, for I have enslaved myself to dark deeds; but do Tho
 
 Grant thy mercy unto the world, O Sovereign Lady, as thy servant entreats thee; and deliver thy people from the punishment they dread, O all-honorable One, that we may cry unto thee in thanksgiving: Glory to thee, Queen of all!
 
-*Ode 9. Heirmos: By the bush and the fire...* [^239]
+*Ode 9. Irmos: By the bush and the fire...* [^239]
 
 That Thou mightest find the lost coin which Thou hadst lost, O Christ, having kindled Thy flesh upon the Cross, O Good One, and makest Thy supreme hosts partakers of joy, O Giver of life; and singing together with them, honoring Thee as Benefactor, we magnify Thee.
 
@@ -188,7 +188,7 @@ The multitude of sufferers, the choir of the saints, entreats Thee, O Christ, fo
 
 Thou didst give birth, O Virgin, to Him Who bears the form of earthly men yet is in the bosom of the Father; and when He was lifted up upon the Cross, the sun could not bear to behold Him and was darkened, and the gloom of idolatrous frenzy departed; therefore together with Him do we magnify thee.
 
-*Another Canon, Heirmos: In the shadow of the Law...* [^240]
+*Another Canon, Irmos: In the shadow of the Law...* [^240]
 
 The end draws near, O my soul; the judgment-seat is at the doors! Depart from shameful deeds and lay hold of a good life; for thou hast the Mother of God as thy helper, delivering thee from every affliction.
 

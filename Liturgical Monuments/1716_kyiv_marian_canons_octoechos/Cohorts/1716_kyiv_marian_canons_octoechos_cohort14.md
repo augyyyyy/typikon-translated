@@ -2,7 +2,7 @@
 
 **[Left Page — Fol. 120v]**
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Perceiving in figure Thy divine self-emptying, the prophet Habakkuk cried aloud unto Thee with trembling, O Christ: Thou hast come for the salvation of Thy people, to save Thine anointed.
 
 *Troparion:*
@@ -21,7 +21,7 @@ Hear the prayer of the poor who hope in thee, O Theotokos, and hasten to deliver
 *Theotokion:*
 Having acquired thee, O Mother of God, as sweet comfort in afflictions, help in adversities, and Protectress in misfortunes: we are delivered from every ill-treatment.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou Who clothest Thyself with light as with a garment: I rise early at dawn unto Thee, and unto Thee I cry: Enlighten my darkened soul, O Christ, as Thou alone art tenderhearted.
 
 *Troparion:*
@@ -42,7 +42,7 @@ Having shown God, Who is compassionate by nature, to be merciful through thy pra
 *Theotokion:*
 O thou who didst give birth unto the Live Coal which Isaiah beheld:[^71] consume the material substance of my sins, O All-Immaculate One, and enlighten me, I pray.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Calm the sea of my passions, O Master Christ, which is troubled by a soul-destroying storm, and bring me up from corruption, as Thou art compassionate.
 
 *Troparion:*
@@ -71,7 +71,7 @@ Enlighten my soul, O Bride of God, which has been darkened by a cloud of thought
 *Sessional Hymn, Tone 5:*[^72]
 By the Cross of thy Son, O thou who wast favored by God, all the deception of idols was brought to naught, and the demonic power was trampled down. Therefore we, the faithful, as is our duty, ever sing and bless thee, and truly confessing thee to be the Theotokos, we magnify thee.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Lord God of our fathers, Who is exalted above all, quenched the flame, and bedewed the youths, who sang in unison: Blessed art Thou, O God!
 
 *Troparion:*
@@ -92,7 +92,7 @@ Look upon the humility of thy servant, O Sovereign Lady, and deliver me from ete
 
 **[Right Page — Fol. 122r]**
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Unto Thee, the Creator of all, the youths in the furnace, having woven an all-beauteous choir, sang: All ye works of the Lord, bless the Lord, and exalt Him above all unto the ages!
 
 *Troparion:*
@@ -111,7 +111,7 @@ Having thee after God as the hope of salvation in adversities, we the faithful c
 *Theotokion:*
 Accept a song from lowly lips, O All-Praised Virgin, who cry aloud unto thee: Rejoice, O Healer of diseased bodies, and salvation of despairing souls!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Dance, O Isaiah! For the Virgin held in her womb and brought forth a Son, Emmanuel: both God and Man, the Orient is His name: Whom magnifying, we call thee blessed, O Virgin!
 
 *Troparion:*
@@ -146,7 +146,7 @@ Beneath the dominion of thy might, O Sovereign Lady, all we earthborn mortals fe
 *On Wednesday at Compline,*[^74]  
 *Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 5. Heirmos:*
+*Ode 1, Tone 5. Irmos:*
 Unto God the Savior, Who guided the people in the sea with dryshod steps, and drowned Pharaoh with all his host: unto Him alone let us sing, for He has been glorified.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -172,7 +172,7 @@ Why, O my soul, hast thou spent thy whole life in much despondency? Make haste n
 
 **[Left Page — Fol. 123v]**
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 By the power of Thy Cross, O Christ, establish my understanding, to sing and glorify Thy saving Crucifixion.
 
 *Troparion:*
@@ -191,7 +191,7 @@ Grant me a drop of tears, O Pure One, that I may revive the perplexity of my hea
 *Theotokion:*
 Cast down, O All-Immaculate One, the arrogance of the bodiless enemies, and swiftly free me from their torment.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard the report of the power of the Cross, how Paradise was opened thereby, and I cried aloud: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -212,7 +212,7 @@ I weep for myself when I come to my senses, over the multitude of my transgressi
 *Theotokion:*
 May the perverse enemy not snatch away my wretched soul as a lion; but by thy power crush his soul-destroying teeth, O All-Good One.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Rising early at dawn we cry aloud unto Thee, O Lord, save us: for Thou art our God, besides Thee we know no other.
 
 *Troparion:*
@@ -231,7 +231,7 @@ Have mercy upon me, O only compassionate Lover of mankind, through the prayers o
 *Theotokion:*
 Have mercy upon me, O only All-Praised One, I pray thy goodness: and vouchsafe me mercy.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The abyss encompassed me, the whale became my grave; but I cried aloud unto Thee, the Lover of mankind, and Thy right hand saved me, O Lord.
 
 *Troparion:*
@@ -260,7 +260,7 @@ My life has been filled with transgressions and every slothfulness. Therefore be
 *Sessional Hymn, Tone 5:*[^76]
 Rejoice, firm wall won by God! Rejoice, all-vanquishing downfall of barbarians! Rejoice, raising up of the faithful Orthodox people, O Theotokos, who truly hope in thee; and by thy prayers deliver us from all misfortunes and from demonic enemies.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the fiery furnace, Thou Who didst save the hymn-singing children: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -281,7 +281,7 @@ Heal now the wounds of the passions of my soul, O Theotokos, by the medicines of
 *Theotokion:*
 Grant me a contrite soul and a humble thought, O Good One: that I may glorify thee.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Born of the Father before the ages, Son and God, and in the latter times incarnate of the Virgin Mother: ye priests, sing; ye people, exalt Him above all unto the ages!
 
 *Troparion:*
@@ -305,7 +305,7 @@ As into a bridal chamber leading thee, O Virgin, Gabriel was sent, crying aloud 
 
 **[Left Page — Fol. 125v]**
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thee Who beyond mind and word, art the Mother of God, who in time didst ineffably give birth unto the Timeless One: we the faithful with one accord magnify with hymns.
 
 *Troparion:*
@@ -335,7 +335,7 @@ When my soul is about to be separated from my wretched body, deliver me from the
 *On Thursday at Compline,*[^77]  
 *Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 5. Heirmos:*
+*Ode 1, Tone 5. Irmos:*
 Christ shook out into the Red Sea the horse and rider, He Who crushes wars with a high arm: and He saved Israel, as he sang a song of victory.
 
 *Troparion:*
@@ -359,7 +359,7 @@ The ultimate abyss of boundless transgressions has encompassed me, and brings me
 
 **[Left Page — Fol. 126v]**
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou Who didst establish the earth upon nothing by Thy command, and didst suspend its unsupported weight: establish Thy Church upon the immovable Rock of Thy commandments, O Christ, Who alone art Good and the Lover of mankind.
 
 *Troparion:*
@@ -380,7 +380,7 @@ A sinful wave sorely troubles me, dragging me down into the depth of transgressi
 
 **[Right Page — Fol. 127r]**
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Discerning Thy divine self-emptying, farsighted Habakkuk cried aloud unto Thee with trembling, O Christ: Thou hast come for the salvation of Thy people, to save Thine anointed.
 
 *Troparion:*
@@ -399,7 +399,7 @@ Eve rejoices: for the Maiden, having ineffably conceived the Judge and given bir
 *Theotokion:*
 My life has been filled with transgressions, and my thoughts are subject to passions, and my soul is condemned. Therefore by thy tenderheartedness have mercy and save me, O Sovereign Lady.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou Who clothest Thyself with light as with a garment: I rise early at dawn unto Thee, and unto Thee I cry: Enlighten my darkened soul, O Christ, as Thou alone art tenderhearted.
 
 *Troparion:*
@@ -423,7 +423,7 @@ The sun was vanquished by thy brightness, O Mary: for Him Who adorned the heaven
 *Theotokion:*
 Condemn me not to the unquenchable fire, O Christ my Savior, through the prayers of the Pure One who gave birth unto Thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Calm the sea of my passions, O Master Christ, which is troubled by a soul-destroying storm, and bring me up from corruption, as Thou art compassionate.
 
 *Troparion:*
@@ -449,7 +449,7 @@ In the day of sorrow, when I am about to be released from bodily bonds, stand by
 *Sessional Hymn, Tone 5:*[^79]
 Beholding Thee hanging willingly upon the Cross between thieves, O Christ, Thy Mother, torn in maternal compassion, cried aloud: O Sinless Son, how art Thou unjustly nailed to the Cross as an evildoer, desiring to give life unto the human race, as Thou art all-good?
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Lord God of our fathers, Who is exalted above all, quenched the flame, and bedewed the youths, who sang in unison: Blessed art Thou, O God!
 
 *Troparion:*
@@ -473,7 +473,7 @@ Ever entreat God, Whom thou didst bear, to save me who am in despair, and to obt
 
 **[Left Page — Fol. 128v]**
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Unto Thee, the Creator of all, the youths in the furnace, having woven an all-beauteous choir, sang: All ye works of the Lord, bless the Lord, and exalt Him above all unto the ages!
 
 *Troparion:*
@@ -492,7 +492,7 @@ Behold, O Good and Most Pure One, the affliction of my humble soul, and swiftly 
 *Theotokion:*
 Mercifully accept Thy Mother, O Word, who prays Thee to save Thy people, O Good One, whom Thou didst acquire by Thy precious Blood: that they may bless Thee unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Dance, O Isaiah! For the Virgin held in her womb and brought forth a Son, Emmanuel: both God and Man, the Orient is His name: Whom magnifying, we call thee blessed, O Virgin!
 
 *Troparion:*
@@ -527,7 +527,7 @@ My enemies having come upon me, O Lord, like robbers, and having stripped off my
 *On Friday at Compline,*[^81]  
 *Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 5. Heirmos:*
+*Ode 1, Tone 5. Irmos:*
 Christ shook out into the Red Sea the horse and rider, He Who crushes wars with a high arm: and He saved Israel, as he sang a song of victory.
 
 *Verse: Most Holy Lady Theotokos, save us.*
@@ -553,7 +553,7 @@ Shown forth from the ages as alone undefiled by virginal hands, the fig-leaf gar
 *Theotokion:*
 Wealth and divine glory did many daughters visibly acquire beforehand, but beyond comparison, O Sovereign Lady, thou hast exalted thyself above all; therefore enrich me now with heavenly and divine graces.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou Who didst establish the earth upon nothing by Thy command, and didst suspend its unsupported weight: establish Thy Church upon the immovable Rock of Thy commandments, O Christ, Who alone art Good and the Lover of mankind.
 
 *Troparion:*

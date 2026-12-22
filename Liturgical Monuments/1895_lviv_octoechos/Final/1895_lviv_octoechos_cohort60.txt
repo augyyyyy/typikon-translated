@@ -7,7 +7,7 @@
 
 *Theotokion:* Direct the goings of my soul, O Word of God, unto the unerring paths of Thy commandments, having as intercessors the all-pure Virgin who bare Thee and Thine all-wise Apostles, O Plenteous in mercy.
 
-*Canon to Saint Nicholas. The same Heirmos:*
+*Canon to Saint Nicholas. The same Irmos:*
 
 *Troparion 1:* Having become a divine hierarch, thou didst keep all the commandments of Christ; therefore thou wast a divine guardian unto the faithful, O Father Nicholas; preserve them from every temptation and affliction.
 
@@ -103,7 +103,7 @@ As a ransom for our sake and a great price, Thou wast pleased to give Thy most p
 
 *On Thursday at Compline:*
 
-*Canon to the Most Holy Theotokos, Tone 5. Ode 1. Heirmos:*
+*Canon to the Most Holy Theotokos, Tone 5. Ode 1. Irmos:*
 Christ who shatters battles with a high arm shook off horse and rider into the Red Sea; and He saved Israel as they sang a song of victory.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -119,7 +119,7 @@ Christ who shatters battles with a high arm shook off horse and rider into the R
 
 *Both now:* The utter abyss of immeasurable transgressions hath compassed me about, and drags me down into the deep of grievous despair. O thou who didst bear the abyss of tender-heartedness, make haste and save me.
 
-*Ode 3. Heirmos:* Thou who didst establish the earth upon nothing by Thy command, and didst suspend what is uncontrollably weighed down: establish Thy Church, O Christ, upon the immovable rock of Thy commandments, O only Good One and Lover of mankind.
+*Ode 3. Irmos:* Thou who didst establish the earth upon nothing by Thy command, and didst suspend what is uncontrollably weighed down: establish Thy Church, O Christ, upon the immovable rock of Thy commandments, O only Good One and Lover of mankind.
 
 *Troparion 1:* He who made the earth to be the parent of living plants, which were not upon it before: forthwith from a woman that knew not man, being incarnate without seed as from the earth, Thou didst come, O immutable Word of God.
 
@@ -129,7 +129,7 @@ Christ who shatters battles with a high arm shook off horse and rider into the R
 
 *Both now:* Grievously doth the wave of sin trouble me, dragging me down into the depth of transgressions, O All-pure One, and the tempest of adverse thoughts buffets my soul: O thou who didst bear the Helmsman, make haste to rescue thy servant.
 
-*Ode 4. Heirmos:* Understanding foresightedly Thy divine emptying, O Christ, Habakkuk cried out unto Thee with trembling: Unto the salvation of Thy people, to save Thine anointed, art Thou come.
+*Ode 4. Irmos:* Understanding foresightedly Thy divine emptying, O Christ, Habakkuk cried out unto Thee with trembling: Unto the salvation of Thy people, to save Thine anointed, art Thou come.
 
 *Troparion 1:* Eve, submitting unto the serpent, bare sorrow unto women; but thou, O Virgin, having believed the divine utterances, didst blossom forth joy unto all the world.
 
@@ -142,7 +142,7 @@ Christ who shatters battles with a high arm shook off horse and rider into the R
 
 *Both now:* My life is filled with transgressions, and my mind is passionate, and my soul is condemned; therefore by thy tender compassion have mercy on me, and save me, O Sovereign Lady.
 
-*Ode 5. Heirmos:* Thou who clothest Thyself with light as with a garment, unto Thee do I rise early and unto Thee do I call: Enlighten my darkened soul, O Christ, as the only Tender-hearted One.
+*Ode 5. Irmos:* Thou who clothest Thyself with light as with a garment, unto Thee do I rise early and unto Thee do I call: Enlighten my darkened soul, O Christ, as the only Tender-hearted One.
 
 *Troparion 1:* Having found thee as a pillar and cloud of light, O Virgin Mother of the Light-giver, we who walk through the deceitful wilderness escape from evils.
 
@@ -152,7 +152,7 @@ Christ who shatters battles with a high arm shook off horse and rider into the R
 
 *Both now:* Condemn me not unto the unquenchable fire, O Christ my Savior, through the entreaties of the pure One who bare Thee.
 
-*Ode 6. Heirmos:* Calm the sea of passions raging with a soul-destroying tempest, O Master Christ, and lead me up from corruption, as Thou art tender-hearted.
+*Ode 6. Irmos:* Calm the sea of passions raging with a soul-destroying tempest, O Master Christ, and lead me up from corruption, as Thou art tender-hearted.
 
 *Troparion 1:* Him who of old saved the Prophet Jonah in the whale, didst thou bear unharmed in thy womb, the marvelous God, O pure Ever-Virgin.
 
@@ -169,7 +169,7 @@ Christ who shatters battles with a high arm shook off horse and rider into the R
 === LEAF p598 ===
 ...unjustly on the Cross, like an evildoer, art Thou crucified? Desiring to bring the human race to life, as Thou art supremely good.
 
-*Ode 7. Heirmos:* The supremely exalted Lord of the fathers quenched the flame, and bedewed the Children, who sang in unison: O God, blessed art Thou.
+*Ode 7. Irmos:* The supremely exalted Lord of the fathers quenched the flame, and bedewed the Children, who sang in unison: O God, blessed art Thou.
 
 *Troparion 1:* God fulfilled His promise made unto the forefather Abraham, having become thy Son: and He blessed his seed among the nations, O Blessed One.
 
@@ -179,7 +179,7 @@ Christ who shatters battles with a high arm shook off horse and rider into the R
 
 *Both now:* Ever entreat God, Whom thou didst bear, to save me who am in despair, and to obtain forgiveness for me who cry in faith: O God, blessed art Thou.
 
-*Ode 8. Heirmos:* Unto Thee the Creator of all, the Children in the furnace, having woven a universal choir, sang: All ye works, praise the Lord, and supremely exalt Him unto all ages.
+*Ode 8. Irmos:* Unto Thee the Creator of all, the Children in the furnace, having woven a universal choir, sang: All ye works, praise the Lord, and supremely exalt Him unto all ages.
 
 *Troparion 1:* Thy childbearing escapes examination, O Virgin, and is revealed through faith unto those who cry: All ye works of the Lord, praise the Lord, and supremely exalt Him unto the ages.
 
@@ -189,7 +189,7 @@ Christ who shatters battles with a high arm shook off horse and rider into the R
 
 *Both now:* Receive graciously Thy Mother, O Word, who prays Thee to save Thy people, O Good One, whom Thou didst acquire by Thy precious blood: that we may bless Thee unto all ages.
 
-*Ode 9. Heirmos:* Rejoice, O Isaiah: a Virgin had in womb and bare a Son, Emmanuel, both God and man, Orient is His name; Whom magnifying, we call the Virgin blessed.
+*Ode 9. Irmos:* Rejoice, O Isaiah: a Virgin had in womb and bare a Son, Emmanuel, both God and man, Orient is His name; Whom magnifying, we call the Virgin blessed.
 
 *Troparion 1:* O Lady Theotokos, entreat the adored Trinity, of Whom thou didst impassibly bear One for us in the flesh, to bring peace unto those upon the earth, and for the remission of...
 
@@ -244,7 +244,7 @@ Christ who shatters battles with a high arm shook off horse and rider into the R
 *Canon to the Precious and Life-Giving Cross.*
 *(Whose acrostic is: Thou savest me from passions by Thy Passion, O my Christ).*
 *A work of Joseph.*
-*Tone 5. Ode 1. Heirmos:*
+*Tone 5. Ode 1. Irmos:*
 Unto God the Savior, who guided the people in the sea with dry feet, and drowned Pharaoh with all his host: unto Him alone let us sing, for He hath been glorified.
 
 *Refrain: Glory, O Lord, to Thy Cross and Crucifixion.*

@@ -9,7 +9,7 @@
 
 *Theotokion:* As a golden-adorned lamp do we honor thee, O Sovereign Lady, who didst bear the spiritual Light unto the world, and didst abate the dark tempest, O Virgin!
 
-*Ode 6. Heirmos: "Cry aloud with all thine heart":*  
+*Ode 6. Irmos: "Cry aloud with all thine heart":*  
 The vigilant guardians of the Church of Christ cried aloud, praying unto Him to grant peace; and He heard, and gave heed unto their prayer!
 
 *Troparion:* And the snares of deceit were exposed by the teachings of the Fathers; and God is praised, depicted in the flesh, though uncircumscribed in Divinity!
@@ -31,7 +31,7 @@ The vigilant guardians of the Church of Christ cried aloud, praying unto Him to 
 
 *Theotokion:* Prophetically, O pure one glorious in God, hast thou appeared as the City of God, from which Thine own Creator was born, preserving thee after childbirth even as before!
 
-*Ode 7. Heirmos: "Unto those who have sinned and done iniquity":*  
+*Ode 7. Irmos: "Unto those who have sinned and done iniquity":*  
 The fire of heresies hath divine grace now extinguished, which burns the noetic Chaldeans, and bedews those who serve the Trinity, holding the praises throughout the four weeks![^910]
 
 *Troparion:* The Church is adorned, clothed, and beautified, bearing the depiction of the Incarnation of the Master of all, and His Passions and signs, fully according to divine laws!
@@ -53,7 +53,7 @@ The fire of heresies hath divine grace now extinguished, which burns the noetic 
 
 *Both now... Theotokion:* All-hymned, most glorious Virgin, Mother and Theotokos, deliver from grievous transgressions those who honor thy most pure childbirth; for no other help besides thee have we acquired, O Bride of God!
 
-*Ode 8. Heirmos: "Him Whom the heavenly hosts glorify":*  
+*Ode 8. Irmos: "Him Whom the heavenly hosts glorify":*  
 Prophetically let us rejoice and be glad, all ye faithful, mystically; for this is the day wherein Christ the Word gave His raiment unto the Church!
 
 *Troparion:* In martial array they set themselves against the form of Christ, with one soul, Lyzikos and John, a yoke of Belial, hewing the Church with the ax of malice!
@@ -71,7 +71,7 @@ Prophetically let us rejoice and be glad, all ye faithful, mystically; for this 
 
 *Theotokion:* A sure bridge for Christians, the boast of the faithful, and refuge, O Sovereign Lady Theotokos, thou art the sole helper of all, and the one who saves from perils!
 
-*Ode 9. Heirmos: "A conception without seed":*  
+*Ode 9. Irmos: "A conception without seed":*  
 Clap your hands, ye nations! Make haste, ye choirs of Fathers! And ye ascetics who are in the mountains, assemble; come, ye who were exiled of old by deceitful and impious John, to expose his sorceries and enchantments!
 
 *Troparion:* Rejoice, O wilderness, and all the inhabited world! All ye mountains, drop down sweetness, ye hills, be glad; for Christ the Word hath given peace unto those on earth, and unity of faith unto the divine Churches!

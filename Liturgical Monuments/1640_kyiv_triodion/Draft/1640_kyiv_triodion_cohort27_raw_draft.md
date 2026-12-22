@@ -12,7 +12,7 @@
 *Sessional Hymn, Tone 6, Podoben: "Hope of the hopeless" (Оу҆пова́нїе):*[^699]
 The tempest of passions and the fierce surging billows of transgressions have submerged me in the depth of despair, O Word! But stretch forth Thy mighty right hand and save me as Thou didst Peter, through the honored prayers of the Theotokos, from the depth of my grievous iniquities! (Matt. 14:30–31)
 
-*Ode 7. Heirmos: We have sinned, [transgressed, and dealt unrighteously before Thee; neither have we kept nor done as Thou hast commanded us; but deliver us not up utterly, O God of our fathers!] (Dan. 9:5; Song of Three Youths 1:6–7)*[^700]
+*Ode 7. Irmos: We have sinned, [transgressed, and dealt unrighteously before Thee; neither have we kept nor done as Thou hast commanded us; but deliver us not up utterly, O God of our fathers!] (Dan. 9:5; Song of Three Youths 1:6–7)*[^700]
 
 *Troparion 1:* Thou hast gathered the transgressions of Manasseh by deliberate choice, setting up the passions as abominations, and multiplying indignation, O my soul! Yet imitating his repentance, acquire fervent compunction! (2 Chron. 33:1–13; Prayer of Manasseh)[^701]
 
@@ -30,7 +30,7 @@ The tempest of passions and the fierce surging billows of transgressions have su
 *Both now... Theotokion:*
 *Theotokion:* We hymn thee, we bless thee, we worship thee, O Mother of God: for from the undivided Trinity thou didst bring forth the Son and God, and thou thyself hast opened heavenly things unto us who dwell upon earth!
 
-*Ode 8. Heirmos: Him Whom the heavenly hosts glorify, [and before Whom the Cherubim and Seraphim tremble: all that have breath and creation, hymn, bless, and exalt Him above all unto all ages!] (Dan. 3:57–88)*[^703]
+*Ode 8. Irmos: Him Whom the heavenly hosts glorify, [and before Whom the Cherubim and Seraphim tremble: all that have breath and creation, hymn, bless, and exalt Him above all unto all ages!] (Dan. 3:57–88)*[^703]
 
 *Troparion 1:* O righteous Judge and Savior, have mercy and deliver me from the fire and the threatening which I must justly endure at the Judgment! Grant me remission before the end through virtue and repentance!
 
@@ -46,7 +46,7 @@ The tempest of passions and the fierce surging billows of transgressions have su
 *Both now... Theotokion:*
 *Theotokion:* As from purple dye, O most pure Lady, the spiritual scarlet robe of Emmanuel—His flesh—was woven within thy womb! Therefore we honor thee in truth as the Theotokos!
 
-*Ode 9. Heirmos: Conception without seed, [birth-giving ineffable: of a mother who knew not man is the childbearing incorrupt; for the birth of God renews the natures. Therefore in orthodox manner all generations magnify thee as Mother and Bride of God!] (Luke 1:46–55)*[^704]
+*Ode 9. Irmos: Conception without seed, [birth-giving ineffable: of a mother who knew not man is the childbearing incorrupt; for the birth of God renews the natures. Therefore in orthodox manner all generations magnify thee as Mother and Bride of God!] (Luke 1:46–55)*[^704]
 
 === LEAF p263 ===
 
@@ -72,7 +72,7 @@ The tempest of passions and the fierce surging billows of transgressions have su
 
 *Theotokion:* Thou hast borne the one God, and alone remained a Virgin! O marvelous birth-giving! O marvelous conception! Conception without seed, and birth-giving beyond nature! But O pure Bride of God, preserve the holy flock which Thy Son acquired! (Acts 20:28)[^706]
 
-*Then the Heirmos: "Conception without seed..." Both choirs together. And the rest of the Order of Great Compline.*[^707]
+*Then the Irmos: "Conception without seed..." Both choirs together. And the rest of the Order of Great Compline.*[^707]
 
 ## Thursday of the First Week of Great Lent
 
@@ -97,7 +97,7 @@ We pray you, O twelvefold company of the Apostles, that through your guidance we
 *We sing the Canon in the Menaion on 6, and the Triodia according to their order. And the Biblical Canticles from the Psalter are chanted.*[^711]
 
 *Triodion of Joseph, Tone 2. Ode 4:*
-*Heirmos: Coming forth from the Virgin, [neither an ambassador nor an angel, but the Lord Himself incarnate, Thou didst save my whole humanity. Therefore I cry unto Thee: Glory to Thy power, O Lord!] (Hab. 3:1–3)*[^712]
+*Irmos: Coming forth from the Virgin, [neither an ambassador nor an angel, but the Lord Himself incarnate, Thou didst save my whole humanity. Therefore I cry unto Thee: Glory to Thy power, O Lord!] (Hab. 3:1–3)*[^712]
 
 *Troparion 1:* Receiving the ray of abstinence, shine forth, O my soul, and flee the darkening of sin, so that the light of forgiveness may enter into thee through the Holy Spirit!
 
@@ -109,7 +109,7 @@ We pray you, O twelvefold company of the Apostles, that through your guidance we
 *Theotokion:* Afflicted by night and by day, I cry unto thee and am delivered; I pass through the shadow of pleasures and am saved, protected by thy power, O Virgin!
 
 *Another Canon [Ode 4], Tone 5. By Master Theodore:*
-*Heirmos: The works of Thy dispensation, [O Lord, astonished the Prophet Habakkuk; for Thou didst go forth for the salvation of Thy people, to save Thine anointed ones!] (Hab. 3:1–3, 13)*[^713]
+*Irmos: The works of Thy dispensation, [O Lord, astonished the Prophet Habakkuk; for Thou didst go forth for the salvation of Thy people, to save Thine anointed ones!] (Hab. 3:1–3, 13)*[^713]
 
 *Troparion 1:* Being all-radiant luminaries of the Sun of righteousness, O Apostles, ye enlighten the earthly world, driving away the gloom of deception! (Mal. 4:2)
 
@@ -130,7 +130,7 @@ We pray you, O twelvefold company of the Apostles, that through your guidance we
 
 *Katavasia: The works of Thy dispensation, O Lord, astonished the Prophet Habakkuk; for Thou didst go forth for the salvation of Thy people, to save Thine elect hast Thou come!* (Hab. 3:1–3, 13)[^714]
 
-*Ode 8. Heirmos: The tyrant's decree [which was contrary to God, the three youths regarded not; and being cast into the midst of the furnace of fire, being moistened with dew, they sang: Bless the Lord, all ye works of the Lord!] (Dan. 3:57–88)*[^715]
+*Ode 8. Irmos: The tyrant's decree [which was contrary to God, the three youths regarded not; and being cast into the midst of the furnace of fire, being moistened with dew, they sang: Bless the Lord, all ye works of the Lord!] (Dan. 3:57–88)*[^715]
 
 *Troparion 1:* Let us fast from every pleasure, nourishing the senses through the fast, and let us fervently drink the draught of compunction, singing: "Bless the Lord, all ye works of the Lord!"
 
@@ -141,7 +141,7 @@ We pray you, O twelvefold company of the Apostles, that through your guidance we
 *Both now... Theotokion:*
 *Theotokion:* Thou didst remain unconsumed, having given birth unto the Fire of the Godhead, O Virgin! Consume the passions of the souls of those who in faith sing unto thee the Angel's greeting, O sole Mediatress of joy! (Luke 1:28)
 
-*Another Heirmos [Tone 5, Theodore]: Thy highly hymned children, [delivered from the furnace by Thy word, cried aloud: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages!] (Dan. 3:57–88)*[^716]
+*Another Irmos [Tone 5, Theodore]: Thy highly hymned children, [delivered from the furnace by Thy word, cried aloud: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages!] (Dan. 3:57–88)*[^716]
 
 *Troparion 1:* Hymning the Disciples of Christ as trumpets of the Spirit, let us cry aloud: "Bless the Lord, all ye works of the Lord!"
 
@@ -162,7 +162,7 @@ We pray you, O twelvefold company of the Apostles, that through your guidance we
 *Refrain: We praise, we bless, and we worship the Lord.*
 *Katavasia: Thy highly hymned children, singing in the furnace, O Christ, said: "Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages!"* (Dan. 3:57–88)[^717]
 
-*Ode 9. Heirmos: The uncontainable God, [Whom the heavens could not contain, was contained within thy womb, O Mother of God, and bare the Salvation of the world: therefore with unceasing hymns we magnify thee!] (Luke 1:46–55)*[^718]
+*Ode 9. Irmos: The uncontainable God, [Whom the heavens could not contain, was contained within thy womb, O Mother of God, and bare the Salvation of the world: therefore with unceasing hymns we magnify thee!] (Luke 1:46–55)*[^718]
 
 *Troparion 1:* Cast into the deep abyss of pleasures, I call upon the deep of Thy compassion: O Pilot, save me!
 
@@ -174,7 +174,7 @@ We pray you, O twelvefold company of the Apostles, that through your guidance we
 *Theotokion:* O all-immaculate Lady, who by the dwelling of God within thee hast made heavenly our earthly clay: deliver us from all afflictions!
 
 *Another Canon [Ode 9], Tone 5. By Theodore:*
-*Heirmos: We magnify, O Christ, [Thy most pure Mother, whom Thou didst give unto us as an intercessor, to save us who sing: Blessed is the God of our fathers!] (Luke 1:46–55)*[^719]
+*Irmos: We magnify, O Christ, [Thy most pure Mother, whom Thou didst give unto us as an intercessor, to save us who sing: Blessed is the God of our fathers!] (Luke 1:46–55)*[^719]
 
 *Troparion 1:* Having drawn the water of immortality from the prophetic wellsprings of salvation, the Apostles ever give drink unto the thirsty by the commandment of life! (Isa. 12:3)
 

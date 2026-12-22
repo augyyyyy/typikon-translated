@@ -1,7 +1,7 @@
 === LEAF p51 ===
 ...the day of the divine Passion; but Thou Thyself, O Savior, prior to Thy precious Cross, didst hide the radiance of the sun with the divine dawnings of Thy face.
 
-*Another Heirmos [of the Saint, Tone 8]:*
+*Another Irmos [of the Saint, Tone 8]:*
 
 I have heard, O Lord, the mystery of Thy dispensation, I understood Thy works, and I glorified Thy Godhead.[^92]
 
@@ -19,7 +19,7 @@ An invincible soldier wast thou shown to be, contending in battles; and having f
 
 Equal in power and enthroned together with the Father and the Spirit, thou didst bear the Word; Him beseech to save me, O most holy Maiden, Ever-Virgin.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 All things were amazed at thy divine glory; for thou, O Virgin who knewest not wedlock, didst hold in thy womb the God Who is over all, and didst bear the timeless Son, granting peace unto all who hymn thee.[^93]
 
@@ -31,7 +31,7 @@ Let heaven be enlightened today more radiantly by the ascent unto the mountain, 
 
 A mystery did Christ show unto the disciples upon Tabor, having shone forth with His face brighter than the dawn; and with the garment of His robes, having made Himself radiantly white as snow, He Who clothes Himself with light as with a robe, as the Lover of mankind.[^94]
 
-*Another Heirmos [of the Saint, Tone 8]:*
+*Another Irmos [of the Saint, Tone 8]:*
 
 Rising early from the night, we cry unto Thee, O Lord: Save us! For Thou art our God; besides Thee we know no other.[^95]
 
@@ -48,7 +48,7 @@ Lifted up upon the wood, O brave-minded martyr, thou didst depict the death of t
 === LEAF p52 ===
 ...The Word is incarnate in thy womb, O pure one, delivering the world from demon-driven carnal passions.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Celebrating this divine and all-honorable feast of the Mother of God, come, ye godly-minded, let us clap our hands and glorify God Who was born of her.[^96]
 
@@ -60,7 +60,7 @@ Causing the mind of the disciples to marvel, Christ shone with heavenly radiance
 
 Christ comes now to appear as a Luminary in a dark place with the radiance of divine flashing; unto Whose radiance let us go, rejoicing before His face.[^97]
 
-*Another Heirmos [of the Saint, Tone 8]:*
+*Another Irmos [of the Saint, Tone 8]:*
 
 I shall pour out my prayer unto the Lord, and unto Him shall I declare my griefs; for my soul is filled with evils, and my life hath drawn near unto hades; and like Jonah I pray: Lead me up from corruption, O God![^98]
 
@@ -87,7 +87,7 @@ By Thy divine Transfiguration, our form which was formerly corrupted by corrupti
 === LEAF p53 ===
 ...man, bearing each nature united, unchangeable and indivisible; therefore now upon Tabor He shines forth ineffably, and from all His flesh emits the rays of His Godhead, enlightening those who cry: Christ is transfigured, saving all!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The godly-minded served not creation rather than the Creator; but having manfully trampled the threat of fire, they rejoiced, singing: Praised above all art Thou, the Lord and God of our fathers, blessed art Thou![^100]
 
@@ -99,7 +99,7 @@ Thou didst purify that which was defiled in human nature by water and fire; by T
 
 Let us go up with Christ unto the holy mountain, Who leads up the sons of Zebedee and the best, Peter; whom He chose as witnesses of His glory, crying: Blessed art Thou, O God!
 
-*Another Heirmos [of the Saint, Tone 8]:*
+*Another Irmos [of the Saint, Tone 8]:*
 
 The Hebrew youths in the furnace trampled the flame with boldness, and turned the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages![^101]
 
@@ -117,7 +117,7 @@ That thou mightest inherit the eternal life of the divine Kingdom, thou didst di
 
 Newly didst thou bear a child Whom the Father begot before the ages, O pure Birthgiver of God; unto Whom we all sing: Blessed art Thou, O God!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The pious youths in the furnace the Childbearing of the Birthgiver of God saved; then prefigured, but now in actuality, it stirs up the whole universe to sing unto Thee: Hymn the Lord, all ye works, and supremely exalt Him unto all ages![^102]
 
@@ -128,7 +128,7 @@ Grant the height of heavenly life and the divine radiance of ever-existing glory
 
 Giver of light and unapproachable Light, ever-existing, transcendent-unoriginate, Who clothest Thyself with light as with a robe! Thou didst shine as Light in the world, having come with flesh; and having flashed forth Light on the mountain, Thou didst show the image of the Father's glory.[^103]
 
-*Another Heirmos of the Triodion [Tone 4]:*
+*Another Irmos of the Triodion [Tone 4]:*
 
 Christ the King, Whom the captive youths confessed, speaking in the furnace with a great voice: All ye works, hymn the Lord![^104]
 
@@ -148,7 +148,7 @@ In three Persons we bless one Godhead: the Father, the Son, and the Holy Spirit;
 
 Christ the King, Whom the Virgin Mary bore unto us, and after childbearing remained a pure virgin: all ye works, hymn the Lord, and supremely exalt Him unto the ages!
 
-*Another Heirmos [of the Saint, Tone 8]:*
+*Another Irmos [of the Saint, Tone 8]:*
 
 Having become victors over the tormentor and the flame by Thy grace, intensely cleaving unto Thy commandments, the youths cried: Bless the Lord, all ye works of the Lord![^105]
 
@@ -169,7 +169,7 @@ That thou mightest obtain the future life and glory, O exceedingly wise one, tho
 
 O gracious Virgin, who didst bear the most merciful God, count all who hymn thee worthy of divine mercy: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Let every earthborn mortal leap for joy, enlightened in the Spirit; and let the nature of the bodiless minds keep festival, honoring the sacred solemnity of the Mother of God, and let it cry aloud: Rejoice, O all-blessed Birthgiver of God, pure Ever-Virgin![^106]
 
@@ -181,7 +181,7 @@ Thy forefather proclaimed beforehand Thy Transfiguration, saying: Who among the 
 
 O Word of God, Wisdom and Power, and Image of the Father! O God understood by the faithful, and Man made known! Count us worthy to celebrate the radiant solemnity of Thy Transfiguration, shining in the light of good works!
 
-*Another Heirmos [Triodion, Tone 4]:*
+*Another Irmos [Triodion, Tone 4]:*
 
 Thee, the Birthgiver of God who knewest not wedlock, the heavenly bridal-chamber, who didst bear the Author of our salvation, do we magnify with hymns.[^108]
 
@@ -202,7 +202,7 @@ Thee, the Tri-hypostatic Trinity and indivisible Essence, the Father, the Son, a
 Thee, the bush which Moses saw burning yet unconsumed, which received the fire of the Godhead, do we magnify with hymns![^109]
 
 === LEAF p56 ===
-*Another Heirmos [of the Saint, Tone 8]:*
+*Another Irmos [of the Saint, Tone 8]:*
 
 Every ear was terrified at the ineffable condescension of God, how the Most High of His own will came down even unto the flesh from the virginal womb, becoming man; therefore do we the faithful magnify the all-pure Birthgiver of God.[^110]
 
@@ -249,7 +249,7 @@ Moses the beholder of God and Elijah of the chariot of fire and unburnt traveler
 
 *It should be known: If the Forefeast of the Transfiguration of Christ fall on a Sunday: On Saturday at Small Vespers, the Resurrectional Stichera and of the Theotokos, according to the custom. At Great Vespers, after the Kathisma, at "Lord, I have cried," 3 Resurrectional Stichera, and 1 Eastern, and 3 of the Forefeast, and 3 of the Martyr. Glory... of the Forefeast; Both now... the 1st Theotokion [Dogmatikon] of the occurring tone. At the Litiya, the Sticheron of the Temple, and of the Forefeast the Aposticha of that day. Glory... Both now... of the Forefeast. At the Aposticha, the Resurrectional Stichera. Glory... Both now... of the Forefeast. At the Blessing of the Loaves, the Troparion: "O Birthgiver of God and Virgin, rejoice," thrice; and a reading from the Apostolic Epistles. Where there is no Vigil: After "Now lettest Thou Thy servant depart," the Resurrectional Troparion; Glory... Both now... of the Forefeast. At Compline we sing the Triodion; and after the Axios, the Kontakion of the Forefeast.*
 
-*At Matins, the Resurrectional Troparion twice; Glory... Both now... of the Forefeast; and the rest up to the Canon is Resurrectional. The Resurrectional Canon with the heirmos on 4, and of the Theotokos on 2; and of the Forefeast on 4; and of the Saint on 4. Katavasia: "Cross-inscribing." After Ode 3, the Kontakion and Ikos of the Forefeast, and the Sessional Hymn of the Saint; Glory... Both now... of the Forefeast. After Ode 6, the Resurrectional Kontakion and Ikos. At Ode 9 we sing "More honorable." The Resurrectional Exapostilarion twice; Glory... Both now... of the Forefeast. At the Praises, 4 Resurrectional Stichera, and 4 Stichera of the Forefeast with the Doxastikon. Glory... the Gospel Sticheron; Both now... "Most blessed art thou"; the Great Doxology. The Resurrectional Troparion, Litanies, and Dismissal, and the Catechesis of Theodore the Studite; and the customary exit into the narthex, and the First Hour. At the First Hour, the Resurrectional Troparion; Glory... of the Forefeast...*
+*At Matins, the Resurrectional Troparion twice; Glory... Both now... of the Forefeast; and the rest up to the Canon is Resurrectional. The Resurrectional Canon with the irmos on 4, and of the Theotokos on 2; and of the Forefeast on 4; and of the Saint on 4. Katavasia: "Cross-inscribing." After Ode 3, the Kontakion and Ikos of the Forefeast, and the Sessional Hymn of the Saint; Glory... Both now... of the Forefeast. After Ode 6, the Resurrectional Kontakion and Ikos. At Ode 9 we sing "More honorable." The Resurrectional Exapostilarion twice; Glory... Both now... of the Forefeast. At the Praises, 4 Resurrectional Stichera, and 4 Stichera of the Forefeast with the Doxastikon. Glory... the Gospel Sticheron; Both now... "Most blessed art thou"; the Great Doxology. The Resurrectional Troparion, Litanies, and Dismissal, and the Catechesis of Theodore the Studite; and the customary exit into the narthex, and the First Hour. At the First Hour, the Resurrectional Troparion; Glory... of the Forefeast...*
 
 === LEAF p58 ===
 *...of the Forefeast; Both now... the Theotokion of the Hours. After the "Our Father," the Kontakion of the Forefeast. In like manner we say them alternating at the other Hours.*

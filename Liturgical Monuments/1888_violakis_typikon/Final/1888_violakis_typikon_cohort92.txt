@@ -236,7 +236,7 @@ Apart from these solemn patriarchal officiations (*chorostasiai*), the Ecumenica
 
 **Situation One: [Ordination on a Weekday without a Commemorated Saint]**
 
-When the ordination of a Hierarch takes place on any day other than Sunday and it does not coincide with the commemoration of a celebrated saint, all the hymns are chanted from the Feast of Pentecost: the Dismissal Troparia, Kontakia, Kathismata, Canons, Katavasiai, Exapostilaria, Praises [Lauds], Antiphons, Entrance Hymn, Epistle [Apostolos], Gospel, and Communion Hymn.
+When the ordination of a Hierarch takes place on any day other than Sunday and it does not coincide with the commemoration of a celebrated saint, all the hymns are chanted from the Feast of Pentecost: the Dismissal Troparia, Kontakia, Kathismata, Canons, Katavasiai, Exapostilaria, Praises [Praises], Antiphons, Entrance Hymn, Epistle [Apostolos], Gospel, and Communion Hymn.
 
 **Situation Two: [Ordination on an Ordinary Sunday]**
 

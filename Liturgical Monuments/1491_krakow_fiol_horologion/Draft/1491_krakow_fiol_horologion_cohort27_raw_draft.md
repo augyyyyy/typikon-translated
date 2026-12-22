@@ -8,7 +8,7 @@
 
 === LEAF p262 ===
 
-*At Matins: after the Kathismata: 2 sessional hymns of the Forefeast and of the saint; Canon of the Forefeast on 8, the heirmos being sung twice; of the saint on 6. And from now on, do not say [the Octoechos] until the Feast of Christ's Nativity is leave-taken. After Ode 3, Kontakion of the saint, Tone 3:*  
+*At Matins: after the Kathismata: 2 sessional hymns of the Forefeast and of the saint; Canon of the Forefeast on 8, the irmos being sung twice; of the saint on 6. And from now on, do not say [the Octoechos] until the Feast of Christ's Nativity is leave-taken. After Ode 3, Kontakion of the saint, Tone 3:*  
 *Kontakion:*  
 *The light-bearing day of thy radiant contests proclaims unto all Him who was born in the cave; thirsting with love to feast upon Him, thou didst hasten to be devoured by beasts; therefore, O Ignatius, thou wast called the God-bearer!*  
 *After Ode 6, Kontakion of the Forefeast, Tone 3:*  

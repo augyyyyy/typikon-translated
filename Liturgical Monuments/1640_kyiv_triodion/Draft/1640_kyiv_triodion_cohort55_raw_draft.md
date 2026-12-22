@@ -14,7 +14,7 @@ The Word of the Father descended upon the earth, and the radiant Angel cried alo
 As an uncultivated vineyard, O Virgin, thou hast budded forth the most beautiful cluster, pouring forth unto us the wine of salvation, gladdening the souls and bodies of all! Therefore, blessing thee as the cause of good things, we ever cry aloud unto thee with the Angel: Rejoice, thou who art full of grace!
 
 === LEAF p542 ===
-*Triodion [Triōdion], by Kyr Joseph. Tone 8. Ode 1. Heirmos: "The armored Pharaoh" (Вѡрꙋже́нна Фараѡ́на):*[^1426]
+*Triodion [Triōdion], by Kyr Joseph. Tone 8. Ode 1. Irmos: "The armored Pharaoh" (Вѡрꙋже́нна Фараѡ́на):*[^1426]
 *Troparion:* The radiant veneration of the Cross hath appeared unto all, sending forth the sunlike dawn of salvation, illuminating all who are held fast by the darkening of passions, as we hasten purely to embrace it!
 
 *Troparion:* Cleansed by the grace of the fast, with a pure mind let us come and cry aloud unto the only Pure One with a voice of thanksgiving: Thou, O Word, hast poured forth Thy Blood for our sake, and by Thy Cross Thou cleansest us!
@@ -23,7 +23,7 @@ As an uncultivated vineyard, O Virgin, thou hast budded forth the most beautiful
 
 *Theotokion [Stavrotheotokion]:* Standing before Thy Cross, O Lord, she that knew not wedlock, beholding Thy wounds, O Master, wounded in soul, cried aloud: "Woe is me, my Child! Having escaped pangs in Thy birth-giving, now I am grievously wounded!"
 
-*Another Canon, by Kyr Theodore. Tone 3. Heirmos: "Let us sing unto the Lord" (Пои́мъ Гдⷭ҇еви):*[^1427]
+*Another Canon, by Kyr Theodore. Tone 3. Irmos: "Let us sing unto the Lord" (Пои́мъ Гдⷭ҇еви):*[^1427]
 *Troparion:* This holy and light-bearing week sets forth the all-honored Cross before the world! Come, let us bow down in worship, having enlightened our souls with fear and love, glorifying in songs Christ Who was nailed thereon!
 
 *Troparion:* Before Thy Cross we all bow down in worship, O Christ, celebrating the passage unto Thy Resurrection; we sing praises unto Thy Nails, and we revere Thy Spear, with lips and eyes, being cleansed by them in soul and body!
@@ -40,10 +40,10 @@ We hymn thee, O Virgin pure Theotokos, chariot of the Cherubim, from whom God wa
 *Glory to Thee, our God, glory to Thee.*
 *Troparion:* Reaching the midpoint of the forty-day stadium of the fast, come, with love let us go with Christ unto the Divine Passion, that being crucified together with Him, we may become partakers of His Resurrection!
 
-*Katavasia: Heirmos:*
+*Katavasia: Irmos:*
 Let us sing unto the Lord Who wrought marvelous wonders in the Red Sea: for He covered the adversaries with the deep, and saved Israel (Exod. 14:28–30; 15:1); unto Him alone let us sing, for He hath been glorified!
 
-*Ode 8. Heirmos: "Sevenfold the furnace" (Седмь седми́цею):*[^1429]
+*Ode 8. Irmos: "Sevenfold the furnace" (Седмь седми́цею):*[^1429]
 *Troparion:* Having my soul and mind wounded by poisonous passions, O Lord, have mercy, show compassion, protect me by Thy Cross, and heal me with the drops poured forth from Thy ribs (John 19:34), that I may fervently sing: "Ye Priests, bless; ye people, hymn and supremely exalt Him unto the ages!"
 
 *Troparion:* Bent down by passions, taken captive by enemies, dragged away by evil custom: show compassion, O Merciful One, protect me with Thy Cross, that with an unwavering heart I may sing: "Ye Children, bless; ye Priests, hymn and supremely exalt Him!"
@@ -55,7 +55,7 @@ Let us sing unto the Lord Who wrought marvelous wonders in the Red Sea: for He c
 === LEAF p544 ===
 ...Groaning in anguish, crying out mother-like, and unable to endure the maternal yearning of thine inner parts, thou didst look upon the Cross at Him Who was born of thy womb, crying aloud: "Child, what sight is this! How sufferest Thou, Who art impassible by nature, desiring by all means to deliver the human race from corruption?"
 
-*Another Heirmos [Tone 3, Ode 8]: "Unceasingly by Angels" (А҆́гг҃лы немо́лчнѡ):*[^1431]
+*Another Irmos [Tone 3, Ode 8]: "Unceasingly by Angels" (А҆́гг҃лы немо́лчнѡ):*[^1431]
 *Troparion:* Beholding the Cross of Christ set forth in the church, with fear and faith, brethren, drawing near let us bow down in worship, crying aloud unto it: "Thou hast blossomed forth life unto men, O radiant one!"
 
 *Troparion:* Victorious in battles, heaven hath revealed thee as life-creating unto us, O Cross, an invincible weapon for sovereigns, casting down of enemies, horn of the Church, and salvation for the faithful!
@@ -70,11 +70,11 @@ Rejoice, O impassable Gate (Ezek. 44:2); rejoice, O unburnt Bush (Exod. 3:2); re
 *Troparion:* Having reached the midpoint of the fast, let us take courage in spirit for what is to come with youthful vigor, running well with God, brethren, that we may joyfully behold also the Pascha of Christ, Who is risen!
 
 *We praise, we bless, and we worship the Lord.*
-*Katavasia: Heirmos:*
+*Katavasia: Irmos:*
 God, Who is unceasingly glorified on high by the Angels: ye heavens of heavens, earth and mountains, and hills, and the abyss, and all the human race, with hymns bless, sing praises, and supremely exalt Him as Creator and Deliverer unto the ages!
 
 === LEAF p545 ===
-*Ode 9. Heirmos: "Heaven was astonished" (ᲊ҆страши́сѧ):*[^1434]
+*Ode 9. Irmos: "Heaven was astonished" (ᲊ҆страши́сѧ):*[^1434]
 *Troparion:* Blessing his grandchildren of old, Jacob clearly prefigured the Precious Cross (Gen. 48:13–14);[^1435] whereby having shown compassion, bless us, granting sanctifying grace unto them that bow down in worship before it, and who glorify Thee as the Deliverer of all!
 
 *Troparion:* Cleansed by the water of fasting in both soul and mind, ye faithful, let us embrace the Life-giving and Divine Tree! For it manifestly lies before all, pouring forth Divine forgiveness, and heavenly light, and life, and true rejoicing!
@@ -83,7 +83,7 @@ God, Who is unceasingly glorified on high by the Angels: ye heavens of heavens, 
 
 *Theotokion [Stavrotheotokion]:* The Ewe-lamb of old, beholding the Lamb nailed upon the Cross, and the sun's radiance darkened, weeping cried aloud: "O never-setting Sun, my Son, Thou settest, being put to death! But shine forth the light of the Resurrection unto them that love Thee!"
 
-*Another Heirmos [Tone 3, Ode 9]: "On Mount Sinai" (На Сїна́итѣй горѣ̀):*[^1436]
+*Another Irmos [Tone 3, Ode 9]: "On Mount Sinai" (На Сїна́итѣй горѣ̀):*[^1436]
 *Troparion:* In the place where Thy feet stood, O Master and God (Ps. 131:7 LXX),[^1437] let us all bow down in worship today before the all-honored Cross, even as David the most God-inspired cries aloud: for He Who holds all things in His palm was lifted up thereon!
 
 *Troparion:* Ye that dwell upon earth, draw near with pure fasting, and beholding the all-honored Cross lying before you, bow down in worship with fear, rejoice in faith, and draw sanctification for your souls with joy!
@@ -100,7 +100,7 @@ A simple, indivisible Monad in essence is the all-divine Trinity,...
 *Glory to Thee, our God, glory to Thee.*
 *Troparion:* Let all of us people offer a hymn of thanksgiving unto God, as beholding now the Precious Cross, we embrace it! Understand therefore and submit yourselves, all ye nations;[^1438] understand, ye barbarian nations, and submit yourselves, for on account of Him God is with us (Isa. 8:9–10 LXX)!
 
-*Katavasia: Heirmos:*
+*Katavasia: Irmos:*
 Moses, having seen thee on Mount Sinai in the bush, receiving unburnt the Fire of the Godhead in thy womb; and Daniel saw thee as the Unquarried Mountain; and Isaiah cried aloud: "A Rod budded forth from the root of David!"[^1439]
 
 *Exapostilarion in the Oktoechos.*

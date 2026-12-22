@@ -95,7 +95,7 @@ O venerable father, into all the earth went forth the report of thy correct deed
 
 *Canon of the Most Holy Theotokos, on 6.*
 *Whose acrostic is: I sing praise unto the life-bearing Maiden. Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Having traversed an untrodden, uncustomary, waterless sea path, the chosen Israel cried aloud: Let us sing unto the Lord, for He is greatly glorified.
 
@@ -112,7 +112,7 @@ The Sun of righteousness passed through the impassable door of the chambers of t
 
 === LEAF p35 ===
 [Fol. 17r]
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 The charioteer Pharaoh did the wonderworking rod of Moses of old engulf, striking in the form of a cross and dividing the sea; but it saved the fleeing, pedestrian Israel, who sang a song unto God.
 
@@ -132,7 +132,7 @@ Death advanced with unrestrainable assaults against us;[^26] but drawing near un
 
 *Katavasia: The Master Who wrought wonders saved a people:*[^27]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 The bow of the mighty has been broken by Thy power, O Christ, and the weak have girded themselves with power.
 
@@ -142,7 +142,7 @@ He Who is outside of all time, as Maker of times, was willingly formed as an inf
 
 Let us hymn the womb that was more spacious than the heavens, through which Adam rejoices, dwelling in the heavens.
 
-*Another Heirmos:*
+*Another Irmos:*
 
 Thou Who in the beginning didst establish the heavens in understanding, and didst found the earth upon the waters, confirm me, O Christ, upon the rock of Thy commandments; for there is none holy above Thee, O Thou Who alone lovest mankind.
 
@@ -184,7 +184,7 @@ As the all-immaculate bride of the Creator, as the unwedded Mother of the Redeem
 [Fol. 18r]
 ...vouchsafe me to be a partaker of the higher good and of the unwaning light, through thy prayers.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I heard, O Lord, of Thy glorious dispensation, and I glorified Thine incomprehensible power, O Lover of mankind.
 
@@ -194,7 +194,7 @@ The divine mountain of the house of the Lord was exalted above the heavenly powe
 
 Apart from the laws of nature, O Virgin, having alone given birth unto the Benefactor of creation, thou wast accounted worthy of the divine calling.
 
-*Another Heirmos:*
+*Another Irmos:*
 
 Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who leftest not the Father's bosom and didst visit our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
@@ -214,7 +214,7 @@ A newly blossoming paradise of immortality and truly fair wast thou revealed to 
 
 *Katavasia: The renewal of the human race:*
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Isaiah's coal was revealed, the Sun shone forth from the virginal womb, granting the illumination of the knowledge of God unto those who wander in darkness...
 
@@ -228,7 +228,7 @@ Drop down the sweetness of gladness, O clouds, unto those upon the earth; for a 
 
 Light has shone forth upon my life and flesh, and has loosed the decrepitude of sin: at the last the Most High was incarnate of the Virgin without seed.
 
-*Another Heirmos:*
+*Another Irmos:*
 
 Why hast Thou cast me away from Thy face, O unwaning Light, and an alien darkness has covered me, a wretch? But turn me, and direct my paths unto the light of Thy commandments, I pray.
 
@@ -248,7 +248,7 @@ O protectress of the faithful, unbreakable wall of those who hymn thee, as the s
 
 *Katavasia: From the night of the works of darkened delusion:*
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Having heard the voice of suppliant words from an afflicted soul, O Master, deliver me from grievous things; for Thou alone art the cause of our salvation.
 
@@ -258,12 +258,12 @@ Human nature, enslaved unto sin, obtained freedom through thee, O pure Sovereign
 
 We all cry aloud unto thee, the true Mother of God: Deliver thy servants who have angered Him, for thou alone hast boldness toward the Son.
 
-*Another Heirmos:*
+*Another Irmos:*
 
 
 === LEAF p39 ===
 [Fol. 19r]
-*Another Heirmos:*
+*Another Irmos:*
 
 Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray; for unto Thee have I cried, and give ear unto me, O God of my salvation!
 
@@ -290,7 +290,7 @@ As an immaculate sacrifice from infancy offered up unto God by virtue, O blessed
 
 O supreme head of the fathers and beauty of the venerable, boldness of ascetics toward Christ, citizen and planter of the wilderness, how shall I hymn thy life, O venerable one? For thou shinest unto the ends of the earth like the sun. Therefore I cry aloud unto thee: Rejoice, fair boast of the Cappadocians! Rejoice, honorable sign of the universe! Rejoice, most fair shoot of the wilderness! Rejoice, divine plantation of the righteous! Rejoice, for thou didst despise fleeting and corruptible things! Rejoice, for thou dwellest in the heavens with the angels! Rejoice, correction and rule of monastics! Rejoice, awakening unto God for the slothful! Rejoice, God-flowing fountain of wonders! Rejoice, honorable organ of the Spirit! Rejoice, wherewith the East was adorned! Rejoice, wherewith the West shines! Rejoice, O Sabbas most rich!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 Holy did the most philosophic youths appear of old, for theologizing from a God-receiving soul with their lips, they sang: Blessed art Thou, O transcendent God of our fathers and our God!
 
@@ -304,7 +304,7 @@ Manifesting the tokens of the ineffable salvation in thee, He wrestled with Jaco
 
 Abominable is he who does not proclaim Thee, the Virgin's Son, as One of the all-hymned Trinity, and who cries not aloud with unwavering thought and tongue: Blessed is the transcendent God of our fathers and exceedingly glorified!
 
-*Another Heirmos:*
+*Another Irmos:*
 
 The fire of the condescension of God was ashamed in Babylon of old; therefore the children in the furnace, dancing with joyful foot as in a meadow, sang: Blessed art Thou, O God of our fathers!
 
@@ -322,7 +322,7 @@ An all-pure bridal chamber beyond words, of the incarnation of the Word, and pal
 
 *Katavasia: Caught by love for the King of all, the children:*[^30]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Disregarding the golden image, the thrice-blessed youths, seeing the immutable and living image of God, sang in the midst of the fire: Let all creation, being hallowed, bless the Lord, and exalt Him unto all ages!
 

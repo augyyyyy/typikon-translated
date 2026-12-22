@@ -11,7 +11,7 @@ Having pre-purified thy body, and heart, and mind from the mingling of passions,
 *Theotokion:*
 Thou didst appear higher than the heavens, having given birth unto the heavenly God, Who united earthly things unto the heavenly, O all-pure one, and Who grants knowledge of Himself unto all that cry: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 A cornerstone was cut out without hands from thee, the unhewn mountain, O Virgin, even Christ, Who hath joined together the divided natures. Therefore, rejoicing, we magnify thee, O Birthgiver of God.
 
 *Troparion:*
@@ -74,7 +74,7 @@ In thee, O father, was that which is according to the image preserved with certa
 
 *At Matins, both Canons from the Octoechos, and the Venerable Father's, on 4. Tone 2.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 In the deep of old, the overwhelming power laid low the whole army of Pharaoh; and the incarnate Word destroyed all-wicked sin, even the most glorified Lord; for gloriously hath He been glorified.
 
 *Troparion:*
@@ -91,7 +91,7 @@ Granting the world deliverance from the ancient curse, the Deliverer is born of 
 
 === LEAF p74 ===
 **[Left Page — Fol. 36v]**
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The wilderness, the barren church of the nations, hath blossomed forth like a lily at Thy coming, O Lord, wherein my heart hath been established.
 
 *Troparion:*
@@ -117,7 +117,7 @@ The Virgin and Mother of the Deliverer, standing before the Cross, painfully wee
 
 === LEAF p75 ===
 **[Right Page — Fol. 37r]**
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou didst come from the Virgin, not an ambassador nor an angel, but Thyself incarnate, O Lord, and hast saved all of me, man. Therefore I cry unto Thee: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -132,7 +132,7 @@ Thou didst lull to sleep the afflictions of manifold passions by divine ascents 
 *Theotokion:*
 Thou didst shine forth from the Virgin as the sun from a cloud, showing forth Thy venerable ones as illumining stars, crucified unto the world and passions by Thy power, O Compassionate One.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O Christ my Savior, Enlightenment of them that lie in darkness, Salvation of the despairing: early I awake unto Thee, O King of peace; enlighten me with Thy brightness, for besides Thee I know no other God.
 
 *Troparion:*
@@ -147,7 +147,7 @@ Come, all ye, let us draw forth health of soul, health of body, an ungrudged gra
 *Theotokion:*
 By ineffable childbearing, O Maiden, thou hast borne the Giver of life, Who holds all things, Who is glorified in the saints and rests upon the venerable: entreat Him for us, O Bride of God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy compassion: bring me up from corruption, O God!
 
 *Troparion:*
@@ -169,7 +169,7 @@ Sitting upon a light cloud, Christ came into Egypt of old, and having cast down 
 *Kontakion, Tone 3, Podoben: "Today the Virgin" (Дв҃а дне́сь):*
 Having found thy temple, O holy one, to be a spiritual dispensary, the people coming unto it with diligence ask to receive healing of diseases and release from transgressions in life; for thou hast appeared as a protector of all that are in distress, O venerable Patapius.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Unto the golden image worshipped in the plain of Dura, Thy three youths took no heed of the godless decree; but cast into the midst of the fire, being bedewed, they sang: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -184,7 +184,7 @@ A depth of wonders, a river of healings, an unceasing fountain, a stream never f
 *Theotokion:*
 The transcendent God deifies me from thee, O Virgin, taking the form of a servant, and renews the paths of knowledge as well as the bounds of nature, having brought a multitude of monks and venerable ones who sing: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Unto God Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew, hymn His works as the Lord, and exalt Him supreme unto all...
 
 === LEAF p77 ===
@@ -203,7 +203,7 @@ By prayers unto the Lord cleanse us from every defilement; by thy warm prayer de
 *Theotokion:*
 Thou who hast made heavenly our earthly, corruptible, frail nature,[^59] the glory of angels and joy of the venerable, sole Sovereign Lady of creatures, as she that bare God, let her be hymned unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The Son of the unoriginate Begetter, God and Lord, incarnate of the Virgin hath appeared unto us, to enlighten them that are in darkness, and to gather the dispersed: therefore we magnify the all-hymned Birthgiver of God.
 
 *Troparion:*

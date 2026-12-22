@@ -8,7 +8,7 @@
 
 *Both now... Theotokion:* Having thee, O most holy Theotokos, as a wall of salvation, we sinners are saved; despise not, O Lady, and put not to shame our supplications.
 
-*Ode 4. Heirmos:* Thou hast established steadfast love toward us, O Lord; for Thou didst give Thine Only-begotten Son unto death for us. Therefore we cry unto Thee, giving thanks: Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Thou hast established steadfast love toward us, O Lord; for Thou didst give Thine Only-begotten Son unto death for us. Therefore we cry unto Thee, giving thanks: Glory to Thy power, O Lord!
 
 *Troparion 1:* The noetic mountain, the shadow of virtues, did Habakkuk of old, seeing thee in godly manner in the Spirit, proclaim, O Most Pure One, as the Word Who came from the south, having received flesh from thee.
 
@@ -19,7 +19,7 @@
 
 *Both now... Theotokion:* Being all-good and a fervent protectress unto sinners and the humble, O all-pure Lady Mother of God, from tribulations, and afflictions, and sins, save thy servants.
 
-*Ode 5. Heirmos:* As Isaiah figuratively saw God exalted upon a throne, borne aloft by the Angels of glory, he cried: Woe is me, wretched one! for I have foreseen God incarnate, the Unwaning Light, and ruling over the world in peace.
+*Ode 5. Irmos:* As Isaiah figuratively saw God exalted upon a throne, borne aloft by the Angels of glory, he cried: Woe is me, wretched one! for I have foreseen God incarnate, the Unwaning Light, and ruling over the world in peace.
 
 *Troparion 1:* The rod of Jesse hath budded forth an unfading flower, the Virgin Mary, conceiving without seed the unoriginate God from the Divine Spirit and the Father, Who took dominion over the mighty kingdoms of the Gentiles, in Whom the nations have hoped.
 
@@ -35,7 +35,7 @@
 
 *Both now... Theotokion:* Having conceived from the Holy Spirit the Word consubstantial with the Father, O Virgin, thou didst give birth unto Him existing in two natures, perfect God and perfect man, Whose bodily manifestation we honor in faith.
 
-*Ode 6. Heirmos:* The lowest abyss of sins hath compassed me, and my spirit fails; but stretch out Thine exalted arm, O Master, and save me, O Helmsman, as Thou didst Peter.
+*Ode 6. Irmos:* The lowest abyss of sins hath compassed me, and my spirit fails; but stretch out Thine exalted arm, O Master, and save me, O Helmsman, as Thou didst Peter.
 
 *Troparion 1:* In songs the most wise one prefigures thee as a bed, O All-Praised One, whereon God rested, being incarnate in hypostasis from thee, and He glorified thee, being born without confusion.
 
@@ -49,7 +49,7 @@
 *Lord, have mercy (three times). Glory... both now...*
 *Sessional Hymn, Tone 3:* From the warmth of faith I cry unto thee, O Theotokos, with unworthy lips and a defiled heart: Save me, who am submerged in sins; show compassion unto me, who am slain by despair, that saved I may cry unto thee: Rejoice, O Virgin, the help of Christians!
 
-*Ode 7. Heirmos:* The three Children of old bowed not down before the golden image, the Persian object of worship, singing in the midst of the furnace: O God of our fathers, blessed art Thou!
+*Ode 7. Irmos:* The three Children of old bowed not down before the golden image, the Persian object of worship, singing in the midst of the furnace: O God of our fathers, blessed art Thou!
 
 *Troparion 1:* The burning bush and the flame joined together in conformity, and both appearing unconsumed, clearly manifest thee, O Virgin...
 
@@ -65,7 +65,7 @@
 
 *Both now... Theotokion:* Venerating the manifestation of thy form, O all-pure Theotokos, we all have thee as the archetype, an unceasing protectress, and a well-pleasing protection unto God.
 
-*Ode 8. Heirmos:* The Babylonian furnace burned not the Children, neither did the fire of the Godhead consume the Virgin; therefore with the Children let us, the faithful, cry aloud: Bless the Lord, all ye works of the Lord!
+*Ode 8. Irmos:* The Babylonian furnace burned not the Children, neither did the fire of the Godhead consume the Virgin; therefore with the Children let us, the faithful, cry aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparion 1:* Having found thee as a most radiant lily in the midst of thorns, shining with the brightness of beauty, the Father was pleased that thou be the unwedded Bride, through the Divine Spirit, as a dwelling for the Son.
 
@@ -76,7 +76,7 @@
 
 *Both now... Theotokion:* He Who is by nature immaterial and invisible God, simply and ineffably beyond nature is born man from the holy Virgin, seen as twofold in one hypostasis, wherein He is visible in depictions.
 
-*Ode 9. Heirmos:* A new and godlike marvel! For the Lord manifestly passes through the shut door of virginity: naked in His entrance, and at His departure God appeared bearing flesh, and the door remains shut. Her do we ineffably magnify as the Mother of God.
+*Ode 9. Irmos:* A new and godlike marvel! For the Lord manifestly passes through the shut door of virginity: naked in His entrance, and at His departure God appeared bearing flesh, and the door remains shut. Her do we ineffably magnify as the Mother of God.
 
 *Troparion 1:* A holy fruit of a holy root: for the Theotokos, the maiden, budded forth unfading life, bringing to perfection the parents who were barren and sanctified by the Law of God; and Anna rejoices, having received an infant in her old age, the Mother of God, whom we glorify.
 
@@ -96,7 +96,7 @@
 
 *On Sunday Morning, at the Midnight Office.*
 *Canon to the Most Holy Trinity. (Its acrostic: I praise Thee, O Trinity, the one Sovereignty of God). By Metrophanes.*
-*Tone 3. Ode 1. Heirmos:* He Who of old by divine nod gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, He is supremely glorified; unto Him alone let us sing, for He hath been glorified.
+*Tone 3. Ode 1. Irmos:* He Who of old by divine nod gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, He is supremely glorified; unto Him alone let us sing, for He hath been glorified.
 
 *Refrain: Most Holy Trinity, our God, glory to Thee.*
 
@@ -114,7 +114,7 @@
 
 *Theotokion (continued):* ...Light of the one Godhead, having shown forth unto all as supremely glorified the all-pure Virgin who bore Thee.
 
-*Ode 3. Heirmos:* Thou Who didst bring all things out of nothingness, which are fashioned by the Word and accomplished by the Spirit: O Almighty Master, establish me in Thy love.
+*Ode 3. Irmos:* Thou Who didst bring all things out of nothingness, which are fashioned by the Word and accomplished by the Spirit: O Almighty Master, establish me in Thy love.
 
 *Troparion 1:* Elijah of old, having commanded to pour water thrice upon the pieces of wood, figuratively revealed the Trinitarian hypostasis of the unique Sovereignty of God.
 
@@ -129,7 +129,7 @@
 
 *Glory... both now... Theotokion:* I am wholly changed by my lack of self-control, and in my senselessness by my lack of fear, feeling nothing, wretch that I am; I tremble not at the day at which all things visible and invisible tremble. O Lady, help me, and dispel the perplexity of my heart; for thou thyself art the hope and protectress of thy servants.
 
-*Ode 4. Heirmos:* Thou hast established steadfast love toward us, O Lord; for Thou didst give Thine Only-begotten Son unto death for us. Therefore we cry unto Thee, giving thanks: Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Thou hast established steadfast love toward us, O Lord; for Thou didst give Thine Only-begotten Son unto death for us. Therefore we cry unto Thee, giving thanks: Glory to Thy power, O Lord!
 
 *Troparion 1:* As a twofold branch from the Father, as from a root, sprouted the Son and the Upright Spirit, consubstantial sproutings, God-planted, and...
 
@@ -143,7 +143,7 @@
 
 *Both now... Theotokion:* Thou hast inflamed us with Thy love, O most merciful Word of God, Who for our sake wast incarnate without change, and mystically didst teach the one tri-radiant Godhead; therefore we glorify Thee.
 
-*Ode 5. Heirmos:* As Isaiah figuratively saw God exalted upon a throne, borne aloft by the Angels of glory, he cried: Woe is me, wretched one! for I have foreseen God incarnate, the Unwaning Light, and ruling over the world in peace.
+*Ode 5. Irmos:* As Isaiah figuratively saw God exalted upon a throne, borne aloft by the Angels of glory, he cried: Woe is me, wretched one! for I have foreseen God incarnate, the Unwaning Light, and ruling over the world in peace.
 
 *Troparion 1:* As Isaiah figuratively saw the one Sovereign Lord, God, glorified in three Persons with pure voices, a seraph was sent forthwith to proclaim the tri-radiant Essence and the tri-solar Monad. *(Twice)*
 
@@ -152,7 +152,7 @@
 
 *Both now... Theotokion:* Having become the radiant and pure bridal chamber of God, O Virgin, we hymn thee in love and call thee blessed; for from thee was born Christ in twofold essences and wills, Who is One of the Trinity and the Lord of glory.
 
-*Ode 6. Heirmos:* The lowest abyss of sins hath compassed me, and my spirit fails; but stretch out Thine exalted arm, O Master, and save me, O Helmsman, as Thou didst Peter.
+*Ode 6. Irmos:* The lowest abyss of sins hath compassed me, and my spirit fails; but stretch out Thine exalted arm, O Master, and save me, O Helmsman, as Thou didst Peter.
 
 *Troparion 1:* Being a sojourner, Abraham was vouchsafed figuratively to receive the unique Lord in three hypostases, super-essential, yet in human forms. *(Twice)*
 
@@ -168,7 +168,7 @@
 
 *Glory... both now... Theotokion:* Grant me sighing, O Virgin, even as unto the publican, and tears as unto the harlot, that offering these unto thee, I may cry: Have mercy upon me, O all-merciful one, and destroy my perplexity by thy grace, bestowing upon me a cloud of compunction; for unto thee have I fled, O Most Pure One.
 
-*Ode 7. Heirmos:* As of old Thou didst bedew the three pious Children in the Chaldean flame with the radiant fire of the Godhead: so also enlighten us who cry: Blessed art Thou, O God of our fathers!
+*Ode 7. Irmos:* As of old Thou didst bedew the three pious Children in the Chaldean flame with the radiant fire of the Godhead: so also enlighten us who cry: Blessed art Thou, O God of our fathers!
 
 *Troparion 1:* Show me forth as a temple of Thy tri-radiant Godhead, O Master, wholly bright, above the cruel darkening of sin and passions, by Thy light-bestowing radiances, crying: O God of our fathers, blessed art Thou!
 
@@ -179,7 +179,7 @@
 
 *Both now... Theotokion:* The Creator of all appeared upon earth, having become man in godly manner from thy virginal and most pure womb, and deified us, O blessed, all-pure, and most clean Theotokos.
 
-*Ode 8. Heirmos:* United with the unbearable fire, the youth champions of piety, being unharmed by the flame, sang the divine hymn: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages!
+*Ode 8. Irmos:* United with the unbearable fire, the youth champions of piety, being unharmed by the flame, sang the divine hymn: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages!
 
 === LEAF p268 ===
 *On Sunday at the Midnight Office, Tone 3.*
@@ -191,7 +191,7 @@
 
 *Both now... Theotokion:* The prophetic predictions, seeing thy birthgiving from afar, O Theotokos, praised Him Who was born without seed and beyond nature, O Lady! And we also sing of Him with one accord as the Lord, and supremely exalt Him unto all ages.
 
-*Ode 9. Heirmos:* A new and godlike marvel! For the Lord manifestly passes through the shut door of virginity: naked in His entrance, and at His departure God appeared bearing flesh, and the door remains shut. Her do we ineffably magnify as the Mother of God.
+*Ode 9. Irmos:* A new and godlike marvel! For the Lord manifestly passes through the shut door of virginity: naked in His entrance, and at His departure God appeared bearing flesh, and the door remains shut. Her do we ineffably magnify as the Mother of God.
 
 *Troparion 1:* To behold the tri-radiant glory, the godlike ranks of the incorporeal hosts manifestly desire to ascend on wings on high; yet they stand in deep awe of the unapproachable light, and unceasingly cry out hymns. With them, with one accord, O unique Trinity, we glorify Thee. *(Twice)*
 

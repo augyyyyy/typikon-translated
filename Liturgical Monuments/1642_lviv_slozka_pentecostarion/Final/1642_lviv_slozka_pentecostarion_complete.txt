@@ -228,12 +228,12 @@ My son, open thy mouth with the word of God, and judge all things soundly. Open 
 
 *At the sixth hour of the night (around midnight), they strike the great bell (or sufficiently upon the wooden klepalo). And we assemble in church and chant Great Compline. And after the Doxology ("Glory to God in the highest"), the Procession into the Narthex, and we chant the Idiomela of the Feast, 3, Tone 1. Glory: Now and ever: Tone 2: "Gabriel proclaims the good tidings." And at the conclusion, we re-enter the church. At the Aposticha: We chant the Idiomela, Tone 1. And we say the Stichoi: "Proclaim the good tidings from day to day,"[^17] Stichos 2: "Sing unto the Lord a new song."[^18] Tone 4: "Today is joy." Then: "Now lettest Thou Thy servant depart." After "Our Father:" Troparion of the Feast (3 times), and the Blessing of Loaves (Artoklasia); and a reading for the Feast.*
 
-*At Matins: "God is the Lord;" Troparion of the Annunciation (twice); Glory: "Giving us an assurance of the general resurrection;" Now and ever: of the Annunciation. After the Kathismata: Sessional Hymns of the Feast, and a reading together with the righteous Lazarus. Polyeleos, and the Stichera of the Feast, and a reading for the Feast. Anabathmoi: the 1st Antiphon of Tone 4. Prokeimenon and Gospel of the Feast; "Having beheld the Resurrection of Christ;" Psalm 50 (LXX);[^19] Sticheron of the Feast. Canons: of the Feast with the Heirmos on 6, and to Saint Lazarus both Canons on 8; likewise also the Four-Ode Canon (Tetraodion). Katavasia of the Canon of Lazarus: the Heirmos: "Having traversed the water:" both choirs together. After Ode 3: Kontakion and Sessional Hymn to Lazarus; Glory: Now and ever: of the Feast; reading for the Feast: "Again the joy of the Annunciation." After Ode 6: Kontakion and Ikos of the Feast. At Ode 9: we do not chant "More honorable than the cherubim;" weekday Heirmoi are not chanted until Thomas Week. Then: "Holy is the Lord our God," in Tone 1. Exapostilarion of the Feast; Glory: Now and ever: to Lazarus. At the Praises: Stichera of the Feast, 3, and to Saint Lazarus, 3: both on 6, with 8 stichoi. Stichos 1: "Arise, O Lord my God;"[^20] Stichos 2: "I will confess Thee, O Lord."[^21] Glory: to Lazarus, Tone 2: "A great and marvelous wonder;" Now and ever: of the Feast, the same Tone: "The mystery hidden from all ages." Great Doxology. Troparion of the Feast; Glory: Now and ever: "Giving us an assurance of the general resurrection." Litany, catechism, and Dismissal. First Hour in the narthex: Troparion of the Feast; Glory: "Giving us an assurance of the general resurrection;" Now and ever: Theotokion of the Hours. After the Trisagion and after "Our Father:" Kontakion of the Feast. Thus we say the Troparia and at the other Hours; but we alternate the Kontakia. At the second hour of the day (8:00 AM), make the procession outside the Monastery; and having returned, chant the Hours. At the Divine Liturgy: the Beatitudes of the Feast, Ode 3 on 4, and of Lazarus, Ode 6 on 4. After the Little Entrance: Troparion of the Feast, and to Lazarus; Glory: Kontakion to Lazarus; Now and ever: Kontakion of the Feast. In place of the Trisagion: "As many of you as have been baptized into Christ."[^22] Prokeimenon, Epistle, Alleluia, Gospel, and Communion Verse: first of the Feast, then to Saint Lazarus. In place of "It is truly meet," we chant the Heirmos of the Annunciation: "As the living Ark of God."*
+*At Matins: "God is the Lord;" Troparion of the Annunciation (twice); Glory: "Giving us an assurance of the general resurrection;" Now and ever: of the Annunciation. After the Kathismata: Sessional Hymns of the Feast, and a reading together with the righteous Lazarus. Polyeleos, and the Stichera of the Feast, and a reading for the Feast. Anabathmoi: the 1st Antiphon of Tone 4. Prokeimenon and Gospel of the Feast; "Having beheld the Resurrection of Christ;" Psalm 50 (LXX);[^19] Sticheron of the Feast. Canons: of the Feast with the Irmos on 6, and to Saint Lazarus both Canons on 8; likewise also the Four-Ode Canon (Tetraodion). Katavasia of the Canon of Lazarus: the Irmos: "Having traversed the water:" both choirs together. After Ode 3: Kontakion and Sessional Hymn to Lazarus; Glory: Now and ever: of the Feast; reading for the Feast: "Again the joy of the Annunciation." After Ode 6: Kontakion and Ikos of the Feast. At Ode 9: we do not chant "More honorable than the cherubim;" weekday Irmoi are not chanted until Thomas Week. Then: "Holy is the Lord our God," in Tone 1. Exapostilarion of the Feast; Glory: Now and ever: to Lazarus. At the Praises: Stichera of the Feast, 3, and to Saint Lazarus, 3: both on 6, with 8 stichoi. Stichos 1: "Arise, O Lord my God;"[^20] Stichos 2: "I will confess Thee, O Lord."[^21] Glory: to Lazarus, Tone 2: "A great and marvelous wonder;" Now and ever: of the Feast, the same Tone: "The mystery hidden from all ages." Great Doxology. Troparion of the Feast; Glory: Now and ever: "Giving us an assurance of the general resurrection." Litany, catechism, and Dismissal. First Hour in the narthex: Troparion of the Feast; Glory: "Giving us an assurance of the general resurrection;" Now and ever: Theotokion of the Hours. After the Trisagion and after "Our Father:" Kontakion of the Feast. Thus we say the Troparia and at the other Hours; but we alternate the Kontakia. At the second hour of the day (8:00 AM), make the procession outside the Monastery; and having returned, chant the Hours. At the Divine Liturgy: the Beatitudes of the Feast, Ode 3 on 4, and of Lazarus, Ode 6 on 4. After the Little Entrance: Troparion of the Feast, and to Lazarus; Glory: Kontakion to Lazarus; Now and ever: Kontakion of the Feast. In place of the Trisagion: "As many of you as have been baptized into Christ."[^22] Prokeimenon, Epistle, Alleluia, Gospel, and Communion Verse: first of the Feast, then to Saint Lazarus. In place of "It is truly meet," we chant the Irmos of the Annunciation: "As the living Ark of God."*
 
 *On the Same Friday, at Small Compline:*
 *We chant the Canon. The composition of the holy Father Kyr Andrew of Crete, the Hierosolymite.[^23] Tone 1:*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us all sing a song of victory unto God, Who hath wrought marvelous wonders with a high arm, and saved Israel, for He hath been glorified!
 
 *Refrain: Glory to Thee, our God, glory to Thee!*
@@ -265,7 +265,7 @@ Glorify the Father, the Son, and the Spirit, the undivided Trinity in unity of n
 *Now and ever: Theotokion:*
 Without mutation hast thou given birth, O Virgin Mother, unto the Creator of nature, Who through the good pleasure of the Father became what we are through the Holy Spirit, without alteration and without defilement.
 
-*Ode 2. Heirmos:*
+*Ode 2. Irmos:*
 Give ear, O heaven, and I will speak, and will sing in praise of Christ, the Savior of the world and the only Lover of mankind![^24]
 
 *Troparion:*
@@ -289,7 +289,7 @@ The Hebrew peoples were dismayed, O Savior, when Thou didst call aloud and raise
 *Troparion:*
 The treasuries of Hades were shaken when Lazarus was quickened below at the voice of Him Who gives life.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The stone which the builders rejected hath become the head of the corner; this is the rock upon which Christ hath established His Church, which He redeemed from the nations.[^25]
 
 *Refrain: Glory to Thee, our God, glory to Thee!*
@@ -318,7 +318,7 @@ I know Thee as One of the Trinity, even though Thou hast taken flesh; as One I p
 *Both now... Theotokion:*
 A strange and dread vision of the dispensation, which the unerring Prophets foresaw, O Virgin who didst contain God: that thou shouldest conceive and in incorruption give birth unto God, yet remain pure after childbirth!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 The sun was lifted up, and the moon stood still in its order; Thou wast lifted up, O Long-suffering One, upon the Tree, and upon it Thou hast established Thy Church.[^26]
 
 *Refrain: Glory to Thee, our God, glory to Thee!*
@@ -356,7 +356,7 @@ Without beginning hast Thou shone forth from Thy Father, as One of the Trinity, 
 *Both now... Theotokion:*
 Seedless was the conception, O Virgin Mother, and birth without the passion of corruption; for God, having wrought marvels in both, emptied Himself that He might unite Himself unto us!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Grant us Thy peace, O Son of God, for besides Thee we know no other God; we name Thy Name, for Thou art the God of the living and of the dead.[^28]
 
 *Refrain: Glory to Thee, our God, glory to Thee!*
@@ -385,7 +385,7 @@ O Trinity transcendent in origin, co-unoriginate, equal in honor: O Father Almig
 *Both now... Theotokion:*
 Thy most pure womb did He sanctify, O pure Maiden; He Who took flesh from thee, transcendent in divinity, adored in the Trinity: the Word from the Father, and God with the Spirit!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Thou hast cast me into the depths of the heart of the sea, and hast saved me, O Savior, from the bondage of death, and hast loosed the bonds of mine iniquities.[^29]
 
 *Troparion:*
@@ -412,7 +412,7 @@ O Holy Trinity, I glorify Thy compassion, and with the Angels I sing the thrice-
 *Both now... Theotokion:*
 Into thy most pure womb entered the Word, and after childbirth He preserved it pure again, O Mother of God: a marvel truly most glorious!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Unto Thy youths in the furnace, O Savior, the fire neither touched nor harmed them; then the three, as with one mouth, sang and blessed, saying: "Blessed is the God of our fathers!"[^31]
 
 *Troparion:*
@@ -442,7 +442,7 @@ Let us sing a hymn unto the Trinity, glorifying the unoriginate Father, the Son,
 *Both now... Theotokion:*
 As One of the Trinity we praise Thee, O Christ, for having been incarnate of the Virgin without change, Thou didst contain all things in Thine humanity, without departing from the Father's essence, O Jesus, even though Thou hast been united unto us!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 All ye heavens, and ye waters that are above the heavens: bless, sing, and exalt the Lord unto ages of ages![^33]
 
 *Troparion:*
@@ -469,7 +469,7 @@ With the Father and the Son I glorify the Spirit, and singing I ceaselessly cry 
 *Both now... Theotokion:*
 We bless and worship Thee Who wast born of the Virgin, without separating from the Throne of Thy holy glory!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 He hath shown strength with His arm; He hath put down the mighty from their seats, and exalted the humble, the God of Israel; wherein the Dayspring from on high hath visited us, and guided our feet into the way of peace.[^34]
 
 *Troparion:*
@@ -529,8 +529,8 @@ O Fountain of wisdom and foreknowledge, having arrived in Bethany, Thou didst in
 *Then we say: "Having beheld the Resurrection of Christ..." Psalm 50.*
 *The Gospel is not read, except in a temple dedicated to Saint Lazarus. We read the homiletic explanations from the Gospel of John for this day: Homilies 63 and 64.*[^42] *Then the Canons, up to Ode 6; for from that point the Four-Ode Canon begins.*
 
-*The First Canon with its Heirmos on 8; and the Second on 6. A composition of Lord Theophanes.*[^43]
-*Tone 8. Ode 1. Heirmos:*
+*The First Canon with its Irmos on 8; and the Second on 6. A composition of Lord Theophanes.*[^43]
+*Tone 8. Ode 1. Irmos:*
 Let us sing unto the Lord, Who led His people through the Red Sea, a song of victory, for He hath been glorified!
 
 *Troparion:*
@@ -546,7 +546,7 @@ Unto all hast Thou shown the knowledge of Thy transcendent Godhead, O Master, by
 Today Bethany heralds beforehand the Resurrection of Christ the Giver of life, dancing in triumph at the raising of Lazarus!
 
 *The Second Canon. A composition of John the Monk.*[^44]
-*Tone 8, Heirmos: "Crossing the water as on dry land" (Во́дꙋ проше́дъ):*
+*Tone 8, Irmos: "Crossing the water as on dry land" (Во́дꙋ проше́дъ):*
 *Troparion:*
 Having originally brought forth all creation from non-existence, and knowing the secrets of hearts, Thou didst foretell unto the Disciples, as Master, the falling asleep of Lazarus!
 
@@ -561,7 +561,7 @@ The ranks of Angels and mortals ceaselessly bless thee, O unwedded Mother; for T
 
 *Katavasia: Crossing the water as on dry land, and fleeing from the evils of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou art the confirmation of those that run unto Thee, O Lord; Thou art the Light of those in darkness, and my spirit sings praise unto Thee!
 
 *Troparion:*
@@ -576,7 +576,7 @@ Inquiring concerning places as one Who had become man, Thou wast circumscribed; 
 *Both now... Theotokion:*
 Thou hast raised up Lazarus by Thy Divine voice; raise up me also, I pray Thee, who am dead through many transgressions!
 
-*Another Heirmos: "O Lord, the Architect of the vault of heaven" (Нб҃сно́мꙋ крꙋ́гꙋ):*
+*Another Irmos: "O Lord, the Architect of the vault of heaven" (Нб҃сно́мꙋ крꙋ́гꙋ):*
 *Troparion:*
 Standing at the tomb, O Wonderworking Lord, in Bethany Thou didst shed tears over Lazarus, confirming Thy flesh which Thou didst assume according to the law of nature, O Jesus my God!
 
@@ -598,7 +598,7 @@ The sisters of Lazarus stood together before Christ, and weeping bitterly and la
 *Glory... Both now... Tone 8, Podoben: "Of Wisdom" (Премꙋ́дрости):*[^47]
 Foreknowing all things as Creator, in Bethany Thou didst foretell unto Thy Disciples: "Our friend Lazarus hath fallen asleep today!" And knowing, Thou didst inquire, saying: "Where have ye laid him?" And Thou didst pray unto the Father, having wept as man: therefore, having called aloud him whom Thou lovedst, Thou didst raise up from Hades the four-day Lazarus, O Lord! Therefore with faith we cry unto Thee: Receive, O Christ God, those who dare to offer praise, and make all worthy of Thy glory!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Godhead.[^48]
 
 *Troparion:*
@@ -613,7 +613,7 @@ Thy voice destroyed all the power of death, O Savior, and the foundations of Had
 *Both now... Theotokion:*
 Let us sing praise unto the Virgin, who remained a Virgin after childbirth, and gave birth unto Christ God, Who delivered the world from error!
 
-*Another Heirmos: "Thou art my strength, O Lord" (Ты моѧ̀ крѣ́пость Гдⷭ҇и):*[^49]
+*Another Irmos: "Thou art my strength, O Lord" (Ты моѧ̀ крѣ́пость Гдⷭ҇и):*[^49]
 *Troparion:*
 As a Shepherd, O Christ, Thou didst snatch away man, who had already decomposed four days in the grave, O Creator of all, from the cruel and all-devouring wolf in truth; for as Almighty and Lord, Thou didst thereby reveal the universal glory of Thy three-day resurrection!
 
@@ -629,7 +629,7 @@ Thou art the boast of the faithful, O Unwedded One; thou art the protectress, th
 *Katavasia:*
 *Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing; Who didst not leave the bosom of the Father, yet didst visit our poverty: therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!*
 
-*Ode 5. Heirmos: "Why hast Thou cast me off" (Вскꙋ́ю мя̀ ѿри́нꙋлъ є҆сѝ):*[^50]
+*Ode 5. Irmos: "Why hast Thou cast me off" (Вскꙋ́ю мя̀ ѿри́нꙋлъ є҆сѝ):*[^50]
 *Troparion:*
 Standing at Lazarus's tomb, O Lover of mankind, Thou didst summon him and grant him life; for being immortal Life unto all mortals, as God Thou didst thus prefigure the future resurrection!
 
@@ -639,7 +639,7 @@ Bound hand and foot, Lazarus walked—a wonder among wonders! For Christ was sho
 *Troparion:*
 O Christ Who didst raise up the dead and stinking Lazarus, four days in the tomb: raise up me also, who am now dead through my sins and laid in the grave and shadow of death, and as Thou art compassionate, deliver and save me!
 
-*Heirmos: The same.*
+*Irmos: The same.*
 *Troparion:*
 Offering glory unto the Father, praying that Thou mightest not be thought an adversary of God, giving assurance unto the standing crowd, O Long-suffering One, and rendering thanksgiving unto Thy Father, by a command Thou dost raise up Lazarus!
 
@@ -654,8 +654,8 @@ Possessing maternal boldness toward thy Son, O all-pure one, despise not Thy kin
 
 *Katavasia: Why hast Thou cast me off from Thy presence, O never-setting Light; and a strange darkness hath enveloped me, wretch that I am? But turn me back, and direct my paths unto the light of Thy commandments, I pray Thee!*
 
-*From here begin the Four-Ode Canons [Tetraodia]. The Heirmoi are sung twice, and the Troparia on four. By Lord Cosmas.*[^51]
-*Ode 6. Heirmos:*
+*From here begin the Four-Ode Canons [Tetraodia]. The Irmoi are sung twice, and the Troparia on four. By Lord Cosmas.*[^51]
+*Ode 6. Irmos:*
 Thou didst cause Jonah alone to dwell in the sea-monster, O Lord; save me also, bound in the nets of the enemy, as Thou didst save him from corruption![^52]
 
 *Troparion:*
@@ -667,7 +667,7 @@ and him who was already stinking Thou didst raise up as God, and deliveredst fro
 *Troparion:*
 When Martha despairing saw Lazarus four days dead, Christ as God raised up him who was uncorrupted, and by His voice restored him unto life!
 
-*Another Heirmos. By John the Monk. The same tone. "Cleanse me, O Savior" (Ѡ҆чи́сти мя̀ Сп҃се):*
+*Another Irmos. By John the Monk. The same tone. "Cleanse me, O Savior" (Ѡ҆чи́сти мя̀ Сп҃се):*
 *Troparion:*
 Being true God, Thou knewest the falling asleep of Lazarus, and this Thou didst proclaim beforehand unto Thy Disciples, confirming, O Master, the boundless power of Thy Godhead!
 
@@ -699,7 +699,7 @@ Now the celebration of his resurrection was appointed for the present day becaus
 
 By the prayers of Thy friend Lazarus, O Christ God, have mercy on us, always, now and ever and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Hebrew children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: "Blessed art Thou, O Lord God, unto ages!"[^62]
 
 *Troparion:*
@@ -708,7 +708,7 @@ Having shed tears as man, O Merciful One, Thou didst raise up as God him that sa
 *Troparion:*
 Bound with burial bands, having fled from the chasm of Hades and of darkness at the Master's word, Lazarus cried aloud: "Blessed art Thou, O Lord God, unto ages!"
 
-*Another Heirmos: "The Youths that came from Judea" (Ѿ І҆оуде́а доше́дшїи):*[^63]
+*Another Irmos: "The Youths that came from Judea" (Ѿ І҆оуде́а доше́дшїи):*[^63]
 *Troparion:*
 Having wept over Thy friend, O Merciful One, Thou didst comfort the tears of Martha; and by Thy voluntary Passion Thou hast wiped away every tear from the face of Thy people: O God of our fathers, blessed art Thou!
 
@@ -721,7 +721,7 @@ The dead man, stinking and bound with burial bands, Thou didst raise up, O Maste
 *Katavasia:*
 *The Youths that came from Judea in Babylon of old, trampled upon the flame of the furnace by their faith in the Trinity, saying: O God of our fathers, blessed art Thou!*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 When the musical instruments sounded together, and countless peoples bowed down before the image on Dura: the three youths, not yielding, sang and glorified the Lord unto all ages![^64]
 
 *Troparion:*
@@ -730,7 +730,7 @@ As a Shepherd Thou didst seek out the lamb, and didst snatch him from the cruel 
 *Troparion:*
 As man Thou didst seek out the tomb; as Creator Thou didst raise up the dead man by Thy sovereign command, at which Hades was terrified, as he cries unto Thee: Praise and exalt Him unto ages!
 
-*Another Heirmos: "The King of Heaven, Whom the hosts of angels praise" (Цр҃ѧ нбⷵнаго є҆го́же):*[^65]
+*Another Irmos: "The King of Heaven, Whom the hosts of angels praise" (Цр҃ѧ нбⷵнаго є҆го́же):*[^65]
 *Troparion:*
 Thou inquirest indeed as mortal, yet as God Thou hast raised up by Thy word the four-day dead: therefore we sing Thy praise and exalt Thee unto all ages!
 
@@ -748,9 +748,9 @@ Thou callest upon the Father indeed as man, yet as God Thou didst raise up Lazar
 
 *"More honorable than the Cherubim" is not sung.*[^66]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Let us, O peoples, honor the pure and glorious Mother of God, who received the fire of the Godhead in her womb without being consumed; and with unceasing hymns let us magnify her.[^67]
 
 *Troparion:*
@@ -759,7 +759,7 @@ Beholding the four-day dead man walking, the people marveled at the wonder, and 
 *Troparion:*
 Pre-assuring Thy glorious resurrection, O my Savior, Thou didst deliver from Hades Lazarus, four days dead, who magnifies Thee in hymns.
 
-*Another Heirmos: "Thee, the true Mother of God" (Въи́стиннꙋ Бцⷣꙋ тя̀):*
+*Another Irmos: "Thee, the true Mother of God" (Въи́стиннꙋ Бцⷣꙋ тя̀):*
 *Troparion:*
 Honoring Thine own Father and showing that Thou art not opposed to God, Thou makest prayer, O Christ, having raised the four-day dead by Thine own sovereign authority.
 
@@ -984,7 +984,7 @@ Today the grace of the Holy Spirit hath gathered us together; and taking up Thy 
 *At Matins: At "God is the Lord," Troparion of the Feast, twice; Glory... By raising Lazarus from the dead... Both now... Buried with Thee through baptism... After the first Kathisma: Sessional Hymns of Palm Sunday; Glory... Both now... of the Feast; likewise the Reading. After the second Kathisma: Sessional Hymns of Palm Sunday; Glory... Both now... of the Feast, and the Reading. The 17th Kathisma (Amomos / The Blameless) is not sung. Then the Polyeleos; and after this, the Right Choir begins the Megalynarion of Palm Sunday, while the Left Choir begins the Megalynarion of the Annunciation. When the first choir sings, the other keeps silence. The Canonarch announces the psalm verse for Palm Sunday to the first choir, and the psalm verse for the Annunciation to the second choir. Sessional Hymn of Palm Sunday; Glory... Both now... of the Feast. Songs of Ascents: the first Antiphon of Tone 4. Prokeimenon of Palm Sunday: Out of the mouth of babes... Let every breath praise the Lord. Gospel of Palm Sunday. Psalm 50. Having beheld the Resurrection of Christ is not said.*
 
 *And the brethren kiss the Holy Gospel, and then approach and make reverence to the Superior, who distributes palm branches; and the Ecclesiarch distributes candles unto all. Sticheron of Palm Sunday, Tone 6: Today the grace of the Holy Spirit hath gathered us together...*
-*Then the Canon of the Feast with the Heirmos on 8, and of Palm Sunday with the Heirmos on 8. Katavasia: the Heirmoi of both Canons, each choir chanting its own Heirmos. After Ode 3, Kontakion and Sessional Hymn of Palm Sunday; Glory... Both now... Sessional Hymn of the Feast, and the Reading of the Feast: "Again joy..." After Ode 6, Kontakion of the Feast. At Ode 9, "More honorable than the Cherubim" is not sung, but only the Refrain of the Feast: "Proclaim, O earth, great gladness..." Holy is the Lord our God, in Tone 1. Exapostilarion of the Feast, in Tone 6. At the Praises, Stichera of the Feast, 3, and of Palm Sunday, 3; Glory... of the Feast, Tone 8: Let the heavens be glad... Both now... Tone 6: Six days before Pascha... The Great Doxology. Troparion: By raising Lazarus from the dead... Glory... Both now... of the Feast. We sing the Prokeimenon of the Feast: Proclaim the good tidings from day to day... and the Gospel of the Feast. Then the Litany, the Catechesis of St. Theodore the Studite; after which we chant the First Hour in the narthex, and the Dismissal.*
+*Then the Canon of the Feast with the Irmos on 8, and of Palm Sunday with the Irmos on 8. Katavasia: the Irmoi of both Canons, each choir chanting its own Irmos. After Ode 3, Kontakion and Sessional Hymn of Palm Sunday; Glory... Both now... Sessional Hymn of the Feast, and the Reading of the Feast: "Again joy..." After Ode 6, Kontakion of the Feast. At Ode 9, "More honorable than the Cherubim" is not sung, but only the Refrain of the Feast: "Proclaim, O earth, great gladness..." Holy is the Lord our God, in Tone 1. Exapostilarion of the Feast, in Tone 6. At the Praises, Stichera of the Feast, 3, and of Palm Sunday, 3; Glory... of the Feast, Tone 8: Let the heavens be glad... Both now... Tone 6: Six days before Pascha... The Great Doxology. Troparion: By raising Lazarus from the dead... Glory... Both now... of the Feast. We sing the Prokeimenon of the Feast: Proclaim the good tidings from day to day... and the Gospel of the Feast. Then the Litany, the Catechesis of St. Theodore the Studite; after which we chant the First Hour in the narthex, and the Dismissal.*
 *At the appointed hour, we make the Procession outside the Monastery, and sing the idiomela of the Feast and of Palm Sunday. And returning, we chant the Hours. At the Hours, Troparion of the Feast; Glory... By raising Lazarus from the dead... Both now... Theotokion of the Hours. Trisagion; and after the Our Father, we alternate the Kontakia.*
 *At the Divine Liturgy: The Beatitudes of the Feast, Ode 3 on 4, and of Palm Sunday, Ode 6 on 4. After the Entrance, the Entrance Verse: Blessed is He that comes in the name of the Lord! Troparion of the Feast, and of Palm Sunday: By raising Lazarus from the dead... Glory... Kontakion: Sitting on high upon the throne... Both now... Kontakion of the Feast. Then the Trisagion. Prokeimenon of Palm Sunday, and of the Feast. Epistle of the Feast, and of Palm Sunday. Alleluia, and Gospel, and Communion Hymn of the Feast, and of Palm Sunday.*
 
@@ -1027,8 +1027,8 @@ Today Christ enters into the town of Bethany, sitting upon a foal, destroying th
 *The Priest says the prayer: O God, save Thy people... Lord, have mercy (12 times); and after the exultation:*
 
 *The Canon of Palm Sunday*
-*Heirmos chanted twice, Troparia on 12. Katavasia: both choirs chant the Heirmos together. The composition of Lord Cosmas, bearing the acrostic: "Hosanna unto Christ the Blessed God."*[^109]
-*Tone 4. Ode 1. Heirmos:*
+*Irmos chanted twice, Troparia on 12. Katavasia: both choirs chant the Irmos together. The composition of Lord Cosmas, bearing the acrostic: "Hosanna unto Christ the Blessed God."*[^109]
+*Tone 4. Ode 1. Irmos:*
 The springs of the deep were seen, lacking moisture, and the uncovered foundations of the billowing sea were revealed: for by Thy nod Thou didst rebuke its tempest, and didst save Thy chosen people, as they sang a song of victory unto Thee, O Lord![^110]
 
 *Troparion 1:*
@@ -1038,7 +1038,7 @@ Out of the mouth of innocent babes and sucklings Thou didst perfect praise for T
 The Church of the righteous offers praise unto Thee, O Christ, Who dwellest in Zion; and in Thee, their Creator, Israel rejoices: and the mountains, the stone-hearted Gentiles who were contrary, are made glad before Thy face, singing a song of victory unto Thee, O Lord!
 *Katavasia: The springs of the deep... both choirs together.*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The hard rock, flowing when cleft at Thy command, poured forth drink for the people of Israel; but Thou, O Christ, art the Rock and Life, wherein the Church is established, crying aloud: "Hosanna! Blessed art Thou that comest!"[^111]
 
 *Troparion 1:*
@@ -1050,7 +1050,7 @@ Sing in a manner worthy of God in Zion, O ye people, and offer prayer unto Chris
 *Hypakoe, Tone 8:*
 Singing first with branches, the unbelieving Jews afterward seized Christ God with staves: but we, honoring Him unceasingly with unwavering faith as our Benefactor, ever cry aloud unto Him: Blessed art Thou that comest to recall Adam!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Christ our God Who comes openly shall come and shall not delay, from the shaded and dense mountain, the Virgin who bore Him without knowing man, as the Prophet said of old: therefore we all cry aloud: Glory to Thy power, O Lord![^112]
 
 *Troparion 1:*
@@ -1062,7 +1062,7 @@ Reigning unto the ages in strength, the Lord comes clothed with majesty; the bea
 *Troparion 3:*
 He Who measured heaven with a span and the earth with the palm of His hand, the Lord is come! For He hath chosen Zion, wherein He was well pleased to dwell and reign, and He loved the people who faithfully sing: Glory to Thy power, O Lord!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Get thee up into the mountain, O thou that bringest good tidings unto Zion, and lift up thy voice with strength, thou that preachest unto Jerusalem: glorious things are spoken of thee, O city of God: peace upon Israel, and salvation unto the nations![^113]
 
 *Troparion 1:*
@@ -1071,7 +1071,7 @@ God Who sittest on high upon the Cherubim and beholdest the humble: He comes in 
 *Troparion 2:*
 O Zion, holy mountain of God, and Jerusalem, lift up thine eyes round about, and behold thy children gathered unto thee! For behold, they are come from afar to worship thy King: peace upon Israel, and salvation unto the nations!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The spirits of the righteous cried aloud in gladness: now is the New Covenant established for the world, and let the people be renewed by the sprinkling of divine blood![^114]
 
 *Troparion 1:*
@@ -1097,7 +1097,7 @@ This came to pass as the Holy Spirit moved their tongues unto the glory and high
 
 He Himself, hiding, concealed Himself, and at other times spoke unto them in parables. Through Thine ineffable compassion, O Christ our God, make us victors over irrational passions, and vouchsafe us to behold Thy radiant victory over death and Thy joyful and life-bearing Resurrection, and have mercy on us, now and ever and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thou Who didst save Thy children of Abraham in the fire, and didst slay the Chaldeans who unjustly ensnared the righteous: O Lord God of the fathers, praised above all, blessed art Thou![^125]
 
 *Troparion 1:*
@@ -1110,7 +1110,7 @@ The innocent throng, an age yet in infancy, in a manner worthy of God praised Th
 With branches the multitudes lauded Thee, O Christ, crying: "Blessed is the King of the ages Who comes!" O Lord God of the fathers, praised above all, blessed art Thou!
 *Katavasia: Thou Who didst save Thy children of Abraham in the fire...*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Be glad, O Jerusalem; keep festival, ye that love Zion! For the Lord of hosts, reigning unto the ages, is come: let all the earth stand in awe before His face, and let it cry aloud: All ye works, praise the Lord![^126]
 
 *Troparion 1:*
@@ -1124,7 +1124,7 @@ The transgressing assembly of the disobedient is deprived of divine gifts, for t
 *Katavasia: Be glad, O Jerusalem...*
 *Magnify, O Jerusalem... The "More honorable" is not sung.*[^129]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 God is the Lord, and hath appeared unto us: make ready the feast, and rejoicing come, let us magnify Christ with palms and branches, crying in hymns: Blessed is He that comes in the name of the Lord our Savior![^130]
 
 *Troparion 1:*
@@ -1240,7 +1240,7 @@ O deceitful and adulterous assembly, which kept not faith with its husband, why 
 *It is necessary to know: If the Annunciation falls on Great Monday.*[^148]
 *On Palm Sunday Evening, at Little Vespers: Sticheron of the feast, and Troparion. At Great Vespers: we sing "Blessed is the man..." the first Glory. At "Lord, I have cried," Stichera of the feast on 6, and of Palm Sunday on 4. Glory... of Palm Sunday, Tone 6: "He Who has heaven for His throne..." Both now... of the feast, in the same Tone: "The Archangel Gabriel was sent..." Entrance. Prokeimenon of the day. Three Readings of the feast. At the Litiya: Stichera of the feast. Glory... Both now... of the feast, Tone 6: "Gabriel brings the good tidings..." At the Aposticha: the idiomela Stichera of the day in the Triodion with their verses. Glory... of Palm Sunday, Tone 2: "Passing from branches and palms..." Both now... of the feast, in the same Tone: "The mystery hidden from the ages..." At the Blessing of the Loaves: Troparion of the feast (3 times), and the reading of the feast.*
 
-*At Matins: At "God is the Lord," Troparion of the feast (3 times). After the 1st Kathisma and after the 2nd: Sessional Hymns and Reading of the day. After the 3rd Kathisma: Sessional Hymn of the feast and Reading of the feast. Polyeleos, and Sessional Hymn of the feast and Reading. Songs of Ascents: 1st Antiphon of Tone 4. Prokeimenon: "Proclaim from day to day the salvation of our God" (Psalm 95:2 LXX). "Let every breath..." Gospel of the feast. Psalm 50. Sticheron of the feast. Canon of the feast with the Heirmos on 6, and the Triode on 8. Katavasia: the Heirmos in the Triodion, both choirs together. And where there is no Triode, we chant the Canon of the feast with the Heirmos on 12. Katavasia of the feast. After Ode 3: Kontakion of the day, and Reading of the feast: "Joy again..." After Ode 6: Kontakion of the feast and Ikos, and Reading in the Prologue. At Ode 9: the "More honorable" is not sung. Exapostilarion of the feast. Glory... of the day. Both now... of the feast. At the Praises: Stichera of the feast on 4. Glory... of the feast, Tone 6: "The mystery hidden from the ages..." Both now... of the day, Tone 8: "Unto the withered fig tree..." At the Aposticha: idiomela of the day with their usual verses: "We were filled in the morning..." Verse 2: "And let the brightness..." Glory... of the day, Tone 8: "A second Eve..." Both now... of the feast, in the same Tone: "Let the heavens rejoice..." Troparion of the feast. Litany, and 3 great Prostrations. "Come, let us worship..." (3 times), and the First Hour. And at its conclusion, 3 great prostrations with the prayer; and the Catechesis of Saint Theodore the Studite, and the Dismissal. And the usual exit into the Narthex.*
+*At Matins: At "God is the Lord," Troparion of the feast (3 times). After the 1st Kathisma and after the 2nd: Sessional Hymns and Reading of the day. After the 3rd Kathisma: Sessional Hymn of the feast and Reading of the feast. Polyeleos, and Sessional Hymn of the feast and Reading. Songs of Ascents: 1st Antiphon of Tone 4. Prokeimenon: "Proclaim from day to day the salvation of our God" (Psalm 95:2 LXX). "Let every breath..." Gospel of the feast. Psalm 50. Sticheron of the feast. Canon of the feast with the Irmos on 6, and the Triode on 8. Katavasia: the Irmos in the Triodion, both choirs together. And where there is no Triode, we chant the Canon of the feast with the Irmos on 12. Katavasia of the feast. After Ode 3: Kontakion of the day, and Reading of the feast: "Joy again..." After Ode 6: Kontakion of the feast and Ikos, and Reading in the Prologue. At Ode 9: the "More honorable" is not sung. Exapostilarion of the feast. Glory... of the day. Both now... of the feast. At the Praises: Stichera of the feast on 4. Glory... of the feast, Tone 6: "The mystery hidden from the ages..." Both now... of the day, Tone 8: "Unto the withered fig tree..." At the Aposticha: idiomela of the day with their usual verses: "We were filled in the morning..." Verse 2: "And let the brightness..." Glory... of the day, Tone 8: "A second Eve..." Both now... of the feast, in the same Tone: "Let the heavens rejoice..." Troparion of the feast. Litany, and 3 great Prostrations. "Come, let us worship..." (3 times), and the First Hour. And at its conclusion, 3 great prostrations with the prayer; and the Catechesis of Saint Theodore the Studite, and the Dismissal. And the usual exit into the Narthex.*
 
 *At the third hour of the day, the klepalo is sounded, and there is a Litiya outside the monastery. And having returned, we chant the Third Hour, and the Sixth with Kathisma and with Reading; and we read the Tetra-Evangelion. And in them are said the Troparion and Kontakion of the feast. Likewise also the Ninth Hour with all its order. And we chant the Beatitudes simply without singing, and the rest. After Our Father: Kontakion of the feast; "Lord, have mercy" (40 times), and 3 great prostrations, and the prayer: "O All-Holy Trinity..." and the Dismissal. And immediately: "Come, let us worship..." (3 times). And we begin Vespers from prostrations, and without Kathisma. At "Lord, I have cried," idiomela Stichera of the day, 4; and of the feast, 3; and to the Archangel, Prosomoia, 3. Glory... of the day, Tone 8: "Unto the withered fig tree..." Both now... of the feast, Tone 6: "The Archangel was sent..." Entrance with the Gospel. "O Gladsome Light..." Prokeimenon and Reading of the day, and of the feast (4 times). Then: "Let my prayer be set forth..." and 3 prostrations. Then the Little Litany, and the Trisagion. Prokeimenon, Epistle, Alleluia of the feast. Gospel of the feast and of the day, and the rest. The Divine Liturgy of Saint John Chrysostom. Communion Hymn of the feast.*
 
@@ -1251,12 +1251,12 @@ O deceitful and adulterous assembly, which kept not faith with its husband, why 
 *It is necessary to know this also: that throughout all Passion Week there is no Apodosis of the Annunciation of the Theotokos, and we do not chant her Canon at Compline. Likewise also to the Archangel: we chant his Canon at Compline, except on Great Friday.* [Mark this well][^151]
 
 *If the Annunciation of the All-Holy Theotokos falls on Great Monday, and if it is her temple or the temple of the Archangel Gabriel,*
-*then we celebrate with an Apodosis. On Sunday evening, we celebrate according to the Typikon: likewise also on Monday. On Great Tuesday at Matins: Troparion: "Behold, the Bridegroom comes..." (3 times). After the 2nd Kathisma: Sessional Hymn in the Triodion. Canon of the feast with the Heirmos on 8; Heirmos twice, Troparia on 6, and to the Archangel on 6. Katavasia of the Theotokos. Where there is a Triode in the Triodion, we chant the Canon of the Theotokos with the Heirmos on 4, and to the Archangel on 2 (two for one), and in the Triodion on 8. Katavasia: in the Triodion the Heirmos, both choirs together. After Ode 3: Kontakion of the Theotokos and her Sessional Hymn. After Ode 6: Kontakion in the Triodion. If it is the temple of the Archangel Gabriel, then after Ode 3, Kontakion in the Triodion; after Ode 6, Kontakion to the Archangel. At Ode 9: the "More honorable" is not sung. Exapostilarion of the day. Glory... Both now... of the Theotokos. At the Praises: Stichera in the Triodion, 3; and to the Archangel, 3. Glory... in the Triodion. Both now... of the Theotokos. At the Aposticha: Stichera in the Triodion. Glory... in the Triodion. Both now... of the Theotokos. And the rest of the service of the day and of the Theotokos. Or if the Superior decides, let it be sung on the remaining days of this week.* [Mark this well]
+*then we celebrate with an Apodosis. On Sunday evening, we celebrate according to the Typikon: likewise also on Monday. On Great Tuesday at Matins: Troparion: "Behold, the Bridegroom comes..." (3 times). After the 2nd Kathisma: Sessional Hymn in the Triodion. Canon of the feast with the Irmos on 8; Irmos twice, Troparia on 6, and to the Archangel on 6. Katavasia of the Theotokos. Where there is a Triode in the Triodion, we chant the Canon of the Theotokos with the Irmos on 4, and to the Archangel on 2 (two for one), and in the Triodion on 8. Katavasia: in the Triodion the Irmos, both choirs together. After Ode 3: Kontakion of the Theotokos and her Sessional Hymn. After Ode 6: Kontakion in the Triodion. If it is the temple of the Archangel Gabriel, then after Ode 3, Kontakion in the Triodion; after Ode 6, Kontakion to the Archangel. At Ode 9: the "More honorable" is not sung. Exapostilarion of the day. Glory... Both now... of the Theotokos. At the Praises: Stichera in the Triodion, 3; and to the Archangel, 3. Glory... in the Triodion. Both now... of the Theotokos. At the Aposticha: Stichera in the Triodion. Glory... in the Triodion. Both now... of the Theotokos. And the rest of the service of the day and of the Theotokos. Or if the Superior decides, let it be sung on the remaining days of this week.* [Mark this well]
 
 *Be it clearly known that in this holy and great week we complete the Psalter once:*[^152]
 *On Saturday at Vespers: 1 Kathisma. On Palm Sunday at Matins: 2 Kathismata. On Great Monday at Matins: 3 Kathismata. And at the Third Hour: 2 Kathismata; and 2 Kathismata [at the Sixth Hour]. At the Ninth Hour there is no Kathisma; and at "In my distress I cried..." (Psalm 119 LXX) at Vespers. On Great Tuesday at Matins: 3 Kathismata; and at the Hours: 2 Kathismata. On Great Wednesday: at Matins: 3 Kathismata; and at the Hours: 2 Kathismata. And we finish here. For at Compline and the Great [Services] the Psalter is not read. On Great Saturday: "Blessed are the undefiled..." (Psalm 118 LXX) at the Tomb.* [Mark this well] *Compline on the Same Palm Sunday*[^153]
 *At Compline we chant the Triode of Great Monday, the composition of Lord Andrew of Crete. We do likewise on the remaining evenings of Great Week at Compline.*
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 Unto Him Who broke wars with His arm, and led Israel through the Red Sea: let us sing unto Him as unto our Redeemer, for He is glorified![^154]
 
 *Troparion 1:*
@@ -1289,7 +1289,7 @@ The rod of Moses and the rod of Aaron had a strange transformation and a dispens
 *Sessional Hymn, Tone 4, Podoben: "Thou hast appeared today" (Яви́лся есѝ днесь):*
 Let not the condemnation of the fig tree overtake thee; but hasten to render good fruits of the heart, like clusters of grapes, unto thy Creator Christ, bringing them unto Him in repentance![^159]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Unto Him Who was manifested on the holy mountain, and in the fiery bush revealed the mystery of the Virgin unto Moses: praise ye the Lord, and supremely exalt Him unto the ages![^160]
 
 *Troparion 1:*
@@ -1318,9 +1318,9 @@ As a Unity in essence I hymn Thee, as a Trinity in Persons I honor Thee: O Fathe
 The Theotokos entreats Thee, O Christ; the choir of Thine Apostles entreats Thee: to grant Thy peace unto Thy world, and to bestow Thy compassions richly upon us unto the ages!
 
 *We praise, we bless, we worship the Lord, singing and supremely exalting Him unto the ages.*
-*Heirmos: Unto Him Who was manifested on the mountain...*
+*Irmos: Unto Him Who was manifested on the mountain...*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Virginity is alien unto mothers, and childbearing is strange unto virgins: yet in thee, O Theotokos, both were accomplished. Therefore all the generations of the earth unceasingly magnify thee![^166]
 
 *Troparion 1:*
@@ -1353,7 +1353,7 @@ It is alien unto lawless ones to glorify Thee, the unoriginate Essence, Father, 
 *Both now... Theotokion:*
 We bring unto Thee the Theotokos in intercession: through her prayers and those of Thine Apostles, make us partakers of Thy good things, O Good One, and vouchsafe us the radiance of Thy Resurrection, O Savior!
 
-*And again the Heirmos: Virginity is alien unto mothers... Then the rest as usual, and the Dismissal.*
+*And again the Irmos: Virginity is alien unto mothers... Then the rest as usual, and the Dismissal.*
 
 ## Great and Holy Monday: Matins[^173]
 
@@ -1384,7 +1384,7 @@ The present day brings brightly the beginnings of the Lord's Passions. Come ther
 *After this, Psalm 50. Then: "O God, save Thy people..." "Lord, have mercy" (12 times).*
 
 *The Triode: The composition of Lord Cosmas.*[^178]
-*Bearing the acrostic: ΤΗ ΔΕΥΤΕΡΑ ("On the second day", that is, Monday: for Sunday is called the first day among Greeks and Latins). Heirmos chanted twice; Troparia on 12; afterward both choirs sing the Heirmos together. Tone 2. Ode 1. Heirmos:*
+*Bearing the acrostic: ΤΗ ΔΕΥΤΕΡΑ ("On the second day", that is, Monday: for Sunday is called the first day among Greeks and Latins). Irmos chanted twice; Troparia on 12; afterward both choirs sing the Irmos together. Tone 2. Ode 1. Irmos:*
 Unto Him Who by His divine command dried up the untraversed, billowing sea, and guided the people of Israel to pass through: let us sing unto the Lord, for He is gloriously glorified![^179]
 
 *Troparion 1 (Acrostic: T):*
@@ -1416,7 +1416,7 @@ On Holy and Great Monday, we commemorate the blessed Joseph the All-Comely, and 
 
 On this day also we commemorate the withered fig tree: because the divine Evangelists, namely Matthew and Mark, record after the account of the Palms: on the morrow, as they went out from Bethany, He hungered. And the other says: returning in the morning into the city, He hungered; and seeing a fig tree having leaves only—for it was not the season of figs—He came to it, and when He found no fruit upon it, He said: Let no fruit grow on thee henceforward unto the age! And immediately the fig tree withered away.[^186] Now the fig tree signifies the Jewish synagogue, upon which the Savior found not the fitting fruit, but only the shadow of the Law; and this He took away from them, leaving it entirely destitute. And if anyone should say: Why did the soulless tree, which had not sinned, become dry after receiving a curse? Let him learn that the Jews, seeing Christ always doing good unto all, and having never brought anything painful or grievous upon anyone, supposed that He had power only to do good, but not to work harm. But the Master and Son, the Lover of mankind, would not show this upon a man, that the ungrateful people might indeed be convinced that He possesses sufficient power unto punishment also; yet since as God He desires not to punish man, He worked this chastisement upon a soulless and insensible nature. Together with this, there is also a certain ineffable teaching handed down to us from the ancient wise elders, as Saint Isidore of Pelusium says: that this was the tree of transgression, whose leaves the transgressors needed for a covering; therefore it was cursed by Christ in His love for mankind, since it had not suffered this then, that it might no longer bear fruit that was the cause of sin. And that sin is likened unto a fig is manifest: for it possesses the sweetness of sensual pleasure, the stickiness of guilt, and afterwards the hardening and prickling of the conscience. Nevertheless, by the Fathers, the narrative of the fig tree is placed here for the sake of compunction, just as that of Joseph is placed here because he bears the type of Christ. For the fig tree is every soul destitute of all spiritual fruit; wherein in the morning, after this present life, the Lord finding no rest in her, withers her with a curse and sends her into the eternal fire. And she stands as a withered pillar, striking fear into those who do not bring forth the fitting fruit of virtues. Through the prayers of the all-comely Joseph, O Christ our God, have mercy on us, now and ever and unto ages of ages. Amen.[^187]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The single-substance soul and undefiled body of the pious youths struck awe into the unwearied fire, nourished in abundant matter; and as the flame died away, an unceasing hymn of praise was sung: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all the ages![^188]
 
 *Troparion 1 (Acrostic: T):*
@@ -1428,9 +1428,9 @@ The single-substance soul and undefiled body of the pious youths struck awe into
 "Let the dominion over brethren be of an order opposite unto the Gentile rule; for tyranny, a self-chosen mind, is not My portion. Let him therefore who desires to be first among you be the last of all; and knowing Me as Lord, praise and exalt Me above all unto the ages!"
 
 *We praise, we bless, and we worship the Lord, singing and exalting Him above all unto the ages.*
-*And again the Heirmos: The single-substance soul... The "More honorable" is not sung.*
+*And again the Irmos: The single-substance soul... The "More honorable" is not sung.*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thou hast magnified, O Christ, the Theotokos who bore Thee, from whom, O our Creator, Thou wast clothed in a body of like passions with us, for the remission of our transgressions: blessing her, all generations magnify Thee![^190]
 
 *Troparion 1 (Acrostic: R):*
@@ -1439,7 +1439,7 @@ Thou hast magnified, O Christ, the Theotokos who bore Thee, from whom, O our Cre
 *Troparion 2 (Acrostic: A):*
 "Looking upon Me," Thou didst say, O Lord, unto Thy Disciples, "think not haughty thoughts, but condescend unto the humble; drink the cup that I drink, that in the Kingdom of the Father ye may be glorified with Me!"
 
-*And again the Heirmos: Thou hast magnified, O Christ...*
+*And again the Irmos: Thou hast magnified, O Christ...*
 *In place of "It is truly meet," a prostration to the earth.*
 
 *Exapostilarion (Chanted slowly and with melody, 3 times; by the Vanarkhist alone in the midst of the church; Glory... on the second; Both now... on the other; and thus we chant through the whole week):*
@@ -1549,7 +1549,7 @@ There was a certain man in the land of Uz, whose name was Job; and that man was 
 *The Priest having given the blessing, we say: Amen. The customary prayers. The Trisagion. After "Our Father," "Lord, have mercy" (12 times). "Come, let us worship..." (3 times), and the rest according to custom with Prostrations.*
 
 *The Triode: The composition of Lord Andrew of Crete.*[^202]
-*Tone 8. Ode 2. Heirmos:*
+*Tone 8. Ode 2. Irmos:*
 Give ear, O heaven, and I will speak, and I will praise Christ Who came in the flesh from the Virgin! Let us sing unto God Who willingly goes to suffer, and let us glorify His compassion!
 
 *Troparion 1:*
@@ -1579,7 +1579,7 @@ The heavenly chamber is adorned and made ready now for those who desire to enter
 *Troparion 9:*
 Remember the wise virgins, O my soul, remember, that with Christ thou mayest enter radiantly into the bridal chamber!
 
-*Another Heirmos, the same Tone:*
+*Another Irmos, the same Tone:*
 See, see that I am God, Who of old led Israel through the Red Sea, and saved him, and nourished him, and delivered him from the servitude of Pharaoh!
 
 *Troparion 10:*
@@ -1609,7 +1609,7 @@ Thou hast been revealed as a holy tabernacle, O Virgin Mother of God; for into t
 *Sessional Hymn, Tone 2, Podoben: "Compassion" (Милосе́рдїя):*
 Moved with compassion, O Christ our Benefactor, Thou comest willingly to Thy Passion, desiring by Thy suffering to deliver us from passions and from the condemnation in Hades: therefore we praise Thy venerable Passions, and we glorify Thy supreme condescension, O Savior![^205]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Who is borne upon the throne of glory by Angels and the heavens, and is unceasingly glorified as God: bless, praise, and exalt Him above all unto all the ages!
 
 *Troparion 1:*
@@ -1644,9 +1644,9 @@ One God is the Trinity: the Father hath not departed into sonship, nor hath the 
 Through the prayers of the Mother of God, O God, receive our supplications; send down Thy mercies upon all richly, and grant Thy peace unto Thy people!
 
 *We praise, we bless, and we worship the Lord, singing and exalting Him above all unto the ages.*
-*Then the Heirmos: Him Who is borne upon the throne of glory...*
+*Then the Irmos: Him Who is borne upon the throne of glory...*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Him Who was revealed on the Mountain unto the Lawgiver in the fire and the bush, for the salvation of us believers through the childbearing of the Ever-Virgin: with unceasing hymns we magnify![^207]
 
 *Troparion 1:*
@@ -1678,7 +1678,7 @@ Holy Unity, Trinity, one Godhead, and Trinity, Unity, O God, Tri-hypostatic Natu
 *Both now, Theotokion:*
 Receive Thy Mother, O Christ, in prayer, that by her intercessions Thou mayest grant peace unto the world, establish the scepters of kingdoms, and unite Thy Churches into one!
 
-*Ode 9. Heirmos: Him Who was revealed on the Mountain... Sing in full.*
+*Ode 9. Irmos: Him Who was revealed on the Mountain... Sing in full.*
 
 *It is truly meet. And a prostration to the ground. Trisagion. And after Our Father: Kontakion of the day: Lord, have mercy (40). Then: Lord of hosts, be with us. And the rest according to custom. And the Dismissal.*
 
@@ -1692,7 +1692,7 @@ Receive Thy Mother, O Christ, in prayer, that by her intercessions Thou mayest g
 
 *At the sixth hour of the night, the great semantron is struck.[^209] And having assembled, we chant Great Compline. The priest censes according to custom, and after the "Glory to God in the highest," we go forth into the narthex, and we chant the Stichera Idiomela of the feast, Tone 1. Glory, another: "Gabriel proclaimed." At the Aposticha, Stichera Idiomela of the feast (3), Tone 1, with their verses. Glory, another, the same tone: "Today is joy." At the blessing of the loaves: Troparion of the feast (3), and the reading of the feast.*
 
-*At Matins: At "God is the Lord," Troparion of the feast (3). And after the customary Kathismata, Sessional Hymns in the Triodion, and the reading of the day. After the 3rd Kathisma, Sessional Hymn of the feast, and the reading of the feast. Polyeleos and Sessional Hymn of the feast, and the reading of the feast. Songs of Ascent: 1st Antiphon of the 4th Tone. Prokeimenon: "Let every breath." Gospel of the feast. Psalm 50 with the Stichera of the feast. Canon of the feast with the Heirmos to 6; Katavasia of the feast, the Heirmos by both choirs together. Where there is the Two-Ode Canon in the Triodion, we chant the Canon of the feast with the Heirmos to 6, and the Two-Ode Canon to 8; and afterward the Heirmos in the Triodion, both choirs together. After Ode 3, Kontakion of the day and Ikos, and Sessional Hymn of the feast, and the reading of the feast. After Ode 6, Kontakion of the feast. At Ode 9, we do not chant "More honorable." Exapostilarion of the feast. Glory, of the day. Both now, of the feast. At the Praises, Stichera of the feast, Tone 1, to 4. Glory, Tone 2, of the day: "Slumbering in spiritual sloth." Both now, of the feast: "The mystery hidden from the ages." At the Aposticha, Stichera Idiomela of the day, with their verses. Glory, of the feast, Tone 8: "Let the heavens rejoice." Both now, of the day, Tone 6: "When Thou shalt come." Troparion of the feast. Litany, and 3 great prostrations. "Come, let us worship" (3). And the First Hour. At the First Hour, Troparion, and after "Our Father," Kontakion of the feast. At the end, 3 great prostrations with the prayer, and Dismissal, and the customary procession into the narthex.*
+*At Matins: At "God is the Lord," Troparion of the feast (3). And after the customary Kathismata, Sessional Hymns in the Triodion, and the reading of the day. After the 3rd Kathisma, Sessional Hymn of the feast, and the reading of the feast. Polyeleos and Sessional Hymn of the feast, and the reading of the feast. Songs of Ascent: 1st Antiphon of the 4th Tone. Prokeimenon: "Let every breath." Gospel of the feast. Psalm 50 with the Stichera of the feast. Canon of the feast with the Irmos to 6; Katavasia of the feast, the Irmos by both choirs together. Where there is the Two-Ode Canon in the Triodion, we chant the Canon of the feast with the Irmos to 6, and the Two-Ode Canon to 8; and afterward the Irmos in the Triodion, both choirs together. After Ode 3, Kontakion of the day and Ikos, and Sessional Hymn of the feast, and the reading of the feast. After Ode 6, Kontakion of the feast. At Ode 9, we do not chant "More honorable." Exapostilarion of the feast. Glory, of the day. Both now, of the feast. At the Praises, Stichera of the feast, Tone 1, to 4. Glory, Tone 2, of the day: "Slumbering in spiritual sloth." Both now, of the feast: "The mystery hidden from the ages." At the Aposticha, Stichera Idiomela of the day, with their verses. Glory, of the feast, Tone 8: "Let the heavens rejoice." Both now, of the day, Tone 6: "When Thou shalt come." Troparion of the feast. Litany, and 3 great prostrations. "Come, let us worship" (3). And the First Hour. At the First Hour, Troparion, and after "Our Father," Kontakion of the feast. At the end, 3 great prostrations with the prayer, and Dismissal, and the customary procession into the narthex.*
 
 *At the third hour of the day, the semantron is struck, and we make a procession outside the monastery. And having returned, we chant the Hours with the censer and the reading of the Four Gospels; and we say at the Hours the Troparion and Kontakion of the feast. At the Ninth Hour, without "It is meet" and without prostrations. The Beatitudes rapidly, without singing, and "Remember us," and the rest. Kontakion of the feast. "Lord, have mercy" (40), and 3 great prostrations. Then the prayer, and Dismissal.*
 
@@ -1737,9 +1737,9 @@ Bearing the victory of the blameless Master.[^216]
 
 *On Great and Holy Tuesday, we commemorate the Parable of the Ten Virgins:[^217] for as the Lord was ascending to Jerusalem and going forth unto His Passion, He spoke such parables unto His disciples, which parables He also directed toward the Jews. The Parable of the Ten Virgins He delivered turning it unto almsgiving, teaching together therewith that everyone must be ready before the end. For He had instructed them much concerning virginity and concerning eunuchs; and though virginity possesses great glory—for it is great in truth—yet lest anyone, fulfilling this one work alone, should neglect the others, and especially almsgiving, by which the lamp of virginity is illuminated, the Holy Gospel introduces this parable. And He names five Wise, because together with virginity they provided abundant and rich oil of almsgiving; and five Foolish, because they also possessed virginity, yet not equal almsgiving.[^218] On this account they are called foolish: for having accomplished the greater, they neglected the lesser, and differed in nothing from harlots; for while harlots were overcome in their bodies, these were overcome by their possessions. But as the night of this present life passed away, all the virgins slumbered—that is, they died; for death is called sleep. And while they were sleeping, a cry arose at midnight; and those who had abundantly supplied oil, the doors being opened, entered in together with the Bridegroom. But the foolish, having insufficient oil, sought oil after their sleep. And the wise, though desiring to give unto them, could not do so before entering, but answered, saying: "Lest there be not enough for us and you, go rather to them that sell—that is, unto the poor—and buy." But it was not easy, for after death this is impossible; as Abraham also showed concerning the Rich Man and Lazarus, saying: "There is a great gulf fixed, so that they who would pass from hence to you cannot." But the foolish, having arrived unenlightened, cry aloud thus, knocking at the gate: "Lord, Lord, open unto us!" But the Lord Himself through Himself gives that terrible answer, saying: "Depart, I know you not!" For how indeed shall ye behold the Bridegroom, not possessing the very mercy that is eternal? On account of this type, therefore, the Parable of the Ten Virgins was appointed by the God-bearing Fathers to be set here, instructing us ever to watch and to be ready for the meeting of the true Bridegroom through good deeds, and above all through almsgiving; for unknown is the day unknown is the day and the hour of the end: even as through Joseph chastity is commended, and through the fig tree spiritual fruit is ever brought forth. For he that visibly performs one single and greater work, yet neglects the others, and especially almsgiving, enters not with Christ into eternal rest, but turns back put to shame. For nothing is more sorrowful and full of shame than virginity overcome by possessions! But O Bridegroom Christ, unite us with the wise virgins, and number us among Thine elect flock, and have mercy upon us, now and ever and unto ages of ages. Amen.*
 
-*Then the Two-Ode Canon, whose acrostic is: TRITITE (that is: On the Third Day). The composition of the Lord Cosmas.[^219] The Heirmos twice, and the troparia to 6. The final Heirmos, both choirs together. Tone 2.*
+*Then the Two-Ode Canon, whose acrostic is: TRITITE (that is: On the Third Day). The composition of the Lord Cosmas.[^219] The Irmos twice, and the troparia to 6. The final Irmos, both choirs together. Tone 2.*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The three venerable children, not submitting unto the tyrant's decree, when cast into the furnace confessed God, singing: "Bless the Lord, all ye works of the Lord!"[^220]
 
 *Troparion 1:*
@@ -1753,9 +1753,9 @@ As many as have received the talent from God, an equally powerful grace: by the 
 
 *We praise, we bless, and we worship the Lord, singing and exalting Him above all unto the ages.*
 
-*And again both choirs sing the Heirmos: The three venerable children...*
+*And again both choirs sing the Irmos: The three venerable children...*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thou who hast contained in thy womb the uncontainable God, and hast brought forth joy unto the world: we sing of thee, O All-Holy Virgin![^221]
 
 *Troparion 1:*
@@ -1764,7 +1764,7 @@ Unto the disciples the Good One said: "Watch! For in what hour the Lord shall co
 *Troparion 2:*
 At Thy second and dreadful coming, O Master, number me with the sheep on Thy right hand, overlooking the multitude of my transgressions!
 
-*And again instead of "It is truly meet," the Heirmos: Thou who hast contained in thy womb...*
+*And again instead of "It is truly meet," the Irmos: Thou who hast contained in thy womb...*
 
 *Exapostilarion, Tone 3 (thrice):*
 Thy bridal chamber do I see adorned, O my Savior, and I have no wedding garment that I may enter therein; enlighten the vesture of my soul, O Giver of light, and save me![^222]
@@ -1861,7 +1861,7 @@ It came to pass on that day, when Job's sons and his daughters were eating and d
 
 *At Compline we chant the Triode, the composition of Sir Andrew of Crete, Tone 2.*
 
-*Ode 2. Heirmos:*
+*Ode 2. Irmos:*
 Make my barren mind fruitful, O God, as a cultivator of good things and a planter of blessings, through Thy tender mercy![^230]
 
 *Troparion 1:*
@@ -1894,7 +1894,7 @@ The Ewe that bare Thee, the Shepherd and the Lamb, ever prays, O Jesus God, for 
 *Sessional Hymn, Tone 1, Podoben: "The Angelic Choir" (Ли́къ А҆́гглскїй):*[^231]
 Behold, the deceitful council is truly gathered together, raging to condemn as a criminal the Lord Who sits on high as the Judge of all! Now Herod convens with Pilate; Annas together with Caiaphas question the One Longsuffering!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Unto Him Who prefigured thy virginity of old in the Bush unto Moses upon Mount Sinai: sing, all ye works of the Lord, and exalt Him above all unto the ages![^232]
 
 *Troparion 1:*
@@ -1926,9 +1926,9 @@ With the Father we glorify the Son and the Holy Spirit, the Holy Trinity in one 
 *Both now, Theotokion:*
 Through the prayers of Thy Most Pure Mother, O Christ, and of Thine Apostles, send down Thy mercies upon us richly, and grant Thy peace unto Thy people!
 
-*Then: We praise, we bless, and we worship the Lord... Heirmos: Unto Him Who prefigured thy virginity...*
+*Then: We praise, we bless, and we worship the Lord... Irmos: Unto Him Who prefigured thy virginity...*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Her who conceived in her womb according to the flesh beyond the laws of nature, the Word Who shone forth agelessly from the Father, the one Mother of God we faithfully magnify![^233]
 
 *Troparion 1:*
@@ -1961,7 +1961,7 @@ Unoriginate art Thou, O Father; uncreated, O Son; co-enthroned, O Spirit: one Tr
 *Both now, Theotokion:*
 O Mother of God, hope of those that ever honor thee: cease not praying Him that was born of thee, to deliver me from afflictions and all temptations!
 
-*Then the Heirmos: Her who conceived in her womb... And the rest as was indicated on folio 46 (see leaf p50).*
+*Then the Irmos: Her who conceived in her womb... And the rest as was indicated on folio 46 (see leaf p50).*
 
 ## Typikon for the Feast of the Annunciation on Great and Holy Wednesday[^235]
 
@@ -1971,7 +1971,7 @@ O Mother of God, hope of those that ever honor thee: cease not praying Him that 
 
 *At the sixth hour of the night, the bell is struck heavily, and the great iron semantron.[^236] And we chant Great Compline. The priest censes according to custom, and after "Glory to God in the highest," procession into the narthex, and we chant the Stichera of the feast. Glory, both now, of the feast, Tone 6: "Gabriel proclaimed." At the Aposticha, of the feast, Tone 1, with their verses. Glory, both now, of the feast, the same Tone: "Today is joy." At the blessing of the loaves: Troparion of the feast (3), and the reading of the feast.*
 
-*At Matins: At "God is the Lord," Troparion of the feast (3). And after the customary Kathismata, Sessional Hymns in the Triodion, and the reading of the day. After the 3rd Kathisma, Sessional Hymn of the feast, and the reading of the feast. Polyeleos, Sessional Hymn, and the reading of the feast. Songs of Ascent: 1st Antiphon of the 4th Tone. Prokeimenon: "Proclaim from day to day the salvation of our God." "Let every breath." Gospel of the feast. Psalm 50. Sticheron of the feast. Canon of the feast with the Heirmos to 14; Katavasia: the Heirmos by both choirs together. Where there is the Three-Ode Triode, we chant the Canon of the feast with the Heirmos to 6, and the Triode to 8; Katavasia: the Heirmos of the Triode by both choirs together. After Ode 3, Kontakion and Ikos of the day, Sessional Hymn and the reading of the feast: "Again joy." After Ode 6, Kontakion of the feast and Ikos. At Ode 9, we do not chant "More honorable." Exapostilarion of the feast. Glory, of the day. Both now, of the feast. At the Praises, Stichera of the feast to 4. Glory, of the day, Tone 6: "Today Christ comes." Both now, of the feast, Tone 6: "The mystery hidden from the ages." At the Aposticha, Stichera Idiomela of the day, with their customary verses: "We were filled," verse 6; and "Let the brightness": Glory, of the feast, Tone 8: "Let the heavens rejoice." Both now, of the day, the same Tone: "Lord, the woman fallen into many sins." And the rest as written before (see fols. 31 and 47)[^236].*
+*At Matins: At "God is the Lord," Troparion of the feast (3). And after the customary Kathismata, Sessional Hymns in the Triodion, and the reading of the day. After the 3rd Kathisma, Sessional Hymn of the feast, and the reading of the feast. Polyeleos, Sessional Hymn, and the reading of the feast. Songs of Ascent: 1st Antiphon of the 4th Tone. Prokeimenon: "Proclaim from day to day the salvation of our God." "Let every breath." Gospel of the feast. Psalm 50. Sticheron of the feast. Canon of the feast with the Irmos to 14; Katavasia: the Irmos by both choirs together. Where there is the Three-Ode Triode, we chant the Canon of the feast with the Irmos to 6, and the Triode to 8; Katavasia: the Irmos of the Triode by both choirs together. After Ode 3, Kontakion and Ikos of the day, Sessional Hymn and the reading of the feast: "Again joy." After Ode 6, Kontakion of the feast and Ikos. At Ode 9, we do not chant "More honorable." Exapostilarion of the feast. Glory, of the day. Both now, of the feast. At the Praises, Stichera of the feast to 4. Glory, of the day, Tone 6: "Today Christ comes." Both now, of the feast, Tone 6: "The mystery hidden from the ages." At the Aposticha, Stichera Idiomela of the day, with their customary verses: "We were filled," verse 6; and "Let the brightness": Glory, of the feast, Tone 8: "Let the heavens rejoice." Both now, of the day, the same Tone: "Lord, the woman fallen into many sins." And the rest as written before (see fols. 31 and 47)[^236].*
 
 *At the third hour of the day, the semantron is struck, and we make a procession outside the monastery, and having returned we chant the Hours with their Kathismata, and the reading of the Four Gospels. At the Hours, Troparion and Kontakion, and the reading of the feast. Likewise also the Ninth Hour, at which we say the Beatitudes, and "Remember us," with "Lord, have mercy," rapidly without singing; after "Our Father," Kontakion of the feast, "Lord, have mercy" (40), and 3 great prostrations, and the Prayer: "O Master, Lord Jesus Christ our God, Who art longsuffering..." Then the Priest: "Wisdom." Little "It is truly meet," Glory, both now, and Dismissal. And the mutual forgiveness to the ground (see below, fol. 93)[^236]. And resting, the Priest recites the Commemoration Book (*Pomiannyk*); then each one receives forgiveness from the other.*
 
@@ -1998,9 +1998,9 @@ The harlot in weeping cried aloud, O Merciful One, warmly wiping Thy most pure f
 
 *Then the Reading, and Psalm 50. Then the Two-Ode Canon.*
 
-*Two-Ode Canon. The Composition of Lord Cosmas. Its acrostic: ("ΤΕΤΡΑΔΙ ΨΑΛΛΩ"), that is: "On Wednesday I chant." The Heirmos twice, Troparia to 12. Afterward, the Heirmos by both choirs together.*[^242]
+*Two-Ode Canon. The Composition of Lord Cosmas. Its acrostic: ("ΤΕΤΡΑΔΙ ΨΑΛΛΩ"), that is: "On Wednesday I chant." The Irmos twice, Troparia to 12. Afterward, the Irmos by both choirs together.*[^242]
 
-*Tone 2. Ode 3. Heirmos:*
+*Tone 2. Ode 3. Irmos:*
 Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies: for my spirit hath rejoiced when singing unto Thee: There is none holy as our God, and none righteous besides Thee, O Lord!
 
 *Troparion 1:*
@@ -2051,7 +2051,7 @@ Now the God-inspired John, and with him also the divine Evangelist Mark, added t
 
 But Thou Who wast anointed with spiritual myrrh, O Christ God, deliver us from approaching passions and have mercy upon us, as the only Holy One and Lover of mankind! Amen.
 
-*Ode 8. Heirmos:*[^253]
+*Ode 8. Irmos:*[^253]
 The tyrant's decree having prevailed, the furnace was heated sevenfold of old, in which the Children were not burned, trampling down the king's command; but they cried aloud: All ye works of the Lord, bless ye the Lord, and exalt Him above all unto the ages!
 
 *Troparion 1:*
@@ -2063,9 +2063,9 @@ She that was guilty of sin washes with tears the feet of Him Who created her, an
 *Troparion 3:*
 Redemption is sacredly wrought for the woman of good disposition, from the saving bowels of compassion and the fountain of tears, wherein having washed herself through confession, she was not ashamed; but cried aloud: All ye works of the Lord, bless ye the Lord, and exalt Him above all unto the ages!
 
-*Then: We praise, we bless, and we worship the Lord, singing and exalting Him above all unto the ages. And again the Heirmos: The tyrant's decree having prevailed...*
+*Then: We praise, we bless, and we worship the Lord, singing and exalting Him above all unto the ages. And again the Irmos: The tyrant's decree having prevailed...*
 
-*Ode 9. Heirmos:*[^254]
+*Ode 9. Irmos:*[^254]
 With pure souls and undefiled lips, come, let us magnify the undefiled and most pure Mother of Emmanuel, through her bringing prayer unto Him that was born of her: Spare our souls, O Christ God, and save us!
 
 *Troparion 1:*
@@ -2077,7 +2077,7 @@ Having gone unto the lawless rulers, Judas says: "What will ye give me, and I wi
 *Troparion 3:*
 O ungodly one, blinded by the love of money, whence hast thou forgotten that the world is in no wise equal in value to a soul, as thou wast taught? For by despair thou hast brought judgment upon thyself, O running betrayer! Spare our souls, O Christ God, and save us!
 
-*Then the Heirmos: With pure souls and undefiled lips...*
+*Then the Irmos: With pure souls and undefiled lips...*
 
 *Exapostilarion (thrice):*[^255]
 I see Thy bridal chamber adorned, O my Savior, and I have no garment that I may enter therein; enlighten the vesture of my soul, O Giver of light, and save me!
@@ -2190,11 +2190,11 @@ In those days, when Moses was grown, he went out unto his brethren the children 
 *Reading from Job (Job 2:1–10):*
 Now there was a day when this came to pass, and the Angels of God came to present themselves before the Lord, and the Devil came also in the midst of them to present himself before the Lord. And the Lord said unto the Devil: Whence comest thou? And the Devil said before the Lord: From going to and fro in the earth, and from walking up and down in it, am I come. And the Lord said unto the Devil: Hast thou considered My servant Job, that there is none like him among those that are upon the earth, a man blameless, true, upright, God-fearing, eschewing every evil? And still he holds fast his integrity. But thou spokest of his possessions "to destroy his substance in vain. And the devil answering said unto the Lord: 'Skin for skin, and all that a man hath will he give for his life. Not so only, but put forth Thine hand, and touch his flesh and his bones: surely he will bless Thee to Thy face?' And the Lord said unto the devil: 'Behold, I deliver him unto thee, only keep his life.' And the devil went out from the presence of the Lord, and smote Job with sore boils from his feet unto his head. And Job took himself a potsherd to scrape away his sores, and sat upon a dunghill outside the city. (And when much time had passed,) his wife said unto him: 'How long wilt thou endure, saying: "Behold, I wait a little longer, looking for the hope of my salvation"? For behold, thy memorial is perished from the earth, the sons and daughters, the pangs and labors of my womb, for whom in vain I labored with sorrows! Thou Thyself sittest in the rot of worms, passing the night under the open sky, while I wander about and am a servant-maid, going from place to place and from house to house, waiting for the sun to go down, that I may rest from my labors and the griefs that now compass me about! But say some word against the Lord, and die!' But Job looked upon her and said: 'Why hast thou spoken as one of the foolish women? If we have received good things from the hand of the Lord, shall we not endure evil things?' In all these things that befell him, Job sinned not, neither with his lips, and he gave no folly unto God." (Job 2:3–10)[^265]
 
-*Then the Deacon: "Let my prayer be set forth..." The Gospel according to Matthew, pericopa 108 (Matt. 26:6–16). And the rest of the Presanctified Gifts; and after the Transfer of the Holy Gifts, three prostrations. And at "Blessed be the name of the Lord," three prostrations. And when we rise at the refectory, in place of "It is truly meet," we chant the Ninth Ode Heirmos of that day. After the Trisagion, the Kontakion in the Triodion. And straightway prostrations made in church cease: both great prostrations, until the bells ring for Matins of the radiant Resurrection of Christ.*[^266]
+*Then the Deacon: "Let my prayer be set forth..." The Gospel according to Matthew, pericopa 108 (Matt. 26:6–16). And the rest of the Presanctified Gifts; and after the Transfer of the Holy Gifts, three prostrations. And at "Blessed be the name of the Lord," three prostrations. And when we rise at the refectory, in place of "It is truly meet," we chant the Ninth Ode Irmos of that day. After the Trisagion, the Kontakion in the Triodion. And straightway prostrations made in church cease: both great prostrations, until the bells ring for Matins of the radiant Resurrection of Christ.*[^266]
 
 *At Compline, which we chant in the Narthex:*[^267]
 *Three-Ode Canon. The Composition of the Lord Andrew. Tone 6.*
-*Ode 4. Heirmos:*[^268]
+*Ode 4. Irmos:*[^268]
 The Prophet, having heard of Thy coming, O Lord, was afraid, that Thou wast about to be born of a Virgin and appear unto men, and he said: "I heard the report of Thee and was afraid: glory to Thy power!"
 
 *Troparion 1:*
@@ -2230,11 +2230,11 @@ Undivided in Essence, unconfused in Persons, I theologize Thee, the one Triune G
 *Both now. Theotokion:*
 A conception beyond speech, a birth-giving beyond nature is Thine, O Birthgiver of God! For both were from the Spirit and not of seed, concealed from the laws of nature, as incorrupt and beyond the nature of every childbearing: for God was the One born of thee, O Virgin!
 
-*And again the same Heirmos, both choirs together.*
+*And again the same Irmos, both choirs together.*
 *Sessional Hymn, Tone 4, Podoben: "Thou hast appeared today" (Ꙗ҆ви́лся є҆сѝ дне́сь):*[^269]
 Eating as with Thy disciples, Thou didst mystically reveal Thy holy decease, whereby we have been set free, who honor Thy precious Sufferings!
 
-*Ode 8. Heirmos:*[^270]
+*Ode 8. Irmos:*[^270]
 Him Whom the heavenly hosts glorify, and before Whom Cherubim and Seraphim tremble, let every breath and creation praise, bless, and supreme exalt unto the ages!
 
 *Troparion 1:*
@@ -2264,9 +2264,9 @@ I venerate one God in Essence, three Hypostases distinct, other yet not diverse:
 *Both now. Theotokion:*
 Deliver us, O Jesus our Savior, from the deceit of the evil one and from calamity: receive the Theotokos praying unceasingly; for She is Thy Mother, and She is able to entreat Thee!
 
-*We praise, we bless, we worship the Lord, chanting and supremely exalting Him unto the ages. And again the Heirmos: Him Whom the heavenly hosts glorify... and a prostration.*
+*We praise, we bless, we worship the Lord, chanting and supremely exalting Him unto the ages. And again the Irmos: Him Whom the heavenly hosts glorify... and a prostration.*
 
-*Ode 9. Heirmos:*[^271]
+*Ode 9. Irmos:*[^271]
 The ineffable birth-giving of a seedless conception, the uncorrupted childbearing of a mother who knew not man: for the birth of God renews nature! Therefore all generations right-believingly magnify thee as the Bride of God.
 
 *Troparion 1:*
@@ -2299,7 +2299,7 @@ Let us glorify the Father, let us supremely exalt the Son, let us faithfully wor
 *Both now. Theotokion:*
 The heavenly Bridal Chamber and ever-virgin Bride, thou alone hast appeared, having carried God and given birth without change unto Him Who was incarnate of thee! Therefore all generations right-believingly magnify thee as the Mother unwedded of God.
 
-*And again the Heirmos: The ineffable birth-giving of a seedless conception...*
+*And again the Irmos: The ineffable birth-giving of a seedless conception...*
 *And the rest of Small Compline according to custom. And the Dismissal. And three prostrations.*
 *Be it known that from this day forward we do not chant the Midnight Office in church, but in cells, until Saint Thomas Sunday.*[^272]
 
@@ -2311,8 +2311,8 @@ The heavenly Bridal Chamber and ever-virgin Bride, thou alone hast appeared, hav
 When the glorious disciples were illumined at the washing of the feet at supper, then Judas the ungodly, diseased with the love of money, was darkened, and unto the lawless judges he delivers Thee, the righteous Judge! Behold, O lover of possessions, him that for their sake acquired hanging; flee from the unsated soul that dared such things against the Teacher: O Lord, Who art good towards all, glory to Thee!
 
 *Then Psalm 50. We do not say: "Save, O God, Thy people."*
-*Canon. The Composition of the Lord Cosmas. Tone 6. The Heirmos on 6. And the Troparia on 4 or on 6, according to the quantity. The Canon whose acrostic is: (ΤΗΙ МАКРАІ ПЕМПТHI МАКРОН ΥΜΝΟΝ ΕΞΑΔΩ). Which is: On the Long Thursday I chant a long hymn.*[^275]
-*Ode 1. Heirmos:*[^276]
+*Canon. The Composition of the Lord Cosmas. Tone 6. The Irmos on 6. And the Troparia on 4 or on 6, according to the quantity. The Canon whose acrostic is: (ΤΗΙ МАКРАІ ПЕМПТHI МАКРОН ΥΜΝΟΝ ΕΞΑΔΩ). Which is: On the Long Thursday I chant a long hymn.*[^275]
+*Ode 1. Irmos:*[^276]
 
 The Red Sea was cut with a stroke, and the wave-nourished deep was dried up; the same becoming at once a passage for the unarmed, and a tomb for the fully-armed: and a God-pleasing hymn was sung: "Gloriously hath Christ our God been glorified!"
 
@@ -2325,9 +2325,9 @@ Leading Her companions into mystery, the Wisdom of God prepares a soul-nourishin
 *Troparion 3 (A):*
 Let all us faithful give ear unto the uncreated and essential Wisdom of God calling with a lofty proclamation: for She cries out: "Taste and understand that I am Christ; cry aloud: Gloriously hath Christ our God been glorified!"
 
-*At the end, again both choirs together chant the Heirmos as Katavasia.*
+*At the end, again both choirs together chant the Irmos as Katavasia.*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Being Lord of all and God the Creator, the Passionless One, having impoverished Himself, united the created unto Himself, and being Himself the Passover for which He was about to die, He offered Himself beforehand, crying: "Eat My Body, and be established in faith!"
 
 *Troparion 1 (R):*
@@ -2345,7 +2345,7 @@ Humbling Thyself out of compassion, Thou didst wash the feet of Thy disciples, O
 *Both now, Tone 4, Podoben: "Thou hast appeared today" (Ꙗ҆ви́лся є҆сѝ дне́сь):*
 Eating, O Master, with Thy disciples, Thou didst mystically show forth Thy most pure slaughter, whereby we have been delivered from corruption, who honor Thy precious Sufferings!
 
-*Ode 4. Heirmos:*[^278]
+*Ode 4. Irmos:*[^278]
 Foreseeing the ineffable depth of Thy mystery, O Christ, the Prophet proclaimed: "Thou hast set a firm love of Thy strength, O merciful Father: for Thou hast sent Thine Only-begotten Son, O Good One, as a cleansing into the world!"
 
 *Troparion 1 (E):*
@@ -2357,7 +2357,7 @@ Partaking of the Cup, Thou didst cry unto the disciples, O Immortal One: "I will
 *Troparion 3 (P):*
 "In My Kingdom," Thou didst say unto Thy friends, O Christ, "a new drink beyond speech shall ye drink: for as God with you who are gods with you who are gods will I be," Thou didst say: "for the Father hath now sent Me, His Only-begotten, as a cleansing into the world!"
 
-*Ode 5. Heirmos:*[^279]
+*Ode 5. Irmos:*[^279]
 Bound with the bond of love, the Apostles, having offered themselves unto Christ Who rules over all, had their beautiful feet washed, preaching good tidings of peace unto all!
 
 *Troparion 1 (I):*
@@ -2366,7 +2366,7 @@ Holding the uncontainable water and that which is suspended high in the air, bri
 *Troparion 2 (M):*
 The Master shows unto the disciples an example of humility: He Who covers the heaven with clouds girds Himself with a towel, and bows His knees to wash the feet of His servants, He in Whose hand is the breath of all existing things!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The lowest abyss of sins hath compassed me about, and no longer enduring the tempest, like Jonah unto the Master I cry aloud: "Lead me up from corruption!"
 
 *Troparion 1 (K):*
@@ -2413,7 +2413,7 @@ Having therefore seized Jesus bound, they lead Him unto the courtyard of the Hig
 And when morning was already come, from Annas they lead Christ unto the High Priest Caiaphas, where He also received spitting, and false witnesses were summoned; and at daybreak Caiaphas sends Him unto Pilate. And they that brought Him, it says, entered not into the Praetorium, that they might not be defiled, but that they might eat the Passover. It is gathered therefore that the High Priests and Pharisees then acted contrary to the Law, having transferred the Passover. For as the divine Chrysostom says: on that night it was proper for them to eat it, but for the sake of murdering Christ they transferred it; and that it was then necessary for them to eat, Christ showed, having eaten before the night of the supper, then mystically having taught the more perfect things, or as was proper in the legal type, even as it was said to be truly. For John says before the Feast of the Passover, on account of these things having happened on Thursday and its night.[^287]
 And we celebrate the commemoration of the dread and ineffable deeds, performing it with fear. By Thine ineffable compassion, O Christ our God, have mercy on us, now and ever, and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:*[^288]
+*Ode 7. Irmos:*[^288]
 The Children in Babylon feared not the fiery furnace, but cast into the midst of the flame, being refreshed with dew they sang: "Blessed art Thou, O Lord God of our fathers!"
 
 *Troparion 1 (N):*
@@ -2425,7 +2425,7 @@ Unto you, His friends, Christ cried: "One of you shall betray Me!" Forgetting gl
 *Troparion 3 (M):*
 "He that with Me dips his hand into the dish with boldness, for him indeed it were good if he had never entered the gate of life!" This one He revealed who was the betrayer: "O God of our fathers!"
 
-*Ode 8. Heirmos:*[^289]
+*Ode 8. Irmos:*[^289]
 According to ancestral laws the most blessed youths in Babylon, receiving danger, disregarded the senseless command of the ruler, and gathered together in the unconsuming fire, they cried a worthy hymn unto the Sovereign: "Praise the Lord, all ye works, and supreme exalt Him unto all the ages!"
 
 *Troparion 1 (O):*
@@ -2437,7 +2437,7 @@ Wickedly-named Iscariot, having willingly forgotten the legal friendship, having
 *Troparion 3 (E):*
 The dishonorable one received the Body that looses transgressions and the Divine Blood poured out for the world; but he was not ashamed to drink what he was selling for a price, nor did he shrink from malice, nor understand to cry aloud: "Sing unto the Lord, all ye works, and supreme exalt Him unto all the ages!"
 
-*Ode 9. Heirmos:*[^290]
+*Ode 9. Irmos:*[^290]
 Come, O faithful, with exalted minds let us partake of the Master's hospitality and the immortal Table in the Upper Room, having learned the lofty word from the Word, Whom we magnify!
 
 *Troparion 1 (A):*
@@ -2509,7 +2509,7 @@ Righteous art Thou, O Lord, when I plead with Thee; yet let me speak judgments w
 *It is necessary to know that if the Annunciation of the Most Holy Theotokos falls on Great and Holy Thursday:*
 *On Wednesday evening, at Vespers, we do not say "Master, Master," and we make no prostrations. At "Lord, I Call," Stichera Idiomela of the day, 5; and of the Feast, 5. Glory of the day, Tone 4: "Today Christ comes..." Both now, of the Feast, the same tone: "He was sent..." Entrance with the Gospel. Prokeimenon and Reading of the day, and of the Feast, 3. "Let my prayer be set forth," and 3 prostrations. Gospel of the day, and the rest of the Liturgy of the Presanctified Gifts. And after "Now the powers," 3 prostrations; and at "Blessed be the name of the Lord," 3 prostrations. At the table we drink wine and eat cooked food without oil.*
 *At the 6th hour of the night, they strike the great semantron and all the heavy bells. And having gathered in church, we chant Great Compline. The Priest says "O Master" according to custom. And after "Glory to God in the highest," the Procession into the Narthex, and we chant the Stichera Idiomela of the Feast, Tone 1. Glory, both now, Tone 2: "Gabriel proclaims good tidings..." At the Aposticha, of the Feast, Tone 1, with their verses. Glory, both now, of the Feast, the same tone: "Today is joy..." At the Blessing of Loaves: Troparion of the Feast, twice; and the Reading of the Feast.*
-*At Matins, at "God is the Lord," Troparion of the Feast, twice. Glory, both now: "When the glorious disciples..." Then the Polyeleos, and Sessional Hymn, and Reading of the Feast. The 1st Antiphon of the 4th Tone. Prokeimenon: "Let every breath..." Gospel of the Feast. Psalm 50. Sticheron of the Feast. Canon of the Feast with the Heirmos on 8, and of the day with the Heirmos on 8. Katavasia: the Heirmos of the day, which is in the Triode, both choirs together. After Ode 3: Kontakion of the day, and Ikos, and Sessional Hymn, Tone... Both now, of the Feast, and the Reading. After Ode 6: Kontakion of the Feast, and Ikos, and we read the Prologue and the Synaxarion. At Ode 9, we do not chant "More honorable": Exapostilarion of the Feast. Glory, of the day; Both now, of the Feast. At the Praises, Stichera of the Feast, Tone 1, on 4. Glory, of the Feast, Tone 2: "That which from the ages..." Both now, of the day, the same tone: "He Whom Isaiah proclaimed as the Lamb..." At the Aposticha, Stichera of the day, with their verses. Glory of the day, Tone 8: "Thy character is filled with malice..." Both now, of the Feast, the same tone: "Let the heavens rejoice..." After "It is good to give thanks," and after "Our Father," Troparion of the day. Glory, both now, of the Feast, and Litany. Then the First Hour: "Come, let us worship..." at which we say the Troparion, and the Prophecy of the day, and the Catechesis of the Feast, and the Dismissal.*
+*At Matins, at "God is the Lord," Troparion of the Feast, twice. Glory, both now: "When the glorious disciples..." Then the Polyeleos, and Sessional Hymn, and Reading of the Feast. The 1st Antiphon of the 4th Tone. Prokeimenon: "Let every breath..." Gospel of the Feast. Psalm 50. Sticheron of the Feast. Canon of the Feast with the Irmos on 8, and of the day with the Irmos on 8. Katavasia: the Irmos of the day, which is in the Triode, both choirs together. After Ode 3: Kontakion of the day, and Ikos, and Sessional Hymn, Tone... Both now, of the Feast, and the Reading. After Ode 6: Kontakion of the Feast, and Ikos, and we read the Prologue and the Synaxarion. At Ode 9, we do not chant "More honorable": Exapostilarion of the Feast. Glory, of the day; Both now, of the Feast. At the Praises, Stichera of the Feast, Tone 1, on 4. Glory, of the Feast, Tone 2: "That which from the ages..." Both now, of the day, the same tone: "He Whom Isaiah proclaimed as the Lamb..." At the Aposticha, Stichera of the day, with their verses. Glory of the day, Tone 8: "Thy character is filled with malice..." Both now, of the Feast, the same tone: "Let the heavens rejoice..." After "It is good to give thanks," and after "Our Father," Troparion of the day. Glory, both now, of the Feast, and Litany. Then the First Hour: "Come, let us worship..." at which we say the Troparion, and the Prophecy of the day, and the Catechesis of the Feast, and the Dismissal.*
 *At the 5th hour of the day, they strike the great semantron, and there is a Litiya and a procession outside the monastery. And having returned, we chant the Hours in the Narthex: the Third, Sixth, and Ninth, at which we say the Troparion of the Feast. Glory, of the day; Both now, Theotokion of the Hours. After "Our Father," we alternate the Kontakia. At the Ninth Hour, quickly the Beatitudes, which is: "Remember us," and the rest of the Litiya for the day. After "Our Father," Kontakion of the Feast, "Lord, have mercy" 40 times, Prayer "All-Holy Trinity," and Dismissal. "Blessed be the Lord" we do not say.*
 *At Vespers, they strike the great bell and all the heavy bells at the 5th hour. And we chant at "Lord, I Call," Stichera Idiomela of the day, 5; and of the Feast, 5. Glory of the day, Tone 6: "Offspring of vipers..." Both now, of the Feast, the same tone: "He was sent..." Entrance with the Gospel. "O gladsome Light." Prokeimenon and Readings of the day, and of the Feast, 5. Little Litany. Then the Trisagion. Prokeimenon of the day and of the Feast. Epistle of the day and of the Feast. Gospel of the day and of the Feast. And the rest of the Liturgy of Saint Basil the Great. In place of the Cherubic Hymn, we chant the Kontakion, Tone 6: "Of Thy Mystical Supper..." thrice. We chant the same also in place of the Communion Hymn, once; and when Communion takes place; and in place of "Let our mouths be filled..." After the Ambo Prayer, the Footwashing takes place according to their order. Afterwards: "Blessed be the name of the Lord," thrice; then "I will bless the Lord." The Priest gives antidoron and the usual blessing unto the brethren, and the Dismissal takes place.*
 *At the table, we do not dispense for fish, but only for oil and wine.*
@@ -2571,7 +2571,7 @@ Of Thy Mystical Supper, O Son of God, receive me today as a communicant: for I w
 *The Priest comes forth vested outside the great doors of the church, holding in his hands the ewer. Preceding him go the candlelighters with candlesticks, and the large basin prepared by the Paraecclesiarch, and the twelve appointed brethren who are to have their feet washed by the Superior: among whom it is fitting that the Doorkeeper and the Economos be included.*
 
 *We also go forth, all of us with the Priest, chanting Psalm 50.*[^309]
-*We chant, Tone 6, Ode 5. Heirmos:*
+*We chant, Tone 6, Ode 5. Irmos:*
 Bound with the bond of love, the Apostles, having cast themselves unto Christ Who reigns over all, had their beautiful feet washed, proclaiming peace unto all!
 
 *Troparia:*
@@ -2699,7 +2699,7 @@ Having washed their feet and having been purified by the communion of the Divine
 ## Great and Holy Thursday: Small Compline
 
 *On the same Great Thursday at Compline, we chant the Three-Ode Canon (Triode), the composition of the Lord Andrew of Crete, Tone 8:*
-*Ode 5. Heirmos:*[^315]
+*Ode 5. Irmos:*[^315]
 Dispel the darkness of my soul, O Christ God, Giver of light, Who didst drive away the primordial darkness of the abyss, and grant me the light of Thy commandments, that rising early I may glorify Thee!
 
 *Troparia:*
@@ -2721,7 +2721,7 @@ God is crowned with thorns, He Who adorned all the earth with flowers; He receiv
 *Both now, Tone 8:*
 Let John cry aloud, declaring through divine teachings Thine Incarnation: THE WORD BECAME FLESH of the Virgin without change, and remained God by nature as He was, not departing from His Father's bosom!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 He Who covers His upper chambers with waters, Who set the sand as a bound for the sea, and Who upholds all things: Thee the sun sings, Thee the moon glorifies, unto Thee all creation offers a hymn, as the Creator of all unto the ages!
 
 *Troparia:*
@@ -2748,7 +2748,7 @@ O ineffable emptying! O unutterable counsel! For being fire, Thou didst wash the
 *Both now and ever and unto ages of ages. Amen.*
 O new tidings! God is the Son of a woman who knew not wedlock; the Mother is unwedded, and the Child is God! O fearful hearing! O dread Conception! O incorrupt birthgiving of the Virgin! Truly all things are beyond the mind, and higher than vision!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Blessed is the Lord God of Israel, Who raised up a Horn of salvation for us in the house of David His servant; wherein the Dayspring from on high visited us, and guided our feet into the way of peace.
 
 *Troparia:*
@@ -2999,7 +2999,7 @@ Let us, the faithful, all with one accord pray worthily to glorify the Father an
 *Both now, Theotokion:*
 Thy Mother, O Christ, who bare Thee in the flesh without seed, and truly remained an incorrupt Virgin even after birthgiving: her we bring unto Thee in prayer, O most merciful Master, that forgiveness of sins may ever be granted unto those who cry: "Remember us also, O Savior, in Thy Kingdom!"
 
-*Prokimenon, Tone 4:*[^332]
+*Prokeimenon, Tone 4:*[^332]
 They parted My garments among them, and upon My vesture did they cast lots. (Ps. 21:19 [LXX])
 *Verse:* O God, My God, give ear unto Me: why hast Thou forsaken Me? (Ps. 21:2 [LXX])
 
@@ -3009,8 +3009,8 @@ They parted My garments among them, and upon My vesture did they cast lots. (Ps.
 *Then the Eighth Gospel from Luke, pericopa 111 (Luke 23:32–49):* At that time, there were also two other malefactors led with Jesus... *Ending:* ...and the women that followed Him from Galilee, beholding these things.
 
 *Canon Triode. The work of Lord Cosmas.*[^333]
-*Heirmos (twice). Troparia to 12. And at the end, the Heirmos chanted together by both choirs. The Acrostic or marginal verse of the Triode is:* PRO SABBATON TE, *which is:* Before the Sabbath.
-*Tone 6. Ode 5. Heirmos:*
+*Irmos (twice). Troparia to 12. And at the end, the Irmos chanted together by both choirs. The Acrostic or marginal verse of the Triode is:* PRO SABBATON TE, *which is:* Before the Sabbath.
+*Tone 6. Ode 5. Irmos:*
 Early in the morning unto Thee do I rise, O Word of God, Who for Thy tender mercy didst give Thyself changelessly unto fallen man, and even unto Thy Passions didst bow Thyself impassibly: grant me peace, O Lover of mankind!
 
 *Troparia:*
@@ -3055,7 +3055,7 @@ Saying: "Remember me!"
 
 *By Thine exceeding and unsearchable compassions for our sake, O Christ our God, have mercy on us, now and ever and unto ages of ages. Amen.*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The godly Children exposed the body of god-opposing malice; but the lawless assembly raging against Christ counsels vain things, plotting to slay Him Who holds life in His palm, Whom all creation blesses, glorifying Him unto the ages![^341]
 
 *Troparia:*
@@ -3067,7 +3067,7 @@ The godly Children exposed the body of god-opposing malice; but the lawless asse
 
 "Thou refusest now to be subdued, Simon Peter, yet shalt thou quickly do as it was spoken: for a maidservant coming unto thee shall terrify thee," the Lord said; "yet weeping bitterly, thou shalt find Me merciful, Whom all creation blesses, glorifying Him unto the ages!"
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 More honorable than the Cherubim, and beyond compare more glorious than the Seraphim, who without corruption gavest birth to God the Word, very Theotokos, thee do we magnify![^342]
 
 *Troparia:*
@@ -3079,7 +3079,7 @@ The priests and scribes delivered the Life granted unto the nations to be slain,
 
 Like many dogs they compassed Thee, and struck Thy cheek, O King, with buffeting; they questioned Thee and bare false witness against Thee; and having endured all, Thou didst save all!
 
-*Then the Heirmos:* More honorable than the Cherubim...
+*Then the Irmos:* More honorable than the Cherubim...
 
 *Exapostilarion (thrice):*
 The Wise Thief didst Thou make worthy of Paradise in a single hour, O Lord: and me also enlighten by the Tree of the Cross, and save me!
@@ -3227,7 +3227,7 @@ As a sheep led to the slaughter wast Thou, O Christ the King, and as a blameless
 When the transgressors seized Thee, enduring it Thou didst cry, O Lord: "Though ye strike the Shepherd and scatter the twelve sheep, My disciples, yet could I summon more than twelve legions of angels; but I long-suffered, that the secret and hidden things which I revealed unto you by My Prophets might be fulfilled: Lord, glory to Thee!"
 *Both now:* The same Sticheron.
 
-*Then the Prokimenon, Tone 4:* His heart gathered iniquity to itself. (Ps. 40:7 [LXX])
+*Then the Prokeimenon, Tone 4:* His heart gathered iniquity to itself. (Ps. 40:7 [LXX])
 *Verse:* Blessed is he that considers the poor and needy. (Ps. 40:2 [LXX])
 
 *Reading from the Prophecy of Zechariah (Zech. 11:10–14; 12:10; 13:7; 14:6–11):*[^351]
@@ -3365,7 +3365,7 @@ As Thou didst hang upon the Cross, O Lord, Thou didst cry aloud: "For what deed 
 *Both now and ever, and unto ages of ages. Amen.*
 The same Sticheron.
 
-*Then the Prokimenon, Tone 4:* For I am ready for scourges, and my sorrow is continually before me. (Ps. 37:18 [LXX])
+*Then the Prokeimenon, Tone 4:* For I am ready for scourges, and my sorrow is continually before me. (Ps. 37:18 [LXX])
 *Verse:* O Lord, rebuke me not in Thine anger, neither chasten me in Thy wrath. (Ps. 37:2 [LXX])
 
 *Reading from the Prophecy of Isaiah, Chapter 50 (Isaiah 50:4–11):*[^363]
@@ -3483,7 +3483,7 @@ Come, ye Christ-bearing peoples, let us behold what Judas the traitor plotted wi
 *Both now and ever, and unto ages of ages. Amen.*
 The same Sticheron.
 
-*Then the Prokimenon, Tone 4:* O Lord our Lord, how marvelous is Thy name in all the earth! (Ps. 8:2, 10 [LXX])
+*Then the Prokeimenon, Tone 4:* O Lord our Lord, how marvelous is Thy name in all the earth! (Ps. 8:2, 10 [LXX])
 *Verse:* For Thy magnificence is lifted up above the heavens. (Ps. 8:2 [LXX])
 
 *Reading from the Prophecy of Isaiah (Isaiah 52:13–54:1):*[^371]
@@ -3604,7 +3604,7 @@ Show us also Thy glorious Resurrection!
 *Both now and ever, and unto ages of ages. Amen.*
 The same Sticheron.
 
-*Then the Prokimenon, Psalm 13, Tone 4:* The fool hath said in his heart: There is no God. (Ps. 13:1 [LXX])
+*Then the Prokeimenon, Psalm 13, Tone 4:* The fool hath said in his heart: There is no God. (Ps. 13:1 [LXX])
 *Verse:* There is none that does good, no, not one. (Ps. 13:1 [LXX])
 
 *Reading from the Prophecy of Jeremiah, and Paremia (Jer. 11:18–23; 12:1–5, 9–11, 14–15):*
@@ -3638,7 +3638,7 @@ Brethren having therefore boldness to enter into the holies by the blood of Jesu
 
 *On Thursday evening, at "Lord, I have cried": Stichera to 10: of the day, 5; and of the Feast, 5. Glory to the Father, and to the Son, and to the Holy Spirit: of the day, Tone 6: "The gathering of the iniquitous..."; Both now and ever, and unto ages of ages. Amen: of the Feast, the same Tone: "The Archangel Gabriel was sent...". Entrance with the Gospel. "O Gladsome Light". Prokeimenon and Readings of the day, and of the Feast, 3 readings. Little Litany. Exclamation, and Trisagion. Prokeimenon, Epistle, Alleluia, and Gospel of the day. And the rest of the Divine Liturgy of Saint Basil the Great, as indicated previously. At the refectory, we partake of oil and wine.*
 
-*At the sixth hour of the night, they strike the great bell and all the heavy bells, and we begin Matins. At "God is the Lord": Troparion of the Feast (twice). Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: "When the glorious disciples...". After this, the Little Litany. And immediately the Priest says: "That we may be accounted worthy to hear the Holy Gospel...", the 1st Gospel. Then the Antiphons and the Gospels of the Holy Passions according to their order. At the conclusion of the Antiphons, the Exclamation: "He Who for our sake was crucified...". Then the appointed Gospel, the 6th. Then the Beatitudes with 6 verses, and the Prokeimenon of the Holy Passions, Tone 4: "They parted My garments among them...". The 7th Gospel, and the Reading of the day. After this, the Polyeleos and the Megalynarion, and the Reading of the Feast. Gradual Hymns: the 1st Antiphon of the 4th Tone. Prokeimenon: "Let every breath praise the Lord". The Gospel of the Feast: from Luke, pericopa 4: "Mary arose...". After this, the 8th Passion Gospel is read immediately in course. Then Psalm 50, and the Sticheron of the Feast. Priest, the Prayer: "Save, O God, Thy people..."; and we: "Lord, have mercy" (12 times). The Priest chants the Exclamation: "Through the mercy and compassions...". Canon of the Feast with the Heirmos to 14; Katavasia of the Feast, both choirs together. Where there is the Triodion, with the Heirmos to 8; afterwards the Katavasia is the Heirmos of the Triodion, both choirs together. After Ode 3, Sessional Hymn: Reading of the Feast, "Again joy...". After Ode 6, Kontakion of the Feast and Ikos, and the Reading of the day. At Ode 9, we chant "More honorable than the Cherubim...". Exapostilarion of the Feast. Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: of the Feast. Then the 9th Passion Gospel. At the Praises, Stichera Idiomela of the Holy Passions. Glory to the Father, and to the Son, and to the Holy Spirit, Tone 8: "A reed is dipped in vinegar..."; Both now and ever, and unto ages of ages. Amen: of the Feast, the same Tone: "Let the heavens rejoice...". Then the 10th Gospel. After this, the Great Doxology. Then the Priest: "Let us complete our morning prayer...", and the Exclamation. After this, the 11th Gospel. At the Aposticha, Stichera Prosomoia, Tone 4. Glory to the Father, and to the Son, and to the Holy Spirit: of the day, Tone 6: "They stripped Me of My garments..."; Both now and ever, and unto ages of ages. Amen: of the Feast: "The Angel, seeing...". Then the 12th Gospel. After this: "It is good to give praise...". After Our Father: Troparion, Tone 4: "Today is the fountainhead of our salvation...". Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: of the Feast. Litany, Wisdom, and the Dismissal. And the First Hour we sing as appointed on Great Friday; there is said at it the Troparion of the Feast and of the day, and the Kontakion of the Feast.*
+*At the sixth hour of the night, they strike the great bell and all the heavy bells, and we begin Matins. At "God is the Lord": Troparion of the Feast (twice). Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: "When the glorious disciples...". After this, the Little Litany. And immediately the Priest says: "That we may be accounted worthy to hear the Holy Gospel...", the 1st Gospel. Then the Antiphons and the Gospels of the Holy Passions according to their order. At the conclusion of the Antiphons, the Exclamation: "He Who for our sake was crucified...". Then the appointed Gospel, the 6th. Then the Beatitudes with 6 verses, and the Prokeimenon of the Holy Passions, Tone 4: "They parted My garments among them...". The 7th Gospel, and the Reading of the day. After this, the Polyeleos and the Megalynarion, and the Reading of the Feast. Gradual Hymns: the 1st Antiphon of the 4th Tone. Prokeimenon: "Let every breath praise the Lord". The Gospel of the Feast: from Luke, pericopa 4: "Mary arose...". After this, the 8th Passion Gospel is read immediately in course. Then Psalm 50, and the Sticheron of the Feast. Priest, the Prayer: "Save, O God, Thy people..."; and we: "Lord, have mercy" (12 times). The Priest chants the Exclamation: "Through the mercy and compassions...". Canon of the Feast with the Irmos to 14; Katavasia of the Feast, both choirs together. Where there is the Triodion, with the Irmos to 8; afterwards the Katavasia is the Irmos of the Triodion, both choirs together. After Ode 3, Sessional Hymn: Reading of the Feast, "Again joy...". After Ode 6, Kontakion of the Feast and Ikos, and the Reading of the day. At Ode 9, we chant "More honorable than the Cherubim...". Exapostilarion of the Feast. Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: of the Feast. Then the 9th Passion Gospel. At the Praises, Stichera Idiomela of the Holy Passions. Glory to the Father, and to the Son, and to the Holy Spirit, Tone 8: "A reed is dipped in vinegar..."; Both now and ever, and unto ages of ages. Amen: of the Feast, the same Tone: "Let the heavens rejoice...". Then the 10th Gospel. After this, the Great Doxology. Then the Priest: "Let us complete our morning prayer...", and the Exclamation. After this, the 11th Gospel. At the Aposticha, Stichera Prosomoia, Tone 4. Glory to the Father, and to the Son, and to the Holy Spirit: of the day, Tone 6: "They stripped Me of My garments..."; Both now and ever, and unto ages of ages. Amen: of the Feast: "The Angel, seeing...". Then the 12th Gospel. After this: "It is good to give praise...". After Our Father: Troparion, Tone 4: "Today is the fountainhead of our salvation...". Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: of the Feast. Litany, Wisdom, and the Dismissal. And the First Hour we sing as appointed on Great Friday; there is said at it the Troparion of the Feast and of the day, and the Kontakion of the Feast.*
 
 *At the 5th hour of the day, they strike the small semantron, and we make a Litiya outside the monastery. And having returned, we sing the Third Hour, the Sixth, and the Ninth, with their Troparia, and with the Paremias, and with the Epistles, with the Gospels, and with the rest of their service. Likewise the Troparia are sung: that of the day and that of the Feast. The Kontakia of the day: "He Who for our sake was crucified...". At the Ninth Hour, after the Trisagion, the Reading of the day; then: "Cast us not off..."; after Our Father, Kontakion of the day: "He Who for our sake was crucified...", "Lord, have mercy" (40 times), and the Prayer: "O Master, Lord Jesus Christ...". Then the Beatitudes: "In Thy Kingdom remember us, O Lord, when Thou comest...". Rapidly all the chants: "Remember us, O Lord...", "The heavenly choir...", "I believe in one God...", "Forgive, remit...". After Our Father:*
 
@@ -3654,7 +3654,7 @@ Brethren having therefore boldness to enter into the holies by the blood of Jesu
 
 *Chapter 101. If the commemoration of the holy Great-Martyr George coincides with one of the days of Bright Week: If the Superior wishes to sing Great Vespers, let it be sung as appointed in the Order of the Church Assembly, or in the Chapter on the Annunciation of the Most Holy Theotokos. On Bright Monday we sing Small Vespers. Then at Great Vespers, Stichera to 10: Resurrectional, 3; and 1 Eastern; and to the Saint, 6. If not, in the evening at "Lord, I have cried": Resurrectional Stichera, 3; and to the Saint, 3. Glory to the Father, and to the Son, and to the Holy Spirit, Tone 6: "A name worthy of thy deeds..."; Both now and ever, and unto ages of ages. Amen: Theotokion, Tone 1. Entrance. "O Gladsome Light". Prokeimenon of the day, and 3 Readings for the Saint. At the Aposticha, a Resurrectional Sticheron, one from the Octoechos; then the Paschal Stichera with their verses. Glory to the Father, and to the Son, and to the Holy Spirit, Tone 4: "O spiritual adamant..."; Both now and ever, and unto ages of ages. Amen, Tone 5: "This is the day of Resurrection...". "Christ is risen from the dead" (thrice). Glory to the Father, and to the Son, and to the Holy Spirit: Troparion of the Saint; Both now and ever, and unto ages of ages. Amen: Theotokion, Tone 1. Priest: Wisdom. And the Dismissal.*
 
-*AT MATINS. After "Christ is risen from the dead" and the four verses: Glory to the Father, and to the Son, and to the Holy Spirit: Troparion of the Saint; Both now and ever, and unto ages of ages. Amen: Theotokion, Tone 1. Then the usual Litanies, and after these the Polyeleos. Then the Sessional Hymn to the Saint. Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: Theotokion, the Tone, and the Reading of the day. Gradual Hymns: the 1st Antiphon of the 4th Tone. Prokeimenon of the Saint: "Let every breath praise the Lord". The Gospel of the Saint. "Having beheld the Resurrection of Christ" (thrice). Psalm 50 is not said. Glory to the Father, and to the Son, and to the Holy Spirit: "Through the prayers of the Passion-bearer..."; Both now and ever, and unto ages of ages. Amen: "Through the prayers of the Theotokos...". Then the Sticheron of the Saint, Tone 6: "Today the whole universe...". Then the Priest says: "Save, O God, Thy people..."; and we: "Lord, have mercy" (12 times). Exclamation. Canon of Pascha with the Heirmos to 8, and to the Saint to 6; Katavasia: the Heirmos of the day of Resurrection. After Ode 3, Kontakion of Pascha and Ikos, and Sessional Hymn to the Saint. After Ode 6, Kontakion to the Saint and Ikos, and the Reading. At Ode 9, we chant "More honorable than the Cherubim...". Exapostilarion of Pascha. Glory to the Father, and to the Son, and to the Holy Spirit: to the Saint; Both now and ever, and unto ages of ages. Amen: of Pascha. At the Praises, Resurrectional Stichera, 3; and to the Saint, 3. Then the verse: "Let God arise...", and the Paschal Stichera with their verses. Glory to the Father, and to the Son, and to the Holy Spirit: to the Saint, Tone 2: "Let the right hand be raised..."; Both now and ever, and unto ages of ages. Amen, Tone 5: "This is the day of Resurrection...". "Christ is risen from the dead" (thrice). Glory to the Father, and to the Son, and to the Holy Spirit: Troparion of the Saint; Both now and ever, and unto ages of ages. Amen: Theotokion, of the same Tone. Litanies, and Dismissal. The Litiya is outside the monastery. The Hours we sing of Pascha according to custom.*
+*AT MATINS. After "Christ is risen from the dead" and the four verses: Glory to the Father, and to the Son, and to the Holy Spirit: Troparion of the Saint; Both now and ever, and unto ages of ages. Amen: Theotokion, Tone 1. Then the usual Litanies, and after these the Polyeleos. Then the Sessional Hymn to the Saint. Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: Theotokion, the Tone, and the Reading of the day. Gradual Hymns: the 1st Antiphon of the 4th Tone. Prokeimenon of the Saint: "Let every breath praise the Lord". The Gospel of the Saint. "Having beheld the Resurrection of Christ" (thrice). Psalm 50 is not said. Glory to the Father, and to the Son, and to the Holy Spirit: "Through the prayers of the Passion-bearer..."; Both now and ever, and unto ages of ages. Amen: "Through the prayers of the Theotokos...". Then the Sticheron of the Saint, Tone 6: "Today the whole universe...". Then the Priest says: "Save, O God, Thy people..."; and we: "Lord, have mercy" (12 times). Exclamation. Canon of Pascha with the Irmos to 8, and to the Saint to 6; Katavasia: the Irmos of the day of Resurrection. After Ode 3, Kontakion of Pascha and Ikos, and Sessional Hymn to the Saint. After Ode 6, Kontakion to the Saint and Ikos, and the Reading. At Ode 9, we chant "More honorable than the Cherubim...". Exapostilarion of Pascha. Glory to the Father, and to the Son, and to the Holy Spirit: to the Saint; Both now and ever, and unto ages of ages. Amen: of Pascha. At the Praises, Resurrectional Stichera, 3; and to the Saint, 3. Then the verse: "Let God arise...", and the Paschal Stichera with their verses. Glory to the Father, and to the Son, and to the Holy Spirit: to the Saint, Tone 2: "Let the right hand be raised..."; Both now and ever, and unto ages of ages. Amen, Tone 5: "This is the day of Resurrection...". "Christ is risen from the dead" (thrice). Glory to the Father, and to the Son, and to the Holy Spirit: Troparion of the Saint; Both now and ever, and unto ages of ages. Amen: Theotokion, of the same Tone. Litanies, and Dismissal. The Litiya is outside the monastery. The Hours we sing of Pascha according to custom.*
 
 *AT THE LITURGY. Antiphons of Pascha. After the Entrance: "Christ is risen...". Then Troparion to the Saint. Glory to the Father, and to the Son, and to the Holy Spirit: Kontakion of the Saint; Both now and ever, and unto ages of ages. Amen: Kontakion of Pascha. Instead of the Trisagion: "As many of you as have been baptized into Christ...". Prokeimenon, Epistle, Alleluia, Gospel, and Communion Hymn: first of the day, and then of the Saint.*
 
@@ -3756,11 +3756,11 @@ The noble Joseph, taking down Thy spotless Body from the Tree, wrapped it in a c
 
 *Then at it we sing also the CANON on the Crucifixion of the Lord, AND ON THE LAMENTATION OF THE THEOTOKOS.*
 
-*Heirmos twice, Troparia to 4; and at the end, the Heirmos by both choirs together.*
+*Irmos twice, Troparia to 4; and at the end, the Irmos by both choirs together.*
 
 *A WORK OF SYMEON LOGOTHETE. Tone 6.*
 
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Traversing the deep on foot as on dry land, Israel, seeing Pharaoh their pursuer drowned, cried aloud: Let us sing unto God a song of victory!
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -3781,7 +3781,7 @@ Beholding her Son and Lord suspended upon the Cross, the pure Virgin was torn wi
 *Theotokion:*  
 "Now am I bereft of my expectation, my joy and gladness, my Son and my Lord! Woe is me, my heart is in pain!" cried the Pure One, weeping.
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established them upon the rock of Thy confession.
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -3802,7 +3802,7 @@ There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy fait
 *Theotokion:*  
 "Lo, my sweet Light, my Hope and good Life, my God is extinguished upon the Cross! Mine inward parts are inflamed!" cried the Virgin, groaning.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 Christ is my power, my God and Lord, the venerable Church divinely sings, crying out from a pure conscience, keeping festival in the Lord.
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -3823,7 +3823,7 @@ Seeing the All-Pure One shedding bitter tears, Joseph was troubled, and weeping,
 *Theotokion:*  
 "Beholding Thee wounded, inglorious, and naked upon the Tree, O my Child, mine inward parts are consumed as I weep," said the Virgin Mother.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 With Thy Divine light, O Good One, illuminate, I pray Thee, the souls of those who rise early unto Thee with love, that they may see Thee, O Word of God, the true God, recalling them from the gloom of sin.
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -3844,7 +3844,7 @@ Receiving Him with tears, the Mother that knew not wedlock laid Him upon her kne
 *Theotokion:*  
 "Pains and sorrows and sighings have overtaken me, woe is me!" cried the Pure One, weeping bitterly, "beholding Thee, my beloved Child, naked and solitary, a dead corpse anointed with sweet spices!"
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Beholding the sea of life surging with the storm of temptations, fleeing unto Thy calm haven, I cry unto Thee: Bring up my life from corruption, O Greatly Merciful One!
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -3871,7 +3871,7 @@ Come, all ye faithful, let us praise Him Who for our sake was crucified; for Mar
 *Ikos:*  
 Beholding her own Lamb led to the slaughter, Mary followed with hair disheveled, together with the other women, crying aloud thus: "Whither goest Thou, O Child? For what cause dost Thou complete this swift course? Is there another marriage again in Cana of Galilee, and dost Thou now hasten thither to make wine for them from water? Shall I go with Thee, O Child, or shall I rather wait for Thee? Give me a word, O WORD, pass me not by in silence, Thou Who didst keep me pure! For Thou art my Son and my God!"
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The Angel made the furnace pour down dew for the Holy Children, and the command of God consumed the Chaldeans, compelling the tyrant to cry aloud: Blessed art Thou, O God of our fathers!
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -3892,7 +3892,7 @@ With the other Myrrh-bearing women, the Spotless One, weeping bitterly as she sa
 *Theotokion:*  
 Fainting and weeping, the Spotless One said unto the Myrrh-bearing women: "Lament with me and weep bitterly with me, for lo, my sweet Light and your Teacher is delivered unto the Tomb!"
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 From the flame didst Thou pour down dew for the Holy Youths, and didst consume the sacrifice of the righteous man with water: for Thou dost accomplish all things, O Christ, whatsoever Thou willest; Whom we supremely exalt unto all ages!
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -3913,7 +3913,7 @@ Seeing the Virgin weeping, Joseph was wholly torn with grief, and cried out bitt
 *Theotokion:*  
 "Neither from Thy tomb will I depart, my Child, nor will I cease shedding tears, shedding tears will Thine handmaid not cease, until I also descend into Hades; for I cannot bear separation from Thee, my Son!"
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 It is not possible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O All-Pure One, was the Incarnate Word manifested unto us; Whom magnifying, with the heavenly hosts, we call thee blessed.
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -3934,7 +3934,7 @@ It is not possible for men to see God, upon Whom the ranks of Angels dare not ga
 *Theotokion:*  
 "I will hymn Thy tender mercy, O Lover of mankind, and worship the richness of Thy compassion, O Master! Desiring to save Thine own creation, Thou hast endured death," said the All-Pure One; "but by Thy Resurrection, O Savior, have mercy upon us all!"
 
-*Then, instead of "It is truly meet," the Heirmos: "It is not possible for men to see God...".*
+*Then, instead of "It is truly meet," the Irmos: "It is not possible for men to see God...".*
 
 *Trisagion. After Our Father: Kontakion: "He Who for our sake was crucified...". Lord, have mercy (40 times). Prayer: "At all times and at every hour...". Lord, have mercy (thrice). Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen. More honorable than the Cherubim... In the Name of the Lord, bless, father. Priest: Through the prayers of our holy fathers... Then the Prayer of Saint Basil the Great: Spotless, undefiled, incorrupt, unpolluted, pure Virgin...[^394] And the Dismissal.*
 
@@ -4570,13 +4570,13 @@ The angelic choirs were astonished, beholding Him Who sits in the Father's bosom
 *After this, Reading at the end of the Commentary on the Gospel of Matthew, Section 114: "Now the next day, that followed the day of the preparation..." We do not say "Having beheld the Resurrection of Christ," but immediately Psalm 50.*[^423]
 
 *Canon of the Day, Tone 6.*[^424]  
-*The Heirmos is sung twice, and the Troparia are chanted to 12. At the end, the Heirmos is sung by both choirs together.*  
-*These odes of the Canon up to Ode 6 are the composition of Mark the Monk, Bishop of Hydrous (Otranto). The Heirmoi are the composition of a certain woman named Kassia. From Ode 6 unto the end, the composition is by Cosmas.*  
+*The Irmos is sung twice, and the Troparia are chanted to 12. At the end, the Irmos is sung by both choirs together.*  
+*These odes of the Canon up to Ode 6 are the composition of Mark the Monk, Bishop of Hydrous (Otranto). The Irmoi are the composition of a certain woman named Kassia. From Ode 6 unto the end, the composition is by Cosmas.*  
 *The Acrostic of the Canon:*  
 `ΚΑΙ ΣΗΜΕΡΟΝ ΔΕ ΣΑΒΒΑΤΟΝ ΜΕΛΠΩ ΜΕΓΑ.`  
 *That is to say: "And today I sing the Great Sabbath."*
 
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 He Who beneath the wave of the sea hid the pursuer and tyrant of old, was hidden beneath the earth by the children of them that were saved; but let us, like the maidens, sing unto the Lord, for He has been gloriously glorified.[^425]  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* O Lord my God, an exodus hymn and a funeral song shall I sing unto Thee, Who by Thy burial hast opened the entrances of life unto me, and Who by death hast destroyed death and slain Hades!
@@ -4585,7 +4585,7 @@ He Who beneath the wave of the sea hid the pursuer and tyrant of old, was hidden
 *Glory to the Father, and to the Son, and to the Holy Spirit:*  
 *Troparion:* That Thou mightest fill all things with Thy glory, Thou didst descend into the nether parts of the earth; for my person which is in Adam was not hidden from Thee, and being buried, Thou dost renew me who was corrupted, O Lover of mankind!
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Beholding Thee suspended upon Calvary, Who suspended the whole earth upon the waters without restraint, creation was seized with great awe, crying aloud: "There is none holy save Thee, O Lord!"[^426]  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* Thou hast shown forth the types of Thy burial, multiplying visions; and now, O Master, Thou hast divinely revealed Thy hidden mysteries even unto those in Hades: "There is none holy save Thee, O Lover of mankind!"  
@@ -4596,14 +4596,14 @@ Beholding Thee suspended upon Calvary, Who suspended the whole earth upon the wa
 The soldiers guarding Thy tomb, O Savior, became as dead men from the lightning radiance of the appearing Angel, who proclaimed the Resurrection unto the women. Thee do we glorify, the Destroyer of corruption; before Thee do we fall down, Who art risen from the tomb, our only God!  
 *Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen.* The same.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 Foreseeing Thy divine condescension upon the Cross, Habakkuk cried out in astonishment: "Thou hast cut down the dominion of the mighty, O Good One, joining Thyself unto those in Hades, as Almighty!"[^428]  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* Today Thou hast sanctified the Seventh Day, which of old Thou didst bless by the resting from works; for Thou dost bring all things forth and renew them, keeping the Sabbath, O my Savior, and restoring all.  
 *Troparion:* Thy soul was parted from Thy flesh when the power of the superior nature prevailed in Thee, shattering both bonds of death and Hades, O Word, by Thy dominion.  
 *Troparion:* Hades was embittered, O Word, when it met Thee, beholding a deified mortal, wounded with stripes yet all-powerful in action; and by a fearful form it was destroyed.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Isaiah, beholding the unwaning Light of Thy divine manifestation, which mercifully came to pass toward us, O Christ, rising early from the night cried aloud: "The dead shall arise, and they that are in the graves shall be raised up, and all they that are upon the earth shall rejoice!"[^429]  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* Thou dost renew the earthly, O Creator, having become dust of the earth; and the Plashchanytsia and the tomb reveal the mystery that is in Thee, O Word: for the noble Counselor shapes the counsel of Him Who begat Thee, magnificently recreating me in Thee.  
@@ -4611,7 +4611,7 @@ Isaiah, beholding the unwaning Light of Thy divine manifestation, which merciful
 *Troparion:* Proceeding from an unwedded Mother and pierced in Thy side, O my Creator, from them hast Thou wrought the renewal of Eve, becoming Adam; and Thou hast slept beyond nature a natural sleep, and raised up life from sleep and corruption, as Almighty!
 
 *The Work of Saint Cosmas:*[^430]  
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Jonah was seized, but not held fast in the whale's belly; for bearing the image of Thee, Who didst suffer and wast given over unto burial, he came forth from the monster as from a bridal chamber, and cried unto the watch: "Ye that observe vanities and lies, ye have forsaken your own mercy!"  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* Thou wast slain, but not separated, O Word, from the flesh which Thou didst partake of; for even though Thy temple was destroyed at the time of the Passion, yet even so the hypostasis of Thy Divinity and of Thy flesh was one: for in both Thou art one Son, the Word of God, God and Man!  
@@ -4632,7 +4632,7 @@ On Great and Holy Saturday, we celebrate the divine and bodily Burial of our Lor
 Now the next day, which is the day after the Preparation, the Chief Priests and Pharisees gathered together unto Pilate, saying: "Sir, we remember that that deceiver said, while he was yet alive, 'After three days I will arise.' It seems good unto us, therefore, that thy authority command the guard to secure the sepulchre." Pilate answered: "If he was a deceiver, why do ye trouble yourselves about his words while he was yet alive, since as a condemned man he is dead? When did he say: 'I will arise'?" They deduced this from the parable of Jonah. "Lest, if the tomb be not secured, he be stolen." O how foolish they were! Whatever they did against themselves, they did unwittingly for us! For Pilate having commanded, they themselves with a military detachment and careful sealing secured the sepulchre, so that the guard and seals being alien, His Resurrection could not be falsely slandered. But Hades meanwhile is overturned and driven to frenzy, having touched a stronger power; and it will soon vomit forth those who were unjustly swallowed, struck by Christ the strongest Cornerstone, whom from the ages it held devoured in its belly.  
 By Thine ineffable condescension, O Christ our God, have mercy upon us, now and ever, and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 Ineffable marvel! He Who delivered the holy youths from the furnace of fire is laid in a tomb dead and breathless, for the salvation of us who sing: "O God our Redeemer, blessed art Thou!"[^433]  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* Hades was wounded, having received into its heart Him Who was pierced in the side with a spear, and it groans, consumed by divine fire, for the salvation of us who sing: "O God our Redeemer, blessed art Thou!"  
@@ -4640,7 +4640,7 @@ Ineffable marvel! He Who delivered the holy youths from the furnace of fire is l
 *Troparion:* The burial in the tomb according to the law of the departed is accepted by the Life of all, and shows this to be the fountain of the resurrection, for the salvation of us who sing: "O God our Redeemer, blessed art Thou!"  
 *Troparion:* One and undivided was the Divinity of Christ with the Father and the Spirit in Hades, in the tomb, and in Eden, for the salvation of us who sing: "O God our Redeemer, blessed art Thou!"
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Be astonished in fear, O heaven, and let the foundations of the earth be shaken; for behold, He Who dwells in the highest is numbered among the dead, and is laid in a narrow tomb: Whom, ye youths, bless; ye priests, hymn; ye people, supreme exalt unto all ages![^434]  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* The most pure temple is destroyed, but raises up the fallen tabernacle; for the Second Adam, Who dwells in the highest, descended even unto the subterranean treasures of Hades: Whom, ye youths, bless; ye priests, hymn; ye people, supreme exalt unto all ages!  
@@ -4649,7 +4649,7 @@ Be astonished in fear, O heaven, and let the foundations of the earth be shaken;
 
 *We do not sing "More honorable than the Cherubim."*
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Weep not for Me, O Mother, beholding in the tomb the Son Whom thou didst conceive in the womb without seed; for I shall arise and be glorified, and as God I shall endlessly exalt in glory with faith and love them that magnify thee![^435]  
 *Refrain:* Glory to Thee, our God, glory to Thee.  
 *Troparion:* "At Thy strange birth I escaped birth-pangs beyond nature, and was blessed, O Unoriginate Son; but now beholding Thee, my God, dead and breathless, I am pierced through bitterly with the sword of sorrow; but arise, that I may be magnified!"  
@@ -4713,7 +4713,7 @@ Let God arise, and let His enemies be scattered.
 *It is necessary to know: If the Annunciation of the Most Pure Theotokos happens to fall on Great and Holy Saturday.*  
 *And if the Superior wishes to celebrate a Vigil: On the night of the Annunciation on Great Friday Evening, at Little Vespers we sing everything of the Feast, and likewise at the Dismissal of Vespers. And at the beginning of Great Vespers, "Blessed is the man" is not sung. But if there be no Vigil, on Great Friday Evening, at the tenth or eleventh hour of the day, there is a great semantron ringing and all the heavy bells. And Vespers is chanted: At "Lord, I have cried," Stichera Idiomela of the Day to 6, and of the Annunciation to 4. Glory of the Day, Tone 6: "How the law-transgressing..."; Both now, of the Feast, the same Tone: "The Archangel Gabriel was sent..." Entrance with the Gospel Book. "O Gentle Light." The Prokeimenon and Old Testament Readings of the Day and of the Feast: 5. Then the Prokeimenon, Epistle, Alleluia, and Gospel. Then "Let us all say." Then "Vouchsafe, O Lord, this evening." And again the Priest: "Let us complete our prayer..." And after the Exclamation, at the Aposticha, Stichera of the Day, Tone 2: "When from the Tree...", with their verses. Glory, of the Feast, Tone 5: "The mystery which from the ages..." Both now, Tone 5: "Thee Who clothest Thyself..." Then "Now lettest Thou Thy servant depart." And after the Our Father, Troparion of the Feast. Glory, and both now: "The noble Joseph..." And the Dismissal. And we sing Compline in the Great church.*
 
-*At the second hour of the night, they strike the great bell and all the heavy bells. And we chant Matins according to the custom. At "God is the Lord," Troparia of the Day, Tone 2: "The noble Joseph...", once; "When Thou didst descend...", once. Glory: "The Myrrh-bearing women..."; Both now, of the Feast: "Today is the fountainhead of our salvation..." And immediately we sing the Amomos in Tone 5. The Priest censes at the First Stasis, and likewise at the Second and Third, at the beginnings. At the First Stasis, the Refrain: "We magnify Thee, O Christ the Giver of life..." At the Second: "It is meet..." At the Third: "Every generation..." And at the end, we sing the Resurrectional Troparia: "The assembly of angels...", and the rest. Then the Little Litany and Sessional Hymns. After the second: "The soldiers guarding Thy tomb... wrapped It in a clean Plashchanytsia...", and the Reading of the Day. Then the Polyeleos, Sessional Hymn of the Feast, and Reading of the Feast. Hymns of Ascent: the 1st Antiphon of Tone 4. Prokeimenon, Tone 4: "Proclaim the good news day by day..." "Let every breath..." Gospel of the Feast, from Luke, Section 4. Psalm 50. Sticheron of the Feast, Tone 6: "Gabriel proclaims..." Canons: of the Feast with the Heirmos to 8, and of the Day with the Heirmos to 8. Katavasia: Heirmos of the Day, both choirs together. After Ode 3, Kontakion and Ikos of the Day, Sessional Hymn of the Day, Glory, and both now, of the Feast, and Reading of the Feast. After Ode 6, Kontakion and Ikos of the Feast, Reading in the Prologue, and Synaxarion. At Ode 9, we do not sing "More honorable than the Cherubim," but the Refrains of the Feast. "Holy is the Lord our God" in Tone 2. Exaposteilarion of the Feast, twice. At the Praises, Stichera Idiomela of the Day, 3, and of the Feast, 3. Then Sticheron Prosomoion of the Feast, Tone 8: "Let the heavens be glad...", with the verse: "Proclaim the good news day by day..." Glory, of the Day, Tone 6: "Joseph asked for the Body..." or "Today the great Moses mystically foreshadowed..." Both now: "Most blessed art thou, O Virgin Theotokos..." Great Doxology. The Priest vests in full priestly robes and makes the Entrance with the Holy Gospel Book, while we sing the Trisagion; and after the Trisagion, the Priest says: "Wisdom! Let us attend!" And we sing the Introit Troparion:*
+*At the second hour of the night, they strike the great bell and all the heavy bells. And we chant Matins according to the custom. At "God is the Lord," Troparia of the Day, Tone 2: "The noble Joseph...", once; "When Thou didst descend...", once. Glory: "The Myrrh-bearing women..."; Both now, of the Feast: "Today is the fountainhead of our salvation..." And immediately we sing the Amomos in Tone 5. The Priest censes at the First Stasis, and likewise at the Second and Third, at the beginnings. At the First Stasis, the Refrain: "We magnify Thee, O Christ the Giver of life..." At the Second: "It is meet..." At the Third: "Every generation..." And at the end, we sing the Resurrectional Troparia: "The assembly of angels...", and the rest. Then the Little Litany and Sessional Hymns. After the second: "The soldiers guarding Thy tomb... wrapped It in a clean Plashchanytsia...", and the Reading of the Day. Then the Polyeleos, Sessional Hymn of the Feast, and Reading of the Feast. Hymns of Ascent: the 1st Antiphon of Tone 4. Prokeimenon, Tone 4: "Proclaim the good news day by day..." "Let every breath..." Gospel of the Feast, from Luke, Section 4. Psalm 50. Sticheron of the Feast, Tone 6: "Gabriel proclaims..." Canons: of the Feast with the Irmos to 8, and of the Day with the Irmos to 8. Katavasia: Irmos of the Day, both choirs together. After Ode 3, Kontakion and Ikos of the Day, Sessional Hymn of the Day, Glory, and both now, of the Feast, and Reading of the Feast. After Ode 6, Kontakion and Ikos of the Feast, Reading in the Prologue, and Synaxarion. At Ode 9, we do not sing "More honorable than the Cherubim," but the Refrains of the Feast. "Holy is the Lord our God" in Tone 2. Exaposteilarion of the Feast, twice. At the Praises, Stichera Idiomela of the Day, 3, and of the Feast, 3. Then Sticheron Prosomoion of the Feast, Tone 8: "Let the heavens be glad...", with the verse: "Proclaim the good news day by day..." Glory, of the Day, Tone 6: "Joseph asked for the Body..." or "Today the great Moses mystically foreshadowed..." Both now: "Most blessed art thou, O Virgin Theotokos..." Great Doxology. The Priest vests in full priestly robes and makes the Entrance with the Holy Gospel Book, while we sing the Trisagion; and after the Trisagion, the Priest says: "Wisdom! Let us attend!" And we sing the Introit Troparion:*
 
 *Troparion, Tone 2: "The noble Joseph..." Immediately the Priest: "Let us attend! Peace be unto all!" Then the Troparion of the Emperor, Tone 2: "Thou Who holdest the ends of the earth..." Prokeimenon and Old Testament Readings of the Day. Then the Prokeimenon, Epistle, Alleluia, and Gospel of the Day. Litany and Dismissal. First Hour. And the other Hours we chant at their proper time, and at the Hours the Troparion of the Feast and of the Day, alternating the Kontakia; and the Beatitudes swiftly without singing. After the Our Father, Kontakion of the Feast: "Lord, have mercy," and the Dismissal.*
 
@@ -4999,8 +4999,8 @@ Behold, the prophecy of Isaiah is fulfilled: for as a Virgin thou didst give bir
 *Having risen from the Refectory, we begin Small Compline.*[^475]  
 *At which we sing the Canon.*  
 *(This Canon is not in the Greek edition, nor does it appoint Compline).*  
-*On the Bodily Burial of the Lord God and our Savior Jesus Christ, and on the Lamentation of the Mother of God. A work of Symeon the Logothete. With the Heirmos, to 6, in Tone 6:*  
-*Ode 1. Heirmos: He Who with a wave of the sea... (see fol. 138).*  
+*On the Bodily Burial of the Lord God and our Savior Jesus Christ, and on the Lamentation of the Mother of God. A work of Symeon the Logothete. With the Irmos, to 6, in Tone 6:*  
+*Ode 1. Irmos: He Who with a wave of the sea... (see fol. 138).*  
 *Refrain:* Glory to Thee, our God, glory to Thee!  
 *Troparion:* Desiring to make alive Thine own creation, my Savior, Thou wast suspended upon the Cross and wounded with nails; while Thy blameless Mother standing by was consumed in heart, O Master, beholding the streams of Thy blood.  
 *Troparion:* Having bowed Thy divine neck, my Savior, as God-man Thou didst fall asleep on the Tree; and all creation trembled, and the heavenly ranks of Angels recognized Thee, beholding Thee suffering in the flesh.  
@@ -5008,29 +5008,29 @@ Behold, the prophecy of Isaiah is fulfilled: for as a Virgin thou didst give bir
 *Troparion:* The Mother, desiring secretly to approach Thy secret disciple Joseph, prayed unto him, weeping in secret, that he might ask for Thine immaculate Body from Pilate the unjust judge.  
 *Both now:*  
 *Theotokion:* Approach Pilate, having unquestioning hope; ask for the immaculate Body of Christ God, and taking It down from the Tree, hide It in thy tomb, lest the pitiless ones again pierce His side!  
-*Then the Heirmos, both choirs together.*  
-*Ode 3. Heirmos: Thee, Who upon the waters...*  
+*Then the Irmos, both choirs together.*  
+*Ode 3. Irmos: Thee, Who upon the waters...*  
 *Troparion:* None dares to ask for the immaculate Body, hanging visible upon the Tree, breathless, dead, and wounded, and assailed with revilings, and especially pierced in the side.
 *Troparion:* Peter the first disciple denied Thee, all the disciples abandoned the Teacher; take pity, O noble one, and having asked, take down the Body of my Master, and do thou alone weep, as for a most cherished child, beloved of a mother!  
 *Glory:*  
 *Troparion:* When Joseph saw Thy weeping Mother, O my Christ, hearing her painful words, he was moved with compassion, and wept with her, and made haste quickly to ask for Thine immaculate Body.  
 *Both now:*  
 *Theotokion:* Looking upon Thy commandment, Pilate grants Thy divine Body; and taking It down from the Tree with Nicodemus, Joseph bowed toward the earth, and the earth shook, and Hades surrendered its dead in haste.  
-*Ode 4. Heirmos: Foreseeing Thy divine...*  
+*Ode 4. Irmos: Foreseeing Thy divine...*  
 *Troparion:* Embracing Thee, O all-blameless one, she kissed the wounds of Thine immaculate members, saying: "I will die with Thee, for I cannot bear, O Child, to behold the pouring forth of Thine all-pure blood!"  
 *Troparion:* Receiving Thee, she that bore Thee laid Thee upon her knees, O Christ, and weeping, kissed Thy hands, wiping away from Thy side the dripping divine blood, O Master!  
 *Glory:*  
 *Troparion:* Kissing the speechless mouth, she that bore Thee, O Christ, pressed Thee to herself and weeping, kissed Thee, both man and God!  
 *Both now:*  
 *Theotokion:* The Persian kings brought Thee gifts, O Master, worshipping Thee as God; but now Nicodemus brings burial ointments, O Child, as for a mortal! How shall I bury Thee, O my Christ?  
-*Ode 5. Heirmos: Rising early unto Thee...*  
+*Ode 5. Irmos: Rising early unto Thee...*  
 *Troparion:* "I cannot bear, O Child, to hold Thee breathless, Whom I long held playing as a babe in my arms! If Thou descendest unto Adam into Hades, I also will descend with Thee, to learn Thy mysteries!"  
 *Troparion:* "Weep not, O Mother," Christ spoke divinely unto her that bore Him, "for thou shalt see Me risen again, and radiantly proclaiming 'Rejoice!' unto thee, and raising up Adam with Eve!"  
 *Glory:*  
 *Troparion:* "How shall I endure, O Child, the pains of my womb, kissing Thy face which gazed from the Tree, which formerly I saw shining with beautiful comeliness, and enlightening the blind by Thy divine behest?"  
 *Both now:*  
 *Theotokion:* "Shall I rather go down to see Thy glory in Hades, O my Son, and ascend again? For I cannot bear to hold Thy lifeless body motionless, and to kiss Thy wounded members!"  
-*Ode 6. Heirmos: Held fast, but not consumed...*  
+*Ode 6. Irmos: Held fast, but not consumed...*  
 *Troparion:* "How hast thou denied the Savior, O Peter, Whom thou didst confess as Christ, the Son of the living God, and hast left Him alone upon the Tree, crucified, without breath and without form; neither hast thou made haste quickly to hide His Body in a tomb?" the pure Mother wept and spoke.  
 *Troparion:* "Give me a word, O sweetest Word and Teacher!" the pure one cried unto Thee with weeping; "I cannot bear to lay Thee in the tomb without breath, O my Son, Who art free among the dead! Behold how Thine own Mother weeps without ceasing; for a burning sword has pierced my heart!"  
 *Glory:*
@@ -5042,7 +5042,7 @@ Behold, the prophecy of Isaiah is fulfilled: for as a Virgin thou didst give bir
 He Who shut up the abyss is seen dead; wrapped with myrrh and a winding-sheet, the Immortal One is laid in a tomb as a mortal; and women came to anoint Him with myrrh, weeping bitterly and crying out: "This is the most blessed Sabbath, in which Christ, having fallen asleep, shall rise again on the third day!"  
 *Ikos:*  
 He Who holds all things was lifted up upon the Cross, and all creation laments, beholding Him hanging naked upon the Tree; the sun withdrew its rays, and the stars set their light; the earth with great fear was shaken, and the sea fled, and the rocks were cleft; many tombs were opened, and the bodies of the saints arose, shining radiantly; Hades groans below; the Jews take counsel to slander the Resurrection of Christ; while the women cry out: "This is the most blessed Sabbath, in which Christ, having fallen asleep, shall rise again on the third day!"  
-*Ode 7. Heirmos: Ineffable wonder:*  
+*Ode 7. Irmos: Ineffable wonder:*  
 The angelic hosts, looking down from heaven, were astonished, seeing Him dead upon His Mother's bosom, Whom the Cherubim behold with trembling upon the throne, Who is in the bosom of the Father and has raised the dead from the tombs.  
 *Troparion:*  
 The ranks of Angels, seeing the Body of Christ lying breathless upon His Mother's bosom, and seized with wonder, turned back with fear, and awestruck cried out: "Blessed art Thou, O God our Deliverer!"  
@@ -5052,7 +5052,7 @@ The Virgin, speaking of the mystery of Thy birth, O Master, wept bitterly: "Woe 
 *Both now:*  
 *Theotokion:*  
 "How have the lawless people not spared Thee, O sweetest Child, seeing Thee hanging naked upon the Tree, but like wild beasts have pierced Thy divine side? How has creation not fallen apart in trembling? But all things together are held fast by Thy hand, O Word!"  
-*Ode 8. Heirmos: Be astonished, O heaven, in fear:*  
+*Ode 8. Irmos: Be astonished, O heaven, in fear:*  
 Be astonished, O heaven and earth, and hide, O sun, the rays of thy light! For behold, the Light has been placed in darkness, God Who shone forth from my womb as the only Light has set upon the Tree, desiring to resurrect Adam; and holding Him breathless, I cannot bear the pain!  
 *Troparion:*  
 "How shall I cover Thy most pure Body in a dark tomb, O my Son and God, Who didst empty the tombs? And I shrink back with my hands, not looking upon Thee, O Child; I cannot bear to depart from Thee, O my Son, but rather will I die and go down into Hades!"  
@@ -5062,7 +5062,7 @@ Be astonished, O heaven and earth, and hide, O sun, the rays of thy light! For b
 *Both now:*  
 *Theotokion:*  
 When the pure one cried out: "Would that I might hear the sweetest speech of Thy voice, and that His lips might move becomingly, and Thine eyes look radiantly, beautiful in comeliness, so that, O my Son, I might see Thee risen again, and be filled with joy instead of bitter tears!"  
-*Ode 9. Heirmos: Weep not for Me, O Mother:*  
+*Ode 9. Irmos: Weep not for Me, O Mother:*  
 "Instead of swaddling bands, O my Son, I have wrapped Thee in a shroud; and instead of a manger, O my Light, I lay Thee in a dark tomb; and instead of milk, I sprinkle Thy most pure lips with tears; and instead of living and beautiful words, Thou art dead without speech!"  
 *Troparion:*  
 "Weep not for Me, O Mother, seeing as mortal in a tomb Him Whom in swaddling bands thou didst behold as God, reverently worshipped by the Persian Magi, and when the Angels truly cried out: 'Glory to Him Who is risen!' For unto thee first will I appear!"  
@@ -5072,18 +5072,18 @@ When the pure one cried out: "Would that I might hear the sweetest speech of Thy
 *Both now:*  
 *Theotokion:*  
 "O all-blessed Mother, weep not tears henceforth before the gates of the tomb; for I will arise and be glorified, and will radiantly proclaim unto thee 'Rejoice!', and having ascended into heaven, I will send unutterable joy!"  
-*Then instead of "It is truly meet", the Heirmos: Weep not for Me, O Mother.*  
+*Then instead of "It is truly meet", the Irmos: Weep not for Me, O Mother.*  
 *After this, the Trisagion; after the Our Father, Kontakion: He Who shut up the abyss... And the rest as customary, and the Dismissal.*  
 *Chapter 98:*[^477]  
 *It is necessary to know that when the Paschal Key is ("Г"), then on March 25 the Annunciation of the Most Holy Theotokos coincides with the Holy and Great Sunday of Pascha itself, which is called Kyriopascha, that is, the Lord's Pascha jointly celebrated with the Feast of the Annunciation.*  
 *At Vespers on Great Saturday, at "Lord, I have cried":*  
 *Resurrection Stichera, 3; and of Great Saturday, 3; and of the Feast, 4. Glory, Tone 6: Today secretly... Both now, of the Feast, in the same Tone: The Archangel Gabriel was sent... Entrance with the Gospel. "O Gladsome Light." The Prokeimenon is not sung, but immediately the Priest: "Wisdom!" And the first reading of the day is read: "In the beginning God made heaven and earth" (one Paremia). Then the 5 readings of the Feast of the Annunciation, and the remaining readings of the day in their order. And in order, the Divine Liturgy of Saint Basil the Great.*  
 *After the dismissal of the Liturgy, there is waiting and reading of the Acts of the Holy Apostles according to their order, as indicated in the present Chapter for Great Saturday on folio 163 (see fol. 163)[^477], and below on folio 164.*  
-*And when the reading is finished, the Priest blesses, and we say: The Trisagion; and after the Our Father: Lord, have mercy, 12 times. Glory, and now: Come, let us worship, thrice. Then Psalm 50. And we sing the Canon of the Feast with the Heirmos, to 6; and of Great Saturday, the Canon with the Heirmos, to 8. Katavasia: the Heirmos of Saturday, both choirs together. After Ode 3, the Hypakoë and Ikos of the Feast; then the Sessional Hymn, Glory, and now, of the Feast, and the reading of the Feast: Again, the Joy of the Annunciation. After Ode 6, the Kontakion and Ikos of the day, and the reading of the day. At Ode 8 we do not sing "Thou hast been quenched". After Ode 9, the Trisagion; and after the Our Father, Troparion: When Thou didst descend unto death... Glory, and now, of the Feast: Today is the fountainhead of our salvation... Ektenia and Dismissal.*  
+*And when the reading is finished, the Priest blesses, and we say: The Trisagion; and after the Our Father: Lord, have mercy, 12 times. Glory, and now: Come, let us worship, thrice. Then Psalm 50. And we sing the Canon of the Feast with the Irmos, to 6; and of Great Saturday, the Canon with the Irmos, to 8. Katavasia: the Irmos of Saturday, both choirs together. After Ode 3, the Hypakoë and Ikos of the Feast; then the Sessional Hymn, Glory, and now, of the Feast, and the reading of the Feast: Again, the Joy of the Annunciation. After Ode 6, the Kontakion and Ikos of the day, and the reading of the day. At Ode 8 we do not sing "Thou hast been quenched". After Ode 9, the Trisagion; and after the Our Father, Troparion: When Thou didst descend unto death... Glory, and now, of the Feast: Today is the fountainhead of our salvation... Ektenia and Dismissal.*  
 *If the time is early, the reading of the day is added. While it is being read, the Ecclesiarch distributes candles to the brethren. Thereupon the lighter, having taken a blessing from the Superior, goes out and strikes all the bells and clappers.*
 
 *And after the reading we all go out into the Narthex, the Superior walking before with a lamp. And when the doors are closed, the Superior censes all the brethren according to order. Then standing before the great church doors, making the sign of the Cross thrice with the censer, he proclaims:*  
-*Glory to the Holy and Consubstantial... as in order. And when we have answered: Amen, the Superior begins the Troparion, Tone 5: Christ is risen from the dead... thrice. And after this the Clerics sing the same verse thrice. Then the Superior says Verse 1: Let God arise... Clerics: Christ is risen... thrice. The Superior again, Verse 2: As smoke vanishes... Clerics: Christ is risen... thrice. The Superior, Verse 3: So let the sinners perish... Clerics: Christ is risen... thrice. The Superior, Verse 4: This is the day which the Lord has made... Clerics: Christ is risen... Then the Superior himself sings with a loud voice: Christ is risen... halfway. And when the doors are opened, he enters into the church, the candle-bearers going before, the Superior and Clerics singing together: And to those in the graves He has granted life. And when the Superior has entered into the Sanctuary, he says: Glory; and we sing the Troparion of the Annunciation, Tone 4: Today is the fountainhead of our salvation... Both now: the same. Then the Great Ektenia: In peace let us pray to the Lord. And after the exclamation, the Superior begins the Heirmos: The day of Resurrection! And we sing the Canon of Pascha with the Heirmos, to 8; and the Canon of the Annunciation with the Heirmos, to 8. Afterward the Katavasia: the Heirmos of both Canons, each choir its own. And after each Ode, the Little Ektenia and exclamations. After Ode 3, the Kontakion and Ikos of Pascha, and the Ypakoë. And reading in Gregory the Theologian, of which the beginning is: "I will stand upon my watch." After Ode 6, the Kontakion and Ikos of the Annunciation, and the reading from the same Theologian, of which the beginning is: "The day of Resurrection." Then the Festal Prokeimenon, Tone 4: Proclaim the good tidings from day to day... Verse: Sing unto the Lord a new song... "Let every breath praise the Lord." The Gospel from Luke (Chapter 4): "In those days, Mary arose..." Then: Having beheld the Resurrection of Christ... thrice. Psalm 50 is not said. Then the Sticheron: Jesus is risen, thrice, in Tone 6. Then Ode 7 and the remaining two. At Ode 9 we do not sing "More honorable than the Cherubim". Exapostilarion of Pascha, twice; and of the Feast, twice. At the Praises, Resurrection Stichera, to 4; and of the Annunciation, to 4, with their verses: Proclaim the good tidings... Verse 2: Sing unto the Lord... Then both choirs together, Verse 1: Let God arise, and let His enemies be scattered... Stichera of Pascha, Tone 5, with the remaining verses. Glory, of the Annunciation, Tone 2: Let the heavens rejoice... Both now, of Pascha, Tone 5: The day of Resurrection, let us be radiant, O people! And the customary Kiss of Peace. And the reading of Chrysostom. Then the Ektenia and Dismissal.*  
+*Glory to the Holy and Consubstantial... as in order. And when we have answered: Amen, the Superior begins the Troparion, Tone 5: Christ is risen from the dead... thrice. And after this the Clerics sing the same verse thrice. Then the Superior says Verse 1: Let God arise... Clerics: Christ is risen... thrice. The Superior again, Verse 2: As smoke vanishes... Clerics: Christ is risen... thrice. The Superior, Verse 3: So let the sinners perish... Clerics: Christ is risen... thrice. The Superior, Verse 4: This is the day which the Lord has made... Clerics: Christ is risen... Then the Superior himself sings with a loud voice: Christ is risen... halfway. And when the doors are opened, he enters into the church, the candle-bearers going before, the Superior and Clerics singing together: And to those in the graves He has granted life. And when the Superior has entered into the Sanctuary, he says: Glory; and we sing the Troparion of the Annunciation, Tone 4: Today is the fountainhead of our salvation... Both now: the same. Then the Great Ektenia: In peace let us pray to the Lord. And after the exclamation, the Superior begins the Irmos: The day of Resurrection! And we sing the Canon of Pascha with the Irmos, to 8; and the Canon of the Annunciation with the Irmos, to 8. Afterward the Katavasia: the Irmos of both Canons, each choir its own. And after each Ode, the Little Ektenia and exclamations. After Ode 3, the Kontakion and Ikos of Pascha, and the Ypakoë. And reading in Gregory the Theologian, of which the beginning is: "I will stand upon my watch." After Ode 6, the Kontakion and Ikos of the Annunciation, and the reading from the same Theologian, of which the beginning is: "The day of Resurrection." Then the Festal Prokeimenon, Tone 4: Proclaim the good tidings from day to day... Verse: Sing unto the Lord a new song... "Let every breath praise the Lord." The Gospel from Luke (Chapter 4): "In those days, Mary arose..." Then: Having beheld the Resurrection of Christ... thrice. Psalm 50 is not said. Then the Sticheron: Jesus is risen, thrice, in Tone 6. Then Ode 7 and the remaining two. At Ode 9 we do not sing "More honorable than the Cherubim". Exapostilarion of Pascha, twice; and of the Feast, twice. At the Praises, Resurrection Stichera, to 4; and of the Annunciation, to 4, with their verses: Proclaim the good tidings... Verse 2: Sing unto the Lord... Then both choirs together, Verse 1: Let God arise, and let His enemies be scattered... Stichera of Pascha, Tone 5, with the remaining verses. Glory, of the Annunciation, Tone 2: Let the heavens rejoice... Both now, of Pascha, Tone 5: The day of Resurrection, let us be radiant, O people! And the customary Kiss of Peace. And the reading of Chrysostom. Then the Ektenia and Dismissal.*  
 *There is no procession outside the Monastery, nor is the Catechetical Homily sung after Pascha.*  
 *AT THE LITURGY:*  
 *Antiphons of Pascha. After the Entrance we say: In the assemblies bless ye God, the Lord from the fountains of Israel. And: Christ is risen... thrice. Glory: Troparion: Today is the fountainhead of our salvation... Both now: Kontakion of Pascha: Though Thou didst descend into the grave... And instead of the Trisagion we sing: As many of you as have been baptized into Christ... The Prokeimenon, Epistle, Alleluia, and Gospel first of Pascha, then of the Feast. And in order, the Divine Liturgy of Saint John Chrysostom. Communion Verse of Pascha: Receive the Body of Christ... and another of the Feast: For the Lord has chosen Zion, He has chosen it for a habitation unto Himself.*  
@@ -5096,11 +5096,11 @@ When the pure one cried out: "Would that I might hear the sweetest speech of Thy
 > **Priest:** "Through the prayers of the Holy Apostles, O Lord Jesus Christ our God, have mercy on us."
 *And the Reader begins to read.*  
 *All the brethren listening with diligence, let it not be permitted for anyone to give himself unto sleep, fearing the defilement of the adversary the tempter. For at such times and in such places the enemy strives to defile careless and slumberous monks. And the Readers relieve one another. With such vigilance, as in all church offices, the head of the church must take heed. And they read until the fourth hour of the night, or as far as they reach. And all the Acts are read to the end.*  
-*After this, the Paraecclesiarch lights all the lamps in their places.[^479] And having taken a blessing from the Superior, he goes out and strikes the wooden clapper. The Reader concludes the reading. And immediately, the Priest having given the blessing, we say the Trisagion; and after the Our Father: Lord, have mercy, 12 times. Glory, and now: Come, let us worship, thrice. Then Psalm 50. And the Canon of Great Saturday Matins, Tone 6: "He Who with a wave of the sea..." The Heirmos twice, and the Troparia to 12. And after Ode 9, the Heirmos, both choirs together. After Ode 3, the Sessional Hymn: The soldiers guarding Thy tomb, O Savior... Glory, and now, the same.*  
+*After this, the Paraecclesiarch lights all the lamps in their places.[^479] And having taken a blessing from the Superior, he goes out and strikes the wooden clapper. The Reader concludes the reading. And immediately, the Priest having given the blessing, we say the Trisagion; and after the Our Father: Lord, have mercy, 12 times. Glory, and now: Come, let us worship, thrice. Then Psalm 50. And the Canon of Great Saturday Matins, Tone 6: "He Who with a wave of the sea..." The Irmos twice, and the Troparia to 12. And after Ode 9, the Irmos, both choirs together. After Ode 3, the Sessional Hymn: The soldiers guarding Thy tomb, O Savior... Glory, and now, the same.*  
 *And the Homily of Saint Epiphanios of Cyprus is read, of which the beginning is: "What is this? Today there is a great silence upon the earth..."*[^480]  
 *After Ode 6, the Kontakion and Ikos of Great Saturday.*  
 *Then the reading from the Homilies of Chrysostom on Matthew at the end of the Gospel commentary, or the universal Homily on John. After this, Ode 7.*  
-*After Ode 9, we sing one Heirmos, both choirs together, and a prostration to the earth.*  
+*After Ode 9, we sing one Irmos, both choirs together, and a prostration to the earth.*  
 *And after the conclusion of the Canon, the Trisagion; and after the Our Father, the Troparion: When Thou didst descend unto death, O Life Immortal... Then the Ektenia: Have mercy on us, O God, according to Thy great mercy, we pray Thee, hear and have mercy.*  
 *And the Dismissal.*  
 *If the head of the church wishes, the reading is not appointed here.*  
@@ -5134,19 +5134,19 @@ Christ is risen from the dead, trampling down death by death, and unto those in 
 *And the doors being opened by the precious Cross, the Superior enters, the lamp preceding; and the brethren singing:*  
 > **Choir:** "And unto those in the tombs bestowing life!"
 *Then they strike forcefully all the wooden and iron clappers and likewise the bells, and toll them sufficiently for three hours.*  
-*And when the Superior has entered with the priests into the holy sanctuary, the Deacon says the Great Ektenia:* In peace let us pray to the Lord. *And after the exclamation:* For unto Thee is due all glory... *the Superior begins the Canon, the Heirmos: "The day of Resurrection, let us be radiant..." with a loud voice.[^483]*  
+*And when the Superior has entered with the priests into the holy sanctuary, the Deacon says the Great Ektenia:* In peace let us pray to the Lord. *And after the exclamation:* For unto Thee is due all glory... *the Superior begins the Canon, the Irmos: "The day of Resurrection, let us be radiant..." with a loud voice.[^483]*  
 *Then we place the Icon of the Feast in the midst of the church. And immediately the Superior, having gone out, censes the Holy Icons and both choirs, a deacon preceding him with a lamp; and he censes the brethren also according to their order. After which, returning to the holy church doors, he censes there according to order; and departing, he stands in the midst of the church opposite the church doors and censes the deacon, and gives the censer to the deacon. Then the Superior makes according to custom three prostrations before the Icon of the Feast in the midst, and bows slightly to both choirs, to the right side and to the left. And immediately the deacon censes him, and gives the censer to another priest, having censed him.*  
 *And in the same manner the censing is performed by all the priests, as many as there may be. After each one the deacons cense. And this takes place on this single day alone.*  
-*We sing the CANON OF PASCHA, a Work of Lord John of Damascus. The Heirmos, to 4; and the Troparia, to 12. After each ode, both choirs sing the Heirmos together. At both choirs the Superior gives the intonation for each choir to begin. And at each ode there is a Little Ektenia by the deacons outside the sanctuary, and the exclamations by the priests according to their order inside the holy sanctuary.*  
+*We sing the CANON OF PASCHA, a Work of Lord John of Damascus. The Irmos, to 4; and the Troparia, to 12. After each ode, both choirs sing the Irmos together. At both choirs the Superior gives the intonation for each choir to begin. And at each ode there is a Little Ektenia by the deacons outside the sanctuary, and the exclamations by the priests according to their order inside the holy sanctuary.*  
 *Canon of Pascha, Tone 1:*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 The day of Resurrection! Let us be radiant, O people! Pascha, the Lord's Pascha! For from death unto life, and from earth unto heaven, Christ God has led us, singing the triumphal hymn!  
 *Refrain:* Christ is risen from the dead!  
 *Troparion:* Let us purify our senses, and we shall behold Christ, radiant in the unapproachable light of the Resurrection, and we shall clearly hear Him saying: "Rejoice!", singing the triumphal hymn!  
 *Troparion:* Let the heavens worthily rejoice, and let the earth be glad, and let the whole world, visible and invisible, keep festival; for Christ is risen, our eternal joy!  
 *Then the Ektenia. Exclamation:*  
 > **Priest:** "For Thine is the majesty, and Thine is the kingdom, and the power, and the glory, of the Father, and of the Son, and of the Holy Spirit, now and ever, and unto ages of ages."
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Come, let us drink a new drink, not marvelously brought forth from a barren rock, but the Fountain of Incorruption, springing forth from the tomb of Christ, in Whom we are established!  
 *Refrain:* Christ is risen from the dead!  
@@ -5157,7 +5157,7 @@ Come, let us drink a new drink, not marvelously brought forth from a barren rock
 *Ypakoë, Tone 4:*[^484]  
 They who were with Mary came beforehand in the morning, and having found the stone rolled away from the tomb, heard from the Angel: "Why seek ye Him as a mortal among the dead Who is in the everlasting light? Behold the graveclothes! Run and proclaim unto the world that the Lord is risen, having slain death; for He is the Son of God, Who saves mankind!"  
 *And the reading from Gregory the Theologian, of which the beginning is: "I will stand upon my watch."[^485] And after the reading, the brethren light their candles again.*  
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 Let Habakkuk, inspired of God, stand with us on the divine watch, and show forth the light-bearing Angel crying out with a loud voice: "Today salvation has come unto the world, for Christ is risen as Almighty!"  
 *Refrain:* Christ is risen from the dead!  
 *Troparion:* Christ appeared as a male opening the virgin womb; as a mortal He was named a Lamb; blameless, as tasting no defilement, He is our Pascha; and as true God, He was revealed perfect.  
@@ -5165,14 +5165,14 @@ Let Habakkuk, inspired of God, stand with us on the divine watch, and show forth
 *Troparion:* David, the forefather of God, leaped and danced before the shadowy Ark; and we, the holy people of God, beholding the fulfillment of the figures, let us rejoice divinely; for Christ is risen as Almighty!  
 *Then the Ektenia. Exclamation:*  
 > **Priest:** "For Thou art a good God and lovest mankind, and unto Thee we send up glory, to the Father, and to the Son, and to the Holy Spirit, now and ever, and unto ages of ages."
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Let us arise in the deep dawn, and instead of myrrh let us offer a hymn unto the Master; and we shall behold Christ, the Sun of Righteousness, causing life to dawn for all!  
 *Refrain:* Christ is risen from the dead!  
 *Troparion:* Beholding Thy boundless compassion, O Christ, they who were held in the bonds of Hades pressed forward unto the light with joyful feet, praising the eternal Pascha!  
 *Troparion:* Bearing lights, let us go forth to meet Christ coming out of the tomb as a Bridegroom, and with the festive ranks let us celebrate the saving Pascha of God!  
 *Then the Ektenia. Exclamation:*  
 > **Priest:** "For sanctified and glorified is Thy most honorable and majestic name, of the Father, and of the Son, and of the Holy Spirit, now and ever, and unto ages of ages."
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Thou didst descend into the deepest parts of the earth, and didst break the everlasting bars that held fast the shackled, O Christ; and on the third day, like Jonah from the sea monster, Thou didst rise again from the tomb!  
 *Refrain:* Christ is risen from the dead!  
 *Troparion:* Keeping the seals unbroken, O Christ, Thou didst rise from the tomb, Who didst not break the virgin gate at Thy birth; and Thou hast opened unto us the gates of Paradise!
@@ -5200,7 +5200,7 @@ And how the three-day Resurrection of the Lord is reckoned, know thus:[^489] Thu
 Or thus: At the third hour of Friday Christ was crucified; then from the sixth hour until the ninth hour there was darkness: understand this as night for me; behold from the third until the ninth hour is one night-day. Then again after the darkness, the day and night of Friday: behold two night-days. The day of Saturday and its night again: behold three night-days, according to the Evangelist who says: "As it began to dawn toward the first day of the week." If He who promised in the third day bestows grace, He is the only God blessed by the Father and highly exalted: and thus is it good, and glory be unto Him, now and ever, and unto ages of ages. Amen.  
 *Then we say: Having beheld the Resurrection of Christ... with three prostrations. Then the Sticheron, Tone 6:[^490]*  
 Jesus, having risen from the tomb, as He foretold, has given us eternal life and great mercy! *(Thrice).*  
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 He Who delivered the Children from the furnace, becoming man, suffered as a mortal; and through suffering He clothes the mortal with the beauty of incorruption: the only blessed God of our fathers and highly exalted!  
 *Refrain:* Christ is risen from the dead!  
 *Troparion:* The godly-wise women ran after Thee with myrrh; and Him Whom they sought with tears as dead, they worshipped with joy as the living God, and proclaimed the mystic Pascha unto Thy disciples, O Christ!  
@@ -5208,7 +5208,7 @@ He Who delivered the Children from the furnace, becoming man, suffered as a mort
 *Troparion:* We celebrate the death of death, the destruction of Hades, the beginning of another, eternal life; and leaping for joy, we praise the Cause, the only blessed God of our fathers and highly exalted!  
 *Then the Ektenia. Exclamation:*  
 > **Priest:** "Blessed and highly exalted be the majesty of Thy kingdom, of the Father, and of the Son, and of the Holy Spirit, now and ever, and unto ages of ages."
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 This chosen and holy day is the first of Sabbaths, the King and Lord of days, the Feast of feasts, and the Triumph of triumphs, on which we bless Christ unto the ages!  
 *Refrain:* Christ is risen from the dead!  
 *Troparion:* Come, let us partake of the new fruit of the vine, of divine gladness, on the auspicious day of the Resurrection, in the kingdom of Christ, praising Him as God unto the ages!  
@@ -5219,7 +5219,7 @@ This chosen and holy day is the first of Sabbaths, the King and Lord of days, th
 *Troparion (Triadikon):* O Father Almighty, and Word, and Spirit, one Nature united in three Hypostases, beyond substance and beyond divinity, into Thee have we been baptized, and Thee do we bless unto all ages!  
 *Then the Ektenia. Exclamation:*  
 > **Priest:** "For blessed is Thy Name, and glorified is Thy kingdom, of the Father, and of the Son, and of the Holy Spirit, now and ever, and unto ages of ages."
-*Ode 9. Heirmos:[^491]*  
+*Ode 9. Irmos:[^491]*  
 Shine, shine, O New Jerusalem, for the glory of the Lord is risen upon thee! Dance now and be glad, O Zion! And do Thou exult, O pure Theotokos, in the rising of Him Whom thou didst bear!  
 *Troparion:* O divine, O beloved, O most sweet voice of Thine! For Thou hast truly promised to be with us unto the end of the age, O Christ: which we the faithful hold as anchor and hope, and rejoice!  
 *Troparion:* O Pascha, great and most sacred, O Christ! O Wisdom, Word of God, and Power! Grant us more truly to partake of Thee in the unwaning day of Thy kingdom!  
@@ -5295,7 +5295,7 @@ Rejoice, O hallowed divine dwelling of the Most High! For through thee, O Theoto
 
 *Concerning the Moleben on Holy Pascha:[^500]*  
 *It is fitting to know how the Moleben on Holy Pascha is chanted. The Priest says:* Blessed is our God! *And we say:* Amen. *Then the Priest:* Christ is risen... *(Thrice).* *And we at the last proclaim:* And upon those in the tombs bestowing life! *Then:* Christ is risen... *thrice on the kliros. The Priest saying the verses:* Let God arise... *Verse:* As smoke vanishes... *Verse:* So let the sinners perish... *Verse:* This is the day which the Lord hath made... *And we at each verse sing:* Christ is risen... *once. Then the Priest:* Glory: *And we:* Christ is risen... *Priest:* Both now: *We:* Christ is risen... *In place of Alleluia, the Priest says:* Christ is risen from the dead... *And we:* And upon those in the tombs bestowing life! *Then Glory: Both now: The Ypakoë:* Anticipating the dawn...  
-*If thou desirest to append a Canon to any Saint, thou dost likewise first say the Troparion of the Saint once. Glory: Both now:* Anticipating the dawn... *After this the Great Ektenia:* In peace let us pray to the Lord. *Then the Canon of Pascha, with the Heirmos to 6, with the refrain:* Christ is risen! *Note: And to the Saint, if there be one, to 4. On Wednesday and Friday of Bright Week, we chant the Canon of Pascha to 8, with the Theotokia of that same Canon, two troparia. Katavasia:* Let the people sing... *After Ode 6, the Kontakion and Ikos of Pascha. Then the Prokeimenon, Tone 3:* This is the day which the Lord hath made... *Verse:* Give thanks unto the Lord... *Then to the Saint, the Prokeimenon, Gospel from Luke, Resurrectional 6, Pericope 114. Then to the Saint. After Ode 9, in place of "It is truly meet", the Heirmos:* Shine, shine... *Then:* Christ is risen... *(Thrice).* *Then the Ypakoë:* Anticipating the dawn... *Glory: Troparion of the Saint: Both now, Kontakion:* Though Thou didst descend into the tomb... *Then the Ektenia:* Have mercy on us, O God... *After this the Priest says:* Wisdom! *We say:* Christ is risen... *Then the Priest in place of "Glory to Thee, O Christ God":* Christ is risen from the dead... *And we:* And upon those in the tombs bestowing life! *And the dismissal with the Cross, he says thus:* May Christ Who is risen from the dead, trampling down death by death, and upon those in the tombs bestowing life, our true God, through the intercessions of His all-pure Mother... *Then he proclaims:* Christ is risen! *And we answer:* Truly He is risen! *And again we chant:* Christ is risen... *(Thrice).* *Then:* Lord, have mercy *(Thrice), with chanting.*  
+*If thou desirest to append a Canon to any Saint, thou dost likewise first say the Troparion of the Saint once. Glory: Both now:* Anticipating the dawn... *After this the Great Ektenia:* In peace let us pray to the Lord. *Then the Canon of Pascha, with the Irmos to 6, with the refrain:* Christ is risen! *Note: And to the Saint, if there be one, to 4. On Wednesday and Friday of Bright Week, we chant the Canon of Pascha to 8, with the Theotokia of that same Canon, two troparia. Katavasia:* Let the people sing... *After Ode 6, the Kontakion and Ikos of Pascha. Then the Prokeimenon, Tone 3:* This is the day which the Lord hath made... *Verse:* Give thanks unto the Lord... *Then to the Saint, the Prokeimenon, Gospel from Luke, Resurrectional 6, Pericope 114. Then to the Saint. After Ode 9, in place of "It is truly meet", the Irmos:* Shine, shine... *Then:* Christ is risen... *(Thrice).* *Then the Ypakoë:* Anticipating the dawn... *Glory: Troparion of the Saint: Both now, Kontakion:* Though Thou didst descend into the tomb... *Then the Ektenia:* Have mercy on us, O God... *After this the Priest says:* Wisdom! *We say:* Christ is risen... *Then the Priest in place of "Glory to Thee, O Christ God":* Christ is risen from the dead... *And we:* And upon those in the tombs bestowing life! *And the dismissal with the Cross, he says thus:* May Christ Who is risen from the dead, trampling down death by death, and upon those in the tombs bestowing life, our true God, through the intercessions of His all-pure Mother... *Then he proclaims:* Christ is risen! *And we answer:* Truly He is risen! *And again we chant:* Christ is risen... *(Thrice).* *Then:* Lord, have mercy *(Thrice), with chanting.*  
 *And the Liturgy takes place early.*  
 ## On the Holy and Great Sunday of Pascha: Beginning of the Divine Liturgy[^501]
 *First Antiphon, Psalm 65, Tone 2. Verse 1:*  
@@ -5365,7 +5365,7 @@ O Sovereign Lord our God, Maker and Creator of all things, bless the curdled mil
 *We ought to know this also, brethren: NOTE: That our consolation should not be carnal, but spiritual, remembering the divine saying of the Savior:* "Let not your hearts be weighed down with surfeiting and drunkenness." *And the Apostle saying:* "Whether ye eat, or drink, or whatsoever ye do, do all to the glory of God." *Rather let our consolation be in listening to the Holy Scriptures and in being filled with them, especially on such great Feasts, and not in filling the belly beyond the measure handed down by rule to monks from the holy and God-bearing Fathers.*  
 *We begin to read in the Refectory, from this light-bearing day, Chrysostom's Commentaries on the Acts of the Holy Apostles: which we complete unto the Sunday of All Saints.*  
 *The Order of the Panagia performed in Monasteries at the customary Refectory on Holy Pascha, and throughout all Bright Week even until Saturday of New Week:*  
-*The Artos, which is the Prosphora, and around the Cross which is on the Prosphora we write this:* "Christ is risen! Truly He is risen!" *(Thrice).* "We worship His third-day Resurrection!" *And he places it covered in the Panagiarion, and the prayer over the Artos:* "With joy and gladness..." *and the rest. After this, rising from the table, the brethren place it upon the table, singing:* Christ is risen... *(Thrice), and:* Lord, have mercy *(Twice).* *Lord, bless! Then the Cellarer, having received the customary forgiveness from the Superior and the brethren:* "Bow down, holy fathers, and forgive me a sinner!" *We say:* "May God forgive and bless!" *Then taking off his kamilavka, he proclaims in place of the great Name of the Holy Trinity, saying:* "Christ is risen!" *(Thrice).* *And we answer:* "Truly He is risen!" *The same, having signed the Artos cruciformly, says:* "We worship His third-day Resurrection!" *and places it upon the Panagiarion. Then the Cellarer brings the Artos upon the Panagiarion unto the Elder, and the Superior kisses the Artos, and all the brethren after him, chanting Ode 9 Heirmos:* Shine, shine... *and the other two troparia of that Ode, and again the Heirmos:* Shine, shine... *And after the kissing of the Prosphora by all, the Cellarer returning sets it before the Superior, and says:*
+*The Artos, which is the Prosphora, and around the Cross which is on the Prosphora we write this:* "Christ is risen! Truly He is risen!" *(Thrice).* "We worship His third-day Resurrection!" *And he places it covered in the Panagiarion, and the prayer over the Artos:* "With joy and gladness..." *and the rest. After this, rising from the table, the brethren place it upon the table, singing:* Christ is risen... *(Thrice), and:* Lord, have mercy *(Twice).* *Lord, bless! Then the Cellarer, having received the customary forgiveness from the Superior and the brethren:* "Bow down, holy fathers, and forgive me a sinner!" *We say:* "May God forgive and bless!" *Then taking off his kamilavka, he proclaims in place of the great Name of the Holy Trinity, saying:* "Christ is risen!" *(Thrice).* *And we answer:* "Truly He is risen!" *The same, having signed the Artos cruciformly, says:* "We worship His third-day Resurrection!" *and places it upon the Panagiarion. Then the Cellarer brings the Artos upon the Panagiarion unto the Elder, and the Superior kisses the Artos, and all the brethren after him, chanting Ode 9 Irmos:* Shine, shine... *and the other two troparia of that Ode, and again the Irmos:* Shine, shine... *And after the kissing of the Prosphora by all, the Cellarer returning sets it before the Superior, and says:*
 
 *And he says the verse:* Through the prayers of our holy fathers, O Lord Jesus Christ our God, have mercy on us! *And we say:* Amen. *And we sing:* Christ is risen... *(Thrice).* *Glory: The Ypakoë, we say not to chant:* Anticipating the dawn... *Both now: Kontakion, likewise not to chant:* Though Thou didst descend into the tomb... Lord, have mercy *(Twice).* *Lord, bless! The Priest, or if there is no Superior:* Blessed is God Who shows mercy unto us and nourishes us from His great and rich gifts, by His grace and love toward mankind, always, now and ever, and unto ages of ages. *And we say:* Amen. *Then the Superior:* May God forgive and have mercy on them that have served us. *And immediately he goes forth from the Refectory into the Church; and all the brethren according to their rank, the Priest preceding with the Icon of Christ's Resurrection, and the Deacon with the Artos, and the clerics singing:* Christ is risen... *Then the Paraecclesiarch and the other brethren strike all the bells and clappers. And when the Superior and brethren have gone out into the Church, the Priest and Deacon place the Icon and the Artos in their places. And we chant:* And unto us He hath given eternal life! *And we go unto our cells.*  
 *In this manner takes place the kissing of the Prosphora, which is the Artos, throughout all the week of the holy Bright Sunday, even unto Saturday.*  
@@ -5412,8 +5412,8 @@ Thy Resurrection, O Christ Savior, hath enlightened the whole universe, and Thou
 *On the Holy and Great Sunday of Pascha: At Small Vespers (in the evening):*  
 *After the Priest says:* Christ is risen... *(thrice), and the customary verses. Glory: Both now:* Christ is risen... *Immediately the Deacon intones: "Lord, I have cried". Resurrectional Stichera, Tone 2, on 4. Glory: Both now: Dogmatikon, Tone 2:* The mystery hidden from all eternity... *If it be for St. George, then Glory to the Saint, and Both now: Theotokion in the same tone. Then: "O Joyful Light", without an entrance. Prokeimenon:* Who is a god so great... *(thrice), and "Vouchsafe, O Lord". At the Aposticha, Resurrectional Sticheron, Tone 2:* Thy Resurrection, O Christ... *And of the Feast, idiomela, 3, Tone 4, of Great Vespers with their verses. Glory:* Gabriel proclaimed the good tidings... *Both now, Tone 5:* The Day of Resurrection... Christ is risen... *(thrice). Glory: Both now: Troparion:* Today is the salvation... *If April 23, Glory: Troparion of the Saint; Both now: Theotokion:* The mystery hidden from all eternity... *Little Litany, and Dismissal.*  
 *At Great Vespers:* *The Priest, having censed, says:* Glory to the Holy and Consubstantial... *He sings:* Christ is risen... *(thrice), with its customary verses.* *Glory: Both now:* Christ is risen... *(thrice). And the Deacon intones: "Lord, I have cried". Resurrectional Stichera, 3, and of the Annunciation, 4, and of the Saint on 6. Glory: Both now: of the Feast, Tone 6:* The Archangel was sent... *If April 23, Glory to the Saint (see fol. 143), Both now: Theotokion in the tone of the Saint. Entrance, "O Joyful Light". Prokeimenon of Pascha:* Who is a god so great... *Readings of the Feast, 5. After this the Priest says:* And that we may be accounted worthy... *Gospel according to John, Pericope 65: "The same day at evening..." to the end: "...I will not believe." If it be on Monday or Tuesday evening: the Prokeimena of those days are read with their verses, and the Gospel is not read. Then the Litany: "Let us all say..." And: "Vouchsafe, O Lord..." "Let us complete our evening prayer..." At the Litiya, idiomelon stichera of the Feast, 3. Glory: Both now, Tone 2:* Gabriel proclaimed the good tidings... *If St. George: at the Litiya, an idiomelon sticheron of the Temple, and to the Saint* and to the Saint, from Tone 1, 4 stichera, and from Tone 3, 4 stichera. *Glory, Tone 5:* Spring hath shone forth... *Both now: Theotokion in the tone of the Saint. At the Aposticha: one Resurrectional sticheron, and the Paschal Stichera with their verses. Glory: of the Feast, Tone 4:* Today is joy... *Both now: of Pascha:* The Day of Resurrection... *And:* Christ is risen... *(thrice). Troparion of the Feast (thrice). If St. George: Troparion of the Saint (twice), and "Rejoice, O Virgin Theotokos" (once). And the blessing of the loaves, and distribution, and reading of the Feast.*
-*At Matins: The Priest having given the blessing, says:* Christ is risen... *(thrice), and its verses. Glory: Troparion of the Feast. Both now: the same. Then the Great Litany, Polyeleos, Sessional Hymn, and reading of the Feast. Anabathmoi: 1st Antiphon of Tone 4. Prokeimenon and Gospel of the Feast. "Having beheld the Resurrection of Christ..." (thrice). Psalm 50 is not read. But immediately: Glory: Through the intercessions of the Theotokos... Both now: the same. Then the stichos in Tone 6:* Declare His salvation from day to day... *And the Sticheron of the Feast:* The Archangel was sent... *Then the Priest:* Save, O God, Thy people... *Lord, have mercy (12 times). And after the exclamation, the Paschal Canon with its heirmos on 6, and of the Feast with heirmos on 8. Katavasia of the Annunciation, the heirmos sung by both choirs together. After Ode 3, Paschal Kontakion, verse of the Feast; if St. George, also his Ikos. Glory to the Saint (twice). Glory: Both now: Paschal Hypakoë:* Anticipating the dawn... *and litany. Again joy: After Ode 6, Kontakion and Ikos of the Feast, and the reading from Chrysostom's Commentary on John. At Ode 9, we do not sing "More honorable than the Cherubim", but the refrain:* Magnify, O my soul, the earth proclaiming good tidings... *Svitylen: of Pascha, 1; and of the Feast, 2; if St. George, Svitylen of the Saint (twice). Glory: Both now: of Pascha. At the Praises, Resurrectional Stichera, 3; and of the Feast, 3. And the Paschal Stichera with their verses. Glory: of the Feast, Tone 8:* Let the heavens be glad... *Both now: of Pascha, Tone 5:* The Day of Resurrection... *Christ is risen...* *(thrice). Glory: Both now: Troparion of the Feast. Litany, Catechetical Homily of the Feast, and Dismissal. The holy anointing oil is given to the brethren. And the Litiya outside the monastery.*  
-*If St. George: We sing the Paschal Canon with the heirmos and its Theotokia on 8, and the Canon of the Saint, Tone 1, on 4. Melodic model: Tone 1, Podoben: "The Day of Resurrection" (Въскрⷵнїа дн҃ь): Katavasia: that same Heirmos, not observing the other.*  
+*At Matins: The Priest having given the blessing, says:* Christ is risen... *(thrice), and its verses. Glory: Troparion of the Feast. Both now: the same. Then the Great Litany, Polyeleos, Sessional Hymn, and reading of the Feast. Anabathmoi: 1st Antiphon of Tone 4. Prokeimenon and Gospel of the Feast. "Having beheld the Resurrection of Christ..." (thrice). Psalm 50 is not read. But immediately: Glory: Through the intercessions of the Theotokos... Both now: the same. Then the stichos in Tone 6:* Declare His salvation from day to day... *And the Sticheron of the Feast:* The Archangel was sent... *Then the Priest:* Save, O God, Thy people... *Lord, have mercy (12 times). And after the exclamation, the Paschal Canon with its irmos on 6, and of the Feast with irmos on 8. Katavasia of the Annunciation, the irmos sung by both choirs together. After Ode 3, Paschal Kontakion, verse of the Feast; if St. George, also his Ikos. Glory to the Saint (twice). Glory: Both now: Paschal Hypakoë:* Anticipating the dawn... *and litany. Again joy: After Ode 6, Kontakion and Ikos of the Feast, and the reading from Chrysostom's Commentary on John. At Ode 9, we do not sing "More honorable than the Cherubim", but the refrain:* Magnify, O my soul, the earth proclaiming good tidings... *Svitylen: of Pascha, 1; and of the Feast, 2; if St. George, Svitylen of the Saint (twice). Glory: Both now: of Pascha. At the Praises, Resurrectional Stichera, 3; and of the Feast, 3. And the Paschal Stichera with their verses. Glory: of the Feast, Tone 8:* Let the heavens be glad... *Both now: of Pascha, Tone 5:* The Day of Resurrection... *Christ is risen...* *(thrice). Glory: Both now: Troparion of the Feast. Litany, Catechetical Homily of the Feast, and Dismissal. The holy anointing oil is given to the brethren. And the Litiya outside the monastery.*  
+*If St. George: We sing the Paschal Canon with the irmos and its Theotokia on 8, and the Canon of the Saint, Tone 1, on 4. Melodic model: Tone 1, Podoben: "The Day of Resurrection" (Въскрⷵнїа дн҃ь): Katavasia: that same Irmos, not observing the other.*  
 *The Hours are according to Paschal custom.*  
 *At the Divine Liturgy: Paschal Antiphons. After the Entrance, we say the verse:* In the congregations bless ye God... *Christ is risen...* *(thrice), and Troparion of the Feast. Glory: Kontakion of Pascha. Both now: Kontakion of the Feast. In place of the Trisagion:* As many as have been baptized into Christ... *Prokeimenon, Epistle, Alleluia, and Gospel first of the Annunciation, then of the day, and in order the Divine Liturgy of Chrysostom. Communion verse of the day and of the Feast.*  
 *Commemoration of the Holy Great-Martyr George: If it fall on one of the days of Bright Week: Concerning this see the Typikon chapter above on Great Friday, Chapter 104 (see fol. 196 and 143).*  
@@ -5428,8 +5428,8 @@ Thy Resurrection, O Christ Savior, hath enlightened the whole universe, and Thou
 *Before the beginning, the Paraecclesiarch, having lit the church lamps and candles, strikes the great iron simandron. And when they have assembled in the church, the Priest and the Deacon, having made the customary reverence to the Superior and entered into the sanctuary, vest in bright priestly vestments. The Priest, standing before the Holy Table with the censer, censes cruciformly, saying:* Blessed is our God, always, now and ever, and unto ages of ages. *And we:* Amen. *The Priest sings:* Christ is risen... *(thrice). Likewise also we sing:* Christ is risen... *(thrice), with its verses, as at Sunday Vespers (see fol. 186).*  
 *(Note: Especially according to the Greek Typikon, these verses are taken from Psalm 117: "Give thanks unto the Lord..." which are also said at "God is the Lord". See after Vespers on Sunday described above, which was set down on fol. 187).*  
 *Then the Great Litany, and after the exclamation the Superior or Priest begins:* The Day of Resurrection, let us be radiant...  
-*It is fitting to know that after the Priest gives the blessing, while we sing "Christ is risen...", the Priest censes the Holy Table according to custom, and the entire sanctuary. At the beginning of the Canon, he goes forth and censes the church and the choirs according to their rank. After "Christ is risen...", it is not permitted for us to say, neither is it written to say "Having beheld the Resurrection of Christ" as on Sundays, nor Psalm 50. Then we sing the Canon: Heirmos twice, and the troparia on 6. After each ode, Katavasia: the Heirmos sung by both choirs together.*  
-*Know that the Priest does not sing the heirmos on the other odes, as at the Resurrection service, nor are deacon's litanies intoned, except visibly after Odes 3, 6, and 9. After Ode 3, Hypakoë:* Anticipating the dawn... *and the Reading.[^512] (Note: In the Ninth Book, at the beginning, is the Homily on John, St. John Chrysostom's Commentary. From this day we begin this Book, and complete it unto All Saints; and then we begin the second). After Ode 6, Kontakion:* Though Thou didst descend into the grave... *The Ikos is not read, but we read the Prologue (Synaxarion). Then:* Having beheld the Resurrection of Christ, let us worship... *(thrice), and:* Jesus having risen from the tomb... *with Glory: Both now:* *(thrice). And the remaining odes; the Svitylen (Exapostilarion) thrice.*  
+*It is fitting to know that after the Priest gives the blessing, while we sing "Christ is risen...", the Priest censes the Holy Table according to custom, and the entire sanctuary. At the beginning of the Canon, he goes forth and censes the church and the choirs according to their rank. After "Christ is risen...", it is not permitted for us to say, neither is it written to say "Having beheld the Resurrection of Christ" as on Sundays, nor Psalm 50. Then we sing the Canon: Irmos twice, and the troparia on 6. After each ode, Katavasia: the Irmos sung by both choirs together.*  
+*Know that the Priest does not sing the irmos on the other odes, as at the Resurrection service, nor are deacon's litanies intoned, except visibly after Odes 3, 6, and 9. After Ode 3, Hypakoë:* Anticipating the dawn... *and the Reading.[^512] (Note: In the Ninth Book, at the beginning, is the Homily on John, St. John Chrysostom's Commentary. From this day we begin this Book, and complete it unto All Saints; and then we begin the second). After Ode 6, Kontakion:* Though Thou didst descend into the grave... *The Ikos is not read, but we read the Prologue (Synaxarion). Then:* Having beheld the Resurrection of Christ, let us worship... *(thrice), and:* Jesus having risen from the tomb... *with Glory: Both now:* *(thrice). And the remaining odes; the Svitylen (Exapostilarion) thrice.*  
 *At the Praises, Resurrectional Stichera on 4, Tone 2:*  
 *Stichos:* Praise Him for His mighty acts; praise Him according to the multitude of His greatness. (Ps. 150:2)  
 *Sticheron:* Every breath and all creation glorifies Thee, O Lord; for by the Cross Thou didst abolish death, that Thou mightest show unto the peoples Thy Resurrection from the dead, as the only Lover of mankind.  
@@ -5440,7 +5440,7 @@ Thy Resurrection, O Christ Savior, hath enlightened the whole universe, and Thou
 *Stichos:* Praise Him with well-tuned cymbals; praise Him with cymbals of jubilation. (Ps. 150:5)  
 *Sticheron:* An Angel indeed brought the "Rejoice!" unto her that is Full of Grace before Thy Conception, O Lord; and an Angel rolled away the stone of Thy glorious tomb at Thy Resurrection. The one, in place of sorrow, uttered tokens of gladness; the other, in place of death, proclaimed unto us the Master, the Giver of Life. Therefore do we cry aloud unto Thee: O Benefactor of all, Lord, glory to Thee!  
 *And the Paschal Stichera with their verses. "Christ is risen..." (thrice). Litany, and Dismissal with the Cross. And the First Hour, according to the order indicated (see fol. 184). (Note: In this manner the Matins service takes place throughout all Bright Week).*  
-*It is fitting to know that we make a Procession outside the monastery today,[^513] carrying banners before us, and holding in our hands the Holy Gospel, the Precious Cross, and the icons of Christ's Resurrection, the All-Pure Theotokos, and the Venerable Wonderworkers. And singing: the Paschal Canon, with the Theotokia of the same Canon, two troparia on 8. And Katavasia: the Heirmos. Then, after Ode 9, the reading of the Gospel pericope, we say: "Having beheld the Resurrection of Christ" (thrice); then the sticheron: "Jesus having risen from the tomb" (thrice); then the Ode, and the rest of the Moleben (see fol. 181).*  
+*It is fitting to know that we make a Procession outside the monastery today,[^513] carrying banners before us, and holding in our hands the Holy Gospel, the Precious Cross, and the icons of Christ's Resurrection, the All-Pure Theotokos, and the Venerable Wonderworkers. And singing: the Paschal Canon, with the Theotokia of the same Canon, two troparia on 8. And Katavasia: the Irmos. Then, after Ode 9, the reading of the Gospel pericope, we say: "Having beheld the Resurrection of Christ" (thrice); then the sticheron: "Jesus having risen from the tomb" (thrice); then the Ode, and the rest of the Moleben (see fol. 181).*  
 *At the Divine Liturgy, the Paschal Antiphons are sung without change, as indicated on Sunday of Pascha (see fol. 182).*  
 *Prokeimenon, Tone 8:* Their sound is gone out into all the earth, and their words unto the ends of the world. (Ps. 18:5) *Stichos:* The heavens declare the glory of God, and the firmament proclaims His handiwork. (Ps. 18:2)  
 *Epistle in the Acts of the Apostles, Pericope 2 (Acts 1:12–17, 21–26):* In those days, the Apostles returned unto Jerusalem...  
@@ -5656,7 +5656,7 @@ Thou didst ascend upon the Cross, O Jesus, Who camest down from Heaven; Thou cam
 *Gospel according to John, Pericope 7 (John 3:22–33):* At that time, Jesus and His disciples came...  
 *Communion verse:* Receive ye the Body of Christ; taste ye of the fountain of immortality. *And the rest of the Liturgy. We process unto the Refectory as is customary on Bright Week (see fol. 189).*  
 *In the Refectory, when the brethren are seated: The Cellarer, having broken into pieces the Artos, which was elevated throughout the entire week in place of the Panagia, brings it to the Superior; and the Superior takes the portion of the Panagia, and then distributes it to the brethren to eat before the customary meal, and so we consume it. First having said the "Our Father", and the customary blessing of the table, we sit down to eat. And the Reader begins the Reading. In the Refectory there is great consolation for the brethren.*  
-*After rising from the table: "Christ is risen..." (thrice). And: "Blessed is God Who hath mercy upon us and nourishes us from our youth..." Then: "Glory to Thee, O Lord; glory to Thee, O King; glory to Thee, O Holy One." Glory: Both now: Lord, have mercy (thrice). Bless, O Lord. The Cellarer Here the serving Deacon, taking the bread with three fingers of both hands, signs the Panagiarion with it cruciformly,[^526] saying, in place of the Great Name of the Holy Trinity:* Christ is risen! *(thrice). We answer likewise:* Truly He is risen! *Then holding the bread he says:* Most Holy Theotokos, help us! *We say:* Through her prayers, O Christ God, have mercy and save us! *And:* All generations call thee blessed. *And the Heirmos of Ode 9. Svitylen: with both of its Troparia. And again, this Svitylen. Then the Superior says, or if there is none, the Priest:* Unto the exceeding prayers of the all-blessed Lady: *We say:* Through her prayers! *And the Priest:* The merciful and compassionate Lord hath given food unto them that fear Him. *Then:* Christ is risen! *(thrice), not chanted. Trisagion; after "Our Father": Hypakoë:* Anticipating the dawn... *Glory: Both now: Kontakion:* Though Thou didst descend into the grave... *Lord, have mercy (twice). Bless, O Lord. And the Priest says the Dismissal:* Blessed is God Who hath mercy upon us and nourishes us from His rich gifts by His grace and love for mankind! *We say:* Amen. *And the customary forgiveness.*
+*After rising from the table: "Christ is risen..." (thrice). And: "Blessed is God Who hath mercy upon us and nourishes us from our youth..." Then: "Glory to Thee, O Lord; glory to Thee, O King; glory to Thee, O Holy One." Glory: Both now: Lord, have mercy (thrice). Bless, O Lord. The Cellarer Here the serving Deacon, taking the bread with three fingers of both hands, signs the Panagiarion with it cruciformly,[^526] saying, in place of the Great Name of the Holy Trinity:* Christ is risen! *(thrice). We answer likewise:* Truly He is risen! *Then holding the bread he says:* Most Holy Theotokos, help us! *We say:* Through her prayers, O Christ God, have mercy and save us! *And:* All generations call thee blessed. *And the Irmos of Ode 9. Svitylen: with both of its Troparia. And again, this Svitylen. Then the Superior says, or if there is none, the Priest:* Unto the exceeding prayers of the all-blessed Lady: *We say:* Through her prayers! *And the Priest:* The merciful and compassionate Lord hath given food unto them that fear Him. *Then:* Christ is risen! *(thrice), not chanted. Trisagion; after "Our Father": Hypakoë:* Anticipating the dawn... *Glory: Both now: Kontakion:* Though Thou didst descend into the grave... *Lord, have mercy (twice). Bless, O Lord. And the Priest says the Dismissal:* Blessed is God Who hath mercy upon us and nourishes us from His rich gifts by His grace and love for mankind! *We say:* Amen. *And the customary forgiveness.*
 *And this we do until the Apodosis of the Feast of Pascha.*  
 *It is fitting to know that at the 9th Hour, we sing the three psalms, as on every day: and we say the Troparion:* O Compassionate One, Thou didst descend from on high... *And the Kontakion:* Though Thou didst descend into the grave, O Immortal One...
 
@@ -5723,7 +5723,7 @@ O Lover of mankind, great and unsearchable is the multitude of Thy compassions! 
 *It is fitting to know: If the commemoration of the Holy Great-Martyr George should coincide on this Sunday of Thomas, Chapter 105:[^530]*  
 *At Small Vespers: Stichera of the feast on 4. Glory: to the Saint. Both now: of the feast. At the Aposticha: Stichera to the Saint with his verses. Glory: to the Saint. Both now: of the feast. Troparion to the Saint. Glory: Both now: of the feast. Little Litany, and Dismissal.*  
 *At Great Vespers: According to custom: "Blessed is the man..." On "Lord, I have cried": Stichera of the feast on 6, and to the Saint on 4. Glory: to the Saint, Tone 6: "It is meet and right..." Both now: of the feast. Entrance, and Readings of the Saint. At the Litiya: of the feast, Tone 6: "O Lord, with the unendurable..."; then Tone 8: "Touch My side, O Thomas..." Glory: to the Saint, Tone 5: "Spring hath shone forth..." Both now: of the feast, Tone 8: "While the doors were shut..." At the Aposticha: of the feast. Glory: to the Saint, Tone 4: "Of the noetic Adam..." Both now: of the feast, Tone 5: "O Lover of mankind, great..." At the blessing of the loaves: Troparion of the feast (twice), and to the Saint (once). And reading on Sunday from the Acts of the Apostles.*  
-*At Matins: At "God is the Lord": Troparion of the feast (twice). Glory: to the Saint. Both now: of the feast. After the Kathismata: Sessional hymns of the feast and the reading of the day. Polyeleos and Sessional hymns of the feast and reading of the Saint. Anabathmoi: 1st Antiphon of Tone 4. Prokeimenon: "Let every breath..." Gospel of the feast, from Matthew, Pericope 116. "Having beheld the Resurrection of Christ" (thrice). Psalm 50. Glory: Through the intercessions of the Apostles... Both now: Through the intercessions of the Theotokos... Sticheron of the feast, Tone 6: "While the doors were shut..." Canons: of the feast with the Heirmos on 8, and to the Saint on 6. Katavasia: Heirmos: "The Day of Resurrection...", both choirs together. After Ode 3: Kontakion to the Saint and Sessional hymn; Glory: Both now: of the feast, and the reading in the Prologue: "Read the Renewal". After Ode 6: Kontakion and Ikos of the feast, and reading in the Prologue and Synaxarion. At Ode 9: we do not sing the verses, but "Holy is the Lord our God" in Tone 4. Svitylen of the feast: "My disciples...", Glory: to the Saint, Both now: of the feast: "Today..." At the Praises: Stichera of the feast, 3, and to the Saint, 3. Stichos in Tone 6: "God is magnified in the righteous...", and to the Saint, 4... Glory: of the feast. Both now: "Thou art all-glorious..." Great Doxology. Troparion to the Saint; Glory: Both now: of the feast. Litany, Dismissal, and customary procession. Glory: Both now: Gospel Sticheron. Chanted in the Narthex. At the Hours: Troparion of the feast; Glory: to the Saint; Both now: Kontakion of the feast. At the Divine Liturgy: Beatitudes of the feast, Ode 3 on 4, and to the Saint, Ode 6 on 4. After the Entrance: Troparion of the feast and to the Saint. Glory: Kontakion to the Saint; Both now: Kontakion of the feast. Prokeimenon, Epistle, Alleluia, Gospel, and Communion verse first of the feast, then of the Saint.*  
+*At Matins: At "God is the Lord": Troparion of the feast (twice). Glory: to the Saint. Both now: of the feast. After the Kathismata: Sessional hymns of the feast and the reading of the day. Polyeleos and Sessional hymns of the feast and reading of the Saint. Anabathmoi: 1st Antiphon of Tone 4. Prokeimenon: "Let every breath..." Gospel of the feast, from Matthew, Pericope 116. "Having beheld the Resurrection of Christ" (thrice). Psalm 50. Glory: Through the intercessions of the Apostles... Both now: Through the intercessions of the Theotokos... Sticheron of the feast, Tone 6: "While the doors were shut..." Canons: of the feast with the Irmos on 8, and to the Saint on 6. Katavasia: Irmos: "The Day of Resurrection...", both choirs together. After Ode 3: Kontakion to the Saint and Sessional hymn; Glory: Both now: of the feast, and the reading in the Prologue: "Read the Renewal". After Ode 6: Kontakion and Ikos of the feast, and reading in the Prologue and Synaxarion. At Ode 9: we do not sing the verses, but "Holy is the Lord our God" in Tone 4. Svitylen of the feast: "My disciples...", Glory: to the Saint, Both now: of the feast: "Today..." At the Praises: Stichera of the feast, 3, and to the Saint, 3. Stichos in Tone 6: "God is magnified in the righteous...", and to the Saint, 4... Glory: of the feast. Both now: "Thou art all-glorious..." Great Doxology. Troparion to the Saint; Glory: Both now: of the feast. Litany, Dismissal, and customary procession. Glory: Both now: Gospel Sticheron. Chanted in the Narthex. At the Hours: Troparion of the feast; Glory: to the Saint; Both now: Kontakion of the feast. At the Divine Liturgy: Beatitudes of the feast, Ode 3 on 4, and to the Saint, Ode 6 on 4. After the Entrance: Troparion of the feast and to the Saint. Glory: Kontakion to the Saint; Both now: Kontakion of the feast. Prokeimenon, Epistle, Alleluia, Gospel, and Communion verse first of the feast, then of the Saint.*  
 
 *Sunday of Saint Thomas: At Matins*  
 
@@ -5746,14 +5746,14 @@ Beholding My side and the wounds of the nails, O Thomas, why dost thou disbeliev
 *Let every breath praise the Lord. Matins Gospel 1, from Matthew, Pericope 116 (Matt. 28:16–20):* At that time, the eleven disciples... *Then: "Having beheld the Resurrection of Christ" (thrice). Psalm 50. Glory: Through the intercessions of the Apostles... Both now: Through the intercessions of the Theotokos... Stichos: Have mercy on me, O God... Sticheron, Tone 6: "While the doors were shut..." (written at Great Vespers on "Lord, I have cried", Glory: Both now, see fol. 201). Or as the Greek custom prefers: "Jesus having risen from the tomb..." And: "Save, O God, Thy people..."*  
 
 *Canon of Thomas Sunday, a creation of John the Monk, Tone 1:[^531]*  
-*Heirmos twice, and the troparia on 12.*  
-*Ode 1. Heirmos:*  
+*Irmos twice, and the troparia on 12.*  
+*Ode 1. Irmos:*  
 Let us all sing a song of victory unto Him Who delivered Israel from bitter servitude to Pharaoh, and led them dryshod through the depth of the sea; for He is glorified!  
 *Troparion:* Today is springtime for our souls, because Christ, having shone forth from the tomb like the sun on the third day, hath driven away the dark tempest of our sin; let us hymn Him, for He is glorified!  
 *Troparion:* The Queen of seasons, bringing gifts unto the queen of days, the radiant day, adorns the chosen people of the Church, unceasingly hymning the Risen Christ!  
 *Troparion:* Neither the gates of death, O Christ, nor the seals of the tomb, nor the bolts of the doors resisted Thee; but having risen, Thou didst stand among Thy friends, O Master, granting peace which passes all understanding!  
 *Katavasia: "The Day of Resurrection...", both choirs together.*  
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Establish me, O Christ, upon the immovable rock of Thy commandments, and enlighten me with the light of Thy countenance; for there is none holy above Thee, O Lover of mankind!  
 *Troparion:* Having made us new instead of old, and having made us incorruptible through Thy corruptless Cross, O Christ, Thou didst command us to live worthily in newness of life!  
 *Troparion:* In the tomb enclosed within Thy circumscribed flesh, O Uncircumscribed Christ, Thou didst rise, and while the doors were shut, Thou didst stand among Thine own disciples, O Almighty One!  
@@ -5763,20 +5763,20 @@ Establish me, O Christ, upon the immovable rock of Thy commandments, and enlight
 Even as Thou didst come into the midst of Thy disciples, O Savior, granting them peace: come also unto us and save us!  
 *Glory: Both now: The same.*  
 *And the Reading in the Theologian (St. Gregory the Theologian), whereof the incipit is: "To honor renewal..."[^532]*  
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 A great mystery is the dispensation of Thy coming, O Christ; for Habakkuk, foreseeing this from on high, cried out unto Thee: Thou didst go forth for the salvation of Thy people, O Lover of mankind!  
 *Troparion:* Healing of old the taste of the bitter fruit, Christ now by the honeycomb hath granted enlightenment unto our forefather, and His own sweet communion!  
 *Troparion:* Having drawn wealth from an instealable treasure, by divine grace, from Thy side pierced with the spear, the Twin fills the world with wisdom and understanding!  
 *Troparion:* Thou rejoicest when searched out, O Lover of mankind; therefore Thou dost command Thomas, stretching forth Thy pierced side, confirming unto the world, O Christ, Thy third-day rising!  
 *Troparion:* Thy most blessed tongue is praised, O Twin! For it first piously proclaimed Jesus as God the Life-Giver, filled with grace from His breathing!  
 *Katavasia: "Upon the divine watchtower..."*  
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Rising early from the night, we hymn Thee, O Christ, Co-unoriginate with the Father, and Savior of our souls, Who grantest peace unto the world, O Lover of mankind!  
 *Troparion:* Standing among His grieving friends, the Savior by His coming takes away their sorrow, and moves them to dance by His Resurrection!  
 *Troparion:* O truly praised and awesome undertaking of Thomas! For boldly did he touch the side that shone with divine fire!  
 *Troparion:* The unbelief of Thomas was shown unto us as the mother of faith; for Thou in Thy wisdom dost provide what is profitable, as the Lover of mankind!  
 *Katavasia: "Let us awake at the dawn of early morning..."*  
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Thou didst save the prophet from the whale, O Lover of mankind; lead me also up from the depth of sins, I pray Thee!  
 *Troparion:* Thou didst not leave Thomas, O Master, sinking in the deep of unbelief, stretching forth Thy hands for examination!  
 *Troparion:* Our Savior said: Touching Me, see that I bear flesh and bones; I have not changed!  
@@ -5796,7 +5796,7 @@ Thomas is called the Twin (Didymus), either because he was born a twin with anot
 This was the second appearance of Christ; the third was at the Sea of Tiberias, at the catching of the fish, when He also partook of food, which was consumed by divine fire as He Himself knows, presenting a most certain assurance of the Resurrection; then He appeared at Emmaus; fifth, in Galilee, unto the Eleven, as it says: He appeared, until He was taken up, working many and supernatural signs before the disciples after the Resurrection; for He showed not these things unto many. All these things the Evangelists were moved to write down, because it was not possible for many, and for men living in the world, to hear them, seeing that they were exceedingly supernatural.  
 By the prayers of that Apostle Thomas, O Christ our God, have mercy on us, now and ever, and unto ages of ages. Amen.  
 
-*Ode 7. Heirmos:[^535]*  
+*Ode 7. Irmos:[^535]*  
 When the musical harmony summoned the people to worship the image, singing Zion-like songs from the images, the youths of the Virgin destroyed the tyrant's wicked decree, and turned the flame into dew, singing the hymn: O God of our fathers and our God, supremely exalted, blessed art Thou!  
 *Troparion:* As the first of days and the sovereign, light-bearing son, wherein it is meet for the new and divine people to rejoice with trembling; for it brings the image of the age to come, as an eighth day: O God of our fathers and our God, supremely exalted, blessed art Thou!  
 *Troparion:* A bold mind, bringing us faith through unbelief, Thomas the Twin dispels the dark ignorance of all the ends of the earth by his faithful unbelief, and weaves a crown for himself, saying unto Thee: Thou art the Lord, O God of our fathers and our God, supremely exalted, blessed art Thou!  
@@ -5804,14 +5804,14 @@ When the musical harmony summoned the people to worship the image, singing Zion-
 *Troparion:* With fear, Thomas placed his hand into Thy life-bearing side, O Christ, and trembling, he perceived the twofold operation, O Savior, in the two natures united in Thee without confusion; and with faith he cried aloud, saying: Thou art the Lord, supremely exalted above the fathers and our God, blessed art Thou!  
 *Katavasia: "The Children delivered from the furnace..."[^536]*  
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Unto Him Who preserved the children in the burning furnace of flame, and descended unto them in the likeness of an Angel: sing unto the Lord, and supremely exalt Him unto all ages!  
 *Troparion:* Having yearned for Thy joyful sight, Thomas, who formerly had disbelieved, was accounted worthy thereof; and he named Thee God and Lord, O Master, Whom we supremely exalt unto all ages!  
 *Troparion:* Unto Him Who cast away the disbelief of Thomas, and showed His side, and was touched by his palm: sing unto the Lord, and supremely exalt Him unto all ages!  
 *Troparion:* Having theologically proclaimed with a God-bearing tongue Thy difficult-to-attain treasure hidden for ages, Thomas said: Sing unto the Lord, and supremely exalt Him unto all ages!  
 *Katavasia: "This chosen and holy day..." We do not sing the Magnificat ("More honorable...").*  
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Thee, the radiant lamp, and Mother of God, all-rooted glory, and higher than all creatures, we magnify with hymns!  
 *Troparion:* Thy radiant day and all-radiant Christ of all-radiant grace, wherein Thou didst appear in fair beauty unto Thy disciples, we magnify in hymns!  
 *Troparion:* Thee, touched in the side with an earthen palm, yet not consuming them with the fire of the immaterial Divine Essence, we magnify in hymns!  
@@ -5880,8 +5880,8 @@ O full of grace, beholding the wonder of wonders in thee, creation rejoices; for
 *After the 2nd Kathisma, Sessional Hymn, Tone 1:*  
 *Tone 1, Podoben: "Thy Tomb, O Savior" (Гро́бъ тво́й, Спа́се):*  
 By touching the unendurable side with his hand, the Twin Thomas was not consumed by the touch, but remained examining the abundant wounds of Him Who was pierced for our sake: Thou art my Lord and my God, even though Thou didst endure suffering! *Glory: Both now: The same.*  
-*Reading. Then: "Having beheld the Resurrection of Christ" (once). And Psalm 50. Thus we do every day until the Ascension. But we do not chant the tone verses, that is, we do not stichologize the biblical canticles in this week, but begin the Canon from the Heirmoi of the feast, chanting on 12; and the Menaion on 4 and the Canon of the Menaion on 4. After Ode 3, Sessional Hymn of the Saint; Glory: Both now: Sessional Hymn of the feast. After Ode 6, Kontakion of the feast and Ikos.*
-*If the commemoration of a Great Saint should occur, we sing the feast with the Heirmos on 6, and the Saint on 6. After Ode 3, Kontakion and Ikos of the feast, and Sessional Hymn in the Menaion; Glory: Both now: of the feast. After Ode 6, Kontakion of the Saint and Ikos. And we read in the Prologue. At Ode 9, the Magnificat ("More honorable...") is always chanted, except on the Sundays of Pentecostarion; only on the Sunday of the Holy Fathers is "More honorable..." chanted. After Ode 9, Exapostilarion of the feast; Glory: to the Saint; Both now: of the feast.*  
+*Reading. Then: "Having beheld the Resurrection of Christ" (once). And Psalm 50. Thus we do every day until the Ascension. But we do not chant the tone verses, that is, we do not stichologize the biblical canticles in this week, but begin the Canon from the Irmoi of the feast, chanting on 12; and the Menaion on 4 and the Canon of the Menaion on 4. After Ode 3, Sessional Hymn of the Saint; Glory: Both now: Sessional Hymn of the feast. After Ode 6, Kontakion of the feast and Ikos.*
+*If the commemoration of a Great Saint should occur, we sing the feast with the Irmos on 6, and the Saint on 6. After Ode 3, Kontakion and Ikos of the feast, and Sessional Hymn in the Menaion; Glory: Both now: of the feast. After Ode 6, Kontakion of the Saint and Ikos. And we read in the Prologue. At Ode 9, the Magnificat ("More honorable...") is always chanted, except on the Sundays of Pentecostarion; only on the Sunday of the Holy Fathers is "More honorable..." chanted. After Ode 9, Exapostilarion of the feast; Glory: to the Saint; Both now: of the feast.*  
 *At the Praises, Stichera of the Octoechos on 4, Tone 1:*  
 We hymn Thy saving Passion, O Christ, and we glorify Thy Resurrection! *Penitential:*  
 Another world awaits thee, O my soul, and the Judge Who is about to expose thy hidden and evil deeds; remain not therefore in the things here below, but anticipate, crying aloud unto the Judge: O God, cleanse me and save me! *Martyric:*  
@@ -5902,7 +5902,7 @@ While the disciples were in doubt, on the eighth day the Savior stood in their m
 *On Monday at the Divine Liturgy, at the Beatitudes, the Triodion:*  
 *Take heed: Know that these Triodia and Canons at Compline are chanted among us Slavs at the Beatitudes according to former custom; for in the Greek Pentecostarion, that is, the Flowery Triodion, I did not find them; therefore, according to the proper mind of Joseph the composer and according to the arrangement by acrostics (which, even if they were formerly placed, were corrupted from poorly translated Slavonic versions), we could not fully restore them; yet as I found them in the Slavonic, so have I set them forth, preserving the sense intact for Orthodox Christians, and correcting the orthography.*  
 *A composition of Joseph, whereof the Acrostic is: (`АСЕІДЕССІѠСИФ`), that is: "Joseph also hymns Thee."[^545]*  
-*Tone 1, Ode 1. Heirmos: Thy victorious right hand...*  
+*Tone 1, Ode 1. Irmos: Thy victorious right hand...*  
 *Stichos: In Thy Kingdom remember us, O Lord, when Thou comest into Thy Kingdom.*  
 **A** Let us sing unto God as the Victor, Who by death cast down death, and raised the human race with Himself, honoring it most richly with incorruption!  
 *Stichos: Blessed are the poor in spirit, for theirs is the Kingdom of Heaven.*  
@@ -5912,7 +5912,7 @@ While the disciples were in doubt, on the eighth day the Savior stood in their m
 *Stichos: Blessed are the meek, for they shall inherit the earth.*  
 **I** Beholding Christ risen in the flesh from the dead, O Mother of God, thou didst rejoice; pray Him now to grant me also joy-creating tears of repentance, that I may then find divine consolation, O pure one!  
 
-*Ode 8. Heirmos: The Children in the furnace... Stichos: Blessed are they that hunger and thirst after righteousness...*  
+*Ode 8. Irmos: The Children in the furnace... Stichos: Blessed are they that hunger and thirst after righteousness...*  
 **D** By Thy Cross Thou didst destroy the curse, being laid in the tomb; and having cast down the dark kingdom of hades, O my Christ O Jesus, having cast down its kingdom, and having risen, Thou didst raise all creation with Thyself; therefore we hymn Thee unto all ages!
 *Stichos: Blessed are the merciful, for they shall obtain mercy.*  
 **E** When Thou didst ascend the Cross, the sun was darkened; and when Thou didst descend into hades, O Lover of mankind, light shone forth unto the souls sitting in darkness and buried in bitter death; therefore we hymn Thee unto all ages!  
@@ -5921,7 +5921,7 @@ While the disciples were in doubt, on the eighth day the Savior stood in their m
 *Stichos: Blessed are the peacemakers, for they shall be called the children of God.*  
 **S** O Virgin who barest in thine arms Christ incarnate of thee: pray Him now to receive me also, who have gone astray in all the pathlessness of life and in countless sins, finding ever within me a sluggish disposition!  
 
-*Ode 9. Heirmos: The Image of the pure birth-giving...*  
+*Ode 9. Irmos: The Image of the pure birth-giving...*  
 *Stichos: Blessed are they that are persecuted for righteousness' sake, for theirs is the Kingdom of Heaven.*  
 **I** The sun, seeing Thee, the Word, the Unsetting Sun, crucified in the midst of thieves, was darkened; the mountains, the hills, the earth, and the sea shrank back; hades trembled, releasing the prisoners whom it held, as they sang Thy praises!  
 *Stichos: Blessed are ye when men shall revile you, and persecute you...*  
@@ -5965,7 +5965,7 @@ Thou who didst conceive the Divine Fire unconsumed, and didst bear without seed 
 *After the 2nd Kathisma, Sessional Hymn, Tone 5:*  
 *Tone 5, Podoben: "The Word Co-Unoriginate" (Собезнача́льное Сло́во):*  
 Let us praise with hymns the Apostle and disciple of Christ in his memory; for having touched the wounds of the nails and searched out the abundant faith in a God-befitting manner, he confirmed our thoughts in the world, and prays the Savior that our souls may find mercy! *Glory: Both now: The same.*  
-*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the feast with the Heirmos on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of the Menaion; Kontakion and Exapostilarion of the feast.*  
+*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the feast with the Irmos on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of the Menaion; Kontakion and Exapostilarion of the feast.*  
 *At the Praises, Stichera on 4, Tone 4:*  
 Thou Who didst endure the Crucifixion, and didst abolish death, and didst rise from the dead: bring peace into our life, O Lord, as the only Almighty One!  
 Leave me not, O my Savior, held fast by sinful slothfulness; raise my thought unto repentance, and show me forth an approved laborer of Thy vineyard, granting me the reward of the eleventh hour, and great mercy! *Martyric:*  
@@ -5979,7 +5979,7 @@ While the doors were locked, Thou didst stand among the disciples, O Christ; the
 *Then the First Hour, and the rest according to custom, and Dismissal.*  
 
 *On Tuesday at the Beatitudes, Tone 1, Triodion:*  
-*Whereof the Acrostic is: (`ѰАЛѠ ѲЕѠ ІѠСИФ`), that is: "I will sing unto God, Joseph."[^548] Ode 2. Heirmos: See, see that I am God...*  
+*Whereof the Acrostic is: (`ѰАЛѠ ѲЕѠ ІѠСИФ`), that is: "I will sing unto God, Joseph."[^548] Ode 2. Irmos: See, see that I am God...*  
 *Stichos: In Thy Kingdom remember us, O Lord, when Thou comest into Thy Kingdom.*  
 **Ps** Let us sing today unto the Lord, and let us shout aloud unto Him Who was crucified for our sake, and cast down the author of evil, and was laid in the tomb, and gave life unto the dead by His rising!  
 *Stichos: Blessed are the poor in spirit, for theirs is the Kingdom of Heaven.*  
@@ -5989,7 +5989,7 @@ While the doors were locked, Thou didst stand among the disciples, O Christ; the
 *Stichos: Blessed are the meek, for they shall inherit the earth.*  
 **O** O thy wonders! O fearful hearing! For in the flesh thou barest God, Who destroyed the bonds of death and delivered men from hades, O pure Lady full of divine grace!  
 
-*Ode 8. Heirmos: Him Whom the Angels fear... Stichos: Blessed are they that hunger and thirst after righteousness...*  
+*Ode 8. Irmos: Him Whom the Angels fear... Stichos: Blessed are they that hunger and thirst after righteousness...*  
 **Th** All creation laments at Thy Passion, O God; the sun was darkened when Thou didst set upon the Cross; but they that sat in the darkness of night beheld a great light, singing unto Thee, O Compassionate One!  
 *Stichos: Blessed are the merciful, for they shall obtain mercy.*  
 **E** Hades trembled, beholding Thee coming unto it with Thy soul, O Christ, King of all; and it gave up the dead from the ages, who hymn Thy love for mankind!  
@@ -5998,7 +5998,7 @@ While the doors were locked, Thou didst stand among the disciples, O Christ; the
 *Stichos: Blessed are the peacemakers, for they shall be called the children of God. Theotokion:*  
 **I** Seeing Him Whom thou didst bear as God risen from the dead, thou wast shown forth filled with joy, O Virgin Mother; pray Him, O pure one, to blot out utterly every sorrow of our heart!  
 
-*Ode 9. Heirmos: Light-bearing cloud... Stichos: Blessed are they that are persecuted for righteousness' sake...*  
+*Ode 9. Irmos: Light-bearing cloud... Stichos: Blessed are they that are persecuted for righteousness' sake...*  
 **O** When the prudent Thief beheld Thee willingly crucified upon the Tree, he cried aloud: Remember me, O Jesus, when Thou comest into Thy Kingdom! And he became the first inhabitant of Paradise, being justified by faith!  
 *Stichos: Rejoice, and be exceeding glad, for great is your reward in heaven.*  
 **S** Beholding Thee among the dead, O Savior, hades was slain, and gave up and gave up the dead whom it had swallowed of old, who glorify Thy ineffable power, O Christ, and Thy great tender-heartedness, whereby Thou hast saved us, O King of all! *Glory:*
@@ -6033,7 +6033,7 @@ Having acquired thy protection, O most pure Lady, and being delivered from tribu
 *Tone 1, Podoben: "Thy Tomb, O Savior" (Гро́бъ тво́й, Спа́се):*  
 By touching the unendurable side with his hand, the Twin Thomas was not consumed by the touch, but remained examining the abundant wounds of Him Who was pierced for our sake: Thou art my Lord and my God, even though Thou didst endure suffering!  
 *Glory: Both now: The same.*  
-*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the feast with the Heirmos on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of the Menaion. Exapostilarion of the feast.*  
+*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the feast with the Irmos on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of the Menaion. Exapostilarion of the feast.*  
 *At the Praises, Stichera on 4, Tone 1:*  
 Thee Who wast crucified upon the Tree and didst grant life unto us, as Savior and Master we unceasingly hymn! *(Twice).*  
 Thou Who didst despoil hades, and didst raise man by Thy Resurrection, O Christ, account us worthy to hymn and glorify Thee with a pure heart! *Martyric:*  
@@ -6048,17 +6048,17 @@ Renew, O soul, all thy senses unto divine vision; for Christ the Sun desires to 
 Behold, I pray thee, spiritually the change of the world, and adorn thyself with inner virtues as with foliage, O soul adorned!  
 *Then: "It is good to give praise unto the Lord..." (Ps. 91:2 LXX). First Hour, and Dismissal.*
 
-*On Wednesday, at the Beatitudes, Triodion, bearing the Acrostic: (ДІНОѲЕѠНІѠСИФ), that is: "Praise God, Joseph". Tone 1, Ode 1. Heirmos: Unto the Pre-eternal...*[^552]  
+*On Wednesday, at the Beatitudes, Triodion, bearing the Acrostic: (ДІНОѲЕѠНІѠСИФ), that is: "Praise God, Joseph". Tone 1, Ode 1. Irmos: Unto the Pre-eternal...*[^552]  
 *Stichos: In Thy Kingdom remember us, O Lord, when Thou comest into Thy Kingdom.*  
 *Troparion ((*Д*)):* O Light of the saints, desiring to illumine the world, Thou wast willingly lifted up upon the wood of the Cross and slaughtered as a lamb; and by Thy life-giving blood Thou dost renew us who hymn Thee. *Stichos: Blessed are the poor in spirit, for theirs is the kingdom of heaven.*  
 *Troparion ((*І*)):* The enemy's might was taken away, death was led captive, and corrupted nature was brought to life when Thou, O Christ Jesus, wast put to death; and the world was renewed, crying: Holy art Thou, O Lord! *Stichos: Blessed are they that mourn, for they shall be comforted.*  
 *Troparion ((*Н*)):* Now mourn no more, cried the Angel unto the women; go rather with zeal, proclaiming words of joy unto the grieving disciples, that Christ, the life and resurrection of all, is risen! *Stichos: Blessed are the meek, for they shall inherit the earth.*  
 *Theotokion ((*Ѡ*)):* Thou hast appeared, O pure Virgin, higher than the Angels, having incarnate God Who was crucified, buried, and poured forth incorruption unto the dead; Him do thou entreat to save us who hymn thee.  
-*Ode 8. Heirmos: A marvelous wonder...*[^553] *Stichos: Blessed are they that hunger and thirst after righteousness, for they shall be filled.*  
+*Ode 8. Irmos: A marvelous wonder...*[^553] *Stichos: Blessed are they that hunger and thirst after righteousness, for they shall be filled.*  
 *Troparion ((*Ѳ*)):* Thou didst willingly accept death, being exalted in the flesh upon the Tree; and beholding Thee, the sun was extinguished, and the veil of the temple was rent in twain, O All-powerful One! Therefore, singing hymns unto Thee, we cry: Let all creation bless the Lord, and supreme exalt Him unto the ages! *Stichos: Blessed are the merciful, for they shall obtain mercy.*  
 *Troparion ((*Е*)):* They who of old sat in the shadow of death beheld Thee, the unwaning Radiance, when Thou, O Lord, didst descend into the nethermost parts and break asunder the eternal bonds; greatly hymning Thee and saying: Let all creation bless the Lord, and supreme exalt Him unto the ages! *Stichos: Blessed are the pure in heart, for they shall see God.*  
 *Troparion ((*Ѡ*)):* The women, coming early in the morning unto the tomb and beholding the radiant Angel, who said: The Redeemer is risen; why do ye still reckon the Living with the dead? Filled with joy, cry aloud: Let all creation bless the Lord, and supreme exalt Him unto the ages! *Stichos: Blessed are the peacemakers, for they shall be called the children of God.*  
-*Theotokion ((*Н*)):* Thy Son, O pure Lady, wrought the slaying of hades, rising from the dead as He foretold; Him do thou entreat, for deliverance from corrupting sin and eternal torments unto those who cry aloud: Let all creation bless the Lord, and supreme exalt Him unto the ages! *Ode 9. Heirmos: A strange mystery Stichos: Blessed are they that are persecuted for righteousness' sake, for theirs is the kingdom of heaven.*
+*Theotokion ((*Н*)):* Thy Son, O pure Lady, wrought the slaying of hades, rising from the dead as He foretold; Him do thou entreat, for deliverance from corrupting sin and eternal torments unto those who cry aloud: Let all creation bless the Lord, and supreme exalt Him unto the ages! *Ode 9. Irmos: A strange mystery Stichos: Blessed are they that are persecuted for righteousness' sake, for theirs is the kingdom of heaven.*
 *Troparion ((*І*)):* Healing the sickness of the first-fashioned, Thou wast willingly shaken by scourging upon the Tree, O Savior; and being laid in the nethermost pit, Thou didst raise the dead whom death had previously been able to swallow up. *Stichos: Blessed are ye when men shall revile you, and persecute you, and shall say all manner of evil against you falsely for My sake.*  
 *Troparion ((*Ѡ*)):* When the choir of the Apostles of old beheld Thee risen, O Lord, they worshipped in fear and joy; unto whom Thou didst cry: Behold the fulfillment of My words; grieve ye not, but rejoice! *Rejoice and be glad, for great is your reward in the heavens.*  
 *Troparion ((*С*)):* Righteous Joseph, wrapping Thee in a shroud with love, O Savior, laid Thee in a new tomb; but having crushed the gates and bars of hades, Thou didst raise the dead whom death had previously been able to swallow up. *Glory:*  
@@ -6090,7 +6090,7 @@ The divine Apostles manifestly proclaimed thee in the world, O most pure Virgin,
 *After the 2nd Stichology, Sessional Hymn, Tone 1:*  
 *Tone 1, Podoben: "Thy Tomb, O Savior" (Гро́бъ тво́й, Спа́се):*  
 Beholding My side, be not faithless unto Me any longer, the Word cried unto the wavering Thomas; touch with thy finger and examine with thy hand, and having known these My signs, proclaim unto the world My life-bearing Resurrection from the tomb. *Glory: Both now: The same.*  
-*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the Feast with Heirmos on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of Menaion, Kontakion and Exapostilarion of the Feast.*  
+*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the Feast with Irmos on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of Menaion, Kontakion and Exapostilarion of the Feast.*  
 *At the Praises, Stichera on 4, Tone 1:*  
 Glorifying Thy divine condescension, we cry unto Thee, O Christ: Thou wast born of the Virgin, yet wast not separated from the Father; Thou didst suffer as man, and willingly didst endure crucifixion; but Thou didst arise from the tomb as from a bridal chamber, that Thou mightest save the world: O Lord, glory to Thee!  
 *Of the Apostles:* Let us with one voice praise Peter and Paul; let us worthily praise Luke, Matthew, Mark, John, Andrew, Thomas, Bartholomew, Simon the Cananite, James, Philip, and the whole choir of disciples![^556]  
@@ -6104,19 +6104,19 @@ Now having seen Thee, not with eyes, but with heartfelt love, having believed we
 After eight days from Thy rising, O Jesus King, Only-begotten Word of the Father, Thou didst appear unto Thy disciples while the doors were shut, granting Thy peace; and unto the disbelieving disciple Thou didst show the signs, saying: Come, touch the hands and feet, and My incorruptible side! And he, faithfully crying unto Thee: My Lord and my God, glory to Thee!  
 *First Hour, and Dismissal.*
 
-*On Thursday, at the Beatitudes, Triodion, bearing the Acrostic: (ѴМНѠ ДІА ІѠСИФ), that is: "Joseph's Hymn". Tone 1, Ode 1. Heirmos: Flee not from suffering...*[^558]  
+*On Thursday, at the Beatitudes, Triodion, bearing the Acrostic: (ѴМНѠ ДІА ІѠСИФ), that is: "Joseph's Hymn". Tone 1, Ode 1. Irmos: Flee not from suffering...*[^558]  
 *Stichos: In Thy Kingdom remember us, O Lord, when Thou comest into Thy Kingdom.*  
 *Troparion ((*Ѵ*)):* For the sake of us humble ones Thou wast led unto death, O Christ the Life of all; and having despoiled the kingdoms of hades, Thou didst snatch Adam as a sheep, raising him with Thyself as a mighty and all-powerful King. *Stichos: Blessed are the poor in spirit, for theirs is the kingdom of heaven.*  
 *Troparion ((*М*)):* Why seek ye the Living with the dead? the radiant Angel appearing at the tomb said unto the women: He is risen; come, see the grave-clothes lying alone, and hasten to proclaim His resurrection unto all the disciples! *Stichos: Blessed are they that mourn, for they shall be comforted.*  
 *Troparion ((*Н*)):* Hades, becoming dead by Christ's descent, gave up all the dead, being utterly despoiled; and its all-devouring belly was emptied to the end by the all-powerful will of God, the King of all. *Stichos: Blessed are the meek, for they shall inherit the earth.*  
 *Theotokion ((*Ѡ*)):* As into a most beauteous temple, God the King took up His abode in thy womb, O pure Lady; by His descent He abolished the dark prince of hades, raising mankind with Himself as all-powerful.  
-*Ode 8. Heirmos: This chosen and holy day... Stichos: Blessed are they that hunger and thirst after righteousness, for they shall be filled.*  
+*Ode 8. Irmos: This chosen and holy day... Stichos: Blessed are they that hunger and thirst after righteousness, for they shall be filled.*  
 *Troparion ((*Д*)):* Glory to Christ Who cast down the enemy, and despoiled hades by His descent unto it, and brought to life the dead whom it had been able to swallow up, who glorify Him unto the ages! *Stichos: Blessed are the merciful, for they shall obtain mercy.*  
 *Troparion ((*І*)):* Behold, the radiant Angel appearing cried unto the Myrrh-bearing Women: Behold the place where He was laid! Seeing that He hath conquered death by His power, seek no longer the Life among the dead! *Stichos: Blessed are the pure in heart, for they shall see God.*  
 *Troparion ((*А*)):* Hades was embittered below, O Word, being unable to draw near unto Thee, the Light; and those dead whom it had swallowed up, it quickly gave back at Thy command, who with one accord glorify Thy dominion. *Stichos: Blessed are the peacemakers, for they shall be called the children of God. Theotokion:*  
 *Theotokion ((*І*)):* Thou didst behold Him Who is risen from the dead, O Virgin, the Word Whom thou didst ineffably bear in the flesh; and thou didst fill thy soul with joy, hymning His descent, O pure Lady, unto all ages.
 
-*Ode 9. Heirmos: Shine, shine, O new Jerusalem... Stichos: Blessed are they that are persecuted for righteousness' sake, for theirs is the kingdom of heaven.*  
+*Ode 9. Irmos: Shine, shine, O new Jerusalem... Stichos: Blessed are they that are persecuted for righteousness' sake, for theirs is the kingdom of heaven.*  
 *Troparion ((*Ѡ*)):* Judge and Redeemer of hours and days, in the sixth day and hour Thou didst willingly endure crucifixion, O Compassionate One, that Thou mightest quell our reproaches and reconcile us unto the Father. *Stichos: Blessed are ye when men shall revile you, and persecute you, and shall say all manner of evil against you falsely for My sake.*  
 *Troparion ((*С*)):* Hades groaned upon beholding Thee, O Redeemer, and quickly released the prisoners whom it held, who with divine voices sang unto Thee, O Word, Thy power beyond understanding and Thy awesome descent. *Glory:*  
 *Troparion ((*И*)):* The women came with myrrh at deep dawn with haste, to anoint the most pure Body; and the Bodiless One said unto them: The Prince of Life is risen; be ye filled with divine joy! *Both now:*  
@@ -6149,7 +6149,7 @@ The unblemished ewe-lamb, beholding the Lamb and Shepherd hung dead upon the Tre
 *After the 2nd Kathisma, Sessional Hymn, Tone 1:*  
 *Tone 1, Podoben: "Thy Tomb, O Savior" (Гро́бъ тво́й, Спа́се):*  
 Blessed art thou who didst touch the wounds, best of ribs! Behold the greatest wonder that healed Adam, and unto us who have believed granted ineffable blessedness, which the honored Apostles themselves proclaimed, of His Resurrection! *Glory: Both now: The same.*  
-*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the Feast with Heirmoi on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of Menaion, Kontakion and Exapostilarion of the Feast.*  
+*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the Feast with Irmoi on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of Menaion, Kontakion and Exapostilarion of the Feast.*  
 *At the Praises, Stichera on 4, Tone 1:*  
 By Thy Cross, O Christ, there hath become one flock of Angels and men, and in one assembly heaven and earth rejoice: O Lord, glory to Thee! *(Twice).*  
 We hymn Thy saving Passion, O Christ, and glorify Thy Resurrection!  
@@ -6163,19 +6163,19 @@ This is the day which the Lord hath made, today let us rejoice and be glad! The 
 Touch My side with thy hand, Christ says, and come touch the marks of the nails, examine with faith, and be faithful unto Me, and be not faithless! And Thomas, when he touched the Master with his finger, cried aloud with a loud voice: Thou art my God and Lord, O Compassionate One, glory to Thee!  
 *Then: "It is good to give praise unto the Lord..." (Ps. 91:2 LXX). First Hour, and Dismissal.*
 
-*On Friday, at the Beatitudes, Triodion, bearing the Acrostic: (ДО́ХА ТѠ ѲЕѠ АМИН), that is: "Glory to God, Amen". Tone 1, Ode 5. Heirmos: Thou Who didst enlighten us...*[^560]  
+*On Friday, at the Beatitudes, Triodion, bearing the Acrostic: (ДО́ХА ТѠ ѲЕѠ АМИН), that is: "Glory to God, Amen". Tone 1, Ode 5. Irmos: Thou Who didst enlighten us...*[^560]  
 *Stichos: In Thy Kingdom remember us, O Lord, when Thou comest into Thy Kingdom.*  
 *Troparion ((*Д*)):* The Jewish assembly crucified Thee, O long-suffering Word; but an innumerable gathering of the nations believes, glorifying Thy crucifixion, O Lover of mankind, Christ our God. *Stichos: Blessed are the poor in spirit, for theirs is the kingdom of heaven.*  
 *Troparion ((*О*)):* Thou didst not shake the seals of the stone by Thy Resurrection, even as Thou didst not open the enclosed door of virginity in her that bore Thee, O Christ our God. *Stichos: Blessed are they that mourn, for they shall be comforted.*  
 *Troparion ((*Х*)):* Beholding the Bodiless One strangely and divinely shining, the Women were filled with awe, and heard: Weep not, the Lord is risen! *Stichos: Blessed are the meek, for they shall inherit the earth.*  
 *Theotokion ((*А*)):* Thou, O most pure Lady, didst bear the Holy Power of the Lord, Who despoiled the kingdoms of hades, and arose, and raised with Himself human nature.  
-*Ode 8. Heirmos: Hymn-makers... Stichos: Blessed are they that hunger and thirst after righteousness, for they shall be filled.*  
+*Ode 8. Irmos: Hymn-makers... Stichos: Blessed are they that hunger and thirst after righteousness, for they shall be filled.*  
 *Troparion ((*Т*)):* Praise and supreme exalt unto all ages Christ, Who willingly was crucified, laid in the tomb, and abolished the dominion of death! *Stichos: Blessed are the merciful, for they shall obtain mercy.*  
 *Troparion ((*Ѡ*)):* Thou didst appear first unto the Women, rising from the tomb, sending them as heralds unto the Apostles, O Christ; therefore we glorify Thee unto all ages. *Stichos: Blessed are the pure in heart, for they shall see God.*  
 *Troparion ((*Ѳ*)):* Having destroyed by Thy strength the power of death, O Compassionate One, and the kingdoms of hades, as King Thou didst empty them; therefore we glorify Thee unto all ages. *Stichos: Blessed are the peacemakers, for they shall be called the children of God.*  
 *Troparion ((*Е*)):* Rising, Thou didst say unto the disciples: Hasten to preach My power throughout all the world, taking away the darkness of polytheism by the light of the truth. *Stichos: Blessed are they that are persecuted for righteousness' sake, for theirs is the kingdom of heaven.*  
 *Theotokion ((*Ѡ*)):* As higher than the heavens and better than the Cherubim, more honorable than all creation, O all-holy Virgin, pray for those who hymn thee with faith.  
-*Ode 9. Heirmos: Life-bearing Fountain... Stichos: Blessed are ye when men shall revile you, and persecute you, and shall say all manner of evil against you falsely for My sake.*  
+*Ode 9. Irmos: Life-bearing Fountain... Stichos: Blessed are ye when men shall revile you, and persecute you, and shall say all manner of evil against you falsely for My sake.*  
 *Troparion ((*А*)):* Let all the earth rejoice today, and let the clouds drop down gladness; for the Lord of Glory, Who was crucified upon the Tree, is risen, having freed us from mortal corruption, and enlightened us with incorruption, as He is compassionate. *Rejoice and be glad, for great is your reward in the heavens.*  
 *Troparion ((*М*)):* Unto the holy Women who once brought myrrh with tears, the Angel shining brightly at the tomb answered: Why seek ye the Living among the dead? He is risen, having enlightened all things! *Glory:*  
 *Troparion ((*И*)):* The radiant Resurrection of our God, shining brighter than the rays of the sun by the Spirit upon the faithful, enlightens all unto ages, and guides unto salvation: which we celebrate with a pure mind. *Both now:*  
@@ -6206,7 +6206,7 @@ When Gabriel announced unto thee, O Virgin, the "Rejoice!", with that voice the 
 *After the 2nd Kathisma, Sessional Hymn, Tone 1:*  
 *Tone 1, Podoben: "The Stone Being Sealed" (Ка́мени зна́менану):*  
 When the disciples were hidden through fear of the Jews, gathered in Zion, Thou didst enter unto them, O Good One, while the doors were shut, and didst stand in their midst, bringing joy; and Thou didst show them Thy hands and the wounds of Thy most pure side, saying unto the wavering disciple: Bring thy hand and examine, for I Myself am He Who suffered for thy sake.  
-*Then, Reading. "Having beheld the Resurrection of Christ". Psalm 50. Canon of the Feast with Heirmoi on 6, and of the Saint to whom the temple is dedicated on 4, and in the Menaion of the Saint on 4. After Ode 3, Kontakion and Sessional Hymn of Menaion, and Sessional Hymn of the Feast. After Ode 6, Kontakion and Ikos of the Feast. After Ode 9, Exapostilarion of the Feast.*  
+*Then, Reading. "Having beheld the Resurrection of Christ". Psalm 50. Canon of the Feast with Irmoi on 6, and of the Saint to whom the temple is dedicated on 4, and in the Menaion of the Saint on 4. After Ode 3, Kontakion and Sessional Hymn of Menaion, and Sessional Hymn of the Feast. After Ode 6, Kontakion and Ikos of the Feast. After Ode 9, Exapostilarion of the Feast.*  
 *At the Praises, Resurrectional Stichera of the Oktoechos, Tone 1:*  
 We hymn Thy saving Passion, O Christ, and glorify Thy Resurrection!  
 Thou Who didst endure crucifixion, and abolish death, and arise from the dead, pacify our life, O Lord, as Thou alone art all-powerful!  
@@ -6222,18 +6222,18 @@ Touch as thou wilt, Christ cried unto Thomas; put in thy hand and know Me, that 
 While the disciples were doubting, on the eighth day the Savior came where they were gathered, and giving peace He cried unto Thomas: Come, Apostle, touch the palms which the nails pierced! O good unbelief of Thomas! It brought the hearts of the faithful unto understanding, and with fear he cried: My Lord and my God, glory to Thee!  
 *And the rest of Matins. Troparion of the Feast, Litany, and Dismissal. First Hour, and the rest according to custom.*
 
-*On Saturday, at the Beatitudes, Tetraodion, bearing the Acrostic: (ПРѠТОН МЕЛПО МЕЛѠС), that is: "I sing the first song". Tone 1, Ode 6. Heirmos: The deep encompassed us...*[^563]  
+*On Saturday, at the Beatitudes, Tetraodion, bearing the Acrostic: (ПРѠТОН МЕЛПО МЕЛѠС), that is: "I sing the first song". Tone 1, Ode 6. Irmos: The deep encompassed us...*[^563]  
 *Stichos: In Thy Kingdom remember us, O Lord, when Thou comest into Thy Kingdom.*  
 *Troparion ((*П*)):* The lawless Jews nailed Thee, the Long-suffering One, to the Cross; seeing whose audacity, the sun and the moon straightway hid their light, and the dead, arising, sang hymns unto Thee, O Christ.  
 *Troparion ((*Р*)):* Let the mountains drop down sweetness today, and let the hills rejoice; for Christ is risen on the third day, having destroyed the pangs of death: therefore unto Him, with the voice, let all of us faithful offer praise! *Theotokion:*  
 *Theotokion ((*Ѡ*)):* When the divinely-wise Women came early in the morning unto Thy tomb, O Christ, beholding an Angel announcing unto them Thy light-bearing Resurrection, he cried: Why bring ye myrrh now unto the Living One?  
 *Troparion ((*Т*)):* Without harming thy womb, O pure Lady, He was born as He willed; without breaking the seals of the tomb, He arose as He desired: for He works all good things, as Life-giver and Almighty.  
-*Ode 7. Heirmos: Thee, the spiritual furnace, O Theotokos...*  
+*Ode 7. Irmos: Thee, the spiritual furnace, O Theotokos...*  
 *Troparion ((*О*)):* Crucified with two thieves, O Master, and given vinegar to drink, suffering suffocation upon the Tree, O Long-suffering One, Thou didst willingly endure all and didst arise on the third day: Blessed art Thou, O God of our fathers, exceedingly praised!  
 *Troparion ((*Н*)):* Taking Thee down from the Tree in a manner fitting a corpse, and committing Thee unto burial with love, Joseph lovingly embraced Thy most pure Body, and rejoicing cried unto Thee: Blessed art Thou, O God of our fathers, exceedingly praised!  
 *Troparion ((*М*)):* Why seek ye the Living with the dead? the appearing Angel said unto the weeping Women; and why bring ye myrrh? But go, say unto His disciples: Christ Who was put to death is risen; hide yourselves no longer! *Theotokion:*  
 *Theotokion ((*Е*)):* Thou alone art blessed, O full of grace, for thou didst bear the Giver of joy at the archangelic joyful voice: therefore we honor thee, and unto thy Son we cry: Blessed art Thou, O God of our fathers, exceedingly praised!  
-*Ode 8. Heirmos: In the furnace, the children...*  
+*Ode 8. Irmos: In the furnace, the children...*  
 *Troparion ((*Л*)):* The formerly faithless Jewish people mock Thee, and in envy lift Thee hostilely upon the Cross, refusing to cry unto Thee: Bless the Lord, all ye works of the Lord, sing and supreme exalt Him unto all ages!  
 *Troparion ((*П*)):* Joseph, having begged the Body, lovingly embraced it, and laid it in a tomb as dead; but He Himself broke all the keys, bars, and gates of death, and arose on the third day! *Glory:*  
 *Troparion ((*Ѡ*)):* As Thou art spiritual Myrrh, very early in the morning the women's choir came to anoint Thy Body; and they were terrified at the Angel who cried unto them: All ye works of the Lord, bless the Lord, and supreme exalt Him unto all ages! *Both now:*  
@@ -6241,7 +6241,7 @@ While the disciples were doubting, on the eighth day the Savior came where they 
 
 *On the second Saturday, on the second week after Pascha:*  
 *O sing unto the Lord, all ye works of the Lord, and supreme exalt Him unto all ages!*  
-*Ode 9. Heirmos: An image of the pure...*  
+*Ode 9. Irmos: An image of the pure...*  
 *Troparion ((*Б*)):* Thou didst stand, O Master, upon the Tree of the Cross, and didst draw all nations unto Thy knowledge, O Lord; and Thou didst open Paradise, which the Forefathers had closed of old by tasting of the tree: therefore we all magnify Thee!  
 *Troparion ((*Л*)):* They laid Thee in the tomb as dead, O Giver and Builder of life; and fulfilling the rites of burial, O Christ, the noble Joseph and Nicodemus, and the choir of women with them, wrapping Thee about, weeping lamentably, magnified Thee in a manner befitting God! *Glory:*  
 *Troparion ((*О*)):* All enlightenment and desire, all consolation and strengthening, O my Savior, wast Thou unto all who devoutly celebrate Thy holy and third-day rising, O only Compassionate One: for Whose sake we all magnify Thee! *Both now:*  
@@ -6338,10 +6338,10 @@ Singing the saving song, we send up praise from our lips: Come, let us all fall 
 *It is necessary to know if the commemoration of the Holy Great-Martyr George happens to fall on this Sunday of the Myrrh-bearing Women, of the Paralytic, or of the Samaritan Woman: if the commemoration of Saint George or the Holy Evangelist happens, the service of the Venerable One is omitted, and we sing the Resurrectional, of the Samaritan Woman, and to Saint George, or of the Blind Man.*[^570]  
 *On Saturday evening at Small Vespers. At "Lord, I have cried": 4 Resurrectional Stichera. Glory to the Saint. Both now, the first Theotokion of the Tone of Small Vespers. At the Aposticha: one Resurrectional Sticheron, and to the Saint from the Vespers Aposticha, with his verses. Glory to the Saint. Both now, Theotokion according to the Tone of the Saint. Troparion: Resurrectional. Glory to the Saint. Both now, Theotokion in the same Tone. Little Litany and Dismissal.*  
 *At Great Vespers. After the customary Psalm, "Blessed is the man", the entire kathisma. At "Lord, I have cried": 3 Resurrectional Stichera, and 3 of the Feast, and to the Saint 4. Glory of the Feast. Both now, the first Theotokion of the Tone. Entrance, Prokeimenon of the day. Three Readings of the Saint. At the Litiya, Stichera of the Temple, and 3 Idiomel Stichera of the Saint. Glory, Tone 6: Worthily: Both now, of the Feast. At the Aposticha, according to the Alphabet. Glory to the Saint. Both now, of the Feast. At the Blessing of the Loaves: "O Theotokos Virgin" twice, and of the Saint once. And reading in the Acts; and the remaining readings of the day and of the Saint.*  
-*At "God is the Lord": If it be the Sunday of the Myrrh-bearing Women, Troparion: Resurrectional: When Thou didst descend: once. The noble Joseph: once. Glory to George. Both now: Unto the Myrrh-bearing women. But if it be the Sunday of the Paralytic, or of the Samaritan Woman, or of the Blind Man, then Troparion: Resurrectional, twice. Glory to the Saint. Both now, the first Theotokion of the same Tone. After the Kathismata: Resurrectional Sessional Hymns with their Theotokia, and reading in the Gospel with Commentary. The Evlogitaria (Neporochny) with their Troparia. Hypakoe of the Tone, and reading in the Gospel. Polyeleos, and all Sessional Hymns of the Saint. Glory: Both now: the first Theotokion of that Tone, and reading of the Saint. Anavathmoi (Gradual). Prokeimenon of the Tone: "Let every breath". Resurrection Gospel. "Having beheld the Resurrection of Christ" thrice. Psalm 50. Resurrectional Sticheron. Canon: This Ode Heirmos and its Theotokion on 6; in which Ode two Troparia of the Heirmos twice, and two Theotokia; and at the end of the Odes, 3 Troparia of the Heirmos once, and Troparion of the Theotokos; and to the Saint on 4, and of the Feast on 4. We chant the Canon of the Feast thus: at each Ode, one Resurrectional Troparion, and one of the Feast, and Trinity Troparion, and Theotokion. Katavasia: Heirmos of the Feast, both choirs together. After Ode 3: Kontakion of the Saint and Ikos, and his Sessional Hymns, twice. Glory: Both now, of the Feast, and reading. After Ode 6: Kontakion of the Feast and Ikos. At Ode 9: "More honorable" is not sung. Exapostilarion: "Having fallen asleep in the flesh": Glory to the Saint. Both now, of the Feast.*  
+*At "God is the Lord": If it be the Sunday of the Myrrh-bearing Women, Troparion: Resurrectional: When Thou didst descend: once. The noble Joseph: once. Glory to George. Both now: Unto the Myrrh-bearing women. But if it be the Sunday of the Paralytic, or of the Samaritan Woman, or of the Blind Man, then Troparion: Resurrectional, twice. Glory to the Saint. Both now, the first Theotokion of the same Tone. After the Kathismata: Resurrectional Sessional Hymns with their Theotokia, and reading in the Gospel with Commentary. The Evlogitaria (Neporochny) with their Troparia. Hypakoe of the Tone, and reading in the Gospel. Polyeleos, and all Sessional Hymns of the Saint. Glory: Both now: the first Theotokion of that Tone, and reading of the Saint. Anavathmoi (Gradual). Prokeimenon of the Tone: "Let every breath". Resurrection Gospel. "Having beheld the Resurrection of Christ" thrice. Psalm 50. Resurrectional Sticheron. Canon: This Ode Irmos and its Theotokion on 6; in which Ode two Troparia of the Irmos twice, and two Theotokia; and at the end of the Odes, 3 Troparia of the Irmos once, and Troparion of the Theotokos; and to the Saint on 4, and of the Feast on 4. We chant the Canon of the Feast thus: at each Ode, one Resurrectional Troparion, and one of the Feast, and Trinity Troparion, and Theotokion. Katavasia: Irmos of the Feast, both choirs together. After Ode 3: Kontakion of the Saint and Ikos, and his Sessional Hymns, twice. Glory: Both now, of the Feast, and reading. After Ode 6: Kontakion of the Feast and Ikos. At Ode 9: "More honorable" is not sung. Exapostilarion: "Having fallen asleep in the flesh": Glory to the Saint. Both now, of the Feast.*  
 *At the Praises: 4 Resurrectional Stichera, and to the Saint 3 conforming, Tone 2, or Prosomoia; then Idiomel of the Saint with verses. The verses we say unto the Saint: The righteous man shall be glad in the Lord: Second verse: The righteous man shall flourish like a palm tree. And if there be his stichoi: Glory of the Feast. Both now: Most blessed art thou: Great Doxology. Troparion: Resurrectional of the Tone, Litany and Instruction, and Dismissal. And the customary procession into the Narthex. Glory: Both now: Gospel Sticheron. And the First Hour in the Narthex. At the Hours: Resurrectional Troparion. Glory to the Saint. Both now, Theotokion of the Hours. After the "Our Father", Kontakion alternating between the Feast and the Saint. At the Liturgy: Beatitudes of the Tone on 4, and of the Feast, Ode 3 on 4, and to the Saint, Ode 6 on 4. After the Entrance: Troparion: Resurrectional, and of the Saint. Glory: Kontakion of the Saint. Both now: Kontakion of the Feast. Prokeimenon, Epistle, Alleluia, Gospel, and Communion Hymn: first of the Feast, then to Saint George.*  
 *According to these rubrics, let the service also be sung to the Holy Apostle John the Theologian, if it happens in those same days.*  
-*If there be no vigil on this Sunday, then the Trinity Canon at the Midnight Office is sung, bearing the Acrostic: (ТО ТРІССӦН ҮМНѠ ѲЕӒРХІАЄ СЕЛА́С), that is: "I sing the threefold light of the Godhead". Ode 1, Tone 2. Heirmos: In the deep He drowned of old: Chant it in the Oktoechos.*[^571]
+*If there be no vigil on this Sunday, then the Trinity Canon at the Midnight Office is sung, bearing the Acrostic: (ТО ТРІССӦН ҮМНѠ ѲЕӒРХІАЄ СЕЛА́С), that is: "I sing the threefold light of the Godhead". Ode 1, Tone 2. Irmos: In the deep He drowned of old: Chant it in the Oktoechos.*[^571]
 
 *On the Third Sunday after Pascha: Of the Holy Myrrh-bearing Women:*  
 *At Matins. At "God is the Lord": Troparion, Tone 2:*  
@@ -6382,36 +6382,36 @@ Arise, O Lord my God, in the precept which Thou hast commanded, and the congrega
 *Canon:*
 
 *On the second Sunday, the third after Pascha:*  
-*Canon of Pascha with the proper Theotokia, on 6; which we chant even unto the Ascension of Christ on every Sunday; and to the Myrrh-bearing Women on 8 (see fol. 133). After each Kathisma, Katavasia: Heirmos of the present Canon of the Myrrh-bearers, or of Pascha: "The Day of Resurrection, let us be radiant, O peoples", both choirs together.*  
-*Canon of Pascha, Tone 1. Ode 1. Heirmos: The Day of Resurrection...*  
+*Canon of Pascha with the proper Theotokia, on 6; which we chant even unto the Ascension of Christ on every Sunday; and to the Myrrh-bearing Women on 8 (see fol. 133). After each Kathisma, Katavasia: Irmos of the present Canon of the Myrrh-bearers, or of Pascha: "The Day of Resurrection, let us be radiant, O peoples", both choirs together.*  
+*Canon of Pascha, Tone 1. Ode 1. Irmos: The Day of Resurrection...*  
 *Refrain: Christ is risen from the dead!*  
 *Troparion: Let us purify our senses... And all the rest unto the end.*  
 *Another Canon of the Theotokos, Prosomoion, bearing the Acrostic on the first Troparia: (ѲЕѠФАНИС), that is, Theophanes, because he was the author thereof. The same Tone:*[^573]  
 *Troparion ((*Ѳ*)):* O all-immaculate Virgin, who didst ineffably give birth unto Christ Who broke the cords of death, Who is eternal Life, Who hath shone forth today from the tomb, and enlightened the world!  
 *Troparion:* Beholding Thy Son and God arisen, rejoice with the Apostles, O pure one graced of God; and thou who wast first to receive the greeting "Rejoice!" as the cause of joy for all, O all-immaculate Mother of God!  
-*Ode 3. Heirmos: Come, let us drink a new drink...*  
+*Ode 3. Irmos: Come, let us drink a new drink...*  
 *Troparion: Now are all things filled with light...*  
 *Troparion: Yesterday I was buried with Thee, O Christ...*  
 *Troparion ((*Е*)):* Unto incorruptible life do I come today, by the goodness of Him Who was born of thee, O pure one, and Who hath flashed forth light unto all the ends of the earth!  
 *Troparion:* Beholding Christ, Whom thou didst bear in the flesh, arisen from the dead as He said, dance, O pure one, and magnify Him as God, O most pure Lady!  
-*Ode 4. Heirmos: Upon the divine watch...*  
+*Ode 4. Irmos: Upon the divine watch...*  
 *Troparion: Unto the male gender...*  
 *Troparion: As a yearling lamb...*  
 *Troparion: David the ancestor of God...*  
 *Troparion ((*Ѡ*)):* He Who created Adam, thy forefather, O pure one, is formed from thee, and hath destroyed the dwelling of death by His own death today, and hath illuminated all things with the divine radiance of the Resurrection!  
 *Troparion:* Beholding Christ, Whom thou didst bear, shining forth wonderfully from the dead, O pure one, good and spotless among women and fair, today for the salvation of all, rejoicing with His Apostles, glorify Him!  
-*Ode 5. Heirmos: Let us rise early in deep dawn...*  
+*Ode 5. Irmos: Let us rise early in deep dawn...*  
 *Troparion: Beholding Thy boundless compassion...*  
 *Troparion: Bearing lamps, let us draw near...*  
 *Troparion ((*Ф*)):* The singular festival of the devout is enlightened by the divine and life-bearing rays of the rising of thy Son, O most pure Mother of God, and is filled with joy!  
 *Troparion:* Without opening the doors of virginity in Thine Incarnation, Thou didst not break the seals of the tomb, O King of creation; therefore, seeing Thee arisen, Thy Mother rejoiced!  
-*Ode 6. Heirmos: Thou didst descend into the nethermost parts of the earth...*  
+*Ode 6. Irmos: Thou didst descend into the nethermost parts of the earth...*  
 *Troparion: Preserving the seals unbroken...*  
 *Troparion: O my Savior, the living and unslain sacrifice...*  
 *Troparion ((*А*)):* That which was held of old by death and corruption is raised up by Him Who was incarnate from thy most pure womb unto incorruptible and everlasting life, O Virgin Theotokos!  
 *Troparion:* He Who descended into the nethermost parts of the earth, descending into thy pure womb, and dwelling and becoming incarnate beyond understanding, raised Adam up with Himself, arising from the tomb!  
 *Kontakion: Though Thou didst descend into the tomb... Ikos: Before the morning the sun...*  
-*Ode 7. Heirmos: He Who delivered the Children from the furnace...*  
+*Ode 7. Irmos: He Who delivered the Children from the furnace...*  
 *Troparion: The women with myrrh...*  
 *Troparion: We celebrate the death of death...*  
 *Troparion: As truly sacred and all-festive...*  
@@ -6419,20 +6419,20 @@ Arise, O Lord my God, in the precept which Thou hast commanded, and the congrega
 *Troparion:* Reigning over all creation, becoming man He dwelt in thy womb graced of God, and enduring crucifixion and death, He arose in a manner befitting God, raising us together with Himself, as He is almighty!
 
 *On the second Sunday, the third after Pascha:*  
-*Ode 8. Heirmos: This chosen and holy day...*  
+*Ode 8. Irmos: This chosen and holy day...*  
 *Troparion: Come, on this auspicious day...*  
 *Troparion: Lift up thine eyes round about, O Zion, and see...*  
 *Troparion: O Father Almighty, the Word, and the Spirit...*  
 *Troparion ((*И*)):* Through thee, O Virgin Theotokos, the Lord came into the world, and tearing open the belly of hades, granted resurrection unto us who were dead: therefore we bless Him unto all ages!  
 *Troparion:* Overthrowing all the dominion of death in His Resurrection, Thy Son, O Virgin, as mighty God, exalted us together with Himself and deified us: therefore we sing praises unto Him unto all ages!  
-*Ode 9. Heirmos: Shine, shine, O new Jerusalem...*  
+*Ode 9. Irmos: Shine, shine, O new Jerusalem...*  
 *Troparion: O divine! O beloved! O sweetest voice!...*  
 *Troparion: O great and most sacred Pascha, Christ!...*  
 *Troparion ((*С*)):* With one accord, O Virgin, we the faithful bless thee: Rejoice, O gate of the Lord; rejoice, O living city; rejoice, through whom the light of the Resurrection from the dead of Him Who was born of thee hath shone upon us today!  
 *Troparion:* Be glad and rejoice, O divine gate of light; for Jesus, setting into the tomb, hath shone forth, radiating brighter than the sun, and enlightening all the faithful, O Lady graced of God!
 
 *Another Canon of the Myrrh-bearing Women, composed by the Lord Andrew of Crete, Tone 2:*[^574]  
-*Ode 1. Heirmos: Taking up the song of Moses, cry aloud, O my soul: A helper and a protector became He unto my salvation; this is my God, and I will glorify Him!*  
+*Ode 1. Irmos: Taking up the song of Moses, cry aloud, O my soul: A helper and a protector became He unto my salvation; this is my God, and I will glorify Him!*  
 *Troparion:* Thou wast torn in the flesh, Who art passionless in the Father's essence; Thou wast pierced in the side, gushing forth blood and water unto the world: Thou art our God, and we glorify Thee!  
 *Troparion:* We reverence Thy Cross, we glorify Thy burial, O Good One, and we sing and worship Thy rising, and cry aloud: Thou art our God, and we glorify Thee!  
 *Troparion:* Though Thou didst taste the gall of bitterness, O Sweetness of the Church, yet Thou didst pour forth incorruption unto us from Thy side: Thou art our God, and we praise Thee!  
@@ -6443,7 +6443,7 @@ Arise, O Lord my God, in the precept which Thou hast commanded, and the congrega
 *Trinity Troparion:* All-holy Trinity, one Godhead, unoriginate Unity, Father, Son, and divine Spirit, save the world! Thou art our God, and we glorify Thee! *Both now: Theotokion:*  
 *Theotokion:* Having annulled the first curse, O pure one, thou didst cause blessing to spring up in thy womb, bearing a Child; for He is God, though He wears flesh!  
 *Katavasia: The Day of Resurrection...*  
-*Ode 3. Heirmos: My barren mind make fruitful, O God, Thou Worker of good and Planter of good things, by Thy compassion!*  
+*Ode 3. Irmos: My barren mind make fruitful, O God, Thou Worker of good and Planter of good things, by Thy compassion!*  
 *Troparion:* Thou didst stretch out Thy palms upon the Cross, O Jesus, gathering all nations from delusion unto Thy knowledge, and summoning them, O Savior!
 
 *On the second Sunday, the third after Pascha:*  
@@ -6461,7 +6461,7 @@ Arise, O Lord my God, in the precept which Thou hast commanded, and the congrega
 *Sessional Hymn, Tone 2, Podoben: "Seeking the things on high" (Вы́шнихъ и҆щя̀):*  
 The women bringing myrrh fervently unto the tomb, O Savior, rejoiced in their souls at the brightness of the Angel, and proclaimed Thee as God unto all, and cried unto the disciples: Truly from the tomb the Life of all is risen! *Glory: Both now: Theotokion:*  
 Overthrowing all the dominion of death in His Resurrection, Thy Son, O Virgin, as almighty God, exalted us together with Himself and deified us: therefore we sing praises unto Him, glorifying thee, the pure Mother of God Mary!  
-*Ode 4. Heirmos: Foreseeing Thy birth from the Virgin, the Prophet proclaimed, crying: I heard Thy report and was afraid; for from Teman and from the holy shadowed mountain hast Thou come, O Christ!*  
+*Ode 4. Irmos: Foreseeing Thy birth from the Virgin, the Prophet proclaimed, crying: I heard Thy report and was afraid; for from Teman and from the holy shadowed mountain hast Thou come, O Christ!*  
 *Troparion:* By Thy Cross Thou didst despoil the belly of hades, and didst raise the dead, and abolish the torment of death: therefore those from Adam, worshipping, sing Thy burial and Thy rising, O Christ!  
 *Troparion:* O compassionate Savior of ours, Who for the bowels of mercy wast nailed upon the Cross, and didst deliver us from the ancestral curse: loose the bonds of my many transgressions, for Thou canst do all things whatsoever Thou desirest!  
 *Troparion:* O Savior, Who didst nail my ancient curse to the Cross, and didst pour forth blessing unto me by the blood from Thy side: loose the bonds of my many transgressions, for Thou canst do all things whatsoever Thou desirest!  
@@ -6475,7 +6475,7 @@ Overthrowing all the dominion of death in His Resurrection, Thy Son, O Virgin, a
 *Troparion:* Let us honor the noble Joseph, zealous for piety, counselor and disciple, together with the Myrrh-bearing Women, crying with them and with the Apostles, and faithfully singing the Savior's Resurrection brightly! *Glory:*  
 *Trinity Troparion:* Who can tell the indivisible glory of the all-radiant Godhead? For being one by nature, the Trinity is hymned, unoriginate, consubstantial, as a Monad sung in Trinity with simple Persons! *Both now: Theotokion:*  
 *Theotokion:* Having received in thy womb and without husband given birth unto the Lord, O pure Virgin Mother, pray unceasingly as Mother of God, that He may loose the bonds of my many transgressions; for thou canst help in all things whatsoever thou desirest!  
-*Ode 5. Heirmos: Dispersing the darkness of my soul, O my Savior, enlighten me with the light of Thy commandments, as Thou alone art King of peace!*  
+*Ode 5. Irmos: Dispersing the darkness of my soul, O my Savior, enlighten me with the light of Thy commandments, as Thou alone art King of peace!*  
 *Troparion:* My first garment, which the body of sin wove for me, Thou didst strip off, O my Savior, clothing me with grace!  
 *Troparion:* The fig leaves which my sin sewed for me, alas for me! because I kept not Thy most pure commandment, O my Savior, through the serpent's counsel!  
 *Troparion:* My soul wounded by the thoughts of robbers, passing by, O Son of Mary, pouring out oil, heal it, O Christ!  
@@ -6487,7 +6487,7 @@ Overthrowing all the dominion of death in His Resurrection, Thy Son, O Virgin, a
 *Troparion:* Let us all worthily honor the noble one who took down the Lord's Body from the Tree, and buried it faithfully! *Glory:*  
 *Trinity Troparion:* Unto Thee, God the Father, and the Son, and the Spirit, I bow down, three holy Persons, and I believe in the Three as One, in one single Essence! *Both now: Theotokion:*  
 *Theotokion:* Having given birth without seed beyond nature unto Christ, Who renewed nature, the only Good One, let us hymn thee unto all ages!  
-*Ode 6. Heirmos: Held fast in the depth of sin, O Savior, and tossed about in the sea of life: yet even as the Prophet Jonah from the sea monster, so also lead me up from passions and save me!*
+*Ode 6. Irmos: Held fast in the depth of sin, O Savior, and tossed about in the sea of life: yet even as the Prophet Jonah from the sea monster, so also lead me up from passions and save me!*
 
 *On the Third Sunday after Pascha:*  
 *Ode 6. Troparion:* Hades is dead! Take courage, ye earthborn! For Christ, hanging upon the Tree, cast His weapon against him, and he lies dead; and he is stripped of the dead whom he held, being despoiled!  
@@ -6511,7 +6511,7 @@ Going unto Thy tomb, O Savior, the Myrrh-bearing women were perplexed in mind wi
 *...into sin and inherited the curse, should be the first to see the Resurrection and hear "Rejoice!", having first heard: "In sorrows shalt thou bring forth children."*  
 *They were called Myrrh-bearers because, as Friday was preceding Pascha, and that Friday was great before the Sabbath, Joseph and Nicodemus hastened to bury the Lord's Body: although they anointed Him with ointments according to the Jewish custom, yet not as was fitting; for they applied only aloes and myrrh, and wrapping Him in a shroud, committed Him to the tomb. Therefore, having fervent love toward Christ as disciples, these women bought costly ointments and came by night, partly out of fear of the Jews, and partly because it was the custom to weep and anoint Him early, and then to supply what had been cut short by time. When they came, they saw various appearances: two Angels shining inside the tomb, and another sitting upon the stone; after these things they saw Christ and worshipped Him. But Mary Magdalene, supposing Him to be the gardener, questioned Him concerning His very Body. Many indeed were the Myrrh-bearing women, but the Evangelists, having made mention of the notable ones, omitted the others. These were: First of all, Mary Magdalene, from whom Christ cast out seven demons; who after the Ascension of Christ came to Rome, and as by a novel word brought Pilate and the high priest unto death, having reported concerning Christ the Savior unto Tiberius. Afterward she died in Ephesus, and was buried by John the Theologian; and by Leo the Most Wise was translated to the City of Constantine. The second was Salome, who is the daughter of Joseph [the Betrothed][^576] (for so he named his own, who was his daughter); she had Zebedee for her husband, of whom were born John the Evangelist and James. For Joseph begat four sons of the male sex: James called the Less, and Joses, Simeon, and Jude; and three daughters: Esther, Tamar, and Salome the wife of Zebedee. So that when thou hearest in the Gospel of Mary the mother of James the Less and of Joses, do not suppose her to be the Mother of God, for the Mother of God was accounted as mother of the children of Joseph; so that it came about that John the Evangelist was a nephew unto Christ, as the son of His sister. The third of the Myrrh-bearers is Joanna, wife of Chuza, who was overseer and steward of the house of King Herod. The fourth and fifth were Martha and Mary, sisters of Lazarus. The sixth was Mary of Cleopas. The seventh was Susanna; and there were many others, as the divine Scripture relates, who ministered unto Christ and His disciples from their possessions.*  
 *Because these women proclaimed the Resurrection, and recounted many appearances for the confirmation and assurance of the true Resurrection of Christ, after Thomas the Church of Christ received them also to celebrate, as having first seen Christ risen from the dead, and having announced unto all the saving proclamation, and having lived well the life according to Christ, and as was fitting for women taught by Christ: by their prayers, O Christ God, have mercy on us, now and ever, and unto ages of ages. Amen.*  
-*Ode 7. Heirmos: The Children in the furnace... with their Troparia and Theotokia (see fol. 133).[^577] After these, these customary Heirmoi:*  
+*Ode 7. Irmos: The Children in the furnace... with their Troparia and Theotokia (see fol. 133).[^577] After these, these customary Irmoi:*  
 *Troparion:* Befitting the highest, the Children in the furnace danced, crying aloud: Blessed art Thou, O God, for in truth and in judgment hast Thou brought all these things upon us because of our sins, O Thou Who art exceedingly praised and glorified unto all ages!  
 *Troparion:* As the Lover of mankind, desiring to save all whom Thou didst create from delusion, Thou didst deign to be nailed upon the Cross, that by Thy sufferings Thou mightest renew in Thy flesh the buried image, O Savior, and casting down hades, mightest raise the dead together with Thyself!  
 *Troparion:* Lifted up upon the Cross, Thou didst summon all unto Thyself, O Merciful One, even as Thou didst promise beforehand, O Good One; for truly didst Thou deign to suffer all these things for our sins: therefore didst Thou open the gates of paradise unto the robber, O Savior!  
@@ -6524,7 +6524,7 @@ Going unto Thy tomb, O Savior, the Myrrh-bearing women were perplexed in mind wi
 *Troparion:* Why do ye watch Him as a dead man? Why did ye place seals upon the stone, O Jews? With fear do ye guard against theft: behold, truly the tomb was sealed; how then did He arise, if Christ were not God? Let those who arose and were seen of many convince you! *Glory:*  
 *Trinity Troparion:* Glorifying the Son and the Holy Spirit with the Father, crying with unceasing voices: O Holy Trinity, one and unique, have mercy and save us; O Unity in three Persons, O Father, have mercy on us, O God exceedingly praised unto all ages! *Both now: Theotokion:*  
 *Theotokion:* In thy womb, O most pure one, how didst thou contain the Child before Whom the angelic powers tremble as God, except as He willed, as He was pleased, desiring to save all from Adam, and delivering Adam from the curse of that bitter eating of many kinds?  
-*Ode 8. Heirmos: Unto Him Who of old in the bush on Mount Sinai prefigured unto Moses the Virgin's wonder, sing ye, bless, and pre-exalt Him unto all ages!*  
+*Ode 8. Irmos: Unto Him Who of old in the bush on Mount Sinai prefigured unto Moses the Virgin's wonder, sing ye, bless, and pre-exalt Him unto all ages!*  
 *Troparion:* The rays of the sun hid themselves through fear of Christ's sufferings, and the dead arose, and the mountains were bowed down, and the earth shook, and hades was laid bare.  
 *Troparion:* Being in the furnace of old, the thrice-blessed Children, lifting up their hands, prefigured, O Good One, Thy most pure Cross, wherewith Thou didst overthrow the enemy's power, O Christ!  
 *Troparion:* O blind Jews, deceivers and transgressors of the law, who believed not in Christ's Resurrection as though it were false: what did ye not see faithfully, that Christ is risen, having raised the dead?  
@@ -6540,8 +6540,8 @@ Going unto Thy tomb, O Savior, the Myrrh-bearing women were perplexed in mind wi
 
 *On the Third Sunday after Pascha:*  
 *Katavasia: We praise, we bless, we worship the Lord.*  
-*Heirmos: This chosen and holy day... More honorable: is not sung.*  
-*Ode 9. Heirmos: Her that conceived in her womb in the flesh beyond nature the Word Who shone forth agelessly from the Father, in songs unceasingly let us the faithful magnify!*  
+*Irmos: This chosen and holy day... More honorable: is not sung.*  
+*Ode 9. Irmos: Her that conceived in her womb in the flesh beyond nature the Word Who shone forth agelessly from the Father, in songs unceasingly let us the faithful magnify!*  
 *Troparion:* Having recognized Thee as God upon the Cross, Thou didst make the robber an heir of the spiritual paradise, as he cried: Remember me, O almighty Savior!  
 *Troparion:* For our sake wast Thou buffeted and spat upon, O Jesus, by the lawless, Who didst inscribe the tablets of the Law on Sinai for Thy servant Moses.  
 *Troparion:* With vinegar and gall, O Savior, wast Thou given to drink for our sake, that Thou mightest give us Thy Body and precious Blood for the food and drink of everlasting life.  
@@ -6554,7 +6554,7 @@ Going unto Thy tomb, O Savior, the Myrrh-bearing women were perplexed in mind wi
 *Troparion:* Let us the faithful praise the marvelous Joseph, together with Nicodemus and the faithful Myrrh-bearing women, who cry: Truly the Lord is risen! *Glory:*  
 *Trinity Troparion:* Unoriginate art Thou, O Father; uncreated art Thou, O Son; co-enthroned art Thou, O Holy Spirit: one name, three in essence, and three in Persons, O one true God! *Both now: Theotokion:*  
 *Theotokion:* Let Jesse be glad, and let David dance: for behold, the Virgin, the branch sprung from God, hath budded forth the ever-living Flower, Christ!  
-*Instead of "It is truly meet", Heirmos: Katavasia: Shine, shine... Then: Holy is the Lord our God, in Tone 2.*  
+*Instead of "It is truly meet", Irmos: Katavasia: Shine, shine... Then: Holy is the Lord our God, in Tone 2.*  
 *Exapostilarion of Pascha: Having fallen asleep in the flesh... once.*  
 *Another Exapostilarion, of the Myrrh-bearing Women:*  
 Give ear, ye women, unto the voice of joy: having trampled down the tormentor hades, I have raised the world from corruption; run ye, tell the good tidings unto My friends; for I desire to illumine My creation with joy from whence sorrow came. *Twice.*  
@@ -6615,7 +6615,7 @@ As the waves of the sea my transgressions war against me, and as a ship in the d
 Being the fountain of compassion, vouchsafe mercy unto us, O Theotokos; look upon a people that hath sinned; show forth as always thy power: for hoping in thee, we cry unto thee "Rejoice!", as of old did Gabriel, supreme commander of the bodiless powers.  
 *After the Second Stichology, Sessional Hymn, Tone 2, Podoben: "Seeking the highest" (Вы́шнихъ и҆щя̀):*  
 Bringing spices warmly unto the tomb, O Savior, the women were gladdened in soul by the radiance of the Angels, and proclaimed Thee as God of all, and cried unto the disciples: Truly the Life of all is risen from the tomb! *Glory... Both now... That same hymn.*  
-*Then: Having beheld the Resurrection of Christ: Psalm 50. Canon of the Feast with the Heirmoi on 8, and of the Menaion on 4. Kontakion of the Feast, and the Exapostilarion.*  
+*Then: Having beheld the Resurrection of Christ: Psalm 50. Canon of the Feast with the Irmoi on 8, and of the Menaion on 4. Kontakion of the Feast, and the Exapostilarion.*  
 *At the Praises, Stichera on 4, Tone 2:*  
 Let every breath and every creature praise Thee, O Lord, for by the Cross Thou didst abolish death, that Thou mightest show unto the people Thy Resurrection from the dead, as Thou alone art the Lover of mankind! *Twice.*  
 Pondering my mortal and grievous deeds, I flee unto Thy compassions, imitating the Publican, and the Harlot with her tears, and the Prodigal Son: therefore falling down before Thee in prayer before Thou judgest me, spare me, O God, and have mercy on me!  
@@ -6632,7 +6632,7 @@ O marvelous and holy Pascha! Illumine us, O Christ! Come, let us all be enlighte
 The women poured out myrrh with tears upon Thy tomb, and their mouths were filled with joy when they said: The Lord is risen!  
 *Then, Troparion of the Feast: The noble Joseph: Glory: When Thou didst descend: Both now: Unto the Myrrh-bearing women: Litany, and Dismissal. First Hour, and the customary procession into the narthex.*  
 *On Monday, at the Beatitudes, the Triodion [Triodes], bearing the acrostic: "Adei tade Ioseph" ("Joseph sings these things"). Sung by Joseph [the Hymnographer]:*[^581]  
-*Tone 2. Ode 1. Heirmos: Come, ye people... Blessed are the poor in spirit, for theirs is the kingdom of heaven:*  
+*Tone 2. Ode 1. Irmos: Come, ye people... Blessed are the poor in spirit, for theirs is the kingdom of heaven:*  
 *Troparion [A]:* Hanging upon the Cross willingly, O Christ, Thou didst destroy the strong kingdom of hades *On Monday of the Third Week after Pascha:*
 ...and didst lead forth the eternal prisoners by Thy might: glory to Thy dominion!  
 *Blessed are they that mourn, for they shall be comforted:*  
@@ -6641,7 +6641,7 @@ The women poured out myrrh with tears upon Thy tomb, and their mouths were fille
 *Troparion [E]:* In a new tomb of old did righteous Joseph lay Thee, Who by Thy Resurrection didst renew the corrupted nature of mankind, O Giver of life!  
 *Verse: Blessed are they that hunger and thirst after righteousness, for they shall be filled:*  
 *Theotokion [I]:* Thou didst see Christ, O Lady graced of God, risen from the dead as the Sun of righteousness; pray Him to enlighten the hearts of all who hymn thee!  
-*Ode 8. Heirmos: Into the fiery furnace... Verse: Blessed are the merciful, for they shall obtain mercy:*  
+*Ode 8. Irmos: Into the fiery furnace... Verse: Blessed are the merciful, for they shall obtain mercy:*  
 *Troparion [T]:* Glorify the Lord Who was lifted up upon the Cross and buried in the flesh willingly, and Who shattered the iron gates and bars of hades, and arose on the third day in glory!  
 *Verse: Blessed are the pure in heart, for they shall see God:*  
 *Troparion [A]:* Let heaven rejoice, let earth be glad with mankind: Christ is risen, and hath appeared unto His disciples, dwelling among them and filling their hearts with gladness!  
@@ -6650,7 +6650,7 @@ The women poured out myrrh with tears upon Thy tomb, and their mouths were fille
 *Verse: Blessed are they that are persecuted for righteousness' sake, for theirs is the kingdom of heaven:*  
 *Troparion [E]:* We glorify the one God in three Hypostases, in one single essence, the Father, the Word, and the divine right Spirit, crying: Sing unto the Lord, and pre-exalt Him unto all ages! *Both now: Theotokion:*  
 *Theotokion [I]:* With sacred voices let us hymn the Mother of God, as she who is truly holier than the highest ranks on high, and who by divine power guides mankind unto the choirs above the world!  
-*Ode 9. Heirmos: Him Who from God was God the Word... Blessed are ye when men shall revile you:*  
+*Ode 9. Irmos: Him Who from God was God the Word... Blessed are ye when men shall revile you:*  
 *Troparion [O]:* O Jewish wrath! How unjustly do they condemn to death upon the Tree Christ, the Son of the one Father, Who by His divine authority breathes life into the dead who are in hades; Whom the divine choirs harmoniously hymn!  
 *Rejoice and be exceeding glad, for great is your reward in heaven:*  
 *Troparion [S]:* While the seals were lying unbroken, Thou didst arise from the tomb, O Christ, the Resurrection of all; and Thou didst appear unto the disciples, opening their lips, and crying: Go ye into the world, proclaiming My glory! *Glory:*  
@@ -6699,20 +6699,20 @@ The multitude of Angels is amazed, seeing thee, O Joseph, burying Christ; the wo
 *Glory... Both now... Tone 4: With fear the women came (see fol. 142).[^585]*  
 *Then: First Hour, and the Dismissal.*  
 *On Tuesday, at the Beatitudes, the Triodion [Triodes], bearing the acrostic: "Christe, soson me" ("O Christ, save me"):*[^586]  
-*Tone 2. Ode 2. Heirmos: Give ear, O ye people...*  
+*Tone 2. Ode 2. Irmos: Give ear, O ye people...*  
 *Troparion [Ch]:* Having fashioned man with Thine own hands, Thou didst nail Thy hands upon the Tree, O Almighty One, delivering us from the enemy's hands!  
 *Troparion [R]:* Having destroyed the dark prison of hades, O Christ, Thou didst take the prisoners whom it possessed, and as Mighty One didst raise Thyself!  
 *Troparion [I]:* Seeing Thee, O Christ, arisen from the tomb on the third day, the Apostles worshipped Thee, and proclaimed Thy rising everywhere!  
 *Troparion [S]:* Groaning and shedding tears, the divine women reached the holy tomb, but were instructed by the Resurrection of Christ!  
 *Theotokion [T]:* Thou didst receive the Sustainer of all, O all-immaculate one, Who abolished the gates of hades, and arose as He said on the third day!  
-*Ode 8. Heirmos: Unto Him Who in the bush unto Moses...*  
+*Ode 8. Irmos: Unto Him Who in the bush unto Moses...*  
 *Troparion [E]:* Lifted up upon the Cross, Thou didst reconcile the world, and laid in the tomb, O Savior, Thou didst raise those sleeping in the tombs, who glorify Thy great power!  
 *Troparion [S]:* Descending among the dead, Thou didst put hades to death, and didst shatter the gates of death and its bars, and by Thy might didst lead forth the bound, unto the salvation of the faithful!
 
 *On Tuesday of the Third Week after Pascha:*  
 *Ode 8. Troparion [O]:* Thou didst appear, O Merciful One, unto Thy disciples in many signs during forty days, and being confirmed by them, we proclaim unto all the world God Who is risen!  
 *Troparion [S]:* Thou art the Life of all, Thou art consolation unto the dead and the living, O Word, joy and enlightenment unto those who cry from the depths, and Who didst arise from the tomb on the third day, God in glory!  
-*Ode 9. Heirmos: What earthborn man hath heard such a thing...*  
+*Ode 9. Irmos: What earthborn man hath heard such a thing...*  
 *Troparion [O]:* On the third day Thou didst arise from the tomb, even as Thou didst say before, and didst raise the dead, and didst raise the world by Thy Resurrection; unto the Myrrh-bearing women Thou didst first appear, and didst proclaim unto them to rejoice, bestowing the joy of all upon those who love Thee, O greatly Merciful One!  
 *Troparion [N]:* The day of the destruction of corruption hath come, for Christ is incorruption and life, and the Raiser of the dead; He abides with His Apostles, teaching them the higher and divine things, and commanding them not to depart from Jerusalem! *Glory:*  
 *Troparion [M]:* Unto the women who of old brought tears in the morning, the Angel said: Why seek ye today the Living among the dead? As He said before, He is risen, He is not here; but He empties the tombs, and breathed immortality into the dead, as the Lover of mankind! *Both now: Theotokion:*  
@@ -6761,17 +6761,17 @@ The disciples of the Most High God, buried on earth as a dead man, strive to ano
 *Glory... Both now... Tone 5: Thou Who clothest Thyself with light: (see fol. 122).*[^587]  
 *Then: Troparion of the Feast: First Hour: And the Dismissal.*  
 *On that same Wednesday, at the Beatitudes, the Triodion [Triodes], bearing the acrostic: "Igegon sosotne", that is: "Arisen, O Savior":*[^588]  
-*Tone 2. Ode 3. Heirmos: The barren has blossomed...*  
+*Tone 2. Ode 3. Irmos: The barren has blossomed...*  
 *Troparion [I]:* All creation, seeing Thee upon the Cross suffering willingly, O Lord, was altered and troubled, and the dead arose from the tombs!  
 *Troparion [G]:* When Thou wast in hades, O Giver of life and Lord, with Thy soul, all-destructive death seeing Thee was terrified, shaking out the prisoners whom it had swallowed!  
 *Troparion [E]:* All creation was filled with joy, O Merciful Lord, and by Thy raising of the dead Thou didst overthrow the realm of death, leaving us all behind in peace!  
 *Theotokion [R]:* A sword pierced through thy soul, O pure and all-immaculate one, when thou sawest Christ crucified; but thou didst rejoice, beholding Him risen from the tomb!  
-*Ode 8. Heirmos: The fiery furnace...*  
+*Ode 8. Irmos: The fiery furnace...*  
 *Troparion [O]:* Thou diest upon the Cross, being the Life of all, and as a dead man without breath Thou wast laid in the tomb, O Long-suffering One, and on the third day Thou didst arise unto the resurrection of the world: therefore, O Giver of life, with gladness do we glorify Thee!  
 *Troparion [N]:* Zion heard of the Lord's rising, and was now filled with gladness; and the daughters thereof openly rejoiced, and preached unto the disciples, saying: Grieve ye not, the Giver of life is risen!  
 *Troparion [O]:* Early in the morning with haste the women came unto the tomb, and looking in with trembling, they saw the Angels in white apparel, and being seized with fear, they heard: Fear ye not, the Giver of life is risen!  
 *Theotokion [S]:* Glorifying thee in song as the radiant cloud of the spiritual Sun, O full of divine grace, we cry: Enlighten our hearts, driving away all the darkness of despondency and passions, O Bride of God!  
-*Ode 9. Heirmos: The Father without beginning...*  
+*Ode 9. Irmos: The Father without beginning...*  
 *Troparion [O]:* When the sun saw Thee, the Sun of Righteousness, stretched out upon the Cross, it hid its light, the stones split, and hades speedily sent forth the dead, who praise Thy power, O all-powerful Giver of life!  
 *Troparion [T]:* He Who was in the insatiable belly, pre-eminently and gloriously emptied it as almighty, and immediately arising in glory *On Wednesday of the Third Week after Pascha:*
 *Troparion [T cont.]:* ...was seen of the divine disciples: Him let us worship with the Father and the Spirit! *Glory:*  
@@ -6820,17 +6820,17 @@ The unapproachable Light hath appeared unto us, Christ the Lord, beautiful from 
 Why do ye pour out myrrh with tears, O women disciples? The stone is rolled away, the tomb is emptied: behold corruption trampled down by Life, the seals bearing witness clearly, the fiercely sleeping guards of the disobedient, the mortal race saved by the Flesh of God, hades lamenting! Run ye with joy, say unto the Apostles: Christ Who put death to death, the Firstborn from the dead, goes before you into Galilee!  
 *Then: Troparion (see fol. 134).[^591] First Hour, and the Dismissal.*  
 *On that same Thursday, at the Beatitudes, the Triodion [Triodes], bearing the acrostic: "Asmado to Theo", that is: "Singing a song unto God":*[^592]  
-*Tone 2. Ode 4. Heirmos: I heard, O Lord, Thy report...*  
+*Tone 2. Ode 4. Irmos: I heard, O Lord, Thy report...*  
 *Troparion [A]:* Thou didst ascend the Cross willingly, O Lord, girded with power, O Merciful One; descending with Thy soul into hades, Thou didst loose the strong bonds of hades, and didst raise the dead with Thyself, O Compassionate One!  
 *Troparion [S]:* Terribly didst Thou shatter the bars and gates of hades by Thy might, O Master, and didst despoil his wealth: therefore do we glorify Thy manifold condescension and Thy honorable Resurrection!  
 *Troparion [M]:* To anoint Thy most pure Body, the women came unto the tomb; and finding the Angel sitting upon the stone, O Christ, they were amazed with fear, with whom we hymn Thy rising!  
 *Theotokion [A]:* O holy one of the Holy, beyond mind didst thou bear the Theotokos, Who grants cleansing, deliverance, and forgiveness of sins unto the faithful through thy mediation, who glorify His Resurrection!  
-*Ode 8. Heirmos: The commandment of the tyrant...*  
+*Ode 8. Irmos: The commandment of the tyrant...*  
 *Troparion [D]:* Thou didst exalt human nature, O Christ, by Thy being lifted up upon the Cross, and didst cast down the enemy who fell from on high into the abyss; and after burial Thou didst arise, despoiling death!  
 *Troparion [O]:* Thou didst shatter the bars of hades, O Christ, and in courage didst lead forth the bound captives, who glorify Thy power and Thy third-day rising from the tomb!  
 *Troparion [T]:* When of old the choir of holy Apostles saw Thee risen from the tomb in glory, O Christ, being filled with gladness, they cried: Glory to Thy rising!  
 *Theotokion [O]:* Thy weeping, O most pure and holy one, was turned into joy when thou didst behold Thine own Son and God, Christ, risen from the dead on the third day in glory, and having enlightened the world!  
-*Ode 9. Heirmos: Him Who was before the sun...*  
+*Ode 9. Irmos: Him Who was before the sun...*  
 *Troparion [O]:* Thou didst appear crucified between two thieves, O greatly Merciful One, and wast laid in the lowest pit, and didst raise those who were in darkness and the shadow of death: therefore loving Thy third-day Resurrection, O Compassionate One!  
 *Troparion [Th]:* Death no longer rules over men, even as it is written, since Christ the Immortal arose, having despoiled the insatiable realms of hades: let the whole universe celebrate and rejoice! *Glory:*  
 *Troparion [E]:* The Angel shining before the tomb said unto the Myrrh-bearing women: Why seek ye with weeping Him Who is free among the dead? As He said before, He is already risen; go ye, crying aloud with joy! *Both now: Theotokion:*  
@@ -6862,7 +6862,7 @@ Not having forbidden the tomb-stone to be sealed, Thou didst arise and grant unt
 ...then they received crowns of victory from on high, and they pray for our souls! *Glory... Both now... Theotokion:*  
 *Theotokion:* Beholding Thee dead and stretched upon the Tree, O Christ, the Virgin and Thy Mother, weeping bitterly, said, O my Son: What is this fearful mystery! O Thou Who bestowest eternal life upon all, how willingly upon the Cross dost Thou suffer a reproachful death?  
 *After the Second Stichologia, Sessional Hymn, Tone 2, Podoben: "Seeking the highest" (Вы́шнихъ и҆щя̀):*  
-The women warmly bring myrrh unto the tomb, O Savior, the brightness of the Angel informing their souls; and they proclaimed Thee as God unto all, and cried unto the disciples: Truly from the tomb is risen the Life of all! *Glory... Both now... That same hymn. "Having seen the Resurrection of Christ": Psalm 50: Canon of the Feast with the Heirmos on 6, and from the Menaion on 4. And the Photogogikon of the Feast.*  
+The women warmly bring myrrh unto the tomb, O Savior, the brightness of the Angel informing their souls; and they proclaimed Thee as God unto all, and cried unto the disciples: Truly from the tomb is risen the Life of all! *Glory... Both now... That same hymn. "Having seen the Resurrection of Christ": Psalm 50: Canon of the Feast with the Irmos on 6, and from the Menaion on 4. And the Photogogikon of the Feast.*  
 *At the Praises, Stichera on 4, Tone 2:*  
 We worship the Tree of Thy Cross, O Christ God: Thou didst show us the tree of life, as we faithfully believe in Thee; and thereby having abolished the dominion of him that had the power of death, Thou didst make alive us who were deadened by sin: therefore we cry aloud unto Thee: O Benefactor of all, Lord, glory to Thee! *(Twice).*  
 Every breath and all creation glorifies Thee, O Lord, for by the Cross Thou didst abolish death, that Thou mightest show unto the people Thy Resurrection from the dead, as the only Lover of mankind!  
@@ -6878,17 +6878,17 @@ Bestowing unceasing and divine joy upon the divine and holy disciples, the women
 *Glory... Both now... Tone 4: With fear the women came: (see fol. 144).*[^593]  
 *Then: Troparion: And the Dismissal. And the First Hour.*  
 *On that same Friday, at the Beatitudes, the Triodion [Triodes], bearing the acrostic: "Doxa Theo amin", that is: "Glory to God, amen". A work of Joseph:*[^594]  
-*Tone 2. Ode 5. Heirmos: The enlightenment of those in darkness On Friday of the Third Week after Pascha:*
+*Tone 2. Ode 5. Irmos: The enlightenment of those in darkness On Friday of the Third Week after Pascha:*
 *Troparion [D]:* The assembly of lawless Jews of old, lifting Thee upon the Tree, put Thee to death, O Lover of mankind; but laid in the tomb, Thou didst shatter all the bonds of hades, and didst raise the dead from the ages!  
 *Troparion [O]:* When Thou didst renew the immortality of all from corruption, then in courage didst Thou lead forth all the bound, and didst arise from the tomb, O Giver of life, having destroyed death, and having enlightened us by Thy rising!  
 *Troparion [X]:* Seeing the Angel of old shining in strange apparel upon the tomb, the women were amazed, and he cried unto them: Fear ye not; Christ is risen, go ye, announce unto His friends!  
 *Theotokion [A]:* Thou wast shown forth, O Virgin, as the Orient of the Sun of Righteousness: seeing Him arisen as He said and having raised the dead, and having enlightened the whole world, thou didst rejoice, singing praise, O pure one, as unto the Lover of mankind!  
-*Ode 8. Heirmos: Unto the image of gold...*  
+*Ode 8. Irmos: Unto the image of gold...*  
 *Troparion [Th]:* Being God, O Good One, Thou didst deign to become man, and willingly endured crucifixion upon the Tree, for the salvation of those who ever cry in faith: Let all creation together sing unto the Lord, and pre-exalt Him unto the ages!  
 *Troparion [E]:* In the lowest pit Joseph laid Thee, having wrapped Thee in winding-sheets and with myrrh and aloes; but Thou didst arise, O Savior, and of those who faithfully cry: Let all creation together sing unto the Lord, and pre-exalt Him unto the ages!  
 *Troparion [O]:* Having arisen, O Almighty One, Thou didst appear unto the disciples, and didst say unto them: Go into the world, proclaim My dispensation, singing: Let all creation together sing unto the Lord, and pre-exalt Him unto the ages!  
 *Theotokion [A]:* Cleanse our hearts, O Virgin Bride of God on high, who sawest the all-holy God the Word arisen, and in gladness crying: Let all creation together sing unto the Lord, and pre-exalt Him unto the ages!  
-*Ode 9. Heirmos: Every tongue is at a loss...*  
+*Ode 9. Irmos: Every tongue is at a loss...*  
 *Troparion [M]:* Only was Thy Cross lifted up at the place of the skull, O Savior, and the dwelling of death was shaken from the depths, and those sitting in the shadow of death were immediately loosed indeed from unlooseable bonds, crying: Glory to the power of Thy might!  
 *Troparion [I]:* The earth was shaken, and the stones split through fear, all the mountains and hills were moved, and the sun was darkened, seeing Thee hanging upon the Cross, O Christ: the bars of hades and the gates of iron were crushed, when by Thy rising from among the dead Thou didst raise the world together with Thyself! *Glory:*  
 *Troparion [N]:* Seeing Thee dead of old upon the Cross, O Master, the noble Arimathean took Thee down from the Tree, and having wrapped Thee in linen cloths, with much fear laid Thee in a new tomb with haste: therefore as Thou didst foretell, Thou didst arise on the third day, O Word! *Both now: Theotokion:*  
@@ -6935,22 +6935,22 @@ When the Powers beheld Thee, O Christ, slandered as a deceiver by the lawless, t
 Joseph asked Joseph asked for the Body of Jesus, and laid It in his new tomb; for it was fitting for Him to go forth from the tomb as from a bridal chamber: O Thou Who hast shattered the dominion of death, and opened the gates of Paradise unto men, glory to Thee!
 *Then: It is good to give praise [LXX Ps. 91:2]: Trisagion: Dismissal Troparion: First Hour. And the Dismissal.*  
 *On the Same Saturday: At the Beatitudes, a Four-Ode Canon (Tetraodion)*  
-*Tone 2. Ode 6. Heirmos: From the depths of sins...*  
+*Tone 2. Ode 6. Irmos: From the depths of sins...*  
 *Troparion:* The Myrrh-bearing women reached Thy tomb weeping, and the Angel announced joy unto them, crying aloud: Christ is risen, proclaim it unto the world!  
 *Troparion:* At Thy betrayal the sun concealed its radiance; but Israel recognized not Thee, the God and Creator, Who willingly laid down Thy life for all.  
 *Troparion:* Let all creation rejoice, for Christ is risen from the tomb, having despoiled all the treasure-houses of hades; and let it celebrate the common feast of gladness! *Theotokion:*  
 *Theotokion:* Though thou hast borne an Infant, yet didst thou remain a Virgin, even as thou wast before childbearing, O pure Virgin Theotokos; for He Who was born renewed nature as God!  
-*Ode 7. Heirmos: The furnace of old bubbling up...*  
+*Ode 7. Irmos: The furnace of old bubbling up...*  
 *Troparion:* The senseless people of the Jewish assembly, in place of the good deeds which Thou didst bestow upon them, nailed Thee to the Cross, O Christ.  
 *Troparion:* A fountain of mercy didst Thou place Thyself for all, that having loosed the cause of the debt of death, we might hymn Thee, O Lover of mankind.  
 *Troparion:* By Thy three-day death and life-bearing burial, Thou hast granted eternal life unto those in the tombs, who faithfully hymn Thee, O Savior. *Theotokion:*  
 *Theotokion:* Unto thee alone, the mediatress of joy, befitts the "Rejoice!" from the Angel, which we the faithful cry unto thee: O Virgin, all-immaculate Maiden!  
-*Ode 8. Heirmos: The furnace of the children was dismayed...*  
+*Ode 8. Irmos: The furnace of the children was dismayed...*  
 *Troparion:* The godless decree was abolished, and the seals became an illusion unto the Jews: He that was buried arose, striking awe into all; for God willingly desires to suffer, but by His own will orders all things as He wills; therefore as Lord we hymn Him unceasingly, and pre-exalt Him unto the ages!  
 *Troparion:* Go, he said unto the women, with countenance like lightning: Christ is risen; proclaim henceforth His Resurrection unto the world therein, and weep not, for it is not a time for tears; for death no longer reigns, hades no longer domineers, the sin of gluttony shall no longer conquer!  
 *Troparion:* Hidden, O Master Christ, is our life in Thee, Who didst suffer in the flesh and arise from among the dead, O Word, and Who livest ever; in Whom we Christians hope to have part at Thy fearful Second Coming, faithfully and worthily hymning Thy divine passions and Thy Resurrection from among the dead. *Theotokion:*  
 *Theotokion:* Our Fore-mother received through thee release from the ancient condemnation; for no longer in sorrow doth she bear children, because thou, O Birthgiver of God, hast borne Christ: therefore worthily do we bless thee, hymning Him that is truly born without seed, and pre-exalting Him unto the ages!  
-*Ode 9. Heirmos: Thou hast magnified, O Christ...*  
+*Ode 9. Irmos: Thou hast magnified, O Christ...*  
 *Troparion:* Hear the voice of thy Bridegroom, O Church, cries the divine David: for unto thee from His ribs was granted water with divine blood, for the cleansing of transgressions; for He hath delivered thee from the deceit of idols, as the Lover of mankind.
 *Troparion:* Thou hast shone forth life by Thy creative rising; unto a multitude of the nations, O Christ, who inquired not neither sought Thee, hast Thou appeared in divine glory, but the Jewish people who believed not in Thee hast Thou reproved! *Glory:*  
 *Troparion:* The curse that sprouted unto me through the deceit of the tree in Eden hast Thou loosed, O Word, going even unto the Cross according to the Father's counsel by Thine own sovereign will; therefore all creation hymns and magnifies Thine ineffable self-emptying! *Both now: Theotokion:*  
@@ -7031,8 +7031,8 @@ Blessed are they that fear the Lord, that walk in the paths of His commandments;
 Be glad around thy table, beholding thy sons, O chief Shepherd, bearing children of good deeds!  
 Unto the Holy Spirit belongs all wealth of glory, from Whom grace and life come unto every creature; for He is hymned together with the Father and with the Word!  
 *Then the Prokeimenon, Psalm 95 [LXX Ps. 95:10], Tone 3: Say among the nations that the Lord is King, for He hath established the world, which shall not be moved. Verse: Sing unto the Lord a new song, sing unto the Lord, all the earth [LXX Ps. 95:1]. Let every breath. Gospel from Luke, pericope 115 [Luke 24:12-35]. Having beheld the Resurrection of Christ. Then: Having beheld the Resurrection of Christ, thrice. After Psalm 50, the rest as usual.*  
-*Then the Canon of Pascha with its Theotokia, on 8, written on the Sunday of the Holy Myrrh-bearing Women (see fol. 232);[^603] and of the Paralytic, on 6. And at the end, the Heirmos of the present Canon, again as in the Greek editions, and in certain Slavonic ones. Katavasia: "Resurrection Day": both choirs together.*  
-*Canon, Tone 3. Ode 1. Heirmos: Marvelous art Thou, Who workest glorious wonders, Thou art God, Who didst dry up the deep, and drown the armed force, and save the people who sing unto Thee as our Redeemer God, for He is glorified!*  
+*Then the Canon of Pascha with its Theotokia, on 8, written on the Sunday of the Holy Myrrh-bearing Women (see fol. 232);[^603] and of the Paralytic, on 6. And at the end, the Irmos of the present Canon, again as in the Greek editions, and in certain Slavonic ones. Katavasia: "Resurrection Day": both choirs together.*  
+*Canon, Tone 3. Ode 1. Irmos: Marvelous art Thou, Who workest glorious wonders, Thou art God, Who didst dry up the deep, and drown the armed force, and save the people who sing unto Thee as our Redeemer God, for He is glorified!*  
 *Troparion:* Performing signs, working wonders, O only King, Thou didst willingly endure crucifixion as compassionate, and by death hast Thou made us alive!  
 *Troparion:* In Thy rising, O people, let us faithfully celebrate today: hades was despoiled, and with haste gave up the prisoners whom it held, who hymn the majesty of God!  
 *Troparion:* By divine power, O Word of God Christ, having of old strengthened the Paralytic and commanded him to take up his bed, heal my soul, grievously sick for a long time!  
@@ -7043,7 +7043,7 @@ Unto the Holy Spirit belongs all wealth of glory, from Whom grace and life come 
 *Troparion:* In three Persons, yet one essence, do we unceasingly hymn the unoriginate God with the bodiless hosts, glorifying the Father and the Spirit, Who possess an undivided kingdom and dominion!  
 *Theotokion:*  
 *Troparion:* Deliver thy city always, O all-pure one, which faithfully confesses thee, from barbarian captivity, civil war, the sword, and all other threats!  
-*Katavasia: Resurrection Day. Ode 3. Heirmos: My barren and childless soul, acquire fruitful praise, and rejoicing cry aloud: My heart is established, there is none holy, and there is none righteous beside Thee, O Lord!*  
+*Katavasia: Resurrection Day. Ode 3. Irmos: My barren and childless soul, acquire fruitful praise, and rejoicing cry aloud: My heart is established, there is none holy, and there is none righteous beside Thee, O Lord!*  
 
 *Troparion:* Beholding Thee of old hanging upon the Tree, O Word, the sun hid its light, and all the earth shook, and the dead arose when Thou becamest dead, O Almighty One!  
 *Troparion:* When Thou camest with Thy soul into the bowels of the earth, hades with haste gave up the souls it held, who cried a joyous song unto Thy power: O only Lord!  
@@ -7057,7 +7057,7 @@ Unto the Holy Spirit belongs all wealth of glory, from Whom grace and life come 
 *Katavasia: Come, let us drink a new drink. Kontakion of Pascha: Though Thou didst descend into the grave; and the Ikos. In the Greek Typikon these are not appointed here, but later.[^604]*  
 *Sessional Hymn, Tone 3:*  
 Thy voice alone strengthened the Paralytic, as the cosmic Word Who appeared on earth for our sake alone out of compassion: therefore carrying his bed he walked by, even though the Scribes, seized with the envy of malice, endured not to behold what was done, paralyzing their souls! *Glory... Both now... Theotokion: "At the beauty of thy virginity" (see fol. 162).[^605]*  
-*Ode 4. Heirmos: Habakkuk foresaw the overshadowing mountain, even thy most pure womb, O pure one: therefore he cried: God shall come from Theman, and the Holy One from the mountain of the overshadowing forest!*  
+*Ode 4. Irmos: Habakkuk foresaw the overshadowing mountain, even thy most pure womb, O pure one: therefore he cried: God shall come from Theman, and the Holy One from the mountain of the overshadowing forest!*  
 *Troparion:* The Jewish assembly, inflamed with envy, crucified Thee upon the Tree, O Lord; and having abolished the sentence of death, as the Mighty One Thou didst arise, raising the world together with Thyself!  
 *Troparion:* O women with myrrh, why seek ye the unemptied Myrrh? He is risen, said the one clothed in white garments unto the Myrrh-bearing women, after Whom the world was filled with spiritual fragrance!  
 *Troparion:* Bearing the form of a servant, out of great compassion Thou didst come walking, and didst make whole him that lay in infirmity for many years, commanding him also to carry his bed!  
@@ -7068,7 +7068,7 @@ Thy voice alone strengthened the Paralytic, as the cosmic Word Who appeared on e
 *Troparion:* United in essence and divided in Persons is the Holy Trinity: the Father unoriginate, the Son co-eternal, and the Holy and one almighty Spirit!  
 *Theotokion:*  
 *Troparion:* How thou sucklest is concealed: how didst thou bear an Infant older than Adam? How dost thou carry upon thine arms the Son Who sits upon the shoulders of the Cherubim? Even as He knows, Who hath joined Himself unto all!  
-*Ode 5. Heirmos: With Thy light that knows no evening, O Christ, enlighten my humble soul, and guide me in Thy fear; for Thy commandments are light!*  
+*Ode 5. Irmos: With Thy light that knows no evening, O Christ, enlighten my humble soul, and guide me in Thy fear; for Thy commandments are light!*  
 *Troparion:* Lifted up upon the Tree of the Cross, and having raised up the whole world, and being among the dead, O God, Thou didst raise up the dead of the ages!  
 
 *Troparion:* Christ is risen as He said, and hath despoiled all the kingdoms of hades, and appeared unto the Apostles, granting unto them eternal joy!  
@@ -7080,7 +7080,7 @@ Thy voice alone strengthened the Paralytic, as the cosmic Word Who appeared on e
 *Troparion:* Equally revered Tri-hypostatic Unity, faithfully divided indeed in hypostases, yet united in essence: Father, Son, and divine Spirit! *Both now:*  
 *Theotokion:*  
 *Troparion:* Thy seedless childbearing, O pure one, Thine incomprehensible birthgiving do we hymn, blessing thee as Mother of the Creator of all and our Lady!  
-*Katavasia: Rising early at dawn. Ode 6. Heirmos: The deep of passions hath risen against me, and the tempest of contrary winds: but anticipate me Thou, O Savior, and save me, even as Thou didst save the Prophet from the beast!*  
+*Katavasia: Rising early at dawn. Ode 6. Irmos: The deep of passions hath risen against me, and the tempest of contrary winds: but anticipate me Thou, O Savior, and save me, even as Thou didst save the Prophet from the beast!*  
 *Troparion:* Willingly lifted up upon the Tree, Thou wast laid as dead in the tomb, and together didst make alive the dead in hades, O Christ, arisen by divine power!  
 *Troparion:* Hades, meeting Thee below, O Compassionate One, was embittered, swiftly giving up the bound who hymn Thy fearful Resurrection, O Savior, in unceasing voices!  
 *Troparion:* The divine disciples, beholding Christ the Life of all arisen from the tomb, with great love and upright spirit, and spiritual gladness, bowed down before Him!  
@@ -7102,7 +7102,7 @@ O Jesus God, Who holdest the ends of the earth in the hollow of Thy hand, Who ar
 *The voice of Christ which today strengthened the Paralytic,*  
 *Itself ever becomes healing unto all.*  
 *On this same day, on the Fourth Sunday after Pascha, we celebrate the memory of the Paralytic, and as is meet we celebrate this miracle of our Lord and God and Savior Jesus Christ: for this also was appointed here because it was performed at the time of the Hebrew Pentecost; for He was in Jerusalem for the Feast, and at the five-porched pool* which Solomon built, which also was called the Sheep Pool; for in the washing-place they washed the entrails of the sheep slaughtered for sacrifice, or because the first one entering therein when the water was troubled once a year by an Angel appeared whole. There He finds a man thirty-eight years in infirmity, and being at a loss who might cast him into the water as he lay; from whom also we are instructed how good a thing is waiting and patience, and that because Baptism was to be given for the cleansing of every sin, God provided in the Old Covenant that good should be wrought through miracles, so that when the former should come, it might be easily received. Unto this Paralytic therefore Jesus comes, in some such manner also for my sake, and questions him; and he sets forth his lack of anyone to assist him; and Christ, knowing how to cleanse and heal him of his disease, says: "Take up thy bed and walk." And straightway he appears whole, and taking his bed upon his shoulders, that the deed might not seem an apparition, he carried it to his house. But it being the Sabbath, he was forbidden by the Jews to walk; yet he set forth Him that healed him, as having said to walk on the Sabbath, not knowing Who He was; for Jesus, it is said, had turned aside and hidden Himself, a multitude being gathered there. Afterward Jesus found him in the temple, and says unto him: "Behold, thou art made whole; sin no more, lest a worse thing come unto thee." Now some have said that Christ said this—speaking unjustly—because that man was later to give Jesus a blow when He stood before the high priest Caiaphas, and thereby to inherit a worse trial than paralysis in eternal fire, not to be tormented for thirty-eight years only, but everlastingly. But rather did Christ show that the disease of paralysis had befallen him because of sins. Not every disease however is from sins, but also from natural infirmity, and from overeating, and senseless carelessness, and many other causes it comes. Having understood therefore that it was Jesus Who had made that man whole, the holy Paralytic made it known unto the Jews. And they, being moved to wrath, sought to slay Christ because He broke the Sabbath; but He said many things unto them, proving that it is lawful to do good even on the Sabbath, and that He Himself is the One Who commanded to keep the Sabbath, that He is equal to the Father, and even as the Father still works, so also doth He. Be it known also that this Paralytic is different from the one in Matthew; for the latter took place in a house, with men serving him, and hearing "Thy sins are forgiven thee"; but this one took place in the Porch, having no man, even as the holy Gospel says, and taking up his bed, even as the other. Now it is celebrated at this time because this also occurred during Pentecost, even as the events of the Samaritan Woman and the Blind Man; for Thomas and the Myrrh-bearers we celebrate in confirmation of Christ's Resurrection from among the dead; and the rest until the Ascension because these things took place at the time of the Hebrew Pentecost, which occurred among the Jews at various times, and as John thus briefly recorded them. Through Thine ineffable compassion, O Christ our God, have mercy on us: Now and ever and unto ages of ages. Amen.
-*Ode 7. Heirmos: He Who bedewed the flame in the furnace and saved the children unburnt: Blessed art Thou unto the ages, O Lord God of our fathers!*  
+*Ode 7. Irmos: He Who bedewed the flame in the furnace and saved the children unburnt: Blessed art Thou unto the ages, O Lord God of our fathers!*  
 *Troparion:* Beholding Thee stretched upon the Tree, the sun hid its light, unable to shine upon the world when Thou, O King of all, didst willingly set for the enlightenment of all the nations!  
 *Troparion:* Thou didst empty the tombs and take hades captive by Thine all-powerful might; therefore do we hymn Thy precious and divine Resurrection, O Christ!  
 *Troparion:* Why seek ye the Living as dead? He is arisen, He is not in the tomb! cried of old the divine Angel, shining with radiance unto the Myrrh-bearing women.  
@@ -7113,7 +7113,7 @@ O Jesus God, Who holdest the ends of the earth in the hollow of Thy hand, Who ar
 *Troparion:* O Father, save from all tribulations by Thy protection those who hymn Thee as God and Master of all, and make them partakers of Thy good things! *Both now:*  
 *Theotokion:*  
 *Troparion:* Having willed to bear beyond the Word Him Who was begotten before all ages Him Who was begotten ineffably of the unoriginate Father: therefore, O pure one, do we call thee blessed. *Katavasia: He Who bedewed the flame.*
-*Ode 8. Heirmos: Unto God Who is unceasingly glorified in the highest by Angels, let the heavens of heavens, the earth, the mountains, the hills, and the abyss, and all the human race: bless Him with songs as Creator and Deliverer, and supremely exalt Him unto the ages!*  
+*Ode 8. Irmos: Unto God Who is unceasingly glorified in the highest by Angels, let the heavens of heavens, the earth, the mountains, the hills, and the abyss, and all the human race: bless Him with songs as Creator and Deliverer, and supremely exalt Him unto the ages!*  
 *Troparion:* When Thou, our Savior, wast crucified, the veil was rent, and death gave up the dead whom it had swallowed, and hades was laid bare, seeing Thee in the nether regions of the earth!  
 *Troparion:* Where is thy sting, O death? Where is thy victory, O hades? When the King arose, thou wast put to death and destroyed, and no longer rulest; for the Mighty One hath released those whom thou hadst bound!  
 *Troparion:* Make haste, announce the Resurrection to the Apostles! cried the young man who appeared in radiant apparel unto the Myrrh-bearing women: The Master is risen, and with Him the dead from of old, most marvelously!  
@@ -7127,8 +7127,8 @@ O Jesus God, Who holdest the ends of the earth in the hollow of Thy hand, Who ar
 *Theotokion:*  
 *Troparion:* Of old Isaiah beheld thee, O ever-virgin Maiden, as a scroll wherein the unoriginate Word was inscribed by the Father's finger; save from all irrationality us who hymn thee with sacred words!  
 *We praise, we bless, and we worship the Lord:*  
-*Katavasia. Heirmos: "This chosen and holy day." We do not sing "More honorable".*  
-*Ode 9. Heirmos: On Mount Sinai Moses saw thee in the bush, having received unburnt the fire of the Godhead in thy womb; and Daniel saw thee as an uncut mountain; and Isaiah proclaimed thee a budding rod from the root of David.*  
+*Katavasia. Irmos: "This chosen and holy day." We do not sing "More honorable".*  
+*Ode 9. Irmos: On Mount Sinai Moses saw thee in the bush, having received unburnt the fire of the Godhead in thy womb; and Daniel saw thee as an uncut mountain; and Isaiah proclaimed thee a budding rod from the root of David.*  
 *Troparion:* When Thou, O Jesus, wast lifted up upon the Tree, Thou didst raise us up with Thyself; and having been laid in a tomb, Thou didst resurrect all the dead who were in the tombs, who hymn Thine incomprehensible dominion and Thine invincible might!  
 *Troparion:* Radiant didst Thou shine forth from the tomb like a Bridegroom from a bridal chamber, O all-comely Word, and Thou didst destroy the dark kingdom of hades and lead forth the captives, who with one accord cry out: Glory to Thy glory, glory, O Jesus our God, to Thy Resurrection!  
 *Troparion:* Bearing sighs and tears with ointments, the women reached the tomb in grief, and were taught of Christ's glorious Resurrection by faith, which we celebrate, rejoicing in spiritual gladness!  
@@ -7142,7 +7142,7 @@ O Jesus God, Who holdest the ends of the earth in the hollow of Thy hand, Who ar
 *Both now:*  
 *Theotokion:*  
 *Troparion:* From thy luminous womb the great Sun, Christ, came forth, O pure one, and enlightened the world with radiant beams, delivering it from the darkness of transgression; therefore do we hymn thee as the cause of all good things, O Bride of God!  
-*Katavasia. Heirmos: "Shine, shine, O new Jerusalem."*  
+*Katavasia. Irmos: "Shine, shine, O new Jerusalem."*  
 *Then: "Holy is the Lord our God."*  
 *Exapostilarion: "Having fallen asleep in the flesh" (see fol. 172)[^607].*  
 *Another Exapostilarion, Podoben: "Give ear, ye women" (Жены̀ ꙋ҆слы́ши):*  
@@ -7209,19 +7209,19 @@ Not knowing Thee, the Creator and Lord of the Sabbath those who keep the Sabbath
 *Glory, Both now, Tone 6: Jesus went up to Jerusalem (see fol. 167)[^609].*  
 *Then: "It is good to give thanks unto the Lord." First Hour. And the Dismissal.*  
 *At the Beatitudes, the Triodion, whose acrostic is: ΑΝΕΣΤΗ Ο ΣΩΤΗΡ [ANESTI O SOTIR], that is: "The Savior is risen"[^610].*  
-*Tone 3. Ode 1. Heirmos: Let us divide the sea:*  
+*Tone 3. Ode 1. Irmos: Let us divide the sea:*  
 *Troparion:* Having ascended on high, Thou, O Savior, didst take captive the captivity held in hades, as the Mighty One; and having risen on the third day from the tomb, O Lover of mankind, Thou didst raise us up with Thyself as Almighty!  
 *Troparion:* Why seek ye the Living among the dead? said the radiant Angel of old to the Myrrh-bearing women at the tomb, appearing unto them: Go quickly, make haste to announce His Resurrection to the Apostles!  
 *Troparion:* Seeing Thee of old slain, O Savior, and laid in a new tomb, hades remained all dead and inactive; while all the dead, made alive by Thy Resurrection, rejoiced, being delivered from their bonds!  
 *Theotokion:*  
 *Troparion:* Having ineffably conceived the incarnate Lord from thy most pure blood, O Mother of God, Who for our sake received death in the flesh, and having seen Him risen from the tomb, thou didst joyfully glorify and magnify Him!  
-*Ode 8. Heirmos: The Babylonian furnace:*  
+*Ode 8. Irmos: The Babylonian furnace:*  
 *Troparion:* Seeing the Lord crucified of old, the sun hid its light, and the rocks were split, the mountains trembled, and the earth shook; and the captives of old were loosed from their bonds!  
 *Troparion:* When hades saw Thee descending into the lower parts of the earth, O Word, it trembled and released all the dead, who hymn Thy dominion and Thy tenderheartedness!  
 *Troparion:* Let us shout with mystical voices and clap our hands faithfully, and having formed choirs, proclaiming His power, let us cry out: Bless the Lord, all ye works, and supremely exalt Him unto the ages!  
 *Theotokion:*  
 *Troparion:* Thou didst conceive Him Who contains all things, O all-immaculate one, and didst bear Him in the flesh Who took death captive by His three-day death: entreat Him to put to death the passions of my soul and save me!  
-*Ode 9. Heirmos: Moses prefigured in the burning bush:*  
+*Ode 9. Irmos: Moses prefigured in the burning bush:*  
 *Troparion:* O most comely Christ, how did the brightness of Thy beauty set upon the Cross? How did the earth endure seeing Thee hanging? How didst Thou endure unjust slaughter? We hymn Thy manifold and ineffable condescension, O Word!  
 *Troparion:* By Thy three-day burial the enemy was taken captive, the bonds of hades were loosed for the dead, death was slain, and the kingdoms of hades were emptied: therefore do we honor and magnify Thee in hymns, O Giver of life!  
 *Glory:*  
@@ -7264,20 +7264,20 @@ Lying in the burden of many years, the Paralytic cried out: Have mercy on me, O 
 *Glory, Both now, Tone 5: At the Sheep Pool a man lay (see fol. 167)[^617].*  
 *Then: "It is good to give thanks." Resurrection Troparion, and its Theotokion. And Dismissal.*  
 *At the Beatitudes, the Triodion, whose acrostic is: (ΨΑΛΜΩΔΙΑ ΙΩΣΗΦ )[PSALMODIA IOSIF], that is: "Chanting of Joseph"[^618].*  
-*Tone 3. Ode 2. Heirmos: As the shower upon the herb:*  
+*Tone 3. Ode 2. Irmos: As the shower upon the herb:*  
 *Troparion:* Let us shout psalms, let us clap our hands joyfully: the Giver of life is risen from the dead!  
 *Troparion:* Thou didst ascend the Cross, O Christ, girded with power, and Thou art risen from the dead, as Thou didst foretell!  
 *Troparion:* An Angel clothed in white was seen by the women, crying: He is risen, Who is the Resurrection and Salvation of the faithful!  
 *Troparion:* Striving to anoint Him, the women went unto the tomb; and seeing Him risen, they worshipped Him!  
 *Theotokion:*  
 *Troparion:* As a morning sun, O Virgin, holding Him in thy hands, thou didst dawn upon us who were in darkness!  
-*Ode 8. Heirmos: Unto God Who is unceasingly glorified by Angels:*  
+*Ode 8. Irmos: Unto God Who is unceasingly glorified by Angels:*  
 *Troparion:* The lawbreaking Hebrew council crucified Thee upon the Tree, as Thou didst divinely heal the harm that befell mankind through the tree; therefore with joyful voices do we ever hymn Thee!  
 *Troparion:* Equal to the Father and the Spirit, O Christ the Son, Thou didst endure the Cross, and being numbered among the dead, Thou didst empty the kingdoms of hades most marvelously, and rising, didst resurrect all creation with Thyself!  
 *Troparion:* See, O hades, where is thy sting? Where is thy victory, O death? By Christ the Savior, the only Giver of life, risen from the dead, hast thou been put to death: Whom with the Father and the Spirit we, the faithful, hymn!  
 *Theotokion:*  
 *Troparion:* That God might deify man, He became man from thee, O all-immaculate and pure one; and having seen Him coming forth most comely from the tomb as Conqueror of hades, thou wast filled with joy!  
-*Ode 9. Heirmos: On Mount Sinai:*  
+*Ode 9. Irmos: On Mount Sinai:*  
 *Troparion:* As a lamb to the slaughter wast Thou led willingly, O Master and Lord, neither crying out nor calling, as it is written; having by Thy death, O Word, given life unto the dead who hymn Thy most pure Passion, and an awesome resurrection from hades!  
 *Troparion:* Thou hast renewed us who were defiled, O Jesus, King of all, by Thy precious and awesome Resurrection, and didst grant Thy peace unto the disciples, O Lover of mankind: grant this unto us also, who hymn Thy divine rising!  
 *Glory:*  
@@ -7329,7 +7329,7 @@ When the Feast hath reached its midpoint, quench the thirst of my soul with the 
 *At Matins: At "God is the Lord", Troparion of the Feast, twice; Glory: to the Saint; Both now: of the Feast.*  
 *After the First Kathisma, Sessional Hymn and reading of the Feast. If the Apostle, then after each Kathisma and apostolic reading, Polyeleos and all the Sessional Hymns of the Saint, likewise after the First and Second Stichologia. Glory: Sessional Hymn after the Polyeleos; Both now: his Theotokion; or the glorious Sessional Hymn of the Feast, and reading of the Saint. If the Apostle, then his Life.*  
 *The First Antiphon of the Graduals, Tone 4. Prokeimenon: "In all the earth"; and the Gospel of the Saint.*  
-*"Having seen the Resurrection of Christ", 3 times. Psalm 50. Sticheron of the Saint. Canon of the Feast, Tone 4, with the Heirmos, on 6; and to the Saint, on 4. Second Canon of the Feast, Tone 8, on 4; and to the Saint, on 4. The other Canon, if there is one, is sung at the Molieben. Katavasia: Heirmos of the Feast, and of that Tone, both choirs together. After Ode 3: Kontakion and Ikos of the Saint, and his Sessional Hymns, 2; Glory, Both now: of the Feast, and reading of the Saint. After Ode 6: Kontakion and Ikos of the Feast, and reading in the Prologue. At Ode 9: We do not sing "More honorable". Exapostilarion of the Feast; Glory: to the Saint; Both now: of the Feast. At the Praises, Stichera of the Feast, 3; and to the Saint, 3. Glory: to the Saint; Both now: of the Feast. Great Doxology. After the Trisagion, Troparion of the Saint; Glory, Both now: of the Feast. Litanies. Catechesis of St. Theodore the Studite; and Dismissal. The usual procession; and if thou wilt, in the Porch. At the Hours, Troparion of the Feast; Glory: to the Saint; Both now: Theotokion of the Hours. After "Our Father", we alternate the Kontakia.*  
+*"Having seen the Resurrection of Christ", 3 times. Psalm 50. Sticheron of the Saint. Canon of the Feast, Tone 4, with the Irmos, on 6; and to the Saint, on 4. Second Canon of the Feast, Tone 8, on 4; and to the Saint, on 4. The other Canon, if there is one, is sung at the Molieben. Katavasia: Irmos of the Feast, and of that Tone, both choirs together. After Ode 3: Kontakion and Ikos of the Saint, and his Sessional Hymns, 2; Glory, Both now: of the Feast, and reading of the Saint. After Ode 6: Kontakion and Ikos of the Feast, and reading in the Prologue. At Ode 9: We do not sing "More honorable". Exapostilarion of the Feast; Glory: to the Saint; Both now: of the Feast. At the Praises, Stichera of the Feast, 3; and to the Saint, 3. Glory: to the Saint; Both now: of the Feast. Great Doxology. After the Trisagion, Troparion of the Saint; Glory, Both now: of the Feast. Litanies. Catechesis of St. Theodore the Studite; and Dismissal. The usual procession; and if thou wilt, in the Porch. At the Hours, Troparion of the Feast; Glory: to the Saint; Both now: Theotokion of the Hours. After "Our Father", we alternate the Kontakia.*  
 *At the Liturgy: The Beatitudes of the Feast, Ode 3, on 4. After the Entrance, Troparion of the Feast, and to the Saint. Glory: Kontakion of the Saint; Both now: Kontakion of the Feast. Prokeimenon and Epistle, Alleluia, Gospel, and Communion Hymn: first of the Feast, then of the Saint.*  
 *On Wednesday of Mid-Pentecost: At Midnight Office.*  
 *After "I believe in one God": After the first Trisagion, we say the Troparion of the Feast; after the second Trisagion, Kontakion of the Feast. We do not say the prayers for the dead.*  
@@ -7343,11 +7343,11 @@ Knowing in these thoughts the ponderings of hearts, standing in the midst of the
 *After the Second Kathisma, Sessional Hymn. Tone 5. Podoben: "The Co-unoriginate Word" (Събезнача́лное Сло́во):*
 Standing in the Temple as the venerable Feast of Pentecost reached its midpoint, the Master of all, conversing with the Hebrews, openly rebuked their tyrannical audacity with great boldness, as King, Son, and God; and unto us all in His tender mercy He grants great mercy.
 
-Glory... both now and ever... the same. "Having seen the Resurrection of Christ..." Psalm 50 [LXX 50]. Two Canons of the Feast, set for 14. The heirmoi of both canons twice, and the troparia twice. Afterward the Katavasia: the heirmos of the second canon, both choirs together.
+Glory... both now and ever... the same. "Having seen the Resurrection of Christ..." Psalm 50 [LXX 50]. Two Canons of the Feast, set for 14. The irmoi of both canons twice, and the troparia twice. Afterward the Katavasia: the irmos of the second canon, both choirs together.
 
 *Canon by Kyr Theophanes. Whose acrostic or initial lettering is: MESINEORTON TONMEGISTON AINESO, that is: "I will praise the midpoint of the Great Feasts."*[^626]
 
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 Israel of old, traversing the deep of the Red Sea with dryshod feet, overcame the power of Amalek in the wilderness by the cross-shaped hands of Moses.
 
 *Troparion:*
@@ -7364,7 +7364,7 @@ Thy flesh saw no corruption in the grave, O Master; but as Thou wast conceived w
 
 *Second Canon, the composition of Kyr Andrew of Crete.*[^627]
 
-*Tone 8. Ode 1. Heirmos: "Thou hast solidified the sea..." (Мо́ре ѡ҆гꙋсти́лъ є҆сѝ):*
+*Tone 8. Ode 1. Irmos: "Thou hast solidified the sea..." (Мо́ре ѡ҆гꙋсти́лъ є҆сѝ):*
 
 *Troparion:*
 Clap your hands, ye nations, weep, ye Hebrews! For Christ the Giver of life has broken the bonds of hades, raised the dead, and driven away sickness: This is our God, Who grants life unto them that believe in His Name!
@@ -7387,10 +7387,10 @@ I glorify the Three unoriginate and co-enthroned: the Father, unoriginate God, a
 *Theotokion:*
 Alone didst thou contain thy Creator in thy womb, O Mother of God, and in the flesh didst bear Him ineffably, and didst remain a Virgin, in no way having thy virginity stained: Him, O pure one, ceaselessly beseech as thy Son for thy flock and God.
 
-*Katavasia, Heirmos:*
+*Katavasia, Irmos:*
 Thou hast solidified the sea, drowning cruel Pharaoh with his chariots, and didst save the people with dryshod feet, O Lord, and led them unto the mountain of sanctuary as they cried: Let us sing unto Thee our God a hymn of victory, for He has been glorified unto ages!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, my refuge and firm support!
 
 *Troparion:*
@@ -7402,7 +7402,7 @@ Foreannouncing that Thou wouldst ascend from earth unto heaven, Thou didst promi
 *Troparion:*
 The Lord, quiet in His life-giving, Who was born of the Virgin, grants immortality unto all the faithful, as He is tender-hearted.
 
-*Another Heirmos: "My heart is established in the Lord..." (Ꙋ҆тверди́ся срⷵце моѐ въ Гдѣ́):*
+*Another Irmos: "My heart is established in the Lord..." (Ꙋ҆тверди́ся срⷵце моѐ въ Гдѣ́):*
 
 *Troparion:*
 "Judge not according to appearance, ye Judeans," the Master taught as He arrived in the Sanctuary, as it is written, at the midpoint of the Feast of the Law.
@@ -7422,7 +7422,7 @@ We worship Thee, O unoriginate Father in essence; we sing also of Thy Co-unorigi
 *Theotokion:*
 Being One of the Trinity, having become flesh, Thou wast seen without altering Thy Lordship, nor burning the uncorrupted womb of her that bore Thee, being wholly God and fire.
 
-*Katavasia, Heirmos: "My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over mine enemies; I have rejoiced in Thy salvation."*
+*Katavasia, Irmos: "My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over mine enemies; I have rejoiced in Thy salvation."*
 
 *Sessional Hymn. Tone 8. Podoben: "Of the Wisdom and Word upon Thy breast" (Премꙋ́дрости сло́ва на пе́рси):*[^628]
 Standing in the midst of the sanctuary as the Feast was divinely halved, Thou didst cry aloud: "Let him that thirsts come unto Me and drink; for he that drinks of these My divine waters shall pour forth rivers of My commandments from his belly! And he that believes in Me, Who was sent from the Divine Father, shall be glorified with Me!" Therefore we cry unto Thee: Glory to Thee, O Christ God, for Thou hast richly poured forth the waters of Thy love for mankind upon Thy servants!
@@ -7430,7 +7430,7 @@ Standing in the midst of the sanctuary as the Feast was divinely halved, Thou di
 Glory... both now and ever... *Theotokion. Podoben: The same (Подо́бенъ то́йже):*
 Pouring forth the water of Wisdom and Life unto the world, O Savior, Thou callest all to draw the waters of salvation; for man, having received Thy divine law, quenches within himself the coals of delusion. And so unto ages he shall never lack Thy satisfaction, O King Most High! Therefore we glorify Thy dominion, O Christ God, asking that remission of transgressions be sent down upon Thy servants.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Beholding Thee lifted up upon the Cross, O Christ the Sun of Righteousness, the Church stood in her station, worthily crying: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -7445,7 +7445,7 @@ As God and possessing authority over all, as Mighty One Thou hast cast down the 
 *Theotokion:*
 Thou grantest grace richly unto them that hymn thee, and having borne without corruption the Pre-eternal Word, O unwedded Mother, do thou, O most pure one, entreat remission of sins for them.
 
-*Another Heirmos: "The Prophet Habakkuk..." (Пррⷵкъ А҆вва́кꙋмъ):*
+*Another Irmos: "The Prophet Habakkuk..." (Пррⷵкъ А҆вва́кꙋмъ):*
 
 *Troparion:*
 If the Messiah must come, and Christ is the Messiah, O lawless ones, why believe ye not in Him? Behold, He has come and testifies by the things which He does: He made water into wine, and strengthened the paralytic by a word!
@@ -7468,10 +7468,10 @@ O indivisible Trinity, Unity! Unoriginate Father, and Son, and Holy Spirit, comm
 *Both now and ever... Theotokion:*
 Having contained in thy womb the uncontainable God, O Virgin Bride of God, pure Mother: cease not praying for us, that through thee we may obtain deliverance from the distresses that encompass us, who ever flee unto thee!
 
-*Katavasia, Heirmos:*
+*Katavasia, Irmos:*
 The Prophet Habakkuk foresaw with spiritual eyes Thy coming, O Lord, therefore he cried: God shall come from Theman! Glory to Thy glory, O Christ, glory to Thy condescension!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, O my Lord, art come as a light into the world, a holy light turning from gloomy ignorance them that praise Thee with faith.
 
 *Troparion:*
@@ -7483,7 +7483,7 @@ Truly sacred is the present celebration of Mid-Pentecost: for it is the root of 
 *Theotokion:*
 Whose ineffable and all-pure birth from the Virgin the archangelic host cannot comprehend, O Savior greatly merciful!
 
-*Another Heirmos: "O Lord our God, give us peace..." (Гдⷭ҇ь Бг҃ъ нашъ, ми́):*
+*Another Irmos: "O Lord our God, give us peace..." (Гдⷭ҇ь Бг҃ъ нашъ, ми́):*
 
 *Troparion:*
 Thou hast adorned Thine Apostles with miracles, Thou hast shown Thy disciples to be marvelous, glorifying them throughout the whole world, O our Savior, and giving unto them Thy Kingdom.
@@ -7500,10 +7500,10 @@ Glory to Thee, O Holy Father, unbegotten God! Glory to Thee, O Word timeless and
 *Theotokion:*
 Thy womb became a holy Table, holding the Heavenly Bread, Christ, of Whom everyone that eats dies not, as He said, O Mother of God, Sustainer of all!
 
-*Katavasia, Heirmos:*
+*Katavasia, Irmos:*
 O Lord our God, give us peace! O Lord our God, possess us, O Lord, for beside Thee we know no other: we call upon Thy Name!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, cleansed from the blood of demons by the blood which for mercy's sake flowed from Thy side.
 
 *Troparion:*
@@ -7515,7 +7515,7 @@ Standing in the Temple, O Christ, Thou didst speak unto the gatherings of the Ju
 *Theotokion:*
 Be thou my protectress and an unbreakable wall, delivering me from worldly temptations, O only Mother of God, and illuminating me with divine radiance!
 
-*Another Heirmos: "As the waters of the sea..." (Ꙗ҆́кѡ во́ды мор):*
+*Another Irmos: "As the waters of the sea..." (Ꙗ҆́кѡ во́ды мор):*
 
 *Troparion:*
 Upholding all the ends of the earth, Thou didst ascend, O Jesus, and didst teach the multitudes in the Sanctuary words of truth as the Feast reached its midpoint, as John cries aloud.
@@ -7535,7 +7535,7 @@ One is the Godhead of the Trinity, a Tri-hypostatic Essence, uncreated and indiv
 *Theotokion:*
 We sing of thee as Virgin after childbirth, we glorify thee as Virgin and Mother, the only pure Maiden and Bride of God: for from thee in truth God was incarnate, restoring us to life!
 
-*Katavasia, Heirmos:*
+*Katavasia, Irmos:*
 As the waters of the sea, O Lover of mankind, the waves of life tempestuously toss me; therefore like Jonah I cry unto Thee, O Word: Lead up my life from corruption, O merciful Lord!
 
 *Kontakion. Tone 4. Podoben: "Lifted up upon the Cross" (Възнесы́ися на Крⷵтъ):*
@@ -7555,7 +7555,7 @@ On the Wednesday of the Paralytic, we celebrate the Feast of the Midpoint of Pen
 
 It should be known that there were three great feasts among the Judeans. The first was Pascha, which was kept in the first month, having the commemoration of the passage through the Red Sea. The second was Pentecost, commemorating their dwelling in the wilderness after the passage through the Red Sea; for they remained fifty days in the wilderness until they received the Law, and also in honor of the number seven, which was held in honor among them. The third venerable feast was the Tabernacles, commemorating the tabernacle of witness, which Moses saw in the cloud upon the Mountain, and which Bezaleel the chief builder framed and erected, which was celebrated for seven days, having the memory of the ingathering of fruits and the resting in the wilderness. When that feast was being celebrated, Jesus stood and cried with a loud voice: "If anyone thirst, let him come unto Me and drink!" In that very teaching Christ showed Himself to be the Messiah, having become our Mediator and Reconciler with His eternal Father. For this reason, celebrating the present feast, and naming it Mid-Pentecost, we sing of Christ the Messiah, and set forth the venerable link between both great feasts. For this reason also, as it seems, the Feast of the Samaritan Woman is celebrated after it: because there also many things were spoken concerning Christ the Messiah, and concerning water and thirst, as here in John the Evangelist.[^630] The Sunday of the Blind Man follows that of the Samaritan Woman. By Thine unsearchable mercy, O Christ our God, have mercy and save us, now and ever and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace the Children of Abraham, burning with the love of piety rather than with flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord![^631]
 
 *Troparion:*
@@ -7567,7 +7567,7 @@ Seeing Thee bearing flesh, the assemblies of the rulers understood Thee not, O W
 *Theotokion:*
 Rejoice, O sanctified divine habitation of the Most High! For through thee joy has been given unto them that cry: Blessed art thou among women, O all-immaculate Sovereign Lady!
 
-*Another Heirmos: "The Chaldean furnace..." (Халде́йскаѧ пе́щъ ѡ҆́гне):*
+*Another Irmos: "The Chaldean furnace..." (Халде́йскаѧ пе́щъ ѡ҆́гне):*
 
 *Troparion:*
 Thou didst labor in the flesh, O Rest of all; Thou didst thirst willingly, O Fountain of wonders; Thou didst ask for water, O Jesus Who didst create the water of life!
@@ -7596,10 +7596,10 @@ We worship Thy pure Father, O Lord, and the grace of the Spirit, Whom Thou, bein
 *Theotokion:*
 In thy womb thou didst contain the uncontainable Word; at thy breasts thou didst nurse the Sustainer of the world; in thine arms thou didst carry our Upholder, O pure Mother of God!
 
-*Katavasia, Heirmos:*
+*Katavasia, Irmos:*
 The Chaldean furnace, blazing with fire, was cooled by the descent of the Spirit of God; and the Children sang: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Daniel, stretching out his hands, stopped the gaping mouths of the lions in the pit; and the Children, lovers of piety, girded with virtue, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -7614,7 +7614,7 @@ Appearing as a ray like the Sun of Righteousness, O Christ, Thou didst send Thin
 *Theotokion:*
 Behold, now from the tribe of Judah has come forth the Prince and Leader, for thou, O all-immaculate one, hast borne Christ God, the expectation of the nations promised of old, unto Whom we sing: Bless the Lord, all ye works of the Lord!
 
-*Another Heirmos: "The Angels and the heavens on the throne..." (А҆́ггли и҆ нб҃са̀, на прⷵто́лѣ):*
+*Another Irmos: "The Angels and the heavens on the throne..." (А҆́ггли и҆ нб҃са̀, на прⷵто́лѣ):*
 
 *Troparion:*
 Come, ye people, behold Him Who is hymned upon the throne of Glory, Who is blasphemed by lawless people; and seeing Him, sing of Him Who was called Messiah in the Prophets!
@@ -7645,12 +7645,12 @@ One God is the Trinity: the Father having not passed into Sonship, nor the Son c
 *Theotokion:*
 Say, how didst thou bear Him Who shone forth timelessly from the Father and is hymned with the Holy Spirit? Or how did He, being One, by good pleasure deign to be born of thee, O Mother of God?
 
-*Katavasia, Heirmos:*
+*Katavasia, Irmos:*
 Him Who is borne on the throne of glory by Angels and the heavens, and is ceaselessly glorified as God: bless, sing, and exalt Him unto all ages!
 
 *We sing not "More honorable".*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The cornerstone Christ, cut without hands from the unhewn mountain, from thee, O Virgin, has joined the separated natures; therefore rejoicing we magnify thee, O Mother of God!
 
 *Troparion:*
@@ -7665,7 +7665,7 @@ Thou, O Giver of life, having clothed my mortality with the garment of immortali
 *Theotokion:*
 Knowing thee, O Virgin, to be the root, fountain, and cause of incorruption, all we faithful honor thee with praises: for thou hast poured forth substantial immortality unto us!
 
-*Another Heirmos: "Virginity is foreign to mothers..." (Чꙋ́жде є҆́стъ мт҃рѧмъ):*
+*Another Irmos: "Virginity is foreign to mothers..." (Чꙋ́жде є҆́стъ мт҃рѧмъ):*
 
 *Troparion:*
 When the Judean Feast reached its midpoint, Thou didst ascend, O my Savior, unto Thy Sanctuary, and didst teach all; and the Judeans marveled, saying: "Whence knows this man letters, having never learned?"
@@ -7696,7 +7696,7 @@ Foreign is it unto the lawless to glorify the unoriginate Trinity: the Father, a
 Both now and ever... *Theotokion:*
 Thou didst contain in thy womb, O Virgin Mother, One of the Trinity, Christ the Giver of life, Whom all creation hymns, and before Whom the heavenly Thrones tremble: Him beseech, O all-blessed one, to save our souls!
 
-*Katavasia, Heirmos:*
+*Katavasia, Irmos:*
 Virginity is foreign to mothers, and childbearing is strange to virgins; yet in thee, O Mother of God, both were accomplished: therefore all the generations of the earth ceaselessly magnify thee!
 
 *Exapostilarion. Podoben: "The heaven with stars" (Не́бо звѣздами):*
@@ -7795,7 +7795,7 @@ When the Feast reached its midpoint, before Thy death and glorious Resurrection,
 
 *At the Beatitudes, the Triodion, whose acrostic or initial lettering is this: AINESIS KYRIO, that is: "Praise unto the Lord."*[^639]
 
-*Tone 3. Ode 1. Heirmos: "To Him Who of old..." (Присни́внїи го́рѣ):*
+*Tone 3. Ode 1. Irmos: "To Him Who of old..." (Присни́внїи го́рѣ):*
 
 *Troparion:*
 By Thine ineffable union likening Thyself unto men, O only supremely Blessed One; having endured the Cross in the flesh, and being counted among the dead, Thou didst rise on the third day, the Life of all![^640]
@@ -7809,7 +7809,7 @@ Cleansing various diseases of them that came unto Thee by Thy command, O Word, T
 *Theotokion:*
 Upon thee the Wisdom of the unoriginate Father came down like rain upon the fleece, O pure one; and being incarnate without change, He showed forth the way of life unto us who know thee to be Virgin after childbearing and Mother!
 
-*Ode 8. Heirmos: "To Him Who in the flame..." (И҆́же въ пла́мени):*
+*Ode 8. Irmos: "To Him Who in the flame..." (И҆́же въ пла́мени):*
 Being lifted up upon the Cross, Thou didst lift up human nature with Thyself, O Word; and being placed in the Tomb, by Thy divine rising Thou didst raise up them that slept in the grave, O tender-hearted One!
 
 *Troparion:*
@@ -7821,7 +7821,7 @@ O Word Who didst enlighten the blind man, and by Thy command didst strengthen th
 *Theotokion:*
 O Mary, container of God, thou art my refuge: deliver me from worldly scandals and bodily passions and everlasting Gehenna, that in songs I may glorify thee!
 
-*Ode 9. Heirmos: "Thee the unburnt bush..." (Тебѐ неѡпали́мꙋю кꙋпинꙋ̀):*
+*Ode 9. Irmos: "Thee the unburnt bush..." (Тебѐ неѡпали́мꙋю кꙋпинꙋ̀):*
 Thou didst stretch forth Thy hands upon the Wood, O most merciful Christ, consuming without trace the hands of our forefather evilly stretched forth unto the eating of the tree!
 
 *Troparion:*
@@ -7899,7 +7899,7 @@ Let us cleanse the treasuries of thoughts and brighten the radiance of the soul,
 
 *At the Beatitudes, the Triodion, whose acrostic is: LOI DOISO THEOS, that is: "Unto God will I give praise."*[^645]
 
-*Tone 3. Ode 5. Heirmos: "As Isaiah saw..." (Ꙗ҆́кѡ ви́дѣ И҆са́і́а):*
+*Tone 3. Ode 5. Irmos: "As Isaiah saw..." (Ꙗ҆́кѡ ви́дѣ И҆са́і́а):*
 Wounded, O compassionate One, and willingly nailed unto the Tree, Thou deliverest them that were condemned by former transgressions; and being placed in the Tomb, Thou raisest up the dead that slept in the grave, who sing of Thy fearsome resurrection!
 
 *Troparion:*
@@ -7911,7 +7911,7 @@ Heart and ear marvel, O Savior, at Thy tender-heartedness, dispensation, and con
 *Theotokion:*
 O Holy Mother of God, who in the holy of holies didst bear the Holy Word, Who sat with the unoriginate Father: unceasingly pray unto Him to sanctify and enlighten our souls and hearts, who sing of thee with love!
 
-*Ode 8. Heirmos: "Unto the unendurable fire..." (Непостоя́нномꙋ Ѻ҆гни́):*
+*Ode 8. Irmos: "Unto the unendurable fire..." (Непостоя́нномꙋ Ѻ҆гни́):*
 Being willingly lifted up upon the Cross, Thou didst liberate all human nature; and being counted among the dead, Thou Who art Life, didst give life, O Savior, unto them that sing of Thy dispensation and of Thy glorious ascension, O tender-hearted One!
 
 *Troparion:*
@@ -7923,7 +7923,7 @@ The Samaritan woman, seeing Thee weary, O tender-hearted One, and asking water t
 *Theotokion:*
 Thou wast shown forth as the Temple of God, O most pure Virgin Mother of God, having lent Him ensouled flesh from thy most pure blood, O Maiden: therefore we honor thee unto all ages!
 
-*Ode 9. Heirmos: "In the shadow of the law..." (Въ зако́ннѣй сѣ́ни):*
+*Ode 9. Irmos: "In the shadow of the law..." (Въ зако́ннѣй сѣ́ни):*
 The sun marveled, beholding Thee nailed upon the Tree, O Christ; the ends of the earth were shaken and all the earth trembled, the rocks were split, and hades below released the prisoners held from the ages, who sing praise unto Thee!
 
 *Troparion:*
@@ -7980,7 +7980,7 @@ Thee, the Mediatress of the salvation of our race, we hymn, O Virgin Mother of G
 *After the Second Kathisma, Sessional Hymn. Tone 8. Podoben: "Of the Wisdom" (Премꙋ́дрости):*
 When the Feast of the Law reached its midpoint, Thou wast teaching in the Sanctuary, O my Savior, reproving the folly of the unbelieving Hebrews, and crying unto the crowds with a divine voice, as Lover of mankind Thou didst call aloud: "Let him that thirsts come unto Me and drink!" Therefore Thou didst promise to give great waters from the incorruptible fountain unto them that believe: therefore we cry unto Thee: Send down Thy Holy Spirit, O Christ God, and save us, for Thou alone art greatly merciful!
 
-*Glory... both now and ever... the same. "Having seen the Resurrection of Christ..." Psalm 50 [LXX 50]. Canons of the Feast with Heirmoi, for 6; of the Holy Temple, for 4; and in the Menaion, for 4. Kontakion and Exapostilarion of the Feast.*
+*Glory... both now and ever... the same. "Having seen the Resurrection of Christ..." Psalm 50 [LXX 50]. Canons of the Feast with Irmoi, for 6; of the Holy Temple, for 4; and in the Menaion, for 4. Kontakion and Exapostilarion of the Feast.*
 
 *At the Praises, Stichera of the Resurrection, for 4. Tone 3:*
 "Come, all ye nations..." "All wonders conquered..." "They were filled with joy..." "In Thy light, O Master..." These four verses are written at the Praises on the Sunday: leaf 30, [number] 23.
@@ -8000,7 +8000,7 @@ O Lord, before Thy precious Cross, when the Feast reached its midpoint, Thou did
 
 *On the same Saturday at the Beatitudes, the Tetraodion.*[^650]
 
-*Tone 3. Ode 6. Heirmos: "The bottomless deep..." (Бе́здна послѣ́дне ма):*
+*Tone 3. Ode 6. Irmos: "The bottomless deep..." (Бе́здна послѣ́дне ма):*
 Pierced by a spear in Thy divine side, O Giver of life, Thou didst heal man wounded by transgression by Thy divine sufferings: therefore, O Master, we sing praise unto Thy dominion!
 
 *Troparion:*
@@ -8012,7 +8012,7 @@ Thou didst stand before Pilate's judgment seat like a condemned man, O Lord Who 
 *Theotokion:*
 Without travail thou didst bear the Son Who before the ages was begotten of the Father, O pure one; and thou didst suffer pain seeing Him crucified in the flesh, but when He rose as God, thou didst rejoice radiantly!
 
-*Ode 7. Heirmos: "Of old unto the golden image..." (Пе́рвѣе тѣ́лꙋ зла́томꙋ):*
+*Ode 7. Irmos: "Of old unto the golden image..." (Пе́рвѣе тѣ́лꙋ зла́томꙋ):*
 Being unapproachable unto Cherubim and Seraphim, Thou didst endure Crucifixion in the flesh through the tender-heartedness of Thy mercy, that Thou mightest save Adam who had decayed through transgression!
 
 *Troparion:*
@@ -8024,7 +8024,7 @@ Having cast off the sorrow of despondency, the Myrrh-bearing women hastened to r
 *Theotokion:*
 Beholding Christ Whom thou didst bear, O pure one, risen radiantly on the third day with glory from the dead: as His Mother, pray Him for all the world!
 
-*Ode 8. Heirmos: "Unto the unendurable fire..." (Непостоя́нномꙋ Ѻ҆гни́):*
+*Ode 8. Irmos: "Unto the unendurable fire..." (Непостоя́нномꙋ Ѻ҆гни́):*
 He Who created every breath by His Word, is willingly hung upon the Tree in the flesh by the Judeans, and is given gall to drink; and beholding it, all creation was shaken, lamenting the folly of the ungrateful!
 
 *Troparion:*
@@ -8036,7 +8036,7 @@ Not leaving the Father's bosom, Thou didst take flesh from the Virgin for our sa
 *Theotokion:*
 Thou didst bear Thou didst bear the Son without travail, O pure one, Who before the ages is with the Father and the Holy Spirit; seeing Him hanging upon the Cross, thou didst suffer grief, but seeing Him risen from the tomb, thou rejoicest with Him unto the ages!
 
-*Ode 9. Heirmos: "In the shadow of the law..." (Въ зако́ннѣй сѣ́ни):*
+*Ode 9. Irmos: "In the shadow of the law..." (Въ зако́ннѣй сѣ́ни):*
 The luminaries, seeing Thee, O Christ, hanging in the flesh upon the Cross, hid their light, and the thief beholding it confesses God; the whole earth is shaken, and the rent veil cries aloud: Glory to Thy longsuffering, O Master!
 
 *Troparion:*
@@ -8137,7 +8137,7 @@ When the Feast reached its midpoint, as Thou wast teaching, O Savior, the Judean
 
 *If it happens on this Fifth Sunday after Pascha that the Memory of the Holy Great-Martyr George falls, call Pascha 4 [April 23]; or of the Holy Apostle John the Theologian, call 300 [May 8]: then the service of Mid-Pentecost is left aside, and the Service of the Resurrection is sung, and of the Samaritan Woman, and of the Saint: and the rubric is written on the Sunday of the Myrrh-bearers.*[^662]
 
-*On the Fifth Sunday after Pascha. If there is no vigil, at the Midnight Office, the Canon unto the Holy and Life-Creating Trinity, whose acrostic is: TETARTOS YMNOSTO THEO MITROPHANIS, that is: "Let the fourth song of Metrophanes be sung to God." Tone 4. Ode 1. Heirmos: "The Red Sea..." from the Octoechos.*[^663]
+*On the Fifth Sunday after Pascha. If there is no vigil, at the Midnight Office, the Canon unto the Holy and Life-Creating Trinity, whose acrostic is: TETARTOS YMNOSTO THEO MITROPHANIS, that is: "Let the fourth song of Metrophanes be sung to God." Tone 4. Ode 1. Irmos: "The Red Sea..." from the Octoechos.*[^663]
 
 *At Matins. At "God is the Lord," Troparion of the Resurrection, twice. Tone 4:*
 Having learned the radiant proclamation of the Resurrection from the Angel, the women disciples of the Lord
@@ -8197,10 +8197,10 @@ By the Holy Spirit comes the wealth of the knowledge of God, of the vision of Go
 
 *Then "Let every breath praise the Lord." Verse: Praise God in His saints... [LXX 150:1]. The Resurrection Gospel: see the cyclical cycle, Pericope 103 [Luke §113].*[^666] *Then "Having seen the Resurrection of Christ..." Psalm 50 [LXX 50]. And the rest according to custom.*
 
-*Then the Canons: of Pascha with the Heirmos and Theotokia, for 4 (see fol. 109v)[^667]; and of Mid-Pentecost, for 4 (see fol. 176v)[^668]; and of the Samaritan Woman, for 6. For the Katavasia, we sing the Heirmos of the present Canon; or as in the Greek, of Pascha: "The Day of Resurrection," both choirs together.*[^669]
+*Then the Canons: of Pascha with the Irmos and Theotokia, for 4 (see fol. 109v)[^667]; and of Mid-Pentecost, for 4 (see fol. 176v)[^668]; and of the Samaritan Woman, for 6. For the Katavasia, we sing the Irmos of the present Canon; or as in the Greek, of Pascha: "The Day of Resurrection," both choirs together.*[^669]
 
-*Canon of the Samaritan Woman, Tone 4. Ode 1. Heirmos. The composition of Joseph:*[^670]
-*Heirmos:* Having struck Egypt and drowned the tyrant Pharaoh in the sea, Thou didst save the people from bondage, as in the manner of Moses they sang a song of victory: "For He is glorified!"
+*Canon of the Samaritan Woman, Tone 4. Ode 1. Irmos. The composition of Joseph:*[^670]
+*Irmos:* Having struck Egypt and drowned the tyrant Pharaoh in the sea, Thou didst save the people from bondage, as in the manner of Moses they sang a song of victory: "For He is glorified!"
 
 *Troparion:*
 He that was buried has risen, and has raised up the human race in Himself: let all creation rejoice, and let the spiritual clouds drop down righteousness upon us today!
@@ -8220,7 +8220,7 @@ O Father, Son, and Spirit, we that honor and glorify Thee with faith cry aloud: 
 *Both now and ever... Theotokion:*
 Rejoice, O fiery Throne! Rejoice, O all-golden Lampstand! Rejoice, O Cloud of light! Rejoice, O spiritual Palace of the Word, O Table that hast decently brought forth Christ, the Bread of life!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 My heart is established in the Lord, Who grants prayer unto him that prays: for the bow of the mighty has become weak, and the feeble have girded themselves with strength!
 
 *Troparion:*
@@ -8246,7 +8246,7 @@ Having ineffably conceived in thy womb the God of all, O Virgin Mother, beyond m
 *Sessional Hymn. Tone 4, Podoben: "Thou Who wast lifted up upon the Cross" (Възнесы́йся):*
 Let Heaven rejoice and let the earthly things exult, for Christ appeared from the Virgin as man, and delivered all mankind from corruption by His death; and with wonders Thou didst shine forth unto the Samaritan woman who asked water, granting the Fountain of healing, as Thou art immortal! *Glory... both now and ever... the same.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard, O Lord, Thy glory, and I was afraid; I considered Thy works, and I was amazed: for the earth was filled with Thy praise!
 
 *Troparion:*
@@ -8270,7 +8270,7 @@ O transcendent Trinity, Father, Word, and Divine Spirit, co-essential and co-uno
 *Both now and ever... Theotokion:*
 The Lawgiver beheld thee of old as the unconsumed bush, and Daniel contemplated thee as the Holy Mountain, O only pious Virgin Mother!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Make the light of Thy commandments shine upon me, O Lord, for my spirit awakes early unto Thee and cries aloud unto Thee: for Thou art our God, and unto Thee have I fled for refuge, O King of peace!
 
 *Troparion:*
@@ -8292,7 +8292,7 @@ The Trinity co-essential, the Father, the Word, and the Holy Spirit, One God und
 *Both now and ever... Theotokion:*
 Thee do we name, O pure one: the impassable Gate, the untilled Field, the Ark that carries the Manna, the Golden Urn,[^672] the Lampstand, and the Censer of the immaterial Coal!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Let not the tempest of water drown me, neither let the deep swallow me up; for I have descended into the depths of the sea of my evils: therefore I cry unto Thee as Jonah: "Let my life be brought up from corruption unto Thee, O God!"
 
 *Troparion:*
@@ -8329,7 +8329,7 @@ On this same day, the Fifth Sunday after Pascha, we celebrate the Feast of the S
 *Fol. 200r / 200*
 The woman answers, naming Him a Prophet; then she also questions Him concerning the Mountain, where it is proper to worship: in Samaria, or in Jerusalem? For the Samaritans did not think that God was completely everywhere, but that God dwelt only where they worshipped, on Mount Gerizim, because a blessing from God was given there, or because Abraham first erected an altar unto God there; whereas the Judeans said that it was proper to worship the One God in Jerusalem, therefore they gathered there from everywhere on the feasts. But Jesus answers that salvation is not of the world; yet He said that God is immaterial, and they that are accounted worthy to worship Him shall no longer worship in sacrifices, but in Spirit and Truth, or that they shall know God not as alone, but in the Holy Spirit and the Son, for He is the Truth. The woman says again: "I hear from the Scriptures that the Messiah comes, Who is Christ." And Jesus said: "I am He," having perceived the woman's good character. For the Samaritans also knew concerning the Messiah from the Books of Moses, especially from this: "The Lord God shall raise up a Prophet unto you," and from many other passages. And when the conversation was finished, the Disciples arrive, and are exceedingly amazed at His condescension, how He was speaking with a woman; yet they besought Him to eat, both because He was wearied and because of the burning heat of the time: but He speaks unto them concerning eternal food: the salvation of mankind, and that it is proper for them to reap the prophetic labors. But when the woman reached the city and related the things concerning herself, all were stirred up without deceit, and came unto Christ, having believed that the woman would not have accused herself unless she had understood something great. And they besought Him to abide with them a little while; and they prevailed upon Him to remain two days, and while staying He worked many miracles, which through their multitude were not written in the Gospel. And this Samaritan woman was afterwards named Photina by Christ; she also was adorned with the crown of martyrdom under Nero Caesar, together with her seven sons, after many afflictions, flayings, cutting off of her breasts, breaking of her hands, thrusting of thin reeds under her nails, pouring of molten lead into her mouth, and countless other tormenting trials, being finally tied between two palm trees and torn asunder.[^675] And let it be known: that her Holy Head, that is, her skull, the Holy Emperor Justinian honorably translated unto Constantinople, and placed it as a blessing in the Great Temple of the Church called Sophia; and the Stone upon which Christ sat when He conversed with the Samaritan woman also remains unto this day before the Parvis from the East, as one enters the Temple, on the left side in the pillar healing weekly, especially them that are afflicted with fevers who touch it, and them that are sick with the ague; and it cleanses away fires and sorceries that occur. By the prayers of Thy martyr Photina, O Christ God, have mercy on us, now and ever, and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:* Deliver us not up utterly for Thy name's sake, neither break Thou Thy covenant, and take not Thy mercy away from us, O Lord God of our fathers, Who art praised above all unto the ages!
+*Ode 7. Irmos:* Deliver us not up utterly for Thy name's sake, neither break Thou Thy covenant, and take not Thy mercy away from us, O Lord God of our fathers, Who art praised above all unto the ages!
 
 *Troparion:*
 Willingly Thou wast numbered among the lawless, O Compassionate Christ, at the time of Thy divine Passion; and seeing this, all the earth was shaken, and the stones split at the Creator's nod, and the dead from the ages were set free without hindrance!
@@ -8352,7 +8352,7 @@ After thy childbearing in fearful manner, thou wast preserved a pure Virgin, O h
 *Fol. 201r / 201*
 and all the generations of men praise thee with unceasing voices, as the pure dwelling-place of Him Whom nothing can contain!
 
-*Ode 8. Heirmos:* By Thy might, O Master, Thou hast ordered all things, and Thou hast established the earth again as Thou knowest, fixing its foundation upon the waters: therefore all of us cry aloud, singing: "Bless the Lord, all ye works of the Lord, unceasingly!"
+*Ode 8. Irmos:* By Thy might, O Master, Thou hast ordered all things, and Thou hast established the earth again as Thou knowest, fixing its foundation upon the waters: therefore all of us cry aloud, singing: "Bless the Lord, all ye works of the Lord, unceasingly!"
 
 *Troparion:*
 Willingly Thou didst endure death, O only Immortal One; and having plundered hades, Thou didst shatter the brazen gates, O Heavenly King, and didst snatch away the prisoners who were there from the ages, who unceasingly sing of the dominion of Thy goodness!
@@ -8372,10 +8372,10 @@ We sing of the unoriginate Father, the co-unoriginate Son, and the Holy Spirit: 
 *Both now and ever... Theotokion:*
 Isaiah was cleansed by a coal, proclaiming the spiritual Coal, Who is incarnate from thee, O pure one, beyond understanding, burning away all the material sins of men and deifying our nature through mercy, O all-immaculate one!
 
-*Then: "We praise, we bless, and we worship the Lord." Heirmos: "By Thy might, O Master..."*
+*Then: "We praise, we bless, and we worship the Lord." Irmos: "By Thy might, O Master..."*
 *Or as in the Greek, this is said: We do not sing "More honorable than the Cherubim."*[^676]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 He has shown strength with His arm, for He has cast down the mighty from their thrones, and exalted the humble, the God of Israel, wherein the Dayspring from on high has visited us, and has guided us into the way of peace!
 
 *Troparion:*
@@ -8445,7 +8445,7 @@ Behold, it is early and dark; and why standest thou at the Tomb, O Mary, having 
 
 *At the Liturgy. The Beatitudes from the Canon of the Samaritan Woman, Ode 3; and of Mid-Pentecost, Ode 6. Prokeimenon, Tone 3: Sing praises unto our God, sing praises! [LXX 46:6]. Verse: All ye nations, clap your hands... [LXX 46:1].*
 
-*The Apostle in the Acts, Pericope 28 [Acts 11:19–26, 29–30]. Alleluia, Tone 4: Bend Thy bow and prosper... [LXX 44:5]. Verse: Thou hast loved righteousness... [LXX 44:8]. The Gospel from John, Pericope 12 [John 4:5–42].*[^679] *Instead of "It is truly right," we sing the Heirmos: "He that is wise..." Communion Verse: "The Body of Christ..." Another: "Praise the Lord..."*
+*The Apostle in the Acts, Pericope 28 [Acts 11:19–26, 29–30]. Alleluia, Tone 4: Bend Thy bow and prosper... [LXX 44:5]. Verse: Thou hast loved righteousness... [LXX 44:8]. The Gospel from John, Pericope 12 [John 4:5–42].*[^679] *Instead of "It is truly right," we sing the Irmos: "He that is wise..." Communion Verse: "The Body of Christ..." Another: "Praise the Lord..."*
 
 *Be it known: that the Service of the Samaritan Woman is sung for four days: on Sunday, Thursday, Friday, and Saturday. On Monday, Tuesday, and Wednesday, the Service of Mid-Pentecost is sung; on Wednesday is its Apodosis. We sing it also on the feast itself, without entrance and readings.*[^680]
 
@@ -8518,7 +8518,7 @@ Let us cleanse the treasuries of our thoughts, and let us enlighten the possessi
 *Fol. 205r / 205*
 and let us behold Christ the Life, Who has come into the sanctuary, rich in wisdom, that He may conquer the enemy through the Passion of the Cross and the Resurrection, and may save our race; unto Whom let us cry aloud: O Incomprehensible Lord, glory to Thee!
 
-*At the Beatitudes, the Triodion Canon, whose acrostic is: DOXA TO THEO IMON, that is: "Glory to our God." Tone 4. Ode 1. Heirmos: "The captains of three..."*[^684]
+*At the Beatitudes, the Triodion Canon, whose acrostic is: DOXA TO THEO IMON, that is: "Glory to our God." Tone 4. Ode 1. Irmos: "The captains of three..."*[^684]
 Having bound the enemy's destructive dominion with bonds which Thou didst endure upon the Tree, O Lover of mankind, by Thy Cross Thou didst assemble them that were scattered, O Lord, and didst break down the middle wall of enmity: therefore we sing praises unto Thee!
 
 As He said before the Passion, the Lord has risen with dominion, having plundered the kingdom of hades as God, and raised up all that slept from the ages, who magnify Him!
@@ -8528,7 +8528,7 @@ Having the appearance of visions of a sacrificial minister, the choir of the Myr
 *Theotokion:*
 Without stars, O pure one, as a radiant Bridegroom, He Who was incarnate from thy womb beyond understanding of goodness arose from the dead: therefore seeing Him with the Apostles, thou didst glorify His three-day rising!
 
-*Ode 8. Heirmos: "Unto the Redeemer of all..."*
+*Ode 8. Irmos: "Unto the Redeemer of all..."*
 Willingly stretching forth Thy palms upon the Tree, O Long-suffering One, Thou didst embrace all, and didst deliver them from the hand of the stranger: therefore with fear we glorify Thee!
 
 When Thou wast laid willingly in the Tomb, they that slept of old in the graves arose with Thine arising from the dead, crying aloud in fear: "Bless the Lord, all ye works of the Lord!"
@@ -8540,7 +8540,7 @@ During forty days dwelling with the honored and pure Apostles, O Christ, Thou di
 *Theotokion:*
 How awesome is thy childbearing, O Immaculate one, whereby we all were delivered from the fearful fall, crying aloud: Rejoice, O Protectress of all men! Rejoice, O restoration of the fallen world!
 
-*Ode 9. Heirmos: "Eve indeed through the disease..."*
+*Ode 9. Irmos: "Eve indeed through the disease..."*
 Willingly Thou wast stretched upon the Cross; beholding Thee, O Transcendent Good One, the sun hid its rays in fear, the foundations of the earth were shaken, the rocks split, O Master, and the veil of the Temple was rent in twain!
 
 Joseph of old having anointed Thee and wrapped Thee with the Shroud, laid Thee in a new Tomb, Who art the Life of all; and Thou didst rise on the third day, having despoiled the kingdom of hades by divine power, O Almighty One! *Glory...*
@@ -8618,7 +8618,7 @@ When the feast of Pascha reached its midpoint... (see fol. 188)[^688].
 
 *At the Beatitudes, Triodion, with this acrostic: NOETICALLY BY JOSEPH, that is, Song of Joseph.*[^689]
 
-*Tone 4. Ode 2. Heirmos: "See, see..."*
+*Tone 4. Ode 2. Irmos: "See, see..."*
 
 *Troparion:* Moses lifted up the serpent, prefiguring of old Thy Crucifixion in the Sinai desert; and by being crucified upon the Tree, Thou didst deliver men from the serpentine enmity and assault, and didst crush the destructive head!
 
@@ -8628,7 +8628,7 @@ The Hebrew people condemned the Word to die—He that heals diseases by a word, 
 
 *Theotokion:* He that is transcendent God appeared incarnate, O all-immaculate one, ineffably from thy blood; and having become man, He Who is Life was numbered among the dead, and arose with dominion: seeing Him, thou wast filled with joy, magnifying Him!
 
-*Ode 8. Heirmos: "Into the blazing fire..."*
+*Ode 8. Irmos: "Into the blazing fire..."*
 
 *Troparion:* Having torn asunder the handwriting of Adam by the Cross, O Lord, Thou didst pour forth salvation unto us, having willingly become a curse, O Christ: therefore we bless Thee continually unto the ages!
 
@@ -8638,7 +8638,7 @@ We sing Thy precious Crucifixion, O Jesus Tender-hearted; we glorify Thy Burial 
 
 *Theotokion:* Seeing Him Whom thou didst bear beyond word, O pure and Blessed one, risen from the dead, thou didst cry aloud: "How fair is Thy beauty, O my Son, for the sake of which Adam has now ascended unto his primal beauty!"
 
-*Ode 9. Heirmos: "For He that is mighty has done..."*
+*Ode 9. Irmos: "For He that is mighty has done..."*
 
 When Thou wast lifted up upon the Tree, being nailed unto the Cross, the luminaries hid their light, the earth quaked, and those in the bonds of hades were delivered, O Savior!
 
@@ -8722,7 +8722,7 @@ Let heaven and earth rejoice today... at the Liturgy (see fol. 202)[^693].
 
 *At the Beatitudes, Triodion, Tone 4.*
 
-*Ode 4. Heirmos: "For the sake of love, O Tender-hearted One..."*
+*Ode 4. Irmos: "For the sake of love, O Tender-hearted One..."*
 
 *Troparion:* When Thou wast lifted up willingly upon the Tree, both the earth, and the mountains and hills shook with trembling, seeing Thee suffering, O Tender-hearted and Long-suffering One!
 
@@ -8732,7 +8732,7 @@ The senseless assembly of the Hebrews, seeing Him that opened the blind eyes, pu
 
 *Theotokion:* Seeing Thy Son risen from the Tomb, O Virgin, with His Apostles thou didst rejoice, O pure one, with whom we glorify thee!
 
-*Ode 8. Heirmos: "All ye works of God..."*
+*Ode 8. Irmos: "All ye works of God..."*
 
 Seeing Thee upon the Cross, the wise thief cried aloud: "Remember me, O Master!" marveling at Thy power and at Thy fearful Dispensation which is beyond understanding!
 
@@ -8742,7 +8742,7 @@ Of old Thou didst grant light unto the man blind from birth, O Jesus Giver of li
 
 *Theotokion:* Deliver me from the fire of Gehenna and from eternal condemnation, O pure one, having quieted the bestial surge of my thoughts, and guide me unto the quiet haven of life!
 
-*Ode 9. Heirmos: "A stone cut without hands..."*
+*Ode 9. Irmos: "A stone cut without hands..."*
 
 Thou didst stretch forth Thy palms upon the Tree, healing the soul-corrupting harm of those who first stretched forth their hand for the sake of the tree, O Master: therefore we glorify Thy incomprehensible dispensation!
 
@@ -8814,7 +8814,7 @@ When Thou didst appear in the flesh, O Christ God... (see fol. 295)[^695].
 
 *At the Beatitudes, Triodion, with this Acrostic: GLORY TO GOD, AMEN (ДО́ХА ТѠ ѲЕѠ А҆МИ́Н).*[^696]
 
-*Tone 4. Ode 5. Heirmos: "All things marvelled..."*
+*Tone 4. Ode 5. Irmos: "All things marvelled..."*
 
 *Troparion:* Bound, O Master, and nailed unto the Tree, Thou hast loosed me from the bonds of sin, and hast nailed me unto Thy love: therefore thankfully I sing of Thy majesty and ineffable power!
 
@@ -8824,7 +8824,7 @@ Clearly the Angel appears as a woman, sitting inside the tomb, and cried aloud: 
 
 *Theotokion:* O all-immaculate one, who didst bear the pre-eternal Holy One resting in the saints: seeing Him risen from the tomb as a bridegroom from his bridal chamber, thou didst magnify His descent with songs!
 
-*Ode 8. Heirmos: "The pious youths in the furnace" Troparion:* For our sake, O Lover of mankind, Thou didst stretch forth Thy palms upon the Tree, being nailed, and pierced in Thy most pure side, healing the nature darkened in Adam: therefore praise His great tender-heartedness unto all ages!
+*Ode 8. Irmos: "The pious youths in the furnace" Troparion:* For our sake, O Lover of mankind, Thou didst stretch forth Thy palms upon the Tree, being nailed, and pierced in Thy most pure side, healing the nature darkened in Adam: therefore praise His great tender-heartedness unto all ages!
 
 When hades below saw Thee plundering its kingdoms, which of old it swallowed up: being deadened with fear, it surrendered all the dead, who cried aloud unto the Word: "Praise the Lord, ye works, and exalt Him supreme unto the ages!"
 
@@ -8835,7 +8835,7 @@ Unto the weeping Myrrh-bearing women, the Angel sitting upon the stone cried alo
 *Both now and ever... Theotokion:*
 As God appeared from thee, O Virgin, without breaking the signs of virginity, so He arose, leaving the seals of the stone unshaken: seeing Him, thou wast filled with joy, glorifying His divine power unto all ages!
 
-*Ode 9. Heirmos: "Without seed..."*
+*Ode 9. Irmos: "Without seed..."*
 
 Ascending on high unto the height of the Cross, willingly, O Long-suffering One, Thou didst draw man from the pit of destruction unto the light; and having been laid in the tomb, our Life, O Christ, Thou didst raise up those sleeping in the tombs by Thy precious and glorious rising!
 
@@ -8915,7 +8915,7 @@ Let heaven and earth rejoice today, for Christ... (see fol. 202)[^699].
 Christ appeared incarnate as man, that He might deliver Adam from the ancestral curse, and He is wondered at for His miracles in Samaria; and having stood before the woman, He converses, asking water, Who covers the clouds with waters. Therefore let us all, the faithful, bow down before Him Who willingly became poor for our sake by His tender-hearted counsel!
 
 *At the Beatitudes, the Four-Ode Canon. Tone 4:*
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 "I will sacrifice unto Thee with a voice of thanksgiving, O Lord," the Church cries aloud unto Thee, having been cleansed from the demonic gore by the Blood that flowed through tender mercy from Thy side!
 
 *Troparion:*
@@ -8930,7 +8930,7 @@ When the women came unto the tomb to anoint Thee with priceless myrrh, the Angel
 *Theotokion:*
 No longer weep, O Virgin Mother of God, for thy Son is risen as God from the tomb on the third day; but rejoice and pray unto Him that we may be saved!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 "Unto those in the furnace of the Persian children, love of piety rather than flame was burning:" they cried aloud: "Blessed art Thou in the temple of Thy glory, O Lord!"
 
 *Troparion:*
@@ -8945,7 +8945,7 @@ The Angel shining in vesture cried aloud unto the weeping women: "Why seek ye wi
 *Glory... both now and ever... Theotokion:*
 He Who holds all creation and the ends of the earth took flesh from thee, O pure one, and was pleased to die for our sake; beholding Whom risen with glory from the tomb, rejoice!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 "Having stretched forth his hands, Daniel shut the gaping mouths of the lions in the pit; and the youth lovers of piety, girded with virtue, quenched the fiery power, crying aloud: Bless the Lord, all ye works of the Lord!"
 
 *Troparion:*
@@ -8960,7 +8960,7 @@ Having bound the tormentor, O Christ, by Thy descent, and having raised up the d
 *Theotokion:*
 Desiring, O Pure One, to loose the condemnation of Adam who fell in Eden, the Almighty Lord was incarnate of thee, O Most-pure One; and having been crucified and buried, He arose: save us who sing of thee in love, O Mary, Bride of God!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 "Eve indeed, through the disease of disobedience, brought in the curse; but thou, O Virgin Mother of God, through the Bud of thy childbearing, didst make blessing blossom forth unto the world: therefore with the choirs of Angels we magnify thee!"
 
 *Troparion:*
@@ -9063,7 +9063,7 @@ O unwedded Virgin, who didst ineffably conceive God in the flesh, Mother of God 
 
 *If the Paschalion Key 30 ((*Л*)) occurs, then see the commemoration of the Holy Apostle John the Theologian on this present Sunday. And it is sung together as directed on the Sunday of the Holy Myrrh-bearers. Look on folios 234 and 235.[^705]*
 
-*If there be no Vigil, then the Canon at the Midnight Office of the Life-creating Trinity, whose Acrostic, that is, the margin-heading, is: "The Fifth Canon unto the Thrice-radiant Light." Ode 1, Tone 5. Heirmos: "The horse and the rider:" (see in the Octoechos)[^706].*
+*If there be no Vigil, then the Canon at the Midnight Office of the Life-creating Trinity, whose Acrostic, that is, the margin-heading, is: "The Fifth Canon unto the Thrice-radiant Light." Ode 1, Tone 5. Irmos: "The horse and the rider:" (see in the Octoechos)[^706].*
 
 *On the Sixth Sunday after Pascha, at Matins. At "God is the Lord," Troparion of the Resurrection, Tone 5:*
 Unto the Word co-unoriginate with the Father and the Spirit, born of the Virgin for our salvation, let us the faithful sing praises and bow down; for He was pleased to ascend the Cross in the flesh, and to endure death, and to raise the dead by His glorious Resurrection! *Glory... both now and ever... Theotokion:*
@@ -9117,7 +9117,7 @@ Unto the Holy Spirit belongs sovereign dignity: from Whom every living creature 
 
 *The Canon of Pascha, with its Theotokia, to 8 (written on the Sunday of the Myrrh-bearers, see fol. 232)[^709]. And of the Blind Man, to 6.*
 
-*Canon of the Blind Man. Tone 5. Ode 1. Heirmos:*
+*Canon of the Blind Man. Tone 5. Ode 1. Irmos:*
 "Upon the earth on which the sun never shone nor looked down, the abyss which the bare expanse of heaven never saw: Israel passed through dry-shod, O Lord, and Thou didst lead him into Thy holy mountain, singing and chanting a song of victory!"
 
 *Troparion:*
@@ -9141,7 +9141,7 @@ In thy womb that knew not wedlock, O pure one, the Lord took up His dwelling thr
 *Katavasia:*
 "Unto God the Savior, Who guided the people through the sea with dry feet, and drowned the whole host of Pharaoh: unto Him alone let us sing, for He has been glorified!"
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 "Establish my wavering heart, O Lord, tossed by the waves of this life, guiding it unto a quiet haven as God!"
 
 *Troparion:*
@@ -9170,7 +9170,7 @@ From the virginal womb thou didst bear God incarnate; Him do thou entreat, O all
 *Sessional Hymn, Tone 8, Podoben: "Of wisdom the Guide" (Премꙋ́дрости наста́вниче):*
 Passing by, the Master and Creator of all found a blind man sitting upon the way, weeping and saying: "I have not seen the sun shining in my life, nor the beams of the moon illuminating: therefore I cry aloud unto Thee: O Thou Who wast born of the Virgin, Who dost enlighten all things, enlighten me as the Tender-hearted One, that falling down I may cry unto Thee: O Master Christ God, grant remission of sins unto us, through the multitude of Thy mercy, O Lover of mankind!" *Glory... both now and ever... the same. And reading concerning the Blind Man.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 "I have heard Thy report, O Lord, and I was afraid; I understood Thy dispensation, and I glorified Thee, O Lover of mankind!"
 
 *Troparion:*
@@ -9194,7 +9194,7 @@ We glorify thy childbearing, O pure one, which is beyond nature, faithfully bles
 *Katavasia:*
 "I have heard the report of the power of Thy Cross, that Paradise was opened thereby, and I cried aloud: Glory to Thy power, O Lord!"
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 "Anticipating, have mercy on my wretched soul that wars in the night with the darkness of passions, and shine forth, O spiritual Sun, leaving bright days unto me, that the night may be illuminated like light!"
 
 *Troparion:*
@@ -9218,7 +9218,7 @@ How didst thou give birth, O Virgin full of grace, pure Mother who knewest not m
 *Katavasia:*
 "Rising early, we cry aloud unto Thee: O Lord, save us, for Thou art our God, besides Thee we know no other!"
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 "Even as Thou didst deliver the Prophet from the beast, O Lord, so also bring me up, I pray, from the depth of unclean passions, that I may look again toward Thy holy temple!"
 
 *Troparion:*
@@ -9257,7 +9257,7 @@ On this same day, the Sixth Sunday after Pascha, we celebrate the miracle of our
 
 Now Siloam is interpreted "Sent" [John 9:7]: for that pool was outside the city of Jerusalem. In the days of Hezekiah, when enemies besieged the city and occupied Siloam, the water was suddenly diverted from thence; previously, they had dug a cistern and a conduit within to receive the waters. And he who was sent thither by the command of the Prophet Isaiah, the water again went forth and was drawn; but if any of the enemies wished to draw, the springs of waters were withheld; and so it was from that time. Therefore, that Christ might show that He also is from God, on this account He sends the blind man thither, and the blind man immediately obeys. Some indeed thought that "Siloam" is interpreted "Sent" because of this blind man who was sent by Christ. The blind man, having washed, receives sight by a certain ineffable power, without even the sufferer himself knowing the mystery. And his neighbors and those otherwise acquainted with him, seeing him seeing well, were unbelieving; but he confessed that he was formerly blind, and being questioned concerning the cause of his receiving sight, he preached Christ the Healer of passions. The Pharisees, hearing of this most glorious sign, again blaspheme the Savior, saying that He keeps not the Sabbath. For it was on the Sabbath that what was done unto the blind man was wrought: therefore a division arises among them, some saying that Jesus is from God because of the wonders performed, and others that He is not from God because He keeps not the Sabbath. Those who held a good opinion of Him question the blind man: "What sayest thou of Him?" And he proclaims Him a Prophet, which was considered more honorable by some. But they again disbelieve that Christ granted healing unto one who was blind; therefore they summon his parents, not believing the witnesses, wishing rather to conceal it; but they make it yet more manifest, the parents confessing all, although they were afraid of being put out of the synagogue, referring the deeds unto his age. And again they say unto the blind man: "Give glory to God, for the healing is from Him, and not from Christ; for He is a sinner, being a breaker of the Sabbath!" But he, wishing to show by deeds that He is God, said: "I know not this; one thing I know, that whereas I was blind, now I see!" [John 9:25]. Again they said unto him: "How did He open thine eyes?" But he, being weary, speaks not in detail, but summarily: that if He were not from God, He could not have done such a sign; and first he is reviled by them as being an examiner and having become His disciple, and because he said that no one has ever opened the eyes of one born blind: for others indeed enlightened the blind, but one born blind not a single one! Having mocked him, they cast him far out of the synagogue. After these things Jesus finds him, and says unto him: "Dost thou believe in the Son of God?" And he, having learned Who He is, bowed down before Him and becomes His disciple, confessing His beneficence [John 9:35-38]. This can also be interpreted anagogically, that is, mystically: The blind man is the people from the Gentiles, whom Christ, passing by, found in their dwelling on earth instead of heaven; or because He came for the Hebrew people, but passing by, He came also unto the Gentiles. And having spat upon the ground and made clay, He anointed: instead of teaching, and before that, because He came down as a drop upon earth and was incarnate of the Holy Virgin. Then also He delivered Divine Baptism, which is Siloam.[^712] Thereafter the Christian people from the Gentiles dare all things for Christ, being persecuted, and bear witness, and afterwards were preached and glorified by Him. By Thine unsearchable mercy, O Giver of light, Christ our God, have mercy on us, now and ever and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 "The prayer of the youths quenched the fire, the furnace dew-dropping became a divine workshop of a wonder: neither burning nor consuming those who hymn the God of our fathers!"
 
 *Troparion:*
@@ -9281,7 +9281,7 @@ After childbirth thou wast revealed a virgin, O pure one; for thou didst bear Go
 *Katavasia:*
 "He Who saved the children that chanted praise in the fiery furnace, blessed is the God of our fathers!"
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 "Ye angelic choirs and human nature, the incarnate King and Creator of all: ye priests, sing praise; ye people, bless and highly exalt Him unto all the ages!"
 
 *Troparia:*
@@ -9306,7 +9306,7 @@ O all-pure Virgin Mother of God, ever entreat thy Son that He put me not to sham
 
 *(In the margin: As on the Octoechos, we do not sing.)*[^714]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 "For He that is mighty hath magnified thee [LXX Luke 1:49], O Virgin, having revealed thee pure after childbirth, as having borne without seed her own Creator: therefore we magnify thee as the Mother of God!"
 
 *Troparia:*
@@ -9432,7 +9432,7 @@ With the Heavenly Angels, with earthly men, in the voice of rejoicing let us cry
 *After the 2nd Kathisma, Sessional Hymn, Tone 5, Podoben: "The Word co-unoriginate" (Собезнача́льное Сло́во):*
 Before Thy Cross, O Compassionate One, and Thy Resurrection, as Thou wast journeying, the man blind from birth cried out warmly: "O Son of David, have mercy on me! Grant light unto mine eyes, that I may see Thee naked!" Having anointed his pupils with clay from spittle, O Word, Thou didst grant him much light! *Glory... both now and ever... the same.*
 
-*Having beheld the Resurrection of Christ... Psalm 50. And we sing the Canon of the Feast with the Heirmos on 8, and of the Menaion on 4. Kontakion and Exapostilarion of the Feast.*
+*Having beheld the Resurrection of Christ... Psalm 50. And we sing the Canon of the Feast with the Irmos on 8, and of the Menaion on 4. Kontakion and Exapostilarion of the Feast.*
 
 *At the Praises, Stichera on 4. Tone 5:*
 
@@ -9471,7 +9471,7 @@ O Lord, passing by of old along the way, Thou didst find a man blind from birth;
 
 *At the Beatitudes, the Tri-ode Canon, whose acrostic, or marginal verse, is: ΔΟΞΑ ΘΕΩ [Glory to God is due].[^721]*
 
-*Tone 5. Ode 4. Heirmos:*
+*Tone 5. Ode 4. Irmos:*
 "Let us sing unto the Lord Who wrought salvation..."
 
 *Troparia:*
@@ -9484,7 +9484,7 @@ Seeing the strange radiant appearance of the Angel, the Myrrh-bearing women perc
 *Theotokion of Ode 4:*
 Thou wast the dawn, O all-pure Virgin, of the Sun of righteousness, through Whom we were delivered from the darkness of ignorance!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 "The Creator of all creation..."
 
 *Troparia:*
@@ -9500,7 +9500,7 @@ Unto the all-holy Father, and the co-eternal Word, and the uncreated divine Spir
 *Both now and ever... Theotokion:*
 Deliver us from torture and eternal condemnation, O pure Mother of God, who hymn thee!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 "Thee, blessed among women..."
 
 *Troparia:*
@@ -9569,7 +9569,7 @@ O all-pure Mother of God, wall of Christians, deliver thy people as is thy custo
 *After the 2nd Kathisma, Sessional Hymn, Tone 5, Podoben: "The Word co-unoriginate" (Собезнача́льное Сло́во):*
 Having received his sight, the blind man is seen through spittle, the human forsaking of Him Who created of old, who from birth saw not the great sun: therefore he sends up thanksgiving unto God from his soul, beholding His image created according to likeness, the image of the Creator! *Glory... both now and ever... the same.*
 
-*We sing the Canon of the Feast with the Heirmos on 8, and of the Menaion on 4. Kontakion and Exapostilarion of the Feast.*
+*We sing the Canon of the Feast with the Irmos on 8, and of the Menaion on 4. Kontakion and Exapostilarion of the Feast.*
 
 *(Rubric note: If Key of Paschalion 8 (*И*) occurs, then here also the Forefeast of the Ascension is read. Behold.)*[^722]
 
@@ -9606,7 +9606,7 @@ Unto the height of light-bearing deeds ascended the blind man who was enlightene
 
 *At the Beatitudes, the Tri-ode Canon, the work of Joseph, whose acrostic or marginal verse is: ὙΜΝΩΔΙΑ ΙΩΣΗΦ [Hymnody of Joseph]: that is, The Song of Joseph.[^724]*
 
-*Tone 5. Ode 6. Heirmos:*
+*Tone 5. Ode 6. Irmos:*
 "See ye, see ye..."
 
 *Troparia:*
@@ -9619,7 +9619,7 @@ O unsetting Sun, Christ, Who wast buried and didst rise from the dead, enlighten
 *Theotokion of Ode 6:*
 I pray unto the Word incarnate from thee: have compassion, O Virgin Mother of God, that He may have compassion on us, the humble!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 "The Creator of all creation..."
 
 *Troparia:*
@@ -9632,7 +9632,7 @@ Glory to Thy glory, O most glorified Lord! For Thou wast laid in the tomb willin
 *Theotokion:*
 O Holy Lord, Who wast born of the pure Virgin, and crucified and buried willingly, and didst rise from the dead: by her supplications send down Thy mercy upon all!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 "Let us magnify Christ..."
 
 *Troparia:*
@@ -9697,7 +9697,7 @@ Thee, the incarnate Savior Christ, Who yet wast not separated from the heavens, 
 
 *At the Aposticha, Stichera of the Apostle with their verses. After these, the verses: "Let God arise..." and the rest; the Stichera of Pascha with their verses. Glory... of the Apostle. Both now and ever... of Pascha: "This is the day of Resurrection..." Then: "Christ is risen..." thrice. "Now lettest Thou Thy servant depart..." Trisagion; and after the Our Father: At the Troparia: Troparion of the Apostle, twice; and "O Virgin Mother of God," once. Reading of the Apostle, written by Prochorus his disciple.*
 
-*At Matins, at "God is the Lord," Troparion: "Christ is risen..." twice; Tone 5: "Unto the Word co-unoriginate..." Glory... of the Apostle. Both now and ever... Theotokion 4 of that tone. After the 1st Kathisma: Sessional Hymn of the Resurrection, and reading of the Feast. After the 2nd Kathisma: Sessional Hymn of the Blind Man, and reading. Then the Polyeleos, and the Sessional Hymns of the Apostle, all once. Glory... both now and ever... Theotokion 4 of that tone, and reading of the Apostle. Graduals: 1st Antiphon of Tone 4. Prokeimenon: "Let every breath praise the Lord..." and Gospel of the Apostle. "Having beheld the Resurrection of Christ..." thrice. Psalm 50. Sticheron of the Apostle. The Canon of Pascha with the Theotokia and Heirmoi on 6, and of the Apostle on 4, and of the Blind Man on 4. We sing at each Ode: Troparia of the Blind Man, 2; Glory... Trinity hymn; Both now and ever... Theotokion. Katavasia, Heirmos: "Unto God the Savior..." both choirs together. The Forefeast [of the Ascension] in the Canon is here omitted, and to sing it at Matins the rubric directs ahead to fol. 333[^728]. After Ode 3: Kontakion and Ikos of the Apostle. Then the Hypakoe of Pascha: "Anticipating the morning..." Glory... Sticheron of the Apostle. Both now and ever... of the Blind Man; and reading of the Apostle. After Ode 6: Kontakion and Ikos of Pascha. At Ode 9: The Magnifications are not sung. Exapostilarion: "Having fallen asleep in the flesh..." Glory... of the Apostle. Both now and ever... of the Blind Man. At the Praises, Stichera of the Apostle on 4. Then the verse: "Let God arise..." and the Stichera of Pascha with their verses. Glory* of the Apostle. Both now and ever... Tone 5: "This is the day of Resurrection..." "Christ is risen..." thrice; Great Doxology; Resurrection Troparion. Glory... of the Apostle. Both now and ever... Theotokion: the first of the Second Tone. Litany, Catechesis, and Dismissal. Procession into the Narthex, and the First Hour there. At the Hours: Resurrection Troparion. Glory... of the Apostle. Both now and ever... Theotokion of the Hours. After the Our Father: Resurrection Kontakion of Pascha, and of the Apostle, alternating.*
+*At Matins, at "God is the Lord," Troparion: "Christ is risen..." twice; Tone 5: "Unto the Word co-unoriginate..." Glory... of the Apostle. Both now and ever... Theotokion 4 of that tone. After the 1st Kathisma: Sessional Hymn of the Resurrection, and reading of the Feast. After the 2nd Kathisma: Sessional Hymn of the Blind Man, and reading. Then the Polyeleos, and the Sessional Hymns of the Apostle, all once. Glory... both now and ever... Theotokion 4 of that tone, and reading of the Apostle. Graduals: 1st Antiphon of Tone 4. Prokeimenon: "Let every breath praise the Lord..." and Gospel of the Apostle. "Having beheld the Resurrection of Christ..." thrice. Psalm 50. Sticheron of the Apostle. The Canon of Pascha with the Theotokia and Irmoi on 6, and of the Apostle on 4, and of the Blind Man on 4. We sing at each Ode: Troparia of the Blind Man, 2; Glory... Trinity hymn; Both now and ever... Theotokion. Katavasia, Irmos: "Unto God the Savior..." both choirs together. The Forefeast [of the Ascension] in the Canon is here omitted, and to sing it at Matins the rubric directs ahead to fol. 333[^728]. After Ode 3: Kontakion and Ikos of the Apostle. Then the Hypakoe of Pascha: "Anticipating the morning..." Glory... Sticheron of the Apostle. Both now and ever... of the Blind Man; and reading of the Apostle. After Ode 6: Kontakion and Ikos of Pascha. At Ode 9: The Magnifications are not sung. Exapostilarion: "Having fallen asleep in the flesh..." Glory... of the Apostle. Both now and ever... of the Blind Man. At the Praises, Stichera of the Apostle on 4. Then the verse: "Let God arise..." and the Stichera of Pascha with their verses. Glory* of the Apostle. Both now and ever... Tone 5: "This is the day of Resurrection..." "Christ is risen..." thrice; Great Doxology; Resurrection Troparion. Glory... of the Apostle. Both now and ever... Theotokion: the first of the Second Tone. Litany, Catechesis, and Dismissal. Procession into the Narthex, and the First Hour there. At the Hours: Resurrection Troparion. Glory... of the Apostle. Both now and ever... Theotokion of the Hours. After the Our Father: Resurrection Kontakion of Pascha, and of the Apostle, alternating.*
 
 *At the Liturgy: Beatitudes: Ode 3 of Pascha on 4, and of the Apostle, Ode 6 on 4. After the Entrance, Troparion of the Resurrection, and of the Apostle. Glory... Kontakion of Pascha. Both now and ever... Kontakion of Pascha. Prokeimenon and Alleluia of Pascha, and of the Apostle. Epistle and Gospel of the day and of the Apostle. Communion Hymn: "Receive the Body of Christ..." or "Praise the Lord..."; another: "All the earth..."*
 
@@ -9705,13 +9705,13 @@ Thee, the incarnate Savior Christ, Who yet wast not separated from the heavens, 
 
 *Apodosis of the Feast of Pascha.*
 
-*At Matins, at "God is the Lord," Resurrection Troparion twice: "Unto the Word co-unoriginate with the Father and the Spirit..." Glory... both now and ever... its Theotokion. After the 1st Kathisma: Resurrection Sessional Hymn. Glory... both now and ever... Theotokion: written in the Sunday of the Blind Man (see fol. 323)[^729]. And the reading from John. After the 2nd Kathisma: Sessional Hymn of the Blind Man. Then: "Having beheld the Resurrection of Christ..." Psalm 50. Three Canons: of Pascha with the Heirmos on 6, written in the Sunday of the Myrrh-bearers (see fol. 202)[^730]; and of the Blind Man on 4, (see fol. 322)[^731]; and of the Forefeast on 4, (see fol. 333)[^732].*
+*At Matins, at "God is the Lord," Resurrection Troparion twice: "Unto the Word co-unoriginate with the Father and the Spirit..." Glory... both now and ever... its Theotokion. After the 1st Kathisma: Resurrection Sessional Hymn. Glory... both now and ever... Theotokion: written in the Sunday of the Blind Man (see fol. 323)[^729]. And the reading from John. After the 2nd Kathisma: Sessional Hymn of the Blind Man. Then: "Having beheld the Resurrection of Christ..." Psalm 50. Three Canons: of Pascha with the Irmos on 6, written in the Sunday of the Myrrh-bearers (see fol. 202)[^730]; and of the Blind Man on 4, (see fol. 322)[^731]; and of the Forefeast on 4, (see fol. 333)[^732].*
 
 *(Rubric note in margin: If the Gospel of John falls on this Wednesday, then read this Canon.)*
 
 *Canon of the Forefeast of the Ascension, bearing an acrostic, that is, marginal verse, according to the alphabet.[^733]*
 
-*Tone 5. Ode 1. Heirmos:*
+*Tone 5. Ode 1. Irmos:*
 "Unto Him Who drowned the horse and his rider in the Red Sea, Who crushes wars with His lofty arm, let us sing unto Christ, for He hath been glorified!"
 
 *Troparia:*
@@ -9723,7 +9723,7 @@ The earth mystically keeps festival, and the heavens are filled with gladness at
 
 *Katavasia: "Unto God the Savior..."*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 "Thou Who didst establish upon nothing the earth by Thy command, and didst suspend its weight unsteadied: upon the immovable rock of Thy commandments, O Christ, establish Thy Church, O only Good One and Lover of mankind!"
 
 *Troparia:*
@@ -9737,7 +9737,7 @@ Bearing the wandering sheep upon the earth, O unforgetting Word, Thou didst rest
 
 *Kathisma. Sessional Hymn of the Second Tone, of the Blind Man: "With spiritual eyes..." (see fol. 324)[^734]. Then, his Sessional Hymn: (see fol. 323). Glory... both now and ever... of the Forefeast, the same as the morning.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 "Perceiving Thy divine dispensation, the Prophet Habakkuk cried aloud of old with trembling: Thou didst come forth for the salvation of Thy people, to save Thine anointed ones!"
 
 *Troparia:*
@@ -9753,7 +9753,7 @@ Let us clap our hands: the Lord, having risen from the dead, ascended unto the h
 
 *Katavasia: "I have heard the report of the power of the Cross" On Wednesday of the 6th Week after Pascha:*
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 "O Thou Who clothest Thyself with light as with a garment, rising early unto Thee I cry: Enlighten my soul darkened by passions, O Christ, as the only Compassionate One!"
 
 *Troparia:*
@@ -9765,7 +9765,7 @@ Making Thy disciples joyful after the Resurrection, O Christ, Thou didst ascend 
 *Both now and ever...*
 Having fulfilled the sweet-voiced foreshowings of the Law and the giving of the Prophets, O Christ, Thou didst ascend, a cloud taking Thee up, O Savior, unto the heavens: rising early we cry unto Thee!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 "The deep of passions and the tempest of contrary winds rise up against me; but do Thou, O Savior, anticipation-wise draw me out and save me from corruption, even as Thou didst save the Prophet from the beast!"
 
 *Troparia:*
@@ -9780,7 +9780,7 @@ Let every tongue sing today with shouting: Christ ascended unto heaven in the di
 
 *Kontakion of Pascha: "Though Thou didst descend into the tomb..." and Ikos: (see fol. 173)[^735]. And the Prologue there.*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 "O Thou Who art exalted above the fathers and our God, blessed art Thou!"
 
 *Troparia:*
@@ -9796,7 +9796,7 @@ In hymns we harmoniously glorify Thy Crucifixion and Resurrection, O Christ, bri
 
 *Katavasia: "In the furnace of fire..."*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 "Thee, the Fashioner of all creation, whom the Angels hymn, ye youths bless, ye priests sing, ye people exalt above all unto all ages!"
 
 *Troparia:*
@@ -9812,7 +9812,7 @@ Risen from the tomb, Thou didst appear unto the disciples, and having led them u
 
 *Then: We praise, we bless, we worship the Lord... Katavasia: "From the Father before the ages..." We do not sing the Magnificat ("More honorable...").*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 "Incorruptibly didst thou conceive the Word in thy womb, O Mother of God, and didst bear the Joy of the world: thee do we magnify!"
 
 *Troparia:*
@@ -9994,7 +9994,7 @@ God is gone up with a shout, the Lord with the sound of a trumpet, to lift up th
 
 *At Great Vespers: "Blessed is the man..." the 1st Stasis. At "Lord, I have cried," we set 10 verses, and sing Stichera of the Feast: 5 Idiomela, Tone 6, the 1st twice; and of the Apostle on 4. Glory... of the Apostle. Both now and ever... of the Feast: Theotokion of the Entrance. Prokeimenon of the day. Readings of the Feast and of the Apostle. At the Litiya: Stichera of the Feast and of the Apostle. Glory... of the Apostle. Both now and ever... of the Feast. At the Aposticha: to their verses. Glory... of the Apostle. Both now and ever... of the Feast. At the Blessing of the Loaves: Troparion of the Feast, twice; and of the Apostle, once. And reading of the Feast, and other readings of the Feast and of the Apostle.*
 
-*At Matins: At "God is the Lord," Troparion of the Feast, twice. Glory... of the Apostle. Both now and ever... of the Feast. After the Kathismata: Sessional Hymns of the Feast, and reading of the Feast. Polyeleos, and Sessional Hymn of the Feast, and reading of the Feast. Then both choirs together begin: the Megalynarion of the Apostle, and all the Sessional Hymns once. Glory... both now and ever... of the Feast; and after this is appointed the Reading of the Apostle. This is from the Great Typikon: let whoever desires observe this.[^754] Graduals: 1st Antiphon of Tone 4. Prokeimenon: and "Let every breath..." and Gospel of the Feast. "Having beheld the Resurrection of Christ..." Psalm 50. Sticheron of the Feast. Canons: of the Feast, the first with the Heirmos on 6; and of the Apostle on 4; and the Second Canon of the Feast, Tone 4 on 4. Katavasia: "Covered by divine darkness..." both choirs together. After Ode 3: Kontakion and Ikos, and Sessional Hymns twice of the Apostle. Glory... both now and ever... of the Feast; and the reading and the reading of the Apostle. After Ode 6: Kontakion and Ikos of the Feast. At Ode 9: We do not sing the Magnificat ("More honorable..."). Exapostilarion of the Feast. Glory... of the Apostle. Both now and ever... of the Feast. At the Praises: Stichera on 6: of the Feast, 3; and of the Apostle, 3. Glory... of the Apostle. Both now and ever... of the Feast. Great Doxology. Troparion of the Apostle. Glory... both now and ever... of the Feast. Litany, and the great Catechesis. We seek the Sticheron of the Feast; and the customary Procession. And the First Hour in the Narthex. At the Hours: Troparion of the Feast. Glory... of the Apostle. Both now and ever... Theotokion of the Hours; and after the Our Father: Kontakia of the Feast and of the Apostle, alternating. At the Liturgy: Beatitudes of the Feast, from the Canon of that tone, Ode 3 on 4; and of the Apostle, Ode 6 on 4. Introit of the Feast: "God is gone up with a shout, the Lord with the sound of a trumpet!" Troparion of the Feast, and of the Apostle. Glory... Kontakion of the Apostle. Both now and ever... Kontakion of the Feast. Prokeimenon and of the Apostle; Alleluia, and Gospel, and Communion Hymn of the Feast and of the Apostle.*
+*At Matins: At "God is the Lord," Troparion of the Feast, twice. Glory... of the Apostle. Both now and ever... of the Feast. After the Kathismata: Sessional Hymns of the Feast, and reading of the Feast. Polyeleos, and Sessional Hymn of the Feast, and reading of the Feast. Then both choirs together begin: the Megalynarion of the Apostle, and all the Sessional Hymns once. Glory... both now and ever... of the Feast; and after this is appointed the Reading of the Apostle. This is from the Great Typikon: let whoever desires observe this.[^754] Graduals: 1st Antiphon of Tone 4. Prokeimenon: and "Let every breath..." and Gospel of the Feast. "Having beheld the Resurrection of Christ..." Psalm 50. Sticheron of the Feast. Canons: of the Feast, the first with the Irmos on 6; and of the Apostle on 4; and the Second Canon of the Feast, Tone 4 on 4. Katavasia: "Covered by divine darkness..." both choirs together. After Ode 3: Kontakion and Ikos, and Sessional Hymns twice of the Apostle. Glory... both now and ever... of the Feast; and the reading and the reading of the Apostle. After Ode 6: Kontakion and Ikos of the Feast. At Ode 9: We do not sing the Magnificat ("More honorable..."). Exapostilarion of the Feast. Glory... of the Apostle. Both now and ever... of the Feast. At the Praises: Stichera on 6: of the Feast, 3; and of the Apostle, 3. Glory... of the Apostle. Both now and ever... of the Feast. Great Doxology. Troparion of the Apostle. Glory... both now and ever... of the Feast. Litany, and the great Catechesis. We seek the Sticheron of the Feast; and the customary Procession. And the First Hour in the Narthex. At the Hours: Troparion of the Feast. Glory... of the Apostle. Both now and ever... Theotokion of the Hours; and after the Our Father: Kontakia of the Feast and of the Apostle, alternating. At the Liturgy: Beatitudes of the Feast, from the Canon of that tone, Ode 3 on 4; and of the Apostle, Ode 6 on 4. Introit of the Feast: "God is gone up with a shout, the Lord with the sound of a trumpet!" Troparion of the Feast, and of the Apostle. Glory... Kontakion of the Apostle. Both now and ever... Kontakion of the Feast. Prokeimenon and of the Apostle; Alleluia, and Gospel, and Communion Hymn of the Feast and of the Apostle.*
 
 *The service of Saint Arsenius is omitted today, and is sung whenever the Ekklesiarches wishes.[^755]*
 
@@ -10014,9 +10014,9 @@ Having ascended unto the Mount of Olives, O Merciful Lord, thence Thou wast take
 *And the present Sticheron, Tone 6:*
 Today in the Heavens the supernal Powers, beholding our nature, marveled at the strange manner of Thine ascent: they were in perplexity, looking one to another, saying: "Who is this that comes?" But seeing their Master, they commanded the Heavenly gates to be lifted up! With them let us unceasingly hymn Him Who shall come again from thence with the flesh, as the Judge of all and Almighty God!
 
-*Canon. The work of Lord John the Monk.[^761] Heirmos twice; Troparia on 6. Tone 5.*
+*Canon. The work of Lord John the Monk.[^761] Irmos twice; Troparia on 6. Tone 5.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 "Unto God the Savior, Who guided the people through the sea with dry feet, and drowned Pharaoh with all his host, unto Him alone let us sing, for He hath been glorified!"
 
 *Troparia:*
@@ -10032,7 +10032,7 @@ O all-pure Mother of God, unceasingly pray Him Who was incarnate of thee, and ne
 
 *The Second Canon, likewise on 6. Whose acrostic is according to the alphabet; and in the Eighth and Ninth Odes, the acrostic is: (ὨΙΔΗ ІѠСИФ )[Acrostic: Song of Joseph].[^762]*
 
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 "I shall open my mouth, and it shall be filled with the Spirit, and I shall pour forth a word to the Queen Mother, and I shall be seen radiantly keeping festival, and rejoicing I shall sing her wonders!"
 
 *Troparia:*
@@ -10049,7 +10049,7 @@ Since thou didst bear the Lord of all, O all-immaculate Lady, Who accepted volun
 *Katavasia, both choirs together:*
 "Covered by divine darkness, he that was slow of tongue proclaimed the God-written Law; for having shaken off the mire from the eye of the mind, he beholds the Existing One, and is instructed in the knowledge of the Spirit, praising with divine hymns!"[^763]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 "By the power of Thy Cross, O Christ, establish my understanding, that I may hymn and glorify Thy saving Ascension!"
 
 *Troparia:*
@@ -10064,7 +10064,7 @@ Thou didst raise up human nature, O Christ, that was fallen through corruption, 
 *Theotokion:*
 Intercede unceasingly, O Pure One, with Him Who came forth from thy womb, that they who sing of thee as the Mother of God may be delivered from the deception of the devil!
 
-*Another Heirmos [Canon 2, Ode 3]:*
+*Another Irmos [Canon 2, Ode 3]:*
 "Thy hymn-singers, O Mother of God, the living and abundant Fount, who have formed a spiritual choir, establish in Thy divine glory, vouchsafing them crowns of glory!"
 
 *Troparia:*
@@ -10084,7 +10084,7 @@ Having borne the Destroyer of death, the only immortal God, O Virgin all-immacul
 *Sessional Hymn, Tone 8, Podoben: "Of the Wisdom" (Премꙋ́дрости):*[^765]
 Mounted upon the Heavenly Clouds, leaving peace unto those on earth, Thou didst ascend and sit down at the right hand of the Father, being co-essential with Him and the Spirit; for Thou didst appear in the flesh, yet didst remain unchangeable: therefore Thou awaitest the fulfillment of the end, coming to judge all the world! O Righteous Judge and Lord, spare our souls, granting remission of sins, as the merciful God, unto Thy servants! *Glory... both now and ever... the same. And the reading of the Feast.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 "I have heard the report of the power of Thy Cross, that paradise was opened thereby, and I cried aloud: Glory to Thy power, O Lord!"
 
 *Troparia:*
@@ -10097,7 +10097,7 @@ The angelic Powers cried unto the higher ranks: "Lift up the gates for Christ ou
 *Theotokion:*
 A Virgin bore, and knew not a mother's estate, yet is she a Mother, and hath remained a Virgin: hymning her, we cry: Rejoice, O Mother of God!
 
-*Another Heirmos [Canon 2, Ode 4]:*
+*Another Irmos [Canon 2, Ode 4]:*
 "He Who sits in glory upon the Throne of the Godhead, Jesus the most divine, hath come upon a light cloud, and with His incorrupt hand hath saved them that cry: Glory to Thy power, O Christ!"
 
 *Troparia:*
@@ -10113,7 +10113,7 @@ Blessed was thy womb, O all-immaculate one, for thou wast accounted worthy ineff
 *Katavasia:*
 "O King of kings, Sole Word coming forth from the uncaused Father, Thine equal-in-power Spirit hast Thou truly sent unto the Apostles as Benefactor, unto them that sing: Glory to Thy dominion, O Lord!"[^766]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 "Rising early we cry unto Thee: O Lord, save us, for Thou art our God, besides Thee we know none other!"
 
 *Troparia:*
@@ -10126,7 +10126,7 @@ The Apostles, beholding the Savior lifted up, cried with trembling unto our King
 *Theotokion:*
 We hymn thee as Virgin after childbirth, O Mother of God, for thou didst bear God the Word in the flesh unto the world!
 
-*Another Heirmos [Canon 2, Ode 5]:*
+*Another Irmos [Canon 2, Ode 5]:*
 "All creation was amazed at thy divine glory: for thou, O unwedded Virgin, didst hold in thy womb the God of all, and didst bear the timeless Son, granting salvation unto all that hymn thee!"
 
 *Troparia:*
@@ -10143,7 +10143,7 @@ Having preserved thee an incorrupt Virgin after childbirth, Christ ascends unto 
 *Katavasia [Ode 5]:*
 "Receive the fire-breathing dew of the Spirit, the redeeming cleansing of sins, O radiant children of the Church; for now the Law hath gone forth from Zion, the tongue-of-fire grace of the Spirit!"[^768]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 "The deep encompassed me, and the whale became my grave; but I cried aloud unto Thee, O Lover of mankind, and Thy right hand saved me, O Lord!"
 
 *Troparia:*
@@ -10156,7 +10156,7 @@ When the Heavenly Powers beheld Thee, our Savior, taken up on high with the body
 *Theotokion:*
 The unburnt bush, the mountain, the living ladder, and the heavenly gate, do we worthily glorify, O glorious Mary, the boast of the Orthodox!
 
-*Another Heirmos [Canon 2, Ode 6]:*
+*Another Irmos [Canon 2, Ode 6]:*
 "This divine and all-honorable [feast of the Mother of God, come, let us clap our hands, glorifying God Who was born of her]..."
 
 *Troparia:*
@@ -10191,7 +10191,7 @@ For while He was yet with the disciples before His Passion, He promised the comi
 
 And having returned, the Apostles entered into the Upper Room, in which they had been staying, together with the Myrrh-bearing Women and the Mother of the Word, occupying themselves in fasting, prayers, and supplication, and awaiting the descent of the All-Holy Spirit, according to the promise. O Christ God, Who didst ascend in glory, have mercy upon us, now and ever and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 "Thou Who didst save the children that praised Thee in the fiery furnace: Blessed art Thou, O God of our fathers!"
 
 *Troparia:*
@@ -10205,7 +10205,7 @@ Having taken our nature which was slain by sin, Thou didst bring it, O Savior, u
 
 Born of the Virgin, Thou hast made [man] divine: Blessed art Thou, O God of our fathers!
 
-*Another Heirmos [Canon 2, Ode 7]:*
+*Another Irmos [Canon 2, Ode 7]:*
 "The godly youth did not worship [the creature rather than the Creator]..." (Incipit: *They did not serve:*)[^773]
 
 *Troparia:*
@@ -10221,7 +10221,7 @@ O most marvelous wonders! How didst thou contain the uncontainable God, O full o
 *Katavasia:*
 "The harmonious" "song of the pipes ordered reverence for the lifeless image made of gold; but the radiant grace of the Comforter inspires us to cry aloud: O sole Trinity, equal in power, without beginning, blessed art Thou!"[^774]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 "The Son and God, Who was begotten of the Father before the ages, and in latter times became incarnate of the Virgin Mother: O ye priests, praise Him, ye people, supremely exalt Him unto all ages!"
 
 *Troparia:*
@@ -10234,7 +10234,7 @@ O Thou Who by Thy descent didst cast down the adversary, and by Thine ascent did
 *Theotokion:*
 Thou wast revealed higher than the Cherubim, O pure Mother of God, having carried in thy womb Him Who is borne by them; Whom men glorify together with the bodiless hosts unto all ages!
 
-*Another Heirmos [Canon 2, Ode 8]:*
+*Another Irmos [Canon 2, Ode 8]:*
 "The godly youth [in the furnace]..." (Incipit: *The godly youth:*)
 
 *Troparia:*
@@ -10253,7 +10253,7 @@ Behold, thy Son, O Mother of God, having despoiled death by His Cross and risen 
 
 *We do not sing the Magnificat.*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 "Thee who beyond mind and speech didst ineffably give birth in time unto the timeless Mother of God, we the faithful magnify with one accord in songs!"
 
 *Troparia:*
@@ -10268,7 +10268,7 @@ Thee Who didst descend even unto the lowest parts of the earth, and didst save m
 *Theotokion:*
 Rejoice, O Mother of God, Mother of Christ God: for beholding Him Whom thou didst bear being lifted up today from the earth, together with the Apostles thou didst magnify Him!
 
-*Another Heirmos [Canon 2, Ode 9]:*
+*Another Irmos [Canon 2, Ode 9]:*
 "Every earthborn man [leap for joy in spirit]..." (Incipit: *Every earthborn man:*)
 
 *Refrain [Megalynarion]:*
@@ -10413,7 +10413,7 @@ Having descended from Heaven unto earthly men, and having raised up as God the A
 
 *On Friday of the Sixth Week after Pascha:*
 
-*Canon of the Feast with the Heirmos on 8, one by one alternating each day; from the Menaion on 4. But if it happen that there is a Saint on 6: we sing the Canon of the Feast with the Heirmos on 6, and for the Saint on 6. After Ode 3, Theotokion of the Saint, and Ikos, and his Sessional Hymn. Glory... both now and ever... of the Feast. After Ode 6: Kontakion of the Feast and Ikos. After Ode 9: Exapostilarion of the Feast; Glory... Exapostilarion of the Saint, if he have one; Both now and ever... of the Feast. But if not: Glory... both now and ever... of the Feast.*[^787]
+*Canon of the Feast with the Irmos on 8, one by one alternating each day; from the Menaion on 4. But if it happen that there is a Saint on 6: we sing the Canon of the Feast with the Irmos on 6, and for the Saint on 6. After Ode 3, Theotokion of the Saint, and Ikos, and his Sessional Hymn. Glory... both now and ever... of the Feast. After Ode 6: Kontakion of the Feast and Ikos. After Ode 9: Exapostilarion of the Feast; Glory... Exapostilarion of the Saint, if he have one; Both now and ever... of the Feast. But if not: Glory... both now and ever... of the Feast.*[^787]
 
 *At the Aposticha, Stichera of the Feast, Tone 2, Podoben: "House of Ephratha" (До́ме Е҆ѵфра́ѳовъ):*
 Having fulfilled the Father's good pleasure, and having united what is above with what is below, Thou didst ascend in glory unto Him Who was first!
@@ -10431,7 +10431,7 @@ As Thou wast lifted up from the Mount of Olives, O Christ, the Powers beholding 
 
 *AT THE BEATITUDES, THREE-ODE CANON. Tone 4.*
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 "The ungodly shall not see [Thy glory, O Christ]..."
 
 *Troparia:*
@@ -10444,7 +10444,7 @@ Having seated our corrupted nature upon the Father's Throne, O Master, Thou dids
 *Theotokion:*
 Let us honor spiritually the honorable and all-pure Beauty of Jacob, and being adorned with divine virtues, let us piously sing praise unto the Mother of our God!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 "O Redeemer of all..."
 
 *Troparia:*
@@ -10457,7 +10457,7 @@ Blessing the disciples, Thou didst ascend on high, O Christ, having sent the Com
 *Theotokion:*
 The common cleansing-place for the faithful, the ready help for men, and the bridge leading all unto salvation unto the Creator, do we glorify as the Mother of God!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 "Eve indeed by the disease [of disobedience]..."
 
 *Troparia:*
@@ -10526,7 +10526,7 @@ Lord, the mystery which was from the ages: (see fol. 342).[^790]
 
 *AT THE BEATITUDES, FOUR-ODE CANON. Tone 4.*
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 "I will pour out my prayer unto the Lord..."
 
 *Troparia:*
@@ -10539,7 +10539,7 @@ Beholding the fearful ascent of the Word, the disciples cried aloud: "Send down 
 *Theotokion:*
 Thou hast deified human nature, having been ineffably born of the Virgin, O Word co-essential with the Father, and Thou didst ascend in glory: grant peace unto Thy disciples, and abundant mercy unto the world!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 "The Hebrew children [in the furnace]..."
 
 *Troparia:*
@@ -10552,7 +10552,7 @@ Clap your hands, all ye nations, and shout unto God in gladness: Christ hath asc
 *Theotokion:*
 Without leaving the Father's bosom, the Word became incarnate in thy bosom, delivering us, O Virgin, who sing: "O Lord God, blessed art Thou unto the ages!"
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 "Sevenfold [the tyrant of Babylon in his rage kindled the furnace]..."
 
 *Troparia:*
@@ -10565,7 +10565,7 @@ Having accomplished all things, O Lord, as immutable God, Thou didst mount up un
 *Theotokion:*
 O all-pure Mother of God, cleanse the wounds of my soul and the sores of my sin, pouring forth streams from the side of Him Who was born of thee, cleansing me with the flows from Him: for unto thee I cry, unto thee I fall down, and thee I invoke, the only deliverer!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 "Every ear was terrified [at the ineffable condescension of God]..."
 
 *Troparia:*
@@ -10684,7 +10684,7 @@ Most glorious art Thou, O Christ our God, who hast established our fathers as be
 *And his service is sung together with the Sunday service. The service of the Feast of the Ascension is omitted. And there is sung the service of the Resurrection, and of the Theologian, and of the Holy Fathers.*
 *On Saturday evening at Small Vespers: At Lord, I have cried, Stichera of the Resurrection for 4. Glory... Of the Apostle, Tone 2: "Son of Thunder..." Now and ever... Theotokion of Tone 1, as is appointed for Small Vespers. At the Aposticha, one sticheron of the Resurrection. Then the Aposticha of the Apostle from Great Vespers, with their verses. Glory... Of the Apostle. Now and ever... Theotokion according to the tone of the Saint. After the Trisagion, Troparion of the Resurrection, and of the Fathers; Glory... Of the Apostle; Now and ever... Of the Feast. Little Litany, and dismissal.*
 
-*At Great Vespers, as customary: At Lord, I have cried, Stichera, 2 from the Oktoechos: of the Resurrection 3, of the Fathers 4, and of the Saint 3. Glory... Of the Fathers; Now and ever... Of the Feast. Entrance; Prokeimenon of the day; Readings of the Fathers and of the Saint. At the Litiya: Stichera of the Saint of the temple, and idiomelon stichera of the Saint; Glory... Of the Fathers; Now and ever... Of the Feast. At the Aposticha: Of the Feast or of the Resurrection; Glory... Of the Saint, or of the Fathers; Now and ever... Of the Feast. At the blessing of loaves, Troparion: "Rejoice, O Virgin Theotokos" twice, and of the Apostle once. And a reading from the Apocalypse. At "God is the Lord", Troparion of the Resurrection once, and of the Fathers once; Glory... Of the Apostle; Now and ever... Of the Ascension. After the Kathismata, Sessional Hymns of the Resurrection with their Theotokia, and a reading from the Commentary on the Gospel. And the Blameless (Kathisma 17), and the Hypakoe of the Tone, and a reading from the Gospel of Saint John, or the Divine Chrysostom. Polyeleos, and Sessional Hymns of the Saint, all of them; Glory... now and ever... Theotokion of his tone. And a reading: The Life of the Theologian. Anabathmoi and Prokeimenon of the Tone; "Let every breath praise the Lord"; and the Matins Gospel of the Resurrection. "Having beheld the Resurrection of Christ"; Psalm 50; Sticheron of the Resurrection, and the rest. Canons: of the Resurrection with the heirmos for 4, of the Apostle for 4, and of the Fathers for 6. Katavasia of the Feast: "With His divine cloud..." After Ode 3, Kontakion of the Apostle, and Ikos, and Sessional Hymn of the Fathers; Glory... Of the Apostle; Now and ever... Of the Feast; and a reading of the Apostle. After Ode 6, Kontakion of the Fathers and Ikos, and a reading from the Prologue and Synaxarion. Exapostilarion of the Resurrection and of the Fathers; Glory... Of the Apostle; Now and ever... Of the Feast. At the Praises: Stichera of the Resurrection 3, of the Fathers 2, and idiomela of the Apostle 3; Glory... Of the Fathers; Now and ever: "Most blessed art thou, O Virgin Theotokos..." Great Doxology. Troparion of the Resurrection only. Litanies, instruction, and dismissal. And the customary litany. Glory... now and ever... Gospel Sticheron. And the First Hour, at which Troparion of the Resurrection; Glory... Of the Fathers; Now and ever... Theotokion of the Hour; and at the Second Hour: of the Fathers. At the Third Hour, Troparion of the Resurrection; Glory... Of the Apostle; Now and ever... Theotokion; at the Sixth: of the Apostle. We alternate saying the Fathers and the Apostle. Likewise at the other hours.*
+*At Great Vespers, as customary: At Lord, I have cried, Stichera, 2 from the Oktoechos: of the Resurrection 3, of the Fathers 4, and of the Saint 3. Glory... Of the Fathers; Now and ever... Of the Feast. Entrance; Prokeimenon of the day; Readings of the Fathers and of the Saint. At the Litiya: Stichera of the Saint of the temple, and idiomelon stichera of the Saint; Glory... Of the Fathers; Now and ever... Of the Feast. At the Aposticha: Of the Feast or of the Resurrection; Glory... Of the Saint, or of the Fathers; Now and ever... Of the Feast. At the blessing of loaves, Troparion: "Rejoice, O Virgin Theotokos" twice, and of the Apostle once. And a reading from the Apocalypse. At "God is the Lord", Troparion of the Resurrection once, and of the Fathers once; Glory... Of the Apostle; Now and ever... Of the Ascension. After the Kathismata, Sessional Hymns of the Resurrection with their Theotokia, and a reading from the Commentary on the Gospel. And the Blameless (Kathisma 17), and the Hypakoe of the Tone, and a reading from the Gospel of Saint John, or the Divine Chrysostom. Polyeleos, and Sessional Hymns of the Saint, all of them; Glory... now and ever... Theotokion of his tone. And a reading: The Life of the Theologian. Anabathmoi and Prokeimenon of the Tone; "Let every breath praise the Lord"; and the Matins Gospel of the Resurrection. "Having beheld the Resurrection of Christ"; Psalm 50; Sticheron of the Resurrection, and the rest. Canons: of the Resurrection with the irmos for 4, of the Apostle for 4, and of the Fathers for 6. Katavasia of the Feast: "With His divine cloud..." After Ode 3, Kontakion of the Apostle, and Ikos, and Sessional Hymn of the Fathers; Glory... Of the Apostle; Now and ever... Of the Feast; and a reading of the Apostle. After Ode 6, Kontakion of the Fathers and Ikos, and a reading from the Prologue and Synaxarion. Exapostilarion of the Resurrection and of the Fathers; Glory... Of the Apostle; Now and ever... Of the Feast. At the Praises: Stichera of the Resurrection 3, of the Fathers 2, and idiomela of the Apostle 3; Glory... Of the Fathers; Now and ever: "Most blessed art thou, O Virgin Theotokos..." Great Doxology. Troparion of the Resurrection only. Litanies, instruction, and dismissal. And the customary litany. Glory... now and ever... Gospel Sticheron. And the First Hour, at which Troparion of the Resurrection; Glory... Of the Fathers; Now and ever... Theotokion of the Hour; and at the Second Hour: of the Fathers. At the Third Hour, Troparion of the Resurrection; Glory... Of the Apostle; Now and ever... Theotokion; at the Sixth: of the Apostle. We alternate saying the Fathers and the Apostle. Likewise at the other hours.*
 *At the Liturgy: The Beatitudes of the Tone for 4, and of the Fathers, Ode 3 for 4, and of the Apostle, Ode 6 for 4. After the Entrance, Troparion of the Resurrection, and of the Feast, and of the Fathers, and of the Apostle; then Kontakion of the Fathers; Glory... Kontakion of the Apostle; Now and ever... Kontakion of the Ascension. Prokeimenon, Epistle, Alleluia, and Gospel of the Fathers and of the Apostle. Communion verses: "Praise the Lord...", and the other: "Their proclamation hath gone out into all the earth..."*
 
 *This rule is observed when not in a temple dedicated to John the Theologian.*
@@ -10737,9 +10737,9 @@ O Lord, stir up Thy power, and come to save us!
 *Let every breath praise the Lord.*
 
 *Tenth Resurrection Matins Gospel (John 21:1–14; Pericope 65): "At that time, Jesus showed Himself to His disciples, after that He was risen from the dead..."*[^808]
-*Then: "Having beheld the Resurrection of Christ..." Psalm 50, and the rest as customary. Canon of the Resurrection with its heirmos for 4, of the Ascension for 4, and of the Fathers for 6.*
+*Then: "Having beheld the Resurrection of Christ..." Psalm 50, and the rest as customary. Canon of the Resurrection with its irmos for 4, of the Ascension for 4, and of the Fathers for 6.*
 
-*Canon of the Resurrection, Tone 6, Ode 1. Heirmos:*
+*Canon of the Resurrection, Tone 6, Ode 1. Irmos:*
 *Traversing the deep on foot as on dry land, Israel beheld Pharaoh the pursuer drowned, and cried aloud: Let us sing unto God a song of victory!*[^809]
 
 *Troparia:*
@@ -10750,7 +10750,7 @@ In fear, death approached Thee, the Master of life, as a handmaid when commanded
 *Theotokion:*
 Having received Thine own Maker, as He Himself willed, incarnate beyond understanding from thy seedless womb, O pure Lady, thou hast truly appeared as Sovereign Mistress over creation!
 
-*Canon of the Ascension, Tone 5, Ode 1. Heirmos: Unto God the Savior...*[^810]
+*Canon of the Ascension, Tone 5, Ode 1. Irmos: Unto God the Savior...*[^810]
 *Troparion:*
 Let all of us people sing unto Christ who ascended with glory upon the shoulders of the Cherubim unto Christ who hath ascended with glory and seated Himself at the right hand of the Father: let us sing a song of victory, for He hath been glorified!
 
@@ -10761,7 +10761,7 @@ Unto God who appeared on Mount Sinai and gave the Law to Moses the God-seer, who
 *Theotokion:*
 O all-pure Mother of God, unceasingly pray unto God who took flesh from thee and departed not from the bosom of the Father, to save from every distress those whom He created!
 
-*Canon of the Holy Fathers, the acrostic whereof is: ΤΟΝ ΠΡΩΤΟΝ ΥΜΝΩ ΣΥΛΛΟΓΟΝ ΤΩΝ ΠΟΙΜΕΝΩΝ, that is: "The first assembly of shepherds I praise." Tone 6, Ode 1. Heirmos: Traversing the deep...*[^811]
+*Canon of the Holy Fathers, the acrostic whereof is: ΤΟΝ ΠΡΩΤΟΝ ΥΜΝΩ ΣΥΛΛΟΓΟΝ ΤΩΝ ΠΟΙΜΕΝΩΝ, that is: "The first assembly of shepherds I praise." Tone 6, Ode 1. Irmos: Traversing the deep...*[^811]
 
 *Troparia:*
 Praising the all-holy council of the holy Fathers, by their prayers I cry aloud within me a prophetic utterance: I beseech Thee, O Christ, preserve me! *(Twice)*
@@ -10776,7 +10776,7 @@ Pre-adorned with divine glory, the honored Virgin stands before her Son and God,
 
 *Katavasia: Unto God the Savior, who guided the people through the sea with dry feet and drowned all Pharaoh's army, unto Him alone let us sing, for He hath been glorified! Or, as in the Greek usage, Katavasia: "Covered by the divine cloud..."*[^812]
 
-*Ode 3. Canon of the Resurrection, Tone 6. Heirmos:*
+*Ode 3. Canon of the Resurrection, Tone 6. Irmos:*
 *There is none holy as Thou, O Lord my God, who hast exalted the horn of Thy faithful, O Good One, and established them upon the rock of Thy confession!*[^813]
 
 *Troparia:*
@@ -10787,7 +10787,7 @@ Death, destroyed by death, lies wretched and breathless; for unable to endure th
 *Theotokion:*
 The marvel of thy divine childbearing, O pure Lady, surpasses every order of nature; for beyond nature thou didst conceive God in thy womb, and having given birth, thou remainest ever-virgin!
 
-*Canon of the Ascension, Tone 5, Ode 3. Heirmos: By the power of the Cross...*[^814]
+*Canon of the Ascension, Tone 5, Ode 3. Irmos: By the power of the Cross...*[^814]
 *Troparia:*
 Thou didst ascend unto the Father, O Christ Giver of life, and didst exalt our race, O Lover of mankind, through Thine ineffable lovingkindness!
 
@@ -10800,7 +10800,7 @@ Human nature that had fallen into corruption Thou didst raise up, O Christ, and 
 *Theotokion:*
 Unceasingly pray, O pure Virgin, unto Him that came forth from thy womb, that those who sing of thee as Mother of God may be delivered from the delusion of the devil!
 
-*Canon of the Holy Fathers, Tone 6, Ode 3. Heirmos: There is none holy as Thou...*
+*Canon of the Holy Fathers, Tone 6, Ode 3. Irmos: There is none holy as Thou...*
 *Troparion:*
 Arius the senseless wasted the stream of healing, blaspheming against the divine generation falsely applying creation to the divine nature: and is cut down by the sharp sword of their teachings!
 
@@ -10824,7 +10824,7 @@ Today the radiant city of Nicaea summoned to itself three hundred and eighteen c
 *Now and ever... Of the Feast, Tone 4, Podoben: "Thou hast appeared today" (Я҆ви́ся дне́сь):*[^818]
 Having ascended again unto Thine own Father, O Maker of all, leave not Thy disciples as orphans, for seeing Thee carried aloft, they cried aloud, O Lover of mankind!
 
-*Ode 4. Canon of the Resurrection, Tone 6. Heirmos:*
+*Ode 4. Canon of the Resurrection, Tone 6. Irmos:*
 *Christ is my power, God and Lord, the venerable Church piously sings, crying aloud with a pure mind, keeping festival in the Lord!*[^819]
 
 *Troparia:*
@@ -10835,7 +10835,7 @@ No longer doth the serpent falsely suggest deification to me; for Christ, the Di
 *Theotokion:*
 Truly ineffable and incomprehensible to those on earth and in heaven are the mysteries of thy divinely-splendid childbearing, O ever-virgin Theotokos!
 
-*Canon of the Ascension, Tone 5, Ode 4. Heirmos: Habakkuk heard of the power of the Cross...*[^820]
+*Canon of the Ascension, Tone 5, Ode 4. Irmos: Habakkuk heard of the power of the Cross...*[^820]
 *Troparia:*
 Thou didst ascend in glory, O King of angels, having sent us the Comforter from the Father; therefore we cry aloud: Glory to Thine Ascension, O Christ!
 
@@ -10846,7 +10846,7 @@ The angelic powers cried unto the celestial ranks: "Lift up the gates for Christ
 *Theotokion:*
 A Virgin gave birth and knew not motherhood, yet is truly a Mother, and remained a Virgin: hymning her, we cry aloud: Rejoice, O Mother of God!
 
-*Canon of the Holy Fathers, Tone 6, Ode 4. Heirmos: Christ is my power...*
+*Canon of the Holy Fathers, Tone 6, Ode 4. Irmos: Christ is my power...*
 *Troparia:*
 Arius, having adulterated the Orthodox Faith with a senseless mind, was cast out from the Church by the decrees of the Fathers, as a gangrenous limb, evil-named!
 
@@ -10859,7 +10859,7 @@ Tasting of the garden showed me dead; but the Tree of Life appearing from thee, 
 
 *Katavasia: I have heard the report of the power of Thy Cross, how paradise was opened thereby, and I cried aloud: Glory to Thy power, O Lord! Or: "The King of kings..."*[^821]
 
-*Ode 5. Canon of the Resurrection, Tone 6. Heirmos: With Thy divine light, O Good One, enlighten, I pray Thee, the souls of those who rise early unto Thee with love, that they may see Thee, O Word of God, the true God, who drawest them out from the darkness of sin!*[^822]
+*Ode 5. Canon of the Resurrection, Tone 6. Irmos: With Thy divine light, O Good One, enlighten, I pray Thee, the souls of those who rise early unto Thee with love, that they may see Thee, O Word of God, the true God, who drawest them out from the darkness of sin!*[^822]
 
 *Troparia:*
 Now the Cherubim step back from me, and the flaming sword, O Master, turns its back upon me, having seen Thee, O Word of God, the true God, making a way into Paradise for the thief!
@@ -10869,7 +10869,7 @@ No longer do I fear returning to the earth, O Master Christ; for from the earth 
 *Theotokion:*
 Deliver from storms the souls of those who confess thee, O gracious Lady of the world; for we have gained thee as an invincible protectress, the true Mother of God!
 
-*Canon of the Ascension, Tone 5, Ode 5. Heirmos: Rising early we cry unto Thee, O Lord...*[^823]
+*Canon of the Ascension, Tone 5, Ode 5. Irmos: Rising early we cry unto Thee, O Lord...*[^823]
 *Troparia:*
 Having filled all things with joy, O Merciful One, Thou didst come unto the celestial powers with the flesh!
 
@@ -10880,7 +10880,7 @@ The Apostles, seeing the Savior lifted up, cried with trembling unto our King: "
 *Theotokion:*
 We hymn thee as Virgin after childbirth, O Mother of God; for thou didst bear in the flesh the Word of God unto the world!
 
-*Canon of the Holy Fathers, Tone 6, Ode 5. Heirmos: With Thy divine light, O Good One...*
+*Canon of the Holy Fathers, Tone 6, Ode 5. Irmos: With Thy divine light, O Good One...*
 *Troparia:*
 How beautiful truly are the feet of those who now proclaim Thee, O Peace of God and Wisdom surpassing understanding of all angels and men, O Christ, uniting the world with abundance of peace! *(Twice)*
 
@@ -10894,7 +10894,7 @@ O radiant lampstand, all-pure one, bearing Christ the Sun of righteousness who i
 
 *Katavasia: Rising early we cry unto Thee: Lord, save us, for Thou art our God, besides Thee we know no other! Or: "A cleansing from the fire..."*[^824]
 
-*Ode 6. Canon of the Resurrection, Tone 6. Heirmos:*
+*Ode 6. Canon of the Resurrection, Tone 6. Irmos:*
 *Beholding the sea of life surging with the tempest of temptations, I flee to Thy calm haven and cry unto Thee: Lead up my life from corruption, O Most Merciful One!*[^825]
 
 *Troparia:*
@@ -10905,7 +10905,7 @@ Adam was led down, tripped by the deceitful one, into the pit of hades; but bein
 *Theotokion:*
 All-pure Lady who didst give birth to the Helmsman and Lord for mortals: dispel the unstable and fierce tumult of my passions, and grant stillness unto my heart!
 
-*Canon of the Ascension, Tone 5, Ode 6. Heirmos: The deep encompassed me...*[^826]
+*Canon of the Ascension, Tone 5, Ode 6. Irmos: The deep encompassed me...*[^826]
 *Troparia:*
 The Apostles leaped for joy, beholding the Creator carried on high today, and in hope of the Spirit and in awe they cried: Glory to Thine ascent!
 
@@ -10916,7 +10916,7 @@ When the heavenly powers beheld Thee, our Savior, taken up to the heights with T
 *Theotokion:*
 The unburnt bush, the mountain, the living ladder, and the heavenly gate: we worthily glorify thee, O glorious Mary, the boast of the Orthodox!
 
-*Canon of the Holy Fathers, Tone 6, Ode 6. Heirmos: Beholding the sea of life...*
+*Canon of the Holy Fathers, Tone 6, Ode 6. Irmos: Beholding the sea of life...*
 *Troparia:*
 The sower of tares, who was named after madness (Arius), could in no wise hide himself from the inscrutable Providence; for having rivaled Judas, like him he burst asunder, ruptured in his bowels! *(Twice)*
 
@@ -10953,7 +10953,7 @@ Constantine the Great therefore gathered the holy Fathers in Nicaea from all ove
 
 The Council being finished, since Constantinople, which was then being built, was completed, Constantine the Great summoned all those holy men; who, having walked throughout the whole city and prayed sufficiently, decreed it to be the Queen of cities, and dedicated it to the Mother of the Word. The Emperor having commanded it, the saints departed each to his own home. But while Constantine the Great had not yet departed unto God, holding the scepter together with his son Constantius: Arius came to the Emperor, saying: "I renounce all things, and wish to be united unto the Church of God!" Having written down his blasphemies, he hung them around his neck, and as though submitting to the Council, striking them with his hand, he said he submitted thereto. And the Emperor commanded the Patriarch of Constantinople to receive Arius into communion. Alexander had then succeeded Metrophanes; knowing the evil character of the man, he did not believe him, and prayed to God to reveal unto him whether it were His will to communicate with Arius. When the time arrived wherein he was to concelebrate with him, his prayer became more fervent, beseeching his death. But Arius, on his way to the church, somewhere near the porphyry pillar of the forum, feeling his bowels burst, went into a public privy, and there ruptured, pouring out all his entrails below, suffering the rupture of Judas, being matched with the betrayer of the Word; and for tearing the Son of God away from the Father's essence, he himself was torn asunder and found dead! And thus the Church of God was delivered from that destruction. By the prayers of the three hundred and eighteen God-bearing Fathers, O Christ our God, have mercy on us! Now and ever, and unto ages of ages. Amen.[^830]
 
-*Ode 7. Canon of the Resurrection, Tone 6. Heirmos:*
+*Ode 7. Canon of the Resurrection, Tone 6. Irmos:*
 *An angel made the furnace bedewed with moisture for the holy children; but the divine command, burning the Chaldeans, persuaded the tyrant to cry: Blessed art Thou, O God of our fathers!*[^831]
 
 *Troparia:*
@@ -10963,7 +10963,7 @@ The nethermost regions clothed themselves in light at Thy descent, O Christ, and
 
 Praising the ruling and all-governing Nature, the thrice-radiant light of the Trinity, the cause of goodness and boundless grace, we cry aloud together: Blessed art Thou, O God of our fathers!
 
-*Canon of the Ascension, Tone 5, Ode 7. Heirmos: In the fiery furnace...*[^832]
+*Canon of the Ascension, Tone 5, Ode 7. Irmos: In the fiery furnace...*[^832]
 *Troparia:*
 Thou who didst ascend upon the clouds of light and hast saved the world: Blessed is the God of our fathers!
 
@@ -10976,7 +10976,7 @@ Taking our nature slain by sin, Thou didst bring it, O Savior, unto Thine own Fa
 *Theotokion:*
 Born of a Virgin, O Son, Thou didst make her the Mother of God: Blessed is the God of our fathers!
 
-*Canon of the Holy Fathers, Tone 6, Ode 7. Heirmos: The angel made the furnace bedewed...*
+*Canon of the Holy Fathers, Tone 6, Ode 7. Irmos: The angel made the furnace bedewed...*
 *Troparia:*
 Ye conquered Arius, named after frenzy, who raged fiercely and uttered unrighteous words against the Most High, being commanded to cry aloud unto the Son of God: Blessed art Thou, O God of our fathers! *(Twice)*
 
@@ -10990,7 +10990,7 @@ The furnace did not burn the three youths, prefiguring thy childbearing; for the
 
 *Katavasia: He who saved the children that sang praises in the fiery furnace: Blessed is the God of our fathers! Or: "The harmonious pipe of divine wisdom..."*[^833]
 
-*Ode 8. Canon of the Resurrection, Tone 6. Heirmos:*
+*Ode 8. Canon of the Resurrection, Tone 6. Irmos:*
 *From the flame Thou didst pour forth dew for the saints, and didst consume the sacrifice of the righteous one with water; for Thou doest all things, O Christ, whatsoever Thou willest: Thee we exalt supremely unto all ages!*[^834]
 
 *Troparia:*
@@ -11001,7 +11001,7 @@ Not leaving the heavenly vaults, and descending into hades, Thou didst raise up 
 *Theotokion:*
 From Light Thou didst conceive the Light-giving Word, and didst ineffably give birth to the Super-essential One; for the divine Spirit dwelt within thee, O Virgin: therefore we hymn Thee unto all ages!
 
-*Canon of the Ascension, Tone 5, Ode 8. Heirmos: Him who was begotten of the Father before the ages...*[^835]
+*Canon of the Ascension, Tone 5, Ode 8. Irmos: Him who was begotten of the Father before the ages...*[^835]
 *Troparia:*
 Him who descended in two natures, the Giver of life, Christ who ascended into heaven with glory and sits with the Father: ye priests praise, ye people exalt Him supremely unto the ages!
 
@@ -11012,7 +11012,7 @@ Unto Him who by His descent cast down the adversary, and taking along the captiv
 *Theotokion:*
 Thou hast appeared higher than the Cherubim, O pure Theotokos, having borne in thy womb Him who is borne by them, Whom with the bodiless powers mortals glorify unto all ages!
 
-*Canon of the Holy Fathers, Tone 6, Ode 8. Heirmos: From the flame Thou didst pour forth dew...*
+*Canon of the Holy Fathers, Tone 6, Ode 8. Irmos: From the flame Thou didst pour forth dew...*
 *Troparia:*
 Illumined by the rays of Thy Godhead, Thy close shepherds confessed Thee as the Maker of all and Lord of being: Whom we exalt supremely unto all ages!
 
@@ -11027,7 +11027,7 @@ Mystically in figures the prophets foresaw thee prophets [foresaw thee], who gav
 
 *Katavasia: Him who was begotten of the Father before the ages, the Son and God, and in these latter times became incarnate of the Virgin Mother: ye priests praise, ye people exalt Him supremely unto the ages! Or: "He that burst forth from the womb..."*[^836]
 
-*Ode 9. Canon of the Resurrection, Tone 6. Heirmos:*
+*Ode 9. Canon of the Resurrection, Tone 6. Irmos:*
 *It is not possible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O most pure one, the incarnate Word was seen by us: Whom magnifying, with the heavenly hosts we call thee blessed.*[^837]
 
 *Troparia:*
@@ -11038,7 +11038,7 @@ Having received the corruption of death, Thou didst preserve Thy body untouched 
 *Triadicon:*
 God the Father, and the co-unoriginate Son, let all us earthly ones glorify with honorable lips; and the ineffable and most glorious power of the All-Holy Spirit let us revere: for there is one almighty, undivided Trinity!
 
-*Canon of the Ascension, Tone 5, Ode 9. Heirmos: Thee who art beyond mind and word...*[^838]
+*Canon of the Ascension, Tone 5, Ode 9. Irmos: Thee who art beyond mind and word...*[^838]
 
 *Troparia:*
 Beholding Thee, the Redeemer of the world, Christ God, divinely taken up on high, the apostles magnified Thee, leaping with fear!
@@ -11052,7 +11052,7 @@ Thee who didst descend even unto the lowest parts of the earth, and didst save m
 *Theotokion:*
 Rejoice, O Mother of God, Mother of Christ God! For beholding Him whom thou didst bear being taken up today from earth with the apostles, thou didst magnify Him!
 
-*Canon of the Holy Fathers, Tone 6, Ode 9. Heirmos: It is not possible for men to see God...*
+*Canon of the Holy Fathers, Tone 6, Ode 9. Irmos: It is not possible for men to see God...*
 
 *Troparia:*
 The assembly of champions was found gathered by mighty power, the shepherds of the Spirit, theologizing the Word pre-eternal, co-unoriginate and co-enthroned with the Father: Whom now, O sacred ones, with the heavenly hosts, praise ye evermore! *(Twice)*
@@ -11160,7 +11160,7 @@ From on high unto earth didst Thou descend, O my Christ, and immediately from ea
 *After the Second Kathisma, Sessional Hymn, Tone 8, Podoben: "Of wisdom" (Премꙋ́дрости):*[^860]
 Seated upon the heavenly clouds, having left peace unto those on earth, Thou didst ascend and sit at the right hand of the Father, as being consubstantial with Him and the Spirit; for even though Thou didst appear in the flesh, yet Thou didst remain unchangeable: therefore Thou awaitest the end of the dispensation, when Thou shalt come to judge all things! O righteous Lord, spare our souls, granting remission of transgressions, as a merciful God, unto Thy servants! *Glory... Both now... the same.*
 
-*Canon of the Feast, with Heirmos, on 8; and in the Menaion, on 4. Exapostilarion of the Feast.*
+*Canon of the Feast, with Irmos, on 8; and in the Menaion, on 4. Exapostilarion of the Feast.*
 
 *At the Aposticha: Stichera, Tone 6, Podoben: "The Angelic Powers" (А҆́гг҃льскїя си́лы):*[^861]
 Having assumed me entirely, O Christ, ineffably whole, apart from sin, Thou didst unite me unto the divine nature, suffering neither confusion, nor alteration, nor division: glory to Thy fearful descent, and to Thy sufferings, and Resurrection, and Ascension, whereby our nature that had fallen of old hath been renewed!
@@ -11173,7 +11173,7 @@ With lamentation and joy, the company of Thy disciples, standing together on the
 Thou didst come unto the Mount of Olives, O Thou who hast mercy on the human race, and a cloud received Thee from the eyes of Thy disciples, who trembled indeed at the sight, but rejoiced at the expectation of the Holy Spirit: confirming them wherewith, O Savior, have mercy on us!
 
 *At the Beatitudes, the Triodion, Tone 1.*
-*Ode 1. Heirmos: Thy victorious right hand...*[^862]
+*Ode 1. Irmos: Thy victorious right hand...*[^862]
 *Troparia:*
 Thine all-glorious descent upon earth, which the angels understood not then, they now recognize as Thou ascendest into the heavens, saying: Who is this King of glory?
 
@@ -11184,7 +11184,7 @@ Placing Thine ascension upon clouds, by Thy sovereign will incomprehensibly, fro
 *Theotokion:*
 Truly hast thou surpassed the ranks of heavenly angels, O pure one, having in the flesh given birth unto the Word of the Father: Whom now pray thou earnestly, O all-immaculate one, that we be delivered from irrational deeds!
 
-*Ode 8. Heirmos: Him who in the unoriginate light of the Father...*[^863]
+*Ode 8. Irmos: Him who in the unoriginate light of the Father...*[^863]
 *Troparia:*
 Unto Him who ascended in glory unto the unoriginate radiant Father, and sent down the Holy Spirit unto the apostles: praise, bless, and exalt Him supremely unto the ages!
 
@@ -11195,7 +11195,7 @@ Sing and make melody unto the Lord, shout with fear, ye earthly creatures; for H
 *Theotokion:*
 Having without tillage brought forth the heavenly Ear of grain that nourishes the ends of the earth by divine power, fill my earthen soul that hungers for Him!
 
-*Ode 9. Heirmos: The image of thy pure childbearing...*[^864]
+*Ode 9. Irmos: The image of thy pure childbearing...*[^864]
 
 *Troparia:*
 Passion, and Crucifixion, and death didst Thou endure for us, O sinless One, and having risen in God-befitting manner, Thou didst ascend unto Thine unoriginate Father and Word: therefore we worship Thee, incomprehensible Godhead!
@@ -11256,7 +11256,7 @@ Blessed are they who have tuned themselves with the lute of virtue; for by deeds
 Today in the heavens the high powers, beholding our nature, marveled at the strange manner of the ascent: they were perplexed, saying one to another: "Who is this that is come?" Beholding their Master, they commanded the gates to be lifted up for Him: with them also let us unceasingly praise Him who with the flesh comes again thence, as God to judge all and the whole world! *Glory... Both now... Tone 5:*
 
 *At the Beatitudes, the Triodion, Tone 2.*
-*Ode 2. Heirmos: See, see that I am God...*[^875]
+*Ode 2. Irmos: See, see that I am God...*[^875]
 *Troparia:*
 Abiding with the disciples during forty days after the divine rising from the tomb, O Savior, promising to send them the divine Spirit, in such manner Thou didst ascend in glory, carried strangely upon the shoulders of the Cherubim!
 
@@ -11267,7 +11267,7 @@ Thou who makest darkness Thy hiding-place, for the bodiless nature, God who walk
 *Theotokion:*
 Untilled earth, who didst sprout the Nourisher of all, who opens His hand and by divine strength fills every living creature with favor: strengthen with the Bread of life hearts enfeebled by the surfeit of our evil transgressions!
 
-*Ode 8. Heirmos: Refusing to worship the golden image...*[^876]
+*Ode 8. Irmos: Refusing to worship the golden image...*[^876]
 *Troparia:*
 Having assumed Adam's nature and deified it, the Word ascended unto His Father, the Primal Origin of light, while all the bodiless ranks marveled and cried aloud: Praise the Lord, and exalt Him supremely unto the ages!
 
@@ -11278,7 +11278,7 @@ Praise God, shout, ye nations, and clap your hands, sing in unison: with glory C
 *Triadicon:*
 Glorify all the Father, and the co-unoriginate Son, and the Spirit, the uncreated Trinity: united in nature, yet singing Them divided in Persons, let all common creation praise the Lord, and exalt Him supremely unto the ages!
 
-*Ode 9. Heirmos: Every tongue is at a loss to praise thee as is meet...*[^877]
+*Ode 9. Irmos: Every tongue is at a loss to praise thee as is meet...*[^877]
 
 *Troparia:*
 "Who is this that now ascends with glory upon the clouds?" the highest ranks said, crying aloud unto them: "Lift up the noetic gates! He is the only God who hath united earthly things with heaven; unto Him let us bring majesty and glory with fear!"
@@ -11342,7 +11342,7 @@ Even as Thou didst send Thy Comforter Spirit from on high unto the disciples, so
 "Come, ye faithful, let us praise the Ascension..." (see fol. 344)[^889].
 
 *At the Beatitudes, the Triodion, Tone 3.*
-*Ode 3. Heirmos: Thou art the confirmation of those who flee unto Thee, O Lord...*[^890]
+*Ode 3. Irmos: Thou art the confirmation of those who flee unto Thee, O Lord...*[^890]
 *Troparia:*
 Human nature, condemned and corrupted by transgression, Thou hast raised up, O Master, higher than the angels, as Thou art compassionate!
 
@@ -11353,7 +11353,7 @@ Having ascended into the heavens, O all-good Master, Thou didst send the true Co
 *Theotokion:*
 Incarnate from thee, O pure one, came forth the Word, righting the fall of the first-fashioned through the compassion of His mercies!
 
-*Ode 8. Heirmos: In the unquenchable fire*[^891] Having accomplished by almighty power the dispensation for us, O God, Thou didst ascend while Thy disciples gazed, and cried unto Thee with fear: Bless the Lord, all ye works of the Lord![^892]
+*Ode 8. Irmos: In the unquenchable fire*[^891] Having accomplished by almighty power the dispensation for us, O God, Thou didst ascend while Thy disciples gazed, and cried unto Thee with fear: Bless the Lord, all ye works of the Lord![^892]
 
 "Ye men of Galilee, truly why look ye thus, as He ascends close unto heaven?" the angels said: "even as ye see Him, so again shall He come to judge all creation: Whom we exalt supremely unto the ages!"
 
@@ -11362,7 +11362,7 @@ Incarnate from thee, O pure one, came forth the Word, righting the fall of the f
 *Theotokion:*
 From thee the Wisdom of God built for Himself a temple, and became incarnate by ineffable descent, O Maiden who knewest not wedlock; for thou alone among all generations wast chosen to be the dwelling-place of Christ God!
 
-*Ode 9. Heirmos: A new and divine marvel...*[^893]
+*Ode 9. Irmos: A new and divine marvel...*[^893]
 
 *Troparia:*
 Ascending with glory amid shouting, as the prophet spoke of old: "The Lord and God hath gone up! Sing unto Him, ye nations, sing with faith, and praise Him with trembling, for He hath wrought unsearchable and ineffable things!"
@@ -11426,7 +11426,7 @@ Beholding Thee carried upon a cloud, with the apostles the Mother of God sings G
 "Thou didst come unto the Mount of Olives..." (see today)[^904]. *Then: "It is good to give thanks unto the Lord..." The First Hour, and the Dismissal.*
 
 *At the Beatitudes, the Triodion, Tone 4.*
-*Ode 4. Heirmos: He that sits in glory upon the throne...*[^905]
+*Ode 4. Irmos: He that sits in glory upon the throne...*[^905]
 *Troparia:*
 Inaccessible by nature, becoming accessible unto me, clothed with my nature, Thou didst enlighten all my being, and by Thine Ascension didst lead it up, far above every principality and power!
 
@@ -11435,7 +11435,7 @@ Elijah the charioteer passed into hearing, prefiguring of old Thy divine Ascensi
 While the disciples were terrified at the fearful taking up and marveled, the divine angels proclaimed: "Ye men of Galilee, as ye see, so again shall Jesus come to judge all!"
 
 *Theotokion:*
-Having renewed crushed human nature, O most pure one, which had bowed down to corruption, having incarnated God and given birth beyond nature, O unwedded Maiden, unto Him we cry: Glory to Thy power, O Lord! *Ode 8. Heirmos: The children walking Troparia:*
+Having renewed crushed human nature, O most pure one, which had bowed down to corruption, having incarnated God and given birth beyond nature, O unwedded Maiden, unto Him we cry: Glory to Thy power, O Lord! *Ode 8. Irmos: The children walking Troparia:*
 Walking upon the wings of the winds, borne upon a cloud, He is now received up into the heavens where He was before; He sends the Comforter unto the disciples, as they praise and supremely exalt Him unto the ages!
 
 Having willingly endured the Crucifixion and Burial, Thou didst rise on the third day, O almighty One, and appearing unto those that love Thee during forty days, Thou didst make them glad; then having blessed them, Thou didst ascend unto Thy Father with glory!
@@ -11445,7 +11445,7 @@ Beyond human nature and beyond word, O God-loving disciples, the Word, having as
 *Theotokion:*
 O shut Gate of God, through which the Most High alone passed, guide me unto the divine paths, and open unto me the doors of grace; for unto thee do I flee, O Virgin, the only protectress of mankind!
 
-*Ode 9. Heirmos: A stone cut without hands...*[^906]
+*Ode 9. Irmos: A stone cut without hands...*[^906]
 
 *Troparia:*
 "Until ye be clothed with power from on high," Thou didst say unto the disciples, "tarry ye gathered together; for behold, I am taken up, and I will send you the Comforter Who is co-enthroned with the Father!"
@@ -11466,7 +11466,7 @@ Spare me, O Christ, when Thou comest with glory to judge the world, dispelling t
 
 *At the Beatitudes, the Triodion, Tone 6.*
 
-*Ode 5. Heirmos: Rising early unto Thee...*[^909]
+*Ode 5. Irmos: Rising early unto Thee...*[^909]
 
 *Troparia:*
 Having overthrown the dominion of death by divine power, Thou didst rise on the third day, O my Christ, and didst ascend with glory unto the heavenly places, while Thy disciples sang praises unto Thee as God and Lover of mankind!
@@ -11479,7 +11479,7 @@ Clothed in human nature, having renewed the corrupted, O Word, for the sake of b
 
 *Theotokion:*
 
-*Ode 8. Heirmos: According to the Father's law...*[^910]
+*Ode 8. Irmos: According to the Father's law...*[^910]
 Having united the separated by Thy tender mercy, O Word all-good, striking down the adversary by the suffering of Thy flesh, Thou didst ascend in glory unto the Father Whom Thou didst never leave, while the disciples watched: therefore with them we bless and supremely exalt Thee unto the ages!
 
 Having had mercy, O Savior, upon those whom Thou didst love, rescuing them from the malicious slander of the enemy, Thou didst ascend from the Mount of Olives, O Master, while Thy disciples looked on and marveled how a cloud received Thee in the flesh, like a Cherubic throne: therefore with them we bless and supremely exalt Thee unto the ages!
@@ -11489,7 +11489,7 @@ Having had mercy, O Savior, upon those whom Thou didst love, rescuing them from 
 *Theotokion:*
 Beyond the laws of nature, O Virgin, having given birth unto the Lawgiver, Who put on the renewal of the law and bestowed the brightness of grace: therefore, O pure one, free me who am now sorely overcome by the law of sin, that I may sing: "Praise the Lord, all ye works, and supremely exalt Him unto the ages!"
 
-*Ode 9. Heirmos: Every tongue is at a loss...*[^911]
+*Ode 9. Irmos: Every tongue is at a loss...*[^911]
 
 *Troparia:*
 Having had mercy on cast-off and afflicted human nature, O Thou Who alone art merciful and loving of mankind in grace, Thou didst take upon Thyself human flesh, and by Thy mighty suffering as Savior didst ascend, O Christ, on high unto the Father, having filled all things with glory!
@@ -11586,9 +11586,9 @@ Give rest, O our Savior, with the righteous unto Thy servants, and settle them i
 *Glory... Both now... Theotokion:*
 O Christ God, Who didst shine forth unto the world from the Virgin, and through her hast shown us to be sons of light, have mercy on us!
 
-*Then the Reading from the same homily. Psalm 50 [LXX Ps. 50]. Then we sing the Stichology... Canon to the Saint of the Temple with its Heirmos on 6; and the present Canon on 8, the composition of our venerable father Sir Theodore the Studite, Tone 8.*
+*Then the Reading from the same homily. Psalm 50 [LXX Ps. 50]. Then we sing the Stichology... Canon to the Saint of the Temple with its Irmos on 6; and the present Canon on 8, the composition of our venerable father Sir Theodore the Studite, Tone 8.*
 
-*Ode 1. Heirmos: Let us send up a song, ye people, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying: Let us sing unto Thee, the only Master!*[^922]
+*Ode 1. Irmos: Let us send up a song, ye people, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying: Let us sing unto Thee, the only Master!*[^922]
 *Refrain: Give rest, O Lord, to the souls of Thy departed servants.*
 
 *Troparia:*
@@ -11610,7 +11610,7 @@ Truly thou hast been shown to be a heaven upon earth, greater than the heaven on
 
 *Katavasia: "Let us send up a song..."*
 
-*Ode 2. With this Heirmos on 8. If in the Psalter we do not sing this ode, we say the rest. Heirmos: See, see that I am your God, born before the ages of the Father, and in these latter days incarnate without man of the Virgin, and having destroyed the sin of our forefather Adam, as Lover of mankind!*[^923]
+*Ode 2. With this Irmos on 8. If in the Psalter we do not sing this ode, we say the rest. Irmos: See, see that I am your God, born before the ages of the Father, and in these latter days incarnate without man of the Virgin, and having destroyed the sin of our forefather Adam, as Lover of mankind!*[^923]
 
 *Troparia:*
 "See, see that I am your God," Who by righteous judgment of old set the boundaries of life, receiving into incorruption from corruption all who have fallen asleep in the hope of everlasting resurrection!
@@ -11629,7 +11629,7 @@ O ineffable wonder of thy childbearing, O Virgin Mother! How dost thou give birt
 
 *Katavasia: "See, see..."*
 
-*Ode 3. Heirmos: O Word of God, Who with Thine hand didst establish the heavens in the light of Thy true knowledge: establish also the hearts of us that place our hope in Thee!*[^924]
+*Ode 3. Irmos: O Word of God, Who with Thine hand didst establish the heavens in the light of Thy true knowledge: establish also the hearts of us that place our hope in Thee!*[^924]
 
 *Troparia:*
 Account those who have completed the course of life in pious glory worthy, O God, to be clothed with the crown of the righteous, and to enjoy heavenly blessings!
@@ -11656,7 +11656,7 @@ Show thy speedy protection, help, and mercy upon thy servants, and calm the wave
 
 *And the Reading.*
 
-*Ode 4. Heirmos: Looking from the mountain overshadowed, O Word, the Prophet foresaw in divine vision that from the alone Mother of God Thou wouldst become incarnate, and with trembling he glorified Thy power!*[^926]
+*Ode 4. Irmos: Looking from the mountain overshadowed, O Word, the Prophet foresaw in divine vision that from the alone Mother of God Thou wouldst become incarnate, and with trembling he glorified Thy power!*[^926]
 
 *Troparia:*
 Fathers and forefathers, grandfathers and great-grandfathers, from the first even unto the last who died in the lawful covenant and in the right faith: remember them all, O our Savior!
@@ -11673,7 +11673,7 @@ Wondrously as one and three-radiant, in each Person indivisibly: for the Father,
 *Theotokion:*
 Direct us by thy prayers, steering those assailed by the tempest of sin into saving havens, O Mother of God, delivering us from every distress!
 
-*Ode 5. Heirmos: Early in the morning my spirit seeks Thee, O God, for Thy commandments are light at Thy Coming: in them therefore enlighten our mind, O Master, and guide us upon the paths of life!*[^927]
+*Ode 5. Irmos: Early in the morning my spirit seeks Thee, O God, for Thy commandments are light at Thy Coming: in them therefore enlighten our mind, O Master, and guide us upon the paths of life!*[^927]
 
 *Troparia:*
 Making commemoration today of each of the dead who have lived piously from the ages, O Lord, we earnestly cry unto Thee: Give rest unto all with Thy saints!
@@ -11690,7 +11690,7 @@ Co-enthroned, unoriginate Unity, unique division, possessing one nature in three
 *Theotokion:*
 More honorable than the fiery-visaged Seraphim hast thou been shown to be, O pure one, having borne the inaccessible Jesus the Savior, Who by incarnation deified the commingling of earthborn mortals!
 
-*Ode 6. Heirmos: Held fast by many transgressions and falling down before Thy compassions, receive me as the Prophet, O Lord, and save me, O Lover of mankind!*[^928]
+*Ode 6. Irmos: Held fast by many transgressions and falling down before Thy compassions, receive me as the Prophet, O Lord, and save me, O Lover of mankind!*[^928]
 
 *Troparia:*
 Having loosed the pains of death by Thy suffering, O Prince of Life, our God: give rest unto Thy servants who have fallen asleep from the ages!
@@ -11715,7 +11715,7 @@ Settle in the tabernacles of the elect those who have been translated from among
 *Ikos:*
 Thou alone art immortal, Who didst fashion and make man; for we mortals were formed from the earth, and unto the same earth shall we return, as Thou didst command, Who didst fashion me and say unto me: "Dust thou art, and unto dust shalt thou return," whither all we mortals go, making our funeral weeping a song: Alleluia!
 
-*Ode 7. Heirmos: In the beginning Who didst lay the foundations of the earth, and didst establish the heavens by Thy word: blessed art Thou unto the ages, O Lord God of our fathers!*[^930]
+*Ode 7. Irmos: In the beginning Who didst lay the foundations of the earth, and didst establish the heavens by Thy word: blessed art Thou unto the ages, O Lord God of our fathers!*[^930]
 
 *Troparia:*
 Making commemoration of those who have departed from the ages in piety, we cry aloud: Blessed art Thou unto the ages, O Lord God of our fathers!
@@ -11734,7 +11734,7 @@ As by three suns let the Godhead of the one Light in three Hypostases be hymned:
 *Both now... Theotokion:*
 With one accord we sing unto thee the song of David, calling thee the Mountain of God, O Virgin, in which the Word dwelt in the flesh, deifying us spiritually within Himself!
 
-*Ode 8. Heirmos: Him Who was glorified on the holy mountain, and in the bush revealed the mystery of the Ever-Virgin by fire unto Moses: praise the Lord, and supremely exalt Him unto all the ages!*[^931]
+*Ode 8. Irmos: Him Who was glorified on the holy mountain, and in the bush revealed the mystery of the Ever-Virgin by fire unto Moses: praise the Lord, and supremely exalt Him unto all the ages!*[^931]
 
 *Troparia:*
 Having shattered first the shadow of death, shining forth like the Sun from the tomb: make all who have died in faith sons of Thy resurrection, O Lord of glory, unto the ages!
@@ -11751,9 +11751,9 @@ I hymn Thee as Unity in essence, and I honor Thee as three Persons: Father, Son,
 *Theotokion:*
 A stream of living water and a sealed fountain hast thou been shown to be, O Virgin Mother of God: for having given birth unto the Lord without man, thou waterest the faithful with the water of immortality unto all the ages!
 
-*We praise, we bless... Heirmos: "Him Who was glorified on the holy mountain..."*
+*We praise, we bless... Irmos: "Him Who was glorified on the holy mountain..."*
 
-*Ode 9. Heirmos: The childbearing of the Ever-Virgin, manifested of old on the mountain unto the Lawgiver by fire and the bush, for the salvation of us the faithful, we magnify with unceasing hymns!*[^932]
+*Ode 9. Irmos: The childbearing of the Ever-Virgin, manifested of old on the mountain unto the Lawgiver by fire and the bush, for the salvation of us the faithful, we magnify with unceasing hymns!*[^932]
 
 *Troparia:*
 Where the dwelling of those that rejoice is, of Thy saints, O Lord: account worthy all who have fallen asleep from the ages in faith and in hope to rejoice!
@@ -11923,9 +11923,9 @@ The lovers of Zion were filled with joy, and they who before were fearful receiv
 
 *Gradual: 1st Antiphon of Tone 4: "From my youth..." Prokeimenon, Tone 4: "Thy good Spirit shall lead me in the land of uprightness [LXX Ps. 142:10].*[^956] *Verse: Hear my prayer, O Lord, give ear unto my supplication [LXX Ps. 142:1]. Let every breath praise the Lord. The Gospel from John, Pericope 65 [John 20:19–23]:*[^957] *On the same day at evening... End: whose soever sins ye retain, they are retained. "Having seen the Resurrection of Christ..." is not said. The kissing of the Gospel according to custom. Psalm 50. Then: Glory... Through the prayers of the holy apostles... Both now... Through the prayers of the all-pure Theotokos... Sticheron, Tone 6: "O Heavenly King..."*
 
-*Canons of the Feast: two Canons. The Heirmoi of both Canons twice, the Troparia on 12; and after each Ode, one Choir sings the 1st Heirmos, and the other Choir the 2nd Heirmos.*
+*Canons of the Feast: two Canons. The Irmoi of both Canons twice, the Troparia on 12; and after each Ode, one Choir sings the 1st Irmos, and the other Choir the 2nd Irmos.*
 
-*Canon 1, Composition of Lord Cosmas the Monk,*[^958] *bearing the acrostic: PENTECOSTEN HEORTAZOMEN, which is: "Let us celebrate Pentecost." Tone 4, Ode 1. Heirmos:*
+*Canon 1, Composition of Lord Cosmas the Monk,*[^958] *bearing the acrostic: PENTECOSTEN HEORTAZOMEN, which is: "Let us celebrate Pentecost." Tone 4, Ode 1. Irmos:*
 He who overwhelmed Pharaoh and his chariots in the sea, shattering wars with a high arm: let us sing unto Him, for He is glorified!
 
 *Troparion:*
@@ -11934,7 +11934,7 @@ In deed, as of old Thou didst promise unto the disciples, Thou hast sent the Com
 *Troparion:*
 That which was proclaimed of old in the Law and the Prophets is fulfilled: for the grace of the divine Spirit has this day been poured out upon all the faithful!
 
-*Another Canon, Iambic, Composition of Lord John of Damascus,*[^959] *Tone 4, Ode 1. Heirmos:*
+*Another Canon, Iambic, Composition of Lord John of Damascus,*[^959] *Tone 4, Ode 1. Irmos:*
 Covered by divine darkness, the slow of tongue proclaimed the God-written Law; for having shaken off the mire from the eye of the mind, he beholds Him Who is, and is instructed in the knowledge of the Spirit, honoring Him with divine songs!
 
 *Troparion:*
@@ -11943,13 +11943,13 @@ The pure and venerable lips said: There shall be no separation for you, O friend
 *Troparion:*
 Having passed the boundary, the most true Word quietly completes the heart: for having finished the work, Christ gladdened His friends, granting the Spirit with a rushing breath and fiery tongues, as He promised!
 
-*Ode 3. Heirmos:*[^960]
+*Ode 3. Irmos:*[^960]
 Thou saidst unto the disciples, O Christ: Tarry ye in Jerusalem, until ye be clothed with power from on high; and I will send another Paraclete like unto Myself, My Spirit and the Father's, wherein ye shall be established!
 
 *Troparion:*
 The power of the divine Spirit having come, united in one concord the voices that of old were wickedly divided, divinely instructing the faithful in the knowledge of the Trinity, wherein we are established!
 
-*Another Heirmos [Second Canon]:*
+*Another Irmos [Second Canon]:*
 Prayer of the prophetess Hannah of old loosed the bonds of a childless womb and the reproach of barrenness, bearing a contrite spirit unto the Mighty One and God of knowledge![^961]
 
 *Troparion:*
@@ -11961,7 +11961,7 @@ Proceeding from the unbegotten Light was the all-powerful shining Light: Who now
 *Hypakoe, Tone 8:*[^962]
 The midpoint of the feast and the final feast, O ye faithful, let us celebrate radiantly: this is Pentecost, the fulfillment of the promise and of the ancient law! For on this day the Comforter's fire came down upon earth as in a vision of tongues, and enlightened the disciples, and revealed them as initiates of heavenly mysteries! The Comforter's Light is come and has enlightened the world! *Glory... Both now... the same.*
 
-*Ode 4. Heirmos:*[^963]
+*Ode 4. Irmos:*[^963]
 Perceiving Thy final coming, O Christ, the prophet cried aloud: I have heard Thy power, O Lord, that Thou art come to save all Thine anointed ones!
 
 *Troparion:*
@@ -11970,7 +11970,7 @@ He Who spake in the prophets, and was proclaimed of old in the Law unto the impe
 *Troparion:*
 Bearing the token of Divinity, the Spirit was divided unto the apostles in fire, and appeared in strange tongues, as the divine Power of the Father coming forth, sovereign in authority!
 
-*Another Heirmos [Second Canon]:*[^964]
+*Another Irmos [Second Canon]:*[^964]
 O King of kings, only Word proceeding from the only unoriginate Father: as Benefactor Thou hast truly sent unto the apostles Thy Spirit of equal might, as they sing: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -11982,13 +11982,13 @@ All knees bend unto the Comforter, and unto the Son of the Father, and unto the 
 *Troparion:*
 Let all be filled with the most divine Spirit, as many as are ministers of the tri-hypostatic Essence: for Christ accomplishes above nature as Benefactor, and forms anew unto salvation, manifesting the grace of the Spirit!
 
-*Ode 5. Heirmos:*[^965]
+*Ode 5. Irmos:*[^965]
 Conceived in the womb of the prophets through fear of Thee, O Lord, and brought forth upon earth, the Spirit of salvation creates clean hearts in the apostles, and in the faithful is renewed upright; for Thy commandments are light and peace!
 
 *Troparion:*
 This power that is come this day: the good Spirit, the Spirit of the wisdom of God, the Spirit proceeding from the Father and revealed unto us the faithful through the Son, is the Bestower in Whom the holiness of nature is planted and beheld!
 
-*Another Heirmos [Second Canon]:*[^966]
+*Another Irmos [Second Canon]:*[^966]
 Receive the fire-breathing dew of the Spirit as redemption and cleansing from sins, O radiant children of the Church! For now from Zion the Law has gone forth, the fiery grace of the Spirit in tongues!
 
 *Troparion:*
@@ -11997,12 +11997,12 @@ Even as He willed sovereignly, the unmastered Spirit descends from the Father, m
 *Troparion:*
 That He might heal the thoughts of sins, God the unoriginate Word prepared the apostolic company as a most pure house, wherein now the consubstantial and essential Spirit comes to dwell!
 
-*Ode 6. Heirmos:*[^967]
+*Ode 6. Irmos:*[^967]
 Swimming in the tempest of worldly cares, and sinking with my fellow-sailors under sins, and cast out unto the soul-destroying beast: like Jonah, O Christ, I cry unto Thee: Lead me up from the death-bearing deep!
 
 Thou didst richly pour out of Thy Spirit upon all flesh, as Thou saidst, and all things were filled with Thy knowledge, O Lord: for from the Father the Son was incorruptibly begotten, and the undivided Spirit proceeded!
 
-*Another Heirmos [Second Canon]:*[^968]
+*Another Irmos [Second Canon]:*[^968]
 O Master Christ, Thou hast caused cleansing and salvation to dawn unto us from the Virgin, that like as from the belly of the sea beast Thou didst snatch the prophet Jonah, Thou mightest deliver Adam who had fallen with his whole race!
 
 *Troparion:*
@@ -12032,7 +12032,7 @@ Be it known that among the Hebrews there were three feasts: Passover, Pentecost,
 
 David also seems to have written concerning the winepresses in the Psalms: and that feast was a type of our resurrection from the dead, when our bodily tabernacles having been dissolved and fashioned anew, we shall receive the fruits of our labors, celebrating in everlasting tabernacles! And it is meet to know that on that day when Pentecost was fulfilled, the Holy Spirit came upon the disciples: and the holy Fathers themselves determined to separate the feasts, because of the majesty of the all-holy and life-creating Spirit, seeing that He is One of the holy and life-originating Trinity; therefore we also shall declare on the morrow how the Holy Spirit came. Through the prayers of the holy apostles, O Christ God, have mercy upon us, now and ever, and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:*[^971]
+*Ode 7. Irmos:*[^971]
 Cast into the fiery furnace, the venerable youths turned the flame into dew, singing thus in praise: Blessed art Thou, O Lord, the God of our fathers!
 
 *Troparion:*
@@ -12041,7 +12041,7 @@ While the apostles proclaimed the divine wonders, the operation of the Spirit wa
 *Troparion:*
 Orthodoxly we theologize the undivided Essence: God the unoriginate Father, and the Word and Spirit of the same authority, crying: Blessed art Thou, O God of our fathers!
 
-*Another Heirmos [Second Canon]:*[^972]
+*Another Irmos [Second Canon]:*[^972]
 The harmonious melody of musical instruments sounded to honor the lifeless golden image; but the light-bearing grace of the Comforter inspires us to cry: O only Trinity, equal in might and unoriginate, blessed art Thou!
 
 *Troparion:*
@@ -12053,7 +12053,7 @@ The divine Joel thundered forth the divine teaching of the vision of the supreme
 *Troparion:*
 The third hour divided the grace in appearance, that we might honor the three hypostases in simplicity of authority: but now on this one day of the Lord, blessed is the Son, the Father, and the Spirit!
 
-*Ode 8. Heirmos:*[^973]
+*Ode 8. Irmos:*[^973]
 The bush that shared communion with God without being burned in Sinai showed God unto Moses slow of tongue and halting in speech; and the zeal of God showed forth the three youths unconsumed by fire as singers: Praise the Lord, all ye works of the Lord, and exalt Him above all forever!
 
 *Troparion:*
@@ -12062,7 +12062,7 @@ At the life-bearing, rushing, sonorous breath of the mighty Spirit from on high,
 *Troparion:*
 Ascending as unto the untouchable mountain, not fearing the terrible fire, come and let us stand upon Mount Zion, in the city of the living God, rejoicing now with the Spirit-bearing disciples: Praise the Lord, all ye works of the Lord, and exalt Him above all forever!
 
-*Another Heirmos [Second Canon]:*[^974]
+*Another Irmos [Second Canon]:*[^974]
 The thrice-radiant image of the Godhead looses bonds and refreshes the flame: the youths sing praise, and all created nature blesses the only Savior and Creator as Benefactor!
 
 *Troparion:*
@@ -12074,7 +12074,7 @@ Savingly sovereign alone, being Light self-bestowing and the Giver of light, Tho
 *Troparion:*
 The Spirit-filled lips of the prophet sang of Thy bodily coming with the King, and the Spirit proceeding from the Father's bosom, uncreated, creative, co-enthroned with Thee, honored by the faithful of one doctrine!
 
-*"More honorable than the Cherubim..." is not sung. Ode 9. Heirmos: Not having known corruption Ode 9. Heirmos:*[^975]
+*"More honorable than the Cherubim..." is not sung. Ode 9. Irmos: Not having known corruption Ode 9. Irmos:*[^975]
 Not having known corruption through experience of birth, yet lending flesh unto the all-wise Word: O unwedded Mother, Virgin Theotokos, receptacle of the Uncontainable, dwelling-place of Thine illimitable Maker, Thee do we magnify!
 
 *Troparion:*
@@ -12083,7 +12083,7 @@ Carried rejoicing on the burning fiery chariot of old, the fire-breathing zealot
 *Troparion:*
 Contrary to the law of nature, a strange thing was heard from the disciples: for when one voice spake by the grace of the Spirit, peoples, tribes, and nations heard in different ways the marvelous works of God, being instructed in the knowledge of the Trinity!
 
-*Another Heirmos [Second Canon]:*[^976]
+*Another Irmos [Second Canon]:*[^976]
 Rejoice, O Queen, glory of mothers and virgins! For every eloquent and God-inspired mouth cannot oratorically hymn Thee worthily: every mind is confounded in comprehending Thy childbearing; therefore with one voice we glorify Thee!
 
 *Troparion:*
@@ -12092,7 +12092,7 @@ It was meet to praise the naturally life-bearing Maiden: for she alone concealed
 *Troparion:*
 As many as have been breathed upon by the God-flowing grace, shining, sparkling, changed with a strange and most comely change, having recognized the indivisible wisdom of equal power, we glorify the thrice-radiant Essence!
 
-*Then the Katavasia: both Heirmoi together.*
+*Then the Katavasia: both Irmoi together.*
 
 *Exapostilarion, Podoben: "He that adorned the heavens with stars" (Не́бо ѕвѣ́здами):*[^977]
 O all-holy Spirit, proceeding from the Father, and through the Son having come unto the unlettered disciples: save and have mercy upon all who have known Thee as God! *(Twice).*
@@ -12356,7 +12356,7 @@ Now are the apostles of Christ clothed with power from on high: for the Comforte
 
 *ON THE SAME PENTECOST SUNDAY. AT COMPLINE.*  
 *We sing the Canon to the Holy Spirit. The composition of Theophanes. Tone 4.*[^1008]  
-*Ode 1. Heirmos:*[^1009]  
+*Ode 1. Irmos:*[^1009]  
 Israel, having escaped the slavery of the people, traversed the impassable sea as dry land; and beholding the enemy drowned, sings a hymn unto God the Benefactor, Who works wonders with a high arm, for He has been glorified!
 
 *Troparion:*  
@@ -12372,7 +12372,7 @@ O Fountain of life, Who art found to be a stream of divine grace, O Holy Spirit 
 *Both now... Theotokion:*  
 Thou wast indeed the temple of God by the descent of the Spirit, by Whose creative power He granted strength unto Thy childbearing, O full of grace. Rejoice, O thou who gavest birth in the flesh unto the unoriginate Word!
 
-*Ode 3. Heirmos:*[^1010]  
+*Ode 3. Irmos:*[^1010]  
 Unto the Son begotten incorruptibly of the Father before the ages, and in these latter times incarnate of the Virgin without seed, unto Christ God let us cry aloud: Thou Who hast exalted our horn, holy art Thou, O Lord!
 
 *Troparion:*  
@@ -12388,7 +12388,7 @@ The one Goodness and Godhead, one Power, one Beginning, and one Kingdom of the H
 *Both now... Theotokion:*  
 O chariot-bearing and radiant Habitation, all-pure One, thou wast higher than the Cherubim, having borne God upon thine arms: therefore with one voice we hymn thee, O pure One: Rejoice, all-blessed Maiden!
 
-*Ode 4. Heirmos:*[^1011]  
+*Ode 4. Irmos:*[^1011]  
 A rod from the root of Jesse, and a blossom from it, O Christ, Thou hast budded forth from the Virgin; from the mountain overshadowed and densely forested Thou art come, incarnate from an unwedded Mother, O immaterial God: glory to Thy power, O Lord!
 
 *Troparion:*  
@@ -12404,7 +12404,7 @@ The depths of the future did the All-Holy Spirit teach through the tongues of th
 *Both now... Theotokion:*  
 We call thee the Gate of the noetic Light, O Mother of God, through which Christ entered unto us, fair in the divine beauty of Godhead in the flesh; covered with that garment, He Who was invisible as God has now become visible like unto us!
 
-*Ode 5. Heirmos:*[^1012]  
+*Ode 5. Irmos:*[^1012]  
 Being the God of peace and the Father of bounties, Thou hast sent unto us the Angel of Thy great counsel, granting peace: therefore, guided unto the light of the knowledge of God, watching early out of the night, we glorify Thee, O Lover of mankind!
 
 *Troparion:*  
@@ -12420,7 +12420,7 @@ Of old He Who inscribed the Law for Moses clearly sets forth the commandments of
 *Both now... Theotokion:*  
 Thou hast annulled the curse of Eve, the mother of all, by thy childbearing, O Virgin, having shone forth Christ as a blessing unto the world: therefore rejoicing with lips and disposition, confessing thee truly as the Theotokos, we bless thee!
 
-*Ode 6. Heirmos:*[^1013]  
+*Ode 6. Irmos:*[^1013]  
 The sea monster spewed out Jonah unharmed from its belly as an infant, just as it had received him; and the Word, having dwelt in the Virgin and taken flesh, came forth preserving her incorrupt: for He Who suffered no corruption Himself preserved her who bare Him uninjured!
 
 *Troparion:*  
@@ -12436,7 +12436,7 @@ Save, O Comforter, those who faithfully hymn Thy divine coming, Who proceedest t
 *Both now... Theotokion:*  
 The abyss of prophecies mystically taught concerning thee, foreseeing the mystery of the ineffable and divine incarnation of God the Word, proclaimed thee as Virgin Mother: for thou hast revealed the truest and ancient Light!
 
-*Ode 7. Heirmos:*[^1014]  
+*Ode 7. Irmos:*[^1014]  
 The Children nurtured in piety, disregarding the ungodly command, feared not the threat of fire; but standing in the midst of the flame, they sang: Blessed art Thou, O God of our fathers!
 
 *Troparion:*  
@@ -12454,7 +12454,7 @@ At the breath of the Holy Spirit carried from on high, the apostles of Christ pr
 *Both now... Theotokion:*  
 The three Children in the furnace prefigured the image of thy childbearing: for as they remained unconsumed by the fire, so wast thou preserved pure, having received in thy womb the unendurable Fire, the blessed God of our fathers!
 
-*Ode 8. Heirmos:*[^1015]  
+*Ode 8. Irmos:*[^1015]  
 The prefigured image of a supernatural wonder: for the furnace burned not the youths whom it received. So neither did the Fire of the Godhead burn the Virgin's womb into which it entered: therefore let us sing: Let all creation bless the Lord, and exalt Him above all unto the ages!
 
 *Troparion:*  
@@ -12470,7 +12470,7 @@ True and life-creating is the Spirit, self-moved, self-governing, distributing t
 *Both now... Theotokion:*  
 Who marvels not at the exceeding multitude of Thy compassions, O unoriginate Word? For for our sake, being rich, Thou didst become poor, and didst dwell in the womb of the holy Virgin: therefore singing, we cry: Let all creation bless the Lord, and exalt Him above all unto the ages!
 
-*Ode 9. Heirmos:*[^1016]  
+*Ode 9. Irmos:*[^1016]  
 Rejoice, virgin glory! Rejoice, all-pure Mother: whom all creation magnifies with divine hymns!
 
 *Troparion:*  
@@ -12499,7 +12499,7 @@ We sing and hymn, glorify and honor, together with the Father and the Son, the A
 *After the 2nd Kathisma, Sessional Hymn, Tone 8, Podoben: "That which was commanded mystically" (Повелѣ́нное та́йно):*  
 After Thy Resurrection from the tomb, O Christ, and Thy divine Ascension unto heavenly heights, Thou didst show Thy glory from on high unto the beholders of God, renewing an upright Spirit in the apostles: whence, as a musical instrument, with a divine lute, they clearly proclaimed unto all the mystery of Thy dispensation and providence, O Savior. *Glory... Both now... the same.*
 
-*Then, both Canons of the Feast: of Tone 7, with Heirmos, to 8; and of Tone 4, with Heirmos, to 6. Katavasia: Covered by the divine... both choirs together. After Ode 3, Sessional Hymn of the Feast. After Ode 6, Kontakion and Ikos of the Feast.*
+*Then, both Canons of the Feast: of Tone 7, with Irmos, to 8; and of Tone 4, with Irmos, to 6. Katavasia: Covered by the divine... both choirs together. After Ode 3, Sessional Hymn of the Feast. After Ode 6, Kontakion and Ikos of the Feast.*
 
 *Synaxarion on Monday after Pentecost, of the Holy Spirit:*[^1019]
 
@@ -12538,11 +12538,11 @@ Once the tongues were confounded... (see fol. 384)[^1022]
 
 *Then, the Great Doxology. Troparion of the Feast. Litany, and Dismissal. And the First Hour.*
 
-*At the Liturgy, the Beatitudes from the Canon of the Feast, Odes 3 and 6.*[^1023] *Introit: Be Thou exalted, O Lord, in Thy strength; we will sing and praise Thy mighty acts. Troparion: Blessed art Thou, O Christ our God... Glory... Both now... Kontakion: When the Most High came down... Trisagion. Prokimenon, Tone 6: Save, O Lord, Thy people, and bless Thine inheritance. Verse: Unto Thee, O Lord, will I cry, O my God. Epistle to the Ephesians, pericope 229 [Eph. 5:8b–19].*
+*At the Liturgy, the Beatitudes from the Canon of the Feast, Odes 3 and 6.*[^1023] *Introit: Be Thou exalted, O Lord, in Thy strength; we will sing and praise Thy mighty acts. Troparion: Blessed art Thou, O Christ our God... Glory... Both now... Kontakion: When the Most High came down... Trisagion. Prokeimenon, Tone 6: Save, O Lord, Thy people, and bless Thine inheritance. Verse: Unto Thee, O Lord, will I cry, O my God. Epistle to the Ephesians, pericope 229 [Eph. 5:8b–19].*
 
 ...*Brethren, walk as children of light... Alleluia, Tone 2: Have mercy on me, O God, according to Thy great mercy. Verse: Cast me not away from Thy presence, and take not Thy Holy Spirit from me. Gospel according to Matthew, pericope 75 [Matt. 18:10–20]: The Lord said: Take heed that ye despise not one of these little ones... Communion Verse: Thy good Spirit shall lead me in the land of uprightness.*
 
-*It is fitting to know that throughout this entire week, at Vespers, the Stichera of the Feast are sung first at "Lord, I have cried"; then 3 from the Menaion for the saint of the day; Glory... Both now... the Idiomelon of the Feast; at the Aposticha, the Stichera of the Feast with their own verses. For the Oktoechos (that is, the Eight Tones) is not sung. At Matins, we sing the Canon, alternating both authors to 6, and repeating the Heirmoi, so that there may be 8 in all; and for the saint of the day to 4, until Friday. On Friday at Vespers there is the usual order of the Feast; likewise at Matins on Saturday, and the Apodosis of the Feast takes place, as thou shalt see in order.*
+*It is fitting to know that throughout this entire week, at Vespers, the Stichera of the Feast are sung first at "Lord, I have cried"; then 3 from the Menaion for the saint of the day; Glory... Both now... the Idiomelon of the Feast; at the Aposticha, the Stichera of the Feast with their own verses. For the Oktoechos (that is, the Eight Tones) is not sung. At Matins, we sing the Canon, alternating both authors to 6, and repeating the Irmoi, so that there may be 8 in all; and for the saint of the day to 4, until Friday. On Friday at Vespers there is the usual order of the Feast; likewise at Matins on Saturday, and the Apodosis of the Feast takes place, as thou shalt see in order.*
 
 *On the same Monday, in the evening, at "Lord, I have cried", we set 6 verses, and sing 3 of the Feast, and 3 from the Menaion.*
 
@@ -12582,7 +12582,7 @@ Ordering, hymning together, glorifying together, and honoring together the Holy 
 *After the 2nd Kathisma, Sessional Hymn, Tone 4, Podoben: "Speedily anticipate" (Ско́ро предвари́):*  
 As Thou didst promise sovereignly, distributing unto Christ's apostles, Thou didst unite into one harmony of faith in the uncreated Trinity, by different tongues the division of tongues: but [show] Thy magnificent deeds in us, O good Lover of mankind, we pray Thee. *Glory... Both now... the same.*
 
-*Canon of the Feast: Tone 7, to 6, and Heirmos twice, so that there may be 8 in all; and of the Menaion for the Saint, to 4. After Ode 3, Sessional Hymn of the Feast, twice.*
+*Canon of the Feast: Tone 7, to 6, and Irmos twice, so that there may be 8 in all; and of the Menaion for the Saint, to 4. After Ode 3, Sessional Hymn of the Feast, twice.*
 
 *At the Aposticha, Stichera, Tone 6, Podoben: "Having risen on the third day" (Тридне́вно воскре́слъ е҆сѝ):*  
 The Holy Spirit, Light proceeding from Light, came upon earth in fiery tongues, to consume sins, for those who worship in faith the Tri-hypostatic Godhead.
@@ -12599,7 +12599,7 @@ Renewing with foreign tongues... (at the Litiya, fol. 386)[^1026]
 *Then, the First Hour, and the Dismissal.*
 
 *On the same Tuesday, at the Beatitudes, Refrains:*  
-*Tone 2, Ode 2 Heirmos: True is God...*  
+*Tone 2, Ode 2 Irmos: True is God...*  
 *Troparion:*  
 O upright Spirit, guide onto the upright paths those who theologize Thee!
 
@@ -12615,7 +12615,7 @@ God, true Son and Benefactor, O Comforter, save those who sing unto Thee!
 *Both now... Theotokion:*  
 Thou hast given birth, O Virgin Mother, unto true God for our salvation: Him do thou entreat for us all!
 
-*Ode 8. Heirmos: In the furnace of fire...*  
+*Ode 8. Irmos: In the furnace of fire...*  
 *Troparion:*  
 Unto the all-wise disciples gathered in the Upper Room, tongues were suddenly seen being divided, as if fiery, and the sound of a violent wind was heard, as they exalted Christ above all unto the ages!
 
@@ -12628,7 +12628,7 @@ The Fountain of gifts, the Bestower of good things, the Spirit Comforter having 
 *Both now... Theotokion:*  
 Unto Him Who rests indivisibly together in the bosom of the Father, having taken up His dwelling in thy mortal womb, O honored Virgin Bride of God, we sing and exalt Him above all unto the ages!
 
-*Ode 4. Heirmos: He Who from God is God the Word...*  
+*Ode 4. Irmos: He Who from God is God the Word...*  
 *Troparion:*  
 He Who enlightens the angelic choirs and pilots the heavenly ranks as good: He hath now come down from heaven, and having made the all-wise apostles exceedingly wise with divine radiances, hath sent them unto the inhabited earth!
 
@@ -12696,7 +12696,7 @@ O Heavenly King, O Comforter... (fol. 384)[^1029]
 *Then, the First Hour, and the Dismissal.*
 
 *On the same Wednesday, at the Beatitudes, Refrains:*  
-*Tone 3, Ode 3 Heirmos: O Firm Foundation...*  
+*Tone 3, Ode 3 Irmos: O Firm Foundation...*  
 *Troparion:*  
 He Who established the heavenly hosts, the Comforter Spirit, today hath shown the apostles to be heavens.
 
@@ -12709,7 +12709,7 @@ The undefiled, purifying, all-pure Spirit Comforter let us theologize, Who rules
 *Both now... Theotokion:*  
 Thou hast been an honored Temple, Ark, and Candlestick, an abode: having shone forth Christ, the unwaning Light unto those in darkness.
 
-*Ode 8. Heirmos: Unto the incomprehensible fire...*  
+*Ode 8. Irmos: Unto the incomprehensible fire...*  
 *Troparion:*  
 Unto the one indivisible Essence in three Persons we bow down, the One Sovereignty and Kingdom, wisely singing: Bless the Lord, all ye works of the Lord!
 
@@ -12722,7 +12722,7 @@ O noetic Spirit, O divine Spirit, compassionate toward all, richly distributing 
 *Both now... Theotokion:*  
 The Beauty of Jacob, thee most divinely-comely, O all-pure Mother of God, He Who is fairer than all, God the Word chose, Whom we sing: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos: In the shadow of the Law...*  
+*Ode 9. Irmos: In the shadow of the Law...*  
 *Troparion:*  
 The many-eyed and divinely-moved Spirit, beloved of God, Who of old in the Prophets foreshowed the present enlightenment and all-rich outpouring of the gifts of grace, distributed unto the disciples and witnesses of the Word.
 
@@ -12773,7 +12773,7 @@ Behold, the prophetic sayings are fulfilled: for covered with gloomy radiances i
 *After the 2nd Kathisma After the 2nd Kathisma, Sessional Hymn, Tone 8, Podoben: "That which was commanded mystically" (Повелѣ́нное та́йно):*
 The lovers of the Savior were filled with joy, and they who formerly feared took courage, as the Holy Spirit today descended from on high into the house of the disciples; and different ones spoke different things unto the people, and the tongues were seen being divided as if of fire, and burned them not, but rather bedewed them. *Glory... Both now... the same.*
 
-*Canon of the Feast: Tone 7, with Heirmos, to 8; and for the Saint, in the Menaion, to 4. After Ode 3, Sessional Hymn of the Feast, twice.*
+*Canon of the Feast: Tone 7, with Irmos, to 8; and for the Saint, in the Menaion, to 4. After Ode 3, Sessional Hymn of the Feast, twice.*
 
 *At the Aposticha, Stichera, Tone 6, Podoben: "Having risen on the third day" (Тридне́вно воскре́слъ е҆сѝ):*  
 The All-Holy Spirit, co-essential with the Father and the Word, having come upon the disciples, made their earthen tongues fiery, enlightening them with divine grace.
@@ -12790,7 +12790,7 @@ In Thy courts, O Lord, the faithful bending the knees... (fol. 308)[^1032]
 *Then, the First Hour, and the Dismissal.*
 
 *On the same Thursday, at the Beatitudes, Refrains:*  
-*Tone 4, Ode 4 Heirmos: He Who sits in glory...*  
+*Tone 4, Ode 4 Irmos: He Who sits in glory...*  
 *Troparion:*  
 The pre-legal ordinance of true promise is fulfilled: the light-bearing grace hath come through Pentecost; the glory of the Comforter hath appeared, crying: Glory to Thy power, O Christ!
 
@@ -12803,7 +12803,7 @@ Not beginning to be, and not ceasing hereafter, but ever-existing, an abyss of u
 *Both now... Theotokion:*  
 The All-Holy Spirit overshadowed thee, O all-hymned Maiden, beautifully making thee a divinely-comely dwelling in the incarnation of the Son, higher than the heavens.
 
-*Ode 8. Heirmos: O Redeemer of all...*  
+*Ode 8. Irmos: O Redeemer of all...*  
 *Troparion:*  
 Dispersing the gloom of sorrow, the All-Good Comforter, unto Thy servants who devoutly sing unto Thee and faithfully cry: Bless the Lord, all ye works of the Lord!
 
@@ -12816,7 +12816,7 @@ As true God the Comforter is faithfully worshipped and served, as we devoutly gl
 *Both now... Theotokion:*  
 O thou who didst give birth unto God incarnate, still the tumult of my passions and enlighten my soul, making me worthy to sing: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos: Eve indeed through ailment...*  
+*Ode 9. Irmos: Eve indeed through ailment...*  
 *Troparion:*  
 The divine gift of the Spirit hath been poured out upon all flesh that hath believed, as of old the Prophet rejoicingly foreshowed: and we, beholding now the fulfillment of what was spoken of old, are enlightened.
 
@@ -12870,7 +12870,7 @@ Behold, the prophetic sayings are fulfilled, for covered with gloomy radiances i
 *After the 2nd Kathisma, Sessional Hymn, Tone 8, Podoben: "Guiding unto wisdom" (Премꙋ́дрости наста́вниче):*  
 The All-Holy Spirit having now descended upon the apostles in the appearance of fire, filled the gatherings of nations with wonder: for as they spoke in fiery tongues, O Lover of mankind, each heard his own language; and the wonder seemed unto the unbelievers as drunkenness, but unto the faithful truly salvation was recognized: therefore we glorify Thy dominion, O Christ God, asking remission of sins to be sent richly upon Thy servants. *Glory... Both now... the same.*
 
-*Canon of the Feast: Tone 4, with Heirmos, to 8; and for the Saint, to 4. After Ode 3, Sessional Hymn of the Feast, twice.*
+*Canon of the Feast: Tone 4, with Irmos, to 8; and for the Saint, to 4. After Ode 3, Sessional Hymn of the Feast, twice.*
 
 *At the Aposticha, Stichera, Tone 6, Podoben: "Being called from on high" (Зва́нный свы́ше):*  
 Unto the All-Holy Spirit, hymned with the Father, and together with the Son faithfully worshipping unceasingly: glorify the all-pure Mother of God, the cause of good!
@@ -12887,7 +12887,7 @@ When Thou didst send down Thy Spirit, O Lord... (see on fol. 388)[^1036]
 *Then, the First Hour, and the Dismissal.*
 
 *On the same Friday, at the Beatitudes, Refrains:*  
-*Tone 5, Ode 5 Heirmos: Thou Who clothest Thyself with light...*[^1037]  
+*Tone 5, Ode 5 Irmos: Thou Who clothest Thyself with light...*[^1037]  
 *Troparion:*  
 Him Who proceeds from the unoriginate Father unchangeably, and rests upon the Son, the All-Holy Spirit, we the faithful doxologize.
 
@@ -12900,7 +12900,7 @@ The ineffably mighty and all-powerful, renewing those decayed, and enlightening 
 *Both now... Theotokion:*  
 O divine Mountain, Mountain overshadowed, rich mountain and curdled, which God hath loved: O Holy Virgin Mother, save thy servants!
 
-*Ode 8. Heirmos: Unto Thee, Creator of all...*  
+*Ode 8. Irmos: Unto Thee, Creator of all...*  
 *Troparion:*  
 Thou art the abiding of all that exist, O Comforter, and preservation: save those who sing unto Thee in faith!
 
@@ -12913,7 +12913,7 @@ Life-Originating and life-bearing grace, renew us by the breath of the divine an
 *Both now... Theotokion:*  
 The Creator, the Wisdom of God, fashioned for Himself a temple of body, O Virgin; entreat Him to save those who in faith honor thee, O pure one, and exalt Him above all unto all the ages!
 
-*Ode 9. Heirmos: Rejoice, O Isaiah...*  
+*Ode 9. Irmos: Rejoice, O Isaiah...*  
 *Troparion:*  
 Thou hast offered our first-fruits unto Thy Father, O Savior, having rendered the wealth of divine nature; unto us Thou hast sent the good and life-creating Holy Spirit, co-unoriginate with Thee, O Master!
 
@@ -12933,7 +12933,7 @@ Thou hast been the chamber of the Holy Spirit, O Mother of God, from whom the Ma
 *The entire service is of the Feast, except for the Polyeleos, the Gradual Antiphons, and the Gospel. The Great Doxology. The First Hour, and the Dismissal. The service of the saint of the day is chanted at Compline (see on fol. 497).*
 
 *On Saturday of the same week, at the Liturgy:*  
-*At the Beatitudes, a Four-Ode Canon[^1038]: Tone 6, Ode 6, Heirmos: The sea of life...*  
+*At the Beatitudes, a Four-Ode Canon[^1038]: Tone 6, Ode 6, Irmos: The sea of life...*  
 *Troparion:*  
 Thou didst beforehand work the sanctification of gifts in the apostolic hosts, enlightening them with the lightning-flashes of the Godhead, O Holy Spirit, and building them into a habitation of holiness!
 
@@ -12946,7 +12946,7 @@ Being lifted up from the earth by reason of divine virtues, the apostles of Chri
 *Theotokion:*  
 The Holy Spirit, having come upon thee, O honorable temple of virginity, fashioned from afar an all-holy house for the Son of the Most High, O blessed one!
 
-*Ode 7. Heirmos: He Who made the furnace sprinkle dew...*  
+*Ode 7. Irmos: He Who made the furnace sprinkle dew...*  
 *Troparion:*  
 The unoriginate Father and Begetter, and the one Son before the ages, and the proceeding Holy Spirit, we the faithful harmoniously glorify unceasingly: Blessed is the God of our fathers!
 
@@ -12959,7 +12959,7 @@ With the heavens shaken by Thy co-honored Spirit, Thou hast established Thy disc
 *Theotokion:*  
 By the incarnation of the Word, honoring the divine Light, the Holy Spirit overshadowed thee, O most pure one, and brightly fashioned thee a divine ark: Blessed art thou who didst bear God in the flesh!
 
-*Ode 8. Heirmos: Out of the flame for the saints...*  
+*Ode 8. Irmos: Out of the flame for the saints...*  
 *Troparion:*  
 Him Who ineffably proceeds from the Father and rests inconfusedly upon the Son, the honorable and all-powerful Spirit, we exalt above all unto the ages!
 
@@ -12972,7 +12972,7 @@ Thou Who didst call those dwelling in the graves and dost renew the face of all 
 *Theotokion:*  
 Thou wast revealed as an earthly heaven, O pure one, having contained the Heavenly Word in thy womb, whereby He approached holy ones in the flesh upon the earth, Whom we exalt above all unto the ages!
 
-*Ode 9. Heirmos: God cannot be seen by men Troparion:*
+*Ode 9. Irmos: God cannot be seen by men Troparion:*
 Speaking as it were with fiery tongues, the disciples burned up the deception of idols and enlightened the souls of the faithful through the most radiant divine operation of the Comforter Who manifestly came!
 
 *Troparion:*  
@@ -13141,9 +13141,9 @@ Through the Holy Spirit, as by a single cause, all things are held together in p
 *From this day we begin to read the Sunday Matins Resurrection Gospels in order.*
 
 *Having beheld the Resurrection of Christ... Psalm 50. Through the prayers of the holy Apostles... and: Through the prayers of the Mother of God... Sticheron: Jesus, having risen from the tomb...*  
-*Three Canons: of the Resurrection with its Heirmos, for 4; the second Resurrection Canon, for 2; of the Mother of God, for 2; and of All Saints, for 6.*
+*Three Canons: of the Resurrection with its Irmos, for 4; the second Resurrection Canon, for 2; of the Mother of God, for 2; and of All Saints, for 6.*
 
-*Canon of the Resurrection, Tone 8, Ode 1. Heirmos:*  
+*Canon of the Resurrection, Tone 8, Ode 1. Irmos:*  
 *Having armed Pharaoh, the wonder-working rod of Moses submerged him of old, striking the sea crosswise and dividing it; but it saved Israel that fled on foot, as they sent up a hymn unto God!*
 
 *Troparion:*  
@@ -13155,14 +13155,14 @@ How magnificent the angel now appeared unto the women, bearing bright and natura
 *Theotokion:*  
 Glorious things were spoken of thee from generation to generation, O Mary Mother of God, who didst contain God the Word in thy womb, remaining pure: therefore we all honor thee, our true protection after God!
 
-*Second Canon of the Resurrection, Ode 1. Heirmos: Having traversed the water...*  
+*Second Canon of the Resurrection, Ode 1. Irmos: Having traversed the water...*  
 *Troparion:*  
 The gates of weeping were affrighted, and the gatekeepers of Hades trembled, beholding Him Who is on high above all nature descend into the nethermost parts!
 
 *Troparion:*  
 The angelic ranks marveled, beholding fallen human nature, which had been shut up in the nethermost parts of the earth, seated upon the Father's throne!
 
-*Another Canon to the Most Holy Mother of God, Ode 1. Heirmos: Let us sing unto the Lord...*  
+*Another Canon to the Most Holy Mother of God, Ode 1. Irmos: Let us sing unto the Lord...*  
 *Troparion:*  
 O most pure Mother of God, who supernaturally didst bear the co-eternal and all-divine Word made flesh, we sing unto thee!
 
@@ -13170,7 +13170,7 @@ O most pure Mother of God, who supernaturally didst bear the co-eternal and all-
 O Virgin, who didst bud forth Christ the life-bearing Cluster of Grapes, dripping sweetness of salvation unto all the world, thou hast borne Him!
 
 *Canon of All Saints, whereof the acrostic is: TON HAGION PANTON POLYONYMA TAGMATA MELPO, which is: I hymn the many-named ranks of all the saints.[^1049] By John of Damascus.*  
-*Tone 8, Ode 1. Heirmos: Having armed Pharaoh...*  
+*Tone 8, Ode 1. Irmos: Having armed Pharaoh...*  
 *Troparion:*  
 As I hymn the ranks of Thy saints, I pray that my soul may be illuminated by Thy light through their prayers; for Thou art the unapproachable Light, driving away the darkness of ignorance, O Word of God, Giver of light, O Christ! *(Twice)*
 
@@ -13189,7 +13189,7 @@ Having assumed a manly resolve, O all-pure Virgin, the holy maidens firmly follo
 
 *Katavasia: I shall open my mouth...*
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 *Thou Who in the beginning didst establish the heavens by understanding, and didst found the earth upon the waters: establish me upon the rock of the Church, O Christ, for there is none holy save Thee, O only Lover of mankind!*
 
 *Troparion:*  
@@ -13201,21 +13201,21 @@ The light of the Resurrection shone forth unto those sitting in darkness and the
 *Theotokion:*  
 Thou hast been shown higher than the Cherubim and Seraphim, O Mother of God; for thou alone, O undefiled one, didst receive the uncontainable God in thy womb: therefore all we the faithful bless thee, O pure one, in hymns!
 
-*Second Canon, Ode 3. Heirmos: O Lord, Builder of the vault of heaven...*  
+*Second Canon, Ode 3. Irmos: O Lord, Builder of the vault of heaven...*  
 *Troparion:*  
 Him that previously was disobedient to the commandment of the Lord, Thou didst bring near unto Thyself Who didst create me; taking his form upon Thyself and instructing him by Thine own obedience, Thou hast restored him by Thy crucifixion!
 
 *Troparion:*  
 Foreseeing all things by Thy wisdom, O Lord, and having established the nethermost parts by understanding, Thou didst not deem it unworthy by Thy descent, O Word of God, to raise up him who was fashioned according to Thine image!
 
-*Third Canon, Ode 3. Heirmos: Thou art the affirmation...*  
+*Third Canon, Ode 3. Irmos: Thou art the affirmation...*  
 *Troparion:*  
 Grant us help by thy prayers, O all-pure one, repelling the assaults of grievous adversities!
 
 *Troparion:*  
 Thou hast been the restoration of Eve our foremother, having given birth to the Prince of Life for the world, Christ, O Mother of God!
 
-*Fourth Canon (All Saints), Ode 3. Heirmos: The heavens were established...*  
+*Fourth Canon (All Saints), Ode 3. Irmos: The heavens were established...*  
 *Troparion:*  
 Holily robed as hierarchs and pastors, and having pastored Thy rational flock in a manner pleasing to Thee, O Christ, they worthily adorned the word of teaching, being truly enriched from above! *(Twice)*
 
@@ -13238,7 +13238,7 @@ Celebrating the holy memory of the Forefathers, Fathers, Patriarchs, Apostles, M
 *Both now... Theotokion:*  
 Heavenly Gate and Ark, All-Holy Mountain, and radiant Cloud, unburnt Bush of sufferings, rational Paradise and restoration of Eve, great vessel of the whole universe; for salvation was wrought in thee for the world, and remission of ancient transgressions: therefore we cry unto thee: Entreat Christ God to grant remission of sins unto those who piously worship thy most holy childbearing!
 
-*Ode 4. Heirmos: Thou art my Lord, O Christ, Thou art my strength leaving not the Father's bosom, visiting our poverty according to Thy mercy: therefore with the Prophet Habakkuk I cry: Glory to Thy power, O Lover of mankind!*
+*Ode 4. Irmos: Thou art my Lord, O Christ, Thou art my strength leaving not the Father's bosom, visiting our poverty according to Thy mercy: therefore with the Prophet Habakkuk I cry: Glory to Thy power, O Lover of mankind!*
 
 *Troparion:*  
 Being loathsome, Thou didst greatly love me; by a strange emptying Thou didst descend upon the earth, O compassionate Savior, not rejecting the extremes of my reproach; and remaining in the height of Thine all-pure glory, Thou hast glorified him who was previously dishonored!
@@ -13249,21 +13249,21 @@ Who that beholds, O Master, doth not now marvel at Thee Who hast destroyed death
 *Theotokion:*  
 Thou art the boast of the faithful, O unwedded Bride; thou art the intercessor, thou art the refuge of Christians, a wall and a haven; for thou dost bear supplications unto thy Son, O all-blameless one, and dost save from perils those who acknowledge thee in faith and love as the pure Mother of God!
 
-*Second Canon, Ode 4. Heirmos: I have heard, O Lord...*  
+*Second Canon, Ode 4. Irmos: I have heard, O Lord...*  
 *Troparion:*  
 The children of the lawless nailed Thee upon the Cross, O Christ God; whereby Thou hast saved those who glorify Thy sufferings, as Thou art merciful!
 
 *Troparion:*  
 Having risen from the tomb, Thou didst raise with Thyself all the dead that were in Hades; and Thou didst enlighten them, as Thou art compassionate, who glorify Thy Resurrection!
 
-*Third Canon, Ode 4. The same Heirmos.*  
+*Third Canon, Ode 4. The same Irmos.*  
 *Troparion:*  
 The bush that sprouted with living branches and remained unburnt, the heaven that gives life unto the world: O Mother of God, save those who sing unto thee!
 
 *Troparion:*  
 Enlightened, we all praise thee as Mother of God, O all-pure one: for thou hast ever given birth to the Sun of Righteousness, O Virgin!
 
-*Fourth Canon (All Saints), Ode 4. Heirmos: Thou art my Lord, O Christ...*  
+*Fourth Canon (All Saints), Ode 4. Irmos: Thou art my Lord, O Christ...*  
 *Troparion:*  
 The assembly of Thy saints was gathered together for the sake of Thy love, enjoying Thee; and truly and purely in gladness their unbroken choir celebrates with the angels, through Thee, the Cause, the God of all, and the Lord! *(Twice)*
 
@@ -13280,7 +13280,7 @@ As the champions of Christ, O martyrs, ye steadfastly and bravely endured extrem
 *Both now... Theotokion:*  
 Thou hast been the Bride of God, O Mother of God; for thou hast bodily borne for us His pre-eternal Word: in Whom the holy women also lived, and being adorned through thee with all-various honors, they corrected the fall of our foremother!
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 *Why hast Thou cast me off from Thy presence, O Light unwaning, and alien darkness hath covered me, the wretched one? But turn me and guide my steps unto the light of Thy commandments, I pray Thee![^1050]*
 
 *Troparion:*  
@@ -13292,21 +13292,21 @@ Having risen from mortal dust, Thou hast built up again my fallen nature, and ha
 *Both now... Theotokion:*
 Having maternal boldness before Thy Son, O all-pure one, disdain not His kindred providence concerning us, we pray thee; for thee alone do we Christians present unto the Master as a merciful propitiation!
 
-*Second Canon, Ode 5. Heirmos: Enlighten us:*
+*Second Canon, Ode 5. Irmos: Enlighten us:*
 *Troparion:*
 Guide us unto the light by the power of Thy Cross, O Christ: for unto Thee do we fall down; grant Thy peace unto us, O Lover of mankind!
 
 *Troparion:*
 Steer our life, O most good One, as we hymn Thy rising, and grant peace unto us, O Lover of mankind!
 
-*Third Canon, Ode 5. Heirmos: Rising early we cry unto Thee:*
+*Third Canon, Ode 5. Irmos: Rising early we cry unto Thee:*
 *Troparion:*
 Calm the unsteady storm of our passions, O thou that didst bear God, our Helmsman and Lord!
 
 *Troparion:*
 The ranks of angels and the assemblies of the earthly serve thy childbearing, O all-pure Mother of God!
 
-*Fourth Canon (All Saints), Ode 5. Heirmos: Why hast Thou cast me off:*
+*Fourth Canon (All Saints), Ode 5. Irmos: Why hast Thou cast me off:*
 *Troparion:*
 Ye were counted worthy to foresee what was to come, even as the divine Prophets; and having cultivated the nobility of the soul, ye were purified through a spotless life, bearing Him, being enlightened by the power of the Spirit! *(Twice)*
 
@@ -13320,7 +13320,7 @@ Radiantly beholding today the triumph of Thy saints through Thy brightness, O Sa
 *Both now... Theotokion:*
 Having loved thy marvelous childbearing, God-loving women accounted the transient fair things of life as nothing, desiring solely the brightness and divine illumination of eternal life!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation![^1051]*
 
 *Troparion:*
@@ -13332,21 +13332,21 @@ Having had compassion on Zion, Thou didst shine forth from the tomb, having made
 *Both now... Theotokion:*
 May we be delivered from grievous transgressions by thy supplications, O pure Mother of God, and may we obtain the divine illumination, O all-pure one, of the Son of God Who was ineffably incarnate of thee!
 
-*Second Canon, Ode 6. Heirmos: I will pour out my prayer:*
+*Second Canon, Ode 6. Irmos: I will pour out my prayer:*
 *Troparion:*
 Thou didst stretch forth Thy palms upon the Cross, healing the hand of the first-fashioned man that had been unrestrainedly stretched forth in Eden; and of Thine own will Thou didst taste of gall, and hast saved, O Christ, as Thou art mighty, those who hymn Thy rising, O Savior!
 
 *Troparion:*
 Becoming the Deliverer from death and from the ancient condemnation, that He might destroy the kingdom of corruption, and having descended into the nethermost parts of Hades, He might raise up and save, as He is strong, those who hymn His Resurrection!
 
-*Third Canon, Ode 6. Heirmos: Grant me a robe of light:*
+*Third Canon, Ode 6. Irmos: Grant me a robe of light:*
 *Troparion:*
 As the Temple of God and Ark, the animate Bridal Chamber, and the Heavenly Gate, do we faithful hymn thee, O Mother of God!
 
 *Troparion:*
 Thy childbearing, O Mary, Bride of God, which destroyed idol shrines as God, is worshiped together with the Father and the Spirit!
 
-*Fourth Canon (All Saints), Ode 6. Heirmos: Cleanse me, O Savior:*
+*Fourth Canon (All Saints), Ode 6. Irmos: Cleanse me, O Savior:*
 *Troparion:*
 Having found Thee, O Master, as the precious and elect cornerstone set in Zion, the unshakable foundation, the saints built up themselves as elect stones upon Thee! *(Twice)*
 
@@ -13374,7 +13374,7 @@ In heaven with them do I desire to be.
 
 *On the same day, the First Sunday after Pentecost, we celebrate the Feast of All Saints who are everywhere throughout the whole inhabited world, in Asia, Libya, and Europe, in the North and in the South. For after the coming of the All-Holy Spirit, the divine Fathers established that we should celebrate this feast, as if displaying an image: that the coming of the All-Holy Spirit accomplished such great things through the Apostles, sanctifying and making wise from among our clay, to fill up that fallen Angelic Rank, establishing them and bringing them unto God through Christ—some indeed by martyrdom and blood, and others by a virtuous life and conversation—and performing deeds surpassing nature. For the Holy Spirit descends in the appearance of fire, having an upward-tending nature; while our clay, which by nature tends downward, ascends unto the heights—our human clay which was previously assumed and deified by God the Word, the flesh which was taken up and seated at the right hand of the Father of Glory. And now He draws all who are willing, as the promise of God the Word shows the accomplishment of the transformation and a certain intended goal: that His bodily coming and dispensation toward us draws into unity and divine love those who of old were alienated, removing godless peoples, and offering unto God the first-fruits of nature as it were, through those who in various ways were well-pleasing unto Him. In this first manner, therefore, we celebrate the feast of all the saints. And in the second manner: because many were well-pleasing unto God through extreme virtue, and yet remained nameless and unknown among men, hidden from human knowledge, but nevertheless possess great glory before God; or because many lived according to Christ in the Indies, among the Egyptians, and the Arabs, in Mesopotamia, and Phrygia, and those beyond the Great Sea, and furthermore in the whole West, even unto the Black Sea and the British Isles themselves—and simply to say, in the East and in the West—and it was not possible to honor them properly one by one because of their vast number, as ecclesiastical custom hath received. That we may therefore receive help from all of them, wherever anyone was well-pleasing unto God on earth, the divine Fathers established that the Feast of All Saints be celebrated—both of all those who were before and of those who were after, both revealed and unrevealed—since the one Holy Spirit dwelt in them, honoring them all collectively. Or in the third manner: it was fitting to gather the saints celebrated on each day and to gather the saints celebrated on each day into one day, that it might be made manifest that they all strove for the sake of the one Christ, and all ran the race of the same virtue; and thus all, as servants of the one God, were worthily crowned, establishing this Church, filling the heavenly world, and urging us also to engage in an equal contest with them, diverse and manifold though it be, striving with all zeal according to the power each possesses. In honor of all these saints from the ages, the ever-memorable Emperor Leo the Wise built a great and most magnificent church, near the Church of the Holy Apostles within the city of Constantine.[^1054] At first, as they say, he was building it for Empress Theophano his wife, who had been completely well-pleasing unto God; and it was a most glorious church in the midst of tiles and within the churches. But the Church did not allow the fulfillment of this intention, submitting rather to common counsel: for they deemed it inappropriate that a church should immediately receive such an honor, and be dedicated as a church of such surpassing beauty and distinction, for one who only yesterday and before three days had reposed, even though she had been well-pleasing unto God. The wise Emperor therefore acquiesced in this, and dedicated the church erected for the whole Church unto all the saints throughout all the earth, saying: 'If Theophano also be holy, let her be numbered together with all these!' And I deem that from that time above all, the celebration of the present feast had its origin, having not existed previously. For this reason it is placed at the end of the Triodion, as if enclosing all the feasts with a fence: for ecclesiastical good order and ritual, though begun from above, was gradually established in greater perfection, as was fitting; but in the days of this Emperor it was brought unto perfection and assumed the form that its orders and ritual now possess. The Triodion, to speak in brief, carefully contains within itself a continuous account of all that God hath done for us in ineffable words: the devil's fall from on high, the first parable of Adam's expulsion and transgression, the entire dispensation of God the Word for our sake, and how by the Holy Spirit we were brought back up unto heaven and filled up that fallen rank, which is made known through all the saints. And let it be known that today we celebrate all those whom the Holy Spirit hath sanctified by grace: I mean the surpassing divine minds, the nine manifest angelic orders—namely, Cherubim, Seraphim, Thrones, Dominions, Powers, Authorities, Principalities, Archangels, Angels—Forefathers and Patriarchs, Prophets, Holy Apostles, Hieromartyrs and Venerable Martyrs, the Venerable and the Righteous, and the choirs of all holy Women, and all other nameless saints. And with them, above all and in all and with all the saints, let our Most Pure Lady and Sovereign, incomparably higher than all the Angelic Ranks, the Mother of God, Mary Ever-Virgin, be commemorated! By whose prayers, O Christ God, and those of all Thy saints who have been from the ages, have mercy on us and save us, as Thou alone art good and the Lover of mankind, now and ever and unto ages of ages. Amen.*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *At God's descent, the fire was put to shame in Babylon of old; therefore the youths in the furnace, dancing with glad feet as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers!*
 
 *Troparion:*
@@ -13386,21 +13386,21 @@ By Thy divine descent the nethermost parts were filled with light, and the darkn
 *Triadikon:*
 In Whom, as the one Lord, do we hymn Thee, orthodoxly glorifying the Father together with the one only-begotten Son, knowing also the one upright Spirit proceeding from Thee, substantial and co-eternal![^1055]
 
-*Second Canon, Ode 7. Heirmos: He Who from Judea:*
+*Second Canon, Ode 7. Irmos: He Who from Judea:*
 *Troparion:*
 Prophetically hast Thou wrought salvation in the midst of the earth, O God; for being lifted up upon the tree, Thou didst call all who cry in faith: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
 Having risen from the tomb as from sleep, O compassionate One, Thou didst deliver all from corruption; and creation was confirmed for the sake of the Apostles who proclaimed the Resurrection: Blessed art Thou, O God of our fathers!
 
-*Third Canon, Ode 7. The same Heirmos:*
+*Third Canon, Ode 7. The same Irmos:*
 *Troparion:*
 Incarnate of a virgin's womb, Thou didst appear for our salvation; therefore, knowing thy Mother as Mother of God, we cry in thanksgiving: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
 Thou didst sprout forth as a rod from the root of Jesse, O Virgin, bearing all-blessed fruit, a saving flower, for those who cry in faith unto thy Son: Blessed art Thou, O God of our fathers!
 
-*Fourth Canon (All Saints), Ode 7. Heirmos: At God's descent:*
+*Fourth Canon (All Saints), Ode 7. Irmos: At God's descent:*
 *Troparion:*
 The ranks of the saints, unceasingly hymning Him Who rests in the saints, now enjoy divine sweetness, and rejoicing they dance, singing: Blessed art Thou, O God of our fathers! *(Twice)*
 
@@ -13417,7 +13417,7 @@ Rejoicing, we sing of the assembly of all Thy saints gathered from everywhere, r
 *Both now... Theotokion:*
 Forming a divine choir, all ye maidens, cry aloud with a great voice unto Mary, the All-Pure and Spotless Mother of God: Rejoice, thou that pourest forth for us the fountain of joy!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Sevenfold did the Chaldean tyrant kindle the furnace in his rage for the pious youths today; but having seen them saved by a higher power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages![^1056]*
 
 *Troparion:*
@@ -13429,21 +13429,21 @@ The Crucified One hath risen! The great and historic fall hath been completely r
 *Triadikon:*
 The thrice-radiant Godhead shining in a single beam from the one thrice-illumined essence, the unoriginate Begetter, the Word consubstantial with the Father, and the co-reigning, consubstantial Spirit: ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
-*Second Canon, Ode 8. Heirmos: The conquerors of the tyrant:*
+*Second Canon, Ode 8. Irmos: The conquerors of the tyrant:*
 *Troparion:*
 Unto Him Who stretched forth His hands on the tree for me, calling the naked man to warm him with His own goodly nakedness: bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages!
 
 *Troparion:*
 Unto Him Who raised me up when I had fallen from the nethermost Hades, and honored me with the height of the throne and the glory of the Begetter: bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages!
 
-*Third Canon, Ode 8. Heirmos: The King of heaven:*
+*Third Canon, Ode 8. Irmos: The King of heaven:*
 *Troparion:*
 Quench the adversary's kindled and flaming arrows against us, that we may hymn thee, O pure one, unto the ages!
 
 *Troparion:*
 Beyond nature hast thou borne the Creator and Savior, God the Word, O Virgin; therefore we hymn thee, O pure one, unto the ages!
 
-*Fourth Canon (All Saints), Ode 8. Heirmos: Sevenfold did the Chaldean tyrant kindle:*
+*Fourth Canon (All Saints), Ode 8. Irmos: Sevenfold did the Chaldean tyrant kindle:*
 *Troparion:*
 Rejoice, ye Martyrs and Prophets with the Apostles, an honorable assembly of Hieromartyrs, Righteous and Venerable, and divine Teachers, crying aloud with the company of Myrrh-bearing Women: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages! *(Twice)*
 
@@ -13458,9 +13458,9 @@ Having appeared as multi-radiant stars, O holy ones, ye illumine the heaven of t
 Having reposed, all God-wise women hymn in the Spirit with gladness the All-Pure Virgin, true Mother of God, who hath delivered us from the curse of our foremother Eve; reverently standing before her, sing praise unto her fruit unto the ages!
 
 *We praise, we bless, and we worship the Lord.*
-*Heirmos: The pious youths:*
+*Irmos: The pious youths:*
 *Then we chant: More honorable than the Cherubim:*
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Heaven was amazed at this, and the ends of the earth were struck with awe, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore do the ranks of angels and men magnify thee as Mother of God!*
 
 *Troparion:*
@@ -13472,21 +13472,21 @@ Having descended unto Thy servants as the Most High, having become man by nature
 *Both now... Theotokion:*
 Thou hast been revealed, O Virgin Mother of God, having borne in the flesh beyond nature the good Word Whom the Father uttered from His heart before all ages, as He is good; Whom we now understand to be higher than bodily forms, even though He clothed Himself in a body!
 
-*Second Canon, Ode 9. Heirmos: Be struck with awe:*
+*Second Canon, Ode 9. Irmos: Be struck with awe:*
 *Troparion:*
 Beholding the Son of God by nature, Who was conceived in thy womb, O Mother of God, and became man for our sake, suffering upon the Cross according to human nature, yet remaining impassible as God, we magnify Thee!
 
 *Troparion:*
 Grievous darkness was destroyed from Hades; for Thou, O Christ, Sun of Righteousness, didst shine forth, enlightening all the ends of the earth with the rays of Thy Godhead: heavenly Man, earthly God, Whom we magnify in two natures!
 
-*Third Canon, Ode 9. Heirmos: Truly Mother of God:*
+*Third Canon, Ode 9. Irmos: Truly Mother of God:*
 *Troparion:*
 Full of joy and gladness is thy memory, pouring forth healings for those who come, who piously proclaim thee as Mother of God!
 
 *Troparion:*
 With hymns do we extol thee, O full of grace, and unceasingly do we cry aloud unto thee the 'Rejoice': for thou hast poured forth joy unto all!
 
-*Fourth Canon (All Saints), Ode 9. Heirmos: Heaven was amazed at this:*
+*Fourth Canon (All Saints), Ode 9. Irmos: Heaven was amazed at this:*
 
 *Troparion:*
 Armed with hope and love and faithfully fenced about is the company of the elect; for rejoicing they endured all the assaults of the tyrants, the torments and the wounds, gloriously enriched by Christ, triumphing in their struggles as true champions!
@@ -13681,7 +13681,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^44]: Saint John the Monk (Saint John Damascene, ca. 676–749), author of the Octoechos and the Paschal Canon. His second canon for Lazarus Saturday Matins is chanted to the famous heirmologic model *Crossing the water as on dry land* (*Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋхꙋ̀*).
 
-[^45]: Ode 3 Katavasia: *Tone 8, Heirmos: "O Lord, the Architect of the vault of heaven" (Небе́сному кру́гу верхотво́рче Го́споди)*, a classical heirmos attributed to Saint John of Damascus.
+[^45]: Ode 3 Katavasia: *Tone 8, Irmos: "O Lord, the Architect of the vault of heaven" (Небе́сному кру́гу верхотво́рче Го́споди)*, a classical irmos attributed to Saint John of Damascus.
 
 [^46]: Melodic model (*Podoben*): *Tone 4, Podoben: "Joseph marveled" (Оу҆диви́ся І҆ѡ́сифъ)*. A primary automelon of Tone 4 celebrating the mysteries of Christ's incarnation and resurrection.
 
@@ -13689,7 +13689,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^48]: Habakkuk 3:2 (LXX): 'O Lord, I have heard Thy report, and was afraid; O Lord, I considered Thy works, and was astonished.'
 
-[^49]: Second Canon Ode 4 Heirmos: *Tone 8, Heirmos: "Thou art my strength, O Lord" (Ты моѧ̀ крѣ́пость Го́споди)*, based on the Prayer of Habakkuk (Habakkuk 3:19 LXX).
+[^49]: Second Canon Ode 4 Irmos: *Tone 8, Irmos: "Thou art my strength, O Lord" (Ты моѧ̀ крѣ́пость Го́споди)*, based on the Prayer of Habakkuk (Habakkuk 3:19 LXX).
 
 [^50]: Psalm 42:2 (LXX) [Masoretic 43:2] and Psalm 87:15 (LXX) [Masoretic 88:14]: 'Therefore hast Thou cast me off? Why go I mourning while the enemy oppresses me?' Combined with Isaiah 26:9.
 
@@ -13717,13 +13717,13 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^62]: Daniel 3:26–27 (LXX): The prayer and thanksgiving of Azarias and the Hebrew children in the furnace of Babylon.
 
-[^63]: Second Canon Ode 7 Heirmos: *Tone 8, Heirmos: "The Youths that came from Judea" (Ѿ І҆оуде́а доше́дшїи)*, another classic heirmos composed by Saint John Damascene.
+[^63]: Second Canon Ode 7 Irmos: *Tone 8, Irmos: "The Youths that came from Judea" (Ѿ І҆оуде́а доше́дшїи)*, another classic irmos composed by Saint John Damascene.
 
 [^64]: Daniel 3:5–7, 18 (LXX): The refusal of the Three Youths to bow down before Nebuchadnezzar's golden image on the plain of Dura, despite the sound of the sackbut, psaltery, symphony, and all musical instruments.
 
-[^65]: Second Canon Ode 8 Heirmos: *Tone 8, Heirmos: "The King of Heaven, Whom the hosts of angels praise" (Царя́ Небе́снаго, Е҆го́же пою́тъ во́и а҆́нгельстїи)*.
+[^65]: Second Canon Ode 8 Irmos: *Tone 8, Irmos: "The King of Heaven, Whom the hosts of angels praise" (Царя́ Небе́снаго, Е҆го́же пою́тъ во́и а҆́нгельстїи)*.
 
-[^66]: Liturgical rubric: *Честнѣйшую не поемъ* ('More honorable than the Cherubim is not sung'). On Lazarus Saturday, the Canticle of the Theotokos (the Magnificat) is omitted at Ode 9, and the ninth ode of the feast is sung immediately with its festal heirmoi and troparia, an honor reserved for Dominical and major feasts in the Byzantine and Ruthenian rite.
+[^66]: Liturgical rubric: *Честнѣйшую не поемъ* ('More honorable than the Cherubim is not sung'). On Lazarus Saturday, the Canticle of the Theotokos (the Magnificat) is omitted at Ode 9, and the ninth ode of the feast is sung immediately with its festal irmoi and troparia, an honor reserved for Dominical and major feasts in the Byzantine and Ruthenian rite.
 
 [^67]: The Biblical Canticle of the Mother of God and Zacharias (Luke 1:46–55, 68–79 LXX); the ninth ode of the Byzantine canon. Saint Theophanes the Branded juxtaposes the miraculous childbearing of the Theotokos—who held the divine fire of the Godhead within her womb without being consumed, like the unburnt bush on Sinai (Exodus 3:2)—with Christ's divine power raising Lazarus from the corruption of the four-day tomb.
 
@@ -13849,7 +13849,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^128]: Jeremiah 7:11 (LXX) and Matthew 21:13: 'My house shall be called the house of prayer; but ye have made it a den of thieves.'
 
-[^129]: On Great Feasts of the Lord, the Magnificat (*Chestneyshuyu* / 'More honorable than the Cherubim') is replaced at Ode 9 by the festal refrain (*Pripiv*) and the Heirmos.
+[^129]: On Great Feasts of the Lord, the Magnificat (*Chestneyshuyu* / 'More honorable than the Cherubim') is replaced at Ode 9 by the festal refrain (*Pripiv*) and the Irmos.
 
 [^130]: Psalm 117:26–27 (LXX): 'God is the Lord, and He hath appeared unto us: establish the feast with thick branches, even unto the horns of the altar.' Scriptural basis for Ode 9.
 
@@ -13859,7 +13859,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^133]: Isaiah 59:7–8 (LXX) and Romans 3:15: 'Their feet run to evil, and they are swift to shed innocent blood: their thoughts are thoughts of iniquity.'
 
-[^134]: Rubric indicating that on Palm Sunday the Exapostilarion (Photogogikon) is omitted, proceeding straight to *Svyat Gospod Boh nash* ('Holy is the Lord our God') in Tone 4, followed immediately by the Praises (Lauds).
+[^134]: Rubric indicating that on Palm Sunday the Exapostilarion (Photogogikon) is omitted, proceeding straight to *Svyat Gospod Boh nash* ('Holy is the Lord our God') in Tone 4, followed immediately by the Praises (Praises).
 
 [^135]: Isaiah 6:1–5 (LXX) and John 12:41: Isaiah's vision of the Lord of Hosts enthroned upon high, interpreted patristically as the pre-incarnate glory of Christ.
 
@@ -13899,7 +13899,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^153]: The Compline Triode (*Tripesnets*) of Great and Holy Monday, composed by Saint Andrew of Crete (Odes 1, 8, and 9), combining the themes of the Patriarch Joseph as a type of Christ and the barren fig tree cursed by the Lord (Matthew 21:18–22).
 
-[^154]: Exodus 15:1–3 (LXX): Canticle of Moses at the Red Sea, the foundational Heirmos theme for Ode 1.
+[^154]: Exodus 15:1–3 (LXX): Canticle of Moses at the Red Sea, the foundational Irmos theme for Ode 1.
 
 [^155]: Genesis 39: The chastity of Joseph resisting the solicitations of Potiphar's wife, celebrated throughout Holy Week as the icon of spiritual purity.
 
@@ -13923,7 +13923,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^165]: John 10:11 ('I am the good shepherd: the good shepherd gives his life for the sheep') and the Stavrotheotokion lament of the Mother of God.
 
-[^166]: The Heirmos of Ode 9 (*Chuzhde yest' materyam devstvo*), one of Saint Cosmas / Saint Andrew's most renowned Byzantine theotokia on the hypostatic mystery of the Virgin Motherhood.
+[^166]: The Irmos of Ode 9 (*Chuzhde yest' materyam devstvo*), one of Saint Cosmas / Saint Andrew's most renowned Byzantine theotokia on the hypostatic mystery of the Virgin Motherhood.
 
 [^167]: Matthew 21:18–19 and John 6:35 ('I am the bread of life: he that comes to Me shall never hunger').
 
@@ -13949,7 +13949,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^178]: The Matins Triode for Great and Holy Monday, composed by Saint Cosmas the Melodist (Bishop of Maiuma, d. c. 760), bearing the acrostic Τῇ Δευτέρᾳ ('On the Second Day', i.e. Monday).
 
-[^179]: Exodus 15:1 (LXX): The canticle of the crossing of the Red Sea, heirmos for Ode 1.
+[^179]: Exodus 15:1 (LXX): The canticle of the crossing of the Red Sea, irmos for Ode 1.
 
 [^180]: Philippians 2:6–7: 'Who, being in the form of God, thought it not robbery to be equal with God: but made Himself of no reputation, and took upon Him the form of a servant.'
 
@@ -13967,15 +13967,15 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^187]: The closing doxological petition of the Synaxarion of Great and Holy Monday, emphasizing the moral purpose of the commemoration: striking compunction into the soul so that it may not remain barren like the fig tree.
 
-[^188]: Heirmos of Ode 8 of the Holy Monday Triode by Saint Cosmas the Melodist (Bishop of Maiuma, d. c. 760). The hymn is based on the canticle of the Three Holy Youths in the Babylonian furnace (Daniel 3:57–88 LXX).
+[^188]: Irmos of Ode 8 of the Holy Monday Triode by Saint Cosmas the Melodist (Bishop of Maiuma, d. c. 760). The hymn is based on the canticle of the Three Holy Youths in the Babylonian furnace (Daniel 3:57–88 LXX).
 
 [^189]: Melodic model and acrostic witness: The Monday Triode of Saint Cosmas carries the Greek acrostic Τῇ Δευτέρᾳ ('On the Second Day', i.e., Monday). In the 1642 Lviv edition, the acrostic is preserved and marked in the page margins by corresponding Cyrillic letters: leaf 40 records Т and Н (ΤΗ), while leaf 42 records marginal letters Т, Є, Р, and А (marking the second half of the Greek acrostic ΔΕΥΤΕΡΑ).
 
-[^190]: Ode 9 Heirmos of Saint Cosmas's Triode, meditating on the Incarnation of the Word through the Virgin Mary, and followed by troparia expounding Christ's instruction to the Apostles on servant leadership and voluntary humility (Mark 10:42–45; Luke 22:25–27).
+[^190]: Ode 9 Irmos of Saint Cosmas's Triode, meditating on the Incarnation of the Word through the Virgin Mary, and followed by troparia expounding Christ's instruction to the Apostles on servant leadership and voluntary humility (Mark 10:42–45; Luke 22:25–27).
 
 [^191]: The solemn Exapostilarion (Exaposteilarion) of the Bridegroom Matins (*Черто́гъ тво́й ви́ждꙋ*), sung on Great Monday, Tuesday, and Wednesday. The 1642 Slozka edition provides the exact monastic rubric: it is sung three times slowly and melodiously by the solo chanter (*Vanarkhist*, from Greek κανονάρχης / канонарх) standing in the center of the nave.
 
-[^192]: The Stichera Idiomela at the Praises (Lauds) of Holy Monday Matins, expounding Christ's solemn announcement to the Apostles as they ascend to Jerusalem for the Passion (Matthew 20:17–19; John 20:17).
+[^192]: The Stichera Idiomela at the Praises (Praises) of Holy Monday Matins, expounding Christ's solemn announcement to the Apostles as they ascend to Jerusalem for the Passion (Matthew 20:17–19; John 20:17).
 
 [^193]: The Aposticha of Holy Monday Matins, meditating on the ambitious petition of the mother of the sons of Zebedee (Salome) asking that James and John sit at Christ's right and left hand in His kingdom, and the Lord's reply concerning the cup of suffering (Matthew 20:20–28).
 
@@ -13999,13 +13999,13 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^203]: Ode 2 of Saint Andrew's Triode draws extensively upon the apocalyptic imagery and parables of the Olivet Discourse (Matthew 24–25): the two grinding at the mill, the faithful servant, the hidden talent, the midnight cry of the Bridegroom, and the Ten Virgins.
 
-[^204]: The second Heirmos and subsequent troparia of Ode 2 of the Compline Triode contain dense dogmatic theology asserting the eternal pre-existence, consubstantiality, and co-equality of the Son with the Father and the Holy Spirit before all creation.
+[^204]: The second Irmos and subsequent troparia of Ode 2 of the Compline Triode contain dense dogmatic theology asserting the eternal pre-existence, consubstantiality, and co-equality of the Son with the Father and the Holy Spirit before all creation.
 
 [^205]: Sessional Hymn (Sessional Hymn) of Compline, Tone 2, chanted to the melodic model (*Podoben*) "Compassion" (*Милосе́рдїя*), meditating upon Christ's voluntary descent into suffering to deliver humanity from the passions and the condemnation of Hades.
 
 [^206]: Ode 8 of the Compline Triode by Saint Andrew of Crete, urging the soul to awaken from spiritual apathy, to prepare oil for the bridal chamber, and to take heed of the suddenness of the Day of Judgment.
 
-[^207]: Ode 9 Heirmos of the Compline Triode, meditating upon the Theophany of the Burning Bush on Mount Sinai (Exodus 3:2) as an unconsumed type of the Virgin Birth, followed by troparia warning the soul through the Parable of the Budding Fig Tree (Matthew 24:32–33) and the approach of the Master's Passion.
+[^207]: Ode 9 Irmos of the Compline Triode, meditating upon the Theophany of the Burning Bush on Mount Sinai (Exodus 3:2) as an unconsumed type of the Virgin Birth, followed by troparia warning the soul through the Parable of the Budding Fig Tree (Matthew 24:32–33) and the approach of the Master's Passion.
 
 [^208]: The liturgical Typikon rubrics governing the concurrence (Markian chapter) of the Great Feast of the Annunciation of the Most Holy Theotokos (March 25) with Great and Holy Tuesday. Because the strict penitential character of Great Week coincides with the joyous dominical-theotokian celebration of the Incarnation, the 1642 Lviv edition provides detailed ceremonial regulations reconciling the two orders: on Monday evening, no censing at the opening of Vespers; the stichera at "Lord, I have cried" are divided equally (5 for Holy Tuesday and 5 for the Annunciation); the Entrance is made with the Holy Gospel; the Presanctified Liturgy is celebrated with three prostrations after "Let my prayer arise" and during the Great Entrance; and xerophagy is relaxed to allow cooked food with olive oil and wine at the refectory table.
 
@@ -14035,7 +14035,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^221]: Ode 9 of Saint Cosmas's Canon, meditating upon the Mother of God who contained within her womb the uncontainable God, bringing divine joy into the world. The troparia echo Christ's solemn injunction in the Olivet Discourse: "Watch, therefore, for ye know not what hour your Lord doth come" (Matthew 24:42), petitioning the Master to number the soul among the sheep at His right hand at the Dread Judgment.
 
-[^222]: The solemn Exapostilarion (Exaposteilarion) of Holy Week (*"Thy bridal chamber do I see adorned, O my Savior"*) chanted three times, followed by the Stichera Idiomela at the Praises (Lauds) in Tone 1 and Tone 2. The first sticheron (*"Into the splendors of Thy saints, how shall I enter being unworthy?"*) meditates upon the lack of a wedding garment (Matthew 22:11–14), while the second sticheron in Tone 2 repents of spiritual drowsiness and begs the Lord to dispel darkened slumber and unite the soul with the wise virgins.
+[^222]: The solemn Exapostilarion (Exaposteilarion) of Holy Week (*"Thy bridal chamber do I see adorned, O my Savior"*) chanted three times, followed by the Stichera Idiomela at the Praises (Praises) in Tone 1 and Tone 2. The first sticheron (*"Into the splendors of Thy saints, how shall I enter being unworthy?"*) meditates upon the lack of a wedding garment (Matthew 22:11–14), while the second sticheron in Tone 2 repents of spiritual drowsiness and begs the Lord to dispel darkened slumber and unite the soul with the wise virgins.
 
 [^223]: The Aposticha of Great Tuesday Matins, opening with the renowned Idiomelon in Tone 6: *"Come, ye faithful, let us labor eagerly for the Master; for He distributes riches unto His servants..."* The hymn translates the Parable of the Talents into concrete spiritual actions: one brings forth wisdom through good works, another accomplishes a radiant liturgical service, a third imparts orthodox doctrine to the untaught, and another distributes earthly wealth to the poor, that all may enter into the joy of the Lord.
 
@@ -14055,9 +14055,9 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^231]: The Sessional Hymn (Sessional Hymn) of Great Tuesday Compline, chanted in Tone 1 to the melodic model (*Podoben*) "The Angelic Choir" (*Ли́къ А҆́гглскїй* / Greek: *Χορὸς Ἀγγελικός*). The hymn describes the sinister gathering of the Jewish Sanhedrin, Herod, Pontius Pilate, Annas, and Caiaphas, who conspire together to condemn the universal Judge of all creation to death, marveling at the boundless longsuffering of Christ.
 
-[^232]: Ode 8 of Saint Andrew's Compline Triode, taking its heirmos from the Burning Bush seen by Moses on Mount Sinai (Exodus 3:2). The troparia contemplate Christ's voluntary concealment of the day and hour of the end to cultivate humility in man, urge the soul to guard its heart against the corruption of the flesh, beseech the Good Shepherd to deliver the soul from the place of the goats, celebrate Christ as our true Passover sacrificed for sins (1 Corinthians 5:7), and extol the blessed hands, tears, and lips of the repentant harlot who washed the feet of the Savior with costly myrrh.
+[^232]: Ode 8 of Saint Andrew's Compline Triode, taking its irmos from the Burning Bush seen by Moses on Mount Sinai (Exodus 3:2). The troparia contemplate Christ's voluntary concealment of the day and hour of the end to cultivate humility in man, urge the soul to guard its heart against the corruption of the flesh, beseech the Good Shepherd to deliver the soul from the place of the goats, celebrate Christ as our true Passover sacrificed for sins (1 Corinthians 5:7), and extol the blessed hands, tears, and lips of the repentant harlot who washed the feet of the Savior with costly myrrh.
 
-[^233]: Ode 9 Heirmos and troparia of Saint Andrew's Compline Triode, meditating upon the Virgin Mary who conceived the co-eternal Word of God beyond the laws of nature. The troparia remind the believer that the present life is the time for spiritual labor and commerce with the talent of grace, and portray Christ reclining at dinner in the house of Simon the Pharisee, offering the unbought wealth of His divine mercy to the woman weeping at His feet.
+[^233]: Ode 9 Irmos and troparia of Saint Andrew's Compline Triode, meditating upon the Virgin Mary who conceived the co-eternal Word of God beyond the laws of nature. The troparia remind the believer that the present life is the time for spiritual labor and commerce with the talent of grace, and portray Christ reclining at dinner in the house of Simon the Pharisee, offering the unbought wealth of His divine mercy to the woman weeping at His feet.
 
 [^234]: The concluding troparia of Ode 9 of the Compline Triode, giving voice to the dramatic monologue of the sinful woman: *"My hands are defiled, my lips are those of a harlot, my life is unclean, my members are corrupted; yet forgive and loose me, O Christ!"* She contrasts her perishable, earthly fragrance with Christ's heavenly, living ointment, begging the Savior, whose very Name is ointment poured forth (Song of Songs 1:3), to grant her remission of transgressions.
 
@@ -14097,9 +14097,9 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^252]: Citation of Saint Epiphanius of Cyprus (*Epifanii*) describing the alabaster jar (*alavastron* / *vykion*): a narrow-necked glass vessel made without handles, broken by the woman so that the entire contents would be poured forth without withholding a drop.
 
-[^253]: Saint Cosmas's Ode 8 Heirmos: referencing Daniel 3:19, the tyrant Nebuchadnezzar's decree heating the Babylonian furnace sevenfold, through which the Three Holy Youths walked unharmed.
+[^253]: Saint Cosmas's Ode 8 Irmos: referencing Daniel 3:19, the tyrant Nebuchadnezzar's decree heating the Babylonian furnace sevenfold, through which the Three Holy Youths walked unharmed.
 
-[^254]: Saint Cosmas's Ode 9 Heirmos: "With pure souls and undefiled lips, come, let us magnify the undefiled and most pure Mother of Emmanuel..."
+[^254]: Saint Cosmas's Ode 9 Irmos: "With pure souls and undefiled lips, come, let us magnify the undefiled and most pure Mother of Emmanuel..."
 
 [^255]: The Exapostilarion (Photogogikon) of Holy Week (*Chertog tvoi vizhdu*), chanted thrice: "I see Thy bridal chamber adorned, O my Savior, and I have no garment that I may enter therein; enlighten the vesture of my soul, O Giver of light, and save me."
 
@@ -14123,17 +14123,17 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^265]: Old Testament Lection of Job 2:3–10 concluding the Ninth Hour / Presanctified Liturgy of Great and Holy Wednesday. Satan's second trial of Job, the afflicted patriarch sitting upon the dunghill scraping his sores with a potsherd, Job's wife prompting him to speak a word against God and die, and Job's steadfast reply: "If we have received good things from the hand of the Lord, shall we not endure evil things?"
 
-[^266]: Liturgical rubric for the conclusion of the Liturgy of the Presanctified Gifts on Great and Holy Wednesday: the chanting of Matthew pericopa 108 (Matt. 26:6–16), three prostrations after the transfer of the Holy Gifts and at "Blessed be the name of the Lord," the Ninth Ode Heirmos at the refectory, and the solemn cessation of Church prostrations until the bells ring for the Matins of Pascha.
+[^266]: Liturgical rubric for the conclusion of the Liturgy of the Presanctified Gifts on Great and Holy Wednesday: the chanting of Matthew pericopa 108 (Matt. 26:6–16), three prostrations after the transfer of the Holy Gifts and at "Blessed be the name of the Lord," the Ninth Ode Irmos at the refectory, and the solemn cessation of Church prostrations until the bells ring for the Matins of Pascha.
 
 [^267]: Compline chanted in the Narthex (*v Prytvorê*): the Three-Ode Canon (Odes 4, 8, 9) composed by Saint Andrew of Crete (*Tvorenie Gdna Andrea*), Tone 6, contemplating the Upper Room, the preparation of the Passover, and Judas's hardened heart.
 
-[^268]: Ode 4 Heirmos of Saint Andrew's Triode: Habakkuk's prophetic vision of the Lord's coming from the Virgin (Habakkuk 3:2).
+[^268]: Ode 4 Irmos of Saint Andrew's Triode: Habakkuk's prophetic vision of the Lord's coming from the Virgin (Habakkuk 3:2).
 
 [^269]: Sessional Hymn of Compline (*Tone 4, Podoben: "Thou hast appeared today" [Iavylsia nynê / Iavylsia dnest]*): Christ mystically revealing His holy death to His disciples.
 
-[^270]: Ode 8 Heirmos: Daniel 3, the heavenly hosts, Cherubim and Seraphim trembling before the Creator.
+[^270]: Ode 8 Irmos: Daniel 3, the heavenly hosts, Cherubim and Seraphim trembling before the Creator.
 
-[^271]: Ode 9 Heirmos: The seedless conception and ineffable birth of Emmanuel from the unwedded Mother.
+[^271]: Ode 9 Irmos: The seedless conception and ineffable birth of Emmanuel from the unwedded Mother.
 
 [^272]: Liturgical rubric on the cessation of the Midnight Office (*Polunochnitsa*) in church from Great Thursday until Saint Thomas Sunday, appointing it to be recited privately in cells (*v Keliiakh*).
 
@@ -14143,13 +14143,13 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^275]: The Full Canon of Great and Holy Thursday by Saint Cosmas of Maiuma (*Tone 6*), bearing the Greek alphabetic acrostic *ΤΗΙ ΜΑΚΡΑΙ ΠΕΜΠΤΗΙ ΜΑΚΡΟΝ ΥΜΝΟΝ ΕΞΑΔΩ* ("On the Long Thursday I chant a long hymn"), rendered in Slavonic as *Въ До́лгїи Четверто́къ до́лгꙋю пѣ́снь воспою̀*.
 
-[^276]: Ode 1 Heirmos: Exodus 14, the dividing of the Red Sea by Moses's rod, making a dry path for the unarmed Israelites and a watery grave for the fully-armed Egyptians.
+[^276]: Ode 1 Irmos: Exodus 14, the dividing of the Red Sea by Moses's rod, making a dry path for the unarmed Israelites and a watery grave for the fully-armed Egyptians.
 
 [^277]: Sessional Hymns after Ode 3: Tone 1 (*Podoben: "The Soldiers standing guard at Thy Tomb" [Grob tvoi]*), Tone 3 (*Podoben: "Of the Divine Faith" [Bozhii vêrê]*), and Tone 4 (*Podoben: "Thou hast appeared today" [Iavylsia nynê]*), meditating on Christ girding Himself with a towel and washing the disciples' feet, Peter's initial refusal and subsequent obedience.
 
-[^278]: Ode 4 Heirmos: Habakkuk 3:2-3, the Prophet foreseeing the ineffable mystery of Christ's love and the Father sending His only-begotten Son as a propitiation into the world.
+[^278]: Ode 4 Irmos: Habakkuk 3:2-3, the Prophet foreseeing the ineffable mystery of Christ's love and the Father sending His only-begotten Son as a propitiation into the world.
 
-[^279]: Ode 5 Heirmos: The Apostles bound with the bond of divine love, offering themselves to Christ and having their feet washed to preach peace to all (Isaiah 52:7; Romans 10:15).
+[^279]: Ode 5 Irmos: The Apostles bound with the bond of divine love, offering themselves to Christ and having their feet washed to preach peace to all (Isaiah 52:7; Romans 10:15).
 
 [^280]: Kontakion of Great and Holy Thursday (*Tone 2, Podoben: "Seeking the highest" [Vyshnikh ishchia]*): Judas receiving the bread into his hands while secretly stretching them forth to take the price of the Creator.
 
@@ -14167,11 +14167,11 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^287]: The conclusion of the Synaxarion: Christ led before Annas and Caiaphas, the Sanhedrin shifting the feast of the Passover because of their murderous haste, and the dismissal prayer of the Synaxarion.
 
-[^288]: Ode 7 Heirmos: Daniel 3:23-26, the Three Holy Children in the Babylonian furnace, refreshed by the angel of dew and praising the God of their fathers.
+[^288]: Ode 7 Irmos: Daniel 3:23-26, the Three Holy Children in the Babylonian furnace, refreshed by the angel of dew and praising the God of their fathers.
 
-[^289]: Ode 8 Heirmos: The Three Youths despising the tyrant Nebuchadnezzar's decree for the sake of their ancestral laws.
+[^289]: Ode 8 Irmos: The Three Youths despising the tyrant Nebuchadnezzar's decree for the sake of their ancestral laws.
 
-[^290]: Ode 9 Heirmos: The hospitable banquet and the immortal Table in the Upper Room, inviting the faithful to draw near with exalted minds.
+[^290]: Ode 9 Irmos: The hospitable banquet and the immortal Table in the Upper Room, inviting the faithful to draw near with exalted minds.
 
 [^291]: The Exapostilarion (*Chertog tvoi*, chanted thrice): "I see Thy bridal chamber adorned, O my Savior..."
 
@@ -14209,7 +14209,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^308]: The solemn Order of the Washing of Feet (*Chyn Umyveniia Noh*), celebrated after the Ambo Prayer of the Liturgy of Saint Basil the Great: the Abbot vesting in full sacerdotal robes, accompanied by the candlebearer, deacon, and twelve designated monks representing the twelve Apostles, specifically including the Doorkeeper (*Bratar*) and the Economos (*Ikonom*).
 
-[^309]: The procession to the Footwashing while chanting Psalm 50 and the Heirmos and Troparia of Ode 5 of the Holy Thursday Canon (*Tone 6*), followed by four Stichera Idiomela (Tones 1, 2, 3, 8) contemplating the Creator of the universe girding Himself with a linen cloth to wash the clay feet of His servants.
+[^309]: The procession to the Footwashing while chanting Psalm 50 and the Irmos and Troparia of Ode 5 of the Holy Thursday Canon (*Tone 6*), followed by four Stichera Idiomela (Tones 1, 2, 3, 8) contemplating the Creator of the universe girding Himself with a linen cloth to wash the clay feet of His servants.
 
 [^310]: Tone 8 Footwashing Sticheron: solemn warning to Judas that it were better for him had he never been conceived in his mother's womb, pointing out the tragic irony of grieving over the spilt costly myrrh while shamelessly betraying the Righteous Blood of Christ.
 
@@ -14255,9 +14255,9 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^331]: The Beatitudes (*Blazhenny*, Tone 4) chanted with twelve Passion troparia at Holy Friday Matins, commemorating the good thief entering paradise through the wood of the Cross, and meditating on the life-giving stream of blood and water flowing from Christ's pierced side as the source of the four Holy Gospels.
 
-[^332]: Prokimenon (*Tone 4*): "They parted My garments among them, and upon My vesture did they cast lots" (Ps. 21:19 [LXX]), followed by the Seventh Passion Gospel: Matthew 27:33–54 (the crucifixion, darkness over all the earth, the tearing of the veil, and the centurion's confession), the reading from the Homilies of Saint John Chrysostom on Matthew, and the Eighth Passion Gospel: Luke 23:32–49.
+[^332]: Prokeimenon (*Tone 4*): "They parted My garments among them, and upon My vesture did they cast lots" (Ps. 21:19 [LXX]), followed by the Seventh Passion Gospel: Matthew 27:33–54 (the crucifixion, darkness over all the earth, the tearing of the veil, and the centurion's confession), the reading from the Homilies of Saint John Chrysostom on Matthew, and the Eighth Passion Gospel: Luke 23:32–49.
 
-[^333]: The Holy Friday Matins Canon Triode (*Tripysnets*, Tone 6) composed by Saint Cosmas of Maiuma (*Tvoriénie Hospodyna Kozmy*), with the poetic Greek acrostic *PRO SABBATON TE* ("Before the Sabbath"), Odes 5, 8, and 9: opening with Ode 5 Heirmos ("Early in the morning unto Thee do I rise, O Word of God...") and meditating on the disciples ascending Mount Olivet after the Mystical Supper.
+[^333]: The Holy Friday Matins Canon Triode (*Tripysnets*, Tone 6) composed by Saint Cosmas of Maiuma (*Tvoriénie Hospodyna Kozmy*), with the poetic Greek acrostic *PRO SABBATON TE* ("Before the Sabbath"), Odes 5, 8, and 9: opening with Ode 5 Irmos ("Early in the morning unto Thee do I rise, O Word of God...") and meditating on the disciples ascending Mount Olivet after the Mystical Supper.
 
 [^334]: Holy Friday Matins: the conclusion of Ode 5 of the Canon Triode (Saint Cosmas of Maiuma), followed by the Kontakion and Ikos (*Tone 8*), meditating upon the Virgin Mary weeping with disheveled hair as she follows her Son led to the slaughter, recalling the miracle of the wedding feast at Cana in Galilee.
 
@@ -14273,9 +14273,9 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^340]: Patristic typology of the Passion in the Synaxarion: Christ crucified on the sixth day and sixth hour corresponding to the creation and fall of Adam; the wood of the Cross answering the forbidden tree; the gall answering the taste of the fruit; the buffeting answering human freedom; the purple robe replacing the coats of skins; the pierced side answering Adam's rib; the water symbolizing Baptism, and the Blood signed as by a royal king.
 
-[^341]: Holy Friday Matins Canon Triode, Ode 8 (*Tone 6*): Heirmos ("The godly Children exposed the body of god-opposing malice...") and troparia on Christ admonishing the disciples to watch and pray in Gethsemane, warning Simon Peter of his impending threefold denial.
+[^341]: Holy Friday Matins Canon Triode, Ode 8 (*Tone 6*): Irmos ("The godly Children exposed the body of god-opposing malice...") and troparia on Christ admonishing the disciples to watch and pray in Gethsemane, warning Simon Peter of his impending threefold denial.
 
-[^342]: Holy Friday Matins Canon Triode, Ode 9 (*Tone 6*): Heirmos ("More honorable than the Cherubim...") and troparia on the lawless assembly dragging the Creator like a sheep to the slaughter, followed by the Passion Exapostilarion chanted thrice: "The Wise Thief didst Thou make worthy of Paradise in a single hour, O Lord..."
+[^342]: Holy Friday Matins Canon Triode, Ode 9 (*Tone 6*): Irmos ("More honorable than the Cherubim...") and troparia on the lawless assembly dragging the Creator like a sheep to the slaughter, followed by the Passion Exapostilarion chanted thrice: "The Wise Thief didst Thou make worthy of Paradise in a single hour, O Lord..."
 
 [^343]: The Ninth Passion Gospel: John 19:25–37 (Christ commending His Mother to the beloved disciple, "It is finished", the piercing of His side with the spear, and the fulfillment of the Scriptures: "A bone of Him shall not be broken" and "They shall look on Him Whom they pierced").
 
@@ -14439,29 +14439,29 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^423]: The rubrical placement of the Gospel reading at Holy Saturday Matins. The 1642 Slozka imprint specifies reading Section 114 of the Gospel of Saint Matthew (Matt. 27:62–66, the account of the Chief Priests petitioning Pilate for a military guard and sealing the sepulchre) or its Patristic commentary (*Tolkovanīe*) immediately after the Sessional Hymn, followed directly by Psalm 50 (*Miserere*). The rubric explicitly prohibits the chanting of the festive hymn "Having beheld the Resurrection of Christ" (*Въскрⷭ҇нїе Хв҃о, Не гле́мъ*), preserving the solemn expectant silence of the Sabbath before the nocturnal Paschal celebration.
 
-[^424]: The Canon of Great and Holy Saturday in Tone 6 is one of the supreme monuments of Byzantine hymnography, displaying a composite authorship spanning the 8th and 9th centuries. The initial rubrical inscription explicitly documents its threefold composition: Odes 1 through 5 were composed by Mark the Monk, Bishop of Hydrous (Otranto in southern Apulia, 9th c.); the Heirmoi were penned by the famed Byzantine poetess and hymnographer the Nun Kassia (Kassiane, c. 810–865); and Odes 6 through 9 were authored by Saint Cosmas the Melodist, Bishop of Maiuma (8th c.). The acrostic formed by the initial Greek letters of the troparia is recorded as *ΚΑΙ ΣΗΜΕΡΟΝ ΔΕ ΣΑΒΒΑΤΟΝ ΜΕΛΠΩ ΜΕΓΑ* ("And today I sing the Great Sabbath"), with individual Greek capital letters printed in the margins alongside each stanza.
+[^424]: The Canon of Great and Holy Saturday in Tone 6 is one of the supreme monuments of Byzantine hymnography, displaying a composite authorship spanning the 8th and 9th centuries. The initial rubrical inscription explicitly documents its threefold composition: Odes 1 through 5 were composed by Mark the Monk, Bishop of Hydrous (Otranto in southern Apulia, 9th c.); the Irmoi were penned by the famed Byzantine poetess and hymnographer the Nun Kassia (Kassiane, c. 810–865); and Odes 6 through 9 were authored by Saint Cosmas the Melodist, Bishop of Maiuma (8th c.). The acrostic formed by the initial Greek letters of the troparia is recorded as *ΚΑΙ ΣΗΜΕΡΟΝ ΔΕ ΣΑΒΒΑΤΟΝ ΜΕΛΠΩ ΜΕΓΑ* ("And today I sing the Great Sabbath"), with individual Greek capital letters printed in the margins alongside each stanza.
 
-[^425]: Ode 1 Heirmos ("Волно́ю Морско́ю скры́вшаго дре́вле..."): Kassia's masterwork in Tone 6, drawing an antinomic parallel between the Exodus and the Entombment. The surging waves of the Red Sea that submerged the tyrant Pharaoh of old are typologically mirrored by the earth covering the Savior; yet whereas the children of Israel were delivered through the sea, the spiritual children of those redeemed now bury their Deliverer in the ground, joining the maiden Miriam in chanting a triumphant song of praise.
+[^425]: Ode 1 Irmos ("Волно́ю Морско́ю скры́вшаго дре́вле..."): Kassia's masterwork in Tone 6, drawing an antinomic parallel between the Exodus and the Entombment. The surging waves of the Red Sea that submerged the tyrant Pharaoh of old are typologically mirrored by the earth covering the Savior; yet whereas the children of Israel were delivered through the sea, the spiritual children of those redeemed now bury their Deliverer in the ground, joining the maiden Miriam in chanting a triumphant song of praise.
 
-[^426]: Ode 3 Heirmos ("Тебѐ на вода́хъ повѣ́сившаго всю̀ зе́млю неѡдержи́мѡ..."): The cosmological paradox of Christ's burial. He Who suspended the entire cosmos upon the abyss of waters is suspended as a mortal corpse upon the Tree of Calvary, and voluntarily enclosed within a narrow rock-hewn sepulchre secured by clay seals, fulfilling the prophetic vision of Habakkuk and Job.
+[^426]: Ode 3 Irmos ("Тебѐ на вода́хъ повѣ́сившаго всю̀ зе́млю неѡдержи́мѡ..."): The cosmological paradox of Christ's burial. He Who suspended the entire cosmos upon the abyss of waters is suspended as a mortal corpse upon the Tree of Calvary, and voluntarily enclosed within a narrow rock-hewn sepulchre secured by clay seals, fulfilling the prophetic vision of Habakkuk and Job.
 
 [^427]: Sessional Hymn (*Сѣда́ленъ*) following Ode 3 in Tone 1, meditating upon the Roman watchmen struck with deadly stupor by the incandescent lightning of the Angel of the Lord rolling back the stone from the sepulchre.
 
-[^428]: Ode 4 Heirmos ("Е҆́же на Крⷭ҇тѣ̀ твоѐ Бж҃е́ственное смотре́нїе..."): Habakkuk's ecstatic vision of the divine condescension (*synkatabasis*). The troparia interpret Holy Saturday as the ultimate fulfillment of the Genesis Sabbath: having rested from the six days of cosmic creation on the seventh day, the Word of God now rests bodily in the grave on the Great Sabbath after accomplishing the new creation through His Cross, while His deified soul descends to destroy the infernal bastions of Hades.
+[^428]: Ode 4 Irmos ("Е҆́же на Крⷭ҇тѣ̀ твоѐ Бж҃е́ственное смотре́нїе..."): Habakkuk's ecstatic vision of the divine condescension (*synkatabasis*). The troparia interpret Holy Saturday as the ultimate fulfillment of the Genesis Sabbath: having rested from the six days of cosmic creation on the seventh day, the Word of God now rests bodily in the grave on the Great Sabbath after accomplishing the new creation through His Cross, while His deified soul descends to destroy the infernal bastions of Hades.
 
-[^429]: Ode 5 Heirmos ("Бг҃оѧвле́нїа твоегѡ̀ Хрⷭ҇те..."): Grounded in the eschatological vision of Isaiah 26:19 ("Thy dead men shall live, together with my dead body shall they arise"). Joseph of Arimathea is designated as the "noble counselor" (*бл҃гоѡбра́зный Совѣ́тникъ* / Greek: *εὐσχήμων βουλευτής*), whose pious action reflects the primordial, eternal counsel (*boulē*) of the Holy Trinity to redeem humanity through the voluntary death of the Son.
+[^429]: Ode 5 Irmos ("Бг҃оѧвле́нїа твоегѡ̀ Хрⷭ҇те..."): Grounded in the eschatological vision of Isaiah 26:19 ("Thy dead men shall live, together with my dead body shall they arise"). Joseph of Arimathea is designated as the "noble counselor" (*бл҃гоѡбра́зный Совѣ́тникъ* / Greek: *εὐσχήμων βουλευτής*), whose pious action reflects the primordial, eternal counsel (*boulē*) of the Holy Trinity to redeem humanity through the voluntary death of the Son.
 
-[^430]: The transitional inscription at Ode 6: *Творе́нїе Гїакѡ́смы* ("The Work of Saint Cosmas"), marking the boundary where the hymnography of Saint Cosmas of Maiuma begins. The Heirmos draws upon the sign of the Prophet Jonah (Jonah 2:1–10; Matthew 12:40), emerging untouched from the belly of the sea-monster as from a bridal chamber, and issues a solemn apostrophe to the Roman sepulchral guard (*Кꙋстѡді́а* / Latin: *custodia*), warning them that in serving the deceitful machinations of the Sanhedrin, they have forsaken the true mercy of God.
+[^430]: The transitional inscription at Ode 6: *Творе́нїе Гїакѡ́смы* ("The Work of Saint Cosmas"), marking the boundary where the hymnography of Saint Cosmas of Maiuma begins. The Irmos draws upon the sign of the Prophet Jonah (Jonah 2:1–10; Matthew 12:40), emerging untouched from the belly of the sea-monster as from a bridal chamber, and issues a solemn apostrophe to the Roman sepulchral guard (*Кꙋстѡді́а* / Latin: *custodia*), warning them that in serving the deceitful machinations of the Sanhedrin, they have forsaken the true mercy of God.
 
 [^431]: The Kontakion of Great and Holy Saturday in Tone 6, set to the automelon model *Τὴν ἄβυσσον ὁ κλείσας* ("He Who closed the abyss" / Church Slavonic witness: *Вкопне́ннаго* or *Бе́зднꙋ затвори́вый*). The text presents the cosmic antithesis between the infinite Creator Who bound the deep and His motionless corpse wrapped in spices and an earthen shroud, while the accompanying Ikos catalogues the universal convulsing of nature: the sun darkening, stars falling, rocks cleaving, and the graves of the holy saints opening in anticipation of the third-day Resurrection.
 
 [^432]: The Synaxarion of Great and Holy Saturday (*Сѷнаѯа́ръ, въ Ст҃ꙋ́ю и҆ Вели́кꙋю Сꙋббѡ́тꙋ*), traditionally attributed to Nicephorus Callistus Xanthopoulos (14th c.). The text offers a profound Patristic exposition of the Sabbath rest, the hypostatic union during death, the harrowing of Hades, and the dogmatic distinction between natural death as the separation of soul from body (*phthora* / *разрѣше́нїе дш҃и ѿ тѣ́ла*) and physical putrefaction / decomposition (*diaphthora* / *раста́ѧнїе пло́ти и҆ ꙋ҆де́съ*), from which Christ's body was preserved incorruptible in the tomb, fulfilling Psalm 15:10 ("Neither wilt Thou suffer Thine Holy One to see corruption").
 
-[^433]: Ode 7 Heirmos ("Неизрече́нное чꙋ́до, въ Пе́щи и҆зба́вивый Препⷣбныѧ Дѣ́ти..."): The typological parallel between the Three Holy Children delivered unburnt from the Babylonian fiery furnace (Daniel 3) and Christ lying lifeless in the rock tomb without seeing corruption, while the radiant fire of His Divinity invades and disarms the abyss of Hades.
+[^433]: Ode 7 Irmos ("Неизрече́нное чꙋ́до, въ Пе́щи и҆зба́вивый Препⷣбныѧ Дѣ́ти..."): The typological parallel between the Three Holy Children delivered unburnt from the Babylonian fiery furnace (Daniel 3) and Christ lying lifeless in the rock tomb without seeing corruption, while the radiant fire of His Divinity invades and disarms the abyss of Hades.
 
-[^434]: Ode 8 Heirmos ("Оу҆жасни́сѧ боѧ́сѧ Нб҃о..."): The universal summons to all celestial and terrestrial creatures to marvel at the burial of the Most High God. The rubric explicitly directs the complete omission of the Marian Magnificat (*Честнѣ́йшꙋю Херꙋвїмъ, напое́мъ* / "We do not sing 'More honorable than the Cherubim'"), moving directly into the Paschal dialogue of Ode 9.
+[^434]: Ode 8 Irmos ("Оу҆жасни́сѧ боѧ́сѧ Нб҃о..."): The universal summons to all celestial and terrestrial creatures to marvel at the burial of the Most High God. The rubric explicitly directs the complete omission of the Marian Magnificat (*Честнѣ́йшꙋю Херꙋвїмъ, напое́мъ* / "We do not sing 'More honorable than the Cherubim'"), moving directly into the Paschal dialogue of Ode 9.
 
-[^435]: Ode 9 Heirmos ("Не рыда́й менѐ Мт҃и, зрѧ́щи во Гро́бѣ..." / Greek: *Μὴ ἐποδύρου μου, Μῆτερ*): The celebrated hymn of comfort addressed by the entombed Savior to His sorrowing Mother. The troparia are structured as a dramatic dialogue between the Mother of God, who weeps at the sight of her dead and breathless Son, and Christ, Who assures her that His descent into the grave is the divine means of despoiling Hades and raising the fallen race of Adam and Eve in glory on the third day.
+[^435]: Ode 9 Irmos ("Не рыда́й менѐ Мт҃и, зрѧ́щи во Гро́бѣ..." / Greek: *Μὴ ἐποδύρου μου, Μῆτερ*): The celebrated hymn of comfort addressed by the entombed Savior to His sorrowing Mother. The troparia are structured as a dramatic dialogue between the Mother of God, who weeps at the sight of her dead and breathless Son, and Christ, Who assures her that His descent into the grave is the divine means of despoiling Hades and raising the fallen race of Adam and Eve in glory on the third day.
 
 [^436]: The Stichera Idiomela at the Praises (*На Хвали́техъ Стїхи́ры самогла́сны*) in Tones 2 and 6. The concluding Doxasticon (*Сла́ва*) in Tone 6 ("Дне́шнїй де́нь та́иннѡ, вели́кїй Мѡѷси́й проѡбразова́ше..."), composed by Saint Cosmas, provides the definitive liturgical synthesis of the Great Sabbath: Moses mystically prefigured this day when he declared that God rested from all His works, for Christ rested in the tomb through the dispensation of death, to rise again and grant eternal life to humanity.
 
@@ -14561,7 +14561,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^484]: The Ypakoë of Pascha (Tone 4): Sung after Ode 3 in place of the customary Kathisma/Sessional Hymn. The Greek term *Hypakoë* (*Ὑπακοή*, lit. "hearkening" or "reverent hearing") signifies a contemplative hymn commemorating the Holy Myrrh-bearing Women who went early to the tomb and heard the archangel proclaim that the Lord is risen.
 
-[^485]: The Patristic Reading from St. Gregory the Theologian: Oration 45 (*On Holy Pascha*, PG 36:623–664), opening with the prophetic stance of Habakkuk: "I will stand upon my watch..." (Habakkuk 2:1), directly echoing the opening heirmos of Ode 4.
+[^485]: The Patristic Reading from St. Gregory the Theologian: Oration 45 (*On Holy Pascha*, PG 36:623–664), opening with the prophetic stance of Habakkuk: "I will stand upon my watch..." (Habakkuk 2:1), directly echoing the opening irmos of Ode 4.
 
 [^486]: The Paschal Kontakion and Ikos (Tone 8): Attributed to St. Romanos the Melodist, chanted after Ode 6 of the Canon, celebrating Christ's voluntary descent into the grave as the Immortal Victor, breaking the power of Hades, and bringing the joyous proclamation to the Myrrh-bearers and the Apostles.
 
@@ -14569,11 +14569,11 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^488]: Woodcut Engraving of the Holy Myrrh-bearing Women and the Risen Christ: Folio 175 (p179) features a fine 17th-century Ruthenian woodcut engraving depicting the Myrrh-bearing Women arriving at the empty rock-hewn tomb greeted by the radiant Angel, while the adjacent scene portrays the appearance of the Risen Lord to St. Mary Magdalene in the garden, bearing the inscribed dialogue label *Раббуни!* ("Rabboni!").
 
-[^489]: Patristic Reckoning of the Three Days and Nights: The Synaxarion presents two classical patristic solutions for calculating the "three days and three nights" of Christ's entombment (Matthew 12:40): first, by civil synecdoche (where any portion of a 24-hour night-day cycle represents the whole period); and second, by reckoning the supernatural three-hour darkness on Good Friday (from the sixth to the ninth hour) as a separate night, followed by the return of light as an extra day.
+[^489]: Patristic Reckoning of the Three Days and Nights: The Synaxarion presents two classical patristic solutions for calculating the "three days and three nights" of Christ's entombment (Matthew 12:40): first, by civil synecdoche (where any portion of a 24-hour night-day cycle represents the whole period); and second, by reckoning the supernatural three-hour darkness on Great Friday (from the sixth to the ninth hour) as a separate night, followed by the return of light as an extra day.
 
 [^490]: The Hymn "Having Beheld the Resurrection of Christ": Sung thrice after the Synaxarion in the Ruthenian recension, followed by the Paschal sticheron *Jesus, having risen from the tomb, as He foretold, has given us eternal life and great mercy* (Tone 6).
 
-[^491]: Ode 9 Heirmos of the Paschal Canon: "Shine, shine, O New Jerusalem..." (*Свѣти́ся свѣти́ся но́вый І҆ерли́ме*), composed by St. John of Damascus based on Isaiah 60:1 ("Arise, shine, for thy light is come, and the glory of the Lord is risen upon thee").
+[^491]: Ode 9 Irmos of the Paschal Canon: "Shine, shine, O New Jerusalem..." (*Свѣти́ся свѣти́ся но́вый І҆ерли́ме*), composed by St. John of Damascus based on Isaiah 60:1 ("Arise, shine, for thy light is come, and the glory of the Lord is risen upon thee").
 
 [^492]: The Paschal Exapostilarion (Photogogikon / Svitylen): "Having fallen asleep in the flesh as a mortal, O King and Lord..." (*Пло́тїю ꙋ҆снꙋ́въ ꙗ҆́кѡ ме́ртвъ*), attributed to St. John of Damascus, chanted thrice to the model melody (*Podoben*) "Thou hast visited us" (*Посѣти́лъ ны*).
 
@@ -14653,7 +14653,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^530]: Typikon Chapter 105 (*Глава̀, р҃е*) in the 1642 Lviv Triodion: Comprehensive rubrical statute governing the concurrence of the Feast of the Holy Great-Martyr George (*Yurii*, April 23) when it coincides with the Sunday of Saint Thomas (Antipascha).
 
-[^531]: The Canon of Thomas Sunday, composed by St. John of Damascus (*І҆ѡа́нна Мона́ха*), Tone 1: With the poetic heirmos "Let us all sing a song of victory..." and the Paschal katavasia "The Day of Resurrection" (*Voskreseniia den*).
+[^531]: The Canon of Thomas Sunday, composed by St. John of Damascus (*І҆ѡа́нна Мона́ха*), Tone 1: With the poetic irmos "Let us all sing a song of victory..." and the Paschal katavasia "The Day of Resurrection" (*Voskreseniia den*).
 
 [^532]: Appointed Patristic homily after Ode 3 of Matins: St. Gregory the Theologian, Oratio 44 (*In novam Dominicam* / *Ѡ҆ бновле́нїа почита́ити* / "On the New Sunday: to honor renewal is an ancient law"), celebrating the renewal of the week and creation through the Resurrection.
 
@@ -14661,9 +14661,9 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^534]: Folk-etymological and anatomical gloss on the Greek name *Didymus* (*Близне́цъ* / Twin): The Synaxarion records the Byzantine tradition that Thomas had two joined fingers on his right hand from birth (the middle and index fingers), alongside the primary translation of the Aramaic name *T'oma* as "Twin".
 
-[^535]: The Heirmos of Ode 7: "When the musical harmony summoned the people to worship the image...", drawing upon the biblical narrative of the Three Holy Youths before Nebuchadnezzar's golden image in Babylon (Daniel 3:5–7) and the conversion of the fiery furnace into dew.
+[^535]: The Irmos of Ode 7: "When the musical harmony summoned the people to worship the image...", drawing upon the biblical narrative of the Three Holy Youths before Nebuchadnezzar's golden image in Babylon (Daniel 3:5–7) and the conversion of the fiery furnace into dew.
 
-[^536]: Katavasiai of Ode 7 and Ode 8 of Thomas Sunday: The Katavasia of Ode 7 is the Paschal Heirmos "The Children delivered from the furnace" (*Otroki ot peshchi*); for Ode 8, "This chosen and holy day" (*Sei ubo narechennyi*). The rubric notes that the Magnificat (*Chestneishuiu*) is omitted, moving directly to Ode 9.
+[^536]: Katavasiai of Ode 7 and Ode 8 of Thomas Sunday: The Katavasia of Ode 7 is the Paschal Irmos "The Children delivered from the furnace" (*Otroki ot peshchi*); for Ode 8, "This chosen and holy day" (*Sei ubo narechennyi*). The rubric notes that the Magnificat (*Chestneishuiu*) is omitted, moving directly to Ode 9.
 
 [^537]: The Exapostilarion (*Svitylen*) of Thomas Sunday Matins: Chanted in Tone 4 to the melody "Having Adorned the Heavens with Stars" (*Nebo zvezdami*): "Examining with thy hand the wounds of My members, be not faithless unto Me, O Thomas...", followed by the Doxastikon of the Praises ("After eight days from Thy rising, O Jesus, King...").
 
@@ -14697,7 +14697,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^552]: Acrostic of the Wednesday Paschaltide Beatitudes Triodion: Composed by St. Joseph the Hymnographer, bearing the Greek alphabetic acrostic `ΑΙΝΩ ΘΕΩ ΙΩΣΗΦ` (*Aino Theo Ioseph* / "Joseph hymns God"), transliterated directly into Cyrillic as `ДІНОѲЕѠНІѠСИФ` (with Slavonic explanation `Хвали́ Бг҃а І҆ѡ́сифъ`), with its troparia assigned to the Beatitudes verses across Odes 1, 8, and 9.
 
-[^553]: Katavasia Heirmos of Ode 8 on Wednesday Beatitudes: Chanted as "A marvelous wonder: the burning bush remained unconsumed" (*Chudo prevelie: v kupine neopalimoi*), celebrating the divine fire that does not burn mortal flesh, typologically connecting the bush seen by Moses with Thomas touching Christ's side.
+[^553]: Katavasia Irmos of Ode 8 on Wednesday Beatitudes: Chanted as "A marvelous wonder: the burning bush remained unconsumed" (*Chudo prevelie: v kupine neopalimoi*), celebrating the divine fire that does not burn mortal flesh, typologically connecting the bush seen by Moses with Thomas touching Christ's side.
 
 [^554]: Poetic accumulation of Paschal titles: In the Stichera of the Feast at Wednesday Vespers (Tone 2, Podoben: "When from the Tree"), the hymnographer piles up ecstatic epithets: "The present Feast is Pascha, mystical Pascha, divine Pascha, saving Pascha, Pascha leading us unto immortal life, Pascha taking away every sorrow from our midst, Pascha granting the grace of gladness unto the disciples", maintaining the festive Paschal atmosphere throughout the Afterfeast of Antipascha.
 
@@ -14745,7 +14745,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^576]: Genealogy of Salome and the Myrrh-bearing Women according to the Byzantine-Ruthenian Synaxarion: Preserving the ancient Eastern tradition recorded by St. Epiphanius of Salamis and Nikephoros Kallistos that Joseph the Betrothed had four sons (James the Brother of the Lord/the Less, Joses, Simeon, and Jude) and three daughters (Esther, Tamar, and Salome the wife of Zebedee) by his first marriage, thereby making John the Evangelist and James the sons of Zebedee relatives of the Lord according to the flesh.
 
-[^577]: Codicological folio cross-reference: The rubric refers to folio 133 (`сл҃г`), corresponding to physical leaf `p237` in this edition, where the Heirmoi, Troparia, and Theotokia of Ode 7 of the Paschal Canon of St. John of Damascus are printed.
+[^577]: Codicological folio cross-reference: The rubric refers to folio 133 (`сл҃г`), corresponding to physical leaf `p237` in this edition, where the Irmoi, Troparia, and Theotokia of Ode 7 of the Paschal Canon of St. John of Damascus are printed.
 
 [^578]: Third Matins Resurrection Gospel Sticheron (Eothinon 3), Tone 6 (*S myry prishedshim yazhe s Marieyu zhenam*): Attributed to Emperor Leo VI the Wise (886–912), based on the third Sunday Matins Resurrection Gospel reading from Mark 16:9–20 appointed for this Sunday.
 
@@ -14871,7 +14871,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^639]: Greek Alphabetic Acrostic of the Triodion Beatitudes for Thursday: The acrostic 'АІНЕСІС КѴРІѠ' transliterates the Byzantine Greek 'ΑΙΝΕΣΙΣ ΚΥΡΙΩ' (*Ainesis Kyrio* / 'Praise unto the Lord'), explicitly explained by the 1642 Slavonic rubric as 'Хвала̀ Гдⷭ҇ꙋ'.
 
-[^640]: On Thursday of the Fourth Week after Pascha, continuing the Triodion at the Beatitudes (acrostic: *Ainesis Kyrio*, "Praise unto the Lord"), Tone 3. The 1642 Slozka print gives troparia of Ode 1, Heirmos and troparia of Ode 8 (*И҆́же въ пла́мени*), and Ode 9 (*Тебѐ неѡпали́мꙋю кꙋпинꙋ̀*).
+[^640]: On Thursday of the Fourth Week after Pascha, continuing the Triodion at the Beatitudes (acrostic: *Ainesis Kyrio*, "Praise unto the Lord"), Tone 3. The 1642 Slozka print gives troparia of Ode 1, Irmos and troparia of Ode 8 (*И҆́же въ пла́мени*), and Ode 9 (*Тебѐ неѡпали́мꙋю кꙋпинꙋ̀*).
 
 [^641]: Thursday evening at "Lord, I have cried," Stichera of Mid-Pentecost, Tone 5, *Podoben: "Rejoice" (Ра́дꙋися).* The Ruthenian recension sets three prosomoia honoring the midpoint of the feast and the living water promised by Christ.
 
@@ -14881,7 +14881,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^644]: Friday of the Fourth Week at Matins, Aposticha Stichera, Tone 2, *Podoben: "O house of Ephratha" (До́ме є҆ѵфра́ѳовъ).*
 
-[^645]: Friday of the Fourth Week at the Beatitudes, Triodion whose Greek acrostic is *LOI DOISO THEOS* (ΛΟΙ ΔΩΣΩ ΘΕΩ, rendered into Church Slavonic as *Сла́ва тебѣ̀ Бж҃е*, "Glory to Thee, O God"), Tone 3, Ode 5, Heirmos: "As Isaiah saw" (*Ꙗ҆́кѡ ви́дѣ И҆са́і́а*).
+[^645]: Friday of the Fourth Week at the Beatitudes, Triodion whose Greek acrostic is *LOI DOISO THEOS* (ΛΟΙ ΔΩΣΩ ΘΕΩ, rendered into Church Slavonic as *Сла́ва тебѣ̀ Бж҃е*, "Glory to Thee, O God"), Tone 3, Ode 5, Irmos: "As Isaiah saw" (*Ꙗ҆́кѡ ви́дѣ И҆са́і́а*).
 
 [^646]: Friday evening at "Lord, I have cried," Stichera of Mid-Pentecost, Tone 4, *Podoben: "O heavenly orders" (Нб҃нымъ чи́нѡ).*
 
@@ -14929,7 +14929,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^668]: Physical leaf p280. Matins Canon of Mid-Pentecost, Tone 4, by St. Theophanes the Branded.
 
-[^669]: The 1642 Slozka codex preserves an explicit alternative rubrical provision: either the heirmos of the present Canon of the Samaritan Woman (Ode 1, Joseph) is sung as Katavasia, or following Greek typika (ꙗ҆́кѡже в Грє́ческомъ), both choirs assemble in the center to sing the Paschal Katavasia ("The Day of Resurrection").
+[^669]: The 1642 Slozka codex preserves an explicit alternative rubrical provision: either the irmos of the present Canon of the Samaritan Woman (Ode 1, Joseph) is sung as Katavasia, or following Greek typika (ꙗ҆́кѡже в Грє́ческомъ), both choirs assemble in the center to sing the Paschal Katavasia ("The Day of Resurrection").
 
 [^670]: The Canon of the Sunday of the Samaritan Woman is composed by St. Joseph the Hymnographer (c. 816–886), bearing the acrostic Творе́нїе І҆ѡ́сифово.
 
@@ -14943,7 +14943,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^675]: The Synaxarion details the martyrdom of St. Photina (identified with the Samaritan woman) under Emperor Nero alongside her seven sons (Victor/Photinus, Joses, et al.), the subsequent translation of her head by Emperor Justinian I to the Great Church of Hagia Sophia in Constantinople, and the veneration of the well-stone in the eastern exonarthex.
 
-[^676]: The rubric records Greek recensional practice (по зво́дꙋ гре́ческомꙋ): throughout the Paschal season, the Magnificat (Luke 1:46–55) with its refrain "More honorable than the Cherubim" is omitted at Ode 9 in favor of the festive heirmoi and troparia.
+[^676]: The rubric records Greek recensional practice (по зво́дꙋ гре́ческомꙋ): throughout the Paschal season, the Magnificat (Luke 1:46–55) with its refrain "More honorable than the Cherubim" is omitted at Ode 9 in favor of the festive irmoi and troparia.
 
 [^677]: Physical leaf p214. Exapostilarion of Holy Pascha: "Having fallen asleep in the flesh..."
 
@@ -15003,7 +15003,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^705]: Rubric governing the rare Paschal confluence when Key 30 [Л] occurs, requiring the service of the Holy Apostle and Evangelist John the Theologian (May 8) to be combined with the Sunday of the Blind Man, following the order specified on fols. 234-235 (physical leaves p238-p239).
 
-[^706]: The Greek acrostic printed in the 1642 Slozka edition transliterates the Greek: Κανὼν πέμπτος φωτὶ τῷ τριφαεῖ ("Fifth Canon unto the Thrice-radiant Light"). The Heirmos directs the reader to the Sunday Midnight Office of Tone 5 in the Octoechos.
+[^706]: The Greek acrostic printed in the 1642 Slozka edition transliterates the Greek: Κανὼν πέμπτος φωτὶ τῷ τριφαεῖ ("Fifth Canon unto the Thrice-radiant Light"). The Irmos directs the reader to the Sunday Midnight Office of Tone 5 in the Octoechos.
 
 [^707]: Refers to the homiletic commentary on John 9:1-38 by St. John Chrysostom (Homilies 56, 57, and 58 on the Gospel of John).
 
@@ -15113,7 +15113,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^760]: The 1642 text misidentifies the Gospel reading as "Еѵа́ггелїе ѿ Матѳе́а: зача́ло од҃", whereas the incipit "Воскре́съ І҆исоу́съ заꙋ́тра въ пе́рвꙋю сꙋббѡ́тꙋ" corresponds to Mark 16:9-20 (Pericope 71), which is the Third Resurrection Matins Gospel appointed for the Ascension.
 
-[^761]: First Canon of the Ascension (Tone 5), composed by St. John of Damascus ("Кѵ́ръ І҆ѡа́нна Мона́ха"), sung with the Heirmos twice and Troparia on 6.
+[^761]: First Canon of the Ascension (Tone 5), composed by St. John of Damascus ("Кѵ́ръ І҆ѡа́нна Мона́ха"), sung with the Irmos twice and Troparia on 6.
 
 [^762]: Second Canon of the Ascension (Tone 4), composed by St. Joseph the Hymnographer, bearing an alphabetical acrostic in Odes 1-7, and the Greek acrostic ὨΙΔΗ ІѠСИФ ("Song of Joseph") across Odes 8-9.
 
@@ -15137,7 +15137,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^772]: Acts 1:12; the rabbinic and patristic definition of a Sabbath day's journey as 2,000 cubits or 2,040 paces, derived from Joshua 3:4 (the distance prescribed between the Ark of the Covenant and the people of Israel).
 
-[^773]: Heirmos of Ode 7, Canon 2 (Tone 4): "Не послужи́ша тва́ри богому́дрїи па́че Зижди́теля..." ("The godly-minded youth worshipped not the creature rather than the Creator...").
+[^773]: Irmos of Ode 7, Canon 2 (Tone 4): "Не послужи́ша тва́ри богому́дрїи па́че Зижди́теля..." ("The godly-minded youth worshipped not the creature rather than the Creator...").
 
 [^774]: Katavasia of Ode 7 from the Iambic Canon of Pentecost (Tone 4): "The harmonious song of the pipes ordered reverence for the lifeless image made of gold..."
 
@@ -15209,17 +15209,17 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^808]: John 21:1–14 (10th Resurrection Matins Gospel, Pericope 65).
 
-[^809]: Heirmos of the Resurrection Canon in Tone 6, Ode 1 (Exodus 15:1–19).
+[^809]: Irmos of the Resurrection Canon in Tone 6, Ode 1 (Exodus 15:1–19).
 
-[^810]: Heirmos of the Canon of the Ascension in Tone 5, Ode 1 ("Unto God the Savior...").
+[^810]: Irmos of the Canon of the Ascension in Tone 5, Ode 1 ("Unto God the Savior...").
 
 [^811]: Canon of the Holy Fathers of the First Ecumenical Council in Tone 6, Ode 1, composed with the Greek acrostic: ΤΟΝ ΠΡΩΤΟΝ ΥΜΝΩ ΣΥΛΛΟΓΟΝ ΤΩΝ ΠΟΙΜΕΝΩΝ ("The first assembly of shepherds I praise").
 
 [^812]: Double Katavasia rubric: the 1642 Slozka prescribes the Katavasia of the Ascension ("Unto God the Savior..."), with an alternative option according to the Greek usage (the Iambic Pentecost Katavasia: "Covered by the divine cloud...").
 
-[^813]: Heirmos of the Resurrection Canon in Tone 6, Ode 3 (1 Samuel 2:2 / 1 Kings 2:2 LXX).
+[^813]: Irmos of the Resurrection Canon in Tone 6, Ode 3 (1 Samuel 2:2 / 1 Kings 2:2 LXX).
 
-[^814]: Heirmos of the Canon of the Ascension in Tone 5, Ode 3 ("By the power of Thy Cross...").
+[^814]: Irmos of the Canon of the Ascension in Tone 5, Ode 3 ("By the power of Thy Cross...").
 
 [^815]: Katavasia of Ascension Ode 3, with alternative option from the Iambic Pentecost Canon: "He that burst forth from the womb..." (Slavonic: Разве́рзе ᲂу҆тро́бꙋ).
 
@@ -15229,21 +15229,21 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^818]: Prosomoion model: Tone 4, "Thou hast appeared today" (Я҆ви́ся дне́сь / Greek: Ἐπεφάνης σήμερον).
 
-[^819]: Heirmos of the Resurrection Canon in Tone 6, Ode 4 (Habakkuk 3:2).
+[^819]: Irmos of the Resurrection Canon in Tone 6, Ode 4 (Habakkuk 3:2).
 
-[^820]: Heirmos of the Canon of the Ascension in Tone 5, Ode 4 (Habakkuk 3:2).
+[^820]: Irmos of the Canon of the Ascension in Tone 5, Ode 4 (Habakkuk 3:2).
 
 [^821]: Katavasia of Ascension Ode 4, with alternative option from the Iambic Pentecost Canon: "The King of kings..." (Slavonic: Цр҃ь цр҃емъ).
 
-[^822]: Heirmos of the Resurrection Canon in Tone 6, Ode 5 (Isaiah 26:9).
+[^822]: Irmos of the Resurrection Canon in Tone 6, Ode 5 (Isaiah 26:9).
 
-[^823]: Heirmos of the Canon of the Ascension in Tone 5, Ode 5 (Isaiah 26:9).
+[^823]: Irmos of the Canon of the Ascension in Tone 5, Ode 5 (Isaiah 26:9).
 
 [^824]: Katavasia of Ascension Ode 5, with alternative option from the Iambic Pentecost Canon: "A cleansing from the fire..." (Slavonic: И҆збавле́нїе ѡ҆чище́нїе).
 
-[^825]: Heirmos of the Resurrection Canon in Tone 6, Ode 6 (Jonah 2:3–10).
+[^825]: Irmos of the Resurrection Canon in Tone 6, Ode 6 (Jonah 2:3–10).
 
-[^826]: Heirmos of the Canon of the Ascension in Tone 5, Ode 6 (Jonah 2:3–10).
+[^826]: Irmos of the Canon of the Ascension in Tone 5, Ode 6 (Jonah 2:3–10).
 
 [^827]: Katavasia of Ascension Ode 6, with alternative option from the Iambic Pentecost Canon: "A cleansing..." (Slavonic: Ѡ҆чище́нїе).
 
@@ -15253,21 +15253,21 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^830]: Concluding prayer of the Synaxarion for the Sunday of the Holy Fathers.
 
-[^831]: Heirmos of the Resurrection Canon in Tone 6, Ode 7 (Daniel 3:26–56).
+[^831]: Irmos of the Resurrection Canon in Tone 6, Ode 7 (Daniel 3:26–56).
 
-[^832]: Heirmos of the Canon of the Ascension in Tone 5, Ode 7 (Daniel 3:26–56).
+[^832]: Irmos of the Canon of the Ascension in Tone 5, Ode 7 (Daniel 3:26–56).
 
 [^833]: Katavasia of Ascension Ode 7, with alternative option from the Iambic Pentecost Canon: "The harmonious pipe of divine wisdom..." (Slavonic: Согла́сная бг҃омꙋ́дрїе пища́лка).
 
-[^834]: Heirmos of the Resurrection Canon in Tone 6, Ode 8 (Daniel 3:57–88).
+[^834]: Irmos of the Resurrection Canon in Tone 6, Ode 8 (Daniel 3:57–88).
 
-[^835]: Heirmos of the Canon of the Ascension in Tone 5, Ode 8 (Daniel 3:57–88).
+[^835]: Irmos of the Canon of the Ascension in Tone 5, Ode 8 (Daniel 3:57–88).
 
 [^836]: Ascension Ode 8 Katavasia: the 1642 Slozka prescribes "Him who was begotten of the Father before the ages, the Son and God...", with the alternative option from the Iambic Pentecost Canon: "He that burst forth from the womb..." (Slavonic: Разве́рзе ᲂу҆тро́бꙋ; Greek: Ἔρρηξε γαστρός).
 
-[^837]: Heirmos of the Resurrection Canon in Tone 6, Ode 9 (1 Kings 19:11–12; 1 Timothy 6:16).
+[^837]: Irmos of the Resurrection Canon in Tone 6, Ode 9 (1 Kings 19:11–12; 1 Timothy 6:16).
 
-[^838]: Heirmos of the Canon of the Ascension in Tone 5, Ode 9 ("Thee who art beyond mind and word, Mother of God...").
+[^838]: Irmos of the Canon of the Ascension in Tone 5, Ode 9 ("Thee who art beyond mind and word, Mother of God...").
 
 [^839]: Katavasia of Ascension Ode 9 ("Thee who art beyond mind and word..."), with alternative option from the Iambic Pentecost Canon ("Strange and marvelous is the Virgin's womb...").
 
@@ -15315,11 +15315,11 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^861]: Prosomoion model: Tone 6, "The Angelic Powers" (Slavonic: А҆́гг҃льскїя си́лы; Greek: Αἱ ἀγγελικαὶ δυνάμεις).
 
-[^862]: Heirmos of the Ascension Canon, Tone 1, Ode 1 ("Thy victorious right hand...", Exodus 15:6).
+[^862]: Irmos of the Ascension Canon, Tone 1, Ode 1 ("Thy victorious right hand...", Exodus 15:6).
 
-[^863]: Heirmos of the Ascension Canon, Tone 1, Ode 8 ("Him who in the unoriginate light of the Father...", Daniel 3:57–88).
+[^863]: Irmos of the Ascension Canon, Tone 1, Ode 8 ("Him who in the unoriginate light of the Father...", Daniel 3:57–88).
 
-[^864]: Heirmos of the Ascension Canon, Tone 1, Ode 9 ("The image of thy pure childbearing...", Luke 1:46–55).
+[^864]: Irmos of the Ascension Canon, Tone 1, Ode 9 ("The image of thy pure childbearing...", Luke 1:46–55).
 
 [^865]: Prosomoion model: Tone 4, "Being called from on high" (Slavonic: Зва́нный свы́ше; Greek: Ὁ ἐξ ὑψίστου κληθείς).
 
@@ -15341,11 +15341,11 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^874]: Psalm 46:6.
 
-[^875]: Heirmos of the Triodion Canon, Tone 2, Ode 2 ("See, see that I am God...", Deuteronomy 32:39).
+[^875]: Irmos of the Triodion Canon, Tone 2, Ode 2 ("See, see that I am God...", Deuteronomy 32:39).
 
-[^876]: Heirmos of the Triodion Canon, Tone 2, Ode 8 ("Refusing to worship the golden image...", Daniel 3:57–88).
+[^876]: Irmos of the Triodion Canon, Tone 2, Ode 8 ("Refusing to worship the golden image...", Daniel 3:57–88).
 
-[^877]: Heirmos of the Triodion Canon, Tone 2, Ode 9 ("Every tongue is at a loss to praise thee as is meet...", Luke 1:46–55).
+[^877]: Irmos of the Triodion Canon, Tone 2, Ode 9 ("Every tongue is at a loss to praise thee as is meet...", Luke 1:46–55).
 
 [^878]: Prosomoion model: Tone 1, "As noble among the martyrs" (Slavonic: Ꙗ҆́кѡ до́блѧ; Greek: Ὡς γενναῖον ἐν μάρτυσιν).
 
@@ -15371,13 +15371,13 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^889]: Leaf 344 (`тм҃д`, physical leaf p349) contains the Idiomelon Sticheron of the Ascension in Tone 5 ("Come, ye faithful, let us praise the Ascension...").
 
-[^890]: Heirmos of the Triodion Canon, Tone 3, Ode 3 ("Thou art the confirmation of those who flee unto Thee, O Lord...", 1 Samuel 2:2 / 1 Kings 2:2 LXX).
+[^890]: Irmos of the Triodion Canon, Tone 3, Ode 3 ("Thou art the confirmation of those who flee unto Thee, O Lord...", 1 Samuel 2:2 / 1 Kings 2:2 LXX).
 
-[^891]: Heirmos of the Triodion Canon, Tone 3, Ode 8 ("In the unquenchable fire...", Daniel 3:57–88).
+[^891]: Irmos of the Triodion Canon, Tone 3, Ode 8 ("In the unquenchable fire...", Daniel 3:57–88).
 
 [^892]: Song of the Three Holy Children (Daniel 3:57).
 
-[^893]: Heirmos of the Triodion Canon, Tone 3, Ode 9 ("A new and divine marvel...", Luke 1:46–55).
+[^893]: Irmos of the Triodion Canon, Tone 3, Ode 9 ("A new and divine marvel...", Luke 1:46–55).
 
 [^894]: Prosomoion model: Tone 4, "Thou hast given a sign" (Slavonic: Да́лъ є҆сѝ зна́менїе; Greek: Ἔδωκας σημείωσιν).
 
@@ -15401,19 +15401,19 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^904]: Cross-reference to the Sessional Hymn of the Ascension appointed after the Polyeleos / Kathismata on the day of the feast.
 
-[^905]: Heirmos of the Ascension Canon, Tone 4, Ode 4 ("He that sits in glory upon the throne...", Habakkuk 3:2).
+[^905]: Irmos of the Ascension Canon, Tone 4, Ode 4 ("He that sits in glory upon the throne...", Habakkuk 3:2).
 
-[^906]: Leaf p381 (fol. 377r): Ode 9 Heirmos of the Ascension canon. The image of the "stone cut without hands" is drawn from LXX Daniel 2:34, 45.
+[^906]: Leaf p381 (fol. 377r): Ode 9 Irmos of the Ascension canon. The image of the "stone cut without hands" is drawn from LXX Daniel 2:34, 45.
 
 [^907]: Leaf p381 (fol. 377r): Rubrics for the Apodosis (Apodosis) of the Ascension on Friday of the Seventh Week after Pascha.
 
 [^908]: Folio 354 corresponds to physical leaf p358.
 
-[^909]: Leaf p381 (fol. 377r): Ode 5 Heirmos of the Friday Beatitudes canon, Tone 6.
+[^909]: Leaf p381 (fol. 377r): Ode 5 Irmos of the Friday Beatitudes canon, Tone 6.
 
-[^910]: Leaf p381 (fol. 377r): Ode 8 Heirmos of the Friday Beatitudes canon, Tone 6.
+[^910]: Leaf p381 (fol. 377r): Ode 8 Irmos of the Friday Beatitudes canon, Tone 6.
 
-[^911]: Leaf p382 (fol. 377v): Ode 9 Heirmos of the Friday Beatitudes canon, Tone 6.
+[^911]: Leaf p382 (fol. 377v): Ode 9 Irmos of the Friday Beatitudes canon, Tone 6.
 
 [^912]: Leaf p382 (fol. 378r): Memorial Saturday of the Seventh Week after Pascha (commonly called the Saturday of Souls before Pentecost).
 
@@ -15435,27 +15435,27 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^921]: Leaf p384 (fol. 380r): Patristic reading from the homily attributed to St. John Chrysostom on consolation for the dead and thanksgiving unto God.
 
-[^922]: Leaf p384 (fol. 380r): Ode 1 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (Exodus 15:1).
+[^922]: Leaf p384 (fol. 380r): Ode 1 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (Exodus 15:1).
 
-[^923]: Leaf p385 (fol. 380v): Ode 2 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Deuteronomy 32:39).
+[^923]: Leaf p385 (fol. 380v): Ode 2 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Deuteronomy 32:39).
 
-[^924]: Leaf p385 (fol. 381r): Ode 3 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8.
+[^924]: Leaf p385 (fol. 381r): Ode 3 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8.
 
 [^925]: Leaf p386 (fol. 381v): Melodic model (Podoben) *Tone 5, Podoben: "The Word co-unoriginate" (Собезнача́льное Сло́во):* corresponds to Greek *Τὸν συνάναρχον Λόγον*.
 
-[^926]: Leaf p386 (fol. 381v): Ode 4 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Habakkuk 3:2–3).
+[^926]: Leaf p386 (fol. 381v): Ode 4 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Habakkuk 3:2–3).
 
-[^927]: Leaf p386 (fol. 382r): Ode 5 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Isaiah 26:9).
+[^927]: Leaf p386 (fol. 382r): Ode 5 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Isaiah 26:9).
 
-[^928]: Leaf p387 (fol. 382v): Ode 6 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Jonah 2:1–3).
+[^928]: Leaf p387 (fol. 382v): Ode 6 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Jonah 2:1–3).
 
 [^929]: Leaf p387 (fol. 382v): Kontakion for the Departed in Tone 8 (*Преставле́нныя ѿ насъ...*), distinct from the later received Kontakion *Со святыми упокой*.
 
-[^930]: Leaf p387 (fol. 383r): Ode 7 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Daniel 3:26).
+[^930]: Leaf p387 (fol. 383r): Ode 7 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (LXX Daniel 3:26).
 
-[^931]: Leaf p387 (fol. 383r): Ode 8 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (Exodus 3:2).
+[^931]: Leaf p387 (fol. 383r): Ode 8 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8 (Exodus 3:2).
 
-[^932]: Leaf p388 (fol. 383v): Ode 9 Heirmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8.
+[^932]: Leaf p388 (fol. 383v): Ode 9 Irmos of the Memorial Saturday Canon by St. Theodore the Studite, Tone 8.
 
 [^933]: Leaf p388 (fol. 384r): Melodic model (Podoben) *Tone 3, Podoben: "He that adorned the heavens with stars" (Не́бо ѕвѣ́здами):* corresponds to Greek *Ὁ οὐρανὸν τοῖς ἄστροις*.
 
@@ -15511,43 +15511,43 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^959]: Leaf p394 (fol. 390r): Second Canon of Pentecost (Iambic) by St. John of Damascus, Tone 4.
 
-[^960]: Leaf p394 (fol. 390r): Ode 3 Heirmos of the First Canon (1 Kingdoms / 1 Samuel 2:2).
+[^960]: Leaf p394 (fol. 390r): Ode 3 Irmos of the First Canon (1 Kingdoms / 1 Samuel 2:2).
 
-[^961]: Leaf p395 (fol. 390v): Ode 3 Heirmos of the Second (Iambic) Canon (1 Kingdoms / 1 Samuel 2:1, 5).
+[^961]: Leaf p395 (fol. 390v): Ode 3 Irmos of the Second (Iambic) Canon (1 Kingdoms / 1 Samuel 2:1, 5).
 
 [^962]: Leaf p395 (fol. 390v): Hypakoe of Pentecost, Tone 8.
 
-[^963]: Leaf p395 (fol. 390v): Ode 4 Heirmos of the First Canon (LXX Habakkuk 3:2).
+[^963]: Leaf p395 (fol. 390v): Ode 4 Irmos of the First Canon (LXX Habakkuk 3:2).
 
-[^964]: Leaf p395 (fol. 390v): Ode 4 Heirmos of the Second (Iambic) Canon.
+[^964]: Leaf p395 (fol. 390v): Ode 4 Irmos of the Second (Iambic) Canon.
 
-[^965]: Leaf p395 (fol. 391r): Ode 5 Heirmos of the First Canon (LXX Isaiah 26:17–19).
+[^965]: Leaf p395 (fol. 391r): Ode 5 Irmos of the First Canon (LXX Isaiah 26:17–19).
 
-[^966]: Leaf p395 (fol. 391r): Ode 5 Heirmos of the Second (Iambic) Canon (LXX Isaiah 2:3).
+[^966]: Leaf p395 (fol. 391r): Ode 5 Irmos of the Second (Iambic) Canon (LXX Isaiah 2:3).
 
-[^967]: Leaf p395 (fol. 391r): Ode 6 Heirmos of the First Canon (LXX Jonah 2:1–3).
+[^967]: Leaf p395 (fol. 391r): Ode 6 Irmos of the First Canon (LXX Jonah 2:1–3).
 
-[^968]: Leaf p396 (fol. 391v): Ode 6 Heirmos of the Second (Iambic) Canon.
+[^968]: Leaf p396 (fol. 391v): Ode 6 Irmos of the Second (Iambic) Canon.
 
 [^969]: Leaf p396 (fol. 391v): Kontakion of Pentecost in Tone 8 (*Є҆гда̀ снизше́дъ ꙗ҆зы́ки размѣсѝ...*).
 
 [^970]: Leaf p396 (fol. 392r): Synaxarion of Holy Pentecost, detailing the Old Testament shadows (Passover, Feast of Weeks / Pentecost, Feast of Tabernacles) and their fulfillment in the New Testament descent of the Holy Spirit.
 
-[^971]: Leaf p397 (fol. 392v): Ode 7 Heirmos of the First Canon (LXX Daniel 3:23–26).
+[^971]: Leaf p397 (fol. 392v): Ode 7 Irmos of the First Canon (LXX Daniel 3:23–26).
 
-[^972]: Leaf p397 (fol. 392v): Ode 7 Heirmos of the Second (Iambic) Canon.
+[^972]: Leaf p397 (fol. 392v): Ode 7 Irmos of the Second (Iambic) Canon.
 
-[^973]: Leaf p397 (fol. 393r): Ode 8 Heirmos of the First Canon (Exodus 3:2; LXX Daniel 3:57).
+[^973]: Leaf p397 (fol. 393r): Ode 8 Irmos of the First Canon (Exodus 3:2; LXX Daniel 3:57).
 
-[^974]: Leaf p397 (fol. 393r): Ode 8 Heirmos of the Second (Iambic) Canon.
+[^974]: Leaf p397 (fol. 393r): Ode 8 Irmos of the Second (Iambic) Canon.
 
-[^975]: Leaf p398 (fol. 393v): Ode 9 Heirmos of the First Canon.
+[^975]: Leaf p398 (fol. 393v): Ode 9 Irmos of the First Canon.
 
-[^976]: Leaf p398 (fol. 393v): Ode 9 Heirmos of the Second (Iambic) Canon.
+[^976]: Leaf p398 (fol. 393v): Ode 9 Irmos of the Second (Iambic) Canon.
 
 [^977]: Leaf p398 (fol. 393v): Melodic model (Podoben) *Tone 3, Podoben: "He that adorned the heavens with stars" (Не́бо ѕвѣ́здами):* corresponds to Greek *Ὁ οὐρανὸν τοῖς ἄστροις*.
 
-[^978]: Leaf p398 (fol. 394r): Stichera at the Praises (Lauds) in Tone 4, based on the narrative of Acts 2:1–11.
+[^978]: Leaf p398 (fol. 394r): Stichera at the Praises (Praises) in Tone 4, based on the narrative of Acts 2:1–11.
 
 [^979]: Leaf p399 (fol. 394v): Liturgy Antiphons for the Feast of Pentecost based on LXX Psalms 18, 19, and 20.
 
@@ -15609,21 +15609,21 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^1008]: Leaf p408 (fol. 323v): Canon to the Most Holy and Life-Creating Spirit sung at Compline on Pentecost Sunday, composed by St. Theophanes the Branded (ca. 778–845), Tone 4.
 
-[^1009]: Leaf p408 (fol. 323v): Ode 1 Heirmos of the Compline Canon (Exodus 14:21–15:1).
+[^1009]: Leaf p408 (fol. 323v): Ode 1 Irmos of the Compline Canon (Exodus 14:21–15:1).
 
-[^1010]: Leaf p408 (fol. 324r): Ode 3 Heirmos of the Compline Canon (1 Kingdoms / 1 Samuel 2:10).
+[^1010]: Leaf p408 (fol. 324r): Ode 3 Irmos of the Compline Canon (1 Kingdoms / 1 Samuel 2:10).
 
-[^1011]: Leaf p408 (fol. 324r): Ode 4 Heirmos of the Compline Canon (LXX Isaiah 11:1; Habakkuk 3:2–3).
+[^1011]: Leaf p408 (fol. 324r): Ode 4 Irmos of the Compline Canon (LXX Isaiah 11:1; Habakkuk 3:2–3).
 
-[^1012]: Leaf p409 (fol. 324v): Ode 5 Heirmos of the Compline Canon (LXX Isaiah 9:6; 26:9).
+[^1012]: Leaf p409 (fol. 324v): Ode 5 Irmos of the Compline Canon (LXX Isaiah 9:6; 26:9).
 
-[^1013]: Leaf p409 (fol. 325r): Ode 6 Heirmos of the Compline Canon (LXX Jonah 2:1–10).
+[^1013]: Leaf p409 (fol. 325r): Ode 6 Irmos of the Compline Canon (LXX Jonah 2:1–10).
 
-[^1014]: Leaf p409 (fol. 325r): Ode 7 Heirmos of the Compline Canon (LXX Daniel 3:23–26).
+[^1014]: Leaf p409 (fol. 325r): Ode 7 Irmos of the Compline Canon (LXX Daniel 3:23–26).
 
-[^1015]: Leaf p410 (fol. 325v): Ode 8 Heirmos of the Compline Canon (Exodus 3:2; LXX Daniel 3:57).
+[^1015]: Leaf p410 (fol. 325v): Ode 8 Irmos of the Compline Canon (Exodus 3:2; LXX Daniel 3:57).
 
-[^1016]: Leaf p410 (fol. 326r): Ode 9 Heirmos of the Compline Canon (Luke 1:48).
+[^1016]: Leaf p410 (fol. 326r): Ode 9 Irmos of the Compline Canon (Luke 1:48).
 
 [^1017]: Leaf p410 (fol. 326r): Office of the Holy Spirit on Monday after Pentecost (Day of the Holy Spirit / *Понеде́лникъ Ст҃а́гѡ Дх҃а*).
 
@@ -15637,7 +15637,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^1022]: Leaf p412 (fol. 308r): Internal folio cross-reference `(see fol. 384)[^1022]` to the Doxasticon at the Praises on Pentecost Sunday (*Ꙗ҆зы́цы и҆ногда̀ размѣси́шася* / *Once the tongues were confounded*), located on physical leaf p388 (fol. 384r).
 
-[^1023]: Leaf p412 (fol. 308r): Liturgy rubrics on Monday of the Holy Spirit: Introit verse from LXX Psalm 20:14; Troparion *Tone 8: Blessed art Thou, O Christ our God*; Kontakion *Tone 8: When the Most High came down*; and Prokimenon from LXX Psalm 27:9, 1.
+[^1023]: Leaf p412 (fol. 308r): Liturgy rubrics on Monday of the Holy Spirit: Introit verse from LXX Psalm 20:14; Troparion *Tone 8: Blessed art Thou, O Christ our God*; Kontakion *Tone 8: When the Most High came down*; and Prokeimenon from LXX Psalm 27:9, 1.
 
 [^1024]: Leaf p413 (fol. 309r): Internal folio cross-reference `(at the Litiya, fol. 386)[^1024]` to the Pentecost Sunday Litiya Sticheron (*Пѧтдесѧ́тницꙋ пра́зднꙋемъ* / *We celebrate Pentecost*), located on physical leaf p390 (fol. 386r).
 
@@ -15655,7 +15655,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^1031]: Leaf p417 (fol. 313r): Ruthenian-Galician theological witness: *ѿ безна́чалнагѡ съверше́ннагѡ Ѻ҆ц҃а̀, и҆ Сно́мъ происходѧ́й* ("from the unoriginate perfect Father, and through the Son proceeding"), translating the Byzantine Greek *ἐκ Πατρὸς ἀνάρχου τελείου, καὶ δι' Υἱοῦ προιόν*, expressing the Eastern patristic economic/energetic manifestation of the Spirit through the Son (*per Filium*).
 
-[^1032]: Leaf p418 (fol. 314v): Internal folio cross-reference `(fol. 308)[^1032]` to the Lauds Sticheron on Monday of the Holy Spirit (*Въ дво́рѣхъ твои́хъ Гдⷭ҇и, вѣ́рнїи колѣ́на* / *In Thy courts, O Lord, the faithful bending the knees*), located on physical leaf p412 (fol. 308r).
+[^1032]: Leaf p418 (fol. 314v): Internal folio cross-reference `(fol. 308)[^1032]` to the Praises Sticheron on Monday of the Holy Spirit (*Въ дво́рѣхъ твои́хъ Гдⷭ҇и, вѣ́рнїи колѣ́на* / *In Thy courts, O Lord, the faithful bending the knees*), located on physical leaf p412 (fol. 308r).
 
 [^1033]: Leaf p419 (fol. 315v): Marginal rubric referencing the feast of the Third Finding of the Head of the Holy Prophet, Forerunner and Baptist John (celebrated May 25, here cross-referenced to `fol. 717` in the sanctoral appendix / Menaion section of the monument).
 
@@ -15665,7 +15665,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^1036]: Leaf p420 (fol. 316v): Internal folio cross-reference `(see on fol. 388)[^1036]` to the Pentecost Vespers Aposticha Doxasticon (*Е҆гда̀ дх҃ъ тво́й посла̀ є҆сѝ Гдⷭ҇и* / *When Thou didst send down Thy Spirit, O Lord*), located on physical leaf p392 (fol. 388r).
 
-[^1037]: Leaf p420 (fol. 316r): Beatitudes refrains of Ode 5, Heirmos *Ѡ҆дѣѧ́йся свѣ́томъ* (LXX Psalm 103:2; Daniel 7:9), drawing upon the prophetic imagery of the mountain of God from LXX Psalm 67:16–17 [MT 68:15–16] and Habakkuk 3:3.
+[^1037]: Leaf p420 (fol. 316r): Beatitudes refrains of Ode 5, Irmos *Ѡ҆дѣѧ́йся свѣ́томъ* (LXX Psalm 103:2; Daniel 7:9), drawing upon the prophetic imagery of the mountain of God from LXX Psalm 67:16–17 [MT 68:15–16] and Habakkuk 3:3.
 
 [^1038]: Leaf p421: In the 1642 Slozka Pentecostarion, the Saturday of the Apodosis of Pentecost specifies a Four-Ode Canon (Четверопѣ́снце) on the Beatitudes at the Divine Liturgy, comprising Odes 6, 7, 8, and 9 selected from the festive Pentecost canons.
 
@@ -15691,7 +15691,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^1049]: Leaf p428: The Canon of All Saints by Saint John of Damascus in Tone 8 bears the Cyrillic-transliterated Greek acrostic: 'ТОН А҆ГЇѠН ПАНТОН ПОЛѴОНѴМА ТАГМАГА МЕЛПѠ' (Ton hagion panton polyonyma tagmata melpo — 'I hymn the many-named ranks of all the saints').
 
-[^1050]: Leaf p430: Ode 5 Heirmos of the First Resurrection Canon in Tone 8: 'Why hast Thou cast me off from Thy presence, O Light unwaning...' (Вскꙋ́ю мя̀ є҆сѝ ѡ҆ри́нꙋлъ ѡ҆ лица̀ твое́го).
+[^1050]: Leaf p430: Ode 5 Irmos of the First Resurrection Canon in Tone 8: 'Why hast Thou cast me off from Thy presence, O Light unwaning...' (Вскꙋ́ю мя̀ є҆сѝ ѡ҆ри́нꙋлъ ѡ҆ лица̀ твое́го).
 
 [^1051]: Leaf p431: Ode 6 of the Matins Canons for the Sunday of All Saints features the classic fourfold poetic arrangement of the 1642 Lviv Slozka edition: First Canon (Resurrection, Tone 8), Second Canon (Stauro-anastasimos), Third Canon (Theotokion), and Fourth Canon (All Saints by St. John of Damascus).
 
@@ -15705,7 +15705,7 @@ If there be no saint celebrated with a feast, we chant *Alleluia* in the Tone of
 
 [^1056]: Leaf p434: In Ode 8, the 1642 Slozka Pentecostarion preserves the ancient liturgical practice of inserting the Biblical Canticle refrains from the Song of the Three Holy Youths ('Дѣ́ти бл҃гослови́те, Сщ҃е́нні́и въспо́ите, лю́дїе превъзноси́те въ вся̑ вѣ́ки') as alternating refrains between each troparion.
 
-[^1057]: Leaf p435: Ode 9 Heirmos and Troparia: The Christological stanzas in Ode 9 affirm the Chalcedonian dogma of Christ existing in two natures without confusion and without division ('въ двѣ́ сꙋще́ствѣ, нераздѣ́льнѡ и҆ не слїѧ́ннѡ'), suffering according to His human nature while remaining impassible as God.
+[^1057]: Leaf p435: Ode 9 Irmos and Troparia: The Christological stanzas in Ode 9 affirm the Chalcedonian dogma of Christ existing in two natures without confusion and without division ('въ двѣ́ сꙋще́ствѣ, нераздѣ́льнѡ и҆ не слїѧ́ннѡ'), suffering according to His human nature while remaining impassible as God.
 
 [^1058]: Leaf p436: The First Morning Gospel (Eothinon 1: Matthew 28:16–20) is commemorated in the Resurrectional Exapostilarion ('Съ ᲊч҃нки взы́демъ на Го́рꙋ Галїле́йскꙋю' / 'Let us go up with the disciples into the mountain of Galilee'), recounting the Great Commission given by the risen Christ on the mountain in Galilee.
 

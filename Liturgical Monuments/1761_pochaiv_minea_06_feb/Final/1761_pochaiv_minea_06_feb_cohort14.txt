@@ -10,7 +10,7 @@ From the dale where pain was laid upon thy sheep that are in Christ, O father, t
 *Theotokion:*
 Shown forth as a paradise planted in the midst of the Church, O all-hymned one, having borne the Tree of Life, tasting whereof we have known Christ our God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, my Lord, art come into the world as Light, a holy Light turning from gloomy ignorance those who hymn Thee with faith.
 
 *Troparion:*
@@ -25,7 +25,7 @@ Established by the love of Christ, the women attain unto the likeness of thy con
 *Theotokion:*
 The assault of death is truly put to death by thy childbearing, O Lady; for darkness is seen to be destroyed by light.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 "I will sacrifice unto Thee with the voice of praise, O Lord," the Church cries unto Thee, cleansed from demonic blood by the blood that flowed for mercy's sake from Thy side.
 
 *Troparion:*
@@ -49,7 +49,7 @@ Adorned with the anointing of the priesthood and the blood of martyrdom, O glori
 *Ikos:*
 Gather together, O brethren, with eagerness, and reach the temple of the martyr, that we may hymn him today, that we may delight in his grace; for he saves souls and bodies from manifold passions, as a martyr, as a first-fruit, as a faithful hierarch and champion, unto those who cry unto him from a pure soul: Preserve us all!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace, the Abrahamic Children, burned by love of piety rather than by the flame, cried aloud: "Blessed art Thou in the temple of Thy glory, O Lord!"
 
 *Troparion:*
@@ -64,7 +64,7 @@ Beholding the motherly boldness unto martyrdom, the children, in the faith of Ch
 *Theotokion:*
 Rejoice, sanctified divine habitation of the Most High! For through thee was joy given, O Birthgiver of God, unto those who cry: "Blessed art thou among women, O all-immaculate Lady!"
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Daniel, stretching forth his hands, stopped the gaping mouths of lions in the den; and the Children, lovers of piety, girded with virtue, quenched the power of fire, crying: "Bless the Lord, all ye works of the Lord!"
 
 *Troparion:*
@@ -79,7 +79,7 @@ Human nature, which had previously been condemned by the fall of transgression, 
 === LEAF p133 ===
 ...blessing through thy childbearing, O Birthgiver of God; and it sings joyfully: "Bless the Lord, all ye works of the Lord!"
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 A cornerstone was cut out without hands from thee, O virgin, the unhewn mountain: Christ, Who joined together the sundered natures [Dan. 2:34, 45]. Therefore, rejoicing, we magnify thee, O Birthgiver of God.
 
 *Troparion:*
@@ -125,7 +125,7 @@ When the Ewe-lamb who bore Thee beheld Thee, the Lamb and Shepherd, upon the Tre
 A rule of faith and an image of meekness, a teacher of temperance, the truth of things revealed thee unto thy flock; therefore, thou didst acquire by humility the high things, by poverty the rich things: O father Meletius, entreat Christ God that our souls may be saved.
 
 *Canon, whose acrostic is: "Thy praises I declare, O blessed one."[^320] Tone 6.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The chariot-driver Pharaoh did the wonderworking rod of Moses drown of old, striking crosswise and dividing the sea, but it saved fleeing Israel the foot-traveler, as he sang a song unto God.
 
 *Troparion:*
@@ -143,7 +143,7 @@ Illumined with divine radiance, O venerable one, thou didst proclaim the Only-be
 *Theotokion:*
 Thou didst bear Him incarnate, O most holy one, Who was previously bodiless, the divinely originating Word; for thou alone from eternity wast worthy, O all-immaculate one, through the rays of purity, the beauty of virginity, and all-blameless gifts.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters: establish me, O Christ, upon the rock of Thy commandments; for there is none holy save Thee, O Thou Who alone art the Lover of mankind.
 
 *Troparion:*
@@ -170,7 +170,7 @@ Finding through thee, O all-immaculate...
 *Stavrotheotokion:*
 Beholding the Lamb and Shepherd and Deliverer upon the Cross, the Ewe-lamb cried out, weeping, and bitterly lamenting, exclaimed: "The world indeed rejoices, receiving redemption through Thee, but my heart burns, beholding Thy crucifixion which Thou endurest through the tender compassion of Thy mercy, O longsuffering Lord, Abyss of mercy and inexhaustible Fountain! Have compassion, and grant forgiveness of transgressions unto those who hymn Thy divine passions with faith!"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing, Who didst not leave the bosom of the Father, and didst visit our poverty. Therefore with the Prophet Habakkuk I cry unto Thee: "Glory to Thy power, O Lover of mankind!"
 
 *Troparion:*
@@ -185,7 +185,7 @@ Nurtured by the beauties of divine instruction, shaped by its dawn, and enlighte
 *Theotokion:*
 That Thou mightest seek out the image buried by passions through the richness of Thy goodness, Thou didst take up Thine abode within a virginal womb, wherefrom Thou, the Wisdom of God, didst build Thyself a temple, wherein Thou didst dwell among men, O Compassionate One, and didst save the ends of the world.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Why hast Thou cast me off from Thy countenance, O never-setting Light, and an alien darkness hath covered me, the wretched one? But turn me back, and guide my ways unto the light of Thy commandments, I pray Thee!
 
 
@@ -202,7 +202,7 @@ Thou wast the truest initiate of the all-divine Trinity, honoring the Word as co
 *Theotokion:*
 The hosts of the powers on high bless thee, O all-pure one, and all generations of men worthily glorify thee; for through thee alone those on earth were joined with the heavenly ones, singing of thy childbearing, O Virgin.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are my iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and hear me, O God of my salvation!
 
 *Troparion:*
@@ -220,7 +220,7 @@ The prophetic utterances enlighten the souls of those who hymn thee in an Orthod
 *Kontakion, Tone 6:*
 Fearing thy spiritual boldness, the apostate Macedonius flees;[^323] and celebrating our prayerful service, we thy servants run unto thee with love, O companion of the angels, Meletius, fiery sword of Christ our God, slaughtering all the godless: we hymn thee as a beacon who hast enlightened all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The fire was ashamed of the divine condescension in Babylon of old; therefore the Children in the furnace...
 
 === LEAF p138 ===
@@ -238,7 +238,7 @@ Having a most keen mind extended unto contemplation of God, thou didst mock the 
 *Theotokion:*
 Like a pure mirror of thy purity shining with grace, O Virgin, Parent of the Light and all-immaculate Birthgiver of God wast thou. Therefore in harmony we sing unto thy childbearing: "Blessed art Thou, O God of our fathers!"
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Sevenfold did the Chaldean tyrant madly kindle the furnace for the pious; but seeing them saved by a greater power, he cried unto the Creator and Deliverer: "Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!"
 
 *Troparion:*
@@ -257,7 +257,7 @@ Being instructed, O all-pure one, in the mystery wrought upon thee, and having r
 === LEAF p139 ===
 ...thee, and supremely exalting [Him] unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Heaven was astonished at this, and the ends of the earth were amazed, that God was manifested unto men in the flesh, and thy womb became more spacious than the heavens. Therefore the hierarchies of angels and men magnify thee, the Birthgiver of God.
 
 *Troparion:*

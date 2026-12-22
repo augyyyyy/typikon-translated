@@ -19,7 +19,7 @@ Thou wast the divine tabernacle of the Word, O only all-pure Virgin Mother, who 
 
 Beholding Him Who sprouted forth from her without travail hanging upon the Cross, the spotless ewe-lamb of the Word, the incorrupt Virgin Mother, weeping maternally, cried aloud: Woe is me, my Child! How sufferest Thou willingly, desiring to deliver man from the passions of dishonor?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Thou didst come from the Virgin, not an intercessor nor an angel, but Thou Thyself, O Lord, having become incarnate, and didst save me, whole man; therefore I cry unto Thee: Glory to Thy power, O Lord!
 
@@ -45,7 +45,7 @@ Having shared with Christ Who became poor for the sake of human salvation, thou 
 
 All we the faithful know thee as a haven of salvation and an insurmountable wall, O Birthgiver of God, Sovereign Lady; for by thy prayers thou deliverest our souls from afflictions.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Thou wast a Mediator between God and men, O Christ God; for through Thee, O Master, we have access from the night of ignorance unto Thy Father, the Source of light.
 
@@ -67,7 +67,7 @@ Having cleansed body, mind, and soul of all defilement, O God-wise one, thou did
 
 Beseech Thy Son and Lord, O pure Virgin, to grant peaceful deliverance from adverse circumstances unto those who have taken refuge in thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Held fast in the depth of sin, O Savior, and tempest-tossed in the surge of life: yet as Jonas from the whale, so also lead me up from the passions, and save me.
 
@@ -99,7 +99,7 @@ Having followed God Who is piously hymned in the Trinity, O passion-bearer, thou
 
 Coming together, let us worthily honor Barbara who was betrothed unto Christ through martyrdom: that being delivered by her prayers from soul-destroying ruin, pestilence, earthquake, and downfall, we may pass our life in peace, being accounted worthy with all the saints who from the ages have been pleasing unto God to walk in the light and to sing with them: Thou hast shown marvelous mercy, O Savior, unto all men who confess with faith: We honor the Trinity, the one Godhead!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The God-opposing decree of the lawless tormentor raised high the flame: but Christ extended the spiritual dew unto the pious children: He Who is blessed and supremely glorified.
 
@@ -123,7 +123,7 @@ Fervently thou didst refute the blasphemous impiety of the evil-named disciples 
 
 We know thee to be more holy than the saints, as the only one who didst give birth unto the immutable God, O undefiled Virgin, unmarried Mother; for unto all the faithful thou didst pour forth incorruption by thy divine childbirth.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The fiery furnace of old in Babylon divided its operation by the divine command, burning the Chaldeans, but bedewing the faithful who sing: Bless the Lord, all ye works of the Lord!
 
@@ -147,7 +147,7 @@ The enemy, sowing his customary heretical tares in the Church of Christ to rejec
 [Fol. 12r]
 Thou, O all-pure Birthgiver of God, didst seedlessly conceive and ineffably give birth unto Him Who lived in a divine manner in thy womb without being separated from the Father: therefore do we confess thee as the salvation of us all.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 The Son of the unoriginate Begetter, God and Lord, incarnate of the Virgin, appeared unto us to enlighten the darkened, and to gather the scattered: therefore do we magnify the all-hymned Theotokos.
 

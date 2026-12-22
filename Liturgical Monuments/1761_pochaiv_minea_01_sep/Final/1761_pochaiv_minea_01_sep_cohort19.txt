@@ -165,11 +165,11 @@ Thou didst deign to suffer the Cross and death, having set this up in the midst 
 
 *Glory, Both now, the same.*
 
-*The Canon of the Feast with the Heirmos on 8, and of the Saint on 6.*
+*The Canon of the Feast with the Irmos on 8, and of the Saint on 6.*
 
 *The Canon of the Feast, Tone 8.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Moses, having traced the Cross directly with his rod, divided the Red Sea for Israel who went on foot; and striking it reversely, he brought it together upon the chariots of Pharaoh, having inscribed the invincible weapon. Therefore let us sing unto Christ our God, for He has been glorified![^1236]
 
 *Troparia:*
@@ -182,7 +182,7 @@ Heaven showed forth the victory of the Cross unto the ruler of piety and divinel
 === LEAF p188 === (Fol. 93v)
 *Another Canon of the Saint, whereof the acrostic is: "I sing of thee, named after victory, Nicetas." By Theophanes, Tone 4.*[^1240]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Traversing the deep of the Red Sea with dryshod feet, ancient Israel of old on foot overcame the power of Amalek in the wilderness through the cross-shaped hands of Moses.[^1241]
 
 *Troparia:*
@@ -195,7 +195,7 @@ Thou didst show forth a new and marvelous way of suffering, having been nailed u
 *Theotokion:*
 We mystically call thee the gate of Thy condescension unto us, O Lord, the east, the sun, and the light; for He Who is twofold in nature, the Lover of mankind, shone forth supernaturally.[^1245]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The rod is taken as an image of the mystery, for by its budding it designates the priest; and for the Church that formerly was barren, the Tree of the Cross has now blossomed forth, for dominion and confirmation.[^1246]
 
 *Troparia:*
@@ -203,7 +203,7 @@ As the flinty rock struck forth water for the disobedient and hard-hearted peopl
 
 When the most pure side was pierced with a spear, water flowed with blood, renewing the covenant and washing away sin; for the Cross is the boast of the faithful, and the dominion and confirmation of kings.[^1248]
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying: Thou art my strength, O Lord, and my refuge and confirmation![^1249]
 
 *Troparia:*
@@ -233,7 +233,7 @@ Having shown thyself an invincible soldier, thou didst overcome barbarian wiles,
 *Glory, Both now, of the Feast, in the same tone:*
 Stretching out his hands unto the height of heaven, Moses prefigured the divine weapon of the faithful, the Cross, whereon Christ nailed our sins. Therefore the enemy also wept bitterly, suffering in his senses, and said: A wooden spear has pierced me in the midst of my heart! Christ releases all from the bonds of Hades.[^1257]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation; I have considered Thy works, and I have glorified Thy Divinity.[^1258]
 
 *Troparia:*
@@ -248,7 +248,7 @@ Sacredly the fourfold people encamp, marching in advance according to the patter
 
 Marvelously stretched out, the Cross emitted sun-like rays, and the heavens declared the glory of our God![^1262]
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Beholding Thee lifted up upon the Cross, O Sun of righteousness, the Church stood in her station, crying out worthily: Glory to Thy power, O Lord![^1263]
 
 *Troparia:*
@@ -261,7 +261,7 @@ Enjoying the sight of the Lord and satisfied with His radiance, the martyr while
 *Theotokion:*
 Adorned with various outpourings of light, Thy living heaven, O Christ King of kings, the all-pure Virgin, is now glorified as the Birthgiver of God.[^1267]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O thrice-blessed Tree, whereon Christ was crucified, the King and Lord! Through thee he who deceived by a tree has fallen, being caught in the snare by Thee, God nailed in the flesh, Who grantest peace unto our souls![^1268]
 
 *Troparia:*
@@ -271,7 +271,7 @@ The adverse powers beneath the earth are terrified of the Cross, when the sign i
 
 Having shone forth with incorruptible beams, the divine Cross, shining with divine light upon darkened and errant nations, joins them unto Christ Who was nailed upon it, Who grantest peace unto our souls![^1271]
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Thou, O my Lord, hast come into the world as a light, a holy light turning those who sing unto Thee in faith from the gloom of ignorance.[^1272]
 
 *Troparia:*

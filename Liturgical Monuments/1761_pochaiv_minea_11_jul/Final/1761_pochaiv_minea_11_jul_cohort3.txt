@@ -7,7 +7,7 @@ Thou, O most pure Mother of God, art pouring forth the grace of God unstintingly
 *Troparion:*
 By thy strength the faithful kings are girded; thy city possesses thee as a bond, O Mother of God, and is honored by thy robe.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Prefiguring the three-day burial, the Prophet Jonah, praying in the whale, cried: Deliver me from corruption, O Jesus, King of hosts!
 
 *Troparion:*
@@ -22,7 +22,7 @@ We know thee, O Mother of God, as a fountain welling forth living waters, and we
 *Theotokion:*
 The Lord, having been with thee, O Mother of God, made human nature His own, and expelled all harm of the stranger from it.
 
-*Another [canon]. Ode 6. Heirmos:*
+*Another [canon]. Ode 6. Irmos:*
 "I will sacrifice unto Thee with the voice of praise, O Lord," the Church cries unto Thee, having been cleansed from the blood of demons by the blood which, for mercy's sake, flowed from Thy side.[^17]
 
 *Troparion:*
@@ -43,7 +43,7 @@ The pure garment and tabernacle of the Word of God, the animate cloud and jar of
 === LEAF p22 ===
 ...as an Infant she bore Him Who was clothed in flesh, for Whose sake human nature was lifted up unto the most high life and the Kingdom. Therefore with joy we cry aloud with a loud voice: Rejoice, O Virgin, the boast of Christians!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Abrahamic children of old in Babylon trampled upon the flame of the furnace, crying aloud with hymns: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -58,7 +58,7 @@ Everyone is renewed who approaches with faith and kisses the holy reliquary hold
 *Troparion:*
 O pure Birthgiver of God, save the city that honors thee from famine, earthquake, and every affliction, and from the invasion of heathens, and from adverse harm.
 
-*Another [canon]. Ode 7. Heirmos:*
+*Another [canon]. Ode 7. Irmos:*
 In the Persian furnace, the Abrahamic children, inflamed by love of piety rather than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
 *Troparion:*
@@ -73,7 +73,7 @@ A purifier of every soul's defilement is thy shrine, O all-blameless Virgin, whi
 *Troparion:*
 Now draw near with gladness, all ye who are on earth; come, the shrine mystically summons you, saying: Embrace her most glorious robe, which is treasured within me!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 O Almighty Redeemer of all, having descended into the midst of the flame, Thou didst bedew those who practiced piety, and didst teach them to sing: All ye works, bless and praise the Lord!
 
 *Troparion:*
@@ -91,7 +91,7 @@ In no wise hast thou left thine unworthy servants without a share in thy sacred 
 *Theotokion:*
 With divine hymns let us honor the spacious dwelling of God, the most pure among mothers, the heavenly gate, through which the door leading unto death was shut.
 
-*Another [canon]. Ode 8. Heirmos:*
+*Another [canon]. Ode 8. Irmos:*
 Daniel, having stretched forth his hands, shut the gaping mouths of the lions in the den; and the children, zealous lovers of piety, girded with virtue, quenched the power of fire, crying aloud: All ye works of the Lord, bless the Lord![^18]
 
 *Troparion:*
@@ -103,7 +103,7 @@ Thou art the rod that budded the Flower of life, the much-honored joy of all, O 
 *Troparion:*
 The noetic hosts sing of thy greatness, O most pure one; all the patriarchs and prophets clearly proclaim it, and the holy apostles, and the choir of martyrs, and the whole fullness of the venerable ones; with whom we worship thee.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Eve, through the disease of disobedience, brought in the curse; but thou, O Virgin Mother of God, through the budding fruit of thy womb, didst blossom forth blessing unto the world. Therefore we all magnify thee.
 
 *Troparion:*
@@ -121,7 +121,7 @@ All the earth is sanctified by the deposition of thy robe, the resting place of 
 *Troparion:*
 As a radiant garment and a defense hast thou granted thy robe unto the reigning city of all cities which honors thee, as thou art the Queen of all creatures, O Birthgiver of God, Virgin Mother.
 
-*Another [canon]. Ode 9. Heirmos:*
+*Another [canon]. Ode 9. Irmos:*
 A cornerstone was cut out without hands from thee, the unhewn mountain, O Virgin, even Christ, Who joined together the sundered natures. Therefore, rejoicing, we magnify thee, O Mother of God.
 
 *Troparion:*
@@ -187,7 +187,7 @@ What is this visible sight which is seen by mine eyes, O Master? Holding all cre
 Thy martyr, O Lord, Hyacinth, in his suffering received an incorruptible crown from Thee, our God; for having Thy strength, he cast down the torturers and crushed the powerless insolence of demons. By his prayers save our souls!
 
 *Canon, whose acrostic is: "The radiant martyr Hyacinth, I praise as a stone." Tone 8.*[^22]
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having passed through the water as upon dry land, and having escaped the Egyptian evil, the Israelite cried aloud: Let us sing unto our Redeemer and God!
 
 *Troparion:*
@@ -205,7 +205,7 @@ The Creator of all that is, for the sake of man's salvation, took up His abode i
 === LEAF p27 ===
 ...taking flesh, O Mother of God, building up that which is according to our likeness.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou art the confirmation of those who run unto Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee.
 
 *Troparion:*
@@ -226,7 +226,7 @@ Without parting from the divine nature, the only Lord became flesh in thy womb; 
 *Stavrotheotokion:*
 The undefiled ewe-lamb of the Word, the incorrupt Virgin Mother, seeing Him Who budded from her without travail hanging upon the Cross, maternally sobbing, cried aloud: Woe is me, my Child! How art Thou suffering willingly, desiring to deliver man from the passions of dishonor?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard the mystery of Thy dispensation, O Lord, I understood Thy works, and I glorified Thy divinity.
 
 *Troparion:*
@@ -241,7 +241,7 @@ With valiant mind thou didst proclaim the word of piety, and didst rebuke the to
 *Theotokion:*
 Having alone received God the Almighty, O divinely-blessed one, deliver from every affliction and trouble those who hymn thee.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Early in the morning we cry unto Thee: O Lord, save us; for Thou art our God,
 
 === LEAF p28 ===
@@ -256,7 +256,7 @@ Thou hast acquired immortal piety, O crowned one, having received voluntary deat
 *Theotokion:*
 May we be delivered from the snares of the enemy by thy prayers, O most pure one, who honor thy childbearing beyond word.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation!
 
 *Troparion:*
@@ -271,7 +271,7 @@ May we be delivered from grievous transgressions by thy prayers, O pure Birthgiv
 *Kontakion, Tone 6:*
 Having acquired in the midst of his soul the Tree of life, even faith in Thee, O Christ, Thy martyr became more honorable than the paradise of Eden; having boldly destroyed the tree of the serpent's deceit by the Spirit, he was crowned with Thy glory, O greatly Merciful One!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The children who arrived from Judea in Babylon of old, trampled upon the flame of the furnace by their faith in the Trinity, singing: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -283,7 +283,7 @@ Thou didst offer thyself as a sacred slaughter, most near unto the Lord, O wise 
 *Theotokion:*
 When the human race was falling by reason of mortal corruption, O Virgin, having conceived the Fountain of immortality and incorrupt Life, thou didst give rest unto the God of the fathers, O pure and blessed one.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Sevenfold did the Chaldean tyrant madly kindle the furnace for the pious; but having seen them saved by a greater power,
 
 === LEAF p29 ===
@@ -301,7 +301,7 @@ As a comely offering, as a transparent stone, as a sacred purple robe hast thou 
 *Theotokion:*
 Beyond word hast thou given birth unto the unoriginate Word of God for the good adornment of rational nature, through Whom we are delivered from corrupting death and have received the life-creating Spirit; therefore as the true and real Mother of God we glorify thee, O Virgin, unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thee, the unwedded Mother of the Most High God; Thee, who beyond understanding didst give birth by a word unto God in truth, higher than the most pure hosts, with unceasing doxologies we magnify.
 
 *Troparion:*

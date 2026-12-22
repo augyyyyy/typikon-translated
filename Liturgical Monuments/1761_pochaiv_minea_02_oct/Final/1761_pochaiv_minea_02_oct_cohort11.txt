@@ -7,7 +7,7 @@ Having strengthened the army of martyrs with thy God-proclaiming tongue, thou di
 *Theotokion:*
 Having come from on high into thy womb, O most pure one, God truly came forth having become flesh, raising up to Himself the fallen, and by grace binding up those on earth as sheaves,[^287] O all-hymned pure Virgin.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and my refuge and my firm support.[^288]
 
 *Troparia:*
@@ -29,7 +29,7 @@ Having fallen into many-entangled tribulations from enemies visible and invisibl
 === LEAF p102 === (Fol. 50)
 The Ewe-lamb, beholding the Lamb and Shepherd and Deliverer upon the Cross,[^292] cried out weeping, and bitterly lamenting, exclaimed: The world indeed rejoices, receiving redemption through Thee; but my womb burns, beholding Thy Crucifixion, which Thou endurest for the tender mercy of compassion, O longsuffering Lord, abyss of mercy and inexhaustible fountain: take pity and grant remission of sins unto them that with faith hymn Thy divine Passion.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Beholding Thee, the Sun of Righteousness, lifted up upon the Cross, the Church stood in her station, worthily crying aloud: Glory to Thy power, O Lord.[^293]
 
 *Troparia:*
@@ -42,7 +42,7 @@ Illumined by the radiance of the Trinity, the noble pair of martyrs dispelled th
 *Theotokion:*
 Having incorruptibly given birth unto Christ, O Virgin Mary, thou didst stay the course of mortal death, joining the generations of earth unto the bodiless ranks, O all-immaculate one.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou, O my Lord, hast come into the world as a light, a holy light turning from the gloom of ignorance those that sing Thy praises in faith.[^295]
 
 *Troparia:*
@@ -53,7 +53,7 @@ Mightily conquering the primeval author of deceit, ye abolished the bloody sacri
 *Theotokion:*
 Thou hast taken away the curse,[^297] having given birth unto Joy Who hath deified earthly beings, bearing God in thy hands, O Mother, Bride of God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the demonic blood by the blood that for mercy's sake flowed from Thy side.[^298]
 
 *Troparion:*
@@ -73,7 +73,7 @@ Let us honor the noble martyrs and brethren according to the flesh, the wise Eul
 *Ikos:*
 Let us the faithful today in sacred songs and hymns praise the pair of passion-bearers, for they cast down the deceit of idols, burned to ashes the fire of polytheism, and put the demons to shame; and they feared not the fury of the torturers, nor were they afraid of sword and fire, nor the onslaught of wild beasts, having gallantly contended well: the glorious Eulampius with the honorable Eulampia and their fellow sufferers, shown forth as the glory and boast of martyrs.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace, the children of Abraham, scorched rather by love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord.[^303]
 
 *Troparia:*
@@ -84,7 +84,7 @@ Having hastened unto the love of Him Who truly fashioned you, O sufferers, ye we
 *Theotokion:*
 In a manner marvelously strange, O Virgin, didst thou conceive the Word in thy womb, O most pure one, and bear Him in the flesh, unto those who cry: Blessed art thou among women, O all-immaculate Sovereign Lady.[^304]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Daniel, stretching forth his hands, stopped the mouths of the lions in the pit; and the youths, lovers of piety, girded with virtue, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord.[^305]
 
 === LEAF p104 === (Fol. 51)
@@ -96,7 +96,7 @@ Now in place of timely sufferings, ye have been enriched with the Kingdom of God
 *Theotokion:*
 As the only one who hast borne God, O unwedded Mother, pure in thy seedless childbearing: make prayer unto Him, O Sovereign Lady, that thy flock may be preserved from the temptation of enemies, as it cries unto Christ: Bless the Lord, all ye works of the Lord.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 A cornerstone was cut out without hands from an uncut mountain, even from thee, O Virgin: Christ, Who hath joined together the separated natures.[^307] Therefore rejoicing, we magnify thee, O Theotokos.
 
 *Troparia:*
@@ -149,10 +149,10 @@ Guide of Orthodoxy, teacher of piety and purity, light of the universe, divinely
 
 *And now, Theotokion:*
 *At Matins, one canon of the Octoechos, and two of the saints. The canon of the apostle, the acrostic whereof is: "I will hymn the divine glory of Philip." By Joseph. Tone 6.*[^323]
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 === LEAF p107 ===
-*Heirmos:*
+*Irmos:*
 When Israel walked upon the deep as upon dry land on foot, beholding Pharaoh the pursuer drowned, they cried aloud: Let us sing unto God a song of victory![^324]
 
 *Troparia:*
@@ -176,7 +176,7 @@ Having illumined thy soul with divine radiances, O Theophanes, thou didst burn a
 *Theotokion:*
 With the most bright rays of thy Son, O Theotokos, enlighten my darkened soul, and by thy mediation, O pure one, calm the turmoil of passions.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.[^331]
 
 *Troparia:*
@@ -221,7 +221,7 @@ Beholding Thy Son lifted up upon the wood, O most pure one, torn in thy maternal
 === LEAF p109 ===
 ...she sorrowfully cried out: Woe is me! How hast Thou set, O my ageless Light?[^343]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Christ is my power, God and Lord, the honorable Church divinely sings, crying aloud from a pure mind, keeping feast in the Lord.[^344]
 
 *Troparia:*
@@ -247,7 +247,7 @@ Having shone forth in righteous deeds, O glorious one, thou wast shown forth sha
 *Theotokion:*
 Thou hast been shown forth as an all-radiant lampstand, a divine table, a habitation of God, an ark, and a rod that hath blossomed forth Christ the Flower in the world, O Virgin Mother.[^350]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 With Thy divine light, O Good One, illumine, I pray Thee, the souls of them that rise early unto Thee with love, that they may know Thee, O Word of God, the true God, Who callest them from the darkness of sin.[^351]
 
 *Troparia:*
@@ -274,7 +274,7 @@ Thou wast a luminous guide unto the wandering, O father, a pilot unto those that
 *Theotokion:*
 The beauty of Jacob, which God loved and chose to make His abode:[^358] the glory of earthly beings and refuge of sinners, hast thou been shown forth, O Theotokos.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Beholding the sea of life surging with the storm of temptations, and fleeing unto Thy calm haven, I cry aloud unto Thee: Lead up my life from corruption, O Greatly Merciful One![^359]
 
 *Troparia:*

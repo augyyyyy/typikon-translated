@@ -34,7 +34,7 @@
 
 [^16]: Matins Gospel lection: John 6:48–54 (pericope 24).
 
-[^17]: The Heirmoi throughout the Canon are drawn from the Paschal and Theotokos hymnographic repertory (Heirmologion).
+[^17]: The Irmoi throughout the Canon are drawn from the Paschal and Theotokos hymnographic repertory (Irmologion).
 
 [^18]: LXX Ps. 22:1–2, 4, 5.
 

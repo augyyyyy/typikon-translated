@@ -1,7 +1,7 @@
 === LEAF p371 ===
 ...reception [of flesh]; therefore, Rejoice! we unceasingly cry unto Thee, and we supremely exalt Thee, O pure one, unto the ages.[^1082]
 
-*Ode 9. Heirmos:* Isaiah, dance...[^1083]
+*Ode 9. Irmos:* Isaiah, dance...[^1083]
 
 *Troparion:* With one accord and simply, O all-honorable Prophets of all God's mysteries, praise Christ, the Worker of supernatural miracles, as having proclaimed the venerable Counsel, the chosen portion of Jacob!
 
@@ -52,7 +52,7 @@ O Lord, direct us who keep the fast of the second week; shine forth upon us clea
 
 *Glory... both now... Theotokion:* The beginning of salvation was Gabriel's greeting unto the Virgin; for hearing the "Rejoice," she fled not from the salutation, nor did she doubt as did Sarah in the tent, but cried thus: Behold the handmaid of the Lord: be it unto me according to thy word!
 
-*Triode Canon, Tone 4. By Joseph, Ode 1. Heirmos:* The mighty captains...[^1091]
+*Triode Canon, Tone 4. By Joseph, Ode 1. Irmos:* The mighty captains...[^1091]
 
 *Troparion:* O only Good One, Wellspring of mercy, Lamb of God Who takest away as God the sins of the world: save me, overwhelmed by the storm of transgressions, guiding me unto the haven of repentance!
 
@@ -65,7 +65,7 @@ Wounded in...
 
 *Theotokion:* O undefiled Tabernacle, all-holy Virgin, cleanse me, defiled by the assaults of grievous passions, by the fountain of Thy mercy, and grant me showers of compunction, O Sovereign Lady, consuming the deep of sin!
 
-*Another Heirmos. Tone 6. By Sir Theodore. Heirmos:* He was my helper and protector...[^1092]
+*Another Irmos. Tone 6. By Sir Theodore. Irmos:* He was my helper and protector...[^1092]
 
 *Troparion:* As festive joy, having received the second week of the light-bearing Fast, O brethren, let us lovingly sing unto Christ, rejoicing divinely!
 
@@ -79,9 +79,9 @@ Wounded in...
 
 *Troparion:* How shall I endure Thy wrath, O my Christ, when Thou comest unto judgment? What answer shall I find to give there, having neither accomplished nor done Thy will, O Christ? Therefore, before the end, grant me remission!
 
-*Heirmos:* He was my helper and protector, and is become my salvation: He is my God, and I will glorify Him; the God of my father, and I will exalt Him; for gloriously hath He been glorified.[^1093]
+*Irmos:* He was my helper and protector, and is become my salvation: He is my God, and I will glorify Him; the God of my father, and I will exalt Him; for gloriously hath He been glorified.[^1093]
 
-*Ode 8. Heirmos:* O Redeemer of all, Almighty One...[^1094]
+*Ode 8. Irmos:* O Redeemer of all, Almighty One...[^1094]
 
 Traversing...
 
@@ -94,7 +94,7 @@ Traversing...
 
 *Theotokion:* Having dwelt within Thy womb, the Most High showed Thee to be more spacious than the heavens, and an invincible protectress unto them that cry, O Virgin: Bless the Lord, all ye works of the Lord, and supremely exalt Him!
 
-*Another Heirmos:* Whom the hosts...[^1095]
+*Another Irmos:* Whom the hosts...[^1095]
 
 *Troparion:* Show my soul to be unenslaved to the tyranny of passions, O Lord, that freely doing Thy will, I may rejoice and glorify Thy dominion unto the ages!
 
@@ -113,9 +113,9 @@ Traversing...
 
 *Troparion:* No one drinking water ever lost his mind; but Noah was seen naked, having become drunken with wine, and Lot thereby engendered seeds of malice. Flee therefore, O my soul, their emulation, singing unto Christ unto the ages!
 
-*Heirmos:* Him Whom the heavenly hosts glorify, and Cherubim and Seraphim tremble before: every breath and creation, sing, bless, and supremely exalt unto all ages![^1096]
+*Irmos:* Him Whom the heavenly hosts glorify, and Cherubim and Seraphim tremble before: every breath and creation, sing, bless, and supremely exalt unto all ages![^1096]
 
-*Ode 9. Heirmos:* Eve indeed through disobedience...[^1097]
+*Ode 9. Irmos:* Eve indeed through disobedience...[^1097]
 
 *Troparion:* Let us fast from the passions of anger; let us delight in unfeigned love; let us nourish the poor with bread, being nourished by divine grace, and with tears let us quench tears of future condemnation!
 
@@ -125,7 +125,7 @@ Traversing...
 
 *Theotokion:* O Mary, Sovereign Lady of all creation, do Thou set me free who am enslaved to every sin, O Virgin who didst bear the Deliverer of our souls; for beyond speech Thou hast given birth unto the essential Goodness!
 
-*Another Heirmos:* Seedless...[^1098]
+*Another Irmos:* Seedless...[^1098]
 
 *Troparion:* Now let us suffer hardship, as soldiers of Christ; for as time passes by, crowns are being woven for them that struggle...
 
@@ -142,7 +142,7 @@ Traversing...
 
 *Troparion:* Fasting showed forth Moses of old as the God-beholder, and Elijah as the fiery charioteer, and Paul, O my soul, as the awesome traveler unto heaven: therefore let us fast from evils, and let us also be caught up unto the height of dispassion!
 
-*Heirmos:* Seedless is the conception, ineffable the childbearing of the unwedded Mother, incorrupt the birth; for the birthgiving of God renews nature: therefore all generations orthodoxly magnify Thee as the Mother and Bride of God.[^1099]
+*Irmos:* Seedless is the conception, ineffable the childbearing of the unwedded Mother, incorrupt the birth; for the birthgiving of God renews nature: therefore all generations orthodoxly magnify Thee as the Mother and Bride of God.[^1099]
 
 *Concerning the rest, (see fol. 174)[^1100]*
 

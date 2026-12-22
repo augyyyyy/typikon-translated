@@ -43,7 +43,7 @@ Let David the hymnographer rejoice today, for from his root hath grown up for us
 Great was the humility of thy life, O our father; for having left behind all earthly things—lineage and the throne of thy princely rule—thou didst love Christ alone, and serving Him with a pure conscience, didst live angelically upon earth: thou didst drive away demonic legions, having ascended unto the height of virtues. Blessed art thou who didst so work for Christ, and we, having known thy labors, bless thee with love!
 *CANON*
 *To the Venerable One.*
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 *I shall open my mouth, and it will be filled with the Spirit, and I shall pour forth a word unto the Queen Mother, and I shall appear radiantly keeping festival, and rejoicing I shall sing her wonders.*
 *Troparia:*
 Open my lips, O my Christ, send down the Paraclete, that I may be able to sing the versification of Thy favorite, the height of virtues, unto which in purity of heart he ascended through humility.
@@ -54,7 +54,7 @@ Thou didst remember those who were before thee: from how great a glory they vain
 Thou didst emulate blessed Joasaph of India; for as he abandoned an earthly kingdom and sought the heavenly, so also didst thou, O blessed one, having abandoned the burdensome princely rule, receive an everlasting one.
 *Both now... Theotokion:*
 Deprive me not of the Kingdom on high, O Sovereign Lady Who rulest over heavenly and earthly beings; for seeking this, I have departed, being conquered by the passions that ever war against me; yet unto thee do I flee with unwavering hope.
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Establish spiritually Thy hymnographers, O Theotokos, living and ungrudging fountain, who have formed a choir for thee; in thy divine glory count them worthy of crowns of glory.*
 *Troparia:*
 That thou mightest be a servant of God alone, thou didst not wish to serve the world, departing from which, like a second Abraham, thou didst leave behind thy home and land; and having come, as into Haran, unto the most honored Pechersk monastery of the Mother of God, thou didst see in active deed the actions and visions of the blessed fathers ascending unto Heaven.
@@ -69,7 +69,7 @@ As a true hearer of the Gospel word, a lover of monks, and an emulator of the ve
 ...enslaved his body unto God, that he might free the soul from passions; and having shone forth like the sun with the rays of his virtues, he illumines all of us who sing: Glory to God Who calls His servants unto everlasting salvation!
 *Glory: Both now... Theotokion:*
 Show me to be a citizen of the Kingdom on high, O pure Virgin, who flee unto thy protection and ask of thee warm intercession: that having found grace through thee, I may sing: Glory to God Who saves the human race!
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *He Who sits in glory upon the throne of the Godhead, in a light cloud, Jesus the Most Divine, is come with an incorruptible hand, and hath saved those who cry aloud: Glory to Thy power, O Christ!*
 *Troparia:*
 Formerly sitting in glory upon a throne, with nobles standing before thee, thou wast not ashamed, O blessed one, to sit at the gates of the toll-gatherers for three years, faithfully guarding their entrance against those wandering idly.
@@ -79,7 +79,7 @@ As one who has ascended by steps unto the height of noetic glory has repose afte
 As a labor-loving servant multiplying the talent for his Master, thou didst give no rest unto thy much-labored body, but with thine own hands didst plant an orchard: and the brethren enjoyed the fruits of thy labors.
 *Both now... Theotokion:*
 Do thou, O Theotokos, arouse me who am sluggish unto virtuous struggle, and grant me to plant a spiritual orchard with noetic trees, to water it with tears of compunction, and to bring forth a hundredfold fruit unto my Master, that I also with His faithful servants may receive from His hands the reward of my labors.
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *All creation was amazed at thy divine glory: for thou, O Virgin who knewest not wedlock, didst hold in thy womb the God of all, and didst bear the Timeless Son, granting peace unto all who hymn thee.*
 *Troparia:*
 All marveled at thy perseverance, O blessed one, for thou wast never seen idle, but hadst work in thy hands, and in thy lips ever the Jesus Prayer: and by this didst thou wound the demon who attacks through slothfulness.
@@ -91,7 +91,7 @@ After thy many monastic labors, thou didst receive a gift from God, to heal dise
 With craftily woven nets the enemy sought to turn thy purchased soul from the good path of labor-loving, through the malice of a certain physician who had once served thee; but with patience thou didst persuade him that he should take heed not unto thee, but unto his own salvation.
 *Both now... Theotokion:*
 In heart and soul have I gone astray, and cast away the grace given me, walking in unbecoming paths: but before I fall into the hands of the enemies, do thou, O Mother of God, direct me unto my former blessedness: for I am a sheep of thy saved fold.
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Celebrating this divine and all-honored feast of the Mother of God, come, O God-wise, let us clap our hands, and glorify God Who was born of her.*
 *Troparia:*
 Reaching forth with divine desire toward the love of God, thou didst sweetly endure all afflictions that came upon thee, O blessed one, considering what was spoken: that the sufferings of this present time are not worthy to be compared with the glory that shall be revealed in us.[^33]
@@ -120,7 +120,7 @@ Rejoice, thou who through thy prayers didst intercede for the salvation of the p
 Rejoice, thou who after thy death didst bestow healing upon thy brother!
 Rejoice, marvelous and speedy helper unto all who call upon thee warmly!
 Rejoice, O Nikola most marvelous!
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The God-wise ones served not the creature rather than the Creator; but manfully trampling upon the threat of fire, they rejoiced, singing: Blessed art Thou, O all-hymned Lord and God of our fathers!*
 *Troparia:*
 "From how great a glory hast thou departed, O prince!" Peter said unto thee, and reproached thee, O blessed one, saying that thou wast working for the servants and drawing near unto death; but thou didst answer him: "I have not destroyed my honor, but have rather been glorified by these things, following Christ Who came to serve all, unto Whom also I cry: Blessed is the God of our fathers!"
@@ -131,7 +131,7 @@ Completing thine obedience among the brethren, thou didst foresee thine own end 
 Having heard of the departure of thy life, Peter fell down with tears at thy feet, O venerable one, weeping that he was being deprived of his master; but thou, having raised him up, didst comfort him, and didst promise that he should not sorrow over this, but cry: Blessed is the God of our fathers!
 *Both now... Theotokion:*
 Having no amendment of my life on account of foul deeds, who shall not bewail me? For I depart on an unknown path; I have turned aside from the way of the commandments of thy Son. Therefore with tears I call upon thee, O Sovereign Lady: show me the way, and lead me in truth, as I sing: All-hymned art thou, O Theotokos, and blessed from generation to generation!
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The childbirth of the Theotokos saved the pious children in the furnace: then prefigured, but now in deed accomplished; it stirs up the whole world to sing unto Thee: Praise the Lord, O ye works, and exalt Him above all unto all ages.*
 *Troparia:*
 Having lived in pious wisdom, and noetically foreseeing thy departure, O venerable Nikola, thou didst prepare for thyself a place of repose, which thou didst bestow upon Peter at his supplication, saying: "Be it unto thee, if thou wilt, and even as the Lord wills, Who is exalted above all unto the ages!"
@@ -143,7 +143,7 @@ Having heard of thy glorious and honored dormition, the people gathered from the
 Temporal life is drawing to a close; woe is me! How shall I be presented, the most wretched of all men? The Judge waits, the books are opened, and according to my deeds it is certain that I must expect to inherit evils; yet before I depart hence, together with Thine obedient favorite Nikola, pray diligently unto Thy Son that I may inherit a portion of the good things!
 
 *To Nikola Sviatosha.*
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Let every earthborn mortal leap for joy, enlightened by the Spirit, and let the nature of the bodiless minds celebrate, honoring the sacred festival of the Mother of God, and cry aloud: Rejoice, O all-blessed Theotokos, pure Ever-Virgin!*
 *Troparia:*
 Let every earthborn mortal imitate the life of the God-praised father; for he despised temporal glory upon earth, and having now entered into eternal glory he rejoices, having an immovable throne in the heavenly mansions, where he also prays for us, that we may be heirs of the blessed life.
@@ -184,7 +184,7 @@ Having prepared thy heart as a tabernacle for the Holy Spirit, O Nestor our fath
 Thou didst fulfill the prophetic saying, O venerable Nestor, proclaiming unto us by writing the works of God, saying with David in the psalm: "I remembered the works of the Lord, and Thy wonders from the beginning, O God,"[^40] which recount the things that took place in the beginning of the monastery of Thy Mother; make known unto the latter generation Thy power in the venerable ones: having learned these things from thy writings, O most blessed one, we kiss thy labors, we bless thy memory with hymns, and unto Him Who is in the highest we offer psalmody: "Thou art the God Who workest wonders!"[^41]
 *Both now... Theotokion according to the tone, or Stavrotheotokion.*
 *Canon to the Same.*
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 *The choirs of Israel with unwetted feet passed through the Red Sea and the watery deep; and beholding the enemy captains and horsemen submerged therein, with gladness they sang: Let us sing unto our God, for He is glorified!*
 *Troparia:*
 O monastic choirs, in the yearly memory of the God-bearing father hasten zealously unto the holy cave, and venerating with love the shrine of the relics of Nestor wise in God, sing unto God, for He is gloriously glorified in His saints!
@@ -194,7 +194,7 @@ Unto me, who unite myself unto the monastic choirs and dare this day to hymn thy
 Desiring to be numbered among the angelic choirs, thou didst join thyself, O father, unto the choirs of those who lived like angels in the flesh; taught by them the angelic life, thou didst ascend unto noetic desire; therefore do we honor thee, for God is marvelously glorified in thee!
 *Both now... Theotokion:*
 O ye choirs of the saints and venerable fathers, standing together with the angelic choirs, glorify her who bore the Word Who is holier than all the holy; and as ye glorify the Mother of God today, help also us earthborn mortals; for she is marvelously glorified by all!
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *The bow of the mighty hath grown weak, and the weak have girded themselves with strength; therefore my heart is established in the Lord.*
 *Troparia:*
 The resolve of thy mind was drawn like a bow, O father, for living in this vale of weeping, thou didst ever have an ascent in thy heart unto God; help also me, who lead my life ever in sorrows, O Nestor, pray for me, that my heart may rejoice in the Lord!
@@ -209,7 +209,7 @@ Clad in virtuous ways, and having in youth partaken in a God-knowing manner of a
 *Service to the Venerable One.*
 *Glory... Both now... Theotokion:*
 An ineffable image of fearful wonders do I behold in thee, O most pure Virgin, for thou didst conceive God, and didst contain the Incomprehensible One in thy womb; but how this mystery came to pass, I examine not, but rather believe, and with fear bless thee, crying: Rejoice, spacious dwelling of the uncontainable God!
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I have heard of Thy glorious dispensation, O Christ God, that Thou wast born of the Virgin, to deliver from deception those who cry: Glory to Thy power, O Lord!*
 *Troparia:*
 Having heard the glorious things handed down on the Caves mountain, thou didst come thither, O venerable one; and seeing the grace of God descending with fire and dew at the beginning of the founding of the church, thou didst cry aloud with fear: Glory to Thy power, O Lord!
@@ -218,7 +218,7 @@ Making a greater and more perfect tabernacle in thy soul for the Holy Spirit, by
 Having received the teaching of the God-bearing fathers like sweet milk, thou didst fulfill the word in deed, O blessed one, and wast filled with wisdom from on high; reading which also in thy writings, we gladden our souls with the knowledge of God's grace that came to pass on these hills.
 *Both now... Theotokion:*
 Sweet milk of repentance, and heavenly nectar of compunction, dost thou grant, O pure Maiden, unto those who bring hymns with love unto thee; which I also, gripped with fear, yet moved festive-wise, bring unto thee, O Sovereign Lady, and pray: sweeten my heart, O thou who didst bear my sweet Jesus Christ!
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *O Thou Who didst spread out the light, the firstborn light, so that in the light the works hymn Thee, O Christ Creator: in Thy light guide our paths!*
 *Troparia:*
 Having removed thyself from the love of the deceptive world, with divine desire thou didst seek, O Nestor, to follow the footsteps, ways, and teachings of the great fathers; grant that we also may cleave unto these, and in the light of their deeds, through thy prayers, guide our paths!
@@ -228,7 +228,7 @@ Having directed thy life angelically, all regarded thee as an angel of God; ther
 ...to receive the rank of the diaconate, wherein having well accomplished thy ministry, guide also our paths in truth, O Nestor!
 *Both now... Theotokion:*
 Having borne the Way of life, O all-holy Virgin, as one compassionate thou guidest onto paths of righteousness those walking on the paths of temptations; and for me who go astray, having given a good guide unto the wandering, in His light guide my paths!
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *When I was afflicted, I cried unto the Lord, and the God of my salvation heard me.*
 *Troparia:*
 Having ordered thy rank in holiness and righteousness, thou didst make thyself wholly a temple for the Holy Spirit; and having entered into the temple not made with hands, thou standest before the throne of the Most High: help me also who desire to be there, by thy prayers, O father, I pray thee, the suppliant of my salvation!
@@ -239,7 +239,7 @@ From the labor of thine ascetic struggles, O venerable Nestor, having shed many 
 O holy land watered by the morning Spirit, rejoice, for thou didst sprout forth for us a tree of goodly leaf-shade; bring me who am scorched by the heat of passions beneath its shade, O Sovereign Lady, I pray thee, as the mediatress of my salvation!
 *Kontakion, Tone 2:*
 Being a disciple of the God-bearing Theodosius, and a true imitator of his life, Thou wast counted worthy to be the first eyewitness of his honorable relics; which having translated with the others in God-befitting manner, Thou didst inherit with them the Heavenly Kingdom: pray the Lord that we also who honor Thee may obtain it!
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The Abrahamic children in Babylon of old trampled upon the flame of the furnace, crying aloud with hymns: Blessed art Thou, O God of our fathers!*
 *Troparia:*
 Following in Abraham's footsteps, O holy one, by the fulfillment of the commandments thou didst offer a pure mind unto the Master, as he did Isaac; therefore departing from the distress of this life, thou didst pass into the land flowing with endless sweetness: where pray that I also may be, O Nestor, companion of our God-bearing fathers!
@@ -249,7 +249,7 @@ Having departed from this passionate world, thou didst enter into the passionles
 Thou didst not incline thy heart unto words of malice in this tumultuous life, O venerable one; therefore, having untroubledly passed through the malice of the aerial spirits, thou didst reach the heavenly gates: which hasten to open also unto us by thy prayers, for thou art blessed.
 *Both now... Theotokion:*
 I turned aside from the path of righteousness, and walked not with my feet on the right ways, but wandering over the precipices of passions, I was bound fast, captive by mine endurance of sin; yet even limping I run unto thy goodness, and pray thee, O Sovereign Lady: heal me, for thou art the medicine of my soul!
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *In Babylon the children, kindled with zeal through strength, manfully trampled upon the tormentor and the threat of the flame, and cast into the midst of the fire, being bedewed, they sang: Bless the Lord, all ye works of the Lord!*
 *Troparia:*
 Strengthened with spiritual power, O God-wise one, Thou didst fly with the wings of thy virtues unto the things on high, and by their flight Thou now livest where years fail not: pray that we also may attain thither, who sing: Bless the Lord, all ye works of the Lord!
@@ -258,7 +258,7 @@ From the house of the Mother of God thou didst pass, O Nestor, into the house of
 O Trinity, one Nature: Father, Son, and Holy Spirit, one Kingdom, having power and authority: deliver us from the power of the prince of darkness, through the prayers of our God-bearing Caves fathers, with whom we also bring Nestor today in supplication unto Thee, blessing Thee the Lord unto the ages!
 *Both now... Theotokion:*
 Standing before the throne of the Trinity, O Mother and Virgin, and ever beholding the glory of the Ever-Existing Godhead: pray for us sinners, that we also may not be deprived of heavenly glory, who praise thee in hymns, and the Lord Who was born of thee!
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Thy childbirth was shown to be incorruptible: God came forth from thy womb, as a flesh-bearer He appeared upon earth and lived with men; therefore, O Theotokos, we all magnify thee.*
 *Troparia:*
 Thou hast departed into the mansions of the righteous, and in spirit standest before the Ever-Existing Light *To Nestor the Chronicler.*

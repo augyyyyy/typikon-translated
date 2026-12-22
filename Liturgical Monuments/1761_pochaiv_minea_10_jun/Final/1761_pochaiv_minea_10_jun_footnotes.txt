@@ -494,7 +494,7 @@
 
 [^246]: Habakkuk 3:8, 15 ("Thou didst ride upon Thy horses... Thou didst drive Thy horses through the sea").
 
-[^247]: Heirmos of Ode 9. Cf. Luke 1:79; John 11:52.
+[^247]: Irmos of Ode 9. Cf. Luke 1:79; John 11:52.
 
 [^248]: Cf. John 12:26 ("Where I am, there shall also My servant be").
 
@@ -544,7 +544,7 @@
 
 [^271]: Psalm 1:3 (LXX).
 
-[^272]: Heirmos of Ode 3. Cf. Colossians 2:14; Jeremiah 32:40.
+[^272]: Irmos of Ode 3. Cf. Colossians 2:14; Jeremiah 32:40.
 
 [^273]: Colossians 3:5.
 
@@ -556,7 +556,7 @@
 
 [^277]: Psalm 117:5 (LXX: "The Lord answered me, and brought me into a broad place").
 
-[^278]: Heirmos of Ode 4. Cf. Isaiah 63:9 (LXX).
+[^278]: Irmos of Ode 4. Cf. Isaiah 63:9 (LXX).
 
 [^279]: Psalm 83:6 (LXX: "In his heart he has purposed to go up").
 
@@ -580,7 +580,7 @@
 
 [^289]: Psalm 46:5 (LXX: "The beauty of Jacob which He loved").
 
-[^290]: Heirmos of Ode 6. Jonah 2:3-7.
+[^290]: Irmos of Ode 6. Jonah 2:3-7.
 
 [^291]: Luke 2:28.
 
@@ -638,7 +638,7 @@
 
 [^318]: Saint Peter of Mount Athos bore the name of the holy, glorious, and all-praised Chief of the Apostles, Saint Peter.
 
-[^319]: An echo of the Good Friday reproaches and Jeremiah 2:5, 18:20 (LXX).
+[^319]: An echo of the Great Friday reproaches and Jeremiah 2:5, 18:20 (LXX).
 
 [^320]: Psalm 115:6 (LXX: Τίμιος ἐναντίον Κυρίου ὁ θάνατος τῶν ὁσίων αὐτοῦ).
 
@@ -766,9 +766,9 @@
 
 [^382]: Cf. Exodus 24:12–18.
 
-[^383]: Heirmos of Ode 3 (Octoechos, Tone 8).
+[^383]: Irmos of Ode 3 (Octoechos, Tone 8).
 
-[^384]: Heirmos of Ode 3 (Octoechos, Tone 2).
+[^384]: Irmos of Ode 3 (Octoechos, Tone 2).
 
 [^385]: 2 Corinthians 6:15.
 
@@ -776,27 +776,27 @@
 
 [^387]: Habakkuk 3:2 (LXX).
 
-[^388]: Heirmos of Ode 5 (Tone 8).
+[^388]: Irmos of Ode 5 (Tone 8).
 
 [^389]: Isaiah 26:9, 13 (LXX).
 
 [^390]: Cf. Jonah 2:1–10.
 
-[^391]: Heirmos of Ode 6, Canon of St. Triphyllius (Tone 2): "Въ бе́зднѣ грѣхо́внѣй валя́ѧсѧ..." Cf. Jonah 2:3-6.
+[^391]: Irmos of Ode 6, Canon of St. Triphyllius (Tone 2): "Въ бе́зднѣ грѣхо́внѣй валя́ѧсѧ..." Cf. Jonah 2:3-6.
 
 [^392]: Leukosia (Nicosia, Cyprus): St. Triphyllius was the 4th-century bishop of Ledra (Leukosia) on the island of Cyprus.
 
-[^393]: Heirmos of Ode 7, Canon of the Holy Martyr Aquilina (Tone 2): "Ѻ҆́троцы є҆вре́йстїи въ пещѝ..." Cf. Dan. 3:52.
+[^393]: Irmos of Ode 7, Canon of the Holy Martyr Aquilina (Tone 2): "Ѻ҆́троцы є҆вре́йстїи въ пещѝ..." Cf. Dan. 3:52.
 
-[^394]: Heirmos of Ode 7, Canon of St. Triphyllius (Tone 2): "Тѣ́лꙋ злато́мꙋ премꙋ́дрыѧ дѣ́ти..." Cf. Dan. 3:18, 49-50.
+[^394]: Irmos of Ode 7, Canon of St. Triphyllius (Tone 2): "Тѣ́лꙋ злато́мꙋ премꙋ́дрыѧ дѣ́ти..." Cf. Dan. 3:18, 49-50.
 
-[^395]: Heirmos of Ode 8, Canon of the Holy Martyr Aquilina (Tone 2): "Бг҃оглаго́ливїи ѻ҆́троцы въ пещѝ..." Cf. Dan. 3:57.
+[^395]: Irmos of Ode 8, Canon of the Holy Martyr Aquilina (Tone 2): "Бг҃оглаго́ливїи ѻ҆́троцы въ пещѝ..." Cf. Dan. 3:57.
 
-[^396]: Heirmos of Ode 8, Canon of St. Triphyllius (Tone 2): "Въ пе́щь ѻ҆́гненнꙋю къ ѻ҆трокѡ́мъ є҆вре́йскимъ..." Cf. Dan. 3:49-50, 57.
+[^396]: Irmos of Ode 8, Canon of St. Triphyllius (Tone 2): "Въ пе́щь ѻ҆́гненнꙋю къ ѻ҆трокѡ́мъ є҆вре́йскимъ..." Cf. Dan. 3:49-50, 57.
 
-[^397]: Heirmos of Ode 9, Canon of the Holy Martyr Aquilina (Tone 2): "Вои́стиннꙋ бцⷣꙋ тѧ̀ и҆сповѣ́дꙋемъ..." Cf. Luke 1:48.
+[^397]: Irmos of Ode 9, Canon of the Holy Martyr Aquilina (Tone 2): "Вои́стиннꙋ бцⷣꙋ тѧ̀ и҆сповѣ́дꙋемъ..." Cf. Luke 1:48.
 
-[^398]: Heirmos of Ode 9, Canon of St. Triphyllius (Tone 2): "Ѿ бг҃а бг҃а сло́ва..." Magnification of the divine Incarnation.
+[^398]: Irmos of Ode 9, Canon of St. Triphyllius (Tone 2): "Ѿ бг҃а бг҃а сло́ва..." Magnification of the divine Incarnation.
 
 [^399]: 2 Kings (4 Kingdoms LXX) 2:9-15: Elisha asks for a double portion of the spirit of Elijah and takes up his fallen mantle.
 
@@ -808,31 +808,31 @@
 
 [^403]: The fiery ascent of the Prophet Elijah into heaven upon a chariot of fire (2 Kings / 4 Kingdoms 2:11).
 
-[^404]: Heirmos of Ode 1, Canon of the Holy Prophet Elisha (Tone 5): "Спаси́телю бг҃ꙋ, въ мо́ри лю́ди..." Cf. Exod. 14:21-31, 15:1.
+[^404]: Irmos of Ode 1, Canon of the Holy Prophet Elisha (Tone 5): "Спаси́телю бг҃ꙋ, въ мо́ри лю́ди..." Cf. Exod. 14:21-31, 15:1.
 
 [^405]: The sheepskin mantle (*melote*) of Elijah received by Elisha (1 Kings / 3 Kingdoms 19:19; 2 Kings / 4 Kingdoms 2:13).
 
-[^406]: Heirmos of Ode 1, Canon of St. Methodius (Tone 4): "Порази́вый є҆гѵ́пта, и҆ фараѡ́на..." Cf. Exod. 14:27-31, 15:1.
+[^406]: Irmos of Ode 1, Canon of St. Methodius (Tone 4): "Порази́вый є҆гѵ́пта, и҆ фараѡ́на..." Cf. Exod. 14:27-31, 15:1.
 
-[^407]: Heirmos of Ode 3, Canon of the Holy Prophet Elisha (Tone 5): "Си́лою крⷭ҇та̀ твоегѡ̀ хрⷭ҇тѐ..."
+[^407]: Irmos of Ode 3, Canon of the Holy Prophet Elisha (Tone 5): "Си́лою крⷭ҇та̀ твоегѡ̀ хрⷭ҇тѐ..."
 
 [^408]: "The fire-breathing one" (ѻ҆гнедохнове́нномꙋ): the Prophet Elijah, who was taken up into heaven in a chariot of fire (2 Kings / 4 Kingdoms 2:11).
 
-[^409]: Heirmos of Ode 3, Canon of St. Methodius (Tone 4): "Оу҆твержда́ѧй гро́мъ..." Cf. Amos 4:13; 1 Sam. (1 Kings LXX) 2:2.
+[^409]: Irmos of Ode 3, Canon of St. Methodius (Tone 4): "Оу҆твержда́ѧй гро́мъ..." Cf. Amos 4:13; 1 Sam. (1 Kings LXX) 2:2.
 
 [^410]: St. Methodius was incarcerated in a subterranean tomb on the island of Antigoni for seven years under the iconoclast Emperor Michael II the Stammerer.
 
-[^411]: Heirmos of Ode 4, Canon of the Holy Prophet Elisha (Tone 5): "Оу҆слы́шахъ гдⷭ҇и и҆з̾ гро́ба..." Cf. Hab. 3:2.
+[^411]: Irmos of Ode 4, Canon of the Holy Prophet Elisha (Tone 5): "Оу҆слы́шахъ гдⷭ҇и и҆з̾ гро́ба..." Cf. Hab. 3:2.
 
-[^412]: Heirmos of Ode 4, Canon of St. Methodius (Tone 4): "Оу҆слы́шахъ бж҃е слꙋ́хъ тво́й..." Cf. Hab. 3:2.
+[^412]: Irmos of Ode 4, Canon of St. Methodius (Tone 4): "Оу҆слы́шахъ бж҃е слꙋ́хъ тво́й..." Cf. Hab. 3:2.
 
-[^413]: Heirmos of Ode 5, Canon of the Holy Prophet Elisha (Tone 5): "Оу҆́тренююще вопїе́мъ тѝ..." Cf. Isa. 26:9, 13.
+[^413]: Irmos of Ode 5, Canon of the Holy Prophet Elisha (Tone 5): "Оу҆́тренююще вопїе́мъ тѝ..." Cf. Isa. 26:9, 13.
 
-[^414]: Heirmos of Ode 5, Canon of St. Methodius (Tone 4): "Возсїѧ́й мѝ гдⷭ҇и свѣ́тъ..." Cf. Isa. 26:9.
+[^414]: Irmos of Ode 5, Canon of St. Methodius (Tone 4): "Возсїѧ́й мѝ гдⷭ҇и свѣ́тъ..." Cf. Isa. 26:9.
 
 [^415]: LXX Ps. 44:2: "My tongue is the pen of a quickly writing scribe."
 
-[^416]: Heirmos of Ode 6, Canon of the Holy Prophet Elisha (Tone 5): "Ѡ҆бы́де мѧ̀ бе́здна..." Cf. Jonah 2:3, 6-8.
+[^416]: Irmos of Ode 6, Canon of the Holy Prophet Elisha (Tone 5): "Ѡ҆бы́де мѧ̀ бе́здна..." Cf. Jonah 2:3, 6-8.
 
 [^417]: 2 Kings (4 Kingdoms LXX) 3:16-17: Elisha prophesies that the dry valley would be filled with water without wind or rain.
 
@@ -840,7 +840,7 @@
 
 [^419]: 2 Kings (4 Kingdoms LXX) 4:8-17: Elisha promises a son unto the Shunammite woman in her husband's old age.
 
-[^420]: Heirmos of Ode 6, Canon of St. Methodius (Tone 4): "Бꙋ́рѧ мѧ̀ помышле́нїй пости́гши..." Cf. Jonah 2:3-6.
+[^420]: Irmos of Ode 6, Canon of St. Methodius (Tone 4): "Бꙋ́рѧ мѧ̀ помышле́нїй пости́гши..." Cf. Jonah 2:3-6.
 
 [^421]: Cf. 4 Kings 2:19–22 [2 Kings 2:19–22]. Elisha heals the bitter, barren waters of Jericho with salt, traditionally understood as a prophetic type of baptism.
 
@@ -918,45 +918,45 @@
 
 [^458]: Lit. "He gave the first inheritance/dignity" (даде́ пе́рвое достоѧ́нїе), referring to the restoration of humanity's primordial glory before the Fall through the Incarnation.
 
-[^459]: Heirmos of Ode 3, Tone 8. Cf. 1 Kg. (1 Sam.) 2:2; Ps. 135:5-6 (LXX).
+[^459]: Irmos of Ode 3, Tone 8. Cf. 1 Kg. (1 Sam.) 2:2; Ps. 135:5-6 (LXX).
 
 [^460]: The printed Slavonic witness reads `бг҃а́ты` (richly/rich) before `твои́ми гл҃ы оу҆лови́лъ є҆сѝ` ("thou didst ensnare the enemies, making them rich by thy words").
 
 [^461]: The printed Slavonic witness erroneously reads `бѣ́чнꙋю` for `вѣ́чнꙋю` ("eternal").
 
-[^462]: Heirmos of Ode 4, Tone 8. Cf. Hab. 3:2-19 (LXX).
+[^462]: Irmos of Ode 4, Tone 8. Cf. Hab. 3:2-19 (LXX).
 
 [^463]: In the Life of St. Tikhon of Amathus, a miracle is recorded of a grapevine that budded, blossomed, and yielded ripe grapes annually on the day of his feast (June 16).
 
-[^464]: Heirmos of Ode 5, Tone 8. Cf. Ps. 42:2; 118:105 (LXX).
+[^464]: Irmos of Ode 5, Tone 8. Cf. Ps. 42:2; 118:105 (LXX).
 
-[^465]: Heirmos of Ode 6, Tone 8. Cf. Jon. 2:2-3 (LXX).
+[^465]: Irmos of Ode 6, Tone 8. Cf. Jon. 2:2-3 (LXX).
 
-[^466]: Heirmos of Ode 7, Tone 8. Cf. Dan. 3:49-52 (LXX).
+[^466]: Irmos of Ode 7, Tone 8. Cf. Dan. 3:49-52 (LXX).
 
 [^467]: Cf. Jer. 15:19: "thou shalt be as My mouth: and they shall return unto thee."
 
-[^468]: Heirmos of Ode 8, Tone 8. Cf. Dan. 3:19-25 (LXX).
+[^468]: Irmos of Ode 8, Tone 8. Cf. Dan. 3:19-25 (LXX).
 
-[^469]: Heirmos of Ode 9, Tone 8.
+[^469]: Irmos of Ode 9, Tone 8.
 
 [^470]: Cf. Ps. 44:8 (LXX): "God, Thy God, hath anointed Thee with the oil of gladness."
 
-[^471]: Heirmos of Ode 1, Tone 8. Cf. Exod. 14:27-31; 15:1-21 (LXX).
+[^471]: Irmos of Ode 1, Tone 8. Cf. Exod. 14:27-31; 15:1-21 (LXX).
 
-[^472]: Heirmos of Ode 3, Tone 8. Cf. 1 Kg. (1 Sam.) 2:2 (LXX).
+[^472]: Irmos of Ode 3, Tone 8. Cf. 1 Kg. (1 Sam.) 2:2 (LXX).
 
-[^473]: Heirmos of Ode 4, Tone 8. Cf. Hab. 3:3 (LXX).
+[^473]: Irmos of Ode 4, Tone 8. Cf. Hab. 3:3 (LXX).
 
-[^474]: Heirmos of Ode 5, Tone 8. Cf. Isa. 26:9 (LXX).
+[^474]: Irmos of Ode 5, Tone 8. Cf. Isa. 26:9 (LXX).
 
-[^475]: Heirmos of Ode 6, Tone 8. Cf. Ps. 103:2 (LXX).
+[^475]: Irmos of Ode 6, Tone 8. Cf. Ps. 103:2 (LXX).
 
-[^476]: Heirmos of Ode 7, Tone 8. Cf. Ps. 101:26 (LXX); Dan. 3:52.
+[^476]: Irmos of Ode 7, Tone 8. Cf. Ps. 101:26 (LXX); Dan. 3:52.
 
-[^477]: Heirmos of Ode 8, Tone 8. Cf. Exod. 3:1-6.
+[^477]: Irmos of Ode 8, Tone 8. Cf. Exod. 3:1-6.
 
-[^478]: Heirmos of Ode 9, Tone 8. Cf. Exod. 3:2.
+[^478]: Irmos of Ode 9, Tone 8. Cf. Exod. 3:2.
 
 [^479]: Liturgical pericope cross-references: Epistle to the Ephesians, §233 (Eph. 6:10-17); Gospel according to Luke, §66 (Luke 12:32-40).
 
@@ -1158,39 +1158,39 @@
 
 [^578]: Physical leaf p151 (Fol. 150r). Common Troparion of a Martyr, Tone 4.
 
-[^579]: Physical leaf p151 (Fol. 150r). Canon of St. Julian, Tone 4, Ode 1 Heirmos referencing Exodus 14.
+[^579]: Physical leaf p151 (Fol. 150r). Canon of St. Julian, Tone 4, Ode 1 Irmos referencing Exodus 14.
 
 [^580]: Physical leaf p152 (Fol. 150v).
 
-[^581]: Physical leaf p152 (Fol. 150v). Ode 3 Heirmos, Tone 4.
+[^581]: Physical leaf p152 (Fol. 150v). Ode 3 Irmos, Tone 4.
 
 [^582]: Physical leaf p152 (Fol. 150v). Sessional Hymn modeled on *Tone 4, Podoben: "While the soldiers were guarding Thy tomb" (Гро́бъ тво́й)*.
 
 [^583]: Physical leaf p152 (Fol. 150v). Stavrotheotokion at the Sessional Hymn.
 
-[^584]: Physical leaf p152 (Fol. 150v). Ode 4 Heirmos referencing Habakkuk 3:2 (LXX).
+[^584]: Physical leaf p152 (Fol. 150v). Ode 4 Irmos referencing Habakkuk 3:2 (LXX).
 
 [^585]: Physical leaf p153 (Fol. 151r). Theotokion concluding Ode 4.
 
-[^586]: Physical leaf p153 (Fol. 151r). Ode 5 Heirmos referencing Isaiah 26:9, 13 (LXX).
+[^586]: Physical leaf p153 (Fol. 151r). Ode 5 Irmos referencing Isaiah 26:9, 13 (LXX).
 
-[^587]: Physical leaf p153 (Fol. 151r). Ode 6 Heirmos referencing Psalm 103:2 (LXX).
+[^587]: Physical leaf p153 (Fol. 151r). Ode 6 Irmos referencing Psalm 103:2 (LXX).
 
 [^588]: Physical leaf p153 (Fol. 151r). Kontakion of St. Julian modeled on *Tone 2, Podoben: "In prayer" (Въ мл҃твахъ)*.
 
 [^589]: Physical leaf p153 (Fol. 151r). Ikos of St. Julian, referencing Matthew 16:24.
 
-[^590]: Physical leaf p153 (Fol. 151r). Ode 7 Heirmos referencing Daniel 3.
+[^590]: Physical leaf p153 (Fol. 151r). Ode 7 Irmos referencing Daniel 3.
 
 [^591]: Physical leaf p154 (Fol. 151v).
 
 [^592]: Physical leaf p154 (Fol. 151v). Theotokion of Ode 7, referencing Luke 1:42.
 
-[^593]: Physical leaf p154 (Fol. 151v). Ode 8 Heirmos referencing Daniel 3:1–7.
+[^593]: Physical leaf p154 (Fol. 151v). Ode 8 Irmos referencing Daniel 3:1–7.
 
 [^594]: Physical leaf p154 (Fol. 151v). Allusion to Romans 8:35.
 
-[^595]: Physical leaf p154 (Fol. 151v). Ode 9 Heirmos.
+[^595]: Physical leaf p154 (Fol. 151v). Ode 9 Irmos.
 
 [^596]: Physical leaf p155 (Fol. 152r). Theotokion of Ode 9, referencing the Burning Bush of Exodus 3:2.
 
@@ -1220,11 +1220,11 @@
 
 [^609]: Physical leaf p156 (Fol. 152v). Stavrotheotokion prosomoion.
 
-[^610]: Physical leaf p156 (Fol. 152v). Ode 1 Heirmos, Tone 8, referencing the crossing of the Red Sea (Exodus 14).
+[^610]: Physical leaf p156 (Fol. 152v). Ode 1 Irmos, Tone 8, referencing the crossing of the Red Sea (Exodus 14).
 
 [^611]: Physical leaf p157 (Fol. 153r). Ode 1 Troparion of St. Eusebius of Samosata.
 
-[^612]: Physical leaf p157 (Fol. 153r). Ode 3 Heirmos.
+[^612]: Physical leaf p157 (Fol. 153r). Ode 3 Irmos.
 
 [^613]: Physical leaf p157 (Fol. 153r). St. Eusebius was exiled to Thrace by the Arian Emperor Valens.
 
@@ -1232,29 +1232,29 @@
 
 [^615]: Physical leaf p157 (Fol. 153r). Stavrotheotokion at the Sessional Hymn.
 
-[^616]: Physical leaf p158 (Fol. 153v). Ode 4 Heirmos referencing Habakkuk 3:3 (LXX).
+[^616]: Physical leaf p158 (Fol. 153v). Ode 4 Irmos referencing Habakkuk 3:3 (LXX).
 
-[^617]: Physical leaf p158 (Fol. 153v). Ode 5 Heirmos.
+[^617]: Physical leaf p158 (Fol. 153v). Ode 5 Irmos.
 
 [^618]: Physical leaf p158 (Fol. 153v). Reference to Eusebius's defense of the Nicene confession against imperial pressure.
 
 [^619]: Physical leaf p158 (Fol. 153v). Reference to St. Eusebius being struck on the head with a roof tile thrown by an Arian woman while entering the city of Doliche.
 
-[^620]: Physical leaf p158 (Fol. 153v). Ode 6 Heirmos referencing Psalm 141:2, Psalm 87:3, and Jonah 2:2–7 (LXX).
+[^620]: Physical leaf p158 (Fol. 153v). Ode 6 Irmos referencing Psalm 141:2, Psalm 87:3, and Jonah 2:2–7 (LXX).
 
 [^621]: Physical leaf p159 (Fol. 154r).
 
 [^622]: Physical leaf p159 (Fol. 154r). Kontakion modeled on *Tone 4, Podoben: "Thou hast appeared today" (Ꙗ҆ви́лсѧ є҆сѝ дне́сь)*.
 
-[^623]: Physical leaf p159 (Fol. 154r). Ode 7 Heirmos referencing Daniel 3.
+[^623]: Physical leaf p159 (Fol. 154r). Ode 7 Irmos referencing Daniel 3.
 
 [^624]: Physical leaf p159 (Fol. 154r). Reference to Psalm 109:3 (LXX) ("before the morning star have I begotten Thee").
 
-[^625]: Physical leaf p159 (Fol. 154r). Ode 8 Heirmos referencing Daniel 3:57.
+[^625]: Physical leaf p159 (Fol. 154r). Ode 8 Irmos referencing Daniel 3:57.
 
 [^626]: Physical leaf p159 (Fol. 154r). Reference to Eusebius's martyrdom at the hands of the Arians.
 
-[^627]: Physical leaf p160 (Fol. 154v). Ode 9 Heirmos.
+[^627]: Physical leaf p160 (Fol. 154v). Ode 9 Irmos.
 
 [^628]: Physical leaf p160 (Fol. 154v). June 23 commemoration of the Holy Martyr Agrippina of Rome (martyred c. 257 under Valerian).
 
@@ -1270,29 +1270,29 @@
 
 [^634]: The Slavonic acrostic (*краегране́сїе*) reads: *Хрїсто́ву невѣ́сту Агриппи́ну хвалю́* ("I praise Christ's bride Agrippina").
 
-[^635]: Heirmos of Ode 1 of the Canon to the Birthgiver of God (Tone 4): *Отверзу уста моя*, commonly utilized as the model heirmos for canons composed in Tone 4.
+[^635]: Irmos of Ode 1 of the Canon to the Birthgiver of God (Tone 4): *Отверзу уста моя*, commonly utilized as the model irmos for canons composed in Tone 4.
 
-[^636]: Heirmos of Ode 3 of the Canon (Tone 4): *Лукъ сильныхъ изнеможе*, citing the Canticle of Hannah (1 Kingdoms / 1 Samuel 2:4).
+[^636]: Irmos of Ode 3 of the Canon (Tone 4): *Лукъ сильныхъ изнеможе*, citing the Canticle of Hannah (1 Kingdoms / 1 Samuel 2:4).
 
 [^637]: Sessional Hymn to St. Agrippina following Ode 3, referencing her martyrdom under Emperor Valerian (c. 253–260) and the transfer of her relics to Sicily.
 
-[^638]: Heirmos of Ode 4 (Tone 4): *Сѣдяй въ славѣ*, referencing the vision of the Prophet Habakkuk (Habakkuk 3).
+[^638]: Irmos of Ode 4 (Tone 4): *Сѣдяй въ славѣ*, referencing the vision of the Prophet Habakkuk (Habakkuk 3).
 
-[^639]: Heirmos of Ode 5 (Tone 4): *Ты, Господи мой, свѣтъ*, evoking Isaiah 26:9 and John 8:12.
+[^639]: Irmos of Ode 5 (Tone 4): *Ты, Господи мой, свѣтъ*, evoking Isaiah 26:9 and John 8:12.
 
-[^640]: Heirmos of Ode 6 of the Canon (Tone 4): *Пожру ти со гласомъ хваленїя, Господи*, quoting Jonah 2:10.
+[^640]: Irmos of Ode 6 of the Canon (Tone 4): *Пожру ти со гласомъ хваленїя, Господи*, quoting Jonah 2:10.
 
 [^641]: Refers to Saints Bassa, Paula, and Agathonica, who transported the relics of St. Agrippina from Rome to Sicily following her martyrdom.
 
 [^642]: Kontakion of St. Agrippina, Tone 4 (*Явился еси днесь*).
 
-[^643]: Heirmos of Ode 7 of the Canon (Tone 4): *Спасый во огни*, evoking the Three Holy Youths in the furnace of Babylon (Daniel 3).
+[^643]: Irmos of Ode 7 of the Canon (Tone 4): *Спасый во огни*, evoking the Three Holy Youths in the furnace of Babylon (Daniel 3).
 
 [^644]: Historical reference to the miraculous deliverance of the city of Mineo in Sicily from Saracen invaders through the intercession of St. Agrippina.
 
-[^645]: Heirmos of Ode 8 of the Canon (Tone 4): *Отроки благочестивыя въ пещи*.
+[^645]: Irmos of Ode 8 of the Canon (Tone 4): *Отроки благочестивыя въ пещи*.
 
-[^646]: Heirmos of Ode 9 of the Canon (Tone 4): *Камень нерукосѣчный*, quoting the prophetic vision of Daniel 2:34, 45.
+[^646]: Irmos of Ode 9 of the Canon (Tone 4): *Камень нерукосѣчный*, quoting the prophetic vision of Daniel 2:34, 45.
 
 [^647]: Recalls St. Agathonica along with St. Bassa and St. Paula, companions in honor of St. Agrippina.
 
@@ -1366,59 +1366,59 @@
 
 [^682]: Matins Gospel reading for the Feast of the Nativity of the Forerunner: Luke 1:24–25, 57–68, 76, 80 (Slavonic pericope 3: *Зачало 3*).
 
-[^683]: Tone 4, Ode 1 Heirmos (*Тристаты крѣпкія*), evoking Exodus 15:4 (*тристаты потопи въ Чермнѣмъ мори*), spiritualized as the drowning of the tripartite powers of the soul (the rational, irascible, and concupiscent faculties) in the deep of dispassion.
+[^683]: Tone 4, Ode 1 Irmos (*Тристаты крѣпкія*), evoking Exodus 15:4 (*тристаты потопи въ Чермнѣмъ мори*), spiritualized as the drowning of the tripartite powers of the soul (the rational, irascible, and concupiscent faculties) in the deep of dispassion.
 
-[^684]: Tone 4, Ode 1 Heirmos of the Second Canon by St. Andrew of Crete (*Наставльшему древле Израиля*), recalling the Exodus journey and the feeding with manna in the wilderness.
+[^684]: Tone 4, Ode 1 Irmos of the Second Canon by St. Andrew of Crete (*Наставльшему древле Израиля*), recalling the Exodus journey and the feeding with manna in the wilderness.
 
 [^685]: The standard Katavasia for feasts of the Theotokos and major saints: Tone 4, Ode 1 (*Отверзу уста моя*).
 
-[^686]: Tone 4, Ode 3 Heirmos (*Не мудростію, и силою, и богатствомъ хвалимся*), based on the Canticle of Hannah (1 Kings / 1 Samuel 2:2–3) and Jeremiah 9:23–24.
+[^686]: Tone 4, Ode 3 Irmos (*Не мудростію, и силою, и богатствомъ хвалимся*), based on the Canticle of Hannah (1 Kings / 1 Samuel 2:2–3) and Jeremiah 9:23–24.
 
-[^687]: Tone 4, Ode 3 Heirmos of the Second Canon (*Утверждаяй громъ, и созидаяй духъ*), echoing Amos 4:13 (*Яко се азъ утверждаяй громъ, и созидаяй духъ, и возвѣщаяй въ человѣцѣхъ христа своего*).
+[^687]: Tone 4, Ode 3 Irmos of the Second Canon (*Утверждаяй громъ, и созидаяй духъ*), echoing Amos 4:13 (*Яко се азъ утверждаяй громъ, и созидаяй духъ, и возвѣщаяй въ человѣцѣхъ христа своего*).
 
 [^688]: Magnificat (Luke 1:48: *Се бо от нынѣ ублажатъ мя вси роди*).
 
-[^689]: Tone 4, Ode 4 Heirmos (*Сѣдяй въ славѣ на престолѣ Божества*), drawing upon the vision of Isaiah 19:1 (*Се Господь сѣдитъ на облацѣ легцѣ*) and Habakkuk 3:2.
+[^689]: Tone 4, Ode 4 Irmos (*Сѣдяй въ славѣ на престолѣ Божества*), drawing upon the vision of Isaiah 19:1 (*Се Господь сѣдитъ на облацѣ легцѣ*) and Habakkuk 3:2.
 
 [^690]: Conflating Isaiah 40:3 and Malachi 3:1.
 
-[^691]: Tone 4, Ode 4 Heirmos of the Second Canon (*Услышахъ славное смотреніе твое*), reflecting the prophetic awe of Habakkuk 3:2 (*Господи, услышахъ слухъ твой и убояхся*).
+[^691]: Tone 4, Ode 4 Irmos of the Second Canon (*Услышахъ славное смотреніе твое*), reflecting the prophetic awe of Habakkuk 3:2 (*Господи, услышахъ слухъ твой и убояхся*).
 
 [^692]: Typological Marian prophecies: the unburnt bush of Exodus 3:2, and the mountain not cut with hands of Daniel 2:34–35, 45.
 
-[^693]: Tone 4, Ode 5 Heirmos (*Нынѣ востану, пророчески рече Богъ*), derived from Psalm 11:6 (LXX: *Нынѣ воскресну, глаголетъ Господь, положуся во спасеніе, не обинюся о немъ*).
+[^693]: Tone 4, Ode 5 Irmos (*Нынѣ востану, пророчески рече Богъ*), derived from Psalm 11:6 (LXX: *Нынѣ воскресну, глаголетъ Господь, положуся во спасеніе, не обинюся о немъ*).
 
 [^694]: Alluding to Psalm 84:12 (LXX: *Истина от земли возсія, и правда съ небесе приниче*).
 
 [^695]: Alluding to Psalm 131:17–18 (LXX: *Уготовахъ свѣтильникъ помазанному моему: враги его облеку въ студъ*).
 
-[^696]: Tone 4, Ode 5 Heirmos of the Second Canon (*Возсіяй ми Господи свѣтъ повелѣній твоихъ*), drawn from Isaiah 26:9 (*От нощи утренюетъ духъ мой къ тебѣ, Боже, зане свѣтъ повелѣнія твоя на земли*).
+[^696]: Tone 4, Ode 5 Irmos of the Second Canon (*Возсіяй ми Господи свѣтъ повелѣній твоихъ*), drawn from Isaiah 26:9 (*От нощи утренюетъ духъ мой къ тебѣ, Боже, зане свѣтъ повелѣнія твоя на земли*).
 
 [^697]: Luke 1:13–17 (*И самъ предыдетъ предъ нимъ духомъ и силою Иліиною*).
 
 [^698]: Ezekiel 44:1–2; Exodus 3:2; Daniel 2:34–35.
 
-[^699]: Tone 4, Ode 6 Heirmos (*Пріидохъ во глубины морскія*), based on the Canticle of Jonah 2:3–7.
+[^699]: Tone 4, Ode 6 Irmos (*Пріидохъ во глубины морскія*), based on the Canticle of Jonah 2:3–7.
 
-[^700]: Tone 4, Ode 6 Heirmos of the Second Canon (*Буря мя помышленій постигши*), also drawing upon Jonah 2:3–6.
+[^700]: Tone 4, Ode 6 Irmos of the Second Canon (*Буря мя помышленій постигши*), also drawing upon Jonah 2:3–6.
 
 [^701]: Matthew 3:10 and Luke 3:9 (*Уже бо и сѣкира при корени древа лежитъ*).
 
-[^702]: Tone 4, Ode 7 Heirmos (*Юношы три въ Вавѷлонѣ*), based on the Prayer of Azariah and the Song of the Three Holy Children (Daniel 3:26ff).
+[^702]: Tone 4, Ode 7 Irmos (*Юношы три въ Вавѷлонѣ*), based on the Prayer of Azariah and the Song of the Three Holy Children (Daniel 3:26ff).
 
-[^703]: Tone 4, Ode 7 Heirmos of the Second Canon (*Въ пещи, авраамстіи отроцы*), Daniel 3:52 (*Благословенъ еси въ храмѣ святыя славы твоея*).
+[^703]: Tone 4, Ode 7 Irmos of the Second Canon (*Въ пещи, авраамстіи отроцы*), Daniel 3:52 (*Благословенъ еси въ храмѣ святыя славы твоея*).
 
 [^704]: Matthew 3:12 and Luke 3:17 (*Емуже лопата въ руцѣ его, и отребитъ гумно свое, и соберетъ пшеницу свою въ житницу*).
 
-[^705]: Tone 4, Ode 8 Heirmos (*Избавителю всѣхъ всесилне*), Daniel 3:57 (*Благословенъ еси въ храмѣ святыя славы твоея* / *Благословите вся дѣла Господня Господа*).
+[^705]: Tone 4, Ode 8 Irmos (*Избавителю всѣхъ всесилне*), Daniel 3:57 (*Благословенъ еси въ храмѣ святыя славы твоея* / *Благословите вся дѣла Господня Господа*).
 
-[^706]: Tone 4, Ode 8 Heirmos of the Second Canon (*Случескаго владыко премудростію твоею составилъ еси*), alluding to Job 38:4–6 and Psalm 103:2, 5.
+[^706]: Tone 4, Ode 8 Irmos of the Second Canon (*Случескаго владыко премудростію твоею составилъ еси*), alluding to Job 38:4–6 and Psalm 103:2, 5.
 
 [^707]: Luke 1:63 (*И испрошь дщицу, написа, глаголя: Іоаннъ будетъ имя ему: и чудишася вси*).
 
 [^708]: Daniel 3:57 (*Благословите вся дѣла Господня Господа*).
 
-[^709]: Tone 4, Ode 9 Heirmos of the First Canon (*Сокровенное Божіе неизреченное въ тебѣ совершается*).
+[^709]: Tone 4, Ode 9 Irmos of the First Canon (*Сокровенное Божіе неизреченное въ тебѣ совершается*).
 
 [^710]: Matthew 3:3; Mark 1:3; Luke 3:4; Isaiah 40:3.
 
@@ -1426,7 +1426,7 @@
 
 [^712]: The Ruthenian Pochaiv recension retains the supplication for the ruling King (*подкориваго подложи подъ нозѣ королю*), reflecting the historical civic petition of the Polish-Lithuanian Commonwealth.
 
-[^713]: Tone 4, Ode 9 Heirmos of the Second Canon by St. Andrew of Crete, citing the Magnificat (Luke 1:49–50).
+[^713]: Tone 4, Ode 9 Irmos of the Second Canon by St. Andrew of Crete, citing the Magnificat (Luke 1:49–50).
 
 [^714]: Luke 1:17 (*Уготовати Господеви люди совершенны*).
 
@@ -1434,7 +1434,7 @@
 
 [^716]: Theotokion concluding the Exapostilaria, linking the witness of the Prophets, Apostles, and Martyrs with the Mother of God.
 
-[^717]: Tone 8 Prosomoia on the Praises (Lauds) celebrating the Nativity of the Forerunner.
+[^717]: Tone 8 Prosomoia on the Praises (Praises) celebrating the Nativity of the Forerunner.
 
 [^718]: Luke 1:17; Malachi 3:1; Isaiah 40:3.
 
@@ -1476,7 +1476,7 @@
 
 [^737]: Canon of the afterfeast of the Nativity of the Forerunner by St. John of Damascus (Tone 8).
 
-[^738]: Tone 8, Ode 1 Heirmos (*Воду прошедъ яко сушу*), recalling Exodus 14.
+[^738]: Tone 8, Ode 1 Irmos (*Воду прошедъ яко сушу*), recalling Exodus 14.
 
 [^739]: Luke 1:11–13.
 
@@ -1484,7 +1484,7 @@
 
 [^741]: Canon of the Venerable-Martyr Febronia by St. Theophanes the Branded (Tone 8), bearing the Slavonic acrostic: *Пѣсньми тя пою мудренно Февроніе*.
 
-[^742]: Tone 8, Ode 3 Heirmos (*Небеснаго круга Верхотворче, Господи*).
+[^742]: Tone 8, Ode 3 Irmos (*Небеснаго круга Верхотворче, Господи*).
 
 [^743]: Isaiah 11:1 (*И изыдетъ жезлъ изъ корене Иессеова, и цвѣтъ отъ корене его взыдетъ*).
 
@@ -1492,7 +1492,7 @@
 
 [^745]: Numbers 17:8; Hebrews 9:4.
 
-[^746]: Tone 8, Ode 3 Heirmos of the Second Canon (*Ты еси утвержденіе притекающихъ къ тебѣ, Господи*).
+[^746]: Tone 8, Ode 3 Irmos of the Second Canon (*Ты еси утвержденіе притекающихъ къ тебѣ, Господи*).
 
 [^747]: The Kontakion of St. Febronia, drawing upon the Parable of the Ten Virgins (Matthew 25:1–13) and the cup of the Lord's suffering (Matthew 20:22).
 
@@ -1502,7 +1502,7 @@
 
 [^750]: Stavrotheotokion at Matins, mourning at the Cross.
 
-[^751]: Tone 8, Ode 4 Heirmos (*Ты моя крѣпость, Господи*), based on Habakkuk 3:2.
+[^751]: Tone 8, Ode 4 Irmos (*Ты моя крѣпость, Господи*), based on Habakkuk 3:2.
 
 [^752]: Matthew 5:8 (*Блажени чистіи сердцемъ, яко тіи Бога узрятъ*).
 
@@ -1518,7 +1518,7 @@
 
 [^758]: Referring to St. Febronia's ministry in Nisibis reading and expounding the Holy Scriptures to women and catechumens.
 
-[^759]: Tone 8, Ode 5 Heirmos (*Вскую мя отринулъ еси*), drawing upon Psalm 42:2 and Isaiah 26:9.
+[^759]: Tone 8, Ode 5 Irmos (*Вскую мя отринулъ еси*), drawing upon Psalm 42:2 and Isaiah 26:9.
 
 [^760]: Ode 5 Troparion 3 of the First Canon concluded.
 
@@ -1530,7 +1530,7 @@
 
 [^764]: In the 1761 Pochaiv print, this stanza is labeled with the red rubric *Богородиченъ:*, though its content specifically commemorates the severed feet of St. Febronia while addressing Christ born of the Virgin and Febronia as bride of God.
 
-[^765]: Tone 8, Ode 6 Heirmos (*Молитву пролію ко Господу*), based on Jonah 2:3–8 and Psalm 141:2.
+[^765]: Tone 8, Ode 6 Irmos (*Молитву пролію ко Господу*), based on Jonah 2:3–8 and Psalm 141:2.
 
 [^766]: Emphasizing the angelic life of St. John the Baptist in the wilderness (*земенъ ангелъ и небесный человѣкъ*).
 
@@ -1546,7 +1546,7 @@
 
 [^772]: Ikos of the Nativity of the Forerunner; cf. Matthew 11:9–11; Luke 1:41, 76; 7:26–28.
 
-[^773]: Tone 8, Ode 7 Heirmos (*Отъ Іудеи дошедше отроцы*), Daniel 3:26ff.
+[^773]: Tone 8, Ode 7 Irmos (*Отъ Іудеи дошедше отроцы*), Daniel 3:26ff.
 
 [^774]: Luke 1:15 (*И вина и сикера не имать пити, и Духа Святаго исполнится еще изъ чрева матере своея*).
 
@@ -1556,9 +1556,9 @@
 
 [^777]: The golden urn or jar (Heb. 9:4; Ex. 16:33; LXX: στάμνος, Slavonic: рꙋ́чка) containing the manna preserved in the Ark of the Covenant is a classical Byzantine typological figure of the Theotokos bearing Christ the living Manna.
 
-[^778]: Heirmos of Ode 7 of the Canon to the Holy Virgin-Martyr Febronia of Nisibis (Tone 8, incipit: *Ѻ҆́троцы є҆вре́йстїи въ пещѝ* / *Παῖδες Ἑβραίων ἐν καμίνῳ*).
+[^778]: Irmos of Ode 7 of the Canon to the Holy Virgin-Martyr Febronia of Nisibis (Tone 8, incipit: *Ѻ҆́троцы є҆вре́йстїи въ пещѝ* / *Παῖδες Ἑβραίων ἐν καμίνῳ*).
 
-[^779]: Heirmos of Ode 8 of the Canon to St. John the Baptist (Tone 4, incipit: *Седмери́цею пе́щь* / *Ἑπταπλασίως κάμινον*), based on Daniel 3:19–23.
+[^779]: Irmos of Ode 8 of the Canon to St. John the Baptist (Tone 4, incipit: *Седмери́цею пе́щь* / *Ἑπταπλασίως κάμινον*), based on Daniel 3:19–23.
 
 [^780]: Typological contrast between the water drawn from the rock of Meribah (Ex. 17:6; Num. 20:11; LXX Ps. 77:15–16) for the murmuring children of Israel, and the spiritual waters flowing through the birth of the Forerunner from barren loins.
 
@@ -1570,7 +1570,7 @@
 
 [^784]: Slavonic: *ѿ плѣни́цъ дꙋшетлѣ́нныхъ* (from the soul-destroying bonds/cords; cf. Prov. 5:22).
 
-[^785]: Heirmos of Ode 9 of the Canon to St. John the Baptist (Tone 4, incipit: *Оу҆жасе́сѧ ѡ҆ се́мъ не́бо* / *Ἐξέστη ἐπὶ τούτῳ ὁ οὐρανός*).
+[^785]: Irmos of Ode 9 of the Canon to St. John the Baptist (Tone 4, incipit: *Оу҆жасе́сѧ ѡ҆ се́мъ не́бо* / *Ἐξέστη ἐπὶ τούτῳ ὁ οὐρανός*).
 
 [^786]: Slavonic: *є҆́же вонмѝ* (give ear unto it), rendered strictly in active indicative according to the Anti-Slop Standard, avoiding pseudo-archaic "hearken".
 
@@ -1626,9 +1626,9 @@
 
 [^812]: The Greek acrostic reads: ᾄδω μάκαρ σου τὸν βίον θείοις λόγοις (I sing thy life, O blessed one, with divine words), transliterated into Church Slavonic as *Пою̀ бл҃же́нне твоѐ житїѐ бж҃е́ственными словесы̀*.
 
-[^813]: Heirmos of Ode 1 of the Canon to St. David (Tone 5, incipit: *Конѧ̀ и҆ вса́дника въ мо́ре чермно́е* / *Ἵππον καὶ ἀναβάτην*), based on Exodus 15:1–19.
+[^813]: Irmos of Ode 1 of the Canon to St. David (Tone 5, incipit: *Конѧ̀ и҆ вса́дника въ мо́ре чермно́е* / *Ἵππον καὶ ἀναβάτην*), based on Exodus 15:1–19.
 
-[^814]: Heirmos of Ode 3 of the Canon to St. David (Tone 5, incipit: *Водрꙋзи́вый на ничесо́мже* / *Ὁ πήξας ἐπ' οὐδενός*), celebrating the cosmology of Job 26:7.
+[^814]: Irmos of Ode 3 of the Canon to St. David (Tone 5, incipit: *Водрꙋзи́вый на ничесо́мже* / *Ὁ πήξας ἐπ' οὐδενός*), celebrating the cosmology of Job 26:7.
 
 [^815]: St. David of Thessalonica was the namesake of the Holy Prophet and King David.
 
@@ -1638,7 +1638,7 @@
 
 [^818]: Sessional Stavrotheotokion in Tone 8, evoking the sorrow of the Mother of God standing beside the Cross.
 
-[^819]: Heirmos of Ode 4 of the Canon to St. David (Tone 5, incipit: *Бж҃е́ственное твоѐ разꙋмѣ́въ и҆стоща́нїе* / *Τὴν θείαν ἐννοήσας σου κένωσιν*), based on Habakkuk 3:2–13.
+[^819]: Irmos of Ode 4 of the Canon to St. David (Tone 5, incipit: *Бж҃е́ственное твоѐ разꙋмѣ́въ и҆стоща́нїе* / *Τὴν θείαν ἐννοήσας σου κένωσιν*), based on Habakkuk 3:2–13.
 
 [^820]: Slavonic: *Гла́въ живото́чныхъ* represents Greek *πηγῶν ζωηρρύτων* (life-flowing fountains/springs), rendered epigraphically from the Church Slavonic text.
 
@@ -1646,7 +1646,7 @@
 
 [^822]: Referring to St. David's endurance beyond normal human bodily limitations during his three years in the almond tree.
 
-[^823]: Heirmos of Ode 5 of the Canon to St. David (Tone 5, incipit: *Ѡ҆дѣѧ́йсѧ свѣ́томъ ꙗ҆́кѡ ри́зою* / *Ὁ ἀναβαλλόμενος φῶς ὡς ἱμάτιον*), based on Psalm 103:2 LXX.
+[^823]: Irmos of Ode 5 of the Canon to St. David (Tone 5, incipit: *Ѡ҆дѣѧ́йсѧ свѣ́томъ ꙗ҆́кѡ ри́зою* / *Ὁ ἀναβαλλόμενος φῶς ὡς ἱμάτιον*), based on Psalm 103:2 LXX.
 
 [^824]: Continued commemoration of St. David's dendrite ascetical struggles in the open air, enduring winter frost and summer heat in imitation of Christ's patience on the Cross.
 
@@ -1656,7 +1656,7 @@
 
 [^827]: Christ the true Vine (John 15:1) producing the wine of compunction through His ascetics to cure the spiritual drunkenness of the passions.
 
-[^828]: Heirmos of Ode 6 of the Canon to St. David (Tone 5, incipit: *Неи́стовствꙋющеесѧ бꙋ́рею* / *Μαινομένην κλύδωνι*).
+[^828]: Irmos of Ode 6 of the Canon to St. David (Tone 5, incipit: *Неи́стовствꙋющеесѧ бꙋ́рею* / *Μαινομένην κλύδωνι*).
 
 [^829]: Referring to the cell built for St. David beneath the almond tree by Metropolitan Dorotheus of Thessalonica, wherein he lived enclosed for over forty years.
 
@@ -1668,7 +1668,7 @@
 
 [^833]: Ikos of St. David, continuing the themes of the Kontakion and celebrating his boldness before Emperor Justinian.
 
-[^834]: Heirmos of Ode 7 of the Canon to St. David (Tone 5, incipit: *Превозноси́мый ѻ҆тце́въ гдⷭ҇ь* / *Ὁ ὑπερυψούμενος τῶν Πατέρων Κύριος*), based on Daniel 3:26–28.
+[^834]: Irmos of Ode 7 of the Canon to St. David (Tone 5, incipit: *Превозноси́мый ѻ҆тце́въ гдⷭ҇ь* / *Ὁ ὑπερυψούμενος τῶν Πατέρων Κύριος*), based on Daniel 3:26–28.
 
 [^835]: Description of the saint's stance upon the boughs of the almond tree.
 
@@ -1676,7 +1676,7 @@
 
 [^837]: Emperor Justinian I and the imperial court in Constantinople bowing in veneration before St. David after witnessing the unburning coals.
 
-[^838]: Heirmos of Ode 8 of the Canon to St. David (Tone 5, incipit: *Тебѣ̀ вседѣ́телю въ пещѝ ѻ҆́троцы* / *Σοὶ τῷ παντουργῷ ἐν τῇ καμίνῳ παῖδες*), based on Daniel 3:57.
+[^838]: Irmos of Ode 8 of the Canon to St. David (Tone 5, incipit: *Тебѣ̀ вседѣ́телю въ пещѝ ѻ҆́троцы* / *Σοὶ τῷ παντουργῷ ἐν τῇ καμίνῳ παῖδες*), based on Daniel 3:57.
 
 [^839]: Figurative identification of the saint as the morning star or dawn of spiritual discernment.
 
@@ -1686,7 +1686,7 @@
 
 [^842]: Typological quotation of Psalm 46:5 LXX (Ps. 47:4 Masoretic): "The beauty of Jacob which He loved."
 
-[^843]: Heirmos of Ode 9 of the Canon to St. David (Tone 5, incipit: *И҆са́їе ликꙋ́й* / *Ἡσαΐα χόρευε*), based on Isaiah 7:14 and Zechariah 6:12 LXX.
+[^843]: Irmos of Ode 9 of the Canon to St. David (Tone 5, incipit: *И҆са́їе ликꙋ́й* / *Ἡσαΐα χόρευε*), based on Isaiah 7:14 and Zechariah 6:12 LXX.
 
 [^844]: Allusion to Psalm 1:3 LXX: "He shall be like a tree planted by the streams of waters."
 
@@ -1710,25 +1710,25 @@
 
 [^854]: Physical leaf p201 (Fol. 100r [р҃]). The sticheron concluding the Vespers aposticha of St. Sampson the Hospitable (Xenodochos of Constantinople, d. c. 530) continues from physical leaf p200.
 
-[^855]: The Heirmos of Ode 1 draws on Exodus 15:1ff.
+[^855]: The Irmos of Ode 1 draws on Exodus 15:1ff.
 
-[^856]: On physical leaf p201, the lower margin bears a paper repair slip beneath the opening words of the Heirmos of Ode 3, over which the completion of the phrase is supplied in an early hand; the full text is printed at the head of physical leaf p202.
+[^856]: On physical leaf p201, the lower margin bears a paper repair slip beneath the opening words of the Irmos of Ode 3, over which the completion of the phrase is supplied in an early hand; the full text is printed at the head of physical leaf p202.
 
 [^857]: Physical leaf p202 (verso of fol. 101, printed page unmarked). Sessional Hymn to St. Sampson following Ode 3 of the Canon.
 
 [^858]: The Stavrotheotokion invokes the prophecy of Simeon from Luke 2:35 ("a sword shall pierce through thine own soul also").
 
-[^859]: The Heirmos of Ode 4 draws upon the Canticle of Habakkuk (Hab. 3:2 LXX).
+[^859]: The Irmos of Ode 4 draws upon the Canticle of Habakkuk (Hab. 3:2 LXX).
 
-[^860]: Physical leaf p203 (recto, printed page 102 [рв]). The Heirmos of Ode 5 echoes Isaiah 26:9.
+[^860]: Physical leaf p203 (recto, printed page 102 [рв]). The Irmos of Ode 5 echoes Isaiah 26:9.
 
-[^861]: The Heirmos of Ode 6 echoes the prayer of Jonah from the belly of the whale (Jonah 2:3, 7 LXX).
+[^861]: The Irmos of Ode 6 echoes the prayer of Jonah from the belly of the whale (Jonah 2:3, 7 LXX).
 
 [^862]: The Kontakion of St. Sampson follows the classical Byzantine model tone and meter of Romanos the Melodist's kontakion for the Holy First-Fruits.
 
-[^863]: Physical leaf p204 (verso of fol. 102). The Heirmos of Ode 7 draws on the narrative of the Three Holy Children in Daniel 3.
+[^863]: Physical leaf p204 (verso of fol. 102). The Irmos of Ode 7 draws on the narrative of the Three Holy Children in Daniel 3.
 
-[^864]: The Heirmos of Ode 8 draws upon the Song of the Three Holy Children (Dan. 3:57–88 LXX).
+[^864]: The Irmos of Ode 8 draws upon the Song of the Three Holy Children (Dan. 3:57–88 LXX).
 
 [^865]: Alluding to Psalm 111:3, 9 (LXX).
 
@@ -1754,9 +1754,9 @@
 
 [^876]: The Stavrotheotokion is set to the model melody "When from the Tree" (*Є҆гда̀ ѿ дре́ва*).
 
-[^877]: The Heirmos of Ode 1 invokes the Song of Moses in Exodus 15:1ff.
+[^877]: The Irmos of Ode 1 invokes the Song of Moses in Exodus 15:1ff.
 
-[^878]: The Heirmos of Ode 3 invokes the prayer of Hannah in 1 Kingdoms (1 Sam.) 2:2 (LXX).
+[^878]: The Irmos of Ode 3 invokes the prayer of Hannah in 1 Kingdoms (1 Sam.) 2:2 (LXX).
 
 [^879]: Invoking the theological triad of 1 Corinthians 13:13 (faith, hope, love).
 
@@ -1766,33 +1766,33 @@
 
 [^882]: The Sessional Hymn is chanted twice to the melody of the Kontakion of the Exaltation of the Holy Cross (*Вознесы́йсѧ на крⷭ҇тъ во́лею*).
 
-[^883]: The Heirmos of Ode 4 draws upon Habakkuk 3:3 (LXX).
+[^883]: The Irmos of Ode 4 draws upon Habakkuk 3:3 (LXX).
 
-[^884]: The Heirmos of Ode 5 draws upon Isaiah 26:9, 13 (LXX).
+[^884]: The Irmos of Ode 5 draws upon Isaiah 26:9, 13 (LXX).
 
 [^885]: Referring to the virgin martyr Athanasia and her three young daughters (Theoctiste, Theodota, and Eudoxia), whom Cyrus and John accompanied and strengthened to martyrdom in Canopus.
 
 [^886]: Physical leaf p209 (recto, printed page 104 [рд], mispaginated for 105). Ode 5 of the Canon concludes at the top of the leaf.
 
-[^887]: The Heirmos of Ode 6 draws upon Psalm 103:2 (LXX).
+[^887]: The Irmos of Ode 6 draws upon Psalm 103:2 (LXX).
 
 [^888]: The Kontakion is set to the celebrated model tone and meter of Romanos the Melodist's Nativity kontakion (*Дѣ́ва дне́сь*). The term *рꙋкодѣ́йствїемъ* literally denotes surgical intervention or manual medical practice, highlighting Cyrus's professional craft.
 
 [^889]: The Ikos echoes 1 Timothy 1:15 ("whereof I am chief / first").
 
-[^890]: The Heirmos of Ode 7 draws upon Daniel 3:49–50 (LXX).
+[^890]: The Irmos of Ode 7 draws upon Daniel 3:49–50 (LXX).
 
 [^891]: The third troparion of Ode 7 continues across the leaf boundary onto physical leaf p210.
 
 [^892]: Physical leaf p210 (verso of fol. 105). Ode 7 of the Canon concludes at the top of the leaf.
 
-[^893]: The Heirmos of Ode 8 draws upon the Canticle of the Three Holy Children (Dan. 3:57ff. LXX).
+[^893]: The Irmos of Ode 8 draws upon the Canticle of the Three Holy Children (Dan. 3:57ff. LXX).
 
 [^894]: Alluding to Romans 12:1 ("present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service").
 
 [^895]: Addressed directly to the virgin martyrs St. Athanasia and her daughters, who were martyred together with Cyrus and John.
 
-[^896]: The Heirmos of Ode 9 draws upon the Magnificat (Luke 1:46–55).
+[^896]: The Irmos of Ode 9 draws upon the Magnificat (Luke 1:46–55).
 
 [^897]: The Exapostilarion is chanted to the model melody "The sky with stars" (*Не́бо ѕвѣзда́ми*).
 
@@ -1824,7 +1824,7 @@
 
 [^911]: Saint John of Damascus composed the first canon to Saint Peter; the second canon to Saint Paul is attributed to Saint John of Damascus or Saint Cosmas.
 
-[^912]: The Katavasia incipit *Ѿве́рзꙋ ꙋ҆ста̀ моѧ̑* corresponds to the Heirmoi of the Canon of the Mother of God (Tone 4).
+[^912]: The Katavasia incipit *Ѿве́рзꙋ ꙋ҆ста̀ моѧ̑* corresponds to the Irmoi of the Canon of the Mother of God (Tone 4).
 
 [^913]: The liturgical text contrasts Rome, the site of the martyrdom of both Holy Apostles Peter and Paul, with Tarsus in Cilicia, the native city of the Apostle Paul (cf. Acts 22:3), which piously preserves the memory of his infancy and youth.
 

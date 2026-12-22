@@ -11,7 +11,7 @@ Thou hast appeared today unto the universe, and Thy light, O Lord, has been sign
 *And instead of the Trisagion, we sing:*
 All you who have been baptized into Christ, have put on Christ. Alleluia.[^1045]
 
-*Prokimenon, Tone 4:*
+*Prokeimenon, Tone 4:*
 Blessed is He Who comes in the name of the Lord; God is the Lord, and has appeared unto us.[^1046]
 *Verse:* Give thanks unto the Lord, for He is good, for His mercy endures unto ages.[^1047]
 
@@ -28,7 +28,7 @@ At that time, Jesus came... (see p. 233)[^1051]
 === LEAF p292 ===
 *Instead of "It Is Truly Right", Refrain:*
 Magnify, O my soul, the most honorable of the heavenly hosts, the all-pure Virgin Theotokos.[^1052]
-*Heirmos:*
+*Irmos:*
 Every tongue is at a loss to praise thee worthily, and an intellect, even transcendent, is bewildered to sing of thee, O Theotokos; yet, being good, accept our faith, for thou knowest our divine love; for thou art the protectress of Christians: thee do we magnify.[^1053]
 
 *Communion Hymn:*
@@ -58,7 +58,7 @@ O lamp in the flesh, Forerunner of the Savior, offspring of the barren one, frie
 *Now and ever... of Theophany, the same Tone:*
 God the Word appeared in the flesh... (see p. 270)[^1063]
 
-*Entrance. Prokimenon, Tone 6:*
+*Entrance. Prokeimenon, Tone 6:*
 Our God is in heaven and on earth; all things whatsoever He willed, He has done.[^1064]
 *Verse 1:* When Israel went forth out of Egypt, the house of Jacob from a barbarous people, Judea became His sanctuary, and Israel His dominion.[^1065]
 *Verse 2:* The sea saw and fled; Jordan turned back.[^1066]

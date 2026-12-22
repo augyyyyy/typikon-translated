@@ -6,7 +6,7 @@ Beholding the assembly of Thy Saints today shining with Thy brightness, O Savior
 *Theotokion:*
 Having loved Thy marvelous Offspring, most honorable Women, they accounted the pleasures of this life as nothing, O All-Pure One, desiring only the brightness and divine illumination of its Lover.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Cleanse me, O Savior, for many are my iniquities, and lead me up from the depth of evils, I pray Thee: for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation.*[^2772]
 
 By the tree the author of evil powerfully cast me down; but Thou, O Christ, being lifted up upon the Cross, didst more powerfully cast him down, putting him to shame, and didst raise up fallen man.
@@ -16,19 +16,19 @@ Thou didst take pity on Sion, having shone forth from the tomb, making the new i
 *Theotokion:*
 That we may be delivered from grievous transgressions by thy supplications, O pure Birth-giver of God, and that we may obtain, O Most-Pure One, the divine radiance of the Son of God Who was ineffably incarnate of thee.
 
-*Another Heirmos:*
+*Another Irmos:*
 *I will pour out my prayer unto the Lord:*
 Thou didst stretch forth Thy palms upon the Cross, healing the unrestrained hand stretched forth in Eden by the first-created man; and of Thy will Thou didst taste of gall, and didst save, O Christ, as Thou art mighty, those who glorify Thy Passions.[^2773]
 
 A Deliverer from death didst Thou appear, from the ancient condemnation, that He might destroy the kingdom of corruption; and He descended into Hades, and raised up and saved, as He is mighty, those who hymn His Resurrection.
 
-*Another Heirmos:*
+*Another Irmos:*
 *Grant unto me a radiant robe:*
 As the Temple of God and the Ark, the animate Bridal Chamber and the Heavenly Gate, do we, the faithful, proclaim thee, O Mother of God.
 
 The Destroyer of idols, as God, Thy Offspring, O Mary, Bride of God, is adored together with the Father and the Spirit.
 
-*Another Heirmos:*
+*Another Irmos:*
 *Cleanse me, O Savior:*
 As a precious, elect cornerstone laid in Sion, the Saints having found Thee, O Master, an unshakable foundation, built themselves upon Thee as elect stones. *(Twice)*[^2774]
 
@@ -58,7 +58,7 @@ On this same day, on the first Sunday after Pentecost, we celebrate the feast of
 === LEAF p613 ===
 Unto All the Saints, Leo the ever-memorable and most-wise Emperor built a most beautiful and excellent church, which is near the Church of the Holy Apostles, within the city of Constantine; previously indeed, as they say, building it first for Theophano his wife, who had pleased God unto the end.[^2778] And this glorious matter was discussed in their midst, and the imperial senate said: And since he appropriated his intention to the Church, he did not find it subject to his will, nor did she desire his presumption, saying: that it is not fitting for these, who yesterday and recently were corrupt with imperial fantasy and food, to be so suddenly honored, as to build for her such a magnificent and extraordinary church, and not giving her more time, even though she pleased God.[^2779] Then the most-wise Emperor, by the conciliar desire of the whole Church, dedicated the great church which he built unto All the Saints of the universe, saying: "Even if Theophano is holy, let her be numbered with All the Saints." And on this account I deem that from that time this feast received its beginning to be celebrated, though it existed also before. Therefore they placed it also after all the feasts, assembling and concluding all the feasts of the year as with an enclosure. For the ecclesiastical establishment and good order, even if it began long before, gradually arrived at the good establishment as was fitting. But by the days of this Emperor they were established unto perfection, and were configured in the order which exists today. The Triodion, then, to speak briefly, contains within itself with great care all that God wrought for our sake by ineffable words: the fall of the devil from heaven, the expulsion of Adam through the first parable, and the transgression, the whole dispensation of God the Word for our sake, and how we ascended again unto the heavens by the Holy Spirit, and replenished that fallen rank, which is known through All the Saints. And let it be known, that we celebrate all today whom the Holy Spirit hath sanctified by grace: I say, the highest and sanctifying minds, as nine ranks: Forefathers, and Patriarchs, Prophets, and holy Apostles; Martyrs, Hierarchs, Hieromartyrs, and Venerable Martyrs, Venerables, and Righteous, and all the assemblies of holy Women, and all other nameless Saints, with whom let those also be who are yet to be.[^2780] And before all, and unto all, and with all, the Holy of Holies, the All-Holy, and incomparably better than the Angelic ranks, our Lady and Sovereign, the Mother of God Mary, Ever-Virgin: by whose supplications, O Christ God, and of all Thy Saints from the ages, have mercy on us and save us, as Thou alone art good and the Lover of mankind.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The fire of God's condescension in Babylon was formerly abashed; therefore the Children in the furnace, dancing with rejoicing foot as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers.*[^2781]
 
 Thy glorious emptying, the divine wealth of Thy poverty, O Christ, astonishes the Angels who behold Thee nailed upon the Cross, that Thou mightest save those who cry in faith: Blessed is the God of our fathers!
@@ -68,19 +68,19 @@ By Thy divine descent Thou didst fill the nethermost parts with light, and the d
 *Trinity:*
 We proclaim Thee as Lord of all, and rightly theologize Thee as the one Father of the one Only-Begotten Son, and knowing the one upright Spirit proceeding from Thee, of the same essence and co-eternal.
 
-*Another Heirmos:*
+*Another Irmos:*
 *From Judea:*
 Thou hast wrought salvation in the midst of the earth, O God, as was prophesied; for being lifted up upon the Tree, Thou didst call all who cry in faith: O God of our fathers, blessed art Thou!
 
 Risen from the tomb as from sleep, O Compassionate One, Thou hast delivered all from corruption; and creation is confirmed by the Apostles who proclaim the Rising: O God of our fathers, blessed art Thou!
 
-*The same Heirmos:*
+*The same Irmos:*
 Incarnate of a virginal womb, Thou didst appear for our salvation; therefore knowing Thy Mother as the Mother of God, we cry in thanksgiving: O God of our fathers, blessed art Thou!
 
 Thou didst put forth a rod from the root of Jesse, O All-Blessed Virgin, bearing a saving blossoming Fruit for those who cry in faith unto Thy Son: O God of our fathers, blessed art Thou!
 
 === LEAF p614 ===
-*Another Heirmos:*
+*Another Irmos:*
 *The fire of God's condescension:*
 
 The ranks of the Saints, unceasingly hymning Him Who rests in the Saints, now enjoy divine sweetness, and rejoicing they dance, singing: Blessed is the God of our fathers![^2782]
@@ -96,7 +96,7 @@ Rejoicing, let us hymn the assembly of All the Saints gathered from everywhere, 
 *Theotokion:*
 Mary, all-pure and most holy, Birth-giver of God, all ye maidens, having together formed a divine choir, cry out rejoicing with a loud voice: Rejoice, thou who gushest forth the fountain of joy unto us!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The Chaldean tyrant furiously heated the furnace sevenfold for the pious; but having seen them saved by a better power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supreme exalt Him unto all ages.*[^2783]
 
 The divine and most-divine power of Jesus hath divinely shone forth in us; for having tasted of the death of the Cross in the flesh for all, He destroyed the power of Hades: Whom unceasingly, ye children, bless; ye priests, hymn; ye people, supreme exalt Him unto all ages!
@@ -106,20 +106,20 @@ The bones were scattered, the boastful one fell, he that had fallen and was brok
 *Trinity:*
 The Thrice-Radiant Godhead, shining in one ray from one three-hypostatic nature: the unoriginate Begetter, the Word co-essential with the Father, and the co-reigning Spirit of one essence, ye children, bless; ye priests, hymn; ye people, supreme exalt Him unto all ages![^2784]
 
-*Another Heirmos:*
+*Another Irmos:*
 *Conquerors of the tyrant:*
 Unto Him Who stretched forth His hands unto me upon the Tree, calling me in my nakedness, that He might warm my nakedness with His beauteous form, bless all ye works of the Lord, and supreme exalt Him unto the ages!
 
 Unto Him Who raised me up when fallen from nethermost Hades, and honored me with the high-throned glory of the Father, bless all ye works of the Lord, and supreme exalt Him unto the ages!
 
-*Another Heirmos:*
+*Another Irmos:*
 *The Heavenly King:*
 Quench the ignited and flaming arrows of the adversaries against us, that we may hymn thee, O Pure One, unto all ages.[^2785]
 
 === LEAF p615 ===
 Above nature hast thou given birth unto the Creator and Savior, God the Word, O Virgin: therefore we hymn thee unto all ages.
 
-*Another Heirmos:*
+*Another Irmos:*
 *The furnace sevenfold:*
 
 Rejoice, ye Martyrs, Prophets, Apostles, the venerable assembly of Hieromartyrs; the divine choir of the Righteous, the Venerables, and Teachers, sweetly singing with the Myrrh-bearing women: Ye children, bless; ye priests, hymn; ye people, supreme exalt Him unto all ages. *(Twice)*
@@ -136,12 +136,12 @@ With gladness all the women who were divinely wise in Christ and finished their 
 
 *We praise, we bless, we worship the Lord, hymning and supreme exalting Him unto all ages.*
 
-*Heirmos:*
+*Irmos:*
 *The Child-bearing of the Mother of God saved the pious Children in the furnace, then indeed prefigured, but now realized, it stirs up the whole universe to sing unto Thee: Hymn the works of the Lord, and supreme exalt Him unto all ages.*
 
 *Then we sing: More honorable than the Cherubim.*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Heaven was dismayed thereat, and the ends of the earth were astonished, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens: therefore the Mother of God, the chief ranks of Angels and of men do magnify.*[^2788]
 
 Being simple in Thy divine and unoriginate nature, Thou wast compounded by the assumption of flesh, having constituted it in bodily form, O Word of God; and having suffered as man, Thou didst remain without passions as God: therefore in two natures, undivided and unconfused, we magnify Thee.[^2789]
@@ -151,7 +151,7 @@ The Father according to divine essence, as having become man by nature, Thou did
 *Theotokion:*
 Thou didst appear, O Virgin Mother of God, beyond nature, having given birth in the flesh unto God the Word, Whom the Father brought forth from His heart before all ages, as He is good; Whom now we understand to be higher than bodies, even though He was clothed in a body.
 
-*Another Heirmos:*
+*Another Irmos:*
 *Every ear was terrified at the ineffable condescension of God, that the Most High willingly came down even unto the flesh, having become man from a Virgin's womb: therefore the faithful magnify the most pure Mother of God.*
 
 === LEAF p616 ===
@@ -159,13 +159,13 @@ We know Thee by nature as the Son of God, conceived in the womb of the Mother of
 
 The gloomy darkness was dispelled, for from Hades Christ the Sun of righteousness shone forth, enlightening all the ends of the earth, shining with the light of the Godhead, the new Man, an earthly God, Whom in two natures we magnify.
 
-*Another Heirmos:*
+*Another Irmos:*
 *Truly the Mother of God:*
 Full of joy and gladness is thy memory, pouring forth healings unto those who draw near, and who piously proclaim thee to be the Mother of God.
 
 With psalms do we hymn thee, O Full of Grace, and unceasingly do we offer "Rejoice": for thou hast poured forth joy unto all.
 
-*Another Heirmos:*
+*Another Irmos:*
 *Heaven was dismayed thereat:*
 
 Armed with hope and love, and walled round with faith, the assembly of the elect rejoicingly endured all the threats of tyrants, torments, and wounds, being gloriously enriched by Christ, Who grants victory in sufferings, the first martyrs of truth.
@@ -274,7 +274,7 @@ Today Christ is risen from the tomb, granting incorruption unto all the faithful
 *The Prokeimenon, Let every breath..., and the Gospel of the Saints.*
 *Having beheld the Resurrection of Christ... and Psalm 50.*
 *Glory... Through the prayers of All Saints... Both now... Through the prayers of the Mother of God... Instead of: Jesus having risen, a sticheron of All Saints, whichever thou desirest.*
-*Resurrectional Canon with the Heirmos, on 4; and of the Mother of God, on 2; and of the Saints, on 8.*
+*Resurrectional Canon with the Irmos, on 4; and of the Mother of God, on 2; and of the Saints, on 8.*
 *And the rest, as was previously written.*
 
 *[Woodcut Engraving: The Most Holy Mother of God holding the divine Christ Child in her arms within a radiant oval halo surrounded by clouds.]*[^2803]

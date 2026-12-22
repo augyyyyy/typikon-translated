@@ -13,13 +13,13 @@ Say among the nations that the Lord reigns; for He has established the world, wh
 *After Psalm 50, according to the custom. Then:*
 
 *CANON OF PASCHA,*
-*written on the Sunday of Pascha, with its heirmoi and with its Theotokia, to 8, which are written on the Sunday of the Holy Myrrh-bearing Women (see fol. 320);*[^571] *and of the Paralytic to 6.*
+*written on the Sunday of Pascha, with its irmoi and with its Theotokia, to 8, which are written on the Sunday of the Holy Myrrh-bearing Women (see fol. 320);*[^571] *and of the Paralytic to 6.*
 
 *Katavasia: It is the Day of Resurrection: both choirs together.*
 
 *Canon of the Paralytic, Tone 3.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Marvelously and gloriously working wonders art Thou, O God, Who turned the abyss into dry land, and overwhelmed the chariots, and saved the people that sing to Thee as to our King and God!
 
 *Troparion:*
@@ -43,7 +43,7 @@ In three Persons, yet in one nature, we unceasingly hymn the unoriginate God wit
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*
 O Pure One, save thy city which ever faithfully honors thee from calamities, barbarian captivity, civil strife, the sword, and every other threatening affliction!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O barren and childless soul, acquire glorious fruit, and crying aloud with gladness, exclaim: I have been established through Thee, O God; there is none holy, there is none righteous beside Thee, O Lord!
 
 *Troparion:*
@@ -73,7 +73,7 @@ A voice alone strengthened the paralytic, as the one universal Word, Who appeare
 *Glory... Both now and for ever and unto ages of ages. Amen. Theotokion:*
 Marveling at the beauty of thy virginity and the exceedingly radiant brightness of thy purity, Gabriel cried aloud unto thee, O Theotokos: What worthy praise shall I bring unto thee? And what shall I call thee? I am at a loss and astounded; therefore, as I was commanded, I cry to thee: Rejoice, O full of grace!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Foreseeing the overshadowing mountain, even thy most pure womb, O Pure One, Habakkuk cried: God shall come from Teman, and the Holy One from the mountain overshadowed and densely wooded![^573]
 
 *Troparion:*
@@ -98,7 +98,7 @@ United in nature, yet distinct in Persons, is the Holy Trinity: the transcendent
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*
 O Pure One, how dost thou give suck? How hast thou given birth to an Infant, Who is older than Adam? How dost thou bear upon thine arms the Son, Who sits upon the shoulders of the Cherubim? Even as He knows, Who brought all things into being!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 With Thy never-setting light, O Christ God, illumine my humble soul, and guide me in Thy fear, for Thy commandments are light!
 
 *Troparion:*
@@ -122,7 +122,7 @@ Equal in honor is the Tri-numbered Unity, which is indeed faithfully divided in 
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*
 We hymn thy seedless childbearing, O Pure One, and thy incomprehensible giving of birth, magnifying thee as the Mother of the Creator and Master of all!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The deep of passions and a tempest of contrary winds have risen against me; but come before me and save me, O Savior, and deliver me from corruption, even as Thou didst save the Prophet from the beast![^574]
 
 *Troparion:*
@@ -166,7 +166,7 @@ establishing that it is righteous to do good even on the Sabbath, and that He Hi
 
 Through Thine ineffable mercy, O Christ our God, have mercy on us. Amen.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thou Who didst dew the flame of the furnace and save the youths unburned, blessed art Thou unto the ages, O Lord, the God of our fathers![^576]
 
 *Troparion:*
@@ -190,7 +190,7 @@ O Trinity, save from all calamities those who sing to Thee with faith as to the 
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*
 Thou remainest a virgin after bearing beyond word Him Who was incorruptibly begotten before all ages from the unoriginate Father; therefore, O Pure One, we call thee blessed!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 God, Who is unceasingly glorified on high by the Angels, let the heavens of heavens, the earth, the mountains, the hills, the abyss, and all mankind bless with hymns as Creator and Redeemer, and exalt Him above all unto all ages![^577]
 
 *Troparion:*
@@ -221,7 +221,7 @@ Isaiah of old beheld thee as a scroll, O Prophetess, wherein by the Father’s f
 
 *We do not sing More honorable than the Cherubim.*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Upon Mount Sinai Moses beheld thee in the bush, who didst unconsumed conceive the fire of the Godhead in thy womb; and Daniel beheld thee as the unhewn mountain; a budded rod, Isaiah cried aloud, from the root of David![^578]
 
 *Troparion:*

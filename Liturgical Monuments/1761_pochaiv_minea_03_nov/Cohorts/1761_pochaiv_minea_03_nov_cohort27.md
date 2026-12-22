@@ -53,8 +53,8 @@ Today all the universe is filled with gladness on the auspicious feast of the Th
 *Glory, both now: the same.*
 
 *Canon of the feast, Tone 4.*
-*With the Heirmos on 6. Heirmoi twice.*
-*Ode 1. Heirmos:*
+*With the Irmos on 6. Irmoi twice.*
+*Ode 1. Irmos:*
 Let us all sing a triumphant song unto God, Who hath done marvelous wonders with an high arm, and hath saved Israel, for He hath been glorified![^996]
 
 *Troparia:*
@@ -69,7 +69,7 @@ David thy forefather hymned thee of old, O Virgin Bride of God, calling thee the
 *And of the Saints, two canons, on 8.*
 *Canon of Saint Amphilochius, its acrostic:*
 *I laugh at deception as I sing of the shepherd. By Theophanes.*[^997]
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 Having traversed the deep of the Red Sea with dryshod feet, Israel of old, by the cross-shaped hands of Moses, conquered the power of Amalek in the wilderness.[^998]
 
 *Troparia:*
@@ -88,7 +88,7 @@ The Word, co-beginningless and co-everlasting with the Father, and being the for
 
 *Another Canon, of Saint Gregory, its acrostic:*
 *Marvel at the skillful Gregory. By Joseph.*[^999]
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 Unto Him Who hath shattered battles with His arm, and led Israel through the Red Sea, let us sing, as unto our Deliverer and God, for He hath been glorified![^1000]
 
 *Troparia:*
@@ -101,7 +101,7 @@ Having cast away the slumber of despondency from thine eyelids, a watchful lamp 
 *Theotokion:*
 I confess thee properly and truly to be the Theotokos; for thou didst bear the Lord ineffably, understood in two essences and two wills, O most pure Virgin!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Let my heart be established in Thy will, O Christ God, Who didst establish the second heaven above the waters, and didst found the earth upon the waters, O All-powerful One![^1002]
 
 *Troparia:*
@@ -113,7 +113,7 @@ The habitation of God, Mary the Theotokos, is brought into the holy temple, bein
 
 The innocent ewe-lamb of God, and the undefiled dove, the tabernacle that contained God, the sanctification of glory, hath chosen to dwell in the holy tabernacle!
 
-*Another, Heirmos [of Saint Amphilochius]:*
+*Another, Irmos [of Saint Amphilochius]:*
 Thy Church rejoices...
 
 === LEAF p265 ===
@@ -129,7 +129,7 @@ Illumined with rich rays, thou didst cleanse the mind with the mysterious beauty
 *Theotokion:*
 A radiant lampstand, and the soul-nourishing table of piety, and the ark, O most pure one, do all we faithful proclaim thee to be!
 
-*Another, Heirmos [of Saint Gregory]:*
+*Another, Irmos [of Saint Gregory]:*
 My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over mine enemies; I have rejoiced in Thy salvation![^1004]
 
 *Troparia of Saint Gregory:*
@@ -163,7 +163,7 @@ From swaddling bands dedicated unto the Lord, like the most glorious Samuel of o
 *Both now, of the feast: Tone 4. Podoben: "Speedily anticipate" (Ско́рѡ предварѝ):*
 O Virgin, pass into the temple of God, and rejoicing receive our Queen, and cry aloud unto her: "Enter, O Lady, enter into the King's temple, whose glory is secretly understood; from whom Christ the Light is about to pour forth unto us all!"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Foreseeing in spirit the incarnation of the Word, O prophet Habbakuk, thou didst preach, crying aloud: "When the years draw near, Thou shalt be known; when the time comes, Thou shalt be shown forth! Glory to Thy power, O Lord!"[^1007]
 
 *Troparia:*
@@ -175,7 +175,7 @@ Rejoice now, O Joachim and Anna, leading into the temple of the Lord the pure Mo
 
 Being the Holy of Holies, O pure one, thou didst love to dwell in the holy temple; and conversing with the angels, O Virgin, thou abidest most gloriously, receiving bread from heaven, O nourisher of our Life![^1009]
 
-*Another, Heirmos [of Saint Amphilochius]:*
+*Another, Irmos [of Saint Amphilochius]:*
 Beholding Thee lifted up upon the Cross, O Sun of righteousness...
 
 
@@ -192,7 +192,7 @@ Thy theological and divinely-speaking tongue made clear unto all the equal-in-ho
 *Theotokion:*
 We understand thee to be the new tabernacle, O Virgin, and the pure sanctuary of the Master of all; for thou didst bear Him in the flesh according to hypostasis, having united [with our nature], O all-immaculate one!
 
-*Another, Heirmos [of Saint Gregory]:*
+*Another, Irmos [of Saint Gregory]:*
 I have heard, O Lord, the report of Thee, and was afraid; for by an ineffable counsel, being God everlasting, Thou didst come forth incarnate from the Virgin! Glory to Thy condescension, O Christ! Glory to Thy power![^1011]
 
 *Troparia of Saint Gregory:*
@@ -205,7 +205,7 @@ Thou wast a temple of God, cleansed from the defilement of passions; and standin
 *Theotokion:*
 The human race hath been saved beyond understanding by thy childbearing; and they that sat in the darkness of corruption, O most pure Sovereign Lady, have beheld the light that shone forth from thy womb, O Maiden, the Author of our restoration!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Shine forth upon us Thy light everlasting, O Master, Lover of mankind, Christ our God, who rise early unto the judgments of Thy commandments![^1014]
 
 *Troparia:*
@@ -220,7 +220,7 @@ The much-hymned and most glorious immaculate heifer, as having borne in the fles
 
 The divine tokens of thy betrothal are inscribed today by the Holy Spirit in the house of God, surpassing understanding, O pure Virgin!
 
-*Another, Heirmos [of Saint Amphilochius]:*
+*Another, Irmos [of Saint Amphilochius]:*
 Thou, my Lord, hast come into the world as a light, a holy light turning those who hymn Thee in faith from gloomy ignorance![^1015]
 
 *Troparia of Saint Amphilochius:*
@@ -233,7 +233,7 @@ A joyful and all-sacred feast of the divine and wise teacher hath shone upon us,
 *Theotokion:*
 O most pure Mother of God, the comely adornment of all the faithful: wash away the defilement of my soul by thy prayers!
 
-*Another, Heirmos [of Saint Gregory]:*
+*Another, Irmos [of Saint Gregory]:*
 Dispel the darkness of my soul, O Giver of light, Christ God, driving away the primeval darkness of the abyss; and grant me the light of Thy commandments, O Word, that rising early I may glorify Thee![^1016]
 
 *Troparia of Saint Gregory:*
@@ -246,7 +246,7 @@ Cleansed from earthly attachment, O father, like Peter the first-chosen Apostle,
 *Theotokion:*
 Without emptying the Father's bosom when becoming incarnate, O all-immaculate one, He is seen held in thy bosom as an infant; Whom do thou make merciful unto those who piously honor thee, O Virgin Bride of God!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Imitating the prophet Jonah, I cry aloud: Free my life from corruption, O Good One, and save me, O Savior...
 
 
@@ -262,7 +262,7 @@ The undefiled ewe-lamb and pure dove is led to dwell in the house of God, as imm
 
 Into the temple of the Law the temple of God makes her entrance, the heavenly tabernacle; from whom light hath shone forth upon us that are in darkness!
 
-*Another, Heirmos [of Saint Amphilochius]:*
+*Another, Irmos [of Saint Amphilochius]:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy ribs![^1020]
 
 *Troparia of Saint Amphilochius:*
@@ -273,7 +273,7 @@ Fenced about with divine fear, O receiver of God, and having kept thy soul pure 
 *Theotokion:*
 Knowing thee to be the pure and holy habitation of the King of glory, and the temple and throne of the Most High, we pray that our souls may be saved, O all-hymned one!
 
-*Another, Heirmos [of Saint Gregory]:*
+*Another, Irmos [of Saint Gregory]:*
 Even as Thou didst deliver the prophet from the lowest depth, O Christ God, deliver me also from my sins, as Thou art the Lover of mankind, and direct my life, I pray Thee![^1021]
 
 *Troparia of Saint Gregory:*
@@ -295,7 +295,7 @@ Divine thunder...
 *Ikos:*
 The all-wise hierarch of Christ sealed the Church with the inspirations of the Holy Spirit. For possessing the operation of power, the glorious initiate of mysteries and acceptable teacher of faith, having heard the pious reading of the Divine Scriptures, by making the sign of the life-bearing and precious Cross, extinguished the fire and pit of Eunomius;[^1023] and having preached Christ, he prays unceasingly for us all!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The furnace, O Savior, was bedewed, and the youths rejoicing sang: "Blessed art Thou, O God of our fathers!"[^1024]
 
 *Troparia:*
@@ -307,7 +307,7 @@ The ranks of the angels rejoiced, the spirits of the righteous were glad, that t
 
 Receiving heavenly food, she advanced in wisdom and grace, having become the Mother in the flesh of Christ God!
 
-*Another, Heirmos [of Saint Amphilochius]:*
+*Another, Irmos [of Saint Amphilochius]:*
 In the Persian furnace the Abrahamic youths, burned by love of piety rather than by the flame, cried aloud: "Blessed art Thou in the temple of Thy glory, O Lord!"[^1026]
 
 *Troparia of Saint Amphilochius:*
@@ -320,5 +320,5 @@ Having clarified by word the incarnation of the Word, which is beyond word, thou
 *Theotokion:*
 Let us all zealously praise the Theotokos! Come, ye who have been saved by faith through the Almighty Who was born of her, crying aloud: "Blessed art thou among women, O all-immaculate one!"
 
-*Another, Heirmos [of Saint Gregory]:*
+*Another, Irmos [of Saint Gregory]:*
 He Who saved the children from the fire by an Angel, and turned the rumbling furnace into dew, is blessed...[^1030]

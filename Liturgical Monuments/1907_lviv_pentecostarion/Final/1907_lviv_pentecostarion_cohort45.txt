@@ -2,7 +2,7 @@
 *Katavasia:*  
 Unto God the Savior, Who guided the people through the sea with dry feet, and drowned Pharaoh with all his army: unto Him alone let us sing, for He hath been glorified.[^1213]
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Establish my heart, O Lord, tossed by the waves of this life, guiding it unto a calm haven, as God.[^1214]
 
 *Troparion:*  
@@ -34,7 +34,7 @@ Passing by, the Master and Creator of the ages found sitting upon the way a blin
 *Glory to the Father, and to the Son, and to the Holy Spirit, both now and for ever and unto ages of ages. Amen. The same.*[^1224]  
 *And a reading.*[^1225]
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 I heard Thy report, O Lord, and was afraid; I understood Thy dispensation, and I glorified Thee, O only Lover of mankind.[^1226]
 
 *Troparion:*  
@@ -59,7 +59,7 @@ Thy supernatural childbearing we glorify, running faithfully unto thee, O all-un
 *Katavasia:*  
 I heard the report of the power of the Cross, that paradise was opened thereby, and I cried aloud: Glory to Thy power, O Lord![^1233]
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Forestalling me, have compassion upon my wretched soul that whispers with the darkness of passions, and shine forth, O Noetic Sun, day-giving rays within me, to divide the night from the light.[^1234]
 
 *Troparion:*  
@@ -84,7 +84,7 @@ How didst thou give birth, O woman full of the grace of God, pure Virgin-Mother,
 Rising early at dawn, we cry unto Thee, O Lord, save us: for Thou art our God; besides Thee we know none other.[^1241]
 
 === LEAF p443 ===
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Even as Thou didst deliver the Prophet from the beast, O Lord, so also lead me up from the depth of uncontainable passions, I pray Thee, that I may look again unto Thy holy temple.[^1242]
 
 *Troparion:*  
@@ -125,7 +125,7 @@ Grant me a stream of ineffable wisdom and knowledge from on high, O Christ, Thou
 On this same day, the Sixth Sunday after Pascha, we celebrate the miracle of our Lord God and Savior Jesus Christ wrought upon the man blind from birth, which indeed was also performed through water, even as the miracle of the Samaritan woman and that of the paralytic.[^1254] It came to pass thus: while Christ was conversing with the Jews, and showing Himself equal to the Father, and saying: "Before Abraham was, I am," they cast stones at Him (Jn 8:58–59). But He, departing thence, found a blind man stumbling—he had been born thus, having only the appearance of eyes and sunken sockets.[^1255] The Savior, finding him thus, was asked by His disciples, who had heard what was said concerning the paralytic: "Behold, thou art made whole; sin no more" (Jn 5:14), and that the sin of parents is visited upon children: "Master, who did sin, this man, or his parents, that he was born blind?" (Jn 9:2).[^1256] Otherwise also, holding a certain Epicurean notion that souls pre-exist, and having sinned immaterially, are joined into bodies—all of which Christ refuted, saying: "Neither hath this man sinned, nor his parents: but that the works of God should be made manifest," that is, Mine (Jn 9:3). Nor is the word spoken concerning the Father, and the "that" expresses the outcome and not the cause.[^1257] And having said this, Christ spat on the ground, made clay, and anointed the place of his eyes, and commanded him to go to the Pool of Siloam and wash, to show that He Himself in the beginning took dust from the earth and created man (Gen 2:7). And since the eye is the most divine member of all in the body, He creates that which did not exist, showing that He is the One Who gives motion also to the power of the soul. Nor did He anoint with water, but with spittle, that it might be known that all grace was from the spittle of His mouth, and that He intended to send him to Siloam. And He commanded him to wash, lest anyone should attribute the healing to the earth and clay of that place.[^1258] And He sends him to Siloam, that he might have many witnesses of the healing, for many met him as he walked with his eyes anointed with clay. And some say that when he washed, the clay from the spittle was not washed away, but that that clay, by the addition of that which was better, was transformed into the structure of eyes. Now "Siloam" is interpreted "Sent" (Jn 9:7); for it was a stronghold of the city of Jerusalem. In the days of Hezekiah, when enemies besieged the city and cut off Siloam, so that water was dug everywhere, they dug out the inner wells and streams within, for the reception of water. And if anyone was sent thither by the command of the Prophet Isaiah, the water again gushed forth and was drawn; but if any of the enemies wished to draw, the springs of water were withheld, and so it happened in their case. That Christ might therefore show that He also is of God, He sends the blind man thither, and light immediately follows. Some indeed thought that Siloam was interpreted "Sent" also on account of the present blind man sent by Christ.[^1259] The blind man then returned, having washed, by an ineffable power, the mystery being unknown even to him who had suffered it. And his neighbors and those who otherwise knew him, seeing him seeing well, were in doubt. But he confessed that he had formerly been blind, and being questioned concerning the cause of his receiving sight, proclaimed Christ, the healer of the affliction.[^1260] When the Pharisees heard of the marvelous sign, the Savior was again blasphemed, as not keeping the Sabbath; for on the Sabbath, as was His custom, that which was done unto the blind man was also performed. A division therefore arose among them: some saying that Jesus was of God on account of the miracles that were done, but others that He was not of God, because He kept not the Sabbath. Those who held a good opinion of Him questioned the blind man: "What sayest thou of Him?" And he proclaimed Him to be a Prophet, which was more honorable than their view. But they again did not believe that, when he was blind, Christ granted him healing; therefore they called his parents also, not believing his neighbors, wishing rather to conceal the matter; but they made it all the more evident, since the parents confessed everything, though fearing to be put out of the synagogue, referring the deed to his own age.[^1261] But again they say unto the blind man: "Give God the praise," for thou wast healed by Him and not by Christ; for He is a sinner, because He breaks the Sabbath. But he, wishing to show by deeds that He is God, said: "I know not; one thing I know, that, whereas I was blind, now I see." Again therefore they said unto him: "How opened He thine eyes?" But he, being vexed, did not speak in detail, but affirmed that if He were not of God, He could do no such sign. And at first he was reviled by them, because he had confessed, and was His disciple, and because he said: "Since the world began was it not heard that any man opened the eyes of one that was born blind" (Jn 9:32); for others also enlightened the blind, but one born blind none at all. Having mocked him therefore, they cast him far out of the synagogue.[^1262] After this Jesus found him, and said unto him: "Dost thou believe on the Son of God?" And he, having learned Who He was that was speaking with him and was seen by him—for he knew Him not before, being blind—worshiped Him, and became His disciple, proclaiming Thanksgiving.[^1263] This was said also allegorically: For the blind man is the people from among the Gentiles, whom Christ, passing by the calumny of living upon earth and not in heaven, found—even though He came again for the sake of the Hebrew people, yet passing by, He came also unto the Gentiles. And having spat upon the ground and made clay, He anointed him: which calumny He taught before, because He came down upon earth as a drop, and was incarnate of the Holy Virgin. Then He also delivered divine Baptism, which is Siloam. Thereafter, the Christian people from the Gentiles dare all things for Christ, and are persecuted, and bear witness, and afterward are proclaimed and glorified by Him.[^1264]  
 By Thine unsearchable mercy, O Christ our God, Giver of light, have mercy on us and save us. Amen.[^1265]
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The prayer of the children was an extinguisher of the fire; the dewy furnace, a herald of a miracle, neither burning nor consuming the singers of the God of our Fathers.[^1266]
 
 *Troparion:*  
@@ -150,7 +150,7 @@ After childbearing thou didst appear a Virgin, O Pure One, for thou didst bear G
 *Katavasia:*  
 Thou Who didst save the children that praised Thee in the fiery furnace: Blessed is the God of our Fathers![^1273]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The host of Angels, the assembly of men, the King and Creator of all: ye priests, praise; ye Levites, bless; ye peoples, supremely exalt unto all ages![^1274]
 
 *Troparion:*  
@@ -179,7 +179,7 @@ The Son and God, begotten of the Father before the ages, and in latter times inc
 *We do not sing the More Honorable.*[^1284]
 
 === LEAF p446 ===
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 For the Mighty One hath done great things unto thee, preserving thee a pure Virgin after childbearing, as having borne without seed thine own Creator: therefore, O Theotokos, we magnify thee.[^1285]
 
 *Troparion:*  

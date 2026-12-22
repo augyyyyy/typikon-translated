@@ -6,7 +6,7 @@
 === LEAF p282 ===
 
 *...ticha: Idiomelon stichera, Tone 8: "A glorious [wonder]...". And we say verses: "The Lord said unto my Lord: Sit Thou at My right hand, until I make Thine enemies the footstool of Thy feet" [LXX Ps. 109:1]; Second verse: "From the womb before the morning star" [LXX Ps. 109:3]. Glory, Both now, Tone 1: "When the Magi had come together in Bethlehem...". Troparion of the feast: "Thy Nativity...".*  
-*On the 26th day: The Synaxis of the Holy Theotokos; and of the holy Joseph the Betrothed; and of the holy hieromartyr Euthymius. His service is sung at Compline and at Matins. Troparion of the feast, 3 times. Two Kathismata; Sessional hymns of the feast. Two canons of the feast: they sing the first to 6, the heirmoi twice; the other with the heirmos to 6; Katavasia: "Christ is born...". And we do not say the [Biblical] Odes, even until the Apodosis of the feast of the Holy Theophany. After Ode 3, Kontakion of the feast. After Ode 6, Kontakion, Tone 6, Idiomelon:...[^331]*
+*On the 26th day: The Synaxis of the Holy Theotokos; and of the holy Joseph the Betrothed; and of the holy hieromartyr Euthymius. His service is sung at Compline and at Matins. Troparion of the feast, 3 times. Two Kathismata; Sessional hymns of the feast. Two canons of the feast: they sing the first to 6, the irmoi twice; the other with the irmos to 6; Katavasia: "Christ is born...". And we do not say the [Biblical] Odes, even until the Apodosis of the feast of the Holy Theophany. After Ode 3, Kontakion of the feast. After Ode 6, Kontakion, Tone 6, Idiomelon:...[^331]*
 
 === LEAF p283 ===
 

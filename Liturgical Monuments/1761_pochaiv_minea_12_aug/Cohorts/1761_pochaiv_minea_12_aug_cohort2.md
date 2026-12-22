@@ -21,7 +21,7 @@ Rejoice from us, O holy Theotokos; rejoice, thou that didst bear joy unto the wo
 
 I have heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and I glorified Thy Divinity.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 By Thy divine light, O Good One, illuminate, I pray, the souls of those who watch early with love unto Thee, that they may know Thee, O Word of God, the true God, Who callest them forth from the gloom of sin.
 
@@ -39,7 +39,7 @@ Shout aloud, ye nations; sing, dance, ye tribes; and sing unto God Who gave the 
 
 Knowing thee to be the beginning of salvation, all we faithful call thee blessed, O pure one: for thou didst bear in the flesh by His own will Him Who was seated before, nailed upon the Cross.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 Thou Who from the night of ignorance didst enlighten the ends of the earth with the knowledge of God, enlighten...
 
@@ -62,7 +62,7 @@ Having appeared more honorable than the Cherubim, O all-immaculate Virgin, pray 
 
 O three-blessed Tree, whereon Christ the King and Lord was stretched out, through which he who deceived by the tree fell, himself deceived by Thee, when God was nailed in the flesh, Who grants peace unto our souls.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Beholding the sea of life surging with the storm of temptations, and fleeing to Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Most Merciful One.
 
@@ -78,7 +78,7 @@ Hymning Thee, God and King and Lord, because Thou hast granted us the Cross as a
 
 With the venom of the serpent the food of our foremother in Eden was smeared; but the Virgin, having given birth to the Prince of Life, poured forth incorruption and resurrection unto the world.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 Grant me a radiant robe, Thou Who clothest Thyself with light as with a garment, O Most Merciful Christ our God.
 
@@ -107,7 +107,7 @@ Thou Who wast lifted up upon the Cross of Thine own will, grant Thy compassions 
 
 He who was caught up to the third heaven into paradise and heard unspeakable and divine words that human tongues may not speak: what writes he to the Galatians, as ye who love the Scriptures have read and known?[^14] "Far be it from me," he says, "to glory, save only in the Cross of the Lord,"[^15] whereon having suffered He slew the passions. Therefore let us all also securely hold fast the Cross of the Lord as our boast; for this saving Tree is for us a weapon of peace, an invincible trophy.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 An angel indeed made the furnace bedewed for the venerable youths, but the command of God consuming the Chaldeans persuaded the tormentor to cry aloud: Blessed art Thou, O God of our fathers.
 
@@ -127,7 +127,7 @@ The furnace burned not the three youths, prefiguring thy childbearing: for the d
 
 
 === LEAF p14 ===
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 Thou Who in the beginning didst found the earth, and by the Word didst establish the heavens, blessed art Thou unto ages, O Lord God of our fathers.
 
@@ -145,7 +145,7 @@ Thou Who didst dwell in the womb of the Virgin, and for her sake didst renew Ada
 
 The senseless command of the impious tormentor shook the peoples, breathing threat and God-hated blasphemy; yet the three youths were not dismayed by brutish fury, nor by consuming fire: but when the dew-bearing Spirit blew against it, being in the midst of the fire they sang: Blessed art Thou, O God of our fathers, praised above all.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Be astonished, O heaven, with fear, and let the foundations of the earth be shaken: for lo, He Who lives in the highest is numbered among the dead, and is strangely received into a small tomb. Bless Him, ye youths; hymn Him, ye priests; people, exalt Him supremely unto all ages.
 
@@ -161,7 +161,7 @@ Today let us praise the all-holy Cross, the divine victory, the Prince of Life, 
 
 Beholding Christ pierced with nails, His incorruptible ribs pierced by a spear, struck on the head with a reed, and tasting gall, the Virgin cried aloud: Where hath Thy beauty departed, O most fair Word, praised above all, more than the sons of men?[^17]
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 Hymn the unoriginate King of glory, Whom the heavenly hosts tremble before, ye priests; people, exalt Him supremely unto all ages.
 
@@ -186,7 +186,7 @@ Hymn God Who in the last times was incarnate of the Virgin for our sake, ye prie
 
 Bless God the Father and Creator, ye youths equal in number to the Trinity; hymn the Word Who came down and turned the fire into dew; and exalt supremely unto all ages the all-holy Spirit, Who grants life unto all.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 It is impossible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the incarnate Word appeared unto men: Whom magnifying, together with the heavenly hosts, we call thee blessed.
 
@@ -202,7 +202,7 @@ The beginning of blessing, the establishment of Christians, the wall and firm pr
 
 O temple and gate of sanctification, throne of God, cloud and all-radiant lampstand, and ark of grace, O all-immaculate one: cover and protect those who reverently bow down before the honorable image of thine only-begotten Son.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 We magnify thee, the Mother of God, and glorify thee, O Virgin Theotokos, as having given birth to the Savior of our souls.
 

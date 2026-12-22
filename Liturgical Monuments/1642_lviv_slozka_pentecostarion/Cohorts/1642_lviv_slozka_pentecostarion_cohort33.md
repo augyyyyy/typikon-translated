@@ -2,7 +2,7 @@
 Christ appeared incarnate as man, that He might deliver Adam from the ancestral curse, and He is wondered at for His miracles in Samaria; and having stood before the woman, He converses, asking water, Who covers the clouds with waters. Therefore let us all, the faithful, bow down before Him Who willingly became poor for our sake by His tender-hearted counsel!
 
 *At the Beatitudes, the Four-Ode Canon. Tone 4:*
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 "I will sacrifice unto Thee with a voice of thanksgiving, O Lord," the Church cries aloud unto Thee, having been cleansed from the demonic gore by the Blood that flowed through tender mercy from Thy side!
 
 *Troparion:*
@@ -17,7 +17,7 @@ When the women came unto the tomb to anoint Thee with priceless myrrh, the Angel
 *Theotokion:*
 No longer weep, O Virgin Mother of God, for thy Son is risen as God from the tomb on the third day; but rejoice and pray unto Him that we may be saved!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 "Unto those in the furnace of the Persian children, love of piety rather than flame was burning:" they cried aloud: "Blessed art Thou in the temple of Thy glory, O Lord!"
 
 *Troparion:*
@@ -32,7 +32,7 @@ The Angel shining in vesture cried aloud unto the weeping women: "Why seek ye wi
 *Glory... both now and ever... Theotokion:*
 He Who holds all creation and the ends of the earth took flesh from thee, O pure one, and was pleased to die for our sake; beholding Whom risen with glory from the tomb, rejoice!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 "Having stretched forth his hands, Daniel shut the gaping mouths of the lions in the pit; and the youth lovers of piety, girded with virtue, quenched the fiery power, crying aloud: Bless the Lord, all ye works of the Lord!"
 
 *Troparion:*
@@ -47,7 +47,7 @@ Having bound the tormentor, O Christ, by Thy descent, and having raised up the d
 *Theotokion:*
 Desiring, O Pure One, to loose the condemnation of Adam who fell in Eden, the Almighty Lord was incarnate of thee, O Most-pure One; and having been crucified and buried, He arose: save us who sing of thee in love, O Mary, Bride of God!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 "Eve indeed, through the disease of disobedience, brought in the curse; but thou, O Virgin Mother of God, through the Bud of thy childbearing, didst make blessing blossom forth unto the world: therefore with the choirs of Angels we magnify thee!"
 
 === LEAF p322 ===
@@ -161,7 +161,7 @@ O unwedded Virgin, who didst ineffably conceive God in the flesh, Mother of God 
 *If the Paschalion Key 30 ((*Л*)) occurs, then see the commemoration of the Holy Apostle John the Theologian on this present Sunday. And it is sung together as directed on the Sunday of the Holy Myrrh-bearers. Look on folios 234 and 235.[^705]*
 
 === LEAF p326 ===
-*If there be no Vigil, then the Canon at the Midnight Office of the Life-creating Trinity, whose Acrostic, that is, the margin-heading, is: "The Fifth Canon unto the Thrice-radiant Light." Ode 1, Tone 5. Heirmos: "The horse and the rider:" (see in the Octoechos)[^706].*
+*If there be no Vigil, then the Canon at the Midnight Office of the Life-creating Trinity, whose Acrostic, that is, the margin-heading, is: "The Fifth Canon unto the Thrice-radiant Light." Ode 1, Tone 5. Irmos: "The horse and the rider:" (see in the Octoechos)[^706].*
 
 *On the Sixth Sunday after Pascha, at Matins. At "God is the Lord," Troparion of the Resurrection, Tone 5:*
 Unto the Word co-unoriginate with the Father and the Spirit, born of the Virgin for our salvation, let us the faithful sing praises and bow down; for He was pleased to ascend the Cross in the flesh, and to endure death, and to raise the dead by His glorious Resurrection! *Glory... both now and ever... Theotokion:*
@@ -216,7 +216,7 @@ Unto the Holy Spirit belongs sovereign dignity: from Whom every living creature 
 
 *The Canon of Pascha, with its Theotokia, to 8 (written on the Sunday of the Myrrh-bearers, see fol. 232)[^709]. And of the Blind Man, to 6.*
 
-*Canon of the Blind Man. Tone 5. Ode 1. Heirmos:*
+*Canon of the Blind Man. Tone 5. Ode 1. Irmos:*
 "Upon the earth on which the sun never shone nor looked down, the abyss which the bare expanse of heaven never saw: Israel passed through dry-shod, O Lord, and Thou didst lead him into Thy holy mountain, singing and chanting a song of victory!"
 
 *Troparion:*
@@ -240,7 +240,7 @@ In thy womb that knew not wedlock, O pure one, the Lord took up His dwelling thr
 *Katavasia:*
 "Unto God the Savior, Who guided the people through the sea with dry feet, and drowned the whole host of Pharaoh: unto Him alone let us sing, for He has been glorified!"
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 "Establish my wavering heart, O Lord, tossed by the waves of this life, guiding it unto a quiet haven as God!"
 
 *Troparion:*
@@ -272,7 +272,7 @@ From the virginal womb thou didst bear God incarnate; Him do thou entreat, O all
 *Sessional Hymn, Tone 8, Podoben: "Of wisdom the Guide" (Премꙋ́дрости наста́вниче):*
 Passing by, the Master and Creator of all found a blind man sitting upon the way, weeping and saying: "I have not seen the sun shining in my life, nor the beams of the moon illuminating: therefore I cry aloud unto Thee: O Thou Who wast born of the Virgin, Who dost enlighten all things, enlighten me as the Tender-hearted One, that falling down I may cry unto Thee: O Master Christ God, grant remission of sins unto us, through the multitude of Thy mercy, O Lover of mankind!" *Glory... both now and ever... the same. And reading concerning the Blind Man.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 "I have heard Thy report, O Lord, and I was afraid; I understood Thy dispensation, and I glorified Thee, O Lover of mankind!"
 
 *Troparion:*
@@ -296,7 +296,7 @@ We glorify thy childbearing, O pure one, which is beyond nature, faithfully bles
 *Katavasia:*
 "I have heard the report of the power of Thy Cross, that Paradise was opened thereby, and I cried aloud: Glory to Thy power, O Lord!"
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 "Anticipating, have mercy on my wretched soul that wars in the night with the darkness of passions, and shine forth, O spiritual Sun, leaving bright days unto me, that the night may be illuminated like light!"
 
 *Troparion:*
@@ -321,7 +321,7 @@ How didst thou give birth, O Virgin full of grace, pure Mother who knewest not m
 "Rising early, we cry aloud unto Thee: O Lord, save us, for Thou art our God, besides Thee we know no other!"
 
 === LEAF p329 ===
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 "Even as Thou didst deliver the Prophet from the beast, O Lord, so also bring me up, I pray, from the depth of unclean passions, that I may look again toward Thy holy temple!"
 
 *Troparion:*
@@ -361,7 +361,7 @@ On this same day, the Sixth Sunday after Pascha, we celebrate the miracle of our
 === LEAF p330 ===
 Now Siloam is interpreted "Sent" [John 9:7]: for that pool was outside the city of Jerusalem. In the days of Hezekiah, when enemies besieged the city and occupied Siloam, the water was suddenly diverted from thence; previously, they had dug a cistern and a conduit within to receive the waters. And he who was sent thither by the command of the Prophet Isaiah, the water again went forth and was drawn; but if any of the enemies wished to draw, the springs of waters were withheld; and so it was from that time. Therefore, that Christ might show that He also is from God, on this account He sends the blind man thither, and the blind man immediately obeys. Some indeed thought that "Siloam" is interpreted "Sent" because of this blind man who was sent by Christ. The blind man, having washed, receives sight by a certain ineffable power, without even the sufferer himself knowing the mystery. And his neighbors and those otherwise acquainted with him, seeing him seeing well, were unbelieving; but he confessed that he was formerly blind, and being questioned concerning the cause of his receiving sight, he preached Christ the Healer of passions. The Pharisees, hearing of this most glorious sign, again blaspheme the Savior, saying that He keeps not the Sabbath. For it was on the Sabbath that what was done unto the blind man was wrought: therefore a division arises among them, some saying that Jesus is from God because of the wonders performed, and others that He is not from God because He keeps not the Sabbath. Those who held a good opinion of Him question the blind man: "What sayest thou of Him?" And he proclaims Him a Prophet, which was considered more honorable by some. But they again disbelieve that Christ granted healing unto one who was blind; therefore they summon his parents, not believing the witnesses, wishing rather to conceal it; but they make it yet more manifest, the parents confessing all, although they were afraid of being put out of the synagogue, referring the deeds unto his age. And again they say unto the blind man: "Give glory to God, for the healing is from Him, and not from Christ; for He is a sinner, being a breaker of the Sabbath!" But he, wishing to show by deeds that He is God, said: "I know not this; one thing I know, that whereas I was blind, now I see!" [John 9:25]. Again they said unto him: "How did He open thine eyes?" But he, being weary, speaks not in detail, but summarily: that if He were not from God, He could not have done such a sign; and first he is reviled by them as being an examiner and having become His disciple, and because he said that no one has ever opened the eyes of one born blind: for others indeed enlightened the blind, but one born blind not a single one! Having mocked him, they cast him far out of the synagogue. After these things Jesus finds him, and says unto him: "Dost thou believe in the Son of God?" And he, having learned Who He is, bowed down before Him and becomes His disciple, confessing His beneficence [John 9:35-38]. This can also be interpreted anagogically, that is, mystically: The blind man is the people from the Gentiles, whom Christ, passing by, found in their dwelling on earth instead of heaven; or because He came for the Hebrew people, but passing by, He came also unto the Gentiles. And having spat upon the ground and made clay, He anointed: instead of teaching, and before that, because He came down as a drop upon earth and was incarnate of the Holy Virgin. Then also He delivered Divine Baptism, which is Siloam.[^712] Thereafter the Christian people from the Gentiles dare all things for Christ, being persecuted, and bear witness, and afterwards were preached and glorified by Him. By Thine unsearchable mercy, O Giver of light, Christ our God, have mercy on us, now and ever and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 "The prayer of the youths quenched the fire, the furnace dew-dropping became a divine workshop of a wonder: neither burning nor consuming those who hymn the God of our fathers!"
 
 *Troparion:*

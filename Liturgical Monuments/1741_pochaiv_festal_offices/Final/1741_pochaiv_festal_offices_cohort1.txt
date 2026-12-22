@@ -163,7 +163,7 @@ The Lord said unto the Jews who came to Him: My Flesh is meat indeed... The end:
 Today the angels are astonished, beholding Thee, the incarnate God, hidden in the Mysteries, worshiped with fear by men, and given for food; with them also we earthly ones praise Thee, the Master and Lover of mankind, saying: Make us worthy to partake of the most pure Flesh and Blood, O merciful Lord!
 
 *Canon, Tone 2.*
-*Ode 1. Heirmos: Come, ye people, let us sing a song unto Christ God...*
+*Ode 1. Irmos: Come, ye people, let us sing a song unto Christ God...*
 *Refrain before each troparion: Glory, O Christ, to Thy Flesh and Blood.*
 
 *Troparion 1:*
@@ -178,9 +178,9 @@ Defiled by unfitting deeds, I the wretched one am unworthy to partake of Thy mos
 *Now and ever... Theotokion:*
 O good land, blessed bride, that didst bud forth the unplowed and world-saving ear of grain: make me worthy, eating this, to be saved.
 
-*Katavasia. Heirmos: I shall open my mouth...*
+*Katavasia. Irmos: I shall open my mouth...*
 
-*Ode 3. Heirmos: Establishing me upon the rock of faith, Thou hast enlarged my mouth...*
+*Ode 3. Irmos: Establishing me upon the rock of faith, Thou hast enlarged my mouth...*
 
 *Troparion 1:*
 Grant me, O Christ, teardrops that cleanse the defilement of my heart; that cleansed with a good conscience, I may approach with faith and fear, O Master, unto the communion of Thy gifts.
@@ -207,7 +207,7 @@ Eating the Lamb with Thy disciples according to the commandment of Moses, Thou, 
 *Glory... Now and ever:*
 O Virgin Birthgiver of God, Mother of the Lamb and Shepherd, beseech the Son Whom thou didst bear, that He may save and enlighten our souls.
 
-*Ode 4. Heirmos: Thou hast come forth from the Virgin...*
+*Ode 4. Irmos: Thou hast come forth from the Virgin...*
 
 *Troparion 1:*
 Thou didst will to become incarnate for our sake, O most merciful One, to be slain as a sheep for the sake of human sins: therefore I beseech Thee, cleanse also my transgressions.
@@ -223,7 +223,7 @@ Make Thy tender-hearted Son merciful also unto me, O Sovereign Lady, and keep me
 
 *Katavasia: He Who sits in glory...*
 
-*Ode 5. Heirmos: O Christ, illumination of them that lie in darkness...*
+*Ode 5. Irmos: O Christ, illumination of them that lie in darkness...*
 
 *Troparion 1:*
 As Thou didst foretell, O Christ, let it be unto Thy humble servant; and abide in me, as Thou didst promise: for behold, I eat Thy Divine Body and drink Thy Blood.
@@ -239,7 +239,7 @@ O Mary, Mother of God, honorable dwelling of sweet fragrance, by thy prayers mak
 
 *Katavasia: All creation was astonished...*
 
-*Ode 6. Heirmos: In the abyss of sins...*
+*Ode 6. Irmos: In the abyss of sins...*
 
 *Troparion 1:*
 Sanctify my mind, soul, and heart, O Savior, and my body; and make me worthy without condemnation, O Master, to approach Thy dread Mysteries.
@@ -261,7 +261,7 @@ Behold, Christ lies before us as food for all: come, and falling down let us wor
 *Ikos:*
 Having all drawn near unto the mystical table with fear, with pure souls let us receive the Divine Bread and the cup of salvation, having washed the feet of our conscience: that we may enjoy eternal life by the prayers of the Mother of God.
 
-*Ode 7. Heirmos: Concerning the golden image...*
+*Ode 7. Irmos: Concerning the golden image...*
 
 *Troparion 1:*
 May the communion of Thine immortal Mysteries now be unto me, I pray, O Christ, a fountain of good things, light, life, and dispassion: conducing unto the advancement and increase of most divine virtue, O Thou only Good: that I may glorify Thee.
@@ -281,7 +281,7 @@ Having borne Christ the Savior beyond understanding, O thou who art full of God'
 
 *Katavasia: The children did not serve creation...*
 
-*Ode 8. Heirmos: They disregarded the golden image...*
+*Ode 8. Irmos: They disregarded the golden image...*
 
 *Troparion 1:*
 Of Thy heavenly, dread, and holy Mysteries now, O Christ, and of Thy Divine and mystical supper, make me worthy to be a partaker, O God my Savior.
@@ -297,14 +297,14 @@ The Divine Bread of life was incorruptibly baked within thy womb, O Mother of Go
 
 *Katavasia: The pious youths in the furnace...*
 
-*Ode 9. Before the Heirmos, we sing the Refrain:*
+*Ode 9. Before the Irmos, we sing the Refrain:*
 *Refrain: Magnify, O my soul, the Lord Who gave His Flesh in food as a Mystery.*
 *Another Refrain: Magnify, O my soul, Christ our God, Who gave His Flesh for the salvation of mankind.*
 
 *(In the lower margin are 18th-century manuscript notes in Polish).*
 
 *To the Most Holy Mystery of the Eucharist.*
-*Ode 9. Heirmos: Conception without seed...*
+*Ode 9. Irmos: Conception without seed...*
 
 *Troparion 1:*
 Taste Christ God, and see that the Lord of old, having become for our sake, once offered Himself as a sacrifice unto His Father, and is ever slain, sanctifying them that partake.
@@ -392,7 +392,7 @@ Offer the sacrifice of righteousness, and put your trust in the Lord (Ps. 4:6).
 
 *The Gospel according to John, Pericope 23 (John 6:48–54).*
 
-*Instead of "It is truly meet," the Heirmos is sung with its refrain: "Conception without seed..."*
+*Instead of "It is truly meet," the Irmos is sung with its refrain: "Conception without seed..."*
 *Communion Verse: He that eats My Flesh and drinks My Blood abides in Me, and I in him (John 6:56).*
 *Dismissal: See yesterday at Vespers.*
 

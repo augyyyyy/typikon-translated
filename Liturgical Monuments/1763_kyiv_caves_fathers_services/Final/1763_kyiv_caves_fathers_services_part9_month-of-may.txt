@@ -69,8 +69,8 @@ O venerable father, thou wast an example unto them that live the monastic life: 
 
 *To Simon, Bishop of Suzdal*
 
-*Canon of the Mother of God, with the Heirmos to 6, and of the Hierarch to 6.*
-*Canon to the Hierarch, Tone 8. Ode 1. Heirmos:*[^214]
+*Canon of the Mother of God, with the Irmos to 6, and of the Hierarch to 6.*
+*Canon to the Hierarch, Tone 8. Ode 1. Irmos:*[^214]
 The wonderworking rod of Moses, striking the sea crosswise and dividing it, submerged the chariot-mounted Pharaoh; while it saved fugitive Israel fleeing on foot, as they sang a song unto God.
 
 *Troparia:*
@@ -86,7 +86,7 @@ Having received the angelic habit in the blessed Caves Lavra, thou didst also em
 *Both now: Theotokion:*
 I have changed my habit, yet I have not changed my deeds, O Mother of God; by the grace of Him Who was born of thee and saved the human race, according to thy grace save me as together concerning thee I send up my song unto God.
 
-*Ode 3. Heirmos:*[^215]
+*Ode 3. Irmos:*[^215]
 O Lord, Artificer of the celestial vault and Builder of the Church: do Thou confirm me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind.
 
 *Troparia:*
@@ -110,7 +110,7 @@ Having found the ladder of virtues, thou didst ascend the mountain of dispassion
 *Glory, both now: Theotokion:*
 Having thee as the hope of salvation and helper in needs, O Virgin Bride of God, we fear not the assaults of enemies, but in thee we take courage: for thou art our strength and confirmation.
 
-*Ode 4. Heirmos:*[^219]
+*Ode 4. Irmos:*[^219]
 Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing, Who didst not leave the bosom of the Father, yet visitedst our poverty: therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
 *Troparia:*
@@ -128,7 +128,7 @@ The citizens of Suzdal also set thee forth, forming choirs of spiritual songs, a
 *Both now: Theotokion:*
 O sacred Mother of the Good Shepherd: gather thy rational sheep scattered by the noetic wolf, and do thou thyself shepherd us close at hand, that no longer may the wolf of hell dare to approach thy flock.
 
-*Ode 5. Heirmos:*[^220]
+*Ode 5. Irmos:*[^220]
 Why hast Thou cast me away from Thy presence, O unwaning Light, and an alien darkness has covered me, the wretched one? But turn me back, and direct my ways unto the light of Thy commandments, I pray.
 
 *Troparia:*
@@ -144,7 +144,7 @@ With the rod of governance thou didst well guide the flock entrusted unto thee, 
 *Both now: Theotokion:*
 O nature more sacred than all earth-born through thy most holy childbirth, O Virgin Mary: lift up our mind crawling among earthly trifles unto higher things, and by thy prayers direct our paths to seek them.
 
-*Ode 6. Heirmos:*[^222]
+*Ode 6. Irmos:*[^222]
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray: for unto Thee have I cried, and do Thou hear me, O God of my salvation!
 
 *Troparia:*
@@ -165,7 +165,7 @@ Action through sloth and knowledge through the darkening of passions have I ruin
 *Kontakion, Tone 8:*[^223]
 Though thou wast worthily vested with the vesture of hierarchs, yet thou wast not exalted thereby, but desiredst rather as a hierarch to submit before the brethren of the Caves Lavra, O humble-minded Simon; therefore, not as possessions left outside, but as a treasure within the holy cave wast thou vouchsafed to be laid, and now standing in heaven before the Lord, pray for us that honor Thee.[^224]
 
-*Ode 7. Heirmos:*[^225]
+*Ode 7. Irmos:*[^225]
 The fire was put to shame by God's condescension in Babylon of old: therefore the youths in the furnace with joyful step, dancing as in a meadow, sang: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -183,7 +183,7 @@ Like a wise bee, having gathered noetic flowers, the lives of those near to thee
 *Both now: Theotokion:*
 Having tasted of the honeycomb of passions, I still have lips filled with bitterness: do thou, O Lady who didst bear the most sweet Jesus, sweeten my soul by thy grace, that I may sing: Rejoice, dweller of holy sweetness and blessing of our fathers!
 
-*Ode 8. Heirmos:*[^227]
+*Ode 8. Irmos:*[^227]
 Sevenfold did the Chaldean tyrant frantically kindle the furnace for the pious; but having seen them saved by a greater power, he cried unto the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -201,7 +201,7 @@ By thy help, O pure one, I came unto cohabitation with the Caves fathers; yet ha
 
 *Service to the Hierarch*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Heaven was dismayed at this, and the ends of the earth were amazed, that God appeared in the flesh unto men, and thy womb became more spacious than the heavens: therefore thee, O Mother of God, do the ranks of angels and men magnify.
 
 *Troparia:*
@@ -260,20 +260,20 @@ At the radiance of thy life and thy episcopal direction, angels and men marveled
 [^211]: Podoben model incipit: Slavonic 'Собеꙁнача́лное сло́во' (Tone 5), canonical Byzantine Greek 'Τὸν συνάναρχον Λόγον'.
 [^212]: Psalm 48:4 (Psalm 49:3 LXX).
 [^213]: John 10:9–16 (The Good Shepherd pericope).
-[^214]: Heirmos of Ode 1 (Canon to St. Simon): Exodus 15:1–19, 15:4 (The Song of Moses at the Red Sea).
-[^215]: Heirmos of Ode 3 (Canon to St. Simon): 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah).
+[^214]: Irmos of Ode 1 (Canon to St. Simon): Exodus 15:1–19, 15:4 (The Song of Moses at the Red Sea).
+[^215]: Irmos of Ode 3 (Canon to St. Simon): 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah).
 [^216]: Philippians 2:8.
 [^217]: Luke 1:38.
 [^218]: Sessional Hymn to St. Simon, Tone 8.
-[^219]: Heirmos of Ode 4 (Canon to St. Simon): Habakkuk 3:1–19 (The Prayer of Habakkuk).
-[^220]: Heirmos of Ode 5 (Canon to St. Simon): Psalm 87:15 (Psalm 88:14 LXX); Isaiah 26:9.
+[^219]: Irmos of Ode 4 (Canon to St. Simon): Habakkuk 3:1–19 (The Prayer of Habakkuk).
+[^220]: Irmos of Ode 5 (Canon to St. Simon): Psalm 87:15 (Psalm 88:14 LXX); Isaiah 26:9.
 [^221]: John 21:15–17 (The commissioning of Simon Peter: "Feed My sheep").
-[^222]: Heirmos of Ode 6 (Canon to St. Simon): Jonah 2:1–10 (The Prayer of Jonah).
+[^222]: Irmos of Ode 6 (Canon to St. Simon): Jonah 2:1–10 (The Prayer of Jonah).
 [^223]: Kontakion to St. Simon, Bishop of Vladimir and Suzdal, Tone 8.
 [^224]: Reference to St. Simon's famous testament in Paterikon Discourse 13, wherein he begged to be buried in the Kyiv Caves near St. Anthony and St. Theodosius rather than in his glorious cathedral in Vladimir.
-[^225]: Heirmos of Ode 7 (Canon to St. Simon): Daniel 3:26–56 (The Three Holy Children in the Babylonian Furnace).
+[^225]: Irmos of Ode 7 (Canon to St. Simon): Daniel 3:26–56 (The Three Holy Children in the Babylonian Furnace).
 [^226]: Allusion to St. Simon's composition of the foundational discourses of the Kyiv-Pechersk Paterikon.
-[^227]: Heirmos of Ode 8 (Canon to St. Simon): Daniel 3:19–30, 57–88 (The Song of the Three Youths in the Sevenfold Furnace).
+[^227]: Irmos of Ode 8 (Canon to St. Simon): Daniel 3:19–30, 57–88 (The Song of the Three Youths in the Sevenfold Furnace).
 [^228]: Psalm 83:11 (Psalm 84:10 LXX): "For better is one day in Thy courts than a thousand elsewhere. I chose rather to be cast down in the house of my God than to dwell in the tents of sinners." Quoted by St. Simon in Paterikon Discourse 13.
 [^229]: Fol. 76v (p81): Saint Simon, Bishop of Vladimir and Suzdal (†1226), author of the primary epistles of the Kyiv Caves Paterikon, requested in his letters to the monk Polycarp that upon his death his body be translated from Vladimir to the Kyiv Caves Monastery to be interred among the venerable fathers, which pious desire was fulfilled by his flock.
 [^230]: Fol. 76v (p81): An allusion to Saint Simon's epistolary narratives in the Kyiv Caves Paterikon, which record the lives, ascetic struggles, and miracles of the first Caves ascetics.

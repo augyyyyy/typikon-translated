@@ -11,7 +11,7 @@ As life-bearing, as truly fairer than paradise, and brighter than any royal brid
 *Theotokion:*
 Rejoice, O sanctified, divine dwelling-place of the Most High! For through thee joy is given unto those who cry unto thee, O Theotokos: Blessed art thou among women, O all-immaculate Sovereign Lady.
 
-*Canon of the Cross and Resurrection. Another Heirmos: Disobedient...:*
+*Canon of the Cross and Resurrection. Another Irmos: Disobedient...:*
 Being lifted up upon the Wood, Thou didst humble the lofty eye, casting down exalted pride unto the earth; and Thou didst save man, O praised God of our fathers: Blessed art Thou!
 
 **[Right Page — Fol. 89r]**
@@ -21,7 +21,7 @@ By Thy power, O Christ, Who didst rise from the dead, exalt the horn of us who s
 *Triadikon:*
 Following the divine utterances, we glorify the one Godhead as in three lights, unmingled, indivisible, and as one flame: O praised God of our fathers: Blessed art Thou!
 
-*Canon to the Theotokos. Another Heirmos: The three youths...:*
+*Canon to the Theotokos. Another Irmos: The three youths...:*
 Virginal love draws me unto hymning, and the fire has stirred me up to cry aloud unto the Mother and Virgin: Blessed art thou, the Lord of hosts is with thee!
 
 Thou art higher than all creatures, since thou didst bear the Creator and Lord; therefore do I cry unto thee, O Theotokos: Blessed art thou, the Lord of hosts is with thee!
@@ -35,7 +35,7 @@ I revere one Lordship in three hypostases, indivisible, and I sing the tri-hypos
 
 Blessed art Thou, O Lord God of our fathers![^95]
 
-*Ode 8. Heirmos: Spreading out his hands, Daniel:*
+*Ode 8. Irmos: Spreading out his hands, Daniel:*
 Spreading out his hands, Daniel shut the lions' gaping mouths in the pit; and, girded with virtue, the youths, lovers of piety, quenched the power of the fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparia:*
@@ -48,7 +48,7 @@ Appearing white-robed unto the women, radiant with unapproachable light, the Ang
 *Theotokion:*
 Thou alone among all generations, O most pure Virgin, wast revealed as Mother unto God; thou becamest the dwelling of the Godhead, O all-immaculate one, unconsumed by the fire of unapproachable Light. Therefore do we all bless thee, O Mary, Bride of God.
 
-*Canon of the Cross and Resurrection. Another Heirmos: The pious youths in the furnace...:*
+*Canon of the Cross and Resurrection. Another Irmos: The pious youths in the furnace...:*
 Beholding Thine unjust slaughter, creation was darkened and wept; for while the earth was shaken, the sun was clothed in darkness as in a dark mantle; yet we hymn Thee, O Christ, and exalt Thee above all unto all ages.
 
 Having descended with me even unto Hades, Thou didst make the Resurrection a pathway for all; and Thou didst ascend again, bearing me upon Thy shoulders, and didst bring me unto the Father. Therefore I cry unto Thee: Hymn the Lord, all ye works, and exalt Him above all unto all ages!
@@ -60,7 +60,7 @@ Having descended with me even unto Hades, Thou didst make the Resurrection a pat
 *Triadikon:*
 Proclaiming Thee as the primal Mind and the Cause of all, the only uncaused God of all, the unoriginate Begetter of the Word, and the Projector of the Spirit, and the Creator of all: we bow down before the harmonious Trinity and exalt Thee above all unto all ages.[^96]
 
-*Canon to the Theotokos. Another Heirmos: Redeemer of all...:*
+*Canon to the Theotokos. Another Irmos: Redeemer of all...:*
 He Who fashioned thee from the rib of Adam, the Cause of all, is incarnate of thy virginity; hymning Whom, we cry aloud: Bless the Lord, all ye works of the Lord; sing and exalt Him above all unto all ages!
 
 In shadow Abraham beheld the mystery concerning thee, O Theotokos; for he received Thy bodiless Son, singing: Bless the Lord, all ye works of the Lord; sing and exalt Him above all unto all ages!
@@ -70,7 +70,7 @@ O Savior, the youths prefigured the virginity of Thy equal-numbered Trinity; for
 
 **[Right Page — Fol. 91r]**
 
-*Ode 9. Heirmos: A stone cut without hands:*
+*Ode 9. Irmos: A stone cut without hands:*
 A cornerstone was cut without hands from an uncut mountain, even from thee, O Virgin: Christ, Who joined together the parted natures; therefore rejoicing, we magnify thee, O Theotokos.
 
 *Troparia:*
@@ -85,7 +85,7 @@ Beholding Thy tomb opened, and the God-bearing burial-linens [Plashchanytsia] ma
 *Triadikon:*
 All we faithful praise the unity of the divine essence, yet the Trinity in Hypostases, in unconfused Persons: the Father supremely unoriginate, the Son, and the all-holy Spirit.[^97]
 
-*Canon of the Cross and Resurrection. Another Heirmos: Let every earthborn mortal leap for joy...:*
+*Canon of the Cross and Resurrection. Another Irmos: Let every earthborn mortal leap for joy...:*
 Creeping deceitfully, the serpent took me captive from Eden; yet the Lord Almighty, having dashed that serpent against the hard rock on the Place of the Skull like an infant, opened unto me once again the entrance of delight, by reason of the Wood of the Cross.
 
 Thou didst lay waste the strong bulwarks of the enemy, and with Thine almighty hand Thou didst plunder his riches, O Christ, and didst raise Adam up with Thyself; and him who of old boasted immeasurably, Thou didst show forth as mocked with derision.
@@ -94,7 +94,7 @@ Thou didst lay waste the strong bulwarks of the enemy, and with Thine almighty h
 
 Come, visiting the affliction of Thy poor people; and with Thy merciful and mighty hand strengthen the cross-bearing king against blasphemous enemies, to deliver Thine elect inheritance, as the Lover of mankind.
 
-*Canon to the Theotokos. Another Heirmos: O most pure mystery of God...:*
+*Canon to the Theotokos. Another Irmos: O most pure mystery of God...:*
 We behold thee, O pure one, clothed like a lily, O all-immaculate one, shining in the midst of thorns through the Divine Spirit, and filling with fragrance those who sincerely magnify thee.
 
 Taking corruptible earthly nature from thine all-immaculate womb, the Incorruptible One showed it forth in Himself as entirely incorruptible through the bowels of His compassion; therefore do we magnify thee as the Theotokos.

@@ -19,7 +19,7 @@ Great are the achievements of faith! In the fountain of flame, as upon the water
 
 *At Matins, both Canons of the Octoechos; and the Saint's, to 6.*
 *Canon, whose acrostic is: "Save those who call upon thee, O all-blessed one." Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Traversing the water as if dry land, and having escaped the Egyptian evil, the Israelite cried aloud: Let us sing unto our Deliverer and God!
 
 === LEAF p162 ===
@@ -35,7 +35,7 @@ O member of the choir of heavenly glory, being with the bodiless hosts, deliver 
 *Theotokion:*
 Having ineffably borne the Wisdom and Word of the Father, heal the cruel wound of my soul, and calm the pain of my heart.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou art the confirmation of those who hasten unto Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee.
 
 *Troparion:*
@@ -62,7 +62,7 @@ Beholding Thee hanging upon the Cross, O Christ, she who in latter times bore Th
 === LEAF p163 ===
 ...men, O Son? I hymn Thee, O Long-suffering One."
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and glorified Thy Divinity.
 
 *Troparion:*
@@ -77,7 +77,7 @@ Neither life nor death, nor things present nor things to come, nor fire, nor wou
 *Theotokion:*
 Him Who was under time, Who timelessly shone forth from the Father, hast thou borne for us, O Mother of God; Whom do thou entreat, to save those who sing of thee.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Awaking early, we cry unto Thee, O Lord: Save us! For Thou art our God; besides Thee we know none other.
 
 *Troparion:*
@@ -92,7 +92,7 @@ Overcome by love for the Creator, thou didst shake off the attachments of life, 
 *Theotokion:*
 O all-immaculate Virgin, who didst bear God the Word, diligently pray for us who sing of thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depths of evils, I pray; for unto Thee have I cried, and give ear unto me, O God of my salvation!
 
 *Troparion:*
@@ -115,7 +115,7 @@ Having received the faith of Christ within thy heart as a shield, thou didst tra
 *Ikos:*
 Thee Who art borne upon the throne of light, do we with thanksgiving and faith hymn; for Thou didst grant as a divine gift the valiant Theodore in sufferings, thrice-blessed in life, as a champion of truth, who with pious mind desired Thee, O Christ, a mighty victor over the deceiver, as one invincible.[^358]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The youths having arrived from Judea in Babylon of old, by faith in the Trinity trampled down the flame of the furnace, singing: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -130,7 +130,7 @@ Having been filled with the life-giving inspiration of the Divine Spirit, O bles
 *Theotokion:*
 From thy womb came forth the Lord of divine things, incarnate, O Virgin; therefore, orthodoxly knowing thee to be the Birthgiver of God, unto thy Son we cry aloud: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Sevenfold did the Chaldean tormentor furiously kindle the furnace for the godly ones; but seeing them saved by a higher power, he cried aloud unto the Creator and Deliverer: Ye youths, bless; ye priests, sing; ye people, supremely exalt Him unto all ages!
 
 *Troparion:*
@@ -148,7 +148,7 @@ Illumined with the brightness of martyrdom, O all-praised one, thou hast been nu
 *Theotokion:*
 Having come in the flesh unto men, as He is merciful, the Creator and Maker of creation received it from thee, O unwedded Mother of God; therefore we the faithful truly glorify thee as the Birthgiver of God, crying aloud and faithfully singing: Ye people, supremely exalt Christ unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thee, the unwedded Mother of God Most High, thee who beyond understanding didst bear by the Word the true God, higher than the most pure powers, with unceasing doxologies do we magnify.
 
 *Troparion:*
@@ -205,7 +205,7 @@ When the ewe-lamb beheld the Lamb willingly stretched out upon the Tree of the C
 Guide of Orthodoxy, teacher of piety and purity, luminary of the universe, divinely inspired adornment of hierarchs, O all-wise Leo, by thy teachings thou hast enlightened all, O spiritual flute: pray Christ God that our souls may be saved![^365]
 
 *Canon, whose acrostic is: "I weave hymns unto all-wise Leo. The work of Theophanes." Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone is gloriously glorified!
 
 *Troparion:*
@@ -221,7 +221,7 @@ Thou wast the successor to the throne of Peter the Primate, having his dispositi
 Having borne the Savior, O pure Mother of God, thou didst free the first-formed man who was condemned through the transgression of the law.
 
 === LEAF p168 ===
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Lord, Supreme Creator of the celestial vault and Founder of the Church: do Thou confirm me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind!
 
 *Troparion:*
@@ -245,7 +245,7 @@ Without separating from the divine nature, becoming flesh in thy womb, yet God h
 *Stavrotheotokion:*
 The immaculate ewe-lamb of the Word, the incorrupt Virgin Mother, beholding hanging upon the Cross Him Who sprouted forth from her without travails, lamenting as becomes a mother, cried aloud: "Woe is me, O my Child! How dost Thou suffer willingly, desiring to deliver man from the passions of dishonor?"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 From the overshadowed mountain, O Word, the prophet divinely foresaw thee, the only Birthgiver of God, of whom He was to become incarnate, and with fear he glorified Thy power.
 
 *Troparion:*
@@ -263,7 +263,7 @@ As the dawn from the West didst thou shine forth, O thrice-blessed one, emitting
 *Theotokion:*
 Put to death the surgings of my passions, O Virgin; still the tumult of transgressions, O Good One, destroying the storm of sins by thy calm, O Mother of God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Why hast Thou cast me away from Thy face, O Unsetting Light, and an alien darkness hath covered me, the wretched one? But turn me back, and guide my paths unto the light of Thy commandments, I pray.
 
 *Troparion:*
@@ -275,7 +275,7 @@ Equal in power unto the Father Who begat Him didst thou know the Word to be; and
 *Theotokion:*
 The mystery known unto God alone before all ages: that the Good One and Lord of all should become man, and be united with the flesh without alteration, hath appeared from thee, O Virgin, receiving a transformation.[^373]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will pour out my prayer unto the Lord, and unto Him will I declare my griefs; for my soul is filled with evils, and my life hath drawn near unto hades; and I pray like Jonah: Lead me up from corruption, O God!
 
 *Troparion:*
@@ -297,7 +297,7 @@ Seated upon the throne of the priesthood, O glorious one, and having stopped the
 *Ikos:*
 Having proclaimed the Father, and the Son, and the Holy Spirit, the three-sun Light, the three-hypostatic Power, the one Godhead, and the one Essence: thou didst stop to the end the deceitful mouths of heretics, O divinely wise Leo. Therefore, having confessed the pure Mother of God to be the Birthgiver of God, thou didst cast down the folly and babble of Nestorius.[^376] For this cause thou wast known in the world and in Rome as a divine initiate of God's grace.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Hebrew youths in the furnace boldly trampled down the flame and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto ages!
 
 *Troparion:*
@@ -309,7 +309,7 @@ Having confessed Christ as one Hypostasis in two essences, operating doubly and 
 *Theotokion:*
 Now I flee unto thee, O Mother of God, bound with the bonds of transgressions; in thy tender mercy, O Mother, deliver me who cry aloud: Blessed, O most pure one, is the Fruit of thy womb!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Sevenfold did the Chaldean tormentor furiously kindle the furnace for the godly ones; but seeing them saved by a higher power, he cried aloud unto the Creator and Deliverer: Ye youths, bless; ye priests, sing; ye people, supremely exalt Him unto all ages!
 
 *Troparion:*

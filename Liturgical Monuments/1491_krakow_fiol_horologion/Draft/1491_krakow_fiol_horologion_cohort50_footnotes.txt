@@ -20,7 +20,7 @@
 [^709]: At Thomas Sunday Matins, two Kathismata from the Psalter are sung, followed by the Polyeleos (Psalms 134–135), here designated `липого мл҃тивы` / `милостива` from its characteristic refrain "For His mercy endures forever."
 [^710]: The Patristic reading appointed after the Kathismata/Polyeleos on Thomas Sunday is St. Gregory the Theologian's Oration 44: On New Sunday (Въ Богословѣ / Слово святаго Григорія Богослова на Новую недѣлю).
 [^711]: The Kontakion of Thomas Sunday in Tone 8 (Любопытною десницею, жизноподательная Твоя ребра, Фома испыта / Τῇ φιλοπράγμονι δεξιᾷ, τὰ ζωοπάροχά σου πλευρά, ὁ Θωμᾶς ἐξηρεύνησε), composed by St. Romanos the Melodist, concluding with Thomas's confession: "My Lord and my God!" (John 20:28).
-[^712]: At Ode 9 of the Matins Canon during Paschaltide, the Magnificat ("My soul doth magnify the Lord") and the Heirmos refrain "More honorable than the Cherubim" are omitted in favor of the festal refrains and Ode 9 Heirmos.
+[^712]: At Ode 9 of the Matins Canon during Paschaltide, the Magnificat ("My soul doth magnify the Lord") and the Irmos refrain "More honorable than the Cherubim" are omitted in favor of the festal refrains and Ode 9 Irmos.
 [^713]: The Exapostilarion of Thomas Sunday in Tone 3, Podoben: "O Thou Who hast adorned the heaven with stars" (Моихъ удовъ рукою твоею испытавый язвы / Ἐμῶν μελῶν τῇ χειρί σου ἐρευνήσας τὰς πληγάς).
 [^714]: Melodic model incipit from the Octoechos: *Tone 1, Podoben: "All-praised martyrs" (Всехвалніи мученицы / Πανεύφημοι μάρτυρες)*.
 [^715]: At the Divine Liturgy of Thomas Sunday, the Prokeimenon in Tone 3 is taken from Psalm 146:5 (LXX): "Great is our Lord, and great is His power, and of His understanding there is no number" (Велій Господь нашъ, и велія крѣпость Его, и разума Его нѣсть числа).
@@ -60,7 +60,7 @@
 [^749]: The Sunday Communion verse (Kinonikon) from Psalm 148:1 (LXX): "Praise the Lord from the heavens, praise Him in the highest" (Хвалите Господа съ небесъ, хвалите Его въ вышнихъ).
 [^750]: Typikon rubric: from the Third Sunday of Pascha onward, the evening Vesperal Entrance is discontinued on ordinary Sunday evenings, since Great Prokeimena are appointed only on Pascha Sunday and Thomas Sunday evenings.
 [^751]: The weekday order of the Third Week follows the pattern of the Second Week, concluding on Saturday with the Apodosis of the Sunday of the Myrrh-Bearing Women.
-[^752]: At the Divine Liturgy on Saturday of the Third Week, Ode 9 of the Canon of the Myrrh-Bearers is appointed with the festal heirmoi on 6, while the Epistle and Gospel are taken from the daily cycle.
+[^752]: At the Divine Liturgy on Saturday of the Third Week, Ode 9 of the Canon of the Myrrh-Bearers is appointed with the festal irmoi on 6, while the Epistle and Gospel are taken from the daily cycle.
 [^753]: The Fourth Sunday of Pascha (Sunday 3 after Pascha Sunday) commemorates the miraculous healing of the Paralytic at the Bethesda Sheep Pool by our Lord Jesus Christ (John 5:1–15).
 [^754]: The Vesperal Doxastikon of the Paralytic in Tone 5 (Взыде Іисусъ во Іерусалимъ / Ἀνέβη ὁ Ἰησοῦς εἰς Ἱεροσόλυμα).
 [^755]: The Aposticha Doxastikon of the Paralytic in Tone 8 (Въ притворѣ Соломоновѣ тамо лежаше множество болящихъ / Ἐν τῇ στοᾷ τοῦ Σολομῶντος, ἐκεῖ κατέκειτο πλῆθος τῶν ἀσθενούντων).

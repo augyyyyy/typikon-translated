@@ -66,8 +66,8 @@
 *After the 2nd Kathisma, Sessional Hymn, Tone 3. Podoben: "The beauty of virginity" (Красотѣ̀ дѣ́вства):*
 *The pre-eternal and incomprehensible One, co-ever-existing with the invisible Father, the one and unconfused Godhead of the Trinity, didst thou carry in the womb bodily, O Mother of God; thy grace has shone forth in the world, O all-hymned one. Therefore unceasingly we cry aloud: Rejoice, O pure Virgin-Mother!*
 *Glory, Both now... the same.*
-*Canon of the Feast with the Heirmos, on 8, Tone 1. A work of Cyr John:*
-*Ode 1. Heirmos:*
+*Canon of the Feast with the Irmos, on 8, Tone 1. A work of Cyr John:*
+*Ode 1. Irmos:*
 *The Master, working wonders, saved the people, turning of old the wet wave of the sea into dry land; and being born willingly of the Virgin, He lays for us a passable path to heaven; Whom, equal in essence to the Father and to men, we glorify.*[^625]
 *Troparia:*
 *The sacred womb brought forth the Word, visibly depicted in the bush that was not burned with fire, mingling God with human form, releasing Eve's wretched womb from the bitter ancient curse; Whom we earthly ones glorify.*
@@ -76,7 +76,7 @@
 
 === LEAF p366 ===
 *The multitude of victorious martyrs shall save me. By Joseph. Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Let us all sing a song of victory unto God, Who has done marvelous wonders with a high arm, and has saved Israel, for He is glorified.*
 *Troparia:*
 *O numerous multitude of honorable martyrs, cleanse the multitude of my many transgressions by your intercession, and give me a word to sing of your triumph.*
@@ -85,12 +85,12 @@
 *Having confessed Thee, the Almighty One Who didst take flesh and destroy death by death, the martyrs, having been put to death, received never-ending life.*
 *Theotokion:*
 *I hymn thee, all-praised and blessed one, who didst bear in the flesh the much-hymned God, Who magnifies the sufferers that vanquished the enemy.*
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Look down upon the hymns of Thy servants, O Benefactor, bringing low the haughty pride of the enemy; and do Thou Who seest all, O Blessed One, bear up steadfastly above sin those who sing, established upon the foundation of faith.*[^626]
 *Troparia:*
 *The choir of pipers, having been counted worthy to behold passing understanding the most rich birthgiving of the all-pure Bride, bowed down in strange manner, and the rank of the bodiless hosts singing of Christ the King, seedlessly incarnate.*
 *He Who reigns in the height of the heavens, out of tender mercy accomplishes our salvation from the unwedded Maiden, being formerly immaterial; but afterward the Word, having become gross with flesh, that He might draw the fallen first-formed man unto Himself.*
-*Another [Canon of the Martyrs]. Heirmos:*
+*Another [Canon of the Martyrs]. Irmos:*
 *Let my heart be established in Thy will, O Christ God, Who didst establish the second heaven above the waters, and didst found the earth upon the waters, O Almighty One.*
 *Troparia:*
 *Most brightly kindled with the love of Christ, O all-praised ones, when the fire was kindled ye feared not in any way; but having met your end therein, ye are glorified together.*
@@ -110,13 +110,13 @@
 
 === LEAF p368 ===
 *...and the shepherds sang of Thee with the angels, crying aloud: Glory and praise unto Him Who is born upon earth, and Who has deified the nature of earthborn men, Christ our God!*
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *The renewal of the human race the Prophet Habakkuk foreshowed of old in song, having been accounted worthy ineffably to behold the type: for a young Child, the Word, came forth from the mountain, the Virgin, unto the renewal of the peoples.*[^628]
 *Troparia:*
 *Equal to men hast Thou come forth, O Most High, having willingly taken flesh from the Virgin, to purge the poison of the serpent's head, bringing all from the sunless gates unto the life-bearing light, being God.*
 *The nations that of old were plunged in corruption, having escaped the exceedingly destructive ruin of the enemy, lift up their hands with hymns of praise, honoring Christ alone as Benefactor, Who has mercifully come unto us.*
 *Having budded from the root of Jesse, O Virgin, thou hast surpassed the ordinances of human nature, having born the pre-eternal Word of the Father, as He Himself was well-pleased to pass through the sealed womb by a strange emptying.*
-*Another [Canon of the Martyrs]. Heirmos:*
+*Another [Canon of the Martyrs]. Irmos:*
 *I have heard Thy report, O Lord, and was afraid; I understood Thy works, the Prophet said, and I glorified Thy power.*
 *Troparia:*
 *Having bound their hearts to Thy love, O Word, the passion-bearers, being put to death for Thy sake like blameless lambs, showed themselves imitators of Thy passion.*
@@ -124,12 +124,12 @@
 *Unchangeable did ye show yourselves in the contest of martyrdom, unshakable and unswerving, having vanquished the opposition of the persecutors by divine faith.*
 *Theotokion:*
 *Having been delivered by thy childbirth from the first curse, O blessed one, we have received blessing, and life, and redemption, who glorify thee as the Mother of God.*
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Out of the night of works of darkened deceit, do Thou, O Christ, come unto us who now watchfully perform a hymn unto Thee as Benefactor, bringing cleansing, granting an easy path, traversing which we may find glory.*[^629]
 *Troparia:*
 *Cutting off again the cruel enmity against us, the Master by His coming in the flesh, that He might destroy the soul-corrupting possessor, has joined the world with immaterial essences, making the Father accessible to creation.*
 *The people that of old were darkened, after days have seen the light of the brightness from on high; and the Son brings the nations as an inheritance unto God, granting there ineffable grace, where sin flourished exceedingly.*
-*Another [Canon of the Martyrs]. Heirmos:*
+*Another [Canon of the Martyrs]. Irmos:*
 *Shine forth upon us Thy radiant, ever-existing light, who rise early unto the judgments of Thy commandments, O Master, Lover of mankind, Christ our God.*
 *Troparia:*
 *Light-manifesting is the memory of Thy passion-bearers, and it has enlightened the ends of the earth by the divine dispensations of wonders, O Christ our God.*
@@ -137,14 +137,14 @@
 *Being temples of God by holy baptism, O holy ones, ye received together a holy end in the divine house, and were taken up unto the heavenly temple.*
 *Theotokion:*
 *That God might unite with those on high those who through transgression had slipped into a great pit, He took up His abode in thy womb, O all-undefiled one, and became flesh.*
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 === LEAF p369 ===
 *Abiding in the depths of the sea, Jonah prayed to come forth and still the storm; and I, wounded by the arrow of the tormentor, sing unto Christ, the Destroyer of evils, that Thou mayest come quickly unto my slothfulness.*[^630]
 *Troparia:*
 *He Who was from the beginning with God, God the Word, now confirms that which was of old weak, having seen to preserve the nature that is like unto us, whereby revealing Himself free from passions by a second communion.*
 *For our sake He comes from the loins of Abraham, to raise up as sons those who have fallen darkly into the gloom of transgressions, bowed down to the earth; He Who abides in light, and through condescension was well-pleased to dwell now in a manger for the salvation of mankind.*
-*Another [Canon of the Martyrs]. Heirmos:*
+*Another [Canon of the Martyrs]. Irmos:*
 *Emulating the Prophet Jonah, I cry aloud: Deliver my life from corruption, O Good One, and save me, O Savior of the world, who cry: Glory to Thee!*
 *Troparia:*
 *Thou wast the chief of the sacred people, and hast sent them before in joy unto heaven, having suffered, O glorious hieromartyr Anthimus.*[^631]
@@ -156,7 +156,7 @@
 *Today the Virgin gives birth to Him Who is transcendent in essence, and the earth offers a cave to the Unapproachable One; angels with shepherds give glory, and Magi journey with a star: for our sake is born a young Child, the pre-eternal God.*[^632]
 *Ikos:*
 *Bethlehem has opened Eden: come, let us behold; we have found delight in secret: come, let us receive the things of paradise within the cave! There the unwatered root has appeared, budding forth forgiveness; there has been found the undug well, of which David of old longed to drink. There the Virgin, having brought forth an Infant, straightway quenched the thirst of Adam and David. Therefore let us go unto Him where He is born: a young Child, the pre-eternal God!*
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The youths caught in heart by love scorned the ungodly raging tyrant's blasphemous talk; to whom the great fire yielded, while they said unto the Blessed One: Blessed art Thou unto the ages!*
 
 === LEAF p370 ===
@@ -165,7 +165,7 @@
 *The all-consuming furnace furiously burned the servants, but with fear saved the youths, being stoked sevenfold; whom the flame crowned without grudging, as the Lord granted them dew for their piety's sake.*
 *O Helper of men, Christ, having an ineffable incarnation, an enigma to Thine adversary, Thou didst put him to shame; bearing the riches of deification, having now taken form; for the hope whereof we came down from on high into the nether darkness.*
 *Thou hast mightily cast down sin, which was evilly and unrestrainedly exalted, raging ungodly from the corruption of the world, which it formerly drew down; and today Thou deliverest from snares, being willingly incarnate, O Benefactor.*
-*Another [Canon of the Martyrs]. Heirmos:*
+*Another [Canon of the Martyrs]. Irmos:*
 *When Thy children were in the furnace, O Savior, the fire touched them not neither distressed them; then the three, as with one mouth, sang and blessed, saying: Blessed is the God of our fathers!*
 *Troparia:*
 *Beholding the one thing that abides there, O blessed ones, by divine power, like the three divine youths in Babylon, ye were shown superior to the fire, enlightened by divine light.*
@@ -173,7 +173,7 @@
 *The enlightenment of the knowledge of Christ standing within your souls in all piety, ye truly passed through the dark cloud of godlessness, O sufferers, and entered into eternal light.*
 *Theotokion:*
 *Higher than the heavens wast thou shown to be, having born the Master and God of all; Whom cease not fervently to beseech, O all-holy pure one, to save those who in warm faith hymn thee.*
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The youths burning in the Old Covenant prefigured the unconsumed womb of the Maiden that brought forth supernaturally, being sealed; both accomplishing one single wonder, grace stirs up the people to song.*[^633]
 *Troparion:*
 *Having escaped the ruin of seeking to become gods through deception, all creation unceasingly sings in youthful manner with trembling of the poured-forth Word, offering unceasing praise...*

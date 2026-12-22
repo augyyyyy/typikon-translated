@@ -9,7 +9,7 @@
 
 *Kontakion of the Archangels, Tone 2:* Archangels of God, ministers of divine glory, leaders of the Angels and guides of the bodiless [powers]: ask that which is profitable for us, and great mercy, as archangels of the bodiless hosts!
 
-*Ode 7. Heirmos:*[^259] Thee, O Mother of God, we faithful perceive as a noetic furnace; for as He saved the three youths, the Exalted and Renovating One was wholly contained in thy womb, the God of our fathers Who is praised and exceeding glorious!
+*Ode 7. Irmos:*[^259] Thee, O Mother of God, we faithful perceive as a noetic furnace; for as He saved the three youths, the Exalted and Renovating One was wholly contained in thy womb, the God of our fathers Who is praised and exceeding glorious!
 
 *Troparion:* As of old Daniel tamed the lions by fasting, and armed himself with good deeds: imitate him, O my soul, for the roaring one seeks ever to devour me as a lion; and falling down before God, pray that He may make him of none effect!
 
@@ -18,7 +18,7 @@
 === LEAF p222 ===
 *Theotokion:* In accordance with the law, nature is renewed in thee; for beyond the laws of the flesh thou, O immaculate one, didst bear the Lawgiver, Who established deliverance for all who cry: Blessed art Thou, O God of our fathers!
 
-*Another Heirmos, to the Bodiless Powers, the same:*[^260] Being the unoriginate Light, O Master, Thou didst shine forth as Light from the Father; Thou hast established the angelic hosts, who receive the unwaning radiance as mirrors, praising: Blessed art Thou, O God of our fathers!
+*Another Irmos, to the Bodiless Powers, the same:*[^260] Being the unoriginate Light, O Master, Thou didst shine forth as Light from the Father; Thou hast established the angelic hosts, who receive the unwaning radiance as mirrors, praising: Blessed art Thou, O God of our fathers!
 
 *Troparion:* Neither tongue nor mind, O Master, can recount Thy wonders and God-befitting deed; for Thou hast adorned beyond measure the beauty of the heavenly hosts, praised by the fathers!
 
@@ -26,7 +26,7 @@
 
 *Theotokion:* In the flesh from thee, O holy one, the Son, Who is before the ages from the Father without mother, came for our sake in our image, Whom the bodiless hosts serve unceasingly, as [One] praised: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:* In the furnace the children of Israel, as in a crucible, by the beauty of piety shone purer than gold, saying: Bless the Lord, all ye works of the Lord, hymn and exalt Him above all forever!
+*Ode 8. Irmos:* In the furnace the children of Israel, as in a crucible, by the beauty of piety shone purer than gold, saying: Bless the Lord, all ye works of the Lord, hymn and exalt Him above all forever!
 
 *Troparion:* O Christ my Deliverer, Merciful One, deliver me who am held fast by the mist of sin and all passions, as I hymn Thee: Bless the Lord, all ye works of the Lord, hymn and exalt Him above all!
 
@@ -35,7 +35,7 @@
 === LEAF p223 ===
 *Theotokion:* Desiring to save the world, having proclaimed Christ unto thee, that thou shouldest be the Mother of Him Who made all things, Whom we hymn, O all-pure one, praising and exalting Him above all!
 
-*Another Heirmos, to the Bodiless Powers [Tone 1]:*[^261] The angelic hosts hymn Thee, as the Source of all good brings forth secondary lights by divine power without corruption, who receive the transcendent light, singing: Bless the Lord, all ye works of the Lord!
+*Another Irmos, to the Bodiless Powers [Tone 1]:*[^261] The angelic hosts hymn Thee, as the Source of all good brings forth secondary lights by divine power without corruption, who receive the transcendent light, singing: Bless the Lord, all ye works of the Lord!
 
 *Troparion:* The pre-eternal Mind and Creator, having super-essentially established the transcendent minds, drawing near unto Himself, is hymned: Bless the Lord, all ye works of the Lord!
 
@@ -47,7 +47,7 @@
 
 *Troparion:* The angelic hosts hymn Thee, and the human race glorifies Thee, sacred servants, souls of the righteous, as Creator and Lord, throughout all ages!
 
-*Ode 9. Heirmos:* The burning bush revealed unconsumed the image of thy pure childbearing; and now we pray thee to quench the furnace of tribulations raging against us, that we may unceasingly magnify thee, O Mother of God!
+*Ode 9. Irmos:* The burning bush revealed unconsumed the image of thy pure childbearing; and now we pray thee to quench the furnace of tribulations raging against us, that we may unceasingly magnify thee, O Mother of God!
 
 *Troparion:* As the Canaanite woman I cry unto Thee: have mercy on me! For I have a soul that suffers distress from demonic assaults, and foolishly commits unrighteousness, not fearing Thy fear, O longsuffering Lord!
 
@@ -58,7 +58,7 @@
 
 *Theotokion:* Thou bearest, O Lady, Him Who bears all things, and dost nurse Him Who gives food to all; great and awesome beyond understanding is thy mystery, O ark of the honorable sanctuary, Virgin Mother of God: therefore in faith we bless thee!
 
-*Another Heirmos, the same [to the Bodiless Powers]:*[^262] Partakers of ineffable glory Thou hast made the bodiless minds, O Savior; and now, O Good One, preserve Thy people who with love run unto Thee, O Merciful One: and Thee, O Savior, we magnify!
+*Another Irmos, the same [to the Bodiless Powers]:*[^262] Partakers of ineffable glory Thou hast made the bodiless minds, O Savior; and now, O Good One, preserve Thy people who with love run unto Thee, O Merciful One: and Thee, O Savior, we magnify!
 
 *Troparion:* Praising this with joy, instill in Thy church, O Master, the heavenly sweetness and beauty, and quietly grant good order, that we may unceasingly magnify Thee, O Savior!
 

@@ -5,7 +5,7 @@ Holding the sixth week of the Fast, let us offer unto Christ a prefestal hymn, p
 *Glory, the same again. Both now, Theotokion:*
 Having stretched forth thy divine hands, wherewith thou didst bear the Creator, O All-Holy Virgin, incarnate in His Divinity, pray that we may be delivered from temptations, passions, and tribulations, who praise thee with love, crying aloud unto thee: Glory to Him Who dwelt within thee! Glory to Him Who came forth from thee! Glory to Him Who delivered us by thy Childbirth!
 
-*Triodion, Tone 1. Ode 1. Heirmos: "A song of victory:"*[^1170]
+*Triodion, Tone 1. Ode 1. Irmos: "A song of victory:"*[^1170]
 *Troparion:*
 Let us put to death the passions by abstinence, and let us bring the spirit to life by divine deeds, that with a pure mind we may behold the precious Passion of Christ!
 
@@ -16,7 +16,7 @@ I have fasted from all good deeds, and have taken my fill of transgressions, O L
 *Theotokion:*
 O All-Pure Mistress, who didst bear the all-compassionate God: save and have compassion upon me who am condemned in condemnation, cast down by my deeds!
 
-*Another [Canon], Tone 1. Heirmos: "Unto God Who helped:"*
+*Another [Canon], Tone 1. Irmos: "Unto God Who helped:"*
 Appropriately keeping the Forefeast of the Flower-bearing feast brightly today, O ye faithful, let us be accounted worthy to behold the life-bearing Passion!
 
 Christ advances and comes unto Jerusalem as King, sitting upon the foal of an ass, to subdue the irrationality of the Gentiles beneath the yoke of the Father!
@@ -31,10 +31,10 @@ Most glorious things were spoken concerning thee everywhere, for in the flesh th
 Behold, Christ comes unto the village of Bethphage; rejoice, O Bethany, homeland of Lazarus, for unto thee shall He show a great wonder, raising Lazarus from the dead!
 
 === LEAF p422 ===
-*Heirmos:*
+*Irmos:*
 Unto God Who helped Moses in Egypt, and thereby drowned Pharaoh with his whole army, let us sing a song of victory, for He hath been glorified!
 
-*Ode 8. Heirmos: "Whom the Angels and all the hosts tremble before:"*
+*Ode 8. Irmos: "Whom the Angels and all the hosts tremble before:"*
 I, the wretched one, have grown rich in unfruitful thoughts; I have defiled my soul with unlawful pleasures, and the darkness of despair surrounds me; shine upon me, O my God, the radiance of repentance!
 
 Even as of old Thou didst enlighten the man blind from birth, enlighten my soul, O Merciful One, which sees not Thy light, but is buried in the darkness of grievous forgetfulness and worldly cares!
@@ -44,7 +44,7 @@ Having fasted, Elijah opened the heavens and watered the thirsty earth with show
 *Theotokion:*
 As a living vine, thou didst blossom forth for us the ripe Cluster, O Pure Virgin, gushing forth for us the wine of forgiveness, which drives away the drunkenness of sin!
 
-*Another [Canon]. Heirmos: "A song we bring unto Thee:"*[^1171]
+*Another [Canon]. Irmos: "A song we bring unto Thee:"*[^1171]
 The threshold of the quickening of Lazarus has opened; for Christ comes to raise the dead one as from sleep, to conquer death by life!
 
 Great is thy praise, O Bethany! For thou wast accounted worthy to receive the Creator as a guest, crying aloud: Bless the Lord, all ye works of the Lord!
@@ -60,10 +60,10 @@ With the Angel we address unto thee the "Rejoice," for thou didst raise up the J
 A song we bring unto Thee, for Thou art borne upon a foal, Who in the highest mountest upon the Cherubim, that Thou mayest subdue all men, O Christ, unto Thy dominion!
 
 *We praise, we bless, and we worship the Lord:*
-*Heirmos:*
+*Irmos:*
 A song we bring unto Thee of the bodiless ones, as the Children in the furnace, and singing we say: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos: "The Life-receiving Spring:"*
+*Ode 9. Irmos: "The Life-receiving Spring:"*
 I have been put to death by many transgressions of negligence, and I am held fast in the tomb, having the stone of despair lying upon me; breaking it asunder by Thy mercy, O Christ, even as Thou didst raise Lazarus of old, now raise me up!
 
 === LEAF p423 ===
@@ -74,7 +74,7 @@ Let us love the fast that slays the passions, and let us diligently attend unto 
 *Theotokion:*
 The divine treasure of virginity, the only restoration of our forebears, the spring that gushes forth the abyss of tender-heartedness, the beauty of Jacob, the Theotokos, through whom we are saved, let us hymn in song!
 
-*Another [Canon]. Heirmos: "Thee, the door seen by Ezekiel:"*
+*Another [Canon]. Irmos: "Thee, the door seen by Ezekiel:"*
 Today the sickness of Lazarus is made known unto Christ as He walks on the other side of the Jordan; and as the Foreknower He says: This sickness is not now unto death!
 
 Make ready, O Bethany; adorn thy divine entrances, expand thy thresholds; for behold, the Master comes with the Apostles, quickening His sheep!
@@ -88,7 +88,7 @@ Thee Who wast timelessly begotten of the Father, and ineffably born in time of t
 *Glory to Thee, our God, glory to Thee.*
 With branches of well-doing and bearing palms of purity, let us all make ready to meet Christ as our God, as He comes unto Jerusalem!
 
-*Heirmos:*
+*Irmos:*
 Thee, the door seen by Ezekiel the prophet, through which no one passed except God alone, O Virgin Theotokos, do we honor with hymns!
 
 *It is truly meet: And the Exaposteilarion of the Tone.*
@@ -194,7 +194,7 @@ Yesterday and today is the sickness of Lazarus, for his kinswomen make this know
 O All-Holy Mother of God, rampart of Christians, deliver thy people as is thy wont, who earnestly cry unto thee; withstand the vile and haughty thoughts, that we may cry unto thee: Rejoice, O Ever-Virgin!
 
 *Canon of the Menaion, and the Triodion of Master Joseph. And the biblical ode is recited.*[^1179]
-*Ode 2, Tone 6. Heirmos:*
+*Ode 2, Tone 6. Irmos:*
 See, see, that I am God, Who rained down manna, and gushed forth water from the rock of old in the wilderness for My people, by My right hand alone and by My strength!
 
 *Troparion:*
@@ -209,7 +209,7 @@ Fasting of old sharpened the Children in Babylon to be stronger than the fire; t
 "Rejoice!" we cry unto thee who didst bear the Joy, O Virgin Theotokos, full of grace: pray unto God Whom thou didst bear, that they who ever praise thee may be delivered from tribulations and corruption!
 
 *Another [Canon], of Master Theodore:*
-*Tone 5. Heirmos: "See, see:"*
+*Tone 5. Irmos: "See, see:"*
 See, see, that I am God, walking on the other side of the Jordan, hearing that Lazarus is sick, and saying: He shall not die, but this is for My glory!
 
 Enveloped in lamentation, the sisters of Lazarus make known his affliction unto Thee, the Knower of all; but Thou abidest a little while, that Thou mayest raise up a wonder, and show fearful things unto Thy disciples!
@@ -223,10 +223,10 @@ Who would not marvel, beholding the Creator in thee, O Virgin, Who restored fall
 *Glory to Thee, our God, glory to Thee.*
 Now adorn thyself with joy, O Bethany, having made a receptacle for the King of all, for He comes unto thee to show Lazarus once more running from corruption into life!
 
-*Heirmos:*
+*Irmos:*
 See, see, that I am God, clothed in flesh of Mine own will, that I might save Adam from deceit, who fell into transgression through the serpent!
 
-*Ode 8. Heirmos: "From the flame didst Thou make dew gush forth for the venerable ones:"*
+*Ode 8. Irmos: "From the flame didst Thou make dew gush forth for the venerable ones:"*
 I contemplate the multitude of my transgressions, and wounded by the sting of conscience, I, the wretched one, cry out as in a flame: Have mercy upon me, O Word of God, in Thy compassion!
 
 Having despised the virtues of Lazarus, I envied the disposition of the unmerciful rich man: O tender-hearted God, have compassion upon me who have become impoverished, that I may glorify Thee unto all ages!
@@ -236,7 +236,7 @@ Held fast by sickness of soul, and about to die through despair, I have need of 
 *Theotokion:*
 O All-Holy Virgin, save me; be an aid unto my weakness, who didst bear the Mercy of the Father, Whom we supremely exalt unto all ages!
 
-*Another [Canon]. Heirmos: "Thy venerable children:"*
+*Another [Canon]. Irmos: "Thy venerable children:"*
 Rejoice, O Bethany, homeland of Lazarus: for Christ, coming unto thee, shall accomplish a great deed, having quickened Lazarus!
 
 === LEAF p430 ===
@@ -253,10 +253,10 @@ We all hymn thine ineffable Childbirth, O Pure One, and honoring Him as God, all
 Preparing branches of virtues to meet Christ, now we cry: Bless the Lord, all ye works of the Lord!
 
 *We praise, we bless, and we worship the Lord:*
-*Heirmos:*
+*Irmos:*
 Thy venerable children in the furnace, chanting, said, O Christ: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos: "It is not possible for men to see God:"*[^1180]
+*Ode 9. Irmos: "It is not possible for men to see God:"*[^1180]
 Of old the bitter eating grievously drove the first-created man out of paradise, and bound him in the snares of death: fast, O my soul, flee imitation, flee the enjoyment of grievous lust!
 
 I consider Thy judgment seat, and the unquenchable flame, O most righteous Judge, and I condemn myself before the judgment; for I am dismayed and tremble, having transgressed against Thee immeasurably, as no other man on earth; therefore I pray Thee: Have compassion upon me!
@@ -266,7 +266,7 @@ Let us wash away the darkness of the passions by enlightening prayers, and beari
 *Theotokion:*
 From thee, O Virgin full of the grace of God, unto them that are held fast in the night of passions, Christ the Giver of light and peace shone forth, loosing the transgression of the curse, and manifestly granting us deliverance!
 
-*Another [Canon]. Heirmos: "Rejoice, O Isaiah:"*
+*Another [Canon]. Irmos: "Rejoice, O Isaiah:"*
 Now prepare the things of the dead and of the tomb, O wise Lazarus; for having departed from this life, being about to die tomorrow, behold the tomb wherein thou shalt dwell: yet Christ shall quicken thee again, raising thee up on the fourth day!
 
 Rejoice, O Bethany, for Christ comes unto thee, working a great and fearful wonder; having bound death, He shall in every way, as God, raise up dead Lazarus, who magnifies the Creator!

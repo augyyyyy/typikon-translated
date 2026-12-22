@@ -24,7 +24,7 @@ Going unto Thy tomb, O Savior, the Myrrh-bearing women were perplexed in mind wi
 *...into sin and inherited the curse, should be the first to see the Resurrection and hear "Rejoice!", having first heard: "In sorrows shalt thou bring forth children."*  
 *They were called Myrrh-bearers because, as Friday was preceding Pascha, and that Friday was great before the Sabbath, Joseph and Nicodemus hastened to bury the Lord's Body: although they anointed Him with ointments according to the Jewish custom, yet not as was fitting; for they applied only aloes and myrrh, and wrapping Him in a shroud, committed Him to the tomb. Therefore, having fervent love toward Christ as disciples, these women bought costly ointments and came by night, partly out of fear of the Jews, and partly because it was the custom to weep and anoint Him early, and then to supply what had been cut short by time. When they came, they saw various appearances: two Angels shining inside the tomb, and another sitting upon the stone; after these things they saw Christ and worshipped Him. But Mary Magdalene, supposing Him to be the gardener, questioned Him concerning His very Body. Many indeed were the Myrrh-bearing women, but the Evangelists, having made mention of the notable ones, omitted the others. These were: First of all, Mary Magdalene, from whom Christ cast out seven demons; who after the Ascension of Christ came to Rome, and as by a novel word brought Pilate and the high priest unto death, having reported concerning Christ the Savior unto Tiberius. Afterward she died in Ephesus, and was buried by John the Theologian; and by Leo the Most Wise was translated to the City of Constantine. The second was Salome, who is the daughter of Joseph [the Betrothed][^576] (for so he named his own, who was his daughter); she had Zebedee for her husband, of whom were born John the Evangelist and James. For Joseph begat four sons of the male sex: James called the Less, and Joses, Simeon, and Jude; and three daughters: Esther, Tamar, and Salome the wife of Zebedee. So that when thou hearest in the Gospel of Mary the mother of James the Less and of Joses, do not suppose her to be the Mother of God, for the Mother of God was accounted as mother of the children of Joseph; so that it came about that John the Evangelist was a nephew unto Christ, as the son of His sister. The third of the Myrrh-bearers is Joanna, wife of Chuza, who was overseer and steward of the house of King Herod. The fourth and fifth were Martha and Mary, sisters of Lazarus. The sixth was Mary of Cleopas. The seventh was Susanna; and there were many others, as the divine Scripture relates, who ministered unto Christ and His disciples from their possessions.*  
 *Because these women proclaimed the Resurrection, and recounted many appearances for the confirmation and assurance of the true Resurrection of Christ, after Thomas the Church of Christ received them also to celebrate, as having first seen Christ risen from the dead, and having announced unto all the saving proclamation, and having lived well the life according to Christ, and as was fitting for women taught by Christ: by their prayers, O Christ God, have mercy on us, now and ever, and unto ages of ages. Amen.*  
-*Ode 7. Heirmos: The Children in the furnace... with their Troparia and Theotokia (see fol. 133).[^577] After these, these customary Heirmoi:*  
+*Ode 7. Irmos: The Children in the furnace... with their Troparia and Theotokia (see fol. 133).[^577] After these, these customary Irmoi:*  
 *Troparion:* Befitting the highest, the Children in the furnace danced, crying aloud: Blessed art Thou, O God, for in truth and in judgment hast Thou brought all these things upon us because of our sins, O Thou Who art exceedingly praised and glorified unto all ages!  
 *Troparion:* As the Lover of mankind, desiring to save all whom Thou didst create from delusion, Thou didst deign to be nailed upon the Cross, that by Thy sufferings Thou mightest renew in Thy flesh the buried image, O Savior, and casting down hades, mightest raise the dead together with Thyself!  
 *Troparion:* Lifted up upon the Cross, Thou didst summon all unto Thyself, O Merciful One, even as Thou didst promise beforehand, O Good One; for truly didst Thou deign to suffer all these things for our sins: therefore didst Thou open the gates of paradise unto the robber, O Savior!  
@@ -38,7 +38,7 @@ Going unto Thy tomb, O Savior, the Myrrh-bearing women were perplexed in mind wi
 *Troparion:* Why do ye watch Him as a dead man? Why did ye place seals upon the stone, O Jews? With fear do ye guard against theft: behold, truly the tomb was sealed; how then did He arise, if Christ were not God? Let those who arose and were seen of many convince you! *Glory:*  
 *Trinity Troparion:* Glorifying the Son and the Holy Spirit with the Father, crying with unceasing voices: O Holy Trinity, one and unique, have mercy and save us; O Unity in three Persons, O Father, have mercy on us, O God exceedingly praised unto all ages! *Both now: Theotokion:*  
 *Theotokion:* In thy womb, O most pure one, how didst thou contain the Child before Whom the angelic powers tremble as God, except as He willed, as He was pleased, desiring to save all from Adam, and delivering Adam from the curse of that bitter eating of many kinds?  
-*Ode 8. Heirmos: Unto Him Who of old in the bush on Mount Sinai prefigured unto Moses the Virgin's wonder, sing ye, bless, and pre-exalt Him unto all ages!*  
+*Ode 8. Irmos: Unto Him Who of old in the bush on Mount Sinai prefigured unto Moses the Virgin's wonder, sing ye, bless, and pre-exalt Him unto all ages!*  
 *Troparion:* The rays of the sun hid themselves through fear of Christ's sufferings, and the dead arose, and the mountains were bowed down, and the earth shook, and hades was laid bare.  
 *Troparion:* Being in the furnace of old, the thrice-blessed Children, lifting up their hands, prefigured, O Good One, Thy most pure Cross, wherewith Thou didst overthrow the enemy's power, O Christ!  
 *Troparion:* O blind Jews, deceivers and transgressors of the law, who believed not in Christ's Resurrection as though it were false: what did ye not see faithfully, that Christ is risen, having raised the dead?  
@@ -55,8 +55,8 @@ Going unto Thy tomb, O Savior, the Myrrh-bearing women were perplexed in mind wi
 === LEAF p244 ===
 *On the Third Sunday after Pascha:*  
 *Katavasia: We praise, we bless, we worship the Lord.*  
-*Heirmos: This chosen and holy day... More honorable: is not sung.*  
-*Ode 9. Heirmos: Her that conceived in her womb in the flesh beyond nature the Word Who shone forth agelessly from the Father, in songs unceasingly let us the faithful magnify!*  
+*Irmos: This chosen and holy day... More honorable: is not sung.*  
+*Ode 9. Irmos: Her that conceived in her womb in the flesh beyond nature the Word Who shone forth agelessly from the Father, in songs unceasingly let us the faithful magnify!*  
 *Troparion:* Having recognized Thee as God upon the Cross, Thou didst make the robber an heir of the spiritual paradise, as he cried: Remember me, O almighty Savior!  
 *Troparion:* For our sake wast Thou buffeted and spat upon, O Jesus, by the lawless, Who didst inscribe the tablets of the Law on Sinai for Thy servant Moses.  
 *Troparion:* With vinegar and gall, O Savior, wast Thou given to drink for our sake, that Thou mightest give us Thy Body and precious Blood for the food and drink of everlasting life.  
@@ -69,7 +69,7 @@ Going unto Thy tomb, O Savior, the Myrrh-bearing women were perplexed in mind wi
 *Troparion:* Let us the faithful praise the marvelous Joseph, together with Nicodemus and the faithful Myrrh-bearing women, who cry: Truly the Lord is risen! *Glory:*  
 *Trinity Troparion:* Unoriginate art Thou, O Father; uncreated art Thou, O Son; co-enthroned art Thou, O Holy Spirit: one name, three in essence, and three in Persons, O one true God! *Both now: Theotokion:*  
 *Theotokion:* Let Jesse be glad, and let David dance: for behold, the Virgin, the branch sprung from God, hath budded forth the ever-living Flower, Christ!  
-*Instead of "It is truly meet", Heirmos: Katavasia: Shine, shine... Then: Holy is the Lord our God, in Tone 2.*  
+*Instead of "It is truly meet", Irmos: Katavasia: Shine, shine... Then: Holy is the Lord our God, in Tone 2.*  
 *Exapostilarion of Pascha: Having fallen asleep in the flesh... once.*  
 *Another Exapostilarion, of the Myrrh-bearing Women:*  
 Give ear, ye women, unto the voice of joy: having trampled down the tormentor hades, I have raised the world from corruption; run ye, tell the good tidings unto My friends; for I desire to illumine My creation with joy from whence sorrow came. *Twice.*  
@@ -137,7 +137,7 @@ As the waves of the sea my transgressions war against me, and as a ship in the d
 Being the fountain of compassion, vouchsafe mercy unto us, O Theotokos; look upon a people that hath sinned; show forth as always thy power: for hoping in thee, we cry unto thee "Rejoice!", as of old did Gabriel, supreme commander of the bodiless powers.  
 *After the Second Stichology, Sessional Hymn, Tone 2, Podoben: "Seeking the highest" (Вы́шнихъ и҆щя̀):*  
 Bringing spices warmly unto the tomb, O Savior, the women were gladdened in soul by the radiance of the Angels, and proclaimed Thee as God of all, and cried unto the disciples: Truly the Life of all is risen from the tomb! *Glory... Both now... That same hymn.*  
-*Then: Having beheld the Resurrection of Christ: Psalm 50. Canon of the Feast with the Heirmoi on 8, and of the Menaion on 4. Kontakion of the Feast, and the Exapostilarion.*  
+*Then: Having beheld the Resurrection of Christ: Psalm 50. Canon of the Feast with the Irmoi on 8, and of the Menaion on 4. Kontakion of the Feast, and the Exapostilarion.*  
 *At the Praises, Stichera on 4, Tone 2:*  
 Let every breath and every creature praise Thee, O Lord, for by the Cross Thou didst abolish death, that Thou mightest show unto the people Thy Resurrection from the dead, as Thou alone art the Lover of mankind! *Twice.*  
 Pondering my mortal and grievous deeds, I flee unto Thy compassions, imitating the Publican, and the Harlot with her tears, and the Prodigal Son: therefore falling down before Thee in prayer before Thou judgest me, spare me, O God, and have mercy on me!  
@@ -154,7 +154,7 @@ O marvelous and holy Pascha! Illumine us, O Christ! Come, let us all be enlighte
 The women poured out myrrh with tears upon Thy tomb, and their mouths were filled with joy when they said: The Lord is risen!  
 *Then, Troparion of the Feast: The noble Joseph: Glory: When Thou didst descend: Both now: Unto the Myrrh-bearing women: Litany, and Dismissal. First Hour, and the customary procession into the narthex.*  
 *On Monday, at the Beatitudes, the Triodion [Triodes], bearing the acrostic: "Adei tade Ioseph" ("Joseph sings these things"). Sung by Joseph [the Hymnographer]:*[^581]  
-*Tone 2. Ode 1. Heirmos: Come, ye people... Blessed are the poor in spirit, for theirs is the kingdom of heaven:*  
+*Tone 2. Ode 1. Irmos: Come, ye people... Blessed are the poor in spirit, for theirs is the kingdom of heaven:*  
 *Troparion [A]:* Hanging upon the Cross willingly, O Christ, Thou didst destroy the strong kingdom of hades...
 
 === LEAF p248 ===
@@ -166,7 +166,7 @@ The women poured out myrrh with tears upon Thy tomb, and their mouths were fille
 *Troparion [E]:* In a new tomb of old did righteous Joseph lay Thee, Who by Thy Resurrection didst renew the corrupted nature of mankind, O Giver of life!  
 *Verse: Blessed are they that hunger and thirst after righteousness, for they shall be filled:*  
 *Theotokion [I]:* Thou didst see Christ, O Lady graced of God, risen from the dead as the Sun of righteousness; pray Him to enlighten the hearts of all who hymn thee!  
-*Ode 8. Heirmos: Into the fiery furnace... Verse: Blessed are the merciful, for they shall obtain mercy:*  
+*Ode 8. Irmos: Into the fiery furnace... Verse: Blessed are the merciful, for they shall obtain mercy:*  
 *Troparion [T]:* Glorify the Lord Who was lifted up upon the Cross and buried in the flesh willingly, and Who shattered the iron gates and bars of hades, and arose on the third day in glory!  
 *Verse: Blessed are the pure in heart, for they shall see God:*  
 *Troparion [A]:* Let heaven rejoice, let earth be glad with mankind: Christ is risen, and hath appeared unto His disciples, dwelling among them and filling their hearts with gladness!  
@@ -175,7 +175,7 @@ The women poured out myrrh with tears upon Thy tomb, and their mouths were fille
 *Verse: Blessed are they that are persecuted for righteousness' sake, for theirs is the kingdom of heaven:*  
 *Troparion [E]:* We glorify the one God in three Hypostases, in one single essence, the Father, the Word, and the divine right Spirit, crying: Sing unto the Lord, and pre-exalt Him unto all ages! *Both now: Theotokion:*  
 *Theotokion [I]:* With sacred voices let us hymn the Mother of God, as she who is truly holier than the highest ranks on high, and who by divine power guides mankind unto the choirs above the world!  
-*Ode 9. Heirmos: Him Who from God was God the Word... Blessed are ye when men shall revile you:*  
+*Ode 9. Irmos: Him Who from God was God the Word... Blessed are ye when men shall revile you:*  
 *Troparion [O]:* O Jewish wrath! How unjustly do they condemn to death upon the Tree Christ, the Son of the one Father, Who by His divine authority breathes life into the dead who are in hades; Whom the divine choirs harmoniously hymn!  
 *Rejoice and be exceeding glad, for great is your reward in heaven:*  
 *Troparion [S]:* While the seals were lying unbroken, Thou didst arise from the tomb, O Christ, the Resurrection of all; and Thou didst appear unto the disciples, opening their lips, and crying: Go ye into the world, proclaiming My glory! *Glory:*  
@@ -228,12 +228,12 @@ The multitude of Angels is amazed, seeing thee, O Joseph, burying Christ; the wo
 *Glory... Both now... Tone 4: With fear the women came (see fol. 142).[^585]*  
 *Then: First Hour, and the Dismissal.*  
 *On Tuesday, at the Beatitudes, the Triodion [Triodes], bearing the acrostic: "Christe, soson me" ("O Christ, save me"):*[^586]  
-*Tone 2. Ode 2. Heirmos: Give ear, O ye people...*  
+*Tone 2. Ode 2. Irmos: Give ear, O ye people...*  
 *Troparion [Ch]:* Having fashioned man with Thine own hands, Thou didst nail Thy hands upon the Tree, O Almighty One, delivering us from the enemy's hands!  
 *Troparion [R]:* Having destroyed the dark prison of hades, O Christ, Thou didst take the prisoners whom it possessed, and as Mighty One didst raise Thyself!  
 *Troparion [I]:* Seeing Thee, O Christ, arisen from the tomb on the third day, the Apostles worshipped Thee, and proclaimed Thy rising everywhere!  
 *Troparion [S]:* Groaning and shedding tears, the divine women reached the holy tomb, but were instructed by the Resurrection of Christ!  
 *Theotokion [T]:* Thou didst receive the Sustainer of all, O all-immaculate one, Who abolished the gates of hades, and arose as He said on the third day!  
-*Ode 8. Heirmos: Unto Him Who in the bush unto Moses...*  
+*Ode 8. Irmos: Unto Him Who in the bush unto Moses...*  
 *Troparion [E]:* Lifted up upon the Cross, Thou didst reconcile the world, and laid in the tomb, O Savior, Thou didst raise those sleeping in the tombs, who glorify Thy great power!  
 *Troparion [S]:* Descending among the dead, Thou didst put hades to death, and didst shatter the gates of death and its bars, and by Thy might didst lead forth the bound, unto the salvation of the faithful!

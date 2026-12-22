@@ -10,7 +10,7 @@ A dweller of the wilderness, and in the body an angel, and a wonderworker wast t
 *At Matins, both Canons of the Octoechos, and the Canon of the Saint on 6.*
 *Its acrostic: "I praise Macarius, excellent among the fasters." By Theophanes, Tone 4.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The choir of Israel, with unwetted steps passing through the Red Sea and the watery depth, and beholding the enemy captains and horsemen submerged therein, sang with joy: Let us sing unto our God, for He hath been glorified![^2070]
 
 *Troparion:*
@@ -29,7 +29,7 @@ Thou didst forsake all beautiful things, having loved, O father, the unending be
 Having conceived in thy womb, O pure one, the timeless Son of the unoriginate Father Who for the sake of us men became flesh, in the fullness of time thou didst give Him birth, knowing not a man; unto Whom also rejoicing we sing: Let us sing unto our God, for gloriously hath He been glorified![^2075]
 
 === LEAF p302 ===
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The bow of the mighty hath grown weak, and the feeble have girded themselves with strength; therefore my heart is established in the Lord.[^2076]
 
 *Troparion:*
@@ -59,7 +59,7 @@ Direct us onto the way of repentance, who have ever turned aside unto pathless e
 *Stavrotheotokion:*
 The undefiled Ewe-lamb, beholding the Lamb and Shepherd hanging dead upon the Tree, weeping said, crying aloud maternally: "How shall I endure Thy condescension which is beyond speech, O my Son, and Thy voluntary sufferings, O all-good God?"[^2085]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 He Who sits in glory upon the throne of the Godhead, Jesus the most divine, came upon a swift cloud, and by His incorrupt hand saved those who cry: Glory to Thy power, O Christ![^2086]
 
 *Troparion:*
@@ -80,7 +80,7 @@ From youth chastity, in old age understanding, and throughout all thy life patie
 *Theotokion:*
 Thou didst give life unto slain men, O all-immaculate one, and didst raise up those fallen into corruption, having given birth unto the Giver of life Who delivers those who cry: Glory to Thy power, O Christ![^2091]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Send down Thy light unto us, O Lord, and loose us from the gloom of transgressions, O Good One, granting Thy peace.[^2092]
 
 *Troparion:*
@@ -95,7 +95,7 @@ Thou didst adorn the three-part nature of the soul, O venerable one, and setting
 *Theotokion:*
 The good and all-pure one gave birth unto God, Who gives as law purity unto all, and proclaims the holiness of piety unto those upon earth.[^2096]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Prefiguring the three-day burial, the Prophet Jonah cried aloud, praying in the sea-monster: Deliver me from corruption, O Jesus, King of powers![^2097]
 
 *Troparion:*
@@ -120,7 +120,7 @@ Having finished a blessed life in thy living, together with the choirs of martyr
 *Ikos:*
 Having become truly a close disciple of the God-bearing Antony, O father, like wax thou didst portray his virtue and sufferings in truth. Therefore, as unto Elijah a double portion, so unto thee as another Elisha was given the grace of wonders, and having obtained the apprehension of the truth of foreknowledge, the record of thy life was set forth in all the world, raising up those who sleep in the abyss of perdition. Therefore we honor thee.[^2103]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thou Who didst save Thy Abrahamic youths in the fire, and didst slay the Chaldeans whom justice caught unexpectedly: O supremely praised Lord God of our fathers, blessed art Thou![^2104]
 
 *Troparion:*
@@ -135,7 +135,7 @@ Having made radiant thy soul with the splendors of virtues, becoming fair in bea
 *Theotokion:*
 Calling us who were captive unto that which we were in the beginning, having dwelt within thy womb, He became incarnate, the Lord God of our fathers, the Lover of mankind, Who is blessed.[^2108]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Offspring of the Mother of God saved the pious youths in the furnace. What was then prefigured, now being fulfilled, raises up the whole universe to sing unto Thee: Bless the Lord, all ye works, and exalt Him above all unto all ages![^2109]
 
 *Troparion:*
@@ -156,7 +156,7 @@ Thou didst ascend, O father, upon the ladder extended unto heaven, upon which th
 *Theotokion:*
 We sing of thee, O full of grace, for thou didst give birth unto God incarnate for us; therefore we all name thee Mother of God, the God-receiving table, the beauty of Jacob, crying aloud: Bless the Lord, all ye works, and exalt Him above all unto all ages![^2114]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Eve indeed brought in the curse through the sickness of disobedience; but thou, O Virgin Mother of God, through the bud of thy bearing in the womb, didst blossom forth blessing unto the world; therefore we all magnify thee.[^2115]
 
 *Troparion:*

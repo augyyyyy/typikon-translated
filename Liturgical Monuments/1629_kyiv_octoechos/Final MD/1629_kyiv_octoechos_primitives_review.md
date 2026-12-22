@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **For Pastoral and Liturgical Review by Father Paul**
-> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1629 Kyiv-Pechersk Octoechos (`5` recurring Psalm *Stichoi*, `28` distinct *Podoben* / *Automelon* models invoked `42` times across Tones 1–8, and `64` attested Canon *Heirmoi* across Tones 1–8).
+> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1629 Kyiv-Pechersk Octoechos (`5` recurring Psalm *Stichoi*, `28` distinct *Podoben* / *Automelon* models invoked `42` times across Tones 1–8, and `64` attested Canon *Irmoi* across Tones 1–8).
 > Any revision made to a canonical English rendering in `data/liturgical_primitives_registry.json` will automatically propagate across every service in the codex via a single re-compile.
 
 ---
@@ -58,9 +58,9 @@
 
 ---
 
-## 3. Sunday Canon Heirmoi (Attested 8-Tone Cycle: Tones 1–8, Odes 1, 3–9)
+## 3. Sunday Canon Irmoi (Attested 8-Tone Cycle: Tones 1–8, Odes 1, 3–9)
 
-### Tone 1 Canon Heirmoi
+### Tone 1 Canon Irmoi
 
 | Ode | Locus | 1629 Church Slavonic Incipit | 1629 Kyiv-Pechersk Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -73,20 +73,20 @@
 | Ode 8 | `p10 (f. 8r)` | *Пѣ́снь, и҃. Ірмо́съ. Чу́до преесте́стве́нно росода́вца. Ма́нїемъ бгодѣ́телн* | A miracle transcending nature was prefigured by the dew-bearing furnace...* By Thy beneficent nodding, O Lord of all, Tri-hypostatic and Almighty, Thou didst stretch out the heavens like a skin, and didst separate the depth of the earth by Thine all-powerful hand. Therefore strengthen Thy servants also in Thy love and faith, O Lover of mankind, that we may hymn Thee unto all ages. |
 | Ode 9 | `p11 (f. 9r)` | *Пѣ́снь, ѳ҃. Ірмо́съ. Ѡ́бразъ чⷭ҇таго рождества̀. Сп҃сѝ сп҃сителю тва́ри, че* | A type of the pure childbirth was shown by the burning bush...* Save, O Savior of creation, Thy honorable and rational servants from demonic assault and malice, O most holy, consubstantial Trinity; and ever preserve Thy flock unharmed by adversity. |
 
-### Tone 2 Canon Heirmoi
+### Tone 2 Canon Irmoi
 
 | Ode | Locus | 1629 Church Slavonic Incipit | 1629 Kyiv-Pechersk Octoechos Translation |
 | :---: | :---: | :--- | :--- |
-| Ode 1 | `p32 (f. 29v)` | *Тро́ическое и҆ є҆ди́но нача́льное є҆стество̀ , божества̀ , пѣ́ненно , воспо* | *Ode 1:* *Heirmos:* Of old, the all-armed power drowned the whole host of Pharaoh in the deep; and the Incarnate Word consumed all-wicked sin: the all-glorious Lord, for gloriously hath He been glorified.[^37] |
-| Ode 3 | `p33 (f. 30v)` | *На ка́мени мя вѣ́ры оу҆тверди́: а҆́лѳоткомъ* | *Ode 3:* *Heirmos:* Establish me upon the rock of faith... |
-| Ode 4 | `p33 (f. 31r)` | *Пою́ тя слꙋ́хомъ Гд̃и... разꙋмѣ́ти та́инъже* | *Ode 4:* *Heirmos:* Covered by the report... |
-| Ode 5 | `p34 (f. 31v)` | *Пѣ́снь , є҆҃ . І҆рмо́съ . Просвѣще́нїе . Ꙗ҆́кѡ всѧ́чески на всѧ̑ сꙋ́щїѧ тво* | *Ode 5:* *Heirmos:* Thou Who art the Enlightenment... |
-| Ode 6 | `p35 (f. 32v)` | *Въ бе́зднѣ грѣхо́внѣй ѡ҆держи́мъ, сотвори́телю мл҃ти* | *Ode 6:* *Heirmos:* Held fast in the abyss of sins... |
-| Ode 7 | `p35 (f. 33r)` | *Ѡ҆ тѣ́лѣ зла́тѣ на по́ли Деи́рѣ* | *Ode 7:* *Heirmos:* From the golden image... |
-| Ode 8 | `p36 (f. 33v)` | *В подо́біи зла́тѣ неразроши́: Присносꙋ́щнаа Тр(ои)це* | *Ode 8:* *Heirmos:* Of the image... |
-| Ode 9 | `p36 (f. 34r)` | *Безначална родитела* | *Ode 9:* *Heirmos:* Him Who before the sun... |
+| Ode 1 | `p32 (f. 29v)` | *Тро́ическое и҆ є҆ди́но нача́льное є҆стество̀ , божества̀ , пѣ́ненно , воспо* | *Ode 1:* *Irmos:* Of old, the all-armed power drowned the whole host of Pharaoh in the deep; and the Incarnate Word consumed all-wicked sin: the all-glorious Lord, for gloriously hath He been glorified.[^37] |
+| Ode 3 | `p33 (f. 30v)` | *На ка́мени мя вѣ́ры оу҆тверди́: а҆́лѳоткомъ* | *Ode 3:* *Irmos:* Establish me upon the rock of faith... |
+| Ode 4 | `p33 (f. 31r)` | *Пою́ тя слꙋ́хомъ Гд̃и... разꙋмѣ́ти та́инъже* | *Ode 4:* *Irmos:* Covered by the report... |
+| Ode 5 | `p34 (f. 31v)` | *Пѣ́снь , є҆҃ . І҆рмо́съ . Просвѣще́нїе . Ꙗ҆́кѡ всѧ́чески на всѧ̑ сꙋ́щїѧ тво* | *Ode 5:* *Irmos:* Thou Who art the Enlightenment... |
+| Ode 6 | `p35 (f. 32v)` | *Въ бе́зднѣ грѣхо́внѣй ѡ҆держи́мъ, сотвори́телю мл҃ти* | *Ode 6:* *Irmos:* Held fast in the abyss of sins... |
+| Ode 7 | `p35 (f. 33r)` | *Ѡ҆ тѣ́лѣ зла́тѣ на по́ли Деи́рѣ* | *Ode 7:* *Irmos:* From the golden image... |
+| Ode 8 | `p36 (f. 33v)` | *В подо́біи зла́тѣ неразроши́: Присносꙋ́щнаа Тр(ои)це* | *Ode 8:* *Irmos:* Of the image... |
+| Ode 9 | `p36 (f. 34r)` | *Безначална родитела* | *Ode 9:* *Irmos:* Him Who before the sun... |
 
-### Tone 3 Canon Heirmoi
+### Tone 3 Canon Irmoi
 
 | Ode | Locus | 1629 Church Slavonic Incipit | 1629 Kyiv-Pechersk Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -99,7 +99,7 @@
 | Ode 8 | `p68 (f. 65v)` | *пла́менеже неврежде́ни , бж҃твенꙋю пѣ́снь поѧ́хꙋ . бл҃гослови́те всѧ́каѧ дѣ* | United in the unstable fire, the youths who stood for piety, unharmed by the flame, sang the divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages. |
 | Ode 9 | `p69 (f. 67r)` | *на́гъ вовхо́дѣ , и҆ плотоно́сецъ ꙗ҆ви́сѧ вои҆схо́дѣ бг҃ъ , и҆ пребыва́етъ д* | A new wonder, and worthy of God! For through the shut virginal door manifestly passes the Lord, naked at His entry, and appearing as flesh-bearer at His exit is God, and the door remains shut: thee unceasingly, as Mother of God, do we magnify. |
 
-### Tone 4 Canon Heirmoi
+### Tone 4 Canon Irmoi
 
 | Ode | Locus | 1629 Church Slavonic Incipit | 1629 Kyiv-Pechersk Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -112,7 +112,7 @@
 | Ode 8 | `p82 (f. 79v)` | *Свѣ́те є҆ди́нственный и҆ трисїѧ́нный, сꙋ́ щество безнача́лное, доброто̀ нед* | Spreading out his hands, Daniel:* O Light unique and thrice-radiant, unoriginate Essence, unfathomable Beauty: take up Thine abode in my soul, and show me forth as a luminous and pure temple of Thy Godhead, as I cry aloud: Bless the Lord, all ye works of the Lord; hymn and exalt Him above all unto all ages![^85] |
 | Ode 9 | `p82 (f. 80r)` | *Пѣ́снь ѳ҃, І҆рмо́съ . Всѧ́къ земноро́дный . Всѐ ктебѣ̀ дви́жꙋ срⷭ҇це моѐ* | Let every earthborn mortal:* Unto Thee I direct all my heart and mind, and all love of both soul and body, unto my Creator and Deliverer, O Sovereign Three-Sun Light; and I cry unto Thee: Save me Thy servant from tribulations and all afflictions! |
 
-### Tone 5 Canon Heirmoi
+### Tone 5 Canon Irmoi
 
 | Ode | Locus | 1629 Church Slavonic Incipit | 1629 Kyiv-Pechersk Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -125,7 +125,7 @@
 | Ode 8 | `p107 (f. 104v)` | *Пѣ́снь, и҃ . І҆рмо́съ . Тебѣ̀ вседѣ́телю . Да є҆ди́наго ѿкры́еши дре́вле ꙗ҆* | "Unto Thee, Creator of all":* That Thou mightest clearly reveal of old the one Lord in threefold hypostasis, Thou didst appear, O my God, in human form unto Abraham, who hymned Thy unitary dominion.[^110] |
 | Ode 9 | `p107 (f. 105r)` | *Пѣ́снь, ѳ҃ . І҆рмо́съ . И҆са́їа ликꙋ́й дв҃аа бо . Гл҃ти чл҃чтїи по достоѧ́н* | "Rejoice, O Isaiah, for the Virgin...":* Human tongues cannot hymn Thee worthily, O Divine Unity; yet as much as we are able, daring through faith, O Divine and Co-enthroned Trinity, we offer glory and praise unto Thy dominion! |
 
-### Tone 6 Canon Heirmoi
+### Tone 6 Canon Irmoi
 
 | Ode | Locus | 1629 Church Slavonic Incipit | 1629 Kyiv-Pechersk Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -138,7 +138,7 @@
 | Ode 8 | `p132 (f. 129v)` | *Пѣ́снь и҆́ , І҆рмо́съ . И҆спла́мене ст҃ымъ . [Инициал 'О'] Ѡ҆чище́ні́е согр* | From the flame Thou didst pour dew upon the venerable ones...* O co-essential Trinity, Unity in three hypostases, grant me swift cleansing from sins and deliver me from manifold passions, that I, Thy servant, may fervently glorify Thee. |
 | Ode 9 | `p132 (f. 130r)` | *Пѣ́снь ѳ҃ . І҆рмо́съ . Бг҃а чл҃комъ неꙋдо́бъ ви́дѣти . [Инициал 'З'] Зрѣ́ти* | It is impossible for mankind to see God...* Unable to behold the beauty of Thy glory, O Master, the cherubic ranks cover themselves with wings, unceasingly crying unto Thee the thrice-holy hymn, glorifying the unique dominion of Thy Godhead in three hypostases. |
 
-### Tone 7 Canon Heirmoi
+### Tone 7 Canon Irmoi
 
 | Ode | Locus | 1629 Church Slavonic Incipit | 1629 Kyiv-Pechersk Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -151,7 +151,7 @@
 | Ode 8 | `p156 (f. 153v)` | **Пѣ́снь и҃, И҆рмо́съ. Неѡпа́лна ѻ҆гне́мъ.* Сл҃нце лꙋча́ми трїесїѧ́ннаго ѡ҆з* | Unconsumed by fire:* Vouchsafe the hearts of Thy cantors to be illumined with light-bestowing rays of the thrice-radiant Sun, and grant now unto all, as far as it is possible, ever to behold Thy beauty, O Unity Trinity, who with fitting faith warmly and gloriously hymn Thy majesty. |
 | Ode 9 | `p156 (f. 154r)` | *Свѣ́тъ бгонача́лный, ѿ чре́ва твое́го возсїѧ́вый бгома́ти прчтⷭ҇аѧ, ве́сь м* | Mother of God and Virgin:* To exalt and hymn Thee worthily, Whom the Seraphim unceasingly hymn in the highest, we earthen ones are unable to do; nevertheless, taking courage, we sing unto Thee as the Master of all, and we magnify the God Who loves mankind. [^160] |
 
-### Tone 8 Canon Heirmoi
+### Tone 8 Canon Irmoi
 
 | Ode | Locus | 1629 Church Slavonic Incipit | 1629 Kyiv-Pechersk Octoechos Translation |
 | :---: | :---: | :--- | :--- |

@@ -25,7 +25,7 @@ A dweller of the desert, and in the body an angel, and a wonderworker thou wast 
 
 *At Matins, both Canons of the Octoechos, and of the Saint on 6. A composition of Stephen, of which the acrostic is: Cyriacus, be an intercessor unto God. Tone 8.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Let us send up a song, O ye peoples, unto our marvelous God, Who freed Israel from bondage, singing a song of victory...
 
@@ -46,7 +46,7 @@ Thou didst show an equal zeal on earth unto the bodiless hosts, having subjected
 
 With hymns let us faithful praise the all-pure Mary, the graced Mother of God, the divine protection, the calm haven, the salvation of all the faithful.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 There is none holy as the Lord, and none righteous as our God, Whom all creation hymns: there is none righteous above Thee, O Lord.[^2243]
 
@@ -83,7 +83,7 @@ Having found thee a haven and a wall, a refuge and a hope, a protection and a wa
 
 By the Cross of thy Son, O woman graced of God, all the deception of idols was abolished, and the power of demons was trampled down: for this cause, as is our duty, we faithful ever hymn thee and bless thee, and truly confessing thee to be the Mother of God, we magnify thee.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my joy, Who didst not leave the Father's bosom, yet didst visit our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind![^2246]
 
@@ -105,7 +105,7 @@ As a disciple and imitator of the Master Christ, thou didst heal by prayer the a
 
 Thou art the praise of the faithful, O unwedded one, thou art the intercessor, thou art also the refuge of Christians, the rampart and haven; for unto thy Son thou bearest supplications, O all-immaculate one, and from dangers thou savest those who with faith and love honor thee and glorify thee as the Mother of God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Why hast Thou cast me away from Thy presence, O unwaning Light, and the alien darkness has covered me, the wretched one? But convert me, and unto the light of Thy commandments direct my paths, I pray Thee.[^2248]
 
@@ -123,7 +123,7 @@ Filled with light-bearing radiance and the prophetic gift, O venerable one, thy 
 
 With understanding the assembly of the prophets perceived thy mysteries: for the Master showed thee, O pure one, to be the door of salvation, and was incarnate of thee, O Virgin, the Sun of righteousness having shone upon those in darkness.[^2250]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Cleanse me, O Savior, for many are mine iniquities, and from the depth of evils lead me up, I pray Thee; for unto Thee have I cried, and give ear unto me, O God of my salvation![^2251]
 
@@ -148,7 +148,7 @@ Having divinely armed thyself with purity of soul, and grasping unceasing prayer
 
 How shall I, the wretched one, praise thy struggles, O venerable father? And how shall I pour forth a deep sea of tears? For in life thou didst excel, and didst attain the angelic choir. Truly by temperance thou didst mortify all passions, O wise one, and having enslaved the flesh, thou didst subject it unto the spirit; and having prayer as a sword, thou didst cast down the leader of darkness: pray unceasingly for us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Hebrew youths in the furnace boldly trampled upon the flame, and changed the fire into dew, crying: Blessed art Thou, O Lord God, unto ages![^2252]
 
@@ -173,7 +173,7 @@ Having joined contemplation unto action, thou didst preach the three-hypostatic 
 
 Extinguish the flame of my passions, and calm the storm of heresies, O Mother of God; for we Christians possess thee as our intercessor and helper, and we hymn thee in faith unto ages.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Having become victors over the tyrant and the flame by Thy grace, and cleaving exceedingly unto Thy commandments, the children cried: Bless the Lord, all ye works of the Lord![^2255]
 
@@ -193,7 +193,7 @@ Piously thou didst teach the single Essence of the Trinity, O father: in three S
 
 Thou wast shown to be the daughter of the fallen Adam, but the Mother of God Who renewed my nature, Whom all creation hymns as Lord, and exalts above all unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Every ear was struck with fear at the ineffable condescension of God: how the Most High willingly descended even unto flesh, having become man from the virginal womb; therefore, O all-pure Mother of God, we faithful magnify thee.
 
@@ -285,7 +285,7 @@ A sharer in the ways and a successor upon the thrones of the Apostles, thou dids
 
 *At Matins, both Canons of the Octoechos, and of the Saint on 6. Of which the acrostic is: I hymn thee, O martyr, the vigilant shepherd. Tone 4.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 O Thou Who wast born of the Virgin, drown, I pray Thee, the mighty captains, the three parts of the soul, in the depth of dispassion, that in the mortification of the body, as upon a timbrel, I may sing unto Thee a song of victory.[^2271]
 
@@ -304,7 +304,7 @@ Thou wast filled with the living waters of the Spirit, O blessed one, like a riv
 
 Strengthened, O pure one, by the Cross of Him Who was incarnate of thee, the women suffered steadfastly, and virgins following after thee were brought unto Him, radiant with the brightness of virginity and with the blood of martyrdom.[^2272]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 The barren Church of the Gentiles has given birth, and the assembly populous with children has grown weak; unto our marvelous God let us cry aloud: Holy art Thou, O Lord![^2273]
 

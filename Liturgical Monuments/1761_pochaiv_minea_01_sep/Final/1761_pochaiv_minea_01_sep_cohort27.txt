@@ -44,9 +44,9 @@ In the midst of Eden a tree sprouted death, but in the midst of all the earth a 
 
 *Glory, Both now, the same Tone.*
 
-*Canon of the Feast, with the Heirmos on 6, Tone 8.*
+*Canon of the Feast, with the Irmos on 6, Tone 8.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Tracing a cross with his rod, Moses divided the Red Sea in a straight line for Israel walking on foot [Exod. 14:21–22]; and striking it again crosswise, he united it over Pharaoh's chariots [Exod. 14:26–28], portraying an invincible weapon: therefore let us sing unto Christ our God, for He has been glorified![^1826]
 
 *Troparion:*
@@ -63,7 +63,7 @@ Heaven showed the victory of the Cross unto the ruler of piety and God-wise empe
 
 *Another Canon, of the Holy Eustathius, on 6. Whose acrostic is: "Praise unto him who is named after steadfastness." By Theophanes, Tone 4:*[^1830]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having traversed the watery deep of the Red Sea with unwetted feet [Exod. 14:21–22], ancient Israel conquered the might of Amalek in the wilderness by Moses' hands stretched forth in the form of a cross [Exod. 17:11–12].[^1831]
 
 *Troparion:*
@@ -78,7 +78,7 @@ Having been filled with highest wisdom, O martyr, instead of corruptible riches 
 *Theotokion:*
 Having found thee purer than all creation, O all-immaculate one, the Creator of all and God was pleased to become incarnate, having providently willed to fashion man anew in the flesh from thee.[^1835]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The rod is taken as an image of the mystery, for by its budding it designates the priest [Num. 17:1–8]; and for the Church that formerly was barren [Isa. 54:1; Gal. 4:27], the Tree of the Cross has now blossomed forth, unto dominion and foundation.[^1836]
 
 *Troparion:*
@@ -90,7 +90,7 @@ When the most pure side was pierced by the spear, water with blood flowed forth 
 === LEAF p264 ===
 ...and the dominion and foundation of kings.[^1838]
 
-*Another Heirmos:*
+*Another Irmos:*
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and my refuge and foundation [1 Sam. 2:2; LXX 1 Kings 2:2]![^1839]
 
 *Troparion:*
@@ -120,7 +120,7 @@ The precious Cross of the Savior, hidden in the earth, came forth, and fills the
 === LEAF p265 ===
 ...it proclaims to be exalted in deed, and bears the sceptre into the royal palaces. Therefore Helen cried unto her son: Stretch forth, O master, and receive with thy hands thy dominion and victories, O wise one, and teach the nations in grace to worship the Cross and the Passions of Christ![^1847]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation, I considered Thy works, and I glorified Thy divinity [Hab. 3:2].[^1848]
 
 *Troparion:*
@@ -135,7 +135,7 @@ The fourfold people sacredly encamped, advancing before the type of the tabernac
 *Troparion:*
 Marvelously stretched forth, the Cross emitted sun-like rays, and the heavens declared the glory of our God [Ps. 18:1; LXX Ps. 18:1].[^1852]
 
-*Another Heirmos:*
+*Another Irmos:*
 Beholding Thee lifted up upon the Cross, O Sun of righteousness, the Church stood in her station, worthily crying aloud: Glory to Thy power, O Lord [Hab. 3:11]![^1853]
 
 *Troparion:*
@@ -150,7 +150,7 @@ Guided by the Master's command, adorned with martyric blood, thou didst appear, 
 *Theotokion:*
 Without knowing wedlock thou didst give birth, O Virgin, and after childbirth thou didst appear still virgin again; therefore with unceasing voices we cry unto thee with unwavering faith: Rejoice, O Lady![^1857]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O thrice-blessed Tree whereon Christ was crucified, the King and Lord, through which he who deceived by a tree fell, himself deceived by Thee, when God was nailed in the flesh, Who grants peace unto our souls![^1858]
 
 *Troparion:*
@@ -165,7 +165,7 @@ The adverse powers of the nether regions are terrified of the Cross, the sign be
 *Troparion:*
 Having appeared with incorruptible rays unto the darkened nations who had wandered in deception, the divine Cross, shining forth the divine light, unites them unto Christ Who was nailed upon it, Who grants peace unto our souls.[^1861]
 
-*Another Heirmos:*
+*Another Irmos:*
 Thou, my Lord, hast come into the world as a light, a holy light turning from gloomy ignorance those who praise Thee in faith [John 12:46].[^1862]
 
 *Troparion:*
@@ -177,7 +177,7 @@ Who can hymn thy pains, O blessed Eustathius, which thou didst endure, being dep
 *Theotokion:*
 O Mother of God, heal the affliction of my soul, who didst give birth unto the all-good Word Who appeases all things.[^1865]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Stretching forth his palms in the form of a cross in the belly of the aquatic beast, Jonah clearly prefigured the saving Passion [Jon. 2:1–10]; therefore coming forth on the third day, he portrayed the transcendent Resurrection of Christ God Who was nailed in the flesh and illumined the world by His three-day Resurrection.[^1866]
 
 *Troparion:*
@@ -186,7 +186,7 @@ Bent down with age and weighed down by infirmity, Jacob straightened up by cross
 *Troparion:*
 Placing his palms crosswise upon the heads of the youths, divine Israel revealed that the older glory belonged to the people serving the law; therefore, though he seemed to be mistaken, he did not change the life-bearing image; for the newly established people of Christ God shall excel, they cried, being fortified by the Cross.[^1868]
 
-*Another Heirmos:*
+*Another Irmos:*
 I will sacrifice unto Thee with the voice of thanksgiving, O Lord, the Church cries aloud unto Thee, having been cleansed from the demonic blood by the blood which for mercy's sake flowed from Thy side [Jon. 2:9; John 19:34].[^1869]
 
 === LEAF p267 ===
@@ -205,7 +205,7 @@ Having manifestly imitated the Passions of Christ and zealously drunk His cup [M
 *Ikos:*
 Grant me a song, O my God, to hymn and tell now the struggles of Thy passion-bearer, O Lord, that I may decently praise the good Eustathius in his sufferings: who was always a victor in the enemy's battles, great in piety, and shone forth in the choir of martyrs; with whom the all-wise one unceasingly sings unto Thee with the angels, receiving divine remission from on high.[^1874]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The senseless command of the impious tormentor shook the people, breathing forth threats and God-hateful blasphemy [Dan. 3:1–28]; yet the beast-like fury and the consuming fire frightened not the three children; but when the dew-bearing Spirit blew against it, being in the midst of the fire they sang: O exceedingly praised God of our fathers and of us, blessed art Thou![^1875]
 
 *Troparion:*
@@ -220,7 +220,7 @@ Seeing future things, Israel embraced the top of Joseph's staff [Gen. 47:31; Heb
 === LEAF p268 ===
 ...revealing that the most glorious Cross should possess the dominion of the kingdom: for this is the victorious boast of kings and the light of those who cry with faith: O exceedingly praised God of our fathers and of us, blessed art Thou![^1878]
 
-*Another Heirmos:*
+*Another Irmos:*
 In the Persian furnace, the children of Abraham, inflamed by love of piety rather than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord [Dan. 3:52]![^1879]
 
 *Troparion:*
@@ -232,7 +232,7 @@ United by the law of love and of nature, O glorious martyrs, suffering ye showed
 *Theotokion:*
 Thou art truly higher than the heavenly divine powers, the only one from all ages: for thou didst ineffably give birth unto their Creator, O all-pure Lady Birthgiver of God.[^1882]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Bless God the Father, the Creator, ye children equal in number unto the Trinity; praise the Word Who descended and transformed the fire into dew; and exceedingly exalt the All-holy Spirit Who gives life unto all, unto the ages![^1883]
 
 *Troparion:*
@@ -244,7 +244,7 @@ Ye earthborn ministers of grace, with your hands sacredly exalt the Cross whereo
 *Troparion:*
 Rejoice, ye Christian faithful kings chosen by divine judgment; boast in the victorious weapon, having received the precious Cross from God: for therein the tribes that seek boldness in warfare shall be scattered unto the ages [Ps. 67:31; LXX Ps. 67:31].[^1886]
 
-*Another Heirmos:*
+*Another Irmos:*
 Stretching forth his hands, Daniel shut the mouths of the lions in the pit [Dan. 6:16–22]; and girded with virtue, the children, lovers of piety, quenched the power of the fire [Dan. 3:19–27], crying aloud: Bless the Lord, all ye works of the Lord [Song of the Three Children 1:35]![^1887]
 
 === LEAF p269 ===
@@ -260,7 +260,7 @@ Thou didst piously offer unto God the fruit of thy womb, O blessed Eustathius, a
 *Theotokion:*
 Thou wast a rod from the root of Jesse, O Virgin [Isa. 11:1], having blossomed forth the flower, the almighty Lord, Who fills us with sweet fragrance and grants His aroma unto all who cry: Bless the Lord, all ye works of the Lord![^1891]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Death, which came upon the race through eating of the tree, has been abolished today through the Cross [Gen. 3:6; Rom. 5:12]; for the ancestral curse upon the whole race has been loosed through the budding forth of the pure Mother of God, whom all the heavenly powers magnify![^1892]
 
 *Troparion:*
@@ -272,7 +272,7 @@ Those who were unceasingly plunged in the gloom of the forefather, O Lord, Thou 
 *Troparion:*
 That Thou mightest show unto the world the worshipful form of the Cross, O Lord, Thou didst portray it on the heavens as most glorious among all things, illumined with boundless light, an invincible panoply for the emperor: therefore all the heavenly powers magnify Thee.[^1895]
 
-*Another Heirmos:*
+*Another Irmos:*
 A cornerstone was cut out of thee without hands, O virgin mountain [Dan. 2:34, 45], even Christ, Who united the separated natures: therefore rejoicing, we magnify thee, O Birthgiver of God![^1896]
 
 *Troparion:*

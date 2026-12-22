@@ -46,7 +46,7 @@
 
 === LEAF p310 ===
 
-*...of the feast. Gradual Hymns [Anavathmoi]: 1st Antiphon of Tone 4. Prokeimenon, Tone 4: "The sea saw it and fled" [LXX Ps. 113:3]; Verse: "What ailed thee, O thou sea, that thou fleddest?" [LXX Ps. 113:5]. "Let every breath [praise the Lord]" [LXX Ps. 150:6]. Gospel from Mark [Mk. 1:9–11]. Psalm 50 [LXX Ps. 50:3]. Festal Sticheron. Canons: two, Tone 2: of Master Cosmas and of Master John; Heirmos twice, Troparia on 4, and again the Heirmos once, both choirs together.*  
+*...of the feast. Gradual Hymns [Anavathmoi]: 1st Antiphon of Tone 4. Prokeimenon, Tone 4: "The sea saw it and fled" [LXX Ps. 113:3]; Verse: "What ailed thee, O thou sea, that thou fleddest?" [LXX Ps. 113:5]. "Let every breath [praise the Lord]" [LXX Ps. 150:6]. Gospel from Mark [Mk. 1:9–11]. Psalm 50 [LXX Ps. 50:3]. Festal Sticheron. Canons: two, Tone 2: of Master Cosmas and of Master John; Irmos twice, Troparia on 4, and again the Irmos once, both choirs together.*  
 *After Ode 3, Hypakoe, Tone 8:*  
 *Hypakoe:*  
 *When by Thy manifestation Thou enlightenedst all things, then this salty sea of unbelief fled, and Jordan flowing downward turned back, exalting us unto heaven: keep us upon the height of Thy divine commandments, O Christ God, through the prayers of the Mother of God, and have mercy upon us!*  

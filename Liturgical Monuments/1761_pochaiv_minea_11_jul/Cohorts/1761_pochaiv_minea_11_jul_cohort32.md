@@ -11,7 +11,7 @@ The Cross, venerated today with piety, fills those who worship it with divine gr
 *Theotokion:*
 He Who was born of thee, O Birthgiver of God, delivered by the Wood of the Cross mankind that was driven out by the deceitful one, and exalted unto the knowledge of Himself those who piously glorify thee.
 
-*Ode 3 [of the Saint]. Heirmos:*
+*Ode 3 [of the Saint]. Irmos:*
 Having established me upon the rock of faith, Thou hast enlarged my mouth against my enemies; for my spirit was made glad when singing: There is none holy as our God, and none righteous above Thee, O Lord.[^636]
 
 *Troparion:*
@@ -32,7 +32,7 @@ Well-pleasing through good deeds,[^637] thou wast tried like gold in the furnace
 *Glory... Both now... of the Cross, Tone 4, Podoben: "Lifted up" (Вознесы́йсѧ):*
 Radiantly it is shown forth brighter than the sun; with the light of the Cross it enlightens all creation by its dawn. Therefore, O Lover of mankind, Savior of all things, enlighten our mind and senses for its sake; for we possess it as a weapon, an invincible victory unto the world.
 
-*Ode 4 [of the Cross]. Heirmos:*
+*Ode 4 [of the Cross]. Irmos:*
 
 === LEAF p312 ===
 *[Fol. 155r]*
@@ -53,7 +53,7 @@ The all-honorable and divine Cross, venerated with faith, pours forth spiritual 
 *Theotokion:*
 As Queen of all and our Sovereign Lady, we glorify thee with love, O most holy and pure one, having been enlightened by the passions of thy Son, and having known Him as the Benefactor of all; glory to His grace!
 
-*Ode 4 [of the Saint]. Heirmos:*
+*Ode 4 [of the Saint]. Irmos:*
 Thou didst come from the Virgin, not an intercessor, nor an angel, but Thyself, O Lord, incarnate, and hast saved all of me, a man; therefore I cry unto Thee: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -75,7 +75,7 @@ Sung by the hosts on high, thou didst give birth unto God Who truly became man; 
 *[Fol. 155v]*
 ...cease not to pray, O Ever-virgin!
 
-*Ode 5 [of the Cross]. Heirmos:*
+*Ode 5 [of the Cross]. Irmos:*
 Cause Thy radiant, ever-existing Light to shine forth upon us who early awake unto the judgments of Thy commandments, O Master, Lover of mankind, Christ our God.
 
 *Troparion:*
@@ -90,7 +90,7 @@ The golden-shining Cross of Christ, appearing unto us, grants gifts unto souls b
 *Theotokion:*
 Holding by faith the mighty weapon, the Cross of thy Son and our God, O Bride of God, we sing of thee as Queen of all, calling thee blessed.
 
-*Ode 5 [of the Saint]. Heirmos:*
+*Ode 5 [of the Saint]. Irmos:*
 Illumination of those lying in darkness, salvation of the despairing, O Christ my Savior: early in the morning I awake unto Thee, O King of peace; enlighten me with Thy radiance, for other than Thee I know no God.
 
 *Troparion:*
@@ -105,7 +105,7 @@ Good was thy boldness toward God, and good the desire which Thou hadst in thy he
 *Theotokion:*
 Ever entreat Him Who was incarnate of thee for our sake, O Virgin Mother, that those who piously call thee blessed may be delivered from perils, and from soul-destroying passions and griefs, and from the torment of the future flame.
 
-*Ode 6 [of the Cross]. Heirmos:*
+*Ode 6 [of the Cross]. Irmos:*
 Imitating the Prophet Jonah, I cry aloud: Deliver my life from corruption, O Good One, and save me, O Savior of the world, as I cry: Glory to Thee![^642]
 
 *Troparion:*
@@ -128,7 +128,7 @@ The Cross, which when prefigured divided the Red Sea,[^643] being now venerated,
 *Theotokion:*
 Thy Son and God, having ascended the Cross, drew us up from the earth unto heavenly life, who truly honor thee with love as His Mother.
 
-*Ode 6 [of the Saint]. Heirmos:*
+*Ode 6 [of the Saint]. Irmos:*
 Wallowing in the abyss of sins, I call upon the unsearchable abyss of Thy tender mercy: bring me up from corruption, O God!
 
 *Troparion:*
@@ -149,7 +149,7 @@ Desiring things on high, joining thyself unto the highest, and having wrought th
 *Ikos:*
 Thou didst show forth a twofold life through upright faith, O blessed one, well-pleasing God in both, O Eudocimus; therefore thou hast found the inheritance of the heavenly Kingdom, and now living with the saints, thou standest before the Master of all; and thy body thou didst preserve free from defilement, and hast left it intact unto those who honor thee with love; for having lived purely, O glorious one, thou didst well-please the Creator of all.
 
-*Ode 7 [of the Cross]. Heirmos:*
+*Ode 7 [of the Cross]. Irmos:*
 The fire touched not, nor afflicted Thy children in the furnace, O Savior. Then the three, as with one mouth, sang and blessed, saying: Blessed is the God of our fathers!
 
 *Troparion:*
@@ -168,7 +168,7 @@ Those who venerate the Cross with love are walled about by its power; they drive
 *Theotokion:*
 The Cross of Christ thy Son was given unto us as might and dominion against enemies through thy welcome and maternal boldness; by which, O Bride of God, we vanquish the assaults of the enemy.
 
-*Ode 7 [of the Saint]. Heirmos:*
+*Ode 7 [of the Saint]. Irmos:*
 The God-opposing decree of the lawless tyrant raised a high flame; but Christ spread out spiritual dew unto the pious youths:[^644] He Who is blessed and supremely glorified!
 
 *Troparion:*
@@ -183,7 +183,7 @@ Of the Kingdom on high, and of the City on high, the Paradise of God, the enjoym
 *Theotokion:*
 Ever entreat Him Whom thou didst bear, O Sovereign Lady, to deliver me from the bondage of passions and circumvention, and from the cruel despair that afflicts me, and from the grip of those who afflict me, O pure one, full of God's grace.
 
-*Ode 8 [of the Cross]. Heirmos:*
+*Ode 8 [of the Cross]. Irmos:*
 Him before Whom the angels and all the hosts tremble as Creator and Lord:[^645] sing, ye priests; glorify, ye children; bless, ye people, and exalt Him supremely unto all ages!
 
 *Troparion:*
@@ -202,7 +202,7 @@ The Cross which the prophets of old truly foretold should appear as Christ's foo
 *Theotokion:*
 Thy Son and Lord, O Virgin, Who by His Passion poured forth passionlessness unto earth-born men, through thee ever renews us who sing of thee with love, as Benefactor.
 
-*Ode 8 [of the Saint]. Heirmos:*
+*Ode 8 [of the Saint]. Irmos:*
 In the furnace of the children Thou didst prefigure of old Thy Mother, O Lord; and this image rescued from the fire those who entered without being burned:[^648] whom we sing, who was revealed through Thee unto the ends of the earth today, and exalt supremely unto all ages.
 
 *Troparion:*
@@ -220,7 +220,7 @@ Possessing a divine understanding, thou wast shown forth as a doer of the Master
 *Theotokion:*
 The Creator of Adam is fashioned from thy pure blood, and is nourished with milk, He Who nourishes every breath, O Virgin Birthgiver of God; therefore we glorify thee as Mother of God.
 
-*Ode 9 [of the Cross]. Heirmos:*
+*Ode 9 [of the Cross]. Irmos:*
 The light-bearing cloud, wherein the Master of all descended from heaven like rain upon the fleece,[^650] and was incarnate for our sake, becoming man, the Unoriginate: all of us magnify as the pure Mother of our God.
 
 *Troparion:*
@@ -240,7 +240,7 @@ Thou Who didst cleanse the Wood of Thy most holy Cross with Thy precious blood, 
 *Theotokion:*
 The grace that has shone forth brighter than the sun unto all drives away the clouds of perils and passions, O Virgin, and with the light of the knowledge of God enlightens those who glorify thee with love and unceasingly sing of thy Son as the Master of all.
 
-*Ode 9 [of the Saint]. Heirmos:*
+*Ode 9 [of the Saint]. Irmos:*
 The Son of the Unoriginate Father, God and Lord, incarnate of the Virgin has appeared unto us, to enlighten what was darkened, to gather together what was scattered; therefore we magnify the all-hymned Birthgiver of God.
 
 *Troparion:*

@@ -4,7 +4,7 @@
 *Katavasia:*
 "He Who saved the children that chanted praise in the fiery furnace, blessed is the God of our fathers!"
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 "Ye angelic choirs and human nature, the incarnate King and Creator of all: ye priests, sing praise; ye people, bless and highly exalt Him unto all the ages!"
 
 *Troparia:*
@@ -29,7 +29,7 @@ O all-pure Virgin Mother of God, ever entreat thy Son that He put me not to sham
 
 *(In the margin: As on the Octoechos, we do not sing.)*[^714]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 "For He that is mighty hath magnified thee [LXX Luke 1:49], O Virgin, having revealed thee pure after childbirth, as having borne without seed her own Creator: therefore we magnify thee as the Mother of God!"
 
 *Troparia:*
@@ -162,7 +162,7 @@ With the Heavenly Angels, with earthly men, in the voice of rejoicing let us cry
 *After the 2nd Kathisma, Sessional Hymn, Tone 5, Podoben: "The Word co-unoriginate" (Собезнача́льное Сло́во):*
 Before Thy Cross, O Compassionate One, and Thy Resurrection, as Thou wast journeying, the man blind from birth cried out warmly: "O Son of David, have mercy on me! Grant light unto mine eyes, that I may see Thee naked!" Having anointed his pupils with clay from spittle, O Word, Thou didst grant him much light! *Glory... both now and ever... the same.*
 
-*Having beheld the Resurrection of Christ... Psalm 50. And we sing the Canon of the Feast with the Heirmos on 8, and of the Menaion on 4. Kontakion and Exapostilarion of the Feast.*
+*Having beheld the Resurrection of Christ... Psalm 50. And we sing the Canon of the Feast with the Irmos on 8, and of the Menaion on 4. Kontakion and Exapostilarion of the Feast.*
 
 *At the Praises, Stichera on 4. Tone 5:*
 
@@ -202,7 +202,7 @@ O Lord, passing by of old along the way, Thou didst find a man blind from birth;
 
 *At the Beatitudes, the Tri-ode Canon, whose acrostic, or marginal verse, is: ΔΟΞΑ ΘΕΩ [Glory to God is due].[^721]*
 
-*Tone 5. Ode 4. Heirmos:*
+*Tone 5. Ode 4. Irmos:*
 "Let us sing unto the Lord Who wrought salvation..."
 
 *Troparia:*
@@ -216,7 +216,7 @@ Seeing the strange radiant appearance of the Angel, the Myrrh-bearing women perc
 *Theotokion of Ode 4:*
 Thou wast the dawn, O all-pure Virgin, of the Sun of righteousness, through Whom we were delivered from the darkness of ignorance!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 "The Creator of all creation..."
 
 *Troparia:*
@@ -232,7 +232,7 @@ Unto the all-holy Father, and the co-eternal Word, and the uncreated divine Spir
 *Both now and ever... Theotokion:*
 Deliver us from torture and eternal condemnation, O pure Mother of God, who hymn thee!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 "Thee, blessed among women..."
 
 *Troparia:*
@@ -302,7 +302,7 @@ O all-pure Mother of God, wall of Christians, deliver thy people as is thy custo
 *After the 2nd Kathisma, Sessional Hymn, Tone 5, Podoben: "The Word co-unoriginate" (Собезнача́льное Сло́во):*
 Having received his sight, the blind man is seen through spittle, the human forsaking of Him Who created of old, who from birth saw not the great sun: therefore he sends up thanksgiving unto God from his soul, beholding His image created according to likeness, the image of the Creator! *Glory... both now and ever... the same.*
 
-*We sing the Canon of the Feast with the Heirmos on 8, and of the Menaion on 4. Kontakion and Exapostilarion of the Feast.*
+*We sing the Canon of the Feast with the Irmos on 8, and of the Menaion on 4. Kontakion and Exapostilarion of the Feast.*
 
 *(Rubric note: If Key of Paschalion 8 (*И*) occurs, then here also the Forefeast of the Ascension is read. Behold.)*[^722]
 
@@ -340,7 +340,7 @@ Unto the height of light-bearing deeds ascended the blind man who was enlightene
 
 *At the Beatitudes, the Tri-ode Canon, the work of Joseph, whose acrostic or marginal verse is: ὙΜΝΩΔΙΑ ΙΩΣΗΦ [Hymnody of Joseph]: that is, The Song of Joseph.[^724]*
 
-*Tone 5. Ode 6. Heirmos:*
+*Tone 5. Ode 6. Irmos:*
 "See ye, see ye..."
 
 *Troparia:*
@@ -354,7 +354,7 @@ O unsetting Sun, Christ, Who wast buried and didst rise from the dead, enlighten
 *Theotokion of Ode 6:*
 I pray unto the Word incarnate from thee: have compassion, O Virgin Mother of God, that He may have compassion on us, the humble!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 "The Creator of all creation..."
 
 *Troparia:*
@@ -367,7 +367,7 @@ Glory to Thy glory, O most glorified Lord! For Thou wast laid in the tomb willin
 *Theotokion:*
 O Holy Lord, Who wast born of the pure Virgin, and crucified and buried willingly, and didst rise from the dead: by her supplications send down Thy mercy upon all!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 "Let us magnify Christ..."
 
 *Troparia:*
@@ -435,4 +435,4 @@ Thee, the incarnate Savior Christ, Who yet wast not separated from the heavens, 
 
 *At the Aposticha, Stichera of the Apostle with their verses. After these, the verses: "Let God arise..." and the rest; the Stichera of Pascha with their verses. Glory... of the Apostle. Both now and ever... of Pascha: "This is the day of Resurrection..." Then: "Christ is risen..." thrice. "Now lettest Thou Thy servant depart..." Trisagion; and after the Our Father: At the Troparia: Troparion of the Apostle, twice; and "O Virgin Mother of God," once. Reading of the Apostle, written by Prochorus his disciple.*
 
-*At Matins, at "God is the Lord," Troparion: "Christ is risen..." twice; Tone 5: "Unto the Word co-unoriginate..." Glory... of the Apostle. Both now and ever... Theotokion 4 of that tone. After the 1st Kathisma: Sessional Hymn of the Resurrection, and reading of the Feast. After the 2nd Kathisma: Sessional Hymn of the Blind Man, and reading. Then the Polyeleos, and the Sessional Hymns of the Apostle, all once. Glory... both now and ever... Theotokion 4 of that tone, and reading of the Apostle. Graduals: 1st Antiphon of Tone 4. Prokeimenon: "Let every breath praise the Lord..." and Gospel of the Apostle. "Having beheld the Resurrection of Christ..." thrice. Psalm 50. Sticheron of the Apostle. The Canon of Pascha with the Theotokia and Heirmoi on 6, and of the Apostle on 4, and of the Blind Man on 4. We sing at each Ode: Troparia of the Blind Man, 2; Glory... Trinity hymn; Both now and ever... Theotokion. Katavasia, Heirmos: "Unto God the Savior..." both choirs together. The Forefeast [of the Ascension] in the Canon is here omitted, and to sing it at Matins the rubric directs ahead to fol. 333[^728]. After Ode 3: Kontakion and Ikos of the Apostle. Then the Hypakoe of Pascha: "Anticipating the morning..." Glory... Sticheron of the Apostle. Both now and ever... of the Blind Man; and reading of the Apostle. After Ode 6: Kontakion and Ikos of Pascha. At Ode 9: The Magnifications are not sung. Exapostilarion: "Having fallen asleep in the flesh..." Glory... of the Apostle. Both now and ever... of the Blind Man. At the Praises, Stichera of the Apostle on 4. Then the verse: "Let God arise..." and the Stichera of Pascha with their verses. Glory...*
+*At Matins, at "God is the Lord," Troparion: "Christ is risen..." twice; Tone 5: "Unto the Word co-unoriginate..." Glory... of the Apostle. Both now and ever... Theotokion 4 of that tone. After the 1st Kathisma: Sessional Hymn of the Resurrection, and reading of the Feast. After the 2nd Kathisma: Sessional Hymn of the Blind Man, and reading. Then the Polyeleos, and the Sessional Hymns of the Apostle, all once. Glory... both now and ever... Theotokion 4 of that tone, and reading of the Apostle. Graduals: 1st Antiphon of Tone 4. Prokeimenon: "Let every breath praise the Lord..." and Gospel of the Apostle. "Having beheld the Resurrection of Christ..." thrice. Psalm 50. Sticheron of the Apostle. The Canon of Pascha with the Theotokia and Irmoi on 6, and of the Apostle on 4, and of the Blind Man on 4. We sing at each Ode: Troparia of the Blind Man, 2; Glory... Trinity hymn; Both now and ever... Theotokion. Katavasia, Irmos: "Unto God the Savior..." both choirs together. The Forefeast [of the Ascension] in the Canon is here omitted, and to sing it at Matins the rubric directs ahead to fol. 333[^728]. After Ode 3: Kontakion and Ikos of the Apostle. Then the Hypakoe of Pascha: "Anticipating the morning..." Glory... Sticheron of the Apostle. Both now and ever... of the Blind Man; and reading of the Apostle. After Ode 6: Kontakion and Ikos of Pascha. At Ode 9: The Magnifications are not sung. Exapostilarion: "Having fallen asleep in the flesh..." Glory... of the Apostle. Both now and ever... of the Blind Man. At the Praises, Stichera of the Apostle on 4. Then the verse: "Let God arise..." and the Stichera of Pascha with their verses. Glory...*

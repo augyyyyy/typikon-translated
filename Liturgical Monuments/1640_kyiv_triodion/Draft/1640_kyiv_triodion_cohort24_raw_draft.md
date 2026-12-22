@@ -18,7 +18,7 @@
 
 *On that same second day of the Fast, at Compline:*
 *According to custom: "O Heavenly King"; "O come, let us worship"; Psalm 69: "O God, give heed unto my help." We sing the Great Canon, Tone 6. Ode 1.*[^628]
-*Ode 1. Heirmos:* A helper and a protector [He became unto me for salvation; this is my God, and I will glorify Him; the God of my father, and I will exalt Him, for gloriously is He glorified! (Exod. 15:1–2)]
+*Ode 1. Irmos:* A helper and a protector [He became unto me for salvation; this is my God, and I will glorify Him; the God of my father, and I will exalt Him, for gloriously is He glorified! (Exod. 15:1–2)]
 
 *Troparion 1:* Surpassing the murder of Cain, by deliberate choice I have become a murderer of the conscience of my soul, having quickened the flesh and...
 
@@ -42,7 +42,7 @@
 *Both now... Theotokion:*
 *Theotokion:* O Mother of God, the hope and protectress of those who praise thee: take from me the heavy burden of sin, and as pure Sovereign Lady, accept me who repent!
 
-*Ode 2. Heirmos:* Give heed, O Heaven, and I will speak, and hymn Christ, Who came in the flesh from the Virgin! (Deut. 32:1)[^629]
+*Ode 2. Irmos:* Give heed, O Heaven, and I will speak, and hymn Christ, Who came in the flesh from the Virgin! (Deut. 32:1)[^629]
 
 *Troparion 1:* Sin stitched together coats of skins for me, having stripped me of the former God-woven raiment! (Gen. 3:21)
 
@@ -74,7 +74,7 @@
 *Both now... Theotokion:*
 *Theotokion:* O pure Virgin Mother of God, who alone art all-praised: pray fervently that we may be saved!
 
-*Ode 3. Heirmos:* Establish, O Lord, upon the rock of Thy commandments my wavering heart, for Thou alone art holy and righteous! (1 Kings [1 Sam.] 2:2)[^630]
+*Ode 3. Irmos:* Establish, O Lord, upon the rock of Thy commandments my wavering heart, for Thou alone art holy and righteous! (1 Kings [1 Sam.] 2:2)[^630]
 
 *Troparion 1:* In Thee, the Destroyer of death, I possess the Fountain of Life, and I cry aloud unto Thee from my heart before the end: "I have sinned; cleanse and save me!" (Ps. 35:10)
 
@@ -96,7 +96,7 @@
 *Both now... Theotokion:*
 *Theotokion:* In time, O Mother of God, without knowing man, thou didst bear the Son Who is timeless from the Father; a strange wonder, remaining a Virgin while nursing!
 
-*Ode 4. Heirmos:* The Prophet heard [of Thy coming, O Lord, and was afraid; that Thou wast about to be born of a Virgin and shown unto men, and he said: "I heard report of Thee, and was afraid: glory to Thy power, O Lord!"] (Hab. 3:2)[^631]
+*Ode 4. Irmos:* The Prophet heard [of Thy coming, O Lord, and was afraid; that Thou wast about to be born of a Virgin and shown unto men, and he said: "I heard report of Thee, and was afraid: glory to Thy power, O Lord!"] (Hab. 3:2)[^631]
 
 *Troparion 1:* Watch, O my soul, and play the man, even as of old the greatest among the Patriarchs, that thou mayest acquire action with knowledge, that thou mayest become a mind beholding God, and attain to the unwaning cloud in vision, and become a great merchant! (Gen. 28:10–22; 32:24–30)
 
@@ -118,7 +118,7 @@
 *Both now... Theotokion:*
 *Theotokion:* Both bearing and keeping virginity, thou remainest in both natures a Virgin: He Who was born renews the laws of nature, and the womb brings forth without travail; for where God so wills, the order of nature is overcome, for He does whatsoever He wills!
 
-*Ode 5. Heirmos:* Watching early out of the night, [O Lover of mankind, enlighten, I pray Thee, and guide even me; and teach me Thy commandments, O Savior!] (Isa. 26:9)[^633]
+*Ode 5. Irmos:* Watching early out of the night, [O Lover of mankind, enlighten, I pray Thee, and guide even me; and teach me Thy commandments, O Savior!] (Isa. 26:9)[^633]
 
 === LEAF p236 ===
 
@@ -140,7 +140,7 @@
 *Both now... Theotokion:*
 *Theotokion:* From thee did He clothe Himself in my clay, O incorrupt, unwedded Virgin Mother: God, Who created the ages, united human nature unto Himself!
 
-*Ode 6. Heirmos:* The waves of my transgressions, O Savior, returning as in the Red Sea, have suddenly overwhelmed me, even as once they overwhelmed the Egyptians and their captains! (Exod. 14:26–28)[^634]
+*Ode 6. Irmos:* The waves of my transgressions, O Savior, returning as in the Red Sea, have suddenly overwhelmed me, even as once they overwhelmed the Egyptians and their captains! (Exod. 14:26–28)[^634]
 
 *Troparion 1:* Thou hast acquired an unreasonable will, O soul, even as Israel of old; for instead of the divine manna, thou didst...
 
@@ -167,7 +167,7 @@
 *Tone 4, Podoben: "Hope of the world" (Оу҆пова́нїе мі́рꙋ):*[^635]
 *Sessional Hymn:* When I ponder the fearful day of Thy Coming and Thine unbribable judgment seat, O Christ, I am terrified, I fear and tremble, having a multitude of transgressions; but before the end, as Thou art a merciful God, turn and save me, through the prayers of her that bare Thee, O compassionate Savior, Who alone art the Lover of mankind!
 
-*Ode 7. Heirmos:* We have sinned and committed lawlessness, [and have dealt unrighteously before Thee; neither have we kept nor done as Thou hast commanded us; but deliver us not up unto the end, O God of the fathers!] (Dan. 9:5; Song of Three Youths 1:6–7)[^636]
+*Ode 7. Irmos:* We have sinned and committed lawlessness, [and have dealt unrighteously before Thee; neither have we kept nor done as Thou hast commanded us; but deliver us not up unto the end, O God of the fathers!] (Dan. 9:5; Song of Three Youths 1:6–7)[^636]
 
 *Troparion 1:* When the Ark was being carried upon a cart, and the ox turned aside, that Uzzah, merely touching it, experienced the wrath of God; but fleeing his presumption, O my soul, revere divine things with honor! (2 Kings [2 Sam.] 6:6–7; 1 Chron. 13:9–10)
 
@@ -191,7 +191,7 @@
 
 === LEAF p239 ===
 
-*Ode 8. Heirmos:* Him Whom the armies of the heavens glorify, [and before Whom the Cherubim and Seraphim tremble: every breath and creation, hymn, bless, and highly exalt unto all ages!] (Dan. 3:57–88)[^637]
+*Ode 8. Irmos:* Him Whom the armies of the heavens glorify, [and before Whom the Cherubim and Seraphim tremble: every breath and creation, hymn, bless, and highly exalt unto all ages!] (Dan. 3:57–88)[^637]
 
 *Troparion 1:* Having emulated Uzziah, O soul, thou hast acquired his leprosy doubly within thyself; for thou thinkest unfitting things and doest lawless deeds; abandon what thou hast, and run to repentance! (2 Chron. 26:16–21)
 
@@ -213,7 +213,7 @@
 
 === LEAF p240 ===
 
-*Ode 9. Heirmos:* Conception without seed, [ineffable childbirth; birth without a father of a Mother without husband: the birth of God renews natures. Therefore, all generations magnify thee in orthodox manner as Mother of God!][^638]
+*Ode 9. Irmos:* Conception without seed, [ineffable childbirth; birth without a father of a Mother without husband: the birth of God renews natures. Therefore, all generations magnify thee in orthodox manner as Mother of God!][^638]
 
 *Troparion 1:* Christ was tempted, the devil tempted Him, showing stones that they might become bread; he led Him up into a mountain to behold all the kingdoms of the world in an instant; fear the snare, O soul: be watchful, and pray to God at every hour! (Matt. 4:1–11; Luke 4:1–13)
 

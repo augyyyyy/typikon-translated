@@ -2,7 +2,7 @@
 [Fol. 20r]
 ...for thou didst give birth unto One of the Trinity, incarnate. Unto Whom, together with the Father and the Spirit, all we sing: Let every creature bless the Lord, and exalt Him unto all ages!
 
-*Another Heirmos:*
+*Another Irmos:*
 
 The Chaldean tormentor furiously kindled the furnace sevenfold for the godly; but seeing them saved by a higher power, he cried aloud unto the Creator and Deliverer: Ye children, bless; ye priests, sing praises; ye people, exalt Him unto all ages!
 
@@ -22,7 +22,7 @@ Without knowing wedlock thou didst give birth, remaining a Virgin, and by thy ma
 
 *Katavasia: The furnace moist with dew typified:*[^32]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Thou art all desire, all sweetness, O Word of God, Son of the Virgin, God of gods, O Lord, all-holy One of the saints: therefore with her that bare Thee, all we magnify Thee.
 
@@ -36,7 +36,7 @@ The Word of God was given as a rod of strength unto corruptible nature, in thy w
 
 Accept, O Master, Thy Mother as an intercessor praying for us, whom Thou wast well pleased to choose, and all things shall be filled with Thy goodness: that all we may magnify Thee as Benefactor.
 
-*Another Heirmos:*
+*Another Irmos:*
 
 Heaven was astonished at this, and the ends of the earth were amazed, that God was manifested in the flesh unto men, and thy womb became more spacious than the heavens: therefore the hierarchies of angels and men magnify thee, O Birthgiver of God.
 

@@ -151,7 +151,7 @@ On the evening of the Feast, whatever day it may be, instead of the Prokeimenon 
 4.    On Friday evening, Vespers is chanted according to the order of the Menaion, and at the conclusion the Paraklesis. Dismissal Troparion: **"Thou wast transfigured upon the mountain"** (*Μετεμορφώθης ἐν τῷ ὄρει*); the Priest: **"Have mercy on us, O God"** (*Ἐλέησον ἡμᾶς ὁ Θεός*), etc., and Dismissal.
 
 ------------------------------------------------------------------------
-[3] *Original Printed Footnote:* This has already become customary; but precision [akribeia] requires rather the Heirmos of the Ninth Ode: **"Thy childbearing was shown to be incorrupt"** (*Ὁ τόκος σου ἄφθορος ἐδείχθη*), because this is properly a Theotokion, and after "Especially" on all Feasts of the Lord, a Theotokion Heirmos is appointed...[^382]
+[3] *Original Printed Footnote:* This has already become customary; but precision [akribeia] requires rather the Irmos of the Ninth Ode: **"Thy childbearing was shown to be incorrupt"** (*Ὁ τόκος σου ἄφθορος ἐδείχθη*), because this is properly a Theotokion, and after "Especially" on all Feasts of the Lord, a Theotokion Irmos is appointed...[^382]
 
 === LEAF p647 ===
 

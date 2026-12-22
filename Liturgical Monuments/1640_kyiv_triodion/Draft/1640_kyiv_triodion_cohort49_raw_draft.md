@@ -5,7 +5,7 @@
 
 *Theotokion:* From thee He Who is rich in nature voluntarily clothed Himself in our poverty, O Virgin, and He Who is invisible and hymned by the heavenly choirs became visible unto us, renewing the shattered image by grace!
 
-*Another Heirmos: "Thee, the noetic" (Тебе мысленную):*[^1304]
+*Another Irmos: "Thee, the noetic" (Тебе мысленную):*[^1304]
 *Troparion:* Thee Who didst stretch out Thy hands upon the Cross, and didst join together the four corners [of the world], whereby we have found access unto the Father (Eph. 2:18): all of us magnify Thee, O Son of God!
 
 *Troparion:* Thee, O Christ, having crowned with thorns, the lawless men smote and crucified, for Whose sake all heavenly things bowed down: but we, having been saved, magnify Thee!
@@ -17,7 +17,7 @@
 *Glory to Thee, our God, glory to Thee.*
 *Troparion:* Thou art our light and holy configuration, the triumph of victory, O Cross of Christ: sweeten for us our abstinence, and vouchsafe us to venerate thee!
 
-*Heirmos:*
+*Irmos:*
 
 === LEAF p482 ===
 ...Thee, the noetic and living ladder upon which our God established Himself, through which we have found an entrance into heaven: we magnify with unceasing hymns! (Gen. 28:12–13).
@@ -110,7 +110,7 @@ But he knows not that the earthborn perish with her, and meet in the depth of Ha
 *After the dismissal, we enter the Trapeza, and we eat cooked food with oil, and we drink wine, for the sake of the Most Holy Theotokos, and because of the labor of the Vigil that is about to be. But fish we do not eat, whatsoever day it may be.*
 *At the 5th hour of the night we sing Great Compline.*
 *After the 1st Trisagion, the Troparion of the Feast. After the 2nd Trisagion, the Kontakion of the Feast. And after "Glory to God in the highest," we sing the Litiya, singing the Stichera of the Feast and the customary prayers. At the Aposticha, all for the Feast. At the Blessing of Loaves, the Troparion of the Feast, thrice; and the Reading for the Feast.*
-*AT MATINS. At "God is the Lord," the Troparion of the Feast, thrice; and we say 3 Kathismata. After the 1st Kathisma, the Sessional Hymns in the Triodion both; and we read for the Feast in the Gospel Commentary, whereof the beginning is: "The beautiful radiance of the Feast..." and so forth, in the Festive Homilies on Festive discourses. At the other Kathismata, Sessional Hymns of the Feast and the Reading for the Feast. After the Reading, tapers are given unto the brethren. Polyeleos, and the Magnification of the Feast. Sessional Hymn. Antiphon of the 4th Tone. Prokeimenon and Gospel of the Feast. Psalm 50. Sticheron of the Feast. Canon of the Feast: the Heirmoi twice, and the Troparia to 12. Katavasia of the Feast, both choirs together. And where there is a Triodion [Triode], there we sing the Feast with the Heirmos to 6, and the Triode to 8. Katavasia: Heirmos of the Triodion...*
+*AT MATINS. At "God is the Lord," the Troparion of the Feast, thrice; and we say 3 Kathismata. After the 1st Kathisma, the Sessional Hymns in the Triodion both; and we read for the Feast in the Gospel Commentary, whereof the beginning is: "The beautiful radiance of the Feast..." and so forth, in the Festive Homilies on Festive discourses. At the other Kathismata, Sessional Hymns of the Feast and the Reading for the Feast. After the Reading, tapers are given unto the brethren. Polyeleos, and the Magnification of the Feast. Sessional Hymn. Antiphon of the 4th Tone. Prokeimenon and Gospel of the Feast. Psalm 50. Sticheron of the Feast. Canon of the Feast: the Irmoi twice, and the Troparia to 12. Katavasia of the Feast, both choirs together. And where there is a Triodion [Triode], there we sing the Feast with the Irmos to 6, and the Triode to 8. Katavasia: Irmos of the Triodion...*
 
 === LEAF p488 ===
 *...both choirs together. After Ode 3, Sessional Hymn of the Feast. After Ode 6, Kontakion of the Feast. At Ode 9, the brethren again light tapers. "More honorable" we do not sing, but the Refrain of the Feast: "O earth, announce good tidings of great joy," by both choirs. Exapostilarion of the Feast, thrice. At the Praises, all for the Feast. At the Aposticha, the Idiomelon of the day, twice, without the Martyrikon. Glory... Both now... of the Feast. And at the end of Matins, prostrations, and the dismissal.*
@@ -142,7 +142,7 @@ Undeluded luminaries of the world, disciples of the Savior...
 *Theotokion:* Good hope of the world, O Virgin Mother of God: we urge forward thine only and dread protection; have compassion upon a distressed people; entreat the merciful God that our souls may be delivered from every threatening, O only blessed one!
 
 *Triode of Kyr Joseph, and the Biblical Canticle.*
-*Ode 4, Tone 6. Heirmos: "Christ is my power" (Христос моя сила):*[^1313]
+*Ode 4, Tone 6. Irmos: "Christ is my power" (Христос моя сила):*[^1313]
 *Troparion:* Fasting, tears, prayers, almsgiving, a tender-hearted disposition, an upright custom, purity of life: let us show forth these things, O faithful, that we may receive glory!
 
 *Troparion:* Shining luminaries upon the firmament of the honored Church, most radiantly were ye shown forth, O Apostles: therefore enlighten our hearts by the Divine Spirit!
@@ -152,7 +152,7 @@ Undeluded luminaries of the world, disciples of the Savior...
 
 *Theotokion:* O unquenchable lamp, all-radiant bridal chamber, higher than the Seraphim, cherubic chariot, O all-immaculate one: deliver me from grievous sins and afflictions!
 
-*Another Heirmos, of Kyr Theodore. The same Tone [Tone 6], Heirmos: "The Prophet heard" (Услыша пророк):*[^1314]
+*Another Irmos, of Kyr Theodore. The same Tone [Tone 6], Irmos: "The Prophet heard" (Услыша пророк):*[^1314]
 *Troparion:* Shown forth as luminaries of the divine epiphany, O Apostles of the Savior, ye dispersed the darkness of ignorance, and having made clear the Church, ye enlighten the universe with your fire-speaking teachings!
 
 *Troparion:* Having traversed the world, one indeed into one country, another into another, throughout the whole universe, ye gathered all men into one faith, O Apostles (Matt. 28:19; Mark 16:15; Rom. 10:18); and having attained heavenly things, ye dance with joy, unceasingly entreating Christ for the salvation of us all!
@@ -164,4 +164,4 @@ Undeluded luminaries of the world, disciples of the Savior...
 *Glory to Thee, our God, glory to Thee.*
 *Troparion:* Through your holy prayers, O Apostles of the Lord, may we be vouchsafed with pure lips and eyes to kiss the life-creating Cross, which lies before them that are in the world, being venerated!
 
-*Heirmos:*
+*Irmos:*

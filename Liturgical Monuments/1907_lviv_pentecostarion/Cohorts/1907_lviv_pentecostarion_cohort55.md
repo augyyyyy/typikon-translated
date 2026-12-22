@@ -19,7 +19,7 @@ Even as by three suns, let the Godhead be hymned by a single blending of light: 
 *Theotokion:*
 In concord we sing unto thee a virginal hymn, calling thee the Mountain of God, O Virgin, wherein the Word, having dwelt in the flesh, spiritually deified us unto Himself.[^2233]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Him Who was glorified on the holy mountain, and by fire in the bush revealed unto Moses the mystery of the Ever-Virgin: praise the Lord unto all ages.[^2234]
 
 *Troparion:*
@@ -43,9 +43,9 @@ As Monad in essence I hymn Thee; as Trinity in Persons I honor Thee, O Father, a
 Thou hast been shown forth as a sealed Fountain of living waters, O Virgin Theotokos: for having borne the Lord without a man, thou waterest the faithful with the water of immortality unto the ages.[^2240]
 
 *We praise, we bless, we worship the Lord, hymning and supreme exalting Him unto all ages.*  
-*Heirmos:* Him Who was glorified on the holy mountain...
+*Irmos:* Him Who was glorified on the holy mountain...
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 The Birthgiving of the Ever-Virgin, revealed on the mountain unto the Lawgiver in fire and the bush for the salvation of us, the faithful: with unceasing hymns we magnify.[^2241]
 
 *Troparion:*

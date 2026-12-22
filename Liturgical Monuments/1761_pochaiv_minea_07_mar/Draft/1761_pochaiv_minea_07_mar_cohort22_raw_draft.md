@@ -14,7 +14,7 @@ The god-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 
 *Theotokion:* From afar the grace of the Spirit prefigured thee with prophetic proclamations, naming thee a holy fertile mountain, a saving door, a most new scroll, O pure one, and the Ark.
 
-*Another Canon. Ode 7. Heirmos:* The fire touched not nor troubled Thy children in the furnace, O Savior. Then the three as with one mouth sang and blessed, saying: Blessed is the God of our fathers!
+*Another Canon. Ode 7. Irmos:* The fire touched not nor troubled Thy children in the furnace, O Savior. Then the three as with one mouth sang and blessed, saying: Blessed is the God of our fathers!
 
 *Troparion:* Thou didst minister as a priest, as with a coal of heavenly ascetical life; thou wast shown forth, O father, wholly the fragrance of Christ, and thou ever fillest the countenances of the faithful with sweet fragrance, working miracles beyond understanding.
 
@@ -30,7 +30,7 @@ The god-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 
 *Theotokion:* How dost thou nourish with milk the fatherless Son Who nourishes all breath, O pure Mother? How dost thou carry in thine arms Him Who holds all things? Thy wonder is beyond understanding. Therefore we ever sing thy greatness.
 
-*Ode 8. Heirmos:* The fiery furnace in Babylon of old divided its operation by the divine command, consuming the Chaldeans, but bedewing the faithful, who sing: Bless the Lord, all ye works of the Lord!
+*Ode 8. Irmos:* The fiery furnace in Babylon of old divided its operation by the divine command, consuming the Chaldeans, but bedewing the faithful, who sing: Bless the Lord, all ye works of the Lord!
 
 *Troparion:* Having forsaken the transitory glory of life, O father, and fleeting pleasure, thou hast received in the heavens the imperishable glory and food that passes not away, O all-wise one, with all who fear the Lord.
 
@@ -42,7 +42,7 @@ The god-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 
 *Theotokion:* Wash away from me the filth of passions and the mire of sin, O thou who art full of divine grace, and open the door of repentance unto me who have stumbled, and who am held fast in transgressions, O pure one, meeting with them and having provoked God to anger.
 
-*Another Canon. Ode 8. Heirmos:* Him of Whom the angels and all the heavenly hosts are afraid as Creator and Lord, praise, ye priests, glorify, ye children, bless, ye peoples, and supremely exalt Him unto all ages!
+*Another Canon. Ode 8. Irmos:* Him of Whom the angels and all the heavenly hosts are afraid as Creator and Lord, praise, ye priests, glorify, ye children, bless, ye peoples, and supremely exalt Him unto all ages!
 
 *Troparion:* Having accomplished thy venerable course in a venerable manner, O blessed one, thou hast been united with the venerable and with all the chosen. With them we honor thee, and bowing before the shrine of thy relics, O Stephen, divinely bearing father...
 
@@ -56,7 +56,7 @@ The god-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 
 *Theotokion:* The Bodiless One was divinely incarnate of thee; beseech Him, O all-pure one, to mortify the passions of my flesh, and to make alive my soul which is slain by sins.
 
-*Ode 9. Heirmos:* The Son of the unoriginate Parent, God and Lord, incarnate of the Virgin hath appeared unto us, to enlighten the darkened and to gather the dispersed; therefore the all-hymned Mother of God do we magnify.
+*Ode 9. Irmos:* The Son of the unoriginate Parent, God and Lord, incarnate of the Virgin hath appeared unto us, to enlighten the darkened and to gather the dispersed; therefore the all-hymned Mother of God do we magnify.
 
 *Troparion:* Thy tomb, pouring forth healings by the grace of the Spirit, dries up the showers of passions, drives away the spirits of delusion, and enlightens the hearts of all who faithfully call thee blessed, O venerable Hilarion.
 
@@ -68,7 +68,7 @@ The god-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 
 *Theotokion:* We bring unto thee the voice of Gabriel, rejoicing: Rejoice, we cry, O place of sanctification! Rejoice, O glory of the venerable and salvation of all the faithful, through whom we have been deified, O Mother of God, Ever-Virgin!
 
-*Another Canon. Ode 9. Heirmos:* The light-bearing cloud, upon which the Master of all descended from heaven like dew upon the fleece, and was incarnate for our sake, becoming man, the Unoriginate One: We all magnify her as the pure Mother of our God.
+*Another Canon. Ode 9. Irmos:* The light-bearing cloud, upon which the Master of all descended from heaven like dew upon the fleece, and was incarnate for our sake, becoming man, the Unoriginate One: We all magnify her as the pure Mother of our God.
 
 *Troparion:* Following in the steps of those who lived piously and venerably upon earth, O God-bearer...
 
@@ -104,7 +104,7 @@ The god-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 
 *Canon, whose acrostic is: "I honor Mark and Cyril the divinely blessed." A composition of Joseph. Tone 8.*
 
-*Ode 1. Heirmos:* That which was cut severed the uncut sea, and the sun beheld the land which it had never seen; the water drowned the cruel enemy, and Israel traversed the impassable path. And a hymn was sung: Let us sing unto the Lord, for He is gloriously glorified!
+*Ode 1. Irmos:* That which was cut severed the uncut sea, and the sun beheld the land which it had never seen; the water drowned the cruel enemy, and Israel traversed the impassable path. And a hymn was sung: Let us sing unto the Lord, for He is gloriously glorified!
 
 *Troparion:* Standing before God the King of all with the angels, O all-blessed martyrs, ask deliverance from transgressions for us who bless you with love, and who sing in praise: Let us sing unto the Lord, for He is gloriously glorified!
 
@@ -116,7 +116,7 @@ The god-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 
 === LEAF p216 ===
 **[Left Page — Fol. 107v]**
-*Ode 3. Heirmos:* Plant Thy fear, O Lord, in the hearts of Thy servants, and be Thou our confirmation, who call upon Thee in truth.
+*Ode 3. Irmos:* Plant Thy fear, O Lord, in the hearts of Thy servants, and be Thou our confirmation, who call upon Thee in truth.
 
 *Troparion:* Thou didst not offer honor unto dumb idols, O all-blessed one, but didst most stoutly endure manifold torments, O Mark of valiant wisdom.
 
@@ -132,7 +132,7 @@ The god-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 
 *Stavrotheotokion:* Beholding Thy Son lifted up upon the Tree, O all-pure one, torn in thy maternal heart, thou didst piteously cry aloud: Woe is me! How hast Thou set, O my timeless Light?
 
-*Ode 4. Heirmos:* From the overshadowing mountain, O Word, the Prophet prophetically foresaw Thee about to be incarnate of the only Mother of God, and with fear he glorified Thy power.
+*Ode 4. Irmos:* From the overshadowing mountain, O Word, the Prophet prophetically foresaw Thee about to be incarnate of the only Mother of God, and with fear he glorified Thy power.
 
 *Troparion:* Thy blood which poured out upon the earth, O divinely wise one, truly went up worthily unto the Savior, and it watered the souls of the pious, stirring them unto divine zeal.
 
@@ -148,7 +148,7 @@ The god-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 **[Right Page — Fol. 108r]**
 *...and lofty throne, and door, O Mother of God, through which He passed by an ineffable birth, calling us back from corruption.*
 
-*Ode 5. Heirmos:* From the night of ignorance, O Lord Who hast enlightened the ends of the earth with divine knowledge, illumine me in the morning of Thy love for mankind!
+*Ode 5. Irmos:* From the night of ignorance, O Lord Who hast enlightened the ends of the earth with divine knowledge, illumine me in the morning of Thy love for mankind!
 
 *Troparion:* Manifest luminaries, having become divine hieromartyrs, ye enlighten all by the divine splendors of the Spirit.
 
@@ -158,7 +158,7 @@ The god-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 
 *Theotokion:* By a strange childbirth thou didst give birth unto the King of all, O all-pure Mother of God, for the benefaction[^452] of creation.
 
-*Ode 6. Heirmos:* Jonah in the whale, O Lord, Thou didst settle alone; save me also, bound by the nets of the enemy, as Thou didst save him from corruption!
+*Ode 6. Irmos:* Jonah in the whale, O Lord, Thou didst settle alone; save me also, bound by the nets of the enemy, as Thou didst save him from corruption!
 
 *Troparion:* Having endured manifold torments and an intercessory death, O divinely wise Cyril, thou keepest festival in the ever-existing glory in the heavens, praying for us.
 
@@ -168,7 +168,7 @@ The god-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 
 *Theotokion:* Ask for us forgiveness of debts and amendment of life, O Virgin, who sing the praise of thy majesty and glorify thee with pious mind.
 
-*Ode 7. Heirmos:* The children coming from Judea in Babylon of old trod down the flame of the furnace by faith in the Trinity, singing: O God of our fathers, blessed art Thou!
+*Ode 7. Irmos:* The children coming from Judea in Babylon of old trod down the flame of the furnace by faith in the Trinity, singing: O God of our fathers, blessed art Thou!
 
 *Troparion:* Enlightened by the radiance of the Holy Trinity, O divinely blessed ones, ye drove away the darkness of delusion, and obtained glory as ye sang: O God of our fathers, blessed art Thou!
 
@@ -182,7 +182,7 @@ The god-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 **[Left Page — Fol. 108v]**
 *...salvation beyond understanding and the Word shone forth, O Virgin, unto those sitting in the darkness of death; and He made those below to be heavenly, who cry: O God of our fathers, blessed art Thou!*
 
-*Ode 8. Heirmos:* Having become victors over the tyrant and the flame by Thy grace, giving diligent heed unto Thy commandments, the children cried: Bless the Lord, all ye works of the Lord!
+*Ode 8. Irmos:* Having become victors over the tyrant and the flame by Thy grace, giving diligent heed unto Thy commandments, the children cried: Bless the Lord, all ye works of the Lord!
 
 *Troparion:* Shown to be victors over the tyrant, judging him steadfastly, ye received incorruptible crowns, O martyrs, crying: Bless the Lord, all ye works of the Lord!
 
@@ -194,7 +194,7 @@ The god-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 
 *Theotokion:* As the jar of the living manna we proclaim thee, O blessed one: table, and rod, and censer, golden lampstand, mountain, and door, unburnt bush, throne of the Most High, and salvation of the world.
 
-*Ode 9. Heirmos:* Every ear was struck with fear at the ineffable condescension of God: How the Most High willingly came down even unto the flesh, becoming man from a virgin's womb! Therefore, O all-pure Mother of God, we the faithful magnify thee.
+*Ode 9. Irmos:* Every ear was struck with fear at the ineffable condescension of God: How the Most High willingly came down even unto the flesh, becoming man from a virgin's womb! Therefore, O all-pure Mother of God, we the faithful magnify thee.
 
 *Troparion:* Following in the steps of Christ Who suffered and mortified the passions, O martyrs, ye received the trial of many wounds; and having exposed the godless worship of the enemies, ye were magnified, and were manifestly likened unto the angels.
 
@@ -234,7 +234,7 @@ The god-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 
 *Canon. A composition of Ignatius. Tone 8.*
 
-*Ode 1. Heirmos:* Traversing the water as dry land, and escaping the Egyptian evil, the Israelite cried aloud: Let us sing unto our Deliverer and God!
+*Ode 1. Irmos:* Traversing the water as dry land, and escaping the Egyptian evil, the Israelite cried aloud: Let us sing unto our Deliverer and God!
 
 *Troparion:* Having ascended unto the immaterial and noetic Light from the mourning of material things, O venerable John, when by thy prayers wilt thou enlighten me completely?[^454]
 
@@ -244,7 +244,7 @@ The god-opposing decree of the lawless tyrant raised a high flame; but Christ sp
 
 *Theotokion:* Having ineffably given birth unto the Wisdom and Word of the Father, heal the grievous wound of my soul, and calm the illness of my heart.
 
-*Ode 3. Heirmos:* Thou art the confirmation of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.
+*Ode 3. Irmos:* Thou art the confirmation of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.
 
 *Troparion:* With the coal of fasting, O venerable one, thou didst burn up the thorns of passions, and thou warmest the assemblies of monastics.
 

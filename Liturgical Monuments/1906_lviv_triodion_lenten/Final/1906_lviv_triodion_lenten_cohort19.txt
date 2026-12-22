@@ -20,7 +20,7 @@ From every threat and affliction of man save us, O all-hymned Virgin; for we who
 *The Canon from the Menaion, and the Triodion of Lord Joseph.*  
 *And the biblical ode from the Psalter is read.*  
 
-*Ode 2, Tone 8. Heirmos:*[^424]  
+*Ode 2, Tone 8. Irmos:*[^424]  
 **"See, see that I am your God..."**  
 
 *Troparia:*  
@@ -35,7 +35,7 @@ Ye Angels, Powers, Principalities, Archangels, Dominions, Thrones, Authorities, 
 *Theotokion:*  
 O all-immaculate one, who alone didst bear the unoriginate Word incarnate of thee without change, remaining after childbirth the unwedded Virgin: pray thou for all, that our life may be delivered from corruption.
 
-*Another canon, by Lord Theodore, same Tone. Heirmos: "See, see:"*[^425]  
+*Another canon, by Lord Theodore, same Tone. Irmos: "See, see:"*[^425]  
 We have seen, we have known, that the season which Thou hast appointed for us is good for repentance: but in this season, O God, receive our prayers, and direct them before Thee, O Compassionate One, as good incense, as an acceptable sacrifice.
 
 I am terrified and afraid when I consider how much I have sinned: how shall I behold Thee? How shall I appear before Thee, O Terrible One? And how shall I stand before Thy tribunal which cannot be bribed? Therefore spare me, O Compassionate One, in the hour when Thou shalt judge all the earth!
@@ -49,10 +49,10 @@ The wonder of thy childbearing is ineffable, O Mother and Virgin: for how dost t
 *Glory to Thee, our God, glory to Thee.*  
 Thou didst deliver the Ninevites who repented and fasted from the threatened wrath; but the Sodomites who strayed in satiety Thou didst burn with fire: yet deliver me, O Christ, from their condemnation!
 
-*Heirmos:*  
+*Irmos:*  
 See, see that I am your God, Who established for you an acceptable first-fruits, a tithing of the days of the whole year; and this have I given unto My people for the deliverance from passions, as the beginning of salvation.
 
-*Ode 8. Heirmos:*[^426]  
+*Ode 8. Irmos:*[^426]  
 **"The God-proclaiming children..."**  
 
 *Troparia:*  
@@ -66,7 +66,7 @@ The choirs of angels, the assemblies of apostles, and the ranks of martyrs entre
 *Theotokion:*  
 The unquarried mountain, the Virgin, the light-bearing lampstand, the easily traversed ladder, the dwelling-place of God: let us the faithful bless her!
 
-*Another canon [by St. Theodore]. Heirmos: "Upon the holy mountain:"*[^427]  
+*Another canon [by St. Theodore]. Irmos: "Upon the holy mountain:"*[^427]  
 On the appointed day of abstinence, come, let us all sound the trumpet in songs: and as those feasting upon divine sweetness, let us sing in hymns unto the Lord, and supremely exalt Him unto all the ages!
 
 Who consumed the man of God of old? A fierce wild beast, when through the deceit of the false prophet he partook of the food of disobedience: take heed therefore, O my soul, lest the serpent of gluttony deceive thee!
@@ -82,10 +82,10 @@ Thou hast appeared as the Mountain of God, O Mother of God, in which Christ dwel
 Honoring the fast as the guardian of purity and the measure of dispassion, come, ye people, let us embrace it with love, singing unto the Lord, and supremely exalting Him unto all the ages!
 
 *We praise, we bless, we worship the Lord.*  
-*Heirmos:*  
+*Irmos:*  
 Him Who was glorified on the holy mountain, and in the bush through fire revealed the mystery of the Ever-Virgin unto Moses: sing ye unto the Lord, and supremely exalt Him unto all the ages!
 
-*Ode 9. Heirmos:*[^428]  
+*Ode 9. Irmos:*[^428]  
 **"That which was prefigured on the mountain..."**  
 
 *Troparia:*  
@@ -98,7 +98,7 @@ Woe is me, O all-wretched soul! How wilt thou answer? What fear shall seize thee
 *Theotokion:*  
 Chariot of the King, bright cloud, fruitful mountain, curdled mountain, O thou who knewest not wedlock: we pray thee, O Virgin, heal the passions of our souls!
 
-*The same Heirmos.*  
+*The same Irmos.*  
 *Troparia:*  
 Let us fast with a true fast unto the Lord, as we abstain from foods, keeping ourselves distant from the tongue, wrath, falsehood, and every other passion, that we may purely behold Pascha.
 
@@ -114,7 +114,7 @@ Thou art our weapon and wall, O Mother of God; thou art the protection of those 
 *Glory to Thee, our God, glory to Thee.*  
 Possessing the Holy Spirit as the rich host of the fast, let us be filled with His gifts and richly take delight, praising Him as our God.
 
-*Heirmos:*  
+*Irmos:*  
 The Childbirth of the Ever-Virgin, which was prefigured on the mountain unto the Lawgiver in the fire and the bush, for the salvation of us the faithful, with unceasing hymns we magnify.
 
 *Exapostilarion of the Tone.*  
@@ -206,7 +206,7 @@ A reproachful death by crucifixion didst Thou willingly endure, O Compassionate 
 
 *The Canon from the Menaion and the present Triodia according to their order, and the biblical ode is read.*  
 
-*Ode 3, of Lord Joseph, Tone 1. Heirmos:*[^446]  
+*Ode 3, of Lord Joseph, Tone 1. Irmos:*[^446]  
 **"Let my heart be established..."**  
 
 *Troparia:*  
@@ -219,7 +219,7 @@ The grace of the fast has shone forth, driving away the darkness of intemperance
 *Theotokion:*  
 O restoration of the fallen, who fell by the precipice of pleasures and fell into the abyss through grievous sins: raise me up, O Pure One, and guide me unto life!
 
-*Another canon, of Lord Theodore, Tone 3. Heirmos: "Establish, O Lord, our hearts:"*[^447]  
+*Another canon, of Lord Theodore, Tone 3. Irmos: "Establish, O Lord, our hearts:"*[^447]  
 Establish, O Lord, our hearts by Thy Cross, that they turn not away from Thee unto evil words and defiled deeds.
 
 Beholding Thy Passion, O Master, heaven and earth were visibly changed, showing Thee truly to be the King of all.
@@ -236,7 +236,7 @@ Thy purple robe, the nails, and the Cross, the sponge, and the spear, O Jesus, I
 *Katavasia:*  
 Establish, O Lord, our hearts, and enlighten them unto Thy hymnody, that we may glorify Thee, O Savior, unto ages of ages.
 
-*Ode 8. Heirmos:*[^448]  
+*Ode 8. Irmos:*[^448]  
 **"O hymn-singers..."**  
 
 *Troparia:*  
@@ -251,7 +251,7 @@ Wash my heart, darkened by sin, with Thy redemption, with the blood that flowed 
 *Theotokion:*  
 O Virgin who untilled didst shoot forth the heavenly ear of grain, Who feeds all things by divine power: fill my hungry and humble soul!
 
-*Another canon [by St. Theodore]. Heirmos: "Into the flame unto the children:"*[^449]  
+*Another canon [by St. Theodore]. Irmos: "Into the flame unto the children:"*[^449]  
 Rejoice, O Cross, whereby the thief in a single instant was recognized as a theologian, crying aloud: Remember me, O Lord, in Thy Kingdom! Show us to be partakers of his portion.
 
 Being pierced, Thou dost turn aside the flaming sword, O Christ, and openest Paradise again unto men: entering into which, we unceasingly enjoy Thy deathless life.
@@ -267,10 +267,10 @@ Thou givest birth to a Child while remaining a virgin, O only One full of divine
 O Cross of Christ, hope of the ends of the earth: account us worthy through thy pilotage calmly to cross the abyss of the good fast, saving us from the tempest of transgressions.
 
 *We praise, we bless, we worship the Lord.*  
-*Heirmos:*  
+*Irmos:*  
 Him Who descended by divine power into the flame unto the Hebrew children, and was revealed as Lord: praise, ye priests, and supremely exalt Him unto all the ages!
 
-*Ode 9. Heirmos:*[^450]  
+*Ode 9. Irmos:*[^450]  
 **"Life-receiving spring..."**  
 
 *Troparia:*  
@@ -284,7 +284,7 @@ Open unto me the doors of repentance, close the entrances of my passions, O Chri
 Since I have been cast into the depth of malice, and am tempest-tossed by opposing thoughts, obeying demons, and enslaved to pleasures: help me, O pure Virgin Mother, guiding me unto the paths of salvation!
 
 === LEAF p190 ===
-*Another canon [by St. Theodore]. Heirmos: "On Mount Sinai:"*[^451]  
+*Another canon [by St. Theodore]. Irmos: "On Mount Sinai:"*[^451]  
 Thou didst deliver Thyself willingly, and didst draw Thyself unto murderers; Thou didst stand before the judgment seat, beaten by the hands which Thou didst fashion; Thou wast crucified and mocked, Thou wast pierced, O Lord; Thou didst suffer in the flesh, enduring all things mercifully, that Thou mightest save us.
 
 The angelic hosts trembled, seeing Thee upon the Cross; the luminaries hid their light, and the earth shook; all things were shaken at Thy reviling, O Lord: by Thy divine Passions Thou hast wrought salvation for us, O God.
@@ -298,7 +298,7 @@ Who has heard of a Child-bearing Virgin, and a Mother without a husband? Mary, t
 *Glory to Thee, our God, glory to Thee.*  
 By Thy wound we have all been healed from the passions of sins: for being lifted up upon the Cross, Thou didst wound the author of evil, the enemy: but account us uncondemned, having completed the time of the fast, also to attain unto the Resurrection.
 
-*Heirmos:*  
+*Irmos:*  
 On Mount Sinai Moses beheld thee in the bush, having conceived in thy womb without being burned the Fire of the Godhead; and Daniel beheld thee as the unquarried mountain; a rod that budded forth, Isaiah cried, from the root of David.
 
 *Exapostilarion of the Tone.*  

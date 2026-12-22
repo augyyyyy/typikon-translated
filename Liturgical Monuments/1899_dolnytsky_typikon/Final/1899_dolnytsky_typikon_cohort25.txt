@@ -12,7 +12,7 @@ The first two Antiphons are Resurrectional, but the third is the weekday one wit
 
 We conclude the Troparia with the Kontakion of Pascha,[^644] except in Thomas Week and [during the Mid-Feast of] Pentecost, for then we conclude them with their Kontakion, as the Triodion has it; although in Thomas Week also the Troparia may be concluded with the Kontakion of Pascha, as our Sluzhebnyks, and our manuscript Typikon, and the *Tserkovne Oko* do.
 
-In place of **"It is truly meet"** (*Досто́йно є҆́сть*), we sing **"The Angel cried"** (*А҆́нгелъ вопїя́ше*) and **"Shine, shine"** (*Свѣти́ся, свѣти́ся*), except during the Octave of the Mid-Feast, which has its own Heirmos.
+In place of **"It is truly meet"** (*Досто́йно є҆́сть*), we sing **"The Angel cried"** (*А҆́нгелъ вопїя́ше*) and **"Shine, shine"** (*Свѣти́ся, свѣти́ся*), except during the Octave of the Mid-Feast, which has its own Irmos.
 
 We say the Dismissal of Pascha, except in Thomas Week, which has its own Dismissal. And we say the Dismissal with
 
@@ -42,7 +42,7 @@ On weekdays even unto the Sunday of the Myrrh-bearers, we sing all things accord
 
 === LEAF p483 ===
 
-of the Feast; only at the Aposticha of Vespers, and at the Sessional Hymns of Matins which follow the 1st Kathisma-reading, and at the Praises (for there are Stichera both at the Praises and afterwards at the Aposticha) there are certain Stichera, taken from the Weekday Service of the Octoechos, according to the Tone and day of the week, except on Saturday, which has the entire Service festal. Likewise at Matins before Psalm 50 we say **"Having beheld the Resurrection of Christ"** (*Воскресе́нїе Христо́во*) once. And on Saturday we sing 3 Canons: of the Feast with the Heirmoi for 6, and of the Saint to whom the Temple is dedicated for 4, and of the Menaion for 4.
+of the Feast; only at the Aposticha of Vespers, and at the Sessional Hymns of Matins which follow the 1st Kathisma-reading, and at the Praises (for there are Stichera both at the Praises and afterwards at the Aposticha) there are certain Stichera, taken from the Weekday Service of the Octoechos, according to the Tone and day of the week, except on Saturday, which has the entire Service festal. Likewise at Matins before Psalm 50 we say **"Having beheld the Resurrection of Christ"** (*Воскресе́нїе Христо́во*) once. And on Saturday we sing 3 Canons: of the Feast with the Irmoi for 6, and of the Saint to whom the Temple is dedicated for 4, and of the Menaion for 4.
 
 **Sunday of the Myrrh-Bearers**
 **3rd from Pascha. Tone 2.**
@@ -67,7 +67,7 @@ After **"It is truly meet"** (*Досто́йно є҆́сть*), Kontakion of t
 
 1. At **"The Lord is God"** (*Бо́гъ Госпо́дь*): Resurrectional Troparion twice; **"Glory"** (*Сла́ва*): **"The noble Joseph"** (*Благообра́зный*); **"Both now"** (*И҆ ны́нѣ*): of the Myrrh-bearers.
 2. After the 1st and 2nd Kathisma-readings, Sessional Hymns of the Myrrh-bearers; and after the Evlogitaria (*Neporóchny*), **"The Angelic Host"** (*А҆́нгельскїй Собо́ръ*), and the Hypakoe of the Tone, and all the rest even unto the Canon is Resurrectional according to custom; the Resurrectional Gospel is the 2nd, and **"Having beheld the Resurrection of Christ"** (*Воскресе́нїе Христо́во*) thrice (according to others, once).
-3. 3 Canons for 14: of Pascha with the Heirmos for 4, and of the Theotokos in the Triodion for 2, and of the Myrrh-bearers for 8. Katavasia of Pascha.
+3. 3 Canons for 14: of Pascha with the Irmos for 4, and of the Theotokos in the Triodion for 2, and of the Myrrh-bearers for 8. Katavasia of Pascha.
 
 After the 3rd Ode, Sessional Hymn of the Triodion;[^649] after the 6th, Kontakion and Ikos of the Triodion; at the 9th, we do not sing **"More honorable"** (*Честнѣ́йшꙋю*),[^650] but **"The Angel cried"** (*А҆́нгелъ вопїя́ше*) and **"Shine, shine"** (*Свѣти́ся*); after the 9th, **"Holy is the Lord our God"** (*Свѧ́тъ Госпо́дь Бо́гъ на́шъ*) thrice, and the Exaposteilarion of Pascha once; **"Glory"** (*Сла́ва*) of the Myrrh-bearers; **"Both now"** (*И҆ ны́нѣ*), the same.
 
@@ -141,7 +141,7 @@ After **"It is truly meet"** (*Досто́йно є҆́сть*), the one Kontak
 
 1. At **"The Lord is God"** (*Бо́гъ Госпо́дь*): Resurrectional Troparion twice; **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*): Resurrectional Theotokion according to the Tone of the Troparion.
 2. Two customary Kathismas, and Resurrectional Sessional Hymns, and the Evlogitaria (*Neporóchny*), and all the rest Resurrectional according to custom even unto the Canon, only the Resurrectional Gospel is the 4th, and **"Having beheld the Resurrection of Christ"** (*Воскресе́нїе Христо́во*) thrice.
-3. 3 Canons for 14: of Pascha with the Heirmos for 6, and of the Theotokos in the Triodion for 2, and of the Paralytic for 6. Katavasia of Pascha.
+3. 3 Canons for 14: of Pascha with the Irmos for 6, and of the Theotokos in the Triodion for 2, and of the Paralytic for 6. Katavasia of Pascha.
 
 After the 3rd Ode, Sessional Hymn of the Paralytic; after the 6th, Kontakion and Ikos of the Paralytic; at the 9th, we do not sing **"More honorable"** (*Честнѣ́йшꙋю*), but **"The Angel cried"** (*А҆́нгелъ вопїя́ше*) and **"Shine, shine"** (*Свѣти́ся*); after the 9th, **"Holy is the Lord our God"** (*Свѧ́тъ Госпо́дь Бо́гъ на́шъ*) thrice; and the Exaposteilarion of Pascha once; **"Glory"** (*Сла́ва*) of the Paralytic; **"Both now"** (*И҆ ны́нѣ*), the same.
 
@@ -206,13 +206,13 @@ After the 1st Trisagion, Troparion of the Feast; and after the 2nd, Kontakion of
 
 1. At **"The Lord is God"** (*Бо́гъ Госпо́дь*): Troparion of the Feast twice; **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), the same.
 2. Two customary Kathismas, with the Sessional Hymns of the Feast; then **"Having beheld the Resurrection of Christ"** (*Воскресе́нїе Христо́во*) once and Psalm 50, and immediately the Canon.
-3. Two Canons of the Feast, for 14: the 1st with the Heirmos for 8, and the 2nd for 6. Katavasia: the Heirmos of the 2nd Canon.
+3. Two Canons of the Feast, for 14: the 1st with the Irmos for 8, and the 2nd for 6. Katavasia: the Irmos of the 2nd Canon.
 
 ---
 
 === LEAF p491 ===
 
-After the 3rd Ode, Sessional Hymn; after the 6th, Kontakion and Ikos; after the 9th, Exaposteilarion of the Feast; at the 9th, in place of **"More honorable"** (*Честнѣ́йшꙋю*), we sing the Heirmos of the Feast.
+After the 3rd Ode, Sessional Hymn; after the 6th, Kontakion and Ikos; after the 9th, Exaposteilarion of the Feast; at the 9th, in place of **"More honorable"** (*Честнѣ́йшꙋю*), we sing the Irmos of the Feast.
 
 4. At the Praises, Stichera of the Feast for 4; and after the Great Doxology, Troparion of the Feast, and the Great Paschal Dismissal.
 
@@ -222,7 +222,7 @@ At all [the Hours], Troparion and Kontakion of the Feast.
 
 **At the Liturgy**
 
-All things of the Feast; only the first two Antiphons are Resurrectional, and the third is the customary one with the Resurrectional Refrain; likewise also at **"Come, let us worship"** (*Прїидѣ́те поклони́мся*). In place of **"The Angel cried"** (*А҆́нгелъ вопїя́ше*) and **"Shine, shine"** (*Свѣти́ся*), we sing the Heirmos of the Feast.
+All things of the Feast; only the first two Antiphons are Resurrectional, and the third is the customary one with the Resurrectional Refrain; likewise also at **"Come, let us worship"** (*Прїидѣ́те поклони́мся*). In place of **"The Angel cried"** (*А҆́нгелъ вопїя́ше*) and **"Shine, shine"** (*Свѣти́ся*), we sing the Irmos of the Feast.
 
 **Inside the Feast of the Mid-Feast of Pentecost**
 *(Except the Sunday of the Samaritan Woman and the Apodosis)*
@@ -265,7 +265,7 @@ After **"It is truly meet"** (*Досто́йно є҆́сть*): Kontakion of t
 
 === LEAF p493 ===
 
-3. 4 Canons for 14: Resurrectional with the Heirmos for 4, and of the Theotokos in the Triodion for 2, and of the Mid-Feast for 4, and of the Samaritan Woman for 4. Katavasia of Pascha.
+3. 4 Canons for 14: Resurrectional with the Irmos for 4, and of the Theotokos in the Triodion for 2, and of the Mid-Feast for 4, and of the Samaritan Woman for 4. Katavasia of Pascha.
 
 After the 3rd Ode, Kontakion and Ikos of the Mid-Feast, and Sessional Hymn of the Samaritan Woman; **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*): of the Mid-Feast. After the 6th Ode, Kontakion and Ikos of the Samaritan Woman. At the 9th Ode, in place of **"More honorable"** (*Честнѣ́йшꙋю*): **"The Angel cried"** (*А҆́нгелъ вопїя́ше*) and **"Shine, shine"** (*Свѣти́ся*); after the 9th Ode, **"Holy is the Lord our God"** (*Свѧ́тъ Госпо́дь Бо́гъ на́шъ*) thrice, and the Exaposteilarion of Pascha once; **"Glory"** (*Сла́ва*) of the Samaritan Woman; **"Both now"** (*И҆ ны́нѣ*): of the Mid-Feast.
 
@@ -338,7 +338,7 @@ After the 1st Trisagion, in place of **"Behold, the Bridegroom"** (*Сѐ Жен�
 
 1. At **"The Lord is God"** (*Бо́гъ Госпо́дь*): Resurrectional Troparion twice; **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*): its Theotokion.
 2. After the 1st Kathisma, Resurrectional Sessional Hymn; after the 2nd, Sessional Hymn of the Blind Man; and immediately **"Having beheld the Resurrection of Christ"** (*Воскресе́нїе Христо́во*) once, and Psalm 50, and the Canon.
-3. 3 Canons for 14: of Pascha with the Heirmos for 6, and of the Blind Man for 4, and of the Forefeast of the Ascension for 4. Katavasia of the Ascension.
+3. 3 Canons for 14: of Pascha with the Irmos for 6, and of the Blind Man for 4, and of the Forefeast of the Ascension for 4. Katavasia of the Ascension.
 
 ---
 
@@ -392,7 +392,7 @@ After **"It is truly meet"** (*Досто́йно є҆́сть*): Kontakion to t
 === LEAF p498 ===
 
 2. Customary Kathismas, and all the rest even unto the Canon, is Resurrectional according to custom; only the Resurrectional Gospel is the 10th.
-3. 3 Canons for 14: Resurrectional with the Heirmos for 4, and of the Ascension for 4, and of the Fathers for 6. Katavasia of the Descent of the Holy Spirit (*Soshéstviye*).
+3. 3 Canons for 14: Resurrectional with the Irmos for 4, and of the Ascension for 4, and of the Fathers for 6. Katavasia of the Descent of the Holy Spirit (*Soshéstviye*).
 
 After the 3rd Ode, Kontakion and Ikos of the Ascension, and Sessional Hymn of the Fathers; **"Glory"** (*Сла́ва*) of the Fathers; **"Both now"** (*И҆ ны́нѣ*): of the Ascension; after the 6th Ode, Kontakion and Ikos of the Fathers; at the 9th Ode, **"More honorable"** (*Честнѣ́йшꙋю*); and after **"Holy is the Lord our God"** (*Свѧ́тъ Госпо́дь Бо́гъ на́шъ*), Resurrectional Exaposteilarion; **"Glory"** (*Сла́ва*) of the Fathers; **"Both now"** (*И҆ ны́нѣ*): of the Feast.
 

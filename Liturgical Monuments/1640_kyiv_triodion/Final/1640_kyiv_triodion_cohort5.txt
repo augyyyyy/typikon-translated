@@ -12,7 +12,7 @@
 *Both now...*  
 *Theotokion:* By the radiant lightnings of thy prayers, O Virgin, enlighten the spiritual eyes of my heart, darkened by malice, and lead me unto the paths of repentance, that worthily I may hymn thee who, beyond word, didst incarnate the Word!
 
-*Ode 9. Heirmos:* Who among the earthborn hath heard such a thing, or who hath ever seen, that a Virgin was found having conceived in the womb, and without travail gave birth to a Child? Such is thy wonder, and thee, O Birthgiver of God Mary, do we magnify!
+*Ode 9. Irmos:* Who among the earthborn hath heard such a thing, or who hath ever seen, that a Virgin was found having conceived in the womb, and without travail gave birth to a Child? Such is thy wonder, and thee, O Birthgiver of God Mary, do we magnify!
 
 *Exapostilarion: Resurrectional. And of the Triodion:*  
 *Tone 2, Podoben: "Give ear, ye women" (Же́ны ѹ҆слы́шите):*[^121]  
@@ -59,7 +59,7 @@ O Good Father, I have departed far from Thee; forsake me not, neither show me to
 *If the Feast of the Patron Saint of the temple, of a holy man or a holy woman, fall on Meatfare Saturday: then we chant the service in the temple on Saturday without postponement; and the Saturday service [for the Departed] we chant on Meatfare Thursday.*
 
 *MEATFARE FRIDAY.*  
-*If the Forefeast of the Meeting occur: for the Apodosis of the Meeting does not take place. And we omit the service of the Afterfeast of the Meeting and Meatfare Saturday; and we chant the service of the Forefeast of the Meeting beforehand on Friday of that week, together with the holy [Unmercenaries] Cyrus and John and with the Triodion. At "Lord, I have cried": Stichera of the Forefeast, 3; and of the Unmercenaries, 3; Glory... of the Saints; Both now... of the Forefeast. At Matins: Canon of the Forefeast with the Heirmoi on 6; to the Saints, with the refrains. Triodion: Stichera at the Praises we chant on 4. And to the Meeting itself we chant on Meatfare Sunday. And the service for the departed we chant in order, according to custom, on Meatfare Saturday, as always.*
+*If the Forefeast of the Meeting occur: for the Apodosis of the Meeting does not take place. And we omit the service of the Afterfeast of the Meeting and Meatfare Saturday; and we chant the service of the Forefeast of the Meeting beforehand on Friday of that week, together with the holy [Unmercenaries] Cyrus and John and with the Triodion. At "Lord, I have cried": Stichera of the Forefeast, 3; and of the Unmercenaries, 3; Glory... of the Saints; Both now... of the Forefeast. At Matins: Canon of the Forefeast with the Irmoi on 6; to the Saints, with the refrains. Triodion: Stichera at the Praises we chant on 4. And to the Meeting itself we chant on Meatfare Sunday. And the service for the departed we chant in order, according to custom, on Meatfare Saturday, as always.*
 
 *The Apodosis of the Meeting on Meatfare Saturday (see fol. 30, 32)*[^127] *does not take place; but the Feast is surrendered on this present Friday, which is of Meatfare.*
 
@@ -188,15 +188,15 @@ Give rest, O our Savior, unto Thy servants with the Righteous, and settle them i
 
 *And we read the Homily concerning the Departed in the Commentary of Chrysostom, that on the First Epistle to the Corinthians at the end (see fol. 54).*[^148]  
 *And we say also the Biblical Canticles: Let us sing unto the Lord...*[^149]  
-*CANON of the Saint to whom the temple is dedicated, with the Heirmos, on 6; and of the Triodion, on 8. And we chant also the Second Ode in the Triodion on 8; but the Second Biblical Canticle from the Psalter we do not say, but the rest we say.*  
+*CANON of the Saint to whom the temple is dedicated, with the Irmos, on 6; and of the Triodion, on 8. And we chant also the Second Ode in the Triodion on 8; but the Second Biblical Canticle from the Psalter we do not say, but the rest we say.*  
 *Canon, the work of the Studite [St. Theodore the Studite],*[^150] *its acrostic in the Triadica and Theotokia being: "Of unworthy Theodore."*[^151]  
-*Tone 8, Ode 1. Heirmos:*
+*Tone 8, Ode 1. Irmos:*
 
 === LEAF p49 ===
 
 *Meatfare Saturday.*
 
-*Ode 1, Tone 8. Heirmos:* Let us, O peoples, sing a song unto our marvelous God, Who freed Israel from servitude, singing and crying a song of victory: let us sing unto Thee, the only Master! (Exod. 15:1–2).[^152]  
+*Ode 1, Tone 8. Irmos:* Let us, O peoples, sing a song unto our marvelous God, Who freed Israel from servitude, singing and crying a song of victory: let us sing unto Thee, the only Master! (Exod. 15:1–2).[^152]  
 *Refrain:* Give rest, O Lord, unto the souls of Thy departed servants!
 
 *Troparion:* Let us all pray unto Christ, making commemoration today of the dead from the ages, that He may deliver from the eternal fire those who have reposed in faith and in the hope of eternal life!
@@ -217,7 +217,7 @@ Truly hast thou been revealed as a Heaven upon earth, greater than the highest h
 
 *Katavasia: (see fol. 33).*[^153]
 
-*Ode 2. Heirmos:* See, see that I am your God, begotten of the Father before the ages, and in the last times incarnate without man of the Virgin, and Who destroyed the sin of the Forefather Adam, as I love mankind! (Deut. 32:39).[^154]
+*Ode 2. Irmos:* See, see that I am your God, begotten of the Father before the ages, and in the last times incarnate without man of the Virgin, and Who destroyed the sin of the Forefather Adam, as I love mankind! (Deut. 32:39).[^154]
 
 === LEAF p50 ===
 
@@ -239,4 +239,4 @@ Ineffable is the wonder of thy childbearing, O Virgin Mother! For how dost thou 
 
 *Katavasia: See, see... (Deut. 32:39).*
 
-*Ode 3. Heirmos:* O Word of God, Who with Thine own hand didst establish the heavens: in the light of Thy true knowledge establish the hearts of us who place our hope in Thee! (Ps. 101:26 [LXX Ps. 101:26 / MT Ps. 102:25]; 1 Sam. [1 Kgs.] 2:2).[^156]
+*Ode 3. Irmos:* O Word of God, Who with Thine own hand didst establish the heavens: in the light of Thy true knowledge establish the hearts of us who place our hope in Thee! (Ps. 101:26 [LXX Ps. 101:26 / MT Ps. 102:25]; 1 Sam. [1 Kgs.] 2:2).[^156]

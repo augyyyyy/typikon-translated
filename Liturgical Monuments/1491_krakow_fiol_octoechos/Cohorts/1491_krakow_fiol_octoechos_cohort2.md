@@ -7,7 +7,7 @@ Who didst promise graciously to make Thine abode, mercifully together with Thy F
 
 *Theotokion:* He Who is seated co-enthroned upon the Cherubim, the Upholder of all things, made His abode in thy womb, O all-pure One, appearing as God and the Lover of mankind; and by thy prayers preserve us who hymn thee!
 
-*Ode 8. Heirmos: A marvelous wonder...*[^10]
+*Ode 8. Irmos: A marvelous wonder...*[^10]
 
 *Troparion 1:* O Lord abundant in grace, all-tri-hypostatic Almighty Ruler, Who hast stretched out the heavens like a skin, and didst fashion the earth and the deep by Thy potent majesty: likewise strengthen us also in love and faith, O Lover of mankind, that we may hymn Thee unto the ages!
 
@@ -20,7 +20,7 @@ let every creature bless and exalt Him above all!
 
 *Theotokion:* He Who hath exalted us unto the heavens, Thine immutable Son, O Virgin Theotokos, assumed human nature through the multitude of His mercy, and delivered us from the ancient curse; unto Whom, giving thanks, let us cry aloud: Let all creation bless the Lord!
 
-*Ode 9. Heirmos: The type of thy pure childbearing...*
+*Ode 9. Irmos: The type of thy pure childbearing...*
 
 *Troparion 1:* Save Thy creation, both visible and spiritual servants of Thine, from demonic assault and malice; teach [us] to honor the consubstantial Trinity, and preserve Thine own flock ever unharmed!
 
@@ -149,7 +149,7 @@ of the holy, glorious, and all-laudable Apostles; of Saint [Name], whose temple 
 
 **Priest:** By the mercy and compassions and love for mankind of Thine only-begotten Son, with Whom Thou art blessed, together with Thine all-holy, good, and life-creating Spirit, now and ever, and unto ages of ages. Amen.
 
-*The Resurrectional Canon, Tone 1. Ode 1. Heirmos: Thy triumphant right hand hath been glorified in power in a manner befitting God; for it, being immortal and almighty, hath shattered adversaries, renewing for the Israelites a path through the deep; for He is glorified!*[^13][^14]
+*The Resurrectional Canon, Tone 1. Ode 1. Irmos: Thy triumphant right hand hath been glorified in power in a manner befitting God; for it, being immortal and almighty, hath shattered adversaries, renewing for the Israelites a path through the deep; for He is glorified!*[^13][^14]
 
 *Troparion 1:* Having from the beginning fashioned me from clay in a manner befitting God with Thine immaculate hands, Thou didst stretch out Thy hands upon the Cross, recalling from the earth my corruptible body which Thou hadst taken from the Virgin; for He is glorified!
 
@@ -157,7 +157,7 @@ of the holy, glorious, and all-laudable Apostles; of Saint [Name], whose temple 
 
 *Theotokion:* Rejoice, O fountain of grace! Rejoice, O ladder and heavenly gate! Rejoice, O lampstand and golden urn, and mountain uncut, who didst bear Christ, the Giver of life, unto the world!
 
-*Another Canon, of the Cross and Resurrection. Heirmos: Christ is born, give ye glory...*
+*Another Canon, of the Cross and Resurrection. Irmos: Christ is born, give ye glory...*
 
 *Troparion 1:* Christ is made visible,
 
@@ -168,7 +168,7 @@ being incarnate; Christ is exalted, humbling Himself; Christ makes me passionles
 
 *Theotokion:* In thy virginity thou didst conceive; in virginity thou didst bear Christ; incarnate from thee, O all-pure One, one in Hypostasis, yet known in two natures as our Savior; for He is glorified!
 
-*Another Canon, to the Theotokos, Tone 1. Heirmos: Having escaped from bondage...*
+*Another Canon, to the Theotokos, Tone 1. Irmos: Having escaped from bondage...*
 
 *Troparion 1:* Unto the young Child, our weakness brings a fitting hymn: Hail, O thou full of grace, as Gabriel mystically taught us: Rejoice, O Theotokos and Virgin, unwedded Mother!
 
@@ -178,7 +178,7 @@ being incarnate; Christ is exalted, humbling Himself; Christ makes me passionles
 
 *Katavasia: I shall open my mouth...*
 
-*Ode 3. Heirmos: O Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein: gird me with power from on high, that I may cry aloud unto Thee, O animate and holy Church: Holy art Thou, the animate temple of Thine ineffable glory, O Lover of mankind!*
+*Ode 3. Irmos: O Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein: gird me with power from on high, that I may cry aloud unto Thee, O animate and holy Church: Holy art Thou, the animate temple of Thine ineffable glory, O Lover of mankind!*
 
 *Troparion 1:* Being good unto us, Thou didst have compassion on the fallen,
 
@@ -189,7 +189,7 @@ and wast well-pleased to come down unto me; and by Thy Crucifixion Thou didst ra
 
 *Theotokion:* Having conceived God in thy womb, O Virgin, by the all-holy Spirit, thou didst remain unconsumed; for as the bush unburnt yet burning was revealed of old unto Moses the lawgiver, it clearly prefigured thee who received the unendurable Fire!
 
-*Another Canon, of the Cross and Resurrection. Heirmos: To Him Who before the ages was born of the Father...*
+*Another Canon, of the Cross and Resurrection. Irmos: To Him Who before the ages was born of the Father...*
 
 *Troparion 1:* Unto Him Who took upon His shoulders the slain sheep, and destroyed its transgression by the Tree, unto Christ God let us cry aloud: Thou Who hast exalted our horn, holy art Thou, O Lord!
 
@@ -197,7 +197,7 @@ and wast well-pleased to come down unto me; and by Thy Crucifixion Thou didst ra
 
 *Theotokion:* Unto Christ God, Who of His own will was incarnate of the Virgin without seed, and Who preserved her after childbearing by divine power, let us worthily cry aloud unto Christ God: Thou Who hast exalted our horn, holy art Thou, O Lord!
 
-*Another Canon, to the Theotokos. Heirmos: The same.*
+*Another Canon, to the Theotokos. Irmos: The same.*
 
 *Troparion 1:* A light cloud do we truly name thee, O Virgin, instructed of old by prophetic words; for the Lord came upon thee to destroy the man-made illusions of Egypt, and to enlighten those who served them not!
 
@@ -210,7 +210,7 @@ and the closed door, depicting thy virginity from afar in types, O all-praised o
 
 *Katavasia: O Mother of God, living and bountiful fountain, establish those who hymn thee...*
 
-*Ode 4. Heirmos: Perceiving thee with prophetic eyes as a mountain overshadowed by divine grace, Habakkuk foretold that the Holy One of Israel should come forth from thee, unto our salvation and renewal!*
+*Ode 4. Irmos: Perceiving thee with prophetic eyes as a mountain overshadowed by divine grace, Habakkuk foretold that the Holy One of Israel should come forth from thee, unto our salvation and renewal!*
 
 *Troparion 1:* Who is this stranger coming from Edom, wearing a crown of thorns, clad in garments dyed red, hanging upon the Tree? He is the Holy One of Israel, unto our salvation and renewal![^15]
 
@@ -218,7 +218,7 @@ and the closed door, depicting thy virginity from afar in types, O all-praised o
 
 *Theotokion:* We know thee, O Virgin, as the Tree of Life; for not as an inedible fruit bringing death unto mankind, but from thee sprouted forth Life and enjoyment of eternal sweetness, unto our salvation and renewal!
 
-*Another Canon, of the Cross and Resurrection. Heirmos: The same.*
+*Another Canon, of the Cross and Resurrection. Irmos: The same.*
 
 *Troparion 1:* Who is this beautiful One coming from Edom, His garments reddened from the vineyard of Bozrah? Beautiful as God, yet as an earthly man wearing a bodily vesture stained with blood; unto Whom we sing: Glory to Thy power, O Lord!
 

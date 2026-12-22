@@ -8,7 +8,7 @@ As chosen stones upon the Stone laid at the head of the corner (1 Peter 2:6, Psa
 
 With the holy angels and the divine apostles, with the glorious martyrs, pray Thy Son and Lord, O all-immaculate Mother of God, to deliver Thy servants from perils.
 
-*Another Heirmos: Eve indeed...* [^254]
+*Another Irmos: Eve indeed...* [^254]
 
 Wrought with healings, thy tomb pours forth fragrant myrrh, O venerable one, unto those who approach with faith and love, O Nicholas, and who honor thy memory; therefore do we all magnify thee.
 
@@ -198,7 +198,7 @@ When the angelic ranks beheld Thee nailed upon the Cross, they were struck with 
 
 Beholding Thee, O Christ, hanging willingly upon the Cross between the two thieves, Thy Mother, beating her maternal breast, cried aloud: O sinless Son, how art Thou unjustly nailed upon the Cross like an evildoer, desiring to make the human race alive, as Thou art exceedingly good!
 
-*Canon to the Precious and Life-giving Cross, Tone 5. Ode 1. Heirmos: Unto the Savior God...* [^261]
+*Canon to the Precious and Life-giving Cross, Tone 5. Ode 1. Irmos: Unto the Savior God...* [^261]
 
 **[Right Page — Fol. 256r]**
 
@@ -224,7 +224,7 @@ A new Child unto us, O pure Virgin, Him Who is Ancient of Days...
 
 ...hast thou brought forth, Who renews aged human nature by His divine Passion, O all-immaculate one.
 
-*Another Canon to the Most Holy Theotokos, same Heirmos:*
+*Another Canon to the Most Holy Theotokos, same Irmos:*
 
 A fountain of tender compassion and a fervent protectress do I know thee to be, O all-immaculate Virgin Mother Mary; and I cry aloud unto thee: have mercy and show compassion unto my humble soul!
 
@@ -238,7 +238,7 @@ Deliver my humble soul from evil thoughts, O Mother of God, and make it a dwelli
 
 ...of God, that I may ever duly glorify Thee.
 
-*Ode 3. Heirmos: By the power of Thy Cross...* [^262]
+*Ode 3. Irmos: By the power of Thy Cross...* [^262]
 
 Lifted up upon the Tree, O Savior, Thou causest the fruit of corruption to wither; and from Thy side Thou pourest forth unto us the fountain of incorruption, O Master.
 
@@ -262,7 +262,7 @@ Revealing Thee as mediatress of life unto us, O pure one, Thy Son and Lord appea
 
 ...those who hymn Thee.
 
-*Another Canon, same Heirmos:*
+*Another Canon, same Irmos:*
 
 Deliver me, who have fallen into the ruinous pit of grievous sins, O Mother of God, by thy tender bounty!
 
@@ -272,7 +272,7 @@ O holy, pure Mother of God, grant remission of my transgressions; entreat salvat
 
 Grant me drops of tears, O pure one, that from my heart I may drive away perplexity and unstainedly hymn thee.
 
-*Ode 4. Heirmos: I heard the report of Thee...* [^263]
+*Ode 4. Irmos: I heard the report of Thee...* [^263]
 
 When the Sun of righteousness set upon the Cross, O Christ, Thou, the unwaning Light, didst shine forth upon us who hymn Thine exceeding condescension, O Word!
 
@@ -294,6 +294,6 @@ Coming together in faith, let us honor the passion-bearers as unfading flowers o
 
 When the pure one beheld Christ upon the Cross, Whom she had brought forth, she marveled at His ineffable condescension; therefore do we glorify Thee together with Him.
 
-*Another Canon, same Heirmos:*
+*Another Canon, same Irmos:*
 
 Because of my evil deeds and many transgressions, who shall be able to appease the Judge, if not thou, O pure one, the only protectress of sinners?

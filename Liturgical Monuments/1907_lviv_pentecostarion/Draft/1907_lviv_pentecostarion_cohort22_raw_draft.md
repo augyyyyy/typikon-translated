@@ -28,7 +28,7 @@ Having beheld the Resurrection of Christ, let us worship the holy Lord Jesus, th
 
 And: Jesus is risen from the tomb, as He foretold, and hath given unto us eternal life, and great mercy. *(thrice)*
 
-*Ode 7. Heirmos:*[^393]
+*Ode 7. Irmos:*[^393]
 
 He Who delivered the youths from the furnace, having become Man, suffers as a mortal, and through suffering doth clothe mortality with the beauty of incorruption, the only blessed God of our fathers, and supremely glorified!
 
@@ -50,7 +50,7 @@ How truly sacred and all-festive is this saving night, radiant with light, being
 
 **Choir:** Amen.
 
-*Ode 8. Heirmos:*[^394]
+*Ode 8. Irmos:*[^394]
 
 This chosen and holy day is the one of the Sabbaths, the King and Lord of days, the Feast of feasts, and the Triumph of triumphs: on which let us bless Christ unto the ages!
 
@@ -77,7 +77,7 @@ O Father Almighty, and Word, and Spirit, one Nature united in three Hypostases, 
 The angel cried aloud unto Her that is full of grace: O Pure Virgin, rejoice! and again I say, Rejoice! for Thy Son is risen on the third day from the tomb, and hath raised up the dead: O ye people, be glad!
 
 === LEAF p213 ===
-*Ode 9. Heirmos:*[^396]
+*Ode 9. Irmos:*[^396]
 
 Shine, shine, O New Jerusalem! for the glory of the Lord hath risen upon thee! Dance now and be glad, O Zion! and do thou, O Pure One, magnify thyself, O Mother of God, in the arising of Thy Child!
 
@@ -256,7 +256,7 @@ O consecrated and divine habitation of the Most High, rejoice! For through thee 
 === LEAF p218 ===
 *Then: Glory, both now: Hypakoe: "When they that were with Mary came before the dawn." But if thou desirest to append the canon of any saint: say first the troparion of the saint, once; Glory, both now: "When they that were with Mary came before the dawn."*
 
-*After this, the Canon of Pascha, with the Heirmos to 6. Refrain: "Christ is risen." And of the saint, if there be one, to 4. Katavasia:*
+*After this, the Canon of Pascha, with the Irmos to 6. Refrain: "Christ is risen." And of the saint, if there be one, to 4. Katavasia:*
 
 *After Odes 3 and 6: "Save from perils..."*
 
@@ -266,7 +266,7 @@ O consecrated and divine habitation of the Most High, rejoice! For through thee 
 
 *The Gospel according to Luke, pericope 113 [24:12-35]; thereafter of the saint.*
 
-*After Ode 9, in place of "It is truly meet": Heirmos: "Shine, shine..."*
+*After Ode 9, in place of "It is truly meet": Irmos: "Shine, shine..."*
 
 *Then: "Christ is risen" (thrice). After this, the Hypakoe: "When they that were with Mary came before the dawn." Glory: Troparion of the saint. Both now: Kontakion: "Though Thou didst descend into the grave." Then the Litany: "Have mercy on us, O God."*
 

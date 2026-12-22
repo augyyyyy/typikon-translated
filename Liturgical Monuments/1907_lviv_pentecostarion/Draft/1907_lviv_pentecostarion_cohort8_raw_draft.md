@@ -108,7 +108,7 @@ It came to pass on a certain day, that the angels of God came to present themsel
 
 === LEAF p77 ===
 *On Holy and Great Wednesday at Compline, we say Small Compline, whereat we sing the Tri-ode of Master Andrew, of Great Thursday.*[^117]  
-*Tone 6. Ode 4. Heirmos:*  
+*Tone 6. Ode 4. Irmos:*  
 The prophet heard of Thy coming, O Lord, and was afraid, that Thou wast about to be born of a Virgin and appear unto men, and he said: "I heard the report of Thee, and was afraid; glory to Thy power, O Lord!" [Hab. 3:2 LXX].
 
 *Troparia:*  
@@ -134,7 +134,7 @@ A conception beyond word, Thy childbearing beyond nature, O Mother of God: the o
 *Sessional Hymn, Tone 4, Podoben: "Thou hast appeared today" (Ꙗ҆ви́лся є҆сѝ дне́сь):*[^118]  
 Eating with Thy disciples, O Master, Thou didst mystically reveal Thine all-holy slaying, whereby we were delivered from corruption, who honor Thy venerable Sufferings.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Him Whom the heavenly hosts glorify, and Cherubim and Seraphim tremble before, let every breath and creation sing, bless, and exalt throughout all ages!
 
 *Troparia:*  
@@ -159,9 +159,9 @@ One God according to Essence I honor, three Hypostases I sing distinct, other, y
 Deliver us, O Jesus our Savior, from the deceit of the crafty one and from temptation; receive the Mother of God who intercedes unceasingly; for She is Thy Mother, and is able to entreat Thee.
 
 *We praise, we bless, and we worship the Lord.*  
-*And again the Heirmos: Him Whom the heavenly hosts glorify... And a prostration.*
+*And again the Irmos: Him Whom the heavenly hosts glorify... And a prostration.*
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Inconceivable is the birth of the Seedless Conception, incorrupt the Fruit of the unwedded Mother; for the birth of God renews natures; therefore all generations orthodoxly magnify thee as the Bride of God and Mother.
 
 *Troparia:*  
@@ -188,7 +188,7 @@ Let us glorify the Father, let us exalt the Son, let us faithfully worship the D
 *Both now, Theotokion:*  
 A heavenly bridal chamber and Bride, Ever-Virgin, thou alone wast revealed, having carried God, and having given birth unto Him unchangeably incarnate of thee; therefore all generations orthodoxly magnify thee as the Bride of God and Mother.
 
-*And again the Heirmos: Inconceivable is the birth of the Seedless Conception...*  
+*And again the Irmos: Inconceivable is the birth of the Seedless Conception...*  
 *And the rest of Small Compline according to custom, and the Dismissal; and we make 3 prostrations, all equally together.*  
 *And the prayer having been said by the Superior, we depart unto our cells.*  
 *Be it known that from this holy day, the Midnight Office is not sung in church until the Week of Thomas.*[^119]
@@ -209,4 +209,4 @@ At that time, the feast of unleavened bread drew near...
 *The end is in section 109 [Luke 22:39]:*  
 *And Psalm 50.*  
 *The prayer: O God, save Thy people (*Спасѝ Бж҃е лю́ди твоѧ̑*) we do not say.*  
-*And we begin the Canon, the work of Master Cosmas, Tone 6: the heirmoi twice, and the troparia unto 6. The Canon whose acrostic is: Τῇ μακρᾷ πέμπτῃ μακρὸν ὕμνον ᾄδω [Tē makra pemptē makron hymnon adō], that is: "On Great Thursday I sing a long hymn."*[^124]
+*And we begin the Canon, the work of Master Cosmas, Tone 6: the irmoi twice, and the troparia unto 6. The Canon whose acrostic is: Τῇ μακρᾷ πέμπτῃ μακρὸν ὕμνον ᾄδω [Tē makra pemptē makron hymnon adō], that is: "On Great Thursday I sing a long hymn."*[^124]

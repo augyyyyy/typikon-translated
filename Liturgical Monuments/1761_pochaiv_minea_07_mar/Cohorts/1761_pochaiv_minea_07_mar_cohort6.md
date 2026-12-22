@@ -10,7 +10,7 @@
 
 We pray thee, O all-pure one, who didst conceive God without seed: ever pray for thy servants!
 
-*Another Canon, the same Heirmos:*  
+*Another Canon, the same Irmos:*  
 *Troparia:*
 
 Ye have become illumination unto us from God, O martyrs; for ye have clothed yourselves in unapproachable radiance.
@@ -25,7 +25,7 @@ Shining forth, O glorious ones, by the spiritual illumination of Christ, guide u
 
 Hymning thee, O pure one, who didst bear the Incarnate One from thy womb, we glorify thee as the Mother of God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for besides Thee, we know no other God.
 
@@ -41,7 +41,7 @@ Laughter is offered by the forty martyrs of Christ unto the serpent that had pre
 
 Unto thee who didst bear Christ the Creator of all, we cry: Rejoice, O pure one! Rejoice, thou who hast shone forth the light upon us! Rejoice, thou who didst contain the uncontainable God!
 
-*Another Canon, the same Heirmos:*  
+*Another Canon, the same Irmos:*  
 *Troparia:*
 
 From heretical madness deliver even now the honorable Church of Christ, O forty, in which having been born, ye have passed over into such great dignity and glory.
@@ -56,7 +56,7 @@ Having passed from earth unto the heavenly tabernacle, O holy martyrs, where sta
 
 As incomprehensible and hard to contemplate for all, O Sovereign Lady, is the mystery surpassing the mind of thy divine childbirth, O Maiden; for thou didst truly bear the existing God for us.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy lovingkindness: lead me up from corruption, O God!
 
@@ -72,7 +72,7 @@ Demented and worthy of wailing is he who failed of both lives; for having melted
 
 Without knowledge of man, O Virgin, thou didst bear, and thou remainest a virgin forever, showing forth the images of the true divinity of thy Son and God.
 
-*Another Canon, the same Heirmos:*  
+*Another Canon, the same Irmos:*  
 *Troparia:*
 
 Vigilant and sober guardians of the human race have ye appeared, mighty ones, and supplicants in prayer, and ye were appointed helpers of the sorrowful.
@@ -97,7 +97,7 @@ Unto Him Who sits upon the unapproachable throne, Who stretched out the heaven a
 
 ...and life; Who receives a hymn from the archangels, and is worshipped by angels, and glorified by all—unto Christ the Almighty, our Maker and God: I, the unworthy one, fall down, offering my supplication, and I ask for the word of grace, that I too may be able piously to hymn the holy ones whom He Himself showed forth as victors, granting them glory from the heavens and a multitude of crowns.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 Unto the golden image worshipped on the plain of Dura, Thy three youths paid no heed to the godless decree; but cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers![^75]
 
@@ -115,7 +115,7 @@ How exceedingly radiant and comely, O Christ, is the strength of Thy power, weav
 
 Moses foresaw thee on Mount Sinai as the fiery burning bush, O pure one, which unburned bore the unendurable radiance of the ineffable Essence, Which united Itself to the grossness of the flesh, one of the holy Hypostases within it.[^76]
 
-*Another Canon, the same Heirmos:*  
+*Another Canon, the same Irmos:*  
 *Troparia:*
 
 Brightly hath your yearly memory arrived, O all-rich ones, enlightening with the far-shining brightness of the Fast; celebrating it in faith, with you we sing: Blessed art Thou, O God of our fathers!
@@ -135,7 +135,7 @@ Beautiful unto God and desirable unto the angels is the God-gathered, God-inspir
 
 Thou wast shown forth as a luminary of the Light, and a radiant cloud, and a place of sanctification, O unwedded one; for thou didst receive the ineffable Word of the Holy of holies, singing unto Whom we cry aloud: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Him Who descended into the fiery furnace unto the Hebrew children, and changed the flame into dew, praise God as the Lord, O ye works, and supreme exalt Him unto all ages![^77]
 
@@ -153,7 +153,7 @@ With fortitude of mind, having taken him whom she bore upon her shoulders, the C
 
 O pure one, who didst lodge within thy spacious womb the Son Who sits indivisibly in the bosom of the Father: we hymn thee, O Virgin Bride of God, and supreme exalt Him unto all ages!
 
-*Another Canon, the same Heirmos:*  
+*Another Canon, the same Irmos:*  
 *Troparia:*
 
 Having made yourselves akin unto true life, which is now hidden in Christ, unto a cold and painful end ye gave yourselves up valiantly, O noble ones, asking salvation and remission for us.
@@ -172,7 +172,7 @@ The assaults of tribulations, the attack of passions, the temptations of demons,
 
 Those who were dead and brought down to the dust of death and corruption, thou alone didst raise up, having given birth unto Christ our God, the Author of life, O pure Sovereign Lady, Virgin Birthgiver of God.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 God the Word of God, Who by ineffable wisdom came to renew Adam who had fallen grievously into corruption through eating, ineffably incarnate from the Holy Virgin for our sake: with one mind in hymns we the faithful magnify Him.
 
@@ -190,7 +190,7 @@ Having conquered by sufferings and received crowns from the divine right hand of
 
 O Bride, Mother, Virgin, the angelic multitudes pray unto thy Son; receive our supplication, O only hope of the wretched, and grant peace unto the world, victories unto the Christ-loving King, and salvation unto us who love thee![^82]
 
-*Another Canon, the same Heirmos:*  
+*Another Canon, the same Irmos:*  
 *Troparia:*
 
 Ye were vouchsafed to obtain supernatural radiance, ineffable joy, and glory; deliver now from tribulations, calamities, and enemy cunning those who honor you with love, O soldiers of Christ, forty martyrs!
@@ -298,7 +298,7 @@ David prophetically cried aloud in the Psalms: "We went through fire and water, 
 
 *We sing Great Compline. At Compline we sing the Canon of the Departed, and the one of the Menaion in order. The Troparia after the first and after the second Trisagion we say for both Saints; and at the last Trisagion, the Kontakion of the Martyrs.*
 
-*At Matins, at "God is the Lord," the Troparion of the Martyrs twice; Glory of Theodore; Both now... Theotokion: "All things beyond comprehension." After the first Kathisma, both Sessional Hymns of the Martyrs; Glory... Both now... Theotokion; and reading of the Martyrs. After the second Kathisma, the Sessional Hymn of Theodore; Glory... Both now... Theotokion; and reading of the Martyrs, or of Theodore. Polyeleos, and Sessional Hymn of the Martyrs twice; Glory... Both now... Theotokion; and reading of the Martyrs. Songs of Ascents [Anabathmoi], the first Antiphon of Tone 4. Prokeimenon, and "Let every breath," and the Gospel of the Martyrs. Psalm 50. Sticheron of the Martyrs. Canons of the Martyrs with the Heirmos to 6, and for Theodore both Canons to 8; Katavasia: "I will open my mouth"; Odes 7 and 8 we said beforehand on Friday.*
+*At Matins, at "God is the Lord," the Troparion of the Martyrs twice; Glory of Theodore; Both now... Theotokion: "All things beyond comprehension." After the first Kathisma, both Sessional Hymns of the Martyrs; Glory... Both now... Theotokion; and reading of the Martyrs. After the second Kathisma, the Sessional Hymn of Theodore; Glory... Both now... Theotokion; and reading of the Martyrs, or of Theodore. Polyeleos, and Sessional Hymn of the Martyrs twice; Glory... Both now... Theotokion; and reading of the Martyrs. Songs of Ascents [Anabathmoi], the first Antiphon of Tone 4. Prokeimenon, and "Let every breath," and the Gospel of the Martyrs. Psalm 50. Sticheron of the Martyrs. Canons of the Martyrs with the Irmos to 6, and for Theodore both Canons to 8; Katavasia: "I will open my mouth"; Odes 7 and 8 we said beforehand on Friday.*
 
 === LEAF p60 === (Fol. 29v)
 

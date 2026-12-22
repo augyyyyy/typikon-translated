@@ -23,7 +23,7 @@ All the prophecies of the Prophets are fulfilled; for He that covered these thin
 *After the 2nd Stichology, Sessional Hymn, Tone 8, Podoben: "The Wisdom and Word of God" (Премꙋ́дрости):*[^2686] [^2687]  
 The all-holy Spirit, having now descended upon the Apostles in the appearance of fire, filled the gatherings of the nations with amazement; for while they spake with fiery tongues, O Lover of mankind, each heard his own language. And so the wonder was recognized by the unbelieving as drunkenness, but by the faithful truly as salvation.[^2688] Therefore we glorify Thy dominion, O Christ God, [praying Thee] richly to send down remission of transgressions upon Thy servants.  
 *Glory, both now: the same.*  
-*Canon of the feast, Tone 7, with the heirmos to 8, and of the saint to 4.*  
+*Canon of the feast, Tone 7, with the irmos to 8, and of the saint to 4.*  
 *After Ode 6, Exapostilarion of the feast, twice.*  
 *At the Aposticha, stichera, Tone 6, Podoben: "Having risen on the third day" (Тридне́венъ):*[^2689]  
 The all-holy Spirit, Who is praised with the Father and with the Son, let us the faithful hymn, unceasingly bowing down, glorifying as God the all-holy Trinity, O ye peoples.  
@@ -37,7 +37,7 @@ When Thou didst send down Thy Spirit, O Lord, upon the Apostles as they sat, the
 
 === LEAF p593 ===
 *On Friday of Holy Pentecost, the Triodion:*[^2692]  
-*Ode 5, Tone 5. Heirmos:*  
+*Ode 5, Tone 5. Irmos:*  
 O Thou Who clothest Thyself with light as with a garment, unto Thee do I rise early and unto Thee do I cry: Enlighten my darkened soul, O Christ, as Thou alone art compassionate.[^2693]  
 *Troparion:*  
 The all-holy Spirit, Who proceeds unconfusedly from the unoriginate Father,[^2694] and rests upon the Son, let us the faithful glorify.  
@@ -47,7 +47,7 @@ Being renewed in our hearts, and edifying and sanctifying those in whom He takes
 The ineffably mighty and almighty, all-holy Spirit, Who renews those who before had been corrupted and enlightens all, let us clearly speak of theologically.  
 *Both now, Theotokion:*  
 O manifest mountain, mountain overshadowed, mountain fat and curdled, which God hath loved:[^2695] O holy Virgin, save thy servants.  
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Unto Thee, the Creator of all, the youths in the furnace, having woven a universal choir, sang: All ye works, praise the Lord, and exalt Him supreme unto all ages.[^2696]  
 *Troparion:*  
 Thou art the preservation and keeping of all that have come to be, O Comforter; save those who sing unto Thee in faith.  
@@ -57,7 +57,7 @@ Thou art the distribution of incorruptible gifts, and the deep of grace, and wea
 The life-originating and life-bearing grace of the divine and Holy Spirit, Which renews us by Its breathing, we hymn and exalt supreme unto the ages.  
 *Both now, Theotokion:*  
 The Fashioner, the Wisdom of God, created an animate temple out of thee, O Virgin; save those who faithfully honor thee, O all-pure one, and exalt Him supreme unto all ages.  
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Rejoice, O Isaiah! The Virgin had in her womb and brought forth a Son, Emmanuel, both God and man; Dayspring is His name:[^2697] Whom magnifying, we call the Virgin blessed.  
 *Troparion:*  
 Thou didst offer our first-fruits unto Thy Father, O Savior, and having bestowed upon us the riches of the divine nature, Thou sentest forth the good and life-creating Holy Spirit, Who is co-unoriginate with Thee, O Master.  
@@ -76,9 +76,9 @@ Thou wast the bridal chamber of the Holy Spirit, O Theotokos, from whom the Fash
 *At "Lord, I have cried," stichera and the entire service of the feast, without readings and entrance, as was directed for the Apodosis of Christ's Ascension.*  
 *Likewise also on this 6th Saturday at Matins, the entire service of the feast, without Polyeleos, Songs of Ascents, and Gospel:*  
 *At Matins:*  
-*First canon of the feast with the heirmos to 8; the heirmos twice.*  
-*Second canon of the feast with the heirmos to 6; the heirmos twice.*  
-*Katavasia: the heirmos of the second canon, "Covered by the divine darkness," both choirs together.*[^2701]  
+*First canon of the feast with the irmos to 8; the irmos twice.*  
+*Second canon of the feast with the irmos to 6; the irmos twice.*  
+*Katavasia: the irmos of the second canon, "Covered by the divine darkness," both choirs together.*[^2701]  
 *Great Doxology, litanies, and dismissal.*  
 *At the dismissal the priest commemorates the saint whose day it is.*  
 *And the First Hour.*  
@@ -87,7 +87,7 @@ Thou wast the bridal chamber of the Holy Spirit, O Theotokos, from whom the Fash
 
 === LEAF p595 ===
 *On Saturday of Holy Pentecost, the Four-Ode Canon:*[^2702]  
-*Ode 6, Tone 6. Heirmos:*  
+*Ode 6, Tone 6. Irmos:*  
 Beholding the sea of life surging with the tempest of temptations, fleeing to Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Greatly-Merciful One.[^2703]  
 *Troparion:*  
 Thou didst operate first in the angelic hosts, granting radiance and enlightening them with the lightnings of the Godhead, O Holy Spirit, and keeping them by a unique sanctification.[^2704]  
@@ -97,7 +97,7 @@ Thou hast revealed the Prophets, having power to foresee with foreknowledge thin
 Lifted up from the earth by reason of divine virtues, Christ's Apostles received the Master's Spirit Who came from heaven, and shone forth with the radiance of the Godhead.  
 *Both now, Theotokion:*  
 The Holy Spirit, having come upon thee, made thee a pure and radiant temple of virginity, an all-pure dwelling for the Son of the Highest, O all-blessed one.  
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The Angel made the furnace dew-yielding for the venerable youths, but the command of God burning up the Chaldeans persuaded the tormentor to cry: Blessed art Thou, O God of our fathers.[^2705]  
 *Troparion:*  
 The all-causing Father and Begetter, the only Son before the ages, and the proceeding Holy Spirit, let us the faithful concordantly glorify evermore: Blessed is the God of our fathers.  
@@ -107,7 +107,7 @@ The Comforter, bearing the personal property of the Godhead, hath now come; for 
 As immovable heavens by Thy Spirit of equal honor, Thou didst establish Thy Disciples, O Christ, to proclaim Thee, the great Sun Who clearly dawned upon us: Blessed is the God of our fathers.  
 *Both now, Theotokion:*  
 In the incarnation of the Word, the Holy Spirit, having overshadowed thee, O Pure One, made thee a divine vessel and radiant ark, O all-pure, blessed one, who gavest birth to God in the flesh.  
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Out of the flame Thou didst pour forth dew for the venerable ones, and the sacrifice of the righteous one Thou didst consume with water; for Thou doest all things, O Christ, simply by willing: Thee do we exalt supreme unto all ages.[^2707]  
 *Troparion:*  
 Incomprehensibly proceeding from the Father, and unconfusedly resting upon the Son, the honorable and almighty Spirit, Thee do we exalt supreme unto the ages.  
@@ -119,7 +119,7 @@ Cleanse us from defilements of soul, wash us from the filth of sin, and grant us
 O Thou Who callest those dwelling in the graves, and renewest the face of all the earth, mortify our earthly members, who worship Thee unto all ages.  
 *Both now, Theotokion:*  
 Thou wast revealed as an earthly heaven, O Pure One, having contained within thy womb the heavenly Word, Who drew near in the flesh unto those upon the earth: Whom we exalt supreme unto the ages.  
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 It is impossible for men to see God, upon Whom the angelic ranks dare not gaze; but through thee, O all-pure one, the incarnate Word was revealed unto men: Whom magnifying, with the heavenly hosts, we call thee blessed.[^2710]  
 *Troparion:*  
 Clearly speaking in fiery tongues, the Disciples burned up the delusion of idols, and illuminated the souls of the faithful with the most radiant divine operation of the Comforter, Who came manifestly.  

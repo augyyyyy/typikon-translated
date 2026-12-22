@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **For Pastoral and Liturgical Review by Father Paul**
-> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1630 Lviv Octoechos (`14` recurring Psalm *Stichoi*, `41` distinct *Podoben* / *Automelon* models invoked `146` times across Tones 1–8, and `64` attested Canon *Heirmoi* across Tones 1–8).
+> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1630 Lviv Octoechos (`14` recurring Psalm *Stichoi*, `41` distinct *Podoben* / *Automelon* models invoked `146` times across Tones 1–8, and `64` attested Canon *Irmoi* across Tones 1–8).
 > Any revision made to a canonical English rendering in `data/liturgical_primitives_registry.json` will automatically propagate across every service in the codex via a single re-compile.
 
 ---
@@ -80,22 +80,22 @@
 
 ---
 
-## 3. Sunday Canon Heirmoi (Attested 8-Tone Cycle: Tones 1–8, Odes 1, 3–9)
+## 3. Sunday Canon Irmoi (Attested 8-Tone Cycle: Tones 1–8, Odes 1, 3–9)
 
-### Tone 1 Canon Heirmoi
+### Tone 1 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 1630 Lviv Octoechos Translation |
 | :---: | :---: | :--- | :--- |
 | Ode 1 | `p13 (f. 14r)` | *Твоя побѣдителнаа десница, бголепно въ крѣпости прославися, тако Безсмертне* | *Thy victorious right hand hath been glorified in strength in a manner befitting God; for, O Immortal One, as almighty it shattered the adversaries, forging a new path for Israel through the deep.* |
 | Ode 3 | `p14 (f. 14v)` | *Пѣ́снь, г̃. Ірмосъ. Единъ свѣдыи чл҃ческаго существа неможеніе, и милостивн* | *Thou Who alone knowest the weakness of human nature, and didst compassionately take form therein: gird me with power from on high, that I may cry unto Thee: Holy is the living temple of Thine ineffable glory, O Lover of mankind!* |
-| Ode 4 | `p10 (Folio 3v (Manuscript replacement: Sunday Matins))` | *Пѣснь д̃ Їрмоса. Гору тя благодатїю Божеїею прїѡсѣннꙋю прозорливыми Аввакум* | *Ode 4: Heirmos:* *Habakkuk, having perceived with prophetic eyes thee as the mountain overshadowed by the grace of God, foreproclaimed that the Holy One of Israel would come forth from thee for our salvation and renewal.* |
-| Ode 5 | `p10 (Folio 3v (Manuscript replacement: Sunday Matins))` | *Пѣснь, є̃ Їрмосъ, Просвѣтивый сїянїемъ пришествїя твоего Хр̃те: и ѡуяснивыи* | *Ode 5: Heirmos:* *O Thou Who didst enlighten the ends of the world with the radiance of Thy coming, O Christ, and didst make them bright by Thy Cross: enlighten with the light of Thy divine knowledge the hearts of those who praise Thee in Orthodox faith.* |
-| Ode 6 | `p10 (Folio 3v (Manuscript replacement: Sunday Matins))` | *Пѣснь ѕ̃ Їрмосъ Ѡбыиде насъ послѣдная бездна, инѣсть избавляющаго: и вмѣних* | *Ode 6: Heirmos:* *The lowest abyss hath compassed us about, and there is none to deliver; and we were accounted as sheep for the slaughter: save Thy people, O our God!* |
-| Ode 7 | `p10 (Folio 4r (Manuscript replacement: Sunday Matins))` | *Пѣснь з̃ Їрмосъ Тебе оумную Богородице пещь размотряемъ вѣрнїи: якоже вы ѡт* | *Ode 7: Heirmos:* *Thee, O Mother of God, we faithful perceive as the spiritual furnace: for as the highly exalted One saved the three children, so hath the praised and all-glorious God of our fathers wholly renewed the world in thy womb.* |
-| Ode 8 | `p10 (Folio 4r (Manuscript replacement: Sunday Matins))` | *Пѣснь и̃ Їрмосъ В пещи ѡтроцы Исраильсти, якоже въ горнилѣ, добротою благоч* | *Ode 8: Heirmos:* *In the furnace the children of Israel, as in a crucible, burning with the beauty of piety purer than gold, said: Bless the Lord, all ye works of the Lord; sing praise and exalt Him supremely unto all ages!* |
-| Ode 9 | `p11 (Folio 4v (Manuscript replacement: Sunday Matins))` | *О́бразъ чистаго рождества́ твоего́, ѡгнепали́маа кꙋпина́ показа́ неѡпа́лнаа* | *Ode 9: Heirmos:* *The unburnt bush showed forth an image of thy pure childbearing; and now we pray thee to quench the furnace of temptations that rages against us, that we may unceasingly magnify thee, O Mother of God.* |
+| Ode 4 | `p10 (Folio 3v (Manuscript replacement: Sunday Matins))` | *Пѣснь д̃ Їрмоса. Гору тя благодатїю Божеїею прїѡсѣннꙋю прозорливыми Аввакум* | *Ode 4: Irmos:* *Habakkuk, having perceived with prophetic eyes thee as the mountain overshadowed by the grace of God, foreproclaimed that the Holy One of Israel would come forth from thee for our salvation and renewal.* |
+| Ode 5 | `p10 (Folio 3v (Manuscript replacement: Sunday Matins))` | *Пѣснь, є̃ Їрмосъ, Просвѣтивый сїянїемъ пришествїя твоего Хр̃те: и ѡуяснивыи* | *Ode 5: Irmos:* *O Thou Who didst enlighten the ends of the world with the radiance of Thy coming, O Christ, and didst make them bright by Thy Cross: enlighten with the light of Thy divine knowledge the hearts of those who praise Thee in Orthodox faith.* |
+| Ode 6 | `p10 (Folio 3v (Manuscript replacement: Sunday Matins))` | *Пѣснь ѕ̃ Їрмосъ Ѡбыиде насъ послѣдная бездна, инѣсть избавляющаго: и вмѣних* | *Ode 6: Irmos:* *The lowest abyss hath compassed us about, and there is none to deliver; and we were accounted as sheep for the slaughter: save Thy people, O our God!* |
+| Ode 7 | `p10 (Folio 4r (Manuscript replacement: Sunday Matins))` | *Пѣснь з̃ Їрмосъ Тебе оумную Богородице пещь размотряемъ вѣрнїи: якоже вы ѡт* | *Ode 7: Irmos:* *Thee, O Mother of God, we faithful perceive as the spiritual furnace: for as the highly exalted One saved the three children, so hath the praised and all-glorious God of our fathers wholly renewed the world in thy womb.* |
+| Ode 8 | `p10 (Folio 4r (Manuscript replacement: Sunday Matins))` | *Пѣснь и̃ Їрмосъ В пещи ѡтроцы Исраильсти, якоже въ горнилѣ, добротою благоч* | *Ode 8: Irmos:* *In the furnace the children of Israel, as in a crucible, burning with the beauty of piety purer than gold, said: Bless the Lord, all ye works of the Lord; sing praise and exalt Him supremely unto all ages!* |
+| Ode 9 | `p11 (Folio 4v (Manuscript replacement: Sunday Matins))` | *О́бразъ чистаго рождества́ твоего́, ѡгнепали́маа кꙋпина́ показа́ неѡпа́лнаа* | *Ode 9: Irmos:* *The unburnt bush showed forth an image of thy pure childbearing; and now we pray thee to quench the furnace of temptations that rages against us, that we may unceasingly magnify thee, O Mother of God.* |
 
-### Tone 2 Canon Heirmoi
+### Tone 2 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 1630 Lviv Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -108,7 +108,7 @@
 | Ode 8 | `p40 (f. 38r)` | *Пѣ́снь, и҃. Ірмо́съ. В подо́біи зла́тѣ неразроши́: Присносꙋ́щнаа Тр(ои)це,* | *In the likeness of gold: O ever-existing Trinity, co-eternal, unoriginate, sole ruler, unchanging unto ages: apart from Thy light-bearers, destroy all the evil assaults of adversaries and disturbances among men; keep Thy servants unharmed ever, O Lord of all!* |
 | Ode 9 | `p40 (f. 38r)` | *Пѣ́снь, ѳ҃. Ірмо́съ. И҆́же пре́жде сл҃нца свѣти́лника бг҃а... свѣ́та безнач* | *He Who before the sun was God, the Luminary... of the unoriginate Light: by His radiance the Son, Light and natural, shone forth with light; ineffably born of the earth, together appearing without departure...* |
 
-### Tone 3 Canon Heirmoi
+### Tone 3 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 1630 Lviv Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -121,20 +121,20 @@
 | Ode 8 | `p74 (f. 73v)` | *Пѣснь, и. Ірмосъ. Въ непостоянномъ огни сококубльшеся, иже блгочестіемъ при* | *"Gathered together in the unenduring fire, yet unharmed by the flame, the youths pre-eminent in piety sang a divine hymn: 'Bless the Lord, all ye works of the Lord; sing and exalt Him above all unto the ages!' "* |
 | Ode 9 | `p74 (f. 74r)` | *Пѣснь, ѳ. Ірмосъ. Новое чюдо, и бголѣпное: Дѣвическою оубо дверь затворену,* | *"A new wonder and God-befitting: for through the closed virginal gate the Lord manifestly passes; bare at His entrance, and flesh-bearing God appeared at His going forth, and the gate remains shut: her unceasingly as Mother of God do we magnify."* |
 
-### Tone 4 Canon Heirmoi
+### Tone 4 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 1630 Lviv Octoechos Translation |
 | :---: | :---: | :--- | :--- |
-| Ode 1 | `p104 (f. 104r)` | *Триста́ты крѣ́пкїѧ, рожде́нся ѡ Дв҃ы, безстра́стїя* | *Ode 1. Heirmos.* *Triadicon Canon. Composition of Metrophanes. Tone 4.[^156]* The deep of the Red Sea: |
-| Ode 3 | `p104 (f. 104r)` | *Пѣ́снь, г҃. Ірмо́съ.* | *Ode 3. Heirmos.* Not by wisdom nor by power: |
-| Ode 4 | `p104 (f. 104r)` | *Пѣ́снь, д҃. Ірмо́съ.* | *Ode 4. Heirmos.* Sitting in glory upon the throne: |
-| Ode 5 | `p105 (f. 104v)` | *Пѣ́снь, є҃. Ірмо́съ.* | *Ode 5. Heirmos.* All things were amazed: |
-| Ode 6 | `p105 (f. 104v)` | *Пѣ́снь, ѕ҃. Ірмо́съ.* | *Ode 6. Heirmos.* Crying aloud, he prefigured: |
-| Ode 7 | `p105 (f. 105r)` | *Пѣ́снь, з҃. Ірмо́съ.* | *Ode 7. Heirmos.* In the furnace the Abrahamic children: |
-| Ode 8 | `p105 (f. 105r)` | *Пѣ́снь, и҃. Ірмо́съ.* | *Ode 8. Heirmos.* Daniel stretched forth his hands: |
-| Ode 9 | `p105 (f. 105r)` | *Пѣ́снь, ѳ҃. Ірмо́съ.* | *Ode 9. Heirmos.* Let every earthborn: |
+| Ode 1 | `p104 (f. 104r)` | *Триста́ты крѣ́пкїѧ, рожде́нся ѡ Дв҃ы, безстра́стїя* | *Ode 1. Irmos.* *Triadicon Canon. Composition of Metrophanes. Tone 4.[^156]* The deep of the Red Sea: |
+| Ode 3 | `p104 (f. 104r)` | *Пѣ́снь, г҃. Ірмо́съ.* | *Ode 3. Irmos.* Not by wisdom nor by power: |
+| Ode 4 | `p104 (f. 104r)` | *Пѣ́снь, д҃. Ірмо́съ.* | *Ode 4. Irmos.* Sitting in glory upon the throne: |
+| Ode 5 | `p105 (f. 104v)` | *Пѣ́снь, є҃. Ірмо́съ.* | *Ode 5. Irmos.* All things were amazed: |
+| Ode 6 | `p105 (f. 104v)` | *Пѣ́снь, ѕ҃. Ірмо́съ.* | *Ode 6. Irmos.* Crying aloud, he prefigured: |
+| Ode 7 | `p105 (f. 105r)` | *Пѣ́снь, з҃. Ірмо́съ.* | *Ode 7. Irmos.* In the furnace the Abrahamic children: |
+| Ode 8 | `p105 (f. 105r)` | *Пѣ́снь, и҃. Ірмо́съ.* | *Ode 8. Irmos.* Daniel stretched forth his hands: |
+| Ode 9 | `p105 (f. 105r)` | *Пѣ́снь, ѳ҃. Ірмо́съ.* | *Ode 9. Irmos.* Let every earthborn: |
 
-### Tone 5 Canon Heirmoi
+### Tone 5 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 1630 Lviv Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -147,7 +147,7 @@
 | Ode 8 | `p139 (f. 140r)` | *Ѻ҆ц҃а̀, и҆ Сн҃а, и҆ прест҃го Дх҃а, срѣ́дъ просла́вилъ єсѝ, Ѻ҆ц҃ꙋ собезнача* | Unto Thee, Creator of all, in the furnace, the youths, weaving a world-wide choir, sang: All ye works, chant unto the Lord, and exalt Him above all unto the ages! |
 | Ode 9 | `p139 (f. 140r)` | *Пѣ́снь, ѳ҃. Ірмо́съ: И҆са́їа ликꙋ́й: Дѣ́ла бо: А҆́нїа чл҃вѣческаѧ по досто́* | Isaiah, dance! A Virgin hath conceived in the womb, and hath borne a Son, Emmanuel, God and man; Orient is His name: Whom magnifying, we call the Virgin blessed! |
 
-### Tone 6 Canon Heirmoi
+### Tone 6 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 1630 Lviv Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -160,7 +160,7 @@
 | Ode 8 | `p172 (f. 173r)` | *Пѣ́снь, и҆. І҆рмо́съ: И҆з̾пла́мени ст҃ы̑мъ ро́сꙋ:* | From the flame Thou didst pour forth dew for the venerable ones... |
 | Ode 9 | `p172 (f. 173r)` | *Пѣ́снь, ѳ҃. І҆рмо́съ:* | It is impossible for men to see God... |
 
-### Tone 7 Canon Heirmoi
+### Tone 7 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 1630 Lviv Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -173,7 +173,7 @@
 | Ode 8 | `p200 (f. 200v)` | *Пѣ́снь, и҃. І҆рмо́съ.* | [1] Unburned by fire in Sinai: |
 | Ode 9 | `p200 (f. 201r)` | *Пѣ́снь, ѳ҃. І҆рмо́съ. [1] Тебе́ па́че ѻ҆ума̀ и҆ є҆стества̀ Мт҃рь Бж҃їю: А҆́* | [1] Thee, the Mother of God above mind and nature: |
 
-### Tone 8 Canon Heirmoi
+### Tone 8 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 1630 Lviv Octoechos Translation |
 | :---: | :---: | :--- | :--- |

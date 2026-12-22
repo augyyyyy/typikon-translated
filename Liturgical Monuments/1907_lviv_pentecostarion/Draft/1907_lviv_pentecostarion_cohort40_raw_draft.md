@@ -150,12 +150,12 @@ Arise, O Lord, help us, and redeem us for Thy name's sake.[^771]
 *The Gospel according to John, 7th Matins Resurrection Gospel: "On the first day of the week..."*[^773]  
 *Having beheld the Resurrection of Christ: Thrice. Psalm 50. And the rest.*
 
-*Then the CANONS: Of Pascha, with the heirmoi and Theotokia, to 6; of Mid-Pentecost, to 4; and of the Samaritan Woman, to 4.*  
+*Then the CANONS: Of Pascha, with the irmoi and Theotokia, to 6; of Mid-Pentecost, to 4; and of the Samaritan Woman, to 4.*  
 *Katavasia: The day of Resurrection:*  
-*Canon of Pascha, Tone 1. Ode 1. Heirmos: The day of Resurrection:*  
+*Canon of Pascha, Tone 1. Ode 1. Irmos: The day of Resurrection:*  
 *Second Canon of Mid-Pentecost.*  
 *The work of Andrew of Crete.*[^774]  
-*Tone 8. Ode 1. Heirmos:*  
+*Tone 8. Ode 1. Irmos:*  
 Thou hast congealed the sea:
 
 *Troparion:*
@@ -172,7 +172,7 @@ Being the ever-flowing stream of true life, O Lord, Thou art our Resurrection; w
 Thou alone didst contain thy Creator in thy womb, O Mother of God, and didst ineffably bear Him in the flesh, and didst remain a Virgin, thy virginity being in no wise defiled; therefore, O Pure One, as thy Son and God, unceasingly pray unto Him ever for thy flock!
 
 *Another Canon, of the Samaritan Woman. The work of Joseph.*[^778]  
-*Tone 4. Ode 1. Heirmos:*  
+*Tone 4. Ode 1. Irmos:*  
 Thou Who didst smite Egypt, and didst drown Pharaoh the tormentor in the sea, didst save the people from servitude, who sang a song of victory after the manner of Moses: For He is glorified![^779]
 
 *Troparion:*
@@ -193,7 +193,7 @@ O Trinity, O Father, Son, and Spirit, save those who honor and glorify Thee with
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 Rejoice, O Fiery Throne; rejoice, O all-golden Lampstand; rejoice, O Cloud of light; rejoice, O Palace of the Word, and living Table, who didst worthily bear Christ, the Bread of life![^783]
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 My heart was established:[^784]
 
 *Troparion:*
@@ -209,7 +209,7 @@ Even if ye believe not His words, ye Jews, believe the works of the Master; why 
 Being One of the Trinity, Thou wast seen as flesh, without changing Thy essence, O Lord, nor burning the incorrupt womb of her that bore Thee, being wholly God and fire!
 
 === LEAF p397 ===
-*Another, Heirmos:*  
+*Another, Irmos:*  
 My heart was established in the Lord, Who gives prayer unto him that prays; for the bow of the mighty hath grown weak, and the feeble have girded themselves with strength.[^788]
 
 *Troparion:*
@@ -237,7 +237,7 @@ Let heaven rejoice, let earthly things be glad, for Christ hath appeared from th
 *Glory, both now and for ever and unto ages of ages. Amen. Tone 4, the same Podoben (Подо́бенъ то́йже):*  
 O Bestower of wisdom and Master, Thou didst present Thyself at the lawful feast, and sitting in the temple, Thou didst teach, saying thus unto all: Come, ye that thirst, drink the water which I now give, whereby all men shall enjoy life from God and delight![^796]
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 The Prophet Habakkuk:[^797]
 
 *Troparion:*
@@ -253,7 +253,7 @@ One work have I shown you, and ye all already marvel, cried Christ unto the Jews
 *Troparion:*
 Many works have I done, and for which work do ye stone Me with stones? cried Christ rebuking the Jews: Is it because I made an entire man whole by a word? Judge not according to appearance, O men![^801]
 
-*Another Heirmos:*  
+*Another Irmos:*  
 I heard Thy report, O God, and was afraid; I considered Thy works and was terrified, O Lord; for the earth is full of Thy praise.[^802]
 
 *Troparion:*
@@ -274,7 +274,7 @@ O transcendent Trinity, Father, Word, and Divine Spirit, of one power, co-unorig
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 The lawgiver of old beheld thee as the unburned bush, and Daniel contemplated the holy mountain, O only Virgin Mother, Sovereign Lady![^806]
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 O Lord our God, peace:[^807]
 
 *Troparion:*
@@ -290,7 +290,7 @@ Praise we send up unto Thy Kingdom, and hymnody we offer unto Thee, Who didst ap
 Thy womb became a Holy Table, having the Heavenly Bread; of which whosoever eats dies not, even as the Nourisher of all hath said, O Mother of God![^809]
 
 === LEAF p399 ===
-*Another, Heirmos:*  
+*Another, Irmos:*  
 Make the light of Thy commandments shine upon me, O Lord, for unto Thee my spirit rises early and sings unto Thee; for Thou art our God, and unto Thee do I flee, O King of peace![^810]
 
 *Troparion:*
@@ -311,7 +311,7 @@ The three-hypostatic Monad, the consubstantial Trinity, the Father, the Word, an
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 Thee do we name the Gate impassable, and the Field untilled, and the Ark bearing the Manna and the Jar, and the Lampstand, and the Censer of immaterial coal, O Pure One![^814]
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 As the waters of the sea:[^815]
 
 *Troparion:*
@@ -326,7 +326,7 @@ The unoriginate Son became originate, having assumed our nature, He became man, 
 *Theotokion:*
 A Virgin after childbirth we hymn thee, a Virgin and Mother we glorify thee, thee alone, O Pure Maiden, Bride of God; for from thee truly God was incarnate, having renewed us!
 
-*Another. Heirmos:*  
+*Another. Irmos:*  
 Let not the waterflood drown me, neither let the deep swallow me up; for I am cast into the depths of the heart of the sea of my evils; therefore I cry as Jonah: Let my life arise from corruption unto Thee, O God![^819]
 
 *Troparion:*

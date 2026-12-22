@@ -1,5 +1,5 @@
 === LEAF p321 ===
-*Ode 9. Heirmos:*[^1249]
+*Ode 9. Irmos:*[^1249]
 Every ear was dismayed at the ineffable condescension of God: how the Most High of His own will came down even unto the flesh, from a virginal womb, having become man. Therefore, O faithful, we magnify the all-pure Theotokos.
 
 *Troparia:*
@@ -57,7 +57,7 @@ Thy martyr, O Lord, Epimachus, in his suffering received an incorruptible crown 
 *Both now, Theotokion or Stavrotheotokion.*
 *At Matins, one Canon of the Octoechos, and two of the Saints.*
 *Canon of the Apostles, bearing the acrostic: "Faithfully will I praise the servants of God. Joseph." Tone 4.*
-*Ode 1. Heirmos:*[^1257]
+*Ode 1. Irmos:*[^1257]
 Thy victorious right hand hath been glorified in strength in a manner befitting God: for that right hand, O Immortal One, as all-powerful, shattered the adversaries, making anew for the Israelites a path through the deep.
 
 *Troparia:*
@@ -71,7 +71,7 @@ Having assembled in faith, let us duly call blessed Stachys, and wise Amplias, a
 Let us call blessed her who is blessed among women: the spiritual mountain of God, the holy ark and table, the all-golden jar, the pure palace of Jesus.
 
 *Another Canon, of the Martyr, Tone 4.*
-*Ode 1. Heirmos:*[^1258]
+*Ode 1. Irmos:*[^1258]
 I will sing unto Thee, O Lord my God, for Thou hast led forth the people from the bondage...
 === END LEAF p323 ===
 
@@ -88,7 +88,7 @@ I will sing unto Thee, O Lord my God, for with divine gifts Thou hast adorned Th
 *Theotokion:*
 I will sing unto Thee, O Lord my God, for without seed Thou wast born from the womb of the Virgin, for whose sake Thou also savest all, as the only One Who art abundantly merciful.
 
-*Ode 3. Heirmos:*[^1259]
+*Ode 3. Irmos:*[^1259]
 O Thou Who alone knowest the weakness of human nature, and mercifully tookest form therein: gird me with power from on high, that I may cry aloud unto Thee, O Holy One: The living temple of Thine ineffable glory, O Lover of mankind!
 
 *Troparia:*
@@ -101,7 +101,7 @@ Thou didst run like a star hastening from the East, and reachedst the cities of 
 *Theotokion:*
 Thou wast shown forth as the radiant bridal chamber of Christ, and the highest throne, O Birthgiver of God, all-immaculate one; for in thee alone having rested, He took away our labors, and prepared future relief for those who are worthy.
 
-*Another Heirmos:*[^1260]
+*Another Irmos:*[^1260]
 The bow of the mighty hath grown weak, and the infirm have girded themselves with power: therefore my heart hath been established in the Lord.
 
 *Troparia:*
@@ -126,7 +126,7 @@ Not departing from the divine nature though He became flesh in thy womb, but hav
 *Stavrotheotokion:*
 The undefiled ewe-lamb of the Word, the incorrupt Virgin Mother, seeing Him Who sprang from her without pain suspended upon the Cross, maternally lamenting as was meet, cried aloud: Woe is me, O my Child! How sufferest Thou willingly, wishing to deliver man from shameful passions?
 
-*Ode 4. Heirmos:*[^1263]
+*Ode 4. Irmos:*[^1263]
 Habakkuk, with farsighted eyes, perceived thee as a mountain overshadowed by the grace of God, from which the Holy One should come forth, for our salvation and renewal.
 
 *Troparia:*
@@ -143,7 +143,7 @@ Thou wast shown forth as higher than the angels, O Sovereign Lady, for unto Him 
 === LEAF p326 === (Fol. 162)
 thou wast counted worthy to contain in thy womb ineffably, and to carry in thine arms as an infant Him Who is more ancient than days and years.
 
-*Another Heirmos:*[^1264]
+*Another Irmos:*[^1264]
 Proclaiming Thy coming upon earth, O Christ God, the prophet cried with rejoicing: Glory to Thy power, O Lord!
 
 *Troparia:*
@@ -154,7 +154,7 @@ Having spat upon earthly things, by death the glorious Epimachus inherited the k
 *Triadikon:*
 The fair-victorious Epimachus proclaimed on the field of contest unto all who knew Him not, the Lord Who is glorified on high with the Father and the Spirit.
 
-*Ode 5. Heirmos:*[^1265]
+*Ode 5. Irmos:*[^1265]
 Thou Who hast enlightened with the brightness of Thy coming, O Christ, and illuminated with Thy Cross the ends of the world: enlighten the hearts of those who praise Thee in an orthodox manner with the light of Thy divine knowledge.
 
 *Troparia:*
@@ -167,7 +167,7 @@ As a precious cornerstone did the honorable church of Heraclea possess thee, O b
 *Theotokion:*
 Beyond understanding thou didst conceive the Word, and gavest birth unto Him, O all-praised one, Whom the Father begat from the womb before the ages, O pure one: therefore as His Mother we duly call thee blessed.
 
-*Another Heirmos:*[^1266]
+*Another Irmos:*[^1266]
 Send down upon us Thy enlightenment, O Lord, and loose us from the gloom of transgressions, O Good One, granting Thy peace.
 
 *Troparia:*
@@ -182,7 +182,7 @@ The glorious Epimachus, God-inspired by God, proclaimed unto those who knew not 
 *Theotokion:*
 Who is able to recount the most glorious manner of thy childbirth beyond speech, O pure one? For beyond speech thou gavest birth unto God incarnate in nature.
 
-*Ode 6. Heirmos:*[^1267]
+*Ode 6. Irmos:*[^1267]
 The lowest depth hath surrounded us, there is none to deliver, we have been accounted as sheep for slaughter: save Thy people, O our God, for Thou art the strength and the setting-right of the infirm!
 
 *Troparia:*
@@ -195,7 +195,7 @@ The divine Urban, pouring forth the life-flowing word and the grace of healings,
 *Theotokion:*
 We sing of thee, through whom we were justified who were formerly condemned, and were joined unto the immaterial ministers, and were counted worthy of Paradise, O blessed and favored of God among women!
 
-*Another Heirmos:*[^1268]
+*Another Irmos:*[^1268]
 The prophet Jonah, praying in the whale, prefigured the three-day burial, crying aloud: Deliver me from corruption, O Jesus, King of powers!
 
 *Troparia:*
@@ -214,7 +214,7 @@ Pray for thy servants, O Virgin Theotokos, unto our God Who was incarnate from t
 === LEAF p328 === (Fol. 163)
 As sacred treasures of the All-Holy Spirit and radiant beams of the Sun of glory, let us duly praise the wise apostles: Apelles, Urban, and Aristobulus, Amplias, Narcissus, and Stachys, whom the grace of our God gathered together.
 
-*Ode 7. Heirmos:*[^1270]
+*Ode 7. Irmos:*[^1270]
 We the faithful perceive thee, O Theotokos, as a spiritual furnace: for as the Exalted One saved the three children, so He renewed the world wholly in thy womb, the praised and most glorious God of the fathers.
 
 *Troparia:*
@@ -227,7 +227,7 @@ The sacred assembly of the faithful with most sacred voices calls thee blessed, 
 *Theotokion:*
 Deliver us from perils and afflictions, and diverse sorrows, and the assault of heathen nations, O all-praised Theotokos: that we may glorify thee, and cry aloud unto thy Son: Blessed art Thou, O God of our fathers, Who art praised!
 
-*Another Heirmos:*[^1271]
+*Another Irmos:*[^1271]
 Once in Babylon the children of Abraham trampled the furnace flame, crying aloud with hymns: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -240,11 +240,11 @@ Proclaiming unto those who knew not the Father, the Word, and the All-Holy Spiri
 *Theotokion:*
 By the unburned bush and the dew-yielding furnace wast thou prefigured, O pure Mother: for ineffably thou gavest birth unto the incarnate Christ God, O blessed one.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 === END LEAF p328 ===
 
 === LEAF p329 ===
-*Ode 8. Heirmos:*[^1272]
+*Ode 8. Irmos:*[^1272]
 In the furnace the children of Israel, as in a crucible, shone more purely than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; sing and exalt Him above all unto all ages!
 
 *Troparia:*
@@ -257,7 +257,7 @@ Let the glorious Stachys and Amplias be sung, and Apelles and Narcissus, and Urb
 *Theotokion:*
 Knowing thee as a wall, and refuge, and ladder leading mankind to the height, O all-immaculate, pure one, we cry aloud: Bless the Lord, all ye works of the Lord; sing and exalt Him above all unto all ages!
 
-*Another Heirmos:*[^1273]
+*Another Irmos:*[^1273]
 Unto Him Who in the form of an angel appeared in the fiery furnace unto the hymn-singers, Christ God: sing, ye children; bless, ye priests; exalt Him above all, ye people, unto all ages!
 
 *Troparia:*
@@ -270,7 +270,7 @@ Unto Christ Who magnified the memory of Epimachus upon earth, and thereby healed
 *Theotokion:*
 Unto the Virgin who ineffably and without seed conceived and gave birth unto Christ our God: sing, ye children; bless, ye priests; exalt her above all, ye people, unto the ages!
 
-*Ode 9. Heirmos:*[^1274]
+*Ode 9. Irmos:*[^1274]
 The unburned bush showed forth a type of thy pure childbirth, and now we pray thee to quench the furnace of temptations that rages against us, that we may unceasingly magnify thee, O Theotokos!
 === END LEAF p329 ===
 
@@ -287,7 +287,7 @@ All your lives indeed became God-like, O divine apostles: vouchsafe that those w
 *Theotokion:*
 Thou bearest Him Who bears all things, and with milk feedest Him Who grants food unto all, a great and awesome mystery beyond the mind, O ark of honorable sanctification, Virgin Theotokos: therefore with faith we call thee blessed.
 
-*Another Heirmos:*[^1275]
+*Another Irmos:*[^1275]
 Thee who didst contain the uncontainable Word in thy womb, wider than the heavens, and more glorious than the cherubim, O pure Theotokos, with songs we magnify!
 
 *Troparia:*

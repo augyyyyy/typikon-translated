@@ -5,7 +5,7 @@
 *At Ode 9, we sing "More honorable than the Cherubim." Exapostilarion of the Fathers: "From the seed of Abraham is brought in;" Glory..., "Chosen of the Patriarchs;" Both now..., "Rejoice, O Bethlehem."*
 *At the Praises, Stichera of the Fathers, 3, Tone 5, Podoben: "Rejoice" (Ра́дꙋйся): "Lift up thy voice;" and of the forefeast, 3, Tone 4, Podoben: "Called from on high" (Зва́нный свы́ше). And a combined tone is performed.*[^358] *Glory..., of the Fathers, Tone 8: "Of legal teachings;" Both now..., "Most blessed art thou, O Virgin Theotokos:"*
 *The Great Doxology; the resurrectional troparion, and the rest, and the dismissal. And the customary procession; Glory..., Both now..., the Gospel Sticheron; and the First Hour in the narthex. At the Hours, the resurrectional troparion; Glory..., of the Fathers; Both now..., the Theotokion of the Hours. After the Trisagion, the Kontakion of the Fathers and of the forefeast, saying them alternately.*
-*At the Liturgy, the Beatitudes from the Canon of the Fathers, Ode 3, on 4; and of the forefeast, Ode 6, on 4. After the Entrance, the resurrectional troparion, and of the Fathers, and of the forefeast. Glory..., Kontakion of the Fathers; Both now..., of the forefeast. Prokimenon, the Hymn of the Fathers, Tone 4: "Blessed art Thou, O Lord, God of our fathers."*[^359] *Verse: "For Thou art righteous in all that Thou hast done for us."*[^360] *Epistle to the Hebrews, composite pericope 328.*[^361] *Alleluia, Tone 4: "O God, with our ears we have heard."*[^362] *Gospel of Matthew, composite pericope 1.*[^363] *The regular reading of the Sunday is omitted. Communion hymn: "Praise the Lord from the heavens;"*[^364] *Another: "Rejoice in the Lord, O ye righteous."*[^365]
+*At the Liturgy, the Beatitudes from the Canon of the Fathers, Ode 3, on 4; and of the forefeast, Ode 6, on 4. After the Entrance, the resurrectional troparion, and of the Fathers, and of the forefeast. Glory..., Kontakion of the Fathers; Both now..., of the forefeast. Prokeimenon, the Hymn of the Fathers, Tone 4: "Blessed art Thou, O Lord, God of our fathers."*[^359] *Verse: "For Thou art righteous in all that Thou hast done for us."*[^360] *Epistle to the Hebrews, composite pericope 328.*[^361] *Alleluia, Tone 4: "O God, with our ears we have heard."*[^362] *Gospel of Matthew, composite pericope 1.*[^363] *The regular reading of the Sunday is omitted. Communion hymn: "Praise the Lord from the heavens;"*[^364] *Another: "Rejoice in the Lord, O ye righteous."*[^365]
 *It is fitting to know concerning the Hours on the Eve of the Nativity of Christ. Note:*
 *If the Nativity of Christ falls on a Sunday or on a Monday, we sing the Hours beforehand on Friday. But if the Nativity of Christ falls on a Tuesday, on a Wednesday, on a Thursday, on a Friday, or on a Saturday, we sing the Hours on the Eve.*[^366]
 
@@ -49,7 +49,7 @@
 === LEAF p285 ===
 *do I endure the reproaches of men; for I received thee blameless from the priests of the temple of the Lord, and what is this that is seen?*
 *Both now..., again the same troparion.*
-*Then the Prokimenon, Tone 4:*
+*Then the Prokeimenon, Tone 4:*
 *The Lord said unto Me: Thou art My Son, this day have I begotten Thee.*[^377]
 *Verse: Ask of Me, and I will give Thee the nations for Thine inheritance, and the uttermost parts of the earth for Thy possession.*[^378]
 *Then the Paremia.*
@@ -113,7 +113,7 @@
 *Then Glory..., Tone 3:*
 *Tell us, Joseph, how is it that from the Holy of Holies thou bringest a Virgin not barren into Bethlehem? I, he said, have searched the prophets, and having received a message from an angel, I have been assured that Mary shall give birth ineffably unto God; and to worship Him the Magi shall come from the east, serving Him with precious gifts. O Thou Who wast incarnate for our sake: Lord, glory to Thee!*
 *Both now..., again the same troparion.*
-*Prokimenon, Tone 4:*
+*Prokeimenon, Tone 4:*
 *Unto us a Child is born, a Son, and unto us is given.*[^391]
 *Verse: Whose government is upon His shoulder.*[^392]
 *The Reading from the Prophecy of Jeremiah (Baruch, Chapter 3):*[^393]

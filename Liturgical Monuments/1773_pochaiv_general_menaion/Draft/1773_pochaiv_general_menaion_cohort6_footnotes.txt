@@ -29,19 +29,19 @@
 [^270]: Matins Gospel lection: Matthew pericope 36 (Matt. 10:16–22).
 [^271]: Codicological rubric providing proper Psalm versicles and Sticheron when celebrating specifically for the Holy Forty Martyrs of Sebaste (Ps. 65:12, 10; LXX 65:12, 10; MT 66:12, 10).
 [^272]: Rubric governing the Matins Canon: Canon of the Theotokos on 4, and the Holy Martyrs on 8.
-[^273]: Tone 5, Ode 1 Heirmos: *Спаси́телю Бг҃ꙋ* (*Spasiteliu Bogu* / *Tō Sōtēri Theō*).
-[^274]: Tone 5, Ode 3 Heirmos: *Си́лою Крⷭ҇та̀ твоегѡ̀ Хрⷭ҇тѐ* (*Siloiu Kresta tvoego Khriste* / *Tē dynamei tou Staurou sou Christe*).
+[^273]: Tone 5, Ode 1 Irmos: *Спаси́телю Бг҃ꙋ* (*Spasiteliu Bogu* / *Tō Sōtēri Theō*).
+[^274]: Tone 5, Ode 3 Irmos: *Си́лою Крⷭ҇та̀ твоегѡ̀ Хрⷭ҇тѐ* (*Siloiu Kresta tvoego Khriste* / *Tē dynamei tou Staurou sou Christe*).
 [^275]: Melodic model witness: Slavonic *Вознесы́йся на Крⷭ҇тъ* (*Voznesyisya na Krestъ*), Tone 4; Greek: Ὁ ὑψωθεὶς ἐν τῷ Σταυρῷ (*Ho hypsōtheis en tō Staurō*).
 [^276]: Stavrotheotokion (Cross-Theotokion) for the Wednesday and Friday liturgical cycles.
-[^277]: Tone 5, Ode 4 Heirmos: *Оу҆слы́шахъ слꙋ́хъ си́лы Крⷭ҇та̀* (*Uslyshakhъ slukhъ sily Kresta* / *Akēkoa tēn akoēn tēs dynameōs tou Staurou*).
-[^278]: Tone 5, Ode 5 Heirmos: *Оу҆́тренююще вопїе́мъ тѝ Гдⷭ҇и* (*Utreniushche vopiemъ ti Gospodi* / *Orthrizontes boōmen soi Kyrie*).
-[^279]: Tone 5, Ode 6 Heirmos: *Ѡ҆бы́де мя̀ бе́здна* (*Obyde mia bezdna* / *Ekyklōsen me abyssos*).
+[^277]: Tone 5, Ode 4 Irmos: *Оу҆слы́шахъ слꙋ́хъ си́лы Крⷭ҇та̀* (*Uslyshakhъ slukhъ sily Kresta* / *Akēkoa tēn akoēn tēs dynameōs tou Staurou*).
+[^278]: Tone 5, Ode 5 Irmos: *Оу҆́тренююще вопїе́мъ тѝ Гдⷭ҇и* (*Utreniushche vopiemъ ti Gospodi* / *Orthrizontes boōmen soi Kyrie*).
+[^279]: Tone 5, Ode 6 Irmos: *Ѡ҆бы́де мя̀ бе́здна* (*Obyde mia bezdna* / *Ekyklōsen me abyssos*).
 [^280]: Slavonic: *Конда́къ во ᲂу҆ста́вѣ* — The rubric directs the reader to the specific proper Kontakion in the local Typikon or Festal Menaion if an appointed proper hymn exists for the saints.
 [^281]: Slavonic: *А҆́ще ли нѣ́сть ᲂу҆ста́ва, глаго́ли се́й Конда́къ, гла́съ, в҃* — Appointing the General Common Kontakion for Multiple Martyrs in Tone 2 (*Свѣти́лницы свѣ́тліи ꙗ҆ви́стеся*).
 [^282]: Melodic model witness: Slavonic *Вы́шнихъ и҆щѧ̀* (*Vyshnikhъ ishcha*), Tone 2; Greek: Τὰ ἄνω ζητῶν (*Ta anō zētōn*).
-[^283]: Tone 5, Ode 7 Heirmos: *Ѻ҆́з̾ па́ри ѻ҆́гненнѣй* (corr. *Ѡ҆́тъ па́ры ѻ҆́гненнѣй* / *Ek phlogos tois hosiois*).
-[^284]: Tone 5, Ode 8 Heirmos: *И҆з̾ ѻ҆ц҃а̀ пре́жде вѣ̑къ* (*Iz Otssa prezhde vѣkъ* / *Ton ek Patros pro aiōnōn*).
-[^285]: Tone 5, Ode 9 Heirmos: *Тя̀ па́че ᲂу҆ма̀ и҆ словесѐ* (*Tia pache uma i slovese* / *Se tēn hyper noun kai logon*).
+[^283]: Tone 5, Ode 7 Irmos: *Ѻ҆́з̾ па́ри ѻ҆́гненнѣй* (corr. *Ѡ҆́тъ па́ры ѻ҆́гненнѣй* / *Ek phlogos tois hosiois*).
+[^284]: Tone 5, Ode 8 Irmos: *И҆з̾ ѻ҆ц҃а̀ пре́жде вѣ̑къ* (*Iz Otssa prezhde vѣkъ* / *Ton ek Patros pro aiōnōn*).
+[^285]: Tone 5, Ode 9 Irmos: *Тя̀ па́че ᲂу҆ма̀ и҆ словесѐ* (*Tia pache uma i slovese* / *Se tēn hyper noun kai logon*).
 [^286]: Slavonic *Свѣти́ленъ* (*Svѣtilenъ*), corresponding to the Greek Photogogikon / Exapostilarion chanted at the conclusion of the Matins canon.
 [^287]: Melodic model witness: Slavonic *Ѡ҆ пресла́внагѡ чꙋдесѐ* (*O preslavnago chudese*), Tone 8; Greek: Ὢ τοῦ παραδόξου θαύματος (*Ō tou paradoxou thaumatos*).
 [^288]: Liturgy Prokeimenon: Psalm 15:3 (LXX 15:3; MT 16:3), with Verse from Psalm 15:8 (LXX 15:8; MT 16:8).

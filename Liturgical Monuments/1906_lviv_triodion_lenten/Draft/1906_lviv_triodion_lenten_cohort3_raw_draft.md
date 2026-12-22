@@ -17,7 +17,7 @@ From the unquenchable fire, and from lightless darkness, from the gnashing of te
 *Katavasia:*
 *My spirit rises early unto Thee, O God, for Thy commandments are a light of Thy coming; wherewith do Thou enlighten our mind, O Master, and guide us unto the path of life.*
 
-*Ode 6. Heirmos: "Held fast by many sins:"*
+*Ode 6. Irmos: "Held fast by many sins:"*
 
 Having loosed the pains of death by suffering, O Author of life, our God: give rest unto Thy servants who have fallen asleep from the ages.
 
@@ -58,7 +58,7 @@ On this day, the most divine Fathers instituted the commemoration of all people 
 
 and having endured all other manners of death; likewise being poor and infirm, they were not accounted worthy of the prescribed psalms and memorial hymns. Moved by love for mankind, the divine Fathers decreed that the Catholic Church celebrate a general commemoration of all these, having received this tradition from the holy Apostles, so that those who did not receive the individual prescribed services may also be remembered in this common commemoration, showing that what is done on their behalf procures great benefit for them. In one way, then, the Church of God makes commemoration for souls thus. In the second place, since they intended to set the Second Coming of Christ upon the following day, they fittingly make commemoration of souls, as it were supplicating the dread and impartial Judge to show His customary mercy unto them and to establish them in the promised delight. In another way, as the holy Fathers intend to set forth Adam’s expulsion on the coming Sunday, they devise this day as a kind of resting-place, and most conclusively of all, by our present resting-place today, they might begin as it were from the beginning; for the last of all who have lived among us shall be examined at the unendurable judgment, and by terrifying men with these things, they may make them well-disposed toward the ascetical struggles of the Fast. We always make commemoration of souls on Saturday, because "Sabbath" signifies "rest" in Hebrew; and for the dead, as having rested from worldly and all other cares, on the day of rest we make supplications for them; which indeed is observed on every Saturday, but today we commemorate them universally, praying for every pious soul. For the divine Fathers knew that the memorials made for the reposed—I mean alms and liturgies—bring them great relief and benefit; and they urge the Church to perform this both privately and in common, having received this from the holy Apostles, as has been said. Even as Dionysius the Areopagite says, that the things done for them benefit souls;[^49] and this is testified by many others as well. Gregory the Theologian also establishes that offerings for the departed are good, in his funeral oration on his brother Caesarius; and the great Chrysostom, writing to the Philippians, says thus: "Let us devise benefit for the departed; let us give them fitting assistance—alms, I mean, and oblations; for this brings great alleviation to them, and especially gain and benefit. For not in vain was this decreed, nor was it by chance that it was handed down to the Church of God by His all-wise disciples, that the priests should make commemoration of the reposed in faith at the dread Mysteries." And again: "Include in thy testament thy children and relatives, and let thy document have an heir and one name; but let not thy memorial leave the poor without a portion, and I will be surety for them." Whatsoever things are done for the departed provide benefit, as the divine Fathers declare. For this reason we make commemoration of souls; do Thou, O Master Christ, establish them in the dwellings of Thy righteous ones, and have mercy on us, as Thou alone art immortal. Amen.
 
-*Ode 7. Heirmos: "Thou Who in the beginning didst establish the earth:"*
+*Ode 7. Irmos: "Thou Who in the beginning didst establish the earth:"*
 
 Commemorating those who have piously departed from the ages, we cry out: Blessed art Thou unto the ages, O Lord God of our fathers.
 
@@ -81,7 +81,7 @@ O merciful Savior, Who didst fashion dust from the earth and quickened the flesh
 *Katavasia:*
 *Thou Who in the beginning didst establish the earth, and by the Word didst make firm the heavens: blessed art Thou unto the ages, O Lord God of our fathers.*
 
-*Ode 8. Heirmos: "Glorified on the holy mountain:"*
+*Ode 8. Irmos: "Glorified on the holy mountain:"*
 
 O Lord of glory, Who didst first destroy the shadow of death and didst shine forth as the sun from the tomb: make sons of Thy resurrection all who have died in faith unto the ages.
 
@@ -101,10 +101,10 @@ Let us bless the Father, Son, and Holy Spirit, the Lord.
 
 *[Margin: Y]* Thou hast been revealed as a sealed fountain of living water, O Virgin Theotokos; for having given birth without a man unto the Lord, thou dost water the faithful with the water of immortality unto the ages.[^54]
 
-*Let us praise, bless, and worship the Lord. Heirmos:*
+*Let us praise, bless, and worship the Lord. Irmos:*
 *Praise the Lord and exalt Him above all unto all ages, Who was glorified on the holy mountain and by fire in the bush revealed the mystery of the Ever-Virgin unto Moses.*
 
-*Ode 9. Heirmos: "The birthgiving of the Ever-Virgin revealed on the mountain:"*[^53]
+*Ode 9. Irmos: "The birthgiving of the Ever-Virgin revealed on the mountain:"*[^53]
 
 Where the dwelling of Thy joyful Saints is, O Lord: account worthy all who have fallen asleep from the ages in faith and hope to rejoice.
 
@@ -237,7 +237,7 @@ Woe is me, O darkened soul! How long wilt thou not desist from evil? How long wi
 
 *Canon, the composition of lord Theodore the Studite.*[^66]
 
-*Ode 1, Tone 6. Heirmos:*
+*Ode 1, Tone 6. Irmos:*
 *He was a helper and protector unto my salvation; He is my God, and I will glorify Him; my father's God, and I will exalt Him; for He is gloriously glorified.*
 
 Pondering the dread day of Thine ineffable coming, I am seized with dread; trembling, I foresee that day wherein Thou shalt sit in judgment over the living and the dead, O my all-powerful God.
@@ -264,7 +264,7 @@ Who has ever given birth to a son without the sowing of fatherly laws? Yet the F
 
 *Katavasia: "He was a helper and protector:"*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Establish, O Lord, upon the rock of Thy commandments my shaken heart, for Thou alone art holy and the Lord.*
 
 The Lord comes, and who shall endure His dread presence?[^69] Who shall appear before His face? But be ready, O my soul, to meet Him!
@@ -301,7 +301,7 @@ In the valley of weeping, in the place which Thou hast appointed, when Thou shal
 
 O good Virgin Theotokos, hope of the world, I pray for thine only and dread intercession: have compassion upon a people in distress and trial;[^72] entreat the merciful God that our souls may be delivered from all wrath, O thou who alone art blessed.
 
-*Ode 4. Heirmos: "The Prophet heard:"*
+*Ode 4. Irmos: "The Prophet heard:"*
 
 The day is at hand, the judgment is already at the doors: watch, O soul, where kings and princes, rich and poor are gathered together, and each man shall receive according to the worth of what he has done.
 
@@ -330,7 +330,7 @@ O Virgin who didst give birth to an Infant and preserved thy purity, thou hast b
 *Katavasia:*
 *The Prophet heard of Thy coming, O Lord, and was afraid, that Thou wast to be born of a Virgin and appear unto men, and he said: "I have heard report of Thee and was afraid: glory to Thy power, O Lord."*
 
-*Ode 5. Heirmos: "Rising early from the night:"*
+*Ode 5. Irmos: "Rising early from the night:"*
 
 There is ineffable trembling and fear there; for the Lord comes, and each man's deed with Him: and who henceforth will not weep for himself?
 
@@ -355,7 +355,7 @@ In thy birthgiving beyond nature, O pure one, the laws of nature were clearly di
 *Katavasia:*
 *Do Thou Who art the Lover of mankind enlighten me who rise early from the night, I pray Thee, and guide me in Thy commandments, and teach me, O Savior, to do Thy will.*
 
-*Ode 6. Heirmos: "I cried with all my heart:"*
+*Ode 6. Irmos: "I cried with all my heart:"*
 
 At Thy dread coming, O Christ, when Thou shalt appear from heaven, and the thrones shall be set up, and the books opened: spare, spare Thy creature then, O Savior.
 
@@ -401,7 +401,7 @@ all having passed over unto incorruption, and having one appearance, and the ele
 *[Margin: pleasures]*
 Which things the Church of God having received in every way does not consider that delight and the kingdom are one thing, but rather to be with God in the dwelling of the Saints, who behold that unceasing radiance and ascension. And torment and darkness and suchlike, to be estrangement from God, and the souls being scorched by conscience, seeing how through negligence and temporary pleasure they were deprived of divine glory. Through Thine ineffable love for mankind, O Christ God, account us worthy of Thy longed-for voice, and number us with those at Thy right hand, and have mercy on us. Amen.
 
-*Ode 7. Heirmos: "We have sinned, we have transgressed:"*
+*Ode 7. Irmos: "We have sinned, we have transgressed:"*
 
 Let us fall down and weep before that judgment, O ye faithful, when the heavens shall perish, the stars fall, and all the earth be shaken, that at the end we may find the God of our fathers merciful.
 
@@ -426,7 +426,7 @@ The most comely God comes forth from the bridal chamber of thy womb, as a King c
 *Katavasia:*
 *We have sinned, we have transgressed, we have done unrighteously before Thee, neither have we kept nor done as Thou hast commanded us: but deliver us not up utterly, O God of our fathers.*[^85]
 
-*Ode 8. Heirmos: "Him Whom the heavenly hosts glorify:"*
+*Ode 8. Irmos: "Him Whom the heavenly hosts glorify:"*
 
 Pondering the meeting of Thy dread Second Coming, O Lord, I tremble at Thy threat, I fear Thy wrath: from this hour, I cry: save me unto the ages!
 

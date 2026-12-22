@@ -77,7 +77,7 @@ from so many dangers? Who would have preserved us free until now? We will not de
 
 *Then, Psalm 50:* Have mercy on me, O God, according to Thy great mercy: *written, (see fol. 6)*[^452]
 
-*After this, The Supplicatory Canon to the Most Holy Theotokos. The composition of Kyr Theophanes.[^453] Tone 8. Ode 1. Heirmos:*
+*After this, The Supplicatory Canon to the Most Holy Theotokos. The composition of Kyr Theophanes.[^453] Tone 8. Ode 1. Irmos:*
 
 *Having passed through the water as upon dry land, and having escaped the evil of Egypt, the Israelite cried aloud: Unto our Deliverer and God let us sing!*
 
@@ -112,7 +112,7 @@ an unbreakable rampart and protectress.
 
 *This Katavasia is sung after each Ode.*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 *O Lord, Vault-Framer of the heavenly dome and Builder of the Church, do Thou establish me in Thy love, O Summit of desires and Confirmation of the faithful, O only Lover of mankind.*
 
@@ -154,7 +154,7 @@ As the all-immaculate bride of the Creator, as the unwedded Mother, the receptac
 
 and undefiled one; disperse the cloud of passions, and vouchsafe me by thy prayers to partake of what is highest and of the never-setting light.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 *I have heard, O Lord, the mystery of Thy dispensation; I have considered Thy works, and glorified Thy Divinity.*
 
@@ -178,7 +178,7 @@ Lying in sins upon the bed of my sickness, as thou art a lover of mankind, help 
 
 *Katavasia:* Save from dangers...
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 *Enlighten us by Thy commandments, O Lord, and by Thy high arm; and grant Thy peace unto us, O only Lover of mankind.*
 
@@ -203,7 +203,7 @@ Heal the infirmity of my soul, O pure one, having visited it with thy visitation
 
 *Katavasia:* Save from dangers...
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 *My prayer will I pour out unto the Lord, and unto Him will I declare my sorrow; for my soul is filled with evils, and my life has drawn near unto hades; but like Jonah I pray: From corruption, O my God, raise me up.*
 
@@ -306,7 +306,7 @@ Save, O God, Thy people: *in its entirety unto the end.*
 **[Right Page — Fol. 157r]**
 *To the Theotokos. [Fol. 157r]*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 *The youth who came from Judea to Babylon of old, established by faith, trampled upon the flame of the furnace, crying: Blessed art Thou, O God of our fathers!*
 

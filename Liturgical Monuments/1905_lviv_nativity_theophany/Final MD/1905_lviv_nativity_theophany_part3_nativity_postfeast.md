@@ -115,7 +115,7 @@ Why art thou amazed, O Mary? What strikes awe at that which is in thee? Because 
 *Glory... Both now... The same once more.*
 *Psalm 50:*[^302]
 Have mercy on me, O God... (see p. 12).[^303]
-*Canons of the Nativity, the Heirmoi of both canons twice; Troparia to make 12. Katavasia: the Heirmoi of both canons. After Ode 6, Kontakion of the Feast: "Today the Virgin" (see p. 109);[^304] Ikos: "Bethlehem made Eden open" (p. 109);[^305] and the Hypakoe: "The star led the Magi" (p. 105).[^306]*
+*Canons of the Nativity, the Irmoi of both canons twice; Troparia to make 12. Katavasia: the Irmoi of both canons. After Ode 6, Kontakion of the Feast: "Today the Virgin" (see p. 109);[^304] Ikos: "Bethlehem made Eden open" (p. 109);[^305] and the Hypakoe: "The star led the Magi" (p. 105).[^306]*
 
 *After Ode 6, Kontakion, Tone 6:*[^307]
 He Who was born before the morning star from the Father without a mother, was incarnate on earth today without a father from thee; therefore the star brings good tidings to the Magi, and angels with shepherds sing of thy ineffable childbearing, O Full of Grace![^308]
@@ -135,9 +135,9 @@ Today the invisible nature is united to men from the Virgin; today the immeasura
 *Both now... Tone 2:*
 Today Christ is born in Bethlehem of the Virgin; today He Who is without beginning begins to be, and the Word becomes incarnate; the heavenly hosts rejoice, and the earth with mankind makes merry; the Magi offer gifts to the Master; the shepherds marvel at Him Who was born; and we unceasingly cry aloud: Glory to God in the highest, and on earth peace, good will among men!
 *After this, the Great Doxology: "Glory to God in the highest" (see p. 118).[^320] After the Trisagion, the Troparion of the Feast: "Today the Church celebrates" (p. 127);[^321] Glory... Both now...: "Thy Nativity, O Christ" (p. 121);[^322] Litany: "Have mercy on us, O God" (p. 62);[^323] and the Litany: "Let us complete our morning prayer" (p. 63);[^324] and the Dismissal.*[^325]
-*If the Synaxis falls on Monday: at "God is the Lord," the Troparion of the Nativity twice: "Thy Nativity, O Christ" (p. 121);[^326] Glory: to the Ancestors of God: "Proclaim the wonders, O Joseph" (p. 129);[^327] Both now: "Thy Nativity, O Christ..." Two regular Kathismata with the Sessional Hymns of the Nativity: "After the Psalms" (p. 99).[^328] Psalm 50, and straightway the Canon: Three Canons for 14: the first of the Nativity with the Heirmos for 6, the Heirmos twice; then the second of the Nativity for 4, and of the Ancestors of God for 4. Katavasia of the Nativity after each Ode.*[^329]
+*If the Synaxis falls on Monday: at "God is the Lord," the Troparion of the Nativity twice: "Thy Nativity, O Christ" (p. 121);[^326] Glory: to the Ancestors of God: "Proclaim the wonders, O Joseph" (p. 129);[^327] Both now: "Thy Nativity, O Christ..." Two regular Kathismata with the Sessional Hymns of the Nativity: "After the Psalms" (p. 99).[^328] Psalm 50, and straightway the Canon: Three Canons for 14: the first of the Nativity with the Irmos for 6, the Irmos twice; then the second of the Nativity for 4, and of the Ancestors of God for 4. Katavasia of the Nativity after each Ode.*[^329]
 *Canon of the Ancestors of God:*[^330]
-*Tone 4. Ode 1. Heirmos:*[^331]
+*Tone 4. Ode 1. Irmos:*[^331]
 I will sing unto Thee, O Lord my God, for Thou hast led Thy people out of the bondage of Egypt, and hast covered the chariots and power of Pharaoh.
 As many of us as celebrate the Nativity of Him Who was incarnate for our sake, with joy let us sing of James, the Brother of the Lord, and David, the Ancestor of God.[^332]
 
@@ -145,7 +145,7 @@ The angelic choirs stood before Joseph in Bethlehem, saying: Glory to God in the
 O David, Ancestor of God, with psalteries, having brought along righteous James, sing of the Lord Who is incarnate from the root of Jesse.
 *Theotokion:*
 I will sing unto Thee, O Lord my God, for Thou wast born of a mother, the Holy Virgin, and hast shown her to be the hope of our souls.
-*Ode 3. Heirmos:*[^333]
+*Ode 3. Irmos:*[^333]
 O Christ God, Thou Confirmation of those who hope in Thee, confirm us in Thy Orthodox faith, as Thou art the Lover of mankind.
 Let us all with the angels sing of Christ God Who was born in the flesh of the Virgin without seed, crying aloud: Glory to God in the highest!
 O faithful, with David and James let us worthily honor with hymns the all-festal feast of Him Who emptied Himself for our sake.
@@ -158,14 +158,14 @@ Let us worthily hymn righteous Joseph the Betrothed of the Virgin, and with Davi
 
 for having walked the righteous path, they worthily attained the heavenly mansions; rejoicing with the angels, they ask remission of sins for us.[^337]
 *Glory... Both now... Of the Nativity.*[^338]
-*Ode 4. Heirmos:*[^339]
+*Ode 4. Irmos:*[^339]
 Proclaiming the coming of Thy manifestation on earth, O Christ God, [the Prophet] cried with gladness: Glory to Thy power, O Lord!
 With the Magi let us worship Him Who was born, and with the angels and Joseph let us rejoice, crying out in a manner fitting for God: Glory in the highest to Christ God!
 Christ, reigning over all kings, being born according to the flesh from the seed of David, accepted chosen James as brother, even as He was pleased.
 The Lord, having appeared in the flesh from the Virgin, glorifies together your memory, O holy ones, James, best of the Apostles, and all-blessed David.
 *Theotokion:*
 Surpassing the ranks of the Cherubim, and having borne in the flesh God Carried in thy arms: Rejoice, O unwedded Mother of God!
-*Ode 5. Heirmos:*[^340]
+*Ode 5. Irmos:*[^340]
 Thou Who hast shone forth light, and enlightened the morning, and shown the day: Glory to Thee, glory to Thee, O Jesus, Son of God!
 O God incarnate, Who wast well pleased to be born of the pure Virgin: Glory to Thee, glory to Thee, cried Joseph!
 Thou Who wast born of the Virgin and hast made radiant the memory of David and James: Glory to Thee, glory to Thee, O Jesus, Son of God!
@@ -173,7 +173,7 @@ Thou Who wast born of the Virgin and hast made radiant the memory of David and J
 Him Whom the prophet David called by divine inspiration the rain upon the fleece, James proclaimed as Jesus the Son of God.
 *Theotokion:*
 Unceasingly creation brings to thee, O Virgin, the voice of the angel: Rejoice, O pure Mother of Jesus the Son of God!
-*Ode 6. Heirmos:*[^341]
+*Ode 6. Irmos:*[^341]
 Prefiguring the three-day burial, the Prophet Jonah cried out, praying in the sea-monster: Deliver me from corruption, O Jesus, King of powers!
 The heavenly ranks stood in awe around the cave, and unceasingly sang of the most pure Nativity: Glory in the highest to God Who was born!
 Thou didst sit upon the throne, as Thou didst swear, O Master, to the Prophet David, having come forth from the fruit of his loins; and to James Thou didst deliver the throne of the Church, O Christ.
@@ -184,21 +184,21 @@ We pray thee for thy servants, O Virgin Mother of God: pray to Him Who was incar
 Today divine David is filled with gladness, and Joseph with James offers praise; for receiving the crown by kinship with Christ, they rejoice, and hymn Him Who was ineffably born on earth, crying aloud: O Merciful One, save those who honor Thee!
 *Ikos:*[^343]
 By ineffable counsel the Bodiless One is born in the flesh; the Uncircumscribed is now circumscribed in body; and He saves immutably both natures. He Who by nature is without beginning and alone timeless receives a beginning; He, the all-perfect, is seen as an infant; He Who upholds all things is borne in arms; therefore, as God He crowns by His Nativity those honored by kinship with Him; whom glorifying with faith, unceasingly we cry aloud: O Merciful One, save those who honor Thee!
-*Ode 7. Heirmos:*[^344]
+*Ode 7. Irmos:*[^344]
 The Abrahamic youths of old in Babylon trampled down the fiery furnace flame, crying aloud with hymns: Blessed art Thou, O God of our fathers!
 At the childbearing beyond word of Mary, the Mother of God, the angelic choirs marveled, crying to Joseph: Glory in the highest, and on earth peace!
 David having been indeed the friend of the Bridegroom, and James the chamberlain of the divine Church, said: Blessed art Thou, O God, Who wast incarnate for our sake!
 O thou king among prophets and prophet among kings, with wise-minded James sing unto us: Blessed art Thou, O Christ, Who wast incarnate for our sake!
 *Theotokion:*
 In the unburnt bush and the dew-yielding furnace, thou wast prefigured, O most pure Mother, without seed thou didst give birth to God incarnate, O Ever-blessed One.
-*Ode 8. Heirmos:*[^345]
+*Ode 8. Irmos:*[^345]
 Christ the King, Whom the captive youths confessed in the furnace, saying with a loud voice: All ye works, praise the Lord!
 Christ incarnate, Whom the heavenly hosts glorified, Joseph the Betrothed also unceasingly hymns: All ye works, praise the Lord, and supreme exalt Him unto the ages!
 Praise Christ born of the Virgin, Who has magnified the sacred memory of David and James as His friends: All ye works, praise the Lord, and supreme exalt Him unto the ages!
 *Theotokion:*
 Praise Christ the King, Whom Mary the Mother of God bore for us, and after childbearing remained a pure Virgin: All ye works, praise the Lord, and supreme exalt Him unto the ages!
-*At Ode 9, instead of "More honorable," the Heirmos of the Canon of the Nativity: "A strange mystery" (see p. 112),[^346] with the Refrains of the Nativity.*
-*Ode 9. Heirmos:*[^347]
+*At Ode 9, instead of "More honorable," the Irmos of the Canon of the Nativity: "A strange mystery" (see p. 112),[^346] with the Refrains of the Nativity.*
+*Ode 9. Irmos:*[^347]
 Moses beheld the unburnt bush upon the mountain; Joseph heard the ineffable childbearing in the cave, O undefiled Virgin, unwedded Mother: with hymns, O Mother of God, we magnify thee.
 All creation served with trembling Him Who was born of the Virgin: the heavens with a star; the earth with a manger; the mountain with a cave; the Magi with gifts; the shepherds with wonders; and the angels with: Glory to God in the highest!
 
@@ -233,7 +233,7 @@ Arise, O Lord, into Thy rest, Thou and the ark of Thy holiness.
 When the Magi were departed... (see p. 34).[^373]
 *Instead of "It is truly meet," we sing:*[^374]
 *Refrain:* Magnify, O my soul, the most pure Virgin Mother of God, more honorable than the heavenly hosts.
-*And the Heirmos:*
+*And the Irmos:*
 Easier for us, because of fear, would be to love silence as free from danger; while out of love, O Virgin, to weave intricately constructed hymns is difficult; but, O Mother, give us strength equal to our intent.[^375]
 *Communion Hymn:*[^376]
 The Lord has sent redemption unto His people. Alleluia!
@@ -317,8 +317,8 @@ God stood in the congregation of gods, and in the midst He judges gods.[^428]
 He will give strength and power unto His people; blessed is God.[^429]
 *Glory: Both now: Alleluia (3).*
 *Canon.*[^430]
-*First Canon of the Feast, with the Heirmos for 6: "Christ is born..." (see p. 103);[^431] and two Canons of the Saints for 8.*
-*Canon of the Apostle, Tone 7. Ode 1. Heirmos:*[^432]
+*First Canon of the Feast, with the Irmos for 6: "Christ is born..." (see p. 103);[^431] and two Canons of the Saints for 8.*
+*Canon of the Apostle, Tone 7. Ode 1. Irmos:*[^432]
 He Who shatters battles with a high arm, Christ shook horse and rider into the Red Sea; but He saved Israel as they sang a song of victory.
 *Troparia:*
 Come, with crowns of hymns let us gloriously crown the church of Christ's first-martyr; and crowned by the divine grace of Stephen, let us sing a song of victory.
@@ -327,7 +327,7 @@ Thou wast worthily called to the aid of Christ's Apostles, and didst become a fa
 
 *Theotokion:*[^434]
 For mankind's sake, O Christ, having assumed man from the Virgin, Thou wast swaddled as an infant; and Thy first-martyr, pelted by the hurling of stones, puts off the old man.
-*Another Canon, of the Venerable, Tone 4. Ode 1. Heirmos:*[^435]
+*Another Canon, of the Venerable, Tone 4. Ode 1. Irmos:*[^435]
 Having traversed the deep of the Red Sea with dry feet, ancient Israel of old conquered the power of Amalek in the wilderness by Moses' hands stretched out in the form of a cross.
 *Troparia:*
 Seeing the inscription upon thy venerable face, the cherubim step back from the tree of life; and the flaming sword most reverently turns its back unto thee, O all-wise Theodore.[^436]
@@ -337,7 +337,7 @@ Adorned with all wisdom, O father Theodore, thou didst openly rebuke the champio
 *Theotokion:*
 Thou wast the receptacle of transcendent Wisdom, O most pure Mother of God, the sole salvation and hymn of the faithful; for unto us thou hast today given birth to divine redemption.
 
-*Ode 3. Heirmos:*[^440]
+*Ode 3. Irmos:*[^440]
 O Thou Who by Thy command didst establish the earth upon nothing, and didst suspend what by gravity is held by no support; on the immovable rock of Thy commandments, O Christ, establish Thy Church, O Thou Who alone art good and the Lover of mankind.
 *Troparia:*
 Lawfully, as a soldier of Christ, did Stephen array himself against the murderers of God; clad in His invincible power, he rebuked all the evil opposition of the lawless.[^441]
@@ -345,7 +345,7 @@ Kindled with zeal for Christ's love and stripped for contests, filled with faith
 As a preacher of the hidden and truly divine life, having as it were forgotten the present life, the first-martyr preferred a victorious death for the truth, O Master.[^443]
 *Theotokion:*
 For our sake the Master entered into the earthly cave in a manner of condescension; and Stephen, the leader of the martyrs, departs from human heaviness, conquered by the love of the Master.
-*Another Canon. Heirmos:*[^444]
+*Another Canon. Irmos:*[^444]
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and refuge, and foundation.
 *Troparia:*
 Having nothing wherewith to contradict thy teachings, O venerable one, he who was full of Hellenic madness turned unto wounds.[^445]
@@ -364,7 +364,7 @@ Apostle of Christ, first of deacons, wise first-martyr, crown of martyrs, having
 Thou wast a mouth of boldness, putting the pride of the tormentor to shame with lofty wisdom through the endurance of thy sufferings; for being wounded in the face, O Theodore, for the all-venerable icon of Christ, thou didst confirm all to venerate and glorify it, asking great mercy for us.
 *Both now: Theotokion:*[^451]
 Beholding her seedless birth-giving, the all-undefiled one marveled, and unto Him Who was born of her said: "Though Thou art clothed in human form, yet deeds proclaim Thee God, O beginningless Child, co-beginningless with the beginningless Father, Who grantest great mercy unto all."
-*Ode 4. Heirmos:*[^452]
+*Ode 4. Irmos:*[^452]
 Perceiving Thy divine self-emptying, foresightedly Habakkuk cried aloud unto Thee with trembling, O Christ: For the salvation of Thy people, to save Thine anointed ones art Thou come.
 *Troparia:*
 Emulating the zeal of the angels, and radiantly adorned with an angelic countenance, thou dost behold the divine glory and its illuminations.[^453]
@@ -372,7 +372,7 @@ The slanderer shows himself to be judge and tormentor, a manslayer and the fathe
 As first of the martyrs, having opened for us the path into martyrdom, Stephen, bearer of the crown, rejoices, being crowned with the martyrs' crown.[^455]
 *Theotokion:*
 Having shone forth from the Virgin like the sun, and Stephen having dawned with Thee like the morning star, O Christ, Thou dost adorn the glorious memory of the first-martyr with Thine own brightness.[^456]
-*Another Canon. Heirmos:*[^457]
+*Another Canon. Irmos:*[^457]
 Beholding Thee lifted up upon the Cross, O Sun of righteousness, the Church stood in her order, worthily crying aloud: Glory to Thy power, O Lord.
 *Troparia:*
 Stretched out upon a bench, thou wast branded, O Theodore, because thou didst venerate the icon of Christ and of the Mother of God, through the violence of fury and barbarian cruelty.[^458]
@@ -380,7 +380,7 @@ Having served the Master from thy youth, and possessing unceasing longing for Hi
 Like a luminary, as the sun, O God-bearing father, thou didst hasten from the East, emitting the rays of thy confession and of thy high-minded and most valiant opposition.[^460]
 *Theotokion:*
 Blessed is God the Word Who comes to Bethlehem in His compassion from thine unwedded and most pure womb, O all-pure one; entreat Him now to save those who have recourse unto thee.[^461]
-*Ode 5. Heirmos:*[^462]
+*Ode 5. Irmos:*[^462]
 O Thou Who deckest Thyself with light as with a garment, unto Thee I rise early, and unto Thee I cry: Enlighten my darkened soul, O Christ, as Thou alone art compassionate.
 *Troparia:*
 Thy first-martyr shone like an angel, having surpassed the heavenly spheres, O Christ, and he was filled with Thine ineffable glory, O Lover of mankind.[^463]
@@ -389,7 +389,7 @@ How invincible is the boldness of the first-martyr's divine zeal! For even unto 
 
 *Theotokion:*
 The first-martyr beheld Him Who came forth from an unwedded Mother, standing in the heavens in the unmovable Godhead and glory of the Father.[^466]
-*Another Canon. Heirmos:*[^467]
+*Another Canon. Irmos:*[^467]
 Thou, O Lord, art come into the world as my Light, the holy Light that turns from the darkness of ignorance those who praise Thee in faith.
 *Troparia:*
 Dwelling in a strange land, thou didst patiently endure exile, affliction, wounds, banishments, and bitterest prisons.[^468]
@@ -397,7 +397,7 @@ Now thou dost truly rejoice, having received a victorious crowning on the radian
 The promise of piety which thou didst have from childhood, thou didst keep even unto the end, remaining unswerving, O invincible Theodore.[^470]
 *Theotokion:*
 Thee do we set forth as an invincible weapon against our enemies; thee have we gained as the help and hope of our salvation, O Bride of God.[^471]
-*Ode 6. Heirmos:*[^472]
+*Ode 6. Irmos:*[^472]
 Calm the sea of passions raging with a soul-corrupting tempest, O Master Christ, and bring me up from corruption, as Thou art compassionate.
 *Troparia:*
 Stephen, the glorious captain of martyrs, O faithful, having transcended the laws of nature by grace, is illumined with divine glory.[^473]
@@ -406,7 +406,7 @@ Having become a most excellent imitator of Thy precious Passion, O Master Christ
 Preserve us unpartaking of the defiling act of murder, O Christ, and vouchsafe Thy singers the heritage of the first-martyr, as Thou art compassionate.[^475]
 *Theotokion:*
 Thy Nativity, O Master Christ, became the beginning of universal salvation, and the foundation of God-befitting confession for the martyrs.[^476]
-*Another Canon. Heirmos:*[^477]
+*Another Canon. Irmos:*[^477]
 I will sacrifice unto Thee with the voice of thanksgiving, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that for mercy's sake flowed from Thy side.
 *Troparia:*
 Still dripping with the sweat of thy struggles, thou didst stand before the Judge of the contest, Who governs all creation with righteous judgment, O God-bearing and all-blessed Theodore.[^478]
@@ -418,7 +418,7 @@ Having found thee alone amidst thorns, as a most pure lily and flower of the val
 Yesterday the Master came unto us in the flesh, and today the servant departs from the flesh; yesterday He Who reigns was born in the flesh, today the servant is stoned with stones; for His sake also the first-martyr and divine Stephen meets his end.
 *Ikos:*[^483]
 Like a bright star, the first-martyr Stephen dawned today together with the Nativity of Christ, flashing and enlightening the ends of the earth, he only darkened all the malice of the Jews; having convicted them with the wisdom of the word, conversing from the Scriptures and persuading them that Jesus Who was born of the Virgin is the Son of God and God; and he put to shame their impious wickedness, the first-martyr and divine Stephen.
-*Ode 7. Heirmos:*[^484]
+*Ode 7. Irmos:*[^484]
 The all-extolled Lord of our fathers quenched the flame and bedewed the youths, who sang in unison: Blessed art Thou, O God.
 *Troparia:*
 Murderously gnashing their teeth, the lawless seized Stephen like wild beasts and slew him, as he sang divinely: Blessed art Thou, O God.[^485]
@@ -428,7 +428,7 @@ Carried up by the Holy Spirit, O Stephen, thou didst ineffably behold the Son wi
 
 *Theotokion:*
 Unto Thee Who didst shine forth from the divine pure Virgin, a living crown was offered as unto a King, singing divinely unto Thee: Blessed art Thou, O God.[^489]
-*Another Canon. Heirmos:*[^490]
+*Another Canon. Irmos:*[^490]
 In the Persian furnace, Abraham's youths, burned more by love of piety than by flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord.
 *Troparia:*
 Kindled with Orthodox zeal, O all-wise one, thou didst boldly cast away the devouring food of foul and cruel heresy, crying: Blessed art Thou, my God and Lord.[^491]
@@ -436,7 +436,7 @@ A word of wisdom, a word of dogmas, a word of all-pious teachings, O father, God
 Having dawned from the East like the sun, thou didst sow on earth the ray of piety, the veneration of Christ's icon, which enlightens and instructs, O father Theodore.[^493]
 *Theotokion:*
 Adorned, most glorified, radiant with the light of virginity, thou hast appeared as Mother, having borne God in the flesh and swaddled in bands Him Who manifestly swaddles all things.[^494]
-*Ode 8. Heirmos:*[^495]
+*Ode 8. Irmos:*[^495]
 Unto Thee, the Creator of all, the youths in the furnace, having woven a universal choir, sang: All ye works of the Lord, praise the Lord, and supreme-exalt Him unto all ages.
 
 *Troparia:*
@@ -446,7 +446,7 @@ Christ appeared unto thee in the Father's glory, manifestly announcing to thee t
 The Master's Nativity and the memory of the first-martyr have woven a choir for us; therefore unceasingly we sing the Lord, and supreme-exalt Him unto all ages.[^499]
 *Theotokion:*
 Thee Who beyond understanding didst give birth in divine-human manner by the Word unto the Lord, while remaining virgin, all ye works do we bless, O Virgin, and supreme-exalt unto all ages.[^500]
-*Another Canon. Heirmos:*[^501]
+*Another Canon. Irmos:*[^501]
 Daniel, stretching out his hands, stopped the lions' open mouths in the den; and the youths, lovers of piety, girt with virtue, quenched the power of fire, crying aloud: Bless the Lord, all ye works of the Lord.
 *Troparia:*
 Like a lion trusting in the firmness of thy soul, O all-blessed one, thou didst not fear the heretical onslaught of him who was named for fury; spitting upon him, thou didst cry aloud to the people with joy: Bless the Lord, all ye works of the Lord.[^502]
@@ -454,7 +454,7 @@ Having adorned thy soul with courage, and with chastity thy desire, O blessed on
 Thou didst dry up the impetuously flowing stream of heresy, O father, by thy chastisements, O venerable one, and by all-wise demonstrations tearing down the subtleties of the impious, and crying: Bless the Lord, all ye works of the Lord.[^504]
 *Theotokion:*
 God Who created human nature in the beginning is clothed in it from thy most pure and holy womb, O all-undefiled one, being born today in Bethlehem according to prophecy; therefore all of us bless thee, O Mary, Bride of God.[^505]
-*Ode 9. Heirmos:*[^506]
+*Ode 9. Irmos:*[^506]
 Rejoice, O Isaiah! The Virgin was with child, and brought forth a Son, Emmanuel, God and man, the Orient is His name; Whom magnifying, we call the Virgin blessed.
 *Troparia:*
 Thou hast surpassed every order of praises, O Stephen, and in every word thou dost truly bear the tokens of victory; for human mind is powerless to weave a worthy crown of praises for thee.[^507]
@@ -463,7 +463,7 @@ Thou hast received the recompense of thy sufferings, the victorious crown from t
 
 *Theotokion:*
 The timeless Son of the Father received the beginning of temporal existence in the flesh from the Virgin; for Whose sake, being slain, Stephen, the imitator of Christ, has now inherited life eternal from the beginning.[^510]
-*Another Canon. Heirmos:*[^511]
+*Another Canon. Irmos:*[^511]
 A cornerstone was cut out from thee, an uncut mountain, O Virgin, without hands, even Christ, Who joined together the severed natures; therefore rejoicing, we magnify thee, O Mother of God.
 *Troparia:*
 Overcome by divine desire, thou didst easily endure the arrays of persecutions, O divinely-wise one; and having cast down the fury of the persecutor, thou hast received the crown of thy struggles, O father.[^512]
@@ -614,7 +614,7 @@ Their sound is gone out into all the earth, and their words unto the ends of the
 [^308]: In the Slavonic and Greek Menaion tradition, this Kontakion of the Synaxis of the Mother of God is attributed to St. Romanos the Melodist, contrasting Christ's pre-eternal begetting from the Father without a mother and His temporal incarnation from the Virgin without an earthly father. Physical Leaf p139 = Printed Page 134.
 [^309]: Festal Ikos of the Synaxis of the Most Holy Mother of God, Tone 6 ("Невоздѣ́ланный гро́здъ"). Physical Leaf p139 = Printed Page 134.
 [^310]: The mystical vineyard imagery alludes to Isaiah and the Song of Songs, celebrating the perpetual virginity (aeiparthenia) of the Mother of God before, in, and after childbearing. Physical Leaf p139 = Printed Page 134.
-[^311]: Rubric for Ode 9 of the Matins Canon: the Magnificat ("My soul magnifies the Lord" and "More honorable than the cherubim") is replaced by the 9th Ode Festal Refrains ("Magnify, O my soul...") and Heirmoi of the Nativity canons. Physical Leaf p139 = Printed Page 134.
+[^311]: Rubric for Ode 9 of the Matins Canon: the Magnificat ("My soul magnifies the Lord" and "More honorable than the cherubim") is replaced by the 9th Ode Festal Refrains ("Magnify, O my soul...") and Irmoi of the Nativity canons. Physical Leaf p139 = Printed Page 134.
 [^312]: Festal Exapostilarion (Exaposteilarion / Svitylen), Tone 3. Physical Leaf p139 = Printed Page 134.
 [^313]: The Exapostilarion echoes the Canticle of Zechariah (Luke 1:78–79). Physical Leaf p139 = Printed Page 134.
 [^314]: Opening rubric for the Stichera at the Praises (Ainoi / "Let every breath praise the Lord"), appointed on 4, Tone 4 (Idiomela). Physical Leaf p139 = Printed Page 134.
@@ -632,25 +632,25 @@ Their sound is gone out into all the earth, and their words unto the ends of the
 [^326]: Troparion of the Nativity of Christ, Tone 4; text given at printed page 121 (Physical Leaf p126). Physical Leaf p141 = Printed Page 136.
 [^327]: General Troparion of the Holy Ancestors of God (David the King, Joseph the Betrothed, and James the Brother of the Lord), Tone 2 ("Благовѣ́ствуй І҆ѡ́сифе Дв҃ду чудеса̀"); text printed at page 129 (Physical Leaf p134). Physical Leaf p141 = Printed Page 136.
 [^328]: The Sessional Hymns (Sidalny) of the Nativity of Christ following the Kathismata of the Psalter at Matins; text given at printed pages 99–101 (Physical Leaves p104–p106). Physical Leaf p141 = Printed Page 136.
-[^329]: Typikon rubric governing the distribution of the three Canons at Matins when the Synaxis coincides with Monday: the first Canon of the Nativity (by St. Cosmas of Maiuma, Tone 1) with its Heirmos for 6, the second Canon of the Nativity (iambic, by St. John of Damascus, Tone 2) for 4, and the Canon of the Holy Ancestors of God (Tone 4) for 4, with Katavasia of the Nativity after each Ode. Physical Leaf p141 = Printed Page 136.
+[^329]: Typikon rubric governing the distribution of the three Canons at Matins when the Synaxis coincides with Monday: the first Canon of the Nativity (by St. Cosmas of Maiuma, Tone 1) with its Irmos for 6, the second Canon of the Nativity (iambic, by St. John of Damascus, Tone 2) for 4, and the Canon of the Holy Ancestors of God (Tone 4) for 4, with Katavasia of the Nativity after each Ode. Physical Leaf p141 = Printed Page 136.
 [^330]: The Canon of the Holy Ancestors of God: King David, Joseph the Betrothed, and James the Brother of the Lord, Tone 4. Physical Leaf p141 = Printed Page 136.
-[^331]: Heirmos of Ode 1 of the Canon of the Holy Ancestors of God, Tone 4 (Exodus 15:1–19). Physical Leaf p141 = Printed Page 136.
+[^331]: Irmos of Ode 1 of the Canon of the Holy Ancestors of God, Tone 4 (Exodus 15:1–19). Physical Leaf p141 = Printed Page 136.
 [^332]: St. James the Brother of the Lord (Adelphotheos), first Bishop of Jerusalem, and King David the Prophet and Ancestor of God according to the flesh. Physical Leaf p141 = Printed Page 136.
-[^333]: Heirmos of Ode 3 of the Canon of the Holy Ancestors of God, Tone 4 (1 Samuel 2:2 / 1 Kings 2:2 LXX). Physical Leaf p142 = Printed Page 137.
+[^333]: Irmos of Ode 3 of the Canon of the Holy Ancestors of God, Tone 4 (1 Samuel 2:2 / 1 Kings 2:2 LXX). Physical Leaf p142 = Printed Page 137.
 [^334]: Festal Kontakion of the Synaxis of the Most Holy Mother of God, Tone 6 ("И҆́же пре́жде денни́цы"); text printed at page 134 (Physical Leaf p139). Physical Leaf p142 = Printed Page 137.
 [^335]: Festal Ikos of the Synaxis of the Most Holy Mother of God, Tone 6 ("Невоздѣ́ланный гро́здъ"); text printed at page 134 (Physical Leaf p139). Physical Leaf p142 = Printed Page 137.
 [^336]: Sessional Hymn (Sessional Hymn) of the Holy Ancestors of God following Ode 3 of the Canon, Tone 2; model melody (Podoben) "Today the Virgin". Physical Leaf p142 = Printed Page 137.
 [^337]: Conclusion of the Sessional Hymn of the Holy Ancestors of God, Tone 2. Physical Leaf p143 = Printed Page 138.
 [^338]: The Festal Sessional Hymn or Theotokion of the Nativity. Physical Leaf p143 = Printed Page 138.
-[^339]: Heirmos of Ode 4 of the Canon of the Holy Ancestors of God, Tone 4 (Habakkuk 3:2 LXX). Physical Leaf p143 = Printed Page 138.
-[^340]: Heirmos of Ode 5 of the Canon of the Holy Ancestors of God, Tone 4 (Isaiah 26:9 LXX). Physical Leaf p143 = Printed Page 138.
-[^341]: Heirmos of Ode 6 of the Canon of the Holy Ancestors of God, Tone 4 (Jonah 2:2–9 LXX). Physical Leaf p144 = Printed Page 139.
+[^339]: Irmos of Ode 4 of the Canon of the Holy Ancestors of God, Tone 4 (Habakkuk 3:2 LXX). Physical Leaf p143 = Printed Page 138.
+[^340]: Irmos of Ode 5 of the Canon of the Holy Ancestors of God, Tone 4 (Isaiah 26:9 LXX). Physical Leaf p143 = Printed Page 138.
+[^341]: Irmos of Ode 6 of the Canon of the Holy Ancestors of God, Tone 4 (Jonah 2:2–9 LXX). Physical Leaf p144 = Printed Page 139.
 [^342]: Kontakion of the Holy Ancestors of God, Tone 3; model melody (Podoben) "Today the Virgin". Physical Leaf p144 = Printed Page 139.
 [^343]: Ikos of the Holy Ancestors of God following Ode 6 of the Canon. Physical Leaf p145 = Printed Page 140.
-[^344]: Heirmos of Ode 7 of the Canon of the Holy Ancestors of God, Tone 4 (Daniel 3:26–45 LXX). Physical Leaf p145 = Printed Page 140.
-[^345]: Heirmos of Ode 8 of the Canon of the Holy Ancestors of God, Tone 4 (Daniel 3:52–90 LXX). Physical Leaf p146 = Printed Page 141.
-[^346]: The 9th Ode Festal Refrains and Heirmos of the First Canon of the Nativity ("A strange and most glorious mystery"); text given at printed page 112 (Physical Leaf p117). Physical Leaf p146 = Printed Page 141.
-[^347]: Heirmos of Ode 9 of the Canon of the Holy Ancestors of God, Tone 4 (Luke 1:46–55). Physical Leaf p146 = Printed Page 141.
+[^344]: Irmos of Ode 7 of the Canon of the Holy Ancestors of God, Tone 4 (Daniel 3:26–45 LXX). Physical Leaf p145 = Printed Page 140.
+[^345]: Irmos of Ode 8 of the Canon of the Holy Ancestors of God, Tone 4 (Daniel 3:52–90 LXX). Physical Leaf p146 = Printed Page 141.
+[^346]: The 9th Ode Festal Refrains and Irmos of the First Canon of the Nativity ("A strange and most glorious mystery"); text given at printed page 112 (Physical Leaf p117). Physical Leaf p146 = Printed Page 141.
+[^347]: Irmos of Ode 9 of the Canon of the Holy Ancestors of God, Tone 4 (Luke 1:46–55). Physical Leaf p146 = Printed Page 141.
 [^348]: Exapostilarion (Svitylen) of the Holy Ancestors of God, Tone 2; model melody (Podoben) "With the disciples". Physical Leaf p147 = Printed Page 142.
 [^349]: The service commends David, Joseph, and James as earthly attendants at the Nativity in Bethlehem. Physical Leaf p147 = Printed Page 142.
 [^350]: Festal Exapostilarion of the Nativity ("Our Savior, the Dayspring of daysprings"); text given at printed page 134 (Physical Leaf p139). Physical Leaf p147 = Printed Page 142.
@@ -677,8 +677,8 @@ Their sound is gone out into all the earth, and their words unto the ends of the
 [^371]: Festal Alleluia of the Synaxis of the Mother of God, Tone 8, Psalm 131:8, 11 (LXX; MT Psalm 132:8, 11). Physical Leaf p149 = Printed Page 144.
 [^372]: Gospel of the Synaxis: Matthew 2:13–23 (Pericope 4), the Flight into Egypt. Physical Leaf p149 = Printed Page 144.
 [^373]: Text of the Gospel is given in full at printed pages 34–35 (Physical Leaves p39–p40). Physical Leaf p149 = Printed Page 144.
-[^374]: In place of the Megalynarion "It is truly meet," the 9th Ode Festal Refrain and Heirmos of the Second (Iambic) Canon of the Nativity by St. John of Damascus ("Easier for us, because of fear, would be to love silence", Tone 2) is sung. Physical Leaf p149 = Printed Page 144.
-[^375]: Conclusion of the Heirmos of Ode 9 of the Second (Iambic) Canon of the Nativity. Physical Leaf p150 = Printed Page 145.
+[^374]: In place of the Megalynarion "It is truly meet," the 9th Ode Festal Refrain and Irmos of the Second (Iambic) Canon of the Nativity by St. John of Damascus ("Easier for us, because of fear, would be to love silence", Tone 2) is sung. Physical Leaf p149 = Printed Page 144.
+[^375]: Conclusion of the Irmos of Ode 9 of the Second (Iambic) Canon of the Nativity. Physical Leaf p150 = Printed Page 145.
 [^376]: Festal Communion Hymn (Kinonikon) of the Nativity, Psalm 110:9 (LXX; MT Psalm 111:9). Physical Leaf p150 = Printed Page 145.
 [^377]: Festal Troparion of the Nativity of Christ, Tone 4; text given at printed page 121 (Physical Leaf p126). Physical Leaf p150 = Printed Page 145.
 [^378]: General Troparion of the Holy Ancestors of God, Tone 2; text printed at page 129 (Physical Leaf p134). Physical Leaf p150 = Printed Page 145.
@@ -733,21 +733,21 @@ Their sound is gone out into all the earth, and their words unto the ends of the
 [^427]: Psalm 18:5 (LXX; MT Psalm 19:4). Physical Leaf p157 = Printed Page 152.
 [^428]: Psalm 81:1 (LXX; MT Psalm 82:1). Physical Leaf p157 = Printed Page 152.
 [^429]: Psalm 67:36b (LXX; MT Psalm 68:35b). Physical Leaf p157 = Printed Page 152.
-[^430]: Typikon rubric governing the distribution of the Canons at Matins on December 27: the First Canon of the Nativity by St. Cosmas of Maiuma with its Heirmos for 6, the Canon of St. Stephen (Tone 7) for 4, and the Canon of St. Theodore the Branded (Tone 4, by St. Theophanes) for 4. Physical Leaf p157 = Printed Page 152.
-[^431]: Heirmos of Ode 1 of the First Canon of the Nativity, Tone 1; text given at printed page 103 (Physical Leaf p108). Physical Leaf p157 = Printed Page 152.
-[^432]: First Canon, of the Holy Apostle, First-Martyr, and Archdeacon Stephen, Tone 7; Heirmos of Ode 1 (Exodus 15:1–19). Physical Leaf p157 = Printed Page 152.
+[^430]: Typikon rubric governing the distribution of the Canons at Matins on December 27: the First Canon of the Nativity by St. Cosmas of Maiuma with its Irmos for 6, the Canon of St. Stephen (Tone 7) for 4, and the Canon of St. Theodore the Branded (Tone 4, by St. Theophanes) for 4. Physical Leaf p157 = Printed Page 152.
+[^431]: Irmos of Ode 1 of the First Canon of the Nativity, Tone 1; text given at printed page 103 (Physical Leaf p108). Physical Leaf p157 = Printed Page 152.
+[^432]: First Canon, of the Holy Apostle, First-Martyr, and Archdeacon Stephen, Tone 7; Irmos of Ode 1 (Exodus 15:1–19). Physical Leaf p157 = Printed Page 152.
 [^433]: Acts 6:1–6. Physical Leaf p157 = Printed Page 152.
 [^434]: Theotokion of Ode 1 of the First Canon (of St. Stephen), Tone 7. Physical Leaf p158 = Printed Page 153.
-[^435]: Second Canon, of the Venerable Theodore the Branded, composed by his brother St. Theophanes the Branded, Tone 4; Heirmos of Ode 1 (Exodus 14:21–29; 17:8–13). Physical Leaf p158 = Printed Page 153.
+[^435]: Second Canon, of the Venerable Theodore the Branded, composed by his brother St. Theophanes the Branded, Tone 4; Irmos of Ode 1 (Exodus 14:21–29; 17:8–13). Physical Leaf p158 = Printed Page 153.
 [^436]: Genesis 3:24; alluding to the iambic verses branded upon the face of St. Theodore by the iconoclasts. Physical Leaf p158 = Printed Page 153.
 [^437]: John 19:19; comparing the title (*titlos*) placed over Christ on the Cross to the inscription branded upon St. Theodore's face. Physical Leaf p158 = Printed Page 153.
 [^438]: Recalling the tortures inflicted on St. Theodore, who was tied to a bench and beaten before being branded. Physical Leaf p158 = Printed Page 153.
 [^439]: Referring again to the iconoclast Emperor Theophilus. Physical Leaf p158 = Printed Page 153.
-[^440]: Heirmos of Ode 3 of the First Canon (of St. Stephen), Tone 7 (cf. Job 26:7; 1 Samuel 2:2 / 1 Kings 2:2 LXX). Physical Leaf p159 = Printed Page 154.
+[^440]: Irmos of Ode 3 of the First Canon (of St. Stephen), Tone 7 (cf. Job 26:7; 1 Samuel 2:2 / 1 Kings 2:2 LXX). Physical Leaf p159 = Printed Page 154.
 [^441]: Acts 7:51–53. Physical Leaf p159 = Printed Page 154.
 [^442]: Referring to the Twelve Apostles, originally humble fishermen of Galilee. Physical Leaf p159 = Printed Page 154.
 [^443]: Colossians 3:3. Physical Leaf p159 = Printed Page 154.
-[^444]: Heirmos of Ode 3 of the Second Canon (of St. Theodore the Branded), Tone 4 (1 Samuel 2:2 / 1 Kings 2:2 LXX). Physical Leaf p159 = Printed Page 154.
+[^444]: Irmos of Ode 3 of the Second Canon (of St. Theodore the Branded), Tone 4 (1 Samuel 2:2 / 1 Kings 2:2 LXX). Physical Leaf p159 = Printed Page 154.
 [^445]: Denouncing the fury of the iconoclast emperor as equivalent to pagan ("Hellenic") persecution. Physical Leaf p159 = Printed Page 154.
 [^446]: Cf. Psalm 131:6 (LXX; MT Psalm 132:6). Physical Leaf p160 = Printed Page 155.
 [^447]: Festal Kontakion of the Nativity, Tone 3; text printed at page 109 (Physical Leaf p114). Physical Leaf p160 = Printed Page 155.
@@ -755,66 +755,66 @@ Their sound is gone out into all the earth, and their words unto the ends of the
 [^449]: Sessional Hymn (Sessional Hymn) of St. Stephen following Ode 3 of the Canon, Tone 1; model melody (Podoben) "Thy tomb, O Savior". Physical Leaf p160 = Printed Page 155.
 [^450]: Sessional Hymn (Sessional Hymn) of St. Theodore the Branded following Ode 3 of the Canon, Tone 3; model melody (Podoben) "Of the divine faith". Physical Leaf p160 = Printed Page 155.
 [^451]: Sessional Hymn / Theotokion following Ode 3 of the Canon, Tone 3; sentence continues on physical leaf p161 (printed page 156). Physical Leaf p160 = Printed Page 155.
-[^452]: Ode 4 Heirmos of the First Canon (of St. Stephen), Tone 7 (Habakkuk 3:2, 13). Physical Leaf p161 = Printed Page 156.
+[^452]: Ode 4 Irmos of the First Canon (of St. Stephen), Tone 7 (Habakkuk 3:2, 13). Physical Leaf p161 = Printed Page 156.
 [^453]: Troparion 1 of Ode 4 (First Canon): Allusion to Acts 6:15 ("And all that sat in the council, looking steadfastly on him, saw his face as it had been the face of an angel"). Physical Leaf p161 = Printed Page 156.
 [^454]: Troparion 2 of Ode 4 (First Canon): Allusion to John 8:44 (the devil as a murderer from the beginning, a liar and the father of lies). Physical Leaf p161 = Printed Page 156.
 [^455]: Troparion 3 of Ode 4 (First Canon): The name *Stephen* (*Stephanos*, Стефа́нъ) signifies "crown" (вѣне́цъ), hence "bearer of the crown... crowned with the martyrs' crown". Physical Leaf p161 = Printed Page 156.
 [^456]: Festal Theotokion of Ode 4 (First Canon), Tone 7. Physical Leaf p161 = Printed Page 156.
-[^457]: Ode 4 Heirmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Habakkuk 3:11). Physical Leaf p161 = Printed Page 156.
+[^457]: Ode 4 Irmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Habakkuk 3:11). Physical Leaf p161 = Printed Page 156.
 [^458]: Troparion 1 of Ode 4 (Second Canon): Recalling the torture inflicted upon St. Theodore by order of the iconoclast Emperor Theophilus, being stretched upon a bench and having twelve iambic verses branded upon his face. Sentence begins on physical leaf p161 (printed page 156). Physical Leaf p162 = Printed Page 157.
 [^459]: Troparion 2 of Ode 4 (Second Canon): Commending St. Theodore's monastic asceticism and confession of faith. Physical Leaf p162 = Printed Page 157.
 [^460]: Troparion 3 of Ode 4 (Second Canon): St. Theodore, born in Jerusalem ("from the East"), journeyed to Constantinople to defend the veneration of holy icons against the iconoclasts. Physical Leaf p162 = Printed Page 157.
 [^461]: Festal Theotokion of Ode 4 (Second Canon), Tone 4. Physical Leaf p162 = Printed Page 157.
-[^462]: Ode 5 Heirmos of the First Canon (of St. Stephen), Tone 7 (Psalm 103:2 LXX / MT Psalm 104:2; Isaiah 26:9). Physical Leaf p162 = Printed Page 157.
+[^462]: Ode 5 Irmos of the First Canon (of St. Stephen), Tone 7 (Psalm 103:2 LXX / MT Psalm 104:2; Isaiah 26:9). Physical Leaf p162 = Printed Page 157.
 [^463]: Troparion 1 of Ode 5 (First Canon): Acts 6:15. Physical Leaf p162 = Printed Page 157.
 [^464]: Troparion 2 of Ode 5 (First Canon): Acts 7:57–60. Physical Leaf p162 = Printed Page 157.
 [^465]: Troparion 3 of Ode 5 (First Canon): Hebrews 12:4 ("Ye have not yet resisted unto blood, striving against sin"). Physical Leaf p162 = Printed Page 157.
 [^466]: Festal Theotokion of Ode 5 (First Canon), Tone 7 (Acts 7:55–56). Physical Leaf p163 = Printed Page 158.
-[^467]: Ode 5 Heirmos of the Second Canon (of St. Theodore the Branded), Tone 4 (John 12:46). Physical Leaf p163 = Printed Page 158.
+[^467]: Ode 5 Irmos of the Second Canon (of St. Theodore the Branded), Tone 4 (John 12:46). Physical Leaf p163 = Printed Page 158.
 [^468]: Troparion 1 of Ode 5 (Second Canon): Recalling St. Theodore's multiple exiles, imprisonments, and hardships under successive iconoclast emperors. Physical Leaf p163 = Printed Page 158.
 [^469]: Troparion 2 of Ode 5 (Second Canon): Celebrating the liturgical conjunction of the feast of the Venerable Theodore the Branded with that of the Holy First-Martyr Stephen on December 27. Physical Leaf p163 = Printed Page 158.
 [^470]: Troparion 3 of Ode 5 (Second Canon): Commending St. Theodore's lifelong constancy in the Orthodox faith. Physical Leaf p163 = Printed Page 158.
 [^471]: Festal Theotokion of Ode 5 (Second Canon), Tone 4. Physical Leaf p163 = Printed Page 158.
-[^472]: Ode 6 Heirmos of the First Canon (of St. Stephen), Tone 7 (Jonah 2:3–7). Physical Leaf p163 = Printed Page 158.
+[^472]: Ode 6 Irmos of the First Canon (of St. Stephen), Tone 7 (Jonah 2:3–7). Physical Leaf p163 = Printed Page 158.
 [^473]: Troparion 1 of Ode 6 (First Canon): Proclaiming St. Stephen as captain of the martyr host. Physical Leaf p163 = Printed Page 158.
 [^474]: Troparion 2 of Ode 6 (First Canon): Acts 7:60 ("Lord, lay not this sin to their charge"), imitating Christ's prayer upon the Cross (Luke 23:34). Physical Leaf p163 = Printed Page 158.
 [^475]: Troparion 3 of Ode 6 (First Canon): Supplication for deliverance from the guilt of murder and for a share in the heritage of the first-martyr. Physical Leaf p164 = Printed Page 159.
 [^476]: Festal Theotokion of Ode 6 (First Canon), Tone 7. Physical Leaf p164 = Printed Page 159.
-[^477]: Ode 6 Heirmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Jonah 2:10; John 19:34). Physical Leaf p164 = Printed Page 159.
+[^477]: Ode 6 Irmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Jonah 2:10; John 19:34). Physical Leaf p164 = Printed Page 159.
 [^478]: Troparion 1 of Ode 6 (Second Canon): St. Theodore entering into the presence of Christ the Judge immediately following his martyrdom in exile (d. ca. 841). Physical Leaf p164 = Printed Page 159.
 [^479]: Troparion 2 of Ode 6 (Second Canon): Allusion to Romans 8:35–39. Physical Leaf p164 = Printed Page 159.
 [^480]: Troparion 3 of Ode 6 (Second Canon): 1 Thessalonians 5:5. Physical Leaf p164 = Printed Page 159.
 [^481]: Festal Theotokion of Ode 6 (Second Canon), Tone 4 (Song of Songs 2:1–2). Physical Leaf p164 = Printed Page 159.
 [^482]: Kontakion of the Holy First-Martyr Stephen, Tone 3; model melody (Podoben) "Today the Virgin" (Дѣ́ва дне́сь). Composed by St. Romanos the Melodist. Sentence continues on physical leaf p165 (printed page 160). Physical Leaf p164 = Printed Page 159.
 [^483]: Ikos of the Holy First-Martyr Stephen (Acts 6:8–10; 7:2–53). Physical Leaf p165 = Printed Page 160.
-[^484]: Ode 7 Heirmos of the First Canon (of St. Stephen), Tone 7 (Daniel 3:26–56 / Song of the Three Holy Children). Physical Leaf p165 = Printed Page 160.
+[^484]: Ode 7 Irmos of the First Canon (of St. Stephen), Tone 7 (Daniel 3:26–56 / Song of the Three Holy Children). Physical Leaf p165 = Printed Page 160.
 [^485]: Troparion 1 of Ode 7 (First Canon): Acts 7:54 ("When they heard these things, they were cut to the heart, and they gnashed on him with their teeth"). Physical Leaf p165 = Printed Page 160.
 [^486]: Troparion 2 of Ode 7 (First Canon): Acts 7:58–59. Physical Leaf p165 = Printed Page 160.
 [^487]: Troparion 3 of Ode 7 (First Canon): Acts 7:58; 8:1–3; 9:1–22; contrasting Saul's initial consent unto Stephen's death with his subsequent apostolic mission to the Gentiles as the Apostle Paul. Physical Leaf p165 = Printed Page 160.
 [^488]: Troparion 4 of Ode 7 (First Canon): Acts 7:55–56. Physical Leaf p165 = Printed Page 160.
 [^489]: Festal Theotokion of Ode 7 (First Canon), Tone 7. Physical Leaf p166 = Printed Page 161.
-[^490]: Ode 7 Heirmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Daniel 3:26–56 / Song of the Three Holy Children). Physical Leaf p166 = Printed Page 161.
+[^490]: Ode 7 Irmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Daniel 3:26–56 / Song of the Three Holy Children). Physical Leaf p166 = Printed Page 161.
 [^491]: Troparion 1 of Ode 7 (Second Canon): St. Theodore steadfastly rejecting communion with the iconoclast heresy. Physical Leaf p166 = Printed Page 161.
 [^492]: Troparion 2 of Ode 7 (Second Canon): 1 Corinthians 12:8. Physical Leaf p166 = Printed Page 161.
 [^493]: Troparion 3 of Ode 7 (Second Canon): St. Theodore sowing the veneration of holy icons throughout the East and in Constantinople. Physical Leaf p166 = Printed Page 161.
 [^494]: Festal Theotokion of Ode 7 (Second Canon), Tone 4. Physical Leaf p166 = Printed Page 161.
-[^495]: Ode 8 Heirmos of the First Canon (of St. Stephen), Tone 7 (Daniel 3:57–88 / Song of the Three Holy Children). Physical Leaf p166 = Printed Page 161.
+[^495]: Ode 8 Irmos of the First Canon (of St. Stephen), Tone 7 (Daniel 3:57–88 / Song of the Three Holy Children). Physical Leaf p166 = Printed Page 161.
 [^496]: Troparion 1 of Ode 8 (First Canon): Commemorating Stephen within the festive octave of the Nativity. Physical Leaf p167 = Printed Page 162.
 [^497]: Troparion 2 of Ode 8 (First Canon): Acts 7:59–60. Physical Leaf p167 = Printed Page 162.
 [^498]: Troparion 3 of Ode 8 (First Canon): Acts 7:55–56. Physical Leaf p167 = Printed Page 162.
 [^499]: Troparion 4 of Ode 8 (First Canon): Celebrating the liturgical conjunction of the Nativity of Christ and the feast of the First-Martyr Stephen. Physical Leaf p167 = Printed Page 162.
 [^500]: Festal Theotokion of Ode 8 (First Canon), Tone 7. Physical Leaf p167 = Printed Page 162.
-[^501]: Ode 8 Heirmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Daniel 6:16–23; 3:19–27). Physical Leaf p167 = Printed Page 162.
+[^501]: Ode 8 Irmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Daniel 6:16–23; 3:19–27). Physical Leaf p167 = Printed Page 162.
 [^502]: Troparion 1 of Ode 8 (Second Canon): Allusion to the iconoclast Emperor Theophilus ("he who was named for fury", an ironic wordplay on the name *Theophilos*, "friend of God", whose actions were frenzied against the icons). Physical Leaf p167 = Printed Page 162.
 [^503]: Troparion 2 of Ode 8 (Second Canon): Commending St. Theodore's spiritual ascetic virtues. Sentence begins on physical leaf p167 (printed page 162). Physical Leaf p168 = Printed Page 163.
 [^504]: Troparion 3 of Ode 8 (Second Canon): St. Theodore refuting the sophistries of the iconoclasts. Physical Leaf p168 = Printed Page 163.
 [^505]: Festal Theotokion of Ode 8 (Second Canon), Tone 4. Physical Leaf p168 = Printed Page 163.
-[^506]: Ode 9 Heirmos of the First Canon (of St. Stephen), Tone 7 (Isaiah 7:14; Matthew 1:23; Zechariah 6:12). Physical Leaf p168 = Printed Page 163.
+[^506]: Ode 9 Irmos of the First Canon (of St. Stephen), Tone 7 (Isaiah 7:14; Matthew 1:23; Zechariah 6:12). Physical Leaf p168 = Printed Page 163.
 [^507]: Troparion 1 of Ode 9 (First Canon): Proclaiming the praises of Stephen beyond human speech. Physical Leaf p168 = Printed Page 163.
 [^508]: Troparion 2 of Ode 9 (First Canon): Acts 7:59–60 ("Lord Jesus, receive my spirit... Lord, lay not this sin to their charge"). Physical Leaf p168 = Printed Page 163.
 [^509]: Troparion 3 of Ode 9 (First Canon): Invoking Stephen's intercession before Christ the King. Physical Leaf p168 = Printed Page 163.
 [^510]: Festal Theotokion of Ode 9 (First Canon), Tone 7. Physical Leaf p169 = Printed Page 164.
-[^511]: Ode 9 Heirmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Daniel 2:34, 45; Ephesians 2:14–20). Physical Leaf p169 = Printed Page 164.
+[^511]: Ode 9 Irmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Daniel 2:34, 45; Ephesians 2:14–20). Physical Leaf p169 = Printed Page 164.
 [^512]: Troparion 1 of Ode 9 (Second Canon): St. Theodore receiving the crown of his labors after enduring persecutions. Physical Leaf p169 = Printed Page 164.
 [^513]: Troparion 2 of Ode 9 (Second Canon): St. Theodore entering the heavenly kingdom after years of wandering and exile. Physical Leaf p169 = Printed Page 164.
 [^514]: Troparion 3 of Ode 9 (Second Canon): Composed by St. Theophanes the Branded, appealing to his reposed brother Theodore to intercede for his weakness, their companions, and the monastic brotherhood. Physical Leaf p169 = Printed Page 164.
@@ -822,7 +822,7 @@ Their sound is gone out into all the earth, and their words unto the ends of the
 [^516]: Exapostilarion (Exaposteilarion) of the Holy First-Martyr Stephen; model melody (Podoben) "In the spirit in the sanctuary" (Дꙋ́хомъ во ст҃и́лищи). Sentence continues on physical leaf p170 (printed page 165). Physical Leaf p169 = Printed Page 164.
 [^517]: Conclusion of the Exapostilarion of St. Stephen (Acts 7:55–60). In the 1905 Lviv print, the first line of leaf 170 reads `щѐ и҆спо́лнилъ є҆сѝ:` following `и҆ свѣ́та неизглаго́ланнагѡ` on leaf 169, representing an epigraphic defect where `щѐ` reflects either an apocopated `[є҆]щѐ` or a typesetting corruption of `лицѐ` / `[вмѣсти́ли]ще` found in parallel recensions. Physical Leaf p170 = Printed Page 165.
 [^518]: Festal Exapostilarion (Exaposteilarion) of the Nativity of Christ at "Glory, Both now" (cf. Matthew 2:1–12; Luke 2:8–14). Physical Leaf p170 = Printed Page 165.
-[^519]: Rubric for the Stichera at the Praises (Lauds) on December 27: 6 stichera sung to self-originate melodies (Automela / Samohlasny). Physical Leaf p170 = Printed Page 165.
+[^519]: Rubric for the Stichera at the Praises (Praises) on December 27: 6 stichera sung to self-originate melodies (Automela / Samohlasny). Physical Leaf p170 = Printed Page 165.
 [^520]: First Sticheron at the Praises for St. Stephen, Tone 1 (Acts 7:55–56). Physical Leaf p170 = Printed Page 165.
 [^521]: Second Sticheron at the Praises for St. Stephen, Tone 2 (Acts 6:1–6; 7:55–56). Physical Leaf p170 = Printed Page 165.
 [^522]: Third Sticheron at the Praises for St. Stephen, Tone 2. Physical Leaf p170 = Printed Page 165.

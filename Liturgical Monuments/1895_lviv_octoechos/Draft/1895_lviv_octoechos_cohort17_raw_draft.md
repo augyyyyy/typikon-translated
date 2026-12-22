@@ -7,7 +7,7 @@
 
 *Both now:* Heal the passions of my soul which have darkened me most wretchedly; and enlighten my mind, driving far away, O Pure One, the hordes of demons that afflict me and spread nets for me all the days.
 
-*Ode 5. Heirmos:* O Enlightenment of those lying in darkness, Salvation of the despairing, O Christ my Savior, unto Thee do I rise early, O King of peace! Enlighten me with Thy radiance; for besides Thee I know no other God.
+*Ode 5. Irmos:* O Enlightenment of those lying in darkness, Salvation of the despairing, O Christ my Savior, unto Thee do I rise early, O King of peace! Enlighten me with Thy radiance; for besides Thee I know no other God.
 
 *Troparion 1:* As thou hast delivered the world from the ancient curse, O Lady, having given birth unto the Blessing of the world, Christ: deliver me from improper thoughts and all sorrow; for thou alone art the rejoicing of the faithful.
 
@@ -17,7 +17,7 @@
 
 *Both now:* Cause the light of repentance to shine forth upon me, O Mother of God, who am shut up in destructive darkness; stretch forth a hand of help unto me who lie prostrate, and by thy prayers raise me up, O Pure One, to do the statutes of God.
 
-*Ode 6. Heirmos:* Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy tender compassion: lead me up from corruption, O God!
+*Ode 6. Irmos:* Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy tender compassion: lead me up from corruption, O God!
 
 *Troparion 1:* As thou gavest birth unto eternal Life, O Most Pure One, put death to death by thy prayers when my soul departs from the body.
 
@@ -35,7 +35,7 @@
 *Sessional Hymn, Tone 2, Podoben: "Being the wellspring of loving-kindness" (Благоутро́бїа сꙋ́щи и҆сто́чникъ):*
 Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos! Look upon a people who have sinned; show forth as always thy power; for hoping in thee, we cry aloud unto thee: "Rejoice!" even as once did Gabriel, Chief Commander of the Bodiless Powers.
 
-*Ode 7. Heirmos:* Unto the golden image the all-wise youths served not, and went of themselves into the flame, and mocked their gods; amid the flame they cried aloud, and the Angel bedewed them: The prayer of your mouth has already been heard.
+*Ode 7. Irmos:* Unto the golden image the all-wise youths served not, and went of themselves into the flame, and mocked their gods; amid the flame they cried aloud, and the Angel bedewed them: The prayer of your mouth has already been heard.
 
 *Troparion 1:* A wave of passions troubles my mind and shakes my soul; but O Virgin, who didst bring forth Him Who by divine command bridles the surging sea: turn me unto the tranquility of dispassion, and still the carnal disturbance.
 
@@ -45,7 +45,7 @@ Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos
 
 *Both now:* Cease not, O Pure One, to pray unto God, Who was born of thee, for those who flee with faith unto thee and ask deliverance, O only Protectress of the world, Hope and Protection of the despairing, and ever-present Help of those tempest-tossed in bitter misfortunes.
 
-*Ode 8. Heirmos:* Disregarding the golden image, the thrice-blessed youths, seeing the immutable and living image of God, sang in the midst of the fire: Let all existing creation praise the Lord, and supremely exalt Him unto all ages!
+*Ode 8. Irmos:* Disregarding the golden image, the thrice-blessed youths, seeing the immutable and living image of God, sang in the midst of the fire: Let all existing creation praise the Lord, and supremely exalt Him unto all ages!
 
 *Troparion 1:* Being the God-fashioned Tabernacle of the Holy of Holies, holding within the great High Priest Who showed forth the figure of the ancient tabernacle: show forth my heart, O Virgin, as a holy tabernacle of the Most High and King of all, Christ.
 
@@ -60,7 +60,7 @@ Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos
 
 *Both now:* With living waters, do thou water my heart dried up by the flame of sin, O Virgin Theotokos, ever preserving me in compunction, as with fear I sing: Let all creation praise the Lord, and supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:* Thee who didst ineffably give flesh from virginal loins unto God, the Luminary Who shone forth before the sun and came bodily unto us: O blessed and all-pure one, thee, O Theotokos, do we magnify.
+*Ode 9. Irmos:* Thee who didst ineffably give flesh from virginal loins unto God, the Luminary Who shone forth before the sun and came bodily unto us: O blessed and all-pure one, thee, O Theotokos, do we magnify.
 
 *Troparion 1:* Thou didst cause Christ, the Sun of righteousness, to shine forth, O Pure One, and wast shown forth as a most radiant heaven; through Him dispel the night of my passions by thy prayers, and enlighten my soul, and illumine and make clear my heart.
 
@@ -119,7 +119,7 @@ Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos
 
 *Canon of compunction, unto our Lord Jesus Christ, and unto His holy Martyrs.*
 *Whose acrostic is: "Grant me a cloud of tears, O Word of God." (A composition of Joseph).*
-*Ode 1, Tone 2. Heirmos:* Come, ye people, let us sing a song unto Christ God, Who divided the people whom He led forth from the bondage of Egypt; for He is glorified.
+*Ode 1, Tone 2. Irmos:* Come, ye people, let us sing a song unto Christ God, Who divided the people whom He led forth from the bondage of Egypt; for He is glorified.
 
 *Troparion 1:* Having become incarnate, O Word, and having come not to call the righteous, as Thou didst say, but sinners unto repentance: receive me who have sinned greatly, and save me.
 
@@ -133,7 +133,7 @@ Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos
 
 *Other Canon, unto the holy heavenly bodiless Angels.*
 *Whose acrostic is: "I sing praise unto the Angelic choir." (A composition of Theophanes).*
-*Ode 1, Tone 2. Heirmos:* Traversing an untrodden, unusual path through the sea without wetness, chosen Israel cried aloud: Let us sing unto the Lord, for gloriously has He been glorified!
+*Ode 1, Tone 2. Irmos:* Traversing an untrodden, unusual path through the sea without wetness, chosen Israel cried aloud: Let us sing unto the Lord, for gloriously has He been glorified!
 
 *Troparion 1:* As God-bearing embers, kindled by the brilliance of Thine essence, Thou hast shown forth the bodiless choirs, O Christ, who glorify Thee as Almighty.
 
@@ -146,7 +146,7 @@ Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos
 
 *Theotokion:* The angelic ranks serve thy childbearing which is beyond nature, rejoicing, O Pure One! For thou gavest birth unto their God and Lord.
 
-*Ode 3. Heirmos:* Establish us in Thee, O Lord, Who by the Tree didst slay sin, and plant Thy fear in the hearts of us who sing to Thee.
+*Ode 3. Irmos:* Establish us in Thee, O Lord, Who by the Tree didst slay sin, and plant Thy fear in the hearts of us who sing to Thee.
 
 *Troparion 1:* Thou Who didst enter the incorrupt womb, O Christ: renew by repentance my soul which has been corrupted by passions, and show it forth filled with everlasting light.
 
@@ -158,7 +158,7 @@ Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos
 
 *Theotokion:* O Mary, golden censer, drive away the stench of my passions, and establish me who am shaken by the assaults of the deceitful wrestler.
 
-*Other Heirmos:* The bow of the mighty has been broken by Thy dominion, O Christ, and the weak have girded themselves with strength.
+*Other Irmos:* The bow of the mighty has been broken by Thy dominion, O Christ, and the weak have girded themselves with strength.
 
 *Troparion 1:* He Who by nature is immortal God, wisely working by grace, reveals the immortal hosts. *(Twice)*
 
@@ -166,7 +166,7 @@ Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos
 
 *Theotokion:* Truly the Maker of the ages received a temporal beginning from thee, O Mother Ever-virgin.
 
-*Ode 4. Heirmos:* I sing to Thee; for by report, O Lord, I heard and was afraid; for Thou comest unto me, seeking me who had strayed. Therefore I glorify Thy great condescension toward me, O Plenteous in mercy.
+*Ode 4. Irmos:* I sing to Thee; for by report, O Lord, I heard and was afraid; for Thou comest unto me, seeking me who had strayed. Therefore I glorify Thy great condescension toward me, O Plenteous in mercy.
 
 *Troparion 1:* I fell into the mire of sin and lost the heavenly fair comeliness, O Lord, and I fear torment. Therefore by the beauty of repentance enlighten my humble soul.
 
@@ -183,7 +183,7 @@ Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos
 
 *Theotokion:* The Lord was willingly incarnate of thy pure blood and united with men, O Most Pure One! And He receives the repentant who of old were submerged in sins, ever inclined by thy supplications, O Pure One.
 
-*Other Heirmos:* I heard, O Lord, Thy glorious dispensation, and I glorified Thine incomprehensible power, O Lover of mankind.
+*Other Irmos:* I heard, O Lord, Thy glorious dispensation, and I glorified Thine incomprehensible power, O Lover of mankind.
 
 *Troparion 1:* The Bodiless Hosts do I bring unto Thee as intercessors; receiving them, O Bountiful One, as Thou art compassionate, deliver me from sins.
 
@@ -193,7 +193,7 @@ Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos
 
 *Theotokion:* Perceiving thee from afar, O Virgin, as bearing God incarnate upon thine arms, Isaiah foretold.
 
-*Ode 5. Heirmos:* O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for besides Thee we know no other God.
+*Ode 5. Irmos:* O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for besides Thee we know no other God.
 
 *Troparion 1:* Thou Who didst enlighten the eyes of the blind man: enlighten my blinded soul, and strengthen it to watch unto good deeds, and to hate slothful sleep unto the end.
 
@@ -208,7 +208,7 @@ Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos
 
 *Theotokion:* Anew, as a child, thou hast borne for us the pre-eternal Son, existing twofold in two wills and operations, as man and at the same time God, O All-hymned One.
 
-*Other Heirmos:* The Coal foreshadowed unto Isaiah, the Sun, shone forth from the Virginal womb, bestowing the enlightenment of divine knowledge upon those that had strayed in darkness.
+*Other Irmos:* The Coal foreshadowed unto Isaiah, the Sun, shone forth from the Virginal womb, bestowing the enlightenment of divine knowledge upon those that had strayed in darkness.
 
 *Troparion 1:* Shining near unto the divine Godhead with brightness, the Cherubim and Seraphim, together with the exalted Thrones, in godlike manner enlighten the rest. *(Twice)*
 
@@ -216,7 +216,7 @@ Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos
 
 *Theotokion:* The sacred Archangel Gabriel, flying down from heaven, announced joy unto thee, loosening the mourning of the forefathers, O pure Bride of God.
 
-*Ode 6. Heirmos:* Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy tender compassion: lead me up from corruption, O God!
+*Ode 6. Irmos:* Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy tender compassion: lead me up from corruption, O God!
 
 *Troparion 1:* I have fallen down by the malice of the serpent, and lie upon the bed of despair; O Christ, Who didst raise up paralytics by a word, raise me up also.
 
@@ -228,7 +228,7 @@ Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos
 
 *Theotokion:* From all generations the Creator chose thee, O All-immaculate One, the beauty of Jacob which He loved, and shining forth from thee He appeared.
 
-*Other Heirmos:* Having heard the voice of suppliant words from an afflicted soul, O Master, deliver me from grievous evils; for Thou alone art the Cause of our salvation.
+*Other Irmos:* Having heard the voice of suppliant words from an afflicted soul, O Master, deliver me from grievous evils; for Thou alone art the Cause of our salvation.
 
 === LEAF p169 ===
 *On Monday at Matins, Tone 2.*
@@ -239,7 +239,7 @@ Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos
 
 *Theotokion:* As the Lord swore in truth of old unto David, He fulfilled, coming forth from thy womb; for thou didst bear, O Maiden, Him Who reigns over heaven and earth.
 
-*Ode 7. Heirmos:* Unto the golden image served in the plain of Dura, Thy three youths paid no heed to the godless decree; but cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers.
+*Ode 7. Irmos:* Unto the golden image served in the plain of Dura, Thy three youths paid no heed to the godless decree; but cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers.
 
 *Troparion 1:* By perversion of mind and demonic assaults having been filled with every shame, I went far from Thy commandments like the prodigal; but now turning back I cry: I have sinned like him; abhor me not, O Jesus, Who wast incarnate for my sake.
 
@@ -254,7 +254,7 @@ Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos
 === LEAF p170 ===
 *On Monday at Matins, Tone 2.*
 
-*Other Heirmos:* Orators were the most wise youths shown to be of old; for theologizing from a God-receiving soul, with lips they sang: O supremely transcendent God of our fathers and our God, blessed art Thou.
+*Other Irmos:* Orators were the most wise youths shown to be of old; for theologizing from a God-receiving soul, with lips they sang: O supremely transcendent God of our fathers and our God, blessed art Thou.
 
 *Troparion 1:* Around the throne of Thine ineffable glory, the heavenly minds, ever keeping festival, chant with unceasing lips: O supremely transcendent God of our fathers and our God, blessed art Thou. *(Twice)*
 
@@ -262,7 +262,7 @@ Being the wellspring of loving-kindness, account us worthy of mercy, O Theotokos
 
 *Theotokion:* Revealing thee as the fulfillment of the Law and the Prophets, O Maiden, Gabriel cried aloud: Behold, thou alone, O All-hymned One, dost give birth unto the supremely transcendent and blessed God of our fathers and our God.
 
-*Ode 8. Heirmos:* Him Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew, praise God as the Lord, ye works, and supremely exalt Him unto all ages!
+*Ode 8. Irmos:* Him Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew, praise God as the Lord, ye works, and supremely exalt Him unto all ages!
 
 *Troparion 1:* I have fallen under the evil one, and have been enslaved by his wiles, and seeing me in great negligence, the deceitful one boasts; snatch me from him, O Bountiful One, Who art the Return of the strayed.
 

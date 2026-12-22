@@ -38,10 +38,10 @@ The rays of universal joy of thy nativity, O Virgin Mother Mary, shone forth upo
 
 *Glory, both now, the same.*
 
-*Canon of the Feast, with the Heirmos, on 6; and of the Venerable Mother, on 4; and of Autonomus, on 4.*[^779]
+*Canon of the Feast, with the Irmos, on 6; and of the Venerable Mother, on 4; and of Autonomus, on 4.*[^779]
 
 *Canon of the Feast, Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Come, ye peoples, let us sing a hymn unto Christ God, Who divided the sea and guided the people whom He brought out of Egyptian bondage: for He hath been glorified![^780]
 
 *Troparion:*
@@ -54,7 +54,7 @@ Rejoice, O pure one, Mother and handmaid of Christ God, who art the mediatress o
 Today is born the bridge of Life, whereby men, having found the restoration from the fall into hades, glorify Christ the Giver of life with hymns.[^783]
 
 *Canon of the Venerable Mother, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 I will open my mouth, and it shall be filled with the Spirit, and I will utter a word unto the Queen Mother: and I will appear celebrating radiantly, and rejoicing I will sing her wonders.[^784]
 
 *Troparion:*
@@ -76,7 +76,7 @@ Thy sin was written down, O all-honorable one, even as the gospels related; but 
 As an animate bridal chamber, as an incorrupt tabernacle, as the heavenly gate, as the divine table, as the palace and Master's throne, let us honor pure Mary with hymns.[^789]
 
 *Another Canon, of the Martyr, the Acrostic whereof is: "Lawfully, O God-wise one, hast thou finished thy course." Tone 8.*[^790]
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having passed through the water as if it were dry land, and escaped the Egyptian evil, the Israelite cried aloud: Let us sing unto our Deliverer and God![^791]
 
 *Troparion:*
@@ -91,7 +91,7 @@ Having appeared as a teacher of the laws of piety and of dogmas, O father, and a
 *Theotokion:*
 Having known God Who appeared on earth incarnate, and having been deified by Him through grace, we sing unto thee, O Virgin, having enjoyed His gifts.[^795]
 
-*Canon of the Feast. Ode 3. Heirmos:*
+*Canon of the Feast. Ode 3. Irmos:*
 Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us that sing praise unto Thee.[^796]
 
 *Troparion:*
@@ -103,7 +103,7 @@ The Lord Who gushes forth life unto all brought forth the Virgin from a barren w
 *Troparion:*
 Anna's fruit, Mary, who today bare the life-bearing cluster, let us sing as the Birthgiver of God, and the protectress and helper of all.[^799]
 
-*Canon of the Venerable Mother. Ode 3. Heirmos:*
+*Canon of the Venerable Mother. Ode 3. Irmos:*
 O Birthgiver of God, living and plentiful fountain: establish spiritually the band of them that sing thy praise, who have gathered themselves together, and vouchsafe unto them crowns of glory in thy divine glory.[^800]
 
 
@@ -120,7 +120,7 @@ Thou didst show forth a bodiless life in a mortal body, O glorious one, maintain
 *Theotokion:*
 The storm of sin and the turmoil of unfitting thoughts trouble me. Have compassion, O all-immaculate one, and as thou art merciful stretch forth unto me a helping hand, that being saved I may magnify thee.[^804]
 
-*Canon of the Martyr. Ode 3. Heirmos:*
+*Canon of the Martyr. Ode 3. Irmos:*
 Thou art the establishment of them that run unto Thee, O Lord; Thou art the Light of them that are darkened, and my spirit sings praise unto Thee.[^805]
 
 *Troparion:*
@@ -153,7 +153,7 @@ A radiant crown of incorruption hath Christ granted thee, O all-blessed one, as 
 *Both now, of the Feast, Tone 5, Podoben: "The Word co-unoriginate" (Собезна́чальное):*
 Joachim and Anna keep festival, for worthily did they find grace after their affliction, and gave birth unto the fruit that was an acceptable temple of God, the Virgin and pure Mother of God, the only blessed one, who unceasingly prays that our souls may be saved.[^814]
 
-*Canon of the Feast. Ode 4. Heirmos:*
+*Canon of the Feast. Ode 4. Irmos:*
 I heard, O Lord, the report of Thy dispensation, and I glorified Thee, Who alone art the Lover of mankind.[^815]
 
 *Troparion:*
@@ -165,7 +165,7 @@ Christ showed thee forth, O Bride of God, as the boast and dominion unto all tha
 *Theotokion:*
 O unwedded Sovereign Lady, being delivered from transgressions through thy prayers, we all prudently call thee blessed.[^818]
 
-*Canon of the Venerable Mother. Ode 4. Heirmos:*
+*Canon of the Venerable Mother. Ode 4. Irmos:*
 Perceiving the unsearchable divine counsel of Thine incarnation from the Virgin, O Thou Most High, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord![^819]
 
 *Troparion:*
@@ -180,7 +180,7 @@ Having drowned with the showers of thy tears him that craftily tripped thee with
 *Theotokion:*
 O all-marvelous Mother of God, shine forth upon me the ray of repentance; dispel the gloom of mine immeasurable evils, and drive away from my heart the evil thoughts, O Virgin![^823]
 
-*Canon of the Martyr. Ode 4. Heirmos:*
+*Canon of the Martyr. Ode 4. Irmos:*
 I heard, O Lord, the mystery of Thy dispensation...
 
 === LEAF p136 === (Fol. 67v)
@@ -201,7 +201,7 @@ The flame of thy teachings was lifted up unto an exalted life, O wise one, revea
 *Theotokion:*
 Cleanse with thy prayers them that have been defiled by passions, O Birthgiver of God, and count us worthy with pure thoughts to sing thy nativity.[^829]
 
-*Canon of the Feast. Ode 5. Heirmos:*
+*Canon of the Feast. Ode 5. Irmos:*
 Having dispersed the shadow-written gloom of enigmas, and having enlightened the hearts of the faithful through the divine Maiden at the arrival of truth: do Thou also guide us by Thy light, O Christ![^830]
 
 *Troparion:*
@@ -210,7 +210,7 @@ Let us, O ye peoples, sing praise unto the Cause of all, the Author of that whic
 *Troparion:*
 The budding from the dry priest's rod showed forth the fore-discernment unto Israel; and now the radiance of them that have budded forth shines most gloriously: the all-glorious birth from a barren woman.[^832]
 
-*Canon of the Venerable Mother. Ode 5. Heirmos:*
+*Canon of the Venerable Mother. Ode 5. Irmos:*
 All things were amazed at thy divine glory: for thou, O unwedded Virgin, didst hold in thy womb the God Who is over all, and gavest birth unto the timeless Son, Who grants peace unto all that sing praise unto thee.[^833]
 
 *Troparion:*
@@ -230,7 +230,7 @@ With a mature mind thou didst nurse the babe, enduring cruel calumny, giving tha
 *Theotokion:*
 The strength and establishment of my infirm heart art thou, O unwedded Virgin, an insurmountable rampart against the face of the enemy, saving me from all perils and conquering the regiments of the fierce adversary.[^837]
 
-*Canon of the Martyr. Ode 5. Heirmos:*
+*Canon of the Martyr. Ode 5. Irmos:*
 Enlighten us by Thy commandments, O Lord, and with Thy lofty arm grant us Thy peace, O Lover of mankind![^838]
 
 *Troparion:*
@@ -245,7 +245,7 @@ Thou didst exhaust the enemy's whole quiver of arrows, and didst make a show of 
 *Theotokion:*
 New and most glorious things have come to pass, O all-honorable one: for through thee God appeared in the flesh upon earth, and we earthly ones have been deified.[^842]
 
-*Canon of the Feast. Ode 6. Heirmos:*
+*Canon of the Feast. Ode 6. Irmos:*
 From the sea monster Jonah cried unto the Lord: Lead me up, I pray, from the depth of hades, that as unto my Deliverer I may sacrifice unto Thee in the voice of praise and the spirit of truth![^843]
 
 *Troparion:*
@@ -254,7 +254,7 @@ In the grief of childlessness the divinely-wise parents of the Mother of God cri
 *Troparion:*
 A worthy heavenly gift did the divinely-wise parents of the Mother of God receive from God: a carriage exalted above the Cherubim themselves, the mother who bare the Word and Creator.[^845]
 
-*Canon of the Venerable Mother. Ode 6. Heirmos:*
+*Canon of the Venerable Mother. Ode 6. Irmos:*
 Celebrating this divine and all-honorable feast of the Mother of God, O ye divinely-wise, come, let us clap our hands, and glorify God Who was born of her![^846]
 
 *Troparion:*
@@ -272,7 +272,7 @@ The divine jar and table...
 === LEAF p138 === (Fol. 68v)
 ...the divine jar and table, which carried the Bread of life, the untilled field, the holy mountain, the Virgin Birthgiver of God, let us glorify with hymns.[^850]
 
-*Canon of the Martyr. Ode 6. Heirmos:*
+*Canon of the Martyr. Ode 6. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray: for unto Thee have I cried, and hear me, O God of my salvation![^851]
 
 *Troparion:*
@@ -293,7 +293,7 @@ Joachim and Anna were freed from the reproach of childlessness, and Adam and Eve
 *Ikos:*
 The prayer together with the sighing over the barrenness and childlessness of Joachim and Anna was acceptable unto God, and entered into the ears of the Lord, and sprouted forth a life-bearing fruit for the world. For the one offered prayer on the mountain, and the other bore reproach in the garden; yet with joy the barren woman gives birth unto the Birthgiver of God and the nourisher of our life.[^857]
 
-*Canon of the Feast. Ode 7. Heirmos:*
+*Canon of the Feast. Ode 7. Irmos:*
 The bush unconsumed by fire upon the mountain, and the dew-bearing Chaldean furnace, manifestly prefigured thee, O Bride of God: for thou didst unconsumed receive the divine immaterial Fire in a material womb. Therefore unto Him Who was born of thee do we sing: Blessed art Thou, O God of our fathers![^858]
 
 *Troparion:*
@@ -307,7 +307,7 @@ The lawgiver was forbidden to comprehend that which concerns thee in material vi
 *Troparion:*
 A mountain and heavenly gate and noetic ladder did the divine choir divinely call thee: for from thee a stone was cut out without hands of men, and a door through which passed the Lord, the God of wonders of our fathers.[^860]
 
-*Canon of the Venerable Mother. Ode 7. Heirmos:*
+*Canon of the Venerable Mother. Ode 7. Irmos:*
 The divinely-wise served not the creature rather than the Creator, but manfully trampling down the threat of fire, they rejoiced, singing: Blessed art Thou, the all-hymned Lord and God of our fathers![^861]
 
 *Troparion:*
@@ -322,7 +322,7 @@ Them that celebrate thy memory, O glorious one, do thou ever remember with great
 *Theotokion:*
 O Virgin who barest Christ the King: have compassion and save me who am shaken by passions; establish me in faith and guide me unto the saving path, O Salvation of the faithful![^865]
 
-*Canon of the Martyr. Ode 7. Heirmos:*
+*Canon of the Martyr. Ode 7. Irmos:*
 Having arrived from Judea in Babylon of old, by faith in the Trinity the children trampled down the flame of the furnace, singing: Blessed art Thou, O God of our fathers![^866]
 
 *Troparion:*
@@ -341,7 +341,7 @@ He Who fashioned human nature from the earth, as Creator and God, renews it when
 *Theotokion:*
 ...taking it from thee, O Mother of God, and vouchsafes unto it mystical adoption as sons, O pure one.[^870]
 
-*Canon of the Feast. Ode 8. Heirmos:*
+*Canon of the Feast. Ode 8. Irmos:*
 In the children's furnace Thou didst of old prefigure Thy Mother, O Lord: and this image snatched them out of the fire as they entered unburnt; her do we sing, who through Thee hath appeared today unto the ends of the earth, and we highly exalt Him unto all ages.[^871]
 
 *Troparion:*
@@ -350,7 +350,7 @@ The predestined tabernacle of our reconciliation unto God now begins her being, 
 *Troparion:*
 The transformation of barrenness loosed the worldly barrenness of good things, and manifestly showed forth the wonder of Christ, Who came unto earthly men: Whom we sing, having received through Him existence out of non-existence, and we highly exalt Him unto all ages.[^873]
 
-*Canon of the Venerable Mother. Ode 8. Heirmos:*
+*Canon of the Venerable Mother. Ode 8. Irmos:*
 The childbirth of the Birthgiver of God saved the pious children in the furnace: then prefigured, but now accomplished, it moves the whole world to sing unto Thee: Sing unto the Lord, all ye works, and highly exalt Him unto all ages![^874]
 
 *Troparion:*

@@ -66,7 +66,7 @@ When Thy Mother, who bore Thee without pain, beheld Thee lifted up upon the Tree
 
 *Triodion [Canon of Three Odes], of Kyr Joseph, Tone 4. Ode 5:*[^1193]
 
-*Ode 5, Tone 4. Heirmos: The ungodly shall not behold Thy glory, O Christ:*
+*Ode 5, Tone 4. Irmos: The ungodly shall not behold Thy glory, O Christ:*
 
 *Troparion:* Of Thine own will, O Master, Thou wast lifted up upon the Cross, and cast down the enemy; but me, cast down by my own will into the pit through lusts, set upright by Thy tender mercy!
 
@@ -79,7 +79,7 @@ When Thy Mother, who bore Thee without pain, beheld Thee lifted up upon the Tree
 *Another Triodion [Canon of Three Odes], of Kyr Theodore, Tone 5. Ode 5:*[^1194]
 
 === LEAF p417 ===
-*Ode 5, Tone 5. Heirmos: Unto those who worship from the night:*[^1195]
+*Ode 5, Tone 5. Irmos: Unto those who worship from the night:*[^1195]
 
 *Troparion:* Being crucified, Thou deliverest me from corruption; and being pierced, Thou makest me immortal. I glorify Thine ineffable mercy, for Thou hast come, O Christ, to save me!
 
@@ -93,9 +93,9 @@ When Thy Mother, who bore Thee without pain, beheld Thee lifted up upon the Tree
 
 *Troparion:* Having endured crucifixion for my sake, having drunk vinegar, and having said: "It is finished": finish my stadium of the fast, accounting me worthy to behold Thy Resurrection! (John 19:30).
 
-*Heirmos:* Unto those who worship Thee from the night, O Christ, have mercy, and grant peace, because light and Thy commandments have become healing unto Thy servants, O Lover of mankind!
+*Irmos:* Unto those who worship Thee from the night, O Christ, have mercy, and grant peace, because light and Thy commandments have become healing unto Thy servants, O Lover of mankind!
 
-*Ode 8, Tone 4. Heirmos: The pious children in the furnace:*[^1196]
+*Ode 8, Tone 4. Irmos: The pious children in the furnace:*[^1196]
 
 *Troparion:* Nailed upon the Cross through tender mercy, Thou openedst Paradise unto the thief; heal me also, broken by demonic cruelty and having received an all-fleshly wound in soul, opening unto me the doors of repentance by Thy love for mankind!
 
@@ -108,7 +108,7 @@ When Thy Mother, who bore Thee without pain, beheld Thee lifted up upon the Tree
 
 *Theotokion:* O closed gate of God, through which the Lord alone passed, guide me unto divine paths, and open unto me the gates of salvation, O thou who hast found favor with God; for unto thee I flee, O Virgin, the only protectress of the human race! (Ezek. 44:2).
 
-*Another Heirmos, Tone 5: "The Creator of creation..." (Творца̀ тва́ри):*[^1197]
+*Another Irmos, Tone 5: "The Creator of creation..." (Творца̀ тва́ри):*[^1197]
 
 *Troparion:* O all-holy Tree, whereon Thou, my Christ, wast crucified: hymning, I supreme-bless Thee unto all ages!
 
@@ -126,9 +126,9 @@ When Thy Mother, who bore Thee without pain, beheld Thee lifted up upon the Tree
 
 *We praise, bless, and worship the Lord.*
 
-*Heirmos:* The Creator of creation, before Whom the Angels tremble: hymn, ye peoples, and supreme-exalt unto all ages!
+*Irmos:* The Creator of creation, before Whom the Angels tremble: hymn, ye peoples, and supreme-exalt unto all ages!
 
-*Ode 9, Tone 4. Heirmos: A stone cut without hands from a mountain:*[^1198]
+*Ode 9, Tone 4. Irmos: A stone cut without hands from a mountain:*[^1198]
 
 *Troparion:* The Prophet foresaw Thee, O Savior, as a stone cut from the mountain of the Virgin, Who crushest the stones by Thy Crucifixion; therefore, as Thou art all-compassionate, liberate me who am weighed down by the stones of insensibility! (Dan. 2:34, 45).
 
@@ -141,7 +141,7 @@ When Thy Mother, who bore Thee without pain, beheld Thee lifted up upon the Tree
 
 *Theotokion:* Spare me, O Christ, when Thou comest to judge the world with glory; disperse the gloom of my evils by the prayers of her who gave Thee birth, and make me an heir of Thy Heavenly Kingdom!
 
-*Another Heirmos, Tone 5: "Rejoice, O Isaiah..." (И҆са́їа ликꙋ́й):*[^1199]
+*Another Irmos, Tone 5: "Rejoice, O Isaiah..." (И҆са́їа ликꙋ́й):*[^1199]
 
 *Troparion:* Once for all by Thy Crucifixion Thou openest Paradise again, wherein taking my fill of life I rejoice, being delivered from the death of eternal disobedience; therefore, O Lover of mankind, as my God I magnify Thee!
 
@@ -158,7 +158,7 @@ When Thy Mother, who bore Thee without pain, beheld Thee lifted up upon the Tree
 === LEAF p420 ===
 ...be now my enlightenment in abstinence, gladdening and cleansing me, and delivering me from temptations, that glorifying thee, I may magnify Christ the Master!
 
-*Heirmos:* Rejoice, O Isaiah! For the Virgin had in womb, and bore a Son, Emmanuel, God and man, Dayspring is His name; Whom magnifying, we call thee blessed, O Virgin! (Isa. 7:14; 9:6; Zech. 6:12).
+*Irmos:* Rejoice, O Isaiah! For the Virgin had in womb, and bore a Son, Emmanuel, God and man, Dayspring is His name; Whom magnifying, we call thee blessed, O Virgin! (Isa. 7:14; 9:6; Zech. 6:12).
 
 *The Photogogic [Exapostilarion] of the Tone.*
 

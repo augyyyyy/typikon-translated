@@ -1,13 +1,13 @@
 [^2067]: Doxasticon at the Aposticha of Matins for St. Macarius of Egypt (concluded from physical leaf p300). Tone 6.
 [^2068]: Stavrotheotokion at the Aposticha of Matins: Tone 6, Podoben: "On the third day" (*Трїдне́венъ*).
 [^2069]: Apolytikion (Troparion) of our venerable father Macarius of Egypt: Tone 1.
-[^2070]: Matins Canon of St. Macarius: Ode 1, Heirmos, Tone 4.
+[^2070]: Matins Canon of St. Macarius: Ode 1, Irmos, Tone 4.
 [^2071]: Matins Canon of St. Macarius: Ode 1, Troparion 1.
 [^2072]: Matins Canon of St. Macarius: Ode 1, Troparion 2.
 [^2073]: Matins Canon of St. Macarius: Ode 1, Troparion 3.
 [^2074]: Matins Canon of St. Macarius: Ode 1, Troparion 4.
 [^2075]: Matins Canon of St. Macarius: Ode 1, Theotokion.
-[^2076]: Matins Canon of St. Macarius: Ode 3, Heirmos, Tone 4 (cf. 1 Kg. / 1 Sam. 2:4 LXX).
+[^2076]: Matins Canon of St. Macarius: Ode 3, Irmos, Tone 4 (cf. 1 Kg. / 1 Sam. 2:4 LXX).
 [^2077]: Matins Canon of St. Macarius: Ode 3, Troparion 1.
 [^2078]: Matins Canon of St. Macarius: Ode 3, Troparion 2.
 [^2079]: Matins Canon of St. Macarius: Ode 3, Troparion 3.
@@ -17,18 +17,18 @@
 [^2083]: Sessional Hymn of St. Macarius: Tone 4, Podoben: "Thy tomb, O Savior" (*Гро́бъ тво́й сп҃се*).
 [^2084]: Sessional Theotokion: Tone 4.
 [^2085]: Sessional Stavrotheotokion: Tone 4.
-[^2086]: Matins Canon of St. Macarius: Ode 4, Heirmos, Tone 4.
+[^2086]: Matins Canon of St. Macarius: Ode 4, Irmos, Tone 4.
 [^2087]: Matins Canon of St. Macarius: Ode 4, Troparion 1 (straddling physical leaves p302 and p303).
 [^2088]: Matins Canon of St. Macarius: Ode 4, Troparion 2.
 [^2089]: Matins Canon of St. Macarius: Ode 4, Troparion 3.
 [^2090]: Matins Canon of St. Macarius: Ode 4, Troparion 4.
 [^2091]: Matins Canon of St. Macarius: Ode 4, Theotokion.
-[^2092]: Matins Canon of St. Macarius: Ode 5, Heirmos, Tone 4.
+[^2092]: Matins Canon of St. Macarius: Ode 5, Irmos, Tone 4.
 [^2093]: Matins Canon of St. Macarius: Ode 5, Troparion 1.
 [^2094]: Matins Canon of St. Macarius: Ode 5, Troparion 2.
 [^2095]: Matins Canon of St. Macarius: Ode 5, Troparion 3.
 [^2096]: Matins Canon of St. Macarius: Ode 5, Theotokion.
-[^2097]: Matins Canon of St. Macarius: Ode 6, Heirmos, Tone 4.
+[^2097]: Matins Canon of St. Macarius: Ode 6, Irmos, Tone 4.
 [^2098]: Matins Canon of St. Macarius: Ode 6, Troparion 1.
 [^2099]: Matins Canon of St. Macarius: Ode 6, Troparion 2.
 [^2100]: Matins Canon of St. Macarius: Ode 6, Troparion 3.
@@ -36,18 +36,18 @@
 [^2101]: Matins Canon of St. Macarius: Ode 6, Theotokion (concluded from physical leaf p303).
 [^2102]: Kontakion of St. Macarius: Tone 1, Podoben: "The choir of angels" (*Ли́къ а҆́гглскїй*).
 [^2103]: Ikos of St. Macarius of Egypt.
-[^2104]: Matins Canon of St. Macarius: Ode 7, Heirmos, Tone 4.
+[^2104]: Matins Canon of St. Macarius: Ode 7, Irmos, Tone 4.
 [^2105]: Matins Canon of St. Macarius: Ode 7, Troparion 1.
 [^2106]: Matins Canon of St. Macarius: Ode 7, Troparion 2.
 [^2107]: Matins Canon of St. Macarius: Ode 7, Troparion 3.
 [^2108]: Matins Canon of St. Macarius: Ode 7, Theotokion.
-[^2109]: Matins Canon of St. Macarius: Ode 8, Heirmos, Tone 4.
+[^2109]: Matins Canon of St. Macarius: Ode 8, Irmos, Tone 4.
 [^2110]: Matins Canon of St. Macarius: Ode 8, Troparion 1.
 [^2111]: Matins Canon of St. Macarius: Ode 8, Troparion 2 (concluded from physical leaf p304).
 [^2112]: Matins Canon of St. Macarius: Ode 8, Troparion 3.
 [^2113]: Matins Canon of St. Macarius: Ode 8, Troparion 4.
 [^2114]: Matins Canon of St. Macarius: Ode 8, Theotokion.
-[^2115]: Matins Canon of St. Macarius: Ode 9, Heirmos, Tone 4.
+[^2115]: Matins Canon of St. Macarius: Ode 9, Irmos, Tone 4.
 [^2116]: Matins Canon of St. Macarius: Ode 9, Troparion 1.
 [^2117]: Matins Canon of St. Macarius: Ode 9, Troparion 2.
 [^2118]: Matins Canon of St. Macarius: Ode 9, Troparion 3.

@@ -11,7 +11,7 @@ With purified mind, O all-wise one, obeying[^463] the divinely-inspired Scriptur
 *Theotokion:*
 Thou didst give birth unto the incarnate Word of God, Who before was bodiless, Who lived in the world divinely and humanly beyond nature, O all-immaculate one, who art still a Virgin; therefore we all honor thee as our protectress after God!
 
-*Ode 3. Heirmos:*[^464]
+*Ode 3. Irmos:*[^464]
 Not in wisdom, nor in power, nor in wealth do we boast, but in Thee, the hypostatic Wisdom of the Father, O Christ; for there is none holy save Thee, O Lover of mankind!
 
 *Troparia:*
@@ -24,7 +24,7 @@ Not fearing the exceedingly painful torments, breathing with divine zeal, thou d
 *Theotokion:*
 Having become incarnate of thee, He Who accepted voluntary death raised me up from the gates of hades, slain of old by the evil taste of the tree, O all-immaculate one!
 
-*Another Canon. Heirmos:*[^465]
+*Another Canon. Irmos:*[^465]
 Thou Who in the beginning didst establish the heavens with understanding, and didst found the earth upon the waters: establish me, O Christ, upon the rock of Thy commandments; for there is none holy save Thee, O only Lover of mankind!
 
 *Troparia:*
@@ -65,7 +65,7 @@ Thou wast the divine tabernacle of the Word, O only most-pure Virgin Mother, who
 *Stavrotheotokion:*
 The undefiled ewe-lamb of the Word, the incorrupt Virgin Mother, beholding Him Who sprouted from her without pain hanging upon the Cross, weeping as becomes a mother, cried aloud: Woe is me, my Child! How sufferest Thou willingly, wishing to deliver man from shameful passions?
 
-*Ode 4. Heirmos:*[^469]
+*Ode 4. Irmos:*[^469]
 Sitting in glory upon the throne of Godhead, on a light cloud came Jesus the most divine, with incorrupt palm, and saved those who cry: Glory to Thy power, O Christ!
 
 *Troparia:*
@@ -78,7 +78,7 @@ Beyond nature didst thou receive the trial of painful wounds, O sufferer; and di
 *Theotokion:*
 Ineffably didst thou give birth unto God incarnate, Who built for Himself a house from thy blood, Who in two natures and wills is divinely known, O unwedded one!
 
-*Another Canon. Heirmos:*[^470]
+*Another Canon. Irmos:*[^470]
 Thou art my strength, O Lord, Thou art also my power; Thou art my God, Thou art my rejoicing; Who didst not leave the Father's bosom, yet visitedst our poverty. Therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
 *Troparia:*
@@ -98,7 +98,7 @@ we thy disciples, O divinely-inspired one, gratefully cry aloud with unceasing v
 *Theotokion:*
 He Who departed not from the Father's bosom and was well-pleased to dwell in thy womb wholly renews man in thee, wholly united unto the whole of man, O all-pure one, having voluntarily become poor through the wealth of tender mercy, and enriched the world with His divinity!
 
-*Ode 5. Heirmos:*[^471]
+*Ode 5. Irmos:*[^471]
 The ungodly shall not behold Thy glory, O Christ, but waking early out of the night we hymn Thee, O Only-begotten, the radiance of the Father's glory of the Godhead, O Lover of mankind!
 
 *Troparia:*
@@ -111,7 +111,7 @@ Fenced about by faith as the sun with rays, thou didst dwell in the wilderness, 
 *Theotokion:*
 The Deliverer born of thee beyond nature makes me new who had fallen into corruption, setting me free from the ancient curse, O pure Mother of God; entreat Him to save me!
 
-*Another Canon. Heirmos:*[^473]
+*Another Canon. Irmos:*[^473]
 Why hast Thou cast me away from Thy presence, O Light never-setting, and an alien darkness has covered me, the wretched one? But turn me, and direct my paths unto the light of Thy commandments, I pray Thee!
 
 *Troparia:*
@@ -130,7 +130,7 @@ In an ineffable manner, O Virgin, the Son of God dwelt in thee and
 
 became man; He Who shone forth from the Father before the ages delivers man from corruption, and led him unto life and incorruption, as He alone is tenderly compassionate!
 
-*Ode 6. Heirmos:*[^474]
+*Ode 6. Irmos:*[^474]
 I am come into the depths of the sea, and the tempest of my many sins has overwhelmed me; but as God lead up my life from the depth, O greatly Merciful One!
 
 *Troparia:*
@@ -143,7 +143,7 @@ By the sweat of thy struggles thou didst dry up the idolatrous deception, and di
 *Theotokion:*
 Heal the incurable passions of my soul, O all-immaculate one, by the essence of thy goodness, who didst give birth unto the good Savior Christ for those who are in the world!
 
-*Another Canon. Heirmos:*[^475]
+*Another Canon. Irmos:*[^475]
 Cleanse me, O Savior, for many are my iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou hear me, O God of my salvation!
 
 *Troparia:*
@@ -168,7 +168,7 @@ The memory of the martyrs is unto us an advocate of great gladness, showing fort
 
 courage against passions and victory over enemies, in the bright and joyful confession of grace. Come therefore, all ye feast-lovers, and let us rejoice in it, the best and enduring time of our gladness, celebrating the memory of the sufferer Menas, and receiving the gift of release from passions; the giver whereof is Christ God, the incorruptible crown of the martyrs!
 
-*Ode 7. Heirmos:*[^478]
+*Ode 7. Irmos:*[^478]
 Thou Who didst save Thy children of Abraham in the fire, and didst slay the Chaldeans whom justice justly overtook: O all-hymned Lord, God of our fathers, blessed art Thou!
 
 *Troparia:*
@@ -181,7 +181,7 @@ Having abundant gifts, thou pourest forth miracles unto those who celebrate thin
 *Theotokion:*
 Blessed is the fruit of thy blessed womb, Whom the heavenly powers and the assemblies of earthly beings bless, Who has delivered us from the ancient curse, O blessed one!
 
-*Another Canon. Heirmos:*[^479]
+*Another Canon. Irmos:*[^479]
 The fire was ashamed of God's condescension in Babylon of old; therefore the youths in the furnace, dancing with joyful step as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -201,7 +201,7 @@ Lo, now is fulfilled the divine prophecy of divine David: truly the rich among t
 
 pray unto thy countenance, O pure Birthgiver of God, possessing the wealth of grace now, blessing the God of our fathers![^481]
 
-*Ode 8. Heirmos:*[^482]
+*Ode 8. Irmos:*[^482]
 O almighty Redeemer of all, having descended into the midst of the flame, Thou didst bedew those who acted piously, and taught them to sing: Bless the Lord, all ye works; hymn the Lord!
 
 *Troparia:*
@@ -216,7 +216,7 @@ As with purple and fine linen, the Church is adorned this day with your blood, O
 *Theotokion:*
 Thy womb remained virginal even after giving birth unto the Son, Whom without seed thou didst conceive of the Holy Spirit: the uncircumscribed God robed in flesh, the Word co-beginningless with the Father; Whom all works hymn as the Lord, and exalt above all unto the ages!
 
-*Another Canon. Heirmos:*[^483]
+*Another Canon. Irmos:*[^483]
 Sevenfold the Chaldean tormentor furiously kindled the furnace for the pious; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, exalt Him above all unto all ages!
 
 *Troparia:*
@@ -237,7 +237,7 @@ With prudence thou didst adorn the mind, with temperance desire, and with courag
 *Theotokion:*
 O blessed, most pure Maiden, cleanse the arrows and the wounds of sin of my soul; for thou didst give birth unto God Who is over all from a virginal, unwedded womb, O pure Maiden; Whom all creation blesses, and exalts above all unto all ages!
 
-*Ode 9. Heirmos:*[^486]
+*Ode 9. Irmos:*[^486]
 A cornerstone was cut out without hands from thee, the unhewn mountain, O Virgin: Christ, Who joined together the sundered natures; therefore rejoicing, we magnify thee, O Birthgiver of God!
 
 *Troparia:*
@@ -250,7 +250,7 @@ Accept praise as a debt proceeding from our zeal; for I know, O Menas, that thou
 *Theotokion:*
 Worthily did all the prophets of old praise thee as the Mother of the King and Master; and now the apostles and martyrs together with us glorifying thee magnify thee as the Birthgiver of God!
 
-*Another Canon. Heirmos:*[^487]
+*Another Canon. Irmos:*[^487]
 Heaven was dismayed thereat, and the ends of the earth were amazed, that God appeared unto men bodily, and thy womb became more spacious than the heavens; therefore the hierarchies of angels and men magnify thee as the Birthgiver of God!
 
 *Troparia:*

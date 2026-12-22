@@ -62,8 +62,8 @@ Precious in the sight of the Lord is the death of His venerable ones.
 *After the 50th Psalm, the Evening Sticheron, Tone 8:*
 The host of monastics...
 
-*Canon of the Feast, with the heirmos, on 6; and of the Venerable, on 6, Tone 2.*
-*Ode 1. Heirmos:*[^100]
+*Canon of the Feast, with the irmos, on 6; and of the Venerable, on 6, Tone 2.*
+*Ode 1. Irmos:*[^100]
 He uncovered the bottom of the deep, and on dry land leads His own, having covered in it the adversaries, the Lord strong in battles: for He is glorified!
 
 *Troparia:*
@@ -79,7 +79,7 @@ For the sake of the many ascetic feats and labors wrought by thee, which through
 *Both now:*
 For the sake of the prayers of thy servant, wall me about by thy power, O pure Virgin, and show me unapproachable unto enemies: for thou didst give birth unto the unapproachable God, Who in human nature for my sake now stands naked at the Jordan.
 
-*Ode 3. Heirmos:*[^101]
+*Ode 3. Irmos:*[^101]
 The Lord Who gives strength unto our kings, and exalts the horn of His anointed, is born of the Virgin, and comes unto baptism: unto Him let us, the faithful, cry out: There is none holy as our God!
 
 *Service to the Venerable Father*
@@ -104,7 +104,7 @@ The divine light shining around thee drove away its beams, and pursued them that
 *Glory, both now: Of the Feast.*
 Jesus born of the Virgin Mary, and baptized in Jordan by John: the Holy Spirit descended upon Him in the form of a dove: therefore the Prophet with the angels cried out: Glory to Thy coming, O Christ; glory to Thy kingdom; glory to Thy dispensation, O only Lover of mankind!
 
-*Ode 4. Heirmos:*[^102]
+*Ode 4. Irmos:*[^102]
 I heard, O Lord, Thy voice which Thou didst speak, the voice of one crying in the wilderness, when Thou didst thunder over many waters, bearing witness unto Thy Son, wholly being filled with the Spirit that descended, he cried out: Thou art Christ, the wisdom and power of God!
 
 *To Gregory the Wonderworker of the Caves*
@@ -122,7 +122,7 @@ Unto God didst thou commit the judgment of them that grieved thee, Whose vengean
 *Both now:*
 A fierce adversary, conscience contending with me concerning sins, with which I did not come to agreement by correction when I was on the path of life, now has dragged me unto the Judge, that I may receive judgment according to deeds, and not go forth thence until I have reckoned unto the last farthing. Woe is me! Who shall deliver me from this evil, if thou, O pure one, grant me not help?
 
-*Ode 5. Heirmos:*[^103]
+*Ode 5. Irmos:*[^103]
 Jesus the Author of life comes to loose the condemnation of Adam the first-formed; needing no purification as God, He cleanses the fallen in Jordan: wherein having lulled to sleep enmity, He grants the peace that surpasses all understanding.
 
 *Troparia:*
@@ -140,7 +140,7 @@ They that expected to hide their evil-doing, having this plunder and the convict
 *Both now:*
 I desired to hide myself from the all-seeing God by mine evil deeds, but the conviction that exists in my inward parts, like a great burden, uncovers my shame: knowing not what else to do, I cry unto thee: Have mercy on me, O compassionate Mother, even though shame has covered my face.
 
-*Ode 6. Heirmos:*[^104]
+*Ode 6. Irmos:*[^104]
 The voice of the Word, the candlestick of the Light, the dayspring of the Sun, the Forerunner in the wilderness cries out repentance unto all peoples, and says: Cleanse yourselves beforehand, for lo, Christ stands by, delivering the world from corruption!
 
 *Troparia:*
@@ -161,7 +161,7 @@ Drawn by mine own will, I fell into the pit of destruction, and I have no hope o
 *Kontakion, Tone 7:*
 Forbidding the lawless to do lawlessness, thou wast cast by them into the streams of the river, O Gregory worthy of wonder; where receiving a blessed end, now with the angels thou standest before the Master's throne: pray thou for our souls.
 
-*Ode 7. Heirmos:*[^105]
+*Ode 7. Irmos:*[^105]
 The godly youths that had communion with the burning fiery furnace, the whistling dew-bearing spirit preserved unharmed, and the descent of God's angel: therefore bedewed in the flame, thankfully they chanted: O supremely praised Lord and God of our fathers, blessed art Thou!
 
 *Troparia:*
@@ -177,7 +177,7 @@ The sting of death is sin, which kills a man, and there is no healing for this u
 *Both now:*
 Being the intelligible book, O Mary Bride of God, in which by the finger of the all-holy Spirit the Father's Word was written, vouchsafe all of us, O blessed one, to be written in the books of the living.
 
-*Ode 8. Heirmos:*[^106]
+*Ode 8. Irmos:*[^106]
 A most glorious mystery did the Babylonian furnace show forth, pouring forth dew; even as Jordan was to receive with its streams the immaterial fire, and to embrace the Creator baptized in the flesh: Whom the peoples bless, and supremely exalt unto all ages!
 
 *Troparia:*
@@ -196,7 +196,7 @@ Seeing that nothing was hidden from thee, O father, falling down they asked forg
 *Both now:*
 Having eaten of the unblessed fruit, I faint with spiritual death: beholding thee therefore, the Mother of life, I stretch forth my voice: add unto me the life-giving weeping of repentance, that coming a little to myself, I may find life, and supremely exalt thee, O Mother of God, unto all ages.
 
-*Ode 9. Heirmos:*[^107]
+*Ode 9. Irmos:*[^107]
 Every tongue is at a loss to praise thee as is meet, and an intellect transcendent is dazed to sing of thee, O Mother of God: but being good, accept our faith; for thou knowest our divine love: for thou art the protectress of Christians: thee do we magnify.
 
 *Troparia:*
@@ -319,7 +319,7 @@ Thy priests shall be clothed with righteousness, and Thy venerable ones shall re
 Let every breath praise the Lord.
 *The Gospel from Matthew. After Psalm 50, Sticheron, Tone 6: "Adornment of hierarchs" (look on "Lord, I have cried").*
 
-*Canon to the Mother of God with the Heirmos on 6, and to the Saint on 6. Tone 6. Ode 1. Heirmos:*[^118]
+*Canon to the Mother of God with the Irmos on 6, and to the Saint on 6. Tone 6. Ode 1. Irmos:*[^118]
 Come, ye people, let us chant a song unto Christ God, Who divided the sea, and guided the people whom He led forth from the bondage of Egypt: for He is glorified.
 
 *Troparia:*
@@ -337,7 +337,7 @@ Beholding thy head adorned with a pastoral crown, O holy *Service to the Venerab
 *Both now: Theotokion:*
 Thou that didst open the heavenly gates unto all by thy childbirth, O Virgin Mother, open unto us the doors of thy mercy, and lead us into the heavenly Fatherland.
 
-*Ode 3. Heirmos:*[^119]
+*Ode 3. Irmos:*[^119]
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
 *Troparia:*
@@ -361,7 +361,7 @@ Unto thee, a fervent intercessor and unbreakable wall, with our whole heart do w
 
 *To Ephraim, Bishop of Pereyaslavl*
 
-*Ode 4. Heirmos:*[^120]
+*Ode 4. Irmos:*[^120]
 I heard, O Lord, of Thy glorious dispensation, and I glorified, O Lover of mankind, Thine unsearchable power.
 
 *Troparia:*
@@ -379,7 +379,7 @@ Thou didst fly like an eagle over the circle of thy bishopric, driving away the 
 *Both now: Theotokion:*
 The tree of my soul, barren through slothfulness, the all-evil enemy has made: but lest it be cut down like that fig tree, water it from the fountain of thy goodness, O Virgin Mother, that it may bring forth fruit in its season: a corrected life.
 
-*Ode 5. Heirmos:*[^121]
+*Ode 5. Irmos:*[^121]
 O Giver of light and Creator of the ages, O Lord, in the light of Thy commandments direct us: for beside Thee we know no other God.
 
 *Troparia:*
@@ -391,7 +391,7 @@ With the pastoral staff thou didst drive the noetic wolf far from thy flock, O f
 
 ...The noetic enemy often attacks us with evil craftiness, striving to snatch us into his bosom; but thou, O child-loving Mother, deliver us not unto his hunt: but like a bird thou didst build this habitation here for thyself, wherein thou didst place us like nestlings, thy singers.
 
-*Ode 6. Heirmos:*[^122]
+*Ode 6. Irmos:*[^122]
 Unto the Lord from the sea-monster Jonah cried aloud: Lead me up from the depths of hades, I pray, that unto Thee as Deliverer in the voice of praise and the spirit of truth I may sacrifice.
 
 *Troparia:*
@@ -412,7 +412,7 @@ As one that brought the Studite rule unto the Orthodox Russian land according to
 
 *To Ephraim, Bishop of Pereyaslavl*
 
-*Ode 7. Heirmos:*[^123]
+*Ode 7. Irmos:*[^123]
 Unto the golden image worshipped in the plain of Dura, Thy three children paid no heed to the godless command; cast into the midst of the flame, being bedewed they sang: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -428,7 +428,7 @@ The evil aerial nets gnashed their teeth, seeing thee guided by angels from eart
 *Both now: Theotokion:*
 With loud voices the enemies attack me, O Virgin Bride of God: break their teeth, and crush the jaw-teeth of the noetic lions, as I pray unto thee, that without fear and their snare I may sing: O Lady, blessed art thou!
 
-*Ode 8. Heirmos:*[^124]
+*Ode 8. Irmos:*[^124]
 The thrice-blessed youths, paying no heed to the likeness of gold, and beholding the unchangeable and living image of God, sang in the midst of the fire: Let all creation bless the Lord, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -446,7 +446,7 @@ For us, O hierarch Ephraim, as thou hast boldness toward the Life- *Service to t
 *Both now: Theotokion:*
 O Holy Trinity, one Godhead, by the supplication of the all-pure Mother of God and of Thine agreeable servant Ephraim, grant us in the heavenly habitations to sing of Thee unto the ages, O blessed one.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The luminary, God Who shone forth before the sun, Who bodily came unto us, having incomprehensibly become incarnate from the virginal loins, O blessed and all-pure one: thee, O Mother of God, do we magnify.
 
 *Troparia:*
@@ -491,14 +491,14 @@ Save from perils thy servants...
 [^97]: Historical feast day of Ven. Gregory the Wonderworker of the Caves on January 8 (O.S.). In modern calendars commemorated Jan 8 and on the Synaxis of the Near Caves (Sept 28).
 [^98]: Podoben model incipit: Slavonic 'Прехвали́нїи мч҃нцы' (Tone 4), canonical Greek 'Πανεύφημοι μάρτυρες'.
 [^99]: Internal folio cross-reference in the Kyiv 1763 edition: the three Old Testament readings at Vespers are located on Fol. 30v (physical leaf p35, Cohort 4), prescribed for Ven. Anthony and the monastic fathers (Wisdom of Solomon 5:15–6:3, Wisdom of Solomon 3:1–9, Wisdom of Solomon 4:7–15).
-[^100]: Heirmos of Ode 1: Exodus 15:1–19; Theophany Heirmos, Tone 2: 'Глꙋбины̀ ѿкры́лъ є҆́сть дно̀' (Cosmas of Maiuma).
-[^101]: Heirmos of Ode 3: 1 Samuel 2:10 (1 Kings 2:10 LXX; Song of Hannah); Theophany Heirmos, Tone 2: 'Крѣ́пость даѧ́й цр҃є́мъ на́шымъ гдⷭ҇ь'.
-[^102]: Heirmos of Ode 4: Habakkuk 3:1–19; Theophany Heirmos, Tone 2: 'Оу҆слы́шахъ гдⷭ҇и гла́съ тво́й'.
-[^103]: Heirmos of Ode 5: Isaiah 26:9; Theophany Heirmos, Tone 2: 'І҆и҃съ живота̀ нача́лникъ'.
-[^104]: Heirmos of Ode 6: Jonah 2:1–10; Theophany Heirmos, Tone 2: 'Гла́съ словесѐ, свѣти́льникъ свѣ́та'.
-[^105]: Heirmos of Ode 7: Daniel 3:26–56; Theophany Heirmos, Tone 2: 'Ю҆́ношы бл҃гочести̑выѧ'.
-[^106]: Heirmos of Ode 8: Daniel 3:57–88; Theophany Heirmos, Tone 2: 'Та́йнꙋ пресла́внꙋю вавѷлѡ́нскаѧ показа̀ пе́щь'.
-[^107]: Heirmos of Ode 9: Theotokion Heirmos of Theophany, Tone 2: 'Недоумѣва́етъ вся́къ ѧ҆зы́къ бл҃гохвали́ти по достоѧ́нїю' (Cosmas of Maiuma).
+[^100]: Irmos of Ode 1: Exodus 15:1–19; Theophany Irmos, Tone 2: 'Глꙋбины̀ ѿкры́лъ є҆́сть дно̀' (Cosmas of Maiuma).
+[^101]: Irmos of Ode 3: 1 Samuel 2:10 (1 Kings 2:10 LXX; Song of Hannah); Theophany Irmos, Tone 2: 'Крѣ́пость даѧ́й цр҃є́мъ на́шымъ гдⷭ҇ь'.
+[^102]: Irmos of Ode 4: Habakkuk 3:1–19; Theophany Irmos, Tone 2: 'Оу҆слы́шахъ гдⷭ҇и гла́съ тво́й'.
+[^103]: Irmos of Ode 5: Isaiah 26:9; Theophany Irmos, Tone 2: 'І҆и҃съ живота̀ нача́лникъ'.
+[^104]: Irmos of Ode 6: Jonah 2:1–10; Theophany Irmos, Tone 2: 'Гла́съ словесѐ, свѣти́льникъ свѣ́та'.
+[^105]: Irmos of Ode 7: Daniel 3:26–56; Theophany Irmos, Tone 2: 'Ю҆́ношы бл҃гочести̑выѧ'.
+[^106]: Irmos of Ode 8: Daniel 3:57–88; Theophany Irmos, Tone 2: 'Та́йнꙋ пресла́внꙋю вавѷлѡ́нскаѧ показа̀ пе́щь'.
+[^107]: Irmos of Ode 9: Theotokion Irmos of Theophany, Tone 2: 'Недоумѣва́етъ вся́къ ѧ҆зы́къ бл҃гохвали́ти по достоѧ́нїю' (Cosmas of Maiuma).
 [^108]: Podoben model incipit: Slavonic 'Нб҃ныхъ чинѡ́въ' (Tone 1), canonical Greek 'Τῶν οὐρανίων ταγμάτων'.
 [^109]: Woodcut engraving of Saint Ephraim, Bishop of Pereyaslavl (*Ѡ С͠тъмъ Е҆фремѣ Е҆пⷭ҇копѣ Переꙗславскомъ*). Disciple of Saint Anthony of the Caves and former boyar and treasurer to Grand Prince Izyaslav Yaroslavich of Kyiv. After being tonsured by St. Anthony, he undertook a pilgrimage to Constantinople and the holy places, whence he brought back copies of the Studite Rule (*Typikon*) that governed monastic life at the Kyiv-Pechersk Lavra. Consecrated Bishop of Pereyaslavl in 1089, he adorned the city with monumental stone churches (including the Cathedral of St. Michael) and built the first recorded public infirmaries and bathhouses in Kievan Rus', where the poor and sick were treated without fee.
 [^110]: Feast of our Venerable Father Ephraim, Bishop of Pereyaslavl, commemorated on January 28 (O.S.). In modern general usage commemorated on January 28 and on the Synaxis of the Near Caves (September 28).
@@ -509,12 +509,12 @@ Save from perils thy servants...
 [^115]: Podoben model incipit: Slavonic 'Гро́бъ тво́й' (Tone 1), canonical Byzantine Greek 'Τὸν τάφον σου Σωτήρ'.
 [^116]: Podoben model incipit: Slavonic 'Ка́мени' (Tone 1), canonical Byzantine Greek 'Τοῦ λίθου σφραγισθέντος'.
 [^117]: Podoben model incipit: Slavonic 'Собеꙁнача́лное сло́во' (Tone 5), canonical Byzantine Greek 'Τὸν συνάναρχον Λόγον'.
-[^118]: Heirmos of Ode 1: Exodus 15:1–19 (The Song of Moses at the Red Sea).
-[^119]: Heirmos of Ode 3: 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah).
-[^120]: Heirmos of Ode 4: Habakkuk 3:1–19 (The Prayer of Habakkuk).
-[^121]: Heirmos of Ode 5: Isaiah 26:9–12.
-[^122]: Heirmos of Ode 6: Jonah 2:1–10 (The Prayer of Jonah).
-[^123]: Heirmos of Ode 7: Daniel 3:1–24 (The Three Holy Children in the Babylonian Furnace).
-[^124]: Heirmos of Ode 8: Daniel 3:57–88 (The Song of the Three Youths).
+[^118]: Irmos of Ode 1: Exodus 15:1–19 (The Song of Moses at the Red Sea).
+[^119]: Irmos of Ode 3: 1 Samuel 2:2 (1 Kings 2:2 LXX; Song of Hannah).
+[^120]: Irmos of Ode 4: Habakkuk 3:1–19 (The Prayer of Habakkuk).
+[^121]: Irmos of Ode 5: Isaiah 26:9–12.
+[^122]: Irmos of Ode 6: Jonah 2:1–10 (The Prayer of Jonah).
+[^123]: Irmos of Ode 7: Daniel 3:1–24 (The Three Holy Children in the Babylonian Furnace).
+[^124]: Irmos of Ode 8: Daniel 3:57–88 (The Song of the Three Youths).
 [^125]: Podoben model incipit: Slavonic 'Нб҃ныхъ чинѡ́въ' (Tone 4, adaptation of Tone 1 model), canonical Byzantine Greek 'Τῶν οὐρανίων ταγμάτων'.
 [^126]: Woodcut engraving of Saint Prokhor the Weed-Eater of the Caves (*Прпⷣ: Про́хоръ Ло́бодникъ*), Discourse 31 of the Kyiv-Pechersk Paterikon. A native of Smolensk, Prokhor received tonsure at the Kyiv-Pechersk Monastery and adopted an extreme rule of ascetic fasting, gathering wild orache (chenopodium) during the summer, grinding it into flour, and baking bread without ever tasting normal wheat or rye bread. During the severe famine in Rus' under Grand Prince Svyatopolk Izyaslavich (1093–1113), St. Prokhor baked orache bread for all the starving citizens, which by his blessing tasted sweeter than honey. When the merchant guild created an artificial salt monopoly and salt became unavailable, he gathered ashes from the cells and distributed them to the poor, where they miraculously turned into pure white salt. Prince Svyatopolk, deeply moved by these miracles, repented of his extortions and vowed never to harm the monastery; upon Prokhor's repose in 1107, the prince himself carried the saint's body to the caves for burial.

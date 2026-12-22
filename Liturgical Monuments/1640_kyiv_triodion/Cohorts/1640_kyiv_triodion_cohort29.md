@@ -4,7 +4,7 @@
 *Both now... Theotokion:*
 *Theotokion:* As from a dye-pot, O all-pure Virgin, the spiritual purple cloth—the flesh of Emmanuel—was woven within thy womb; therefore we honor thee in truth as the Theotokos!
 
-*Ode 9. Heirmos: A conception without seed, [an ineffable childbirth, of a Mother unwedded the birth was incorrupt! For the birth of God renews natures; therefore all generations magnify thee in orthodox manner as the Mother of God!] (Luke 1:48)*[^766]
+*Ode 9. Irmos: A conception without seed, [an ineffable childbirth, of a Mother unwedded the birth was incorrupt! For the birth of God renews natures; therefore all generations magnify thee in orthodox manner as the Mother of God!] (Luke 1:48)*[^766]
 
 *Troparion 1:* Have mercy on me, O Savior; Son of David, have mercy! (Matt. 9:27; 15:22) Thou Who with a word didst heal the demon-possessed, speak also unto me that merciful voice as unto the thief: "Truly I say unto thee, with Me shalt thou be in Paradise, when I come in My glory!" (Luke 23:43; Matt. 25:31)
 
@@ -25,7 +25,7 @@
 *Both now... Theotokion:*
 *Theotokion:* Alone thou didst bear God, alone remaining a Virgin! O marvelous birthgiving! O marvelous conception! A conception without seed, and a childbirth beyond nature! O pure Bride of God, preserve the flock which thy Son acquired! (Acts 20:28)
 
-*Then both choirs chant the Heirmos: A conception without seed.*[^767]
+*Then both choirs chant the Irmos: A conception without seed.*[^767]
 
 *Then: Lord, I have cried.*[^768]
 
@@ -56,7 +56,7 @@ Beholding Thee dead and stretched out upon the Wood, O Christ, the Virgin and Th
 
 *Then we chant the Canon in the Menaion for six; and the Triodion according to their order. And the Canticle from the Psalter is chanted as usual:*[^770]
 
-*Triodion, Tone 1. Ode 5. Heirmos: O Light in darkness, [Savior of the hopeless, Christ Who by Thy Cross didst illumine our souls: unto Thee do we rise early, and we hymn Thee, O only Lover of mankind!] (Isa. 9:2; 26:9)*[^771]
+*Triodion, Tone 1. Ode 5. Irmos: O Light in darkness, [Savior of the hopeless, Christ Who by Thy Cross didst illumine our souls: unto Thee do we rise early, and we hymn Thee, O only Lover of mankind!] (Isa. 9:2; 26:9)*[^771]
 
 *Troparion 1:* Seeing the sin dwelling within me, the deceitful-minded one hastens and cooperates with sin, for he truly rejoices over my destruction! But do Thou, O Savior, grant me correction, praying for his overthrow!
 
@@ -70,7 +70,7 @@ Beholding Thee dead and stretched out upon the Wood, O Christ, the Virgin and Th
 === LEAF p284 ===
 ...soul: save me, save me who am perishing, O Maiden, and clothe me in the garment of incorruption, who have rotted through grievous transgressions! (1 Cor. 15:53)
 
-*Another Heirmos, in the same Tone. Heirmos: The night having passed, [the day has drawn near, and light has shone forth upon the world; therefore the angelic ranks hymn Thee, and glorify Thee, O Lord!] (Rom. 13:12)*[^772]
+*Another Irmos, in the same Tone. Irmos: The night having passed, [the day has drawn near, and light has shone forth upon the world; therefore the angelic ranks hymn Thee, and glorify Thee, O Lord!] (Rom. 13:12)*[^772]
 
 *Troparion 1:* On the Place of the Skull Thou didst accept crucifixion in the flesh, O only immortal One, granting immortality unto the human race and refashioning it, O Lord! (Matt. 27:33)
 
@@ -86,9 +86,9 @@ Beholding Thee dead and stretched out upon the Wood, O Christ, the Virgin and Th
 
 *Troparion:* Having renounced the world and those in the world, that we might rejoice: now being co-crucified with Christ, let us endure insult and the mockery of companions, that we may be glorified together with Him! (Rom. 8:17; Gal. 2:20; 6:14)
 
-*Heirmos: The night having passed, the day has drawn near, and light has shone forth upon the world; therefore the angelic ranks hymn Thee, and glorify Thee, O Lord!*
+*Irmos: The night having passed, the day has drawn near, and light has shone forth upon the world; therefore the angelic ranks hymn Thee, and glorify Thee, O Lord!*
 
-*Ode 8. Heirmos: In the fiery furnace [the children of Israel, as in a crucible, shone more brightly than gold with the beauty of piety, saying: "All ye works of the Lord, bless the Lord, hymn and exalt Him above all unto all ages!"] (Dan. 3:57)*[^773]
+*Ode 8. Irmos: In the fiery furnace [the children of Israel, as in a crucible, shone more brightly than gold with the beauty of piety, saying: "All ye works of the Lord, bless the Lord, hymn and exalt Him above all unto all ages!"] (Dan. 3:57)*[^773]
 
 *Troparion 1:* Having humbled Thyself, Thou didst ascend upon the Cross out of compassion, lifting up the one who fell of old through the eating from the tree; therefore we hymn Thee, the only all-good One, glorified unto the ages! (Phil. 2:8; Gen. 3:6)
 
@@ -100,7 +100,7 @@ Beholding Thee dead and stretched out upon the Wood, O Christ, the Virgin and Th
 *Both now... Theotokion:*
 *Theotokion:* Having spent my life in slothfulness, I have weighed down my soul with the slumber of sin; yet fleeing unto thy sleepless intercession, allow me not, O all-pure Virgin, to fall asleep in death! (Ps. 12:4 [LXX])
 
-*Another Heirmos. Heirmos: In the bush unto Moses [the Virgin's childbearing upon Mount Sinai was prefigured of old: sing, bless, and exalt Him above all unto all ages!] (Exod. 3:2)*[^774]
+*Another Irmos. Irmos: In the bush unto Moses [the Virgin's childbearing upon Mount Sinai was prefigured of old: sing, bless, and exalt Him above all unto all ages!] (Exod. 3:2)*[^774]
 
 *Troparion 1:* Crowned with thorns and clothed in a garment of purple, Thou didst appear most beautiful in goodness, O Christ, flashing with glory beyond the sons of men! (Matt. 27:28–29; Ps. 44:3 [LXX])
 
@@ -119,9 +119,9 @@ Beholding Thee dead and stretched out upon the Wood, O Christ, the Virgin and Th
 
 *We praise, bless, and worship the Lord.*
 
-*Heirmos: In the bush unto Moses, the Virgin's childbearing upon Mount Sinai was prefigured of old: sing, bless, and exalt Him above all unto all ages!*
+*Irmos: In the bush unto Moses, the Virgin's childbearing upon Mount Sinai was prefigured of old: sing, bless, and exalt Him above all unto all ages!*
 
-*Ode 9. Heirmos: The Luminary before the sun, [God Who shone forth bodily unto us from a Virgin's womb ineffably: O blessed and all-pure one, thee do we magnify as the Theotokos!] (Luke 1:48)*[^775]
+*Ode 9. Irmos: The Luminary before the sun, [God Who shone forth bodily unto us from a Virgin's womb ineffably: O blessed and all-pure one, thee do we magnify as the Theotokos!] (Luke 1:48)*[^775]
 
 *Troparion 1:* By the sprinkling of Thy blood, O divine Word, cleanse my soul which is leprous with improper thoughts, and make me a partaker of Thy glory...
 
@@ -135,7 +135,7 @@ Beholding Thee dead and stretched out upon the Wood, O Christ, the Virgin and Th
 *Both now... Theotokion:*
 *Theotokion:* Renunciation of ancient sudden ruin, and correction of our foremother; cause of reconciliation of our race unto God, bridge unto the Creator: thee, O Theotokos, do we magnify!
 
-*Another Heirmos. Heirmos: The pure and most pure [Mother and Virgin let all us faithful magnify in songs of praise as the Mother of God!]*[^776]
+*Another Irmos. Irmos: The pure and most pure [Mother and Virgin let all us faithful magnify in songs of praise as the Mother of God!]*[^776]
 
 *Troparion 1:* When Thou wast crucified upon the Wood, creation was shaken! Being God, Thou didst suffer in the flesh out of the mercy of Thy compassions, that Thou mightest save us! (Matt. 27:51)
 
@@ -151,7 +151,7 @@ Beholding Thee dead and stretched out upon the Wood, O Christ, the Virgin and Th
 
 *Troparion:* Strengthen me by the divine power of Thy Cross, O Lord, that I may offer unto Thee the blameless and pure time of the fast!
 
-*Heirmos: The pure and most pure Mother and Virgin let all us faithful magnify in songs of praise as the Mother of God!*
+*Irmos: The pure and most pure Mother and Virgin let all us faithful magnify in songs of praise as the Mother of God!*
 
 *Tone of the Exapostilarion.*[^777]
 
@@ -184,7 +184,7 @@ Our life of many sins, and unrepentant...
 
 *Glory... the end. Both now... Theotokion.*
 
-*Prokimenon, Psalm 17, Tone 7: I will love Thee, O Lord, my strength: the Lord is my foundation.* (Ps. 17:2–3 [LXX])
+*Prokeimenon, Psalm 17, Tone 7: I will love Thee, O Lord, my strength: the Lord is my foundation.* (Ps. 17:2–3 [LXX])
 
 *Verse: My God is my helper.* (Ps. 17:3 [LXX])
 
@@ -217,7 +217,7 @@ Our life of many sins, and unrepentant...
 
 *12: The Lord Himself shall come into judgment with the elders of the people and with their princes.*
 
-*Prokimenon, Psalm 18, Tone 6: O Lord, my helper and my redeemer.* (Ps. 18:15 [LXX])
+*Prokeimenon, Psalm 18, Tone 6: O Lord, my helper and my redeemer.* (Ps. 18:15 [LXX])
 
 *Verse: The heavens declare the glory of God.* (Ps. 18:2 [LXX])
 

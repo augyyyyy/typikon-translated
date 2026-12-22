@@ -36,7 +36,7 @@ Having passed from impiety unto piety, and having been enlightened by the light 
 *Tone 4. Ode 1. The composition of the Lord Theophanes.*[^860]  
 *Whose Acrostic is:*  
 *Today the radiant proclaimed grace of piety hath arrived.*[^861]  
-*Heirmos: "The Red Sea:"*  
+*Irmos: "The Red Sea:"*  
 Clapping our hands with rejoicing today, let us the faithful cry aloud: How marvelous are Thy works, O Christ, and great is Thy power, Who hast wrought our unanimity and concord!
 
 *Troparion:* Come, O ye wise in God, let us accomplish a joyful day: now heaven and earth make merry, and the angelic hosts and assemblies of men celebrate in various manners!
@@ -52,7 +52,7 @@ we now rejoice all-sacredly!
 
 *Katavasia:* Traversing with unwetted feet the abyss of the Red Sea, ancient Israel of old, by the cross-shaped hands of Moses, overcame the power of Amalek in the wilderness.[^863]
 
-*Ode 3. Heirmos: "Thy Church rejoices in Thee:"*  
+*Ode 3. Irmos: "Thy Church rejoices in Thee:"*  
 No longer now shall the eyebrows of the impious heretics be lifted up; for the power of God hath strengthened Orthodoxy!
 
 *Troparion:* Let the clouds of the Prophets sprinkle down upon us this day life-creating dew from heaven, unto the exaltation of the faith!
@@ -74,7 +74,7 @@ The likenesses of the Prophets, the appearances of the Apostles, of the holy Mar
 *Now and ever... Theotokion:*  
 Unto those who with love honor thy holy Icon, O pure Virgin, and who with one voice proclaim thee the true Mother of God, and who faithfully bow down before thee, appear as guardian and mighty protector, turning away from them every evil, as thou canst do all things!
 
-*Ode 4. Heirmos: "Beholding Thee lifted up:"*  
+*Ode 4. Irmos: "Beholding Thee lifted up:"*  
 By the visitation of the divine Comforter, sanctify Thy
 
 === LEAF p325 ===
@@ -90,7 +90,7 @@ temple, and by His coming drive away heretical deceit, O Word of God Who art gre
 
 *Katavasia: Beholding Thee lifted up upon the Cross, O Sun of Righteousness, the Church stood in her place, worthily crying out: Glory to Thy power, O Lord!*
 
-*Ode 5. Heirmos: "Thou, O Lord, art my light:"*  
+*Ode 5. Irmos: "Thou, O Lord, art my light:"*  
 Establish, O Lord, a firm foundation for Thy Church, that she may remain unshaken unto ages of ages from the tempest of heresies!
 
 *Troparion:* Unto all the earth the brightness of the joy given from on high unto the faithful hath shone forth, and of the divine protection!
@@ -104,7 +104,7 @@ Establish, O Lord, a firm foundation for Thy Church, that she may remain unshake
 === LEAF p326 ===
 *Katavasia: Thou, O Lord, art my light, Who hast come into the world: a holy light turning those who hymn Thee in faith away from gloomy ignorance.*
 
-*Ode 6. Heirmos: "I will sacrifice unto Thee:"*  
+*Ode 6. Irmos: "I will sacrifice unto Thee:"*  
 Inscribed and honored is the venerated Image; and again the Church takes boldness, piously glorifying the Savior!
 
 *Troparion:* The Church of Christ is stripped of the sorrow and darkness of heresy, and wears the garment of rejoicing, and is overshadowed with divine and light-bearing grace!

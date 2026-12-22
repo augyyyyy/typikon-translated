@@ -75,7 +75,7 @@ Lover of mankind!
 
 When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of all became incarnate in thee, the holy Ark, as the righteous David said; thou wast shown forth more spacious than the heavens, having borne thy Creator. Glory to Him Who dwelt within thee! Glory to Him Who came forth from thee! Glory to Him Who freed our race through thy childbearing!
 
-*At Matins, Canon to the Holy and Life-Creating Trinity, Tone 1. Ode 1. Heirmos: Thy victorious [right hand]...*
+*At Matins, Canon to the Holy and Life-Creating Trinity, Tone 1. Ode 1. Irmos: Thy victorious [right hand]...*
 
 *Troparion 1:* The Seraphim glorify unceasingly the unoriginate and co-eternal Principle in Three Persons,[^8] the unsearchable Godhead, which every tongue faithfully glorifies with hymns.
 
@@ -85,7 +85,7 @@ When Gabriel announced unto the Virgin: Rejoice!, with his voice the Master of a
 
 *Theotokion:* The unoriginate Father, the co-equal Son, and the co-enthroned Holy Spirit, let us hymn in the manner of the Seraphim; let us glorify the One God in Trinity: Holy, Holy, Holy! Worshipped and hymned in unity, and worshipped in three Persons as One.
 
-*Ode 3. Heirmos: Thou Who alone knowest...*
+*Ode 3. Irmos: Thou Who alone knowest...*
 
 *Troparion 1:* Of old Thou didst manifestly appear unto Abraham as three Hypostases in one
 
@@ -102,7 +102,7 @@ hypostatic essence of the Godhead, prefiguring the truest theology, and the only
 
 *Glory... Both now... Theotokion:* Behold my salvation, O Virgin Theotokos! In the day of His second coming, may He not reprove in anger my secret transgressions, nor set me with the portion of the goats; but may He have compassion on me through thy prayers, O all-immaculate Virgin!
 
-*Ode 4. Heirmos: Habakkuk discerning the mountain overshadowed by grace...*
+*Ode 4. Irmos: Habakkuk discerning the mountain overshadowed by grace...*
 
 *Troparion 1:* Shine upon me, O divine thrice-radiant Light, Thy gracious beam, and with the beauty of the eyes of the heart
 
@@ -115,7 +115,7 @@ purify the mind, and fill me with that divine brightness which is beyond underst
 
 *Theotokion:* Thou didst bear One of the Trinity, O all-pure One, God made man beyond understanding, Who illumined the earthly essence, the thrice-radiant Godhead, shining with unwaning light!
 
-*Ode 5. Heirmos: Illumine with the radiant dawn...*
+*Ode 5. Irmos: Illumine with the radiant dawn...*
 
 *Troparion 1:* Before all, Thou didst establish the angels in the midst of creation; by the inaccessible rays of Thy beauty and by Thy many-lighted beams, illumine those who right-believingly hymn Thee, O Trinity of single dominion!
 
@@ -128,7 +128,7 @@ purify the mind, and fill me with that divine brightness which is beyond underst
 === LEAF p10 ===
 have mystically learned to know the one all-creative Godhead in three Persons.
 
-*Ode 6. Heirmos: The lowest abyss hath encompassed us...*
+*Ode 6. Irmos: The lowest abyss hath encompassed us...*
 
 *Troparion 1:* Possessing equal dignity and power, O superessential Trinity, in the essence of Thy will, Thou art a simple and undivided Unity; do Thou, therefore, preserve us by Thy power!
 
@@ -142,6 +142,6 @@ have mystically learned to know the one all-creative Godhead in three Persons.
 
 *Theotokion:* O Mother of God, who didst bear One of the Trinity, most fair paradise and salvation of the earth, protect with thy shelter those who blessedly hymn thee; for thou didst bring forth, as the prophets foretold, and thou didst carry Him Who upholds all things.
 
-*Ode 7. Heirmos: We, the faithful, perceive thee as a spiritual furnace...*
+*Ode 7. Irmos: We, the faithful, perceive thee as a spiritual furnace...*
 
 *Troparion 1:* The illumination of the Word and consubstantial brightness of God the Almighty...

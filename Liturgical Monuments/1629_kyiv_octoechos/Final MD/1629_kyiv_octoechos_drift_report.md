@@ -3,7 +3,7 @@
 - **Monument ID**: `1629_kyiv_octoechos`
 - **Total 2-Up Mid-Sentence Seams Stitched**: 305 boundaries (`71` sub-clause seam overlaps deduplicated)
 - **Inline Locus Milestones Inserted**: `[f. XvA]`, `[f. XrA]` across all 295 leaves
-- **Total Primitive Normalization & Drift Events**: 150 (`42` Podobens/Pokoin, `5` Psalm Stichoi, `32` Weekday Heirmoi, `71` Seam Deduplications)
+- **Total Primitive Normalization & Drift Events**: 150 (`42` Podobens/Pokoin, `5` Psalm Stichoi, `32` Weekday Irmoi, `71` Seam Deduplications)
 - **True Pre-Normalization AI Translation Drift Unified**: 134 occurrences
 - **Source-Text (1629 Slavonic) Scribal Truncations & Tier 3 Variations Classified**: 32 events
 

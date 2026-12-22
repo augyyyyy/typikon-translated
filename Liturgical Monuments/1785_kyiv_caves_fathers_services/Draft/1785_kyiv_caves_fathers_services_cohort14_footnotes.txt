@@ -1,7 +1,7 @@
 [^648]: Physical leaf p131 begins at the midpoint of the Sticheron after Psalm 50 for the Translation of the Relics of Venerable Theodosius, Abbot of the Kyiv Caves (August 14), Tone 6: "небесѣ́хъ ѡ҆брѣ́лъ є҆сѝ мздꙋ̀ трꙋдѡ́въ твои́хъ...".
-[^649]: The Heirmos of Ode 1 (*Ѡ҆тве́рзꙋ оу҆ста̀ моѧ̑...*) is the widely attested Tone 4 heirmos from the Annunciation Canon by St. John Damascene, traditionally appointed for the Translation of the Relics of St. Theodosius.
+[^649]: The Irmos of Ode 1 (*Ѡ҆тве́рзꙋ оу҆ста̀ моѧ̑...*) is the widely attested Tone 4 irmos from the Annunciation Canon by St. John Damascene, traditionally appointed for the Translation of the Relics of St. Theodosius.
 [^650]: Historical allusion to Venerable Theodosius coming to Venerable Anthony in the Far Caves hermitage around 1055–1058, receiving monastic tonsure from Abbot Barlaam, and practicing strict solitary hesychia (Kyiv-Pechersk Paterik, Discourse 8).
-[^651]: Tone 4 Heirmoi of Odes 3, 4, 5, and 6 follow the classical model pattern of the Theotokos Canon (*Твоѧ̑ пѣсносло́вцы...*, *Сѣдѧ́й во сла́вѣ...*, *Оу҆жасо́шасѧ всѧ́ческаѧ...*, *Бж҃е́ственное сїѐ...*).
+[^651]: Tone 4 Irmoi of Odes 3, 4, 5, and 6 follow the classical model pattern of the Theotokos Canon (*Твоѧ̑ пѣсносло́вцы...*, *Сѣдѧ́й во сла́вѣ...*, *Оу҆жасо́шасѧ всѧ́ческаѧ...*, *Бж҃е́ственное сїѐ...*).
 [^652]: Historical witness to the solemn translation of the relics of St. Theodosius on August 14, 1091, under Abbot John and Grand Prince Sviatopolk II Iziaslavich, when the incorrupt relics were carried from the cave to the Great Church of the Dormition (Paterik, Discourse 9; Primary Chronicle s.a. 1091).
 [^653]: Kontakion model incipit: *Взбра́нной воево́дѣ* ("To thee, the Champion Leader"), Tone 8.
 [^654]: The Ikos follows the classical Ruthenian and Byzantine liturgical acrostic chairetismoi pattern (*Ра́дꙋйсѧ...*), magnifying the monastic, ascetic, and pastoral virtues of St. Theodosius.
@@ -14,7 +14,7 @@
 [^661]: Troparion of St. Alypius, Tone 8: "Зра́ки и҆з̾ѡбража́ѧ ст҃ы́хъ...". Note the historical detail of St. Alypius receiving the grace of the priesthood (*сщ҃енства бл҃года́тїю*).
 [^662]: The Kyiv-Pechersk Paterik (Discourse 34) records that Alypius was given by his parents to the Greek iconographers who came from Constantinople to decorate the Dormition Cathedral of the Lavra under Abbot Nikon (c. 1083).
 [^663]: Paterik witness: St. Alypius was an eyewitness to the miraculous, unpainted depiction (*нерꙋкотворе́нный ѻ҆́бразъ*) of the Dormition in the altar apse of the Great Church, from which a white dove flew forth.
-[^664]: Heirmos of Ode 4: *И҆́з̾ горы̀ приосѣне́нныѧ сло́ве...* (Habakkuk 3:3).
+[^664]: Irmos of Ode 4: *И҆́з̾ горы̀ приосѣне́нныѧ сло́ве...* (Habakkuk 3:3).
 [^665]: Historical detail from Discourse 34 of the Paterik: St. Alypius divided all his earnings from icon painting into three equal portions—one for paints and materials (*і҆ко́нномꙋ требова́нїю*), one for the monastery and brethren (*въ монасты́рское дѣ́ланїе*), and one for alms to the poor (*въ ми́лостыню ни́щымъ*).
 [^666]: Classical patristic allusion to 1 Corinthians 4:12 and Acts 20:34 ("these hands have ministered unto my necessities, and to them that were with me").
 [^667]: Kontakion of St. Alypius, Tone 2: *Ѿ ю҆́ности бж҃е́ственное въ себѣ̀ и҆мѣ́ѧ начерта́нїе...*.
@@ -29,7 +29,7 @@
 [^676]: Opening Stichera at "Lord, I have cried" for St. Kuksha and St. Pimen, Tone 2, Podoben: "When from the Tree" (*Є҆гда̀ ѿ дре́ва*).
 [^677]: Historical witness: Hieromonk Kuksha was a monk of the Kyiv Caves Lavra who set out to preach the Gospel to the pagan Vyatichi along the Oka River. He baptized many, performed wonders, and was martyred by beheading together with his disciple around 1114 (Paterik, Discourse 35).
 [^678]: Troparion of St. Kuksha and St. Pimen, Tone 3: "Мꙋ́ченическою кро́вїю сщ҃е́нне кꙋ́кшо...".
-[^679]: The Heirmos of Ode 1 (*Мо́рѧ чермнꙋ́ю пꙋчи́нꙋ...*) is from the Canon of Moses / the Crossing of the Red Sea, Tone 4.
+[^679]: The Irmos of Ode 1 (*Мо́рѧ чермнꙋ́ю пꙋчи́нꙋ...*) is from the Canon of Moses / the Crossing of the Red Sea, Tone 4.
 [^680]: The three foes of the Christian ascetical life: the world (*мі́ръ*), the flesh (*пло́ть*), and the devil (*дїа́волъ*), traditionally overcome by the three holy fathers (Kuksha, his disciple, and Pimen).
 [^681]: Sessional Hymn, Tone 2: St. Pimen offered purity and fasting as an acceptable olive tree, while St. Kuksha offered his blood shed for the Gospel as a sweet cluster of grapes.
 [^682]: Allusion to St. Kuksha miraculously causing rain to fall during a severe drought among the Vyatichi, causing many pagans to turn to Christ (Paterik, Discourse 35).

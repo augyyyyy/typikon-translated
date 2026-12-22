@@ -11,7 +11,7 @@ Thou alone art pre-eternal, as Creator of the ages, and reigning tri-hypostatic 
 
 O Savior of all, and Disposer, and Creator and Ruler of creation: by the supplications of her who seedlessly bore Thee, grant peace unto Thy world, preserving the Church ever untroubled.
 
-*Another [Canon of the Holy Women]. Ode 9. Heirmos:*
+*Another [Canon of the Holy Women]. Ode 9. Irmos:*
 
 Eve, through the disease of disobedience, brought in the curse; but thou, O Virgin Mother of God, through the budding of thy childbearing, didst cause blessing to blossom forth unto the world. Therefore we all magnify thee.
 
@@ -27,7 +27,7 @@ Ye were lifted up, having received power against the enemies, and were likened u
 
 Thou wast revealed as a receptacle of Wisdom surpassing transcendent mind, O immaculate Maiden, an ensouled throne and door; therefore the virgins, having loved the King, were brought after thee, O Maiden of God.
 
-*Another [Canon of the Venerable Father]. Ode 9. Heirmos:*
+*Another [Canon of the Venerable Father]. Ode 9. Irmos:*
 
 Prefigured on the mountain unto the Lawgiver in the fire and the burning bush, the childbearing of the Ever-Virgin for the salvation of us faithful, with unceasing hymns we magnify.
 
@@ -111,7 +111,7 @@ With unutterable wisdom having established all things, O Word, Christ God: Who h
 *At Great Vespers: We chant "Blessed is the man," the entire kathisma. At "Lord, I have cried," Sunday stichera 3, and Anatolian 1, and of the Indiction 3, and of the Saint 3: Glory... of the Indiction: Both now... Theotokion of the tone. And readings of the Indiction 2, and of the Saint 1. At the Litiya, the sticheron of the Temple, and the stichera of the Indiction from the Aposticha: Glory... of the Saint: Both now... of the Indiction, written at the Praises. At the Aposticha, the Sunday stichera, according to the alphabet, with their refrains: Glory... of the Saint: Both now... of the Indiction. At the blessing of the loaves, "O Virgin Mother of God, rejoice," twice, and of the Indiction once. And a reading in the Epistles of the Apostles. At Matins, at "God is the Lord," the troparion of the Resurrection, twice: Glory... of the Saint: Both now... of the Indiction. After the kathismata: the Sunday sessional hymns with their theotokia. And a reading in the Gospel commentaries, that which is in order. After the Evlogitaria, the troparia,*
 
 === LEAF p25 === (Fol. 12r)
-*and the Hypakoe; and a reading. The Hymns of Ascents, and the Prokeimenon of the tone. And "Let every breath." The Sunday Matins Gospel. "Having beheld the Resurrection of Christ." Psalm 50. The Sunday Sticheron. The Sunday Canon with the Heirmos on 4, and of the Mother of God on 2, and of the Indiction on 4, and of the Saint on 4. Katavasia: "Having traced the Cross." After Ode 3, the kontakion of the Indiction, and of the Saint; and sessional hymn of the Saint, 2: Glory... Both now... of the Indiction; and a reading of the Life of Saint Symeon. After Ode 6, the kontakion of the Resurrection, and the Ikos. And we read the Prologue. At Ode 9, we chant "More honorable than the Cherubim." The Sunday Exapostilarion: Glory... of the Saint: Both now... of the Indiction. At the Praises, Sunday stichera 4, and of the Indiction 3, Tone 3: "Pre-eternal Word," with the refrain of the Indiction. Then the idiomelon of the Saint, Tone 2, with the refrain: "Precious in the sight of the Lord is the death of His venerable ones," "From a good root": Glory... the Gospel Sticheron: Both now... "Most blessed art thou." The Great Doxology. After the Trisagion, the troparion of the Resurrection only. Litanies. And the dismissal. And the catechesis. And the customary procession. And the First Hour in the narthex. And the final dismissal. At the First Hour, we recite the troparion of the Resurrection: Glory... of the Indiction: Both now... the Theotokion of the Hour. After the "Our Father," the kontakion of the Indiction. At the Third Hour, the troparion of the Resurrection: Glory... of the Saint: Both now... the Theotokion of the Hour; after the "Our Father," the kontakion of the Saint. Likewise at the other Hours, the kontakia of the Resurrection, and of the Indiction, and of the Saint, we recite alternating. At the Liturgy: The Beatitudes of the Resurrection of the tone, on 4; and from the Canon of the Indiction, Ode 3, on 4; and of the Saint, Ode 6, on 4. After the Entrance, the troparion of the Resurrection, and of the Indiction, and of the Saint. Kontakion of the Resurrection: Glory... of the Saint: Both now... of the Indiction. Prokeimenon, Epistle, Alleluia, and Gospel, first of the Indiction, but the Sunday one under the section; then of the Saint. Communion Hymn of the Indiction; after that, of the Saint.*
+*and the Hypakoe; and a reading. The Hymns of Ascents, and the Prokeimenon of the tone. And "Let every breath." The Sunday Matins Gospel. "Having beheld the Resurrection of Christ." Psalm 50. The Sunday Sticheron. The Sunday Canon with the Irmos on 4, and of the Mother of God on 2, and of the Indiction on 4, and of the Saint on 4. Katavasia: "Having traced the Cross." After Ode 3, the kontakion of the Indiction, and of the Saint; and sessional hymn of the Saint, 2: Glory... Both now... of the Indiction; and a reading of the Life of Saint Symeon. After Ode 6, the kontakion of the Resurrection, and the Ikos. And we read the Prologue. At Ode 9, we chant "More honorable than the Cherubim." The Sunday Exapostilarion: Glory... of the Saint: Both now... of the Indiction. At the Praises, Sunday stichera 4, and of the Indiction 3, Tone 3: "Pre-eternal Word," with the refrain of the Indiction. Then the idiomelon of the Saint, Tone 2, with the refrain: "Precious in the sight of the Lord is the death of His venerable ones," "From a good root": Glory... the Gospel Sticheron: Both now... "Most blessed art thou." The Great Doxology. After the Trisagion, the troparion of the Resurrection only. Litanies. And the dismissal. And the catechesis. And the customary procession. And the First Hour in the narthex. And the final dismissal. At the First Hour, we recite the troparion of the Resurrection: Glory... of the Indiction: Both now... the Theotokion of the Hour. After the "Our Father," the kontakion of the Indiction. At the Third Hour, the troparion of the Resurrection: Glory... of the Saint: Both now... the Theotokion of the Hour; after the "Our Father," the kontakion of the Saint. Likewise at the other Hours, the kontakia of the Resurrection, and of the Indiction, and of the Saint, we recite alternating. At the Liturgy: The Beatitudes of the Resurrection of the tone, on 4; and from the Canon of the Indiction, Ode 3, on 4; and of the Saint, Ode 6, on 4. After the Entrance, the troparion of the Resurrection, and of the Indiction, and of the Saint. Kontakion of the Resurrection: Glory... of the Saint: Both now... of the Indiction. Prokeimenon, Epistle, Alleluia, and Gospel, first of the Indiction, but the Sunday one under the section; then of the Saint. Communion Hymn of the Indiction; after that, of the Saint.*
 
 === LEAF p26 === (Fol. 12v)
 *ON THE SECOND DAY OF THE SAME MONTH:*
@@ -154,7 +154,7 @@ Thy martyr Mamas, O Lord, in his suffering received an incorruptible crown from 
 
 *At Matins, both canons from the Octoechos, and of the Saint on 4. The composition of Theophanes, Tone 8:*[^22]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 He who drove the chariot, Pharaoh, was submerged of old by the wonder-working rod of Moses, which struck in the form of a cross and divided the sea; and it saved Israel the fugitive, the wayfarer on foot, as he sang a hymn unto God.
 
@@ -171,7 +171,7 @@ Thy parents, holding fast unto the immaculate faith in the exile of deception, b
 Most glorious things were spoken of thee throughout generations of generations, who didst contain God the Word in thy womb, and dost remain pure, O Mother of God and Virgin; therefore we all honor thee, our mediatress after God.
 
 === LEAF p28 === (Fol. 13v)
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 O Lord, Supreme Builder of the heavenly vault and Architect of the Church: do Thou establish me in Thy love, O Summit of desires, Firmness of the faithful, O only Lover of mankind.
 
@@ -199,7 +199,7 @@ Thou wast the divine tabernacle of the Word, O only all-pure Virgin Mother, who 
 
 The immaculate Ewe-lamb of the Word, the incorrupt Virgin Mother, beholding Him Who sprouted painlessly from her suspended upon the Cross, maternally lamenting cried aloud: Woe is me, O my Child! How dost Thou suffer, desiring to deliver man from the passions of dishonor?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Thou art my strength, O Lord, Thou art my power, Thou art my God,
 
@@ -219,7 +219,7 @@ Before the tribunals of the tormentors thou didst stand, O blessed one, manifest
 
 By the supernatural birth of thy childbearing, the pain of sin was loosed, and the nature of the earthborn was changed from the curse, O all-immaculate Mother of God; and the things on high were opened for those below because of thee, and men dance together with angels.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Why hast Thou cast me off from Thy face, O Never-setting Light, and an alien darkness has covered me, the wretched one? But turn me back, and unto the light of Thy commandments direct my ways, I pray Thee.
 
@@ -238,7 +238,7 @@ Of the divine incarnation and the unutterable transformation thou wast the media
 === LEAF p30 === (Fol. 14v)
 and was seated upon the throne of glory.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Cleanse me, O Savior, for many are my transgressions, and lead me up from the depth of evils, I pray; for unto Thee have I cried, and give ear unto me, O God of my salvation.
 
@@ -262,7 +262,7 @@ With the staff given thee from God, O holy one, shepherd thy people upon the lif
 
 Let us sing of the martyr who is most glorious throughout all the earth, and dances with the angels in heaven, O Mamas: who of old milked the hinds in the wilderness, and now as a good shepherd pastures the rich people of the Lord with the rod of strength, guiding them unto a place of green pasture, where is truly the delight of Paradise; for on this account thou didst leave the world, that all may have thee, O Mamas, as a fervent protector.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The condescension of God the fire was ashamed of in Babylon of old; on this account the Children in the furnace, dancing with joyful foot as in a meadow, sang: Blessed art Thou, O God of our fathers!
 

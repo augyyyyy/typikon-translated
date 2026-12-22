@@ -33,8 +33,8 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 *Theotokion:*
 *Theotokion:* O Hope, protection, and haven of them that trust in thee, pure Parent of God, protectress of the world:[^1301] pray fervently together with the bodiless hosts unto the Lover of mankind, God Whom thou didst bear, that our souls may be delivered from every threatening wrath.[^1302]
 
-*Penitential Canon, whereof the acrostic is: "Come, weeping of mine eyes." Unto Jesus, Tone 6. Ode 1. Heirmos:*[^1303]
-*Ode 1. Heirmos:* The sensory Pharaoh was drowned with his ignorance; but Israel, having passed through the midst of the sea, cried aloud unto the Lord our God: Let us sing, for He hath been glorified![^1304]
+*Penitential Canon, whereof the acrostic is: "Come, weeping of mine eyes." Unto Jesus, Tone 6. Ode 1. Irmos:*[^1303]
+*Ode 1. Irmos:* The sensory Pharaoh was drowned with his ignorance; but Israel, having passed through the midst of the sea, cried aloud unto the Lord our God: Let us sing, for He hath been glorified![^1304]
 
 *Unto Jesus:*
 *Troparion:* As I have fallen, O Christ, into the hands of cruel thieves and into soul-destroying wounds,[^1305] and have become half-dead: do Thou heal me with the oil of Thy tender mercy, and show compassion...
@@ -57,8 +57,8 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 *Theotokion:*
 *Theotokion:* By the supplications of the Apostles, the Prophets, and the Martyrs, O Lord Jesus, King of all,[^1314] and of Her that purely bore Thee, have compassion upon the people that have sinned against Thee![^1315]
 
-*Ode 3. Heirmos:*
-*Ode 3. Heirmos:* Upon the firm rock of Thy faith establish the thought of my soul, establish [me], O Lord;[^1316]
+*Ode 3. Irmos:*
+*Ode 3. Irmos:* Upon the firm rock of Thy faith establish the thought of my soul, establish [me], O Lord;[^1316]
 
 === LEAF p576 ===
 ...for Thee, O Good One, do I have as my refuge and establishment.[^1317]
@@ -81,8 +81,8 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 *Theotokion:*
 *Theotokion:* When I have sinned, O Christ, for the sake of Thy Theotokos and of the Apostles, turn me back and have mercy, and deliver me, O Savior, from the eternal fire![^1329]
 
-*Ode 4. Heirmos:*
-*Ode 4. Heirmos:* Thy virtue, O Christ, hath covered the heavens; all things are filled with Thy praise![^1330]
+*Ode 4. Irmos:*
+*Ode 4. Irmos:* Thy virtue, O Christ, hath covered the heavens; all things are filled with Thy praise![^1330]
 
 *Troparion:* Condemn me not, O Christ, who have sinned much against Thee; but in Thine accustomed mercy, O Master, have compassion![^1331]
 
@@ -104,8 +104,8 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 *Theotokion:*
 *Theotokion:* The curse of the first mother was loosed through thee, O Theotokos;[^1336] for thou, O all-pure, all-immaculate, and blessed one, didst bear for us the ever-flowing Spring![^1337]
 
-*Ode 5. Heirmos:*
-*Ode 5. Heirmos:* O Christ, Who causest the light to shine forth upon the world: enlighten my heart, and save me who fall down before Thee from out of the night![^1338]
+*Ode 5. Irmos:*
+*Ode 5. Irmos:* O Christ, Who causest the light to shine forth upon the world: enlighten my heart, and save me who fall down before Thee from out of the night![^1338]
 
 *Unto Jesus:*
 *Troparion:* I have acquired sighing like the Publican, and have shunned evil deeds,[^1339] that we may escape everlasting weeping.[^1340]
@@ -128,8 +128,8 @@ O my soul, if thou dost fast, despise not thy neighbor;[^1278] if thou dost abst
 *Theotokion:*
 *Theotokion:* Let us hymn Mary, the Heavenly Door, through which all sinners enter into the portals of forgiveness.[^1348]
 
-*Ode 6. Heirmos:*
-*Ode 6. Heirmos:* Swallowed up by the whale of sin, I cry aloud unto Thee, O Christ: As Thou didst the Prophet Jonah, lead me up from corruption![^1349]
+*Ode 6. Irmos:*
+*Ode 6. Irmos:* Swallowed up by the whale of sin, I cry aloud unto Thee, O Christ: As Thou didst the Prophet Jonah, lead me up from corruption![^1349]
 
 *Unto Jesus:*
 *Troparion:* O Thou Who didst open the eyes of the blind: open the eyes of my soul, that I may see Thy light, and be delivered from the darkness of passions![^1350]

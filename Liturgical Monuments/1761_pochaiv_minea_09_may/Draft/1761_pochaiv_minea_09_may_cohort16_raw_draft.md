@@ -4,7 +4,7 @@
 *Theotokion:*
 Surpassing all love, the desire for thee, O all-pure one, draws me to cry aloud unto thee unceasingly: Rejoice, O Lady!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Eve, through the sickness of disobedience, brought in the curse; but thou, O Virgin Theotokos, through the budding of the fruit of the womb, didst blossom forth blessing unto the world. Therefore we all magnify thee.
 
 *Troparion:*
@@ -60,7 +60,7 @@ deliver me from the grievous waves of temptations, snatch me away from the tempe
 *Staurotheotokion:*
 When the undefiled ewe and immaculate Lady of old beheld her Lamb upon the wood of the Cross, crying out maternally and marveling she cried aloud: O sweetest Child, what is this new and glorious sight? How hath the graceless council delivered Thee unto Pilate's judgment seat and condemned Thee to death, Who art the Life of all? Yet I hymn Thine ineffable condescension, O Word!
 
-*Canon, the work of Theophanes, Tone 8. Ode 1. Heirmos:*
+*Canon, the work of Theophanes, Tone 8. Ode 1. Irmos:*
 The wonderworking rod of Moses of old, striking crosswise and dividing the sea, drowned the chariot-driver Pharaoh, but saved fleeing Israel going on foot, as they sang a song unto God.
 
 *Troparion:*
@@ -75,7 +75,7 @@ As protector of the Church, O Patrick, like a good shepherd thou didst lay down 
 *Theotokion:*
 Following the words of the divine prophets, the divinely-speaking martyrs confessed the Word of God Who took flesh from the all-pure Virgin; glorifying her as the Theotokos, we ever bless her with songs.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou Who in the beginning didst establish the heavens with understanding, and founded the earth upon the waters: establish me, O Christ, upon the rock of Thy commandments; for none is holy save Thee, O only Lover of mankind.
 
 *Troparion:*
@@ -100,7 +100,7 @@ Let us hymn the heavenly gate and the ark, the all-holy mountain, the radiant cl
 *Staurotheotokion:*
 Beholding the Lamb, the Shepherd, and the Deliverer upon the Cross, the Ewe cried out weeping, and bitterly lamenting she cried aloud: The world indeed rejoices, receiving deliverance through Thee, but my womb is inflamed, beholding Thy crucifixion which Thou endurest out of the tenderheartedness of mercy,[^299] O longsuffering Lord, abyss of mercy and inexhaustible fountain! Have mercy and grant remission of transgressions unto those who with faith hymn Thy divine sufferings!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing, Who hast not left the bosom of the Father, and hast visited our poverty. Therefore with the prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
 *Troparion:*
@@ -118,7 +118,7 @@ In the assembly[^301] of Thy martyrs, O Christ, Menander, dancing and rejoicing,
 *Theotokion:*
 Having obtained Thine all-immaculate Mother as a weapon, O Christ, the wise martyrs vanquished the crafty wiles of deception and manifestly cast away the flatteries of the torturers. And now having appeared as crown-bearers, they cry aloud: Glory to Thy power, O Lover of mankind!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Why hast Thou cast me off from Thy face, O unwaning Light, and a strange darkness hath covered me, the wretched one? But turn me back, and direct my ways unto the light of Thy commandments, I pray Thee.
 
 *Troparion:*
@@ -133,7 +133,7 @@ Noetically dwelling now with the angels, O blessed Patrick, remember those who c
 *Theotokion:*
 Knowing thee to be truly the Theotokos, O glorious martyrs, knowing the Word of God born of thee they proclaimed Him, and valiantly resisted sin even unto death, O all-hymned Maiden!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The abyss of sins and the tempest of transgressions trouble me, and cast me into the depth of violent despair; but stretch forth Thy strong hand unto me, as unto Peter, O Helmsman, and save me!
 
 *Troparion:*
@@ -154,7 +154,7 @@ Illumine my soul, O Virgin Theotokos, all-hymned one, who didst bear the Radianc
 *Kontakion, Tone 4, Podoben: "Thou Hast Appeared" (Ꙗ҆ви́лсѧ є҆сѝ):*
 As one brightly shining with the beauty of the priesthood and preeminently adorned with the blood of martyrdom, standing before Christ with those who suffered with thee, O Patrick: remember us, as an honorable sufferer!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The fire was ashamed of God's condescension in Babylon of old; therefore the children in the furnace, dancing with joyful step as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -169,7 +169,7 @@ The proud governor could not endure thy wise words, O glorious one, whereby thou
 *Theotokion:*
 Lo, now is fulfilled the divine prophecy of divine David,[^303] for the four martyrs lovingly entreat thy face, O pure one, crying aloud unto Him Who was incarnate of thee: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Chaldean tormentor furiously heated the furnace sevenfold for the pious; but seeing them saved by a greater power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
 === LEAF p157 === (Fol. 79r)
@@ -185,7 +185,7 @@ Having conquered the demonic hosts, O glorious ones, and not fearing the threats
 *Theotokion:*
 Let Menander rejoice, let Acacius be glad, and radiant Patrick with Polyaenus, having formed a choir, let them unceasingly hymn the Father's Word incarnate from virginal wedlock-free wombs, having been shown forth as priests, supremely exalting Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Heaven was astonished at this, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens. Therefore the hierarchies of angels and men magnify thee as the Theotokos.
 
 *Troparion:*
@@ -236,7 +236,7 @@ Ten thousand times have I promised, O all-pure one, to do penance for my transgr
 *Staurotheotokion:*
 When the Ewe that bare Thee beheld Thee, the Lamb and Shepherd, upon the tree, she wept and maternally said unto Thee: O beloved Son, how art Thou suspended upon the wood of the Cross, O longsuffering One? How are Thy hands and Thy feet nailed by the lawless, O Word, and Thou hast poured out Thy blood, O Master?
 
-*Canon, Tone 8. Ode 1. Heirmos:*
+*Canon, Tone 8. Ode 1. Irmos:*
 Having crossed the water as though it were dry land, and escaped the evil of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!
 
 *Troparion:*
@@ -251,7 +251,7 @@ Having cast away the matter of the flesh, and lived on earth the life of the imm
 *Theotokion:*
 We earthborn, through thy childbearing from the earth, have truly been lifted up unto that heavenly height,[^305] O pure Theotokos, and have been numbered among the angelical choirs.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou art the establishment of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.
 
 *Troparion:*
@@ -278,7 +278,7 @@ Next to God, I the humble one flee unto thy divine protection, O Theotokos; fall
 *Staurotheotokion:*
 She who in the latter times bare Thee in the flesh Who wast begotten of the unoriginate Father, beholding Thee hanging upon the Cross, O Christ, cried aloud: Woe is me, O my most beloved Jesus! How art Thou, Who art glorified as God by the angels, now willingly crucified by lawless men, O my Son? I hymn Thee, O longsuffering One!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.
 
 *Troparion:*
@@ -293,7 +293,7 @@ The streams of thy blood pour forth the myrrh of healing unto all, and drive awa
 *Theotokion:*
 Having thee as an inexhaustible treasure of gifts, O Lady, we all receive ungrudging gifts of wonders from thee.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Illumine us by Thy commandments, O Lord, and by Thy high arm grant us Thy peace, O Lover of mankind!
 
 *Troparion:*

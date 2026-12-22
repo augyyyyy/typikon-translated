@@ -9,7 +9,7 @@ Having fought the good fight, O glorious one, adorned with the beauties of marty
 *Theotokion:*  
 He Who on high is understood with the Father, below is incarnate of thee for our sake, O all-immaculate Sovereign Lady, through the abundance of His compassion, the only Good One, the Lover of mankind.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 O Thou Who clothest Thyself with light as with a garment, early in the morning I rise unto Thee, and unto Thee I cry: Enlighten my darkened soul, O Christ, as Thou alone art tenderhearted.
 
 *Troparion 1:*  
@@ -24,7 +24,7 @@ Thou wast able, O martyr, in bodily infirmity to destroy the multi-scheming serp
 *Theotokion:*  
 Put to death, O all-immaculate Virgin, I pray thee, the soul-corrupting passions of my flesh, thou who didst give birth in the flesh unto the Source of passionlessness, Christ God.
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Calm, O Master Christ, the sea of passions raging with a soul-corrupting tempest, and lead me up from corruption, as Thou art tenderhearted.
 
 *Troparion 1:*  
@@ -47,7 +47,7 @@ A radiant star hast thou appeared, unfailing unto the world, proclaiming the Sun
 *Ikos:*  
 Grant me song, O my God, to hymn and speak and honor the struggles of Thy passion-bearer and martyr, that I may piously praise him who was valiant in suffering, [Name]: who was ever a victor over passions, great in piety, and shone forth in the assembly of martyrs; among whom the most wise one unceasingly hymns Christ with the multitude of angels, receiving divine radiance from on high, and praying unceasingly for us all.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The all-exalted Lord of the fathers quenched the flame and bedewed the children as they sang in unison: Blessed art Thou, O God.
 
 *Troparion 1:*  
@@ -64,7 +64,7 @@ As upon a chariot thou didst mount upon thy blood, O praiseworthy passion-bearer
 *Theotokion:*  
 Thou art the glory and confirmation unto all, O pure one, who confess thee, O all-immaculate one, as Mother unto God Who came forth from thy womb beyond nature.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Unto Thee, the Creator of all, the children in the furnace, having woven a universal choir, sang: Praise the Lord, all ye works, and exalt Him above all unto all ages.
 
 *Troparion 1:*  
@@ -79,7 +79,7 @@ Thou wast able by the all-effective power of God, O martyr, to destroy Hellenic 
 *Theotokion:*  
 The all-bountiful Word received flesh from thee, O pure one, and was united unto mankind; pray Him, O all-holy one, to put to death the stirrings of my flesh, and to save my soul.
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Rejoice, O Isaiah: a Virgin has conceived in the womb, and born a Son, Emmanuel, both God and Man, Orient is His name; Whom magnifying, we call the Virgin blessed.
 
 *Troparion 1:*  
@@ -244,7 +244,7 @@ Prophetically David cried aloud in the Psalms: We went through fire and water, a
 
 *If thou celebratest with Polyeleos:*[^272]  
 *The Canon of the Theotokos on 4, and of the Martyrs on 8.*  
-*Tone 5. Ode 1. Heirmos:*[^273]  
+*Tone 5. Ode 1. Irmos:*[^273]  
 Unto God the Savior, Who guided the people in the sea with dry feet, and drowned Pharaoh with all his army, unto Him alone let us sing: For He is glorified.  
 *Troparion 1:*  
 In divine wisdom, ye faithful, let us hymn the warriors and passion-bearers of Christ, as destroyers of deceit and radiant victors, singing unto God a song of victory: For He is glorified.  
@@ -255,7 +255,7 @@ Bound faithfully in unity of soul, ye turned away from deceit, and were shown fo
 *Theotokion:*  
 O all-pure Mother of God, unceasingly pray God Who was incarnate of thee and was not separated from the paternal bosom, to save from every distress those whom He created.
 
-*Ode 3. Heirmos:*[^274]  
+*Ode 3. Irmos:*[^274]  
 By the power of Thy Cross, O Christ, establish my mind, that I may sing and glorify Thy saving ascension.  
 *Troparion 1:*  
 Adorned as soldiers by the mind of Christ, ye drowned the ungodly enemy in the streams of your blood.  
@@ -277,7 +277,7 @@ We shall never cease, O Virgin Mother of God, gratefully to hymn thy mercies fro
 *Cross-Theotokion:*[^276]  
 The Virgin and Ewe, beholding upon the Cross the Lamb Who was born of her without seed, and pierced with a spear, wounded by arrows of grief, wept bitterly, crying aloud: What is this new mystery? How dost Thou die, Who alone art the Lord of life? Therefore arise, raising up our fallen forefather!
 
-*Ode 4. Heirmos:*[^277]  
+*Ode 4. Irmos:*[^277]  
 I heard the report of the power of the Cross, how paradise was opened thereby, and I cried aloud: Glory to Thy power, O Lord!  
 *Troparion 1:*  
 Holding fast to God-pleasing customs, the choir of sufferers conquered the God-opposing enemy, strengthened by the grace of the Savior.  
@@ -288,7 +288,7 @@ Beholding unapproachable light as they sat in prison, the passion-bearers destro
 *Theotokion:*  
 The power of the Most High overshadowed thee, O Virgin, and made thee a paradise holding the Tree of life in its midst, the Mediator and Lord.
 
-*Ode 5. Heirmos:*[^278]  
+*Ode 5. Irmos:*[^278]  
 Rising early in the morning we cry unto Thee, O Lord, save us: for Thou art our God, beside Thee we know no other.  
 *Troparion 1:*  
 Nurtured by the words of the Holy Spirit, the martyrs brought idol foolishness to nought.  
@@ -299,7 +299,7 @@ Ye appeared as a field of the Most High, O all-praised holy ones, reaped by the 
 *Theotokion:*  
 Cease not to pray Him Whom thou didst bear, O Mother of God, to save our souls, who fervently sing praise unto thee.
 
-*Ode 6. Heirmos:*[^279]  
+*Ode 6. Irmos:*[^279]  
 The abyss surrounded me, the sea-monster became my grave; but I cried unto Thee, the Lover of mankind, and Thy right hand saved me, O Lord.  
 *Troparion 1:*  
 As they were cast in, the martyrs cried aloud: Into Thy hands, O Master, Lover of mankind, receive our spirits and give them rest; for we love Thee alone, the Multi-merciful One.  
@@ -320,7 +320,7 @@ Radiant luminaries have ye appeared, O divine martyrs; with the brilliance of wo
 *Ikos:*  
 O fair choir, radiant and divine luminaries who ever stand before the Great Light, O divinely blessed martyrs, and who are ever enlightened and deified by the splendors of the never-setting Godhead sent forth thence: enlighten those who in faith celebrate your divine memory, and deliver them from darkness, passions, tribulations, and malice, praying unceasingly for us all.
 
-*Ode 7. Heirmos:*[^283]  
+*Ode 7. Irmos:*[^283]  
 O Thou Who didst save the children who sang praise in the fiery furnace: Blessed is the God of our fathers!  
 *Troparion 1:*  
 In the furnace Thy passion-bearers cried aloud, O Christ: Blessed is the God of our fathers!  
@@ -331,7 +331,7 @@ Standing before God in joy, O crowned sufferers, pray Him for us!
 *Theotokion:*  
 As our salvation, we pray thee, O Mother of God: pray Him Who was incarnate of thee for us.
 
-*Ode 8. Heirmos:*[^284]  
+*Ode 8. Irmos:*[^284]  
 Him Who was born of the Father before the ages, Son and God, and in these latter times was incarnate of the Virgin Mother, ye priests, sing; ye peoples, exalt Him above all unto all ages.  
 *Troparion 1:*  
 Together with the martyrs let our petition be, we the faithful; and may we become partakers of their inheritance, singing unto Christ and exalting Him above all unto ages.  
@@ -342,7 +342,7 @@ Dyed purple with the streams of your blood, O praiseworthy ones, ye reign unto a
 *Theotokion:*  
 Higher than the cherubim hast thou appeared, O pure Mother of God, having carried in thy womb Him Who sits upon them; Whom with the bodiless hosts we earthborn glorify and exalt above all unto ages.
 
-*Ode 9. Heirmos:*[^285]  
+*Ode 9. Irmos:*[^285]  
 Thee Who beyond mind and word art the Mother of God, who in time didst ineffably give birth unto the Timeless One, we the faithful magnify with one mind.  
 *Troparion 1:*  
 Pray for the common salvation, O all-glorious martyrs, standing before Christ, for Whose sake ye endured torments.  

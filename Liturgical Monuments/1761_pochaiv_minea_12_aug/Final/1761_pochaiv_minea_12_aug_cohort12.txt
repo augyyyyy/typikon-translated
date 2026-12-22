@@ -44,7 +44,7 @@ In Thine unapproachable glory, O Christ, being transfigured in divine light, Tho
 
 *Glory... Both now... the same.*
 
-*Canon of the Feast, with the heirmos to 8, Tone 8. Ode 1. Heirmos:*[^284]
+*Canon of the Feast, with the irmos to 8, Tone 8. Ode 1. Irmos:*[^284]
 Having passed through the water as on dry land, and having escaped from the evil of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!
 
 *Troparion:*
@@ -56,7 +56,7 @@ Covered by the body as by a stone, beholding the Invisible One by deification, M
 *Troparion:*
 Thou wast seen by Moses upon the mountain of the Law and upon Tabor: of old in darkness, but now in the unapproachable light of Divinity.
 
-*Another Canon, of the Saint, to 4; whose acrostic is: "I sing of the mighty and all-wise Laurence." Tone 4. Ode 1. Heirmos:*[^285]
+*Another Canon, of the Saint, to 4; whose acrostic is: "I sing of the mighty and all-wise Laurence." Tone 4. Ode 1. Irmos:*[^285]
 O Thou Who wast born of the Virgin, drown the mighty captains in the deep of dispassion, the three parts of my soul, I pray Thee: that unto Thee, as upon a timbrel, in the mortification of the body I may sing a triumphal song.
 
 *Troparion:*
@@ -75,7 +75,7 @@ Having become a son of light and of the day, most gloriously from the west, as a
 *Theotokion:*
 Having been delivered by thy precious childbearing, O Virgin, from the bonds of hades and corruption, and from the condemnation of the Law, O most pure one, with thanksgiving we cry aloud unto thee: Rejoice, thou who art full of grace, saving door of goodness!
 
-*Ode 3. Heirmos:*[^287]
+*Ode 3. Irmos:*[^287]
 O Lord, Artificer of the vault of heaven and Builder of the Church: do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind.
 
 *Troparion:*
@@ -87,7 +87,7 @@ There ascended with Thee, O only-begotten Word, the highest chiefs of the apostl
 *Troparion:*
 Being God the Word, He became completely earthly, uniting humanity to all Divinity in His hypostasis; Whom Moses and Elias beheld in two natures upon Mount Tabor.
 
-*Another [Canon of the Saint]. Heirmos:*[^288]
+*Another [Canon of the Saint]. Irmos:*[^288]
 The bow of the mighty has grown weak, and the feeble have girded themselves with strength: therefore my heart is established in the Lord.
 
 *Troparion:*
@@ -118,7 +118,7 @@ Having gathered heavenly wealth, and having brought it to the poor, thou didst d
 *Glory... Both now... of the Feast, the same tone [Tone 8], Podoben: "That which was commanded mystically" (Повелѣ́нное та́инственно):*[^293]
 The lightning concealed beneath the flesh of Thy nature, O Christ, and of Thy divine majesty, Thou didst show upon the holy mountain, O Benefactor, shining forth unto the disciples who were with Thee. And having perceived Thine unendurable glory, they cried out: Holy art Thou! For being unapproachable, Thou wast seen in the flesh by the world, O only Lover of mankind.
 
-*Ode 4. Heirmos:*[^294]
+*Ode 4. Irmos:*[^294]
 From Thy flesh beams of Divinity went forth unto the prophets and the apostles. Therefore their chiefs singing cried out: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -130,7 +130,7 @@ The sensible sun was hidden by the radiance of Divinity, when upon Mount Tabor i
 *Troparion:*
 An immaterial fire, not consuming the substance of the body, was seen; as unto Moses and Elias, so unto the apostles Thou didst appear, O Master, One of the two, perfect in two natures.
 
-*Another [Canon of the Saint]. Heirmos:*[^295]
+*Another [Canon of the Saint]. Irmos:*[^295]
 Sitting in glory upon the throne of Divinity on a swift cloud, Jesus the most divine came with incorruptible hand, and saved those who cry: Glory to Thy power, O Christ!
 
 === LEAF p115 ===
@@ -147,7 +147,7 @@ Against the adversaries' impious resistance, fenced about with the true weapons 
 *Theotokion:*
 Having put away all the defilement of the first food, we are nourished by the Bread of life from heaven, Who shone forth from the virgin earth; whom, as the mediatress of blessings, let us hymn.
 
-*Ode 5. Heirmos:*[^296]
+*Ode 5. Irmos:*[^296]
 Why hast Thou cast me off from Thy presence, O Light never-setting, and an alien darkness has covered me, a wretch? But turn me back, and direct my ways unto the light of Thy commandments, I pray Thee!
 
 *Troparion:*
@@ -159,7 +159,7 @@ Having fashioned man according to Thine image with invisible hands, O Christ, Th
 *Troparion:*
 Being united without confusion, Thou didst show us a burning coal of Divinity, consuming sins and enlightening souls upon Mount Tabor; and Thou didst astonish Moses with Elias, and the foremost among the disciples.
 
-*Another [Canon of the Saint]. Heirmos:*[^297]
+*Another [Canon of the Saint]. Irmos:*[^297]
 The ungodly shall not see Thy glory, O Christ; but we, rising early from the night, hymn Thee, O only-begotten Son, Radiance of the Father's glory of Divinity, O Lover of mankind!
 
 *Troparion:*
@@ -178,7 +178,7 @@ thou didst make clear the bright tabernacle, where now dwelling, thou dost enjoy
 *Theotokion:*
 Being co-natural and co-form with the Father, the only-begotten Son voluntarily became kin to men; the Most High was incarnate from thy womb, O Virgin Mother.
 
-*Ode 6. Heirmos:*[^298]
+*Ode 6. Irmos:*[^298]
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee: for unto Thee have I cried, and hear me, O God of my salvation!
 
 *Troparion:*
@@ -190,7 +190,7 @@ The shadow of the Law has passed away, having grown feeble, and Christ the Truth
 *Troparion:*
 The pillar of fire most clearly foreshowed Christ transfigured, and the cloud manifestly prefigured the grace of the Spirit that overshadowed upon Tabor.
 
-*Another [Canon of the Saint]. Heirmos:*[^299]
+*Another [Canon of the Saint]. Irmos:*[^299]
 I am come into the depths of the sea, and the tempest of my many sins has submerged me: but as God, lead up my life from the abyss, O greatly Merciful One!
 
 *Troparion:*
@@ -215,7 +215,7 @@ Arise, ye sluggish thoughts of my soul, that ever bow down to the earth! Be lift
 
 they heard from on high, and proclaimed the Father's Radiance!
 
-*Ode 7. Heirmos:*[^301]
+*Ode 7. Irmos:*[^301]
 The Hebrew children in the furnace boldly trampled upon the flame, and changed the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages!
 
 *Troparion:*
@@ -230,7 +230,7 @@ Now things unheard of were heard: for without a father the Son of the Virgin is 
 *Troparion:*
 Thou wast not Son of the Most High by adoption, but beloved Son by essence, existing beforehand, Thou hast drawn near unto us immutably: Blessed art Thou, O Lord God, unto the ages!
 
-*Another [Canon of the Saint]. Heirmos:*[^302]
+*Another [Canon of the Saint]. Irmos:*[^302]
 O Thou Who didst save Thine Abrahamite children in the fire, and didst slay the Chaldeans whom justice rightly entrapped: O supremely-praised Lord God of our fathers, blessed art Thou!
 
 *Troparion:*
@@ -245,7 +245,7 @@ As one manifestly without suffering, though compassed about with the body, O all
 *Theotokion:*
 Thou wast shown to be the spiritual door of the Orient on high, Who appeared upon earth unto men from thee, O Bride of God, beyond word and understanding, God of the fathers, Who is blessed!
 
-*Ode 8. Heirmos:*[^303]
+*Ode 8. Irmos:*[^303]
 Sevenfold the Chaldean tyrant madly kindled the furnace for the godly ones; but having seen them saved by a greater power, he cried aloud unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
 *Troparion:*
@@ -264,7 +264,7 @@ As Ruling over heaven, and Holding dominion over the earth, and Having authority
 *Troparion:*
 Having left behind upon earth the griefs that engender despondency, O Lover of mankind, the chosen of the apostles followed Thee unto the divine way of life that translates from earth; therefore, having also worthily obtained Thy Theophany, they sang: Ye people, supremely exalt Him unto the ages!
 
-*Another [Canon of the Saint]. Heirmos:*[^304]
+*Another [Canon of the Saint]. Irmos:*[^304]
 O all-powerful Deliverer of all, having descended into the midst of the flame, Thou didst bedew the godly ones, and didst teach them to sing: All ye works, bless and hymn the Lord!
 
 *Troparion:*
@@ -279,7 +279,7 @@ Christ having become thine illumination, girded thee with His strength, and brou
 *Theotokion:*
 Thou wast a rod from the root of Jesse, and beyond nature didst bud forth Christ, my God and Lord, the flower of Divinity: let all works bless thy childbearing, O Virgin!
 
-*Ode 9. Heirmos:*[^305]
+*Ode 9. Irmos:*[^305]
 Every ear was terrified at the ineffable condescension of God: how the Most High voluntarily descended even unto the flesh, being made man from a virginal womb; therefore, we faithful magnify the most pure Birthgiver of God!
 
 *Troparion:*
@@ -295,7 +295,7 @@ Come, obey Me, ye peoples; ascending the holy and heavenly mountain, let us stan
 *Troparion:*
 Thou hast drawn me by love, O Savior, and transformed me by Thy divine longing; but burn up my sins with immaterial fire, and account me worthy to be filled with Thy delight, that leaping with joy in both, I may magnify Thy majesties, O Good One!
 
-*Another [Canon of the Saint]. Heirmos:*[^306]
+*Another [Canon of the Saint]. Irmos:*[^306]
 Eve indeed brought in the curse by the disease of disobedience; but thou, O Virgin Birthgiver of God, didst blossom forth blessing unto the world through the offshoot of thy womb: therefore, all of us magnify thee!
 
 *Troparion:*
@@ -331,7 +331,7 @@ Cephas beheld on Tabor two men serving Him as servants; It is good for us to be 
 *Glory... Both now... the same tone [Tone 6]:*[^309]
 O pure, all-holy Birthgiver of God, deliver from afflictions those who trust in thee, and save from every harm those who pray unto thee night and day, now and ever, and deliver them from the future judgment, entreating thy Son, Who ineffably shone forth upon Tabor.
 
-*At the Liturgy: The Beatitudes of the Feast, Ode 5, of both canons, with the heirmos to 6.*[^310]
+*At the Liturgy: The Beatitudes of the Feast, Ode 5, of both canons, with the irmos to 6.*[^310]
 
 *The same month, on the 11th day: Holy Martyr and Archdeacon Euplus.*[^311]
 

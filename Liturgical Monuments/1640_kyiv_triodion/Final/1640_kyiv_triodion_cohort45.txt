@@ -5,7 +5,7 @@
 
 *Theotokion:* With the arrows of compunction, wash away the defilements of my heart, O undefiled Virgin, and grant me models of repentance by thy sacred supplications unto the merciful God, Whom thou didst ineffably bear!
 
-*Tone 6. Ode 6. Heirmos:* I will pour out my prayer unto the Lord, and unto Him will I declare mine afflictions; for my soul is filled with evils, and my life has drawn near unto Hades, and like Jonah I pray: Lead me up from corruption, O God!
+*Tone 6. Ode 6. Irmos:* I will pour out my prayer unto the Lord, and unto Him will I declare mine afflictions; for my soul is filled with evils, and my life has drawn near unto Hades, and like Jonah I pray: Lead me up from corruption, O God!
 
 *Troparion:* I was Thy younger son, and evilly did I spend Thy wealth through estrangement of an evil life, and being deprived of Thy good things, O Lover of mankind, I come unto Thee, my Father and my God, and ask for forgiveness!
 
@@ -16,7 +16,7 @@
 *Theotokion:* Unutterable is thy giving-birth, and ineffable is the manner of thy conceiving, O Mistress, for thou bearest God beyond all understanding while preserving undefiled virginity; therefore, we all worthily glorify thee as the true Mother of God!
 
 === LEAF p442 ===
-*Another Heirmos, to the Saint. Tone 4:* Celebrating this divine and all-venerable feast of the Mother of God, come, O godly-minded, let us clap our hands, glorifying God Who was born of her!
+*Another Irmos, to the Saint. Tone 4:* Celebrating this divine and all-venerable feast of the Mother of God, come, O godly-minded, let us clap our hands, glorifying God Who was born of her!
 
 *Troparion:* The vain arrogance and tongue of the foolish Barlaam is torn asunder by the words and decrees and keenness of intellect of the most wise Emperor and by thine own, O Gregory![^1230]
 
@@ -70,7 +70,7 @@ This son of the divine and never-waning light, a true man of the true God, and a
 === LEAF p448 ===
 ...in no wise easily believing whatever someone said against another, being patient and magnanimous in every hardship of tribulations, standing superior to every luxury and vain glory, ever practicing poverty, simplicity, and frugality in all bodily necessities, and possessing steadfastness in patience through a very long time, with modesty, meekness, and joy, he ascended to such a summit of virtue that even to outsiders looking upon him it was evident and clear, and in the knowledge of all there remained veneration and wonder. His eyes were never empty of tears, but were filled with great sorrow through wellsprings of tears. Having thus from beginning unto end armed himself in fasting and waged war against passions and demons, having driven heretics far away from the Church of Christ, having expounded the Orthodox Faith by mouth and through writing, and having by these sealed all God-inspired Scripture, his life and words became as it were a kind of completion and seal of the life and words of the saints! Thereafter, having pastured his flock for about thirteen years in an apostolic and God-pleasing manner, and having directed it unto the heavenly sheepfold,[^1250] and simply speaking, having become a common benefactor of all Christians living at that time and thereafter, he was translated unto the transcendent life, having lived in all sixty-three years of age; and he gave over his spirit into the hands of God (Luke 23:46), and left his body unto his flock, which even at his departure shone radiantly and was glorified, as a kind of heritage and precious treasure. For by miracles it shows forth beneficence unto those approaching from every quarter, and grants the driving away of all diseases, whereof the history written concerning him relates not a few.[^1251] By the prayers, therefore, of that holy Gregory, O God, have mercy upon us, now and ever, and unto ages of ages. Amen.
 
-*Tone 6. Ode 7. Heirmos:* From Judea did the youths of old arrive in Babylon; and trampling upon the flame of the furnace by their faith in the Trinity, they sang: O God of our fathers, blessed art Thou!
+*Tone 6. Ode 7. Irmos:* From Judea did the youths of old arrive in Babylon; and trampling upon the flame of the furnace by their faith in the Trinity, they sang: O God of our fathers, blessed art Thou!
 
 *Troparion:* I have no boldness to be called Thy son, O Father, Lover of mankind, but I pray to be as one of Thy hired servants (Luke 15:19); abhor me not who cry: Blessed art Thou, O God of our fathers! (Dan. 3:26, 52).
 
@@ -83,7 +83,7 @@ This son of the divine and never-waning light, a true man of the true God, and a
 
 *Theotokion:* Thou didst vivify our deadened nature, O Virgin Mother of God, who alone didst bear Life; therefore, we, the faithful, know thee to be salvation, who didst bear in the flesh the God of our fathers!
 
-*Another Heirmos, to the Saint. Tone 4:* The godly-minded worshipped not the creature rather than the Creator, but valiantly trampling the threat of fire underfoot, they rejoiced, singing: O all-hymned Lord and God of our fathers, blessed art Thou!
+*Another Irmos, to the Saint. Tone 4:* The godly-minded worshipped not the creature rather than the Creator, but valiantly trampling the threat of fire underfoot, they rejoiced, singing: O all-hymned Lord and God of our fathers, blessed art Thou!
 
 *Troparion:* They that converse with thy words and thy writings, O Gregory, come to know the mind of God; they are shown forth full of the spiritual wisdom of God, and they theologically proclaim the uncreated grace and energy of God![^1252]
 
@@ -93,7 +93,7 @@ This son of the divine and never-waning light, a true man of the true God, and a
 
 *Theotokion:* Knowing thee truly to be a stream and fountain, we who are dried up by the diseases of passions draw forth salvation and divine streams, and cry out: Blessed, O all-immaculate one, is the fruit of thy womb! (Luke 1:42).
 
-*Tone 6. Ode 8. Heirmos:* The furnace was once kindled sevenfold for the godly ones; but bedewed by the Spirit, they cried out: All ye works of the Lord, bless ye the Lord, and supremely exalt Him unto all ages!
+*Tone 6. Ode 8. Irmos:* The furnace was once kindled sevenfold for the godly ones; but bedewed by the Spirit, they cried out: All ye works of the Lord, bless ye the Lord, and supremely exalt Him unto all ages!
 
 *Troparion:* Having believed in Thee, O Master, we know the wealth of Thine unmeasured and abundant tenderheartedness; therefore, we fall down before Thee, crying warmly with the prodigal: Receive...
 
@@ -108,6 +108,6 @@ This son of the divine and never-waning light, a true man of the true God, and a
 
 *Theotokion:* Bowed down by many afflictions, O all-immaculate one, and drowned by the tempest of griefs, deliver me by thy prayer, O most pure haven of salvation, and snatching me from all evils save me, that I may worthily glorify thee as a fervent defender, O Mother of God, unto all ages!
 
-*Another Heirmos, to the Saint. Tone 4:* The godly youths in the furnace were delivered by Him Who was born of the Theotokos; He Who was then prefigured is now in truth active, gathering together the whole universe to sing unto Thee: Praise ye the Lord, all ye works, and supremely exalt Him unto all ages!
+*Another Irmos, to the Saint. Tone 4:* The godly youths in the furnace were delivered by Him Who was born of the Theotokos; He Who was then prefigured is now in truth active, gathering together the whole universe to sing unto Thee: Praise ye the Lord, all ye works, and supremely exalt Him unto all ages!
 
 *Troparion:* Thou hast now joined the Theologians before the throne of the All-Merciful, as like unto them and of one character, O all-wise Gregory, primate of Thessalonica, beauty of Hierarchs, radiantly adorned with the glory of the sacred hierarchy, now ministering unto God!

@@ -2,7 +2,7 @@
 *[Fol. 149v]*
 ...adornment of the martyrs, art thou, O Birthgiver of God, having brought forth[^620] the divine Word, our praise, O most pure one, Who was before the ages from the Father.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Engulfed by the tempest of sins, as if held fast in the belly of the whale, with the prophet I cry aloud: Bring up my life from corruption, O Lord, and save me.
 
 *Troparion:*
@@ -20,7 +20,7 @@ Abiding after childbirth unwedded, even as before childbirth, a Virgin, and inco
 *Kontakion, Tone 2, Podoben: "Seeking the highest" (Вы́шнихъ и҆щѧ̀):*
 Thou hast worthily inherited the highest delights, O Callinicus; for being exceedingly kindled with the love of Christ, thou didst courageously dare to face the fire; standing before Him now, cease not to pray for us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The burning fire was quenched in the furnace, bedewing the children,[^621] who sang and said: Blessed art Thou, Who alone art the God of our fathers.
 
 *Troparion:*
@@ -35,7 +35,7 @@ Thou didst put the devil to shame, and didst make the angels glad by thy sufferi
 *Theotokion:*
 By thy childbearing, O all-pure Virgin, thou didst loose the curse of our first-mother Eve; for thou art the Mother of all good things, having obtained joy for all.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 By Thy creative wisdom, O Master, Thou didst establish the heavens, and didst again establish the earth...
 
 === LEAF p302 ===
@@ -54,7 +54,7 @@ With what boldness thou hast toward God, O Callinicus, bow down and pray unceasi
 *Theotokion:*
 In the Spirit the prophets prefigured thee, O Virgin, as the tabernacle, and the table, and the jar of manna, and the lampstand, and the most holy mountain, and the cloud, and the tablets, and the ark, and the rod, and the divine gate, through which the ancient paradise was opened unto all men.[^623]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 With unceasing hymns we magnify the seedless childbearing of Christ our God from thee, O pure Birthgiver of God.
 
 *Troparion:*
@@ -95,7 +95,7 @@ Beholding Christ put to death, Who puts to death the deceiver, the all-pure Lady
 O holy apostles, entreat the merciful God, that He grant our souls remission of transgressions.
 
 *Canon, Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Unto Him Who by His divine command dried up the impassable, surging sea, and guided the Israelite people to pass through on foot,[^625] let us sing unto the Lord; for He is gloriously glorified.
 
 === LEAF p304 ===
@@ -115,7 +115,7 @@ Let us praise glorious Epenetus, who was the divine boast of Carthage, a discipl
 *Theotokion:*
 Ineffably thou didst bear the all-hymned God, Who was clothed in flesh from thee for goodness' sake, O all-hymned and pure one; therefore with grateful voices we hymn thee and call thee blessed, even as thou didst prophesy of old.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Having established me upon the rock of faith, Thou hast enlarged my mouth over mine enemies; for my spirit rejoiced to sing: There is none holy as our God, and none righteous more than Thee, O Lord.[^626]
 
 *Troparion:*
@@ -143,7 +143,7 @@ Thou wast the divine dwelling of the Word, O only all-pure Virgin Mother, who in
 *Stavrotheotokion:*
 The undefiled ewe-lamb of the Word, the incorrupt Virgin Mother, beholding Him hanging upon the Cross Who without pain sprouted forth from her, lamenting as a mother, cried aloud: Woe is me, my Child! How dost Thou suffer willingly, wishing to deliver man from the passions of dishonor?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I sing of Thee, for with hearing, O Lord, I have heard Thy report and was afraid;[^627] for Thou comest unto me, seeking me who am gone astray. Therefore I glorify Thy great condescension toward me, O most merciful One.
 
 *Troparion:*
@@ -161,7 +161,7 @@ Let Crescens and Andronicus be praised, and together with Silas let Silvanus be 
 *Theotokion:*
 A superabundance of wonders is the miracle that was wrought in thee; for beyond the laws of nature thou givest birth unto the Lawgiver Christ, Who looses the transgression of the first-created, O all-undefiled one.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Illumination of those lying in darkness, salvation of the despairing, O Christ my Savior: early in the morning I awake unto Thee, O King of peace; enlighten me with Thy radiance, for other than Thee I know no God.
 
 *Troparion:*
@@ -180,7 +180,7 @@ Strengthened according to thy name by the help of the Word, O all-wise Andronicu
 *Theotokion:*
 David described thee beforehand as a curdled mountain, the mountain of our God, a fertile mountain;[^628] for in thee, O Maiden, we have recognized the journeyings of Him Who impoverished Himself in the flesh, and led us back unto our first blessedness.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 From the whale Jonah cried aloud unto the Lord: Bring me up from the depth of hades, I pray Thee, that as unto the Deliverer, in the voice of praise and the spirit of truth, I may sacrifice unto Thee.[^629]
 
 *Troparion:*
@@ -198,7 +198,7 @@ Having found thee beautiful in goodness, the Creator made His abode in thee, and
 *Kontakion, Tone 4, Podoben: "Lifted up" (Вознесы́йсѧ):*
 Ye were shown forth as vines of Christ's vineyard, bearing clusters in virtues, O wise ones, pouring forth for us the wine of salvation; receiving which, we are filled with gladness, celebrating your all-honorable memory; wherein pray for the remission of our sins, O apostles of the Lord.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Radiant were the youths shown forth, most philosophical of old; for from a God-receiving soul, theologizing with their lips, they sang: O supremely divine God of our fathers and our God, blessed art Thou.
 
 *Troparion:*
@@ -217,7 +217,7 @@ Let Crescens be sung with divine hymns, who showed the hidden ways of Christ, an
 *Theotokion:*
 Loose the bonds of my transgressions by thine intercession, O pure one, and bind me unto the perfect love of thy good Son, who am ever drawing away from Him by unseemly pleasures.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Disobeying the torturer's decree, the all-hymned three children, cast into the furnace, confessed God, singing: Bless the Lord, all ye works of the Lord.[^630]
 
 *Troparion:*
@@ -232,7 +232,7 @@ Let all-wise Silas, as a minister of Christ, be worthily praised, and with him l
 *Triadikon:*
 Let us sing of the life-originating Trinity, threefold in Hypostases, yet understood as one in essence, and singing let us say: Bless the Lord, all ye works of the Lord.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Having ineffably incarnated God, the Light Who shone forth before the sun, Who came unto us in the flesh from the virginal loins: O blessed and all-undefiled Birthgiver of God, thee do we magnify.
 
 *Troparion:*
@@ -297,7 +297,7 @@ Save, O Lord, Thy people, and bless Thine inheritance, granting victories unto o
 *At Matins, at "God is the Lord," the Troparion of the Cross twice; Glory, of the Saint; Both now, of the Cross.*
 *Canon of the Octoechos, one; and of the Cross, to 4; and of the Saint, to 4.*
 *Canon of the Cross, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us all sing a triumphant song unto God, Who wrought marvelous wonders with a high arm, and saved Israel; for He is glorified.[^635]
 
 === LEAF p310 ===
@@ -315,7 +315,7 @@ The veneration of the Cross pours forth the fragrance of gifts, ever wafts sweet
 Having known the Lord Who was incarnate of thee, O Bride of God, and Who endured the Cross and death, we hymn Him as Deliverer, calling thee blessed.
 
 *Canon of the Saint, Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 In the deep of old, the overwhelming power laid low the entire army of Pharaoh; and the incarnate Word destroyed all-wicked sin, the most glorious Lord; for He is gloriously glorified.
 
 *Troparion:*
@@ -330,7 +330,7 @@ Thou didst drive away the slumber of the eyes from the soul, O blessed one, bein
 *Theotokion:*
 As the animate bridal chamber of God, and the censer of the noetic and light-bearing coal, we call the ever-graced Birthgiver of God blessed, crying aloud: Rejoice, mediatress of the saving Resurrection!
 
-*Ode 3 [of the Cross]. Heirmos:*
+*Ode 3 [of the Cross]. Irmos:*
 Let my heart be established in Thy will, O Christ God, Who hast established the second heaven above the waters, and founded the earth upon the waters, O Almighty One.
 
 *Troparion:*

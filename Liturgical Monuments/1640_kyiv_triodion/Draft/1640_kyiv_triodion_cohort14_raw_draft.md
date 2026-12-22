@@ -8,11 +8,11 @@
 
 *Both now... Theotokion:* O pure Lady, who alone didst establish the infirmity of human nature by thy divine childbearing: show thyself my helper, as I enter upon the divine struggle of the fast!
 
-*Heirmos:* Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee: for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation! (Jonah 2:3; Ps. 87:2 [LXX]).
+*Irmos:* Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee: for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation! (Jonah 2:3; Ps. 87:2 [LXX]).
 
 *Then the Martyrion, Sessional Hymn, Tone 6.*[^306]
 
-*Ode 7. Heirmos: "The Hebrew children in the furnace" (Дѣ́ти є҆вре́йскїѧ въ пе́щи):*
+*Ode 7. Irmos: "The Hebrew children in the furnace" (Дѣ́ти є҆вре́йскїѧ въ пе́щи):*
 
 *Troparion:* Of old Elijah, borne aloft upon a fiery chariot, was illuminated by fasting (4 Kgs. 2:11 [LXX] / 2 Kings 2:11):[^307] behold, O my soul, imitating him, put to death the carnal intemperances through temperance!
 
@@ -24,9 +24,9 @@
 
 === LEAF p132 ===
 
-*Heirmos:* The Hebrew children boldly trampled upon the flame in the furnace, and changed the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages! (Dan. 3:49–50).
+*Irmos:* The Hebrew children boldly trampled upon the flame in the furnace, and changed the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages! (Dan. 3:49–50).
 
-*Ode 8. Heirmos:* Sevenfold the Chaldean tormentor furiously kindled the furnace for the godly ones; but seeing them saved by a higher power, he cried out to the Creator and Redeemer: Children, bless; priests, hymn; people, supremely exalt Him unto all ages! (Dan. 3:19–57).
+*Ode 8. Irmos:* Sevenfold the Chaldean tormentor furiously kindled the furnace for the godly ones; but seeing them saved by a higher power, he cried out to the Creator and Redeemer: Children, bless; priests, hymn; people, supremely exalt Him unto all ages! (Dan. 3:19–57).
 
 *Troparion:* Having zealously kindled the furnace of repentance, burn therein all bodily pleasures, and that we may not receive the forthcoming fire of the rich man (Luke 16:24), crying out: Remember us in mercy: Priests, bless; people, supremely exalt Him unto all ages![^308]
 
@@ -36,7 +36,7 @@
 
 *Both now... Theotokion:* Pure Mother of God, unto thee we flee: have compassion upon us by thy good prayer, and grant Thy Son and Lord to be well-reconciled unto all of us in the season of fasting now being introduced, unto the salvation of the faithful who hymn thee unto all ages!
 
-*Then the Tri-ode of Lord Joseph, Tone 6. Heirmos: "According to the paternal law" (По зако́нꙋ ѻ҆́тчꙋ):*[^309]
+*Then the Tri-ode of Lord Joseph, Tone 6. Irmos: "According to the paternal law" (По зако́нꙋ ѻ҆́тчꙋ):*[^309]
 
 *Troparion:* Not having preserved the Father's inheritance, we were enslaved unto sinful laws (Luke 15:11–14): but having stretched out Thy hands upon the divine Cross, Thou hast granted freedom unto all...
 
@@ -54,7 +54,7 @@
 
 *Both now... Theotokion:* Restoration for the falling, intercessor for sinners, refreshment for strangers, consolation for the sorrowful, O all-pure Virgin: dissolve the grief of my soul, O pure one, and pray that consolation from above from God be granted unto me, as I earnestly sing: Works, praise the Lord!
 
-*Another Heirmos, Tone 8: "Angels and the heavens" (А҆́гг҃лы и҆ нб҃са̀):*
+*Another Irmos, Tone 8: "Angels and the heavens" (А҆́гг҃лы и҆ нб҃са̀):*
 
 === LEAF p134 ===
 
@@ -74,11 +74,11 @@
 
 *We praise, we bless, and we worship the Lord.*
 
-*Heirmos:* Him Who sits upon the Throne of glory, and as God is unceasingly glorified: Angels and the heavens, bless, sing, and supremely exalt unto all ages! (Dan. 3:56–59).
+*Irmos:* Him Who sits upon the Throne of glory, and as God is unceasingly glorified: Angels and the heavens, bless, sing, and supremely exalt unto all ages! (Dan. 3:56–59).
 
 *And the Magnificat ("More honorable than the Cherubim") is chanted.*
 
-*Ode 9. Heirmos:* Heaven was amazed thereat, and the ends of the earth were struck with wonder, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens: therefore, O Mother of God, the hierarchies of Angels and of men magnify thee!
+*Ode 9. Irmos:* Heaven was amazed thereat, and the ends of the earth were struck with wonder, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens: therefore, O Mother of God, the hierarchies of Angels and of men magnify thee!
 
 *Troparion:* Behold, the light-bearing time hath arrived, the holy day hath broken forth today: shake off the dark darkness of thy passions, O my soul, and receive the beams that guide thee unto the light; drinking contrition as wine, rejoice, and hate the drunkenness of pleasures!
 
@@ -92,7 +92,7 @@
 
 *Both now... Theotokion:* O good-loving Virgin, who didst give birth unto the good Savior, bless all of us who are afflicted by immeasurable passions and thoughts, O Lady, and weighed down with heavy burdens of sins: that worthily, as the Mother of God, we may magnify thee!
 
-*Then the Tri-ode of Lord Joseph, Tone 6. Heirmos: "Every tongue is at a loss" (Недоꙋмѣ́етъ всѧ́къ ꙗ҆зы́къ):*[^312]
+*Then the Tri-ode of Lord Joseph, Tone 6. Irmos: "Every tongue is at a loss" (Недоꙋмѣ́етъ всѧ́къ ꙗ҆зы́къ):*[^312]
 
 *Troparion:* Every nature of both men and Angels is at a loss to thank Thy tenderheartedness, O Benefactor: that for our sake, willing in the flesh, Thou didst become poor (2 Cor. 8:9), and didst suffer on the Tree for us, having become a curse, that Thou mightest take away the primal curse of mankind! (Gal. 3:13).
 
@@ -110,7 +110,7 @@
 
 *Both now... Theotokion:* Protector of all who hope in thee, vigilant helper in afflictions, O Mother of God our patroness: deliver us from everlasting Gehenna and the bitter torments that lie upon us, that worthily we may hymn thy majesties!
 
-*Heirmos:* Every tongue is at a loss to praise thee worthily, and an otherworldly mind is bewildered to hymn thee, O Mother of God: yet, being good, accept our faith, for thou knowest our divine love; for thou art the protectress of Christians: thee do we magnify!
+*Irmos:* Every tongue is at a loss to praise thee worthily, and an otherworldly mind is bewildered to hymn thee, O Mother of God: yet, being good, accept our faith, for thou knowest our divine love; for thou art the protectress of Christians: thee do we magnify!
 
 *Then the Trinity Exapostilarion [Photogogikon], Tone 3: Praise the Lord from the heavens (Ps. 148:1).*
 

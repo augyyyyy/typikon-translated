@@ -7,7 +7,7 @@ In thee do we have a wall and a haven, and an acceptable intercessor before God 
 
 *Canon to the Holy Martyrs, Hierarchs, Venerables, and the Departed. (Whose acrostic is this: The divine end of the new Octoechos.) The labor of Joseph.*
 
-*Tone 8. Ode 1. Heirmos:*  
+*Tone 8. Ode 1. Irmos:*  
 Let us sing unto the Lord, Who led His people through the Red Sea; for He alone is gloriously glorified.
 
 *Refrain: Holy Martyrs, pray unto God for us.*
@@ -33,7 +33,7 @@ Knowing that she bare the Lord, the choir of women, having suffered martyrdom af
 
 *Second Canon, of the Departed. The work of Theophanes.*
 
-*Tone 8. Ode 1. Heirmos:*  
+*Tone 8. Ode 1. Irmos:*  
 Having passed through the water as upon dry land, and having escaped the evil of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God.
 
 *Refrain: Wonderful is God in His saints, the God of Israel. [Ps. 67:36]*
@@ -55,7 +55,7 @@ The glory and joy which they who have acquired the blessed abode have obtained, 
 *Both now: Theotokion:*  
 Thou didst conceive the Father's Word, Which was united to the flesh according to hypostasis, Which from thee, O all-immaculate Maiden, abolished hades by divine power.
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Thou Who didst establish the heavens by the Word, and didst found the earth upon many waters, establish me unto the singing of Thy doxology, O Lord.
 
 *Troparion 1 (Martyrs):*  
@@ -73,7 +73,7 @@ Unite unto the choirs of the Saints, O God, them that have faithfully departed f
 *Both now: Theotokion:*  
 He Who is nowise containable, Jesus and the Lord, dwelt without being straitened in thy sanctified womb, O all-pure, all-hymned Virgin.
 
-*Canon of the Departed. Ode 3. Heirmos:*  
+*Canon of the Departed. Ode 3. Irmos:*  
 O Lord, Supreme Creator of the celestial vault and Builder of the Church: do Thou confirm me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind.
 
 *Troparion 1 (Martyrion):*  
@@ -91,7 +91,7 @@ Entreated by the loving-kindness of Thy divine goodness, O Master, and by that g
 *Both now: Theotokion:*  
 Incarnate from thy womb and having become man, He Who is pre-eminently the only Lover of mankind saves man from the gates of death, O all-pure, only all-hymned Mother of God.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.
 
 *Troparion 1 (Martyrs):*  
@@ -109,7 +109,7 @@ Vouchsafe Thy servants whom Thou hast translated, O All-Good One, being entreate
 *Both now: Theotokion:*  
 Above the law of nature didst thou give birth unto the Giver of the divine law, Who rebuilds fallen human nature, O All-Immaculate One.
 
-*Canon of the Departed. Ode 4. Heirmos:*  
+*Canon of the Departed. Ode 4. Irmos:*  
 Thou art my strength, O Lord, Thou art my power; Thou art my God, Thou art my rejoicing, Who left not the bosom of the Father, and visited our poverty. Therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind.
 
 *Troparion 1 (Martyrion):*  
@@ -127,7 +127,7 @@ A man like unto us didst Thou appear, O Immortal One, and Thou didst endure deat
 *Both now: Theotokion:*  
 Thou art the praise of the faithful, O unwedded Maiden. Thou art the protectress, thou art the refuge of Christians, a wall and a haven. Thou bearest supplications unto thy Son, O All-Immaculate One, and dost save from perils them that know thee with faith and love as the pure Theotokos.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Enlighten us by Thy commandments, O Lord, and by Thy high arm grant us Thy peace, O only Lover of mankind.
 
 *Troparion 1 (Martyrs):*  
@@ -145,7 +145,7 @@ Having destroyed death by Thy death, O Immortal One: give rest, as Lover of mank
 *Both now: Theotokion:*  
 Thou didst abolish the condemnation of our foreparents, O Pure One, having borne in the flesh Jesus, the only Lord, Who justifies all.
 
-*Canon of the Departed. Ode 5. Heirmos:*  
+*Canon of the Departed. Ode 5. Irmos:*  
 Why hast Thou cast me off from Thy presence, O Light never setting, and a strange darkness hath covered me, wretched one? But turn me, and direct my ways unto the light of Thy commandments, I pray.
 
 *Troparion 1 (Martyrion):*  
@@ -163,7 +163,7 @@ Purification wast Thou shown forth unto us, and righteousness and redemption; an
 *Both now: Theotokion:*  
 Compassionately, O Merciful One, Thou didst take upon Thyself the measure of humanity; Thou Who adornest with highest exaltations of divine glory, having received from virginal loins ensouled, rational flesh, wherewith Thou didst destroy death.
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray; for unto Thee have I cried, and hear me, O God of my salvation.
 
 *Troparion 1 (Martyrs):*  
@@ -181,7 +181,7 @@ Being the life of the living and the rest of the dead, O Word: settle Thy depart
 *Both now: Theotokion:*  
 The Father's radiance dwelt in thee, O Pure One, and by the immaterial rays of His Divinity shattered the darkness of polytheism, and enlightened the world.
 
-*Canon of the Departed. The same Heirmos.*
+*Canon of the Departed. The same Irmos.*
 
 *Troparion 1 (Martyrion):*  
 Thy martyrs, O Savior, endured many torments, being wounded in soul by Thy love, O holy ones, desiring Thine ever-existing glory and sweet communion.
@@ -204,7 +204,7 @@ With the Saints give rest, O Christ, unto the souls of Thy servants, where there
 *Ikos:*  
 Thou alone art immortal, Who didst make and fashion man; for we earthly were fashioned from the earth, and unto the same earth shall we go, as Thou didst command, Who didst fashion me and say unto me: Earth thou art, and unto earth shalt thou depart; whither all we mortals go, making our funeral lamentation the song: Alleluia.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The godly Children in Babylon bowed not down unto the golden image, but bedewed in the midst of the fiery furnace, they sang a hymn, saying: O supremely exalted God of our fathers and our God, blessed art Thou.
 
 *Troparion 1 (Martyrs):*  
@@ -225,7 +225,7 @@ Wholly pure, thou didst receive into thy womb the incarnate Word; pray Him, O Mo
 === LEAF p987 ===
 ...and body, of him that flees unto thee with pure faith.
 
-*Canon of the Departed. Ode 7. Heirmos:*  
+*Canon of the Departed. Ode 7. Irmos:*  
 The Hebrew Children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages.
 
 *Troparion 1 (Martyrion):*  
@@ -240,7 +240,7 @@ Fill with joy and gladness Thy servants whom Thou hast translated, O Compassiona
 *Both now: Theotokion:*  
 Loosing the curse of Eve, Thou didst dwell in the all-immaculate Virgin, pouring forth a fount of blessing unto them that cry: Blessed, O Most Pure One, is the fruit of thy womb.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The divinely-speaking Children in the furnace, trampling upon the flame with fire, sang: Bless the Lord, all ye works of the Lord.
 
 *Troparion 1 (Martyrs):*  
@@ -260,7 +260,7 @@ O Righteous Judge, when Thou desirest to judge those whom Thou hast received fro
 *Both now: Theotokion:*  
 Having appeared, O Virgin, drive away the darkest clouds of my soul with thine illumination, who didst give birth unto the Sun of Righteousness.
 
-*Canon of the Departed. Ode 8. Heirmos:*  
+*Canon of the Departed. Ode 8. Irmos:*  
 When the musical instruments sounded in harmony, and numberless peoples worshipped the image in Dura, the three Children, refusing to submit, sang hymns and doxologies unto the Lord unto all the ages.
 
 === LEAF p988 ===
@@ -278,7 +278,7 @@ Mary, Virgin Theotokos, who didst bear God the Savior unto men in the flesh: sav
 
 *Then: "My soul doth magnify the Lord:"*
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Thee, the Mother of the most high God without bridegroom, thee who didst bear God in truth by word beyond understanding, who art higher than the all-pure powers, with unceasing doxologies we magnify.
 
 *Troparion 1 (Martyrs):*  
@@ -297,7 +297,7 @@ Of that honor and eternal glory wherewith all the saints of Christ have been vou
 Carrying in thine embraces the fullness of good things, O All-Immaculate One, fulfill the supplications of us, thy servants: and direct our journeyings toward God, strengthening us to live virtuously.
 
 === LEAF p989 ===
-*Canon of the Departed. Ode 9. Heirmos:*  
+*Canon of the Departed. Ode 9. Irmos:*  
 Every hearing was terrified at the ineffable condescension of God, that the Most High willingly came down even unto the flesh, having become man from the virginal womb; therefore the faithful magnify the all-pure Theotokos.
 
 *Troparion 1 (Martyrs):*  

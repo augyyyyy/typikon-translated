@@ -5,7 +5,7 @@
 
 *Glory... Both now... Resurrection Theotokion, Tone 8:*[^212] He Who for our sake was born of the Virgin, and endured crucifixion, O Good One, Who by death didst despoil death, and manifest the Resurrection as God: despise not those whom Thou didst create with Thy hand; show forth Thy love for mankind, O Merciful One; accept the Theotokos who bore Thee, who intercedes for us; and save, O our Savior, a despairing people!
 
-*Canon to the Holy Trinity, Tone 8. Ode 1. Heirmos: Arming... (Въоружена):*[^213] Unto the Thrice-radiant King and Builder and Provider of all, and unto the one God in one Godhead existing, offering single and common divine glory unto the One Beginning, singing the Thrice-Holy hymn:
+*Canon to the Holy Trinity, Tone 8. Ode 1. Irmos: Arming... (Въоружена):*[^213] Unto the Thrice-radiant King and Builder and Provider of all, and unto the one God in one Godhead existing, offering single and common divine glory unto the One Beginning, singing the Thrice-Holy hymn:
 
 *Troparion:* Having directed our journey on high by river-like divine revelations, let us glorify the God-originating Essence in the unity of co-eternal, unoriginate glory in Three Persons: Father, and Son, and Holy Spirit, all-effecting and all-powerful!
 
@@ -16,7 +16,7 @@
 === LEAF p192 ===
 ...and remained without change both [natures]: entreat Him unceasingly to grant remission of my sins!
 
-*Ode 3. Heirmos: The Affirmation...* Thee, the unapproachable God and King of glory, high upon the throne the heavenly [powers] beheld, Whom Cherubim and Seraphim glorify with unceasing hymns, the One Principle and Three-Hypostatic!
+*Ode 3. Irmos: The Affirmation...* Thee, the unapproachable God and King of glory, high upon the throne the heavenly [powers] beheld, Whom Cherubim and Seraphim glorify with unceasing hymns, the One Principle and Three-Hypostatic!
 
 *Troparion:* The Word, Who from the Father alone was born as from Mind, and the Spirit proceeding incomprehensibly by all human thoughts: receiving through scriptural teachings, we revere the One God, Thrice-radiant!
 
@@ -31,7 +31,7 @@
 === LEAF p193 ===
 ...indolence, transform the sorrows of my heart, O good one, by thy maternal supplications, that I also with thanksgiving may cry unto thee, O Mary, Birthgiver of God: have mercy on thine own flock which thou hast acquired, O most immaculate one!
 
-*Ode 4. Heirmos: Thou art Christ God, Thou art...*[^215]
+*Ode 4. Irmos: Thou art Christ God, Thou art...*[^215]
 
 *Troparion:* The Dawns of the Godhead Thou didst manifest unto those in darkness, brightly dispersing all the soul's night, and the Sun of righteousness shone forth: simple indeed in Essence, but thrice-radiant in Persons, Whom we hymn in everlasting glory!
 
@@ -41,7 +41,7 @@
 
 *Theotokion:* Fair alone did the all-effecting and God-originating Word find thee from the ages, loving thy beauty, and dwelt within thee, renewing all human nature: Whom entreat unceasingly to deliver us from every torment!
 
-*Ode 5. Heirmos: Why hast Thou cast me off...*[^216]
+*Ode 5. Irmos: Why hast Thou cast me off...*[^216]
 
 *Troparion:* The co-eternal Three Persons of glory, the divine Essence dividing and uniting Thee as the One God, we faithfully cry: O One-Principle Holy Trinity, deliver Thy servants...
 
@@ -54,7 +54,7 @@
 
 *Theotokion:* O Mother of God, Maiden Virgin most pure and immaculate, graced of God: by thy prayers entreat thy Son and God, O all-honorable one, swiftly to deliver thy servants now from passions!
 
-*Ode 6. Heirmos: Cleanse me, O Savior...*[^217]
+*Ode 6. Irmos: Cleanse me, O Savior...*[^217]
 
 *Troparion:* Imitating the ranks of heavenly minds, O all-ruling Trinity, supersubstantial unto all, we glorify Thee with thrice-holy hymns with our faithful lips!
 
@@ -71,7 +71,7 @@
 
 *Theotokion:* We ever give thanks unto God for thee, we magnify [thee] faithfully and worship, unceasingly hymning thy childbirth, O thou full of grace; we unceasingly hymn thee, saved, O all-merciful Virgin: that by God [thou mayest deliver us] from the snatching of demons and from the trial of the dread Day of Judgment, that we thy servants may not be put to shame!
 
-*Ode 7. Heirmos: The condescension of God...*[^219]
+*Ode 7. Irmos: The condescension of God...*[^219]
 
 *Troparion:* By Thine ineffable wisdom, show forth the order of goodness, that Thy servant may freely be shown mercy; look upon my prayer, and ever free and deliver [me], O Trinity-Unity God, granting deliverance from sins and passions!
 
@@ -81,7 +81,7 @@
 
 *Theotokion:* Fallen into mortification through sins, O most pure one, I flee unto thee with faith, O Most Pure, Originator of life: by thy prayers make thy servant alive, and deliver from all temptations and passions!
 
-*Ode 8. Heirmos: Sevenfold...*[^220]
+*Ode 8. Irmos: Sevenfold...*[^220]
 
 *Troparion:* Being the unwaning Light, thrice-shining and thrice-radiant, One Principle, One Dominion...
 
@@ -94,7 +94,7 @@
 
 *Theotokion:* The unwaning Sun shone upon earth, for Whose sake, from thy virginal birth, O most pure Lady, He delivered mankind from idolatrous darkness: therefore enlighten with light and preserve thy servants who hymn thee!
 
-*Ode 9. Heirmos: Thee, unwedded...*[^221]
+*Ode 9. Irmos: Thee, unwedded...*[^221]
 
 *Troparion:* O King of glory and All-Holder of all, primordial Essence, from the beginning and Life-originating, Who wast well-pleased to bring [us] forth from non-being, compassionate, loving mankind: we sinners now glorify Thee, the unoriginate Trinity, asking remission, profound humility, and oneness of mind for the Churches!
 
@@ -190,7 +190,7 @@
 
 *And the Prayer: "Save, O God, Thy people..." and the rest.*
 
-*Canon of the Resurrection, Tone 8. Ode 1. Heirmos:*[^227] The weapon-bearing Pharaoh did the wonderworking rod of Moses of old submerge, striking crosswise and dividing the sea, and saving fleeing Israel, walking on foot, sending up a hymn unto God!
+*Canon of the Resurrection, Tone 8. Ode 1. Irmos:*[^227] The weapon-bearing Pharaoh did the wonderworking rod of Moses of old submerge, striking crosswise and dividing the sea, and saving fleeing Israel, walking on foot, sending up a hymn unto God!
 
 *Troparion:* How shall we not marvel at the almighty Godhead of Christ? For from the passion He pours forth dispassion and incorruption unto all, and from His holy rib a fountain dripping immortality, and life from the tomb, co-essential!
 
@@ -198,7 +198,7 @@
 
 *Theotokion:* Most glorious things were spoken concerning thee throughout generations of generations, who didst receive the Word of God in thy womb, yet remaining pure, O Theotokos Mary: therefore we glorify thee, our true protectress after God!
 
-*Another Heirmos: Having traversed the water as upon dry land...*[^228]
+*Another Irmos: Having traversed the water as upon dry land...*[^228]
 
 *Troparion:* The painful gates were lifted up, and the gatekeepers of Hades were terrified, beholding the Most High of all nature [descending] unto the nethermost parts!
 

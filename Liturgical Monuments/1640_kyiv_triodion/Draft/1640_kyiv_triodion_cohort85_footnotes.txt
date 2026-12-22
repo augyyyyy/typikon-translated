@@ -1,30 +1,30 @@
 [^2992]: Codicological continuation of the final Troparion of Ode 5 of the Triode Canon by St. Theodore the Studite from physical leaf p840 (f. 223v), calling monastics to meet Christ.
-[^2993]: Heirmos of Ode 5 of the Studite Canon (Tone 8): *Мра́къ дꙋша̀ моеѧ̀ раꙁорѝ* ("Dispel the darkness of my soul, O Giver of light, Christ God"), concluding the fifth ode on physical leaf p841 (f. 224r).
-[^2994]: Incipit of the Heirmos of Ode 8 of the Triode Canon by St. Joseph the Hymnographer (Tone 4): *Землѧ̀ и҆ всѧ̀ на не́й* ("Earth and all that is therein").
+[^2993]: Irmos of Ode 5 of the Studite Canon (Tone 8): *Мра́къ дꙋша̀ моеѧ̀ раꙁорѝ* ("Dispel the darkness of my soul, O Giver of light, Christ God"), concluding the fifth ode on physical leaf p841 (f. 224r).
+[^2994]: Incipit of the Irmos of Ode 8 of the Triode Canon by St. Joseph the Hymnographer (Tone 4): *Землѧ̀ и҆ всѧ̀ на не́й* ("Earth and all that is therein").
 [^2995]: Troparion of Ode 8 by St. Joseph, addressing the holy myrrh-bearing women concerning the raising of Lazarus.
 [^2996]: Troparion of Ode 8 by St. Joseph, exhorting monastics to meet Christ bearing branches as He approaches His voluntary Passion.
 [^2997]: Troparion of Ode 8 by St. Joseph, dramatizing Hades feeling the approach of Christ and warning Lazarus to depart swiftly.
 [^2998]: Theotokion of Ode 8 by St. Joseph, compiling prophetic archetypes of the Mother of God.
-[^2999]: Heirmos incipit of Ode 8 of the second Canon by St. Theodore the Studite (Tone 8): *А҆́ггли и҆ нб҃са̀ на прⷭ҇тлѣ* ("Angels and the heavens upon the throne").
+[^2999]: Irmos incipit of Ode 8 of the second Canon by St. Theodore the Studite (Tone 8): *А҆́ггли и҆ нб҃са̀ на прⷭ҇тлѣ* ("Angels and the heavens upon the throne").
 [^3000]: Opening Troparion of Ode 8 by St. Theodore the Studite, referring to the two disciples sent to fetch the colt.
 [^3001]: Second Troparion of Ode 8 by St. Theodore, continuing on physical leaf p842 (f. 224v), announcing Christ's arrival at Bethany.
 [^3002]: Triadicon of Ode 8 by St. Theodore, confessing the distinct hypostatic properties of the Father and the Son within the consubstantial Trinity.
 [^3003]: Theotokion of Ode 8 by St. Theodore, celebrating the Virgin Mother of God.
 [^3004]: Concluding Troparion of Ode 8 by St. Theodore, preceded by the stichos *Glory to Thee, our God, glory to Thee*.
-[^3005]: Full text of the Katavasia Heirmos of Ode 8 (Tone 8): *А҆́ггли и҆ Нб҃са̀, на прⷭ҇тлѣ сла́вы сѣдѧ́щаго* ("Ye Angels and Heavens, bless, hymn, and supremely exalt unto all ages Him Who sits upon the throne of glory").
-[^3006]: Incipit of the Heirmos of Ode 9 of the Triode Canon by St. Joseph (Tone 4): *Ꙗ҆́кѡ сътвори́ мнѣ̀* ("For He that is mighty has done to me great things", cf. Luke 1:49).
+[^3005]: Full text of the Katavasia Irmos of Ode 8 (Tone 8): *А҆́ггли и҆ Нб҃са̀, на прⷭ҇тлѣ сла́вы сѣдѧ́щаго* ("Ye Angels and Heavens, bless, hymn, and supremely exalt unto all ages Him Who sits upon the throne of glory").
+[^3006]: Incipit of the Irmos of Ode 9 of the Triode Canon by St. Joseph (Tone 4): *Ꙗ҆́кѡ сътвори́ мнѣ̀* ("For He that is mighty has done to me great things", cf. Luke 1:49).
 [^3007]: First Troparion of Ode 9 by St. Joseph, conveying Christ's foretelling of His betrayal and Crucifixion in Jerusalem.
 [^3008]: Second Troparion of Ode 9 by St. Joseph, on Christ delivering His friend Lazarus from death through His own life-giving death.
 [^3009]: Third Troparion of Ode 9 by St. Joseph, urging the faithful to offer branches of chastity to Christ.
 [^3010]: Opening lines of the Theotokion of Ode 9 by St. Joseph, concluding across the leaf boundary onto physical leaf p843 (f. 225r).
 [^3011]: Conclusion of the Theotokion of Ode 9 by St. Joseph on physical leaf p843 (f. 225r).
-[^3012]: Heirmos incipit of Ode 9 of the second Canon by St. Theodore the Studite (Tone 8): *Проѧвле́нное на горѣ̀* ("That which was made manifest upon the mountain").
+[^3012]: Irmos incipit of Ode 9 of the second Canon by St. Theodore the Studite (Tone 8): *Проѧвле́нное на горѣ̀* ("That which was made manifest upon the mountain").
 [^3013]: First Troparion of Ode 9 by St. Theodore, commemorating the Lord's command to untie the colt.
 [^3014]: Second Troparion of Ode 9 by St. Theodore, summoning Bethany to open its doors to the Lord.
 [^3015]: Triadicon of Ode 9 by St. Theodore, praising the tri-radiant monarchy of the Holy Trinity.
 [^3016]: Theotokion of Ode 9 by St. Theodore, hailing the Virgin as the Palace of the King of all.
 [^3017]: Concluding Troparion of Ode 9 by St. Theodore, calling hermits and monastics from deserts, mountains, and caves to join in the palm-bearing procession.
-[^3018]: Full text of the Katavasia Heirmos of Ode 9 (Tone 8), magnifying the Incarnation prefigured in the Burning Bush on Sinai.
+[^3018]: Full text of the Katavasia Irmos of Ode 9 (Tone 8), magnifying the Incarnation prefigured in the Burning Bush on Sinai.
 [^3019]: Rubrical transition to the Exapostilarion (Photagogicon) of Tone 2.
 [^3020]: Opening of the Aposticha Idiomelon (Tone 1) attributed in the Kyivan Triodion to Emperor Leo the Wise (*Творе́нїе Леѡ́нта цр҃ѧ̀*), concluding across the leaf boundary onto physical leaf p844 (f. 225v).
 [^3021]: Conclusion of Emperor Leo's penitential Aposticha Sticheron on physical leaf p844 (f. 225v).

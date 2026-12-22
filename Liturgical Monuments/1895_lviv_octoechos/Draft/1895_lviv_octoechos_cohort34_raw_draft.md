@@ -2,7 +2,7 @@
 *Glory... Both now... Theotokion:* Snatch me away, who sin exceedingly, O Maiden, by thy great supplication from the inescapable flame; and direct me, O Pure One, by thy prayers, guiding me unto saving paths by thy maternal intercessions.
 
 *On Wednesday at Small Compline, Canon of Supplication to the Most Holy Theotokos.*
-*Tone 3, Ode 1. Heirmos:*
+*Tone 3, Ode 1. Irmos:*
 *He Who of old by His divine nodding gathered the waters together into one gathering, and divided the sea for the people of Israel: this is our God, and He is exceedingly glorified; to Him alone do we sing, for He has been glorified.*
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -14,7 +14,7 @@
 
 *Both now:* As the undefiled temple of the King, my heart which is defiled by improper passions, I pray thee, cleanse, O Most Pure One; and enrich it with chastity and a pure life and with good deeds, O thou who art full of divine grace.
 
-*Tone 3, Ode 3. Heirmos:*
+*Tone 3, Ode 3. Irmos:*
 *O Thou Who from nothingness broughtest all things into being, which are created by the Word and perfected by the Spirit: O Almighty Master, establish me in Thy love.*
 
 *Troparion 1:* Many are they that wage war against me and afflict me, and there is no respite to find nor deliverance from those that have surrounded me; yet despise not my supplication, O Pure One.
@@ -30,7 +30,7 @@
 
 *Both now:* Deliver me, O Theotokos, thy servant, from every besetting distress and storm of sin, and direct me unto the saving haven by thy prayers.
 
-*Tone 3, Ode 4. Heirmos:*
+*Tone 3, Ode 4. Irmos:*
 *Thou hast shown steadfast love toward us, O Lord; for Thou gavest Thine Only-begotten Son unto death for us. Therefore with thanksgiving we cry unto Thee: Glory to Thy power, O Lord.*
 
 *Troparion 1:* I tremble when I consider the gulf of my sins and the fierce and great tempest of contrary thoughts; but do thou pilot me, and direct me unto tranquility, O Most Pure One.
@@ -41,7 +41,7 @@
 
 *Both now:* By the tumult of tribulations and tempests am I wholly overwhelmed through evil thoughts, and ever dragged down into the abyss of despair, I cry unto thee: O Lady, save me, thy servant.
 
-*Tone 3, Ode 5. Heirmos:*
+*Tone 3, Ode 5. Irmos:*
 *As Isaiah typically beheld God lifted up upon a throne, borne aloft by angels of glory: O wretched one that I am, he cried, for I have seen beforehand God incarnate, the Unwaning Light, Who rules with peace.*
 
 *Troparion 1:* Thou knowest the sickness of my soul and the feebleness of my flesh, O Lady, and the corruption and instability of my mind. Therefore vouchsafe me thy mercy and grace, that being saved by thy protection, I may glorify thee.
@@ -55,7 +55,7 @@
 
 *Both now:* O thou who gavest peace to the world and salvation unto all, having given birth to the Divine Peace, O Virgin: through the fear and love of Christ the Savior, calm the warfare of the passions of my soul and body, O Pure One.
 
-*Tone 3, Ode 6. Heirmos:*
+*Tone 3, Ode 6. Irmos:*
 *The lowest abyss of sins has surrounded me, and my spirit fails; but stretching forth Thy lofty arm, O Master, save me, O Helmsman, even as Peter.*
 
 *Troparion 1:* In word and deed and action there is none that has lived wickedly upon earth as I; therefore do I ask for thy love of mankind, O Lady, that I may obtain mercy.
@@ -70,7 +70,7 @@
 *Sessional Hymn, Tone 3:*
 All my life have I passed in great slothfulness, O Most Pure One; and now have I drawn near unto the departure of my time, and am terrified of my foes, lest they tear my soul apart, O All-immaculate One, and cast me into the pit of perdition; but show compassion unto thy servant, O Virgin, and deliver me from their malice.
 
-*Tone 3, Ode 7. Heirmos:*
+*Tone 3, Ode 7. Irmos:*
 *As of old Thou didst bedew the three pious youths in the Chaldean flame with the bright fire of the Godhead, so also illumine us who cry aloud: Blessed art Thou, O God of our fathers.*
 
 *Troparion 1:* Defiled in body and soul, and wretched with unclean deeds, I pray thee, O pure and undefiled Mother of God, O Lady, trusting in thy mercy: show compassion on me, O Most Pure One.
@@ -86,7 +86,7 @@ All my life have I passed in great slothfulness, O Most Pure One; and now have I
 
 *Both now:* From the mire of passions, and the depth of afflictions, and worldly tribulations, draw us unto dispassion, O Pure One, and unto joyful gladness, O Blessed One, who cry: Thou alone art full of divine grace.
 
-*Tone 3, Ode 8. Heirmos:*
+*Tone 3, Ode 8. Irmos:*
 *The flame of material fire did the God-beholding youths subdue with the immaterial fire, and sang: Bless the Lord, all ye works of the Lord.*
 
 *Troparion 1:* The bitterness of pleasures having passed through all my bodily senses, foully defiles my soul and drags it into death; O Lady of the world, be my salvation.
@@ -97,7 +97,7 @@ All my life have I passed in great slothfulness, O Most Pure One; and now have I
 
 *Both now:* O thou who gavest birth to God and the Savior, pray Him, the Prince of Peace, to send peace swiftly to the world, that in peace we may glorify Him.
 
-*Tone 3, Ode 9. Heirmos:*
+*Tone 3, Ode 9. Irmos:*
 *Thee, the unburnt bush, and holy Virgin, Mother of the Light, and Theotokos, the hope of us all, do we magnify.*
 
 *Troparion 1:* Cleanse the defilement of the passionate thoughts of my mind, O Pure One, clothing me in the bright garment of dispassion.
@@ -152,7 +152,7 @@ All my life have I passed in great slothfulness, O Most Pure One; and now have I
 
 *Canon to the Holy, Glorious, and All-Praised Apostles.*
 *(A composition of Theophanes.)*
-*Tone 3, Ode 1. Heirmos:*
+*Tone 3, Ode 1. Irmos:*
 *He Who of old by His divine nodding gathered the waters together into one gathering, and divided the sea for the people of Israel: this is our God, and He is exceedingly glorified; to Him alone do we sing, for He has been glorified.*
 
 *Troparion 1:* Pillars of the Church, foundations of the faith, pious confirmations that strengthen all the faithful: come, let us call the holy Apostles blessed, that by their supplications we may be saved. (Twice)
@@ -168,7 +168,7 @@ All my life have I passed in great slothfulness, O Most Pure One; and now have I
 
 *Another Canon to the Holy and Great Wonderworker Nicholas.*
 *(A composition of Joseph.)*
-*Tone 3, Ode 1. Heirmos:*
+*Tone 3, Ode 1. Irmos:*
 *Let us sing unto the Lord, Who wrought marvelous wonders in the Red Sea; for He covered the adversaries with a flood, and saved Israel. To Him alone let us sing, for He has been glorified.*
 
 *Troparion 1:* The all-radiant, inextinguishable luminary, the pillar that is upon earth, who calls unto the divine harbor those who are ever drowned by the waves of this life: let us all honor Nicholas, and in love let us call him blessed.
@@ -180,7 +180,7 @@ All my life have I passed in great slothfulness, O Most Pure One; and now have I
 *Theotokion:* The divine ark that contained the Lawgiver, Who takes away all our iniquities for the sake of the ineffable abyss of His divine mercy: Mary the most pure, let us sing with one accord.
 
 *Canon of the Holy Apostles.*
-*Tone 3, Ode 3. Heirmos:*
+*Tone 3, Ode 3. Irmos:*
 *O Thou Who from nothingness broughtest all things into being, which are created by the Word and perfected by the Spirit: O Almighty Master, establish me in Thy love.*
 
 *Troparion 1:* Ye who have filled the ends of the world with divine teaching, fill my soul with virtuous deeds and good thoughts, O eyewitnesses of Christ. (Twice)
@@ -192,7 +192,7 @@ All my life have I passed in great slothfulness, O Most Pure One; and now have I
 *Theotokion:* O divine ladder which Jacob beheld, upon which God came down, lifting us up: earnestly pray with the Apostles that He have compassion on us.
 
 *Another Canon to Saint Nicholas.*
-*Tone 3, Ode 3. Heirmos:*
+*Tone 3, Ode 3. Irmos:*
 *O barren and childless soul, acquire glorious and well-favored...*
 
 === LEAF p338 ===
@@ -209,7 +209,7 @@ All my life have I passed in great slothfulness, O Most Pure One; and now have I
 *Theotokion:* The mind cannot comprehend the birthgiving beyond mind of thy marvelous Childbirth, O all-immaculate Parent of God! Therefore I pray thee: endow my mind with grace, that I may ever glorify thee.
 
 *Canon of the Holy Apostles.*
-*Tone 3, Ode 4. Heirmos:*
+*Tone 3, Ode 4. Irmos:*
 *Thou hast shown steadfast love toward us, O Lord; for Thou gavest Thine Only-begotten Son unto death for us. Therefore with thanksgiving we cry unto Thee: Glory to Thy power, O Lord.*
 
 *Troparion 1:* As lightning and as rays of the unwaning Sun, spreading forth Thine Apostles unto the ends of the world, O Word, having enlightened all, Thou didst drive away the darkness of godlessness. (Twice)
@@ -221,7 +221,7 @@ All my life have I passed in great slothfulness, O Most Pure One; and now have I
 *Theotokion:* O Word of God, Who wast born of the Virgin, the Handmaid of God! By her holy intercessions, and of Thy most wise Apostles, O Savior, deliver our souls from every besetting distress and every constraint.
 
 *Another Canon to Saint Nicholas.*
-*Tone 3, Ode 4. Heirmos:*
+*Tone 3, Ode 4. Irmos:*
 *Habakkuk foresaw the overshadowed mountain, even thy most pure womb, O Pure One; therefore he cried aloud: God shall come from Theman, and the Holy One from the mountain overshadowed and densely wooded.*
 
 === LEAF p339 ===
@@ -236,7 +236,7 @@ All my life have I passed in great slothfulness, O Most Pure One; and now have I
 *Theotokion:* The incarnate Word, through the exceeding greatness of His tender compassion, didst thou bear ineffably; pray Him, O Most Pure One, to deliver all from carnal passions and defilements, and from all constraints of this life.
 
 *Canon of the Holy Apostles.*
-*Tone 3, Ode 5. Heirmos:*
+*Tone 3, Ode 5. Irmos:*
 *Upon earth Thou, the Invisible One, didst appear, and willingly didst dwell among men, O Incomprehensible One; and rising early unto Thee, we hymn Thee, O Lover of mankind.*
 
 *Troparion 1:* Having become incarnate upon earth, Thou madest Thy Disciples as heavens declaring Thy glory, O Christ; for their sake, therefore, O Lord, have mercy on our souls. (Twice)
@@ -248,7 +248,7 @@ All my life have I passed in great slothfulness, O Most Pure One; and now have I
 *Theotokion:* Pray Him Who ineffably appeared upon earth with flesh from thy pure blood, O Pure One, as thy Son, ever to grant us cleansing.
 
 *Another Canon to Saint Nicholas.*
-*Tone 3, Ode 5. Heirmos:*
+*Tone 3, Ode 5. Irmos:*
 *With Thine unwaning light, O Christ God, illumine my humble soul, and guide me in Thy fear, for Thy commandments are light.*
 
 *Troparion 1:* Standing before the pure Light, and being ever enlightened by the rays that proceed thence, O father, ask for all cleansing and peace.
@@ -263,7 +263,7 @@ All my life have I passed in great slothfulness, O Most Pure One; and now have I
 *Theotokion:* As the only joy of the angels, O thou who art full of divine joy, fill my mourning mind, which is overwhelmed by slothfulness, with joy.
 
 *Canon of the Holy Apostles.*
-*Tone 3, Ode 6. Heirmos:*
+*Tone 3, Ode 6. Irmos:*
 *The lowest abyss of sins has surrounded me, and my spirit fails; but stretching forth Thy lofty arm, O Master, save me, O Helmsman, even as Peter.*
 
 *Troparion 1:* Having poured forth an abyss of spiritual wisdom, O choir of the Apostles, dry up the current of worldly philosophy, and water the congregations of the pious. (Twice)
@@ -275,7 +275,7 @@ All my life have I passed in great slothfulness, O Most Pure One; and now have I
 *Theotokion:* The assembly of Thine Apostles entreats Thee, O Christ, together with her that bore Thee: send down cleansing and peace unto Thy servants, as Lover of mankind and easily reconciled God.
 
 *Another Canon to Saint Nicholas.*
-*Tone 3, Ode 6. Heirmos:*
+*Tone 3, Ode 6. Irmos:*
 *The depth of passions has risen against me, and the tempest of contrary winds; but anticipating me, save me, O Savior, and deliver me from corruption, even as Thou didst save the Prophet from the sea monster.*
 
 *Troparion 1:* Having mortified thy members through abstinence, thou didst acquire an unaging life; make us also partakers thereof by thy prayers, O Wise One, through fleeing from evil sin.

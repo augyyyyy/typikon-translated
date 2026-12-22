@@ -13,7 +13,7 @@ Holy Unity, Trinity, one Godhead, and Trinity, Unity, O God, Tri-hypostatic Natu
 *Both now, Theotokion:*
 Receive Thy Mother, O Christ, in prayer, that by her intercessions Thou mayest grant peace unto the world, establish the scepters of kingdoms, and unite Thy Churches into one!
 
-*Ode 9. Heirmos: Him Who was revealed on the Mountain... Sing in full.*
+*Ode 9. Irmos: Him Who was revealed on the Mountain... Sing in full.*
 
 *It is truly meet. And a prostration to the ground. Trisagion. And after Our Father: Kontakion of the day: Lord, have mercy (40). Then: Lord of hosts, be with us. And the rest according to custom. And the Dismissal.*
 
@@ -27,7 +27,7 @@ Receive Thy Mother, O Christ, in prayer, that by her intercessions Thou mayest g
 
 *At the sixth hour of the night, the great semantron is struck.[^209] And having assembled, we chant Great Compline. The priest censes according to custom, and after the "Glory to God in the highest," we go forth into the narthex, and we chant the Stichera Idiomela of the feast, Tone 1. Glory, another: "Gabriel proclaimed." At the Aposticha, Stichera Idiomela of the feast (3), Tone 1, with their verses. Glory, another, the same tone: "Today is joy." At the blessing of the loaves: Troparion of the feast (3), and the reading of the feast.*
 
-*At Matins: At "God is the Lord," Troparion of the feast (3). And after the customary Kathismata, Sessional Hymns in the Triodion, and the reading of the day. After the 3rd Kathisma, Sessional Hymn of the feast, and the reading of the feast. Polyeleos and Sessional Hymn of the feast, and the reading of the feast. Songs of Ascent: 1st Antiphon of the 4th Tone. Prokeimenon: "Let every breath." Gospel of the feast. Psalm 50 with the Stichera of the feast. Canon of the feast with the Heirmos to 6; Katavasia of the feast, the Heirmos by both choirs together. Where there is the Two-Ode Canon in the Triodion, we chant the Canon of the feast with the Heirmos to 6, and the Two-Ode Canon to 8; and afterward the Heirmos in the Triodion, both choirs together. After Ode 3, Kontakion of the day and Ikos, and Sessional Hymn of the feast, and the reading of the feast. After Ode 6, Kontakion of the feast. At Ode 9, we do not chant "More honorable." Exapostilarion of the feast. Glory, of the day. Both now, of the feast. At the Praises, Stichera of the feast, Tone 1, to 4. Glory, Tone 2, of the day: "Slumbering in spiritual sloth." Both now, of the feast: "The mystery hidden from the ages." At the Aposticha, Stichera Idiomela of the day, with their verses. Glory, of the feast, Tone 8: "Let the heavens rejoice." Both now, of the day, Tone 6: "When Thou shalt come." Troparion of the feast. Litany, and 3 great prostrations. "Come, let us worship" (3). And the First Hour. At the First Hour, Troparion, and after "Our Father," Kontakion of the feast. At the end, 3 great prostrations with the prayer, and Dismissal, and the customary procession into the narthex.*
+*At Matins: At "God is the Lord," Troparion of the feast (3). And after the customary Kathismata, Sessional Hymns in the Triodion, and the reading of the day. After the 3rd Kathisma, Sessional Hymn of the feast, and the reading of the feast. Polyeleos and Sessional Hymn of the feast, and the reading of the feast. Songs of Ascent: 1st Antiphon of the 4th Tone. Prokeimenon: "Let every breath." Gospel of the feast. Psalm 50 with the Stichera of the feast. Canon of the feast with the Irmos to 6; Katavasia of the feast, the Irmos by both choirs together. Where there is the Two-Ode Canon in the Triodion, we chant the Canon of the feast with the Irmos to 6, and the Two-Ode Canon to 8; and afterward the Irmos in the Triodion, both choirs together. After Ode 3, Kontakion of the day and Ikos, and Sessional Hymn of the feast, and the reading of the feast. After Ode 6, Kontakion of the feast. At Ode 9, we do not chant "More honorable." Exapostilarion of the feast. Glory, of the day. Both now, of the feast. At the Praises, Stichera of the feast, Tone 1, to 4. Glory, Tone 2, of the day: "Slumbering in spiritual sloth." Both now, of the feast: "The mystery hidden from the ages." At the Aposticha, Stichera Idiomela of the day, with their verses. Glory, of the feast, Tone 8: "Let the heavens rejoice." Both now, of the day, Tone 6: "When Thou shalt come." Troparion of the feast. Litany, and 3 great prostrations. "Come, let us worship" (3). And the First Hour. At the First Hour, Troparion, and after "Our Father," Kontakion of the feast. At the end, 3 great prostrations with the prayer, and Dismissal, and the customary procession into the narthex.*
 
 *At the third hour of the day, the semantron is struck, and we make a procession outside the monastery. And having returned, we chant the Hours with the censer and the reading of the Four Gospels; and we say at the Hours the Troparion and Kontakion of the feast. At the Ninth Hour, without "It is meet" and without prostrations. The Beatitudes rapidly, without singing, and "Remember us," and the rest. Kontakion of the feast. "Lord, have mercy" (40), and 3 great prostrations. Then the prayer, and Dismissal.*
 
@@ -80,9 +80,9 @@ Bearing the victory of the blameless Master.[^216]
 
 *...unknown is the day and the hour of the end: even as through Joseph chastity is commended, and through the fig tree spiritual fruit is ever brought forth. For he that visibly performs one single and greater work, yet neglects the others, and especially almsgiving, enters not with Christ into eternal rest, but turns back put to shame. For nothing is more sorrowful and full of shame than virginity overcome by possessions! But O Bridegroom Christ, unite us with the wise virgins, and number us among Thine elect flock, and have mercy upon us, now and ever and unto ages of ages. Amen.*
 
-*Then the Two-Ode Canon, whose acrostic is: TRITITE (that is: On the Third Day). The composition of the Lord Cosmas.[^219] The Heirmos twice, and the troparia to 6. The final Heirmos, both choirs together. Tone 2.*
+*Then the Two-Ode Canon, whose acrostic is: TRITITE (that is: On the Third Day). The composition of the Lord Cosmas.[^219] The Irmos twice, and the troparia to 6. The final Irmos, both choirs together. Tone 2.*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The three venerable children, not submitting unto the tyrant's decree, when cast into the furnace confessed God, singing: "Bless the Lord, all ye works of the Lord!"[^220]
 
 *Troparion 1:*
@@ -96,9 +96,9 @@ As many as have received the talent from God, an equally powerful grace: by the 
 
 *We praise, we bless, and we worship the Lord, singing and exalting Him above all unto the ages.*
 
-*And again both choirs sing the Heirmos: The three venerable children...*
+*And again both choirs sing the Irmos: The three venerable children...*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thou who hast contained in thy womb the uncontainable God, and hast brought forth joy unto the world: we sing of thee, O All-Holy Virgin![^221]
 
 *Troparion 1:*
@@ -107,7 +107,7 @@ Unto the disciples the Good One said: "Watch! For in what hour the Lord shall co
 *Troparion 2:*
 At Thy second and dreadful coming, O Master, number me with the sheep on Thy right hand, overlooking the multitude of my transgressions!
 
-*And again instead of "It is truly meet," the Heirmos: Thou who hast contained in thy womb...*
+*And again instead of "It is truly meet," the Irmos: Thou who hast contained in thy womb...*
 
 *Exapostilarion, Tone 3 (thrice):*
 Thy bridal chamber do I see adorned, O my Savior, and I have no wedding garment that I may enter therein; enlighten the vesture of my soul, O Giver of light, and save me![^222]
@@ -220,7 +220,7 @@ It came to pass on that day, when Job's sons and his daughters were eating and d
 
 *At Compline we chant the Triode, the composition of Sir Andrew of Crete, Tone 2.*
 
-*Ode 2. Heirmos:*
+*Ode 2. Irmos:*
 Make my barren mind fruitful, O God, as a cultivator of good things and a planter of blessings, through Thy tender mercy![^230]
 
 *Troparion 1:*
@@ -257,7 +257,7 @@ The Ewe that bare Thee, the Shepherd and the Lamb, ever...
 *Sessional Hymn, Tone 1, Podoben: "The Angelic Choir" (Ли́къ А҆́гглскїй):*[^231]
 Behold, the deceitful council is truly gathered together, raging to condemn as a criminal the Lord Who sits on high as the Judge of all! Now Herod convens with Pilate; Annas together with Caiaphas question the One Longsuffering!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Unto Him Who prefigured thy virginity of old in the Bush unto Moses upon Mount Sinai: sing, all ye works of the Lord, and exalt Him above all unto the ages![^232]
 
 *Troparion 1:*
@@ -289,9 +289,9 @@ With the Father we glorify the Son and the Holy Spirit, the Holy Trinity in one 
 *Both now, Theotokion:*
 Through the prayers of Thy Most Pure Mother, O Christ, and of Thine Apostles, send down Thy mercies upon us richly, and grant Thy peace unto Thy people!
 
-*Then: We praise, we bless, and we worship the Lord... Heirmos: Unto Him Who prefigured thy virginity...*
+*Then: We praise, we bless, and we worship the Lord... Irmos: Unto Him Who prefigured thy virginity...*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Her who conceived in her womb according to the flesh beyond the laws of nature, the Word Who shone forth agelessly from the Father, the one Mother of God we faithfully magnify![^233]
 
 *Troparion 1:*
@@ -328,7 +328,7 @@ Unoriginate art Thou, O Father; uncreated, O Son; co-enthroned, O Spirit: one Tr
 *Both now, Theotokion:*
 O Mother of God, hope of those that ever honor thee: cease not praying Him that was born of thee, to deliver me from afflictions and all temptations!
 
-*Then the Heirmos: Her who conceived in her womb... And the rest as was indicated on folio 46 (see leaf p50).*
+*Then the Irmos: Her who conceived in her womb... And the rest as was indicated on folio 46 (see leaf p50).*
 
 ## Typikon for the Feast of the Annunciation on Great and Holy Wednesday[^235]
 
@@ -338,7 +338,7 @@ O Mother of God, hope of those that ever honor thee: cease not praying Him that 
 
 *At the sixth hour of the night, the bell is struck heavily, and the great iron semantron.[^236] And we chant Great Compline. The priest censes according to custom, and after "Glory to God in the highest," procession into the narthex, and we chant the Stichera of the feast. Glory, both now, of the feast, Tone 6: "Gabriel proclaimed." At the Aposticha, of the feast, Tone 1, with their verses. Glory, both now, of the feast, the same Tone: "Today is joy." At the blessing of the loaves: Troparion of the feast (3), and the reading of the feast.*
 
-*At Matins: At "God is the Lord," Troparion of the feast (3). And after the customary Kathismata, Sessional Hymns in the Triodion, and the reading of the day. After the 3rd Kathisma, Sessional Hymn of the feast, and the reading of the feast. Polyeleos, Sessional Hymn, and the reading of the feast. Songs of Ascent: 1st Antiphon of the 4th Tone. Prokeimenon: "Proclaim from day to day the salvation of our God." "Let every breath." Gospel of the feast. Psalm 50. Sticheron of the feast. Canon of the feast with the Heirmos to 14; Katavasia: the Heirmos by both choirs together. Where there is the Three-Ode Triode, we chant the Canon of the feast with the Heirmos to 6, and the Triode to 8; Katavasia: the Heirmos of the Triode by both choirs together. After Ode 3, Kontakion and Ikos of the day, Sessional Hymn and the reading of the feast: "Again joy." After Ode 6, Kontakion of the feast and Ikos. At Ode 9, we do not chant "More honorable." Exapostilarion of the feast. Glory, of the day. Both now, of the feast. At the Praises, Stichera of the feast to 4. Glory, of the day, Tone 6: "Today Christ comes." Both now, of the feast, Tone 6: "The mystery hidden from the ages." At the Aposticha, Stichera Idiomela of the day, with their customary verses: "We were filled," verse 6; and "Let the brightness": Glory, of the feast, Tone 8: "Let the heavens rejoice." Both now, of the day, the same Tone: "Lord, the woman fallen into many sins." And the rest as written before (see fols. 31 and 47)[^236].*
+*At Matins: At "God is the Lord," Troparion of the feast (3). And after the customary Kathismata, Sessional Hymns in the Triodion, and the reading of the day. After the 3rd Kathisma, Sessional Hymn of the feast, and the reading of the feast. Polyeleos, Sessional Hymn, and the reading of the feast. Songs of Ascent: 1st Antiphon of the 4th Tone. Prokeimenon: "Proclaim from day to day the salvation of our God." "Let every breath." Gospel of the feast. Psalm 50. Sticheron of the feast. Canon of the feast with the Irmos to 14; Katavasia: the Irmos by both choirs together. Where there is the Three-Ode Triode, we chant the Canon of the feast with the Irmos to 6, and the Triode to 8; Katavasia: the Irmos of the Triode by both choirs together. After Ode 3, Kontakion and Ikos of the day, Sessional Hymn and the reading of the feast: "Again joy." After Ode 6, Kontakion of the feast and Ikos. At Ode 9, we do not chant "More honorable." Exapostilarion of the feast. Glory, of the day. Both now, of the feast. At the Praises, Stichera of the feast to 4. Glory, of the day, Tone 6: "Today Christ comes." Both now, of the feast, Tone 6: "The mystery hidden from the ages." At the Aposticha, Stichera Idiomela of the day, with their customary verses: "We were filled," verse 6; and "Let the brightness": Glory, of the feast, Tone 8: "Let the heavens rejoice." Both now, of the day, the same Tone: "Lord, the woman fallen into many sins." And the rest as written before (see fols. 31 and 47)[^236].*
 
 *At the third hour of the day, the semantron is struck, and we make a procession outside the monastery, and having returned we chant the Hours with their Kathismata, and the reading of the Four Gospels. At the Hours, Troparion and Kontakion, and the reading of the feast. Likewise also the Ninth Hour, at which we say the Beatitudes, and "Remember us," with "Lord, have mercy," rapidly without singing; after "Our Father," Kontakion of the feast, "Lord, have mercy" (40), and 3 great prostrations, and the Prayer: "O Master, Lord Jesus Christ our God, Who art longsuffering..." Then the Priest: "Wisdom." Little "It is truly meet," Glory, both now, and Dismissal. And the mutual forgiveness to the ground (see below, fol. 93)[^236]. And resting, the Priest recites the Commemoration Book (*Pomiannyk*); then each one receives forgiveness from the other.*
 

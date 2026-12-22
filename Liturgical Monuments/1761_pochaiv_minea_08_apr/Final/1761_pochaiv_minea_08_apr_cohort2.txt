@@ -1,7 +1,7 @@
 === LEAF p11 === (Fol. 5r)
 Thee Who art higher than the Cherubim and Seraphim do we hymn, O all-undefiled one; for the Master before Whom all things tremble, thou didst bear in the flesh in thine arms.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Why hast Thou cast me away from Thy face, O Never-setting Light, and an alien darkness hath covered me, the wretched one? But turn me back, and direct my paths toward the light of Thy commandments, I pray Thee.
 
@@ -17,7 +17,7 @@ Having valiantly endured the assaults and wounds of the invisible enemies, thou 
 
 Having thee as a haven, a wall, and a firm support, and as our protectress, and an unashamed entrance unto the Kingdom: we pray that we may not fall away from our hope, by thy maternal supplications, O all-undefiled one.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou hear me, O God of my salvation.
 
@@ -40,7 +40,7 @@ Truly thou didst conceive the Divine Word in thy womb, and didst supernaturally 
 
 Having forsaken the turmoil of life, and having quietly lived out all thy life in wisdom, thou didst pass over unto God, O wonderworker, our father, venerable Titus.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Children who came from Judea in Babylon of old, by faith in the Trinity trampled down the flame of the furnace, singing: Blessed art Thou, O God of our fathers!
 
@@ -58,7 +58,7 @@ Bearing the wounds of the Master upon thy body, O father, do thou also heal me w
 
 Beyond nature and word thou didst bear the Master of all in thy womb, and thou dost nourish from thy breasts Him Who prepares a table in due season for all: Whom do thou earnestly pray for us, O pure one.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The King of heaven, Whom the angelic hosts hymn: praise and supremely exalt Him unto all ages!
 
@@ -77,7 +77,7 @@ Clothed in sacred vesture and offering unbloody sacrifices, thou didst offer thy
 Having conceived in thy womb Him Who was before thee, O Mother of God, pure Virgin, thou didst ineffably bear God and King.
 
 === LEAF p13 === (Fol. 6r)
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Let us, O people, gloriously honor the pure Mother of God, who received the fire of the Godhead in her womb unconsumed; with hymns let us magnify her.
 
@@ -116,7 +116,7 @@ Thou didst contain the uncontainable God strangely, roomily without confinement 
 When the undefiled ewe-lamb beheld her Lamb willingly drawn to the slaughter as a man, weeping she said: Dost Thou now make me childless who bore Thee, O Christ? What is this that Thou hast done, O Deliverer of all? Yet do I hymn and glorify Thine utter goodness that is beyond mind and word, O Lover of mankind.
 
 *Canon, whose acrostic, without the Theotokia, is: Thy life, all-radiant with purity, O father.*[^12] *Tone 2.*  
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 The supremely armed power of old laid low the entire army of Pharaoh in the deep; and the incarnate Word destroyed all-malicious sin, the most glorious Lord, for gloriously hath He been glorified.
 
@@ -137,7 +137,7 @@ Having blossomed with chastity and purity, O blessed one, thou wast elevated to 
 
 Thou wast shown forth as higher than every visible and invisible creation, O pure Ever-Virgin; for thou didst bear the Creator, as He was pleased to be incarnate in thy womb: Whom do thou pray with boldness, to save those who hymn thee.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 The wilderness hath blossomed like a lily, O Lord: the barren church of the Gentiles, by Thy coming, wherein my heart is established.
 
@@ -167,7 +167,7 @@ As the all-undefiled one who didst bear the pre-eternal God, unceasingly pray Hi
 
 As the all-blameless Mother of Christ God, a sword pierced through thy most holy soul when thou didst behold thy Son and God willingly crucified; Whom do thou not cease to pray, O blessed one, to grant us forgiveness of transgressions.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Thou hast come from the Virgin, not an envoy nor an Angel, but Thyself incarnate, O Lord, and hast saved me, the whole man...
 
@@ -188,7 +188,7 @@ Thou didst clearly refute the doctrines of soul-destroying heresy, O God-wise on
 
 As a boast, as the dominion and firm foundation of the world, as a tranquil haven, and as the cause of joy, do we glorify thee, O all-pure one, all of us adorning ourselves in thy glory.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Thou hast become a Mediator between God and men, O Christ God; for through Thee, O Master, we have access from the night of ignorance unto Thy Father, the Prince of Light.
 
@@ -204,7 +204,7 @@ Thou hast now become a partaker of the ineffable sweetness of paradise; for thou
 
 Remembering thy generations, we now call thee blessed; for through thee, O all-blameless one, have we truly received ineffable blessedness and unending life.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Wallowing in the abyss of sin, I call upon the unsearchable abyss of Thy tender mercy: lead me up from corruption, O God!
 
@@ -225,7 +225,7 @@ Now I flee unto thee, O all-pure one; save me by thy supplications and preserve 
 
 Having acquired a heavenly mind and life, thou shinest brightly like the sun with the radiance of deeds, enlightening those who are in worldly darkness, O father Nicetas; and leading all unto God, pray unceasingly for us all.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The God-opposing command of the lawless tyrant raised a high flame; but Christ spread out spiritual dew for the pious Children, He Who is blessed and supremely glorified.
 
@@ -241,7 +241,7 @@ Invigorated by the strength of the Comforter, thou didst escape the demonic host
 
 Thou wast a sacred temple of Him Who created all things by His will, O Virgin; for thou didst contain Him Who is uncontainable by all, Who renews the world; therefore we proclaim thee as the Mother of God.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The fiery furnace in Babylon of old divided its action by divine command, consuming the Chaldeans, but bedewing the faithful who sang: Bless the Lord, all ye works of the Lord!
 
@@ -260,7 +260,7 @@ From on high dost thou now look down upon us, O father, standing before thy Mast
 
 Thou didst conceive without seed Him Who is inseparable from the Father, Who dwelt in thy womb in God-manly manner, and didst ineffably give birth, O all-pure Mother of God; therefore we know thee as the salvation of us all.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 The Son of the unoriginate Begetter, God and Lord, incarnate of the Virgin hath appeared unto us, to enlighten the darkened, to gather the dispersed; therefore the all-hymned Mother of God do we magnify.
 
@@ -308,7 +308,7 @@ As thou art the help of helpless men, as thou art the hope of all the hopeless, 
 Standing by the Cross of thy Son and God, and beholding His long-suffering, weeping the pure Mother said: Woe is me, O sweetest Child! What are these things that Thou sufferest unjustly, O Word of God? Even that Thou mightest save mankind.
 
 *Canon of Saint Joseph, Tone 2.*  
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Come, ye peoples, let us sing a hymn unto Christ God, Who divided the sea and guided the people whom He led forth from the bondage of Egypt; for He hath been glorified.
 
@@ -324,7 +324,7 @@ Having dedicated thyself from infancy unto Christ, O Joseph, thou didst live asc
 
 The divine word of the Prophets of old proclaimed thee as the gate of God and as the holy mountain, O Virgin Mother of God, adornment of the divine passion-bearers.
 
-*Canon of Saint George, whose acrostic is: I fervently sing thy sufferings, O father.*[^16] *Tone 2. Same Heirmos.*  
+*Canon of Saint George, whose acrostic is: I fervently sing thy sufferings, O father.*[^16] *Tone 2. Same Irmos.*  
 *Ode 1. Troparia:*
 
 Enlightened by the thrice-radiant God-originate brightness, O venerable one, thou didst forsake the world and the mists of passions, and wast adorned with a most radiant life, O father.
@@ -337,6 +337,6 @@ Visibly directed by God, O blessed one, and enriched with the grace of adoption,
 
 Enriched by thy firm support and protection, confessing thee as the Mother of God, O all-pure one: from the tempest of life are we saved, O all-undefiled Virgin.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who hymn Thee.

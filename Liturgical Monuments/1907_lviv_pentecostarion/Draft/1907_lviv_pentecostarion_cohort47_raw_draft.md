@@ -30,12 +30,12 @@ Co-unoriginate with the Father and the Spirit, Who art clothed with light as wit
 === LEAF p462 ===
 *Having beheld the Resurrection of Christ... Psalm 50.*[^1456]
 
-*Three Canons: of Pascha without Theotokia with the heirmos to 6, and of the Blind Man to 4.*  
+*Three Canons: of Pascha without Theotokia with the irmos to 6, and of the Blind Man to 4.*  
 *And of the Forefeast of the Ascension, to 4.*
 
 *Canon of the Forefeast of the Ascension, whose acrostic is according to the alphabet.*[^1457]
 
-*Tone 5. Ode 1. Heirmos:*  
+*Tone 5. Ode 1. Irmos:*  
 The steed and the rider hath Christ overthrown in the Red Sea, crushing wars with a high arm; but Israel hath He saved, singing a song of victory.[^1458]
 
 *Troparion [A]:*  
@@ -51,7 +51,7 @@ The earth mystically rejoices, and the heavens are filled with gladness, at the 
 *Katavasia:*  
 *Unto God the Savior: seek in the Ascension.*[^1462]
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 O Thou Who didst establish the earth upon nothing by Thy command, and didst suspend its weight hanging without support: establish Thine unshakeable Church upon the immovable rock of Thy commandments, O Christ, Who alone art good and the Lover of mankind![^1463]
 
 *Troparion [D]:*  
@@ -77,7 +77,7 @@ Thou didst give eyes, O Christ, unto him who was born from the womb without eyes
 *Glory to the Father, and to the Son, and to the Holy Spirit, both now and for ever and unto ages of ages. Amen. Podoben (Подо́бенъ):*  
 Thou wast born, as Thou Thyself didst will, O my Savior; and Thou didst appear again, as Thou Thyself didst choose; and Thou didst suffer as a man, yet as God Thou didst rise; unto the heavens with glory Thou didst ascend, and didst lift up human nature, and adorn it with glory.[^1470]
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 Perceiving Thy divine condescension, Habakkuk cried with trembling unto Thee: For the salvation of Thy people art Thou come to save Thine anointed![^1471]
 
 *Troparion [H]:*  
@@ -95,7 +95,7 @@ Let us clap our hands: the Lord, having risen from the dead, went up into the he
 *Katavasia:*  
 *I heard the report of the power of the Cross...*[^1476]
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 O Thou Who clothest Thyself with light as with a garment, rising early unto Thee I cry: Enlighten my soul that is darkened, O Christ, as the only Compassionate One![^1477]
 
 *Troparion [L]:*  
@@ -112,7 +112,7 @@ Having fulfilled the foretellings and proclamations of the Law, O Christ, uttere
 *Katavasia:*  
 *Rising early we cry unto Thee...*[^1481]
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Raging with a soul-corrupting tempest, O Master Christ, pacify the sea of passions, and lead me up from corruption, as the Compassionate One![^1482]
 
 *Troparion [X]:*  
@@ -131,7 +131,7 @@ Let every tongue cry aloud today: In jubilation Christ is gone up, and with the 
 *Kontakion of Pascha: "Though Thou didst descend into the grave..." And the Ikos (see fol. 16).*[^1487]  
 *Synaxarion of the Menaion.*
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The supremely exalted Lord of the fathers quenched the flame, and sprinkled the youths with dew, as they sang in unison: Blessed art Thou, O God![^1488]
 
 *Troparion [R]:*  
@@ -149,7 +149,7 @@ With hymns we harmoniously glorify Thy Crucifixion, O Christ, and Thy Rising, ra
 *Katavasia:*  
 *In the fiery furnace...*[^1493]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Unto Thee, the Fashioner of all, the youths in the furnace, weaving a world-wide choir, sang: All ye works, hymn the Lord, and supremely exalt Him unto all ages![^1494]
 
 *Troparion [Ph]:*  
@@ -172,7 +172,7 @@ Having risen from the tomb, Thou didst appear unto the Disciples, and didst lead
 
 *We do not sing the Magnificat ("More honorable than the Cherubim..."), but we sing the refrains of Pascha.*[^1500]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Rejoice, O Isaiah! The Virgin hath conceived in the womb, and brought forth a Son, Emmanuel, God and Man; Dayspring is His name: Whom magnifying, we call the Virgin blessed.[^1501]
 
 *Troparion:*  

@@ -1,7 +1,7 @@
 === LEAF p91 ===
 *Troparion:* ...giving birth, O most pure one, delivering ancient Adam from the curse; and through thee have we come to know the one God in three Hypostases.[^102]
 
-*Ode 3. Heirmos: Not in wisdom...*
+*Ode 3. Irmos: Not in wisdom...*
 
 *Troparion:* Power from on high Thou hast sent unto Thy disciples of old, as Thou didst send from the Father the Comforter, O Christ: it showed forth as one Thy three-sun essence.
 
@@ -17,7 +17,7 @@ By a single nod and by the most pure counsel of Thy Father and of the Spirit, Th
 
 *Glory... Both now... Theotokion:* All-hymned, unwedded Mother of Christ God, we glorify thy childbearing, O only merciful one, whereby we have been delivered from the deception of idols and from every calamity, O Sovereign Lady: therefore in faith we cry aloud unto thee: Have mercy on thy flock, O all-hymned one!
 
-*Ode 4. Heirmos: Sitting in...*
+*Ode 4. Irmos: Sitting in...*
 
 *Troparion:* The supersubstantial Trinity in the unity of Godhead and supreme dominion, with the seraphim...
 
@@ -30,7 +30,7 @@ By a single nod and by the most pure counsel of Thy Father and of the Spirit, Th
 
 *Theotokion:* Appearing in ancient times under types, He announced beforehand the Word incarnate from thee, O Virgin; and in the last times He appeared unto men, truly revealing the one Principle in three Hypostases!
 
-*Ode 5. Heirmos: All things were amazed...*
+*Ode 5. Irmos: All things were amazed...*
 
 *Troparion:* Having understood by faith the all-operative Godhead, we sing of the one impassible essence, in three life-originating and united Hypostases: the Father, the Son, and the Holy Spirit, the co-eternal Nature!
 
@@ -43,7 +43,7 @@ By a single nod and by the most pure counsel of Thy Father and of the Spirit, Th
 === LEAF p93 ===
 ...in the image of divine knowledge, and becoming man, He revealed the one Principle in three Persons.[^104]
 
-*Ode 6. Heirmos: Cried aloud...*
+*Ode 6. Irmos: Cried aloud...*
 
 *Troparion:* Manifestly the Father is revealed as resting, and the Spirit seen in Christ when He was baptized; therefore do we glorify the one Principle of the Trinity!
 
@@ -59,7 +59,7 @@ Incomprehensible God and unapproachable, one God by nature: O Father, Son, and H
 
 *Ikos:* Despise us not, O all-hymned Virgin: with thanksgiving we sing of thee from our heart; make us, thy servants, worthy of thy mercies, who cry aloud and say: O Most Holy Mother of God and Virgin, anticipate and deliver us from enemies visible and invisible, and from every dire threat, for thou art our protection!
 
-*Ode 7. Heirmos: In the furnace the Abrahamite [children]...*
+*Ode 7. Irmos: In the furnace the Abrahamite [children]...*
 
 *Troparion:* Imitating upon earth the ranks of heaven, the intelligent powers and the radiance of glory...
 
@@ -72,7 +72,7 @@ Incomprehensible God and unapproachable, one God by nature: O Father, Son, and H
 
 *Theotokion:* Thou hast appeared as the east of the noetic Sun, Who appeared bodily, and thou enlightenest all, O Mother of God, Ever-Blessed Virgin!
 
-*Ode 8. Heirmos: The Children...*
+*Ode 8. Irmos: The Children...*
 
 *Troparion:* O Light, single in principle and three-radiant, Unoriginate Essence, Incomprehensible Beauty: dwell within us, and show us forth as light-bearing temples of Thy Godhead, who cry: Bless the Lord, all ye works!
 
@@ -85,7 +85,7 @@ Incomprehensible God and unapproachable, one God by nature: O Father, Son, and H
 === LEAF p95 ===
 ...and rejoicing of Martyrs![^106]
 
-*Ode 9. Heirmos: Let every earthborn mortal...*
+*Ode 9. Irmos: Let every earthborn mortal...*
 
 *Troparion:* Now do I lift up my heart and mind, and the vows of soul and body, unto Thee, my Creator and Deliverer, O only Unoriginate and Three-Radiant One: give ear and save me, Thy servant, from all temptations and afflictions!
 
@@ -147,7 +147,7 @@ Joseph marveled, seeing that which was beyond nature; he considered in his mind 
 *Verse: Which we have heard with our ears...*  
 *Let every breath [praise the Lord]... The Evangelical Resurrection [Gospel]. Having beheld the Resurrection of Christ... Psalm 50: Have mercy on me, O God...*
 
-*Resurrection Canon, Tone 4. Ode 1. Heirmos:*
+*Resurrection Canon, Tone 4. Ode 1. Irmos:*
 
 Having traversed the deep of the Red Sea with dry feet, ancient Israel of old vanquished the might of Amalek in the wilderness through the hands of Moses stretched out in the form of a cross.
 
@@ -160,7 +160,7 @@ Having traversed the deep of the Red Sea with dry feet, ancient Israel of old va
 
 *Theotokion:* Without seed by the Holy Spirit, by the Father's will, thou didst conceive the Son of God, and in the flesh didst give birth unto Him Who from the Father is without mother, and for our sake from thee without father!
 
-*Another Canon to the Cross. Heirmos: I shall open my mouth...*
+*Another Canon to the Cross. Irmos: I shall open my mouth...*
 
 *Troparion:* Healing the ruin of mankind, renewed by divine Blood, and crushing by might him that had crushed Thy creation of old...
 
@@ -168,7 +168,7 @@ Having traversed the deep of the Red Sea with dry feet, ancient Israel of old va
 
 *Theotokion:* Higher in beauty than the heavenly hosts, the living temple of God was thine, O Virgin, who didst bear in thy womb our God, the most pure mountain!
 
-*Another Canon to the Most Holy Mother of God. Heirmos: Three staths...*
+*Another Canon to the Most Holy Mother of God. Irmos: Three staths...*
 
 *Troparion:* The peoples trembled, the nations were troubled, and mighty kingdoms bowed down, O holy one, from the fear of thy childbearing; God the King came, overthrowing the tyrant, and delivered the world from corruption!
 
@@ -179,7 +179,7 @@ Having traversed the deep of the Red Sea with dry feet, ancient Israel of old va
 === LEAF p99 ===
 ...unto Whom let us sing aloud, unto our God, for He has been glorified![^110]
 
-*Ode 3. Heirmos: Thy Church rejoices in Thee, O Christ, crying: Thou art my strength, O Lord, my refuge and my firm foundation!*
+*Ode 3. Irmos: Thy Church rejoices in Thee, O Christ, crying: Thou art my strength, O Lord, my refuge and my firm foundation!*
 
 *Troparion:* The Tree of life, the noetic true Vine, hangs upon the Cross, gushing forth incorruption unto all!
 
@@ -187,7 +187,7 @@ Having traversed the deep of the Red Sea with dry feet, ancient Israel of old va
 
 *Theotokion:* Thou alone on earth wast shown forth as the mediatress of supernatural blessings, O Mother of God: therefore with joy do we cry unto thee!
 
-*Another Canon to the Cross. Heirmos: Thy singers...*
+*Another Canon to the Cross. Irmos: Thy singers...*
 
 *Troparion:* Filled with serpentine venom, the jaws struck against Thee, O Savior; and the Creator and Master of all with nails crushed his hand, for there is none holy besides Thee, O Lord!
 
@@ -195,7 +195,7 @@ Having traversed the deep of the Red Sea with dry feet, ancient Israel of old va
 
 *Theotokion:* Thou wast shown forth as the untilled field, giving birth to the living Ear of wheat, becoming the mediatress of immortality unto all that partake of the Holy One Who holily rests in the holy place!
 
-*Another Canon to the Mother of God. Heirmos: Descending from on high...*
+*Another Canon to the Mother of God. Irmos: Descending from on high...*
 
 *Troparion:* The earthly nature is cleansed, having conversed with the unbearable divine Fire, as in resurrection, O most pure Virgin, unto Him Who preserved unharmed from thee the unbaked Bread!
 
@@ -206,7 +206,7 @@ Having traversed the deep of the Red Sea with dry feet, ancient Israel of old va
 
 *Troparion:* Marveled at beyond mind, they cannot comprehend thy childbearing, O Virgin; for in thy womb, O pure one, thou didst conceive the Word, the Fore-First, Who established every word!
 
-*Ode 4. Heirmos: Seeing Thee lifted up upon the Cross, the Sun of righteousness, the Church stood in her station, crying worthily: Glory to Thy power!*
+*Ode 4. Irmos: Seeing Thee lifted up upon the Cross, the Sun of righteousness, the Church stood in her station, crying worthily: Glory to Thy power!*
 
 *Troparion:* Thou didst come healing by Thy Passion; on the Cross Thou dost suffer in Thy most pure flesh, in which Thou wast willingly clothed: therefore we cry aloud unto Thee: Glory to Thy power!
 
@@ -214,7 +214,7 @@ Having traversed the deep of the Red Sea with dry feet, ancient Israel of old va
 
 *Theotokion:* Unwedded didst thou give birth, O Virgin, and after childbearing wast preserved; therefore unceasingly with joy, O Sovereign Lady, in uncondemned faith we cry unto thee!
 
-*Another Canon to the Cross. Heirmos: Unto the untraceable divine counsel...*
+*Another Canon to the Cross. Irmos: Unto the untraceable divine counsel...*
 
 *Troparion:* Israel that received the law understood Thee not, God Who gavest the law; transgressing the law, they nailed Thee to the Cross as lawless, unworthy of the Lawgiver!
 
@@ -222,6 +222,6 @@ Having traversed the deep of the Red Sea with dry feet, ancient Israel of old va
 
 *Theotokion:* Thee, Ever-Virgin, truly the only Mother of God do we glorify, whom the seer Moses beheld prefigured, the unburnt bush that cleaved unto the fire, O most pure one!
 
-*Another Canon to the Mother of God. Heirmos: Sitting in [glory]...*
+*Another Canon to the Mother of God. Irmos: Sitting in [glory]...*
 
 *Troparion:* He lived with men, the Invisible becoming visible, in the likeness of the Son...

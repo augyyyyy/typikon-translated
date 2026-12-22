@@ -13,11 +13,11 @@
 *Tone 5, Podoben: "The Word co-unoriginate" (Собезнача́лное Сло́во):*[^601]
 *Theotokion:* Divine flower that sprouted from the root, Ark, and Lampstand, and all-golden Jar, Holy Table bearing the Bread of Life: as Thy Son and God, implore Him together with the holy Forerunner, that He may show compassion and save those who confess thee as the Mother of God!
 
-*And we sing from the Octoechos: both Canons, with the Heirmos, on 10; and from the Menaion of the Saint, on 4. But when the Triodion has a Triode, then the Octoechos is omitted, and we sing from the Menaion with the Heirmos on 6, and from the Triodion the Triode on 8. And do thus every day throughout the entire Holy Forty Days.*[^602]
+*And we sing from the Octoechos: both Canons, with the Irmos, on 10; and from the Menaion of the Saint, on 4. But when the Triodion has a Triode, then the Octoechos is omitted, and we sing from the Menaion with the Irmos on 6, and from the Triodion the Triode on 8. And do thus every day throughout the entire Holy Forty Days.*[^602]
 
 *Triode. Ode 2, Tone 2.*
 *And the Second Canticle of the Psalter is chanted.*[^603]
-*Ode 2. Heirmos:* See, see that I am God, Who saved the people of Israel in the sea, and fed them in the wilderness, and gushed forth water from the rock for mankind, that bearing him who fell into corruption of old, I may draw him to Myself, through Ineffable mercy! (Deut. 32:39; Exod. 14:21–31; 16:4–36; 17:6)
+*Ode 2. Irmos:* See, see that I am God, Who saved the people of Israel in the sea, and fed them in the wilderness, and gushed forth water from the rock for mankind, that bearing him who fell into corruption of old, I may draw him to Myself, through Ineffable mercy! (Deut. 32:39; Exod. 14:21–31; 16:4–36; 17:6)
 
 *Troparion 1:* Be sober, be watchful, sigh, weep, cast off by fasting the whole burden of sin, O soul; by fervent...
 
@@ -31,7 +31,7 @@
 
 *Theotokion:* O unplowed land, that didst bring forth the Nourisher of all, Who opens His hand and satisfies every living thing with His good pleasure: by divine power strengthen with the Bread of Life our hearts that are weakened through satiety of our grievous sins! (Ps. 103:28; 144:16)
 
-*Another Heirmos, Tone 5: "See, see."*[^605]
+*Another Irmos, Tone 5: "See, see."*[^605]
 *Troparion 1:* Come, let us enter into the chamber of the soul, offering prayers unto the Lord and crying aloud: "Our Father Who art in the Heavens, release and remit our debts, as Thou alone art merciful!" (Matt. 6:6, 9–12)
 
 *Troparion 2:* Showing forth the joy of our soul in the Fast, let us not grieve at the changing of these longed-for days, for the corrections of piety have blossomed forth for us! (Matt. 6:16–18)
@@ -49,9 +49,9 @@
 *Glory to Thee, our God, glory to Thee.*
 *Troparion 4:* Who quenched the fire? Who shut the mouths of the beasts? The Fast: which delivered the Youths from the furnace, and the Prophet Daniel from being devoured by lions; let us also embrace it, brethren! (Dan. 3:19–27; 6:16–23)
 
-*Heirmos:* See, see that I am God, Who was clothed in flesh of My own free will, that I might save Adam, who fell through deceit by transgression through the serpent!
+*Irmos:* See, see that I am God, Who was clothed in flesh of My own free will, that I might save Adam, who fell through deceit by transgression through the serpent!
 
-*Ode 8. Heirmos: "In the bush to Moses."*[^606]
+*Ode 8. Irmos: "In the bush to Moses."*[^606]
 *Troparion 1:* Cast off, O soul, the sleep of grievous sloth, and watch zealously unto the divine commandments; the Bridegroom bearing lamps draws near, make haste to meet Him! (Matt. 25:1–13)
 
 *Troparion 2:* Grievously wounded by the weapon of pleasures, heal me, O Word, by the remedy of Thy bountiful loving-kindness, that I may thankfully glorify Thee unto the ages!
@@ -60,7 +60,7 @@
 
 *Theotokion:* O pure Mother of God, heal the festering sores of my soul, the passions of my heart, and the perversion of my mind, as thou alone art the helper of sinners, and the rampart of the afflicted!
 
-*Another Heirmos, Tone 5: "The Creator of creation."*[^607]
+*Another Irmos, Tone 5: "The Creator of creation."*[^607]
 *Troparion 1:* Having winged our souls with abstinence, let us all offer acceptable prayers to Heaven unto the Lord!
 
 *Troparion 2:* Having received the spirit of compunction, let us weep for the liberation of our souls, singing praises unto Christ unto the ages!
@@ -77,10 +77,10 @@
 *Glory to Thee, our God, glory to Thee.*
 *Troparion 4:* Having spurned the rich man's indulgence, let us fast with poor Lazarus, that Abraham's bosom may warm us also! (Luke 16:19–31)[^608]
 
-*We praise, we bless, and we worship the Lord. Heirmos:*
-*Heirmos:* The Creator of creation, before Whom the Angels tremble, hymn, O ye peoples, and exalt Him unto all ages!
+*We praise, we bless, and we worship the Lord. Irmos:*
+*Irmos:* The Creator of creation, before Whom the Angels tremble, hymn, O ye peoples, and exalt Him unto all ages!
 
-*Ode 9. Heirmos: "Who of the earthborn hath heard?"*[^609]
+*Ode 9. Irmos: "Who of the earthborn hath heard?"*[^609]
 *Troparion 1:* Who of the earthborn, having stumbled thus, hath ever so provoked God to anger? Who hath so followed the impulse of malice, and continued in sin, as I, wretched one? But O God, Who desirest mercy, do Thou have compassion on me!
 
 *Troparion 2:* Ye Powers of godlike Angels, entreat the approachable God to save a soul swimming in the abyss of worldly pleasures, tossed by the tempestuous surges of the passions, and imperiled by the assaults of adversary spirits!
@@ -89,7 +89,7 @@
 
 *Theotokion:* Who can utter the praises worthy of thee, who beyond understanding didst bear the praised Master and Lord, O Pure One, Whom the angelic ranks glorify? Implore Him, therefore, for the people who have sinned, O unwedded Virgin!
 
-*Another Heirmos, Tone 5: "Rejoice, O Isaiah."*[^610]
+*Another Irmos, Tone 5: "Rejoice, O Isaiah."*[^610]
 *Troparion 1:* An acceptable time, the day of salvation: let us offer... (2 Cor. 6:2; Isa. 49:8)
 
 === LEAF p225 ===
@@ -107,7 +107,7 @@
 *Glory to Thee, our God, glory to Thee.*
 *Troparion 4:* Having joined ourselves through fasting to the mountain of prayer, let us also with a pure heart behold God, receiving inwardly the tablets of the commandments, even as Moses, being illuminated with glory by the countenance of His love! (Exod. 24:12–18; 34:28–35; Matt. 5:8)
 
-*Heirmos:* Rejoice, O Isaiah! A Virgin hath conceived in the womb, and brought forth a Son, Emmanuel, both God and Man; Dayspring is His name: Whom magnifying, we call thee blessed, O Virgin! (Isa. 7:14; 9:6; Zech. 6:12; Luke 1:78)
+*Irmos:* Rejoice, O Isaiah! A Virgin hath conceived in the womb, and brought forth a Son, Emmanuel, both God and Man; Dayspring is His name: Whom magnifying, we call thee blessed, O Virgin! (Isa. 7:14; 9:6; Zech. 6:12; Luke 1:78)
 
 *Then the Photagogicon.*[^611]
 *At the Aposticha: Stichera, Tone 3.*

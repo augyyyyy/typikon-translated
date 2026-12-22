@@ -89,7 +89,7 @@ All is of the Saint, only **"Both now..."**, of the Feast, at **"Lord, I have cr
 **At Great Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*) (according to the Typikon, the 1st Antiphon).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 8 Stichera: 4 of the Feast, and 4 of the Saint; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
-3. After the daily Prokimenon, 6 Readings: 3 of the Feast, and 3 of the Saint.
+3. After the daily Prokeimenon, 6 Readings: 3 of the Feast, and 3 of the Saint.
 4. At the Litiya, Stichera of the Saint, only **"Both now..."**, of the Feast[^432].
 5. Aposticha of the Feast, only the Doxastikon of the Saint.
 6. At the Blessing of Loaves, Troparion of the Feast twice, and of the Saint once.
@@ -101,7 +101,7 @@ All is of the Saint, only **"Both now..."**, of the Feast, at **"Lord, I have cr
 
 === LEAF p326 ===
 
-2. 3 Canons for 14: first of the Feast for 6, of the Saint for 4, and second of the Feast for 4. Katavasia: the Heirmos of the last Canon. After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Saint; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode we do not sing **"More honorable than the Cherubim"** (*Честнѣйшую*)[^434]; after the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
+2. 3 Canons for 14: first of the Feast for 6, of the Saint for 4, and second of the Feast for 4. Katavasia: the Irmos of the last Canon. After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Saint; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode we do not sing **"More honorable than the Cherubim"** (*Честнѣйшую*)[^434]; after the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
 3. At the Praises, 6 Stichera: 3 of the Feast, and 3 of the Saint; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
 4. After the Great Doxology, Troparion of the Saint; **"Glory... Both now..."**, of the Feast.
 
@@ -126,7 +126,7 @@ Thou hast the Typikon within the Order of Service with our additions, that is:
 **At Great Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*) (according to the Typikon, the 1st Antiphon).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 8 Stichera: 3 of the Feast, and 5 of the Saint; **"Glory..."**, of the Saint; **"Both now..."**, of the Feast.
-3. After the Prokimenon of the day, 3 Readings of the Saint.
+3. After the Prokeimenon of the day, 3 Readings of the Saint.
 4. At the Litiya and at the Aposticha, Stichera of the Saint, only **"Both now..."**, of the Feast.
 5. At the Blessing of Loaves, Troparion of the Saint twice, and **"O Theotokos and Virgin"** (*Богородице Дѣво*) once.
 
@@ -214,7 +214,7 @@ After **"It is truly right"** (*Достойно есть*), Kontakion of the Cr
 **At Matins**
 All is of the Feast, only:
 1. At **"God is the Lord"** (*Богъ Господь*): Troparion of the Feast twice; **"Glory... Both now..."**, of the Cross.
-2. 2 Canons for 12: of the Feast with the Heirmos for 6, and of the Cross for 6. Katavasia after the 3rd, 6th, 8th, and 9th Ode: the Heirmos of the Canon of the Cross. After the 3rd Ode, Kontakion and Ikos of the Feast, and Sessional Hymn of the Cross; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Cross; after the 9th Ode, Exaposteilarion of the Cross; **"Glory... Both now..."**, of the Feast.
+2. 2 Canons for 12: of the Feast with the Irmos for 6, and of the Cross for 6. Katavasia after the 3rd, 6th, 8th, and 9th Ode: the Irmos of the Canon of the Cross. After the 3rd Ode, Kontakion and Ikos of the Feast, and Sessional Hymn of the Cross; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Cross; after the 9th Ode, Exaposteilarion of the Cross; **"Glory... Both now..."**, of the Feast.
 3. At the conclusion: Troparia as at Vespers.
 
 **At the Hours**
@@ -262,7 +262,7 @@ All is of the Theologian, only at **"Lord, I have cried"** (*Господи во
 **At Great Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*) as usual.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Feast, and 4 of the Apostle; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast.
-3. Prokimenon of the day, and 3 Readings of the Apostle.
+3. Prokeimenon of the day, and 3 Readings of the Apostle.
 4. At the Litiya, Stichera of the Apostle, only **"Both now..."**, of the Feast.
 5. At the Aposticha, one Resurrectional Sticheron, then the Stichera of Pascha; **"Glory..."**, of the Apostle; **"Both now..."**, of Pascha; and **"Christ is risen"** (*Христосъ воскресе*) once.
 6. At the Blessing of Loaves, Troparion of the Apostle twice; and **"O Theotokos and Virgin"** (*Богородице Дѣво*) once.
@@ -285,7 +285,7 @@ At all [the Hours]: Resurrectional Troparion; **"Glory..."**, of the Apostle; Ko
 
 **At the Divine Liturgy**
 1. Resurrectional Troparion and of the Apostle; **"Glory..."**, Kontakion of the Apostle; **"Both now..."**, of Pascha.
-2. Prokimenon, Alleluia, and Communion Hymn of Pascha and of the Apostle; Epistle-Gospel of the day and of the Apostle.
+2. Prokeimenon, Alleluia, and Communion Hymn of Pascha and of the Apostle; Epistle-Gospel of the day and of the Apostle.
 
 **5. John the Theologian on Thursday of Ascension**
 The Service of Saint Arsenius is sung on another day according to the judgment of the ecclesiarches.
@@ -301,7 +301,7 @@ The Service of Saint Arsenius is sung on another day according to the judgment o
 **At Great Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*) as usual.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Feast, and 4 of the Apostle; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast.
-3. Prokimenon of the day, and 3 Readings of the Feast, and 3 of the Apostle.
+3. Prokeimenon of the day, and 3 Readings of the Feast, and 3 of the Apostle.
 4. At the Litiya, Stichera of the Feast and of the Apostle; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast.
 5. Aposticha of the Feast, only the Doxastikon of the Apostle.
 6. At the Blessing of Loaves, Troparion of the Feast twice, and of the Apostle once.
@@ -309,7 +309,7 @@ The Service of Saint Arsenius is sung on another day according to the judgment o
 **At Great Matins**
 1. At **"God is the Lord"** (*Богъ Господь*): Troparion of the Feast twice; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast.
 2. All the rest up to the Canon is only of the Feast.
-3. 3 Canons for 14: first of the Feast with the Heirmos for 6, of the Apostle for 4, and second of the Feast for 4. Katavasia of the row. After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Apostle; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode we do not sing **"More honorable than the Cherubim"** (*Честнѣйшую*), but the Refrain of the Feast; to the Troparia of the Apostle: **"Holy Apostle and Evangelist John the Theologian, pray to God for us"** (*Святый Апостоле и Еѵаггелисте Іѡанне Богослове, моли Бога о насъ*); after the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast.
+3. 3 Canons for 14: first of the Feast with the Irmos for 6, of the Apostle for 4, and second of the Feast for 4. Katavasia of the row. After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Apostle; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion and Ikos of the Feast; at the 9th Ode we do not sing **"More honorable than the Cherubim"** (*Честнѣйшую*), but the Refrain of the Feast; to the Troparia of the Apostle: **"Holy Apostle and Evangelist John the Theologian, pray to God for us"** (*Святый Апостоле и Еѵаггелисте Іѡанне Богослове, моли Бога о насъ*); after the 9th Ode, Exaposteilarion of the Feast; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast.
 4. At the Praises, 6 Stichera: 3 of the Feast, and 3 of the Apostle; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast.
 5. After the Great Doxology: Troparion of the Apostle; **"Glory... Both now..."**, of the Feast.
 
@@ -334,7 +334,7 @@ The Service of the Ascension is omitted, and there is sung the Resurrectional, o
 
 **At Great Vespers**
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 3 Resurrectional, 4 of the Fathers, and 3 of the Apostle[^439]; **"Glory..."**, of the Fathers; **"Both now..."**, 1st Theotokion of the current Tone.
-2. Prokimenon of the day, and 3 Readings of the Fathers, and 3 of the Apostle.
+2. Prokeimenon of the day, and 3 Readings of the Fathers, and 3 of the Apostle.
 
 ---
 
@@ -347,7 +347,7 @@ The Service of the Ascension is omitted, and there is sung the Resurrectional, o
 **At Great Matins**
 1. At **"God is the Lord"** (*Богъ Господь*), Resurrectional Troparion once, and of the Fathers; **"Glory..."**, of the Apostle; **"Both now..."**, Resurrectional Theotokion according to the Tone of the Apostle[^440].
 2. All the rest up to the Canon is Resurrectional as usual, only in place of the Blameless [Kathisma 17] there will be the Polyeleos with the Magnifications, and after the Hypakoe, all three Sessional Hymns of the Apostle.
-3. 3 Canons for 14: Resurrectional with the Heirmos for 4, of the Apostle for 4, and of the Fathers for 6. Katavasia of the row. After the 3rd Ode, Kontakion and Ikos of the Apostle, and Sessional Hymn of the Fathers; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast[^441]; after the 6th Ode, Kontakion and Ikos of the Fathers; after the 9th Ode, **"Holy is the Lord our God"** (*Святъ Господь Богъ нашъ*), and Resurrectional Exaposteilarion and of the Fathers; **"Glory..."**, of the Apostle; **"Both now..."**, Theotokion (of the Resurrectional Exaposteilarion[^442]).
+3. 3 Canons for 14: Resurrectional with the Irmos for 4, of the Apostle for 4, and of the Fathers for 6. Katavasia of the row. After the 3rd Ode, Kontakion and Ikos of the Apostle, and Sessional Hymn of the Fathers; **"Glory..."**, of the Apostle; **"Both now..."**, of the Feast[^441]; after the 6th Ode, Kontakion and Ikos of the Fathers; after the 9th Ode, **"Holy is the Lord our God"** (*Святъ Господь Богъ нашъ*), and Resurrectional Exaposteilarion and of the Fathers; **"Glory..."**, of the Apostle; **"Both now..."**, Theotokion (of the Resurrectional Exaposteilarion[^442]).
 4. At the Praises, 8 Stichera: 3 Resurrectional, 2 of the Fathers, and 3 of the Apostle, with the Doxastikon; **"Glory..."**, of the Fathers; **"Both now..."**: **"Most blessed art Thou"** (*Преблагословенна*).
 5. After the Great Doxology, the Resurrectional Troparion, one of the two usual ones.
 6. After the Dismissal of Matins, **"Glory... Both now..."**, the Evangelical Sticheron.
@@ -361,7 +361,7 @@ At all [the Hours], Resurrectional Troparion, then **"Glory..."** at the 1st and
 
 **At the Divine Liturgy**
 1. Resurrectional Troparion, and of the Fathers, and of the Apostle, then Kontakion of the Fathers; **"Glory..."**, of the Apostle; **"Both now..."**, of the Ascension[^444].
-2. Prokimenon, Epistle, Alleluia, and Gospel first of the Fathers, then of the Theologian; Communion Hymn **"Praise the Lord from the heavens"** (*Хвалите Господа съ небесъ*) and of the Theologian.
+2. Prokeimenon, Epistle, Alleluia, and Gospel first of the Fathers, then of the Theologian; Communion Hymn **"Praise the Lord from the heavens"** (*Хвалите Господа съ небесъ*) and of the Theologian.
 
 ## May 9
 **The Translation of the Relics of Our Father Saint Nicholas**

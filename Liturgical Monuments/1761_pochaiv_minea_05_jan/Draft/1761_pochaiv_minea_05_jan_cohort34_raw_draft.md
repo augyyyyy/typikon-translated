@@ -1,7 +1,7 @@
 === LEAF p331 ===
 The divine mystery hidden before all ages, O all-immaculate Maiden, through thee was made known unto the ends [of the earth]: the Son and Word of God, having become flesh and deified man, O Virgin.
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Grant me a radiant robe, Thou that clothest Thyself with light as with a garment, O most merciful Christ our God.[^2204]
 
 *Troparion:*  
@@ -16,7 +16,7 @@ Cleanse me, O only Good One, and pour forth the fountain of grace into my heart,
 *Theotokion:*  
 Fairer in beauty than all the sons of men is Thy Son, O all-immaculate one, in the beauty of Godhead, even though for our sake He became flesh.[^2205]
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 I will pour out my prayer unto the Lord, and unto Him will I declare my sorrows; for my soul is filled with evils, and my life hath drawn near unto Hades, and like Jonah I pray: Lead me up from corruption, O God![^2206]
 
 *Troparion:*  
@@ -38,7 +38,7 @@ The thrice-radiant Light having taken up His abode in thy soul showed thee to be
 *Ikos:*  
 Shown to be an imitator of the Savior's sufferings, and having Him in thy soul, O all-blessed one, thou didst set ascents in thy heart,[^2208] O exceedingly rich one. And He gave thee grace from heaven; for thou didst wisely and manfully oppose the torturers, proclaiming the beginningless, divine, and consubstantial Trinity, and reproving the ill-believing and God-fighting; thou didst endure countless tribulations, O all-lauded one: the cutting off of thy theological tongue, O venerable one, and together with it thy hand; yet thou didst not cease to speak with boldness and to confirm the faithful by thy divine teachings, clearly proclaiming unto all peoples the Trinity, transcendent in essence and beginningless.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The youths having arrived from Judea in Babylon of old, by faith in the Trinity trampled down the flame of the furnace, singing: Blessed art Thou, O God of our fathers![^2209]
 
 *Troparion:*  
@@ -53,7 +53,7 @@ A pillar of Orthodoxy did thy divine words confirm: We honor the One of the Trin
 *Theotokion:*  
 Bearing as a young child God Who is before all ages, O all-immaculate one, Who became incarnate of thee, cease not to pray that He may save those who sing: Blessed art Thou, O God of our fathers!
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 The Hebrew children in the furnace boldly trampled down the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages![^2210]
 
 *Troparion:*  
@@ -71,7 +71,7 @@ So great a miracle wrought in thee amazed every mind, for the fire in no wise
 *Theotokion:*  
 Thou wast shown to be higher than the angels, having given birth unto the Angel of Great Counsel, O pure Birthgiver of God,[^2212] unto Whom we all sing: Blessed art Thou, O Lord God, unto the ages!
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Having become victors over the torturer and the flame by Thy grace, cleaving earnestly unto Thy commandments, the children cried aloud: Bless the Lord, all ye works of the Lord![^2213]
 
 *Troparion:*  
@@ -86,7 +86,7 @@ Having received the life-bearing ray from the one tri-hypostatic Godhead, thou w
 *Theotokion:*  
 Knowing thee to be the Mother of Life and the Parent of God, with Orthodox faith we all call thee blessed, O Birthgiver of God, blessing together thy birthgiving, O pure one, and supreme-exalting it unto the ages.
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 Sevenfold did the Chaldean torturer furiously heat the furnace for the godly ones; but seeing them saved by a higher power, he cried aloud unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supreme-exalt Him unto all ages![^2214]
 
 *Troparion:*  
@@ -105,7 +105,7 @@ Having recognized thee first on the mountain, O Neophytus, a most great lion was
 *Theotokion:*  
 Thou didst give birth unto a new Child, Who before all creation was ineffably begotten of the Father, O all-pure one;[^2217] Him therefore do thou entreat, to renew me who am now waxed old through transgressions, and to save me who cry: Ye children, bless; ye priests, hymn; ye people, supreme-exalt Him unto all ages!
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 The birthgiving of the Ever-Virgin, prefigured on the mountain unto the lawgiver in the fire and the bush for the salvation of us the faithful,[^2218] with unceasing hymns we magnify.
 
 *Troparion:*  
@@ -120,7 +120,7 @@ Thou hast stood before the divine throne together with the martyrs, whose zeal a
 *Theotokion:*  
 Thou art our weapon and wall, O Birthgiver of God; thou art the protection of those who flee unto thee; thee do we now offer in prayer, that we may be delivered from our enemies.
 
-*Another [Canon]. Heirmos:*  
+*Another [Canon]. Irmos:*  
 Every ear was terrified at the ineffable condescension of God, how the Most High willingly came down even unto the flesh, from the virginal womb, having become man; therefore the all-pure Birthgiver of God we the faithful magnify.
 
 *Troparion:*  
@@ -203,7 +203,7 @@ Thy martyr, O Lord, Anastasius, in his suffering received an incorruptible crown
 
 *At Matins, one canon from the Octoechos, and two of the saints, unto 8.*  
 *The Canon of the Apostle, whose acrostic is: "Timothy the Apostle I honor with songs." A composition of Theophanes. Tone 4.*  
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Thy victorious right hand hath been glorified in power in a manner befitting God; for it, O Immortal One, being all-powerful, shattered the adversaries, making anew for the Israelites a path through the deep.[^2242]
 
 *Troparion:*  
@@ -228,7 +228,7 @@ Filled with divine love, thou didst patiently endure torments, O Martyr Anastasi
 *Theotokion:*  
 Rejoice, fountain of grace; rejoice, ladder and heavenly gate;[^2245] rejoice, candlestick and golden urn,[^2246] and unhewn mountain,[^2247] who gavest birth to Christ the Giver of Life unto the world.
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein: gird me with power from on high,[^2248] that I may cry unto Thee: Holy is the animate temple of Thine ineffable glory, O Lover of mankind![^2249]
 
 *Troparion:*  
@@ -264,7 +264,7 @@ O all-immaculate Virgin, who gavest birth unto God Who is transcendent in essenc
 *Stavrotheotokion:*  
 When Thine all-pure Mother beheld Thee lifted up upon the Cross, O Word of God, weeping maternally she spoke: What is this new and strange wonder, O my Son?[^2257] How dost Thou, the Life of all, taste death,[^2258] desiring to give life unto the dead, as Thou art compassionate?
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 Perceiving thee with farsighted eyes as the mountain overshadowed by the grace of God, Habakkuk proclaimed that out of thee should go forth the Holy One of Israel,[^2259] for our salvation and renewal.
 
 *Troparion:*  
@@ -287,7 +287,7 @@ Having zealously taken thy cross upon thy shoulder, thou didst follow Christ's s
 *Theotokion:*  
 Coming manifestly from heaven, O pure one, the Archistrategos announced joy unto thee, saying: God shall come forth in the flesh from thee, O all-pure Virgin, for the salvation of those who hymn thee with love.[^2262]
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Being God of peace and Father of mercies, Thou hast sent unto us the Angel of Thy Great Counsel, Who grants peace;[^2263] therefore guided unto the light of divine knowledge, waking early from the night, we glorify Thee, O Lover of mankind![^2264]
 
 *Troparion:*  
@@ -309,4 +309,4 @@ Having suffered lawfully, the martyr of Christ openly receives the rewards of vi
 *Theotokion:*  
 The curse of Eve, the mother of all, thou didst annul by thy birthgiving, O Virgin,[^2268] having budded forth Christ, the Blessing unto the world; therefore rejoicing, with lips and tongue confessing thee truly to be the Birthgiver of God, we magnify thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*

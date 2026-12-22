@@ -15,7 +15,7 @@ The God-seer prefigured the mysteries of thy childbearing, seeing the bush burni
 
 *Kontakion and Ikos of the Feast.*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The children of Abraham once in Babylon trampled down the flame of the furnace, crying out with songs: O God of our fathers, blessed art Thou!*
 
 *Troparion:*
@@ -30,7 +30,7 @@ Desiring to attain the beauty of thy Lover, thou didst endure the pains of marty
 *Theotokion:*
 Following the words of thy lips, in faith we call thee blessed, O Mother of God, crying unto Him born of thee: O God of our fathers, blessed art Thou!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The childbearing of the Birthgiver of God saved the pious children in the furnace: then prefigured, but now fulfilled, it stirs up the whole universe to sing unto Thee: Bless the Lord, all ye works, and highly exalt Him unto all ages!*
 
 *Troparion:*
@@ -49,7 +49,7 @@ Thy patience in torments, O crowned Irene, receiving...
 *Theotokion:*
 The Wisdom of God, the Fashioner of all things, having dwelt in thy womb, O Mother of God, built for Himself a temple, rational and ensouled, and saved the world that cries: Sing unto the Lord, all ye works, and highly exalt Him unto ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Eve by the disease of disobedience brought in the curse; but thou, O Virgin Birthgiver of God, by the budding of the fruit of thy womb didst blossom forth blessing unto the world. Therefore we all magnify thee.*
 
 *Troparion:*
@@ -85,7 +85,7 @@ Job, who became invincible in temptations through the sores of his flesh, an uns
 Seeing the wealth of Job's virtues, the enemy of the righteous plotted to steal it: and tearing apart the pillar of the body, he stole not the treasure of the spirit; for he found the soul of the blameless one armed, but me he stripped and took captive. Anticipate me before the end, deliver me from the deceiver, O Savior, and save me!
 
 *Canon, whose acrostic (without the Theotokia) is: Worthily to hymn the long-suffering Job.*[^46]  
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 *The choirs of Israel with dryshod feet passed through the Red Sea and the watery deep, and seeing the captains and enemies submerged therein, with gladness sang: Let us sing unto our God, for He hath been glorified!*
 
 *Troparion:*
@@ -100,7 +100,7 @@ The deceiver asked to conquer the righteous one, who was hedged about with spiri
 *Theotokion:*
 The choirs of the prophets hymn thee, O pure one, and the multitudes of the bodiless venerate thee; for beholding the Creator of all, Who ineffably came forth from thy womb, unceasingly they sing unto Him: Let us sing unto our God, for He hath been glorified!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *The bow of the mighty hath grown weak, and the feeble have girded themselves with power: therefore my heart hath been established in the Lord.*
 
 *Troparion:*
@@ -128,7 +128,7 @@ Job the blameless and most honorable, the towering pillar, who by the Spirit was
 
 *Glory... Both now... of the Feast.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I heard of Thy glorious dispensation, O Christ God, that Thou wast born of a Virgin, to deliver from deception those who cry: Glory to Thy power, O Lord!*
 
 *Troparion:*
@@ -143,7 +143,7 @@ Reasoning with holy thought, Job sang: If we have received good things from the 
 *Theotokion:*
 O unwedded Bride of God, who in the flesh didst give birth unto the Savior, we hymn thee, O most glorified one, and unceasingly cry unto thee: Rejoice, O intercessor for thy servants!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou Who didst cause the light to shine, and didst enlighten the morning, and show forth the day: Glory to Thee, glory to Thee, O Jesus, Son of God!*
 
 *Troparion:*
@@ -162,7 +162,7 @@ Keeping unharmed the treasury of the soul, thou didst valiantly endure the cruel
 *Theotokion:*
 Unceasingly creation offers the angels' voice unto thee, O Virgin: Rejoice, O pure Mother of Jesus the Son of God!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Prefiguring the three-day burial, the Prophet Jonah cried out in the sea monster, praying: Deliver me from corruption, O Jesus, King of powers!*
 
 *Troparion:*
@@ -179,7 +179,7 @@ We pray for thy servants, O all-immaculate Birthgiver of God; pray unto Him Who 
 
 *Kontakion and Ikos of the Feast.*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Thou Who didst save Thy children of Abraham in the fire, and didst slay the Chaldeans whom justice righteously ensnared: O all-hymned Lord God of our fathers, blessed art Thou!*
 
 *Troparion:*
@@ -201,7 +201,7 @@ The Word and the Spirit from the Father, one three-hypostatic Nature, theologica
 *Theotokion:*
 Piously let us hymn as Mother of God unto ages her who ineffably received into her womb beyond word the immutable God, Who through mercy partakes of men.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Him Who appeared in the image of an angel in the fiery furnace unto the hymn-singers, Christ God: praise Him, ye children; bless Him, ye priests; highly exalt Him, ye peoples, unto all ages!*
 
 *Troparion:*
@@ -219,7 +219,7 @@ Sickness and health, wealth and poverty surged in thy life, O blessed one; for r
 *Theotokion:*
 Her who ineffably and without seed conceived, and gave birth unto the Joy of the universe, Christ God: praise Him, ye children; bless Him, ye priests; highly exalt Him, ye peoples, unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Eve by the disease of disobedience brought in the curse; but thou, O Virgin Birthgiver of God, by the budding of the fruit of thy womb didst blossom forth blessing unto the world. Therefore we all magnify thee.*
 
 *Troparion:*
@@ -277,7 +277,7 @@ The image of Thy Cross hath now shone brighter than the sun, which Thou didst st
 
 *The service of the Martyr Acacius is sung at Compline.*  
 *Canon of Acacius, the composition of Theophanes. Tone 4.*  
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Traversing on dry foot the Red Sea's deep of old, Israel, by Moses' outstretched hands in the form of a cross, vanquished the power of Amalek in the wilderness.*
 
 *Troparion:*
@@ -299,7 +299,7 @@ Unable to bear seeing lawlessness exalted, O glorious Acacius, named after guile
 *Theotokion:*
 In thee, O full of grace, all-pure one, the footsteps of God were manifestly seen, Who preserved thee a virgin, and after childbearing kept thee incorrupt who gavest Him birth.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Not in wisdom, and power, and riches do we boast, but in Thee, the Father's hypostatic Wisdom, O Christ: for there is none holy save Thee, O Lover of mankind.*
 
 *Troparion:*
@@ -317,7 +317,7 @@ Thou didst escape the muddy and deceitful drink and the mire by the enlightenmen
 *Theotokion:*
 Having conceived Life, O Mother of God, thou didst abolish the dominion of death and the condemnation of the ancient curse; therefore we honor thy most pure childbearing.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *He Who sits in glory upon the throne of the Godhead, upon a light cloud, Jesus the most divine, hath come with incorruptible hand and saved those who cry: Glory to Thy power, O Christ!*
 
 *Troparion:*
@@ -339,7 +339,7 @@ Guided by divine manifestation, making the city of the king the end of thy cours
 *Theotokion:*
 Raise me up, slain and held fast by the inescapable bonds of sin, O Virgin, thou alone Mother of God, who didst conceive the eternal Life that gives deliverance unto all the faithful.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *The ungodly shall not see Thy glory, O Christ; but we, waking early from the night, hymn Thee, the Only-Begotten, the Radiance of the Father's glory of the Godhead, O Lover of mankind.*
 
 *Troparion:*
@@ -354,7 +354,7 @@ A youth guileless, chaste, and meek, strong against bodily passions, fierce agai
 *Theotokion:*
 Having given birth in the flesh for us unto true God, the Only-Begotten of the Father, we name thee the all-honorable Birthgiver of God, joining our voices together unto Him born of thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood which for mercy's sake flowed from Thy side.*
 
 *Troparion:*

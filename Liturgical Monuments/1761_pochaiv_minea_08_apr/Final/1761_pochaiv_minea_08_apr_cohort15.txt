@@ -29,7 +29,7 @@ Thy martyr, O Lord...
 Having left the pomp[^152] and honors of earthly rank, O sufferer, before the tormentors thou didst confess Christ as being truly God and King, and for His sake thou didst endure many sufferings, O glorious one. Therefore thou hast been adorned with a fair crown of victory by the King of all that reign; and standing before Him brightly adorned with the heavenly hosts, O Sabbas, pray that He may save our souls.
 
 *Canon, Tone 2:*
-*Ode 1. Heirmos:*[^153]
+*Ode 1. Irmos:*[^153]
 Come, ye peoples, let us sing a hymn unto Christ God, Who divided the sea and guided the people whom He brought out of the bondage of Egypt, for He hath been glorified.
 
 *Troparion:*
@@ -47,7 +47,7 @@ Most brightly radiant didst thou shine forth, a beacon in the night of deception
 *Theotokion:*
 From the nethermost earth the Son of God Who was born of thee hath snatched us, as One full of compassion, by His Resurrection unto life eternal, us who ever hymn thee.
 
-*Ode 3. Heirmos:*[^154]
+*Ode 3. Irmos:*[^154]
 Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who sing of Thee.
 
 *Troparion:*
@@ -75,7 +75,7 @@ After God, I, the lowly one, flee unto thy divine protection, O Theotokos, and f
 *Stavrotheotokion:*
 She who in these last times bare Thee in the flesh Who was begotten of the unoriginate Father, beholding Thee hanging upon the Cross, O Christ, cried out: Woe is me, O most beloved Jesus! How is it that Thou, Who art glorified as God by the angels, art now of Thine own will crucified by lawless men, O Son? I sing of Thee, O longsuffering One!
 
-*Ode 4. Heirmos:*[^157]
+*Ode 4. Irmos:*[^157]
 I have heard, O Lord, the report of Thy dispensation, and I have glorified Thee, O only Lover of mankind.
 
 *Troparion:*
@@ -90,7 +90,7 @@ Through thy growing spiritual courage, O glorious one, thou didst conquer the an
 *Theotokion:*
 Having snatched mortal man as from a wild beast, O Virgin, thy Son hath translated him unto life.
 
-*Ode 5. Heirmos:*[^158]
+*Ode 5. Irmos:*[^158]
 O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments: for we know no other God save Thee.
 
 *Troparion:*
@@ -106,7 +106,7 @@ Having received the gifts of Christ's mysteries, O glorious one, and being divin
 *Theotokion:*
 The Fountain of life, having taken flesh of thee and risen, hath poured forth the nature of the earthborn, O Theotokos, and given it to drink of these waters of immortality.
 
-*Ode 6. Heirmos:*[^159]
+*Ode 6. Irmos:*[^159]
 Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy compassion: bring me up from corruption, O God!
 
 *Troparion:*
@@ -124,7 +124,7 @@ Us who were corrupted by transgressions, O all-immaculate one, thy Son by His Re
 *Kontakion, Tone 4. Podoben: "Thou Who wast raised up" (Вознесы́йся):*[^160]
 Thou didst show thyself an invincible commander; thou didst conquer the barbarian wiles, and having valiantly suffered, O glorious one, thou didst overthrow the multitude of invisible enemies. Therefore thou hast woven a crown of victory: pray to Christ for us, O most blessed Sabbas, who honor thee with faith.
 
-*Ode 7. Heirmos:*[^161]
+*Ode 7. Irmos:*[^161]
 Unto the golden image worshipped in the plain of Dura, the three children of Thine disregarded the godless command; and cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -146,7 +146,7 @@ Thou didst lay the dead enemy under thy feet, O sufferer, and as spoil from him 
 *Theotokion:*
 Human weak nature was clothed with sovereign might, O most glorious Virgin, at the rising of Him Who was born of thee; and armed valiantly against death, it glorifies thee, the pure Mother of immortality and life.
 
-*Ode 8. Heirmos:*[^162]
+*Ode 8. Irmos:*[^162]
 Unto Him Who descended into the fiery furnace unto the Hebrew children, and changed the flame into dew, praise God as Lord, ye works, and supremely exalt Him unto all ages.
 
 *Troparion:*
@@ -161,7 +161,7 @@ With honey-flowing word, O wise one, and with sweet countenance astonishing the 
 *Theotokion:*
 The Author of my life, having approached unto death in the flesh, put it to death: give life, O Virgin, unto them that love thee and sing of thee, and supremely exalt Him unto the ages.
 
-*Ode 9. Heirmos:*[^163]
+*Ode 9. Irmos:*[^163]
 God the Word, Who in ineffable wisdom came to renew Adam who had fallen grievously into corruption through eating, and Who for our sake took flesh ineffably of the holy Virgin: with one accord, ye faithful, in songs do we magnify Him.
 
 *Troparion:*
@@ -248,8 +248,8 @@ Having cast down the pride of idols, desiring the Savior's passions, O Mark the 
 *Gospel according to Luke, Section 50.*[^171]
 *After Psalm 50, Sticheron, Tone 6: "Grace was poured out": It is written at "Lord, I have cried," at Glory.*
 
-*Canon of the Feast, with the Heirmos on 6; and of the Saint, on 8, Tone 1.*
-*Ode 1. Heirmos:*[^172]
+*Canon of the Feast, with the Irmos on 6; and of the Saint, on 8, Tone 1.*
+*Ode 1. Irmos:*[^172]
 Thy triumphant right hand hath been glorified in strength in a manner befitting God; for it, O immortal One, as all-powerful hath shattered the adversaries, fashioning for the Israelites a new path through the depth.
 
 *Troparion:*
@@ -270,7 +270,7 @@ He Who in the depth drowned the Egyptians with the cloud of the Spirit...
 
 *Katavasia:* The day of Resurrection:[^173]
 
-*Ode 3. Heirmos:*[^174]
+*Ode 3. Irmos:*[^174]
 O Thou Who alone knowest the weakness of human nature, and in Thy compassion didst take form therein: gird me from on high with power, that I may cry aloud unto Thee, O holy One: O animate temple of Thine ineffable glory, O Lover of mankind!
 
 *Troparion:*
@@ -292,7 +292,7 @@ Having mounted up unto the height of virtues, O divine Mark, thou didst thunder 
 
 *Glory, both now and ever, of the Feast.*
 
-*Ode 4. Heirmos:*[^175]
+*Ode 4. Irmos:*[^175]
 Perceiving with foresighted eyes the mountain overshadowed by the grace of God, Habakkuk proclaimed that the Holy One of Israel should come forth from thee, for our salvation and renewal.
 
 *Troparion:*
@@ -308,7 +308,7 @@ The most wise apostle appeared unto the universe like lightning, O Savior, and p
 *Theotokion:*
 Sitting upon the swift cloud, the Word,[^177] having overthrown the Egyptian counsels and god-fighting thoughts, destroyed them by the teachings of the divine Mark, as One full of compassion, for our salvation and renewal.
 
-*Ode 5. Heirmos:*[^178]
+*Ode 5. Irmos:*[^178]
 O Christ Who hast enlightened by the illumination of Thy coming, and hast illumined the ends of the world with Thy Cross: enlighten the hearts with the light of Thy divine knowledge, of those who orthodoxly hymn Thee.
 
 *Troparion:*
@@ -323,7 +323,7 @@ Thou wast a son of the great Peter, and ever illumined by his teachings, thou di
 *Theotokion:*
 As a Man born of the Virgin, Thou wast sent unto the Egyptians, O Christ, Who didst shine forth from the Father before all creation: with Whom Thou didst anoint Mark, O wise One, who taught them the mysteries of the knowledge of God.
 
-*Ode 6. Heirmos:*[^179]
+*Ode 6. Irmos:*[^179]
 The outermost abyss hath surrounded us, there is none to deliver: we have been accounted as sheep for the slaughter: save Thy people, O our God; for Thou art the strength of the weak, and the restoration.
 
 *Troparion:*

@@ -8,7 +8,7 @@
 
 A pure golden urn, the table of the divine Bread of life do we name thee, O pure one: a place of propitiation, a high throne whereon God hath rested, Who is praised and supreme in glory unto the ages.
 
-*Canon of the Cross. Heirmos: The youths reared in piety...*
+*Canon of the Cross. Irmos: The youths reared in piety...*
 
 Of old the earth was cursed, having been reddened with the blood of Abel by a fratricidal hand; but when sprinkled with Thy God-flowing Blood, it was blessed, and exulting cries: O God of our fathers, blessed art Thou![^23]
 
@@ -24,7 +24,7 @@ sing: O God of our fathers, blessed art Thou!
 
 Jacob prophetically perceived thee as a ladder, O Theotokos; for for thy sake He Who is supreme in glory appeared upon earth and dwelt among men, as He was well pleased: the praised and all-glorious God of our fathers!
 
-*Canon of the Most Holy Theotokos. Heirmos: Thee, O Theotokos, do we perceive as a spiritual furnace...*
+*Canon of the Most Holy Theotokos. Irmos: Thee, O Theotokos, do we perceive as a spiritual furnace...*
 
 Rejoice, O pure one! From thee came forth the Shepherd, Who truly clothed Himself in the skin of Adam;[^24] He Who is supreme in glory renewed me entirely, according to His incomprehensible tender mercy: the praised and all-glorious God of our fathers!
 
@@ -36,7 +36,7 @@ Rejoice, O fount of ever-living water! Rejoice, O paradise of delight! Rejoice, 
 
 *Ode 8:*
 
-*Resurrection Canon. Heirmos:* In the furnace the children of Israel, as in a crucible, shone with the beauty of piety purer than gold, saying: Bless the Lord, all ye works of the Lord; sing and supreme in glory exalt Him unto all ages!
+*Resurrection Canon. Irmos:* In the furnace the children of Israel, as in a crucible, shone with the beauty of piety purer than gold, saying: Bless the Lord, all ye works of the Lord; sing and supreme in glory exalt Him unto all ages!
 
 Creating and transforming all things by Thy will, turning the shadow of death into eternal life by Thy Passion, O Word of God: all works ceaselessly hymn Thee as God, and supreme in glory exalt Thee unto all ages.
 
@@ -50,7 +50,7 @@ Having seedlessly and beyond nature brought forth Christ, the Pearl of great pri
 
 radiance, let us hymn her, saying: Bless the Lord, all ye works of the Lord; sing and supreme in glory exalt Him unto all ages.
 
-*Canon of the Cross. Heirmos: A marvelous wonder...*
+*Canon of the Cross. Irmos: A marvelous wonder...*
 
 Come, ye peoples, let us worship the place whereon stood the all-pure feet; upon the Wood the divine hands of Christ were stretched out for the salvation of all men; and standing around the tomb of life we sing: Let all creation bless the Lord, and supreme in glory exalt Him unto all ages.
 
@@ -68,7 +68,7 @@ with glorious praise, the most pure Seraphim glorify the tri-hypostatic Godhead 
 
 Of old the rod of Aaron prefigured thee beyond nature, O Virgin;[^26] for thou alone didst bear for us, without communion with man, Him Who adorned the earth with flowers; therefore rejoicing, we the faithful glorify and supreme in glory exalt thee as the true Theotokos unto all ages.
 
-*Canon of the Most Holy Theotokos. Heirmos: In the furnace the children of Israel...*
+*Canon of the Most Holy Theotokos. Irmos: In the furnace the children of Israel...*
 
 The radiant bridal chamber, from whence Christ the Master of all came forth as a Bridegroom, do we all ceaselessly hymn, saying: Bless the Lord, all ye works of the Lord; sing and supreme in glory exalt Him unto all ages.
 
@@ -82,7 +82,7 @@ wall of the faithful, from whom Christ, the Light unto those in darkness, shone 
 
 *Ode 9:*
 
-*Resurrection Canon. Heirmos:* The type of thy pure childbearing did the burning bush reveal unconsumed;[^27] and now we pray thee to quench the furnace of temptations raging against us, that we may ceaselessly magnify thee, O Theotokos.
+*Resurrection Canon. Irmos:* The type of thy pure childbearing did the burning bush reveal unconsumed;[^27] and now we pray thee to quench the furnace of temptations raging against us, that we may ceaselessly magnify thee, O Theotokos.
 
 O how the lawless and disobedient people, having plotted evil counsel, justified the deceitful and wicked one, but condemned the Righteous One upon the Tree, the Lord of glory, Whom we worthily magnify!
 
@@ -96,7 +96,7 @@ theologizing Thee together with the Father and the Divine Spirit as the Lord of 
 
 Save Thy people, O Lord, whom Thou didst purchase with Thy precious Blood: grant strength unto the king against enemies, and grant peace unto Thy churches, O Lover of mankind, by the intercessions of the Theotokos.
 
-*Canon of the Cross. Heirmos: A mystery...*
+*Canon of the Cross. Irmos: A mystery...*
 
 Thy Cross was glorified by Thine ineffable power, O Lord; for Thy weakness appeared mightier than all strength, whereby the mighty were cast down to the earth, and the poor are raised up to heaven.
 
@@ -110,7 +110,7 @@ The ineffable mystery of the Virgin was shown forth as a Cherubic throne
 
 and a light-bearing bridal chamber of Christ God the Almighty, whom we piously magnify as Theotokos.
 
-*Canon of the Most Holy Theotokos. Heirmos: The type of thy pure childbearing...*
+*Canon of the Most Holy Theotokos. Irmos: The type of thy pure childbearing...*
 
 Every law of praise is overcome, O all-pure one, by the majesty of thy glory; yet, O Sovereign Lady, from thy unworthy servants, accept with goodness this song offered unto thee out of fervor, O Theotokos.
 

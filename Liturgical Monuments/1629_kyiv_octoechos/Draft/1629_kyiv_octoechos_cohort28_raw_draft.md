@@ -14,7 +14,7 @@ Of the glory and joy that they who attained the blessed abode have received, gra
 
 Thou didst conceive the Word of the Father, Who united with flesh, O Maiden, and abolished Hades by His divine power.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Upon the firm rock of Thy faith...
 
@@ -36,7 +36,7 @@ Deliver, O Christ, from eternal fire those who have departed from this life in p
 
 The women who loved Christ stand before Thee with joyful mind, O all-holy Sovereign Lady, and dance in choir before her who ineffably gave birth to Him.
 
-*Another Heirmos:*
+*Another Irmos:*
 
 O Lord, Builder of the vault of heaven...
 
@@ -58,7 +58,7 @@ Being entreated, O Master, by Thy divine compassions and the goodness known to b
 
 Incarnate from thy womb and having become man, He Who is preeminently the only Lover of mankind saves man from the gates of death, O all-holy Mother of God, only all-praised one.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I heard, O Lord, Thy report...
 
@@ -80,7 +80,7 @@ Ruling over the living and the dead, O Lord: give rest unto those whom Thou hast
 
 When the Lord was ineffably clothed in flesh from thee, O all-pure one: women, having struggled with manly courage, were brought unto Him.
 
-*Another Heirmos:*
+*Another Irmos:*
 
 Thou art my Lord, O Christ...
 
@@ -108,7 +108,7 @@ Thou art the praise of the faithful, O unwedded Bride; thou art the protectress,
 
 deliverest from tribulations those who know thee in faith and love to be the pure Mother of God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Thou Who didst shine forth light upon the whole world...
 
@@ -128,7 +128,7 @@ Appoint Thy servants, O Lord, in the tents of Thy righteous ones, overlooking th
 
 Show thyself delivering us from every harm of the enemy, O Sovereign Lady, praying unto Christ, the only Compassionate One.
 
-*Another Heirmos:*
+*Another Irmos:*
 
 Why hast Thou cast me off... [^277]
 
@@ -150,7 +150,7 @@ Mercifully, O Compassionate One, Thou didst assume the measure of humanity, ador
 
 taking from virginal loins flesh ensouled and endowed with reason, whereby Thou hast destroyed death.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Swallowed by the whale...
 
@@ -176,7 +176,7 @@ O thou who didst bear Christ in the flesh: put to death the passions of my flesh
 
 ...through thy maternal intercession.
 
-*Another Heirmos:*
+*Another Irmos:*
 
 Cleanse me, O Savior...
 
@@ -196,7 +196,7 @@ He Who is Creator by nature is created in thy womb; He Who is full as God emptie
 
 **[Right Page — Fol. 273r]**
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The holy children in the furnace...
 
@@ -216,7 +216,7 @@ Vouchsafe the departed in faith from this life to inherit the food of paradise, 
 
 He Who preserved thee a Virgin even after childbirth, O pure one, has saved the choirs of holy women who followed thee.
 
-*Another Heirmos:*
+*Another Irmos:*
 
 The Hebrew children in the furnace...
 
@@ -238,7 +238,7 @@ Fill with joy and gladness Thy servants whom Thou hast translated, O Compassiona
 
 Having dissolved the curse of Eve, thou didst dwell within the all-immaculate Virgin, welling forth a spring of blessing unto those who cry: "Blessed, O all-pure one, is the fruit of thy womb!"
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The holy children in Babylon...
 
@@ -260,7 +260,7 @@ Let us hymn the righteous from the ages and the divinely-speaking prophets, and 
 
 Knowing thee, O Virgin, to be the closest beauty of God, the choir of women loved thee, and following after thee were brought unto the Master, harmoniously blessing thee, O all-pure one.
 
-*Another Heirmos:*
+*Another Irmos:*
 
 In the martyrs' fire...
 
@@ -282,7 +282,7 @@ As a fountain of everlasting life, as a torrent of delight: water Thy servants w
 
 O Mary, Mother of God and Virgin, who didst bear in the flesh God the Savior unto men: save those who in faith hymn thy childbearing and exalt thee, the pure one, unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 She that received the joy through the angel...
 
@@ -304,7 +304,7 @@ Vouchsafe the departed to attain the everlasting gladness whereof the assemblies
 
 O thou who didst bring forth the Light: illumine my soul, O Virgin, driving away the darkness of sin and of my slothfulness.
 
-*Another Heirmos:*
+*Another Irmos:*
 
 Every ear shuddered...
 

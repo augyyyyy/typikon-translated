@@ -106,7 +106,7 @@ The heavenly door and ark, the all-holy mountain, the bright cloud let us hymn, 
 Let us all praise him whose name is synonymous with immortality, who on Athos manfully and valiantly fasted; who also gathered this flock, and in love raised a temple unto the Lord, and dedicated all things unto the Mother of God; whom he also prays for us who celebrate his memory in faith.
 
 *Canon of the Mother of God, on 6; and of the Saint, on 8. Canon of the Mother of God, Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having crossed the water as if it were dry land, and escaped the evil of Egypt, the Israelite cried: Unto our Redeemer and God let us sing![^78]
 
 *Troparion:*
@@ -124,7 +124,7 @@ Unto thee who didst give birth unto the Savior and God, I pray, O Virgin, that I
 Account me who am ailing in body and soul worthy of divine visitation and providence from thee, O only Mother of God, as thou art good, and the Mother of the Good One!
 
 *Canon of the Saint, in the same Tone (Tone 8).*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The miracle-working rod of Moses, of old striking the sea in the form of a cross and dividing it, drowned Pharaoh who rode in chariots; but it saved fugitive Israel who fled on foot, singing a song unto God.[^79]
 
 *Troparion:*
@@ -142,7 +142,7 @@ Beyond word didst thou give birth unto a young Child, Who is the Ancient of Days
 *Katavasia:*
 I shall open my mouth...[^83]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Lord, Fashioner of the celestial vault and Builder of the Church, do Thou confirm me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind![^84]
 
 *Troparion:*
@@ -158,7 +158,7 @@ Having given birth unto the Benefactor, the Cause of good things, pour forth the
 *Troparion:*
 Assailed by cruel sicknesses and painful passions, do thou help me, O Virgin; for I know thee to be an inexhaustible, unfailing treasury of healings, O all-immaculate one!
 
-*Another Heirmos:*
+*Another Irmos:*
 O Thou Who in the beginning didst establish the heavens in understanding, and didst found the earth upon the waters, establish me, O Christ, upon the rock of Thy commandments, for there is none holy besides Thee, O only Lover of mankind![^85]
 
 *Troparion:*
@@ -182,7 +182,7 @@ As a virgin and only one among women, who without seed didst bear God in the fle
 === LEAF p49 ===
 ...unto those who in faith worship thine all-holy childbearing!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard, O Lord, the mystery of Thy dispensation; I considered Thy works, and I glorified Thy Godhead![^87]
 
 *Troparion:*
@@ -197,7 +197,7 @@ Delighting in thy gifts, O most pure one, we sing a hymn of thanksgiving, knowin
 *Troparion:*
 Having thee as hope and confirmation, and an immovable wall of salvation, O all-hymned one, we are delivered from every distress.
 
-*Another Heirmos:*
+*Another Irmos:*
 Thou art my strength, O Lord, Thou art also my power; Thou art my God, Thou art my rejoicing, Who without leaving the bosom of the Father hast visited our poverty. Therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind![^88]
 
 *Troparion:*
@@ -212,7 +212,7 @@ Having passed through our learning and the external education of philosophy,[^90
 *Theotokion:*
 Borne upon the awesome shoulders of the cherubim, the Master, as upon a fiery throne, dwelt within thy womb, O pure one; and by the assumption of flesh He deified human nature, as the excellent one among the venerable, Athanasius, teaches, O only all-hymned one!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Enlighten us by Thy commandments, O Lord, and by Thine arm on high grant us Thy peace, O Lover of mankind![^91]
 
 *Troparion:*
@@ -231,7 +231,7 @@ Dispel the gloom of my transgressions, O Bride of God, by the shining of thy bri
 *Troparion:*
 Heal, O pure one, the infirmity of my soul, having accounted me worthy of thy visitation, and grant me health by thy prayers!
 
-*Another Heirmos:*
+*Another Irmos:*
 Why hast Thou cast me away from Thy presence, O unwaning Light, and an alien darkness has covered me, the wretched one? But turn me, and direct my ways unto the light of Thy commandments, I pray Thee![^93]
 
 *Troparion:*
@@ -246,7 +246,7 @@ Being an instrument of virtues and a receptacle of the gifts of grace of the Hol
 *Theotokion:*
 Fleshly lips cannot worthily hymn thee, O all-hymned one, who art higher than the cherubim and all creation; therefore, together with the divine Athanasius, pray the Master for all of us!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will pour out my prayer unto the Lord, and unto Him will I declare my sorrows, for my soul is full of evils, and my life has drawn near unto Hades; and like Jonah I pray: From corruption, O God, lead me up![^94]
 
 *Troparion:*

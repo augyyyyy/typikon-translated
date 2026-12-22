@@ -120,7 +120,7 @@ At Compline, after **"Our Father"**: we say the Kontakion of the Forefeast. *Glo
 
 At Matins, at **"God is the Lord"**: the Resurrection Troparion, twice. *Glory, both now:* of the Forefeast; and the rest through to the Resurrection Canon.
 
-Resurrection Canon with its Heirmos to 4; and of the Theotokos to 2; and of the Forefeast to 4; and of the Triodion to 4. Katavasia of the feast.
+Resurrection Canon with its Irmos to 4; and of the Theotokos to 2; and of the Forefeast to 4; and of the Triodion to 4. Katavasia of the feast.
 
 *If it is Meatfare Sunday:*
 
@@ -158,11 +158,11 @@ At Compline, after **"It is truly meet"**, the Kontakion of the Forefeast.
 
 At Matins, at **"God is the Lord"**, the Troparion of the Forefeast, twice. *Glory:* of the Saint. *Both now:* of the Forefeast.
 
-After Kathisma 1, the litany, and the Sessional Hymn of the Forefeast. After Kathisma 2, the Sessional Hymn of the Triodion, without litany. Canon of the Forefeast with its Heirmos to 8; and of the Saint to 4.
+After Kathisma 1, the litany, and the Sessional Hymn of the Forefeast. After Kathisma 2, the Sessional Hymn of the Triodion, without litany. Canon of the Forefeast with its Irmos to 8; and of the Saint to 4.
 
 *Where the Triodion triode arrives:*
 
-We chant the Canon of the Forefeast with its Heirmos to 4; and 3 troparia of the Martyr to 2; and of the Triodion to 8. Katavasia of the Triodion.
+We chant the Canon of the Forefeast with its Irmos to 4; and 3 troparia of the Martyr to 2; and of the Triodion to 8. Katavasia of the Triodion.
 
 After Ode 3, the Kontakion and Ikos, and the Sessional Hymn of the Saint. *Glory, both now:* of the Forefeast.
 
@@ -190,11 +190,11 @@ At Matins, at **"God is the Lord"**, the Troparion of the Forefeast, twice. *Glo
 
 After Kathisma 1, the Sessional Hymn of the Forefeast. After Kathisma 2, the Sessional Hymn of the Triodion, twice. *Glory, both now:* Stavrotheotokion, without litany.
 
-Canon of the Forefeast with its Heirmos to 6; and of the Saint to 4; and of the Triodion to 4.
+Canon of the Forefeast with its Irmos to 6; and of the Saint to 4; and of the Triodion to 4.
 
 *When the triode arrives:*
 
-We chant the Canon of the Forefeast with its Heirmos to 4; and 3 troparia of the Saint to 2; and of the Triodion to 8: the appointed ode of the current canon to 4, and of the second triode to 4. The first triode was sung beforehand at Compline.
+We chant the Canon of the Forefeast with its Irmos to 4; and 3 troparia of the Saint to 2; and of the Triodion to 8: the appointed ode of the current canon to 4, and of the second triode to 4. The first triode was sung beforehand at Compline.
 
 After Ode 3, the Kontakion of the Saint, and his Sessional Hymn. *Glory, both now:* of the Forefeast.
 
@@ -224,7 +224,7 @@ At Matins, at **"God is the Lord"**, the Troparion of the Forefeast, twice. *Glo
 
 After the Kathismata, both Sessional Hymns of the Fathers. *Both now:* of the Forefeast.
 
-Canon of the Forefeast with its Heirmos to 6, the heirmoi twice; and of the Fathers to 8. Katavasia: the Heirmos of the Triodion. The Heirmos of the Triodion is sung once for the ode; and at the end we conclude with that same Heirmos.
+Canon of the Forefeast with its Irmos to 6, the irmoi twice; and of the Fathers to 8. Katavasia: the Irmos of the Triodion. The Irmos of the Triodion is sung once for the ode; and at the end we conclude with that same Irmos.
 
 After Ode 3, the Kontakion and Ikos of the Forefeast; and the Sessional Hymn of the Fathers. *Glory, both now:* of the Forefeast.
 
@@ -278,7 +278,7 @@ At Matins, at **"God is the Lord"**: the Resurrection Troparion, twice. *Glory, 
 
 We append also the third Psalm: **"By the waters of Babylon"**. Then the Megalynarion of the feast, and the Sessional Hymns of the feast, once each; and the reading of the feast. The Hymns of Ascent of the Tone; the Prokeimenon of the feast; **"Let every breath"**; the Gospel of the feast; **"Having beheld the Resurrection of Christ"**; and Psalm 50; the sticheron of the feast.
 
-Resurrection Canon with its Heirmos to 4; and of the Triodion to 4; and of the feast to 6. Katavasia of the feast, both choirs together.
+Resurrection Canon with its Irmos to 4; and of the Triodion to 4; and of the feast to 6. Katavasia of the feast, both choirs together.
 
 *If it is Meatfare Sunday:*
 
@@ -356,7 +356,7 @@ We chant at Great Vespers all according to what is prescribed above: the Prokeim
 
 At Matins, at **"God is the Lord"**, the Troparion of the feast, twice. *Glory:* of the Fathers. *Both now:* of the feast. After the Kathismata, the Sessional Hymns of the feast, and the reading of the feast. After the Polyeleos, the Sessional Hymn of the feast. Hymns of Ascent, the first antiphon of Tone 4; the Prokeimenon; **"Let every breath"**; the Gospel; and after Psalm 50, the sticheron of the feast.
 
-Canon of the feast with its Heirmos to 8, and of the Fathers to 6. Katavasia of the feast. After Ode 3, the Kontakion and Ikos of the Fathers; and their Sessional Hymn, twice. *Glory, both now:* of the feast. After Ode 6, the Kontakion and Ikos of the feast; and we read the Synaxarion. At Ode 9, we chant **"More honorable"**; the Exapostilarion of the feast. *Glory:* of the Fathers. *Both now:* of the feast.
+Canon of the feast with its Irmos to 8, and of the Fathers to 6. Katavasia of the feast. After Ode 3, the Kontakion and Ikos of the Fathers; and their Sessional Hymn, twice. *Glory, both now:* of the feast. After Ode 6, the Kontakion and Ikos of the feast; and we read the Synaxarion. At Ode 9, we chant **"More honorable"**; the Exapostilarion of the feast. *Glory:* of the Fathers. *Both now:* of the feast.
 
 At the Praises, 3 stichera of the feast, and 3 of the Fathers. *Glory:* of the Fathers. *Both now:* of the feast.
 
@@ -396,7 +396,7 @@ At **"God is the Lord"**, the Resurrection Troparion, twice. *Glory, both now:* 
 
 We chant the Polyeleos, and we append also the third Psalm: **"By the waters of Babylon"**; the Hymns of Ascent; and the Prokeimenon of the Tone; **"Let every breath"**; the Resurrection Gospel; **"Having beheld the Resurrection of Christ"**; and the rest.
 
-Resurrection Canon with its Heirmos to 4; and of the Theotokos to 2; and of the Triodion to 4; and of the feast to 4. Katavasia of the feast.
+Resurrection Canon with its Irmos to 4; and of the Theotokos to 2; and of the Triodion to 4; and of the feast to 4. Katavasia of the feast.
 
 *If on Meatfare Sunday:*
 
@@ -428,11 +428,11 @@ At the Aposticha, the Idiomelon of the Triodion for the day, twice, and the Mart
 
 At Matins: at **"God is the Lord"**, the Troparion of the feast, twice. *Glory:* of the Saint, if there is one; *Both now:* of the feast. After the Kathismata, the Sessional Hymns of the feast.
 
-Canon of the feast with its Heirmos to 8; and of the Menaion to 4.
+Canon of the feast with its Irmos to 8; and of the Menaion to 4.
 
 *Where the triode occurs:*
 
-We chant the Canon of the feast with its Heirmos to 4; and of the Menaion, 3 troparia to 2; and of the Triodion to 8. If the Saint has a Kontakion and Ikos, we say them after Ode 3. Then the Sessional Hymn of the Triodion, written after Kathisma 2. *Glory:* of the Saint. *Both now:* of the feast. After Ode 6, the Kontakion and Ikos of the feast. After Ode 9, the Exapostilarion of the feast. *Glory:* of the Saint; *Both now:* of the feast. If not, *Glory, both now:* of the feast.
+We chant the Canon of the feast with its Irmos to 4; and of the Menaion, 3 troparia to 2; and of the Triodion to 8. If the Saint has a Kontakion and Ikos, we say them after Ode 3. Then the Sessional Hymn of the Triodion, written after Kathisma 2. *Glory:* of the Saint. *Both now:* of the feast. After Ode 6, the Kontakion and Ikos of the feast. After Ode 9, the Exapostilarion of the feast. *Glory:* of the Saint; *Both now:* of the feast. If not, *Glory, both now:* of the feast.
 
 At the Praises, 4 stichera of the feast from the aposticha of that day. *Glory, both now:* of the feast.
 
@@ -454,11 +454,11 @@ We chant Great Compline, beginning at **"When I called"**; at which we chant the
 
 At Matins, at **"God is the Lord"**, the Troparion of the feast, twice. *Glory:* of the Saint, if there is one; *Both now:* of the feast. If not, *Glory, both now:* of the feast. After the Kathismata, the Sessional Hymns of the feast.
 
-Canon of the feast with its Heirmos to 6; and of the Menaion to 4; and of the Triodion to 4.
+Canon of the feast with its Irmos to 6; and of the Menaion to 4; and of the Triodion to 4.
 
 *When the triode arrives:*
 
-We chant the Canon of the feast with its Heirmos to 4; and of the Menaion to 2, the first two troparia as one; and of the Triodion to 8: the appointed ode of the current canon to 4, and of the second triode to 4; the first triode was sung beforehand at Compline.
+We chant the Canon of the feast with its Irmos to 4; and of the Menaion to 2, the first two troparia as one; and of the Triodion to 8: the appointed ode of the current canon to 4, and of the second triode to 4; the first triode was sung beforehand at Compline.
 
 After Ode 3, the Kontakion of the Saint; then the Sessional Hymn of the Triodion. *Glory:* of the Saint. *Both now:* of the feast. After Ode 6, the Kontakion and Ikos of the feast, and the Prologue. After Ode 9, the Exapostilarion of the Saint, if there is one; *Glory, both now:* of the feast. If not, of the feast twice.
 
@@ -480,7 +480,7 @@ On Friday evening, after the dismissal of the Hours, we begin Vespers immediatel
 
 At Matins, at **"God is the Lord"**, the Troparion of the feast, twice. *Glory:* of the Fathers. *Both now:* of the feast. After their Kathismata, the Sessional Hymns of the Fathers, twice each. *Glory, both now:* of the feast; and the reading of the feast, or of the Fathers.
 
-Canon of the feast with its Heirmos to 6, and of the Fathers to 8. Katavasia of the feast. After Ode 3, the Kontakion and Ikos of the feast, and the Sessional Hymn of the Fathers, twice. *Glory, both now:* of the feast. After Ode 6, the Kontakion and Ikos of the Fathers. The Exapostilarion of the Fathers. *Glory, both now:* of the feast.
+Canon of the feast with its Irmos to 6, and of the Fathers to 8. Katavasia of the feast. After Ode 3, the Kontakion and Ikos of the feast, and the Sessional Hymn of the Fathers, twice. *Glory, both now:* of the feast. After Ode 6, the Kontakion and Ikos of the Fathers. The Exapostilarion of the Fathers. *Glory, both now:* of the feast.
 
 At the Praises, 3 stichera of the feast from the aposticha of that day, and 3 of the Fathers. *Glory:* of the Fathers. *Both now:* of the feast. Great Doxology; Troparion of the Fathers. *Glory, both now:* of the feast; the litanies; and the dismissal. And the usual procession into the narthex; and the First Hour.
 
@@ -552,7 +552,7 @@ The service of the Saint of the day is chanted at Compline, or as the superior d
 
 At Matins, at **"God is the Lord"**, the Troparion of the feast, thrice. After the Kathismata, the Sessional Hymns of the feast.
 
-Canon of the feast with its Heirmos to 14. Where the triode occurs, we chant the canon of the feast with its Heirmos to 6, and of the Triodion to 8.
+Canon of the feast with its Irmos to 14. Where the triode occurs, we chant the canon of the feast with its Irmos to 6, and of the Triodion to 8.
 
 After Ode 3, the Sessional Hymn of the Triodion, written after Kathisma 2. *Glory, both now:* of the feast.
 
@@ -576,7 +576,7 @@ At the Aposticha, the Idiomelon of the Triodion for the day, twice, and the Mart
 
 At Matins, at **"God is the Lord"**, the Troparion of the feast, twice. *Glory:* of the Fathers. *Both now:* of the feast. After the Kathismata, the Sessional Hymns of the feast.
 
-Canon of the feast with its Heirmos to 8, and of the Fathers to 6. Katavasia of the feast.
+Canon of the feast with its Irmos to 8, and of the Fathers to 6. Katavasia of the feast.
 
 After Ode 3, the Kontakion and Ikos of the Fathers; and their Sessional Hymn, twice. *Glory, both now:* of the feast.
 

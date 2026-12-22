@@ -4,7 +4,7 @@
 *Katavasia:*
 *I have heard Thy voice, O Lord:*[^1335]
 
-*Canon of the Feast. Ode 5. Heirmos:*
+*Canon of the Feast. Ode 5. Irmos:*
 Washed by the cleansing of the Spirit from the dark and defiled poison of the enemy, we have come unto a new and unerring path, leading unto inaccessible joy, accessible only unto those with whom God is reconciled.[^1336]
 
 *Troparion of the Feast:*
@@ -13,7 +13,7 @@ The Creator, having seen in the gloom of transgressions him whom His crafty fing
 *Troparion of the Feast:*
 With piety let us run diligently unto the most pure fountains of the saving stream, beholding the Word from incorruptible things, bringing ladles of divine thirst, sweetly healing the disease of the world.
 
-*Another Canon of the Saint. Ode 5. Heirmos:*
+*Another Canon of the Saint. Ode 5. Irmos:*
 Thou hast been a mediator between God and men, O Christ God; for through Thee, O Master, we have access from the night of ignorance unto Thy Father, the Prince of Light.[^1338]
 
 *Troparion:*
@@ -31,7 +31,7 @@ Lo, in thy womb, O all-pure Mother of God, thou didst have Christ God beyond wor
 *Katavasia:*
 *Jesus, the Prince of Life:*[^1342]
 
-*Canon of the Feast. Ode 6. Heirmos:*
+*Canon of the Feast. Ode 6. Irmos:*
 With an all-blessed voice, the Father declared Him the beloved Whom He brought forth from His belly: Yea, He says, this radiant Son, being of one essence, hath come forth from the human race: My living Word, and a man by providence.[^1343]
 
 *Troparion of the Feast:*
@@ -41,7 +41,7 @@ Strangely bleating in the belly of the sea monster of the deep for three nights,
 *Troparion of the Feast:*
 When heaven was opened, as the all-radiant Scriptures say, the disciple sees the Spirit sent from the Father, abiding upon the most pure Word, having descended as a dove in an ineffable manner, and appearing unto the people who had come unto the Master.[^1345]
 
-*Another Canon of the Saint. Ode 6. Heirmos:*
+*Another Canon of the Saint. Ode 6. Irmos:*
 Wallowing in the abyss of sins, I call upon the unfathomable abyss of Thy compassion: bring me up from corruption, O God![^1346]
 
 *Troparion:*
@@ -65,7 +65,7 @@ Planted in the courts of thy Lord,[^1350] thou didst blossom forth beautifully b
 *Ikos:*
 A man indeed thou wast by nature, O father, yet thou didst appear as a fellow citizen of the angels; for having lived upon earth as though bodiless, O wise one, thou didst cast away all carnal forethought. Therefore thou hearest also from us: Rejoice, scion of a pious father! Rejoice, branch of a reverent mother! Rejoice, all-comely citizen of the wilderness! Rejoice, many-lighted luminary of the universe! Rejoice, for from youth thou didst follow Christ! Rejoice, for thou didst wither the pleasures of the flesh! Rejoice, mediator of salvation for monks! Rejoice, image of consolation for those in despondency! Rejoice, thou who didst deliver many from deceit! Rejoice, granting streams of marvels! Rejoice, thou who didst care for the poor! Rejoice, our protector and deliverer! Rejoice, O father Theodosius!
 
-*Canon of the Feast. Ode 7. Heirmos:*
+*Canon of the Feast. Ode 7. Irmos:*
 The high flame of the furnace, which carried the pious youths, burned the heads of the dragons with a stream...
 
 === LEAF p223 ===
@@ -80,7 +80,7 @@ Having parted the Jordan of old, the people of Israel pass over on dry land;[^13
 *Troparion of the Feast:*
 We know that the all-destructive flood first mercifully brought all unto corruption, O Thou Who hast wrought exceeding great and strange wonders! But now, O Christ, Thou hast drowned sin out of loving compassion and for the salvation of mankind.[^1353]
 
-*Another Canon of the Saint. Ode 7. Heirmos:*
+*Another Canon of the Saint. Ode 7. Irmos:*
 The God-opposing decree of the lawless tyrant lifted up the high flame, but Christ stretched forth the spiritual dew unto the pious youths: He Who is blessed and supremely glorified.[^1354]
 
 *Troparion:*
@@ -104,7 +104,7 @@ A pure conception and incorrupt childbearing thou alone didst show forth, remain
 *Katavasia:*
 *The pious youths in the furnace:*[^1358]
 
-*Canon of the Feast. Ode 8. Heirmos:*
+*Canon of the Feast. Ode 8. Irmos:*
 Free...
 
 
@@ -117,7 +117,7 @@ Bedewed in the fire of the three-fold vision of God, illuminated by three all-ra
 *Troparion of the Feast:*
 Let every earthly nature be made white, being now raised from its fall unto heaven; for washed by the flowing streams through the Word by Whom all things are preserved, it hath escaped former sins, having been washed most brightly.
 
-*Another Canon of the Saint. Ode 8. Heirmos:*
+*Another Canon of the Saint. Ode 8. Irmos:*
 The fiery furnace of old in Babylon divided its operation by the divine command, burning the Chaldeans, but bedewing the faithful, who sang: Bless the Lord, all ye works of the Lord![^1360]
 
 *Troparion:*
@@ -147,7 +147,7 @@ Him Who is inseparable from the Father, Who dwelt in thy womb in a God-manly man
 *Katavasia:*
 *A most glorious mystery:*[^1365]
 
-*Canon of the Feast. Ode 9. Heirmos:*
+*Canon of the Feast. Ode 9. Irmos:*
 O the marvels of thy childbearing beyond understanding! O all-pure bride, blessed Mother, through whom having obtained all-perfect salvation, we worthily praise Him as Benefactor, bringing as a gift a hymn of thanksgiving.[^1366]
 
 *Troparion of the Feast:*
@@ -156,7 +156,7 @@ We have known the things revealed unto Moses by the bush; come with strange stat
 *Troparion of the Feast:*
 Perfecting human nature, O King without beginning, by communion with the Spirit, Thou anointest it, having washed it with pure streams from darkness; and having put to shame the haughty power, Thou hast now granted us an unending life.
 
-*Another Canon of the Saint. Ode 9. Heirmos:*
+*Another Canon of the Saint. Ode 9. Irmos:*
 The Son of the unoriginate Father, God and Lord, having become incarnate of the Virgin, hath appeared unto us, to enlighten those in darkness, to gather the scattered; therefore we magnify the all-hymned Mother of God.[^1368]
 
 *Troparion:*
@@ -252,7 +252,7 @@ Today Christ hath come to be baptized in the Jordan; today John touches the crow
 
 *At Matins, at "God is the Lord," the Resurrection Troparion, twice; Glory... Both now... of the Feast. After the kathismata, the Resurrection Sessional Hymns, with their Theotokia. And a reading in the Commentary Gospel, for the Sunday after the Enlightenment. After the Blameless, the Troparia "The Angelic Host"; and the Hypakoe of the tone. And a reading for the Sunday of the Publican and the Pharisee. The Anavathmoi, and the Prokeimenon of the tone. The Resurrection Gospel. "Having beheld the Resurrection of Christ." Psalm 50. Glory, Tone 8: "Open unto me the doors of repentance." Both now, Theotokion: "Guide me upon the paths of salvation." Then, "Have mercy on me, O God," and "When I ponder the multitude of evil deeds I have done." And the customary prayer: "Save, O God, Thy people."*
 
-*The Resurrection Canon with the heirmos on 4; and of the Feast on 4; and of the Triodion on 6. Katavasia of the Feast. After Ode 3, the Kontakion and Ikos of the Feast, and the Sessional Hymn; Glory... Both now... of the Triodion. After Ode 6, the Kontakion and Ikos of the Triodion. At Ode 9, we sing "More honorable than the Cherubim." The Resurrection Exapostilarion; Glory, of the Feast; Both now, of the Triodion. At the Praises, 3 Resurrection Stichera, and 3 of the Feast; and of the Triodion, Tone 3, with the verses: "Arise, O Lord my God"; for the Publican and the Pharisee: on 5, "I will confess unto Thee, O Lord": "The boastful voice of the Pharisee." Glory: "Through the deeds of boasting." Both now: "All-blessed art thou." And the Great Doxology. After the Trisagion, the Resurrection Troparion only. Litanies, and Dismissal. And the customary litiya in the narthex, in which we sing: Glory... Both now... the Gospel Sticheron. And the First Hour. At the Hours, the Resurrection Troparion; Glory, of the Feast; Both now, the Theotokion of the Hours. After "Our Father," the Kontakion of the Feast, and the complete dismissal. Likewise at the other Hours, we say the Resurrection Troparion and of the Feast; and we alternate the Kontakia.*
+*The Resurrection Canon with the irmos on 4; and of the Feast on 4; and of the Triodion on 6. Katavasia of the Feast. After Ode 3, the Kontakion and Ikos of the Feast, and the Sessional Hymn; Glory... Both now... of the Triodion. After Ode 6, the Kontakion and Ikos of the Triodion. At Ode 9, we sing "More honorable than the Cherubim." The Resurrection Exapostilarion; Glory, of the Feast; Both now, of the Triodion. At the Praises, 3 Resurrection Stichera, and 3 of the Feast; and of the Triodion, Tone 3, with the verses: "Arise, O Lord my God"; for the Publican and the Pharisee: on 5, "I will confess unto Thee, O Lord": "The boastful voice of the Pharisee." Glory: "Through the deeds of boasting." Both now: "All-blessed art thou." And the Great Doxology. After the Trisagion, the Resurrection Troparion only. Litanies, and Dismissal. And the customary litiya in the narthex, in which we sing: Glory... Both now... the Gospel Sticheron. And the First Hour. At the Hours, the Resurrection Troparion; Glory, of the Feast; Both now, the Theotokion of the Hours. After "Our Father," the Kontakion of the Feast, and the complete dismissal. Likewise at the other Hours, we say the Resurrection Troparion and of the Feast; and we alternate the Kontakia.*
 
 
 === LEAF p229 ===

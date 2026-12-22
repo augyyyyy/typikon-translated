@@ -8,7 +8,7 @@
 
 *Theotokion:* O all-praised Virgin, sole steadfast help toward God for the faithful who are in the world: deliver me from darkness and from the torment prepared for those who live wickedly!
 
-*Another Tri-ode [Canon, by St. Theodore the Studite]. Heirmos: We offer a song unto Thee...*
+*Another Tri-ode [Canon, by St. Theodore the Studite]. Irmos: We offer a song unto Thee...*
 
 *Troparion:* Behold, the time of repentance is come! Therefore, brethren, let us begin in a god-fearing mind, crying aloud: Bless the Lord, all ye works of the Lord! (Dan. 3:57 [LXX]).
 
@@ -22,9 +22,9 @@
 
 *We praise, we bless, we worship the Lord, singing and supreme-exalting Him unto all ages!*
 
-*Heirmos:* We offer a song unto Thee, as do the bodiless hosts, even as did the children in the furnace; and singing, we say: Bless the Lord, all ye works of the Lord! (Dan. 3:57 [LXX]).
+*Irmos:* We offer a song unto Thee, as do the bodiless hosts, even as did the children in the furnace; and singing, we say: Bless the Lord, all ye works of the Lord! (Dan. 3:57 [LXX]).
 
-*Ode 9. Heirmos: Radiant...*
+*Ode 9. Irmos: Radiant...*
 
 *Troparion:* In peaceful disposition and in pure love, let us faithful receive the most sacred season of the Holy Fast, asking...
 
@@ -38,7 +38,7 @@
 
 *Theotokion:* Cease not to pray for us unto the Good One, Who alone knows our weakness: to deliver from famine, destruction, earthquake, and every affliction the city that honors thee, O Mother of God, Hope of the earthborn!
 
-*Another Tri-ode [Canon, by St. Theodore the Studite]. Heirmos: Thee, the gate beheld...*
+*Another Tri-ode [Canon, by St. Theodore the Studite]. Irmos: Thee, the gate beheld...*
 
 *Troparion:* The season of repentance hath been brought in, O my soul: neglect it not! Give bread to the hungry; pray unto God every day, and night, and hour, that He may save thee! (Isa. 58:7).
 
@@ -48,7 +48,7 @@
 
 *Both now... Theotokion:* Thou art the boast, the hope, and the protectress of the faithful, O Virgin: with songs of praises we unceasingly glorify thee, O Mary, Mother of God: save Thy servants!
 
-*Heirmos:* Thee, the gate beheld by the Prophet Ezekiel, through which none hath passed save God alone, O Virgin Mother of God, do we magnify in hymns! (Ezek. 44:2).
+*Irmos:* Thee, the gate beheld by the Prophet Ezekiel, through which none hath passed save God alone, O Virgin Mother of God, do we magnify in hymns! (Ezek. 44:2).
 
 *Exapostilarion in the Octoechos; to the Saint, Sessional hymn; Exapostilarion to the Saint, if there be one. But if not, Sessional hymn and Kontakion. After the Doxology, four prostrations. At the Aposticha...*
 
@@ -96,7 +96,7 @@
 
 *In the evening: At "Lord, I have cried," Stichera of the Feast on 6. Glory... Both now... of the Feast. At the Aposticha: The Idiomelon of the day, twice; and For the Martyrs, with its verses and the usual prayers. Glory... Both now... of the Feast. Troparion of the Feast. To the Saint of the day we sing at Compline, or as the Superior wills. Concerning this, (see fol. 3 and fol. 30)[^256].*
 
-*At Matins: At "God is the Lord," Troparion of the Feast, thrice. After the Kathismata: Sessional hymns of the Feast. Canon of the Feast with the Heirmos on 14. But where the Tri-ode occurs, we sing the Canon of the Feast on 10, and in the Triodion on 4. After Ode 3: Sessional hymn in the Triodion, which was sung after the 2nd Kathisma; Glory... Both now... of the Feast. After Ode 6: Kontakion and Ikos of the Feast. At Ode 9: We sing the "More honorable." Exapostilarion of the Feast, twice. At the Praises: Stichera of the Feast on 4. Glory... Both now... of the Feast. At the Aposticha: The Idiomelon of the day, twice; and For the Martyrs. Glory... Both now... of the Feast. Troparion of the Feast. Litany, and Dismissal.*
+*At Matins: At "God is the Lord," Troparion of the Feast, thrice. After the Kathismata: Sessional hymns of the Feast. Canon of the Feast with the Irmos on 14. But where the Tri-ode occurs, we sing the Canon of the Feast on 10, and in the Triodion on 4. After Ode 3: Sessional hymn in the Triodion, which was sung after the 2nd Kathisma; Glory... Both now... of the Feast. After Ode 6: Kontakion and Ikos of the Feast. At Ode 9: We sing the "More honorable." Exapostilarion of the Feast, twice. At the Praises: Stichera of the Feast on 4. Glory... Both now... of the Feast. At the Aposticha: The Idiomelon of the day, twice; and For the Martyrs. Glory... Both now... of the Feast. Troparion of the Feast. Litany, and Dismissal.*
 
 *At the Liturgy: The Beatitudes of the Feast, Ode 4, on 6. After the Little Entrance: Troparion of the Feast; Glory... Both now... Kontakion of the Feast. Prokeimenon, Alleluia, and Communion Hymn of the Feast; Epistle and Gospel of the day.*
 
@@ -122,7 +122,7 @@ Having ineffably conceived Wisdom and the Word in thy womb, O Mother of God, tho
 
 *Tri-ode [Canon], the Work of Lord Joseph [the Hymnographer], Tone 3.*[^261]
 
-*Ode 2. Heirmos:* As the rain upon the grass, and as the frost upon the hay, so let my words come down upon the earth! (Deut. 32:2).
+*Ode 2. Irmos:* As the rain upon the grass, and as the frost upon the hay, so let my words come down upon the earth! (Deut. 32:2).
 
 *Troparion:* As the dawn hath the ray of repentance shone forth unto us: the portals of bright abstinence!
 
@@ -132,7 +132,7 @@ Having ineffably conceived Wisdom and the Word in thy womb, O Mother of God, tho
 
 *Both now... Theotokion:* O all-praised Virgin, be thou unto us the way of repentance, leading unto the portals of salvation!
 
-*Another Tri-ode [Canon, by St. Theodore the Studite]. Heirmos, Tone 2: Give heed, O my people...*
+*Another Tri-ode [Canon, by St. Theodore the Studite]. Irmos, Tone 2: Give heed, O my people...*
 
 === LEAF p96 ===
 
@@ -146,9 +146,9 @@ Having ineffably conceived Wisdom and the Word in thy womb, O Mother of God, tho
 
 *Both now... Theotokion:* O pure Virgin Mother, entreat the Word Whom thou didst enflesh as man, O Virgin, that He may save Thy servants from tribulations!
 
-*Heirmos:* Give heed, O My people, unto My law; incline your ear unto the words of My mouth: for I have called upon Thy Name, O Lord! (Ps. 77:1 [LXX 77:1 / MT 78:1]; Deut. 32:1).
+*Irmos:* Give heed, O My people, unto My law; incline your ear unto the words of My mouth: for I have called upon Thy Name, O Lord! (Ps. 77:1 [LXX 77:1 / MT 78:1]; Deut. 32:1).
 
-*Ode 8. Heirmos:* Him Who was begotten of the beginningless Father before the ages as God, and in these latter times was clothed in flesh from the Virgin as perfect man and true God: praise, bless, and supreme-exalt Him unto all ages!
+*Ode 8. Irmos:* Him Who was begotten of the beginningless Father before the ages as God, and in these latter times was clothed in flesh from the Virgin as perfect man and true God: praise, bless, and supreme-exalt Him unto all ages!
 
 *Troparion:* The time of remorse is come, to show fruits of repentance worthy of God! Strive, O my soul: arise and cry aloud diligently in fasting and prayers: Praise, bless, and supreme-exalt Him unto all ages! (Matt. 3:8; Luke 3:8).
 
@@ -160,7 +160,7 @@ Having ineffably conceived Wisdom and the Word in thy womb, O Mother of God, tho
 
 *Both now... Theotokion:* O Maiden, who didst make heavenly our earthly mingled nature: show forth the furrow of my frozen and corrupted soul fruitful with virtues by the rain of thy compassions, crying and supreme-exalting Christ unto the ages!
 
-*Another Tri-ode [Canon, by St. Theodore the Studite]. Heirmos: In the bush unto Moses...*
+*Another Tri-ode [Canon, by St. Theodore the Studite]. Irmos: In the bush unto Moses...*
 
 *Troparion:* Let us now thoroughly purify ourselves, not only with foods, but also with deeds; and let us faithful begin with fervent intent, that we may appear joyful unto the Creator unto the ages!
 
@@ -176,9 +176,9 @@ Having ineffably conceived Wisdom and the Word in thy womb, O Mother of God, tho
 
 *We praise, we bless, we worship the Lord!*
 
-*Heirmos:* Him Who prefigured of old upon Mount Sinai the wonder of the Virgin in the bush unto Moses: sing, bless, and supreme-exalt Him unto all ages! (Exod. 3:2).
+*Irmos:* Him Who prefigured of old upon Mount Sinai the wonder of the Virgin in the bush unto Moses: sing, bless, and supreme-exalt Him unto all ages! (Exod. 3:2).
 
-*Ode 9. Heirmos:* Thee, the unburnt Bush and holy Virgin, Mother of the Light and Mother of God, the hope of us all, do we magnify! (Exod. 3:2).
+*Ode 9. Irmos:* Thee, the unburnt Bush and holy Virgin, Mother of the Light and Mother of God, the hope of us all, do we magnify! (Exod. 3:2).
 
 *Troparion:* Open unto us the most pure bowels of Thy mercy, O Thou Who hast granted repentance unto men for salvation, O only Savior, plenteous in mercy!
 
@@ -192,7 +192,7 @@ Having ineffably conceived Wisdom and the Word in thy womb, O Mother of God, tho
 
 *Theotokion:* Hymning thee piously as our mighty protectress and sure hope, we pray: Entreat Thy Son, O Virgin, that we may be saved!
 
-*Another Tri-ode [Canon, by St. Theodore the Studite]. Heirmos: Thy virginity...*
+*Another Tri-ode [Canon, by St. Theodore the Studite]. Irmos: Thy virginity...*
 
 *Troparion:* Let us now thoroughly purify ourselves in fasting and in tears, and in great amendments of life, that we may find great mercy!
 
@@ -204,7 +204,7 @@ Having ineffably conceived Wisdom and the Word in thy womb, O Mother of God, tho
 
 *Both now... Theotokion:* In thee do we boast, and unto thee do we flee, O pure and venerable ever-virgin: deliver us all from torment!
 
-*Heirmos:* Thy virginity, O undefiled Mother of God, which the fire of the Godhead did not consume, do we ever magnify! Then: Glory to God in the highest...
+*Irmos:* Thy virginity, O undefiled Mother of God, which the fire of the Godhead did not consume, do we ever magnify! Then: Glory to God in the highest...
 
 *At the Aposticha, we sing the Idiomelon Sticheron, Tone 3:* Fondly, O ye peoples, let us embrace the Fast: for the beginning of spiritual struggles is arrived! Let us leave aside bodily luxury; let us cause the gifts of the soul to grow; let us suffer together as servants of Christ, that we may also be glorified together...
 

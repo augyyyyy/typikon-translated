@@ -3,7 +3,7 @@
 - **Monument ID**: `1491_krakow_fiol_octoechos`
 - **Total 2-Up Mid-Sentence Seams Stitched**: 259 boundaries (`11` sub-clause seam overlaps deduplicated)
 - **Inline Locus Milestones Inserted**: `[f. XvA]`, `[f. XrA]` across all 345 leaves
-- **Total Primitive Normalization & Drift Events**: 82 (`43` Podobens/Pokoin, `15` Psalm Stichoi, `13` Weekday Heirmoi, `11` Seam Deduplications)
+- **Total Primitive Normalization & Drift Events**: 82 (`43` Podobens/Pokoin, `15` Psalm Stichoi, `13` Weekday Irmoi, `11` Seam Deduplications)
 - **True Pre-Normalization AI Translation Drift Unified**: 47 occurrences
 - **Source-Text (1491 Slavonic) Scribal Truncations & Tier 3 Variations Classified**: 22 events
 

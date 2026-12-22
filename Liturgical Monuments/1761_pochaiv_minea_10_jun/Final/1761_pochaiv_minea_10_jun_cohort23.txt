@@ -1,7 +1,7 @@
 === LEAF p221 ===
 light: Rome, receiving thy blood, also boasts; but Tarsus rejoices yet more, and loves to venerate thy swaddling bands.[^913] O Peter, rock of faith, O Paul, boast of the universe, having come together from Rome, confirm us!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 This is our God, incarnate from the Virgin, and having deified our nature, unto Whom singing we cry: Glory to Thy power, O Lord!
 
 *Troparia:*
@@ -14,7 +14,7 @@ O Peter, fervently pray to open the Kingdom of Christ unto those who venerate th
 *Theotokion:*
 O Lady, all-hymned Birthgiver of God, having cleansed my thoughts by thy prayers, show me to be fruitful, O Mother of God of all.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Thou didst mount Thine horses, Thine Apostles, O Lord, and Thou didst take their reins into Thy hands; and Thy riding became salvation unto those who faithfully sing: Glory to Thy power, O Lord!
 
 *Troparia:*
@@ -27,7 +27,7 @@ Damascus is worthily watered with a miracle: for from him, as of old from Paradi
 *Theotokion:*
 The Lord hath put down the mighty from their seats, as the Virgin and Mother said; and He hath filled with divine good things those who hunger, crying in faith: Glory to Thy power, O Lord!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Having acquired us as a chosen people by Thy blood, O Lord, grant Thy peace unto us, preserving Thy flock in oneness of mind.
 
 *Troparia:*
@@ -43,7 +43,7 @@ The feet and ankle bones of the lame were made straight by thy effectual voice: 
 *Theotokion:*
 God was united according to hypostasis, O pure one, being joined in flesh from thee, remaining immutable, bodiless according to His divine essence.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Enlighten us by Thy commandments, O Lord, and by Thy high arm grant Thy peace unto us, O Lover of Mankind.
 
 *Troparia:*
@@ -56,7 +56,7 @@ Truly thou rejoicest in the Lord, O venerable Paul, having departed from the bod
 *Theotokion:*
 Ever pray thy Son and our God, O unwedded Mary pure, to send mercy unto us the faithful.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Jonah, spending three days in the whale, prefigured Thee the Immortal One, O Christ, as dead of Thine own will, spending three days in the heart of the earth.
 
 *Troparia:*
@@ -69,7 +69,7 @@ Those who foolishly conspired to tempt the Holy Spirit, O Peter, thou didst put 
 *Theotokion:*
 Thou gavest birth to the Word of God, higher than every essence, incarnate for us; therefore we proclaim thee as Mother of God with lips and soul.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 I will pour out my prayer unto the Lord, and to Him will I proclaim my sorrows, for my soul is filled with evils, and my life has drawn near unto hades, and I pray like Jonah: Lead me up from corruption, O God!
 
 *Troparia:*
@@ -91,7 +91,7 @@ The firm and God-proclaimed preachers, the summit of Thine Apostles, O Lord, Tho
 *Ikos:*
 Make clear my tongue, O my Savior, having opened wide my mouth and filled it; soften my heart, that I may follow what I say, and that what I teach I may first do. For every one who does and teaches, He said, this one is great. For if I speak and do not do, I am accounted as sounding brass. Therefore grant me to speak what is fitting and to do what is profitable, O Thou Who alone knowest what is in the heart.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the beginning the unoriginate Word, with the Father and the Spirit, the Only-begotten Son: Blessed art Thou and exalted above all, O God of our fathers!
 
 *Troparia:*
@@ -110,7 +110,7 @@ He Who shone forth before the ages from the Father, God the Word...
 === LEAF p224 ===
 incarnate from thee, all we bless, as the Mother of God of all.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 In the plain of Dura of old, the tyrant set up a furnace for the torment of the God-bearers; wherein the three youths hymned the one God, singing triply, saying: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -125,7 +125,7 @@ Taken up in ecstasy, thou didst reach the third heaven, O exceedingly rich one, 
 *Theotokion:*
 As rain upon the fleece, Christ God came down upon thee, O Virgin, and came forth bearing flesh from thee, uniting what before was separated, granting peace upon earth and in heaven: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 By Thy divine, unapproachable power, O Christ, Thou didst bedew Thy venerable youths in the flame, who cry: Bless the Lord, all ye works of the Lord!
 
 *Troparia:*
@@ -138,7 +138,7 @@ O Christ Who didst declare the Gentiles cleansed unto Peter: by the spiritual da
 *Theotokion:*
 O radiant Virgin, who in the flesh gavest birth unto God the Word: having driven away the darkness of my soul by thy prayers, enlighten me as I cry: Bless the Lord, all ye works of the Lord!
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Unto Him Who was glorified
 
 === LEAF p225 ===
@@ -154,7 +154,7 @@ Thou hast fought the good fight, and having finished thy course lawfully, thou h
 *Theotokion:*
 Rejoice, O fiery throne of the Lord; rejoice, O Bride unwedded, Virgin; rejoice, O cloud that didst cause the Sun of Righteousness to dawn, Whom we exalt above all unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thee, the all-glorious Bride and all-holy Mother of God, who didst give birth to the Creator of invisible and all visible things, in hymns we magnify.
 
 *Troparia:*
@@ -169,7 +169,7 @@ All that is thine is filled with glory, sanctification, and wonders: thy words, 
 *Theotokion:*
 The Fruit of thy womb made us choristers to sing a hymn unto thee, who gavest birth to Joy, loudly proclaiming: Rejoice!
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Thou hast surpassed the ordinances of nature, having conceived the Creator and Lord, and hast become the door of salvation to the world; therefore, O Mother of God, unceasingly we magnify thee.
 
 *Troparia:*
@@ -287,8 +287,8 @@ O divine trumpets of the Comforter, sounding forth the breath of words of salvat
 *Glory... Both now... Theotokion:*
 He was not separated from the divine nature, becoming flesh in thy womb; but God became man and remained [God], Who after childbearing preserved thee a Virgin Mother, all-immaculate as before childbearing, the only Lord: Him fervently entreat, to grant us great mercy.
 
-*Canon of Peter and Paul, with the Heirmos on 8. Whose Acrostic is: "I honor Peter, and praise Paul with understanding."*[^938]
-*Tone 4, Ode 1. Heirmos:*
+*Canon of Peter and Paul, with the Irmos on 8. Whose Acrostic is: "I honor Peter, and praise Paul with understanding."*[^938]
+*Tone 4, Ode 1. Irmos:*
 I will open my mouth, and it shall be filled with the Spirit, and I will utter a word unto the Queen and Mother; and I will be seen keeping radiant festival, and rejoicing I will sing her wonders.
 
 *Troparia:*

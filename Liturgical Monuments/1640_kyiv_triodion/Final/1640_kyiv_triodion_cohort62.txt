@@ -2,7 +2,7 @@
 *(fol. 550)*
 *Theotokion:* Having beheld the precious Cross of Christ, O pure Theotokos, and having venerated it from the heart, vouchsafe us by thy prayers unto the Master to behold the precious Passions, cleansed from passions!
 
-*Another Canon, by Kyr Theodore. Tone 4, Ode 8. Heirmos: "The earth and all that is therein" (Землѧ̀ и҆ всѧ̀ ꙗ҆́же):*[^1651]
+*Another Canon, by Kyr Theodore. Tone 4, Ode 8. Irmos: "The earth and all that is therein" (Землѧ̀ и҆ всѧ̀ ꙗ҆́же):*[^1651]
 *For the Martyrs:*
 *Troparion:* O fair assembly, ye found life through death, O holy martyrs of Christ, in no wise fearing fire and sword, frost and wild beasts, and crying aloud: "Sing unto the Lord, and exalt Him above all unto all ages!"
 
@@ -25,10 +25,10 @@
 *(fol. 551)*
 settle them, O Merciful One, in the dwellings of the righteous, who bless and sing unto Thee, O Lord, and exalt Thee above all unto all ages!
 
-*Heirmos: "The earth and all that is therein" (Землѧ̀ и҆ всѧ̀ ꙗ҆́же на не́й):*
+*Irmos: "The earth and all that is therein" (Землѧ̀ и҆ всѧ̀ ꙗ҆́же на не́й):*
 The earth and all that is on it, the sea and all springs, the heaven of heavens, light and darkness, frost and heat, ye sons of men, ye priests: bless the Lord and exalt Him above all unto all ages!
 
-*Ode 9, Tone 4. Heirmos: "For He that is mighty has done to me" (Ꙗ҆́кѡ сотвори́ мнѣ̀):*[^1654]
+*Ode 9, Tone 4. Irmos: "For He that is mighty has done to me" (Ꙗ҆́кѡ сотвори́ мнѣ̀):*[^1654]
 *For the Martyrs:*
 *Troparion:* Being unbeguiling luminaries, O Passion-bearers of Christ, enlighten our thoughts, strengthen us to do the radiant and pure wills of God!
 
@@ -40,7 +40,7 @@ The earth and all that is on it, the sea and all springs, the heaven of heavens,
 *Theotokion:*
 *Theotokion:* Put to death the stirrings of my flesh, O thou who beyond understanding didst bear God in the flesh, and grant enlightenment to my thought, who art the pure cloud of Light!
 
-*Another Canon, by Kyr Theodore. Tone 4, Ode 9. Heirmos: "Let us all magnify" (Возвели́чимъ всѝ):*[^1655]
+*Another Canon, by Kyr Theodore. Tone 4, Ode 9. Irmos: "Let us all magnify" (Возвели́чимъ всѝ):*[^1655]
 *For the Martyrs:*
 *Troparion:* We all hymn your memories, O all-praised Martyrs, beholding the struggles of your sacred passions, and we magnify Christ Who has done marvelous things!
 
@@ -62,7 +62,7 @@ The earth and all that is on it, the sea and all springs, the heaven of heavens,
 *For the Departed:*
 *Troparion:* Remit, pardon, O compassionate One, those who have passed over unto Thee, the Lover of mankind, and give them rest in the dwellings of the elect; for Thou art the Life and Resurrection!
 
-*Heirmos: "Let us all magnify" (Возвели́чимъ всѝ):*
+*Irmos: "Let us all magnify" (Возвели́чимъ всѝ):*
 Let us all magnify Thy love for mankind, O Lord our Savior, glory of Thy servants, and crown of the faithful, Who hast magnified the memory of her who bore Thee!
 
 *Then: "It is truly meet to bless thee."*
@@ -121,7 +121,7 @@ Let us all magnify Thy love for mankind, O Lord our Savior, glory of Thy servant
 
 *At Great Vespers: After the Evening Psalm [Psalm 103]: "Blessed is the man," the entire Kathisma. At "Lord, I have cried": Resurrection stichera, 3; and Anatolian, 1; and of the feast, 6. Glory: Tone 6: "The Archangel Gabriel was sent." Both now: Dogmatic Theotokion of Tone 1. Entrance. Prokeimenon of the day. Readings of the feast, 3: First: "Moses went into the tent" [Ex. 3:1-8]; Second: "The Lord created Me" [Prov. 8:22-30]; Third: "It shall come to pass from the eighth day" [Ezek. 43:27-44:4].[^1670] At the Litiya: Stichera of the feast, all. At the Aposticha: Resurrection stichera. Glory, both now: for the feast, Tone 4: "Today is the joy of the Annunciation." At the blessing of the loaves: Troparion of the feast, thrice; and reading from the Epistles of the Apostles.*
 
-*At Matins: At "God is the Lord": Resurrection Troparion, twice. Glory, both now: of the feast. After the kathismata: Resurrection Sessional Hymns with their Theotokia, and reading from the Commentary Gospel. Then the Evlogitaria [Amomos]. Hypakoe of the Tone, and reading from the Gospel. Polyeleos; and Sessional Hymns of the feast, all once; and reading for the feast. Hymns of Ascent of the Tone. Prokeimenon and Gospel of the feast. "Having beheld the Resurrection of Christ." Psalm 50. Sticheron of the feast. Canon: Resurrection with Theotokion on 6, and of the feast on 8. Katavasia: Heirmos of the feast, both choirs together. After Ode 3: Sessional Hymns of the feast. After Ode 6: Kontakion of the feast and Ikos, and reading in the Prologue. At Ode 9: We sing "More honorable." Exapostilaria: Resurrection and of the feast. At the Praises: stichera on 8: Resurrection, 4; and of the feast, sung on 4: With end-rhymed acrostics: "The co-eternal Word"; "Gabriel to the Virgin"; "The transcendent Word." And the Sticheron of the feast appointed for Glory: we sing it with the verse: "Proclaim the good tidings from day to day of the salvation of our God," Tone 2: "The mystery from all eternity." We sing the verse: "Arise, O Lord my God, let Thy hand be lifted up" [Ps. 9:33 LXX], and we sing the idiomelon of the day from the Triodion. Glory: the same again. Both now: "Most blessed art thou." Great Doxology. After the Trisagion: Little Entrance with the Gospel...*
+*At Matins: At "God is the Lord": Resurrection Troparion, twice. Glory, both now: of the feast. After the kathismata: Resurrection Sessional Hymns with their Theotokia, and reading from the Commentary Gospel. Then the Evlogitaria [Amomos]. Hypakoe of the Tone, and reading from the Gospel. Polyeleos; and Sessional Hymns of the feast, all once; and reading for the feast. Hymns of Ascent of the Tone. Prokeimenon and Gospel of the feast. "Having beheld the Resurrection of Christ." Psalm 50. Sticheron of the feast. Canon: Resurrection with Theotokion on 6, and of the feast on 8. Katavasia: Irmos of the feast, both choirs together. After Ode 3: Sessional Hymns of the feast. After Ode 6: Kontakion of the feast and Ikos, and reading in the Prologue. At Ode 9: We sing "More honorable." Exapostilaria: Resurrection and of the feast. At the Praises: stichera on 8: Resurrection, 4; and of the feast, sung on 4: With end-rhymed acrostics: "The co-eternal Word"; "Gabriel to the Virgin"; "The transcendent Word." And the Sticheron of the feast appointed for Glory: we sing it with the verse: "Proclaim the good tidings from day to day of the salvation of our God," Tone 2: "The mystery from all eternity." We sing the verse: "Arise, O Lord my God, let Thy hand be lifted up" [Ps. 9:33 LXX], and we sing the idiomelon of the day from the Triodion. Glory: the same again. Both now: "Most blessed art thou." Great Doxology. After the Trisagion: Little Entrance with the Gospel...*
 
 === LEAF p618 ===
 *(fol. 605)*
@@ -147,7 +147,7 @@ Let us all magnify Thy love for mankind, O Lord our Savior, glory of Thy servant
 *Canons, 3: Resurrection with Theotokion on 6; present Triodion on 4; and for the saint on 4.*
 
 *Canon of the Triodion, Tone 5. Ode 1.*
-*Heirmos: "Unto God our Savior" (Сп҃телю Бг҃ꙋ):*[^1674]
+*Irmos: "Unto God our Savior" (Сп҃телю Бг҃ꙋ):*[^1674]
 *Troparion:* I have become like him who fell into the hands of thieves, O Christ, and who was left half-dead from wounds by them, O Savior; and thus am I wounded by my sins!
 
 *Troparion:* Despise me not, suffering grievously, cried he weeping, O Savior, who wasted Thy wealth upon thieves; having thus mercy on us, take compassion and save me!
@@ -157,7 +157,7 @@ Let us all magnify Thy love for mankind, O Lord our Savior, glory of Thy servant
 *Theotokion:*
 *Theotokion:* O all-pure Mother of Christ, unceasingly pray God Who was incarnate of thee, and Who was not separated from the bosom of the Father, to save from every distress those whom He created!
 
-*Another Canon, for the Venerable One, Tone 8. Ode 1. Heirmos: "Having traversed the water" (Во́дꙋ проше́дъ):*[^1675]
+*Another Canon, for the Venerable One, Tone 8. Ode 1. Irmos: "Having traversed the water" (Во́дꙋ проше́дъ):*[^1675]
 *Troparion:* Having ascended from the sorrow of material things into immaterial and spiritual light, O venerable John, by thy prayers unto the Lord enlighten me!
 
 *Troparion:* Having tasted the sweetness of abstinence, thou didst cast away the bitterness of pleasures; therefore more than honey and the honeycomb dost thou sweeten our senses, O Father!
@@ -171,7 +171,7 @@ Let us all magnify Thy love for mankind, O Lord our Savior, glory of Thy servant
 
 *Katavasia: "I shall open my mouth" (Ѿве́рзꙋ ᲂу҆ста̀):*[^1676]
 
-*Canon of the Triodion, Tone 5. Ode 3. Heirmos: "Establish" (ᲊ҆твердѝ):*[^1677]
+*Canon of the Triodion, Tone 5. Ode 3. Irmos: "Establish" (ᲊ҆твердѝ):*[^1677]
 *Troparion:* Journeying grievously on the way of life, O Christ, I have been wounded by thieves in passions; but raise me up, I pray Thee!
 
 *Troparion:* Thieves have beaten my mind, and left me half-dead in the wounds of my transgressions; but heal me, O Lord!
@@ -181,7 +181,7 @@ Let us all magnify Thy love for mankind, O Lord our Savior, glory of Thy servant
 *Theotokion:*
 *Theotokion:* Unceasingly pray Him Who came forth from thy loins, O pure one, that those who hymn thee as the Mother of God may be delivered from the deceit of the devil!
 
-*Another Canon, for the Venerable One, Tone 8. Ode 3. Heirmos: "Thou art the establishment" (Ты є҆сѝ ᲂу҆твержде́нїе):*[^1678]
+*Another Canon, for the Venerable One, Tone 8. Ode 3. Irmos: "Thou art the establishment" (Ты є҆сѝ ᲂу҆твержде́нїе):*[^1678]
 *Troparion:* With the coal of discipline, O all-glorious one, thou didst burn up the thorns of passions, and dost warm the assemblies of monastics!
 
 *Troparion:* From ascetic sweet spices, O venerable one, thou hast compounded thyself entirely as chrism of sanctification, into an odor of divine fragrance!

@@ -7,7 +7,7 @@
 *Both now...*
 *Troparion 4:* Be thou a confirmation, refuge, and protection, O Virgin Birthgiver of God, unto them that in faith flee unto thee and confess thee to be the Mother of God.
 
-*Ode 4. Heirmos:* I heard, O Lord, Thy glorious dispensation, and I glorified Thy unsearchable power, O Lover of mankind.
+*Ode 4. Irmos:* I heard, O Lord, Thy glorious dispensation, and I glorified Thy unsearchable power, O Lover of mankind.
 
 *Troparion 1:* We Christians have gained thee, O Theotokos, as a great help: snatch us away from grievous perils.
 
@@ -19,7 +19,7 @@
 *Both now...*
 *Troparion 4:* Having gained thy prayer, O Lady, as a firm foundation, we are delivered from diverse afflictions.
 
-*Ode 5. Heirmos:* O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for besides Thee we know no other God.
+*Ode 5. Irmos:* O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for besides Thee we know no other God.
 
 *Troparion 1:* Incarnate of thee, O Birthgiver of God, have we the faithful known the Son born without seed, true God and man by nature; therefore do we glorify thee.
 
@@ -31,7 +31,7 @@
 *Both now...*
 *Troparion 4:* Being our Protectress, salvation, and hope, O Lady of Christians: save them that ever faithfully sing to thee with love, O all-hymned Virgin.
 
-*Ode 6. Heirmos:* Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy mercy: from corruption, O God, raise me up!
+*Ode 6. Irmos:* Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy mercy: from corruption, O God, raise me up!
 
 === LEAF p242 ===
 *On Friday at Compline, Tone 2.*
@@ -51,7 +51,7 @@
 *Sessional Hymn, Tone 2:*
 Thou didst conceive the Word without seed, and didst give birth unto the only Son, Christ; for thou didst bear as a new child Thine own Creator. Therefore do we magnify thee, O Theotokos.
 
-*Ode 7. Heirmos:* Unto the golden image worshipped in the plain of Dura, Thy three youths paid no heed, disregarding the godless command; but cast into the midst of the fire, being bedewed, they sang: Blessed art Thou, O God of our fathers!
+*Ode 7. Irmos:* Unto the golden image worshipped in the plain of Dura, Thy three youths paid no heed, disregarding the godless command; but cast into the midst of the fire, being bedewed, they sang: Blessed art Thou, O God of our fathers!
 
 *Troparion 1:* The noetic Son, consubstantial with the Father, hast thou incarnated by the power of the All-Holy Spirit, O Lady graced of God; Him, therefore, pray unceasingly to show compassion unto them that sing: Blessed art thou who didst give birth unto God in the flesh!
 
@@ -66,7 +66,7 @@ Thou didst conceive the Word without seed, and didst give birth unto the only So
 === LEAF p243 ===
 *On Friday at Compline, Tone 2.*
 
-*Ode 8. Heirmos:* Unto God Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew: sing, ye works, as unto the Lord, and supremely exalt Him unto all ages!
+*Ode 8. Irmos:* Unto God Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew: sing, ye works, as unto the Lord, and supremely exalt Him unto all ages!
 
 *Troparion 1:* Being a living fountain, having given birth unto the Water of life, bedew my soul that is melted by the flame of sin, O Virgin Theotokos, that I may glorify thee unto all ages.
 
@@ -78,7 +78,7 @@ Thou didst conceive the Word without seed, and didst give birth unto the only So
 *Both now...*
 *Troparion 4:* In the likeness of flesh was the Pre-divine One seen from thee, O pure Virgin! Him pray unceasingly to show mercy unto us who live in malice and tremble at the eternal torment.
 
-*Ode 9. Heirmos:* God the Word from God, Who by ineffable wisdom came to renew Adam who had grievously fallen into corruption through eating, and Who was ineffably incarnate of the Holy Virgin for our sake: with one mind in hymns do we the faithful magnify Him.
+*Ode 9. Irmos:* God the Word from God, Who by ineffable wisdom came to renew Adam who had grievously fallen into corruption through eating, and Who was ineffably incarnate of the Holy Virgin for our sake: with one mind in hymns do we the faithful magnify Him.
 
 *Troparion 1:* Vouchsafe me divine love for mankind, O Maiden, who alone didst ineffably give birth unto God, the Lover of mankind, Who borrowed flesh from thee; and deliver me from future flame and from every torment, who glorify thee in love.
 
@@ -137,7 +137,7 @@ O Theotokos, Virgin Mary, who didst give birth unto Christ the Redeemer and Savi
 *Canon to the Holy Martyrs, Hierarchs, Venerables, and for the Departed.*
 *(Whose acrostic is: Unto God's close servants do I bring praise. Joseph.)*
 
-*Tone 2. Ode 1. Heirmos:* Having taken up the Mosaic song, cry out, O my soul: He was unto me a helper and a protector unto salvation; this is my God, and I will glorify Him!
+*Tone 2. Ode 1. Irmos:* Having taken up the Mosaic song, cry out, O my soul: He was unto me a helper and a protector unto salvation; this is my God, and I will glorify Him!
 
 *Refrain: Holy martyrs, pray unto God for us.*
 *For the Martyrs:* Having patiently endured grievous banishments and sore wounds, O sufferers, by divine power ye drove away all deception from the ends of the earth.
@@ -159,7 +159,7 @@ O Theotokos, Virgin Mary, who didst give birth unto Christ the Redeemer and Savi
 *Second Canon for the Departed, chanted in order where there is no Menaion.*
 *(Whose acrostic is: For the dead a second hymn do I weave.) A work of Theophanes.*
 
-*Tone 2. Ode 1. Heirmos:* Unto Him Who by His divine command dried up the impassable billowing sea, and guided the Israelite people to go on foot through it, let us sing unto the Lord; for He is gloriously glorified.
+*Tone 2. Ode 1. Irmos:* Unto Him Who by His divine command dried up the impassable billowing sea, and guided the Israelite people to go on foot through it, let us sing unto the Lord; for He is gloriously glorified.
 
 *Refrain: Marvelous is God in His saints, the God of Israel.*
 *Troparion 1:* Trampling down death by Thy death, Thou didst pour forth the ever-existing flow of divine life; grant this, O Good One, unto the souls of the departed, bestowing remission of transgressions through the entreaties of Thy martyrs.
@@ -173,7 +173,7 @@ O Theotokos, Virgin Mary, who didst give birth unto Christ the Redeemer and Savi
 *Both now...*
 *Theotokion:* Having established my wavering mind, O Mother of God, strengthen me by the divine commandments of Him Who was born of thy consecrated womb, and Who abolished, O Lady, the gloomy kingdom of Hades.
 
-*Canon 1. Ode 3. Heirmos:* My barren mind show Thou fruitful, O God, Husbandman of noble things and Planter of good things, by Thy tender-heartedness.
+*Canon 1. Ode 3. Irmos:* My barren mind show Thou fruitful, O God, Husbandman of noble things and Planter of good things, by Thy tender-heartedness.
 
 *Refrain: Holy martyrs, pray unto God for us.*
 *For the Martyrs:* Having been ignited with the fire of Christ's love, O passion-bearers, ye quenched the burning of tortures by the dewing of the All-Working Spirit.
@@ -195,7 +195,7 @@ O Theotokos, Virgin Mary, who didst give birth unto Christ the Redeemer and Savi
 *Glory... Both now... Theotokion:*
 Together with all the Prophets and the consecrated women, now earnestly entreat God Who was born of thee, O Virgin, to show compassion unto us.
 
-*Canon 2. Ode 3. Heirmos:* Having established me upon the rock of faith, Thou hast enlarged my mouth over mine enemies; for my spirit hath rejoiced when singing: There is none holy as our God, and none righteous besides Thee, O Lord!
+*Canon 2. Ode 3. Irmos:* Having established me upon the rock of faith, Thou hast enlarged my mouth over mine enemies; for my spirit hath rejoiced when singing: There is none holy as our God, and none righteous besides Thee, O Lord!
 
 *Troparion 1:* Vouchsafe them that in faith have fallen asleep to be illuminated with the radiance of Thy beauty together with Thy martyrs, O Thou Who art rich in mercy; for Thou art our God, and none is righteous besides Thee, O Lord.
 
@@ -207,7 +207,7 @@ Together with all the Prophets and the consecrated women, now earnestly entreat 
 *Both now...*
 *Theotokion:* Me who was deadened and returned unto the earth hast thou raised up, having given birth unto the Giver of life; and thou hast brought me up from the lowest Hades, who in faith glorify thee as Theotokos and venerate thee, O most pure and all-hymned Lady.
 
-*Canon 1. Ode 4. Heirmos:* Foreseeing Thy birth of the Virgin, the Prophet proclaimed, crying: I heard Thy report, and was afraid; for from the south, from the holy and shaded mountain, art Thou come, O Christ!
+*Canon 1. Ode 4. Irmos:* Foreseeing Thy birth of the Virgin, the Prophet proclaimed, crying: I heard Thy report, and was afraid; for from the south, from the holy and shaded mountain, art Thou come, O Christ!
 
 *Troparion 1:* Being well likened unto Christ's sufferings, the glorious passion-bearers, stretched out under many tortures, rejoiced looking unto the eternal rewards; which having received, they are ever called blessed.
 
@@ -228,7 +228,7 @@ Together with all the Prophets and the consecrated women, now earnestly entreat 
 *Both now...*
 *Theotokion:* The Prophet Habakkuk, O Theotokos, sees thee as a mountain overshadowed with virtues, from which God ineffably appeared, covering the heavens with His virtue and saving the human race from corruption.
 
-*Canon 2. Ode 4. Heirmos:* I sing to Thee, for I heard Thy report, O Lord, and was afraid; for unto me dost Thou come, seeking me who had strayed. Therefore Thy great condescension toward me do I glorify, O Plenteous in mercy!
+*Canon 2. Ode 4. Irmos:* I sing to Thee, for I heard Thy report, O Lord, and was afraid; for unto me dost Thou come, seeking me who had strayed. Therefore Thy great condescension toward me do I glorify, O Plenteous in mercy!
 
 *Troparion 1:* Them that have lived in hope and love and with an Orthodox mind vouchsafe Thy glory which surpasses the mind, O Christ, through Thy manifold love for mankind and through the entreaties of the chosen martyrs.
 
@@ -240,7 +240,7 @@ Together with all the Prophets and the consecrated women, now earnestly entreat 
 *Both now...*
 *Theotokion:* Thou hast healed Eve's crushing and ancient misery; for thou didst give birth unto the Creator Who is able to restore us who were cast down by transgressions, O Birthgiver of God, sole Virgin Mother.
 
-*Canon 1. Ode 5. Heirmos:* Having dispersed the gloom of my soul, O my Savior, enlighten me with the light of Thy commandments, as the only King of peace.
+*Canon 1. Ode 5. Irmos:* Having dispersed the gloom of my soul, O my Savior, enlighten me with the light of Thy commandments, as the only King of peace.
 
 *Troparion 1:* Having loved Thee, O Compassionate One, the noble passion-bearers hated all worldly things, mingling with tortures through renunciation of the flesh.
 
@@ -257,7 +257,7 @@ Together with all the Prophets and the consecrated women, now earnestly entreat 
 *Both now...*
 *Theotokion:* O most pure Virgin Mother, the praise of Martyrs, Venerables, and Righteous ones: snatch us away from every torment of the evil one.
 
-*Canon 2. Ode 5. Heirmos:* O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for besides Thee we know no other God.
+*Canon 2. Ode 5. Irmos:* O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for besides Thee we know no other God.
 
 *Troparion 1:* Us who were deadened and laid in corruption hast Thou brought up from the dark treasuries of Hades, and hast snatched away, O Good One, uniting us unto the armies of the holy angels.
 
@@ -269,7 +269,7 @@ Together with all the Prophets and the consecrated women, now earnestly entreat 
 *Both now...*
 *Theotokion:* Under thy shelter, O Mother of God, they that hope in thee are saved; for thou didst give birth for us unto the Giver of life, Who quickens all things by His will.
 
-*Canon 1. Ode 6. Heirmos:* In the abyss of sin am I held, O my Savior, and in the deep of life am I tossed by the tempest. But as Jonah from the monster, lead me up also from the passions, and save me!
+*Canon 1. Ode 6. Irmos:* In the abyss of sin am I held, O my Savior, and in the deep of life am I tossed by the tempest. But as Jonah from the monster, lead me up also from the passions, and save me!
 
 *Troparion 1:* By strength of heart the sufferers, having set themselves in array against the enemy, cast him down, and received from God crowns of victory; and now they earnestly pray for all earthborn mortals.
 
@@ -288,7 +288,7 @@ O Christ, Giver of life, Who didst fashion man from the earth: give rest unto th
 *Both now... Theotokion:*
 O Holy Theotokos, sanctify our thoughts and strengthen our mind, and save us unwounded from the darts of the evil one, who glorify thy majesties, O All-Hymned One.
 
-*Canon 2. Ode 6. Heirmos:* Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy mercy: from corruption, O God, raise me up!
+*Canon 2. Ode 6. Irmos:* Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy mercy: from corruption, O God, raise me up!
 
 *Troparion 1 (Twice):* Vouchsafe those whom Thou hast translated from the earth by Thy all-working will, O Lover of mankind, unto the ineffable and divine brightness where the ranks of martyrs abide.
 
@@ -298,7 +298,7 @@ O Holy Theotokos, sanctify our thoughts and strengthen our mind, and save us unw
 *Both now...*
 *Theotokion:* Earnestly appear delivering them that call upon thee, O most pure Lady, who didst give birth unto God Who hath dominion over life and death.
 
-*Canon 1. Ode 7. Heirmos:* Imitating the Cherubim, the youths in the furnace danced, crying: Blessed art Thou, O God, for in truth and judgment hast Thou brought all these things upon us for our sins, O supremely praised and supremely glorified unto all ages!
+*Canon 1. Ode 7. Irmos:* Imitating the Cherubim, the youths in the furnace danced, crying: Blessed art Thou, O God, for in truth and judgment hast Thou brought all these things upon us for our sins, O supremely praised and supremely glorified unto all ages!
 
 *Troparion 1:* By patient endurance the saints cast down Beliar, enduring every temptation of bitter torments, for truly they loved God Who suffered for our sins. By their prayers save us all, O Word, from perils and afflictions, who glorify Thee.
 

@@ -78,7 +78,7 @@ me, and leadest me unto glory, O my Redeemer, glory to Thee without ceasing!
 
 *Theotokion:* O Mother of God, helper of all who pray to thee: in thee do we hope, and in thee do we boast; in thee is all our expectation; pray to Him Who was born of thee for thine own servants!
 
-*On Wednesday, Canon of the Cross to 4, and of the Mother of God to 4, Tone 3. Ode 1. Heirmos:* The sun once traversed the dry land that gave birth to the deep; for the water was congealed like a wall on both sides, while the people on foot traversed the deep, singing in a manner pleasing unto God: Let us sing unto the Lord, for gloriously hath He been glorified![^284]
+*On Wednesday, Canon of the Cross to 4, and of the Mother of God to 4, Tone 3. Ode 1. Irmos:* The sun once traversed the dry land that gave birth to the deep; for the water was congealed like a wall on both sides, while the people on foot traversed the deep, singing in a manner pleasing unto God: Let us sing unto the Lord, for gloriously hath He been glorified![^284]
 
 *Troparion 1 (Cross):* The waves of the sea which Thou didst fiercely congeal, and leddest the people through, prefigured the power of the Cross, wherewith Thou didst strike the deceitful water, and [didst bestow] the knowledge of God on earth, O Savior, unto all who in faith hymn Thy power!
 
@@ -89,7 +89,7 @@ all creation by Thy will, and strengthenest the hearts of all, O Lord!
 
 *Theotokion (Cross):* Most exquisitely adorned Virgin Lady, beholding the Son Whom thou didst bear lifted up upon the Tree, weeping and crying out sorrowfully: O Source of grace, how dost Thou suffer these things?
 
-*Another Canon to the Mother of God. Heirmos: Cut off from the shore...*
+*Another Canon to the Mother of God. Irmos: Cut off from the shore...*
 
 *Troparion 1 (Theotokos):* Enlighten my soul evilly darkened by sins and unseemly deeds, O thou who didst receive in thy womb the Father's glory and radiance, and ineffably didst bear Christ our God: pray Him to save our souls!
 
@@ -101,7 +101,7 @@ all creation by Thy will, and strengthenest the hearts of all, O Lord!
 
 *Katavasia:* Cut off from the shore was the sea of old by the rod, and Israel passed through as through a wilderness, the path prefiguring the Cross; therefore let us sing a song unto our marvelous God, for He hath been glorified![^285]
 
-*Ode 3. Heirmos:* Thou confirmation of those who put their trust in Thee: confirm, O Lord, Thy Church which Thou hast acquired
+*Ode 3. Irmos:* Thou confirmation of those who put their trust in Thee: confirm, O Lord, Thy Church which Thou hast acquired
 
 === LEAF p248 ===
 with Thy precious Blood!
@@ -112,7 +112,7 @@ with Thy precious Blood!
 
 *Theotokion (Cross):* Have mercy on me, O only merciful one, who didst ineffably bear the all-merciful God: deliver me from all stumbling-blocks, O all-pure one!
 
-*Another Heirmos of the Mother of God: Mystically Thy...*
+*Another Irmos of the Mother of God: Mystically Thy...*
 
 *Troparion 1 (Theotokos):* From my manifold sins deliver me, O Sovereign Lady, and snatch me away by thy prayers, O all-pure one, fervently praying unto thy Son to have mercy on me!
 
@@ -124,7 +124,7 @@ with Thy precious Blood!
 
 *Katavasia:* Mystically did Habakkuk foresee Thy fearsome dispensation, O Lord, saying: Power and strength are Thine; I heard and was astonished; I considered Thy works and glorified Thee, O Lover of mankind![^286]
 
-*Ode 4. Heirmos:* The heavens have been covered by Thy virtue, O Christ; for having come forth from the ark of Thy holy and incorrupt Mother, in the temple of Thy glory Thou wast revealed as an infant carried in arms, and all things were filled
+*Ode 4. Irmos:* The heavens have been covered by Thy virtue, O Christ; for having come forth from the ark of Thy holy and incorrupt Mother, in the temple of Thy glory Thou wast revealed as an infant carried in arms, and all things were filled
 
 === LEAF p249 ===
 with Thy praise!
@@ -135,7 +135,7 @@ with Thy praise!
 
 *Theotokion (Cross):* As the Mother of God we entreat thee: pray unto Christ Who was born of thee, with the bodiless [powers], with Apostles and Prophets, with Hierarchs and Martyrs, ever to give peace unto the world and save our souls!
 
-*Another Canon to the Mother of God. Heirmos: Unseen on earth...*
+*Another Canon to the Mother of God. Irmos: Unseen on earth...*
 
 *Troparion 1 (Theotokos):* Stretch forth thine all-pure hands, O Sovereign Lady, and pray unto thine Only-begotten Son, that we perish not evilly, held fast by sinful temptations!
 
@@ -150,7 +150,7 @@ with Thy praise!
 === LEAF p250 ===
 we hymn Thee, O Lover of mankind!
 
-*Ode 5. Heirmos:* When Isaiah saw symbolically upon an exalted throne God receiving glorious gifts from the Angels, he cried: Woe is me! For I have foreseen God becoming incarnate and ruling over the unwaning day of light!
+*Ode 5. Irmos:* When Isaiah saw symbolically upon an exalted throne God receiving glorious gifts from the Angels, he cried: Woe is me! For I have foreseen God becoming incarnate and ruling over the unwaning day of light!
 
 *Troparion 1 (Cross):* Having kindled Thy flesh as a lamp upon the Cross, O Compassionate One, and having sought the lost drachma, Thou didst call together Thy friends, the heavenly hosts, at its finding: we glorify Thy dominion, O Christ our God!
 
@@ -158,7 +158,7 @@ we hymn Thee, O Lover of mankind!
 
 *Theotokion (Cross):* Crucified upon the Tree and pierced with a lance in the side, He Who of old fashioned Eve: beholding Him, maternally cried the all-pure Virgin: How dost Thou die, O Source of righteousness?
 
-*Another Heirmos: He Who with Angels...*
+*Another Irmos: He Who with Angels...*
 
 *Troparion 1 (Theotokos):* Unto thee have I fled, O all-pure Sovereign Lady, held fast by incurable sins; grant me forgiveness of my countless evils!
 

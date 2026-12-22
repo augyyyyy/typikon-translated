@@ -109,19 +109,19 @@
 
 === LEAF p319 ===
 *Acrostic:*[^470] *Christ having become man remains what He was: God.*
-*Canon of the Nativity. Tone 1. Ode 1. Heirmos:*
+*Canon of the Nativity. Tone 1. Ode 1. Irmos:*
 *Christ is born, give glory! Christ from heaven, meet Him! Christ on earth, be lifted up! Sing unto the Lord, all the earth, and praise Him with joy, O you peoples; for He has been glorified!*
 *Troparia:*
 *The wise Creator renews him who was made according to the image of God, but was corrupted through transgression and fallen from the better, divine life, being completely subject to corruption; for He has been glorified!*
 *The Creator, seeing man perishing, whom He had fashioned with His hands, bowed the heavens and came down; and taking all his substance from the pure, divine Virgin, He is truly incarnate; for He has been glorified!*
 *Wisdom, Word, and Power, the Son and Radiance of the Father, Christ God, hidden from the powers both supra-mundane and on earth, having become man has renewed us; for He has been glorified!*
-*Another Canon, iambic. By Lord John of Damascus. In the same Tone. Heirmos:*
+*Another Canon, iambic. By Lord John of Damascus. In the same Tone. Irmos:*
 *The wonder-working Master saved the people, drying up the wet surge of the sea of old; and having willingly been born of the Virgin, He sets before us a traversable path to heaven; Whom, equal in essence to the Father and to men, we glorify.*
 *Troparia:*
 *The womb bore the consecrated Word, clearly depicted beforehand unconsumed by the bush, God mingled with human form, releasing the wretched womb of Eve from the bitter ancient curse; Whom we earth-born glorify.*
 *Before the sun, the star showed the Word to the Magi, Who came to put an end to sins, clearly in the lowly cave, Thee, the Merciful One, wrapped in swaddling clothes, Whom rejoicing they beheld, Himself both man and Lord.*
-*Katavasia: the Heirmos of the first Canon, and the second Heirmos is the Katavasia of the second Canon.*
-*Ode 3. Heirmos:*
+*Katavasia: the Irmos of the first Canon, and the second Irmos is the Katavasia of the second Canon.*
+*Ode 3. Irmos:*
 *Unto the Son begotten incorruptibly of the Father before the ages, and in these last times incarnate without seed of the Virgin, Christ God, let us cry aloud: Thou Who hast exalted our horn, holy art Thou, O Lord!*
 *Troparia:*
 *Earth-born Adam, having partaken of the better breath of life, yet slipping into corruption through the woman's deceit, beholding Christ born of a woman, cries aloud: Thou Who for my sake hast become like unto me, holy art Thou, O Lord!*
@@ -130,14 +130,14 @@
 === LEAF p320 ===
 *...having become, and through communion with the baser flesh imparting of the Divine nature, having become earthly yet remaining God, and having exalted our horn: holy art Thou, O Lord!*
 *Rejoice, O Bethlehem, being king of the princes of Judah; for He Who shepherds Israel, riding upon the shoulders of the Cherubim, has manifestly come forth from thee, even Christ; and having exalted our horn, He reigns over all!*
-*Another Canon, iambic. Heirmos:*
+*Another Canon, iambic. Irmos:*
 *Look down upon the hymns of Thy servants, O Benefactor, abasing the exalted pride of the enemy; and do Thou, O all-seeing One, Who art high above sin, unshakably establish Thy singers, O Good One, upon the foundation of faith.*
 *Troparia:*
 *The choir of pipers was accounted worthy to behold the most rich birth of the all-pure Bride, passing understanding, being bowed down in strange manner: the choir of the bodiless singing of Christ the King, incarnate without seed.*
 *Reigning on high over the heavens, He achieves in mercy for our sake, from the unwedded Maiden, being immaterial before; but in the end the Word took on the density of flesh, that He might draw the fallen first-created man unto Himself.*
 *Hypakoe, Tone 8:*
 *The heaven brought Thee the first-fruits of the Gentiles as Thou wast lying in the manger, calling the Magi by a star; whom neither scepters nor thrones astounded, but the uttermost poverty: for what is poorer than a cave? and what is more humble than swaddling clothes? wherein shone forth the riches of Thy Divinity: O Lord, glory to Thee!*[^471]
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Rod of the stem of Jesse, and blossom from it, O Christ, Thou hast budded forth from the Virgin; from the mountain overshadowed and dense with woods, Thou hast come, incarnate from her that knew not man, O Immaterial One and God: glory to Thy power, O Lord!*
 *Troparia:*
 *Whom Jacob foretold of old, the Expectation of the nations, O Christ, Thou hast shone forth from the tribe of Judah, and hast come to overthrow the power of Damascus and the spoils of Samaria, transforming delusion into divinely-fitting faith: glory to Thy power, O Lord!*

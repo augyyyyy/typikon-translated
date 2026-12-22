@@ -1,7 +1,7 @@
 === LEAF p251 === (Fol. 124v)
 and divine Spirit, O Birthgiver of God: Him do thou unceasingly beseech to have mercy on our souls!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I came into the depths of the sea, and a storm of many sins drowned me; but as God, raise up my life from the abyss, O Most-merciful One![^976]
 
 *Troparia:*
@@ -20,7 +20,7 @@ Having fought well from infancy, O Marcian, together with the wise Martyrius, ye
 *Ikos:*[^980]
 As ministers of piety of God the Lover of mankind, O blessed pair: make haste unto me quickly, and deliver me from grievous things, granting me a word of wisdom to praise your suffering; having suffered for the faith, O holy ones, with unhesitating disposition, ye received heavenly crowns. With the choirs of sufferers, and apostles, and teachers, and venerable hierarchs do ye rejoice together, as preachers of the divine Word, and most excellent champions of the Trinity!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Abrahamic Children of old in Babylon trampled down the furnace flame, crying aloud with hymns: Blessed art Thou, O God of our fathers![^981]
 
 *Troparia:*
@@ -39,7 +39,7 @@ Drawing forth divine grace mystically from holy fountains, ye give drink unto th
 *Theotokion:*
 Delivered by thy childbearing from eternal condemnation, O Mother of God, we cry unto thee: Rejoice, O ever-blessed and full of grace!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 O all-powerful Deliverer of all, having descended into the midst of the flame, Thou didst refresh with dew those who lived piously, and didst teach them to chant: All ye works, bless the Lord, and praise Him![^983]
 
 *Troparia:*
@@ -54,7 +54,7 @@ Let us hymn the unbegotten Father, and the Son, and the Holy Spirit, one uncreat
 *Theotokion:*
 Thou didst bring us who were slain to life, having given birth unto the Life of all, O Birthgiver of God and Sovereign Lady, the glory of martyrs and of the righteous, and a fervent propitiation for transgressions!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Eve through the disease of disobedience brought in the curse; but thou, O Virgin Birthgiver of God, through the bud of thy pregnancy didst blossom forth blessing unto the world: therefore we all magnify thee![^984]
 
 *Troparia:*

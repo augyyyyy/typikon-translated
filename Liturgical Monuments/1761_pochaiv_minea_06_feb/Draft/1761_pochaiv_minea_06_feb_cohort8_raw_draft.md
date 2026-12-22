@@ -12,7 +12,7 @@ Adorned with supernatural fringes and beautiful apparel as the King's daughter,[
 *Theotokion:*
 Bearing Christ in thy womb, the Myrrh poured out for us, O Birthgiver of God, thou hast made the world fragrant with divinely inspired scents. Therefore we cry aloud unto thee, O Virgin: Rejoice, receptacle of the myrrh-fragrant Myrrh!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 In the law, the shadow, and the scriptures, we, the faithful, behold an image: every male that opens the womb is holy unto God.[^230] Therefore, the firstborn Word of the Father without beginning, the Son firstborn of a Mother who knew not man, we magnify.
 
 *Troparion:*
@@ -24,7 +24,7 @@ Thou hast granted unto me, Symeon cried aloud, the joy of Thy salvation, O Chris
 *Troparion:*
 In a holy manner Anna prophesied and confessed, the chaste, venerable, and good aged woman, openly in the temple; and proclaiming the Birthgiver of God unto all present, she magnified Her.
 
-*Another Heirmos:*
+*Another Irmos:*
 God the Word of God, Who by ineffable wisdom came to renew Adam, who had grievously fallen into corruption through eating, and Who for our sake was ineffably incarnate of the Holy Virgin: with one accord, let us, the faithful, magnify Him with hymns.
 
 *Troparion:*
@@ -126,11 +126,11 @@ Thou hast been brought into the temple, fulfilling the custom, O Savior, Creator
 === LEAF p75 ===
 **[Right Page — Fol. 37r]**
 
-*Canon of the Feast with the Heirmoi to 8, and of the Saint to 4.*
+*Canon of the Feast with the Irmoi to 8, and of the Saint to 4.*
 
 *Canon of the Feast, Tone 3.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The sun once traversed the deep-producing dry land; for the water solidified like a wall on both sides for the people who walked on foot across the sea, and who sang in a manner well-pleasing unto God:[^238] Let us sing unto the Lord, for He is gloriously glorified!
 
 *Troparion:*
@@ -145,7 +145,7 @@ Ye heavens spread out by wisdom, be glad, and rejoice, O earth! For Christ, the 
 *Canon of the Saint, the Acrostic whereof is:*
 I shall hymn the glory of great Bucolus. Joseph.[^239] *Tone 6.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having traversed the deep on foot as on dry land, Israel, beholding the pursuer Pharaoh drowned, cried aloud: Let us sing unto God a song of victory!
 
 *Troparion:*
@@ -160,7 +160,7 @@ Having ever shown forth a sanctified and pure life, admitting no defilement, tho
 *Theotokion:*
 He Who is the only-begotten Son of the Father, having ineffably become incarnate in thy womb by good pleasure, deified mankind, O pure one, being all-good in the multitude of His compassions.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Establishment of those who hope in Thee: establish, O Lord, the Church which Thou hast acquired with Thy precious blood.
 
 *Troparion:*
@@ -177,7 +177,7 @@ God the Word, correcting again the first-formed who had become foolish through d
 *Troparion:*
 Earth's offspring, having run back into it: the Creator, having unchangeably become an infant, revealed a nature conformed to the Godhead.
 
-*Another Heirmos:*
+*Another Irmos:*
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession.[^240]
 
 *Troparion:*
@@ -200,7 +200,7 @@ Thou art become an infant for my sake, O Ancient of Days; Thou dost partake of p
 
 *If it be a fast, Glory..., both now... Theotokion. If Wednesday or Friday, Stavrotheotokion, written on the 17th day.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thy virtue has covered the heavens, O Christ,[^241] for having come forth from the Ark of Thy sanctification, Thine incorrupt Mother, Thou hast appeared in the temple of Thy glory as an infant carried in arms, and all things are filled with Thy praise.
 
 *Troparion:*
@@ -218,7 +218,7 @@ Having hoped in Him, O Symeon, lift up rejoicing Christ in infant stature, the d
 *Troparion:*
 Beholding the Word without beginning, the Cause of the existence of all things, borne in the flesh by the Virgin as upon a cherubic throne, Symeon, marveling at Him as an infant, cried aloud unto Him: All things are filled with Thy praise!
 
-*Another Heirmos:*
+*Another Irmos:*
 Christ is my power, God and Lord, the venerable Church holily sings, crying aloud from a pure mind, feasting in the Lord.
 
 *Troparion:*
@@ -233,7 +233,7 @@ Beholding thee shining with grace, the glorious Theologian laid his hand upon th
 *Theotokion:*
 Moses noetically beheld thee in the bush in sacred prefiguration, mystically revealing the Fire that was to be in thy womb, O Birthgiver of God, Ever-Virgin.[^243]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 When Isaiah symbolically beheld God exalted upon a throne, escorted by angels of glory, he cried aloud: Woe is me, wretched one![^244] For I have foreseen God becoming incarnate, the Unwaning Light, Who rules over peace.
 
 *Troparion:*
@@ -250,7 +250,7 @@ Isaiah was cleansed, having received a coal from the seraph, the Elder...
 
 ...cried aloud unto the Mother of God: As with tongs, thou dost illuminate me with thy hands, handing unto me Him Whom thou bearest, the Unwaning Light, Who rules over peace.
 
-*Another Heirmos:*
+*Another Irmos:*
 With Thy divine light, O Good One, illumine, I pray, the souls of those who dawn early unto Thee with love, to know Thee, O Word of God, the true God, calling them from the darkness of sin.
 
 *Troparion:*
@@ -265,7 +265,7 @@ Having overcome Marcion by thy sacred words, that abominable one was cast down, 
 *Theotokion:*
 Jesus, the transcendent God, renews the laws of nature, O all-immaculate one, being born of thy womb, having alone shared all things by His will.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The Elder, having seen with his eyes the salvation that came from God unto the people, cried aloud unto Thee: O Christ, Thou art my God!
 
 *Troparion:*
@@ -277,7 +277,7 @@ Manifestly bearing the express image of Him Who brought Thee forth before the ag
 *Troparion:*
 Unto the Son of the Most High, the Son of the Virgin, God Who has become an infant, having bowed down unto Thee, now release me in peace.
 
-*Another Heirmos:*
+*Another Irmos:*
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Most Merciful One!
 
 *Troparion:*
@@ -303,7 +303,7 @@ Thou Who didst sanctify the virginal womb by Thy birth, and didst bless the hand
 *Ikos:*
 Let us run unto the Birthgiver of God, wishing to see her Son borne unto Symeon; Whom the bodiless hosts beholding from heaven marveled, saying: We behold now marvelous and glorious things, incomprehensible and ineffable! For He Who fashioned Adam is borne as an infant; the Incomprehensible is contained in the arms of the Elder; He Who is in the uncircumscribed bosom of His Father is willingly circumscribed in the flesh and not in the Godhead, the only Lover of mankind.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Unto Thee Who in the fire didst bedew the youths who spoke of God, and didst dwell in an incorrupt Virgin, God the Word, we sing, piously chanting: Blessed is the God of our fathers!
 
 *Troparion:*
@@ -315,7 +315,7 @@ God, delivering the earthly race, shall come even unto hades; and unto all capti
 *Troparion:*
 A sword shall pierce thine own heart also, O incorrupt one,[^249] Symeon proclaimed unto the Birthgiver of God, beholding thy Son upon the Cross, unto Whom we cry aloud: Blessed is the God of our fathers!
 
-*Another Heirmos:*
+*Another Irmos:*
 The Angel made the furnace sprinkle dew for the venerable youths, while the command of God, burning the Chaldeans, persuaded the tyrant to cry: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -335,7 +335,7 @@ Having mastered the passions of the body through temperance, O glorious one, tho
 *Theotokion:*
 Having been delivered from the ancient condemnation by thy birthgiving, O all-immaculate one, we who have been saved for thy sake hymn thee as the Birthgiver of God, O Virgin, crying aloud and saying in faith: Blessed is she who gave birth to God in the flesh!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 United to the unbearable fire, the youths standing for piety, yet unharmed by the flame, sang a divine song: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages!
 
 *Troparion:*
@@ -347,7 +347,7 @@ Behold, Symeon cried aloud, this Child shall be a sign that is spoken against, b
 *Troparion:*
 Being Life, this God the Word, having become an infant, shall be the fall of the disobedient, and the resurrection of all who sing in faith: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages!
 
-*Another Heirmos:*
+*Another Irmos:*
 Out of the flame Thou didst pour forth dew for the venerable ones, and with water Thou didst burn up the sacrifice of the righteous one;[^250] for Thou dost all things, O Christ, merely by willing them: Thee do we supremely exalt unto all ages!
 
 *Troparion:*

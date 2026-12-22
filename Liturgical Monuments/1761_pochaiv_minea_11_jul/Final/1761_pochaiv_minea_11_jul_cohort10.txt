@@ -40,9 +40,9 @@ As all-immaculate bride of the Creator, as unwedded Mother of the Deliverer, as 
 *After Psalm 50, Sticheron, Tone 6:*
 *Thy austere life:*
 *Written at Great Vespers.*
-*Canon of the Mother of God with the Heirmos to 6, Tone 8; and two Canons of the Venerable One to 8, Tone 4.*
+*Canon of the Mother of God with the Irmos to 6, Tone 8; and two Canons of the Venerable One to 8, Tone 4.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *I shall open my mouth, and it shall be filled with the Spirit, and I shall pour forth a word to the Queen Mother; and I shall appear radiantly celebrating, and rejoicing I shall sing her wonders.*
 
 *Troparion:*
@@ -57,7 +57,7 @@ Taken up from dark places, thou didst pass all-gloriously unto the highest splen
 *Theotokion:*
 My soul is grievously submerged in the abyss of passions, by the tempest of immeasurable tribulations: stretching forth unto me the hand of salvation, lead me up, O Sovereign Lady, from the depth of my evils.
 
-*Second Canon of the Venerable One, Tone 2. Ode 1. Heirmos:*
+*Second Canon of the Venerable One, Tone 2. Ode 1. Irmos:*
 *Of old, the all-powerful army of Pharaoh was laid low in the deep...*
 
 === LEAF p93 ===
@@ -78,7 +78,7 @@ Break the bonds of my transgressions, O Sovereign Lady, praying to thy Son and G
 *Katavasia:*
 *I shall open my mouth...*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Mother of God, living and bountiful fountain: spiritually establish those who are united in a choir of singers unto thee; and in thy divine glory, vouchsafe unto them crowns of glory.*
 
 *Troparion:*
@@ -93,7 +93,7 @@ Having fled carnal desire, O venerable one, thou didst hate pride; and being enr
 *Theotokion:*
 Have mercy, O sole Mother of God, have mercy and show compassion unto my wretched soul, overwhelmed by demons and wicked passions; and before the time of my departure, take pity to cleanse it.
 
-*Second Canon. Ode 3. Heirmos:*
+*Second Canon. Ode 3. Irmos:*
 *Having established me upon the rock of faith, Thou hast enlarged my mouth over mine enemies; for my spirit hath rejoiced when singing: There is none...*
 
 === LEAF p94 ===
@@ -117,7 +117,7 @@ Thy spiritual superior was amazed, beholding the great abstinence in thee, and h
 *Glory... Both now... Theotokion:*
 Joseph was amazed, beholding that which was beyond nature, and he pondered in his mind the rain upon the fleece, in thy seedless conception, O Mother of God, the bush unburned by fire, Aaron’s rod that budded; and thy betrothed and guardian, bearing witness, cried unto the priests: A Virgin gives birth, and after giving birth remains again a Virgin!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *The unsearchable divine counsel of Thine incarnation from the Virgin, O Thou Most High, the Prophet Habakkuk perceived and cried: Glory to Thy power, O Lord!*
 
 *Troparion:*
@@ -135,7 +135,7 @@ Beholding thy steadfast and good resolve, the all-good God made thee glorious th
 *Theotokion:*
 Desiring thee, who art of a royal root, the King of all, having made thee higher than the Cherubim and Seraphim, O Mother of God, took up His abode in thee.
 
-*Second Canon. Ode 4. Heirmos:*
+*Second Canon. Ode 4. Irmos:*
 *I sing to Thee, for I have heard Thy report, O Lord, and was afraid; for Thou comest unto me, seeking me who had strayed; therefore I glorify Thy great condescension toward me, O Plenteous in mercy!*
 
 *Troparion:*
@@ -150,7 +150,7 @@ Having spent thy life in chastity, O venerable one, thou didst exchange earthly 
 *Theotokion:*
 I am stripped of all good things, and lie in malice: O thou who didst clothe all who fell of old, adorn me now with the former things, and deliver me from the second evils, O Bride of God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *All creation was amazed at thy divine glory: for thou, O unwedded Virgin, didst hold in thy womb the God over all, and didst give birth to the timeless Son, granting peace unto all who hymn thee.*
 
 *Troparion:*
@@ -168,7 +168,7 @@ Thy graced gifts, O father Anthony, astonished every human ear...
 *Theotokion:*
 Thou art my hope, O all-pure one, and salvation, and praise; therefore I flee unto thy protection: abhor me not, who am now swallowed up by many sins, sicknesses, and sorrows, but anticipate and save me.
 
-*Second Canon. Ode 5. Heirmos:*
+*Second Canon. Ode 5. Irmos:*
 *Thou wast a mediator between God and men, O Christ God; for through Thee, O Sovereign Master, we have access from the night of ignorance unto Thy Father, the Source of Light.*
 
 *Troparion:*
@@ -183,7 +183,7 @@ Deliver from all transgressions, sorrows, and tribulations those who keep thy sa
 *Theotokion:*
 As the never-setting Light shone forth from thy womb, O pure Sovereign Lady: illumine my darkened soul, and drive away all gloom from my heart.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Celebrating this divine and all-honorable feast of the Mother of God, come, ye God-wise, let us clap our hands, glorifying God Who was born of her.*
 
 *Troparion:*
@@ -201,7 +201,7 @@ Night was accounted unto thee as day, and day as night, O Anthony: for according
 *Theotokion:*
 Grant me thy help, and deliver me from dangers and sorrows and my transgressions, O thou who hast borne the everlasting Deliverance of all.
 
-*Second Canon. Ode 6. Heirmos:*
+*Second Canon. Ode 6. Irmos:*
 *Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy compassion: lead me up from corruption, O God!*
 
 *Troparion:*
@@ -225,7 +225,7 @@ Desiring to enjoy the ever-existing, never-waning Light of the Holy Trinity, and
 === LEAF p98 ===
 ...to drive out; therefore we pray thee: pray, O father, that thy homeland, city, and people be preserved unharmed, that we may cry unto thee: Rejoice, O Anthony our father!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The God-wise ones served not the creature rather than the Creator, but valiantly trampling underfoot the threat of fire, they rejoiced, singing: O all-hymned Lord and God of the fathers, blessed art Thou!*
 
 *Troparion:*
@@ -240,7 +240,7 @@ Finding the cave of Archbishop Hilarion, thou didst laboriously dwell therein, O
 *Theotokion:*
 Destroy human tribulations and plots, O pure one, by thy divine prayers, and deliver thy servants from painful transgressions, that we may ever bless thee, O Ever-Virgin.
 
-*Second Canon. Ode 7. Heirmos:*
+*Second Canon. Ode 7. Irmos:*
 *The God-opposing decree of the lawless tyrant raised a high flame; but Christ spread spiritual dew over the pious youth, He Who is blessed and exceedingly glorified.*
 
 *Troparion:*
@@ -258,7 +258,7 @@ The furnace prefigured thy childbearing, O all-immaculate one: for it burned not
 === LEAF p99 ===
 ...the unendurable fire. Therefore we pray thee: deliver thy servants from the eternal fire.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The childbearing of the Mother of God saved the pious youth in the furnace; prefigured then, but now realized, it moves all the universe to sing unto Thee: Hymn the Lord, all ye works, and supremely exalt Him unto all ages!*
 
 *Troparion:*
@@ -273,7 +273,7 @@ Stretch forth a merciful eye toward the Sovereign Master concerning us, O Anthon
 *Theotokion:*
 Show compassion now upon my supplication, and grant me joy instead of sorrow, that I may sing to thee, O Sovereign Lady, chanting unto thy Son: Hymn the Lord, all ye works, and supremely exalt Him unto the ages!
 
-*Second Canon. Ode 8. Heirmos:*
+*Second Canon. Ode 8. Irmos:*
 *The fiery furnace in Babylon of old divided its action by divine command, burning the Chaldeans, but bedewing the faithful, who sing: Bless the Lord, all ye works of the Lord!*
 
 *Troparion:*
@@ -291,7 +291,7 @@ Who will not be amazed at the great mystery of thy childbearing, O Mother of God
 === LEAF p100 ===
 ...O Mother of God, or what earthly tongue or bodiless mind will be able to utter it? For beyond nature and understanding, O Mother of God, didst thou give birth to the Creator.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Let every earthborn mortal leap for joy, enlightened in spirit; and let the nature of the bodiless minds keep festival, honoring the sacred festival of the Mother of God, and let them cry: Rejoice, O all-blessed Birthgiver of God, pure Ever-Virgin!*
 
 *Troparion:*
@@ -306,7 +306,7 @@ Receive the lifting up of my hands, O venerable one, emulating the Master's good
 *Theotokion:*
 Through the lifting up of thy hands unto God, O venerable Anthony, wonder-working was all-gloriously wrought; for by thy prayers thou didst bring down fire from heaven unto the purification of the site for the church of the All-Pure Lady, whom we all magnify with thee.[^289]
 
-*Second Canon. Ode 9. Heirmos:*
+*Second Canon. Ode 9. Irmos:*
 *The Son of the unoriginate Father, God and Lord, incarnate of the Virgin, hath appeared unto us, to enlighten the darkened and to gather together the dispersed; therefore the all-hymned Mother of God do we magnify.*
 
 *Troparion:*

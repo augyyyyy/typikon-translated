@@ -89,7 +89,7 @@ The mystery hidden from all ages and unknown unto the angels was made manifest t
 
 *On Saturday at Compline,*
 *Canon to the Most Holy Theotokos, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *The people of Israel of old, having traversed the Red Sea's deep with unwetted feet, by Moses' hands stretched out in the form of the Cross conquered the power of Amalek in the wilderness.*
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -103,7 +103,7 @@ The mystery hidden from all ages and unknown unto the angels was made manifest t
 *Both now...*
 *Theotokion:* Bowed down fiercely by distressful afflictions, O Lady, as the merciful and only good protectress of thy servants, stretch forth a hand of supplication, and deliver me from grievous perils.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *The bow of the mighty hath grown weak, and the weak have girded themselves with strength; therefore my heart is established in the Lord.*
 
 *Troparion 1:* Having acquired thee as a strong weapon and a wall, I conquer the hosts of the adversaries, and I sing thy marvelous deeds, O unwedded Theotokos.
@@ -116,7 +116,7 @@ The mystery hidden from all ages and unknown unto the angels was made manifest t
 *Both now...*
 *Theotokion:* From the multitude of our transgressions tyranny hath come upon us, and afterward destructive death; but save thy servants, O Theotokos, for thou art able.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her station, crying worthily: Glory to Thy power, O Lord.*
 
 *Troparion 1:* Thou vanquishest all who war against me, who strive to...
@@ -134,7 +134,7 @@ The mystery hidden from all ages and unknown unto the angels was made manifest t
 *Both now...*
 *Theotokion:* Leave me not to be betrayed unto temptations, O Mother of our God, but preserve me unharmed from all affliction and human malice; for thou art a helper unto us all.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou, my Lord, art a light come into the world, a holy light turning those who hymn Thee with faith from gloomy ignorance.*
 
 *Troparion 1:* Direct, O Pure One, the prayer of thy servant unto the Lord thy Son, that I may find remission of my many transgressions.
@@ -147,7 +147,7 @@ The mystery hidden from all ages and unknown unto the angels was made manifest t
 *Both now...*
 *Theotokion:* Have mercy, O Pure One, upon those who honor thy childbirth, and deliver them from tyranny and human bitterness; for thou hast the power so to do.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side.*
 
 *Troparion 1:* Thou thyself art my strength, O all-pure Sovereign Lady, in the exceedingly unforeseen afflictions that have come upon me, and I cry unto thee: For thou art a great protectress unto thy servant.
@@ -167,7 +167,7 @@ The mystery hidden from all ages and unknown unto the angels was made manifest t
 *Sessional Hymn, Tone 4:*
 Having darkened my prodigal mind with many transgressions, I cry unto thy strong protection, O Theotokos: Enlighten the pupils of my soul, cause the radiant dawn of repentance to shine upon me, and clothe me in the armor of light, O pure Mother of God.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *O Thou Who didst save Thy children of Abraham in the fire and didst slay the Chaldeans, whom justice righteously ensnared, O all-hymned Lord God of our fathers, blessed art Thou.*
 
 *Troparion 1:* Having speedily destroyed the oppression of the Hagarenes by the sword of thy prayers, O Mary, preserve thy people and thy flock, who cry unto thy Son: O God of our fathers, blessed art Thou.
@@ -180,7 +180,7 @@ Having darkened my prodigal mind with many transgressions, I cry unto thy strong
 *Both now...*
 *Theotokion:* Dispel now, O good Theotokos, by thy divine prayers, human thoughts that are the causes of sins, and deliver thy servants from painful temptation and every harm.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *O Redeemer of all, Almighty One, having descended, Thou didst bedew the pious ones in the midst of the flame, and didst teach them to sing: All ye works, bless and praise the Lord.*
 
 *Troparion 1:* A lawless nation hath come upon us, boasting to destroy thy servants; destroy it, O All-Pure One, and protect those who cry: All ye works of the Lord, bless the Lord.
@@ -198,7 +198,7 @@ Having darkened my prodigal mind with many transgressions, I cry unto thy strong
 *Both now...*
 *Theotokion:* Have compassion now upon my supplication, and grant me joy instead of grief, that I may hymn thee, O Sovereign Lady, and cry unto thy Son: All ye works of the Lord, bless the Lord.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Eve indeed, by the disease of disobedience, brought in the curse; but thou, O Virgin Theotokos, through the blossoming of the fruit of thy womb, didst make blessing bud forth unto the world. Therefore we all magnify thee.*
 
 *Troparion 1:* Having sharpened his sword against us, the deceitful, lawless Arab conspires; but thou, O Virgin Theotokos, by the power of the Cross and of thy prayers, dost arm thy servants against him. Therefore we proclaim thy glory.
@@ -215,7 +215,7 @@ Having darkened my prodigal mind with many transgressions, I cry unto thy strong
 
 *On Sunday Morning, at the Midnight Office, Canon to the Trinity.*
 *(Whose acrostic is: The fourth song unto God. A composition of Metrophanes.)*
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 *The people of Israel of old, having traversed the Red Sea's deep with unwetted feet, by Moses' hands stretched out in the form of the Cross conquered the power of Amalek in the wilderness.*
 
 *Refrain: Most Holy Trinity, our God, glory to Thee.*
@@ -234,7 +234,7 @@ Having darkened my prodigal mind with many transgressions, I cry unto thy strong
 *Both now... Theotokion:*
 Ineffably didst thou give birth unto the Creator of all, O All-Pure One, Who delivers men from the ancient curse and corruptive death; and through thee have we known the one three-hypostatic God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Not in wisdom, nor in power, nor in riches do we boast, but in Thee, the hypostatic Wisdom of the Father, O Christ; for there is none holy save Thee, O Lover of mankind.*
 
 *Troparion 1:* In that Thou didst send power from on high, the Comforter from the Father, unto Thine holy Apostles of old, O Christ, Thou didst make manifest the one three-sun nature.
@@ -254,7 +254,7 @@ O three-sun, uncreated, and consubstantial Unity, three-hypostatic and incompreh
 *Glory... both now... Theotokion:*
 We hymn thee, O Bride of God, Mother of Christ God, glorifying thy incomprehensible childbirth, whereby we were delivered from the delusion of the devil and from all temptations, O Sovereign Lady Theotokos. Therefore with faith we cry unto thee: Have mercy upon thy flock, O only all-hymned one.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *He Who sits in glory upon the throne of the Godhead, Jesus the transcendent God, is come upon a light cloud, and with His incorruptible hand hath saved those who cry: Glory to Thy power, O Christ.*
 
 === LEAF p390 ===
@@ -270,7 +270,7 @@ We hymn thee, O Bride of God, Mother of Christ God, glorifying thy incomprehensi
 *Both now... Theotokion:*
 Being seen figuratively by the ancients, the Word foreannounced His incarnation from thee, O Virgin; but afterward having appeared unto men, He truly revealed the three-hypostatic Monarchy.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *All things were astonished at Thy divine glory; for thou, O unwedded Virgin, didst hold in thy womb God Who is over all, and didst give birth to the timeless Son, Who grants peace unto all who hymn thee.*
 
 *Troparion 1:* Having understood by faith the all-effecting Godhead: one unapproachable essence, yet three hypostases, life-originating, of equal radiance, we honor the Father, and the Son, and the Holy Spirit, a co-eternal existence.
@@ -283,5 +283,5 @@ Being seen figuratively by the ancients, the Word foreannounced His incarnation 
 *Both now... Theotokion:*
 Wishing to deify man who had decayed of old, out of His goodness, O Virgin, the Creator, Who showed forth the divine form of His image, became man from thee, and proclaimed the one three-numbered Godhead.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *The Prophet Jonah, prefiguring the three-day burial, cried out, praying in the belly of the sea monster: Deliver me from corruption, O Jesus, King of hosts.*

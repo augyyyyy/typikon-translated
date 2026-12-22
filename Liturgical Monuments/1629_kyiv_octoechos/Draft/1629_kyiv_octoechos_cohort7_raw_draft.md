@@ -41,7 +41,7 @@ Through the Holy Spirit is all the wealth of glory, from Whom comes grace and li
 
 *Ode 1:*
 
-*Heirmos:*  
+*Irmos:*  
 He Who of old by divine beckoning gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, most glorious is He; let us sing unto Him alone, for He is glorified.
 
 *Troparia:*  
@@ -60,7 +60,7 @@ All nations glorify thee as the true Mother of God, who without seed gavest birt
 
 *Ode 1:*
 
-*Heirmos:*  
+*Irmos:*  
 Let us sing a new song, O ye peoples, unto Him that was born of the Virgin for our salvation, and hath united earthly things with heavenly: for He is glorified.
 
 *Troparia:*  
@@ -76,7 +76,7 @@ As mortal, willing death, He that is the treasury of life, Christ, tasted [death
 
 *Ode 1:*
 
-*The Heirmos, the same:*  
+*The Irmos, the same:*  
 Every nature of the heavenly hosts bows the knee, O Virgin, unto Him Who was incarnate of thee, together with earthly beings, and worthily the nethermost: for He is glorified.
 
 *Troparia:*  
@@ -86,7 +86,7 @@ O the transformation that took place in thee! For as the ungrudging Giver of goo
 
 *Canon of the Resurrection, Tone 3:*
 
-*Heirmos:*  
+*Irmos:*  
 He Who by the Word brought all things out of non-existence
 
 === LEAF p63 ===
@@ -107,7 +107,7 @@ Most glorious things were spoken of thee, O animate city of the ever-reigning Ki
 
 *Ode 3:*
 
-*Another Heirmos:*  
+*Another Irmos:*  
 Thou hast broken the bow of the enemy, and crushed the shield by Thy might, O Master Christ, our confirmation: holy art Thou, O Lord.
 
 **[Right Page — Fol. 61r]**
@@ -121,7 +121,7 @@ Let all us faithful servants worship thee, O God-receiving tomb; for in thee was
 
 *Ode 3:*
 
-*The Heirmos, the same:*  
+*The Irmos, the same:*  
 A rod from the root of Jesse, having prophetically budded forth, O Virgin, Christ hath shone forth upon us as a blossom from thee: holy art Thou, O Lord.
 
 *Troparia:*  
@@ -131,7 +131,7 @@ That Thou mightest make the earthborn partakers of the divine nature, taking our
 
 *Canon of the Resurrection, Tone 3:*
 
-*Heirmos:*  
+*Irmos:*  
 Thou hast shown toward us steadfast love, O Lord; for Thine Only-begotten Son Thou didst give unto death for our sake. Therefore we cry unto Thee, praising: Glory to Thy power!
 
 === LEAF p64 ===
@@ -150,7 +150,7 @@ Remember, O Christ, the flock which Thou hast purchased with Thy passion, accept
 
 *Ode 4:*
 
-*Another Heirmos:*  
+*Another Irmos:*  
 Hearing the strange and ineffable mystery of Thy birth, I was afraid, and rejoicing I cried unto Thee: Glory to Thy power, O Lord!
 
 *Troparia:*  
@@ -169,7 +169,7 @@ O pure Mary, golden censer, God the Word, incarnate without confusion of thee as
 
 *Ode 4:*
 
-*The Heirmos, the same:*  
+*The Irmos, the same:*  
 O Master, Who didst weigh the mountains with the measure of divine understanding, Thou wast cut off as a stone from the Virgin without hands: Glory to Thy power, O Lover of mankind!
 
 *Troparia:*  
@@ -185,7 +185,7 @@ Thou art my portion, O Lord, and my desired inheritance, Who hast united me from
 
 *Canon of the Resurrection, Tone 3:*
 
-*Heirmos:*  
+*Irmos:*  
 Unto Thee I rise early, the Creator of all, Who passest all understanding of peace; for a light are Thy commandments, wherein do Thou direct me.
 
 *Troparia:*  
@@ -200,7 +200,7 @@ A holy tabernacle and more spacious than the heavens wast thou revealed, O only 
 
 *Ode 5:*
 
-*Another Heirmos:*  
+*Another Irmos:*  
 Upon earth the Invisible One appeared, and with men willingly the Incomprehensible One lived; and rising early unto Thee, we sing of Thee, O Lover of mankind.
 
 *Troparia:*  
@@ -216,7 +216,7 @@ Being equal to the Father in essence, O Savior, Thou hast raised from the dead t
 
 *Ode 5:*
 
-*The Heirmos, the same:*  
+*The Irmos, the same:*  
 The Word of God is thy Son, O Virgin: the Maker of Adam the first-formed, not a creature, even though from thee He created for Himself an animate flesh.
 
 *Troparia:*  
@@ -226,7 +226,7 @@ Equal to the Father is thy Son, O Virgin: the Word of God, a perfect Hypostasis,
 
 *Canon of the Resurrection, Tone 3:*
 
-*Heirmos:*  
+*Irmos:*  
 The uttermost abyss of sins hath encompassed me, and my spirit fails; but stretching out Thine high arm, O Master,
 
 === LEAF p66 ===
@@ -247,7 +247,7 @@ O all-pure one, who beyond understanding art the only Mediatress between the Cre
 
 *Ode 6:*
 
-*Another Heirmos:*  
+*Another Irmos:*  
 Jonah in the nethermost parts of Hades became a type of natural likeness; he cried: Bring up my life from corruption, O Lover of mankind![^69]
 
 **[Right Page — Fol. 64r]**
@@ -261,7 +261,7 @@ The gates of Hades open unto Thee in fear, O Christ, as Thou despoilest the vess
 
 *Ode 6:*
 
-*The Heirmos, the same:*  
+*The Irmos, the same:*  
 He Who is inseparably formed, hath taken form in substance and likeness for our sake from the incorrupt Virgin: the Lord, unchangeable in Divinity.
 
 *Troparia:*  
@@ -271,7 +271,7 @@ From the abyss of sins and the storm of passions deliver me, O most pure one; fo
 
 *Canon of the Resurrection, Tone 3:*
 
-*Heirmos:*  
+*Irmos:*  
 As of old Thou didst refresh the three pious youths in the Chaldean furnace with the light-
 
 === LEAF p67 ===
@@ -292,7 +292,7 @@ Let us glorify the Good Spirit with the Father and the Only-begotten Son, honori
 
 *Ode 7:*
 
-*Another Heirmos:*  
+*Another Irmos:*  
 The proud tyrant became a laughing-stock unto the youths;
 
 **[Right Page — Fol. 65r]**
@@ -311,7 +311,7 @@ An inexhaustible treasury didst thou become, O blessed and all-pure one, unto th
 
 *Ode 7:*
 
-*The Heirmos, the same:*  
+*The Irmos, the same:*  
 He Who is the Lord of glory and ruler of the higher hosts, Who sits with the Father, and with virginal ha-
 
 === LEAF p68 ===
@@ -329,7 +329,7 @@ We all have known thee as having borne God; for the Only-begotten from the Fathe
 
 *Canon of the Resurrection, Tone 3:*
 
-*Heirmos:*  
+*Irmos:*  
 United in the unstable fire, the youths who stood for piety, unharmed by the flame, sang the divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages.
 
 *Troparia:*  
@@ -346,7 +346,7 @@ An animate temple of God wast thou revealed, a receptacle and ark; for thou, O m
 
 *Ode 8:*
 
-*Another Heirmos:*  
+*Another Irmos:*  
 The God-bearing youths quenched the flame of material fire with that which is immaterial; they sang: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages.
 
 *Troparia:*  
@@ -367,7 +367,7 @@ Piously do we worship the Tri-hypostatic Divinity, ineffably united, and we sing
 
 *Ode 8:*
 
-*Another Heirmos:*  
+*Another Irmos:*  
 The noetic ranks, as Mother, thou hast surpassed, having drawn near unto God: We bless, O blessed Virgin, thy childbearing, and exalt it above all unto all ages.[^72]
 
 *Troparia:*  
@@ -381,7 +381,7 @@ O pure Virgin: therefore we sing of thee unto all ages.
 
 *Canon of the Resurrection, Tone 3:*
 
-*Heirmos:*  
+*Irmos:*  
 A new wonder, and worthy of God! For through the shut virginal door manifestly passes the Lord, naked at His entry, and appearing as flesh-bearer at His exit is God, and the door remains shut: thee unceasingly, as Mother of God, do we magnify.
 
 *Troparia:*  
@@ -402,7 +402,7 @@ He that was ineffably and unchangeably incarnate of thee, God, showed thee forth
 
 *Ode 9:*
 
-*Another Heirmos:*  
+*Another Irmos:*  
 Wounded with the sweet arrow of thy most pure childbirth, O pure one, and marveling at thy most amiable beauty, with angelic hymns worthily, as Mother of God, do we magnify thee.
 
 *Troparia:*  
@@ -418,7 +418,7 @@ Thou hast saved me, O Christ, having risen from the tomb, and having ascended, T
 
 *Ode 9:*
 
-*Another Heirmos:*  
+*Another Irmos:*  
 Satiety of thy praises, O Virgin, in no wise comes upon the pious faithful; for they ever receive a desired divine and spiritual love, magnifying thee as the Mother of God.
 
 *Troparia:*  

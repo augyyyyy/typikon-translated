@@ -7,7 +7,7 @@
 
 *Katavasia: I shall open my mouth:*
 
-*Tone 6. Ode 3. Heirmos:* There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
+*Tone 6. Ode 3. Irmos:* There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
 *Troparion 1:* Beholding God crucified in the flesh, creation melted away with fear; but by the sustaining hand of Him Who was crucified for our sake, it was firmly held together.
 
@@ -16,7 +16,7 @@
 *Theotokion:* The wonder of thy divine childbirth, O Pure One, surpasses every order of nature; for supernaturally didst thou conceive God in thy womb, and having given birth, thou remainest Ever-Virgin.
 
 *Another Canon, of the Cross and Resurrection.*
-*Tone 6. Ode 3. Heirmos:* Beholding Thee hanging upon Calvary, Who didst suspend the whole earth upon the waters without restraint, creation quaked with great terror, crying aloud: There is none holy save Thee, O Lord.
+*Tone 6. Ode 3. Irmos:* Beholding Thee hanging upon Calvary, Who didst suspend the whole earth upon the waters without restraint, creation quaked with great terror, crying aloud: There is none holy save Thee, O Lord.
 
 *Troparion 1:* Confessing Thee Who didst rise on the third day and appeared unto the Myrrh-bearing women, O Savior, and said unto them: "Rejoice!" we say: There is none holy save Thee, O Lord, Lover of mankind.
 
@@ -25,7 +25,7 @@
 *Theotokion:* We piously glorify Thee, the Word incarnate of the holy Maiden of God, Who hast saved the fallen first-created man from deception: There is none holy save Thee, O Lord, Lover of mankind.
 
 *Canon to the Most Holy Theotokos.*
-*Tone 6. Ode 3. Heirmos: There is none holy as Thou, O Lord:*
+*Tone 6. Ode 3. Irmos: There is none holy as Thou, O Lord:*
 
 *Troparion 1:* Having ineffably taken from thy womb my corruptible and mortal flesh, O all-pure Mother of God...
 
@@ -38,7 +38,7 @@
 
 *Troparion 4:* Human word, nor tongue, O Virgin, can worthily praise thee; for from thee without seed Christ the Giver of life was well pleased to become incarnate, O Most Pure One.
 
-*Tone 6. Ode 4. Heirmos:* Christ is my power, God and Lord, the venerable Church piously sings, crying out with a pure mind, keeping festival in the Lord.
+*Tone 6. Ode 4. Irmos:* Christ is my power, God and Lord, the venerable Church piously sings, crying out with a pure mind, keeping festival in the Lord.
 
 *Troparion 1:* The tree of true life blossomed forth, O Christ, for the Cross was set up; and being watered with blood and water from Thine incorruptible side, it budded forth life unto us.
 
@@ -47,7 +47,7 @@
 *Theotokion:* Truly unsearchable and incomprehensible unto those on earth and in heaven, O Ever-Virgin Mother of God, are the mysteries of thy divinely fitting childbirth.
 
 *Another Canon, of the Cross and Resurrection.*
-*Tone 6. Ode 4. Heirmos:* Foreseeing Thy divine emptying upon the Cross, Habakkuk cried out in terror: Thou hast severed the dominion of the mighty, O Good One, partaking with those in hades, as almighty.
+*Tone 6. Ode 4. Irmos:* Foreseeing Thy divine emptying upon the Cross, Habakkuk cried out in terror: Thou hast severed the dominion of the mighty, O Good One, partaking with those in hades, as almighty.
 
 *Troparion 1:* He Who divinely abides with the Father on high was bodily nailed to the tree for our sake, annulling the curse that occurred in Paradise, as almighty.
 
@@ -56,7 +56,7 @@
 *Theotokion:* Having risen from the dead, our Savior called out unto the Myrrh-bearing women: "Rejoice!" and cried unto them: "Go forth now, proclaim the good tidings unto My Apostles!"
 
 *Canon to the Most Holy Theotokos.*
-*Tone 6. Ode 4. Heirmos: Christ is my power, God and Lord:*
+*Tone 6. Ode 4. Irmos: Christ is my power, God and Lord:*
 
 === LEAF p643 ===
 *Troparion 1:* We who have been saved through thee hymn thee, O all-immaculate, Most Pure One, and piously singing we cry aloud: Blessed art thou, O Ever-Virgin, who hast given birth unto God.
@@ -67,7 +67,7 @@
 
 *Troparion 4:* The tasting of the tree proved me dead; but the Tree of Life shown forth from thee, O Most Pure One, hath resurrected me and made me an heir of the delight of Paradise.
 
-*Tone 6. Ode 5. Heirmos:* With Thy divine light, O Good One, illuminate, I pray Thee, the souls of those who dawn early unto Thee with love, that they may know Thee, O Word of God, the true God, Who callest them from the gloom of sin.
+*Tone 6. Ode 5. Irmos:* With Thy divine light, O Good One, illuminate, I pray Thee, the souls of those who dawn early unto Thee with love, that they may know Thee, O Word of God, the true God, Who callest them from the gloom of sin.
 
 *Troparion 1:* The Cherubim give way before me now, and the flaming sword turns its back unto me, O Master, having beheld Thee, O Word of God, the true God, Who didst make a way into Paradise for the thief.
 
@@ -76,7 +76,7 @@
 *Theotokion:* Save those who from the soul confess thee to be the Mother of God, O good Lady of the world; for we have thee as an invincible protection, the true Birthgiver of God.
 
 *Another Canon, of the Cross and Resurrection.*
-*Tone 6. Ode 5. Heirmos:* Having beheld the unwaning light of Thy divine epiphany which mercifully came unto us, O Christ, Isaiah dawning early from the night cried aloud: The dead shall arise, and they that are in the graves shall be raised up, and all earthborn shall rejoice.
+*Tone 6. Ode 5. Irmos:* Having beheld the unwaning light of Thy divine epiphany which mercifully came unto us, O Christ, Isaiah dawning early from the night cried aloud: The dead shall arise, and they that are in the graves shall be raised up, and all earthborn shall rejoice.
 
 *Troparion 1:* For compassion's sake, O Good One, taking a form like unto us, Thou wast voluntarily nailed upon the Cross for my sake, who formerly cast away Thy holy commandment for the sake of food; and Thou diest in a manner fitting for man, bestowing life upon me.
 
@@ -88,7 +88,7 @@
 *Theotokion:* Thou sufferedst no corruption of the womb, having endured virginal childbirth; but again, even as before, hast thou remained, O Mother of God, unwedded Mother. Therefore pray earnestly for thy flock, to deliver from temptations and distresses those who glorify thee.
 
 *Canon to the Most Holy Theotokos.*
-*Tone 6. Ode 5. Heirmos: With Thy divine light, O Good One:*
+*Tone 6. Ode 5. Irmos: With Thy divine light, O Good One:*
 
 *Troparion 1:* Shining brightly in purity, thou wast the divine abode of the Master, O all-hymned one; for thou alone hast been shown forth as the Mother of God, having carried Him in thine arms as an infant.
 
@@ -96,7 +96,7 @@
 
 *Troparion 3:* Let the congregation of the wicked wail, who do not openly proclaim thee pure Mother of God; for thou hast been shown forth unto us as the gate of God's light, dispelling the gloom of transgressions.
 
-*Tone 6. Ode 6. Heirmos:* Beholding the sea of life surging with the tempest of temptations, having fled to Thy calm haven, I cry unto Thee: Bring up my life from corruption, O Greatly Merciful One.
+*Tone 6. Ode 6. Irmos:* Beholding the sea of life surging with the tempest of temptations, having fled to Thy calm haven, I cry unto Thee: Bring up my life from corruption, O Greatly Merciful One.
 
 *Troparion 1:* Being crucified, O Master, by nails Thou didst blot out the curse that was against us; and being pierced in the side with a spear, having torn up the handwriting against Adam, Thou didst set the world free.
 
@@ -105,7 +105,7 @@
 *Theotokion:* O Most Pure Lady, who hast borne the Lord, the Helmsman of mankind: quell the unstable and cruel tumult of my passions, and grant tranquility unto my heart.
 
 *Another Canon, of the Cross and Resurrection.*
-*Tone 6. Ode 6. Heirmos:* Jonah was swallowed, yet not held in the entrails of the sea monster; for bearing an image of Thee Who sufferedst and wast given over to burial, coming forth from the beast as from a bridal chamber, he cried out unto the watch: Ye that observe vain and false things have forsaken this mercy.
+*Tone 6. Ode 6. Irmos:* Jonah was swallowed, yet not held in the entrails of the sea monster; for bearing an image of Thee Who sufferedst and wast given over to burial, coming forth from the beast as from a bridal chamber, he cried out unto the watch: Ye that observe vain and false things have forsaken this mercy.
 
 *Troparion 1:* How didst Thou endure wounds, and insults, and buffeting, O Word? For Thou...
 
@@ -117,7 +117,7 @@
 *Theotokion:* O Virgin, favored Mother, Bride of God! having without knowing man received into thy womb Him Who before all ages was born of the unoriginate Father, thou hast given birth unto Him incarnate; Whom do thou beseech for us all, to send down the multitude of His compassions upon us.
 
 *Canon to the Most Holy Theotokos.*
-*Tone 6. Ode 6. Heirmos: Beholding the sea of life surging:*
+*Tone 6. Ode 6. Irmos: Beholding the sea of life surging:*
 
 *Troparion 1:* Moses, great among the prophets, prefigured thee as the ark, and the table, and the candlestick, and the jar: figuratively signifying the incarnation of the Most High from thee, O Mother-Virgin.
 
@@ -132,7 +132,7 @@
 === LEAF p646 ===
 ...raised up all that have believed in Thee, and delivered the world from the serpents' arrows and from the deception of the enemy, as God of all.
 
-*Tone 6. Ode 7. Heirmos:* The Angel made the furnace pour forth dew for the holy children, but the command of God burning the Chaldeans persuaded the tyrant to cry: Blessed art Thou, O God of our fathers.
+*Tone 6. Ode 7. Irmos:* The Angel made the furnace pour forth dew for the holy children, but the command of God burning the Chaldeans persuaded the tyrant to cry: Blessed art Thou, O God of our fathers.
 
 *Troparion 1:* Mourning at Thy Passion, the sun clothed itself in darkness, and in daytime across all the earth the light was darkened, O Master, crying aloud: Blessed art Thou, O God of our fathers.
 
@@ -141,7 +141,7 @@
 *Triadikon:* Singing, let us cry aloud, O faithful, unto the Trinity ruling over all, tri-hypostatic by nature, the unsearchable goodness and abyss of light: Blessed art Thou, O God of our fathers.
 
 *Another Canon, of the Cross and Resurrection.*
-*Tone 6. Ode 7. Heirmos:* Ineffable wonder! He Who delivered the holy children from the flame in the furnace is laid in the tomb as dead and breathless, for the salvation of us who sing: O God our Deliverer, blessed art Thou.
+*Tone 6. Ode 7. Irmos:* Ineffable wonder! He Who delivered the holy children from the flame in the furnace is laid in the tomb as dead and breathless, for the salvation of us who sing: O God our Deliverer, blessed art Thou.
 
 *Troparion 1:* The impious children of the lawless crucified Thee upon Calvary, O Savior, Who didst break the brazen gates and bars, for the salvation of us who sing: O God our Deliverer, blessed art Thou.
 
@@ -150,7 +150,7 @@
 *Theotokion:* One of the Trinity hast thou borne, O Most Pure One, Who for mercy's sake appeared upon earth in two natures; Whom do thou unceasingly beseech to save our souls.
 
 *Canon to the Most Holy Theotokos.*
-*Tone 6. Ode 7. Heirmos: The Angel made the furnace pour forth dew:*
+*Tone 6. Ode 7. Irmos: The Angel made the furnace pour forth dew:*
 
 *Troparion 1:* The furnace burned not the three youths who prefigured thy childbirth; for the divine Fire, without burning thee, dwelt within thee and taught all to cry: Blessed art Thou, O God of our fathers.
 
@@ -163,7 +163,7 @@
 
 *Troparion 4:* Thou alone art the propitiation of our nature, O divinely blessed one; for bearing in thine arms God Who sits upon the Cherubic shoulders, thou criest aloud: Blessed art Thou, O God of our fathers.
 
-*Tone 6. Ode 8. Heirmos:* From the flame Thou didst pour forth dew for the holy ones, and with water didst burn up the sacrifice of the righteous man; for Thou dost all things, O Christ, merely by willing them: Thee do we highly exalt unto all ages.
+*Tone 6. Ode 8. Irmos:* From the flame Thou didst pour forth dew for the holy ones, and with water didst burn up the sacrifice of the righteous man; for Thou dost all things, O Christ, merely by willing them: Thee do we highly exalt unto all ages.
 
 *Troparion 1:* Envy hath now made the Jewish people, who of old slew the prophets, to become slayers of God, having lifted Thee upon the Cross, O Word of God: Whom we highly exalt unto all ages.
 
@@ -172,7 +172,7 @@
 *Triadikon:* The one nature of the Trinity, of innumerable might, surpassing every word and nature and thought, we ever orthodoxly proclaim, and highly exalt unto ages.
 
 *Another Canon, of the Cross and Resurrection.*
-*Tone 6. Ode 8. Heirmos:* Be astounded, O heaven, with fear, and let the foundations of the earth be shaken: for lo, He Who lives in the highest is numbered among the dead, and is wondrously received into a small tomb. Bless Him, ye children; praise Him, ye priests; highly exalt Him, ye peoples, unto all ages.
+*Tone 6. Ode 8. Irmos:* Be astounded, O heaven, with fear, and let the foundations of the earth be shaken: for lo, He Who lives in the highest is numbered among the dead, and is wondrously received into a small tomb. Bless Him, ye children; praise Him, ye priests; highly exalt Him, ye peoples, unto all ages.
 
 *Troparion 1:* Every ear was struck with awe, how the Most High voluntarily came upon the earth to destroy the power of hades by the Cross and burial, and to raise all to cry: Bless Him, ye children; praise Him, ye priests; highly exalt Him, ye peoples, unto all ages.
 
@@ -184,7 +184,7 @@
 ...bless; ye priests, hymn; ye peoples, highly exalt Him unto the ages.
 
 *Canon to the Most Holy Theotokos.*
-*Tone 6. Ode 8. Heirmos: From the flame Thou didst pour forth dew:*
+*Tone 6. Ode 8. Irmos: From the flame Thou didst pour forth dew:*
 
 *Troparion 1:* Having enlightened thee with the radiance of the Spirit in a vesture inwrought with gold as a queen, Thy Son set thee at His right hand, O Most Pure One: Whom we highly exalt unto all ages.
 
@@ -196,7 +196,7 @@
 
 *My soul magnifies the Lord:*
 
-*Tone 6. Ode 9. Heirmos:* It is impossible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O All-Pure One, was the Word revealed incarnate unto men: Whom magnifying with the heavenly hosts, we call thee blessed.
+*Tone 6. Ode 9. Irmos:* It is impossible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O All-Pure One, was the Word revealed incarnate unto men: Whom magnifying with the heavenly hosts, we call thee blessed.
 
 *Troparion 1:* In no wise partaking of passions didst Thou remain, O Word of God, though partaking of passions in the flesh; but Thou loosest man from passions, having become a passion unto passions, O our Savior: for Thou alone art impassible and almighty.
 
@@ -205,7 +205,7 @@
 *Triadikon:* God the Father, and the co-unoriginate Son do all we men glorify with pure lips, and the ineffable and most glorious power of the all-holy Spirit do we revere: for Thou art the one almighty and indivisible Trinity.
 
 *Another Canon, of the Cross and Resurrection.*
-*Tone 6. Ode 9. Heirmos:* Lament Me not, O Mother, beholding in the tomb the Son Whom thou didst conceive in the womb without seed; for I shall arise and be glorified, and as God I shall unceasingly exalt in glory them that magnify thee with faith and love.
+*Tone 6. Ode 9. Irmos:* Lament Me not, O Mother, beholding in the tomb the Son Whom thou didst conceive in the womb without seed; for I shall arise and be glorified, and as God I shall unceasingly exalt in glory them that magnify thee with faith and love.
 
 *Troparion 1:* Though Thou didst descend into the tomb as dead, O Giver of life, yet Thou didst destroy the power of hades, O Christ, raising up together the dead whom it had formerly swallowed; and...
 
@@ -219,7 +219,7 @@
 *Theotokion:* Creation rejoices together in thy childbirth, O Virgin; for Bethlehem hath opened Eden unto us; and enjoying in faith the Tree of this Life, we earnestly cry aloud: Fulfill our supplications, O Lady.
 
 *Canon to the Most Holy Theotokos.*
-*Tone 6. Ode 9. Heirmos: It is impossible for men to see God:*
+*Tone 6. Ode 9. Irmos: It is impossible for men to see God:*
 
 *Troparion 1:* A Star shining with the beams of the Godhead out of Jacob hath shone forth upon those held fast in gloom; for through thee, O All-Pure One, Christ God the Word was made incarnate: by Whom being enlightened, with the heavenly hosts we call thee blessed.
 

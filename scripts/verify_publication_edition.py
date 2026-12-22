@@ -59,7 +59,6 @@ PLACEHOLDER_PATTERNS = [
 BANNED_PHRASES = [
     (r"\bfor ever and ever\b", "Banned liturgical doxology ('for ever and ever') -> MTS-1 Father Paul standard requires 'now and forever, and unto ages of ages'"),
     (r"\bSedalen\b", "Forbidden vocabulary ('Sedalen' -> MTS-1 requires 'Sessional Hymn')"),
-    (r"\bIrmos\b", "Forbidden vocabulary ('Irmos' -> MTS-1 requires 'Heirmos')"),
     (r"\bApolytikion\b", "Forbidden vocabulary ('Apolytikion' -> MTS-1 requires 'Troparion')"),
     (r"\bNekrosim(?:on|a)\b", "Forbidden vocabulary ('Nekrosimon/Nekrosima' -> MTS-1 requires 'Hymn(s) for the Departed (Поко́инъ)')"),
 ]
@@ -98,7 +97,7 @@ def extract_headings_and_anchors(content: str) -> Set[str]:
                 anchors.add(slug)
     return anchors
 
-def verify_monument_publication(monument_id: str) -> bool:
+def verify_monument_publication(monument_id: str, skip_gate8_autopsy: bool = False) -> bool:
     if not REGISTRY_FILE.exists():
         print(f"ERROR: Registry file not found at {REGISTRY_FILE}", file=sys.stderr)
         return False
@@ -363,8 +362,6 @@ def verify_monument_publication(monument_id: str) -> bool:
         for line_num, line in enumerate(content.splitlines(), start=1):
             line_for_bp = re.sub(r"\]\([^)]+\)", "]()", line)
             for pat, reason in BANNED_PHRASES:
-                if monument_id == "2010_lviv_typikon" and pat == r"\bIrmos\b":
-                    continue
                 for m_bp in re.finditer(pat, line_for_bp, re.IGNORECASE):
                     before = line_for_bp[:m_bp.start()]
                     after = line_for_bp[m_bp.end():]
@@ -667,7 +664,7 @@ def verify_monument_publication(monument_id: str) -> bool:
                 len(c_items) < min_propers
                 or len(c_tones) < min_p_tones
                 or "source_provenance" not in corpus_data
-                or corpus_data.get("corpus_schema") not in ("4.0.0", "5.0.0")
+                or corpus_data.get("corpus_schema") not in ("4.0.0", "5.0.0", "5.1.0")
                 or sgc06_leaks
                 or missing_v4
             ):
@@ -808,58 +805,61 @@ def verify_monument_publication(monument_id: str) -> bool:
     # -------------------------------------------------------------
     # Check 8: Process, Hallucination & Trajectory Autopsy (Vectors 5C, 7, 11, 12 — PHI v3.0)
     # -------------------------------------------------------------
-    print("\n[Gate 8] Building Process, Hallucination & Trajectory Autopsy (PHI v3.0)...")
-    from scripts.audit_transcript_trajectory import (
-        audit_source_orthographic_authenticity,
-        build_monument_process_autopsy,
-    )
-    src_dir_v5c = ws_dir / "Source Text"
-    v5c_live_violations = 0
-    if src_dir_v5c.exists():
-        for sf_v5c in sorted(src_dir_v5c.glob("*cohort*_source.txt")):
-            v5c_check = audit_source_orthographic_authenticity(sf_v5c)
-            v5c_live_violations += int(v5c_check.get("violation_count", 0))
-    autopsy_res = build_monument_process_autopsy(
-        monument_id=monument_id,
-        ws=ws_dir,
-        total_pages=total_pages,
-        write_artifacts=False,
-    )
-    if v5c_live_violations > 0:
-        autopsy_res["passed"] = False
-        autopsy_res.setdefault("vectors", {})["vector_5c_fake_archaism_violations"] = v5c_live_violations
-    phi_val = autopsy_res.get("phi_score", 100.0)
-    pillars = autopsy_res.get("pillars", {})
-    vecs = autopsy_res.get("vectors", {})
-    legacy_ukr_txt_exempt = (
-        monument_id == "2010_lviv_typikon"
-        and int(autopsy_res.get("cohorts_analyzed", 0)) == 0
-        and int(vecs.get("vector_5c_fake_archaism_violations", 0)) == 0
-        and int(vecs.get("vector_11_subagent_sandbox_violations", 0)) == 0
-        and int(vecs.get("argon_queue_unresolved_quarantines", 0)) == 0
-        and int(vecs.get("argon_queue_queued_leaves", 0)) == 0
-    )
-    if not autopsy_res.get("passed", True) and not legacy_ukr_txt_exempt:
-        print(
-            f"  [FAIL] Gate 8: Process Autopsy failed (PHI={phi_val}/100.0; "
-            f"V5C_fake_archaisms={vecs.get('vector_5c_fake_archaism_violations', 0)}, "
-            f"V11_sandbox_violations={vecs.get('vector_11_subagent_sandbox_violations', 0)}, "
-            f"unresolved_quarantines={vecs.get('argon_queue_unresolved_quarantines', 0)})"
-        )
-        all_passed = False
-    elif legacy_ukr_txt_exempt and not autopsy_res.get("passed", True):
-        print(
-            f"  [PASS] Gate 8: Monument-0 Ukrainian-TXT edition verified — 0 V5C fake-archaisms, "
-            f"0 V11 sandbox violations, 0 unresolved quarantines (non-cohort legacy authority; gated by Gate 9)."
-        )
+    if skip_gate8_autopsy:
+        print("\n[Gate 8] Skipped historical transcript autopsy (--skip-gate8-autopsy; deterministic rebuild mode).")
     else:
-        print(
-            f"  [PASS] Gate 8: Process Autopsy verified — Composite PHI={phi_val}/100.0 "
-            f"(Pillar I={pillars.get('pillar_1_epistemic_and_orthographic_max45', 45.0)}/45, "
-            f"Pillar II={pillars.get('pillar_2_trajectory_and_sandbox_max35', 35.0)}/35, "
-            f"Pillar III={pillars.get('pillar_3_structural_and_compiler_max20', 20.0)}/20; "
-            f"0 V5C fake-archaisms, 0 V11 sandbox violations, 0 unresolved quarantines)."
+        print("\n[Gate 8] Building Process, Hallucination & Trajectory Autopsy (PHI v3.0)...")
+        from scripts.audit_transcript_trajectory import (
+            audit_source_orthographic_authenticity,
+            build_monument_process_autopsy,
         )
+        src_dir_v5c = ws_dir / "Source Text"
+        v5c_live_violations = 0
+        if src_dir_v5c.exists():
+            for sf_v5c in sorted(src_dir_v5c.glob("*cohort*_source.txt")):
+                v5c_check = audit_source_orthographic_authenticity(sf_v5c)
+                v5c_live_violations += int(v5c_check.get("violation_count", 0))
+        autopsy_res = build_monument_process_autopsy(
+            monument_id=monument_id,
+            ws=ws_dir,
+            total_pages=total_pages,
+            write_artifacts=False,
+        )
+        if v5c_live_violations > 0:
+            autopsy_res["passed"] = False
+            autopsy_res.setdefault("vectors", {})["vector_5c_fake_archaism_violations"] = v5c_live_violations
+        phi_val = autopsy_res.get("phi_score", 100.0)
+        pillars = autopsy_res.get("pillars", {})
+        vecs = autopsy_res.get("vectors", {})
+        legacy_ukr_txt_exempt = (
+            monument_id == "2010_lviv_typikon"
+            and int(autopsy_res.get("cohorts_analyzed", 0)) == 0
+            and int(vecs.get("vector_5c_fake_archaism_violations", 0)) == 0
+            and int(vecs.get("vector_11_subagent_sandbox_violations", 0)) == 0
+            and int(vecs.get("argon_queue_unresolved_quarantines", 0)) == 0
+            and int(vecs.get("argon_queue_queued_leaves", 0)) == 0
+        )
+        if not autopsy_res.get("passed", True) and not legacy_ukr_txt_exempt:
+            print(
+                f"  [FAIL] Gate 8: Process Autopsy failed (PHI={phi_val}/100.0; "
+                f"V5C_fake_archaisms={vecs.get('vector_5c_fake_archaism_violations', 0)}, "
+                f"V11_sandbox_violations={vecs.get('vector_11_subagent_sandbox_violations', 0)}, "
+                f"unresolved_quarantines={vecs.get('argon_queue_unresolved_quarantines', 0)})"
+            )
+            all_passed = False
+        elif legacy_ukr_txt_exempt and not autopsy_res.get("passed", True):
+            print(
+                f"  [PASS] Gate 8: Monument-0 Ukrainian-TXT edition verified — 0 V5C fake-archaisms, "
+                f"0 V11 sandbox violations, 0 unresolved quarantines (non-cohort legacy authority; gated by Gate 9)."
+            )
+        else:
+            print(
+                f"  [PASS] Gate 8: Process Autopsy verified — Composite PHI={phi_val}/100.0 "
+                f"(Pillar I={pillars.get('pillar_1_epistemic_and_orthographic_max45', 45.0)}/45, "
+                f"Pillar II={pillars.get('pillar_2_trajectory_and_sandbox_max35', 35.0)}/35, "
+                f"Pillar III={pillars.get('pillar_3_structural_and_compiler_max20', 20.0)}/20; "
+                f"0 V5C fake-archaisms, 0 V11 sandbox violations, 0 unresolved quarantines)."
+            )
 
     # -------------------------------------------------------------
     # Check 9: Blocking Monument-0 v5.1.0 Alignment, Terminology & Migration Gate
@@ -977,6 +977,74 @@ def verify_monument_publication(monument_id: str) -> bool:
                 f"S4 runs>=3={q_sum['s4_contiguous_runs_ge3']}, 0 forbidden UGCC terms, "
                 f"12/12 Part 5.3 months + Paschalia/Key-Letter tables, 100% migration maps valid."
             )
+    else:
+        ac_path = final_md_dir / f"{monument_id}_atomic_corpus.json"
+        if ac_path.is_file():
+            print("\n[Gate 9] Auditing Universal v5.1.0 Alignment, UGCC Terminology (Q3), & Migration Integrity (Q4)...")
+            from scripts.normalize_ugcc_terminology import scan_non_excluded_ugcc_hits
+            from scripts.universal_v51_aligner import compute_alignment_quality_summary
+
+            g9_failures_u: List[str] = []
+            ac_obj = json.loads(ac_path.read_text(encoding="utf-8"))
+            src_lang = str(ac_obj.get("source_language") or mon_info.get("source_language") or "cu")
+            if ac_obj.get("corpus_schema") != "5.1.0":
+                g9_failures_u.append(f"Expected corpus_schema 5.1.0, got {ac_obj.get('corpus_schema')}")
+
+            g9_units = ac_obj.get("units", [])
+            q_sum_u = compute_alignment_quality_summary(g9_units, source_language=src_lang)
+            if q_sum_u["body_unaligned_pct"] > 5.0:
+                g9_failures_u.append(
+                    f"body_unaligned_pct={q_sum_u['body_unaligned_pct']}% > 5.0% "
+                    f"({q_sum_u['body_unaligned_count']}/{q_sum_u['body_units']}; QUARANTINE_FOR_PHASE_B per Q4)"
+                )
+            if q_sum_u["s4_contiguous_runs_ge3"] != 0:
+                g9_failures_u.append(
+                    f"s4_contiguous_runs_ge3={q_sum_u['s4_contiguous_runs_ge3']} (must be 0; sample={q_sum_u['s4_sample_runs'][:3]})"
+                )
+            dot_p = ac_obj.get("summary", {}).get("dot_alias_parity", {})
+            if not dot_p.get("verified", False):
+                g9_failures_u.append(f"sgc10_dot_alias_verified is False: {dot_p}")
+
+            # Q3 Permanent UGCC Terminology Lock across English Final MD/*.md
+            ugcc_violations: Dict[str, int] = {}
+            for mf in md_files:
+                if mf.name.endswith("_slavonic_complete.md"):
+                    continue
+                is_fn_md = "footnote" in mf.name.lower()
+                hits_map = scan_non_excluded_ugcc_hits(mf.read_text(encoding="utf-8"), is_footnote_file=is_fn_md)
+                for rk, cnt in hits_map.items():
+                    ugcc_violations[rk] = ugcc_violations.get(rk, 0) + cnt
+            if ugcc_violations:
+                g9_failures_u.append(f"Non-UGCC Q3 terminology hits in Final MD: {dict(sorted(ugcc_violations.items()))}")
+
+            # Universal unit_id_migration_map.json verification
+            mig_p = final_md_dir / "unit_id_migration_map.json"
+            if not mig_p.is_file():
+                g9_failures_u.append("Missing Final MD/unit_id_migration_map.json")
+            else:
+                try:
+                    m_json = json.loads(mig_p.read_text(encoding="utf-8"))
+                    if not isinstance(m_json, dict) or not m_json:
+                        g9_failures_u.append("Empty or invalid JSON in Final MD/unit_id_migration_map.json")
+                    else:
+                        tot_02l = int(m_json.get("ceremonial_02l_ids_total", 0))
+                        map_02l = int(m_json.get("ceremonial_02l_ids_mapped", 0))
+                        if tot_02l > 0 and map_02l < tot_02l:
+                            g9_failures_u.append(f"Incomplete 02l migration: {map_02l}/{tot_02l}")
+                except (OSError, json.JSONDecodeError) as exc:
+                    g9_failures_u.append(f"Corrupt Final MD/unit_id_migration_map.json: {exc}")
+
+            if g9_failures_u:
+                for gf in g9_failures_u:
+                    print(f"  [FAIL] Gate 9: {gf}")
+                all_passed = False
+            else:
+                print(
+                    f"  [PASS] Gate 9: Universal v5.1.0 verified ({src_lang}) — "
+                    f"body_unaligned={q_sum_u['body_unaligned_pct']}% (<=5.0%), "
+                    f"suspicious={q_sum_u['paired_suspicious_misaligned_pct']}%, "
+                    f"S4 runs>=3=0, 0 non-UGCC Q3 hits, dot-alias 100%, migration map valid."
+                )
 
     print("\n" + "=" * 75)
     if all_passed:
@@ -992,6 +1060,7 @@ def main():
     parser = argparse.ArgumentParser(description="Publication Quality Gate & Ergonomics Auditor")
     parser.add_argument("--monument", help="Monument ID (e.g. 1899_dolnytsky_typikon)")
     parser.add_argument("--all-completed", action="store_true", help="Verify all monuments with status=completed")
+    parser.add_argument("--skip-gate8-autopsy", action="store_true", help="Skip slow historical brain-transcript PHI autopsy (Gate 8) during deterministic rebuild verification")
     args = parser.parse_args()
 
     if args.all_completed:
@@ -1002,14 +1071,14 @@ def main():
         ]
         all_ok = True
         for m_id in completed_ids:
-            if not verify_monument_publication(m_id):
+            if not verify_monument_publication(m_id, skip_gate8_autopsy=args.skip_gate8_autopsy):
                 all_ok = False
         sys.exit(0 if all_ok else 1)
 
     if not args.monument:
         parser.error("Must specify --monument <id> or --all-completed")
 
-    success = verify_monument_publication(args.monument)
+    success = verify_monument_publication(args.monument, skip_gate8_autopsy=args.skip_gate8_autopsy)
     sys.exit(0 if success else 1)
 
 if __name__ == "__main__":

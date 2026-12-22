@@ -370,9 +370,9 @@
 
 [^184]: Rubric for Ode 9: the Magnificat ("My soul magnifies the Lord") and "More honorable than the Cherubim" are omitted on Great Feasts of the Lord, replaced by the festal refrains (Megalynaria / Pripevy). Physical Leaf p117 = Printed Page 112.
 
-[^185]: First Canon for the Nativity of Christ (St. Cosmas of Maiuma), Tone 1, Ode 9, Heirmos. Physical Leaf p117 = Printed Page 112.
+[^185]: First Canon for the Nativity of Christ (St. Cosmas of Maiuma), Tone 1, Ode 9, Irmos. Physical Leaf p117 = Printed Page 112.
 
-[^186]: Second (Iambic) Canon for the Nativity of Christ (St. John of Damascus), Tone 1, Ode 9, Heirmos. Physical Leaf p118 = Printed Page 113.
+[^186]: Second (Iambic) Canon for the Nativity of Christ (St. John of Damascus), Tone 1, Ode 9, Irmos. Physical Leaf p118 = Printed Page 113.
 
 [^187]: Physical Leaf p117 = Printed Page 112. The Katavasia of Ode 9 of the First Canon, chanted together with the first festal refrain.
 
@@ -382,9 +382,9 @@
 
 [^190]: The Festal Exapostilarion (Photogogikon / Svitylen) of the Nativity of Christ, chanted thrice. Luke 1:78–79. Physical Leaf p120 = Printed Page 115.
 
-[^191]: Psalm 148 (LXX; MT Psalm 148:1–11), opening the Praises (Lauds / Ainoi / Хвалитни) of Festal Matins. Physical Leaf p120 = Printed Page 115.
+[^191]: Psalm 148 (LXX; MT Psalm 148:1–11), opening the Praises (Praises / Ainoi / Хвалитни) of Festal Matins. Physical Leaf p120 = Printed Page 115.
 
-[^192]: Psalm 149 (LXX; MT Psalm 149:1–9), continuation of the Praises (Lauds / Ainoi / Хвалитни) of Festal Matins. Physical Leaf p121 = Printed Page 116.
+[^192]: Psalm 149 (LXX; MT Psalm 149:1–9), continuation of the Praises (Praises / Ainoi / Хвалитни) of Festal Matins. Physical Leaf p121 = Printed Page 116.
 
 [^193]: Psalm 150 (LXX; MT Psalm 150:1–2), opening the psalmody of the Praises before the stichera verses. Physical Leaf p121 = Printed Page 116.
 
@@ -428,7 +428,7 @@
 
 [^213]: Gospel reading for the Divine Liturgy of the Nativity of Christ: Matthew 2:1–12 (Pericope 3). Physical Leaf p128 = Printed Page 123.
 
-[^214]: Festal Zadostoinyk of the Divine Liturgy of the Nativity of Christ: the 9th Refrain and Heirmos of Ode 9 of the First Nativity Canon (St. Cosmas of Maiuma), sung instead of "It is truly right". Physical Leaf p129 = Printed Page 124.
+[^214]: Festal Zadostoinyk of the Divine Liturgy of the Nativity of Christ: the 9th Refrain and Irmos of Ode 9 of the First Nativity Canon (St. Cosmas of Maiuma), sung instead of "It is truly right". Physical Leaf p129 = Printed Page 124.
 
 [^215]: Festal Communion Hymn (Pryshasten) of the Nativity of Christ, Psalm 110:9 (LXX; MT Psalm 111:9). Physical Leaf p129 = Printed Page 124.
 
@@ -622,7 +622,7 @@
 
 [^310]: The mystical vineyard imagery alludes to Isaiah and the Song of Songs, celebrating the perpetual virginity (aeiparthenia) of the Mother of God before, in, and after childbearing. Physical Leaf p139 = Printed Page 134.
 
-[^311]: Rubric for Ode 9 of the Matins Canon: the Magnificat ("My soul magnifies the Lord" and "More honorable than the cherubim") is replaced by the 9th Ode Festal Refrains ("Magnify, O my soul...") and Heirmoi of the Nativity canons. Physical Leaf p139 = Printed Page 134.
+[^311]: Rubric for Ode 9 of the Matins Canon: the Magnificat ("My soul magnifies the Lord" and "More honorable than the cherubim") is replaced by the 9th Ode Festal Refrains ("Magnify, O my soul...") and Irmoi of the Nativity canons. Physical Leaf p139 = Printed Page 134.
 
 [^312]: Festal Exapostilarion (Exaposteilarion / Svitylen), Tone 3. Physical Leaf p139 = Printed Page 134.
 
@@ -658,15 +658,15 @@
 
 [^328]: The Sessional Hymns (Sidalny) of the Nativity of Christ following the Kathismata of the Psalter at Matins; text given at printed pages 99–101 (Physical Leaves p104–p106). Physical Leaf p141 = Printed Page 136.
 
-[^329]: Typikon rubric governing the distribution of the three Canons at Matins when the Synaxis coincides with Monday: the first Canon of the Nativity (by St. Cosmas of Maiuma, Tone 1) with its Heirmos for 6, the second Canon of the Nativity (iambic, by St. John of Damascus, Tone 2) for 4, and the Canon of the Holy Ancestors of God (Tone 4) for 4, with Katavasia of the Nativity after each Ode. Physical Leaf p141 = Printed Page 136.
+[^329]: Typikon rubric governing the distribution of the three Canons at Matins when the Synaxis coincides with Monday: the first Canon of the Nativity (by St. Cosmas of Maiuma, Tone 1) with its Irmos for 6, the second Canon of the Nativity (iambic, by St. John of Damascus, Tone 2) for 4, and the Canon of the Holy Ancestors of God (Tone 4) for 4, with Katavasia of the Nativity after each Ode. Physical Leaf p141 = Printed Page 136.
 
 [^330]: The Canon of the Holy Ancestors of God: King David, Joseph the Betrothed, and James the Brother of the Lord, Tone 4. Physical Leaf p141 = Printed Page 136.
 
-[^331]: Heirmos of Ode 1 of the Canon of the Holy Ancestors of God, Tone 4 (Exodus 15:1–19). Physical Leaf p141 = Printed Page 136.
+[^331]: Irmos of Ode 1 of the Canon of the Holy Ancestors of God, Tone 4 (Exodus 15:1–19). Physical Leaf p141 = Printed Page 136.
 
 [^332]: St. James the Brother of the Lord (Adelphotheos), first Bishop of Jerusalem, and King David the Prophet and Ancestor of God according to the flesh. Physical Leaf p141 = Printed Page 136.
 
-[^333]: Heirmos of Ode 3 of the Canon of the Holy Ancestors of God, Tone 4 (1 Samuel 2:2 / 1 Kings 2:2 LXX). Physical Leaf p142 = Printed Page 137.
+[^333]: Irmos of Ode 3 of the Canon of the Holy Ancestors of God, Tone 4 (1 Samuel 2:2 / 1 Kings 2:2 LXX). Physical Leaf p142 = Printed Page 137.
 
 [^334]: Festal Kontakion of the Synaxis of the Most Holy Mother of God, Tone 6 ("И҆́же пре́жде денни́цы"); text printed at page 134 (Physical Leaf p139). Physical Leaf p142 = Printed Page 137.
 
@@ -678,23 +678,23 @@
 
 [^338]: The Festal Sessional Hymn or Theotokion of the Nativity. Physical Leaf p143 = Printed Page 138.
 
-[^339]: Heirmos of Ode 4 of the Canon of the Holy Ancestors of God, Tone 4 (Habakkuk 3:2 LXX). Physical Leaf p143 = Printed Page 138.
+[^339]: Irmos of Ode 4 of the Canon of the Holy Ancestors of God, Tone 4 (Habakkuk 3:2 LXX). Physical Leaf p143 = Printed Page 138.
 
-[^340]: Heirmos of Ode 5 of the Canon of the Holy Ancestors of God, Tone 4 (Isaiah 26:9 LXX). Physical Leaf p143 = Printed Page 138.
+[^340]: Irmos of Ode 5 of the Canon of the Holy Ancestors of God, Tone 4 (Isaiah 26:9 LXX). Physical Leaf p143 = Printed Page 138.
 
-[^341]: Heirmos of Ode 6 of the Canon of the Holy Ancestors of God, Tone 4 (Jonah 2:2–9 LXX). Physical Leaf p144 = Printed Page 139.
+[^341]: Irmos of Ode 6 of the Canon of the Holy Ancestors of God, Tone 4 (Jonah 2:2–9 LXX). Physical Leaf p144 = Printed Page 139.
 
 [^342]: Kontakion of the Holy Ancestors of God, Tone 3; model melody (Podoben) "Today the Virgin". Physical Leaf p144 = Printed Page 139.
 
 [^343]: Ikos of the Holy Ancestors of God following Ode 6 of the Canon. Physical Leaf p145 = Printed Page 140.
 
-[^344]: Heirmos of Ode 7 of the Canon of the Holy Ancestors of God, Tone 4 (Daniel 3:26–45 LXX). Physical Leaf p145 = Printed Page 140.
+[^344]: Irmos of Ode 7 of the Canon of the Holy Ancestors of God, Tone 4 (Daniel 3:26–45 LXX). Physical Leaf p145 = Printed Page 140.
 
-[^345]: Heirmos of Ode 8 of the Canon of the Holy Ancestors of God, Tone 4 (Daniel 3:52–90 LXX). Physical Leaf p146 = Printed Page 141.
+[^345]: Irmos of Ode 8 of the Canon of the Holy Ancestors of God, Tone 4 (Daniel 3:52–90 LXX). Physical Leaf p146 = Printed Page 141.
 
-[^346]: The 9th Ode Festal Refrains and Heirmos of the First Canon of the Nativity ("A strange and most glorious mystery"); text given at printed page 112 (Physical Leaf p117). Physical Leaf p146 = Printed Page 141.
+[^346]: The 9th Ode Festal Refrains and Irmos of the First Canon of the Nativity ("A strange and most glorious mystery"); text given at printed page 112 (Physical Leaf p117). Physical Leaf p146 = Printed Page 141.
 
-[^347]: Heirmos of Ode 9 of the Canon of the Holy Ancestors of God, Tone 4 (Luke 1:46–55). Physical Leaf p146 = Printed Page 141.
+[^347]: Irmos of Ode 9 of the Canon of the Holy Ancestors of God, Tone 4 (Luke 1:46–55). Physical Leaf p146 = Printed Page 141.
 
 [^348]: Exapostilarion (Svitylen) of the Holy Ancestors of God, Tone 2; model melody (Podoben) "With the disciples". Physical Leaf p147 = Printed Page 142.
 
@@ -748,9 +748,9 @@
 
 [^373]: Text of the Gospel is given in full at printed pages 34–35 (Physical Leaves p39–p40). Physical Leaf p149 = Printed Page 144.
 
-[^374]: In place of the Megalynarion "It is truly meet," the 9th Ode Festal Refrain and Heirmos of the Second (Iambic) Canon of the Nativity by St. John of Damascus ("Easier for us, because of fear, would be to love silence", Tone 2) is sung. Physical Leaf p149 = Printed Page 144.
+[^374]: In place of the Megalynarion "It is truly meet," the 9th Ode Festal Refrain and Irmos of the Second (Iambic) Canon of the Nativity by St. John of Damascus ("Easier for us, because of fear, would be to love silence", Tone 2) is sung. Physical Leaf p149 = Printed Page 144.
 
-[^375]: Conclusion of the Heirmos of Ode 9 of the Second (Iambic) Canon of the Nativity. Physical Leaf p150 = Printed Page 145.
+[^375]: Conclusion of the Irmos of Ode 9 of the Second (Iambic) Canon of the Nativity. Physical Leaf p150 = Printed Page 145.
 
 [^376]: Festal Communion Hymn (Kinonikon) of the Nativity, Psalm 110:9 (LXX; MT Psalm 111:9). Physical Leaf p150 = Printed Page 145.
 
@@ -860,17 +860,17 @@
 
 [^429]: Psalm 67:36b (LXX; MT Psalm 68:35b). Physical Leaf p157 = Printed Page 152.
 
-[^430]: Typikon rubric governing the distribution of the Canons at Matins on December 27: the First Canon of the Nativity by St. Cosmas of Maiuma with its Heirmos for 6, the Canon of St. Stephen (Tone 7) for 4, and the Canon of St. Theodore the Branded (Tone 4, by St. Theophanes) for 4. Physical Leaf p157 = Printed Page 152.
+[^430]: Typikon rubric governing the distribution of the Canons at Matins on December 27: the First Canon of the Nativity by St. Cosmas of Maiuma with its Irmos for 6, the Canon of St. Stephen (Tone 7) for 4, and the Canon of St. Theodore the Branded (Tone 4, by St. Theophanes) for 4. Physical Leaf p157 = Printed Page 152.
 
-[^431]: Heirmos of Ode 1 of the First Canon of the Nativity, Tone 1; text given at printed page 103 (Physical Leaf p108). Physical Leaf p157 = Printed Page 152.
+[^431]: Irmos of Ode 1 of the First Canon of the Nativity, Tone 1; text given at printed page 103 (Physical Leaf p108). Physical Leaf p157 = Printed Page 152.
 
-[^432]: First Canon, of the Holy Apostle, First-Martyr, and Archdeacon Stephen, Tone 7; Heirmos of Ode 1 (Exodus 15:1–19). Physical Leaf p157 = Printed Page 152.
+[^432]: First Canon, of the Holy Apostle, First-Martyr, and Archdeacon Stephen, Tone 7; Irmos of Ode 1 (Exodus 15:1–19). Physical Leaf p157 = Printed Page 152.
 
 [^433]: Acts 6:1–6. Physical Leaf p157 = Printed Page 152.
 
 [^434]: Theotokion of Ode 1 of the First Canon (of St. Stephen), Tone 7. Physical Leaf p158 = Printed Page 153.
 
-[^435]: Second Canon, of the Venerable Theodore the Branded, composed by his brother St. Theophanes the Branded, Tone 4; Heirmos of Ode 1 (Exodus 14:21–29; 17:8–13). Physical Leaf p158 = Printed Page 153.
+[^435]: Second Canon, of the Venerable Theodore the Branded, composed by his brother St. Theophanes the Branded, Tone 4; Irmos of Ode 1 (Exodus 14:21–29; 17:8–13). Physical Leaf p158 = Printed Page 153.
 
 [^436]: Genesis 3:24; alluding to the iambic verses branded upon the face of St. Theodore by the iconoclasts. Physical Leaf p158 = Printed Page 153.
 
@@ -880,7 +880,7 @@
 
 [^439]: Referring again to the iconoclast Emperor Theophilus. Physical Leaf p158 = Printed Page 153.
 
-[^440]: Heirmos of Ode 3 of the First Canon (of St. Stephen), Tone 7 (cf. Job 26:7; 1 Samuel 2:2 / 1 Kings 2:2 LXX). Physical Leaf p159 = Printed Page 154.
+[^440]: Irmos of Ode 3 of the First Canon (of St. Stephen), Tone 7 (cf. Job 26:7; 1 Samuel 2:2 / 1 Kings 2:2 LXX). Physical Leaf p159 = Printed Page 154.
 
 [^441]: Acts 7:51–53. Physical Leaf p159 = Printed Page 154.
 
@@ -888,7 +888,7 @@
 
 [^443]: Colossians 3:3. Physical Leaf p159 = Printed Page 154.
 
-[^444]: Heirmos of Ode 3 of the Second Canon (of St. Theodore the Branded), Tone 4 (1 Samuel 2:2 / 1 Kings 2:2 LXX). Physical Leaf p159 = Printed Page 154.
+[^444]: Irmos of Ode 3 of the Second Canon (of St. Theodore the Branded), Tone 4 (1 Samuel 2:2 / 1 Kings 2:2 LXX). Physical Leaf p159 = Printed Page 154.
 
 [^445]: Denouncing the fury of the iconoclast emperor as equivalent to pagan ("Hellenic") persecution. Physical Leaf p159 = Printed Page 154.
 
@@ -904,7 +904,7 @@
 
 [^451]: Sessional Hymn / Theotokion following Ode 3 of the Canon, Tone 3; sentence continues on physical leaf p161 (printed page 156). Physical Leaf p160 = Printed Page 155.
 
-[^452]: Ode 4 Heirmos of the First Canon (of St. Stephen), Tone 7 (Habakkuk 3:2, 13). Physical Leaf p161 = Printed Page 156.
+[^452]: Ode 4 Irmos of the First Canon (of St. Stephen), Tone 7 (Habakkuk 3:2, 13). Physical Leaf p161 = Printed Page 156.
 
 [^453]: Troparion 1 of Ode 4 (First Canon): Allusion to Acts 6:15 ("And all that sat in the council, looking steadfastly on him, saw his face as it had been the face of an angel"). Physical Leaf p161 = Printed Page 156.
 
@@ -914,7 +914,7 @@
 
 [^456]: Festal Theotokion of Ode 4 (First Canon), Tone 7. Physical Leaf p161 = Printed Page 156.
 
-[^457]: Ode 4 Heirmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Habakkuk 3:11). Physical Leaf p161 = Printed Page 156.
+[^457]: Ode 4 Irmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Habakkuk 3:11). Physical Leaf p161 = Printed Page 156.
 
 [^458]: Troparion 1 of Ode 4 (Second Canon): Recalling the torture inflicted upon St. Theodore by order of the iconoclast Emperor Theophilus, being stretched upon a bench and having twelve iambic verses branded upon his face. Sentence begins on physical leaf p161 (printed page 156). Physical Leaf p162 = Printed Page 157.
 
@@ -924,7 +924,7 @@
 
 [^461]: Festal Theotokion of Ode 4 (Second Canon), Tone 4. Physical Leaf p162 = Printed Page 157.
 
-[^462]: Ode 5 Heirmos of the First Canon (of St. Stephen), Tone 7 (Psalm 103:2 LXX / MT Psalm 104:2; Isaiah 26:9). Physical Leaf p162 = Printed Page 157.
+[^462]: Ode 5 Irmos of the First Canon (of St. Stephen), Tone 7 (Psalm 103:2 LXX / MT Psalm 104:2; Isaiah 26:9). Physical Leaf p162 = Printed Page 157.
 
 [^463]: Troparion 1 of Ode 5 (First Canon): Acts 6:15. Physical Leaf p162 = Printed Page 157.
 
@@ -934,7 +934,7 @@
 
 [^466]: Festal Theotokion of Ode 5 (First Canon), Tone 7 (Acts 7:55–56). Physical Leaf p163 = Printed Page 158.
 
-[^467]: Ode 5 Heirmos of the Second Canon (of St. Theodore the Branded), Tone 4 (John 12:46). Physical Leaf p163 = Printed Page 158.
+[^467]: Ode 5 Irmos of the Second Canon (of St. Theodore the Branded), Tone 4 (John 12:46). Physical Leaf p163 = Printed Page 158.
 
 [^468]: Troparion 1 of Ode 5 (Second Canon): Recalling St. Theodore's multiple exiles, imprisonments, and hardships under successive iconoclast emperors. Physical Leaf p163 = Printed Page 158.
 
@@ -944,7 +944,7 @@
 
 [^471]: Festal Theotokion of Ode 5 (Second Canon), Tone 4. Physical Leaf p163 = Printed Page 158.
 
-[^472]: Ode 6 Heirmos of the First Canon (of St. Stephen), Tone 7 (Jonah 2:3–7). Physical Leaf p163 = Printed Page 158.
+[^472]: Ode 6 Irmos of the First Canon (of St. Stephen), Tone 7 (Jonah 2:3–7). Physical Leaf p163 = Printed Page 158.
 
 [^473]: Troparion 1 of Ode 6 (First Canon): Proclaiming St. Stephen as captain of the martyr host. Physical Leaf p163 = Printed Page 158.
 
@@ -954,7 +954,7 @@
 
 [^476]: Festal Theotokion of Ode 6 (First Canon), Tone 7. Physical Leaf p164 = Printed Page 159.
 
-[^477]: Ode 6 Heirmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Jonah 2:10; John 19:34). Physical Leaf p164 = Printed Page 159.
+[^477]: Ode 6 Irmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Jonah 2:10; John 19:34). Physical Leaf p164 = Printed Page 159.
 
 [^478]: Troparion 1 of Ode 6 (Second Canon): St. Theodore entering into the presence of Christ the Judge immediately following his martyrdom in exile (d. ca. 841). Physical Leaf p164 = Printed Page 159.
 
@@ -968,7 +968,7 @@
 
 [^483]: Ikos of the Holy First-Martyr Stephen (Acts 6:8–10; 7:2–53). Physical Leaf p165 = Printed Page 160.
 
-[^484]: Ode 7 Heirmos of the First Canon (of St. Stephen), Tone 7 (Daniel 3:26–56 / Song of the Three Holy Children). Physical Leaf p165 = Printed Page 160.
+[^484]: Ode 7 Irmos of the First Canon (of St. Stephen), Tone 7 (Daniel 3:26–56 / Song of the Three Holy Children). Physical Leaf p165 = Printed Page 160.
 
 [^485]: Troparion 1 of Ode 7 (First Canon): Acts 7:54 ("When they heard these things, they were cut to the heart, and they gnashed on him with their teeth"). Physical Leaf p165 = Printed Page 160.
 
@@ -980,7 +980,7 @@
 
 [^489]: Festal Theotokion of Ode 7 (First Canon), Tone 7. Physical Leaf p166 = Printed Page 161.
 
-[^490]: Ode 7 Heirmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Daniel 3:26–56 / Song of the Three Holy Children). Physical Leaf p166 = Printed Page 161.
+[^490]: Ode 7 Irmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Daniel 3:26–56 / Song of the Three Holy Children). Physical Leaf p166 = Printed Page 161.
 
 [^491]: Troparion 1 of Ode 7 (Second Canon): St. Theodore steadfastly rejecting communion with the iconoclast heresy. Physical Leaf p166 = Printed Page 161.
 
@@ -990,7 +990,7 @@
 
 [^494]: Festal Theotokion of Ode 7 (Second Canon), Tone 4. Physical Leaf p166 = Printed Page 161.
 
-[^495]: Ode 8 Heirmos of the First Canon (of St. Stephen), Tone 7 (Daniel 3:57–88 / Song of the Three Holy Children). Physical Leaf p166 = Printed Page 161.
+[^495]: Ode 8 Irmos of the First Canon (of St. Stephen), Tone 7 (Daniel 3:57–88 / Song of the Three Holy Children). Physical Leaf p166 = Printed Page 161.
 
 [^496]: Troparion 1 of Ode 8 (First Canon): Commemorating Stephen within the festive octave of the Nativity. Physical Leaf p167 = Printed Page 162.
 
@@ -1002,7 +1002,7 @@
 
 [^500]: Festal Theotokion of Ode 8 (First Canon), Tone 7. Physical Leaf p167 = Printed Page 162.
 
-[^501]: Ode 8 Heirmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Daniel 6:16–23; 3:19–27). Physical Leaf p167 = Printed Page 162.
+[^501]: Ode 8 Irmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Daniel 6:16–23; 3:19–27). Physical Leaf p167 = Printed Page 162.
 
 [^502]: Troparion 1 of Ode 8 (Second Canon): Allusion to the iconoclast Emperor Theophilus ("he who was named for fury", an ironic wordplay on the name *Theophilos*, "friend of God", whose actions were frenzied against the icons). Physical Leaf p167 = Printed Page 162.
 
@@ -1012,7 +1012,7 @@
 
 [^505]: Festal Theotokion of Ode 8 (Second Canon), Tone 4. Physical Leaf p168 = Printed Page 163.
 
-[^506]: Ode 9 Heirmos of the First Canon (of St. Stephen), Tone 7 (Isaiah 7:14; Matthew 1:23; Zechariah 6:12). Physical Leaf p168 = Printed Page 163.
+[^506]: Ode 9 Irmos of the First Canon (of St. Stephen), Tone 7 (Isaiah 7:14; Matthew 1:23; Zechariah 6:12). Physical Leaf p168 = Printed Page 163.
 
 [^507]: Troparion 1 of Ode 9 (First Canon): Proclaiming the praises of Stephen beyond human speech. Physical Leaf p168 = Printed Page 163.
 
@@ -1022,7 +1022,7 @@
 
 [^510]: Festal Theotokion of Ode 9 (First Canon), Tone 7. Physical Leaf p169 = Printed Page 164.
 
-[^511]: Ode 9 Heirmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Daniel 2:34, 45; Ephesians 2:14–20). Physical Leaf p169 = Printed Page 164.
+[^511]: Ode 9 Irmos of the Second Canon (of St. Theodore the Branded), Tone 4 (Daniel 2:34, 45; Ephesians 2:14–20). Physical Leaf p169 = Printed Page 164.
 
 [^512]: Troparion 1 of Ode 9 (Second Canon): St. Theodore receiving the crown of his labors after enduring persecutions. Physical Leaf p169 = Printed Page 164.
 
@@ -1038,7 +1038,7 @@
 
 [^518]: Festal Exapostilarion (Exaposteilarion) of the Nativity of Christ at "Glory, Both now" (cf. Matthew 2:1–12; Luke 2:8–14). Physical Leaf p170 = Printed Page 165.
 
-[^519]: Rubric for the Stichera at the Praises (Lauds) on December 27: 6 stichera sung to self-originate melodies (Automela / Samohlasny). Physical Leaf p170 = Printed Page 165.
+[^519]: Rubric for the Stichera at the Praises (Praises) on December 27: 6 stichera sung to self-originate melodies (Automela / Samohlasny). Physical Leaf p170 = Printed Page 165.
 
 [^520]: First Sticheron at the Praises for St. Stephen, Tone 1 (Acts 7:55–56). Physical Leaf p170 = Printed Page 165.
 
@@ -1210,9 +1210,9 @@
 
 [^604]: Opening of the Matins Canons for the Circumcision of Christ and St. Basil the Great. Physical Leaf p189 = Printed Page 184.
 
-[^605]: First Canon, of the Circumcision of the Lord, composed by St. Stephen the Sabaite (Tone 2). Ode 1, Heirmos. Physical Leaf p189 = Printed Page 184.
+[^605]: First Canon, of the Circumcision of the Lord, composed by St. Stephen the Sabaite (Tone 2). Ode 1, Irmos. Physical Leaf p189 = Printed Page 184.
 
-[^606]: Text of Heirmos of Ode 1 of the Canon of the Circumcision, Tone 2 (Exodus 14:21–31; 15:1). Physical Leaf p189 = Printed Page 184.
+[^606]: Text of Irmos of Ode 1 of the Canon of the Circumcision, Tone 2 (Exodus 14:21–31; 15:1). Physical Leaf p189 = Printed Page 184.
 
 [^607]: First Troparion of the Circumcision in Ode 1 (conclusion from leaf p189). Physical Leaf p190 = Printed Page 185.
 
@@ -1232,11 +1232,11 @@
 
 [^615]: Theotokion of the Canon of St. Basil, Ode 1. Physical Leaf p190 = Printed Page 185.
 
-[^616]: Katavasia after Ode 1 of the Dual Canons: Heirmos of the First Canon of Theophany, Tone 2, composed by St. Cosmas of Maiuma (Exodus 14:21–30; 15:1–21; Psalm 23:8 LXX / MT Psalm 24:8). Physical Leaf p191 = Printed Page 186.
+[^616]: Katavasia after Ode 1 of the Dual Canons: Irmos of the First Canon of Theophany, Tone 2, composed by St. Cosmas of Maiuma (Exodus 14:21–30; 15:1–21; Psalm 23:8 LXX / MT Psalm 24:8). Physical Leaf p191 = Printed Page 186.
 
-[^617]: Katavasia after Ode 1: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus (Exodus 14:28). Physical Leaf p191 = Printed Page 186.
+[^617]: Katavasia after Ode 1: Irmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus (Exodus 14:28). Physical Leaf p191 = Printed Page 186.
 
-[^618]: Heirmos of Ode 3 of the Canon of the Circumcision, Tone 2. Physical Leaf p191 = Printed Page 186.
+[^618]: Irmos of Ode 3 of the Canon of the Circumcision, Tone 2. Physical Leaf p191 = Printed Page 186.
 
 [^619]: First Troparion of the Circumcision in Ode 3. Physical Leaf p191 = Printed Page 186.
 
@@ -1252,9 +1252,9 @@
 
 [^625]: Theotokion of the Canon of St. Basil, Ode 3. Physical Leaf p192 = Printed Page 187.
 
-[^626]: Katavasia after Ode 3: Heirmos of the First Canon of Theophany, Tone 2 (1 Kingdoms 2:10 LXX / MT 1 Samuel 2:10). Physical Leaf p192 = Printed Page 187.
+[^626]: Katavasia after Ode 3: Irmos of the First Canon of Theophany, Tone 2 (1 Kingdoms 2:10 LXX / MT 1 Samuel 2:10). Physical Leaf p192 = Printed Page 187.
 
-[^627]: Katavasia after Ode 3: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2 (Psalm 123:7 LXX / MT Psalm 124:7; Psalm 57:7 LXX / MT Psalm 58:6; Psalm 80:11 LXX / MT Psalm 81:10). Physical Leaf p192 = Printed Page 187.
+[^627]: Katavasia after Ode 3: Irmos of the Second (Iambic) Canon of Theophany, Tone 2 (Psalm 123:7 LXX / MT Psalm 124:7; Psalm 57:7 LXX / MT Psalm 58:6; Psalm 80:11 LXX / MT Psalm 81:10). Physical Leaf p192 = Printed Page 187.
 
 [^628]: Kontakion of the Circumcision of Christ, Tone 3; model melody (Podoben) "The Virgin today" (Дѣ́ва дне́сь), composed by St. Romanos the Melodist. Physical Leaf p192 = Printed Page 187.
 
@@ -1262,7 +1262,7 @@
 
 [^630]: Sessional Hymn of the Circumcision after Ode 3 at "Glory; Both now", Tone 4; model melody (Podoben) "Thou hast appeared today" (Ꙗ҆ви́лсѧ є҆сѝ дне́сь). Physical Leaf p193 = Printed Page 188.
 
-[^631]: Heirmos of Ode 4 of the Canon of the Circumcision, Tone 2 (Habakkuk 3:2 LXX). Physical Leaf p193 = Printed Page 188.
+[^631]: Irmos of Ode 4 of the Canon of the Circumcision, Tone 2 (Habakkuk 3:2 LXX). Physical Leaf p193 = Printed Page 188.
 
 [^632]: First Troparion of the Circumcision in Ode 4. Physical Leaf p193 = Printed Page 188.
 
@@ -1278,11 +1278,11 @@
 
 [^638]: Theotokion of the Canon of St. Basil, Ode 4. Physical Leaf p194 = Printed Page 189.
 
-[^639]: Katavasia after Ode 4: Heirmos of the First Canon of Theophany, Tone 2 (Habakkuk 3:2 LXX; Psalm 28:3 LXX / MT Psalm 29:3; Matthew 3:3, 16–17; 1 Corinthians 1:24). Physical Leaf p194 = Printed Page 189.
+[^639]: Katavasia after Ode 4: Irmos of the First Canon of Theophany, Tone 2 (Habakkuk 3:2 LXX; Psalm 28:3 LXX / MT Psalm 29:3; Matthew 3:3, 16–17; 1 Corinthians 1:24). Physical Leaf p194 = Printed Page 189.
 
-[^640]: Katavasia after Ode 4: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2 (Habakkuk 3:2–4; Isaiah 6:6–7). Physical Leaf p194 = Printed Page 189.
+[^640]: Katavasia after Ode 4: Irmos of the Second (Iambic) Canon of Theophany, Tone 2 (Habakkuk 3:2–4; Isaiah 6:6–7). Physical Leaf p194 = Printed Page 189.
 
-[^641]: Heirmos of Ode 5 of the Canon of the Circumcision, Tone 2 (Isaiah 26:9, 13 LXX). Physical Leaf p194 = Printed Page 189.
+[^641]: Irmos of Ode 5 of the Canon of the Circumcision, Tone 2 (Isaiah 26:9, 13 LXX). Physical Leaf p194 = Printed Page 189.
 
 [^642]: First Troparion of the Circumcision in Ode 5. In the 1905 printed text, the rubric reads "не не сподо́билсѧ є҆сѝ ѡ҆дѣ́ѧтисѧ" with a typographical dittography ("не не"). Physical Leaf p194 = Printed Page 189.
 
@@ -1298,11 +1298,11 @@
 
 [^648]: Theotokion of the Canon of St. Basil, Ode 5. Physical Leaf p195 = Printed Page 190.
 
-[^649]: Katavasia after Ode 5: Heirmos of the First Canon of Theophany, Tone 2 (Acts 3:15; Ephesians 2:14–16; Philippians 4:7). Physical Leaf p195 = Printed Page 190.
+[^649]: Katavasia after Ode 5: Irmos of the First Canon of Theophany, Tone 2 (Acts 3:15; Ephesians 2:14–16; Philippians 4:7). Physical Leaf p195 = Printed Page 190.
 
-[^650]: Katavasia after Ode 5: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2 (Ephesians 2:16; Romans 5:10). Physical Leaf p195 = Printed Page 190.
+[^650]: Katavasia after Ode 5: Irmos of the Second (Iambic) Canon of Theophany, Tone 2 (Ephesians 2:16; Romans 5:10). Physical Leaf p195 = Printed Page 190.
 
-[^651]: Heirmos of Ode 6 of the Canon of the Circumcision, Tone 2 (Jonah 2:3–7 LXX). Physical Leaf p196 = Printed Page 191.
+[^651]: Irmos of Ode 6 of the Canon of the Circumcision, Tone 2 (Jonah 2:3–7 LXX). Physical Leaf p196 = Printed Page 191.
 
 [^652]: First Troparion of the Circumcision in Ode 6 (Romans 10:4; Galatians 3:13). Physical Leaf p196 = Printed Page 191.
 
@@ -1318,15 +1318,15 @@
 
 [^658]: Theotokion of the Canon of St. Basil, Ode 6. Physical Leaf p196 = Printed Page 191.
 
-[^659]: Katavasia after Ode 6: Heirmos of the First Canon of Theophany, Tone 2 (Matthew 3:1–3; John 1:6–8, 23; 5:35). Physical Leaf p197 = Printed Page 192.
+[^659]: Katavasia after Ode 6: Irmos of the First Canon of Theophany, Tone 2 (Matthew 3:1–3; John 1:6–8, 23; 5:35). Physical Leaf p197 = Printed Page 192.
 
-[^660]: Katavasia after Ode 6: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2 (Psalm 44:2 LXX / MT Psalm 45:1; Matthew 3:17). Physical Leaf p197 = Printed Page 192.
+[^660]: Katavasia after Ode 6: Irmos of the Second (Iambic) Canon of Theophany, Tone 2 (Psalm 44:2 LXX / MT Psalm 45:1; Matthew 3:17). Physical Leaf p197 = Printed Page 192.
 
 [^661]: Kontakion of St. Basil the Great, Tone 4; model melody (Podoben) "Thou hast appeared today" (Ꙗ҆ви́лсѧ є҆сѝ дне́сь). Physical Leaf p197 = Printed Page 192.
 
 [^662]: Ikos of St. Basil the Great. Physical Leaf p197 = Printed Page 192.
 
-[^663]: Heirmos of Ode 7 of the Canon of the Circumcision, Tone 2 (Daniel 3:1–23 LXX) (conclusion from leaf p197). Physical Leaf p198 = Printed Page 193.
+[^663]: Irmos of Ode 7 of the Canon of the Circumcision, Tone 2 (Daniel 3:1–23 LXX) (conclusion from leaf p197). Physical Leaf p198 = Printed Page 193.
 
 [^664]: First Troparion of the Circumcision in Ode 7. Physical Leaf p198 = Printed Page 193.
 
@@ -1344,11 +1344,11 @@
 
 [^671]: Theotokion of the Canon of St. Basil, Ode 7 (Exodus 3:2). Physical Leaf p199 = Printed Page 194.
 
-[^672]: Katavasia after Ode 7: Heirmos of the First Canon of Theophany, Tone 2 (Daniel 3:49–50 LXX). Physical Leaf p199 = Printed Page 194.
+[^672]: Katavasia after Ode 7: Irmos of the First Canon of Theophany, Tone 2 (Daniel 3:49–50 LXX). Physical Leaf p199 = Printed Page 194.
 
-[^673]: Katavasia after Ode 7: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2 (Daniel 3:49–50; Psalm 73:13–14 LXX / MT Psalm 74:13–14). The 1905 print reads "мгрлꙋ̀" for "мглꙋ̀". Physical Leaf p199 = Printed Page 194.
+[^673]: Katavasia after Ode 7: Irmos of the Second (Iambic) Canon of Theophany, Tone 2 (Daniel 3:49–50; Psalm 73:13–14 LXX / MT Psalm 74:13–14). The 1905 print reads "мгрлꙋ̀" for "мглꙋ̀". Physical Leaf p199 = Printed Page 194.
 
-[^674]: Heirmos of Ode 8 of the Canon of the Circumcision, Tone 2 (Daniel 3:57 LXX). Physical Leaf p199 = Printed Page 194.
+[^674]: Irmos of Ode 8 of the Canon of the Circumcision, Tone 2 (Daniel 3:57 LXX). Physical Leaf p199 = Printed Page 194.
 
 [^675]: First Troparion of the Circumcision in Ode 8 (Luke 2:21). Physical Leaf p199 = Printed Page 194.
 
@@ -1364,11 +1364,11 @@
 
 [^681]: Theotokion of the Canon of St. Basil, Ode 8. Physical Leaf p200 = Printed Page 195.
 
-[^682]: Katavasia after Ode 8: Heirmos of the First Canon of Theophany, Tone 2 (Daniel 3:49–50). Physical Leaf p200 = Printed Page 195.
+[^682]: Katavasia after Ode 8: Irmos of the First Canon of Theophany, Tone 2 (Daniel 3:49–50). Physical Leaf p200 = Printed Page 195.
 
-[^683]: Katavasia after Ode 8: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus. Physical Leaf p201 = Printed Page 196.
+[^683]: Katavasia after Ode 8: Irmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus. Physical Leaf p201 = Printed Page 196.
 
-[^684]: Heirmos of Ode 9 of the Canon of the Circumcision, Tone 2, with the First Refrain of the feast. Physical Leaf p201 = Printed Page 196.
+[^684]: Irmos of Ode 9 of the Canon of the Circumcision, Tone 2, with the First Refrain of the feast. Physical Leaf p201 = Printed Page 196.
 
 [^685]: Additional Refrains appointed to be chanted with the Troparia of Ode 9 of the Circumcision. Physical Leaf p201 = Printed Page 196.
 
@@ -1386,15 +1386,15 @@
 
 [^692]: Theotokion of the Canon of St. Basil in Ode 9 (Psalm 103:3 LXX / MT Psalm 104:3). Physical Leaf p202 = Printed Page 197.
 
-[^693]: Katavasia after Ode 9: Heirmos of the First Canon of Theophany, Tone 2, composed by St. Cosmas of Maiuma, with the First Refrain of the feast. Physical Leaf p203 = Printed Page 198.
+[^693]: Katavasia after Ode 9: Irmos of the First Canon of Theophany, Tone 2, composed by St. Cosmas of Maiuma, with the First Refrain of the feast. Physical Leaf p203 = Printed Page 198.
 
-[^694]: Katavasia after Ode 9: Heirmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus, preceded by the Marian refrain. Physical Leaf p203 = Printed Page 198.
+[^694]: Katavasia after Ode 9: Irmos of the Second (Iambic) Canon of Theophany, Tone 2, composed by St. John of Damascus, preceded by the Marian refrain. Physical Leaf p203 = Printed Page 198.
 
 [^695]: Exapostilarion of St. Basil the Great, Tone 3; model melody (Podoben) "By the Spirit in the sanctuary" (Дх҃омъ во ст҃и́лищѣ). Appointed to be sung twice ("в҃."). Physical Leaf p203 = Printed Page 198.
 
 [^696]: Exapostilarion of the Circumcision at "Glory; Both now", Tone 3. Physical Leaf p203 = Printed Page 198.
 
-[^697]: First Sticheron at the Praises (Lauds), of the Circumcision, Tone 5; model melody (Podoben) "Rejoice, life-bearing Cross" (Ра́дꙋйсѧ, живодáвный Крéсте / Χαίροις ἀσκητικῶν). Appointed to be sung twice ("в҃.") to complete 6 stichera at the Praises. Physical Leaf p204 = Printed Page 199.
+[^697]: First Sticheron at the Praises (Praises), of the Circumcision, Tone 5; model melody (Podoben) "Rejoice, life-bearing Cross" (Ра́дꙋйсѧ, живодáвный Крéсте / Χαίροις ἀσκητικῶν). Appointed to be sung twice ("в҃.") to complete 6 stichera at the Praises. Physical Leaf p204 = Printed Page 199.
 
 [^698]: Second Sticheron at the Praises, of St. Basil the Great, Tone 5; model melody (Podoben) "Rejoice". Physical Leaf p204 = Printed Page 199.
 
@@ -1434,13 +1434,13 @@
 
 [^716]: Megalynarion (Zadostoinik) at the Liturgy of St. Basil: "In thee all creation rejoices" (composed by St. John of Damascus), replacing "It is truly meet". Physical Leaf p209 = Printed Page 204.
 
-[^717]: Alternative Megalynarion (Zadostoinik) appointed for the feast: the First Refrain of the Circumcision and the Refrain of St. Basil, followed by the Heirmos of Ode 9 of the Circumcision ("Thee Who ineffably didst incarnate God the Luminary"). Physical Leaf p209 = Printed Page 204.
+[^717]: Alternative Megalynarion (Zadostoinik) appointed for the feast: the First Refrain of the Circumcision and the Refrain of St. Basil, followed by the Irmos of Ode 9 of the Circumcision ("Thee Who ineffably didst incarnate God the Luminary"). Physical Leaf p209 = Printed Page 204.
 
 [^718]: Communion Hymn (Communion Hymn) of the Circumcision (Psalm 148:1 LXX / MT Psalm 148:1). Physical Leaf p210 = Printed Page 205.
 
 [^719]: Communion Hymn (Communion Hymn) of St. Basil the Great (Psalm 111:6 LXX / MT Psalm 112:6). Physical Leaf p210 = Printed Page 205.
 
-[^720]: Typikon rubrics governing the liturgical order when the feast of the Circumcision and St. Basil the Great falls on a Sunday. The rubric notes that in the second canon, the Heirmos incipit is printed with a typographical error ("Ше́ствꙋетъ мꙋ́рдꙋю..." for "Ше́ствꙋетъ бꙋ́рнꙋю..." / "мꙋ́тнꙋю..."). Physical Leaf p210 = Printed Page 205.
+[^720]: Typikon rubrics governing the liturgical order when the feast of the Circumcision and St. Basil the Great falls on a Sunday. The rubric notes that in the second canon, the Irmos incipit is printed with a typographical error ("Ше́ствꙋетъ мꙋ́рдꙋю..." for "Ше́ствꙋетъ бꙋ́рнꙋю..." / "мꙋ́тнꙋю..."). Physical Leaf p210 = Printed Page 205.
 
 [^721]: Typikon rubrics governing the lections and liturgical order at the Divine Liturgy when the Circumcision of the Lord and the memory of Saint Basil the Great fall on a Sunday (coinciding with the Sunday before the Theophany): Prokeimenon of the Sunday before Theophany (Psalm 27:9, 1 LXX / MT Psalm 28:9, 1) and of Saint Basil (Psalm 48:4 LXX / MT Psalm 49:3); Epistle of the Sunday before Theophany (2 Timothy 4:5–8, Pericope 298) and of the Circumcision (Colossians 2:8–12, Pericope 254); Alleluia of the Sunday before Theophany (Psalm 66:2 LXX / MT Psalm 67:1; Psalm 79:2 LXX / MT Psalm 80:1); Gospel of the Sunday before Theophany (Mark 1:1–8, Pericope 1) and of the Circumcision (Luke 2:20–21, 40–52, Pericope 6); Communion Hymn of Sunday (Psalm 148:1 LXX) and of Saint Basil (Psalm 111:6 LXX / MT Psalm 112:6); Liturgy of Saint Basil the Great with the Megalynarion (Zadostoinik) "In thee all creation rejoices". Physical Leaf p211 = Printed Page 206.
 
@@ -1872,7 +1872,7 @@
 
 [^935]: Physical Leaf p276 = Printed Page 271. Conclusion of the Post-Gospel Idiomelon Sticheron, Tone 6.
 
-[^936]: Physical Leaf p276 = Printed Page 271. First Canon of Holy Theophany, composed by St. Cosmas the Melodist, Tone 2, Ode 1, Heirmos.
+[^936]: Physical Leaf p276 = Printed Page 271. First Canon of Holy Theophany, composed by St. Cosmas the Melodist, Tone 2, Ode 1, Irmos.
 
 [^937]: Physical Leaf p276 = Printed Page 271. First Canon of Holy Theophany, Ode 1, first Troparion.
 
@@ -1880,19 +1880,19 @@
 
 [^939]: Physical Leaf p276 = Printed Page 271. First Canon of Holy Theophany, Ode 1, third Troparion.
 
-[^940]: Physical Leaf p276 = Printed Page 271. Second (Iambic) Canon of Holy Theophany, composed by St. John of Damascus, Tone 2, Ode 1, Heirmos.
+[^940]: Physical Leaf p276 = Printed Page 271. Second (Iambic) Canon of Holy Theophany, composed by St. John of Damascus, Tone 2, Ode 1, Irmos.
 
 [^941]: Physical Leaf p277 = Printed Page 272. Second (Iambic) Canon of Holy Theophany, Ode 1, first Troparion.
 
 [^942]: Physical Leaf p277 = Printed Page 272. Second (Iambic) Canon of Holy Theophany, Ode 1, second Troparion.
 
-[^943]: Physical Leaf p277 = Printed Page 272. First Canon of Holy Theophany, Tone 2, Ode 3, Heirmos.
+[^943]: Physical Leaf p277 = Printed Page 272. First Canon of Holy Theophany, Tone 2, Ode 3, Irmos.
 
 [^944]: Physical Leaf p277 = Printed Page 272. First Canon of Holy Theophany, Ode 3, first Troparion.
 
 [^945]: Physical Leaf p277 = Printed Page 272. First Canon of Holy Theophany, Ode 3, second Troparion.
 
-[^946]: Physical Leaf p277 = Printed Page 272. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 3, Heirmos.
+[^946]: Physical Leaf p277 = Printed Page 272. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 3, Irmos.
 
 [^947]: Physical Leaf p278 = Printed Page 273. Second (Iambic) Canon of Holy Theophany, Ode 3, first Troparion.
 
@@ -1900,7 +1900,7 @@
 
 [^949]: Physical Leaf p278 = Printed Page 273. Hypakoe of Holy Theophany, Tone 5.
 
-[^950]: Physical Leaf p278 = Printed Page 273. First Canon of Holy Theophany, Tone 2, Ode 4, Heirmos.
+[^950]: Physical Leaf p278 = Printed Page 273. First Canon of Holy Theophany, Tone 2, Ode 4, Irmos.
 
 [^951]: Physical Leaf p278 = Printed Page 273. First Canon of Holy Theophany, Ode 4, first Troparion.
 
@@ -1910,7 +1910,7 @@
 
 [^954]: Physical Leaf p279 = Printed Page 274. First Canon of Holy Theophany, Ode 4, third Troparion.
 
-[^955]: Physical Leaf p279 = Printed Page 274. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 4, Heirmos.
+[^955]: Physical Leaf p279 = Printed Page 274. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 4, Irmos.
 
 [^956]: Physical Leaf p279 = Printed Page 274. Second (Iambic) Canon of Holy Theophany, Ode 4, first Troparion.
 
@@ -1918,13 +1918,13 @@
 
 [^958]: Physical Leaf p279 = Printed Page 274. Second (Iambic) Canon of Holy Theophany, Ode 4, third Troparion.
 
-[^959]: Physical Leaf p280 = Printed Page 275. First Canon of Holy Theophany, Tone 2, Ode 5, Heirmos.
+[^959]: Physical Leaf p280 = Printed Page 275. First Canon of Holy Theophany, Tone 2, Ode 5, Irmos.
 
 [^960]: Physical Leaf p280 = Printed Page 275. First Canon of Holy Theophany, Ode 5, first Troparion.
 
 [^961]: Physical Leaf p280 = Printed Page 275. First Canon of Holy Theophany, Ode 5, second Troparion.
 
-[^962]: Physical Leaf p280 = Printed Page 275. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 5, Heirmos.
+[^962]: Physical Leaf p280 = Printed Page 275. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 5, Irmos.
 
 [^963]: Physical Leaf p280 = Printed Page 275. Second (Iambic) Canon of Holy Theophany, Ode 5, first Troparion.
 
@@ -1932,13 +1932,13 @@
 
 [^965]: Physical Leaf p281 = Printed Page 276. Conclusion of the Second (Iambic) Canon of Holy Theophany, Ode 5, second Troparion.
 
-[^966]: Physical Leaf p281 = Printed Page 276. First Canon of Holy Theophany, Tone 2, Ode 6, Heirmos.
+[^966]: Physical Leaf p281 = Printed Page 276. First Canon of Holy Theophany, Tone 2, Ode 6, Irmos.
 
 [^967]: Physical Leaf p281 = Printed Page 276. First Canon of Holy Theophany, Ode 6, first Troparion.
 
 [^968]: Physical Leaf p281 = Printed Page 276. First Canon of Holy Theophany, Ode 6, second Troparion.
 
-[^969]: Physical Leaf p281 = Printed Page 276. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 6, Heirmos.
+[^969]: Physical Leaf p281 = Printed Page 276. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 6, Irmos.
 
 [^970]: Physical Leaf p281 = Printed Page 276. Second (Iambic) Canon of Holy Theophany, Ode 6, first Troparion.
 
@@ -1950,7 +1950,7 @@
 
 [^974]: Physical Leaf p282 = Printed Page 277. Festal Ikos of Holy Theophany.
 
-[^975]: Physical Leaf p282 = Printed Page 277. First Canon of Holy Theophany, Tone 2, Ode 7, Heirmos.
+[^975]: Physical Leaf p282 = Printed Page 277. First Canon of Holy Theophany, Tone 2, Ode 7, Irmos.
 
 [^976]: Physical Leaf p282 = Printed Page 277. First Canon of Holy Theophany, Ode 7, first Troparion.
 
@@ -1960,7 +1960,7 @@
 
 [^979]: Physical Leaf p283 = Printed Page 278. First Canon of Holy Theophany, Ode 7, third Troparion.
 
-[^980]: Physical Leaf p283 = Printed Page 278. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 7, Heirmos.
+[^980]: Physical Leaf p283 = Printed Page 278. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 7, Irmos.
 
 [^981]: Physical Leaf p283 = Printed Page 278. Second (Iambic) Canon of Holy Theophany, Ode 7, first Troparion.
 
@@ -1968,9 +1968,9 @@
 
 [^983]: Physical Leaf p283 = Printed Page 278. Second (Iambic) Canon of Holy Theophany, Ode 7, third Troparion.
 
-[^984]: Physical Leaf p283 = Printed Page 278. First Canon of Holy Theophany, Tone 2, Ode 8, Heirmos; continues on physical leaf p284 = printed page 279.
+[^984]: Physical Leaf p283 = Printed Page 278. First Canon of Holy Theophany, Tone 2, Ode 8, Irmos; continues on physical leaf p284 = printed page 279.
 
-[^985]: Physical Leaf p284 = Printed Page 279. Conclusion of the First Canon of Holy Theophany, Ode 8, Heirmos.
+[^985]: Physical Leaf p284 = Printed Page 279. Conclusion of the First Canon of Holy Theophany, Ode 8, Irmos.
 
 [^986]: Physical Leaf p284 = Printed Page 279. First Canon of Holy Theophany, Ode 8, first Troparion.
 
@@ -1978,7 +1978,7 @@
 
 [^988]: Physical Leaf p284 = Printed Page 279. First Canon of Holy Theophany, Ode 8, third Troparion.
 
-[^989]: Physical Leaf p284 = Printed Page 279. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 8, Heirmos.
+[^989]: Physical Leaf p284 = Printed Page 279. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 8, Irmos.
 
 [^990]: Physical Leaf p284 = Printed Page 279. Second (Iambic) Canon of Holy Theophany, Ode 8, first Troparion.
 
@@ -1986,7 +1986,7 @@
 
 [^992]: Physical Leaf p285 = Printed Page 280. First Festal Refrain of Ode 9 of Holy Theophany.
 
-[^993]: Physical Leaf p285 = Printed Page 280. First Canon of Holy Theophany, Tone 2, Ode 9, Heirmos.
+[^993]: Physical Leaf p285 = Printed Page 280. First Canon of Holy Theophany, Tone 2, Ode 9, Irmos.
 
 [^994]: Physical Leaf p285 = Printed Page 280. Second Festal Refrain of Ode 9 of Holy Theophany.
 
@@ -2008,7 +2008,7 @@
 
 [^1003]: Physical Leaf p286 = Printed Page 281. Eighth Festal Refrain of Ode 9 of Holy Theophany (First Refrain of the Second Canon).
 
-[^1004]: Physical Leaf p286 = Printed Page 281. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 9, Heirmos.
+[^1004]: Physical Leaf p286 = Printed Page 281. Second (Iambic) Canon of Holy Theophany, Tone 2, Ode 9, Irmos.
 
 [^1005]: Physical Leaf p286 = Printed Page 281. Ninth Festal Refrain of Ode 9 of Holy Theophany (Second Refrain of the Second Canon).
 
@@ -2024,9 +2024,9 @@
 
 [^1011]: Physical Leaf p287 = Printed Page 282. Second (Iambic) Canon of Holy Theophany, Ode 9, second Troparion.
 
-[^1012]: Physical Leaf p287 = Printed Page 282. Katavasia of Ode 9, First Canon: the first festal refrain and heirmos chanted by both choirs together.
+[^1012]: Physical Leaf p287 = Printed Page 282. Katavasia of Ode 9, First Canon: the first festal refrain and irmos chanted by both choirs together.
 
-[^1013]: Physical Leaf p287 = Printed Page 282. Katavasia of Ode 9, Second Canon: the eighth festal refrain and iambic heirmos chanted by both choirs together.
+[^1013]: Physical Leaf p287 = Printed Page 282. Katavasia of Ode 9, Second Canon: the eighth festal refrain and iambic irmos chanted by both choirs together.
 
 [^1014]: Physical Leaf p287 = Printed Page 282. Festal Exapostilarion of Holy Theophany, chanted thrice.
 
@@ -2092,9 +2092,9 @@
 
 [^1045]: Baptismal Hymn sung instead of the Trisagion (*Вмѣсто же Трисвятаго поемъ*): Galatians 3:27 (*Елицы во Христа креститеся* / *All you who have been baptized into Christ*). Physical Leaf p291 (printed p. 286).
 
-[^1046]: Prokimenon of the Divine Liturgy of Theophany, Tone 4: Ps. 117:26a, 27a (LXX). Physical Leaf p291 (printed p. 286).
+[^1046]: Prokeimenon of the Divine Liturgy of Theophany, Tone 4: Ps. 117:26a, 27a (LXX). Physical Leaf p291 (printed p. 286).
 
-[^1047]: Prokimenon verse: Ps. 117:1 (LXX). Physical Leaf p291 (printed p. 286).
+[^1047]: Prokeimenon verse: Ps. 117:1 (LXX). Physical Leaf p291 (printed p. 286).
 
 [^1048]: Epistle reading incipit: Titus 2:11-14; 3:4-7 (pericope 302). Internal cross-reference indicates printed page 232 (Physical Leaf p237).
 
@@ -2106,7 +2106,7 @@
 
 [^1052]: Megalynarion (Refrain) sung instead of "It Is Truly Right" (*Вмѣсто Достойно, Припѣвъ*): Refrain of the Ninth Ode of the Second Canon of Theophany. Physical Leaf p292 (printed p. 287).
 
-[^1053]: Heirmos of Ode 9 (Second Canon of Theophany), Tone 2 iambic (*Недоумѣетъ всякъ языкъ* / *Every tongue is at a loss*). Physical Leaf p292 (printed p. 287).
+[^1053]: Irmos of Ode 9 (Second Canon of Theophany), Tone 2 iambic (*Недоумѣетъ всякъ языкъ* / *Every tongue is at a loss*). Physical Leaf p292 (printed p. 287).
 
 [^1054]: Communion Hymn (*Причастенъ*) of Theophany: Titus 2:11. Physical Leaf p292 (printed p. 287).
 
@@ -2128,15 +2128,15 @@
 
 [^1063]: Festal Theotokion at "Now and ever", Tone 6 incipit (*Богъ Слово явися плотію* / *God the Word appeared in the flesh*). Internal cross-reference indicates printed page 270 (Physical Leaf p275).
 
-[^1064]: Great Prokimenon at Vespers, Tone 6: Ps. 113:11 (LXX). Physical Leaf p293 (printed p. 288).
+[^1064]: Great Prokeimenon at Vespers, Tone 6: Ps. 113:11 (LXX). Physical Leaf p293 (printed p. 288).
 
-[^1065]: Great Prokimenon verse 1: Ps. 113:1-2 (LXX). Physical Leaf p293 (printed p. 288).
+[^1065]: Great Prokeimenon verse 1: Ps. 113:1-2 (LXX). Physical Leaf p293 (printed p. 288).
 
-[^1066]: Great Prokimenon verse 2: Ps. 113:3 (LXX). Physical Leaf p293 (printed p. 288).
+[^1066]: Great Prokeimenon verse 2: Ps. 113:3 (LXX). Physical Leaf p293 (printed p. 288).
 
-[^1067]: Great Prokimenon verse 3: Ps. 113:5 (LXX). Physical Leaf p294 (printed p. 289).
+[^1067]: Great Prokeimenon verse 3: Ps. 113:5 (LXX). Physical Leaf p294 (printed p. 289).
 
-[^1068]: Final repetition of the Great Prokimenon, Tone 6: Ps. 113:11 (LXX). Physical Leaf p294 (printed p. 289).
+[^1068]: Final repetition of the Great Prokeimenon, Tone 6: Ps. 113:11 (LXX). Physical Leaf p294 (printed p. 289).
 
 [^1069]: Aposticha, Sticheron 1, Tone 4, Prosomoion *Далъ еси знаменіе* (*Thou hast given a sign*). Physical Leaf p294 (printed p. 289).
 

@@ -1,19 +1,19 @@
 [^880]: Concluding lines of the Theotokion of Ode 8 of the Canon to Venerable Mother Theodora of Alexandria, continuing across the leaf turn from fol. 69v (p140).
-[^881]: Heirmos of Ode 8 of the Canon to Holy Hieromartyr Autonomus, Tone 2.
+[^881]: Irmos of Ode 8 of the Canon to Holy Hieromartyr Autonomus, Tone 2.
 [^882]: Troparion of St. Autonomus, Ode 8.
 [^883]: Troparion of St. Autonomus, Ode 8. The Slavonic printed text reads "Дѡ́блестїю ра́зꙋма" (With valiance/nobility of mind).
 [^884]: Troparion of St. Autonomus, Ode 8.
 [^885]: Theotokion of Ode 8 of the Canon to St. Autonomus, printed with the rubric incipit "Бг҃оро́:".
-[^886]: Heirmos of Ode 9 of the first Canon of the Feast of the Nativity of the Theotokos, Tone 2.
+[^886]: Irmos of Ode 9 of the first Canon of the Feast of the Nativity of the Theotokos, Tone 2.
 [^887]: Troparion of the Feast, Ode 9.
 [^888]: Troparion of the Feast, Ode 9.
-[^889]: Heirmos of Ode 9 of the Canon to Venerable Mother Theodora of Alexandria, Tone 8.
+[^889]: Irmos of Ode 9 of the Canon to Venerable Mother Theodora of Alexandria, Tone 8.
 [^890]: Troparion of St. Theodora, Ode 9.
 [^891]: Troparion of St. Theodora, Ode 9.
 [^892]: Concluding lines of the third troparion of Ode 9 to St. Theodora, continuing across the leaf turn from fol. 70r (p141).
 [^893]: Fourth troparion of Ode 9 to St. Theodora.
 [^894]: Theotokion of Ode 9 of the Canon to St. Theodora.
-[^895]: Heirmos of Ode 9 of the Canon to Holy Hieromartyr Autonomus, Tone 2.
+[^895]: Irmos of Ode 9 of the Canon to Holy Hieromartyr Autonomus, Tone 2.
 [^896]: Troparion of St. Autonomus, Ode 9.
 [^897]: Troparion of St. Autonomus, Ode 9.
 [^898]: Troparion of St. Autonomus, Ode 9.
@@ -64,5 +64,5 @@
 [^943]: Troparion of the Forefeast of the Exaltation of the Cross, Tone 4.
 [^944]: First Sessional Hymn after the first Kathisma at Matins, Tone 4, sung to the automelon "Ско́рѡ предварѝ" (Speedily anticipate).
 [^945]: Sessional Hymn after the second Kathisma at Matins, Tone 4.
-[^946]: Heirmos of Ode 1 of the Canon of the Dedication, Tone 4, composed by St. John of Damascus.
+[^946]: Irmos of Ode 1 of the Canon of the Dedication, Tone 4, composed by St. John of Damascus.
 [^947]: First troparion of Ode 1 of the Canon of the Dedication.

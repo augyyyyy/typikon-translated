@@ -115,10 +115,10 @@ Having cast down the haughtiness of schismatic enemies, as a good Shepherd and m
 
 *If it be not Sunday, the Gradual Hymns, Tone 4, 1st Antiphon. Prokeimenon, Tone 4: Precious in the sight of the Lord is the death of His saint and His venerable one. Verse: What shall I render unto the Lord for all that He has rendered unto me? The Gospel from John, Pericope 35 from the half: "I am the Door...". After Psalm 50: Glory... Through the prayers of the Blessed Hieromartyr Josaphat, cleanse the multitude of our transgressions; Both now... Through the prayers of the Ever-Virgin Theotokos...*  
 *Then the Sticheron unto the Saint, Tone 6: "A Lawful Priest", (see fol. 13v)[^26] at "Lord, I have cried".*  
-*If it occur on a Sunday: the Resurrection Antiphons, Prokeimenon, Gospel, and the rest are sung; we sing the Resurrection Canon with the Heirmos, and of the Theotokos, then of the Feast and of the Saint, Katavasia of the Feast. But if on another day, we sing the Canon of the Feast of the Exaltation, and of the Saint.*  
+*If it occur on a Sunday: the Resurrection Antiphons, Prokeimenon, Gospel, and the rest are sung; we sing the Resurrection Canon with the Irmos, and of the Theotokos, then of the Feast and of the Saint, Katavasia of the Feast. But if on another day, we sing the Canon of the Feast of the Exaltation, and of the Saint.*  
 
 *Canon to the Hieromartyr Josaphat*  
-*Tone 2. Ode 1. Heirmos:* Come, ye peoples, let us sing a song unto Christ...  
+*Tone 2. Ode 1. Irmos:* Come, ye peoples, let us sing a song unto Christ...  
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  
@@ -134,7 +134,7 @@ Thou didst shine forth radiantly in the Church of Christ with concordant teachin
 O Most Holy Theotokos, who beyond nature didst bear the pre-eternal and transcendent Word Who became incarnate: we praise thee.  
 *Katavasia: "Moses inscribed the Cross..."*  
 
-*Ode 3. Heirmos:* Establish me upon the rock of faith...  
+*Ode 3. Irmos:* Establish me upon the rock of faith...  
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  
@@ -155,7 +155,7 @@ Grant us help by thy prayers, O All-Pure, driving away the assaults of bitter af
 Thou didst burn up the error of the schismatics, O Hieromartyr Josaphat; well didst thou multiply the faith through union, and enlighten the world; whereby thou wast shown forth a sign-bearer and sufferer, a pillar of the Church, and a true Shepherd: pray unceasingly unto Christ, that all of us may be saved.  
 *Glory... Both now... Of the Feast of the Exaltation, Tone 4: "Thou hast made manifest the form of the Cross in extremities..."*  
 
-*Ode 4. Heirmos:* I have heard the report of Thy coming...  
+*Ode 4. Irmos:* I have heard the report of Thy coming...  
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  
@@ -169,7 +169,7 @@ Walking along the paths of virtues, O Josaphat, thou hast reached the highest ma
 
 *Theotokion:*  
 Enlighten my darkened soul, O All-Pure, with thy light, as having borne the consubstantial Light.  
-*Katavasia: "I have heard, O Lord, the mystery of Thy dispensation" Ode 5. Heirmos:* O Giver of light and Creator of the ages...
+*Katavasia: "I have heard, O Lord, the mystery of Thy dispensation" Ode 5. Irmos:* O Giver of light and Creator of the ages...
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  
@@ -185,7 +185,7 @@ Thou didst escape from the nets of them that hunt thee unto the heavenly nests; 
 Calm the unsteady storm of my passions, O Theotokos, who didst bear God the Sustainer and Lord.  
 *Katavasia: "O thrice-blessed Tree..."*  
 
-*Ode 6. Heirmos:* Held fast in the depth of sin...  
+*Ode 6. Irmos:* Held fast in the depth of sin...  
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  
@@ -207,7 +207,7 @@ Illuminated from thy youth with a fiery dawn from the crucified Christ, thou was
 *Ikos:*  
 As an Angel didst Thou appear upon earth, clad in flesh, proclaiming the ineffable mysteries of God; Thou didst confirm us to sing unto Thee, O speaker of divine words, these things: Rejoice, through whom the darkness of apostates was confounded! Rejoice, mirror of the light of union! Rejoice, Angel of the transcendent Godhead! Rejoice, true reprover of their agreements! Rejoice, for well hast Thou accomplished the glory of God! Rejoice, who hast shown forth the radiant sun! Rejoice, dispenser of the cup of divine drink! Rejoice, for Thou hast received the martyrs' crown! Rejoice, for in the heavens before the throne of the Holy Trinity Thou dancest with the Angels! Rejoice, for Thou rejoicest with the Martyrs! Rejoice, through whom the truth is glorified! Rejoice, unshakable pillar of union!  
 
-*Ode 7. Heirmos:* He Who the furnace of old...  
+*Ode 7. Irmos:* He Who the furnace of old...  
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  
@@ -223,7 +223,7 @@ By thy words and dogmas the united faith was sealed, and the bitterness of schis
 Thou hast budded forth a Rod from the root of Jesse, O all-hymned Virgin, bearing fruit that blossoms for the holy ones who in faith cry aloud unto thy Son: Blessed art Thou, O God of our fathers!  
 *Katavasia: "The senseless decree of the wicked tyrant..."*  
 
-*Ode 8. Heirmos:* The fiery furnace of old...  
+*Ode 8. Irmos:* The fiery furnace of old...  
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  
@@ -239,7 +239,7 @@ Now is the assembly of the schismatics overcome and distressed by thy deeds and 
 Supernaturally thou didst bear the Creator and Savior, God the Word, O Virgin, Whom we exalt unto all ages.  
 *Katavasia: "Bless the Lord, ye children equal in number to the Trinity..."*  
 
-*Ode 9. Heirmos:* God the Word, Who is from God...  
+*Ode 9. Irmos:* God the Word, Who is from God...  
 *Refrain:* Blessed Hieromartyr Josaphat, pray unto God for us.  
 
 *Troparion 1:*  

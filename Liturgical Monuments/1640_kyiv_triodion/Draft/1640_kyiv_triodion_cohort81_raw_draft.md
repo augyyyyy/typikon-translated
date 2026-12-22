@@ -75,7 +75,7 @@ When a pestilent man is scourged, a fool becomes more subtle; and if thou reprov
 
 *Glory... Both now... Theotokion:* All-holy Mother of God, rampart of Christians: deliver thy people as is thy wont, who cry diligently unto thee; stand against defiled and haughty thoughts, that we may cry unto thee: Rejoice, ever-Virgin![^2698]
 
-*Triodion Canon of Sir Joseph, Tone 6. Ode 2. Heirmos:* See, see that I am God, Who rained down manna, and poured forth water from the rock of old in the wilderness for My people, by My right hand alone and by My power![^2699]
+*Triodion Canon of Sir Joseph, Tone 6. Ode 2. Irmos:* See, see that I am God, Who rained down manna, and poured forth water from the rock of old in the wilderness for My people, by My right hand alone and by My power![^2699]
 
 *Troparion:* Thou didst willingly become poor, O Christ Who art rich by nature; Thou didst willingly hunger, Who fillest every living thing: therefore I pray Thee, satisfy me who hunger for Thy grace, and show me, O Word, to be a partaker of the banquet there![^2700]
 
@@ -86,7 +86,7 @@ When a pestilent man is scourged, a fool becomes more subtle; and if thou reprov
 
 *Theotokion:* Rejoice, we cry unto thee who didst bear Joy, O Virgin Theotokos full of grace: pray God Whom thou didst bear, that they may be delivered from perils and corruption who ever hymn thee![^2703]
 
-*Another Canon of Sir Theodore, Tone 5. Ode 2. Heirmos: "See, see that I am God" (Ви́дите, ви́дите ꙗ҆́кѡ а҆́зъ є҆́смъ Бг҃ъ):*[^2704]
+*Another Canon of Sir Theodore, Tone 5. Ode 2. Irmos: "See, see that I am God" (Ви́дите, ви́дите ꙗ҆́кѡ а҆́зъ є҆́смъ Бг҃ъ):*[^2704]
 *Troparion:* See, see that I am God, Who walk on the other side of the Jordan, having heard that Lazarus is sick, and having said that he shall not die, for this is for My glory![^2705]
 
 *Troparion:* Encompassed with weeping, the sisters of Lazarus stand before Thee, manifesting him unto Thee Who knowest all things; but Thou abidest a little while, that Thou mayest raise up a wonder, and show awesome things unto Thy disciples![^2706]
@@ -98,9 +98,9 @@ When a pestilent man is scourged, a fool becomes more subtle; and if thou reprov
 *Glory to Thee, our God, glory to Thee!*
 *Troparion:* Now adorn thyself with joy, O Bethany, having become the hostess of the King of all; for He comes unto thee, that He may show Lazarus flowing again from corruption into life![^2709]
 
-*Katavasia Heirmos:* See, see that I am God, Who clothed Myself in flesh of Mine own free will, that I might save Adam fallen through the deceit of the serpent's transgression![^2710]
+*Katavasia Irmos:* See, see that I am God, Who clothed Myself in flesh of Mine own free will, that I might save Adam fallen through the deceit of the serpent's transgression![^2710]
 
-*Ode 8. Heirmos: "From the flame Thou didst pour forth dew for the holy ones" (И҆з пла́мене ст҃ы́мъ ро́су и҆сточи́):*[^2711]
+*Ode 8. Irmos: "From the flame Thou didst pour forth dew for the holy ones" (И҆з пла́мене ст҃ы́мъ ро́су и҆сточи́):*[^2711]
 
 === LEAF p806 ===
 *Troparion:* Pondering the multitude of my transgressions, and wounded by the sting of conscience, as in the flame I cry, wretched that I am: Have compassion upon me, O Word of God, by Thy mercy![^2712]
@@ -111,7 +111,7 @@ When a pestilent man is scourged, a fool becomes more subtle; and if thou reprov
 
 *Theotokion:* All-pure Virgin, do thou save me; be a help unto my weakness, who didst bear the Benefactor of mercy, Whom we exalt unto all ages![^2715]
 
-*Another Canon of Sir Theodore, Ode 8. Heirmos: "Thy venerable Children" (Преподо́бнїи твоѝ ѿро́цы):*[^2716]
+*Another Canon of Sir Theodore, Ode 8. Irmos: "Thy venerable Children" (Преподо́бнїи твоѝ ѿро́цы):*[^2716]
 *Troparion:* Rejoice, O Bethany, homeland of Lazarus; for Christ coming unto thee shall accomplish a great deed, having revived Lazarus![^2717]
 
 *Troparion:* Lazarus is sick, that Thou, O Son of God, mayest be glorified in him; and he hymns Thee unceasingly: All ye works of the Lord, bless the Lord, and exalt Him above all forever![^2718]
@@ -125,10 +125,10 @@ When a pestilent man is scourged, a fool becomes more subtle; and if thou reprov
 *Troparion:* Preparing branches of virtues unto the meeting of Christ, we cry: Bless the Lord, all ye works of the Lord, and exalt Him above all![^2721]
 
 *We praise, we bless, and we worship the Lord, hymning the Lord.*
-*Katavasia Heirmos:* Thy venerable Children in the furnace, singing, praised Christ: Bless the Lord, all ye works of the Lord, and exalt Him above all forever![^2722]
+*Katavasia Irmos:* Thy venerable Children in the furnace, singing, praised Christ: Bless the Lord, all ye works of the Lord, and exalt Him above all forever![^2722]
 
 === LEAF p807 ===
-*Ode 9. Heirmos: "God cannot be seen of men" (Бо́га человѣ́комъ):*[^2723]
+*Ode 9. Irmos: "God cannot be seen of men" (Бо́га человѣ́комъ):*[^2723]
 *Troparion:* The bitter tasting of the first-created man of old cruelly cast him out of Paradise, and bound him unto the corruption of death: fast, O my soul, flee imitation, flee the enjoyment of much-painful pleasure![^2724]
 
 *Troparion:* Taking into mind Thy judgment-seat and the unquenchable flame, O most righteous Judge, I condemn myself before the judgment; for I am amazed and I tremble, having immeasurably sinned against Thee as no one else on earth: therefore I pray Thee, have compassion upon me![^2725]
@@ -137,7 +137,7 @@ When a pestilent man is scourged, a fool becomes more subtle; and if thou reprov
 
 *Theotokion:* From thee, O Virgin full of God's grace, upon those held fast in the night of passions a Light hath shone forth, and the Giver of peace, Christ, loosing the transgression of the embrace, and clearly granting redemption unto us![^2727]
 
-*Another Canon of Sir Theodore, Ode 9. Heirmos: "Rejoice, O Isaiah" (И҆са́їа лику́й):*[^2728]
+*Another Canon of Sir Theodore, Ode 9. Irmos: "Rejoice, O Isaiah" (И҆са́їа лику́й):*[^2728]
 *Troparion:* Now prepare thy burial garments, O dead Lazarus, for thou art departing from life, being about to die tomorrow; behold the grave wherein thou shalt dwell; but Christ shall again revive thee, raising thee on the fourth day![^2729]
 
 *Troparion:* Rejoice, O Bethany, for Christ comes unto thee to accomplish a great and awesome wonder: having bound death, He will wholly raise up as God the dead Lazarus, who magnifies the Creator![^2730]
@@ -152,7 +152,7 @@ When a pestilent man is scourged, a fool becomes more subtle; and if thou reprov
 *Glory to Thee, our God, glory to Thee!*
 *Troparion:* Come, let us prepare for the Lord, bearing branches of virtues unto His meeting, so that we may receive Him into our soul as into the city of Jerusalem, worshipping and hymning Him![^2733]
 
-*Katavasia Heirmos:* Rejoice, O Isaiah: for a Virgin had in womb, and bare a Son, Emmanuel, God and man: Dayspring is His name, Whom magnifying, we call thee blessed, O Virgin![^2734]
+*Katavasia Irmos:* Rejoice, O Isaiah: for a Virgin had in womb, and bare a Son, Emmanuel, God and man: Dayspring is His name, Whom magnifying, we call thee blessed, O Virgin![^2734]
 
 *Then: "It is truly meet." Exapostilarion of the Tone.*
 

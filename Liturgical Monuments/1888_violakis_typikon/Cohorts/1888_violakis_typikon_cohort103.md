@@ -8,7 +8,7 @@ Tones of the Oktoechos and sung in alternate succession from Sunday to Sunday th
 
 **ANATOLIKON** (*Ἀνατολικόν, τό*; *pl.* **ANATOLIKA** / *Ἀνατολικά, τά*): A hymn or the group of hymns of the Praises (*Ainoi* / Αἶνοι) sung in Sunday Matins (Orthros) and addressed to the Lord. The name derives from two possible sources: 1. From the scriptural verse **"Dawn is His Name"** (*«Ἀνατολὴ ὄνομα αὐτοῦ»*, Zechariah 6:12 LXX); or 2. From the name of their possible author, Anatolios.
 
-**ANAVATHMOS** (*ἀναβαθμός, ὁ*; *pl.* **ANAVATHMI** / *ἀναβαθμοί, οἱ*) *Slav.* *Stepénny Antifóny* [Gradual Antiphons]: A short hymn or series of hymns based on the Psalms of Ascent (Gr. *Anavathmi*) numbered LXX 119–133 [MT 120–134], which are sung at Matins on Sundays and feasts having an appointed Gospel. On Sundays they are divided into three Antiphons, except for Tone 8, which has four Antiphons. They are sung immediately before the Prokimenon. On feasts, only the first Antiphon of Tone 4 is sung. In some traditions the final hymn from the Second Antiphon in Tone 4 is used rather than repeating the third Antiphon. (adapted from AE).[^573]
+**ANAVATHMOS** (*ἀναβαθμός, ὁ*; *pl.* **ANAVATHMI** / *ἀναβαθμοί, οἱ*) *Slav.* *Stepénny Antifóny* [Gradual Antiphons]: A short hymn or series of hymns based on the Psalms of Ascent (Gr. *Anavathmi*) numbered LXX 119–133 [MT 120–134], which are sung at Matins on Sundays and feasts having an appointed Gospel. On Sundays they are divided into three Antiphons, except for Tone 8, which has four Antiphons. They are sung immediately before the Prokeimenon. On feasts, only the first Antiphon of Tone 4 is sung. In some traditions the final hymn from the Second Antiphon in Tone 4 is used rather than repeating the third Antiphon. (adapted from AE).[^573]
 
 **ANGEL** (*Ἄγγελος, ὁ*; *pl.* *Ἄγγελοι, οἱ*): Pure bodiless spirits created by God to serve and praise Him.
 
@@ -108,7 +108,7 @@ The Dismissal Troparion is also sung at the conclusion of the Divine Liturgy, at
 
 magnifying the holy Apostles.
 
-**APOSTOLOS** (*Ἀπόστολος, ὁ*) *Slav.* *Apostol* (*Апостолъ*): The liturgical lectionary containing the New Testament pericopes drawn from the Acts of the Apostles and the Epistles of the Holy Apostles (Paul, Peter, John, James, and Jude), arranged for reading throughout the Ecclesiastical Year. It is commonly designated as the Epistle Book. The appointed pericope is read as the first scriptural lection at the Divine Liturgy prior to the Holy Gospel. The Apostolos also contains the **PROKIMENA** and **ALLELUIAS** with their verses sung before and after the Epistle lection.
+**APOSTOLOS** (*Ἀπόστολος, ὁ*) *Slav.* *Apostol* (*Апостолъ*): The liturgical lectionary containing the New Testament pericopes drawn from the Acts of the Apostles and the Epistles of the Holy Apostles (Paul, Peter, John, James, and Jude), arranged for reading throughout the Ecclesiastical Year. It is commonly designated as the Epistle Book. The appointed pericope is read as the first scriptural lection at the Divine Liturgy prior to the Holy Gospel. The Apostolos also contains the **PROKEIMENA** and **ALLELUIAS** with their verses sung before and after the Epistle lection.
 
 **ARCHIDIAKONOS** (*Ἀρχιδιάκονος, ὁ*) *Slav.* *Arkhidiakon* (*Архидіаконъ*): The Archdeacon or senior deacon serving the hierarch. See **GREAT ARCHDEACON**.
 

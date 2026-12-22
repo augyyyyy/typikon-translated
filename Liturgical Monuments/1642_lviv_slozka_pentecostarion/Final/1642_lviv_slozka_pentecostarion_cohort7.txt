@@ -23,9 +23,9 @@ The harlot in weeping cried aloud, O Merciful One, warmly wiping Thy most pure f
 
 *Then the Reading, and Psalm 50. Then the Two-Ode Canon.*
 
-*Two-Ode Canon. The Composition of Lord Cosmas. Its acrostic: ("ΤΕΤΡΑΔΙ ΨΑΛΛΩ"), that is: "On Wednesday I chant." The Heirmos twice, Troparia to 12. Afterward, the Heirmos by both choirs together.*[^242]
+*Two-Ode Canon. The Composition of Lord Cosmas. Its acrostic: ("ΤΕΤΡΑΔΙ ΨΑΛΛΩ"), that is: "On Wednesday I chant." The Irmos twice, Troparia to 12. Afterward, the Irmos by both choirs together.*[^242]
 
-*Tone 2. Ode 3. Heirmos:*
+*Tone 2. Ode 3. Irmos:*
 Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies: for my spirit hath rejoiced when singing unto Thee: There is none holy as our God, and none righteous besides Thee, O Lord!
 
 *Troparion 1:*
@@ -86,7 +86,7 @@ Now the God-inspired John, and with him also the divine Evangelist Mark, added t
 
 But Thou Who wast anointed with spiritual myrrh, O Christ God, deliver us from approaching passions and have mercy upon us, as the only Holy One and Lover of mankind! Amen.
 
-*Ode 8. Heirmos:*[^253]
+*Ode 8. Irmos:*[^253]
 The tyrant's decree having prevailed, the furnace was heated sevenfold of old, in which the Children were not burned, trampling down the king's command; but they cried aloud: All ye works of the Lord, bless ye the Lord, and exalt Him above all unto the ages!
 
 *Troparion 1:*
@@ -100,9 +100,9 @@ She that was guilty of sin washes with tears the feet of Him Who created her, an
 *Troparion 3:*
 Redemption is sacredly wrought for the woman of good disposition, from the saving bowels of compassion and the fountain of tears, wherein having washed herself through confession, she was not ashamed; but cried aloud: All ye works of the Lord, bless ye the Lord, and exalt Him above all unto the ages!
 
-*Then: We praise, we bless, and we worship the Lord, singing and exalting Him above all unto the ages. And again the Heirmos: The tyrant's decree having prevailed...*
+*Then: We praise, we bless, and we worship the Lord, singing and exalting Him above all unto the ages. And again the Irmos: The tyrant's decree having prevailed...*
 
-*Ode 9. Heirmos:*[^254]
+*Ode 9. Irmos:*[^254]
 With pure souls and undefiled lips, come, let us magnify the undefiled and most pure Mother of Emmanuel, through her bringing prayer unto Him that was born of her: Spare our souls, O Christ God, and save us!
 
 *Troparion 1:*
@@ -114,7 +114,7 @@ Having gone unto the lawless rulers, Judas says: "What will ye give me, and I wi
 *Troparion 3:*
 O ungodly one, blinded by the love of money, whence hast thou forgotten that the world is in no wise equal in value to a soul, as thou wast taught? For by despair thou hast brought judgment upon thyself, O running betrayer! Spare our souls, O Christ God, and save us!
 
-*Then the Heirmos: With pure souls and undefiled lips...*
+*Then the Irmos: With pure souls and undefiled lips...*
 
 *Exapostilarion (thrice):*[^255]
 I see Thy bridal chamber adorned, O my Savior, and I have no garment that I may enter therein; enlighten the vesture of my soul, O Giver of light, and save me!

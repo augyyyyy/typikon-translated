@@ -12,7 +12,7 @@ Come, having assembled together, let us praise Pimen the much-enduring, who than
 *Ikos:*
 Ye that are held fast by diverse diseases and passions, having assembled unto Pimen the much-ailing, marvel at his patience; for having remained many times hungry and thirsty, he sorrowed not against those that served him, but with joy endured all things, giving thanks unto God; having spent twenty years in his suffering, he was tried as gold in the furnace,[^563] and was found worthy unto God, and received from Him the gift to heal infirmities and to drive away passions from those that run unto him with faith; therefore let us also run unto him and call upon him, crying: Come unto us, O Pimen, and the enemy shall in no wise prevail against us!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The contrary commandment of the lawless tormentor raised high the flame; but Christ spread spiritual dew over the pious youths, He Who is blessed and supremely glorified.[^564]
 
 *Troparia:*
@@ -29,7 +29,7 @@ The contrary commandment of reigning sin in my members...
 *Both now... Theotokion:*
 O Virgin who hast borne God, grant us to fulfill the commandments of thy Son, and that in nothing we may be found contrary unto Him through thy help!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The fiery furnace in Babylon once divided its action by divine command, burning the Chaldeans, but bedewing the faithful as they sang: Bless the Lord, all ye works of the Lord![^568]
 
 *Troparia:*
@@ -43,7 +43,7 @@ As in a furnace in my flesh, I have kindled the fire of lusts, and have increase
 *Both now... Theotokion:*
 The fiery furnace once not burning the youths prefigured thy childbirth, O all-pure one: for having conceived the Divine Fire, thou didst remain unburnt; and I therefore pray thee, O Sovereign Lady: preserve me unburnt from the fire of the adversary, that rejoicing I may sing unto thee: Sing, all ye works of the Lord, unto the Lord, and supremely exalt, glorifying His all-holy name unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The Son of the Unoriginate Begetter, God and Lord, incarnate of the Virgin, hath appeared unto us to enlighten the darkened, to gather the dispersed; therefore do we magnify the all-hymned Theotokos.[^569]
 
 *Troparia:*
@@ -182,7 +182,7 @@ O warm protectress of those in afflictions, and salvation of sinners, all-pure V
 
 *(Ornamental headpiece band)*
 *Canon to the Venerable Ones, Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Having traversed the untrodden, unaccustomed, unwetted path of the sea, chosen Israel cried out: Let us sing unto the Lord, for He is gloriously glorified!*[^593]
 
 *Troparia:*
@@ -201,7 +201,7 @@ As a perfect monk possessing perfect poverty, thou didst comfort Theodore, O Ven
 *Both now... Theotokion:*
 Snatch me away, O Sovereign Lady, from the hand that drags me unto corruption, dispose me to look upon incorruptible things, and direct our life, as thou art the swift helper and correction of men!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *The bow of the mighty is broken by Thy dominion, O Christ, and the weak are girded with strength.*[^597]
 
 *Troparia:*
@@ -229,7 +229,7 @@ Thou wast wounded by the enemy, the author of evil, O father, having conversed s
 *Glory... Both now... Of the Feast, or this Theotokion:*
 The arrows of the crafty one steeped in the burning of the flesh have wounded my heart, and I lie as dead, despairing of life; apply unto me the plaster of thy healing, O all-pure Virgin, as thou art the healer of the whole Christian race!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I have heard, O Lord, of Thy glorious dispensation, and I have glorified Thine unsearchable power, O Lover of mankind.*[^605]
 
 *Troparia:*
@@ -246,7 +246,7 @@ Frightening thee with the prolongation of life and the onset of old age, the ene
 The crafty one took away memory from me, that I should not remember Him Who said: Take no thought for your soul;[^610] and thus he leads me into a soul-destroying land, that having there become destitute of the grace of God, I may perish; but O pure Virgin, permit me not to fall into this final destruction!
 
 *(Right page — Folio 122 recto, running header: TO THEODORE AND BASIL OF THE CAVES)*
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *The coal shown forth unto Isaiah, the Sun from the virginal womb, hath shone upon those that wandered in darkness, granting the illumination of the knowledge of God.*[^611]
 
 *Troparia:*
@@ -262,7 +262,7 @@ That thou mightest be justified before many witnesses, O Basil, thou didst come 
 *Both now... Theotokion:*
 The many-wiled enemy, seeking to ensnare me, transforms himself into many diverse forms, and operates in my thought, that I may depart from thy protection, O all-pure Mother; but do thou, O Sovereign Lady, not permit such temptation upon me!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Having heard the voice of suppliant words from an ailing soul, O Master, deliver me from grievous evils: for Thou alone art the Author of our salvation.*[^614]
 
 *Troparia:*
@@ -288,7 +288,7 @@ Thou wast shown forth a good counselor unto blessed Theodore, O God-wise Basil, 
 *Ikos:*
 By the multitude of your virtues, O venerable ones, ye were filled as a fair garden;[^618] and as a shoot ye blossomed forth by fasting and prayers, giving sweet fragrance unto all by the scent of your many labors and struggles, and ascetic sweats, wherein ye passed over favorably unto the sorrowless and eternal life; and ye were adorned with crowns of victory: pray unceasingly for us all!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Serving not the golden image on the plain of Dura, the three youths, inspired by godly decree, disregarded the all-wise command; but cast into the midst of the flame, being bedewed they sang: Blessed art Thou, O God of our fathers!*[^619]
 
 *Troparia:*
@@ -309,7 +309,7 @@ Tormented and distressed with many labors, the crafty demons cried out against t
 *Both now... Theotokion:*
 Beholding me strengthened by thee, O Sovereign Lady, the demons gnash their teeth, and boast unceasingly to war with me until they overcome me; but do thou, my protectress, surrender me not into their hands, but deliver me from their wiles!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *In the golden image disregarding the command, the thrice-blessed youths, beholding the immutable and living Image of God, sang in the midst of the fire: Let all creation sing, and supremely exalt the subsisting Lord unto all ages!*[^621]
 
 *Troparia:*
@@ -329,7 +329,7 @@ On the morrow the prince, going himself as unto a hunt or against some mighty wa
 *Both now... Theotokion:*
 I have buried the talent entrusted unto me as a slothful servant,[^624] and in no wise remember that I must give an answer concerning the gain thereof; therefore I pray thee, O Sovereign Lady, I pray thee, all-spotless Virgin: help me to make the talent acceptable, whereby I may find my Lord merciful unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Thou art all desire, Thou art all sweetness, O Word of God, Son of the Virgin, God of gods, holy and all-holy Lord! Therefore do we all magnify Thee with Her that bore Thee.*[^625]
 
 *Troparia:*

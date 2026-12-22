@@ -1,5 +1,5 @@
 === LEAF p431 ===
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the report of Thy dispensation, and I glorified Thee, O only Lover of mankind!
 
 *Troparion:*
@@ -11,7 +11,7 @@ Deliver me from adversity, and from tempest and perils, by thy prayers, O Mother
 *Troparion:*
 Snatch me away, O Virgin, who am overwhelmed by the waves of this life, guiding me unto thy harbor!
 
-*Another Heirmos:*
+*Another Irmos:*
 Thou didst come from the Virgin, neither an intercessor nor an angel, but Thou Thyself, O Lord, having become incarnate; and Thou didst save me, the whole man: therefore I cry unto Thee: Glory to Thy power, O Lord!
 
 *Troparion:*
@@ -23,7 +23,7 @@ O lovers of wisdom, if ye love the wise, become wise; and learn to speak, all ye
 *Theotokion:*
 Like the late rain and the morning rain that came at the end,[^2992] the Creator of seasons and ages, bending down into thy womb, O all-spotless one, refreshes in due season them that languish.
 
-*Another Heirmos:*
+*Another Irmos:*
 Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who, without leaving the bosom of the Father, hast visited our poverty. Therefore, with the Prophet Habakkuk, I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
 *Troparion:*
@@ -43,7 +43,7 @@ A nature simple enduring composition, and appearing higher...
 
 *Katavasia: The heavens were covered...*[^2994]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O Giver of light and Creator of the ages, Lord: guide us in the light of Thy commandments, for besides Thee we know no other God!
 
 *Troparion:*
@@ -55,7 +55,7 @@ O thou who didst surpass the Cherubim: thou didst give birth unto the Fulfillmen
 *Troparion:*
 Having carried in thine arms the Creator of them that serve Him: grant Him unto us through thy prayers to be propitious, who now flee unto thee from the heart!
 
-*Another Heirmos:*
+*Another Irmos:*
 Illumination of them that lie in darkness, salvation of the despairing, O Christ my Savior: early do I rise unto Thee, O King of peace; enlighten me with Thy radiance, for besides Thee I know no other God!
 
 *Troparion:*
@@ -70,7 +70,7 @@ The river pours forth incorruptible nourishment and divine drink; it pours forth
 *Theotokion:*
 Malice had power over us, yet not unto the end; for it grew weak through the Virgin who gave birth in strength unto the Mighty One, Who assumed the weakness of the flesh and put to death him that was mighty in malice.
 
-*Another Heirmos:*
+*Another Irmos:*
 Why hast Thou cast me away from Thy face, O unwaning Light, and an alien darkness has covered me, the wretched one? But turn me back, and direct my paths toward the light of Thy commandments, I pray!
 
 *Troparion:*
@@ -90,7 +90,7 @@ A mortal nature outran the immortal unto holiness; and the virgin maiden surpass
 
 *Katavasia: When Isaiah beheld...*[^2995]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Wallowing in the abyss of sin, I call upon the unsearchable abyss of Thy compassion: from corruption, O God, raise me up!
 
 *Troparion:*
@@ -102,7 +102,7 @@ I, the wretched one, have fallen away from a pure life through slothfulness; but
 *Troparion:*
 Count me worthy of thy mercy, O Birthgiver of God, who didst bring forth the all-merciful Word, Who by His own blood delivered mankind from corruption!
 
-*Another Heirmos:*
+*Another Irmos:*
 A great abyss of sins surrounds me, and imitating the prophet, I cry unto Thee: From corruption raise me up, O Lord!
 
 *Troparion:*
@@ -117,7 +117,7 @@ Unfathomable is the earthly depth compared to the heavenly height; but heavenly 
 *Theotokion:*
 Having thee as a spring, O Virgin, and as the cause of all created things,[^2997] the three divinely speaking ones with new expressions fittingly apply a newly suited appellation.
 
-*Another Heirmos:*
+*Another Irmos:*
 Cleanse...
 
 
@@ -144,7 +144,7 @@ The sacred and God-speaking preachers, the summit of teachers, O Lord, Thou hast
 *Ikos:*
 Who is able to open his lips and move his tongue toward those who breathe with fire by the power of the Word and the Spirit? Yet so much do I dare to say: that these three surpassed all human nature by many and great gifts, having transcendently excelled in both action and contemplation by their brightness. Therefore hast Thou, O Holy One, counted them worthy of great gifts, as Thy faithful servants, O Thou Who alone dost glorify Thy saints!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 When the golden image was worshiped on the plain of Dura [Dan. 3:1], Thy three children disregarded the godless command, and cast into the midst of the fire, being bedewed they sang: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -159,7 +159,7 @@ Thou art a good hope and protectress of the faithful, O Lady; and now we pray th
 *Troparion:*
 Having been clothed through baptism with the fair garment of saving commandments, I, the wretched one, have defiled it through slothfulness; but now I flee unto thee, O Virgin, asking to be clothed again through thee with the garment of gladness.
 
-*Another Heirmos:*
+*Another Irmos:*
 The contrary decree of the lawless tyrant raised a high flame; but Christ spread a spiritual dew upon the pious children, He Who is blessed and supremely glorified!
 
 *Troparion:*
@@ -171,7 +171,7 @@ They turned away from the deceit of Hellenic prattle, and chose the persuasion t
 *Theotokion:*
 In thee every prophecy found rest and received its fulfillment, causing those who speak to marvel; and from thee, O pure one, miracles pour forth more radiant than prophecies, manifesting wise expounders.
 
-*Another Heirmos:*
+*Another Irmos:*
 The fire was ashamed before the condescension of God in Babylon of old; therefore the children in the furnace, dancing with joyful step as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -191,7 +191,7 @@ He Who orders the elements and transforms natures as He wills dwelt in thee, O V
 
 *Katavasia: In the fire...*[^2999]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Who descended into the fiery furnace unto the Hebrew children, and changed the flame into dew, God: sing unto Him, all ye works, as the Lord, and exalt Him above all unto all ages!
 
 *Troparion:*
@@ -203,7 +203,7 @@ We know thee to be the radiant fountain of immortality, O Birthgiver of God, as 
 *Troparion:*
 Thou dost ever pour forth a stream of healings unto us, the faithful; continually receiving His ungrudging grace, we hymn thy childbearing, O all-pure one, and we exalt Him above all unto all ages!
 
-*Another Heirmos, the same:*
+*Another Irmos, the same:*
 We piously understand and honorably glorify one nature in boundless power, Unity and Trinity, directing all these things by the best words: for thus to glorify did the three God-bearing ones hand down, with whom we worship It unto the ages!
 
 *Troparion:*
@@ -212,7 +212,7 @@ The three God-preachers were united, who united the three and preserved the indi
 *Theotokion:*
 Having assumed what is ours, and given His own in return, the Benefactor: He acted only, but suffered not, O Virgin; for He creates, yet orders not unto corruption; yea rather, suffering willingly, by passion He loosens passions, even as the three fathers mystically instruct us.
 
-*Another Heirmos:*
+*Another Irmos:*
 Sevenfold did the Chaldean tyrant frantically kindle the furnace for the pious [Dan. 3:19]; but having seen them saved by a higher power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, sing; ye people, exalt Him above all unto all ages!
 
 *Troparion:*
@@ -232,9 +232,9 @@ For our sake the incarnation and honorable passions, for our sake God was among 
 
 *At Ode 9 we do not sing "More honorable", but we sing the refrain:*
 *Refrain: Magnify, O my soul, her who is more honorable than the heavenly hosts, the all-pure Virgin Birthgiver of God.*
-*Then the Heirmos. Afterward we sing the same refrain also unto the other Theotokia.*
+*Then the Irmos. Afterward we sing the same refrain also unto the other Theotokia.*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 God the Word of God, Who by ineffable wisdom came to renew Adam who had fallen grievously into corruption through eating, and Who for our sake was ineffably incarnate of the Holy Virgin: with one mind, in hymns we faithful magnify Him!
 
 *Refrain: Magnify, O my soul, her who is more honorable than the heavenly hosts, the all-pure Virgin Birthgiver of God.*
@@ -249,7 +249,7 @@ Thou wast shown forth, O Virgin, as the gate of divine light: enlighten the dark
 *Troparion:*
 He Whom the Father begat from the womb before the ages as Son dwelt in thy womb: He became perfect man, and showed thee forth unto us, O Mother of God, as a fountain of gifts, who faithfully bow down before thine ineffable childbearing!
 
-*Another Heirmos:*
+*Another Irmos:*
 The Son of the unoriginate Begetter, God and Lord, incarnate of the Virgin, hath appeared unto us, to enlighten what was darkened, to gather what was scattered...
 
 === LEAF p438 ===
@@ -273,7 +273,7 @@ Though your dwelling is in the heavens, O most glorious ones, and ye bore flesh 
 *Theotokion:*
 The multitude of thy majesties constrains me, O Lady, providing speech from their abundance; and most gloriously it falls to me to be at a loss concerning such powerful beneficence; therefore we glorify Him Who hath so magnified thee with godly greatness.
 
-*Another Heirmos:*
+*Another Irmos:*
 Heaven was struck with awe at this, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens: therefore the hierarchies of angels and men magnify thee, the Birthgiver of God!
 
 *Refrain: Magnify, O my soul, the three shepherds, the defenders.*[^3001]

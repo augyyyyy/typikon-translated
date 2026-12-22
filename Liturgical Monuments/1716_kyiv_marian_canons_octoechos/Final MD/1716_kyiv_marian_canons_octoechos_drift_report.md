@@ -3,7 +3,7 @@
 - **Monument ID**: `1716_kyiv_marian_canons_octoechos`
 - **Total 2-Up Mid-Sentence Seams Stitched**: 105 boundaries (`7` sub-clause seam overlaps deduplicated)
 - **Inline Locus Milestones Inserted**: `[f. XvA]`, `[f. XrA]` across all 246 leaves
-- **Total Primitive Normalization & Drift Events**: 18 (`11` Podobens/Pokoin, `0` Psalm Stichoi, `0` Weekday Heirmoi, `7` Seam Deduplications)
+- **Total Primitive Normalization & Drift Events**: 18 (`11` Podobens/Pokoin, `0` Psalm Stichoi, `0` Weekday Irmoi, `7` Seam Deduplications)
 - **True Pre-Normalization AI Translation Drift Unified**: 7 occurrences
 - **Source-Text (1716 Slavonic) Scribal Truncations & Tier 3 Variations Classified**: 6 events
 

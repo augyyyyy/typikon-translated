@@ -1,7 +1,7 @@
 === LEAF p81 ===
 *Matins*
 
-*Ode 1, Tone 6. Heirmos:*
+*Ode 1, Tone 6. Irmos:*
 The Red Sea is severed by the stroke of the rod, and the wave-nourished deep is dried up; the same path became passable for the unarmed, and a grave for those in full armor, while a God-pleasing hymn was sung: Gloriously hath Christ our God been glorified.[^125]
 
 *Troparion:*
@@ -13,9 +13,9 @@ Initiating Her friends into the mysteries, the Wisdom of God prepares the soul-n
 *Troparion:*
 Let all us faithful give ear unto the uncreated and natural Wisdom of God summoning us with a lofty proclamation, for She cries: Taste, and understanding that I am Christ, cry aloud: Gloriously hath Christ our God been glorified.
 
-*After this, both choirs chant the Heirmos again together.*
+*After this, both choirs chant the Irmos again together.*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Being the Lord of all and Creator God, the Passionless One, having impoverished Himself, united creation unto Himself; and being Himself the Passover for those for whom He was about to die, He offered Himself beforehand as a sacrifice, crying: Eat My Body, and be established in faith.[^127]
 
 *Troparion:*
@@ -33,7 +33,7 @@ Humbling Thyself in Thy tender mercy, Thou didst wash the feet of Thy disciples,
 *Both now... Tone 4, Podoben: "Thou hast appeared today" (Ꙗ҆ви́лся є҆сѝ дне́сь):*
 Eating with Thy disciples, O Master, Thou didst mystically reveal Thine all-holy slaughter, whereby we are delivered from corruption, who honor Thy venerable Passions.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Foreseeing Thy mystery ineffable, O Christ, the prophet proclaimed: Thou hast established the steadfast love of Thy strength, O Bountiful Father; for, O Good One, Thou hast sent Thine Only-begotten Son into the world as an atonement.[^128]
 
 === LEAF p82 ===
@@ -48,7 +48,7 @@ Partaking of the Cup, Thou didst cry unto the disciples, O Immortal One: I shall
 *Troparion:*
 I say that I drink a new drink passing all utterance in My Kingdom, Christ said unto His friends; for as God I shall be with you who are gods; for as the Only-begotten the Father hath sent Me into the world as an atonement.[^129]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Bound together by the bond of love, the Apostles, having dedicated themselves to Christ Who rules over all, had their beautiful feet cleansed, proclaiming peace unto all.[^130]
 
 *Troparion:*
@@ -57,7 +57,7 @@ Holding the unrestrainable and lofty water in the air, bridling the abysses and 
 *Troparion:*
 The Master shows His disciples an example of humility; He Who clothes the heaven with clouds girds Himself with a towel and bows His knees to wash the feet of His servants, in Whose hand is the breath of all that exist.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The lowest abyss of sins hath encompassed me, and no longer enduring the tempest, like Jonah unto the Master I cry unto Thee: Lead me up from corruption.[^131]
 
 *Troparion:*
@@ -100,7 +100,7 @@ On Holy and Great Thursday, the divine Fathers, who have ordered all things well
 ...swords and staves to take Me? And they came by night, lest there should be some tumult among the people. Then Peter, being more fervent, drew a sword [for they were prepared for such things at the supper], and striking the servant of the high priest, Malchus by name, cut off his right ear. But Jesus, knowing that the chief priests would say: "He did not hear or teach the Law well," rebukes Peter, because it is not good for a disciple of a spiritual man to use the sword; and He heals Malchus's ear.[^139] Having seized Jesus, therefore, they lead Him bound to the courtyard of Annas the high priest, who was the father-in-law of Caiaphas; for all those who spoke against Christ, the Pharisees and scribes, were gathered there. Here took place the denial of Him by Peter before the maidservant; and as the middle of the night approached, the cock crew for the third time; and he, remembering, wept bitterly. And when the time had already drawn near unto morning, they lead Christ from Annas to the high priest Caiaphas, where He also received spitting and false witnesses were summoned; and as the day began to dawn, Caiaphas sends Him unto Pilate. And they who led Him, it says, did not enter into the praetorium, lest they should be defiled, but that they might eat the passover. It is considered, therefore, that the chief priests and Pharisees acted unlawfully at that time in postponing the passover, as the divine Chrysostom says: for on this night they ought to have eaten it, but because of the murder of Christ they postponed it. And that they ought to have eaten it then, Christ demonstrated by eating it before supper during the night, and then initiating the perfected into the mysteries; or else because it was fitting that the legal type, as has been said, should give place to the truth: for John says, "before the feast of the Passover." For all these things that came to pass on Thursday and during its night, we also celebrate the commemoration of those dread and ineffable deeds and acts, performing it with fear.[^140]
 By Thine ineffable tender mercy, O Christ our God, have mercy on us. Amen.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Children in Babylon feared not the fiery furnace flame, but cast into the midst of the flame and bedewed with moisture, they sang: Blessed art Thou, O Lord God of our fathers.[^141]
 
 *Troparion:*
@@ -112,7 +112,7 @@ Christ cried unto you, His friends: One shall betray Me! Forgetting their gladne
 *Troparion:*
 He that with boldness puts his hand into the dish with Me, for him indeed it were good never to have passed through the gates of life; him who was the betrayer did the God of our fathers make known.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Enduring danger for the sake of the laws of their fathers, the blessed youths in Babylon spat upon the senseless command of the king; and joined together, not consumed by the fire, they sang a worthy hymn unto the Ruler of all: Praise the Lord, all ye works, and exalt Him above all unto all ages.[^142]
 
 *Troparion:*
@@ -124,7 +124,7 @@ Willingly forgetting the lawful friendship, the ill-named Iscariot prepared for 
 *Troparion:*
 The conscience-less one received the Body which looses sin, and the divine Blood shed for the world; yet he was not ashamed when drinking that which he was selling for a price, nor was he indignant at his malice, and understood not to cry: Praise the Lord, all ye works, and exalt Him above all unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Come, ye faithful, let us enjoy the Master's hospitality and the immortal Table in the Upper Room with elevated minds, having learned from the Word concerning the ascended Word, Whom we magnify.[^143]
 
 *Troparion:*

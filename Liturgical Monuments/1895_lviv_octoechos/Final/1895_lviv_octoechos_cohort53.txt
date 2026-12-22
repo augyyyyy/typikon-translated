@@ -1,7 +1,7 @@
 === LEAF p521 ===
 *Katavasia: I shall open my mouth, and they shall be filled with the Spirit:*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Thou who by Thy command didst establish the earth upon nothing, and didst suspend what is gravitationally unsupported: establish Thy Church upon the immovable rock of Thy commandments, O Christ, who alone art good and the Lover of mankind.*
 
 *Troparion 1:* Gall indeed did they bring unto Thee, O Christ, who in the wilderness wrought wonders for them, they who sucked honey out of the rock; and vinegar instead of manna did the ungrateful children of Israel return unto Thee in recompense.
@@ -11,7 +11,7 @@
 *Theotokion:*
 Thou, O Mother of God, didst without wedlock bear Him who shone forth from the incorrupt Father without maternal travails; therefore we orthodoxly proclaim thee to be the Theotokos, for thou didst bear the incarnate Word.
 
-*Canon of the Cross and Resurrection. Ode 3. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 3. Irmos:*
 *By the power of Thy Cross, O Christ, establish my mind to sing and glorify Thy saving Resurrection.*
 
 *Troparion 1:* Thou didst rise from the tomb, O Christ, delivering from mortal corruption those who hymn Thy voluntary crucifixion, O Life-giver.
@@ -21,7 +21,7 @@ Thou, O Mother of God, didst without wedlock bear Him who shone forth from the i
 *Theotokion:*
 Entreat unceasingly, O Pure One, Him who was incarnate from thy womb, to deliver from the deceit of the devil those who hymn thee as the pure Virgin.
 
-*Canon to the Theotokos. Ode 3. Heirmos:*
+*Canon to the Theotokos. Ode 3. Irmos:*
 *O Thou who didst establish the earth upon nothing:*
 
 *Troparion 1:* As the ladder whereby the Most High came down to us to restore corrupted nature, thou wast clearly seen by all, O pure one; for through thee the All-Good One was well-pleased to converse with the world.
@@ -33,7 +33,7 @@ Entreat unceasingly, O Pure One, Him who was incarnate from thy womb, to deliver
 === LEAF p522 ===
 ...and as the All-Good One hath poured forth blessing, O thou sole adornment of mankind.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Perceiving Thy divine emptying, Habakkuk cried out with trembling unto Thee, O Christ, prophetically: Thou hast come for the salvation of Thy people, to save Thine anointed.*
 
 *Troparion 1:* Prefiguring Thy most pure Cross, O Good One, which mortifis the sinful tasting, Thou didst sweeten with wood the waters of Marah, which were most bitter.
@@ -43,7 +43,7 @@ Entreat unceasingly, O Pure One, Him who was incarnate from thy womb, to deliver
 *Theotokion:*
 Without wedlock thou didst conceive incorruptly in thy womb, and without pain didst thou give birth; and after giving birth thou wast preserved a virgin, having given birth to God in the flesh.
 
-*Canon of the Cross and Resurrection. Ode 4. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 4. Irmos:*
 *I heard the report of the power of the Cross, that paradise was opened thereby, and I cried aloud: Glory to Thy power, O Lord!*
 
 *Troparion 1:* When the Cross was planted upon the Place of the Skull, the bars and the eternal gatekeepers were shattered, and they cried aloud: Glory to Thy power, O Lord!
@@ -53,7 +53,7 @@ Without wedlock thou didst conceive incorruptly in thy womb, and without pain di
 *Theotokion:*
 A virgin gave birth, and knew not maternal things; yet a mother indeed she is, and a virgin she remained: hymning her, we cry aloud: Rejoice, O Theotokos!
 
-*Canon to the Theotokos. Ode 4. Heirmos:*
+*Canon to the Theotokos. Ode 4. Irmos:*
 *Perceiving Thy divine emptying:*
 
 *Troparion 1:* With heart and mind, with soul and lips confessing thee in all piety to be truly the Theotokos, O Pure One, I embrace the fruit of salvation and am saved, O Virgin, by thy prayers.
@@ -67,7 +67,7 @@ A virgin gave birth, and knew not maternal things; yet a mother indeed she is, a
 
 *Troparion 4:* Isaiah called thee the rod from which budded forth for us the fair blossom, Christ God, for the salvation of those who in faith and love flee unto thy protection.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *O Thou who clothest Thyself with light as with a garment, unto Thee I rise early, and unto Thee I cry: Enlighten my darkened soul, O Christ, as Thou alone art tenderhearted.*
 
 *Troparion 1:* The Lord of glory hangs voluntarily dishallowed in inglorious appearance upon the Tree, ineffably providing divine glory for me.
@@ -77,7 +77,7 @@ A virgin gave birth, and knew not maternal things; yet a mother indeed she is, a
 *Theotokion:*
 Having given birth without seed unto Christ, our righteousness and redemption, thou hast set free the nature of our forefather from the curse, O Theotokos.
 
-*Canon of the Cross and Resurrection. Ode 5. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 5. Irmos:*
 *Rising early, we cry unto Thee, O Lord: Save us, for Thou art our God, and we know none other beside Thee.*
 
 *Troparion 1:* Thou didst stretch out Thy palms upon the Tree, O our Savior, calling all unto Thyself, as the Lover of mankind.
@@ -89,7 +89,7 @@ Having given birth without seed unto Christ, our righteousness and redemption, t
 *Theotokion:*
 We hymn thee as Virgin after childbirth, O Theotokos: for thou didst bear God the Word in the flesh unto the world.
 
-*Canon to the Theotokos. Ode 5. Heirmos:*
+*Canon to the Theotokos. Ode 5. Irmos:*
 *O Thou who clothest Thyself with light as with a garment:*
 
 *Troparion 1:* All the prophets clearly foreannounced thee who wast to be the Mother of God, O pure Theotokos; for thou alone wast found pure and utterly immaculate.
@@ -99,7 +99,7 @@ We hymn thee as Virgin after childbirth, O Theotokos: for thou didst bear God th
 *Troparion 3:* Knowing thee to be all-fair and immaculate, sealed with virginity, God who made His abode within thee loved thee purely, as He alone is tenderhearted.
 
 === LEAF p524 ===
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Calm the sea of passions raging with a soul-destroying tempest, O Master Christ, and bring me up from corruption, as Thou art tenderhearted.*
 
 *Troparion 1:* Having slipped into corruption, O Master Christ, by tasting of the forbidden food, the forefather was led up unto life by Thy passion.
@@ -109,7 +109,7 @@ We hymn thee as Virgin after childbirth, O Theotokos: for thou didst bear God th
 *Theotokion:*
 A virgin gave birth, and having given birth remained pure, holding upon her arm Him who upholds all things, as truly having carried Him as Virgin-Mother.
 
-*Canon of the Cross and Resurrection. Ode 6. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 6. Irmos:*
 *The abyss surrounded me, the sea-monster became my tomb; but I cried aloud unto Thee, the Lover of mankind, and Thy right hand saved me, O Lord.*
 
 *Troparion 1:* Thou didst stretch out Thy palms, gathering together the far-scattered assemblies of Thy nations, O Christ our God, by Thy life-bearing Cross, as the Lover of mankind.
@@ -119,7 +119,7 @@ A virgin gave birth, and having given birth remained pure, holding upon her arm 
 *Theotokion:*
 We worthily glorify thee as the unburnt bush, and mountain, and animate ladder, and heavenly gate, O glorious Mary, the boast of the Orthodox.
 
-*Canon to the Theotokos. Ode 6. Heirmos:*
+*Canon to the Theotokos. Ode 6. Irmos:*
 *Calm the sea of passions raging with a soul-destroying tempest:*
 
 *Troparion 1:* He who is the Cause of all, and who gave being unto all, in being incarnate according to our nature, had thee as the cause, O all-immaculate Mother of God.
@@ -137,7 +137,7 @@ Unto hades, O my Savior, didst Thou descend, and didst shatter the gates as almi
 *Ikos:*
 The women, having heard the words of the angel, laid aside their lamentation, being joyful and trembling, for they had seen a wonder. And behold, Christ drew near unto them, saying: Rejoice, be of good cheer, I have overcome the world and loosed the prisoners! Hasten therefore unto the disciples, announcing unto them: I go before you into the city of Galilee to preach. Therefore we all cry unto Thee: Save us, O Lord!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The supremely exalted Lord of the fathers quenched the flame and bedewed the children as they sang in unison: Blessed art Thou, O God!*
 
 *Troparion 1:* Clothed in flesh, as with bait on a hook, by Thy divine power Thou didst draw down the serpent, leading up those who cry: Blessed art Thou, O God!
@@ -147,7 +147,7 @@ The women, having heard the words of the angel, laid aside their lamentation, be
 *Theotokion:*
 One hypostasis indeed in two natures, O All-Immaculate One, hast thou borne, God incarnate, unto whom we all sing: Blessed art Thou, O God!
 
-*Canon of the Cross and Resurrection. Ode 7. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 7. Irmos:*
 *Thou who didst save the hymn-singing children in the fiery furnace: Blessed is the God of our fathers!*
 
 *Troparion 1:* He who by the Tree of the Cross loosed the idolatrous delusion: Blessed is the God of our fathers!
@@ -159,7 +159,7 @@ One hypostasis indeed in two natures, O All-Immaculate One, hast thou borne, God
 *Theotokion:*
 He who was born of the Virgin and revealed her as Theotokos: Blessed is the God of our fathers!
 
-*Canon to the Theotokos. Ode 7. Heirmos:*
+*Canon to the Theotokos. Ode 7. Irmos:*
 *The supremely exalted Lord of the fathers:*
 
 *Troparion 1:* The Uncircumscribed One, remaining immutable, was united hypostatically unto flesh, as He is tenderhearted, within thee, O Most Holy One, He who alone is the blessed God of our fathers.
@@ -173,7 +173,7 @@ He who was born of the Virgin and revealed her as Theotokos: Blessed is the God 
 
 *Troparion 4:* The Lord hath saved me, O all-pure Mother of God, having clothed Himself with the garment of flesh from thee; unto whom we all sing: Blessed art Thou, O God!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Unto Thee, the Creator of all, the children in the furnace, weaving a universal choir, sang: All ye works, praise the Lord, and supremely exalt Him unto all the ages!*
 
 *Troparion 1:* Concerning the voluntary cup of Thy saving passion, Thou didst pray as though it were involuntary; for Thou bearest two wills according to each of Thy substances, O Christ, unto the ages.
@@ -183,7 +183,7 @@ He who was born of the Virgin and revealed her as Theotokos: Blessed is the God 
 *Theotokion:*
 Thee who beyond understanding didst give birth in a god-man manner by the Word unto the Lord and didst remain a virgin, all of us works bless, O Virgin, and supremely exalt unto all the ages.
 
-*Canon of the Cross and Resurrection. Ode 8. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 8. Irmos:*
 *The Son and God, begotten of the Father before the ages, and in the latter times incarnate of the Virgin Mother: ye priests, sing; ye peoples, supremely exalt Him unto all the ages!*
 
 *Troparion 1:* Christ God, who willingly stretched out His palms upon the Cross and shattered the bonds of death: ye priests, sing; ye peoples, supremely exalt Him unto all the ages!
@@ -191,7 +191,7 @@ Thee who beyond understanding didst give birth in a god-man manner by the Word u
 *Theotokion:*
 Thou wast shown to be higher than the Cherubim, O pure Theotokos, having carried in thy womb Him who is borne upon them; whom, together with the Bodiless Ones, we men glorify unto all the ages.
 
-*Canon to the Theotokos. Ode 8. Heirmos:*
+*Canon to the Theotokos. Ode 8. Irmos:*
 *Unto Thee, the Creator of all, in the furnace:*
 
 *Troparion 1:* Now the grief of our forefather hath ceased, since thou hast received joy, O Mother of God. Therefore unceasingly we hymn thee, O Virgin, and supremely exalt thee unto all the ages.
@@ -205,7 +205,7 @@ Thou wast shown to be higher than the Cherubim, O pure Theotokos, having carried
 
 *Then we sing: "My soul magnifies the Lord," with the refrain: "More honorable than the Cherubim."*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Rejoice, O Isaiah! The Virgin hath conceived in her womb and borne a Son, Emmanuel, both God and man, the Orient is His name: magnifying Him, we call the Virgin blessed.*
 
 *Troparion 1:* Fallen man didst Thou assume, O Master Christ, being wholly united with him from the virginal womb, yet partaking in no sin; and Thou didst set him wholly free from corruption by Thy most pure sufferings.
@@ -215,7 +215,7 @@ Thou wast shown to be higher than the Cherubim, O pure Theotokos, having carried
 *Theotokion:*
 Neither a bodiless God, nor again a mere man, did the pure and immaculate Maiden bring forth; but a perfect man, and truly perfect God, whom we magnify together with the Father and the Spirit.
 
-*Canon of the Cross and Resurrection. Ode 9. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 9. Irmos:*
 *Thee, the Mother of God beyond mind and word, who in time didst ineffably give birth unto Him who is timeless, we the faithful magnify with one accord.*
 
 *Troparion 1:* Thee who didst undergo the suffering upon the Cross and by death didst crush the power of hades, we the faithful magnify orthodoxly.
@@ -225,7 +225,7 @@ Neither a bodiless God, nor again a mere man, did the pure and immaculate Maiden
 *Theotokion:*
 Rejoice, O Theotokos, Mother of Christ God! Entreat Him whom thou didst bear to grant remission of transgressions unto those who sing to thee in faith.
 
-*Canon to the Theotokos. Ode 9. Heirmos:*
+*Canon to the Theotokos. Ode 9. Irmos:*
 *Rejoice, O Isaiah! The Virgin hath conceived in her womb:*
 
 *Troparion 1:* From thy pure blood flesh was supernaturally curdled for the Creator of all and only-begotten Son of the Father, not from man, but without seed—rational and animate, O Theotokos Ever-Virgin.

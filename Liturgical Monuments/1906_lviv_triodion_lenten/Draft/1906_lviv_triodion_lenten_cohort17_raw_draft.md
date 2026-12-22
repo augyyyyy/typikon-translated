@@ -66,7 +66,7 @@ All beyond comprehension, all most glorious are thy mysteries, O Mother of God; 
 *Canons: of the Resurrection, and of the Mother of God, and of the Triodion to 6. The work of Lord Theophanes, whose acrostic is:*[^374]  
 *Today the all-radiant dawn of piety has arrived.*
 
-*Ode 1, Tone 4. Heirmos:*  
+*Ode 1, Tone 4. Irmos:*  
 **"The Red Sea deep..."**
 
 *Troparia:*  
@@ -84,7 +84,7 @@ The weapons of impious heresies have visibly vanished; for beholding thy temple,
 *Katavasia:*  
 Having traversed the watery deep of the Red Sea with dry feet, ancient Israel of old conquered the power of Amalek in the wilderness by the crosswise outstretched hands of Moses.
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 **"Thy Church rejoices in Thee..."**
 
 *Troparia:*  
@@ -114,7 +114,7 @@ With the forms of the prophets, the countenances of the apostles, the icons of t
 *Both now and ever, Theotokion:*  
 Unto those who honor thy holy icon with love, O Pure One, and who with one accord proclaim thee to be truly the Mother of God, and who faithfully venerate thee, thou hast appeared as a guardian and a mighty protection, turning away every cruel affliction far from them, as thou art able to do all things.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 **"Beholding Thee lifted up..."**[^376]
 
 *Troparia:*  
@@ -132,7 +132,7 @@ Having given birth to the incarnate Divine Word, O Full of Grace, thou didst sho
 *Katavasia:*  
 Beholding Thee lifted up upon the Cross, O Sun of righteousness, the Church stood in her station, worthily crying aloud: Glory to Thy power, O Lord!
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 **"Thou, my Lord, a Light..."**
 
 *Troparia:*  
@@ -153,7 +153,7 @@ Thou, my Lord, a Light into the world art come, a holy Light, turning from murky
 *Ode 6.*
 
 === LEAF p165 ===
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 **"I will sacrifice unto Thee..."**
 
 *Troparia:*  
@@ -191,7 +191,7 @@ While things were in this state, a certain divine visitation came upon Joanniciu
 *Ode 7.*
 
 === LEAF p167 ===
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 **"In the furnace of Abraham..."**[^381]
 
 *Troparia:*  
@@ -207,7 +207,7 @@ Above the celestial choirs hast thou been exalted, O All-Praised One, having alo
 *Katavasia:*  
 In the Persian furnace, the children of Abraham, kindled by love of piety rather than by flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 **"Spreading out his hands..."**
 
 *Troparia:*  
@@ -223,7 +223,7 @@ Illumined with the rays of noetic light, this thy divine house now overshadows a
 *Katavasia:*  
 Spreading out his hands, Daniel stopped the mouths of lions in the pit; and girt with virtue, the children, lovers of piety, quenched the power of fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 **"A stone cut without hands..."**
 
 *Troparia:*  
@@ -319,7 +319,7 @@ The heavenly hosts hymn thee, O Mother full of grace, who hast not known wedlock
 ## On the First Sunday of the Great Fast at Compline
 *We sing the Canon to the holy Prophets, whose acrostic is:*[^387]  
 *Let the choir of the Prophets clap tunefully.*  
-*The work of Theophanes, Tone 5. Ode 1. Heirmos:*  
+*The work of Theophanes, Tone 5. Ode 1. Irmos:*  
 **"The horse and the rider into the Red Sea..."**
 
 *Troparia:*  

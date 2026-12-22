@@ -96,9 +96,9 @@ And from the Nativity of Christ 1761.[^4]
 
 *Glory... Both now... the same.*
 
-*Canon of the Forefeast with the Heirmos to 8; and of the Saint to 4.*
+*Canon of the Forefeast with the Irmos to 8; and of the Saint to 4.*
 
-*Canon of the Forefeast, Tone 4. Ode 1. Heirmos:*
+*Canon of the Forefeast, Tone 4. Ode 1. Irmos:*
 
 *Having traversed the watery deep of the Red Sea with dryshod feet, Israel of old conquered the power of Amalek in the wilderness through the hands of Moses stretched out in the likeness of the Cross.*[^13]
 
@@ -126,7 +126,7 @@ And from the Nativity of Christ 1761.[^4]
 
 *Whose acrostic is: "Account me worthy to partake of sweetness, O Tryphon."*[^14]
 
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 
 *Traversing the water as on dry land, and having escaped from the wickedness of Egypt, the Israelite cried aloud: Let us sing unto our Redeemer and God!*[^15]
 
@@ -148,7 +148,7 @@ And from the Nativity of Christ 1761.[^4]
 
 *If it be Sunday, Katavasia: The sun once shone upon dry land:*[^16]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 *Thy Church rejoices in Thee, O Christ, crying: Thou art my strength, O Lord, and refuge, and firm foundation!*
 
@@ -168,7 +168,7 @@ And from the Nativity of Christ 1761.[^4]
 
 *The proclamation contained in shadows and symbolic depictions has ceased, for pure Truth has been made manifest unto the ends of the earth through thee.*
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 *Thou art the firm foundation of them that flee unto Thee, O Lord; Thou art the Light of the darkened, and my spirit sings praises unto Thee.*
 
@@ -203,7 +203,7 @@ And from the Nativity of Christ 1761.[^4]
 
 *O eternal Treasure of the life of all things, Who for my sake didst become an infant under the Law, and Who of old didst inscribe the Law upon the tablets on Mount Sinai, that Thou mightest change all things from the ancient bondage of the Law: Glory to Thy loving-kindness, O Savior; glory to Thy descent; glory to Thy dispensation, O only Lover of mankind!*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 *Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her station, crying worthily: Glory to Thy power, O Lord!*[^17]
 
@@ -219,7 +219,7 @@ And from the Nativity of Christ 1761.[^4]
 
 *Being about to receive thee as the tabernacle, O all-glorious Birthgiver of God, bearing in thy hands the Lord of the Law, the shadow of the Law was illumined by thy grace.*
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 *I have heard, O Lord, the mystery of Thy dispensation; I considered Thy works, and I glorified Thy Divinity.*[^18]
 
@@ -245,7 +245,7 @@ And from the Nativity of Christ 1761.[^4]
 
 *All my hope I place upon thee, O Virgin Mother: preserve my soul, O thou who didst bear God, my Savior.*
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 *Thou, my Lord, art come into the world as a Light, a holy Light, turning back from dark ignorance them that sing Thy praises in faith.*[^19]
 
@@ -265,7 +265,7 @@ And from the Nativity of Christ 1761.[^4]
 
 *Delivered through thee from the shadowy service, O pure one, with true understanding and firm faith we worthily glorify thee.*
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 *Rising early, we cry unto Thee, O Lord: Save us! For Thou art our God; besides Thee we know no other.*[^20]
 
@@ -285,7 +285,7 @@ And from the Nativity of Christ 1761.[^4]
 
 *Ineffable was thy conception, and thy childbearing beyond expression; for thou didst remain a pure Ever-Virgin.*
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 *I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood which flowed in mercy from Thy side.*[^21]
 
@@ -308,7 +308,7 @@ And from the Nativity of Christ 1761.[^4]
 
 *Writing with the spiritual reed, the God-beholding prophets, seeing thee as a temple and tabernacle and divine house for the Master of all, adorned themselves concerning thee.*
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 *Cleanse me, O Savior, for many are my iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation!*[^22]
 
@@ -332,7 +332,7 @@ And from the Nativity of Christ 1761.[^4]
 
 *A sacred banquet is set forth; the assembly of feast-lovers meets today, bearing the forefeast signs: the forty-day-old Lord, the fearful childbearing from the Virgin, the embracing of the honorable elder, and the honorable memory of the sufferer, while singing forefeast praises unto our true God.*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 *In the Persian furnace the Abrahamic youths, scorched rather with the love of piety than by the flame, cried out: Blessed art Thou in the temple of Thy glory, O Lord!*[^23]
 
@@ -357,7 +357,7 @@ And from the Nativity of Christ 1761.[^4]
 
 *all ye nations, O only pure one; therefore all creation piously blesses thee as Queen, and ceaselessly glorifies thee who art the Mother of God beyond nature.*
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 *The youths having arrived from Judea in Babylon of old, by faith in the Trinity trampled down the flame of the furnace, singing: O God of our fathers, blessed art Thou!*[^24]
 
@@ -373,7 +373,7 @@ And from the Nativity of Christ 1761.[^4]
 
 *Thou who, being young, didst bear as an infant the pre-eternal God incarnate of thee, O all-immaculate one: cease not to pray for the salvation of them that sing: O God of our fathers, blessed art Thou!*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 *Stretching forth his hands, Daniel stopped the mouths of the lions in the pit; and the youths, lovers of piety, having girded themselves with virtue, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord!*[^25]
 
@@ -393,7 +393,7 @@ And from the Nativity of Christ 1761.[^4]
 
 *Christ, Who through His abundant goodness became man from thee for our sake, O most pure one, offers today acceptable purifications unto the Father, He Who alone is most pure and immaculate, and Who preserves thee alone as the most pure and all-holy one.*
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 
 *The Chaldean tyrant furiously kindled the furnace sevenfold for the godly ones; but having seen them saved by a higher power, he cried unto the Creator and Redeemer: Ye children, bless; ye priests, praise; ye people, supreme exalt Him unto all ages!*[^26]
 

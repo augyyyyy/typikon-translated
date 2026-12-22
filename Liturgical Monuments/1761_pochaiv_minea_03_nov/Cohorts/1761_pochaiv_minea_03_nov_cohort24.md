@@ -99,7 +99,7 @@ Today is the prelude of the good pleasure of God... It is written at Small Vespe
 
 *At Great Vespers:* On "Lord, I have cried," Resurrection Stichera, 3; and an Anatolian, 1; and of the feast, 6. Glory, and now: of the feast. Then the Entrance; the Prokeimenon of the day; and the readings of the feast, 3. At the Litiya, the Stichera; Glory, and now: of the feast, "A joyful day has shone forth." At the Aposticha, Resurrection Stichera; Glory, and now: of the feast. At the blessing of the loaves, the Troparion of the feast, thrice; and reading in the Epistles of the Apostles.
 
-*At Matins:* At "God is the Lord," the Troparion of the Resurrection, twice; Glory, and now: of the feast. After the customary Kathismata, Sessional Hymns of the Resurrection, with their Theotokia; and a reading in the Commentary Gospel. Then the Polyeleos ("O give thanks unto the Lord") and the Troparia: "The angelic counsel"; the Hypakoe of the Tone; and all the Sessional Hymns of the feast, once each. Glory, and now: of the feast, the Sessional Hymn after the Polyeleos; and a reading of the feast. The Anabathmoi of the Tone; the Prokeimenon and Gospel of the feast. Then "Having beheld the Resurrection of Christ"; Psalm 50; and the veneration of the Gospel according to custom. Then Glory: the Refrain of the feast; And now: the same; and the Sticheron of the feast. The Canon of the Resurrection with the Heirmos on 4; and to the Theotokos, 2; and of the feast, both canons on 8. Katavasia: "Christ is born," both choirs together. After Ode 3, Kontakion and Ikos of the Resurrection; and Sessional Hymns of the feast, 2; and reading of the feast. After Ode 6, Kontakion and Ikos of the feast, and reading in the Prologue. At Ode 9 we do not sing the refrains, but the "More honorable than the cherubim." Exapostilarion of the Resurrection; Glory, and now: of the feast. At the Praises, Resurrection Stichera, 4; and of the feast, 4, with festal verses. Glory: of the feast; And now: "Most blessed art thou, O Virgin Theotokos." Then the Great Doxology; after the Trisagion, only the Resurrection Troparion; the litanies and dismissal. Then the Gospel Sticheron, the Catechesis, the customary departure, and the First Hour in the narthex. At the Hours, the Troparion of the Resurrection; Glory: Troparion of the feast; And now: Theotokion of the Hours. After "Our Father," the Kontakion of the Resurrection. Likewise at all the Hours, saying the Kontakia alternately.
+*At Matins:* At "God is the Lord," the Troparion of the Resurrection, twice; Glory, and now: of the feast. After the customary Kathismata, Sessional Hymns of the Resurrection, with their Theotokia; and a reading in the Commentary Gospel. Then the Polyeleos ("O give thanks unto the Lord") and the Troparia: "The angelic counsel"; the Hypakoe of the Tone; and all the Sessional Hymns of the feast, once each. Glory, and now: of the feast, the Sessional Hymn after the Polyeleos; and a reading of the feast. The Anabathmoi of the Tone; the Prokeimenon and Gospel of the feast. Then "Having beheld the Resurrection of Christ"; Psalm 50; and the veneration of the Gospel according to custom. Then Glory: the Refrain of the feast; And now: the same; and the Sticheron of the feast. The Canon of the Resurrection with the Irmos on 4; and to the Theotokos, 2; and of the feast, both canons on 8. Katavasia: "Christ is born," both choirs together. After Ode 3, Kontakion and Ikos of the Resurrection; and Sessional Hymns of the feast, 2; and reading of the feast. After Ode 6, Kontakion and Ikos of the feast, and reading in the Prologue. At Ode 9 we do not sing the refrains, but the "More honorable than the cherubim." Exapostilarion of the Resurrection; Glory, and now: of the feast. At the Praises, Resurrection Stichera, 4; and of the feast, 4, with festal verses. Glory: of the feast; And now: "Most blessed art thou, O Virgin Theotokos." Then the Great Doxology; after the Trisagion, only the Resurrection Troparion; the litanies and dismissal. Then the Gospel Sticheron, the Catechesis, the customary departure, and the First Hour in the narthex. At the Hours, the Troparion of the Resurrection; Glory: Troparion of the feast; And now: Theotokion of the Hours. After "Our Father," the Kontakion of the Resurrection. Likewise at all the Hours, saying the Kontakia alternately.
 
 *At the Liturgy:* The Beatitudes of the Resurrection of the Tone on 6; and of the feast, Ode 3 on 4. After the Entrance, the Troparion of the Resurrection, and of the feast; Glory: Kontakion of the Resurrection; And now: of the feast. Prokeimenon, Epistle, Alleluia, Gospel, and Communion Hymn, first of the day, then of the feast.
 
@@ -139,14 +139,14 @@ Today the living temple and [ark] of the great King enters into the temple to pr
 *Idiomelon Sticheron, Tone 4:*
 Today the temple that contains God, the Theotokos, is brought into the temple of the Lord, and Zechariah receives her; today the Holy of Holies rejoices, and the angelic choir mystically keeps festival; and celebrating with them today, let us cry aloud with Gabriel: Rejoice, O full of grace, the Lord is with thee, Who has great mercy!
 
-*Two Canons of the feast: the first with the Heirmos on 8:*
-*Heirmos...*
+*Two Canons of the feast: the first with the Irmos on 8:*
+*Irmos...*
 
 === LEAF p238 ===
-*Heirmos twice, troparia on 6.*
+*Irmos twice, troparia on 6.*
 *A composition of George.*[^915]
 *Whose acrostic is: Thou, O Sovereign Lady, give grace unto my word.*[^916]
-*Ode 1, Tone 4. Heirmos:*
+*Ode 1, Tone 4. Irmos:*
 I will open my mouth, and it shall be filled with the Spirit, and I will pour forth a word unto the Queen and Mother; and I will be seen keeping radiant festival, and rejoicing I will sing her entry.
 
 *Troparia:*
@@ -158,10 +158,10 @@ The Theotokos, having shone forth the light of grace, enlightened all; and she h
 
 The glorious gate, impenetrable to thoughts, having opened the doors of the temple of God, now commands us who have assembled to enjoy her divine wonders!
 
-*Second Canon of the feast, likewise with the Heirmos on 8.*
-*Heirmos twice, troparia on 6.*
+*Second Canon of the feast, likewise with the Irmos on 8.*
+*Irmos twice, troparia on 6.*
 *A composition of Basil, Tone 1.*[^917]
-*Ode 1, Tone 1. Heirmos:*
+*Ode 1, Tone 1. Irmos:*
 Let us all sing a song of victory unto God, Who did marvelous wonders with a lofty arm, and saved Israel, for He is glorified!
 
 *Troparia:*
@@ -191,7 +191,7 @@ Christ is born, glorify Him! Christ from heaven, come to meet Him! Christ on ear
 
 *(From this day, this Katavasia is sung until the 1st day of January.)*
 
-*Ode 3, [First Canon]. Heirmos:*
+*Ode 3, [First Canon]. Irmos:*
 O Theotokos, living and plentiful fount, spiritually establish thy choir who have gathered together, and in thy honorable entry make them worthy of crowns of glory!
 
 *Troparia:*
@@ -203,7 +203,7 @@ From her from whom transgression of old came forth unto the human race, from her
 
 The angelic hosts dance with joy, and the multitude of all men; and today, O most pure one, torch-bearers run before thy face, proclaiming thy wonders in the house of God.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 Let my heart be established in Thy will, O Christ God, Who didst establish the second heaven above the waters, and didst found the earth upon the waters, O Almighty One!
 
 *Troparia:*
@@ -238,7 +238,7 @@ Cry aloud, O David: What is this present feast of her whom thou didst once sing 
 *Glory, and now: Tone and Podoben the same (Гла́съ и҆ подо́бенъ то́йже).*
 The immaculate ewe-lamb and undefiled bridal chamber, the Theotokos Mariam, is most gloriously led with joy into the house of God, whom the angels of God faithfully attend, and all the faithful ever call blessed, and thankfully sing unto her unceasingly with a loud voice: Thou art our glory and salvation, O all-immaculate one!
 
-*Ode 4, [First Canon]. Heirmos:*
+*Ode 4, [First Canon]. Irmos:*
 Perceiving the unsearchable divine counsel of Thine incarnation from the Virgin, O Thou Most High, the Prophet Habakkuk cried: Glory to Thy power, O Lord![^921]
 
 *Troparia:*

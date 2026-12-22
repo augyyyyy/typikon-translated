@@ -5,7 +5,7 @@
 *Theotokion:*
 We have no other help save thee, O Lady; thou art our strength and confirmation; thou art the boast and rejoicing and guardian of the world: fleeing unto thee, we are all saved.
 
-*Ode 9, Tone 8. Heirmos:*[^840]
+*Ode 9, Tone 8. Irmos:*[^840]
 *Thee, the unwedded Mother of the Most High God, Thee, who beyond understanding hast by the Word given birth unto the true God, higher than the most pure powers, with unceasing doxologies we magnify.*
 
 *Troparion:*
@@ -105,7 +105,7 @@ Joy doth Anna pre-betroth unto all today, having brought forth the fruit contrar
 An example of temperance thou wast, having enlightened all with the Divine Spirit; thou didst finish the course of thy good struggle, by thy teaching thou didst enlighten the world, and didst rebuke the minds of the ill-believing, O venerable father Gregory: entreat Christ God to grant us great mercy!
 *Both now, of the Forefeast.*
 
-*At "God is the Lord", the Sunday Troparion twice; Glory, of Gregory; Both now, of the Forefeast. After the Kathismata, the Sunday Sessional Hymns and their Theotokia. Then the Polyeleos, and the Troparia "The Angelic Assembly"; Litany; Hypakoe of the Tone; Hymns of Ascent; the Sunday Prokeimenon and Gospel, and the rest up to the Canon. The Sunday Canon with its Heirmos on 4; of the Theotokos on 2; of the Forefeast on 4; and of the Venerable Gregory on 4. Katavasia: "I will open my mouth". After Ode 3, the Kontakion of the Forefeast and the Ikos; and the Kontakion of Gregory; Glory, his Sessional Hymn; Both now, of the Forefeast. After Ode 6, the Sunday Kontakion and Ikos...*
+*At "God is the Lord", the Sunday Troparion twice; Glory, of Gregory; Both now, of the Forefeast. After the Kathismata, the Sunday Sessional Hymns and their Theotokia. Then the Polyeleos, and the Troparia "The Angelic Assembly"; Litany; Hypakoe of the Tone; Hymns of Ascent; the Sunday Prokeimenon and Gospel, and the rest up to the Canon. The Sunday Canon with its Irmos on 4; of the Theotokos on 2; of the Forefeast on 4; and of the Venerable Gregory on 4. Katavasia: "I will open my mouth". After Ode 3, the Kontakion of the Forefeast and the Ikos; and the Kontakion of Gregory; Glory, his Sessional Hymn; Both now, of the Forefeast. After Ode 6, the Sunday Kontakion and Ikos...*
 
 === LEAF p215 ===
 
@@ -132,10 +132,10 @@ Before conception thou wast sanctified unto God, O pure one, and having been bor
 The temple of God, the most precious bridal chamber, goes forth with bright candles to dwell with rejoicing in the temple of God; and Zechariah rejoices over her, seeing the revelation of the sacred prophets clearly fulfilled, and he makes glad, and sings the forefestal song: Thy going forth proclaims joy, O Virgin Maiden!
 *Glory, Both now, the same.*
 
-*Canon of the Forefeast with its Heirmos on 6; and both Canons of the Saints on 8.*
+*Canon of the Forefeast with its Irmos on 6; and both Canons of the Saints on 8.*
 *Canon of the Forefeast.*
 *Whose acrostic is by the alphabet up to the Seventh Ode; likewise also the Eighth has its own verses; and the Ninth is by Joseph.*
-*Ode 1, Tone 4. Heirmos:*[^852]
+*Ode 1, Tone 4. Irmos:*[^852]
 *I will open my mouth, and it shall be filled with the Spirit, and I will utter a word unto the Queen and Mother; and I will be seen radiantly keeping festival, and rejoicing I will hymn her wonders.*
 
 *Troparion:*
@@ -151,7 +151,7 @@ The godly parents, seeing that thou art to become the Mother of God, bring thee 
 Strengthen, O Lady, the weakness of my heart, and establish that which is shaken by passions, that in faith and love I may bless thee, who art ever-blessed and all-immaculate.
 
 *Another Canon, of the Venerable Gregory, Tone 8. The Work of Joseph.*
-*Ode 1, Tone 8. Heirmos:*[^853]
+*Ode 1, Tone 8. Irmos:*[^853]
 *The wonder-working staff of Moses, striking the sea crosswise and dividing it, once drowned the chariot-driving Pharaoh, while saving Israel, the fugitive traveler on foot, as he sang a hymn unto God.*
 
 *Troparion:*
@@ -171,7 +171,7 @@ With divine desire thou didst wither the desires of the flesh, and for thyself, 
 The heavenly ladder reaching from earth unto the heavens, whereby God the Word descended unto those on earth, O blessed and all-pure one: an ineffable wonder, an incomprehensible sight, save those who flee unto thee!
 
 *Another Canon of Saint Proclus, Tone 4. The Work of Theophanes.*
-*Ode 1, Tone 4. Heirmos:*[^854]
+*Ode 1, Tone 4. Irmos:*[^854]
 *Thy victorious right hand was divinely glorified in strength; for it, O Immortal One, as all-powerful, shattered the adversaries, fashioning a new path through the deep for the Israelites.*
 
 *Troparion:*
@@ -187,7 +187,7 @@ That God came down to earth of old, unconfusedly in the Spirit, Nestorius with d
 With divinely-inspired words thou didst clarify the awesome Incarnation of God the Word from the Virgin, and didst proclaim her to be the Theotokos, following the all-wise dogmas of the apostles.
 
 *Canon of the Forefeast.*
-*Ode 3, Tone 4. Heirmos:*[^856]
+*Ode 3, Tone 4. Irmos:*[^856]
 *O Theotokos, thou living and plentiful fountain, spiritually establish thy singers united in choir, and in thy divine glory vouchsafe them crowns of glory.*
 
 *Troparion:*
@@ -207,7 +207,7 @@ The sun stretched forth its rays, beholding the radiant cloud spread forth...
 God, Who dwelt within thee in His tender compassion, O all-immaculate and pure one, deifies me who was of old stolen away by food through the deceit of the serpent, and in place of corruption He gives back the food of incorruption.
 
 *Canon of the Venerable Gregory.*
-*Ode 3, Tone 8. Heirmos:*[^857]
+*Ode 3, Tone 8. Irmos:*[^857]
 *O Lord, Craftsman of the celestial vault and Builder of the Church: do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind.*
 
 *Troparion:*
@@ -223,7 +223,7 @@ The invisible door, the all-pure Mother of Christ, gave thee wings, O father, wh
 Rejoice, thou who alone gavest birth unto the Lord of the blessed; rejoice, thou who hast mediated life for men; rejoice, overshadowed and uncut mountain, confirmation of the faithful; rejoice, O all-immaculate one!
 
 *Canon of Saint Proclus.*
-*Ode 3, Tone 4. Heirmos:*[^858]
+*Ode 3, Tone 4. Irmos:*[^858]
 *O Thou Who alone knowest the weakness of human nature, and in Thy compassion hast taken form therein: gird me with power from on high, that I may cry aloud unto Thee, O Holy One: O living temple of Thine ineffable glory, O Lover of mankind!*
 
 *Troparion:*
@@ -258,7 +258,7 @@ Having become a divine sacred preacher, thou didst enrich the Church with divine
 Praise, ye virgins! Keep the forefeast, ye mothers! Doxologize, ye peoples! Bless, ye priests, the all-pure Mother of God! For being yet an infant in the flesh, she was of old brought into the temple as the most holy temple of God. Therefore, celebrating a spiritual feast, let us sing unto her as the protectress of the human race.
 
 *Canon of the Forefeast.*
-*Ode 4, Tone 4. Heirmos:*[^863]
+*Ode 4, Tone 4. Irmos:*[^863]
 *Perceiving the unfathomable divine counsel of Thine Incarnation from a Virgin, O Thou Most High, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord!*
 
 *Troparion:*
@@ -278,7 +278,7 @@ The prophetic utterance is fulfilled; for lo, the vine has budded...
 Having found thee alone all-immaculate, the Word and Creator dwelt within thy womb, working our salvation by grace, O Most Pure, according to His ineffable mercy.
 
 *Canon of the Venerable Gregory.*
-*Ode 4, Tone 8. Heirmos:*[^864]
+*Ode 4, Tone 8. Irmos:*[^864]
 *Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who leaving not the bosom of the Father hast visited our poverty; therefore with the Prophet Habakkuk I cry aloud unto Thee: Glory to Thy power, O Lover of mankind!*
 
 *Troparion:*
@@ -294,7 +294,7 @@ With torrents of thy tears, O father Gregory, watered as by divine dew, thou did
 O blessed and all-immaculate Mother of God, heal the wounds of my soul, calm carnal pleasures, enlighten my darkened heart, pacify my mind, and deliver me from all harm and from the assaults of the enemy.
 
 *Canon of Saint Proclus.*
-*Ode 4, Tone 4. Heirmos:*[^865]
+*Ode 4, Tone 4. Irmos:*[^865]
 *Habakkuk, having perceived with prophetic eyes thee as the mountain overshadowed by the grace of God, foreproclaimed that from thee should go forth the Holy One of Israel, for our salvation and renewal.*
 
 *Troparion:*

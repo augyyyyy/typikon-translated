@@ -6,7 +6,7 @@ Lo, the Spirit is about to come down upon earth in tongues of fire, that He may 
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 Having clothed Thyself in human nature from the unwedded Maiden, O Word, for the sake of Thine extreme loving-kindness, Thou hast given her unto us who believe Thee to be God and man as a firm wall and shelter for ever.[^2138]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Enduring peril for their fathers' laws, the blessed youths in Babylon spat upon the senseless decree of the ruler; and united, unconsumed by the fire, they raised a worthy song to the Almighty: Praise the Lord, ye works, and supremely exalt Him unto all ages![^2139]
 
 *Troparion:*  
@@ -22,7 +22,7 @@ I will not leave you orphans, O sons and heirs of My Kingdom; but having ascende
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 Apart from the laws of nature, O Virgin, thou bearest the Lawgiver Who takes away the shadow of the Law and grants the brightness of grace: therefore by the law of sin, O Pure One, deliver me who am now sorely overcome, that I may sing: Praise the Lord, all ye works, and supremely exalt Him unto all ages![^2143]
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Every tongue is at a loss to praise thee according to thy worth, and every mind, even of the world above, is dazed to hymn thee, O Theotokos; yet being good, accept our faith, for thou knowest our divine love: for thou art the intercessor of Christians; thee do we magnify.[^2144]
 
 *Troparion:*  
@@ -183,9 +183,9 @@ Give rest, O our Savior, unto Thy servants with the righteous, and establish the
 O Christ God, Who didst shine forth unto the world from the Virgin, and through her hast revealed sons of light, have mercy on us.[^2179]
 
 *Psalm 50.*  
-*Canon of the patron saint of the monastery, with the heirmos to 6; and the present canon to 8.*  
+*Canon of the patron saint of the monastery, with the irmos to 6; and the present canon to 8.*  
 *Canon, the composition of the Studite, having the acrostic in the Triadica and Theotokia: "Of the unworthy Theodore."*[^2180]  
-*Tone 8. Ode 1. Heirmos:*  
+*Tone 8. Ode 1. Irmos:*  
 Let us send up a song, O ye peoples, unto our marvelous God, Who delivered Israel from bondage, singing a song of victory and crying aloud: Let us sing unto Thee, the only Master![^2181]
 
 *Troparion:*  
@@ -210,7 +210,7 @@ I sing of the three Persons of one essence, self-hypostatic, the unbegotten Fath
 Truly thou hast been shown forth as a Heaven upon earth, greater than the highest heaven, O unwedded Virgin: for from thee the Sun of righteousness hath shone forth in the world, reigning in righteousness.[^2187]
 
 *Katavasia: Let us send up a song...*  
-*Ode 2. Heirmos:*  
+*Ode 2. Irmos:*  
 See, see that I am your God, begotten of the Father before the ages, and conceived in these latter times without a husband from the Virgin, Who have destroyed the sin of forefather Adam, as Lover of mankind.[^2188]
 
 *Troparion:*  
@@ -233,7 +233,7 @@ All-perfect Unity, supersubstantial, tripersonal: unbegotten Father, and only-be
 Ineffable is the wonder of thy birthgiving, O Mother and Virgin: for how dost thou both give birth and yet remainest pure? How dost thou bear a Child, and knowest no experience of man at all? As the Word of God born of me knows, Who was incarnate beyond nature.[^2194]
 
 *Katavasia: See, see...*  
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 O Word of God, Who with Thy hand didst establish the heavens, by the enlightenment of Thine authentic knowledge establish also our hearts that hope in Thee.[^2195]
 
 *Troparion:*  
@@ -263,7 +263,7 @@ O Thou Who for our sake didst endure the Cross and death, and didst put hades to
 *Glory to the Father, and to the Son, and to the Holy Spirit, the same; both now and for ever and unto ages of ages. Amen. Theotokion:*  
 Show forth thy speedy protection and help and mercy upon thy servants, and calm the waves of vain thoughts, O Pure One, and raise up my fallen soul, O Theotokos: for I know, yea, I know, O Virgin, that thou canst do whatsoever thou desirest.[^2201]
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 From the overshadowing mountain, O Word, even the only Theotokos, the Prophet with God-enlightened vision beheld Thee about to become incarnate, and with fear glorified Thy power.[^2202]
 
 *Troparion:*  
@@ -284,7 +284,7 @@ Strange it is that the Godhead is one and three, wholly indivisible in each Pers
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 Direct us, O Virgin, by thy prayers, steering those tossed by the wave of sin unto the havens of salvation, O Mother of God, delivering us from all grievous evils.[^2208]
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 My spirit seeks Thee early at dawn, O God, for the commandments of Thy coming are light: wherewith enlighten our mind, O Master, and guide us into the path of life.[^2209]
 
 *Troparion:*  
@@ -306,7 +306,7 @@ O co-enthroned, unoriginate, tripersonal Unity, possessing unity by division, an
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 Thou hast been shown forth more honorable than the fiery Seraphim, O Pure One, having borne Him Who is inaccessible unto them, Jesus the Savior, Who by incarnation hath deified the composite nature of the earthborn.[^2215]
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Held fast by many sins, receive me, O Lover of mankind, who fall down before Thy tender mercies, as the Prophet, O Lord, and save me.[^2216]
 
 *Troparion:*  
@@ -336,7 +336,7 @@ With the saints give rest, O Christ, unto the souls of Thy servants, where there
 *Ikos:*  
 Thou alone art immortal, Who hast made and fashioned man: for we mortals were fashioned from the earth, and unto the same earth shall we go, as Thou didst command, Who didst fashion me and say unto me: Earth thou art, and unto the earth shalt thou return: whither all we mortals go, making our funeral lamentation the song: Alleluia.[^2225]
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 O Thou Who in the beginning didst lay the foundations of the earth, and by Thy word didst establish the heavens: blessed art Thou unto the ages, O Lord God of our fathers.[^2226]
 
 *Troparion:*  

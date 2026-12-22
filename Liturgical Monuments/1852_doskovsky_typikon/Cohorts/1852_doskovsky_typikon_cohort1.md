@@ -52,7 +52,7 @@ After the Sixth Hour, the Divine Liturgy takes place. But if the Divine Liturgy 
 > 3. **Menaion** (*Минї́а*) or **Anthologion** (*Трїфоло́гїонъ* / Festal Menaion), where the services of the fixed Feasts and celebrated Saints are found, as well as the Common Services to Saints (*Ѡ́бщая Минї́а*, *Ѡ҆бщи́нникъ* / General Menaion);  
 > 4. **Lenten Triodion** (*Трїѡ́дь по́стная*), beginning from the Sunday of the Publican and the Pharisee; and **Flowery Triodion** (*Трїѡ́дь цвѣ́тная* / Pentecostarion), used from Saturday before Palm Sunday; wherein are set the services for the movable Feasts;  
 > 5. **Psalter** (*Псалти́рь*), divided into 20 Kathismata or sections, and containing at the end the Canticles read in Lent and the Megalynaria;  
-> 6. **Heirmologion** (*І҆рмоло́гїонъ*);  
+> 6. **Irmologion** (*І҆рмоло́гїонъ*);  
 > 7. **Liturgikon** (*Литургіко́нъ* / *Служе́бникъ*), the **Apostolos** (*А҆по́столъ*), and the **Gospel Book** (*Єѵ́а́ггелїе*).
 
 ---
@@ -173,7 +173,7 @@ At the conclusion of the stichera with **"Glory... Now and forever, and unto the
 The Priest exclaims: **"Wisdom! Stand upright!"** (*Премудрость, прости*).  
 The Choir: **"Gladsome Light"** (*Свѣте тихій*).  
 The Priest: **"Let us attend. Peace be unto all. Wisdom! Let us attend!"**  
-The Choir: The Daily Prokimenon.  
+The Choir: The Daily Prokeimenon.  
 After this: **"Vouchsafe, O Lord, in this evening..."** (*Сподоби Господи въ вечеръ сей*).  
 The Litany is not chanted, but immediately we chant the Stichera on the Aposticha (*стїхи́ры на стїхо́внахъ*).  
 Then: **"Now lettest Thou"** (*Нынѣ отпущаеши*).  
@@ -262,11 +262,11 @@ The Priest, having bowed before the Holy Doors and kissed them, enters into the 
 At the conclusion of **"Gladsome Light,"** the Deacon says: **"Let us attend."**  
 The Priest: **"Peace be unto all."**  
 And again the Deacon: **"Wisdom! Let us attend!"**  
-And the Prokimenon is chanted, and its verses are read.
+And the Prokeimenon is chanted, and its verses are read.
 
-The Priest, having turned toward the west with folded hands, stands awaiting the completion of the Prokimenon; then he bows before the Holy Table and stands thus, looking toward the east.
+The Priest, having turned toward the west with folded hands, stands awaiting the completion of the Prokeimenon; then he bows before the Holy Table and stands thus, looking toward the east.
 
-If there are Old Testament Readings (Paroemias), after the Prokimenon the Deacon says (if there is none, the Priest himself): **"Wisdom!"**  
+If there are Old Testament Readings (Paroemias), after the Prokeimenon the Deacon says (if there is none, the Priest himself): **"Wisdom!"**  
 The Reader says whence they are taken, namely: **"The Reading from Genesis"** [or **Proverbs**, or the **Catholic Epistle of [Name]**].  
 And again the Deacon: **"Let us attend."**
 

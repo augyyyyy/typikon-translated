@@ -6,7 +6,7 @@
 
 [^1016]: Standard Matins Paschal rubric prescribing the chanting of the hymn "Having beheld the Resurrection of Christ" (*Воскресе́нїе Хрїсто́во ви́дѣвше*) followed by Psalm 50 [LXX 50 / MT 51]. Physical Leaf p421 (printed fol. 415r).
 
-[^1017]: Matins Canon distribution rubric: Canon of the Samaritan Woman chanted with its Heirmoi to 8, and the Canon of the Menaion of the day to 4. Physical Leaf p421 (printed fol. 415r).
+[^1017]: Matins Canon distribution rubric: Canon of the Samaritan Woman chanted with its Irmoi to 8, and the Canon of the Menaion of the day to 4. Physical Leaf p421 (printed fol. 415r).
 
 [^1018]: Matins hymnographic rubric prescribing the Kontakion and Ikos of the Samaritan Woman (from Ode 6) and the Exapostilarion of the Samaritan Woman following Ode 9. Physical Leaf p421 (printed fol. 415r).
 
@@ -32,7 +32,7 @@
 
 [^1029]: Matins Three-Ode Canon (Triodion) for Thursday of the Samaritan Woman, attributed to St. Joseph the Hymnographer. Physical Leaf p422 (printed fol. 416v). The rubric identifies the alphabetic acrostic in Greek: *ᾨδὴ Θεῷ πρέπει* ("A song befits God"), transcribed in Slavonic characters as Ѽдѣ̀ Ѳеѡ̀ прѣ́пеі, сі́есть: Пѣ́снь Бг҃ꙋ подоба́етъ.
 
-[^1030]: Thursday Triodion, Tone 4, Ode 4: Heirmos (*Любвѐ ра́ди Ще́дре твоегѡ̀ ѡ҆́браза*). Physical Leaf p422 (printed fol. 416v). Based on Habakkuk 3:2–19, celebrating Christ standing upon the Cross out of love for His image (mankind), whereby the heathen nations melted with awe.
+[^1030]: Thursday Triodion, Tone 4, Ode 4: Irmos (*Любвѐ ра́ди Ще́дре твоегѡ̀ ѡ҆́браза*). Physical Leaf p422 (printed fol. 416v). Based on Habakkuk 3:2–19, celebrating Christ standing upon the Cross out of love for His image (mankind), whereby the heathen nations melted with awe.
 
 [^1031]: Thursday Triodion, Ode 4: first troparion, bearing Greek acrostic initial Ὠ (Ѡ). Physical Leaf p422 (printed fol. 416v). The cosmic trembling of the earth, mountains, and hills upon witnessing the voluntary crucifixion of the Long-suffering Lord.
 
@@ -42,7 +42,7 @@
 
 [^1034]: Thursday Triodion, Ode 4: Theotokion (preceded by *Both now*), bearing Greek acrostic initial Θ (Ѳ), completing the word ᾨδὴ Θ-. Physical Leaf p422 (printed fol. 416v). Commemorating the Mother of God rejoicing with the Apostles upon beholding her Son arisen from the tomb.
 
-[^1035]: Thursday Triodion, Tone 4, Ode 8: Heirmos (*Всѧ̑ дѣла̀ Бж҃їѧ, и҆ всѧ̀ тва́рь, бл҃гослови́те Гдⷭ҇а*). Physical Leaf p423 (printed fol. 417r). Derived from the Song of the Three Holy Children (Daniel 3:57–88 [LXX]), summoning all creation to bless the Lord Who brought radiant light and eternal life unto the world from the earth.
+[^1035]: Thursday Triodion, Tone 4, Ode 8: Irmos (*Всѧ̑ дѣла̀ Бж҃їѧ, и҆ всѧ̀ тва́рь, бл҃гослови́те Гдⷭ҇а*). Physical Leaf p423 (printed fol. 417r). Derived from the Song of the Three Holy Children (Daniel 3:57–88 [LXX]), summoning all creation to bless the Lord Who brought radiant light and eternal life unto the world from the earth.
 
 [^1036]: Thursday Triodion, Ode 8: first troparion, bearing Greek acrostic initial ε (Є). Physical Leaf p423 (printed fol. 417r). The confession of the wise thief upon the cross, beholding the divine power and dread dispensation of the Master (Lk 23:42).
 
@@ -52,7 +52,7 @@
 
 [^1039]: Thursday Triodion, Ode 8: Theotokion (preceded by *Both now*), bearing Greek acrostic initial ρ (Р), completing -εῷ πρ-. Physical Leaf p423 (printed fol. 417r). Supplication unto the all-pure Virgin for deliverance from Gehenna and eternal condemnation, directing the soul unto the serene haven of life.
 
-[^1040]: Thursday Triodion, Tone 4, Ode 9: Heirmos (*Ка́мень нерꙋкосѣ́чный ѿ несѣко́мыѧ горы̀*). Physical Leaf p423 (printed fol. 417r). Typological interpretation of Daniel 2:34, 45, celebrating the virginal conception of Christ the cornerstone Who unified heavenly and earthly natures.
+[^1040]: Thursday Triodion, Tone 4, Ode 9: Irmos (*Ка́мень нерꙋкосѣ́чный ѿ несѣко́мыѧ горы̀*). Physical Leaf p423 (printed fol. 417r). Typological interpretation of Daniel 2:34, 45, celebrating the virginal conception of Christ the cornerstone Who unified heavenly and earthly natures.
 
 [^1041]: Thursday Triodion, Ode 9: first troparion, bearing Greek acrostic initial έ (Є). Physical Leaf p423 (printed fol. 417r). Christ stretching forth His holy hands upon the Cross to heal the destructive wound caused by Adam's outstretched hand unto the forbidden tree (Gen 3:6).
 
@@ -100,7 +100,7 @@
 
 [^1063]: Standard Matins Paschal rubric prescribing the hymn "Having beheld the Resurrection of Christ" (*Воскресе́нїе Хрїсто́во ви́дѣвше*) and Psalm 50 [LXX 50 / MT 51]. Physical Leaf p425 (printed fol. 419r).
 
-[^1064]: Canon distribution rubric for Friday Matins: Canon of the Samaritan Woman with its Heirmos to 8, and the Canon of the Menaion to 4. Physical Leaf p425 (printed fol. 419r).
+[^1064]: Canon distribution rubric for Friday Matins: Canon of the Samaritan Woman with its Irmos to 8, and the Canon of the Menaion to 4. Physical Leaf p425 (printed fol. 419r).
 
 [^1065]: Friday Matins, Stichera at the Praises, Tone 4 (Octoechos), chanted twice. Physical Leaf p426 (printed fol. 420v). Celebrating the Holy Cross as the divine banner given unto them that fear God (Ps 59:6 [LXX 59:6 / MT 60:4]), overthrowing the powers of darkness and restoring man unto ancient blessedness.
 
@@ -124,7 +124,7 @@
 
 [^1075]: Matins Three-Ode Canon (Triodion) for Friday of the Samaritan Woman, attributed to St. Joseph the Hymnographer. Physical Leaf p427 (printed fol. 421r). The heading identifies the Greek acrostic *Δόξα τῷ Θεῷ ἀμήν* ("Glory to God, Amen"), rendered in Slavonic transliteration as До́ѯа тѡ̀ Ѳеѡ̀ а҆ми́н, сі́есть: Сла́ва Бг҃ꙋ, а҆ми́нь.
 
-[^1076]: Friday Triodion, Tone 4, Ode 5: Heirmos (*Оу҆жасо́шасѧ всѧ́чєскаѧ ѡ҆ Бж҃ественнѣй сла́вѣ твое́й*). Physical Leaf p427 (printed fol. 421r). Isaiah 26:9, praising the wonder of the Virgin's womb containing the transcendent God and giving birth to the timeless Son.
+[^1076]: Friday Triodion, Tone 4, Ode 5: Irmos (*Оу҆жасо́шасѧ всѧ́чєскаѧ ѡ҆ Бж҃ественнѣй сла́вѣ твое́й*). Physical Leaf p427 (printed fol. 421r). Isaiah 26:9, praising the wonder of the Virgin's womb containing the transcendent God and giving birth to the timeless Son.
 
 [^1077]: Friday Triodion, Ode 5: first troparion, bearing Greek acrostic initial Δ (Д). Physical Leaf p427 (printed fol. 421r). Christ bound and nailed unto the Wood of the Cross to untie humanity from the shackles of sin and fasten souls unto His love.
 
@@ -134,7 +134,7 @@
 
 [^1080]: Friday Triodion, Ode 5: Theotokion (preceded by *Both now*), bearing Greek acrostic initial α (А), completing Δόξα (ДОѮА). Physical Leaf p427 (printed fol. 421r). The Mother of God beholding the risen Lord emerging from the tomb radiant as a bridegroom from his bridal chamber.
 
-[^1081]: Friday Triodion, Tone 4, Ode 8: Heirmos (*Ѻ҆́троки бл҃гочести́выѧ въ пещѝ*). Physical Leaf p427 (printed fol. 421r). Typology of the Three Youths in the Babylonian furnace (Dan 3), prefiguring the virginal birth and awakening the universe to praise the Lord.
+[^1081]: Friday Triodion, Tone 4, Ode 8: Irmos (*Ѻ҆́троки бл҃гочести́выѧ въ пещѝ*). Physical Leaf p427 (printed fol. 421r). Typology of the Three Youths in the Babylonian furnace (Dan 3), prefiguring the virginal birth and awakening the universe to praise the Lord.
 
 [^1082]: Friday Triodion, Ode 8: first troparion, bearing Greek acrostic initial τ (Т). Physical Leaf p427 (printed fol. 421r). Christ rebuilding human nature fallen in Adam by stretching out His hands upon the Tree and submitting to the piercing of His side.
 
@@ -146,7 +146,7 @@
 
 [^1086]: Friday Triodion, Ode 8: Theotokion (preceded by *Both now*), bearing Greek acrostic initial ῷ (Ѡ), completing τῷ Θεῷ (ТѠ ѲЄѠ). Physical Leaf p428 (printed fol. 422v). The Mother of God rejoicing in the Resurrection of Christ, Who arose leaving the sepulchral seals intact just as He preserved her virginity in childbirth.
 
-[^1087]: Friday Triodion, Tone 4, Ode 9: Heirmos (*Всѧ́къ земноро́дный да взыгра́етсѧ Дх҃омъ просвѣща́емь*). Physical Leaf p428 (printed fol. 422v). Universal festal summons for mortal men and bodiless angelic intellects to join in glorifying the all-holy Mother of God.
+[^1087]: Friday Triodion, Tone 4, Ode 9: Irmos (*Всѧ́къ земноро́дный да взыгра́етсѧ Дх҃омъ просвѣща́емь*). Physical Leaf p428 (printed fol. 422v). Universal festal summons for mortal men and bodiless angelic intellects to join in glorifying the all-holy Mother of God.
 
 [^1088]: Friday Triodion, Ode 9: first troparion, bearing Greek acrostic initial ἀ (А). Physical Leaf p428 (printed fol. 422v). Christ voluntarily ascending the height of the Cross to raise humanity from the pit of destruction, and entering the tomb to awaken the dead.
 

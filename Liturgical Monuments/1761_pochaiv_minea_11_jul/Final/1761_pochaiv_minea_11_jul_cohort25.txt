@@ -16,7 +16,7 @@ Thy lamb Christina, O Jesus, cries with a great voice: Thee, my Bridegroom, do I
 *Whose acrostic is: "I sing of thee, the maiden named after Christ."*[^535]
 *A composition of Joseph. Tone 8.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having traversed the water as dry land, and having escaped from the evil of Egypt, the Israelite cried aloud: Let us sing unto our Redeemer and God!
 
 *Troparion:*
@@ -32,7 +32,7 @@ Purity didst thou desire, that thou mightest behold the comely beauty of the Bri
 *Theotokion:*
 Thou didst conceive beyond understanding, O pure Mother, the Father's Word hypostatically united unto flesh from thee; Whom Christina having desired, she gained the glory of martyrdom.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou art the confirmation of those who run unto Thee, O Lord; Thou art the light of the darkened, and my spirit doth sing of Thee.
 
 *Troparion:*
@@ -56,7 +56,7 @@ O unwedded pure Virgin Birthgiver of God, sole mediatress and protection of the 
 *Stavrotheotokion:*
 Beholding Thee, O Christ, stretched out dead upon the Cross, the all-immaculate Mother cried aloud: O my Son, co-unoriginate with the Father and the Spirit, what is this Thine ineffable dispensation, whereby Thou hast saved the creation of Thy most pure hands, O Merciful One?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy divinity.
 
 *Troparion:*
@@ -72,7 +72,7 @@ I have cleaved unto Thee, being wounded by desire for Thy love; show me victorio
 *Theotokion:*
 Among the prophets, the glorious Isaiah of old named thee a rod that bears the flower, even the Lord, O Virgin Mother, Ever-Virgin Birthgiver of God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Rising early from the night we cry unto Thee, O Lord, save us; for Thou art our God, and we know no other beside Thee.
 
 *Troparion:*
@@ -87,7 +87,7 @@ Thou wast caught up to the heights, having flown up like a turtledove on the win
 *Theotokion:*
 Bring me to life, who am dead through sin, O Virgin Mother who didst give birth unto the immortal Life.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will pour out my prayer unto the Lord, and unto Him will I proclaim my sorrows; for my soul is filled with evils, and my life hath drawn nigh unto Hades, and like Jonah I pray: Lead me up from corruption, O God!
 
 *Troparion:*
@@ -111,7 +111,7 @@ Having piously depicted the Holy Trinity, O honorable virgin martyr...[^537]
 === LEAF p244 ===
 ...O virgin martyr, thou didst show unto those then darkened by the gloom of cruel wrath, how thy radiance enlightens the faithful. And thou didst escape from the tormentor's hand, like a second Thecla escaping from the lawless,[^538] and didst pass through the midst of the snares. Therefore, singing in truth, we honor thy departure, giving thanks unto the one God Who for thy sake hath granted divine healing unto both souls and bodies.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Hebrew children in the furnace boldly trod upon the flame, and turned the fire into dew, crying: Blessed art Thou, O Lord God, unto ages!
 
 *Troparion:*
@@ -126,7 +126,7 @@ With the torrents of thy blood thou didst dry up the streams of idol-madness; an
 *Theotokion:*
 Transcending the laws of nature, O Virgin, by thy divine conception thou didst beyond nature give birth unto God, crying: Blessed art Thou, O Lord God, unto ages!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Sevenfold did the Chaldean tormentor furiously kindle the furnace for the godly; but seeing them saved by a greater power, he cried unto the Creator and Redeemer: Ye children, bless; ye priests, praise; ye people, supreme exalt Him unto all ages!
 
 *Troparion:*
@@ -144,7 +144,7 @@ Ye children, bless; ye priests, praise; ye people, supreme exalt Him unto all ag
 *Theotokion:*
 O firm helper of the faithful, Ever-Virgin, deliver me from the delusion of the subtle dragon who cruelly fights against me and strives to bring me low; for thou art an unerring guide unto those who trust in thee, who cry unceasingly: Ye children, bless; ye priests, praise; ye people, supreme exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Truly we confess thee to be the Birthgiver of God, who through thee have been saved, O pure Virgin, magnifying thee with the bodiless choirs.
 
 *Troparion:*

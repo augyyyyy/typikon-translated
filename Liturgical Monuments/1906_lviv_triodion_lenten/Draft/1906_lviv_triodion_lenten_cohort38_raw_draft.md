@@ -58,7 +58,7 @@ Unto the unoriginate One, and unto the begetting and proceeding: I worship the F
 *Both now... Theotokion:*  
 We worship Thy supernatural childbearing, not dividing according to nature the glory of Thy Child, O Birth-giver of God; for He Who is one in Person is confessed in two natures.
 
-*Ode 7. Heirmos:*[^1091]  
+*Ode 7. Irmos:*[^1091]  
 We have sinned, we have transgressed, we have done unrighteously before Thee, neither have we kept nor done as Thou hast commanded us; but deliver us not up to the end, O God of the fathers.
 
 *Troparia:*  
@@ -131,7 +131,7 @@ O simple, undivided Trinity, consubstantial and of one nature, Lights and Light,
 *Both now... Theotokion:*  
 We hymn thee, we bless thee, we worship thee, O Birth-giver of God, for of the inseparable Trinity thou hast brought forth the one Christ God, and hast opened the heavenly realms unto us who are on earth.
 
-*Triodion. Tone 8. Ode 8. Heirmos:*[^1097]  
+*Triodion. Tone 8. Ode 8. Irmos:*[^1097]  
 The beginningless King of glory, before Whom the heavenly hosts tremble: praise Him, O priests, and highly exalt Him, O people, unto all ages!
 
 *Troparia:*  
@@ -144,7 +144,7 @@ Shatter the idols of passion in my soul, O consecrated temples, apostles of the 
 *Theotokion:*  
 Thou didst contain Him Who is uncontainable by nature; thou didst bear Him Who bears all things; thou didst nurse, O pure Virgin, Him Who feeds creation: Christ the Giver of life.
 
-*Another Triodion. Heirmos the same:*[^1098]  
+*Another Triodion. Irmos the same:*[^1098]  
 Having built the whole Church through the master-craftsmanship of the Spirit, O apostles of Christ, bless Christ within her unto the ages!
 
 Having sounded the trumpet of teachings, the apostles cast down all idolatrous deception, highly exalting Christ unto all ages!
@@ -161,7 +161,7 @@ O thrice-radiant, all-bright Godhead, nature of one glory and one throne: O Fath
 *Both now... Theotokion:*  
 As an honorable and most exalted throne let us hymn the Mother of God unceasingly, O people, who alone after childbearing remains Mother and Virgin.
 
-*Great Canon. Ode 8. Heirmos:*[^1099]  
+*Great Canon. Ode 8. Irmos:*[^1099]  
 Him Whom the heavenly hosts glorify, and before Whom the Cherubim and Seraphim tremble, let every breath and creature praise, bless, and highly exalt unto all ages!
 
 *Troparia:*  
@@ -232,9 +232,9 @@ O Beginningless Father, co-beginningless Son, O good Comforter, upright Spirit: 
 As from the dipping of purple dye, O All-Pure One, the spiritual purple robe of Emmanuel, His flesh, was woven within thy womb; therefore we honor thee as truly the Mother of God!
 
 *We praise, bless, and worship the Lord, singing and highly exalting Him unto all ages.*  
-*And again the Heirmos.*
+*And again the Irmos.*
 
-*Triodion. Tone 8. Ode 9. Heirmos:*[^1104]  
+*Triodion. Tone 8. Ode 9. Irmos:*[^1104]  
 Thee we confess to be truly the Mother of God, who through thee have been saved, O pure Virgin, with the bodiless choirs magnifying thee.
 
 *Troparia:*  
@@ -252,7 +252,7 @@ As salt of delicious teachings, dry up the rottenness of my mind, and drive away
 *Theotokion:*  
 As thou hast given birth unto Joy, grant me weeping, whereby I may be able to find divine consolation, O Lady, on the coming day!
 
-*Another Triodion. Heirmos: Thee, mediatress of heaven and earth:*[^1105]  
+*Another Triodion. Irmos: Thee, mediatress of heaven and earth:*[^1105]  
 Thee, glorious apostolic assembly, we magnify with hymns; for ye have appeared unto the universe as bright luminaries, driving away deception!
 
 Having caught rational fish with your net of the Gospel, ye ever offer these as food unto Christ, O blessed apostles!
@@ -265,7 +265,7 @@ Thee, three-hypostatic Unity—Father, Son, with the Spirit—one consubstantial
 *Both now... Theotokion:*  
 Thee, who didst bear a child and remain a virgin, all generations call blessed, for through thee we have been delivered from the curse; for thou hast given birth unto the Lord, our Joy!
 
-*Great Canon. Ode 9. Heirmos:*[^1106]  
+*Great Canon. Ode 9. Irmos:*[^1106]  
 The childbearing of a seedless conception is ineffable, the incorrupt fruit of a husbandless Mother; for the birth of God renovates natures; therefore all generations orthodoxly magnify thee as the Bride of God and Mother.
 
 *Troparia:*  

@@ -395,18 +395,18 @@ For the Trinity is a monad in essence, but not in persons.[^20]
 *Verse: The words of the Lord are pure words.*
 *Let every breath praise the Lord.*
 *Morning Gospel. Having beheld the Resurrection of Christ... Psalm 50.*
-*Canons: Resurrectional to 4; Cross-Resurrectional to 2; Theotokion to 2; of the Menaion to 4. Or if it be a celebrated saint, to 6. Resurrectional Canon, Ode 1, Tone 1: Heirmos:*
+*Canons: Resurrectional to 4; Cross-Resurrectional to 2; Theotokion to 2; of the Menaion to 4. Or if it be a celebrated saint, to 6. Resurrectional Canon, Ode 1, Tone 1: Irmos:*
 *Thy victorious right hand hath been glorified in strength in a manner befitting God; for, O Immortal One, as almighty it gloriously shattered the adversaries upon the Cross, forging a new path for Israel through the deep.*
-*Ode 3: Heirmos:*
+*Ode 3: Irmos:*
 *Thou Who alone knowest the weakness of human nature, and didst compassionately take form therein:*
 
 **Column B**
 *gird us with power from on high, that we may cry unto Thee: Holy is the living temple of Thine immaculate glory, O Lover of mankind!*
-*Ode 4: Heirmos:*
+*Ode 4: Irmos:*
 *Habakkuk, having perceived with prophetic eyes thee as the mountain overshadowed by the grace of God, foreproclaimed that the Holy One of Israel would come forth from thee for our salvation and renewal.*
-*Ode 5: Heirmos:*
+*Ode 5: Irmos:*
 *O Thou Who didst enlighten the ends of the world with the radiance of Thy coming, O Christ, and didst make them bright by Thy Cross: enlighten with the light of Thy divine knowledge the hearts of those who praise Thee in Orthodox faith.*
-*Ode 6: Heirmos:*
+*Ode 6: Irmos:*
 *The lowest abyss hath compassed us about, and there is none to deliver; and we were accounted as sheep for the slaughter: save Thy people, O our God!*
 
 **[Right Page — Folio 4r (Manuscript replacement: Sunday Matins)]**
@@ -418,8 +418,8 @@ Let us sing of Him Who arose on the third day as the almighty God, Who broke dow
 
 **Column B**
 and Hades groans, and death laments, and the world rejoices, and all rejoice together with him in the Resurrection of Christ: for Thou, O Christ, grantest Resurrection unto all!
-*Ode 7: Heirmos:*
+*Ode 7: Irmos:*
 *Thee, O Mother of God, we faithful perceive as the spiritual furnace: for as the highly exalted One saved the three children, so hath the praised and all-glorious God of our fathers wholly renewed the world in thy womb.*
-*Ode 8: Heirmos:*
+*Ode 8: Irmos:*
 *In the furnace the children of Israel, as in a crucible, burning with the beauty of piety purer than gold, said: Bless the Lord, all ye works of the Lord; sing praise and exalt Him supremely unto all ages!*
-*Ode 9: Heirmos:*
+*Ode 9: Irmos:*

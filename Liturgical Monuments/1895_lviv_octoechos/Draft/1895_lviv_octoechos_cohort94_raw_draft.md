@@ -1,5 +1,5 @@
 === LEAF p931 ===
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Thou Who in the beginning didst establish the heavens by understanding, and didst found the earth upon the waters: establish me, O Christ, upon the rock of the Church; for there is none holy save Thee, O only Lover of mankind.
 
 *Troparion 1:*  
@@ -18,7 +18,7 @@ Looking with understanding and sober thought unto the things to come, the glorio
 Beholding the Lamb unjustly lifted up upon the Tree, the much-hymned Ewe-Lamb cried aloud, weeping, shedding maternal tears, and praising His longsuffering, she glorified Him.
 
 *Another Canon, to the Most Holy Theotokos.*  
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Thou art the confirmation of them that flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.
 
 *Troparion 1:*  
@@ -33,7 +33,7 @@ O only All-Immaculate, deliver us from every blemish, from assailants of temptat
 *Troparion 4:*  
 Make haste to visit him that is sick, O All-Pure: and deliver me from grievous wounds and every affliction.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 Thou art my strength, O Lord, Thou art also my power; Thou art my God, Thou art my rejoicing, Who hast not left the bosom of the Father, yet hast visited our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind.
 
 === LEAF p932 ===
@@ -52,7 +52,7 @@ Ye endured the severing of all limbs, O Martyrs: the uprooting of teeth and nail
 *Stavrotheotokion:*  
 Seeing her young Bull lifted up upon the Tree, the spotless Heifer cried aloud with exclamation: O Child! How did the assembly of the lawless not pity Thee at all, Who didst show pity unto them, but by deceitful consideration purposed unjustly to deliver Thee unto death?
 
-*Canon to the Theotokos. Ode 4. Heirmos:*  
+*Canon to the Theotokos. Ode 4. Irmos:*  
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.
 
 *Troparion 1:*  
@@ -67,7 +67,7 @@ O sacred vessel of virginity, and dwelling-place of Him Who is uncontainable by 
 *Troparion 4:*  
 O All-Holy Bride of God, Sovereign Lady of the world: save me, delivering me from perils, and driving away the turmoil of passions.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Why hast Thou cast me away from Thy face, O unwaning Light, and strange...
 
 === LEAF p933 ===
@@ -88,7 +88,7 @@ Having estranged yourselves from earthly things, ye inherited unseen things, tak
 *Stavrotheotokion:*  
 A strange vision do I behold! cried the All-Hymned, how Thou Who shakest the whole earth by Thy glance, being exalted upon the Tree, hast fallen asleep, desiring to awaken them that sleep from the ages? I bow down, O Son, before Thy longsuffering.
 
-*Canon to the Theotokos. Ode 5. Heirmos:*  
+*Canon to the Theotokos. Ode 5. Irmos:*  
 Rising early from the night we cry unto Thee: Lord, save us; for Thou art our God, besides Thee we know no other.
 
 *Troparion 1:*  
@@ -103,7 +103,7 @@ A wall and might of the faithful art thou, O All-Holy, saving them from temptati
 *Troparion 4:*  
 Heal my ailing soul, O thou that didst bear the Salvation of all, and Him that takes away infirmities, O pure Sovereign Lady.
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 The abyss of sins and the storm of transgressions trouble me, and drag me into the deep of grievous despair; but stretch forth Thy strong hand unto me as unto Peter, O Pilot, and save me.
 
 *Troparion 1:*  
@@ -124,7 +124,7 @@ Revealed as sheep of the true Shepherd, O passion-bearers, ye remained uninjured
 *Stavrotheotokion:*  
 I bare Thee as the Lord of life, and fair with beauty beyond the sons of men, cried the Virgin; and how dost Thou die now, O Son, having no beauty in Thy crucifixion, Who didst adorn all things by Thy beckoning?
 
-*Canon to the Theotokos. Ode 6. Heirmos:*  
+*Canon to the Theotokos. Ode 6. Irmos:*  
 Cleanse me, O Savior! for many are my iniquities, and lead me up from the depth of evils, I pray; for unto Thee have I cried, and give ear unto me, O God of my salvation.
 
 *Troparion 1:*  
@@ -139,7 +139,7 @@ The abyss of sins and waves of despair tempest my mind: have compassion, O Sover
 *Troparion 4:*  
 Thee as protectress and wall have all we faithful acquired; who in the depth of evils, and turmoils, and afflictions ever are in peril, O Theotokos, only refuge of the faithful.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The condescension of God made the fire ashamed in Babylon of old; therefore the Children in the furnace, dancing with joyful foot as in a meadow, sang: Blessed art Thou, O God of our fathers.
 
 === LEAF p935 ===
@@ -158,7 +158,7 @@ Sanctified in holy splendors, ye took up your abode, sending forth both sanctifi
 *Stavrotheotokion:*  
 O unwaning Sun, how hast Thou set, being crucified upon the Tree? the Virgin cried unto Thee, O Word; and seeing it, the sun stayed its course, unable to shine while Thou wast suffering, O Master. I hymn Thy guilelessness, O Son.
 
-*Canon to the Theotokos. Ode 7. Heirmos:*  
+*Canon to the Theotokos. Ode 7. Irmos:*  
 The Hebrew Children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages.
 
 *Troparion 1:*  
@@ -174,7 +174,7 @@ By willful disposition I sin, and am enslaved by unseemly habits; now unto thy c
 Quench the flame of my passions, and calm the storm of my heart, O pure Mother of God. Deliver me, O All-Pure, from the torment of demons and from everlasting fire.
 
 === LEAF p936 ===
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Sevenfold did the Chaldean tormentor furiously heat the furnace for the godly; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages.
 
 *Troparion 1:*  
@@ -192,7 +192,7 @@ O crown-bearing Martyrs, companions of the Angels, who have trampled down the bo
 *Stavrotheotokion:*  
 Painfully groaning, she cried aloud maternally, and unable to endure the inward turmoil, she looked upon the Cross toward Him that was born from her womb, crying: What is this vision, O Child? How dost Thou suffer, Who art impassible by nature, desiring by all means to free the human race from passions?
 
-*Canon to the Theotokos. Ode 8. Heirmos:*  
+*Canon to the Theotokos. Ode 8. Irmos:*  
 The King of heaven, Whom the angelic hosts hymn: praise and supremely exalt Him unto all ages.
 
 *Troparion 1:*  
@@ -209,7 +209,7 @@ My transgressions have multiplied greatly, O Theotokos: give me now a helping ha
 Enlighten the eyes of my heart, O All-Pure, I pray, which are blinded by the blackness of sin, and make them receptive of divine brightness, that for thy sake I may appear pure before thy Son.
 
 *My soul doth magnify the Lord:*  
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Heaven was struck with awe at this, and the ends of the earth were amazed, that God hath appeared in the flesh unto men, and thy womb became more spacious than the heavens. Therefore the ranks of Angels and of men magnify thee, O Theotokos.
 
 *Troparion 1:*  
@@ -230,7 +230,7 @@ Having escaped maternal pangs at the time of Thy birth, O Longsuffering One: now
 === LEAF p938 ===
 ...of soul am I filled! cried the All-Pure Lady; whom worthily we magnify.
 
-*Canon to the Theotokos. Ode 9. Heirmos:*  
+*Canon to the Theotokos. Ode 9. Irmos:*  
 Every ear was struck with awe at the ineffable condescension of God, how the Most High voluntarily descended even unto the flesh, from a virginal womb, having become man; therefore, O all-pure Theotokos, we the faithful magnify thee.
 
 *Troparion 1:*  

@@ -11,7 +11,7 @@
 
 *Glory... Both now: Stavrotheotokion:* God hath sanctified Thy womb, O holy and pure one, and made His abode therein; and being lifted up upon the Cross, He co-elevated creation with Himself.
 
-*Canon to the Theotokos. The Heirmos the same:*
+*Canon to the Theotokos. The Irmos the same:*
 
 *Troparion 1:* Having loved thy God-befitting, comely, most sweet, and good beauty, O Lady, the Master took up His abode in thee, O Virgin.
 
@@ -21,7 +21,7 @@
 
 *Troparion 4:* A temple of the All-seeing and Almighty One hast Thou been shown to be; for finding Thy womb more honorable than the heavens, He took up His dwelling therein, O all-pure Theotokos.
 
-*Ode 6. Heirmos:* Jonah cried out from the belly of Hades: Lead my life up from corruption! And we cry aloud unto Thee: O almighty Savior, have mercy upon us!
+*Ode 6. Irmos:* Jonah cried out from the belly of Hades: Lead my life up from corruption! And we cry aloud unto Thee: O almighty Savior, have mercy upon us!
 
 *Troparion 1:* Having appeared by reason of the tender compassion of Thy mercy, O Physician of the diseased, Thou didst heal ailing human nature by Thy Cross and Passion.
 
@@ -36,7 +36,7 @@
 
 *Glory... Both now: Stavrotheotokion:* Thou dost hymn in song Him Who was incarnate of Thee, and dost weep, beholding Him lifted up upon the Cross, O holy and all-immaculate Virgin Mother.
 
-*Canon to the Theotokos. The Heirmos the same:*
+*Canon to the Theotokos. The Irmos the same:*
 
 *Troparion 1:* In God-manly manner, thou didst bear Him Who dwelt among mankind, O Theotokos Virgin, the only Benefactor, Who grants unto men their very being.
 
@@ -46,7 +46,7 @@
 
 *Troparion 4:* Though filled with angelic tongues, they cannot proclaim thy praises, O pure one. Yet we now, having received it as servants, offer Gabriel's "Rejoice!"
 
-*Ode 7. Heirmos:* The children of old showed the fiery furnace to be dew-dropping, hymning the one God and saying: The highly exalted and most glorious God of our fathers.
+*Ode 7. Irmos:* The children of old showed the fiery furnace to be dew-dropping, hymning the one God and saying: The highly exalted and most glorious God of our fathers.
 
 *Troparion 1:* Lightening the burden of my lawlessness, Thou wast lifted up upon the Cross in the midst of the lawless, O most good Jesus: the highly exalted and most good God of our fathers.
 
@@ -59,7 +59,7 @@
 === LEAF p843 ===
 *Glory... Both now: Stavrotheotokion:* The all-holy one, beholding the all-holy Word Who shone forth from her lifted up upon the holy Cross and sanctifying those upon earth, wept aloud.
 
-*Canon to the Theotokos. The Heirmos the same:*
+*Canon to the Theotokos. The Irmos the same:*
 
 *Troparion 1:* Thy Child indeed saved those in the fiery furnace of old; and now save us, O all-immaculate one, who cry aloud unto His coming which is beyond word: Blessed art Thou, O God of our fathers.
 
@@ -69,7 +69,7 @@
 
 *Troparion 4:* Having had mercy through thee upon Adam who was condemned and held fast by death, O all-pure one, the second Adam called him, who cried: Blessed art thou Who wast born and hast renewed me.
 
-*Ode 8. Heirmos:* The only unoriginate King of glory, Whom the heavenly hosts bless and the angelic ranks tremble before: praise Him, ye priests; ye people, supremely exalt Him unto all ages.
+*Ode 8. Irmos:* The only unoriginate King of glory, Whom the heavenly hosts bless and the angelic ranks tremble before: praise Him, ye priests; ye people, supremely exalt Him unto all ages.
 
 *Troparion 1:* The tree of knowledge showed me dead; yet Thou, O my Christ, having died upon the Tree, didst make me alive and enlighten me to sing: Praise Him, ye priests; ye people, supremely exalt Him unto all ages.
 
@@ -82,7 +82,7 @@
 === LEAF p844 ===
 *Glory... Both now: Stavrotheotokion:* The ranks of the saints pray unto the Master Who came forth from thy womb, O Virgin, Who showed them upon the Cross the path of suffering, O pure one; and they hymn thee in glory as Queen of all.
 
-*Canon to the Theotokos. The Heirmos the same:*
+*Canon to the Theotokos. The Irmos the same:*
 
 *Troparion 1:* The incomprehensible Master of all, Whom the heavens cannot contain, O Theotokos, is contained within thy womb, O Virgin; therefore, we faithful supremely exalt thee with love unto the ages.
 
@@ -94,7 +94,7 @@
 
 *My soul magnifies the Lord:*
 
-*Ode 9. Heirmos:* O all-hymned one, higher than the heavens, who didst conceive without seed the unoriginate Word and bear incarnate God unto mankind: therefore do we all magnify Thee.
+*Ode 9. Irmos:* O all-hymned one, higher than the heavens, who didst conceive without seed the unoriginate Word and bear incarnate God unto mankind: therefore do we all magnify Thee.
 
 *Troparion 1:* When the sun beheld Thee lifted up upon the Cross, O King of the ages, it was darkened, and the earth was shaken, and the veil of the temple was rent in its brightness, O Jesus all-powerful.
 
@@ -109,7 +109,7 @@
 === LEAF p845 ===
 ...Who was lifted up voluntarily upon the Cross: diligently entreat Him on behalf of all.
 
-*Canon to the Theotokos. The Heirmos the same:*
+*Canon to the Theotokos. The Irmos the same:*
 
 *Troparion 1:* Humanity was all-perfectly assumed from thee, O all-pure Maiden, the Word having united Himself unto ensouled flesh adorned with a rational soul; therefore do all we faithful magnify thee.
 
@@ -200,7 +200,7 @@
 
 *On Friday at Compline, Canon to the Most Holy Theotokos, Tone 7:*
 
-*Ode 1. Heirmos:* At Thy nod the once fluid watery nature was changed into an earthly form, O Lord; therefore Israel, having journeyed on dry land, sings unto Thee a hymn of victory.
+*Ode 1. Irmos:* At Thy nod the once fluid watery nature was changed into an earthly form, O Lord; therefore Israel, having journeyed on dry land, sings unto Thee a hymn of victory.
 
 *Refrain:* Most Holy Lady Theotokos, save us.
 
@@ -212,7 +212,7 @@
 
 *Both now:* With the water of thy prayer, O Virgin, bedew my soul which is inflamed with sorrowful heat, that I may bring forth fruits of divine gladness unto Him Who was born of thee.
 
-*Ode 3. Heirmos:* In the beginning, having established the heavens by Thy all-powerful Word, O Lord Savior, and all their host by the all-effective and divine Spirit: establish me upon the immovable rock of the confession of Thee.
+*Ode 3. Irmos:* In the beginning, having established the heavens by Thy all-powerful Word, O Lord Savior, and all their host by the all-effective and divine Spirit: establish me upon the immovable rock of the confession of Thee.
 
 *Troparion 1:* Thee do I entreat, O Virgin: grant salvation and cleansing unto my soul, and ungrudging grace, as thou art powerful and good, and as a maiden loving mankind, and vouchsafe me incorruptible life.
 
@@ -225,7 +225,7 @@
 
 *Both now:* Now am I gripped by the violence of sorrow, O Virgin, having weakened all my strength, and I lie wholly prone upon the earth; yet I cry aloud unto thee from my soul: Do thou raise me up again, and strengthen me by thy consolation.
 
-*Ode 4. Heirmos:* Not having left the Father's bosom, and having come down to earth, O Christ God, I have heard the mystery of Thy dispensation, and I have glorified Thee, the only Lover of mankind.
+*Ode 4. Irmos:* Not having left the Father's bosom, and having come down to earth, O Christ God, I have heard the mystery of Thy dispensation, and I have glorified Thee, the only Lover of mankind.
 
 *Troparion 1:* O Mother of God, deliver me from corruption, and from the deceitful tormentor serpent who ever prowls around me and trapps my steps that are directed according to God.
 
@@ -235,7 +235,7 @@
 
 *Both now:* Having cleansed the defilement of my soul and the uncleanness of my body, O pure one, by thy acceptable supplications, present me pure ever to sing of thee and glorify thee.
 
-*Ode 5. Heirmos:* Night is unilluminated unto the unbelieving, O Christ, but unto the faithful there is enlightenment in the sweetness of Thy words; therefore early in the morning do I rise unto Thee, and sing praise unto Thy Divinity.
+*Ode 5. Irmos:* Night is unilluminated unto the unbelieving, O Christ, but unto the faithful there is enlightenment in the sweetness of Thy words; therefore early in the morning do I rise unto Thee, and sing praise unto Thy Divinity.
 
 *Troparion 1:* Entreat the all-good Word, O all-immaculate Virgin, that we may be saved; for we have acquired thee as a protectress and a mighty help in necessities.
 
@@ -248,7 +248,7 @@
 
 *Both now:* Rejoice, O pure cloud that pourest forth living water! Rejoice, O Virgin, the confirmation of the martyrs and of the apostles! Rejoice, honorable praise, O all-immaculate one!
 
-*Ode 6. Heirmos:* Voyaging amid the turmoil of worldly cares, submerged with my ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry aloud unto Thee, O Christ: Lead me up from the deadly deep!
+*Ode 6. Irmos:* Voyaging amid the turmoil of worldly cares, submerged with my ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry aloud unto Thee, O Christ: Lead me up from the deadly deep!
 
 *Troparion 1:* The comeliness and the beauty of excellence which I possessed through baptism have I destroyed by unseemly deeds, O Lady; yet do thou by thy fervent protection restore it unto those who faithfully honor thee.
 
@@ -264,7 +264,7 @@
 
 Deliver from everlasting fire those who venerate Thy childbearing; for Christ hath shown Thee forth as a protectress unto us who sing of Thee.
 
-*Ode 7. Heirmos:* The children of old showed the fiery furnace to be dew-dropping, hymning the one God and saying: The highly exalted and most glorious God of our fathers.
+*Ode 7. Irmos:* The children of old showed the fiery furnace to be dew-dropping, hymning the one God and saying: The highly exalted and most glorious God of our fathers.
 
 *Troparion 1:* A multitude of sins holds me fast, and brings me down unto the corruption of ruin and despair. O Theotokos, anticipate me, and grant me saving help.
 

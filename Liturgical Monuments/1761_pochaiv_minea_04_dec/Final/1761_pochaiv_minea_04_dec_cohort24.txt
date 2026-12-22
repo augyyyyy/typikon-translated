@@ -7,7 +7,7 @@ Being the Word before all beginning, consubstantial with the Father, reclining i
 *Troparion:*
 Blessed was the root of Jesse, having sprouted a branch bearing the divine Flower, Christ the Lord,[^219] Whose Nativity we celebrate beforehand, rejoicing!
 
-*Canon of the Saint. Heirmos:*
+*Canon of the Saint. Irmos:*
 Thou, my Lord, hast come into the world as a Light, a holy Light, turning those who hymn Thee in faith back from dark ignorance!
 
 *Troparion:*
@@ -22,7 +22,7 @@ Having wounded her soul with Thy beauty, the good maiden outran visible beauties
 *Theotokion:*
 A novel and seemly marvel: the all-pure Virgin goes into the cave of Bethlehem, to give birth unto God incarnate!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I am come into the depths of the sea, and the tempest of my many sins has drowned me; but as God, lead up my life from the depth, O most merciful One![^220]
 
 *Troparion:*
@@ -34,7 +34,7 @@ Strange and glorious things were heard in the city of Bethlehem when Thou wast b
 *Troparion:*
 The Star of Righteousness proclaims the Sun born ineffably in a lowly place; Whose honored Nativity we now celebrate beforehand, rejoicing!
 
-*Canon of the Saint. Heirmos:*
+*Canon of the Saint. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries aloud unto Thee, cleansed from demonic blood by the blood that flowed through mercy from Thy side!
 
 *Troparion:*
@@ -56,7 +56,7 @@ Beholding in Bethlehem Him Who holds all the earth in His hand wrapped in swaddl
 *Ikos:*
 The Virgin, holding the Son of God in her embrace, kissing Him with maternal caresses, spoke: "I knew no seed in conception, and yielded no corruption in birth; and now I am pure as before, likewise even after childbirth. Therefore, O Child, I proclaim Thy great compassion and incomprehensible majesty, which Thou hast shown upon me. Therefore I also rejoice, holding the Son of God in my bosom!"
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The three youths in Babylon, turning the tyrant's command into folly, cried aloud in the midst of the flame: Blessed art Thou, O Lord God of our fathers![^222]
 
 *Troparion:*
@@ -68,7 +68,7 @@ Following the angels, the Magi, the boast of the sorcerer Balaam,[^223] hasten w
 *Troparion:*
 Rejoice and dance, O human nature that had been barren of all virtue; for Christ comes to be born in the flesh of the Virgin, that He may show thee to be fruitful in good things!
 
-*Canon of the Saint. Heirmos:*
+*Canon of the Saint. Irmos:*
 In the Persian furnace, the Abrahamite youths, consumed by love of piety rather than by flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
 *Troparion:*
@@ -86,7 +86,7 @@ As a dowry unto the Bridegroom, thou didst bring a people and nation that came t
 *Theotokion:*
 Rejoice, O dwelling place of the Uncontainable, O Virgin Mother; for thou art about to give birth in the flesh within the cave unto Him Who restores the creation of His hands, O all-pure one!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 O almighty Redeemer of all, having descended into the midst of the flame, Thou didst bedew those who acted piously, and didst teach them to sing: All ye works, bless the Lord, and praise Him!
 
 *Troparion:*
@@ -98,7 +98,7 @@ Subscribing full remission unto me, Thou, the Creator of creation, wast enrolled
 *Troparion:*
 O radiant palace of the Master: how didst thou enter into a most tiny cave, to give birth unto the King and Lord incarnate for our sake, in truth, O Virgin Bride of God?
 
-*Canon of the Saint. Heirmos:*
+*Canon of the Saint. Irmos:*
 Daniel, stretching out his hands, stopped the mouths of the lions in the pit;[^224] and the youths, lovers of piety, girded with virtue, quenched the power of fire, crying aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -116,7 +116,7 @@ The Lord Who makes the clouds His ascent[^225] comes to be born for us of the Vi
 === LEAF p234 ===
 ...the dark cloud of sin from those who cry aloud unto Him: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Eve indeed, through the disease of disobedience, brought in a curse; but thou, O Virgin Theotokos, through the blossoming of thy childbearing, didst make blessing bud forth for the world. Therefore we all magnify thee!
 
 *Troparion:*
@@ -128,7 +128,7 @@ Take up the psalter and harp, O holy forefather, and sing a hymn: Rejoice, O hou
 *Troparion:*
 Like a shower, like a great rain, the Master descended into thy womb, O Mother of God, Virgin Mother, and watered the parched earth darkened by godlessness, and dried up the seas of delusion!
 
-*Canon of the Saint. Heirmos:*
+*Canon of the Saint. Irmos:*
 A stone cut without hands from an unhewn mountain was cut off from thee, O Virgin, even Christ the cornerstone,[^226] Who joined together the severed natures. Therefore, rejoicing, we magnify thee, O Theotokos!
 
 *Troparion:*
@@ -250,9 +250,9 @@ Thy ewe-lamb Anastasia, O Jesus, cries aloud with a great voice: "I love Thee, m
 *Glory, both now, of the Forefeast:*
 "Make ready, O Bethlehem: Written on the twentieth day."
 
-*At Compline, the Canon, Tone 2, whose acrostic is: "I sing the long song of Great Thursday."*[^234] *Heirmos twice, troparia on 6. And again the heirmos at the katavasia.*
+*At Compline, the Canon, Tone 2, whose acrostic is: "I sing the long song of Great Thursday."*[^234] *Irmos twice, troparia on 6. And again the irmos at the katavasia.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The parted Red Sea is cleft asunder, and the wave-nourished deep is dried up; the same becoming passable for the unarmed, and a grave for those in full armor; and a divinely fair song was sung: Gloriously hath Christ our God been glorified![^235]
 
 *Troparion:*
@@ -267,7 +267,7 @@ Let us now proclaim the prophetic voices being fulfilled by the Spirit...
 === LEAF p239 ===
 ...voices: for the Virgin, having conceived in her womb, comes to give birth unto the most holy One; Whom heaven showed unto the Magi, and the angels unto the shepherds, as a babe being carried!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Being Lord of all, and Creator God, the Passionless One, having become poor, united creation unto Himself; and being carried in the flesh as a babe, He is worshipped in a poor manger: "Eat, O friends, My Body, and be established by faith!"
 
 *Troparion:*
@@ -276,7 +276,7 @@ As Christ comes to pour out His blood as redemption for the world, Herod rages t
 *Troparion:*
 The foolish man said: "There is no God." Having been filled with utter frenzy, he is sick with the murder of Christ; and having fallen away by the audacity of his mind, he armed himself wholly to slaughter innocent babes, and defiled the earth with blood!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Foreseeing Thy ineffable mystery, O Christ, the prophet cried aloud: Thou hast set firm the love of Thy strength, O compassionate Father; for, O Good One, Thou hast sent Thine Only-begotten Son into the world as a cleansing![^236]
 
 *Troparion:*
@@ -288,7 +288,7 @@ Thou hast partaken of human flesh, O Christ, from the seed of Abraham; and Thou 
 *Troparion:*
 The new drink, which anciently David thirsted and desired to drink,[^238] proceeds to flow forth in the cave of the Bethlehemite, and to quench the enduring spiritual thirst of Adam and David, from whom Christ is born according to the flesh!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Bound by the bond of love as lovers of the brethren, let us give glory unto Him Who rules over all, Who loved the world exceedingly, and gave His beloved Son as redemption, Who grants peace unto all!
 
 *Troparion:*
@@ -297,7 +297,7 @@ The Wisdom of God, holding the uncontainable and high waters in the air, bridlin
 === LEAF p240 ===
 ...By a star Christ calls the Magi, the disciples of the sorcerer Balaam, unto understanding. And He Who clothes the heavens with clouds is wrapped in swaddling clothes, and reclines in a manger, before Whom the cherubim tremble; and He Who fills all things is contained within a cave!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The bottommost abyss of sins hath encompassed me, and no longer enduring the tempest, like Jonah I cry aloud unto the Master: Lead me up from corruption![^239]
 
 *Troparion:*
@@ -306,7 +306,7 @@ The heavens, knowing Thee to be the Lord, proclaim Thy glory, O Savior; now call
 *Troparion:*
 Having wiped away defilement, let each renounce it, and thus pure let him touch pure Christ, the Babe lying in the manger, Who cleanses the depth of hearts!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The youths in Babylon feared not the flame of the furnace; but cast into the midst of the flame, being bedewed they sang: Blessed art Thou, O Lord God of our fathers!
 
 *Troparion:*
@@ -318,7 +318,7 @@ As many of you as are Christ's friends, flee with Him Who flees into Egypt; and 
 *Troparion:*
 "He who is not with Me does against Me," Christ says: "and he who gathers not with Me is likened unto him who scatters."[^240] Therefore let us fear His bodily descent!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 In Babylon the blessed youths, braving dangers for the laws of their fathers, spat upon the mad command of the king, and joined together, not scorched by the fire, worthily sang a song unto the Ruler: All ye works, praise the Lord, and exalt Him above all forever!
 
 *Troparion:*

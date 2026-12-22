@@ -6,7 +6,7 @@
 *Troparion:*
 Assemble, O God-wise people: for the dwelling-place of God's glory is translated from Zion unto the heavenly habitation, where there is the pure voice of those who keep festival,[^800] the voice of ineffable rejoicing, and of those who in gladness cry unto Christ: O exceedingly glorified God of our fathers and our God, blessed art Thou!
 
-*Another Canon [of St. Agathonicus]. Ode 7. Heirmos:*[^801]
+*Another Canon [of St. Agathonicus]. Ode 7. Irmos:*[^801]
 When Thy youths were in the furnace, O Savior, the fire touched them not, neither did it distress them; then the three, as with one mouth, sang and blessed, saying: Blessed is the God of our fathers!
 
 *Troparion:*
@@ -21,7 +21,7 @@ In no wise didst thou render honor unto dead pagan temples, marveling at the imm
 *Theotokion:*
 God became man from thee, O pure one, deifying humanity without confusion,[^802] and making them partakers of the divine nature[^803] who bless thee, O pure one, truly blessed among women!
 
-*Another Canon [of St. Luppus]. Ode 7. Heirmos:*[^804]
+*Another Canon [of St. Luppus]. Ode 7. Irmos:*[^804]
 Thou Who didst save Thy Abrahamic youths in the fire and didst slay the Chaldeans whom justice justly ensnared: O all-hymned Lord God of our fathers, blessed art Thou!
 
 *Troparion:*
@@ -41,7 +41,7 @@ The only One Who lives in the heavens chose thee alone, the Beauty of Jacob;[^80
 
 ...the keys of thy virginity, O blessed one!
 
-*Ode 8 [of the Feast]. Heirmos:*[^807]
+*Ode 8 [of the Feast]. Irmos:*[^807]
 The almighty Angel of God showed forth unto the youths a flame that bedewed the holy ones, but burned up the ungodly; and He made the Mother of God a life-originating spring, gushing forth the destruction of death and life unto those who sing: We the redeemed hymn the only Creator, and highly exalt Him unto all ages!
 
 *Troparion:*
@@ -50,7 +50,7 @@ The whole multitude of theologians in Zion followed with words after the sacred 
 *Troparion:*
 Even as thou didst lift up thy hands when departing, O all-immaculate one—hands wherewith thou didst bear God in the flesh—with boldness as a mother thou didst say unto the One born of thee: Keep unto the ages those whom Thou hast given me, who cry unto Thee: We the redeemed hymn the only Creator, and highly exalt Him unto all ages!
 
-*Another Canon [of St. Agathonicus]. Ode 8. Heirmos:*[^808]
+*Another Canon [of St. Agathonicus]. Ode 8. Irmos:*[^808]
 Him Whom the Angels and all the hosts dread as Creator and Lord, hymn, ye priests, glorify, ye youths, bless, ye peoples, and highly exalt Him unto all ages!
 
 *Troparion:*
@@ -65,7 +65,7 @@ The power of the bodiless enemy was cast down: by bodily weakness the martyrs of
 *Theotokion:*
 As tabernacle and table, and divine ark, as jar containing the manna of life, and holy mountain, we name thee, O Virgin Mary, ever-blessed!
 
-*Another Canon [of St. Luppus]. Ode 8. Heirmos:*[^810]
+*Another Canon [of St. Luppus]. Ode 8. Irmos:*[^810]
 O almighty Redeemer of all, having descended, Thou didst bedew those who acted piously in the midst of the flame, and didst teach them to sing: Bless the Lord, all ye works, hymn the Lord!
 
 *Troparion:*
@@ -82,7 +82,7 @@ Thou didst give thyself blamelessly unto voluntary slaughter as a lamb, imitatin
 *Theotokion:*
 All creation blesses thy childbirth, O Virgin, which hath crowned us with blessings and taken away the curse, O all-blessed and only most-glorified one, who hast bestowed grace upon our race!
 
-*Ode 9 [of the Feast]. Heirmos:*[^812]
+*Ode 9 [of the Feast]. Irmos:*[^812]
 The laws of nature are overcome in thee, O pure Virgin: for childbearing remains virginal, and death is betrothed unto life; virgin after childbirth, and alive after death, thou savest ever thine inheritance, O Mother of God!
 
 *Troparion:*
@@ -91,7 +91,7 @@ The angelic powers marveled in Zion, beholding their Master carrying a woman's s
 *Troparion:*
 The apostolic choir shrouded thy God-receiving body, looking on with fear and speaking with a great voice: As thou goest up into the heavenly mansions unto thy Son, thou savest ever thine inheritance, O Mother of God!
 
-*Another Canon [of St. Agathonicus]. Ode 9. Heirmos:*[^813]
+*Another Canon [of St. Agathonicus]. Ode 9. Irmos:*[^813]
 The light-bearing cloud, whereon the Master of all descended from heaven like rain upon the fleece, and was incarnate for our sake, becoming man without beginning: we all magnify as the pure Mother of our God!
 
 *Troparion:*
@@ -114,7 +114,7 @@ Having a sin-loving disposition, an uncorrected life, a sinful soul, and a defil
 
 ...grant me, before the cutting stroke of death overtaks me!
 
-*Another Canon [of St. Luppus]. Ode 9. Heirmos:*[^814]
+*Another Canon [of St. Luppus]. Ode 9. Irmos:*[^814]
 Eve indeed, through the disease of disobedience, brought in the curse; but thou, O Virgin Mother of God, through the budding of the fruit of the womb, didst blossom forth blessing unto the world: therefore we all magnify thee!
 
 *Troparion:*
@@ -157,14 +157,14 @@ The earth indeed was blessed by thy burial, O Virgin, and the air was sanctified
 All ye earthborn, let us eagerly hasten together with the bodiless hosts to bury her who bore the Creator of creation!
 
 *At the Hours we say the Kontakion of the Feast.*
-*At the Liturgy, the Beatitudes of the Feast, Ode 8 of both Canons with the Heirmos, to 6.*
+*At the Liturgy, the Beatitudes of the Feast, Ode 8 of both Canons with the Irmos, to 6.*
 
 *In the same month, on the 23rd day.*
 *The Holy Martyr Luppus.*[^821]
 *On this day the Feast of the Dormition of the Most Holy Mother of God is taken leave of.*
 *And the entire service of the Feast is sung.*
 
-*At Vespers, the customary Kathisma. At "Lord, I have cried," Stichera of the Feast, to 6; Glory, and now, of the Feast. If on Friday evening: Glory of the Feast; and now, the Dogmatikon of the current Tone. Prokeimenon of the day, without Entrance or Old Testament readings. And immediately: Vouchsafe, O Lord; the litany: Let us complete our evening prayer. At the Aposticha, Stichera, and Glory, and now, of the Feast. After the Our Father, the Troparion of the Feast, and the dismissal. At Compline, the Kontakion of the Feast. At the Midnight Office we sing as customary with the Kathisma and the customary troparia, and not those of the Feast; and we say the prayer: Remember, O Lord. At Matins, at "God is the Lord," the Troparion of the Feast, twice; Glory, and now, the same. After the Kathismata, the Sessional Hymns of the Feast; and reading, and Psalm 50. Canons of the Feast: the first with the Heirmos to 8; and the second with the Heirmos to 6. And we sing the Heirmoi of both Canons twice. Katavasia: "Adorned with divine glory..."[^822] After Ode 3, the Hypakoe of the Feast. After Ode 6, the Kontakion and Ikos of the Feast. At Ode 9 we do not sing "More honorable," but we sing the Refrains of the Feast, just as on the Feast itself. Exapostilarion of the Feast, twice. At the Praises, Stichera of the Feast, to 4; Glory, and now, of the Feast. Great Doxology. After the Trisagion, the Troparion of the Feast, the augmented litany, and the dismissal; and the procession into the narthex; and the First Hour. At the Hours, the Troparion and Kontakion of the Feast.*
+*At Vespers, the customary Kathisma. At "Lord, I have cried," Stichera of the Feast, to 6; Glory, and now, of the Feast. If on Friday evening: Glory of the Feast; and now, the Dogmatikon of the current Tone. Prokeimenon of the day, without Entrance or Old Testament readings. And immediately: Vouchsafe, O Lord; the litany: Let us complete our evening prayer. At the Aposticha, Stichera, and Glory, and now, of the Feast. After the Our Father, the Troparion of the Feast, and the dismissal. At Compline, the Kontakion of the Feast. At the Midnight Office we sing as customary with the Kathisma and the customary troparia, and not those of the Feast; and we say the prayer: Remember, O Lord. At Matins, at "God is the Lord," the Troparion of the Feast, twice; Glory, and now, the same. After the Kathismata, the Sessional Hymns of the Feast; and reading, and Psalm 50. Canons of the Feast: the first with the Irmos to 8; and the second with the Irmos to 6. And we sing the Irmoi of both Canons twice. Katavasia: "Adorned with divine glory..."[^822] After Ode 3, the Hypakoe of the Feast. After Ode 6, the Kontakion and Ikos of the Feast. At Ode 9 we do not sing "More honorable," but we sing the Refrains of the Feast, just as on the Feast itself. Exapostilarion of the Feast, twice. At the Praises, Stichera of the Feast, to 4; Glory, and now, of the Feast. Great Doxology. After the Trisagion, the Troparion of the Feast, the augmented litany, and the dismissal; and the procession into the narthex; and the First Hour. At the Hours, the Troparion and Kontakion of the Feast.*
 
 === LEAF p256 ===
 *(Fol. 126v)*
@@ -174,7 +174,7 @@ All ye earthborn, let us eagerly hasten together with the bodiless hosts to bury
 *It should be known if the Apodosis of the Dormition of the Mother of God falls on Sunday:*[^823]
 *On Saturday at Small Vespers, the Resurrection Stichera according to custom. At the Aposticha, one Resurrection Sticheron, and the Aposticha of the Feast, with its own refrains, from Great Vespers; Glory, and now, of the Feast; the Resurrection Troparion; Glory, and now, of the Feast.*
 *At Great Vespers, after the customary Kathisma, at "Lord, I have cried," Resurrection Stichera, 3, and one Anatolian; and 6 of the Feast, sung on the Feast itself; Glory of the Feast; and now, the first Theotokion of the Tone. At the Litiya, Stichera, and Glory, and now, of the Feast. At the Aposticha, Resurrection Stichera; Glory, and now, of the Feast. At the blessing of the loaves, the Troparion: "O Theotokos and Virgin," twice; and of the Feast, once; and a reading from the apostolic Epistles.*
-*At Matins, at "God is the Lord," the Resurrection Troparion, twice; Glory, and now, of the Feast. After the Kathismata, the Resurrection Sessional Hymns with their Theotokia, and a reading from the Commentary Gospel. And the Polyeleos [Neporochny], and the Hypakoe of the Tone; and a reading. The Hymns of Ascents, and the Prokeimenon of the Tone; "Let every breath praise the Lord"; the Resurrection Gospel; "Having beheld the Resurrection of Christ"; Psalm 50; the Resurrection Sticheron; and the rest according to custom. Canon of the Resurrection with the Heirmos, to 4; and of the Mother of God, to 2; and of the Feast, both Canons, to 8; Katavasia: "Adorned with divine glory..." After Ode 3, the Kontakion of the Feast and Ikos; the Hypakoe of the Feast. After Ode 6, the Resurrection Kontakion and Ikos, and the Prologue. At Ode 9 we sing "More honorable." Resurrection Exapostilarion; Glory, and now, of the Feast. At the Praises, Resurrection Stichera, to 4, and of the Feast, to 4, with the Doxastikon, with the refrains of the Feast; Glory, the Holy Gospel Sticheron; and now, "Most blessed art Thou." Great Doxology; after the Trisagion, the Resurrection Troparion only; litanies, and dismissal; and the Catechesis of St. Theodore the Studite; and the customary procession into the narthex; and the First Hour; and the final dismissal.*
+*At Matins, at "God is the Lord," the Resurrection Troparion, twice; Glory, and now, of the Feast. After the Kathismata, the Resurrection Sessional Hymns with their Theotokia, and a reading from the Commentary Gospel. And the Polyeleos [Neporochny], and the Hypakoe of the Tone; and a reading. The Hymns of Ascents, and the Prokeimenon of the Tone; "Let every breath praise the Lord"; the Resurrection Gospel; "Having beheld the Resurrection of Christ"; Psalm 50; the Resurrection Sticheron; and the rest according to custom. Canon of the Resurrection with the Irmos, to 4; and of the Mother of God, to 2; and of the Feast, both Canons, to 8; Katavasia: "Adorned with divine glory..." After Ode 3, the Kontakion of the Feast and Ikos; the Hypakoe of the Feast. After Ode 6, the Resurrection Kontakion and Ikos, and the Prologue. At Ode 9 we sing "More honorable." Resurrection Exapostilarion; Glory, and now, of the Feast. At the Praises, Resurrection Stichera, to 4, and of the Feast, to 4, with the Doxastikon, with the refrains of the Feast; Glory, the Holy Gospel Sticheron; and now, "Most blessed art Thou." Great Doxology; after the Trisagion, the Resurrection Troparion only; litanies, and dismissal; and the Catechesis of St. Theodore the Studite; and the customary procession into the narthex; and the First Hour; and the final dismissal.*
 *At the Hours, the Resurrection Troparion; Glory of the Feast; and now, the Theotokion of the Hours. After the Our Father, the Kontakion of the Feast and the Resurrection Kontakion, saying them alternately.*
 *At the Liturgy, the Beatitudes of the Tone, to 6; and of the Feast, Ode 4, to 4. After the Entrance, the Resurrection Troparion, and of the Feast; Glory, the Resurrection Kontakion; and now, of the Feast. Prokeimenon, Epistle, Alleluia, and Gospel of the day, and of the Feast. Communion verse: "Praise the Lord from the heavens," and of the Feast.*
 
@@ -207,7 +207,7 @@ Having become a sharer in customs and successor upon the thrones of the Apostles
 ...and having suffered for the faith even unto blood, O hieromartyr Eutyches, entreat Christ God to save our souls!
 
 *At Matins, both Canons of the Octoechos, and of the Saint to 4. Composition of Joseph. Tone 8.*
-*Ode 1. Heirmos:*[^829]
+*Ode 1. Irmos:*[^829]
 The wonderworking rod of Moses, striking crosswise and dividing the sea, once submerged the chariot-driving Pharaoh; but it saved Israel, the fleeing pedestrian, as they sang a song unto God!
 
 *Troparion:*
@@ -222,7 +222,7 @@ Piously obeying the divine law, thou didst mortify the flesh through fasting lab
 *Theotokion:*
 Upon thee, O Virgin, have I set the hope of my salvation: wash me clean from all defilement of sin, and make me pure unto thy Son, excellently pleasing Him and doing His all-holy will!
 
-*Ode 3. Heirmos:*[^831]
+*Ode 3. Irmos:*[^831]
 Thou Who in the beginning didst establish the heavens with understanding and founded the earth upon the waters: establish me, O Christ, upon the rock of Thy commandments, for there is none holy save Thee, O Lover of mankind!
 
 *Troparion:*
@@ -249,7 +249,7 @@ Thou wast the divine tabernacle of the Word, O only all-pure Virgin Mother, who 
 *Stavrotheotokion:*
 The undefiled ewe-lamb of the Word, the incorrupt Virgin Mother, beholding hanging upon the Cross Him Who had budded forth from her without travails, maternally lamenting as was meet, cried aloud: Woe is me, O my Child! How sufferest Thou willingly, desiring to deliver man from the passions of dishonor?
 
-*Ode 4. Heirmos:*[^834]
+*Ode 4. Irmos:*[^834]
 Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing, Who didst not leave the bosom of the Father and didst visit our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
 *Troparion:*
@@ -272,7 +272,7 @@ Among women thou alone remainedst a Virgin both before childbearing and after ch
 
 ...is ineffably incarnate, Who was on high before the ages and was born upon earth in the latter years, O all-immaculate one!
 
-*Ode 5. Heirmos:*[^835]
+*Ode 5. Irmos:*[^835]
 Therefore hast Thou cast me off from Thy face, O never-setting Light, and an alien darkness hath covered me, wretch that I am? But convert me, and unto the light of Thy commandments direct my ways, I pray Thee!
 
 *Troparion:*
@@ -287,7 +287,7 @@ How beautiful are thy feet, O all-blessed one,[^836] which walked upon the path 
 *Theotokion:*
 O Virgin Maiden Mother, who didst bear the Incomprehensible One in the flesh: glory of angels, and wound of demons, O Bride of God! Vouchsafe divine healing unto my heart wounded with sins!
 
-*Ode 6. Heirmos:*[^837]
+*Ode 6. Irmos:*[^837]
 Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and hear me, O God of my salvation!
 
 *Troparion:*

@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **For Pastoral and Liturgical Review by Father Paul**
-> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 17th-Century Carpathian-Galician Manuscript Octoechos (`9` recurring Psalm *Stichoi*, `14` distinct *Podoben* / *Automelon* models invoked `20` times across Tones 1–8, and `54` attested Canon *Heirmoi* across Tones 1–8).
+> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 17th-Century Carpathian-Galician Manuscript Octoechos (`9` recurring Psalm *Stichoi*, `14` distinct *Podoben* / *Automelon* models invoked `20` times across Tones 1–8, and `54` attested Canon *Irmoi* across Tones 1–8).
 > Any revision made to a canonical English rendering in `data/liturgical_primitives_registry.json` will automatically propagate across every service in the codex via a single re-compile.
 
 ---
@@ -48,9 +48,9 @@
 
 ---
 
-## 3. Sunday Canon Heirmoi (Attested 8-Tone Cycle: Tones 1–8, Odes 1, 3–9)
+## 3. Sunday Canon Irmoi (Attested 8-Tone Cycle: Tones 1–8, Odes 1, 3–9)
 
-### Tone 1 Canon Heirmoi
+### Tone 1 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 17th-Century Carpathian-Galician Manuscript Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -63,7 +63,7 @@
 | Ode 8 | `p11 (p11)` | **Пѣ́снь .и҃. Ірмо́съ:* Чюдо превелїе росодавцꙋ во ѡбразѣ пещъ... *Тропарь:** | A marvelous wonder: the furnace prefiguring the dew-giver...[^16] |
 | Ode 9 | `p12 (p12)` | **Пѣ́снь .ѳ҃. Ірмо́съ:* Образъ чтаго ржтва твоего...* | The image of thy pure childbearing...[^18] |
 
-### Tone 2 Canon Heirmoi
+### Tone 2 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 17th-Century Carpathian-Galician Manuscript Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -76,7 +76,7 @@
 | Ode 8 | `p37 (p37)` | **Тропарь:* Мерзокъ йже непроповѣдꙋет тя единаго Двыя Сна, ѿ препѣтыѧ Трца,* | The fiery furnace of old in Babylon divided its action by divine command, burning the Chaldeans... |
 | Ode 9 | `p31 (p31)` | **Пѣснь .ѳ҃. Ірмо́съ:* Иже прежде слнца свѣтилника Бга. Ѡ свѣта безначална,* | God, the Luminary prior to the sun...* From the Unoriginate Light, the co-unoriginate Son, Light, shone forth, and the consubstantial Light, the Spirit, proceeded: ineffably, in God-befitting manner, confirming the incorruptible birth together with the ineffable procession. |
 
-### Tone 3 Canon Heirmoi
+### Tone 3 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 17th-Century Carpathian-Galician Manuscript Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -89,7 +89,7 @@
 | Ode 8 | `p54 (p54)` | **Пѣснь .и҃. Ірмо́съ:* В непостоянно ѡгни съвокꙋпльшеся. иже блточестїемъ пр* | United in the unendurable fire...* United in the unendurable fire, the youths who stood for piety, unharmed by the flame, sang the divine hymn: Bless the Lord, all ye works of the Lord; sing and exalt Him supremely unto all ages! |
 | Ode 9 | `p55 (p55)` | **Пѣснь .ѳ҃. Ірмо́съ:* Новое чꙋдо, и Бголѣпное: дѣвичꙋю оубо дверь затворенн* | A new and divinely fitting wonder: the virginal door being shut...* A new and divinely fitting wonder: the virginal door being shut, the Lord manifestly passes through; naked at His entering, and God appeared bearing flesh at His coming forth, and the door remains shut: her unceasingly as Mother of God we magnify. |
 
-### Tone 4 Canon Heirmoi
+### Tone 4 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 17th-Century Carpathian-Galician Manuscript Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -98,18 +98,18 @@
 | Ode 5 | `p62 (p62)` | *Нн҃ѣ воста́нꙋ, прр́чески речѐ, Бг҃: нн҃ѣ* | All things marvelled at thy divine [memory]...* *Troparion:* (fol. 58)[^76] |
 | Ode 6 | `p63 (p63)` | *Прїидо́хъ во глубинꙋ морскꙋю, и потопѝ* | Crying aloud, he prefigured the three-day burial...* [Sunday.] |
 
-### Tone 5 Canon Heirmoi
+### Tone 5 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 17th-Century Carpathian-Galician Manuscript Octoechos Translation |
 | :---: | :---: | :--- | :--- |
 | Ode 1 | `p84 (p84)` | **Пѣснь .а҃. Ірмо́съ:* Коня й всадники въ море чермное: сокрꙋшаяй брани мышц* | Horse and rider into the Red Sea, He Who shatters wars with a high arm, Christ, cast down; but Israel He saved, as they sang a song of victory.* |
 | Ode 3 | `p79 (p79)` | **Пѣснь .г҃. Ірмо́съ:* Ѹтверждей ниначелиже землю повеленіемъ: *Тропарь:* Ѹм* | O Thou Who didst establish the earth upon nothing by Thy command...* (fol. 75)[^93] |
 
-### Tone 6 Canon Heirmoi
+### Tone 6 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 17th-Century Carpathian-Galician Manuscript Octoechos Translation |
 | :---: | :---: | :--- | :--- |
-| Ode 1 | `p100 (p100)` | **Инъ Канонъ Богородиченъ. Ірмосъ: Волно[ю] мор[скою]:* Състрахом тебе смртн* | *Troparion:* *Another Canon [to the Theotokos]. Heirmos: By the wave of the sea...* In fear the gates of death open unto Thee, and the eternal bars are torn asunder; for by Thy venerable descent the dead of old arose, thankfully hymning Thy Resurrection, O Christ! |
+| Ode 1 | `p100 (p100)` | **Инъ Канонъ Богородиченъ. Ірмосъ: Волно[ю] мор[скою]:* Състрахом тебе смртн* | *Troparion:* *Another Canon [to the Theotokos]. Irmos: By the wave of the sea...* In fear the gates of death open unto Thee, and the eternal bars are torn asunder; for by Thy venerable descent the dead of old arose, thankfully hymning Thy Resurrection, O Christ! |
 | Ode 3 | `p101 (p101)` | *ныхъ твоихъ блаже, и оутверждеи ихъ накамены. исповѣданія твоего.* | There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established them upon the rock of Thy confession! |
 | Ode 4 | `p102 (p102)` | **Тропарь:* Древо процвило есть Хрте истинныя жизни, Кртъ бо водрузися. й на* | Christ is my power, God and Lord, the venerable Church divinely cries aloud, keeping festival in the Lord with a pure mind! |
 | Ode 5 | `p103 (p103)` | **Пѣснь .є҃. Ірмосъ:* Бжїимъ свѣтомъ ти блгже: оутренюющи ти душа, любовію п* | With Thy divine light, O Good One, enlighten with love the souls of those who rise early unto Thee, I pray, that they may behold Thee, the Word of God, the true God, drawing them forth from the darkness of sin! |
@@ -118,7 +118,7 @@
 | Ode 8 | `p106 (p106)` | **Пѣснь .и҃. Ірмосъ:* Ис пламени стымъ росꙋ источи, й првнаго жертву водою ѡ* | From the flame Thou didst pour forth dew for the holy ones, and didst consume the sacrifice of the righteous one with water; for Thou doest all things, O Christ, whatsoever Thou willest, and we supremely exalt Thee unto all ages! |
 | Ode 9 | `p107 (p107)` | **Пѣснь .ѳ҃. Ірмосъ:* Бга члвкомъ неоудобъ видѣти, нан же несмѣютъ чины Аггл* | It is not possible for man to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O all-pure one, the Word was manifested unto us incarnate, Whom magnifying, together with the heavenly hosts we call thee blessed! |
 
-### Tone 7 Canon Heirmoi
+### Tone 7 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 17th-Century Carpathian-Galician Manuscript Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -131,7 +131,7 @@
 | Ode 8 | `p123 (p123)` | **Пѣснь .и҃. Ірмосъ:* Неѡпална ѿгневи въ Сінаи причащашися, купина Бга показ* | Communing with the fire on Sinai without burning, the bush revealed God unto slow-tongued and heavy-voiced Moses; and the zeal of God showed the three Children unharmed singers in the fire: All ye works of the Lord, bless the Lord, and supremely exalt Him unto the ages! |
 | Ode 9 | `p124 (p124)` | **Пѣснь .ѳ҃. Ірмосъ:* Нетлѣнія йскꙋсъ рождшїа, й всехитрах словъ, плот враид* | Having given birth without experience of corruption, and having lent flesh unto the all-craftsman Word, O Mother who knewest not man, Virgin Mother of God, vessel of the Uncontainable, dwelling-place of thine uncircumscribed Creator: thee do we magnify! |
 
-### Tone 8 Canon Heirmoi
+### Tone 8 Canon Irmoi
 
 | Ode | Locus | 1630 Church Slavonic Incipit | 17th-Century Carpathian-Galician Manuscript Octoechos Translation |
 | :---: | :---: | :--- | :--- |

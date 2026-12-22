@@ -5,7 +5,7 @@ of the Feast; after the 2nd, the Kontakion of the Feast; the prayers of "Remembe
 **At Great Matins**
 1. At **"God is the Lord"**: the Resurrectional Troparion twice; **"Glory... Now and forever..."** of the Feast.
 2. All the rest even unto the Canon, Resurrectional as usual.
-3. Three Canons, or four, on 14: that is, the first from the Oktoechos, Resurrectional with the Heirmos on 4, and the second from the Oktoechos, Marian on 2, and of the Feast one, or two on 8. The Katavasia of the row after each Ode. After the 3rd Ode, the Kontakion, Ikos, and Sessional Hymn of the Feast; after the 6th, the Resurrectional Kontakion and Ikos;[^233] at the 9th, **"More honorable"** (*Честнѣ́йшꙋю*), with the Festal Refrains up to the Troparion of the Festal Canon; after the 9th, the usual Resurrectional Exaposteilarion, **"Glory... Now and forever..."** of the Feast.
+3. Three Canons, or four, on 14: that is, the first from the Oktoechos, Resurrectional with the Irmos on 4, and the second from the Oktoechos, Marian on 2, and of the Feast one, or two on 8. The Katavasia of the row after each Ode. After the 3rd Ode, the Kontakion, Ikos, and Sessional Hymn of the Feast; after the 6th, the Resurrectional Kontakion and Ikos;[^233] at the 9th, **"More honorable"** (*Честнѣ́йшꙋю*), with the Festal Refrains up to the Troparion of the Festal Canon; after the 9th, the usual Resurrectional Exaposteilarion, **"Glory... Now and forever..."** of the Feast.
 4. At the Praises (*Хвали́техъ*), 8 Stichera: that is, 4 Resurrectional of the Oktoechos, and 4 of the Feast with the Doxastikon,[^234] and with two Festal Refrains; **"Glory..."** the Gospel Sticheron, **"Now and forever..." "Most blessed art thou"** (*Преблагослове́нна есѝ*).
 5. After the Great Doxology, one of the two usual Resurrectional Troparia.
 6. The Great Dismissal, with the commemoration as at Vespers.
@@ -20,7 +20,7 @@ At all [the Hours], the Resurrectional Troparion, and **"Glory..."** of the Feas
 **At the Divine Liturgy**
 1. The Antiphons: if it be a Feast of the Lord, the first two are of the Feast, and the third the usual one with the Festal Refrain, likewise also **"Come, let us worship"** (*Прїидѣ́те поклони́мся*); if, however, it be a Feast of the Mother of God, the Resurrectional Antiphons, even as is the custom here on all Sundays. Elsewhere, **"It is good to give praise"** (*Бла́го є̂́сть*) with the Resurrectional Refrain.
 2. After the Entrance, the Resurrectional Troparion and of the Feast; **"Glory..."** the Resurrectional Kontakion, **"Now and forever..."** of the Feast.[^236]
-3. The Prokimenon, Alleluia, and Communion Hymn of the Sunday and of the Feast; the Epistle and Gospel, on an Apodosis of the Lord, of the Sunday alone;[^237] on an Apodosis of the Mother of God, first of the Sunday, then of the Feast.[^238]
+3. The Prokeimenon, Alleluia, and Communion Hymn of the Sunday and of the Feast; the Epistle and Gospel, on an Apodosis of the Lord, of the Sunday alone;[^237] on an Apodosis of the Mother of God, first of the Sunday, then of the Feast.[^238]
 
 **Apodosis of a Feast on Weekdays**
 
@@ -33,7 +33,7 @@ On Friday evening, **"Now and forever..."** the 1st Theotokion of the concluding
 
 === LEAF p123 ===
 
-3. There is no Entrance, nor Readings; the Prokimenon of the day from the Horologion.
+3. There is no Entrance, nor Readings; the Prokeimenon of the day from the Horologion.
 4. The entire Aposticha of the Feast from Great Vespers.
 5. At the conclusion, the Troparion of the Feast alone.
 6. The Small Dismissal, with the commemoration of the Feast and of the Saint of the row.[^241]
@@ -60,7 +60,7 @@ At all [the Hours], the Troparion and Kontakion of the Feast alone, even as on t
 
 **At the Divine Liturgy**
 1. The Antiphons: on an Apodosis of the Lord, the first two are of the Feast, and the third the usual one with the Festal Refrain, likewise also **"Come, let us worship"** (*Прїидѣ́те поклони́мся*) (on an Apodosis of the Mother of God, the daily Antiphons).
-2. After the Entrance, the Troparion; **"Glory... Now and forever..."** the Kontakion of the Feast; and the Trisagion. The Prokimenon, Alleluia, and Communion Hymn of the Feast.
+2. After the Entrance, the Troparion; **"Glory... Now and forever..."** the Kontakion of the Feast; and the Trisagion. The Prokeimenon, Alleluia, and Communion Hymn of the Feast.
 3. The Epistle and Gospel on an Apodosis of a Feast of the Lord, of the day alone; on an Apodosis of a Feast of the Mother of God, first of the day, then of the Feast.
 
 ---
@@ -100,7 +100,7 @@ After **"It is truly right"**: the Kontakion to the Saint, **"Glory... Now and f
 1. At **"God is the Lord"**: the Troparion of the Indiction twice, **"Glory..."** to the Saint, **"Now and forever..."** the Synaxis of the Mother of God.
 2. After the 1st Kathisma-Reading: the Sessional Hymn of the Indiction, **"Glory..."** to the Saint, **"Now and forever..."** of the Indiction.
 3. After the 2nd Kathisma-Reading: the Sessional Hymn to the Saint, **"Glory..."** to Callista, **"Now and forever..."** the Theotokion; and immediately Psalm 50 and the Canon.
-4. Three Canons, on 14: of the Indiction with the Heirmos on 6, and of the Martyrs on 4, and to the Saint on 4. The Katavasia of the row: **"A cross did Moses trace"** (*Кре́стъ начерта́въ*). — After the 3rd Ode, the Sessional Hymn of the Indiction, and to the Saint, **"Glory..."** to the Martyrs, **"Now and forever..."** the Theotokion; after the 6th,
+4. Three Canons, on 14: of the Indiction with the Irmos on 6, and of the Martyrs on 4, and to the Saint on 4. The Katavasia of the row: **"A cross did Moses trace"** (*Кре́стъ начерта́въ*). — After the 3rd Ode, the Sessional Hymn of the Indiction, and to the Saint, **"Glory..."** to the Martyrs, **"Now and forever..."** the Theotokion; after the 6th,
 
 ---
 
@@ -140,7 +140,7 @@ After **"It is truly right,"** the Kontakion to the Saint, **"Glory... Now and f
 **At Great Matins**
 1. At **"God is the Lord"**: the Resurrectional Troparion twice, **"Glory..."** to the Saint, **"Now and forever..."** to the Indiction.
 2. After the Kathisma-Readings: the Sessional Hymns of the Oktoechos, and all the rest even unto the Canon, Resurrectional as usual.
-3. Four Canons, on 14: that is, of the Oktoechos, Resurrectional with the Heirmos on 4, and Marian on 2; then of the Menaion, of the Indiction on 4, and to the Saint on 4. The Katavasia of the row: **"A cross did Moses trace"** (*Кре́стъ начерта́въ*). After the 3rd Ode, the Kontakion of the Indiction, and the Kontakion-Ikos to the Saint; then the Sessional Hymn to the Saint twice, **"Glory... Now and forever..."** of the Indiction; after the 6th, the Resurrectional Kontakion-Ikos; after the 9th, the Resurrectional Exaposteilarion, **"Glory..."** to the Saint, **"Now and forever..."** to the Indiction.
+3. Four Canons, on 14: that is, of the Oktoechos, Resurrectional with the Irmos on 4, and Marian on 2; then of the Menaion, of the Indiction on 4, and to the Saint on 4. The Katavasia of the row: **"A cross did Moses trace"** (*Кре́стъ начерта́въ*). After the 3rd Ode, the Kontakion of the Indiction, and the Kontakion-Ikos to the Saint; then the Sessional Hymn to the Saint twice, **"Glory... Now and forever..."** of the Indiction; after the 6th, the Resurrectional Kontakion-Ikos; after the 9th, the Resurrectional Exaposteilarion, **"Glory..."** to the Saint, **"Now and forever..."** to the Indiction.
 4. At the Praises (*Хвали́техъ*), 8 Stichera: 4 Resurrectional; and of the Indiction 3, the third with its own refrain; and to the Saint 1, with his refrain; **"Glory..."** the Gospel Sticheron, **"Now and forever..." "Most blessed art thou"** (*Преблагослове́нна есѝ*).
 5. After the Great Doxology, one of the two usual Resurrectional Troparia.
 6. The Great Dismissal, with the commemorations as at Vespers.
@@ -170,7 +170,7 @@ At all [the Hours], the Resurrectional Troparion; then **"Glory..."** at the 1st
 
 **A. In the Forefeast of the Nativity of the Most Holy Mother of God**
 1. After the Entrance, the Troparion; **"Glory... Now and forever..."** the Kontakion of the Forefeast.
-2. The Prokimenon-Alleluia and Epistle-Gospel of the Saturday before the Exaltation (then the Epistle-Gospel of the row, according to the Slavonic Typika alone); the Communion Hymn of the day of the week.[^248]
+2. The Prokeimenon-Alleluia and Epistle-Gospel of the Saturday before the Exaltation (then the Epistle-Gospel of the row, according to the Slavonic Typika alone); the Communion Hymn of the day of the week.[^248]
 
 **B. On the Feast of the Nativity of the Most Holy Mother of God**
 The Saturday is transferred to the Forefeast of the Exaltation (September 13). Seek the Order below in Case E.
@@ -180,7 +180,7 @@ All things as above in the Forefeast; only the Communion Hymn of the Feast.
 
 **D. At the Apodosis of the Feast of the Nativity of the Most Holy Mother of God**
 1. After the Entrance, the Troparion; **"Glory... Now and forever..."** the Kontakion of the Feast.
-2. The Prokimenon, Alleluia, and Communion Hymn of the Feast alone (of the Saturday is omitted); the Epistle-Gospel first of the Saturday before the Exaltation, then of the Feast.[^249]
+2. The Prokeimenon, Alleluia, and Communion Hymn of the Feast alone (of the Saturday is omitted); the Epistle-Gospel first of the Saturday before the Exaltation, then of the Feast.[^249]
 
 ---
 
@@ -188,7 +188,7 @@ All things as above in the Forefeast; only the Communion Hymn of the Feast.
 
 **E. In the Forefeast of the Exaltation**
 1. After the Entrance, the Troparion of the Dedication, and of the Forefeast; **"Glory... Now and forever..."** the Kontakion of the Dedication. If, however, in thy edition there be also a Kontakion of the Forefeast, then there will be: **"Glory..."** the Kontakion of the Dedication, **"Now and forever..."** of the Forefeast.
-2. The Prokimenon, Alleluia, and Communion Hymn of the Dedication alone (of the Saturday is omitted). The Epistle-Gospel first of the Dedication, then of the Saturday before the Exaltation. The Communion Hymn of the Dedication.[^250]
+2. The Prokeimenon, Alleluia, and Communion Hymn of the Dedication alone (of the Saturday is omitted). The Epistle-Gospel first of the Dedication, then of the Saturday before the Exaltation. The Communion Hymn of the Dedication.[^250]
 
 **Order of Sunday Before the Exaltation**
 
@@ -196,11 +196,11 @@ All things as above in the Forefeast; only the Communion Hymn of the Feast.
 
 **A. In the Forefeast of the Nativity of the Most Holy Mother of God**
 1. After the Entrance, the Resurrectional Troparion and of the Forefeast; **"Glory..."** the Resurrectional Kontakion, **"Now and forever..."** the Kontakion of the Forefeast.
-2. The Prokimenon and Alleluia of the Sunday before the Exaltation (the Resurrectional is omitted). The Epistle-Gospel of the Sunday before the Exaltation (and the row of the Sunday under the pericope); the Communion Hymn: **"Praise the Lord"** (*Хвали́те*).[^251]
+2. The Prokeimenon and Alleluia of the Sunday before the Exaltation (the Resurrectional is omitted). The Epistle-Gospel of the Sunday before the Exaltation (and the row of the Sunday under the pericope); the Communion Hymn: **"Praise the Lord"** (*Хвали́те*).[^251]
 
 **B. On the Feast of the Nativity of the Most Holy Mother of God**
 1. After the Entrance, the Resurrectional Troparion and of the Feast; **"Glory..."** the Resurrectional Kontakion, **"Now and forever..."** of the Feast.
-2. The Prokimenon and Alleluia first of the Sunday before the Exaltation, then of the Feast (the Resurrectional of the Tone is omitted).
+2. The Prokeimenon and Alleluia first of the Sunday before the Exaltation, then of the Feast (the Resurrectional of the Tone is omitted).
 
 ---
 
@@ -229,7 +229,7 @@ All things even as above in the Forefeast; only the Communion Hymn: **"Praise th
 **At Great Vespers**
 1. The Kathisma of the row (and not **"Blessed is the man"**).
 2. At **"Lord, I have cried,"** 6 Stichera: to the Dedication, 3; and to the Saint, 3; **"Glory..."** to the Dedication, **"Now and forever..."** of the Forefeast. (On Friday evening, **"Now and forever..."** the 1st Theotokion of the current Tone [the Dogmatikon]).
-3. The Prokimenon of the day, and three Readings of the Dedication.
+3. The Prokeimenon of the day, and three Readings of the Dedication.
 4. The Aposticha of the Forefeast; only the Doxastikon of the Dedication.
 5. After the Trisagion, the Troparion of the Dedication, **"Glory..."** to the Saint, **"Now and forever..."** of the Forefeast.
 6. The Great Dismissal, with the commemoration of the Saint.
@@ -279,7 +279,7 @@ After **"It is truly right,"** the Kontakion of the Dedication, **"Glory... Now 
 **At Great Matins**
 1. At **"God is the Lord"**: the Resurrectional Troparion twice, **"Glory..."** of the Dedication, **"Now and forever..."** of the Forefeast.
 2. All the rest unto the Canon, Resurrectional; only in place of the Resurrectional Theotokia Sessional Hymns, the Sessional Hymns of the Dedication are sung.
-3. Four Canons, on 14: the Resurrectional with the Heirmos on 4, and Marian on 2, and of the Dedication on 4, and of the Forefeast on 4. — The Katavasia of the row: **"A cross did Moses trace"** (*Кре́стъ начерта́въ*). After the 3rd Ode, the Kontakion-Ikos and Sessional Hymn of the Dedication, **"Glory... Now and forever..."** the Sessional Hymn of the Forefeast; after the 6th, the Resurrectional Kontakion-Ikos; after the 9th, the Resurrectional Exaposteilarion, **"Glory..."** of the Dedication, **"Now and forever..."** of the Forefeast.
+3. Four Canons, on 14: the Resurrectional with the Irmos on 4, and Marian on 2, and of the Dedication on 4, and of the Forefeast on 4. — The Katavasia of the row: **"A cross did Moses trace"** (*Кре́стъ начерта́въ*). After the 3rd Ode, the Kontakion-Ikos and Sessional Hymn of the Dedication, **"Glory... Now and forever..."** the Sessional Hymn of the Forefeast; after the 6th, the Resurrectional Kontakion-Ikos; after the 9th, the Resurrectional Exaposteilarion, **"Glory..."** of the Dedication, **"Now and forever..."** of the Forefeast.
 4. At the Praises (*Хвали́техъ*), 8 Stichera: 4 Resurrectional, and 4 of the Dedication with two proper refrains; **"Glory..."** the Gospel Sticheron, **"Now and forever..." "Most blessed art thou"** (*Преблагослове́нна есѝ*).
 
 ---
@@ -294,7 +294,7 @@ At all [the Hours], the Resurrectional Troparion; then **"Glory..."** at the 1st
 
 **At the Divine Liturgy**
 1. After the Entrance, the Resurrectional Troparion, and of the Dedication, and of the Forefeast; the Resurrectional Kontakion, **"Glory..."** of the Dedication, **"Now and forever..."** of the Forefeast.
-2. The Prokimenon, Alleluia, Epistle, and Gospel first of the Sunday before the Exaltation (the Epistle-Gospel of the row under the pericope), then of the Dedication; the Communion Hymn: **"Praise the Lord"** (*Хвали́те*), and of the Dedication.
+2. The Prokeimenon, Alleluia, Epistle, and Gospel first of the Sunday before the Exaltation (the Epistle-Gospel of the row under the pericope), then of the Dedication; the Communion Hymn: **"Praise the Lord"** (*Хвали́те*), and of the Dedication.
 
 **September 14**
 **The Universal Exaltation of the Precious Cross**

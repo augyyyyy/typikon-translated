@@ -21,7 +21,7 @@ In thee do we have a wall and a haven, and an acceptable...
 ...intercessor before the God Who was born of thee, O unwedded Mother of God: thou art the salvation of the faithful.
 
 *Canon to the Martyrs, Hierarchs, Venerable Ones, and the Departed, Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us sing unto the Lord, Who led His people through the Red Sea: a song of victory, for He is glorified.
 
 *Holy Martyrs, pray to God for us.*
@@ -41,7 +41,7 @@ When Thou, the most righteous Judge, comest to execute righteous judgment, O Wor
 Knowing thee to have born God, O Virgin, the choir of women, having suffered, was brought after thee unto Him.
 
 *Another Canon for the Departed, Tone 8.*
-*Ode 1. Heirmos: Traversing the water...*
+*Ode 1. Irmos: Traversing the water...*
 *Verse: God is marvelous in His saints, the God of Israel. (Ps. 67:36)*
 *Troparion 1:*
 Emulating by their death the death of Christ, and by their sufferings His honorable Passion, all the martyrs obtained the divine and blessed life.
@@ -58,7 +58,7 @@ Granting richly unto Thy servants whom Thou hast received, O much-merciful One, 
 Thou didst conceive the Word of the Father, hypostatically united in the flesh, Who through thee, O all-immaculate Maiden, abolished hades by divine power.
 
 *Canon to the Martyrs, Hierarchs, and Venerable.*
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Word Who by the word didst establish the heavens: establish our mind and heart, that we may glorify Thee, the Savior of our souls.
 
 *Troparion 1:*
@@ -80,7 +80,7 @@ Jesus, Who is...
 ...nowhere contained, roomily took up His dwelling within thy sanctified womb, O all-pure, all-hymned Virgin.
 
 *Another Canon for the Departed.*
-*Ode 3. Heirmos: O Lord, Builder of the vault of heaven...*
+*Ode 3. Irmos: O Lord, Builder of the vault of heaven...*
 *Troparion 1:*
 Having been cleansed from the ancient ancestral fall by Baptism and regeneration, and sprinkled with the streams of your own blood, O blessed ones, ye reign with Christ.
 
@@ -97,7 +97,7 @@ He Who was incarnate of thy womb and became man, Who is pre-eminently the only L
 As the first-fruits of nature, unto the Creator of creation the universe offers Thee, O Lord, the God-bearing martyrs: by their prayers preserve in profound peace Thy Church and Thy city, for the sake of the Mother of God, O Thou Who alone art much-merciful.
 
 *Canon to the Martyrs, Hierarchs, and Venerable.*
-*Ode 4. Heirmos: I have heard, O Lord...*
+*Ode 4. Irmos: I have heard, O Lord...*
 *Troparion 1:*
 Having entered the spiritual arena, burning in spirit, O divinely-blessed sufferers: ye burned up material deceit.
 
@@ -116,7 +116,7 @@ Deign to grant that Thy servants whom Thou hast translated, O Most Good One, may
 Above the laws of nature, O unwedded Bride of God, thou didst bear the Law-giver of the Divine Father, Who renews fallen human nature.
 
 *Another Canon for the Departed.*
-*Ode 4. Heirmos: Thou art my strength, O Lord...*
+*Ode 4. Irmos: Thou art my strength, O Lord...*
 *Troparion 1:*
 That they might behold Thy glory, O Master, and radiantly obtain the light-giving beams of Thy brightness in heaven, the divine martyrs endured to bear every manner of torment, singing unto Thee, O Christ: Glory to Thy power, O Lover of mankind!
 
@@ -133,7 +133,7 @@ Thou art the boast of the faithful...
 ...O unwedded one, thou art the mediatress, thou art the refuge of Christians, a wall and a haven; unto thy Son dost thou bear supplications, O all-immaculate one, and dost save from calamities those who know thee in faith and love as the pure Mother of God.
 
 *Canon to the Martyrs, Hierarchs, and Venerable.*
-*Ode 5. Heirmos: Enlighten us by Thy commandments...*
+*Ode 5. Irmos: Enlighten us by Thy commandments...*
 *Troparion 1:*
 The divine martyrs endured bodily wounds, and therefore ever heal our wounds, wounding the demons.
 
@@ -150,7 +150,7 @@ Having slain death by Thy death, O Immortal One: as Lover of mankind give rest u
 Thou didst abolish the condemnation of our forebears, O pure one, having borne in the flesh Jesus, the only Lord Who justifies all.
 
 *Another Canon for the Departed.*
-*Ode 5. Heirmos: Why hast Thou cast me off from Thy presence...*
+*Ode 5. Irmos: Why hast Thou cast me off from Thy presence...*
 *Troparion 1:*
 Having compassion, deign to account the departed worthy of Thine ineffable glory and of Thy blessedness which is beyond word, in the dwellings of the saints, where is the delightful voice of those that keep festival in the passionless life, O only Lover of mankind.
 
@@ -168,7 +168,7 @@ Thou wast revealed as our cleansing, our righteousness, and redemption, and by T
 Condescending in mercy, O Compassionate One, Thou didst take upon Thyself the measure of human nature, adorned with divine glory in the highest, taking from virginal loins flesh ensouled and rational, whereby Thou didst destroy death.
 
 *Canon to the Martyrs, Hierarchs, and Venerable.*
-*Ode 6. Heirmos: Cleanse me, O Savior, for many are my transgressions...*
+*Ode 6. Irmos: Cleanse me, O Savior, for many are my transgressions...*
 *Troparion 1:*
 By your honorable wounds ye heal spiritual infirmities, and ever remove the festerings of bodies, wounding the hosts of wicked demons, O holy martyrs.
 
@@ -188,7 +188,7 @@ Thou Who art life unto the living, O Word, and rest unto the dead...
 The radiance of the Father was made manifest in thee, O pure one; and having dispelled the darkness of polytheism by the immaterial beams of His Godhead, He enlightened the world.
 
 *Another Canon for the Departed.*
-*Ode 6. Heirmos: Cleanse me, O Savior...*
+*Ode 6. Irmos: Cleanse me, O Savior...*
 *Troparion 1:*
 Thy martyrs, O Savior, endured many tortures, their souls having been wounded by Thy love, O Holy One, desiring Thine everlasting glory and sweet communion with Thee.
 
@@ -212,7 +212,7 @@ Thou alone art immortal, Who hast made and fashioned man...
 ...for we mortals were fashioned from the earth, and unto the same earth shall we go, as Thou didst command Who didst fashion me and say unto me: For dust thou art, and unto dust shalt thou return; whither all we mortals go, making our funeral weeping the song: Alleluia.
 
 *Canon to the Martyrs, Hierarchs, and Venerable.*
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The godly children in Babylon bowed not down unto the golden image, but bedewed in the midst of the fiery furnace, sang a hymn, saying: Blessed art Thou, O God of our fathers!
 
 *Troparion 1:*
@@ -234,7 +234,7 @@ Having received into thy womb...
 ...the Word entirely incarnate, as thou art pure: entreat Him, O all-pure one, to cleanse of sins the soul and body of him that flees unto thee and honors thee in faith.
 
 *Another Canon for the Departed.*
-*Ode 7. Heirmos: The Hebrew children in the furnace trampled...*
+*Ode 7. Irmos: The Hebrew children in the furnace trampled...*
 *Troparion 1:*
 All the desire of the martyrs was extended toward the one Master, being united unto Him in love, and singing: Blessed art Thou, O Lord God of our fathers!
 
@@ -248,7 +248,7 @@ Fill with joy and gladness Thy servants whom Thou hast translated, O Bountiful O
 Thou didst loose the curse of Eve, for thou didst pour thyself forth as an all-immaculate virgin, pouring forth a wellspring of blessing unto those who cry: Blessed, O all-pure one, is the fruit of thy womb!
 
 *Canon to the Martyrs, Hierarchs, and Venerable.*
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The God-proclaiming children in the furnace trampled upon the fire and flame, rejoicing and singing: Bless the Lord, all ye works of the Lord!
 
 *Troparion 1:*
@@ -269,7 +269,7 @@ O Righteous Judge, when Thou shalt come to judge: preserve uncondemned those who
 Appear, O Maiden, and by thine illumination drive away the dark clouds of my soul, who didst bring forth the Sun of righteousness.
 
 *Another Canon for the Departed.*
-*Ode 8. Heirmos: When the musical instruments sounded together...*
+*Ode 8. Irmos: When the musical instruments sounded together...*
 *Troparion 1:*
 Having passed beyond earthly passions, the true martyrs received heavenly crowns, crying unto Thee unceasingly: Praise ye the Lord, and supremely exalt Him unto all ages!
 
@@ -286,7 +286,7 @@ O Mary...
 ...Virgin Mother of God, who in the flesh didst bear God the Savior unto men: save those who sing of thy childbearing in faith and supremely exalt it unto all ages.
 
 *Canon to the Martyrs, Hierarchs, and Venerable.*
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Thee, the unwedded Mother of God and Virgin, who above understanding didst bear by the word the true God, higher than the most pure powers: with unceasing glorifications do we magnify.
 
 *Troparion 1:*
@@ -307,7 +307,7 @@ Of the honor and eternal glory whereof all the saints of Christ were accounted w
 Holding the fullness of good things in thy hands, O all-immaculate one: fulfill our supplications, the prayers of thy servants; and direct our journeyings toward God, strengthening us to live in virtues.
 
 *Another Canon for the Departed.*
-*Ode 9. Heirmos: Every ear trembled at the ineffable...*
+*Ode 9. Irmos: Every ear trembled at the ineffable...*
 *Troparion 1:*
 Possessing the invincible and unconquerable strength of Christ, O martyrs: ye brought to naught the godless decree of the torturers, and manifestly were accounted worthy of the Heavenly Kingdom, enlightened by the beams of the Trinity, O praiseworthy ones.
 

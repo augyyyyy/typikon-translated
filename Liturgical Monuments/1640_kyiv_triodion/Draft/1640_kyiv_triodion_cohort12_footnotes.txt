@@ -2,7 +2,7 @@
 
 [^277]: The ascetic Catecheses (*Оглашения*) of Saint Theodore the Studite (*Ѡ҆глаше́нїа Стꙋди́това*, PG 99:503–688) appointed to be read during the First Hour on weekdays throughout Great Lent according to the ancient Studite and Sabbaite monastic Typika.
 
-[^278]: Rubrical instruction for the Ecclesiarch (*Є҆кклисїа́рхъ*) and Canonarch (*Канаона́рхъ*) regulating the precise liturgical protocol for chanting the Sixth Hour Troparion and announcing the tone of the Old Testament Paroimia Prokimena without prefacing them with the standard liturgical titles.
+[^278]: Rubrical instruction for the Ecclesiarch (*Є҆кклисїа́рхъ*) and Canonarch (*Канаона́рхъ*) regulating the precise liturgical protocol for chanting the Sixth Hour Troparion and announcing the tone of the Old Testament Paroimia Prokeimena without prefacing them with the standard liturgical titles.
 
 [^279]: Ancient canonical and liturgical decree rooted in the Palestinian Sabbaite tradition, prohibiting the celebration of both the full Divine Liturgy and the Liturgy of the Presanctified Gifts on Wednesday and Friday of Cheesefare Week because full aliturgical fasting discipline begins on these days.
 
@@ -26,4 +26,4 @@
 
 [^289]: Patristic reading from the Lenten Sobornik: the Homily of Saint Anastasius, Abbot of Mount Sinai (*In psalmum sextum*, PG 89:1077–1116) appointed for Matins of Cheesefare Thursday.
 
-[^290]: Marginal cross-reference in body rubric: `л҃ п҃ѕ.` (see fol. 86), referencing folio 86 of the 1640 Kyiv Triodion (physical leaf p100), governing the rule of combining Octoechos, Menaion, and Triodion canons when the Tri-ode has two heirmoi.
+[^290]: Marginal cross-reference in body rubric: `л҃ п҃ѕ.` (see fol. 86), referencing folio 86 of the 1640 Kyiv Triodion (physical leaf p100), governing the rule of combining Octoechos, Menaion, and Triodion canons when the Tri-ode has two irmoi.

@@ -7,7 +7,7 @@
 
 *Theotokion:* Pray Thou unto God, Whom Thou didst bear, O Pure One, that they may be saved who hymn Thee, from the bondage of the deceiver; for Thou alone art our protectress![^2493]
 
-*Another Heirmos, Tone 6. Upon the Cross Thy divine emptying:*[^2494]
+*Another Irmos, Tone 6. Upon the Cross Thy divine emptying:*[^2494]
 
 *Troparion:* As the Creator of human nature, as the Fountain of mercy and the Wealth of loving-kindness, Thou hadst compassion, O Lover of mankind, upon her who fled unto Thee, and didst snatch her from the destructive beast![^2495]
 
@@ -17,7 +17,7 @@
 
 *Theotokion:* Thou didst surpass even the heavenly mind, O spiritual heaven of the King of all; for outside the laws of nature, O Pure One, Thou didst bear the Lawgiver and Creator of all![^2498]
 
-*Ode 5. Heirmos: Why hast Thou cast me off:*[^2499]
+*Ode 5. Irmos: Why hast Thou cast me off:*[^2499]
 
 === LEAF p782 ===
 *Troparion:* When the rich man saw Lazarus in the bosom of Abraham, rejoicing in light and glory, he cried out: "Father Abraham, have mercy on me who am burned in the fire, and have my tongue grievously in flame!"[^2500]
@@ -28,7 +28,7 @@
 
 *Theotokion:* Having acquired maternal boldness toward Thy Son, O All-Pure One, despise not kindred care for us, we pray Thee; for Thee alone, as Christians, do we offer unto the Master as an acceptable propitiation![^2503]
 
-*Another Heirmos. Of Thy theophany, O Christ:*[^2504]
+*Another Irmos. Of Thy theophany, O Christ:*[^2504]
 
 *Troparion:* Moses was glorified of old on Sinai, the most glorious one mystically beholding the back parts of God (Exod. 33:23); he described the strange wonder; and now Mary, fervently falling down before the all-pure image of the Manna-receiving Urn, leads an angelic life![^2505]
 
@@ -41,7 +41,7 @@
 
 *Theotokion:* Taught concerning the mystery that is in Thee by mystical theologies, O All-Pure One, the choir of Prophets foretold Thee in diverse manners; and now this Mary, falling down before the all-pure image of the Manna-receiving Urn, is a pledge for sinners unto God![^2508]
 
-*Ode 6. Heirmos: Cleanse me, O Savior:*[^2509]
+*Ode 6. Irmos: Cleanse me, O Savior:*[^2509]
 
 *Troparion:* The rich man condemned himself unto the fiery flame by a voluptuous life; but Lazarus the poor man, encompassed by poverty in life, was accounted worthy of unending joy![^2510]
 
@@ -51,7 +51,7 @@
 
 *Theotokion:* May we be delivered from grievous transgressions by Thy prayers, O pure Mother of God, and may we receive divine illumination from the Son of God, Who was ineffably incarnate of Thee![^2513]
 
-*Another Heirmos, Tone 6. The lowest abyss:*[^2514]
+*Another Irmos, Tone 6. The lowest abyss:*[^2514]
 
 *Troparion:* The angelic hosts rejoice over thee, O Mary, beholding in thee, O venerable one, a life equal unto theirs, and they cry aloud glory unto God![^2515]
 
@@ -83,7 +83,7 @@ The venerable Mary was from Egypt. From her youth she lived at first in wantonne
 
 *[Admonition: Whosoever desires to know more perfectly concerning the Life of this Venerable Mother, let him read the Account concerning her by Saint Sophronius, Patriarch of Jerusalem, which is placed at the very end of this Book[^2526]. For not only on Thursday of the Fifth Week of the Fast, of the Great Canon, where it is properly appointed to be used, but also here it may be read with spiritual profit by the diligent.]*[^2527]
 
-*Ode 7. Heirmos: Having arrived from Judea:*[^2528]
+*Ode 7. Irmos: Having arrived from Judea:*[^2528]
 
 *Troparion:* Even as Job of old [sat] in the dunghill of worms, so also Lazarus sat in the dunghill before the gates of the rich man, crying: O God of our fathers, blessed art Thou![^2529]
 
@@ -96,7 +96,7 @@ The venerable Mary was from Egypt. From her youth she lived at first in wantonne
 
 *Theotokion:* Incarnate from the virginal womb, Thou wast revealed for our salvation; therefore knowing Thy Mother to be the Theotokos, gratefully we cry aloud: O God of our fathers, blessed art Thou![^2532]
 
-*Another Heirmos, Tone 6. The Children in Babylon:*[^2533]
+*Another Irmos, Tone 6. The Children in Babylon:*[^2533]
 
 *Troparion:* The most great among fathers, traversing the wilderness, the wise Zosimas was accounted worthy to behold the venerable woman, and cried: Blessed is the God of our fathers![^2534]
 
@@ -106,7 +106,7 @@ The venerable Mary was from Egypt. From her youth she lived at first in wantonne
 
 *Theotokion:* Ineffably Thou didst conceive, remaining a virgin, O All-Pure One, and didst bear for the world salvation, Christ our God; therefore all we the faithful magnify Thee with hymns![^2537]
 
-*Ode 8. Heirmos: Sevenfold:*[^2538]
+*Ode 8. Irmos: Sevenfold:*[^2538]
 
 *Troparion:* In scarlet raiment, and fine linen, and purple, the wretched rich man arrayed himself brightly of old; while poor Lazarus lay grievously at his gates, desiring to be filled with the crumbs falling from the table, and no one gave unto him; therefore he reigns with Christ in glory![^2539]
 
@@ -119,7 +119,7 @@ The venerable Mary was from Egypt. From her youth she lived at first in wantonne
 
 *Triadikon:* O thrice-radiant Godhead, shining forth a single radiance from one tripersonal nature: the Unoriginate Begetter, the Word consubstantial with the Father, and the co-reigning consubstantial Spirit: ye Children, bless; ye priests, hymn; ye people, supremely exalt unto all ages![^2542]
 
-*Another Heirmos, Tone 6. Be astonished, O heaven, and afraid:*[^2543]
+*Another Irmos, Tone 6. Be astonished, O heaven, and afraid:*[^2543]
 
 *Troparion:* Thou Who searchest the depths of the heart, foreknowing all our affairs before being: from a distressing life Thou didst snatch her who fled unto Thee, O Savior, who cries out incessantly unto Thy love for mankind: Ye priests, bless; ye people, supremely exalt Him unto ages![^2544]
 
@@ -132,7 +132,7 @@ The venerable Mary was from Egypt. From her youth she lived at first in wantonne
 
 *Theotokion:* He Who is Master of all the ages renewed me wholly for the sake of goodness in Thy womb, O Pure One, without departing from the properties of His own nature; therefore as the cause of our salvation, we hymn Thee with songs unto all ages![^2547]
 
-*Ode 9. Heirmos: Thee, the unwedded:*[^2548]
+*Ode 9. Irmos: Thee, the unwedded:*[^2548]
 
 *Troparion:* Make me like poor Lazarus, O Christ, I pray Thee, destroying my desires for pleasures, as Thou art God by nature; and make me rich in virtues, that in faith I may magnify Thee in hymnody![^2549]
 
@@ -142,7 +142,7 @@ The venerable Mary was from Egypt. From her youth she lived at first in wantonne
 
 *Theotokion:* Thee, who didst bear in Thine arms the invisible God Who is hymned in the heavens by every creature, and through Thee ever grants us salvation, we magnify in faith![^2552]
 
-*Another Heirmos, Tone 6. Lament Me not, O Mother:*[^2553]
+*Another Irmos, Tone 6. Lament Me not, O Mother:*[^2553]
 
 *Troparion:* Readily didst thou endure the wilderness toil, O mother, strengthened by the sovereign power of Christ; for with streams of divine tears didst thou quench the defiled thoughts that assailed thee, O honorable one, height of ascetics, boast of the venerable![^2554]
 

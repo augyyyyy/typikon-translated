@@ -96,9 +96,9 @@ all-blessed one, thou didst live upon earth like an Angel: for having put to dea
 *After Psalm 50, Sticheron, Tone 6:*
 Ascending upon the divinely flowing chariot to heaven, by virtues thou didst reach the utmost city through fasting. Going forth from earth unto the sublime beauties of Jerusalem, and worthily receiving honor for thy afflictions and labors, thou rejoicest with the heavenly ranks, O all-blessed one, having become an heir of eternal good things and a citizen of the Kingdom: but pray, O god-bearing Theodosius, unto the Savior of all, to give peace to the world and to save our souls.
 
-*The Canon of the Feast, with the Heirmos to 6; and two Canons of the Saint to 8. Tone 8.*
+*The Canon of the Feast, with the Irmos to 6; and two Canons of the Saint to 8. Tone 8.*
 
-*First Canon of the Saint. Tone 8. Ode 1. Heirmos:*
+*First Canon of the Saint. Tone 8. Ode 1. Irmos:*
 *The wonder-working rod of Moses, striking the sea crosswise and dividing it, once drowned the chariot-driving Pharaoh, but saved the fugitive pedestrian Israel, who sang a song unto God.*
 
 *Troparion:*
@@ -117,7 +117,7 @@ The Word of God, taking flesh from thy all-pure womb, O all-pure Virgin, illumin
 *Theotokion (continued):*
 and led them up unto the heavens.
 
-*Second Canon of the Saint. Tone 6. Ode 1. Heirmos:*
+*Second Canon of the Saint. Tone 6. Ode 1. Irmos:*
 *Having traversed the deep on foot as if upon dry land, Israel, beholding the pursuer Pharaoh engulfed, cried aloud: Let us sing a song of victory unto God!*
 
 *Troparion:*
@@ -134,7 +134,7 @@ The Word of God, Who exists before the morning star, appeared unto us as man, be
 
 *Katavasia of the Feast.*
 
-*Ode 3. First Canon of the Saint. Tone 8. Heirmos:*
+*Ode 3. First Canon of the Saint. Tone 8. Irmos:*
 *O Lord, Supreme Fashioner of the heavenly circle and Builder of the Church, do Thou establish me in Thy love, O Summit of desires, Firm Foundation of the faithful, O only Lover of mankind.*
 
 *Troparion:*[^28]
@@ -149,7 +149,7 @@ Thou didst become an acquirer of monastic rules from the years of youth, O fathe
 *Theotokion:*
 Rejoice, thou who alone didst bear the Lord of all; rejoice, thou who didst proclaim joy unto men; rejoice, tabernacle and unquarried mountain: the confirmation of the faithful, O only all-hymned one.
 
-*Second Canon of the Saint. Tone 6. Ode 3. Heirmos:*
+*Second Canon of the Saint. Tone 6. Ode 3. Irmos:*
 *There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.*
 
 *Troparion:*
@@ -170,7 +170,7 @@ Beyond human understanding wast thou shown forth, O venerable one, upon earth: s
 
 *Glory, both now, of the Feast.*
 
-*Ode 4. First Canon of the Saint. Tone 8. Heirmos:*
+*Ode 4. First Canon of the Saint. Tone 8. Irmos:*
 *Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who didst not leave the bosom of the Father, and didst visit our poverty. Therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!*
 
 *Troparion:*
@@ -185,7 +185,7 @@ Sprinkling thyself with spiritual rain, and being watered from the living founta
 *Theotokion:*
 Who is able worthily to tell the depth of thy wonders, O pure one? For through thee the whole world, offering praise unto thee, is shown mercy, and is delivered from grievous misfortunes, and from diverse evils, enemies, and temptations.
 
-*Second Canon of the Saint. Tone 6. Ode 4. Heirmos:*
+*Second Canon of the Saint. Tone 6. Ode 4. Irmos:*
 *Christ is my power, God and Lord, the venerable Church divinely sings, crying out from a pure mind, keeping festival in the Lord.*
 
 === LEAF p28 === (Fol. 14v)
@@ -201,7 +201,7 @@ Ask remission of sins for us, O servant and defender of God, we thy flock cry un
 *Theotokion:*
 The Word of God, Who shone forth from the Father, sanctified thy all-pure womb: and for the sake of His abundant goodness delivered the human race from the ancient curse.
 
-*Ode 5. First Canon of the Saint. Tone 8. Heirmos:*
+*Ode 5. First Canon of the Saint. Tone 8. Irmos:*
 *Why hast Thou cast me off from Thy presence, O unwaning Light, and an alien darkness has covered me, the wretched one? But convert me, and direct my paths unto the light of Thy commandments, I pray Thee.*
 
 *Troparion:*
@@ -216,7 +216,7 @@ Thou didst hymn the compassionate Savior in the midst of the Church. Therefore H
 *Theotokion:*
 Thou wast higher than the heavenly hosts, O thou full of God's grace, who didst conceive the Word Who made all things by a word, and didst bear Him Who was ineffably begotten of the Father before the ages.
 
-*Second Canon of the Saint. Tone 6. Ode 5. Heirmos:*
+*Second Canon of the Saint. Tone 6. Ode 5. Irmos:*
 *With Thy divine light, O Good One, illumine, I pray Thee, the souls of those who lovingly wake early unto Thee, that they may know Thee, O Word of God, as the true God, Who callest them from the darkness of sin.*
 
 *Troparion:*
@@ -232,7 +232,7 @@ Thou wast an instructor unto monastics, and a shepherd unto the sheep being past
 *Theotokion:*
 Finding thee a holy house, He Who dwells in the heavens willingly settled in thy womb. Therefore with thankful voices we ever hymn thy all-pure childbearing, as we stand in thy house.
 
-*Ode 6. First Canon of the Saint. Tone 8. Heirmos:*
+*Ode 6. First Canon of the Saint. Tone 8. Irmos:*
 *I will pour out my prayer unto the Lord, and unto Him will I declare my afflictions, for my soul is full of evils, and my life draws near unto Hades; and I pray as Jonah: Lead me up from corruption, O God!*
 
 *Troparion:*
@@ -247,7 +247,7 @@ Imitating Him Who washed the feet of His disciples, O god-wise one, thou didst c
 *Theotokion:*
 The crafty enemy was slain through thee, O Theotokos, who formerly destroyed the whole creation by corruption; and we who were dead have ascended unto life through thee: for in truth thou didst give birth unto Life, the Lord of all.
 
-*Second Canon of the Saint. Tone 6. Ode 6. Heirmos:*
+*Second Canon of the Saint. Tone 6. Ode 6. Irmos:*
 *Beholding the sea of life surging with the storm of temptations, and fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Most Merciful One!*
 
 *Troparion:*
@@ -273,7 +273,7 @@ Today let us honor the star of Rus', which shone forth from the East and came un
 *Ikos:*
 Who is able to recount thy struggles, O father? Or who shall number the multitudes of thy labors and marvelous wonders? For while yet in the flesh, thou didst see the bodiless one conversing with thee in bodily form, and bringing thee a gift, gold sent by God.[^32] Beyond man wast thou shown forth, through humility and a gentle disposition, and filled with spiritual wisdom: therefore receiving the Spirit within thyself, thou wast seen in light, shining like the sun. And me who hymn thee, illumine by thy radiance, O venerable one of the monastic rule, divine Theodosius.
 
-*Ode 7. First Canon of the Saint. Tone 8. Heirmos:*
+*Ode 7. First Canon of the Saint. Tone 8. Irmos:*
 *The Children coming out of Judea once in Babylon trampled the flame of the furnace by their faith in the Trinity, singing: O God of our fathers, blessed art Thou!*
 
 *Troparion:*
@@ -288,5 +288,5 @@ An ornament unto monastics and a path of salvation unto men wast thou: for havin
 *Theotokion:*
 Taking flesh from the virginal womb, O Christ, Thou hast appeared for our salvation. Therefore knowing Thy Mother to be the Theotokos, with thanksgiving we sing: Blessed is the God of our fathers!
 
-*Second Canon of the Saint. Tone 6. Ode 7. Heirmos:*
+*Second Canon of the Saint. Tone 6. Ode 7. Irmos:*
 *The Angel made the furnace pour down dew upon the holy Children, but the command of God, consuming the Chaldeans, persuaded the tyrant to cry: Blessed art Thou, O God of our fathers!*

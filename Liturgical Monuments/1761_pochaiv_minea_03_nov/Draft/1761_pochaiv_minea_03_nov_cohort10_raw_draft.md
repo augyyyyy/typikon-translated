@@ -11,7 +11,7 @@ Having accounted as the arrows of infants all the assaults of the evil one,[^391
 *Theotokion:*
 As blessed among women, the all-blessed Theoktiste set thee, O Birthgiver of God, as her noetic defense; having wrought strength through thee, she brought to naught those who afflicted her.
 
-*Ode 6. Heirmos:*[^392]
+*Ode 6. Irmos:*[^392]
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven I cry unto Thee: Lead up my life from corruption, O Greatly Merciful One!
 
 *Troparia:*
@@ -38,7 +38,7 @@ O unwedded, pure Virgin Birthgiver of God, sole intercessor and protection of th
 
 The undefiled Ewe-lamb, beholding the Lamb and Shepherd hanging dead upon the Tree, weeping said, crying aloud with a mother's voice: How shall I endure Thy descent beyond words, O my Son, and Thy voluntary passions, O all-good God?
 
-*Ode 7. Heirmos:*[^394]
+*Ode 7. Irmos:*[^394]
 The angel made the furnace drop dew for the venerable youths, while the command of God, consuming the Chaldeans, persuaded the tyrant to cry aloud: Blessed art Thou, O God of our fathers!
 
 *Troparia:*
@@ -51,7 +51,7 @@ He came bearing that which was desired, and placed it reverently into thy hand; 
 *Theotokion:*
 Thou hast received thy handmaid who lived well-pleasing unto thee, O all-hymned one, and hast counted her worthy of ineffable divine good things; by her prayers make us also partakers of incorruptible food, O pure one!
 
-*Ode 8. Heirmos:*[^396]
+*Ode 8. Irmos:*[^396]
 Out of the flame Thou didst pour forth dew for the venerable ones, and didst consume with water the sacrifice of the righteous one; for Thou dost accomplish all things, O Christ, simply by willing them: Thee do we exalt above all unto all ages!
 
 *Troparia:*
@@ -70,7 +70,7 @@ I venerate the virtues of the saints, O Birthgiver of God, yet I have not acquir
 
 acquired; but as thou art merciful, have compassion on my senses, and deliver me from the all-evil habit!
 
-*Ode 9. Heirmos:*[^397]
+*Ode 9. Irmos:*[^397]
 It is not possible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the Word incarnate became visible unto men: Whom magnifying with the heavenly hosts, we call thee blessed!
 
 *Troparia:*
@@ -106,7 +106,7 @@ When the ewe-lamb, the blameless Virgin, beheld Thee lifted up upon the Cross, w
 *One canon of both martyrs, and two of the venerable woman.*[^401]
 
 *Canon of the Martyrs, having the acrostic: "Thou bearest profit unto those who praise thee, O blessed one. Joseph." Tone 4.*[^402]
-*Ode 1. Heirmos:*[^403]
+*Ode 1. Irmos:*[^403]
 I will sing unto Thee, O Lord my God, for Thou hast led forth the people from the bondage of Egypt, and hast covered the chariots and power of Pharaoh!
 
 *Troparia:*
@@ -120,7 +120,7 @@ Strengthened by heavenly power, O Onesiphorus, thou didst rush unto grievous tor
 Thou didst bring to a stop the tyranny of death, having given birth unto the immortal Life, the Creator Christ our Deliverer, O Virgin unwedded!
 
 *Another Canon of the Venerable Woman, having the acrostic: "I worthily sing the glory of Matrona. Joseph." Tone 8.*[^404]
-*Ode 1. Heirmos:*[^405]
+*Ode 1. Irmos:*[^405]
 Let us sing unto the Lord, all ye peoples, Who drowned Pharaoh in the Red Sea, singing a song of victory, for He has been glorified!
 
 *Troparia:*
@@ -133,7 +133,7 @@ Thou wast shown forth as an honorable vessel unto the Master, having cleansed th
 *Theotokion:*
 O full of grace, entreat Him Who was well pleased beyond nature to be born of thee, to pacify and save all creation!
 
-*Ode 3. Heirmos:*[^406]
+*Ode 3. Irmos:*[^406]
 The bow of the mighty has grown weak, and the infirm have girded themselves with strength; therefore my heart is established in the Lord!
 
 === LEAF p95 ===
@@ -150,7 +150,7 @@ Having departed with thy whole mind unto Christ the Desired One, O blessed marty
 *Theotokion:*
 Look down, O all-pure one, to save me; for by divine nod thou didst incarnate God the Word Who orders all things, beyond word and thought!
 
-*Another Canon. Ode 3. Heirmos:*[^407]
+*Another Canon. Ode 3. Irmos:*[^407]
 Thou art the establishment of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee!
 
 *Troparia:*
@@ -187,7 +187,7 @@ O thou who didst give birth unto the Immutable God: by thy maternal prayers, O g
 *Stavrotheotokion:*
 Ever protected by the Cross of thy Son and God, O Virgin, we vanquish the demonic assaults and wiles, truly hymning thee as the real Birthgiver of God; and with love all generations call thee blessed, O all-pure one, as thou didst foretell; therefore grant remission of our transgressions by thy prayers!
 
-*Ode 4. Heirmos:*[^411]
+*Ode 4. Irmos:*[^411]
 For the sake of the love of Thine image, O Merciful One, Thou didst stand upon Thy Cross, and the nations melted away; for Thou, O Lover of mankind, art my strength and praise!
 
 *Troparia:*
@@ -202,7 +202,7 @@ The deceptive discourses were not able to deceive thee at all, who hadst noetica
 *Theotokion:*
 Thou didst give birth unto God the Word becoming incarnate, Who was well pleased through tender mercy to be made like unto all, O Maiden, all-blameless Sovereign Lady!
 
-*Another Canon. Ode 4. Heirmos:*[^412]
+*Another Canon. Ode 4. Irmos:*[^412]
 I heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and I glorified Thy Godhead!
 
 *Troparion:*
@@ -221,7 +221,7 @@ With valiant wisdom, having forsaken thy spouse and the turmoil of life, thou di
 *Theotokion:*
 Not leaving heavenly things, O all-pure one, God emptied Himself in thy womb, and the Measureless One is measured, having loosed the boundless transgressions of the world.
 
-*Ode 5. Heirmos:*[^413]
+*Ode 5. Irmos:*[^413]
 Thou, my Lord, hast come into the world as light, a holy light turning those who hymn Thee in faith from gloomy ignorance!
 
 *Troparia:*
@@ -234,7 +234,7 @@ Girded with the true warfare from God, having forsaken temporal power in faith, 
 *Theotokion:*
 The Uncontainable dwelt in thee and was contained, and showed thee forth wider than the heavens, O Virgin; therefore we call thee blessed!
 
-*Another Canon. Ode 5. Heirmos:*[^414]
+*Another Canon. Ode 5. Irmos:*[^414]
 Rising early we cry unto Thee, O Lord: Save us! For Thou art our God, and we know none other beside Thee!
 
 *Troparia:*
@@ -247,7 +247,7 @@ Offering all-night praise unto the Master, O Matrona, thou didst lull the bodily
 *Theotokion:*
 Thou didst give birth unto the Master of the living and the dead; slay the passions of my heart, O all-blameless one!
 
-*Ode 6. Heirmos:*[^416]
+*Ode 6. Irmos:*[^416]
 I came into the depths of the sea, and the tempest of many sins has submerged me; but as God, lead up my life from the depth, O Greatly Merciful One!
 
 *Troparia:*
@@ -265,7 +265,7 @@ Bound unto horses and dragged along by force through the most cruel disposition 
 *Theotokion:*
 Apart from the laws of nature, O Virgin, thou givest birth unto the Lawgiver Who renews our crushed nature; pray Him to save me who am crushed by sins!
 
-*Another Canon. Ode 6. Heirmos:*[^417]
+*Another Canon. Ode 6. Irmos:*[^417]
 I will pour out my prayer unto the Lord, and unto Him will I declare my sorrows; for my soul is filled with evils, and my life has drawn near unto Hades; and I pray like Jonah: Lead me up from corruption, O God!
 
 *Troparia:*
@@ -284,7 +284,7 @@ The pair of martyrs, having suffered valiantly, cast down the pride of the enemy
 *Ikos:*
 Christ's soldiers were able through divine strength, being firmly established, to cast down the counsels and wiles of the enemy; bound together unto wild horses and suffering lawfully, they ask of God for us forgiveness of debts, deliverance from impending temptations, and rescue from cruel evils; therefore we ever praise them as true pleasing servants unto God, who pray unceasingly for us all!
 
-*Ode 7. Heirmos:*[^419]
+*Ode 7. Irmos:*[^419]
 Of old in Babylon the Abrahamite youths trampled upon the flame of the furnace, crying aloud in hymns:
 
 === LEAF p99 ===
@@ -305,7 +305,7 @@ That ye might be counted worthy of blessed and immortal glory, ye suffered a ble
 *Theotokion:*
 Thou givest birth unto the Word incarnate of thy blood, Who was well pleased to deify earthly beings, O Virgin, as they hymn: Blessed art Thou, O God of our fathers!
 
-*Another Canon. Ode 7. Heirmos:*[^420]
+*Another Canon. Ode 7. Irmos:*[^420]
 The Hebrew youths in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages!
 
 *Troparia:*
@@ -316,7 +316,7 @@ Having forsaken the world, O honorable one, and the things in the world in divin
 *Theotokion:*
 Having loosed Eve's curse, He dwelt in the all-blameless Maiden, pouring forth a fountain of blessing for those who cry aloud: Blessed is the fruit of thy womb, O all-pure one!
 
-*Ode 8. Heirmos:*[^421]
+*Ode 8. Irmos:*[^421]
 Him Who was nailed in the flesh upon the Cross, and showed unto us a weapon for salvation: ye children, exalt Christ our God above all unto the ages!
 
 *Troparia:*
@@ -336,7 +336,7 @@ Ye were shown forth as coals kindled manifestly by the fire of the Comforter, O 
 *Theotokion:*
 Having found thee, O Maiden, as a chosen flower in the valleys of life, God the Word desired thy beauty, and became incarnate to deify the universe.
 
-*Another Canon. Ode 8. Heirmos:*[^423]
+*Another Canon. Ode 8. Irmos:*[^423]
 Having become victors over the tyrant and the flame by Thy grace, cleaving earnestly unto Thy commandments, the youths cried aloud: Bless the Lord, all ye works of the Lord!
 
 *Troparia:*
@@ -349,7 +349,7 @@ Having armed thyself with the weapons of the faith of abstinence, thou wast not 
 *Theotokion:*
 Behold, the Virgin, as Isaiah said in the Spirit,[^424] conceived in her womb Him Who delivered us from the belly of Hades, as we piously cry aloud: Bless the Lord, all ye works of the Lord, and exalt Him above all unto the ages!
 
-*Ode 9. Heirmos:*[^425]
+*Ode 9. Irmos:*[^425]
 Eve, through the sickness of disobedience, brought in the curse; but thou, O Virgin Birthgiver of God, through the bud of thy pregnancy didst blossom forth blessing unto the world: therefore we all magnify thee!
 
 *Troparia:*

@@ -6,7 +6,7 @@
 
 *At Ode 6, Martyr's Sessional Hymn in the Oktoechos in the Tone of the week.*[^516]
 
-*Ode 8, Tone 2. Heirmos: In the fiery furnace (Въ пе́щи ѻ҆́гненной):*
+*Ode 8, Tone 2. Irmos: In the fiery furnace (Въ пе́щи ѻ҆́гненной):*
 
 *Troparion 1:* Consumed with fire by pleasures and darkened in the sight of the soul, having renewed me with the fire of Thy fear, O Christ, illumine me with the light of salvation, that I may glorify Thee unto all ages!
 
@@ -16,7 +16,7 @@
 
 *Theotokion:* O pure one who hast made heavenly our earthly and corruptible nature, through thy fervent prayer make supplications and entreaties unto thy God and King and the God and King of all, that we may be directed aright!
 
-*Another Canon, of Lord Theodore. Tone the same. Heirmos: Him Who of old dewed (Дре́вле ѡ҆роси́вшаго):*[^517]
+*Another Canon, of Lord Theodore. Tone the same. Irmos: Him Who of old dewed (Дре́вле ѡ҆роси́вшаго):*[^517]
 
 *Troparion 1:* Let us, the faithful, brightly meet the entrance of the fast, and let us not mourn; but let us wash our faces with the water of dispassion, blessing and supreme-exalting Christ unto the ages!
 
@@ -42,7 +42,7 @@
 
 *Then the Stichologia of the Magnificat ("More honorable than the Cherubim").*[^518]
 
-*Ode 9, Tone 2. Heirmos: From God, God the Word (Ѿ бг҃а бг҃а сло́ва):*
+*Ode 9, Tone 2. Irmos: From God, God the Word (Ѿ бг҃а бг҃а сло́ва):*
 
 *Troparion 1:* Let the day of the fast be for thee, O soul, a putting away of sin, and at the same time an inclination toward God and adoption, so that thou mayest escape the precipices of evil, loving only the paths that lead unto that rest!
 
@@ -52,7 +52,7 @@
 
 *Theotokion:* Heal my passionate soul, enfeebled by all the assaults of the wicked demons, O all-pure Sovereign Lady, who didst bear the Healer, Christ the redemption of us who know thee as Maiden and incorrupt Virgin!
 
-*Another Canon, of Lord Theodore. Tone the same. Heirmos: Surpassing nature (Па́че є҆стества̀):*[^519]
+*Another Canon, of Lord Theodore. Tone the same. Irmos: Surpassing nature (Па́че є҆стества̀):*[^519]
 
 === LEAF p193 ===
 

@@ -25,7 +25,7 @@ When she beheld Thee nailed upon the Cross, O Lord, Thine ewe-lamb and Mother ma
 *And at each troparion we make 3 prostrations, saying also the verse:*
 **"Have mercy on me, O God, have mercy on me."**
 
-*Ode 1, Tone 6. Heirmos, twice: "A Helper and a Protector":*
+*Ode 1, Tone 6. Irmos, twice: "A Helper and a Protector":*
 
 *Troparion:*
 O Lamb of God, Who takest away the sins of all, take from me the heavy burden of sin, and as Thou art compassionate, grant me tears of compunction.
@@ -52,7 +52,7 @@ Super-essential Trinity, worshipped in Unity, take from me the heavy burden of s
 *Both now and ever, Theotokion:*
 O Mother of God, hope and protection of those who sing of thee, take from me the heavy burden of sin, and as pure Lady, receive me repenting.
 
-*Ode 2, Tone 6. Heirmos: "See, see, that I am God, Who rained manna, and poured forth water from the rock of old in the wilderness unto My people, by My right hand alone and by My power":*[^336]
+*Ode 2, Tone 6. Irmos: "See, see, that I am God, Who rained manna, and poured forth water from the rock of old in the wilderness unto My people, by My right hand alone and by My power":*[^336]
 
 *Troparion:*
 I have slain a man, he says, to my wounding, and a young man to my hurt: Lamech wailing cried out. But thou tremblest not, O my soul, having defiled the flesh and polluted the mind!
@@ -78,7 +78,7 @@ Unoriginate, uncreated Trinity, undivided Unity, receive me repenting, save me w
 *Both now and ever, Theotokion:*
 All-pure Lady, Mother of God, hope of those who flee unto thee and haven of those tossed by the tempest, with thy Creator and thy Son make the Compassionate One merciful also unto me by thy prayers!
 
-*Ode 3, Tone 6. Heirmos: "Establish, O Lord, upon the rock":*
+*Ode 3, Tone 6. Irmos: "Establish, O Lord, upon the rock":*
 
 *Troparion:*
 Thou hast rivaled Hagar of old, O soul, the Egyptian, having enslaved thy will and brought forth a new Ishmael, insolence!
@@ -105,7 +105,7 @@ Simple, uncreated Trinity, unoriginate Nature praised in Trinity of Hypostases, 
 *Both now and ever, Theotokion:*
 Timelessly from the Father a Son, in time, O Mother of God, without knowledge of man didst thou bear: a strange marvel, remaining a Virgin while nursing!
 
-*Ode 4, Tone 6. Heirmos: "The Prophet heard":*[^337]
+*Ode 4, Tone 6. Irmos: "The Prophet heard":*[^337]
 
 *Troparion:*
 The time of my life is short and full of pains and wickedness; but receive me in repentance and call me unto understanding, that I may not become the possession nor the food of the stranger: O Savior, do Thou Thyself have compassion on me!
@@ -138,7 +138,7 @@ Undivided in Essence, unconfused in Persons, I theologize Thee, the Trinitarian 
 Thou both givest birth and remainest a virgin, and abidest in both natures a Virgin: He Who is born renews the laws of nature, and the womb that bears not gives birth. Where God wills, the order of nature is overcome; for He does whatsoever He wills.
 
 === LEAF p135 ===
-*Ode 5, Tone 6. Heirmos: "Watching early from the night":*[^338]
+*Ode 5, Tone 6. Irmos: "Watching early from the night":*[^338]
 
 *Troparion:*
 Imitate the woman bowed down, O soul! Come, fall down at the feet of Jesus, that He may straighten thee, and that thou mayest walk uprightly in the paths of the Lord!
@@ -158,7 +158,7 @@ Thee, O Trinity, do we glorify, the one God: Holy, Holy, Holy art Thou, Father, 
 *Both now and ever, Theotokion:*
 From thee did God Who created the ages clothe Himself in my clay, O incorrupt and unwedded Virgin Mother, and united unto Himself human nature.
 
-*Ode 6, Tone 6. Heirmos: "I cried with my whole heart":*
+*Ode 6, Tone 6. Irmos: "I cried with my whole heart":*
 
 *Troparion:*
 I am that royal drachma which of old Thou didst lose, O Savior; but having kindled the lamp, Thy Forerunner, O Word, seek and find Thine image!
@@ -182,7 +182,7 @@ Thy womb bare God for us, formed like unto us: Him, as Creator of all, do thou i
 My soul, my soul, arise! Why sleepest thou? The end draws near, and thou art about to be troubled: awake therefore, that Christ God may spare thee, Who is everywhere present and fillest all things!
 
 === LEAF p136 ===
-*Ode 7, Tone 6. Heirmos: "We have sinned":*[^339]
+*Ode 7, Tone 6. Irmos: "We have sinned":*[^339]
 
 *Troparion:*
 My days have vanished as a dream of one awaking: therefore like Hezekiah I weep upon my bed that years of life may be added unto me; but what Isaiah shall stand before thee, O soul, if not the God of all?
@@ -208,7 +208,7 @@ O Trinity, simple, undivided, co-essential, and one Nature, Lights and Light, an
 *Both now and ever, Theotokion:*
 We hymn thee, we bless thee, we worship thee, O Mother of God, for from the inseparable Trinity thou didst bear the One Christ God, and didst thyself open the heavenly realms unto us who are upon the earth.
 
-*Ode 8, Tone 6. Heirmos: "Him Whom the hosts":*
+*Ode 8, Tone 6. Irmos: "Him Whom the hosts":*
 
 *Troparion:*
 Pouring out upon Thy head the vessel of tears as myrrh, O Savior, I cry unto Thee as the harlot who sought mercy: supplication I bring, and forgiveness I ask to receive.
@@ -235,7 +235,7 @@ Unoriginate Father, co-unoriginate Son, good Comforter, upright Spirit: Begetter
 *Both now and ever, Theotokion:*
 As from the dipping of purple dye, O All-Pure One, the spiritual purple robe of Emmanuel, His flesh, was woven within thy womb; therefore as truly the Mother of God do we honor thee.
 
-*Ode 9, Tone 6. Heirmos: "Incorruptible Conception":*[^340]
+*Ode 9, Tone 6. Irmos: "Incorruptible Conception":*[^340]
 
 *Troparion:*
 Have compassion, save me, O Son of David, have mercy, Who didst heal the demoniacs by a word; and utter unto me the voice of compassion, as unto the thief: Amen, I say unto thee, with Me shalt thou be in paradise when I come in My glory!
@@ -287,7 +287,7 @@ The Virgin and Thy Mother, O Christ, seeing Thee stretched out dead upon the Tre
 *Canon in the Menaion to 6, and the Triodia according to their order. We recite the fifth ode as usual.*
 
 === LEAF p139 ===
-*Ode 5, Tone 2. Heirmos: "Enlightenment of those who lie in darkness":*[^343]
+*Ode 5, Tone 2. Irmos: "Enlightenment of those who lie in darkness":*[^343]
 
 *Troparion:*
 Beholding sin within me, the crafty one hastens and works with sin: he rejoices truly over my destruction; but do Thou grant me amendment, O Savior, as a refuge unto what is good, I pray Thee.
@@ -301,7 +301,7 @@ O Thou Who wast put to death, stretched out upon the Cross, quicken my soul whic
 *Theotokion:*
 Enlightenment of my weakness, salvation of my darkened soul, O Pure One, save me, save me who am perishing, O Maiden, and clothe me in the garment of incorruption, who have corrupted myself with terrible transgressions!
 
-*Another [canon], the same Tone. Heirmos: "The night having passed":*
+*Another [canon], the same Tone. Irmos: "The night having passed":*
 
 *Troparion:*
 Thou wast well pleased to be crucified in the flesh at the place of the skull, O only Immortal One, making the human race immortal and reforming it, O Lord.
@@ -319,10 +319,10 @@ O Maiden of many names, rejoice, Mother of God: Ark, and Jar of Manna, and Table
 *Troparion:*
 Having bidden the world and those in the world to rejoice, now being crucified with Christ, let us endure insult, mockery, and the rest, that with Him we may be glorified.
 
-*Heirmos:*
+*Irmos:*
 The night having passed, the day hath drawn near, and the light hath shone upon the world: therefore the ranks of angels praise Thee, and all things glorify Thee.
 
-*Ode 8, Tone 2. Heirmos: "Into the fiery furnace":*
+*Ode 8, Tone 2. Irmos: "Into the fiery furnace":*
 
 *Troparion:*
 Having humbled Thyself, Thou wast lifted up upon the Cross out of compassion, lifting up him who fell of old through eating of the tree: therefore, O only All-Good One, we praise Thee glorified unto the ages.
@@ -337,7 +337,7 @@ I have been blinded by pleasures, I night-wander with a darkened soul, and the c
 *Theotokion:*
 In slothfulness have I spent my life, through the slumber of sin have I weighed down my soul: but I flee unto thy heavenly prayer; suffer me not, O all-pure Virgin, to fall asleep in death.
 
-*Another [canon]. Heirmos: "In the bush to Moses":*
+*Another [canon]. Irmos: "In the bush to Moses":*
 
 *Troparion:*
 Crowned with thorns and robed in a purple garment, Thou didst appear most fair, O Christ, in beauty beyond all the sons of men, shining with glory.
@@ -357,10 +357,10 @@ O pure Mother of God, heavenly Door, saving Gate, receive the supplication of al
 O Cross, scepter of Christ, horn of the Church, victory of kings, keeper of Christians: thou art my enlightenment, thou art also my boast unto all ages.
 
 *We praise, we bless, and we worship the Lord:*
-*Heirmos:*
+*Irmos:*
 In the bush to Moses on Mount Sinai, Him Who of old prefigured the marvel of the Virgin, sing, bless, and highly exalt unto all ages!
 
-*Ode 9, Tone 2. Heirmos: "He Who before the sun":*[^344]
+*Ode 9, Tone 2. Irmos: "He Who before the sun":*[^344]
 
 *Troparion:*
 Cleanse my soul, leprous with unlawful thoughts, by the sprinkling of Thy blood, O Word of God, and make me a partaker of Thy glory, O Christ, Who for my sake didst endure the inglorious crucifixion.
@@ -374,7 +374,7 @@ Making malice my food and negligence my drink, I remain in all things uncorrecte
 *Theotokion:*
 O destroyer of the fierce ancient decree, and correction of the first mother, cause of our race being united unto God, bridge unto the Creator: thee, O Mother of God, do we magnify.
 
-*Another [canon]. Heirmos: "Pure and all-immaculate":*
+*Another [canon]. Irmos: "Pure and all-immaculate":*
 
 *Troparion:*
 When Thou wast crucified upon the Tree, creation trembled; being God, Thou didst suffer in the flesh out of the compassion of Thy mercies, that Thou mightest save us.

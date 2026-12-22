@@ -8,7 +8,7 @@ Thou hast rendered unto me, Symeon cried aloud, the joy of Thy salvation, O Chri
 
 Anna, the chaste and venerable prophetess and elder, divinely and openly confessed the Sovereign Lady in the temple; and preaching the Mother of God unto all present, she magnified her.
 
-*Another Heirmos:*
+*Another Irmos:*
 Eve, through the sickness of disobedience, brought in a curse; but thou, O Virgin Birthgiver of God, through the burgeoning of thy childbearing, hast blossomed forth blessing unto the world. Therefore do we all magnify thee.
 
 *Troparia of the Saint:*
@@ -114,9 +114,9 @@ Him Who in the flesh became an infant of an unwedded Mother, thou didst embrace 
 
 *Glory... Both now..., the same.*
 
-*Canon of the Feast with the Heirmos to 8; and of the Saint to 4.*
+*Canon of the Feast with the Irmos to 8; and of the Saint to 4.*
 *Canon of the Feast, Tone 3.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The sun once traversed the dry land of the deep-bearing earth; for the water on both sides hardened like a wall for the people walking dryshod through the sea, and singing pleasingly unto God: Let us sing unto the Lord, for He is gloriously glorified![^137]
 
 *Troparia of the Feast:*
@@ -128,7 +128,7 @@ Ye heavens outspread with understanding, be glad, and rejoice, O earth! For comi
 
 *Canon of the Saint.*
 *Whose acrostic is: I hymn thee, the glory of monastics, O father. Tone 6.*[^138]
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Having walked on foot dryshod through the deep, Israel, seeing the pursuer Pharaoh drowned, cried aloud: Let us sing unto God a song of victory![^139]
 
 *Troparia of the Saint:*
@@ -144,7 +144,7 @@ Having brought thy mouth to the cup of wisdom, O all-wise one, thou didst draw f
 *Theotokion:*
 As upon a light cloud, the Creator came upon thee, O pure Sovereign Lady, that as the Mighty One He might cast down the handmade idols of Egypt, Christ being all-powerful.[^140]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 O Confirmation of those that hope in Thee, confirm, O Lord, the Church which Thou hast purchased with Thy precious Blood.[^141]
 
 *Troparia of the Feast:*
@@ -154,7 +154,7 @@ God the Word, correcting the first-formed man who through deception had become c
 
 The offspring of earth that had run back into it, the Creator showed forth as a nature conformed to God, having become an infant without change.
 
-*Another Heirmos:*
+*Another Irmos:*
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.[^142]
 
 *Troparia of the Saint:*
@@ -181,7 +181,7 @@ Thou Who art co-unoriginate with the Father wast born upon earth, the Incomprehe
 
 *If it is a fast, Glory... Both now..., Theotokion. But if it is Wednesday or Friday, Stavrotheotokion: written on the 3rd day of this month.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thy virtue, O Christ, hath covered the heavens; for having come forth from the ark of Thy sanctification, of Thine incorrupt Mother, Thou didst appear in the temple of Thy glory as an infant borne in arms, and all things were filled with Thy praise.[^143]
 
 *Troparia of the Feast:*
@@ -191,7 +191,7 @@ In Whom thou hadst hoped, O Symeon, a youthful child, take up Christ with joy, t
 
 Seeing the unoriginate Word borne in the flesh by the Virgin as upon a cherubic throne, the Cause of all existence, Symeon marveled at Him as an infant, crying unto Him: All things are filled with Thy praise.
 
-*Another Heirmos:*
+*Another Irmos:*
 Christ is my power, God and Lord, the venerable Church divinely sings, crying aloud from a pure mind, keeping festival in the Lord.[^144]
 
 *Troparia of the Saint:*
@@ -205,7 +205,7 @@ Shined upon by the Divine Spirit, thou didst send forth the rays of thy words li
 Truly ineffable and incomprehensible, O Birthgiver of God, are the mysteries of thy divinely-fitting childbearing unto those on earth and in heaven, O Ever-Virgin.
 
 === LEAF p58 ===
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 When Isaiah saw God figuratively exalted upon a throne, escorted by angels of glory, he cried out: Woe is me, wretched man! For I have foreseen God incarnate, the Unwaning Light, Who rules in peace.[^146]
 
 *Troparia of the Feast:*
@@ -215,7 +215,7 @@ The elder bowed down, and having divinely touched the footsteps of the unwedded 
 
 Isaiah was cleansed, receiving a coal from the seraphim, the elder cried to the Mother of God: Thou, as with tongs, dost enlighten me with thy hands, giving Him Whom thou bearest, the Unwaning Light, Who rules in peace.
 
-*Another Heirmos:*
+*Another Irmos:*
 With Thy divine light, O Good One, enlighten with love the souls of those who awake early unto Thee, I pray Thee, that they may know Thee, O Word of God, as the true God, calling them from the darkness of sin.[^147]
 
 *Troparia of the Saint:*
@@ -228,7 +228,7 @@ He Who desires that all men should be saved, O all-wise one, because He is good,
 *Theotokion:*
 Truly with mouth and soul, O good Sovereign Lady of the world, I confess thee, O all-immaculate and pure one, who bare the incarnate God; and in faith I set thee forth as the mediatress of my life.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Seeing with his eyes the salvation that hath come from God unto the peoples, the elder cried aloud unto Thee: O Christ, Thou art my God![^149]
 
 *Troparia of the Feast:*
@@ -240,7 +240,7 @@ Manifestly bearing the express image of Him Who begat Thee before the ages, out 
 === LEAF p59 ===
 Unto the Son of the Most High, the Son of the Virgin, unto God Who became a child, having bowed down before Thee, [the elder cried:] Now dismiss me in peace.
 
-*Another Heirmos:*
+*Another Irmos:*
 Beholding the sea of life surging with the tempest of temptations, fleeing to Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Most-Merciful One![^151]
 
 *Troparia of the Saint:*
@@ -257,7 +257,7 @@ Thou Who didst sanctify the virginal womb by Thy birth, and didst bless the hand
 *Ikos:*
 Let us run to the Birthgiver of God, wishing to see her Son carried to Symeon; Whom seeing from heaven, the bodiless hosts were amazed, saying: Marvelous things we see now and most glorious, incomprehensible and ineffable! For He Who created Adam is carried as an infant; the Uncontainable is contained in the arms of the elder; He Who is in the uncircumscribed bosom of His Father is willingly circumscribed in the flesh, and not in the Godhead, the only Lover of mankind.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Thee, Who didst bedew the Children theologizing in the fire, and didst dwell in the incorrupt Virgin, God the Word, we piously hymn, singing: Blessed is the God of our fathers![^153]
 
 *Troparia of the Feast:*
@@ -270,7 +270,7 @@ A sword shall pierce through thine own heart also, O incorrupt one, Symeon procl
 === LEAF p60 ===
 ...when thou seest thy Son upon the Cross, unto Whom we cry: Blessed is the God of our fathers![^155]
 
-*Another Heirmos:*
+*Another Irmos:*
 The angel made the furnace a source of dew for the venerable Children, but the command of God consuming the Chaldeans persuaded the tyrant to cry: Blessed art Thou, O God of our fathers![^156]
 
 *Troparia of the Saint:*
@@ -281,7 +281,7 @@ Thou didst wash away carnal and spiritual defilements, O blessed one, with outpo
 *Theotokion:*
 Standing upon the unshakable foundation of the faith, we confess thee as the Mother of God, O pure Birthgiver of God; for thou didst bear for us without seed God the Word: Blessed, O all-undefiled one, is the Fruit of thy womb![^157]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Standing together for piety in unendurable fire, yet unhurt by the flame, the youths sang a divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages![^158]
 
 *Troparia of the Feast:*
@@ -291,7 +291,7 @@ Behold, Symeon cried aloud, this Child, being God, shall be a sign spoken agains
 
 Being Life, this God the Word, having become an infant, shall be the fall of the disobedient, and the resurrection of all who sing in faith: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages!
 
-*Another Heirmos:*
+*Another Irmos:*
 Out of the flame Thou didst pour forth dew upon the venerable ones, and by water didst burn the sacrifice of the righteous man; for Thou dost accomplish all things, O Christ, merely by willing them: Thee do we exalt above all unto all ages![^160]
 
 *Troparia of the Saint:*

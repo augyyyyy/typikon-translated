@@ -2,7 +2,7 @@
 
 *Day 9*
 
-*At Matins, at "God is the Lord," the Troparion of the Martyrs, twice; Glory... Both now... Theotokion. After the 1st and after the 2nd Kathisma, we say the Sessional Hymns of the Triodion; litanies are not said; and reading in St. Ephrem. After the 3rd Kathisma, the priest says the little litany; and the Sessional Hymns of the Martyrs, both; and reading of the Martyrs. Polyeleos, and the Sessional Hymn of the Martyrs, twice; Glory... Both now... Theotokion; and reading of the Martyrs. Songs of Ascents [Anabathmoi], the 1st Antiphon of Tone 4. Prokeimenon, and Gospel of the Martyrs. Then Psalm 50; Sticheron of the Martyrs. Canons of the Martyrs, with the Heirmos, to 8; Katavasia: "I will open my mouth." But where there is a Triodion ode [triōdion]: we sing the Canon of the Martyrs with the Heirmos to 6, and the Triodion ode to 8; Katavasia of the Triodion. After Ode 3, Sessional Hymn of the Martyrs, twice; Glory... Both now... Theotokion; and reading of the Martyrs. After Ode 6, Kontakion, and Ikos, and Prologue. Exapostilarion of the Martyrs, twice; Glory... Both now... Theotokion. At the Praises, Stichera of the Martyrs on 4; Glory of the Martyrs; Both now... its Theotokion. Then the superior or the reader says: "Glory to Thee Who hast shown us the light." After this, the litany:*
+*At Matins, at "God is the Lord," the Troparion of the Martyrs, twice; Glory... Both now... Theotokion. After the 1st and after the 2nd Kathisma, we say the Sessional Hymns of the Triodion; litanies are not said; and reading in St. Ephrem. After the 3rd Kathisma, the priest says the little litany; and the Sessional Hymns of the Martyrs, both; and reading of the Martyrs. Polyeleos, and the Sessional Hymn of the Martyrs, twice; Glory... Both now... Theotokion; and reading of the Martyrs. Songs of Ascents [Anabathmoi], the 1st Antiphon of Tone 4. Prokeimenon, and Gospel of the Martyrs. Then Psalm 50; Sticheron of the Martyrs. Canons of the Martyrs, with the Irmos, to 8; Katavasia: "I will open my mouth." But where there is a Triodion ode [triōdion]: we sing the Canon of the Martyrs with the Irmos to 6, and the Triodion ode to 8; Katavasia of the Triodion. After Ode 3, Sessional Hymn of the Martyrs, twice; Glory... Both now... Theotokion; and reading of the Martyrs. After Ode 6, Kontakion, and Ikos, and Prologue. Exapostilarion of the Martyrs, twice; Glory... Both now... Theotokion. At the Praises, Stichera of the Martyrs on 4; Glory of the Martyrs; Both now... its Theotokion. Then the superior or the reader says: "Glory to Thee Who hast shown us the light." After this, the litany:*
 *Let us complete our morning prayer. Then at the Aposticha, the Idiomelon of the day, twice; and the Martyrikon; Glory of the Martyrs; Both now... Theotokion. After this: "It is good to give praise," we say once. After "Our Father," the Troparion of the Martyrs; Glory... Both now... Resurrectional Theotokion. Litany: "Have mercy on us, O God," and three great prostrations, and the First Hour. At the Hours, we say the Troparion of the Martyrs, and after that their Kontakion. And at the end, 3 great prostrations; and after the prostrations we do not say the Trisagion, but we say: "O Christ the true Light,"*[^101] *and the Dismissal. The Third, Sixth, and Ninth Hours we sing with Kathismata, at their appropriate time, with reading. At the Sixth Hour, the reading [paremia] of the day is read, according to its order. The prayers of St. Basil the Great after the Hours we say without change, namely: "O Master, God the Father," and "O God and Lord of powers," and "O Master, Lord Jesus Christ."*
 *[Note:] When we sing the Polyeleos, we do not strike the bell [kampan] at the Hours. After the Kathisma, the reader says: Glory, Troparion of the Martyrs; Both now, Theotokion of the Hours. After "Our Father," the Kontakion of the Martyrs. After "More honorable than the Cherubim," 3 great prostrations. After the Ninth Hour, we say the Beatitudes quickly without singing. After "Pardon, remit," the Kontakion of the temple; Glory of the Martyrs; Both now, of the temple of the Mother of God. But if there is no temple of the Mother of God: Both now, "Protection of Christians." After this: "Lord, have mercy," 40 times. Glory... Both now...*
 
@@ -42,7 +42,7 @@
 
 *Day 9*
 
-*Songs of Ascents, and Prokeimenon of the Tone; and the Resurrectional Gospel. Psalm 50; Glory, Sticheron, Tone 8: "Open unto me the doors of repentance,"*[^110] *and the rest. Resurrectional Canon with the Heirmos on 4; and of the Triodion on 4; and of the Martyrs on 6; Katavasia: "I will open my mouth." After Ode 3, Kontakion and Ikos; Sessional Hymn of the Martyrs, twice; Glory... Both now... Theotokion; and reading of the Martyrs. After Ode 6, Resurrectional Kontakion and Ikos. After Ode 9, Resurrectional Exapostilarion; Glory of the Martyrs; Both now... Resurrectional Theotokion. At the Praises, Resurrectional Stichera, 4; and of the Martyrs with the Doxastikon, 4, with their refrains. Then the refrain: "Arise, O Lord my God";*[^111] *and we sing the Idiomelon Sticheron of the Triodion; Glory, the same; Both now: "Thou art most blessed."*[^112] *Great Doxology. Resurrectional Troparion, litanies; and Dismissal. And procession into the narthex; Glory... Both now... the Gospel Sticheron [Eothinon]; and the First Hour. Resurrectional Troparion; Glory of the Martyrs; Both now... Theotokion of the Hours. After "Our Father," the Kontakion of the day; and the final Dismissal. At the Liturgy: The Beatitudes of the Tone on 6; and of the Martyrs Ode 3 on 4; and the rest of the service of the day and of the Martyrs. Know also that on the 4th and 5th Sundays, the services of the Saints from the Triodion are omitted, and the service of the Martyrs is sung according to the Typikon.*
+*Songs of Ascents, and Prokeimenon of the Tone; and the Resurrectional Gospel. Psalm 50; Glory, Sticheron, Tone 8: "Open unto me the doors of repentance,"*[^110] *and the rest. Resurrectional Canon with the Irmos on 4; and of the Triodion on 4; and of the Martyrs on 6; Katavasia: "I will open my mouth." After Ode 3, Kontakion and Ikos; Sessional Hymn of the Martyrs, twice; Glory... Both now... Theotokion; and reading of the Martyrs. After Ode 6, Resurrectional Kontakion and Ikos. After Ode 9, Resurrectional Exapostilarion; Glory of the Martyrs; Both now... Resurrectional Theotokion. At the Praises, Resurrectional Stichera, 4; and of the Martyrs with the Doxastikon, 4, with their refrains. Then the refrain: "Arise, O Lord my God";*[^111] *and we sing the Idiomelon Sticheron of the Triodion; Glory, the same; Both now: "Thou art most blessed."*[^112] *Great Doxology. Resurrectional Troparion, litanies; and Dismissal. And procession into the narthex; Glory... Both now... the Gospel Sticheron [Eothinon]; and the First Hour. Resurrectional Troparion; Glory of the Martyrs; Both now... Theotokion of the Hours. After "Our Father," the Kontakion of the day; and the final Dismissal. At the Liturgy: The Beatitudes of the Tone on 6; and of the Martyrs Ode 3 on 4; and the rest of the service of the day and of the Martyrs. Know also that on the 4th and 5th Sundays, the services of the Saints from the Triodion are omitted, and the service of the Martyrs is sung according to the Typikon.*
 *If the Forty Martyrs fall on the 3rd Sunday of the Fast, the Sunday of the Veneration of the Precious Cross:*
 *On Saturday evening, at Little Vespers, Stichera: At "Lord, I have cried," and at the Aposticha, all of the Triodion according to custom. At Great Vespers: after the Kathisma, at "Lord, I have cried," Resurrectional Stichera, 3; and of the Cross, 4; and of the Martyrs, 3; Glory of the Cross; Both now... Theotokion, the first of the Tone. Prokeimenon of the day; and readings of the Martyrs. At the Litiya, the Sticheron of the temple; and the Praises of the Martyrs; Glory of the Martyrs; Both now... of the Cross. At the Aposticha, Resurrectional Stichera; Glory of the Martyrs; Both now... of the Cross. At the Blessing of the Loaves: "O Birthgiver of God and Virgin," twice; and of the Cross, once: "Save, O Lord, Thy people."*[^113] *At Matins, at "God is the Lord," the Resurrectional Troparion, twice; Glory of the Martyrs; Both now... of the Cross. After the Kathismata, Resurrectional Sessional Hymns and their Theotokia; and reading in the Gospel commentary. Polyeleos of the Martyrs, and both Sessional Hymns; Glory... Both now... Theotokion; and reading of the Martyrs. Songs of Ascents of the Tone. Prokeimenon, and Resurrectional Gospel.*
 
@@ -51,7 +51,7 @@
 *Month of March*
 
 *...having beheld the Resurrection of Christ. Psalm 50; "Open unto me the doors of repentance."*
-*Resurrectional Canon with the Heirmos on 4; and of the Martyrs on 4; and of the Cross on 6; Katavasia of the Cross: "Most divinely did Moses prefigure."*[^114] *After Ode 3, Kontakion of the Martyrs, and Ikos; and Sessional Hymn, twice; Glory... Both now... of the Cross; and reading of the Martyrs. After Ode 6, Kontakion of the Cross, and Ikos. At Ode 9, we sing "More honorable than the Cherubim." Resurrectional Exapostilarion; Glory of the Martyrs; Both now... of the Cross. At the Praises, Resurrectional Stichera, 4; and of the Cross, Prosomoia, 3, taking the first twice, with their refrains; then the refrain: "Arise, O Lord my God"; and we sing the Idiomelon Sticheron of the day from the Triodion; Glory, the same; Both now: "Thou art most blessed." Great Doxology, with the singing of the Trisagion. After this, Entrance; and we say the Troparion: "Save, O Lord, Thy people," three times; and the veneration of the Precious Cross takes place according to custom, as is set forth in the Triodion. Then litanies, and Dismissal; and procession: Glory... Both now... the Gospel Sticheron; and the catechesis of St. Theodore the Studite; and the First Hour in the narthex. At the Hours, Resurrectional Troparion; Glory of the Cross; Both now... Theotokion of the Hours. After "Our Father," Resurrectional Kontakion. At the Third Hour, Resurrectional Troparion; Glory of the Martyrs; Both now... Theotokion of the Hours. After "Our Father," the Kontakion of the Martyrs. Likewise also at the other Hours, we say them alternating. At the Liturgy: The Beatitudes of the Tone on 4; and of the Cross Ode 3 on 4; and of the Martyrs Ode 6 on 4. After the Entrance, Resurrectional Troparion, and of the Cross, and of the Martyrs. Then Resurrectional Kontakion; Glory of the Martyrs; Both now... of the Cross. Prokeimenon, Epistle, Alleluia, Gospel, and Communion Verse, first of the Cross, then of the Martyrs.*
+*Resurrectional Canon with the Irmos on 4; and of the Martyrs on 4; and of the Cross on 6; Katavasia of the Cross: "Most divinely did Moses prefigure."*[^114] *After Ode 3, Kontakion of the Martyrs, and Ikos; and Sessional Hymn, twice; Glory... Both now... of the Cross; and reading of the Martyrs. After Ode 6, Kontakion of the Cross, and Ikos. At Ode 9, we sing "More honorable than the Cherubim." Resurrectional Exapostilarion; Glory of the Martyrs; Both now... of the Cross. At the Praises, Resurrectional Stichera, 4; and of the Cross, Prosomoia, 3, taking the first twice, with their refrains; then the refrain: "Arise, O Lord my God"; and we sing the Idiomelon Sticheron of the day from the Triodion; Glory, the same; Both now: "Thou art most blessed." Great Doxology, with the singing of the Trisagion. After this, Entrance; and we say the Troparion: "Save, O Lord, Thy people," three times; and the veneration of the Precious Cross takes place according to custom, as is set forth in the Triodion. Then litanies, and Dismissal; and procession: Glory... Both now... the Gospel Sticheron; and the catechesis of St. Theodore the Studite; and the First Hour in the narthex. At the Hours, Resurrectional Troparion; Glory of the Cross; Both now... Theotokion of the Hours. After "Our Father," Resurrectional Kontakion. At the Third Hour, Resurrectional Troparion; Glory of the Martyrs; Both now... Theotokion of the Hours. After "Our Father," the Kontakion of the Martyrs. Likewise also at the other Hours, we say them alternating. At the Liturgy: The Beatitudes of the Tone on 4; and of the Cross Ode 3 on 4; and of the Martyrs Ode 6 on 4. After the Entrance, Resurrectional Troparion, and of the Cross, and of the Martyrs. Then Resurrectional Kontakion; Glory of the Martyrs; Both now... of the Cross. Prokeimenon, Epistle, Alleluia, Gospel, and Communion Verse, first of the Cross, then of the Martyrs.*
 *If the Holy Forty Martyrs fall on Wednesday of the 4th Week of the Fast [Mid-Lent / Adoration of the Cross]:*
 *We sing their service beforehand on Tuesday of that week; for on Tuesday evening only: At "Lord, I have cried," Stichera: Idiomelon of the day from the Triodion, twice; and of the Cross, 4; and of the Martyrs, 4; Glory of the Martyrs; Both now... of the Cross. The other Stichera of the Cross we sing on Wednesday at the Praises. Then Entrance, Prokeimenon, and readings of the day. And "Let my prayer be set forth."*
 *If there is no Presanctified Liturgy:*
@@ -82,7 +82,7 @@ Held fast by hopeless transgressions, O pure one, having acquired thee as our so
 When the blameless Virgin beheld the Lamb lifted up upon the Cross, weeping she cried aloud: O my sweet Child, what is this new and most glorious sight? How dost Thou Who holdest all things in Thy hand hang in bitterness, nailed in the flesh unto the Tree?
 
 *Canon, the work of Kyr Joseph.*[^116]
-*Ode 1, Tone 4. Heirmos:*
+*Ode 1, Tone 4. Irmos:*
 The captains of old, born of the Virgin, in the abyss of dispassion...
 
 === LEAF p68 === (Fol. 33v)
@@ -103,7 +103,7 @@ Proclaiming Jesus the Savior and God as the Rock of life, ye suffered steadfastl
 
 From the assault of passions, from the demand of sinful thoughts, from the arrows of the enemy, and from every contrary assault, save, O pure Birthgiver of God, the souls of them that hymn thine ineffable childbirth, O all-blameless one.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 As the barren church from the nations hath given birth, and the synagogue that was rich in children hath grown weak, unto our marvelous God let us cry aloud: Holy art Thou, O Lord![^119]
 
@@ -136,7 +136,7 @@ The multitude of mine unclean thoughts, and the tempestuous surging of unbecomin
 *Stavrotheotokion:*
 She who in the latter days gave birth in the flesh unto Him Who was begotten of the unoriginate Father, beholding Thee hanging upon the Cross, O Christ, cried aloud: Woe is me, O most beloved Jesus! How art Thou Who art glorified as God by the angels now willingly crucified by lawless men, O Son? I hymn Thee, O longsuffering One!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 He Who sits in glory upon the throne of the Godhead, upon a light cloud, Jesus the most divine, hath come with an incorruptible arm, and hath saved them that cry: Glory to Thy power, O Christ![^120]
 
 *Troparia:*
@@ -151,7 +151,7 @@ A six-fold candlestick of Thy martyrs, O Lord, having been filled with mystical 
 
 The Holy Birthgiver of God, in whom the consubstantial Word of the Father was well pleased to take up His abode as in a fragrant temple, burned not her womb and was not in pain; for she gave birth unto Emmanuel, God and man.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Thy light, O Lord, send down upon us, and from the mist of transgressions deliver us, O Good One, granting Thy peace.
 
@@ -173,7 +173,7 @@ He Who created Eve from the rib, O most pure one, is fashioned from thy pure wom
 
 ...having willed in His lovingkindness to save Adam, as the Lover of mankind.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Prefiguring the three-day burial, the Prophet Jonah, praying in the belly of the sea monster, cried aloud: Deliver me from corruption, O Jesus, King of powers![^122]
 
@@ -189,7 +189,7 @@ Together with Anectus let us praise glorious Codratus, and with Paul, Dionysius,
 
 Thou hast made heavenly the earthly nature of mankind, O all-blameless one, and that which was corrupted hast thou made new; therefore, O Maiden, with unceasing voices we all glorify thee.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 He Who saved Thy youths of Abraham in the fire, and slew the Chaldeans whom justice righteously overtook: O all-hymned Lord, God of our fathers, blessed art Thou![^123]
 
@@ -205,7 +205,7 @@ As a spiritual vessel of myrrh, the reliquary of thy relics, O Codratus, pours f
 
 Blessed is the fruit of thy blessed womb, Whom the heavenly hosts and the assemblies of mankind bless, Who hath delivered us from the ancient curse, O blessed one!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 O Almighty Redeemer of all, having descended, Thou didst bedew the pious ones in the midst of the flame, and didst teach them to sing: All ye works, bless the Lord, hymn the Lord, and exalt Him above all unto all ages![^124]
 

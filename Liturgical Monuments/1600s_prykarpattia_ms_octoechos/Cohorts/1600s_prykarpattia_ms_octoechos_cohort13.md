@@ -9,7 +9,7 @@ Looking upon Thy living and not-made-with-hands temple, which was destroyed by s
 *Theotokion:*
 Who among men can declare the image of thine ineffable childbirth, O all-immaculate Virgin, Bride of God, for our sake? For God the uncircumscribed Word was united unto me, and became flesh from thee!
 
-*Another Canon. Heirmos: I cried unto the Lord in my affliction...*
+*Another Canon. Irmos: I cried unto the Lord in my affliction...*
 *Troparion:*
 Being crucified, the Master shook all the earth, and as good healed its grievous afflictions!
 
@@ -19,7 +19,7 @@ Death was destroyed, and Hades was despoiled; for Christ is risen, making a path
 *Theotokion:*
 O most pure Lady, certain Hope: preserve those who in love hymn thee as the true Mother of God!
 
-*Another Canon to the Mother of God. Heirmos: Sailing in the surge...*
+*Another Canon to the Mother of God. Irmos: Sailing in the surge...*
 *Troparion:*
 The types of the Law and the prophecies of the Prophets clearly foretold thee, who wast to give birth...
 
@@ -42,7 +42,7 @@ The nethermost parts below trembled today, Hades and death, before the One of th
 [Sunday.]
 ...were terrified! And all creation, rejoicing with the Prophets, sings unto Thee a song of victory, unto our Deliverer God, Who hath now destroyed the power of death! Let us shout aloud and cry out unto Adam and unto those born of Adam: The Tree hath led him in again; come forth, ye faithful, unto the Resurrection!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Of old the Children showed the fiery furnace dew-bearing, hymning the one God and saying: O God of our fathers, supremely exalted, blessed art Thou!
 
 *Troparion:*
@@ -57,7 +57,7 @@ Rejoice, daughter of corruptible Adam; rejoice, only Bride of God; rejoice, thro
 (fol. 118)[^136]
 ...implore, O pure one, that we all may be saved!
 
-*Another Canon. Heirmos: He Who was cast into the fiery furnace...*
+*Another Canon. Irmos: He Who was cast into the fiery furnace...*
 *Troparion:*
 O Thou Who on the tree of the Cross didst blunt the sting of sin, and didst tear up the handwriting of Adam's transgression by the spear of Thy side: Blessed art Thou, O Lord God of our fathers!
 
@@ -67,7 +67,7 @@ O Thou Who wast pierced in the side, and by the sprinkling of divine blood didst
 *Trinity Hymn:*
 Orthodoxly we theologize the indivisible Nature: God the unoriginate Father, and the Word and Spirit of the same dominion, crying: Blessed art Thou, O consubstantial Trinity!
 
-*Another Canon to the Mother of God. Heirmos: The Children did not burn in the furnace...*
+*Another Canon to the Mother of God. Irmos: The Children did not burn in the furnace...*
 *Troparion:*
 Having thee as an adorned and gilded vessel, O Virgin, Thy Creator and Lord loved thee: the God of our fathers, supremely exalted and supremely glorified!
 
@@ -81,7 +81,7 @@ Symbolic types of old...
 [Sunday.]
 ...of thy divine childbirth beholding, the divine Prophets, joyfully singing, cried aloud: O God of our fathers, supremely exalted and supremely glorified!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Communing with the fire on Sinai without burning, the bush revealed God unto slow-tongued and heavy-voiced Moses; and the zeal of God showed the three Children unharmed singers in the fire: All ye works of the Lord, bless the Lord, and supremely exalt Him unto the ages!
 
 *Troparion:*
@@ -96,7 +96,7 @@ Thy precious and all-immaculate [giving birth], O Virgin, cleansed the foul and 
 (fol. 119)[^137]
 ...thee, O Virgin, do we supremely exalt unto all ages!
 
-*Another Canon. Heirmos: The only unoriginate...*
+*Another Canon. Irmos: The only unoriginate...*
 *Troparion:*
 Him Who willingly endured the Passion, and by His own desire was nailed unto the Cross, and shattered the power of Hades: praise Him, ye priests; supremely exalt Him, ye people, unto the ages!
 
@@ -106,7 +106,7 @@ Him Who abolished the dominion of death, and rose with glory from the tomb, and 
 *Troparion:*
 The only Tender-hearted, the pre-eternal Word, Who in the last times was born of a Virgin, and loosed the ancient curse: praise Him, ye priests; supremely exalt Him, ye people, unto the ages!
 
-*Another Canon to the Mother of God. Heirmos: Communing with the fire without burning...*
+*Another Canon to the Mother of God. Irmos: Communing with the fire without burning...*
 *Troparion:*
 With the light of thy childbirth, in marvelous splendor thou didst enlighten the universe, O Birthgiver of God; thou bearest in thine arms the existing God, Who sanctifies the faithful who ever cry: All ye works of the Lord, bless the Lord, and supremely exalt Him unto the ages!
 
@@ -117,7 +117,7 @@ Piously thy womb hymns thee, O pure one, which held God ineffably incarnate, Who
 [Sunday.]
 By the flashings of thy light, make those who hymn thee light-bearing, O Mother Virgin who gavest birth to the Light; for thou wast shown to be the dwelling of Light, shining with light upon those who cry: All ye works of the Lord, bless the Lord, and supremely exalt Him unto the ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Having given birth without experience of corruption, and having lent flesh unto the all-craftsman Word, O Mother who knewest not man, Virgin Mother of God, vessel of the Uncontainable, dwelling-place of thine uncircumscribed Creator: thee do we magnify!
 
 *Troparion:*
@@ -132,7 +132,7 @@ Honoring the Trinity not in Godhead, but in Persons; nor the Unity in Persons, b
 (fol. 120)[^138]
 ...dare confusion concerning It: Whom we magnify!
 
-*Another Canon. Heirmos: A Mother unto God and a Virgin, giving birth...*
+*Another Canon. Irmos: A Mother unto God and a Virgin, giving birth...*
 *Troparion:*
 Beholding in Christ the fleshly sufferings and the might of the Godhead, let them be ashamed who imagine one single nature; for as man indeed He dies, and as Creator of all He arises!
 
@@ -145,7 +145,7 @@ Light from Light, the Father's radiance of glory, shone forth ineffably; as in d
 *Theotokion:*
 I know no other God beside Thee, the Church cries unto Thee, Who hast chosen Thy Bride from the unbelieving nations; grant therefore salvation unto the faithful, O Word, through the prayers of her who bore Thee, as Thou art tender-hearted!
 
-*Another Canon to the Mother of God. Same Heirmos.*
+*Another Canon to the Mother of God. Same Irmos.*
 *Troparion:*
 As the Mediatress of eternal joy and gladness hast thou ever appeared unto us, O Virgin Maiden, having borne the Deliverer, unto those who honor Him in truth and the divine Spirit, as God Who delivers!
 
@@ -286,7 +286,7 @@ O Good One, Who for our sake wast born of a Virgin and didst endure the Crucifix
 === LEAF p129 ===
 [Sunday.]
 *On Sunday, at the Midnight Office, Canon to the Holy and Life-Originating Trinity, of which the acrostic is: "O Unity, [preserve] the powers of Thy servant." Work of Metrophanes.*
-*Ode 1, Tone 8. Heirmos: He submerged the armed Pharaoh, working wonders...*
+*Ode 1, Tone 8. Irmos: He submerged the armed Pharaoh, working wonders...*
 *Troparion:*
 Unto the thrice-sunlike King, and Builder, and Provider in every way, being good alone in nature, and possessing the unique glory of the Godhead, unto God of single principle we fall down, singing the thrice-holy hymn!
 
@@ -302,7 +302,7 @@ O thou who knewest not wedlock, thou didst bear Christ, Who for our sake assumed
 (fol. 125)[^143]
 ...nature, O all-pure one, and remained inalterable in both [natures]: Whom implore unceasingly to grant me remission of sins and deliverance from trials!
 
-*Ode 3. Heirmos: In the beginning, having established the heavens with understanding...*
+*Ode 3. Irmos: In the beginning, having established the heavens with understanding...*
 *Troparion:*
 Isaiah, beholding Thee, the unapproachable God and King of glory, upon a high throne, and the Cherubim and Seraphim glorifying Thee with unceasing hymns: [glorified Thee as] the single tri-hypostatic God!
 
@@ -323,7 +323,7 @@ Ye faithful, let us now hymn the power of the thrice-sunlike and precious Godhea
 *Glory... Both now... Theotokion:*
 O thou who didst bear the inalterable God: my heart, ever growing slothful through sin and indolence by the suggestions of the deceitful one, as good strengthen by thy maternal prayers, that I also may gratefully glorify thee, O Mary Birthgiver of God: have mercy on thy flock which thou hast acquired, O all-immaculate one!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou art my Lord, O Christ, Thou art my strength, Thou art my God; having appeared as the dawn of the Godhead, He dispersed all the gloomy darkness of passions, and the Sun of righteousness shone forth: simple in essence, yet thrice-radiant in Persons: Whom we ever hymn and glorify!
 
 *Troparion:*
@@ -338,7 +338,7 @@ All-holding unto all existing things, invisible, all-bountiful, tender-hearted, 
 *Theotokion:*
 Finding thee alone, O all-pure one, fair from all ages, the beauty of Jacob, the pre-unoriginate Word dwelt in thee for the sake of tender mercy, and renewed human nature: Whom implore unceasingly to deliver me from every affliction!
 
-*Ode 5. Heirmos: Why hast Thou cast me off from Thy presence, O unwaning Light...*
+*Ode 5. Irmos: Why hast Thou cast me off from Thy presence, O unwaning Light...*
 *Troparion:*
 We glorify the three co-ever-existing Persons, and one Lord, Thee the divine Nature, simply distinguishing and uniting, and faithfully we cry aloud: O holy Trinity of single origin, deliver Thy servants from afflictions!
 

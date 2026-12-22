@@ -100,7 +100,7 @@
 
 *On Saturday at Compline.*
 *Canon to the Most Holy Theotokos, Tone 7.*
-*Ode 1. Heirmos:* Unto Him Who shattered warfare with His arm, and submerged the three-tiered chariot riders, let us sing as unto our Deliverer God, for He hath been glorified.
+*Ode 1. Irmos:* Unto Him Who shattered warfare with His arm, and submerged the three-tiered chariot riders, let us sing as unto our Deliverer God, for He hath been glorified.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 
@@ -112,7 +112,7 @@
 
 *Both now:* Variously adorned with fringes, as with golden virtues and with the graces of the Spirit, O Most Pure One, having adorned thyself as the Bride of the Father, thou hast truly been shown forth as the Mother of God.
 
-*Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee.
+*Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee.
 
 *Troparion 1:* Diligently do we offer voices of thanksgiving unto the majesty of divine joy, as unto the cause of our gladness from the beginning, honoring her as our protectress.
 
@@ -122,7 +122,7 @@
 
 *Both now:* She who is the fountain of joy ever pours forth streams of immortality, and herself saves all, as an ever-living thanksgiving unto us, the Mother of Christ God.
 
-*Ode 4. Heirmos:* The virtue of Thine ineffable wisdom, O Christ God, hath covered the heavens by Thy dispensation, O Lover of mankind.
+*Ode 4. Irmos:* The virtue of Thine ineffable wisdom, O Christ God, hath covered the heavens by Thy dispensation, O Lover of mankind.
 
 *Troparion 1:* Rejoicing, we offer unto thee a worthy song of rejoicing, O pure Virgin, having been delivered from distresses by thy prayers.
 
@@ -132,7 +132,7 @@
 
 *Both now:* Blessed truly are they that honor thee, O most pure Mother of God, for through thee have we been delivered from sin and sorrow.
 
-*Ode 5. Heirmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
+*Ode 5. Irmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
 
 *Troparion 1:* Thou didst give birth, O Virgin, unto Christ the consumer of sin, by Whom the world was saved from adversities and sicknesses; therefore, "Rejoice!" we also cry unto thee, having been delivered from sorrows.
 
@@ -142,7 +142,7 @@
 
 *Both now:* We thank thee, having been delivered through thee from many sins, and weaknesses and sicknesses, and grievous ailments, O most pure Sovereign Lady; for thou art a steadfast hope unto thy faithful servants.
 
-*Ode 6. Heirmos:* Fallen into the depth of sins, O Good One, as Jonah from the sea monster I cry aloud unto Thee: Lead up my life from corruption, and save me, O Lover of mankind.
+*Ode 6. Irmos:* Fallen into the depth of sins, O Good One, as Jonah from the sea monster I cry aloud unto Thee: Lead up my life from corruption, and save me, O Lover of mankind.
 
 *Troparion 1:* Angelic tongues cannot worthily sing thy praises, O Pure One; yet we now, undertaking as servants, bring Gabriel's greeting unto thee.
 
@@ -156,7 +156,7 @@
 
 *Sessional Hymn, Tone 7:* O Lord, we are Thy people, and the sheep of Thy pasture: as a Shepherd turn us who have gone astray; gather us who have been scattered by corruption; have mercy on Thy flock, O Lover of mankind; have compassion on Thy people, through the prayers of the Mother of God, O Thou Who alone art without sin.
 
-*Ode 7. Heirmos:* Cast into the fiery furnace, the venerable Children turned the fire into dew, crying aloud thus with singing: Blessed art Thou, O Lord God of our fathers.
+*Ode 7. Irmos:* Cast into the fiery furnace, the venerable Children turned the fire into dew, crying aloud thus with singing: Blessed art Thou, O Lord God of our fathers.
 
 *Troparion 1:* A thankful rejoicing do we bring unto thee, O Mother of God, for truly through thee have we been delivered from every evil undertaking; and with one accord we sing unto thee: Blessed art thou.
 
@@ -166,7 +166,7 @@
 
 *Both now:* The grace of thy prayer, O Pure One, we proclaim with lips and with spirit, O Glorious One: for for thy sake are we all delivered from adversities and tempest and grievous sorrows, and the passions of sin.
 
-*Ode 8. Heirmos:* Him Who is awesome unto the Cherubim, and marvelous unto the Seraphim, and the Creator of the world: ye priests and servants, and spirits of the righteous, sing, bless, and supremely exalt Him unto all ages.
+*Ode 8. Irmos:* Him Who is awesome unto the Cherubim, and marvelous unto the Seraphim, and the Creator of the world: ye priests and servants, and spirits of the righteous, sing, bless, and supremely exalt Him unto all ages.
 
 *Troparion 1:* Having been delivered from the tempest of sin, and from passions, and from adversities by thy prayers, O good Mother of God, with a thankful voice we cry aloud unto thee: "Rejoice!" for through thee have we passed from sorrow into joy.
 
@@ -176,7 +176,7 @@
 
 *Both now:* Thy compassions are ever sent down upon all, O Christ, truly by grace and by the supplications of her that bare Thee; for from Thee, O merciful Savior, do we Christians receive Thy mercy.
 
-*Ode 9. Heirmos:* Her that is a Mother above nature, and a Virgin according to nature, the only blessed one among women, let us the faithful magnify with songs as the Mother of God.
+*Ode 9. Irmos:* Her that is a Mother above nature, and a Virgin according to nature, the only blessed one among women, let us the faithful magnify with songs as the Mother of God.
 
 *Troparion 1:* A worthy rejoicing, with a voice of acclamation, do we now offer unto thee, O Virgin, with the Angel Gabriel, having been delivered from various temptations, O Mother of God, by thy prayers.
 
@@ -190,7 +190,7 @@
 
 *On Sunday Morning at the Midnight Office.*
 *Canon to the Most Holy and Life-Originating Trinity. (The acrostic whereof is: I praise the Trinity, the monarchical nature.) A composition of Metrophanes.*
-*Tone 7. Ode 1. Heirmos:* By Thy nod the watery nature, formerly flowing easily, was transformed into dry land, O Lord. Therefore Israel, having journeyed on foot dry-shod, sings unto Thee a song of victory.
+*Tone 7. Ode 1. Irmos:* By Thy nod the watery nature, formerly flowing easily, was transformed into dry land, O Lord. Therefore Israel, having journeyed on foot dry-shod, sings unto Thee a song of victory.
 
 *Refrain: Most Holy Trinity our God, glory to Thee.*
 
@@ -202,7 +202,7 @@
 
 *Theotokion:* Thou didst appear unto Moses at the bush, O Word of God, as a cleansing fire that consumed not at all, prefiguring Thine incarnation, whereby Thou didst fashion men anew.
 
-*Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee.
+*Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee.
 
 *Troparion 1:* Hymning Thee, the single, thrice-radiant, and all-effecting Master, we ask deliverance from sins and temptations, O God of immeasurable power: therefore despise not those who praise Thy goodness in faith.
 
@@ -219,7 +219,7 @@ Have mercy on Thy servants who have sinned, O Holy Trinity; and receive those wh
 
 *Glory... both now... Theotokion:* Sweeten our souls embittered by sins, O all-pure Mother of God, and deliver from transgressions those who hymn thee, O Bride of God.
 
-*Ode 4. Heirmos:* Leaving not the Father's bosom, and having descended to earth, O Christ God: I have heard the mystery of Thy dispensation, and I have glorified Thee, O only Lover of mankind.
+*Ode 4. Irmos:* Leaving not the Father's bosom, and having descended to earth, O Christ God: I have heard the mystery of Thy dispensation, and I have glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* O all-holding, thrice-radiant Monad, origin of Godhead, and Savior of all: protect now Thy singers, and save from sorrow and passions, and from every affliction.
 
@@ -229,7 +229,7 @@ Have mercy on Thy servants who have sinned, O Holy Trinity; and receive those wh
 
 *Theotokion:* Not departing from the paternal glory, Thou didst descend unto our lowliness willingly, being incarnate, O Super-essential One; and Thou hast raised us up unto divine glory, as Thou art tender-hearted.
 
-*Ode 5. Heirmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
+*Ode 5. Irmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
 
 *Troparion 1:* O Nature source of light, Trinity in hypostatic forms, and Monad in counsel, and glory, and honor: establish us in Thy love. *(Twice)*
 
@@ -237,7 +237,7 @@ Have mercy on Thy servants who have sinned, O Holy Trinity; and receive those wh
 
 *Theotokion:* Having taken form in human nature, O Word of God, from the holy Virgin, Thou didst teach us to sing of the Trinity in Unity, of the same image and co-enthroned.
 
-*Ode 6. Heirmos:* Sailing in the surge of worldly cares, engulfed with my ship by sins, and cast forth unto the soul-corrupting beast, as Jonah, O Christ, I cry aloud unto Thee: From the deadly depth lead me up.
+*Ode 6. Irmos:* Sailing in the surge of worldly cares, engulfed with my ship by sins, and cast forth unto the soul-corrupting beast, as Jonah, O Christ, I cry aloud unto Thee: From the deadly depth lead me up.
 
 *Troparion 1:* The equally-glorious dominion and monarchical Godhead, existing in three Hypostases, we unchangeably glorify one with another, having distinction only by the existence of each property. *(Twice)*
 
@@ -251,7 +251,7 @@ O consubstantial Trinity, tri-hypostatic Monad! Have mercy on those whom Thou ha
 
 *Glory... both now... Theotokion:* Brighter than fire, more effectual than light is the mercy of thy grace, O Sovereign Lady, consuming the sins of men, and bedewing the thoughts of those who praise thy majesties, O all-blameless Mother of God.
 
-*Ode 7. Heirmos:* Cast into the fiery furnace, the venerable Children turned the fire into dew by singing, crying aloud thus: Blessed art Thou, O Lord God of our fathers.
+*Ode 7. Irmos:* Cast into the fiery furnace, the venerable Children turned the fire into dew by singing, crying aloud thus: Blessed art Thou, O Lord God of our fathers.
 
 *Troparion 1:* Ever shining with light-beaming flashes, O thrice-radiant God, unapproachable and super-essential Monad: save those who piously believe in Thee, O Master, and bow down before Thee.
 
@@ -261,7 +261,7 @@ O consubstantial Trinity, tri-hypostatic Monad! Have mercy on those whom Thou ha
 
 *Theotokion:* That He Who fashioned Adam might refashion him again, O All-pure One, He manifestly became man from thee, deifying men, who cry aloud thus: Blessed, O Most Pure One, is the fruit of thy womb.
 
-*Ode 8. Heirmos:* The bush unconsumed by fire that had communion on Sinai revealed God unto Moses slow of speech and stammering; and zeal for God showed forth the three invincible Children as singers in the fire: All ye works of the Lord, sing the Lord, and supremely exalt Him unto all ages.
+*Ode 8. Irmos:* The bush unconsumed by fire that had communion on Sinai revealed God unto Moses slow of speech and stammering; and zeal for God showed forth the three invincible Children as singers in the fire: All ye works of the Lord, sing the Lord, and supremely exalt Him unto all ages.
 
 *Troparion 1:* Vouchsafe the hearts of Thy singers to be illuminated with light-effecting rays of the thrice-radiant Sun; and grant now ever to behold Thy beauty, O Trinity, O Monad, as is possible, unto all who with fitting faith sing of Thy majesty unto all ages.
 
@@ -271,7 +271,7 @@ O consubstantial Trinity, tri-hypostatic Monad! Have mercy on those whom Thou ha
 
 *Theotokion:* The God-originating Light, having shone forth from thy womb, O all-pure Mother of God, illuminated the whole world with thrice-sunned light, and showed the earth to be as another heaven, singing: All ye works of the Lord, sing the Lord, and supremely exalt Him unto all ages.
 
-*Ode 9. Heirmos:* Mother of God and Virgin, who gavest birth and still remainest virgin: this is not a work of nature, but of God's condescension; therefore, as her who alone wast accounted worthy of God's wonders, we magnify thee ever.
+*Ode 9. Irmos:* Mother of God and Virgin, who gavest birth and still remainest virgin: this is not a work of nature, but of God's condescension; therefore, as her who alone wast accounted worthy of God's wonders, we magnify thee ever.
 
 *Troparion 1:* To speak sublime words and worthily sing of Thee, Whom the Seraphim in the highest unceasingly hymn, we mortals are unable; yet taking courage as before the Master of all and most man-befriending God, we magnify Thee.
 
@@ -347,7 +347,7 @@ Arise, O Lord my God, let Thy hand be lifted up; forget not Thy poor unto the en
 *Verse: Praise God in His Saints [LXX Ps. 150:1]. Resurrectional Gospel. Having beheld the Resurrection of Christ: Psalm 50: and the rest in order.*
 
 *Resurrectional Canon.*
-*Tone 7. Ode 1. Heirmos:* By Thy nod the watery nature, formerly flowing easily, was transformed into dry land, O Lord. Therefore Israel, having journeyed on foot dry-shod, sings unto Thee a song of victory.
+*Tone 7. Ode 1. Irmos:* By Thy nod the watery nature, formerly flowing easily, was transformed into dry land, O Lord. Therefore Israel, having journeyed on foot dry-shod, sings unto Thee a song of victory.
 
 *Refrain: Glory to Thee, O Lord, glory to Thy holy Resurrection.*
 
@@ -358,7 +358,7 @@ Arise, O Lord my God, let Thy hand be lifted up; forget not Thy poor unto the en
 *Theotokion:* The pangs of our first mother Eve have been loosed; for having escaped pangs, without knowing man thou gavest birth: whence, knowing thee manifestly to be the Mother of God, O Most Pure One, we all glorify thee.
 
 *Other Canon, of the Cross and Resurrection.*
-*Tone 7. Ode 1. Heirmos:* He Who crushes battles with a high arm covered Pharaoh with his chariots in the deep sea. Let us sing unto Him, for He hath been glorified.
+*Tone 7. Ode 1. Irmos:* He Who crushes battles with a high arm covered Pharaoh with his chariots in the deep sea. Let us sing unto Him, for He hath been glorified.
 
 *Refrain: Glory to Thee, O Lord, to Thy Cross and Resurrection.*
 
@@ -369,7 +369,7 @@ Arise, O Lord my God, let Thy hand be lifted up; forget not Thy poor unto the en
 *Theotokion:* Thou wast shown forth as the only Virgin even after childbirth: for thou didst bear the Creator incarnate for the world; therefore, "Rejoice!" we all cry unto thee.
 
 *Other Canon, to the Most Holy Mother of God.*
-*Tone 7. Ode 1. Heirmos:*
+*Tone 7. Ode 1. Irmos:*
 *By Thy nod to the earthly:*
 *Refrain: Most Holy Lady Mother of God, save us.*
 *Troparion 1:* O Virgin who didst bear an abyss of tender-heartedness, illumine my soul with thy light-bearing radiance, that I may worthily sing of the abyss of thy wonders.
@@ -380,7 +380,7 @@ Arise, O Lord my God, let Thy hand be lifted up; forget not Thy poor unto the en
 
 *Katavasia: I will open my mouth:*
 
-*Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee.
+*Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee.
 
 *Troparion 1:* Having ascended upon the Tree, Thou of Thine own will didst suffer for our sake, O tender-hearted Savior: and Thou didst endure the wound that mediates reconciliation and salvation for the faithful, whereby we all, O Merciful One, have been reconciled unto Thy Father.
 
@@ -388,7 +388,7 @@ Arise, O Lord my God, let Thy hand be lifted up; forget not Thy poor unto the en
 
 *Theotokion:* By the supplications of Thy Mother who knew not man, grant peace unto the world, O Savior, and grant victory unto the Emperor (Name) over barbarian enemies; and vouchsafe those who glorify Thee partakers of Thine ineffable glory.
 
-*Canon of the Cross and Resurrection. Ode 3. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 3. Irmos:*
 O Thou Who didst establish the heavens by Thy word, and didst strengthen the foundation of the earth: establish my mind in Thy will, O Lover of mankind.
 
 *Troparion 1:* O Thou Who didst endure passions upon the Cross, and didst open Paradise unto the thief, as Benefactor and God: establish my mind in Thy will, O only Lover of mankind.
@@ -397,7 +397,7 @@ O Thou Who didst establish the heavens by Thy word, and didst strengthen the fou
 
 *Theotokion:* O Mary, Virgin Mother, who didst seedlessly conceive God, and didst deliver Eve from the curse: pray God Who was incarnate of thee, to save thy flock.
 
-*Canon to the Mother of God. Ode 3. Heirmos:*
+*Canon to the Mother of God. Ode 3. Irmos:*
 *In the beginning the heavens:*
 
 *Troparion 1:* The serpent crawling out of Eden, having deceived me with the desire for deification, cast me down unto the earth; but He Who is merciful and tender-hearted by nature, having had compassion, made me divine, having made His abode in thy womb, and become like unto me, O Mother-Virgin.
@@ -406,7 +406,7 @@ O Thou Who didst establish the heavens by Thy word, and didst strengthen the fou
 
 *Troparion 3:* Thou didst bear eternal Life, and Light, and Peace for us, O Virgin Parent of God, assuaging the ancient warfare of men against the Father and God, through faith and the confession of grace.
 
-*Ode 4. Heirmos:* Leaving not the Father's bosom, and having descended to earth, O Christ God: I have heard the mystery of Thy dispensation, and I have glorified Thee, O only Lover of mankind.
+*Ode 4. Irmos:* Leaving not the Father's bosom, and having descended to earth, O Christ God: I have heard the mystery of Thy dispensation, and I have glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* Giving His back unto wounds, He Who was incarnate of the Virgin—when the servant had sinned, the innocent Master was beaten, loosing my transgressions.
 
@@ -414,7 +414,7 @@ O Thou Who didst establish the heavens by Thy word, and didst strengthen the fou
 
 *Theotokion:* As truly the Mother of God, pray thy Creator and Son, to direct me unto the saving haven, O All-blameless One, of His glorious will.
 
-*Canon of the Cross and Resurrection. Ode 4. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 4. Irmos:*
 Beholding Thy coming in the last times, O Christ, the Prophet cried aloud: I have heard Thy power, O Lord, that Thou art come to save all Thine anointed ones.
 
 *Troparion 1:* Knowing not sin, yet for its sake having become, O Lord, what Thou wast not, Thou art fashioned, taking what is foreign, that Thou mightest save the world, and having deceived the tormentor, mightest slay him.
@@ -423,7 +423,7 @@ Beholding Thy coming in the last times, O Christ, the Prophet cried aloud: I hav
 
 *Theotokion:* Born of the Virgin, Thou diest, and dost make alive Adam who had strayed in thought; for death was afraid of Thy power, that Thou art come to save all Thine anointed ones.
 
-*Canon to the Mother of God. Ode 4. Heirmos:*
+*Canon to the Mother of God. Ode 4. Irmos:*
 *Leaving not the Father's bosom:*
 
 *Troparion 1:* Shown forth unto God before creation as all-elect and fair in radiant brightness, O All-lauded One: by thy outpouring of light enlighten those who hymn thee.
@@ -432,7 +432,7 @@ Beholding Thy coming in the last times, O Christ, the Prophet cried aloud: I hav
 
 *Troparion 3:* Rational nature ministers sacerdotally unto Him Who shone forth from thee, O All-lauded One: having now learned the ineffable mystery of thy childbirth, O most blessed one.
 
-*Ode 5. Heirmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
+*Ode 5. Irmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
 
 *Troparion 1:* For the sake of Thy servants Thou art sold, O Christ, and Thou endurest a blow upon the cheek, mediating freedom unto those who sing unto Thee: Early at dawn I rise unto Thee, and hymn Thy Divinity.
 
@@ -440,7 +440,7 @@ Beholding Thy coming in the last times, O Christ, the Prophet cried aloud: I hav
 
 *Theotokion:* Thou didst bear God, O pure Mother, incarnate of thee in a God-befitting manner, O All-lauded One: for thou knewest not male seed, but givest birth from the Holy Spirit.
 
-*Canon of the Cross and Resurrection. Ode 5. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 5. Irmos:*
 O Lord my God, rising early at dawn from the night unto Thee, I pray: Grant me remission of my transgressions, and direct my ways unto the light of Thy commandments, I pray.
 
 *Troparion 1:* When Thou wast numbered with the lawless, and wast lifted up upon Golgotha, the luminaries hid themselves, and the earth was shaken, and the temple veil was rent in twain, making manifest the falling away of the Jews.
@@ -449,7 +449,7 @@ O Lord my God, rising early at dawn from the night unto Thee, I pray: Grant me r
 
 *Theotokion:* O Mother of the King and God, all-lauded Mother of God, unto those who ever praise thee with songs in faith and love, send down the cleansing of transgressions by thy supplications.
 
-*Canon to the Mother of God. Ode 5. Heirmos:*
+*Canon to the Mother of God. Ode 5. Irmos:*
 *Night without light is unto the unbelieving:*
 
 *Troparion 1:* Jacob, beholding a ladder established on high, learned the image of thy virginity; for through thee God had communion with men, O all-pure Sovereign Lady.
@@ -460,7 +460,7 @@ O Lord my God, rising early at dawn from the night unto Thee, I pray: Grant me r
 
 *Troparion 3:* Finding thee alone as a lily in the midst of thorns, O Virgin, shining with the brightness of purity and with the light of virginity, O All-blameless One, the Bridegroom received thee as His bride.
 
-*Ode 6. Heirmos:* Sailing in the surge of worldly cares, engulfed with my ship by sins, and cast forth unto the soul-corrupting beast, as Jonah, O Christ, I cry aloud unto Thee: From the deadly depth lead me up.
+*Ode 6. Irmos:* Sailing in the surge of worldly cares, engulfed with my ship by sins, and cast forth unto the soul-corrupting beast, as Jonah, O Christ, I cry aloud unto Thee: From the deadly depth lead me up.
 
 *Troparion 1:* The souls shut up in hades, and the remnants of the righteous, remembered Thee, and prayed for salvation from Thee, which Thou, O Christ, didst grant by the Cross unto those in the nether regions, having come as Thou art tender-hearted.
 
@@ -468,7 +468,7 @@ O Lord my God, rising early at dawn from the night unto Thee, I pray: Grant me r
 
 *Theotokion:* An image of thine ineffable and all-blameless childbirth, O Virgin Bride of God, He Who for our sake who among men is able to recount? For God the Word, being ineffably united unto thee, became flesh from thee.
 
-*Canon of the Cross and Resurrection. Ode 6. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 6. Irmos:*
 I cried unto Thee, O Lord, in my affliction; and Thou hast led up my life, O Plenteous in mercy.
 
 *Troparion 1:* The Master, being crucified, shook all the earth, and as Good He healed its grievous shatterings.
@@ -477,7 +477,7 @@ I cried unto Thee, O Lord, in my affliction; and Thou hast led up my life, O Ple
 
 *Theotokion:* O all-pure Sovereign Lady, sure Hope: preserve those who love and hymn thee as the true Mother of God.
 
-*Canon to the Mother of God. Ode 6. Heirmos:*
+*Canon to the Mother of God. Ode 6. Irmos:*
 *Sailing in the surge of worldly cares:*
 
 *Troparion 1:* The figures of the Law and the prophetic proclamations clearly foretold thee, who wast to bear the Benefactor of all creation, O Pure One, Who in sundry times and divers manners hath done good unto those who faithfully hymn thee.
@@ -494,7 +494,7 @@ No longer shall the dominion of death be able to hold men fast; for Christ desce
 *Ikos:*
 The nethermost depths below trembled this day, hades and death, before One of the Trinity; the earth was shaken, and the gatekeepers of hades seeing Thee were terrified; and all creation rejoicing with the Prophets sings unto Thee a song of victory, unto our Redeemer and God, Who hath now destroyed the power of death. Let us exclaim and cry aloud unto Adam, and unto those descended from Adam: The Tree hath brought him back again; come forth, ye faithful, into the resurrection!
 
-*Ode 7. Heirmos:* Of old the Children showed forth the fiery furnace as dropping dew, singing unto the one God and saying: The supremely exalted and supremely glorified God of our fathers.
+*Ode 7. Irmos:* Of old the Children showed forth the fiery furnace as dropping dew, singing unto the one God and saying: The supremely exalted and supremely glorified God of our fathers.
 
 *Troparion 1:* By a tree was Adam put to death, having of his own will wrought disobedience; but by the obedience of Christ he is renewed again: for for my sake is the supremely glorified Son of God crucified.
 
@@ -502,7 +502,7 @@ The nethermost depths below trembled this day, hades and death, before One of th
 
 *Theotokion:* Rejoice, daughter of corrupt Adam! Rejoice, only Bride of God! Rejoice, through whom corruption was driven out, who didst bear God: Whom pray, O Pure One, that we all may be saved.
 
-*Canon of the Cross and Resurrection. Ode 7. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 7. Irmos:*
 Cast into the fiery furnace, the venerable Children turned the fire into dew, crying aloud thus with singing: Blessed art Thou, O Lord God of our fathers.
 
 *Troparion 1:* Having blunted the sting of sin upon the Tree of the Cross, and destroyed the handwriting of Adam's transgression by the spear of Thy side...
@@ -513,7 +513,7 @@ Cast into the fiery furnace, the venerable Children turned the fire into dew, cr
 
 *Triadikon:* In orthodox manner we theologically confess the undivided Nature: God the Father unoriginate, the Word of equal authority, and the Spirit, crying: Blessed art Thou, O consubstantial Trinity.
 
-*Canon to the Mother of God. Ode 7. Heirmos:*
+*Canon to the Mother of God. Ode 7. Irmos:*
 *Of old the Children showed forth the fiery furnace:*
 
 *Troparion 1:* Having thee as a vesture variously adorned and gilded, thy Creator and Lord loved thee, O Virgin: the supremely exalted and supremely glorified God of our fathers.
@@ -522,7 +522,7 @@ Cast into the fiery furnace, the venerable Children turned the fire into dew, cr
 
 *Troparion 3:* The divine Prophets, beholding of old the symbolic figures of thy divine childbirth, joyfully singing cried aloud: The supremely exalted and supremely glorified God of our fathers.
 
-*Ode 8. Heirmos:* The bush unconsumed by fire that had communion on Sinai revealed God unto Moses slow of speech and stammering; and zeal for God showed forth the three invincible Children as singers in the fire: All ye works of the Lord, sing the Lord, and supremely exalt Him unto all ages.
+*Ode 8. Irmos:* The bush unconsumed by fire that had communion on Sinai revealed God unto Moses slow of speech and stammering; and zeal for God showed forth the three invincible Children as singers in the fire: All ye works of the Lord, sing the Lord, and supremely exalt Him unto all ages.
 
 *Troparion 1:* The all-pure noetic Lamb, being slain for the world, brought an end unto the sacrifices offered according to the Law, cleansing it from transgressions as God, who ever cry aloud: All ye works of the Lord, sing the Lord, and supremely exalt Him unto all ages.
 
@@ -530,7 +530,7 @@ Cast into the fiery furnace, the venerable Children turned the fire into dew, cr
 
 *Theotokion:* Thy pure and all-blameless state, O Virgin, cleansed the foul and abominable uncleanness of the world; and thou wast the cause of our reconciliation unto God, O Most Pure One: therefore, O Virgin, we bless thee and supremely exalt thee unto all ages.
 
-*Canon of the Cross and Resurrection. Ode 8. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 8. Irmos:*
 Him Who alone is the unoriginate King of glory, Whom the heavenly Powers bless, and the ranks of the Angels tremble before: ye priests, sing; ye people, supremely exalt Him unto all ages.
 
 *Troparion 1:* Him Who endured passions of His own will, and was nailed unto the Cross by His own volition, and destroyed the powers of hades: ye priests, sing; ye people, supremely exalt Him unto all ages.
@@ -539,7 +539,7 @@ Him Who alone is the unoriginate King of glory, Whom the heavenly Powers bless, 
 
 *Theotokion:* The one tender-hearted, pre-eternal Word, born of the Virgin in the last times, and Who loosed the ancient curse: ye priests, sing; ye people, supremely exalt Him unto all ages.
 
-*Canon to the Mother of God. Ode 8. Heirmos:*
+*Canon to the Mother of God. Ode 8. Irmos:*
 *The bush unconsumed by fire that had communion on Sinai:*
 
 *Troparion 1:* With the light of thy childbirth thou hast marvelously enlightened the universe, O Foster-mother of God: for in truth thou bearest God in thine arms, Who enlightens the faithful that ever cry aloud: All ye works of the Lord, sing the Lord, and supremely exalt Him unto all ages.
@@ -550,7 +550,7 @@ Him Who alone is the unoriginate King of glory, Whom the heavenly Powers bless, 
 
 *Canticle of the Mother of God: My soul doth magnify the Lord: with the refrain: More honorable than the Cherubim:*
 
-*Ode 9. Heirmos:* Mother who knewest not man, O Virgin Mother of God, who didst bear without experience of corruption, and didst lend flesh unto the Word, the Artificer of all, receptacle of the Uncontainable, dwelling-place of Thine uncontainable Creator: thee do we magnify.
+*Ode 9. Irmos:* Mother who knewest not man, O Virgin Mother of God, who didst bear without experience of corruption, and didst lend flesh unto the Word, the Artificer of all, receptacle of the Uncontainable, dwelling-place of Thine uncontainable Creator: thee do we magnify.
 
 *Troparion 1:* Ye who ascribe suffering unto the Divinity, be muzzled, all ye alien-minded! For the Lord of glory was crucified in the flesh, but was not crucified according to the Divine nature, as we magnify the One in two natures.
 
@@ -558,7 +558,7 @@ Him Who alone is the unoriginate King of glory, Whom the heavenly Powers bless, 
 
 *Triadikon:* Venerating not a Trinity of Godheads, but of Hypostases, neither a unity of Persons, but of Godhead: we cut down those who divide It, and we confound those who dare to confuse It, Whom we magnify.
 
-*Canon of the Cross and Resurrection. Ode 9. Heirmos:*
+*Canon of the Cross and Resurrection. Ode 9. Irmos:*
 Mother of God and Virgin, who gavest birth and yet remainest virgin: this is not a work of nature, but of God's condescension; therefore, as her who alone was accounted worthy of God's wonders, we magnify thee ever.
 
 *Troparion 1:* Light from Light, the radiance of the Father's glory shining timelessly, Christ shone forth as in darkness upon human life, and drove away the pursuing darkness: Whom we the faithful unceasingly magnify.
@@ -569,7 +569,7 @@ Mother of God and Virgin, who gavest birth and yet remainest virgin: this is not
 
 *Theotokion:* "I know no other God besides Thee," the Church cries unto Thee: "Thou Who didst choose me from among the unbelieving nations as Thy bride, grant salvation unto the faithful, O Word, through the prayers of her who bare Thee, as Thou art tender-hearted."
 
-*Canon to the Mother of God. Ode 9. The same Heirmos.*
+*Canon to the Mother of God. Ode 9. The same Irmos.*
 
 *Troparion 1:* Thou wast shown forth as the mediatress of eternal joy and gladness for us, O Ever-Virgin Maiden: having borne the Redeemer, Who in truth and in divine spirit delivers those who honor Him as God.
 
@@ -669,7 +669,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *On Sunday at Compline.*
 *Supplicatory Canon to the Most Holy Mother of God, Tone 7.*
-*Ode 1. Heirmos:* By Thy nod the previously fluid nature of water was changed into an earthly form, O Lord; therefore, Israel, traversing it dry-shod on foot, sang a song of victory unto Thee.
+*Ode 1. Irmos:* By Thy nod the previously fluid nature of water was changed into an earthly form, O Lord; therefore, Israel, traversing it dry-shod on foot, sang a song of victory unto Thee.
 
 *Refrain: Most Holy Lady Mother of God, save us.*
 
@@ -681,7 +681,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* It is fitting unto thee, O Mother of God, that a word of praise be ever operative; yet we pray thee, O Pure One: save from all worldly sorrow those who flee unto thee.
 
-*Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee.
+*Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee.
 
 *Troparion 1:* Having discreetly rendered the debts of thy graces in servant-like manner, O Sovereign Lady, I fervently sing of thee, O most pure Mother of the Word and Redeemer of all; yet even now deliver me from worldly adversities.
 
@@ -691,7 +691,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* Having ineffably conceived in the womb, O Most Pure One, Christ the Upholder of all, thou didst loose the nature of earthborn mortals from the bars of hades; yet even now tear asunder the closely woven cords that corrupt me.
 
-*Ode 4. Heirmos:* Leaving not the Father's bosom, and having descended to earth, O Christ God: I have heard the mystery of Thy dispensation, and I have glorified Thee, O only Lover of mankind.
+*Ode 4. Irmos:* Leaving not the Father's bosom, and having descended to earth, O Christ God: I have heard the mystery of Thy dispensation, and I have glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* By night I wrestle with the darkness of grievous things, having darkened my thought: O Door of light, enlighten me with thy rays, and deliver me swiftly from bitterness and sorrow.
 
@@ -701,7 +701,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* Cut off with the sword of thy prayers, O Sovereign Lady, the returns of false words and the actions aimed against me; and swiftly break them in pieces, and deliver me from every sorrow.
 
-*Ode 5. Heirmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
+*Ode 5. Irmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
 
 *Troparion 1:* Being an invincible wall unto the faithful, be a shelter also unto thy servant, O Virgin, and deliver me from all distressing sorrow and affliction.
 
@@ -711,7 +711,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* Highly exalted is the glory of thy prayers everywhere, O most pure Virgin Mother: whereby even now deliver me from every assault of this present life.
 
-*Ode 6. Heirmos:* Sailing in the surge of worldly cares, engulfed with my ship by sins, and cast forth unto the soul-corrupting beast, as Jonah, O Christ, I cry aloud unto Thee: From the deadly depth lead me up.
+*Ode 6. Irmos:* Sailing in the surge of worldly cares, engulfed with my ship by sins, and cast forth unto the soul-corrupting beast, as Jonah, O Christ, I cry aloud unto Thee: From the deadly depth lead me up.
 
 *Troparion 1:* The utterances and words of all faithfully praise thee, O Pure One, for the debt of all men was manifestly cancelled by thy childbirth; yet receive even now the prayer of thy singers, and deliver them from temptations and sorrows.
 
@@ -724,7 +724,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 *Then: Lord, have mercy (thrice). Glory... Both now...*
 *Sessional Hymn, Tone 7:* O Sovereign Lady, thy Son hath been angered against us, thy sinful servants, for we turned Him that is merciful unto wrath; but change Him unto mercy, O Pure One! Have compassion, O Mother of God; pray the tender-hearted One with spontaneous supplications, and deliver the captives.
 
-*Ode 7. Heirmos:* Cast into the fiery furnace, the venerable Children turned the fire into dew by their singing, crying aloud thus: Blessed art Thou, O Lord God of our fathers.
+*Ode 7. Irmos:* Cast into the fiery furnace, the venerable Children turned the fire into dew by their singing, crying aloud thus: Blessed art Thou, O Lord God of our fathers.
 
 *Troparion 1:* Adorned with the fringes of purity, O most pure Maiden: transform my soul now from defiled wickedness unto divine beauty, O blessed Sovereign Lady, protectress of our race.
 
@@ -734,7 +734,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* The transcendent Son received flesh without change from thee, O Virgin, and became man, that He might save those who sing: Blessed art thou, O Most Pure One, and blessed is the Fruit of thy womb.
 
-*Ode 8. Heirmos:* The Children in the furnace, being bedewed, cried aloud: Let all creation bless Him Who created all things by His word, and supremely exalt Him unto all ages.
+*Ode 8. Irmos:* The Children in the furnace, being bedewed, cried aloud: Let all creation bless Him Who created all things by His word, and supremely exalt Him unto all ages.
 
 *Troparion 1:* Passions of pasturage and manifold afflictions truly surround thy servant, O Sovereign Lady; but deliver me from all temptation thereof.
 
@@ -744,7 +744,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* O pure Virgin, who art the only divine haven of the faithful: I pray thee, deliver me who am in the bitter storm of the sea of life.
 
-*Ode 9. Heirmos:* Rejoice, radiant bride, Mother of the Giver of light! Rejoice, thou who didst contain the Uncontainable One in thy womb! Rejoice, thou who art more honorable than the Cherubim themselves, who didst bear the Savior of our souls!
+*Ode 9. Irmos:* Rejoice, radiant bride, Mother of the Giver of light! Rejoice, thou who didst contain the Uncontainable One in thy womb! Rejoice, thou who art more honorable than the Cherubim themselves, who didst bear the Savior of our souls!
 
 *Troparion 1:* I have strayed like a beast from the commandments of the Master; by the bridles of thy prayers may I be restrained, O Most Pure One, unto the path of swift ordering.
 
@@ -791,7 +791,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 *Glory... Both now... Theotokion:* O undefiled Virgin Mother of God, pray thy Son with the hosts on high: that forgiveness of transgressions may be granted unto us before the end, who faithfully glorify thee.
 
 *Canon of Repentance, to our Lord Jesus Christ and to His Holy Martyrs. The work of Joseph, Tone 7.*
-*Ode 1. Heirmos:* Unto God Who helped Moses in Egypt to lead out Israel, unto Him alone let us sing, for He hath been glorified.
+*Ode 1. Irmos:* Unto God Who helped Moses in Egypt to lead out Israel, unto Him alone let us sing, for He hath been glorified.
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
 
@@ -806,7 +806,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 *Theotokion:* O all-praised Virgin, who art the protectress of the faithful, who art the conversion of sinners unto God: by thy prayers save me.
 
 *Other Canon, to the Holy Bodiless Angels. The work of Theophanes, Tone 7.*
-*Ode 1. Heirmos:* Unto God Who shook off Pharaoh in the Red Sea, let us sing a song of victory, for He hath been glorified.
+*Ode 1. Irmos:* Unto God Who shook off Pharaoh in the Red Sea, let us sing a song of victory, for He hath been glorified.
 
 *Troparion 1:* O Christ of unreckonable power, having enlightened my mind with Thy light, inspire me to hymn Thine Angels, as Thou art all-powerful. (Twice)
 
@@ -814,7 +814,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Knowing thee, O Pure One, manifestly adorned with divine splendors, we faithful all cry unto thee: Rejoice!
 
-*Ode 3. Heirmos:* My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over mine enemies; I have rejoiced in Thy salvation [cf. 1 Sam. / 1 Kings 2:1].
+*Ode 3. Irmos:* My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over mine enemies; I have rejoiced in Thy salvation [cf. 1 Sam. / 1 Kings 2:1].
 
 *Troparion 1:* By night I was held fast by improper sins; enlighten me now with the light of repentance, O Giver of light, O Lover of mankind, that in faith I may glorify Thee.
 
@@ -826,7 +826,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* O Virgin who didst bear God the heavenly King: cast down the sin that reigns in me, and having had mercy, save me.
 
-*Canon to the Bodiless Powers. Ode 3. Heirmos:* The Church of Christ is established in faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit hymns Thee!
+*Canon to the Bodiless Powers. Ode 3. Irmos:* The Church of Christ is established in faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit hymns Thee!
 
 *Troparion 1:* Having been the mediators of the Divine manifestation, O angelic choirs, immaterially ye cry aloud unceasingly: Holy art Thou, O Lord, Who savest our souls!
 
@@ -836,7 +836,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* The Word Who by His will brought all things from non-being, takes flesh of thee, O Virgin, having become man through tender mercy as the Lover of mankind.
 
-*Ode 4. Heirmos:* By Thy dispensation, O Christ God, the virtue of Thine ineffable wisdom hath covered the heavens, O Lover of mankind.
+*Ode 4. Irmos:* By Thy dispensation, O Christ God, the virtue of Thine ineffable wisdom hath covered the heavens, O Lover of mankind.
 
 *Troparion 1:* O Tender-hearted One Who willest that all men should be saved: save me who have transgressed Thy commandments, O Word, and despise me not.
 
@@ -848,7 +848,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* O pure Virgin full of God's grace, having bestowed grace upon my darkened mind, completely liberate me from ignorance.
 
-*Canon to the Bodiless Powers. Ode 4. Heirmos:* I have heard Thy report, and was afraid; I understood Thy works, and was filled with dread, O Lord [cf. Hab. 3:2].
+*Canon to the Bodiless Powers. Ode 4. Irmos:* I have heard Thy report, and was afraid; I understood Thy works, and was filled with dread, O Lord [cf. Hab. 3:2].
 
 *Troparion 1:* Standing before Christ as chosen ministers, O angelic choirs, pray unto Him to heal the wounds of my soul.
 
@@ -858,7 +858,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* O All-praised One and most pure Mother of God, who didst ineffably give birth unto God in the flesh: we pray thee, pray that we may be saved.
 
-*Ode 5. Heirmos:* Rising early at dawn unto Thy glory and praise, O Word, we unceasingly praise the form of Thy Cross, which Thou hast given unto us as a weapon unto help.
+*Ode 5. Irmos:* Rising early at dawn unto Thy glory and praise, O Word, we unceasingly praise the form of Thy Cross, which Thou hast given unto us as a weapon unto help.
 
 *Troparion 1:* I have spent my life in laziness, and I tremble before Thine unavoidable judgment seat, whereon I am to be judged, passionate that I am; have compassion on me, O Lord.
 
@@ -870,7 +870,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* O God the Word, Who by Thy will didst create all things, wast incarnate of thee beyond word, O Virgin; Him, therefore, pray fervently for all.
 
-*Canon to the Bodiless Powers. Ode 5. Heirmos:* Unto Thee I rise early at dawn, and unto Thee I cry aloud, O tender-hearted Lord: having enlightened my soul, darkened by sins, with the light of Thy commandments, direct me.
+*Canon to the Bodiless Powers. Ode 5. Irmos:* Unto Thee I rise early at dawn, and unto Thee I cry aloud, O tender-hearted Lord: having enlightened my soul, darkened by sins, with the light of Thy commandments, direct me.
 
 *Troparion 1:* With most sacred and eloquent lips the Seraphim hymn the pre-unoriginate and pre-divine Principle, being enlightened by immaterial rays of light.
 
@@ -880,7 +880,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* The pre-divine Mind is mingled with the human, O Most-pure One, in thy most pure and all-holy womb, having united without confusion and without change according to hypostasis.
 
-*Ode 6. Heirmos:* Jonah cried aloud from the belly of hades: Lead up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy on us [cf. Jonah 2:3, 7].
+*Ode 6. Irmos:* Jonah cried aloud from the belly of hades: Lead up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy on us [cf. Jonah 2:3, 7].
 
 *Troparion 1:* The abyss of transgressions hath encompassed me, I have gone down into the depth of perdition: lead me up, O Word, even as once Jonah, from corruption unto life.
 
@@ -892,13 +892,13 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* We hymn thee, O all-hymned Maiden, who didst bear the most holy Word, Whom all the heavenly powers praise with unceasing voices.
 
-*Canon to the Bodiless Powers. The same Heirmos:* Youthfully irradiated with the splendors of the Lord of principalities, and hymning His ineffable glory, the Dominions are ever manifested. (Twice)
+*Canon to the Bodiless Powers. The same Irmos:* Youthfully irradiated with the splendors of the Lord of principalities, and hymning His ineffable glory, the Dominions are ever manifested. (Twice)
 
 *Troparion 2:* Lovingly gazing upon the all-surpassing power, the divine Powers abide in strength, manifestly prevailing.
 
 *Theotokion:* Having sprung from a royal tribe, O Virgin, thou didst bear beyond nature the Word, the King of all; and thou didst truly remain a Virgin.
 
-*Ode 7. Heirmos:* Thou didst bedew the burning furnace, O Savior, and didst save the Children who sang and said: Blessed art Thou unto ages, O Lord God of our fathers [cf. Dan. 3:26, 50].
+*Ode 7. Irmos:* Thou didst bedew the burning furnace, O Savior, and didst save the Children who sang and said: Blessed art Thou unto ages, O Lord God of our fathers [cf. Dan. 3:26, 50].
 
 *Troparion 1:* Sacrifice a sacrifice of praise unto God, O my soul; make haste and repent while the worldly marketplace endures: now traffic in the merchandise of good additions.
 
@@ -912,7 +912,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* The bush unburnt prefigured thee, O Pure One; for thou, O Virgin, didst bear the unendurable Fire. Therefore I cry aloud unto thee: Consume my material passions.
 
-*Canon to the Bodiless Powers. Ode 7. Heirmos:* The venerable youths cast into the furnace turned the fire into dew, crying aloud in song thus: Blessed art Thou, O Lord God of our fathers [cf. Dan. 3:50].
+*Canon to the Bodiless Powers. Ode 7. Irmos:* The venerable youths cast into the furnace turned the fire into dew, crying aloud in song thus: Blessed art Thou, O Lord God of our fathers [cf. Dan. 3:50].
 
 *Troparion 1:* Unswervingly glorifying Thy throne, O Christ, the intellectual angelic choirs manifestly encircling it cry aloud, saying: Blessed art Thou, O God of our fathers! (Twice)
 
@@ -920,7 +920,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Unto Christ, one Hypostasis in two natures, O Mother of God, Whom without seed thou didst bear, accomplishing the fearful dispensation: O God of our fathers!
 
-*Ode 8. Heirmos:* Emulating the Children in the furnace, having received spiritual dew, with faith we call aloud: Bless the Lord, all ye works of the Lord [cf. Dan. 3:57].
+*Ode 8. Irmos:* Emulating the Children in the furnace, having received spiritual dew, with faith we call aloud: Bless the Lord, all ye works of the Lord [cf. Dan. 3:57].
 
 *Troparion 1:* I received the Word as a shining lamp, but wretched that I am, I inclined unto irrational passions, and ever walk in evil darkness.
 
@@ -932,7 +932,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Human nature was loosed from the curse by thy giving of birth, O Virgin; for thou didst bear the All-blessed One, Who adorns all things with blessings.
 
-*Canon to the Bodiless Powers. Ode 8. Heirmos:* The one unoriginate King of glory, Whom the heavenly hosts bless, and before Whom the angelic ranks tremble: praise Him, ye priests, and highly exalt Him, O people, unto all ages [cf. Dan. 3:56–57].
+*Canon to the Bodiless Powers. Ode 8. Irmos:* The one unoriginate King of glory, Whom the heavenly hosts bless, and before Whom the angelic ranks tremble: praise Him, ye priests, and highly exalt Him, O people, unto all ages [cf. Dan. 3:56–57].
 
 *Troparion 1:* Ye Archangels who have transferred all desire unto God, and enjoy the rays proceeding thence: entreat Christ, the King of all, that they who hymn you may be delivered from tribulations. (Twice)
 
@@ -942,7 +942,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Then: My soul magnifies the Lord [LXX Ps. 146:1 / Luke 1:46–55].*
 
-*Ode 9. Heirmos:* The Mother beyond nature, and Virgin by nature, alone blessed among women: with songs, ye faithful, we magnify the Mother of God.
+*Ode 9. Irmos:* The Mother beyond nature, and Virgin by nature, alone blessed among women: with songs, ye faithful, we magnify the Mother of God.
 
 *Troparion 1:* Behold, the judgment draws near, and having the deeds of condemnation, I am in de- spair; O righteous Judge, Christ God, condemn me not.
 
@@ -954,7 +954,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* With the illuminating rays of the Word Who shone forth from thee, O pure Virgin, enlighten me who am covered in the darkness of sins and passions.
 
-*Canon to the Bodiless Powers. Ode 9. Heirmos:* O all-hymned one, higher than the heavens, who didst conceive the unoriginate Word without seed, and didst bear the incarnate God unto men: therefore do we all magnify thee.
+*Canon to the Bodiless Powers. Ode 9. Irmos:* O all-hymned one, higher than the heavens, who didst conceive the unoriginate Word without seed, and didst bear the incarnate God unto men: therefore do we all magnify thee.
 
 *Troparion 1:* Enjoying the splendors of the light poured forth from the Source of Godhead, all the angelic choirs unceasingly hymn the all-glorified God, and glorify Him, ever magnifying Him. (Twice)
 
@@ -1039,7 +1039,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 *Now lettest Thou Thy servant depart: Trisagion. After Our Father: Troparion, Litany, and Dismissal.*
 
 *On Monday at Small Compline.*
-*Supplicatory Canon to the Most Holy Mother of God, Tone 7. Ode 1. Heirmos:* Unto Him Who crushed wars by His arm, and drowned the captains of the chariots, let us sing as unto our Redeemer and God, for He hath been glorified [cf. Exod. 15:3–4].
+*Supplicatory Canon to the Most Holy Mother of God, Tone 7. Ode 1. Irmos:* Unto Him Who crushed wars by His arm, and drowned the captains of the chariots, let us sing as unto our Redeemer and God, for He hath been glorified [cf. Exod. 15:3–4].
 
 *Refrain: Most Holy Lady Mother of God, save us.*
 
@@ -1051,7 +1051,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* O thou who didst bear the Word in the flesh beyond word, Christ the Author of life and our God: pray that we may be saved.
 
-*Ode 3. Heirmos:* The Church of Christ is established in faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit hymns Thee!
+*Ode 3. Irmos:* The Church of Christ is established in faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit hymns Thee!
 
 *Troparion 1:* Walking along the path of all-destructive malice, I found not the way of my salvation: direct me unto it, O all-blameless Sovereign Lady.
 
@@ -1061,7 +1061,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* Thou wast born of the Virgin ineffably, Thou wast manifested as our Savior, and didst renew the world, O Lord.
 
-*Ode 4. Heirmos:* I have heard Thy report, and was afraid; I understood Thy works, and was filled with dread, O Lord [cf. Hab. 3:2].
+*Ode 4. Irmos:* I have heard Thy report, and was afraid; I understood Thy works, and was filled with dread, O Lord [cf. Hab. 3:2].
 
 *Troparion 1:* Having transgressed the commandments of my Master, I was easily held fast by the enemy: do thou deliver me, O Sovereign Lady.
 
@@ -1071,7 +1071,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* We hymn thee as Virgin again after childbearing, and glorify thee, O Most-pure One, as the Mother of our God.
 
-*Ode 5. Heirmos:* Rising early at dawn, O Word, unto Thy glory and praise, we unceasingly praise the form of Thy Cross, which Thou hast given unto us as a weapon unto help.
+*Ode 5. Irmos:* Rising early at dawn, O Word, unto Thy glory and praise, we unceasingly praise the form of Thy Cross, which Thou hast given unto us as a weapon unto help.
 
 *Troparion 1:* O haven for those tempest-tossed in a cruel storm, door of salvation for those saved by faith, O good Virgin: save me, thy servant.
 
@@ -1081,7 +1081,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* O all-holy Virgin full of grace, who didst bear the Word in time beyond word: pray Him to save our souls.
 
-*Ode 6. Heirmos:* Jonah cried aloud from the belly of hades: Lead up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy on us [cf. Jonah 2:3, 7].
+*Ode 6. Irmos:* Jonah cried aloud from the belly of hades: Lead up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy on us [cf. Jonah 2:3, 7].
 
 *Troparion 1:* In temptations we have thee as a firm protectress, in tribulations a strong salvation, rest in sorrows, help in distresses, O Ever-virgin.
 
@@ -1095,7 +1095,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Sessional Hymn, Tone 7:* For the tender-heartedness of Thy mercy, O Christ God, Thou wast pleased to be incarnate of the Holy Virgin; for her sake preserve our life, as Thou art the Lover of mankind.
 
-*Ode 7. Heirmos:* Thou didst bedew the burning furnace, O Savior, and didst save the Children who sang and said: Blessed art Thou unto ages, O Lord God of our fathers [cf. Dan. 3:26, 50].
+*Ode 7. Irmos:* Thou didst bedew the burning furnace, O Savior, and didst save the Children who sang and said: Blessed art Thou unto ages, O Lord God of our fathers [cf. Dan. 3:26, 50].
 
 *Troparion 1:* Considering the multitude of my transgressions, I fall into despair, O all-blameless Virgin! Therefore I cry unto thee: Help me, that I perish not utterly.
 
@@ -1105,7 +1105,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* Every tongue glorifies thee, O Pure One, who art the glory and praise of our race, and the guide of the errant, O all-hymned Mother of God.
 
-*Ode 8. Heirmos:* Him Who is fearful unto the Cherubim, and marvelous unto the Seraphim, and the Creator of the world: ye priests, and servants, and spirits of the righteous, praise, bless, and highly exalt Him unto all ages [cf. Dan. 3:56–57].
+*Ode 8. Irmos:* Him Who is fearful unto the Cherubim, and marvelous unto the Seraphim, and the Creator of the world: ye priests, and servants, and spirits of the righteous, praise, bless, and highly exalt Him unto all ages [cf. Dan. 3:56–57].
 
 *Troparion 1:* All my life have I spent in laziness, wretch that I am, and now I am at a loss, and have drawn near unto the end: help me, O Sovereign Lady.
 
@@ -1115,7 +1115,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* Every tongue sings thy glory, for thou didst bear the all-hymned God, O Virgin Bride of God! Him unceasingly pray, that the souls of those who hymn thee may be saved.
 
-*Ode 9. Heirmos:* The Mother beyond nature, and Virgin by nature, alone blessed among women: with songs, ye faithful, we magnify the Mother of God.
+*Ode 9. Irmos:* The Mother beyond nature, and Virgin by nature, alone blessed among women: with songs, ye faithful, we magnify the Mother of God.
 
 *Troparion 1:* They who flee with faith beneath thy tender mercy are delivered from the grievous afflictions of this life; therefore have I also fled unto thy protection, O Mother of God.
 
@@ -1163,7 +1163,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 *Glory... Both now... Theotokion:* Thou art the fervent protectress and defender of Christians, O all-hymned Mother of God; there- fore, together with the Forerunner, pray Thy Son that we may find mercy.
 
 *Penitential Canon to our Lord Jesus Christ, and to His Holy Martyrs. By Joseph.*
-*Tone 7. Ode 1. Heirmos:* Unto Him Who with His arm crushed battles and drowned the chariot-captains, let us sing, as unto our Deliverer and God, for He hath been glorified [cf. Exod. 15:1, 4].
+*Tone 7. Ode 1. Irmos:* Unto Him Who with His arm crushed battles and drowned the chariot-captains, let us sing, as unto our Deliverer and God, for He hath been glorified [cf. Exod. 15:1, 4].
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
 
@@ -1178,7 +1178,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 *Theotokion:* Heal my soul, afflicted by many sins, O Virgin Mother of God, that with voices of thanksgiving I may diligently and ever glorify thee.
 
 *Another Canon, to the Honorable and Great Prophet, John the Forerunner. By Joseph.*
-*Tone 7. Ode 1. Heirmos:* At Thy nod the watery nature, before easily poured forth, was changed into earthly form, O Lord; therefore Israel, having journeyed on foot without wetting his feet, sings unto Thee a song of victory [cf. Exod. 14:21–22].
+*Tone 7. Ode 1. Irmos:* At Thy nod the watery nature, before easily poured forth, was changed into earthly form, O Lord; therefore Israel, having journeyed on foot without wetting his feet, sings unto Thee a song of victory [cf. Exod. 14:21–22].
 
 *Troparion 1:* Adorned as the beauty of the Church hast thou been manifested, O blessed Forerunner: by thy prayers ever save her from every tempest of heretics, strong and steadfast.
 
@@ -1188,7 +1188,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Thou didst bear, O All-holy One, the incomprehensible Word, Who in flesh was hypostatically united unto us; Him ever pray, to save those who with faith ever call thee blessed.
 
-*Ode 3. Heirmos:* O Thou Who by Thy word didst establish the heavens, and on many waters didst strengthen the earthly foundation: establish my mind in Thy will, O Lover of mankind [cf. Ps. 32:6; 135:6 LXX].
+*Ode 3. Irmos:* O Thou Who by Thy word didst establish the heavens, and on many waters didst strengthen the earthly foundation: establish my mind in Thy will, O Lover of mankind [cf. Ps. 32:6; 135:6 LXX].
 
 *Troparion 1:* O Christ, Who overlookest the sins of men because of Thine abundant love for mankind: O only Savior, overlook my many evils, that I may glorify Thee Who art all-good.
 
@@ -1200,7 +1200,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* The prophet foresaw thee as the gate of God, through which He Himself alone passed, even as He knows, O most pure Virgin; therefore I pray thee: do thou thyself open unto me the gates of repentance [cf. Ezek. 44:2].
 
-*Canon to the Forerunner. Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. Ps. 32:6 LXX].
+*Canon to the Forerunner. Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. Ps. 32:6 LXX].
 
 *Troparion 1:* With sun-like lightnings thou enlightenest all creation, for thou wast shown forth as a bright star of the spiritual Sun, O Forerunner; Him diligently entreat, to drive away the darkness of passions from our all-afflicted hearts.
 
@@ -1210,7 +1210,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* O blessed Lady, who ineffably didst bear God: together with His divine Baptist, pray unceasingly, O pure Lady, for us who fall into worldly temptations and are held fast by sins.
 
-*Ode 4. Heirmos:* Confirming Thy coming in the flesh, O Christ, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord [cf. Hab. 3:2].
+*Ode 4. Irmos:* Confirming Thy coming in the flesh, O Christ, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord [cf. Hab. 3:2].
 
 *Troparion 1:* I wandered away from the path leading me unto life, and fell into the pit of evils: O Savior, despise me not.
 
@@ -1222,7 +1222,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* The Lord was incarnate of thy pure blood, granting repentance unto all men, O Maiden, through thine intercession.
 
-*Canon to the Forerunner. Ode 4. Heirmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God, I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
+*Canon to the Forerunner. Ode 4. Irmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God, I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* Having overthrown the host of adversaries, and valiantly triumphed over them in brightness, O Baptist: overthrow by thy prayers the sin that reigns within me, I pray thee.
 
@@ -1234,7 +1234,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* The shadows of the Law manifoldly foreshadowed thee who gavest birth to God; Him entreat, O all-immaculate Lady, from all iniquity and bodily passions to deliver me.
 
-*Ode 5. Heirmos:* O Thou Who didst disperse the night of passions, shine upon me the spiritual light, having driven away the primordial darkness of the abyss, and Who didst cause the first-created light to shine upon the world, O Creator of all [cf. Gen. 1:2–3].
+*Ode 5. Irmos:* O Thou Who didst disperse the night of passions, shine upon me the spiritual light, having driven away the primordial darkness of the abyss, and Who didst cause the first-created light to shine upon the world, O Creator of all [cf. Gen. 1:2–3].
 
 *Troparion 1:* Deliver me, O Word, from Thy righteous wrath when Thou judgest the earth; and having cleansed me from many transgressions by repentance, show me forth as a temple of Thy goodness, O only Creator of all.
 
@@ -1246,7 +1246,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* O bright cloud of the Sun, make to shine upon me the spiritual light of true repentance, and drive away the darkness of wicked thoughts, that with faith I may sing of thee as the salvation of the faithful.
 
-*Canon to the Forerunner. Ode 5. Heirmos:* O Lord my God, rising early from the night I pray unto Thee: grant me remission of my transgressions, and direct my paths unto the light of Thy commandments, I pray [cf. Isa. 26:9 LXX].
+*Canon to the Forerunner. Ode 5. Irmos:* O Lord my God, rising early from the night I pray unto Thee: grant me remission of my transgressions, and direct my paths unto the light of Thy commandments, I pray [cf. Isa. 26:9 LXX].
 
 *Troparion 1:* Thou didst sprout forth as the voice of one crying in desolate thoughts the knowledge of God, O most wise one; therefore I pray thee: renew my soul, made desolate by all manner of transgressions [cf. Isa. 40:3; Matt. 3:3].
 
@@ -1256,7 +1256,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Mortify the earthly mindsets of my flesh, O Mother of God, who didst bear the Life who by death utterly destroyed death by divine power, O all-holy and pure one.
 
-*Ode 6. Heirmos:* Having fallen into the depth of sins, O Good One, as Jonah from the whale I cry unto Thee: Lead up my life from corruption, and save me, O Lover of mankind [cf. Jonah 2:3, 7].
+*Ode 6. Irmos:* Having fallen into the depth of sins, O Good One, as Jonah from the whale I cry unto Thee: Lead up my life from corruption, and save me, O Lover of mankind [cf. Jonah 2:3, 7].
 
 *Troparion 1:* A new prodigal was I shown forth, having lived vilely upon the earth, and bowed down to the impulse of lusts; convert me, O Christ my God, and save me as Thou art the Lover of mankind [cf. Luke 15:11–32].
 
@@ -1268,7 +1268,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* From the depth of negligence and immeasurable evils lead me up, O good Lady, who didst bear the abyss of compassion, and grant me a fountain of tears, O Ever-virgin.
 
-*Canon to the Forerunner. Ode 6. Heirmos:* Jonah cried aloud from the belly of hades: Lead up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy on us [cf. Jonah 2:3, 7].
+*Canon to the Forerunner. Ode 6. Irmos:* Jonah cried aloud from the belly of hades: Lead up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy on us [cf. Jonah 2:3, 7].
 
 *Troparion 1:* Clearly shining with the rays of virtues, and beaming with radiant martyrdom, thou enlightenest all creation, O close friend of the spiritual Dayspring [cf. Luke 1:78].
 
@@ -1278,7 +1278,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Even as rain the Word came down into thy womb: Him entreat, O most pure Virgin, to dry up the torrents of mine immeasurable evils, I pray thee [cf. LXX Ps. 71:6].
 
-*Ode 7. Heirmos:* The fire touched not, nor distressed, Thy Children in the furnace, O Savior. Then the three, as with one mouth, sang and blessed, saying: Blessed art Thou, O God of our fathers [cf. Dan. 3:26, 50].
+*Ode 7. Irmos:* The fire touched not, nor distressed, Thy Children in the furnace, O Savior. Then the three, as with one mouth, sang and blessed, saying: Blessed art Thou, O God of our fathers [cf. Dan. 3:26, 50].
 
 *Troparion 1:* I fell into passions of dishonor, I was likened unto the beasts, O Savior, and being darkened I perceive not Thy long-suffering expectation, O Word: grant me time for conversion, and save me [cf. LXX Ps. 48:13].
 
@@ -1290,7 +1290,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* The prophet foresaw thee as a new scroll, wherein the Word of the Father was written; therefore, O pure Lady, I pray thee: pray that I may be written in the book of the living, tearing up the handwriting of my many evils [cf. Isa. 8:1; Col. 2:14].
 
-*Canon to the Forerunner. Ode 7. Heirmos:* Of old the Children showed the fiery furnace to be dew-dropping, singing unto the one God and saying: Supremely exalted and most glorified is the God of our fathers [cf. Dan. 3:50].
+*Canon to the Forerunner. Ode 7. Irmos:* Of old the Children showed the fiery furnace to be dew-dropping, singing unto the one God and saying: Supremely exalted and most glorified is the God of our fathers [cf. Dan. 3:50].
 
 *Troparion 1:* Grant me showers of tears by thy prayers, O Forerunner, who didst wash the Abyss of compassion with river streams; and cleanse me from all filthiness, both of flesh and of spirit [cf. 2 Cor. 7:1].
 
@@ -1300,7 +1300,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* My soul, deadened by the evil wounds of transgressions I pray thee, O Lady, who by thy childbearing didst slay hades: quicken me by patterns of repentance.
 
-*Ode 8. Heirmos:* Unto God Who is unceasingly glorified on high by the Angels, ye heavens of heavens, earth, and mountains, and hills, and the abyss, and all the race of mankind: with songs bless Him as Creator and Deliverer [cf. LXX Ps. 148].
+*Ode 8. Irmos:* Unto God Who is unceasingly glorified on high by the Angels, ye heavens of heavens, earth, and mountains, and hills, and the abyss, and all the race of mankind: with songs bless Him as Creator and Deliverer [cf. LXX Ps. 148].
 
 *Troparion 1:* Having superabundantly taken pleasure in harmful lusts, I, foolish and injured in mind, surpassed every sinner; O Thou Who hast an exceeding abundance of tender compassion, grant me cleansing of my transgressions.
 
@@ -1312,7 +1312,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* O Mother of God, sure protection and hope of Christians! In the fearful day stand by me who have sinned much, and deliver me from fearful Gehenna, numbering me with the sheep on the right hand [cf. Matt. 25:33].
 
-*Canon to the Forerunner. Ode 8. Heirmos:* The only unoriginate King of glory, Whom the heavenly hosts bless, and before Whom the angelic ranks tremble: praise Him, ye priests, and highly exalt Him, O people, unto all ages [cf. Dan. 3:56–57].
+*Canon to the Forerunner. Ode 8. Irmos:* The only unoriginate King of glory, Whom the heavenly hosts bless, and before Whom the angelic ranks tremble: praise Him, ye priests, and highly exalt Him, O people, unto all ages [cf. Dan. 3:56–57].
 
 *Troparion 1:* Cease not unto all ages, O Prophet, to pray the only Deliverer, Who was bound and granted release unto the bound, that I, who ever glorify thee, may be loosed from the bonds of my many transgressions.
 
@@ -1326,7 +1326,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *My soul magnifies the Lord [LXX Ps. 146:1 / Luke 1:46–55].*
 
-*Ode 9. Heirmos:* Who among men can tell the conception of a birth without seed? At the birth of an incorrupt birthgiving, who of the earthborn will not marvel? Therefore, O Mother of God, we, the earthly tribes, magnify thee [cf. Isa. 53:8].
+*Ode 9. Irmos:* Who among men can tell the conception of a birth without seed? At the birth of an incorrupt birthgiving, who of the earthborn will not marvel? Therefore, O Mother of God, we, the earthly tribes, magnify thee [cf. Isa. 53:8].
 
 *Troparion 1:* That we may inherit future good things, let us weep, let us sigh, let us entreat Christ while we have time, ye faithful, for repentance and supplication.
 
@@ -1338,7 +1338,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Having clothed Himself in me, the Lord came forth from thee, O most pure Lady: Him therefore pray, O Virgin, to enlighten me with a garment of light, who have now stripped off the most grievous sackcloth of passions.
 
-*Canon to the Forerunner. Ode 9. Heirmos:* O Mother who knewest not man, Virgin Mother of God, who didst bear without experience of corruption, and didst lend flesh unto the all-devising Word, receptacle of the Unendurable, dwelling-place of thine uncontainable Creator: thee do we magnify.
+*Canon to the Forerunner. Ode 9. Irmos:* O Mother who knewest not man, Virgin Mother of God, who didst bear without experience of corruption, and didst lend flesh unto the all-devising Word, receptacle of the Unendurable, dwelling-place of thine uncontainable Creator: thee do we magnify.
 
 *Troparion 1:* From a sacred root didst thou sprout forth, O Prophet, and didst uproot all evil roots, by which I am choked and become unprofitable; visit me, O blessed one, and direct me to sprout forth fruits of divine repentance The Church knows thee as the most beauteous turtledove and nightingale, O great Forerunner: for thou didst proclaim the song of repentance unto souls that were desolate and dominated by evils; therefore with faith we call thee blessed.
 
@@ -1421,7 +1421,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *On Tuesday at Small Compline.*
 *Supplicatory Canon to the Most Holy Mother of God, Tone 7.*
-*Ode 1. Heirmos:* At Thy nod the watery nature, before easily poured forth, was changed into earthly form, O Lord; therefore Israel, having journeyed on foot without wetting his feet, sings unto Thee a song of victory [cf. Exod. 14:21–22].
+*Ode 1. Irmos:* At Thy nod the watery nature, before easily poured forth, was changed into earthly form, O Lord; therefore Israel, having journeyed on foot without wetting his feet, sings unto Thee a song of victory [cf. Exod. 14:21–22].
 
 *Refrain: Most Holy Lady Mother of God, save us.*
 
@@ -1433,7 +1433,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* Thou didst appear unto Moses at the bush, O Word of God, burning as fire, and yet utterly unconsumed, prefiguring Thy birth from the Virgin, for whose sake Thou didst take the form of man [cf. Exod. 3:2].
 
-*Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. LXX Ps. 32:6].
+*Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. LXX Ps. 32:6].
 
 *Troparion 1:* Him Who was lifted up upon the Cross and cast down hades, O Mother of God: diligently entreat Him for those who ever faithfully hymn thee with sacred voices and songs, O hope of the world and defense of the faithful.
 
@@ -1443,7 +1443,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* Having unchangeably become like unto men in all things, O Word of God, Thou didst manifestly come forth from the pure Virgin, and didst reveal unto all the thrice-radiant Godhead in one undifferentiated essence and unchangeable hypostases.
 
-*Ode 4. Heirmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God: I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
+*Ode 4. Irmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God: I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* Extend thy mercy and tender compassion over thy servants, O Pure One, who ever pray thee, delivering them from fearful torments by thy prayers.
 
@@ -1453,7 +1453,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* Being not separated from the Father's bosom, and incarnate of the Virgin, O Christ God: preserve Thy flock belonging to Thy dispensation, which venerates Thy divine icons.
 
-*Ode 5. Heirmos:* Night without light is unto the unbelieving, O Christ, but enlightenment unto the faithful in the sweetness of Thy words; therefore unto Thee I rise early at dawn, and hymn Thy Godhead.
+*Ode 5. Irmos:* Night without light is unto the unbelieving, O Christ, but enlightenment unto the faithful in the sweetness of Thy words; therefore unto Thee I rise early at dawn, and hymn Thy Godhead.
 
 *Troparion 1:* Thee I pray, O pure Virgin, to deliver my soul from dark sin, and to illumine it with the divine ray of repentance of thy mercy.
 
@@ -1463,7 +1463,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* Knowing thee to be the Mother of God, O Pure One, and our defense, we set thee forward as the mediatress of our salvation unto the compassionate Lord.
 
-*Ode 6. Heirmos:* I cried aloud unto Thee, O Lord, when I was in affliction, and Thou didst lead up my life, O Abundant in mercy [cf. Jonah 2:3, 7].
+*Ode 6. Irmos:* I cried aloud unto Thee, O Lord, when I was in affliction, and Thou didst lead up my life, O Abundant in mercy [cf. Jonah 2:3, 7].
 
 *Troparion 1:* Pray thy Son, O Sovereign Lady, Who was lifted up upon the Cross and delivered men from corruption, that we may be saved.
 
@@ -1477,7 +1477,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Sessional Hymn, Tone 7:* Unceasingly pray Christ God, Who was crucified for our sake and cast down the dominion of death, O Virgin Mother of God, that He may save our souls.
 
-*Ode 7. Heirmos:* The children showed the burning furnace of old to be pouring forth dew, as they hymned the one God and said: Exalted and most glorious is the God of our fathers [cf. Dan. 3:50].
+*Ode 7. Irmos:* The children showed the burning furnace of old to be pouring forth dew, as they hymned the one God and said: Exalted and most glorious is the God of our fathers [cf. Dan. 3:50].
 
 *Troparion 1:* In perplexity, and sorrows, and tribulations, O Most-pure One, I call upon thee fervently from my heart: come quickly and deliver me, and grant me consolation, O Pure One.
 
@@ -1487,7 +1487,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* Having acquired a soul deadened by grievous transgressions, I pray thee, O Sovereign Lady, who didst put hades to death by thy childbearing: quicken me by patterns of repentance.
 
-*Ode 8. Heirmos:* Christ, Who is truly God, and the Cause of the nature of all things, we highly exalt, and we glorify Him unto all ages.
+*Ode 8. Irmos:* Christ, Who is truly God, and the Cause of the nature of all things, we highly exalt, and we glorify Him unto all ages.
 
 *Troparion 1:* Save me, O Most-pure One, from tribulations and corruption and passions; for unto thee do I flee, my hope and divine salvation.
 
@@ -1497,7 +1497,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now...* Let us sing of the Virgin, alone blessed among women, highly exalting Christ and glorifying Him unto all ages [cf. Luke 1:28].
 
-*Ode 9. Heirmos:* Mother of God and Virgin, who didst bear and yet remain a Virgin again: this is not a work of nature, but of God's condescension; therefore, as the only one accounted worthy of God's marvelous wonders, thee do we ever magnify.
+*Ode 9. Irmos:* Mother of God and Virgin, who didst bear and yet remain a Virgin again: this is not a work of nature, but of God's condescension; therefore, as the only one accounted worthy of God's marvelous wonders, thee do we ever magnify.
 
 *Troparion 1:* The Mother of God brings supplication unto Thee for me, O Master Christ: receiving her, deliver me from every torment.
 
@@ -1543,7 +1543,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 *Glory... Both now... Stavrotheotokion:* Ever guarded by the Cross of thy Son, O Virgin, we escape the assaults of demons; therefore, as is meet, hymning thee we glorify thee, O all-hymned Mother of God.
 
 *Canon to the Honorable and Life-Giving Cross of the Lord. (Whose acrostic is: The planted Cross hath uprooted deception.) By Lord Joseph.*
-*Tone 7. Ode 1. Heirmos:* At Thy nod the watery nature, before easily poured forth, was changed into earthly form, O Lord; therefore Israel, having journeyed on foot without wetting his feet, sings unto Thee a song of victory [cf. Exod. 14:21–22].
+*Tone 7. Ode 1. Irmos:* At Thy nod the watery nature, before easily poured forth, was changed into earthly form, O Lord; therefore Israel, having journeyed on foot without wetting his feet, sings unto Thee a song of victory [cf. Exod. 14:21–22].
 
 *Refrain: Glory to Thee, O Lord, to Thy Cross and crucifixion.*
 
@@ -1558,7 +1558,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 *Theotokion:* The handwriting of Adam was torn up, didst thou cry aloud, O most pure Sovereign Lady, when Thou, O Son, wast pierced with the spear; therefore I hymn Thy suffering, which hath poured forth dispassion unto all, O Master [cf. Col. 2:14; John 19:34].
 
 *Another Canon, to the Most Holy Mother of God. By Joseph.*
-*Tone 7. The same Heirmos.*
+*Tone 7. The same Irmos.*
 
 *Troparion 1:* Preserve thy people who hymn thy greatness with love, O Mother of God, and deliver them from harm; for thou art the protectress, pure guide, and establishment of all.
 
@@ -1568,7 +1568,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Troparion 4:* Having borne the Sun of righteousness unto the world, drive away the darkness from those who hymn thee with faith, O Maiden, in this thy radiant and holy temple, O All-immaculate One [cf. Mal. 4:2].
 
-*Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. LXX Ps. 32:6].
+*Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. LXX Ps. 32:6].
 
 *Troparion 1:* O Thou Who didst stretch out the heaven like a curtain: Thou didst spread out Thy hands upon the tree, O Jesus, healing the intemperance of Adam's hand in sin, as Thou art merciful, and snatching all from the hand of the deceitful warrior [cf. LXX Ps. 103:2].
 
@@ -1580,7 +1580,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Beholding the Lamb Who came willingly unto His passion to be slain, the Mother and Ewe-lamb shed fountains of tears, saying: What is this, O sacred Child? How art Thou put to death, providing to quicken all the dead?
 
-*Canon to the Mother of God. The same Heirmos.*
+*Canon to the Mother of God. The same Irmos.*
 
 *Troparion 1:* Grant unto thy servants, O Pure One, saving petitions in this thy divine temple, wherein thou hast shown forth a fount of wonders, ever pouring forth by divine visitation, and deliver them from eternal torment.
 
@@ -1590,7 +1590,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Troparion 4:* O noetic Ark, who truly didst bear the incorruptible Manna unto the world: come into the midst of us in this hour, O Virgin, and change us from all defilement, who purely call thee blessed [cf. Heb. 9:4].
 
-*Ode 4. Heirmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God: I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
+*Ode 4. Irmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God: I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* Having appeared as man upon earth, Thou didst make men heavenly; for being lifted up upon the tree, O Master, Thou didst raise up together with Thyself all who hymn Thy sufferings [cf. John 12:32].
 
@@ -1602,7 +1602,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Make supplication for us unto Him Who was incarnate of thee, O Mother of God, that we who glorify His passions may find help in time of affliction.
 
-*Canon to the Mother of God. The same Heirmos.*
+*Canon to the Mother of God. The same Irmos.*
 
 *Troparion 1:* Thee Habakkuk proclaimed of old as the mountain overshadowed by virtues, O most pure Mother of God, which overshadows all, O Sovereign Lady, from the burning heat of the malice of the primal warrior [cf. Hab. 3:3].
 
@@ -1612,7 +1612,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Troparion 4:* By thy fervent and honorable visitation, O Virgin, save all who with love flee unto thy defense, O Sovereign Lady: visit them and grant petitions that lead unto life.
 
-*Ode 5. Heirmos:* O Lord my God, rising early from the night unto Thee I pray: grant me forgiveness of my transgressions, and direct my paths unto the light of Thy commandments, I pray [cf. Isa. 26:9].
+*Ode 5. Irmos:* O Lord my God, rising early from the night unto Thee I pray: grant me forgiveness of my transgressions, and direct my paths unto the light of Thy commandments, I pray [cf. Isa. 26:9].
 
 *Troparion 1:* Thou didst accept crucifixion for the taking away of evils, O Word of God; and Thou didst taste of gall, destroying the bitter harm of the sweet food of old: Glory to Thy great tender compassion! [cf. Matt. 27:34; Gen. 3:6].
 
@@ -1624,7 +1624,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* With what eyes shall I gaze upon the Eye that dries up all abysses, O my Son, extinguished as Thou hangest upon the Cross? the pure Virgin cried aloud, troubling herself with lamentations.
 
-*Canon to the Mother of God. Ode 5. Heirmos:* Night without light is unto the unbelieving, O Christ, but enlightenment unto the faithful in the sweetness of Thy words; therefore early in the morning do I rise unto Thee, and hymn Thy Godhead [cf. Isa. 26:9].
+*Canon to the Mother of God. Ode 5. Irmos:* Night without light is unto the unbelieving, O Christ, but enlightenment unto the faithful in the sweetness of Thy words; therefore early in the morning do I rise unto Thee, and hymn Thy Godhead [cf. Isa. 26:9].
 
 *Troparion 1:* Making watchful those weighed down by the sleep of sin, O Pure One, yet in thy most honorable temple, through thy watchful and divine prayer, have tender mercy upon us, O Bride of God.
 
@@ -1634,7 +1634,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Troparion 4:* The souls of those coming with faith into thy temple are renewed, which were waxed old through sins; and all glorify thee as is meet, O All-immaculate One.
 
-*Ode 6. Heirmos:* Sailing in the surge of worldly cares, overwhelmed with the ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry unto Thee, O Christ: Bring me up from the death-bearing abyss! [cf. Jonah 2:3–7].
+*Ode 6. Irmos:* Sailing in the surge of worldly cares, overwhelmed with the ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry unto Thee, O Christ: Bring me up from the death-bearing abyss! [cf. Jonah 2:3–7].
 
 *Troparion 1:* Being the only Redeemer, Thou didst give Thy saving blood as a ransom, and didst redeem us who were captive, O All-good One, and brought us unto Thy Father, having slain the tormentor by the Cross, O Christ [cf. 1 Tim. 2:6].
 
@@ -1646,7 +1646,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* A young Child thou bearest, O Mother of God, Who before the ages was timelessly co-understood with the Father, Who by the Cross renews mankind, which was waxed old through sins by the counsel of the author of evil, O All-immaculate One [cf. Isa. 9:6].
 
-*Canon to the Mother of God. Ode 6. Heirmos:* Jonah cried out of the belly of Hades: Bring up my life from corruption; and we cry unto Thee: O all-powerful Savior, have mercy on us! [cf. Jonah 2:2, 6].
+*Canon to the Mother of God. Ode 6. Irmos:* Jonah cried out of the belly of Hades: Bring up my life from corruption; and we cry unto Thee: O all-powerful Savior, have mercy on us! [cf. Jonah 2:2, 6].
 
 *Troparion 1:* Thou alone didst pour forth for us the water of salvation; thou alone, O Pure One, having dried up the burning heat of delusion, dost bedew the true understanding of thy servants.
 
@@ -1656,7 +1656,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Troparion 4:* O Virgin Maiden, who through thy most pure childbearing didst loose Eve from sorrows: loose the sorrowful passions of my soul and body [cf. Gen. 3:16].
 
-*Ode 7. Heirmos:* Of old the Children showed forth the fiery furnace as dropping dew, hymning the one God and saying: Exalted above all is the God of our fathers, and supremely glorified [cf. Dan. 3:52].
+*Ode 7. Irmos:* Of old the Children showed forth the fiery furnace as dropping dew, hymning the one God and saying: Exalted above all is the God of our fathers, and supremely glorified [cf. Dan. 3:52].
 
 *Troparion 1:* Our forefather found a life free of pain, when Thou willingly didst suffer pain upon the Cross, and wast dead, and didst put the serpent to death, O Jesus Christ, abundant in mercy.
 
@@ -1668,7 +1668,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* How shall I not weep, O sweetest Child, beholding Thee upon the Cross? How shall I not wail, seeing Thee suffering unjustly, O most righteous Judge? the Virgin Mother spoke.
 
-*Canon to the Mother of God. The same Heirmos.*
+*Canon to the Mother of God. The same Irmos.*
 
 *Troparion 1:* O Virgin who didst bear the divine Fire: consume the brushwood passions of those who hymn thee, O All-praised One; and illuminate all with the light of repentance, we pray.
 
@@ -1678,7 +1678,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Troparion 4:* Having seen all the images of thy divine childbearing, the divine Prophets sang with joy, crying aloud: Blessed art Thou, O supremely praised God of our fathers! [cf. Dan. 3:52].
 
-*Ode 8. Heirmos:* The bush on Sinai that communed with the fire without being burned revealed God unto Moses slow of speech and halting of tongue; and the zeal of God showed the three Children in the fire to be unconquerable singers: All ye works of the Lord, hymn the Lord, and supremely exalt Him unto all ages! [cf. Exod. 3:2; Dan. 3:57].
+*Ode 8. Irmos:* The bush on Sinai that communed with the fire without being burned revealed God unto Moses slow of speech and halting of tongue; and the zeal of God showed the three Children in the fire to be unconquerable singers: All ye works of the Lord, hymn the Lord, and supremely exalt Him unto all ages! [cf. Exod. 3:2; Dan. 3:57].
 
 *Troparion 1:* The blood and water that flowed from Thy side, O Savior, renewed the whole world and poured forth incorruption; and the abominable sacrifices and shedding of defiled blood ceased. Therefore all ye works hymn Thee as Lord, and supremely exalt Thee unto all ages! [cf. John 19:34].
 
@@ -1690,7 +1690,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* The legal ark of old prefigured thee, O Pure One, bearing within not the tablets, but Christ the Lawgiver, Whom the lawless people nailed unto the Cross, Who saves us that cry aloud: All ye works of the Lord, hymn the Lord, and supremely exalt Him unto all ages! [cf. Heb. 9:4].
 
-*Canon to the Mother of God. Ode 8. Heirmos:* The only unoriginate King of glory, Whom the heavenly hosts bless, and the ranks of Angels tremble before: praise Him, ye priests, and supremely exalt Him, ye people, unto the ages! [cf. Dan. 3:57].
+*Canon to the Mother of God. Ode 8. Irmos:* The only unoriginate King of glory, Whom the heavenly hosts bless, and the ranks of Angels tremble before: praise Him, ye priests, and supremely exalt Him, ye people, unto the ages! [cf. Dan. 3:57].
 
 *Troparion 1:* O thou who pourest forth an abyss of wonders unto the world, All-praised One: dry up the stream of our passions, and pour forth for us the dew of forgiveness, who honor thee with untroubled faith, O Virgin.
 
@@ -1700,7 +1700,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Troparion 4:* By the light of thy childbearing thou didst marvelously enlighten the universe, O Mother of God, having borne in thine arms the true God, Who ever enlightens those who call out with faith: All ye works of the Lord, hymn the Lord, and supremely exalt Him unto the ages!
 
-*Ode 9. Heirmos:* Mother of God, and Virgin who didst bear and again remain a virgin, not a work of nature was this, but the condescension of God; therefore as the only one accounted worthy of God's wonders, we ever magnify Thee.
+*Ode 9. Irmos:* Mother of God, and Virgin who didst bear and again remain a virgin, not a work of nature was this, but the condescension of God; therefore as the only one accounted worthy of God's wonders, we ever magnify Thee.
 
 *Troparion 1:* The enemy's power utterly failed, when Thou didst cry out mightily upon the tree unto Thy supremely unoriginate Father, O Mighty One, and didst gather Thy scattered sheep unto knowledge of Thee, O Master Christ [cf. Matt. 27:46, 50; John 11:52].
 
@@ -1712,7 +1712,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Thy Son shone forth as noetic Light upon the Cross, O Most-pure One, and reproved the rulers of darkness, O All-immaculate One: He darkened the sun's light and enlightened the assembly of the faithful, O Pure Maiden [cf. Eph. 6:12; Luke 23:44–45].
 
-*Canon to the Mother of God. Ode 9. Heirmos:* O Mother who knewest not man, Virgin Mother of God, who didst bear without experience of corruption and lend flesh unto the all-skillful Word: receptacle of the Unbearable One, dwelling-place of the Uncontainable One, thy Creator: thee do we magnify.
+*Canon to the Mother of God. Ode 9. Irmos:* O Mother who knewest not man, Virgin Mother of God, who didst bear without experience of corruption and lend flesh unto the all-skillful Word: receptacle of the Unbearable One, dwelling-place of the Uncontainable One, thy Creator: thee do we magnify.
 
 *Troparion 1:* More sacred than the hosts on high wast thou revealed, having brought forth the Creator of all, O Mother unwedded, holy Mother of God; therefore with the Angels we glorify thee, unceasingly hymning thy great deeds [cf. Luke 1:49].
 
@@ -1799,7 +1799,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *On Wednesday at Small Compline.*
 *Canon to the Most Holy Mother of God, Tone 7.*
-*Ode 1. Heirmos:* By Thy nod the water's nature, before easily molded, was transformed into an earthy form, O Lord; therefore Israel, having journeyed on foot dryshod, sings unto Thee a song of victory [cf. Exod. 14:21–22, 29].
+*Ode 1. Irmos:* By Thy nod the water's nature, before easily molded, was transformed into an earthy form, O Lord; therefore Israel, having journeyed on foot dryshod, sings unto Thee a song of victory [cf. Exod. 14:21–22, 29].
 
 *Refrain: Most Holy Lady Mother of God, save us.*
 
@@ -1811,7 +1811,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* Thou didst bear for us the Redeemer of mankind, both Deliverer and Savior, Christ, O most pure Virgin Mother; therefore manifestly knowing thee to be the mediatress of eternal life, we glorify thee.
 
-*Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. LXX Ps. 32:6].
+*Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. LXX Ps. 32:6].
 
 *Troparion 1:* Having dyed the bodily purple from thy most pure blood, the King of all, and having worn it without corruption by nature, being both God and man, came forth from thee, O Virgin, possessing a kingdom immutable.
 
@@ -1821,7 +1821,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* The God-proclaiming one of old foresaw thee as the scroll wherein the Word was written, O Pure One, by the Father's finger; therefore I pray thee: tear up the evil record of my sins, and write me in the book of life [cf. Ezek. 2:9–10; Rev. 20:12].
 
-*Ode 4. Heirmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God: I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
+*Ode 4. Irmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God: I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* Offer supplication unto Him Who was born of thee, O Mother of God, that we who glorify His sufferings may find help in time of circumstance.
 
@@ -1831,7 +1831,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* Weighed down with many a burden of sins, O Good One, I cry unto thee: Appear as cleansing unto me, O thou who didst bear God Who takes away the sins of the world [cf. John 1:29].
 
-*Ode 5. Heirmos:* O Lord my God, rising early from the night unto Thee I pray: grant me forgiveness of my transgressions, and direct my paths unto the light of Thy commandments, I pray [cf. Isa. 26:9].
+*Ode 5. Irmos:* O Lord my God, rising early from the night unto Thee I pray: grant me forgiveness of my transgressions, and direct my paths unto the light of Thy commandments, I pray [cf. Isa. 26:9].
 
 *Troparion 1:* O Mother of the Lover of mankind and God, all-hymned Mother of God: unto me who ever praise thee with faith and love in hymns, send down by thy supplications cleansing of my transgressions.
 
@@ -1841,7 +1841,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* O Sovereign Lady Mother of God: grant forgiveness of my transgressions, O all-immaculate one who didst bear the hypostatic Life unto the world.
 
-*Ode 6. Heirmos:* Sailing in the surge of worldly cares, overwhelmed with the ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry unto Thee, O Christ: Bring me up from the death-bearing abyss! [cf. Jonah 2:3–7].
+*Ode 6. Irmos:* Sailing in the surge of worldly cares, overwhelmed with the ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry unto Thee, O Christ: Bring me up from the death-bearing abyss! [cf. Jonah 2:3–7].
 
 *Troparion 1:* From the corruption of death and from the sin that was of Adam were we delivered, O Mother of God, by thy seedless childbearing; for God and man together, one and the same, being the Son, bestows upon the faithful redemption of sins [cf. Rom. 5:12–19].
 
@@ -1855,7 +1855,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Sessional Hymn, Tone 7:* Under thy protection all we earthborn flee: deliver our souls from the eternal fire, O Good One.
 
-*Ode 7. Heirmos:* Of old the youths showed forth the fiery furnace to be dropping dew, praising the one God, and saying: O God of the fathers, supremely exalted and exceedingly glorious [cf. Dan. 3:49–50].
+*Ode 7. Irmos:* Of old the youths showed forth the fiery furnace to be dropping dew, praising the one God, and saying: O God of the fathers, supremely exalted and exceedingly glorious [cf. Dan. 3:49–50].
 
 *Troparion 1:* Raise up my mind, weighed down by sleep, O all-immaculate one, unto good deeds, that I may call thee blessed who art more honorable than all creation.
 
@@ -1865,7 +1865,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* The divine dew, having gone forth from thee, O all-immaculate one, bedews them that are languishing in the burning heat of sin; therefore I pray thee: bedew my languishing soul.
 
-*Ode 8. Heirmos:* The bush that held communion with the fire on Sinai without being consumed made God known unto Moses, slow of tongue and of an impediment in his speech; and the zeal of God showed forth the three children in the fire to be unconquerable singers: Praise the Lord, all ye works of the Lord, and supremely exalt Him unto all ages [cf. Exod. 3:2; 4:10; Dan. 3:57].
+*Ode 8. Irmos:* The bush that held communion with the fire on Sinai without being consumed made God known unto Moses, slow of tongue and of an impediment in his speech; and the zeal of God showed forth the three children in the fire to be unconquerable singers: Praise the Lord, all ye works of the Lord, and supremely exalt Him unto all ages [cf. Exod. 3:2; 4:10; Dan. 3:57].
 
 *Troparion 1:* The bush on Sinai that communed with the fire without being burned showed forth thy strange childbearing unto Moses the God-seer; therefore, having marveled at thy strange childbearing, O Pure One, he cried aloud: Rejoice! Praise the Lord, all ye works of the Lord, and supremely exalt Him unto the ages [cf. Exod. 3:2].
 
@@ -1875,7 +1875,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* Being inclined by His love for mankind, O Mother of God, thy Son, as He is good, gave thee as help against enemies and as healing of passions unto them that call with faith: Praise the Lord, all ye works of the Lord, and supremely exalt Him unto all ages.
 
-*Ode 9. Heirmos:* Thee who without trial of corruption didst give birth, and didst lend flesh unto the Word, the all-craftsman, O Mother unwedded, Virgin Mother of God: receptacle of the Uncontainable, dwelling-place of thine uncontainable Creator, we magnify thee.
+*Ode 9. Irmos:* Thee who without trial of corruption didst give birth, and didst lend flesh unto the Word, the all-craftsman, O Mother unwedded, Virgin Mother of God: receptacle of the Uncontainable, dwelling-place of thine uncontainable Creator, we magnify thee.
 
 *Troparion 1:* The unstolen wealth of thy virginity, O Mother in the flesh, thou wast revealed as the Mother of the Almighty, O unwedded Bride, Virgin Mother of God: having nurtured as an infant Him Who nurtures and sanctifies the whole world as Creator.
 
@@ -1916,7 +1916,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 *Glory... Both now... Theotokion:* O Virgin, the joy of the world, unceasingly implore thy Son together with the Apostles to grant forgiveness of our transgressions and amendment of life.
 
 *Canon to the holy, glorious, and all-praised Apostles. A creation of Theophanes.*
-*Tone 7. Ode 1. Heirmos:* By Thy nod the water's nature, before easily molded, was transformed into an earthy form, O Lord; therefore Israel, having journeyed on foot dryshod, sings unto Thee a song of victory [cf. Exod. 14:21–22, 29].
+*Tone 7. Ode 1. Irmos:* By Thy nod the water's nature, before easily molded, was transformed into an earthy form, O Lord; therefore Israel, having journeyed on foot dryshod, sings unto Thee a song of victory [cf. Exod. 14:21–22, 29].
 
 *Refrain: Holy Apostles, pray to God for us.*
 
@@ -1929,7 +1929,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 *Theotokion:* O most pure Mother of God, together with the incorporeal Angels, and the Prophets, and the Martyrs, and the Apostles, pray that we may receive forgiveness of transgressions, O Virgin, and rich mercy.
 
 *Second Canon to the holy wonderworker Nicholas. (Whose acrostic is: Accept, Nicholas, the seventh supplication of Joseph.)*
-*Tone 7. Ode 1. Heirmos:* Unto God Who aided Moses in Egypt to bring forth Israel, unto Him alone let us sing, for He hath been glorified [cf. Exod. 15:1].
+*Tone 7. Ode 1. Irmos:* Unto God Who aided Moses in Egypt to bring forth Israel, unto Him alone let us sing, for He hath been glorified [cf. Exod. 15:1].
 
 *Troparion 1:* Having passed through a glorified life upon earth, O Nicholas, make them that glorify thee partakers of the glory that is there.
 
@@ -1939,7 +1939,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* He Who made the immaterial servants was born of thee, O Mother of God, because of ineffable mercy, and became visible unto men.
 
-*Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. LXX Ps. 32:6].
+*Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. LXX Ps. 32:6].
 
 *Troparion 1:* As the heavens declare the glory of God, as said the prophet, ye proclaim it, O divine disciples, explaining His divine incarnation and sufferings openly, O wise ones, whereby ye deliver all from passions, death, and corruption [cf. LXX Ps. 18:2].
 
@@ -1949,7 +1949,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* O Word, Who didst establish the heavenly hosts, Who gavest grace unto the Prophets, and the Disciples, and unto all the Martyrs: by their prayers, O God, and those of Thy most pure Mother, save all, and show bounty, as Thou art compassionate [cf. LXX Ps. 32:6].
 
-*Canon to Nicholas. Ode 3. Heirmos:* O Lover of mankind, Who didst establish the heavens by a word, and didst establish the foundation of the earth upon many waters: establish my mind in Thy will [cf. LXX Ps. 32:6; 103:2, 5].
+*Canon to Nicholas. Ode 3. Irmos:* O Lover of mankind, Who didst establish the heavens by a word, and didst establish the foundation of the earth upon many waters: establish my mind in Thy will [cf. LXX Ps. 32:6; 103:2, 5].
 
 *Troparion 1:* Offering supplications for the world, save us from every necessity and countless afflictions, holy Nicholas.
 
@@ -1959,7 +1959,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* O Tongs, who didst receive the divine Coal within thy divine womb without being burned in any wise: burn up our transgressions, O Pure One [cf. Isa. 6:6].
 
-*Ode 4. Heirmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God: I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
+*Ode 4. Irmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God: I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* The Son Who is co-enthroned with the Father, having become incarnate upon earth as man, chose you as disciples, to preach His Divinity unto all nations.
 
@@ -1969,7 +1969,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Chosen Mother of God, together with the holy Angels, and Martyrs, and Prophets, pray that we may be delivered from misfortunes, and afflictions, and transgressions.
 
-*Canon to Nicholas. Ode 4. Heirmos:* The heavens have been covered by Thy dispensation, O Christ God, with the virtue of Thine ineffable wisdom, O Lover of mankind [cf. Hab. 3:3].
+*Canon to Nicholas. Ode 4. Irmos:* The heavens have been covered by Thy dispensation, O Christ God, with the virtue of Thine ineffable wisdom, O Lover of mankind [cf. Hab. 3:3].
 
 *Troparion 1:* By thy wisdom having blackened the mind of Arius that was darkened by heresy, O Nicholas, thou didst enlighten them that were deceived by him.
 
@@ -1979,7 +1979,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Thou didst bear in the flesh the Timeless One; implore Him, O all-immaculate one, to deliver us who sing of thee from evils of many years.
 
-*Ode 5. Heirmos:* O Lord my God, rising early from the night unto Thee I pray: grant me forgiveness of my transgressions, and direct my paths unto the light of Thy commandments, I pray [cf. Isa. 26:9].
+*Ode 5. Irmos:* O Lord my God, rising early from the night unto Thee I pray: grant me forgiveness of my transgressions, and direct my paths unto the light of Thy commandments, I pray [cf. Isa. 26:9].
 
 *Troparion 1:* O Lord my God, Who of old didst bestow peace upon Thine Apostles: by their prayers grant peace unto all, and forgiveness of transgressions [cf. John 14:27; 20:19, 21].
 
@@ -1989,7 +1989,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* O Lord my God, Who wast born of the unwedded Virgin: by her prayers, and those of Thine Apostles, grant me cleansing of transgressions, and deliver me from future torment.
 
-*Canon to Nicholas. Ode 5. Heirmos:* My spirit rises early unto Thee, O God, for Thou art light, and Thy commandments have become healings unto Thy servants, O Lover of mankind [cf. Isa. 26:9].
+*Canon to Nicholas. Ode 5. Irmos:* My spirit rises early unto Thee, O God, for Thou art light, and Thy commandments have become healings unto Thy servants, O Lover of mankind [cf. Isa. 26:9].
 
 *Troparion 1:* The counsels of undisciplined men that are ever stirred up against us, O father Nicholas, make of no effect by thy prayers.
 
@@ -1999,7 +1999,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Mary, Lady of all creation, completely set free my humble heart from the enemy who shamelessly seeks to dominate it, O Mother of God.
 
-*Ode 6. Heirmos:* Sailing in the surge of worldly cares, overwhelmed with the ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry unto Thee, O Christ: Bring me up from the death-bearing abyss! [cf. Jonah 2:3–7].
+*Ode 6. Irmos:* Sailing in the surge of worldly cares, overwhelmed with the ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry unto Thee, O Christ: Bring me up from the death-bearing abyss! [cf. Jonah 2:3–7].
 
 *Troparion 1:* Having become divine disciples of Wisdom Itself, they made foolish the Greek philosophy, and destroyed the sophist of malice; and them that were wandering in ignorance, the all-wise ones enlightened with the light of piety [cf. 1 Cor. 1:20].
 
@@ -2009,7 +2009,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* O thou who didst bear the Light: enlighten my soul that is darkened by passions, and pray with the Apostles, and with the Prophets and Martyrs, that I may be delivered from every sin, every harm, and all malice of the enemy.
 
-*Canon to Nicholas. Ode 6. Heirmos:* Jonah cried aloud from the belly of hades: Bring up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy upon us [cf. Jonah 2:3, 7].
+*Canon to Nicholas. Ode 6. Irmos:* Jonah cried aloud from the belly of hades: Bring up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy upon us [cf. Jonah 2:3, 7].
 
 *Troparion 1:* Thou didst destroy the unjust sentence of death, and by thy mercy, O Father Nicholas, didst save them that were about to die, as a fervent helper unto them that call upon thee [cf. the deliverance of the three innocent men from execution].
 
@@ -2019,7 +2019,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Heal my wretched soul that is incurably sick with worldly deceptions, O all-immaculate one, and the besetment of many sins.
 
-*Ode 7. Heirmos:* Of old the youths showed forth the fiery furnace to be dropping dew, praising the one God, and saying: O God of the fathers, supremely exalted and exceedingly glorious [cf. Dan. 3:49–50].
+*Ode 7. Irmos:* Of old the youths showed forth the fiery furnace to be dropping dew, praising the one God, and saying: O God of the fathers, supremely exalted and exceedingly glorious [cf. Dan. 3:49–50].
 
 *Troparion 1:* Of old ye quenched the furnace of bitter godlessness with the dew of divine preaching, O glorious Apostles, crying aloud: O God of the fathers, supremely exalted and exceedingly glorious.
 
@@ -2029,7 +2029,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* With the Angels, with the Martyrs, with the Venerable, and the Apostles, O all-immaculate one, implore thy Son and Lord, that Thy servants may be saved from all manner of assaults and afflictions.
 
-*Canon to Nicholas. Ode 7. Heirmos:* Thou didst bedew the burning furnace, O Savior, and didst save the children who sang and said: Blessed art Thou unto the ages, O Lord God of our fathers [cf. Dan. 3:49–50, 52].
+*Canon to Nicholas. Ode 7. Irmos:* Thou didst bedew the burning furnace, O Savior, and didst save the children who sang and said: Blessed art Thou unto the ages, O Lord God of our fathers [cf. Dan. 3:49–50, 52].
 
 *Troparion 1:* Having become the beauty of the Church, O wise Nicholas, deliver me from all the ugliness of disgraceful passions, ever praying unto the Benefactor of the whole world, O hierarch.
 
@@ -2039,7 +2039,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Every tongue glorifies thee with faith, O Pure One, who art the glory and boast of our race, and the guide of the wandering, O all-blessed Mother of God.
 
-*Ode 8. Heirmos:* The bush that held communion with the fire on Sinai without being consumed made God known unto Moses, slow of tongue and of an impediment in his speech; and the zeal of God showed forth the three children in the fire to be unconquerable singers: Praise the Lord, all ye works of the Lord, and supremely exalt Him unto all ages [cf. Exod. 3:2; 4:10; Dan. 3:57].
+*Ode 8. Irmos:* The bush that held communion with the fire on Sinai without being consumed made God known unto Moses, slow of tongue and of an impediment in his speech; and the zeal of God showed forth the three children in the fire to be unconquerable singers: Praise the Lord, all ye works of the Lord, and supremely exalt Him unto all ages [cf. Exod. 3:2; 4:10; Dan. 3:57].
 
 *Troparion 1:* Having been kindled as coals with the noetic fire, the disciples of Christ burned up all the idol delusion like reed, and enlightened the souls of the faithful who cry aloud: Praise the Lord, all ye works of the Lord, and supremely exalt Him unto all ages.
 
@@ -2049,7 +2049,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* Having unburningly borne the Fire, thou wast preserved, O most pure Virgin; therefore implore Him Whom thou didst bear, together with the incorporeal Choirs and the Apostles, that they who sing with faith may be saved: Praise the Lord, all ye works of the Lord, and supremely exalt Him unto all ages.
 
-*Canon to Nicholas. Ode 8. Heirmos:* Imitating the children in the furnace, having received the spiritual dew, we cry aloud in faith: Bless the Lord, all ye works of the Lord [cf. Dan. 3:49–50, 57].
+*Canon to Nicholas. Ode 8. Irmos:* Imitating the children in the furnace, having received the spiritual dew, we cry aloud in faith: Bless the Lord, all ye works of the Lord [cf. Dan. 3:49–50, 57].
 
 *Troparion 1:* In Myra thy body, fragrant with myrrh, O all-holy Nicholas, lying in the tomb, pours forth myrrh unto them that draw near, and stays infirmities in men.
 
@@ -2061,7 +2061,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *My soul magnifies the Lord:*
 
-*Ode 9. Heirmos:* Thee who without trial of corruption didst give birth, and didst lend flesh unto the Word, the all-craftsman, O Mother unwedded, Virgin Mother of God: receptacle of the Uncontainable, dwelling-place of thine uncontainable Creator, we magnify thee.
+*Ode 9. Irmos:* Thee who without trial of corruption didst give birth, and didst lend flesh unto the Word, the all-craftsman, O Mother unwedded, Virgin Mother of God: receptacle of the Uncontainable, dwelling-place of thine uncontainable Creator, we magnify thee.
 
 *Troparion 1:* The Word of God the Father showed you forth as sons of the light and of the day; having loved Him, O divine Apostles, lights of the universe, destroyers of demons, guides of the wandering, ye were shown forth as firm foundations of the Church [cf. 1 Thess. 5:5; Eph. 2:20].
 
@@ -2073,7 +2073,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Theotokion:* That Thou send me not into the fire prepared for me, the Virgin who bare Thee implores Thee, and the divine incorporeal Choirs, the Apostles, Prophets, and Martyrs, Hierarchs, and the spirits of the righteous, O all-bountiful, Most Merciful One [cf. Matt. 25:41].
 
-*Canon to Nicholas. Ode 9. Heirmos:* Mother beyond nature, and Virgin according to nature, the only blessed one among women: with hymns we the faithful magnify the Mother of God [cf. Luke 1:28, 42].
+*Canon to Nicholas. Ode 9. Irmos:* Mother beyond nature, and Virgin according to nature, the only blessed one among women: with hymns we the faithful magnify the Mother of God [cf. Luke 1:28, 42].
 
 *Troparion 1:* Having followed the manners of the holy Apostles, thou didst inherit their thrones, as a venerable hierarch, praiseworthy Nicholas.
 
@@ -2157,7 +2157,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *On Thursday at Compline.*
 *Canon to the Most Holy Theotokos, Tone 7.*
-*Ode 1. Heirmos:* Unto God Who shook Pharaoh off into the Red Sea, let us sing a song of victory, for He hath been glorified [cf. Exod. 14:27; 15:1].
+*Ode 1. Irmos:* Unto God Who shook Pharaoh off into the Red Sea, let us sing a song of victory, for He hath been glorified [cf. Exod. 14:27; 15:1].
 
 *Refrain: Most Holy Sovereign Lady Mother of God, save us.*
 
@@ -2169,7 +2169,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* Thou didst prophetically raise up the fallen tabernacle of Adam, having carried the Savior and God in thy womb, O all-pure one [cf. Amos 9:11; Acts 15:16].
 
-*Ode 3. Heirmos:* The Church of Christ was established by faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit sings praise unto Thee [cf. 1 Sam. 2:2].
+*Ode 3. Irmos:* The Church of Christ was established by faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit sings praise unto Thee [cf. 1 Sam. 2:2].
 
 *Troparion 1:* O thou who ineffably didst conceive God and the Master, deliver me who am held fast by the tempest of sin from these things, and save me, O all-pure one.
 
@@ -2179,7 +2179,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* I was established, having understood thy divine childbearing, and I am enriched by thy protection, O Virgin, crying: Holy art Thou, O Lord, Who savest our souls.
 
-*Ode 4. Heirmos:* I heard report of Thee, and was afraid; I considered Thy works, and was astonished, O Lord [LXX Hab. 3:2].
+*Ode 4. Irmos:* I heard report of Thee, and was afraid; I considered Thy works, and was astonished, O Lord [LXX Hab. 3:2].
 
 *Troparion 1:* Despise me not, neither put me to shame, who groan before thee, O Sovereign Lady, and diligently cry aloud from my mind.
 
@@ -2189,7 +2189,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* The Word that dwelt within thee, O all-pure one, fashioned anew my nature that was fallen through transgressions.
 
-*Ode 5. Heirmos:* My spirit seeks Thee early in the morning, O God, for Thou art light, and Thy commandments have become healings unto Thy servants, O Lover of mankind [cf. LXX Isa. 26:9].
+*Ode 5. Irmos:* My spirit seeks Thee early in the morning, O God, for Thou art light, and Thy commandments have become healings unto Thy servants, O Lover of mankind [cf. LXX Isa. 26:9].
 
 *Troparion 1:* I, most wretched, have become like irrational beasts, serving my wretched flesh through irrational passions [cf. LXX Ps. 48:13, 21]: do thou, O Mother of God, grant me revival.
 
@@ -2199,7 +2199,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* O blessed and most glorious Mother unwedded, quicken my soul that is mortified by sins and bent down by unrestrained passions.
 
-*Ode 6. Heirmos:* Jonah cried out of the belly of Hades: Lead up my life from corruption! But we cry aloud unto Thee: O almighty Savior, have mercy on us [cf. Jonah 2:3, 7].
+*Ode 6. Irmos:* Jonah cried out of the belly of Hades: Lead up my life from corruption! But we cry aloud unto Thee: O almighty Savior, have mercy on us [cf. Jonah 2:3, 7].
 
 *Troparion 1:* The tempest of sin holds me fast, O Virgin, and leads me to the corruption of despair; but stretch forth unto me a firm and all-powerful hand of help.
 
@@ -2213,7 +2213,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Sessional Hymn, Tone 7:* The Fruit of thy womb, O Pure One, planted the Cross in the ends of the earth, and delivered the world from corruption; therefore as most glorious we magnify thee.
 
-*Ode 7. Heirmos:* Cast into the fiery furnace, the venerable children transformed the fire into dew, crying aloud in song: Blessed art Thou, O Lord God of our fathers [cf. Dan. 3:21, 49–50, 52].
+*Ode 7. Irmos:* Cast into the fiery furnace, the venerable children transformed the fire into dew, crying aloud in song: Blessed art Thou, O Lord God of our fathers [cf. Dan. 3:21, 49–50, 52].
 
 *Troparion 1:* The threat of my transgressions has multiplied, worthy of judgment; O Pure One, I fall down and cry unto thee: before the end grant me cleansing, and tears of compunction, and amendment of ways.
 
@@ -2223,7 +2223,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* We glorify the incomprehensible childbearing of the Virgin, whereby we were delivered from death; on Whose account being born into incorruption, we cry: Blessed art Thou, O Lord God of our fathers.
 
-*Ode 8. Heirmos:* The one unoriginate King of glory, Whom the heavenly powers bless, and the angelic hosts tremble before: praise Him, ye priests; supremely exalt Him, ye people, unto the ages [cf. Dan. 3:57–58].
+*Ode 8. Irmos:* The one unoriginate King of glory, Whom the heavenly powers bless, and the angelic hosts tremble before: praise Him, ye priests; supremely exalt Him, ye people, unto the ages [cf. Dan. 3:57–58].
 
 *Troparion 1:* The furnace of passions burns me, O Virgin, and subjects me to the fire of pleasures; do thou make haste and quench it with thy merciful dew, granting strong cooling unto my soul.
 
@@ -2233,7 +2233,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* Him Who created Adam according to His image, and Who came forth from his mingled nature, and loosed the first curse: praise the Lord, ye priests, and supremely exalt Him unto the ages [cf. Gen. 1:26–27; 3:17; Dan. 3:57].
 
-*Ode 9. Heirmos:* O all-hymned one, higher than the heavens, who without seed didst conceive the unoriginate Word, and didst bear incarnate God unto men: therefore we all magnify thee.
+*Ode 9. Irmos:* O all-hymned one, higher than the heavens, who without seed didst conceive the unoriginate Word, and didst bear incarnate God unto men: therefore we all magnify thee.
 
 *Troparion 1:* O all-radiant Virgin Mother, Mother of God, guide brightly into the fear of God my wretched soul, grievously darkened by carnal passions, by the light of thy prayers.
 
@@ -2276,7 +2276,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 *Glory... Both now... Stavrotheotokion:* The Fruit of thy womb, O all-pure one, planted the Cross in the ends of the earth, and delivered the world from corruption; therefore, O most glorious one, we magnify thee.
 
 *Canon to the Precious and Life-Giving Cross of the Lord. (Whose acrostic is: Christ on the Tree hath put an end to the ancient harm.) A creation of Joseph.*
-*Tone 7. Ode 1. Heirmos:* Unto God Who shook Pharaoh off into the Red Sea, let us sing a song of victory, for He hath been glorified [cf. Exod. 14:27; 15:1].
+*Tone 7. Ode 1. Irmos:* Unto God Who shook Pharaoh off into the Red Sea, let us sing a song of victory, for He hath been glorified [cf. Exod. 14:27; 15:1].
 
 *Refrain: Glory, O Lord, to Thy Cross and Crucifixion.*
 
@@ -2290,7 +2290,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now... Theotokion:* Seeing Him Who shone forth from thee in His exceeding tender compassion hanging upon the Cross, O Sovereign Lady, thou didst weep, glorifying Him.
 
-*Second Canon to the Most Holy Theotokos. A creation of Joseph. Tone 7. Heirmos the same.*
+*Second Canon to the Most Holy Theotokos. A creation of Joseph. Tone 7. Irmos the same.*
 *Troparion 1:* Thou didst renew our forefather Adam who had fallen into the corruption of disobedience, O all-pure one, having borne God in the flesh [cf. Rom. 5:19].
 
 *Troparion 2:* With gladness we cry aloud unto thee the voice of Gabriel, O Pure One: Rejoice, O all-pure hope of all; rejoice, Bride of God [cf. Luke 1:28].
@@ -2299,7 +2299,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Troparion 4:* They that bless thee in faith are manifestly blessed by God; for thou didst bear the fountain of blessing, O only All-Hymned One [cf. Gen. 12:3; Gal. 3:9].
 
-*Ode 3. Heirmos:* The Church of Christ was established by faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit sings praise unto Thee [cf. 1 Sam. 2:2].
+*Ode 3. Irmos:* The Church of Christ was established by faith; for unceasingly with songs she cries aloud, singing: Holy art Thou, O Lord, and my spirit sings praise unto Thee [cf. 1 Sam. 2:2].
 
 *Troparion 1:* Being passionless in essence, how dost Thou endure passion, Who breathest life into me? How dost Thou die upon the Tree? Great is Thy mercy and long-suffering, O Savior!
 
@@ -2311,7 +2311,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now... Stavrotheotokion:* Grant remission of our debts, O pure Virgin, by thy maternal prayers, who didst bear God the Word Who became man, nailed to the Cross.
 
-*Canon to the Theotokos. Heirmos the same.*
+*Canon to the Theotokos. Irmos the same.*
 *Troparion 1:* Thee, O Virgin, typically as the all-holy tabernacle, the lawgiver on the mountain God foretold [cf. Exod. 25:8–9, 40]; for thou becamest the dwelling-place of Him Who sanctifies all.
 
 *Troparion 2:* We all understand thee to be the holy land, O Virgin, which without seed brought forth for us the beautiful Ear of wheat, Jesus Christ, nourishing them that bless thee with faith and love.
@@ -2320,7 +2320,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Troparion 4:* I was established, having understood thy divine childbearing, and I am enriched by thy protection, O Virgin, crying: Holy art Thou, O Lord, save our souls.
 
-*Ode 4. Heirmos:* I heard report of Thee, and was afraid; I considered Thy works, and was astonished, O Lord [LXX Hab. 3:2].
+*Ode 4. Irmos:* I heard report of Thee, and was afraid; I considered Thy works, and was astonished, O Lord [LXX Hab. 3:2].
 
 *Troparion 1:* As a most fair cluster of grapes Thou wast lifted up upon the Cross, O Master, and didst distil the wine of gladness, O Lover of mankind [cf. Song 1:13; 7:8; LXX Ps. 103:15].
 
@@ -2332,7 +2332,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now... Theotokion:* Without seed, O Virgin, thou didst bear the Word, Who by His goodness destroyed corruption upon the Cross.
 
-*Canon to the Theotokos. Heirmos the same.*
+*Canon to the Theotokos. Irmos the same.*
 *Troparion 1:* Habakkuk heard of thee, O all-pure one, as a mountain shadowed by the Spirit, being enlightened; for from thee God was revealed, being incarnate [cf. LXX Hab. 3:3].
 
 *Troparion 2:* The assembly of the Orthodox is set aright, singing of thee, the all-holy one, as Mother of God, crying unto thee with the Archangel: Rejoice [cf. Luke 1:28]!
@@ -2341,7 +2341,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Troparion 4:* Finding thee fair and radiant in beauties, the Bridegroom made His abode in thee, and made thee the Mother of God, O all-pure one [cf. LXX Ps. 44:3; Song 1:15–16].
 
-*Ode 5. Heirmos:* My spirit seeks Thee early in the morning, O God, for Thou art light, and Thy commandments... [cf. LXX Isa. 26:9].
+*Ode 5. Irmos:* My spirit seeks Thee early in the morning, O God, for Thou art light, and Thy commandments... [cf. LXX Isa. 26:9].
 
 ...have become healing unto Thy servants, O Lover of mankind.
 
@@ -2355,7 +2355,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Glory... Both now: Stavrotheotokion:* God hath sanctified Thy womb, O holy and pure one, and made His abode therein; and being lifted up upon the Cross, He co-elevated creation with Himself.
 
-*Canon to the Theotokos. The Heirmos the same:*
+*Canon to the Theotokos. The Irmos the same:*
 
 *Troparion 1:* Having loved thy God-befitting, comely, most sweet, and good beauty, O Lady, the Master took up His abode in thee, O Virgin.
 
@@ -2365,7 +2365,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Troparion 4:* A temple of the All-seeing and Almighty One hast Thou been shown to be; for finding Thy womb more honorable than the heavens, He took up His dwelling therein, O all-pure Theotokos.
 
-*Ode 6. Heirmos:* Jonah cried out from the belly of Hades: Lead my life up from corruption! And we cry aloud unto Thee: O almighty Savior, have mercy upon us!
+*Ode 6. Irmos:* Jonah cried out from the belly of Hades: Lead my life up from corruption! And we cry aloud unto Thee: O almighty Savior, have mercy upon us!
 
 *Troparion 1:* Having appeared by reason of the tender compassion of Thy mercy, O Physician of the diseased, Thou didst heal ailing human nature by Thy Cross and Passion.
 
@@ -2379,7 +2379,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Glory... Both now: Stavrotheotokion:* Thou dost hymn in song Him Who was incarnate of Thee, and dost weep, beholding Him lifted up upon the Cross, O holy and all-immaculate Virgin Mother.
 
-*Canon to the Theotokos. The Heirmos the same:*
+*Canon to the Theotokos. The Irmos the same:*
 
 *Troparion 1:* In God-manly manner, thou didst bear Him Who dwelt among mankind, O Theotokos Virgin, the only Benefactor, Who grants unto men their very being.
 
@@ -2389,7 +2389,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Troparion 4:* Though filled with angelic tongues, they cannot proclaim thy praises, O pure one. Yet we now, having received it as servants, offer Gabriel's "Rejoice!"
 
-*Ode 7. Heirmos:* The children of old showed the fiery furnace to be dew-dropping, hymning the one God and saying: The highly exalted and most glorious God of our fathers.
+*Ode 7. Irmos:* The children of old showed the fiery furnace to be dew-dropping, hymning the one God and saying: The highly exalted and most glorious God of our fathers.
 
 *Troparion 1:* Lightening the burden of my lawlessness, Thou wast lifted up upon the Cross in the midst of the lawless, O most good Jesus: the highly exalted and most good God of our fathers.
 
@@ -2401,7 +2401,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Glory... Both now: Stavrotheotokion:* The all-holy one, beholding the all-holy Word Who shone forth from her lifted up upon the holy Cross and sanctifying those upon earth, wept aloud.
 
-*Canon to the Theotokos. The Heirmos the same:*
+*Canon to the Theotokos. The Irmos the same:*
 
 *Troparion 1:* Thy Child indeed saved those in the fiery furnace of old; and now save us, O all-immaculate one, who cry aloud unto His coming which is beyond word: Blessed art Thou, O God of our fathers.
 
@@ -2411,7 +2411,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Troparion 4:* Having had mercy through thee upon Adam who was condemned and held fast by death, O all-pure one, the second Adam called him, who cried: Blessed art thou Who wast born and hast renewed me.
 
-*Ode 8. Heirmos:* The only unoriginate King of glory, Whom the heavenly hosts bless and the angelic ranks tremble before: praise Him, ye priests; ye people, supremely exalt Him unto all ages.
+*Ode 8. Irmos:* The only unoriginate King of glory, Whom the heavenly hosts bless and the angelic ranks tremble before: praise Him, ye priests; ye people, supremely exalt Him unto all ages.
 
 *Troparion 1:* The tree of knowledge showed me dead; yet Thou, O my Christ, having died upon the Tree, didst make me alive and enlighten me to sing: Praise Him, ye priests; ye people, supremely exalt Him unto all ages.
 
@@ -2423,7 +2423,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Glory... Both now: Stavrotheotokion:* The ranks of the saints pray unto the Master Who came forth from thy womb, O Virgin, Who showed them upon the Cross the path of suffering, O pure one; and they hymn thee in glory as Queen of all.
 
-*Canon to the Theotokos. The Heirmos the same:*
+*Canon to the Theotokos. The Irmos the same:*
 
 *Troparion 1:* The incomprehensible Master of all, Whom the heavens cannot contain, O Theotokos, is contained within thy womb, O Virgin; therefore, we faithful supremely exalt thee with love unto the ages.
 
@@ -2435,7 +2435,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *My soul magnifies the Lord:*
 
-*Ode 9. Heirmos:* O all-hymned one, higher than the heavens, who didst conceive without seed the unoriginate Word and bear incarnate God unto mankind: therefore do we all magnify Thee.
+*Ode 9. Irmos:* O all-hymned one, higher than the heavens, who didst conceive without seed the unoriginate Word and bear incarnate God unto mankind: therefore do we all magnify Thee.
 
 *Troparion 1:* When the sun beheld Thee lifted up upon the Cross, O King of the ages, it was darkened, and the earth was shaken, and the veil of the temple was rent in its brightness, O Jesus all-powerful.
 
@@ -2447,7 +2447,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Glory... Both now: Stavrotheotokion:* O lover of goodness, holier than the Cherubim, who didst bear in the flesh God the Word of God Who was lifted up voluntarily upon the Cross: diligently entreat Him on behalf of all.
 
-*Canon to the Theotokos. The Heirmos the same:*
+*Canon to the Theotokos. The Irmos the same:*
 
 *Troparion 1:* Humanity was all-perfectly assumed from thee, O all-pure Maiden, the Word having united Himself unto ensouled flesh adorned with a rational soul; therefore do all we faithful magnify thee.
 
@@ -2533,7 +2533,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *On Friday at Compline, Canon to the Most Holy Theotokos, Tone 7:*
 
-*Ode 1. Heirmos:* At Thy nod the once fluid watery nature was changed into an earthly form, O Lord; therefore Israel, having journeyed on dry land, sings unto Thee a hymn of victory.
+*Ode 1. Irmos:* At Thy nod the once fluid watery nature was changed into an earthly form, O Lord; therefore Israel, having journeyed on dry land, sings unto Thee a hymn of victory.
 
 *Refrain:* Most Holy Lady Theotokos, save us.
 
@@ -2545,7 +2545,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* With the water of thy prayer, O Virgin, bedew my soul which is inflamed with sorrowful heat, that I may bring forth fruits of divine gladness unto Him Who was born of thee.
 
-*Ode 3. Heirmos:* In the beginning, having established the heavens by Thy all-powerful Word, O Lord Savior, and all their host by the all-effective and divine Spirit: establish me upon the immovable rock of the confession of Thee.
+*Ode 3. Irmos:* In the beginning, having established the heavens by Thy all-powerful Word, O Lord Savior, and all their host by the all-effective and divine Spirit: establish me upon the immovable rock of the confession of Thee.
 
 *Troparion 1:* Thee do I entreat, O Virgin: grant salvation and cleansing unto my soul, and ungrudging grace, as thou art powerful and good, and as a maiden loving mankind, and vouchsafe me incorruptible life.
 
@@ -2555,7 +2555,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* Now am I gripped by the violence of sorrow, O Virgin, having weakened all my strength, and I lie wholly prone upon the earth; yet I cry aloud unto thee from my soul: Do thou raise me up again, and strengthen me by thy consolation.
 
-*Ode 4. Heirmos:* Not having left the Father's bosom, and having come down to earth, O Christ God, I have heard the mystery of Thy dispensation, and I have glorified Thee, the only Lover of mankind.
+*Ode 4. Irmos:* Not having left the Father's bosom, and having come down to earth, O Christ God, I have heard the mystery of Thy dispensation, and I have glorified Thee, the only Lover of mankind.
 
 *Troparion 1:* O Mother of God, deliver me from corruption, and from the deceitful tormentor serpent who ever prowls around me and trapps my steps that are directed according to God.
 
@@ -2565,7 +2565,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* Having cleansed the defilement of my soul and the uncleanness of my body, O pure one, by thy acceptable supplications, present me pure ever to sing of thee and glorify thee.
 
-*Ode 5. Heirmos:* Night is unilluminated unto the unbelieving, O Christ, but unto the faithful there is enlightenment in the sweetness of Thy words; therefore early in the morning do I rise unto Thee, and sing praise unto Thy Divinity.
+*Ode 5. Irmos:* Night is unilluminated unto the unbelieving, O Christ, but unto the faithful there is enlightenment in the sweetness of Thy words; therefore early in the morning do I rise unto Thee, and sing praise unto Thy Divinity.
 
 *Troparion 1:* Entreat the all-good Word, O all-immaculate Virgin, that we may be saved; for we have acquired thee as a protectress and a mighty help in necessities.
 
@@ -2575,7 +2575,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 *Both now:* Rejoice, O pure cloud that pourest forth living water! Rejoice, O Virgin, the confirmation of the martyrs and of the apostles! Rejoice, honorable praise, O all-immaculate one!
 
-*Ode 6. Heirmos:* Voyaging amid the turmoil of worldly cares, submerged with my ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry aloud unto Thee, O Christ: Lead me up from the deadly deep!
+*Ode 6. Irmos:* Voyaging amid the turmoil of worldly cares, submerged with my ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry aloud unto Thee, O Christ: Lead me up from the deadly deep!
 
 *Troparion 1:* The comeliness and the beauty of excellence which I possessed through baptism have I destroyed by unseemly deeds, O Lady; yet do thou by thy fervent protection restore it unto those who faithfully honor thee.
 
@@ -2591,7 +2591,7 @@ Why have ye set at naught the chief cornerstone, O most lawless Jews? Behold, He
 
 Deliver from everlasting fire those who venerate Thy childbearing; for Christ hath shown Thee forth as a protectress unto us who sing of Thee.
 
-*Ode 7. Heirmos:* The children of old showed the fiery furnace to be dew-dropping, hymning the one God and saying: The highly exalted and most glorious God of our fathers.
+*Ode 7. Irmos:* The children of old showed the fiery furnace to be dew-dropping, hymning the one God and saying: The highly exalted and most glorious God of our fathers.
 
 *Troparion 1:* A multitude of sins holds me fast, and brings me down unto the corruption of ruin and despair. O Theotokos, anticipate me, and grant me saving help.
 
@@ -2601,7 +2601,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *Both now:* With the Martyrs, with the Angels, and with the Apostles, O all-immaculate one, entreat Thy Son and Lord to save Thy servants from assaults, perils, and griefs.
 
-*Ode 8. Heirmos:* Imitating the youths in the furnace, having received the spiritual dew, with faith we call out: Bless the Lord, all ye works of the Lord!
+*Ode 8. Irmos:* Imitating the youths in the furnace, having received the spiritual dew, with faith we call out: Bless the Lord, all ye works of the Lord!
 
 *Troparion 1:* Be thou a help unto me, O most holy Virgin, who flee unto thee and cry aloud with faith: Have mercy, O pure one, and grant me cleansing of sins before the end; and at the hour of demise grant salvation, and after demise bestow rest.
 
@@ -2611,7 +2611,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *Both now:* As an offering from us, who wast given unto the Master as from the beginning of nature, accept our supplications, O all-pure one, rendering unto us thy help as fair gifts, that unceasingly we may hymn Him Who was born of thee, and highly exalt Him unto the ages.
 
-*Ode 9. Heirmos:* Mother of God and Virgin, having given birth and remaining a virgin still, this is not a work of nature, but of God's condescension; therefore as the only one accounted worthy of the marvels of God, Thee do we ever magnify.
+*Ode 9. Irmos:* Mother of God and Virgin, having given birth and remaining a virgin still, this is not a work of nature, but of God's condescension; therefore as the only one accounted worthy of the marvels of God, Thee do we ever magnify.
 
 *Troparion 1:* Under Thy protection, O Virgin, have I now fled; tempest-tossed by a multitude of transgressions and perishing, save me, O Thou Who didst bear the Savior and Creator, and deliver me from eternal condemnation.
 
@@ -2653,7 +2653,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *(Whose acrostic is: With choirs I sing of shepherds and martyrs, I, Joseph.)*
 
-*Tone 7. Ode 1. Heirmos:* Unto God Who aided Moses in Egypt to lead Israel forth, unto Him alone let us sing, for He is gloriously glorified.
+*Tone 7. Ode 1. Irmos:* Unto God Who aided Moses in Egypt to lead Israel forth, unto Him alone let us sing, for He is gloriously glorified.
 
 *Refrain: Holy Martyrs, pray to God for us.*
 
@@ -2677,7 +2677,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *(A work of Theophanes.)*
 
-*Tone 7. Ode 1. Heirmos:* At Thy nod the once fluid watery nature was changed into an earthly form, O Lord; therefore, having journeyed on dry land Israel, having journeyed on dry land, sings unto Thee a hymn of victory.
+*Tone 7. Ode 1. Irmos:* At Thy nod the once fluid watery nature was changed into an earthly form, O Lord; therefore, having journeyed on dry land Israel, having journeyed on dry land, sings unto Thee a hymn of victory.
 
 *Verse: Marvelous is God in His saints, the God of Israel.*
 
@@ -2691,7 +2691,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *Both now: Theotokion:* Thou didst set upright the ancestral mother's fall, O all-pure one, having given birth unto the Lord Word, Who raised her up and breathed life into those in the tombs by divine authority.
 
-*Ode 3. Heirmos:* Thou Who didst establish the heavens by Thy word, and strengthen the earth's foundation upon many waters: establish Thou my mind in Thy will, O Lover of mankind.
+*Ode 3. Irmos:* Thou Who didst establish the heavens by Thy word, and strengthen the earth's foundation upon many waters: establish Thou my mind in Thy will, O Lover of mankind.
 
 *Refrain: Holy Martyrs, pray to God for us.*
 
@@ -2711,7 +2711,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *Glory... Both now: Theotokion:* Without emptying the Father's bosom, the Word appeared in thy womb, O all-pure one, held as an Infant: the Beginningless One receiving a beginning from thee.
 
-*Canon to the Departed. Ode 3. Heirmos:* In the beginning having established the heavens by Thy all-powerful Word, O Lord Savior, and all their host by the all-effective and divine Spirit: establish me upon the immovable rock of the confession of Thee.
+*Canon to the Departed. Ode 3. Irmos:* In the beginning having established the heavens by Thy all-powerful Word, O Lord Savior, and all their host by the all-effective and divine Spirit: establish me upon the immovable rock of the confession of Thee.
 
 *Troparion 1:* Youthful and steadfast endurance the choirs of martyrs manfully showed forth; for they yielded up the onslaught of wounds and the stripes of torments, desiring Thine incorruptible glory and beauty, O Savior.
 
@@ -2721,7 +2721,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *Both now: Theotokion:* The laws of nature were dissolved in thee, who didst conceive the incomprehensible Word, O pure one; and the divine law was given unto us, granting remission of transgressions unto all who are in despair, by the grace of divine goodness.
 
-*Ode 4. Heirmos:* Perceiving Thy coming in the flesh, O Christ, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Perceiving Thy coming in the flesh, O Christ, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord!
 
 *Troparion 1:* Strengthened by love for the Lord, the Martyrs enfeebled the power of the enemy; therefore are they called blessed.
 
@@ -2733,7 +2733,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *Both now: Theotokion:* Entreat God, Whom Thou didst bear, O all-hymned one, that Thy flock may be delivered from all temptations and afflictions.
 
-*Canon to the Departed. Ode 4. Heirmos:* Not having left the Father's bosom, and having come down to earth, O Christ God, I have heard the mystery of Thy dispensation, and I have glorified Thee, the only Lover of mankind.
+*Canon to the Departed. Ode 4. Irmos:* Not having left the Father's bosom, and having come down to earth, O Christ God, I have heard the mystery of Thy dispensation, and I have glorified Thee, the only Lover of mankind.
 
 *Troparion 1:* Patiently displaying the pains of suffering, O Christ, the Martyrs were bound with the crowns of Thy righteousness, and they glorify Thy power.
 
@@ -2743,7 +2743,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *Both now: Theotokion:* He Who left not the Father's bosom, Christ, took up His dwelling in the virginal womb, and hath delivered from death those who call Thee blessed, O Mother of God, only all-hymned one.
 
-*Ode 5. Heirmos:* My spirit rises early unto Thee, O God, for Thou art light, and Thy commandments have become healing unto Thy servants, O Lover of mankind.
+*Ode 5. Irmos:* My spirit rises early unto Thee, O God, for Thou art light, and Thy commandments have become healing unto Thy servants, O Lover of mankind.
 
 *Troparion 1:* Ye took no thought for bodily wounds, O valiant sufferers, and by your divine wounds ye heal the wounds and sufferings of all.
 
@@ -2755,7 +2755,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *Both now: Theotokion:* Having been shown forth as an indestructible bridal chamber unto God, entreat Him, O all-holy Virgin, to make me an inhabitant of the noetic bridal chamber.
 
-*Canon to the Departed. Ode 5. Heirmos:* O Lord my God, rising early from the night I pray unto Thee: grant me remission of my transgressions, and direct my paths unto the light of Thy commandments, I pray Thee.
+*Canon to the Departed. Ode 5. Irmos:* O Lord my God, rising early from the night I pray unto Thee: grant me remission of my transgressions, and direct my paths unto the light of Thy commandments, I pray Thee.
 
 *Troparion 1:* Clothed brightly with life-bearing death, woven through martyrdom, all-praised Martyrs, entreat divine rest for the souls of those who have fallen asleep before us, entreat divine rest.
 
@@ -2765,7 +2765,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *Both now: Theotokion:* O Lady Mother of God, grant loosening of my transgressions, and bestow upon me forgiveness of my sins, O thou who didst bear the hypostatic Life unto the world, O all-immaculate one.
 
-*Ode 6. Heirmos:* Jonah cried out from the belly of Hades: Lead my life up from corruption! And we cry aloud unto Thee: O almighty Savior, have mercy upon us!
+*Ode 6. Irmos:* Jonah cried out from the belly of Hades: Lead my life up from corruption! And we cry aloud unto Thee: O almighty Savior, have mercy upon us!
 
 *Troparion 1:* Ye cast down the haughtiness of the enemy, being lifted up unto God in sufferings, O all-glorious warriors, and became heavenly citizens.
 
@@ -2777,7 +2777,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *Both now: Theotokion:* Sanctify thy servants, O most holy Virgin, who didst bear the most holy Word in the flesh, Whom every breath hymns, sanctifying them.
 
-*Canon to the Departed. Ode 6. Heirmos:* Voyaging amid the turmoil of worldly cares, submerged with my ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry aloud unto Thee, O Christ: Lead me up from the deadly deep!
+*Canon to the Departed. Ode 6. Irmos:* Voyaging amid the turmoil of worldly cares, submerged with my ship by sins, and cast forth unto the soul-corrupting beast, like Jonah I cry aloud unto Thee, O Christ: Lead me up from the deadly deep!
 
 *Troparion 1:* The choir of martyrs, having steadfastly endured intolerable pains, inherited painless delight, receiving the crowns of righteousness from the life-bearing right hand. *(Twice)*
 
@@ -2785,7 +2785,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *Both now: Theotokion:* He Who by divine will and creative power composed all things out of non-being came forth from thy womb, O pure one, and with God-originating brightness hath enlightened those that were in the darkness of death.
 
-*Ode 7. Heirmos:* Being in the Chaldean furnace, the children of Abraham rejoiced with the Angel, saying: Blessed art Thou, O God of our fathers!
+*Ode 7. Irmos:* Being in the Chaldean furnace, the children of Abraham rejoiced with the Angel, saying: Blessed art Thou, O God of our fathers!
 
 *Troparion 1:* By the streams of their blood the passion-bearers quenched the flame of impiety, singing: Blessed art Thou, O God of our fathers!
 
@@ -2797,7 +2797,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *Both now: Theotokion:* As more honorable than the Angels do we hymn the Theotokos, crying: Blessed art Thou, O God of our fathers!
 
-*Canon to the Departed. Ode 7. Heirmos:* The children showed the fiery furnace of old to be dew-dropping, hymning the one God and saying: The highly exalted and most glorious God of our fathers.
+*Canon to the Departed. Ode 7. Irmos:* The children showed the fiery furnace of old to be dew-dropping, hymning the one God and saying: The highly exalted and most glorious God of our fathers.
 
 *Troparion 1:* Wearing crowns, the choirs of martyrs clearly stand round Christ the King in mind, with the angelic choirs, calling out: Blessed art Thou, O God of our fathers!
 
@@ -2807,7 +2807,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *Both now: Theotokion:* He Who aforetime was without mother from the Father, now without father was ineffably born of Thee, O Virgin, Christ, having clothed Himself in flesh for the sake of us men: Blessed is the fruit of thy womb, O all-pure one!
 
-*Ode 8. Heirmos:* Imitating the youths in the furnace, having received the spiritual dew, with faith we call out: Bless the Lord, all ye works of the Lord!
+*Ode 8. Irmos:* Imitating the youths in the furnace, having received the spiritual dew, with faith we call out: Bless the Lord, all ye works of the Lord!
 
 *Troparion 1:* Ye cast down the temples of idols, O all-glorious ones, and made yourselves temples unto the Spirit, O passion-bearers, having finished your course bravely.
 
@@ -2819,7 +2819,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *Both now: Theotokion:* The assembly of all women who sought the Lord by fasting and suffering prays unceasingly unto Thy divine person, O all-pure one.
 
-*Canon to the Departed. Ode 8. Heirmos:* The only beginningless King of glory, Whom the heavenly Powers bless, and before Whom the angelic ranks tremble: sing praise, ye priests, and highly exalt Him, ye people, unto all ages!
+*Canon to the Departed. Ode 8. Irmos:* The only beginningless King of glory, Whom the heavenly Powers bless, and before Whom the angelic ranks tremble: sing praise, ye priests, and highly exalt Him, ye people, unto all ages!
 
 *Troparion 1:* Looking unto the heavenly glory of Christ's coming, the Martyrs took no thought for earthly glory, piously singing of Him as King unto all ages.
 
@@ -2831,7 +2831,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *My soul doth magnify the Lord:*
 
-*Ode 9. Heirmos:* Mother beyond nature, and Virgin according to nature, the only blessed one among women, with hymns do we the faithful magnify the Theotokos.
+*Ode 9. Irmos:* Mother beyond nature, and Virgin according to nature, the only blessed one among women, with hymns do we the faithful magnify the Theotokos.
 
 *Troparion 1:* By the prayers of the holy Martyrs, and of the Prophets and the Righteous, who from all ages have lived virtuously, O Christ, have mercy on our souls.
 
@@ -2843,7 +2843,7 @@ Deliver from everlasting fire those who venerate Thy childbearing; for Christ ha
 
 *Both now: Theotokion:* Loving sin as I do, I tremble before the fearful judgment seat of Him Who was born of thee, O pure one: wherein, as thou art good, preserve me uncondemned.
 
-*Canon to the Departed. Ode 9. Heirmos:* Mother of God and Virgin, having given birth and remaining a virgin still, this is not a work of nature, but of God's condescension; therefore as the only one accounted worthy of the marvels of God, Thee do we ever magnify.
+*Canon to the Departed. Ode 9. Irmos:* Mother of God and Virgin, having given birth and remaining a virgin still, this is not a work of nature, but of God's condescension; therefore as the only one accounted worthy of the marvels of God, Thee do we ever magnify.
 
 *Troparion 1:* Manifestly the valiant martyrs enlighten the world, being pillars of the faith, an unshakable bulwark for the churches, and ramparts of piety; them do we the faithful worthily call blessed.
 

@@ -7,7 +7,7 @@ Cleansed by ascetic labors, thou didst appear as a hierarch, O blessed one, lead
 *Theotokion:*
 With God we have gained thee as protectress, for thou wast the Mother of God, of the Creator and Fashioner, Who took our likeness, O all-undefiled one, and saved it from corruption and death, and glorified it with divine glory.
 
-*Ode 4 of the Canon to Saint Peter. Heirmos:*
+*Ode 4 of the Canon to Saint Peter. Irmos:*
 Foreseeing Thee, O Word, with eyes divine from the overshadowing mountain, of the only Theotokos, when Thou wast about to become incarnate, the prophet with fear gave glory to Thy power.
 
 *Troparia:*
@@ -20,7 +20,7 @@ A new Peter didst thou appear unto us, truly shining with apostolic gifts: a sac
 *Theotokion:*
 Having given birth to the Fullness of all good things, fulfill our petitions, O Virgin, asking for us deliverance from sins, and enlightenment, and great mercy.
 
-*Ode 5 of the Feast. Heirmos:*
+*Ode 5 of the Feast. Irmos:*
 Shine forth upon us Thy radiant, co-eternal light, who rise early to the judgments of Thy commandments, O Master, Lover of mankind, Christ our God.
 
 *Troparia:*
@@ -37,7 +37,7 @@ As a calm haven and an invincible rampart have we gained thy prayer in tribulati
 === LEAF p302 ===
 delivered from misfortunes and afflictions.
 
-*Ode 5 of the Canon to Saint Clement. Heirmos:*
+*Ode 5 of the Canon to Saint Clement. Irmos:*
 Enlighten us by Thy commandments, O Lord, and by Thy high arm grant us Thy peace, O Lover of mankind.
 
 *Troparia:*
@@ -50,7 +50,7 @@ Adorned with the splendors of martyrdom, thou now standest with the angels, pray
 *Theotokion:*
 O Mother of God, deliver by thy prayers from tribulations those who sing of thee with faith, O Virgin, for we know thee as our protectress, O pure one.
 
-*Ode 5 of the Canon to Saint Peter. Heirmos:*
+*Ode 5 of the Canon to Saint Peter. Irmos:*
 Rising early, we cry unto Thee, O Lord, save us: for Thou art our God, and we know no other besides Thee.
 
 *Troparia:*
@@ -63,7 +63,7 @@ Strengthened by the might of the Savior, O glorious one, thou didst trample down
 *Theotokion:*
 We sing of thee as Virgin after childbearing, O Theotokos, for thou didst bear in the flesh the God-Word unto the world.
 
-*Ode 6 of the Feast. Heirmos:*
+*Ode 6 of the Feast. Irmos:*
 Imitating the Prophet Jonah, I cry aloud: Deliver my life from corruption, O Good One, and save me, O Savior of the world, who cry: Glory to Thee!
 
 *Troparia:*
@@ -77,7 +77,7 @@ Father, and Son, and right Spirit, three-hypostatic Unity, and undivided Trinity
 *Theotokion:*
 In thy womb was He contained Whom nothing can contain, having become the Mother of God; from thee He came forth, O all-pure one, twofold in nature, God and man.
 
-*Ode 6 of the Canon to Saint Clement. Heirmos:*
+*Ode 6 of the Canon to Saint Clement. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities, and bring me up from the depths of evils, I pray, for unto Thee have I cried; and give ear unto me, O God of my salvation!
 
 === LEAF p303 ===
@@ -91,7 +91,7 @@ As an honorable hierarch who hast received power from the Savior Christ to bind 
 *Theotokion:*
 By thy supplications, O pure one, snatch me away from cruel misfortunes and calamities, and deliver me who pray to thee: for thou art an unbreakable rampart, and a haven, and a protection, and an unconquerable fortress.
 
-*Ode 6 of the Canon to Saint Peter. Heirmos:*
+*Ode 6 of the Canon to Saint Peter. Irmos:*
 Grant me a radiant robe, Thou Who clothest Thyself with light as with a garment, O most merciful Christ our God.
 
 *Troparia:*
@@ -110,7 +110,7 @@ The all-pure temple of the Savior, the most precious bridal chamber and Virgin, 
 *Ikos:*
 Beholding the grace of the ineffable and divine mysteries of God manifested in the Virgin and plainly fulfilled, I rejoice; and I am at a loss to comprehend the strange and ineffable manner: how the chosen pure one alone has appeared above all creation, both visible and intelligible? Therefore, wishing to praise her, I am greatly filled with awe in mind and word. Yet daring, I proclaim and magnify: This is the heavenly tabernacle!
 
-*Ode 7 of the Feast. Heirmos:*
+*Ode 7 of the Feast. Irmos:*
 The furnace, O Savior, was bedewed, and the youths, dancing for joy, sang:
 
 === LEAF p304 ===
@@ -127,7 +127,7 @@ Let us glorify the undivided Trinity, let us sing of the one Godhead, the Word t
 *Theotokion:*
 Pray unto the Lord Whom thou didst bear, for He is compassionate by nature, O Mother of God, to save the souls of those who sing of thee.
 
-*Ode 7 of the Canon to Saint Clement. Heirmos:*
+*Ode 7 of the Canon to Saint Clement. Irmos:*
 The pious youths in Babylon bowed not down unto the golden image, but bedewed in the midst of the fiery furnace, they sang a hymn, saying: O Thou Who art exalted above all, the God of our fathers and our God, blessed art Thou!
 
 *Troparia:*
@@ -140,7 +140,7 @@ Thou pourest forth streams of healings from thy divine reliquary, O glorious Cle
 *Theotokion:*
 It was fitting for Him Who was to be incarnate without seed to come forth from thee, O all-pure Virgin, for thou didst grow up pure and greater than all; therefore do we unceasingly cry unto thee: Blessed is the fruit of thy womb!
 
-*Ode 7 of the Canon to Saint Peter. Heirmos: The same:*
+*Ode 7 of the Canon to Saint Peter. Irmos: The same:*
 Adorned with a life befitting God and enlightened with divine light, thou didst enter with rejoicing into the inaccessible heights of heaven, crying, O wise one, unto Him Who made thee: Blessed is the God of our fathers!
 
 *Troparia:*
@@ -154,7 +154,7 @@ As one holy and pure didst thou receive in thy womb the Word
 === LEAF p305 ===
 being incarnate; but pray Thou Him to cleanse my soul and body of sins, O all-pure one, who run unto thee with pure faith.
 
-*Ode 8 of the Feast. Heirmos:*
+*Ode 8 of the Feast. Irmos:*
 Him of Whom angels and all the hosts are filled with awe as Creator and Lord, praise, ye priests, glorify, ye youths, bless, ye peoples, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -168,7 +168,7 @@ Let the Trinity be sung, the Father, and the Son, and the Holy Spirit, the undiv
 *Theotokion:*
 The beginningless Word begins in the flesh, born as He willed, both God and man, from the Maiden-Virgin: refashioning us who had fallen before, by reason of His extreme loving-kindness.
 
-*Ode 8 of the Canon to Saint Clement. Heirmos:*
+*Ode 8 of the Canon to Saint Clement. Irmos:*
 When the musical instruments sounded in unison, and the countless peoples worshiped the image in Dura, the three youths, refusing to obey, praised the Lord and glorified Him unto all ages.
 
 *Troparia:*
@@ -181,7 +181,7 @@ Having acquired thy divine statutes as a most precious adornment, the Church boa
 *Theotokion:*
 O Mary, Virgin Theotokos, who didst bear God in the flesh as Savior unto men: save those who sing of thy childbearing with faith and supremely exalt it unto all ages.
 
-*Ode 8 of the Canon to Saint Peter. Heirmos:*
+*Ode 8 of the Canon to Saint Peter. Irmos:*
 Praise ye the Lord Who was glorified on the holy mountain, and Who in the bush by fire revealed the mystery unto Moses as a prefiguration, and supremely exalt Him unto all ages.
 
 *Troparia:*
@@ -200,7 +200,7 @@ Sing ye unto the Lord Who took up His abode in the womb of the Virgin, and from 
 *At Ode 9, we do not sing "More honorable", but we sing the Refrain of the Feast:*
 *Refrain:* Magnify, O my soul, her that is brought into the temple of the Lord and blessed by the hands of the priests.
 
-*Ode 9 of the Feast. Heirmos:*
+*Ode 9 of the Feast. Irmos:*
 The light-bearing cloud, wherein the Master of all came down from heaven as rain upon the fleece, and was incarnate for our sake, becoming man, the Beginningless One: we all magnify as the pure Mother of our God.
 
 *Unto these troparia, the same refrain is sung:*
@@ -218,7 +218,7 @@ The three-hypostatic Nature and undivided Glory, praised unceasingly in one Godh
 *Refrain:* Magnify, O my soul, the all-pure Virgin Theotokos, more honorable and more glorious than the heavenly hosts.
 Those who have recourse with faith beneath thy compassionate tender mercy, and who piously worship thy Son, O Virgin Mother of God, as God and Lord of the world: pray thou to deliver them from corruption, and misfortunes, and all manner of temptations.
 
-*Ode 9 of the Canon to Saint Clement. Heirmos:*
+*Ode 9 of the Canon to Saint Clement. Irmos:*
 Truly we confess thee as the Theotokos, who are saved by thee, O pure Virgin,
 
 === LEAF p307 ===
@@ -234,7 +234,7 @@ Deliver from afflictions, and misfortunes, and sorrows those who honor thee with
 *Theotokion:*
 Fill my heart with joy, O Virgin, who didst receive the Fullness of joy, doing away with the sorrow of sin.
 
-*Ode 9 of the Canon to Saint Peter. Heirmos:*
+*Ode 9 of the Canon to Saint Peter. Irmos:*
 That which was revealed on the mountain unto the lawgiver in the fire and the bush, the childbearing of the Ever-Virgin for our salvation as believers, with unceasing hymns do we magnify.
 
 *Troparia:*
@@ -310,7 +310,7 @@ Thou wast a pillar of endurance, having emulated the forefathers, O venerable on
 Rejoicing I praise the pains of Alypius. By Joseph.[^1087]
 
 *Tone 5.*
-*Ode 1 of the Canon to Saint Alypius. Heirmos:*
+*Ode 1 of the Canon to Saint Alypius. Irmos:*
 Unto Him Who shatters battles with a high arm, Christ Who shook horse and rider into the Red Sea and saved Israel who sang a song of victory.
 
 *Troparia:*
@@ -323,7 +323,7 @@ That God might reveal the brightness which Thou wouldst possess in the end, havi
 *Theotokion:*
 The saying of the honorable prophet has received its end: for behold, the Virgin has borne God in the flesh, Who refashions men who were formerly crushed by sins and transgressions.
 
-*Ode 3 of the Canon to Saint Alypius. Heirmos:*
+*Ode 3 of the Canon to Saint Alypius. Irmos:*
 Thou Who didst establish the earth upon nothing by Thy command,[^1090] and didst suspend its weight unsupported: establish Thy Church upon the immovable rock of Thy commandments, O Christ, Who alone art good and the Lover of mankind!
 
 *Troparia:*

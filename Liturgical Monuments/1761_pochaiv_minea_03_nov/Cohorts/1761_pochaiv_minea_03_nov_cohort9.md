@@ -9,7 +9,7 @@ Thou didst go forth, O Compassionate One, for the salvation of Thy people, O Chr
 *Theotokion:*
 A virgin and mother hast thou supernaturally appeared, O all-pure one, having given birth unto the same Christ, both God and man, unto Whom the angelic ranks cry aloud with fear: Glory to Thy power, O Lord!
 
-*Second Canon. Ode 4. Heirmos:*[^354]
+*Second Canon. Ode 4. Irmos:*[^354]
 Thou art my strength, O Lord, Thou art my power; Thou art my God, Thou art my rejoicing, Who hast not left the Father's bosom, yet hast visited our poverty. Therefore, with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
 *Troparia:*
@@ -22,7 +22,7 @@ All the ends of the earth rejoice today with joy, celebrating the precious memor
 *Theotokion:*
 Thou alone hast remained pure even after childbirth; thou alone unwedded hast appeared nourishing with milk the true Word of the Father, Who through the Holy Spirit took the form of a servant for our sake, O Virgin Birthgiver of God, Whose divine likeness of form we honor and venerate![^355]
 
-*Ode 5. Heirmos:*[^356]
+*Ode 5. Irmos:*[^356]
 From the night of ignorance, wandering ever upon the soul-destroying path: guide me by the light of Thy knowledge, O Lord, directing me beforehand upon the pathway of Thy commandments!
 
 *Troparia:*
@@ -41,7 +41,7 @@ By drawing near unto Thee, O Christ, Thou hast preserved Thy servants uninclined
 *Theotokion:*
 O all-immaculate one, who hast given birth unto the Guardian of life: revive my soul, slain by loathsome passions, and guide it unto the pathway of everlasting and blessed life!
 
-*Second Canon. Ode 5. Heirmos:*[^357]
+*Second Canon. Ode 5. Irmos:*[^357]
 Why hast Thou cast me off from Thy presence, O Never-setting Light, and an alien darkness has covered me, the wretched one? But turn me back, and direct my ways unto the light of Thy commandments, I pray!
 
 *Troparia:*
@@ -54,7 +54,7 @@ O angels and archangels, divine hosts of God: dispel the tumults of wars, church
 *Theotokion:*
 In two essences we know Thee, the one God of creation: in both operations and wills being unconfused, the Son of God, Who didst take flesh from a woman; Whose image we venerate upon panels![^358]
 
-*Ode 6. Heirmos:*[^359]
+*Ode 6. Irmos:*[^359]
 Thou didst settle Jonah alone in the whale, O Lord; do Thou also save me, who am bound by the nets of the enemy, even as Thou didst save him from corruption!
 
 *Troparia:*
@@ -73,7 +73,7 @@ Thou wast deemed worthy, O all-pure one, to cradle in thine arms God of the high
 
 make Him propitious unto us, thy servants, O pure one!
 
-*Second Canon. Ode 6. Heirmos:*[^360]
+*Second Canon. Ode 6. Irmos:*[^360]
 Cleanse me, O Savior, for many are my iniquities, and lead me up from the depth of evils, I pray; for unto Thee have I cried, and give ear unto me, O God of my salvation!
 
 *Troparia:*
@@ -92,7 +92,7 @@ Archistrategoi of God, ministers of divine glory, leaders of the angels and guid
 *Ikos:*[^362]
 Thou hast said, O Lover of mankind, in Thy Scriptures, that there is joy among the multitude of angels in heaven over one man who repents, O Immortal One; therefore we who are in iniquities, O sinless, only Knower of hearts, ever dare to entreat Thee, as Thou art compassionate, to have pity, and to send down contrition upon us the unworthy, O Master, granting us forgiveness: for on behalf of us all, the archistrategoi of the bodiless hosts pray unto Thee!
 
-*Ode 7. Heirmos:*[^363]
+*Ode 7. Irmos:*[^363]
 The Hebrew children in the furnace boldly trampled upon the flame, and transformed the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages!
 
 *Troparia:*
@@ -110,7 +110,7 @@ By Thy hypostatic Word Thou didst create the nature of the angels; and having sa
 *Triadicon:*
 Contemplating indeed three Hypostases, we glorify the uncircumscribed essence: the Father, the Word, together with the Spirit, crying aloud: Blessed art Thou, O God, unto the ages!
 
-*Second Canon. Ode 7. Heirmos:*[^364]
+*Second Canon. Ode 7. Irmos:*[^364]
 The children who came from Judea of old into Babylon, by faith in the Trinity trampled upon the flame of the furnace, chanting: O God of our fathers, blessed art Thou!
 
 *Troparia:*
@@ -123,7 +123,7 @@ Unto valiant Manoah and all-wise Tobit the angels appeared, bestowing the reward
 *Theotokion:*
 Thou didst take upon Thyself all that is ours according to essence from the Virgin, without change, O Jesus; dual in natures, yet one in Hypostasis, we paternally proclaim Thee, Whose visible likeness we also faithfully venerate when depicting it!
 
-*Ode 8. Heirmos:*[^365]
+*Ode 8. Irmos:*[^365]
 Him Who was glorified upon the holy mountain, and by fire in the bush revealed unto Moses the mystery of the Ever-Virgin: praise the Lord, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -136,7 +136,7 @@ Unto the Trinity, Who makes a flame of immaterial fire those who unceasingly ser
 *Theotokion:*
 He Whom myriads of angels and archangels stand before in heaven with trembling: Him hast thou been deemed worthy to carry in thine arms, O Birthgiver of God; pray that they who glorify Him unto all ages may be saved!
 
-*Second Canon. Ode 8. Heirmos:*
+*Second Canon. Ode 8. Irmos:*
 
 === LEAF p85 ===
 
@@ -154,7 +154,7 @@ Making plain how fearful is the coming of Thy second throne of judgment, Daniel 
 *Theotokion:*
 The Word, consubstantial with the Father and the Spirit, willingly appeared also unto us, conformed in image from the Virgin without confusion of one with the other in that fearful union; for He is shown forth one and the same in both, in two natures and one Hypostasis, the image of Whose likeness we now worship![^367]
 
-*Ode 9. Heirmos:*[^368]
+*Ode 9. Irmos:*[^368]
 Thou hast passed beyond the bounds of nature, having conceived the Creator and Lord, and hast become the door of salvation unto the world; therefore, O Birthgiver of God, we unceasingly magnify thee!
 
 *Troparia:*
@@ -171,7 +171,7 @@ Rejoice, holy Bride of God! Rejoice, thou who hast given birth unto the Light of
 
 *(Fol. 42v)*
 
-*Second Canon. Ode 9. Heirmos:*[^369]
+*Second Canon. Ode 9. Irmos:*[^369]
 Truly we confess thee to be the Birthgiver of God, we who are saved through thee, O pure Virgin, magnifying thee together with the bodiless choirs!
 
 *Troparia:*
@@ -270,7 +270,7 @@ In thee, O mother, that which is according to the image was preserved with certa
 *The office of the Venerable Theoktiste is chanted at Compline.*[^384]
 
 *Canon of the Venerable Theoktiste, in Tone 6.*
-*Ode 1. Heirmos:*[^385]
+*Ode 1. Irmos:*[^385]
 Traversing the deep on foot as if upon dry land, when Israel beheld the pursuer Pharaoh drowned, he cried aloud: Let us sing a song of victory unto God!
 
 *Troparia:*
@@ -289,7 +289,7 @@ a hundredfold fruit!
 *Theotokion:*
 Having loved thee from the soul from childhood, O all-pure Maiden and strong defense of the faithful, Theoktiste became a receptacle of all virtues beyond nature.
 
-*Ode 3. Heirmos:*[^386]
+*Ode 3. Irmos:*[^386]
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession!
 
 *Troparia:*
@@ -302,7 +302,7 @@ Having escaped the hands of enemies on the island of Paros, thou didst choose to
 *Theotokion:*
 Having placed all her hope in thee, O Virgin Mother and Maiden, Theoktiste acquired thee as protection, food, drink, and strong intercession in tribulations!
 
-*Ode 4. Heirmos:*[^388]
+*Ode 4. Irmos:*[^388]
 Christ is my power, my God and Lord, the venerable Church godly-fittingly sings, crying aloud from a pure mind, keeping festival in the Lord!
 
 *Troparia:*
@@ -315,7 +315,7 @@ O conscience of the divine grace that preserved thee! How, being both alone and 
 *Theotokion:*
 Having lived with perfect understanding from the bodily youth, O God, Theoktiste established all her hope in Thy Mother, and attained unto a good old age.
 
-*Ode 5. Heirmos:*[^390]
+*Ode 5. Irmos:*[^390]
 With Thy divine light, O Good One, illumine in love the souls of those who rise early unto Thee, I pray: that they may know Thee, O Word of God, the true God, Who callest them from the gloom of sin!
 
 *Troparia:*

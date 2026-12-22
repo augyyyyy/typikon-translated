@@ -27,7 +27,7 @@ Unto the wise martyrs I offer this praise.
 
 *Tone 8.*
 
-*Ode 1. Heirmos:*[^285]
+*Ode 1. Irmos:*[^285]
 Having traversed the water as upon dry land, and having escaped from the Egyptian evil, the Israelite cried aloud: Let us sing unto our Deliverer and God!
 
 *Troparion:*
@@ -52,7 +52,7 @@ A second prayer I sing unto thee, O thrice-blessed one.
 
 *Tone 2.*
 
-*Ode 1. Heirmos:*[^287]
+*Ode 1. Irmos:*[^287]
 Come, ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He led forth from the bondage of Egypt, for He is glorified!
 
 *Troparion:*
@@ -67,7 +67,7 @@ Luminous God-given love, having richly shone upon thee, caused thee, O God-beare
 *Theotokion:*
 Save us, O all-immaculate Birthgiver of God, from all wrath and affliction, who bow before thy holy icon and confess thee in faith as the Mother of God!
 
-*Ode 3. Heirmos:*[^288]
+*Ode 3. Irmos:*[^288]
 O Lord, Chief Craftsman of the heavenly circle and Builder of the Church: do Thou establish me in Thy love, O Summit of desires, Confirmation of the faithful, O only Lover of mankind!
 
 *Troparion:*
@@ -88,7 +88,7 @@ O Maiden of many names, rejoice, O pure Lady,
 
 ...who gavest birth unto the Uncircumscribed Word circumscribed in flesh, Whom the company of martyrs, confessing as God, suffered most steadfastly!
 
-*Another, Heirmos:*[^289]
+*Another, Irmos:*[^289]
 Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who sing of Thee!
 
 *Troparion:*
@@ -125,7 +125,7 @@ Thou wast the divine tabernacle of the Word, O only all-immaculate Virgin Mother
 *Stavrotheotokion:*
 Beholding hanging upon the Cross the One Who sprouted from her without pain, the undefiled Ewe-lamb of the Word, the incorrupt Virgin Mother, weeping maternally, cried aloud: "Woe is me, my Child! How art Thou suffering willingly, wishing to deliver man from the passions of dishonor?"
 
-*Ode 4. Heirmos:*[^293]
+*Ode 4. Irmos:*[^293]
 Thou art my strength, O Lord, Thou art also my power; Thou art my God, Thou art my rejoicing, Who hast not left the bosom of the Father, and hast visited our poverty. Therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
 *Troparion:*
@@ -143,7 +143,7 @@ Having sevenfold rushed unto the struggles, O all-glorious ones, you found the d
 *Theotokion:*
 The shadows of the Law and the riddles of the prophets preannounced thee of old as having become the Mother of the Deliverer. Beholding now their fulfillment, O all-immaculate one, with one accord we hymn thee, O glory of passion-bearers and strength of the holy martyrs!
 
-*Another. Heirmos:*[^294]
+*Another. Irmos:*[^294]
 I hymn Thee, O Lord, for I have heard report of Thee and was afraid; for Thou comest unto me, seeking me who am astray. Therefore I glorify Thy great condescension toward me, O Greatly Merciful One!
 
 *Troparion:*
@@ -164,7 +164,7 @@ The all-wicked one sought to weaken thy strength, O venerable one, beholding thy
 *Theotokion:*
 I hymn thee, O Mother of God and Lady, and I cry aloud unto thee: Sanctify and preserve me by thy prayer, and guide unto salvation him who falls into many sins and is shaken by demonic assaults!
 
-*Ode 5. Heirmos:*[^295]
+*Ode 5. Irmos:*[^295]
 Why hast Thou cast me away from Thy countenance, O Unsetting Light, and an alien darkness has covered me, the wretched one? But turn me back, and direct my paths toward the light of Thy commandments, I pray Thee!
 
 *Troparion:*
@@ -179,7 +179,7 @@ Having cast off the slumber of negligence, O all-praised ones, at the time of th
 *Theotokion:*
 Bound with the cords of transgressions, O all-hymned Lady, who didst loose the bonds of Hades by thy divine childbirth, loose me, I pray thee; and make haste to tread the paths that lead unto life!
 
-*Another. Heirmos:*[^296]
+*Another. Irmos:*[^296]
 O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments, for we know no other God save Thee!
 
 *Troparion:*
@@ -200,7 +200,7 @@ O Hope of the hopeless
 
 ...and Protectress of the faithful, save me, O Mother of God, from all violence of enemies, invisible and visible, O all-hymned one!
 
-*Ode 6. Heirmos:*[^297]
+*Ode 6. Irmos:*[^297]
 Cleanse me, O Savior, for many are my transgressions, and lead me up from the depth of evils, I pray; for unto Thee have I cried, and do Thou hear me, O God of my salvation!
 
 *Troparion:*
@@ -215,7 +215,7 @@ Having drowned the invisible Pharaoh with all his host in the stream of your blo
 *Theotokion:*
 The weapons of the enemy have failed, O Birthgiver of God, since Christ Whom thou gavest birth was pierced with a spear, rebuilding with blood and water the men who had grown old.
 
-*Another. Heirmos:*[^298]
+*Another. Irmos:*[^298]
 Unto the Lord from the sea-monster Jonah cried aloud: Lead me up from the depth of Hades, I pray, that as unto a Deliverer, with the voice of praise and in the spirit of truth, I may sacrifice unto Thee!
 
 *Troparion:*
@@ -240,7 +240,7 @@ A light-bearing company of martyrs, having assembled unto us in spiritual unders
 
 ...of Thee, O our Savior: by their prayers deliver us from tribulations, that we may sing unto Thee: Alleluia!
 
-*Ode 7. Heirmos:*[^300]
+*Ode 7. Irmos:*[^300]
 The youths who arrived from Judea in Babylon of old trampled down the flame of the furnace by faith in the Trinity, singing: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -255,7 +255,7 @@ Having appeared as valiant soldiers of the Eternal King, with the sword of your 
 *Theotokion:*
 Having given birth unto the Physician, O pure Virgin, heal the passions of my heart, and deliver me from eternal torture as in hymns I cry: Blessed art Thou, O God of our fathers!
 
-*Another. Heirmos:*[^301]
+*Another. Irmos:*[^301]
 The children appeared as most wise philosophers of old, for from a God-receiving soul, theologizing with their lips, they sang: Blessed art Thou, O God of our fathers and our God, the Super-divine!
 
 *Troparion:*
@@ -270,7 +270,7 @@ Having acquired the pattern of the life of marvelous Simeon, like an adamant sto
 *Theotokion:*
 Save me from the snares of enemies by thine intercession, O pure one, and bind me unto the utmost love of thy good Son, me who am ever estranged from Him by improper pleasures!
 
-*Ode 8. Heirmos:*[^302]
+*Ode 8. Irmos:*[^302]
 Having become victors over the tormentor and the flame by Thy grace, cleaving earnestly unto Thy commandments, the youths cried aloud: Bless the Lord, all ye works of the Lord!
 
 === LEAF p68 ===
@@ -291,7 +291,7 @@ Enlightened through faith by sacred words, we confess God the Father, and the So
 *Theotokion:*
 As one holier than the angels, O pure one, thou didst receive the God of all Who rests in the saints; therefore all we the faithful hymn thee and glorify thee unto all ages!
 
-*Another. Heirmos:*[^303]
+*Another. Irmos:*[^303]
 Unto God Who descended into the fiery furnace unto the Hebrew youths, and changed the flame into dew: sing, ye works, as unto the Lord, and supremely exalt Him unto all ages!
 
 *Troparion:*
@@ -306,7 +306,7 @@ By word and deed, O father, guiding those who were with thee unto the divine pat
 *Theotokion:*
 Let heaven rejoice, and let the earth be glad with mankind, for the Virgin Mary ineffably gave birth unto the Creator of all; unto Whom we sing: We supremely exalt Thee, O Christ, unto all ages!
 
-*Ode 9. Heirmos:*[^304]
+*Ode 9. Irmos:*[^304]
 Heaven was terrified at this, and the ends of the earth were amazed, that God appeared bodily unto men, and thy womb became more spacious than the heavens. Therefore the hierarchies of angels and men magnify thee as the Mother of God!
 
 === LEAF p69 ===
@@ -327,7 +327,7 @@ O Unsetting Sun, Christ, by the prayers of Thy glorious martyrs, enlighten and s
 *Theotokion:*
 I tremble at Thy judgment to come, O only King, and am afraid lest I be cast into passion and torment; but cleanse me from all defilement of sin, by the prayers of Thy most pure Mother, as Lover of mankind!
 
-*Another. Heirmos:*[^305]
+*Another. Irmos:*[^305]
 God the Word of God, Who by ineffable wisdom came to renew Adam, who through eating had grievously fallen into corruption, and Who for our sake was ineffably incarnate of the Holy Virgin: with one accord we the faithful magnify in hymns!
 
 *Troparion:*

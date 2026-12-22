@@ -22,14 +22,14 @@
 [^520]: Psalm 67:35.
 [^521]: Psalm 67:26.
 [^522]: Matthew 25:1–13 (the Parable of the Ten Virgins).
-[^523]: Heirmos of Tone 8, Ode 1: "The charioteer Pharaoh..." (Колесницегони́телѧ фараѡ́на погрꙋзѝ...).
-[^524]: Heirmos of Tone 8, Ode 3: "O Lord, Maker of the vault of heaven..." (Нбⷭ҇нагѡ крꙋ́га верхотво́рче Гдⷭ҇и...).
-[^525]: Heirmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
-[^526]: Heirmos of Tone 8, Ode 5: "Why hast Thou cast me off..." (Вскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ...).
-[^527]: Heirmos of Tone 8, Ode 6: "I shall pour out my prayer unto the Lord..." (Мл҃твꙋ пролїю̀ ко Гдⷭ҇ꙋ...).
-[^528]: Heirmos of Tone 8, Ode 7: "The children who came down from Judea..." (Ѿ і҆ꙋде́и доше́дше ѻ҆́троцы...).
-[^529]: Heirmos of Tone 8, Ode 8: "Having become conquerors of the tyrant..." (Побѣди́тели мꙋчи́телѧ и҆ пла́мене...).
-[^530]: Heirmos of Tone 8, Ode 9: "Truly we confess thee to be the Mother of God..." (Вои́стиннꙋ Бцⷣꙋ тѧ̀ и҆сповѣ́дꙋемъ...).
+[^523]: Irmos of Tone 8, Ode 1: "The charioteer Pharaoh..." (Колесницегони́телѧ фараѡ́на погрꙋзѝ...).
+[^524]: Irmos of Tone 8, Ode 3: "O Lord, Maker of the vault of heaven..." (Нбⷭ҇нагѡ крꙋ́га верхотво́рче Гдⷭ҇и...).
+[^525]: Irmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
+[^526]: Irmos of Tone 8, Ode 5: "Why hast Thou cast me off..." (Вскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ...).
+[^527]: Irmos of Tone 8, Ode 6: "I shall pour out my prayer unto the Lord..." (Мл҃твꙋ пролїю̀ ко Гдⷭ҇ꙋ...).
+[^528]: Irmos of Tone 8, Ode 7: "The children who came down from Judea..." (Ѿ і҆ꙋде́и доше́дше ѻ҆́троцы...).
+[^529]: Irmos of Tone 8, Ode 8: "Having become conquerors of the tyrant..." (Побѣди́тели мꙋчи́телѧ и҆ пла́мене...).
+[^530]: Irmos of Tone 8, Ode 9: "Truly we confess thee to be the Mother of God..." (Вои́стиннꙋ Бцⷣꙋ тѧ̀ и҆сповѣ́дꙋемъ...).
 [^531]: Slavonic liturgical term `Свѣти́ленъ` corresponds to the Greek `Exapostilarion`.
 [^532]: Melodic model *Tone 4, Podoben: "Thou hast given a sign" (Да́лъ є҆сѝ зна́менїе)*.
 [^533]: Psalm 67:35.
@@ -54,4 +54,4 @@
 [^552]: Psalm 67:26.
 [^553]: Matthew 25:1–13 (pericope 104).
 [^554]: Sticheron incipit from Vespers Aposticha Glory (Tone 6) at fol. 106v (physical leaf p109).
-[^555]: Heirmos of Tone 8, Ode 1: "Let us sing unto the Lord..." (Пои́мъ Гдⷭ҇ви, прове́дшемꙋ лю́ди своѧ̑...).
+[^555]: Irmos of Tone 8, Ode 1: "Let us sing unto the Lord..." (Пои́мъ Гдⷭ҇ви, прове́дшемꙋ лю́ди своѧ̑...).

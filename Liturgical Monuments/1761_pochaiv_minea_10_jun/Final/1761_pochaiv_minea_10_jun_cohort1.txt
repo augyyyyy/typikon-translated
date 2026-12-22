@@ -58,7 +58,7 @@ Beholding Thee nailed unto the tree of the Cross, O Jesus, she that knew not wed
 Thy martyrs, O Lord, in their sufferings received incorruptible crowns from Thee, our God; for having Thy strength, they cast down the tyrants and shattered the powerless insolence of demons: through their supplications save our souls!
 
 *Canon, Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Come, O ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He brought out of Egyptian bondage, for He hath been glorified.*
 
 Adorned with the splendors of martyrdom, O martyrs, ye stand before the pure throne of the Master of all, granting the remission of our sins.
@@ -73,7 +73,7 @@ By wounds, and stripes, and tribulations, the divinely called great-martyrs purc
 *Theotokion:*
 Having seen the creation of Thy hands alienated, O Thou Who art rich in God's mercy, Thou didst take up Thy dwelling in the womb of a Virgin who knew not man, and hast shown her unto us as a protectress.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Establish us in Thee, O Lord, Who by the Tree didst put sin to death; and plant Thy fear in the hearts of us who sing praise unto Thee.*
 
 Bearing the foundation of Christ in thy heart, O Justin, thou didst manfully oppose those who interrogated thee, who most unlawfully commanded thee to break the law.
@@ -94,7 +94,7 @@ Fervent protectress and invincible, certain and unashamed hope, wall, protection
 *Stavrotheotokion:*
 Beholding Thee hanging willingly upon the Cross between thieves, O Christ, Thy Mother, maternally torn in her inward parts, said: O sinless Son, how art Thou unjustly nailed unto the Cross like an evildoer, wishing as the Tender-hearted One to bring the human race to life?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I have heard, O Lord, the report of Thy dispensation, and I have glorified Thee, O only Lover of mankind.*
 
 At the suffering of Justin, and Chariton, and Charita, and Peon, the angelic ranks were amazed.
@@ -109,7 +109,7 @@ At the courage of Euelpistus and Hierax, unbending martyrs, the princes of darkn
 *Theotokion:*
 O Virgin who in thy womb didst receive the fire of the Godhead, deliver me from fire and torment!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for beside Thee we know no other God.*
 
 Filled with the Divine Spirit, O blessed martyr Justin, having suffered valiantly, thou didst drown the fierce spirits of malice in the streams of thy blood.
@@ -121,7 +121,7 @@ Having endowed thy soul with grace through sacred confessions, thou didst blunt 
 *Theotokion:*
 O pure one, who didst bear Christ the Savior, Who likened Himself unto earthly men through the surpassing multitude of the riches of mercy: pray unto Him as God to save thy servants.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Wallowing in the abyss of sins, I call upon the unfathomable abyss of Thy tender mercy: bring me up from corruption, O God!*
 
 Let us all glorify the most radiant memory of Justin, and Chariton, Peon, and Valerian, and Charita, and Hierax, and Euelpistus!
@@ -139,7 +139,7 @@ With the wisdom of thy divine words, O Justin, the whole Church of God, having a
 === LEAF p7 === (Fol. 3r)
 of us!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The wise Children did not serve the golden image, but entered into the flame themselves, and derided their gods; amid the flame they cried aloud, and an Angel bedewed them: The prayer of your lips hath already been heard.*
 
 With the river of your blood ye dried up the depth of deceit, and poured forth streams of miracles, O martyrs, quenching the coals of fierce passions for them that ever cry aloud: Blessed art Thou, O God of our fathers!
@@ -151,7 +151,7 @@ Adorned with divine wisdom, wise Justin made foolish the pagan wisdom by grace, 
 *Theotokion:*
 O pure Virgin, who knewest not wedlock, pure and blessed one, restoration of the fallen, forgiveness of sinners: save me, the prodigal, save me as I cry aloud unto thy Son: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Praise ye Him as Lord, and exalt Him above all unto all ages: God Who descended into the fiery furnace unto the Hebrew Children, and turned the flame into dew.*
 
 Having been patiently tried in torments as in a fiery furnace, O passion-bearers of the Lord, ye truly shone forth divinely brighter than gold, crying aloud: We exalt Christ above all unto all ages!
@@ -163,7 +163,7 @@ Being led unto eternal life, O wise ones, with valiant wisdom ye all bowed your 
 *Theotokion:*
 Being the wellspring of life, in that thou didst bear the Water of Life, O Virgin Mother of God, give drink unto my soul, which is corrupted by the flame of sin, that I may glorify thee unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *God, God the Word, Who came by unutterable wisdom to renew Adam, who had fallen grievously into corruption through eating: from the Holy*
 
 === LEAF p8 === (Fol. 3v)
@@ -208,7 +208,7 @@ Beholding Thee nailed unto the Cross, O Jesus, and accepting passions willingly,
 A rule of faith and image of meekness, a teacher of abstinence hath the truth of things shown thee unto thy flock; therefore through humility hast thou acquired lofty things, and through poverty rich things: O father Nikephoros, pray unto Christ God that our souls may be saved![^9]
 
 *Canon, whose acrostic is: "I sing in hymns of Nikephoros as victor." Composed by Theophanes.[^10]*
-*Tone 4, Ode 1. Heirmos:*
+*Tone 4, Ode 1. Irmos:*
 *The Red Sea's deep abyss with unwetted feet did Israel of old traverse dryshod, and by Moses' arms outstretched in the form of a Cross*
 
 === LEAF p10 === (Fol. 4v)
@@ -223,7 +223,7 @@ Having sustained the heresy of Mammon, the accursed lion Leo,[^11] dashed himsel
 *Theotokion:*
 Heal the brokenness of mankind, O all-immaculate Virgin, who didst bear the Creator Who raised all of us who were cast down by the fall of our first parents, O Bride of God!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Not in wisdom, nor in power, nor in riches do we boast, but in Thee, the hypostatic Wisdom of the Father, O Christ: for there is none holy beside Thee, O Lover of mankind.*
 
 Having adorned thy life with thy virtues, and having visibly become the keeper of the luminary of the word of life, thou didst guide Christ's all-holy flock.

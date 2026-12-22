@@ -2,7 +2,7 @@
 **[Right Page — Fol. 74r]**
 holy of holies, the holy and great mountain, unto whom we cry: Rejoice, O all-immaculate one!
 
-*Another Canon [of the Prophet], Ode 7. Heirmos:*  
+*Another Canon [of the Prophet], Ode 7. Irmos:*  
 The Children that came down from Judea in Babylon once trampled the flame of the furnace by their faith in the Trinity, chanting: "O God of our fathers, blessed art Thou!"[^397]
 
 *Troparion:*  
@@ -14,7 +14,7 @@ Shining with the rays of a divine life, thou wast shown forth as a most pure pro
 *Theotokion:*  
 Co-working with Him Who begat Him, the Word, equal in power and co-everlasting, in the womb of the Virgin by the good pleasure of the Father is formed as man, the blessed God of our fathers.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Unto Thee, the Creator of all, the Children in the furnace, having woven a universal choir, sang: "All ye works, praise the Lord, and supremely exalt Him unto all ages!"[^398]
 
 *Troparion:*  
@@ -26,7 +26,7 @@ As luminous and hallowed by the beauty of the Godhead is thy face, O all-immacul
 *Troparion:*  
 I cannot speak, I am amazed and tremble, and am utterly overwhelmed before thy exceeding great marvels; but beholding love, O Virgin, reward thou unceasingly with divine gifts.
 
-*Another Canon [of the Prophet], Ode 8. Heirmos:*  
+*Another Canon [of the Prophet], Ode 8. Irmos:*  
 When the musical instruments sounded in harmony and innumerable peoples were worshipping the image in Dura, the three children, refusing to submit, sang unto the Lord and glorified Him unto all ages.[^399]
 
 *Troparion:*  
@@ -45,7 +45,7 @@ Having strong consolation in Him Who was born of thee, O Virgin, we hold fast in
 **[Left Page — Fol. 74v]**
 chanting: "Praise the Lord, and supremely exalt Him unto the ages!"
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Rejoice, O Isaiah! The Virgin had in womb, and brought forth a Son, Emmanuel, God and man; the Orient is His name: Whom magnifying, we call the Virgin blessed.[^400]
 
 *Troparion:*  
@@ -60,7 +60,7 @@ Even as the Most High came down and passed through thy womb, O Virgin, He visite
 *Troparion:*  
 Grant victory unto our King,[^401] who earnestly holds thy honorable burial as an enduring confirmation; and subjugating enemies, grant peace unto the Church that honors thy memory, O Mother of God.
 
-*Another Canon [of the Prophet], Ode 9. Heirmos:*  
+*Another Canon [of the Prophet], Ode 9. Irmos:*  
 Truly we confess thee to be the Birthgiver of God, saved by thee, O pure Virgin, magnifying thee with the bodiless choirs.[^402]
 
 *Troparion:*  
@@ -251,7 +251,7 @@ Cry aloud, O David! What is this feast which thou didst hymn of old in the Book 
 *After Psalm 50, Sticheron, Tone 6, by Byzantios:*  
 When the translation of thy most pure body was being prepared, then the apostles, standing around the bier, gazed upon thee with trembling; and some, gazing upon the body, were seized with awe. But Peter with tears cried aloud unto thee: "O Virgin, I see thee clearly stretched out, who art the life of all, and I marvel: in whom the delight of future life made its abode! But O most pure one, pray earnestly unto thy Son and thy God, that thy flock may be saved unharmed!"
 
-*Two Canons: of Lord Cosmas, and of Lord John. The heirmoi of both choirs, twice; and the troparia on 12. Katavasia: each choir sings its own heirmos. The First Canon, whose acrostic is: "Let the divinely-wise celebrate." Tone 1. Ode 1. Heirmos:*  
+*Two Canons: of Lord Cosmas, and of Lord John. The irmoi of both choirs, twice; and the troparia on 12. Katavasia: each choir sings its own irmos. The First Canon, whose acrostic is: "Let the divinely-wise celebrate." Tone 1. Ode 1. Irmos:*  
 Adorned with divine glory, thy sacred and glorious memory, O Virgin, hath gathered all the faithful unto gladness, as Miriam led the way with choirs and timbrels, singing unto Thine Only-begotten: "Gloriously hath He been glorified!"[^416]
 
 *Troparion:*  
@@ -260,7 +260,7 @@ Let the immaterial ranks escort thy heaven-like, divine body unto Sion! And sudd
 *Troparion:*  
 Thou didst bear away the prizes of victory over nature, O pure one, having given birth unto God; yet imitating thy Creator and Son, submitting beyond nature unto natural laws: therefore having died, thou dost rise with thy Son, living unto eternity.
 
-*Another Canon, of John Damascene, Tone 4. Ode 1. Heirmos:*  
+*Another Canon, of John Damascene, Tone 4. Ode 1. Irmos:*  
 I will open my mouth, and it shall be filled with the Spirit, and I will utter a word unto the Queen-Mother; and I will be seen radiantly keeping festival, and singing with gladness of her falling asleep.[^417]
 
 *Troparion:*  

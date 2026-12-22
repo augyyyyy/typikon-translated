@@ -17,7 +17,7 @@
 *At Matins: At "God is the Lord", the Resurrection Troparion twice; Glory, of the Saints; Both now, the first Theotokion in the same tone. After the Kathismata, Resurrection Sessional Hymns with their Theotokia; and a reading in the Commentary Gospel; and the Polyeleos of the Saints.*
 *If it be the Sunday of the Prodigal Son, or Meatfare Sunday:*
 *We add also the third Psalm: "By the rivers of Babylon" [LXX Ps. 136].[^3014] Then, both Sessional Hymns of the Saints once each without Theotokia; Glory, the Polyeleos Sessional Hymn; Both now, Theotokion; and a reading of the Saints.*
-*The Gradual Hymns and the Prokeimenon of the tone; "Let every breath praise the Lord"; the Resurrection Gospel; "Having beheld the Resurrection of Christ", and the rest. The Resurrection Canon with its Heirmos on 4; and of the Birthgiver of God on 2; and of the Triodion on 4; and of the Saints on 4. Katavasia: "The sun once shone upon the dry land that was deep" [Ode 1 of the Meeting].[^3015]*
+*The Gradual Hymns and the Prokeimenon of the tone; "Let every breath praise the Lord"; the Resurrection Gospel; "Having beheld the Resurrection of Christ", and the rest. The Resurrection Canon with its Irmos on 4; and of the Birthgiver of God on 2; and of the Triodion on 4; and of the Saints on 4. Katavasia: "The sun once shone upon the dry land that was deep" [Ode 1 of the Meeting].[^3015]*
 *If it be Meatfare Sunday:*
 *Resurrection Canon on 4; and of the Triodion on 6; and of the Saints on 4. Katavasia of the Triodion. After Ode 3, the Kontakion of the Saints and Ikos, and their Sessional Hymn; Both now, of the Triodion; and a reading. After Ode 6, the Kontakion of the Triodion and Ikos; and we read the Prologue. At Ode 9 we sing...*
 
@@ -41,14 +41,14 @@
 === LEAF p443 ===
 *...according to custom. And immediately we say: "Come, let us worship", the same customary Psalm [LXX Ps. 103]; and the Ektenia; and the Stichera according to what is prescribed. After the Entrance, the Prokeimenon of the reading of the day, and the Old Testament reading of the Triodion; and after it the Prokeimenon: "Let Israel hope in the Lord" [LXX Ps. 130:3]. Then the Old Testament readings of the Saints. Afterward: "Vouchsafe, O Lord". At the Aposticha, the Idiomelon of the Triodion of the day twice, and the Martyrikon; Glory, of the Saints; Both now, Theotokion. After "Now lettest Thou Thy servant depart", after "Our Father", the Troparion of the Saints, and the Ektenia, and three great prostrations. Then: "All-holy Trinity"; and "Blessed be the name of the Lord" thrice; and Psalm 33; "It is truly meet"; and the Dismissal. And we enter the refectory, and partake of cheese and eggs.*
 *At Matins: At "God is the Lord", the Troparion of the Saints twice; Glory, Both now, Theotokion. After the first Kathisma, the Sessional Hymn of the Triodion twice, written after the second Kathisma; Glory, Both now, its Theotokion; and the reading of the day. After the second Kathisma, both Sessional Hymns of the Saints once each; Glory, Both now, the Theotokion of the second Sessional Hymn; but the Theotokion of the first Sessional Hymn is omitted; and the reading of the day. Then the Polyeleos of the Saints, and their Sessional Hymns, and Theotokion, and a reading. After this, the Gradual Hymns, the first antiphon of Tone 4. Prokeimenon, Gospel, and Sticheron of the Saints.*
-*Canon of the Birthgiver of God with the Heirmos on 6, the Heirmoi twice; and the two Canons of the Saints on 8. Katavasia: "The sun once shone upon the dry land that was deep" [Ode 1 of the Meeting], both choirs together. Where there is a triode,[^3018] we sing the Canons of the Saints with the Heirmos on 6, and the triode on 8. Katavasia of the Triodion. After Ode 3, the Sessional Hymns of the Saints, and their Theotokion; and the reading of the Saints. After Ode 6, the Kontakion and Ikos of the Saints; and we read the Prologue. After Ode 9, the Exapostilarion of the Saints twice; Glory, Both now, Theotokion. At the Praises, Stichera of the Saints on 4; and Glory, Both now. Then the reader says: "Glory to Thee Who hast shown us the light", and "Glory to God in the highest". After this, the Ektenia: "Let us complete our morning prayer". And at the Aposticha we sing the Idiomelon of the Triodion of the day twice, and the Martyrikon; and we say the customary verses: "We were filled in the morning with Thy mercy, O Lord" [LXX Ps. 89:14]; Glory, of the Saints, Tone 6: "O hierarchs of Christ"; Both now, Theotokion: "The virgin beauty", written at the Litiya. Then: "It is good to give praise", and the Trisagion; after "Our Father", the Troparion of the Saints; Glory, Both now, the Resurrection Theotokion. After this, the Ektenia: "Have mercy on us, O God", and the Exclamation. Then the Priest says: "Blessed is He Who is", and the chanters: "Amen. Establish, O God"; and the First Hour.*
+*Canon of the Birthgiver of God with the Irmos on 6, the Irmoi twice; and the two Canons of the Saints on 8. Katavasia: "The sun once shone upon the dry land that was deep" [Ode 1 of the Meeting], both choirs together. Where there is a triode,[^3018] we sing the Canons of the Saints with the Irmos on 6, and the triode on 8. Katavasia of the Triodion. After Ode 3, the Sessional Hymns of the Saints, and their Theotokion; and the reading of the Saints. After Ode 6, the Kontakion and Ikos of the Saints; and we read the Prologue. After Ode 9, the Exapostilarion of the Saints twice; Glory, Both now, Theotokion. At the Praises, Stichera of the Saints on 4; and Glory, Both now. Then the reader says: "Glory to Thee Who hast shown us the light", and "Glory to God in the highest". After this, the Ektenia: "Let us complete our morning prayer". And at the Aposticha we sing the Idiomelon of the Triodion of the day twice, and the Martyrikon; and we say the customary verses: "We were filled in the morning with Thy mercy, O Lord" [LXX Ps. 89:14]; Glory, of the Saints, Tone 6: "O hierarchs of Christ"; Both now, Theotokion: "The virgin beauty", written at the Litiya. Then: "It is good to give praise", and the Trisagion; after "Our Father", the Troparion of the Saints; Glory, Both now, the Resurrection Theotokion. After this, the Ektenia: "Have mercy on us, O God", and the Exclamation. Then the Priest says: "Blessed is He Who is", and the chanters: "Amen. Establish, O God"; and the First Hour.*
 *At the Hours...*
 
 
 === LEAF p444 ===
 *...at the Hours, the Troparion and Kontakion of the Saints.*
 
-*At the Liturgy: The Beatitudes from the Canons: of the first, Ode 3 with the Heirmos on 4; and of the other, Ode 6 on 4. After the Little Entrance, Troparia: of the temple of Christ, or of the Birthgiver of God, and of the Saints; then the Kontakion of the temple of Christ; Glory, of the Saints; Both now, of the temple of the Birthgiver of God, or "O Protection of Christians". Prokeimenon, Epistle, Alleluia, Gospel, and Communion Verse of the day, and of the Saints.*
+*At the Liturgy: The Beatitudes from the Canons: of the first, Ode 3 with the Irmos on 4; and of the other, Ode 6 on 4. After the Little Entrance, Troparia: of the temple of Christ, or of the Birthgiver of God, and of the Saints; then the Kontakion of the temple of Christ; Glory, of the Saints; Both now, of the temple of the Birthgiver of God, or "O Protection of Christians". Prokeimenon, Epistle, Alleluia, Gospel, and Communion Verse of the day, and of the Saints.*
 *If the feast of the three hierarchs should occur on Wednesday or Friday of Cheesefare Week:*
 *We sing the whole service, evening and morning, on Tuesday or Thursday of the same Cheesefare Week.*
 
@@ -96,7 +96,7 @@
 
 *At Matins, both Canons from the Octoechos; and of the Saints on 6, Tone 4.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Traversing the watery deep of the Red Sea with unwetted feet, ancient Israel of old, by the cross-shaped hands of Moses, vanquished the power of Amalek in the wilderness.*
 
 *Troparion:*
@@ -115,7 +115,7 @@
 *Theotokion:*
 *Seedlessly, by the Father's will, from the divine Spirit of God thou didst conceive the Son; and in the flesh thou didst bear Him Who was motherless from the Father, and for our sake fatherless from thee.*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and my refuge and confirmation!*
 
 *Troparion:*
@@ -141,12 +141,12 @@
 *Stavrotheotokion:*
 *Beholding Thee hanging upon the Cross, O Christ, she who bore Thee in the flesh in the latter times, Who wast begotten of the unoriginate Father, cried out: Woe is me, most beloved Jesus! How art Thou, Who art glorified as God by angels, now willing to be crucified by lawless men, O Son? I hymn Thee, O longsuffering One!*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood...*
 
 
 === LEAF p447 ===
-*Ode 4. Heirmos (continued from p446):*
+*Ode 4. Irmos (continued from p446):*
 *...stood in its rank, worthily crying out: Glory to Thy power, O Lord!*
 
 *Troparion:*
@@ -161,7 +161,7 @@
 *Theotokion:*
 *Without knowing wedlock thou didst give birth, O Virgin, and after childbirth thou wast revealed a virgin again; therefore with unceasing voices we cry unto thee with unwavering faith: Rejoice, O Birthgiver of God!*
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou, my Lord, hast come into the world as a light, a holy light turning those who hymn Thee in faith from gloomy ignorance.*
 
 *Troparion:*
@@ -176,7 +176,7 @@
 *Theotokion:*
 *We set thee forth as an invincible weapon against enemies; we possess thee as the firmness and hope of our salvation, O Bride of God.*
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood which flowed through mercy from Thy side.*
 
 *Troparion:*
@@ -200,7 +200,7 @@
 *Ikos:*
 *Having yielded yourselves unto God, O holy ones, ye endured every trial of afflictions for His sake; and having died willingly, O noble martyrs, even after your end ye pour forth divine gifts unto all that are in diverse sicknesses, and heal them from many evils, whereof I, the wretched one, am one and the first; for I suffer in body and soul from cruel wounds, and in faith I cry unto you: heal me, for ye are divine physicians!*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *In the Persian furnace, the children of Abraham, scorched by love of piety rather than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!*
 
 *Troparion:*
@@ -215,7 +215,7 @@
 *Theotokion:*
 *Rejoice, consecrated divine dwelling of the Most High! For through thee joy was given, O Birthgiver of God, unto them that cry: Blessed art thou among women, O all-immaculate Lady!*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Stretching forth his hands, Daniel shut the lions' mouths in the pit [Dan. 6:22]; and the children, lovers of piety, girded with virtue, quenched the power of the fire [Dan. 3], crying aloud: Bless the Lord, all ye works of the Lord!*
 
 *Troparion:*
@@ -231,7 +231,7 @@
 *Theotokion:*
 *He Who was formerly the Word from the Father without a mother, became from thee, O all-immaculate one, secondly without a father; He Who was formerly incorporeal, being incarnate through loving-kindness, was well-pleased to save those who sing: Bless the Lord, all ye works of the Lord!*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *A cornerstone cut without hand from an uncut mountain [Dan. 2:34, 45], even from thee, O Virgin, was Christ, Who joined together the separated natures; therefore, rejoicing, we magnify thee, O Birthgiver of God!*
 
 *Troparion:*

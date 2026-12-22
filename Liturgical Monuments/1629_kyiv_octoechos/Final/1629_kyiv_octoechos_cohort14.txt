@@ -11,7 +11,7 @@ Look upon us, O all-hymned Theotokos; shine forth illumination...
 **[Right Page — Fol. 129r]**
 
 ...illumination unto darkened hearts, and enlighten Thine own flock, O all-pure one, for whatsoever Thou desirest Thou canst do, being the Mother of Thy Creator; and Thou dost cry unto them that love thee: "I am with you, and no one is against you."
-*Ode 7. Heirmos: The furnace, indeed, O Savior, became a shedder of dew...*
+*Ode 7. Irmos: The furnace, indeed, O Savior, became a shedder of dew...*
 By firm understandings, O Unity thrice-radiant in Thine impressions, order us to keep and observe Thy divine commandments, and ever to sing unto Thee in faith: Blessed art Thou, O God of our fathers.
 As the unique God continuously hymned in the unity of essence, yet bearing in hypostases the number of the Trinity, preserve us all from diverse temptations and tribulations.
 We glorify Thee, the one God according to essence, co-equal and co-eternal, while in personal properties unconfused...
@@ -22,7 +22,7 @@ We glorify Thee, the one God according to essence, co-equal and co-eternal, whil
 
 ...unconfused hypostases, O Trinity, simply setting forth the distinction, manifestly in an unchangeable form. *Theotokion:* [^135]
 The supersubstantial God, O all-pure and blameless one, manifestly assumed our human nature from Thy womb without confusion, and taught all to cry: Blessed is the God of our fathers.
-*Ode 8. Heirmos: From the flame Thou didst pour dew upon the venerable ones...*
+*Ode 8. Irmos: From the flame Thou didst pour dew upon the venerable ones...*
 O co-essential Trinity, Unity in three hypostases, grant me swift cleansing from sins and deliver me from manifold passions, that I, Thy servant, may fervently glorify Thee.
 Known as the Desirer of mercy, for Thou art a merciful God, have mercy upon all, O thrice-radiant Unity, most good Trinity, who sing the praise of Thy majesty.
 From the co-eternal Father, the Light, the Word begotten as Light, co-everlasting...
@@ -31,7 +31,7 @@ From the co-eternal Father, the Light, the Word begotten as Light, co-everlastin
 
 ...co-everlasting, with the Spirit proceeding as Light, in faith we glorify and supremely exalt as the one God unto all ages.
 O all-pure one, Thou hast borne the Physician of mankind, Christ the all-powerful Word and Lord, Who heals the ancestral wounds of all; supremely exalting Him, O Virgin, we hymn thee.
-*Ode 9. Heirmos: It is impossible for mankind to see God...*
+*Ode 9. Irmos: It is impossible for mankind to see God...*
 Unable to behold the beauty of Thy glory, O Master, the cherubic ranks cover themselves with wings, unceasingly crying unto Thee the thrice-holy hymn, glorifying the unique dominion of Thy Godhead in three hypostases.
 Grant Thine illuminations into the hearts of Thy servants, O unsetting Sun, and enlighten their souls, and deliver them from many transgressions, O only most merciful One in three hypostases, and [grant them to partake of] imperishable...
 
@@ -79,7 +79,7 @@ Of the Holy Spirit is dominion over all, Whom the hosts above worship, together 
 
 **[Left Page — Fol. 132v]**
 
-*Resurrection Canon, Tone 6. Ode 1. Heirmos:* [^138]
+*Resurrection Canon, Tone 6. Ode 1. Irmos:* [^138]
 Traversing the deep on foot as if on dry land, Israel, seeing Pharaoh their pursuer drowning, cried aloud: Let us sing a song of victory unto God!
 Stretching forth Thy palms upon the cross, O good Jesus, Thou didst fulfill the Father's good pleasure in all things; therefore we all sing unto Thee a song of victory.
 With fear like a handmaid, death approached Thee, the Master of life; by her means Thou dost bestow upon us endless life and resurrection. *Theotokion:*
@@ -87,11 +87,11 @@ Having conceived Thy Creator, O pure one, Who was incarnate beyond understanding
 
 **[Right Page — Fol. 133r]**
 
-*Another Canon, of the Cross and Resurrection. Ode 1. Heirmos: He Who of old hid the pursuer tyrant beneath the surging waves of the sea...*
+*Another Canon, of the Cross and Resurrection. Ode 1. Irmos: He Who of old hid the pursuer tyrant beneath the surging waves of the sea...*
 In fear the gates of death open before Thee, and the eternal bars are shattered; for by Thy precious descent the dead of ancient times arose, thankfully singing of Thy Resurrection, O Christ.
 Laid in the lowest pit, O Christ, having become dead, Thou didst put the slayer to death, and didst deliver the prisoners in Hades who glorify Thy precious Resurrection, O Master. *Theotokion:*
 Rejoice, O light-bearing tabernacle and candlestick, temple and table, and holy mountain! Rejoice, chamber of glory and throne of our God! Rejoice, invincible wall for us who sing to thee.
-*Another Canon, to the Most Holy Theotokos. Heirmos: Traversing the deep on foot...*
+*Another Canon, to the Most Holy Theotokos. Irmos: Traversing the deep on foot...*
 Eve having partaken of the food of disobedience from the garden...
 
 === LEAF p136 ===
@@ -102,7 +102,7 @@ Eve having partaken of the food of disobedience from the garden...
 Having brought forth Christ, the Pearl from the divine lightning, drive away the gloom of my passions and the turmoil of my transgressions, O pure one, by the radiance of Thy brightness.
 Jacob secretly foresaw with spiritual eyes God Who was incarnate of thee, the Expectation of the Gentiles, Who delivers us by Thine intercession.
 When the rulers from the tribe of Judah had failed, O all-pure one, thy Son came forth as Leader, and has now truly reigned over the ends of the earth.
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 There is none holy like Thee, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established...
 
 **[Right Page — Fol. 134r]**
@@ -111,7 +111,7 @@ There is none holy like Thee, O Lord my God, Who hast exalted the horn of Thy fa
 Beholding God crucified in the flesh, creation melted away in fear; but by the almighty palm of Him Who was crucified for our sake, it was firmly upheld.
 By death, wretched death lies destroyed and breathless; for unable to endure the divine assault of Life, the strong one is slain, and resurrection is granted unto all. *Theotokion:*
 The wonder of thy divine childbearing, O pure one, surpasses every order of nature; for beyond nature thou didst conceive God in thy womb, and having given birth, thou remainest ever a Virgin.
-*Another Heirmos: Thee Who didst hang the whole earth unsupported upon the waters...*
+*Another Irmos: Thee Who didst hang the whole earth unsupported upon the waters...*
 Thee Who didst arise on the third day and didst appear unto the myrrh-bearing women, O Savior, saying unto them:
 
 === LEAF p137 ===
@@ -121,7 +121,7 @@ Thee Who didst arise on the third day and didst appear unto the myrrh-bearing wo
 ..."Rejoice!" confessing Thee, we say: There is none holy above Thee, O Lord, Lover of mankind.[^140]
 Glory to Thy rising, O our Savior, for as the Mighty One Thou hast delivered us from the corruption of Hades and from death; and singing we say: There is none holy above Thee, O Lord, Lover of mankind. *Theotokion:*
 Thee, the Word Who wast incarnate of the holy maiden and didst save from deception the fallen first-created one, we glorify in a manner befitting God: There is none holy above Thee, O Lord, Lover of mankind.
-*Another Heirmos: There is none holy like Thee, O Lord my God...*
+*Another Irmos: There is none holy like Thee, O Lord my God...*
 My corruptible and mortal flesh, O all-pure Mother of God, the Good One ineffably assumed from thy womb, and having made it incorruptible, united it eternally unto Himself.
 Beholding God incarnate of thee, O Virgin, the angelic choirs were amazed with fear, and as the Mother...
 
@@ -130,7 +130,7 @@ Beholding God incarnate of thee, O Virgin, the angelic choirs were amazed with f
 ...the Mother of God they glorified thee with unceasing hymns.
 The Prophet Daniel was struck with awe, beholding thee as the spiritual mountain from which the stone was cut without hands, which mightily shattered the pagan temples, O Bride of God.
 No human word or tongue can worthily praise thee, O Virgin; for of thee without seed, O all-pure one, God the Giver of life was well pleased to become incarnate.
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Christ is my power, my God and Lord, the venerable Church divine-fittingly cries aloud, keeping festival in the Lord with a pure conscience.
 The tree of true life has blossomed, O Christ, and brought forth life for us; for the Cross was planted, and water and blood from Thine incorruptible side watered all things.
 
@@ -139,18 +139,18 @@ The tree of true life has blossomed, O Christ, and brought forth life for us; fo
 **[Left Page — Fol. 135v]**
 
 No longer does the serpent falsely suggest deification unto me; for Christ, the Benefactor of human nature, has now prepared an unhindered path unto my life. *Theotokion:* [^141]
-Truly ineffable and incomprehensible to those on earth and in heaven, O Virgin Theotokos, are the mysteries of thy divine-fitting childbearing. *Another Heirmos: Foreseeing thy divine condescension upon the Cross...*
+Truly ineffable and incomprehensible to those on earth and in heaven, O Virgin Theotokos, are the mysteries of thy divine-fitting childbearing. *Another Irmos: Foreseeing thy divine condescension upon the Cross...*
 He Who is co-eternal with the Father on high was nailed in the flesh upon the tree for our sake; and as all-powerful, He destroyed the curse that was in Paradise.
 The all-pure flesh of the Redeemer did not see corruption while lying in the tomb; but as all-powerful, O Christ, Thou didst shatter the bars of Hades and didst arise in glory on the third day.
 Unto the myrrh-bearing women our Savior, having arisen from...
 
 **[Right Page — Fol. 136r]**
 
-...the dead, proclaimed: "Rejoice!" and cried unto them: "Go forth now and preach the glad tidings unto Mine apostles!" *Another Heirmos: Christ is my power...*
+...the dead, proclaimed: "Rejoice!" and cried unto them: "Go forth now and preach the glad tidings unto Mine apostles!" *Another Irmos: Christ is my power...*
 We hymn thee, O all-pure and most immaculate one, having been saved through thee; and chanting piously, we cry: Blessed art thou who hast borne God in the flesh.
 Having borne the unsetting Light, O Virgin, shining in the flesh upon those who dwell in the darkness of this life, O most blessed one, thou hast poured out joy upon them that hymn thee, O Ever-Virgin.
 Grace has blossomed and the Law has ceased because of thee, O all-pure one; for thou, O pure one, hast borne the Lord, Who ever grants us remission, O Virgin.
-The tasting of the tree of the garden showed me to be dead; but the Tree of Life that appeared from thee, O all-pure one, has brought me to life and made me an heir of the delight of Paradise. *Ode 5. Heirmos:*
+The tasting of the tree of the garden showed me to be dead; but the Tree of Life that appeared from thee, O all-pure one, has brought me to life and made me an heir of the delight of Paradise. *Ode 5. Irmos:*
 
 === LEAF p139 ===
 
@@ -163,7 +163,7 @@ O good Lady of the world, save those who from the soul confess thee to be the Th
 
 **[Right Page — Fol. 137r]**
 
-*Another Heirmos: Isaiah, beholding Thy divine epiphany unto us, O Christ...*
+*Another Irmos: Isaiah, beholding Thy divine epiphany unto us, O Christ...*
 In Thy tenderheartedness toward us, O Good One, having taken flesh, Thou wast willingly nailed upon the cross for my sake, who of old forsook Thy holy commandment by eating in Paradise; and Thou didst die as man, bestowing life upon me.
 Beholding Thee upon the throne as God, and yet numbered among the dead as mortal, Hades vomited forth those whom the wretched one held before; and on the third day, as the Mighty One, Thou didst raise fallen nature with Thyself, and Thou Thyself didst enlighten the whole world, O Christ. *Theotokion:*
 Thou didst not suffer corruption in womb, having undergone childbirth like a maiden; but thou remainest again as before, O Virgin Mother unwedded; therefore pray fervently for thy servants who glorify thee, that they may be delivered from...
@@ -172,10 +172,10 @@ Thou didst not suffer corruption in womb, having undergone childbirth like a mai
 
 **[Left Page — Fol. 137v]**
 
-...temptations and perils. *Another Heirmos: With Thy divine light, O Good One...* [^143]
+...temptations and perils. *Another Irmos: With Thy divine light, O Good One...* [^143]
 Shining from afar with purity, a divine habitation was prepared, O all-hymned Theotokos; for thou alone wast truly revealed as the Mother of God, carrying Him in thine arms like an infant.
 Bearing spiritual beauty and the preeminence of thy soul, thou wast the Bride of God, sealed with virginity, O pure one, and enlightening the world with the light of purity.
-Let the assembly of the impious lament, who do not confess thee as pure Theotokos by thy childbearing; for thou wast shown unto us as the door of the divine Light, dispelling the cloud of sins. *Ode 6. Heirmos:*
+Let the assembly of the impious lament, who do not confess thee as pure Theotokos by thy childbearing; for thou wast shown unto us as the door of the divine Light, dispelling the cloud of sins. *Ode 6. Irmos:*
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven...
 
 **[Right Page — Fol. 138r]**
@@ -184,5 +184,5 @@ Beholding the sea of life surging with the tempest of temptations, fleeing unto 
 Being crucified with nails, O Master, Thou didst blot out the curse that was against us; and being pierced in the side with a spear, having torn up the handwriting against Adam, Thou didst set the world free.
 Adam was cast down, deceived by guile into the pit of Hades; but Thou Who by nature art God and merciful didst descend to seek him, and bearing him upon Thy shoulders, didst raise him up with Thyself. *Theotokion:*
 O all-pure Sovereign Lady, who hast borne the Helmsman and Lord for those on earth, dispel the unstable and fierce turmoil of my passions, and grant stillness unto my heart.
-*Another Heirmos: Jonah was held, but not held fast, in the belly of the sea monster...*
+*Another Irmos: Jonah was held, but not held fast, in the belly of the sea monster...*
 How didst Thou endure wounds, insults, and evil slanders, O Word? For Thou wast willing as man, in the flesh...

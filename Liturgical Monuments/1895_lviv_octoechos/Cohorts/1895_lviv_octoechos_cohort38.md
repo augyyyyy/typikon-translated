@@ -13,7 +13,7 @@
 *Both now...*
 *Theotokion:* O most holy Lady, as being the Mother of the Creator of creation, Who destroyed the power of death, O all-pure Theotokos, and granted us incorruption.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Habakkuk foresaw the overshadowing mountain, even thine all-pure womb, O Pure One; therefore he cried aloud: God shall come from Theman, and the Holy One from a mountain overshadowed and densely wooded.*
 
 *Martyricon:* As sheep were ye all led, having willingly been slaughtered as lambs, O wise sufferers, unto the Lamb, the Word of God, Who was well pleased to be slain upon the tree of the Cross for the human race.
@@ -27,7 +27,7 @@ Show forth those who have left this life to be partakers of transcendent glory, 
 
 *Theotokion:* Let us hymn the all-praised Mother of the Lord: the glory of the martyrs, the divine adornment of hierarchs and venerables, the confirmation of the faithful, and the preaching of the prophets.
 
-*Another Heirmos:*
+*Another Irmos:*
 *Thou hast established a steadfast love toward us, O Lord; for Thou didst deliver Thine Only-begotten Son unto death for us. Therefore we cry unto Thee in thanksgiving: Glory to Thy power, O Lord.*
 
 === LEAF p372 ===
@@ -43,7 +43,7 @@ Show forth those who have left this life to be partakers of transcendent glory, 
 *Both now...*
 *Theotokion:* A Mother in truth and a Virgin wast thou shown forth, O All-Immaculate One, who alone didst truly unite conception and childbirth with virginity: for thou didst bear God Who destroyed the power of death.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *With Thine unwaning light, O Christ God, enlighten my humble soul, and guide me in Thy fear; for Thy commandments are light.*
 
 *Martyricon:* Your wounds and stripes were shown to be incurable wounds unto the enemy; but now they heal the stripes of all the faithful, O sufferers of the Lord.
@@ -57,7 +57,7 @@ In the delight of Paradise, O Lord, in the land of the living, O Christ, where T
 
 *Theotokion:* From thee, O Pure One, God was incarnate, and hath now shown thee forth higher than the Angels, and excelling all creatures, O Lady; therefore we sing unto thee.
 
-*Another Heirmos:*
+*Another Irmos:*
 *Unto Thee I rise early, the Creator of all, Who passest all the understanding of the world; for Thy commandments are light, wherein do Thou guide me.*
 
 *Necrosimon:* In the church of the firstborn, O Good One, those who have passed away from us...
@@ -75,7 +75,7 @@ In the delight of Paradise, O Lord, in the land of the living, O Christ, where T
 *Both now...*
 *Theotokion:* Thee, O Virgin, who beyond word didst conceive in thy womb the uncontainable Word, Who gives life unto the dead, do we worthily bless.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *The depth of the passions hath risen up against me, and a tempest of contrary winds; but do Thou anticipate me and save me, O Savior, and deliver me from corruption, as Thou didst save the Prophet from the sea monster.*
 
 *Martyricon:* Let the luminaries of the honored Church, the most holy lambs of the Lamb and Shepherd, the all-glorious sufferers of Christ, be honored with sacred hymns.
@@ -89,7 +89,7 @@ Those whom Thou hast received from the earth in faith, number Thou with the asse
 
 *Theotokion:* Thou art the praise of martyrs, prophets, and venerables, and of all the righteous from the ages, O Pure One! Therefore with brightly joyful voices we honor thee together with them, O Theotokos.
 
-*Another Heirmos:*
+*Another Irmos:*
 *Lead me up from corruption, O Lord my God, Jonah cried aloud; and I cry unto Thee: deliver me, O Savior, from the depth of my many evils, and guide me, I pray, unto Thy light.*
 
 *Necrosimon:* Turn the weeping of those who have fallen asleep in faith into joy, by the supplications of the passion-bearers, girding them comely with gladness, O Christ, and directing and guiding them unto Thy light.
@@ -105,7 +105,7 @@ Those whom Thou hast received from the earth in faith, number Thou with the asse
 *Both now...*
 *Theotokion:* From deadness and corruption and death were we delivered by thy most glorious childbirth, O Mother of God; for thou, O pure one, didst bear for us the Fountain of incorruption, and with thy light didst enlighten all the world.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The three children, prefiguring the Trinity in the furnace, trampled upon the fiery threat, and singing cried aloud: Blessed art Thou, O Lord God of our fathers.*
 
 *Martyricon:* Standing in the midst of the fire, O all-glorious passion-bearers of the Lord, ye received the divine dew from heaven; and having been put to death by torments, ye made the manifoldly wily enemy a corpse.
@@ -119,7 +119,7 @@ Those whom Thou hast received from the earth in faith, number Thou with the asse
 
 *Theotokion:* Of martyrs and venerables and prophets, O All-Immaculate One, and of holy women, and of all high priests who lived in holiness, thou art the glory in truth; and with them we honor thee.
 
-*Another Heirmos:*
+*Another Irmos:*
 *As of old Thou didst bedew the three pious children in the Chaldean flame with the bright fire of the Godhead: illuminate us also who cry: Blessed art Thou, O God of our fathers.*
 
 *Necrosimon:* O Word of God, Who art the life-originating cause and creative power unto all: vouchsafe the delight promised unto the martyrs unto the souls of the translated servants of...
@@ -137,7 +137,7 @@ Those whom Thou hast received from the earth in faith, number Thou with the asse
 *Both now...*
 *Theotokion:* The Word of the Father, Who makes all things by His will, as God renewed human nature buried by the passions; blessed, O Pure One, is the fruit of thy womb.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *God Who is unceasingly glorified on high by the Angels: ye heavens of heavens, earth, and mountains, and hills, and the deep, and all the human race: bless Him with hymns as Creator and Deliverer, and exalt Him above all unto all ages.*
 
 *Martyricon:* Severely encompassed by the infliction of stripes and by the assaults of afflictions, ye did not deny true life, O passion-bearers of the Lord, nor did ye give honors unto graven images, unto deceitful delusion.
@@ -151,7 +151,7 @@ O Thou Who rulest over the living: settle Thy faithful ones whom Thou hast trans
 
 *Theotokion:* Let the much-hymned Virgin, the preaching of the prophets, the adornment of hierarchs, sufferers, and venerables, and the joy of holy women, be sung as is meet unto the ages.
 
-*Another Heirmos:*
+*Another Irmos:*
 *Enduring to serve the living God in Babylon, the children cared not for musical instruments, and...*
 
 === LEAF p376 ===
@@ -171,7 +171,7 @@ O Thou Who rulest over the living: settle Thy faithful ones whom Thou hast trans
 
 *Then: My soul doth magnify the Lord.*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *On Mount Sinai Moses saw thee in the bush, having unconsumed conceived in thy womb the fire of the Godhead; and Daniel saw thee as an unquarried mountain; Isaiah cried aloud of a rod that budded from the root of David.*
 
 *Martyricon:* As sheep were ye led unto Him Who was slaughtered for our sake, and ye filled the divine choirs of Angels with joy, O passion-bearers of Christ. Therefore by your prayers establish all, and deliver all from the harmful delusion of the enemy.
@@ -190,7 +190,7 @@ O Thou Who rulest over the living: settle Thy faithful ones whom Thou hast trans
 
 *Theotokion:* Fearful is this place! cried Jacob, when he truly saw the prefiguring of thee in the ladder, O Theotokos, glory of martyrs and boast of venerables, adornment of Angels, and salvation of all the Prophets and of the faithful.
 
-*Another Heirmos:*
+*Another Irmos:*
 *Her who was prefigured by the bush and the fire on Sinai unto Moses the lawgiver, and who unconsumed conceived the fire of the Godhead in her womb, the all-radiant and unquenchable Lamp, the true Theotokos, honoring her with hymns do we magnify.*
 
 *Necrosimon:* Now as the only good God and Lover of mankind, settle those who have been translated unto Thee in the land of the meek, by the supplications of the martyrs, granting them remission of transgressions, O Merciful One, that unceasingly with hymns we may magnify Thee.

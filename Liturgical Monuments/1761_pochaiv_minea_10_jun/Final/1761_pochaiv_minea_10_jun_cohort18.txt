@@ -72,7 +72,7 @@ We ever give thanks unto thee, O Birthgiver of God, and magnify thee, O pure one
 
 
 === LEAF p174 ===
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *He Who was born of the Virgin: drown Thou, I pray Thee, the tripartite nature of my soul in the deep of impassibility, having drowned the mighty captains; that in the mortification of the body, as upon a timbrel, I may sing a song of victory unto Thee![^683]*
 
 *Troparion:*
@@ -88,7 +88,7 @@ Having heard the words of Gabriel, of the divine utterance, Zechariah was shown 
 O city of God, Queen of all, divinely-received habitation, precious treasure, all-immaculate Birthgiver of God: preserve thine inheritance, which ever praises thee and honors thy childbearing in faith!
 
 *Second Canon, the composition of Andrew, the same Tone:*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Unto Him Who of old guided Israel as they fled from the bondage of Pharaoh, and nourished them in the wilderness: let us sing unto our Deliverer God, for He hath been glorified![^684]*
 
 *Troparion:*
@@ -114,7 +114,7 @@ Thee, the receptacle of God and spiritual ladder whereby God descended and took 
 
 *Katavasia: I shall open my mouth:[^685]*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *We glory not in wisdom, nor in power, nor in riches, but in Thee, the hypostatic Wisdom of the Father, O Christ; for none is holy save Thee, O Lover of mankind![^686]*
 
 *Troparion:*
@@ -126,7 +126,7 @@ The aged and barren woman embraces the Virgin Mother, recognizing this childbear
 *Theotokion:*
 Having unweddedly given birth unto God incarnate, establish me who am storm-tossed by the assaults of passions; for there is no helper, O all-pure one, besides thee!
 
-*Second Canon. Ode 3. Heirmos:*
+*Second Canon. Ode 3. Irmos:*
 *Thou Who dost establish the thunder and create the spirit: establish me, O Lord, that I may hymn Thee in truth, and do Thy will; for none is holy as Thou, O our God![^687]*
 
 *Troparion:*
@@ -151,7 +151,7 @@ Like a bright sun, the son of Zechariah shone forth for us from the womb of Eliz
 *Now, Theotokion:*
 By thy divine childbearing, O pure one, thou didst renew the mortal nature of the earthborn which had decayed in passions, and didst raise up all from death unto the life of incorruption; therefore, as is meet, we all bless thee, O most glorified Virgin, even as thou didst foretell![^688]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Sitting in glory upon the throne of the Godhead, Jesus the transcendent God is come upon a light cloud, with His incorrupt hand, and hath saved them that cry: Glory to Thy power, O Christ![^689]*
 
 *Troparion:*
@@ -166,7 +166,7 @@ I was born to serve the Master as a servant; for unto this am I come, to announc
 *Theotokion:*
 Holy Birthgiver of God, in whom the transcendent Word of the Father was well pleased to dwell as in a fragrant house: she was not corrupted in womb, nor suffered pain; for she gave birth unto Emmanuel, God and Man!
 
-*Second Canon. Ode 4. Heirmos:*
+*Second Canon. Ode 4. Irmos:*
 *I have heard of Thy glorious dispensation, O Christ God: that Thou wast born of the Virgin, that Thou mightest deliver from deception them that cry: Glory to Thy power, O Lord![^691]*
 
 *Troparion:*
@@ -185,7 +185,7 @@ Elizabeth rejoices, and Zechariah speaks again: both indeed are renewed after ol
 *Theotokion:*
 The lawgiver of old beheld thee as the unburnt bush, and Daniel contemplated the holy mountain, O only Virgin Mother, Birthgiver of God![^692]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Now will I arise, prophetically says God; now will I be glorified, now will I be exalted, taking up him who fell from the Virgin, and lifting him up unto the noetic light of My Godhead![^693]*
 
 *Troparion:*
@@ -200,7 +200,7 @@ All creation rejoices divinely in thy birth; for thou, O forerunner, hast appear
 *Theotokion:*
 From thee is born, from the Father the Son, ever with Thee, the co-eternal and indivisible Word, as the Only-begotten Son; and in the last days from the same Virgin, He is incarnate of the Holy Spirit!
 
-*Second Canon. Ode 5. Heirmos:*
+*Second Canon. Ode 5. Irmos:*
 *Shine forth upon me, O Lord, the light of Thy commandments, for my spirit rises early unto Thee, and hymns Thee; for Thou art our God, and unto Thee do I flee, O King of peace![^696]*
 
 *Troparion:*
@@ -221,7 +221,7 @@ As the gate through which none may pass, the unburnt bush, and the unhewn mounta
 === LEAF p178 ===
 ...O Birthgiver of God, Mother of the Creator of all!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I came into the deeps of the sea, and the tempest of many sins overwhelmed me; but as God, lead up my life from the deep, O Plenteous in mercy![^699]*
 
 *Troparion:*
@@ -233,7 +233,7 @@ As the voice of one crying, cease not to pray without silence unto the Deliverer
 *Theotokion:*
 Thy pure womb was shown to be the habitation of the unapproachable Godhead, O Birthgiver of God, upon which the heavenly ranks cannot gaze without trembling!
 
-*Second Canon. Ode 6. Heirmos:*
+*Second Canon. Ode 6. Irmos:*
 *A tempest of thoughts having overtaken me, drags me down into the deep of immeasurable sins; but do Thou, O good Pilot, anticipate and guide me as the Prophet, and save me![^700]*
 
 *Troparion:*
@@ -260,7 +260,7 @@ Let us now praise the forerunner of the Lord, whom Elizabeth bore unto the pries
 === LEAF p179 ===
 ...passed through the unapproachable receptacle without seed; a barren woman bore John, yet not without a man did she bear him; but Jesus, by the overshadowing of the Father and the Spirit of God, the pure Virgin bore; yet to the Seedless One was he shown forth from the barren woman as prophet and preacher, and together forerunner!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The three youths in Babylon, turning the tyrant's command into foolishness, cried aloud in the midst of the flame: Blessed art Thou, O Lord God of our fathers![^702]*
 
 *Troparion:*
@@ -275,7 +275,7 @@ Thou wast born of the barren woman, O forerunner, for the all-true One is come t
 *Theotokion:*
 Do thou who art divinely blessed pray for us who pray unto thee; for in thee do we all place our hope, and unto thee do we cry: O Lady, despise not thy servants!
 
-*Second Canon. Ode 7. Heirmos:*
+*Second Canon. Ode 7. Irmos:*
 *In the Persian furnace, the children of Abraham, burned rather by the love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord![^703]*
 
 *Troparion:*
@@ -299,7 +299,7 @@ Him Who dwelt seedlessly in thy womb, O Virgin, and was born for the sake of ine
 === LEAF p180 ===
 ...and became poor for our sake: cease not to entreat for all, O Birthgiver of God!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *O almighty Deliverer of all: descending into the midst of the flame, Thou didst bedew the pious ones, and didst teach them to sing: All ye works, bless the Lord, praise Him unceasingly![^705]*
 
 *Troparion:*
@@ -314,7 +314,7 @@ Ye God-bearing people, holy nation, be ye conformed unto the turtledove of Chris
 *Trinity:*
 Illumined by the tri-hypostatic Light, let us honor with unceasing lips the uncreated single Godhead, crying in orthodox manner: All ye works, bless the Lord, praise Him unceasingly!
 
-*Second Canon. Ode 8. Heirmos:*
+*Second Canon. Ode 8. Irmos:*
 *Thou, O Master, didst fashion human nature by Thy wisdom, and again didst establish the earth, as Thou knowest its bottom, having set its foundation upon the boundless waters; therefore singing we all cry aloud: Bless the Lord, all ye works of the Lord, praise the Lord unceasingly![^706]*
 
 *Troparion:*

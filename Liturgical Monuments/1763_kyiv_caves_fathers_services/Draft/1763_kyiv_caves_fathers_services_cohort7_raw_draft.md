@@ -3,7 +3,7 @@
 **[Left Page — Fol. 56v]**
 ...approaching the end, unto whom dost thou flee, O my soul? Having only the Mother of God as hope, cry aloud: O Full of grace, help, and deliver me from eternal condemnation.
 
-*Ode 8. Heirmos:*[^135]
+*Ode 8. Irmos:*[^135]
 The Chaldean tyrant furiously kindled sevenfold the furnace for them that honored God; but seeing them saved by a higher power, he cried aloud unto the Creator and Deliverer: Ye youths, bless; ye priests, sing; ye people, supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -19,7 +19,7 @@ Thy sorrowless departure unto the heavenly habitations filled all with joyful we
 *Both now: Theotokion:*
 Thou that didst bear the Joy of all the venerable, eternal joy, by thine intercession vouchsafe me, O Mother of God, and vouchsafe me to glorify thy loving-kindness unto ages.
 
-*Ode 9. Heirmos:*[^136]
+*Ode 9. Irmos:*[^136]
 Heaven was struck with awe at this, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the ranks of angels and men magnify thee, O Mother of God.
 
 *Troparia:*
@@ -84,7 +84,7 @@ Desiring to enjoy the radiance of the saints, thou didst settle in a dark cave, 
 
 *Glory, both now: Theotokion.*
 
-*Canon to the Venerable, Tone 4. Ode 1. Heirmos:*[^141]
+*Canon to the Venerable, Tone 4. Ode 1. Irmos:*[^141]
 O Thou Who wast born of the Virgin, drown, I pray Thee, the three parts of my soul in the depth of dispassion, even as Thou didst drown the mighty captains; that unto Thee, as upon a timbrel, in the mortification of the body I may sing a song of victory.
 
 *Troparia:*
@@ -107,7 +107,7 @@ Thou didst distribute thy possessions unto the poor, O blessed one, and didst no
 *Both now: Theotokion:*
 Burdened with the yoke of sin, unto thee I come, O Mother of God, praying: take away my passionate torment, that at least from now on I may correct myself through repentance, and bring unto thee, O Lady, my fervent prayers, a contrite hymn.
 
-*Ode 3. Heirmos:*[^142]
+*Ode 3. Irmos:*[^142]
 From on high Thou didst come down willingly upon the earth, O Thou Who art above every principality, and hast exalted the humble human nature, which was from the lowest hell: for there is none holy save Thee, O Lover of mankind.
 
 *Troparia:*
@@ -132,7 +132,7 @@ Mortifying thy flesh by abstinence, thou didst neglect corruptible food, but sat
 *Glory, both now: Theotokion:*
 Darkened by the sleep of slothfulness, my soul I stretch out unto thee, O pure one: by thy vigilant prayer and measureless goodness raise me up unto hymnody, and grant me help as I am in battle.
 
-*Ode 4. Heirmos:*[^144]
+*Ode 4. Irmos:*[^144]
 For the sake of the love of Thine image, O Compassionate One, Thou didst stand upon Thy Cross, and the nations melted away: for Thou, O Lover of mankind, art my strength and my praise.
 
 *Troparia:*
@@ -152,7 +152,7 @@ Having my mind darkened with passions, I am held fast by many sins; but unto the
 **[Left Page — Fol. 59v]**
 *Service to the Venerable Father*
 
-*Ode 5. Heirmos:*[^145]
+*Ode 5. Irmos:*[^145]
 Shine forth upon me, O Lord, the light of Thy commandments, for unto Thee my spirit wakes early, and sings of Thee: for Thou art our God, and unto Thee do I flee, O King of peace.
 
 *Troparia:*
@@ -168,7 +168,7 @@ Seeing thee wounded by the enemy, speechless, only barely breathing, the venerab
 *Both now: Theotokion:*
 Having my heart wounded by the darkness of demonic assaults, unto thee I pray, O Lady: apply to it the good plaster of mercy, and save my darkened soul from falling; for thee alone do I have as a speedy visitation, O Queen of light.
 
-*Ode 6. Heirmos:*[^146]
+*Ode 6. Irmos:*[^146]
 Submerged by the tempest of sin, as though held fast in the whale's belly, in holiness I call aloud unto Thee: Lead up my life from corruption, O Lord, and save me.
 
 *Troparia:*
@@ -192,7 +192,7 @@ Glory to thee, O Mother of God, refuge of the faithful: for through thee the fal
 *Kontakion, Tone 5:*
 Having overthrown the enemy's deception, and shone brightly in fasting, come, ye faithful, let us praise victorious Isaac, who passed through temptations like gold, and enlightens the hearts of them that faithfully run unto him, praying unceasingly unto the Lord for our souls.
 
-*Ode 7. Heirmos:*[^147]
+*Ode 7. Irmos:*[^147]
 Deliver us not up unto the end for Thy name's sake, and break not Thy covenant, and take not Thy mercy away from us, O Lord, God of our fathers, supremely praised unto the ages.
 
 *Troparia:*
@@ -214,7 +214,7 @@ Double grace before natural deception thou didst again attain, O father, which t
 
 ...Darkened by holy folly through demonic delusions, and not having kept the commandments of my Lord, I transgress; but do thou, O pure Mother, grant me understanding, that I may perceive the right path, and having escaped the hand of Belial who hunts me, I may praise thee unto ages.
 
-*Ode 8. Heirmos:*[^148]
+*Ode 8. Irmos:*[^148]
 Unto Him Who was nailed in the flesh upon the Cross, and showed us a weapon unto salvation, ye youths, supremely exalt Christ our God unto all ages.
 
 *Troparia:*
@@ -228,7 +228,7 @@ Many times the demons assaulted thee, O father, calling thee their own, because 
 *Both now: Theotokion:*
 Tried by the onslaught of grievous passions, unto thy protection do I flee, O all-immaculate Virgin: for the sake of thy venerable Isaac, cover me, and save me from these assaults, that in orthodox manner I may glorify thee with Christ unto ages.
 
-*Ode 9. Heirmos:*[^149]
+*Ode 9. Irmos:*[^149]
 Thy childbirth was shown forth incorrupt: God came forth from thy side, and appeared upon earth as a bearer of flesh, and dwelt with men; therefore, O Mother of God, we all magnify thee.
 
 *Troparia:*
@@ -365,7 +365,7 @@ Today the hill of the Caves rejoices, possessing thy relics like a priceless tre
 **[Right Page — Fol. 64r]**
 *To Eustratius of the Caves*
 
-*Canon to the Venerable-Martyr, Tone 1. Ode 1. Heirmos:*[^162]
+*Canon to the Venerable-Martyr, Tone 1. Ode 1. Irmos:*[^162]
 Thy victorious right hand has been divinely glorified in power, O Immortal One: for being almighty, it shattered adversaries, fashioning a new path through the deep for the Israelites.
 
 *Troparia:*
@@ -381,7 +381,7 @@ Departing from the voluptuous Egypt of this world, upon the all-honorable Cross 
 *Both now: Theotokion:*
 Departing from this voluptuous world as from Egypt, I return unto former things, pleasing myself by feeding on husks: grant me, O Virgin Bride of God, to turn away at least a little from these, that being free I may bring praise unto thee, singing a victorious song.
 
-*Ode 3. Heirmos:*[^163]
+*Ode 3. Irmos:*[^163]
 O Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein, gird me from on high with power, that I may cry aloud unto Thee: Holy art Thou, O animate temple of Thine ineffable glory, O Lover of mankind!
 
 *Troparia:*
@@ -410,7 +410,7 @@ Come, ye people, let us hymn the memory of the victorious sufferer, passing the 
 *Glory, both now: Theotokion:*
 Having a passionate life in the world, I find myself tossed by deadly winds; O thou that didst bear Christ the Helmsman, direct my life unto the calm haven, I pray, and grant me thy rich mercy.
 
-*Ode 4. Heirmos:*[^165]
+*Ode 4. Irmos:*[^165]
 Beholding with foresighted eyes thee as a mountain overshadowed by the grace of God, Habakkuk proclaimed that the Holy One of Israel should come forth from thee, for our salvation and renewal.
 
 *Troparia:*
@@ -429,7 +429,7 @@ Shut up in prison with other Christians, and tormented with hunger, O holy one, 
 *Both now: Theotokion:*
 Having been taken captive by noetic enemies, and being already near the prison of hades, unto thee, O Compassionate One, do I cry aloud: O Mother of God, when thou shalt stir up the captivity of my soul, then shall my tongue be filled with joy, and shall sing: Thy Son is risen, for He is almighty.
 
-*Ode 5. Heirmos:*[^166]
+*Ode 5. Irmos:*[^166]
 O Christ Who didst enlighten the ends of the world with the radiance of Thy coming, and illuminated them with Thy Cross: enlighten with the light of Thy divine knowledge the hearts of them that sing of Thee in orthodox manner.
 
 *Troparia:*
@@ -445,7 +445,7 @@ The wretched one, seeing that by the death of all the prisoners in the dungeon h
 *Both now: Theotokion:*
 O all-blessed Virgin, have compassion by thy grace upon my soul that perishes in sin, and satisfy it with angelic bread, and water it from the stream of the Church's sweetness, that I may find peace, a comfort for my soul.
 
-*Ode 6. Heirmos:*[^167]
+*Ode 6. Irmos:*[^167]
 The lowest abyss has surrounded us, and there is none to deliver; we are accounted as sheep for the slaughter...
 
 === LEAF p70 ===
@@ -471,7 +471,7 @@ Thou that didst destroy the ancestral curse by thy blessed childbirth, O pure Mo
 *Kontakion, Tone 8:*[^168]
 As a zealot of the Master's passions and an agreeable follower of the ascetics, having instructed the captives by thy teaching, thou didst bring them unto Christ, O Eustratius; and deliver us who are captive unto passions by thy supplications, and show us to be emulators of thine honorable life, who cry aloud: Rejoice, thou that didst sweetly drink the cup of Christ's sufferings!
 
-*Ode 7. Heirmos:*[^169]
+*Ode 7. Irmos:*[^169]
 Thee, O Mother of God, we the faithful perceive as a noetic furnace: for as the Supremely Exalted One saved the three youths, so the Almighty One renewed the world in thy womb, the praised and supremely glorified God of our fathers.
 
 *Troparia:*
@@ -490,7 +490,7 @@ Thy words were sharp arrows unto the lawless ones, wherewith being pierced they 
 *Both now: Theotokion:*
 Pierced with the spear of sin by fierce Belial, make haste to apply the plaster of thy mercy, O Virgin Mother and Bride of God, that being healed I may ever sing unto thee, O Lady: Blessed art thou!
 
-*Ode 8. Heirmos:*[^170]
+*Ode 8. Irmos:*[^170]
 In the furnace the Israelite youths, as in a smelter, shone purer than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; sing and supremely exalt Him unto all ages.
 
 *Troparia:*

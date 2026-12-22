@@ -7,7 +7,7 @@
 
 *Both now: Theotokion:* As the gate leading in unto the divine entrance, as the well-ascended ladder of God, as the unerring guide unto those who are being saved, let us hymn the Virgin Mary, who is full of grace.
 
-*Canon for the Departed. Ode 8. Heirmos:* The Son and God Who before the ages was begotten of the Father, and in the latter years was incarnate of the Virgin Mother: praise, ye priests; supremely exalt, ye people, unto all ages.
+*Canon for the Departed. Ode 8. Irmos:* The Son and God Who before the ages was begotten of the Father, and in the latter years was incarnate of the Virgin Mother: praise, ye priests; supremely exalt, ye people, unto all ages.
 
 *Troparion 1 (To the Martyrs):* O Thou Who hast accepted the struggles of the holy martyrs, for their sake give rest unto those who have fallen asleep in Thy faith; we praise Thee, O Savior, and supremely exalt Thee unto all ages.
 
@@ -19,7 +19,7 @@
 
 *Then the Canticle of the Theotokos: "My soul doth magnify the Lord."*
 
-*Ode 9. Heirmos:* For He that is mighty hath done great things for thee, showing thee forth a pure Virgin after childbirth, as having given birth without seed unto thine own Creator; therefore, O Mother of God, we magnify thee.
+*Ode 9. Irmos:* For He that is mighty hath done great things for thee, showing thee forth a pure Virgin after childbirth, as having given birth without seed unto thine own Creator; therefore, O Mother of God, we magnify thee.
 
 *Troparion 1 (To the Saints):* Let the sacredly ministrant pastors, the choir of the holy prophets, the innumerable multitude of the righteous, and the assembly of the martyrs be blessed with sacred songs, praying that our souls may be saved.
 
@@ -32,7 +32,7 @@
 
 *Both now: Theotokion:* Through mental harm I have committed many sins, O Virgin, and therefore await torment: from which do thou deliver me, who come unto thee with an unhesitating heart, and call upon thy divine protection.
 
-*Canon for the Departed. Ode 9. Heirmos:* Thee, the Mother of God beyond mind and word, who in time didst ineffably bear the Timeless One, we the faithful with one accord magnify.
+*Canon for the Departed. Ode 9. Irmos:* Thee, the Mother of God beyond mind and word, who in time didst ineffably bear the Timeless One, we the faithful with one accord magnify.
 
 *Troparion 1 (To the Martyrs):* Receiving the rewards of sacred sufferings, the martyrs now entreat Thee to grant relief, O Savior, unto those who have been translated in faith.
 
@@ -191,7 +191,7 @@ The angelic powers were upon Thy tomb, and the guards became as dead men; and Ma
 
 *On Saturday at Compline.*
 *Canon to the Most Holy Theotokos, Tone 6.*
-*Ode 1. Heirmos:* Having walked on foot upon the deep with dryshod steps as upon dry land, Israel, beholding Pharaoh the pursuer drowned, cried: Let us sing a song of victory unto God.
+*Ode 1. Irmos:* Having walked on foot upon the deep with dryshod steps as upon dry land, Israel, beholding Pharaoh the pursuer drowned, cried: Let us sing a song of victory unto God.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 *Troparion 1:* Having unstinting grace as divine, O unwedded Mother, despise not those who flee unto thee, ever saving them from perils and afflictions.

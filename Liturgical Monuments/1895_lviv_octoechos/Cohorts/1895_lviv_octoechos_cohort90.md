@@ -41,7 +41,7 @@
 
 *On Sunday at Compline.*
 *Canon to the Most Holy Theotokos.*
-*Tone 8. Ode 1. Heirmos:* The wonder-working rod of Moses, striking crosswise and dividing the sea, once engulfed Pharaoh the chariot-driver, but saved Israel the fleeing foot-traveler as he sang a song unto God.
+*Tone 8. Ode 1. Irmos:* The wonder-working rod of Moses, striking crosswise and dividing the sea, once engulfed Pharaoh the chariot-driver, but saved Israel the fleeing foot-traveler as he sang a song unto God.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 
@@ -53,7 +53,7 @@
 
 *Both now:* Unto thee, O Most Pure, who didst receive in thy womb the unendurable Fire, I pray with faith: that by thy acceptable prayers I may be delivered and snatched from the fire of Gehenna, and freed from eternal torment.
 
-*Ode 3. Heirmos:* O Lord, Supreme Creator of the celestial vault and Builder of the Church, do Thou establish me in Thy love, O Summit of desire, Confirmation of the faithful, O only Lover of mankind.
+*Ode 3. Irmos:* O Lord, Supreme Creator of the celestial vault and Builder of the Church, do Thou establish me in Thy love, O Summit of desire, Confirmation of the faithful, O only Lover of mankind.
 
 *Troparion 1:* Having fallen away from a pure life, O All-Pure One, I have become like unto the beasts, and am wholly condemned; O thou that didst bear the Judge, deliver me from all condemnation and save me.
 
@@ -64,7 +64,7 @@
 
 *Both now:* Beseech the Merciful One, O all-merciful and Most Pure Lady, to vouchsafe me now His divine compassions; for having mercilessly acquired unmerciful ways, I have become worthy of the eternal fire.
 
-*Ode 4. Heirmos:* Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing; Who didst not leave the bosom of the Father, and didst visit our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind.
+*Ode 4. Irmos:* Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing; Who didst not leave the bosom of the Father, and didst visit our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind.
 
 *Troparion 1:* Tear up the malicious handwriting of my sins, O Most Pure One, with the divine spear that pierced the divine side of Him Who willed to become incarnate of thee; and pray Him to inscribe me in the book of the saved, who have foolishly estranged myself from Him.
 
@@ -74,7 +74,7 @@
 
 *Both now:* The enemy hath wounded my whole soul with the arrows of sin, and defiled my heart with pleasures, and led me away from the straight path; therefore, O Virgin, I cry unto thee: turn me back, heal me, and save me.
 
-*Ode 5. Heirmos:* Why hast Thou cast me away from Thy countenance, O unwaning Light, and a strange darkness hath covered me, the wretched one? But turn me back, and guide my paths to the light of Thy commandments, I pray Thee.
+*Ode 5. Irmos:* Why hast Thou cast me away from Thy countenance, O unwaning Light, and a strange darkness hath covered me, the wretched one? But turn me back, and guide my paths to the light of Thy commandments, I pray Thee.
 
 === LEAF p894 ===
 *Troparion 1:* Generations of generations now bless thee, O Virgin, ever-blessed by the heavenly hosts, as having united the earthly with the heavenly; they praise thee, the only blessed among women, the setting-right of fallen Adam.
@@ -85,7 +85,7 @@
 
 *Both now:* O Virgin Mother Maiden, Bride of God, who didst bear in the flesh the Uncontainable One, the glory of the Angels and the plague of demons: vouchsafe divine healing unto my heart which hath been wounded by sin.
 
-*Ode 6. Heirmos:* Cleanse me, O Savior, for many are mine iniquities, and lead me up from the abyss of evils, I pray Thee; for unto Thee have I cried, and hear me, O God of my salvation.
+*Ode 6. Irmos:* Cleanse me, O Savior, for many are mine iniquities, and lead me up from the abyss of evils, I pray Thee; for unto Thee have I cried, and hear me, O God of my salvation.
 
 *Troparion 1:* Human nature was shown mercy through thee, O merciful Sovereign Lady, for thou didst bear the Merciful One, O All-Pure; therefore I pray thee: have mercy on my soul.
 
@@ -101,7 +101,7 @@
 === LEAF p895 ===
 ...thou cleansing of the fallen, who didst incarnate God the Word! Rejoice, O Bride unwedded!
 
-*Ode 7. Heirmos:* The fire was abashed in Babylon of old before God's condescension; therefore the Children, dancing with joyful step in the furnace as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers.
+*Ode 7. Irmos:* The fire was abashed in Babylon of old before God's condescension; therefore the Children, dancing with joyful step in the furnace as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers.
 
 *Troparion 1:* By thy ineffable childbirth thou hast made us worthy of awesome and unutterable things, O Theotokos; therefore deliver me from the awesome torment, and fill me with ineffable joy, that I may ever hymn thee, the much-hymned one.
 
@@ -111,7 +111,7 @@
 
 *Both now:* As the Benefactor God and plenteous in mercy, have compassion, O Savior, for the sake of her that bare Thee, upon me who have lived in slothfulness and disregarded Thy holy laws and Thy precious commandments, O Christ.
 
-*Ode 8. Heirmos:* In his fury the Chaldean tormentor heated the furnace sevenfold for the godly; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, sing; ye people, supremely exalt Him unto all the ages.
+*Ode 8. Irmos:* In his fury the Chaldean tormentor heated the furnace sevenfold for the godly; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, sing; ye people, supremely exalt Him unto all the ages.
 
 *Troparion 1:* Quicken my deadened soul, raise it up fallen, heal it wounded; calm my mind, still the waves of temptations, O Virgin, and save me who cry: Ye children, bless; ye priests, sing; ye people, supremely exalt Him unto the ages.
 
@@ -124,7 +124,7 @@
 
 *Both now:* Thou art more honorable than the transcendent angelic ranks, O all-immaculate Theotokos; for from a virginal and unwedded womb thou didst bear their Creator and Lord, incarnate in two essences, unconfusedly and unchangeably in one Hypostasis, O Theotokos.
 
-*Ode 9. Heirmos:* Every ear trembled at the ineffable condescension of God, that the Most High willingly came down even unto the flesh, having become man from a virginal womb; therefore, we the faithful magnify thee, the most pure Theotokos.
+*Ode 9. Irmos:* Every ear trembled at the ineffable condescension of God, that the Most High willingly came down even unto the flesh, having become man from a virginal womb; therefore, we the faithful magnify thee, the most pure Theotokos.
 
 *Troparion 1:* O divine bed of Solomon, which the sixty mighty ones, the words of divine Scripture, now surround, upon which God rested: keep me, who am ever surrounded by myriads of demons, unharmed by thy power, O pure Ever-Virgin.
 
@@ -178,7 +178,7 @@
 
 *Penitential Canon to our Lord Jesus Christ, and to His Holy Martyrs.*
 *(Whose acrostic is: Snatch me from the fire of Gehenna, O my Christ; Joseph's).*
-*Tone 8. Ode 1. Heirmos:* Having passed through the water as on dry land, and having escaped the Egyptian evil, the Israelite cried aloud: Let us sing unto our Deliverer and God.
+*Tone 8. Ode 1. Irmos:* Having passed through the water as on dry land, and having escaped the Egyptian evil, the Israelite cried aloud: Let us sing unto our Deliverer and God.
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
 
@@ -199,7 +199,7 @@
 
 *Second Canon to the Bodiless Holy Angels.*
 *(Whose acrostic is according to the alphabet. A creation of Kyr Theophanes).*
-*Tone 8. Heirmos the same.*
+*Tone 8. Irmos the same.*
 
 *Refrain: Holy Archangels and Angels, pray to God for us.*
 
@@ -209,7 +209,7 @@
 
 *Theotokion:* Be thou unto me a refuge, O Virgin, a harbor, a wall, and a protectress, O Mother of God, who didst bear God in the flesh, the all-compassionate Deliverer.
 
-*Ode 3. Heirmos:* O Lord, Supreme Creator of the celestial vault and Builder of the Church, do Thou establish me in Thy love, O Summit of desire, Confirmation of the faithful, O only Lover of mankind.
+*Ode 3. Irmos:* O Lord, Supreme Creator of the celestial vault and Builder of the Church, do Thou establish me in Thy love, O Summit of desire, Confirmation of the faithful, O only Lover of mankind.
 
 *Troparion 1:* With what eyes shall I then behold Thee, O Christ Savior, having kept not one of Thy commandments on earth? How shall I stand before Thine unendurable throne, giving account of mine immeasurable evils?
 
@@ -224,7 +224,7 @@
 === LEAF p900 ===
 ...after God I have as my sleepless protectress; may I find thee, O Most Pure One, delivering me from all condemnation in the day of judgment.
 
-*Canon to the Bodiless Powers. Heirmos the same.*
+*Canon to the Bodiless Powers. Irmos the same.*
 
 *Troparion 1:* Adorned with manifold gifts of the angelic rank, appearing as leaders of the order, O Archistrategoi, steadfastly preserve the churches of Christ by your intercessions. (Twice)
 
@@ -232,7 +232,7 @@
 
 *Theotokion:* Thou wast the divine tabernacle of incorruptible life, revealed as the only pure Virgin Mother from the ages: therefore, O All-Hymned Lady, guide me who am in the shadow of death unto life now by thy prayers.
 
-*Penitential Canon. Ode 4. Heirmos:* From the overshadowing mountain, even the only Theotokos, the Prophet with divine vision perceived Thee, O Word, about to become incarnate, and with fear he glorified Thy power.
+*Penitential Canon. Ode 4. Irmos:* From the overshadowing mountain, even the only Theotokos, the Prophet with divine vision perceived Thee, O Word, about to become incarnate, and with fear he glorified Thy power.
 
 *Troparion 1:* Great is the struggle of the departing soul, fearful the trembling, when the Judge sits, and men who have sinned are judged! Woe is me! What shall I do, the condemned one?
 
@@ -244,6 +244,6 @@
 
 *Theotokion:* Thee, the pure receptacle of the Master, O Mother of God, I pray with faith: cleanse me from every defilement, and reveal me as a dwelling of the all-effecting and Holy Spirit.
 
-*Canon to the Bodiless Powers. Ode 4. Heirmos:* I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Godhead.
+*Canon to the Bodiless Powers. Ode 4. Irmos:* I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Godhead.
 
 *Troparion 1:* O foremost pair of the assembly of Archangels, those who re-...

@@ -9,17 +9,17 @@ Renew, O soul, all thy senses unto divine vision; for Christ the Sun desires to 
 Behold, I pray thee, spiritually the change of the world, and adorn thyself with inner virtues as with foliage, O soul adorned!  
 *Then: "It is good to give praise unto the Lord..." (Ps. 91:2 LXX). First Hour, and Dismissal.*
 
-*On Wednesday, at the Beatitudes, Triodion, bearing the Acrostic: (ДІНОѲЕѠНІѠСИФ), that is: "Praise God, Joseph". Tone 1, Ode 1. Heirmos: Unto the Pre-eternal...*[^552]  
+*On Wednesday, at the Beatitudes, Triodion, bearing the Acrostic: (ДІНОѲЕѠНІѠСИФ), that is: "Praise God, Joseph". Tone 1, Ode 1. Irmos: Unto the Pre-eternal...*[^552]  
 *Stichos: In Thy Kingdom remember us, O Lord, when Thou comest into Thy Kingdom.*  
 *Troparion ((*Д*)):* O Light of the saints, desiring to illumine the world, Thou wast willingly lifted up upon the wood of the Cross and slaughtered as a lamb; and by Thy life-giving blood Thou dost renew us who hymn Thee. *Stichos: Blessed are the poor in spirit, for theirs is the kingdom of heaven.*  
 *Troparion ((*І*)):* The enemy's might was taken away, death was led captive, and corrupted nature was brought to life when Thou, O Christ Jesus, wast put to death; and the world was renewed, crying: Holy art Thou, O Lord! *Stichos: Blessed are they that mourn, for they shall be comforted.*  
 *Troparion ((*Н*)):* Now mourn no more, cried the Angel unto the women; go rather with zeal, proclaiming words of joy unto the grieving disciples, that Christ, the life and resurrection of all, is risen! *Stichos: Blessed are the meek, for they shall inherit the earth.*  
 *Theotokion ((*Ѡ*)):* Thou hast appeared, O pure Virgin, higher than the Angels, having incarnate God Who was crucified, buried, and poured forth incorruption unto the dead; Him do thou entreat to save us who hymn thee.  
-*Ode 8. Heirmos: A marvelous wonder...*[^553] *Stichos: Blessed are they that hunger and thirst after righteousness, for they shall be filled.*  
+*Ode 8. Irmos: A marvelous wonder...*[^553] *Stichos: Blessed are they that hunger and thirst after righteousness, for they shall be filled.*  
 *Troparion ((*Ѳ*)):* Thou didst willingly accept death, being exalted in the flesh upon the Tree; and beholding Thee, the sun was extinguished, and the veil of the temple was rent in twain, O All-powerful One! Therefore, singing hymns unto Thee, we cry: Let all creation bless the Lord, and supreme exalt Him unto the ages! *Stichos: Blessed are the merciful, for they shall obtain mercy.*  
 *Troparion ((*Е*)):* They who of old sat in the shadow of death beheld Thee, the unwaning Radiance, when Thou, O Lord, didst descend into the nethermost parts and break asunder the eternal bonds; greatly hymning Thee and saying: Let all creation bless the Lord, and supreme exalt Him unto the ages! *Stichos: Blessed are the pure in heart, for they shall see God.*  
 *Troparion ((*Ѡ*)):* The women, coming early in the morning unto the tomb and beholding the radiant Angel, who said: The Redeemer is risen; why do ye still reckon the Living with the dead? Filled with joy, cry aloud: Let all creation bless the Lord, and supreme exalt Him unto the ages! *Stichos: Blessed are the peacemakers, for they shall be called the children of God.*  
-*Theotokion ((*Н*)):* Thy Son, O pure Lady, wrought the slaying of hades, rising from the dead as He foretold; Him do thou entreat, for deliverance from corrupting sin and eternal torments unto those who cry aloud: Let all creation bless the Lord, and supreme exalt Him unto the ages! *Ode 9. Heirmos: A strange mystery...*
+*Theotokion ((*Н*)):* Thy Son, O pure Lady, wrought the slaying of hades, rising from the dead as He foretold; Him do thou entreat, for deliverance from corrupting sin and eternal torments unto those who cry aloud: Let all creation bless the Lord, and supreme exalt Him unto the ages! *Ode 9. Irmos: A strange mystery...*
 
 === LEAF p222 ===
 *Stichos: Blessed are they that are persecuted for righteousness' sake, for theirs is the kingdom of heaven.*  
@@ -57,7 +57,7 @@ The divine Apostles manifestly proclaimed thee in the world, O most pure Virgin,
 *After the 2nd Stichology, Sessional Hymn, Tone 1:*  
 *Tone 1, Podoben: "Thy Tomb, O Savior" (Гро́бъ тво́й, Спа́се):*  
 Beholding My side, be not faithless unto Me any longer, the Word cried unto the wavering Thomas; touch with thy finger and examine with thy hand, and having known these My signs, proclaim unto the world My life-bearing Resurrection from the tomb. *Glory: Both now: The same.*  
-*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the Feast with Heirmos on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of Menaion, Kontakion and Exapostilarion of the Feast.*  
+*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the Feast with Irmos on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of Menaion, Kontakion and Exapostilarion of the Feast.*  
 *At the Praises, Stichera on 4, Tone 1:*  
 Glorifying Thy divine condescension, we cry unto Thee, O Christ: Thou wast born of the Virgin, yet wast not separated from the Father; Thou didst suffer as man, and willingly didst endure crucifixion; but Thou didst arise from the tomb as from a bridal chamber, that Thou mightest save the world: O Lord, glory to Thee!  
 *Of the Apostles:* Let us with one voice praise Peter and Paul; let us worthily praise Luke, Matthew, Mark, John, Andrew, Thomas, Bartholomew, Simon the Cananite, James, Philip, and the whole choir of disciples![^556]  
@@ -74,20 +74,20 @@ Now having seen Thee, not with eyes, but with heartfelt love, having believed we
 After eight days from Thy rising, O Jesus King, Only-begotten Word of the Father, Thou didst appear unto Thy disciples while the doors were shut, granting Thy peace; and unto the disbelieving disciple Thou didst show the signs, saying: Come, touch the hands and feet, and My incorruptible side! And he, faithfully crying unto Thee: My Lord and my God, glory to Thee!  
 *First Hour, and Dismissal.*
 
-*On Thursday, at the Beatitudes, Triodion, bearing the Acrostic: (ѴМНѠ ДІА ІѠСИФ), that is: "Joseph's Hymn". Tone 1, Ode 1. Heirmos: Flee not from suffering...*[^558]  
+*On Thursday, at the Beatitudes, Triodion, bearing the Acrostic: (ѴМНѠ ДІА ІѠСИФ), that is: "Joseph's Hymn". Tone 1, Ode 1. Irmos: Flee not from suffering...*[^558]  
 *Stichos: In Thy Kingdom remember us, O Lord, when Thou comest into Thy Kingdom.*  
 *Troparion ((*Ѵ*)):* For the sake of us humble ones Thou wast led unto death, O Christ the Life of all; and having despoiled the kingdoms of hades, Thou didst snatch Adam as a sheep, raising him with Thyself as a mighty and all-powerful King. *Stichos: Blessed are the poor in spirit, for theirs is the kingdom of heaven.*  
 *Troparion ((*М*)):* Why seek ye the Living with the dead? the radiant Angel appearing at the tomb said unto the women: He is risen; come, see the grave-clothes lying alone, and hasten to proclaim His resurrection unto all the disciples! *Stichos: Blessed are they that mourn, for they shall be comforted.*  
 *Troparion ((*Н*)):* Hades, becoming dead by Christ's descent, gave up all the dead, being utterly despoiled; and its all-devouring belly was emptied to the end by the all-powerful will of God, the King of all. *Stichos: Blessed are the meek, for they shall inherit the earth.*  
 *Theotokion ((*Ѡ*)):* As into a most beauteous temple, God the King took up His abode in thy womb, O pure Lady; by His descent He abolished the dark prince of hades, raising mankind with Himself as all-powerful.  
-*Ode 8. Heirmos: This chosen and holy day... Stichos: Blessed are they that hunger and thirst after righteousness, for they shall be filled.*  
+*Ode 8. Irmos: This chosen and holy day... Stichos: Blessed are they that hunger and thirst after righteousness, for they shall be filled.*  
 *Troparion ((*Д*)):* Glory to Christ Who cast down the enemy, and despoiled hades by His descent unto it, and brought to life the dead whom it had been able to swallow up, who glorify Him unto the ages! *Stichos: Blessed are the merciful, for they shall obtain mercy.*  
 *Troparion ((*І*)):* Behold, the radiant Angel appearing cried unto the Myrrh-bearing Women: Behold the place where He was laid! Seeing that He hath conquered death by His power, seek no longer the Life among the dead! *Stichos: Blessed are the pure in heart, for they shall see God.*  
 *Troparion ((*А*)):* Hades was embittered below, O Word, being unable to draw near unto Thee, the Light; and those dead whom it had swallowed up, it quickly gave back at Thy command, who with one accord glorify Thy dominion. *Stichos: Blessed are the peacemakers, for they shall be called the children of God. Theotokion:*  
 *Theotokion ((*І*)):* Thou didst behold Him Who is risen from the dead, O Virgin, the Word Whom thou didst ineffably bear in the flesh; and thou didst fill thy soul with joy, hymning His descent, O pure Lady, unto all ages.
 
 === LEAF p225 ===
-*Ode 9. Heirmos: Shine, shine, O new Jerusalem... Stichos: Blessed are they that are persecuted for righteousness' sake, for theirs is the kingdom of heaven.*  
+*Ode 9. Irmos: Shine, shine, O new Jerusalem... Stichos: Blessed are they that are persecuted for righteousness' sake, for theirs is the kingdom of heaven.*  
 *Troparion ((*Ѡ*)):* Judge and Redeemer of hours and days, in the sixth day and hour Thou didst willingly endure crucifixion, O Compassionate One, that Thou mightest quell our reproaches and reconcile us unto the Father. *Stichos: Blessed are ye when men shall revile you, and persecute you, and shall say all manner of evil against you falsely for My sake.*  
 *Troparion ((*С*)):* Hades groaned upon beholding Thee, O Redeemer, and quickly released the prisoners whom it held, who with divine voices sang unto Thee, O Word, Thy power beyond understanding and Thy awesome descent. *Glory:*  
 *Troparion ((*И*)):* The women came with myrrh at deep dawn with haste, to anoint the most pure Body; and the Bodiless One said unto them: The Prince of Life is risen; be ye filled with divine joy! *Both now:*  
@@ -123,7 +123,7 @@ The unblemished ewe-lamb, beholding the Lamb and Shepherd hung dead upon the Tre
 *After the 2nd Kathisma, Sessional Hymn, Tone 1:*  
 *Tone 1, Podoben: "Thy Tomb, O Savior" (Гро́бъ тво́й, Спа́се):*  
 Blessed art thou who didst touch the wounds, best of ribs! Behold the greatest wonder that healed Adam, and unto us who have believed granted ineffable blessedness, which the honored Apostles themselves proclaimed, of His Resurrection! *Glory: Both now: The same.*  
-*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the Feast with Heirmoi on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of Menaion, Kontakion and Exapostilarion of the Feast.*  
+*Then: "Having beheld the Resurrection of Christ". Psalm 50. Canon of the Feast with Irmoi on 8, and of the Menaion on 4. After Ode 3, Sessional Hymn of Menaion, Kontakion and Exapostilarion of the Feast.*  
 *At the Praises, Stichera on 4, Tone 1:*  
 By Thy Cross, O Christ, there hath become one flock of Angels and men, and in one assembly heaven and earth rejoice: O Lord, glory to Thee! *(Twice).*  
 We hymn Thy saving Passion, O Christ, and glorify Thy Resurrection!  
@@ -140,19 +140,19 @@ of the Compassionate One; he who was once faithless, having touched, proclaimed 
 Touch My side with thy hand, Christ says, and come touch the marks of the nails, examine with faith, and be faithful unto Me, and be not faithless! And Thomas, when he touched the Master with his finger, cried aloud with a loud voice: Thou art my God and Lord, O Compassionate One, glory to Thee!  
 *Then: "It is good to give praise unto the Lord..." (Ps. 91:2 LXX). First Hour, and Dismissal.*
 
-*On Friday, at the Beatitudes, Triodion, bearing the Acrostic: (ДО́ХА ТѠ ѲЕѠ АМИН), that is: "Glory to God, Amen". Tone 1, Ode 5. Heirmos: Thou Who didst enlighten us...*[^560]  
+*On Friday, at the Beatitudes, Triodion, bearing the Acrostic: (ДО́ХА ТѠ ѲЕѠ АМИН), that is: "Glory to God, Amen". Tone 1, Ode 5. Irmos: Thou Who didst enlighten us...*[^560]  
 *Stichos: In Thy Kingdom remember us, O Lord, when Thou comest into Thy Kingdom.*  
 *Troparion ((*Д*)):* The Jewish assembly crucified Thee, O long-suffering Word; but an innumerable gathering of the nations believes, glorifying Thy crucifixion, O Lover of mankind, Christ our God. *Stichos: Blessed are the poor in spirit, for theirs is the kingdom of heaven.*  
 *Troparion ((*О*)):* Thou didst not shake the seals of the stone by Thy Resurrection, even as Thou didst not open the enclosed door of virginity in her that bore Thee, O Christ our God. *Stichos: Blessed are they that mourn, for they shall be comforted.*  
 *Troparion ((*Х*)):* Beholding the Bodiless One strangely and divinely shining, the Women were filled with awe, and heard: Weep not, the Lord is risen! *Stichos: Blessed are the meek, for they shall inherit the earth.*  
 *Theotokion ((*А*)):* Thou, O most pure Lady, didst bear the Holy Power of the Lord, Who despoiled the kingdoms of hades, and arose, and raised with Himself human nature.  
-*Ode 8. Heirmos: Hymn-makers... Stichos: Blessed are they that hunger and thirst after righteousness, for they shall be filled.*  
+*Ode 8. Irmos: Hymn-makers... Stichos: Blessed are they that hunger and thirst after righteousness, for they shall be filled.*  
 *Troparion ((*Т*)):* Praise and supreme exalt unto all ages Christ, Who willingly was crucified, laid in the tomb, and abolished the dominion of death! *Stichos: Blessed are the merciful, for they shall obtain mercy.*  
 *Troparion ((*Ѡ*)):* Thou didst appear first unto the Women, rising from the tomb, sending them as heralds unto the Apostles, O Christ; therefore we glorify Thee unto all ages. *Stichos: Blessed are the pure in heart, for they shall see God.*  
 *Troparion ((*Ѳ*)):* Having destroyed by Thy strength the power of death, O Compassionate One, and the kingdoms of hades, as King Thou didst empty them; therefore we glorify Thee unto all ages. *Stichos: Blessed are the peacemakers, for they shall be called the children of God.*  
 *Troparion ((*Е*)):* Rising, Thou didst say unto the disciples: Hasten to preach My power throughout all the world, taking away the darkness of polytheism by the light of the truth. *Stichos: Blessed are they that are persecuted for righteousness' sake, for theirs is the kingdom of heaven.*  
 *Theotokion ((*Ѡ*)):* As higher than the heavens and better than the Cherubim, more honorable than all creation, O all-holy Virgin, pray for those who hymn thee with faith.  
-*Ode 9. Heirmos: Life-bearing Fountain... Stichos: Blessed are ye when men shall revile you, and persecute you, and shall say all manner of evil against you falsely for My sake.*  
+*Ode 9. Irmos: Life-bearing Fountain... Stichos: Blessed are ye when men shall revile you, and persecute you, and shall say all manner of evil against you falsely for My sake.*  
 *Troparion ((*А*)):* Let all the earth rejoice today, and let the clouds drop down gladness; for the Lord of Glory, Who was crucified upon the Tree, is risen, having freed us from mortal corruption, and enlightened us with incorruption, as He is compassionate. *Rejoice and be glad, for great is your reward in the heavens.*  
 *Troparion ((*М*)):* Unto the holy Women who once brought myrrh with tears, the Angel shining brightly at the tomb answered: Why seek ye the Living among the dead? He is risen, having enlightened all things! *Glory:*  
 *Troparion ((*И*)):* The radiant Resurrection of our God, shining brighter than the rays of the sun by the Spirit upon the faithful, enlightens all unto ages, and guides unto salvation: which we celebrate with a pure mind. *Both now:*  
@@ -189,7 +189,7 @@ When Gabriel announced unto thee, O Virgin, the "Rejoice!", with that voice the 
 *After the 2nd Kathisma, Sessional Hymn, Tone 1:*  
 *Tone 1, Podoben: "The Stone Being Sealed" (Ка́мени зна́менану):*  
 When the disciples were hidden through fear of the Jews, gathered in Zion, Thou didst enter unto them, O Good One, while the doors were shut, and didst stand in their midst, bringing joy; and Thou didst show them Thy hands and the wounds of Thy most pure side, saying unto the wavering disciple: Bring thy hand and examine, for I Myself am He Who suffered for thy sake.  
-*Then, Reading. "Having beheld the Resurrection of Christ". Psalm 50. Canon of the Feast with Heirmoi on 6, and of the Saint to whom the temple is dedicated on 4, and in the Menaion of the Saint on 4. After Ode 3, Kontakion and Sessional Hymn of Menaion, and Sessional Hymn of the Feast. After Ode 6, Kontakion and Ikos of the Feast. After Ode 9, Exapostilarion of the Feast.*  
+*Then, Reading. "Having beheld the Resurrection of Christ". Psalm 50. Canon of the Feast with Irmoi on 6, and of the Saint to whom the temple is dedicated on 4, and in the Menaion of the Saint on 4. After Ode 3, Kontakion and Sessional Hymn of Menaion, and Sessional Hymn of the Feast. After Ode 6, Kontakion and Ikos of the Feast. After Ode 9, Exapostilarion of the Feast.*  
 *At the Praises, Resurrectional Stichera of the Oktoechos, Tone 1:*  
 We hymn Thy saving Passion, O Christ, and glorify Thy Resurrection!  
 Thou Who didst endure crucifixion, and abolish death, and arise from the dead, pacify our life, O Lord, as Thou alone art all-powerful!  
@@ -206,18 +206,18 @@ Touch as thou wilt, Christ cried unto Thomas; put in thy hand and know Me, that 
 While the disciples were doubting, on the eighth day the Savior came where they were gathered, and giving peace He cried unto Thomas: Come, Apostle, touch the palms which the nails pierced! O good unbelief of Thomas! It brought the hearts of the faithful unto understanding, and with fear he cried: My Lord and my God, glory to Thee!  
 *And the rest of Matins. Troparion of the Feast, Litany, and Dismissal. First Hour, and the rest according to custom.*
 
-*On Saturday, at the Beatitudes, Tetraodion, bearing the Acrostic: (ПРѠТОН МЕЛПО МЕЛѠС), that is: "I sing the first song". Tone 1, Ode 6. Heirmos: The deep encompassed us...*[^563]  
+*On Saturday, at the Beatitudes, Tetraodion, bearing the Acrostic: (ПРѠТОН МЕЛПО МЕЛѠС), that is: "I sing the first song". Tone 1, Ode 6. Irmos: The deep encompassed us...*[^563]  
 *Stichos: In Thy Kingdom remember us, O Lord, when Thou comest into Thy Kingdom.*  
 *Troparion ((*П*)):* The lawless Jews nailed Thee, the Long-suffering One, to the Cross; seeing whose audacity, the sun and the moon straightway hid their light, and the dead, arising, sang hymns unto Thee, O Christ.  
 *Troparion ((*Р*)):* Let the mountains drop down sweetness today, and let the hills rejoice; for Christ is risen on the third day, having destroyed the pangs of death: therefore unto Him, with the voice, let all of us faithful offer praise! *Theotokion:*  
 *Theotokion ((*Ѡ*)):* When the divinely-wise Women came early in the morning unto Thy tomb, O Christ, beholding an Angel announcing unto them Thy light-bearing Resurrection, he cried: Why bring ye myrrh now unto the Living One?  
 *Troparion ((*Т*)):* Without harming thy womb, O pure Lady, He was born as He willed; without breaking the seals of the tomb, He arose as He desired: for He works all good things, as Life-giver and Almighty.  
-*Ode 7. Heirmos: Thee, the spiritual furnace, O Theotokos...*  
+*Ode 7. Irmos: Thee, the spiritual furnace, O Theotokos...*  
 *Troparion ((*О*)):* Crucified with two thieves, O Master, and given vinegar to drink, suffering suffocation upon the Tree, O Long-suffering One, Thou didst willingly endure all and didst arise on the third day: Blessed art Thou, O God of our fathers, exceedingly praised!  
 *Troparion ((*Н*)):* Taking Thee down from the Tree in a manner fitting a corpse, and committing Thee unto burial with love, Joseph lovingly embraced Thy most pure Body, and rejoicing cried unto Thee: Blessed art Thou, O God of our fathers, exceedingly praised!  
 *Troparion ((*М*)):* Why seek ye the Living with the dead? the appearing Angel said unto the weeping Women; and why bring ye myrrh? But go, say unto His disciples: Christ Who was put to death is risen; hide yourselves no longer! *Theotokion:*  
 *Theotokion ((*Е*)):* Thou alone art blessed, O full of grace, for thou didst bear the Giver of joy at the archangelic joyful voice: therefore we honor thee, and unto thy Son we cry: Blessed art Thou, O God of our fathers, exceedingly praised!  
-*Ode 8. Heirmos: In the furnace, the children...*  
+*Ode 8. Irmos: In the furnace, the children...*  
 *Troparion ((*Л*)):* The formerly faithless Jewish people mock Thee, and in envy lift Thee hostilely upon the Cross, refusing to cry unto Thee: Bless the Lord, all ye works of the Lord, sing and supreme exalt Him unto all ages!  
 *Troparion ((*П*)):* Joseph, having begged the Body, lovingly embraced it, and laid it in a tomb as dead; but He Himself broke all the keys, bars, and gates of death, and arose on the third day! *Glory:*  
 *Troparion ((*Ѡ*)):* As Thou art spiritual Myrrh, very early in the morning the women's choir came to anoint Thy Body; and they were terrified at the Angel who cried unto them: All ye works of the Lord, bless the Lord, and supreme exalt Him unto all ages! *Both now:*  

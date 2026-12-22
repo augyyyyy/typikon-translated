@@ -11,7 +11,7 @@ Taken by barbarian hands, O most rich one, even as of old the noble Joseph in Eg
 
 O Virgin, thou wast known as a fair paradise having in the midst the Tree of incorruption, Jesus Christ the Lord; therefore do we call thee blessed.
 
-*Canon of Saint George, Ode 3. Same Heirmos.*  
+*Canon of Saint George, Ode 3. Same Irmos.*  
 *Troparia:*
 
 The path of life that abides unto the endless age, O all-blessed one, thou didst tread rejoicing without turning aside, and didst settle in the eternal habitations.
@@ -43,7 +43,7 @@ The unwedded pure one and Thy Mother, O Christ, beholding Thee dead...
 === LEAF p22 === (Fol. 10v)
 ...hanging dead upon the Cross, maternally weeping said: What hath the lawless and ungrateful Jewish assembly rendered unto Thee, which enjoyed many and great gifts of Thine, O my Son? I hymn Thy divine condescension.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I have heard, O Lord, the report of Thy dispensation, and I have glorified Thee, the only Lover of mankind.
 
@@ -59,7 +59,7 @@ Having foreseen thee, the Master blessed thee, O father, as one who gives in due
 
 A Light hast Thou shone forth, O Lord, unto those sitting in night and darkness of transgressions, carried in the womb of the pure Virgin.
 
-*Canon of Saint George, Ode 4. Same Heirmos.*  
+*Canon of Saint George, Ode 4. Same Irmos.*  
 *Troparia:*
 
 Adorned with the beauties of virtue and with light-bearing ways, thou didst fly up unto God, O father George.
@@ -74,7 +74,7 @@ Ever heeding divine instructions, O most wise one, thou didst cast away unstable
 
 Hymning Him Who was incarnate in thy womb, O pure one, we also glorify thee as the Mother of God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 O Dispenser of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for we know no other God save Thee.
 
@@ -93,7 +93,7 @@ Deliver us from temptations and dire thoughts, O pure one...
 === LEAF p23 === (Fol. 11r)
 ...from all wrath, all sin, famine and pestilence, and from eternal torment, O Virgin.
 
-*Canon of Saint George, Ode 5. Same Heirmos.*  
+*Canon of Saint George, Ode 5. Same Irmos.*  
 *Troparia:*
 
 Blessedness and immortal life didst thou obtain, O wise father, ascending by divine ascents, O all-blessed one, strengthened by hope, love, and faith.
@@ -106,7 +106,7 @@ By abstinence didst thou strictly show forth the mortification of the body, and 
 
 As an unashamed and unapproachable mystery beyond mind unto all, O Lady Maiden, is that of thy divine childbearing; for thou didst bear unto us Him Who is truly God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Wallowing in the abyss of sin, I call upon the unsearchable abyss of Thy tender mercy: lead me up from corruption, O God!
 
@@ -122,7 +122,7 @@ Unto those hungering for the saving word and sated with bodily afflictions, O ve
 
 As I wander upon the paths of life and frequently fall into pathless ways through sins, O Lady, guide me unto the path of repentance.
 
-*Canon of Saint George, Ode 6. Same Heirmos.*  
+*Canon of Saint George, Ode 6. Same Irmos.*  
 *Troparia:*
 
 Thou wast shown forth as a fervent expeller of evil spirits, O most glorious father George, manifestly strengthened by the cooperation of the Holy Spirit.
@@ -140,7 +140,7 @@ Upon thee have I placed my hope, O Mother and Ever-Virgin of my salvation; and t
 === LEAF p24 === (Fol. 11v)
 An inexhaustible fountain of repentance, a dispenser of unending consolation, and an abyss of compunction art thou, O Joseph; grant us tears of divine repentance, whereby, weeping here, we may find consolation from God, asking thy help, O holy one.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Hebrew children in the furnace of old were most philosophic; for from a God-receiving soul, theologizing with their lips they sang: O supremely divine God of our fathers and our God, blessed art Thou!
 
@@ -156,7 +156,7 @@ As one who is the healing of great sins, which thou didst wisely set forth as co
 
 With the pure radiances of thy light, O Virgin Mother of God, guide with light my soul that hath been grievously darkened by wicked transgressions, since thou art the gate of Light, that I may hymn thee.
 
-*Canon of Saint George, Ode 7. Another Heirmos:*
+*Canon of Saint George, Ode 7. Another Irmos:*
 
 When the golden image was served on the plain of Dura, Thy three children disregarded the godless command; and cast into the midst of the fire, being bedewed they sang: Blessed art Thou, O God of our fathers!
 
@@ -175,7 +175,7 @@ A candlestick of Light, a radiant cloud, and a sanctuary wast thou shown forth t
 === LEAF p25 === (Fol. 12r)
 ...hymning we cry unto thee: Blessed art thou who didst bear God in the flesh!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Unto God Who descended into the fiery furnace unto the Hebrew children, and turned the flame into dew, sing ye works of the Lord, and supremely exalt Him unto all ages!
 
@@ -191,7 +191,7 @@ Thy guilelessness and the outpouring of thy love, O thrice-blessed one, set fort
 
 O fearful mystery! O awe-inspiring hearing! How does the Virgin, by an ineffable union, give birth unto the Word Who became like unto us, remaining as before childbirth, pure unto the ages!
 
-*Canon of Saint George, Ode 8. Same Heirmos.*  
+*Canon of Saint George, Ode 8. Same Irmos.*  
 *Troparia:*
 
 Unto indestructible life, unto unfading sweetness, O father, hast thou passed over, unto ever-existing glory, and unto the never-setting Light; for thou wast shown forth as the husbandry of God, Whom we supremely exalt unto all ages.
@@ -204,7 +204,7 @@ As a ripe cluster of grapes, thou didst offer thyself, O father, as full fruit o
 
 The fruit of thy womb was shown forth as the cause of incorruptible life unto me, and of perpetual sweetness, O pure Birthgiver of God. Therefore rejoicing I cry unto thee the voice of the Archangel: Rejoice, O Virgin!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Unto God the Word from God, Who by ineffable wisdom came to renew Adam, who fell grievously into corruption through eating, and Who for our sake was ineffably incarnate of the Holy Virgin, let us, the faithful, with one mind magnify in hymns.
 
@@ -223,7 +223,7 @@ Cease not to remember thy rational flock, but even as thou didst intercede when 
 
 Cease not to pray for us unto thy Son, O Virgin, Christ God, the Lover of mankind; for thee have we acquired as hope, and by thy protection are we delivered from perils and passions, and transgressions and sicknesses, who glorify thee in faith.
 
-*Canon of Saint George, Ode 9. Same Heirmos.*  
+*Canon of Saint George, Ode 9. Same Irmos.*  
 *Troparia:*
 
 Strengthened by faith, and firmly hedged about by Christ's power, O all-blessed one, thou didst break the snares of the devil, and having escaped all their hunting and cunning wiles, thou standest before the Master of all, rejoicing.
@@ -258,7 +258,7 @@ Quench, O Virgin, by the bedewing of thy divine and voluntary rain, the fiery im
 When the blameless Virgin beheld her Lamb stretched out upon the Cross, weeping she cried: O my sweet Child, what is this new and most glorious sight? How art Thou Who holdest all things in Thy fist nailed in the flesh upon the Tree?
 
 *Canon, whose acrostic is: I sing the beauty of Thy martyrs, O Christ. Joseph.*[^18] *Tone 4.*  
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 The Red Sea's deep of old did Israel traverse with dryshod feet, and by the cross-stretched hands of Moses vanquished the power of Amalek in the wilderness.
 
@@ -277,7 +277,7 @@ Being filled with the waters of the Life-creating Spirit, by beneficence, O holy
 
 Thou didst bear in thy womb the Savior and Creator of all, the Lord, Whom Agathopus together with the glorious Theodulus proclaimed as being God and man, O all-blameless Virgin Mother.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thy Church rejoices in Thee, O Christ, crying: Thou art my strength, O Lord, and my refuge and my firm establishment!
 
@@ -308,7 +308,7 @@ Beholding the Lamb and Shepherd and Deliverer upon the Cross, the ewe-lamb, cryi
 === LEAF p29 === (Fol. 14r)
 ...redemption through thee, but my womb burns, beholding Thy crucifixion, which Thou endurest for tender mercy's sake, O long-suffering Lord, abyss of mercy, and inexhaustible fountain: have mercy, and grant remission of transgressions unto those who sing Thy divine passions in faith.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Beholding Thee lifted up upon the Cross, O Sun of righteousness, the Church stood in her place, worthily crying: Glory to Thy power, O Lord!
 
@@ -324,7 +324,7 @@ Rejoicing, Theodulus cried: I run in the way of Thy testimonies, O Lord, and ric
 
 Purified by the incarnation of the Master Who shone forth from thy womb, O Mother of God, the glorious martyrs drank the saving drink of martyrdom, rejoicing.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Thou, my Lord, hast come as a light into the world, a holy light turning from gloomy ignorance those who hymn Thee in faith.
 
@@ -340,7 +340,7 @@ Ye dried up the torrent of idolatrous threatening, O sufferers, cast into the de
 
 O Mother of God, heal the afflictions of my soul, who didst bear the all-good Word Who blesses all.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, cleansed of demonic gore by the blood that for mercy's sake flowed from Thy side.
 
@@ -359,7 +359,7 @@ The weapons of the enemy grew feeble against you; for the sharpened arrows of yo
 
 Heal the passions of my soul, O all-undefiled one, who didst bear the Fountain of dispassion; and put a stop to the torment of those who unceasingly trouble my heart, O pure one.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 In the Persian furnace the Abrahamite children, burned more by love of piety than by the flame, cried: Blessed art Thou in the temple of Thy glory, O Lord!
 
@@ -375,7 +375,7 @@ Thinking one thing in unanimity, O marvelous ones, ye endured one form of death 
 
 Having found thee, O pure one, pre-adorned with the brightness of virtue, the Word Who covers the heavens with virtue dwelt in thee, O all-undefiled one, and made human nature heavenly.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Daniel stretched forth his hands and shut the lions' gaping mouths in the pit; and girded with virtue, the children, lovers of piety, quenched the power of fire, crying: Bless the Lord, all ye works of the Lord!
 

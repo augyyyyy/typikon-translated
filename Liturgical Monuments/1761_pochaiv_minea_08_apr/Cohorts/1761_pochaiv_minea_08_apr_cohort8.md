@@ -5,7 +5,7 @@ As the arrows of infants didst thou account the darts of all those who afflicted
 
 One of the Trinity, known in two essences with divine-humanity, thou didst bear, O all-immaculate Virgin, as God and Man, bearing wills proper unto both natures.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 From the night of ignorance, wandering ever upon the soul-destroying path, by the light of Thy knowledge, O Lord, guiding me beforehand, direct me unto the path of Thy commandments.
 
@@ -21,7 +21,7 @@ Hostilely, like wild beasts, the enemies dragged thee with chains, O Martin, hav
 
 Having borne the uncircumscribed Word in the flesh without knowledge of wedlock, O Virgin, put to death the passions of my flesh, and give life unto my soul that is deadened by transgressions.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 The abyss of sins and the storm of transgressions trouble me, and drag me into the deep of violent despair; but stretch forth Thy strong hand unto me as unto Peter, O Helmsman, and save me!
 
@@ -40,7 +40,7 @@ The laws of nature are dissolved in thee, for ineffably thou bearest the Creator
 === LEAF p72 === (Fol. 35v)
 Man, having two wills and operations, O Virgin Mother.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The children having arrived from Judea in Babylon of old, by faith in the Trinity trampled down the flame of the furnace, singing: Blessed art Thou, O God of our fathers!
 
@@ -56,7 +56,7 @@ Having trusted like a lion, O father, thou didst boldly leap upon the lawless on
 
 Ineffably born of thee, O all-immaculate one, in two wills and two operations, He saves those who are minded thus and cry: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The God-proclaiming children in the furnace, trampling the flame together with the fire, sang: Bless the Lord, all ye works of the Lord!
 
@@ -72,7 +72,7 @@ Having adorned the divine throne of Peter, and on his rock preserved the Church 
 
 More holy than the heavenly hosts, and higher than the Cherubim, O Mother of God, save me, and make me superior to fleshly passions.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Thou didst surpass the ordinances of nature, having conceived the Creator and Lord, and becamest the door of salvation unto the world; therefore, O Birthgiver of God, unceasingly we magnify thee.
 
@@ -115,7 +115,7 @@ The undefiled Virgin, seeing Him of old upon the Tree Whom she bore from her see
 
 *Canon, whose acrostic is: "Unto the divine disciples a divine song I chant." The composition of Joseph. Tone 6:*[^47]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Traversing the deep on foot as upon dry land, Israel, seeing Pharaoh the pursuer drowned, cried aloud: Let us sing a song of victory unto God!
 
@@ -133,7 +133,7 @@ Most sacred and glorious Pudens, and wise Aristarchus with Trophimus, shone fort
 
 That He might unite earthly things with the heavenly through the multitude of tender mercy, O all-pure one, God took flesh from thee, and remained what He was even after the Incarnation.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.
 
@@ -164,7 +164,7 @@ O Hope of Christians, all-holy Virgin, Whom thou didst bear as God beyond mind a
 
 The undefiled ewe-lamb, seeing the Lamb and Shepherd hanging dead upon the Tree, weeping said, crying aloud like a mother: "How shall I endure Thine ineffable condescension, O my Son, and Thy voluntary sufferings, O all-good God?"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Christ is my power, God and Lord, the pure Church sings in God-befitting manner, crying aloud from a pure mind, keeping festival in the Lord.
 
@@ -180,7 +180,7 @@ By the streams of your blood suffering ye cleansed all creation, and by Christ's
 
 O my strength, all-pure one, and refuge, and unconquerable wall, who art an intercessor before God, deliver me from eternal flame and Gehenna.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 With Thy divine light, O Good One, enlighten with love the souls of those who awake early unto Thee, I pray, to know Thee, O Word of God, as the true God, calling them from the gloom of sin.
 
@@ -197,7 +197,7 @@ Visited by God through your divine visitations unto those who were in the diseas
 
 Sacredly the sacred Isaiah of old, enlightened by the divine Spirit, cried aloud: "Behold, a Virgin shall receive God Incarnate, for His ineffable tender mercy!"
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Beholding the sea of life surging with the storm of temptations, running unto Thy calm haven I cry unto Thee: Bring up my life from corruption, O Greatly Merciful One!
 
@@ -217,7 +217,7 @@ Marvelous is thy conception, marvelous, O Maiden, and fearful is thy childbearin
 
 This honorable apostolic feast has appeared, enlightening us and driving away sinful gloom, unto those who cry: The Light has appeared, and redemption has come!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The angel made the furnace dew-bearing for the venerable children, but the command of God, which consumed the Chaldeans, persuaded the tormentor to cry: Blessed art Thou, O God of our fathers!
 
@@ -235,7 +235,7 @@ Ye were adorned with your beautiful wounds, O Aristarchus and Trophimus, and sho
 === LEAF p77 === (Fol. 38r)
 Thou wast shown forth as blessed of the Holy Spirit, having given flesh unto the Angel of Great Counsel, Who sent forth His divine disciples into the world like divine lightning, O pure one, to enlighten the faithful.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 From the flame Thou didst pour forth dew upon the venerable ones, and by water didst burn up the sacrifice of the righteous one; for Thou dost all things, O Christ, solely by willing them: Thee we highly exalt unto all ages!
 
@@ -251,7 +251,7 @@ Let the unyielding pillars of Christ's Church, the divine clusters of the divine
 
 All shattered mankind hast thou renewed, O Virgin, by thy new childbirth renewing the bonds of nature beyond nature, O thou who art full of grace, Mother of the living God.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 It is not possible for men to see God, upon Whom the angelic ranks dare not gaze; but through thee, O all-immaculate one, the Word Incarnate became visible unto men, Whom magnifying, with the heavenly hosts we call thee blessed.
 
@@ -290,7 +290,7 @@ When the ewe-lamb who bore Thee beheld Thee, the Lamb and Shepherd, upon the Tre
 
 *Canon, the composition of Joseph. Tone 8:*[^50]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Let us sing unto the Lord, Who led His people through the Red Sea,
 
@@ -311,7 +311,7 @@ Having pleased the Word Who shone forth from the Virgin with honorable bodies, O
 
 Ineffably thou bearest Him Whom the Father begot ineffably, and with thy breasts dost nourish the Nourisher of all things, O blessed Lady.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou art the establishment of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.
 
@@ -342,7 +342,7 @@ then grant me; for thou canst do all things whatsoever thou desirest, O all-hymn
 
 Beholding the Lamb, Shepherd, and Deliverer upon the Cross, the ewe-lamb cried aloud weeping, and bitterly lamenting, cried: "The world indeed rejoices, receiving redemption through Thee, but my womb burns as I behold Thy crucifixion, which Thou endurest for the tender mercy of compassion, O Long-suffering Lord, abyss of mercy and inexhaustible fountain! Have mercy and grant remission of transgressions unto those who sing of Thy divine passions in faith."
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.
 
@@ -358,7 +358,7 @@ Sacredly, like guileless lambs, ye were led to be sacrificed, O all-honorable on
 
 Thou hast borne the Incarnate Lord, O Mistress of all creation; entreat Him, O all-hymned one, to deliver me from the domain of the enemy's craftiness.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Enlighten us by Thy commandments, O Lord, and by Thy high arm grant us Thy peace, O Lover of mankind!
 
@@ -376,7 +376,7 @@ By your words the boastful one was struck dumb,[^52] and was vanquished by your 
 
 Pray, O Maiden, that a good end may come unto me, that I may escape the endless torments awaiting me, and be saved.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 I will pour out my prayer unto the Lord, and unto Him will I declare my sorrows, for my soul is filled with evils, and my life has drawn near unto Hades; and like Jonah I pray: Bring me up from corruption, O God!
 

@@ -186,7 +186,7 @@ Grant consolation unto thy servants, O all-blameless one, calming the fierce ass
 
 *Canon to the Holy and Life-Originating Trinity, Tone 4:*
 
-*Ode 1. Heirmos: The Red Sea:*
+*Ode 1. Irmos: The Red Sea:*
 
 Let us glorify the God-originating Trinity in hypostases, unique in nature, three, co-eternal, sharing one throne; and praying, let us say: Save by faith those that honor Thee.[^81]
 
@@ -202,7 +202,7 @@ Ineffably hast thou given birth unto the Creator of all, O most pure one, Who de
 
 **[Left Page — Fol. 76v]**
 
-*Ode 3. Heirmos: Neither by wisdom, nor by power, nor by riches:*
+*Ode 3. Irmos: Neither by wisdom, nor by power, nor by riches:*
 
 Power from on high didst Thou give unto Thy holy apostles, O Christ, when Thou didst send the Comforter from the Father: Thou hast revealed the one tri-hypostatic nature.
 
@@ -226,7 +226,7 @@ He Who alone by a beckoning and by the most pure counsel of Thy Father and the S
 
 We hymn thee, O Bride of God, Mother of Christ God, glorifying thine incomprehensible childbearing, whereby we have been delivered from the deceit of the devil and from all perils, O Sovereign Lady, Mother of God; therefore in faith we cry out: Have mercy on thy flock, O only all-hymned one!
 
-*Ode 4. Heirmos: Sitting in glory:*
+*Ode 4. Irmos: Sitting in glory:*
 
 O super-essential Trinity, in the unity of the Godhead and Lordship, with the Seraphim we glorify Thee as an indivisible nature, as unconfused, as equally powerful: O God incomprehensible in glory!
 
@@ -242,7 +242,7 @@ The unoriginate Mind ineffably begat the Word, and the Divine Spirit proceeded w
 
 Seen of old typologically, the incarnation of the Word from thee was foretold, O Virgin; but later appearing unto men, He truly manifested the tri-hypostatic monarchy.
 
-*Ode 5. Heirmos: All things were amazed:*
+*Ode 5. Irmos: All things were amazed:*
 
 The wings of the all-effecting Godhead understood the one unapproachable essence; and the three life-originating Hypostases we hymn as equals, the Father, and the Son, and the Holy Spirit: a co-eternal existence.
 
@@ -256,6 +256,6 @@ As the one true Creator of all, Upholder, all-wise Pilot, and Giver of life: we 
 
 Wishing to deify man who of old had decayed, whom for His goodness He had created, thy Son, O Virgin, showing forth the image of the divine likeness, became Man from thee, and proclaimed the one tri-hypostatic divine Principle.
 
-*Ode 6. Heirmos: The abyss:*
+*Ode 6. Irmos: The abyss:*
 
 The Father revealed sonship by voice, and the Spirit was seen when Christ was baptized; therefore we glorify the one and threefold divine Principle.

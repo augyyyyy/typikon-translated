@@ -5,7 +5,7 @@ Thy boldness toward the Lord pours out the grace of myrrh, for resembling the po
 *Theotokion:*
 That He might deify my nature, the All-Perfect One ineffably becomes an infant, and proceeds forth from thee, O pure one, He Who by word brought all things into being, and Who sustains and strengthens them.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Him Whom the angelic hosts hymn, the King of heaven, praise and exalt above all unto all ages![^228]
 
 *Troparion:*
@@ -20,7 +20,7 @@ Faithfully let us piously hymn the all-holy Trinity, pre-unoriginate, Who brough
 *Theotokion:*
 Daniel foresaw thee, O Maiden, as the uncut mountain, from which was cut out the stone that crushed the temples of idols.[^230]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Truly do we confess thee as Theotokos, saved through thee, O pure Virgin, with the bodiless choirs magnifying thee.
 
 *Troparion:*
@@ -86,9 +86,9 @@ O noetic gate of life, all-pure Theotokos, deliver from afflictions those who ha
 *After Psalm 50, Sticheron, Tone 4. Podoben: "Give ear, ye women" (Жены̀ оуслы́шите):*
 As an initiate of mysteries and Apostle, and an excellent minister of Christ the only God, O James, proclaimer of God: entreat Him to grant victorious trophies unto the King,[^240] and unto those who celebrate thine all-holy memory, O all-praised one, cleansing of sins.
 
-*Canon of the Theotokos with the Heirmos on 6, and of the Apostle on 8, the acrostic whereof is: "I honor the disciple of Christ, the son of Alphaeus." A composition of Theophanes, Tone 6.*[^241]
+*Canon of the Theotokos with the Irmos on 6, and of the Apostle on 8, the acrostic whereof is: "I honor the disciple of Christ, the son of Alphaeus." A composition of Theophanes, Tone 6.*[^241]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Traversing the deep on foot as on dry land, Israel, seeing Pharaoh the pursuer drowned, cried aloud: Let us sing a song of victory unto God![^242]
 
 *Troparion:*
@@ -109,7 +109,7 @@ The Lord, Who stretched out the heavens and founded the earth, revealed thee unt
 
 *Katavasia: "I will open my mouth" (Ѿве́рзꙋ оу҆ста̀ моя̀):*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.[^245]
 
 *Troparion:*
@@ -133,7 +133,7 @@ O cloud of the noetic Sun, golden lampstand of the divine Light: undefiled, unbl
 === LEAF p95 ===
 ...grant remission unto me; for I, thy servant, have thee as my hope.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Christ is my power, God and Lord, the honorable Church divinely sings, crying aloud from a pure understanding, keeping festival in the Lord.[^249]
 
 *Troparion:*
@@ -148,7 +148,7 @@ The divine illumination coming upon thy heart, O blessed one, made it radiant, a
 *Theotokion:*
 By thy divine childbearing, O all-pure Virgin, the angelic ranks and the assemblies of earthborn men were joined together; for thou didst give birth unto Christ, the Prince of peace and Savior of all.[^251]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 With Thy divine light, O Good One, illumine in love, I pray Thee, the souls of those who rise early at dawn unto Thee, to know Thee, O Word of God, the true God, Who callest them from the gloom of sins.[^252]
 
 *Troparion:*
@@ -163,7 +163,7 @@ All prophecy and all legislation yield unto thee, O disciple of God, O most rich
 *Theotokion:*
 Behold, O Virgin, according to prophecy thou didst have in thy womb the Master and Lord Who is over all, and didst ineffably give birth unto Him, O pure one, remaining incorrupt after childbirth.[^256]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven, I cry unto Thee: Bring up my life from corruption, O Most Merciful One![^257]
 
 *Troparion:*
@@ -187,7 +187,7 @@ Him who firmly planted the dogmas of wisdom in the souls of the pious, let us al
 *Ikos:*
 As a disciple and friend of Christ, abiding ever with the immaterial choirs, and illuminated by the light of the never-waning bestowal of light, dispel the darkness of my mind, O all-blessed one: that I may hymn thy light-bearing memory, which all creation hymns, keeping festival today in piety; for thou wast the guide and luminary of all the faithful, O James, praying unceasingly for all of us.[^260]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The youths in Babylon feared not the flame of the furnace, but being cast into the midst of the flame, bedewed they sang: Blessed art Thou, O Lord God of our fathers![^261]
 
 *Troparion:*
@@ -202,7 +202,7 @@ Their sound has gone out into all the earth, O Apostle James: for like thunder t
 *Theotokion:*
 Thou wast holier than the holy, O Virgin Mother, having ineffably given birth unto God, Whom hymning unceasingly we cry: Blessed art Thou, O Lord God of our fathers![^264]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 For the sake of the laws of their fathers, the blessed youths in Babylon, braving danger, mocked the tyrant's decree...
 
 
@@ -221,7 +221,7 @@ Stand before the Savior as an excellent intercessor for the world, O blessed Apo
 *Theotokion:*
 Thou wast revealed as the mediatress of salvation for all, O Mother of God, who alone art all-praised, having given birth unto the Savior, God the Word of God, Who delivered us from the ancient curse and granted blessing unto those who cry aloud in faith: Hymn the Lord, ye works, and exalt Him above all unto all ages![^266]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Weep not for Me, O Mother, beholding in the tomb the Son Whom thou didst conceive in the womb without seed; for I shall arise and be glorified, and as God I shall unceasingly exalt in glory those who magnify thee with faith and love.[^267]
 
 *Troparion:*
@@ -296,7 +296,7 @@ Thy martyrs, O Lord, in their sufferings received incorruptible crowns from Thee
 
 *At Matins, both Canons of the Octoechos; and the Canon of the Saints on 4, the acrostic whereof is: "I sing of the brother-and-sister pair." A composition of Theophanes, Tone 4.*[^284]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Traversing the Red Sea's deep on foot with unwetted feet, ancient Israel of old by Moses' hands stretched out crosswise conquered the power of Amalek in the wilderness.[^285]
 
 *Troparion:*

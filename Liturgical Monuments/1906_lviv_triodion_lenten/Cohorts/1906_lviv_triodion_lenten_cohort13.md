@@ -1,7 +1,7 @@
 === LEAF p121 ===
 *At Great Compline:*
 
-*Ode 2, Tone 6. Heirmos: "Give ear, O heaven, and I will speak":*[^324]
+*Ode 2, Tone 6. Irmos: "Give ear, O heaven, and I will speak":*[^324]
 *Troparion:*
 I have slipped away, as David, in wantonness, and have been defiled; but wash me also, O Savior, with tears.
 
@@ -23,7 +23,7 @@ O Lover of mankind, Who desirest that all be saved, do Thou recall me, and recei
 *Theotokion:*
 O Most Pure Virgin Theotokos, alone all-hymned, pray fervently that we may be saved.
 
-*Second Heirmos: "See, see, that I am God":*
+*Second Irmos: "See, see, that I am God":*
 *Troparion:*
 "See, see, that I am God": give ear, O my soul, unto the Lord crying aloud, and depart from thy former sin, and fear Him as incorruptible, and as Judge and God.
 
@@ -46,7 +46,7 @@ O unoriginate, uncreated Trinity, indivisible Unity: receive me who repent, save
 *Both now and ever, and unto ages of ages. Amen. Theotokion:*
 O Most Pure Sovereign Lady, Birthgiver of God, hope of those who run unto thee, and haven of those in tempest: make Thy merciful Son, the Creator, gracious unto me also by thy prayers.
 
-*Ode 3, Tone 6. Heirmos: "Establish, O Lord, upon the rock":*
+*Ode 3, Tone 6. Irmos: "Establish, O Lord, upon the rock":*
 *Troparion:*
 Thou hast not inherited the blessing of Shem, O wretched soul, nor a spacious possession like Japhs; thou hast appeared on earth as an abandonment.
 
@@ -80,7 +80,7 @@ O simple, uncreated Trinity, unoriginate Nature, praised in a Trinity of Persons
 *Both now and ever, and unto ages of ages. Amen. Theotokion:*
 The timeless Son of the Father, in time, O Birthgiver of God, without knowing man thou didst bear, a marvelous wonder, remaining a Virgin nursing a Child!
 
-*Ode 4, Tone 6. Heirmos: "The prophet heard":*[^325]
+*Ode 4, Tone 6. Irmos: "The prophet heard":*[^325]
 *Troparion:*
 My body is defiled, my spirit is soiled, I am all wounded; but as Physician, O Christ, heal both by my repentance; wash me, cleanse me, show me, O my Savior, purer than snow!
 
@@ -108,7 +108,7 @@ Indivisible in essence, unconfused in Persons, I theologize Thee, O Trinity, One
 *Both now and ever, and unto ages of ages. Amen. Theotokion:*
 Both thou bearest and remainest a virgin, and in both thou abidest a Virgin by nature; He that is born renews the laws of nature, and the womb that bore not brings forth. Where God wills, the order of nature is overcome; for He does whatever He pleases.
 
-*Ode 5, Tone 6. Heirmos: "From night early morning":*[^326]
+*Ode 5, Tone 6. Irmos: "From night early morning":*[^326]
 *Troparion:*
 Being heavy in disposition, I have become unto bitter Pharaoh, O Master, like Jannes and Jambres in soul and body, and submerged in mind; but help me!
 
@@ -134,7 +134,7 @@ Thee, O Trinity, do we glorify, the One God: Holy, Holy, Holy art Thou, Father, 
 *Both now and ever, and unto ages of ages. Amen. Theotokion:*
 From thee did God, Who created the ages, clothe Himself in my clay, O undefiled, unwedded Virgin Mother, and united human nature unto Himself!
 
-*Ode 6, Tone 6. Heirmos: "I cried aloud with my whole heart":*
+*Ode 6, Tone 6. Irmos: "I cried aloud with my whole heart":*
 *Troparion:*
 Arise and subdue, as Joshua did Amalek, the carnal passions, and the Gibeonites, ever conquering deceitful thoughts!
 
@@ -159,7 +159,7 @@ Thy womb bore God for us, fashioned in our likeness; Him, as the Creator of all,
 *Kontakion, Tone 6:*
 My soul, my soul, arise, why sleepest thou? The end draws near, and thou shalt be confounded; awake therefore, that Christ God may spare thee, Who is everywhere present and fills all things!
 
-*Ode 7, Tone 6. Heirmos: "We have sinned, we have committed iniquity":*[^327]
+*Ode 7, Tone 6. Irmos: "We have sinned, we have committed iniquity":*[^327]
 *Troparion:*
 Thou hast gathered the sins of Manasseh by deliberate choice, setting up the passions as abominations, and increasing indignation, O soul; but emulating his repentance warmly, acquire compunction!
 
@@ -178,7 +178,7 @@ O simple, undivided Trinity, consubstantial, and one Nature, Lights and Light, a
 *Both now and ever, and unto ages of ages. Amen. Theotokion:*
 We hymn thee, we bless thee, we worship thee, O Birthgiver of God; for thou didst bear One of the undivided Trinity, Christ God, and thou thyself hast opened heavenly things unto us who dwell upon earth.
 
-*Ode 8, Tone 6. Heirmos: "Him Whom the heavenly hosts glorify":*
+*Ode 8, Tone 6. Irmos: "Him Whom the heavenly hosts glorify":*
 *Troparion:*
 O righteous Judge, Savior, have mercy, and deliver me from the fire, and from the threat which I am righteously to endure at the judgment; remit unto me before the end, through virtue and repentance!
 
@@ -200,7 +200,7 @@ Unoriginate Father, co-unoriginate Son, good Comforter, upright Spirit: Begetter
 *Both now and ever, and unto ages of ages. Amen. Theotokion:*
 As from the dipping of crimson dye, O Most Pure One, within thy womb was woven the spiritual purple robe of Emmanuel, His flesh; therefore as truly the Mother of God do we venerate thee.
 
-*Ode 9, Tone 6. Heirmos: "Seedless conception":*[^328]
+*Ode 9, Tone 6. Irmos: "Seedless conception":*[^328]
 *Troparion:*
 Healing diseases, Christ the Word preached good tidings unto the poor; He cured the maimed, He ate with publicans, He conversed with sinners; the soul of the daughter of Jairus, which was dead beforehand, He brought back by the touch of His hand.
 
@@ -229,7 +229,7 @@ Preserve thy city, O Most Pure Birthgiver of God; for reigning faithfully in the
 *Refrain:* Venerable Father Andrew, pray unto God for us.
 Honorable Andrew, thrice-blessed Father, Pastor of Crete: cease not to pray for those who hymn thee, that we all may be delivered from wrath, and sorrow, and corruption, and measureless transgressions, who faithfully honor thy memory!
 
-*Then both choirs sing the Heirmos: "Seedless conception":*
+*Then both choirs sing the Irmos: "Seedless conception":*
 *Likewise the rest of the order of Great Compline.*
 
 === LEAF p126 ===
@@ -251,7 +251,7 @@ Brighter than the Cherubim, higher than the heavens, all-hymned Mother of God, c
 
 *The Canon in the Menaion. And the Triodion by Lord Joseph. And the Biblical Ode is chanted.*
 
-*Ode 4, Tone 2. Heirmos: "Thou hast come from the Virgin":*
+*Ode 4, Tone 2. Irmos: "Thou hast come from the Virgin":*
 Receiving the rays of abstinence, shine forth, O my soul, and flee the darkening of sin, so that the light of forgiveness may shine upon thee through the Holy Spirit.
 
 Ensnaring me with the hook of pleasure, the deceiver took me captive; but O Apostles, who caught the world with the word, deliver me from his malice!
@@ -264,7 +264,7 @@ I will cry aloud unto thee in night and in day when afflicted, and I shall be sa
 === LEAF p127 ===
 *At Matins:*
 
-*Another [canon], by Lord Theodore, Tone 5. Heirmos: "The works of Thy dispensation, O Lord":*[^330]
+*Another [canon], by Lord Theodore, Tone 5. Irmos: "The works of Thy dispensation, O Lord":*[^330]
 Being apostles of the Sun of righteousness, all-radiant luminaries, ye enlighten the earthly world, driving away the gloom of deception.
 
 Being the Spirit-moved lyre of the Savior, O Apostles, ye became known on earth, singing unto us a sweet-sounding hymn, and turning the world unto God.
@@ -278,10 +278,10 @@ A Virgin conceived in her womb, O Lord, and bore Thee, Emmanuel; for Thou didst 
 *Glory to Thee, our God, glory to Thee.*
 O divine and all-honorable apostolic twelve: pray Christ for us, we beseech you, that we may courageously traverse the forty-day course!
 
-*Heirmos:*
+*Irmos:*
 The works of Thy dispensation, O Lord, struck awe into the Prophet Habakkuk; for Thou didst go forth for the salvation of Thy people, Thou didst come to save Thine anointed ones.
 
-*Ode 8, Tone 2. Heirmos: "Unto the tyrant's decree":*
+*Ode 8, Tone 2. Irmos: "Unto the tyrant's decree":*
 Let us fast from every pleasure, disciplining our senses through fasting, and let us drink warmly the drink of compunction, chanting: Bless the Lord, all ye works of the Lord!
 
 Pray that I may be a partaker of the standing at the right hand, O Apostles, when ye sit to judge mankind with Christ, I who am guilty of many sins and of judgment!
@@ -291,7 +291,7 @@ Let us ascend the chariot of divine virtues, having cleansed ourselves by fastin
 *Theotokion:*
 Thou didst remain unconsumed, having borne the Fire of the Godhead, O Virgin; but burn up the passions of the souls of those who faithfully chant unto thee the greeting of the angels, O only mediatrix of joy!
 
-*Another [canon]. Heirmos: "Thy venerable children":*
+*Another [canon]. Irmos: "Thy venerable children":*
 As trumpets of the Spirit, hymning the disciples of Christ, we cry aloud: Bless the Lord, all ye works of the Lord!
 
 As intercessors for the world and expellers of deception, we hymn the disciples of Christ, crying: Bless the Lord, all ye works of the Lord!
@@ -310,10 +310,10 @@ All we men hymn thine ineffable childbearing, crying out piously, O Pure One: Bl
 O Apostles, pray that we may in peace finish the cleansing days, who cry: Bless the Lord, all ye works of the Lord!
 
 *We praise, we bless, and we worship the Lord:*
-*Heirmos:*
+*Irmos:*
 Thy venerable children chanting in the furnace, O Christ, said: Bless the Lord, all ye works of the Lord!
 
-*Ode 9, Tone 2. Heirmos: "The uncontainable God":*[^331]
+*Ode 9, Tone 2. Irmos: "The uncontainable God":*[^331]
 Cast into the deep abyss of pleasures, I call upon the deep of Thy compassion, O Helmsman, save me!
 
 O Fountain of compassion, grant me now compunction and sighing, that I may weep for the measureless seas of my sins!
@@ -323,7 +323,7 @@ By the honorable prayers of Thy disciples, O Jesus, grant me to worship Thy prec
 *Theotokion:*
 Thou who didst heavenize our earthly clay, O All-Immaculate One, by the dwelling of God within thee, deliver all from afflictions!
 
-*Another [canon]. Heirmos: "We magnify, O Christ":*
+*Another [canon]. Irmos: "We magnify, O Christ":*
 Drawing water of immortality prophetically from the Savior's fountains, the Apostles ever give drink unto those who thirst through the traditions of life.
 
 Appearing as princes of the Heavenly King, O Apostles, ye make the whole inhabited earth subject unto honoring, worshipping, and glorifying Him alone as God!
@@ -337,7 +337,7 @@ Thee, O Pure Mother and Virgin, do generations of generations call blessed, for 
 *Glory to Thee, our God, glory to Thee.*
 O choir of Apostles, save those who hymn you, and vouchsafe that in compunction of heart we may pass through all the days of the light-creating fasts!
 
-*Heirmos:*
+*Irmos:*
 We magnify, O Christ, Thy pure and all-immaculate Mother: for she bore Thee supernaturally in the flesh, Who deliverest us from all deception and corruption.
 
 *Photagogicon of the Tone.*

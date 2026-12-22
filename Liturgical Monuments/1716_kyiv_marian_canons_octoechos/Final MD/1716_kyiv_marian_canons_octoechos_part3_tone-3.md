@@ -6,7 +6,7 @@
 
 *Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 3. Heirmos:*
+*Ode 1, Tone 3. Irmos:*
 
 He Who of old by divine nod gathered the waters into one gathering and divided the sea for the people of Israel, this is our God, exceedingly glorified: unto Him alone let us sing, for He has been glorified.
 
@@ -32,7 +32,7 @@ He Who condemned the womb of Eve in sorrows to bring forth children in pain, set
 
 Having fallen into the depth of despair through burdens, we diligently cry unto thee, O Parent of God: O Sovereign Lady, help those submerged by the deeds of crafty transgressions, for after God we have thee as our only hope.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou Who broughtest all things from non-being, being created by the Word and perfected by the Spirit, O Supreme Almighty Ruler: establish me in Thy love!
 
@@ -56,7 +56,7 @@ Let us approach with Gabriel the Archangel, saying unto the Virgin in songs: Rej
 
 Having thee as a wall of salvation, O Most Pure Theotokos, we sinners are saved: despise not, O Sovereign Lady, nor reject our supplications.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Thou hast placed Thy steadfast love toward us, O Lord, for Thou didst deliver Thine Only-Begotten Son unto death for our sake: therefore we cry unto Thee, praising: glory to Thy power, O Lord!
 
@@ -80,7 +80,7 @@ David foretold thee as a marvelous and fertile mountain: for the Only-Begotten S
 
 Being all-good and a fervent protectress unto sinners and the humble, O Parent of God, Most Pure Sovereign Lady: save thy servants from perils, and afflictions, and sins.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 As Isaiah saw figurately God upon an exalted throne, borne aloft by the Angels of glory, he cried aloud: Woe is me, wretched one! For I have foreseen God incarnate, the Never-Setting Light, Who rules over peace.
 
@@ -104,7 +104,7 @@ Calling upon thy spotless beauty, from which Christ clothed Himself in flesh wit
 
 Having conceived of the Holy Spirit the Word consubstantial with the Father, O Virgin, thou didst give birth unto Him in two natures, being perfect God and perfect man: Whose appearance in the flesh we honor with faith.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 The uttermost abyss of sins has encompassed me, and my spirit fails: but stretching forth Thy high arm, O Master, save me, O Helmsman, as Thou didst save Peter!
 
@@ -132,7 +132,7 @@ Put to death the heresy of malice of those who act impiously toward thee, O All-
 
 In the warmth of faith I cry unto thee, O Theotokos, with unworthy lips and a defiled heart: save me who am submerged in sins, have compassion upon me slain by despair: that being saved I may cry unto thee: Rejoice, O Virgin, help of Christians!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 To serve the golden image with Persian honor the three children refused to bow down, singing in the midst of the furnace of fire: O God of our fathers, blessed art Thou!
 
@@ -156,7 +156,7 @@ The fire of my sin creates a flame for me worse than Gehenna: quench this by thy
 
 Honoring the appearance of thy likeness, O Most Pure Theotokos: as the prototype, we all have thee ever as a protectress and favorable covering before God.
 
-[f. 58rA] *Ode 8. Heirmos:*
+[f. 58rA] *Ode 8. Irmos:*
 
 The Babylonian furnace burned not the children, nor did the fire of the Godhead kindle the Spirit: therefore with the children we faithfully cry aloud: Bless the Lord, all ye works of the Lord!
 
@@ -180,9 +180,9 @@ Having preserved an instealed virginity, O Virgin, thou didst truly appear as th
 
 God, immaterial and invisible by nature, simply and ineffably beyond nature is born man of the Holy Virgin: seen as twofold in one hypostasis, in which He is seen in songs.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
-A new and divinely-befitting wonder: for the closed virginal portal the Lord manifestly passes through, naked at His entry, and bearing flesh [f. 58vA] *Heirmos (continued):*
+A new and divinely-befitting wonder: for the closed virginal portal the Lord manifestly passes through, naked at His entry, and bearing flesh [f. 58vA] *Irmos (continued):*
 
 God appeared at His going forth, and the portal remains closed: her unceasingly, as the Mother of God, do we magnify!
 
@@ -214,7 +214,7 @@ After childbirth thou wast revealed incorrupt, O Pure One: for unchangeably dids
 
 *Supplicatory Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 3. Heirmos:*
+*Ode 1, Tone 3. Irmos:*
 
 He Who of old by divine nod gathered the waters into one gathering and divided the sea for the people of Israel, this is our God, exceedingly glorified: unto Him alone let us sing, for He has been glorified.
 
@@ -240,7 +240,7 @@ Foreordained before all ages, O Virgin, Most Pure Purple of the King of Glory, i
 
 Sin working corruption of old in the human race, O Virgin, didst thou dry up as a restless fire, having given birth unto Christ: therefore dry up the torrents of passions of my soul by thy prayers.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou Who broughtest all things from non-being, being created by the Word and perfected by the Spirit, O Supreme Almighty Ruler: establish me in Thy love!
 
@@ -264,7 +264,7 @@ Thou didst become a radiant lampstand of the Never-Setting Light, O Most Pure On
 
 Revive me who am dead in soul from the multitude of evil passions, O Sovereign Lady, who ineffably didst give birth unto Christ the Giver of life.
 
-[f. 60rA] *Ode 4. Heirmos:*
+[f. 60rA] *Ode 4. Irmos:*
 
 Thou hast placed Thy steadfast love toward us, O Lord, for Thou didst deliver Thine Only-Begotten Son unto death for our sake: therefore we cry unto Thee thankfully: glory to Thy power, O Lord!
 
@@ -288,7 +288,7 @@ Knowing thee manifestly as the Golden Jar that carried the Manna of life, the Go
 
 Eve indeed introduced death of old through intemperance; but through thy pure virginity thou hast brought back the true Life: therefore deliver me from the death of sin through thy prayers.
 
-[f. 60vA] *Ode 5. Heirmos:*
+[f. 60vA] *Ode 5. Irmos:*
 
 He Who is invisible appeared upon earth, and He Who is incomprehensible lived voluntarily with men, and rising early unto Thee, we sing Thy praise, O Lover of mankind.
 
@@ -312,7 +312,7 @@ Thou didst become the Heifer of God, [who didst bear] for our sake the divine Bu
 
 Of old I acquired the comely garment of virtues, whereof I stripped myself through my slothfulness; but do thou, O Virgin, now clothe me in brightness by thy prayers.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 The uttermost abyss of sins has surrounded me, and my spirit fails; but stretching forth Thy high arm, O Master, save me, O Helmsman, even as Peter.
 
@@ -344,7 +344,7 @@ Being harmfully engulfed often by the waves of life, I, wretched one, and ever t
 
 Thou didst become the divine Tabernacle of the Word, O only Most Pure Virgin Mother, who in purity didst surpass the Angels: cleanse me, who am defiled above all men by carnal transgressions, with divine waters through thy prayers, granting great mercy, O Pure One.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 Thou Who of old didst bedew the three pious youths in the Chaldean flame, illuminate us also with the radiant fire of Godhead, as we cry: Blessed art Thou, O God of our fathers!
 
@@ -368,7 +368,7 @@ A spiritual paradise didst thou become, O Virgin, which put forth the Tree of li
 
 Deliver [me] from the mire of bodily passions and demonic temptations, O thou who didst give birth unto the Redeemer of mankind, the highest dwelling and consecrated temple of the God of our fathers.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Gathered together in the intolerable fire, standing before [it], the pious youths, unharmed by the flame, sang the divine hymn: Bless the Lord, all ye works, and exalt Him above all unto all ages!
 
@@ -392,7 +392,7 @@ Without corruption, O Pure One, thou didst give birth unto the Wisdom of God, Wh
 
 May my soul and body be bedewed by thy prayers, O Sovereign Lady of the world, and swiftly deliver me from the spears and lightning, the diseases of sins, and the malice of passions: for thou art healing unto all men.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Upon Mount Sinai Moses beheld thee in the bush unburned, having conceived in thy womb the divine Fire; and Daniel beheld thee as the unhewn Mountain; and Isaiah cried: A Rod budded forth from the root of David!
 
@@ -428,7 +428,7 @@ Having given birth unto Christ the Fountain of incorruption, O Virgin, thou dids
 
 *Supplicatory Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 3. Heirmos:*
+*Ode 1, Tone 3. Irmos:*
 
 He Who of old by divine beckoning gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, exceedingly glorified; unto Him alone let us sing, for He has been glorified.
 
@@ -454,7 +454,7 @@ Bending my knees, I, wretched one, ask for thy help, O Most Holy Virgin; do thou
 
 Grant the passionate furrows of my soul to be richly watered with tears, and vouchsafe me, O Sovereign Lady, to bear fruit a hundredfold, and fill my heart with every joy, that I may glorify thee.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou Who didst bring all things from non-existence, which are built by the Word and accomplished by the Spirit, O Almighty Most High, establish me in Thy love.
 
@@ -478,7 +478,7 @@ The tempest of transgressions having now seized me has brought me down into the 
 
 Deliver thy servant from gehenna and every other threat in the hour of judgment, O All-Immaculate One, and make [me] a partaker of the Kingdom of thy Son and God.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Thou hast placed Thy steadfast love toward us, O Lord, for Thou didst deliver Thine Only-Begotten Son unto death for our sake: therefore we cry unto Thee thankfully: glory to Thy power, O Lord!
 
@@ -502,7 +502,7 @@ Be thou an intercession unto thy servant, O Sovereign Lady, we pray, and from th
 
 When the Bridegroom shall come by night to judge the earth: then vouchsafe me, O Most Pure One, to go forth to meet Him with a shining lamp, and to be ready for His coming.
 
-[f. 64vA] *Ode 5. Heirmos:*
+[f. 64vA] *Ode 5. Irmos:*
 
 He Who is invisible appeared upon earth, and He Who is incomprehensible lived voluntarily with men, and rising early unto Thee, we sing Thy praise, O Lover of mankind.
 
@@ -526,7 +526,7 @@ Let me not be rebuked by the fury of thy Son at the time of His Coming, nor chas
 
 Behold my weakness, O Pure One; behold the humiliation of my wretched soul, and the uprising of incorporeal enemies, and deliver me from their harm.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 The uttermost abyss of sins has surrounded me, and my spirit fails; but stretching forth Thy high arm, O Master, save me, O Helmsman, even as Peter.
 
@@ -558,7 +558,7 @@ Grant me a stream of spiritual tears, O Maiden, wherewith I may wash away the mi
 
 O thou who didst carry the Merciful One in thy womb: have compassion upon him that flees beneath thy protection, and asks from his soul for thy divine help, O Sovereign Lady, and vouchsafe him mercy; when we shall stand before all creation, deliver [us], O Pure One, from eternal fire and every condemnation.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 Enduring the molten body [of the idol] made through Persian deceit, the three children bowed not down, singing in the midst of the fire: Blessed art Thou, O God of our fathers!
 
@@ -582,7 +582,7 @@ Grant contrition unto my soul and humility unto my heart, O All-Pure One, that I
 
 As the merciful Mother of God, O Sovereign Lady, vouchsafe mercy also unto thy servants who cry aloud with faith unto thy Son: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Gathered together in the intolerable fire, standing before [it], the pious youths, unharmed by the flame, sang the divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages!
 
@@ -608,7 +608,7 @@ Having fallen asleep unto death, I lie in the tomb of despair; but do thou thyse
 
 Cease not, O Pure One, praying for those who honor thee in compunction, that they may be delivered from the snares of the devil, crying unto thy Son: Bless the Lord, all ye works of the Lord, praise and exalt Him above all unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 In the shadowy writing of the Law we believers perceive a figure: for every male child that opens the womb is holy to God. Therefore the First-born Word, the Son of the Unoriginate Father, first-born from an unwedded Mother, do we magnify.
 
@@ -644,7 +644,7 @@ The end draws near, O my soul; the judgment seat is at the doors; depart from sh
 
 *Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 3. Heirmos:*
+*Ode 1, Tone 3. Irmos:*
 
 He Who of old by divine beckoning gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, exceedingly glorified; unto Him alone let us sing, for He has been glorified.
 
@@ -670,7 +670,7 @@ Tempest-tossed by the tumult and surge of my transgressions, and engulfed contin
 
 For the sake of tenderheartedness, O Mother and Sovereign Lady of all, have mercy upon my wretched soul, and deliver me from eternal fire and from demonic assault, as I now flee beneath thy protection, O Theotokos.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou Who didst bring all things from non-existence, which are built by the Word and accomplished by the Spirit, O Almighty Most High, establish me in Thy love.
 
@@ -694,7 +694,7 @@ With the cries of the Publican, I, wretched one, cry unto thee: cleanse me, O So
 
 Heal the wounds of my soul, and calm the troubled surge of thoughts, O Sovereign Lady, and grant me a peaceful disposition.
 
-[f. 68rA] *Ode 4. Heirmos:*
+[f. 68rA] *Ode 4. Irmos:*
 
 Thou hast placed Thy steadfast love toward us, O Lord, for Thou didst deliver Thine Only-Begotten Son unto death for our sake: therefore we cry unto Thee thankfully: glory to Thy power, O Lord!
 
@@ -718,7 +718,7 @@ Held fast now by many temptations, wretched one, and ever submerged by demonic c
 
 The ignorant night of passions holds me fast, wretched one; but by thy light, O Good One, disperse the clouds of my soul, and guide me unto the light of the commandments of God, O All-Immaculate One.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 As Isaiah figuratively beheld God upon an exalted throne, borne on high by the angels of glory, he cried: Woe is me, wretched one!
 
@@ -744,7 +744,7 @@ Heal my soul which is sick with sins, O Most Pure One, by thy mercies, and vouch
 
 Bereaved of bridal garments, O my Son, is the divine Church, yet clothed in the holy Blood from Thy side; but I, looking upon Thy sufferings upon the Cross, am full of pain: cried the Mother of the Word weeping.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 The uttermost abyss of sins has surrounded me, and my spirit fails; but stretching forth Thy high arm, O Master, save me, O Helmsman, even as Peter.
 
@@ -774,7 +774,7 @@ I have fallen asleep in the death of soul, and lie in the grave of despair: but 
 
 Having acquired the Cross of thy Son as a rod of strength, O Theotokos: thereby we cast down the insolence of the enemy, who ever magnify thee with love.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 Enduring the golden image made through Persian deceit, the three children bowed not down, singing in the midst of the furnace of fire: Blessed art Thou, O God of our fathers!
 
@@ -796,7 +796,7 @@ O thou who didst contain in thy womb the Incomprehensible God: free my mind, whi
 
 The race of men prays unto thee, O Theotokos: have mercy, O Sovereign Lady, upon thy servants who cry aloud with faith unto thy Son: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Gathered together in the intolerable fire, the youths standing for piety, unharmed by the flame, sang the divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages!
 
@@ -820,7 +820,7 @@ Implore Christ, O Theotokos, having borne Him from thy pure womb: to grant me fo
 
 When by the command of God my soul is about to depart from this life, snatch me from the snares of those who hunt after me, O Most Pure One, as I cry unto thee: Bless the Lord, all ye works of the Lord, and praise and exalt Him above all unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 In the shadowy writing of the Law we believers perceive a figure: for every male child that opens the womb is holy to God. Therefore the First-born Word of the Unoriginate Father, the Son first-born of an unwedded Mother, do we magnify.
 
@@ -856,7 +856,7 @@ Thou knowest the weakness of my humble body, the wounds of my soul, the sighing 
 
 *Canon of Supplication to the Most Holy Theotokos.*
 
-*Ode 1, Tone 3. Heirmos:*
+*Ode 1, Tone 3. Irmos:*
 
 He Who of old by divine beckoning gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, exceedingly glorified; unto Him alone let us sing, for He has been glorified.
 
@@ -882,7 +882,7 @@ I bear the barren fig tree [of fruitlessness],[^42] I fear sudden cutting down: 
 
 As an undefiled Temple of the King, cleanse, O Most Pure One, my heart defiled with unseemly passions, by thy mercy: and enrich [it] with chastity and pure living, and with deeds, O Full of the Grace of God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou Who didst bring all things from non-existence, which are built by the Word and accomplished by the Spirit, O Almighty Most High, establish me in Thy love.
 
@@ -906,7 +906,7 @@ The crafty serpent strives daily to tear in pieces my humble soul: but crush, O 
 
 Deliver me, O Theotokos, from every impending calamity and from the sinful storm, thy servant, and guide me unto the haven of salvation by thy prayers.
 
-[f. 72rA] *Ode 4. Heirmos:*
+[f. 72rA] *Ode 4. Irmos:*
 
 Thou hast placed Thy steadfast love toward us, O Lord, for Thou didst deliver Thine Only-Begotten Son unto death for our sake: therefore we cry unto Thee thankfully: glory to Thy power, O Lord!
 
@@ -930,7 +930,7 @@ Quench the fire of passions with streams of tears, and burn up worldly care that
 
 By the wave of temptations and tempests I am wholly submerged through crafty thoughts, and continually dragged down into the depth of despair; I cry unto thee: O Sovereign Lady, save me thy servant!
 
-[f. 72vA] *Ode 5. Heirmos:*
+[f. 72vA] *Ode 5. Irmos:*
 
 As Isaiah figuratively beheld God upon an exalted throne, borne on high by the angels of glory, he cried: Woe is me, wretched one! For I have foreseen God incarnate, the Never-Setting Light, and Lord of peace.
 
@@ -954,7 +954,7 @@ Those who hate me and afflict me exceedingly have multiplied against me, O Pure 
 
 O Virgin, who didst give peace unto the world and salvation unto all, having brought forth Divine Peace: appease the war of passions of my soul and body, O Pure One, through the fear and love of Christ the Savior.
 
-[f. 73rA] *Ode 6. Heirmos:*
+[f. 73rA] *Ode 6. Irmos:*
 
 The uttermost abyss of sins has surrounded me, and my spirit fails; but stretching forth Thy high arm, O Master, save me, O Helmsman, even as Peter.
 
@@ -984,7 +984,7 @@ By the prayers of Thine All-Pure Mother, and of all the Prophets and Martyrs, an
 
 Behold, my life has passed away in great negligence, O Most Pure One, and now I have drawn near unto the time of my departure, and [f. 73vA] I am terrified by my enemies, lest they tear my soul in pieces, O All-Immaculate One, and cast [it] down into the depth of perdition; but have compassion upon thy servant, O Virgin, and deliver me from their affliction.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 As of old Thou didst bedew the three pious youths in the Chaldean flame, with the radiant fire of Godhead illuminate us also, as we cry: Blessed art Thou, O God of our fathers!
 
@@ -1008,7 +1008,7 @@ According to the multitude of the compassions of Thy goodness, overlook the mult
 
 From the burden of passions, and the depth of sorrows, and worldly temptations, draw us, O Blessed and Pure One, unto [f. 74rA] dispassion and joyful gladness, who cry: Thou alone art full of the grace of God!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Having quenched the flame of material fire with the immaterial, the divine youths sang: Bless the Lord, all ye works of the Lord, praise and exalt Him above all unto all ages!
 
@@ -1032,7 +1032,7 @@ The serpent, having crawled up with poison through carnal pleasure, has grievous
 
 O thou who didst bear the King and Savior, the Prince of Peace: implore Him to send peace swiftly unto the world, that in peace we may give glory unto Him.
 
-[f. 74vA] *Ode 9. Heirmos:*
+[f. 74vA] *Ode 9. Irmos:*
 
 Thee, the unburnt bush, and holy Virgin, Mother of the Light, Theotokos, the hope of us all, do we magnify.
 
@@ -1068,7 +1068,7 @@ Daniel the Prophet foresaw thy Childbirth, O Virgin; he foresaw [it] clearly in 
 
 *Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 3. Heirmos:*
+*Ode 1, Tone 3. Irmos:*
 
 He Who of old by divine beckoning gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, exceedingly glorified; unto Him alone let us sing, for He has been glorified.
 
@@ -1094,7 +1094,7 @@ Equal in working unto the Father, thou didst bring forth the Word, Who renewed t
 
 Grant me cleansing of transgressions, O Virgin, by whatsoever divine prayers of thine: for thou hast powerful prayer, O Sovereign Lady; and deliver those who sing thy praise from transgressions, and passions, and sorrows, and tribulations.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou Who didst bring all things from non-existence, which are built by the Word and accomplished by the Spirit, O Almighty Most High, establish me in Thy love.
 
@@ -1118,7 +1118,7 @@ As thou didst hold in thine arms Him Who by His divine beckoning upholds all thi
 
 I implore thy tender mercies, open [them] unto me, O Most Pure Theotokos, and appear unto me as a fervent Helper and salvation in temptations.
 
-[f. 76rA] *Ode 4. Heirmos:*
+[f. 76rA] *Ode 4. Irmos:*
 
 Thou hast placed Thy steadfast love toward us, O Lord, for Thou didst deliver Thine Only-Begotten Son unto death for our sake. Therefore we cry unto Thee thankfully: glory to Thy power, O Lord!
 
@@ -1142,7 +1142,7 @@ Thou didst bring forth beyond word the Word of the Father, releasing men from ev
 
 Consecrated by tabernacles, being wholly full of light, thou ever pourest forth healing unto us from thy palm, gushing fragrant myrrh unto all, O All-Immaculate Bride of God!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 As Isaiah figuratively beheld God upon an exalted throne, borne on high by the angels of glory, he cried: Woe is me, wretched one! [f. 76vA] for I have foreseen God incarnate, the Never-Setting Light, and Lord of peace.
 
@@ -1166,7 +1166,7 @@ Cleanse my mind, O Virgin, and enlighten my soul, and make me a partaker of divi
 
 As thou art the Divine Vine, O Virgin, who didst bud forth the beautiful Cluster that gives unto souls the drink of immortality, O Most Holy Maiden: do thou give me to drink of His sweetness, and take away the drunkenness of pleasures, and save me.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 O Compassionate One Who didst come at the end of the ages, unto me who am about to sink in tempestuous temptations, crying unceasingly: save me, O Savior, even as Thou didst save the Prophet from the beast!
 
@@ -1196,7 +1196,7 @@ No mind can understand or speak, O Pure Virgin, of the strange and most glorious
 
 Thine Unwedded and Pure Mother, O Christ, beholding Thee dead and hanging upon the Tree, weeping as a mother, said: What has the lawless and ungrateful assembly of the Jews rendered unto Thee, which enjoyed Thy many gifts, O my Son? I praise Thy divine condescension.
 
-[f. 77vA] *Ode 7. Heirmos:*
+[f. 77vA] *Ode 7. Irmos:*
 
 The three youths in the furnace, prefiguring the Trinity, trod down the fiery threat, and praising sang: Blessed art Thou, O Lord God of our fathers!
 
@@ -1220,7 +1220,7 @@ Burned by the fire of sin, I have died, and I offer a barren soul, and cry unto 
 
 O strange mystery! O marvelous understanding! How God appeared upon earth as man; as He knows, as He wills, as He is well-pleased, and works even as He wills.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Gathered together in the unstable fire, the youths standing for piety, unharmed by the flame, sang the divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages!
 
@@ -1244,7 +1244,7 @@ Having found me clothed in a beautiful garment, the workers of malice stripped m
 
 Him before Whom every creature trembles, Him didst thou hold in thine arms, O Pure One, Who through tenderheartedness appeared sitting as an Infant: implore Him to save all that cry in faith: We exalt thee, O Most Pure One, unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 In the shadowy writing of the Law we believers perceive a figure: for every male child that opens the womb is holy to God. Therefore the First-born Word of the Unoriginate Father, the Son first-born from an unwedded Mother, do we magnify.
 
@@ -1280,7 +1280,7 @@ Having found thee fair in soul, fair in thoughts, and fair in body, the Most Fai
 
 *Canon to the Most Holy Theotokos.*
 
-*Ode 1, Tone 3. Heirmos:*
+*Ode 1, Tone 3. Irmos:*
 
 He Who of old by divine beckoning gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, exceedingly glorified; unto Him alone let us sing, for He has been glorified.
 
@@ -1306,7 +1306,7 @@ I have stripped myself of the garment of gladness, falling into sorrow and infir
 
 Having acquired thee as a steadfast Protectress, O Bride of God, I flee beneath thy protection, praying: Despise me not, thy servant, weighed down by many passions, infirmities, and sorrows: but heal me by thy prayers, O Mother of God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou Who didst bring all things from non-existence, which are built by the Word and accomplished by the Spirit, O Almighty Most High, establish me in Thy love.
 
@@ -1330,7 +1330,7 @@ The abyss of thy compassions, poured out everywhere, O Sovereign Lady, for the s
 
 Having taken [humanity] from the first-fruits of our nature, O Bride of God, Thy Son and Lord unites those that sing thy praise, through thy prayers.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Thou hast placed Thy steadfast love toward us, O Lord, for Thou didst deliver Thine Only-Begotten Son unto death for our sake. Therefore we cry unto Thee thankfully: glory to Thy power, O Lord!
 
@@ -1354,7 +1354,7 @@ Deliver me who have fallen into grievous passions, and grant me the garment of g
 
 Thou hast been shown forth as another Heaven, O Theotokos, having ineffably shone forth the Sun of righteousness upon earth, O Pure One, through Whom the Ever-Existing Light of divine knowledge has shone upon us.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Unto Thee I rise early, O Creator of all, Who art Peace surpassing every mind: for Thy commandments are light; guide me in them!
 
@@ -1378,7 +1378,7 @@ I have stripped off the garment of health, and have put on a sorrowful robe in s
 
 As the sacred beauty of Martyrs and Apostles, and the protection of the faithful, O Theotokos, we all worthily glorify thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Bring me up from corruption, O Lord my God, Jonah cried, and I cry unto Thee: deliver me, O Savior, from the depth of my many evils, and guide me unto the light of Thy commandments.
 
@@ -1408,7 +1408,7 @@ As the Furrow that sprouted the Divine Ear of Grain, whereby the hearts of the f
 
 Having become flesh from thy womb, unsearchable of eternal nature, yet God became man and remained [God], He Who after childbirth preserved thee as Virgin Mother all-immaculate, even as before childbirth, the only Lord: Him do thou diligently implore to grant us great mercy.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 Thou Who of old didst refresh the three pious youths in the Chaldean flame, with the light-bearing fire of Godhead illumine us also, who cry: Blessed art Thou, O God of our fathers!
 
@@ -1432,7 +1432,7 @@ Having enriched the ends [of the earth] with thy Divine Childbirth by the sweetn
 
 He Who prepared thee as His mystical gate and a marvelous protectress unto those on earth, through thee, O Pure One, has granted unto men a door that leads all up unto eternal life, as King and God of all.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The Babylonian furnace did not burn the youths, nor did the divine fire consume their spirit; therefore with the children we cry in faith: Bless the Lord, all ye works of the Lord!
 
@@ -1456,7 +1456,7 @@ As a vine thou didst put forth the Untilled Cluster, O Pure One, that gushes for
 
 Thou who remained incorrupt after childbirth, O All-Immaculate One: by thy prayers, O Pure One, deliver from corruption thy servants who cry in faith with singleness of soul: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages!
 
-[f. 82rA] *Ode 9. Heirmos:*
+[f. 82rA] *Ode 9. Irmos:*
 
 Moses saw thee in the bush upon Mount Sinai, who didst unburnt conceive the Divine Fire in thy womb; and Daniel saw thee as the Uncut Mountain, [and] the Budded Rod, cried Isaiah, from the root of David.
 

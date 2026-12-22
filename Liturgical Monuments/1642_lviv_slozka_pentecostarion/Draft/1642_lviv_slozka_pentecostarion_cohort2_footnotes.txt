@@ -36,7 +36,7 @@
 
 [^44]: Saint John the Monk (Saint John Damascene, ca. 676–749), author of the Octoechos and the Paschal Canon. His second canon for Lazarus Saturday Matins is chanted to the famous heirmologic model *Crossing the water as on dry land* (*Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋхꙋ̀*).
 
-[^45]: Ode 3 Katavasia: *Tone 8, Heirmos: "O Lord, the Architect of the vault of heaven" (Небе́сному кру́гу верхотво́рче Го́споди)*, a classical heirmos attributed to Saint John of Damascus.
+[^45]: Ode 3 Katavasia: *Tone 8, Irmos: "O Lord, the Architect of the vault of heaven" (Небе́сному кру́гу верхотво́рче Го́споди)*, a classical irmos attributed to Saint John of Damascus.
 
 [^46]: Melodic model (*Podoben*): *Tone 4, Podoben: "Joseph marveled" (Оу҆диви́ся І҆ѡ́сифъ)*. A primary automelon of Tone 4 celebrating the mysteries of Christ's incarnation and resurrection.
 
@@ -44,7 +44,7 @@
 
 [^48]: Habakkuk 3:2 (LXX): 'O Lord, I have heard Thy report, and was afraid; O Lord, I considered Thy works, and was astonished.'
 
-[^49]: Second Canon Ode 4 Heirmos: *Tone 8, Heirmos: "Thou art my strength, O Lord" (Ты моѧ̀ крѣ́пость Го́споди)*, based on the Prayer of Habakkuk (Habakkuk 3:19 LXX).
+[^49]: Second Canon Ode 4 Irmos: *Tone 8, Irmos: "Thou art my strength, O Lord" (Ты моѧ̀ крѣ́пость Го́споди)*, based on the Prayer of Habakkuk (Habakkuk 3:19 LXX).
 
 [^50]: Psalm 42:2 (LXX) [Masoretic 43:2] and Psalm 87:15 (LXX) [Masoretic 88:14]: 'Wherefore hast Thou cast me off? Why go I mourning while the enemy oppresses me?' Combined with Isaiah 26:9.
 
@@ -72,10 +72,10 @@
 
 [^62]: Daniel 3:26–27 (LXX): The prayer and thanksgiving of Azarias and the Hebrew children in the furnace of Babylon.
 
-[^63]: Second Canon Ode 7 Heirmos: *Tone 8, Heirmos: "The Youths that came from Judea" (Ѿ І҆оуде́а доше́дшїи)*, another classic heirmos composed by Saint John Damascene.
+[^63]: Second Canon Ode 7 Irmos: *Tone 8, Irmos: "The Youths that came from Judea" (Ѿ І҆оуде́а доше́дшїи)*, another classic irmos composed by Saint John Damascene.
 
 [^64]: Daniel 3:5–7, 18 (LXX): The refusal of the Three Youths to bow down before Nebuchadnezzar's golden image on the plain of Dura, despite the sound of the sackbut, psaltery, symphony, and all musical instruments.
 
-[^65]: Second Canon Ode 8 Heirmos: *Tone 8, Heirmos: "The King of Heaven, Whom the hosts of angels praise" (Царя́ Небе́снаго, Е҆го́же пою́тъ во́и а҆́нгельстїи)*.
+[^65]: Second Canon Ode 8 Irmos: *Tone 8, Irmos: "The King of Heaven, Whom the hosts of angels praise" (Царя́ Небе́снаго, Е҆го́же пою́тъ во́и а҆́нгельстїи)*.
 
-[^66]: Liturgical rubric: *Честнѣйшую не поемъ* ('More honorable than the Cherubim is not sung'). On Lazarus Saturday, the Canticle of the Theotokos (the Magnificat) is omitted at Ode 9, and the ninth ode of the feast is sung immediately with its festal heirmoi and troparia, an honor reserved for Dominical and major feasts in the Byzantine and Ruthenian rite.
+[^66]: Liturgical rubric: *Честнѣйшую не поемъ* ('More honorable than the Cherubim is not sung'). On Lazarus Saturday, the Canticle of the Theotokos (the Magnificat) is omitted at Ode 9, and the ninth ode of the feast is sung immediately with its festal irmoi and troparia, an honor reserved for Dominical and major feasts in the Byzantine and Ruthenian rite.

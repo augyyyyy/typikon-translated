@@ -90,7 +90,7 @@ Having taken on my entire form, the Creator and God clothed Himself, desiring to
 
 *Canon to the Most Holy Theotokos.*
 
-*Tone 5. Ode 1. Heirmos:* Horse and rider into the Red Sea, He that shatters battles with a high arm, Christ did shake off; and Israel He saved, as they sang a song of victory.
+*Tone 5. Ode 1. Irmos:* Horse and rider into the Red Sea, He that shatters battles with a high arm, Christ did shake off; and Israel He saved, as they sang a song of victory.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 
@@ -105,7 +105,7 @@ Having taken on my entire form, the Creator and God clothed Himself, desiring to
 
 *Both now... Troparion 4:* Making haste quickly and interceding fervently, O most holy Virgin, having compassion deliver us who are sorely possessed by cruel circumstances, and set us free from sorrow.
 
-*Ode 3. Heirmos:* Thou who by Thy command didst establish the earth upon nothing, and didst suspend its weight hanging uncontained, establish Thy Church upon the immovable rock of Thy commandments, O Christ, the only Good One and Lover of mankind.
+*Ode 3. Irmos:* Thou who by Thy command didst establish the earth upon nothing, and didst suspend its weight hanging uncontained, establish Thy Church upon the immovable rock of Thy commandments, O Christ, the only Good One and Lover of mankind.
 
 *Troparion 1:* Having illuminated the dark cloud of my heart by the wakeful, divine prayer of thy light, O Mother of God, show me to be a son of the day enlightened by virtues, O guide of light for our souls.
 
@@ -115,7 +115,7 @@ Having taken on my entire form, the Creator and God clothed Himself, desiring to
 
 *Both now... Troparion 4:* How is He who holds the ends of the whole earth in His hand embraced by maternal arms? and He is nourished with milk from the breasts, who satisfies every living thing with goodwill, and He who is rich in outpouring becomes poor by being incarnate.
 
-*Ode 4. Heirmos:* Having understood Thy divine emptying, Habakkuk farsightedly cried out unto Thee with trembling, O Christ: For the salvation of Thy people, to save Thine anointed ones art Thou come.
+*Ode 4. Irmos:* Having understood Thy divine emptying, Habakkuk farsightedly cried out unto Thee with trembling, O Christ: For the salvation of Thy people, to save Thine anointed ones art Thou come.
 
 *Troparion 1:* Knowing thee as our only Mediatress unto God, who looses the debts of sins...
 
@@ -128,7 +128,7 @@ Having taken on my entire form, the Creator and God clothed Himself, desiring to
 
 *Both now... Troparion 4:* Having acquired thee, O Mother of God, as sweet consolation in afflictions, help in perils, and protectress in misfortunes, we are delivered from every oppression.
 
-*Ode 5. Heirmos:* O Thou that coverest Thyself with light as with a garment, I awake early unto Thee and cry to Thee: Enlighten my darkened soul, O Christ, as the only Compassionate One.
+*Ode 5. Irmos:* O Thou that coverest Thyself with light as with a garment, I awake early unto Thee and cry to Thee: Enlighten my darkened soul, O Christ, as the only Compassionate One.
 
 *Troparion 1:* Having in time brought forth in circumscribed flesh Him who is truly uncircumscribed by nature, the First Principle: pray Him unceasingly for thy servants.
 
@@ -138,7 +138,7 @@ Having taken on my entire form, the Creator and God clothed Himself, desiring to
 
 *Both now... Troparion 4:* O thou who barest the live Coal whom Isaiah beheld, burn up for me the matter of sins, O All-immaculate One, and enlighten me, I pray.
 
-*Ode 6. Heirmos:* Raging with a soul-corrupting tempest, O Master Christ, tame the sea of passions, and bring me up from corruption, as Thou art compassionate.
+*Ode 6. Irmos:* Raging with a soul-corrupting tempest, O Master Christ, tame the sea of passions, and bring me up from corruption, as Thou art compassionate.
 
 *Troparion 1:* Having raised us up who were slain by the passions of sin, make us alive by thy prayers, O Lady, as having given birth unto the Destroyer of corruption.
 
@@ -155,7 +155,7 @@ Having taken on my entire form, the Creator and God clothed Himself, desiring to
 
 *Sessional Hymn, Tone 5:* By the Cross of thy Son, O woman full of God's grace, all idol deception was abolished, and demonic might was trampled down. Therefore as is due, we the faithful ever hymn and bless thee, and confessing thee truly as Theotokos, we magnify thee.
 
-*Ode 7. Heirmos:* The supremely exalted Lord of the fathers quenched the flame and bedewed the youths, who sang in unison: Blessed art Thou, O God.
+*Ode 7. Irmos:* The supremely exalted Lord of the fathers quenched the flame and bedewed the youths, who sang in unison: Blessed art Thou, O God.
 
 *Troparion 1:* Receive the petitions of thy faithful servants, O Lady, taking away perils and saving from sorrows those who sing in faith: Blessed art Thou, O God.
 
@@ -165,7 +165,7 @@ Having taken on my entire form, the Creator and God clothed Himself, desiring to
 
 *Both now... Troparion 4:* Behold the lowliness of thy servant, O Lady, and set me free from the eternal fire, as I unceasingly sing: Blessed art Thou, O God.
 
-*Ode 8. Heirmos:* Unto Thee, the Almighty Creator, the youths in the furnace, weaving a universal choir, sang: All ye works, sing the Lord, and supremely exalt Him unto all ages.
+*Ode 8. Irmos:* Unto Thee, the Almighty Creator, the youths in the furnace, weaving a universal choir, sang: All ye works, sing the Lord, and supremely exalt Him unto all ages.
 
 *Troparion 1:* Weaving praise unto thee, O Virgin, with words and thoughts together, we the faithful cry aloud: Sing the Lord, and supremely exalt Him unto the ages.
 
@@ -176,7 +176,7 @@ Having taken on my entire form, the Creator and God clothed Himself, desiring to
 *Both now... Troparion 4:* Receive a song from humble lips, O all-hymned Virgin, of those who cry aloud unto thee: Rejoice, medicine of those sick in body, and salvation of despairing souls.
 
 === LEAF p568 ===
-*Ode 9. Heirmos:* Rejoice, O Isaiah, a Virgin had in womb and bare a Son, Emmanuel, both God and man, Orient is His name; whom magnifying, we call the Virgin blessed.
+*Ode 9. Irmos:* Rejoice, O Isaiah, a Virgin had in womb and bare a Son, Emmanuel, both God and man, Orient is His name; whom magnifying, we call the Virgin blessed.
 
 *Troparion 1:* Unto thee we pour out our prayer that comes from affliction: have mercy on us sinners, that we may not be put to shame in the day of temptation, who call upon thee the all-merciful Theotokos.
 
@@ -233,7 +233,7 @@ Having taken on my entire form, the Creator and God clothed Himself, desiring to
 
 *The work of Joseph.*
 
-*Tone 5. Ode 1. Heirmos:* Horse and rider into the Red Sea, He that shatters battles with a high arm, Christ did shake off; and Israel He saved, as they sang a song of victory.
+*Tone 5. Ode 1. Irmos:* Horse and rider into the Red Sea, He that shatters battles with a high arm, Christ did shake off; and Israel He saved, as they sang a song of victory.
 
 *Refrain: Glory to Thee, O Lord, to Thy Cross and Crucifixion.*
 
@@ -252,7 +252,7 @@ Having taken on my entire form, the Creator and God clothed Himself, desiring to
 
 *(Whose acrostic is: A fifth song is now sung unto the Virgin.)*
 
-*Tone 5. The same Heirmos:*
+*Tone 5. The same Irmos:*
 
 *Troparion 1:* O Door of divine glory, who didst open the doors of Paradise, open unto me also the doors of repentance, I pray, and enlighten my mind to sing of thee, O thou full of God's grace.
 
@@ -262,4 +262,4 @@ Having taken on my entire form, the Creator and God clothed Himself, desiring to
 
 *Troparion 4:* As the heavenly rain upon the fleece, having descended upon thee, hast thou brought forth, O All-pure One; therefore dry up the torrential downpours of my passions, I pray thee, O Mother Virgin.
 
-*Ode 3. Heirmos:* Thou who by Thy command didst establish the earth upon nothing, and didst suspend its weight hanging uncontained, establish Thy Church upon the immovable rock of Thy commandments, O Christ, the only Good One and Lover of mankind.
+*Ode 3. Irmos:* Thou who by Thy command didst establish the earth upon nothing, and didst suspend its weight hanging uncontained, establish Thy Church upon the immovable rock of Thy commandments, O Christ, the only Good One and Lover of mankind.

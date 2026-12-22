@@ -2,7 +2,7 @@
 *Sessional Hymn (continued):*
 ...unfading crown of incorruption; therefore by thy supplications save us from perils.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Thou Who didst save Thy children of Abraham in the fire, and didst slay the Chaldeans whom justice righteously ensnared: O all-hymned Lord God of our fathers, blessed art Thou!*
 
 *Troparion:*
@@ -17,7 +17,7 @@ Giving wings to thy mind unto the blessed hope kept for the faithful, thou didst
 *Theotokion:*
 The sayings of the prophets, O Virgin, and the ancient types clearly prefigure thy pure childbearing, O Mother of God, which we hymn as we cry: O God of our fathers, blessed art Thou!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Stretching forth his hands, Daniel shut the lions' open jaws in the pit; and girded with virtue, the children, lovers of piety, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord!*
 
 *Troparion:*
@@ -39,7 +39,7 @@ A marvelous mystery truly beneath the sun hast thou alone shown forth: for thou,
 *Theotokion (continued):*
 ...unto Whom we cry: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Eve indeed, through the disease of disobedience, brought in the curse; but thou, O Virgin Birthgiver of God, by the budding of the fruit of thy womb, didst blossom forth blessing unto the world. Therefore we all magnify thee.*
 
 *Troparion:*
@@ -73,8 +73,8 @@ I call thee blessed, O all-pure one, who hast snatched men from the depth of evi
 *Staurotheotokion:*
 When the Ewe-lamb and Thy Mother beheld Thee nailed upon the Cross, O Lord, she marveled and cried out: What is this sight, O beloved Son? Hath the unfaithful, lawless assembly repaid Thee with this, having enjoyed Thy many marvels? But glory to Thine ineffable condescension, O Master!
 
-*Canon of the Feast with the Heirmos to 6, and of the Cross to 6. Tone 4.*[^55]  
-*Ode 1. Heirmos:*
+*Canon of the Feast with the Irmos to 6, and of the Cross to 6. Tone 4.*[^55]  
+*Ode 1. Irmos:*
 *The chariots of Pharaoh and his power He plunged into the sea, He Who is mighty in battle: let us sing a new song, for He hath been glorified!*
 
 *Troparion:*
@@ -89,7 +89,7 @@ As in Eden Thou didst plant the tree of life, O Christ, so the victorious sceptr
 *Theotokion:*
 Thee whom the prophetic choir foresaw as the heavenly gate and the unburnt bush, O Virgin pure Mother, we have known as having given birth unto God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *The bow of the mighty hath grown weak, and the feeble have girded themselves with power: therefore my heart hath been established in the Lord.*
 
 *Troparion:*
@@ -107,7 +107,7 @@ Having shown forth the divine image of the Cross in heaven, to guide those upon 
 
 
 === LEAF p54 === (Fol. 27v)
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I heard Thy report, O Lord, that Thou didst appear upon earth, and I glorified Thy power.*
 
 *Troparion:*
@@ -122,7 +122,7 @@ Thou didst establish the Christian faith by Thine immaterial light, delineating 
 *Theotokion:*
 O pure Mother, blessed Mistress, by thy supplications make God, Whom thou didst bear, propitious unto us.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou Who didst cause the light to shine, and didst enlighten the morning, and show forth the day: Glory to Thee, glory to Thee, O Jesus, Son of God!*
 
 *Troparion:*
@@ -137,7 +137,7 @@ In the never-setting light, the exalted Light, in the Father shall we behold The
 *Theotokion:*
 Pains of motherhood thou didst not know, O Maiden, having supernaturally conceived God, and given birth in the flesh; therefore we all worthily glorify thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *When I was in affliction, I cried unto the Lord, and the God of my salvation heard me.*
 
 *Troparion:*
@@ -159,7 +159,7 @@ This awesome sign of the great God the great Constantine beheld, having heard...
 *Ikos (continued):*
 ...Jesus speaking within it, Who had spoken of old unto the faithful autocrat of Christians, that even unto the Second Coming He would preserve his city as His inheritance, and it shall abide even unto the consummation, holding the primacy over all cities; and its wall shall be the Cross, a weapon of peace, an invincible victory.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Thou Who didst save Thy children of Abraham in the fire, and didst slay the Chaldeans whom justice righteously ensnared: O all-hymned Lord God of our fathers, blessed art Thou!*
 
 *Troparion:*
@@ -174,7 +174,7 @@ From Light and in Light shining forth as the co-everlasting Light, by Thy most p
 *Theotokion:*
 Having ineffably and supernaturally received in her womb the immutable God, Who through mercy came unto men, let us piously hymn her as the Mother of our God unto ages.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Him Who appeared in the image of an angel in the fiery furnace unto the hymn-singers, Christ God: praise Him, ye children; bless Him, ye priests; highly exalt Him, ye peoples, unto all ages!*
 
 *Troparion:*
@@ -189,11 +189,11 @@ Glorifying the One of the Trinity, Who enlightens the universe with the radiance
 *Theotokion:*
 Her who ineffably and without seed conceived and gave birth unto the Joy of the universe, Christ God: praise Him, ye children; bless Him, ye priests; highly exalt Him, ye peoples, unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *A stone cut without hands from an uncut mountain, O Virgin, the cornerstone...*
 
 === LEAF p56 === (Fol. 28v)
-*Ode 9. Heirmos (continued):*
+*Ode 9. Irmos (continued):*
 *...was cut off, Christ, Who joined together divided natures; therefore rejoicing, we magnify thee, O Birthgiver of God.*
 
 *Troparion:*

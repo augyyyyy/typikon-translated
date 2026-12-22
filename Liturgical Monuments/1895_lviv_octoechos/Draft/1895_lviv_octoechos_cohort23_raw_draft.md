@@ -78,7 +78,7 @@ When the lawless people lifted Thee up upon the Tree, O Savior, the Life of all,
 
 *On Thursday at Compline.*
 *Supplicatory Canon to the Most Holy Theotokos.*
-*Tone 2. Ode 1. Heirmos:* Of old the transcendent power laid low the entire host of Pharaoh in the deep; and the Word incarnate hath abolished all-wicked sin, the most glorious Lord: for He is gloriously glorified.
+*Tone 2. Ode 1. Irmos:* Of old the transcendent power laid low the entire host of Pharaoh in the deep; and the Word incarnate hath abolished all-wicked sin, the most glorious Lord: for He is gloriously glorified.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
 *Troparion 1:* As beautiful, as all-comely, as spotless among wo-...
@@ -96,7 +96,7 @@ When the lawless people lifted Thee up upon the Tree, O Savior, the Life of all,
 *Both now...*
 *Troparion 4:* Slain by the plant of knowledge, by the Tree of Life, O Pure One, we were called unto eternal life through Christ God, Who blossomed forth beyond understanding from thee, O Theotokos. Entreat Him with boldness that our souls may be saved.
 
-*Ode 3. Heirmos:* The desert hath blossomed as a lily, O Lord, the barren Church of the nations by Thy coming, wherein my heart is established.
+*Ode 3. Irmos:* The desert hath blossomed as a lily, O Lord, the barren Church of the nations by Thy coming, wherein my heart is established.
 
 *Troparion 1:* Having come forth from thy womb, O Most Pure One, the Creator clothed Himself in me, a man, granting a garment of incorruption unto him that was stripped naked by many evil deeds.
 
@@ -108,7 +108,7 @@ When the lawless people lifted Thee up upon the Tree, O Savior, the Life of all,
 *Both now...*
 *Troparion 4:* As the Mother having boldness toward thy Son, O Sovereign Lady, ask help for the afflicted people, and cast down the haughtiness of the lawless.
 
-*Ode 4. Heirmos:* Thou didst come from the Virgin, not an ambassador, nor an angel, but Thyself, O Lord, incarnate, and didst save me, the whole man; therefore I cry unto Thee: Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Thou didst come from the Virgin, not an ambassador, nor an angel, but Thyself, O Lord, incarnate, and didst save me, the whole man; therefore I cry unto Thee: Glory to Thy power, O Lord!
 
 *Troparion 1:* Rain down upon me a drop of compunction, O Sovereign Lady, taking away all the burning heat of my heart, and my sorrow, and driving away harmful assaults.
 
@@ -125,7 +125,7 @@ When the lawless people lifted Thee up upon the Tree, O Savior, the Life of all,
 *Both now...*
 *Troparion 4:* Christ, the Father's Radiance, shone forth from thy womb, O Unwedded Maiden, and being crucified enlightened the universe, and destroyed the demonic darkness.
 
-*Ode 5. Heirmos:* Thou wast a Mediator between God and men, O Christ God; for through Thee, O Master, we have access from the night of ignorance unto Thy Father, the Source of Light.
+*Ode 5. Irmos:* Thou wast a Mediator between God and men, O Christ God; for through Thee, O Master, we have access from the night of ignorance unto Thy Father, the Source of Light.
 
 *Troparion 1:* Having given birth unto the Way of life, O Most Pure One, direct me now into the right path, who have been foolishly cast down into pathlessness and onto the shore of grievous falls.
 
@@ -137,7 +137,7 @@ When the lawless people lifted Thee up upon the Tree, O Savior, the Life of all,
 *Both now...*
 *Troparion 4:* Behold, in thy womb, O Most Pure Theotokos, thou didst hold Christ God beyond word, even as Isaiah proclaimed, and beyond nature didst bear Him, O Parent of God.
 
-*Ode 6. Heirmos:* Wallowing in the abyss of sin, I invoke the unfathomable abyss of Thy compassion: from corruption, O God, bring me up.
+*Ode 6. Irmos:* Wallowing in the abyss of sin, I invoke the unfathomable abyss of Thy compassion: from corruption, O God, bring me up.
 
 *Troparion 1:* Show me not forth as a joy unto demons at the future judgment seat, O Sovereign Lady! But looking favorably upon me, entreat the Judge and thy Son.
 
@@ -158,7 +158,7 @@ When the lawless people lifted Thee up upon the Tree, O Savior, the Life of all,
 *Tone 2, Podoben: "Being the wellspring of loving-kindness" (Милосе́рдїа сꙋ́щи):*
 The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the Tree, weeping bitterly, said: O my Son, what is this strange mystery? Thou Who bestowest eternal life upon all, how of Thine own will dost Thou die upon the Cross an ignominious death?
 
-*Ode 7. Heirmos:* The godless decree of the lawless tyrant raised a high flame; but Christ spread out spiritual dew upon the pious children, He Who is blessed and supremely glorified.
+*Ode 7. Irmos:* The godless decree of the lawless tyrant raised a high flame; but Christ spread out spiritual dew upon the pious children, He Who is blessed and supremely glorified.
 
 *Troparion 1:* Being my strength, and song, and salvation, and firm protection, and an unconquerable wall, O Sovereign Lady: conquer the demons that war against me, who ever seek to put me to death.
 
@@ -170,7 +170,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 *Both now...*
 *Troparion 4:* A most pure conception and incorrupt childbearing thou alone didst manifest, remaining a Virgin; for thou didst conceive Christ, O Pure One, God over all, become man for the salvation and deliverance of the faithful.
 
-*Ode 8. Heirmos:* The fiery furnace of old in Babylon divided its operation at the command of God, consuming the Chaldeans, but bedewing the faithful as they sang: Bless the Lord, all ye works of the Lord!
+*Ode 8. Irmos:* The fiery furnace of old in Babylon divided its operation at the command of God, consuming the Chaldeans, but bedewing the faithful as they sang: Bless the Lord, all ye works of the Lord!
 
 *Troparion 1:* Emulate the good, having departed from evil through care for divine deeds, O my soul, having the Parent of God praying for thee, and possessing her who is an unashamed protectress of all, as merciful and loving of goodness.
 
@@ -187,7 +187,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 *Both now...*
 *Troparion 4:* From thee, O Parent of God, the true Sun of Righteousness hath appeared unto us, enlightening all things with the beams of the Godhead: the Most High incarnate, Whom we hymn in song.
 
-*Ode 9. Heirmos:* The Son of the Unoriginate Begetter, God and Lord, incarnate of the Virgin hath appeared unto us, to enlighten them that are in darkness, and to gather the scattered; therefore do we magnify the all-hymned Theotokos.
+*Ode 9. Irmos:* The Son of the Unoriginate Begetter, God and Lord, incarnate of the Virgin hath appeared unto us, to enlighten them that are in darkness, and to gather the scattered; therefore do we magnify the all-hymned Theotokos.
 
 *Troparion 1:* Having tasted from the tree the food mingled with death, Adam found bitterness; but Thy Son, O Most Pure One, nailed upon the Tree, poured forth the sweetness of immortality: therefore do we praise thee.
 
@@ -243,7 +243,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 *Canon to the Precious and Life-Giving Cross.*
 *(Whose acrostic is: When the Cross was planted, demonic delusion fell.)*
 *A composition of Joseph.*
-*Tone 2. Ode 1. Heirmos:* Having traversed an untrodden, unaccustomed, unwetted sea path, the chosen Israel cried aloud: Let us sing unto the Lord, for He is gloriously glorified!
+*Tone 2. Ode 1. Irmos:* Having traversed an untrodden, unaccustomed, unwetted sea path, the chosen Israel cried aloud: Let us sing unto the Lord, for He is gloriously glorified!
 
 *Troparion 1:* Thou didst accept crucifixion, and wast ignominiously nailed with nails, O Word, desiring to bestow honor upon all men who glorify Thy voluntary sufferings.
 
@@ -256,7 +256,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 *Theotokion [Stavrotheotokion]:* The word of the honorable Prophet is fulfilled: for a sword pierced thy heart, O Sovereign Lady, when thou didst behold thy Son nailed upon the Cross.
 
 *Another Canon, to the Most Holy Theotokos.*
-*Tone 2. Ode 1. Heirmos:* Come, ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He led forth from the bondage of Egypt: for He is gloriously glorified.
+*Tone 2. Ode 1. Irmos:* Come, ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He led forth from the bondage of Egypt: for He is gloriously glorified.
 
 *Troparion 1:* Having given birth unto the Fountain of dispassion, O Maiden, heal me who am wounded by passions, and snatch me from eternal fire, O sole Rejoiced of God.
 
@@ -271,7 +271,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 
 *Troparion 4:* Thou art my fervent mercy-seat, O Sovereign Lady; unto thee do I run and am saved, and I obtain spiritual salvation: for thou canst save all, as being the Mother of God.
 
-*Ode 3. Heirmos:* Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies; for my spirit rejoiced to sing: There is none holy as our God, and none righteous save Thee, O Lord!
+*Ode 3. Irmos:* Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies; for my spirit rejoiced to sing: There is none holy as our God, and none righteous save Thee, O Lord!
 
 *Troparion 1:* The incorrupt Cluster hanging upon the Tree dripped divine sweetness gladdening the hearts of men, destroying the drunkenness of malice: Jesus, the Redeemer of our souls.
 
@@ -283,7 +283,7 @@ The Virgin and Thy Mother, O Christ, beholding Thee stretched out dead upon the 
 
 *Theotokion [Stavrotheotokion]:* The ranks of the bodiless honor thee; for thou didst bear the Master of all in the flesh, Who through the Tree loosed all them that were bound, O Maiden, Bride of God, and bound the faithful unto His love.
 
-*Another [Canon], the Heirmos the same.*
+*Another [Canon], the Irmos the same.*
 *Troparion 1:* Thou didst bear the Unoriginate King, Who received flesh from thee, O Virgin Mother: Him therefore entreat as the Lover of mankind, to save thy servant from every affliction and from future condemnation.
 
 *Troparion 2:* Dispel the perplexity of my heart, heal my wounds, and drive away festering sores by thy divine power; and grant unto me a stream of compunction, O thou that didst bear the Ever-Living Fountain.

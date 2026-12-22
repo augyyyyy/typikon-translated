@@ -1,7 +1,7 @@
 === LEAF p121 ===
 ...the pure Mother, truly the Birthgiver of God, as the hope of our souls.
 
-*Ode 8. Heirmos:* While the instruments of impiety sounded another song, the God-proclaimed harps of piety sang: Bless the works of the Lord, Christ unto the ages!
+*Ode 8. Irmos:* While the instruments of impiety sounded another song, the God-proclaimed harps of piety sang: Bless the works of the Lord, Christ unto the ages!
 
 *Troparion:* Emulating the heavenly ranks, equal to the angels, in all-night standings during vigils they sang: Bless all the works of the Lord, Christ unto the ages!
 
@@ -11,7 +11,7 @@
 
 *Triadicon:* Let those who blaspheme Thee as being in two hypostases, the Indivisible One, be put to shame, as honoring a quaternity; for we worship Thee, the One of the divine Trinity.[^299]
 
-*Ode 9. Heirmos:* At this the heaven was appalled, and the ends of the earth were amazed, that God appeared in the flesh unto men, and thy womb became more spacious than the heavens. Therefore the ranks of angels and of men magnify thee, O Birthgiver of God.
+*Ode 9. Irmos:* At this the heaven was appalled, and the ends of the earth were amazed, that God appeared in the flesh unto men, and thy womb became more spacious than the heavens. Therefore the ranks of angels and of men magnify thee, O Birthgiver of God.
 
 *Troparion:* Variously the hermits stripped themselves, and having overcome the wiles of the ruler of this world, manfully crushed the barbarian malice like sufferers, having endured their assaults. Therefore also they received double crowns from the righteous Arbiter of the contest.
 
@@ -41,7 +41,7 @@ Guileless, chaste, merciful, and a lover of the brethren, humble-minded and meek
 *Stavrotheotokion:* Beholding Christ, the Lover of mankind, crucified, and His side pierced with a spear, the all-pure one wept and cried aloud: What is this, O my Son? What have the ungrateful people rendered unto Thee for the good things Thou didst do for them? And dost Thou hasten to leave me childless, O most beloved One? I marvel, O compassionate One, at Thy voluntary crucifixion!
 
 *Canon of Ignatius, Tone 2.*
-*Ode 1. Heirmos:* Come, O ye peoples...
+*Ode 1. Irmos:* Come, O ye peoples...
 
 === LEAF p123 ===
 ...Come, O ye peoples, let us sing a song unto Christ God, Who divided the sea, and guided the people whom He brought out of the bondage of Egypt, for He hath been glorified.
@@ -54,7 +54,7 @@ Guileless, chaste, merciful, and a lover of the brethren, humble-minded and meek
 
 *Theotokion:* Alone thou didst bear, O Maiden, God Who is uncontainable by all, Who for His goodness became contained in thee: Whom do thou beseech to save those who hymn thee.
 
-*Ode 3. Heirmos:* Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who hymn Thee.
+*Ode 3. Irmos:* Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who hymn Thee.
 
 *Troparion:* Fair was thy life, thy speech seasoned with the salt of love, O divinely-wise one, thy heart full of tender compunction: for this cause we bless thee in faith.
 
@@ -73,7 +73,7 @@ Guileless, chaste, merciful, and a lover of the brethren, humble-minded and meek
 === LEAF p124 ===
 ...O Word of God, weeping maternally she said: What is this new and strange wonder, O my Son? How dost Thou, the Life of all, taste of death? Willing to give life unto the dead, as Thou art compassionate!
 
-*Ode 4. Heirmos:* I heard, O Lord, the report of Thy dispensation, and I glorified Thee, O only Lover of mankind.
+*Ode 4. Irmos:* I heard, O Lord, the report of Thy dispensation, and I glorified Thee, O only Lover of mankind.
 
 *Troparion:* By all-night supplications having put to death the pleasures of the flesh, thou wast revealed as a heavenly lamp of dispassion, O venerable one.
 
@@ -83,7 +83,7 @@ Guileless, chaste, merciful, and a lover of the brethren, humble-minded and meek
 
 *Theotokion:* O unwedded Sovereign Lady, who didst conceive God in thy womb, deliver all from perils and sorrows.
 
-*Ode 5. Heirmos:* O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for we know no other God besides Thee.
+*Ode 5. Irmos:* O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for we know no other God besides Thee.
 
 *Troparion:* Truly, O venerable one, thou didst supernaturally abhor desire for glory that is exalted among men, O father; and thou becamest a lamp shining with the splendor of humility.
 
@@ -93,7 +93,7 @@ Guileless, chaste, merciful, and a lover of the brethren, humble-minded and meek
 
 *Theotokion:* O all-pure one, who didst ineffably give birth unto Him Who in the flesh was wounded upon the Cross, as thou art compassionate, heal my heart wounded by the assaults of the crafty one.
 
-*Ode 6. Heirmos:* Whirling about in the abyss of sin, I call upon the unfathomable abyss of Thy lovingkindness: Lead me up from corruption, O God!
+*Ode 6. Irmos:* Whirling about in the abyss of sin, I call upon the unfathomable abyss of Thy lovingkindness: Lead me up from corruption, O God!
 
 *Troparion:* The streams of thy tears, O venerable one, dried up the sea of cruel passions, and obtained consolation in the world beyond for thy precious soul.
 
@@ -106,7 +106,7 @@ Guileless, chaste, merciful, and a lover of the brethren, humble-minded and meek
 === LEAF p125 ===
 ...He Who made all things by His will, having willed, dwelt in an unwedded womb: honoring with incorruption those who were diseased with corruption, as He is merciful.
 
-*Ode 7. Heirmos:* When the golden image was worshiped on the plain of Dura, Thy three youths disregarded the godless decree; cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers!
+*Ode 7. Irmos:* When the golden image was worshiped on the plain of Dura, Thy three youths disregarded the godless decree; cast into the midst of the fire, bedewed they sang: Blessed art Thou, O God of our fathers!
 
 *Troparion:* Many persecutions and unremitting trials didst thou endure, conquering the iconoclasts and shining with Orthodoxy, enlightening all who behold thee, and crying, O James: Blessed art Thou, O God of our fathers!
 
@@ -116,7 +116,7 @@ Guileless, chaste, merciful, and a lover of the brethren, humble-minded and meek
 
 *Theotokion:* O glorious, unwedded, pure, and blessed one, the correction of the falling, the deliverance of those who sin: save me, a prodigal, save me as I cry unto thy Son: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:* Unto Him Who descended into the fiery furnace to the Hebrew youths, and changed the flame into dew, sing unto God as the Lord, O all ye works, and exalt Him unto all the ages!
+*Ode 8. Irmos:* Unto Him Who descended into the fiery furnace to the Hebrew youths, and changed the flame into dew, sing unto God as the Lord, O all ye works, and exalt Him unto all the ages!
 
 *Troparion:* Thy most pure mind, enlightened with divine purity, wisely turned away from demonic darkness, the gloom of the passions, O venerable one, crying: Sing, all ye works of the Lord, and exalt Him unto all the ages!
 
@@ -129,7 +129,7 @@ Guileless, chaste, merciful, and a lover of the brethren, humble-minded and meek
 === LEAF p126 ===
 ...give drink, O Virgin Birthgiver of God, unto my soul melted by the flame of sin: that I may glorify thee unto all the ages.
 
-*Ode 9. Heirmos:* God the Word from God, Who by ineffable wisdom came to renew Adam who had fallen grievously into corruption through eating, and for our sake was ineffably incarnate of the Holy Virgin, let us the faithful magnify with songs in one accord.
+*Ode 9. Irmos:* God the Word from God, Who by ineffable wisdom came to renew Adam who had fallen grievously into corruption through eating, and for our sake was ineffably incarnate of the Holy Virgin, let us the faithful magnify with songs in one accord.
 
 *Troparion:* After many labors and countless afflictions, after toils and sorrows truly, thou didst rest in the haven, bearing the heavenly wealth of divine virtues, O most sacred father, embellishment of venerable ascetics.
 
@@ -159,7 +159,7 @@ Adorned with the vesture of the priesthood, thou didst serve God like an angel, 
 *Stavrotheotokion, the same Podoben (Подо́бенъ то́йже):* Weep not for Me, O Mother, beholding hanging upon the Tree Thy Son and God, Who uncontainably hung the earth upon the waters and created the whole creation; for I shall arise and be glorified, and I shall crush the realms of Hades by My might, and shall destroy his power, and as I am compassionate I shall deliver the prisoners from his malice, and as the Lover of mankind I shall bring them unto My Father.
 
 *Canon, whose acrostic is: I praise thy pains, O great martyr. By Joseph.*
-*Tone 6. Ode 1. Heirmos:* Traversing the deep on foot as on dry land, Israel, seeing Pharaoh the pursuer drowned, cried aloud: Let us sing a song of victory unto God!
+*Tone 6. Ode 1. Irmos:* Traversing the deep on foot as on dry land, Israel, seeing Pharaoh the pursuer drowned, cried aloud: Let us sing a song of victory unto God!
 
 *Troparion:* Loving strongly the glory of Thy kingdom, O King of all, the glorious Basil suffered upon earth; therefore by which do Thou account us worthy of the heavenly kingdom.
 
@@ -172,7 +172,7 @@ Adorned with the vesture of the priesthood, thou didst serve God like an angel, 
 
 *Theotokion:* Being the Only-begotten of the Father, having willed, He dwelt in thy most pure womb, and became man, O pure one, willing in His goodness to save mankind.
 
-*Ode 3. Heirmos:* There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession.
+*Ode 3. Irmos:* There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession.
 
 *Troparion:* Thou wast lifted up like a lamb upon the tree, O all-blessed one, enduring scrapings with a steadfast mind, and casting down the loftiness of the enemy by the power of the Holy Spirit.
 
@@ -193,7 +193,7 @@ Adorned with the vesture of the priesthood, thou didst serve God like an angel, 
 === LEAF p129 ===
 ...cried aloud: Woe is me, O my Child! How dost Thou suffer voluntarily, willing to deliver man from the passions of dishonor?
 
-*Ode 4. Heirmos:* Christ is my power, God and Lord, the venerable Church sings in a manner becoming God, crying aloud from a pure understanding, keeping festival in the Lord.
+*Ode 4. Irmos:* Christ is my power, God and Lord, the venerable Church sings in a manner becoming God, crying aloud from a pure understanding, keeping festival in the Lord.
 
 *Troparion:* Seeing thy divine countenance radiant with spiritual splendor, the wicked tormentor marveled, O martyr; and as a servant of darkness, he senselessly grew foolish.
 
@@ -205,7 +205,7 @@ Adorned with the vesture of the priesthood, thou didst serve God like an angel, 
 
 *Theotokion:* I hymn thee, O Sovereign Lady much-hymned, I bless thee, O Virgin, through whom all we men have been blessed, and have been truly delivered from the ancient curse.
 
-*Ode 5. Heirmos:* With Thy divine light, O Good One, enlighten with love the souls of those who rise early unto Thee, I pray, that they may know Thee, O Word of God, the true God, Who callest them out from the darkness of sin.
+*Ode 5. Irmos:* With Thy divine light, O Good One, enlighten with love the souls of those who rise early unto Thee, I pray, that they may know Thee, O Word of God, the true God, Who callest them out from the darkness of sin.
 
 *Troparion:* Bound with the weight of iron, having chosen to bear the lightest yoke of the Lord, thou didst humble the proud enemy who raged fiercely against his Creator, O martyr.
 
@@ -220,7 +220,7 @@ Adorned with the vesture of the priesthood, thou didst serve God like an angel, 
 === LEAF p130 ===
 ...let us honor with songs.
 
-*Ode 6. Heirmos:* Beholding the sea of life surging with the storm of temptations, I run to Thy calm haven and cry unto Thee: Lead up my life from corruption, O greatly Merciful One!
+*Ode 6. Irmos:* Beholding the sea of life surging with the storm of temptations, I run to Thy calm haven and cry unto Thee: Lead up my life from corruption, O greatly Merciful One!
 
 *Troparion:* Thou wast exalted by thy sufferings, and didst cast down the enemy, O glorious great-martyr; and thou hast departed unto God, crowned with the victor's wreath at the end of thy struggles, O praiseworthy one.
 
@@ -232,7 +232,7 @@ Adorned with the vesture of the priesthood, thou didst serve God like an angel, 
 
 *Kontakion, Tone 8, Podoben: "To thee, the Champion Leader" (Взбра́нной):* Having lawfully finished the course, and having kept the faith, O hieromartyr Basil, therefore thou wast accounted worthy of crowns of martyrdom, and wast shown forth as an unshakable pillar of the Church, confessing the Son to be co-unoriginate with the Father and the Spirit, the indivisible Trinity: Whom do thou beseech to deliver from perils those who honor thee, that we may cry unto thee: Rejoice, O divinely-wise Basil!
 
-*Ode 7. Heirmos:* The angel made the furnace bedewing for the venerable youths, but the burning command of God consumed the Chaldeans, persuading the tormentor to cry: Blessed art Thou, O God of our fathers!
+*Ode 7. Irmos:* The angel made the furnace bedewing for the venerable youths, but the burning command of God consumed the Chaldeans, persuading the tormentor to cry: Blessed art Thou, O God of our fathers!
 
 *Troparion:* Shining with the illumination of divine grace, thou didst pass through the darkness of torments, becoming a partaker of the never-setting day, O wise one, and crying: Blessed art Thou, O God of our fathers!
 

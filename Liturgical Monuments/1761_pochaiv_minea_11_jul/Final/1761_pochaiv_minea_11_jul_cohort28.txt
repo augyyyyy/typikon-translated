@@ -45,7 +45,7 @@ Come, all ye ends of the earth, let us form a spiritual choir, and let us praise
 
 *Canon of the Birthgiver of God, to 6, Tone 8,*
 *And of Saint Anna, to 6, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 I will open my mouth, and it shall be filled with the Spirit, and I will utter a word unto the Queen Mother, and I will be seen radiantly keeping festival, and rejoicing I will sing her wonders.
 
 *Troparion:*
@@ -68,7 +68,7 @@ From thee the righteous Sun shone forth upon us, and illuminated all the earth w
 
 *Katavasia:* I will open my mouth...
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 We boast not in wisdom, nor in power, nor in wealth, but in Thee, the hypostatic Wisdom of the Father, O Christ; for there is none holy besides Thee, O Lover of mankind.
 
 *Troparion:*
@@ -91,7 +91,7 @@ Thou wast mother of the Mother of the Master and Creator, O all-praised Anna, ev
 
 *Glory, both now, the same.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 He Who sits in glory upon the throne of the Godhead, Jesus the most divine, came on a light cloud with an incorruptible hand, and saved those who cry: Glory, O Christ, to Thy power!
 
 *Troparion:*
@@ -110,7 +110,7 @@ Having lived blamelessly, thou didst blamelessly give birth to her who...
 *Theotokion:*
 The Virgin's womb truly appeared as a heap of wheat on the threshing-floor, holding the untilled ear of grain, wherewith every nature is nourished, crying: Glory to Thy power, O Christ, the All-powerful!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 The ungodly will not see Thy glory, O Christ; but we, rising early from the night, sing of Thee, O Only-begotten One, the radiance of the Father's glory of the Godhead, O Lover of mankind.
 
 *Troparion:*
@@ -125,7 +125,7 @@ Manifestly sprouted from the root of Jesse as a fair-flowering rod, O glorious o
 *Theotokion:*
 Unto thee do I flee, the only sovereign protectress of the faithful; upon thee do I place the hope of my salvation: O most holy Sovereign Lady Birthgiver of God, despise me not.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side.
 
 *Troparion:*
@@ -152,7 +152,7 @@ We celebrate the memory of Christ's ancestors, [faithfully asking...]
 *Ikos:*
 Let us all gather prophetically, worthily to sing the blessed translation of the foremother of Christ; for today she has departed from temporal life, rejoicing as she makes her journey in the heavens with joy, as being the mother of the truly existing Birthgiver of God. And she cries aloud in faith: My soul magnifies the Lord, for I have borne His Mother on earth, Who has glorified her as He pleased!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Having saved Thy Abrahamic youths in the fire and slain the Chaldeans whom justice righteously snared, O all-hymned Lord God of our fathers, blessed art Thou!
 
 *Troparion:*
@@ -170,7 +170,7 @@ Varied with virtues, adorned with the beauty of divine gifts, she passed over un
 *Theotokion:*
 Adorned with the beauties of virtues, O all-immaculate one, thou didst give birth to the Word, Who is fairer than the sons of men, Who adorns with fair comeliness those who sing of thee.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The childbirth of the Birthgiver of God saved the pious youths in the furnace; then indeed prefigured, but now in reality, it raises up the whole universe to sing unto Thee: Bless the Lord, all ye works of the Lord, and highly exalt Him unto all ages!
 
 *Troparion:*
@@ -186,7 +186,7 @@ Christ opened unto thee the doors on high and received thee joyfully, for thou d
 *Ikos:*
 Let us all gather prophetically, worthily to sing the blessed translation of the foremother of Christ; for today she has departed from temporal life, rejoicing as she makes her journey in the heavens with joy, as being the mother of the truly existing Birthgiver of God. And she cries aloud in faith: My soul magnifies the Lord, for I have borne His Mother on earth, Who has glorified her as He pleased!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 Having saved Thy Abrahamic youths in the fire and slain the Chaldeans whom justice righteously snared, O all-hymned Lord God of our fathers, blessed art Thou!
 
 *Troparion:*
@@ -204,7 +204,7 @@ Varied with virtues, adorned with the beauty of divine gifts, she passed over un
 *Theotokion:*
 Adorned with the beauties of virtues, O all-immaculate one, thou didst give birth to the Word, Who is fairer than the sons of men, Who adorns with fair comeliness those who sing of thee.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The childbirth of the Birthgiver of God saved the pious youths in the furnace; then indeed prefigured, but now in reality, it raises up the whole universe to sing unto Thee: Bless the Lord, all ye works of the Lord, and highly exalt Him unto all ages!
 
 *Troparion:*
@@ -223,7 +223,7 @@ Having finished thy life, thou wast holy mother of the Ever-Virgin, who bore the
 *Theotokion:*
 Held fast by many tribulations and perishing in the tempest of sin, direct me now, O Sovereign Lady Birthgiver of God, unto the haven unbuffeted by the breath of the Spirit; for thou art the haven of Christians; therefore we sing of thee unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Eve indeed, through the disease of disobedience, brought in the curse; but thou, O Virgin Birthgiver of God, by the budding of thy gestation didst blossom forth blessing unto the world; therefore we all magnify thee.
 
 *Troparion:*
@@ -288,7 +288,7 @@ Beholding Thee nailed upon the Cross, O Jesus, and voluntarily accepting sufferi
 Thy martyrs, O Lord, in their sufferings received crowns of incorruption from Thee, our God; for having Thy strength, they cast down the tormentors, and crushed the powerless insolence of demons: by their prayers save our souls.
 
 *Canon of the Saint, whose acrostic is: With songs I honor the labors of Hermolaus. By Joseph. Tone 8.*[^589]
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone is gloriously glorified.
 
 *Troparion:*
@@ -303,7 +303,7 @@ Having lawfully traversed the contest, O glorious one, thou didst trample the ar
 *Theotokion:*
 Make Christ merciful unto me, O Virgin, all-immaculate one, in the day of the dread judgment, delivering me from condemnation.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Thou art the confirmation of those who run to Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee.
 
 *Troparion:*
@@ -328,7 +328,7 @@ As the Virgin and only one among women who without seed didst bear God in the fl
 *Stavrotheotokion:*
 The ewe-lamb, beholding the Lamb, Shepherd, and Deliverer upon the Cross, cried weeping and bitterly lamenting, exclaimed: The world indeed rejoices, receiving deliverance through Thee, but my womb burns, beholding Thy crucifixion which Thou endurest for mercy's sake, O longsuffering Lord, Mother! O abyss of mercy and inexhaustible fountain, have compassion and grant remission of transgressions unto those who sing in faith of Thy divine passions.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation, I understood Thy works, and I glorified Thy Godhead.
 
 *Troparion:*

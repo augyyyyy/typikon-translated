@@ -54,7 +54,7 @@ Great are the wonders of faith! In the cave as in a royal bridal chamber, the ho
 
 *At Matins, both Canons of the Octoechos, and the Canon of the Saints, on 4. Tone 2.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Come, ye peoples, let us sing a hymn unto Christ God, Who divided the sea and guided the people whom He brought forth out of the bondage of Egypt, for gloriously is He glorified![^71]
 
@@ -71,7 +71,7 @@ By the voice of the seven trumpets the stronghold of sinners fell; and now by th
 === LEAF p43 ===
 A newborn birthgiving dost thou renew, O unwedded one; for the Word, co-unoriginate with the Father and co-eternal with the Divine Spirit, became incarnate of thee, not departing from the yoke.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Establish us in Thee, O Lord, Who by the Tree didst put sin to death, and plant Thy fear in the hearts of us who sing unto Thee.[^72]
 
@@ -99,7 +99,7 @@ O all-spotless Virgin, who didst bear the pre-eternal God, unceasingly pray unto
 
 When Thine all-pure Mother beheld Thee lifted up upon the Cross, O Word of God, lamenting maternally she said: "What is this new and strange wonder, O my Son? How dost Thou, the Life of all, taste of death, desiring to make the dead alive, as Thou art compassionate?"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 I have heard, O Lord, of Thy glorious dispensation, and I have glorified Thine incomprehensible power, O Lover of mankind.[^73]
 
@@ -116,7 +116,7 @@ As truly all-spotless sacrifices and slaughters of the Lord, ye appeared through
 === LEAF p44 ===
 Despise not those who pray for us, O ever-blessed and pure one, that we may be delivered from every affliction.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments, for beside Thee we know no other God.[^74]
 
@@ -132,7 +132,7 @@ Having firmly vanquished the idolatrous deceit, O glorious martyrs, do ye ever p
 
 In two natures and one hypostasis, the Son became perfect man without confusion and perfect God, through birth from His holy and all-radiant Mother.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Wallowing in the abyss of sin, I call upon the unsearchable abyss of Thy loving-kindness: from corruption, O God, lead me up![^75]
 
@@ -152,7 +152,7 @@ Now hath womankind rejoiced; now hath sorrow ceased and joy blossomed forth, for
 
 Having despised the corruptible things of the world and received incorruptible gifts, though dead they remained without corruption; therefore after many years they arise, having buried all the unbelief of the wicked; and praising them today with laudation, let us the faithful hymn Christ!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The all-wise youths served not the golden image, but went into the flame of their own accord, and mocked their gods; in the midst of the flame they cried aloud, and an Angel bedewed them: The prayer of your lips hath already been heard![^77]
 
@@ -171,7 +171,7 @@ There shall be a resurrection of souls together with perceptible bodies; for as 
 
 O Mary, who didst bear God the Savior of all, thou art the restoration of the despairing, the renewal of sinners, the hope of the hopeless, and the help of those who sing: Blessed is the God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 In the furnace of the youths, Thou didst once prefigure Thy Mother, O Lord; and this image delivered them from the fire as they entered unharmed; her do we hymn who hath appeared through Thee today unto the ends of the earth, and we supremely exalt Him unto all ages![^78]
 
@@ -187,7 +187,7 @@ Ye appeared on earth as firm, and showing yourselves equal in number to the star
 
 No one hath perished, O pure one, who hath hope of faith in thee, O most glorious Mother of God, except those who out of envy reject veneration of the representation of thy likeness.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Thee who didst ineffably give flesh from virginal loins unto the Luminary God Who shone forth before the sun, Who came in the flesh unto us, O blessed and all-pure Birthgiver of God, do we magnify.[^79]
 
@@ -282,13 +282,13 @@ Celebrating the forefeast today radiantly, O faithful, of the glorious and aweso
 
 *Glory... Both now... the same.*
 
-*Canon of the Forefeast, with the heirmos, on 6; and the Triodion on 4; and of the Saint on 4. In like manner we sing the 1st and 4th Odes; but the 3rd and the remaining odes up to the 9th, of the Forefeast, with the heirmos, on 8; and of the Saint on 4.*
+*Canon of the Forefeast, with the irmos, on 6; and the Triodion on 4; and of the Saint on 4. In like manner we sing the 1st and 4th Odes; but the 3rd and the remaining odes up to the 9th, of the Forefeast, with the irmos, on 8; and of the Saint on 4.*
 
 *(If the forefeast happen on a Sunday, we sing the Triodion at Compline.)*
 
 *Canon of the Forefeast, Tone 4:*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 I shall open my mouth, and it shall be filled with the Spirit, and I shall pour forth a word unto the Queen Mother; and I shall appear radiantly keeping festival, and rejoicing I shall sing her wonders.[^84]
 
@@ -302,7 +302,7 @@ Intelligibly now doth Christ come beforehand to appear unto Moses, having shown 
 
 *Triodion, in the same tone.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 I shall sing unto Thee, O Lord my God, for Thou didst bring forth the people out of the bondage of Egypt, and didst cover the chariots of Pharaoh and his power.[^85]
 
@@ -329,7 +329,7 @@ Thee, Mother and Virgin, do we the faithful confess in Orthodox manner, who dids
 
 *Canon of the Saint, Tone 8:*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone is gloriously glorified![^87]
 
@@ -347,7 +347,7 @@ Strengthened by the Spirit, thou didst cast down the dominion of the lawless, an
 
 The curse was loosed, and grief ceased through thy childbearing, O all-blessed Maiden, gladness of the faithful, O all-spotless one!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Establish thy choir-singers spiritually, who have gathered themselves as a company, O Birthgiver of God, thou living and plentiful fount, and in thy divine glory count them worthy of crowns of glory.[^88]
 
@@ -360,7 +360,7 @@ He Who reigns over all creation was seen having received the form of a servant; 
 
 Fulfilling the words of eternal life, Christ stood forth, and as He showed things unto His friends to understand, He was well pleased to shine forth in Himself the Father's glory.
 
-*Another Heirmos [of the Saint, Tone 8]:*
+*Another Irmos [of the Saint, Tone 8]:*
 
 Thou art the confirmation of those who flee unto Thee, O Lord; Thou art the Light of the darkened, and my spirit sings of Thee.[^89]
 
@@ -384,7 +384,7 @@ Let us praise the Martyr Eusignios, who abolished all delusion by the power of C
 
 Prepare thyself now, O Tabor, for lo, Christ comes to show forth upon thee the radiance of His Godhead beyond comprehension unto His glorious disciples as they were able to bear it! Elijah and Moses stood before Him with fear, and a cloud of light overshadowed them, and a voice was heard from on high from the Father of lights, saying: "This is My beloved Son; hear ye Him!"[^90]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 He Who sits in glory upon the throne of the Godhead, upon a light cloud, Jesus the most divine came by an incorrupt hand, and saved those who cry: Glory to Thy power, O Christ![^91]
 

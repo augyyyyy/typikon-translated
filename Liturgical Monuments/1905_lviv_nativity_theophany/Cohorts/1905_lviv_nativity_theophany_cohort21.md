@@ -5,10 +5,10 @@ Creation is acknowledged as truly free, and sons of light those who were formerl
 *At Ode 9, we do not sing More Honorable, but we sing the Refrains of the Circumcision:*
 Magnify, O my soul, the Lord Who according to the law was circumcised in the flesh.
 
-*Ode 9. — Heirmos:*
+*Ode 9. — Irmos:*
 Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the sun and came unto us in the flesh from a virginal womb, O blessed and all-pure Theotokos, we magnify.[^684]
 
-*Then the second choir sings the same Refrain and Heirmos, and the other three refrains we chant unto the Troparia:*
+*Then the second choir sings the same Refrain and Irmos, and the other three refrains we chant unto the Troparia:*
 Magnify, O my soul, Him Who on the eighth day received circumcision. (Twice)
 Today the Master is circumcised in the flesh as an infant, fulfilling the law.
 Today the Master was circumcised in the flesh, and was named Jesus.[^685]
@@ -41,13 +41,13 @@ Thou wast vouchsafed the seat of the Apostles, the company of the passion-bearer
 The only Lord, Who covers His upper chambers with waters, Who restrains the sea and dries up the depths, having received pure flesh from thee, hastens from Bethlehem to the Jordan to be baptized in the flesh.[^692]
 
 === LEAF p203 ===
-*Then both choirs, having come together, sing the first Refrain of the Circumcision, and the Heirmos:*
+*Then both choirs, having come together, sing the first Refrain of the Circumcision, and the Irmos:*
 Every tongue is at a loss to praise thee worthily, and even a mind beyond the world is bewildered to hymn thee, O Theotokos; yet, being good, accept our faith, for thou knowest our divine love, for thou art the protectress of Christians: thee we magnify.[^693]
 
 *Then the Refrain:*
 Magnify, O my soul, the Virgin all-pure Theotokos, more honorable than the heavenly hosts.
 
-*And the Heirmos:*
+*And the Irmos:*
 O the wonders of thy childbearing beyond understanding! O all-pure bride, blessed Mother, through whom having obtained all-perfect salvation, we worthily praise Him as Benefactor, bringing as a gift a hymn of thanksgiving.[^694]
 
 *Exapostilarion. — Podoben: By the Spirit in the sanctuary (Дх҃омъ во ст҃и́лищи):*
@@ -145,7 +145,7 @@ Magnify, O my soul, the Lord Who according to the law was circumcised in the fle
 *The Second Refrain of Saint Basil:*
 Magnify, O my soul, Basil the Great from Caesarea.
 
-*Heirmos:*
+*Irmos:*
 Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the sun and came unto us in the flesh from a virginal womb, O blessed and all-pure Theotokos, we magnify.[^717]
 
 === LEAF p210 ===
@@ -158,4 +158,4 @@ Thee Who ineffably didst incarnate God the Luminary, Who shone forth before the 
 *If the Circumcision of the Lord and of Saint Basil the Great fall on a Sunday:*
 *At Great Vespers: At "Lord, I have cried", we chant 3 Resurrection stichera, and 3 of the Circumcision, and 4 of Basil. Glory: Of Basil:* O lover of wisdom... *Both now: Theotokion of the Tone of the week. Entrance. Prokeimenon. And 3 readings. At the Litiya: Sticheron of the temple, and of Saint Basil. Glory: Of Basil. Both now: Of the Circumcision. At the Aposticha, stichera of the Octoechos. Glory: Of Basil. Both now: Of the Circumcision. At the blessing of loaves, Troparion of Basil twice, and "Rejoice, O Virgin Theotokos" once.*
 
-*At Matins: At "God is the Lord": Resurrection troparion twice; Glory: Of Basil; Both now: Of the Circumcision. After the kathismata, Resurrection sessional hymns with their Theotokia. After the Polyeleos, Troparia:* The angelic host... *and the Hypakoe of the Tone, and all the Sessional Hymns of Basil, each once. Glory: Sessional Hymn after the Polyeleos; Both now: Of the Circumcision. Gradual hymns, and the Prokeimenon of the Tone:* Let every breath... *Resurrectional Gospel;* Having beheld the resurrection of Christ... *and Psalm 50. Resurrectional sticheron. Resurrectional canon with the Heirmos on 4, and of the Circumcision on 4, and of Basil on 6. Katavasia:* He uncovered the bottom of the deep... *and* He travels through the surging deep... *each choir its own Heirmos. After Ode 3, Kontakion of the Circumcision, and Sessional Hymn of Basil twice; Glory; Both now: Of the Circumcision. After Ode 6, Kontakion of Basil and the Ikos, and we read the Prologue. At Ode 9, we sing "More honorable..."; the Refrains of the Circumcision and of Basil we do not sing. Resurrectional Exapostilarion. Glory: Of Basil; Both now: Of the Circumcision. At the Praises, 4 Resurrection stichera, and 4 Prosomoia of Basil with his customary refrains. Glory: Gospel sticheron; Both now:* Most blessed art thou... *Great Doxology: Resurrection troparion. Litanies and Dismissal.*[^720]
+*At Matins: At "God is the Lord": Resurrection troparion twice; Glory: Of Basil; Both now: Of the Circumcision. After the kathismata, Resurrection sessional hymns with their Theotokia. After the Polyeleos, Troparia:* The angelic host... *and the Hypakoe of the Tone, and all the Sessional Hymns of Basil, each once. Glory: Sessional Hymn after the Polyeleos; Both now: Of the Circumcision. Gradual hymns, and the Prokeimenon of the Tone:* Let every breath... *Resurrectional Gospel;* Having beheld the resurrection of Christ... *and Psalm 50. Resurrectional sticheron. Resurrectional canon with the Irmos on 4, and of the Circumcision on 4, and of Basil on 6. Katavasia:* He uncovered the bottom of the deep... *and* He travels through the surging deep... *each choir its own Irmos. After Ode 3, Kontakion of the Circumcision, and Sessional Hymn of Basil twice; Glory; Both now: Of the Circumcision. After Ode 6, Kontakion of Basil and the Ikos, and we read the Prologue. At Ode 9, we sing "More honorable..."; the Refrains of the Circumcision and of Basil we do not sing. Resurrectional Exapostilarion. Glory: Of Basil; Both now: Of the Circumcision. At the Praises, 4 Resurrection stichera, and 4 Prosomoia of Basil with his customary refrains. Glory: Gospel sticheron; Both now:* Most blessed art thou... *Great Doxology: Resurrection troparion. Litanies and Dismissal.*[^720]

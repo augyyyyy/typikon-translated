@@ -61,8 +61,8 @@
 | 23 | `f. 15v` (p18) | T8 | PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49] — *Hymnographic Propers* | *Пове́лѣнное та́йнѡ* | **That which was commanded mystically** | "*Glory... Now and ever... of the Feast:* Joshua the son..." |
 | 24 | `f. 15v` (p18) | T4 | PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49] — *Hymnographic Propers* | *Оу҆диви́ся І҆ѡ́сифъ* | **Joseph was amazed** | "*Glory... Now and ever... of the Feast:* Moses having stretched..." |
 | 25 | `f. 13v` (p18) | T8 | PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49] — *Hymnographic Propers* | *Пове́лѣнное та́йнѡ* | **That which was commanded mystically** | "*If it be not Sunday, Gradual Antiphon, Tone 4, 1st..." |
-| 26 | `f. 16v` (p19) | T4 | PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49] — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "*Ode 4. Heirmos: I have heard, O Lord, the report..." |
-| 27 | `f. 16v` (p19) | T4 | PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49] — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **Speedily anticipate** | "*Ode 4. Heirmos: I have heard, O Lord, the report..." |
+| 26 | `f. 16v` (p19) | T4 | PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49] — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "*Ode 4. Irmos: I have heard, O Lord, the report..." |
+| 27 | `f. 16v` (p19) | T4 | PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49] — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **Speedily anticipate** | "*Ode 4. Irmos: I have heard, O Lord, the report..." |
 
 ---
 

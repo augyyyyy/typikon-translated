@@ -3,7 +3,7 @@
 
 ...the divine tokens of thy divine childbearing.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 In the shadow and letter of the Law, we the faithful behold an image: every male that opens the womb is holy unto God;[^252] therefore the firstborn Word of the unoriginate Father, the Son firstborn of a Mother who knew not man, do we magnify.
 
 *Troparion:*
@@ -15,7 +15,7 @@ Thou hast rendered unto me the joy of Thy salvation, O Christ, cried Symeon; rec
 *Troparion:*
 Sacredly giving thanks, Anna prophesied, chaste and venerable, aged in grace, openly in the temple; and proclaiming the Birthgiver of God unto all present, she magnified her.
 
-*Another Heirmos:*
+*Another Irmos:*
 It is not possible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O most pure one, the incarnate Word was revealed unto men, Whom magnifying, with the heavenly hosts, O Birthgiver of God, we call thee blessed.
 
 *Troparion:*
@@ -119,10 +119,10 @@ He Who sits with the Father upon the holy throne, having come to earth was born 
 
 *Glory... Both now... the same.*
 
-*Canon of the Feast with the Heirmos to 6; and of the Saints to 8.*
+*Canon of the Feast with the Irmos to 6; and of the Saints to 8.*
 
 *Canon of the Feast, Tone 3.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The sun once shone upon the dry deep-yielding land, * for the water curdled like a wall on both sides * for the people walking dry-shod through the sea, and singing pleasingly unto God: * Let us sing unto the Lord, for He is gloriously glorified!
 
 *Troparion:*
@@ -135,7 +135,7 @@ Be ye strengthened, O hands of Symeon weakened by old age, and the wearied knees
 Be glad, ye heavens spread out by understanding, and rejoice, O earth; for from the most divine bosom, Christ the Craftsman, having come forth, is brought by His Virgin Mother unto God the Father, an Infant Who is before all things: for He is gloriously glorified!
 
 *Canon of the Hierarch, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Israel of old, having traversed the deep of the Red Sea with dry feet, by Moses' hands stretched out in the form of a Cross conquered the power of Amalek in the wilderness.[^263]`
 
 *Troparion:*
@@ -151,7 +151,7 @@ Having truly drawn the weapon, which is the word of God,[^264] thou didst wound 
 Envy was the begetter of death unto men in paradise;[^265] but the Son of God the Father, having been born of thee, O Virgin, utterly destroyed it with a crash, granting immortality unto our race.
 
 *Another Canon of the Venerable One, Tone 6.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Israel, having traversed the deep with dry-shod steps as on dry land, beholding the pursuer Pharaoh drowned, cried aloud: Let us sing a song of victory unto God!
 
 === LEAF p86 ===
@@ -169,7 +169,7 @@ Ever wearing out the body by temperance, O father Luke, with frequent vigil and 
 *Theotokion:*
 O Virgin Bearer of the Lord, who didst bear in the flesh God Who is inseparable from the Father, incarnate out of compassion for the earthly: show me to be above the torment of passions.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Establishment of those who hope in Thee: establish, O Lord, the Church which Thou hast acquired with Thy precious blood.
 
 *Troparion:*
@@ -181,7 +181,7 @@ God the Word, correcting again the first-formed who had become foolish through d
 *Troparion:*
 Earth's offspring, having run back into it: the Creator, having unchangeably become an infant, revealed a nature conformed to the Godhead...
 
-*Another Heirmos:*
+*Another Irmos:*
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and refuge, and establishment!
 
 *Troparion:*
@@ -196,7 +196,7 @@ Adorned by God with the most honorable vesture of the high priesthood, O gloriou
 *Theotokion:*
 The dividing wall of our curse was broken down, O pure Birthgiver of God, beyond understanding by thy childbearing, and we have been united unto the divine nature.
 
-*Another Heirmos:*
+*Another Irmos:*
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established us upon the rock of Thy confession.
 
 *Troparion:*
@@ -230,7 +230,7 @@ Thou wast born on earth co-unoriginate with the Father, and wast brought into th
 
 *If it be a fast, Glory... Both now... Theotokion. If Wednesday or Friday, Stavrotheotokion, written on the 11th day of this month.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thy virtue has covered the heavens, O Christ,[^269] for having come forth from the Ark of Thy sanctification, Thine incorrupt Mother, Thou hast appeared in the temple of Thy glory as an infant carried in arms, and all things were filled...
 
 === LEAF p88 ===
@@ -247,7 +247,7 @@ Having hoped in Him, O Symeon, lift up rejoicing Christ in infant stature, the d
 *Troparion:*
 Beholding the Word without beginning, the Cause of the existence of all things, borne in the flesh by the Virgin as upon a cherubic throne, Symeon, marveling at Him as an infant, cried aloud unto Him: All things are filled with Thy praise!
 
-*Another Heirmos:*
+*Another Irmos:*
 Beholding Thee, the Sun of Righteousness, lifted up upon the Cross, the Church stood in her station, crying aloud as was meet: Glory to Thy power, O Lord![^271]
 
 *Troparion:*
@@ -262,7 +262,7 @@ All creation rejoices with the angels, beholding the signs beyond understanding 
 *Theotokion:*
 How all-glorious and ineffable, O Birthgiver of God, are the awesome and marvelous mysteries of thy new childbearing, O pure one, in which mind and intellect are vanquished, O all-immaculate one!
 
-*Another Heirmos:*
+*Another Irmos:*
 Christ is my power, God and Lord, the venerable Church holily sings, crying aloud from a pure mind, feasting in the Lord.
 
 *Troparion:*
@@ -282,7 +282,7 @@ By uprightness of mind thou didst direct thy life toward better things, O all-bl
 *Theotokion:*
 Having found thee fair in beauty above all women, O pure Virgin, the Beautiful One settled in thy womb, and delivered me from the ugliness of passions and from darkness.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 When Isaiah symbolically beheld God exalted upon a throne, escorted by angels of glory, he cried aloud: Woe is me, wretched one![^272] For I have foreseen God becoming incarnate, the Unwaning Light, Who rules over peace.
 
 *Troparion:*
@@ -294,7 +294,7 @@ The Elder bowed down, and divinely touching the footsteps of the unwedded Mother
 *Troparion:*
 Isaiah was cleansed, having received a coal from the seraph;[^273] the Elder cried aloud unto the Mother of God: As with tongs, thou dost illuminate me with thy hands, handing unto me Him Whom thou bearest, the Unwaning Light, Who rules over peace.
 
-*Another Heirmos:*
+*Another Irmos:*
 Thou, my Lord, hast come into the world as a light, a holy light turning from gloomy ignorance those who hymn Thee in faith.[^274]
 
 *Troparion:*
@@ -309,7 +309,7 @@ As having inexhaustible grace from God, O wise wonderworker Parthenius, thou pou
 *Theotokion:*
 Let heaven drop down gladness and grace upon earth, for gladness on high was now prepared for the only Bearer of God.
 
-*Another Heirmos:*
+*Another Irmos:*
 With Thy divine light, O Good One, illumine, I pray, the souls of those who dawn early unto Thee with love, to know Thee, O Word of God, the true God, calling them from the darkness of sin.
 
 *Troparion:*
@@ -329,7 +329,7 @@ Having well accomplished thy sacred life, O all-blessed one, and received the gr
 *Theotokion:*
 Ye peoples, hymn her who truly gave birth unto the Word of God ineffably, and remained an incorrupt Virgin after childbearing, as our protectress and salvation.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The Elder, having seen with his eyes the salvation that came from God unto the people,[^276] cried aloud unto Thee: O Christ, Thou art my God!
 
 *Troparion:*
@@ -341,7 +341,7 @@ Manifestly bearing the express image of Him Who brought Thee forth before the ag
 *Troparion:*
 Unto the Son of the Most High, the Son of the Virgin, God Who has become an infant, having bowed down unto Thee, now release me in peace.
 
-*Another Heirmos:*
+*Another Irmos:*
 I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries aloud unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy from Thy side.[^278]
 
 *Troparion:*
@@ -353,7 +353,7 @@ Thou didst sprinkle the water of adoption upon thy flock, washing away the defil
 *Theotokion:*
 Thou didst produce the Fruit of incorrupt understanding unto the world, O Bearer of God, shown forth as the ever-living Mediatress of incorruption unto those who honor thee with faith and love.
 
-*Another Heirmos:*
+*Another Irmos:*
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Most Merciful One![^279]
 
 *Troparion:*

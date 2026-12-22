@@ -31,7 +31,7 @@
 ...fore, together with the Forerunner, pray Thy Son that we may find mercy.
 
 *Penitential Canon to our Lord Jesus Christ, and to His Holy Martyrs. By Joseph.*
-*Tone 7. Ode 1. Heirmos:* Unto Him Who with His arm crushed battles and drowned the chariot-captains, let us sing, as unto our Deliverer and God, for He hath been glorified [cf. Exod. 15:1, 4].
+*Tone 7. Ode 1. Irmos:* Unto Him Who with His arm crushed battles and drowned the chariot-captains, let us sing, as unto our Deliverer and God, for He hath been glorified [cf. Exod. 15:1, 4].
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
 
@@ -46,7 +46,7 @@
 *Theotokion:* Heal my soul, afflicted by many sins, O Virgin Mother of God, that with voices of thanksgiving I may diligently and ever glorify thee.
 
 *Another Canon, to the Honorable and Great Prophet, John the Forerunner. By Joseph.*
-*Tone 7. Ode 1. Heirmos:* At Thy nod the watery nature, before easily poured forth, was changed into earthly form, O Lord; therefore Israel, having journeyed on foot without wetting his feet, sings unto Thee a song of victory [cf. Exod. 14:21–22].
+*Tone 7. Ode 1. Irmos:* At Thy nod the watery nature, before easily poured forth, was changed into earthly form, O Lord; therefore Israel, having journeyed on foot without wetting his feet, sings unto Thee a song of victory [cf. Exod. 14:21–22].
 
 *Troparion 1:* Adorned as the beauty of the Church hast thou been manifested, O blessed Forerunner: by thy prayers ever save her from every tempest of heretics, strong and steadfast.
 
@@ -59,7 +59,7 @@
 
 *Theotokion:* Thou didst bear, O All-holy One, the incomprehensible Word, Who in flesh was hypostatically united unto us; Him ever pray, to save those who with faith ever call thee blessed.
 
-*Ode 3. Heirmos:* O Thou Who by Thy word didst establish the heavens, and on many waters didst strengthen the earthly foundation: establish my mind in Thy will, O Lover of mankind [cf. Ps. 32:6; 135:6 LXX].
+*Ode 3. Irmos:* O Thou Who by Thy word didst establish the heavens, and on many waters didst strengthen the earthly foundation: establish my mind in Thy will, O Lover of mankind [cf. Ps. 32:6; 135:6 LXX].
 
 *Troparion 1:* O Christ, Who overlookest the sins of men because of Thine abundant love for mankind: O only Savior, overlook my many evils, that I may glorify Thee Who art all-good.
 
@@ -71,7 +71,7 @@
 
 *Theotokion:* The prophet foresaw thee as the gate of God, through which He Himself alone passed, even as He knows, O most pure Virgin; therefore I pray thee: do thou thyself open unto me the gates of repentance [cf. Ezek. 44:2].
 
-*Canon to the Forerunner. Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. Ps. 32:6 LXX].
+*Canon to the Forerunner. Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy powerful Word, and all their host by the all-effecting and divine Spirit: establish me upon the immovable rock of Thy confession [cf. Ps. 32:6 LXX].
 
 *Troparion 1:* With sun-like lightnings thou enlightenest all creation, for thou wast shown forth as a bright star of the spiritual Sun, O Forerunner; Him diligently entreat, to drive away the darkness of passions from our all-afflicted hearts.
 
@@ -84,7 +84,7 @@
 
 *Theotokion:* O blessed Lady, who ineffably didst bear God: together with His divine Baptist, pray unceasingly, O pure Lady, for us who fall into worldly temptations and are held fast by sins.
 
-*Ode 4. Heirmos:* Confirming Thy coming in the flesh, O Christ, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord [cf. Hab. 3:2].
+*Ode 4. Irmos:* Confirming Thy coming in the flesh, O Christ, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord [cf. Hab. 3:2].
 
 *Troparion 1:* I wandered away from the path leading me unto life, and fell into the pit of evils: O Savior, despise me not.
 
@@ -96,7 +96,7 @@
 
 *Theotokion:* The Lord was incarnate of thy pure blood, granting repentance unto all men, O Maiden, through thine intercession.
 
-*Canon to the Forerunner. Ode 4. Heirmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God, I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
+*Canon to the Forerunner. Ode 4. Irmos:* Leaving not the Father's bosom, and descending unto earth, O Christ God, I have heard the mystery of Thy dispensation, and I glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* Having overthrown the host of adversaries, and valiantly triumphed over them in brightness, O Baptist: overthrow by thy prayers the sin that reigns within me, I pray thee.
 
@@ -111,7 +111,7 @@
 === LEAF p795 ===
 ...iniquity and bodily passions to deliver me.
 
-*Ode 5. Heirmos:* O Thou Who didst disperse the night of passions, shine upon me the spiritual light, having driven away the primordial darkness of the abyss, and Who didst cause the first-created light to shine upon the world, O Creator of all [cf. Gen. 1:2–3].
+*Ode 5. Irmos:* O Thou Who didst disperse the night of passions, shine upon me the spiritual light, having driven away the primordial darkness of the abyss, and Who didst cause the first-created light to shine upon the world, O Creator of all [cf. Gen. 1:2–3].
 
 *Troparion 1:* Deliver me, O Word, from Thy righteous wrath when Thou judgest the earth; and having cleansed me from many transgressions by repentance, show me forth as a temple of Thy goodness, O only Creator of all.
 
@@ -123,7 +123,7 @@
 
 *Theotokion:* O bright cloud of the Sun, make to shine upon me the spiritual light of true repentance, and drive away the darkness of wicked thoughts, that with faith I may sing of thee as the salvation of the faithful.
 
-*Canon to the Forerunner. Ode 5. Heirmos:* O Lord my God, rising early from the night I pray unto Thee: grant me remission of my transgressions, and direct my paths unto the light of Thy commandments, I pray [cf. Isa. 26:9 LXX].
+*Canon to the Forerunner. Ode 5. Irmos:* O Lord my God, rising early from the night I pray unto Thee: grant me remission of my transgressions, and direct my paths unto the light of Thy commandments, I pray [cf. Isa. 26:9 LXX].
 
 *Troparion 1:* Thou didst sprout forth as the voice of one crying in desolate thoughts the knowledge of God, O most wise one; therefore I pray thee: renew my soul, made desolate by all manner of transgressions [cf. Isa. 40:3; Matt. 3:3].
 
@@ -136,7 +136,7 @@
 === LEAF p796 ===
 ...who by death utterly destroyed death by divine power, O all-holy and pure one.
 
-*Ode 6. Heirmos:* Having fallen into the depth of sins, O Good One, as Jonah from the whale I cry unto Thee: Lead up my life from corruption, and save me, O Lover of mankind [cf. Jonah 2:3, 7].
+*Ode 6. Irmos:* Having fallen into the depth of sins, O Good One, as Jonah from the whale I cry unto Thee: Lead up my life from corruption, and save me, O Lover of mankind [cf. Jonah 2:3, 7].
 
 *Troparion 1:* A new prodigal was I shown forth, having lived vilely upon the earth, and bowed down to the impulse of lusts; convert me, O Christ my God, and save me as Thou art the Lover of mankind [cf. Luke 15:11–32].
 
@@ -148,7 +148,7 @@
 
 *Theotokion:* From the depth of negligence and immeasurable evils lead me up, O good Lady, who didst bear the abyss of compassion, and grant me a fountain of tears, O Ever-virgin.
 
-*Canon to the Forerunner. Ode 6. Heirmos:* Jonah cried aloud from the belly of hades: Lead up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy on us [cf. Jonah 2:3, 7].
+*Canon to the Forerunner. Ode 6. Irmos:* Jonah cried aloud from the belly of hades: Lead up my life from corruption; and we cry aloud unto Thee: O all-powerful Savior, have mercy on us [cf. Jonah 2:3, 7].
 
 *Troparion 1:* Clearly shining with the rays of virtues, and beaming with radiant martyrdom, thou enlightenest all creation, O close friend of the spiritual Dayspring [cf. Luke 1:78].
 
@@ -159,7 +159,7 @@
 *Theotokion:* Even as rain the Word came down into thy womb: Him entreat, O most pure Virgin, to dry up the torrents of mine immeasurable evils, I pray thee [cf. LXX Ps. 71:6].
 
 === LEAF p797 ===
-*Ode 7. Heirmos:* The fire touched not, nor distressed, Thy Children in the furnace, O Savior. Then the three, as with one mouth, sang and blessed, saying: Blessed art Thou, O God of our fathers [cf. Dan. 3:26, 50].
+*Ode 7. Irmos:* The fire touched not, nor distressed, Thy Children in the furnace, O Savior. Then the three, as with one mouth, sang and blessed, saying: Blessed art Thou, O God of our fathers [cf. Dan. 3:26, 50].
 
 *Troparion 1:* I fell into passions of dishonor, I was likened unto the beasts, O Savior, and being darkened I perceive not Thy long-suffering expectation, O Word: grant me time for conversion, and save me [cf. LXX Ps. 48:13].
 
@@ -171,7 +171,7 @@
 
 *Theotokion:* The prophet foresaw thee as a new scroll, wherein the Word of the Father was written; therefore, O pure Lady, I pray thee: pray that I may be written in the book of the living, tearing up the handwriting of my many evils [cf. Isa. 8:1; Col. 2:14].
 
-*Canon to the Forerunner. Ode 7. Heirmos:* Of old the Children showed the fiery furnace to be dew-dropping, singing unto the one God and saying: Supremely exalted and most glorified is the God of our fathers [cf. Dan. 3:50].
+*Canon to the Forerunner. Ode 7. Irmos:* Of old the Children showed the fiery furnace to be dew-dropping, singing unto the one God and saying: Supremely exalted and most glorified is the God of our fathers [cf. Dan. 3:50].
 
 *Troparion 1:* Grant me showers of tears by thy prayers, O Forerunner, who didst wash the Abyss of compassion with river streams; and cleanse me from all filthiness, both of flesh and of spirit [cf. 2 Cor. 7:1].
 
@@ -184,7 +184,7 @@
 === LEAF p798 ===
 ...I pray thee, O Lady, who by thy childbearing didst slay hades: quicken me by patterns of repentance.
 
-*Ode 8. Heirmos:* Unto God Who is unceasingly glorified on high by the Angels, ye heavens of heavens, earth, and mountains, and hills, and the abyss, and all the race of mankind: with songs bless Him as Creator and Deliverer [cf. LXX Ps. 148].
+*Ode 8. Irmos:* Unto God Who is unceasingly glorified on high by the Angels, ye heavens of heavens, earth, and mountains, and hills, and the abyss, and all the race of mankind: with songs bless Him as Creator and Deliverer [cf. LXX Ps. 148].
 
 *Troparion 1:* Having superabundantly taken pleasure in harmful lusts, I, foolish and injured in mind, surpassed every sinner; O Thou Who hast an exceeding abundance of tender compassion, grant me cleansing of my transgressions.
 
@@ -196,7 +196,7 @@
 
 *Theotokion:* O Mother of God, sure protection and hope of Christians! In the fearful day stand by me who have sinned much, and deliver me from fearful Gehenna, numbering me with the sheep on the right hand [cf. Matt. 25:33].
 
-*Canon to the Forerunner. Ode 8. Heirmos:* The only unoriginate King of glory, Whom the heavenly hosts bless, and before Whom the angelic ranks tremble: praise Him, ye priests, and highly exalt Him, O people, unto all ages [cf. Dan. 3:56–57].
+*Canon to the Forerunner. Ode 8. Irmos:* The only unoriginate King of glory, Whom the heavenly hosts bless, and before Whom the angelic ranks tremble: praise Him, ye priests, and highly exalt Him, O people, unto all ages [cf. Dan. 3:56–57].
 
 *Troparion 1:* Cease not unto all ages, O Prophet, to pray the only Deliverer, Who was bound and granted release unto the bound, that I, who ever glorify thee, may be loosed from the bonds of my many transgressions.
 
@@ -213,7 +213,7 @@
 
 *My soul magnifies the Lord [LXX Ps. 146:1 / Luke 1:46–55].*
 
-*Ode 9. Heirmos:* Who among men can tell the conception of a birth without seed? At the birth of an incorrupt birthgiving, who of the earthborn will not marvel? Therefore, O Mother of God, we, the earthly tribes, magnify thee [cf. Isa. 53:8].
+*Ode 9. Irmos:* Who among men can tell the conception of a birth without seed? At the birth of an incorrupt birthgiving, who of the earthborn will not marvel? Therefore, O Mother of God, we, the earthly tribes, magnify thee [cf. Isa. 53:8].
 
 *Troparion 1:* That we may inherit future good things, let us weep, let us sigh, let us entreat Christ while we have time, ye faithful, for repentance and supplication.
 
@@ -225,7 +225,7 @@
 
 *Theotokion:* Having clothed Himself in me, the Lord came forth from thee, O most pure Lady: Him therefore pray, O Virgin, to enlighten me with a garment of light, who have now stripped off the most grievous sackcloth of passions.
 
-*Canon to the Forerunner. Ode 9. Heirmos:* O Mother who knewest not man, Virgin Mother of God, who didst bear without experience of corruption, and didst lend flesh unto the all-devising Word, receptacle of the Unendurable, dwelling-place of thine uncontainable Creator: thee do we magnify.
+*Canon to the Forerunner. Ode 9. Irmos:* O Mother who knewest not man, Virgin Mother of God, who didst bear without experience of corruption, and didst lend flesh unto the all-devising Word, receptacle of the Unendurable, dwelling-place of thine uncontainable Creator: thee do we magnify.
 
 *Troparion 1:* From a sacred root didst thou sprout forth, O Prophet, and didst uproot all evil roots, by which I am choked and become unprofitable; visit me, O blessed one, and direct me to sprout forth fruits of divine repentance...
 

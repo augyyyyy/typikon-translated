@@ -9,7 +9,7 @@
 **At Vespers**
 1. Kathisma of the day; only on Sunday evening, **"Blessed is the man"** (*Блаженъ мужъ*) (according to the Typikon, the 1st Antiphon).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 6 Stichera, all of the Forerunner; **"Glory..."**, of the Forerunner; **"Both now..."**, Dogmatikon Theotokion of the Tone (1st Theotokion) of the inheriting Tone.
-3. Entrance,[^386] Prokimenon of the day from the Horologion, and 3 Readings of the Forerunner. (On Wednesday evening: Prokimenon of the day, and Paremia of the Triodion, and Prokimenon of the Triodion, and 3 Paremias of the Forerunner); and immediately **"Vouchsafe, O Lord"** (*Сподоби Господи*) without **"Let us all say"** (*Рцемъ вси*), the Priest having removed his Phelonion after the completion of the Readings, and having closed the Holy Doors.[^387]
+3. Entrance,[^386] Prokeimenon of the day from the Horologion, and 3 Readings of the Forerunner. (On Wednesday evening: Prokeimenon of the day, and Paremia of the Triodion, and Prokeimenon of the Triodion, and 3 Paremias of the Forerunner); and immediately **"Vouchsafe, O Lord"** (*Сподоби Господи*) without **"Let us all say"** (*Рцемъ вси*), the Priest having removed his Phelonion after the completion of the Readings, and having closed the Holy Doors.[^387]
 
 ---
 
@@ -47,7 +47,7 @@ The service of the Forerunner is transferred back to Cheese-fare Tuesday or Thur
 **At Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*) (according to the Typikon, the 1st Antiphon).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 6 Stichera: 3 of the Forerunner and 3 to the Fathers; **"Glory..."**, of the Forerunner; **"Both now..."**, Dogmatikon Theotokion of the Tone (1st Theotokion) of the departing Tone.
-3. After the Entrance, Prokimenon of the day, and Paremia of the Triodion, Prokimenon of the Triodion, and 3 Readings of the Forerunner; and immediately after the Readings, the Priest having removed his Phelonion and having closed the Holy Doors, **"Vouchsafe, O Lord"** (*Сподоби Господи*).
+3. After the Entrance, Prokeimenon of the day, and Paremia of the Triodion, Prokeimenon of the Triodion, and 3 Readings of the Forerunner; and immediately after the Readings, the Priest having removed his Phelonion and having closed the Holy Doors, **"Vouchsafe, O Lord"** (*Сподоби Господи*).
 4. Aposticha of the Triodion, and one Sticheron of the Forerunner with his verse; **"Glory..."**, to the Fathers; **"Both now..."**, their Theotokion.
 5. Troparion of the Forerunner; **"Glory..."**, to the Fathers; **"Both now..."**, Sunday Theotokion according to the Tone of the inheriting Tone.
 6. Ektenia: **"Have mercy on us, O God"** (*Помилуй насъ Боже*), and 3 great prostrations.
@@ -62,7 +62,7 @@ After **"It is truly right"** (*Достойно есть*), Kontakion of the Fo
 
 **At Matins**
 1. At **"God is the Lord"** (*Богъ Господь*), Troparion of the Forerunner twice; **"Glory..."**, to the Fathers; **"Both now..."**, Sunday Theotokion according to the Tone of the Fathers.
-2. After the two regular Kathismata, Sessional Hymns to the Fathers, then the Polyeleos with the Magnifications, and all the rest up to the Canon only of the Forerunner, that is, all three Sessional Hymns, the Graduals, Prokimenon, Gospel, and Sticheron.
+2. After the two regular Kathismata, Sessional Hymns to the Fathers, then the Polyeleos with the Magnifications, and all the rest up to the Canon only of the Forerunner, that is, all three Sessional Hymns, the Graduals, Prokeimenon, Gospel, and Sticheron.
 3. 2 Canons for 14: of the Forerunner for 6, and to the Fathers for 8. Katavasia of the Triodion. After the 3rd Ode, Kontakion and Ikos, and Sessional Hymn of the Forerunner; **"Glory..."**, to the Fathers; **"Both now..."**, their Theotokion; after the 6th Ode, Kontakion and Ikos to the Fathers; after the 9th Ode, Exapostilarion of the Forerunner; **"Glory..."**, to the Fathers; **"Both now..."**, their Theotokion.
 4. At the Praises, 6 Stichera: 3 of the Forerunner, and 3 to the Fathers; **"Glory..."**, to the Fathers; **"Both now..."**, their Theotokion.
 5. Great Doxology; Troparion of the Forerunner; **"Glory..."**, to the Fathers; **"Both now..."**, Sunday Theotokion according to the Tone of the Fathers.
@@ -87,7 +87,7 @@ Cheese-fare Sunday, or to the First Saturday of the Fast.[^388]
 **At Vespers**
 1. Kathisma of the day: 18.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 3 of the Triodion, 3 of the Forerunner, and 4 of Theodore; **"Glory..."**, of Theodore; **"Both now..."**, Dogmatikon Theotokion of the Tone (1st Theotokion) of the departing Tone.
-3. After the Entrance, Prokimenon of the Triodion, and one Reading of the Triodion, and the second Prokimenon of the Triodion, then **"The Light of Christ"** (*Свѣтъ Христовъ*) with the candle, and the second Reading of the Triodion, then 3 Readings of the Forerunner, and **"Let my prayer be set forth"** (*Да исправится*), and the rest of the Presanctified.[^389]
+3. After the Entrance, Prokeimenon of the Triodion, and one Reading of the Triodion, and the second Prokeimenon of the Triodion, then **"The Light of Christ"** (*Свѣтъ Христовъ*) with the candle, and the second Reading of the Triodion, then 3 Readings of the Forerunner, and **"Let my prayer be set forth"** (*Да исправится*), and the rest of the Presanctified.[^389]
 If there is no Liturgy of the Presanctified, all is performed according to the Typikon of Cheese-fare Saturday here on page 261.[^390]
 
 **At Compline**
@@ -109,7 +109,7 @@ All according to the Typikon of Cheese-fare Saturday here on page 262, only:
 
 **At Great Vespers**
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 3 of the Resurrection, 4 of the Triodion, and 3 of the Forerunner; **"Glory..."**, of the Triodion; **"Both now..."**, Dogmatikon Theotokion of the Tone (1st Theotokion).
-2. Prokimenon of the day, and 3 Readings of the Forerunner.
+2. Prokeimenon of the day, and 3 Readings of the Forerunner.
 3. Aposticha of the Resurrection; **"Glory..."**, of the Forerunner; **"Both now..."**, of the Triodion.
 4. At the conclusion: Troparion of the Resurrection; **"Glory..."**, of the Forerunner; **"Both now..."**, **"To Your Most Pure Image"** (*Пречистому образу*).
 
@@ -145,7 +145,7 @@ At all the Hours, Troparion of the Resurrection, then **"Glory..."**: at the 1st
 **On Sunday evening, when the Feast occurs on Monday:**
 1. **"Blessed is the man"** (*Блаженъ мужъ*) (according to the Typikon, the 1st Antiphon).
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 4 of the Triodion, and 6 of the Forerunner; **"Glory..."**, of the Forerunner; **"Both now..."**, Dogmatikon Theotokion of the Tone (1st Theotokion) of the inheriting Tone.
-3. Entrance, Great Prokimenon of the Triodion, and 3 Readings of the Forerunner, and immediately **"Vouchsafe, O Lord"** (*Сподоби Господи*).
+3. Entrance, Great Prokeimenon of the Triodion, and 3 Readings of the Forerunner, and immediately **"Vouchsafe, O Lord"** (*Сподоби Господи*).
 4. Aposticha of the Triodion; **"Glory..."**, of the Forerunner; **"Both now..."**, Theotokion from the Sunday Aposticha according to the Tone of the inheriting Tone.
 5. After **"Now You dismiss"** (*Нынѣ отпущаеши*), Troparion of the Forerunner; **"Glory... Both now..."**, Sunday Theotokion according to the Tone of the Troparion.
 6. Ektenia: **"Have mercy on us, O God"** (*Помилуй насъ Боже*), and 3 great prostrations without the prayer, and the Great Dismissal.
@@ -158,7 +158,7 @@ At all the Hours, Troparion of the Resurrection, then **"Glory..."**: at the 1st
 All according to the Typikon written above for Sunday evening, only:
 1. Instead of **"Blessed is the man"** (*Блаженъ мужъ*), there is the Kathisma of the day.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), there are only 6 Stichera: 3 of the Triodion, and 3 of the Forerunner; **"Glory..."**, of the Forerunner; **"Both now..."**, Dogmatikon Theotokion of the Tone (1st Theotokion) of the inheriting Tone.
-3. After the Entrance with **"O Gladsome Light"** (*Свѣте тихій*), there are two Paremias of the Triodion, each with its own Prokimenon, then 3 Readings of the Forerunner.
+3. After the Entrance with **"O Gladsome Light"** (*Свѣте тихій*), there are two Paremias of the Triodion, each with its own Prokeimenon, then 3 Readings of the Forerunner.
 4. After the three prostrations which follow the Ektenia **"Have mercy on us, O God"** (*Помилуй насъ Боже*), there is the conclusion of the Typika (Obidnytsia), that is, **"All-Holy Trinity"** (*Всесвятая Троице*), **"Blessed be the name of the Lord"** (*Буди имя Господне*), **"I will bless the Lord"** (*Благословлю Господа*), **"It is truly right"** (*Достойно есть*), and Dismissal.[^394]
 
 ---
@@ -167,7 +167,7 @@ All according to the Typikon written above for Sunday evening, only:
 
 **On Wednesday evening, when the Feast occurs on Thursday:**
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), there are 10 Stichera: 6 of the Triodion, and 4 of the Forerunner; **"Glory..."**, of the Forerunner; **"Both now..."**, Dogmatikon Theotokion of the Tone (1st Theotokion) of the inheriting Tone.
-2. Immediately after the Readings of the Forerunner, **"Let my prayer be set forth"** (*Да исправится*), and in order the Liturgy of the Presanctified. If however the Finding occurs on Wednesday, then on Wednesday after **"Let my prayer be set forth"** (*Да исправится*) there is also the Prokimenon, Alleluia, and Apostle-Gospel of the Forerunner, and Communion Hymn **"Taste and see"** (*Вкусите*) and of the Forerunner. If the Finding occurs on Thursday, then on Wednesday evening there is no Apostle-Gospel of the Forerunner, but on the morrow on Thursday.
+2. Immediately after the Readings of the Forerunner, **"Let my prayer be set forth"** (*Да исправится*), and in order the Liturgy of the Presanctified. If however the Finding occurs on Wednesday, then on Wednesday after **"Let my prayer be set forth"** (*Да исправится*) there is also the Prokeimenon, Alleluia, and Apostle-Gospel of the Forerunner, and Communion Hymn **"Taste and see"** (*Вкусите*) and of the Forerunner. If the Finding occurs on Thursday, then on Wednesday evening there is no Apostle-Gospel of the Forerunner, but on the morrow on Thursday.
 
 **At Compline**
 1. On Sunday, Small Compline; after **"It is truly right"** (*Достойно есть*), Kontakion of the Forerunner.
@@ -192,7 +192,7 @@ All according to the general Typikon of a Saint with a Polyeleos just as outside
 Kontakion of the Temple; **"Glory..."**, Kontakion of the Forerunner; **"Both now..."**, **"O Protection of Christians"** (*Заступнице*); if however it is a Temple of the Mother of God, then after the Kontakion of the Forerunner: **"Glory... Both now..."**, Kontakion of the Temple. After **"More honorable than the Cherubim"** (*Честнѣйшую*), 3 great prostrations, then **"All-Holy Trinity"** (*Всесвятая Троице*), and Dismissal.
 
 **10. Finding of the Precious Head on the Second and Third Saturday of the Fast**
-All according to the general Typikon of a Saint with a Polyeleos on Saturday, only on Friday evening at Vespers there is the Kathisma of the day, and at **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Triodion, and 4 of the Forerunner; and before the Readings of the Forerunner there are two Paremias of the Triodion with their Prokimena, and with **"The Light of Christ"** (*Свѣтъ Христовъ*), then **"Let my prayer be set forth"** (*Да исправится*), and in order the Service of the Presanctified.
+All according to the general Typikon of a Saint with a Polyeleos on Saturday, only on Friday evening at Vespers there is the Kathisma of the day, and at **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Triodion, and 4 of the Forerunner; and before the Readings of the Forerunner there are two Paremias of the Triodion with their Prokeimena, and with **"The Light of Christ"** (*Свѣтъ Христовъ*), then **"Let my prayer be set forth"** (*Да исправится*), and in order the Service of the Presanctified.
 
 ---
 
@@ -310,7 +310,7 @@ It has the following 10 cases:
 Vespers is celebrated in one way on Sunday evening, in another way on Monday, Tuesday, and Thursday evening, and in another way on Wednesday evening.
 
 **A. On Sunday evening, when the Forefeast is on Monday:**
-All according to the general Typikon of the other Sunday evenings of the Holy Forty Days, with the Great Prokimenon, only:
+All according to the general Typikon of the other Sunday evenings of the Holy Forty Days, with the Great Prokeimenon, only:
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), after the 6 Stichera which are in the Triodion, there are 4 of the Forefeast; **"Glory... Both now..."**, of the Forefeast; and at the Aposticha, after the Stichera of the Triodion: **"Glory... Both now..."**, of the Forefeast.
 
 **B. On Monday, Tuesday, and Thursday evening, when the Forefeast is on Tuesday, Wednesday, and Friday:**

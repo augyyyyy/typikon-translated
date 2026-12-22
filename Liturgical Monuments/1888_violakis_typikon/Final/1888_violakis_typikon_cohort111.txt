@@ -169,7 +169,7 @@ The name Polyeleos is likewise given to the great chandelier suspended directly 
 
 **POTIRION**: The Holy Chalice. See **AGION POTIRION**.
 
-**PRAISE, PRAISES** (*αἶνος, ὁ*; pl. *αἶνοι, οἱ*; Slav. *Khvalitny* / *Хвалитны*): See also **ENI**. These festive psalms (Psalms 148–150 LXX) are chanted near the end of **Orthros** (Matins), immediately following the **Exapostilarion**. In Western churches, the Praises are known as Lauds.
+**PRAISE, PRAISES** (*αἶνος, ὁ*; pl. *αἶνοι, οἱ*; Slav. *Khvalitny* / *Хвалитны*): See also **ENI**. These festive psalms (Psalms 148–150 LXX) are chanted near the end of **Orthros** (Matins), immediately following the **Exapostilarion**. In Western churches, the Praises are known as Praises.
 
 **PRE-FEAST** (*προεόρτια, τά*): The canonical liturgical designation is the **FOREFEAST** (lit. 'pre-feast'). See **PROEORTIA**.
 
@@ -185,7 +185,7 @@ The name Polyeleos is likewise given to the great chandelier suspended directly 
 
 # Appendix: Dictionary of Terms Related to the Typikon
 
-## Extended Dictionary of Typikon Related Terms (Proeortia Concluded Part 2 – Proeortion – Proestos – Profitologion – Proimiakos Psalmos – Proistamenos – Prokimenon Part 1) [Demos, p. 1094 / TD-115]
+## Extended Dictionary of Typikon Related Terms (Proeortia Concluded Part 2 – Proeortion – Proestos – Profitologion – Proimiakos Psalmos – Proistamenos – Prokeimenon Part 1) [Demos, p. 1094 / TD-115]
 
 festal preparation is expressed in the hymns and prayers of this period.
 
@@ -207,7 +207,7 @@ festal preparation is expressed in the hymns and prayers of this period.
 
 # Appendix: Dictionary of Terms Related to the Typikon
 
-## Extended Dictionary of Typikon Related Terms (Prokimenon Concluded Part 2 – Prosfora – Proskynisis – Pros Kyrion, Ta – Proskomidi – Prosomion) [Demos, p. 1095 / TD-116]
+## Extended Dictionary of Typikon Related Terms (Prokeimenon Concluded Part 2 – Prosfora – Proskynisis – Pros Kyrion, Ta – Proskomidi – Prosomion) [Demos, p. 1095 / TD-116]
 
 one to four verses of the Psalm being employed.
 

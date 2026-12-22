@@ -100,11 +100,11 @@
 
 [^49]: Katavasia of Ode 1: *I shall open my mouth* (*Ѡ҆тве́рзꙋ ꙋ҆ста̀ моѧ̑*), theirmos of the Canon to the Most Holy Theotokos (Tone 4), standardly appointed during the Pre-Lenten period.
 
-[^50]: Ode 3 Heirmos: *There is none holy as Thou, O Lord my God* (*Нѣ́сть ст҃ъ, ꙗ҆́коже Ты̀, Гдⷵи Бж҃е мо́й*), based upon the Third Biblical Canticle (1 Kings 2:2 [1 Sam 2:2 MT], the Song of Hannah).
+[^50]: Ode 3 Irmos: *There is none holy as Thou, O Lord my God* (*Нѣ́сть ст҃ъ, ꙗ҆́коже Ты̀, Гдⷵи Бж҃е мо́й*), based upon the Third Biblical Canticle (1 Kings 2:2 [1 Sam 2:2 MT], the Song of Hannah).
 
 [^51]: Podoben incipit: *Speedily anticipate* (*Ско́рѡ предварѝ* / Greek: *Ταχὺ προκατάλαβε*). A standard Tone 4 prosomoion model hymn frequently appointed for sessional hymns, sedalia, and apolytikia.
 
-[^52]: Ode 4 Heirmos: *Christ is my power* (*Хрⷭто́съ мнѣ̀ си́ла* / *Christos mou dynamis*). Based upon the Fourth Biblical Canticle, the Prayer of the Prophet Habakkuk (Hab. 3:2–19).
+[^52]: Ode 4 Irmos: *Christ is my power* (*Хрⷭто́съ мнѣ̀ си́ла* / *Christos mou dynamis*). Based upon the Fourth Biblical Canticle, the Prayer of the Prophet Habakkuk (Hab. 3:2–19).
 
 [^53]: Philippians 2:7: "But made Himself of no reputation, and took upon Him the form of a servant, and was made in the likeness of men."
 
@@ -112,13 +112,13 @@
 
 [^55]: The washing of the disciples' feet: John 13:4–15, Christ's supreme manifestation of kenotic humility, setting a physical paradigm for Christian discipleship.
 
-[^56]: Ode 5 Heirmos: *By Thy divine light* (*Бж҃їимъ свѣ́томъ* / *Tō theio phengei sou*). Based upon the Fifth Biblical Canticle, the Prayer of Isaiah (Isa. 26:9–20).
+[^56]: Ode 5 Irmos: *By Thy divine light* (*Бж҃їимъ свѣ́томъ* / *Tō theio phengei sou*). Based upon the Fifth Biblical Canticle, the Prayer of Isaiah (Isa. 26:9–20).
 
 [^57]: Classical allusion: The Lydian chariot (*Лѵді́йскїѧ колесни́ца* / *Lydion harma*). An ancient proverbial Greek metaphor for swift racing and athletic velocity, adapted into Byzantine hymnography to illustrate that the humble Publican outstripped the fast-moving, virtuous Pharisee.
 
 [^58]: Psalm 109:2 (LXX Ps 109:2 / MT Ps 110:2): "The Lord shall send the rod of Thy power out of Zion: rule Thou in the midst of Thine enemies."
 
-[^59]: Ode 6 Heirmos: *The sea of life* (*Жите́йскагѡ мо́рѧ* / *Tou biou tēn thalassan*). Based upon the Sixth Biblical Canticle, the Prayer of Jonah from the belly of the sea monster (Jonah 2:3–10).
+[^59]: Ode 6 Irmos: *The sea of life* (*Жите́йскагѡ мо́рѧ* / *Tou biou tēn thalassan*). Based upon the Sixth Biblical Canticle, the Prayer of Jonah from the belly of the sea monster (Jonah 2:3–10).
 
 [^60]: Podoben incipit: *Seeking the highest* (*Вы́шнихъ и҆щѧ̀* / *Ta anō zētōn*). Tone 2 melodic model appointed for the Kontakion and Ikos.
 
@@ -146,15 +146,15 @@
 
 [^72]: Acts 23:8: "For the Sadducees say that there is no resurrection, neither angel, nor spirit: but the Pharisees confess both." The Kyivan synaxarion notes the etymology of Pharisee from the Hebrew *perushim* ("separated / set apart") and Sadducee from the priest Zadok (*Tsedek*, "righteousness").
 
-[^73]: Ode 7 Heirmos: *The God-fashioned furnace* (*Богозда́ннꙋю ѹ҆́бѡ пе́щь*). Based upon the Seventh Biblical Canticle, the Song of the Three Holy Children in Babylon (Dan. 3:26–56).
+[^73]: Ode 7 Irmos: *The God-fashioned furnace* (*Богозда́ннꙋю ѹ҆́бѡ пе́щь*). Based upon the Seventh Biblical Canticle, the Song of the Three Holy Children in Babylon (Dan. 3:26–56).
 
 [^74]: Romans 12:16: "Mind not high things, but condescend to men of low estate. Be not wise in your own conceits."
 
 [^75]: Genesis 28:12: The Vision of Jacob's Ladder ascending from earth to heaven, universally interpreted in Byzantine and Slavic hymnography as a type and figure of the Mother of God uniting heaven and earth through the Incarnation.
 
-[^76]: Ode 8 Heirmos: *From the flame Thou didst pour out dew* (*И҆з̾ пла́мени ст҃ы̑мъ ро́сꙋ и҆сточи́лъ є҆сѝ* / *Ek phlogos tois hosiois drosos epēgasas*). Based upon the Eighth Biblical Canticle, the Praise of the Three Holy Children (Dan. 3:57–88).
+[^76]: Ode 8 Irmos: *From the flame Thou didst pour out dew* (*И҆з̾ пла́мени ст҃ы̑мъ ро́сꙋ и҆сточи́лъ є҆сѝ* / *Ek phlogos tois hosiois drosos epēgasas*). Based upon the Eighth Biblical Canticle, the Praise of the Three Holy Children (Dan. 3:57–88).
 
-[^77]: Ode 9 Heirmos: *It is not possible for men to see God* (*Бг҃а чл҃кѡмъ невозмо́жно ви́дѣти* / *Theon anthrōpois idein adynaton*). Based upon the Ninth Biblical Canticle, the Magnificat and Benedictus (Luke 1:46–55, 68–79).
+[^77]: Ode 9 Irmos: *It is not possible for men to see God* (*Бг҃а чл҃кѡмъ невозмо́жно ви́дѣти* / *Theon anthrōpois idein adynaton*). Based upon the Ninth Biblical Canticle, the Magnificat and Benedictus (Luke 1:46–55, 68–79).
 
 [^78]: Matthew 5:3: "Blessed are the poor in spirit: for theirs is the kingdom of heaven."
 
@@ -200,27 +200,27 @@
 
 [^99]: St. Joseph the Hymnographer (c. 816–886), prolific Byzantine hymnographer who composed the Matins canons of the Lenten Triodion for the pre-Lenten Sundays and weekdays.
 
-[^100]: Ode 1 Heirmos: *Moses' song...* (*Мосѵсе́йскꙋю пѣ́снь*). Based upon the First Biblical Canticle, the Song of Moses at the Red Sea (Exod. 15:1–19).
+[^100]: Ode 1 Irmos: *Moses' song...* (*Мосѵсе́йскꙋю пѣ́снь*). Based upon the First Biblical Canticle, the Song of Moses at the Red Sea (Exod. 15:1–19).
 
 [^101]: Exodus 15:1–2: "Then sang Moses and the children of Israel this song unto the Lord... The Lord is my strength and song, and He is become my salvation: He is my God, and I will prepare Him an habitation."
 
-[^102]: Tone 4 Heirmos incipit: *I shall open my mouth* (*Ѿве́рзꙋ ѹ҆ста̀ моя̀* / Greek: *Anoixō to stoma mou*), the standard model melody for Ode 1 of the Canon to the Theotokos.
+[^102]: Tone 4 Irmos incipit: *I shall open my mouth* (*Ѿве́рзꙋ ѹ҆ста̀ моя̀* / Greek: *Anoixō to stoma mou*), the standard model melody for Ode 1 of the Canon to the Theotokos.
 
-[^103]: Ode 3 Heirmos: *My barren mind...* (*Непло́днаго ми ѹ҆ма̀* / Greek: *Steirōthenta mou ton noun*). Based upon the Third Biblical Canticle, the Prayer of Hannah (1 Sam. [1 Kgs.] 2:1–10).
+[^103]: Ode 3 Irmos: *My barren mind...* (*Непло́днаго ми ѹ҆ма̀* / Greek: *Steirōthenta mou ton noun*). Based upon the Third Biblical Canticle, the Prayer of Hannah (1 Sam. [1 Kgs.] 2:1–10).
 
 [^104]: Tone 1 podoben incipit: *The soldiers keeping watch* (*Гро́бъ тво́й, Сп҃се* / Greek: *Ton taphon sou, Sōtēr*).
 
 [^105]: Luke 15:18, 21: "Father, I have sinned against heaven, and before thee, and am no more worthy to be called thy son."
 
-[^106]: Ode 4 Heirmos: *Foreseeing Thy birth from the Virgin...* (*Ѿ Дв҃ы твоѐ рожество̀*). Based upon the Fourth Biblical Canticle, the Prayer of Habakkuk (Hab. 3:1–19).
+[^106]: Ode 4 Irmos: *Foreseeing Thy birth from the Virgin...* (*Ѿ Дв҃ы твоѐ рожество̀*). Based upon the Fourth Biblical Canticle, the Prayer of Habakkuk (Hab. 3:1–19).
 
 [^107]: Habakkuk 3:2–3 (LXX Hab. 3:2–3): "O Lord, I have heard Thy report, and was afraid: O Lord, I considered Thy works, and was astonished... God shall come from Teman, and the Holy One from the mount of Paran [the mount overshadowed]."
 
-[^108]: Ode 5 Heirmos: *The night having passed...* (*Но́щи преше́дшей* / Greek: *Tēs nyktos parelthousēs*). Based upon the Fifth Biblical Canticle, the Prayer of Isaiah (Isa. 26:9–20).
+[^108]: Ode 5 Irmos: *The night having passed...* (*Но́щи преше́дшей* / Greek: *Tēs nyktos parelthousēs*). Based upon the Fifth Biblical Canticle, the Prayer of Isaiah (Isa. 26:9–20).
 
-[^109]: Ode 6 Heirmos: *The depth of transgressions...* (*Глꙋбина̀ съгрѣше́нїй* / Greek: *Vythos hamartēmatōn*). Based upon the Sixth Biblical Canticle, the Prayer of Jonah (Jonah 2:1–10).
+[^109]: Ode 6 Irmos: *The depth of transgressions...* (*Глꙋбина̀ съгрѣше́нїй* / Greek: *Vythos hamartēmatōn*). Based upon the Sixth Biblical Canticle, the Prayer of Jonah (Jonah 2:1–10).
 
-[^110]: Alternate Ode 6 Heirmos: *In the depth of sins...* (*Въ глꙋбинѣ̀ грѣхѡ́въ* / Greek: *En vythō ptaismatōn*). Also based upon the Sixth Biblical Canticle (Jonah 2:1–10).
+[^110]: Alternate Ode 6 Irmos: *In the depth of sins...* (*Въ глꙋбинѣ̀ грѣхѡ́въ* / Greek: *En vythō ptaismatōn*). Also based upon the Sixth Biblical Canticle (Jonah 2:1–10).
 
 [^111]: Tone 3 podoben incipit: *Today the Virgin* (*Дѣ́ва дне́сь* / Greek: *Hē Parthenos sēmeron*), the famous kontakion melody of St. Romanos the Melodist.
 
@@ -232,15 +232,15 @@
 
 [^115]: Luke 10:19: "Behold, I give unto you power to tread on serpents and scorpions, and over all the power of the enemy: and nothing shall by any means hurt you."
 
-[^116]: Ode 7 Heirmos: *Likening themselves unto the Cherubim...* (*Херꙋві́мѡмъ подо́бящеся*). Based upon the Seventh Biblical Canticle, the Prayer of Azariah and Song of the Three Holy Children (Dan. 3:26–56).
+[^116]: Ode 7 Irmos: *Likening themselves unto the Cherubim...* (*Херꙋві́мѡмъ подо́бящеся*). Based upon the Seventh Biblical Canticle, the Prayer of Azariah and Song of the Three Holy Children (Dan. 3:26–56).
 
 [^117]: Daniel 3:27–28: "For Thou art righteous in all the things that Thou hast done to us: yea, true are all Thy works, Thy ways are right, and all Thy judgments truth."
 
-[^118]: Ode 8 Heirmos: *In the bush unto Moses...* (*Въ кꙋпи́нѣ Мосѵ́си*). Based upon the Eighth Biblical Canticle, the Praise of the Three Holy Children (Dan. 3:57–88).
+[^118]: Ode 8 Irmos: *In the bush unto Moses...* (*Въ кꙋпи́нѣ Мосѵ́си*). Based upon the Eighth Biblical Canticle, the Praise of the Three Holy Children (Dan. 3:57–88).
 
 [^119]: Exodus 3:2; Daniel 3:57: "Praise the Lord, sing and supremely exalt Him unto all ages."
 
-[^120]: Ode 9 Heirmos: *Who among the earthborn hath heard...* (*Ѡ҆ земны́хъ кто́ слы́ша*). Based upon the Ninth Biblical Canticle, the Magnificat and Benedictus (Luke 1:46–55, 68–79).
+[^120]: Ode 9 Irmos: *Who among the earthborn hath heard...* (*Ѡ҆ земны́хъ кто́ слы́ша*). Based upon the Ninth Biblical Canticle, the Magnificat and Benedictus (Luke 1:46–55, 68–79).
 
 [^121]: Tone 2 podoben incipit: *Give ear, ye women* (*Же́ны ѹ҆слы́шите* / Greek: *Gynaikes akoutisthēte*), the standard model melody for Lenten and Paschal exapostilaria composed by St. Theodore the Studite.
 
@@ -304,25 +304,25 @@
 
 [^151]: Acrostic of the Meatfare Canon: In the Triadica and Theotokia of the canon, the initial letters spell out in Greek / Slavonic: *Недосто́йнаго Ѳео́дѡра* ("Of unworthy Theodore").
 
-[^152]: Ode 1 Heirmos: *Let us, O peoples, sing a song...* (*Пѣ́снь въспѣ́мъ лю́дїе* / Greek: *Asōmen pantes laoi*). Based upon the First Biblical Canticle, the Song of Moses at the Red Sea (Exod. 15:1–19).
+[^152]: Ode 1 Irmos: *Let us, O peoples, sing a song...* (*Пѣ́снь въспѣ́мъ лю́дїе* / Greek: *Asōmen pantes laoi*). Based upon the First Biblical Canticle, the Song of Moses at the Red Sea (Exod. 15:1–19).
 
 [^153]: Internal folio cross-reference: *Л҃ г҃* ("folio 33", physical leaf p51), referring to the Katavasia of the Meatfare Canon.
 
-[^154]: Ode 2 Heirmos: *See, see that I am your God...* (*Ви́дите ви́дите, ꙗ҆́кѡ а҆́зъ є҆́смъ* / Greek: *Idete idete, hoti egō eimi*). Based upon the Second Biblical Canticle, the Song of Moses in Deuteronomy (Deut. 32:1–43). The Second Ode is chanted only during Great Lent and on Meatfare Saturday in the Byzantine rite.
+[^154]: Ode 2 Irmos: *See, see that I am your God...* (*Ви́дите ви́дите, ꙗ҆́кѡ а҆́зъ є҆́смъ* / Greek: *Idete idete, hoti egō eimi*). Based upon the Second Biblical Canticle, the Song of Moses in Deuteronomy (Deut. 32:1–43). The Second Ode is chanted only during Great Lent and on Meatfare Saturday in the Byzantine rite.
 
 [^155]: Deuteronomy 32:39: "See now that I, even I, am He, and there is no god with Me: I kill, and I make alive; I wound, and I heal: neither is there any that can deliver out of My hand."
 
-[^156]: Ode 3 Heirmos: *O Word of God, Who with Thine own hand didst establish the heavens...* (*Ѹ҆твержде́й рꙋко́ю свое́ю Сло́ве Бж҃їй небеса̀* / Greek: *Ouranias hapsidos* / *Ho stereōsas tē cheiri sou*). Based upon the Third Biblical Canticle, the Prayer of Hannah (1 Sam. [1 Kgs.] 2:1–10) and Psalm 101:26 (LXX Ps. 101:26 / MT Ps. 102:25).
+[^156]: Ode 3 Irmos: *O Word of God, Who with Thine own hand didst establish the heavens...* (*Ѹ҆твержде́й рꙋко́ю свое́ю Сло́ве Бж҃їй небеса̀* / Greek: *Ouranias hapsidos* / *Ho stereōsas tē cheiri sou*). Based upon the Third Biblical Canticle, the Prayer of Hannah (1 Sam. [1 Kgs.] 2:1–10) and Psalm 101:26 (LXX Ps. 101:26 / MT Ps. 102:25).
 
 [^157]: Tone 5 podoben incipit: *The Word co-unoriginate* (*Собезнача́льное Сло́во* / Greek: *Ton synanarchon Logon*). The sessional hymn commemorates Christ's death and victory over Hades, pleading for the departed.
 
 [^158]: Patristic reading appointed after the Third Ode of the Canon at Saturday Matins, typically drawn from the funeral discourses of the Holy Fathers (such as St. John Chrysostom or St. Gregory the Theologian).
 
-[^159]: Ode 4 Heirmos: Habakkuk 3:3 (Fourth Biblical Canticle): "God came from Teman, and the Holy One from mount Paran... His glory covered the heavens, and the earth was full of His praise." In Byzantine hymnography, the overshadowing mountain typifies the Mother of God.
+[^159]: Ode 4 Irmos: Habakkuk 3:3 (Fourth Biblical Canticle): "God came from Teman, and the Holy One from mount Paran... His glory covered the heavens, and the earth was full of His praise." In Byzantine hymnography, the overshadowing mountain typifies the Mother of God.
 
-[^160]: Ode 5 Heirmos: Isaiah 26:9 (Fifth Biblical Canticle): "With my soul have I desired Thee in the night; yea, with my spirit within me will I seek Thee early: for when Thy judgments are in the earth, the inhabitants of the world will learn righteousness."
+[^160]: Ode 5 Irmos: Isaiah 26:9 (Fifth Biblical Canticle): "With my soul have I desired Thee in the night; yea, with my spirit within me will I seek Thee early: for when Thy judgments are in the earth, the inhabitants of the world will learn righteousness."
 
-[^161]: Ode 6 Heirmos: Jonah 2:1–9 (Sixth Biblical Canticle): Jonah's prayer from the belly of the sea-monster ("Out of the belly of hell cried I, and Thou heardest my voice"), typifying Christ's three-day burial and resurrection, and the soul's cry for deliverance from the pit of corruption.
+[^161]: Ode 6 Irmos: Jonah 2:1–9 (Sixth Biblical Canticle): Jonah's prayer from the belly of the sea-monster ("Out of the belly of hell cried I, and Thou heardest my voice"), typifying Christ's three-day burial and resurrection, and the soul's cry for deliverance from the pit of corruption.
 
 [^162]: Isaiah 11:1: "And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots."
 
@@ -372,15 +372,15 @@
 
 [^185]: The traditional Byzantine physiological and mystical parallelism between the forty-day embryonic formation of man and the forty-day post-mortem dissolution of the body, expounding the liturgical appointments of the 3rd, 9th, and 40th day memorial services (*tritina*, *devyatina*, *sorochyna*).
 
-[^186]: Ode 7 Heirmos: Psalm 101:26 (LXX Ps. 101:26 / MT Ps. 102:25) and Daniel 3:26, 52 (Song of the Three Holy Children / Seventh Biblical Canticle: "Blessed art Thou, O Lord God of our fathers: and to be praised and glorified unto ages").
+[^186]: Ode 7 Irmos: Psalm 101:26 (LXX Ps. 101:26 / MT Ps. 102:25) and Daniel 3:26, 52 (Song of the Three Holy Children / Seventh Biblical Canticle: "Blessed art Thou, O Lord God of our fathers: and to be praised and glorified unto ages").
 
-[^187]: Ode 8 Heirmos: Exodus 3:1–6 (The burning bush upon Mount Horeb) and Daniel 3:56–88 (The Song of the Three Holy Children / Eighth Biblical Canticle: "O all ye works of the Lord, bless ye the Lord: praise and exalt Him above all forever").
+[^187]: Ode 8 Irmos: Exodus 3:1–6 (The burning bush upon Mount Horeb) and Daniel 3:56–88 (The Song of the Three Holy Children / Eighth Biblical Canticle: "O all ye works of the Lord, bless ye the Lord: praise and exalt Him above all forever").
 
 [^188]: 1 Corinthians 4:5: "Therefore judge nothing before the time, until the Lord come, who both will bring to light the hidden things of darkness, and will make manifest the counsels of the hearts."
 
 [^189]: Song of Songs (Song of Solomon) 4:12: "A garden enclosed is my sister, my spouse; a spring shut up, a fountain sealed." The traditional Marian type of perpetual virginity and life-giving grace.
 
-[^190]: Ode 9 Heirmos (*Проявленнаго на Горѣ Законодавцу* / *Proyavlyennago na Gorye Zakonodavtsu*). Greek incipit: *Τὸν ἐπὶ Σινᾶ τῷ Μωσεῖ νομοθετήσαντα* (or collated variant *Τὸν ἐν τῇ βάτῳ τῷ Μωσεῖ*). The heirmos links the theophany of the unburnt bush on Mount Sinai (Exod. 3:1–6) with the virginal childbearing of the Mother of God, through which salvation is granted unto the faithful (Luke 1:46–55).
+[^190]: Ode 9 Irmos (*Проявленнаго на Горѣ Законодавцу* / *Proyavlyennago na Gorye Zakonodavtsu*). Greek incipit: *Τὸν ἐπὶ Σινᾶ τῷ Μωσεῖ νομοθετήσαντα* (or collated variant *Τὸν ἐν τῇ βάτῳ τῷ Μωσεῖ*). The irmos links the theophany of the unburnt bush on Mount Sinai (Exod. 3:1–6) with the virginal childbearing of the Mother of God, through which salvation is granted unto the faithful (Luke 1:46–55).
 
 [^191]: The extensive hymnography of Meatfare Saturday is renowned for its exhaustive enumeration of diverse manners of mortal end—lightning, thunderbolts, earthquakes, maritime shipwreck, venomous beasts, violent assault, falls from precipices, war, hanging, and sudden unprovided death—pleading that Christ the righteous Judge extend His merciful rest unto all who departed in Orthodox faith, regardless of circumstance.
 
@@ -422,7 +422,7 @@
 
 [^210]: The Canon of Meatfare Sunday is a monumental work of Saint Theodore the Studite (759–826), structured upon the biblical Canticle of Moses (Exod. 15:1–19), meditating upon the terrors of the general judgment, the opening of the books of conscience, and the separation of the sheep and the goats.
 
-[^211]: Ode 3 Heirmos (*Утверди Господи на камени недвижимом* / *Utverdi Hospodi na kameni nedvizhimom*). Greek incipit: *Στερέωσον Κύριε, ἐπὶ τὴν ἄσειστον πέτραν*. Structured upon the biblical Canticle of Hannah (1 Kings 2:2 [LXX 1 Reg. 2:2 / 1 Sam. 2:2]: "There is none holy as the Lord, and none righteous as our God").
+[^211]: Ode 3 Irmos (*Утверди Господи на камени недвижимом* / *Utverdi Hospodi na kameni nedvizhimom*). Greek incipit: *Στερέωσον Κύριε, ἐπὶ τὴν ἄσειστον πέτραν*. Structured upon the biblical Canticle of Hannah (1 Kings 2:2 [LXX 1 Reg. 2:2 / 1 Sam. 2:2]: "There is none holy as the Lord, and none righteous as our God").
 
 [^212]: Sessional Hymn (Sessional Hymn) Tone 4, Melodic model: *Гробъ твой* (*Hrob tvoy*, "Thy tomb, O Savior" / Greek: *Τὸν τάφον σου Σωτήρ*). The hymn pleads for deliverance from the goats on the left hand and placement with the sheep on the right hand at the Dread Judgment (Matt. 25:32–33).
 
@@ -430,13 +430,13 @@
 
 [^214]: Rubric for the patristic reading (*И чтенїе*) appointed after the Sessional hymns of Ode 3, drawn from the *Commentary Gospel* (*Учительное Евангелїе*) or the homilies of St. Ephrem the Syrian on the Dread Judgment and repentance.
 
-[^215]: Ode 4 Heirmos (*Услыша Пророкъ пришествїе твое Господи* / *Uslysha Prorok prishestviye tvoye Hospodi*). Greek incipit: *Ἀκήκοεν ὁ Προφήτης*. Structured upon the biblical Canticle of Habakkuk (Hab. 3:2 [LXX]: "O Lord, I heard Thy report, and was afraid: O Lord, I considered Thy works, and was amazed").
+[^215]: Ode 4 Irmos (*Услыша Пророкъ пришествїе твое Господи* / *Uslysha Prorok prishestviye tvoye Hospodi*). Greek incipit: *Ἀκήκοεν ὁ Προφήτης*. Structured upon the biblical Canticle of Habakkuk (Hab. 3:2 [LXX]: "O Lord, I heard Thy report, and was afraid: O Lord, I considered Thy works, and was amazed").
 
 [^216]: Triadikon of Ode 4: The marginal annotation *Зрѝ* ("Mark!") draws attention to the orthodox patristic formulation of the hypostatic properties: the Son begotten of the Father (*рожественнѣ, зане и рожденїе*), and the Holy Spirit proceeding from the Father (*происходнѣ, зане и схожденїе*), emphasizing the single monarchical source of the Godhead in the Father against the Western *Filioque* addition.
 
-[^217]: Ode 5 Heirmos (*Из нощи утреннюща человеколюбче* / *Iz noshchi utrennyushcha chelovyekolyubche*). Greek incipit: *Ἐκ νυκτὸς ὀρθρίζοντα φιλάνθρωπε*. Structured upon the biblical Canticle of Isaiah (Isa. 26:9: "From night until morning my spirit seeks Thee, O God, for Thy light is upon the earth").
+[^217]: Ode 5 Irmos (*Из нощи утреннюща человеколюбче* / *Iz noshchi utrennyushcha chelovyekolyubche*). Greek incipit: *Ἐκ νυκτὸς ὀρθρίζοντα φιλάνθρωπε*. Structured upon the biblical Canticle of Isaiah (Isa. 26:9: "From night until morning my spirit seeks Thee, O God, for Thy light is upon the earth").
 
-[^218]: Ode 6 Heirmos (*Возопихъ всѣмъ сердцемъ моимъ* / *Vozopikh vsim sertsem moyim*). Greek incipit: *Ἐβόησα ἐν ὅλῃ καρδίᾳ μου*. Structured upon the biblical Canticle of Jonah (Jonah 2:3, 7 [LXX]: "I cried by reason of mine affliction unto the Lord, and He heard me; out of the belly of hell cried I, and Thou heardest my voice").
+[^218]: Ode 6 Irmos (*Возопихъ всѣмъ сердцемъ моимъ* / *Vozopikh vsim sertsem moyim*). Greek incipit: *Ἐβόησα ἐν ὅλῃ καρδίᾳ μου*. Structured upon the biblical Canticle of Jonah (Jonah 2:3, 7 [LXX]: "I cried by reason of mine affliction unto the Lord, and He heard me; out of the belly of hell cried I, and Thou heardest my voice").
 
 [^219]: The Kontakion of Meatfare Sunday (*Егда прїидеши Боже на землю съ славою* / *Egda priydeshi Bozhe na zemlyu s slavoyu*), composed in Tone 1 by Saint Romanos the Melodist (fl. 6th c.), depicting the apocalyptic scene of the general resurrection, the river of fire, and the opening of the books of conscience (Dan. 7:9–10; Matt. 25:31–46).
 
@@ -464,17 +464,17 @@
 
 [^231]: Concluding theological synthesis of the Kyivan Synaxarion: The Kingdom of Heaven is defined as eternal co-dwelling (*сполмешканє*) and perpetual illumination with God, whereas hell is defined fundamentally as estrangement from God (*ѿ Бога ѿдаленєся*) and eternal remorse of conscience.
 
-[^232]: Ode 7 Heirmos (*Согрѣшихомъ, и беззаконовахомъ* / *Sohryeshikhom, i bezzakonovakhom*). Greek incipit: *Ἡμάρτομεν, ἠνομήσαμεν*. Structured upon the Prayer of the Three Holy Youths in the Babylonian furnace (Dan. 3:29–30, 52 [LXX]: "We have sinned, we have transgressed... blessed art Thou, O Lord God of our fathers").
+[^232]: Ode 7 Irmos (*Согрѣшихомъ, и беззаконовахомъ* / *Sohryeshikhom, i bezzakonovakhom*). Greek incipit: *Ἡμάρτομεν, ἠνομήσαμεν*. Structured upon the Prayer of the Three Holy Youths in the Babylonian furnace (Dan. 3:29–30, 52 [LXX]: "We have sinned, we have transgressed... blessed art Thou, O Lord God of our fathers").
 
 [^233]: Triadikon of Ode 7: Classical Cappadocian trinitarian hymn affirming one divine essence (*едино существомъ*), three Hypostases (*три в лицѣхъ*), and a single indivisible divine power, will, and operation (*едина сила, хотѣнїе, и дѣйство*).
 
-[^234]: Ode 8 Heirmos (*Егоже воинства небесная славят* / *Yego zhe voinstva nebesnaya slavyat*). Greek incipit: *Ὃν στρατιαὶ οὐρανῶν δοξάζουσι*. Structured upon the biblical Canticle of the Three Holy Children in the Babylonian furnace (Dan. 3:57–88 [LXX]: "O all ye works of the Lord, bless ye the Lord: praise and exalt Him above all forever").
+[^234]: Ode 8 Irmos (*Егоже воинства небесная славят* / *Yego zhe voinstva nebesnaya slavyat*). Greek incipit: *Ὃν στρατιαὶ οὐρανῶν δοξάζουσι*. Structured upon the biblical Canticle of the Three Holy Children in the Babylonian furnace (Dan. 3:57–88 [LXX]: "O all ye works of the Lord, bless ye the Lord: praise and exalt Him above all forever").
 
 [^235]: Eschatological troparia of Ode 8, meditating upon the unquenchable fire (*негасимый огнь*), the gnawing worm (*червь скрежещущій*), and the separation of souls at the dread tribunal (Mark 9:44, 48; Matt. 25:31–46).
 
 [^236]: Triadikon of Ode 8: Classical Cappadocian patristic synthesis professing the unity of the divine essence (*единаго Бога по существу чту*) while distinguishing the three Hypostases (*три составы пою опредѣлителнѣ*) as one single Godhead in three Persons (*бж҃тво едино въ трїехъ лицѣхъ*).
 
-[^237]: Ode 9 Heirmos (*Безсѣменна зачатія рожество несказанное* / *Bezsemyenna zachatiya rozhestvo neskazannoye*). Greek incipit: *Ἀσπόρου συλλήψεως ὁ τόκος ἄφραστος*. A classical Theotokion-heirmos celebrating the virginal conception and birth of Christ as the cosmic renewal of human nature (Luke 1:48).
+[^237]: Ode 9 Irmos (*Безсѣменна зачатія рожество несказанное* / *Bezsemyenna zachatiya rozhestvo neskazannoye*). Greek incipit: *Ἀσπόρου συλλήψεως ὁ τόκος ἄφραστος*. A classical Theotokion-irmos celebrating the virginal conception and birth of Christ as the cosmic renewal of human nature (Luke 1:48).
 
 [^238]: Troparia of Ode 9 invoking Moses trembling when he beheld the back parts of God on Mount Sinai (Exod. 33:20–23; Heb. 12:21) and Daniel filled with dread before the fiery tribunal of the Ancient of Days (Dan. 7:9–15, 28).
 
@@ -556,7 +556,7 @@
 
 [^277]: The ascetic Catecheses (*Оглашения*) of Saint Theodore the Studite (*Ѡ҆глаше́нїа Стꙋди́това*, PG 99:503–688) appointed to be read during the First Hour on weekdays throughout Great Lent according to the ancient Studite and Sabbaite monastic Typika.
 
-[^278]: Rubrical instruction for the Ecclesiarch (*Є҆кклисїа́рхъ*) and Canonarch (*Канаона́рхъ*) regulating the precise liturgical protocol for chanting the Sixth Hour Troparion and announcing the tone of the Old Testament Paroimia Prokimena without prefacing them with the standard liturgical titles.
+[^278]: Rubrical instruction for the Ecclesiarch (*Є҆кклисїа́рхъ*) and Canonarch (*Канаона́рхъ*) regulating the precise liturgical protocol for chanting the Sixth Hour Troparion and announcing the tone of the Old Testament Paroimia Prokeimena without prefacing them with the standard liturgical titles.
 
 [^279]: Ancient canonical and liturgical decree rooted in the Palestinian Sabbaite tradition, prohibiting the celebration of both the full Divine Liturgy and the Liturgy of the Presanctified Gifts on Wednesday and Friday of Cheesefare Week because full aliturgical fasting discipline begins on these days.
 
@@ -580,19 +580,19 @@
 
 [^289]: Patristic reading from the Lenten Sobornik: the Homily of Saint Anastasius, Abbot of Mount Sinai (*In psalmum sextum*, PG 89:1077–1116) appointed for Matins of Cheesefare Thursday.
 
-[^290]: Marginal cross-reference in body rubric: `л҃ п҃ѕ.` (see fol. 86), referencing folio 86 of the 1640 Kyiv Triodion (physical leaf p100), governing the rule of combining Octoechos, Menaion, and Triodion canons when the Tri-ode has two heirmoi.
+[^290]: Marginal cross-reference in body rubric: `л҃ п҃ѕ.` (see fol. 86), referencing folio 86 of the 1640 Kyiv Triodion (physical leaf p100), governing the rule of combining Octoechos, Menaion, and Triodion canons when the Tri-ode has two irmoi.
 
-[^291]: The second Heirmos of Ode 4 (`Прише́лъ є҆сѝ ѿ дв҃ы`, Greek: `Ἐλήλυθας ἐκ Παρθένου`) is appointed from the ancient Byzantine Triodion canon of Saint Joseph the Hymnographer for Cheesefare Thursday.
+[^291]: The second Irmos of Ode 4 (`Прише́лъ є҆сѝ ѿ дв҃ы`, Greek: `Ἐλήλυθας ἐκ Παρθένου`) is appointed from the ancient Byzantine Triodion canon of Saint Joseph the Hymnographer for Cheesefare Thursday.
 
 [^292]: The penitential prayer alludes to the Prayer of Manasseh, King of Judah (2 Chron. 33; Ode 12 of the liturgical Psalter), a central patristic paradigm of contrition appointed throughout the services of Great Lent.
 
-[^293]: The second Heirmos of Ode 8 (`ᲊстраши́сѧ ѿроко́въ чⷭ҇тыхъ`, Greek: `Ἔπτηξε παίδων εὐαγῶν`) commemorates the Three Holy Youths in the Babylonian furnace (Dan. 3), whose bodily incorruption through ascetic abstinence typifies the spiritual victory of the Fast.
+[^293]: The second Irmos of Ode 8 (`ᲊстраши́сѧ ѿроко́въ чⷭ҇тыхъ`, Greek: `Ἔπτηξε παίδων εὐαγῶν`) commemorates the Three Holy Youths in the Babylonian furnace (Dan. 3), whose bodily incorruption through ascetic abstinence typifies the spiritual victory of the Fast.
 
 [^294]: Typological allusion to the murder of Abel by Cain (Gen. 4:3–8), contrasted in Lenten hymnography with the sincere and blameless spiritual offering of bodily mortification and prayer.
 
 [^295]: Kyivan theological rendering: `по ᲂу҆поста́си` (hypostatically / according to hypostasis), articulating Chalcedonian and Damascene Christology regarding the substantial union of divine and human natures in the incarnate Word.
 
-[^296]: The second Heirmos of Ode 9 (`Невъмѣсти́магѡ Бг҃а`, Greek: `Τὸν ἀχώρητον Θεόν`), celebrating the divine maternity of the Theotokos whose womb contained the uncontainable Word.
+[^296]: The second Irmos of Ode 9 (`Невъмѣсти́магѡ Бг҃а`, Greek: `Τὸν ἀχώρητον Θεόν`), celebrating the divine maternity of the Theotokos whose womb contained the uncontainable Word.
 
 [^297]: In the 1640 Kyiv Triodion, the rubric reads: `Свѣти́ленъ, Гла́съ, И҆, Сла́ва въ вы́шнихъ:`, omitting the specific Tone number of the Exapostilarion before the Lesser Doxology (*Gloria in excelsis*).
 
@@ -604,9 +604,9 @@
 
 [^301]: Patristic readings appointed for Matins of Cheesefare Friday: Saint Basil the Great's *De Jejunio*, Homilia I (*In illud: Clama ne cesses... Canite in initio mensis tuba*, PG 31:163–184) and his ascetic work *Sermo asceticus* (*Quomodo monacho se gerere oporteat*, PG 31:619–626).
 
-[^302]: Liturgical rule governing the synthesis of the Octoechos, Menaion, and Triodion canons: when the Triodion appoints a double-heirmos Tri-ode (such as those by Saint Joseph the Hymnographer), the corresponding Odes from the Octoechos and the Menaion are entirely omitted to accommodate the twofold heirmological structure.
+[^302]: Liturgical rule governing the synthesis of the Octoechos, Menaion, and Triodion canons: when the Triodion appoints a double-irmos Tri-ode (such as those by Saint Joseph the Hymnographer), the corresponding Odes from the Octoechos and the Menaion are entirely omitted to accommodate the twofold heirmological structure.
 
-[^303]: The Heirmos of Ode 5 (`Вскꙋ́ю мѧ ѿри́нꙋлъ є҆сѝ`, Greek: `Ἵνα τί με ἀπώσω`), drawn from Psalm 87:15 (LXX) and Isaiah 26:9, expressing the soul's alienation from God through sin and its longing for restoration through the light of divine commandments.
+[^303]: The Irmos of Ode 5 (`Вскꙋ́ю мѧ ѿри́нꙋлъ є҆сѝ`, Greek: `Ἵνα τί με ἀπώσω`), drawn from Psalm 87:15 (LXX) and Isaiah 26:9, expressing the soul's alienation from God through sin and its longing for restoration through the light of divine commandments.
 
 [^304]: Scriptural allusion to the forty-day fast of the Prophet Moses on Mount Sinai (Exod. 24:18, 34:28) as the biblical prototype of the contemplative vision of God (*theoria*) attained through ascetic purification.
 
@@ -618,13 +618,13 @@
 
 [^308]: Typological inversion of the Babylonian furnace (Dan. 3) and the parable of Dives and Lazarus (Luke 16:19–31): the fire of penitential tears willingly endured during the Fast consumes carnal passions and delivers the faithful from the unquenchable fire of Gehenna.
 
-[^309]: The Heirmos of the Tri-ode for Cheesefare Friday (`По зако́нꙋ ѻ҆́тчꙋ`, Greek: `Νόμοις πατρῴοις`) was composed by Saint Joseph the Hymnographer (c. 816–886), one of the principal Byzantine melodists of the Triodion.
+[^309]: The Irmos of the Tri-ode for Cheesefare Friday (`По зако́нꙋ ѻ҆́тчꙋ`, Greek: `Νόμοις πατρῴοις`) was composed by Saint Joseph the Hymnographer (c. 816–886), one of the principal Byzantine melodists of the Triodion.
 
 [^310]: Scriptural citation of Ephesians 2:14: `граде́жа средостѣ́нїе разорн́выи` ("having broken down the middle wall of partition between us"), uniting heaven and earth and inaugurating the spiritual peace of the Fast.
 
 [^311]: Strict Cappadocian Trinitarian theology articulates the personal (hypostatic) incommunicability within the consubstantial Trinity: `ни Ѻ҆ц҃ꙋ̀ и҆зстꙋпи́вшꙋ въ Сн҃а, нижѐ Сн҃ꙋ премѣ́ншивсѧ въ и҆схожде́нїе` ("the Father not having passed over into the Son, nor the Son having changed into the procession [proper to the Holy Spirit]"), excluding both Sabellian modalism and subordinationism.
 
-[^312]: The second Heirmos of Ode 9 (`Недоꙋмѣ́етъ всѧ́къ ꙗ҆зы́къ`, Greek: `Ἀπορεῖ πᾶσα γλῶσσα`), drawn from the Ninth Ode of the Theotokos Canon, acknowledging the inadequacy of all created human and angelic language to articulate the mystery of the Incarnation.
+[^312]: The second Irmos of Ode 9 (`Недоꙋмѣ́етъ всѧ́къ ꙗ҆зы́къ`, Greek: `Ἀπορεῖ πᾶσα γλῶσσα`), drawn from the Ninth Ode of the Theotokos Canon, acknowledging the inadequacy of all created human and angelic language to articulate the mystery of the Incarnation.
 
 [^313]: Patristic typological parallelism: the wound in Christ's side opened by the soldier's spear upon the Cross (John 19:34) heals the primal defeat and mortality that issued from Adam's rib with the creation and transgression of Eve (Gen. 2:21–22, 3:6).
 
@@ -1034,11 +1034,11 @@
 
 [^516]: The abbreviation "На з҃ пѣ́сни, Мꙋ́: Сѣ́: въ Ѻ҆кт́: гла́сꙋ" indicates that after Ode 6 (the letter *zelo* ѕ҃ / *zemlya* з҃ here denoting the mid-canon position after Ode 6 in the weekday Lenten tri-ode arrangement), the Martyr's Sessional Hymn (Мучениченъ Сѣдаленъ) from the Oktoechos of the current Tone is sung, followed by the appointed Patristic reading from the Prologue.
 
-[^517]: Heirmos of the second Canon (Lord Theodore the Studite), Tone 2: *Him Who of old dewed* (*Дре́вле ѡ҆роси́вшаго є҆вре́йскїѧ дѣ́ти въ пла́мени*).
+[^517]: Irmos of the second Canon (Lord Theodore the Studite), Tone 2: *Him Who of old dewed* (*Дре́вле ѡ҆роси́вшаго є҆вре́йскїѧ дѣ́ти въ пла́мени*).
 
 [^518]: The Stichologia of the Magnificat: the Canticle of the Mother of God (*My soul doth magnify the Lord*, Luke 1:46–55) with the refrain *More honorable than the Cherubim* (*Честнѣйшꙋю*).
 
-[^519]: Heirmos of the second Canon (Lord Theodore the Studite), Tone 2: *Surpassing nature* (*Па́че є҆стества̀*).
+[^519]: Irmos of the second Canon (Lord Theodore the Studite), Tone 2: *Surpassing nature* (*Па́че є҆стества̀*).
 
 [^520]: On Lenten weekdays without a feast, the stichera at the Praises are omitted; instead, the Psalms of Praises (Pss. 148–150) are recited plain (*стїхоло́гїемъ*), followed by the small spoken doxology (*Тебѣ́ сла́ва подоба́етъ...* and *Сла́ва въ вы́шнихъ Бг҃ꙋ...*) in an even speaking voice without chant.
 
@@ -1130,11 +1130,11 @@
 
 [^564]: St. Andrew of Crete, Archbishop of Gortyna (c. 660–740), designated *Іерлимлянинъ* (the Hierosolymite) because he entered monastic life at the Brotherhood of the Holy Sepulchre and the Lavra of St. Sabbas.
 
-[^565]: Heirmos of Ode 1 (Tone 6): *He was unto me a helper and a protector* (*Помощникъ и покровитель*), based on the First Canticle of Moses (Exod. 15:1–2).
+[^565]: Irmos of Ode 1 (Tone 6): *He was unto me a helper and a protector* (*Помощникъ и покровитель*), based on the First Canticle of Moses (Exod. 15:1–2).
 
 [^566]: The universal Lenten penitential refrain *Have mercy on me, O God, have mercy on me* (*Помилуй мя Боже, помилуй мя*), accompanied by three metanias at each troparion of the Great Canon.
 
-[^567]: Heirmos of Ode 2 (Tone 6): *Attend, O heaven, and I will speak* (*Вонми небо, и возглаголю*), based on the Second Canticle of Moses (Deut. 32:1), chanted exclusively during Great Lent.
+[^567]: Irmos of Ode 2 (Tone 6): *Attend, O heaven, and I will speak* (*Вонми небо, и возглаголю*), based on the Second Canticle of Moses (Deut. 32:1), chanted exclusively during Great Lent.
 
 [^568]: The Second Canticle of Moses (Deut. 32:1–43) forms the scriptural basis for Ode 2 of the Great Canon. Unlike the other biblical canticles sung throughout the liturgical year, the Second Ode is sung exclusively during the weekdays of Great Lent because of its stern rebuke, grave penitential character, and reminder of the soul's apostasy from God.
 
@@ -1142,23 +1142,23 @@
 
 [^570]: Colometric citation of Psalm 128:3 LXX (*Ἐπὶ τὸν νῶτόν μου ἐτέκταινον οἱ ἁμαρτωλοί, ἐμάκρυναν τὴν ἀνομίαν αὐτῶν* / *Дѣлаша на хребтѣ моемъ вси началницы злыхъ*), applied here by St. Andrew of Crete to the relentless scourging of demonic passions and habitual transgression.
 
-[^571]: The Heirmos of Ode 3 (Tone 6) is derived from the Canticle of Hannah (1 Kings / 1 Sam. 2:2 LXX: "There is none holy as the Lord, and none righteous as our God; establish Thy Church upon the rock of Thy commandments").
+[^571]: The Irmos of Ode 3 (Tone 6) is derived from the Canticle of Hannah (1 Kings / 1 Sam. 2:2 LXX: "There is none holy as the Lord, and none righteous as our God; establish Thy Church upon the rock of Thy commandments").
 
 [^572]: The flight of Lot from the burning of Sodom unto the mountain and his refuge in the small city of Zoar (Slavonic *Сигоръ* / Gen. 19:15–22), interpreted in Byzantine ascetical literature as the soul's urgent flight from carnal conflagration into the haven of prayer.
 
-[^573]: The Heirmos of Ode 4 (Tone 6) is drawn from the prophetic vision and Canticle of Habakkuk (Hab. 3:2 LXX: "O Lord, I have heard Thy report, and was afraid; O Lord, I considered Thy works, and was astounded").
+[^573]: The Irmos of Ode 4 (Tone 6) is drawn from the prophetic vision and Canticle of Habakkuk (Hab. 3:2 LXX: "O Lord, I have heard Thy report, and was afraid; O Lord, I considered Thy works, and was astounded").
 
 [^574]: Jacob's ladder (Gen. 28:12) allegorized by St. Andrew of Crete as the ascetical ascent of active virtue (*дѣянїе* / *praxis*) leading unto spiritual contemplation and theological knowledge (*разумъ въ видѣнїи* / *theoria*), reflecting the ascetical theology of Evagrius Ponticus and St. Maximus the Confessor.
 
 [^575]: Jacob's two wives (Gen. 29:16–30) interpreted allegorically: Leah representing active ascetical labor (*дѣянїе*), fruitful in virtues, and Rachel representing spiritual contemplation (*видѣнїе* / *theoria*), attained only through long and patient striving.
 
-[^576]: The Heirmos of Ode 5 (Tone 6) is derived from the Canticle of the Prophet Isaiah (Isa. 26:9 LXX: "From night my spirit awaks early unto Thee, O God, for Thy commandments are a light upon the earth").
+[^576]: The Irmos of Ode 5 (Tone 6) is derived from the Canticle of the Prophet Isaiah (Isa. 26:9 LXX: "From night my spirit awaks early unto Thee, O God, for Thy commandments are a light upon the earth").
 
 [^577]: The transgression of Reuben defiling the bed of his father Jacob (Gen. 35:22; 49:4), typologically contrasted with the moral purity of Joseph who fled the solicitation of Potiphar's wife in Egypt (Gen. 39:7–12).
 
 [^578]: Joseph cast into the cistern or pit by his brethren (Gen. 37:24) as an Old Testament archetype of Christ's descent into Hades and His three-day Burial and Resurrection.
 
-[^579]: The Heirmos of Ode 6 (Tone 6) is drawn from the Canticle of the Prophet Jonah crying out from the belly of the sea monster (Jonah 2:3–7 LXX: "Out of the belly of Hades I cried... and Thou broughtest up my life from corruption, O Lord my God").
+[^579]: The Irmos of Ode 6 (Tone 6) is drawn from the Canticle of the Prophet Jonah crying out from the belly of the sea monster (Jonah 2:3–7 LXX: "Out of the belly of Hades I cried... and Thou broughtest up my life from corruption, O Lord my God").
 
 [^580]: The rebellion and destruction of Dathan and Abiram, swallowed alive into the pit of the earth (Num. 16:31–33), cited as a terrifying warning against spiritual rebellion and hardhearted impenitence.
 
@@ -1166,13 +1166,13 @@
 
 [^582]: The penitential Sessional Hymn (*Сѣдаленъ покаяненъ*) chanted after Ode 6, Tone 6, modeled on the Greek automelon *Ἡ ἐλπὶς τοῦ κόσμου* / Slavonic *Упованіе*, invoking the miraculous rescue of the sinking Apostle Peter upon the Sea of Galilee (Matt. 14:30–31).
 
-[^583]: The Heirmos of Ode 7 (Tone 6) is drawn from the Prayer of Azariah in the Babylonian furnace (Dan. 3:28–34 LXX: "We have sinned, we have transgressed, we have done unrighteously... yet deliver us not up utterly for Thy name's sake").
+[^583]: The Irmos of Ode 7 (Tone 6) is drawn from the Prayer of Azariah in the Babylonian furnace (Dan. 3:28–34 LXX: "We have sinned, we have transgressed, we have done unrighteously... yet deliver us not up utterly for Thy name's sake").
 
 [^584]: The biblical exempla of Saul who sought his father's asses and received an earthly kingdom (1 Kings / 1 Sam. 9:1–27), and King David who fell into double transgression through adultery with Bathsheba and the murder of Uriah, yet offered two-fold lamentation in Psalm 50 LXX (2 Kings / 2 Sam. 11–12).
 
 [^585]: David composing Psalm 50 LXX as an enduring iconographic self-rebuke (*списавъ якоже на иконѣ пѣснь*) to expose his transgression before all generations.
 
-[^586]: The Heirmos of Ode 8 (Tone 6) is derived from the Canticle of the Three Holy Children in the furnace (Dan. 3:57–88 LXX: "Him Whom the heavenly hosts glorify... hymn, bless, and exalt supremely unto all ages").
+[^586]: The Irmos of Ode 8 (Tone 6) is derived from the Canticle of the Three Holy Children in the furnace (Dan. 3:57–88 LXX: "Him Whom the heavenly hosts glorify... hymn, bless, and exalt supremely unto all ages").
 
 [^587]: The fiery ascent of the Prophet Elijah into heaven in a chariot of fire (4 Kings / 2 Kings 2:11), and the double portion of the spirit bestowed upon Elisha through Elijah's sheepskin mantle (melote) dividing the waters of the Jordan (4 Kings / 2 Kings 2:8–14).
 
@@ -1192,7 +1192,7 @@
 
 [^595]: The daily concluding supplicatory troparion addressed directly to the author of the Great Canon, St. Andrew of Crete, Archbishop of Gortyna (c. 660–740).
 
-[^596]: Sabbaite Typikon rubric for concluding the Great Canon at Great Compline: both choirs unite to chant the Heirmos of Ode 9 (*Безсѣменна зачатїя*) with a full prostration to the ground, resuming the ordinary course of Great Compline from Psalm 4 (*Внегда воззвахъ*) in the Horologion (*Часословъ*), concluding with the Canon to the Theotokos and the colometric chanting of *Lord of hosts, be with us* (*Господи силъ съ нами буди*).
+[^596]: Sabbaite Typikon rubric for concluding the Great Canon at Great Compline: both choirs unite to chant the Irmos of Ode 9 (*Безсѣменна зачатїя*) with a full prostration to the ground, resuming the ordinary course of Great Compline from Psalm 4 (*Внегда воззвахъ*) in the Horologion (*Часословъ*), concluding with the Canon to the Theotokos and the colometric chanting of *Lord of hosts, be with us* (*Господи силъ съ нами буди*).
 
 [^597]: The foundational rubric of the 1640 Kyiv Triodion establishing the complete liturgical structure of Clean Monday as an unchanging model, demonstration, and spiritual rule (*образъ и Показанїе и Правило Душевное*) for all subsequent weekdays of the Holy Forty Days.
 
@@ -1204,7 +1204,7 @@
 
 [^601]: Theotokion model (*Podoben*): *Tone 5, Podoben: "The Word co-unoriginate" (Собезнача́лное Сло́во)*; Greek: *Τὸν συνάναρχον Λόγον*. The hymn addresses the Theotokos using Old Testament types: the Rod of Jesse that blossomed (Isa. 11:1), the Ark of the Covenant, the golden Seven-branched Lampstand, the golden Jar of Manna (Heb. 9:4), and the Table of Showbread.
 
-[^602]: Typikon rubric governing weekday Matins hymnody during Great Lent. On ordinary weekdays without a Triode, the Octoechos canons are chanted on 10 and the Menaion on 4. On days when the Triodion prescribes a three-ode canon (Triode—on Tuesday, Wednesday, Thursday, and Friday), the Octoechos canon is suspended: the Menaion canon is sung on 6 (with its Heirmos), and the Triode of the day is sung on 8, totaling the canonical 14 troparia.
+[^602]: Typikon rubric governing weekday Matins hymnody during Great Lent. On ordinary weekdays without a Triode, the Octoechos canons are chanted on 10 and the Menaion on 4. On days when the Triodion prescribes a three-ode canon (Triode—on Tuesday, Wednesday, Thursday, and Friday), the Octoechos canon is suspended: the Menaion canon is sung on 6 (with its Irmos), and the Triode of the day is sung on 8, totaling the canonical 14 troparia.
 
 [^603]: Biblical Canticle 2: The Song of Moses in Deuteronomy (Deut. 32:1–43). Outside of Great Lent, the Second Canticle is omitted from the daily Matins cycle; in Great Lent, it is chanted only on Tuesdays, accompanied by the penitential Ode 2 of the Triodion.
 
@@ -1212,15 +1212,15 @@
 
 [^605]: The second poetic canon of the Tuesday Triode, composed in Tone 5 by St. Theodore the Studite (the first canon being by St. Joseph the Hymnographer in Tone 2). Both poets utilize the biblical canticle model (*Heirmos*) based on the Song of Moses in Deut. 32 ("See, see that I am God").
 
-[^606]: Ode 8 of the first canon (Tone 2, St. Joseph). The Heirmos incipit refers to the Burning Bush on Mount Sinai: *Tone 2, Heirmos: "In the bush to Moses" (Въ купинѣ̀ Мѡѷсе́ю)*; Greek: *Ἐν τῇ βάτῳ Μωϋσῇ*.
+[^606]: Ode 8 of the first canon (Tone 2, St. Joseph). The Irmos incipit refers to the Burning Bush on Mount Sinai: *Tone 2, Irmos: "In the bush to Moses" (Въ купинѣ̀ Мѡѷсе́ю)*; Greek: *Ἐν τῇ βάτῳ Μωϋσῇ*.
 
-[^607]: Ode 8 of the second canon (Tone 5, St. Theodore the Studite). The Heirmos incipit: *Tone 5, Heirmos: "The Creator of creation" (Творца̀ тва́ри)*; Greek: *Τὸν ποιητὴν τῆς κτίσεως*.
+[^607]: Ode 8 of the second canon (Tone 5, St. Theodore the Studite). The Irmos incipit: *Tone 5, Irmos: "The Creator of creation" (Творца̀ тва́ри)*; Greek: *Τὸν ποιητὴν τῆς κτίσεως*.
 
 [^608]: Allusion to Christ's parable of the Rich Man and Lazarus (Luke 16:19–31), contrasting luxurious feasting with ascetic poverty and ultimate comfort in the bosom of Abraham.
 
-[^609]: Ode 9 of the first canon (Tone 2, St. Joseph). The Heirmos incipit: *Tone 2, Heirmos: "Who of the earthborn hath heard?" (Земны́й кто̀ слы́ша)*; Greek: *Τίς ἤκουσε τοιοῦτον*.
+[^609]: Ode 9 of the first canon (Tone 2, St. Joseph). The Irmos incipit: *Tone 2, Irmos: "Who of the earthborn hath heard?" (Земны́й кто̀ слы́ша)*; Greek: *Τίς ἤκουσε τοιοῦτον*.
 
-[^610]: Ode 9 of the second canon (Tone 5, St. Theodore the Studite). The Heirmos incipit: *Tone 5, Heirmos: "Rejoice, O Isaiah" (И҆са́їа лику́й)*; Greek: *Ἡσαΐα χόρευε*. This Heirmos is famously also chanted during the Mystery of Crowning (Holy Matrimony) and Holy Orders.
+[^610]: Ode 9 of the second canon (Tone 5, St. Theodore the Studite). The Irmos incipit: *Tone 5, Irmos: "Rejoice, O Isaiah" (И҆са́їа лику́й)*; Greek: *Ἡσαΐα χόρευε*. This Irmos is famously also chanted during the Mystery of Crowning (Holy Matrimony) and Holy Orders.
 
 [^611]: Photagogicon (*Свѣти́ленъ* / *Exapostilarion*): On weekdays of Great Lent, the Trinity Hymns (*Troika*) of the Tone from the Horologion or Octoechos are chanted in place of a festal exapostilarion.
 
@@ -1258,27 +1258,27 @@
 
 [^628]: Rubric governing the order of Great Compline (Повечерие великое / Μεγάλόδειπνον), including the introductory prayers, Psalm 69 (LXX), and the chanting of the Great Penitential Canon of St. Andrew of Crete (divided into four parts across the first four days of Clean Week).
 
-[^629]: Heirmos of Ode 2 of the Great Canon, citing the opening of the Second Canticle of Moses (Deut. 32:1: "Give heed, O heaven, and I will speak; and let the earth hear the words of my mouth").
+[^629]: Irmos of Ode 2 of the Great Canon, citing the opening of the Second Canticle of Moses (Deut. 32:1: "Give heed, O heaven, and I will speak; and let the earth hear the words of my mouth").
 
-[^630]: Heirmos of Ode 3 of the Great Canon, drawing upon the Canticle of Hannah (1 Kings [1 Sam.] 2:2: "There is none holy as the Lord, and there is none righteous as our God").
+[^630]: Irmos of Ode 3 of the Great Canon, drawing upon the Canticle of Hannah (1 Kings [1 Sam.] 2:2: "There is none holy as the Lord, and there is none righteous as our God").
 
-[^631]: Heirmos of Ode 4 of the Great Canon, referencing the Canticle of the Prophet Habakkuk (Hab. 3:2: "O Lord, I have heard Thy report, and was afraid; O Lord, I considered Thy works, and was astonished").
+[^631]: Irmos of Ode 4 of the Great Canon, referencing the Canticle of the Prophet Habakkuk (Hab. 3:2: "O Lord, I have heard Thy report, and was afraid; O Lord, I considered Thy works, and was astonished").
 
 [^632]: The Slavonic text glosses the Hebrew name Esau/Edom (Gen. 25:30) as "Раждеже́нїе" (Inflammation / Burning passion), drawing upon patristic etymological allegories of carnal concupiscence.
 
-[^633]: Heirmos of Ode 5 of the Great Canon, drawing upon the Canticle of Isaiah (Isa. 26:9: "My spirit watches early out of the night unto Thee, O God, for Thy commandments are a light upon the earth").
+[^633]: Irmos of Ode 5 of the Great Canon, drawing upon the Canticle of Isaiah (Isa. 26:9: "My spirit watches early out of the night unto Thee, O God, for Thy commandments are a light upon the earth").
 
-[^634]: Heirmos of Ode 6 of the Great Canon, invoking the Canticle of the Prophet Jonah (Jonah 2:3–10) and the typology of Pharaoh's drowning in the Red Sea (Exod. 14:26–28).
+[^634]: Irmos of Ode 6 of the Great Canon, invoking the Canticle of the Prophet Jonah (Jonah 2:3–10) and the typology of Pharaoh's drowning in the Red Sea (Exod. 14:26–28).
 
 [^635]: Canonical Tone 4 Podoben: "Hope of the world" (Оу҆пова́нїе мі́рꙋ / Ἐλπὶς τοῦ κόσμου), chanted after Ode 6 at Great Compline during Great Lent.
 
-[^636]: Heirmos of Ode 7 of the Great Canon, citing the Prayer of the Three Holy Children in the Babylonian Furnace (Dan. 9:5; Song of the Three Youths 1:6–7: "We have sinned, we have transgressed, and have done wickedly").
+[^636]: Irmos of Ode 7 of the Great Canon, citing the Prayer of the Three Holy Children in the Babylonian Furnace (Dan. 9:5; Song of the Three Youths 1:6–7: "We have sinned, we have transgressed, and have done wickedly").
 
-[^637]: Heirmos of Ode 8 of the Great Canon, drawing upon the Song of the Three Holy Children (Dan. 3:57–88: "Bless the Lord, all ye works of the Lord; sing and highly exalt Him unto all ages").
+[^637]: Irmos of Ode 8 of the Great Canon, drawing upon the Song of the Three Holy Children (Dan. 3:57–88: "Bless the Lord, all ye works of the Lord; sing and highly exalt Him unto all ages").
 
-[^638]: Heirmos of Ode 9 of the Great Canon, invoking the Canticles of the New Testament (Magnificat, Luke 1:46–55; Benedictus, Luke 1:68–79) praising the Virginal Incarnation.
+[^638]: Irmos of Ode 9 of the Great Canon, invoking the Canticles of the New Testament (Magnificat, Luke 1:46–55; Benedictus, Luke 1:68–79) praising the Virginal Incarnation.
 
-[^639]: Ode 9 Heirmos of the Great Canon: "Conception without seed..." (Безсѣменна зачатія), Tone 6.
+[^639]: Ode 9 Irmos of the Great Canon: "Conception without seed..." (Безсѣменна зачатія), Tone 6.
 
 [^640]: Compline psalmody: Psalm 4, 6, 12, etc. (cf. "When I called upon Thee, the God of my righteousness heard me," LXX Ps. 4:2).
 
@@ -1288,13 +1288,13 @@
 
 [^643]: Ode 3 of the Psalter: the Third Biblical Canticle (Prayer of Hannah, 1 Kings [1 Sam.] 2:1–10).
 
-[^644]: Ode 3 Heirmos of the Triodion Canon by St. Joseph: "The desert has blossomed..." (Процвѣла есть пустыня), Tone 2; Greek: Ἐξήνθησεν ἡ ἔρημος.
+[^644]: Ode 3 Irmos of the Triodion Canon by St. Joseph: "The desert has blossomed..." (Процвѣла есть пустыня), Tone 2; Greek: Ἐξήνθησεν ἡ ἔρημος.
 
-[^645]: Ode 8 Heirmos of the Triodion Canon by St. Joseph: "The furnace of fire..." (Пещь огненная), Tone 2; Greek: Ἡ κάμινος ποτέ.
+[^645]: Ode 8 Irmos of the Triodion Canon by St. Joseph: "The furnace of fire..." (Пещь огненная), Tone 2; Greek: Ἡ κάμινος ποτέ.
 
-[^646]: Ode 9 Heirmos of the Triodion Canon by St. Joseph: "Of the unoriginate Begetter..." (Безначална родителя), Tone 2; Greek: Ἀνάρχου Γεννήτορος.
+[^646]: Ode 9 Irmos of the Triodion Canon by St. Joseph: "Of the unoriginate Begetter..." (Безначална родителя), Tone 2; Greek: Ἀνάρχου Γεννήτορος.
 
-[^647]: Ode 9 Heirmos of the Triodion Canon by St. Theodore the Studite: "Pure and most pure..." (Чистую и пречистую), Tone 2; Greek: Τὴν ἁγνὴν καὶ ἄχραντον.
+[^647]: Ode 9 Irmos of the Triodion Canon by St. Theodore the Studite: "Pure and most pure..." (Чистую и пречистую), Tone 2; Greek: Τὴν ἁγνὴν καὶ ἄχραντον.
 
 [^648]: The Hymn to the Theotokos: "It is truly meet to bless thee, the Mother of God" (Достойно есть яко воистинну блажити тя Богородицу).
 
@@ -1386,9 +1386,9 @@
 
 [^692]: Exodus 15:2 (Canticle of Moses). The Great Penitential Canon of St. Andrew of Crete, chanted in four sections at Great Compline from Monday through Thursday of the First Week of Great Lent.
 
-[^693]: Deuteronomy 32:1 (Second Canticle of Moses). First Heirmos of Ode 2 of the Great Canon.
+[^693]: Deuteronomy 32:1 (Second Canticle of Moses). First Irmos of Ode 2 of the Great Canon.
 
-[^694]: Deuteronomy 32:39; Exodus 16:4, 17:6. Second Heirmos of Ode 2 of the Great Canon.
+[^694]: Deuteronomy 32:39; Exodus 16:4, 17:6. Second Irmos of Ode 2 of the Great Canon.
 
 [^695]: 1 Kings [1 Sam.] 2:2 (Song of Hannah). Ode 3 of the Great Canon.
 
@@ -1400,15 +1400,15 @@
 
 [^699]: Sessional Hymn, Tone 6, Podoben: "Hope of the hopeless" (*Оу҆пова́нїе*). Sessional hymn following the 6th Ode of the Great Canon.
 
-[^700]: Daniel 9:5; Song of the Three Children 1:6–7 (LXX). Heirmos of Ode 7 of the Great Canon.
+[^700]: Daniel 9:5; Song of the Three Children 1:6–7 (LXX). Irmos of Ode 7 of the Great Canon.
 
 [^701]: 2 Chronicles 33:1–13; Prayer of Manasseh (LXX).
 
 [^702]: 3 Kings [1 Kings] 17:1–16 (LXX).
 
-[^703]: Daniel 3:57–88 (Song of the Three Holy Children / Benedicite). Heirmos of Ode 8 of the Great Canon.
+[^703]: Daniel 3:57–88 (Song of the Three Holy Children / Benedicite). Irmos of Ode 8 of the Great Canon.
 
-[^704]: Luke 1:46–55, 68–79 (Magnificat and Benedictus). Heirmos of Ode 9 of the Great Canon.
+[^704]: Luke 1:46–55, 68–79 (Magnificat and Benedictus). Irmos of Ode 9 of the Great Canon.
 
 [^705]: Luke 7:37–38; Colossians 2:14.
 
@@ -1428,19 +1428,19 @@
 
 [^713]: Habakkuk 3:1–3, 13 (LXX Canticle 4). Ode 4 of the second Triodion Canon by St. Theodore the Studite.
 
-[^714]: Katavasia of Ode 4: the Heirmos of St. Theodore the Studite repeated at the conclusion of the Ode.
+[^714]: Katavasia of Ode 4: the Irmos of St. Theodore the Studite repeated at the conclusion of the Ode.
 
-[^715]: Daniel 3:57–88 (LXX Canticle 8). Ode 8 Heirmos of St. Joseph.
+[^715]: Daniel 3:57–88 (LXX Canticle 8). Ode 8 Irmos of St. Joseph.
 
-[^716]: Daniel 3:57–88 (LXX Canticle 8). Ode 8 Heirmos of St. Theodore.
+[^716]: Daniel 3:57–88 (LXX Canticle 8). Ode 8 Irmos of St. Theodore.
 
-[^717]: Katavasia of Ode 8: the Heirmos of St. Theodore repeated at the conclusion of the Ode.
+[^717]: Katavasia of Ode 8: the Irmos of St. Theodore repeated at the conclusion of the Ode.
 
-[^718]: Luke 1:46–55 (LXX Canticle 9). Ode 9 Heirmos of St. Joseph.
+[^718]: Luke 1:46–55 (LXX Canticle 9). Ode 9 Irmos of St. Joseph.
 
-[^719]: Luke 1:46–55 (LXX Canticle 9). Ode 9 Heirmos of St. Theodore.
+[^719]: Luke 1:46–55 (LXX Canticle 9). Ode 9 Irmos of St. Theodore.
 
-[^720]: Katavasia of Ode 9: the Heirmos of St. Theodore repeated at the conclusion of the Ode.
+[^720]: Katavasia of Ode 9: the Irmos of St. Theodore repeated at the conclusion of the Ode.
 
 [^721]: Rubric at the conclusion of the Matins Canon: "It is truly meet" (*Достойно есть*) followed by the Exaposteilarion / Exapostilarion of the Tone.
 
@@ -1504,37 +1504,37 @@
 
 [^751]: The fourth and concluding portion of the Great Penitential Canon of St. Andrew of Crete (*Великий покаянный канон св. Андрея Критского*), chanted at Great Compline during the First Week of Great Lent (Odes 1–9).
 
-[^752]: Exodus 15:1–2 (LXX Canticle 1). Heirmos of Ode 1 of the Great Canon.
+[^752]: Exodus 15:1–2 (LXX Canticle 1). Irmos of Ode 1 of the Great Canon.
 
-[^753]: Deuteronomy 32:39; Exodus 16:4; 17:6 (LXX Canticle 2). Heirmos of Ode 2 of the Great Canon.
+[^753]: Deuteronomy 32:39; Exodus 16:4; 17:6 (LXX Canticle 2). Irmos of Ode 2 of the Great Canon.
 
-[^754]: Deuteronomy 32:39; Jeremiah 17:10; Psalm 81:3 [LXX]. Second Heirmos / Eirmological troparion of Ode 2 of the Great Canon.
+[^754]: Deuteronomy 32:39; Jeremiah 17:10; Psalm 81:3 [LXX]. Second Irmos / Eirmological troparion of Ode 2 of the Great Canon.
 
-[^755]: 1 Kings [1 Samuel] 2:2 (LXX Canticle 3). Heirmos of Ode 3 of the Great Canon.
+[^755]: 1 Kings [1 Samuel] 2:2 (LXX Canticle 3). Irmos of Ode 3 of the Great Canon.
 
 [^756]: Genesis 14:18; Hebrews 7:1–3. Melchizedek, King of Salem and Priest of the Most High God, as the prophetic antitype of Christ.
 
-[^757]: Habakkuk 3:1–2 (LXX Canticle 4). Heirmos of Ode 4 of the Great Canon.
+[^757]: Habakkuk 3:1–2 (LXX Canticle 4). Irmos of Ode 4 of the Great Canon.
 
-[^758]: Isaiah 26:9 (LXX Canticle 5). Heirmos of Ode 5 of the Great Canon.
+[^758]: Isaiah 26:9 (LXX Canticle 5). Irmos of Ode 5 of the Great Canon.
 
-[^759]: Jonah 2:3–7 (LXX Canticle 6). Heirmos of Ode 6 of the Great Canon.
+[^759]: Jonah 2:3–7 (LXX Canticle 6). Irmos of Ode 6 of the Great Canon.
 
 [^760]: Luke 15:8–9; John 5:35. The parable of the lost drachma interpreted christologically: the Word kindles the lamp of the Forerunner to seek and restore the divine image in fallen humanity.
 
 [^761]: Sessional Hymn after Ode 6 of the Great Canon, Tone 6, Podoben: "Hope of the hopeless" (*Оу҆пова́нїе*).
 
-[^762]: Daniel 9:5; Song of the Three Children 1:6–7 (LXX Canticle 7). Heirmos of Ode 7 of the Great Canon.
+[^762]: Daniel 9:5; Song of the Three Children 1:6–7 (LXX Canticle 7). Irmos of Ode 7 of the Great Canon.
 
 [^763]: Psalm 72:20 [LXX]; 4 Kings [2 Kings] 20:1–6; Isaiah 38:1–8. King Hezekiah's tears upon his bed when facing mortal sickness, and the Lord's promise delivered through the Prophet Isaiah.
 
 [^764]: LXX Psalm 50:14 [Masoretic 51:12]. "Restore unto me the joy of Thy salvation."
 
-[^765]: Daniel 3:57–88 (LXX Canticle 8 / Song of the Three Holy Children). Heirmos of Ode 8 of the Great Canon.
+[^765]: Daniel 3:57–88 (LXX Canticle 8 / Song of the Three Holy Children). Irmos of Ode 8 of the Great Canon.
 
-[^766]: Heirmos of Ode 9 of the Great Canon of St. Andrew of Crete (Tone 6). The full text is restored from liturgical usage: "A conception without seed, an ineffable childbirth, of a Mother unwedded the birth was incorrupt! For the birth of God renews natures; therefore all generations magnify thee in orthodox manner as the Mother of God!" (cf. Luke 1:48).
+[^766]: Irmos of Ode 9 of the Great Canon of St. Andrew of Crete (Tone 6). The full text is restored from liturgical usage: "A conception without seed, an ineffable childbirth, of a Mother unwedded the birth was incorrupt! For the birth of God renews natures; therefore all generations magnify thee in orthodox manner as the Mother of God!" (cf. Luke 1:48).
 
-[^767]: Rubric: "Та́же, И҆рмо́ поє́мъ ѻ҆́ба ли́ка. Безсѣ́менна зача́тїѧ." Both choirs join together at the katavasia to sing the Heirmos of Ode 9 of the Great Canon.
+[^767]: Rubric: "Та́же, И҆рмо́ поє́мъ ѻ҆́ба ли́ка. Безсѣ́менна зача́тїѧ." Both choirs join together at the katavasia to sing the Irmos of Ode 9 of the Great Canon.
 
 [^768]: The Slavonic incipit "Внегда̀ възва́хъ" indicates Psalm 4 ("When I called, the God of my righteousness heard me"), marking the transition to the concluding section of Great Compline.
 
@@ -1542,17 +1542,17 @@
 
 [^770]: Rubric specifies chanting the Canon from the Menaion for the day's commemorated saint to 6 troparia, followed by the Triodion canons (here the Triodion comprises two complementary canons for Odes 5, 8, and 9, by St. Joseph the Hymnographer and St. Theodore the Studite). The biblical canticles from the Psalter are chanted in the customary Lenten order.
 
-[^771]: Heirmos of Ode 5 (Tone 1) by St. Joseph the Hymnographer. Incipit: "Просвѣще́нїе въ тмѣ̀" (cf. Isa. 9:2; 26:9). Full text restored: "O Light in darkness, Savior of the hopeless, Christ Who by Thy Cross didst illumine our souls: unto Thee do we rise early, and we hymn Thee, O only Lover of mankind!"
+[^771]: Irmos of Ode 5 (Tone 1) by St. Joseph the Hymnographer. Incipit: "Просвѣще́нїе въ тмѣ̀" (cf. Isa. 9:2; 26:9). Full text restored: "O Light in darkness, Savior of the hopeless, Christ Who by Thy Cross didst illumine our souls: unto Thee do we rise early, and we hymn Thee, O only Lover of mankind!"
 
-[^772]: Heirmos of Ode 5 (Tone 1) of the second Canon, composed by St. Theodore the Studite. Incipit: "Но́щи мимоше́дшей" (cf. Rom. 13:12). Full text: "The night having passed, the day has drawn near, and light has shone forth upon the world; therefore the angelic ranks hymn Thee, and glorify Thee, O Lord!"
+[^772]: Irmos of Ode 5 (Tone 1) of the second Canon, composed by St. Theodore the Studite. Incipit: "Но́щи мимоше́дшей" (cf. Rom. 13:12). Full text: "The night having passed, the day has drawn near, and light has shone forth upon the world; therefore the angelic ranks hymn Thee, and glorify Thee, O Lord!"
 
-[^773]: Heirmos of Ode 8 (Tone 1) by St. Joseph the Hymnographer. Incipit: "Въ пещи ѻ҆́гненной" (cf. Dan. 3:57). Full text: "In the fiery furnace the children of Israel, as in a crucible, shone more brightly than gold with the beauty of piety, saying: 'All ye works of the Lord, bless the Lord, hymn and exalt Him above all unto all ages!'" (Song of the Three Youths).
+[^773]: Irmos of Ode 8 (Tone 1) by St. Joseph the Hymnographer. Incipit: "Въ пещи ѻ҆́гненной" (cf. Dan. 3:57). Full text: "In the fiery furnace the children of Israel, as in a crucible, shone more brightly than gold with the beauty of piety, saying: 'All ye works of the Lord, bless the Lord, hymn and exalt Him above all unto all ages!'" (Song of the Three Youths).
 
-[^774]: Heirmos of Ode 8 (Tone 1) by St. Theodore the Studite. Incipit: "Въ кꙋпинѣ̀ Мѡѷсе́ꙋ" (cf. Exod. 3:2). Full text: "In the bush unto Moses, the Virgin's childbearing upon Mount Sinai was prefigured of old: sing, bless, and exalt Him above all unto all ages!"
+[^774]: Irmos of Ode 8 (Tone 1) by St. Theodore the Studite. Incipit: "Въ кꙋпинѣ̀ Мѡѷсе́ꙋ" (cf. Exod. 3:2). Full text: "In the bush unto Moses, the Virgin's childbearing upon Mount Sinai was prefigured of old: sing, bless, and exalt Him above all unto all ages!"
 
-[^775]: Heirmos of Ode 9 (Tone 1) by St. Joseph the Hymnographer. Incipit: "Пре́жде со́лнца Свѣти́[ло]" (cf. Luke 1:48). Full text: "The Luminary before the sun, God Who shone forth bodily unto us from a Virgin's womb ineffably: O blessed and all-pure one, thee do we magnify as the Theotokos!"
+[^775]: Irmos of Ode 9 (Tone 1) by St. Joseph the Hymnographer. Incipit: "Пре́жде со́лнца Свѣти́[ло]" (cf. Luke 1:48). Full text: "The Luminary before the sun, God Who shone forth bodily unto us from a Virgin's womb ineffably: O blessed and all-pure one, thee do we magnify as the Theotokos!"
 
-[^776]: Heirmos of Ode 9 (Tone 1) by St. Theodore the Studite. Incipit: "Чⷭ҇тꙋю и҆ прⷭ҇тꙋю" (The pure and most pure). Full text: "The pure and most pure Mother and Virgin let all us faithful magnify in songs of praise as the Mother of God!"
+[^776]: Irmos of Ode 9 (Tone 1) by St. Theodore the Studite. Incipit: "Чⷭ҇тꙋю и҆ прⷭ҇тꙋю" (The pure and most pure). Full text: "The pure and most pure Mother and Virgin let all us faithful magnify in songs of praise as the Mother of God!"
 
 [^777]: In the 1640 Kyiv edition, the red rubric "Свѣти́лна Гла́съ" directs that the Lenten Exaposteilarion (Exapostilarion) be sung in the Tone of the week, followed by the usual Lenten refrains and dismissals.
 
@@ -1652,21 +1652,21 @@
 
 [^825]: The concluding fragment of the final Troparion before *Glory* in Ode 7 of the Second Canon of Saint Theodore Tyro (Tone 6, by St. John Mauropous), completing the missing verses from omitted printed page 298: "[...of the impious] counsel; for the King Who reigns over all, the Lord of all, has broken thy might!"
 
-[^826]: Melodic model of the First Canon of Saint Theodore Tyro, Ode 8, Heirmos: "The Redeemer of all" (Tone 4, Greek: *Λυτρωτὰ τοῦ παντός*), composed by Saint John Mauropous, Metropolitan of Euchaita.
+[^826]: Melodic model of the First Canon of Saint Theodore Tyro, Ode 8, Irmos: "The Redeemer of all" (Tone 4, Greek: *Λυτρωτὰ τοῦ παντός*), composed by Saint John Mauropous, Metropolitan of Euchaita.
 
 [^827]: Scriptural and typological allusion to the Sabbath rest (Gen. 2:2–3, Heb. 4:9–10): the First Saturday of Great Lent is celebrated as the "Sabbath of Sabbaths" (*сꙋббо́та сꙋббо́тамъ*), transforming the austere fast into a spiritual feast through the triumph of the Martyr.
 
-[^828]: Melodic model of the Second Canon of Saint Theodore Tyro, Ode 8, Heirmos: "Out of the flame for the holy ones" (Tone 6, Greek: *Ἐκ φλογὸς τοῖς Ὁσίοις*), automelon for the eighth ode.
+[^828]: Melodic model of the Second Canon of Saint Theodore Tyro, Ode 8, Irmos: "Out of the flame for the holy ones" (Tone 6, Greek: *Ἐκ φλογὸς τοῖς Ὁσίοις*), automelon for the eighth ode.
 
 [^829]: Scriptural citation of Psalm 29:6 (LXX 29:6 / MT 30:5): "Weeping may tarry for the evening, but joy comes in the morning," applied typologically to the evening distress of the Christians of Constantinople under Julian's edict and their morning deliverance through the appearance of Saint Theodore.
 
-[^830]: Melodic model of the First Canon of Saint Theodore Tyro, Ode 9, Heirmos: "Thy birthgiving was incorrupt" (Tone 4, Greek: *Ἡ ἄφθορος διαφθοράν* or *Ἄσπορος σύλληψις* / Church Slavonic *Рожество̀ ти нетлѣ́нно*).
+[^830]: Melodic model of the First Canon of Saint Theodore Tyro, Ode 9, Irmos: "Thy birthgiving was incorrupt" (Tone 4, Greek: *Ἡ ἄφθορος διαφθοράν* or *Ἄσπορος σύλληψις* / Church Slavonic *Рожество̀ ти нетлѣ́нно*).
 
-[^831]: Melodic model of the Second Canon of Saint Theodore Tyro, Ode 9, Heirmos: "It is not possible for men to behold God" (Tone 6, Greek: *Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον*), automelon for the ninth ode.
+[^831]: Melodic model of the Second Canon of Saint Theodore Tyro, Ode 9, Irmos: "It is not possible for men to behold God" (Tone 6, Greek: *Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον*), automelon for the ninth ode.
 
 [^832]: Melodic model *Podoben: "With the Disciples"* (Greek: *Τοῖς Μαθηταῖς συνέλθωμεν*), automelic prosomoion for the Exapostilarion (Svutilen).
 
-[^833]: Melodic model *Tone 1, Podoben: "Joy of the heavenly ranks"* (Greek: *Τῶν οὐρανίων ταγμάτων*, Church Slavonic *Нб҃нымъ чи́нѡмъ*), automelon for the Praises (Lauds) on feasts of martyrs and venerable fathers.
+[^833]: Melodic model *Tone 1, Podoben: "Joy of the heavenly ranks"* (Greek: *Τῶν οὐρανίων ταγμάτων*, Church Slavonic *Нб҃нымъ чи́нѡмъ*), automelon for the Praises (Praises) on feasts of martyrs and venerable fathers.
 
 [^834]: Theological and etymological wordplay on the name Theodore (*Теодор* / *Феодор*), derived from Greek *Θεόδωρος* (*theos* "God" + *dōron* "gift"), denoting "the gift of God" (*да́ре Бж҃їй*).
 
@@ -1726,7 +1726,7 @@
 
 [^862]: Pious Byzantine Empress Theodora (c. 815–867) and her young son Michael III (reigned as emperor 842–867), under whose imperial authority the holy icons were restored and the annual Feast of Orthodoxy was established in Hagia Sophia on the First Sunday of Lent, March 11, 843.
 
-[^863]: Katavasia of Ode 1: Automelic heirmos of the Red Sea (*Мо́рѧ чермна́гѡ пꙋчи́нꙋ*), typologically linking Israel's dry-shod crossing and Moses' outstretched arms forming the sign of the Cross (Ex. 17:11–12) to the spiritual triumph of the Church over heretical delusion.
+[^863]: Katavasia of Ode 1: Automelic irmos of the Red Sea (*Мо́рѧ чермна́гѡ пꙋчи́нꙋ*), typologically linking Israel's dry-shod crossing and Moses' outstretched arms forming the sign of the Cross (Ex. 17:11–12) to the spiritual triumph of the Church over heretical delusion.
 
 [^864]: Sessional Hymn (Sessional Hymn), Melodic model *Tone 1, Podoben: "The angelic choir"* (Greek: *Χορὸς Ἀγγελικός*, Church Slavonic *Ли́къ А҆́гг҃лскїй*), automelon for Matins kathisma hymns.
 
@@ -1778,13 +1778,13 @@
 
 [^888]: The conciliar synod held in Constantinople in February–March 843, confirming the Seventh Ecumenical Council (787), anathemas against iconoclasts, and decreeing an annual liturgical celebration of the Triumph of Orthodoxy on the First Sunday of Great Lent.
 
-[^889]: First Matins Canon for the Sunday of Orthodoxy, Tone 4, Ode 7: Automelic heirmos celebrating the three Persian youths descended from Abraham who were bedewed in the fiery furnace (Dan. 3:49–50).
+[^889]: First Matins Canon for the Sunday of Orthodoxy, Tone 4, Ode 7: Automelic irmos celebrating the three Persian youths descended from Abraham who were bedewed in the fiery furnace (Dan. 3:49–50).
 
-[^890]: Ode 8, automelic heirmos *Stretching out his hands* (Dan. 6:22): celebrating the ancestral tradition and dogmas of the Church in depicting, honoring, and kissing the holy icons of Christ and the Saints.
+[^890]: Ode 8, automelic irmos *Stretching out his hands* (Dan. 6:22): celebrating the ancestral tradition and dogmas of the Church in depicting, honoring, and kissing the holy icons of Christ and the Saints.
 
 [^891]: Foundational patristic canon of iconology citing Saint Basil the Great (*On the Holy Spirit*, XVIII, 45; PG 32:149C): "The honor rendered unto the icon passes over unto the Prototype," dogmatically affirmed at Nicaea II (787).
 
-[^892]: Ode 9, automelic heirmos *A stone cut without hands from the unquarried mountain* (Dan. 2:34–35, 45): Christological and Marian typology of Christ the chief cornerstone born of the Virgin without human seed, uniting divine and human natures into one divine Person.
+[^892]: Ode 9, automelic irmos *A stone cut without hands from the unquarried mountain* (Dan. 2:34–35, 45): Christological and Marian typology of Christ the chief cornerstone born of the Virgin without human seed, uniting divine and human natures into one divine Person.
 
 [^893]: Exapostilarion (Photogogikon) for the Sunday of Orthodoxy, Melodic model *Tone 2, Podoben: "With the disciples let us go up"* (Greek: *Τοῖς Μαθηταῖς συνέλθωμεν*, Church Slavonic: *Съ Оу҆чени́ки вни́демъ*), celebrating the cessation of iconoclast discord and the divinely ordered unity of the Church.
 
@@ -1820,7 +1820,7 @@
 
 [^909]: Patristic typological parallel between Arius tearing Christ's seamless tunic (a famous revelation received by Hieromartyr Peter of Alexandria) and John the Grammarian tearing the robe of Christ's Church through iconoclasm.
 
-[^910]: Ode 7 heirmos reference: "holding the praises throughout the four weeks" (*четверичными Седмицами*), referring to the four weeks of Pre-Lent and Lent leading to the triumph of the Orthodox confession.
+[^910]: Ode 7 irmos reference: "holding the praises throughout the four weeks" (*четверичными Седмицами*), referring to the four weeks of Pre-Lent and Lent leading to the triumph of the Orthodox confession.
 
 [^911]: Historical accusations against John the Grammarian, whom iconodule hagiography accused of practicing dark arts, divination (*lekanomanteia*), and serving as the forerunner of the Antichrist.
 
@@ -2102,7 +2102,7 @@
 
 [^1050]: Compline Canon, Ode 1, Theotokion, praising the Prophets as heraldic trumpets foretelling the Incarnation of the Word from the pure Virgin.
 
-[^1051]: Compline Canon of the Prophets, Ode 3 Heirmos, based on Psalm 135:5 and Proverbs 3:19.
+[^1051]: Compline Canon of the Prophets, Ode 3 Irmos, based on Psalm 135:5 and Proverbs 3:19.
 
 [^1052]: Compline Canon, Ode 3, Troparion 1, comparing the Prophets to sacred citharas and harps struck by the plectrum of the Holy Spirit.
 
@@ -2112,7 +2112,7 @@
 
 [^1055]: Compline Canon, Ode 3, Theotokion, confessing the ancient eternal mystery of the Incarnation fulfilled in the womb of the Virgin.
 
-[^1056]: Compline Canon of the Prophets, Ode 4 Heirmos, drawing on the prophetic vision of Habakkuk (Hab. 3:2).
+[^1056]: Compline Canon of the Prophets, Ode 4 Irmos, drawing on the prophetic vision of Habakkuk (Hab. 3:2).
 
 [^1057]: Compline Canon, Ode 4, Troparion 1, celebrating the Prophets as unerring luminaries enlightening the Gentile nations.
 
@@ -2122,7 +2122,7 @@
 
 [^1060]: Compline Canon, Ode 4, Theotokion, drawing on Habakkuk 3:3 ("God shall come from Teman, and the Holy One from a shady and thickly wooded mountain") as a prophecy of the Incarnation from the Virgin.
 
-[^1061]: Compline Canon of the Prophets, Ode 5 Heirmos, based on Psalm 103:2 and Isaiah 26:9.
+[^1061]: Compline Canon of the Prophets, Ode 5 Irmos, based on Psalm 103:2 and Isaiah 26:9.
 
 [^1062]: Compline Canon, Ode 5, Troparion 1, commemorating the Prophet Isaiah rising early in spirit to behold the Lord enthroned on high surrounded by the Seraphim (Isa. 6:1–3).
 
@@ -2132,7 +2132,7 @@
 
 [^1065]: Compline Canon, Ode 5, Theotokion, confessing God's singular wisdom in disclosing His eternal plan of salvation to the Prophets.
 
-[^1066]: Compline Canon of the Prophets, Ode 6 Heirmos, based on the prayer of the Prophet Jonah from the sea monster (Jonah 2:1–9).
+[^1066]: Compline Canon of the Prophets, Ode 6 Irmos, based on the prayer of the Prophet Jonah from the sea monster (Jonah 2:1–9).
 
 [^1067]: Compline Canon, Ode 6, Troparion 1, honoring the Prophets for their blameless ascetic life and fidelity to divine revelation.
 
@@ -2144,7 +2144,7 @@
 
 [^1071]: Sessional Hymn (*Sidalen*) of the Prophets in Tone 2, chanted as an Automelon, connecting the prophetic witness of Moses and Aaron with the life-giving Cross of Christ.
 
-[^1072]: Compline Canon of the Prophets, Ode 7 Heirmos, drawing on the Prayer of Azariah and the Song of the Three Holy Children in the Babylonian furnace (Dan. 3:26ff).
+[^1072]: Compline Canon of the Prophets, Ode 7 Irmos, drawing on the Prayer of Azariah and the Song of the Three Holy Children in the Babylonian furnace (Dan. 3:26ff).
 
 [^1073]: Compline Canon, Ode 7, Troparion 1, commemorating the Prophet Daniel preserved unharmed among the lions (Dan. 6:16–23).
 
@@ -2154,7 +2154,7 @@
 
 [^1076]: Compline Canon, Ode 7, Theotokion, praising the Mother of God who surpassed all natural laws by giving birth to the Lawgiver.
 
-[^1077]: Compline Canon of the Prophets, Ode 8 Heirmos, drawing on the universal praise of creation in the Song of the Three Children (Dan. 3:57ff).
+[^1077]: Compline Canon of the Prophets, Ode 8 Irmos, drawing on the universal praise of creation in the Song of the Three Children (Dan. 3:57ff).
 
 [^1078]: Compline Canon, Ode 8, Troparion 1, invoking the intercession of the holy Prophets who dwell in the delights of Paradise.
 
@@ -2166,7 +2166,7 @@
 
 [^1082]: Conclusion of the Theotokion of Ode 8 of the Canon to the Prophets from Sunday Compline (leaf p370).
 
-[^1083]: Heirmos of Ode 9: *Isaiah, dance: for the Virgin hath conceived in her womb and brought forth a Son, Emmanuel, God and man: Dayspring is His name; Whom magnifying, we call the Virgin blessed.* (LXX Isaiah 7:14; Matthew 1:23).
+[^1083]: Irmos of Ode 9: *Isaiah, dance: for the Virgin hath conceived in her womb and brought forth a Son, Emmanuel, God and man: Dayspring is His name; Whom magnifying, we call the Virgin blessed.* (LXX Isaiah 7:14; Matthew 1:23).
 
 [^1084]: A typographical corruption in the 1640 Kyivan print reads *ѡ҆ бѣ́рочтꙋщїи* for *вѣ́рою чтꙋ́щихъ* (*those who honor with faith*).
 
@@ -2182,23 +2182,23 @@
 
 [^1090]: Model melody: *Tone 6, Podoben: "Have mercy on us, O Lord, have mercy on us" (Поми́луй на́съ, Го́споди, поми́луй)*.
 
-[^1091]: Heirmos of Ode 1: *The mighty captains: Pharao's chariots and his power cast He into the sea...* (Exodus 15:4).
+[^1091]: Irmos of Ode 1: *The mighty captains: Pharao's chariots and his power cast He into the sea...* (Exodus 15:4).
 
-[^1092]: Heirmos of Ode 1 by St. Theodore the Studite: *He was my helper and protector, and is become my salvation: He is my God, and I will glorify Him...* (Exodus 15:2).
+[^1092]: Irmos of Ode 1 by St. Theodore the Studite: *He was my helper and protector, and is become my salvation: He is my God, and I will glorify Him...* (Exodus 15:2).
 
-[^1093]: Full Heirmos of Ode 1 printed in full as Katavasia.
+[^1093]: Full Irmos of Ode 1 printed in full as Katavasia.
 
-[^1094]: Heirmos of Ode 8: *O Redeemer of all, Almighty One, having descended into the midst of the flame...*
+[^1094]: Irmos of Ode 8: *O Redeemer of all, Almighty One, having descended into the midst of the flame...*
 
-[^1095]: Second Heirmos of Ode 8: *Whom the heavenly hosts glorify, and Cherubim and Seraphim tremble before...*
+[^1095]: Second Irmos of Ode 8: *Whom the heavenly hosts glorify, and Cherubim and Seraphim tremble before...*
 
-[^1096]: Full Heirmos of Ode 8 printed in full as Katavasia.
+[^1096]: Full Irmos of Ode 8 printed in full as Katavasia.
 
-[^1097]: Heirmos of Ode 9: *Eve indeed through the disease of disobedience brought in the curse; but Thou, O Virgin Theotokos...*
+[^1097]: Irmos of Ode 9: *Eve indeed through the disease of disobedience brought in the curse; but Thou, O Virgin Theotokos...*
 
-[^1098]: Second Heirmos of Ode 9: *Seedless is the conception, ineffable the childbearing of the unwedded Mother...*
+[^1098]: Second Irmos of Ode 9: *Seedless is the conception, ineffable the childbearing of the unwedded Mother...*
 
-[^1099]: Full Heirmos of Ode 9 printed in full as Katavasia.
+[^1099]: Full Irmos of Ode 9 printed in full as Katavasia.
 
 [^1100]: Physical leaf coordinate: leaf p174.
 
@@ -2232,23 +2232,23 @@
 
 [^1115]: The biblical canticle for Ode 2 is the Second Song of Moses (Deuteronomy 32:1–43), chanted in the Byzantine-Slavonic rite exclusively on Tuesdays of Great Lent.
 
-[^1116]: Heirmos of Ode 2: *See, see that I am your God, begotten of the Father before the ages...* (cf. Deut. 32:39).
+[^1116]: Irmos of Ode 2: *See, see that I am your God, begotten of the Father before the ages...* (cf. Deut. 32:39).
 
-[^1117]: Second Canon of Ode 2, by St. Theodore the Studite; Heirmos: *See, see that I am your God...*
+[^1117]: Second Canon of Ode 2, by St. Theodore the Studite; Irmos: *See, see that I am your God...*
 
 [^1118]: The Trinitarian troparion formulates the classical Patristic and Kyivan pneumatological doctrine: "Дш҃е и҆з̾ Ѻ҆ц҃а̀ и҆сходя́й, Сн҃омъ же я҆вле́ный" (Spirit proceeding from the Father, yet manifested through the Son).
 
 [^1119]: Katavasia of Ode 2 printed in full, referencing the Great Fast as the "tithe of the year" (ѡ҆десятствова́нїе / decima anni) from the teaching of the Desert Fathers (cf. Abba Dorotheus of Gaza, *Instruction 15*).
 
-[^1120]: Heirmos of Ode 8: *God-fearing children in the furnace, the childbearing of the Virgin delivered...* (Daniel 3).
+[^1120]: Irmos of Ode 8: *God-fearing children in the furnace, the childbearing of the Virgin delivered...* (Daniel 3).
 
-[^1121]: Second Canon of Ode 8, by St. Theodore the Studite; Heirmos: *On the holy Mountain...*
+[^1121]: Second Canon of Ode 8, by St. Theodore the Studite; Irmos: *On the holy Mountain...*
 
 [^1122]: Allusion to the man of God from Judah who disobeyed the divine command by eating bread in Bethel and was slain by a lion (3 Kings 13:11–24 [LXX 3 Kings 13 / MT 1 Kings 13]).
 
 [^1123]: Katavasia of Ode 8 printed in full, setting forth the Burning Bush seen by Moses (Exodus 3:2) as a prefiguration of the Ever-Virgin Mother of God.
 
-[^1124]: Heirmos of Ode 9: *The [One] manifest on the mountain unto the Lawgiver in fire and the bush...* (Greek: Τὴν προδηλωθεῖσαν ἐν ὄρει τῷ νομοθέτῃ).
+[^1124]: Irmos of Ode 9: *The [One] manifest on the mountain unto the Lawgiver in fire and the bush...* (Greek: Τὴν προδηλωθεῖσαν ἐν ὄρει τῷ νομοθέτῃ).
 
 [^1125]: Allusion to the Old Testament ascetic exemplars Samuel (1 Kings 1:11–15 [LXX 1 Kings 1 / MT 1 Sam. 1]) and Samson the Nazirite (Judges 13:4–7).
 
@@ -2294,21 +2294,21 @@
 
 [^1146]: Model melody: *Tone 3, Podoben: "The beauty of Thy virginity" (Красоту̀ дѣ́вства)*; Greek: Τὴν ὡραιότητα τῆς παρθενίας σου.
 
-[^1147]: Heirmos of Ode 3: *Let my heart be established in Thy will, O Christ God, Who didst establish the waters of the heavens above the second [firmament], and didst found the earth upon the waters, O all-powerful One.*
+[^1147]: Irmos of Ode 3: *Let my heart be established in Thy will, O Christ God, Who didst establish the waters of the heavens above the second [firmament], and didst found the earth upon the waters, O all-powerful One.*
 
-[^1148]: Second Canon of Ode 3, by St. Theodore the Studite; Heirmos: *Establish, O Lord, our hearts by Thy Cross...*
+[^1148]: Second Canon of Ode 3, by St. Theodore the Studite; Irmos: *Establish, O Lord, our hearts by Thy Cross...*
 
 [^1149]: Katavasia of Ode 3 printed in full, concluding the first ode of the Matins triode canon.
 
-[^1150]: Heirmos of Ode 8: *Ye hymn-singers in the furnace of the children, the youth of the Hebrews, hymn the Lord God...*
+[^1150]: Irmos of Ode 8: *Ye hymn-singers in the furnace of the children, the youth of the Hebrews, hymn the Lord God...*
 
-[^1151]: Second Canon of Ode 8, by St. Theodore the Studite; Heirmos: *Unto the children in the flame...*
+[^1151]: Second Canon of Ode 8, by St. Theodore the Studite; Irmos: *Unto the children in the flame...*
 
 [^1152]: Katavasia of Ode 8 printed in full.
 
-[^1153]: Heirmos of Ode 9: *The life-receiving fountain that ever pours forth, the light-bearing lamp of grace, the temple of all-holy glory...*
+[^1153]: Irmos of Ode 9: *The life-receiving fountain that ever pours forth, the light-bearing lamp of grace, the temple of all-holy glory...*
 
-[^1154]: Second Canon of Ode 9, by St. Theodore the Studite; Heirmos: *Moses beheld thee on Mount Sinai in the bush...*
+[^1154]: Second Canon of Ode 9, by St. Theodore the Studite; Irmos: *Moses beheld thee on Mount Sinai in the bush...*
 
 [^1155]: Katavasia of Ode 9 printed in full, concluding the Matins triode canon.
 
@@ -2342,13 +2342,13 @@
 
 [^1170]: Second weekday Triodion canon of three odes (Odes 4, 8, and 9) for Thursday of the Second Week of Great Lent, composed by St. Theodore the Studite.
 
-[^1171]: Ode 8 Heirmos incipit: Въ пла́мени ѻ҆трокѡ́мъ ("Unto the children in the flame"), Byzantine Greek Ἐν φλογὶ πυρὸς τοῖς παισίν.
+[^1171]: Ode 8 Irmos incipit: Въ пла́мени ѻ҆трокѡ́мъ ("Unto the children in the flame"), Byzantine Greek Ἐν φλογὶ πυρὸς τοῖς παισίν.
 
-[^1172]: Ode 8 Heirmos incipit: Е҆́гоже во́инства / во́и нб҃сныи сла́вѧтъ ("Him Whom the heavenly hosts glorify"), Byzantine Greek Ὃν στρατιαὶ οὐρανῶν δοξάζουσι.
+[^1172]: Ode 8 Irmos incipit: Е҆́гоже во́инства / во́и нб҃сныи сла́вѧтъ ("Him Whom the heavenly hosts glorify"), Byzantine Greek Ὃν στρατιαὶ οὐρανῶν δοξάζουσι.
 
-[^1173]: Ode 9 Heirmos incipit: На Сїна́йстѣй горѣ̀ ("On Mount Sinai"), Byzantine Greek Ἐν Σιναίῳ τῷ ὄρει.
+[^1173]: Ode 9 Irmos incipit: На Сїна́йстѣй горѣ̀ ("On Mount Sinai"), Byzantine Greek Ἐν Σιναίῳ τῷ ὄρει.
 
-[^1174]: Ode 9 Heirmos incipit: Безсѣ́мена зача́тїѧ ("A seedless conception"), Byzantine Greek Ἀσπόρου συλλήψεως.
+[^1174]: Ode 9 Irmos incipit: Безсѣ́мена зача́тїѧ ("A seedless conception"), Byzantine Greek Ἀσπόρου συλλήψεως.
 
 [^1175]: In the 1640 Kyiv print, the rubric reads simply "Свѣти́ленъ Гла́съ," with the tone number omitted, designating the daily photogogikon / exapostilarion according to the current Tone of the week.
 
@@ -2390,13 +2390,13 @@
 
 [^1194]: Friday of the Second Week of Lent, Matins Canon by St. Theodore the Studite, Tone 5.
 
-[^1195]: Tone 5 Heirmos: *Ѿ но́щи покланѧ́ющихсѧ* (Greek: Ἐκ νυκτὸς ὀρθρίζοντες / *Unto those who worship from the night*).
+[^1195]: Tone 5 Irmos: *Ѿ но́щи покланѧ́ющихсѧ* (Greek: Ἐκ νυκτὸς ὀρθρίζοντες / *Unto those who worship from the night*).
 
-[^1196]: Tone 4 Heirmos: *Ѻ҆́троки бл҃гочести́выѧ въ пещѝ* (Greek: Παῖδας εὐαγεῖς ἐν τῇ καμίνῳ / *The pious children in the furnace*).
+[^1196]: Tone 4 Irmos: *Ѻ҆́троки бл҃гочести́выѧ въ пещѝ* (Greek: Παῖδας εὐαγεῖς ἐν τῇ καμίνῳ / *The pious children in the furnace*).
 
 [^1197]: Tone 5 Heirmos: *Творца̀ тва́ри* (Greek: Τὸν ποιητὴν τῆς κτίσεως / *The Creator of creation*).
 
-[^1198]: Tone 4 Heirmos: *Ка́мень нерꙋкосѣ́чны го́ры* (Greek: Λίθος ἀχειρότμητος ὄρους / *A stone cut without hands from a mountain*).
+[^1198]: Tone 4 Irmos: *Ка́мень нерꙋкосѣ́чны го́ры* (Greek: Λίθος ἀχειρότμητος ὄρους / *A stone cut without hands from a mountain*).
 
 [^1199]: Tone 5 Heirmos: *И҆са́їа ликꙋ́й* (Greek: Ἠσαΐα χόρευε / *Rejoice, O Isaiah*).
 
@@ -2562,15 +2562,15 @@
 
 [^1280]: Tone 3 Podoben: "Let the heavens rejoice" (Да веселя́тся) — Byzantine automelon Εὐφραινέσθω τὰ οὐράνια, the Resurrectional Troparion of Tone 3, adapted here to an ascetic sessional hymn anticipating the mid-Lenten veneration of the Holy Cross.
 
-[^1281]: Deut. 32:39 LXX — Heirmos: "See, see that I am God" (Видите видите, яко Богъ азъ есмь). The second ode of the Great Canon and Lenten canticles takes its scriptural theme from the Song of Moses in Deuteronomy 32, emphasizing divine majesty, righteous judgment, and repentance.
+[^1281]: Deut. 32:39 LXX — Irmos: "See, see that I am God" (Видите видите, яко Богъ азъ есмь). The second ode of the Great Canon and Lenten canticles takes its scriptural theme from the Song of Moses in Deuteronomy 32, emphasizing divine majesty, righteous judgment, and repentance.
 
-[^1282]: Tone 3 Ode 8 Heirmos: "Him at Whom the angels tremble" (Егоже ужасаются) — Greek Ὃν φρίττουσιν ἄγγελοι, celebrating the awe of the angelic hosts before the divine throne, introducing the theme of eschatological judgment.
+[^1282]: Tone 3 Ode 8 Irmos: "Him at Whom the angels tremble" (Егоже ужасаются) — Greek Ὃν φρίττουσιν ἄγγελοι, celebrating the awe of the angelic hosts before the divine throne, introducing the theme of eschatological judgment.
 
-[^1283]: Tone 3 Ode 8 Heirmos: "Unto the children in the flame" (Во пламени к дѣтем) — Greek Ἐν τῇ φλογὶ τοῖς παισὶν Ἑβραίων συγκαταβάντα, referring to the Three Holy Children in the Babylonian furnace (Dan. 3) and typifying Christ's saving descent.
+[^1283]: Tone 3 Ode 8 Irmos: "Unto the children in the flame" (Во пламени к дѣтем) — Greek Ἐν τῇ φλογὶ τοῖς παισὶν Ἑβραίων συγκαταβάντα, referring to the Three Holy Children in the Babylonian furnace (Dan. 3) and typifying Christ's saving descent.
 
-[^1284]: Tone 4 Ode 9 Heirmos: "The light-bearing cloud" (Свѣтоносный облакъ) — Greek Τὴν φωτοφόρον νεφέλην, a Marian hymnographic model depicting the Mother of God as the radiant cloud upon whom Christ, the Sun of Righteousness, descended to enlighten the world.
+[^1284]: Tone 4 Ode 9 Irmos: "The light-bearing cloud" (Свѣтоносный облакъ) — Greek Τὴν φωτοφόρον νεφέλην, a Marian hymnographic model depicting the Mother of God as the radiant cloud upon whom Christ, the Sun of Righteousness, descended to enlighten the world.
 
-[^1285]: Tone 3 Ode 9 Heirmos: "On Mount Sinai" (На сїнаетстѣй горѣ) — Greek Ἐν Σιναίῳ τῷ ὄρει, invoking Moses' ascent of Mount Sinai (Ex. 19; 33–34) where fasting prepared the prophet to see the hinder parts of God in type, fulfilled spiritually in Christ.
+[^1285]: Tone 3 Ode 9 Irmos: "On Mount Sinai" (На сїнаетстѣй горѣ) — Greek Ἐν Σιναίῳ τῷ ὄρει, invoking Moses' ascent of Mount Sinai (Ex. 19; 33–34) where fasting prepared the prophet to see the hinder parts of God in type, fulfilled spiritually in Christ.
 
 [^1286]: Num. 25:3; Ps. 105:28 LXX [106:28] / Ex. 32:6; 1 Cor. 10:7 — The apostasy of Israel at Baal-peor (Веелфегоръ), where the people ate sacrifices offered to the dead and rose up to wanton play, is contrasted in the Tuesday Ode 9 Triodion canticle with the holy fast and ascent of Moses on Sinai.
 
@@ -2600,15 +2600,15 @@
 
 [^1299]: Tone 2 Podoben: "Being the wellspring of loving-kindness" (Милосердія) — Byzantine automelon Τῆς εὐσπλαγχνίας ὑπάρχουσα πηγή, sung as a Stavrotheotokion.
 
-[^1300]: Tone 3 Ode 3 Heirmos: "The confirmation" (Утвержденіе) — Greek Τὸ στερέωμα τῶν ἐπὶ σοὶ πεποιθότων, calling upon Christ as the bedrock of believers.
+[^1300]: Tone 3 Ode 3 Irmos: "The confirmation" (Утвержденіе) — Greek Τὸ στερέωμα τῶν ἐπὶ σοὶ πεποιθότων, calling upon Christ as the bedrock of believers.
 
-[^1301]: Tone 3 Ode 8 Heirmos: "Unto Him Who walked upon the unstable waters" (Непостоянному) — Greek Τῷ ἐν ἀστασίαις..., evoking Christ's divine power over creation.
+[^1301]: Tone 3 Ode 8 Irmos: "Unto Him Who walked upon the unstable waters" (Непостоянному) — Greek Τῷ ἐν ἀστασίαις..., evoking Christ's divine power over creation.
 
-[^1302]: Tone 2 Ode 8 Heirmos: "In the bush unto Moses" (Въ купинѣ Мѡѵсеи) — Greek Ἐν βάτῳ Μωσεῖ, typifying the virgin birth and divine revelation.
+[^1302]: Tone 2 Ode 8 Irmos: "In the bush unto Moses" (Въ купинѣ Мѡѵсеи) — Greek Ἐν βάτῳ Μωσεῖ, typifying the virgin birth and divine revelation.
 
-[^1303]: Tone 3 Ode 9 Heirmos: "In the shadow of the law" (Въ законѣ сѣни) — Greek Ἐν νόμου σκιᾷ καὶ γράμματι τύπον κατίδωμεν οἱ πιστοί, typologically interpreting Old Testament types (the bronze serpent, Num. 21) as fulfilled on the Cross.
+[^1303]: Tone 3 Ode 9 Irmos: "In the shadow of the law" (Въ законѣ сѣни) — Greek Ἐν νόμου σκιᾷ καὶ γράμματι τύπον κατίδωμεν οἱ πιστοί, typologically interpreting Old Testament types (the bronze serpent, Num. 21) as fulfilled on the Cross.
 
-[^1304]: Ode 9 Heirmos incipit: *Another Heirmos: "Thee, the noetic" (Тебе мысленную)*: Greek: Τὴν νοητὴν καὶ ἔμψυχον κλίμακα (Tone 2, Ode 9 Heirmos by St. Theodore the Studite).
+[^1304]: Ode 9 Irmos incipit: *Another Irmos: "Thee, the noetic" (Тебе мысленную)*: Greek: Τὴν νοητὴν καὶ ἔμψυχον κλίμακα (Tone 2, Ode 9 Heirmos by St. Theodore the Studite).
 
 [^1305]: Podoben model: *Tone 6, Podoben: "Having laid aside all hope" (Все отложше)*: Greek: Ὅλην ἀποθέμενοι (Stichera Prosomoia of Kyr Joseph).
 
@@ -2626,19 +2626,19 @@
 
 [^1312]: Podoben model: *Tone 6, Podoben: "The Angelic Powers" (Аггельскїя силы)*: Greek: Αἱ Ἀγγελικαὶ δυνάμεις (Sessional Hymn of Kyr Theodore after the 3rd Stichologia).
 
-[^1313]: Ode 4 Heirmos: *Ode 4, Tone 6. Heirmos: "Christ is my power" (Христос моя сила)*: Greek: Χριστός μου δύναμις (Triode of Kyr Joseph).
+[^1313]: Ode 4 Irmos: *Ode 4, Tone 6. Irmos: "Christ is my power" (Христос моя сила)*: Greek: Χριστός μου δύναμις (Triode of Kyr Joseph).
 
-[^1314]: Ode 4 Heirmos: *Another Heirmos, of Kyr Theodore. Tone 6, Heirmos: "The Prophet heard" (Услыша пророк)*: Greek: Ἀκήκοεν ὁ Προφήτης (Hab. 3:2; Triode of Kyr Theodore).
+[^1314]: Ode 4 Irmos: *Another Irmos, of Kyr Theodore. Tone 6, Irmos: "The Prophet heard" (Услыша пророк)*: Greek: Ἀκήκοεν ὁ Προφήτης (Hab. 3:2; Triode of Kyr Theodore).
 
-[^1315]: Ode 4 Heirmos incipit and text: *Ode 4 Heirmos: "The Prophet heard" (Услыша пророк)*: Greek: Ἀκήκοεν ὁ Προφήτης (Hab. 3:2 LXX; Tone 6 Triode of Kyr Theodore).
+[^1315]: Ode 4 Irmos incipit and text: *Ode 4 Irmos: "The Prophet heard" (Услыша пророк)*: Greek: Ἀκήκοεν ὁ Προφήτης (Hab. 3:2 LXX; Tone 6 Triode of Kyr Theodore).
 
-[^1316]: Ode 8 Heirmos: *Ode 8, Tone 6. Heirmos: "From the flame for the saints" (Из пламене святым)*: Greek: Ἐκ φλογὸς τοῖς Ὁσίοις (Tone 6, Ode 8 Heirmos by St. Joseph the Hymnographer).
+[^1316]: Ode 8 Irmos: *Ode 8, Tone 6. Irmos: "From the flame for the saints" (Из пламене святым)*: Greek: Ἐκ φλογὸς τοῖς Ὁσίοις (Tone 6, Ode 8 Heirmos by St. Joseph the Hymnographer).
 
-[^1317]: Ode 8 Heirmos: *Another Heirmos, of Kyr Theodore. The same Tone [Tone 6], Heirmos: "Thy singing children" (Пѣнии твои отроци)*: Greek: Οἱ ὑμνῳδοί σου παῖδες ἐν τῇ καμίνῳ (Tone 6, Ode 8 Heirmos by St. Theodore the Studite).
+[^1317]: Ode 8 Irmos: *Another Irmos, of Kyr Theodore. The same Tone [Tone 6], Irmos: "Thy singing children" (Пѣнии твои отроци)*: Greek: Οἱ ὑμνῳδοί σου παῖδες ἐν τῇ καμίνῳ (Tone 6, Ode 8 Heirmos by St. Theodore the Studite).
 
-[^1318]: Ode 9 Heirmos: *Ode 9, Tone 6. Heirmos: "God cannot be seen of men" (Бога человѣком)*: Greek: Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον (Tone 6, Ode 9 Heirmos by St. Joseph the Hymnographer).
+[^1318]: Ode 9 Irmos: *Ode 9, Tone 6. Irmos: "God cannot be seen of men" (Бога человѣком)*: Greek: Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον (Tone 6, Ode 9 Heirmos by St. Joseph the Hymnographer).
 
-[^1319]: Ode 9 Heirmos: *Another Heirmos, of Kyr Theodore. The same Tone [Tone 6], Heirmos: "Conception without seed" (Безсѣменна зачатіа)*: Greek: Ἀσπόρου συλλήψεως (Tone 6, Ode 9 Heirmos by St. Theodore the Studite).
+[^1319]: Ode 9 Irmos: *Another Irmos, of Kyr Theodore. The same Tone [Tone 6], Irmos: "Conception without seed" (Безсѣменна зачатіа)*: Greek: Ἀσπόρου συλλήψεως (Tone 6, Ode 9 Heirmos by St. Theodore the Studite).
 
 [^1320]: Podoben model: *Tone 5, Podoben: "Rejoice, O container of ascetics" (Радуйся постником)*: Greek: Χαίροις ἀσκητικῶν (Stichera Prosomoia of Kyr Joseph).
 
@@ -2664,17 +2664,17 @@
 
 [^1331]: Triode of Kyr Joseph: The weekday Lenten three-ode canons (Triodia) composed by St. Joseph the Hymnographer (d. 886), paired with those of St. Theodore the Studite (d. 826).
 
-[^1332]: Ode 5 Heirmos: *Ode 5, Tone 5. Heirmos: "Thou Who coverest Thyself with light" (Ѡдѣ́ѧйсѧ свѣ́томъ)*: Greek: Ὁ ἀναβαλλόμενος φῶς ὡς ἱμάτιον (Ps. 103:2 LXX; Tone 5, Ode 5 Heirmos by St. Joseph the Hymnographer).
+[^1332]: Ode 5 Irmos: *Ode 5, Tone 5. Irmos: "Thou Who coverest Thyself with light" (Ѡдѣ́ѧйсѧ свѣ́томъ)*: Greek: Ὁ ἀναβαλλόμενος φῶς ὡς ἱμάτιον (Ps. 103:2 LXX; Tone 5, Ode 5 Irmos by St. Joseph the Hymnographer).
 
-[^1333]: Ode 5 Heirmos (Theodore): *Another Heirmos, of Kyr Theodore. Tone 4, Heirmos: "Rising early from the night" (Ѿ но́щи ѹ҆́треннююще)*: Greek: Ἐκ νυκτὸς ὀρθρίζοντες (Isa. 26:9 LXX; Tone 4, Ode 5 Heirmos by St. Theodore the Studite). The marginal letters "Зонъ" in the Slavonic text represent part of the acrostic designation for Theodore's kanonion.
+[^1333]: Ode 5 Irmos (Theodore): *Another Irmos, of Kyr Theodore. Tone 4, Irmos: "Rising early from the night" (Ѿ но́щи ѹ҆́треннююще)*: Greek: Ἐκ νυκτὸς ὀρθρίζοντες (Isa. 26:9 LXX; Tone 4, Ode 5 Irmos by St. Theodore the Studite). The marginal letters "Зонъ" in the Slavonic text represent part of the acrostic designation for Theodore's kanonion.
 
-[^1334]: Ode 8 Heirmos: *Ode 8, Tone 5. Heirmos: "Thee, the Creator of all" (Тебѐ вседѣ́телю)*: Greek: Σὲ τὸν Παντουργόν (Tone 5, Ode 8 Heirmos by St. Joseph the Hymnographer).
+[^1334]: Ode 8 Irmos: *Ode 8, Tone 5. Irmos: "Thee, the Creator of all" (Тебѐ вседѣ́телю)*: Greek: Σὲ τὸν Παντουργόν (Tone 5, Ode 8 Heirmos by St. Joseph the Hymnographer).
 
-[^1335]: Ode 8 Heirmos (Theodore): *Another Heirmos. Tone 4, Heirmos: "The hymn-singers in the furnace" (Пѣсносло́вца въ пе́щи)*: Greek: Τοὺς ἐν καμίνῳ ὑμνολόγους (Dan. 3:51–90; Tone 4, Ode 8 Heirmos by St. Theodore the Studite).
+[^1335]: Ode 8 Irmos (Theodore): *Another Irmos. Tone 4, Irmos: "The hymn-singers in the furnace" (Пѣсносло́вца въ пе́щи)*: Greek: Τοὺς ἐν καμίνῳ ὑμνολόγους (Dan. 3:51–90; Tone 4, Ode 8 Irmos by St. Theodore the Studite).
 
-[^1336]: Ode 9 Heirmos: *Ode 9, Tone 5. Heirmos: "O Isaiah, dance!" (И҆са́їа ликꙋ́й)*: Greek: Ἡσαΐα χόρευε (cf. Isa. 7:14; Tone 5, Ode 9 Heirmos by St. Joseph the Hymnographer).
+[^1336]: Ode 9 Irmos: *Ode 9, Tone 5. Irmos: "O Isaiah, dance!" (И҆са́їа ликꙋ́й)*: Greek: Ἡσαΐα χόρευε (cf. Isa. 7:14; Tone 5, Ode 9 Irmos by St. Joseph the Hymnographer).
 
-[^1337]: Ode 9 Heirmos (Theodore): *Another Heirmos. Tone 4, Heirmos: "Thee Whom Moses beheld" (Тѧ̀ ю́же ви́дѣ)*: Greek: Τὴν φανεῖσαν τῷ Μωϋσῇ (Tone 4, Ode 9 Heirmos by St. Theodore the Studite).
+[^1337]: Ode 9 Irmos (Theodore): *Another Irmos. Tone 4, Irmos: "Thee Whom Moses beheld" (Тѧ̀ ю́же ви́дѣ)*: Greek: Τὴν φανεῖσαν τῷ Μωϋσῇ (Tone 4, Ode 9 Heirmos by St. Theodore the Studite).
 
 [^1338]: Exaposteilarion rubric: Tone 4 Exaposteilarion of the day, sung from the general Triodion or Octoechos according to the Tone of the week.
 
@@ -2724,11 +2724,11 @@
 
 [^1361]: Physical leaf coordinate: f. 40 (Cohort 4, p40). Cross-reference to the full text of the Kontakion and Ikos for the departed.
 
-[^1362]: Heirmos of Kyr Theodore, Ode 7, Tone 8 (А҆́гг҃ломъ дѣ́ти ѡ҆роси́вый).
+[^1362]: Irmos of Kyr Theodore, Ode 7, Tone 8 (А҆́гг҃ломъ дѣ́ти ѡ҆роси́вый).
 
-[^1363]: Heirmos of Kyr Theodore, Ode 8, Tone 8 (Бг҃оглаго́ливыя дѣ́ти).
+[^1363]: Irmos of Kyr Theodore, Ode 8, Tone 8 (Бг҃оглаго́ливыя дѣ́ти).
 
-[^1364]: Heirmos of Kyr Theodore, Ode 9, Tone 8 (Велича́емъ тя Мт҃рь свѣ́та).
+[^1364]: Irmos of Kyr Theodore, Ode 9, Tone 8 (Велича́емъ тя Мт҃рь свѣ́та).
 
 [^1365]: Physical leaf coordinate: f. 493 (Cohort 50, p493).
 
@@ -2768,7 +2768,7 @@
 
 [^1383]: Physical leaf coordinate: f. 154 (Cohort 16, p154). Cross-reference to the Matins order following Psalm 50 and the Lenten penitential stichera.
 
-[^1384]: The Canon of the Veneration of the Precious Cross for the Third Sunday of Great Lent, composed by St. Theodore the Studite (759–826), Tone 1, with heirmoi modeled after the Paschal Canon of St. John of Damascus ("It is the day of Resurrection").
+[^1384]: The Canon of the Veneration of the Precious Cross for the Third Sunday of Great Lent, composed by St. Theodore the Studite (759–826), Tone 1, with irmoi modeled after the Paschal Canon of St. John of Damascus ("It is the day of Resurrection").
 
 [^1385]: Katavasia for Ode 1 of the Cross: "In divine type of old Moses" (*Боже́ственный прообразѝ дре́вле Моѷсе́й*), Tone 1, sung by both choirs together at the conclusion of each Ode.
 
@@ -2800,7 +2800,7 @@
 
 [^1399]: Katavasia of Ode 7 of the Canon of the Precious Cross.
 
-[^1400]: Ode 8 Heirmos incipit based on Paschal Ode 8 (cf. Ps. 117:24 LXX).
+[^1400]: Ode 8 Irmos incipit based on Paschal Ode 8 (cf. Ps. 117:24 LXX).
 
 [^1401]: 4 Kings 6:5–7 LXX [2 Kings 6:5–7] (the iron axe-head made to float by Elisha casting in a stick of wood, interpreted patristically as a type of the Cross).
 
@@ -2808,7 +2808,7 @@
 
 [^1403]: Dan. 6:16–23 LXX; 14:31–42 LXX (Daniel in the lions' den).
 
-[^1404]: Ode 9 Heirmos incipit based on Isa. 60:1.
+[^1404]: Ode 9 Irmos incipit based on Isa. 60:1.
 
 [^1405]: Ps. 95:12 LXX; Ps. 148:14 LXX.
 
@@ -2852,27 +2852,27 @@
 
 [^1425]: *Tone 3, Podoben: "Beholding the beauty of thy virginity" (Красотѣ̀ дѣ́вства):* Greek *Τὴν ὡραιότητα τῆς παρθενίας σου*.
 
-[^1426]: *Tone 8, Ode 1. Heirmos: "The armored Pharaoh" (Вѡрꙋже́нна Фараѡ́на):* Greek *Ἁρματηλάτην Φαραὼ ἐβύθισε*. In 17th-century Kyivan editions, this heirmos is often rendered *Вѡрꙋже́нна Фараѡ́на* ("The armored Pharaoh") rather than the later Synodal standard *Колесницегони́телѧ Фараѡ́на* ("The chariot-driver Pharaoh").
+[^1426]: *Tone 8, Ode 1. Irmos: "The armored Pharaoh" (Вѡрꙋже́нна Фараѡ́на):* Greek *Ἁρματηλάτην Φαραὼ ἐβύθισε*. In 17th-century Kyivan editions, this irmos is often rendered *Вѡрꙋже́нна Фараѡ́на* ("The armored Pharaoh") rather than the later Synodal standard *Колесницегони́телѧ Фараѡ́на* ("The chariot-driver Pharaoh").
 
-[^1427]: *Tone 3, Ode 1. Heirmos: "Let us sing unto the Lord" (Пои́мъ Гдⷭ҇еви):* Greek *ᾌσωμεν τῷ Κυρίῳ*. The Kyivan rubric gives the abbreviated witness *Пои́мъ Гдⷭ҇еви то́[йже]*.
+[^1427]: *Tone 3, Ode 1. Irmos: "Let us sing unto the Lord" (Пои́мъ Гдⷭ҇еви):* Greek *ᾌσωμεν τῷ Κυρίῳ*. The Kyivan rubric gives the abbreviated witness *Пои́мъ Гдⷭ҇еви то́[йже]*.
 
 [^1428]: *приносꙋ́щнаѧ:* The printed text reads *приносꙋ́щнаѧ*, an epigraphic variant/misprint for *присносꙋ́щнаѧ* (co-eternal / ever-existing; Greek *συναΐδιον*).
 
-[^1429]: *Tone 8, Ode 8. Heirmos: "Sevenfold the furnace" (Седмь седми́цею):* Greek *Ἑπταπλασίως κάμινον τῶν Χαλδαίων ὁ τύραννος* (cf. Dan. 3:19).
+[^1429]: *Tone 8, Ode 8. Irmos: "Sevenfold the furnace" (Седмь седми́цею):* Greek *Ἑπταπλασίως κάμινον τῶν Χαλδαίων ὁ τύραννος* (cf. Dan. 3:19).
 
 [^1430]: Moses prefiguring the Cross in the battle against Amalek: Exodus 17:11–12.
 
-[^1431]: *Tone 3, Ode 8. Heirmos: "Unceasingly by Angels" (А҆́гг҃лы немо́лчнѡ):* Greek *Τὸν ἐν ὑψίστοις ἀσιγήτως ὑπ' Ἀγγέλων δοξαζόμενον Θεόν*.
+[^1431]: *Tone 3, Ode 8. Irmos: "Unceasingly by Angels" (А҆́гг҃лы немо́лчнѡ):* Greek *Τὸν ἐν ὑψίστοις ἀσιγήτως ὑπ' Ἀγγέλων δοξαζόμενον Θεόν*.
 
 [^1432]: *є҆динобꙋ́щнꙋю:* A printed variant/typo in the 1640 text for *є҆диносꙋ́щнꙋю* (consubstantial; Greek *ὁμοούσιον*).
 
 [^1433]: Scriptural types of the Mother of God: the sealed East Gate (Ezek. 44:2), the unburnt bush (Exod. 3:2), the golden jar of manna (Heb. 9:4), and the mountain cut without hands (Dan. 2:34, 45).
 
-[^1434]: *Tone 8, Ode 9. Heirmos: "Heaven was astonished" (ᲊ҆страши́сѧ):* Greek *Ἐξέστη ἐπὶ τούτῳ ὁ οὐρανός* (cf. Jer. 2:12).
+[^1434]: *Tone 8, Ode 9. Irmos: "Heaven was astonished" (ᲊ҆страши́сѧ):* Greek *Ἐξέστη ἐπὶ τούτῳ ὁ οὐρανός* (cf. Jer. 2:12).
 
 [^1435]: Jacob crossing his hands to bless Ephraim and Manasseh: Genesis 48:13–14.
 
-[^1436]: *Tone 3, Ode 9. Heirmos: "On Mount Sinai" (На Сїна́итѣй горѣ̀):* Greek *Ἐν Σιναίῳ τῷ ὄρει κατεῖδέ σε ἐν τῇ βάτῳ Μωϋσῆς*.
+[^1436]: *Tone 3, Ode 9. Irmos: "On Mount Sinai" (На Сїна́итѣй горѣ̀):* Greek *Ἐν Σιναίῳ τῷ ὄρει κατεῖδέ σε ἐν τῇ βάτῳ Μωϋσῆς*.
 
 [^1437]: Ps. 131:7 LXX: "We will worship at the place where His feet stood."
 
@@ -2906,27 +2906,27 @@
 
 [^1452]: *Tone 8, Podoben: "As first-fruits of nature" (Ꙗ҆́кѡ нача́тки):* Greek *Ὡς ἀπαρχὰς τῆς φύσεως* (from the Kontakion of All Saints).
 
-[^1453]: *Tone 8, Ode 2. Heirmos: "See, see that I am God" (Ви́дите ви́дите, ꙗ҆́кѡ а҆́зъ є҆́смъ Бг҃ъ):* Greek *Ἴδετε, ἴδετε, ὅτι ἐγώ εἰμι Θεός* (cf. Deut. 32:39).
+[^1453]: *Tone 8, Ode 2. Irmos: "See, see that I am God" (Ви́дите ви́дите, ꙗ҆́кѡ а҆́зъ є҆́смъ Бг҃ъ):* Greek *Ἴδετε, ἴδετε, ὅτι ἐγώ εἰμι Θεός* (cf. Deut. 32:39).
 
 [^1454]: The rod of Moses cleaving the sea and the manna in the wilderness: Exodus 14:16; 16:14–15.
 
-[^1455]: *Tone 8, Ode 2. Another Heirmos: "See, see that I am God" (Ви́дите ви́дите ꙗ҆́кѡ):* Tone 8 model heirmos by Kyr Theodore the Studite based on Deuteronomy 32:39.
+[^1455]: *Tone 8, Ode 2. Another Irmos: "See, see that I am God" (Ви́дите ви́дите ꙗ҆́кѡ):* Tone 8 model irmos by Kyr Theodore the Studite based on Deuteronomy 32:39.
 
 [^1456]: Moses defeating Amalek with outstretched arms: Exodus 17:11–12.
 
-[^1457]: *Tone 8, Ode 8. Heirmos: "He Who covers with waters" (Покрыва́ѧй вода́ми):* Greek *Ὁ στεγάζων ἐν ὕδασι τὰ ὑπερῷα αὐτοῦ* (cf. Ps. 103:3 LXX).
+[^1457]: *Tone 8, Ode 8. Irmos: "He Who covers with waters" (Покрыва́ѧй вода́ми):* Greek *Ὁ στεγάζων ἐν ὕδασι τὰ ὑπερῷα αὐτοῦ* (cf. Ps. 103:3 LXX).
 
-[^1458]: *Tone 8, Ode 8. Another Heirmos: "Angels and the heavens" (А҆́гг҃ли и҆ нб҃са̀):* Greek *Ἄγγελοι καὶ οὐρανοὶ τὸν ἐπὶ θρόνου δόξης ἐποχούμενον*.
+[^1458]: *Tone 8, Ode 8. Another Irmos: "Angels and the heavens" (А҆́гг҃ли и҆ нб҃са̀):* Greek *Ἄγγελοι καὶ οὐρανοὶ τὸν ἐπὶ θρόνου δόξης ἐποχούμενον*.
 
 [^1459]: *Трїсоло́жный крⷭ҇тъ:* The three-part or three-barred Cross (Greek *ὁ τριμερὴς σταυρός*), venerated as an iconographic and typological image of the Holy Trinity.
 
-[^1460]: *Tone 8, Ode 9. Heirmos: "Blessed be the Lord God" (Бл҃гослове́нъ Гдⷭ҇ь Бг҃ъ):* Greek *Εὐλογητὸς Κύριος ὁ Θεὸς τοῦ Ἰσραήλ* (Luke 1:68, Song of Zechariah).
+[^1460]: *Tone 8, Ode 9. Irmos: "Blessed be the Lord God" (Бл҃гослове́нъ Гдⷭ҇ь Бг҃ъ):* Greek *Εὐλογητὸς Κύριος ὁ Θεὸς τοῦ Ἰσραήλ* (Luke 1:68, Song of Zechariah).
 
 [^1461]: The horns of the Cross goring spiritual foes: Psalm 43:6 LXX [Ps. 44:5]; Deuteronomy 33:17.
 
 [^1462]: Christ humbling Himself: Philippians 2:7–8.
 
-[^1463]: *Tone 8, Ode 9. Another Heirmos: "Blessed be the Lord God" (Бл҃гослове́нъ Гдⷭ҇ь Бг҃ъ):* Repetition of the Song of Zechariah heirmos (Luke 1:68) for the second triodion canon by Kyr Theodore.
+[^1463]: *Tone 8, Ode 9. Another Irmos: "Blessed be the Lord God" (Бл҃гослове́нъ Гдⷭ҇ь Бг҃ъ):* Repetition of the Song of Zechariah irmos (Luke 1:68) for the second triodion canon by Kyr Theodore.
 
 [^1464]: 1 Timothy 6:16: "Dwelling in unapproachable light."
 
@@ -2976,29 +2976,29 @@
 
 [^1487]: *Acrostic:* The Slavonic acrostic reads *Всечⷭ҇тно́мꙋ поклони́мсѧ Дре́вꙋ* ("Let us bow down before the all-honorable Wood"), translating the Greek acrostic *Τῷ πασσεβάστῳ προσκυνῶ ξύλῳ* by St. Theophanes the Branded (Graptos, c. 778–845).
 
-[^1488]: *Tone 4, Ode 1. Heirmos: "I will open my mouth" (Ѽве́рзꙋ ᲂу҆ста̀):* Greek *Ἀνοίξω τὸ στόμα μου*.
+[^1488]: *Tone 4, Ode 1. Irmos: "I will open my mouth" (Ѽве́рзꙋ ᲂу҆ста̀):* Greek *Ἀνοίξω τὸ στόμα μου*.
 
-[^1489]: *Tone 4, Ode 3. Heirmos: "Thy hymnographers, O Theotokos" (Твоѧ̀ пѣвцы̀):* Greek *Τοὺς σοὺς ὑμνολόγους, Θεοτόκε*.
+[^1489]: *Tone 4, Ode 3. Irmos: "Thy hymnographers, O Theotokos" (Твоѧ̀ пѣвцы̀):* Greek *Τοὺς σοὺς ὑμνολόγους, Θεοτόκε*.
 
 [^1490]: Moses prefiguring the Cross on the mountain while Joshua fought Amalek: Exodus 17:11–12.
 
-[^1491]: *Tone 6, Ode 3. Heirmos: "Being Lord of all" (Гдⷭ҇ь сы́й всѣ́мъ):* Greek *Κύριος ὢν πάντων καὶ κτίστης Θεός*.
+[^1491]: *Tone 6, Ode 3. Irmos: "Being Lord of all" (Гдⷭ҇ь сы́й всѣ́мъ):* Greek *Κύριος ὢν πάντων καὶ κτίστης Θεός*.
 
 [^1492]: Psalm 98:5 LXX [Ps. 99:5]: "Exalt ye the Lord our God, and worship at His footstool, for He is holy"; Psalm 131:7 LXX [Ps. 132:7].
 
-[^1493]: *Tone 1, Ode 3. Another Heirmos: "Establish, O Lord, Thy Church" (Оу҆твердѝ Гдⷭ҇и цр҃ковь):* Greek *Στερέωσον, Κύριε, τὴν Ἐκκλησίαν σου*.
+[^1493]: *Tone 1, Ode 3. Another Irmos: "Establish, O Lord, Thy Church" (Оу҆твердѝ Гдⷭ҇и цр҃ковь):* Greek *Στερέωσον, Κύριε, τὴν Ἐκκλησίαν σου*.
 
 [^1494]: Psalm 131:7 LXX [Ps. 132:7]: "We will go into His tabernacles; we will worship at the place where His feet stood."
 
-[^1495]: *Tone 4, Ode 4. Heirmos: "He Who sits in glory" (Сѣдѧ́й въ сла́вѣ):* Greek *Ὁ καθήμενος ἐν δόξῃ*.
+[^1495]: *Tone 4, Ode 4. Irmos: "He Who sits in glory" (Сѣдѧ́й въ сла́вѣ):* Greek *Ὁ καθήμενος ἐν δόξῃ*.
 
 [^1496]: The patriarch Jacob blessing the sons of Joseph, Ephraim and Manasseh, by crossing his hands: Genesis 48:13–14.
 
-[^1497]: *Tone 4, Ode 5. Heirmos: "All things were amazed" (Оу҆диви́шася всѧ́ческая):* Greek *Ἐξέστη τὰ σύμπαντα*.
+[^1497]: *Tone 4, Ode 5. Irmos: "All things were amazed" (Оу҆диви́шася всѧ́ческая):* Greek *Ἐξέστη τὰ σύμπαντα*.
 
 [^1498]: Colossians 2:14: "Blotting out the handwriting of ordinances that was against us, which was contrary to us, and took it out of the way, nailing it to His Cross."
 
-[^1499]: *Tone 4, Ode 6. Heirmos: "Prefiguring the three-day burial" (Возопѝ проѡбразꙋѧ):* Greek *Ἐβόησε προτυπῶν τὴν ταφὴν τὴν τριήμερον* (cf. Jonah 2:1–10).
+[^1499]: *Tone 4, Ode 6. Irmos: "Prefiguring the three-day burial" (Возопѝ проѡбразꙋѧ):* Greek *Ἐβόησε προτυπῶν τὴν ταφὴν τὴν τριήμερον* (cf. Jonah 2:1–10).
 
 [^1500]: Christ as the fruitful Vine: John 15:1–5; the abolishing of the middle wall of enmity: Ephesians 2:14–15.
 
@@ -3022,7 +3022,7 @@
 
 [^1510]: The burning bush on Mount Horeb that burned with fire and was not consumed: Exodus 3:2.
 
-[^1511]: Heirmos incipit: Tone 1, Ode 8: *Се́й ᲂу҆́бѡ нарече́нный* ("This chosen and holy day", referring to the Paschal Heirmos model from Ode 8 of the Paschal Canon: Αὕτη ἡ κλητὴ καὶ ἁγία ἡμέρα).
+[^1511]: Irmos incipit: Tone 1, Ode 8: *Се́й ᲂу҆́бѡ нарече́нный* ("This chosen and holy day", referring to the Paschal Irmos model from Ode 8 of the Paschal Canon: Αὕτη ἡ κλητὴ καὶ ἁγία ἡμέρα).
 
 [^1512]: Slavonic: *трича́стный и҆ вели́кїй* (tripartite and great). In Patristic and Kyivan liturgical symbolism, the tripartite Cross refers to the traditional Byzantine three-bar Cross (titulus, main crossbeam, and suppedaneum) composed mystically of three types of wood (cypress, pine, and cedar; cf. Isa. 60:13 LXX).
 
@@ -3030,7 +3030,7 @@
 
 [^1514]: Scriptural reference: Daniel 6:16–24 / Daniel 14:31–42 LXX (Bel and the Dragon). Daniel stretching his arms crosswise in prayer within the lions' den.
 
-[^1515]: Tone 4, Ode 9 Heirmos: *Вся́къ земноро́дный* (Let every earthborn mortal leap for joy in spirit). Byzantine Greek model: Ἅπας γηγενής.
+[^1515]: Tone 4, Ode 9 Irmos: *Вся́къ земноро́дный* (Let every earthborn mortal leap for joy in spirit). Byzantine Greek model: Ἅπας γηγενής.
 
 [^1516]: Scriptural allusion: Joel 3:18 / Amos 9:13 LXX ("the mountains shall drop sweetness, and the hills shall flow with milk").
 
@@ -3050,27 +3050,27 @@
 
 [^1524]: Codicological Note: In the digital exemplar / physical binding, leaves p575–p580 constitute a duplicate photographic sequence of printed pages 552–557 (which previously appeared on physical leaves p565–p570). In strict adherence to the Closed Mathematical Leaf Conservation Law, the text of each physical leaf is transcribed and translated unabridged as witnessed by the physical scan.
 
-[^1525]: Tone 4, Ode 3 Heirmos: *Твоѧ̀ пѣвцы̀* (Thy hymnographers, O Theotokos; Byzantine Greek: Τοὺς σοὺς ὑμνολόγους Θεοτόκε).
+[^1525]: Tone 4, Ode 3 Irmos: *Твоѧ̀ пѣвцы̀* (Thy hymnographers, O Theotokos; Byzantine Greek: Τοὺς σοὺς ὑμνολόγους Θεοτόκε).
 
 [^1526]: Scriptural citation: Exodus 17:8–13. Moses holding his hands extended crosswise upon the mountain, securing victory over Amalek.
 
-[^1527]: Triodion Canon, Tone 6, Ode 3 Heirmos: *Гдⷭ҇ь сы́й всѣ́мъ* (Being Lord of all).
+[^1527]: Triodion Canon, Tone 6, Ode 3 Irmos: *Гдⷭ҇ь сы́й всѣ́мъ* (Being Lord of all).
 
 [^1528]: Scriptural citation: Psalm 131:7 LXX ("We will go into His tabernacles; we will worship at the place where His feet stood").
 
-[^1529]: Tone 1, Ode 3 Another Heirmos: *Оу҆твердѝ Гдⷭ҇и цр҃ковь* (Establish, O Lord, Thy Church).
+[^1529]: Tone 1, Ode 3 Another Irmos: *Оу҆твердѝ Гдⷭ҇и цр҃ковь* (Establish, O Lord, Thy Church).
 
 [^1530]: Scriptural citation: Psalm 131:7 LXX ("We will worship at the place where His feet stood").
 
-[^1531]: Tone 4, Ode 4 Heirmos: *Сѣдѧ́й въ сла́вѣ* (He Who sits in glory; Byzantine Greek: Ὁ καθήμενος ἐν δόξῃ).
+[^1531]: Tone 4, Ode 4 Irmos: *Сѣдѧ́й въ сла́вѣ* (He Who sits in glory; Byzantine Greek: Ὁ καθήμενος ἐν δόξῃ).
 
 [^1532]: Scriptural citation: Genesis 48:13–19. The Patriarch Jacob crossing his hands when blessing Ephraim and Manasseh, forming the sign of the Cross.
 
-[^1533]: Tone 4, Ode 5 Heirmos: *Оу҆диви́шася всѧ́ческая* (All things were amazed; Byzantine Greek: Ἐξέστη τὰ σύμπαντα).
+[^1533]: Tone 4, Ode 5 Irmos: *Оу҆диви́шася всѧ́ческая* (All things were amazed; Byzantine Greek: Ἐξέστη τὰ σύμπαντα).
 
 [^1534]: Scriptural citation: Colossians 2:14 ("Blotting out the handwriting of ordinances that was against us, which was contrary to us, and took it out of the way, nailing it to His Cross").
 
-[^1535]: Tone 4, Ode 6 Heirmos: *Возопѝ проѡбразꙋѧ* (Prefiguring the three-day burial; Byzantine Greek: Ἐβόησε προτυπῶν).
+[^1535]: Tone 4, Ode 6 Irmos: *Возопѝ проѡбразꙋѧ* (Prefiguring the three-day burial; Byzantine Greek: Ἐβόησε προτυπῶν).
 
 [^1536]: Scriptural allusion: John 15:1 ("I am the true Vine").
 
@@ -3078,25 +3078,25 @@
 
 [^1538]: Liturgical cross-reference: In the 1640 printed edition, the Ikos for the Third Sunday of Great Lent is found on fol. 517 (physical leaf p529). Codicological coordinate: Physical Leaf p529.
 
-[^1539]: Tone 4, Ode 7 Heirmos: *Не послꙋжи́ша тва́ри* (The godly youths did not worship creation; Byzantine Greek: Οὐκ ἐλάτρευσαν τῇ κτίσει).
+[^1539]: Tone 4, Ode 7 Irmos: *Не послꙋжи́ша тва́ри* (The godly youths did not worship creation; Byzantine Greek: Οὐκ ἐλάτρευσαν τῇ κτίσει).
 
 [^1540]: Scriptural citation: 4 Kings 6:5–7 LXX (2 Kings 6:5–7). Elisha and the iron axe-head in the Jordan.
 
 [^1541]: Patristic and Scriptural symbolism: Isaiah 60:13 LXX ("The glory of Lebanon shall come unto thee, with the fir tree, the pine tree, and the box together, to beautify the place of My sanctuary"). The cypress, cedar, and pine as mystical components of the Cross.
 
-[^1542]: Tone 4, Ode 8 Heirmos: *Ѻ҆́троки бл҃гочести́выѧ* (The godly children in the furnace; Byzantine Greek: Παῖδας εὐαγεῖς ἐν τῇ καμίνῳ).
+[^1542]: Tone 4, Ode 8 Irmos: *Ѻ҆́троки бл҃гочести́выѧ* (The godly children in the furnace; Byzantine Greek: Παῖδας εὐαγεῖς ἐν τῇ καμίνῳ).
 
 [^1543]: Scriptural citations: Matthew 27:34, John 19:28–30 (gall and vinegar offered to Christ upon the Cross).
 
 [^1544]: Scriptural citation: Psalm 44:3 LXX ("Thou art fairer than the sons of men; grace is poured into Thy lips").
 
-[^1545]: Tone 6, Ode 8 Another Heirmos: *По зако́нꙋ ѻ҆́тчи* (In accordance with the ancestral law).
+[^1545]: Tone 6, Ode 8 Another Irmos: *По зако́нꙋ ѻ҆́тчи* (In accordance with the ancestral law).
 
 [^1546]: Scriptural citation: Exodus 3:2. The Burning Bush that was not consumed as a prophetic type of the Virgin Birth.
 
 [^1547]: Codicological Note: In the digital exemplar / physical binding, leaves p581–p582 conclude the duplicate photographic sequence of quires (printed pages 558–559, which previously appeared on physical leaves p571–p572). In strict adherence to the Closed Mathematical Leaf Conservation Law, the text of each physical leaf is transcribed and translated unabridged as witnessed by the physical scan.
 
-[^1548]: Tone 1, Ode 8 Heirmos incipit: *Се́й ᲂу҆́бѡ нарече́нный* ("This chosen and holy day", referring to the Paschal Heirmos model from Ode 8 of the Paschal Canon: Αὕτη ἡ κλητὴ καὶ ἁγία ἡμέρα).
+[^1548]: Tone 1, Ode 8 Irmos incipit: *Се́й ᲂу҆́бѡ нарече́нный* ("This chosen and holy day", referring to the Paschal Irmos model from Ode 8 of the Paschal Canon: Αὕτη ἡ κλητὴ καὶ ἁγία ἡμέρα).
 
 [^1549]: Slavonic: *трича́стный и҆ вели́кїй* (tripartite and great). In Patristic and Kyivan liturgical symbolism, the tripartite Cross refers to the traditional Byzantine three-bar Cross (titulus, main crossbeam, and suppedaneum) composed mystically of three types of wood (cypress, pine, and cedar; cf. Isa. 60:13 LXX).
 
@@ -3104,7 +3104,7 @@
 
 [^1551]: Scriptural reference: Daniel 6:16–24 / Daniel 14:31–42 LXX (Bel and the Dragon). Daniel stretching his arms crosswise in prayer within the lions' den.
 
-[^1552]: Tone 4, Ode 9 Heirmos: *Вся́къ земноро́дный* (Let every earthborn mortal leap for joy in spirit). Byzantine Greek model: Ἅπας γηγενής.
+[^1552]: Tone 4, Ode 9 Irmos: *Вся́къ земноро́дный* (Let every earthborn mortal leap for joy in spirit). Byzantine Greek model: Ἅπας γηγενής.
 
 [^1553]: Scriptural allusion: Joel 3:18 / Amos 9:13 LXX ("the mountains shall drop sweetness, and the hills shall flow with milk").
 
@@ -3112,17 +3112,17 @@
 
 [^1555]: Codicological Note: Physical leaf p583 (printed page 560) begins Quire з҃з, where the unique liturgical sequence of the codex resumes with Thursday Matins Ode 8. The opening portion of Thursday Matins (prior to the final phrase of this troparion) was omitted in the quire imposition and assembly of this historical exemplar.
 
-[^1556]: Tone 1, Ode 8 Heirmos model: *Є҆ди́нагѡ безнача́лнагѡ цр҃ѧ сла́вы* (The one unoriginate King of glory; Byzantine Greek model: Τὸν ἐνδόξως ἀσύγκριτον).
+[^1556]: Tone 1, Ode 8 Irmos model: *Є҆ди́нагѡ безнача́лнагѡ цр҃ѧ сла́вы* (The one unoriginate King of glory; Byzantine Greek model: Τὸν ἐνδόξως ἀσύγκριτον).
 
 [^1557]: Patristic imagery: The "twelve-tubed lute" of the Church (двоенадесятотрꙋ́бная цѣвни́це) refers to the Twelve Apostles as musical pipes sounding forth the gospel proclamation of Christ's Passion and Resurrection throughout the cosmos.
 
-[^1558]: Tone 1, Ode 9 Heirmos model: *Свѣти́ся свѣти́ся* (Shine, shine, O new Jerusalem; Byzantine Greek model: Φωτίζου, φωτίζου, ἡ νέα Ἱερουσαλήμ).
+[^1558]: Tone 1, Ode 9 Irmos model: *Свѣти́ся свѣти́ся* (Shine, shine, O new Jerusalem; Byzantine Greek model: Φωτίζου, φωτίζου, ἡ νέα Ἱερουσαλήμ).
 
 [^1559]: Scriptural citation: Ephesians 2:20 ("And are built upon the foundation of the Apostles and Prophets, Jesus Christ Himself being the chief corner stone").
 
 [^1560]: Scriptural citation: Luke 1:28 (the Archangel Gabriel's Annunciation to the Virgin Mary).
 
-[^1561]: Tone 4, Ode 9 Heirmos model: *Тебѣ̀ чⷭ҇тꙋю Мт҃рь* (Thee, the pure Mother and Virgin; Byzantine Greek model: Σὲ τὴν ὑπὲρ νοῦν καὶ ἀρρήτως Θεοῦ).
+[^1561]: Tone 4, Ode 9 Irmos model: *Тебѣ̀ чⷭ҇тꙋю Мт҃рь* (Thee, the pure Mother and Virgin; Byzantine Greek model: Σὲ τὴν ὑπὲρ νοῦν καὶ ἀρρήτως Θεοῦ).
 
 [^1562]: Scriptural citation: Exodus 15:23–25. Moses casting the tree into the bitter waters of Marah to make them sweet, a traditional Patristic type of the Cross sweetening the bitterness of ascetic toil.
 
@@ -3168,65 +3168,65 @@
 
 [^1583]: The Greek acrostic of this canon by St. Theodore the Studite is: Προσκυνούμενον πάντες ὑμνήσωμεν ξύλον (Let all extol the Tree that is worshipped).
 
-[^1584]: Tone 8, Ode 1 Heirmos model: *Воѡрꙋже́нна Фараѡ́на* (Byzantine Greek: Ἁρματηλάτην Φαραὼ ἐβύθισε / "He plunged Pharaoh in his chariot into the deep").
+[^1584]: Tone 8, Ode 1 Irmos model: *Воѡрꙋже́нна Фараѡ́на* (Byzantine Greek: Ἁρματηλάτην Φαραὼ ἐβύθισε / "He plunged Pharaoh in his chariot into the deep").
 
 [^1585]: Scriptural type: Exodus 14:16, 21. Moses parting the Red Sea with his staff, a Patristic type of the Cross delivering the faithful from the sea of passions.
 
 [^1586]: Scriptural allusion: Job 26:7 ("He hangs the earth upon nothing").
 
-[^1587]: Tone 8, Ode 3 Heirmos model: *Оу҆твержде́нїе моѐ* / *Оу҆твержде́й въ нача́лѣ* (Byzantine Greek: Ὁ στερεώσας κατ᾽ ἀρχάς / "Thou Who in the beginning didst establish the heavens").
+[^1587]: Tone 8, Ode 3 Irmos model: *Оу҆твержде́нїе моѐ* / *Оу҆твержде́й въ нача́лѣ* (Byzantine Greek: Ὁ στερεώσας κατ᾽ ἀρχάς / "Thou Who in the beginning didst establish the heavens").
 
 [^1588]: Scriptural citation: Psalm 131:7 LXX (Ps. 132:7 Masoretic): "We will bow down in the place where His feet stood" (поклони́мся на мѣ́сто, и҆́деже стоя́стѣ но́зѣ є҆гѡ̀ / προσκυνήσομεν εἰς τὸν τόπον, οὗ ἔστησαν οἱ πόδες αὐτοῦ).
 
-[^1589]: Tone 8, Ode 4 Heirmos model: *Ты́ ми Хрїсте́ Гдⷭ҇ь, ты́ ми и҆ си́ла* (Byzantine Greek: Σύ μου ἰσχύς, Κύριε / "Thou art my strength, O Lord, Thou art my power").
+[^1589]: Tone 8, Ode 4 Irmos model: *Ты́ ми Хрїсте́ Гдⷭ҇ь, ты́ ми и҆ си́ла* (Byzantine Greek: Σύ μου ἰσχύς, Κύριε / "Thou art my strength, O Lord, Thou art my power").
 
 [^1590]: Scriptural allusion: Psalm 73:12 LXX (Ps. 74:12 Masoretic): "God is our King before the ages; He has wrought salvation in the midst of the earth" (содѣ́ла сп҃се́нїе посредѣ̀ земли́). Patristic tradition identifies Golgotha as the center/navel of the earth.
 
-[^1591]: Tone 8, Ode 5 Heirmos model: *Вскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ ѿ лица̀ твое́гѡ* (Byzantine Greek: Ἵνα τί με ἀπώσω ἀπὸ τοῦ προσώπου σου / "Why hast Thou cast me off from Thy presence, O Light unwaning?"). Notice that the banned pseudo-archaic form "Therefore" is avoided per MTS-1.
+[^1591]: Tone 8, Ode 5 Irmos model: *Вскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ ѿ лица̀ твое́гѡ* (Byzantine Greek: Ἵνα τί με ἀπώσω ἀπὸ τοῦ προσώπου σου / "Why hast Thou cast me off from Thy presence, O Light unwaning?"). Notice that the banned pseudo-archaic form "Therefore" is avoided per MTS-1.
 
-[^1592]: Tone 4, Ode 5 Heirmos model: *Оу҆диви́шася всѧ́ческая ѡ҆ бж҃е́ственнѣй сла́вѣ твое́й* (Byzantine Greek: Ἐξέστη τὰ σύμπαντα ἐπὶ τῇ θείᾳ δόξῃ σου / "All things were amazed at Thy divine glory").
+[^1592]: Tone 4, Ode 5 Irmos model: *Оу҆диви́шася всѧ́ческая ѡ҆ бж҃е́ственнѣй сла́вѣ твое́й* (Byzantine Greek: Ἐξέστη τὰ σύμπαντα ἐπὶ τῇ θείᾳ δόξῃ σου / "All things were amazed at Thy divine glory").
 
 [^1593]: Greek witness: Ὕδατι καθαρσίῳ προσώπων (with the purifying water of faces). The 1640 print has *Проще́нїѧ* (forgiveness / cleansing) or dialectal *Поюще́нїѧ*.
 
 [^1594]: Patristic imagery: Christ as the mystical Cluster of Grapes (Βότρυς / Гро́здъ) hanging upon the Wood of the Cross, pressed in the winepress of the Passion to pour forth the sweet wine of immortality; cf. Num. 13:23, Song of Songs 1:14.
 
-[^1595]: Tone 4, Ode 5 Heirmos model: *И҆з но́щи ᲂу҆́треннююще* (Byzantine Greek: Ἐκ νυκτὸς ὀρθρίζοντες / "Rising early from the night, we hymn Thee, O Christ").
+[^1595]: Tone 4, Ode 5 Irmos model: *И҆з но́щи ᲂу҆́треннююще* (Byzantine Greek: Ἐκ νυκτὸς ὀρθρίζοντες / "Rising early from the night, we hymn Thee, O Christ").
 
 [^1596]: Scriptural type: Isaiah 60:13 LXX: "The glory of Lebanon shall come to thee, with the cypress, and pine, and cedar together, to beautify the place of My sanctuary." Patristic tradition sees in these three woods the physical composition of Christ's Cross.
 
-[^1597]: Tone 8, Ode 6 Heirmos model: *Ѡ҆чи́сти мѧ Сп҃се, мнѡ́га бо беззакѡ́нїя моѧ̑* (Byzantine Greek: Ἱλάσθητί μοι Σωτήρ, πολλαὶ γὰρ αἱ ἀνομίαι μου / "Cleanse me, O Savior, for many are my transgressions").
+[^1597]: Tone 8, Ode 6 Irmos model: *Ѡ҆чи́сти мѧ Сп҃се, мнѡ́га бо беззакѡ́нїя моѧ̑* (Byzantine Greek: Ἱλάσθητί μοι Σωτήρ, πολλαὶ γὰρ αἱ ἀνομίαι μου / "Cleanse me, O Savior, for many are my transgressions").
 
 [^1598]: Tone 7 Automelon: Οὐκέτι φλογίνη ῥομφαία (Не ктомꙋ̀ ᲂу҆же́ пла́менное ѡ҆рꙋ́жїе), the classic Sunday of the Cross Kontakion by St. Romanos the Melodist; cf. Gen. 3:24, 1 Cor. 15:55.
 
 [^1599]: The Ikos of St. Romanos the Melodist for the Veneration of the Precious Cross. Notice the Patristic antinomy of the Tree of Knowledge in Eden and the Tree of the Cross on Golgotha.
 
-[^1600]: Tone 8, Ode 7 Heirmos model: *Бж҃їя сохожде́нїя ѻ҆́гнь ᲂу҆стыдѣ́ся въ Вавѷлѡ́нѣ и҆ногда̀* (Byzantine Greek: Θεοῦ συγκατάβασιν / "The fire was abashed at God's condescension in Babylon of old").
+[^1600]: Tone 8, Ode 7 Irmos model: *Бж҃їя сохожде́нїя ѻ҆́гнь ᲂу҆стыдѣ́ся въ Вавѷлѡ́нѣ и҆ногда̀* (Byzantine Greek: Θεοῦ συγκατάβασιν / "The fire was abashed at God's condescension in Babylon of old").
 
 [^1601]: Scriptural type: Exodus 15:23–25 (the bitter waters of Marah sweetened by the tree).
 
 [^1602]: Scriptural allusion: Matthew 7:13–14 (the narrow way leading unto life).
 
-[^1603]: Tone 8, Ode 8 Heirmos model: *Седмь седми́цею пе́щь халде́йскїй мꙋчи́тель* (Byzantine Greek: Ἑπταπλασίως κάμινον τῶν Χαλδαίων ὁ τύραννος / "Sevenfold the tyrant of the Chaldeans heated the furnace").
+[^1603]: Tone 8, Ode 8 Irmos model: *Седмь седми́цею пе́щь халде́йскїй мꙋчи́тель* (Byzantine Greek: Ἑπταπλασίως κάμινον τῶν Χαλδαίων ὁ τύραννος / "Sevenfold the tyrant of the Chaldeans heated the furnace").
 
 [^1604]: Scriptural type: 4 Kings 6:5–7 LXX (2 Kings 6:5–7). Elisha causing the iron axe to swim with wood, prefiguring the Cross lifting fallen human nature out of the mire of corruption.
 
 [^1605]: Scriptural type: Genesis 48:13–14, Hebrews 11:21. The Patriarch Jacob crossing his hands to bless Ephraim and Manasseh, prefiguring the sign of the Cross.
 
-[^1606]: Tone 8, Ode 8 Heirmos model: *Ѻ҆́троки бл҃гочти́выя въ пещѝ* (Byzantine Greek: Παῖδας εὐαγεῖς ἐν τῇ καμίνῳ / "The pious youths in the furnace").
+[^1606]: Tone 8, Ode 8 Irmos model: *Ѻ҆́троки бл҃гочти́выя въ пещѝ* (Byzantine Greek: Παῖδας εὐαγεῖς ἐν τῇ καμίνῳ / "The pious youths in the furnace").
 
 [^1607]: Scriptural witness: Matthew 27:45, 51–52.
 
-[^1608]: Tone 8, Ode 8 Heirmos model: *Вся̑ дѣла̀ Бж҃їя, и҆ вся̀ тва́рь, бл҃гослови́те Гдⷭ҇а* (Song of the Three Holy Children, Dan. 3:57 LXX).
+[^1608]: Tone 8, Ode 8 Irmos model: *Вся̑ дѣла̀ Бж҃їя, и҆ вся̀ тва́рь, бл҃гослови́те Гдⷭ҇а* (Song of the Three Holy Children, Dan. 3:57 LXX).
 
 [^1609]: Scriptural allusion: Isaiah 45:8, Joel 3:18.
 
-[^1610]: Tone 8, Ode 9 Heirmos model: *Оу҆диви́ся ᲂу҆́бѡ ѡ҆ се́мъ не́бо* (Byzantine Greek: Ἐξέστη ἐπὶ τούτῳ ὁ οὐρανός / "The heaven was astonished at this").
+[^1610]: Tone 8, Ode 9 Irmos model: *Оу҆диви́ся ᲂу҆́бѡ ѡ҆ се́мъ не́бо* (Byzantine Greek: Ἐξέστη ἐπὶ τούτῳ ὁ οὐρανός / "The heaven was astonished at this").
 
 [^1611]: Scriptural witness: Matthew 24:30 ("And then shall appear the sign of the Son of man in heaven").
 
-[^1612]: Tone 4, Ode 9 Heirmos model: *Вся́къ земноро́дный да взыгра́ется* (Byzantine Greek: Ἅπας γηγενὴς σκιρτάτω τῷ πνεύματι λαμπαδουχούμενος / "Let every earthborn mortal leap for joy in spirit, bearing a torch").
+[^1612]: Tone 4, Ode 9 Irmos model: *Вся́къ земноро́дный да взыгра́ется* (Byzantine Greek: Ἅπας γηγενὴς σκιρτάτω τῷ πνεύματι λαμπαδουχούμενος / "Let every earthborn mortal leap for joy in spirit, bearing a torch").
 
-[^1613]: Tone 4, Ode 9 Heirmos model: *Безсѣ́менно рождество̀* (Byzantine Greek: Ἀσπόρου συλλήψεως / "Without seed was the conception, ineffable the birth").
+[^1613]: Tone 4, Ode 9 Irmos model: *Безсѣ́менно рождество̀* (Byzantine Greek: Ἀσπόρου συλλήψεως / "Without seed was the conception, ineffable the birth").
 
 [^1614]: The Kyivan source text reads *прѡ́чꙋю ст҃рть* (the remainder of the passion / fast), referring to the remaining portion of the Holy Forty Days Fast up to the Passion of Christ.
 
@@ -3278,17 +3278,17 @@
 
 [^1638]: The Acrostic of the Saturday Four-Ode Canon by St. Joseph the Hymnographer: *Пѣ́снь на Мч҃нки* ("A Song unto the Martyrs").
 
-[^1639]: Tone 4, Ode 6 Heirmos model: *Въ пꙋчи́нѣ жите́йстѣй* (Byzantine Greek: Ἐν πελάγει τοῦ βίου / "In the surge of the sea of life").
+[^1639]: Tone 4, Ode 6 Irmos model: *Въ пꙋчи́нѣ жите́йстѣй* (Byzantine Greek: Ἐν πελάγει τοῦ βίου / "In the surge of the sea of life").
 
-[^1640]: Tone 4, Ode 6 Heirmos model (Second Canon by St. Theodore the Studite): *Согрѣше́нїй бꙋ́рею* (Byzantine Greek: Τῶν πταισμάτων τῇ ζάλῃ / "Tossed by the tempest of transgressions").
+[^1640]: Tone 4, Ode 6 Irmos model (Second Canon by St. Theodore the Studite): *Согрѣше́нїй бꙋ́рею* (Byzantine Greek: Τῶν πταισμάτων τῇ ζάλῃ / "Tossed by the tempest of transgressions").
 
 [^1641]: Scriptural citation: Psalm 67:36 LXX (Ps. 68:35 Masoretic): "Wondrous is God in His saints, the God of Israel."
 
 [^1642]: Scriptural citation: Psalm 24:13 LXX (Ps. 25:13 Masoretic): "Their soul shall dwell among good things."
 
-[^1643]: Tone 4, Ode 7 Heirmos model: *Ѻ҆́бразꙋ зла́томꙋ* (Byzantine Greek: Εἰκόνος χρυσῆς ἐν πεδίῳ Δεηρᾷ / "When the golden image was worshipped on the plain of Dura").
+[^1643]: Tone 4, Ode 7 Irmos model: *Ѻ҆́бразꙋ зла́томꙋ* (Byzantine Greek: Εἰκόνος χρυσῆς ἐν πεδίῳ Δεηρᾷ / "When the golden image was worshipped on the plain of Dura").
 
-[^1644]: Tone 4, Ode 7 Heirmos model (Second Canon by St. Theodore the Studite): *Гла́сый на Горѣ̀* (Byzantine Greek: Ὁ λαλήσας ἐν ὄρει / "Thou Who didst speak on the Mountain with Moses").
+[^1644]: Tone 4, Ode 7 Irmos model (Second Canon by St. Theodore the Studite): *Гла́сый на Горѣ̀* (Byzantine Greek: Ὁ λαλήσας ἐν ὄρει / "Thou Who didst speak on the Mountain with Moses").
 
 [^1645]: Scriptural allusion: 3 Kings 19:18 LXX (1 Kings 19:18 Masoretic): the seven thousand who did not bow the knee to Baal.
 
@@ -3298,19 +3298,19 @@
 
 [^1648]: Scriptural type: Exodus 3:2–4. The Burning Bush on Mount Sinai as a prefiguration of the Virginal Conception.
 
-[^1649]: Tone 4, Ode 8 Heirmos model: *Въ ѻ҆́гни пла́меннѣ* (Byzantine Greek: Ἐν πυρὶ φλογώδει / "In the flaming fire").
+[^1649]: Tone 4, Ode 8 Irmos model: *Въ ѻ҆́гни пла́меннѣ* (Byzantine Greek: Ἐν πυρὶ φλογώδει / "In the flaming fire").
 
 [^1650]: Scriptural allusions: Mark 9:44, 48 ("where their worm dies not"); Matthew 8:12, 22:13, 25:30 ("the outer darkness: there shall be weeping and gnashing of teeth").
 
-[^1651]: Ode 8 of the second canon for Saturday of the 4th Week (Tone 4), composed by St. Theodore the Studite. The heirmos incipit "The earth and all that is therein" (Землѧ̀ и҆ всѧ̀ ꙗ҆́же на не́й) draws upon the Benedicite (The Song of the Three Holy Children, Dan. 3:52–90).
+[^1651]: Ode 8 of the second canon for Saturday of the 4th Week (Tone 4), composed by St. Theodore the Studite. The irmos incipit "The earth and all that is therein" (Землѧ̀ и҆ всѧ̀ ꙗ҆́же на не́й) draws upon the Benedicite (The Song of the Three Holy Children, Dan. 3:52–90).
 
 [^1652]: Ps. 67:36 LXX (Ps. 68:35 MT). Customary psalm verse for the holy martyrs.
 
 [^1653]: Ps. 24:13 LXX (Ps. 25:13 MT). Customary psalm verse appointed for the commemoration of the departed.
 
-[^1654]: Heirmos of Ode 9, Tone 4. The incipit "For He that is mighty has done to me" (Ꙗ҆́кѡ сотвори́ мнѣ̀ вели́чїе Си́льный) is taken verbatim from the Canticle of the Theotokos (Magnificat, Luke 1:49).
+[^1654]: Irmos of Ode 9, Tone 4. The incipit "For He that is mighty has done to me" (Ꙗ҆́кѡ сотвори́ мнѣ̀ вели́чїе Си́льный) is taken verbatim from the Canticle of the Theotokos (Magnificat, Luke 1:49).
 
-[^1655]: Heirmos of Ode 9 of the second canon, Tone 4, by St. Theodore the Studite: "Let us all magnify" (Возвели́чимъ всѝ).
+[^1655]: Irmos of Ode 9 of the second canon, Tone 4, by St. Theodore the Studite: "Let us all magnify" (Возвели́чимъ всѝ).
 
 [^1656]: Ps. 67:36 LXX (Ps. 68:35 MT).
 
@@ -3348,33 +3348,33 @@
 
 [^1673]: Internal cross-reference to leaf 423 (f. 423r), where the initial order of Sunday Matins in Lent is detailed.
 
-[^1674]: Heirmos of Ode 1, Canon of the Triodion, Tone 5: "Unto God our Savior" (Greek: Τῷ σωτῆρι Θεῷ; Slavonic: Сп҃телю Бг҃ꙋ). The hymnography of this canon is based upon the Parable of the Good Samaritan (Luke 10:25–37), allegorically representing humanity fallen among thieves (demons and sins) and healed by Christ the Good Samaritan.
+[^1674]: Irmos of Ode 1, Canon of the Triodion, Tone 5: "Unto God our Savior" (Greek: Τῷ σωτῆρι Θεῷ; Slavonic: Сп҃телю Бг҃ꙋ). The hymnography of this canon is based upon the Parable of the Good Samaritan (Luke 10:25–37), allegorically representing humanity fallen among thieves (demons and sins) and healed by Christ the Good Samaritan.
 
-[^1675]: Heirmos of Ode 1, Canon of St. John Climacus, Tone 8: "Having traversed the water" (Greek: Ὑγρὰν διοδεύσας / Slavonic: Во́дꙋ проше́дъ).
+[^1675]: Irmos of Ode 1, Canon of St. John Climacus, Tone 8: "Having traversed the water" (Greek: Ὑγρὰν διοδεύσας / Slavonic: Во́дꙋ проше́дъ).
 
-[^1676]: Katavasia: Heirmos of Ode 1 from the Canon of the Theotokos, Tone 4: "I shall open my mouth" (Greek: Ἀνοίξω τὸ στόμα μου; Slavonic: Ѿве́рзꙋ ᲂу҆ста̀ моѧ̑).
+[^1676]: Katavasia: Irmos of Ode 1 from the Canon of the Theotokos, Tone 4: "I shall open my mouth" (Greek: Ἀνοίξω τὸ στόμα μου; Slavonic: Ѿве́рзꙋ ᲂу҆ста̀ моѧ̑).
 
-[^1677]: Heirmos of Ode 3, Canon of the Triodion, Tone 5: "Establish" (Greek: Στερέωσον; Slavonic: ᲊ҆твердѝ).
+[^1677]: Irmos of Ode 3, Canon of the Triodion, Tone 5: "Establish" (Greek: Στερέωσον; Slavonic: ᲊ҆твердѝ).
 
-[^1678]: Heirmos of Ode 3, Canon of St. John Climacus, Tone 8: "Thou art the establishment" (Greek: Σὺ εἶ τὸ στερέωμα; Slavonic: Ты є҆сѝ ᲂу҆твержде́нїе).
+[^1678]: Irmos of Ode 3, Canon of St. John Climacus, Tone 8: "Thou art the establishment" (Greek: Σὺ εἶ τὸ στερέωμα; Slavonic: Ты є҆сѝ ᲂу҆твержде́нїе).
 
-[^1679]: Katavasia: Heirmos of Ode 3 from the Canon of the Theotokos, Tone 4: "O Mother of God, thy hymnographers" (Greek: Τοὺς σοὺς ὑμνολόγους, Θεοτόκε; Slavonic: Твоѧ̑ пѣ́сносло́вцы, Бцⷣе).
+[^1679]: Katavasia: Irmos of Ode 3 from the Canon of the Theotokos, Tone 4: "O Mother of God, thy hymnographers" (Greek: Τοὺς σοὺς ὑμνολόγους, Θεοτόκε; Slavonic: Твоѧ̑ пѣ́сносло́вцы, Бцⷣе).
 
 [^1680]: Matins Sessional Hymn of the Precious Cross, Tone 5, Podoben: "Strange wonder" (Стра́нное чꙋ́до / Τὸ ξένον θαῦμα), preserving the Mid-Lenten Cross veneration devotion on the Fourth Sunday of Great Lent.
 
 [^1681]: Sessional Hymn to the Venerable John Climacus, Tone 4, Podoben: "Thou Who wast lifted up upon the Cross" (Вознесы́йся на Крⷭ҇тъ во́лею / Ὁ ὑψωθεὶς ἐν τῷ Σταυρῷ).
 
-[^1682]: Heirmos of Ode 4, Canon of the Triodion, Tone 5: "I have heard, O Lord" (ᲊ҆слы́шахъ Гдⷭ҇и / Εἰσήκουσα Κύριε). The hymnography continues the allegorical contemplation of the Parable of the Good Samaritan (Luke 10:25–37), representing the soul wounded by passions and neglected by the Old Covenant Law and Priesthood (the Priest and Levite), awaiting Christ the Good Samaritan.
+[^1682]: Irmos of Ode 4, Canon of the Triodion, Tone 5: "I have heard, O Lord" (ᲊ҆слы́шахъ Гдⷭ҇и / Εἰσήκουσα Κύριε). The hymnography continues the allegorical contemplation of the Parable of the Good Samaritan (Luke 10:25–37), representing the soul wounded by passions and neglected by the Old Covenant Law and Priesthood (the Priest and Levite), awaiting Christ the Good Samaritan.
 
-[^1683]: Heirmos of Ode 4, Canon to St. John Climacus, Tone 8: "I have heard, O Lord" (ᲊ҆слы́шахъ Гдⷭ҇и / Εἰσήκουσα Κύριε).
+[^1683]: Irmos of Ode 4, Canon to St. John Climacus, Tone 8: "I have heard, O Lord" (ᲊ҆слы́шахъ Гдⷭ҇и / Εἰσήκουσα Κύριε).
 
 [^1684]: Rubrical instruction indicating the Katavasia of Ode 4 from the Canon of the Most Holy Theotokos (Tone 4): "He Who sits in glory upon the throne of the Godhead" (Сѣдѧ́й въ сла́вѣ на прⷭ҇тлѣ бж҃тва / Ὁ καθήμενος ἐν δόξῃ).
 
-[^1685]: Heirmos of Ode 5, Canon of the Triodion, Tone 5: "Rising at dawn out of the night" (Ѡ҆ но́щи ᲂу҆́треннююще / Ὀρθρίζοντες ἐκ νυκτός), based on Isa. 26:9.
+[^1685]: Irmos of Ode 5, Canon of the Triodion, Tone 5: "Rising at dawn out of the night" (Ѡ҆ но́щи ᲂу҆́треннююще / Ὀρθρίζοντες ἐκ νυκτός), based on Isa. 26:9.
 
-[^1686]: Heirmos of Ode 5, Canon to St. John Climacus, Tone 8: "Why hast Thou cast me off" (Въскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ / Ἵνα τί με ἀπώσω), based on Ps. 43:24 and Ps. 87:15 LXX.
+[^1686]: Irmos of Ode 5, Canon to St. John Climacus, Tone 8: "Why hast Thou cast me off" (Въскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ / Ἵνα τί με ἀπώσω), based on Ps. 43:24 and Ps. 87:15 LXX.
 
-[^1687]: Katavasia: Heirmos of Ode 5 from the Canon of the Most Holy Theotokos (Tone 4): "All things were amazed at thy divine glory" (ᲊ҆диви́шасѧ всѧ́чєскаѧ ѡ҆ бж҃твеннѣй сла́вѣ твое́й / Ἐξέστη τὰ σύμπαντα).
+[^1687]: Katavasia: Irmos of Ode 5 from the Canon of the Most Holy Theotokos (Tone 4): "All things were amazed at thy divine glory" (ᲊ҆диви́шасѧ всѧ́чєскаѧ ѡ҆ бж҃твеннѣй сла́вѣ твое́й / Ἐξέστη τὰ σύμπαντα).
 
 [^1688]: The historical Life of St. John Climacus (Vita Sancti Joannis Scholastici / Sinaitae), Abbot of Mount Sinai and author of the *Ladder of Divine Ascent*, composed in the 7th century by Daniel, monk of the nearby monastery of Raithu (Раїѳꙋ̀). In this 1640 Kyivan edition of Petro Mohyla, the Life is translated into Early Modern Ruthenian theological prose (*prosta mova*), designed for direct edification during monastic refectory or Matins reading.
 
@@ -3412,25 +3412,25 @@
 
 [^1705]: St. John Climacus reposed peacefully ca. AD 649 at an advanced age, having governed the Monastery of Mount Sinai for several years before retiring once again to Tholas.
 
-[^1706]: Heirmos of Ode 7, Canon of the Triodion, Tone 5: "The highly exalted" (Превозноси́мый / Ὁ ὑπερυψούμενος).
+[^1706]: Irmos of Ode 7, Canon of the Triodion, Tone 5: "The highly exalted" (Превозноси́мый / Ὁ ὑπερυψούμενος).
 
-[^1707]: Heirmos of Ode 7, Canon to St. John Climacus, Tone 8: "The children that went down from Judea" (Ѿ І҆ꙋде́а доше́дшїи / Οἱ ἐκ τῆς Ἰουδαίας καταντήσαντες), based on the Song of the Three Holy Youths in Babylon (Dan. 3).
+[^1707]: Irmos of Ode 7, Canon to St. John Climacus, Tone 8: "The children that went down from Judea" (Ѿ І҆ꙋде́а доше́дшїи / Οἱ ἐκ τῆς Ἰουδαίας καταντήσαντες), based on the Song of the Three Holy Youths in Babylon (Dan. 3).
 
-[^1708]: Katavasia of Ode 7: Heirmos from the Canon of the Most Holy Theotokos (Tone 4): "The godly-minded youths worshipped not the creation rather than the Creator" (Не послꙋжи́ша тва́ри бг҃омꙋ́дрїи / Οὐκ ἐλάτρευσαν τῇ κτίσει οἱ θεόφρονες), based on Dan. 3 and Rom. 1:25.
+[^1708]: Katavasia of Ode 7: Irmos from the Canon of the Most Holy Theotokos (Tone 4): "The godly-minded youths worshipped not the creation rather than the Creator" (Не послꙋжи́ша тва́ри бг҃омꙋ́дрїи / Οὐκ ἐλάτρευσαν τῇ κτίσει οἱ θεόφρονες), based on Dan. 3 and Rom. 1:25.
 
-[^1709]: Heirmos of Ode 8, Canon of the Triodion, Tone 5: "Unto Thee, the Creator of all" (Тебѣ̀ вседѣ́телю въ пещѝ ѻ҆́троцы / Σοὶ τῷ Παντουργῷ ἐν τῇ καμίνῳ παῖδες). The troparia continue the allegorical meditation on the Parable of the Good Samaritan (Luke 10:25–37), representing the soul wounded by sins and redeemed by Christ.
+[^1709]: Irmos of Ode 8, Canon of the Triodion, Tone 5: "Unto Thee, the Creator of all" (Тебѣ̀ вседѣ́телю въ пещѝ ѻ҆́троцы / Σοὶ τῷ Παντουργῷ ἐν τῇ καμίνῳ παῖδες). The troparia continue the allegorical meditation on the Parable of the Good Samaritan (Luke 10:25–37), representing the soul wounded by sins and redeemed by Christ.
 
-[^1710]: Heirmos of Ode 8, Canon to St. John Climacus, Tone 8: "The King of heaven" (Цр҃ѧ̀ нб҃наго, є҆го́же пою́тъ вѡ́и а҆́гг҃льстїи / Τὸν Βασιλέα τῶν οὐρανῶν).
+[^1710]: Irmos of Ode 8, Canon to St. John Climacus, Tone 8: "The King of heaven" (Цр҃ѧ̀ нб҃наго, є҆го́же пою́тъ вѡ́и а҆́гг҃льстїи / Τὸν Βασιλέα τῶν οὐρανῶν).
 
-[^1711]: Katavasia of Ode 8: Heirmos from the Canon of the Most Holy Theotokos (Tone 4): "The pious youths in the furnace" (Ѻ҆́троки бл҃гочести́выѧ въ пещѝ / Παῖδας εὐαγεῖς ἐν τῇ καμίνῳ).
+[^1711]: Katavasia of Ode 8: Irmos from the Canon of the Most Holy Theotokos (Tone 4): "The pious youths in the furnace" (Ѻ҆́троки бл҃гочести́выѧ въ пещѝ / Παῖδας εὐαγεῖς ἐν τῇ καμίνῳ).
 
-[^1712]: Heirmos of Ode 9, Canon of the Triodion, Tone 5: "Rejoice, O Isaiah" (И҆са́їа ликꙋ́й, Дв҃а и҆мѣ̀ во чре́вѣ / Ἡσαΐα χόρευε), celebrating the fulfillment of the Messianic prophecy of the Virgin birth in Isa. 7:14.
+[^1712]: Irmos of Ode 9, Canon of the Triodion, Tone 5: "Rejoice, O Isaiah" (И҆са́їа ликꙋ́й, Дв҃а и҆мѣ̀ во чре́вѣ / Ἡσαΐα χόρευε), celebrating the fulfillment of the Messianic prophecy of the Virgin birth in Isa. 7:14.
 
 [^1713]: Patristic allegorical interpretation of the two denarii given by the Good Samaritan to the innkeeper (Luke 10:35), signifying the redemption of both soul and body, or the two Testaments of Holy Scripture entrusted to the Church.
 
-[^1714]: Heirmos of Ode 9, Canon to St. John Climacus, Tone 8: "Her who is more honorable and glorious" (Чтⷭ҇нꙋ́ю и҆ сла́внꙋю / Τὴν τιμιωτέραν καὶ ἐνδοξοτέραν), based on the Magnificat (Luke 1:48–49).
+[^1714]: Irmos of Ode 9, Canon to St. John Climacus, Tone 8: "Her who is more honorable and glorious" (Чтⷭ҇нꙋ́ю и҆ сла́внꙋю / Τὴν τιμιωτέραν καὶ ἐνδοξοτέραν), based on the Magnificat (Luke 1:48–49).
 
-[^1715]: Katavasia of Ode 9: Heirmos from the Canon of the Most Holy Theotokos (Tone 4): "Let every earthborn mortal leap for joy" (Всѧ́къ земноро́дный да взыгра́етсѧ / Ἅπας γηγενὴς σκιρτάτω τῷ πνεύματι).
+[^1715]: Katavasia of Ode 9: Irmos from the Canon of the Most Holy Theotokos (Tone 4): "Let every earthborn mortal leap for joy" (Всѧ́къ земноро́дный да взыгра́етсѧ / Ἅπας γηγενὴς σκιρτάτω τῷ πνεύματι).
 
 [^1716]: Exapostilarion to the Venerable John Climacus, Tone 2, Podoben: "Give ear, ye women" (Же́ны ᲂу҆слы́шите / Γυναῖκες ἀκουτίσθητε), celebrating his ascetical triumph over worldly desires and renewal of the soul's strength.
 
@@ -3464,27 +3464,27 @@
 
 [^1731]: Sessional Hymn, Tone 7, Podoben: "Tell us" (Рцы̀ на́мъ / Рцы̀ мы є҆мы̀ / Εἰπέ ἡμῖν), explicitly beseeching Christ to grant the faithful to traverse the upcoming holy week and reach the Resurrection of Lazarus.
 
-[^1732]: Heirmos of Ode 5, Triodion Canon of Lord Joseph, Tone 3: "Thou Who of old by divine beck" (Во́ды дре́вле ма́нїемъ бж҃твеннымъ / Ὁ τὰ ὕδατα πάλαι).
+[^1732]: Irmos of Ode 5, Triodion Canon of Lord Joseph, Tone 3: "Thou Who of old by divine beck" (Во́ды дре́вле ма́нїемъ бж҃твеннымъ / Ὁ τὰ ὕδατα πάλαι).
 
-[^1733]: Heirmos of Ode 5, Canon of Lord Theodore, Tone 7: "Let us sing unto the Lord" (Пои́мъ Гдⷭ҇еви / ᾌσωμεν τῷ Κυρίῳ).
+[^1733]: Irmos of Ode 5, Canon of Lord Theodore, Tone 7: "Let us sing unto the Lord" (Пои́мъ Гдⷭ҇еви / ᾌσωμεν τῷ Κυρίῳ).
 
-[^1734]: Katavasia of Ode 5, Tone 7: Heirmos from the Canon of Lord Theodore: "Let us sing unto the Lord, Who drowned all the power of Pharaoh in the sea" (Пои́мъ Гдⷭ҇еви погрꙋзи́вшомꙋ всю̀ си́лꙋ Фараѡ́новꙋ въ мо́ри / ᾌσωμεν τῷ Κυρίῳ τῷ καταποντίσαντι), based on the First Canticle of Moses (Ex. 15).
+[^1734]: Katavasia of Ode 5, Tone 7: Irmos from the Canon of Lord Theodore: "Let us sing unto the Lord, Who drowned all the power of Pharaoh in the sea" (Пои́мъ Гдⷭ҇еви погрꙋзи́вшомꙋ всю̀ си́лꙋ Фараѡ́новꙋ въ мо́ри / ᾌσωμεν τῷ Κυρίῳ τῷ καταποντίσαντι), based on the First Canticle of Moses (Ex. 15).
 
-[^1735]: Heirmos of Ode 8, Canon of Lord Joseph, Tone 3: "The Babylonian furnace" (Вавѷлѡ́нскаѧ пе́щь / Ἡ Βαβυλωνία κάμινος).
+[^1735]: Irmos of Ode 8, Canon of Lord Joseph, Tone 3: "The Babylonian furnace" (Вавѷлѡ́нскаѧ пе́щь / Ἡ Βαβυλωνία κάμινος).
 
 [^1736]: Scriptural allusion to the Prophet Elisha raising the son of the Shunammite woman through prayer and fasting in 4 Kings 4:32–37 LXX (2 Kings 4 MT).
 
-[^1737]: Heirmos of Ode 8, Canon of Lord Theodore, Tone 7: "Him Who is fearsome unto the Cherubim" (Стра́шнагѡ Херꙋві́мѡмъ / Τὸν φοβερὸν τοῖς Χερουβίμ).
+[^1737]: Irmos of Ode 8, Canon of Lord Theodore, Tone 7: "Him Who is fearsome unto the Cherubim" (Стра́шнагѡ Херꙋві́мѡмъ / Τὸν φοβερὸν τοῖς Χερουβίμ).
 
 [^1738]: Scriptural allusion to the barren fig tree cursed by Christ in Matt. 21:19 and Mark 11:13–14, an archetype of the soul lacking the fruits of repentance.
 
 [^1739]: Katavasia of Ode 8, Tone 7: "Him Who is fearsome unto the Cherubim and marvelous unto the Seraphim" (Стра́шнаго Херꙋві́мѡмъ и҆ чꙋ́днаго Серафі́мѡмъ / Τὸν φοβερὸν τοῖς Χερουβίμ).
 
-[^1740]: Heirmos of Ode 9, Canon of Lord Joseph, Tone 3: "A new wonder" (Но́вое чꙋ́до / Καινοπρεπὲς θαῦμα).
+[^1740]: Irmos of Ode 9, Canon of Lord Joseph, Tone 3: "A new wonder" (Но́вое чꙋ́до / Καινοπρεπὲς θαῦμα).
 
 [^1741]: Scriptural allusion to 1 Cor. 11:31: "For if we would judge ourselves, we should not be judged."
 
-[^1742]: Heirmos of Ode 9, Canon of Lord Theodore, Tone 7: "Beyond nature" (Па́че є҆стества̀ / Ὑπὲρ φύσιν).
+[^1742]: Irmos of Ode 9, Canon of Lord Theodore, Tone 7: "Beyond nature" (Па́че є҆стества̀ / Ὑπὲρ φύσιν).
 
 [^1743]: Scriptural allusion to the persistent faith and prayer of the Canaanite woman in Matt. 15:22: "Have mercy on me, O Lord, Thou Son of David; my daughter is grievously vexed with a devil."
 
@@ -3534,21 +3534,21 @@
 
 [^1766]: Sessional Hymn by St. Theodore the Studite, Tone 2, Podoben: "Most blessed art thou" (Преблагословена єси).
 
-[^1767]: Heirmos of Ode 2 of the Triodion Canon by St. Joseph the Hymnographer, Tone 3 (Deut. 32:1).
+[^1767]: Irmos of Ode 2 of the Triodion Canon by St. Joseph the Hymnographer, Tone 3 (Deut. 32:1).
 
-[^1768]: Heirmos of Ode 2 of the Triodion Canon by St. Theodore the Studite, Tone 2 (Deut. 32:1).
+[^1768]: Irmos of Ode 2 of the Triodion Canon by St. Theodore the Studite, Tone 2 (Deut. 32:1).
 
 [^1769]: Katavasia of Ode 2 by St. Theodore the Studite, Tone 2.
 
-[^1770]: Heirmos of Ode 8 of the Triodion Canon by St. Joseph the Hymnographer, Tone 3.
+[^1770]: Irmos of Ode 8 of the Triodion Canon by St. Joseph the Hymnographer, Tone 3.
 
-[^1771]: Heirmos of Ode 8 of the Triodion Canon by St. Theodore the Studite, Tone 2.
+[^1771]: Irmos of Ode 8 of the Triodion Canon by St. Theodore the Studite, Tone 2.
 
 [^1772]: Katavasia of Ode 8 by St. Theodore the Studite, Tone 2.
 
-[^1773]: Heirmos of Ode 9 of the Triodion Canon by St. Joseph the Hymnographer, Tone 3.
+[^1773]: Irmos of Ode 9 of the Triodion Canon by St. Joseph the Hymnographer, Tone 3.
 
-[^1774]: Heirmos of Ode 9 of the Triodion Canon by St. Theodore the Studite, Tone 2.
+[^1774]: Irmos of Ode 9 of the Triodion Canon by St. Theodore the Studite, Tone 2.
 
 [^1775]: Conclusion of the final troparion of Ode 9 of the Triodion Canon by St. Theodore the Studite from fol. 637v (p650).
 
@@ -3616,27 +3616,27 @@
 
 [^1807]: Stavrotheotokion after the third stychology of Wednesday Matins from fol. 645v (p658).
 
-[^1808]: Heirmos of Ode 3 of the Triodion Canon by St. Joseph the Hymnographer, Tone 8.
+[^1808]: Irmos of Ode 3 of the Triodion Canon by St. Joseph the Hymnographer, Tone 8.
 
-[^1809]: Heirmos of Ode 3 of the Triodion Canon by St. Theodore the Studite, Tone 2.
+[^1809]: Irmos of Ode 3 of the Triodion Canon by St. Theodore the Studite, Tone 2.
 
 [^1810]: Trinity Hymn of Ode 3 of the Triodion Canon by St. Theodore the Studite, Tone 2.
 
 [^1811]: Katavasia of Ode 3 by St. Theodore the Studite, Tone 2.
 
-[^1812]: Heirmos of Ode 8 of the Triodion Canon by St. Theodore the Studite, Tone 2 (Dan. 3:19).
+[^1812]: Irmos of Ode 8 of the Triodion Canon by St. Theodore the Studite, Tone 2 (Dan. 3:19).
 
 [^1813]: Conclusion of the Theotokion of Ode 8 of the Triodion Canon by St. Joseph the Hymnographer, Tone 8, from fol. 647v (physical leaf p660).
 
-[^1814]: Heirmos of Ode 8 of the second Triodion Canon by St. Theodore the Studite, Tone 2: "In voices of angels" (Въ гла́сѣхъ А҆́гг҃лскихъ / Ἐν φωναῖς ἀγγελικαῖς).
+[^1814]: Irmos of Ode 8 of the second Triodion Canon by St. Theodore the Studite, Tone 2: "In voices of angels" (Въ гла́сѣхъ А҆́гг҃лскихъ / Ἐν φωναῖς ἀγγελικαῖς).
 
 [^1815]: Trinity Hymn of Ode 8 of the Triodion Canon by St. Theodore the Studite, Tone 2.
 
 [^1816]: Katavasia of Ode 8 by St. Theodore the Studite, Tone 2.
 
-[^1817]: Heirmos of Ode 9 of the Triodion Canon by St. Joseph the Hymnographer, Tone 8: "The heaven was amazed" (У҆диви́сѧ ꙋ҆́бѡ / Ἐξέστη ἐπὶ τούτῳ ὁ οὐρανός, cf. Jer. 2:12).
+[^1817]: Irmos of Ode 9 of the Triodion Canon by St. Joseph the Hymnographer, Tone 8: "The heaven was amazed" (У҆диви́сѧ ꙋ҆́бѡ / Ἐξέστη ἐπὶ τούτῳ ὁ οὐρανός, cf. Jer. 2:12).
 
-[^1818]: Heirmos of Ode 9 of the second Triodion Canon by St. Theodore the Studite, Tone 2: "Thy virginity, O Theotokos" (Дѣ́тво твоѐ Бцⷣе / Ἡ παρθενία σου Θεοτόκε).
+[^1818]: Irmos of Ode 9 of the second Triodion Canon by St. Theodore the Studite, Tone 2: "Thy virginity, O Theotokos" (Дѣ́тво твоѐ Бцⷣе / Ἡ παρθενία σου Θεοτόκε).
 
 [^1819]: Katavasia of Ode 9 by St. Theodore the Studite, Tone 2.
 
@@ -3758,7 +3758,7 @@
 
 [^1878]: Great Canon Structure and Metanias: The rubric enumerates 250 troparia in the complete Great Canon (*Канѡнъ, .с҃: съ .н҃.*) and 750 prostrations (*а пок: .ѱ҃н.*), calculated at precisely 3 full metanias or prostrations per troparion, alternating between the right and left choirs to maintain liturgical solemnity and order.
 
-[^1879]: Ode 1 Heirmos: Composed by St. Andrew of Crete in Tone 6, drawing its biblical theme and incipit from the first Canticle of Moses at the Red Sea (Exodus 15:1-2: *"He was a helper and protector unto me for salvation; He is my God, and I will glorify Him"*).
+[^1879]: Ode 1 Irmos: Composed by St. Andrew of Crete in Tone 6, drawing its biblical theme and incipit from the first Canticle of Moses at the Red Sea (Exodus 15:1-2: *"He was a helper and protector unto me for salvation; He is my God, and I will glorify Him"*).
 
 [^1880]: Ode 1, Troparia 4-5: St. Andrew develops the ascetic distinction between the sensory Eve of Genesis (*Еѵ́ва чꙋ́вственнаѧ*) and the inward noetic Eve (*мы́сленаѧ Еѵ́а*)—the impassioned thought in the flesh that entices the soul to illicit spiritual consumption.
 
@@ -3770,7 +3770,7 @@
 
 [^1884]: Fol. 665r Compositor Omission: A significant codicological discrepancy occurs between fol. 664v (p. 677) and fol. 665r (p. 678). While the catchword at the foot of fol. 664v signals the troparion *Бога́-тство*, fol. 665r opens abruptly mid-phrase with *...бє́зчестныѧ, и҆ цр҃твїѧ нн҃ѣ Хв҃а ѡ҆́бщники...*, which constitutes the second half of the troparion to St. Andrew of Crete (*"Молитвами твоими нас, Андрее, избави страстей безчестных, и Царствия ныне Христова общники..."*). The 1640 Kyiv printer evidently omitted the intervening troparion of the Prodigal Son and the troparion to St. Mary of Egypt (*"Ты ми даждь светозарную благодать..."*) during quire imposition.
 
-[^1885]: Ode 2 Heirmos 1: The First Heirmos of Ode 2 is based on the Second Biblical Canticle of Moses in Deuteronomy 32:1 (*"Give ear, O heaven, and I will speak; and let the earth hear the words of my mouth"*).
+[^1885]: Ode 2 Irmos 1: The First Irmos of Ode 2 is based on the Second Biblical Canticle of Moses in Deuteronomy 32:1 (*"Give ear, O heaven, and I will speak; and let the earth hear the words of my mouth"*).
 
 [^1886]: Ode 2, Troparion 10: Direct scriptural citation of Psalm 128:3 LXX: *"The plowers plowed upon my back; they made long their furrows"* (Slavonic: *На хребтѣ̀ мое́мъ дѣ́лаша грѣ́шницы, продолжи́ша беззако́нїе своѐ*), applied here to demonic and passionate impulses furrowing the soul.
 
@@ -3778,9 +3778,9 @@
 
 [^1888]: Ode 2, Troparion 24: Allusion to the Publican's prayer in Luke 18:13 (*"God be merciful to me a sinner"*), held up by St. Andrew as the quintessential archetype of penitent prayer.
 
-[^1889]: Ode 2 Heirmos 2: Unlike other odes which possess a single heirmos, Ode 2 features two distinct heirmoi by St. Andrew of Crete. The second heirmos (*Ви́дите, ви́дите...*) draws from Deuteronomy 32:39 (*"See now that I, even I, am He, and there is no god beside Me"*).
+[^1889]: Ode 2 Irmos 2: Unlike other odes which possess a single irmos, Ode 2 features two distinct irmoi by St. Andrew of Crete. The second irmos (*Ви́дите, ви́дите...*) draws from Deuteronomy 32:39 (*"See now that I, even I, am He, and there is no god beside Me"*).
 
-[^1890]: Ode 2, Troparion 3 (to Second Heirmos): St. Andrew surveys the righteous figures of the antediluvian era—Seth (Gen. 4:26), Enos (Gen. 4:26), Enoch who walked with God and was translated (Gen. 5:24; Heb. 11:5), and Noah the preacher of righteousness (Gen. 6:9)—contrasting their piety with the soul's negligence.
+[^1890]: Ode 2, Troparion 3 (to Second Irmos): St. Andrew surveys the righteous figures of the antediluvian era—Seth (Gen. 4:26), Enos (Gen. 4:26), Enoch who walked with God and was translated (Gen. 5:24; Heb. 11:5), and Noah the preacher of righteousness (Gen. 6:9)—contrasting their piety with the soul's negligence.
 
 [^1891]: Genesis 7:11 (LXX): "all the fountains of the great deep were broken up, and the cataracts of heaven were opened."
 
@@ -3794,7 +3794,7 @@
 
 [^1896]: St. Andrew of Crete, author of the Great Canon, commemorated throughout the odes in dedicated troparia of intercession.
 
-[^1897]: Ode 3 Heirmos of the Great Canon (Tone 6).
+[^1897]: Ode 3 Irmos of the Great Canon (Tone 6).
 
 [^1898]: Genesis 19:20-22: Lot fled from the burning of Sodom to the mountain town of Zoar (Segor).
 
@@ -3836,7 +3836,7 @@
 
 [^1917]: In the 1640 Kyiv print edition, the printed foliation leaps from fol. 672 (`х҃ов`, p686) directly to fol. 675 (`х҃ое`, p687), omitting folios 673 and 674 in the numbering sequence. The text is entirely intact and continuous, as confirmed by the catchword `Оу҆слы́шахъ` on p686 linking to `Оу҆слы́ша Прⷪ҇ро́къ` on p687.
 
-[^1918]: Habakkuk 3:2 (LXX): The Great Canon Heirmos of Ode 4 (Tone 6).
+[^1918]: Habakkuk 3:2 (LXX): The Great Canon Irmos of Ode 4 (Tone 6).
 
 [^1919]: Genesis 31:40: Jacob's labor under Laban: "Thus I was: in the day the drought consumed me, and the frost by night; and my sleep departed from mine eyes."
 
@@ -3870,7 +3870,7 @@
 
 [^1934]: The paradox of the Virgin birth renewing the laws of nature, quoting the classical liturgical axiom: "Where God wills, the order of nature is overcome" (*Ὅπου γὰρ βούλεται Θεός, νικᾶται φύσεως τάξις*).
 
-[^1935]: Isaiah 26:9 (LXX): "From night my spirit rises early unto Thee, O God, for Thy commandments are light upon the earth." Heirmos of Ode 5 (Tone 6).
+[^1935]: Isaiah 26:9 (LXX): "From night my spirit rises early unto Thee, O God, for Thy commandments are light upon the earth." Irmos of Ode 5 (Tone 6).
 
 [^1936]: 1 Thessalonians 5:5: "Ye are all the children of light, and the children of the day: we are not of the night, nor of darkness."
 
@@ -3924,7 +3924,7 @@
 
 [^1961]: The Mystery of the Incarnation: God the Creator uniting human nature to Himself in the womb of the Virgin Mary.
 
-[^1962]: Jonah 2:2, 6: "I cried by reason of mine affliction unto the Lord, and He heard me; out of the belly of hell cried I... yet hast Thou brought up my life from corruption, O Lord my God." Heirmos of Ode 6 (Tone 6).
+[^1962]: Jonah 2:2, 6: "I cried by reason of mine affliction unto the Lord, and He heard me; out of the belly of hell cried I... yet hast Thou brought up my life from corruption, O Lord my God." Irmos of Ode 6 (Tone 6).
 
 [^1963]: Penitential compunction: offering the tears of the eyes and the inward groaning of the heart.
 
@@ -4030,7 +4030,7 @@
 
 [^2014]: Ode 6, Theotokion of the Beatitudes. The text affirms the Chalcedonian dogma: Christ is one hypostasis/person in two distinct, unconfused natures (*сꙋгꙋ́бѡ и҆сповѣ́дꙋетсѧ є҆стествы̀*).
 
-[^2015]: Ode 7, Heirmos. Tone 6. Based on the prayer of the Three Holy Children in the Babylonian furnace (Dan. 3:28–30 / Song of the Three Children 1:5–8).
+[^2015]: Ode 7, Irmos. Tone 6. Based on the prayer of the Three Holy Children in the Babylonian furnace (Dan. 3:28–30 / Song of the Three Children 1:5–8).
 
 [^2016]: Ode 7, Troparion 1. St. Andrew applies the confession of the Three Holy Youths and Psalm 50:5 (*"for behold, I was conceived in iniquities"*) to the penitent soul.
 
@@ -4082,7 +4082,7 @@
 
 [^2040]: Ode 7, Theotokion. The incarnation of Christ from the undivided Trinity opening the gates of heaven unto mankind on earth.
 
-[^2041]: Ode 8, Heirmos of the First Triodion (to the Holy Apostles). Tone 8. Sung without prostrations (*без̾ Мета́нїй*). Based on the Song of the Three Holy Children (Dan. 3:57–88).
+[^2041]: Ode 8, Irmos of the First Triodion (to the Holy Apostles). Tone 8. Sung without prostrations (*без̾ Мета́нїй*). Based on the Song of the Three Holy Children (Dan. 3:57–88).
 
 [^2042]: Ode 8, First Triodion, Troparion 1. The Apostles invoked as fiery coals of immaterial fire (*ᲂу҆́глїе невеще́ственнагѡ ѻ҆гнѧ̀*) to burn away passions.
 
@@ -4102,7 +4102,7 @@
 
 [^2050]: Ode 8, Second Triodion, Theotokion. The Theotokos magnified as the throne exalted above the Cherubim.
 
-[^2051]: Ode 8, Heirmos of the Great Canon. Tone 6. All creation and angelic hosts summoned to praise and exalt Christ forever (Song of the Three Holy Children, Dan. 3:57).
+[^2051]: Ode 8, Irmos of the Great Canon. Tone 6. All creation and angelic hosts summoned to praise and exalt Christ forever (Song of the Three Holy Children, Dan. 3:57).
 
 [^2052]: Ode 8, Troparion 1. The soul cries out for conversion and forgiveness, echoing David's confession: *"Against Thee only have I sinned"* (Psalm 50:4).
 
@@ -4154,7 +4154,7 @@
 
 [^2076]: Ode 8, Theotokion (completed on p709). The noetic purple robe of Christ's human flesh woven within the virgin womb from her pure blood, likened to royal purple dye (*ѡ҆броще́нїѧ червлени́ца*).
 
-[^2077]: Ode 9, Heirmos of the First Triodion (to the Holy Apostles). Tone 8. Sung without prostrations (*без̾ Мета́нїй*). The Magnificat / Luke 1:48: *"All generations shall call me blessed."*
+[^2077]: Ode 9, Irmos of the First Triodion (to the Holy Apostles). Tone 8. Sung without prostrations (*без̾ Мета́нїй*). The Magnificat / Luke 1:48: *"All generations shall call me blessed."*
 
 [^2078]: Ode 9, First Triodion, Troparion 1. The Apostles addressed as springs of living water to quench the burning thirst of sin (John 4:14; 7:37–38).
 
@@ -4164,7 +4164,7 @@
 
 [^2081]: Ode 9, First Triodion, Theotokion. The Virgin Mother who bore divine Joy asked to grant purifying tears of repentance.
 
-[^2082]: Ode 9, Heirmos of the Second Triodion. Tone 8. Magnification of the Mother of God as mediatress of heaven and earth and dwelling place of the bodily fullness of the Godhead (Col. 2:9).
+[^2082]: Ode 9, Irmos of the Second Triodion. Tone 8. Magnification of the Mother of God as mediatress of heaven and earth and dwelling place of the bodily fullness of the Godhead (Col. 2:9).
 
 [^2083]: Ode 9, Second Triodion, Troparion 1. The apostolic assembly magnified as radiant luminaries enlightening the world (Matt. 5:14).
 
@@ -4176,7 +4176,7 @@
 
 [^2087]: Ode 9, Second Triodion, Theotokion (completed on p710). The Mother of God bearing the Lord and delivering humanity from the ancient curse of Eve.
 
-[^2088]: Ode 9, Heirmos of the Great Canon. Tone 6. Luke 1:48. Affirmation of Christ's virginal and seedless conception, which renewed human nature.
+[^2088]: Ode 9, Irmos of the Great Canon. Tone 6. Luke 1:48. Affirmation of Christ's virginal and seedless conception, which renewed human nature.
 
 [^2089]: Ode 9, Troparion 1. The total spiritual breakdown of the soul: wounded mind, diseased body, ailing spirit, deadened life, standing before the imminent judgment.
 
@@ -4338,9 +4338,9 @@
 
 [^2168]: Stavrotheotokion following the third Sessional Hymn.
 
-[^2169]: Cf. Psalm 103:2 (LXX): "Who stretchest out the heavens like a curtain" (ἐκτείνων τὸν οὐρανὸν ὡσεὶ δέρριν / Пропный небо яко кожу). The heirmos of Ode 5 of the triode by St. Joseph the Hymnographer continues onto physical leaf 724.
+[^2169]: Cf. Psalm 103:2 (LXX): "Who stretchest out the heavens like a curtain" (ἐκτείνων τὸν οὐρανὸν ὡσεὶ δέρριν / Пропный небо яко кожу). The irmos of Ode 5 of the triode by St. Joseph the Hymnographer continues onto physical leaf 724.
 
-[^2170]: Ode 5, Heirmos concluding clause, by St. Joseph the Hymnographer.
+[^2170]: Ode 5, Irmos concluding clause, by St. Joseph the Hymnographer.
 
 [^2171]: Ode 5, first troparion by St. Joseph.
 
@@ -4358,7 +4358,7 @@
 
 [^2178]: Ode 5, troparion of the Precious Cross concluding clause.
 
-[^2179]: Ode 5, Heirmos by St. Theodore the Studite (repeated at the end as katavasia). Cf. Isaiah 26:9.
+[^2179]: Ode 5, Irmos by St. Theodore the Studite (repeated at the end as katavasia). Cf. Isaiah 26:9.
 
 [^2180]: Ode 8, first troparion by St. Joseph the Hymnographer.
 
@@ -4378,7 +4378,7 @@
 
 [^2188]: Ode 8, troparion of the Precious Cross.
 
-[^2189]: Ode 8, Heirmos by St. Theodore the Studite (katavasia).
+[^2189]: Ode 8, Irmos by St. Theodore the Studite (katavasia).
 
 [^2190]: Ode 9, first troparion by St. Joseph the Hymnographer. Cf. 3 Kings (1 Kings) 19:11–12 (the gentle breeze / subtle whirlwind).
 
@@ -4398,7 +4398,7 @@
 
 [^2198]: Ode 9, troparion of the Holy Passion of Christ.
 
-[^2199]: Ode 9, Heirmos by St. Theodore the Studite (katavasia).
+[^2199]: Ode 9, Irmos by St. Theodore the Studite (katavasia).
 
 [^2200]: Aposticha Idiomelon of Matins, Tone 8, allegorizing the Parable of the Good Samaritan (Luke 10:30–37).
 
@@ -4590,7 +4590,7 @@
 
 [^2294]: Rule for combining canons at the Akathist Matins when celebrated in a church dedicated to a saint: 6 troparia for the patron saint and 8 troparia for the Akathist Canon.
 
-[^2295]: Alternative rule when celebrated in a church dedicated to the Mother of God: 4 troparia for the Menaion saint and 10 for the Akathist Canon (Heirmos repeated twice, troparia counted to 8).
+[^2295]: Alternative rule when celebrated in a church dedicated to the Mother of God: 4 troparia for the Menaion saint and 10 for the Akathist Canon (Irmos repeated twice, troparia counted to 8).
 
 [^2296]: The acrostic of the Akathist Canon composed by St. Joseph the Hymnographer (c. 816–886): in Greek, *Χαρᾶς δοχεῖον, σοὶ πρέπει χαίρειν μόνῃ. Ἰωσήφ* ("Receptacle of joy, it befitts thee alone to rejoice. Joseph").
 
@@ -4664,7 +4664,7 @@
 
 [^2331]: Church Slavonic: *Та́же Четверопѣ́снецъ, Е҆мꙋ́же А҆крости́хисъ: Сїѧ̀ Пѣ́нь Їѡси́фова . Пѣ́нь, ѕ҃. Гласъ, ѕ҃.* The acrostic (*Сїѧ̀ пѣ́нь Їѡси́фова*, "This song is of Joseph") attributes this Four-Ode Canon to St. Joseph the Hymnographer (c. 816–886), a standard component of the Lenten Saturday Matins office in the Studite and Kyivan recensions.
 
-[^2332]: Heirmos of Ode 6, Tone 6: *Житє́йскагѡ мо́рѧ воздвиза́ема* (Greek: *Τοῦ βίου τὴν θάλασσαν*). In accordance with liturgical practice, the physical text cites only the opening incipit, referring the choir to the standard Heirmologion.
+[^2332]: Irmos of Ode 6, Tone 6: *Житє́йскагѡ мо́рѧ воздвиза́ема* (Greek: *Τοῦ βίου τὴν θάλασσαν*). In accordance with liturgical practice, the physical text cites only the opening incipit, referring the choir to the standard Irmologion.
 
 [^2333]: Ode 6, First Troparion of the Four-Ode Canon (Martyrikon). The image of the holy martyrs rolling as chosen stones upon the earth draws upon Zechariah 9:16 LXX (*λίθοι ἅγιοι κυλιόμενοι ἐπὶ τῆς γῆς*).
 
@@ -4674,7 +4674,7 @@
 
 [^2336]: Ode 6, Theotokion of the Four-Ode Canon.
 
-[^2337]: Ode 6 of the Second Four-Ode Canon (Tone 5), authored by St. Theodore the Studite (759–826). The Heirmos incipit *Ѿ Ки́та Прр҃ка* corresponds to Greek *Ἐκ κήτους τὸν προφήτην* (referencing Jonah 2:1–11).
+[^2337]: Ode 6 of the Second Four-Ode Canon (Tone 5), authored by St. Theodore the Studite (759–826). The Irmos incipit *Ѿ Ки́та Прр҃ка* corresponds to Greek *Ἐκ κήτους τὸν προφήτην* (referencing Jonah 2:1–11).
 
 [^2338]: Ode 6, First Troparion of the Second Four-Ode Canon (Martyrikon).
 
@@ -4692,7 +4692,7 @@
 
 [^2345]: Additional Hymn for the Departed (Поко́инъ) troparion for the departed.
 
-[^2346]: Katavasia of Ode 6: the full text of the Heirmos *Ѿ Ки́та Прр҃ка и҆зба́вилъ є҆сѝ* is printed out in full on the leaf.
+[^2346]: Katavasia of Ode 6: the full text of the Irmos *Ѿ Ки́та Прр҃ка и҆зба́вилъ є҆сѝ* is printed out in full on the leaf.
 
 [^2347]: The printed rubric (*лн҃, у̃к҃з*) refers the reader back to leaf 427 (physical page 727, f. 427r), where the introductory Ikos and the prooimion Kontakion (*Возбра́нной воево́дѣ*, "To Thee, the Champion Leader") are printed at length before the First Station.
 
@@ -4738,7 +4738,7 @@
 
 [^2368]: Rubric prescribing the chanting of the Biblical Odes (the Canticles of the Old Testament), referring back to leaf 413 (physical page 713, f. 413r).
 
-[^2369]: Heirmos of Ode 7 of the Akathist Canon: *Непослꙋжи́ша тва́ри богому́дрїи* (Greek: *Οὐκ ἐλάτρευσαν τῇ κτίσει οἱ θεόφρονες*), based on Daniel 3:28.
+[^2369]: Irmos of Ode 7 of the Akathist Canon: *Непослꙋжи́ша тва́ри богому́дрїи* (Greek: *Οὐκ ἐλάτρευσαν τῇ κτίσει οἱ θεόφρονες*), based on Daniel 3:28.
 
 [^2370]: Ode 7, First Troparion of the Akathist Canon, hailing the Theotokos as the spiritual Chariot of the Sun and the true Vine yielding the Cluster of immortality.
 
@@ -4750,7 +4750,7 @@
 
 [^2374]: Ode 7, Fifth Troparion of the Akathist Canon, interceding for the preservation of the City from enemy invasion.
 
-[^2375]: Ode 7 of the Four-Ode Canon (Tone 6, St. Joseph). Heirmos incipit: *Господа́нцꙋ* (referring to the Heirmologion model *Господа́нцꙋ Хрїстꙋ̀ воспои́мъ* or *Ѻ҆́троцы въ Вавѷлѡ́нѣ*).
+[^2375]: Ode 7 of the Four-Ode Canon (Tone 6, St. Joseph). Irmos incipit: *Господа́нцꙋ* (referring to the Irmologion model *Господа́нцꙋ Хрїстꙋ̀ воспои́мъ* or *Ѻ҆́троцы въ Вавѷлѡ́нѣ*).
 
 [^2376]: Ode 7, First Troparion of the Four-Ode Canon (Martyrikon).
 
@@ -4760,7 +4760,7 @@
 
 [^2379]: Physical leaf 769 (f. 448r). Ode 7, Theotokion of the Four-Ode Canon (*За́конꙋ да́телѧ прⷭ҇нѡ Дв҃о поро́ждшаѧ молѝ...*), continuing from the bottom catchword of leaf 768.
 
-[^2380]: Ode 7 of the Second Four-Ode Canon (Tone 5, St. Theodore). Heirmos incipit: *Бл҃венъ є҆сѝ Бж҃е* (Greek: *Εὐλογητὸς εἶ ὁ Θεός*).
+[^2380]: Ode 7 of the Second Four-Ode Canon (Tone 5, St. Theodore). Irmos incipit: *Бл҃венъ є҆сѝ Бж҃е* (Greek: *Εὐλογητὸς εἶ ὁ Θεός*).
 
 [^2381]: Ode 7, First Troparion of the Second Four-Ode Canon (Martyrikon).
 
@@ -4778,9 +4778,9 @@
 
 [^2388]: Additional Hymn for the Departed (Поко́инъ) troparion for those who served God with faith.
 
-[^2389]: Katavasia of Ode 7: the full text of the Heirmos *Бл҃ве́нъ є҆сѝ Бж҃е, ви́дѧй бе́здны, сѣдѧ́й на Херуві́мехъ* (Prayer of Azariah / Daniel 3:54–55 LXX).
+[^2389]: Katavasia of Ode 7: the full text of the Irmos *Бл҃ве́нъ є҆сѝ Бж҃е, ви́дѧй бе́здны, сѣдѧ́й на Херуві́мехъ* (Prayer of Azariah / Daniel 3:54–55 LXX).
 
-[^2390]: Ode 8 of the Akathist Canon. Heirmos incipit: *Ѻ҆́троки бл҃гочести́выѧ въ пещѝ* (Greek: *Παῖδας εὐαγεῖς ἐν τῇ καμίνῳ*).
+[^2390]: Ode 8 of the Akathist Canon. Irmos incipit: *Ѻ҆́троки бл҃гочести́выѧ въ пещѝ* (Greek: *Παῖδας εὐαγεῖς ἐν τῇ καμίνῳ*).
 
 [^2391]: Ode 8, First Troparion of the Akathist Canon, marveling at the Virgin nourishing Him Who by His will feeds the universe.
 
@@ -4792,7 +4792,7 @@
 
 [^2395]: Ode 8, Fifth Troparion of the Akathist Canon.
 
-[^2396]: Ode 8 of the Four-Ode Canon (Tone 6, St. Joseph). Heirmos incipit: *И҆зъ пла́мени ст҃ы̑мъ ро́сꙋ и҆сточи́лъ є҆сѝ* (Greek: *Ἐκ φλογὸς τοῖς ὁσίοις δρόσον ἐπήγασας*).
+[^2396]: Ode 8 of the Four-Ode Canon (Tone 6, St. Joseph). Irmos incipit: *И҆зъ пла́мени ст҃ы̑мъ ро́сꙋ и҆сточи́лъ є҆сѝ* (Greek: *Ἐκ φλογὸς τοῖς ὁσίοις δρόσον ἐπήγασας*).
 
 [^2397]: Ode 8, First Troparion of the Four-Ode Canon (Martyrikon).
 
@@ -4802,7 +4802,7 @@
 
 [^2400]: Ode 8, Theotokion of the Four-Ode Canon, concluding physical leaf 770.
 
-[^2401]: Tone 6, Ode 8 Heirmos incipit of the Four-Ode Canon: "The Creator of creation..." (Творца̀ тва́ри / *Ton demiourgon tes ktiseos*).
+[^2401]: Tone 6, Ode 8 Irmos incipit of the Four-Ode Canon: "The Creator of creation..." (Творца̀ тва́ри / *Ton demiourgon tes ktiseos*).
 
 [^2402]: Ode 8 troparion to the holy martyrs.
 
@@ -4826,7 +4826,7 @@
 
 [^2412]: Ode 8 Katavasia, Tone 6: "The Creator of creation, before Whom the Angels tremble..."
 
-[^2413]: Ode 9 Heirmos, Tone 4: "Let every earthborn mortal leap for joy in spirit..." (Вся́къ земноро́дный / *Hapas gegeneis skirtato toi pneumati*).
+[^2413]: Ode 9 Irmos, Tone 4: "Let every earthborn mortal leap for joy in spirit..." (Вся́къ земноро́дный / *Hapas gegeneis skirtato toi pneumati*).
 
 [^2414]: Ode 9 troparion to the Most Holy Theotokos.
 
@@ -4838,7 +4838,7 @@
 
 [^2418]: Ode 9 troparion to Christ God through the intercession of the Theotokos.
 
-[^2419]: Tone 6, Ode 9 Heirmos incipit: "It is not possible for man to see God..." (Бг҃а чл҃вѣ́кѡмъ неꙋдо́бъ / *Theon anthropois idein adynaton*).
+[^2419]: Tone 6, Ode 9 Irmos incipit: "It is not possible for man to see God..." (Бг҃а чл҃вѣ́кѡмъ неꙋдо́бъ / *Theon anthropois idein adynaton*).
 
 [^2420]: Ode 9 troparion to the holy martyrs.
 
@@ -4848,7 +4848,7 @@
 
 [^2423]: Ode 9 Theotokion conclusion, completed on folio 455r.
 
-[^2424]: Tone 5, Ode 9 Heirmos incipit of the Four-Ode Canon: "Rejoice, O Isaiah..." (И҆са́іа ликꙋ́й / *Hesaia choreue*).
+[^2424]: Tone 5, Ode 9 Irmos incipit of the Four-Ode Canon: "Rejoice, O Isaiah..." (И҆са́іа ликꙋ́й / *Hesaia choreue*).
 
 [^2425]: Ode 9 troparion to the holy martyrs.
 
@@ -4934,7 +4934,7 @@
 
 [^2466]: Distribution of Matins canons: Octoechos on 6, Triodion (Parable of the Rich Man and Lazarus) on 4, and St. Mary of Egypt on 4.
 
-[^2467]: Ode 1 Heirmos, Tone 8: "Having crossed the water as if it were dry land..." (Во́дꙋ проше́дъ / *Hygran diodeusas*).
+[^2467]: Ode 1 Irmos, Tone 8: "Having crossed the water as if it were dry land..." (Во́дꙋ проше́дъ / *Hygran diodeusas*).
 
 [^2468]: Ode 1 troparion on the Parable of the Rich Man and Lazarus (Luke 16:19-31).
 
@@ -4944,7 +4944,7 @@
 
 [^2471]: Ode 1 Theotokion, completed on folio 458r.
 
-[^2472]: Ode 1 Heirmos incipit of the Second Canon, Tone 6: "By a wave of the sea..." (Во́лною морско́ю / *Kymati thalasses*).
+[^2472]: Ode 1 Irmos incipit of the Second Canon, Tone 6: "By a wave of the sea..." (Во́лною морско́ю / *Kymati thalasses*).
 
 [^2473]: Ode 1 troparion to St. Mary of Egypt.
 
@@ -4954,7 +4954,7 @@
 
 [^2476]: Ode 1 Theotokion.
 
-[^2477]: Ode 3 Heirmos, Tone 8: "Thou art the confirmation..." (Ты̀ є҆сѝ оу҆твержде́ніе / *Sy ei to stereoma*).
+[^2477]: Ode 3 Irmos, Tone 8: "Thou art the confirmation..." (Ты̀ є҆сѝ оу҆твержде́ніе / *Sy ei to stereoma*).
 
 [^2478]: Ode 3 troparion on the Parable of the Rich Man and Lazarus.
 
@@ -4964,7 +4964,7 @@
 
 [^2481]: Ode 3 Theotokion.
 
-[^2482]: Ode 3 Heirmos incipit of the Second Canon, Tone 6: "Upon the waters..." (Тебѐ на вода́хъ / *Se ton epi hydaton*).
+[^2482]: Ode 3 Irmos incipit of the Second Canon, Tone 6: "Upon the waters..." (Тебѐ на вода́хъ / *Se ton epi hydaton*).
 
 [^2483]: Ode 3 troparion to St. Mary of Egypt, on folio 458v.
 
@@ -4978,7 +4978,7 @@
 
 [^2488]: Sessional Theotokion, Tone 8, to the same melody.
 
-[^2489]: Ode 4 Heirmos, Tone 8: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и / *Ekeikoa Kyrie*), Hab. 3:2 LXX.
+[^2489]: Ode 4 Irmos, Tone 8: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и / *Ekeikoa Kyrie*), Hab. 3:2 LXX.
 
 [^2490]: Troparion of the Canon on the Rich Man and Lazarus, Ode 4, Tone 8, based on Luke 16:19–21.
 
@@ -4988,7 +4988,7 @@
 
 [^2493]: Theotokion of the Canon on the Rich Man and Lazarus, Ode 4, Tone 8.
 
-[^2494]: Incipit of the Heirmos of Ode 4, Tone 6, from the Heirmologion: "Upon the Cross Thy divine emptying" (На крⷭ҇тѣ̀ твоѐ бж҃е́ственное истоща́нїе; Greek: Ἐπὶ σταυροῦ σε δυνατέ).
+[^2494]: Incipit of the Irmos of Ode 4, Tone 6, from the Irmologion: "Upon the Cross Thy divine emptying" (На крⷭ҇тѣ̀ твоѐ бж҃е́ственное истоща́нїе; Greek: Ἐπὶ σταυροῦ σε δυνατέ).
 
 [^2495]: Troparion of the Second Canon of St. Mary of Egypt, Ode 4, Tone 6.
 
@@ -4998,7 +4998,7 @@
 
 [^2498]: Theotokion of the Second Canon of St. Mary of Egypt, Ode 4, Tone 6.
 
-[^2499]: Heirmos of Ode 5 of the Canon on the Rich Man and Lazarus, Tone 8: "Why hast Thou cast me off from Thy presence, O Light never-setting" (Вску́ю мѧ̀ ѿри́нулъ є҆сѝ ѿ лица̀ твоегѡ̀, свѣ́те незаходи́мый; Greek: Ἵνα τί με ἀπώσω ἀπὸ τοῦ προσώπου σου).
+[^2499]: Irmos of Ode 5 of the Canon on the Rich Man and Lazarus, Tone 8: "Why hast Thou cast me off from Thy presence, O Light never-setting" (Вску́ю мѧ̀ ѿри́нулъ є҆сѝ ѿ лица̀ твоегѡ̀, свѣ́те незаходи́мый; Greek: Ἵνα τί με ἀπώσω ἀπὸ τοῦ προσώπου σου).
 
 [^2500]: Troparion of the Canon on the Rich Man and Lazarus, Ode 5, Tone 8, citing the cry of the rich man in Hades (Luke 16:24).
 
@@ -5008,7 +5008,7 @@
 
 [^2503]: Theotokion of the Canon on the Rich Man and Lazarus, Ode 5, Tone 8.
 
-[^2504]: Incipit of the Heirmos of Ode 5, Tone 6, from the Heirmologion: "Of Thy theophany, O Christ" (Бг҃оѧвле́нїѧ ти хрⷭ҇тѐ; Greek: Θεοφανείας σου Χριστέ).
+[^2504]: Incipit of the Irmos of Ode 5, Tone 6, from the Irmologion: "Of Thy theophany, O Christ" (Бг҃оѧвле́нїѧ ти хрⷭ҇тѐ; Greek: Θεοφανείας σου Χριστέ).
 
 [^2505]: Troparion of the Second Canon of St. Mary of Egypt, Ode 5, Tone 6, comparing Moses beholding the back parts of God (Exod. 33:23) with Mary falling before the icon of the Mother of God, the mystical Manna-receiving Urn (Heb. 9:4).
 
@@ -5018,7 +5018,7 @@
 
 [^2508]: Theotokion of the Second Canon of St. Mary of Egypt, Ode 5, Tone 6.
 
-[^2509]: Heirmos of Ode 6 of the Canon on the Rich Man and Lazarus, Tone 8: "Cleanse me, O Savior, for many are my iniquities" (Ѡ҆чи́сти мѧ̀ сп҃се, мнѡ́га бо беззакѡ́нїѧ моѧ̑; Greek: Ἱλάσθητί μοι Σωτήρ, πολλὰ γὰρ τὰ ἀνομήματά μου).
+[^2509]: Irmos of Ode 6 of the Canon on the Rich Man and Lazarus, Tone 8: "Cleanse me, O Savior, for many are my iniquities" (Ѡ҆чи́сти мѧ̀ сп҃се, мнѡ́га бо беззакѡ́нїѧ моѧ̑; Greek: Ἱλάσθητί μοι Σωτήρ, πολλὰ γὰρ τὰ ἀνομήματά μου).
 
 [^2510]: Troparion of the Canon on the Rich Man and Lazarus, Ode 6, Tone 8.
 
@@ -5028,7 +5028,7 @@
 
 [^2513]: Theotokion of the Canon on the Rich Man and Lazarus, Ode 6, Tone 8.
 
-[^2514]: Incipit of the Heirmos of Ode 6, Tone 6, from the Heirmologion: "The lowest abyss" (Бе́здна послѣ́днѧѧ грѣхѡ́въ ѡ҆бы́де мѧ̀; Greek: Ἄβυσσος ἐσχάτη ἁμαρτιῶν ἐκύκλωσέ με).
+[^2514]: Incipit of the Irmos of Ode 6, Tone 6, from the Irmologion: "The lowest abyss" (Бе́здна послѣ́днѧѧ грѣхѡ́въ ѡ҆бы́де мѧ̀; Greek: Ἄβυσσος ἐσχάτη ἁμαρτιῶν ἐκύκλωσέ με).
 
 [^2515]: Troparion of the Second Canon of St. Mary of Egypt, Ode 6, Tone 6.
 
@@ -5056,7 +5056,7 @@
 
 [^2527]: Rubrical admonition (Пристереже́нїе) permitting the reading of the unabridged Life of St. Mary of Egypt on this Fifth Sunday of Lent as well as at Matins of the Great Canon on Thursday of the Fifth Week.
 
-[^2528]: Heirmos of Ode 7 of the Canon on the Rich Man and Lazarus, Tone 8: "Having arrived from Judea in Babylon of old" (Ѿ І҆уде́ѧ доше́дшїи ѻ҆́троцы въ вавѵлѡ́нѣ дре́вле; Greek: Οἱ ἐκ τῆς Ἰουδαίας καταντήσαντες παῖδες ἐν Βαβυλῶνι).
+[^2528]: Irmos of Ode 7 of the Canon on the Rich Man and Lazarus, Tone 8: "Having arrived from Judea in Babylon of old" (Ѿ І҆уде́ѧ доше́дшїи ѻ҆́троцы въ вавѵлѡ́нѣ дре́вле; Greek: Οἱ ἐκ τῆς Ἰουδαίας καταντήσαντες παῖδες ἐν Βαβυλῶνι).
 
 [^2529]: Troparion of the Canon on the Rich Man and Lazarus, Ode 7, Tone 8, comparing Lazarus to Job on the dunghill (Job 2:8).
 
@@ -5066,7 +5066,7 @@
 
 [^2532]: Theotokion of the Canon on the Rich Man and Lazarus, Ode 7, Tone 8.
 
-[^2533]: Incipit of the Heirmos of Ode 7, Tone 6, from the Heirmologion: "The Children in Babylon" (Ѿѻ́троци въ вавѵлѡ́нѣ пещна́гѡ пла́мене не ᲂу҆боѧ́шасѧ; Greek: Οἱ παῖδες ἐν Βαβυλῶνι).
+[^2533]: Incipit of the Irmos of Ode 7, Tone 6, from the Irmologion: "The Children in Babylon" (Ѿѻ́троци въ вавѵлѡ́нѣ пещна́гѡ пла́мене не ᲂу҆боѧ́шасѧ; Greek: Οἱ παῖδες ἐν Βαβυλῶνι).
 
 [^2534]: Troparion of the Second Canon of St. Mary of Egypt, Ode 7, Tone 6, referring to Elder Zosimas.
 
@@ -5076,7 +5076,7 @@
 
 [^2537]: Theotokion of the Second Canon of St. Mary of Egypt, Ode 7, Tone 6.
 
-[^2538]: Heirmos of Ode 8 of the Canon on the Rich Man and Lazarus, Tone 8: "Sevenfold the tyrant of the Chaldeans madly kindled the furnace" (Се́дмъ седми́цею пе́щь халде́йскїй мучи́тель; Greek: Ἑπταπλασίως κάμινον τῶν Χαλδαίων ὁ τύραννος).
+[^2538]: Irmos of Ode 8 of the Canon on the Rich Man and Lazarus, Tone 8: "Sevenfold the tyrant of the Chaldeans madly kindled the furnace" (Се́дмъ седми́цею пе́щь халде́йскїй мучи́тель; Greek: Ἑπταπλασίως κάμινον τῶν Χαλδαίων ὁ τύραννος).
 
 [^2539]: Troparion of the Canon on the Rich Man and Lazarus, Ode 8, Tone 8, contrasting the rich man's fine linen and purple with Lazarus at his gate (Luke 16:19–20).
 
@@ -5086,7 +5086,7 @@
 
 [^2542]: Triadikon (Hymn to the Trinity) of the Canon on the Rich Man and Lazarus, Ode 8, Tone 8.
 
-[^2543]: Incipit of the Heirmos of Ode 8, Tone 6, from the Heirmologion: "Be astonished, O heaven, and afraid" (Оу҆жасни́сѧ бо́ѧсѧ нб҃о; Greek: Ἔκστηθι φρίττων οὐρανέ).
+[^2543]: Incipit of the Irmos of Ode 8, Tone 6, from the Irmologion: "Be astonished, O heaven, and afraid" (Оу҆жасни́сѧ бо́ѧсѧ нб҃о; Greek: Ἔκστηθι φρίττων οὐρανέ).
 
 [^2544]: Troparion of the Second Canon of St. Mary of Egypt, Ode 8, Tone 6.
 
@@ -5096,7 +5096,7 @@
 
 [^2547]: Theotokion of the Second Canon of St. Mary of Egypt, Ode 8, Tone 6.
 
-[^2548]: Heirmos of Ode 9 of the Canon on the Rich Man and Lazarus, Tone 8: "Thee, the unwedded Mother of God the Most High" (Тѧ̀ неискусобра́чную бг҃а ма́терь; Greek: Τὴν ἀπειρόγαμον Θεοῦ Μητέρα τοῦ Ὑψίστου).
+[^2548]: Irmos of Ode 9 of the Canon on the Rich Man and Lazarus, Tone 8: "Thee, the unwedded Mother of God the Most High" (Тѧ̀ неискусобра́чную бг҃а ма́терь; Greek: Τὴν ἀπειρόγαμον Θεοῦ Μητέρα τοῦ Ὑψίστου).
 
 [^2549]: Troparion of the Canon on the Rich Man and Lazarus, Ode 9, Tone 8.
 
@@ -5106,7 +5106,7 @@
 
 [^2552]: Theotokion of the Canon on the Rich Man and Lazarus, Ode 9, Tone 8.
 
-[^2553]: Incipit of the Heirmos of Ode 9, Tone 6, from the Heirmologion: "Lament Me not, O Mother" (Не рыда́й менѐ мт҃и; Greek: Μὴ ἐποδύρου μου Μῆτερ).
+[^2553]: Incipit of the Irmos of Ode 9, Tone 6, from the Irmologion: "Lament Me not, O Mother" (Не рыда́й менѐ мт҃и; Greek: Μὴ ἐποδύρου μου Μῆτερ).
 
 [^2554]: Troparion of the Second Canon of St. Mary of Egypt, Ode 9, Tone 6.
 
@@ -5122,7 +5122,7 @@
 
 [^2560]: Theotokion of the Exapostilaria, Tone 3, Podoben: "Having adorned heaven with stars" / "O Sweetness of the Angels" (Сла́дость а҆́гг҃лѡмъ; Greek: Ὁ γλυκασμὸς τῶν Ἀγγέλων).
 
-[^2561]: Rubric at the Praises (Lauds): 4 Resurrection Stichera and 4 Anatolian Stichera from the Oktoechos, followed by the psalm verse (Ps. 9:33 LXX [10:12]) and the Idiomelon from the Triodion in Tone 1.
+[^2561]: Rubric at the Praises (Praises): 4 Resurrection Stichera and 4 Anatolian Stichera from the Oktoechos, followed by the psalm verse (Ps. 9:33 LXX [10:12]) and the Idiomelon from the Triodion in Tone 1.
 
 [^2562]: Idiomelon at the Praises, Tone 1, citing Romans 14:17 ("For the kingdom of God is not meat and drink; but righteousness, and peace, and joy in the Holy Ghost") and Psalm 36:26 LXX [37:26].
 
@@ -5164,7 +5164,7 @@
 
 [^2581]: Theotokion of the Sessional Hymns after the third kathisma, Tone 1.
 
-[^2582]: Incipit of the Heirmos of Ode 1 of the first Triodion canon, Tone 1: "A song of victory let us all sing unto God" (ᾎσμα ἐπινίκιον ᾄσωμεν πάντες Θεῷ).
+[^2582]: Incipit of the Irmos of Ode 1 of the first Triodion canon, Tone 1: "A song of victory let us all sing unto God" (ᾎσμα ἐπινίκιον ᾄσωμεν πάντες Θεῷ).
 
 [^2583]: Troparion of the first Canon, Ode 1, Tone 1, by St. Joseph the Hymnographer.
 
@@ -5174,7 +5174,7 @@
 
 [^2586]: Theotokion of the first Canon, Ode 1, Tone 1.
 
-[^2587]: Incipit of the Heirmos of Ode 1 of the second Triodion canon, Tone 1: "Unto God Who helped Moses in Egypt" (Τῷ βοηθήσαντι Θεῷ ἐν Αἰγύπτῳ Μωϋσεῖ; Slavonic: Помогшому Богу).
+[^2587]: Incipit of the Irmos of Ode 1 of the second Triodion canon, Tone 1: "Unto God Who helped Moses in Egypt" (Τῷ βοηθήσαντι Θεῷ ἐν Αἰγύπτῳ Μωϋσεῖ; Slavonic: Помогшому Богу).
 
 [^2588]: Troparion of the second Canon, Ode 1, Tone 1, by St. Theodore the Studite, hailing the "flowery feast" (Flowery Sunday / Palm Sunday).
 
@@ -5186,9 +5186,9 @@
 
 [^2592]: Additional Troparion of the second Canon, Ode 1, Tone 1, addressed to Bethany.
 
-[^2593]: Katavasia of Ode 1, Tone 1 (full text of the Heirmos).
+[^2593]: Katavasia of Ode 1, Tone 1 (full text of the Irmos).
 
-[^2594]: Incipit of the Heirmos of Ode 8 of the first Canon, Tone 1: "Him Whom the Angels fear as Creator and Lord" (Ὃν φρίττουσιν Ἄγγελοι; Slavonic: Егоже ужасаются).
+[^2594]: Incipit of the Irmos of Ode 8 of the first Canon, Tone 1: "Him Whom the Angels fear as Creator and Lord" (Ὃν φρίττουσιν Ἄγγελοι; Slavonic: Егоже ужасаются).
 
 [^2595]: Troparion of the first Canon, Ode 8, Tone 1.
 
@@ -5198,7 +5198,7 @@
 
 [^2598]: Theotokion of the first Canon, Ode 8, Tone 1.
 
-[^2599]: Incipit of the Heirmos of Ode 8 of the second Canon, Tone 1: "A hymn we offer Thee of the bodiless hosts" (Ὕμνον σοι προσφέρομεν τῶν ἀσωμάτων; Slavonic: Пѣснь ти приносимъ).
+[^2599]: Incipit of the Irmos of Ode 8 of the second Canon, Tone 1: "A hymn we offer Thee of the bodiless hosts" (Ὕμνον σοι προσφέρομεν τῶν ἀσωμάτων; Slavonic: Пѣснь ти приносимъ).
 
 [^2600]: Troparion of the second Canon, Ode 8, Tone 1, on the impending resurrection of Lazarus (John 11).
 
@@ -5210,9 +5210,9 @@
 
 [^2604]: Troparion of the second Canon, Ode 8, Tone 1.
 
-[^2605]: Katavasia of Ode 8, Tone 1 (full text of the Heirmos).
+[^2605]: Katavasia of Ode 8, Tone 1 (full text of the Irmos).
 
-[^2606]: Incipit of the Heirmos of Ode 9 of the first Canon, Tone 1: "The Life-bearing Spring never failing" (Ζωοδόχος πηγή; Slavonic: Живоносный источникъ).
+[^2606]: Incipit of the Irmos of Ode 9 of the first Canon, Tone 1: "The Life-bearing Spring never failing" (Ζωοδόχος πηγή; Slavonic: Живоносный источникъ).
 
 [^2607]: Troparion of the first Canon, Ode 9, Tone 1.
 
@@ -5222,7 +5222,7 @@
 
 [^2610]: Theotokion of the first Canon, Ode 9, Tone 1, citing Psalm 46:5 LXX [47:4] ("Beauty of Jacob").
 
-[^2611]: Incipit of the Heirmos of Ode 9 of the second Canon, Tone 1: "Thee, the gate seen by Ezekiel the Prophet" (Σὲ τὴν ὀφθεῖσαν πύλην; Slavonic: Тебе виденую дверь).
+[^2611]: Incipit of the Irmos of Ode 9 of the second Canon, Tone 1: "Thee, the gate seen by Ezekiel the Prophet" (Σὲ τὴν ὀφθεῖσαν πύλην; Slavonic: Тебе виденую дверь).
 
 [^2612]: Troparion of the second Canon, Ode 9, Tone 1, quoting John 11:4 ("This sickness is not unto death, but for the glory of God").
 
@@ -5234,7 +5234,7 @@
 
 [^2616]: Additional Troparion of the second Canon, Ode 9, Tone 1.
 
-[^2617]: Katavasia of Ode 9, Tone 1 (full text of the Heirmos), citing Ezekiel 44:2.
+[^2617]: Katavasia of Ode 9, Tone 1 (full text of the Irmos), citing Ezekiel 44:2.
 
 [^2618]: Idiomelon at the Aposticha of Matins, Tone 1, citing Luke 16:24.
 
@@ -5398,7 +5398,7 @@
 
 [^2698]: Theotokion: *Мт҃и Бж҃їѧ Всест҃а́ѧ, стѣ́но Хрⷭ҇тїа́нѡмъ...*
 
-[^2699]: Ode 2 Heirmos of Sir Joseph, Tone 6: *Ви́дите ви́дите ꙗ҆́кѡ а҆́зъ є҆́смъ Бг҃ъ...* (Deut. 32:39).
+[^2699]: Ode 2 Irmos of Sir Joseph, Tone 6: *Ви́дите ви́дите ꙗ҆́кѡ а҆́зъ є҆́смъ Бг҃ъ...* (Deut. 32:39).
 
 [^2700]: Troparion of Sir Joseph, Ode 2: *Во́лею ѡ҆бнища́лъ є҆сѝ, є҆стество́мъ бога́тый Хе҃...*
 
@@ -5408,7 +5408,7 @@
 
 [^2703]: Theotokion of Sir Joseph, Ode 2: *Ра́дуйсѧ тебѣ̀ вопїе́мъ ро́жшой ра́дость...*
 
-[^2704]: Model incipit of Sir Theodore the Studite's Ode 2 Heirmos, Tone 5: *Ви́дите, ви́дите ꙗ҆́кѡ а҆́зъ є҆́смъ Бг҃ъ...*
+[^2704]: Model incipit of Sir Theodore the Studite's Ode 2 Irmos, Tone 5: *Ви́дите, ви́дите ꙗ҆́кѡ а҆́зъ є҆́смъ Бг҃ъ...*
 
 [^2705]: Troparion of Sir Theodore, Ode 2: *Ви́дите, ви́дите ꙗ҆́кѡ а҆́зъ є҆́смъ Бг҃ъ, и҆́же ѡ҆но́ну стра́ну І҆орда́на хождꙋ̀...* (John 11:4).
 
@@ -5420,9 +5420,9 @@
 
 [^2709]: Troparion of Sir Theodore, Ode 2: *Нн҃ѣ оу҆краси́сѧ ѽ Виѳа́нїе ра́достїю...*
 
-[^2710]: Katavasia Heirmos of Sir Theodore, Tone 5: *Ви́дите ви́дите ꙗ҆́кѡ а҆́зъ є҆́смъ Бг҃ъ, въ пло́ть ѡ҆болки́исѧ...*
+[^2710]: Katavasia Irmos of Sir Theodore, Tone 5: *Ви́дите ви́дите ꙗ҆́кѡ а҆́зъ є҆́смъ Бг҃ъ, въ пло́ть ѡ҆болки́исѧ...*
 
-[^2711]: Ode 8 Heirmos of Sir Joseph, Tone 6: *И҆з пла́мене ст҃ы́мъ ро́су и҆сточи́...* (Greek: Ἐκ φλογὸς τοῖς ὁσίοις δρόσον ἐπήγασας).
+[^2711]: Ode 8 Irmos of Sir Joseph, Tone 6: *И҆з пла́мене ст҃ы́мъ ро́су и҆сточи́...* (Greek: Ἐκ φλογὸς τοῖς ὁσίοις δρόσον ἐπήγασας).
 
 [^2712]: Troparion of Sir Joseph, Ode 8: *Помышлѧ́ѧ мно́жество съгрѣше́нїй...*
 
@@ -5432,7 +5432,7 @@
 
 [^2715]: Theotokion of Sir Joseph, Ode 8: *Прчⷭ҇таѧ Дв҃о ты́ мѧ сп҃сѝ...*
 
-[^2716]: Model incipit of Sir Theodore's Ode 8 Heirmos, Tone 5: *Преподо́бнїи твоѝ ѿро́цы...* (Greek: Οἱ ὅσιοί σου Παῖδες).
+[^2716]: Model incipit of Sir Theodore's Ode 8 Irmos, Tone 5: *Преподо́бнїи твоѝ ѿро́цы...* (Greek: Οἱ ὅσιοί σου Παῖδες).
 
 [^2717]: Troparion of Sir Theodore, Ode 8: *Ра́дуйсѧ Виѳа́нїе, Ла́зарево ѿч҃тво...*
 
@@ -5444,9 +5444,9 @@
 
 [^2721]: Troparion of Sir Theodore, Ode 8: *Добродѣ́телїй вѣ́тви къ оу҆стрѣте́нїю хв҃у, готовѧще...* Preparing palms and branches for the entry into Jerusalem.
 
-[^2722]: Katavasia Heirmos of Sir Theodore, Tone 5: *Прпⷣбнїи твоѝ ѿро́ци, въ пе́щи Хе҃...*
+[^2722]: Katavasia Irmos of Sir Theodore, Tone 5: *Прпⷣбнїи твоѝ ѿро́ци, въ пе́щи Хе҃...*
 
-[^2723]: Ode 9 Heirmos of Sir Joseph, Tone 6: *Бг҃а чл҃вкѡмъ невозмо́жно ви́дѣти...* (Greek: Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον).
+[^2723]: Ode 9 Irmos of Sir Joseph, Tone 6: *Бг҃а чл҃вкѡмъ невозмо́жно ви́дѣти...* (Greek: Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον).
 
 [^2724]: Troparion of Sir Joseph, Ode 9: *Бы́вшагѡ пе́рвѣе чл҃ка первозда́ннагѡ вку́съ го́ркїй...*
 
@@ -5456,7 +5456,7 @@
 
 [^2727]: Theotokion of Sir Joseph, Ode 9: *И҆з тебѐ Дв҃о Бг҃облгⷣтнаѧ...*
 
-[^2728]: Model incipit of Sir Theodore's Ode 9 Heirmos, Tone 5: *И҆са́їа лику́й...* (Greek: Ἡσαΐα χόρευε).
+[^2728]: Model incipit of Sir Theodore's Ode 9 Irmos, Tone 5: *И҆са́їа лику́й...* (Greek: Ἡσαΐα χόρευε).
 
 [^2729]: Troparion of Sir Theodore, Ode 9: *Нн҃ѣ мертвогро́бнаѧ готовѝ Ла́заре...* Prophesying the death and four-day burial of Lazarus.
 
@@ -5468,7 +5468,7 @@
 
 [^2733]: Troparion of Sir Theodore, Ode 9: *Прїиди́те оу҆готови́мъ Гдⷭ҇и, къ стрѣте́нїю...*
 
-[^2734]: Katavasia Heirmos of Sir Theodore, Tone 5: *И҆са́їа лику́й, Дв҃аа бо и҆мѣ̀ въ чре́вѣ...* (Isa. 7:14).
+[^2734]: Katavasia Irmos of Sir Theodore, Tone 5: *И҆са́їа лику́й, Дв҃аа бо и҆мѣ̀ въ чре́вѣ...* (Isa. 7:14).
 
 [^2735]: Aposticha Idiomelon, Tone 5: *Попо́лзнувшисѧ прегрѣше́нми...* Contrasts the fate of Lot's wife and the rich man with repentance and Lazarus.
 
@@ -5594,7 +5594,7 @@
 
 [^2796]: Stavrotheotokion: *Неискꙋсобра́чнаѧ Чⷭ҇таѧ, и҆ Мт҃и твоѧ̀ Хрⷭ҇ѐ...*
 
-[^2797]: Ode 3 Heirmos of Sir Joseph, Tone 2: *Си́лою крⷭ҇та̀ твое́гѡ, ᲂу҆твердѝ ᲂу҆́мъ мо́й...* (incipit: *Непло́днаго мѝ ᲂу҆ма̀* / Greek: Τὸν ἄγονον μοῦ νοῦν).
+[^2797]: Ode 3 Irmos of Sir Joseph, Tone 2: *Си́лою крⷭ҇та̀ твое́гѡ, ᲂу҆твердѝ ᲂу҆́мъ мо́й...* (incipit: *Непло́днаго мѝ ᲂу҆ма̀* / Greek: Τὸν ἄγονον μοῦ νοῦν).
 
 [^2798]: Troparion of Sir Joseph, Ode 3: *ᲊны́нїѧ дрема́нїемъ, на ѡ҆́дрѣ спѧ́ща мѧ̀...*
 
@@ -5604,7 +5604,7 @@
 
 [^2801]: Theotokion of Sir Joseph, Ode 3: *Неѡпали́вшаѧсѧ ѻ҆гне́мъ Бж҃тва̀ Чⷭ҇таѧ...*
 
-[^2802]: Model incipit of Sir Theodore the Studite's Ode 3 Heirmos, Tone 3: *Непло́дная душѐ...* (Greek: Στεῖρα ψυχὴ καὶ ἄτεκνε).
+[^2802]: Model incipit of Sir Theodore the Studite's Ode 3 Irmos, Tone 3: *Непло́дная душѐ...* (Greek: Στεῖρα ψυχὴ καὶ ἄτεκνε).
 
 [^2803]: Troparion of Sir Theodore, Ode 3: *Дне́сь Ла́зарь ᲂу҆ме́ръ, не ᲂу҆таи́сѧ...*
 
@@ -5616,9 +5616,9 @@
 
 [^2807]: Troparion of Sir Theodore, Ode 3: *Ра́дꙋйсѧ Сїѡ́не нн҃ѣ, грѧде́тъ цр҃ь тво́й кро́токъ...* (Zech. 9:9; Matt. 21:5).
 
-[^2808]: Katavasia Heirmos of Sir Theodore, Tone 3: *Непло́днаѧ дꙋшѐ и҆ безча́днаѧ, стѧжѝ пло́дъ...* (1 Sam. / 1 Kgs 2:2).
+[^2808]: Katavasia Irmos of Sir Theodore, Tone 3: *Непло́днаѧ дꙋшѐ и҆ безча́днаѧ, стѧжѝ пло́дъ...* (1 Sam. / 1 Kgs 2:2).
 
-[^2809]: Model incipit of Sir Joseph's Ode 8 Heirmos, Tone 2: *Въ кꙋпинѣ̀...* (Greek: Ἐν τῇ βάτῳ).
+[^2809]: Model incipit of Sir Joseph's Ode 8 Irmos, Tone 2: *Въ кꙋпинѣ̀...* (Greek: Ἐν τῇ βάτῳ).
 
 [^2810]: Troparion of Sir Joseph, Ode 8: *Смѣре́нныѧ ми дш҃а тя́жкїй ка́мень...*
 
@@ -5628,7 +5628,7 @@
 
 [^2813]: Theotokion of Sir Joseph, Ode 8: *Въ тебѣ̀ Дв҃це чⷭ҇таѧ ви́дѣна бы́ша...* Completes on f. 397r (p817).
 
-[^2814]: Model incipit of Sir Theodore's Ode 8 Heirmos, Tone 3: *И҆з̾ Ѻ҆ц҃а̀ бе́з̾ Мт҃ре...* (Greek: Τὸν ἐκ Πατρὸς ἀμήτορα).
+[^2814]: Model incipit of Sir Theodore's Ode 8 Irmos, Tone 3: *И҆з̾ Ѻ҆ц҃а̀ бе́з̾ Мт҃ре...* (Greek: Τὸν ἐκ Πατρὸς ἀμήτορα).
 
 [^2815]: Troparion of Sir Theodore, Ode 8: *Ла́заръ дне́сь ᲂу҆ме́рый, и҆зно́ситсѧ дрꙋ́гъ Хв҃ъ...*
 
@@ -5640,9 +5640,9 @@
 
 [^2819]: Troparion of Sir Theodore, Ode 8: *Съ Ѿро́ки и҆ мы̀ ᲂу҆сря́щимъ Хрⷭ҇а̀ Бг҃а...*
 
-[^2820]: Katavasia Heirmos of Sir Theodore, Tone 3: *И҆з̾ безна́чална Ѻ҆ц҃а̀ роже́нна пре́жде вѣ̑къ Бг҃а...*
+[^2820]: Katavasia Irmos of Sir Theodore, Tone 3: *И҆з̾ безна́чална Ѻ҆ц҃а̀ роже́нна пре́жде вѣ̑къ Бг҃а...*
 
-[^2821]: Model incipit of Sir Joseph's Ode 9 Heirmos, Tone 2: *Земнорѡ́дный кто̀...* (Greek: Τίς τῶν γηγενῶν).
+[^2821]: Model incipit of Sir Joseph's Ode 9 Irmos, Tone 2: *Земнорѡ́дный кто̀...* (Greek: Τίς τῶν γηγενῶν).
 
 [^2822]: Troparion of Sir Joseph, Ode 9: *Данїи́лъ по́стомъ ѡ҆гражде́нъ, заградѝ ᲂу҆ста̀ звѣ́ремъ...* (Dan. 6:22). Completes on f. 397v (p818).
 
@@ -5652,7 +5652,7 @@
 
 [^2825]: Theotokion of Sir Joseph, Ode 9: *Въ жена́хъ ты є҆ди́на ᲂу҆краси́ласѧ є҆сѝ, Ѽ пречꙋ́днаѧ чⷭ҇таѧ...* (Ps. 44:3 [MT 45:2]).
 
-[^2826]: Model incipit of Sir Theodore's Ode 9 Heirmos, Tone 3: *На Сїна́итстѣй горѣ̀...* (Greek: Ἐν Σιναίῳ τῷ ὄρει).
+[^2826]: Model incipit of Sir Theodore's Ode 9 Irmos, Tone 3: *На Сїна́итстѣй горѣ̀...* (Greek: Ἐν Σιναίῳ τῷ ὄρει).
 
 [^2827]: Troparion of Sir Theodore, Ode 9: *Надгро́бныѧ сле́зы и҆злива́ета Ла́заревы се́стры...* (John 11:15).
 
@@ -5664,7 +5664,7 @@
 
 [^2831]: Troparion of Sir Theodore, Ode 9: *Ѽ Фи́нїкъ вѣ́тви спле́тше мы́сленѡ...* (Ps. 117:26 [MT 118:26]; Matt. 21:9).
 
-[^2832]: Katavasia Heirmos of Sir Theodore, Tone 3: *На Сїна́йстѣй горѣ̀, видѣ́ тя въ кꙋпинѣ̀ Мѡѷсе́й...* (Ex. 3:2; Dan. 2:34; Isa. 11:1).
+[^2832]: Katavasia Irmos of Sir Theodore, Tone 3: *На Сїна́йстѣй горѣ̀, видѣ́ тя въ кꙋпинѣ̀ Мѡѷсе́й...* (Ex. 3:2; Dan. 2:34; Isa. 11:1).
 
 [^2833]: Rubric cueing the hymn to the Theotokos "It is truly meet" (*Досто́йно є҆́стъ*) and the Exapostilarion of the Tone at the conclusion of Matins.
 
@@ -5812,7 +5812,7 @@
 
 [^2905]: Theotokion of the Sessional Hymn, Tone 6: Ст҃а́я Вл҃чце, Бг҃а на́шегѡ Мт҃и...
 
-[^2906]: Model incipit of Sir Joseph's Ode 4 Heirmos, Tone 2: Бж҃твенное твоѐ разꙋмѣ́въ [истоща́нїе]... (Greek: Τὴν ἐκ Παρθένου σου γέννησιν).
+[^2906]: Model incipit of Sir Joseph's Ode 4 Irmos, Tone 2: Бж҃твенное твоѐ разꙋмѣ́въ [истоща́нїе]... (Greek: Τὴν ἐκ Παρθένου σου γέννησιν).
 
 [^2907]: Troparion of Sir Joseph, Ode 4: Зарѐю ва́шегѡ ᲂу҆тѣше́нїя, затворе́нныхъ въ сѣ́ни грѣхо́вной...
 
@@ -5824,7 +5824,7 @@
 
 [^2911]: Theotokion of Sir Joseph, Ode 4: И҆стечѐ Бж҃твенная вода̀, безсме́ртїя и҆ жи́зни...
 
-[^2912]: Model incipit of Sir Theodore the Studite's Ode 4 Heirmos, Tone 6: ᲊслы́шахъ Гдⷭ҇и [слꙋ́хъ тво́й]... (Hab. 3:2; Greek: Ἀκήκοα Κύριε τὴν ἀκοήν σου).
+[^2912]: Model incipit of Sir Theodore the Studite's Ode 4 Irmos, Tone 6: ᲊслы́шахъ Гдⷭ҇и [слꙋ́хъ тво́й]... (Hab. 3:2; Greek: Ἀκήκοα Κύριε τὴν ἀκοήν σου).
 
 [^2913]: Troparion of Sir Theodore, Ode 4: Погреба́ется Ла́зарь. и҆ на гро́бѣ ꙗ҆́же ѡ҆ Ма́рѳѣ... (John 11:17-21). Catchword сме́рть completes on f. 403r (p829).
 
@@ -5836,9 +5836,9 @@
 
 [^2917]: Troparion of Sir Theodore, Ode 4: Сни́дѣтеся прїиди́те, и҆́же въ пꙋсты́няхъ, и҆ пеще́рахъ... (Matt. 21:1-9; Heb. 11:38).
 
-[^2918]: Katavasia Heirmos of Sir Theodore, Tone 6: ᲊслы́шахъ Гдⷭ҇и слꙋ́хъ тво́й, и҆ ᲂу҆боя́хся... (Hab. 3:2).
+[^2918]: Katavasia Irmos of Sir Theodore, Tone 6: ᲊслы́шахъ Гдⷭ҇и слꙋ́хъ тво́й, и҆ ᲂу҆боя́хся... (Hab. 3:2).
 
-[^2919]: Model incipit of Sir Joseph's Ode 8 Heirmos, Tone 2: Тебѣ̀ вседѣ́телю [въ пе́щи ѿро́цы]... (Greek: Σοὶ τῷ παντουργῷ).
+[^2919]: Model incipit of Sir Joseph's Ode 8 Irmos, Tone 2: Тебѣ̀ вседѣ́телю [въ пе́щи ѿро́цы]... (Greek: Σοὶ τῷ παντουργῷ).
 
 [^2920]: Troparion of Sir Joseph, Ode 8: Ка́мень тя́жкїй ѿ срⷣца мое́гѡ, ѿя́ти моли́те всеще́драго... (Eph. 2:20).
 
@@ -5848,7 +5848,7 @@
 
 [^2923]: Theotokion of Sir Joseph, Ode 8: Две́рь тя Свѣ́та просвѣще́ннꙋю ви́дитъ Прⷪ҇ро́къ... (Ezek. 44:1-3).
 
-[^2924]: Model incipit of Sir Theodore's Ode 8 Heirmos, Tone 6: Препⷣбныи твоѝ [ѿро́цы]... (Greek: Οἱ ὅσιοί σου Παῖδες). Catchword Ма́рїа completes on f. 403v (p830).
+[^2924]: Model incipit of Sir Theodore's Ode 8 Irmos, Tone 6: Препⷣбныи твоѝ [ѿро́цы]... (Greek: Οἱ ὅσιοί σου Παῖδες). Catchword Ма́рїа completes on f. 403v (p830).
 
 [^2925]: Troparion of Sir Theodore, Ode 8: Ма́рїа же и҆ Ма́рѳа нн҃ѣ рыда́ютъ... (John 11:21, 32).
 
@@ -5860,9 +5860,9 @@
 
 [^2929]: Troparion of Sir Theodore, Ode 8: Добродѣ́тели ꙗ҆́кѡ вѣ̑тви, и҆ ꙗ҆́кѡ ва́їа, къ стрѣте́нїю ᲂу҆гото́вимъ... (Matt. 21:8; John 12:13).
 
-[^2930]: Katavasia Heirmos of Sir Theodore, Tone 6: Препⷣбныи твоѝ ѿроцы, въ пе́щи, Херꙋві́мѡмъ ᲂу҆подо́бишася... (Dan. 3).
+[^2930]: Katavasia Irmos of Sir Theodore, Tone 6: Препⷣбныи твоѝ ѿроцы, въ пе́щи, Херꙋві́мѡмъ ᲂу҆подо́бишася... (Dan. 3).
 
-[^2931]: Model incipit of Sir Joseph's Ode 9 Heirmos, Tone 2: И҆са́їа ликꙋ́й [Дѣ́ва и҆мѣ́ во чре́вѣ]... (Isa. 7:14; Greek: Ἡσαΐα χόρευε).
+[^2931]: Model incipit of Sir Joseph's Ode 9 Irmos, Tone 2: И҆са́їа ликꙋ́й [Дѣ́ва и҆мѣ́ во чре́вѣ]... (Isa. 7:14; Greek: Ἡσαΐα χόρευε).
 
 [^2932]: Troparion of Sir Joseph, Ode 9: Дрꙋ́жбы и҆зба́ви мя ле́стиваго Вл҃ко Хрⷭ҇ѐ... (John 11:11, 15:14-15).
 
@@ -5874,7 +5874,7 @@
 
 [^2936]: Theotokion of Sir Joseph, Ode 9: Въ двѣ́хъ во́ляхъ, и҆ сꙋщества́хъ, роди́ла є҆сѝ на́мъ Сн҃а... Formulation of the Dyothelite and Dyophysite dogma of the Sixth Ecumenical Council (Constantinople III).
 
-[^2937]: Model incipit of Sir Theodore's Ode 9 Heirmos, Tone 6: Безсѣ́менна зача́тїа... (Greek: Ἀσπόρου συλλήψεως).
+[^2937]: Model incipit of Sir Theodore's Ode 9 Irmos, Tone 6: Безсѣ́менна зача́тїа... (Greek: Ἀσπόρου συλλήψεως).
 
 [^2938]: Troparion of Sir Theodore, Ode 9: Въ гро́бѣ Ла́зарь дво́еденствꙋетъ дне́сь... (John 11:17, 39).
 
@@ -5888,7 +5888,7 @@
 
 [^2943]: Troparion of Sir Theodore, Ode 9 (conclusion): съ ва́їемъ ꙗ҆́кѡ побѣди́телѧ сме́рти, и҆з̾ а҆́да въздви́гшагѡ Ла́зарѧ (John 11:43–44; 12:12–13).
 
-[^2944]: Katavasia Heirmos of Sir Theodore, Tone 6: Безсѣ́менна зача́тїа рожде́нїе неска́занное... (Greek: Ἀσπόρου συλλήψεως).
+[^2944]: Katavasia Irmos of Sir Theodore, Tone 6: Безсѣ́менна зача́тїа рожде́нїе неска́занное... (Greek: Ἀσπόρου συλλήψεως).
 
 [^2945]: Aposticha Idiomelon, Tone 5: Прїиди́те пре́жде конца̀ всѝ бра́тїе... (Heb. 13:2; Ps. 103:2; Matt. 25:31–46).
 
@@ -5962,7 +5962,7 @@
 
 [^2980]: Stavrotheotokion of Sir Theodore, Tone 4: При ст҃рⷭ҇ти Сн҃а чтⷭ҇аѧ стоя́щи... (Matt. 27:1–2).
 
-[^2981]: Model incipit of Sir Joseph's Ode 5 Heirmos, Tone 4: Възсїя́й ми Гдⷭ҇и свѣ́тъ [повелѣ́нїй твои́хъ]... (Isa. 26:9). Catchword На Крⷭ҇тѣ̀ indicates completion on f. 408v (p840).
+[^2981]: Model incipit of Sir Joseph's Ode 5 Irmos, Tone 4: Възсїя́й ми Гдⷭ҇и свѣ́тъ [повелѣ́нїй твои́хъ]... (Isa. 26:9). Catchword На Крⷭ҇тѣ̀ indicates completion on f. 408v (p840).
 
 [^2982]: Troparion 1 of Sir Joseph, Ode 5: На Крⷭ҇тѣ̀ Гдⷭ҇и свое́мъ ᲂу҆снꙋвъ... (John 11:11–14).
 
@@ -5972,7 +5972,7 @@
 
 [^2985]: Theotokion of Sir Joseph, Ode 5: Кропле́нїемъ мл҃ти твоеѧ̀ напо́й Прⷱ҇таѧ... (Ezek. 44:1–3).
 
-[^2986]: Model incipit of Sir Theodore's Ode 5 Heirmos, Tone 8: Мра́къ дꙋши́ [моеѧ́ разжени́]... (Greek: Τὸν ζόφον τῆς ψυχῆς μου).
+[^2986]: Model incipit of Sir Theodore's Ode 5 Irmos, Tone 8: Мра́къ дꙋши́ [моеѧ́ разжени́]... (Greek: Τὸν ζόφον τῆς ψυχῆς μου).
 
 [^2987]: Troparion 1 of Sir Theodore, Ode 5: Дво́ицꙋ ᲊч҃нкъ твои́хъ, внегда̀ хотѣ́лъ є҆сѝ дости́гнꙋти въ Виѳа́нїю... (Mark 11:2; Luke 19:30).
 
@@ -5986,9 +5986,9 @@
 
 [^2992]: Codicological continuation of the final Troparion of Ode 5 of the Triode Canon by St. Theodore the Studite from physical leaf p840 (f. 223v), calling monastics to meet Christ.
 
-[^2993]: Heirmos of Ode 5 of the Studite Canon (Tone 8): *Мра́къ дꙋша̀ моеѧ̀ раꙁорѝ* ("Dispel the darkness of my soul, O Giver of light, Christ God"), concluding the fifth ode on physical leaf p841 (f. 224r).
+[^2993]: Irmos of Ode 5 of the Studite Canon (Tone 8): *Мра́къ дꙋша̀ моеѧ̀ раꙁорѝ* ("Dispel the darkness of my soul, O Giver of light, Christ God"), concluding the fifth ode on physical leaf p841 (f. 224r).
 
-[^2994]: Incipit of the Heirmos of Ode 8 of the Triode Canon by St. Joseph the Hymnographer (Tone 4): *Землѧ̀ и҆ всѧ̀ на не́й* ("Earth and all that is therein").
+[^2994]: Incipit of the Irmos of Ode 8 of the Triode Canon by St. Joseph the Hymnographer (Tone 4): *Землѧ̀ и҆ всѧ̀ на не́й* ("Earth and all that is therein").
 
 [^2995]: Troparion of Ode 8 by St. Joseph, addressing the holy myrrh-bearing women concerning the raising of Lazarus.
 
@@ -5998,7 +5998,7 @@
 
 [^2998]: Theotokion of Ode 8 by St. Joseph, compiling prophetic archetypes of the Mother of God.
 
-[^2999]: Heirmos incipit of Ode 8 of the second Canon by St. Theodore the Studite (Tone 8): *А҆́ггли и҆ нб҃са̀ на прⷭ҇тлѣ* ("Angels and the heavens upon the throne").
+[^2999]: Irmos incipit of Ode 8 of the second Canon by St. Theodore the Studite (Tone 8): *А҆́ггли и҆ нб҃са̀ на прⷭ҇тлѣ* ("Angels and the heavens upon the throne").
 
 [^3000]: Opening Troparion of Ode 8 by St. Theodore the Studite, referring to the two disciples sent to fetch the colt.
 
@@ -6010,9 +6010,9 @@
 
 [^3004]: Concluding Troparion of Ode 8 by St. Theodore, preceded by the stichos *Glory to Thee, our God, glory to Thee*.
 
-[^3005]: Full text of the Katavasia Heirmos of Ode 8 (Tone 8): *А҆́ггли и҆ Нб҃са̀, на прⷭ҇тлѣ сла́вы сѣдѧ́щаго* ("Ye Angels and Heavens, bless, hymn, and supremely exalt unto all ages Him Who sits upon the throne of glory").
+[^3005]: Full text of the Katavasia Irmos of Ode 8 (Tone 8): *А҆́ггли и҆ Нб҃са̀, на прⷭ҇тлѣ сла́вы сѣдѧ́щаго* ("Ye Angels and Heavens, bless, hymn, and supremely exalt unto all ages Him Who sits upon the throne of glory").
 
-[^3006]: Incipit of the Heirmos of Ode 9 of the Triode Canon by St. Joseph (Tone 4): *Ꙗ҆́кѡ сътвори́ мнѣ̀* ("For He that is mighty has done to me great things", cf. Luke 1:49).
+[^3006]: Incipit of the Irmos of Ode 9 of the Triode Canon by St. Joseph (Tone 4): *Ꙗ҆́кѡ сътвори́ мнѣ̀* ("For He that is mighty has done to me great things", cf. Luke 1:49).
 
 [^3007]: First Troparion of Ode 9 by St. Joseph, conveying Christ's foretelling of His betrayal and Crucifixion in Jerusalem.
 
@@ -6024,7 +6024,7 @@
 
 [^3011]: Conclusion of the Theotokion of Ode 9 by St. Joseph on physical leaf p843 (f. 225r).
 
-[^3012]: Heirmos incipit of Ode 9 of the second Canon by St. Theodore the Studite (Tone 8): *Проѧвле́нное на горѣ̀* ("That which was made manifest upon the mountain").
+[^3012]: Irmos incipit of Ode 9 of the second Canon by St. Theodore the Studite (Tone 8): *Проѧвле́нное на горѣ̀* ("That which was made manifest upon the mountain").
 
 [^3013]: First Troparion of Ode 9 by St. Theodore, commemorating the Lord's command to untie the colt.
 
@@ -6036,7 +6036,7 @@
 
 [^3017]: Concluding Troparion of Ode 9 by St. Theodore, calling hermits and monastics from deserts, mountains, and caves to join in the palm-bearing procession.
 
-[^3018]: Full text of the Katavasia Heirmos of Ode 9 (Tone 8), magnifying the Incarnation prefigured in the Burning Bush on Sinai.
+[^3018]: Full text of the Katavasia Irmos of Ode 9 (Tone 8), magnifying the Incarnation prefigured in the Burning Bush on Sinai.
 
 [^3019]: Rubrical transition to the Exapostilarion (Photagogicon) of Tone 2.
 
@@ -6714,7 +6714,7 @@
 
 [^3356]: The miraculous inscription traced upon the sand beside the head of the reposed saint, revealing her name, date of death, and instructions for burial.
 
-[^3357]: The sandy inscription records the name of St. Mary and establishes that she reposed on the very night of the Lord's Passion (Holy Thursday night / Good Friday), in the Egyptian month Pharmouthi (corresponding to April in the Roman/Julian calendar), immediately after receiving Holy Communion.
+[^3357]: The sandy inscription records the name of St. Mary and establishes that she reposed on the very night of the Lord's Passion (Holy Thursday night / Great Friday), in the Egyptian month Pharmouthi (corresponding to April in the Roman/Julian calendar), immediately after receiving Holy Communion.
 
 [^3358]: The miraculous translation of St. Mary across the desert: the distance that required twenty days of arduous journeying for Elder Zosimas was traversed by the saint in a single hour.
 

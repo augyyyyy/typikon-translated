@@ -30,7 +30,7 @@ Of Thy Mystical Supper, O Son of God, receive me today as a partaker; for I will
 *After the conclusion of the Prayer behind the Ambo, if the Foot-Washing is to take place, all the priests and deacons go forth unto the prepared place, the Hierarch following them. And going forth they sing Psalm 50:*
 Have mercy upon me, O God, according to Thy great mercy...
 
-*Then the Heirmos, Tone 6, Ode 5:*[^169]
+*Then the Irmos, Tone 6, Ode 5:*[^169]
 Bound together by the bond of love, the Apostles, having dedicated themselves to Christ Who rules over all, had their beautiful feet cleansed, proclaiming peace unto all.
 
 *The Hierarch reads the following troparia unto 4:*
@@ -194,7 +194,7 @@ May He Who through His surpassing goodness showed us the better way through humi
 *On the same Holy and Great Thursday at Compline, we say Small Compline, whereat we sing the Tri-ode.*[^180]
 *The work of master Andrew of Crete.*
 
-*Tone 8. Ode 5. Heirmos:*
+*Tone 8. Ode 5. Irmos:*
 Dispel the gloom of my soul, O Light-giver Christ God, having driven away the primordial darkness of the deep, and grant me the light of Thy commandments, O Word, that waking early I may glorify Thee.
 
 *Troparia:*
@@ -219,7 +219,7 @@ Let John cry aloud, declaring Thy incarnation with divine teachings: The Word wa
 === LEAF p98 ===
 *On Holy and Great Thursday*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 He Who covers His chambers with waters, Who sets the sand as a bound unto the sea, and Who upholds all things: Thee the sun sings, Thee the moon glorifies, unto Thee all creation brings a hymn, as unto the Creator of all unto ages of ages.
 
 *Troparia:*
@@ -245,7 +245,7 @@ O ineffable emptying! O unutterable counsel! Being Thyself Fire, Thou didst wash
 *Both now, Theotokion:*
 O strange report! God is the Son of a woman, and a seedless Childbearing, an unwedded Mother, and He that is born is God! O fearful report! O marvelous Conception! O incorrupt Birthgiving of the Virgin! truly are all things beyond the mind, and higher than understanding!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Blessed be the Lord God of Israel, Who hath raised up a horn of salvation for us in the house of His servant David; wherein the Dayspring from on high hath visited us, and hath guided our feet into the way of peace.
 
 *Troparion:*

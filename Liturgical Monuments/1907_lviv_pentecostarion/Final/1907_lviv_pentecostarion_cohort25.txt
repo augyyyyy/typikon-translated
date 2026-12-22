@@ -23,7 +23,7 @@ Thy Angel, O Lord, who proclaimed the Resurrection, struck terror into the guard
 
 *After the dismissal of the Liturgy, as the brethren go from the church unto the refectory, the deacon first carries the Artos, without the icon of the Resurrection of Christ; while the paraoecclesiarch and the brethren ring all the bells at that time.*
 
-*In the refectory, when the brethren sit down, the cellarer, having broken into pieces the bread that was elevated throughout all the Week instead of the Panagia, distributes it unto the brethren before their ordinary meal; and thus we consume it. First saying: "Christ is risen from the dead...", then: "Our Father...", and the customary blessing of the table. And sitting down, they eat. The reader begins the reading. At the table there is consolation for the brethren. And having risen from the table, we chant: "Christ is risen from the dead...", thrice; "Blessed is God Who shows mercy and feeds us..."; then: "Glory to Thee, O Lord, glory to Thee, O Holy One"; "Glory... Both now and for ever and unto ages of ages. Amen."; "Lord, have mercy", thrice; "Bless!" And the deacon, taking the ordinary bread that is elevated throughout the whole year, with three fingers, in both hands, makes the sign of the cross with it over the panagiarion, saying: "Instead of 'Great is the name of the Holy Trinity': Christ is risen!", once. And we answer: "Truly He is risen!" Then lifting the portion above the icon of the Mother of God, he says: "Most Holy Mother of God, help us!" And we say: "By her prayers, O Christ God, have mercy upon us!" And we say: "All generations call thee blessed..."; and the Heirmos of the Ninth Ode: "Shine, shine..."; with both of its troparia; and again: "Shine, shine..." Then the superior says—or if he is not present, the priest says: "Through the manifold supplications of the all-blessed Sovereign Lady..."; and we say: "By her prayers!" And the priest: "The Lord is merciful and gracious, He hath given food unto them that fear Him." And we say: "Christ is risen from the dead...", thrice; the Trisagion; after "Our Father...": Hypakoe: "Anticipating the morning..."; "Glory... Both now and for ever and unto ages of ages. Amen.": "Though Thou didst descend into the tomb..."; "Lord, have mercy", thrice; "Bless!" "Blessed is God Who shows mercy and feeds us from His rich gifts!" And we say: "Amen."*
+*In the refectory, when the brethren sit down, the cellarer, having broken into pieces the bread that was elevated throughout all the Week instead of the Panagia, distributes it unto the brethren before their ordinary meal; and thus we consume it. First saying: "Christ is risen from the dead...", then: "Our Father...", and the customary blessing of the table. And sitting down, they eat. The reader begins the reading. At the table there is consolation for the brethren. And having risen from the table, we chant: "Christ is risen from the dead...", thrice; "Blessed is God Who shows mercy and feeds us..."; then: "Glory to Thee, O Lord, glory to Thee, O Holy One"; "Glory... Both now and for ever and unto ages of ages. Amen."; "Lord, have mercy", thrice; "Bless!" And the deacon, taking the ordinary bread that is elevated throughout the whole year, with three fingers, in both hands, makes the sign of the cross with it over the panagiarion, saying: "Instead of 'Great is the name of the Holy Trinity': Christ is risen!", once. And we answer: "Truly He is risen!" Then lifting the portion above the icon of the Mother of God, he says: "Most Holy Mother of God, help us!" And we say: "By her prayers, O Christ God, have mercy upon us!" And we say: "All generations call thee blessed..."; and the Irmos of the Ninth Ode: "Shine, shine..."; with both of its troparia; and again: "Shine, shine..." Then the superior says—or if he is not present, the priest says: "Through the manifold supplications of the all-blessed Sovereign Lady..."; and we say: "By her prayers!" And the priest: "The Lord is merciful and gracious, He hath given food unto them that fear Him." And we say: "Christ is risen from the dead...", thrice; the Trisagion; after "Our Father...": Hypakoe: "Anticipating the morning..."; "Glory... Both now and for ever and unto ages of ages. Amen.": "Though Thou didst descend into the tomb..."; "Lord, have mercy", thrice; "Bless!" "Blessed is God Who shows mercy and feeds us from His rich gifts!" And we say: "Amen."*
 
 *And the customary mutual forgiveness.*
 
@@ -226,9 +226,9 @@ Jesus, having risen from the tomb, as He foretold, hath given unto us eternal li
 
 *Then: "O God, save Thy people..."; and straightway the Canon of the Feast, the composition of John the Monk.*
 
-*Tone 1. The Heirmos twice, and the troparia to 12. Katavasia: "The Day of Resurrection...", both choirs together.*[^449]
+*Tone 1. The Irmos twice, and the troparia to 12. Katavasia: "The Day of Resurrection...", both choirs together.*[^449]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Let us all, O ye peoples, sing a song of victory unto Him Who delivered Israel from the bitter bondage of Pharaoh, and led them dryshod through the depth of the sea: for He is glorified.
 
@@ -246,7 +246,7 @@ The queen of seasons, most manifestly bringing gifts unto the light-bearing day,
 
 Neither the gates of death, O Christ, nor the seals of the tomb, nor the bolts of the doors resisted Thee: but having risen, Thou didst stand before Thy friends, O Master, granting peace that surpasses all understanding.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Establish me, O Christ, upon the immovable rock of Thy commandments, and enlighten me with the light of Thy countenance: for there is none holy above Thee, O Lover of mankind.
 
@@ -268,7 +268,7 @@ As Thou camest into the midst of Thy disciples, O Savior, granting them peace: c
 
 *And the reading from the Theologian [Saint Gregory], whereof the beginning is: "It is an ancient law to honor renewals..."*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Great is the mystery of Thy dispensation, O Christ: for Habakkuk, beholding God, foresaw this from on high, and cried aloud unto Thee: Thou didst go forth for the salvation of Thy people, O Lover of mankind!
 
@@ -289,7 +289,7 @@ Having drawn wealth from the unstolen divine treasure, O Benefactor, from Thy Si
 
 Thy most blessed tongue is praised, O twin: for it first piously proclaims the Life-giver Jesus, both God and Lord, filled with grace from touching.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Rising early from the night, we hymn Thee, O Christ, co-unoriginate with the Father, and Savior of our souls: grant peace unto the world, O Lover of mankind!
 
@@ -305,7 +305,7 @@ O truly lauded and fearful undertaking of Thomas! For boldly he touched the Side
 
 Thou hast shown the disbelief of Thomas to be the begetter of faith for us: for in Thy wisdom Thou providest all things profitably, O Christ, as the Lover of mankind.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Thou didst save the Prophet from the sea monster, O Lover of mankind: lead me up also from the depth of transgressions, I pray Thee!
 
@@ -341,7 +341,7 @@ Now that which concerns Thomas came about thus: when Christ appeared late unto t
 
 Now Thomas is called the Twin: either because he was born with another, or because of his doubting concerning the Resurrection, or because by nature two fingers of his right hand were conjoined together—namely, the middle finger and that which is before it, called the forefinger—as one might say, because he was to doubt and to touch with them; and others say, which is more certain, that the name Thomas is interpreted "Twin". This was the second appearance of Christ; the third was at the Sea of Tiberias at the catching of the fish, when He also partook of food baked by divine fire, as He Himself knows, prefiguring the most certain Resurrection; then He appears at Emmaus; the fifth time in Galilee unto the Eleven, as they say; and He continued to appear until He ascended, working many and supernatural signs before the disciples after the Resurrection; which things, having shown them unto not many, the Evangelists omitted to write down all of them, since it was not possible for many men living in the world to hear them, being exceedingly supernatural. By the prayers of Thine Apostle Thomas, O Christ our God, have mercy upon us. Amen.[^451]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 When musical harmony summoned the people to worship the image, the youths of David, singing ancestrally from the songs of Zion, destroyed the tyrant's wicked decree, and changed the flame into dew, chanting the hymn: Blessed art Thou, O God of our fathers, Who art supremely exalted!
 

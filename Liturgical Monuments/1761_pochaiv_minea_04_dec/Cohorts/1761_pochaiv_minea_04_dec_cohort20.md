@@ -1,7 +1,7 @@
 === LEAF p191 ===
 ...the salvation of the world, thy childbearing beyond nature, O all-pure, honored one, which the memory of the Fathers sings today.
 
-*Another [Canon]. Heirmos:*
+*Another [Canon]. Irmos:*
 A rod from the root of Jesse, and a flower from it, O Christ, Thou hast budded forth from the Virgin; from the praised mountain, the overshadowing forest, Thou art come, incarnate of her that knew not man, O immaterial God: Glory to Thy power, O Lord!
 
 As a rod from the root of Jesse, O Virgin, thou hast budded forth, having blossomed with the unfading flower, the Creator of all, Who adorns the whole earth with flowers as God, while it cries aloud unto Him: Glory to Thy power, O Lord!
@@ -13,7 +13,7 @@ From the overshadowing mountain, the Virgin, Habakkuk foresaw Thee incarnate, O 
 
 *Katavasia: "A rod from the root..."*
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Foreseeing Thy theophany, O Christ, which mercifully came to pass toward us, Isaiah, having beheld the unwaning light, rising early out of the night, cried aloud: The dead shall rise, and they that are in the graves shall arise, and all earthborn shall rejoice!
 
 Shining brilliantly, visibly depicting joy, the angel appears in the tomb radiant with light, proclaiming the resurrection to the women; and leaving behind their weeping, they rejoiced, Christ being risen, from Whom also they received unending joy.
@@ -33,7 +33,7 @@ Daniel shut the mouths of the beasts in the den by the Spirit; and the Abrahamic
 *Theotokion:*
 Revealed by the Divine Spirit, Isaiah cried aloud of Thine impassible assumption of our nature, O Lord, keeping vigil by the law of grace: From the lineage of Abraham, and from the tribe of Judah according to the flesh, the Virgin comes bringing forth without seed.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Being the God of peace and Father of compassions, Thou hast sent us the Angel of Thy Great Counsel, Who grants peace; therefore, guided to the light of the knowledge of God, rising early out of the night, we hymn Thee, O Lover of mankind!
 
 Master by nature, fully among servants, the all-perfect Son of God, having willed out of compassion to be called also Son of Man, O all-bountiful One; therefore having voluntarily become impoverished in a cave, Thou art coming to be born, O all-blessed One.
@@ -45,7 +45,7 @@ The ewe-lamb is come to give birth to the Shepherd: make ready, O holy cave! Mak
 
 *Katavasia: "Being the God of peace..."*
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Beholding the sea of life surging with the tempest of temptations, fleeing to Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Greatly-merciful One!
 
 Thou hast wrought the slaying of death and the destruction of hades, O Good One, by Thy three-day burial; and having risen in God-befitting manner, Thou hast poured forth life unto those in the world, O good Jesus. *Twice.*
@@ -61,7 +61,7 @@ Faith now subdued creation unto the children by the gift of the Creator; for the
 *Theotokion:*
 From virginal loins thou hast given birth to Christ, O Mary, unwedded Mother, Whom the prophets beholding in the Spirit, the Fathers now dance beforehand for His nativity.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 The sea beast vomited forth Jonah from its belly like a newborn babe, even as it received him; and the Word having dwelt in the Virgin and taken flesh, came forth preserving her incorrupt; for suffering no corruption Himself, He kept her that bore Him unharmed.
 
 Being a new heaven, O Sovereign Lady, from thy womb as from a cloud, thou art coming to bring forth in the flesh in a cave Christ the Sun of glory: Who wills by His beams brightly to illumine all the fullness of the earth, out of boundless compassion.
@@ -88,7 +88,7 @@ Be glad, O Bethlehem! Ephrathah, prepare thyself! For behold, the ewe-lamb, carr
 *Ikos:*
 Beholding the radiance of thy childbearing shining forth, O Virgin, Abraham the friend of God, Isaac ever-memorable, Jacob, and the whole God-assembled choir of the saints rejoice; and creation was led to meet thee with joyful utterances. For thou hast appeared as the Mediatress of joy unto all, having conceived in thy womb Him Who of old was seen in Babylon, Who preserved unburnt the children unjustly cast into the furnace, and Who revealed thee beyond all understanding. Therefore they hymn Him Who is beheld in the arms of the Heifer, singing of the Virgin nursing.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 An ineffable wonder! He Who delivered the venerable children from the flame in the furnace is laid in the tomb a breathless corpse, for the salvation of us who sing: Blessed art Thou, O God our Deliverer!
 
 O strange wonder! The Lord Who sits upon the throne in the highest, the same endured death through the assumption of flesh; but He arose by the might of His Godhead, raising with Himself the dead of ages.
@@ -108,7 +108,7 @@ A strange wonder, recounted among the prophets, and unto the Fathers...
 === LEAF p195 ===
 ...revealed of old, the pure Virgin comes willing to give birth, for the salvation of us who sing: Blessed art Thou, O God our Deliverer!
 
-*Another. Heirmos:*
+*Another. Irmos:*
 The children brought up together in piety, disdaining the ungodly command, feared not the threat of fire, but standing in the midst of the flame, they sang: Blessed art Thou, O God of our Fathers!
 
 The divine vine, having ripened the incorrupt cluster, draws near to bring forth Him Who distills the wine of gladness and gives drink unto us who cry unto Him: Blessed art Thou, O God of our Fathers!
@@ -120,7 +120,7 @@ The Tongs which Isaiah the prophet foresaw of old comes bearing in her womb Chri
 
 *Katavasia: "The children brought up together in piety..."*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Be astonished and tremble, O heaven, and let the foundations of the earth be shaken! For behold, He that dwells in the highest is numbered among the dead, and is sheltered as a stranger in a small tomb! Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
 O Thine ineffable condescension for the sake of us humble ones, O Christ! For behold, having tasted death, being immortal God, Thou wast laid in the tomb as man; but Thou didst arise, O Word, raising Adam with Thyself, who supremely exalts Thee unto all ages!
@@ -140,7 +140,7 @@ Daniel the prophet was given to the lions for food by an unjust judgment; but he
 *Theotokion:*
 Whom the prophetic voices faithfully foretold, Jesus Emmanuel, coming in human form: the Son and co-beginnerless Word of God the Father, the Virgin Mary bears without knowing man from the Holy Spirit, in the city of Bethlehem.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 The dew-bearing furnace prefigured the image of a wonder surpassing nature; for it burnt not the youths whom it received, even as the fire of the Godhead burnt not the Virgin's womb into which It entered; therefore in hymns let us sing: Let all creation bless the Lord, and supremely exalt Him unto all ages!
 
 Glory to God in the highest, let us cry aloud with the angels in gladness: the Savior is born, the Master comes! Whom the star shows forth, and the Magi hasten to behold Him in the manger: Let all creation bless the Lord, and supremely exalt Him unto all ages!
@@ -152,7 +152,7 @@ As a newborn Infant I carry Thee, O Word without beginning, yet experience of ma
 
 *Katavasia: "The dew-bearing furnace prefigured the image..."*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Lament Me not, O Mother, beholding in the tomb the Son Whom thou didst conceive in thy womb without seed; for I shall arise and be glorified, and as God I shall endlessly exalt in glory those who magnify thee with faith and love.
 
 Why dost thou weep, O creation, beholding upon the Cross and in the tomb the Giver of life as an earthly mortal? For He Who brightly renews thee shall arise, casting down hades by His three-day resurrection, and raising the dead with Himself...
@@ -172,7 +172,7 @@ Coming together with Abraham, the most holy children, and Daniel the marvelous p
 *Theotokion:*
 All creation rejoices at thy childbearing, O Virgin; for Bethlehem opened Eden unto us; and behold, all enjoying the Tree of Life, faithfully cry aloud with fervor: Fulfill our prayers, O Sovereign Lady!
 
-*Another. Heirmos:*
+*Another. Irmos:*
 A strange and most glorious mystery do I behold: the cave is heaven, the Virgin the cherubic throne, the manger the place wherein the uncontainable Christ God lay: Whom hymning, we magnify.
 
 Strange, fearful, and most glorious mysteries! The Lord of glory came upon the earth, and being impoverished, entered a cave in the flesh: seeking to recall Adam, and to deliver Eve from sorrows.

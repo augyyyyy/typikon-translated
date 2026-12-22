@@ -113,7 +113,7 @@ Today the Angels are struck with awe, beholding Thee, the incarnate God, conceal
 
 *CANON* TONE 2*
 
-*Ode 1. Heirmos: Come, ye people, let us sing a song unto Christ:*  
+*Ode 1. Irmos: Come, ye people, let us sing a song unto Christ:*  
 
 *Refrain after each Troparion:* Glory to Thy Flesh and Blood, O Christ!  
 
@@ -129,9 +129,9 @@ Defiled by unseemly deeds, wretched that I am, I am unworthy of partaking of Thy
 *Both now... Theotokion:*  
 O good earth, blessed Bride, who didst cause to spring up the unplowed and saving ear of wheat for the world:[^13] make me worthy, as I eat of it, to be saved.  
 
-*Katavasia. Heirmos: I shall open my mouth...*  
+*Katavasia. Irmos: I shall open my mouth...*  
 
-*Ode 3. Heirmos: Establish me upon the rock of the faith, Thou hast enlarged...*  
+*Ode 3. Irmos: Establish me upon the rock of the faith, Thou hast enlarged...*  
 
 *Troparion 1:*  
 Grant me tearful drops, O Christ, that cleanse the defilement of my heart; that cleansed with a good conscience, I may approach with faith and fear, O Master, unto the communion of Thy gifts.  
@@ -155,7 +155,7 @@ Even as Thou, O Master, didst eat the lamb with Thy Disciples according to the c
 *Glory... Both now... Theotokion:*  
 O Virgin Theotokos, Mother of the Lamb and Shepherd, implore the Son whom thou hast borne, that He may save and enlighten our souls.  
 
-*Ode 4. Heirmos: Thou didst come forth from the Virgin:*  
+*Ode 4. Irmos: Thou didst come forth from the Virgin:*  
 
 *Troparion 1:*  
 Having become incarnate for our sake, O most merciful One, Thou didst will to be slain as a sheep for the sins of men; therefore I pray Thee, cleanse also my transgressions.  
@@ -171,7 +171,7 @@ Make Thy compassionate Son merciful also unto me, O Lady, and preserve me thy se
 
 *Katavasia: Seated in glory...*  
 
-*Ode 5. Heirmos: Light in darkness:*  
+*Ode 5. Irmos: Light in darkness:*  
 
 *Troparion 1:*  
 As Thou hast said, O Christ, so let it be unto Thy humble servant, and abide in me as Thou hast promised; for behold, I eat Thy divine Body and drink Thy Blood.  
@@ -187,7 +187,7 @@ O Mother of God, honorable dwelling-place of sweet fragrance, by thy prayers mak
 
 *Katavasia: All things were amazed...*  
 
-*Ode 6. Heirmos: In the deep of sins:*  
+*Ode 6. Irmos: In the deep of sins:*  
 
 *Troparion 1:*  
 Sanctify, O Savior, my mind, soul, heart, and body; and make me worthy, O Master, to approach uncondemned unto Thy dread Mysteries.  
@@ -209,7 +209,7 @@ Behold, Christ lies before us, giving drink unto all; come, let us fall down and
 *Ikos:*  
 Falling down with fear at the mystical table, O ye faithful, let us receive with pure souls Christ the true God, looking for salvation; having washed the feet of our conscience, let us enjoy eternal life through the prayers of the Mother of God.  
 
-*Ode 7. Heirmos: The golden image:*  
+*Ode 7. Irmos: The golden image:*  
 
 *Troparion 1:*  
 May the communion of Thine immortal Mysteries, O Christ, be unto me, I pray Thee, a fountain of good things, light, life, and dispassion, mediating unto the advancement and increase of divine virtue, O Thou Who alone art good, that I may glorify Thee.  
@@ -225,7 +225,7 @@ O Mother of God, who beyond understanding didst bear Christ the Savior, full of 
 
 *Katavasia: The Children of God did not worship the creature...*  
 
-*Ode 8. Heirmos: Heedless of the golden image:*  
+*Ode 8. Irmos: Heedless of the golden image:*  
 
 *Troparion 1:*  
 Make me also, O God my Savior, to be a partaker of Thy heavenly, dread, and holy Mysteries, and of Thy divine and mystical supper, O Christ.  
@@ -241,13 +241,13 @@ The divine Bread of life was truly baked within thy womb, O Mother of God, prese
 
 *Katavasia: The godly children in the furnace...*  
 
-*Ode 9. Before the Heirmos, Refrain:*[^15]  
+*Ode 9. Before the Irmos, Refrain:*[^15]  
 Magnify, O my soul, the Lord, Who in a Mystery has given His Flesh for food.  
 
 *Another Refrain:*  
 Magnify, O my soul, Christ our God, Who has given His Flesh for the salvation of men.  
 
-*Heirmos: God is desire...*  
+*Irmos: God is desire...*  
 
 *Troparion 1:*  
 Christ is seen and slain in a marvelous manner, Who was of old; having once offered Himself for our sake as a sacrifice unto His Father, He is ever slain, sanctifying them that partake.  
@@ -328,7 +328,7 @@ Brethren: I have received of the Lord that which also I delivered unto you, that
 *The Reading from the Holy Gospel according to John (pericope 23 / John 6:48–54):*[^17]  
 The Lord said unto the Jews who came unto Him: "I am that bread of life. Your fathers did eat manna in the wilderness, and are dead. This is the bread which comes down from heaven, that a man may eat thereof, and not die. I am the living bread which came down from heaven: if any man eat of this bread, he shall live forever: and the bread that I will give is My flesh, which I will give for the life of the world." The Jews therefore strove among themselves, saying: "How can this man give us His flesh to eat?" Then Jesus said unto them: "Amen, amen, I say unto you: Except ye eat the flesh of the Son of man, and drink His blood, ye have no life in you. He that eats My flesh, and drinks My blood, has eternal life; and I will raise him up at the last day."  
 
-*Instead of "It is truly meet", we sing with the Refrain the Heirmos: "God is desire..."*  
+*Instead of "It is truly meet", we sing with the Refrain the Irmos: "God is desire..."*  
 
 *Communion Verse:*  
 He that eats My Flesh and drinks My Blood abides in Me, and I in him.  
@@ -517,7 +517,7 @@ Lift up thine eyes, O Adam, and rejoice leaping for joy; for behold, the Manna t
 [^12]: The Festal Polyeleos Megalynarion for the Feast of the Most Holy Eucharist, composed specifically for the Ruthenian festal anthologia following the Synod of Zamość.
 [^13]: Church Slavonic: *Класъ вз̾расти́вшаѧ не ѡ҆ра́нный* ('who didst grow the unplowed ear of corn/wheat'), a classic Byzantine patristic and hymnographic epithet of the Theotokos as the untilled soil producing the Eucharistic Wheat (Christ).
 [^14]: Church Slavonic: *ꙋ҆мный Би́серъ* ('the spiritual/noetic Pearl'), patristic Eucharistic terminology designating the consecrated particle of the Holy Body.
-[^15]: The Slavonic text provides two alternative Refrains (*Припѣвы*) to be sung before the Heirmos and Troparia of Ode 9 of the Festal Canon of the Eucharist.
+[^15]: The Slavonic text provides two alternative Refrains (*Припѣвы*) to be sung before the Irmos and Troparia of Ode 9 of the Festal Canon of the Eucharist.
 [^16]: 1 Corinthians 11:23–32, the standard Pauline lection for Holy Thursday and the Feast of Corpus Christi, expounding the institution of the Holy Eucharist and the requirement of reverent self-examination before receiving the Holy Mysteries.
 [^17]: John 6:48–54, the Eucharistic discourse of the Lord from the Capernaum synagogue lectionary cycle, appointed for the Liturgy of the Feast of Corpus Christi.
 [^18]: In Genesis 27:28–39, Isaac blesses Jacob with "the dew of heaven, and the fatness of the earth, and plenty of corn and wine," and laments unto Esau that he has sustained Jacob with corn and wine. The Ruthenian hymnographer typologically interprets this blessing as prefiguring the Holy Eucharist.

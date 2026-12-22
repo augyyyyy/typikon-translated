@@ -3,7 +3,7 @@
 
 *Theotokion:* Having been delivered from the ancestral curse through thee, O pure Mother of God, blessed Sovereign Lady, we bless, O all-glorified Virgin, thy most holy childbearing, O all-pure one.
 
-*Ode 9. Heirmos:* Eve indeed through the disease of disobedience brought in the curse; but thou, O Virgin Birthgiver of God, by the budding of the fruit of thy womb, hast blossomed forth blessing unto the world; therefore we all magnify thee.
+*Ode 9. Irmos:* Eve indeed through the disease of disobedience brought in the curse; but thou, O Virgin Birthgiver of God, by the budding of the fruit of thy womb, hast blossomed forth blessing unto the world; therefore we all magnify thee.
 
 *Troparion:* Desiring to behold the ineffable glory of Christ, O hierarch, thou didst strive to mortify the soul-corrupting passions, to make thy heart a dwelling-place of higher and better wisdom; therefore in faith we call thee blessed.
 
@@ -32,7 +32,7 @@
 
 *Canon, whose acrostic is:*
 *The golden-radiant flower of the martyrs do I honor. By Lord Joseph.*
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 
 Having traversed the Red Sea's deep with dry feet, ancient Israel of old, by the crosswise stretched hands of Moses, conquered Amalek's power in the wilderness.
 
@@ -44,7 +44,7 @@ Having traversed the Red Sea's deep with dry feet, ancient Israel of old, by the
 
 *Theotokion:* Inaccessible by divine nature, He appeared accessible unto me, having taken flesh from thee, O Virgin; Whom Daria desiring, patiently suffered, and was led unto Him as a bride.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 === LEAF p113 ===
 Thy Church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, and my refuge and my firm support.
@@ -65,7 +65,7 @@ Thou didst desire the most beautiful beauty, and didst surpass visible beauties;
 
 *Stavrotheotokion:* An ignominious death by crucifixion didst Thou willingly endure, O compassionate One; and she who bore Thee, O Christ, was wounded beholding Thee. Through her supplications, for the compassion of Thy mercy, O only all-good Lord and Lover of mankind, have compassion and save the world, O Thou Who takest away the sins of the world.
 
-*Ode 4. Heirmos:* Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her order, worthily crying aloud: Glory to Thy power, O Lord.
+*Ode 4. Irmos:* Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the Church stood in her order, worthily crying aloud: Glory to Thy power, O Lord.
 
 *Troparion:* The flashing beams of the Spirit, entering thy pure heart, made thee wholly radiant, O martyr, as thou didst fervently cry: Glory to Thy power, O Lord.
 
@@ -80,7 +80,7 @@ Thou didst desire the most beautiful beauty, and didst surpass visible beauties;
 
 *Theotokion:* Having preserved thee as a Virgin after childbearing even as before childbearing, O all-pure one, the Incomprehensible One was incarnate of thee, bringing the martyr Daria unto Himself as a bride.
 
-*Ode 5. Heirmos:* Thou, my Lord, hast come into the world as light, a holy light turning from gloomy ignorance those who hymn Thee in faith.
+*Ode 5. Irmos:* Thou, my Lord, hast come into the world as light, a holy light turning from gloomy ignorance those who hymn Thee in faith.
 
 *Troparion:* Having thy mind cleansed from material things, O blessed one, thou didst destroy the malice of the enemy, O passion-bearer.
 
@@ -90,7 +90,7 @@ Thou didst desire the most beautiful beauty, and didst surpass visible beauties;
 
 *Theotokion:* Who can tell thy mystery, O all-pure one? For beyond mind and word thou didst bear God the Word, two-fold in nature.
 
-*Ode 6. Heirmos:* I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side.
+*Ode 6. Irmos:* I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side.
 
 *Troparion:* As thou didst hymn the Master of all, O ever-memorable one, light from heaven surrounded thee on all sides and illumined thee when shut up in the dark dungeon, O Chrysanthus.
 
@@ -100,7 +100,7 @@ Thou didst desire the most beautiful beauty, and didst surpass visible beauties;
 
 *Theotokion:* As a young child, the Virgin bore Thee, the pre-eternal Word, Whom maidens desiring, were led as brides after Thee through her, O King of all.
 
-*Ode 7. Heirmos:* In the Persian furnace, the Abrahamic children, burned with love of piety rather than with flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord.
+*Ode 7. Irmos:* In the Persian furnace, the Abrahamic children, burned with love of piety rather than with flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord.
 
 *Troparion:* A golden-appearing flower of the martyrs wast thou, and an assembly...[^289]
 
@@ -113,7 +113,7 @@ Thou didst desire the most beautiful beauty, and didst surpass visible beauties;
 
 *Theotokion:* By divine essence the Son is uncircumscribed, but in thy womb, O Virgin, He became circumscribed in flesh for our sake; blessed art Thou among women, O all-immaculate Sovereign Lady.
 
-*Ode 8. Heirmos:* Daniel, stretching out his hands, stopped the mouths of the lions in the pit; and the youths, lovers of piety, girt with virtue, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord!
+*Ode 8. Irmos:* Daniel, stretching out his hands, stopped the mouths of the lions in the pit; and the youths, lovers of piety, girt with virtue, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord!
 
 *Troparion:* With a firm mind, O blessed one, opposing the vainly-wise, thou didst endure bodily tearings; and being burned with torches, thou didst remain unconsumed, singing with the youths, O Chrysanthus: Bless the Lord, all ye works of the Lord!
 
@@ -125,7 +125,7 @@ Thou didst desire the most beautiful beauty, and didst surpass visible beauties;
 
 *Theotokion:* Like a rose in the midst of worldly thorns, O most pure one, God found thee unspotted, and made His abode in thy pure womb, and filled the world with mystical fragrance, as it cries: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:* A cornerstone was cut out without hands from thee, the unhewn mountain, O Virgin, even Christ, Who hath joined together the separated natures; therefore rejoicing, we magnify thee, O Birthgiver of God.
+*Ode 9. Irmos:* A cornerstone was cut out without hands from thee, the unhewn mountain, O Virgin, even Christ, Who hath joined together the separated natures; therefore rejoicing, we magnify thee, O Birthgiver of God.
 
 *Troparion:* O sacred...[^291]
 
@@ -159,7 +159,7 @@ Thou didst desire the most beautiful beauty, and didst surpass visible beauties;
 
 *Canon, whose acrostic is:*
 *In hymns I glorify the single-minded martyrs. The work of Lord Stephen of St. Sabbas.*
-*Tone 8. Ode 1. Heirmos:*
+*Tone 8. Ode 1. Irmos:*
 
 A hymn let us send up, O ye people, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying aloud: We sing unto Thee, the only Master!
 
@@ -173,7 +173,7 @@ A hymn let us send up, O ye people, unto our marvelous God, Who freed Israel fro
 
 *Theotokion:* Thou wast shown to be the spiritual ladder which Jacob, the chosen of God, beheld, through which by an ineffable word the Bodiless One came forth, having become flesh without change, beyond word, from thee, O Birthgiver of God.
 
-*Ode 3. Heirmos:* O Lord, Creator of the vault of heaven and Builder of the Church, do Thou establish me in Thy love, O summit of desires, firm support of the faithful, O only Lover of mankind.
+*Ode 3. Irmos:* O Lord, Creator of the vault of heaven and Builder of the Church, do Thou establish me in Thy love, O summit of desires, firm support of the faithful, O only Lover of mankind.
 
 *Troparion:* Having consecrated your whole life, O martyrs, blamelessly in truth unto all-seeing God, ye offered yourselves as divine holocausts...[^294]
 
@@ -194,7 +194,7 @@ By self-control having mortified the fiery appearances and motions of passions, 
 
 *Stavrotheotokion:* Ever protected, O Virgin, by the Cross of thy Son and God, we conquer demonic assaults and wiles, truly hymning thee as the true Birthgiver of God; and in love all generations call thee blessed, O all-pure one, even as thou didst foretell; therefore grant remission of our transgressions through thy prayers.
 
-*Ode 4. Heirmos:* Thou didst mount upon horses, even Thine apostles, O Lord, and didst take their reins into Thy hands; and Thy riding became salvation unto those who sing in faith: Glory to Thy power, O Lord!
+*Ode 4. Irmos:* Thou didst mount upon horses, even Thine apostles, O Lord, and didst take their reins into Thy hands; and Thy riding became salvation unto those who sing in faith: Glory to Thy power, O Lord!
 
 *Troparion:* Beholding the invincible martyrs pining away in the waterless wilderness, yet adorned with various virtues, the enemy was fiercely inflamed, covered with envy, and prepared himself for battle.
 
@@ -211,7 +211,7 @@ By self-control having mortified the fiery appearances and motions of passions, 
 
 *Theotokion:* Mother of God, thou art the adornment of the apostles, the firm support of the holy martyrs, and the boast and salvation of the venerable, who faithfully and sweetly sing: Glory to Thy power!
 
-*Ode 5. Heirmos:* Why hast Thou cast me away from Thy face, O Light never-setting, and an alien darkness hath covered me, the wretched one? But turn me back, and unto the light of Thy commandments direct my paths, I pray.
+*Ode 5. Irmos:* Why hast Thou cast me away from Thy face, O Light never-setting, and an alien darkness hath covered me, the wretched one? But turn me back, and unto the light of Thy commandments direct my paths, I pray.
 
 *Troparion:* Having learned the bond of perfection, love, O Savior, and being instructed by Thee, the venerable ones laid down their souls for their friends, imitating Thy voluntary passions that surpass the comprehension of men.
 
@@ -221,7 +221,7 @@ By self-control having mortified the fiery appearances and motions of passions, 
 
 *Theotokion:* Having acquired maternal boldness toward thy Son, O all-pure one, do not despise, we pray, the kindred care for us; for we Christians put thee forward alone unto the Master as a merciful propitiation.
 
-*Ode 6. Heirmos:* Unto the Lord Who is able to save me, out of the deep of sins I cried, and from corruption He brought up my life, for He is the Lover of mankind.
+*Ode 6. Irmos:* Unto the Lord Who is able to save me, out of the deep of sins I cried, and from corruption He brought up my life, for He is the Lover of mankind.
 
 *Troparion:* Of the threats...[^297]
 
@@ -238,7 +238,7 @@ By self-control having mortified the fiery appearances and motions of passions, 
 
 Despising the enjoyment of earthly and corruptible things, O most blessed ones, ye manifestly chose the wilderness life, and hated the fair things of the world and temporary food; whence ye were accounted worthy of the kingdom of heaven, rejoicing with the choirs of martyrs and fasters; therefore honoring your memory, we diligently cry aloud unto you: Deliver us from perils, O fathers!
 
-*Ode 7. Heirmos:* Having quenched the all-destructive power of the Chaldean furnace by the figure of the angel who descended, the youths cried unto the Creator: Blessed art Thou and praised, O God of our fathers!
+*Ode 7. Irmos:* Having quenched the all-destructive power of the Chaldean furnace by the figure of the angel who descended, the youths cried unto the Creator: Blessed art Thou and praised, O God of our fathers!
 
 *Troparion:* The battles of the opposing hosts, visible and invisible, grew faint together, beholding the martyrs in wounds faithfully hymning: Blessed art Thou and praised, O God of our fathers!
 

@@ -24,7 +24,7 @@
 [^20]: St. Hyacinth of Caesarea in Cappadocia (d. 108 AD), a nineteen-year-old royal chamberlain (cubicularius) under Emperor Trajan, starved to death in prison after refusing to eat meat sacrificed to idols.
 [^21]: The Greek name Hyakinthos (Ὑάκινθος) denotes both the flowering hyacinth and the precious gemstone (jacinth/sapphire, Rev. 21:20); the hymnographer plays on this lapidary imagery throughout the canon.
 [^22]: The Church Slavonic acrostic reads: Тѧ̀ свѣ́тлый мꙋ́чениче хвалю̀ ка́мень ("Thee, radiant martyr, as a stone I praise"). In the Greek Menaion, the acrostic by Theophanes compares him to a sapphire (σάπφειρον), rendered in Slavonic by ка́мень ("stone").
-[^23]: St. Andrew of Crete (c. 660–740 AD), Archbishop of Gortyna in Crete, born in Damascus and tonsured at the monastery of the Holy Sepulchre / Great Laura of St. Sabbas in Jerusalem (hence "the Hierosolymite"), renowned as the author of the Great Canon of Repentance and numerous festal triodia, heirmoi, and stichera.
+[^23]: St. Andrew of Crete (c. 660–740 AD), Archbishop of Gortyna in Crete, born in Damascus and tonsured at the monastery of the Holy Sepulchre / Great Laura of St. Sabbas in Jerusalem (hence "the Hierosolymite"), renowned as the author of the Great Canon of Repentance and numerous festal triodia, irmoi, and stichera.
 [^24]: St. Martha of Antioch (d. 551 AD), the mother of St. Symeon Stylites the Younger of the Wonderful Mountain (feast day May 24).
 [^25]: An allusion to the Great Canon of Repentance (*Вели́кїй Покая́нный Канѡ́нъ*), authored by St. Andrew of Crete.
 
@@ -81,13 +81,13 @@
 [^75]: Ps. 115:6 LXX (Ps. 116:15).
 [^76]: Ps. 115:3 LXX (Ps. 116:12).
 [^77]: Matt. 11:27–30 (liturgical Gospel pericope 43).
-[^78]: Exod. 14:21–31; the first Heirmos of the Paraklesis Canon to the Most Holy Theotokos.
+[^78]: Exod. 14:21–31; the first Irmos of the Paraklesis Canon to the Most Holy Theotokos.
 [^79]: Exod. 14:16–28; 15:1–21.
 [^80]: The name Athanasios signifies "immortal" (ἀ- privative + θάνατος, death).
 [^81]: The Church Slavonic idiom ѿ мѧ́гкихъ ногте́й literally renders Greek ἐξ ἁπαλῶν ὀνύχων ("from tender fingernails", i.e. from infancy/early childhood).
 [^82]: Dan. 7:9, 13, 22.
 [^83]: The festive Katavasia of the Mother of God (Tone 4): "I shall open my mouth, and it shall be filled with the Spirit..."
-[^84]: Heirmos of the Small Paraklesis Canon to the Theotokos (Tone 8).
+[^84]: Irmos of the Small Paraklesis Canon to the Theotokos (Tone 8).
 [^85]: Ps. 135:5–6 LXX; 1 Sam. 2:2 LXX.
 [^86]: Constantinople (the Byzantine imperial capital), where St. Athanasius was sent as a youth to study rhetoric and philosophy.
 [^87]: Hab. 3:2 LXX.
@@ -97,21 +97,21 @@
 [^91]: Isa. 26:9, 12 LXX.
 [^92]: Cf. Phil. 4:7.
 [^93]: Ps. 87:15 LXX (Ps. 88:14); Isa. 26:9 LXX.
-[^94]: Jonah 2:1–10; Ps. 87:3 LXX (Ps. 88:3); the Heirmos of Ode 6 of the Small Paraklesis Canon to the Theotokos.
+[^94]: Jonah 2:1–10; Ps. 87:3 LXX (Ps. 88:3); the Irmos of Ode 6 of the Small Paraklesis Canon to the Theotokos.
 
-[^95]: Ps. 129:1–2 LXX (Ps. 130:1–2); Jonah 2:2–3; the Heirmos of Ode 6 of the second canon.
+[^95]: Ps. 129:1–2 LXX (Ps. 130:1–2); Jonah 2:2–3; the Irmos of Ode 6 of the second canon.
 [^96]: Cf. Gal. 6:14; Col. 3:5.
 [^97]: Refers to St. Athanasius constructing the Great Lavra on Mount Athos, likened to Moses constructing the Tabernacle (Exod. 25–40).
-[^98]: Dan. 3:19–24; Song of the Three Holy Children 1–34; the Heirmos of Ode 7 of the first canon.
-[^99]: Dan. 3:46–50; the Heirmos of Ode 7 of the second canon.
-[^100]: Dan. 3:52–90; the Heirmos of Ode 8 of the first canon.
-[^101]: Dan. 3:19–20; the Heirmos of Ode 8 of the second canon.
+[^98]: Dan. 3:19–24; Song of the Three Holy Children 1–34; the Irmos of Ode 7 of the first canon.
+[^99]: Dan. 3:46–50; the Irmos of Ode 7 of the second canon.
+[^100]: Dan. 3:52–90; the Irmos of Ode 8 of the first canon.
+[^101]: Dan. 3:19–20; the Irmos of Ode 8 of the second canon.
 [^102]: Cf. Eph. 6:12 ("against principalities, against powers, against the rulers of the darkness of this world").
 [^103]: Cf. 3 Kgdms. 18 (1 Kings 18).
 [^104]: Luke 1:28 (the Archangel Gabriel's salutation).
-[^105]: Luke 1:48; the Heirmos of Ode 9 of the first canon.
+[^105]: Luke 1:48; the Irmos of Ode 9 of the first canon.
 [^106]: Isa. 25:8; Rev. 7:17; 21:4.
-[^107]: Luke 1:48–49; 3 Kgdms. 8:27 (1 Kings 8:27); the Heirmos of Ode 9 of the second canon.
+[^107]: Luke 1:48–49; 3 Kgdms. 8:27 (1 Kings 8:27); the Irmos of Ode 9 of the second canon.
 [^108]: Ps. 115:6 LXX (Ps. 116:15).
 [^109]: In the Life of St. Athanasius of Athos, when his body was being prepared for burial after the collapse of the church dome, miraculous fragrant blood flowed from a wound in his foot, healing many from sicknesses.
 [^110]: Cf. Heb. 12:4.
@@ -125,19 +125,19 @@
 [^118]: Ps. 111:6 LXX (Ps. 112:6).
 [^119]: St. Sisoes the Great (d. ca. 429 AD), ascetic of Scetis and the Nitrian desert, disciple of St. Anthony the Great.
 [^120]: In the Apophthegmata Patrum (Sayings of the Desert Fathers) and the Synaxarion for July 6, at the death of Abba Sisoes, his face shone like the sun, and he beheld the choirs of angels, the prophets, the apostles, and Christ Himself coming to receive his soul.
-[^121]: Exod. 15:1–19; the Heirmos of Ode 1 of the Canon to St. Sisoes.
-[^122]: 1 Sam. 2:2 LXX; the Heirmos of Ode 3 of the Canon to St. Sisoes.
+[^121]: Exod. 15:1–19; the Irmos of Ode 1 of the Canon to St. Sisoes.
+[^122]: 1 Sam. 2:2 LXX; the Irmos of Ode 3 of the Canon to St. Sisoes.
 [^123]: In the Life of St. Sisoes the Great, an account is recorded where a father bringing his dead son to the saint had the boy restored to life through the saint's prayer.
-[^124]: Hab. 3:2 LXX; the Heirmos of Ode 4 of the Canon to St. Sisoes.
+[^124]: Hab. 3:2 LXX; the Irmos of Ode 4 of the Canon to St. Sisoes.
 [^125]: Ps. 54:8–9 LXX (Ps. 55:7–8: "Lo, I fled afar off, and lodged in the wilderness; I waited for Him that saves me from faint-heartedness and tempest").
 [^126]: Hab. 3:3 LXX; Dan. 2:34, 45.
-[^127]: Isa. 26:9, 13 LXX; the Heirmos of Ode 5 of the Canon to St. Sisoes.
+[^127]: Isa. 26:9, 13 LXX; the Irmos of Ode 5 of the Canon to St. Sisoes.
 [^128]: Rom. 8:11–13.
-[^129]: Jonah 2:1–10; Ps. 87:3 LXX (Ps. 88:3); the Heirmos of Ode 6 of the Canon to St. Sisoes.
+[^129]: Jonah 2:1–10; Ps. 87:3 LXX (Ps. 88:3); the Irmos of Ode 6 of the Canon to St. Sisoes.
 [^130]: Ps. 90:13 LXX (Ps. 91:13); Luke 10:19.
-[^131]: Dan. 3:49–50; the Heirmos of Ode 7 of the Canon to St. Sisoes.
-[^132]: Dan. 3:19–20; the Heirmos of Ode 8 of the Canon to St. Sisoes.
-[^133]: Luke 1:48–49; the Heirmos of Ode 9 of the Canon to St. Sisoes.
+[^131]: Dan. 3:49–50; the Irmos of Ode 7 of the Canon to St. Sisoes.
+[^132]: Dan. 3:19–20; the Irmos of Ode 8 of the Canon to St. Sisoes.
+[^133]: Luke 1:48–49; the Irmos of Ode 9 of the Canon to St. Sisoes.
 [^134]: In the Life of St. Sisoes, as he was dying, he said: "Behold, the choir of apostles is coming; and behold, the prophets are coming." Then his face shone like the sun, and he said: "Behold, the Lord is coming, saying: Bring Me the vessel of the wilderness." And he gave up his spirit.
 [^135]: Cf. Job 1:1, 8.
 [^136]: St. Thomas of Mount Maleon (10th century) and St. Acacius of Sinai (6th century, commemorated in Step 4 of the Ladder of Divine Ascent by St. John Climacus).
@@ -145,43 +145,43 @@
 [^138]: According to the Life of St. Thomas of Maleon, an angel in the appearance of a pillar of fire guided the saint by night to his hermitage on Mount Maleon.
 [^139]: St. Acacius of Sinai, recorded in John Climacus' Ladder (Step 4:110). Five days after his death, his harsh elder and a neighboring great elder visited the tomb; the great elder called out: "Brother Acacius, art thou dead?" From the tomb, the obedient Acacius replied: "How is it possible, father, for an obedient man to die?"
 
-[^140]: Exod. 14:21–22, 15:1. Heirmos of Ode 1, Tone 2.
+[^140]: Exod. 14:21–22, 15:1. Irmos of Ode 1, Tone 2.
 [^141]: An allusion to the historical life of Saint Thomas of Maleon prior to his monastic tonsure, when he served as a military commander defending Byzantine territories against barbarian incursions.
-[^142]: Exod. 14:21–29; 17:11–12. Heirmos of Ode 1, Tone 4.
+[^142]: Exod. 14:21–29; 17:11–12. Irmos of Ode 1, Tone 4.
 [^143]: Phil. 2:8.
 [^144]: Saint Acacius of Sinai (the Ladder) was an ascetic novice praised in Step 4 of Saint John Climacus' *Ladder of Divine Ascent* for his unwavering endurance of abuse and beatings under an elderly monk.
 [^145]: Isa. 12:2; 7:14.
-[^146]: Heirmos of Ode 3, Tone 2.
+[^146]: Irmos of Ode 3, Tone 2.
 [^147]: According to the hagiographical tradition of Saint Thomas of Maleon, the Prophet Elijah appeared and miraculously broke his bonds or directed his path to ascetic solitude.
 [^148]: Exod. 13:21. The Life of Saint Thomas records that a pillar of fire miraculously led him to his hermitage on Mount Maleon.
-[^149]: 1 Kg. (1 Sam.) 2:1–2; Hab. 3:18. Heirmos of Ode 3, Tone 4.
+[^149]: 1 Kg. (1 Sam.) 2:1–2; Hab. 3:18. Irmos of Ode 3, Tone 4.
 [^150]: An allusion to Step 4 of *The Ladder of Divine Ascent*, wherein Saint John Climacus narrates that five days after Acacius' death, his harsh elder was confronted at the tomb, and Acacius spoke from the grave: "How can an obedient man die?"
 [^151]: Lk. 1:48.
-[^152]: Hab. 3:2. Heirmos of Ode 4, Tone 2.
-[^153]: Hab. 3:11. Heirmos of Ode 4, Tone 4.
+[^152]: Hab. 3:2. Irmos of Ode 4, Tone 2.
+[^153]: Hab. 3:11. Irmos of Ode 4, Tone 4.
 [^154]: 2 Tim. 4:8.
-[^155]: Isa. 26:9, 13. Heirmos of Ode 5, Tone 2.
+[^155]: Isa. 26:9, 13. Irmos of Ode 5, Tone 2.
 [^156]: 3 Kg. (1 Kgs.) 17:1. According to the Life of Saint Thomas, the Prophet Elijah appeared to him by night and guided him into the wilderness.
 [^157]: 3 Kg. (1 Kgs.) 18:19–46. The ascetic settlement of Saint Thomas on Mount Maleon in the Peloponnese is compared to the dwelling of Elijah on Mount Carmel.
 [^158]: Mt. 7:13–14; Gen. 2:9.
-[^159]: Jn. 12:46. Heirmos of Ode 5, Tone 4.
+[^159]: Jn. 12:46. Irmos of Ode 5, Tone 4.
 [^160]: 2 Tim. 4:7.
-[^161]: Jon. 2:2–7; Ps. 129:1. Heirmos of Ode 6, Tone 2.
+[^161]: Jon. 2:2–7; Ps. 129:1. Irmos of Ode 6, Tone 2.
 [^162]: A reference to the miracle recorded in the Life of Saint Thomas of Maleon, wherein water miraculously gushed forth from the dry rock on the mountain through his prayers.
 [^163]: Gen. 12:1.
-[^164]: Jon. 2:9; Jn. 19:34. Heirmos of Ode 6, Tone 4.
+[^164]: Jon. 2:9; Jn. 19:34. Irmos of Ode 6, Tone 4.
 [^165]: Step 4 of Saint John Climacus' *Ladder of Divine Ascent*.
 [^166]: Saint Acacius' Greek name (*Akakios*) literally signifies "guileless, innocent, without malice" (*a-* without, *kakia* malice).
-[^167]: Dan. 3:1–18, 52. Heirmos of Ode 7, Tone 2.
-[^168]: Dan. 3:53. Heirmos of Ode 7, Tone 4.
+[^167]: Dan. 3:1–18, 52. Irmos of Ode 7, Tone 2.
+[^168]: Dan. 3:53. Irmos of Ode 7, Tone 4.
 [^169]: Step 4 of *The Ladder of Divine Ascent*.
 [^170]: Lk. 1:42.
-[^171]: Dan. 3:49–50, 57. Heirmos of Ode 8, Tone 2.
+[^171]: Dan. 3:49–50, 57. Irmos of Ode 8, Tone 2.
 [^172]: 3 Kg. (1 Kgs.) 19:8–12. Saint Thomas of Maleon's ascetic ascent of Mount Maleon is likened to the Prophet Elijah's ascent of Mount Horeb to converse with God.
 [^173]: Ps. 36:11; Mt. 5:5.
-[^174]: Dan. 6:16–23; 3:19–25. Heirmos of Ode 8, Tone 4.
-[^175]: Gen. 3:1–6; Lk. 1:35. Heirmos of Ode 9, Tone 2.
-[^176]: Dan. 2:34, 45; Eph. 2:20. Heirmos of Ode 9, Tone 4.
+[^174]: Dan. 6:16–23; 3:19–25. Irmos of Ode 8, Tone 4.
+[^175]: Gen. 3:1–6; Lk. 1:35. Irmos of Ode 9, Tone 2.
+[^176]: Dan. 2:34, 45; Eph. 2:20. Irmos of Ode 9, Tone 4.
 [^177]: July 8: Holy Great-Martyr Procopius of Caesarea in Palestine (d. 303 under Emperor Diocletian).
 [^178]: Acts 9:3–6. Procopius (originally named Neanias), like Saul on the road to Damascus, was converted by a heavenly vision and a voice calling him by name.
 [^179]: In his hagiography, Neanias was granted a miraculous silver cross that secured victory in battle against the Saracens before his trial and open confession of Christ.
@@ -189,21 +189,21 @@
 [^181]: 2 Tim. 4:7. Procopius was tortured in Caesarea by the Roman governor with three-pronged iron scrapers and fire, yet remained steadfast.
 [^182]: Procopius' martyrdom inspired the conversion of his mother Theodosia, twelve noble women, and two military tribunes (Nicostratus and Antiochus) with their soldiers, all of whom were martyred together with him.
 [^183]: A classic Patristic expression of the doctrine of *theosis* (deification by grace): "by position/adoption a god, through the deification of participation" (Greek: θέσει θεὸς χρηματίσας τῇ μεθέξει τῆς θεώσεως; cf. Ps. 81:6; Jn. 10:34–35; 2 Pet. 1:4).
-[^184]: Exod. 14:21–29; 17:11–12. Heirmos of Ode 1, Tone 4.
+[^184]: Exod. 14:21–29; 17:11–12. Irmos of Ode 1, Tone 4.
 
 [^185]: Acts 9:3–6; 26:14–18. Like Saul, Neanias (Procopius) was called by a heavenly voice and vision of Christ.
-[^186]: 1 Kg. (1 Sam.) 2:2; 1 Cor. 1:24, 30. Heirmos of Ode 3, Tone 4.
+[^186]: 1 Kg. (1 Sam.) 2:2; 1 Cor. 1:24, 30. Irmos of Ode 3, Tone 4.
 [^187]: Gen. 3:21. The "garments of skins" (*tunicae pelliceae*) symbolize mortal corruptibility assumed after the Fall, stripped away through martyrdom.
-[^188]: Hab. 3:11. Heirmos of Ode 4, Tone 4.
-[^189]: Isa. 26:9–11. Heirmos of Ode 5, Tone 4.
+[^188]: Hab. 3:11. Irmos of Ode 4, Tone 4.
+[^189]: Isa. 26:9–11. Irmos of Ode 5, Tone 4.
 [^190]: Procopius converted his company of soldiers, led by the tribunes Nicostratus and Antiochus.
 [^191]: Twelve Christian women of senatorial rank in Caesarea who confessed Christ and were martyred with Procopius.
-[^192]: Jon. 2:10; Jn. 19:34. Heirmos of Ode 6, Tone 4.
+[^192]: Jon. 2:10; Jn. 19:34. Irmos of Ode 6, Tone 4.
 [^193]: Procopius' mother, Saint Theodosia of Caesarea, who initially accused her son but was moved to repentance and martyrdom by his steadfastness.
-[^194]: Dan. 3:26, 53. Heirmos of Ode 7, Tone 4.
-[^195]: Dan. 6:16–23; 3:19–25. Heirmos of Ode 8, Tone 4.
+[^194]: Dan. 3:26, 53. Irmos of Ode 7, Tone 4.
+[^195]: Dan. 6:16–23; 3:19–25. Irmos of Ode 8, Tone 4.
 [^196]: Lk. 1:48.
-[^197]: Dan. 2:34, 45; Eph. 2:20. Heirmos of Ode 9, Tone 4.
+[^197]: Dan. 2:34, 45; Eph. 2:20. Irmos of Ode 9, Tone 4.
 [^198]: In Greek, Procopius (Προκόπιος) derives from προκοπή, meaning "progress, advancement".
 [^199]: The two companies of martyrs converted by Procopius: the soldiers led by Antiochus and Nicostratus, and the twelve senatorial women together with his mother Theodosia.
 [^200]: Heb. 12:4.
@@ -217,42 +217,42 @@
 [^208]: Sicily (in the West) was illuminated with the Gospel by Pancratius, becoming spiritually an "East" (Orient).
 [^209]: 1 Cor. 13:12 ("For now we see in a mirror, dimly, but then face to face").
 [^210]: Mt. 7:14.
-[^211]: Exod. 15:1, 6. Heirmos of Ode 1, Tone 4.
+[^211]: Exod. 15:1, 6. Irmos of Ode 1, Tone 4.
 [^212]: Isa. 9:2; Mt. 4:16; Lk. 1:79.
-[^213]: Gen. 1:6–9; Ps. 135:6 (LXX). Heirmos of Ode 3, Tone 4.
+[^213]: Gen. 1:6–9; Ps. 135:6 (LXX). Irmos of Ode 3, Tone 4.
 [^214]: The Apostle Peter sent Pancratius to Sicily (the Western Mediterranean).
 [^215]: Heb. 9:4.
 [^216]: Gen. 28:12.
 [^217]: 2 Cor. 5:18–19.
-[^218]: Hab. 3:2 (LXX). Heirmos of Ode 4, Tone 4.
+[^218]: Hab. 3:2 (LXX). Irmos of Ode 4, Tone 4.
 [^219]: Exod. 17:6; Num. 20:11; 1 Cor. 10:4.
 [^220]: 1 Cor. 1:20.
 [^221]: 1 Thess. 5:5.
 [^222]: A precise dogmatic formula affirming Christ's two natures (essences) and two wills (*duo themata* / *dyothelitism*), defined by the Sixth Ecumenical Council (Constantinople III, 680–681).
-[^223]: Isa. 26:12–13; Rom. 14:9. Heirmos of Ode 5, Tone 4.
+[^223]: Isa. 26:12–13; Rom. 14:9. Irmos of Ode 5, Tone 4.
 [^224]: Judg. 6:37–40; Ps. 71:6 (LXX).
-[^225]: Jon. 2:1–3, 10. Heirmos of Ode 6, Tone 4.
+[^225]: Jon. 2:1–3, 10. Irmos of Ode 6, Tone 4.
 [^226]: Rom. 15:16.
 [^227]: Rom. 12:1.
-[^228]: Dan. 3:23–26, 52–56. Heirmos of Ode 7, Tone 4.
+[^228]: Dan. 3:23–26, 52–56. Irmos of Ode 7, Tone 4.
 [^229]: Ps. 136:9 (LXX); cf. Mt. 21:44.
-[^230]: Dan. 3:57. Heirmos of Ode 8, Tone 4.
+[^230]: Dan. 3:57. Irmos of Ode 8, Tone 4.
 
 [^231]: Note on the icon of Christ painted and carried by St. Pancratius, as recounted in his Life by Evagrius.
-[^232]: Heirmos of Ode 9, Tone 4 (cf. Ode 9 of Heirmologion).
+[^232]: Irmos of Ode 9, Tone 4 (cf. Ode 9 of Irmologion).
 [^233]: Basil the Great, *On the Holy Spirit*, 18.45: "For the honor paid to the image passes to the prototype."
 [^234]: The Forty-five Martyrs of Nicopolis suffered under Emperor Licinius (c. 319). St. Anthony of the Caves (983–1073), founder of the Kyiv-Caves Lavra, is commemorated on July 10; his full separate festal service follows immediately in this Menaion edition.
 [^235]: Isaiah 53:2.
 [^236]: The Greek acrostic of the canon by Joseph the Hymnographer: Θεοστεφῆ φάλαγγα μέλπω μαρτύρων ("I sing the God-crowned company of martyrs").
-[^237]: Heirmos of Ode 1, Tone 5 (Exodus 15:1–19).
-[^238]: Heirmos of Ode 3, Tone 5.
-[^239]: Heirmos of Ode 4, Tone 5 (Habakkuk 3:2).
-[^240]: Heirmos of Ode 5, Tone 5 (Isaiah 26:9).
-[^241]: Heirmos of Ode 6, Tone 5 (Jonah 2:3–7).
+[^237]: Irmos of Ode 1, Tone 5 (Exodus 15:1–19).
+[^238]: Irmos of Ode 3, Tone 5.
+[^239]: Irmos of Ode 4, Tone 5 (Habakkuk 3:2).
+[^240]: Irmos of Ode 5, Tone 5 (Isaiah 26:9).
+[^241]: Irmos of Ode 6, Tone 5 (Jonah 2:3–7).
 [^242]: Kontakion of the Forty-five Martyrs of Nicopolis, Tone 2.
-[^243]: Heirmos of Ode 7, Tone 5 (Daniel 3:52).
-[^244]: Heirmos of Ode 8, Tone 5.
-[^245]: Heirmos of Ode 9, Tone 5.
+[^243]: Irmos of Ode 7, Tone 5 (Daniel 3:52).
+[^244]: Irmos of Ode 8, Tone 5.
+[^245]: Irmos of Ode 9, Tone 5.
 [^246]: 2 Timothy 2:5 ("if a man also strive for masteries, yet is he not crowned, except he strive lawfully").
 [^247]: St. Anthony of the Caves (Antony of Pechersk, 983–1073), founder of the Kyiv-Caves Lavra and father of East Slavic monasticism.
 [^248]: Allusion to the call of Abraham (Genesis 12:1–4), who left his homeland at God's call; St. Anthony departed Rus' for Mount Athos, where he was tonsured at Esphigmenou before returning to Kyiv.
@@ -310,7 +310,7 @@
 [^298]: Ps. 67:36 (LXX) / Ps. 68:35 (MT).
 [^299]: Rom. 6:4; Col. 2:12.
 [^300]: Ex. 14:16, 21–28.
-[^301]: The classic Ode 3 Heirmos attributed to St. John Damascene.
+[^301]: The classic Ode 3 Irmos attributed to St. John Damascene.
 [^302]: Allusion to the miraculous flowing of fragrant blood and healing fluid from the relics of the Great-Martyr Euphemia.
 [^303]: Hab. 3:2 (LXX).
 [^304]: Is. 26:9.
@@ -576,7 +576,7 @@
 [^549]: The Matins Gospel lection for the Holy Martyrs Boris and Gleb is Luke pericope 106 (`зача́ло, р҃ѕ`), comprising Luke 21:12–19.
 [^550]: The acrostic of the canon to the Birthgiver of God across Odes 1–9 forms the phrase: *Пою̀ хвалꙋ̀ живоно́снымъ ѻ҆трокови́цы* (I sing praise to the life-bearing Maiden).
 [^551]: The standard festal Katavasia for Odes 1–8 is the Canon of the Dormition / Theotokos: *I shall open my mouth* (`Ѿве́рзꙋ оу҆ста̀ моя̀`).
-[^552]: Ode 4 Heirmos draws typologically from the canticle of the Prophet Habakkuk (Habakkuk 3:2 LXX).
+[^552]: Ode 4 Irmos draws typologically from the canticle of the Prophet Habakkuk (Habakkuk 3:2 LXX).
 [^553]: A theological affirmation of the Chalcedonian dogma of the two natures of Christ against Docetism: *а҆ не мечта́нїемъ* (and not in phantom/apparition).
 [^554]: Church Slavonic *пога́ныхъ оу҆ставля́й шата̑нїя* (put an end to the insolence of the pagans / infidels), a standard Byzantine-Slavonic hymnographic supplication for peace and deliverance from invading pagan hordes (Pechenegs, Polovtsians, Tatars).
 [^555]: Church Slavonic *и҆ми́рно строе́нїе дарова́ти королю̀ на́шемꙋ* (and grant peaceful governance unto our King). A distinct monarchical petition of the Pochaiv Lavra edition, referring to the reigning monarch of the Polish-Lithuanian Commonwealth (King Augustus III, r. 1734–1763).

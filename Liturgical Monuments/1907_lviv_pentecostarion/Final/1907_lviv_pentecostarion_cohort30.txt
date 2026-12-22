@@ -103,11 +103,11 @@ Arise, O Lord my God, in the precept which Thou hast commanded, and the congrega
 
 *Then: "Having seen the Resurrection of Christ, let us worship...", thrice. Psalm 50, and the rest.*
 
-*Canon of Pascha with the heirmos and with its Theotokia, to 6; then of the present Sunday, the Canon of the Triodion, to 8, Tone 2: The composition of the Lord Andrew of Crete.*[^511] *Katavasia: "The Day of Resurrection..."*
+*Canon of Pascha with the irmos and with its Theotokia, to 6; then of the present Sunday, the Canon of the Triodion, to 8, Tone 2: The composition of the Lord Andrew of Crete.*[^511] *Katavasia: "The Day of Resurrection..."*
 
 *Canon of Pascha.*
 
-*Ode 1, Tone 1. Heirmos:*
+*Ode 1, Tone 1. Irmos:*
 
 *The Day of Resurrection... Let us purify our senses... Let the heavens indeed worthily rejoice... (see fol. 5)*[^512]
 
@@ -124,7 +124,7 @@ Beholding Thy Son and God risen, rejoice with the Apostles, O Pure One full of t
 
 *Another Canon of the Myrrh-bearing Women, to which we set 8 verses.*
 
-*Ode 1, Tone 2. Heirmos:*
+*Ode 1, Tone 2. Irmos:*
 
 Taking up the song of Moses, cry aloud, O my soul: A helper and a protector hath He become unto me for salvation; He is my God and I will glorify Him! (Exod. 15:2)
 
@@ -157,7 +157,7 @@ All-holy Trinity, one Godhead, Unoriginate Unity, Father, Son, and Divine Spirit
 
 Having dissolved the ancient curse, O Pure One, thou didst cause blessing to sprout forth for us in thy womb, having given birth unto a Child: for He is God, though He bears flesh!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 *Come, let us drink a new drink... Now all things are filled with light... Yesterday I was buried with Thee, O Christ... (see fol. 6)*[^514]
 
@@ -167,7 +167,7 @@ Unto incorruptible life do I come today, by the goodness of Him Who was born of 
 *Theotokion:*
 Beholding God, Whom thou didst bear in the flesh, risen from the dead as He said, O Pure One, dance, and magnify Him as God, O Most Pure One!
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 
 My barren mind show forth fruitful, O God, Cultivator of good things, Planter of blessings, by Thy tender compassion!
 
@@ -217,7 +217,7 @@ The women fervently bring myrrh unto the tomb, O Savior, delighting their souls 
 
 The choir of Thy disciples rejoices in concord with the Myrrh-bearing women: for they celebrate a common feast with them, unto the glory and honor of Thy Resurrection; and through them we cry aloud unto Thee, O Lord, Lover of mankind: Grant unto Thy people great mercy!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 *At the divine watch... The male child that opened the womb... As a yearling Lamb... David the ancestor of God... (see fol. 8)*[^516]
 
@@ -228,7 +228,7 @@ He Who created Adam, thy forefather, O Pure One, is fashioned from thee, and hat
 *Theotokion:*
 Beholding Christ, Whom thou didst bear, risen most beautifully from the dead today for the salvation of all, O Pure One, good and blameless among women and beautiful: rejoicing with the Apostles, glorify Him!
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 
 Foreseeing Thy birth from the Virgin, the Prophet proclaimed, crying: I heard Thy report, and was afraid; for from Teman and from the holy overshadowed mountain art Thou come, O Christ! (Hab. 3:2-3)[^517]
 
@@ -268,7 +268,7 @@ Who can declare the indivisible glory of the Super-essential Godhead? For being 
 Having given birth without a husband unto Him Who dwelt in thy womb, O Mother and Virgin, Pure One: unceasingly pray as Mother of God to loose the bonds of my many transgressions; for thou art able to help in all things whatsoever thou willest!
 
 === LEAF p297 ===
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 *Let us rise early in the deep dawn... Seeing Thy boundless tender compassion... Let us approach, bearing lamps... (see fol. 9)*[^518]
 
@@ -278,7 +278,7 @@ The assembly of the pious is illumined by the divine and life-bearing rays of th
 *Theotokion:*
 Thou didst not open the gates of virginity in the Incarnation, nor didst Thou break the seals of the tomb, O King of creation: therefore seeing Thee risen, Thy Mother rejoiced!
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 
 Dispel the gloom of my soul, O my Savior; illumine me with the light of Thy commandments, as the only King of peace!
 
@@ -317,7 +317,7 @@ Unto Thee, God and Father, and Son, and Spirit, do I bow down, three Hypostases;
 
 Thee, who by seedless childbearing beyond nature didst give birth unto Christ, the only Master, Who renewed nature, do we the faithful hymn!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 *Thou didst descend into the nether parts of the earth... Keeping the seals unbroken, O Christ... O my Savior, living and unslain Victim... (see fol. 10)*[^519]
 
@@ -328,7 +328,7 @@ That which of old was held fast by death and corruption hath been brought back u
 *Theotokion:*
 He descended into the nether parts of the earth, Who came down into thy womb, O Pure One, and dwelt and was incarnate beyond understanding; and having risen from the tomb, He raised Adam with Himself!
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 
 Held fast in the deep of sins, O Savior, and tempest-tossed in the surging sea of life, yet even as Jonah from the monster, lead me up also from passions, and save me!
 
@@ -374,7 +374,7 @@ And unto them I bring a hymn, as it were myrrh.
 
 On this day, the third Sunday after Pascha, we celebrate the feast of the holy Myrrh-bearing women. And we also commemorate Joseph of Arimathea, who was a secret disciple, being one of the Seventy; and with them also the nocturnal disciple Nicodemus, who from among the rulers came unto Christ. For these women indeed are the unlying and first witnesses of the Resurrection, and Joseph and Nicodemus of the Burial, which things are the truest and most foundational dogmas among us. For even as Nicodemus was cast out of the synagogue, having refused to consent unto the Jews; so Joseph, after burying the Lord's Body, was cast into a pit by the Jews, and by divine power was snatched away thence, and departed unto Arimathea, his own homeland. And Christ, having risen, appeared unto him while held fast in bonds, and confirmed unto him still more the mystery of the Resurrection. Though suffering many things from the Jews, he endured not to give over the mystical things unto silence, but with boldness taught all that had come to pass. And it is said that this Nicodemus later made clear by a composition the things concerning Christ's Passion and Resurrection, being the first of all, as belonging to the council, knowing accurately the counsels and words of the Jews, and simply all things.[^520] And for this cause, as we have said, as unlying witnesses of the Burial, they were ranked together with the women who had seen the Resurrection. And after the first assurance of Thomas, it was pre-ordained for them, because after eight days, I say, the good tidings came. For these women first saw the Resurrection, and announced these good tidings unto the disciples. For it was fitting that the sex which had first fallen under sin and inherited the curse should also be the first to see the Resurrection and hear the joy, having first heard: "In sorrows shalt thou bring forth children." (Gen. 3:16) They were called Myrrh-bearers: because, since the preparation of the Passover was at hand on Friday, and that Saturday was a great day, Joseph and Nicodemus made great haste to bury the Lord's Body; and according to Jewish custom they anointed It with myrrh, yet not as was fitting: for having applied aloe and myrrh hastily, and wrapped It in a shroud [plashchanytsia], they committed It to the tomb. Therefore these women, having fervent love toward Christ as disciples, having bought costly myrrh, came by night: both for fear of the Jews, and because it was the custom to weep early and anoint It, and to supply what had been lacking then due to haste. When they came, they saw various apparitions: two shining Angels inside the tomb, and another sitting upon the stone; and after these they saw Christ and worshipped Him. And Magdalene, supposing Him to be the gardener, questioned Him concerning Himself. Many indeed were the Myrrh-bearing women, but the Evangelists made mention of the prominent ones only, leaving aside the others. And they were these: First of all, Mary Magdalene, from whom Christ cast out seven demons; who also, after Christ's Ascension, went unto Rome, as with a new preaching delivered Pilate and the high priest unto death, having made known unto Tiberius Caesar the things concerning Christ the Savior.[^521] And afterward she died in Ephesus and was buried by John the Theologian; and by the most wise Leo she was translated unto the city of Constantine.[^522] The second was Salome. The third of the Myrrh-bearers is Joanna, the wife of Chuza, who was the steward and manager of the house of King Herod. The fourth and fifth were Mary and Martha, the sisters of Lazarus. The sixth was Mary the wife of Cleopas. The seventh was Susanna. And there were many others, as the divine Luke records, who, he says, ministered unto Christ and His disciples from their possessions. (Luke 8:3) As these women proclaimed the Resurrection, and expounded many dogmas among us for the assurance and true testimony of the Resurrection of Christ: after Thomas, the Church of Christ received to celebrate them also, as having first seen Christ risen from the dead, and having proclaimed unto all the saving message, and having led their life according to Christ exceedingly, and as was fitting for women taught by Christ. By the prayers of the Holy Myrrh-bearing Women, O God, have mercy upon us.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 *He Who delivered the children from the furnace... The women with myrrh... We celebrate the death of death... How truly sacred... (see fol. 11)*[^523]
 
@@ -384,7 +384,7 @@ Thy Son having put death to death today, O all-blameless one, hath granted unto 
 *Theotokion:*
 He Who reigns over all creation, having become man, dwelt in thy womb, O woman full of the grace of God; and having endured Crucifixion and death, He arose in a manner fitting God, raising us with Himself as almighty!
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 
 Imitating the Cherubim, the children danced in the furnace, crying: Blessed art Thou, O God, for in truth and in judgment hast Thou brought all these things upon us because of our sins: supremely praised and supremely glorified unto all ages! (Song of the Three 1:4-5)
 
@@ -427,7 +427,7 @@ Unoriginate art Thou, O Father; uncreated art Thou, O Son; co-enthroned art Thou
 
 Let Jesse make merry, and let David dance: for behold, the Virgin, the divinely grown branch, hath sprouted the ever-living Flower: Christ!
 
-*Instead of "It is truly meet", the Heirmos, Katavasia: "Shine, shine, O new Jerusalem..." (see fol. 14)*[^525]
+*Instead of "It is truly meet", the Irmos, Katavasia: "Shine, shine, O new Jerusalem..." (see fol. 14)*[^525]
 
 *Then: "Holy is the Lord our God", Tone 2.*
 

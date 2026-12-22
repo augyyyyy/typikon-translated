@@ -20,7 +20,7 @@ Kontakion of the Forefeast; **"Glory... Both now..."**, Kontakion of the Triodio
 
 === LEAF p242 ===
 
-3. 4 Canons for 14: of the Resurrection with the Heirmos for 4, of the Theotokos for 2, of the Forefeast for 4, and of the Triodion for 4. Katavasia of the Feast.
+3. 4 Canons for 14: of the Resurrection with the Irmos for 4, of the Theotokos for 2, of the Forefeast for 4, and of the Triodion for 4. Katavasia of the Feast.
 On Meat-fare Sunday: 3 Canons: of the Resurrection for 4, of the Forefeast for 4, and of the Triodion for 6. Katavasia of the Triodion.
 After the 3rd Ode, Kontakion and Ikos of the Forefeast, and Sessional Hymn of the Triodion; **"Glory... Both now..."**, of the Forefeast. After the 6th Ode, Kontakion and Ikos of the Triodion. After the 9th Ode, Exapostilarion of the Resurrection; **"Glory..."**, of the Triodion; **"Both now..."**, of the Forefeast.
 4. At the Praises, 8 Stichera: 5 of the Octoechos and 3 of the Triodion with their verses. (On Meat-fare Sunday: 4 of the Octoechos and 4 of the Triodion); **"Glory..."**, of the Triodion; **"Both now..."**, **"O Most Blessed"** (*Преблагословенна*).
@@ -32,8 +32,8 @@ At all the Hours, Troparion of the Resurrection; **"Glory..."**, of the Forefeas
 
 **At the Divine Liturgy**
 1. Troparion of the Resurrection and of the Forefeast; **"Glory..."**, Kontakion of the Triodion; **"Both now..."**, of the Forefeast.
-2. Prokimenon and Alleluia of the Tone; Apostle, Gospel, and Communion Hymn of the day.
-(On Meat-fare Sunday: Prokimenon and Alleluia of the Triodion; Communion Hymn: **"Praise the Lord"** (*Хвалите*) and of the Triodion.)
+2. Prokeimenon and Alleluia of the Tone; Apostle, Gospel, and Communion Hymn of the day.
+(On Meat-fare Sunday: Prokeimenon and Alleluia of the Triodion; Communion Hymn: **"Praise the Lord"** (*Хвалите*) and of the Triodion.)
 
 ---
 
@@ -49,7 +49,7 @@ All according to the general Typikon of a Saint for 6 in the Forefeast, only at 
 
 === LEAF p244 ===
 
--feast, but of the Triodion; and the Canon, where the Triode occurs, is of the Forefeast with the Heirmos for 4, of the Saint three Troparia for 2, and of the Triodion for 8.[^374] Katavasia after the 3rd, 6th, 8th, and 9th Odes is the Heirmos of the Canon of the Saint; and in general, in whichever Odes the Triode occurs, there is the Katavasia of the Triodion.
+-feast, but of the Triodion; and the Canon, where the Triode occurs, is of the Forefeast with the Irmos for 4, of the Saint three Troparia for 2, and of the Triodion for 8.[^374] Katavasia after the 3rd, 6th, 8th, and 9th Odes is the Irmos of the Canon of the Saint; and in general, in whichever Odes the Triode occurs, there is the Katavasia of the Triodion.
 
 **4. Forefeast of the Meeting on Cheese-fare Wednesday and Friday**
 All as in the preceding case, however:
@@ -69,7 +69,7 @@ The service of the Holy Martyr Tryphon is sung at Compline, or whenever the Supe
 **At Vespers**
 1. Kathisma of the day.[^375]
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 6 Stichera: 3 of the Forefeast and 3 of the Saints; **"Glory..."**, of the Saints; **"Both now..."**, Dogmatikon Theotokion of the Tone that is concluding (1st Theotokion).
-3. After the Prokimenon of the day, one Reading of the Triodion, and the Prokimenon of the Triodion, without the Ektenia: **"Let us all say"** (*Рцѣмъ вси*).[^376]
+3. After the Prokeimenon of the day, one Reading of the Triodion, and the Prokeimenon of the Triodion, without the Ektenia: **"Let us all say"** (*Рцѣмъ вси*).[^376]
 4. Aposticha of the Triodion; **"Glory..."**, of the Fathers; **"Both now..."**, of the Forefeast.
 5. At the conclusion: Troparion of the Fathers; **"Glory... Both now..."**, of the Forefeast.
 6. Ektenia: **"Have mercy on us, O God"** (*Помилуй насъ Боже*).
@@ -85,7 +85,7 @@ After the Canon, Kontakion of the Fathers; **"Glory... Both now..."**, Kontakion
 === LEAF p246 ===
 
 2. Two Kathismata of the day with Sessional Hymns of the Fathers; **"Glory... Both now..."**, of the Forefeast.
-3. Two Canons for 14: of the Forefeast for 6, and of the Fathers for 8. Katavasia after each Ode is the Heirmos of the Triodion. After the 3rd Ode, Kontakion and Ikos of the Forefeast, and Sessional Hymn of the Fathers; **"Glory... Both now..."**, of the Forefeast. After the 6th Ode, Kontakion and Ikos of the Fathers. After the 9th Ode, Exapostilarion of the Fathers; **"Glory... Both now..."**, of the Forefeast.
+3. Two Canons for 14: of the Forefeast for 6, and of the Fathers for 8. Katavasia after each Ode is the Irmos of the Triodion. After the 3rd Ode, Kontakion and Ikos of the Forefeast, and Sessional Hymn of the Fathers; **"Glory... Both now..."**, of the Forefeast. After the 6th Ode, Kontakion and Ikos of the Fathers. After the 9th Ode, Exapostilarion of the Fathers; **"Glory... Both now..."**, of the Forefeast.
 4. At the Praises, Stichera of the Fathers for 4; **"Glory..."**, of the Fathers; **"Both now..."**, of the Forefeast.
 5. Great Doxology, and Troparion of the Fathers; **"Glory... Both now..."**, of the Forefeast.
 
@@ -160,14 +160,14 @@ All as in the preceding case, only at the conclusion of Vespers, of Matins, and 
 **5. The Meeting on Cheese-fare Saturday**
 **At Small Vespers**
 1. At **"Lord, I have cried"** (*Господи воззвахъ*), Stichera of the Feast for 4.
-2. After the Prokimenon of the day, Old Testament Reading (*Paremia*), and Prokimenon of the Triodion.
+2. After the Prokeimenon of the day, Old Testament Reading (*Paremia*), and Prokeimenon of the Triodion.
 3. Aposticha of the Triodion; **"Glory... Both now..."**, of the Feast.
 4. At the conclusion, Troparion of the Fathers; **"Glory... Both now..."**, of the Feast.
 
 **At Great Vespers**
 1. **"Blessed is the man"** (*Блаженъ мужъ*), according to custom.
 2. At **"Lord, I have cried"** (*Господи воззвахъ*), 10 Stichera: 6 of the Feast and 4 of the Fathers; **"Glory..."**, of the Fathers; **"Both now..."**, of the Feast.
-3. Prokimenon of the day, and 3 Readings of the Feast.[^377]
+3. Prokeimenon of the day, and 3 Readings of the Feast.[^377]
 4. At the Litiya, Stichera of the Feast.[^378]
 
 ---
@@ -217,7 +217,7 @@ All according to the Typikon of the Forefeast here on page 239, only:
 === LEAF p252 ===
 
 And at the Praises here on Meat-fare Sunday there are not only 8 Stichera, but also a 9th with the verse **"Arise, O Lord"** (*Воскресни Господи*).
-2. At the Divine Liturgy: instead of **"It is truly right"** (*Достойно есть*), we sing here the Heirmos of the Feast; all the rest as in the Forefeast here on page 240.
+2. At the Divine Liturgy: instead of **"It is truly right"** (*Достойно есть*), we sing here the Irmos of the Feast; all the rest as in the Forefeast here on page 240.
 
 **2. Afterfeast of the Meeting on Meat-fare Saturday**
 The service of the Afterfeast is omitted.
@@ -239,9 +239,9 @@ All according to the Typikon of the Forefeast here on page 242, only:
 
 1. At Vespers at **"Lord, I have cried"** (*Господи воззвахъ*), instead of the Dogmatikon Theotokion of the Tone that yields, the Typika appoint here the Sticheron of the Feast.[^381]
 2. At Compline the said Typika appoint here only the Kontakion of the Feast, whereas in the Forefeast they appoint first the Kontakion of the Fathers, then **"Glory... Both now..."**, of the Feast; we judge, however, that here also it ought to be thus.
-3. At Matins, the said Typika appoint here the Katavasia of the Feast, whereas in the Forefeast they appoint the Katavasia of the Triodion; however, if in the Afterfeasts of other Feasts at Small Matins the Katavasia of the Feast is not taken, but the Heirmos of the last Canon, then here also it ought to be thus.
+3. At Matins, the said Typika appoint here the Katavasia of the Feast, whereas in the Forefeast they appoint the Katavasia of the Triodion; however, if in the Afterfeasts of other Feasts at Small Matins the Katavasia of the Feast is not taken, but the Irmos of the last Canon, then here also it ought to be thus.
 At the Praises we sing here 6 Stichera: 3 of the Feast and 3 of the Fathers (in the Forefeast only 4, all of the Fathers).
-4. At the Divine Liturgy there are here the Prokimenon, Alleluia, and Communion Hymn of the Feast and of the Fathers, whereas in the Forefeast of the day and of the Fathers; the Apostle and Gospel both here and there are of the day and of the Fathers.
+4. At the Divine Liturgy there are here the Prokeimenon, Alleluia, and Communion Hymn of the Feast and of the Fathers, whereas in the Forefeast of the day and of the Fathers; the Apostle and Gospel both here and there are of the day and of the Fathers.
 
 ---
 
@@ -295,7 +295,7 @@ At **"Lord, I have cried"** (*Господи воззвахъ*), 3 Stichera of t
 2. At the Praises, 8 Stichera: 4 of the Resurrection and 4 of the Feast, then the Idiomelon of the Triodion with the verse **"Arise, O Lord"** (*Воскресни Господи*), afterwards **"Glory..."**, of the Triodion; **"Both now..."**, **"O Most Blessed"** (*Преблагословенна*).
 
 **At the Divine Liturgy**
-Prokimenon, Apostle, Alleluia, Gospel, and Communion Hymn of the Sunday and of the Feast; but Cheese-fare Sunday has its proper Prokimenon, and then the resurrectional Prokimenon of the Tone is omitted.
+Prokeimenon, Apostle, Alleluia, Gospel, and Communion Hymn of the Sunday and of the Feast; but Cheese-fare Sunday has its proper Prokeimenon, and then the resurrectional Prokeimenon of the Tone is omitted.
 Communion Hymn: **"Praise the Lord"** (*Хвалите*) and of the Feast.[^384]
 
 ---

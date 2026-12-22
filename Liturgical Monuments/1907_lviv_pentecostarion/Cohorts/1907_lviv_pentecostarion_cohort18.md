@@ -20,11 +20,11 @@ The angelic choirs were struck with awe, beholding Him Who sits in the bosom of 
 
 *And we sing the Canon:*
 
-*The Heirmos twice, and the troparia for 12. And again after them the Heirmos by both choirs together. And this Canon, from the First Ode unto the Sixth, is the creation of Mark the Monk, Bishop of Idrus. The Heirmoi are the creation of a certain woman named Kassia. And from the Sixth Ode unto the end, the creation of the Lord Cosmas.[^331]*
+*The Irmos twice, and the troparia for 12. And again after them the Irmos by both choirs together. And this Canon, from the First Ode unto the Sixth, is the creation of Mark the Monk, Bishop of Idrus. The Irmoi are the creation of a certain woman named Kassia. And from the Sixth Ode unto the end, the creation of the Lord Cosmas.[^331]*
 
 *The acrostic of the Canon: Καὶ σήμερον δὲ Σάββατον μέλπω μέγα, which is: And today also, I sing the Great Sabbath.[^332]*
 
-*Tone 6. Ode 1. Heirmos:*
+*Tone 6. Ode 1. Irmos:*
 
 The children of the saved concealed under the earth Him Who of old hid the pursuing tyrant beneath the waves of the sea; but let us, as the maidens, sing unto the Lord, for He is gloriously glorified.
 
@@ -42,7 +42,7 @@ That Thou mightest fill all things with Thy glory, Thou didst descend into the l
 
 === LEAF p172 ===
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Creation, beholding Thee Who didst suspend all the earth unrestrained upon the waters, hanging upon Golgotha, was seized with great awe and shook, crying aloud: "There is none holy save Thee, O Lord!"
 
@@ -64,7 +64,7 @@ The soldiers guarding Thy tomb, O Savior, became as dead from the radiance of th
 
 *Glory, both now: The same.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Foreseeing Thy divine emptying upon the Cross, Habakkuk cried aloud in amazement: "Thou hast cut through the power of the mighty, O Good One, communing with them that are in hades, as Almighty!"
 
@@ -82,7 +82,7 @@ Hades was embittered, O Word, meeting Thee; beholding a deified man, wounded wit
 
 === LEAF p173 ===
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Beholding the sunsetless Light of Thy divine manifestation, O Christ, which in mercy was shown unto us, Isaiah, having risen early from the night, cried aloud: "The dead shall rise, and they that are in the tombs shall be raised up, and all the earthborn shall rejoice!"
 
@@ -98,7 +98,7 @@ By death Thou dost transform the mortal, and by Burial the corruptible; for Thou
 
 Coming forth from the unwedded Virgin, and pierced in the rib, O my Creator, from it Thou hast wrought the renewal of Eve, having become Adam, having slept beyond nature a natural sleep, and having raised up life from sleep and corruption, as Almighty.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Jonah was seized, but not held fast in the belly of the whale; for bearing the figure of Thee, Who didst suffer and gavest Thyself unto burial, he came forth from the monster as from a bridal chamber; and he cried aloud unto the guard: "Ye that observe vain and false things, have forsaken your own mercy!"
 
@@ -151,7 +151,7 @@ they wrought against themselves, not understanding what they were doing! But Pil
 
 By Thine ineffable condescension, O Christ our God, have mercy on us. Amen.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 An ineffable wonder! He Who delivered the holy children from the flame in the furnace, is laid dead and breathless in the tomb, for the salvation of us who sing: Blessed art Thou, O God our Redeemer!
 
@@ -171,7 +171,7 @@ According to the law of the departed, He Who is the Life of all accepts depositi
 
 One and undivided was the Divinity of Christ, in hades, and in the tomb, and in Eden, together with the Father and the Spirit, unto the salvation of us who sing: Blessed art Thou, O God our Redeemer![^338]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Be astonished with fear, O heaven, and let the foundations of the earth be shaken! For behold, He that dwells in the highest is accounted among the dead, and is sheltered as a stranger in a narrow tomb; Whom, ye children, bless; ye priests, sing; ye people, exalt supremely unto all ages!
 
@@ -191,7 +191,7 @@ O new wonders! O goodness! O ineffable forbearance! For of His own will He that 
 
 God is slandered; Whom, ye children, bless; ye priests, sing; ye people, exalt supremely unto all ages!
 
-*Ode 9. Heirmos:*[^339]
+*Ode 9. Irmos:*[^339]
 
 Lament Me not, O Mother, beholding in the tomb the Son Whom thou didst conceive in the womb without seed; for I will arise and be glorified, and will ceaselessly exalt with glory, as God, them that magnify thee with faith and love.
 

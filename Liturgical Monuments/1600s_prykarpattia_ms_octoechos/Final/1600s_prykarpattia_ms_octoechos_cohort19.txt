@@ -35,7 +35,7 @@ O unabashed hope of those who trust in thee, who alone above nature didst bear i
 === LEAF p182 ===
 [Thursday.]
 *Canon to the Holy Apostles, Tone 4.*
-*Ode 1. Heirmos: The depth of the Red Sea...*
+*Ode 1. Irmos: The depth of the Red Sea...*
 *Troparion 1:*
 The divine Teacher's instruments sounding aloud, ever breathing with His divine breathings, sang a song for us that is truly saving, the all-glorious Apostles of Christ!
 
@@ -49,7 +49,7 @@ Ye who with the word of reason adorn the nations, O Apostles, illumine my heart,
 As even after childbirth thou didst remain incorrupt, having given birth beyond word unto Him Who appeared upon earth for our sake, entreat Him diligently to enlighten our souls!
 
 *Another Canon to Saint Nicholas, Tone 2.*
-*Ode 1. Heirmos: Horse and rider...*
+*Ode 1. Irmos: Horse and rider...*
 *Troparion 1:*
 In faith and love having drawn nigh unto God, O Father, thou didst fully accomplish His desires; obeying His commands, thou wast holy, O God-bearing Nicholas!
 
@@ -65,7 +65,7 @@ Christ anointed thee as Hierarch of Myra, perfuming us with the sweet fragrance 
 *Theotokion:*
 Of old the choir of Prophets called thee the divine mountain, O Virgin, and the impassable gate; therefore we pray thee: open unto us the doors of repentance as divine!
 
-*Ode 3. Heirmos: Thy Church rejoices in Thee, O Christ...*
+*Ode 3. Irmos: Thy Church rejoices in Thee, O Christ...*
 *Troparion 1:*
 The streams of Thy spiritual rivers, O God, ever savingly make glad Thy city alone!
 
@@ -78,7 +78,7 @@ Thou Who didst establish Thine intelligible weights, O Christ, establish us by t
 *Theotokion:*
 Many a time Thy Mother entreats Thee together with the choir of Thy Disciples, O Lord, she that purely gave birth to Thee: grant unto us a fountain of mercies!
 
-*Another Heirmos: Establish...*
+*Another Irmos: Establish...*
 *Troparion 1:*
 Thou didst blunt the arrows of the evil one, O Venerable One, by the counter-image of thy divine labors; by thy most wise supplications, O great Nicholas, preserve us unharmed from his malice and violence!
 
@@ -102,7 +102,7 @@ Let us now praise the Hierarch in hymns, the pastor and teacher of the people of
 (see fol. 178)[^197]
 ...of this Church, as a great initiate of the grace of God!
 
-*Ode 4. Heirmos: Beholding Thee lifted up...*
+*Ode 4. Irmos: Beholding Thee lifted up...*
 *Troparion 1:*
 Thou didst bring upon the sea Thy chosen horses, O Lover of mankind, troubling the waters of evil faith, and proclaiming unto all Thy true knowledge!
 
@@ -115,7 +115,7 @@ Having appeared as sharpened arrows, O Apostles, extinguish now the enemy's fier
 *Theotokion:*
 Heal my soul, embittered by the venom of the adversary's biting, through effectual cure, by the prayers of her that bare Thee, O Christ, and of Thy holy Apostles!
 
-*Another Heirmos: Having perceived Thy divine [dispensation]...*
+*Another Irmos: Having perceived Thy divine [dispensation]...*
 *Troparion 1:*
 By passing things thou didst purchase the future things; make us also inheritors of them by thy holy prayers, delivering us from all the temptations of life, O Nicholas!
 
@@ -132,7 +132,7 @@ Having crushed the enemy's horses, [crush] our visible and invisible enemies...
 *Theotokion:*
 O Holy Mother of God, help me who am ever drowned by bodily passions, and continually lie upon the bed of slothfulness and groan!
 
-*Ode 5. Heirmos: Thou, O Lord, my light into the world...*
+*Ode 5. Irmos: Thou, O Lord, my light into the world...*
 *Troparion 1:*
 O branches of the Vine of Life, blossoming forth clusters of grapes, ye give all to drink of the wine of spiritual gladness, O glorious Apostles!
 
@@ -142,7 +142,7 @@ Guide me unto the light of God's commandments, O Apostles, who foolishly abide i
 *Theotokion:*
 O God of the saved, as Lover of mankind do Thou save, by the supplications of her that ineffably gave birth to Thee, and of all Thy divine Apostles!
 
-*Another Heirmos: Thou Who clothest Thyself with light...*
+*Another Irmos: Thou Who clothest Thyself with light...*
 *Troparion 1:*
 Thou didst cast down idol temples, O holy one; thou didst show forth the counsels of the heretics to be of no avail, O Nicholas, and didst snatch away those who were being led unto death!
 
@@ -156,7 +156,7 @@ We pray thee, O Father Nicholas, at this hour be in the midst of all who call up
 *Theotokion:*
 Incomprehensible to the mind, O full of God's grace, He Who took flesh accepted to be held by thee, delivering men from the sorrows that encompass them!
 
-*Ode 6. Heirmos: I will sacrifice unto Thee with the voice of praise...*
+*Ode 6. Irmos: I will sacrifice unto Thee with the voice of praise...*
 *Troparion 1:*
 God-chosen sheep of the Good Shepherd, scattered throughout the world, ye converted all the savagery of wolves into sheep-like meekness through faith!
 
@@ -169,7 +169,7 @@ Wounded by the weapon of pleasures and struck down, ye who received from Christ 
 *Theotokion:*
 Cause the fierce tempest of my soul to cease, O Bountiful God of all, by the supplications of the Mother of God who bare Thee, and of Thine Apostles and Martyrs!
 
-*Another Heirmos: Surging with the tempest...*
+*Another Irmos: Surging with the tempest...*
 *Troparion 1:*
 Make the Master merciful by thy prayers, O Nicholas, unto all who honor thee, that He may grant remission of our transgressions!
 
@@ -190,7 +190,7 @@ The firm and God-proclaimed preachers, the pinnacle of Thy disciples, O Lord, Th
 *Ikos:*
 Make plain my tongue, O my Savior, open wide my mouth and fill it; touch my heart with compunction, that I may follow what I say, and do that which I teach others beforehand; for every one that does and teaches, He says, the same is great. For if I speak and do not, I am become as sounding brass. Therefore grant me to speak what is meet and do what is profitable, O Thou Who alone knowest what is in the heart!
 
-*Ode 7. Heirmos: In the furnace, the children of Abraham...*
+*Ode 7. Irmos: In the furnace, the children of Abraham...*
 *Troparion 1:*
 By the power of the all-holy preaching, the guileless Apostles of Christ destroyed the winter of deceit, and enlightened the thoughts of the faithful with the knowledge of God!
 
@@ -204,7 +204,7 @@ Paralyzed as I am by carnal improprieties, O glorious disciples of the incorrupt
 *Theotokion:*
 Choirs of Angels, choirs of Martyrs and Apostles ever pray Thee, O Word: in Thy manifold tender mercy, O Lover of mankind, have compassion on all for the sake of the Mother of God, as Thou art merciful!
 
-*Another Heirmos: Exalted above all...*
+*Another Irmos: Exalted above all...*
 *Troparion 1:*
 Having wholly committed thyself unto God, O Nicholas, save me wholly, who wretchedly and ever fall into worldly passions, O God-wise one!
 
@@ -217,7 +217,7 @@ Every deceitful mouth opened against me, O Nicholas, stop by thy prayers, and de
 *Theotokion:*
 From thee did the unwaning Sun shine forth unto us, O all-radiant Cloud, Christ our God, enlightening those who were in the darkness of ignorance, O Mother of God!
 
-*Ode 8. Heirmos: Daniel, stretching forth his hands...*
+*Ode 8. Irmos: Daniel, stretching forth his hands...*
 *Troparion 1:*
 O fire-breathing mouths of Christ, ye stopped shameless mouths and scattered the saving preaching everywhere...
 
@@ -234,7 +234,7 @@ Despise me not, who by perversion of mind have trampled upon Thy laws, O Christâ
 *Theotokion:*
 O Mary, Sovereign Lady of all, deliver me by thy prayers from being held captive by the serpent and continually sinning, and enslave me unto Christ in a pure life, that I may cry: Bless the Lord, all ye works of the Lord, sing and supremely exalt Him unto all ages!
 
-*Another Heirmos: Unto Thee, the Creator in the furnace...*
+*Another Irmos: Unto Thee, the Creator in the furnace...*
 *Troparion 1:*
 Having been the great Primate in Myra, O Nicholas, perfume the senses of my soul with myrrh, that I may escape the foul stench of passions, and receive the grace of the Comforter!
 
@@ -253,7 +253,7 @@ Unceasingly in faith glorifying the Monarchical Trinity, let us cry aloud: O Fat
 *Theotokion:*
 For our sake God was clothed in flesh from thee, and showed thee forth, O pure and all-immaculate Virgin, as the divine protectress of our whole race; therefore we the faithful with loud voice sing unto thee!
 
-*Ode 9. Heirmos: A stone cut without hands...*
+*Ode 9. Irmos: A stone cut without hands...*
 *Troparion 1:*
 As chosen stones of the Corner-stone that was laid at the head of the corner, ye built up the hearts of all the faithful, having overturned the enemy's buildings with the stone of faith, O Apostles!
 
@@ -268,7 +268,7 @@ O divine clouds of the Master, with divine showers water now my heart that has b
 *Theotokion:*
 Together with the holy Angels, with the divine Apostles, and with the glorious Martyrs, pray thy Son and God, O all-immaculate Mother of God, to deliver our souls from afflictions!
 
-*Another Heirmos: Rejoice, O Isaiah...*
+*Another Irmos: Rejoice, O Isaiah...*
 *Troparion 1:*
 Having become a divine Hierarch, thou didst keep all the commandments of Christ, therefore thou didst become a divine guardian of the faithful; from every calamity and affliction protect us, O Father Nicholas!
 

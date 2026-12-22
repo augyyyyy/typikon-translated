@@ -10,7 +10,7 @@ Heaven showed forth the victory of the Cross unto the ruler of piety and God-wis
 *I praise the all-praised maiden.*
 *A creation of John. Tone 8.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone has been gloriously glorified.[^1348]
 
 *Troparia:*
@@ -23,7 +23,7 @@ Having desired the beauty of the Good One of all, of thy most beautiful heart, O
 *Theotokion:*
 O most pure Mother of God, who beyond nature gavest birth unto the incarnate, co-eternal, and super-divine Word: we sing of thee.[^1352]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The rod is taken as an image of a mystery, for by its budding it predetermines the priest; and for the Church that was previously barren, now the Tree of the Cross has blossomed forth, for her strength and confirmation.[^1353]
 
 *Troparia:*
@@ -31,7 +31,7 @@ As the rock, being struck, poured forth water for a disobedient and hard-hearted
 
 When Thy most pure side was pierced with a spear, water with blood flowed forth, renewing the testament and washing away sin; for the Cross is the boast of the faithful, and the strength and confirmation of kings.[^1355]
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Thou art the confirmation of those that flee unto Thee, O Lord; Thou art the light of those darkened, and my spirit sings of Thee.[^1356]
 
 *Troparia:*
@@ -57,7 +57,7 @@ By the streams of thy blood, O martyr of Christ, thou dost ever work a deluge fo
 *Glory, Both now, of the Feast, in the same tone:*
 In the midst of Eden a tree sprouted death, but in the midst of all the earth a Tree blossomed forth life; for having tasted of the first, though being incorruptible, we became corruptible; but having obtained the second, we enjoyed incorruption. For by the Cross, as God, Thou savest the human race.[^1363]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation, I understood Thy works, and I glorified Thy divinity.[^1364]
 
 === LEAF p203 === (Fol. 101r)
@@ -69,7 +69,7 @@ The four-part host of the people holy encamp, marching before the image of the t
 
 Being wondrously stretched out, the Cross shed forth sunbeams, and the heavens declared the glory of our God [LXX Ps. 18:2].[^1368]
 
-*Another Canon [of the Saint]. The same Heirmos.*
+*Another Canon [of the Saint]. The same Irmos.*
 
 *Troparia:*
 Having fashioned thyself as an undefiled mirror of divine understandings, as a most radiant beacon among the female sufferers, O martyr, thou didst shine forth.[^1369]
@@ -83,7 +83,7 @@ Patiently suffering, thy face, O martyr, was radiantly adorned with wounds, and 
 *Theotokion:*
 Grant us cleansing of our ignorance, as Thou art sinless, and give peace unto Thy world, O God, through the prayers of her who gave Thee birth.[^1373]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O thrice-blessed Tree, whereon Christ the King and Lord was crucified, through which he who deceived by the tree fell, being deceived by Thee, God nailed in the flesh, Who grantest peace unto our souls![^1374]
 
 *Troparia:*
@@ -96,7 +96,7 @@ With incorruptible rays the divine Cross appeared unto the darkened nations that
 === LEAF p204 === (Fol. 101v)
 ...appropriates unto Christ Who was nailed upon it, Who grantest peace unto our souls.[^1377]
 
-*Another Canon [of the Saint]. Heirmos:*
+*Another Canon [of the Saint]. Irmos:*
 Rising at dawn we cry unto Thee, O Lord: Save us! For Thou art our God; besides Thee we know none other.[^1378]
 
 *Troparia:*
@@ -109,7 +109,7 @@ Grant me enlightenment and peace, O all-praised one, resolving the much-troubled
 *Theotokion:*
 We hymn thee as Mother of God after childbirth, for thou in the flesh hast borne the God-Word unto the world.[^1382]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 In the belly of the aquatic beast, Jonah stretched out his hands in the form of a cross, clearly prefiguring the saving Passion; thence emerging on the third day, he depicted the supramundane Resurrection of Christ God nailed in the flesh, Who enlightened the world by His three-day Resurrection.[^1383]
 
 *Troparia:*
@@ -117,7 +117,7 @@ Bent by old age and weighed down by infirmity, Jacob straightened himself up, ha
 
 Having laid his hands crosswise upon the youths, the divine Israel showed forth their heads, as the elder glory, the people serving the Law; therefore, seeming thus to be deceived, he changed not the life-bearing image; for the newly established people of Christ God, they cried, shall abide, being walled about by the Cross.[^1385]
 
-*Another Canon [of the Saint]. Heirmos:*
+*Another Canon [of the Saint]. Irmos:*
 Grant me a robe of light, O Thou Who clothest Thyself with light as with a garment [LXX Ps. 103:2], O most merciful Christ our God![^1386]
 
 *Troparia:*
@@ -139,7 +139,7 @@ In thy suffering thou didst contest well, and after death thou sanctifiest us wi
 *Ikos:*
 The temple of the all-praised one appeared as a paradise, having in the midst as a tree of immortality her honorable body. Those who gather its fair-flowering fruits are quickly sanctified; for beholding it, they marvel: How does the dead body, as if alive, pour forth blood, making all things fragrant? Therefore with diligence come with me, all ye humble ones, and let us cleanse ourselves of every defilement, kissing this, and let us draw forth the grace of wonders![^1392]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The mindless decree of the impious tormentor shook the people, breathing threatening and God-hated blasphemy; yet the three youths were not terrified by bestial rage, nor by the devouring fire; but when the dew-bearing Spirit blew against it, being with the fire they sang: O God of our fathers, and our God, blessed art Thou![^1393]
 
 *Troparia:*
@@ -149,7 +149,7 @@ Disobedience dissolved the commandment of God, and the tree brought death unto m
 
 Israel, seeing things to come, embraces the top of the staff of Joseph, manifesting the mighty power of the kingdom, as the most glorious Cross shall prevail; for this is the victorious boast of kings, and light unto those that cry with faith: O God of our fathers, and our God, blessed art Thou![^1396]
 
-*Another Canon [of the Saint]. Heirmos:*
+*Another Canon [of the Saint]. Irmos:*
 The youths who went down from Judea to Babylon of old trampled down the flame of the furnace by faith in the Trinity, singing: O God of our fathers, blessed art Thou![^1397]
 
 === LEAF p206 === (Fol. 102v)
@@ -165,7 +165,7 @@ Mystically the Bridegroom, having come into the furnace unto the all-honorable b
 *Theotokion:*
 As Thou wast pleased to establish our salvation, O Savior, Thou didst dwell in the womb of the Virgin, whom Thou didst show forth as an advocate unto the world: O God of our fathers, blessed art Thou![^1402]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 O youths equal in number to the Trinity, bless God the Father, the Creator; hymn the Word Who came down and changed the fire into dew; and supremely exalt the all-holy Spirit Who gives life unto all, unto the ages![^1403]
 
 *Troparia:*
@@ -175,7 +175,7 @@ Ye earthly-born, ministers of the grace of the Cross, upon which Christ God stoo
 
 Rejoice, ye faithful Christian kings, pre-chosen by divine judgment; boast in the victorious weapon, having received from God the precious Cross; for in this the tribes of battles, seeking boldness, shall be scattered unto the ages![^1406]
 
-*Another Canon [of the Saint]. Heirmos:*
+*Another Canon [of the Saint]. Irmos:*
 The King of heaven, Whom the angelic hosts hymn: praise and supremely exalt Him unto all ages![^1407]
 
 *Troparia:*
@@ -194,7 +194,7 @@ Thou didst not receive a soul-corrupting death, O pure one, but with good boldne
 *Theotokion:*
 Thou drivest away the assaults of misfortunes and the attacks of passions, O Virgin; therefore we sing of thee unto all ages.[^1412]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Death, which came upon the race through the eating of the tree, has been abolished today through the Cross; for the universal ancestral curse has been loosed through the budding forth of the pure Mother of God, whom all the heavenly Hosts magnify.[^1413]
 
 *Troparia:*
@@ -204,7 +204,7 @@ Those continually plunged in the darkness of the forefather, O Lord, Thou hast e
 
 That Thou mightest show unto the world an image to be worshiped, O Lord of the Cross, Thou hast depicted in all things as most glorious in the heavens, illumined with measureless light, an unconquerable panoply for the king; therefore all the heavenly Hosts magnify Thee.[^1416]
 
-*Another Canon [of the Saint]. Heirmos:*
+*Another Canon [of the Saint]. Irmos:*
 Thee, the Mother of the Most High God unwedded, Thee who beyond understanding hast given birth by a word unto the true God, higher than the most pure Hosts: with unceasing hymnody do we magnify.[^1417]
 
 *Troparia:*

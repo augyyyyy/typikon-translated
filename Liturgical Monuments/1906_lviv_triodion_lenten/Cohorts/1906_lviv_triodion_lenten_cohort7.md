@@ -4,7 +4,7 @@ By the prayers of Thine incorporeal ministers, O Christ, of Thy Forerunner, disc
 
 *Then we read in Saint Ephrem the words concerning the departed Fathers, at page 203. Psalm 50. Canon of the holy patron of the monastery to 6; and of the saints to 8. We chant the stichologia, and sing unto the Lord:*
 
-*Ode 1, Tone 8. Heirmos: Let us send up a song, O ye peoples:*
+*Ode 1, Tone 8. Irmos: Let us send up a song, O ye peoples:*
 
 All of us in spiritual songs, let us with one accord praise our divine Fathers who shone forth in ascetical struggles: whom Egypt, the Thebaid, and Libya brought forth, every place, city, and land.[^154]
 
@@ -31,13 +31,13 @@ Three consubstantial Persons I hymn, of one essence: the unbegotten Father, the 
 *Now and ever, Theotokion:*
 Rejoice, all-holy temple, bedewed fleece, sealed fountain of the stream of immortality; preserve thy city, O Lady, unshaken from diverse adversaries.
 
-*Heirmos:*
+*Irmos:*
 *Let us send up a song, O ye peoples, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying aloud: We sing unto Thee, the only Master.*
 
 *The second ode we do not chant in the Psalter, but we chant the refrain:*
 *Venerable Fathers, pray to God for us.*
 
-*Ode 2. Heirmos:*
+*Ode 2. Irmos:*
 *See, see that I am your God, born of the Father before the ages, and conceived in these latter times without a man from the Virgin, and having dissolved the sin of the forefather Adam, as Lover of mankind.*
 
 === LEAF p62 ===
@@ -64,7 +64,7 @@ Thou alone didst bring a marvelous birth unto humanity; thou alone didst not ren
 
 *Katavasia: See, see:*
 
-*Ode 3. Heirmos: There is none holy as the Lord:*
+*Ode 3. Irmos: There is none holy as the Lord:*
 
 Entering into another paradise of the divine Fathers' virtues, tasting of the ever-bestowing, living delight of this flower, faithfully praising them.
 
@@ -88,7 +88,7 @@ O consubstantial Trinity and super-divine Unity, union in division, and possessi
 *Now and ever, Theotokion:*
 Moses described thee beforehand as the tabernacle fashioned by God, covered by the Seraphim, the Holy of Holies, prefiguring thy pure childbirth, O Virgin, when Christ was inscribed in the flesh.
 
-*Heirmos:*
+*Irmos:*
 *There is none holy as the Lord, and none righteous as our God, Whom all creation hymns: there is none righteous beside Thee, O Lord.*
 
 *Sessional hymn, Tone 5. Model: Speedily anticipate:*
@@ -103,7 +103,7 @@ Having loosed the bonds of passions, ye were joined unto the love of the Master,
 *Now and ever, Theotokion. Model:*
 I have sunk into the mire of sins, and there is no standing in me; terribly hath the tempest of my transgressions overwhelmed me; but as thou hast borne the Word, the only Lover of mankind, look upon me thy servant, I pray thee, deliver me from sin and soul-corrupting passions, and from every affliction of the avenger, O Lady, that rejoicing I may sing: Pray unto Christ God, to grant me remission of transgressions, for thee have I thy servant as my hope.
 
-*Ode 4. Heirmos: From the overshadowing mountain, O Word:*
+*Ode 4. Irmos: From the overshadowing mountain, O Word:*
 
 A beacon pouring forth myrrh is the divine Hilarion, a spiritual mountain the great Hesychius; with them let Hierax be honored, and Icnesion the eminently glorious, with Joseph.
 
@@ -130,7 +130,7 @@ Rejoice, spacious Dwelling of God; rejoice, Ark of the New Covenant; rejoice, ho
 *Katavasia:*
 *From the overshadowing mountain, O Word, the prophet, having perceived with divine vision that Thou wast to be incarnate of the only Birth-giver of God, with fear gave glory to Thy power.*
 
-*Ode 5. Heirmos: The gloom of passions:*
+*Ode 5. Irmos: The gloom of passions:*
 
 Come, let us behold the ever-living flowers of Eden's paradise, the God-sprouted wonders of the Fathers, of which the Lord is the only Husbandman.
 
@@ -153,7 +153,7 @@ O all-pure one who by the Word gavest birth unto the Word beyond all word, prayi
 *Katavasia:*
 *The gloom of passions, as if from deep night delivering me, vouchsafe my spirit to keep morning vigil, I pray Thee, unto the light of the day of Thy commandments, O Christ.*
 
-*Ode 6. Heirmos: Held fast am I, receive me:*
+*Ode 6. Irmos: Held fast am I, receive me:*
 
 All-honorable Fathers our guides, whose are the divine sufferings, whose the roots, whose the healings: for who more than these hath shown the power of wonders?
 
@@ -174,7 +174,7 @@ Thee, O unoriginate Trinity and divine Unity, Light and Lights I hymn, Life and 
 *Now and ever, Theotokion:*
 From thy root sprouted the Flower of life; leap for joy, O righteous Jesse: Christ God, Who saves the world from the pure Maiden.
 
-*Heirmos:*
+*Irmos:*
 *Held fast am I by many sins, receive me, O Lover of mankind, falling down before Thy compassions, as the prophet, O Lord, and save me.*
 
 *Kontakion, Tone 8. Model: As firstfruits:*
@@ -193,7 +193,7 @@ On this day we celebrate the memory of all the saints who have shone forth in as
 === LEAF p66 ===
 by the example of these unto the stadium of the virtues, and to arm ourselves valiantly against the passions and against demons: and setting forth a certain pattern, that if we also offer equal diligence unto them, there shall be no obstacle to accomplish all that they also accomplished, and to be accounted worthy of the same honors: for these also shared the same nature with us. And concerning the eating of cheese, some say that Emperor Heraclius instituted this, having previously been observed in few places: for having waged war against Chosroes and the Persians for six years, the Emperor promised unto God that if he should prevail over them, he would propose this, and leave it in the midst between fasting and food, which he also did. But I deem rather that even if this occurred, it was also devised by the holy Fathers for the sake of a certain pre-purification, that being led from meats and much eating straightway into extreme non-eating, we might not be terrified. And in another manner, we are harmed by bodily custom, but having gently and little by little instructed us, and holding us back from delicacies, like unbridled horses running unto food, we may receive the bridle of the Fast. For as they did with parables concerning the soul, so also they prudently ordered concerning the body, cutting off little by little the stumbling blocks unto the Fast. By the prayers of all Thy venerable ones, O Christ our God, have mercy on us. Amen.
 
-*Ode 7. Heirmos: The Hebrew children:*
+*Ode 7. Irmos: The Hebrew children:*
 
 Come, let us duly offer hymns unto the women who lived venerably and equal-to-the-angels, by whose prayers let us cry aloud: O God, save us all.
 
@@ -218,7 +218,7 @@ Birth-giver of God, Virgin who bore the Savior and Master of the world, O blesse
 *Katavasia:*
 *The Hebrew children in the furnace, and Thou Who didst change the flame into dew, who bore Thee after childbirth: Blessed art Thou, O God of our fathers.*
 
-*Ode 8. Heirmos: On the holy mountain:*
+*Ode 8. Irmos: On the holy mountain:*
 
 Shepherds and wise teachers, hierarchs of Christ's Church, with the venerable ones let us all hymn, singing unto the Lord and exalting Him unto all ages.
 
@@ -248,7 +248,7 @@ Thou hast appeared as the Mountain of God, O Birth-giver of God, in which Christ
 
 *And More honorable than the Cherubim is chanted:*
 
-*Ode 9. Heirmos: That which was manifested on the mountain to the lawgiver:*
+*Ode 9. Irmos: That which was manifested on the mountain to the lawgiver:*
 
 Who shall declare the boldness of Ambrose? And how shall one utter the wisdom of Hierotheus, and of these God-wise Alexanders the steadfastness in faith?[^189]
 
@@ -345,7 +345,7 @@ Adam was expelled from Paradise through food; therefore sitting opposite it he w
 
 *Composition of Christopher the Protosynkellos.*[^202]
 
-*Ode 1. Heirmos: As upon dry land:*
+*Ode 1. Irmos: As upon dry land:*
 
 Come, my passion-laden soul, lament thy deeds today, remembering the first stripping in Eden, through which thou wast cast out from sweetness and unceasing joy.
 

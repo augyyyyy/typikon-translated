@@ -1,5 +1,5 @@
 === LEAF p181 ===
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Let every earthborn mortal leap for joy, enlightened by the Spirit; and let the nature of the bodiless minds celebrate, honoring the sacred festival of the Mother of God, and cry aloud: Rejoice, all-blessed Mother of God, pure Ever-Virgin!
 
 *Troparion:*
@@ -14,7 +14,7 @@ Thou hast soared up unto the unwaning Light, O glorious one, having been deliver
 *Theotokion:*
 God, desiring to deify me wholly, is united wholly unto thee, and a mystery incomprehensible unto all is newly wrought: thou givest birth, an incorrupt Virgin, and God is seen in the flesh; Whom honoring, we now bless thee, O Mary, even as thou thyself didst foretell.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 God the Word, Who by ineffable wisdom came to renew Adam, who through eating had fallen grievously into corruption, and was ineffably incarnate for our sake of the Holy Virgin, we the faithful magnify with one accord in hymns.
 
 *Troparion:*
@@ -115,10 +115,10 @@ The Master of all appeared unto us mystically in the streams of the Jordan, to c
 
 *Glory... Both now... the same.*
 
-*Canon of the Feast with the Heirmos on 8, and of the Saint on 4.*
+*Canon of the Feast with the Irmos on 8, and of the Saint on 4.*
 
 *Canon of the Feast, Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Israel traversed the sea's surge tossed with billows, which straightway appeared as dry land; and the black deep, a watery tomb, covered together the Egyptian captains, by the mighty strength of the right hand of the Sovereign.
 
 *Troparion of the Feast:*
@@ -130,7 +130,7 @@ O Word without beginning, being buried together with the streams for Thy sake, T
 *Canon of the Saint, whose Acrostic is:*
 By thy prayer grant me grace, O martyr.
 *By Theophanes. Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 He Who was cut cleaved the uncut, and the sun saw the earth which it had not seen; the water drowned the cruel enemy, and Israel passed through the impassable. And a song was sung: Let us sing unto the Lord, for He is gloriously glorified!
 
 *Troparion of the Saint:*
@@ -148,7 +148,7 @@ Quickened by the strength of the Spirit, and clothed with divine power, O blesse
 *Theotokion:*
 O Mother of God, thou all-immaculate and all-pure Mother, remaining a Virgin, thou didst give birth unto the Incarnate One, Who was formerly bodiless, Who for our sake became poor by the wealth of His tender mercy, and saved those who cry unto Him: for He is gloriously glorified!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 As many of us as have been released from the ancient snares, and from the food of lions whose limbs are crushed, let us rejoice and open wide our mouth, weaving words of song from words, whereby He delights in the gifts given unto us.
 
 *Troparion of the Feast:*
@@ -157,7 +157,7 @@ He who previously planted death in creation, having transformed himself into the
 *Troparion of the Feast:*
 The Master draws unto Himself the God-fashioned nature that was buried within the confines of the tyrant's belly; the renewal of earthborn mortals is born again, as the Sovereign accomplishes a mighty deed; for He came desiring to cleanse it.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Thou art the confirmation of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit praises Thee.
 
 *Troparion of the Saint:*
@@ -187,7 +187,7 @@ As a good soldier of Christ the God of all, strengthened by His grace, thou dids
 *Glory... Both now... of the Feast:*
 He Who is gloriously clothed with light as with a garment hath surrounded Himself with the streams of the Jordan; wherein Thou, O Word of God, hast renewed the nature of Adam that was broken by evil disobedience. Therefore we praise Thee, and all of us glorify Thy holy appearance.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Purified by the fire of mystical contemplation, singing of the renewal of men, the prophet proclaims a voice inspired by the Spirit, revealing the incarnation of the ineffable Word, by Whom the dominions of the mighty were shattered.
 
 *Troparion of the Feast:*
@@ -199,7 +199,7 @@ Having clearly foreseen the very Word That was named, the herald cries aloud unt
 *Troparion of the Feast:*
 Bearing a life-creating pasture within Himself, God the Word lays low the many snares that had crept into the dens of dragons, and entraps him who had wounded the universal race; having destroyed him, He delivers creation.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Thou art my strength, O Lord, Thou art also my power; Thou art my God, Thou art my rejoicing, Who, without leaving the bosom of the Father, didst visit our poverty. Therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind!
 
 *Troparion of the Saint:*
@@ -220,7 +220,7 @@ Enrolled in the martyr army, thou didst receive an immovable kingdom; newly slai
 *Theotokion:*
 The Heavenly One became like unto those on earth, and made them heavenly; and having suffered in a passible nature, He granted communion in divine impassibility: knowing Him Who was born of thee, the unwedded Maiden and Mother of God, we glorify Him.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Having washed away the venom of the dark and defiled enemy by the cleansing of the Spirit, we have arrived at a new, untrodden path, leading unto unapproachable joy, accessible only unto those with whom God is reconciled.
 
 *Troparion of the Feast:*
@@ -229,7 +229,7 @@ The Creator, seeing him whom He had formed of dust held fast in the dark of tran
 *Troparion of the Feast:*
 With piety let us eagerly run unto the most pure streams of the saving flow, beholding the Word born of the Incorrupt One, drawing forth to satisfy our divine thirst, sweetly healing the sickness of the world.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 Why hast Thou cast me off from Thy presence, O Light never setting? and why hath foreign darkness covered me, the wretched one? But convert me, and direct my ways unto the light of Thy commandments, I pray Thee.
 
 *Troparion of the Saint:*
@@ -247,7 +247,7 @@ Having an inclination of mind that naturally hates evil, thou didst piously reje
 *Theotokion:*
 Following the utterance of thy lips, O all-pure one, we call thee blessed; for the Lord, having truly done great things unto thee, hath magnified thee, and by being born of thy womb, hath shown thee to be the true Mother of God.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 With an all-blessed voice the Father bore witness unto the Desired One, Whom He brought forth from His belly: "Yea," He says, "this consubstantial Son, being radiant, hath sprung forth from the human race; My living Word, and a man through providence."
 
 *Troparion of the Feast:*
@@ -256,7 +256,7 @@ From the deep-sea beast, strangely tossing in the belly three nights, the prophe
 *Troparion of the Feast:*
 When the heaven of all-bright scriptures opened, the disciple sees the Spirit sent from the Father, abiding upon the most pure Word, having descended as a dove in an ineffable manner, and appearing unto the people who came unto the Master.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 The abyss of sins and the storm of transgressions confound me, and drag me into the deep of oppressive despair; but stretch forth Thy mighty hand unto me as unto Peter, O Helmsman, and save me!
 
 *Troparion of the Saint:*
@@ -280,7 +280,7 @@ Today Thou hast appeared unto the universe, and Thy light, O Lord, hath been sig
 *Ikos of the Feast:*
 Unto Galilee of the Gentiles, unto the land of Zebulun and the land of Naphtali, as the prophet said, Christ, a great Light, hath shone forth.[^1199] Unto those who sat in darkness a bright ray hath appeared, shining forth from Bethlehem, or rather from Mary; the Lord, the Sun of Righteousness, shines His beams upon the whole universe. Therefore, all ye who are naked from Adam, come, let us clothe ourselves in Him, that we may be warmed; for He covers the naked, and enlightens those in darkness. Thou hast come and appeared, O unapproachable Light!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The lofty furnace-flame burned the heads of the dragons in the stream, bearing the pious youths and quelling the unbearable gloom from sin, which He wholly washes away with the dew of the Spirit.
 
 *Troparion of the Feast:*
@@ -292,7 +292,7 @@ When the Jordan was divided of old, the people of Israel passed through on dry g
 *Troparion of the Feast:*
 We know that the all-destructive flood was formerly sent mercifully to remove the corruption of all, O Thou Who hast wrought great and marvelous things! And now, O Christ, Thou hast drowned sin because of Thy tender-heartedness and the salvation of mankind.
 
-*Another Canon. Heirmos:*
+*Another Canon. Irmos:*
 The fire in Babylon of old was put to shame by God's condescension; therefore the youths in the furnace, dancing with joyful foot as in a meadow of flowers, sang: Blessed art Thou, O God of our fathers!
 
 *Troparion of the Saint:*

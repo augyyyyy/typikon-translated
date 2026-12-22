@@ -3,7 +3,7 @@
 
 ...deliver me from [irrational] deeds, that in rational words of honor I may praise thee.
 
-*Other Heirmos [for Canon 2]:*
+*Other Irmos [for Canon 2]:*
 *Upon earth, O Invisible One, Thou wast seen, and with men Thou didst willingly dwell, O Incomprehensible One; and rising early at dawn unto Thee, we praise Thee, O Lover of mankind.*
 
 *Canon 2, Ode 5, Troparion 1:* Being enlightened with the three-sun light of the Father, the Son, and the Spirit, O faithful, let us praise the one Godhead with the angelic hosts.
@@ -15,7 +15,7 @@
 *Theotokion:*
 Having descended from heaven, O all-pure Theotokos, the Archangel Gabriel announced unto thee the good tidings of giving birth without seed unto the Giver of life, O Maiden.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *O Lover of mankind, despise not him who hath come unto the end of the ages and is in peril of perishing through the surges of afflictions, crying out: Save me, O Savior, as Thou didst save the Prophet from the sea-monster.*
 
 *Canon 1, Ode 6, Troparion 1:* I was exalted in mind like the ancient Pharisee; through transgression I fell down fiercely, and seeing me the deceiver rejoices. O Christ, Who didst humble him by the Cross: have compassion on me who now have humbled myself.
@@ -29,7 +29,7 @@ Having descended from heaven, O all-pure Theotokos, the Archangel Gabriel announ
 *Theotokion:*
 The ark of the covenant, the truly holy table, our mercy-seat, the ensouled church of God, the all-golden lampstand, the true Mother of the Creator do we praise in song.
 
-*Other Heirmos [for Canon 2]:*
+*Other Irmos [for Canon 2]:*
 *Jonah, being a natural image of the dwelling in the lowest Hades, cried out: Lead up my life from corruption, O Lover of mankind.*
 
 === LEAF p292 ===
@@ -42,7 +42,7 @@ The ark of the covenant, the truly holy table, our mercy-seat, the ensouled chur
 *Theotokion:*
 The Word that took up His abode in thee showed thee to be an ever-flowing fountain of healings; heal therefore the wounds of my soul, O Virgin Theotokos.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The three youths in the furnace, prefiguring the Trinity, trampled the fiery threatening, and singing cried aloud: Blessed art Thou, O Lord God of our fathers.*
 
 *Canon 1, Ode 7, Troparion 1:* My time is ending, O my soul! The departure is at the doors; show forth therefore the fruits of repentance. Before the doors are shut, cry out unto Christ: O Lord, save me.
@@ -56,7 +56,7 @@ The Word that took up His abode in thee showed thee to be an ever-flowing founta
 *Theotokion:*
 O fountain pouring forth the water of remission, dry up the torrents of my transgressions, granting me a cloud of tears, that I may ever praise thee as the Theotokos.
 
-*Other Heirmos [for Canon 2]:*
+*Other Irmos [for Canon 2]:*
 *The proud tormentor became a plaything of children; for having trampled the sevenfold flame as dust, they sang: Blessed art Thou, O Lord God of our fathers.*
 
 *Canon 2, Ode 7, Troparion 1:* Beholding with steadfast mind and valiant eye, through communion in the primal splendor ye become secondary lights, O angelic choirs, crying: Blessed art Thou, O God of our fathers. *(Twice)*
@@ -71,7 +71,7 @@ O fountain pouring forth the water of remission, dry up the torrents of my trans
 *Theotokion:*
 Incarnate didst thou bear the unoriginate Word, O Theotokos, Who is from the Father without mother before all ages, by a divine birth. Blessed, O Lady, is the Fruit of thy womb.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Unto the Lord Who by divine power descended into the flame unto the Hebrew youths, and appeared: O ye priests, bless Him, and exalt Him above all unto all ages.*
 
 *Canon 1, Ode 8, Troparion 1:* Through mocking, Ham became a servant by his father's sentence; what wilt thou do, O my soul, having enslaved thyself to passions, and laughing disorderly, and having no shame before the Heavenly Father?
@@ -85,7 +85,7 @@ Incarnate didst thou bear the unoriginate Word, O Theotokos, Who is from the Fat
 *Theotokion:*
 By the excess of a prodigal life, I have now drawn near unto Hades; having exceeding great tender compassion, O Maiden, as having ineffably given birth unto the compassionate God, have compassion and save me.
 
-*Other Heirmos [for Canon 2]:*
+*Other Irmos [for Canon 2]:*
 *With immaterial flame the God-beholding youths withered the flame of material fire, and sang: Bless the Lord, all ye works of the Lord.*
 
 *Canon 2, Ode 8, Troparion 1:* As Creator of all, Thou didst conceive the Angels in mind, and they stood before Thee with fear, crying: Bless the Lord, all ye works of the Lord; praise and exalt Him above all unto the ages.
@@ -105,7 +105,7 @@ By the excess of a prodigal life, I have now drawn near unto Hades; having excee
 The Word of the Father, incarnate beyond word, hast thou born, O Virgin Mother of God, Whom all works praise as Lord and exalt above all unto all ages.
 
 *Then: "My soul doth magnify the Lord."*
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Upon Mount Sinai Moses beheld thee in the bush, who didst unburnt conceive the Fire of the Godhead in thy womb; and Daniel beheld thee as the unhewn mountain; and Isaiah cried: A rod that sprouted from the root of David.*
 
 *Canon 1, Ode 9, Troparion 1:* Jacob received the birthright of old through temperance; but Esau gave away his primogeniture, having not restrained his belly. How evil is intemperance, and how great is temperance! Flee from what is unfitting; love, O my soul, the increase of good things.
@@ -119,7 +119,7 @@ The Word of the Father, incarnate beyond word, hast thou born, O Virgin Mother o
 *Theotokion:*
 O radiant chamber of the Master, show me to be a house of light; O impassable gate, open unto me the paths of repentance; O holy earth, guide me unto the land of the meek, O Lady, and show me free from every dominion of passions.
 
-*Other Heirmos [for Canon 2]:*
+*Other Irmos [for Canon 2]:*
 *Wounded, O Pure One, by the sweet dart of thy most pure childbirth, marveling at thy much-desired beauty, with angelic songs we worthily magnify thee as Mother of God.*
 
 === LEAF p295 ===
@@ -221,7 +221,7 @@ O holy Theotokos among women, unwedded Mother! Pray Him Whom thou didst bear, th
 
 *On Monday at Compline,*
 *Canon to the Most Holy Theotokos.*
-*Tone 3. Ode 1. Heirmos:*
+*Tone 3. Ode 1. Irmos:*
 *He Who of old by His divine bidding gathered the waters into one gathering, and divided the sea for the people of Israel: this is our God, most glorified; unto Him alone let us sing, for He hath been glorified.*
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -239,7 +239,7 @@ O holy Theotokos among women, unwedded Mother! Pray Him Whom thou didst bear, th
 
 ...soul may be richly watered with tears, and vouchsafe me, O Lady, to bring forth fruit a hundredfold, and fill my heart with all gladness, that I may glorify thee.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *O Almighty Master, Who didst bring all things into being from non-existence, created by the Word, perfected by the Spirit: establish me in Thy love.*
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -251,7 +251,7 @@ O holy Theotokos among women, unwedded Mother! Pray Him Whom thou didst bear, th
 
 *Both now:* Deliver thy servant, O all-immaculate One, from Gehenna and from every other threatening at the hour of judgment, and make me a partaker of the kingdom of thy Son and God.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Thou hast set toward us a steadfast love, O Lord; for Thou didst give Thine only-begotten Son unto death for our sake. Therefore we cry unto Thee in thanksgiving: Glory to Thy power, O Lord.*
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -263,7 +263,7 @@ O holy Theotokos among women, unwedded Mother! Pray Him Whom thou didst bear, th
 
 *Both now:* When in the night the Bridegroom shall come to judge the earth, then vouchsafe me, O Pure One, to go forth unto His meeting with a radiant lamp, and to bow down before His coming.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Upon earth, O Invisible One, Thou wast seen, and with men Thou didst willingly dwell, O Incomprehensible One; and rising early at dawn unto Thee, we praise Thee, O Lover of mankind.*
 
 === LEAF p300 ===
@@ -278,7 +278,7 @@ O holy Theotokos among women, unwedded Mother! Pray Him Whom thou didst bear, th
 
 *Both now:* Behold, O Pure One, the infirmity, behold the humiliation of my wretched soul, and the rising up of bodiless enemies, and deliver me from their harm.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *The uttermost abyss of sins hath compassed me, and my spirit fails; but stretch forth Thy high arm, O Master, and save me, O Helmsman, as Thou didst Peter.*
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -294,7 +294,7 @@ O holy Theotokos among women, unwedded Mother! Pray Him Whom thou didst bear, th
 *Sessional Hymn, Tone 3. Podoben: "Beholding the beauty of thy virginity" (Красотѣ̀ дѣ́вства):*
 O thou who didst bear the Merciful One in thy womb! Have compassion upon him who flees beneath thy protection, and asks from his soul for thy divine help, O Lady, and make him worthy of mercy; and when we stand before the Master of creation, deliver me, O Pure One, from eternal fire and every condemnation.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Of old, the three youths bowed not down to the golden image, the Persian object of worship, singing in the midst of the furnace: Blessed art Thou, O God of our fathers.*
 
 *Refrain: Most Holy Lady Theotokos, save us.*

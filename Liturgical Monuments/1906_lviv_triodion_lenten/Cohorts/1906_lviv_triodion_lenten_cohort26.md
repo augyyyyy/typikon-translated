@@ -33,12 +33,12 @@ Hear my supplication, O God, attend unto my prayer.
 *After the second stichology, we say the Sessional Hymn for the departed, Tone 5:*  
 **"Give rest, O our Savior..."** **"Thou Who didst shine forth from the Virgin..."**  
 *Concerning all these, direction was given on the past Saturday (see fol. 209).[^648] And a reading in the Hexaemeron.*  
-*We sing the canon of the Menaion, and of the saint of the monastery, and the four-ode canon according to their order. Here we do not chant the biblical canticles "Let us sing unto the Lord," but immediately say the Heirmos of the Menaion.*
+*We sing the canon of the Menaion, and of the saint of the monastery, and the four-ode canon according to their order. Here we do not chant the biblical canticles "Let us sing unto the Lord," but immediately say the Irmos of the Menaion.*
 
 === LEAF p253 ===
 *Four-ode canon, whose acrostic is:*  
 **Joseph chants these praises.**  
-*Composition of Lord Joseph. And the biblical odes are chanted. Ode 6, Tone 4. Heirmos: "I entered into the depths of the sea" (Прїидо́хъ во глꙋбины̑ морскї̑ѧ):*[^649]  
+*Composition of Lord Joseph. And the biblical odes are chanted. Ode 6, Tone 4. Irmos: "I entered into the depths of the sea" (Прїидо́хъ во глꙋбины̑ морскї̑ѧ):*[^649]  
 **"I entered into the depths of the sea..."**  
 *Troparia:*  
 With drops of your blood ye watered the hearts of the pious, but the ranks of the impious ye drowned as it were therein, O praiseworthy passion-bearers.
@@ -50,7 +50,7 @@ Thou wast laid in the lowest pit: unto those who have died in the faith, O Word,
 *Theotokion:*  
 That with unceasing voices we may praise thee, O Virgin, receive these our voices, and entreat Thy Son that we may receive cleansing of our debts.
 
-*Another canon by Lord Theodore, Tone 8. Heirmos: "Take hold of me, O Lover of mankind" (Содержи́ма мѧ̀ прїимѝ Человѣколю́бче):*[^650]  
+*Another canon by Lord Theodore, Tone 8. Irmos: "Take hold of me, O Lover of mankind" (Содержи́ма мѧ̀ прїимѝ Человѣколю́бче):*[^650]  
 **"Take hold of me, O Lover of mankind..."**  
 *Troparia:*  
 Now is the solemn feast of the martyrs: let us assemble, and blessing their all-honorable sufferings, let us hymn Christ Who crowned them.
@@ -69,12 +69,12 @@ Ye feared not fire, nor sword, nor death, and preserved the confession of salvat
 *Verse: Their souls shall dwell among good things.*  
 Free among the dead, as Thou art the Author of life and death, do Thou give rest unto those whom Thou hast taken, and make them dwell in Thy courts, O Lover of mankind.
 
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 Take hold of me, O Lover of mankind, who am held fast by many sins, and who fall down before Thy compassions, as Thou didst the Prophet, O Lord, and save me.
 
 *Kontakion: With the saints give rest...*  
 *Ikos: Thou alone art immortal... (see fol. 17).[^651]*  
-*Ode 7, Tone 4. Heirmos: "Three youths" (Ю҆́ношы трѝ):*[^652]  
+*Ode 7, Tone 4. Irmos: "Three youths" (Ю҆́ношы трѝ):*[^652]  
 **"Three youths in Babylon..."**  
 *Troparia:*  
 Unto whom, O my soul, loving passions, hast thou truly become like unto the irrational beasts? Whom hadst thou who surpassed thee in sins? Cry aloud unto Christ: Save me, O Good One!
@@ -87,7 +87,7 @@ O Most High, rich in mercy and Good, grant remission unto Thy servants who have 
 *Theotokion:*  
 Thou hast borne beyond the laws of nature the Creator Who is above man, O Pure One; Him do thou therefore entreat, to overlook now the lawlessness and transgressions of all.
 
-*Another canon. Heirmos: "Thou Who by an angel savedst the youths" (А҆́гг҃ломъ ѻ҆́троки):*[^653]  
+*Another canon. Irmos: "Thou Who by an angel savedst the youths" (А҆́гг҃ломъ ѻ҆́троки):*[^653]  
 **"Thou Who by an angel savedst the youths..."**  
 *Troparia:*  
 Thou Who hast shown the memorials of the honorable martyrs to be the joy of Thy Church and spiritual consolation: blessed art Thou unto the ages, O Lord God of our fathers.
@@ -106,10 +106,10 @@ O choir of martyrs chosen of God, make thy servants worthy to be worshipers of t
 *Verse: Blessed are they whom Thou hast chosen and taken, O Lord.*  
 O Treasure of life, immortal King, account worthy of Thine eternal life Thy servants whom Thou hast chosen in faith and hope.
 
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 Thou Who by an angel savedst the youths from the fire, and turned the roaring furnace into dew: blessed art Thou, O God of our fathers.
 
-*Ode 8, Tone 4. Heirmos: "O Redeemer of all" (И҆зба́вителю всѣ́хъ):*[^654]  
+*Ode 8, Tone 4. Irmos: "O Redeemer of all" (И҆зба́вителю всѣ́хъ):*[^654]  
 **"O Redeemer of all, the Almighty..."**  
 *Troparia:*  
 Going with painless intent unto painful labors, O martyrs, ye gave over bodily sufferings; and having passed over unto painless delight, ye lighten every sickness of the heart.
@@ -122,7 +122,7 @@ Through the prayers of Thy martyrs, O Christ, send down Thy mercies upon all; an
 As thou hast borne the sinless God, blot out our sins by thy maternal prayers, O Theotokos, and save those who cry aloud: Bless the Lord, all ye works of the Lord!
 
 === LEAF p255 ===
-*Another canon. Heirmos: "The God-proclaiming youths" (Бг҃оглаго́ливі́и ѻ҆́троцы):*[^655]  
+*Another canon. Irmos: "The God-proclaiming youths" (Бг҃оглаго́ливі́и ѻ҆́троцы):*[^655]  
 **"The God-proclaiming youths in the furnace..."**  
 *Troparia:*  
 Having endured fiery torments like dew, O sufferers, ye cried aloud with joy: Bless the Lord, all ye works of the Lord!
@@ -143,10 +143,10 @@ By the prayers of the passion-bearers, O Christ Savior, vouchsafe Thy servants b
 Thou Who didst destroy the dominion of death by Thy rising from the dead, give rest unto those who have departed, together with Thine elect, that they may praise Thee, the Lord.
 
 *We praise, we bless, we worship the Lord.*  
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 The God-proclaiming youths in the furnace, trampling upon the fiery flame together with the fire, sang: Bless the Lord, all ye works of the Lord!
 
-*Ode 9, Tone 4. Heirmos: "Eve indeed by the disease" (Е҆́ва ᲂу҆́бѡ недꙋ́гомъ):*[^656]  
+*Ode 9, Tone 4. Irmos: "Eve indeed by the disease" (Е҆́ва ᲂу҆́бѡ недꙋ́гомъ):*[^656]  
 **"Eve indeed by the disease of disobedience..."**  
 *Troparia:*  
 Having established your understanding firmly upon the noetic Rock, O passion-bearers, without perversion ye conquered all the wiles of the enemy; therefore, establish me toward God by your prayers, who am perverted toward soul-destroying passions.
@@ -158,7 +158,7 @@ O Lover of mankind, Who alone art Good: vouchsafe Thy servants who have fallen a
 *Theotokion:*  
 Thy most holy womb was made the dwelling-place of Light, O All-Pure One; therefore faithfully I cry unto thee: Enlighten the pupils of my soul, and show the right path unto me who ever bless thee.
 
-*Another canon. Heirmos: "We magnify thee, the Mother of God" (Велича́емъ тѧ̀ Мт҃рь Бж҃їю):*[^657]  
+*Another canon. Irmos: "We magnify thee, the Mother of God" (Велича́емъ тѧ̀ Мт҃рь Бж҃їю):*[^657]  
 **"We magnify thee, the Mother of God..."**  
 *Troparia:*  
 We the faithful celebrate the memory of the martyrs, that we may become partakers of their glory, praising the suffering endurance of their struggles.
@@ -178,7 +178,7 @@ O intercessors of the world, passion-bearers of Christ, vouchsafe all to behold 
 *Verse: Blessed are they whom Thou hast chosen and taken, O Lord.*  
 Where the fountain of life wells forth, O Savior and God, and the enlightenment of the visitation of Thy countenance shines, there place those who have departed unto Thee.
 
-*Katavasia (Heirmos):*  
+*Katavasia (Irmos):*  
 We magnify thee, the Mother of God, and glorify thee, O Virgin Theotokos, as having given birth to the Savior of our souls.
 
 *Then, "It is truly meet..." Exapostilarion: "O Thou Who adornedst heaven with stars..." Glory... "Thou Who rulest over both the living..." Both now... Theotokion: "O sweetness of the angels..."*  
@@ -264,7 +264,7 @@ In paradise of old, through a tree the enemy stripped [us], by tasting bringing 
 *Songs of Ascents [Anabathmoi] of the Tone. Matins Gospel: "Having beheld the Resurrection of Christ..." Psalm 50.*  
 *Glory... Tone 8:* **"Open unto me the doors of repentance..."** *Both now...* **"Guide me in the paths of salvation..."** *Then Tone 6:* **"Have mercy on me, O God..."** **"The multitude of evil deeds done by me..."**  
 *Canon of the Resurrection, and of the Theotokos, on 6; then of the Triodion on 8, composition of Lord Theodore the Studite.*  
-*Tone 1, Ode 1. Heirmos: "It is the day of Resurrection, let us be radiant, O ye peoples" (Воскрⷭ҇нїя де́нь, просвѣти́мся лю́дїе):*[^670]  
+*Tone 1, Ode 1. Irmos: "It is the day of Resurrection, let us be radiant, O ye peoples" (Воскрⷭ҇нїя де́нь, просвѣти́мся лю́дїе):*[^670]  
 **"It is the day of Resurrection, let us be radiant, O ye peoples..."**  
 *Troparia:*  
 It is the day of celebration: by the rising of Christ, death has been shown to have vanished, the dawn of life has shone forth, Adam having arisen dances for joy; therefore let us cry aloud, singing the song of victory!

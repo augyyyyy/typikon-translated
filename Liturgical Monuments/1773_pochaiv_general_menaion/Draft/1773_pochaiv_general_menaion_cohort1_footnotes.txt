@@ -14,15 +14,15 @@
 [^14]: Tone 3 model *Бж҃е́ственныя вѣ́ры* (*Of the divine faith*, Greek *Θείας πίστεως*).
 [^15]: The Megalynarion (*Величанїе*) or Refrain (*Припѣвъ*) sung at the Polyeleos on feast days of a single prophet.
 [^16]: Tone 6 model *Милосе́рдїя две́ри* (*The gates of compassion*, Greek *Τῆς εὐσπλαγχνίας τὴν πύλην*).
-[^17]: Ode 1 Heirmos of Tone 6, *Я́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ* (*When Israel traversed the deep on foot*, Greek *Ὡς ἐν ἠπείρῳ πεζεύσας*).
-[^18]: Ode 3 Heirmos of Tone 6, *Нѣ́сть ст҃ъ, я́коже ты́* (*There is none holy like Thee*, Greek *Οὐκ ἔστιν ἅγιος ὡς σύ*).
-[^19]: Ode 4 Heirmos of Tone 6, *Хрїсто́съ моя̀ си́ла* (*Christ is my power*, Greek *Χριστός μου δύναμις*).
-[^20]: Ode 5 Heirmos of Tone 6, *Бо́жїимъ свѣ́томъ твои́мъ* (*With Thy divine light*, Greek *Τῷ θείῳ φέγγει σου*).
-[^21]: Ode 6 Heirmos of Tone 6, *Жите́йское мо́ре* (*Beholding the sea of life*, Greek *Τοῦ βίου τὴν θάλασσαν*).
+[^17]: Ode 1 Irmos of Tone 6, *Я́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ* (*When Israel traversed the deep on foot*, Greek *Ὡς ἐν ἠπείρῳ πεζεύσας*).
+[^18]: Ode 3 Irmos of Tone 6, *Нѣ́сть ст҃ъ, я́коже ты́* (*There is none holy like Thee*, Greek *Οὐκ ἔστιν ἅγιος ὡς σύ*).
+[^19]: Ode 4 Irmos of Tone 6, *Хрїсто́съ моя̀ си́ла* (*Christ is my power*, Greek *Χριστός μου δύναμις*).
+[^20]: Ode 5 Irmos of Tone 6, *Бо́жїимъ свѣ́томъ твои́мъ* (*With Thy divine light*, Greek *Τῷ θείῳ φέγγει σου*).
+[^21]: Ode 6 Irmos of Tone 6, *Жите́йское мо́ре* (*Beholding the sea of life*, Greek *Τοῦ βίου τὴν θάλασσαν*).
 [^22]: Tone 4 model *Ꙗ҆ви́лся є҆сѝ дне́сь* (*Thou hast appeared today*, Greek *Ἐπεφάνης σήμερον*).
-[^23]: Ode 7 Heirmos of Tone 6, *Росода́тельнꙋ ᲂу҆́бѡ пе́щь* (*An angel made the furnace shed dew*, Greek *Δροσοβόλον μὲν τὴν κάμινον*).
-[^24]: Ode 8 Heirmos of Tone 6, *И҆з̾ пла́мене преподо́бнымъ ро́сꙋ* (*From the flame Thou didst pour forth dew*, Greek *Ἐκ φλογὸς τοῖς ὁσίοις*).
-[^25]: Ode 9 Heirmos of Tone 6, *Бо́га человѣ́кѡмъ невозмо́жно ви́дѣти* (*It is not possible for men to behold God*, Greek *Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον*).
+[^23]: Ode 7 Irmos of Tone 6, *Росода́тельнꙋ ᲂу҆́бѡ пе́щь* (*An angel made the furnace shed dew*, Greek *Δροσοβόλον μὲν τὴν κάμινον*).
+[^24]: Ode 8 Irmos of Tone 6, *И҆з̾ пла́мене преподо́бнымъ ро́сꙋ* (*From the flame Thou didst pour forth dew*, Greek *Ἐκ φλογὸς τοῖς ὁσίοις*).
+[^25]: Ode 9 Irmos of Tone 6, *Бо́га человѣ́кѡмъ невозмо́жно ви́дѣти* (*It is not possible for men to behold God*, Greek *Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον*).
 [^26]: Tone 8 model *Ѡ҆ пресла́внагѡ чꙋдесѐ* (*O marvelous wonder*, Greek *Ὢ τοῦ παραδόξου θαύματος*).
 [^27]: The liturgical readings for the Divine Liturgy of a single prophet provide pericopes from the Epistles (1 Corinthians 12:7–11 on spiritual gifts, Hebrews 11:33–40 on the heroic faith of the prophets, or James 5:10–20 on prophetic patience and prayer) and Gospels (Matthew 23:34–39 or Luke 11:47–12:1 on the righteous prophets).
 [^28]: Tone 8 model *Что́ вы нарече́мъ* (*What shall we call you*, Greek *Τί ὑμᾶς καλέσωμεν*).

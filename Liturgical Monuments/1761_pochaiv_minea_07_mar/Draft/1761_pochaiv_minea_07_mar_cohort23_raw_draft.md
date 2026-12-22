@@ -8,7 +8,7 @@
 
 *Stavrotheotokion:* Beholding the Lamb and Shepherd and Deliverer upon the Cross, the Ewe-lamb cried out weeping, and bitterly wailing, cried aloud: The world indeed rejoices, receiving deliverance through Thee, but my womb burns, beholding Thy Crucifixion, which Thou endurest for the tender compassions of mercy, O long-suffering Lord, abyss of mercy and unemptying fount! Have compassion, and grant forgiveness of sins unto them that sing of Thy divine Passions in faith!
 
-*Ode 4. Heirmos:* I have heard, O Lord, the mystery of Thy dispensation; I considered Thy works, and glorified Thy Godhead.
+*Ode 4. Irmos:* I have heard, O Lord, the mystery of Thy dispensation; I considered Thy works, and glorified Thy Godhead.
 
 *Troparion:* As a most sweet-smelling flower-garden and an ensouled paradise of virtues, thou didst blossom forth with self-control, whereby thou nurturest all who honor thee.
 
@@ -22,7 +22,7 @@
 
 *Theotokion:* Him Who came under time, having timelessly shone forth from the Father, hast thou borne for us, O Mother of God; pray Him to save those who sing of thee!
 
-*Ode 5. Heirmos:* Why hast Thou cast me away from Thy presence, O Light unwaning, and alien darkness hath covered me, wretch that I am? But turn me back, and direct my paths unto the light of Thy commandments, I pray Thee!
+*Ode 5. Irmos:* Why hast Thou cast me away from Thy presence, O Light unwaning, and alien darkness hath covered me, wretch that I am? But turn me back, and direct my paths unto the light of Thy commandments, I pray Thee!
 
 *Troparion:* Having extinguished all the passions with the dew of thy ascetical struggles, O blessed father, abundantly by the divine fire of love and faith, thou wast a luminary of self-control, and an enlightenment of impassibility, and a son of the day.
 
@@ -32,7 +32,7 @@
 
 *Theotokion:* Following the words of thy lips, O all-immaculate one, we call thee blessed; for truly the Lord Who hath done great things with thee hath magnified thee,[^460] and He Who was born of thy womb hath shown thee to be the true Mother of God.
 
-*Ode 6. Heirmos:* Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou hear me, O God of my salvation!
+*Ode 6. Irmos:* Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou hear me, O God of my salvation!
 
 *Troparion:* Thou didst gather in thy soul the divine wealth of the Spirit: blameless prayer, purity, integrity, perpetual vigilance, and the labors of self-control, whereby thou wast known as the house of God.
 
@@ -48,7 +48,7 @@
 
 *Ikos:* Truly a house of God didst thou make thyself, O father, by thy divine virtues, manifestly adorning it like bright gold, setting forth faith, hope, and true love, expounding the divine laws; having trained thyself by self-control like an incorporeal being, having acquired understanding, courage, chastity, and humility, whereby thou wast exalted. Therefore, being enlightened by unceasing prayers, thou didst soar on the wings of secret visions, and didst receive the heavenly habitations, O John, our father and instructor.
 
-*Ode 7. Heirmos:* The children who came from Judea in Babylon of old trod down the flame of the furnace by faith in the Trinity, singing: O God of our fathers, blessed art Thou!
+*Ode 7. Irmos:* The children who came from Judea in Babylon of old trod down the flame of the furnace by faith in the Trinity, singing: O God of our fathers, blessed art Thou!
 
 *Troparion:* On the verdant pasture of the Kingdom on high, O father, thou didst nurture the flock, and with the rod of dogmas driving away the beasts of heresies, thou didst sing: O God of our fathers, blessed art Thou!
 
@@ -58,7 +58,7 @@
 
 *Theotokion:* From thy womb came forth the incarnate Lord of all, O Virgin; therefore, confessing thee to be the Mother of God in orthodox fashion, we cry unto thy Son: O God of our fathers, blessed art Thou!
 
-*Ode 8. Heirmos:* The King of heaven, Whom the angelic hosts hymn: Praise and exalt Him above all unto all ages!
+*Ode 8. Irmos:* The King of heaven, Whom the angelic hosts hymn: Praise and exalt Him above all unto all ages!
 
 *Troparion:* Having truly acquired thee as an ensouled pillar and an image of self-control, O father, we all honor thy memory, O John.
 
@@ -73,7 +73,7 @@
 **[Left Page — Fol. 111v]**
 *...unto the ages.*
 
-*Ode 9. Heirmos:* Let us people honor in song the pure Mother of God, who received the fire of the Godhead within her womb without being consumed, and magnify her in hymns.
+*Ode 9. Irmos:* Let us people honor in song the pure Mother of God, who received the fire of the Godhead within her womb without being consumed, and magnify her in hymns.
 
 *Troparion:* As a physician of those suffering in transgressions from God, O blessed one, thou wast shown forth as a destroyer and expeller of cunning spirits; therefore we call thee blessed.
 
@@ -105,7 +105,7 @@
 
 *Canon, whose acrostic is: With songs I crown the glorious Hypatius. A composition of lord Joseph.[^467] Tone 4.*
 
-*Ode 1. Heirmos:* The three mighty captains: He Who was born of the Virgin, drown the tripartite soul in the deep of impassibility, I pray Thee, that as upon a timbrel, in the mortification of the body, I may sing a hymn of victory unto Thee!
+*Ode 1. Irmos:* The three mighty captains: He Who was born of the Virgin, drown the tripartite soul in the deep of impassibility, I pray Thee, that as upon a timbrel, in the mortification of the body, I may sing a hymn of victory unto Thee!
 
 *Troparion:* Let us all gladly praise in tuneful hymns, as a universal luminary, the divine passion-bearer and wise hierarch, fount of wonders, good shepherd, and confirmation of the Church.
 
@@ -121,7 +121,7 @@
 
 *Theotokion:* The Savior and God didst thou incarnate from thy pure blood, O pure one, Who hath shown forth unto us His wise hierarch, O all-pure one, a saving and fervent protector, truly marvelous Hypatius.
 
-*Ode 3. Heirmos:* Not in wisdom, nor in power, nor in riches do we boast, but in Thee, the hypostatic Wisdom of the Father, O Christ; for there is none holy save Thee, O Lover of mankind!
+*Ode 3. Irmos:* Not in wisdom, nor in power, nor in riches do we boast, but in Thee, the hypostatic Wisdom of the Father, O Christ; for there is none holy save Thee, O Lover of mankind!
 
 *Troparion:* With all thy heart thou didst cleave unto the Fountain of good things; and shining brightly thence with richest divine splendors, O sacred father.
 
@@ -144,7 +144,7 @@
 **[Right Page — Fol. 113r]**
 *...Glory to Thy goodness: by Thy death Thou hast immortalized mortals.*
 
-*Ode 4. Heirmos:* Seated in glory upon the throne of the Godhead, upon a light cloud, Jesus the transcendent in divinity came with incorruptible arm, and saved them that cry: Glory to Thy power, O Christ!
+*Ode 4. Irmos:* Seated in glory upon the throne of the Godhead, upon a light cloud, Jesus the transcendent in divinity came with incorruptible arm, and saved them that cry: Glory to Thy power, O Christ!
 
 *Troparion:* Keeping the guileless word and teaching sincerely, thou didst proclaim the Word co-eternal with the Father; having vanquished the Arian delusion, O hieromartyr, wonderworker worthy of all wonder!
 
@@ -156,7 +156,7 @@
 
 *Theotokion:* Streams of thy gifts, fountains of healings, and distributions of divine riches are dispensed from the life-originating arm of the Almighty Who was born of thy womb, O Bride of God!
 
-*Ode 5. Heirmos:* All things were amazed at thy divine glory; for thou, O Virgin who hast not known wedlock, didst hold in thy womb the God Who is over all, and didst give birth unto the timeless Son, Who grants peace unto all that hymn thee!
+*Ode 5. Irmos:* All things were amazed at thy divine glory; for thou, O Virgin who hast not known wedlock, didst hold in thy womb the God Who is over all, and didst give birth unto the timeless Son, Who grants peace unto all that hymn thee!
 
 *Troparion:* The comprehension of thy grace surpasses the mind; tongue cannot tell the boundless abysses of thy wonders, O martyr, hierarch, and shepherd, adornment of the people of Gangra, and luminary of all creation!
 
@@ -172,7 +172,7 @@
 **[Left Page — Fol. 113v]**
 *...Mother of God, Who hast shown the saints to be all-wise; therefore the haughtiness and cruel craftiness of the author of malice hath fallen!*
 
-*Ode 6. Heirmos:* I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood which flowed from Thy side for mercy's sake!
+*Ode 6. Irmos:* I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the blood of demons by the blood which flowed from Thy side for mercy's sake!
 
 *Troparion:* Thou didst ascend unto the height of virtues, O Hypatius, and didst draw near, O blessed one, unto the most pure Fountain of divine gifts, and didst pour forth an abyss of wonders.
 
@@ -184,7 +184,7 @@
 
 *Theotokion:* O wonder of all wonders most new! How a Virgin, without knowing man, having conceived within her womb Him Who upholds all things, contained Him without being straitened!
 
-*Ode 7. Heirmos:* Thou Who didst save Thy children of Abraham in the fire, and didst slay the Chaldeans whom justice righteously snared, O all-hymned Lord God of our fathers, blessed art Thou!
+*Ode 7. Irmos:* Thou Who didst save Thy children of Abraham in the fire, and didst slay the Chaldeans whom justice righteously snared, O all-hymned Lord God of our fathers, blessed art Thou!
 
 *Troparion:* The crawling serpent opened not its mouth against thee at all, but like a slave went into the fire, obeying thy most holy command, O ever-memorable one, as thou criedst: O God of our fathers, blessed art Thou!
 
@@ -194,7 +194,7 @@
 
 *Theotokion:* O pure one who knewest not wedlock, who without seed didst conceive Him Who is consubstantial with the Father, and in the flesh didst bear Him from thy holy blood, O Bride of God: Cease not to pray now, that He may save all!
 
-*Ode 8. Heirmos:* The childbearing of the Mother of God saved the pious children in the furnace; then indeed in figure...
+*Ode 8. Irmos:* The childbearing of the Mother of God saved the pious children in the furnace; then indeed in figure...
 
 
 === LEAF p229 ===
@@ -211,7 +211,7 @@
 
 *Theotokion:* Held fast by many tribulations, and imperiled by the turmoil of sin, do thou, O pure Lady and Mother of God, guide me now unto the sorrowless longing, the tranquility of the Spirit; for thou art the haven of Christians. Therefore we sing thy praise unto all ages!
 
-*Ode 9. Heirmos:* Eve indeed, through the sickness of disobedience, brought in the curse; but thou, O Virgin Mother of God, through the blossoming of thy childbearing, didst bud forth blessing unto the world. Therefore we all magnify thee.
+*Ode 9. Irmos:* Eve indeed, through the sickness of disobedience, brought in the curse; but thou, O Virgin Mother of God, through the blossoming of thy childbearing, didst bud forth blessing unto the world. Therefore we all magnify thee.
 
 *Troparion:* Like a sweet-scented rose and a sacred lily, O hierarch, like a cypress, like divine and fragrant myrrh, thy shrine pours forth the fragrance of wonders, expelling foul-smelling diseases, O all-honored hieromartyr!
 

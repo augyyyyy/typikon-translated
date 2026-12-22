@@ -1,7 +1,7 @@
 === LEAF p221 ===
 
 *...to the world treasures of non-covetousness hast thou gathered; the height of humility hast thou shown unto us, but instructing us by thy words, O father John Chrysostom, entreat Christ God the Word that our souls may be saved![^270]*  
-*At Matins: The customary psalmody, and canon of the Octoechos, then of the saint; Songs of Ascents [Anabathmoi] of Tone 4. Prokeimenon: "My mouth shall speak [wisdom]" [LXX Ps. 48:4]; Verse: "Hear this, all ye nations" [LXX Ps. 48:2]. Let every breath. Gospel from John, Thursday of the 5th week [Jn. 10:9–16], ending: "about the middle". Psalm 50. Sticheron of the saint. Canon of the Theotokos: "Held fast by many [temptations]...", with the heirmos on 6; and of the saint on 8. After Ode 6, Kontakion, Tone 6, Podoben: "Fulfilling the dispensation for our sake" (Еже о нас):*  
+*At Matins: The customary psalmody, and canon of the Octoechos, then of the saint; Songs of Ascents [Anabathmoi] of Tone 4. Prokeimenon: "My mouth shall speak [wisdom]" [LXX Ps. 48:4]; Verse: "Hear this, all ye nations" [LXX Ps. 48:2]. Let every breath. Gospel from John, Thursday of the 5th week [Jn. 10:9–16], ending: "about the middle". Psalm 50. Sticheron of the saint. Canon of the Theotokos: "Held fast by many [temptations]...", with the irmos on 6; and of the saint on 8. After Ode 6, Kontakion, Tone 6, Podoben: "Fulfilling the dispensation for our sake" (Еже о нас):*  
 *Kontakion:*  
 *From heaven hast thou received divine grace, and by thine own lips dost teach all to worship the one God in Trinity, O John Chrysostom, all-blessed, venerable one, worthily do we praise thee; for thou art an instructor, revealing divine things!*  
 *At the Praises: Stichera on 4; Glory, Tone 8: "With golden wings..."; Both now, Theotokion. Great Doxology. Troparion of the saint; litany; dismissal.*
@@ -79,7 +79,7 @@
 *...to the Octoechos; Glory... Both now, Tone 4: "Come, all ye people...". Troparion [of the saints], Tone 4: "O God of our fathers, Who dealest ever with us according to Thy gentleness..."; Glory... Both now, of the Theotokos [of the Forefeast], Tone 4:[^279]*  
 *Troparion:*  
 *Today joy betroths unto the universe a transformation of grief, having budded forth as fruit the only Ever-Virgin, Whom indeed fulfilling their vows they bring today rejoicing unto the temple of the Lord, as truly the temple of God the Word and pure Mother!*  
-*At Matins: Troparion of the Theotokos twice; Glory, of the saints; Both now, of the Theotokos. Canon to the Forefeast with the heirmos on 6, to the saints on 8. After Ode 6, Kontakion, Tone 4:*  
+*At Matins: Troparion of the Theotokos twice; Glory, of the saints; Both now, of the Theotokos. Canon to the Forefeast with the irmos on 6, to the saints on 8. After Ode 6, Kontakion, Tone 4:*  
 *Kontakion:*  
 *Today all the universe is filled with gladness on the solemn feast of the Mother of God, crying: Thou art the heavenly temple!*  
 *At the Aposticha: of the Forefeast or of the Octoechos; Glory... Both now, Tone 1: "Rejoice...".*  

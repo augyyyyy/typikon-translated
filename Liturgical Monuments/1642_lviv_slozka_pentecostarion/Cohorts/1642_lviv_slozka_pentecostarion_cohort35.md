@@ -7,13 +7,13 @@
 
 *Apodosis of the Feast of Pascha.*
 
-*At Matins, at "God is the Lord," Resurrection Troparion twice: "Unto the Word co-unoriginate with the Father and the Spirit..." Glory... both now and ever... its Theotokion. After the 1st Kathisma: Resurrection Sessional Hymn. Glory... both now and ever... Theotokion: written in the Sunday of the Blind Man (see fol. 323)[^729]. And the reading from John. After the 2nd Kathisma: Sessional Hymn of the Blind Man. Then: "Having beheld the Resurrection of Christ..." Psalm 50. Three Canons: of Pascha with the Heirmos on 6, written in the Sunday of the Myrrh-bearers (see fol. 202)[^730]; and of the Blind Man on 4, (see fol. 322)[^731]; and of the Forefeast on 4, (see fol. 333)[^732].*
+*At Matins, at "God is the Lord," Resurrection Troparion twice: "Unto the Word co-unoriginate with the Father and the Spirit..." Glory... both now and ever... its Theotokion. After the 1st Kathisma: Resurrection Sessional Hymn. Glory... both now and ever... Theotokion: written in the Sunday of the Blind Man (see fol. 323)[^729]. And the reading from John. After the 2nd Kathisma: Sessional Hymn of the Blind Man. Then: "Having beheld the Resurrection of Christ..." Psalm 50. Three Canons: of Pascha with the Irmos on 6, written in the Sunday of the Myrrh-bearers (see fol. 202)[^730]; and of the Blind Man on 4, (see fol. 322)[^731]; and of the Forefeast on 4, (see fol. 333)[^732].*
 
 *(Rubric note in margin: If the Gospel of John falls on this Wednesday, then read this Canon.)*
 
 *Canon of the Forefeast of the Ascension, bearing an acrostic, that is, marginal verse, according to the alphabet.[^733]*
 
-*Tone 5. Ode 1. Heirmos:*
+*Tone 5. Ode 1. Irmos:*
 "Unto Him Who drowned the horse and his rider in the Red Sea, Who crushes wars with His lofty arm, let us sing unto Christ, for He hath been glorified!"
 
 *Troparia:*
@@ -25,7 +25,7 @@ The earth mystically keeps festival, and the heavens are filled with gladness at
 
 *Katavasia: "Unto God the Savior..."*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 "Thou Who didst establish upon nothing the earth by Thy command, and didst suspend its weight unsteadied: upon the immovable rock of Thy commandments, O Christ, establish Thy Church, O only Good One and Lover of mankind!"
 
 *Troparia:*
@@ -39,7 +39,7 @@ Bearing the wandering sheep upon the earth, O unforgetting Word, Thou didst rest
 
 *Kathisma. Sessional Hymn of the Second Tone, of the Blind Man: "With spiritual eyes..." (see fol. 324)[^734]. Then, his Sessional Hymn: (see fol. 323). Glory... both now and ever... of the Forefeast, the same as the morning.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 "Perceiving Thy divine dispensation, the Prophet Habakkuk cried aloud of old with trembling: Thou didst come forth for the salvation of Thy people, to save Thine anointed ones!"
 
 *Troparia:*
@@ -58,7 +58,7 @@ Let us clap our hands: the Lord, having risen from the dead, ascended unto the h
 === LEAF p342 ===
 *On Wednesday of the 6th Week after Pascha:*
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 "O Thou Who clothest Thyself with light as with a garment, rising early unto Thee I cry: Enlighten my soul darkened by passions, O Christ, as the only Compassionate One!"
 
 *Troparia:*
@@ -70,7 +70,7 @@ Making Thy disciples joyful after the Resurrection, O Christ, Thou didst ascend 
 *Both now and ever...*
 Having fulfilled the sweet-voiced foreshowings of the Law and the giving of the Prophets, O Christ, Thou didst ascend, a cloud taking Thee up, O Savior, unto the heavens: rising early we cry unto Thee!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 "The deep of passions and the tempest of contrary winds rise up against me; but do Thou, O Savior, anticipation-wise draw me out and save me from corruption, even as Thou didst save the Prophet from the beast!"
 
 *Troparia:*
@@ -85,7 +85,7 @@ Let every tongue sing today with shouting: Christ ascended unto heaven in the di
 
 *Kontakion of Pascha: "Though Thou didst descend into the tomb..." and Ikos: (see fol. 173)[^735]. And the Prologue there.*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 "O Thou Who art exalted above the fathers and our God, blessed art Thou!"
 
 *Troparia:*
@@ -101,7 +101,7 @@ In hymns we harmoniously glorify Thy Crucifixion and Resurrection, O Christ, bri
 
 *Katavasia: "In the furnace of fire..."*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 "Thee, the Fashioner of all creation, whom the Angels hymn, ye youths bless, ye priests sing, ye people exalt above all unto all ages!"
 
 *Troparia:*
@@ -117,7 +117,7 @@ Risen from the tomb, Thou didst appear unto the disciples, and having led them u
 
 *Then: We praise, we bless, we worship the Lord... Katavasia: "From the Father before the ages..." We do not sing the Magnificat ("More honorable...").*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 "Incorruptibly didst thou conceive the Word in thy womb, O Mother of God, and didst bear the Joy of the world: thee do we magnify!"
 
 *Troparia:*
@@ -304,7 +304,7 @@ God is gone up with a shout, the Lord with the sound of a trumpet, to lift up th
 
 *At Great Vespers: "Blessed is the man..." the 1st Stasis. At "Lord, I have cried," we set 10 verses, and sing Stichera of the Feast: 5 Idiomela, Tone 6, the 1st twice; and of the Apostle on 4. Glory... of the Apostle. Both now and ever... of the Feast: Theotokion of the Entrance. Prokeimenon of the day. Readings of the Feast and of the Apostle. At the Litiya: Stichera of the Feast and of the Apostle. Glory... of the Apostle. Both now and ever... of the Feast. At the Aposticha: to their verses. Glory... of the Apostle. Both now and ever... of the Feast. At the Blessing of the Loaves: Troparion of the Feast, twice; and of the Apostle, once. And reading of the Feast, and other readings of the Feast and of the Apostle.*
 
-*At Matins: At "God is the Lord," Troparion of the Feast, twice. Glory... of the Apostle. Both now and ever... of the Feast. After the Kathismata: Sessional Hymns of the Feast, and reading of the Feast. Polyeleos, and Sessional Hymn of the Feast, and reading of the Feast. Then both choirs together begin: the Megalynarion of the Apostle, and all the Sessional Hymns once. Glory... both now and ever... of the Feast; and after this is appointed the Reading of the Apostle. This is from the Great Typikon: let whoever desires observe this.[^754] Graduals: 1st Antiphon of Tone 4. Prokeimenon: and "Let every breath..." and Gospel of the Feast. "Having beheld the Resurrection of Christ..." Psalm 50. Sticheron of the Feast. Canons: of the Feast, the first with the Heirmos on 6; and of the Apostle on 4; and the Second Canon of the Feast, Tone 4 on 4. Katavasia: "Covered by divine darkness..." both choirs together. After Ode 3: Kontakion and Ikos, and Sessional Hymns twice of the Apostle. Glory... both now and ever... of the Feast; and the reading...*
+*At Matins: At "God is the Lord," Troparion of the Feast, twice. Glory... of the Apostle. Both now and ever... of the Feast. After the Kathismata: Sessional Hymns of the Feast, and reading of the Feast. Polyeleos, and Sessional Hymn of the Feast, and reading of the Feast. Then both choirs together begin: the Megalynarion of the Apostle, and all the Sessional Hymns once. Glory... both now and ever... of the Feast; and after this is appointed the Reading of the Apostle. This is from the Great Typikon: let whoever desires observe this.[^754] Graduals: 1st Antiphon of Tone 4. Prokeimenon: and "Let every breath..." and Gospel of the Feast. "Having beheld the Resurrection of Christ..." Psalm 50. Sticheron of the Feast. Canons: of the Feast, the first with the Irmos on 6; and of the Apostle on 4; and the Second Canon of the Feast, Tone 4 on 4. Katavasia: "Covered by divine darkness..." both choirs together. After Ode 3: Kontakion and Ikos, and Sessional Hymns twice of the Apostle. Glory... both now and ever... of the Feast; and the reading...*
 
 === LEAF p348 ===
 *...and the reading of the Apostle. After Ode 6: Kontakion and Ikos of the Feast. At Ode 9: We do not sing the Magnificat ("More honorable..."). Exapostilarion of the Feast. Glory... of the Apostle. Both now and ever... of the Feast. At the Praises: Stichera on 6: of the Feast, 3; and of the Apostle, 3. Glory... of the Apostle. Both now and ever... of the Feast. Great Doxology. Troparion of the Apostle. Glory... both now and ever... of the Feast. Litany, and the great Catechesis. We seek the Sticheron of the Feast; and the customary Procession. And the First Hour in the Narthex. At the Hours: Troparion of the Feast. Glory... of the Apostle. Both now and ever... Theotokion of the Hours; and after the Our Father: Kontakia of the Feast and of the Apostle, alternating. At the Liturgy: Beatitudes of the Feast, from the Canon of that tone, Ode 3 on 4; and of the Apostle, Ode 6 on 4. Introit of the Feast: "God is gone up with a shout, the Lord with the sound of a trumpet!" Troparion of the Feast, and of the Apostle. Glory... Kontakion of the Apostle. Both now and ever... Kontakion of the Feast. Prokeimenon and of the Apostle; Alleluia, and Gospel, and Communion Hymn of the Feast and of the Apostle.*
@@ -327,9 +327,9 @@ Having ascended unto the Mount of Olives, O Merciful Lord, thence Thou wast take
 *And the present Sticheron, Tone 6:*
 Today in the Heavens the supernal Powers, beholding our nature, marveled at the strange manner of Thine ascent: they were in perplexity, looking one to another, saying: "Who is this that comes?" But seeing their Master, they commanded the Heavenly gates to be lifted up! With them let us unceasingly hymn Him Who shall come again from thence with the flesh, as the Judge of all and Almighty God!
 
-*Canon. The work of Lord John the Monk.[^761] Heirmos twice; Troparia on 6. Tone 5.*
+*Canon. The work of Lord John the Monk.[^761] Irmos twice; Troparia on 6. Tone 5.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 "Unto God the Savior, Who guided the people through the sea with dry feet, and drowned Pharaoh with all his host, unto Him alone let us sing, for He hath been glorified!"
 
 *Troparia:*
@@ -348,7 +348,7 @@ O all-pure Mother of God, unceasingly pray Him Who was incarnate of thee, and ne
 
 *The Second Canon, likewise on 6. Whose acrostic is according to the alphabet; and in the Eighth and Ninth Odes, the acrostic is: (ὨΙΔΗ ІѠСИФ )[Acrostic: Song of Joseph].[^762]*
 
-*Tone 4. Ode 1. Heirmos:*
+*Tone 4. Ode 1. Irmos:*
 "I shall open my mouth, and it shall be filled with the Spirit, and I shall pour forth a word to the Queen Mother, and I shall be seen radiantly keeping festival, and rejoicing I shall sing her wonders!"
 
 *Troparia:*
@@ -365,7 +365,7 @@ Since thou didst bear the Lord of all, O all-immaculate Lady, Who accepted volun
 *Katavasia, both choirs together:*
 "Covered by divine darkness, he that was slow of tongue proclaimed the God-written Law; for having shaken off the mire from the eye of the mind, he beholds the Existing One, and is instructed in the knowledge of the Spirit, praising with divine hymns!"[^763]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 "By the power of Thy Cross, O Christ, establish my understanding, that I may hymn and glorify Thy saving Ascension!"
 
 *Troparia:*
@@ -380,7 +380,7 @@ Thou didst raise up human nature, O Christ, that was fallen through corruption, 
 *Theotokion:*
 Intercede unceasingly, O Pure One, with Him Who came forth from thy womb, that they who sing of thee as the Mother of God may be delivered from the deception of the devil!
 
-*Another Heirmos [Canon 2, Ode 3]:*
+*Another Irmos [Canon 2, Ode 3]:*
 "Thy hymn-singers, O Mother of God, the living and abundant Fount, who have formed a spiritual choir, establish in Thy divine glory, vouchsafing them crowns of glory!"
 
 *Troparia:*
@@ -403,7 +403,7 @@ Having borne the Destroyer of death, the only immortal God, O Virgin all-immacul
 *Sessional Hymn, Tone 8, Podoben: "Of the Wisdom" (Премꙋ́дрости):*[^765]
 Mounted upon the Heavenly Clouds, leaving peace unto those on earth, Thou didst ascend and sit down at the right hand of the Father, being co-essential with Him and the Spirit; for Thou didst appear in the flesh, yet didst remain unchangeable: therefore Thou awaitest the fulfillment of the end, coming to judge all the world! O Righteous Judge and Lord, spare our souls, granting remission of sins, as the merciful God, unto Thy servants! *Glory... both now and ever... the same. And the reading of the Feast.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 "I have heard the report of the power of Thy Cross, that paradise was opened thereby, and I cried aloud: Glory to Thy power, O Lord!"
 
 *Troparia:*
@@ -416,7 +416,7 @@ The angelic Powers cried unto the higher ranks: "Lift up the gates for Christ ou
 *Theotokion:*
 A Virgin bore, and knew not a mother's estate, yet is she a Mother, and hath remained a Virgin: hymning her, we cry: Rejoice, O Mother of God!
 
-*Another Heirmos [Canon 2, Ode 4]:*
+*Another Irmos [Canon 2, Ode 4]:*
 "He Who sits in glory upon the Throne of the Godhead, Jesus the most divine, hath come upon a light cloud, and with His incorrupt hand hath saved them that cry: Glory to Thy power, O Christ!"
 
 *Troparia:*
@@ -432,7 +432,7 @@ Blessed was thy womb, O all-immaculate one, for thou wast accounted worthy ineff
 *Katavasia:*
 "O King of kings, Sole Word coming forth from the uncaused Father, Thine equal-in-power Spirit hast Thou truly sent unto the Apostles as Benefactor, unto them that sing: Glory to Thy dominion, O Lord!"[^766]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 "Rising early we cry unto Thee: O Lord, save us, for Thou art our God, besides Thee we know none other!"
 
 *Troparia:*
@@ -445,7 +445,7 @@ The Apostles, beholding the Savior lifted up, cried with trembling unto our King
 *Theotokion:*
 We hymn thee as Virgin after childbirth, O Mother of God, for thou didst bear God the Word in the flesh unto the world!
 
-*Another Heirmos [Canon 2, Ode 5]:*
+*Another Irmos [Canon 2, Ode 5]:*
 "All creation was amazed at thy divine glory: for thou, O unwedded Virgin, didst hold in thy womb the God of all, and didst bear the timeless Son, granting salvation unto all that hymn thee!"
 
 *Troparia:*

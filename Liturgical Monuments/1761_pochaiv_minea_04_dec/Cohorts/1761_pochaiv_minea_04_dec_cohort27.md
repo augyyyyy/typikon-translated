@@ -10,7 +10,7 @@ Prepare yourselves, O divine angels, to hymn Him Who is born upon earth! Ye Magi
 *Troparion:*
 O unwedded cloud of the Light, how dost thou wrap with swaddling bands Him Who clothes the heavens with clouds by His ineffable beckoning? How dost thou lay down in a manger of dumb beasts the Master Who delivers men from irrationality through His boundless mercy? Unto Whom all creation bows down in fear, hymning Him unto all ages!
 
-*Another [Canon]. Ode 8. Heirmos:*
+*Another [Canon]. Ode 8. Irmos:*
 Unto God Who descended into the fiery furnace unto the Hebrew children, and turned the flame into dew: hymn the Lord, all ye works, and supremely exalt Him unto all ages![^269]
 
 *Troparion:*
@@ -25,7 +25,7 @@ Strengthened by the power of Christ, O all-wise passion-bearers, ye conquered th
 *Theotokion:*
 He Who is in the bosom of the Father, having been born in the cave, reclined in thy maternal arms, O Birthgiver of God; and unto all who faithfully hymn thee, He opens the Kingdom in the heavens.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Marvel not now, O Mother, seeing as an infant Him Whom the Father begot from the womb before the morning star; for I have manifestly come to raise up and glorify together with Myself fallen human nature, which magnifies thee with faith and love.[^270]
 
 === LEAF p262 ===
@@ -38,7 +38,7 @@ All ye souls of the righteous, and ye nethermost places together, rejoice! For b
 *Troparion:*
 As another heaven we hymn thee, O Virgin, who art about to cause the morning Sun of Righteousness to dawn upon us from thy most pure womb, illuminating those who are in the darkness of death and corruption: therefore as is meet, with praises we magnify thee.
 
-*Another [Canon]. Ode 9. Heirmos:*
+*Another [Canon]. Ode 9. Irmos:*
 God the Word of God, Who by ineffable wisdom came to renew Adam, who had fallen grievously into corruption through eating, and for our sake was ineffably incarnate of the Holy Virgin: with one mind, ye faithful, in hymns we magnify Him.[^271]
 
 *Troparion:*
@@ -147,8 +147,8 @@ Triumph, O Zion; be glad, O Jerusalem, city of Christ God: receive the Creator c
 Once, Mary was enrolled with the elder Joseph in Bethlehem, as being of the seed of David, bearing in her womb the seedless Offspring; and the time came for the birth, and there was no place in the inn: but as a beautiful palace, the cave was shown unto the Queen. Christ is born, to raise up the image that had fallen of old!
 
 *At Compline, the Canon, whereof the acrostic is: "Today I hymn the Great Sabbath."*[^284]
-*The Heirmoi are sung twice, and the Troparia unto 6. Tone 6.*
-*Ode 1. Heirmos:*
+*The Irmoi are sung twice, and the Troparia unto 6. Tone 6.*
+*Ode 1. Irmos:*
 Him Who covered the pursuing tyrant in the surge of the sea of old, Herod seeks to slay as He is hidden in a manger; but let us sing with the Magi: Let us sing unto the Lord, for He is gloriously glorified![^285]
 
 *Troparion:*
@@ -160,8 +160,8 @@ Knowing Thee on high upon the throne and below in the manger, O my Savior, celes
 *Troparion:*
 That Thou mightest fill all things with Thy glory, having bowed the heavens, Thou camest down upon the earth;[^286] as rain upon the fleece didst Thou descend into the virginal womb,[^287] from whence Thou comest now to be born twofold, both God and man.
 
-*And at the end, the Heirmos is sung by both choirs together.*
-*Ode 3. Heirmos:*
+*And at the end, the Irmos is sung by both choirs together.*
+*Ode 3. Irmos:*
 Beholding Thee Who suspended all the earth unheld upon the waters born in the cave, creation was shaken with awe, crying aloud: There is none holy save Thee, O Lord![^288]
 
 *Troparion:*
@@ -176,7 +176,7 @@ The earth spread out its shoulders and receives the Creator, Who receives glory 
 *Troparion:*
 The riddles of the astrologer-magus Balaam are now fulfilled: for a star has shone forth out of Jacob, and guided the kings, the Magi from Persia, bringing gifts unto the Sun of Glory.[^289]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Foreseeing Thy coming from the Virgin, Habakkuk cried aloud in awe: Becoming incarnate from the south, Thou art come, O Deliverer, to recall banished Adam![^290]
 
 *Troparion:*
@@ -188,7 +188,7 @@ By the power of the Godhead Thou hast commingled Thyself with men in an unconfus
 *Troparion:*
 The Word, being manifested, clothes Himself in flesh, and dwells among us by ineffable providence; come, ye faithful, let us behold His glory, as of the Only-begotten from God the Father![^292]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Seeing the never-setting light of Thy divine manifestation, O Christ, which graciously came to pass unto us, Isaiah, rising early from the night, cried aloud: Behold, a Virgin shall conceive in the womb, and bring forth the incarnate Word, and all earth-born men shall rejoice![^293]
 
 *Troparion:*
@@ -200,7 +200,7 @@ By myrrh they foreshadow death, by gold royal dominion, and by frankincense the 
 *Troparion:*
 Having come forth from an unwedded one, O Word co-eternal with the Father, Thou didst dwell bodily in the cave, accounting the manger as a throne: and by Thy fearful dispensation Thou astonishest the Magi and shepherds, and didst fill the angels with awe: glory to Thy dominion!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Jonah was swallowed but not held fast in the belly of the sea-monster; for bearing the image of Thee Who wast born and manifested in the flesh, he came forth from the beast as from a bridal chamber! For being born now in the flesh, Thou didst will to enter into the tomb and death, and to rise again on the third day.[^294]
 
 === LEAF p269 ===
@@ -213,7 +213,7 @@ Hades reigned together with sin from Adam even unto Thee;[^296] but their shamel
 *Troparion:*
 Cruel Herod was shown to be a slayer of children, but not a slayer of Christ; for though he bitterly mowed down the infants as grass, he was not able to seize and slay the Ear of Life; for being the Giver of life, He hid Himself as God from the pursuer by divine power.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 An ineffable wonder! He Who delivered the holy children from the flame in the furnace reclines as an infant in a poor manger, for the salvation of us who sing: Blessed art Thou, O God our Deliverer![^297]
 
 *Troparion:*
@@ -225,7 +225,7 @@ Blessed is the manger! For having received the Creator into itself as an infant,
 *Troparion:*
 By human law Thou acceptest to be laid in swaddling bands, having appeared as an infant: whereby Thou loosest the bonds of our transgressions, granting freedom unto those who cry aloud: Blessed art Thou, O God our Deliverer!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Be astonished and tremble, O heaven, and let the foundations of the earth be shaken! For behold, He that holds all things in His palm is wrapped in swaddling bands, and is sheltered as a stranger in a small manger! Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages![^298]
 
 *Troparion:*
@@ -240,7 +240,7 @@ The Persian delusion has ceased; for the eastern kings, the star-gazers, bring g
 *Troparion:*
 O new wonders! O goodness! O ineffable forbearance! For behold, He that dwells in the highest is accounted as an infant; and God willingly flees from Herod: Whom ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Marvel not now, O Mother, seeing as an infant Him Whom the Father begot from the womb before the morning star; for I have manifestly come to raise up and glorify together with Myself fallen human nature, which magnifies thee with faith and love.[^299]
 
 *Troparion:*
@@ -258,4 +258,4 @@ The prophetic utterances are now fulfilled: for our God is born on the morrow of
 *After the 2nd Kathisma, Sessional Hymn, Tone 8:*
 Transforming the songs of the shepherds' pipes, the angelic army cried aloud, saying unto them: Cease playing your pipes, ye leaders over the flocks of the pastured; cry aloud, singing: For Christ the Lord is born, Who as God was well pleased to save the human race! *Glory, both now, the same.*
 
-*Canon of the forefeast with the Heirmos unto 8, and of the saint unto 4. Canon of the Forefeast.*
+*Canon of the forefeast with the Irmos unto 8, and of the saint unto 4. Canon of the Forefeast.*

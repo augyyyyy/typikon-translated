@@ -7,7 +7,7 @@ By thy divine word thou didst convict the unreason of the enemies; by sufferings
 *Theotokion:*
 As alone pure and incorrupt unto God, the pure Word loved thee, and being incarnate of thee, O Maiden, He refashioned the whole man, having glorified Charitina with wonders.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 Stretching out his hands, Daniel stopped the mouths of the lions in the pit;[^117] and girded with virtue, the youths, lovers of piety, quenched the power of the fire, crying: Bless the Lord, all ye works of the Lord!
 
 *Troparion:*
@@ -25,7 +25,7 @@ A wonder astonishing every mind is seen after thy repose, how the deep that rece
 *Theotokion:*
 Thou wast shown to be higher than the heavens, having given birth unto the heavenly God, Who purified the whole compound of earthborn men, O most pure one, and Who enlightened the honored memory of Charitina, unto Whom we sing: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 A cornerstone was cut out from thee, the unhewn mountain, O Virgin, not cut by hands of man;[^119] even Christ, Who united separated natures. Therefore, rejoicing, we magnify thee, O Theotokos!
 
 *Troparion:*
@@ -178,9 +178,9 @@ Whithersoever anyone is saved, thither does he rightly flee for refuge; and what
 *After Psalm 50, Sticheron, Tone 4:*
 Christ, the great Sun, sends thee, a much-radiant beam, unto India, O revealer of mysteries, swiftly driving away the murky deceit, O all-wise Apostle Thomas, and enlightening the people to honor the divine Trinity, by Whom we all are preserved.
 
-*Canon of the Theotokos with the Heirmos on 6, and of the Apostle on 8, whereof the Acrostic is: "I marvel at Thomas who is full of wonders. By Theophanes, Tone 4."*[^139]
+*Canon of the Theotokos with the Irmos on 6, and of the Apostle on 8, whereof the Acrostic is: "I marvel at Thomas who is full of wonders. By Theophanes, Tone 4."*[^139]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 O Thou Who wast born of the Virgin, drown, I pray Thee, the three-part power of my soul in the deep of dispassion,[^140] as Thou of old didst drown the valiant captains; that in the mortification of the body I may chant a song of victory unto Thee as upon a timbrel![^141]
 
 *Troparion:*
@@ -200,7 +200,7 @@ Being the destroyer of death and corruption, having given birth unto Christ, the
 
 *Katavasia: "I shall open my mouth:"*[^144]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 We boast not in wisdom, nor in power, nor in wealth, but in Thee, O Christ, the hypostatic Wisdom of the Father; for there is none holy save Thee, O Lover of mankind![^145]
 
 *Troparion:*
@@ -224,7 +224,7 @@ With the net of divine words having caught rational fish, thou didst offer them 
 As a Virgin and alone among women, who didst give birth unto God in the flesh without seed, all generations of mankind call thee blessed; for the fire of the Godhead made its abode in thee, and as an infant thou didst nurse the Creator and Lord; therefore both the angelic and human race worthily glorify thy most holy birthgiving, and with one accord we cry unto thee: Entreat Christ God to grant remission of sins unto those who worship thy most pure birthgiving with faith!
 
 === LEAF p69 ===
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 He that sits in glory upon the throne of the Godhead, Jesus the most divine, came upon a light cloud, and by an incorrupt hand saved those who cry: Glory to Thy power, O Christ![^146]
 
 *Troparion:*
@@ -239,7 +239,7 @@ Having fixed thy foundation upon the cornerstone, as a bridal chamber and a heav
 *Theotokion:*
 We name thee, the all-holy Virgin, the untilled land that brought forth the Ear of life,[^148] and the light cloud that poured down the shower of the Giver of life, crying: Glory to Thy power, O Christ!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 The ungodly shall not see Thy glory, O Christ; but waking early out of the night, we chant unto Thee, the Only-begotten, the brightness of the Father's glory of the Godhead, O Lover of mankind![^149]
 
 *Troparion:*
@@ -254,7 +254,7 @@ As an animate heaven declaring Thy glory, O Christ,[^151] with spiritual thunder
 *Theotokion:*
 Show my mind to be conqueror of passions and thoughts, O all-immaculate one; subdue their assaults, O Bride of God, who didst give birth unto God, the Savior of our souls!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I shall sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, cleansed from demonic blood by the blood which for mercy's sake flowed from Thy side![^152]
 
 *Troparion:*
@@ -278,7 +278,7 @@ Full of the grace of wisdom, the apostle of Christ and true minister cried out i
 *Ikos:*
 Peter, great in proclaiming God, cried out to the chief disciple and great revealer of mysteries, Thomas: We have seen the Lord! But he said: If I see not the prints of the nails in His hands, I will not believe! He that made the oath cried aloud: Then the Master of all came as a servant, desiring to save all, and says unto Thomas: Handle My hands and side, and be not faithless, for I am thy Lord and God! Then he cried out in repentance: Thou art my God and Lord![^153]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 In the Persian furnace, the Abrahamic youths, scorched rather by love of piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord![^154]
 
 *Troparion:*
@@ -293,7 +293,7 @@ Thou wast a temple of the all-hymned Trinity, O all-praised one; therefore thou 
 *Theotokion:*
 From the bondage of the Law we were delivered by thy birthgiving; for thou, O Theotokos, didst bear for us the Deliverer, without knowing man. Blessed art thou among women, O all-blameless Sovereign Lady!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The birthgiving of the Theotokos saved the pious youths in the furnace: then prefigured, but now in operation, it moves the whole universe to chant: Praise the Lord, ye works, and exalt Him above all unto all ages![^155]
 
 *Troparion:*

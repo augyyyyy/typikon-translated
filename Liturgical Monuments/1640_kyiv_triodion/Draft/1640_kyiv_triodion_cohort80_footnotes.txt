@@ -8,42 +8,42 @@
 [^2579]: Theotokion of the Sessional Hymns after the second kathisma, Tone 1.
 [^2580]: Sessional Hymn after the third kathisma of Matins, Tone 1, greeting the entry of Christ and the spiritual bearing of palms.
 [^2581]: Theotokion of the Sessional Hymns after the third kathisma, Tone 1.
-[^2582]: Incipit of the Heirmos of Ode 1 of the first Triodion canon, Tone 1: "A song of victory let us all sing unto God" (ᾎσμα ἐπινίκιον ᾄσωμεν πάντες Θεῷ).
+[^2582]: Incipit of the Irmos of Ode 1 of the first Triodion canon, Tone 1: "A song of victory let us all sing unto God" (ᾎσμα ἐπινίκιον ᾄσωμεν πάντες Θεῷ).
 [^2583]: Troparion of the first Canon, Ode 1, Tone 1, by St. Joseph the Hymnographer.
 [^2584]: Troparion of the first Canon, Ode 1, Tone 1.
 [^2585]: Troparion of the first Canon, Ode 1, Tone 1 (spanning leaves 792 and 793).
 [^2586]: Theotokion of the first Canon, Ode 1, Tone 1.
-[^2587]: Incipit of the Heirmos of Ode 1 of the second Triodion canon, Tone 1: "Unto God Who helped Moses in Egypt" (Τῷ βοηθήσαντι Θεῷ ἐν Αἰγύπτῳ Μωϋσεῖ; Slavonic: Помогшому Богу).
+[^2587]: Incipit of the Irmos of Ode 1 of the second Triodion canon, Tone 1: "Unto God Who helped Moses in Egypt" (Τῷ βοηθήσαντι Θεῷ ἐν Αἰγύπτῳ Μωϋσεῖ; Slavonic: Помогшому Богу).
 [^2588]: Troparion of the second Canon, Ode 1, Tone 1, by St. Theodore the Studite, hailing the "flowery feast" (Flowery Sunday / Palm Sunday).
 [^2589]: Troparion of the second Canon, Ode 1, Tone 1.
 [^2590]: Triadikon (hymn to the Holy Trinity) of the second Canon, Ode 1, Tone 1.
 [^2591]: Theotokion of the second Canon, Ode 1, Tone 1, alluding to Psalm 86:3 LXX [87:3].
 [^2592]: Additional Troparion of the second Canon, Ode 1, Tone 1, addressed to Bethany.
-[^2593]: Katavasia of Ode 1, Tone 1 (full text of the Heirmos).
-[^2594]: Incipit of the Heirmos of Ode 8 of the first Canon, Tone 1: "Him Whom the Angels fear as Creator and Lord" (Ὃν φρίττουσιν Ἄγγελοι; Slavonic: Егоже ужасаются).
+[^2593]: Katavasia of Ode 1, Tone 1 (full text of the Irmos).
+[^2594]: Incipit of the Irmos of Ode 8 of the first Canon, Tone 1: "Him Whom the Angels fear as Creator and Lord" (Ὃν φρίττουσιν Ἄγγελοι; Slavonic: Егоже ужасаются).
 [^2595]: Troparion of the first Canon, Ode 8, Tone 1.
 [^2596]: Troparion of the first Canon, Ode 8, Tone 1, referencing Christ healing the man born blind (John 9:1–7).
 [^2597]: Troparion of the first Canon, Ode 8, Tone 1, citing the fasting and prayer of the Prophet Elijah on Mount Carmel (3 Kgs. 18:41–45 LXX [1 Kgs. 18:41–45]).
 [^2598]: Theotokion of the first Canon, Ode 8, Tone 1.
-[^2599]: Incipit of the Heirmos of Ode 8 of the second Canon, Tone 1: "A hymn we offer Thee of the bodiless hosts" (Ὕμνον σοι προσφέρομεν τῶν ἀσωμάτων; Slavonic: Пѣснь ти приносимъ).
+[^2599]: Incipit of the Irmos of Ode 8 of the second Canon, Tone 1: "A hymn we offer Thee of the bodiless hosts" (Ὕμνον σοι προσφέρομεν τῶν ἀσωμάτων; Slavonic: Пѣснь ти приносимъ).
 [^2600]: Troparion of the second Canon, Ode 8, Tone 1, on the impending resurrection of Lazarus (John 11).
 [^2601]: Troparion of the second Canon, Ode 8, Tone 1, ending with the printed incipit "бл҃вите дѣ́:" ("Bless, ye works [of the Lord]:", Dan. 3:57 LXX).
 [^2602]: Triadikon of the second Canon, Ode 8, Tone 1.
 [^2603]: Theotokion of the second Canon, Ode 8, Tone 1.
 [^2604]: Troparion of the second Canon, Ode 8, Tone 1.
-[^2605]: Katavasia of Ode 8, Tone 1 (full text of the Heirmos).
-[^2606]: Incipit of the Heirmos of Ode 9 of the first Canon, Tone 1: "The Life-bearing Spring never failing" (Ζωοδόχος πηγή; Slavonic: Живоносный источникъ).
+[^2605]: Katavasia of Ode 8, Tone 1 (full text of the Irmos).
+[^2606]: Incipit of the Irmos of Ode 9 of the first Canon, Tone 1: "The Life-bearing Spring never failing" (Ζωοδόχος πηγή; Slavonic: Живоносный источникъ).
 [^2607]: Troparion of the first Canon, Ode 9, Tone 1.
 [^2608]: Troparion of the first Canon, Ode 9, Tone 1, citing Luke 16:22–24.
 [^2609]: Troparion of the first Canon, Ode 9, Tone 1.
 [^2610]: Theotokion of the first Canon, Ode 9, Tone 1, citing Psalm 46:5 LXX [47:4] ("Beauty of Jacob").
-[^2611]: Incipit of the Heirmos of Ode 9 of the second Canon, Tone 1: "Thee, the gate seen by Ezekiel the Prophet" (Σὲ τὴν ὀφθεῖσαν πύλην; Slavonic: Тебе виденую дверь).
+[^2611]: Incipit of the Irmos of Ode 9 of the second Canon, Tone 1: "Thee, the gate seen by Ezekiel the Prophet" (Σὲ τὴν ὀφθεῖσαν πύλην; Slavonic: Тебе виденую дверь).
 [^2612]: Troparion of the second Canon, Ode 9, Tone 1, quoting John 11:4 ("This sickness is not unto death, but for the glory of God").
 [^2613]: Troparion of the second Canon, Ode 9, Tone 1.
 [^2614]: Triadikon of the second Canon, Ode 9, Tone 1, referring to the Seraphim (Isa. 6:2).
 [^2615]: Theotokion of the second Canon, Ode 9, Tone 1 (spanning leaves 795 and 796).
 [^2616]: Additional Troparion of the second Canon, Ode 9, Tone 1.
-[^2617]: Katavasia of Ode 9, Tone 1 (full text of the Heirmos), citing Ezekiel 44:2.
+[^2617]: Katavasia of Ode 9, Tone 1 (full text of the Irmos), citing Ezekiel 44:2.
 [^2618]: Idiomelon at the Aposticha of Matins, Tone 1, citing Luke 16:24.
 [^2619]: Martyrikon at the Aposticha of Matins, Tone 1.
 [^2620]: Theotokion at the Aposticha of Matins, Tone 1.

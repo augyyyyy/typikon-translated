@@ -42,7 +42,7 @@ With mine eyes weighed down by mine iniquities, I cannot gaze and behold the hei
 
 *The sequence of the Saint who falls on this Sunday is chanted on Friday at Compline, or behold when the ecclesiarch shall decide; unless there happen to be a great Saint, or the Saint of the church: for the temple and not of a great Saint, follows more the great Saint, on whatever church feast is his, for which a vigil must take place, and in no way is it to be left out in his commemoration, nor is it transferred to another day. But we chant the service of the church, as also to the Meeting of the Lord, on all days on which the Meeting of the Lord also occurs.*
 
-*At Matins, after the Six Psalms, "God is the Lord," in the Tone of the Octoechos. And we say the Resurrectional Troparion twice, the Theotokion once, and the customary Kathisma readings. Sessional Hymns of the Octoechos. After the Evlogitaria, the Troparia: "The angelic council:" the Hypakoe, the Graduals, and the Prokimenon of the Tone: "Let every breath:" the Resurrectional Gospel of the week. "Having beheld the Resurrection of Christ:" Psalm 50.*
+*At Matins, after the Six Psalms, "God is the Lord," in the Tone of the Octoechos. And we say the Resurrectional Troparion twice, the Theotokion once, and the customary Kathisma readings. Sessional Hymns of the Octoechos. After the Evlogitaria, the Troparia: "The angelic council:" the Hypakoe, the Graduals, and the Prokeimenon of the Tone: "Let every breath:" the Resurrectional Gospel of the week. "Having beheld the Resurrection of Christ:" Psalm 50.*
 
 *Glory, Tone 8:*[^10]
 
@@ -58,11 +58,11 @@ Guide me into the paths of salvation, O Theotokos; for with shameful sins have I
 
 Pondering the multitude of the dread deeds I have committed, wretched that I am, I tremble at the fearful day of judgment: but trusting in the mercy of Thy loving-kindness, like David I cry unto Thee: Have mercy on me, O God, according to Thy great mercy!
 
-*The Resurrectional Canon of the Octoechos, with the Heirmos to 4; and the Cross-Resurrectional to 2; and the Theotokos to 2; and in the Triodion to 6.*
+*The Resurrectional Canon of the Octoechos, with the Irmos to 4; and the Cross-Resurrectional to 2; and the Theotokos to 2; and in the Triodion to 6.*
 
 *A composition of George. Whose acrostic in the Theotokia is: OF GEORGE.*[^11]
 
-*Ode 1, Tone 6. Heirmos: "Traversing the deep on foot as on dry land, Israel:"*
+*Ode 1, Tone 6. Irmos: "Traversing the deep on foot as on dry land, Israel:"*
 
 Christ, Who by parables leads all unto the correction of life, lifts up the Publican from humility, showing the Pharisee humbled by pride.
 
@@ -82,7 +82,7 @@ Like the Publican I groan, and with unceasing laments, O Lord, I now draw near t
 
 *Katavasia: "I shall open my mouth:"*
 
-*Ode 3. Heirmos: "There is none holy like unto Thee:"*
+*Ode 3. Irmos: "There is none holy like unto Thee:"*
 
 From the dunghill of passions the humble one is exalted, but from the height of virtues every haughty one falls grievously: let us flee the image of his malice.
 
@@ -112,7 +112,7 @@ Humility of old exalted the Publican, who cried out with weeping: "Cleanse me!" 
 
 Speedily accept our supplications, O Sovereign Lady, and bear them unto Thy Son and God, O all-immaculate Lady: loosen the tribulations of those who run unto thee, shatter the snares, and cast down the audacity of those who impiously arm themselves against thy servants, O all-pure one.
 
-*Ode 4. Heirmos: "Christ is my power:"*
+*Ode 4. Irmos: "Christ is my power:"*
 
 The Word, Who humbled Himself even unto the form of a servant, showed an excellent way of exaltation, even humility: imitating which, everyone who humbles himself is exalted.
 
@@ -130,7 +130,7 @@ The Savior and Master, Who ever leads us up unto divine exaltation, showed forth
 
 *[Margin: O]* As thou didst bring forth the Unapproachable Light, O Virgin, disperse the darkness of my soul with the illuminating radiance, and guide my life into the paths of salvation.
 
-*Ode 5. Heirmos: "With Thy divine light, O Good One:"*
+*Ode 5. Irmos: "With Thy divine light, O Good One:"*
 
 Let us strive to emulate the virtues of the Pharisee, and to emulate the humility of the Publican, hating in both the senseless conceit and the ruin of their falls.
 
@@ -148,7 +148,7 @@ Let us who are prudent cast far away the boastful, wicked, haughty, and arrogant
 
 *[Margin: R]* Send down upon all of us who run unto thee the rod of power, O Mother of God, granting us to rule in the midst of all enemies, and delivering us from every harm.
 
-*Ode 6. Heirmos: "The sea of life:"*
+*Ode 6. Irmos: "The sea of life:"*
 
 Together the Publican and the Pharisee ran the course of life; but the one, held fast by conceit, sank shamefully, while the other was saved by humility.
 
@@ -196,7 +196,7 @@ Let us all humble ourselves, brethren, with groanings and with weeping let us st
 
 On the present day, with God, we also begin the Triodion: which indeed many of our holy and God-bearing beauty-making Fathers, well and as was fitting, being moved by the Holy Spirit, composed as hymnody. The first of all who conceived this—I mean the Three Odes, after the pattern of the Persons of the Holy and Life-Originating Trinity—was the great hymnodist Cosmas,[^13] who conceived these odes for the great and holy Passion of the Lord God and our Savior Jesus Christ, sitting by the day's acrostics, briefly completing them. From him also the other Fathers, especially Theodore and Joseph the Studites, zealous for his emulation, composed also for the remaining weeks of the Holy and Great Forty Days, and first delivered them to their holy monastery, especially having instituted and left the hymns; and the other books, gathered and acquired here and there from the Fathers. And since Sunday concludes the first of the days as resurrectional, being the first, and the eighth, and the final, making for the second day—that is, Monday—they appointed the first Ode. Likewise for the third day—that is, Tuesday—the second Ode. For the fourth day—that is, Wednesday—the third. For the fifth, the fourth Ode, which is Thursday. And for the sixth day—that is, Friday—the fifth Ode. For the sixth, Saturday, as also for the seventh, and the other two, the eighth and the ninth, which all days commonly possess as most true. Thus indeed the divine Cosmas placed the Four-Ode Canon for Great Saturday, and so they did: even if later the most wise Emperor Leo, having commanded the monk Mark, who was revealed as a bishop, to complete the canons, accomplished it. By need it is called the Triodion, although it does not always contain three odes: for it presents completely perfected rules, but received its title from the greater part; or because of Great Week, as was said before. It was the intention of our holy Fathers, by the whole book of the Triodion, briefly to commemorate all the divine benefactions toward us from the beginning, and to set forth for the remembrance of all: how we were created by Him, and were cast out from the delight of Paradise, having transgressed the commandment given to us for our knowledge, and were rejected through the envy of the prime-evil serpent and enemy cast down for his pride. And how we remained rejected from good things and led by the devil. And how the Son and Word of God, having suffered through His bowels of compassion, bowed down the heavens and came down, and dwelt in the Virgin, and for our sake became man, and by His life after that showed forth the ascent unto heaven, that is to say, with humility leading the way, and by fasting, and by the rejection of evil things, and by His other deeds. And how He suffered and arose, and ascended again into heaven, and sent down the Holy Spirit upon His holy disciples and Apostles: and how the Son of God and perfect God was proclaimed concerning all these things. And what again the divine Elias worked together by the grace of the All-Holy Spirit, so that at the end of all the saints, they gathered them together by preaching, filling the world on high: which was also the intention from the beginning of Him Who created us. But in these thoughts of the Triodion, the present three feasts—of the Publican and the Pharisee, of the Prodigal Son, and of the Second Coming—were conceived by the holy Fathers as a kind of preliminary training and instruction. That we might be pre-disposed and prepared for the spiritual labors of the fasts, putting away our defiled habits from custom. And first of all, they set before us the parable of the Publican and the Pharisee, and name it the Pre-announced Week. For even as those who are about to go forth to bodily warfare learn beforehand from the commanders the time of battle, so that having cleansed and polished their weapons, and having ordered all other things well, and having removed every stumbling block from their midst, they eagerly brace themselves for the contests, and provide what is needed. And often before the engagement they bring to mind words, narratives, and parables, sharpening the souls of the young unto zeal, and driving away laziness, fear, despondency, and whatever else is harmful. So also the divine Fathers sound the trumpet beforehand, sending fasting as an army against the demons, so that for our souls they might cleanse away any pre-existing passion, and the poison wrought by long time; and further, that what we do not possess of good things we might eagerly acquire, and having armed ourselves fittingly, might thus go forth prepared unto the labors of the fast. For since the first weapon unto virtue is repentance and humility, and conversely the greatest obstacle unto humility is pride and arrogance, they set forth this present venerable parable from the divine Gospel first of all. Teaching us through the Pharisee to put away the passion of pride and arrogance, and through the Publican conversely to produce the contrary of this passion, humility and repentance. For the first and worst passion is pride and arrogance, through which the devil fell from heaven, who before that was Lucifer, but through these became darkness and was so called. And the forefather Adam on account of these was cast out from paradise. Through these the saints teach us in a certain manner that no one should exalt himself over his good deeds, nor rise up against his neighbor, but always be humble: for the Lord resists the proud, but gives grace unto the humble; for it is better for the sinner to turn back than for him who does right to exalt himself. For I say unto you, He said, that the Publican went down justified rather than the Pharisee. Therefore the parable shows that no one should exalt himself, even if he has good deeds; but always humble himself, and pray from the soul unto God, even if he fall into the lowest evils, for he is not far from salvation. For the Publican is he who takes taxes from the princes, and through extreme injustice buys and acquires therefrom. And the Pharisee is as one cut off, perhaps, and surpassing others in knowledge. And the Sadducee from a certain Zadok, which means righteous: for tsedek is righteousness. And there were three sects among the Jews: Essenes, Pharisees, and Sadducees, who accepted neither the resurrection, nor an angel, nor the spirit to exist. By the prayers of all Thy holy hymnodists, O Christ our God, have mercy on us. Amen.
 
-*Ode 7. Heirmos: "The God-given furnace:"*
+*Ode 7. Irmos: "The God-given furnace:"*
 
 Exalted by deeds of righteousness, the Pharisee was grievously puffed up by the snares of vainglory, boasting immeasurably; but the Publican, borne up on the light wings of humility, drew near unto God.
 
@@ -214,7 +214,7 @@ Instructing Thy disciples, Thou didst foretell, O Master, not to mind high thing
 
 *[Margin: I]* Knowing thee, O Pure One, as beauty and the divine ladder which Jacob saw of old stretched out on high, descending from above God incarnate, and leading earthly men up again.
 
-*Ode 8. Heirmos: "From the flame for the venerable ones:"*
+*Ode 8. Irmos: "From the flame for the venerable ones:"*
 
 With a humble-minded disposition, sighing in prayer to the Lord, the Publican found mercy and was saved; but by the image of the cruel, boastful tongue, the Pharisee fell away from righteousness.
 
@@ -232,7 +232,7 @@ God was inclined by the groaning of the Publican, and having justified him, show
 
 *[Margin: O]* We know of no other defense besides thee; I set thee forth as an intercessor, O all-immaculate, pure Lady, for I make thee an advocate unto Him Who was born of thee: show me free from all that afflict me.
 
-*Ode 9. Heirmos: "God cannot be seen of men:"*
+*Ode 9. Irmos: "God cannot be seen of men:"*
 
 Having taken from Christ the way of exaltation, humility, as an image of salvation, let us emulate the manner of the Publican, casting far away the arrogance of pride, and moving the Lord to compassion by a disposition of humble-mindedness.
 
@@ -320,10 +320,10 @@ Having squandered the wealth of the fatherly gift, I pastured with senseless bea
 
 *The customary two Psalms; and unto these we also append the third Psalm: "By the waters of Babylon,"*[^21] *with the fair Alleluia. The Anavathmoi, and the Prokeimenon of the Tone. "Let every breath praise the Lord:" The Matins Gospel. Then, Glory, Tone 8: "Open unto me the doors of repentance:" Now and ever, Theotokion. Model: "Guide me on the paths of salvation:" Then, Tone 6: "Have mercy on me, O God:" "When I think upon the multitude of my dread deeds:" (see fol. 2).*[^22]
 
-*The Resurrectional Canon, with the Heirmos to 4; and the Cross-Resurrectional to 2; and of the Theotokos to 2; and of the Triodion to 6.*
+*The Resurrectional Canon, with the Irmos to 4; and the Cross-Resurrectional to 2; and of the Theotokos to 2; and of the Triodion to 6.*
 *The sequence of the Menaion is sung at Compline on Friday evening. The Canon is the work of Lord Joseph.*[^23]
 
-*Ode 1, Tone 2. Heirmos: "A Song of Moses:"*
+*Ode 1, Tone 2. Irmos: "A Song of Moses:"*
 
 O Jesus God, receive now me also as the prodigal son as I repent, who have lived my whole life in sloth, and have provoked Thee to wrath.
 
@@ -337,10 +337,10 @@ Stretching out Thy fatherly embrace now, O Lord, receive me also as the prodigal
 
 Having shown forth all Thy goodness upon me, O God, overlook the multitude of my transgressions as the Benefactor, through the divine entreaties of Thy Mother.
 
-*And for the Katavasia we sing the Heirmoi of the Canon:*
+*And for the Katavasia we sing the Irmoi of the Canon:*
 *Taking up a song of Moses, cry aloud, O soul: He was unto me a Helper and Protector unto salvation; this is my God, and I will glorify Him.*
 
-*Ode 3. Heirmos: "My barren mind:"*
+*Ode 3. Irmos: "My barren mind:"*
 
 Being wholly outside of myself, with a darkened mind I cleaved unto the inventors of passions; but receive me, O Christ, as the prodigal.
 
@@ -354,7 +354,7 @@ Stretching out Thine arms, O Christ, mercifully receive me as I return from the 
 
 O thou who art good among women, enrich me also with forms of virtues, who have been impoverished by many sins, O pure one, that I may glorify thee.
 
-*Heirmos:*
+*Irmos:*
 *Show my barren mind to be fruitful, O God, Farmer of good things and Planter of blessings, through Thy tender compassion.*
 
 *Sessional Hymn, Tone 1. Model: "Thy tomb:"*
@@ -365,7 +365,7 @@ Make haste to open unto me Thy fatherly embrace; prodigally have I spent my life
 
 O unwedded, pure Virgin Theotokos, only mediatress and shelter of the faithful: deliver all who place their hope in thee, O Maiden, from misfortunes, sorrows, and cruel distresses; and save our souls through thy divine prayers.
 
-*Ode 4. Heirmos: "Thy Nativity from the Virgin:"*
+*Ode 4. Irmos: "Thy Nativity from the Virgin:"*
 
 The wealth of good things which Thou gavest me, O heavenly Father, I squandered evilly, enslaved unto strange citizens; therefore I cry unto Thee: I have sinned against Thee; receive me as the prodigal of old, stretching out Thine arms unto me.
 
@@ -379,10 +379,10 @@ I am filled with all shame, not daring to gaze up to the heavenly height; for ha
 
 O help of men, firm hope of all Christians, pure refuge of the saved: save me, O Virgin, by thy motherly prayers, and account me worthy of the life to come.
 
-*Heirmos:*
+*Irmos:*
 *Foreseeing Thy Nativity from the Virgin, the Prophet proclaimed, crying aloud: I heard Thy report and was afraid; for from Teman and from the holy overshadowed mountain Thou hast come, O Christ.*[^25]
 
-*Ode 5. Heirmos: "The night having passed:"*
+*Ode 5. Irmos: "The night having passed:"*
 
 I was enslaved to strange citizens, and went away into a corrupting country, and was filled with shame; but now returning, I call unto Thee, O compassionate One: I have sinned.
 
@@ -396,10 +396,10 @@ I dare not look up on high, having provoked Thee to wrath without number, O Chri
 
 O most holy Virgin full of grace, who didst bear the cleansing for all: lighten the heavy burden of my transgressions by thy prayers.
 
-*Heirmos:*
+*Irmos:*
 *The night having passed, the day has drawn near, and the light has shone forth upon the world; therefore the angelic ranks praise Thee, and all creation glorifies Thee.*
 
-*Ode 6. Heirmos: "In the depth of sin:"*
+*Ode 6. Irmos: "In the depth of sin:"*
 
 The depth of transgressions holds me fast continually, and the tempest of sins drowns me; pilot me to the haven of life, O Christ God, and save me, O King of glory.
 
@@ -413,7 +413,7 @@ Wasting away with hunger for all good things, and having estranged myself from T
 
 Having given birth to Christ the Savior and Redeemer, account me worthy of salvation, O Maiden, who am impoverished of all good things, O pure Virgin, that I may sing of thy marvelous deeds.
 
-*Heirmos:*
+*Irmos:*
 
 I am held fast in the depth of sin, O Savior, and am storm-tossed in the tempest of life; but as Jonah from the whale, lead me up also from the passions, and save me.
 
@@ -433,7 +433,7 @@ As our Savior daily teaches us with His own voice, let us hear the Scriptures co
 
 *On this day we celebrate the return of the prodigal son,*[^27] *which our divine fathers instituted second in the Triodion, for the following reason: Because there are certain men who, conscious in themselves of many terrible deeds, and having lived very prodigally from youth, spending their time in drunkenness and impurities, and having thus fallen into the depth of evils, fall into despair (which is the offspring of pride); and hence they are by no means willing to come unto the care of virtue, and proposing evil deeds, they fall headlong into yet worse evils. The holy Fathers, having a loving and fatherly disposition toward such men, and desiring to rescue them from despair, instituted this parable here after the first, uprooting the passion of despair from the very root and raising them up to the acquisition of virtue, showing forth the loving and all-good compassions of God unto those who have sinned greatly and lived prodigally; demonstrating from this parable of Christ that there is no sin that can overcome His love for mankind. For the two sons of the man (that is, of the God-Man, the Word) are the righteous and the sinners. The elder is he who abides continually in the commandments of God and in His goodness, never departing from Him. The younger is he who loved sin, and by shameful deeds of self-will broke away from fellowship under the yoke; and in him the love of God for mankind was revealed, though he had lived prodigally: for he did not preserve whole that which was according to the image, but followed the wicked demon, and was enslaved through pleasures to the will of the evil one, yet was unable to satisfy his desire; for sin is an insatiable thing, tempting by custom for the sake of temporary enjoyment. This the parable likens unto husks, which are the food of swine: for husks at first offer something sweet, but afterward become something harsh and like chaff, which is very much the nature of shame and sin. Scarcely therefore recovering himself, the prodigal, perishing as it were from hunger for virtue, comes to the Father, saying: Father, I have sinned against heaven and before Thee, and am no more worthy to be called Thy son. And He receives him repenting, not reproaching him, but spreading forth His arms and embracing him, showing forth His divine and fatherly tender compassions. And He gives him a robe, that is, Holy Baptism; and a ring and pledge, the grace of the All-Holy Spirit; and unto these also sandals, that his steps toward God may no more be wounded by serpents and scorpions, but that he may rather be able to crush their heads. Afterward, with exceeding great joy, the Father slays the fatted calf for his sake, His Only-begotten Son, and gives him to partake of His Flesh and Blood. And though the elder son marveled at His overflowing mercy, saying whatever he said, the Lover of mankind silences him also, entering in with quiet, meek, and affectionate words: "Thou art ever with Me," saying, "and it was fitting to rejoice and celebrate with the Father, for this my son was dead in sin before, and is alive again, having repented of the irrational things he did; and he was lost, having been far from Me by custom of pleasures, and is found by Me Who suffered through My tender compassion and called him with a merciful disposition." This parable may also be applied to the Jewish people and to us. For this reason therefore this parable was instituted here by the Holy Fathers: uprooting, as was said, despair and fear of repenting by good deeds, and instructing unto repentance and compunction those who have sinned like the prodigal; which is indeed the greatest weapon for driving away the arrows of the adversary, and a mighty help. Through Thine ineffable love for mankind, O Christ our God, have mercy on us. Amen.*
 
-*Ode 7. Heirmos: "Emulating the Cherubim:"*
+*Ode 7. Irmos: "Emulating the Cherubim:"*
 
 I bowed down unto bodily pleasures in utter wretchedness, and was completely enslaved to passionate inventions, and became estranged from Thee, O Lover of mankind; but now I cry with the voice of the prodigal: I have sinned, O Christ, despise me not, as Thou alone art merciful.
 
@@ -447,10 +447,10 @@ By the supplications of the Apostles, O Lord, and of the Prophets, and of the Ve
 
 Shown forth higher than the Cherubim and Seraphim, and more radiant than all the heavenly hosts: with them entreat the divine Word of the unoriginate Father, Whom thou didst incarnate, O all-immaculate one, that we all may be accounted worthy of the eternal good things.
 
-*Heirmos:*
+*Irmos:*
 *Emulating the Cherubim, the Children in the furnace danced, crying aloud: Blessed art Thou, O God, for in truth and in judgment Thou hast brought all these things upon us because of our sins; Thou Who art exceedingly praised and glorified unto all ages.*
 
-*Ode 8. Heirmos: "In the bush unto Moses:"*
+*Ode 8. Irmos: "In the bush unto Moses:"*
 
 O Thou Who camest down to earth to save the world through voluntary poverty out of much tender compassion: save me, who am now impoverished of every good deed, as Thou art merciful.
 
@@ -464,10 +464,10 @@ By corrupting thoughts I became completely darkened, and departed far from Thee,
 
 O pure Parent of God, sole restoration of the fallen: restore me also, who am crushed by all kinds of sins, and humbled.
 
-*Heirmos:*
+*Irmos:*
 *Praise, bless, and supreme exalt Him unto all ages, Who of old prefigured the miracle of the Virgin unto Moses in the bush on Mount Sinai.*
 
-*Ode 9. Heirmos: "Who of the earthborn has heard such a thing:"*
+*Ode 9. Irmos: "Who of the earthborn has heard such a thing:"*
 
 Behold, O Christ, the sorrow of my heart; behold my return; behold my tears, O Savior, and despise me not; but embrace me again for Thy compassion's sake, numbering me with the multitude of the saved, that I may thankfully sing of Thy mercies.
 
@@ -483,7 +483,7 @@ The rejoicing which Thou didst once make at the willing return of the prodigal, 
 
 By thy radiant prayers, O Virgin, enlighten my spiritual eyes, which are darkened by evil, I pray thee, and lead me into the paths of repentance, that I may worthily hymn thee, who didst bear in the flesh the Word beyond all word.
 
-*Heirmos:*
+*Irmos:*
 *Who of the earthborn has heard such a thing, or who has ever seen that a Virgin was found with child in the womb, and without travail gave birth to an infant? Such is thy wonder, and thee, O pure Theotokos, do we magnify.*
 
 *The Resurrectional Exapostilarion of the Octoechos; then the following of the Triodion.*
@@ -618,7 +618,7 @@ O Christ God Who didst shine forth unto the world from the Virgin, and through h
 *And we sing the Canon of the patron saint of the monastery to 6, and of the Triodion to 8. The Second Ode is also sung without the Canticle versification. And again of the Psalter. The Canon is the work of the Studite;*[^42] *in the Triadica and Theotokia troparia the acrostic is:*
 *Of unworthy Theodore.*[^43]
 
-*Tone 8. Ode 1. Heirmos: "Let us send up a song, O people:"*
+*Tone 8. Ode 1. Irmos: "Let us send up a song, O people:"*
 
 Let us all pray unto Christ, making memory today of the dead from the ages, that He may deliver from the eternal fire those who have fallen asleep in faith and in the hope of eternal life.
 
@@ -641,7 +641,7 @@ Overlooking all our bodily debts, O our Savior, at every age of all the human ra
 *Katavasia:*
 *Let us send up a song, O people, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying aloud: Let us sing unto Thee, the only Master.*
 
-*Ode 2. Heirmos:*
+*Ode 2. Irmos:*
 *See, see, that I am your God, begotten before the ages of the Father, and from the Virgin in these latter days conceived without a man, and having loosed the sin of forefather Adam, as the Lover of mankind.*
 
 See, see, that I am your God, Who by righteous judgment hast fixed the bounds of life, receiving into incorruption from corruption all who have fallen asleep in hope of the eternal resurrection.
@@ -664,7 +664,7 @@ Oh, of Thy dread Second Coming, O Lord! For coming upon earth as in the form of 
 
 *Katavasia: "See, see, that I am:"*
 
-*Ode 3. Heirmos: "Thou Who hast established with Thy hand:"*
+*Ode 3. Irmos: "Thou Who hast established with Thy hand:"*
 
 Account those who have passed the course of life worthy, O God, to be clothed in the pious glory of the crowns of the righteous, and to enjoy eternal good things.
 
@@ -693,7 +693,7 @@ O Thou Who for our sake didst endure the Cross and death, and didst put Hades to
 
 Show forth thy swift protection, help, and mercy upon thy servants, and calm the waves of vain thoughts, O pure one; and raise up my fallen soul, O Theotokos: for I know, yea, I know, O Virgin, that thou canst do whatsoever thou dost will.
 
-*Ode 4. Heirmos: "From the overshadowed mountain:"*
+*Ode 4. Irmos: "From the overshadowed mountain:"*
 
 Fathers and forefathers, grandfathers and great-grandfathers, from the first even unto the last, who have died in righteousness and in the right faith: remember them all, O our Savior.
 
@@ -714,7 +714,7 @@ Those whom the sword slew, and the horse dragged away, whom hail, snow, and torr
 *Katavasia:*
 *From the overshadowed mountain, O Word, the prophet divinely foresaw thee, the only Theotokos, about to become incarnate, and with fear he glorified Thy power.*
 
-*Ode 5. Heirmos: "My spirit rises early:"*
+*Ode 5. Irmos: "My spirit rises early:"*
 
 Making memory today of each of the dead who have lived piously from the ages, O Lord, we earnestly cry unto Thee: Give rest unto them all with Thy Saints.
 
@@ -735,7 +735,7 @@ From the unquenchable fire, and from lightless darkness, from the gnashing of te
 *Katavasia:*
 *My spirit rises early unto Thee, O God, for Thy commandments are a light of Thy coming; wherewith do Thou enlighten our mind, O Master, and guide us unto the path of life.*
 
-*Ode 6. Heirmos: "Held fast by many sins:"*
+*Ode 6. Irmos: "Held fast by many sins:"*
 
 Having loosed the pains of death by suffering, O Author of life, our God: give rest unto Thy servants who have fallen asleep from the ages.
 
@@ -772,7 +772,7 @@ Show not Thy good compassions to be dead.
 
 On this day, the most divine Fathers instituted the commemoration of all people who have piously fallen asleep from the ages, for the following reason:[^47] Forasmuch as some people often met an untimely death while journeying abroad, in the sea, in impassable mountains, on precipices and chasms, in pestilences, famines, conflagrations, freezes, wars, cold, and having endured all other manners of death; likewise being poor and infirm, they were not accounted worthy of the prescribed psalms and memorial hymns. Moved by love for mankind, the divine Fathers decreed that the Catholic Church celebrate a general commemoration of all these, having received this tradition from the holy Apostles, so that those who did not receive the individual prescribed services may also be remembered in this common commemoration, showing that what is done on their behalf procures great benefit for them. In one way, then, the Church of God makes commemoration for souls thus. In the second place, since they intended to set the Second Coming of Christ upon the following day, they fittingly make commemoration of souls, as it were supplicating the dread and impartial Judge to show His customary mercy unto them and to establish them in the promised delight. In another way, as the holy Fathers intend to set forth Adam’s expulsion on the coming Sunday, they devise this day as a kind of resting-place, and most conclusively of all, by our present resting-place today, they might begin as it were from the beginning; for the last of all who have lived among us shall be examined at the unendurable judgment, and by terrifying men with these things, they may make them well-disposed toward the ascetical struggles of the Fast. We always make commemoration of souls on Saturday, because "Sabbath" signifies "rest" in Hebrew; and for the dead, as having rested from worldly and all other cares, on the day of rest we make supplications for them; which indeed is observed on every Saturday, but today we commemorate them universally, praying for every pious soul. For the divine Fathers knew that the memorials made for the reposed—I mean alms and liturgies—bring them great relief and benefit; and they urge the Church to perform this both privately and in common, having received this from the holy Apostles, as has been said. Even as Dionysius the Areopagite says, that the things done for them benefit souls;[^49] and this is testified by many others as well. Gregory the Theologian also establishes that offerings for the departed are good, in his funeral oration on his brother Caesarius; and the great Chrysostom, writing to the Philippians, says thus: "Let us devise benefit for the departed; let us give them fitting assistance—alms, I mean, and oblations; for this brings great alleviation to them, and especially gain and benefit. For not in vain was this decreed, nor was it by chance that it was handed down to the Church of God by His all-wise disciples, that the priests should make commemoration of the reposed in faith at the dread Mysteries." And again: "Include in thy testament thy children and relatives, and let thy document have an heir and one name; but let not thy memorial leave the poor without a portion, and I will be surety for them." Whatsoever things are done for the departed provide benefit, as the divine Fathers declare. For this reason we make commemoration of souls; do Thou, O Master Christ, establish them in the dwellings of Thy righteous ones, and have mercy on us, as Thou alone art immortal. Amen.
 
-*Ode 7. Heirmos: "Thou Who in the beginning didst establish the earth:"*
+*Ode 7. Irmos: "Thou Who in the beginning didst establish the earth:"*
 
 Commemorating those who have piously departed from the ages, we cry out: Blessed art Thou unto the ages, O Lord God of our fathers.
 
@@ -795,7 +795,7 @@ O merciful Savior, Who didst fashion dust from the earth and quickened the flesh
 *Katavasia:*
 *Thou Who in the beginning didst establish the earth, and by the Word didst make firm the heavens: blessed art Thou unto the ages, O Lord God of our fathers.*
 
-*Ode 8. Heirmos: "Glorified on the holy mountain:"*
+*Ode 8. Irmos: "Glorified on the holy mountain:"*
 
 O Lord of glory, Who didst first destroy the shadow of death and didst shine forth as the sun from the tomb: make sons of Thy resurrection all who have died in faith unto the ages.
 
@@ -813,10 +813,10 @@ Let us bless the Father, Son, and Holy Spirit, the Lord.
 
 *[Margin: Y]* Thou hast been revealed as a sealed fountain of living water, O Virgin Theotokos; for having given birth without a man unto the Lord, thou dost water the faithful with the water of immortality unto the ages.[^54]
 
-*Let us praise, bless, and worship the Lord. Heirmos:*
+*Let us praise, bless, and worship the Lord. Irmos:*
 *Praise the Lord and exalt Him above all unto all ages, Who was glorified on the holy mountain and by fire in the bush revealed the mystery of the Ever-Virgin unto Moses.*
 
-*Ode 9. Heirmos: "The birthgiving of the Ever-Virgin revealed on the mountain:"*[^53]
+*Ode 9. Irmos: "The birthgiving of the Ever-Virgin revealed on the mountain:"*[^53]
 
 Where the dwelling of Thy joyful Saints is, O Lord: account worthy all who have fallen asleep from the ages in faith and hope to rejoice.
 
@@ -941,7 +941,7 @@ Woe is me, O darkened soul! How long wilt thou not desist from evil? How long wi
 
 *Canon, the composition of lord Theodore the Studite.*[^66]
 
-*Ode 1, Tone 6. Heirmos:*
+*Ode 1, Tone 6. Irmos:*
 *He was a helper and protector unto my salvation; He is my God, and I will glorify Him; my father's God, and I will exalt Him; for He is gloriously glorified.*
 
 Pondering the dread day of Thine ineffable coming, I am seized with dread; trembling, I foresee that day wherein Thou shalt sit in judgment over the living and the dead, O my all-powerful God.
@@ -966,7 +966,7 @@ Who has ever given birth to a son without the sowing of fatherly laws? Yet the F
 
 *Katavasia: "He was a helper and protector:"*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Establish, O Lord, upon the rock of Thy commandments my shaken heart, for Thou alone art holy and the Lord.*
 
 The Lord comes, and who shall endure His dread presence?[^69] Who shall appear before His face? But be ready, O my soul, to meet Him!
@@ -1003,7 +1003,7 @@ In the valley of weeping, in the place which Thou hast appointed, when Thou shal
 
 O good Virgin Theotokos, hope of the world, I pray for thine only and dread intercession: have compassion upon a people in distress and trial;[^72] entreat the merciful God that our souls may be delivered from all wrath, O thou who alone art blessed.
 
-*Ode 4. Heirmos: "The Prophet heard:"*
+*Ode 4. Irmos: "The Prophet heard:"*
 
 The day is at hand, the judgment is already at the doors: watch, O soul, where kings and princes, rich and poor are gathered together, and each man shall receive according to the worth of what he has done.
 
@@ -1030,7 +1030,7 @@ O Virgin who didst give birth to an Infant and preserved thy purity, thou hast b
 *Katavasia:*
 *The Prophet heard of Thy coming, O Lord, and was afraid, that Thou wast to be born of a Virgin and appear unto men, and he said: "I have heard report of Thee and was afraid: glory to Thy power, O Lord."*
 
-*Ode 5. Heirmos: "Rising early from the night:"*
+*Ode 5. Irmos: "Rising early from the night:"*
 
 There is ineffable trembling and fear there; for the Lord comes, and each man's deed with Him: and who henceforth will not weep for himself?
 
@@ -1055,7 +1055,7 @@ In thy birthgiving beyond nature, O pure one, the laws of nature were clearly di
 *Katavasia:*
 *Do Thou Who art the Lover of mankind enlighten me who rise early from the night, I pray Thee, and guide me in Thy commandments, and teach me, O Savior, to do Thy will.*
 
-*Ode 6. Heirmos: "I cried with all my heart:"*
+*Ode 6. Irmos: "I cried with all my heart:"*
 
 At Thy dread coming, O Christ, when Thou shalt appear from heaven, and the thrones shall be set up, and the books opened: spare, spare Thy creature then, O Savior.
 
@@ -1095,7 +1095,7 @@ On this day we make commemoration of the Second and Incorrupt Coming of Christ,[
 *[Margin: pleasures]*
 Which things the Church of God having received in every way does not consider that delight and the kingdom are one thing, but rather to be with God in the dwelling of the Saints, who behold that unceasing radiance and ascension. And torment and darkness and suchlike, to be estrangement from God, and the souls being scorched by conscience, seeing how through negligence and temporary pleasure they were deprived of divine glory. Through Thine ineffable love for mankind, O Christ God, account us worthy of Thy longed-for voice, and number us with those at Thy right hand, and have mercy on us. Amen.
 
-*Ode 7. Heirmos: "We have sinned, we have transgressed:"*
+*Ode 7. Irmos: "We have sinned, we have transgressed:"*
 
 Let us fall down and weep before that judgment, O ye faithful, when the heavens shall perish, the stars fall, and all the earth be shaken, that at the end we may find the God of our fathers merciful.
 
@@ -1120,7 +1120,7 @@ The most comely God comes forth from the bridal chamber of thy womb, as a King c
 *Katavasia:*
 *We have sinned, we have transgressed, we have done unrighteously before Thee, neither have we kept nor done as Thou hast commanded us: but deliver us not up utterly, O God of our fathers.*[^85]
 
-*Ode 8. Heirmos: "Him Whom the heavenly hosts glorify:"*
+*Ode 8. Irmos: "Him Whom the heavenly hosts glorify:"*
 
 Pondering the meeting of Thy dread Second Coming, O Lord, I tremble at Thy threat, I fear Thy wrath: from this hour, I cry: save me unto the ages!
 
@@ -1144,10 +1144,10 @@ Having come forth from thy radiant womb, as a bridegroom from his chamber Christ
 
 *We praise, we bless, and we worship the Lord, singing and exalting Him unto all ages.*
 
-*Heirmos:*
+*Irmos:*
 *Him Whom the heavenly hosts glorify, and Cherubim and Seraphim tremble before, let every breath and creature sing, bless, and exalt unto all ages.*
 
-*Ode 9. Heirmos: "The conception without seed:"*
+*Ode 9. Irmos: "The conception without seed:"*
 
 The Lord comes to torment sinners, and to save the righteous: let us weep, and let us lament, and let us take heed of that day, wherein having hidden from men what is unsearchable and secret, He will render according to merit.
 
@@ -1235,9 +1235,9 @@ The vestibules of divine repentance have been opened: let us approach with zeal,
 *Glory: the same again. Now and ever, Theotokion:*
 Having stretched forth thy divine hands, wherewith thou didst carry the Creator, O most holy Virgin, incarnate in His Divinity: do thou make supplication that we may be delivered from temptations, and passions, and afflictions, who praise thee with love and cry unto thee: Glory to Him Who took abode in thee, glory to Him Who came forth from thee, glory to Him Who set us free by thy childbearing!
 
-*We chant the canons as customary in the Octoechos, and to the Saint in the Menaion. At the end of the odes comes the triodion; if there are two heirmoi, we omit both canons of the Octoechos, and chant the canon in the Menaion with the heirmos on 6, and in the Triodion on 8: the canon of the Menaion, and the present triodion. The work of master Joseph.[^93] Ode 1, Tone 1.*
+*We chant the canons as customary in the Octoechos, and to the Saint in the Menaion. At the end of the odes comes the triodion; if there are two irmoi, we omit both canons of the Octoechos, and chant the canon in the Menaion with the irmos on 6, and in the Triodion on 8: the canon of the Menaion, and the present triodion. The work of master Joseph.[^93] Ode 1, Tone 1.*
 
-*Heirmos: "Let us all sing a song of victory unto God:"*
+*Irmos: "Let us all sing a song of victory unto God:"*
 The radiant pre-feasts of abstinence, the radiant dawns of the Fast are today; therefore let us gather together in hope, brethren, and with great zeals.
 
 I rivaled our forefather Adam in transgression, and I, wretched one, was cast out from delight; therefore I fall down before Thee in repentance and weeping: O Lord, save me!
@@ -1247,7 +1247,7 @@ The beginning of compunction and repentance is alienation from evil things and a
 *Theotokion:*
 Darkened by the night of transgressions, unto thee who gavest birth unto Christ, the Sun of righteousness, for those in darkness, do I now flee with diligence: O Sovereign Lady, save me!
 
-*Another triodion, the same heirmos.*
+*Another triodion, the same irmos.*
 Behold, the door of repentance has opened beforehand, O lovers of God: come, then, let us hasten to enter through it, before Christ shuts it against us as being unworthy.
 
 Announcing the prize, this present all-honorable pre-purifying week of the sacred fasts has drawn near,[^94] illuminating the bodies and souls of all.
@@ -1258,12 +1258,12 @@ Unconfused, uncreated, holy Trinity, all-good Unity, Father, Son, and consubstan
 *Now and ever, Theotokion:*
 The bounds of nature were overcome in thee, O all-honorable Virgin: for having given birth unto God without a man, as thou wast pure before childbearing, thou remainest again uninjured.
 
-*Then the Heirmos:*
+*Then the Irmos:*
 *Let us all sing a song of victory unto God, Who worked marvelous wonders with an exalted arm, and saved Israel, for He has been glorified.*
 
 *After Ode 3, sessional hymn: Glory, and now and ever, Theotokion. After Ode 6, Kontakion and Ikos of the Saint.*
 
-*Ode 8. Heirmos: "Him before Whom the Angels tremble:"*
+*Ode 8. Irmos: "Him before Whom the Angels tremble:"*
 I squandered my entire life prodigally, I was in bitter and evil servitude to citizen-passions: but despise me not, O Christ, who desire now to turn back unto Thy compassions.
 
 The ways of my life are shameful and grievous: do Thou, O Savior, Lover of mankind, grant the unbegrudging mercy of Thy tender-heartedness and the time of repentance unto me who ask and who sing praise to Thee in love.
@@ -1273,7 +1273,7 @@ I rivaled the wretched life of Cain, having truly put my soul to death in merit,
 *Theotokion:*
 O all-immaculate Virgin, who art the firm help of the faithful unto God: deliver me from darkness, and from the impending torment of those who live wickedly.
 
-*Another. Heirmos: "A hymn we offer unto Thee:"*
+*Another. Irmos: "A hymn we offer unto Thee:"*
 This is the time of repentance, therefore let us begin with good wisdom, brethren, crying aloud: "Bless the Lord, all ye works of the Lord!"
 
 Having renounced foods today, let us hasten by deed and worthily to repent of transgressions: "Bless the Lord, all ye works of the Lord!"
@@ -1284,10 +1284,10 @@ Glory to Thee, O invisible holy Trinity, worshiped in Unity, Whom we faithfully 
 *Now and ever, Theotokion:*
 Rejoice, all-immaculate, pure Virgin; rejoice, handmaid of the Lord and Mother; rejoice, protection of the world, blessed Mother of God, Mary all-radiant!
 
-*We praise, we bless, and we worship the Lord: Heirmos:*
+*We praise, we bless, and we worship the Lord: Irmos:*
 *A hymn of the bodiless hosts we offer unto Thee, as the youths in the furnace, and singing we say: Bless the Lord, all ye works of the Lord!*
 
-*Ode 9. Heirmos: "A light-bearing cloud:"*
+*Ode 9. Irmos: "A light-bearing cloud:"*
 With peaceful constancy, in pure love, let us faithful receive the most sacred season of the holy Fast, asking forgiveness for wherein each has sinned, that we may obtain the joy that is yonder.
 
 Behold, the season of repentance, this pre-festal entrance of the fasts: arise, O my soul, be warmly reconciled unto the Benefactor and God, that thou mayest truly escape that righteous and dread judgment.
@@ -1297,7 +1297,7 @@ Let us not evilly defile the entrances and vestibules of the fasts with intemper
 *Theotokion:*
 Cease not to pray for us unto the Good One, Who alone knows our infirmity: that the city which honors thee may be delivered from famine, and pestilence, and earthquake, and every affliction, O Mother of God, the hope of the earthborn.
 
-*Another. Heirmos: "The door seen by Ezekiel:"*
+*Another. Irmos: "The door seen by Ezekiel:"*
 The season of repentance has been introduced, O my soul: be not negligent; give bread unto the hungry, pray unto the Lord on every day, and night, and hour, that He may save thee.
 
 As we made an abstaining from meats and other foods, so let us likewise flee from all enmity toward neighbors, from fornication and falsehood, and from all malice.
@@ -1308,7 +1308,7 @@ I worship the one unoriginate Godhead in nature, and in three Persons I glorify 
 *Now and ever, Theotokion:*
 Thou art the boast of the faithful, O Virgin, their hope and protection: with songs we who are mute glorify thee unceasingly, O Mother of God Mary: save thy servants!
 
-*Heirmos:*
+*Irmos:*
 *The door seen by Ezekiel the Prophet, through which no one passed save God alone,[^95] do we honor in songs, O Virgin Mother of God.*
 
 *Exapostilarion of the Octoechos: Glory, to the Saint, if there be one. If not: Glory, and now and ever, Theotokion.*
@@ -1350,7 +1350,7 @@ Having ineffably conceived Wisdom and the Word in thy womb, O Mother of God, tho
 
 *And we read the Homily of St. Basil the Great on Thanksgiving.[^98] Then Psalm 50. We chant the canons of the Octoechos and the Menaion as was indicated on Monday, leaf 30: likewise follow in the rest. And the triodion of master Joseph.*
 
-*Ode 2, Tone 2. Heirmos:*
+*Ode 2, Tone 2. Irmos:*
 *As the rain upon the grass, and as snow upon the hay, so let my words descend upon the earth.*
 
 As the morning dawn has shone forth upon us, the rays of repentance, the vestibules of radiant abstinence.
@@ -1362,7 +1362,7 @@ Snatch me from the fire, O Savior, and from the sleepless worm, being cleansed b
 *Theotokion:*
 O all-pure Virgin, be thou for us the way of repentance, leading unto the doors of salvation.
 
-*Another. Heirmos, Tone 2: "Give ear, O my people:"*
+*Another. Irmos, Tone 2: "Give ear, O my people:"*
 The season of repentance has arrived: let us hasten, O lovers of Christ, to purify ourselves from all transgressions, and appear blessed unto the Master.
 
 Let us hasten to accomplish a pure, sinless fast unceasingly now, that we may find forgiveness of transgressions.
@@ -1375,10 +1375,10 @@ Let us glorify the Trinity in Unity: unsevered, unconfused, undivided in essence
 *Now and ever, Theotokion:*
 O pure Virgin Mother, entreat the Word Whom thou didst incarnate as man, O Virgin, that He may save thy servants from afflictions.
 
-*Heirmos:*
+*Irmos:*
 *Give ear, O my people, unto my law: incline your ear unto the words of my mouth: for I called upon Thy name, O Lord.*
 
-*Ode 8. Heirmos: "Begotten of the unoriginate Father:"*
+*Ode 8. Irmos: "Begotten of the unoriginate Father:"*
 It is the season of remorse: hasten, O my soul, arise, to show forth fruits of repentance worthy of God, and cry aloud with diligence in fastings and prayers: "Sing, bless, and exalt Christ unto all ages!"
 
 Let us pre-purify our spiritual senses, brethren, and let us now cleave unto the Lord with images of compunction, crying out purely with pure repentance: "Sing, bless, and exalt Christ unto all ages!"
@@ -1388,7 +1388,7 @@ Let us hasten by diligent prayer to put to death the snaring enemy who through g
 *Theotokion:*
 O Maiden who didst make heavenly our earthly substance, by the showers of thy compassions show forth the furrow of my soul, which has grown evil and barren, to be fruitful in virtues as it cries out and exalts Christ unto all ages.
 
-*Another. Heirmos: "In the bush unto Moses:"*
+*Another. Irmos: "In the bush unto Moses:"*
 Let us pre-purify ourselves now not with foods alone, but also with deeds, and let us faithful begin with fervent contemplation: that we may appear radiant unto the Creator unto all ages.
 
 In this manner it is fitting for us to fast: not in enmity and strife, not in envy and contention, not in vainglory and hidden deceit, but as Christ did, in humility of mind.
@@ -1401,10 +1401,10 @@ Glory to the Father, and to the Son, and to the Holy Spirit: One among Gods, Thr
 *Now and ever, Theotokion:*
 Rejoice, pure Virgin, Mother of God Mary, cleansing-place of the world, horn of the Orthodox: pray that they who glorify thee may be delivered from unquenchable fire unto all ages.
 
-*We praise, we bless, and we worship the Lord: Heirmos:*
+*We praise, we bless, and we worship the Lord: Irmos:*
 *Unto Him Who prefigured the wonder of the Virgin unto Moses in the bush on Mount Sinai of old,[^100] sing, bless, and exalt Him unto all ages.*
 
-*Ode 9. Heirmos: "Thee, the unburnt bush:"*
+*Ode 9. Irmos: "Thee, the unburnt bush:"*
 Open unto us the all-pure bowels of Thy mercy, O Thou Who didst grant repentance unto men for salvation, O only Savior abundant in mercy.
 
 Woe is me, what a dread, that unendurable judgment seat, whereon we are to give an account naked of the things we did evilly in life!
@@ -1416,7 +1416,7 @@ Having all gathered together radiantly with a fervent heart at the vestibules of
 *Theotokion:*
 Piously singing praise unto thee, the mighty protection and sure hope, we pray: entreat thy Son, O Virgin, that we may be saved.
 
-*Another. Heirmos: "Thy virginity, O immaculate Mother of God:"*
+*Another. Irmos: "Thy virginity, O immaculate Mother of God:"*
 Now let us pre-purify ourselves in fasting and tears, and in cell-corrections, that we may find great mercy.
 
 Now let us imitate the wise virgins, O lovers of Christ, and hasten to meet Christ with radiant lamps.
@@ -1429,7 +1429,7 @@ Holy, Holy, Holy, Thrice-holy, Father Almighty, and Son consubstantial with the 
 *Now and ever, Theotokion:*
 In thee do we boast, and unto thee do we flee, O Pure One, ever-virgin, all-honorable: deliver us all from torment.
 
-*Heirmos:*
+*Irmos:*
 *Thy virginity, O immaculate Mother of God, which the divine fire did not burn, do we magnify.*
 
 *At the Aposticha, Idiomelon sticheron, Tone 3:*
@@ -1480,9 +1480,9 @@ Standing before Thy Cross, she that bare Thee without seed, unable to endure beh
 
 *Here we read the Homily on Fasting of St. Basil the Great, of which the beginning is: "Comfort ye, comfort ye:"[^104] and Psalm 50.*
 
-*Canons in the Octoechos to the Cross, with the heirmos on 6; and in the Menaion to the Saint on 4; and in the Triodion on 4. At the end of the odes comes the triodion, and we chant the canon of the Triodion with the heirmos on 6; and the triodion on 8, and at the end the heirmos of the triodion. In these odes the canon of the Octoechos and of the Menaion is omitted. And we chant the Menaion in the upper odes thus: Ode 1 of the canon of the Octoechos with the heirmos on 6; and in the Menaion of the Saint, Odes 4 and 6 on 6; and in the Triodion on 6. In like manner we chant Ode 8 with Ode 6, and Ode 9 with Ode 7. Canon of the Triodion.*
+*Canons in the Octoechos to the Cross, with the irmos on 6; and in the Menaion to the Saint on 4; and in the Triodion on 4. At the end of the odes comes the triodion, and we chant the canon of the Triodion with the irmos on 6; and the triodion on 8, and at the end the irmos of the triodion. In these odes the canon of the Octoechos and of the Menaion is omitted. And we chant the Menaion in the upper odes thus: Ode 1 of the canon of the Octoechos with the irmos on 6; and in the Menaion of the Saint, Odes 4 and 6 on 6; and in the Triodion on 6. In like manner we chant Ode 8 with Ode 6, and Ode 9 with Ode 7. Canon of the Triodion.*
 
-*Ode 1, Tone 4. The work of master Andrew of Crete.[^105] Heirmos:*
+*Ode 1, Tone 4. The work of master Andrew of Crete.[^105] Irmos:*
 *I will sing unto Thee, O Lord my God, for Thou didst lead Thy people out of Egyptian bondage, and didst cover the chariots of Pharaoh and his power.*
 
 The Lord, fasting after the manner of men for our model,[^107] overcomes the tempter, showing forth what is ours, and prescribing bounds for us.
@@ -1494,7 +1494,7 @@ Purify Thy people, O Lord, and having looked down as God with a merciful eye, vi
 *Theotokion:*
 Unto thee do we all flee, O Mother of God, as a firm protection, and moving thee unto prayer, that thou mayest deliver thy flock from every affliction.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *My heart is established in the Lord my God: therefore the weak have girded themselves with power.*
 
 Marvelous Enoch by abstinence was translated from the earth:[^106] imitating his example, let us be translated from corruption unto life.
@@ -1506,7 +1506,7 @@ Prepare thyself, O soul, and pre-purify thyself before the Passion of Christ, th
 *Theotokion:*
 As thou gavest birth unto God, pray unceasingly for us: for unto thee, O Mother of God, do we sinners flee.
 
-*Then the triodion of Joseph. Ode 3, Tone 2. Heirmos: "Upon the rock of faith:"*
+*Then the triodion of Joseph. Ode 3, Tone 2. Irmos: "Upon the rock of faith:"*
 Thou didst stretch forth Thy palms upon Thy Cross, Thou didst put the curse to death by Thy mortification, Thou didst give life unto men by Thy Passion; therefore we sing of Thy divine crucifixion, O Jesus, Lover of mankind, our God.
 
 Having been put to death by the eating of the tree, by the Tree of Thy Cross we were made alive; this then we offer unto Thee in prayer: send down grace and mercy upon us, O Benefactor and Master abundant in mercy.
@@ -1522,7 +1522,7 @@ Having received the gifts of the Fast, let us glorify Him Who gave them for salv
 *Theotokion:*
 Calm the disturbance of my passions, heal the wounds of my soul, raise me up from the sleep of despondency by thine intercession and mediation, O most holy Sovereign Lady, Virgin Mother.
 
-*Another. Heirmos, the same Tone: "My barren mind:"*
+*Another. Irmos, the same Tone: "My barren mind:"*
 When Thou, O Savior, wast willingly lifted up upon the Cross, all earthly creation was shaken, and the veil of the temple was torn in twain.
 
 Thou wast wounded upon the Cross, O my Jesus, for my sake, and pierced in the ribs, O God: whence in faith I worship Thy divine power.
@@ -1537,12 +1537,12 @@ Glory to Thee, our God, glory to Thee!
 
 Having sanctified the fasting season by Thy power, O Christ, save us all from the snares of the enemy, who worship Thee.
 
-*Heirmos:*
+*Irmos:*
 *Show my barren mind to be fruitful, O God, Cultivator of good things, Planter of blessings, through Thy tender-heartedness.*
 
 *Sessional hymn of the Menaion to the Saint. Glory, and now and ever: Stavrotheotokion.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I heard report of Thee, and was afraid; I understood Thy works, and was filled with awe, O Lord.*
 
 Abraham through virtue and hospitality received the Trinity, having come in the likeness of Angels.[^108]
@@ -1555,7 +1555,7 @@ Come, let us weep together in tears, crying aloud in faith: "O God, cleanse us w
 *Now and ever, Theotokion:*
 O Mother immaculate, blessed, pure Virgin, pray for peace unto Thy Son and our God.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou Who didst cause the light to shine forth, and didst enlighten the morning, and didst show the day: glory to Thee, glory to Thee, O Jesus, Son of God.*
 
 Moses, having fasted of old on Mount Sinai, was shown to be a beholder of God; and Elijah was taken up on a fiery chariot.[^109]
@@ -1568,7 +1568,7 @@ Daniel fasted before, and the three Youths together, having broken the jaws of t
 *Now and ever, Theotokion:*
 O pure Birthgiver of God, who didst bear God incorruptibly in thy womb, preserve thy flock and keep it unharmed.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *As Thou didst deliver the Prophet Jonah from the sea monster, O Christ God: so also lead me up from the depth of transgressions, and save me, O only Lover of mankind.*
 
 Honorable fasting saved Jonah of old in the sea monster; let us therefore fast from the heart, and flee the corruption of Gehenna.[^112]
@@ -1583,7 +1583,7 @@ O thou who didst ineffably give birth unto the Savior of the world, Christ our G
 
 *Kontakion of the Saint; if the Saint has no kontakion, we say the Martyrion of the Tone, which is also the Sessional Hymn.*
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *O God of our fathers, put us not to shame, but grant us with boldness to cry aloud unto Thee: Blessed art Thou, O God of our fathers.*
 
 Let us also be as that Daniel, who of old by fasting subdued the roaring lions in the pit.
@@ -1598,7 +1598,7 @@ Let us also fast with a pure heart, and let us cleanse the body, and in every wa
 *Now and ever, Theotokion:*
 O Virgin, pure Mother, cease not to entreat the pre-eternal Word incarnate of thee, that our souls may be saved.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Christ the King, Whom the captive Youths confessed in the furnace, saying with a great voice: All ye works, sing unto the Lord.*
 
 Joseph, having fasted before, escaped mingling with the unlawful woman, and obtained a kingdom; therefore let us also quench by fasting the inflamed darts of the enemy Beliar.[^113]
@@ -1610,7 +1610,7 @@ Let us also preserve their virtues: the fortitude of Job, the guilelessness of J
 *Theotokion:*
 Christ the King, Whom the Virgin Mary bore for us, and after childbearing remained a pure Virgin: all ye works of the Lord, sing unto the Lord, and exalt Him unto the ages.
 
-*Then another triodion. Heirmos: "Into the fiery furnace:"*
+*Then another triodion. Irmos: "Into the fiery furnace:"*
 
 Moses, raising his palms cruciformly on the mountain, conquered enemies; and Thou, O Savior, having stretched forth Thy hands upon the Cross, didst put to death the all-ruinous tyranny of hades.[^114]
 
@@ -1627,7 +1627,7 @@ The most noble fast, venerable in pre-purifying honors, gently receives the suff
 *Theotokion:*
 Open unto us who knock and invoke thy mercy, O swift refuge of men, steadfast helper of all, O Virgin, and certain protectress of those in distress.
 
-*Another. Heirmos: "In the bush unto Moses:"*
+*Another. Irmos: "In the bush unto Moses:"*
 
 O Master of all, Who wast lifted up upon the Cross, Thou didst call back Adam with Eve, and didst lead them into Paradise, O Christ Savior, who praise Thee unto all ages.
 
@@ -1647,12 +1647,12 @@ O Cross, hope of the faithful, weapon of kings, glory of priests, strength of mo
 
 *We praise, we bless, and we worship the Lord.*
 
-*Heirmos:*
+*Irmos:*
 *Unto Him Who of old prefigured a wonder unto Moses in the bush on Mount Sinai, sing, bless, and exalt Him unto all ages.*
 
 *And "More honorable" is chanted.*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *We all magnify Thy love for mankind, O Christ our Savior: the glory of Thy servants and crown of the faithful, Who hast magnified the memory of her who gave Thee birth.*
 
 Moses, parting the sea in Egypt, led the people through, and nourished them in the impassable wilderness, working wonders by fasting.[^117]
@@ -1664,7 +1664,7 @@ That Gideon, with only three hundred water-lapping men, conquers the foreigners 
 *Theotokion:*
 Rejoice, all-honorable Pure One, boast of virginity, confirmation of Angels, helper of men, joy of the world, Mary, both Mother and handmaid of our God.
 
-*Then the triodion. Heirmos: "From God, God the Word:"*
+*Then the triodion. Irmos: "From God, God the Word:"*
 
 Having stretched forth Thy divine palms upon the Cross, Thou didst gather together those who before were scattered, O Redeemer; and through mediation Thou didst offer human nature, once condemned, as a gift unto the Father; therefore we sing of Thy most pure crucifixion.
 
@@ -1679,7 +1679,7 @@ The most noble path of virtues is opened, the racecourse of divine fastings, thi
 *Theotokion:*
 By thy most swift prayer, by thy generous protection, by thy sovereign help, O pure Lady, preserve now thy faithful servants from every assault of the adversary, and save us from passions, transgressions, and afflictions.
 
-*Another. Heirmos: "Supernaturally in the flesh:"*
+*Another. Irmos: "Supernaturally in the flesh:"*
 
 Having been willingly nailed upon the wood of the Cross, Thou didst deliver us all from the curse of the Law; therefore as is due we magnify Thee, O Christ.
 
@@ -1697,7 +1697,7 @@ Glory to Thee, our God, glory to Thee!
 
 Account those who kiss thee worthy, O Cross, by thy power to pass through the fasting season in peace, and deliver them from the bondage of the enemy.
 
-*Heirmos:*
+*Irmos:*
 *Her who supernaturally conceived in her womb in the flesh the Word Who shone forth agelessly from the Father, in unceasing hymns let us, the faithful, magnify.*
 
 *Photagogicon in the Octoechos of the Tone, thrice: Trinity Hymn.*
@@ -1771,7 +1771,7 @@ Unto those who possess unwavering hope in thee, O pure Virgin, being a protectio
 
 *Then we read the discourse of Saint Anastasius, Abbot of Mount Sinai, and Psalm 50.*
 
-*The canons we chant of the Octoechos and the Menaion. But in those odes in which we chant triodia, we omit such odes of the Octoechos. Triodion. Composition of Lord Joseph, Tone 4. Ode 4. Heirmos: "The Prophet heard:"*
+*The canons we chant of the Octoechos and the Menaion. But in those odes in which we chant triodia, we omit such odes of the Octoechos. Triodion. Composition of Lord Joseph, Tone 4. Ode 4. Irmos: "The Prophet heard:"*
 Thy disciples, O Lord, shone forth in the world as a ray of divine knowledge, and darkened the deceit of delusion, having dispelled the darkness; by their prayers, O Compassionate One, save those who praise Thee.
 
 The vestibules of the Fast receive those who run watchfully, crowned with the fair fruits of ascetic labors; with hymns and mystical songs, O faithful, let us all assemble diligently.
@@ -1783,7 +1783,7 @@ My life has been consumed in malice and all manner of uncleanness; but unto Thee
 *Theotokion:*
 Thou didst conceive beyond word, and didst give birth beyond nature, O Birthgiver of God, unto the Sovereign Master of creation; Whom entreat unceasingly, that we who call thee blessed may be delivered from all wrath.
 
-*Another, Tone 2: Heirmos: "Thou hast come from the Virgin:"*
+*Another, Tone 2: Irmos: "Thou hast come from the Virgin:"*
 Having dispelled the mist of intemperance, O Apostles, by the splendors of your teachings, ye enlightened all sinners and righteous through abstinence, as all-praised ones.
 
 As radiant pearls of the Word, O Apostles, ye adorned all the ends of the earth with abstinence, truly beautifying the nobility of our souls.
@@ -1797,10 +1797,10 @@ I, wretched one, have sinned more than all men, and have not repented, having si
 *Now and ever, Theotokion:*
 We all, the faithful, know thee as a harbor of salvation and an unbreakable wall, O Lady Mother of God: for by thy prayers thou dost deliver our souls from afflictions.
 
-*Then the Heirmos:*
+*Then the Irmos:*
 *Thou hast come from the Virgin, neither a mediator nor an Angel, but Thyself incarnate, O Lord, and hast saved me, the whole man; therefore I cry unto Thee: Glory to Thy power, O Lord.*
 
-*Ode 8. Heirmos: "Great works, O Master:"*
+*Ode 8. Irmos: "Great works, O Master:"*
 The whole earth, O Lord, was filled with Thy praise: for the divine utterance of Thy divine disciples traversed it all, turning it from the depth of ignorance unto knowledge, singing: Bless the Lord, all ye works of the Lord.
 
 The divine grace of repentance has appeared, bringing salvation unto those who enjoy it, victory over struggles, sweats, and sicknesses; run therefore, O my soul, unto thy Master, seeking to receive forgiveness of thy many transgressions.
@@ -1812,7 +1812,7 @@ By the fast of oblivion, living peaceably in good works, nourish the Lord, O sou
 *Theotokion:*
 O holy Mother of God, Sovereign Lady, who excellest in all things, receiving the supplications of thy servants, deliver me from darkness and unquenchable fire, cleansing the multitude of my evils through thine intercession and thy single divine prayer.
 
-*Another. Heirmos: "The Youths were terrified:"*
+*Another. Irmos: "The Youths were terrified:"*
 Christ, having appeared as light, gave Apostles unto the ends of the whole inhabited earth, saying: "Go, teach among the nations, that ye may see Me living in the flesh by abstinence, and trampling down all the power of the enemy, and showing men how to sing rightly."
 
 Thou didst take, O Christ, the coming abstinence as a purification for men, and a cutting off of passions; therefore Thine Apostles were well-pleasing, and appeared as bright luminaries upon earth, proclaiming the Lord in three Persons, and in one Essence, unto all who sing of Him.
@@ -1828,12 +1828,12 @@ Blessed was the womb of the Mother of God, for it received the Word, Who was min
 
 *We praise, we bless, and we worship the Lord.*
 
-*Heirmos:*
+*Irmos:*
 *The fire that was nourished in measureless matter and unwearied shrank back, terrified at the pious Youths, their undefiled body conforming to their soul; and unto the ever-living flame a song of ages was sung: Sing unto the Lord, all ye works, and exalt Him unto all ages.*
 
 *And "More honorable" is chanted.*
 
-*Ode 9. Heirmos: "For He hath done to me:"*
+*Ode 9. Irmos: "For He hath done to me:"*
 Ye were sent as an immaterial flame unto the world, delivering it from the depth of sins; with joy we praise Him Who strengthened you as His Apostles.
 
 As salt unto the whole world that had grown foolish of old, Christ sent you forth, O wise ones, to bring it unto knowledge of Him; we praise you in faith.
@@ -1845,7 +1845,7 @@ Bound as with unbreakable chains of my passions, I groan and cry aloud unto Thee
 *Theotokion:*
 Since God showed thee, O pure Virgin, as a help unto the human race, cease not diligently to entreat Him for us, the faithful.
 
-*Another. Heirmos: "The Incomprehensible God:"*
+*Another. Irmos: "The Incomprehensible God:"*
 The fast showed forth the choir of the Apostles, shining unto the whole inhabited earth, and enlightening the world with divine splendor.
 
 The choir of Thy disciples, O Jesus, Lover of mankind, taught the gentile nations to treasure up the wealth of abstinence.
@@ -1858,7 +1858,7 @@ With the voice of the Prodigal I cry aloud unto Thee, O Lord: "Father, I have si
 *Now and ever, Theotokion:*
 Having borne God in thy womb as a man, and having poured forth life unto the world, we praise thee, O all-holy Virgin.
 
-*Heirmos:*
+*Irmos:*
 *Her who contained in her womb the Incomprehensible God, and brought forth joy unto the world, we praise thee, O Virgin Mother of God.*
 
 *Exapostilarion of the Tone.*
@@ -1904,11 +1904,11 @@ As thou hast compassion upon our lowliness, and lookest upon earthborn men prone
 
 *Then we read the discourse of the great Basil on fasting, of which the beginning is: "Blow the trumpet at the new moon:"*[^130]
 
-*Then Psalm 50. And the canons of the Octoechos, of the Menaion, and of the Triodion. In those odes in which we chant triodia, such odes of the Octoechos and of the Menaion are omitted: for the triodia have two heirmoi.*
+*Then Psalm 50. And the canons of the Octoechos, of the Menaion, and of the Triodion. In those odes in which we chant triodia, such odes of the Octoechos and of the Menaion are omitted: for the triodia have two irmoi.*
 
 *Canon of the Triodion. Work of sir Joseph.*
 
-*Ode 1, Tone 8. Heirmos: "Crossing the water:"*
+*Ode 1, Tone 8. Irmos: "Crossing the water:"*
 
 The divine time of abstinence has shone forth upon all, the illumination of repentance, taking away the darkness of transgressions; let us receive it with an eager heart.
 
@@ -1922,9 +1922,9 @@ Principalities, Authorities, and Cherubim, and all ye Powers, pray that we may c
 
 Holy Virgin, sole protection of the faithful, grant thy prayer as a helper unto all during the time of fasting, who know thee as the pure Mother of God.
 
-*Heirmos: "Crossing the water:"*
+*Irmos: "Crossing the water:"*
 
-*Ode 3. Heirmos: "Of the heavenly vault:"*
+*Ode 3. Irmos: "Of the heavenly vault:"*
 
 Let us flee all-destroying passions of the soul by the bestowal of the fast, and let us show forth fruits of compunction, having formerly provoked the tender-hearted God by our sins.
 
@@ -1938,12 +1938,12 @@ O divinely speaking Prophets, God-beholding Martyrs, and divine disciples of the
 
 As thou art the cause of all good things, O Sovereign Lady, we all diligently entreat thee: that through thy mediation we may enter together into the fasting struggle, and that a saving end may be granted unto it.
 
-*Heirmos:*
+*Irmos:*
 *Creator of the vault of heaven, O Lord, and Builder of the Church: do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind.*
 
 *Then the Sessional hymn of the Menaion, and the Stavrotheotokion.*
 
-*Ode 4. Heirmos: "I heard, O Lord, of Thy dispensation:"*
+*Ode 4. Irmos: "I heard, O Lord, of Thy dispensation:"*
 
 As the dawn leaning down, the grace of fasting now sets before us the season of repentance, releasing the darkness of debts.
 
@@ -1957,10 +1957,10 @@ Heavenly Angels, entreat the Giver of grace that He may receive our contrite rep
 
 Pure mercy seat of sinners, holy Sovereign Lady, through thy mediation tear up the handwriting of my transgressions.[^132]
 
-*Heirmos:*
+*Irmos:*
 *I heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and I glorified Thy Godhead.*
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Why hast Thou cast me off from Thy presence, O Light unwaning, and alien darkness has covered me, the wretched one? But turn me back, and guide my paths unto the light of Thy commandments, I pray Thee.*
 
 Making the present day the beginning of purity of life, let us, the faithful, eagerly prepare ourselves for ascetic struggles, offering bodily afflictions and spiritual fruitfulness unto the Master of all.
@@ -1975,7 +1975,7 @@ Desiring to enter through the door of fasting, we pray thee, O Door of God, to e
 
 *Then the Triodion of sir Joseph.*
 
-*Ode 5, Tone 6. Heirmos: "With Thy divine light, O Good One:"*
+*Ode 5, Tone 6. Irmos: "With Thy divine light, O Good One:"*
 
 Having nailed Thy hands to the Cross, pierced in the ribs with a spear, O Lover of mankind, Thou didst tear up the handwriting of fallen Adam; therefore, O Giver of life, we glorify Thee with hymns.[^134]
 
@@ -1991,7 +1991,7 @@ Fasting, tears, prayer, and a humble disposition let us offer unto Him Who humbl
 
 With thy radiant beamings, O good Sovereign Lady of the world, drive away the darkness of my soul and the night of my sin, that I may eagerly hymn and bless thee.
 
-*Another canon, Tone 8. Heirmos: "Why hast Thou cast me off:"*
+*Another canon, Tone 8. Irmos: "Why hast Thou cast me off:"*
 
 I worship Thy Cross, O Lord, Lover of mankind, whereby Thou didst save me, and I hymn Thy saving and divine Passions, O Master, through which I was delivered from painful passions, O Word, passing across unharmed unto life.
 
@@ -2009,9 +2009,9 @@ Thou art the hope of the ends of the earth, the joy of thy servants, O pure Virg
 
 Make straight Thy right path, O Lord, for all Thy servants who honor it with love, establish the course of the fast, and account us worthy of being led unto what is better in Thy holy kingdom.
 
-*Heirmos: "Why hast Thou cast me off:"*
+*Irmos: "Why hast Thou cast me off:"*
 
-*Ode 6. Heirmos: "Cleanse me, O Savior:"*
+*Ode 6. Irmos: "Cleanse me, O Savior:"*
 
 Having fasted, the Redeemer determined the present time for us as a purifier of the defilements of the soul; let us the faithful draw near with a fervent heart, that we may receive remission.
 
@@ -2025,13 +2025,13 @@ By the entreaties of Thy heralds, and prophets, martyrs, and Thine Apostles, ven
 
 O pure one, who alone didst establish the weak state of human nature by thy divine Childbearing, appear as a helper unto me as I enter into the divine course of the fast.
 
-*Heirmos:*
+*Irmos:*
 *Cleanse me, O Savior, for many are mine iniquities, and lead me up from the depth of evils, I pray Thee: for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation.*
 
 *Kontakion of the Saint.*
 *If the Saint has no kontakion, we say the Martyrion of the Tone.*
 
-*Ode 7. Heirmos: "The Hebrew children in the furnace:"*
+*Ode 7. Irmos: "The Hebrew children in the furnace:"*
 
 Of old Elijah was carried upon a fiery chariot, having been enlightened by fasting, O my soul; emulating him, put to death the lusts of the flesh by abstinence.[^136]
 
@@ -2045,10 +2045,10 @@ Fasting, having fenced about the Children, preserved them unconsumed by the fire
 
 O only Help of men, be a helper unto us thy servants in the time of abstinence, that pleasing God through repentance, we may receive the heavenly kingdom.
 
-*Heirmos:*
+*Irmos:*
 *The Hebrew Children in the furnace boldly trod down the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages.*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The Chaldean tyrant furiously kindled the furnace sevenfold for the godly; but seeing them saved by a superior power, he cried aloud unto the Creator and Redeemer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages.*
 
 Let us eagerly kindle the furnace of repentance, and let us burn therein all bodily pleasures; and that we may not experience the future fire, let us ask of Him Who is rich in mercy, crying aloud: Ye priests, bless; ye people, supremely exalt Him unto all ages.
@@ -2061,7 +2061,7 @@ Ranks of Angels, gathering of martyrs, holy choir of divine Apostles, assembly o
 
 All-pure Birthgiver of God, unto thee we flee: have compassion on us through thy good prayer, and grant Thy Son and Lord to be well-reconciled unto all of us in the season of the fast now being introduced, unto the salvation of the faithful who hymn thee unto all ages.
 
-*Triodion. Heirmos: "For the laws of the fathers:"*
+*Triodion. Irmos: "For the laws of the fathers:"*
 
 Having not kept our paternal inheritance, we have been enslaved unto sinful laws; but stretching forth Thy palms upon the divine Cross, Thou didst grant freedom unto them all: have mercy on us, O Merciful One, who come unto Thee with faith in these holy days, supremely exalting Thee unto all ages.
 
@@ -2077,7 +2077,7 @@ Having cast away the law of fasting, we slipped into the abyss of sin, and have 
 
 Restoration of the falling, mediatress for sinners, refreshment of strangers, consolation of the afflicted, O most holy Virgin: dissolve the sorrow of my soul, O pure one, and pray that consolation from on high be given me from God, as I eagerly hymn and supremely exalt thee unto all ages.
 
-*Another canon. Heirmos: "Angels and heavens:"*
+*Another canon. Irmos: "Angels and heavens:"*
 
 Seeing Thee nailed in the flesh upon the Cross, O Compassionate One, the nature of created things was altered: the light of day turned into darkness, the earth moved, and all things were shaken.
 
@@ -2099,10 +2099,10 @@ Having accepted our repentance as Thou art good by nature, deliver us, O Lord, f
 
 *We praise, we bless, we worship the Lord.*
 
-*Heirmos:*
+*Irmos:*
 *Angels and heavens, bless, hymn, and supremely exalt Him unto all ages, Who sits upon the throne of glory and is unceasingly glorified as God.*
 
-*And the "More honorable" is sung. Ode 9. Heirmos:*
+*And the "More honorable" is sung. Ode 9. Irmos:*
 *Heaven was struck with awe at this, and the ends of the earth were amazed, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens; therefore the ranks of angels and men magnify thee as the Mother of God.*
 
 Behold, the light-bearing time has arrived, the holy day has shone forth; flee from thy dark passions, O my soul, and receive the rays that guide thee unto the light; drinking compunction as wine, rejoice, and hate the intoxication of pleasures.
@@ -2117,7 +2117,7 @@ Divine multitude of all the Angels, and praiseworthy choirs of the saints, dilig
 
 Blessed Virgin, who didst bear the good Savior: comfort all of us, O Sovereign Lady, who are maltreated by boundless passions and thoughts, and weighed down with intolerable burdens of sins; that we may fittingly magnify thee as the Mother of God.
 
-*Another canon. Heirmos: "Every nature is at a loss:"*
+*Another canon. Irmos: "Every nature is at a loss:"*
 
 Every nature of angels and men is at a loss to give thanks for Thy tender-heartedness, O Benefactor: for willingly in the flesh Thou didst become poor for our sake, and wast stretched out upon the Tree for us, having become a curse, that Thou mightest take away the first curse of mankind.[^140]
 
@@ -2131,7 +2131,7 @@ Having willingly stretched out Thy hands upon the Tree, Thou didst gather togeth
 
 Protection of all who trust in thee, being a vigilant protectress in tribulations, O Mother of God: deliver us from eternal Gehenna and from the impending bitter torments, that we may fittingly hymn thy greatness.
 
-*Another canon. Heirmos: "Virginity is foreign to mothers:"*
+*Another canon. Irmos: "Virginity is foreign to mothers:"*
 
 We worship Thy wounds, O Giver of life, whereby we have been delivered from the passions of sin; by Thy precious Cross we are known to be sealed, unto salvation and protection from every assault of the enemy.
 
@@ -2286,7 +2286,7 @@ By the prayers of Thine incorporeal ministers, O Christ, of Thy Forerunner, disc
 
 *Then we read in Saint Ephrem the words concerning the departed Fathers, at page 203. Psalm 50. Canon of the holy patron of the monastery to 6; and of the saints to 8. We chant the stichologia, and sing unto the Lord:*
 
-*Ode 1, Tone 8. Heirmos: Let us send up a song, O ye peoples:*
+*Ode 1, Tone 8. Irmos: Let us send up a song, O ye peoples:*
 
 All of us in spiritual songs, let us with one accord praise our divine Fathers who shone forth in ascetical struggles: whom Egypt, the Thebaid, and Libya brought forth, every place, city, and land.[^154]
 
@@ -2313,13 +2313,13 @@ Three consubstantial Persons I hymn, of one essence: the unbegotten Father, the 
 *Now and ever, Theotokion:*
 Rejoice, all-holy temple, bedewed fleece, sealed fountain of the stream of immortality; preserve thy city, O Lady, unshaken from diverse adversaries.
 
-*Heirmos:*
+*Irmos:*
 *Let us send up a song, O ye peoples, unto our marvelous God, Who freed Israel from bondage, singing a song of victory and crying aloud: We sing unto Thee, the only Master.*
 
 *The second ode we do not chant in the Psalter, but we chant the refrain:*
 *Venerable Fathers, pray to God for us.*
 
-*Ode 2. Heirmos:*
+*Ode 2. Irmos:*
 *See, see that I am your God, born of the Father before the ages, and conceived in these latter times without a man from the Virgin, and having dissolved the sin of the forefather Adam, as Lover of mankind.*
 
 We are filled now with the knowledge of God, running as into another paradise of the planted ascetic virtues: which blossomed forth in continence and tears, bearing diverse fruit of life unto God, O most venerable ones.
@@ -2345,7 +2345,7 @@ Thou alone didst bring a marvelous birth unto humanity; thou alone didst not ren
 
 *Katavasia: See, see:*
 
-*Ode 3. Heirmos: There is none holy as the Lord:*
+*Ode 3. Irmos: There is none holy as the Lord:*
 
 Entering into another paradise of the divine Fathers' virtues, tasting of the ever-bestowing, living delight of this flower, faithfully praising them.
 
@@ -2368,7 +2368,7 @@ O consubstantial Trinity and super-divine Unity, union in division, and possessi
 *Now and ever, Theotokion:*
 Moses described thee beforehand as the tabernacle fashioned by God, covered by the Seraphim, the Holy of Holies, prefiguring thy pure childbirth, O Virgin, when Christ was inscribed in the flesh.
 
-*Heirmos:*
+*Irmos:*
 *There is none holy as the Lord, and none righteous as our God, Whom all creation hymns: there is none righteous beside Thee, O Lord.*
 
 *Sessional hymn, Tone 5. Model: Speedily anticipate:*
@@ -2383,7 +2383,7 @@ Having loosed the bonds of passions, ye were joined unto the love of the Master,
 *Now and ever, Theotokion. Model:*
 I have sunk into the mire of sins, and there is no standing in me; terribly hath the tempest of my transgressions overwhelmed me; but as thou hast borne the Word, the only Lover of mankind, look upon me thy servant, I pray thee, deliver me from sin and soul-corrupting passions, and from every affliction of the avenger, O Lady, that rejoicing I may sing: Pray unto Christ God, to grant me remission of transgressions, for thee have I thy servant as my hope.
 
-*Ode 4. Heirmos: From the overshadowing mountain, O Word:*
+*Ode 4. Irmos: From the overshadowing mountain, O Word:*
 
 A beacon pouring forth myrrh is the divine Hilarion, a spiritual mountain the great Hesychius; with them let Hierax be honored, and Icnesion the eminently glorious, with Joseph.
 
@@ -2409,7 +2409,7 @@ Rejoice, spacious Dwelling of God; rejoice, Ark of the New Covenant; rejoice, ho
 *Katavasia:*
 *From the overshadowing mountain, O Word, the prophet, having perceived with divine vision that Thou wast to be incarnate of the only Birth-giver of God, with fear gave glory to Thy power.*
 
-*Ode 5. Heirmos: The gloom of passions:*
+*Ode 5. Irmos: The gloom of passions:*
 
 Come, let us behold the ever-living flowers of Eden's paradise, the God-sprouted wonders of the Fathers, of which the Lord is the only Husbandman.
 
@@ -2432,7 +2432,7 @@ O all-pure one who by the Word gavest birth unto the Word beyond all word, prayi
 *Katavasia:*
 *The gloom of passions, as if from deep night delivering me, vouchsafe my spirit to keep morning vigil, I pray Thee, unto the light of the day of Thy commandments, O Christ.*
 
-*Ode 6. Heirmos: Held fast am I, receive me:*
+*Ode 6. Irmos: Held fast am I, receive me:*
 
 All-honorable Fathers our guides, whose are the divine sufferings, whose the roots, whose the healings: for who more than these hath shown the power of wonders?
 
@@ -2452,7 +2452,7 @@ Thee, O unoriginate Trinity and divine Unity, Light and Lights I hymn, Life and 
 *Now and ever, Theotokion:*
 From thy root sprouted the Flower of life; leap for joy, O righteous Jesse: Christ God, Who saves the world from the pure Maiden.
 
-*Heirmos:*
+*Irmos:*
 *Held fast am I by many sins, receive me, O Lover of mankind, falling down before Thy compassions, as the prophet, O Lord, and save me.*
 
 *Kontakion, Tone 8. Model: As firstfruits:*
@@ -2468,7 +2468,7 @@ I offer words as sacrifices of praise.
 
 On this day we celebrate the memory of all the saints who have shone forth in ascetic fasting, both men and women: for since the God-bearing Fathers, having instructed us through the introductory feasts, prepared us beforehand for the stadium, having removed us from luxury and satiety, and having admonished us with fear of the future judgment, and having duly pre-purified us through Cheesefare Week, gracefully set two periods of fasting in the midst, that little by little they might lead us unto it. Lo, also all the venerable ones who lived thus, and in other manners, through many afflictions and labors, both men and women together, they set before us in the midst: that through the memory of their struggles they might make us stronger for the stadium, having their life as a certain pattern and way. And that receiving from them assistance and help, we may be drawn unto spiritual struggles, considering that they also shared the same nature with us. For even as commanders encourage their armed hosts already standing in battle array, by words, examples, and commemorations of ancient men who fought eminently and acted valiantly, and thereby being fortified, the soldiers arm themselves with whole soul in the hope of victory: so also now the God-bearing Fathers wisely act: by those who lived venerably in the male and female sex, fortifying us for spiritual struggles, they thus go before unto the stadium of fasting, that looking upon their archetypal, unenvious life, we may work diverse and manifold virtues, as each has strength. Having love as our forerunner, and that which occurs with understanding, the turning away from dishonorable deeds and actions. And this fast is not of foods only, but also of the tongue, and of anger, of the eyes, and simply to speak, cessation and estrangement from every evil. For this reason the holy Fathers instituted here the present commemoration of all the saints, instructing us by the presentation of those who pleased God by fasting and other good deeds, by the example of these unto the stadium of the virtues, and to arm ourselves valiantly against the passions and against demons: and setting forth a certain pattern, that if we also offer equal diligence unto them, there shall be no obstacle to accomplish all that they also accomplished, and to be accounted worthy of the same honors: for these also shared the same nature with us. And concerning the eating of cheese, some say that Emperor Heraclius instituted this, having previously been observed in few places: for having waged war against Chosroes and the Persians for six years, the Emperor promised unto God that if he should prevail over them, he would propose this, and leave it in the midst between fasting and food, which he also did. But I deem rather that even if this occurred, it was also devised by the holy Fathers for the sake of a certain pre-purification, that being led from meats and much eating straightway into extreme non-eating, we might not be terrified. And in another manner, we are harmed by bodily custom, but having gently and little by little instructed us, and holding us back from delicacies, like unbridled horses running unto food, we may receive the bridle of the Fast. For as they did with parables concerning the soul, so also they prudently ordered concerning the body, cutting off little by little the stumbling blocks unto the Fast. By the prayers of all Thy venerable ones, O Christ our God, have mercy on us. Amen.
 
-*Ode 7. Heirmos: The Hebrew children:*
+*Ode 7. Irmos: The Hebrew children:*
 
 Come, let us duly offer hymns unto the women who lived venerably and equal-to-the-angels, by whose prayers let us cry aloud: O God, save us all.
 
@@ -2493,7 +2493,7 @@ Birth-giver of God, Virgin who bore the Savior and Master of the world, O blesse
 *Katavasia:*
 *The Hebrew children in the furnace, and Thou Who didst change the flame into dew, who bore Thee after childbirth: Blessed art Thou, O God of our fathers.*
 
-*Ode 8. Heirmos: On the holy mountain:*
+*Ode 8. Irmos: On the holy mountain:*
 
 Shepherds and wise teachers, hierarchs of Christ's Church, with the venerable ones let us all hymn, singing unto the Lord and exalting Him unto all ages.
 
@@ -2522,7 +2522,7 @@ Thou hast appeared as the Mountain of God, O Birth-giver of God, in which Christ
 
 *And More honorable than the Cherubim is chanted:*
 
-*Ode 9. Heirmos: That which was manifested on the mountain to the lawgiver:*
+*Ode 9. Irmos: That which was manifested on the mountain to the lawgiver:*
 
 Who shall declare the boldness of Ambrose? And how shall one utter the wisdom of Hierotheus, and of these God-wise Alexanders the steadfastness in faith?[^189]
 
@@ -2616,7 +2616,7 @@ Adam was expelled from Paradise through food; therefore sitting opposite it he w
 
 *Composition of Christopher the Protosynkellos.*[^202]
 
-*Ode 1. Heirmos: As upon dry land:*
+*Ode 1. Irmos: As upon dry land:*
 
 Come, my passion-laden soul, lament thy deeds today, remembering the first stripping in Eden, through which thou wast cast out from sweetness and unceasing joy.
 
@@ -2630,10 +2630,10 @@ Woe is me, O my wretched soul! Having received authority from God to enjoy the t
 *Now and ever, and unto ages of ages. Amen. Theotokion:*
 O Virgin Mother of God, who as a daughter of Adam by descent, yet by grace art the Mother of Christ God, call me back now who have been exiled from Eden.
 
-*For the Katavasia we sing the Heirmos of the present Canon:*[^203]
+*For the Katavasia we sing the Irmos of the present Canon:*[^203]
 *Katavasia:* Traversing the deep on foot as on dry land, Israel, beholding the pursuer Pharaoh drowned, cried aloud: Let us sing a song of victory unto God.
 
-*Ode 3. Heirmos: There is none holy as Thou, O Lord:*
+*Ode 3. Irmos: There is none holy as Thou, O Lord:*
 The deceitful serpent, once envious of my honor, whispered deceit into Eve's ears, by whom I was deceived and exiled, woe is me, from the dance of life.
 
 Stretching forth my hand presumptuously, I tasted of the tree of knowledge, of which God had commanded me in no wise to partake, and I was bitterly cast out from divine glory.
@@ -2662,7 +2662,7 @@ We, the unworthy, shall never be silent, O Mother of God, in speaking of thy mig
 *Then the reading from the Theologian [St. Gregory Nazianzen], In the Plague of Hail, of which the beginning is: "What shall we say, who are unexpectedly praised?"*[^206]
 *And we make two pauses.*
 
-*Ode 4. Heirmos: Christ is my power:*
+*Ode 4. Irmos: Christ is my power:*
 I, passionate one, was deemed worthy of honor from Thee, O Master, in Eden. Woe is me, how was I deceived, and envied by the devil, and cast out from Thy presence!
 
 Lament for me, O angelic ranks, beauties of Paradise, and the splendor of the trees there, for I was miserably deceived and rejected God.[^207]
@@ -2678,7 +2678,7 @@ O Holy Sovereign Lady, who didst open the gates of Paradise unto all the faithfu
 *Katavasia:*
 Christ is my power, God and Lord, the venerable Church sings in godly manner, crying aloud from a pure mind, keeping festival in the Lord.
 
-*Ode 5. Heirmos: By Thy divine light:*
+*Ode 5. Irmos: By Thy divine light:*
 The enemy, the hater of mankind, once envying me my prosperous life in Paradise, tripped me up in the form of a serpent, and made me a stranger to everlasting glory.
 
 I lament and weep in soul, and I seek to add an abundance of tears to my eyes, when I look and perceive my nakedness, which I incurred from transgression.
@@ -2692,7 +2692,7 @@ All we the faithful proclaim thee as the mystical bridal chamber of glory, O all
 *Katavasia:*
 With Thy divine light, O Good One, illumine, I pray Thee, the souls of those who early watch for Thee with love, that they may know Thee, O Word of God, as the true God, Who calls them from the gloom of sin.
 
-*Ode 6. Heirmos: The sea of life:*
+*Ode 6. Irmos: The sea of life:*
 Thou didst clothe me with a God-woven garment in Eden, O Savior, as One compassionate; but I transgressed Thy commandment, believing the deceitful one, and was seen naked, wretched that I am.
 
 O my all-passionate soul, thou hast departed from God; by thy carelessness thou hast been deprived of the enjoyment of Paradise; thou hast been separated from the angels; thou hast brought thyself into corruption. Oh, what a fall!
@@ -2725,7 +2725,7 @@ O Paradise all-virtuous, all-holy, all-rich, planted for Adam's sake and shut on
 
 On this day we make remembrance of the expulsion of the first-fashioned Adam from the delight of Paradise, which our divine and holy Fathers ordained before the holy Forty Days, showing thereby how profitable the medicine of fasting is for human nature, and how shameful again is that which comes from gluttony and disobedience. The Fathers, therefore, leaving aside the recounting of the numberless things that occurred in the world sequentially, present first-fashioned Adam, showing beforehand what great evil he suffered from not fasting even for a little while, and what he thereby brought upon our nature. And as the first commandment of God to mankind was the good commandment of fasting, which he did not keep, but having yielded to his belly, or rather to the deceiver serpent through Eve, not only did he not become God, but he also brought in death and handed over ruin to the whole human race. Because of the food of the first Adam, therefore, the Lord fasted forty days and was obedient; therefore also the present holy Forty Days was devised by the holy Apostles, that what he, not having kept, suffered, having lost incorruption, we, having kept, may regain through fasting. In another way, as we said before, the intention of the saints is this: that they may briefly encompass the deeds done by God from the beginning even unto the end. And since the transgression and expulsion of Adam from food is the primal cause of all things that concern us, according to this reasoning they present this to us, so that making remembrance of that, we may flee it, and above all not emulate intemperance in all things. For on the sixth day Adam was fashioned by the hand of God, being honored with the divine image by inbreathing; and having received the commandment, he lived in Paradise immediately until the sixth hour; then having transgressed it, he was expelled thence. Philo the Jew said that Adam spent one hundred years in Paradise; but others say seven days or years, on account of the honor of the number seven. And as at the sixth hour he stretched forth his hands and touched the fruit, Christ the New Adam also revealed this, stretching forth His hands on the Cross at the sixth hour and the sixth day, healing ruin thence. For he was created between corruption and incorruption, so that whatever he should choose by free will, that he might acquire. For it was indeed possible for God to make Adam sinless, but that there might also be the amendment of his own free will, for this reason He gave a law to touch all the trees, but this one not at all; that is, to contemplate through all creations the knowledge of divine power that comes to be, but concerning the divine nature, in no wise to inquire. St. Gregory the Theologian philosophizes that the trees were divine thoughts, and the garden was divine contemplation.[^211] That is, God commanded Adam (the Theologian says) to care for all the other elements and qualities, and to contemplate them with the mind, and to glorify God thence; for this is true food; but concerning his own nature, and concerning God, who He is in nature, and where, and how He brought all things from non-being, in no wise to seek. But he, having left the other things, rather investigated the things concerning God, and closely searched out His nature; since he was yet imperfect and very simple, an infant, he fell into such things, Satan through Eve having cast into him the fantasy of deification. But the great and divine Chrysostom says that the tree had a twofold power; and he says that Paradise was upon earth, and philosophizes that it was both intelligible and sensible, as Adam was; and both were between corruption and incorruption, together observing the Scripture, and yet not remaining strictly at the letter. Some say that the tree of disobedience was a fig tree; for having immediately perceived their nakedness, they used its leaves to cover themselves. For this reason Christ cursed it, as having been the cause of disobedience; for it has also a certain likeness to sin: first, that which sweetens, then that which is rough from the leaves and clings with milky sap. There are also those who have wrongly imagined that tree to be the intercourse and knowledge of Adam with Eve. Having transgressed, therefore, he was clothed in mortal flesh, and receiving the curse, was expelled from Paradise; and it was commanded to the flaming sword to keep its gates. And he, sitting straight opposite, wept over how many good things he was deprived of, for not fasting for a season; and from him all the race was reckoned equal to him, until He Who fashioned us, having pitied our nature, perishing through Satan, was born of the Holy Virgin, and having lived excellently, showed us the path by the opposites of those things, that is, by fasting and humility, and having wisely overcome him who deceived us, brought us back again to our ancient inheritance. Desiring therefore to present all these things, the God-bearing Fathers present throughout the Triodion first the Old Testament events, of which the first is the creation and the expulsion of Adam from food, of which we now make remembrance; then also the rest through the words of Moses and the prophets, and briefly of David, adding certain things from grace. Then in order also the events of the New Testament, of which the first is the Annunciation, by the unutterable providence of God, ever found in the holy Forty Days; then through Lazarus and the Bearing of Palms, and the Holy Great Week through the reading of the sacred Gospel, and the very holy and saving Passions of Christ, chanted according to tone.[^212] Then also through the Resurrection and the rest, even unto the Descent of the Holy Spirit, through the reading of the sacred Acts, how the proclamation was made and gathered all the saints; for the Acts confirm the Resurrection because of the miracles. Because, therefore, on account of Adam's not fasting even once, we suffered so great things, the remembrance of this is presented now at the entrance of the holy Forty Days, that remembering how great an evil not fasting introduced, we may hasten joyfully to embrace and keep the Fast; so that, having obtained through weeping, fasting, and humbling ourselves until God visit us what Adam failed to attain (namely deification), for without these it is not easy to receive what we lost. Be it known, moreover, that this holy and Great Forty Days is the tithe of the whole year.[^213] For since through laziness we do not wish to fast continually and to cease from evil deeds, the Apostles and divine Fathers handed this down as a kind of harvest for souls, that whatever unseemly things we committed during the whole year, we may cleanse with contrition and fasting, being humbled; which Fast we are also bound to keep most carefully. But also the other three fasts: of the holy Apostles, I mean, of the Mother of God, and of the Nativity of Christ, the divine Apostles established for the four seasons of the year, honoring this Forty Days above all on account of the holy Passions, and because Christ fasted this and was glorified, and Moses, having fasted forty days, received the law; and Elijah likewise, and Daniel, and as many as were proven before God. And that fasting is a good thing is shown by the contrary through Adam. For this reason the expulsion of Adam was devised here by the holy Fathers. By Thine unutterable tender-heartedness, O Christ our God, make us worthy of the food of Paradise, and have mercy on us, as the only Lover of mankind. Amen.
 
-*Ode 7. Heirmos: A dewy furnace:*[^214]
+*Ode 7. Irmos: A dewy furnace:*[^214]
 Thou Who rulest over all the ages, O Lord, Who didst fashion me by Thy will: despise me not, O God, who was once envied by the deceitful serpent and provoked Thee to anger, O Savior, but call me back.
 
 I have clothed myself in shameful garments, woe is me, instead of radiant apparel; I weep over my ruin, O Savior, and with faith cry aloud unto Thee, O Good One: Despise me not, O God, but call me back.
@@ -2739,7 +2739,7 @@ Receive my suppliant prayer, O All-Immaculate One, by thy mercy, and grant me fo
 *Katavasia:*
 The angel made the furnace produce dew for the venerable youths, but the burning command of God persuaded the Chaldeans to cry aloud to the tormentor: Blessed art Thou, O God of our fathers.
 
-*Ode 8. Heirmos: From the flame unto the venerable ones:*
+*Ode 8. Irmos: From the flame unto the venerable ones:*
 Of old, with manifold gifts Thou didst honor the work of Thy hands, O only Lover of mankind; but the fierce serpent, woe is me, deceived me with his hissing, stripping me of present good things.
 
 Why didst thou listen to bitter counsel, and wast disobedient to the divine command? Woe is me, humble soul that hast grieved God, though ordained to glorify Him ever with the angels!
@@ -2754,7 +2754,7 @@ We hymn thee as the light-bearing dwelling of God's incarnation, O Mary full of 
 *Katavasia:*[^215]
 *From the flame Thou didst shed dew upon the venerable ones, and the sacrifice of the righteous one Thou didst consume with water; for Thou, O Christ, doest all things by the mere act of willing: Thee do we exalt supremely unto all ages.*
 
-*Ode 9. Heirmos: God cannot be seen by men:*
+*Ode 9. Irmos: God cannot be seen by men:*
 Sweet was the fruit of knowledge that appeared in Eden, bringing destruction through food, yet its end became gall. Woe is me, passionate soul, how intemperance made thee an exile from eating in Paradise!
 
 O God of all, Lord of mercy, look with compassion upon my lowliness, and send me not far away from divine Eden, so that beholding the beauty whence I fell, I may strive again with lamentations to regain what I lost.
@@ -2924,7 +2924,7 @@ Yea, O Lord King, grant me to see mine own transgressions, and not to judge my b
 [^51]: The catalogue of unusual causes of death in Ode 8 reflects St. Theodore the Studite's pastoral care to include every soul who suffered sudden, violent, or accidental demise without the church's final prayers. Physical Leaf p22 = Printed Page 18.
 [^52]: Physical Leaf p23 = Printed Page 19. Margins of Ode 8 show acrostic letters О and V, and Ode 9 repeats О and V to finalize the acrostic of St. Theodore the Studite.
 [^54]: Song of Songs 4:12 ("A garden enclosed is my sister, my spouse; a spring shut up, a fountain sealed"), applied typologically to the perpetual virginity of the Theotokos in Ode 8 Theotokion. Physical Leaf p23 = Printed Page 19.
-[^53]: The Canticle of the Theotokos (*Magnificat* / *Честнѣйшую*) is omitted on Meatfare Saturday at Ode 9, proceeding immediately to the Heirmos and Katavasia of Ode 9 of the Triodion canon. Physical Leaf p23 = Printed Page 19.
+[^53]: The Canticle of the Theotokos (*Magnificat* / *Честнѣйшую*) is omitted on Meatfare Saturday at Ode 9, proceeding immediately to the Irmos and Katavasia of Ode 9 of the Triodion canon. Physical Leaf p23 = Printed Page 19.
 [^55]: Physical Leaf p24 = Printed Page 20. The printed Slavonic heading displays *гла́съ к҃. Ме́ртвенъ* (Tone 20), an obvious typographical erratum in the 1906 Stauropegion edition for *гла́съ в҃* (Tone 2).
 [^56]: Psalm 64:5 (LXX; MT Psalm 65:4) quoted in the Theotokion: "Holy is Thy temple, wonderful in righteousness." Physical Leaf p24 = Printed Page 20.
 [^57]: At the Aposticha, the prosomoia appointed from the Octoechos for the dead are attributed to St. Theophanes the Branded (c. 775–845), Metropolitan of Nicaea, followed by the idiomelon of St. John of Damascus. Physical Leaf p24 = Printed Page 20.
@@ -2936,7 +2936,7 @@ Yea, O Lord King, grant me to see mine own transgressions, and not to judge my b
 [^63]: Matthew 25:34. Physical Leaf p26 = Printed Page 22.
 [^64]: St. Gregory the Theologian's *Oration 14: On Love for the Poor* (*De pauperum amore* / *Слово о нищелюбии*), beginning: "Men and brethren, and fellow-poor..." is appointed to be read in three sections during Matins. Physical Leaf p26 = Printed Page 22.
 [^65]: Cross-reference to printed folio 2 of the Triodion (Physical Leaf p6), where the penitential post-Gospel stichera are printed in full. Physical Leaf p26 = Printed Page 22.
-[^66]: The Canon of Meatfare Sunday is the composition of St. Theodore the Studite (759–826). The Heirmos of Ode 1 is taken from the Great Canon of St. Andrew of Crete (Exodus 15:1–2). Physical Leaf p26 = Printed Page 22.
+[^66]: The Canon of Meatfare Sunday is the composition of St. Theodore the Studite (759–826). The Irmos of Ode 1 is taken from the Great Canon of St. Andrew of Crete (Exodus 15:1–2). Physical Leaf p26 = Printed Page 22.
 [^67]: 1 Thessalonians 4:17 ("Then we who are alive and remain shall be caught up together with them in the clouds to meet the Lord in the air"). Physical Leaf p26 = Printed Page 22.
 [^68]: Physical Leaf p27 = Printed Page 23. The Triadicon troparion opens Ode 1's concluding Trinitarian doxology.
 [^69]: Joel 2:11 / Malachi 3:2 ("For the day of the Lord is great and very terrible; who can endure it?"). Physical Leaf p27 = Printed Page 23.
@@ -3074,7 +3074,7 @@ Yea, O Lord King, grant me to see mine own transgressions, and not to judge my b
 [^201]: Cross-reference to fol. 20 (Physical Leaf p24), where the penitential troparion *Мно́жества содѣ́ѧнныхъ мно́ю лю́тыхъ* (*"When I consider the multitude of evil deeds done by me"*) is printed in full following Psalm 50 at Sunday Matins during the pre-Lenten and Lenten seasons. Physical Leaf p70 = Printed Page 66.
 [^202]: St. Christopher Protosynkellos (9th c.), hymnographer of the Great Church of Hagia Sophia in Constantinople and author of the Cheesefare Sunday Matins Canon, meditating upon the cosmic catastrophe of Adam's expulsion from Eden and summoning the soul to lament its passions before the dawn of the Great Fast. Physical Leaf p70 = Printed Page 66.
 [^204]: Genesis 2:16–17 and 3:1–6. The deception of Eve by the serpent, the eating of the fruit of the tree of knowledge (*дре́во разꙋ́мное* / *lignum scientiae boni et mali*), and the immediate loss of original righteousness and divine glory. Physical Leaf p71 = Printed Page 67.
-[^203]: The Heirmos of Ode 1 from the Cheesefare Sunday Matins Canon by St. Christopher Protosynkellos (*Я́кѡ по су́ху...* / Exodus 14:21–31), sung as the Katavasia. Physical Leaf p71 = Printed Page 67.
+[^203]: The Irmos of Ode 1 from the Cheesefare Sunday Matins Canon by St. Christopher Protosynkellos (*Я́кѡ по су́ху...* / Exodus 14:21–31), sung as the Katavasia. Physical Leaf p71 = Printed Page 67.
 [^205]: Genesis 3:17–19 and 3:23–24. The divine judgment upon Adam: condemned to till the ground whence he was taken and to eat bread in the sweat of his face. The liturgical hymnody presents this sorrow as the archetypal spiritual justification for Christian ascetic fasting and bodily temperance (*воздержа́нїе*). Physical Leaf p71 = Printed Page 67.
 [^206]: The patristic Matins homily prescribed following the Sessional Hymns: St. Gregory the Theologian (Nazianzen, c. 329–390), *Oration 16: On His Father's Silence, Because of the Plague of Hail* (*Εἰς τὸν πατέρα σιωπῶντα διὰ τὴν πληγὴν τῆς χαλάζης* / *Въ ꙗ҆́звѣ гра́да*), opening with the words: *Что̀ рче́мъ ча́инѣ похвалѧ́емый;* (*Quid dicemus...?*). The rubric prescribes two intervals (*далї́ла два̀* / Greek *διαλείμματα*) during the monastic reading. Physical Leaf p72 = Printed Page 68.
 [^207]: The cosmic and pastoral grief of fallen Adam: apostrophizing the heavenly hosts, the meadows, and the trees of Paradise to weep for him, shedding their foliage like tears (*ѿ ли́ствѡвъ ꙗ҆́коже ѿ ѻ҆че́съ*) over his stripped nakedness and loss of the divine likeness. Physical Leaf p72 = Printed Page 68.

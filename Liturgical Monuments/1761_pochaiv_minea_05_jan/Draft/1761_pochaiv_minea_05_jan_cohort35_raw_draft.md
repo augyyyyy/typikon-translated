@@ -23,7 +23,7 @@ Let all us faithful hymn the divine disciple and traveling companion of Paul, Ti
 *Ikos:*  
 More than the sun hath the yearly festival of the saints shone forth, and enlightened the faithful, and driven back the dark power of demons; and it cleanses infirmities, and fulfills the petitions of those who ask. Therefore do I, wretched, flee unto them, and pray from the pain of my passion-fraught heart, that I may receive what I desire, and find what I need: the changing of sorrow, and a life free of cares, and forgiveness of transgressions, and divine healing both spiritual and bodily.[^2277]
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 Thee, O Mother of God, we the faithful perceive as a noetic furnace; as...
 
 === LEAF p342 ===
@@ -48,7 +48,7 @@ The equally potent Trinity is believed on by the lovers of piety; for the valian
 *Theotokion:*  
 Rejoice, O pure one, from thee came forth the Shepherd, Who truly clothed Himself in Adam's skin,[^2285] for He, exalted eternally, [renewed] me, man, for the sake of His incomprehensible compassion: the praised and all-glorious God of our fathers.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 The dew-bearing furnace depicted an image of a supernatural wonder; for it burned not the youths whom it received, just as the fire of the Godhead [burned not] the womb of the Virgin wherein He entered. Therefore singing let us sing: Let all creation bless the Lord, and exalt Him supremely unto all ages![^2286]
 
 *Troparion:*  
@@ -73,7 +73,7 @@ Thou didst dye thy garment with thy martyric blood, O most wealthy martyr; and b
 *Theotokion:*  
 The wealthy Word, Who is glorified with angelic hymns of praise, for our sake became poor, having chosen thee, the blessed one, as Mother, the excellency of Jacob;[^2289] therefore singing we chant: Let all creation bless the Lord, and exalt Him supremely unto all ages!
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 The bush burning with fire yet unconsumed showed forth an image of thy pure childbearing; and now we pray thee to quench the furnace of temptations that rages against us, that we may unceasingly magnify thee, O Mother of God.[^2290]
 
 *Troparion:*  
@@ -165,7 +165,7 @@ A shoot of holiness, and a stem of suffering, a most sacred blossom, and a God-g
 === LEAF p347 ===
 *...the shoot of the noetic vine." A composition of Theophanes. Tone 6.*[^2317]
 
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Having traversed the deep on foot as on dry land, Israel, seeing Pharaoh their pursuer drowning, cried aloud: Let us sing unto God a song of victory![^2318]
 
 *Troparion:*  
@@ -180,7 +180,7 @@ Delivered by the Passion of the Impassible One, by suffering thou didst hasten t
 *Theotokion:*  
 Exceedingly adorned with the beauty of virtues, O all-pure Mother of God, thou didst conceive for us the Virtue of the true God, Who pours forth the wellspring of good things.[^2320]
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and established us upon the rock of Thy confession.[^2321]
 
 *Troparion:*  
@@ -204,7 +204,7 @@ As Virgin and the only one among women who without seed gavest birth in the fles
 *Stavrotheotokion:*  
 Beholding the Lamb, the Shepherd, and the Deliverer upon the Cross, the Ewe-lamb cried aloud, weeping, and bitterly lamenting exclaimed: The world indeed rejoices, receiving deliverance through Thee, but my womb burns, seeing Thy crucifixion which Thou endurest through the tender compassion of mercy, O longsuffering Lord, abyss of mercy and inexhaustible wellspring; have compassion and grant remission of transgressions unto those who hymn Thy divine passions with faith.[^2327]
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 Christ is my power, God and Lord, the honorable Church divinely sings, crying aloud from a pure mind, keeping feast in the Lord.[^2328]
 
 *Troparion:*  
@@ -219,7 +219,7 @@ Thou wast a son of the day and of the never-setting Light, O marvelous one, unce
 *Theotokion:*  
 O Mary all-pure, having become the spacious receptacle of purity for the divine indwelling: destroy my spiritual defilement and wretchedness.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 With Thy divine light, O Good One, illumine, I pray Thee, the souls of those who rise early unto Thee with love, to know Thee, O Word of God, the true God, Who callest us back from the gloom of sins.[^2331]
 
 *Troparion:*  
@@ -238,7 +238,7 @@ Desiring to save from corruption human nature that had corrupted, the Creator...
 === LEAF p349 ===
 ...and Lord, having dwelt in a womb purified by the Holy Spirit, was ineffably formed in fashion.[^2335]
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Beholding the sea of life surging with the storm of temptations, having fled unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Plenteous in mercy![^2336]
 
 *Troparion:*  
@@ -256,7 +256,7 @@ Thou wast an honorable branch of the Vine of Christ, O much-suffering, all-prais
 *Ikos:*  
 Him who from infancy was sacredly suckled, the branch of the vine of Christ the King, let us the faithful honor with songs:[^2340] for he was shown to be truly honorable in gladness and beauty, unyielding in torments and sufferings, portrayed as a hierarch in the priesthood, and a partaker of the Kingdom of God; for having accounted as nothing the shrines of idols and the fury of torturers, in the arena he joyfully confessed the only Savior: Thou, O Christ, art the radiant rejoicing of martyrs.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The youths in Babylon feared not the flame of the furnace, but cast into the midst of the flame, being bedewed they sang: Blessed art Thou, O Lord, God of our fathers![^2341]
 
 *Troparion:*  
@@ -268,7 +268,7 @@ The most sacred celebration of thy righteous deeds, shining with heavenly light,
 *Theotokion:*  
 Thou wast the Mother of all-wise Wisdom, O Virgin, Who wisely directs all things by natural grace; blessed, O all-pure one, is the fruit of thy womb.[^2342]
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Endangering themselves for their fathers' laws, the blessed youths in Babylon...
 
 === LEAF p350 ===
@@ -286,7 +286,7 @@ Thou hast clothed thyself with an adorned and most radiant garment of glory, ins
 *Theotokion:*  
 From the ever-existing Begetter, the co-eternal and co-comprehended Word, at the end of the ages having become incarnate of the Virgin,[^2346] made the whole human form divine, having inconfusedly united [it] unto Himself according to hypostasis:[^2347] Sing unto the Lord, ye works, and exalt Him supremely unto all ages!
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 It is not possible for men to see God, upon Whom the ranks of angels dare not gaze;[^2348] but through thee, O all-pure one, the incarnate Word hath appeared unto men; Whom magnifying, with the heavenly hosts we call thee blessed.[^2349]
 
 *Troparion:*  

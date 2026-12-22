@@ -19,7 +19,7 @@ She that knew not wedlock, Thy pure Mother, O Christ, beholding Thee hanging dea
 ...what hath the lawless and ungrateful Jewish assembly rendered unto Thee, which enjoyed Thy many and great gifts, O my Son? I hymn Thy divine condescension!
 
 *Canon to the Precious and Life-Creating Cross.*
-*Ode 1, Tone 3. Heirmos: He Who of old gathered the waters into one gathering by His divine will, and divided the sea for the people of Israel: He is our God and is all-glorified; unto Him alone let us sing, for He hath been glorified!*
+*Ode 1, Tone 3. Irmos: He Who of old gathered the waters into one gathering by His divine will, and divided the sea for the people of Israel: He is our God and is all-glorified; unto Him alone let us sing, for He hath been glorified!*
 
 *Troparion 1:*
 By the sufferings of Thy precious flesh, O Word, Thou didst make the painful passions to cease, and didst save mankind whom of old the adversary had wounded, as they devoutly bow down before Thy dispensation, which is incomprehensible to the mind!
@@ -40,7 +40,7 @@ Higher than the ranks on high hast thou shown thyself to be, having borne...
 [Wednesday.]
 ...upon earth the God-Word, O all-immaculate one, Who for His goodness' sake hath raised us up unto the heavenly realms by His sufferings and precious Cross!
 
-*Another Canon, to the Mother of God. The same Heirmos:*
+*Another Canon, to the Mother of God. The same Irmos:*
 *Troparion 1:*
 Grant unto the furrows of my soul, O Virgin, to be abundantly watered with tears; and vouchsafe me, O Sovereign Lady, to bear fruit a hundredfold, and fill my heart with gladness, that I may glorify thee!
 
@@ -53,7 +53,7 @@ As the undefiled temple of the King, I pray thee, O all-immaculate one, cleanse 
 *Troparion 4:*
 Why in slothfulness, O passionate soul, dost thou pass through life, and fearest not the day of the dread judgment? But arise at last from the despondency of transgressions, and now cry aloud with zeal and fervor: Save me, O pure Sovereign Lady!
 
-*Ode 3. Heirmos: O Thou Who from non-existence didst bring all things into being, creating them by Thy Word and perfecting them by Thy Spirit, O Almighty Lord: establish me in Thy love!*
+*Ode 3. Irmos: O Thou Who from non-existence didst bring all things into being, creating them by Thy Word and perfecting them by Thy Spirit, O Almighty Lord: establish me in Thy love!*
 
 *Troparion 1:*
 Thee Who art impassible by the nature of Thy Godhead, yet didst become passible in the flesh for Thy goodness' sake, the Jewish assembly put to death upon the Tree, O Thou Who makest us immortal!
@@ -71,7 +71,7 @@ With a joyful soul the saints departed unto the contests, making an end to the s
 *Theotokion:*
 Beholding Christ lifted up upon the Cross, she that knew not wedlock, weeping, cried aloud: The Sun of glory has set from mine eyes, He Who illumines those in darkness!
 
-*Another Heirmos, the same:*
+*Another Irmos, the same:*
 *Troparion 1:*
 Deliver thy servant from Gehenna and from all other torments in the hour of judgment, O all-immaculate one, and make me a partaker of the Kingdom of thy Son and God!
 
@@ -88,7 +88,7 @@ Being dead in soul from the multitude of the malice of passions...
 [Wednesday.]
 ...quicken me, O Sovereign Lady, who didst ineffably give birth to Christ the Life-giver!
 
-*Ode 4. Heirmos: Thou hast established for us a firm love, O Lord: for Thine Only-begotten Son didst Thou give unto death for us; therefore thankfully we cry unto Thee: Glory to Thy power, O Lord!*
+*Ode 4. Irmos: Thou hast established for us a firm love, O Lord: for Thine Only-begotten Son didst Thou give unto death for us; therefore thankfully we cry unto Thee: Glory to Thy power, O Lord!*
 
 *Troparion 1:*
 In truth, O Master, Who art higher than all honor, Thou didst endure reproach, O Christ, being struck upon the head with a reed, that Thou mightest honor me who was dishonored by transgression, O Lover of mankind!
@@ -105,7 +105,7 @@ In corruptible bodies having acquired divine incorruption through suffering, hav
 *Theotokion:*
 Of old the Prophet beheld thee as a scroll, O Maiden, wherein by the Father's finger was written the incarnate Word; and He tore up the ancestral handwriting with the spear, O all-immaculate one!
 
-*Another Heirmos:*
+*Another Irmos:*
 When the Bridegroom shall come in the night to judge the earth, then grant me, O all-immaculate one, to go forth with a shining lamp to meet Him...
 
 (see fol. 168)[^187]
@@ -120,7 +120,7 @@ Drowned am I wholly by a tempest of temptations and by the surging of evil thoug
 *Troparion 3:*
 When my soul is about to be separated from the body, then stand by me mercifully, and snatch me away from the assault of the demons who unceasingly seek my destruction, O Maiden!
 
-*Ode 5. Heirmos: He Who is invisible appeared upon earth and willingly conversed with mortals, the Incomprehensible One; and rising early unto Him, we praise Thee, O Lover of mankind!*
+*Ode 5. Irmos: He Who is invisible appeared upon earth and willingly conversed with mortals, the Incomprehensible One; and rising early unto Him, we praise Thee, O Lover of mankind!*
 
 *Troparion 1:*
 As a Lamb wast Thou lifted up upon the Tree, and offered as a sacrifice unto the Father for our sake, O Good One; and Thou didst bring an end to idolatrous sacrifices, O Almighty One!
@@ -141,7 +141,7 @@ Strengthened by the power of God through faith, ye conquered all the cruel might
 *Theotokion:*
 Having incorruptibly given birth to Christ, thou didst renew our nature which had become corrupt through transgression of old, O all-immaculate Sovereign Lady, protectress of our souls!
 
-*Another Heirmos, the same:*
+*Another Irmos, the same:*
 *Troparion 1:*
 Behold, O pure one, the affliction of my humble and passionate soul; behold also the uprising of the bodiless enemies, and deliver me from harm at their hands!
 
@@ -154,7 +154,7 @@ Thy Son was shown eating with sinners for the sake of His great mercy; having be
 *Troparion 4:*
 Let me not be rebuked in the wrath of thy Son at the time of His coming, nor let me be condemned in His anger, O all-hymned one, but save me by thy prayers!
 
-*Ode 6. Heirmos: The lowest abyss of sins hath encompassed me, and my spirit faints; but stretching forth Thy high arm, O Master, as Peter do Thou save me, O Helmsman!*
+*Ode 6. Irmos: The lowest abyss of sins hath encompassed me, and my spirit faints; but stretching forth Thy high arm, O Master, as Peter do Thou save me, O Helmsman!*
 
 *Troparion 1:*
 Through the serpent was man brought forth from Eden, when the deceiver deceived him with enticing food; but Christ, lifted up upon the Tree of His own will, grants unto me again the ancient entrance!
@@ -174,7 +174,7 @@ Ye pour forth rivers of healings flowing from an inexhaustible fountain, O passi
 *Theotokion:*
 Beholding the death of the Word Who was voluntarily incarnate from thy blood, O all-hymned one, maternally didst thou cry aloud and magnify Him Who is the author of life, O Virgin Mother and Sovereign Lady!
 
-*Another Heirmos, the same:*
+*Another Irmos, the same:*
 *Troparion 1:*
 By the worldly waves to the harm of my mind, I, a wretched one, am continually drowned, and am ever driven by the winds of the enemy; now do I cry unto thee: O Mother of God, help me!
 
@@ -193,7 +193,7 @@ Dry up the muddy rivers of mine evil deeds, O Mother of God, by streams of compu
 *Ikos:*
 He who was caught up unto the third heaven into Paradise, and heard divine and ineffable words which it is not lawful for human tongues to utter—what doth he write to the Galatians, which ye as lovers of the Scriptures have read and understood? God forbid, he says, that I should boast, save only in the Cross of the Lord, whereon having suffered He slew the passions! Having Him therefore, let us firmly hold fast to the Cross of the Lord, the boast of all; for this is our saving Tree, a weapon of peace, an invincible victory!
 
-*Ode 7. Heirmos: Unto the golden image of old, with Persian honor the three children would not bow down, singing to the Lord in the midst of the furnace: Blessed art Thou, O God of our fathers!*
+*Ode 7. Irmos: Unto the golden image of old, with Persian honor the three children would not bow down, singing to the Lord in the midst of the furnace: Blessed art Thou, O God of our fathers!*
 
 *Troparion 1:*
 By Thy sufferings Thou didst make our afflictions to cease, O Lover of mankind, and hast now brought us over unto painless life, as we devoutly bow down before Thy precious passions, O God of all!
@@ -213,7 +213,7 @@ Ye were not consumed by the fire, having acquired a purpose hotter than fire, O 
 *Theotokion:*
 Standing and beholding Christ lifted up upon the Cross, Whom thou hadst borne, O all-immaculate one, thou didst cry aloud: Leave me not childless, O Thou Who didst preserve me pure even after childbearing!
 
-*Another Heirmos, the same:*
+*Another Irmos, the same:*
 *Troparion 1:*
 As the merciful Mother of God, vouchsafe Thy servants mercy, O Sovereign Lady, who in faith cry unto Thy Son: Blessed art Thou, O God of our fathers!
 
@@ -226,7 +226,7 @@ The choir of martyrs entreats thee, O Mother of God and Sovereign Lady: have mer
 *Troparion 4:*
 At the dread judgment seat of Christ, when I am about to be judged as guilty, appear unto me, O all-immaculate one, delivering me from every torment by thy fervent intercession!
 
-*Ode 8. Heirmos: The Babylonian furnace burned not the Children, nor did the fire of the Godhead harm the Virgin; therefore with the Children we the faithful cry aloud: Bless the Lord, all ye works of the Lord, sing and exalt Him above all forever!*
+*Ode 8. Irmos: The Babylonian furnace burned not the Children, nor did the fire of the Godhead harm the Virgin; therefore with the Children we the faithful cry aloud: Bless the Lord, all ye works of the Lord, sing and exalt Him above all forever!*
 
 === LEAF p176 ===
 [Wednesday.]
@@ -244,7 +244,7 @@ He who before boasted that he would consume the earth and the sea is seen as a l
 *Theotokion:*
 In time thou didst bear Him Who is above all times, Who looses temporal bonds by His own bonds, O all-immaculate one, binding the first-created Adam with the sweet bonds of His love!
 
-*Another Heirmos:*
+*Another Irmos:*
 *Troparion 1:*
 Unceasingly, O pure one, show tender mercy unto those who in compunction honor thee, that they may be delivered from the snares of the devil, crying unto Thy Son: Bless the Lord, all ye works of the Lord, sing and exalt Him above all forever!
 
@@ -258,7 +258,7 @@ Dark night holds me fast, for I have been enslaved to dark deeds; but do thou th
 *Troparion 4:*
 Grant thy mercy, O Sovereign Lady, unto the world, and prayer unto thy servant; deliver thy people from impending threat, O all-honorable one, as we cry aloud giving thanks: Glory to thee, O Queen of all!
 
-*Ode 9. Heirmos: Her that was prefigured on Sinai in the bush and fire to Moses the Lawgiver, and who conceived the divine Fire in her womb without being burned—the all-radiant and unquenchable lamp, the holy Mother of God—in hymns unceasingly honoring, we magnify!*
+*Ode 9. Irmos: Her that was prefigured on Sinai in the bush and fire to Moses the Lawgiver, and who conceived the divine Fire in her womb without being burned—the all-radiant and unquenchable lamp, the holy Mother of God—in hymns unceasingly honoring, we magnify!*
 
 *Troparion 1:*
 That Thou mightest restore the others whom Thou hadst lost, O Christ, Thou didst lift up Thy flesh upon the Cross, O Good One, and makest partakers of joy Thine angelic hosts on high, O Life-giver, with whom honoring Thee in hymns, O Benefactor, we magnify Thee!
@@ -276,7 +276,7 @@ The multitude of sufferers, the holy choir, entreats Thee, O Christ, for the ass
 *Theotokion:*
 Bearing human likeness, O Virgin, thou didst bear the Radiance of the Father; and when He was lifted up upon the Cross, the sun, enduring not to see it, was darkened, and the gloom of idolatry departed: therefore with Him we magnify thee!
 
-*Another Heirmos: In the shadow of the law and in the scriptures, an image let us the faithful discern...*
+*Another Irmos: In the shadow of the law and in the scriptures, an image let us the faithful discern...*
 *Troparion 1:*
 The end draws nigh, O soul, judgment is at the doors; turn away from shameful deeds, take hold of the good life, for thou hast the Mother of God as a helper, delivering thee from every malice!
 

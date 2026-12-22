@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **For Pastoral and Liturgical Review by Father Paul**
-> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1895 Lviv Complete Octoechos (`14` recurring Psalm *Stichoi*, `48` distinct *Podoben* / *Automelon* models invoked `193` times across Tones 1–8, and `64` attested Canon *Heirmoi* across Tones 1–8).
+> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1895 Lviv Complete Octoechos (`14` recurring Psalm *Stichoi*, `48` distinct *Podoben* / *Automelon* models invoked `193` times across Tones 1–8, and `64` attested Canon *Irmoi* across Tones 1–8).
 > Any revision made to a canonical English rendering in `data/liturgical_primitives_registry.json` will automatically propagate across every service in the codex via a single re-compile.
 
 ---
@@ -87,9 +87,9 @@
 
 ---
 
-## 3. Sunday Canon Heirmoi (Attested 8-Tone Cycle: Tones 1–8, Odes 1, 3–9)
+## 3. Sunday Canon Irmoi (Attested 8-Tone Cycle: Tones 1–8, Odes 1, 3–9)
 
-### Tone 1 Canon Heirmoi
+### Tone 1 Canon Irmoi
 
 | Ode | Locus | 1895 Church Slavonic Incipit | 1895 Lviv Complete Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -98,11 +98,11 @@
 | Ode 4 | `p9 (f. 7r)` | *Пѣ́снь д҃. І҆рмо́съ. Оу҆слы́ша дре́вле А҆вваку́мъ Хр̄тѐ чу́дный тво́й слу́х* | Of old Habakkuk heard Thy marvelous report, O Christ, and cried aloud with fear: God shall come from Theman, and the Holy One from the dense overshadowed mountain, to save His anointed [LXX Hab. 3:2-3, 13].[^46] Glory to Thy power, O Lord! |
 | Ode 5 | `p9 (f. 7r)` | *Пѣ́снь є҃. І҆рмо́съ. Свѣ́тъ тво́й незаходи́мый возсїя́й Хр̄тѐ въ сердца̀ в* | Shine forth Thy never-setting light, O Christ, into the hearts of those who faithfully sing of Thee, granting us peace which surpasses all understanding [Phil. 4:7],[^50] that running from the night of ignorance unto the day by Thy light, we may give glory unto Thee, O Lover of mankind. |
 | Ode 6 | `p10 (f. 8r)` | *Пѣ́снь ѕ҃. І҆рмо́съ. Ве́сь ѿ страсте́й безмѣ́рныхъ содержи́мся, и҆ ки́томъ* | Wholly held fast by measureless passions, I have fallen down into the whale of evils; but lead me up from corruption, O God, even as Jonah [Jon. 2:1-7],[^52] and grant me passionlessness through faith, that with the voice of praise and the spirit of salvation I may sacrifice unto Thee. |
-| Ode 7 | `p10 (f. 8r)` | *Пѣ́снь з҃. І҆рмо́съ. Пройдо́ша, я҆́кѡ черто́гъ, пе́щный пла́мень нестерпи́м* | The holy youths, having of old shown forth for piety, passed through the unbearable flame of the furnace as through a bridal chamber *Ode 7. Heirmos (continued):* ...manifestly, and chanting in harmony, they sang the hymn: Blessed art Thou, O God of our fathers![^58] |
+| Ode 7 | `p10 (f. 8r)` | *Пѣ́снь з҃. І҆рмо́съ. Пройдо́ша, я҆́кѡ черто́гъ, пе́щный пла́мень нестерпи́м* | The holy youths, having of old shown forth for piety, passed through the unbearable flame of the furnace as through a bridal chamber *Ode 7. Irmos (continued):* ...manifestly, and chanting in harmony, they sang the hymn: Blessed art Thou, O God of our fathers![^58] |
 | Ode 8 | `p11 (f. 9r)` | *Пѣ́снь и҃. І҆рмо́съ. Чꙋ́да преесте́ственнагѡ показа̀ ѡ҆́бразъ, ѻ҆гнеро́снаѧ* | The furnace dewy with fire showed forth of old an image of a transcendent marvel; for the fire burned not the young children, showing forth the seedless, divine childbirth of Christ from the Virgin [LXX Dan. 3:24–27].[^61] Therefore let us sing aloud in praise: Let all creation bless the Lord, and exalt Him supremely unto all ages [LXX Dan. 3:57]![^62] |
 | Ode 9 | `p12 (f. 10r)` | *Пѣ́снь ѳ҃. І҆рмо́съ. Неизглаго́ланное Дв҃ы та́инство: не́бо бо сїѧ̀, и҆ пре* | Ineffable is the mystery of the Virgin: for she was shown forth as heaven, and the Cherubic throne, and the light-bearing bridal chamber of Christ God, the Almighty [LXX Ezek. 1:26, 10:1].[^66] Her do we piously magnify as the Mother of God. |
 
-### Tone 2 Canon Heirmoi
+### Tone 2 Canon Irmoi
 
 | Ode | Locus | 1895 Church Slavonic Incipit | 1895 Lviv Complete Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -111,11 +111,11 @@
 | Ode 4 | `p139 (f. 137r)` | *Пѣ́снь д҃. Їрмо́съ. Оу҆слы́шахъ Гдⷭ҇и гла́съ тво́й, є҆го́же ре́клъ є҆сѝ гл* | I heard, O Lord, Thy voice, which Thou didst say: The voice of one crying in the wilderness, for Thou didst thunder over many waters, bearing witness to Thy Son; filled wholly with the descending Spirit, he cried aloud: Thou art Christ, the Wisdom and Power of God.[^1377] |
 | Ode 5 | `p140 (f. 138r)` | *Пѣ́снь є҆. Їрмо́съ. Оу҆́гль И҆са́їи проꙗвле́йсѧ, Со́лнце и҆зъ Дѣ́вственныѧ* | The Coal shown forth unto Isaiah, the Sun from the virginal womb hath shone forth, granting the enlightenment of the knowledge of God unto them that wandered in darkness.[^1383] |
 | Ode 6 | `p140 (f. 138r)` | *Пѣ́снь ѕ҃. Їрмо́съ. Въ бе́зднѣ грѣхо́внѣй валя́ѧсѧ, неизслѣ́днꙋю милосе́рдї* | Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy compassion: from corruption, O God, bring me up.[^1388] |
-| Ode 7 | `p140 (f. 138r)` | *Ѡ҆ тѣ́лѣ зла́тѣ на по́ли Деи́рѣ* | That Thou mightest clearly prefigure Thy most glorious birthgiving from the Virgin, O Christ, unconsumed *Heirmos (continued):* ...preserved the Children in the furnace, as they sang: Blessed art Thou, O God of our fathers.[^1395] |
+| Ode 7 | `p140 (f. 138r)` | *Ѡ҆ тѣ́лѣ зла́тѣ на по́ли Деи́рѣ* | That Thou mightest clearly prefigure Thy most glorious birthgiving from the Virgin, O Christ, unconsumed *Irmos (continued):* ...preserved the Children in the furnace, as they sang: Blessed art Thou, O God of our fathers.[^1395] |
 | Ode 8 | `p141 (f. 139r)` | *Пѣ́снь и҃. І҆рмо́съ. Пе́щь и҆ногда̀ ѻ҆́гненнаѧ въ Вавѷлѡ́нѣ дѣ́йства раздѣл* | Of old the fiery furnace in Babylon divided its operation by the divine command, consuming the Chaldeans, but bedewing the faithful as they sang: Bless the Lord, all ye works of the Lord.[^1397] |
-| Ode 9 | `p141 (f. 139r)` | *Пѣ́снь ѳ҃. І҆рмо́съ. Недоꙋмѣ́етъ всѧ́къ ѧ҆зы́къ благохвали́ти по достоѧ́нї* | Every tongue is at a loss to praise thee worthily, and even an intellect from above the world is dazed to hymn thee, O Mother of God! Yet being good, accept our faith, for thou *Heirmos (continued):* ...knowest our divine love; for thou art the protectress of Christians, and thee do we magnify.[^1400] |
+| Ode 9 | `p141 (f. 139r)` | *Пѣ́снь ѳ҃. І҆рмо́съ. Недоꙋмѣ́етъ всѧ́къ ѧ҆зы́къ благохвали́ти по достоѧ́нї* | Every tongue is at a loss to praise thee worthily, and even an intellect from above the world is dazed to hymn thee, O Mother of God! Yet being good, accept our faith, for thou *Irmos (continued):* ...knowest our divine love; for thou art the protectress of Christians, and thee do we magnify.[^1400] |
 
-### Tone 3 Canon Heirmoi
+### Tone 3 Canon Irmoi
 
 | Ode | Locus | 1895 Church Slavonic Incipit | 1895 Lviv Complete Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -128,7 +128,7 @@
 | Ode 8 | `p263 (f. 261r)` | *Пѣ́снь и҆. І҆рмо́съ. Вавѷлѡ́нскаѧ пе́щь ѻ҆́троки не ѡ҆палѝ, нижѐ бж҃тва̀ ѻ* | The Babylonian furnace burned not the Children, neither did the fire of the Godhead consume the Virgin; therefore with the Children let us, the faithful, cry aloud: Bless the Lord, all ye works of the Lord![^2332] |
 | Ode 9 | `p263 (f. 261r)` | *Пѣ́снь ѳ҃. І҆рмо́съ. Но́вое чꙋ́до и҆ боголѣ́пное! Дѣви́ческꙋю бо две́рь зат* | A new and godlike marvel! For the Lord manifestly passes through the shut door of virginity: naked in His entrance, and at His departure God appeared bearing flesh, and the door remains shut. Her do we ineffably magnify as the Mother of God.[^2337] |
 
-### Tone 4 Canon Heirmoi
+### Tone 4 Canon Irmoi
 
 | Ode | Locus | 1895 Church Slavonic Incipit | 1895 Lviv Complete Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -141,7 +141,7 @@
 | Ode 8 | `p387 (f. 385r)` | *Пѣ́снь и҆. І҆рмо́съ. И҆зба́вителю всѣ́хъ всеси́лне, посредѣ̀ пла́мене благо* | *O Redeemer of all, Almighty One, having descended, Thou didst bedew the pious ones in the midst of the flame, and didst teach them to sing: All ye works, bless and praise the Lord.*[^3711] |
 | Ode 9 | `p388 (f. 386r)` | *Пѣ́снь ѳ҃. І҆рмо́съ. Є҆́ѵа ᲂу҆́бѡ недꙋ́гомъ преслꙋша́нїа, кла́твꙋ всели́ла* | *Eve indeed, by the disease of disobedience, brought in the curse; but thou, O Virgin Theotokos, through the blossoming of the fruit of thy womb, didst make blessing bud forth unto the world. Therefore we all magnify thee.*[^3717] |
 
-### Tone 5 Canon Heirmoi
+### Tone 5 Canon Irmoi
 
 | Ode | Locus | 1895 Church Slavonic Incipit | 1895 Lviv Complete Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -154,7 +154,7 @@
 | Ode 8 | `p512 (f. 510r)` | *Пѣ́снь и҃. І҆рмо́съ. И҆зъ Ѻ҆ц҃а̀ пре́жде вѣ̑къ рожде́ннаго Сы́на и҆ Бг҃а, и* | *Unto the Son and God, begotten of the Father before the ages, and in the latter times incarnate of the Virgin Mother: ye priests, sing; ye peoples, supremely exalt Him unto all the ages!*[^5109] |
 | Ode 9 | `p512 (f. 510r)` | *И҆са́їа ликꙋ́й, Дв҃аа бо прїѧ́тъ въ* | *Rejoice, O Isaiah! The Virgin hath conceived in her womb and borne a Son, Emmanuel, both God and... ...man, the Orient is His name: magnifying Him, we call the Virgin blessed.*[^5115] |
 
-### Tone 6 Canon Heirmoi
+### Tone 6 Canon Irmoi
 
 | Ode | Locus | 1895 Church Slavonic Incipit | 1895 Lviv Complete Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -167,7 +167,7 @@
 | Ode 8 | `p633 (f. 631r)` | *Пѣ́снь ѝ. І҆рмо́съ. И҆зъ пла́мене преподо́бнымъ ро́сꙋ и҆сточи́лъ є҆сѝ, и҆ п* | Out of the flame Thou didst pour forth dew for the holy children, and the sacrifice of the righteous man with the water Thou didst consume with fire; for Thou doest all things, O Christ, merely by willing them; Thee do we highly exalt unto all ages.[^6593] |
 | Ode 9 | `p633 (f. 631r)` | *Ми́лостива мнѣ̀ въ печа́лѣхъ житїа̀ Бцⷣе бꙋ́ди, и҆ спасѝ ѿ бѣ́дъ ны́нѣ приб* | O Virgin who didst receive from the angel the greeting "Rejoice," and didst bear thine own Creator, save those who magnify thee.[^6598] |
 
-### Tone 7 Canon Heirmoi
+### Tone 7 Canon Irmoi
 
 | Ode | Locus | 1895 Church Slavonic Incipit | 1895 Lviv Complete Octoechos Translation |
 | :---: | :---: | :--- | :--- |
@@ -180,7 +180,7 @@
 | Ode 8 | `p753 (f. 751r)` | *Пѣ́снь и҃. І҆рмо́съ. Стра́шнаго херꙋві́мѡмъ, и҆ чꙋ́днаго серафі́мѡмъ, и҆ мі* | Him Who is awesome unto the Cherubim, and marvelous unto the Seraphim, and the Creator of the world: ye priests and servants, and spirits of the righteous, sing, bless, and supremely exalt Him unto all ages.[^8028] |
 | Ode 9 | `p753 (f. 751r)` | *Пѣ́снь ѳ҃. І҆рмо́съ. Па́че є҆стества̀ Ма́терь, и҆ по є҆стествꙋ̀ Дѣ́вꙋ, є҆ди* | Her that is a Mother above nature, and a Virgin according to nature, the only blessed one among women, let us the faithful magnify with songs as the Mother of God.[^8033] |
 
-### Tone 8 Canon Heirmoi
+### Tone 8 Canon Irmoi
 
 | Ode | Locus | 1895 Church Slavonic Incipit | 1895 Lviv Complete Octoechos Translation |
 | :---: | :---: | :--- | :--- |

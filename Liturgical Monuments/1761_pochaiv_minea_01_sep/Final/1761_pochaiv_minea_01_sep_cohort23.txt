@@ -1,7 +1,7 @@
 === LEAF p221 === (Fol. 110r)
 ...I heard, O Lord, the mystery of Thy dispensation, I understood Thy works, and I glorified Thy Godhead.[^1492]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for other than Thee we know no god.[^1493]
 
 *Troparion:*
@@ -19,7 +19,7 @@ Calm the restless storm of my passions, O Birthgiver of God, who didst bear God,
 *Katavasia [Tone 8]:*
 O thrice-blessed Tree, whereon Christ the King and Lord was stretched, by which he who deceived by the tree fell, caught by thee when God was nailed in the flesh, Who grants peace unto our souls![^1496]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I am held fast in the depth of sins, O Savior, and tossed about in the tempest of this life; but like the prophet Jonah from the deep, lead me up from passions, and save me.[^1497]
 
 *Troparion:*
@@ -56,7 +56,7 @@ Rejoice, for thou makest merry with the martyrs!
 Rejoice, through whom truth shines forth!
 Rejoice, unshakable pillar of the Union![^1503]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 He Who of old extinguished the bubbling furnace, and cooled the children in it with spiritual dew: Blessed art Thou, O Lord![^1504]
 
 *Troparion:*
@@ -75,7 +75,7 @@ Thou didst sprout a rod from the root of Jesse, O all-blessed Virgin, bearing a 
 *Katavasia [Tone 8]:*
 The foolish command of the impious tyrant shook the people, breathing threats and God-detested blasphemy; yet the bestial rage and consuming fire frightened not the three children; but when the dew-bearing wind blew against the fire, they sang in the midst thereof: O supremely praised God of our fathers, and our God, blessed art Thou![^1507]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The furnace of fire once in Babylon divided its operation by the divine command, burning the Chaldeans, but cooling the faithful who sang: Bless the Lord, all ye works of the Lord![^1508]
 
 *Troparion:*
@@ -95,7 +95,7 @@ Bless, O youths equal in number to the Trinity, the Creator, God the Father; hym
 
 
 === LEAF p224 === (Fol. 111v)
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 God the Word from God, Who by unutterable wisdom came to renew Adam who had fallen grievously into corruption through eating, and Who was ineffably incarnate of the Holy Virgin for our sake: Him do we, the faithful, with one mind magnify in hymns.[^1511]
 
 *Troparion:*
@@ -205,9 +205,9 @@ Feasting concerning thee, O thrice-blessed and life-giving Cross, the people cel
 
 *Glory, Both now, the same.*
 
-*The Canon of the Feast, with its Heirmos to 8; and that of the Saints to 4.*
+*The Canon of the Feast, with its Irmos to 8; and that of the Saints to 4.*
 
-*The Canon of the Feast, Tone 8. Ode 1. Heirmos:*
+*The Canon of the Feast, Tone 8. Ode 1. Irmos:*
 Moses, having traced the Cross directly with his rod, divided the Red Sea for Israel walking on foot; and striking it oppositely, he united it over Pharaoh's chariots, depicting the unconquerable weapon: therefore let us sing unto Christ our God, for He has been glorified![^1540]
 
 *Troparion:*
@@ -219,7 +219,7 @@ Moses set a remedy upon a pillar, deliverance from corrupting and venomous bitin
 *Troparion:*
 Heaven showed the victory of the Cross unto the sovereign of piety and divinely wise King; wherein the fury of the malice-hearted enemies was cast down, deceit was turned back, and the divine Faith was spread unto the ends of the earth: therefore let us sing unto Christ our God, for He has been glorified![^1543]
 
-*Another Canon, of the Martyrs, the acrostic whereof is: "I hymn the radiant and most beloved children of Sophia." By Theophanes, Tone 1. Ode 1. Heirmos:*
+*Another Canon, of the Martyrs, the acrostic whereof is: "I hymn the radiant and most beloved children of Sophia." By Theophanes, Tone 1. Ode 1. Irmos:*
 Thy victorious right hand has in God-befitting manner been glorified in strength; for it, O immortal One, as all-powerful, shattered the adversaries, fashioning a new path through the deep for the Israelites.[^1544]
 
 *Troparion:*
@@ -240,7 +240,7 @@ Having purified body and soul with virtues, three virgin maidens...
 *Theotokion:*
 Having assumed my whole form, He Who of old was seen in the form of God, renewed the whole man in thy womb, having made His dwelling in God-befitting manner, O most pure one; therefore, we, the faithful, all glorify thee as the Birthgiver of God.[^1548]
 
-*Ode 3 [of the Feast]. Heirmos:*
+*Ode 3 [of the Feast]. Irmos:*
 The rod is received as an image of the mystery, for by its budding it selects the priest; and for the Church which was previously barren, the Tree of the Cross has now blossomed, unto strength and confirmation.[^1549]
 
 *Troparion:*
@@ -249,7 +249,7 @@ As the rock, being struck, gushed forth water for a disobedient and hard-hearted
 *Troparion:*
 When Thy most pure side was pierced with a spear, water with blood flowed forth, renewing the covenant and washing away sin: for the Cross is the praise of the faithful, and the strength and confirmation of kings.[^1551]
 
-*Another [Heirmos, of the Martyrs, Tone 1]:*
+*Another [Irmos, of the Martyrs, Tone 1]:*
 O Thou Who alone knowest the weakness of human nature, and didst mercifully take form therein, gird me with power from on high, that I may cry unto Thee, O Holy One: The animate temple of Thine ineffable glory, O Lover of mankind![^1552]
 
 *Troparion:*

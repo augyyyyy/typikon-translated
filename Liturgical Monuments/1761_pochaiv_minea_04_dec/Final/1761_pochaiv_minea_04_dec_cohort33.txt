@@ -1,29 +1,29 @@
 === LEAF p321 ===
 *...fell down before Thee, O Savior: glory to Thy power, O Lord!*
-*Another Canon, iambic. Heirmos:*
+*Another Canon, iambic. Irmos:*
 *Singing of old the renewal of the human race, the Prophet Habakkuk foretold it, having been accounted worthy to behold the type ineffably: for the young Child, the Word, came forth from the Mountain, the Virgin, unto the renewal of the peoples.*
 *Troparia:*
 *Equal to men came forth the Most High, willingly taking flesh from the Virgin, to cleanse the venom from the serpent's head, leading all unto the life-bearing light, being God, from the sunless gates.*
 *The nations that of old were plunged in corruption, having escaped the destructive ruin of the enemy, lift up their hands with hymns of praise, honoring Christ alone as the Benefactor Who has mercifully come unto us.*
 *Having grown up from the root of Jesse, O Virgin, thou hast surpassed the bounds of human nature, having given birth to the pre-eternal Word of the Father, as He Himself was well pleased to pass through a sealed womb by a strange emptying.*
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Being the God of peace and Father of mercies, Thou hast sent unto us the Angel of Thy Great Counsel, Who gives peace; therefore, guided to the light of the knowledge of God, watching early out of the night, we glorify Thee, O Lover of mankind.*[^472]
 *Troparia:*
 *Enrolled among the servants in obedience to Caesar's decree, Thou hast set free us who were slaves of the enemy and of sin, O Christ; and becoming wholly poor according to our condition, Thou hast made the earthly man divine through Thine own union and communion with him.*
 *Behold, the Virgin, as was said of old, having conceived in her womb has given birth to God made man, and remains a Virgin; through whom we sinners having been reconciled to God, let us, the faithful, praise her as truly the Theotokos.*
-*Another Canon, iambic. Heirmos:*
+*Another Canon, iambic. Irmos:*
 *Out of the night of the dark works of delusion, come Thou unto us as purification, O Christ, who now vigilantly offer a hymn unto Thee as Benefactor, granting an easy path, ascending along which we may find glory.*
 *Troparia:*
 *The Master, cutting off again the bitter enmity against us by His coming in the flesh, that He might destroy the soul-destroying ruler, joined peace with the immaterial essences, making Him Who begot Him accessible to creation.*
 *The people who were darkened of old beheld by day the light of the brightness from on high; and the Son brings the nations as an inheritance unto God, granting ineffable grace there where sin flourished most abundantly.*
 
 === LEAF p322 ===
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *The sea beast cast forth Jonah from its belly as an infant, just as it had received him; and the Word, having dwelt within the Virgin and taken flesh, came forth, having preserved her incorrupt; for He suffered no corruption, and kept her who bore Him unharmed.*
 *Troparia:*
 *Christ our God has come, incarnate from the womb, Whom the Father begot before the morning star; and holding the governance of the immaculate powers, He lies in a manger of beasts and is wrapped in swaddling clothes; and He looses the many-tangled bonds of transgressions.*[^473]
 *A young Son is born from Adam's clay, the offspring of mingling, and is given to the faithful: He is the Father and Ruler of the age to come, and is called the Angel of Great Counsel; He is the mighty God, and rules over all creation with power.*[^474]
-*Another Canon, iambic. Heirmos:*
+*Another Canon, iambic. Irmos:*
 *Jonah, dwelling in the ocean depths, prayed that he might come forth and calm the tempest; but I, pierced by the dart of the tormentor, sing unto Christ, the Destroyer of evils, that Thou mayest come swiftly to my sluggishness.*
 *Troparia:*
 *The God-Word, Who was in the beginning with God, now confirms what was strong of old, having seen fit to preserve our human substance, whereby through a second communion with Himself He immediately shows it forth free of passions.*
@@ -32,7 +32,7 @@
 *Today the Virgin gives birth to the Transcendent One, and the earth offers a cave to the Unapproachable One. Angels with shepherds give glory, and Magi journey with a star; for for our sake is born a young Child, the pre-eternal God.*
 *Ikos:*
 *Bethlehem has opened Eden, come let us behold; we have found food in secret; come, let us receive the things of paradise within the cave: there an unwatered root has appeared, budding forth forgiveness; there an undug well is found, from which David longed to drink of old. There the Virgin, having given birth to the Child, has quenched immediately the thirst of Adam and David. Therefore let us go unto Him where He is born, a young Child, the pre-eternal God.*[^475]
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The youths brought up together in piety, [despising] the command of the ungodly...*
 
 === LEAF p323 ===
@@ -41,13 +41,13 @@
 *The shepherds playing on their pipes received an awe-inspiring vision of light, for the glory of the Lord shone round about them; and the angel cried out: "Sing praise, for Christ is born, the blessed God of our fathers!"*[^476]
 *Suddenly, with the word of the angel, the heavenly hosts cried out: "Glory to God in the highest, and on earth peace, good will toward men; Christ has shone forth, the blessed God of our fathers!"*[^477]
 *"What is this word?" said the shepherds. "Let us go and see that which has come to pass, the divine Christ." And coming unto Bethlehem, they fell down before Him together with her who bore Him, singing: "Blessed art Thou, O God of our fathers!"*[^478]
-*Another Canon, iambic. Heirmos:*
+*Another Canon, iambic. Irmos:*
 *The youths caught by love for the King of all disdained the wicked blasphemy of the tyrant raging beyond measure, before whom the great fire yielded, as they said unto the Master: "Blessed art Thou unto the ages!"*
 *Troparia:*
 *The flame indeed furiously burned up the servants, but with awe spared the youths, though heightened by a sevenfold kindling; and it crowned them without begrudging, as the Lord granted them dew because of their piety.*
 *O Christ, the Helper of men, having an ineffable incarnation, Thou hast put to shame the opposing reproach; bearing the riches of deification, Thou art now formed, for the hope of which we came from above into the nether darkness.*
 *Thou hast all-powerfully overthrown sin, which was wickedly and unrestrainedly lifted up and impiously raged from the perversion of the world, which it formerly drew unto itself; and today, incarnate of Thine own will, O Benefactor, Thou savest from its snares.*
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The furnace moist with dew prefigured the type of a supernatural wonder; for it did not burn the youths whom it received, just as the fire of the Godhead did not consume the womb of the Virgin into which It entered. Therefore, singing praise, let us sing: Let all creation bless the Lord, and exalt Him above all unto all ages!*
 *Troparia:*
 *The daughter of Babylon drags unto herself the captive youths, the sons of David from Sion; but she sends forth the Magi bearing gifts as children to pray unto David's divinely-welcomed daughter. Therefore, singing praise, let us sing: Let all creation bless the Lord, and exalt Him above all unto all ages!*
@@ -57,7 +57,7 @@
 *...for the youths of Sion did not sing songs of lamentation in a strange land; and Christ, having shone forth in Bethlehem, destroys the Babylonian delusion and their musical instruments. Therefore, singing praise, let us sing: Let all creation bless the Lord, and exalt Him above all unto all ages!*[^479]
 *Troparia:*
 *Babylon received the spoils of the kingdom of Sion and its captive wealth; but Christ leads to Sion the treasures thereof, and the kings, stargazers, guiding them by a star. Therefore, singing praise, let us sing: Let all creation bless the Lord, and exalt Him above all unto all ages!*
-*Another Canon, iambic. Heirmos:*
+*Another Canon, iambic. Irmos:*
 *The youths burned in the furnace under the Old Law prefigure the unburnt womb of her who supernaturally gave birth, remaining sealed. Grace, accomplishing both by a single wonder, raises up the peoples unto hymnody.*
 *Troparia:*
 *Having escaped the ruin of claiming deification through delusion, all creation, with youthful awe, unsatiatedly praises the Word Who poured Himself out, fearing to offer inglorious blasphemy, being corruptible, though enduring wisely.*
@@ -65,9 +65,9 @@
 *At Ode 9, the brethren light candles.*
 *We chant not "More honorable than the Cherubim," but we chant the refrains of the feast:*
 *Magnify, O my soul, her who is more honorable and more glorious than the heavenly hosts, the all-pure Virgin Theotokos.*
-*And the Heirmos:*
+*And the Irmos:*
 *A strange and most glorious mystery do I behold: the cave is heaven; the Virgin, the Cherubic throne; the manger, the receptacle wherein is reclined the Incontainable Christ God, Whom singing praise we magnify.*
-*Then the second choir chants the same refrain and Heirmos.*
+*Then the second choir chants the same refrain and Irmos.*
 *And we chant the remaining six refrains, once for each troparion.*
 *Magnify, O my soul, God born in the flesh of the Virgin.*
 *Magnify, O my soul, the King born in the cave.*
@@ -86,9 +86,9 @@
 *Herod inquired the time of the star by whose guidance the Magi worshipped Christ with gifts in Bethlehem; and being guided by it back to their own country, they left the cruel slayer of children mocked.*[^481]
 *Then the first choir chants the refrain of the second Canon:*
 *Today the Virgin gives birth to the Master within the cave.*
-*And the Heirmos:*
+*And the Irmos:*
 *It is easier for us to choose silence through fear, as being without peril; yet through love, O Virgin, it is hard to weave harmoniously composed hymns; but do thou, as Mother, grant us power equal to our desire.*[^482]
-*The second choir chants the same Heirmos:*
+*The second choir chants the same Irmos:*
 *It is easier for us...*
 *And to the remaining troparia we chant the refrains:*
 *Today the shepherds behold the Savior wrapped in swaddling clothes and lying in a manger.*
@@ -106,9 +106,9 @@
 *Then both choirs, having come together, chant the first refrain of the feast...*
 
 === LEAF p326 ===
-*...of the feast, and the Heirmos:*
+*...of the feast, and the Irmos:*
 *A strange and most glorious mystery do I behold...*
-*We chant the refrain of the second Canon, and the Heirmos:*
+*We chant the refrain of the second Canon, and the Irmos:*
 *It is easier for us to choose silence...*
 *And a prostration. Exapostilarion:*
 *Our Savior, the Dayspring from the Orient, has visited us from on high, and we that were in darkness and the shadow have found the truth; for the Lord is born of the Virgin. (Thrice)*[^483]
@@ -127,7 +127,7 @@
 *Great Doxology. After the Trisagion, the Troparion of the feast; litanies, and dismissal.*
 *And the hegumen anoints the brethren with the holy oil from the holy lamp that hangs before the festal icon, while we chant the idiomelic Sticheron of the feast; and the First Hour. At the First Hour, the Troparion of the feast; after the Our Father, the Kontakion of the feast, and the rest; and the complete dismissal.*
 *Be it also known: that if the Eve of Christ's Nativity falls on a Saturday or Sunday, there is no fasting; the Liturgy of Chrysostom is celebrated at its usual time; and on the feast day itself the Liturgy of Basil is sung without fail. The same is done on the feast of Theophany.*[^487]
-*Instead of "All of creation rejoices in thee," we chant the Heirmos of Ode 9.*
+*Instead of "All of creation rejoices in thee," we chant the Irmos of Ode 9.*
 *On this day the Liturgy is celebrated early in the morning, because of the labor of the vigil.*
 *At the Liturgy: First Antiphon, Psalm 110. Tone 2:*
 *I will give thanks unto Thee, O Lord, with my whole heart; I will speak of all Thy marvelous works.*[^488]
@@ -203,14 +203,14 @@
 *Unto the Deliverer wrapped in swaddling clothes and lying in the manger, O father Euthymius, thou hast offered as a costly gift thy precious blood, poured out in love for Him.*
 *Theotokion:*
 *The Creator of immaterial essence is born today in the flesh from thee as man, O Mother of God. Unto Him let us sing: Glory in the highest to Christ God!*
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou, my Lord, hast come as a light into the world, a holy light turning from dark ignorance those who sing Thy praise in faith.*
 *Troparia:*
 *Unto Thee, O Savior, a living image is offered, which honored the image of Thy precious body and Thy bodily representation; unto Thee, O Master, the shepherd whose name signifies good cheer is offered, bearing in his own body the wounds of Thy body.*[^501]
 *Thou hast quenched the fire of the rage of the lawless, O Euthymius, by the shedding of thy blood unjustly poured out, O most sacred and all-blessed one.*
 *Theotokion:*
 *The course of corruption has ceased, for the Virgin has incorruptibly given birth to Him Who delivers from corruption the corrupted nature of man.*
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries unto Thee, having been cleansed from the demonic blood by the blood that flowed in mercy from Thy side.*[^502]
 *Troparia:*
 *Conformed unto the Savior's stripping and wounds by the stripping of all things, O father, having endured afflictions, thou hast shed thy blood along with His blood.*

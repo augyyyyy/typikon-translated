@@ -22,10 +22,10 @@ Seeing Thee in the streams of the Jordan desiring to be baptized, O Christ, the 
 
 *Glory..., Both now..., the same.*
 
-*The first canon of the feast with the heirmos on 6, the troparia on 4; and the second with the heirmos on 4. The heirmoi of both canons of the feast twice; and of the Forerunner on 4.*
+*The first canon of the feast with the irmos on 6, the troparia on 4; and the second with the irmos on 4. The irmoi of both canons of the feast twice; and of the Forerunner on 4.*
 
 *Canon of the Feast, Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The Lord, mighty in battles,[^927] uncovered the bottom of the deep, and leads His own through dry ground; having covered the adversaries therein, for He has been glorified![^928]
 
 *Troparion:*
@@ -40,7 +40,7 @@ Having clothed Himself in material flesh with the immaterial fire of the Godhead
 Washing away the filth of men, cleansed by these things in the Jordan, having willed to make Himself like unto them while remaining that which He was, the Lord enlightens those who are in darkness, for He has been glorified!
 
 *Another Canon of the Feast [Iambic], in the same Tone.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Israel passes through the surging storm of the sea, which was clearly revealed as dry land; but the black deep, a grave strewn with water, completely covered the Egyptian captains by the mighty power of the right hand of the Master.[^930]
 
 *Troparion:*
@@ -53,7 +53,7 @@ O Word without beginning, having buried with Thyself in the streams him who was 
 *A composition of Theophanes,*
 *whose acrostic is:*
 *"O Baptist of Christ, receive my praises."[^932] Tone 2.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Unto Him Who by His divine command dried up the impassable surging sea, and guided the people of Israel to walk on foot through it, let us sing unto the Lord, for He has been gloriously glorified![^933]
 
 *Troparion:*
@@ -81,7 +81,7 @@ O sanctified temple of virginity, who didst bear God the Word in thy womb: save 
 *"Israel passes through the surging storm of the sea..."*
 
 *By choirs:*
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 The Lord, Who gives strength unto our kings and exalts the horn of His anointed ones,[^937] is born of the Virgin, and comes unto baptism; unto Him let us the faithful cry aloud: "There is none holy as our God!"[^938]
 
 *Troparion:*
@@ -90,7 +90,7 @@ Rejoice today, O Church of Christ, who formerly wast barren and grievously child
 *Troparion:*
 With a loud voice the Forerunner cries aloud in the wilderness: "Prepare ye the ways for Christ, and make straight the paths for our God,"[^940] crying aloud in faith: "There is none holy as our God!"
 
-*Another [Iambic]. Heirmos:*
+*Another [Iambic]. Irmos:*
 As many of us as have been released from the ancient snares of the lions whose teeth have been shattered,[^941] let us rejoice and open wide our mouth, weaving a hymn from words of sweet melody, delighting in the gifts He has bestowed upon us.
 
 *Troparion:*
@@ -99,7 +99,7 @@ He who formerly planted mortification in creation, having armed himself in the n
 *Troparion:*
 The Master draws unto Himself the nature formed by God, which had been buried within the confines of the tyrant's belly; the renewal of the earthborn is born again, powerfully accomplishing His work; for He comes desiring to cleanse it.
 
-*Another [of the Forerunner]. Heirmos:*
+*Another [of the Forerunner]. Irmos:*
 Having established me upon the rock of faith,[^942] Thou hast opened wide my mouth against mine enemies; for my spirit rejoiced when singing: "There is none holy as our God, and there is none righteous beside Thee, O Lord!"[^943]
 
 *Troparion:*
@@ -134,7 +134,7 @@ The Jordan ministers with its streams, and John stretches forth a corruptible ha
 
 *Glory..., Both now..., the same.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I heard, O Lord, Thy voice which Thou didst speak, the voice of one crying in the wilderness,[^952] when Thou didst thunder over many waters,[^953] bearing witness unto Thy Son; and being wholly filled with the Spirit Who had descended, he cried aloud: "Thou art Christ, the Wisdom and the Power of God!"[^954]
 
 *Troparion:*
@@ -150,7 +150,7 @@ Moses showed the divine reverence he had when he encountered Thee; for when he p
 *Troparion:*
 Performing that which pertains to the soul wisely, and honored with reason, I am ashamed before inanimate things; for if I baptize Thee, the mountain smoking with fire accuses me,[^958] as well as the sea that fled in two,[^959] and this Jordan that turned back![^960] For Thou art Christ, the Wisdom and the Power of God!
 
-*Another [Iambic]. Heirmos:*
+*Another [Iambic]. Irmos:*
 Cleansed by the fire of a mystic vision, the prophet, hymning the regeneration of men, lifts up his voice, sounding by the Spirit, revealing the incarnation of the ineffable Word, by Whom the dominions of the mighty were shattered.[^961]
 
 *Troparion:*
@@ -162,7 +162,7 @@ Foreseeing the very Word Himself That was foretold, the preacher cries aloud unt
 *Troparion:*
 Carrying within Himself life-giving pasture, God the Word catches the nests of dragons, assaulting them with manifold snares and casting them down; and tripping up him who wounded the universal race, having consumed him, He delivers creation!
 
-*Another [of the Forerunner]. Heirmos:*
+*Another [of the Forerunner]. Irmos:*
 I sing unto Thee, for I heard Thy report, O Lord, and was afraid;[^963] for Thou comest unto me, seeking me who was lost; therefore I glorify Thy great condescension toward me, O Most Merciful One!
 
 *Troparion:*
@@ -189,7 +189,7 @@ The Lord Who created all things is Himself formed according to our nature, havin
 *Another:*
 *"Cleansed by the fire of a mystic vision..."*
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Jesus, the Author of life, comes to loose the condemnation of Adam the first-formed; and having no need of cleansings as God, He cleanses the fallen one in the Jordan, wherein, having slain the enmity, He grants the peace that surpasses all understanding.[^968]
 
 *Troparion:*
@@ -198,7 +198,7 @@ When people without number had gathered to be baptized by John, he himself stood
 *Troparion:*
 The Sower and Creator stands in the midst, as the One Who alone searches the hearts of all;[^970] and taking the cleansing winnowing-fan in His hand, He all-wisely purges the threshing floor of the whole world, burning the barrenness, and granting eternal life unto the fruitful![^971]
 
-*Another [Iambic]. Heirmos:*
+*Another [Iambic]. Irmos:*
 Washed from the dark and defiled poison of the enemy by the cleansing of the Spirit, we have arrived at a new and unerring path, leading unto inaccessible joy, accessible only unto those with whom God has been reconciled.[^972]
 
 *Troparion:*
@@ -207,7 +207,7 @@ Having seen him whom He fashioned with His fingers bound fast in the darkness of
 *Troparion:*
 With piety let us eagerly run unto the most pure fountains of the saving stream, contemplating the Word from incorruptible waters, bringing drawing-vessels of divine thirst, sweetly healing the infirmity of the world.[^974]
 
-*Another [of the Forerunner]. Heirmos:*
+*Another [of the Forerunner]. Irmos:*
 Enlightenment of those lying in darkness, Salvation of the despairing, O Christ my Savior:[^975] unto Thee I rise early, O King of peace, enlighten me with Thy radiance; for beside Thee I know no other God![^976]
 
 === LEAF p157 ===
@@ -231,7 +231,7 @@ The Son of God is clearly shown to be thy Son, O Virgin, accomplishing works as 
 *Another:*
 *"Washed from the dark and defiled poison..."*
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The voice of the Word, the lamp of the Light, the daystar of the Sun,[^981] the Forerunner, cries aloud in the wilderness unto all peoples: "Repent ye and cleanse yourselves beforehand; for behold, Christ is present, delivering the world from corruption!"[^982]
 
 *Troparion:*
@@ -240,7 +240,7 @@ Born incorruptibly from God and the Father, Christ is incarnate of the Virgin wi
 *Troparion:*
 Christ baptizes with final fire those that oppose Him, and who think Him not to be God;[^984] but by the Spirit He renews through the water of grace those who acknowledge His Godhead, delivering them from transgressions.
 
-*Another [Iambic]. Heirmos:*
+*Another [Iambic]. Irmos:*
 With the all-blessed voice of the Father He made manifest the Desired One, Whom He poured forth from the womb:[^985] "Yea," He says, "this My consubstantial Son, being light-radiant, has sprung forth from the human race: My living Word, and a man by dispensation!"
 
 *Troparion:*
@@ -251,7 +251,7 @@ From the deep-sea monster, having strangely wandered three nights in its belly, 
 *Troparion:*
 The disciple sees the firmament of heaven of the all-radiant Scriptures opened from the Father; and the Spirit, remaining upon the all-pure Word, having descended like a dove in an ineffable manner,[^987] is revealed unto the people who came unto the Master.
 
-*Another [of the Forerunner]. Heirmos:*
+*Another [of the Forerunner]. Irmos:*
 Wallowing in the abyss of sin, I call upon the unfathomable abyss of Thy tender mercy; lead me up from corruption, O God![^988]
 
 *Troparion:*
@@ -277,7 +277,7 @@ Fearing Thy coming in the flesh, the Jordan turned back with dread; and John, fu
 *Ikos:*
 Unto Adam who was blinded in Eden, the Sun appeared from Bethlehem and opened the pupils of his eyes,[^992] washing them with the waters of the Jordan; unto him who was blackened and darkened, the unquenchable light shone forth. No longer is there night for him, but always day; for his sake the morning towards morning was born; for having hidden himself at evening, as it is written,[^993] he found the dawn shining upon him; he who had fallen at evening was changed from gloom, and reached the morning of Him Who appeared and enlightened all things!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 A spirit of dew blowing and the descent of the angel of God preserved unharmed the pious youths who were cast into the fiery furnace;[^994] therefore bedewed in the flame, they sang thankfully: "O Lord and God of our fathers, supremely praised, blessed art Thou!"[^995]
 
 === LEAF p159 ===
@@ -290,7 +290,7 @@ Of old the cloud and the sea prefigured the wonder of divine baptism,[^998] wher
 *Troparion:*
 All ye faithful, wherein we have received perfection, theologizing unceasingly with the angels, let us glorify the Father, and the Son, and the Holy Spirit; for behold, the Trinity is consubstantial in Hypostases, yet one God, unto Whom we sing: "Blessed art Thou, O Lord, unto ages!"
 
-*Another [Iambic]. Heirmos:*
+*Another [Iambic]. Irmos:*
 He Who consumed the heads of the dragons in the stream,[^999] Who quenched the high fiery flame of the furnace carrying the pious youths, and put to rest the uncontrollable murk of sin, washes it all away by the dew of the Spirit.[^1000]
 
 *Troparion:*
@@ -302,7 +302,7 @@ When the Jordan was divided of old, the people of Israel passed through on dry g
 *Troparion:*
 We know that formerly the all-destructive deluge mercifully brought all unto destruction; O Thou Who doest most great and marvelous things![^1003] But now, O Christ, through Thy tender mercy, Thou hast drowned sin for the salvation of mankind!
 
-*Another [of the Forerunner]. Heirmos:*
+*Another [of the Forerunner]. Irmos:*
 The bush unburnt by fire upon the mountain,[^1004] and the Chaldean furnace bearing dew,[^1005] clearly prefigured thee, O Bride of God; for thou didst receive in a material womb the divine immaterial Fire without being consumed. Therefore unto Him Who was born of thee we sing: "Blessed art Thou, O God of our fathers!"
 
 *Troparion:*
@@ -326,7 +326,7 @@ With hymns let us all the pious worthily sing of the all-honorable and God-welco
 *Another:*
 *"He Who consumed the heads of the dragons in the stream..."*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The Babylonian furnace showed forth a most glorious mystery when it poured forth dew; for the Jordan was to receive in its streams the immaterial Fire, and to encompass the Creator baptized in the flesh; Whom the peoples bless, and supremely exalt unto all ages![^1010]
 
 *Troparion:*
@@ -338,7 +338,7 @@ When the Baptist heard the words of the Master, with trembling he stretched fort
 *Troparion:*
 The manifestation of the Trinity took place at the Jordan; for the supreme divine Nature, the Father, proclaimed: "This is My beloved Son Who is baptized!" and the Spirit came unto Him Who is like Him; Whom the peoples bless, and supremely exalt unto all ages![^1011]
 
-*Another [Iambic]. Heirmos:*
+*Another [Iambic]. Irmos:*
 Creation is acknowledged as truly set free, and those formerly darkened are now sons of light; the ruler of darkness alone groans; now let the universal heritage of the nations, formerly wretched, fervently bless the Cause![^1012]
 
 *Troparion:*

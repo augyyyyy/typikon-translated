@@ -7,7 +7,7 @@ Truly great and marvelous was thy turning toward what is better, and thy all-wis
 
 Thou didst remain a Virgin without harm, and showest forth the maternal nature, O all-immaculate Lady; for thou hast united virginity with childbearing, and dost bear the properties of both.
 
-*Ode 6. Heirmos [Canon of the Feast, Tone 4]:*[^206]
+*Ode 6. Irmos [Canon of the Feast, Tone 4]:*[^206]
 
 When I was in affliction, I cried unto the Lord, and the God of my salvation heard me.
 
@@ -19,7 +19,7 @@ Ascending Mount Tabor, Thou wast transfigured, O Christ, and having darkened all
 
 Knowing Thee to be God, the glorious Apostles were filled with wonder on Tabor, O Christ, bowing their knees.
 
-*Another Heirmos [Canon of the Saint, Tone 6]:*[^207]
+*Another Irmos [Canon of the Saint, Tone 6]:*[^207]
 
 Beholding the sea of life surging with the tempest of temptations, fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O plenteous in mercy!
 
@@ -46,7 +46,7 @@ Arise, ye slothful, who ever bow down to the earth; thoughts of my soul, be lift
 === LEAF p82 ===
 ...and together with them let us reach Mount Tabor, that with them we may behold the glory of our God; and let us hear the voice which they heard from on high, and they proclaimed the Father's Radiance.
 
-*Ode 7. Heirmos [Canon of the Feast, Tone 4]:*[^210]
+*Ode 7. Irmos [Canon of the Feast, Tone 4]:*[^210]
 
 The Abrahamic Children of old in Babylon trampled the furnace flame, blessing with songs: Blessed art Thou, O God of our fathers!
 
@@ -60,7 +60,7 @@ In unapproachable light, when Peter saw Thee shining upon Mount Tabor, O Christ,
 
 Being with Christ the Author of life, the children of Zebedee, as the light of His countenance flashed forth, thundered: Blessed art Thou, O God of our fathers!
 
-*Another Heirmos [Canon of the Saint, Tone 6]:*[^211]
+*Another Irmos [Canon of the Saint, Tone 6]:*[^211]
 
 The angel made the furnace yield dew for the venerable Children, while the burning command of God consumed the Chaldeans, persuading the tyrant to cry: Blessed art Thou, O God of our fathers!
 
@@ -76,7 +76,7 @@ As children begotten by thy prayers, O father, they contended with thee, and end
 
 Having acquired thee as a haven of salvation, we are saved from the storm; and holding hope in thee as the foundation of our souls, we cry unto Christ: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos [Canon of the Feast, Tone 4]:*[^212]
+*Ode 8. Irmos [Canon of the Feast, Tone 4]:*[^212]
 
 In Babylon, the Children, inflamed with divine zeal, manfully trampled the threat of the tyrant and the flame; and cast into the midst of the fire, being bedewed, they sang: Bless the Lord, all ye works of the Lord!
 
@@ -95,7 +95,7 @@ He whose face of old was glorified by the appearance in the divine form was Mose
 
 The disciples, beholding Christ enveloped by a light-bearing cloud on Tabor, fell prone upon the earth; and having their minds illuminated, with the Father and the Spirit they sang unto Him: Bless the Lord, all ye works of the Lord!
 
-*Another Heirmos [Canon of the Saint, Tone 6]:*[^213]
+*Another Irmos [Canon of the Saint, Tone 6]:*[^213]
 
 From the flame Thou didst pour out dew for the venerable ones, and didst consume the sacrifice of the righteous one with water: for Thou dost all things, O Christ, merely by willing; Thee do we highly exalt unto all ages!
 
@@ -111,7 +111,7 @@ Having received the radiant dawn of the Holy and Divine Spirit, O all-wise fathe
 
 The fruitful garden of the Godhead of the prophets, the holy ark foreshadowed thee, who bearest God clothed in flesh: Whom we highly exalt unto all ages!
 
-*Ode 9. Heirmos [Canon of the Feast, Tone 4]:*[^214]
+*Ode 9. Irmos [Canon of the Feast, Tone 4]:*[^214]
 
 Thy childbearing was revealed incorrupt: God came forth from thy side, as a bearer of flesh He appeared upon the earth, and dwelt with men. Therefore, O Theotokos, thee do we all magnify.
 
@@ -128,7 +128,7 @@ Beholding new and all-glorious things, and giving ear to the Father's voice, the
 
 O immutable Image of Him Who is, O unshakeable, unchangeable Seal, O Son, Word, Wisdom, and Arm, Right Hand, and Power of the Most High: Thee do we hymn, with the Father and the Spirit!
 
-*Another Heirmos [Canon of the Saint, Tone 6]:*[^215]
+*Another Irmos [Canon of the Saint, Tone 6]:*[^215]
 
 It is not possible for men to see God, upon Whom the ranks of angels dare not gaze; but through thee, O all-pure one, the Word incarnate was revealed unto men: Whom magnifying, with the heavenly hosts, we call thee blessed.
 
@@ -167,7 +167,7 @@ The mountain which of old was dark and smoky, behold now is honorable and holy: 
 
 Moses the beholder of God, and Elijah who rode the chariot of fire and traversed heaven unconsumed, beholding Thee in the cloud at Thy Transfiguration, O Christ, testified that Thou art the Author and Fulfiller of the Law and the Prophets; with whom also account us worthy of Thine illumination, O Master, to hymn Thee unto the ages.
 
-*At the Liturgy: The Beatitudes of the Feast, Ode 4 of both canons, with the Heirmos, to 6. Prokeimenon of the Feast; and of the Saint, Tone 7: Precious in the sight of the Lord is the death of His venerable ones [Ps. 115:6]. Verse: What shall I render unto the Lord for all that He hath rendered unto me? [Ps. 115:3]. Epistle to the Ephesians, pericope 233 [Eph. 6:10-17]. Alleluia, Tone 4: The righteous man shall flourish like a palm tree [Ps. 91:13]. Gospel of John, pericope 52 [Jn. 15:17-16:2]. Communion Verse of the Feast; and of the Saint: In everlasting memory shall the righteous be [Ps. 111:6].*[^219]
+*At the Liturgy: The Beatitudes of the Feast, Ode 4 of both canons, with the Irmos, to 6. Prokeimenon of the Feast; and of the Saint, Tone 7: Precious in the sight of the Lord is the death of His venerable ones [Ps. 115:6]. Verse: What shall I render unto the Lord for all that He hath rendered unto me? [Ps. 115:3]. Epistle to the Ephesians, pericope 233 [Eph. 6:10-17]. Alleluia, Tone 4: The righteous man shall flourish like a palm tree [Ps. 91:13]. Gospel of John, pericope 52 [Jn. 15:17-16:2]. Communion Verse of the Feast; and of the Saint: In everlasting memory shall the righteous be [Ps. 111:6].*[^219]
 
 *Take heed: If the Afterfeast of Christ's Transfiguration happen on Saturday: Then on Friday at "Lord, I have cried," Glory, of the Feast; Both now, the 1st Theotokion of the current Tone.*
 
@@ -178,7 +178,7 @@ Moses the beholder of God, and Elijah who rode the chariot of fire and traversed
 === LEAF p86 ===
 *...of the Feast. At the blessing of the loaves: Troparion: "O Virgin Theotokos," twice; and of the Feast, once.*
 
-*At Matins, at "God is the Lord," Resurrectional Troparion, twice; Glory, of the Saint, if there be one; Both now, of the Feast. But if not: Glory... Both now... of the Feast. After the Kathismata, Resurrectional Sessional Hymns, with their Theotokia; and the reading in the Commentary Gospel; and the Blameless [Kathisma 17] with the Troparia. Hypakoe of the Tone. Songs of Ascents [Anabathmoi], and the Prokeimenon of the Tone; and "Let every breath"; Resurrectional Gospel, and the Resurrectional Sticheron. Canons: Resurrectional with the Heirmos, to 4; and of the Theotokos, to 2; and of the Feast, to 4; and of the Saint, to 4. Katavasia: the choirs together. (If there be a Polyeleos or Great Doxology: we sing the Resurrectional Canon with the Heirmos, to 4; and of the Feast, to 4; and of the Saint, to 6.) After Ode 3, Kontakion of the Feast, and of the Saint, if he have one; and the Ikos, and the Sessional Hymn of the Saint; Glory... Both now... of the Feast; and the reading.*[^221]
+*At Matins, at "God is the Lord," Resurrectional Troparion, twice; Glory, of the Saint, if there be one; Both now, of the Feast. But if not: Glory... Both now... of the Feast. After the Kathismata, Resurrectional Sessional Hymns, with their Theotokia; and the reading in the Commentary Gospel; and the Blameless [Kathisma 17] with the Troparia. Hypakoe of the Tone. Songs of Ascents [Anabathmoi], and the Prokeimenon of the Tone; and "Let every breath"; Resurrectional Gospel, and the Resurrectional Sticheron. Canons: Resurrectional with the Irmos, to 4; and of the Theotokos, to 2; and of the Feast, to 4; and of the Saint, to 4. Katavasia: the choirs together. (If there be a Polyeleos or Great Doxology: we sing the Resurrectional Canon with the Irmos, to 4; and of the Feast, to 4; and of the Saint, to 6.) After Ode 3, Kontakion of the Feast, and of the Saint, if he have one; and the Ikos, and the Sessional Hymn of the Saint; Glory... Both now... of the Feast; and the reading.*[^221]
 
 *After Ode 6, Resurrectional Kontakion, and Ikos; and the Prologue. At Ode 9 we sing "More honorable." Resurrectional Exapostilarion; Glory, of the Saint, if he have one; but if not: Glory... Both now... of the Feast. At the Praises, Resurrectional Stichera, 4; and of the Saint, if he have any, prosomoia, 3; and the automelon which is at Glory: we sing with his verses. But if the Saint have no Praises: we sing Resurrectional, 4; and of the Feast, 4: of that day at the Aposticha of Matins, with the verses of the Feast; Glory, the Evangelical Sticheron; Both now: "Most blessed art thou." Great Doxology. After the Trisagion, the Resurrectional Troparion only. Litanies, and the dismissal. And catechism, and the customary procession into the narthex. Then the First Hour. At the First Hour, Resurrectional Troparion; Glory, of the Feast; Both now, the Theotokion of the Hours. After "Our Father," Kontakion of the Feast. Likewise in the other Hours we say the Kontakion of the Feast, alternating with the Resurrectional. If there be a Polyeleos, of the Saint.*
 
@@ -247,9 +247,9 @@ Being transfigured by Thine unapproachable glory, O Christ, with Thy divine ligh
 
 *Glory... Both now... the same.*
 
-*Canon of the Feast, the work of Kyr John, with the Heirmos to 8, Tone 8:*[^231]
+*Canon of the Feast, the work of Kyr John, with the Irmos to 8, Tone 8:*[^231]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Having passed through the water as on dry land, and escaped the Egyptian evil, the Israelite cried aloud: Let us sing unto our Deliverer and God!
 
@@ -263,7 +263,7 @@ Thou wast seen of old by Moses in darkness upon the mountain of the Law; and now
 
 *Canon of the Saint, to 4, Tone 1:*[^232]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Thy victorious right hand hath been glorified in strength in a manner befitting God: for, O Immortal One, as almighty it shattered the adversaries, fashioning anew for the Israelites a path through the deep.
 
@@ -284,7 +284,7 @@ Piously do we acknowledge the One born of thy womb in two natures, O all-immacul
 === LEAF p90 ===
 ...and man, possessing perfect properties of each.
 
-*Ode 3. Heirmos [Canon of the Feast, Tone 8]:*[^233]
+*Ode 3. Irmos [Canon of the Feast, Tone 8]:*[^233]
 
 O Lord, Builder of the vault of heaven and Founder of the Church: do Thou establish me in Thy love, O Summit of desire, Confirmation of the faithful, O only Lover of mankind!
 
@@ -296,7 +296,7 @@ The highest summits of the Apostles ascended Mount Tabor with Thee, O Only-begot
 
 Being God the Word, He became wholly earthly, having united humanity to the whole Godhead in His Hypostasis: which existing in two essences, Moses and Elijah beheld upon Mount Tabor.
 
-*Another Heirmos [Canon of the Saint, Tone 1]:*[^234]
+*Another Irmos [Canon of the Saint, Tone 1]:*[^234]
 
 Thou Who alone knowest the weakness of human nature, and didst compassionately take form therein: gird me with power from on high, that I may cry unto Thee: Holy is the living temple of Thine ineffable glory, O Lover of mankind!
 

@@ -8,7 +8,7 @@ Together the sisters of Lazarus stood before Christ, and weeping bitterly and la
 *Tone 8, Podoben: "The Wisdom..." (Премꙋ́дрости):*[^29]
 Foreknowing all things as Creator, in Bethany Thou didst foretell unto Thy disciples: Our friend Lazarus hath fallen asleep this day; and knowing, Thou didst inquire, saying: Where have ye laid him? And Thou didst pray unto the Father, shedding tears as man; therefore also, calling him whom Thou lovedst, Thou didst raise from Hades, O Lord, Lazarus of four days. For this cause do we cry aloud unto Thee: Receive, O Christ God, those who dare to offer praise unto Thee, and make all worthy of Thy glory.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.
 
 *Troparion:*
@@ -23,7 +23,7 @@ Thy voice, O Savior, destroyed all the power of death, and the foundations of Ha
 *Theotokion:*
 Let us hymn the Virgin, who remained a Virgin after childbirth, and gave birth unto Christ God, Who delivered the world from delusion.
 
-*Another Canon. Heirmos: Thou art my strength, O Lord:*
+*Another Canon. Irmos: Thou art my strength, O Lord:*
 
 *Troparion:*
 As a Shepherd, Thou didst snatch away the man, O Christ, who was already four days corrupted, O Creator, from the ravenous and all-devouring wolf in truth, as Almighty and Lord, thereby manifesting the universal glory of Thy three-day Resurrection now.
@@ -45,7 +45,7 @@ Thou art the boast of the faithful, O unwedded Maiden; thou art the intercession
 *Katavasia:*
 Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who hast not left the bosom of the Father, and hast visited our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind.
 
-*Ode 5. Heirmos: Why hast Thou cast me off:*
+*Ode 5. Irmos: Why hast Thou cast me off:*
 
 *Troparion:*
 Standing before the tomb of Lazarus, O Lover of mankind, Thou didst summon him and give him life, being immortal Life unto all men, as God clearly prefiguring the resurrection to come.
@@ -56,7 +56,7 @@ Bound by the feet, Lazarus walked, a marvel among marvels: for Christ appeared g
 *Troparion:*
 Having raised up the dead, stinking Lazarus of four days, O Christ, raise me also up who am now dead through my sins, and laid in the pit and dark shadow of death; and as Compassionate, deliver and save me.
 
-*To the same Heirmos:*
+*To the same Irmos:*
 *Troparion:*
 Giving glory unto the Father, in that Thou wast not opposing God while praying, assuring the standing crowd, O Long-suffering One, and offering thanksgiving unto Thy Father, by command Thou dost raise Lazarus.
 
@@ -74,9 +74,9 @@ Having maternal boldness toward thy Son, O Most Pure One, despise not the kindre
 *Katavasia:*
 Why hast Thou cast me off from Thy presence, O Light never setting, and alien darkness hath covered me, the wretched one? But turn me back, and guide my paths unto the light of Thy commandments, I pray Thee.
 
-*From here begins the four-ode canon of Lord Cosmas. Heirmoi twice; troparia to 12:*[^30]
+*From here begins the four-ode canon of Lord Cosmas. Irmoi twice; troparia to 12:*[^30]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Thou didst dwell with Jonah alone in the sea monster, O Lord: do Thou save me who am bound with the nets of the enemy, even as Thou didst save him from corruption.
 
 *Troparion:*
@@ -88,7 +88,7 @@ Martha indeed despaired of Lazarus when she saw him four days dead; but Christ a
 === LEAF p23 ===
 *[Running header: p. 14 / Matins]*
 
-*Another canon, the composition of John the Monk. The same Tone. Heirmos: Cleanse me, O Savior:*
+*Another canon, the composition of John the Monk. The same Tone. Irmos: Cleanse me, O Savior:*
 
 *Troparion:*
 Being true God, Thou knewest the falling asleep of Lazarus, and this Thou didst proclaim unto Thy disciples, confirming, O Master, the boundless operation of Thy Divinity.
@@ -125,7 +125,7 @@ This resurrection was appointed by our holy and God-bearing Fathers to be celebr
 
 ...that also for this very cause the rest of the Gospel was written: and that nothing concerning the unoriginate Nativity of Christ did the other Evangelists mention. For this was the thing sought to be confirmed: that Christ was the Son of God and God, and that He arose, and that there shall be a resurrection of the dead: which by Lazarus is above all confirmed. Lazarus said nothing of what was in Hades: either because it was not permitted him to see what was there, or having seen, he was commanded to be silent concerning these things. From that time forth, every man who hath died is now called Lazarus, and the funeral shroud is likewise named "Lazaritsa", hinting at the word that we should come to the remembrance of the first Lazarus. For if he by the word of Christ arose, and lived again, so also this man, though he die, having arisen at the last trumpet, shall live for ever. Through the prayers of Thy friend Lazarus, O Christ God, have mercy on us. Amen.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The Hebrew youths boldly trampled the flame in the furnace, and changed the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages.
 
 *Troparion:*
@@ -134,7 +134,7 @@ Thou didst shed tears as man, O Compassionate One, and didst raise as God him th
 *Troparion:*
 Bound with grave-bands, Lazarus came forth, having fled the abyss of Hades and darkness by the Master's word, crying aloud: Blessed art Thou, O Lord God, unto the ages.
 
-*Another Heirmos: Having arrived from Judea:*
+*Another Irmos: Having arrived from Judea:*
 
 *Troparion:*
 Having wept over Thy friend, O Compassionate One, Thou didst assuage the tears of Martha, and by Thy voluntary Passion Thou hast taken away every tear from the face of Thy people: Blessed art Thou, the God of our fathers.
@@ -148,7 +148,7 @@ The dead man, stinking and bound with grave-bands, O Master, Thou didst raise; a
 *Katavasia:*
 Having arrived from Judea in Babylon of old, the youths trampled the flame of the furnace by faith in the Trinity, chanting: Blessed art Thou, the God of our fathers.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 When musical instruments sounded in harmony, and countless people bowed down unto the image in Deira, the three youths, refusing to obey, hymned the Lord and praised Him unto all ages.
 
 *Troparion:*
@@ -157,7 +157,7 @@ As a Shepherd Thou didst seek the lamb, snatching it from the fierce destroying 
 *Troparion:*
 As man Thou didst seek the tomb; the dead man as Creator Thou didst raise by Thy Master's command; at Whom Hades was affrighted, as he cried unto Thee: Hymn and supremely exalt Him unto all ages.
 
-*Another Heirmos: The King of heaven:*
+*Another Irmos: The King of heaven:*
 
 *Troparion:*
 Thou inquirest indeed as man, yet as God Thou dost raise by Thy word him that was four days dead; therefore do we hymn Thee and supremely exalt Thee unto all ages.
@@ -178,7 +178,7 @@ The King of heaven, Whom the angelic hosts hymn, praise and supremely exalt unto
 
 *The Magnificat ("More honorable than the Cherubim") is not sung.*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Let us, O peoples, gloriously honor the pure Mother of God, who received the Fire of the Godhead in her womb without being consumed, magnifying her with hymns.
 
 *Troparion:*
@@ -187,7 +187,7 @@ Beholding the dead man walking, four days in the tomb, the people were amazed at
 *Troparion:*
 Confirming beforehand Thy glorious Resurrection, O my Savior, Thou deliverest from Hades the dead man of four days, Lazarus, who magnifies Thee with hymns.
 
-*Another Heirmos: Truly the Mother of God:*
+*Another Irmos: Truly the Mother of God:*
 
 *Troparion:*
 Honoring Thy Father, and showing that Thou art not an adversary of God, Thou makest prayer, O Christ, having raised him of four days by Thine own sovereign power.

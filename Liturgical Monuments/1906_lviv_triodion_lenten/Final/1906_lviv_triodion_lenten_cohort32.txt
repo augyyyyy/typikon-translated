@@ -38,7 +38,7 @@ The simple believes every word, but the prudent comes unto repentance. A wise ma
 
 *The Four-Ode Canon, whose acrostic is: A song for the martyrs.*[^894]  
 *Ode 6, by Lord Joseph. And the biblical canticles are chanted with stichology.*  
-*Tone 4. Heirmos: "By the tempest of life" (Пꙋчи́ною жите́йскою):*[^895]  
+*Tone 4. Irmos: "By the tempest of life" (Пꙋчи́ною жите́йскою):*[^895]  
 *Troparion:*  
 Ye surpassed the bounds of the flesh, O sufferers, by much patience, having endured torments and afflictions; therefore do ye relieve every sickness and affliction of those who praise you in song.
 
@@ -52,7 +52,7 @@ Having been put to death and having fallen asleep in the tomb, O Christ, Thou di
 *Theotokion:*  
 God the Divine Word, seeking to renew man, O Pure One, is incarnate of thee and is seen as earthly; Whom unceasingly beseech that we may find mercy in the time of answering.
 
-*Another [Canon] by Lord Theodore, the same tone. Heirmos: "In the tempest of sin" (Бꙋ́рею грѣхо́вною):*[^896]  
+*Another [Canon] by Lord Theodore, the same tone. Irmos: "In the tempest of sin" (Бꙋ́рею грѣхо́вною):*[^896]  
 *Troparion:*  
 Sparing not flesh and blood, O holy ones, ye stood undaunted before every torment, not denying Christ; therefore from heaven Christ sent down crowns unto you.
 
@@ -73,13 +73,13 @@ Beholding the severing of your limbs, ye delight in blood, rejoicing; but dilige
 *For the Departed:*  
 Thou Who didst fashion me from the earth and make me alive, and didst say unto me to return again unto the earth: the servants whom Thou hast taken, give rest, and raise them up from mortal corruption, O Lord!
 
-*Katavasia [Heirmos]:*  
+*Katavasia [Irmos]:*  
 *Submerged by the tempest of sin, as though held fast in the belly of the sea monster, with the prophet I cry unto Thee: Bring up my life from corruption, O Lord, and save me!*
 
 *Kontakion: "With the saints give rest..."*[^897]  
 *Ikos: "Thou alone art immortal..." (see fol. 17).*[^898]
 
-*Ode 7. Heirmos: "Unto the golden image" (Ѻ҃́бразꙋ злато́мꙋ):*[^899]  
+*Ode 7. Irmos: "Unto the golden image" (Ѻ҃́бразꙋ злато́мꙋ):*[^899]  
 *Troparion:*  
 Arrayed in divine incorruption by the stripping off of corruptible flesh, O sufferers, ye now stand radiant before Him Who for our sake received flesh from the incorruptible Woman; therefore clothe me, stripped bare by malice, in the garment of salvation!
 
@@ -93,7 +93,7 @@ By the prayers of Thy holy martyrs, O God, show Thy servants who have fallen asl
 *Theotokion:*  
 Thee alone who art good do we beseech, O Virgin: beatify us who are afflicted, and diligently pray Christ, Who is by nature good, that doing good deeds we may fulfill the time of abstinence, who sing unto Him: Blessed is the God of our fathers!
 
-*Another [Canon]. Heirmos: "He Who spoke upon the mountain" (Глаго́лавый на горѣ̀):*[^900]  
+*Another [Canon]. Irmos: "He Who spoke upon the mountain" (Глаго́лавый на горѣ̀):*[^900]  
 *Troparion:*  
 Thou Who hast magnified all Thy saints, having made them marvelous with signs in the world: blessed art Thou unto ages, O Lord God of our fathers!
 
@@ -114,10 +114,10 @@ Having soldiered for the Immortal King, and having shown perfect faith toward Hi
 *For the Departed:*  
 Where Thy light of life wells forth, transfer Thy faithful servants whom Thou hast translated from temporal things, O Lord God of our fathers!
 
-*Katavasia [Heirmos]:*  
+*Katavasia [Irmos]:*  
 *Thou Who didst speak on the mountain with Moses, and didst manifest the image of Virginity in the bush: blessed art Thou, O God of our fathers!*
 
-*Ode 8. Heirmos: "In the fiery flame" (Во ѻ҃́гни́ пла́меннѣмъ):*[^901]  
+*Ode 8. Irmos: "In the fiery flame" (Во ѻ҃́гни́ пла́меннѣмъ):*[^901]  
 *Troparion:*  
 O renowned sufferers of Christ, and honorable in God: by your great prayers unto Him deliver us who praise your memory from great transgressions and from the torments there!
 
@@ -131,7 +131,7 @@ Deliver from the tormenting worm, and the gnashing of teeth, O Lord, and the uni
 *Theotokion:*  
 Having beheld the precious Cross of Christ, O Pure Theotokos, and having worshipped from the heart, vouchsafe us by thy prayers unto the Master to behold also the Honorable Passions, having been cleansed from the passions!
 
-*Another [Canon]. Heirmos: "The earth, and all that is therein" (Землѧ̀, и҆ всѧ̑ ꙗ҆́же на не́й):*[^902]  
+*Another [Canon]. Irmos: "The earth, and all that is therein" (Землѧ̀, и҆ всѧ̑ ꙗ҆́же на не́й):*[^902]  
 *Troparion:*  
 O good exchange whereby ye found life through death, O hieromartyrs of Christ, not fearing fire and sword, frost and beasts, and crying aloud: Praise ye the Lord, and supremely exalt Him unto all ages!
 
@@ -153,11 +153,11 @@ Glorifying your marvelous exploits, O martyrs, we bless and worship the Benefact
 *For the Departed:*  
 Being the Lord and God of death and life, Who dost raise up those who have piously fallen asleep, translate them thither into the habitations of the righteous, who bless and praise Thee, O Lord, and supremely exalt Thee unto all ages!
 
-*Katavasia [Heirmos]:*  
+*Katavasia [Irmos]:*  
 *The earth, and all that is therein, the sea and all fountains, the heavens of heavens, light and darkness, frost and heat, ye sons of men, ye priests: bless the Lord, and supremely exalt Him unto ages!*
 
 === LEAF p316 ===
-*Ode 9. Heirmos: "For He that is mighty has done" (Ꙗ҆́кѡ сотвори́ мнѣ̀):*[^903]  
+*Ode 9. Irmos: "For He that is mighty has done" (Ꙗ҆́кѡ сотвори́ мнѣ̀):*[^903]  
 *Troparion:*  
 Being unbeguiling beacons, O sufferers of Christ, illuminate our thoughts, establish us to perform the radiant and pure desires of God!
 
@@ -170,7 +170,7 @@ Give rest in Abraham's bosom, O Compassionate One, unto Thy servants who have de
 *Theotokion:*  
 Mortify the stirrings of my flesh, O thou who beyond understanding didst bear God in the flesh; and grant illumination to my mind, being the pure Cloud of light!
 
-*Another [Canon]. Heirmos: "We all magnify" (Велича́емъ всѝ):*[^904]  
+*Another [Canon]. Irmos: "We all magnify" (Велича́емъ всѝ):*[^904]  
 *Troparion:*  
 We all hymn your memories, O all-praised martyrs, beholding the exploits of your sacred sufferings, and having wondered, we magnify Christ!
 
@@ -191,13 +191,13 @@ O choir of saints, receive my supplication, and as ye have vouchsafed me to kiss
 *For the Departed:*  
 Pardon, remit, O Compassionate One, unto those who have been translated unto Thee, the Lover of mankind, and give them rest in the habitations of the elect; for Thou art the Life and the Resurrection!
 
-*Katavasia [Heirmos]:*  
+*Katavasia [Irmos]:*  
 *We all magnify Thy love for mankind, O Christ our Savior, the glory of Thy servants and crown of the faithful, Who hast magnified the memory of Her that gave Thee birth!*
 
 *The Exapostilaria are written on the Second Saturday of the Fast (see fol. 107).*[^905]
 
 === LEAF p317 ===
-*At the Praises [Lauds], the Martyrika of the tone.*
+*At the Praises [Praises], the Martyrika of the tone.*
 
 *And at the Aposticha, prosomoia by Lord Theophanes.*[^906]
 
@@ -255,7 +255,7 @@ A dweller of the wilderness and an angel in the body, and a wonderworker wast th
 
 *The Canons: Sunday Resurrectional with Theotokion, to 6; and the present of the Triodion, to 4; and of the Saint, to 4.*[^920]
 
-*Canon of the Triodion, Tone 5. Ode 1. Heirmos: "Unto God the Savior" (Спаси́телю Бг҃ꙋ):*[^921]  
+*Canon of the Triodion, Tone 5. Ode 1. Irmos: "Unto God the Savior" (Спаси́телю Бг҃ꙋ):*[^921]  
 *Troparion:*  
 I am become like unto him that fell into the hands of robbers, and by their beatings was left half-dead by them, O Savior: and I too am thus wounded by my sins.
 
@@ -268,7 +268,7 @@ Having healed my mind slain by sins in wounds from the unrighteous robbers of wi
 *Theotokion:*  
 All-pure Mother of Christ, unceasingly beseech God Who was incarnate of thee, and Who was not separated from the bosom of the Father, to save from every circumstance those whom He created!
 
-*Another Canon of the Venerable One, Tone 8. Heirmos: "Having traversed the water as dry land" (Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ):*[^922]  
+*Another Canon of the Venerable One, Tone 8. Irmos: "Having traversed the water as dry land" (Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ):*[^922]  
 *Troparion:*  
 Ascending into the immaterial and spiritual light from the grief of material things, O venerable John, by thy prayers unto the Lord illuminate me!
 
@@ -284,7 +284,7 @@ O thou who ineffably didst give birth unto the Wisdom and Word of the Father: he
 
 *Katavasia: "I shall open my mouth..."*[^923]
 
-*Ode 3. Heirmos: "Establish us, O God" (Оу҆тверди́ ны Бж҃е):*[^924]  
+*Ode 3. Irmos: "Establish us, O God" (Оу҆тверди́ ны Бж҃е):*[^924]  
 *Troparion:*  
 Traveling grievously the road of this life, O Christ, I am wounded by robbers in the passions: but raise me up, I pray Thee!
 
@@ -297,7 +297,7 @@ The passions stripped me bare of Thy commandments, O Savior Christ, and I am wou
 *Theotokion:*  
 Unceasingly pray, O Pure One, unto Him Who proceeded from thy loins, that they who hymn thee as the Mother of God may be delivered from the deception of the devil!
 
-*Another [Canon]. Heirmos: "Thou art the confirmation" (Ты̀ є҆сѝ ᲂу҆твержде́нїе):*[^925]  
+*Another [Canon]. Irmos: "Thou art the confirmation" (Ты̀ є҆сѝ ᲂу҆твержде́нїе):*[^925]  
 *Troparion:*  
 With the live coal of ascetic training thou didst all-gloriously burn up the thorns of the passions, and thou warmtest the assemblies of monastics.
 

@@ -20,11 +20,11 @@ As the Virgin and only one among women, who without seed gavest birth to God in 
 *After Psalm 50, Sticheron, Tone 2:*
 O venerable father, into all the earth went forth the proclamation of thy righteous deeds; therefore in the heavens thou hast found the reward of thy labors, thou hast destroyed the legions of demons, and hast attained unto the angelic ranks, whose life thou didst blamelessly emulate. Having boldness before Christ God, entreat peace for our souls.
 
-*The Canon of the Birthgiver of God with the heirmos to 6, and two canons of the saint to 8.*
-*The Canon of the Venerable One, whose acrostic with the heirmoi is: "A wealth of the earthborn thou hast appeared, Euthymius." By John of Damascus. Tone 4.*
+*The Canon of the Birthgiver of God with the irmos to 6, and two canons of the saint to 8.*
+*The Canon of the Venerable One, whose acrostic with the irmoi is: "A wealth of the earthborn thou hast appeared, Euthymius." By John of Damascus. Tone 4.*
 
 === LEAF p312 ===
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 There is none like unto Thee, O most glorified Lord; for with a strong hand Thou hast delivered the people whom Thou hast acquired, O Lover of mankind.
 
 *Troparion:*
@@ -34,7 +34,7 @@ Thou dost loose the sorrow of those who brought thee forth in glorious manner, b
 The Church cries aloud a thanksgiving, O venerable one, having received thee as an offshoot from God, foretelling peaceful good cheer.
 
 *Another Canon of the Venerable One, whose acrostic is: "By thy prayers, O all-blessed one, grant light unto me." By Theophanes. Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 The charioteer Pharaoh did the wonderworking rod of Moses once drown, striking crosswise and dividing the sea; but it saved Israel, a fleeing pedestrian, as he chanted a song unto God.
 
 *Troparion:*
@@ -54,7 +54,7 @@ Having thee as our intercession, O Mother of God, we who piously glorify God of 
 
 *Katavasia: The sun did once traverse the dry, deep-generating earth...*[^2164]
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 We boast not in wisdom, nor in power, nor in riches, but in Thee, the hypostatic Wisdom of the Father, O Christ; for there is none holy save Thee, O Lover of mankind.
 
 *Troparion:*
@@ -64,7 +64,7 @@ She who gave birth to thee, emulating Anna, brought the venerable one as a livin
 *Troparion:*
 Enkindled with rich love toward God, with all-pious mind Thou didst restrain the passions, O venerable one; therefore divine grace rested upon thee.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Thou Who in the beginning didst establish the heavens by understanding, and didst found the earth upon the waters, establish me, O Christ, upon the rock of Thy commandments; for there is none holy save Thee, O only Lover of mankind.
 
 *Troparion:*
@@ -94,7 +94,7 @@ As is due, like that widow with the two mites, I offer thanksgiving praise unto 
 === LEAF p314 ===
 ...from those who afflict me, from the heart I cry out to thee: O Birthgiver of God, help me, praying unto Christ God to grant me remission of transgressions; for thy servant hath thee as hope.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 In Thy wisdom Thou didst bow down the heavens by Thy condescension, O Christ, and didst appear incarnate upon earth. Therefore we all cry aloud: Glory to Thy power, O Lover of mankind!
 
 *Troparion:*
@@ -106,7 +106,7 @@ Thou didst desire the humility of Christ, having migrated hence unto the God-rec
 *Troparion:*
 Choosing to suffer lawfully, thou didst strip thyself of the affairs of life; and naked, wrestling against the adversary in the likeness of Christ, thou didst erect a trophy of victory in the wilderness.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who didst not leave the bosom of the Father, yet didst visit our poverty. Therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind![^2166]
 
 *Troparion:*
@@ -129,7 +129,7 @@ Rejoice, O honored one; rejoice, O all-pure Virgin; rejoice, O mountain overshad
 
 *Katavasia: The heavens were covered...*[^2167]
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 The ungodly shall not see Thy glory, O Christ; but rising early at dawn from the night, we hymn Thee, O Only-begotten One, the radiance of the Father's glory of the Godhead, O Lover of mankind.
 
 *Troparion:*
@@ -138,7 +138,7 @@ Thou didst subject thyself unto the law of God; for thou didst enslave thy body 
 *Troparion:*
 Thou didst run the whole path of life, and conceiving the fear of God within thyself thou didst give birth to salvation, having shone forth like the sun unto those who had gone astray, though concealed by the wilderness.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Why hast Thou cast me off from Thy presence, O unwaning Light, and an alien darkness hath covered me, the wretched one? But turn me back, and direct my paths toward the light of Thy commandments, I pray.
 
 *Troparion:*
@@ -158,7 +158,7 @@ All we proclaim thee to be the true Birthgiver of God, O divinely-blessed one, h
 
 *Katavasia: As Isaiah saw...*[^2168]
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 I am come into the depths of the sea, and the tempest of many sins hath overwhelmed me; but as...
 
 === LEAF p316 ===
@@ -170,7 +170,7 @@ As of old the offspring of the bondwoman, so now having adopted us through the l
 *Troparion:*
 The grace of God which actively made its abode in thee, O God-bearer, established thee as a most wise administrator and instructor to the foolish, and a dispeller of evil spirits.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Cleanse me, O Savior, for many are mine iniquities; and lead me up from the depth of evils, I pray, for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation!
 
 *Troparion:*
@@ -193,7 +193,7 @@ In thy venerable birthgiving creation found joy, and in thy divine memory, O ven
 *Ikos:*
 How shall I, the wretched one, bring praise from a sluggish heart? I am terrified and in fear of the great Euthymius; yet relying upon his supplications, with good cheer and much diligence I shall begin the song, and declare unto all his life and birth, and how his parents chant unto God: Alleluia!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The three youths in Babylon, turning the tyrant's command into foolishness, cried aloud in the midst of the flame: Blessed art Thou, O Lord, God of our fathers!
 
 *Troparion:*
@@ -208,7 +208,7 @@ The Creator imparts unto thee, O father, supernatural things above nature withou
 *Troparion:*
 Honoring the Only-begotten One even after His divine Incarnation in two natures, O Euthymius, thou didst cry aloud: Blessed art Thou, O Lord, God of our fathers!
 
-*Another. Heirmos:*
+*Another. Irmos:*
 The fire was ashamed before the condescension of God in Babylon of old; therefore the youths in the furnace, rejoicing with nimble step as in a meadow of flowers, chanted: Blessed art Thou, O God of our fathers!
 
 *Troparion:*
@@ -225,7 +225,7 @@ Thou didst dawn as the morning, having the Sun of Righteousness, Who cleanses th
 
 *Katavasia: In the fire Thou didst bedew...*[^2170]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The birthgiving of the Birthgiver of God saved the pious youths in the furnace; then prefigured, but now in reality, it rouses the whole universe to chant unto Thee: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages!
 
 *Troparion:*
@@ -237,7 +237,7 @@ Having been adopted through divine grace, as an inheritance thou didst receive k
 === LEAF p318 ===
 ...all ye works, and exalt Him above all unto all ages!
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Sevenfold did the Chaldean tyrant fiercely kindle the furnace for the godly; but having seen them saved by a greater power, he cried aloud unto the Creator and Deliverer: Ye youths, bless; ye priests, hymn; ye people, exalt Him above all unto all ages!
 
 *Troparion:*
@@ -257,7 +257,7 @@ O all-immaculate Bride of God, snatch away from the captivity of passions those 
 
 *Katavasia: In the unendurable fire...*[^2171]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Knowing thee, O pure and most immaculate one, to be such after birthgiving, and before birthgiving, and in birthgiving, all creation magnifies thee as the true Birthgiver of God.
 
 *Troparion:*
@@ -266,7 +266,7 @@ Having found thee as a fountain of healings both before thy death and asleep who
 *Troparion:*
 He Who is in the highest made thee a helper to the earthly emperor against the barbarians, and to thy flock against diverse sowing of heresies, O venerable father.
 
-*Another. Heirmos:*
+*Another. Irmos:*
 Heaven was dismayed at this, and the ends of the earth were astonished, that...
 
 === LEAF p319 ===

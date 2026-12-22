@@ -57,7 +57,7 @@ Celebrating the memory of Thy prophet Nahum, O Lord, therefore we pray Thee: Sav
 
 *At Matins, the Canon: A composition of Theophanes.[^7] Tone 5.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 The horse and his rider into the Red Sea, He Who crushes warfare with a high arm, Christ shook out; but Israel He saved as they sang a song of victory.
 
@@ -71,7 +71,7 @@ Thou wast revealed as an instrument struck by the plectrum of the Spirit, chanti
 
 O most blessed and all-pure Virgin, save from tribulations those who with faith and love sing of thee as the honorable Mother of God, loosening untamed savagery.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou Who didst establish the earth upon nothing by Thy command, and didst suspend what gravitates without restraint: establish Thy Church upon the immovable rock of Thy commandments, O Christ, Who alone art good and the Lover of mankind.
 
@@ -99,7 +99,7 @@ Beseech God and Lord Who was incarnate from thee for the sake of us who have per
 
 Beholding Thee, O Christ, hanging voluntarily upon the Cross in the midst of thieves, Thy Mother, maternal sorrow tearing at her heart, cried: O sinless Son, how art Thou unjustly nailed to the Cross like an evildoer, desiring to quicken the human race as the Compassionate One?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Perceiving Thy divine emptying clairvoyantly, O Christ, Habakkuk cried out to Thee with trembling: For the salvation of Thy people, to save Thine anointed art Thou come.[^8]
 
@@ -113,7 +113,7 @@ Adorned with humility of mind, the soul of Thy prophet was supernaturally lifted
 
 O Mother and Sovereign Lady of creation, having given birth to the King of all, only all-immaculate one: show me free from the tyranny of passions through thy prayers.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Thou Who deckest Thyself with light as with a garment, unto Thee I rise early and unto Thee I cry: Enlighten my darkened soul, O Christ, as the only Compassionate One.
 
@@ -131,7 +131,7 @@ Honored above visible things are they who have been honored with prophecy; for t
 
 Not even a heavenly intellect can truly worthily hymn thee, O Mother of God; for thou didst bear the Creator, Who is hymned by the heavenly powers.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Raging with a soul-corrupting tempest, O Master Christ: calm the sea of passions, and lead me up from corruption, as Thou art compassionate.
 
@@ -147,7 +147,7 @@ The spiritual powers and all generations of men glorify thee as the Mother of Go
 
 Enlightened by the Spirit, thy pure heart became a receptacle of most radiant prophecy; for thou seest things far off as though they were present. Therefore we honor thee, O blessed and glorious prophet Nahum.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The supremely exalted Lord of the fathers quenched the flame and bedewed the children, as with one accord they sang: Blessed art Thou, O God.
 
@@ -164,7 +164,7 @@ The prophet beheld thee, O all-pure Virgin, as the impassable gate through which
 
 === LEAF p7 ===
 [Fol. 3r]
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Unto Thee, the Creator of all, the children in the furnace, weaving a universal choir, sang: All ye works of the Lord, hymn the Lord and supremely exalt Him unto all ages.
 
@@ -176,7 +176,7 @@ In sacred manner honoring thy sacred memory, O marvelous prophet, we sing: All y
 
 Strengthen my soul, O pure one, weakened by transgressions and passions, that I may hymn thy childbirth, O Virgin, most glorified unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Rejoice, O Isaiah: The Virgin had in womb, and bare a Son, Emmanuel, God and man, the Dayspring is His name; Whom we magnify, and call the Virgin blessed.
 
@@ -232,7 +232,7 @@ Celebrating the memory of Thy prophet Habakkuk, O Lord, therefore we pray Thee: 
 *Canon of the Prophet.*
 *Whose acrostic is: I sing of thee, O blessed Prophet Habakkuk.[^10] A composition of Theophanes. Tone 4.*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 I will open my mouth unto Thee, O Lord my God, for Thou didst lead Thy people out of Egyptian bondage, and didst cover the chariots of Pharaoh and his power.
 
@@ -246,7 +246,7 @@ Unto those who piously celebrate thy honorable memory, O prophet, deliver them f
 
 The Holy God appeared when the time drew nigh, having become man from thee, O Theotokos, that He might save man.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 The bow of the mighty has become weak, and the powerless have girded themselves with strength; therefore my heart is established in the Lord.
 
@@ -276,7 +276,7 @@ After God, unto thy divine protection do I, the humble one, flee, O Theotokos, a
 
 She who in the latter days gave birth in the flesh unto Thee Who wast begotten of the unoriginate Father, seeing Thee hanging upon the Cross, O Christ, cried out: Woe is me, O most beloved Jesus! How art Thou, Who art glorified as God by angels, now voluntarily crucified by lawless men, O my Son? I hymn Thee, O Long-Suffering One.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Proclaiming Thine appearance on earth, O Christ God, and Thy coming, the prophet cried out with gladness: Glory to Thy power, O Lord.
 
@@ -290,7 +290,7 @@ Having received the report of the Almighty, thou didst reverently fear, O marvel
 
 The ark of testimony portrays thee, O Virgin, who didst truly receive the Bread of Life, O pure one, the Word co-eternal with the Father.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Thou Who hast made the light to dawn and enlightened the morning, and shown forth the day: Glory to Thee, glory to Thee, O Jesus, Son of God.
 
@@ -304,7 +304,7 @@ Loudly didst thou cry, O wise one: I will rejoice and be glad in God my Savior, 
 
 Weighed down by the bonds of my many transgressions, unto thee do I flee: Save me, O Sovereign Lady Theotokos, praise of the faithful.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Prophet Jonah cried aloud, prefiguring the three-day burial, praying in the sea-monster: Deliver me from corruption, O Jesus, King of hosts.
 

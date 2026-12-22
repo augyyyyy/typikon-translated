@@ -44,11 +44,11 @@ O Mother of God, protection of all that pray, through thee we take courage, in t
 ## Monday of the First Week of the Holy Fast at Great Compline[^276]
 
 *At the tenth hour. The kindler of lamps enters, and having made a bow to the superior, departs, and strikes twelve times upon the klepalo. And we all gather into church, and each having made the appointed bows, we sit for a little while, until all, or most, are gathered. The priest, rising from his seat and having made the customary bow to the hegumen, gives the blessing. And we begin: "Glory to Thee, our God, glory to Thee:" "O Heavenly King:" Trisagion, and three metanias. Likewise also at "O come, let us worship:" three metanias. And immediately we say Psalm 69: "O God, attend unto my help:"*
-*Then we begin the Great Canon, dividing it into four parts with the heirmos, so that it may be completed by Thursday evening.*[^277]
+*Then we begin the Great Canon, dividing it into four parts with the irmos, so that it may be completed by Thursday evening.*[^277]
 *A composition of our holy father Andrew of Crete, of Jerusalem.*[^278]
 *Ode 1, Tone 6:*
-*The heirmos twice. And at each troparion we make three metanias.*
-*Heirmos:*
+*The irmos twice. And at each troparion we make three metanias.*
+*Irmos:*
 He is my Helper and Protector unto salvation, He is my God, and I will glorify Him, the God of my father, and I will exalt Him, for He is gloriously glorified.
 *Troparion:*
 Whence shall I begin to lament the deeds of my wretched life? What beginning shall I lay, O Christ, for my present lamentation? But as Thou art compassionate, grant me remission of transgressions.
@@ -64,7 +64,7 @@ O Transubstantial Trinity, worshipped in Unity, take from me the heavy burden of
 *Now and ever, and unto ages of ages. Amen. Theotokion:*
 O Mother of God, hope and protection of those that hymn thee, take from me the heavy burden of sin, and as Pure Mistress, accept me in repentance.
 
-*Ode 2, Tone 6. Heirmos:*[^279]
+*Ode 2, Tone 6. Irmos:*[^279]
 Give ear, O heaven, and I will speak, and I will hymn Christ Who came in the flesh from the Virgin.
 *Troparion:*
 Give ear, O heaven, and I will speak; earth, give ear unto the voice that repents before God and hymns Him.
@@ -84,7 +84,7 @@ Thee, One in three Persons, the God of all do I hymn: the Father, and the Son, a
 *Now and ever, and unto ages of ages. Amen. Theotokion:*
 O Most Pure Virgin Mother of God, alone all-hymned, pray fervently that we may be saved.
 
-*Ode 3, Tone 6. Heirmos:*[^280]
+*Ode 3, Tone 6. Irmos:*[^280]
 Upon the immovable rock of Thy commandments, O Christ, establish my mind.
 *Troparion:*
 Raining fire from the Lord, the Lord of old burned up the land of Sodom.
@@ -101,7 +101,7 @@ O Trinity, Unity, God, save us from delusion, temptations, and tribulations!
 *Now and ever, and unto ages of ages. Amen. Theotokion:*
 Rejoice, acceptable womb; rejoice, Throne of the Lord; rejoice, Mother of our Life!
 
-*Ode 4, Tone 6. Heirmos:*[^281]
+*Ode 4, Tone 6. Irmos:*[^281]
 The Prophet heard of Thy coming, O Lord, and was afraid, how Thou wast about to be born of a Virgin and appear unto men, and he said: I have heard the report of Thee and was afraid; glory to Thy power, O Lord.
 *Troparion:*
 Despise not Thy works, forsake not Thy creation, O Righteous Judge, though I alone have sinned as a man more than any man, O Lover of mankind; but as Lord of all Thou hast power to forgive sins.
@@ -118,7 +118,7 @@ Undivided in essence, unconfused in Persons do I theologize Thee, Triune One God
 Both thou bearest and remainest a virgin, and abidest in both natures a Virgin; He that is born renews the laws of nature, and the womb gives birth without travail; where God wills, the order of nature is overcome: for He does whatsoever He wills.
 
 === LEAF p96 ===
-*Ode 5, Tone 6. Heirmos:*[^282]
+*Ode 5, Tone 6. Irmos:*[^282]
 Early out of the night waking early unto Thee, O Lover of mankind, enlighten, I pray Thee, and guide me also in Thy commandments, and teach me, O Savior, to do Thy will.
 *Troparion:*
 In the night have I passed my life continually; for the night of sin was darkness and deep mist unto me; but make me, O Savior, a son of the day.
@@ -132,7 +132,7 @@ Thee, O Trinity, do we glorify, the One God: Holy, Holy, Holy art Thou, O Father
 *Now and ever, and unto ages of ages. Amen. Theotokion:*
 From thee did God, Who created the ages, clothe Himself in my clay, O incorrupt, unwedded Virgin Mother, and united human nature unto Himself.
 
-*Ode 6, Tone 6. Heirmos:*[^283]
+*Ode 6, Tone 6. Irmos:*[^283]
 I cried with my whole heart unto the merciful God, and He heard me from the lowest hades, and brought up my life from corruption.
 *Troparion:*
 The tears of mine eyes and sighs from the depth do I purely offer, O Savior, while my heart cries: O God, I have sinned against Thee, cleanse me!
@@ -148,7 +148,7 @@ Thy womb bore God for us, formed like unto us; Him, as Creator of all, pray thou
 My soul, my soul, arise! Why sleepest thou? The end draws near, and thou shalt be confounded; awake therefore, that He may spare thee, even Christ God, Who is everywhere present and fills all things.
 
 === LEAF p97 ===
-*Ode 7, Tone 6. Heirmos:*[^285]
+*Ode 7, Tone 6. Irmos:*[^285]
 We have sinned, we have transgressed, we have done unrighteously before Thee; neither have we kept, nor done, as Thou hast commanded us; yet deliver us not up utterly, O God of the fathers.
 *Troparion:*
 I have sinned, I have transgressed, and have rejected Thy commandment, for I was brought forth in sins, and have added wounds and sores unto myself; but do Thou Thyself have mercy on me as Thou art compassionate, O God of the fathers.
@@ -162,7 +162,7 @@ O Trinity simple, undivided, consubstantial, and One Nature: Lights and Light, a
 *Now and ever, and unto ages of ages. Amen. Theotokion:*
 We hymn thee, we bless thee, we venerate thee, O Mother of God, for from the undivided Trinity hast thou borne the One Christ God, and hast opened heaven itself unto us who are upon earth.
 
-*Ode 8, Tone 6. Heirmos:*[^286]
+*Ode 8, Tone 6. Irmos:*[^286]
 Him Whom the heavenly hosts glorify, and before Whom Cherubim and Seraphim tremble, let every breath and creation hymn, bless, and exalt unto all ages.
 *Troparion:*
 Have mercy on me that have sinned, O Savior; raise up my mind unto conversion, receive me in repentance, be compassionate unto me as I cry: I have sinned against Thee, save me; I have transgressed, have mercy on me!
@@ -178,7 +178,7 @@ O Father without beginning, Son co-beginningless, O Comforter Good, Spirit Right
 *Now and ever, and unto ages of ages. Amen. Theotokion:*
 As from the dipping of purple dye, O Most Pure, the spiritual purple robe of Emmanuel was woven within thy womb; therefore as truly the Mother of God do we honor thee.
 
-*Ode 9, Tone 6. Heirmos:*[^287]
+*Ode 9, Tone 6. Irmos:*[^287]
 Ineffable is the childbearing of a seedless conception, incorrupt is the fruit of an unwedded Mother; for the birth of God renews natures; therefore all generations, as the Virgin Bride of God and Mother, orthodoxly magnify thee.
 *Troparion:*
 The mind is ulcerated, the body is diseased, the spirit is sick, speech is weakened, life is deadened, the end is at the doors; therefore, O my wretched soul, what wilt thou do when the Judge comes to examine thy deeds?
@@ -198,7 +198,7 @@ Preserve thy city, O Most Pure Mother of God, for reigning faithfully in thee, i
 *To Andrew:*[^288]
 O venerable Andrew, thrice-blessed father, shepherd of Crete, cease not to pray for those that hymn thee, that we all may be delivered from wrath, affliction, corruption, and immeasurable transgressions, who faithfully honor thy memory.
 
-*Then both choirs sing the Heirmos:*
+*Then both choirs sing the Irmos:*
 *The seedless conception:*
 
 *And after the conclusion of the canon we say Psalm 4: "When I called, He heard me:" Likewise also the other psalms of compline; at Alleluia, three metanias. And immediately we begin the second stasis: "Unto Thee, O Lord, have I lifted up my soul:" and the other two psalms, saying at the end of these: Alleluia; and we make three metanias. Then the choir which had the beginning from vespers begins: "God is with us:" and we say these verses loudly and with melodious chanting, one choir speaking and the other responding. Likewise also: "The bodiless nature:" And: "I believe in one God:" in a low voice. Then the choir that began: "Most Holy Lady Mother of God, pray to God for us:" and the other choir makes a bow. And when the other choir rises and responds, the first choir makes a bow. Likewise also at all the other petitionary verses. And when we say: "O God, cleanse us sinners," both choirs sing equally, and three bows. Then Trisagion without bows, and we say the present troparia in Tone 2, which we also sing loudly and melodiously: "Enlighten mine eyes, O Christ God:" Glory: "Protector of my soul:" Now and ever: "Seeing that we have no boldness:"*[^289]

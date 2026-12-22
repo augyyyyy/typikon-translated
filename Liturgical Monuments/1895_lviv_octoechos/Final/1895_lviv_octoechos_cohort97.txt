@@ -1,7 +1,7 @@
 === LEAF p961 ===
 ...ye priests, hymn; ye people, supremely exalt Him unto all ages.
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Heaven was amazed at this, and the ends of the earth were astonished, that God appeared bodily unto men, and thy womb became more spacious than the heavens; therefore the ranks of Angels and men magnify thee, O Theotokos.
 
 *Troparion 1:*  
@@ -66,7 +66,7 @@ The unblemished Ewe-lamb, beholding the Lamb and Shepherd hanging upon the Cross
 *Canon to the Precious and Life-Giving Cross.*  
 *(The acrostic whereof is: The Cross abides the fullness of all good things, Amen.)*  
 *The work of Joseph.*  
-*Tone 8. Ode 1. Heirmos:*  
+*Tone 8. Ode 1. Irmos:*  
 Moses, tracing a cross with his rod straightly, cleaved the Red Sea for Israel that walked on foot; and striking it transversely, he brought it together again over the chariots of Pharaoh, drawing the invincible weapon. Therefore let us sing unto Christ our God, for He has been glorified.
 
 *Refrain: Glory, O Lord, to Thy precious Cross.*
@@ -88,7 +88,7 @@ When she beheld Thee nailed upon the Cross, Who beholdest all things, the Immacu
 
 === LEAF p964 ===
 *Another Canon, to the Most Holy Theotokos.*  
-*Tone 8. Ode 1. Heirmos:*  
+*Tone 8. Ode 1. Irmos:*  
 Having traversed the water as dry land, and escaped the evil of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God.
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -105,7 +105,7 @@ My soul, pierced by the arrow of the evil one, and wounded by his wiles and cunn
 *Troparion 4:*  
 O hope of the hopeless, restoration of the fallen, who didst give birth unto the divine Light: enlighten my soul that abides in darkness.
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 The rod is taken as an image of the mystery, for by budding it predetermines the priest; and for the formerly barren Church the Tree of the Cross has now blossomed forth, for strength and confirmation.
 
 *Troparion 1:*  
@@ -126,7 +126,7 @@ Apart from the customary laws...
 === LEAF p965 ===
 ...of men, I gave Thee birth, O Child," the Theotokos said weeping, "and how have the lawless lifted Thee up upon the Tree in the midst of lawless ones, Who alone hast laid down the law of life?"
 
-*Canon to the Theotokos. Ode 3. Heirmos:*  
+*Canon to the Theotokos. Ode 3. Irmos:*  
 O Lord, Maker of the vault of heaven and Builder of the Church: do Thou establish me in Thy love, O summit of desires, confirmation of the faithful, O only Lover of mankind.
 
 *Troparion 1:*  
@@ -141,7 +141,7 @@ Grant love of compunction and virtues, O All-Immaculate One, unto my soul submer
 *Troparion 4:*  
 Upon thee I place hope, O Mother of God, and quickly shall I be delivered from despair; for I know, yea, I know the wealth of thy tender-heartedness, knowing the strength of thy boldness.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.
 
 *Troparion 1:*  
@@ -165,7 +165,7 @@ Thou didst give birth unto a new Child, Who before...
 === LEAF p966 ===
 ...the ages is perfect, O all-immaculate Maiden, and Who perfects all things by the Cross and by goodness.
 
-*Canon to the Theotokos. Ode 4. Heirmos:*  
+*Canon to the Theotokos. Ode 4. Irmos:*  
 Thou art my strength, O Lord, Thou art my power; Thou art my God, Thou art my rejoicing, Who leaving not the bosom of the Father, didst visit our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind.
 
 *Troparion 1:*  
@@ -180,7 +180,7 @@ Unto thy protection I now flee, O Pure One: make haste to deliver me from the cr
 *Troparion 4:*  
 The enemy with sinful arrows hath wounded all my soul, and defiled my heart with pleasures, and turned me away from the right way. Therefore I cry aloud unto thee: Having converted me, heal me and save me.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 O thrice-blessed Tree, whereon Christ was crucified, the King and Lord: whereby he that deceived by a tree fell, being deceived by thee, when God was nailed in the flesh, Who grants peace unto our souls.
 
 *Troparion 1:*  
@@ -201,7 +201,7 @@ How wonderful art Thou in Thy saints, O Christ, who have loved Thee in faith! Fo
 *Theotokion:*  
 Them that were sick with sin thou didst heal, O Virgin, who didst give birth unto the Savior and Physician of all, Who was nailed upon the Tree of the Cross, O Pure One: and Who poured forth salvation unto our souls.
 
-*Canon to the Theotokos. Ode 5. Heirmos:*  
+*Canon to the Theotokos. Ode 5. Irmos:*  
 Why hast Thou cast me away from Thy face, O unwaning Light, and an alien darkness has covered me, the wretched one? But turn me back, and direct my ways unto the light of Thy commandments, I pray.
 
 *Troparion 1:*  
@@ -216,7 +216,7 @@ Revive me who am slain in manner of life and corrupted by transgressions, O thou
 *Troparion 4:*  
 From demonic malice and the wicked deeds of men deliver me, O Sovereign Lady, and quickly heal bodily and spiritual sickness, O thou who alone didst give birth unto the Physician of all flesh and sins, the Savior and Lord.
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 In the belly of the aquatic beast Jonah, having stretched forth his palms in the form of a cross, manifestly prefigured the saving Passion; wherefrom coming forth on the third day, he depicted the transcendent Resurrection of Christ God nailed in the flesh, Who by His three-day Resurrection enlightened the world.
 
 *Troparion 1:*  
@@ -237,7 +237,7 @@ The glorious suffering passion-bearers burned in disposition more than fire, whe
 *Theotokion:*  
 A sword pierced thy heart, O all-pure Maiden, beholding thy Son outstretched upon the Cross, enduring sufferings, and slaying the serpent, the ruler of darkness; therefore weeping maternally thou didst magnify Him.
 
-*Canon to the Theotokos. Ode 6. Heirmos:*  
+*Canon to the Theotokos. Ode 6. Irmos:*  
 Cleanse me, O Savior, for many are mine iniquities; and lead me up from the deep of evils, I pray; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation.
 
 *Troparion 1:*  
@@ -255,7 +255,7 @@ O thou who didst give birth unto the Savior and Deliverer and All-Compassionate 
 === LEAF p969 ===
 ...upon me, O Pure One, and save me, and deliver me from the evils that compass me about and mercilessly assault my weakness.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The senseless decree of the impious tyrant shook the people, breathing forth threat and God-abhorred blasphemy; yet the three children were not dismayed by beastly wrath nor by consuming fire, but when a dew-bearing wind blew counter to the fire, they sang: Blessed art Thou, O all-hymned God of our fathers and our God.
 
 *Troparion 1:*  
@@ -273,7 +273,7 @@ Ye stood at the judgment seat, O Martyrs, confessing Christ, Who for our sake re
 *Theotokion:*  
 "I am filled with grief beholding Thee, O Savior, suffering without righteousness; I am pierced in Thy ribs," the Theotokos, the only Sovereign Lady, cried aloud weeping and wailing; whom all we worthily call blessed, and piously cry: Blessed art Thou, O all-hymned God of our fathers.
 
-*Canon to the Theotokos. Ode 7. Heirmos:*  
+*Canon to the Theotokos. Ode 7. Irmos:*  
 The Hebrew children in the furnace boldly trampled upon the flame, and turned the fire into...
 
 === LEAF p970 ===
@@ -291,7 +291,7 @@ Unto thee I flee, O Mother-Virgin, wounded by soul-corrupting arrows: encompass 
 *Troparion 4:*  
 Deliver me, O Mother of the Savior, from the cruel captivity of subtle thoughts that grips me, and from sinful causes, that being ever saved I may glorify thee as is due.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Bless, ye children, equal in number to the Trinity, God the Father, the Creator; hymn the Word Who came down and turned the fire into dew; and supremely exalt unto all ages the all-holy Spirit, Who gives life unto all.
 
 *Troparion 1:*  

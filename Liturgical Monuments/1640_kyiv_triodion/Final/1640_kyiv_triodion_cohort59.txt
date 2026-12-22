@@ -1,7 +1,7 @@
 === LEAF p581 ===
 
-*Tone 1, Ode 8. Another Heirmos: "This chosen and holy day" (Се́й ᲂу҆́бѡ нарече́нный):*[^1547][^1548]
-*Ode 8. Another Heirmos:* Come, having cleansed ourselves by fasting, let us lovingly embrace the Cross of the Lord lying before us; for unto us it is a treasure of sanctification and power: therefore we sing its praise unto the ages!
+*Tone 1, Ode 8. Another Irmos: "This chosen and holy day" (Се́й ᲂу҆́бѡ нарече́нный):*[^1547][^1548]
+*Ode 8. Another Irmos:* Come, having cleansed ourselves by fasting, let us lovingly embrace the Cross of the Lord lying before us; for unto us it is a treasure of sanctification and power: therefore we sing its praise unto the ages!
 
 *Troparion:* This tripartite and great Cross,[^1549] small though it be to look upon, is wider than the heavens by its power, ever leading men up unto God; whereby we bless Christ unto the ages!
 
@@ -14,8 +14,8 @@
 
 *Katavasia:* Stretching out his hands in the form of a cross in the lions' den of old, the great among the Prophets, Daniel, was saved unharmed from their devouring,[^1551] blessing the God of all unto the ages!
 
-*Tone 4, Ode 9. Heirmos: "Let every earthborn mortal" (Вся́къ земноро́дный):*[^1552]
-*Ode 9. Heirmos:* With the spear Thou openest Thy side, pouring forth for me a fountain of forgiveness; and Thou wast nailed unto the Tree, by the Tree putting an end to the condemnation in the midst of the earth, O Lover of mankind: which Tree we now embrace through the mediation of the fast, singing the praise of Thy loving-kindness!
+*Tone 4, Ode 9. Irmos: "Let every earthborn mortal" (Вся́къ земноро́дный):*[^1552]
+*Ode 9. Irmos:* With the spear Thou openest Thy side, pouring forth for me a fountain of forgiveness; and Thou wast nailed unto the Tree, by the Tree putting an end to the condemnation in the midst of the earth, O Lover of mankind: which Tree we now embrace through the mediation of the fast, singing the praise of Thy loving-kindness!
 
 *Troparion:* Drop sweetness, ye mountains; and ye hills, drop rejoicing with love;[^1553] and ye trees of the plain, and ye cedars of Lebanon, dance with joy...
 
@@ -27,8 +27,8 @@
 
 *Theotokion:* By Thy nod Thou shakest the visible world, yet being crucified Thou hangest suspended, the Theotokos cried aloud with lamentation, desiring to destroy the passionate imaginings of the first-fashioned man, O Christ, and to heal his contrition by Thy goodness!
 
-*Tone 4, Ode 9. Another Heirmos: "Every tongue is at a loss" (Недоꙋмѣ́етъ вся́къ):*
-*Ode 9. Another Heirmos:* Elisha of old, drawing the iron axe-head out of the river by wood,[^1554] prefigured thee, O Cross, life-giving Tree, whereby Christ, having been nailed upon thee, drew the nations out of the depth of demonic idolatry: therefore, bowing down before thee, we glorify His dominion!
+*Tone 4, Ode 9. Another Irmos: "Every tongue is at a loss" (Недоꙋмѣ́етъ вся́къ):*
+*Ode 9. Another Irmos:* Elisha of old, drawing the iron axe-head out of the river by wood,[^1554] prefigured thee, O Cross, life-giving Tree, whereby Christ, having been nailed upon thee, drew the nations out of the depth of demonic idolatry: therefore, bowing down before thee, we glorify His dominion!
 
 *Troparion:* The rays of the sun were turned into darkness by Thy crucifixion, O Savior, and the radiance of the moon was taken away, and all the elements were changed with trembling: therefore I cry aloud unto Thee: having transformed my mind that was changed by the gloom of the passions, O Word, illumine and save me by Thy right hand!
 
@@ -40,8 +40,8 @@
 
 ...Whose likeness Thou didst bear for the sake of Thy tender mercy, O Christ: therefore we mortals sing Thy praise unto the ages![^1555]
 
-*Tone 1, Ode 8. Another Heirmos: "The one unoriginate King of glory" (Є҆ди́нагѡ безнача́лнагѡ):*[^1556]
-*Ode 8. Another Heirmos:* We honor Thy Cross-bearing Week as worthy of veneration; for bowing down before the Precious Tree within thee, we cry aloud: Sing, ye priests, and exalt [Him] above all unto all ages!
+*Tone 1, Ode 8. Another Irmos: "The one unoriginate King of glory" (Є҆ди́нагѡ безнача́лнагѡ):*[^1556]
+*Ode 8. Another Irmos:* We honor Thy Cross-bearing Week as worthy of veneration; for bowing down before the Precious Tree within thee, we cry aloud: Sing, ye priests, and exalt [Him] above all unto all ages!
 
 *Troparion:* Show forth Thy marvels, O King of the ages, that Thou hast vouchsafed us, Thy servants, to behold and to bow down before the Tree whereon Thou wast crucified: therefore with fear we sing to Thee unto the ages!
 
@@ -55,8 +55,8 @@
 
 *Katavasia:* The one unoriginate King of glory, Whom the heavenly hosts fear, and the angelic ranks tremble before: sing, ye priests, and exalt Him above all, ye people, unto the ages!
 
-*Tone 1, Ode 9. Heirmos: "Shine, shine" (Свѣти́ся свѣти́ся):*[^1558]
-*Ode 9. Heirmos:* Be radiant and shine, O Church of God, with the rays of the Cross, which Thou bearest lying before all the faithful for veneration; and do Thou flee from the all-wicked multitude that is filled with darkness!
+*Tone 1, Ode 9. Irmos: "Shine, shine" (Свѣти́ся свѣти́ся):*[^1558]
+*Ode 9. Irmos:* Be radiant and shine, O Church of God, with the rays of the Cross, which Thou bearest lying before all the faithful for veneration; and do Thou flee from the all-wicked multitude that is filled with darkness!
 
 === LEAF p584 ===
 
@@ -66,8 +66,8 @@
 
 *Theotokion:* Having received joy by the Archangel's voice,[^1560] do thou now consume the soul-corrupting grief of my heart, O pure one, and grant joy-creating weeping, that there I may find divine consolation!
 
-*Tone 4, Ode 9. Another Heirmos: "Thee, the pure Mother" (Тебѣ̀ чⷭ҇тꙋю Мт҃рь):*[^1561]
-*Ode 9. Another Heirmos:* Prefigured of old, thou didst sweeten the waters of Marah, O all-honorable Tree;[^1562] do thou sweeten for me the abstinence of the fast, O Cross of Christ, which art venerated today!
+*Tone 4, Ode 9. Another Irmos: "Thee, the pure Mother" (Тебѣ̀ чⷭ҇тꙋю Мт҃рь):*[^1561]
+*Ode 9. Another Irmos:* Prefigured of old, thou didst sweeten the waters of Marah, O all-honorable Tree;[^1562] do thou sweeten for me the abstinence of the fast, O Cross of Christ, which art venerated today!
 
 *Troparion:* As an unconquerable weapon of the kingdom, strength unto the army, confirmation unto the senate, O Cross of Christ: all we magnify Thee with hymns!
 

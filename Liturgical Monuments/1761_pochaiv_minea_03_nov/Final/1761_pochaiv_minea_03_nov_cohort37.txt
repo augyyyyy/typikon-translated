@@ -5,7 +5,7 @@ Unto those who celebrate thy memory with love in hymns, from the bountiful gift 
 *Theotokion:*
 We hymn thy great and awesome mystery; for having hidden Himself from the transcendent angelic ranks, He Who is ever-existent descended upon thee as dew upon the fleece, O all-hymned one, unto our salvation and renewal.
 
-*Another canon. Ode 4. Heirmos:*[^1202]
+*Another canon. Ode 4. Irmos:*[^1202]
 Foreseeing in the Spirit the incarnation of the Word, O Prophet Habakkuk, thou didst proclaim, crying out: When the years draw nigh, Thou shalt be known; when the time is come, Thou shalt be shown. Glory to Thy power, O Lord!
 
 *Troparia:*
@@ -23,7 +23,7 @@ Let us the faithful hymn the Trinity in Unity, in one Godhead: the Father, and t
 *Both now, Theotokion:*
 Having ineffably conceived in thy womb One of the Trinity, thou didst bear Him incorruptibly as Son; and the Trinity indeed received no addition whatsoever, and thou didst remain pure as thou wast before childbirth, intact, O Mother of God.
 
-*Ode 5, Tone 4. Heirmos:*[^1204]
+*Ode 5, Tone 4. Irmos:*[^1204]
 Give us Thy peace, O Son of God; for we know no other God besides Thee; we call upon Thy Name, for Thou art the God of the living and of the dead.
 
 *Troparion:*
@@ -39,7 +39,7 @@ O all-pure one,[^1205] as having given birth to the Savior and God, pray that fr
 
 Beseech Him Whom thou hast borne, O Virgin, beyond[^1206] comprehension, to save those who cry unto thee in faith: Rejoice, O all-immaculate Virgin; rejoice, O blessed one, protection of the world!
 
-*Another canon. Ode 5. Heirmos:*[^1207]
+*Another canon. Ode 5. Irmos:*[^1207]
 O Christ, Who didst illumine with the radiance of Thy coming, and didst enlighten the ends of the world by Thy Cross: enlighten with the light of the knowledge of God the hearts of those who orthodoxly hymn Thee.
 
 *Troparia:*
@@ -52,7 +52,7 @@ Having bent thee like a mighty arrow, O blessed one, the Lord released thee into
 *Theotokion:*
 The heavenly powers make merry, beholding thee; and the assemblies of men rejoice with them; for by thy childbirth they were united, O Virgin Theotokos, worthily glorifying thee.
 
-*Another canon. Ode 5. Heirmos:*[^1209]
+*Another canon. Ode 5. Irmos:*[^1209]
 Dawn upon our mind, O God, with the light of Thy commandments, and by the brightness of Thy grace; grant unto us Thy mercies, O Good One, for Thy commands are light and peace.
 
 *Troparia:*
@@ -74,7 +74,7 @@ The Father, and the Son, and the Spirit, God, the undivided Trinity, the three-h
 *Both now, Theotokion:*
 Thou didst give birth to the Light, not knowing how, O all-radiant candlestick bearing the Light of the Sun; and thou wast the new receptacle of the immaterial Light, pouring forth upon all the earth the rays of the knowledge of God.
 
-*Ode 6, Tone 4. Heirmos:*[^1212]
+*Ode 6, Tone 4. Irmos:*[^1212]
 Imitating the Prophet Jonah, I cry out: Deliver my life from corruption, O Good One, and save me, O Savior of the world, who cry: Glory to Thee!
 
 *Troparia:*
@@ -86,7 +86,7 @@ The tempest of thoughts, and the assault of passions, and the abyss of sins burd
 
 Christ hath ever done great things for Thee; Whom do thou ever beseech to magnify His rich mercies upon me, O thou who art full of divine grace.
 
-*Another canon. Ode 6. Heirmos:*[^1213]
+*Another canon. Ode 6. Irmos:*[^1213]
 The uttermost abyss hath surrounded us, there is none to deliver; we are accounted as sheep for the slaughter; save Thy people, O our God, for Thou art the strength of the weak and the restoration.
 
 *Troparia:*
@@ -102,7 +102,7 @@ Like a tranquil wave, moved by a gentle spirit, O blessed one, thou didst dry up
 === LEAF p364 ===
 The forebears of our race rejoice in thee, O all-pure Virgin, having through thee regained Eden, which by transgression they lost; for thou art pure both before childbirth and after childbirth.
 
-*Another canon. Ode 6. Heirmos:*[^1214]
+*Another canon. Ode 6. Irmos:*[^1214]
 Imitating the Prophet Jonah, I cry out: Deliver my life from corruption, O Good One, and save me, O Savior of the world, who cry: Glory to Thee!
 
 *Troparia:*
@@ -126,7 +126,7 @@ Let us praise the namesake of courage, the proclaimer of God and follower of the
 *Ikos:*
 Of old indeed David forbids[^1216] the sinner, such as me, to recount the blessings and ordinances of God; yet he teaches faith again, and with abundant tears proclaims: For today if ye shall hear His voice, harden not your hearts, as once Israel provoked Him. And he adds the rest in the Psalm: Sing unto the Lord, all the earth! Come, we have found the Desired One!
 
-*Ode 7, Tone 4. Heirmos:*[^1217]
+*Ode 7, Tone 4. Irmos:*[^1217]
 The fire touched not nor distressed Thy children in the furnace, O Savior; then the three, as with one mouth, hymned and blessed, saying: Blessed is the God of our fathers!
 
 === LEAF p365 ===
@@ -139,7 +139,7 @@ Slain as I am by carnal passions, O pure Lady, cleanse the cruel defilement of m
 
 Unto thee, O all-honorable, immaculate, and pure one, we thy servants ever fall down day and night, praying with compunction of heart that we may find deliverance from sins by thy prayers.
 
-*Another canon. Ode 7. Heirmos:*[^1218]
+*Another canon. Ode 7. Irmos:*[^1218]
 We the faithful contemplate thee as a noetic furnace, O Theotokos; for as the Supremely Exalted One saved the three children, so He wholly renewed the world in thy womb: the praised and supremely glorified God of the fathers.
 
 *Troparia:*
@@ -154,7 +154,7 @@ Being an earth-born man, O apostle, thou dost work supernatural wonders; for uni
 *Theotokion:*
 Jacob prophetically understood thee as a ladder, O Theotokos; for through thee the Most High appeared unto men on earth and lived as He was well pleased: praised and supremely glorified is the God of the fathers!
 
-*Another canon. Ode 7. Heirmos:*[^1219]
+*Another canon. Ode 7. Irmos:*[^1219]
 The fire touched not nor distressed Thy children in the furnace, O Savior; then the three, as with one mouth, hymned and blessed, saying: Blessed is the God of our fathers!
 
 === LEAF p366 ===
@@ -173,7 +173,7 @@ Let us the faithful hymn the Trinity, glorifying the unoriginate Father, and the
 *Both now, Theotokion:*
 As One of the Trinity we glorify Thee, O Christ; for having been incarnate of the Virgin without wedlock, Thou didst endure all things as a man, yet not departing from the Father's Nature, O Jesus, even though Thou wast united unto us.
 
-*Ode 8, Tone 4. Heirmos:*[^1221]
+*Ode 8, Tone 4. Irmos:*[^1221]
 Him of Whom the angels and all the hosts are in dread as Creator and Lord, hymn, ye priests; glorify, ye children; bless, ye people, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -185,7 +185,7 @@ Raise me up who lie in the depth of evils, and conquer the enemies that now war 
 
 Heal the passions of my heart, O all-pure one, who didst bear the Physician of all, and show me to be a partaker of the lot of the righteous, O Virgin, by imploring Christ.
 
-*Another canon. Ode 8. Heirmos:*[^1222]
+*Another canon. Ode 8. Irmos:*[^1222]
 From the furnace the children of Israel, as in a crucible, through the beauty of piety shone more purely than gold, saying: Bless all ye works of the Lord, hymn the Lord, and supremely exalt Him
 
 === LEAF p367 ===
@@ -203,7 +203,7 @@ Radiant like lightning, thou didst go forth into the light of the Gentiles, driv
 *Theotokion:*
 Rejoice, O throne of God's glory; rejoice, O wall of the faithful, through whom Christ shone forth as Light upon those who were in darkness, unto those who call thee blessed and cry: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages!
 
-*Another canon. Ode 8. Heirmos:*[^1223]
+*Another canon. Ode 8. Irmos:*[^1223]
 Him Who preserved the burning bush unconsumed on Sinai, and delivered the children from the midst of the burning flame, hymn, bless, and supremely exalt God unto all ages!
 
 *Troparia:*
@@ -226,7 +226,7 @@ Unity and the co-enthroned Trinity let us bless, not dividing Them, but uniting 
 *Both now, Theotokion:*
 Having conceived One Who is of the Trinity, thou didst bear Him incarnate of thee, Who renews the laws of nature by thy childbirth, O pure one; cease not ever to beseech Him as God for us, O Theotokos.
 
-*Ode 9, Tone 4. Heirmos:*[^1224]
+*Ode 9, Tone 4. Irmos:*[^1224]
 The light-bearing cloud, wherein the Master of all descended as rain from heaven upon the fleece, and was incarnate for our sake, becoming man, the Unoriginate: all we magnify as the pure Mother of our God.
 
 *Troparia:*
@@ -238,7 +238,7 @@ How awesome is the day of examination, O Maiden! How terrible the answer! How cr
 
 Having given birth to the Divine Light, enlighten me who am darkened by all kinds of assaults of the evil one and by all wickedness, and who have provoked God to wrath, O all-immaculate one, guiding me unto good deeds, as being the cause of all good things.
 
-*Another canon. Ode 9. Heirmos:*[^1225]
+*Another canon. Ode 9. Irmos:*[^1225]
 The unburnt bush showed forth an image of thy pure childbirth; and now we pray thee to extinguish the furnace of temptations that assault us, that we may unceasingly magnify thee, O Theotokos.
 
 *Troparia:*
@@ -255,7 +255,7 @@ Rejoice, O most excellent pair, who have now inherited citizenship in the heaven
 *Theotokion:*
 From the root of David the prophet and ancestor of God didst thou spring forth, O Virgin; but thou also didst truly glorify David, having given birth to the Lord of glory foretold by the prophets: Whom as we hymn, we worthily magnify.
 
-*Another canon. Ode 9. Heirmos:*[^1226]
+*Another canon. Ode 9. Irmos:*[^1226]
 The light-bearing cloud, wherein the Master of all descended as rain from heaven upon the fleece, and was incarnate for our sake, becoming man, the Unoriginate: all we magnify as the pure Mother of our God.
 
 *Troparia:*

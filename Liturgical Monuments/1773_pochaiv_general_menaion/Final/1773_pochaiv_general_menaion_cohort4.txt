@@ -71,7 +71,7 @@ O venerable fathers, into all the earth has gone out the proclamation of your ri
 
 *If thou celebratest with Polyeleos:*  
 *Canon of the Theotokos on 4, and of the saint on 8.*[^138]  
-*Ode 1, Tone 8. Heirmos:*[^139]  
+*Ode 1, Tone 8. Irmos:*[^139]  
 Let us sing unto the Lord, Who led His people through the Red Sea; for He alone has been gloriously glorified.
 
 *Troparion 1:*  
@@ -86,7 +86,7 @@ As ye stand with the angels before the inaccessible King, pray for those who cel
 *Theotokion:*  
 Having conceived the timeless and unoriginate Word of the Father, and having brought Him forth in the flesh beyond word, O all-pure one: pray fervently that we may be delivered from perils.
 
-*Ode 3, Tone 8. Heirmos:*[^140]  
+*Ode 3, Tone 8. Irmos:*[^140]  
 Thou Who didst establish the heavens in the beginning with understanding, and didst found the earth upon the waters: establish me, O Christ, upon the rock of Thy commandments; for there is none holy save Thee, O only Lover of mankind.
 
 *Troparion 1:*  
@@ -112,7 +112,7 @@ Whithersoever one is saved, thither he rightly flees: and what other such refuge
 *Cross-Theotokion:*[^141]  
 Having acquired the Cross of thy Son as a rod of power, O Mother of God: thereby we cast down the insolence of enemies, ceaselessly magnifying thee with love.
 
-*Ode 4, Tone 8. Heirmos:*[^142]  
+*Ode 4, Tone 8. Irmos:*[^142]  
 I have heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and I glorified Thy divinity.
 
 *Troparion 1:*  
@@ -127,7 +127,7 @@ Your sacred memory, O faithful, as guides and nurturers, venerable hierarchs of 
 *Theotokion:*  
 Unwedded bride, and all-pure Mother of Christ God who knewest not wedlock: unceasingly entreat Him to save the souls of those who hymn thee.
 
-*Ode 5, Tone 8. Heirmos:*[^143]  
+*Ode 5, Tone 8. Irmos:*[^143]  
 Rising early, we cry unto Thee: O Lord, save us; for Thou art our God, besides Thee we know none other.
 
 *Troparion 1:*  
@@ -142,7 +142,7 @@ Having emulated Elijah the zealot, and Moses the beholder of God, O God-beholdin
 *Theotokion:*  
 As the Queen that gave birth unto the King of all, come, all ye faithful, with one accord let us honor the blessed one with the angel.
 
-*Ode 6, Tone 8. Heirmos:*[^144]  
+*Ode 6, Tone 8. Irmos:*[^144]  
 Grant me a robe of light, O Thou Who deckest Thyself with light as with a garment, O most merciful Christ our God.
 
 *Troparion 1:*  
@@ -167,7 +167,7 @@ As teachers of virtues and adornment of hierarchs, the Church singing your prais
 *Ikos:*  
 Rivers of piety were ye shown forth, watering all the earth with the streams of your teachings, as divine hierarchs, and washing away defilements with torrents of wonders, and having worthily inherited the stream of delight. Therefore, having come together piously, we honor you with songs today, and faithfully cry unto you: Entreat Christ God unceasingly for us all, as ye are unconquerable.
 
-*Ode 7, Tone 8. Heirmos:*[^147]  
+*Ode 7, Tone 8. Irmos:*[^147]  
 Thou Who didst establish the earth in the beginning, and didst found the heavens by the Word: Blessed art Thou unto the ages, O Lord God of our fathers!
 
 *Troparion 1:*  
@@ -182,7 +182,7 @@ Having labored by temperance and vigilance and true faith, O hierarchs: remember
 *Theotokion:*  
 He that was born for our sake of the Virgin, and delivered the world from the enemy: Blessed is the God of our fathers!
 
-*Ode 8, Tone 8. Heirmos:*[^148]  
+*Ode 8, Tone 8. Irmos:*[^148]  
 Him Who was glorified on the holy mountain, and by fire in the bush revealed unto Moses the mystery of the Ever-Virgin: praise the Lord, and exalt Him unto all ages!
 
 *Troparion 1:*  
@@ -197,7 +197,7 @@ As ye were anointed with myrrh, O hierarchs of God, which is piety in word and d
 *Theotokion:*  
 Him Who dwelt in the womb of the holy Virgin, and therein terribly beyond word renewed the ancient Adam: praise the Lord, and exalt Him unto all ages!
 
-*Ode 9, Tone 8. Heirmos:*[^149]  
+*Ode 9, Tone 8. Irmos:*[^149]  
 The childbearing of the Ever-Virgin revealed on the mountain to the lawgiver in fire and the bush, for the salvation of us the faithful, with unceasing hymns we magnify.
 
 *Troparion 1:*  
@@ -343,7 +343,7 @@ O venerable father, into all the earth has gone out the proclamation of thy righ
 
 *If thou celebratest with Polyeleos:*  
 *Canon of the Theotokos on 4, and of the saint on 8.*[^170]  
-*Ode 1, Tone 8. Heirmos:*[^171]  
+*Ode 1, Tone 8. Irmos:*[^171]  
 Traversing the water as on dry land, and fleeing the Egyptian evil, the Israelite cried aloud: Unto our Deliverer and God let us sing!
 
 *Troparion 1:*  
@@ -365,7 +365,7 @@ Thou hadst a good conscience, and the eye of the heart looking unto God: therefo
 *Theotokion:*  
 Assuage the passions of my flesh and the improper motions of my mind, I pray thee, O all-pure Virgin, and set me right who have strayed in mind.
 
-*Ode 3, Tone 8. Heirmos:*[^172]  
+*Ode 3, Tone 8. Irmos:*[^172]  
 Thou art the confirmation of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.
 
 *Troparion 1:*  
@@ -393,7 +393,7 @@ An invincible wall art thou unto us Christians, O Virgin Mother of God: for flee
 *Cross-Theotokion:*[^174]  
 O all-immaculate Virgin Mother of Christ God, a sword pierced through thy most holy soul when thou didst behold Thy Son and God voluntarily crucified: Whom, O all-blessed one, cease not to entreat to grant us remission of transgressions.
 
-*Ode 4, Tone 8. Heirmos:*[^175]  
+*Ode 4, Tone 8. Irmos:*[^175]  
 I have heard, O Lord, the mystery of Thy dispensation; I understood Thy works, and I glorified Thy divinity.
 
 *Troparion 1:*  
@@ -408,7 +408,7 @@ With most fair blossoming thou didst blossom, O father, in the house of God, ado
 *Theotokion:*  
 O spiritual field, as an ear of corn from the furrow thou didst bring forth Him Who nourishes all creation, the God of all, O Ever-Virgin.
 
-*Ode 5, Tone 8. Heirmos:*[^176]  
+*Ode 5, Tone 8. Irmos:*[^176]  
 Rising early, we cry unto Thee: O Lord, save us; for Thou art our God, besides Thee we know none other.
 
 === LEAF p39 ===
@@ -425,7 +425,7 @@ Having braced thy body by temperance and purity, thou didst attain, O father, un
 *Theotokion:*  
 Heal the darkening of my diseased mind, O all-immaculate Sovereign Lady, who didst give birth unto Christ the Physician.
 
-*Ode 6, Tone 8. Heirmos:*[^177]  
+*Ode 6, Tone 8. Irmos:*[^177]  
 I will pour out my prayer unto the Lord, and unto Him will I declare my griefs; for my soul is full of evils, and my life has drawn near unto hades, and like Jonah I pray: Lead me up from corruption, O God!
 
 *Troparion 1:*  
@@ -448,7 +448,7 @@ Having armed thyself divinely with spiritual purity, and having firmly placed un
 *Ikos:*  
 Having loved the divine commandments of Christ, O venerable one, and having hated the enjoyment of this world, thou didst come fervently unto Him, and wast a lamp enlightening the ends of the earth with spiritual radiance. Therefore falling down I pray thee: Illumine my spiritual eyes, to hymn thy struggles, fasting and vigilance, tears, afflictions, and exhaustion of body, for the sake of the blessed future life, which thou now enjoyest: pray unceasingly for us all.
 
-*Ode 7, Tone 8. Heirmos:*[^180]  
+*Ode 7, Tone 8. Irmos:*[^180]  
 The youths coming from Judea in Babylon of old trampled the flame of the furnace by faith in the Trinity, singing: Blessed art Thou, O God of our fathers!
 
 *Troparion 1:*  
@@ -463,7 +463,7 @@ Having enlightened thy heart, thou wast the leader of a sacred assembly, O fathe
 *Theotokion:*  
 Having given birth unto a young Child, the Word Who is before all ages, thou didst renew us who were grown old by sin, O Virgin, and didst strengthen us to sing: Blessed art Thou, O God of our fathers!
 
-*Ode 8, Tone 8. Heirmos:*[^181]  
+*Ode 8, Tone 8. Irmos:*[^181]  
 The God-inspired youths in the furnace, trampling the flame with fire, sang: Bless the Lord, all ye works of the Lord!
 
 === LEAF p40 ===
@@ -480,7 +480,7 @@ When grace took up its abode in thy soul, O father, the unclean spirits that cra
 *Theotokion:*  
 Thou art an inexhaustible water, O Virgin, from which we all drink and are filled with grace, being sanctified in soul and body.
 
-*Ode 9, Tone 8. Heirmos:*[^182]  
+*Ode 9, Tone 8. Irmos:*[^182]  
 Every ear was terrified at the ineffable condescension of God: that the Most High voluntarily descended even unto the flesh, becoming man from a virgin womb: therefore, O faithful, we magnify the all-pure Mother of God.
 
 *Troparion 1:*  

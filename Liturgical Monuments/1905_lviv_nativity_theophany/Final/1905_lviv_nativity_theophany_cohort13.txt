@@ -135,7 +135,7 @@ of His Son into your hearts, crying: Abba, Father! Therefore thou art no longer 
 -joiced with exceedingly great joy. And having entered the house, they saw the young Child with Mary His Mother, and falling down, they worshiped Him; and opening their treasures, they presented unto Him gifts: gold, frankincense, and myrrh. And being warned in a dream not to return to Herod, they departed into their own country by another way.
 *Instead of "It is truly right," we sing:*[^214]
 *Refrain:* Magnify, O my soul, Christ the King born in the cave.
-*And the Heirmos:*
+*And the Irmos:*
 A strange and most glorious mystery do I behold: the cave is heaven, the Virgin the cherubic throne, the manger the receptacle in which lay the uncontainable Christ God, Whom praising we magnify.
 *Communion Hymn:*[^215]
 The Lord has sent redemption unto His people. Alleluia (thrice).

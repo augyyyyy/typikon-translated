@@ -1391,8 +1391,8 @@ O Heavenly King, strengthen our faithful sovereigns; confirm the faith; subdue t
 [^250]: Fol. 6r corresponds to physical leaf p27, where Psalm 50 is printed in full.
 [^251]: Church Slavonic 'до вѣ́ка' reflects Greek 'εἰς τὸν αἰῶνα' (Luke 1:55).
 [^252]: Fol. 22r corresponds to physical leaf p43, where the hymn 'More honorable than the Cherubim' is printed in full.
-[^253]: The Psalter verses of the Praises (Lauds / Chvalitny) begin here with Psalm 148.
-[^254]: The printed heading mistakenly numbers this psalm as 'рм҃д' (Psalm 144) instead of 'рм҃ѳ' (Psalm 149), the second psalm of the Praises (Lauds / Chvalitny).
+[^253]: The Psalter verses of the Praises (Praises / Chvalitny) begin here with Psalm 148.
+[^254]: The printed heading mistakenly numbers this psalm as 'рм҃д' (Psalm 144) instead of 'рм҃ѳ' (Psalm 149), the second psalm of the Praises (Praises / Chvalitny).
 [^255]: The rubric distinguishes the festal singing of the Great Doxology from the Lenten/daily recitation of the Doxology preceded by the doxological acclamation 'To Thee glory is due...' and accompanied by 3 prostrations (metanias).
 [^256]: Church Slavonic 'бразꙋми́ на' is an abbreviated scribal form for 'вразуми нас' ('make us understand'), reflecting the Greek 'συνέτισόν με' (Ps. 118:27).
 [^257]: The rubric provides the branching sequence for Lenten Matins versus non-fasting Matins: on ordinary days, the dismissal is followed directly by the First Hour, whereas on Lenten days, the special Lenten troparion ('In the temple standing...') and the Prayer of St. Ephrem with prostrations are performed before the First Hour.

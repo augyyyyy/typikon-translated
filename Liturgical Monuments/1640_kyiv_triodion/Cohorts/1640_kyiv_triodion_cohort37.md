@@ -155,7 +155,7 @@ Come, let us cleanse ourselves in almsgiving and compassions toward the poor, no
 
 *At Compline, we sing the Canon of the Holy Prophets.*  
 *Its Acrostic: "Let the choir of the Prophets clap their hands with flowing bounty."*  
-*By Theophanes. Tone 5. Ode 1. Heirmos:* The horse and his rider [He hath cast into the sea]...[^1045]
+*By Theophanes. Tone 5. Ode 1. Irmos:* The horse and his rider [He hath cast into the sea]...[^1045]
 
 *Troparion:* Beseech Christ the Author [of all] to grant me the grace of the Divine Spirit as I sing your precious memory, and remission of transgressions, as ye are Prophets of Divine grace.[^1046]
 
@@ -172,7 +172,7 @@ Come, let us cleanse ourselves in almsgiving and compassions toward the poor, no
 
 *Theotokion:* As God-proclaiming trumpets, the Prophets proclaim Thee to be the Mother of God, O all-spotless one, who at the end of the ages hast given birth, having been taught from on high Thy mysteries, O Theotokos.[^1050]
 
-*Ode 3. Heirmos:* Thou Who didst establish the heavens in the beginning [by Thy wisdom]...[^1051]
+*Ode 3. Irmos:* Thou Who didst establish the heavens in the beginning [by Thy wisdom]...[^1051]
 
 *Troparion:* As spiritual harps struck by the plectrum, all the Prophets, proclaiming to all the voice of the knowledge of Thee, O Christ God, sang in a God-pleasing manner, richly receiving radiance from on high.[^1052]
 
@@ -186,7 +186,7 @@ Come, let us cleanse ourselves in almsgiving and compassions toward the poor, no
 
 *Theotokion:* The mystery commanded of old, O Virgin, and foreknown before the ages by God Who knows all things, was manifested at the end of time, having received its fulfillment in Thy womb, O all-immaculate one.[^1055]
 
-*Ode 4. Heirmos:* Thy Divine understanding [perceiving, O Christ]...[^1056]
+*Ode 4. Irmos:* Thy Divine understanding [perceiving, O Christ]...[^1056]
 
 *Troparion:* Speaking by the Spirit, ye appeared as true and unbeguiling luminaries, O most wise Prophets, enlightening all the nations with the radiance of your life.[^1057]
 
@@ -201,7 +201,7 @@ Come, let us cleanse ourselves in almsgiving and compassions toward the poor, no
 
 *Theotokion:* Beholding God incarnate, having stood upon the Divine watch, O all-glorious ones, ye were accounted worthy to see Him coming from the overshadowing mountain.[^1060]
 
-*Ode 5. Heirmos:* Thou Who clothest Thyself with light [as with a garment]...[^1061]
+*Ode 5. Irmos:* Thou Who clothest Thyself with light [as with a garment]...[^1061]
 
 *Troparion:* Thy spirit rose early at dawn unto Him Who sits upon the exalted Throne, O most wise Isaiah, and thou didst sing with the choirs on high.[^1062]
 
@@ -215,7 +215,7 @@ Come, let us cleanse ourselves in almsgiving and compassions toward the poor, no
 
 *Theotokion:* God, as alone wise, revealed unto you, O true Prophets, His most wise mind and ancient counsel concerning His birth from the Virgin.[^1065]
 
-*Ode 6. Heirmos:* Surging [with the tempest of life's billows]...[^1066]
+*Ode 6. Irmos:* Surging [with the tempest of life's billows]...[^1066]
 
 *Troparion:* Having acquired a godly life and the true word of piety, ye became most true preachers of the Divine incarnation, O holy ones.[^1067]
 
@@ -234,7 +234,7 @@ Come, let us cleanse ourselves in almsgiving and compassions toward the poor, no
 
 *Sessional Hymn, Tone 2. Automelon:* Today the prophetic choir, together with Moses and Aaron, rejoices with gladness, because the Cross, which brings the fulfillment of prophecy, shines forth, whereby Thou hast saved us: by their prayers, O Christ God, save our souls.[^1071]
 
-*Ode 7. Heirmos:* Exalted by the Fathers [and God, blessed art Thou]...[^1072]
+*Ode 7. Irmos:* Exalted by the Fathers [and God, blessed art Thou]...[^1072]
 
 *Troparion:* The unsearchable power of the Lord's command curbed the lions in the pit, while the Prophet cried: Blessed art Thou, O God![^1073]
 
@@ -248,7 +248,7 @@ Come, let us cleanse ourselves in almsgiving and compassions toward the poor, no
 
 *Theotokion:* Thou hast transcended the laws of nature, O Sovereign Lady, having given birth unto the Lord Who rules over the Law, unto Whom we all sing: Blessed art Thou, O God![^1076]
 
-*Ode 8. Heirmos:* Unto Thee, the Creator of all...[^1077]
+*Ode 8. Irmos:* Unto Thee, the Creator of all...[^1077]
 
 *Troparion:* Dwelling within the delights of paradise, O God-bearing Prophets, having formed a choir, beseech Christ that all who praise you with faith may be delivered from tribulations.[^1078]
 

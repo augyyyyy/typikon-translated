@@ -45,7 +45,7 @@ When she beheld Thee nailed upon the Cross, O Lord, the Ewe-lamb and Thy Mother 
 *Rule concerning the Refectory (see fol. 241).*[^750]
 
 *On the same Thursday of the First Week of the Fast, Canon at Compline, Tone 6:*[^751]
-*Ode 1. Heirmos: A helper and a protector [became my salvation: He is my God, and I will glorify Him; the God of my father, and I will exalt Him; for gloriously has He been glorified!] (Exod. 15:1–2)*[^752]
+*Ode 1. Irmos: A helper and a protector [became my salvation: He is my God, and I will glorify Him; the God of my father, and I will exalt Him; for gloriously has He been glorified!] (Exod. 15:1–2)*[^752]
 
 *Troparion 1:* O Lamb of God, Who takest away the sins of all: take from me the heavy burden of sin, and as Thou art compassionate, grant me tears of compunction! (John 1:29)
 
@@ -69,7 +69,7 @@ When she beheld Thee nailed upon the Cross, O Lord, the Ewe-lamb and Thy Mother 
 *Both now... Theotokion:*
 *Theotokion:* O Theotokos, hope and protectress of all who hymn thee: take from me the heavy burden of sin, and as Lady, accept me who repent!
 
-*Ode 2. Heirmos: See, see that I am God, [Who rained manna, and poured forth water from the rock of old in the wilderness for My people, by My right hand alone and by My strength!] (Deut. 32:39; Exod. 16:4; 17:6)*[^753]
+*Ode 2. Irmos: See, see that I am God, [Who rained manna, and poured forth water from the rock of old in the wilderness for My people, by My right hand alone and by My strength!] (Deut. 32:39; Exod. 16:4; 17:6)*[^753]
 
 *Troparion 1:* "I have slain a man unto my wounding, and a young man unto my hurt," Lamech cried aloud, lamenting! Yet thou tremblest not, O my soul, having defiled the flesh and polluted the mind! (Gen. 4:23)
 
@@ -83,7 +83,7 @@ When she beheld Thee nailed upon the Cross, O Lord, the Ewe-lamb and Thy Mother 
 
 *Troparion 5:* The Lord rained fire from the Lord of old upon lawlessness that provoked His wrath, and burned up the Sodomites! But thou, O my soul, hast kindled the fire of Gehenna, wherein thou art about to be burned! (Gen. 19:24)
 
-*Another Heirmos:*[^754]
+*Another Irmos:*[^754]
 Understand and see that I am God, examining hearts, testing thoughts, reproving deeds, consuming sins, and judging the orphan, the humble, and the poor! (Deut. 32:39; Jer. 17:10; Ps. 81:3 [LXX])
 
 *Glory... Trinity Hymn:*
@@ -92,7 +92,7 @@ Understand and see that I am God, examining hearts, testing thoughts, reproving 
 *Both now... Theotokion:*
 *Theotokion:* O pure Lady, Mother of God, hope of those who flee unto thee, and haven in the storm: entreat the merciful Creator and Thy Son to have mercy on me also through thy prayers!
 
-*Ode 3. Heirmos: Establish, O Lord, upon the rock [of Thy commandments my wavering heart, for Thou alone art holy and the Lord!] (1 Kings [1 Sam.] 2:2)*[^755]
+*Ode 3. Irmos: Establish, O Lord, upon the rock [of Thy commandments my wavering heart, for Thou alone art holy and the Lord!] (1 Kings [1 Sam.] 2:2)*[^755]
 
 *Troparion 1:* Of old, O my soul, thou hast likened thyself unto Hagar the Egyptian, having enslaved thyself by thy choice, and given birth unto a new Ishmael: arrogance! (Gen. 16:1–16)
 
@@ -114,7 +114,7 @@ Understand and see that I am God, examining hearts, testing thoughts, reproving 
 *Both now... Theotokion:*
 *Theotokion:* The timeless Son from the Father thou hast in time borne without knowing man, O Theotokos: a strange marvel, remaining a Virgin while nursing!
 
-*Ode 4. Heirmos: The Prophet heard [of Thy coming, O Lord, and was afraid: that Thou wast about to be born of a Virgin and appear unto men, and he said: "I have heard Thy report, and was afraid; glory to Thy power, O Lord!"] (Hab. 3:1–2)*[^757]
+*Ode 4. Irmos: The Prophet heard [of Thy coming, O Lord, and was afraid: that Thou wast about to be born of a Virgin and appear unto men, and he said: "I have heard Thy report, and was afraid; glory to Thy power, O Lord!"] (Hab. 3:1–2)*[^757]
 
 *Troparion 1:* The time of my life is short and filled with sicknesses and wickedness; but accept me in repentance and summon me unto understanding, lest I become the possession and food of the stranger: O Savior, do Thou Thyself have compassion on me!
 
@@ -136,7 +136,7 @@ Understand and see that I am God, examining hearts, testing thoughts, reproving 
 *Both now... Theotokion:*
 *Theotokion:* Thou both givest birth and remainest a virgin, and abidest in both by nature a virgin! He Who was born renews the laws of nature, and the womb gives birth without labor: where God wills, the order of nature is overcome, for He does whatsoever He wills!
 
-*Ode 5. Heirmos: Rising early from the night [I seek Thee, O Lover of mankind: enlighten me, I pray Thee, and guide me in Thy commandments, and teach me, O Savior, to do Thy will!] (Isa. 26:9)*[^758]
+*Ode 5. Irmos: Rising early from the night [I seek Thee, O Lover of mankind: enlighten me, I pray Thee, and guide me in Thy commandments, and teach me, O Savior, to do Thy will!] (Isa. 26:9)*[^758]
 
 *Troparion 1:* Imitating the woman bowed down to the earth, approach, O my soul, and fall at the feet of Jesus, that He may straighten thee, and thou mayest walk uprightly in the paths of the Lord! (Luke 13:11–13)
 
@@ -150,7 +150,7 @@ Understand and see that I am God, examining hearts, testing thoughts, reproving 
 *Both now... Theotokion:*
 *Theotokion:* From thee God Who created the ages was clothed in my clay, O incorrupt, unwedded Mother and Virgin, and united human nature unto Himself! (Heb. 1:2)
 
-*Ode 6. Heirmos: I cried with my whole heart [unto the merciful God, and He heard me from the lowest Hades, and brought up my life from corruption!] (Jonah 2:3–7)*[^759]
+*Ode 6. Irmos: I cried with my whole heart [unto the merciful God, and He heard me from the lowest Hades, and brought up my life from corruption!] (Jonah 2:3–7)*[^759]
 
 *Troparion 1:* "Take what is thine," may I not hear, O Lord, dismissed...
 
@@ -169,7 +169,7 @@ Understand and see that I am God, examining hearts, testing thoughts, reproving 
 *Sessional Hymn, Tone 6, Podoben: "Hope of the hopeless" (Оу҆пова́нїе):*[^761]
 The terrible day of Thy coming and Thine inexorable judgment seat I fear, O Christ, and shudder and tremble, as one who has a multitude of sins! But before the end, as merciful God, turn and save me, through the entreaties of her who bare Thee, O compassionate Savior, Who alone art the Lover of mankind!
 
-*Ode 7. Heirmos: We have sinned, [transgressed, and dealt unrighteously before Thee; neither have we kept nor done as Thou hast commanded us; but deliver us not up utterly, O God of our fathers!] (Dan. 9:5; Song of Three Youths 1:6–7)*[^762]
+*Ode 7. Irmos: We have sinned, [transgressed, and dealt unrighteously before Thee; neither have we kept nor done as Thou hast commanded us; but deliver us not up utterly, O God of our fathers!] (Dan. 9:5; Song of Three Youths 1:6–7)*[^762]
 
 *Troparion 1:* My days have vanished like a dream of one awaking; therefore like Hezekiah I shed tears upon my bed, that years may be added unto my life! But what Isaiah shall stand before thee, O my soul, if not the God of all? (Ps. 72:20 [LXX]; 4 Kings [2 Kings] 20:1–6; Isa. 38:1–8)[^763]
 
@@ -187,7 +187,7 @@ The terrible day of Thy coming and Thine inexorable judgment seat I fear, O Chri
 *Both now... Theotokion:*
 *Theotokion:* We hymn thee, we bless thee, we worship thee, O Mother of God: for from the undivided Trinity thou didst bring forth the one Son and God, and thou thyself hast opened heavenly things unto us who dwell upon earth!
 
-*Ode 8. Heirmos: Him Whom the heavenly hosts glorify, [and before Whom the Cherubim and Seraphim tremble: all that have breath and creation, hymn, bless, and exalt Him above all unto all ages!] (Dan. 3:57–88)*[^765]
+*Ode 8. Irmos: Him Whom the heavenly hosts glorify, [and before Whom the Cherubim and Seraphim tremble: all that have breath and creation, hymn, bless, and exalt Him above all unto all ages!] (Dan. 3:57–88)*[^765]
 
 *Troparion 1:* Pouring out an alabaster flask of tears upon Thy head like myrrh, O Savior, I cry unto Thee as the harlot seeking mercy: I offer supplication and seek to receive remission! (Matt. 26:7; Luke 7:37–38)
 

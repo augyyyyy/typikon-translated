@@ -7,7 +7,7 @@ All the earth, seeing most glorious things, both strange and marvelous: how the 
 
 Having appeared as the animate temple and palace and heaven, O Bride of God the King, thou art led today into the temple of the Law, being preserved there, O all-pure one.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 Having heard, O Prophet Habakkuk, foreseeing the incarnation of the Word, thou didst proclaim, crying: When the years draw near, Thou shalt be known; when the time is come, Thou shalt be shown forth. Glory to Thy power, O Lord![^923]
 
 *Troparia:*
@@ -37,7 +37,7 @@ Pray unceasingly, O most holy, pure one, unto Him Whom thou didst bear in the fl
 *Katavasia:*
 Rod from the stem of Jesse, and blossom from it, O Christ, Thou hast budded forth from the Virgin; from the mountain praised and densely shadowed, Thou hast come, incarnate from the unwedded, O immaterial God: Glory to Thy power, O Lord![^926]
 
-*Ode 5, [First Canon]. Heirmos:*
+*Ode 5, [First Canon]. Irmos:*
 All creation was amazed at thy precious entry; for thou, O Virgin who hast not known wedlock, didst enter within into the temple of God as a most pure temple, granting peace unto all who praise thee.
 
 *Troparia:*
@@ -49,7 +49,7 @@ Beyond mind are the marvels of thy wonders, O all-pure one! Strange is thy birth
 
 Being a radiant lampstand, O Bride of God, today thou hast shone forth in the house of the Lord, and dost illumine us with the precious gifts of thy wonders, O all-praised Theotokos.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 Shine forth upon us Thy radiant, ever-existing Light, as we rise early unto the judgments of Thy commandments, O Master, Lover of mankind, Christ our God.[^927]
 
 *Troparia:*
@@ -77,7 +77,7 @@ We have acquired thy prayer, O Mother of God, as a fair-weather haven and an inv
 *Katavasia:*
 God, being the God of peace and Father of mercies, hast sent unto us the Angel of Thy Great Counsel, Who gives peace; therefore, guided unto the light of the knowledge of God, rising early from the night, we give glory to Thee, O Lover of mankind.[^928]
 
-*Ode 6, [First Canon]. Heirmos:*
+*Ode 6, [First Canon]. Irmos:*
 Celebrating this divine and all-honorable feast of the Mother of God, come, ye godly-minded, let us clap our hands and glorify God Who was born of her.
 
 *Troparia:*
@@ -89,7 +89,7 @@ As thou art the house of grace, in which the treasures of God's unutterable disp
 
 Receiving thee as a royal diadem, O Bride of God, the temple was illumined, and gave way to better things, seeing upon thee the fulfillment of the things foretold.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 Imitating the Prophet Jonah, I cry: Deliver my life from corruption, O Good One, and save me, O Savior of the world, who cry: Glory to Thee![^929]
 
 *Troparia:*
@@ -124,7 +124,7 @@ The most pure temple of the Savior, the most precious bridal chamber and Virgin,
 *Ikos:*
 Beholding the grace of the unutterable and divine mysteries of God manifested and plainly fulfilled in the Virgin, I rejoice; and I am at a loss to comprehend the strange and unutterable manner: How has the chosen pure maiden alone appeared above all creation visible and intelligible? Therefore, wishing to praise her, I am greatly amazed in mind and word; yet daring, I proclaim and magnify: This is the heavenly tabernacle![^932]
 
-*Ode 7, [First Canon]. Heirmos:*
+*Ode 7, [First Canon]. Irmos:*
 The godly-minded served not the creature rather than the Creator; but courageously trampling down the threat of fire, they rejoiced, singing: Blessed art Thou, O all-hymned Lord and God of our fathers![^933]
 
 *Troparia:*
@@ -139,7 +139,7 @@ The Scripture has passed away, and the Law has failed like a shadow, and the ray
 
 Heaven and earth and the nether regions bowed down unto thy Child, O all-pure one, as unto the Creator and God; and every tongue of earthly beings confesses that the Lord has appeared, the Savior of our souls.
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 The furnace, O Savior, was bedewed, and the youths dancing rejoiced, singing: Blessed art Thou, O God of our fathers![^934]
 
 *Troparia:*
@@ -164,7 +164,7 @@ Pray unto Him Whom thou didst bear, the Lord, as He is tender-hearted by nature,
 *Katavasia:*
 The Children raised together in piety, disdaining the ungodly decree, feared not the threat of fire, but standing in the midst of the flame, they sang: Blessed art Thou, O God of our fathers![^936]
 
-*Ode 8, [First Canon]. Heirmos:*
+*Ode 8, [First Canon]. Irmos:*
 Give ear, O maiden, pure Virgin: let Gabriel tell the ancient and true counsel of the Most High; be thou ready for the reception of God, for through thee the Uncontained has dwelt among men; therefore rejoicing I cry: Bless...[^937]
 
 === LEAF p246 ===
@@ -182,7 +182,7 @@ Anna said to him: Knowing what thou sayest, thou hast understood it; for by the 
 
 The priest cried aloud: A light-bearing lamp has been kindled for us, shining with greatest joy in the temple! Let prophetic souls rejoice with me, seeing most glorious things accomplished in the house of God, and let them cry unceasingly: Bless the Lord, all ye works of the Lord!
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 Him of Whom the angels and all the hosts are afraid, as Creator and Lord, praise, ye priests, glorify, ye youths, bless, ye peoples, and exalt Him supreme unto all ages![^938]
 
 *Troparia:*
@@ -216,12 +216,12 @@ The furnace moist with dew prefigured the image of a marvel beyond nature; for i
 *Refrain:*
 The angels, beholding the entrance of the Most Pure One, were amazed: how the Virgin has entered into the Holy of Holies!
 
-*And after this, the Heirmos:*
+*And after this, the Irmos:*
 *As to an animate ark of God:*
-*Then the second choir sings the same refrain of the feast, and the Heirmos.*
+*Then the second choir sings the same refrain of the feast, and the Irmos.*
 *And at each troparion they sing the refrains of the feast, alternating between both choirs.*
 
-*Ode 9, [First Canon]. Heirmos:*
+*Ode 9, [First Canon]. Irmos:*
 Let no hand of the profane touch the animate ark of God; but let the lips of the faithful, singing unceasingly the voice of the angel unto the Theotokos, cry aloud with joy: Truly thou art higher than all, O pure Virgin! *Twice.*
 
 *Refrain:*
@@ -267,12 +267,12 @@ Thou grantest the tranquility of thy gifts, O Mother of God, unto my soul: pouri
 *Refrain:*
 Magnify, O my soul, her who was led into the temple of the Lord, and blessed by the hands of the priests!
 
-*And after this, the Heirmos:*
+*And after this, the Irmos:*
 *The cloud bearing light:*
-*And the second choir sings the same refrain of the feast, and the Heirmos.*
+*And the second choir sings the same refrain of the feast, and the Irmos.*
 *And at the troparia we sing the same refrain of the feast.*
 
-*Another [Canon], Heirmos:*
+*Another [Canon], Irmos:*
 The cloud bearing light, in which the Master of all came down from heaven as rain upon the fleece,[^943] and was incarnate for our sake, becoming Man, the Unoriginate: all of us magnify as the pure Mother of our God! *Twice.*
 
 *Refrains:*
@@ -309,7 +309,7 @@ Unto those who faithfully flee beneath thy tender-heartedness and piously worshi
 *Refrain:*
 The angels, beholding the entrance of the Most Pure One...
 
-*And after this, the Heirmos:*
+*And after this, the Irmos:*
 A strange and most glorious mystery do I behold: heaven is the cave; the cherubic throne...[^944]
 
 === LEAF p250 ===

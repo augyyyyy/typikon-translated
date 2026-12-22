@@ -1,6 +1,6 @@
 === LEAF p271 ===
 ...Him Who was begotten ineffably of the unoriginate Father: therefore, O pure one, do we call thee blessed. *Katavasia: He Who bedewed the flame.*  
-*Ode 8. Heirmos: Unto God Who is unceasingly glorified in the highest by Angels, let the heavens of heavens, the earth, the mountains, the hills, and the abyss, and all the human race: bless Him with songs as Creator and Deliverer, and supremely exalt Him unto the ages!*  
+*Ode 8. Irmos: Unto God Who is unceasingly glorified in the highest by Angels, let the heavens of heavens, the earth, the mountains, the hills, and the abyss, and all the human race: bless Him with songs as Creator and Deliverer, and supremely exalt Him unto the ages!*  
 *Troparion:* When Thou, our Savior, wast crucified, the veil was rent, and death gave up the dead whom it had swallowed, and hades was laid bare, seeing Thee in the nether regions of the earth!  
 *Troparion:* Where is thy sting, O death? Where is thy victory, O hades? When the King arose, thou wast put to death and destroyed, and no longer rulest; for the Mighty One hath released those whom thou hadst bound!  
 *Troparion:* Make haste, announce the Resurrection to the Apostles! cried the young man who appeared in radiant apparel unto the Myrrh-bearing women: The Master is risen, and with Him the dead from of old, most marvelously!  
@@ -14,8 +14,8 @@
 *Theotokion:*  
 *Troparion:* Of old Isaiah beheld thee, O ever-virgin Maiden, as a scroll wherein the unoriginate Word was inscribed by the Father's finger; save from all irrationality us who hymn thee with sacred words!  
 *We praise, we bless, and we worship the Lord:*  
-*Katavasia. Heirmos: "This chosen and holy day." We do not sing "More honorable".*  
-*Ode 9. Heirmos: On Mount Sinai Moses saw thee in the bush, having received unburnt the fire of the Godhead in thy womb; and Daniel saw thee as an uncut mountain; and Isaiah proclaimed thee a budding rod from the root of David.*  
+*Katavasia. Irmos: "This chosen and holy day." We do not sing "More honorable".*  
+*Ode 9. Irmos: On Mount Sinai Moses saw thee in the bush, having received unburnt the fire of the Godhead in thy womb; and Daniel saw thee as an uncut mountain; and Isaiah proclaimed thee a budding rod from the root of David.*  
 *Troparion:* When Thou, O Jesus, wast lifted up upon the Tree, Thou didst raise us up with Thyself; and having been laid in a tomb, Thou didst resurrect all the dead who were in the tombs, who hymn Thine incomprehensible dominion and Thine invincible might!  
 *Troparion:* Radiant didst Thou shine forth from the tomb like a Bridegroom from a bridal chamber, O all-comely Word, and Thou didst destroy the dark kingdom of hades and lead forth the captives, who with one accord cry out: Glory to Thy glory, glory, O Jesus our God, to Thy Resurrection!  
 *Troparion:* Bearing sighs and tears with ointments, the women reached the tomb in grief, and were taught of Christ's glorious Resurrection by faith, which we celebrate, rejoicing in spiritual gladness!  
@@ -30,7 +30,7 @@
 *Both now:*  
 *Theotokion:*  
 *Troparion:* From thy luminous womb the great Sun, Christ, came forth, O pure one, and enlightened the world with radiant beams, delivering it from the darkness of transgression; therefore do we hymn thee as the cause of all good things, O Bride of God!  
-*Katavasia. Heirmos: "Shine, shine, O new Jerusalem."*  
+*Katavasia. Irmos: "Shine, shine, O new Jerusalem."*  
 *Then: "Holy is the Lord our God."*  
 *Exapostilarion: "Having fallen asleep in the flesh" (see fol. 172)[^607].*  
 *Another Exapostilarion, Podoben: "Give ear, ye women" (Жены̀ ꙋ҆слы́ши):*  
@@ -102,19 +102,19 @@ Not knowing Thee, the Creator and Lord of the Sabbath...
 *Glory, Both now, Tone 6: Jesus went up to Jerusalem (see fol. 167)[^609].*  
 *Then: "It is good to give thanks unto the Lord." First Hour. And the Dismissal.*  
 *At the Beatitudes, the Triodion, whose acrostic is: ΑΝΕΣΤΗ Ο ΣΩΤΗΡ [ANESTI O SOTIR], that is: "The Savior is risen"[^610].*  
-*Tone 3. Ode 1. Heirmos: Let us divide the sea:*  
+*Tone 3. Ode 1. Irmos: Let us divide the sea:*  
 *Troparion:* Having ascended on high, Thou, O Savior, didst take captive the captivity held in hades, as the Mighty One; and having risen on the third day from the tomb, O Lover of mankind, Thou didst raise us up with Thyself as Almighty!  
 *Troparion:* Why seek ye the Living among the dead? said the radiant Angel of old to the Myrrh-bearing women at the tomb, appearing unto them: Go quickly, make haste to announce His Resurrection to the Apostles!  
 *Troparion:* Seeing Thee of old slain, O Savior, and laid in a new tomb, hades remained all dead and inactive; while all the dead, made alive by Thy Resurrection, rejoiced, being delivered from their bonds!  
 *Theotokion:*  
 *Troparion:* Having ineffably conceived the incarnate Lord from thy most pure blood, O Mother of God, Who for our sake received death in the flesh, and having seen Him risen from the tomb, thou didst joyfully glorify and magnify Him!  
-*Ode 8. Heirmos: The Babylonian furnace:*  
+*Ode 8. Irmos: The Babylonian furnace:*  
 *Troparion:* Seeing the Lord crucified of old, the sun hid its light, and the rocks were split, the mountains trembled, and the earth shook; and the captives of old were loosed from their bonds!  
 *Troparion:* When hades saw Thee descending into the lower parts of the earth, O Word, it trembled and released all the dead, who hymn Thy dominion and Thy tenderheartedness!  
 *Troparion:* Let us shout with mystical voices and clap our hands faithfully, and having formed choirs, proclaiming His power, let us cry out: Bless the Lord, all ye works, and supremely exalt Him unto the ages!  
 *Theotokion:*  
 *Troparion:* Thou didst conceive Him Who contains all things, O all-immaculate one, and didst bear Him in the flesh Who took death captive by His three-day death: entreat Him to put to death the passions of my soul and save me!  
-*Ode 9. Heirmos: Moses prefigured in the burning bush:*  
+*Ode 9. Irmos: Moses prefigured in the burning bush:*  
 *Troparion:* O most comely Christ, how did the brightness of Thy beauty set upon the Cross? How did the earth endure seeing Thee hanging? How didst Thou endure unjust slaughter? We hymn Thy manifold and ineffable condescension, O Word!  
 *Troparion:* By Thy three-day burial the enemy was taken captive, the bonds of hades were loosed for the dead, death was slain, and the kingdoms of hades were emptied: therefore do we honor and magnify Thee in hymns, O Giver of life!  
 *Glory:*  
@@ -161,20 +161,20 @@ Lying in the burden of many years, the Paralytic cried out: Have mercy on me, O 
 *Glory, Both now, Tone 5: At the Sheep Pool a man lay (see fol. 167)[^617].*  
 *Then: "It is good to give thanks." Resurrection Troparion, and its Theotokion. And Dismissal.*  
 *At the Beatitudes, the Triodion, whose acrostic is: (ΨΑΛΜΩΔΙΑ ΙΩΣΗΦ )[PSALMODIA IOSIF], that is: "Chanting of Joseph"[^618].*  
-*Tone 3. Ode 2. Heirmos: As the shower upon the herb:*  
+*Tone 3. Ode 2. Irmos: As the shower upon the herb:*  
 *Troparion:* Let us shout psalms, let us clap our hands joyfully: the Giver of life is risen from the dead!  
 *Troparion:* Thou didst ascend the Cross, O Christ, girded with power, and Thou art risen from the dead, as Thou didst foretell!  
 *Troparion:* An Angel clothed in white was seen by the women, crying: He is risen, Who is the Resurrection and Salvation of the faithful!  
 *Troparion:* Striving to anoint Him, the women went unto the tomb; and seeing Him risen, they worshipped Him!  
 *Theotokion:*  
 *Troparion:* As a morning sun, O Virgin, holding Him in thy hands, thou didst dawn upon us who were in darkness!  
-*Ode 8. Heirmos: Unto God Who is unceasingly glorified by Angels:*  
+*Ode 8. Irmos: Unto God Who is unceasingly glorified by Angels:*  
 *Troparion:* The lawbreaking Hebrew council crucified Thee upon the Tree, as Thou didst divinely heal the harm that befell mankind through the tree; therefore with joyful voices do we ever hymn Thee!  
 *Troparion:* Equal to the Father and the Spirit, O Christ the Son, Thou didst endure the Cross, and being numbered among the dead, Thou didst empty the kingdoms of hades most marvelously, and rising, didst resurrect all creation with Thyself!  
 *Troparion:* See, O hades, where is thy sting? Where is thy victory, O death? By Christ the Savior, the only Giver of life, risen from the dead, hast thou been put to death: Whom with the Father and the Spirit we, the faithful, hymn!  
 *Theotokion:*  
 *Troparion:* That God might deify man, He became man from thee, O all-immaculate and pure one; and having seen Him coming forth most comely from the tomb as Conqueror of hades, thou wast filled with joy!  
-*Ode 9. Heirmos: On Mount Sinai:*  
+*Ode 9. Irmos: On Mount Sinai:*  
 *Troparion:* As a lamb to the slaughter wast Thou led willingly, O Master and Lord, neither crying out nor calling, as it is written; having by Thy death, O Word, given life unto the dead who hymn Thy most pure Passion, and an awesome resurrection from hades!  
 *Troparion:* Thou hast renewed us who were defiled, O Jesus, King of all, by Thy precious and awesome Resurrection, and didst grant Thy peace unto the disciples, O Lover of mankind: grant this unto us also, who hymn Thy divine rising!  
 *Glory:*  
@@ -231,7 +231,7 @@ When the Feast hath reached its midpoint, quench the thirst of my soul with the 
 *At Matins: At "God is the Lord", Troparion of the Feast, twice; Glory: to the Saint; Both now: of the Feast.*  
 *After the First Kathisma, Sessional Hymn and reading of the Feast. If the Apostle, then after each Kathisma and apostolic reading, Polyeleos and all the Sessional Hymns of the Saint, likewise after the First and Second Stichologia. Glory: Sessional Hymn after the Polyeleos; Both now: his Theotokion; or the glorious Sessional Hymn of the Feast, and reading of the Saint. If the Apostle, then his Life.*  
 *The First Antiphon of the Graduals, Tone 4. Prokeimenon: "In all the earth"; and the Gospel of the Saint.*  
-*"Having seen the Resurrection of Christ", 3 times. Psalm 50. Sticheron of the Saint. Canon of the Feast, Tone 4, with the Heirmos, on 6; and to the Saint, on 4. Second Canon of the Feast, Tone 8, on 4; and to the Saint, on 4. The other Canon, if there is one, is sung at the Molieben. Katavasia: Heirmos of the Feast, and of that Tone, both choirs together. After Ode 3: Kontakion and Ikos of the Saint, and his Sessional Hymns, 2; Glory, Both now: of the Feast, and reading of the Saint. After Ode 6: Kontakion and Ikos of the Feast, and reading in the Prologue. At Ode 9: We do not sing "More honorable". Exapostilarion of the Feast; Glory: to the Saint; Both now: of the Feast. At the Praises, Stichera of the Feast, 3; and to the Saint, 3. Glory: to the Saint; Both now: of the Feast. Great Doxology. After the Trisagion, Troparion of the Saint; Glory, Both now: of the Feast. Litanies. Catechesis of St. Theodore the Studite; and Dismissal. The usual procession; and if thou wilt, in the Porch. At the Hours, Troparion of the Feast; Glory: to the Saint; Both now: Theotokion of the Hours. After "Our Father", we alternate the Kontakia.*  
+*"Having seen the Resurrection of Christ", 3 times. Psalm 50. Sticheron of the Saint. Canon of the Feast, Tone 4, with the Irmos, on 6; and to the Saint, on 4. Second Canon of the Feast, Tone 8, on 4; and to the Saint, on 4. The other Canon, if there is one, is sung at the Molieben. Katavasia: Irmos of the Feast, and of that Tone, both choirs together. After Ode 3: Kontakion and Ikos of the Saint, and his Sessional Hymns, 2; Glory, Both now: of the Feast, and reading of the Saint. After Ode 6: Kontakion and Ikos of the Feast, and reading in the Prologue. At Ode 9: We do not sing "More honorable". Exapostilarion of the Feast; Glory: to the Saint; Both now: of the Feast. At the Praises, Stichera of the Feast, 3; and to the Saint, 3. Glory: to the Saint; Both now: of the Feast. Great Doxology. After the Trisagion, Troparion of the Saint; Glory, Both now: of the Feast. Litanies. Catechesis of St. Theodore the Studite; and Dismissal. The usual procession; and if thou wilt, in the Porch. At the Hours, Troparion of the Feast; Glory: to the Saint; Both now: Theotokion of the Hours. After "Our Father", we alternate the Kontakia.*  
 *At the Liturgy: The Beatitudes of the Feast, Ode 3, on 4. After the Entrance, Troparion of the Feast, and to the Saint. Glory: Kontakion of the Saint; Both now: Kontakion of the Feast. Prokeimenon and Epistle, Alleluia, Gospel, and Communion Hymn: first of the Feast, then of the Saint.*  
 *On Wednesday of Mid-Pentecost: At Midnight Office.*  
 *After "I believe in one God": After the first Trisagion, we say the Troparion of the Feast; after the second Trisagion, Kontakion of the Feast. We do not say the prayers for the dead.*  

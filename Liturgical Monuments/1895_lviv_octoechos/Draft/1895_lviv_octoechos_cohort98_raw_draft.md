@@ -4,7 +4,7 @@
 *Theotokion:*  
 A spiritual cloud, and tabernacle of sanctification, throne of God, and gate of light, candlestick, and Orient of the Word, do all we faithful call thee, O all-immaculate Virgin, who art the blessed Mother of Him Who created all things.
 
-*Canon to the Theotokos. Ode 8. Heirmos:*  
+*Canon to the Theotokos. Ode 8. Irmos:*  
 Sevenfold did the Chaldean tyrant frantically kindle the furnace for the pious; but having seen them saved by a greater power, he cried aloud to the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages.
 
 *Troparion 1:*  
@@ -21,7 +21,7 @@ O all-immaculate Birthgiver of God, cleanse the wounds and sinful stumbling-bloc
 
 *Then, "My soul magnifies the Lord:"*
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Death, which came upon our race through the eating from the tree, has been abolished today through the Cross; for the ancestral universal curse has been dissolved through the offshoot of the pure Mother of God, whom all the heavenly hosts magnify.
 
 *Troparion 1:*  
@@ -42,7 +42,7 @@ O Sweetness of Apostles and Martyrs, by the prayers of them all fill us with mer
 *Theotokion:*  
 Thou didst appear as a light-formed bridal chamber, O Virgin, unto Him Who dwelt in thy incorrupt womb, and Who of His own will endured the blessed Passion, and Who granted dispassion unto all according to His ineffable mercy; Whom worshipping with faith, we piously magnify thee.
 
-*Canon to the Theotokos. Ode 9. Heirmos:*  
+*Canon to the Theotokos. Ode 9. Irmos:*  
 Heaven was amazed at this, and the ends of the earth were astonished, that God appeared unto men in the flesh, and thy womb became more spacious than the heavens. Therefore the ranks of angels and men magnify thee as the Mother of God.
 
 *Troparion 1:*  
@@ -162,7 +162,7 @@ O Sovereign Lady, receive the prayers of thy servants, and deliver us from every
 
 *Canon to the Most Holy Theotokos, Tone 8.*
 
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Let us sing unto the Lord, Who led His people through the Red Sea; for He alone is gloriously glorified.
 
 *Refrain: Most holy Lady Theotokos, save us.*
@@ -179,7 +179,7 @@ Pray, O Sovereign Lady, only holy Theotokos, that on the day of judgment I may o
 *Both now:*  
 O all-pure Theotokos, soothe the pains of my heart, who didst bear Christ without pain, beyond understanding and expression.
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 Thou art the confirmation of them that flee unto Thee; Thou art the Light of them that are darkened; and my spirit hymns Thee.
 
 *Troparion 1:*  
@@ -195,7 +195,7 @@ Subdue the unrest of my thoughts, O pure Sovereign Lady, and take away all sorro
 *Both now:*  
 Rejoice, salvation of them that flee unto thee, O Virgin-Mother of Christ. Rejoice, boast of Apostles and Martyrs.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.
 
 *Troparion 1:*  
@@ -210,7 +210,7 @@ O All-Immaculate One, who didst pour forth the water of remission from founts: w
 *Both now:*  
 O most holy Bride of God, Sovereign Lady of the world: save me, changing misfortunes and driving away the tumult of passions.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 Rising early, we cry aloud unto Thee: Lord, save us, for Thou art our God; besides Thee we know no other.
 
 *Troparion 1:*  
@@ -225,7 +225,7 @@ Have compassion upon my soul, O most holy Maiden, and deliver me from judgment a
 *Both now:*  
 Heal my ailing soul, O most holy Sovereign Lady, who didst give birth unto Him Who takes away the diseases of all.
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 An abyss of sins and a storm of transgressions troubles me, and thrusts me into the deep of violent despair; but stretch forth Thy strong hand unto me as unto Peter, O Helmsman, and save me.
 
 *Troparion 1:*  
@@ -248,7 +248,7 @@ Beyond nature didst thou give birth unto Him Who is unparted from the Father's b
 *Sessional Hymn, Tone 8:*  
 The Father's Word came down upon the earth, and a radiant Angel said unto the Theotokos: Rejoice, O blessed one, who alone hast preserved thy chamber, having received the conception of the pre-eternal God and Lord, that as God He might save the human race from deceit.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The Hebrew children in the furnace boldly trampled upon the flame, and turned the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages.
 
 *Troparion 1:*  
@@ -263,7 +263,7 @@ Behold my affliction, O Virgin, which the multitude of mine evils hath brought o
 *Both now:*  
 Quench the flame of my heart's passions with thy dew, O Virgin, and rescue me, O Maiden, from the fearful fire, from eternal judgment, and from demonic torment.
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Bless God the Father, the Creator, ye children equal in number to the Trinity; hymn the Word Who came down and transformed the fire into dew; and supremely exalt unto all ages the all-holy Spirit, Who gives life unto all.
 
 *Troparion 1:*  
@@ -281,7 +281,7 @@ O full of grace, appear unto me as helper in the distress of evils, delivering m
 *Both now:*  
 O most holy Maiden, boast of Apostles, glory of Martyrs: make me a partaker of eternal glory, who cry aloud: Bless the all-holy Spirit unto all the ages.
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Thou didst transcend the laws of nature, having conceived the Creator and Lord, and wast the door of salvation unto the world; therefore we unceasingly magnify thee, O Theotokos.
 
 *Troparion 1:*  

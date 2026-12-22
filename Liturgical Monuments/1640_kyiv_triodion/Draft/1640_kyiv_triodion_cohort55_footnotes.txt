@@ -1,16 +1,16 @@
 [^1424]: *Tone 8, Podoben: "Thou art risen from the tomb" (Воскре́слъ є҆сѝ):* Greek *Ἐξανέστης ὡς δυνατός* (from the Tone 8 Resurrectional Kontakion).
 [^1425]: *Tone 3, Podoben: "Beholding the beauty of thy virginity" (Красотѣ̀ дѣ́вства):* Greek *Τὴν ὡραιότητα τῆς παρθενίας σου*.
-[^1426]: *Tone 8, Ode 1. Heirmos: "The armored Pharaoh" (Вѡрꙋже́нна Фараѡ́на):* Greek *Ἁρματηλάτην Φαραὼ ἐβύθισε*. In 17th-century Kyivan editions, this heirmos is often rendered *Вѡрꙋже́нна Фараѡ́на* ("The armored Pharaoh") rather than the later Synodal standard *Колесницегони́телѧ Фараѡ́на* ("The chariot-driver Pharaoh").
-[^1427]: *Tone 3, Ode 1. Heirmos: "Let us sing unto the Lord" (Пои́мъ Гдⷭ҇еви):* Greek *ᾌσωμεν τῷ Κυρίῳ*. The Kyivan rubric gives the abbreviated witness *Пои́мъ Гдⷭ҇еви то́[йже]*.
+[^1426]: *Tone 8, Ode 1. Irmos: "The armored Pharaoh" (Вѡрꙋже́нна Фараѡ́на):* Greek *Ἁρματηλάτην Φαραὼ ἐβύθισε*. In 17th-century Kyivan editions, this irmos is often rendered *Вѡрꙋже́нна Фараѡ́на* ("The armored Pharaoh") rather than the later Synodal standard *Колесницегони́телѧ Фараѡ́на* ("The chariot-driver Pharaoh").
+[^1427]: *Tone 3, Ode 1. Irmos: "Let us sing unto the Lord" (Пои́мъ Гдⷭ҇еви):* Greek *ᾌσωμεν τῷ Κυρίῳ*. The Kyivan rubric gives the abbreviated witness *Пои́мъ Гдⷭ҇еви то́[йже]*.
 [^1428]: *приносꙋ́щнаѧ:* The printed text reads *приносꙋ́щнаѧ*, an epigraphic variant/misprint for *присносꙋ́щнаѧ* (co-eternal / ever-existing; Greek *συναΐδιον*).
-[^1429]: *Tone 8, Ode 8. Heirmos: "Sevenfold the furnace" (Седмь седми́цею):* Greek *Ἑπταπλασίως κάμινον τῶν Χαλδαίων ὁ τύραννος* (cf. Dan. 3:19).
+[^1429]: *Tone 8, Ode 8. Irmos: "Sevenfold the furnace" (Седмь седми́цею):* Greek *Ἑπταπλασίως κάμινον τῶν Χαλδαίων ὁ τύραννος* (cf. Dan. 3:19).
 [^1430]: Moses prefiguring the Cross in the battle against Amalek: Exodus 17:11–12.
-[^1431]: *Tone 3, Ode 8. Heirmos: "Unceasingly by Angels" (А҆́гг҃лы немо́лчнѡ):* Greek *Τὸν ἐν ὑψίστοις ἀσιγήτως ὑπ' Ἀγγέλων δοξαζόμενον Θεόν*.
+[^1431]: *Tone 3, Ode 8. Irmos: "Unceasingly by Angels" (А҆́гг҃лы немо́лчнѡ):* Greek *Τὸν ἐν ὑψίστοις ἀσιγήτως ὑπ' Ἀγγέλων δοξαζόμενον Θεόν*.
 [^1432]: *є҆динобꙋ́щнꙋю:* A printed variant/typo in the 1640 text for *є҆диносꙋ́щнꙋю* (consubstantial; Greek *ὁμοούσιον*).
 [^1433]: Scriptural types of the Mother of God: the sealed East Gate (Ezek. 44:2), the unburnt bush (Exod. 3:2), the golden jar of manna (Heb. 9:4), and the mountain cut without hands (Dan. 2:34, 45).
-[^1434]: *Tone 8, Ode 9. Heirmos: "Heaven was astonished" (ᲊ҆страши́сѧ):* Greek *Ἐξέστη ἐπὶ τούτῳ ὁ οὐρανός* (cf. Jer. 2:12).
+[^1434]: *Tone 8, Ode 9. Irmos: "Heaven was astonished" (ᲊ҆страши́сѧ):* Greek *Ἐξέστη ἐπὶ τούτῳ ὁ οὐρανός* (cf. Jer. 2:12).
 [^1435]: Jacob crossing his hands to bless Ephraim and Manasseh: Genesis 48:13–14.
-[^1436]: *Tone 3, Ode 9. Heirmos: "On Mount Sinai" (На Сїна́итѣй горѣ̀):* Greek *Ἐν Σιναίῳ τῷ ὄρει κατεῖδέ σε ἐν τῇ βάτῳ Μωϋσῆς*.
+[^1436]: *Tone 3, Ode 9. Irmos: "On Mount Sinai" (На Сїна́итѣй горѣ̀):* Greek *Ἐν Σιναίῳ τῷ ὄρει κατεῖδέ σε ἐν τῇ βάτῳ Μωϋσῆς*.
 [^1437]: Ps. 131:7 LXX: "We will worship at the place where His feet stood."
 [^1438]: *вемъвѣ́ки:* The 1640 Kyivan text prints the contracted/corrupt string *вемъвѣ́ки*, representing *всѝ ꙗ҆зы́цы въ вѣ́ки* (all ye nations unto ages; alluding to Isa. 8:9 LXX, *Γνῶτε ἔθνη καὶ ἡττᾶσθε*).
 [^1439]: Scriptural prophecies of the Theotokos: the burning bush (Exod. 3:2), the unquarried mountain (Dan. 2:34, 45), and the rod from the root of Jesse/David (Isa. 11:1).

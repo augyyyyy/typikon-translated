@@ -3,12 +3,12 @@
 [^1006]: Wednesday Matins appointed Kathismata: Kathisma 8 (Psalms 55–63 [LXX 55–63]), Kathisma 1 (Psalms 1–8 [LXX 1–8]), and Kathisma 2 (Psalms 9–16 [LXX 9–16]).
 [^1007]: Wednesday Matins Sessional Hymn by St. Joseph the Hymnographer, Tone 8, Podoben: "That which was commanded mystically" (Повелѣ́нное та́йнѡ / Τὸ προσταχθὲν μυστικῶς).
 [^1008]: Wednesday Matins Sessional Hymn by St. Theodore the Studite, Tone 2, Podoben: "Unto Thy most pure icon" (Пречи́стомꙋ твоемꙋ̀ ѻ҆́бразꙋ / Τὴν ἄχραντον εἰκόνα σου).
-[^1009]: Ode 3 Heirmos of the Wednesday Matins Triode by St. Joseph the Hymnographer, Tone 8: "Of the heavenly vault" (Нбⷭ҇нагѡ крꙋ́га / Οὐρανίας ἁψῖδος).
-[^1010]: Ode 3 Heirmos of the Wednesday Matins Triode by St. Theodore the Studite, Tone 2: "My barren mind" (Непло́дствовавшїй мо́й ᲂу҆́мъ / Στειρωθέντα μου τὸν νοῦν).
-[^1011]: Ode 8 Heirmos of the Wednesday Matins Triode by St. Joseph the Hymnographer, Tone 8: "Sevenfold the furnace" (Седмери́цею пе́щь / Ἑπταπλασίως κάμινον).
-[^1012]: Ode 8 Heirmos of the Wednesday Matins Triode by St. Theodore the Studite, Tone 2: "With voices angelic" (Гла́сы а҆́гг҃льскими / Ἀγγελικαῖς φωναῖς).
-[^1013]: Ode 9 Heirmos of the Wednesday Matins Triode by St. Joseph the Hymnographer, Tone 8: "Heaven was dismayed at this" (Оу҆жасе́сѧ ѡ҆ се́мъ нб҃о / Ἐξέστη ἐπὶ τούτῳ ὁ οὐρανός).
-[^1014]: Ode 9 Heirmos of the Wednesday Matins Triode by St. Theodore the Studite, Tone 2: "Thy virginity, O Theotokos" (Дѣ́вство твоѐ Бцⷣе / Τὴν παρθενίαν σου Θεοτόκε).
+[^1009]: Ode 3 Irmos of the Wednesday Matins Triode by St. Joseph the Hymnographer, Tone 8: "Of the heavenly vault" (Нбⷭ҇нагѡ крꙋ́га / Οὐρανίας ἁψῖδος).
+[^1010]: Ode 3 Irmos of the Wednesday Matins Triode by St. Theodore the Studite, Tone 2: "My barren mind" (Непло́дствовавшїй мо́й ᲂу҆́мъ / Στειρωθέντα μου τὸν νοῦν).
+[^1011]: Ode 8 Irmos of the Wednesday Matins Triode by St. Joseph the Hymnographer, Tone 8: "Sevenfold the furnace" (Седмери́цею пе́щь / Ἑπταπλασίως κάμινον).
+[^1012]: Ode 8 Irmos of the Wednesday Matins Triode by St. Theodore the Studite, Tone 2: "With voices angelic" (Гла́сы а҆́гг҃льскими / Ἀγγελικαῖς φωναῖς).
+[^1013]: Ode 9 Irmos of the Wednesday Matins Triode by St. Joseph the Hymnographer, Tone 8: "Heaven was dismayed at this" (Оу҆жасе́сѧ ѡ҆ се́мъ нб҃о / Ἐξέστη ἐπὶ τούτῳ ὁ οὐρανός).
+[^1014]: Ode 9 Irmos of the Wednesday Matins Triode by St. Theodore the Studite, Tone 2: "Thy virginity, O Theotokos" (Дѣ́вство твоѐ Бцⷣе / Τὴν παρθενίαν σου Θεοτόκε).
 [^1015]: Wednesday Matins Aposticha Idiomelon, Tone 3, drawing upon the Parable of the Good Samaritan (Luke 10:30–37).
 [^1016]: Second Wednesday Matins Aposticha Idiomelon, Tone 8, continuing the spiritual allegory of the Good Samaritan.
 [^1017]: Martyrikon of Tone 8.

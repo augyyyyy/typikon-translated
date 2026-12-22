@@ -19,7 +19,7 @@ O ineffable emptying! O unutterable counsel! For being fire, Thou didst wash the
 *Both now and ever and unto ages of ages. Amen.*
 O new tidings! God is the Son of a woman who knew not wedlock; the Mother is unwedded, and the Child is God! O fearful hearing! O dread Conception! O incorrupt birthgiving of the Virgin! Truly all things are beyond the mind, and higher than vision!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Blessed is the Lord God of Israel, Who raised up a Horn of salvation for us in the house of David His servant; wherein the Dayspring from on high visited us, and guided our feet into the way of peace.
 
 *Troparia:*
@@ -292,7 +292,7 @@ Let us, the faithful, all with one accord pray worthily to glorify the Father an
 *Both now, Theotokion:*
 Thy Mother, O Christ, who bare Thee in the flesh without seed, and truly remained an incorrupt Virgin even after birthgiving: her we bring unto Thee in prayer, O most merciful Master, that forgiveness of sins may ever be granted unto those who cry: "Remember us also, O Savior, in Thy Kingdom!"
 
-*Prokimenon, Tone 4:*[^332]
+*Prokeimenon, Tone 4:*[^332]
 They parted My garments among them, and upon My vesture did they cast lots. (Ps. 21:19 [LXX])
 *Verse:* O God, My God, give ear unto Me: why hast Thou forsaken Me? (Ps. 21:2 [LXX])
 
@@ -302,8 +302,8 @@ They parted My garments among them, and upon My vesture did they cast lots. (Ps.
 *Then the Eighth Gospel from Luke, pericopa 111 (Luke 23:32–49):* At that time, there were also two other malefactors led with Jesus... *Ending:* ...and the women that followed Him from Galilee, beholding these things.
 
 *Canon Triode. The work of Lord Cosmas.*[^333]
-*Heirmos (twice). Troparia to 12. And at the end, the Heirmos chanted together by both choirs. The Acrostic or marginal verse of the Triode is:* PRO SABBATON TE, *which is:* Before the Sabbath.
-*Tone 6. Ode 5. Heirmos:*
+*Irmos (twice). Troparia to 12. And at the end, the Irmos chanted together by both choirs. The Acrostic or marginal verse of the Triode is:* PRO SABBATON TE, *which is:* Before the Sabbath.
+*Tone 6. Ode 5. Irmos:*
 Early in the morning unto Thee do I rise, O Word of God, Who for Thy tender mercy didst give Thyself changelessly unto fallen man, and even unto Thy Passions didst bow Thyself impassibly: grant me peace, O Lover of mankind!
 
 *Troparia:*

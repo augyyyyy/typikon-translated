@@ -228,7 +228,7 @@
 
 [^113]: The Troparion of the Holy Cross, Tone 1: "Save, O Lord, Thy people, and bless Thine inheritance..." (*Спаси́ Го́споди лю́ди Твоя́*).
 
-[^114]: The Heirmos of Ode 1 of the Canon of the Precious Cross, Tone 1: "Most divinely did Moses prefigure of old the Cross..." (*Боже́ственнѣйшїй проѡбрази́*).
+[^114]: The Irmos of Ode 1 of the Canon of the Precious Cross, Tone 1: "Most divinely did Moses prefigure of old the Cross..." (*Боже́ственнѣйшїй проѡбрази́*).
 
 [^115]: St. Codratus (Quadratus) of Corinth and his companions: Cyprian, Dionysius, Anectus, Paul, and Crescens (Crescent), suffered under Emperor Decius (c. 250) or Valerian, being beheaded for the faith outside Corinth.
 
@@ -362,17 +362,17 @@
 
 [^180]: The Life of St. Theophanes the Confessor (ca. 759–818) records that although betrothed/married in youth to the noble Megalo, both agreed to preserve virginity and subsequently entered monastic life by mutual consent, giving away their vast patrician estates.
 
-[^181]: Heirmos of Ode 7: Dan. 3:52 (LXX: Song of the Three Holy Children).
+[^181]: Irmos of Ode 7: Dan. 3:52 (LXX: Song of the Three Holy Children).
 
 [^182]: Cf. Luke 1:28, 42.
 
-[^183]: Heirmos of Ode 8: Dan. 6:22 and Dan. 3:57.
+[^183]: Irmos of Ode 8: Dan. 6:22 and Dan. 3:57.
 
 [^184]: Referring to the Iconoclast Emperor Leo V the Armenian (reigned 813–820), who banished St. Theophanes to the island of Samothrace where he reposed.
 
 [^185]: St. Basil the Great, *On the Holy Spirit*, 18.45: "The honor paid to the icon passes over to the prototype" (*ἡ γὰρ τῆς εἰκόνος τιμὴ ἐπὶ τὸ πρωτότυπον διαβαίνει*), dogmatized at the Seventh Ecumenical Council (Nicaea II, 787).
 
-[^186]: Heirmos of Ode 9: Dan. 2:34, 45.
+[^186]: Irmos of Ode 9: Dan. 2:34, 45.
 
 [^187]: The hymnographer, St. Theophanes the Branded (Graptos), here refers to himself by name ("of like name" / *тезоиме́нна*), asking St. Theophanes of Sigriane to make him also of like character (*є҆динонра́вна*).
 
@@ -384,11 +384,11 @@
 
 [^191]: Composed by Ignatius the Deacon (ca. 775/780–after 848), biographer and contemporary of Patriarch Nicephorus.
 
-[^192]: Heirmos of Ode 1: Exod. 14–15.
+[^192]: Irmos of Ode 1: Exod. 14–15.
 
 [^193]: Referring to the four cardinal virtues (prudence, temperance, fortitude, justice) serving as the chariot of the ascetical-contemplative ascent (*πρᾶξις* leading to *θεωρία*).
 
-[^194]: Heirmos of Ode 3: Refers to the Tree of the Cross putting death/sin to death.
+[^194]: Irmos of Ode 3: Refers to the Tree of the Cross putting death/sin to death.
 
 [^195]: Referring to St. Nicephorus' defense of depicting Christ's Incarnation in holy icons (*Antirrhetici*).
 
@@ -400,23 +400,23 @@
 
 [^199]: The Stavrotheotokion reflects the maternal lament of the Theotokos at the foot of the Cross.
 
-[^200]: Heirmos of Ode 4: Hab. 3:2 (LXX).
+[^200]: Irmos of Ode 4: Hab. 3:2 (LXX).
 
 [^201]: Gen. 2:9; Rev. 22:2.
 
-[^202]: Heirmos of Ode 5: Isaiah 26:9, 13 (LXX).
+[^202]: Irmos of Ode 5: Isaiah 26:9, 13 (LXX).
 
 [^203]: Referring to Emperor Michael III and his mother Empress Theodora, who attended the solemn translation in 847.
 
 [^204]: Isaiah 40:12.
 
-[^205]: Heirmos of Ode 6: Jonah 2:2–6.
+[^205]: Irmos of Ode 6: Jonah 2:2–6.
 
 [^206]: Exod. 13:21.
 
 [^207]: Kontakion celebrating the translation of the relics of Patriarch Nicephorus.
 
-[^208]: Heirmos of Ode 7: Dan. 3:1–26.
+[^208]: Irmos of Ode 7: Dan. 3:1–26.
 
 [^209]: Describing the liturgical procession bearing the reliquary (*doryphoria*) through Constantinople.
 
@@ -426,7 +426,7 @@
 
 [^212]: Dan. 3:49–50.
 
-[^213]: Heirmos of Ode 9: Gen. 3:6, 19.
+[^213]: Irmos of Ode 9: Gen. 3:6, 19.
 
 [^214]: The printed witness explicitly reads *королѧ̀* ("King"), reflecting the political realia of the Polish-Lithuanian Commonwealth under whose sovereign jurisdiction the Pochaiv printing house operated, rather than the Byzantine/Imperial *царѧ̀*.
 
@@ -438,19 +438,19 @@
 
 [^218]: By St. Joseph the Hymnographer (ca. 816–886).
 
-[^219]: Heirmos of Ode 1: Exod. 14–15.
+[^219]: Irmos of Ode 1: Exod. 14–15.
 
-[^220]: Heirmos of Ode 3: Refers to the Tree of the Cross putting death/sin to death.
+[^220]: Irmos of Ode 3: Refers to the Tree of the Cross putting death/sin to death.
 
 [^221]: The Greek incipit of this Sessional Hymn is *Τοῦ λίθου σφραγισθέντος*.
 
-[^222]: Heirmos of Ode 4: Habakkuk 3:2 (LXX).
+[^222]: Irmos of Ode 4: Habakkuk 3:2 (LXX).
 
 [^223]: St. Gregory the Great, *Dialogues*, II.32 (raising the peasant's dead son); II.26 (curing paralysis).
 
 [^224]: Psalm 71:6 [LXX] (Ps. 72:6).
 
-[^225]: Heirmos of Ode 5: Isaiah 26:9, 13 (LXX).
+[^225]: Irmos of Ode 5: Isaiah 26:9, 13 (LXX).
 
 [^226]: 3 Kings 17:14–16 [LXX] (1 Kings 17:14–16); St. Gregory the Great, *Dialogues*, II.28–29.
 
@@ -458,21 +458,21 @@
 
 [^228]: St. Gregory the Great, *Dialogues*, II.5 (bringing forth water from the rock).
 
-[^229]: Heirmos of Ode 6: Jonah 2:2–6.
+[^229]: Irmos of Ode 6: Jonah 2:2–6.
 
-[^230]: Heirmos of Ode 7: Dan. 3:26, 52 (LXX: Song of the Three Holy Children).
+[^230]: Irmos of Ode 7: Dan. 3:26, 52 (LXX: Song of the Three Holy Children).
 
 [^231]: St. Gregory the Great, *Dialogues*, II.32 (the raising of the peasant's dead child).
 
 [^232]: St. Gregory the Great, *Dialogues*, II.3 (the poisoned cup of wine shattered by the sign of the cross) and II.8 (the poisoned bread carried away by a raven).
 
-[^233]: Heirmos of Ode 8: Dan. 3:49–50, 57.
+[^233]: Irmos of Ode 8: Dan. 3:49–50, 57.
 
 [^234]: St. Gregory the Great, *Dialogues*, II.21, 28–29 (miraculous provision of flour and oil in times of famine).
 
 [^235]: Cf. Isaiah 7:14; 9:6.
 
-[^236]: Heirmos of Ode 9: Gen. 3:6, 17–19.
+[^236]: Irmos of Ode 9: Gen. 3:6, 17–19.
 
 [^237]: Referring to the tomb and relics of St. Benedict at the Abbey of Monte Cassino.
 
@@ -484,31 +484,31 @@
 
 [^241]: The Greek acrostic of the canon by St. Joseph the Hymnographer is *Ἑπτὰ προσάγω τοῖς μάρτυσι τὴν ὑμνῳδίαν*.
 
-[^242]: Heirmos of Ode 1: Exod. 14–15 (LXX: Song of Moses).
+[^242]: Irmos of Ode 1: Exod. 14–15 (LXX: Song of Moses).
 
-[^243]: Heirmos of Ode 3: 1 Kings (1 Sam.) 2:2 (LXX: Song of Hannah).
+[^243]: Irmos of Ode 3: 1 Kings (1 Sam.) 2:2 (LXX: Song of Hannah).
 
 [^244]: The melody model refers to the resurrectional dismissal hymn / hypakoe incipit.
 
 [^245]: Stavrotheotokion of the Sessional Hymn.
 
-[^246]: Heirmos of Ode 4: Hab. 3:2–3 (LXX).
+[^246]: Irmos of Ode 4: Hab. 3:2–3 (LXX).
 
-[^247]: Heirmos of Ode 5: Isaiah 26:9 (LXX).
+[^247]: Irmos of Ode 5: Isaiah 26:9 (LXX).
 
 [^248]: A wordplay on the name Agapius (*Ἀγάπιος*), derived from Greek *ἀγάπη* ("love").
 
 [^249]: Ezek. 44:2.
 
-[^250]: Heirmos of Ode 6: Jonah 2:2–3; Psalm 87:1–2 [LXX].
+[^250]: Irmos of Ode 6: Jonah 2:2–3; Psalm 87:1–2 [LXX].
 
 [^251]: Enumeration of the seven holy martyrs commemorated on March 15: Agapius, two named Alexander, two named Dionysius, Timolaus, and Romulus.
 
-[^252]: Heirmos of Ode 7: Dan. 3:23–26.
+[^252]: Irmos of Ode 7: Dan. 3:23–26.
 
-[^253]: Heirmos of Ode 8: Exod. 3:2; 19:16–20.
+[^253]: Irmos of Ode 8: Exod. 3:2; 19:16–20.
 
-[^254]: Heirmos of Ode 9: Luke 1:48.
+[^254]: Irmos of Ode 9: Luke 1:48.
 
 [^255]: St. Sabinus of Hermopolis in Egypt was drowned in the Nile under Diocletian (ca. 287). St. Papas of Laranda in Lycaonia suffered under Maximian.
 
@@ -516,37 +516,37 @@
 
 [^257]: Acrostic of the canon composed by St. Theophanes the Branded (Graptos): *Σαβῖνον ὑμνῶ προσπαθῶς ἀθλοφόρον*.
 
-[^258]: Heirmos of Ode 1: Exod. 14:21–31.
+[^258]: Irmos of Ode 1: Exod. 14:21–31.
 
 [^259]: The Life of St. Sabinus relates that when persecution broke out, he retreated to a remote village with other Christians, dedicating himself to prayer and fasting.
 
-[^260]: Heirmos of Ode 3: Psalm 17:3 [LXX]; Psalm 26:1 [LXX].
+[^260]: Irmos of Ode 3: Psalm 17:3 [LXX]; Psalm 26:1 [LXX].
 
 [^261]: Like Christ betrayed by Judas, St. Sabinus was betrayed to the Roman persecutors for two gold coins by an ungrateful beggar whom he had fed and supported.
 
 [^262]: St. Sabinus was tied with stones and drowned in the River Nile.
 
-[^263]: Heirmos of Ode 4: Hab. 3:2 (LXX).
+[^263]: Irmos of Ode 4: Hab. 3:2 (LXX).
 
 [^264]: Cf. Isaiah 53:7.
 
-[^265]: Heirmos of Ode 5: Isaiah 26:9, 12 (LXX).
+[^265]: Irmos of Ode 5: Isaiah 26:9, 12 (LXX).
 
 [^266]: Psalm 35:9 [LXX] (Ps. 36:8).
 
-[^267]: Heirmos of Ode 6: Jonah 2:3, 8; Psalm 141:2–3 [LXX].
+[^267]: Irmos of Ode 6: Jonah 2:3, 8; Psalm 141:2–3 [LXX].
 
 [^268]: Cf. Isaiah 53:4; Matt. 8:17.
 
 [^269]: Kontakion of the Holy Martyr Sabinus.
 
-[^270]: Heirmos of Ode 7: Dan. 3:49–52.
+[^270]: Irmos of Ode 7: Dan. 3:49–52.
 
 [^271]: Luke 1:42.
 
-[^272]: Heirmos of Ode 8: Dan. 3:5, 7, 10, 18.
+[^272]: Irmos of Ode 8: Dan. 3:5, 7, 10, 18.
 
-[^273]: Concluding phrase of the Heirmos of Ode 9 of the Canon to the Holy Martyr Sabinus of Egypt (March 16), continued across the leaf boundary from fol. 49v (leaf p100).
+[^273]: Concluding phrase of the Irmos of Ode 9 of the Canon to the Holy Martyr Sabinus of Egypt (March 16), continued across the leaf boundary from fol. 49v (leaf p100).
 
 [^274]: St. Alexis the Man of God (*Алексій человѣкъ Божій*), celebrated on March 17. The stichera at *Lord, I have cried* are set to Tone 1 (*Podoben: "O all-praised martyrs"*).
 
@@ -890,7 +890,7 @@
 
 [^444]: The printed form `ѡ҆чꙋща́еши` on leaf 104v is a typographical error in the Pochaiv 1761 witness for `просвѣща́еши` (*thou dost enlighten / give sight to*) or `ѡ҆чища́еши` (*thou cleansest*).
 
-[^445]: On leaf 105r, the text of the Heirmos of Ode 7 is printed at the top of the leaf, completing the liturgical incipit label positioned at the base of Fol. 104v.
+[^445]: On leaf 105r, the text of the Irmos of Ode 7 is printed at the top of the leaf, completing the liturgical incipit label positioned at the base of Fol. 104v.
 
 [^446]: The Church Slavonic phrase `по́лкъ сло́весныхъ` on leaf 105v renders the Greek hymnographic idiom τῶν λογικῶν / rational beings, designating the angelic choirs.
 

@@ -2,11 +2,11 @@
 
 [^835]: Friday evening after Pentecost: The Eve of the Apodosis (*Apodosis* / *Отдание*) of the Great Dominical Feast of Holy Pentecost. Unlike the modern post-Nikonian practice where Pentecost has a shorter afterfeast concluding on Saturday, early Ruthenian Typika celebrate the full octave of Pentecost concluding with the Apodosis on Saturday morning.
 
-[^836]: Saturday after Pentecost: The Apodosis (Apodosis) of the Feast of Holy Pentecost. The entire liturgical office mirrors the festal day of Pentecost, chanting the double Canons of the feast with the Heirmoi, the Great Doxology, and festal antiphonal verses at the Divine Liturgy.
+[^836]: Saturday after Pentecost: The Apodosis (Apodosis) of the Feast of Holy Pentecost. The entire liturgical office mirrors the festal day of Pentecost, chanting the double Canons of the feast with the Irmoi, the Great Doxology, and festal antiphonal verses at the Divine Liturgy.
 
 [^837]: The Katavasia prescribed for Matins of the Apodosis of Pentecost is the first Ode of the second iambic Canon of Pentecost, traditionally ascribed to St. John of Damascus: "Божественным покровен..." (*Theio kalyftheis ho braduglossos gnopho* — "Covered by the divine darkness, the slow of speech [Moses] proclaimed the God-inscribed law..."). Fiol's printed text abbreviates the incipit as "катавасїа бж҃ественои длъ".
 
-[^838]: The Magnificat ("More honorable than the Cherubim" / *Честнѣйшую*) is omitted at the 9th Ode of Matins on the Apodosis of Pentecost, being replaced by the festal megalynaria and heirmoi of the 9th Odes of the two festal Pentecost canons.
+[^838]: The Magnificat ("More honorable than the Cherubim" / *Честнѣйшую*) is omitted at the 9th Ode of Matins on the Apodosis of Pentecost, being replaced by the festal megalynaria and irmoi of the 9th Odes of the two festal Pentecost canons.
 
 [^839]: At the Divine Liturgy of the Apodosis of Pentecost, the special festal Entrance verse is taken from Psalm 20:14 [LXX 20:14 / MT 21:13]: "Be Thou exalted, Lord, in Thine own strength: we will sing and praise Thy power!" followed by the festal Troparion ("Blessed art Thou, O Christ our God...").
 
@@ -38,7 +38,7 @@
 
 [^853]: Fiol's rubric preserves a fascinating historical witness to regional variations in monastic discipline, observing: "аще будеть въ грецѣхъ к понедѣльнику, к средѣ, к пятку двояды..." ("even if among the Greeks on Monday, Wednesday, and Friday they eat twice a day..."). The Ruthenian monastic Typikon defers this adjustment to the spiritual discernment and pastoral authority of the monastery superior (*proestos* / *nastoyatel*).
 
-[^854]: The liturgical disposition for Monday of the First Week of the Apostles' Fast: Matins features two Kathismata from the Psalter and three Canons (two from the Octoechos and one daily Canon), regulated to a total of 12 troparia per ode plus the Heirmos, concluding with the daily penitential Aposticha.
+[^854]: The liturgical disposition for Monday of the First Week of the Apostles' Fast: Matins features two Kathismata from the Psalter and three Canons (two from the Octoechos and one daily Canon), regulated to a total of 12 troparia per ode plus the Irmos, concluding with the daily penitential Aposticha.
 
 [^855]: The Lenten order of the monastic Hours during the Apostles' Fast: The Hours are chanted in the narthex (*pritvor*) rather than the nave. At each Hour (Third, Sixth, and Ninth), the appointed Kathisma/Psalms are followed by the special Lenten troparion with its verses ("O Lord, Who didst send down Thy Most Holy Spirit at the third hour..."), accompanied by three prostrations, followed by the Prayer of St. Ephrem the Syrian with its 15 prostrations (*12 small bows and 3 great prostrations*).
 

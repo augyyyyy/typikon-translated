@@ -10,7 +10,7 @@ Cleansing various diseases of them that came unto Thee by Thy command, O Word, T
 *Theotokion:*
 Upon thee the Wisdom of the unoriginate Father came down like rain upon the fleece, O pure one; and being incarnate without change, He showed forth the way of life unto us who know thee to be Virgin after childbearing and Mother!
 
-*Ode 8. Heirmos: "To Him Who in the flame..." (И҆́же въ пла́мени):*
+*Ode 8. Irmos: "To Him Who in the flame..." (И҆́же въ пла́мени):*
 Being lifted up upon the Cross, Thou didst lift up human nature with Thyself, O Word; and being placed in the Tomb, by Thy divine rising Thou didst raise up them that slept in the grave, O tender-hearted One!
 
 *Troparion:*
@@ -22,7 +22,7 @@ O Word Who didst enlighten the blind man, and by Thy command didst strengthen th
 *Theotokion:*
 O Mary, container of God, thou art my refuge: deliver me from worldly scandals and bodily passions and everlasting Gehenna, that in songs I may glorify thee!
 
-*Ode 9. Heirmos: "Thee the unburnt bush..." (Тебѐ неѡпали́мꙋю кꙋпинꙋ̀):*
+*Ode 9. Irmos: "Thee the unburnt bush..." (Тебѐ неѡпали́мꙋю кꙋпинꙋ̀):*
 Thou didst stretch forth Thy hands upon the Wood, O most merciful Christ, consuming without trace the hands of our forefather evilly stretched forth unto the eating of the tree!
 
 *Troparion:*
@@ -104,7 +104,7 @@ Let us cleanse the treasuries of thoughts and brighten the radiance of the soul,
 
 *At the Beatitudes, the Triodion, whose acrostic is: LOI DOISO THEOS, that is: "Unto God will I give praise."*[^645]
 
-*Tone 3. Ode 5. Heirmos: "As Isaiah saw..." (Ꙗ҆́кѡ ви́дѣ И҆са́і́а):*
+*Tone 3. Ode 5. Irmos: "As Isaiah saw..." (Ꙗ҆́кѡ ви́дѣ И҆са́і́а):*
 Wounded, O compassionate One, and willingly nailed unto the Tree, Thou deliverest them that were condemned by former transgressions; and being placed in the Tomb, Thou raisest up the dead that slept in the grave, who sing of Thy fearsome resurrection!
 
 *Troparion:*
@@ -116,7 +116,7 @@ Heart and ear marvel, O Savior, at Thy tender-heartedness, dispensation, and con
 *Theotokion:*
 O Holy Mother of God, who in the holy of holies didst bear the Holy Word, Who sat with the unoriginate Father: unceasingly pray unto Him to sanctify and enlighten our souls and hearts, who sing of thee with love!
 
-*Ode 8. Heirmos: "Unto the unendurable fire..." (Непостоя́нномꙋ Ѻ҆гни́):*
+*Ode 8. Irmos: "Unto the unendurable fire..." (Непостоя́нномꙋ Ѻ҆гни́):*
 Being willingly lifted up upon the Cross, Thou didst liberate all
 
 === LEAF p294 ===
@@ -131,7 +131,7 @@ The Samaritan woman, seeing Thee weary, O tender-hearted One, and asking water t
 *Theotokion:*
 Thou wast shown forth as the Temple of God, O most pure Virgin Mother of God, having lent Him ensouled flesh from thy most pure blood, O Maiden: therefore we honor thee unto all ages!
 
-*Ode 9. Heirmos: "In the shadow of the law..." (Въ зако́ннѣй сѣ́ни):*
+*Ode 9. Irmos: "In the shadow of the law..." (Въ зако́ннѣй сѣ́ни):*
 The sun marveled, beholding Thee nailed upon the Tree, O Christ; the ends of the earth were shaken and all the earth trembled, the rocks were split, and hades below released the prisoners held from the ages, who sing praise unto Thee!
 
 *Troparion:*
@@ -189,7 +189,7 @@ Thee, the Mediatress of the salvation of our race, we hymn, O Virgin Mother of G
 *After the Second Kathisma, Sessional Hymn. Tone 8. Podoben: "Of the Wisdom" (Премꙋ́дрости):*
 When the Feast of the Law reached its midpoint, Thou wast teaching in the Sanctuary, O my Savior, reproving the folly of the unbelieving Hebrews, and crying unto the crowds with a divine voice, as Lover of mankind Thou didst call aloud: "Let him that thirsts come unto Me and drink!" Therefore Thou didst promise to give great waters from the incorruptible fountain unto them that believe: therefore we cry unto Thee: Send down Thy Holy Spirit, O Christ God, and save us, for Thou alone art greatly merciful!
 
-*Glory... both now and ever... the same. "Having seen the Resurrection of Christ..." Psalm 50 [LXX 50]. Canons of the Feast with Heirmoi, for 6; of the Holy Temple, for 4; and in the Menaion, for 4. Kontakion and Exapostilarion of the Feast.*
+*Glory... both now and ever... the same. "Having seen the Resurrection of Christ..." Psalm 50 [LXX 50]. Canons of the Feast with Irmoi, for 6; of the Holy Temple, for 4; and in the Menaion, for 4. Kontakion and Exapostilarion of the Feast.*
 
 *At the Praises, Stichera of the Resurrection, for 4. Tone 3:*
 "Come, all ye nations..." "All wonders conquered..." "They were filled with joy..." "In Thy light, O Master..." These four verses are written at the Praises on the Sunday: leaf 30, [number] 23.
@@ -210,7 +210,7 @@ O Lord, before Thy precious Cross, when the Feast reached its midpoint, Thou did
 
 *On the same Saturday at the Beatitudes, the Tetraodion.*[^650]
 
-*Tone 3. Ode 6. Heirmos: "The bottomless deep..." (Бе́здна послѣ́дне ма):*
+*Tone 3. Ode 6. Irmos: "The bottomless deep..." (Бе́здна послѣ́дне ма):*
 Pierced by a spear in Thy divine side, O Giver of life, Thou didst heal man wounded by transgression by Thy divine sufferings: therefore, O Master, we sing praise unto Thy dominion!
 
 *Troparion:*
@@ -222,7 +222,7 @@ Thou didst stand before Pilate's judgment seat like a condemned man, O Lord Who 
 *Theotokion:*
 Without travail thou didst bear the Son Who before the ages was begotten of the Father, O pure one; and thou didst suffer pain seeing Him crucified in the flesh, but when He rose as God, thou didst rejoice radiantly!
 
-*Ode 7. Heirmos: "Of old unto the golden image..." (Пе́рвѣе тѣ́лꙋ зла́томꙋ):*
+*Ode 7. Irmos: "Of old unto the golden image..." (Пе́рвѣе тѣ́лꙋ зла́томꙋ):*
 Being unapproachable unto Cherubim and Seraphim, Thou didst endure Crucifixion in the flesh through the tender-heartedness of Thy mercy, that Thou mightest save Adam who had decayed through transgression!
 
 *Troparion:*
@@ -234,7 +234,7 @@ Having cast off the sorrow of despondency, the Myrrh-bearing women hastened to r
 *Theotokion:*
 Beholding Christ Whom thou didst bear, O pure one, risen radiantly on the third day with glory from the dead: as His Mother, pray Him for all the world!
 
-*Ode 8. Heirmos: "Unto the unendurable fire..." (Непостоя́нномꙋ Ѻ҆гни́):*
+*Ode 8. Irmos: "Unto the unendurable fire..." (Непостоя́нномꙋ Ѻ҆гни́):*
 He Who created every breath by His Word, is willingly hung upon the Tree in the flesh by the Judeans, and is given gall to drink; and beholding it, all creation was shaken, lamenting the folly of the ungrateful!
 
 *Troparion:*
@@ -249,7 +249,7 @@ Thou didst bear...
 === LEAF p297 ===
 Thou didst bear the Son without travail, O pure one, Who before the ages is with the Father and the Holy Spirit; seeing Him hanging upon the Cross, thou didst suffer grief, but seeing Him risen from the tomb, thou rejoicest with Him unto the ages!
 
-*Ode 9. Heirmos: "In the shadow of the law..." (Въ зако́ннѣй сѣ́ни):*
+*Ode 9. Irmos: "In the shadow of the law..." (Въ зако́ннѣй сѣ́ни):*
 The luminaries, seeing Thee, O Christ, hanging in the flesh upon the Cross, hid their light, and the thief beholding it confesses God; the whole earth is shaken, and the rent veil cries aloud: Glory to Thy longsuffering, O Master!
 
 *Troparion:*
@@ -357,7 +357,7 @@ When the Feast reached its midpoint, as Thou wast teaching, O Savior, the Judean
 
 *If it happens on this Fifth Sunday after Pascha that the Memory of the Holy Great-Martyr George falls, call Pascha 4 [April 23]; or of the Holy Apostle John the Theologian, call 300 [May 8]: then the service of Mid-Pentecost is left aside, and the Service of the Resurrection is sung, and of the Samaritan Woman, and of the Saint: and the rubric is written on the Sunday of the Myrrh-bearers.*[^662]
 
-*On the Fifth Sunday after Pascha. If there is no vigil, at the Midnight Office, the Canon unto the Holy and Life-Creating Trinity, whose acrostic is: TETARTOS YMNOSTO THEO MITROPHANIS, that is: "Let the fourth song of Metrophanes be sung to God." Tone 4. Ode 1. Heirmos: "The Red Sea..." from the Octoechos.*[^663]
+*On the Fifth Sunday after Pascha. If there is no vigil, at the Midnight Office, the Canon unto the Holy and Life-Creating Trinity, whose acrostic is: TETARTOS YMNOSTO THEO MITROPHANIS, that is: "Let the fourth song of Metrophanes be sung to God." Tone 4. Ode 1. Irmos: "The Red Sea..." from the Octoechos.*[^663]
 
 *At Matins. At "God is the Lord," Troparion of the Resurrection, twice. Tone 4:*
 Having learned the radiant proclamation of the Resurrection from the Angel, the women disciples of the Lord

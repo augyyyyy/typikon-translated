@@ -18,7 +18,7 @@ O all-undefiled Virgin, who didst bear the pre-eternal God: together with the bo
 *Staurotheotokion:*
 O all-blameless Virgin, Mother of Christ God, a sword pierced thy most holy soul when thou didst behold thy Son and God voluntarily crucified; Whom cease not to implore, O blessed one, to grant us forgiveness of transgressions.
 
-*Ode 4 of the Canon to Saint Alypius. Heirmos:*
+*Ode 4 of the Canon to Saint Alypius. Irmos:*
 Perceiving Thy divine condescension, Habakkuk cried out with trembling unto Thee, O Christ, with foresight: For the salvation of Thy people, to save Thine anointed ones, art Thou come.
 
 *Troparia:*
@@ -34,7 +34,7 @@ Thou didst appear truly fearsome and unapproachable unto all demons, striking th
 *Theotokion:*
 Heal the passions of my soul, and enlighten my mind and my heart, O Lady, who didst bear the Giver of light, Christ the all-good God.
 
-*Ode 5 of the Canon to Saint Alypius. Heirmos:*
+*Ode 5 of the Canon to Saint Alypius. Irmos:*
 Thou Who deckest Thyself with light as with a garment, unto Thee I rise early, and unto Thee I cry: Enlighten my darkened soul, O Christ, as Thou alone art tenderhearted!
 
 *Troparia:*
@@ -47,7 +47,7 @@ Having enclosed thy body upon the pillar, thou didst permit thy mind to journey 
 *Theotokion:*
 Thou didst bear the holy God, Who became man through tender mercy, O holy Maiden, Who sanctifies those who in faith and fear sanctify themselves unto Him.[^1093]
 
-*Ode 6 of the Canon to Saint Alypius. Heirmos:*
+*Ode 6 of the Canon to Saint Alypius. Irmos:*
 Raging with a soul-corrupting tempest, O Master Christ, calm Thou the sea of passions, and lead me up from corruption, as Thou art tenderhearted!
 
 *Troparia:*
@@ -68,7 +68,7 @@ As the cause of virtues and the adornment of ascetics, the Church glorifies thee
 === LEAF p313 ===
 Come, ye priests, kings, and princes, monastics and all God-wise people, let us marvel at the divine and angel-like life of Alypius, and let us imitate his deeds, that by his supplications we lovers of the feasts may also be accounted worthy of his portion: for he sings a new[^1096] song grieflessly unto God, as one of like name.
 
-*Ode 7 of the Canon to Saint Alypius. Heirmos:*
+*Ode 7 of the Canon to Saint Alypius. Irmos:*
 The supremely exalted Lord of the fathers quenched the flame and bedewed the youths as they sang in unison: Blessed art Thou, O God!
 
 *Troparia:*
@@ -81,7 +81,7 @@ Having rejected all voluptuousness, O father, contending against winter and burn
 *Theotokion:*
 The Incomprehensible One took flesh, endowed with mind and soul, from thee, O Ever-Virgin, to save those who sing: Blessed art Thou, O God!
 
-*Ode 8 of the Canon to Saint Alypius. Heirmos:*
+*Ode 8 of the Canon to Saint Alypius. Irmos:*
 Unto Thee, the Creator of all, the youths in the furnace, having woven a universal choir, sang: Praise the Lord, all ye works, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -94,7 +94,7 @@ Thou didst fall asleep well with the righteous sleep due unto all, O father, hav
 *Theotokion:*
 Thy childbearing has made barren the sin born through the serpent's malice, O Virgin, who alone didst abolish the curse; therefore do we honor thee unto all ages.
 
-*Ode 9 of the Canon to Saint Alypius. Heirmos:*
+*Ode 9 of the Canon to Saint Alypius. Irmos:*
 Rejoice, O Isaiah! The Virgin had in her womb, and bare a Son, Emmanuel, both God and man; Orient is His name: Whom magnifying, we bless the Virgin.
 
 *Troparia:*
@@ -158,7 +158,7 @@ By strange and fearful tortures, and by the valor of thy patience, thou didst ex
 
 *The Service of Saint Palladius is sung at Compline.*
 *Canon, whose acrostic is: "I honor thy life, O all-blessed father. By Joseph."*
-*Tone 4. Ode 1. Heirmos:*[^1101]
+*Tone 4. Ode 1. Irmos:*[^1101]
 I will open my mouth, and it shall be filled with the Spirit, and I will utter a word unto the Queen and Mother; and I will appear radiantly keeping festival, and will sing rejoicing of her wonders.
 
 *Troparia:*
@@ -172,7 +172,7 @@ Having acquired mental purity through dispassion, thou wast a receptacle of the 
 *Theotokion:*
 Thou alone, O Bride of God, didst hold in thine arms Him Who sits on high, Who became flesh; for thou art a worthy receptacle of the Ruler of all ages.
 
-*Ode 3 of the Canon to Saint Palladius. Heirmos:*[^1102]
+*Ode 3 of the Canon to Saint Palladius. Irmos:*[^1102]
 Establish thy hymnographers, O Theotokos, thou living and plentiful fount, who have gathered together in a spiritual choir; and in thy divine glory account them worthy of crowns of glory!
 
 *Troparia:*
@@ -185,7 +185,7 @@ Having heard the voice of the good God, and partaking[^1103] of divine understan
 *Theotokion:*
 With the drops of thy prayers, O Maiden, quench the coals of passions, O unwedded Mary, and kindle the extinguished lamp of my heart, O golden lampstand, all-undefiled one.
 
-*Ode 4 of the Canon to Saint Palladius. Heirmos:*
+*Ode 4 of the Canon to Saint Palladius. Irmos:*
 Perceiving the unsearchable counsel of God, namely the incarnation from the Virgin of Thee, the Most High, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord!
 
 *Troparia:*
@@ -202,7 +202,7 @@ Truly thou didst appear as a temple capable of containing God, the King of all..
 === LEAF p318 ===
 ...King, O all-undefiled Mother of God; therefore piously with faith we without doubting offer Gabriel's "Rejoice!"
 
-*Ode 5 of the Canon to Saint Palladius. Heirmos:*
+*Ode 5 of the Canon to Saint Palladius. Irmos:*
 All things were amazed at thy divine glory: for thou, O Virgin who knewest not wedlock, didst hold in thy womb the God Who is over all, and didst bear the timeless Son, Who bestows peace upon all who sing of thee.
 
 *Troparia:*
@@ -215,7 +215,7 @@ Truly blessed wast thou, O praiseworthy one; for thou didst walk in the path of 
 *Theotokion:*
 Mankind had departed far from God, but since thou, O joyous one, didst ineffably conceive the Savior, it enters into Paradise again, blessing thee with faith, O all-hymned one.
 
-*Ode 6 of the Canon to Saint Palladius. Heirmos:*
+*Ode 6 of the Canon to Saint Palladius. Irmos:*
 Celebrating this divine and all-honorable feast of the Mother of God, come, ye God-wise, let us clap our hands and glorify God Who was born of her!
 
 *Troparia:*
@@ -235,7 +235,7 @@ Having lived the monastic life in a manner well-pleasing unto God, O our God-bea
 === LEAF p319 ===
 ...the rays of virtues, wherewith thou dost enlighten all who honor thee. Glory to Christ Who glorified thee! Glory to Him Who strengthened thee! Glory to Him Who through thee works healings for all!
 
-*Ode 7 of the Canon to Saint Palladius. Heirmos:*[^1106]
+*Ode 7 of the Canon to Saint Palladius. Irmos:*[^1106]
 The God-wise youths worshiped not creation rather than the Creator, but valiantly trampling down the threat of fire, they rejoiced, singing: Blessed art Thou, O all-hymned Lord and God of the fathers!
 
 *Troparia:*
@@ -248,7 +248,7 @@ Receiving the streams of thy tears, the all-seeing God made thee a partaker of a
 *Theotokion:*
 Having borne the merciful Lord, O only God-favored one: pray thou that with His right hand He have mercy on my mind, O pure one, which is ever cruelly constrained by worldly cares.
 
-*Ode 8 of the Canon to Saint Palladius. Heirmos:*
+*Ode 8 of the Canon to Saint Palladius. Irmos:*
 The childbearing of the Theotokos saved the pious youths in the furnace: then figured forth, but now brought to pass, it moves the whole world to sing unto Thee: Praise the Lord, all ye works, and supremely exalt Him unto all ages!
 
 *Troparia:*
@@ -262,7 +262,7 @@ Thy shrine wells forth healings most gloriously unto those who hasten unto it, O
 Fill me with divine waters, O Virgin, who didst bear the Spring; deliver me from the burning heat of sin, and guide me unto life, O portal of divine life, who cry aloud: Praise the Lord, all ye works, and supremely exalt Him unto all ages!
 
 === LEAF p320 ===
-*Ode 9 of the Canon to Saint Palladius. Heirmos:*
+*Ode 9 of the Canon to Saint Palladius. Irmos:*
 Let every earthborn mortal leap for joy, being illumined by the Spirit; and let the nature of the bodiless minds keep festival, honoring the sacred triumph of the Mother of God, and let it cry aloud: Rejoice, O all-blessed Theotokos, pure Ever-Virgin!
 
 *Troparia:*

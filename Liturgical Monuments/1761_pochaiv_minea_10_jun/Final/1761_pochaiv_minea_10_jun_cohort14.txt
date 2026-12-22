@@ -9,7 +9,7 @@ Beholding Christ, the Lover of mankind, crucified, and His side pierced with a s
 Thy martyr Leontius, O Lord, in his suffering received an incorruptible crown from Thee, our God; for possessing Thy strength, he cast down the tyrants and shattered the powerless insolence of demons: by his supplications, save our souls!
 
 *Canon, the work of John the Monk, Tone 4.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *I will sing unto Thee, O Lord my God, for Thou hast led Thy people out of Egypt's bondage, and covered the chariots and might of Pharaoh.[^483]*
 
 *Troparion:*
@@ -24,7 +24,7 @@ Taking dominion over delusion, praising the martyr's honor of Him Whom thou ever
 *Theotokion:*
 Unto thee do we all run, O Mother of God, as unto a firm defender, stirring thee unto supplication, to deliver thy flock from every distress.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *The bow of the mighty has become weak, and the weak have girded themselves with power; therefore is my heart established in the Lord.[^484]*
 
 *Troparion:*
@@ -52,7 +52,7 @@ O pure, all-immaculate one that knewest no man, who alone didst bear in time the
 *Stavrotheotokion:*
 Beholding Thee lifted up upon the Cross, O Word of God, Thine all-pure Mother, lamenting maternally, said: What is this new and strange wonder, O my Son? How dost Thou, the Life of all, taste of death, willing as Compassionate One to give life unto the dead?
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Thy virtue has covered the heavens, and the earth was filled with Thy praise, O Christ; therefore we faithfully cry: Glory to Thy power, O Lord![^485]*
 
 *Troparion:*
@@ -67,7 +67,7 @@ He Who in the flesh was nailed to the Tree for thy sake, beholding thee bound up
 *Theotokion:*
 Higher than the cherubic ranks, who in the flesh didst carry God sitting upon thine arms: Rejoice, O all-hymned Mother of God!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Thou Who hast acquired us as a chosen people by Thy blood, O Lord, grant us Thy peace, preserving Thy flock in oneness of mind.[^486]*
 
 *Troparion:*
@@ -85,7 +85,7 @@ Rejoice...
 === LEAF p133 === (Fol. 66r)
 ...Rejoice, O most holy, pure, and unwedded one, holy Mother, Bride of God, for thou didst bear God, Who made our race heavenly.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Prefiguring the three-day burial, the Prophet Jonah cried out, praying in the whale: Deliver me from corruption, O Jesus, King of powers![^488]*
 
 *Troparion:*
@@ -107,7 +107,7 @@ Thou didst put to shame the deceitful machinations of the torturers, and didst r
 *Ikos:*
 I call upon the Mediator between God and men,[^490] the Lord Who received our earthly poverty from the pure Mother of God who knew not man, and was crucified and raised humanity up from corruption, to grant [grace], that I may now praise the wise Leontius, and recount his bright and noble sufferings which he valiantly showed forth, armed with courage, faith, and love: therefore we honor the wise Leontius with love.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Thou Who didst save Thy children of Abraham in the fire and slew the Chaldeans, whom justice righteously snared: all-hymned Lord, God of our fathers, blessed art Thou![^491]*
 
 *Troparion:*
@@ -129,7 +129,7 @@ Theologizing the one tri-hypostatic essence of the Word and the Spirit with the 
 *Theotokion:*
 Her that without seed in her womb and above nature received the immutable God, Who in tender mercy united Himself unto men, let us piously hymn as the Mother of God unto the ages.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Him Who was nailed in the flesh upon the Cross, and showed unto us a weapon for salvation: ye children, supremely exalt Christ our God unto all ages![^492]*
 
 *Troparion:*
@@ -144,7 +144,7 @@ Christ is victory unto thee, O martyr, Whom thou didst glorify by bodily wounds,
 *Theotokion:*
 Thee, O pure Mother of God, most gloriously do all earthly generations call blessed; for through thee have we been lifted up unto heaven, O Virgin Mother.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Thy childbearing was shown forth incorrupt: God came forth from thy loins, appeared upon earth as a bearer of flesh, and lived with men; therefore, O Mother of God, we all magnify thee![^493]*
 
 *Troparion:*
@@ -259,8 +259,8 @@ With the net of the word having drawn up the nations from the depth of ignorance
 *After Psalm 50, Sticheron, Tone 6:*
 Into all the earth went forth thy saving sound, O apostle and seer of God; and it enlightened the souls of them that were lost, and brought men enlightened by grace unto Christ: therefore pray to grant peace and great mercy unto our souls!
 
-*Canon of the Mother of God, with the Heirmos to 6; and of the Apostle to 8, whose Acrostic is: "I strive to sing Jude, seer of God." The work of Theophanes, Tone 5.*
-*Ode 1. Heirmos:*
+*Canon of the Mother of God, with the Irmos to 6; and of the Apostle to 8, whose Acrostic is: "I strive to sing Jude, seer of God." The work of Theophanes, Tone 5.*
+*Ode 1. Irmos:*
 *Horse and rider into the Red Sea, He Who shatters battles with a high arm, Christ shook out; but Israel He saved, who sang a song of victory.[^507]*
 
 *Troparion:*
@@ -276,7 +276,7 @@ Having found the incarnate Word as Teacher, and enlightened by His beams, O seer
 Let faith alone tell of the wonder which is above mind, not human explanation, O all-pure Mother of God; for thou didst bear the incomprehensible God the Word, clothed in humanity.
 
 *Katavasia according to the Typikon.*
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thou Who didst establish the earth upon nothing by Thy command, and hung suspended that which was weighed down uncontrollably: establish Thy Church upon the immovable rock of Thy commandments, O Christ, Thou only Good One and Lover of mankind![^509]*
 
 *Troparion:*
@@ -306,7 +306,7 @@ Of the Master Who was born, and became a Brother unto all the chosen, O blessed 
 *Or Theotokion:*
 As all-immaculate bride of the Creator, as unwedded Mother of the Deliverer, as receptive dwelling of the Comforter, O all-hymned one: hasten to deliver me, who am an abominable dwelling-place of iniquity and who consciously became a plaything of demons, from their evildoing, and make me a radiant dwelling-place of virtues, O light-bearing and incorrupt one; drive away the cloud of passions, and account me worthy of the communion from on high and of the never-setting Light by thy prayers!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Perceiving Thy divine condescension foreseeingly, Habakkuk cried unto Thee with trembling, O Christ: For the salvation of Thy people, to save Thine anointed ones, art Thou come![^512]*
 
 *Troparion:*

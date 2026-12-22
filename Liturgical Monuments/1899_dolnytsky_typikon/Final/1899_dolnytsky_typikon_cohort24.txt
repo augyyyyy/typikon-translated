@@ -38,15 +38,15 @@ Paschal Matins throughout all of Bright Week are not said, because these are lin
 
 4. After the entrance into the church, the first Deacon says the Great Ektenia **"In peace let us pray to the Lord"** (*Ми́ромъ Го́споду помоли́мся*), standing at the accustomed place, and immediately we sing the Canon.
 
-5. **The Paschal Canon:** Heirmoi 4 times (in the Greek 2 times), and Troparia for 12. (Today Heirmoi once, and Troparia with the Heirmos for 4). Katavasia after each Ode, the Heirmos of the Canon, by both Choirs together
+5. **The Paschal Canon:** Irmoi 4 times (in the Greek 2 times), and Troparia for 12. (Today Irmoi once, and Troparia with the Irmos for 4). Katavasia after each Ode, the Irmos of the Canon, by both Choirs together
 
 ---
 
 === LEAF p466 ===
 
-once. The Priest sings the Heirmoi, and the Choirs sing the Troparia and Katavasia. Refrain to the Troparia of the Canon: **"Christ is risen from the dead"** (*Христо́съ воскре́се и҆зъ ме́ртвыхъ*); at the penultimate, **"Glory"** (*Сла́ва*), and at the last, **"Both now"** (*И҆ ны́нѣ*), according to custom.
+once. The Priest sings the Irmoi, and the Choirs sing the Troparia and Katavasia. Refrain to the Troparia of the Canon: **"Christ is risen from the dead"** (*Христо́съ воскре́се и҆зъ ме́ртвыхъ*); at the penultimate, **"Glory"** (*Сла́ва*), and at the last, **"Both now"** (*И҆ ны́нѣ*), according to custom.
 
-At the beginning of the Canon, after the singing of the Heirmos, the Priest censes all things according to custom.[^624]
+At the beginning of the Canon, after the singing of the Irmos, the Priest censes all things according to custom.[^624]
 
 The Little Ektenia after each Ode is said by the Deacons standing at their accustomed place before the Royal Doors, with their proper Exclamations sung in turn by the Priests in the holy Sanctuary.[^625]
 
@@ -139,7 +139,7 @@ is risen"** also in place of **"Be Thou exalted above the heavens, O God"**; nev
 
 read in various languages, as takes place in our Cathedral Churches, wherein the Hierarch reads the same in the Greek tongue from the Holy Doors, then the Deacon in Slavonic from the Ambo, and at the end the Choir-clerics and Priests in various liturgical languages, positioned throughout the church. In Russia the Hierarch reads in Slavonic, the other Priests in Hebrew, Greek, and Latin, in which the Title of the Cross was written, and then in other modern languages (Muralt, *Epistle 14*, p. 142). The Greeks likewise read the Gospel according to modern custom in various languages, yet not at the Liturgy, but at Vespers (the Gospel which is read at Vespers of this day), as takes place in the Patriarchate of Constantinople.[^632]
 
-5. In place of **"It is truly right"**, according to the new Typikon we sing the Heirmos **"Shine, shine"**, with the refrain **"The Angel cried"**, as the Triodion and Constantinople Typikon have it, and not also with the Troparia of the 9th Ode of the Canon, as our Sluzhebnyks have, because these Troparia are not concerning the Most Holy Theotokos, but concerning Christ's Resurrection.
+5. In place of **"It is truly right"**, according to the new Typikon we sing the Irmos **"Shine, shine"**, with the refrain **"The Angel cried"**, as the Triodion and Constantinople Typikon have it, and not also with the Troparia of the 9th Ode of the Canon, as our Sluzhebnyks have, because these Troparia are not concerning the Most Holy Theotokos, but concerning Christ's Resurrection.
 
 6. [7 in original] Before the Dismissal, in place of **"More honorable"** we say **"Shine, shine"**, and in place of **"Glory... Both now..."**: **"Christ is risen"** once; the Dismissal itself with the Cross, and the rest that follow after the Dismissal with the elevation of the Cross, without change as indicated at Paschal Matins.
 
@@ -175,7 +175,7 @@ This, according to our custom and according to the Typikon of the Triodion, take
 1. The Priest and Deacons, if there be any, vested in all the sacred vestments of their order, come before the steps of the Altar and bow deeply according to custom; and the Priest having taken the censer, with the customary prayer of blessing of incense, and censing before the Holy Table, proclaims: **"Blessed is our God"**;[^636] then having handed over the censer, and ascended the steps with the Deacons, he sings **"Christ is risen"** once, and both Choirs once each. After this the Priest says clearly **"Let God arise"** and the other Verses, with **"Glory... Both now..."**, while the Choirs sing **"Christ is risen"** once or thrice after each Verse, without change as indicated at the beginning of Matins. Finally the Priest: **"Christ is risen"** up to **"trampling down death by death"**, and the Choirs: **"and upon those in the tombs bestowing life"**, and the rest.
 2. **"In peace let us pray to the Lord"** the Priest says beside the Holy Table, or the Deacon before the Iconostasis.
 3. **"Lord, I have cried"** in Tone 2, with the customary censing; and the Resurrection Stichera of the Octoechos of Tone 2, set down in the Triodion; **"Glory"** of the Triodion, **"Both now"**, the 1st Theotokion (Dogmatikon) of Tone 2.
-4. **Entrance with the Gospel** and customary censing at **"Gladsome Light"**; and after the Great Prokimenon, the Deacon (if there be none, the Priest himself): **"And that we may be accounted worthy..."**; Priest: **"The Reading from John..."**; Deacon: **"Let us attend!"**
+4. **Entrance with the Gospel** and customary censing at **"Gladsome Light"**; and after the Great Prokeimenon, the Deacon (if there be none, the Priest himself): **"And that we may be accounted worthy..."**; Priest: **"The Reading from John..."**; Deacon: **"Let us attend!"**
 
 ---
 
@@ -215,7 +215,7 @@ All things according to the Typikon of Pascha, here on page 460; only:
 Without change as on the day of Pascha; only on Bright Saturday the 9th Hour is already said with three Psalms according to custom, and at it the Resurrection Troparion, Tone 8: **"From on high"** (*Съ высоты̀*); and the Kontakion of Pascha: **"Though Thou didst descend into the grave"** (*А҆́ще и҆ во гро́бъ*).
 
 **At the Divine Liturgy**
-1. All things as on the day of Pascha, changing daily the Prokimenon, Epistle, Alleluia, and Gospel.
+1. All things as on the day of Pascha, changing daily the Prokeimenon, Epistle, Alleluia, and Gospel.
 
 ---
 
@@ -234,7 +234,7 @@ The divine services from Thomas Sunday even unto the Ascension could be compress
 
 **He hath granted eternal life: we worship His three-day resurrection"**;[^641] and before the Dismissal, in place of **"More honorable"** we sing **"Shine, shine"**.[^642]
 
-2. **At Vespers:** On Sunday evening for Monday an Entrance does not take place, as takes place on the Sundays of Great Lent (for here there is no Great Prokimenon, and the Triodia appoint the Ektenia **"Have mercy on us, O God"** at the conclusion of Vespers), except on Thomas Sunday, which, as a Feast of the Lord, has also a Great Prokimenon. For the rest, in the provinces on all Sunday evenings they make the Entrance even without a Feast.
+2. **At Vespers:** On Sunday evening for Monday an Entrance does not take place, as takes place on the Sundays of Great Lent (for here there is no Great Prokeimenon, and the Triodia appoint the Ektenia **"Have mercy on us, O God"** at the conclusion of Vespers), except on Thomas Sunday, which, as a Feast of the Lord, has also a Great Prokeimenon. For the rest, in the provinces on all Sunday evenings they make the Entrance even without a Feast.
 
 3. **At Compline:** From this day we begin to sing the Canons to the Theotokos. After **"It is truly right"** we say throughout the whole week the Kontakion of the Sunday; only during the octave of the Feast of Mid-Pentecost, the Kontakion of Mid-Pentecost.
 

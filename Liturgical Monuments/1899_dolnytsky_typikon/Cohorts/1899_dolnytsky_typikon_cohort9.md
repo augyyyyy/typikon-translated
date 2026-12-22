@@ -108,7 +108,7 @@ And the Sunday of the Forefathers, therefore, restricts the service of a Non-Pol
 
 === LEAF p168 ===
 
-3. After the Prokimenon there are no Old Testament Readings.
+3. After the Prokeimenon there are no Old Testament Readings.
 4. At the Aposticha, Resurrectional Stichera; *Glory...* of the Forefathers, *Now and forever...* of the Feast.
 5. After the Trisagion, Resurrectional Troparion; *Glory...* of the Forefathers, *Now and forever...* of the Feast.
 
@@ -118,7 +118,7 @@ After the Canon, Kontakion of the Forefathers; *Glory... Now and forever...* Kon
 **At Great Matins**
 1. At *God is the Lord*: Resurrectional Troparion twice; *Glory...* of the Forefathers, *Now and forever...* of the Feast.
 2. All the rest unto the Canon is Resurrectional according to custom; only after the Hypakoe of the Tone is there the Sessional Hymn of the Forefathers.
-3. Canons 3, on 14: Resurrectional with the Heirmos on 4, and of the Conception on 4, and of the Forefathers on 6. Katavasia: *Christ is born*. — After the 3rd Ode, Kontakion and Ikos of the Conception, and Hypakoe of the Forefathers; *Glory... Now and forever...* Sessional Hymn of the Conception; after the 6th Ode, Kontakion and Ikos of the Forefathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Forefathers, *Now and forever...* of the Conception.
+3. Canons 3, on 14: Resurrectional with the Irmos on 4, and of the Conception on 4, and of the Forefathers on 6. Katavasia: *Christ is born*. — After the 3rd Ode, Kontakion and Ikos of the Conception, and Hypakoe of the Forefathers; *Glory... Now and forever...* Sessional Hymn of the Conception; after the 6th Ode, Kontakion and Ikos of the Forefathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Forefathers, *Now and forever...* of the Conception.
 4. At the Praises, 8 Stichera: Resurrectional 4, and of the Forefathers 4; *Glory...* of the Forefathers, *Now and forever... Most blessed art thou*.
 5. After the Great Doxology, one of the two Resurrectional Troparia.
 6. After the Dismissal, *Glory... Now and forever...* Evangelical Sticheron.
@@ -132,7 +132,7 @@ At all the Hours, Resurrectional Troparion; then *Glory...* at the 1st and 6th o
 
 **At the Liturgy**
 1. Troparion: Resurrectional, and of the Conception, and of the Forefathers; *Glory...* Kontakion of the Forefathers, *Now and forever...* of the Conception.
-2. Prokimenon, Epistle, Alleluia, and Gospel: in the Afterfeast only of the Forefathers, but at the Apodosis of the Feast, both of the Feast and of the Forefathers.
+2. Prokeimenon, Epistle, Alleluia, and Gospel: in the Afterfeast only of the Forefathers, but at the Apodosis of the Feast, both of the Feast and of the Forefathers.
 Communion Hymn of the Sunday (*Praise the Lord*) and of the Forefathers; at the Apodosis of the Feast, of the Feast and of the Forefathers.[^299]
 
 **Rubric: 2. Sunday of the Holy Forefathers on December 13 with the Service of the Holy Martyrs Eustratius and Companions**
@@ -142,7 +142,7 @@ When the service of these Martyrs occurs on weekdays, then their office is accor
 
 **At Great Vespers**
 1. At *Lord, I have cried*, 10 Stichera: Resurrectional 3, of the Forefathers 4, and of the Martyrs 3; *Glory...* of the Forefathers, *Now and forever...* 1st Theotokion of the Tone.
-2. After the Prokimenon, three Old Testament Readings of the Martyrs.
+2. After the Prokeimenon, three Old Testament Readings of the Martyrs.
 3. At the Aposticha, Resurrectional Stichera; *Glory...* of the Forefathers, *Now and forever...* of the Feast.
 4. After the final Trisagion, Resurrectional Troparion; *Glory...* of the Martyrs, *Now and forever...* of the Forefathers.
 
@@ -156,7 +156,7 @@ After *It is truly right*, Kontakion of the Martyrs; *Glory... Now and forever..
 **At Great Matins**
 1. At *God is the Lord*: Resurrectional Troparion twice; *Glory...* of the Martyrs, *Now and forever...* of the Forefathers.
 2. After the Polyeleos with the Megalynarion and the Angelic Host, the Hypakoe of the Tone, and all three Sessional Hymns of the Martyrs.
-3. Canons 3, on 14: Resurrectional with the Heirmos on 4, of the Martyrs on 4, and of the Forefathers on 6. After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Martyrs; *Glory... Now and forever...* Hypakoe of the Forefathers; after the 6th Ode, Kontakion and Ikos of the Forefathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Martyrs, *Now and forever...* Theotokion of the Forefathers.
+3. Canons 3, on 14: Resurrectional with the Irmos on 4, of the Martyrs on 4, and of the Forefathers on 6. After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Martyrs; *Glory... Now and forever...* Hypakoe of the Forefathers; after the 6th Ode, Kontakion and Ikos of the Forefathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Martyrs, *Now and forever...* Theotokion of the Forefathers.
 4. At the Praises, 8 Stichera: Resurrectional 3, of the Forefathers 2, and of the Martyrs with the Doxastikon 3; *Glory...* of the Forefathers, *Now and forever... Most blessed art thou*.
 5. All the rest as usual on Sunday.
 6. After the Dismissal of Matins, *Glory... Now and forever...* Evangelical Sticheron.
@@ -170,7 +170,7 @@ At all the Hours, Resurrectional Troparion; then *Glory...* at the 1st and 6th o
 
 **At the Liturgy**
 1. Troparion: Resurrectional, and of the Forefathers, and of the Martyrs; *Glory...* Kontakion of the Martyrs, *Now and forever...* of the Forefathers.
-2. Prokimenon, Epistle, Alleluia, and Gospel: first of the Forefathers, then of the Martyrs.
+2. Prokeimenon, Epistle, Alleluia, and Gospel: first of the Forefathers, then of the Martyrs.
 3. Communion Hymn: *Praise the Lord*, and of the Martyrs.
 
 **Rubric: 3. Sunday of the Holy Forefathers on December 17 with the Holy Prophet Daniel and the Three Children**
@@ -193,7 +193,7 @@ Kontakion of the Forefathers alone (as with a Polyeleos Saint).
 
 === LEAF p172 ===
 
-3. Canons 4, on 14: Resurrectional with the Heirmos on 4, of Daniel on 3, of the Children on 3, and of the Forefathers on 4. Katavasia of the current order (*Christ is born*). After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Prophet; *Glory...* Sessional Hymn of the Children, *Now and forever...* Hypakoe of the Forefathers; after the 6th Ode, Kontakion and Ikos of the Forefathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Prophet, *Now and forever...* of the Forefathers: *The Great Sun*.
+3. Canons 4, on 14: Resurrectional with the Irmos on 4, of Daniel on 3, of the Children on 3, and of the Forefathers on 4. Katavasia of the current order (*Christ is born*). After the 3rd Ode, Kontakion, Ikos, and Sessional Hymn of the Prophet; *Glory...* Sessional Hymn of the Children, *Now and forever...* Hypakoe of the Forefathers; after the 6th Ode, Kontakion and Ikos of the Forefathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Prophet, *Now and forever...* of the Forefathers: *The Great Sun*.
 4. At the Praises, 8 Stichera: Resurrectional 4, and of the Forefathers with their two refrains; *Glory...* of the Forefathers, *Now and forever... Most blessed art thou*.
 5. After the Great Doxology, one of the two Resurrectional Troparia.
 6. After the Dismissal, *Glory... Now and forever...* Evangelical Sticheron.
@@ -203,7 +203,7 @@ At all the Hours, Resurrectional Troparion; then *Glory...* at the 1st and 6th o
 
 **At the Liturgy**
 1. Troparion: Resurrectional and to the Children; *Glory...* to Daniel, *Now and forever...* of the Forefathers.
-2. Prokimenon, Epistle, Alleluia, and Gospel of the Fathers only (according to the ancient Typikon, likewise also to the Saints, but today we are constrained to take them only for Polyeleos Saints).
+2. Prokeimenon, Epistle, Alleluia, and Gospel of the Fathers only (according to the ancient Typikon, likewise also to the Saints, but today we are constrained to take them only for Polyeleos Saints).
 3. Communion Hymn: *Praise the Lord*, and of the Forefathers.
 
 **Saturday before the Nativity of Christ**
@@ -216,11 +216,11 @@ This Saturday can occur before or after the Sunday of the Fathers, and outside o
 
 === LEAF p173 ===
 
-(which begins on December 20), and it has nothing proper in the divine service except the Prokimenon, Alleluia, Epistle, Gospel, and Communion Hymn at the Liturgy, as also do the Saturdays after the Nativity, before the Enlightenment, and after the Enlightenment.
+(which begins on December 20), and it has nothing proper in the divine service except the Prokeimenon, Alleluia, Epistle, Gospel, and Communion Hymn at the Liturgy, as also do the Saturdays after the Nativity, before the Enlightenment, and after the Enlightenment.
 
 **Order at the Liturgy**
 1. After the Entrance, outside the Forefeast, the Troparion of the day: *Apostles, Prophets...*; *Glory... Now and forever...* Kontakion of the day: *As first-fruits...* Inside the Forefeast: Troparion of the Forefeast; *Glory... Now and forever...* Kontakion of the Forefeast, or Troparion and Kontakion of the Eve (Paramon), if it occurs on the Eve.
-2. Prokimenon, Alleluia, and Communion Hymn of the day (Saturday). Epistle and Gospel of the Saturday before the Nativity of Christ (to the Galatians, pericope 75; from Luke, pericope 72), likewise also on the Eve of the Nativity of Christ, if it occurs on Saturday.[^301]
+2. Prokeimenon, Alleluia, and Communion Hymn of the day (Saturday). Epistle and Gospel of the Saturday before the Nativity of Christ (to the Galatians, pericope 75; from Luke, pericope 72), likewise also on the Eve of the Nativity of Christ, if it occurs on Saturday.[^301]
 
 **Sunday before the Nativity of Christ of the Holy Fathers**
 
@@ -254,7 +254,7 @@ After the Canon, Kontakion of the Fathers alone.
 
 === LEAF p175 ===
 
-3. Canons 4: Resurrectional with the Heirmos on 4, and Cross-Resurrectional on 2, and of the Theotokos on 2, and of the Fathers on 6. Katavasia of the current order (*Christ is born*). After the 3rd Ode, Hypakoe of the Fathers; after the 6th Ode, Kontakion and Ikos of the Fathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Fathers, *Now and forever...* their Theotokion.
+3. Canons 4: Resurrectional with the Irmos on 4, and Cross-Resurrectional on 2, and of the Theotokos on 2, and of the Fathers on 6. Katavasia of the current order (*Christ is born*). After the 3rd Ode, Hypakoe of the Fathers; after the 6th Ode, Kontakion and Ikos of the Fathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Fathers, *Now and forever...* their Theotokion.
 4. At the Praises, 8 Stichera: Resurrectional 4, and of the Fathers 4 with their two refrains; *Glory...* of the Fathers, *Now and forever... Most blessed art thou*.
 5. All the rest as usual on Sunday.
 6. After the Dismissal of Matins, *Glory... Now and forever...* Evangelical Sticheron.
@@ -263,7 +263,7 @@ After the Canon, Kontakion of the Fathers alone.
 At all the Hours, Resurrectional Troparion; *Glory...* of the Fathers; Kontakion of the Fathers only.
 
 **At the Liturgy**
-After the Entrance, Troparion: Resurrectional and of the Fathers; *Glory... Now and forever...* Kontakion of the Fathers. Prokimenon, Epistle, Alleluia, and Gospel of the Fathers only,[^303] and Communion Hymn of Sunday and of the Fathers.
+After the Entrance, Troparion: Resurrectional and of the Fathers; *Glory... Now and forever...* Kontakion of the Fathers. Prokeimenon, Epistle, Alleluia, and Gospel of the Fathers only,[^303] and Communion Hymn of Sunday and of the Fathers.
 
 **Rubric: 2. Sunday of the Holy Fathers, December 20, 21, 22, 23**
 
@@ -285,7 +285,7 @@ After the Canon, Kontakion of the Fathers; *Glory... Now and forever...* Kontaki
 **At Great Matins**
 1. At *God is the Lord*: Resurrectional Troparion twice; *Glory...* of the Fathers, *Now and forever...* of the Forefeast.
 2. All the rest unto the Canon is Resurrectional according to custom, with the *Blameless* (Psalm 118).
-3. Canons 3, on 14: Resurrectional with the Heirmos on 4, and of the Forefeast on 4, and of the Fathers on 6. (After the Heirmos of each Ode of the Canon of the Fathers, the first two Troparia are Resurrectional, which are here omitted, and are taken only if the Sunday of the Holy Fathers occurs on the very Eve, December 24; for then the Resurrectional Canon of the Oktoechos is not taken, but in its place these two Resurrectional Troparia of the Canon of the Fathers). Katavasia of the current order: *Christ is born*. After the 3rd Ode, Hypakoe of the Fathers; after the 6th Ode, Kontakion and Ikos of the Fathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Fathers, *Now and forever...* of the Forefeast.
+3. Canons 3, on 14: Resurrectional with the Irmos on 4, and of the Forefeast on 4, and of the Fathers on 6. (After the Irmos of each Ode of the Canon of the Fathers, the first two Troparia are Resurrectional, which are here omitted, and are taken only if the Sunday of the Holy Fathers occurs on the very Eve, December 24; for then the Resurrectional Canon of the Oktoechos is not taken, but in its place these two Resurrectional Troparia of the Canon of the Fathers). Katavasia of the current order: *Christ is born*. After the 3rd Ode, Hypakoe of the Fathers; after the 6th Ode, Kontakion and Ikos of the Fathers; after the 9th Ode, Resurrectional Exaposteilarion; *Glory...* of the Fathers, *Now and forever...* of the Forefeast.
 4. At the Praises, 8 Stichera: Resurrectional 4, and of the Fathers 4 with their two refrains; *Glory...* of the Fathers, *Now and forever... Most blessed art thou*.
 5. All the rest as usual on Sunday; only after the Dismissal of Matins, *Glory... Now and forever...* Evangelical Sticheron.
 
@@ -298,7 +298,7 @@ At all the Hours, Resurrectional Troparion; *Glory...* of the Fathers; Kontakia 
 
 **At the Liturgy**
 1. Troparion: Resurrectional, and of the Fathers, and of the Forefeast; *Glory...* Kontakion of the Fathers, *Now and forever...* Kontakion of the Forefeast.
-2. Prokimenon, Epistle, Alleluia, and Gospel of the Fathers only; Communion Hymn: *Praise the Lord*, and of the Fathers.[^305]
+2. Prokeimenon, Epistle, Alleluia, and Gospel of the Fathers only; Communion Hymn: *Praise the Lord*, and of the Fathers.[^305]
 
 **Rubric: 3. Sunday of the Holy Fathers on the Eve (Paramon) of the Nativity of Christ, December 24**
 
@@ -339,13 +339,13 @@ The Forefeast of the Nativity of Christ occupies five days, and that of Theophan
 At *Lord, I have cried*, on Saturday evening preceding the Sunday of the Holy Fathers, in place of the 1st Theotokion (Dogmatikon), the Sticheron of the Forefeast is taken. Likewise also at the Apodosis of the Nativity of Christ, if it occurs on Sunday, the Sticheron of the Feast is taken.[^307]
 
 **At Compline**
-From December 20 unto January 14, that is, unto the Apodosis of Theophany, the Theotokos Canon of the Oktoechos is omitted; during the Forefeast of the Nativity of Christ and of Theophany, the Canon of the Forefeast is taken, sometimes a single Triodion (December 22, 23); sometimes a single Triodion, and another with it, a Diodion (December 20; January 2); sometimes two Triodia (January 3); sometimes an Ogdoadion (December 22, 24, and January 4, 5). And these Canons are taken thus: if there is only a single Canon, the Heirmoi of each of its Odes are taken twice, the Troparia on 6, and again the same Heirmos once at the Katavasia; but if there are two Canons, only the Heirmoi of the first Canon are taken twice, while the Heirmoi of the second Canon are taken only once, and this only at the end of each of its Odes;
+From December 20 unto January 14, that is, unto the Apodosis of Theophany, the Theotokos Canon of the Oktoechos is omitted; during the Forefeast of the Nativity of Christ and of Theophany, the Canon of the Forefeast is taken, sometimes a single Triodion (December 22, 23); sometimes a single Triodion, and another with it, a Diodion (December 20; January 2); sometimes two Triodia (January 3); sometimes an Ogdoadion (December 22, 24, and January 4, 5). And these Canons are taken thus: if there is only a single Canon, the Irmoi of each of its Odes are taken twice, the Troparia on 6, and again the same Irmos once at the Katavasia; but if there are two Canons, only the Irmoi of the first Canon are taken twice, while the Irmoi of the second Canon are taken only once, and this only at the end of each of its Odes;
 
 ---
 
 === LEAF p180 ===
 
-and the Troparia of both Canons together on 6. The refrain to the Troparia of the Canon will be: *Glory to Thee, our God, glory to Thee*; *Glory...* at the penultimate, *Now and forever...* at the last, only at the 8th Ode in place of *Glory...* we chant: *Let us bless the Father, and the Son, and the Holy Spirit, the Lord*,[^308] and before the Katavasia we chant the refrain: *We praise, we bless, and we worship the Lord*, as at Matins. And the Katavasia is chanted by both choirs together, with a metania at its conclusion at the 8th and 9th Odes; likewise also after the Heirmos of the 9th Ode before the Troparia a metania is made.[^309] In other respects, after the 3rd, 6th, and 9th Odes the Canon has nothing. After the Canon: either *It is truly right*, as the Moscow Typikon has on December 20, or only the Heirmos of the 9th Ode, as the Pochaiv and Lviv Anthologion (*Трефоло́гїй*) have on January 2.
+and the Troparia of both Canons together on 6. The refrain to the Troparia of the Canon will be: *Glory to Thee, our God, glory to Thee*; *Glory...* at the penultimate, *Now and forever...* at the last, only at the 8th Ode in place of *Glory...* we chant: *Let us bless the Father, and the Son, and the Holy Spirit, the Lord*,[^308] and before the Katavasia we chant the refrain: *We praise, we bless, and we worship the Lord*, as at Matins. And the Katavasia is chanted by both choirs together, with a metania at its conclusion at the 8th and 9th Odes; likewise also after the Irmos of the 9th Ode before the Troparia a metania is made.[^309] In other respects, after the 3rd, 6th, and 9th Odes the Canon has nothing. After the Canon: either *It is truly right*, as the Moscow Typikon has on December 20, or only the Irmos of the 9th Ode, as the Pochaiv and Lviv Anthologion (*Трефоло́гїй*) have on January 2.
 
 **At Matins**
 At the Praises, Stichera of the Forefeast on 4; Small Doxology, and afterwards in its proper place also the Stichera at the Aposticha.[^310]

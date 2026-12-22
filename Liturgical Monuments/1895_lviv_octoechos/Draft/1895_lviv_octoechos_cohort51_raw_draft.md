@@ -7,7 +7,7 @@ O ever-flowing fountain of goodness, do Thou, O Savior, with gracious reconcilia
 *Both now... Theotokion:*
 Thou alone on earth hast appeared as an all-pure Virgin and unwedded Mother; for beyond word and understanding thou didst bear God, O Lady, and didst pour forth eternal life unto the dead; therefore we all bless thee, O Mary, Bride of God.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Eve indeed, through the affliction of disobedience, brought in the curse; but thou, O Virgin Theotokos, through the blossoming shoot of thy gestation, hast made blessing blossom forth unto the world. Therefore we all magnify thee.*
 
 *Troparion 1:* Beholding the divine gifts and receiving the rewards of their great sufferings, the martyrs rejoice, magnifying Christ, who hath truly exalted them and manifested them as victors.
@@ -22,7 +22,7 @@ Vouchsafe those who have passed over unto Thee in faith, O Christ, to partake of
 *Both now... Theotokion:*
 Having appeared higher than the cherubim on high, O All-Immaculate One, as having borne the Sustainer of all things, make my mind higher than earthly things, strengthening me against carnal passions to do the desires of the Master.
 
-*Another Canon, Same Heirmos:*
+*Another Canon, Same Irmos:*
 *Troparion 1:* Thou hast given boldness unto the true sufferers and martyrs to pray unto Thee, O Lord; grant...
 
 === LEAF p502 ===
@@ -195,7 +195,7 @@ The co-beginningless Word with the Father and the Spirit, who for our salvation 
 Rejoice, impassable gate of the Lord! Rejoice, wall and protection of those who flee unto thee! Rejoice, storm-free haven and unwedded bride, who didst bear in the flesh thy Creator and God: cease not to intercede for those who praise and worship thy giving birth.
 
 *On Saturday, at Compline, Canon to the Most Holy Theotokos, Tone 5.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Horse and rider into the Red Sea, He who crushes battles with a high arm, Christ hath shaken off; but Israel He saved, as they sang a hymn of victory.*
 
 *Refrain:* Most Holy Lady Theotokos, save us.
@@ -210,7 +210,7 @@ God, who was well-pleased to receive flesh from thee, O Pure One, established th
 *Both now...*
 May thy prayer, O most pure Virgin, be relief unto thy servants, driving away passions, loosing sins, and cleansing all diseases, O Birthgiver of God.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thou who didst establish the earth upon nothing by Thy command, and didst suspend its unsupportable weight, establish Thy Church upon the immovable rock of Thy commandments, O Christ, who alone art good and the Lover of mankind.*
 
 *Troparion 1:* Thou art the hope of the earth-born, and their help, and joy, protection, and refuge, O Lady, Mother of Life. Therefore we pray thee: Send down thy help unto all who sing unto thee, O Most Pure One.
@@ -223,7 +223,7 @@ O thou who alone didst bear the Sustainer, Creator, and Lord of all, while still
 *Both now...*
 Fill me with living waters, O Lady, who didst pour forth divine water unto the world; and tame by thy divine calm the grievous torrents of my iniquities and the waves of my heart.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *Perceiving Thy divine emptying beforehand, O Christ, Habakkuk cried aloud unto Thee with trembling: For the salvation of Thy people, to save Thine anointed ones art Thou come.*
 
 *Troparion 1:* As one who art higher than all creatures, God gave thee unto those on earth as the cause of mediation with Him, O all-hymned Theotokos.

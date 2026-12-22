@@ -33,8 +33,8 @@ I will remember Thy name in every generation and generation.
 *Then the Sticheron, Tone 6:*
 The spiritual ranks of the angelic powers rejoice with us, spiritually assembling a sensory choir, seeing the Queen and Sovereign Lady of all, praised by the faithful under many names; and the spirits of the righteous rejoice, being beholders of the vision, as in the air she suppliantly stretches forth her most venerable hands, asking appeasement for the world, and for kings might and confirmation[^29], and the salvation of our souls.
 
-*Canon of the Theotokos, to 12; the Heirmos twice. Tone 4.*
-*Ode 1. Heirmos:*
+*Canon of the Theotokos, to 12; the Irmos twice. Tone 4.*
+*Ode 1. Irmos:*
 I shall open my mouth, and it will be filled with the Spirit, and I shall pour forth a word unto the Queen and Mother; and I shall appear radiantly keeping festival,
 
 === LEAF p22 === (Fol. 10)
@@ -52,9 +52,9 @@ Not as of old David, having gathered choirs before the ark, dances; but rather n
 *Troparion:*
 The angelic ranks sing of thee, O Theotokos, and the patriarchs with hierarchs glorify thee, running before thy face into the church; with whom the holy Andrew then saw thee praying unto God for us sinners, to have mercy upon the people who glorify the feast of thy protection.
 
-*Katavasia: the same Heirmos.*
+*Katavasia: the same Irmos.*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Establish thy singers, O Theotokos, thou living and plentiful fountain, who have gathered themselves as a spiritual choir, and in thy divine glory vouchsafe them crowns of glory.
 
 *Troparion:*
@@ -80,7 +80,7 @@ Fervent protectress and invincible, certain hope and unashamed, wall and protect
 
 *Glory, and now and ever, the same.*
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Seated in glory upon the throne of the Godhead, in a light cloud Jesus the most divine came by an incorrupt hand, and saved those who cry: Glory, O Christ, unto Thy power!
 
 *Troparion:*
@@ -98,7 +98,7 @@ Strengthen, O Sovereign Lady, our King who glorifies thee against contrary enemi
 *Troparion:*
 Unto thee we fall down in faith, O Lady, and bowing down, we thankfully cry unto thee: Rejoice, O Virgin full of God's grace, our protection and rampart, and helper of those who are in afflictions; save us who flee unto thee, for in thee do we hope!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 All things were amazed at thy divine glory; for thou, O Virgin who hast not known wedlock, didst hold in thy womb the God Who is over all, and didst bear the timeless Son, granting peace unto all who sing of thee.
 
 *Troparion:*
@@ -116,7 +116,7 @@ Isaiah, the great among the prophets, foretold thee, saying: A Virgin without kn
 *Troparion:*
 Soaring with spiritual wings, the assemblies of the saints mystically came to serve thee, O Theotokos, seeing thee in a light cloud of glory praying unto Christ the Savior to grant victory unto our King, to destroy those who war against us.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Celebrating this divine and all-venerable feast of the Mother of God, come, ye godly-minded, let us clap our hands, and glorify God Who was born of her.
 
 *Troparion:*
@@ -140,7 +140,7 @@ Come, ye people, let us delight in her most glorious wonders; for through her Ad
 === LEAF p25 ===
 ...Him Who was born of her, the Son of God, unto Whom she prays for us; therefore we glorify her as the Mother of God; for on our behalf the Theotokos prays the pre-eternal God.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The godly-minded worshipped not creation rather than the Creator, but manfully trampling upon the threat of fire, they rejoiced, singing: Blessed art Thou, O praised Lord and God of the fathers!
 
 *Troparion:*
@@ -155,7 +155,7 @@ He Who bowed the heavens dwelt within thee, O Virgin, and now looks upon thy pra
 *Troparion:*
 O Creator and our Savior, Christ God, receive the prayer of Thy Mother, which she brings unto Thee for us sinners, that rejoicing in Thee we may sing: Blessed art Thou, O praised God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The birthgiving of the Theotokos saved the pious youths in the furnace; then typified, but now realized, it raises the whole universe to sing unto Thee: Praise the Lord, ye works, and supremely exalt Him unto all ages!
 
 *Troparion:*
@@ -173,7 +173,7 @@ Offering song unto thee with our lips, we faithfully bow down with our soul, for
 *Troparion:*
 Weighted down with many sins, I am at a loss worthily to write praises of thy protection, O Theotokos; but as the Mother of God, adorn thy feast with wonders, that rejoicing we all may sing of the Lord and supremely exalt Him unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Let every earthborn mortal leap for joy, illumined by the Spirit, and let the nature of the bodiless minds keep festival, honoring the sacred festival of the Mother of God, and let them cry: Rejoice, all-blessed Theotokos, pure Ever-Virgin!
 
 *Troparion:*
@@ -226,7 +226,7 @@ Jesus entered into a certain village...
 
 *At Matins, at "God is the Lord," Troparion of the Protection of the Theotokos; then of the Apostle; Glory to Saint Romanus; and now and ever, of the Protection. And the customary kathismata; after the kathisma, Sessional Hymn of the Protection, and the reading. After the Polyeleos, Sessional Hymn of the Protection, and the reading. The Gradual, the 1st Antiphon of Tone 4. Prokeimenon, Tone 4: "I will remember Thy name." Verse: "The rich among the people shall entreat thy countenance." "Let every breath." Gospel according to Luke, composite reading 4: "Mary arose." Psalm 50. Glory: "By the prayers of the Theotokos;" and now and ever, the same. "Have mercy upon me, O God." Then the Sticheron, Tone 8: "The spiritual ranks rejoice with us."*
 
-*Canon of the Protection of the Theotokos with the Heirmos to 6; and of the Apostle to 4; and of the Venerable One to 4. Katavasia: "I shall open my mouth." After Ode 3, Kontakion of the Apostle, and of the Venerable One; and Sessional Hymn of the Apostle; Glory to the Venerable One; and now and ever, of the Protection; and the reading. After Ode 6, Kontakion of the Protection, Tone 3: "Today the Virgin stands forth in the church;" and the Ikos; and the Prologue. After Ode 9, Exapostilarion of the Protection; Glory to the Apostle; and now and ever, of the Protection. At the Praises, Stichera of the Protection on 4; Glory to the Apostle; and now and ever, of the Protection. The Great Doxology. After the Trisagion, Troparion of the Apostle; Glory to the Venerable One; and now and ever, of the Protection. Litanies; and the Dismissal; and the First Hour. At the First Hour, Troparion of the Protection; Glory to the Apostle; and now and ever, the Theotokion of the Hours. After the Trisagion, Kontakion of the Protection; and the complete Dismissal. Likewise also at the other Hours, at the beginning we say the Troparion of the Protection, and we alternate the troparia of the Saints; and at all the Hours we say the Kontakion of the Protection.*
+*Canon of the Protection of the Theotokos with the Irmos to 6; and of the Apostle to 4; and of the Venerable One to 4. Katavasia: "I shall open my mouth." After Ode 3, Kontakion of the Apostle, and of the Venerable One; and Sessional Hymn of the Apostle; Glory to the Venerable One; and now and ever, of the Protection; and the reading. After Ode 6, Kontakion of the Protection, Tone 3: "Today the Virgin stands forth in the church;" and the Ikos; and the Prologue. After Ode 9, Exapostilarion of the Protection; Glory to the Apostle; and now and ever, of the Protection. At the Praises, Stichera of the Protection on 4; Glory to the Apostle; and now and ever, of the Protection. The Great Doxology. After the Trisagion, Troparion of the Apostle; Glory to the Venerable One; and now and ever, of the Protection. Litanies; and the Dismissal; and the First Hour. At the First Hour, Troparion of the Protection; Glory to the Apostle; and now and ever, the Theotokion of the Hours. After the Trisagion, Kontakion of the Protection; and the complete Dismissal. Likewise also at the other Hours, at the beginning we say the Troparion of the Protection, and we alternate the troparia of the Saints; and at all the Hours we say the Kontakion of the Protection.*
 
 *At the Divine Liturgy, the Beatitudes from the Canon of the Protection, Ode 3 on 4; and of the Apostle...*
 

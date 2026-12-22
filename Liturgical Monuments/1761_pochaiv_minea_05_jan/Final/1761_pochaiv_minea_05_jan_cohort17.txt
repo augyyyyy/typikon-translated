@@ -5,7 +5,7 @@ delusion.[^1014]
 *Troparion:*
 Let all earthly nature be clothed in white, now raised up to heaven from its fall; for by the Word by Whom all things are preserved,[^1015] having been washed in the flowing streams, it has escaped its former transgressions, washed all-radiantly.
 
-*Another Canon [of the Forerunner]. Ode 8. Heirmos:*
+*Another Canon [of the Forerunner]. Ode 8. Irmos:*
 Of old, the furnace of fire in Babylon, by God's command, burned up the Chaldeans, but bedewed the faithful, who sang: "Bless the Lord, all ye works of the Lord!"[^1016]
 
 *Troparion:*
@@ -29,15 +29,15 @@ Thou didst ineffably conceive the co-eternal Radiance of the glory of the Father
 *Another [Katavasia]:*
 *"Creation is acknowledged as truly set free..."*
 
-*At Ode 9, we do not sing "More honorable," but we sing the refrains of the feast, and of the Forerunner, and the heirmoi.*
+*At Ode 9, we do not sing "More honorable," but we sing the refrains of the feast, and of the Forerunner, and the irmoi.*
 
 *Refrain:*
 *Magnify, O my soul, her who is more honorable than the heavenly hosts, the all-pure Virgin Mother of God.*
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 Every tongue is at a loss to praise thee worthily, and even a mind from beyond this world is bewildered when singing thy praise, O Mother of God; yet, being good, accept our faith, for thou knowest our divine love; for thou art the protectress of Christians, and thee do we magnify![^1021]
 
-*Then the second choir sings the same refrain and heirmos.*
+*Then the second choir sings the same refrain and irmos.*
 
 === LEAF p162 ===
 **[Left Page — Fol. 141v]**
@@ -65,10 +65,10 @@ We the faithful are preserved by grace and by the seal; for as of old the Hebrew
 *Then the first choir sings the refrain of the second canon:*
 *Today the Master bows His neck beneath the hand of the Forerunner.*
 
-*And the Heirmos:*
+*And the Irmos:*
 Beyond all comprehension are the wonders of thy childbearing, O all-pure Bride, O blessed Mother; through whom having obtained all-perfect salvation, we worthily praise as our Benefactor, bringing as a gift a song of thanksgiving.[^1027]
 
-*Then the second choir sings the same refrain and heirmos.*
+*Then the second choir sings the same refrain and irmos.*
 
 *Refrain:*
 *Today John baptizes the Master in the streams of the Jordan.*
@@ -82,7 +82,7 @@ We have come to know the things revealed unto Moses by the bush;[^1028] come, ac
 *Troparion:*
 Anointing and perfecting human nature, O King without beginning, by communion with the Spirit, having washed it from darkness with pure streams, Thou hast put to shame the haughty power [of the adversary],[^1029] now to bestow it again in unceasing life.
 
-*Another [Canon of the Forerunner]. Ode 9. Heirmos:*
+*Another [Canon of the Forerunner]. Ode 9. Irmos:*
 God the Luminary Who shone forth before the sun, Who came unto us in the flesh, ineffably incarnate from the virginal womb: O blessed and all-pure one, thee, O Mother of God, do we magnify![^1030]
 
 *Refrain to the troparia of the Forerunner.*
@@ -111,7 +111,7 @@ Through compassion the Deliverer of all becomes man and receives a birth in the 
 *And at the descent both choirs sing together the refrain of the feast.*
 *Then the Katavasia:*
 *"Every tongue is at a loss..."*
-*Then the refrain to the Mother of God, and the Heirmos:*
+*Then the refrain to the Mother of God, and the Irmos:*
 *"Beyond all comprehension..."*
 *And a metania.*
 
@@ -170,7 +170,7 @@ Today Christ has come to the Jordan to be baptized; today John touches the crown
 *Where there is no All-Night Vigil, at Compline after "It is truly meet" and after the Trisagion we say the kontakion of the Forerunner; Glory..., Both now..., of the feast.*
 *(Mark!)[^1051]*
 *At Matins: at "God is the Lord," the Sunday troparion, twice; Glory..., of the Forerunner; Both now..., of the feast.*
-*After the usual stichologies, the Sunday Sessional Hymns with their Theotokia; and a reading from the Commentary on the Gospel according to Matthew, Sunday after Theophany. After the Polyeleos (the Amomos), their troparia, and the Hypakoe of the Tone; and we read in the Commentary on the Gospel, the Sunday of the series. But if the Sunday of the series is in the Octoechos, then we do not read the Gospel of the Sunday of the series. The Anavathmoi of the Tone, and the Prokeimenon. "Let every breath praise the Lord"; the Sunday Matins Gospel. "Having beheld the Resurrection of Christ," and the rest of the Sunday order. The Sunday canon with the heirmos on 4; and both canons of the feast on 6; and of the Forerunner, on 4. Katavasia of the feast, both choirs together.*
+*After the usual stichologies, the Sunday Sessional Hymns with their Theotokia; and a reading from the Commentary on the Gospel according to Matthew, Sunday after Theophany. After the Polyeleos (the Amomos), their troparia, and the Hypakoe of the Tone; and we read in the Commentary on the Gospel, the Sunday of the series. But if the Sunday of the series is in the Octoechos, then we do not read the Gospel of the Sunday of the series. The Anavathmoi of the Tone, and the Prokeimenon. "Let every breath praise the Lord"; the Sunday Matins Gospel. "Having beheld the Resurrection of Christ," and the rest of the Sunday order. The Sunday canon with the irmos on 4; and both canons of the feast on 6; and of the Forerunner, on 4. Katavasia of the feast, both choirs together.*
 *After Ode 3, the kontakion and ikos of the feast, and the Sessional Hymn of the Forerunner, twice; Glory..., Both now..., of the feast. And a reading on the Translation of the Hand of the Forerunner.[^1052]*
 *After Ode 6, the kontakion and ikos of the Forerunner. At Ode 9, we sing "More honorable." The Sunday Exapostilarion; Glory..., of the Forerunner; Both now..., of the feast.*
 *At the Praises, the Sunday stichera, 4; and of the feast, 4, with the festal verses written at evening at the Aposticha. Then we say the verse in Tone 8: "The righteous man shall be glad..."; and we sing the idiomelon sticheron of the Forerunner written at Glory at the Praises: "An angel didst thou come forth from a barren womb..." Glory..., the Gospel Sticheron; Both now...: "All-blessed art thou, O Virgin Mother of God..." Great Doxology, and troparion...*
@@ -202,7 +202,7 @@ Today Christ has come to the Jordan to be baptized; today John touches the crown
 **[Right Page — Fol. 144r]**
 ...troparia: "The assembly of the angels was amazed..."[^1055] The Hypakoe of the Tone, and a reading in the Commentary on the Gospel, the Sunday of the series.
 *(Mark! If the saint has a Polyeleos: after the Polyeleos, the troparia: "The assembly of the angels was amazed..."; and after the litany, all the Sessional Hymns of the saint, and a reading.)*
-*The Anavathmoi and the Prokeimenon of the Tone; "Let every breath praise the Lord"; the Sunday Matins Gospel; the Sunday sticheron; and the rest of the Sunday order. The Sunday canon with the heirmos on 4; and of the Mother of God on 2; and of the feast on 4; and of the saint on 4. Katavasia of the feast. If there be a Polyeleos or Doxology, we sing the Sunday canon with the heirmos on 4; and of the feast on 4; and of the saint on 6. After Ode 3, the kontakion and ikos of the feast, and of the saint if he has one, and the Sessional Hymn of the saint; Glory..., Both now..., of the feast; and a reading. After Ode 6, the Sunday kontakion and ikos, and the Prologue. At Ode 9, we sing "More honorable." The Sunday Exapostilarion; Glory..., of the saint, if he has one; if not, Glory..., Both now..., of the feast.*
+*The Anavathmoi and the Prokeimenon of the Tone; "Let every breath praise the Lord"; the Sunday Matins Gospel; the Sunday sticheron; and the rest of the Sunday order. The Sunday canon with the irmos on 4; and of the Mother of God on 2; and of the feast on 4; and of the saint on 4. Katavasia of the feast. If there be a Polyeleos or Doxology, we sing the Sunday canon with the irmos on 4; and of the feast on 4; and of the saint on 6. After Ode 3, the kontakion and ikos of the feast, and of the saint if he has one, and the Sessional Hymn of the saint; Glory..., Both now..., of the feast; and a reading. After Ode 6, the Sunday kontakion and ikos, and the Prologue. At Ode 9, we sing "More honorable." The Sunday Exapostilarion; Glory..., of the saint, if he has one; if not, Glory..., Both now..., of the feast.*
 *At the Praises, the Sunday stichera, 4; and of the saint, if he has them, 3 Prosomoia, and the Idiomelon at Glory, sung with his verses. If the saint has no Praises stichera, we sing the Sunday stichera, 4; and of the feast, 4, that day's morning Aposticha stichera with the festal verses; Glory..., the Gospel Sticheron; Both now...: "All-blessed art thou, O Virgin Mother of God..."; Great Doxology. After the Trisagion, the Sunday troparion only; litanies, and the dismissal, and the Catechesis, and the usual procession into the narthex; and the First Hour.*
 *(Mark! At the First Hour, the Sunday troparion; Glory..., of the feast; Both now..., the Theotokion of the Hours. After the "Our Father," the kontakion of the feast. Likewise also at the remaining Hours, we say the kontakion of the feast and of the Sunday alternating; if there be a Polyeleos, also of the saint.)*
 *At the Liturgy: The Beatitudes of the Tone on 6; and of the feast, the appointed Ode on 4. But if the saint has an Ode: the Sunday Beatitudes on 4; and of the feast, the appointed Ode on 4; and the saint's Ode 6 on 4. After the Entrance, the Sunday troparion, and of the feast; then of the temple, and of the saint if he has one. Glory..., the kontakion of the saint; Both now..., of the feast. But if the saint has no troparion and kontakion: Glory..., of the Sunday; Both now..., of the feast. Prokeimenon, Epistle, Alleluia, and Gospel of the Sunday after Theophany; then of the saint, if he has them; if not, of the series; and the Prokeimenon of the Tone is omitted. Communion Hymn: "Praise the Lord from the heavens!"; another of the saint, if he has one; if not, of the feast.*
@@ -285,8 +285,8 @@ Christ, Who enlightens the world, was revealed; from the height the Father bore 
 
 *Glory..., Both now..., the same.*
 
-*Canon of the feast with the heirmos on 6, Tone 2.*
-*Ode 1. Heirmos:*
+*Canon of the feast with the irmos on 6, Tone 2.*
+*Ode 1. Irmos:*
 The Lord, mighty in battles,[^1080] uncovered the bottom of the deep, and leads His own through dry ground, having covered the adversaries therein, for He has been glorified![^1081]
 
 *Troparion:*

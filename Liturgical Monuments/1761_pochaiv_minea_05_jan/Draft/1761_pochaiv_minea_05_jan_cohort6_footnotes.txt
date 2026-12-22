@@ -1,18 +1,18 @@
 [^266]: Completing the second troparion of Ode 8 of the Canon of the Holy Prophet Malachi from physical leaf p50 (Fol. 24v).
 [^267]: Theotokion of Ode 8 of the Canon of the Holy Prophet Malachi.
-[^268]: Ode 8 Heirmos of the Canon of the Holy Martyr Gordius.
+[^268]: Ode 8 Irmos of the Canon of the Holy Martyr Gordius.
 [^269]: First troparion of Ode 8 of the Canon of the Holy Martyr Gordius.
 [^270]: Concluding troparion of Ode 8 of the Canon of the Holy Martyr Gordius.
 [^271]: Theotokion of Ode 8 of the Canon of the Holy Martyr Gordius.
-[^272]: Ode 9 Heirmos of the Canon of the Forefeast of the Theophany.
+[^272]: Ode 9 Irmos of the Canon of the Forefeast of the Theophany.
 [^273]: First troparion of Ode 9 of the Forefeast Canon.
 [^274]: Third troparion of Ode 9 of the Forefeast Canon.
 [^275]: Fourth troparion of Ode 9 of the Forefeast Canon.
 [^276]: Completing the Theotokion of Ode 9 of the Forefeast Canon from physical leaf p51 (Fol. 25r).
-[^277]: Ode 9 Heirmos of the Canon of the Holy Prophet Malachi.
+[^277]: Ode 9 Irmos of the Canon of the Holy Prophet Malachi.
 [^278]: First troparion of Ode 9 of the Canon of the Holy Prophet Malachi.
 [^279]: Theotokion of Ode 9 of the Canon of the Holy Prophet Malachi.
-[^280]: Ode 9 Heirmos of the Canon of the Holy Martyr Gordius.
+[^280]: Ode 9 Irmos of the Canon of the Holy Martyr Gordius.
 [^281]: Second troparion of Ode 9 of the Canon of the Holy Martyr Gordius.
 [^282]: Theotokion of Ode 9 of the Canon of the Holy Martyr Gordius.
 [^283]: Sessional Hymn / Exapostilarion (Свѣти́ленъ) of the Forefeast.
@@ -46,37 +46,37 @@
 [^311]: Doxasticon at the Aposticha (Сла́ва, и҆ ны́нѣ) of the Forefeast, in Tone 6.
 [^312]: Troparion of the Holy Seventy Apostles, in Tone 3.
 [^313]: Troparion of the Forefeast of the Theophany, in Tone 3.
-[^314]: Rubric for the Canon at Compline (На повече́рїи), having the acrostic: "I sing the long song of Great Thursday" (Вели́кагѡ четве́ртка до́лгꙋю пѣ́снь пою̀), using the heirmoi of Great Thursday.
-[^315]: Ode 1 Heirmos of the Compline Canon, in Tone 6.
+[^314]: Rubric for the Canon at Compline (На повече́рїи), having the acrostic: "I sing the long song of Great Thursday" (Вели́кагѡ четве́ртка до́лгꙋю пѣ́снь пою̀), using the irmoi of Great Thursday.
+[^315]: Ode 1 Irmos of the Compline Canon, in Tone 6.
 [^316]: First troparion of Ode 1 of the Compline Canon.
 [^317]: Second troparion of Ode 1 of the Compline Canon.
 [^318]: Third troparion of Ode 1 of the Compline Canon.
-[^319]: Completing the Ode 3 Heirmos of the Compline Canon from physical leaf p56 (Fol. 27v).
+[^319]: Completing the Ode 3 Irmos of the Compline Canon from physical leaf p56 (Fol. 27v).
 [^320]: First troparion of Ode 3 of the Compline Canon.
 [^321]: Second troparion of Ode 3 of the Compline Canon.
-[^322]: Ode 4 Heirmos of the Compline Canon.
+[^322]: Ode 4 Irmos of the Compline Canon.
 [^323]: First troparion of Ode 4 of the Compline Canon.
 [^324]: Second troparion of Ode 4 of the Compline Canon.
 [^325]: Third troparion of Ode 4 of the Compline Canon.
-[^326]: Ode 5 Heirmos of the Compline Canon.
+[^326]: Ode 5 Irmos of the Compline Canon.
 [^327]: First troparion of Ode 5 of the Compline Canon.
 [^328]: Second troparion of Ode 5 of the Compline Canon.
-[^329]: Completing the Ode 6 Heirmos of the Compline Canon from physical leaf p57 (Fol. 28r).
+[^329]: Completing the Ode 6 Irmos of the Compline Canon from physical leaf p57 (Fol. 28r).
 [^330]: First troparion of Ode 6 of the Compline Canon.
 [^331]: Second troparion of Ode 6 of the Compline Canon.
-[^332]: Ode 7 Heirmos of the Compline Canon.
+[^332]: Ode 7 Irmos of the Compline Canon.
 [^333]: First troparion of Ode 7 of the Compline Canon.
 [^334]: Second troparion of Ode 7 of the Compline Canon.
 [^335]: Third troparion of Ode 7 of the Compline Canon.
-[^336]: Ode 8 Heirmos of the Compline Canon.
+[^336]: Ode 8 Irmos of the Compline Canon.
 [^337]: First troparion of Ode 8 of the Compline Canon.
 [^338]: Second troparion of Ode 8 of the Compline Canon.
 [^339]: Third troparion of Ode 8 of the Compline Canon.
-[^340]: Completing the Ode 9 Heirmos of the Compline Canon from physical leaf p58 (Fol. 28v).
+[^340]: Completing the Ode 9 Irmos of the Compline Canon from physical leaf p58 (Fol. 28v).
 [^341]: First troparion of Ode 9 of the Compline Canon.
 [^342]: Second troparion of Ode 9 of the Compline Canon.
 [^343]: Third troparion of Ode 9 of the Compline Canon.
-[^344]: Rubric concluding Ode 9 of the Compline Canon, repeating the Heirmos with a prostration (покло́нъ).
+[^344]: Rubric concluding Ode 9 of the Compline Canon, repeating the Irmos with a prostration (покло́нъ).
 [^345]: Rubric for the Troparia at "God is the Lord" (На бг҃ъ гдⷭ҇ь) at Matins of Day 4.
 [^346]: Sessional Hymn (Сѣда́ленъ) after the first Kathisma / Psalter reading at Matins, in Tone 4.
 [^347]: Sessional Hymn text, referencing the healing of Adam's reach unto the forbidden tree.
@@ -86,12 +86,12 @@
 [^351]: Sessional Hymn text addressed to the Holy Forerunner and Baptist John.
 [^352]: Completing the Doxasticon (Сла́ва и҆ ны́нѣ) after the second Kathisma from physical leaf p59 (Fol. 29r).
 [^353]: Rubric detailing the three Canons at Matins of Day 4: Forefeast (on 6), Seventy Apostles (on 4), and Venerable Theoctistus (on 4).
-[^354]: Ode 1 Heirmos of the Canon of the Forefeast of the Theophany, in Tone 6.
+[^354]: Ode 1 Irmos of the Canon of the Forefeast of the Theophany, in Tone 6.
 [^355]: First troparion of Ode 1 of the Forefeast Canon, beginning with Alpha (А/Да) in the alphabetical acrostic.
 [^356]: Second troparion of Ode 1 of the Forefeast Canon, beginning with Beta (В).
 [^357]: Third troparion of Ode 1 of the Forefeast Canon, beginning with Gamma / Syn (С).
 [^358]: Acrostic heading for the Canon of the Holy Seventy Apostles: "Let me praise the secondary disciples of Christ. Joseph" (Хрⷭ҇то́вы ᲂу҆ченикѝ вторы̑ѧ да похвалю̀. І҆ѡ́сифъ).
-[^359]: Ode 1 Heirmos of the Canon of the Holy Seventy Apostles, in Tone 4.
+[^359]: Ode 1 Irmos of the Canon of the Holy Seventy Apostles, in Tone 4.
 [^360]: First troparion of Ode 1 of the Canon of the Seventy Apostles.
 [^361]: Second troparion of Ode 1 of the Canon of the Seventy Apostles.
 [^362]: Third troparion of Ode 1 of the Canon of the Seventy Apostles.

@@ -2,11 +2,11 @@
 
 "...to destroy his substance in vain. And the devil answering said unto the Lord: 'Skin for skin, and all that a man hath will he give for his life. Not so only, but put forth Thine hand, and touch his flesh and his bones: surely he will bless Thee to Thy face?' And the Lord said unto the devil: 'Behold, I deliver him unto thee, only keep his life.' And the devil went out from the presence of the Lord, and smote Job with sore boils from his feet unto his head. And Job took himself a potsherd to scrape away his sores, and sat upon a dunghill outside the city. (And when much time had passed,) his wife said unto him: 'How long wilt thou endure, saying: "Behold, I wait a little longer, looking for the hope of my salvation"? For behold, thy memorial is perished from the earth, the sons and daughters, the pangs and labors of my womb, for whom in vain I labored with sorrows! Thou Thyself sittest in the rot of worms, passing the night under the open sky, while I wander about and am a servant-maid, going from place to place and from house to house, waiting for the sun to go down, that I may rest from my labors and the griefs that now compass me about! But say some word against the Lord, and die!' But Job looked upon her and said: 'Why hast thou spoken as one of the foolish women? If we have received good things from the hand of the Lord, shall we not endure evil things?' In all these things that befell him, Job sinned not, neither with his lips, and he gave no folly unto God." (Job 2:3–10)[^265]
 
-*Then the Deacon: "Let my prayer be set forth..." The Gospel according to Matthew, pericopa 108 (Matt. 26:6–16). And the rest of the Presanctified Gifts; and after the Transfer of the Holy Gifts, three prostrations. And at "Blessed be the name of the Lord," three prostrations. And when we rise at the refectory, in place of "It is truly meet," we chant the Ninth Ode Heirmos of that day. After the Trisagion, the Kontakion in the Triodion. And straightway prostrations made in church cease: both great prostrations, until the bells ring for Matins of the radiant Resurrection of Christ.*[^266]
+*Then the Deacon: "Let my prayer be set forth..." The Gospel according to Matthew, pericopa 108 (Matt. 26:6–16). And the rest of the Presanctified Gifts; and after the Transfer of the Holy Gifts, three prostrations. And at "Blessed be the name of the Lord," three prostrations. And when we rise at the refectory, in place of "It is truly meet," we chant the Ninth Ode Irmos of that day. After the Trisagion, the Kontakion in the Triodion. And straightway prostrations made in church cease: both great prostrations, until the bells ring for Matins of the radiant Resurrection of Christ.*[^266]
 
 *At Compline, which we chant in the Narthex:*[^267]
 *Three-Ode Canon. The Composition of the Lord Andrew. Tone 6.*
-*Ode 4. Heirmos:*[^268]
+*Ode 4. Irmos:*[^268]
 The Prophet, having heard of Thy coming, O Lord, was afraid, that Thou wast about to be born of a Virgin and appear unto men, and he said: "I heard the report of Thee and was afraid: glory to Thy power!"
 
 *Troparion 1:*
@@ -44,11 +44,11 @@ Undivided in Essence, unconfused in Persons, I theologize Thee, the one Triune G
 *Both now. Theotokion:*
 A conception beyond speech, a birth-giving beyond nature is Thine, O Birthgiver of God! For both were from the Spirit and not of seed, concealed from the laws of nature, as incorrupt and beyond the nature of every childbearing: for God was the One born of thee, O Virgin!
 
-*And again the same Heirmos, both choirs together.*
+*And again the same Irmos, both choirs together.*
 *Sessional Hymn, Tone 4, Podoben: "Thou hast appeared today" (Ꙗ҆ви́лся є҆сѝ дне́сь):*[^269]
 Eating as with Thy disciples, Thou didst mystically reveal Thy holy decease, whereby we have been set free, who honor Thy precious Sufferings!
 
-*Ode 8. Heirmos:*[^270]
+*Ode 8. Irmos:*[^270]
 Him Whom the heavenly hosts glorify, and before Whom Cherubim and Seraphim tremble, let every breath and creation praise, bless, and supreme exalt unto the ages!
 
 *Troparion 1:*
@@ -82,9 +82,9 @@ I venerate one God in Essence, three Hypostases distinct, other yet not diverse:
 *Both now. Theotokion:*
 Deliver us, O Jesus our Savior, from the deceit of the evil one and from calamity: receive the Theotokos praying unceasingly; for She is Thy Mother, and She is able to entreat Thee!
 
-*We praise, we bless, we worship the Lord, chanting and supremely exalting Him unto the ages. And again the Heirmos: Him Whom the heavenly hosts glorify... and a prostration.*
+*We praise, we bless, we worship the Lord, chanting and supremely exalting Him unto the ages. And again the Irmos: Him Whom the heavenly hosts glorify... and a prostration.*
 
-*Ode 9. Heirmos:*[^271]
+*Ode 9. Irmos:*[^271]
 The ineffable birth-giving of a seedless conception, the uncorrupted childbearing of a mother who knew not man: for the birth of God renews nature! Therefore all generations right-believingly magnify thee as the Bride of God.
 
 *Troparion 1:*
@@ -121,7 +121,7 @@ Let us glorify the Father, let us supremely exalt the Son, let us faithfully wor
 *Both now. Theotokion:*
 The heavenly Bridal Chamber and ever-virgin Bride, thou alone hast appeared, having carried God and given birth without change unto Him Who was incarnate of thee! Therefore all generations right-believingly magnify thee as the Mother unwedded of God.
 
-*And again the Heirmos: The ineffable birth-giving of a seedless conception...*
+*And again the Irmos: The ineffable birth-giving of a seedless conception...*
 *And the rest of Small Compline according to custom. And the Dismissal. And three prostrations.*
 *Be it known that from this day forward we do not chant the Midnight Office in church, but in cells, until Saint Thomas Sunday.*[^272]
 
@@ -133,8 +133,8 @@ The heavenly Bridal Chamber and ever-virgin Bride, thou alone hast appeared, hav
 When the glorious disciples were illumined at the washing of the feet at supper, then Judas the ungodly, diseased with the love of money, was darkened, and unto the lawless judges he delivers Thee, the righteous Judge! Behold, O lover of possessions, him that for their sake acquired hanging; flee from the unsated soul that dared such things against the Teacher: O Lord, Who art good towards all, glory to Thee!
 
 *Then Psalm 50. We do not say: "Save, O God, Thy people."*
-*Canon. The Composition of the Lord Cosmas. Tone 6. The Heirmos on 6. And the Troparia on 4 or on 6, according to the quantity. The Canon whose acrostic is: (ΤΗΙ МАКРАІ ПЕМПТHI МАКРОН ΥΜΝΟΝ ΕΞΑΔΩ). Which is: On the Long Thursday I chant a long hymn.*[^275]
-*Ode 1. Heirmos:*[^276]
+*Canon. The Composition of the Lord Cosmas. Tone 6. The Irmos on 6. And the Troparia on 4 or on 6, according to the quantity. The Canon whose acrostic is: (ΤΗΙ МАКРАІ ПЕМПТHI МАКРОН ΥΜΝΟΝ ΕΞΑΔΩ). Which is: On the Long Thursday I chant a long hymn.*[^275]
+*Ode 1. Irmos:*[^276]
 
 === LEAF p75 ===
 
@@ -149,9 +149,9 @@ Leading Her companions into mystery, the Wisdom of God prepares a soul-nourishin
 *Troparion 3 (A):*
 Let all us faithful give ear unto the uncreated and essential Wisdom of God calling with a lofty proclamation: for She cries out: "Taste and understand that I am Christ; cry aloud: Gloriously hath Christ our God been glorified!"
 
-*At the end, again both choirs together chant the Heirmos as Katavasia.*
+*At the end, again both choirs together chant the Irmos as Katavasia.*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Being Lord of all and God the Creator, the Passionless One, having impoverished Himself, united the created unto Himself, and being Himself the Passover for which He was about to die, He offered Himself beforehand, crying: "Eat My Body, and be established in faith!"
 
 *Troparion 1 (R):*
@@ -169,7 +169,7 @@ Humbling Thyself out of compassion, Thou didst wash the feet of Thy disciples, O
 *Both now, Tone 4, Podoben: "Thou hast appeared today" (Ꙗ҆ви́лся є҆сѝ дне́сь):*
 Eating, O Master, with Thy disciples, Thou didst mystically show forth Thy most pure slaughter, whereby we have been delivered from corruption, who honor Thy precious Sufferings!
 
-*Ode 4. Heirmos:*[^278]
+*Ode 4. Irmos:*[^278]
 Foreseeing the ineffable depth of Thy mystery, O Christ, the Prophet proclaimed: "Thou hast set a firm love of Thy strength, O merciful Father: for Thou hast sent Thine Only-begotten Son, O Good One, as a cleansing into the world!"
 
 *Troparion 1 (E):*
@@ -185,7 +185,7 @@ Partaking of the Cup, Thou didst cry unto the disciples, O Immortal One: "I will
 
 ...with you who are gods will I be," Thou didst say: "for the Father hath now sent Me, His Only-begotten, as a cleansing into the world!"
 
-*Ode 5. Heirmos:*[^279]
+*Ode 5. Irmos:*[^279]
 Bound with the bond of love, the Apostles, having offered themselves unto Christ Who rules over all, had their beautiful feet washed, preaching good tidings of peace unto all!
 
 *Troparion 1 (I):*
@@ -194,7 +194,7 @@ Holding the uncontainable water and that which is suspended high in the air, bri
 *Troparion 2 (M):*
 The Master shows unto the disciples an example of humility: He Who covers the heaven with clouds girds Himself with a towel, and bows His knees to wash the feet of His servants, He in Whose hand is the breath of all existing things!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 The lowest abyss of sins hath compassed me about, and no longer enduring the tempest, like Jonah unto the Master I cry aloud: "Lead me up from corruption!"
 
 *Troparion 1 (K):*
@@ -253,7 +253,7 @@ Having therefore seized Jesus bound, they lead Him unto the courtyard of the Hig
 And when morning was already come, from Annas they lead Christ unto the High Priest Caiaphas, where He also received spitting, and false witnesses were summoned; and at daybreak Caiaphas sends Him unto Pilate. And they that brought Him, it says, entered not into the Praetorium, that they might not be defiled, but that they might eat the Passover. It is gathered therefore that the High Priests and Pharisees then acted contrary to the Law, having transferred the Passover. For as the divine Chrysostom says: on that night it was proper for them to eat it, but for the sake of murdering Christ they transferred it; and that it was then necessary for them to eat, Christ showed, having eaten before the night of the supper, then mystically having taught the more perfect things, or as was proper in the legal type, even as it was said to be truly. For John says before the Feast of the Passover, on account of these things having happened on Thursday and its night.[^287]
 And we celebrate the commemoration of the dread and ineffable deeds, performing it with fear. By Thine ineffable compassion, O Christ our God, have mercy on us, now and ever, and unto ages of ages. Amen.
 
-*Ode 7. Heirmos:*[^288]
+*Ode 7. Irmos:*[^288]
 The Children in Babylon feared not the fiery furnace, but cast into the midst of the flame, being refreshed with dew they sang: "Blessed art Thou, O Lord God of our fathers!"
 
 *Troparion 1 (N):*
@@ -265,7 +265,7 @@ Unto you, His friends, Christ cried: "One of you shall betray Me!" Forgetting gl
 *Troparion 3 (M):*
 "He that with Me dips his hand into the dish with boldness, for him indeed it were good if he had never entered the gate of life!" This one He revealed who was the betrayer: "O God of our fathers!"
 
-*Ode 8. Heirmos:*[^289]
+*Ode 8. Irmos:*[^289]
 According to ancestral laws the most blessed youths in Babylon, receiving danger, disregarded the senseless command of the ruler, and gathered together in the unconsuming fire, they cried a worthy hymn unto the Sovereign: "Praise the Lord, all ye works, and supreme exalt Him unto all the ages!"
 
 *Troparion 1 (O):*
@@ -279,7 +279,7 @@ The dishonorable one received the Body that looses transgressions and the Divine
 
 === LEAF p80 ===
 
-*Ode 9. Heirmos:*[^290]
+*Ode 9. Irmos:*[^290]
 Come, O faithful, with exalted minds let us partake of the Master's hospitality and the immortal Table in the Upper Room, having learned the lofty word from the Word, Whom we magnify!
 
 *Troparion 1 (A):*

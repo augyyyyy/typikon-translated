@@ -52,7 +52,7 @@ Saying: "Remember me!"
 
 *By Thine exceeding and unsearchable compassions for our sake, O Christ our God, have mercy on us, now and ever and unto ages of ages. Amen.*
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The godly Children exposed the body of god-opposing malice; but the lawless assembly raging against Christ counsels vain things, plotting to slay Him Who holds life in His palm, Whom all creation blesses, glorifying Him unto the ages![^341]
 
 *Troparia:*
@@ -66,7 +66,7 @@ The godly Children exposed the body of god-opposing malice; but the lawless asse
 
 "Thou refusest now to be subdued, Simon Peter, yet shalt thou quickly do as it was spoken: for a maidservant coming unto thee shall terrify thee," the Lord said; "yet weeping bitterly, thou shalt find Me merciful, Whom all creation blesses, glorifying Him unto the ages!"
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 More honorable than the Cherubim, and beyond compare more glorious than the Seraphim, who without corruption gavest birth to God the Word, very Theotokos, thee do we magnify![^342]
 
 *Troparia:*
@@ -78,7 +78,7 @@ The priests and scribes delivered the Life granted unto the nations to be slain,
 
 Like many dogs they compassed Thee, and struck Thy cheek, O King, with buffeting; they questioned Thee and bare false witness against Thee; and having endured all, Thou didst save all!
 
-*Then the Heirmos:* More honorable than the Cherubim...
+*Then the Irmos:* More honorable than the Cherubim...
 
 *Exapostilarion (thrice):*
 The Wise Thief didst Thou make worthy of Paradise in a single hour, O Lord: and me also enlighten by the Tree of the Cross, and save me!
@@ -240,7 +240,7 @@ As a sheep led to the slaughter wast Thou, O Christ the King, and as a blameless
 When the transgressors seized Thee, enduring it Thou didst cry, O Lord: "Though ye strike the Shepherd and scatter the twelve sheep, My disciples, yet could I summon more than twelve legions of angels; but I long-suffered, that the secret and hidden things which I revealed unto you by My Prophets might be fulfilled: Lord, glory to Thee!"
 *Both now:* The same Sticheron.
 
-*Then the Prokimenon, Tone 4:* His heart gathered iniquity to itself. (Ps. 40:7 [LXX])
+*Then the Prokeimenon, Tone 4:* His heart gathered iniquity to itself. (Ps. 40:7 [LXX])
 *Verse:* Blessed is he that considers the poor and needy. (Ps. 40:2 [LXX])
 
 *Reading from the Prophecy of Zechariah (Zech. 11:10–14; 12:10; 13:7; 14:6–11):*[^351]

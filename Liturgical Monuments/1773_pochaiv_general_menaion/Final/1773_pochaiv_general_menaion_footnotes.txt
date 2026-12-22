@@ -34,23 +34,23 @@
 
 [^16]: Tone 6 model *Милосе́рдїя две́ри* (*The gates of compassion*, Greek *Τῆς εὐσπλαγχνίας τὴν πύλην*).
 
-[^17]: Ode 1 Heirmos of Tone 6, *Я́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ* (*When Israel traversed the deep on foot*, Greek *Ὡς ἐν ἠπείρῳ πεζεύσας*).
+[^17]: Ode 1 Irmos of Tone 6, *Я́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ* (*When Israel traversed the deep on foot*, Greek *Ὡς ἐν ἠπείρῳ πεζεύσας*).
 
-[^18]: Ode 3 Heirmos of Tone 6, *Нѣ́сть ст҃ъ, я́коже ты́* (*There is none holy like Thee*, Greek *Οὐκ ἔστιν ἅγιος ὡς σύ*).
+[^18]: Ode 3 Irmos of Tone 6, *Нѣ́сть ст҃ъ, я́коже ты́* (*There is none holy like Thee*, Greek *Οὐκ ἔστιν ἅγιος ὡς σύ*).
 
-[^19]: Ode 4 Heirmos of Tone 6, *Хрїсто́съ моя̀ си́ла* (*Christ is my power*, Greek *Χριστός μου δύναμις*).
+[^19]: Ode 4 Irmos of Tone 6, *Хрїсто́съ моя̀ си́ла* (*Christ is my power*, Greek *Χριστός μου δύναμις*).
 
-[^20]: Ode 5 Heirmos of Tone 6, *Бо́жїимъ свѣ́томъ твои́мъ* (*With Thy divine light*, Greek *Τῷ θείῳ φέγγει σου*).
+[^20]: Ode 5 Irmos of Tone 6, *Бо́жїимъ свѣ́томъ твои́мъ* (*With Thy divine light*, Greek *Τῷ θείῳ φέγγει σου*).
 
-[^21]: Ode 6 Heirmos of Tone 6, *Жите́йское мо́ре* (*Beholding the sea of life*, Greek *Τοῦ βίου τὴν θάλασσαν*).
+[^21]: Ode 6 Irmos of Tone 6, *Жите́йское мо́ре* (*Beholding the sea of life*, Greek *Τοῦ βίου τὴν θάλασσαν*).
 
 [^22]: Tone 4 model *Ꙗ҆ви́лся є҆сѝ дне́сь* (*Thou hast appeared today*, Greek *Ἐπεφάνης σήμερον*).
 
-[^23]: Ode 7 Heirmos of Tone 6, *Росода́тельнꙋ ᲂу҆́бѡ пе́щь* (*An angel made the furnace shed dew*, Greek *Δροσοβόλον μὲν τὴν κάμινον*).
+[^23]: Ode 7 Irmos of Tone 6, *Росода́тельнꙋ ᲂу҆́бѡ пе́щь* (*An angel made the furnace shed dew*, Greek *Δροσοβόλον μὲν τὴν κάμινον*).
 
-[^24]: Ode 8 Heirmos of Tone 6, *И҆з̾ пла́мене преподо́бнымъ ро́сꙋ* (*From the flame Thou didst pour forth dew*, Greek *Ἐκ φλογὸς τοῖς ὁσίοις*).
+[^24]: Ode 8 Irmos of Tone 6, *И҆з̾ пла́мене преподо́бнымъ ро́сꙋ* (*From the flame Thou didst pour forth dew*, Greek *Ἐκ φλογὸς τοῖς ὁσίοις*).
 
-[^25]: Ode 9 Heirmos of Tone 6, *Бо́га человѣ́кѡмъ невозмо́жно ви́дѣти* (*It is not possible for men to behold God*, Greek *Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον*).
+[^25]: Ode 9 Irmos of Tone 6, *Бо́га человѣ́кѡмъ невозмо́жно ви́дѣти* (*It is not possible for men to behold God*, Greek *Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον*).
 
 [^26]: Tone 8 model *Ѡ҆ пресла́внагѡ чꙋдесѐ* (*O marvelous wonder*, Greek *Ὢ τοῦ παραδόξου θαύματος*).
 
@@ -82,29 +82,29 @@
 
 [^40]: The rubrical distribution for the Matins Canons: four troparia are sung from the canon of the Theotokos (drawn from the Oktoechos or the Theotokion appendix), and eight troparia are sung from the canon of the Apostle.
 
-[^41]: Ode 1 Heirmos of Tone 8, *Пѣ́снь возсле́мъ лю́дїе* (*Let us send up a song, O ye peoples*, Greek *ᾎσμα ἀναπέμψωμεν λαοί*).
+[^41]: Ode 1 Irmos of Tone 8, *Пѣ́снь возсле́мъ лю́дїе* (*Let us send up a song, O ye peoples*, Greek *ᾎσμα ἀναπέμψωμεν λαοί*).
 
-[^42]: Ode 3 Heirmos of Tone 8, *Нѣ́сть ст҃ъ ꙗ҆́кѡ Гдⷭ҇ь* (*There is none holy like the Lord*, Greek *Οὐκ ἔστιν ἅγιος ὡς ὁ Κύριος*).
+[^42]: Ode 3 Irmos of Tone 8, *Нѣ́сть ст҃ъ ꙗ҆́кѡ Гдⷭ҇ь* (*There is none holy like the Lord*, Greek *Οὐκ ἔστιν ἅγιος ὡς ὁ Κύριος*).
 
 [^43]: Tone 3 melodic model (*Podoben*) *Бж҃е́ственныя вѣ́ры* (*Of the divine faith*, Greek *Θείας πίστεως*).
 
 [^44]: The Cross-Theotokion (*Staurotheotokion*) appointed following the Kathisma/Sessional Hymn after Ode 3 when the service is sung without a Polyeleos on Wednesday or Friday.
 
-[^45]: Ode 4 Heirmos of Tone 8, *И҆з̾ горы̀ приосѣне́нныя Сло́ве* (*From the mountain overshadowed, O Word*, Greek *Ἐξ ὄρους κατασκίου, Λόγε*).
+[^45]: Ode 4 Irmos of Tone 8, *И҆з̾ горы̀ приосѣне́нныя Сло́ве* (*From the mountain overshadowed, O Word*, Greek *Ἐξ ὄρους κατασκίου, Λόγε*).
 
-[^46]: Ode 5 Heirmos of Tone 8, *Ѡ҆ но́щи невѣ́дѣнїя* (*Out of the night of ignorance*, Greek *Ἐκ νυκτὸς ἀγνοίας*).
+[^46]: Ode 5 Irmos of Tone 8, *Ѡ҆ но́щи невѣ́дѣнїя* (*Out of the night of ignorance*, Greek *Ἐκ νυκτὸς ἀγνοίας*).
 
-[^47]: Ode 6 Heirmos of Tone 8, *Ри́зꙋ мнѣ̀ пода́ждь свѣ́тлꙋ* (*Grant me a robe of light*, Greek *Χιτῶνά μοι παράσχου φωτεινόν*).
+[^47]: Ode 6 Irmos of Tone 8, *Ри́зꙋ мнѣ̀ пода́ждь свѣ́тлꙋ* (*Grant me a robe of light*, Greek *Χιτῶνά μοι παράσχου φωτεινόν*).
 
 [^48]: The proper kontakion of the commemorated apostle is taken from the Menaion when appointed in the Typikon; otherwise the general kontakion of Tone 4 (*Ꙗ҆́кѡ ѕвѣздꙋ̀ пресвѣ́тлꙋю* / *As a most radiant star*) is sung.
 
 [^49]: Tone 4 melodic model (*Podoben*) *Ꙗ҆ви́лся є҆сѝ дне́сь* (*Thou hast appeared today*, Greek *Ἐπεφάνης σήμερον*).
 
-[^50]: Ode 7 Heirmos of Tone 8, *Ѻ҆́троцы є҆вре́йстїи въ пещѝ* (*The Hebrew youths in the furnace*, Greek *Παῖδες Ἑβραίων ἐν καμίνῳ*).
+[^50]: Ode 7 Irmos of Tone 8, *Ѻ҆́троцы є҆вре́йстїи въ пещѝ* (*The Hebrew youths in the furnace*, Greek *Παῖδες Ἑβραίων ἐν καμίνῳ*).
 
-[^51]: Ode 8 Heirmos of Tone 8, *Мꙋсікі́йскимъ ѻ҆рга́нѡмъ согласꙋ́ющимъ* (*While the musical instruments sounded in harmony*, Greek *Μουσικῶν ὀργάνων συμφωνούντων*).
+[^51]: Ode 8 Irmos of Tone 8, *Мꙋсікі́йскимъ ѻ҆рга́нѡмъ согласꙋ́ющимъ* (*While the musical instruments sounded in harmony*, Greek *Μουσικῶν ὀργάνων συμφωνούντων*).
 
-[^52]: Ode 9 Heirmos of Tone 8, *Вои́стиннꙋ Бцⷢ҇у тя̀ и҆сповѣ́дꙋемъ* (*Truly we confess thee to be the Birthgiver of God*, Greek *Κυρίως Θεοτόκον*).
+[^52]: Ode 9 Irmos of Tone 8, *Вои́стиннꙋ Бцⷢ҇у тя̀ и҆сповѣ́дꙋемъ* (*Truly we confess thee to be the Birthgiver of God*, Greek *Κυρίως Θεοτόκον*).
 
 [^53]: Melodic model (*Podoben*) of the Exapostilarion, *Дх҃омъ прозря̀* (*Having seen in spirit*).
 
@@ -142,29 +142,29 @@
 
 [^70]: The rubrical distribution for the Matins Canons: four troparia are sung from the canon of the Theotokos and eight from the canon of the Apostles.
 
-[^71]: Ode 1 Heirmos of Tone 4, *Мо́ря чермнꙋ́ю пꙋчи́нꙋ* (*Having traversed the deep of the Red Sea*, Greek *Ἄισομαί σοι Κύριε* / *Θαλάσσης τὸ ἐρυθραῖον πέλαγος*).
+[^71]: Ode 1 Irmos of Tone 4, *Мо́ря чермнꙋ́ю пꙋчи́нꙋ* (*Having traversed the deep of the Red Sea*, Greek *Ἄισομαί σοι Κύριε* / *Θαλάσσης τὸ ἐρυθραῖον πέλαγος*).
 
-[^72]: Ode 3 Heirmos of Tone 4, *Весели́тся ѡ҆ тебѣ̀ цр҃ковь твоѧ̀ Хрⷭ҇тѐ* (*Thy Church rejoices in Thee, O Christ*, Greek *Εὐφραίνεται ἐπὶ σοὶ ἡ Ἐκκλησία σου*).
+[^72]: Ode 3 Irmos of Tone 4, *Весели́тся ѡ҆ тебѣ̀ цр҃ковь твоѧ̀ Хрⷭ҇тѐ* (*Thy Church rejoices in Thee, O Christ*, Greek *Εὐφραίνεται ἐπὶ σοὶ ἡ Ἐκκλησία σου*).
 
 [^73]: Tone 8 melodic model (*Podoben*) *Премꙋ́дрости и҆ ра́зꙋма* (*Of Wisdom and Understanding*, Greek *Τὴν σοφίαν καὶ λόγον*).
 
 [^74]: Cross-Theotokion (*Staurotheotokion*) following the Kathisma/Sessional Hymn after Ode 3.
 
-[^75]: Ode 4 Heirmos of Tone 4, *Вознесе́на тя̀ ви́дѣвши цр҃ковь* (*Beholding Thee lifted up upon the Cross*, Greek *Ἐπαρθέντα σε ἰδοῦσα ἡ Ἐκκλησία*).
+[^75]: Ode 4 Irmos of Tone 4, *Вознесе́на тя̀ ви́дѣвши цр҃ковь* (*Beholding Thee lifted up upon the Cross*, Greek *Ἐπαρθέντα σε ἰδοῦσα ἡ Ἐκκλησία*).
 
-[^76]: Ode 5 Heirmos of Tone 4, *Ты̀ Гдⷭ҇и мо́й свѣ́тъ въ мі́ръ прише́лъ є҆сѝ* (*Thou, O my Lord, didst come into the world as a light*, Greek *Σὺ Κύριέ μου φῶς εἰς τὸν κόσμον ἐλήλυθας*).
+[^76]: Ode 5 Irmos of Tone 4, *Ты̀ Гдⷭ҇и мо́й свѣ́тъ въ мі́ръ прише́лъ є҆сѝ* (*Thou, O my Lord, didst come into the world as a light*, Greek *Σὺ Κύριέ μου φῶς εἰς τὸν κόσμον ἐλήλυθας*).
 
-[^77]: Ode 6 Heirmos of Tone 4, *Пожрꙋ́ ти со гла́сомъ хвале́нїя Гдⷭ҇и* (*I will sacrifice unto Thee with the voice of praise, O Lord*, Greek *Θύσω σοι, μετὰ φωνῆς αἰνέσεως Κύριε*).
+[^77]: Ode 6 Irmos of Tone 4, *Пожрꙋ́ ти со гла́сомъ хвале́нїя Гдⷭ҇и* (*I will sacrifice unto Thee with the voice of praise, O Lord*, Greek *Θύσω σοι, μετὰ φωνῆς αἰνέσεως Κύριε*).
 
 [^78]: When the Menaion appoints a proper kontakion for the commemorated apostles, it is sung; otherwise the general kontakion of Tone 4 (*Ло́зїе ꙗ҆ви́стеся* / *Ye appeared as branches*) is used.
 
 [^79]: The common dismissal kontakion for Two and Many Apostles, Tone 4 (*Ло́зїе ꙗ҆ви́стеся Хрⷭ҇то́ва вїногра́да мꙋ́дрїи* / *Ye appeared as branches of the vine of Christ, O wise ones*).
 
-[^80]: Ode 7 Heirmos of Tone 4, *Ѿ пещѝ а҆враа́мстїи ѻ҆́троцы* (*The Abrahamite youths in the Persian furnace*, Greek *Ἐν τῇ καμίνῳ, Ἀβραμιαῖοι Παῖδες*).
+[^80]: Ode 7 Irmos of Tone 4, *Ѿ пещѝ а҆враа́мстїи ѻ҆́троцы* (*The Abrahamite youths in the Persian furnace*, Greek *Ἐν τῇ καμίνῳ, Ἀβραμιαῖοι Παῖδες*).
 
-[^81]: Ode 8 Heirmos of Tone 4, *Рꙋ́цѣ распросте́ръ Данїи́лъ* (*Daniel, stretching forth his hands*, Greek *Χεῖρας ἐκπετάσας Δανιήλ*).
+[^81]: Ode 8 Irmos of Tone 4, *Рꙋ́цѣ распросте́ръ Данїи́лъ* (*Daniel, stretching forth his hands*, Greek *Χεῖρας ἐκπετάσας Δανιήλ*).
 
-[^82]: Ode 9 Heirmos of Tone 4, *Ка́мень нерꙋкосѣ́чный* (*A cornerstone was cut out without hands*, Greek *Λίθος ἀχειρότμητος*).
+[^82]: Ode 9 Irmos of Tone 4, *Ка́мень нерꙋкосѣ́чный* (*A cornerstone was cut out without hands*, Greek *Λίθος ἀχειρότμητος*).
 
 [^83]: Exapostilarion (Exaposteilarion) for Two and Many Apostles, *А҆́пⷭ҇лы Хрⷭ҇то́вы прїиди́те людїе воспои́мъ* (*Come, ye people, let us hymn the apostles of Christ*).
 
@@ -210,29 +210,29 @@
 
 [^104]: Rubrical distribution of troparia for the Matins Canons: 4 from the Canon of the Mother of God and 8 from the Canon of the Hierarch.
 
-[^105]: Ode 1 Heirmos of Tone 6, *Ꙗ҆́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ І҆и҃ль* (*Traversing the deep on foot as on dry land, Israel...*, Greek *Ὡς ἐν ἠπείρῳ πεζεύσας*).
+[^105]: Ode 1 Irmos of Tone 6, *Ꙗ҆́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ І҆и҃ль* (*Traversing the deep on foot as on dry land, Israel...*, Greek *Ὡς ἐν ἠπείρῳ πεζεύσας*).
 
-[^106]: Ode 3 Heirmos of Tone 6, *Нѣ́сть ст҃ъ, ꙗ҆́коже ты̀ Гдⷭ҇и Бж҃е мо́й* (*There is none holy as Thou, O Lord my God*, Greek *Οὐκ ἔστιν ἅγιος ὡς σύ*).
+[^106]: Ode 3 Irmos of Tone 6, *Нѣ́сть ст҃ъ, ꙗ҆́коже ты̀ Гдⷭ҇и Бж҃е мо́й* (*There is none holy as Thou, O Lord my God*, Greek *Οὐκ ἔστιν ἅγιος ὡς σύ*).
 
 [^107]: Tone 4 melodic model (*Podoben*) *Ꙗ҆ви́лся є҆сѝ* (*Thou hast appeared today*, Greek *Ἐπεφάνης σήμερον*).
 
 [^108]: Cross-Theotokion (*Staurotheotokion*) following the Kathisma/Sessional Hymn after Ode 3, *На дре́вѣ ви́дѧщи воздви́жена Сн҃а твоегѡ̀* (*Beholding Thy Son lifted up upon the Tree...*).
 
-[^109]: Ode 4 Heirmos of Tone 6, *Хрⷭ҇то́съ моѧ̀ си́ла Бг҃ъ и҆ Гдⷭ҇ь* (*Christ is my power, God and Lord*, Greek *Χριστός μου δύναμις, Θεὸς καὶ Κύριος*).
+[^109]: Ode 4 Irmos of Tone 6, *Хрⷭ҇то́съ моѧ̀ си́ла Бг҃ъ и҆ Гдⷭ҇ь* (*Christ is my power, God and Lord*, Greek *Χριστός μου δύναμις, Θεὸς καὶ Κύριος*).
 
-[^110]: Ode 5 Heirmos of Tone 6, *Бж҃їимъ свѣ́томъ твои́мъ бл҃же* (*With Thy divine light, O good One, illumine, I pray...*, Greek *Τῷ θείῳ φέγγει σου ἀγαθέ*).
+[^110]: Ode 5 Irmos of Tone 6, *Бж҃їимъ свѣ́томъ твои́мъ бл҃же* (*With Thy divine light, O good One, illumine, I pray...*, Greek *Τῷ θείῳ φέγγει σου ἀγαθέ*).
 
-[^111]: Ode 6 Heirmos of Tone 6, *Жите́йское мо́ре воздвиза́емое* (*Beholding the sea of life surging with the tempest of temptations...*, Greek *Τοῦ βίου τὴν θάλασσαν*).
+[^111]: Ode 6 Irmos of Tone 6, *Жите́йское мо́ре воздвиза́емое* (*Beholding the sea of life surging with the tempest of temptations...*, Greek *Τοῦ βίου τὴν θάλασσαν*).
 
 [^112]: When the Menaion appoints a proper kontakion for the commemorated hierarch, it is sung; otherwise the general kontakion of Tone 2 (*Бж҃е́ственный гро́мъ* / *Divine thunder*) is used.
 
 [^113]: Common dismissal kontakion for a Hierarch, Tone 2 (*Бж҃е́ственный гро́мъ, трꙋба̀ дх҃овнаѧ* / *Divine thunder, spiritual trumpet*), sung to the melodic model (*Podoben*) *Вы́шнихъ и҆щѧ̀* (*Seeking the highest*, Greek *Τὰ ἄνω ζητῶν*).
 
-[^114]: Ode 7 Heirmos of Tone 6, *Росода́тельнꙋ ᲂу҆́бѡ пе́щь содѣ́ла А҆́гг҃лъ* (*The angel made the furnace drop dew for the venerable youths...*, Greek *Δροσοβόλον μὲν τὴν κάμινον εἰργάσατο Ἄγγελος*).
+[^114]: Ode 7 Irmos of Tone 6, *Росода́тельнꙋ ᲂу҆́бѡ пе́щь содѣ́ла А҆́гг҃лъ* (*The angel made the furnace drop dew for the venerable youths...*, Greek *Δροσοβόλον μὲν τὴν κάμινον εἰργάσατο Ἄγγελος*).
 
-[^115]: Ode 8 Heirmos of Tone 6, *И҆з̾ пла́мене прпⷣбнымъ ро́сꙋ и҆сточи́лъ є҆сѝ* (*From the flame Thou didst pour forth dew for the venerable ones...*, Greek *Ἐκ φλογὸς τοῖς Ὁσίοις δρόσον ἐπήγασας*).
+[^115]: Ode 8 Irmos of Tone 6, *И҆з̾ пла́мене прпⷣбнымъ ро́сꙋ и҆сточи́лъ є҆сѝ* (*From the flame Thou didst pour forth dew for the venerable ones...*, Greek *Ἐκ φλογὸς τοῖς Ὁσίοις δρόσον ἐπήγασας*).
 
-[^116]: Ode 9 Heirmos of Tone 6, *Бг҃а человѣ́кѡмъ невозмо́жно ви́дѣти* (*It is not possible for men to see God...*, Greek *Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον*).
+[^116]: Ode 9 Irmos of Tone 6, *Бг҃а человѣ́кѡмъ невозмо́жно ви́дѣти* (*It is not possible for men to see God...*, Greek *Θεὸν ἀνθρώποις ἰδεῖν ἀδύνατον*).
 
 [^117]: Tone 3 melodic model (*Podoben*) for Exapostilaria, *Посѣти́лъ ны̀ є҆́сть съ высоты̀ Сп҃съ на́шъ* (*Our Savior has visited us from on high*, Greek *Ἐπεσκέψατο ἡμᾶς*).
 
@@ -278,27 +278,27 @@
 
 [^138]: Canon distribution rubric when celebrated with Polyeleos: Theotokos on 4, and the Saints on 8.
 
-[^139]: Ode 1 Heirmos, Tone 8: *Пои́мъ Го́сподеви, прове́дшемꙋ лю́ди своя̀ сквозѣ̀ чермно́е мо́ре...*
+[^139]: Ode 1 Irmos, Tone 8: *Пои́мъ Го́сподеви, прове́дшемꙋ лю́ди своя̀ сквозѣ̀ чермно́е мо́ре...*
 
-[^140]: Ode 3 Heirmos, Tone 8: *Оу҆твержде́нъ въ нача́лѣ небеса̀ ра́зꙋмомъ...*
+[^140]: Ode 3 Irmos, Tone 8: *Оу҆твержде́нъ въ нача́лѣ небеса̀ ра́зꙋмомъ...*
 
 [^141]: Cross-Theotokion for the Sessional hymn after Ode 3.
 
-[^142]: Ode 4 Heirmos, Tone 8: *Оу҆́слышахъ Го́споди смотре́нїя твоегѡ̀ та́инство...*
+[^142]: Ode 4 Irmos, Tone 8: *Оу҆́слышахъ Го́споди смотре́нїя твоегѡ̀ та́инство...*
 
-[^143]: Ode 5 Heirmos, Tone 8: *Оу҆́тренююще вопїе́мъ ти, Го́споди спаси́ ны...*
+[^143]: Ode 5 Irmos, Tone 8: *Оу҆́тренююще вопїе́мъ ти, Го́споди спаси́ ны...*
 
-[^144]: Ode 6 Heirmos, Tone 8: *Ри́зꙋ мнѣ̀ пода́ждь свѣ́тлꙋ, ѡ҆дѣя́йся свѣ́томъ ꙗ҆́кѡ ри́зою...*
+[^144]: Ode 6 Irmos, Tone 8: *Ри́зꙋ мнѣ̀ пода́ждь свѣ́тлꙋ, ѡ҆дѣя́йся свѣ́томъ ꙗ҆́кѡ ри́зою...*
 
 [^145]: Incipit rubric referring to the individual saint's kontakion prescribed in the Typikon (*во ᲂу҆ста́вѣ*).
 
 [^146]: Melodic model (*Podoben*): *Ꙗ҆́кѡ нача́тки* (As first-fruits), Tone 8.
 
-[^147]: Ode 7 Heirmos, Tone 8: *Въ нача́лѣ зе́млю ѡ҆снова́вый, и҆ небеса̀ сло́вомъ ᲂу҆тверди́вый...*
+[^147]: Ode 7 Irmos, Tone 8: *Въ нача́лѣ зе́млю ѡ҆снова́вый, и҆ небеса̀ сло́вомъ ᲂу҆тверди́вый...*
 
-[^148]: Ode 8 Heirmos, Tone 8: *На горѣ̀ ст҃ѣ́й просла́вльшася, и҆ въ кꙋпинѣ̀ ѻ҆гне́мъ...*
+[^148]: Ode 8 Irmos, Tone 8: *На горѣ̀ ст҃ѣ́й просла́вльшася, и҆ въ кꙋпинѣ̀ ѻ҆гне́мъ...*
 
-[^149]: Ode 9 Heirmos, Tone 8: *Проявле́нное на горѣ̀ законополо́жникꙋ во ѻ҆гнѝ и҆ кꙋпинѣ̀...*
+[^149]: Ode 9 Irmos, Tone 8: *Проявле́нное на горѣ̀ законополо́жникꙋ во ѻ҆гнѝ и҆ кꙋпинѣ̀...*
 
 [^150]: Melodic model (*Podoben*): *Тридне́венъ* (Having risen on the third day), Tone 6.
 
@@ -342,29 +342,29 @@
 
 [^170]: Canon distribution rubric when celebrated with Polyeleos: Theotokos on 4, and the Saint on 8.
 
-[^171]: Ode 1 Heirmos, Tone 8: *Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ, и҆ є҆гѵ́петскагѡ ѕла̀ и҆збѣжа́въ...*
+[^171]: Ode 1 Irmos, Tone 8: *Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ, и҆ є҆гѵ́петскагѡ ѕла̀ и҆збѣжа́въ...*
 
-[^172]: Ode 3 Heirmos, Tone 8: *Ты̀ є҆сѝ ᲂу҆твержде́нїе притека́ющихъ къ тебѣ̀, Го́споди...*
+[^172]: Ode 3 Irmos, Tone 8: *Ты̀ є҆сѝ ᲂу҆твержде́нїе притека́ющихъ къ тебѣ̀, Го́споди...*
 
 [^173]: Melodic model (*Podoben*): *Ско́рѡ предварѝ* (Speedily anticipate), Tone 4.
 
 [^174]: Cross-Theotokion for the Sessional hymn after Ode 3.
 
-[^175]: Ode 4 Heirmos, Tone 8: *Оу҆́слышахъ Го́споди смотре́нїя твоегѡ̀ та́инство...*
+[^175]: Ode 4 Irmos, Tone 8: *Оу҆́слышахъ Го́споди смотре́нїя твоегѡ̀ та́инство...*
 
-[^176]: Ode 5 Heirmos, Tone 8: *Оу҆́тренююще вопїе́мъ ти, Го́споди, спаси́ ны...*
+[^176]: Ode 5 Irmos, Tone 8: *Оу҆́тренююще вопїе́мъ ти, Го́споди, спаси́ ны...*
 
-[^177]: Ode 6 Heirmos, Tone 8: *Моли́твꙋ пролїю̀ ко Го́сподꙋ, и҆ томꙋ̀ возвѣщꙋ̀ печа́ли моя̑...*
+[^177]: Ode 6 Irmos, Tone 8: *Моли́твꙋ пролїю̀ ко Го́сподꙋ, и҆ томꙋ̀ возвѣщꙋ̀ печа́ли моя̑...*
 
 [^178]: Incipit rubric referring to the individual saint's kontakion prescribed in the Typikon (*во ᲂу҆ста́вѣ*).
 
 [^179]: Melodic model (*Podoben*): *Вы́шнихъ и҆щѧ̀* (Seeking the highest), Tone 2.
 
-[^180]: Ode 7 Heirmos, Tone 8: *Ѿ І҆ꙋде́и доше́дше ѻ҆́троцы въ Вавѷлѡ́нѣ и҆ногда̀...*
+[^180]: Ode 7 Irmos, Tone 8: *Ѿ І҆ꙋде́и доше́дше ѻ҆́троцы въ Вавѷлѡ́нѣ и҆ногда̀...*
 
-[^181]: Ode 8 Heirmos, Tone 8: *Богоглаго́ливіи ѻ҆́троцы въ пещѝ, со ѻ҆гне́мъ пла́мень попира́юще...*
+[^181]: Ode 8 Irmos, Tone 8: *Богоглаго́ливіи ѻ҆́троцы въ пещѝ, со ѻ҆гне́мъ пла́мень попира́юще...*
 
-[^182]: Ode 9 Heirmos, Tone 8: *Оу҆страши́ся вся́къ слꙋ́хъ неизрече́нна Бо́жїя снизхожде́нїя...*
+[^182]: Ode 9 Irmos, Tone 8: *Оу҆страши́ся вся́къ слꙋ́хъ неизрече́нна Бо́жїя снизхожде́нїя...*
 
 [^183]: Melodic model (*Podoben*): *Же́ны ᲂу҆слы́шите* (Give ear, ye women).
 
@@ -406,29 +406,29 @@
 
 [^202]: Canon distribution rubric when celebrated with Polyeleos: Theotokos on 4, and the Saints on 8.
 
-[^203]: Ode 1 Heirmos, Tone 2: *Грѧди́те лю́дїе, пои́мъ пѣ́снь Хрїстꙋ̀ Бо́гꙋ...*
+[^203]: Ode 1 Irmos, Tone 2: *Грѧди́те лю́дїе, пои́мъ пѣ́снь Хрїстꙋ̀ Бо́гꙋ...*
 
-[^204]: Ode 3 Heirmos, Tone 2: *Оу҆тверди́ на́съ въ тебѣ̀, Го́споди, дре́вомъ ᲂу҆мерщвле́й грѣ́хъ...*
+[^204]: Ode 3 Irmos, Tone 2: *Оу҆тверди́ на́съ въ тебѣ̀, Го́споди, дре́вомъ ᲂу҆мерщвле́й грѣ́хъ...*
 
 [^205]: Melodic model (*Podoben*): *Ꙗ҆ви́лся є҆сѝ дне́сь* (Thou hast appeared today), Tone 4.
 
 [^206]: Cross-Theotokion for the Sessional hymn after Ode 3.
 
-[^207]: Ode 4 Heirmos, Tone 2: *Оу҆слы́шахъ, Го́споди, сла́вное твоѐ смотре́нїе...*
+[^207]: Ode 4 Irmos, Tone 2: *Оу҆слы́шахъ, Го́споди, сла́вное твоѐ смотре́нїе...*
 
-[^208]: Ode 5 Heirmos, Tone 2: *Свѣ́та пода́телю, и҆ вѣкѡ́въ тво́рче, Го́споди...*
+[^208]: Ode 5 Irmos, Tone 2: *Свѣ́та пода́телю, и҆ вѣкѡ́въ тво́рче, Го́споди...*
 
-[^209]: Ode 6 Heirmos, Tone 2: *Въ бе́зднѣ грѣхо́внѣй валя́яся, неизслѣ́днꙋю милосе́рдїя твоегѡ̀ призыва́ю бе́зднꙋ...*
+[^209]: Ode 6 Irmos, Tone 2: *Въ бе́зднѣ грѣхо́внѣй валя́яся, неизслѣ́днꙋю милосе́рдїя твоегѡ̀ призыва́ю бе́зднꙋ...*
 
 [^210]: Incipit rubric referring to the common kontakion in the Typikon (*во ᲂу҆ста́вѣ*).
 
 [^211]: Melodic model (*Podoben*): *Вы́шнихъ и҆щѧ̀* (Seeking the highest), Tone 2.
 
-[^212]: Ode 7 Heirmos, Tone 2: *Ѻ҆́бразꙋ злато́мꙋ на по́лѣ Деи́рѣ слꙋжи́мꙋ...*
+[^212]: Ode 7 Irmos, Tone 2: *Ѻ҆́бразꙋ злато́мꙋ на по́лѣ Деи́рѣ слꙋжи́мꙋ...*
 
-[^213]: Ode 8 Heirmos, Tone 2: *Въ кꙋпинѣ̀ Мѡѷсе́ю Дѣ́вы чꙋ́до, на Сїна́йстѣй горѣ̀...*
+[^213]: Ode 8 Irmos, Tone 2: *Въ кꙋпинѣ̀ Мѡѷсе́ю Дѣ́вы чꙋ́до, на Сїна́йстѣй горѣ̀...*
 
-[^214]: Ode 9 Heirmos, Tone 2: *Бо́га Бо́га Сло́ва, неизрече́нною мꙋ́дростїю прише́дшаго ѡ҆бнови́ти А҆да́ма...*
+[^214]: Ode 9 Irmos, Tone 2: *Бо́га Бо́га Сло́ва, неизрече́нною мꙋ́дростїю прише́дшаго ѡ҆бнови́ти А҆да́ма...*
 
 [^215]: Melodic model (*Podoben*): *Посѣти́лъ ны є҆́сть* (He has visited us), Tone 3.
 
@@ -474,15 +474,15 @@
 
 [^236]: Canon distribution rubric when celebrated with Polyeleos: Theotokos on 4, and the Saint on 8.
 
-[^237]: Ode 1 Heirmos, Tone 5: *Коня̀ и҆ вса́дника въ мо́ре Чермно́е...*
+[^237]: Ode 1 Irmos, Tone 5: *Коня̀ и҆ вса́дника въ мо́ре Чермно́е...*
 
-[^238]: Ode 3 Heirmos, Tone 5: *Водрꙋзи́вый на ничесо́мже зе́млю повелѣ́нїемъ твои́мъ...*
+[^238]: Ode 3 Irmos, Tone 5: *Водрꙋзи́вый на ничесо́мже зе́млю повелѣ́нїемъ твои́мъ...*
 
 [^239]: Melodic model (*Podoben*): *Собезнача́льное Сло́во* (The Word co-unoriginate), Tone 5.
 
 [^240]: Cross-Theotokion for the Sessional hymn after Ode 3.
 
-[^241]: Ode 4 Heirmos, Tone 5: *Боже́ственное твоѐ разꙋмѣ́въ и҆стоща́нїе...*
+[^241]: Ode 4 Irmos, Tone 5: *Боже́ственное твоѐ разꙋмѣ́въ и҆стоща́нїе...*
 
 [^242]: Slavonic: *Конда́къ во ᲂу҆ста́вѣ* — The rubric directs the reader to the specific proper Kontakion in the local Typikon or Festal Menaion if an appointed proper hymn exists for the saint.
 
@@ -546,19 +546,19 @@
 
 [^272]: Rubric governing the Matins Canon: Canon of the Theotokos on 4, and the Holy Martyrs on 8.
 
-[^273]: Tone 5, Ode 1 Heirmos: *Спаси́телю Бг҃ꙋ* (*Spasiteliu Bogu* / *Tō Sōtēri Theō*).
+[^273]: Tone 5, Ode 1 Irmos: *Спаси́телю Бг҃ꙋ* (*Spasiteliu Bogu* / *Tō Sōtēri Theō*).
 
-[^274]: Tone 5, Ode 3 Heirmos: *Си́лою Крⷭ҇та̀ твоегѡ̀ Хрⷭ҇тѐ* (*Siloiu Kresta tvoego Khriste* / *Tē dynamei tou Staurou sou Christe*).
+[^274]: Tone 5, Ode 3 Irmos: *Си́лою Крⷭ҇та̀ твоегѡ̀ Хрⷭ҇тѐ* (*Siloiu Kresta tvoego Khriste* / *Tē dynamei tou Staurou sou Christe*).
 
 [^275]: Melodic model witness: Slavonic *Вознесы́йся на Крⷭ҇тъ* (*Voznesyisya na Krestъ*), Tone 4; Greek: Ὁ ὑψωθεὶς ἐν τῷ Σταυρῷ (*Ho hypsōtheis en tō Staurō*).
 
 [^276]: Stavrotheotokion (Cross-Theotokion) for the Wednesday and Friday liturgical cycles.
 
-[^277]: Tone 5, Ode 4 Heirmos: *Оу҆слы́шахъ слꙋ́хъ си́лы Крⷭ҇та̀* (*Uslyshakhъ slukhъ sily Kresta* / *Akēkoa tēn akoēn tēs dynameōs tou Staurou*).
+[^277]: Tone 5, Ode 4 Irmos: *Оу҆слы́шахъ слꙋ́хъ си́лы Крⷭ҇та̀* (*Uslyshakhъ slukhъ sily Kresta* / *Akēkoa tēn akoēn tēs dynameōs tou Staurou*).
 
-[^278]: Tone 5, Ode 5 Heirmos: *Оу҆́тренююще вопїе́мъ тѝ Гдⷭ҇и* (*Utreniushche vopiemъ ti Gospodi* / *Orthrizontes boōmen soi Kyrie*).
+[^278]: Tone 5, Ode 5 Irmos: *Оу҆́тренююще вопїе́мъ тѝ Гдⷭ҇и* (*Utreniushche vopiemъ ti Gospodi* / *Orthrizontes boōmen soi Kyrie*).
 
-[^279]: Tone 5, Ode 6 Heirmos: *Ѡ҆бы́де мя̀ бе́здна* (*Obyde mia bezdna* / *Ekyklōsen me abyssos*).
+[^279]: Tone 5, Ode 6 Irmos: *Ѡ҆бы́де мя̀ бе́здна* (*Obyde mia bezdna* / *Ekyklōsen me abyssos*).
 
 [^280]: Slavonic: *Конда́къ во ᲂу҆ста́вѣ* — The rubric directs the reader to the specific proper Kontakion in the local Typikon or Festal Menaion if an appointed proper hymn exists for the saints.
 
@@ -566,11 +566,11 @@
 
 [^282]: Melodic model witness: Slavonic *Вы́шнихъ и҆щѧ̀* (*Vyshnikhъ ishcha*), Tone 2; Greek: Τὰ ἄνω ζητῶν (*Ta anō zētōn*).
 
-[^283]: Tone 5, Ode 7 Heirmos: *Ѻ҆́з̾ па́ри ѻ҆́гненнѣй* (corr. *Ѡ҆́тъ па́ры ѻ҆́гненнѣй* / *Ek phlogos tois hosiois*).
+[^283]: Tone 5, Ode 7 Irmos: *Ѻ҆́з̾ па́ри ѻ҆́гненнѣй* (corr. *Ѡ҆́тъ па́ры ѻ҆́гненнѣй* / *Ek phlogos tois hosiois*).
 
-[^284]: Tone 5, Ode 8 Heirmos: *И҆з̾ ѻ҆ц҃а̀ пре́жде вѣ̑къ* (*Iz Otssa prezhde vѣkъ* / *Ton ek Patros pro aiōnōn*).
+[^284]: Tone 5, Ode 8 Irmos: *И҆з̾ ѻ҆ц҃а̀ пре́жде вѣ̑къ* (*Iz Otssa prezhde vѣkъ* / *Ton ek Patros pro aiōnōn*).
 
-[^285]: Tone 5, Ode 9 Heirmos: *Тя̀ па́че ᲂу҆ма̀ и҆ словесѐ* (*Tia pache uma i slovese* / *Se tēn hyper noun kai logon*).
+[^285]: Tone 5, Ode 9 Irmos: *Тя̀ па́че ᲂу҆ма̀ и҆ словесѐ* (*Tia pache uma i slovese* / *Se tēn hyper noun kai logon*).
 
 [^286]: Slavonic *Свѣти́ленъ* (*Svѣtilenъ*), corresponding to the Greek Photogogikon / Exapostilarion chanted at the conclusion of the Matins canon.
 
@@ -622,17 +622,17 @@
 
 [^310]: Rubric for Matins canon when celebrated with Polyeleos: Canon of the Theotokos on 4, and Canon of the Hieromartyr on 8.
 
-[^311]: Tone 2, Ode 1 Heirmos: *Грѧди́те лю́дїе* (*Griadite liudie* / *Deute laoi*).
+[^311]: Tone 2, Ode 1 Irmos: *Грѧди́те лю́дїе* (*Griadite liudie* / *Deute laoi*).
 
-[^312]: Tone 2, Ode 3 Heirmos: *Оу҆тверди́ на́съ въ тебѣ̀ гдⷭ҇и* (*Utverdi nas v tebѣ Gospodi* / *Stereōson hēmas en soi Kyrie*).
+[^312]: Tone 2, Ode 3 Irmos: *Оу҆тверди́ на́съ въ тебѣ̀ гдⷭ҇и* (*Utverdi nas v tebѣ Gospodi* / *Stereōson hēmas en soi Kyrie*).
 
 [^313]: Stavrotheotokion (Cross-Theotokion) for Tone 2.
 
-[^314]: Tone 2, Ode 4 Heirmos: *Оу҆слы́шахъ гдⷭ҇и сла́вное твоѐ смотре́нїе* (*Uslyshakh Gospodi slavnoe tvoe smotrenie* / *Eisakēkoa Kyrie tēn akoēn*).
+[^314]: Tone 2, Ode 4 Irmos: *Оу҆слы́шахъ гдⷭ҇и сла́вное твоѐ смотре́нїе* (*Uslyshakh Gospodi slavnoe tvoe smotrenie* / *Eisakēkoa Kyrie tēn akoēn*).
 
-[^315]: Tone 2, Ode 5 Heirmos: *Свѣ́та пода́телю* (*Svѣta podateliu* / *Ho tou phōtos chorēgos*).
+[^315]: Tone 2, Ode 5 Irmos: *Свѣ́та пода́телю* (*Svѣta podateliu* / *Ho tou phōtos chorēgos*).
 
-[^316]: Tone 2, Ode 6 Heirmos: *Въ бе́зднѣ грѣхо́внѣй валя́ѧсѧ* (*V bezdnѣ grѣkhovnѣi valiaiasia* / *En abyssō ptaismatōn kykloumenos*).
+[^316]: Tone 2, Ode 6 Irmos: *Въ бе́зднѣ грѣхо́внѣй валя́ѧсѧ* (*V bezdnѣ grѣkhovnѣi valiaiasia* / *En abyssō ptaismatōn kykloumenos*).
 
 [^317]: Rubric deferring to the proper Kontakion in the Typikon/Ustav.
 
@@ -640,11 +640,11 @@
 
 [^319]: Melodic model witness: Slavonic *Вознесы́йсѧ на крⷭ҇тъ* (*Voznesyisia na krest*), Tone 4; Greek: Ὁ ὑψωθεὶς ἐν τῷ Σταυρῷ (*Ho hypsōtheis en tō Staurō*).
 
-[^320]: Tone 2, Ode 7 Heirmos: *Ѡ҆́бразꙋ злато́мꙋ* (*Obrazu zlatomu* / *Eikoni chrysē*).
+[^320]: Tone 2, Ode 7 Irmos: *Ѡ҆́бразꙋ злато́мꙋ* (*Obrazu zlatomu* / *Eikoni chrysē*).
 
-[^321]: Tone 2, Ode 8 Heirmos: *Въ пе́щь ѻ҆́гненнꙋю* (*V peshch ognennuiu* / *Ton en kaminō tou pyros*).
+[^321]: Tone 2, Ode 8 Irmos: *Въ пе́щь ѻ҆́гненнꙋю* (*V peshch ognennuiu* / *Ton en kaminō tou pyros*).
 
-[^322]: Tone 2, Ode 9 Heirmos: *Бг҃а бг҃а сло́ва* (*Boga Boga Slova* / *Ton ek Theou Theon Logon*).
+[^322]: Tone 2, Ode 9 Irmos: *Бг҃а бг҃а сло́ва* (*Boga Boga Slova* / *Ton ek Theou Theon Logon*).
 
 [^323]: Melodic model witness: Slavonic *Не́бо ѕвѣзда́ми* (*Nebo zvѣzdami*), corresponding to the Greek Exapostilarion model Ὁ οὐρανὸν τοῖς ἄστροις (*Ho ouranon tois astrois*).
 
@@ -700,19 +700,19 @@
 
 [^349]: Rubric for Matins canon when celebrated with Polyeleos: Canon of the Theotokos on 4, and Canon of the Hieromartyrs on 8.
 
-[^350]: Tone 4, Ode 1 Heirmos: *Мо́рѧ чермнꙋ́ю пꙋчи́нꙋ* (*Moria chermnuiu puchinu* / *Thalassēs to erythraion pelagos*).
+[^350]: Tone 4, Ode 1 Irmos: *Мо́рѧ чермнꙋ́ю пꙋчи́нꙋ* (*Moria chermnuiu puchinu* / *Thalassēs to erythraion pelagos*).
 
-[^351]: Tone 4, Ode 3 Heirmos: *Весели́тсѧ ѡ҆ тебѣ̀ цр҃ковь твоѧ̀ Хрⷭ҇тѐ* (*Veselitsia o tebѣ tserkov tvoia Khriste* / *Euphrainetai epi soi hē Ekklēsia sou Christe*).
+[^351]: Tone 4, Ode 3 Irmos: *Весели́тсѧ ѡ҆ тебѣ̀ цр҃ковь твоѧ̀ Хрⷭ҇тѐ* (*Veselitsia o tebѣ tserkov tvoia Khriste* / *Euphrainetai epi soi hē Ekklēsia sou Christe*).
 
 [^352]: Melodic model witness: Slavonic *Бж҃е́ственныѧ вѣ́ры* (*Bozhestvennyia vѣry*), Tone 3; Greek: Θείας πίστεως (*Theias pisteōs*).
 
 [^353]: Stavrotheotokion (Cross-Theotokion) for Tone 3.
 
-[^354]: Tone 4, Ode 4 Heirmos: *Вознесе́на тѧ̀ ви́дѣвши цр҃ковь на крⷭ҇тѣ̀* (*Voznesena tia vidѣvshi tserkov na krestѣ* / *Eparthenta se idousa hē Ekklēsia*).
+[^354]: Tone 4, Ode 4 Irmos: *Вознесе́на тѧ̀ ви́дѣвши цр҃ковь на крⷭ҇тѣ̀* (*Voznesena tia vidѣvshi tserkov na krestѣ* / *Eparthenta se idousa hē Ekklēsia*).
 
-[^355]: Tone 4, Ode 5 Heirmos: *Ты̀ гдⷭ҇и мо́й свѣ́тъ въ мі́ръ прише́лъ є҆сѝ* (*Ty Gospodi moy svѣt v mir prishel esi* / *Sy Kyrie mou phōs eis ton kosmon elēlythas*).
+[^355]: Tone 4, Ode 5 Irmos: *Ты̀ гдⷭ҇и мо́й свѣ́тъ въ мі́ръ прише́лъ є҆сѝ* (*Ty Gospodi moy svѣt v mir prishel esi* / *Sy Kyrie mou phōs eis ton kosmon elēlythas*).
 
-[^356]: Tone 4, Ode 6 Heirmos: *Пожрꙋ́ ти со гла́сомъ хвале́нїѧ гдⷭ҇и* (*Pozhru ti so glasom khvalenïia Gospodi* / *Thysō soi meta phōnēs aineseōs Kyrie*).
+[^356]: Tone 4, Ode 6 Irmos: *Пожрꙋ́ ти со гла́сомъ хвале́нїѧ гдⷭ҇и* (*Pozhru ti so glasom khvalenïia Gospodi* / *Thysō soi meta phōnēs aineseōs Kyrie*).
 
 [^357]: Rubric deferring to the proper Kontakion in the Typikon/Ustav.
 
@@ -720,11 +720,11 @@
 
 [^359]: Melodic model witness: Slavonic *Дѣ́ва дне́сь* (*Dѣva dnes*), Tone 3; Greek: Ἡ Παρθένος σήμερον (*Hē Parthenos sēmeron*).
 
-[^360]: Tone 4, Ode 7 Heirmos: *Въ пещи́ а҆враа́мстїи ѻ҆́троцы* (*V peshchi avraamstïi otrotsy* / *En tē kaminō Avraamiaioi paides*).
+[^360]: Tone 4, Ode 7 Irmos: *Въ пещи́ а҆враа́мстїи ѻ҆́троцы* (*V peshchi avraamstïi otrotsy* / *En tē kaminō Avraamiaioi paides*).
 
-[^361]: Tone 4, Ode 8 Heirmos: *Рꙋ́цѣ распросте́ръ Данїи́лъ* (*Rutse rasproster Danïil* / *Cheiras ekpetasas Daniēl*).
+[^361]: Tone 4, Ode 8 Irmos: *Рꙋ́цѣ распросте́ръ Данїи́лъ* (*Rutse rasproster Danïil* / *Cheiras ekpetasas Daniēl*).
 
-[^362]: Tone 4, Ode 9 Heirmos: *Ка́мень нерꙋкосѣ́чный* (*Kamen nerukosѣchnyi* / *Lithos acheirotmētos*).
+[^362]: Tone 4, Ode 9 Irmos: *Ка́мень нерꙋкосѣ́чный* (*Kamen nerukosѣchnyi* / *Lithos acheirotmētos*).
 
 [^363]: Melodic model witness: Slavonic *Жены̀ ᲂу҆слы́шите* (*Zheny uslyshite*), Tone 2; Greek: Γυναῖκες ἀκουτίσθητε (*Gynaikes akoutisthēte*).
 
@@ -770,19 +770,19 @@
 
 [^384]: Matins Canon rubric for a Venerable-Martyr: Canon of the Theotokos on 4, and Canon of the Venerable-Martyr on 8.
 
-[^385]: Tone 6, Ode 1 Heirmos: *Ꙗ҆́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ І҆и҃ль* (*Iako po sukhu pesheshestvovav Izrail* / *Hōs en ēpeirō pezeusas*).
+[^385]: Tone 6, Ode 1 Irmos: *Ꙗ҆́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ І҆и҃ль* (*Iako po sukhu pesheshestvovav Izrail* / *Hōs en ēpeirō pezeusas*).
 
-[^386]: Tone 6, Ode 3 Heirmos: *Нѣ́сть ст҃ъ, ꙗ҆́коже ты̀ Гдⷭ҇и Бж҃е мо́й* (*Nѣst sviat, iako zhe Ty Gospodi Bozhe moy* / *Ouk estin hagios hōs sy Kyrie*).
+[^386]: Tone 6, Ode 3 Irmos: *Нѣ́сть ст҃ъ, ꙗ҆́коже ты̀ Гдⷭ҇и Бж҃е мо́й* (*Nѣst sviat, iako zhe Ty Gospodi Bozhe moy* / *Ouk estin hagios hōs sy Kyrie*).
 
 [^387]: Melodic model witness: Slavonic *Оу҆диви́ся І҆ѡ́сифъ* (*Udivisia Iosif*), Tone 4; Greek: Κατεπλάγη Ἰωσήφ (*Kateplagē Iōsēph*).
 
 [^388]: Tone 4 Sessional Theotokion matching the automelon *Оу҆диви́ся І҆ѡ́сифъ*.
 
-[^389]: Tone 6, Ode 4 Heirmos: *Хрⷭ҇то́съ моѧ̀ си́ла Бг҃ъ и҆ Гдⷭ҇ь* (*Khristos moia sila Bog i Gospod* / *Christos mou dynamis Theos kai Kyrios*).
+[^389]: Tone 6, Ode 4 Irmos: *Хрⷭ҇то́съ моѧ̀ си́ла Бг҃ъ и҆ Гдⷭ҇ь* (*Khristos moia sila Bog i Gospod* / *Christos mou dynamis Theos kai Kyrios*).
 
-[^390]: Tone 6, Ode 5 Heirmos: *Бж҃їимъ свѣ́томъ твои́мъ бл҃же* (*Bozhïim svѣtom tvoim blazhe* / *Tō theïō pheggei sou agathe*).
+[^390]: Tone 6, Ode 5 Irmos: *Бж҃їимъ свѣ́томъ твои́мъ бл҃же* (*Bozhïim svѣtom tvoim blazhe* / *Tō theïō pheggei sou agathe*).
 
-[^391]: Tone 6, Ode 6 Heirmos: *Жите́йское мо́ре* (*Zhitieyskoe more* / *Tēn tou biou thalassan*).
+[^391]: Tone 6, Ode 6 Irmos: *Жите́йское мо́ре* (*Zhitieyskoe more* / *Tēn tou biou thalassan*).
 
 [^392]: Rubric deferring to the proper Kontakion in the Typikon/Ustav.
 
@@ -790,11 +790,11 @@
 
 [^394]: Melodic model witness: Slavonic *Тве́рдыѧ* (*Tverdyia*), Tone 2; Greek: Τοὺς ἀσφαλεῖς (*Tous asphaleis*).
 
-[^395]: Tone 6, Ode 7 Heirmos: *Росода́тельнꙋ ᲂу҆́бѡ пе́щь содѣ́ла а҆́гг҃лъ* (*Rosodatelnu ubo peshch sodѣla angel* / *Drosobolon men tēn kaminon eirgasato*).
+[^395]: Tone 6, Ode 7 Irmos: *Росода́тельнꙋ ᲂу҆́бѡ пе́щь содѣ́ла а҆́гг҃лъ* (*Rosodatelnu ubo peshch sodѣla angel* / *Drosobolon men tēn kaminon eirgasato*).
 
-[^396]: Tone 6, Ode 8 Heirmos: *И҆з̾ пла́мене прпⷣбнымъ ро́сꙋ и҆сточи́лъ є҆сѝ* (*Iz plamene prepodobnym rosu istochil esi* / *Ek phlogos tois hosiois droson epēgasas*).
+[^396]: Tone 6, Ode 8 Irmos: *И҆з̾ пла́мене прпⷣбнымъ ро́сꙋ и҆сточи́лъ є҆сѝ* (*Iz plamene prepodobnym rosu istochil esi* / *Ek phlogos tois hosiois droson epēgasas*).
 
-[^397]: Tone 6, Ode 9 Heirmos: *Бг҃а человѣ́кѡмъ невозмо́жно ви́дѣти* (*Boga chelovѣkom nevozmozhno vidѣti* / *Theon anthrōpois idein adynaton*).
+[^397]: Tone 6, Ode 9 Irmos: *Бг҃а человѣ́кѡмъ невозмо́жно ви́дѣти* (*Boga chelovѣkom nevozmozhno vidѣti* / *Theon anthrōpois idein adynaton*).
 
 [^398]: Melodic model witness: Slavonic *Жены̀ ᲂу҆слы́шите* (*Zheny uslyshite*), Tone 2; Greek: Γυναῖκες ἀκουτίσθητε (*Gynaikes akoutisthēte*).
 
@@ -830,27 +830,27 @@
 
 [^414]: Matins Canon rubric for Multiple Venerable-Martyrs: Canon of the Theotokos on 4, and Canon of the Venerable-Martyrs on 8.
 
-[^415]: Tone 4, Ode 1 Heirmos: *Мо́рѧ чермнꙋ́ю пꙋчи́нꙋ* (*Moria chermnuiu puchinu* / *Thalassēs to erythraion pelagos*).
+[^415]: Tone 4, Ode 1 Irmos: *Мо́рѧ чермнꙋ́ю пꙋчи́нꙋ* (*Moria chermnuiu puchinu* / *Thalassēs to erythraion pelagos*).
 
-[^416]: Tone 4, Ode 3 Heirmos: *Не мꙋ́дростїю и҆ си́лою* (*Ne mudrostïiu i siloiu* / *Ouk en sophia kai dynamei*).
+[^416]: Tone 4, Ode 3 Irmos: *Не мꙋ́дростїю и҆ си́лою* (*Ne mudrostïiu i siloiu* / *Ouk en sophia kai dynamei*).
 
 [^417]: Melodic model witness: Slavonic *Ско́рѡ предварѝ* (*Skoro predvari*), Tone 4; Greek: Ταχὺ προκατάλαβε (*Tachy prokatalabe*).
 
-[^418]: Tone 4, Ode 4 Heirmos: *Вознесе́на тѧ̀ ви́дѣвши цр҃ковь на крⷭ҇тѣ* (*Voznesena tia vidѣvshi tserkov na krestѣ* / *Eparthenta se idousa hē Ekklēsia*).
+[^418]: Tone 4, Ode 4 Irmos: *Вознесе́на тѧ̀ ви́дѣвши цр҃ковь на крⷭ҇тѣ* (*Voznesena tia vidѣvshi tserkov na krestѣ* / *Eparthenta se idousa hē Ekklēsia*).
 
-[^419]: Tone 4, Ode 5 Heirmos: *Ты́ Гдⷭ҇и мо́й свѣ́тъ въ мї́ръ прише́лъ є҆сѝ* (*Ty Gospodi moy svѣt v mir prishel esi* / *Sy Kyrie mou phōs eis ton kosmon elēlythas*).
+[^419]: Tone 4, Ode 5 Irmos: *Ты́ Гдⷭ҇и мо́й свѣ́тъ въ мї́ръ прише́лъ є҆сѝ* (*Ty Gospodi moy svѣt v mir prishel esi* / *Sy Kyrie mou phōs eis ton kosmon elēlythas*).
 
-[^420]: Tone 4, Ode 6 Heirmos: *Пожрꙋ́ ти со гла́сомъ хвале́нїѧ Гдⷭ҇и* (*Pozhru ti so glasom khvalenïia Gospodi* / *Thysō soi meta phōnēs aineseōs Kyrie*).
+[^420]: Tone 4, Ode 6 Irmos: *Пожрꙋ́ ти со гла́сомъ хвале́нїѧ Гдⷭ҇и* (*Pozhru ti so glasom khvalenïia Gospodi* / *Thysō soi meta phōnēs aineseōs Kyrie*).
 
 [^421]: Codicological note: On this physical leaf (p82), the printed foliation skips numbers 75–79, jumping directly from fol. 74v to fol. 80r (`п҃`). The liturgical text, heirmoi, troparia, and quire catchwords (`Ѡ҆ве́ргше`, `не́жели`, `всѧ̑`) are entirely continuous without any textual omission.
 
 [^422]: Melodic model witness: Slavonic *Вы́шнихъ и҆щѧ̀* (*Vyshnikh ishchia*), Tone 2; Greek: Τὰ ἄνω ζητῶν (*Ta anō zētōn*).
 
-[^423]: Tone 4, Ode 7 Heirmos: *Въ пещѝ а҆враа́мстїи ѻ҆́троцы персі́дстѣй* (*V peshchi avraamstïi otrotsy persidstѣi* / *En tē kaminō avramiaioi paides*).
+[^423]: Tone 4, Ode 7 Irmos: *Въ пещѝ а҆враа́мстїи ѻ҆́троцы персі́дстѣй* (*V peshchi avraamstïi otrotsy persidstѣi* / *En tē kaminō avramiaioi paides*).
 
-[^424]: Tone 4, Ode 8 Heirmos: *Рꙋ́цѣ распросте́ръ Данїи́лъ* (*Rutse rasproster Daniil* / *Cheiras ekpetasas Daniēl*).
+[^424]: Tone 4, Ode 8 Irmos: *Рꙋ́цѣ распросте́ръ Данїи́лъ* (*Rutse rasproster Daniil* / *Cheiras ekpetasas Daniēl*).
 
-[^425]: Tone 4, Ode 9 Heirmos: *Ка́мень нерꙋкосѣ́чный ѿ несѣко́мыѧ горы̀* (*Kamen nerukosѣchnyi ot nesѣkomyia gory* / *Lithos acheirotmētos ex orous atoxeutou*).
+[^425]: Tone 4, Ode 9 Irmos: *Ка́мень нерꙋкосѣ́чный ѿ несѣко́мыѧ горы̀* (*Kamen nerukosѣchnyi ot nesѣkomyia gory* / *Lithos acheirotmētos ex orous atoxeutou*).
 
 [^426]: Melodic model witness: Slavonic *Дх҃омъ во ст҃и́лищи* (*Dukhom vo sviatilishchi*), Tone 3; Greek: Ἐν πνεύματι τῷ ἱερῷ (*En pneumati tō hierō*).
 
@@ -884,25 +884,25 @@
 
 [^441]: Matins Gospel lection: Mark pericope 21 (Mark 5:24–34).
 
-[^442]: Tone 8, Ode 1 Heirmos: *Пои́мъ Гдⷭ҇ви, прове́дшемꙋ лю́ди своѧ̑* (*Poim Gospodevi provedshemu liudi svoia* / *Asōmen tō Kyriō tō diagagonti ton laon*).
+[^442]: Tone 8, Ode 1 Irmos: *Пои́мъ Гдⷭ҇ви, прове́дшемꙋ лю́ди своѧ̑* (*Poim Gospodevi provedshemu liudi svoia* / *Asōmen tō Kyriō tō diagagonti ton laon*).
 
-[^443]: Tone 8, Ode 3 Heirmos: *Ты́ є҆сѝ ᲂу҆твержде́нїе* (*Ty esi utverzhdenïe* / *Sy ei to stereōma*).
+[^443]: Tone 8, Ode 3 Irmos: *Ты́ є҆сѝ ᲂу҆твержде́нїе* (*Ty esi utverzhdenïe* / *Sy ei to stereōma*).
 
 [^444]: Melodic model witness: Slavonic *Премꙋ́дрости* (*Premudrosti*), Tone 8; Greek: Τὴν Σοφίαν καὶ Λόγον (*Tēn Sophian kai Logon*).
 
-[^445]: Tone 8, Ode 4 Heirmos: *Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство* (*Uslyshakh Gospodi smotrenïia tvoego tainstvo* / *Eisakēkoa Kyrie tēn akoēn tēs sēs oikonomias*).
+[^445]: Tone 8, Ode 4 Irmos: *Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство* (*Uslyshakh Gospodi smotrenïia tvoego tainstvo* / *Eisakēkoa Kyrie tēn akoēn tēs sēs oikonomias*).
 
-[^446]: Tone 8, Ode 5 Heirmos: *Оу҆́тренююще вопїе́мъ ти Гдⷭ҇и* (*Utreniushche vopïem ti Gospodi* / *Orthrizontes boōmen soi Kyrie*).
+[^446]: Tone 8, Ode 5 Irmos: *Оу҆́тренююще вопїе́мъ ти Гдⷭ҇и* (*Utreniushche vopïem ti Gospodi* / *Orthrizontes boōmen soi Kyrie*).
 
-[^447]: Tone 8, Ode 6 Heirmos: *Ри́зꙋ мнѣ̀ пода́ждь свѣ́тлꙋ* (*Rizu mnѣ podazhd svѣtlu* / *Chitōna moi paraschou phōteinon*).
+[^447]: Tone 8, Ode 6 Irmos: *Ри́зꙋ мнѣ̀ пода́ждь свѣ́тлꙋ* (*Rizu mnѣ podazhd svѣtlu* / *Chitōna moi paraschou phōteinon*).
 
 [^448]: Melodic model witness: Slavonic *Вы́шнихъ и҆щѧ̀* (*Vyshnikh ishchia*), Tone 2; Greek: Τὰ ἄνω ζητῶν (*Ta anō zētōn*).
 
-[^449]: Tone 8, Ode 7 Heirmos: *Ѿ і҆ꙋде́и доше́дше ѻ҆́троцы* (*Ot iudei dodeshdoshe otrotsy* / *Oi ek tēs Ioudaias katantēsantes paides*).
+[^449]: Tone 8, Ode 7 Irmos: *Ѿ і҆ꙋде́и доше́дше ѻ҆́троцы* (*Ot iudei dodeshdoshe otrotsy* / *Oi ek tēs Ioudaias katantēsantes paides*).
 
-[^450]: Tone 8, Ode 8 Heirmos: *Цр҃ѧ нбⷭ҇наго* (*Tsaria nebesnago* / *Ton Basilea tōn ouranōn*).
+[^450]: Tone 8, Ode 8 Irmos: *Цр҃ѧ нбⷭ҇наго* (*Tsaria nebesnago* / *Ton Basilea tōn ouranōn*).
 
-[^451]: Tone 8, Ode 9 Heirmos: *Тѧ̀ неискꙋсобра́чнꙋю Мт҃рь Бг҃а вы́шнягѡ* (*Tia neiskusobrachnuiu Mater Boga vyshniago* / *Se tēn apeirogamon Mētera tou Theou tou hypsistou*).
+[^451]: Tone 8, Ode 9 Irmos: *Тѧ̀ неискꙋсобра́чнꙋю Мт҃рь Бг҃а вы́шнягѡ* (*Tia neiskusobrachnuiu Mater Boga vyshniago* / *Se tēn apeirogamon Mētera tou Theou tou hypsistou*).
 
 [^452]: Stichera Automela at the Praises, Tone 3.
 
@@ -934,23 +934,23 @@
 
 [^466]: Slavonic liturgical pericope 104 (зача́ло рд҃) corresponds to Matthew 25:1–13 (the Parable of the Ten Virgins).
 
-[^467]: Heirmos of Tone 4, Ode 1: "I shall open my mouth..." (Ѡ҆тве́рзꙋ ᲂу҆ста̀ моѧ̑...).
+[^467]: Irmos of Tone 4, Ode 1: "I shall open my mouth..." (Ѡ҆тве́рзꙋ ᲂу҆ста̀ моѧ̑...).
 
-[^468]: Heirmos of Tone 4, Ode 3: "The bow of the mighty has grown weak..." (Лꙋ́къ си́лныхъ и҆знемо́же...).
+[^468]: Irmos of Tone 4, Ode 3: "The bow of the mighty has grown weak..." (Лꙋ́къ си́лныхъ и҆знемо́же...).
 
-[^469]: Heirmos of Tone 4, Ode 4: "He Who sits in glory..." (Сѣдѧ́й во сла́вѣ...).
+[^469]: Irmos of Tone 4, Ode 4: "He Who sits in glory..." (Сѣдѧ́й во сла́вѣ...).
 
-[^470]: Heirmos of Tone 4, Ode 5: "The ungodly shall not behold..." (Нечести́вїи не ᲂу҆́зрѧтъ...).
+[^470]: Irmos of Tone 4, Ode 5: "The ungodly shall not behold..." (Нечести́вїи не ᲂу҆́зрѧтъ...).
 
-[^471]: Heirmos of Tone 4, Ode 6: "I shall sacrifice unto Thee with the voice of praise..." (Пожрꙋ́ ти со гла́сомъ хвале́нїа...).
+[^471]: Irmos of Tone 4, Ode 6: "I shall sacrifice unto Thee with the voice of praise..." (Пожрꙋ́ ти со гла́сомъ хвале́нїа...).
 
 [^472]: Melodic model *Tone 4, Podoben: "Thou hast appeared today" (Ꙗ҆ви́лся є҆сѝ дне́сь вселе́ннѣй)*.
 
-[^473]: Heirmos of Tone 4, Ode 7: "O Thou Who didst save Thy children of Abraham..." (Спасы́й во ѻ҆гнѝ а҆враа́мскїѧ твоѧ̑ ѻ҆́троки...).
+[^473]: Irmos of Tone 4, Ode 7: "O Thou Who didst save Thy children of Abraham..." (Спасы́й во ѻ҆гнѝ а҆враа́мскїѧ твоѧ̑ ѻ҆́троки...).
 
-[^474]: Heirmos of Tone 4, Ode 8: "The birthgiving of the Mother of God saved the pious children in the furnace..." (Ѻ҆́троки бл҃гочести́выѧ въ пещѝ...).
+[^474]: Irmos of Tone 4, Ode 8: "The birthgiving of the Mother of God saved the pious children in the furnace..." (Ѻ҆́троки бл҃гочести́выѧ въ пещѝ...).
 
-[^475]: Heirmos of Tone 4, Ode 9: "Eve by the disease of disobedience..." (Є҆́ѵа ᲂу҆́бѡ недꙋ́гомъ преслꙋша́нїа...).
+[^475]: Irmos of Tone 4, Ode 9: "Eve by the disease of disobedience..." (Є҆́ѵа ᲂу҆́бѡ недꙋ́гомъ преслꙋша́нїа...).
 
 [^476]: Melodic model *Tone 4, Podoben: "As one valiant" (Ꙗ҆́кѡ до́блѧ средѝ мꙋ́ченикѡвъ)*.
 
@@ -978,25 +978,25 @@
 
 [^488]: Slavonic liturgical pericope 104 (зача́ло рд҃) corresponds to Matthew 25:1–13 (the Parable of the Ten Virgins).
 
-[^489]: Heirmos of Tone 8, Ode 1: "The charioteer Pharaoh..." (Колеснични́телѧ фараѡ́на погрузѝ...).
+[^489]: Irmos of Tone 8, Ode 1: "The charioteer Pharaoh..." (Колеснични́телѧ фараѡ́на погрузѝ...).
 
-[^490]: Heirmos of Tone 8, Ode 3: "O Lord, Maker of the vault of heaven..." (Нбⷭ҇нагѡ крꙋ́га верхотво́рче Гдⷭ҇и...).
+[^490]: Irmos of Tone 8, Ode 3: "O Lord, Maker of the vault of heaven..." (Нбⷭ҇нагѡ крꙋ́га верхотво́рче Гдⷭ҇и...).
 
 [^491]: Melodic model *Tone 4, Podoben: "Thou Who wast lifted up" (Вознесы́йсѧ на крⷭ҇тъ во́лею)*.
 
-[^492]: Heirmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
+[^492]: Irmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
 
-[^493]: Heirmos of Tone 8, Ode 5: "Waking early we cry unto Thee..." (Оу҆́тренююще вопїе́мъ тѝ...).
+[^493]: Irmos of Tone 8, Ode 5: "Waking early we cry unto Thee..." (Оу҆́тренююще вопїе́мъ тѝ...).
 
-[^494]: Heirmos of Tone 8, Ode 6: "Grant me a robe of light..." (Ри́зꙋ мнѣ̀ пода́ждь свѣ́тлꙋ...).
+[^494]: Irmos of Tone 8, Ode 6: "Grant me a robe of light..." (Ри́зꙋ мнѣ̀ пода́ждь свѣ́тлꙋ...).
 
 [^495]: Melodic model *Tone 2, Podoben: "Having received grace" (Бл҃года́ть прїе́мше и҆збавле́нїѧ)*.
 
-[^496]: Heirmos of Tone 8, Ode 7: "The Hebrew children in the furnace..." (Ѻ҆́троцы є҆вре́йстїи въ пещѝ...).
+[^496]: Irmos of Tone 8, Ode 7: "The Hebrew children in the furnace..." (Ѻ҆́троцы є҆вре́йстїи въ пещѝ...).
 
-[^497]: Heirmos of Tone 8, Ode 8: "The God-proclaiming children in the furnace..." (Бгоглаго́ливїи ѻ҆́троцы въ пещѝ...).
+[^497]: Irmos of Tone 8, Ode 8: "The God-proclaiming children in the furnace..." (Бгоглаго́ливїи ѻ҆́троцы въ пещѝ...).
 
-[^498]: Heirmos of Tone 8, Ode 9: "Every ear was terrified..." (Оу҆страши́ся всѧ́къ слꙋ́хъ...).
+[^498]: Irmos of Tone 8, Ode 9: "Every ear was terrified..." (Оу҆страши́ся всѧ́къ слꙋ́хъ...).
 
 [^499]: Slavonic liturgical term `Свѣти́ленъ` corresponds to the Greek `Exapostilarion` (or Exaposteilarion).
 
@@ -1046,21 +1046,21 @@
 
 [^522]: Matthew 25:1–13 (the Parable of the Ten Virgins).
 
-[^523]: Heirmos of Tone 8, Ode 1: "The charioteer Pharaoh..." (Колесницегони́телѧ фараѡ́на погрꙋзѝ...).
+[^523]: Irmos of Tone 8, Ode 1: "The charioteer Pharaoh..." (Колесницегони́телѧ фараѡ́на погрꙋзѝ...).
 
-[^524]: Heirmos of Tone 8, Ode 3: "O Lord, Maker of the vault of heaven..." (Нбⷭ҇нагѡ крꙋ́га верхотво́рче Гдⷭ҇и...).
+[^524]: Irmos of Tone 8, Ode 3: "O Lord, Maker of the vault of heaven..." (Нбⷭ҇нагѡ крꙋ́га верхотво́рче Гдⷭ҇и...).
 
-[^525]: Heirmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
+[^525]: Irmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
 
-[^526]: Heirmos of Tone 8, Ode 5: "Why hast Thou cast me off..." (Вскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ...).
+[^526]: Irmos of Tone 8, Ode 5: "Why hast Thou cast me off..." (Вскꙋ́ю мѧ̀ ѿри́нꙋлъ є҆сѝ...).
 
-[^527]: Heirmos of Tone 8, Ode 6: "I shall pour out my prayer unto the Lord..." (Мл҃твꙋ пролїю̀ ко Гдⷭ҇ꙋ...).
+[^527]: Irmos of Tone 8, Ode 6: "I shall pour out my prayer unto the Lord..." (Мл҃твꙋ пролїю̀ ко Гдⷭ҇ꙋ...).
 
-[^528]: Heirmos of Tone 8, Ode 7: "The children who came down from Judea..." (Ѿ і҆ꙋде́и доше́дше ѻ҆́троцы...).
+[^528]: Irmos of Tone 8, Ode 7: "The children who came down from Judea..." (Ѿ і҆ꙋде́и доше́дше ѻ҆́троцы...).
 
-[^529]: Heirmos of Tone 8, Ode 8: "Having become conquerors of the tyrant..." (Побѣди́тели мꙋчи́телѧ и҆ пла́мене...).
+[^529]: Irmos of Tone 8, Ode 8: "Having become conquerors of the tyrant..." (Побѣди́тели мꙋчи́телѧ и҆ пла́мене...).
 
-[^530]: Heirmos of Tone 8, Ode 9: "Truly we confess thee to be the Mother of God..." (Вои́стиннꙋ Бцⷣꙋ тѧ̀ и҆сповѣ́дꙋемъ...).
+[^530]: Irmos of Tone 8, Ode 9: "Truly we confess thee to be the Mother of God..." (Вои́стиннꙋ Бцⷣꙋ тѧ̀ и҆сповѣ́дꙋемъ...).
 
 [^531]: Slavonic liturgical term `Свѣти́ленъ` corresponds to the Greek `Exapostilarion`.
 
@@ -1110,25 +1110,25 @@
 
 [^554]: Sticheron incipit from Vespers Aposticha Glory (Tone 6) at fol. 106v (physical leaf p109).
 
-[^555]: Heirmos of Tone 8, Ode 1: "Let us sing unto the Lord..." (Пои́мъ Гдⷭ҇ви, прове́дшемꙋ лю́ди своѧ̑...).
+[^555]: Irmos of Tone 8, Ode 1: "Let us sing unto the Lord..." (Пои́мъ Гдⷭ҇ви, прове́дшемꙋ лю́ди своѧ̑...).
 
-[^556]: Heirmos of Tone 8, Ode 3: "Thou art the confirmation of those that run unto Thee..." (Ты̀ є҆сѝ ᲂу҆твержде́нїе притека́ющихъ къ тебѣ̀...).
+[^556]: Irmos of Tone 8, Ode 3: "Thou art the confirmation of those that run unto Thee..." (Ты̀ є҆сѝ ᲂу҆твержде́нїе притека́ющихъ къ тебѣ̀...).
 
 [^557]: Sessional hymn following the third ode of the Canon (Tone 4).
 
-[^558]: Heirmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
+[^558]: Irmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
 
-[^559]: Heirmos of Tone 8, Ode 5: "Rising early, we cry unto Thee: O Lord, save us..." (Оу҆́тренююще вопїе́мъ ти: Гдⷭ҇и спаси́ ны...).
+[^559]: Irmos of Tone 8, Ode 5: "Rising early, we cry unto Thee: O Lord, save us..." (Оу҆́тренююще вопїе́мъ ти: Гдⷭ҇и спаси́ ны...).
 
-[^560]: Heirmos of Tone 8, Ode 6: "Grant me a radiant robe..." (Ри́зꙋ мнѣ̀ пода́ждь свѣ́тлꙋ...).
+[^560]: Irmos of Tone 8, Ode 6: "Grant me a radiant robe..." (Ри́зꙋ мнѣ̀ пода́ждь свѣ́тлꙋ...).
 
 [^561]: Melodic model *Tone 4, Podoben: "Speedily anticipate" (Ско́рѡ предварѝ)*.
 
-[^562]: Heirmos of Tone 8, Ode 7: "The Hebrew children in the furnace boldly trampled upon the flame..." (Ѻ҆́троцы є҆вре́йстїи въ пещѝ попра́ша пла́мень...).
+[^562]: Irmos of Tone 8, Ode 7: "The Hebrew children in the furnace boldly trampled upon the flame..." (Ѻ҆́троцы є҆вре́йстїи въ пещѝ попра́ша пла́мень...).
 
-[^563]: Heirmos of Tone 8, Ode 8: "The Chaldean tyrant furiously kindled the furnace sevenfold..." (Седмери́цею пе́щь халдѐйскїй мꙋчи́тель...).
+[^563]: Irmos of Tone 8, Ode 8: "The Chaldean tyrant furiously kindled the furnace sevenfold..." (Седмери́цею пе́щь халдѐйскїй мꙋчи́тель...).
 
-[^564]: Heirmos of Tone 8, Ode 9: "Heaven was astounded at this..." (Оу҆жасе́ся ѡ҆ се́мъ нб҃о...).
+[^564]: Irmos of Tone 8, Ode 9: "Heaven was astounded at this..." (Оу҆жасе́ся ѡ҆ се́мъ нб҃о...).
 
 [^565]: Slavonic liturgical term `Свѣти́ленъ` corresponds to the Greek `Exapostilarion`.
 
@@ -1182,25 +1182,25 @@
 
 [^590]: Luke 12:8–12 (pericope 64).
 
-[^591]: Heirmos of Tone 6, Ode 1: "Having traversed the deep on foot as on dry land..." (Ꙗ҆́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ...).
+[^591]: Irmos of Tone 6, Ode 1: "Having traversed the deep on foot as on dry land..." (Ꙗ҆́кѡ по сꙋ́хꙋ пѣшеше́ствовавъ...).
 
-[^592]: Heirmos of Tone 6, Ode 3: "There is none holy like Thee, O Lord my God..." (Нѣ́сть ст҃ъ, ꙗ҆́коже ты̀ Гдⷭ҇и Бж҃е мо́й...).
+[^592]: Irmos of Tone 6, Ode 3: "There is none holy like Thee, O Lord my God..." (Нѣ́сть ст҃ъ, ꙗ҆́коже ты̀ Гдⷭ҇и Бж҃е мо́й...).
 
 [^593]: Melodic model *Tone 4, Podoben: "Thou hast appeared today" (Ꙗ҆ви́лся є҆сѝ)*.
 
-[^594]: Heirmos of Tone 6, Ode 4: "Christ is my power, God and Lord..." (Хрⷭ҇то́съ моѧ̀ си́ла Бг҃ъ и҆ Гдⷭ҇ь...).
+[^594]: Irmos of Tone 6, Ode 4: "Christ is my power, God and Lord..." (Хрⷭ҇то́съ моѧ̀ си́ла Бг҃ъ и҆ Гдⷭ҇ь...).
 
-[^595]: Heirmos of Tone 6, Ode 5: "With Thy divine light, O Good One..." (Бж҃їимъ свѣ́томъ твои́мъ бл҃же...).
+[^595]: Irmos of Tone 6, Ode 5: "With Thy divine light, O Good One..." (Бж҃їимъ свѣ́томъ твои́мъ бл҃же...).
 
-[^596]: Heirmos of Tone 6, Ode 6: "Beholding the sea of life surging with the tempest of temptations..." (Жите́йское мо́ре воздвиза́емое зрѧ̀...).
+[^596]: Irmos of Tone 6, Ode 6: "Beholding the sea of life surging with the tempest of temptations..." (Жите́йское мо́ре воздвиза́емое зрѧ̀...).
 
 [^597]: Common Dismissal Kontakion for a Confessor (Tone 2).
 
-[^598]: Heirmos of Tone 6, Ode 7: "The Angel made the furnace dew-dropping for the venerable children..." (Росода́тельнꙋ ᲂу҆́бѡ пе́щь содѣ́ла а҆́гг҃лъ...).
+[^598]: Irmos of Tone 6, Ode 7: "The Angel made the furnace dew-dropping for the venerable children..." (Росода́тельнꙋ ᲂу҆́бѡ пе́щь содѣ́ла а҆́гг҃лъ...).
 
-[^599]: Heirmos of Tone 6, Ode 8: "From the flame Thou didst pour forth dew for the venerable ones..." (И҆з̾ пла́мене прпⷣбнымъ ро́сꙋ и҆сточи́лъ є҆сѝ...).
+[^599]: Irmos of Tone 6, Ode 8: "From the flame Thou didst pour forth dew for the venerable ones..." (И҆з̾ пла́мене прпⷣбнымъ ро́сꙋ и҆сточи́лъ є҆сѝ...).
 
-[^600]: Heirmos of Tone 6, Ode 9: "It is not possible for men to see God..." (Бг҃а человѣ́кѡмъ невозмо́жно ви́дѣти...).
+[^600]: Irmos of Tone 6, Ode 9: "It is not possible for men to see God..." (Бг҃а человѣ́кѡмъ невозмо́жно ви́дѣти...).
 
 [^601]: Slavonic liturgical term `Свѣти́ленъ` corresponds to the Greek `Exapostilarion`.
 
@@ -1254,25 +1254,25 @@
 
 [^626]: Mark 5:24–34 (pericope 23).
 
-[^627]: Heirmos of Tone 8, Ode 1: "Unto Him Who shook off the tyranny of Pharaoh in the sea..." (И҆стря́сшемꙋ въ мо́ри мꙋчи́тельство фараѡ́не...).
+[^627]: Irmos of Tone 8, Ode 1: "Unto Him Who shook off the tyranny of Pharaoh in the sea..." (И҆стря́сшемꙋ въ мо́ри мꙋчи́тельство фараѡ́не...).
 
-[^628]: Heirmos of Tone 8, Ode 3: "My heart is established in the Lord..." (Оу҆тверди́ся се́рдце моѐ во гдⷭ҇ѣ...).
+[^628]: Irmos of Tone 8, Ode 3: "My heart is established in the Lord..." (Оу҆тверди́ся се́рдце моѐ во гдⷭ҇ѣ...).
 
 [^629]: Melodic model *Tone 4, Podoben: "Thou Who wast lifted up upon the Cross" (Вознесы́йся на крⷭ҇тъ)*.
 
-[^630]: Heirmos of Tone 8, Ode 4: "Mystically foreseeing Thee, O Word, incarnate of the Virgin..." (Та́йнѡ пррⷢ҇къ предзрѧ̀...).
+[^630]: Irmos of Tone 8, Ode 4: "Mystically foreseeing Thee, O Word, incarnate of the Virgin..." (Та́йнѡ пррⷢ҇къ предзрѧ̀...).
 
-[^631]: Heirmos of Tone 8, Ode 5: "Rising early, we cry unto Thee: O Lord, save us..." (Оу҆́тренююще вопїе́мъ тѝ: гдⷭ҇и сп҃си́ ны...).
+[^631]: Irmos of Tone 8, Ode 5: "Rising early, we cry unto Thee: O Lord, save us..." (Оу҆́тренююще вопїе́мъ тѝ: гдⷭ҇и сп҃си́ ны...).
 
-[^632]: Heirmos of Tone 8, Ode 6: "As Thou didst deliver the prophet from the nethermost deep..." (Ꙗ҆́коже проро́ка и҆зба́вилъ є҆сѝ...).
+[^632]: Irmos of Tone 8, Ode 6: "As Thou didst deliver the prophet from the nethermost deep..." (Ꙗ҆́коже проро́ка и҆зба́вилъ є҆сѝ...).
 
 [^633]: Common Dismissal Kontakion for the Holy Unmercenaries (Tone 2).
 
-[^634]: Heirmos of Tone 8, Ode 7: "Thou Who in the beginning didst establish the earth..." (Въ нача́лѣ зе́млю ѡ҆снова́вый...).
+[^634]: Irmos of Tone 8, Ode 7: "Thou Who in the beginning didst establish the earth..." (Въ нача́лѣ зе́млю ѡ҆снова́вый...).
 
-[^635]: Heirmos of Tone 8, Ode 8: "Him Who was glorified on the holy mountain..." (На горѣ̀ ст҃ѣ́й просла́вльшася...).
+[^635]: Irmos of Tone 8, Ode 8: "Him Who was glorified on the holy mountain..." (На горѣ̀ ст҃ѣ́й просла́вльшася...).
 
-[^636]: Heirmos of Tone 8, Ode 9: "The birthgiving of the Ever-Virgin, prefigured on the mountain..." (Проѧвле́нное на горѣ̀ законополо́жникꙋ...).
+[^636]: Irmos of Tone 8, Ode 9: "The birthgiving of the Ever-Virgin, prefigured on the mountain..." (Проѧвле́нное на горѣ̀ законополо́жникꙋ...).
 
 [^637]: Slavonic liturgical term `Свѣти́ленъ` corresponds to the Greek `Exapostilarion`. Melodic model *Podoben: "O heaven with stars" (Нб҃о ѕвѣзда́ми)*.
 
@@ -1322,27 +1322,27 @@
 
 [^660]: Matthew 10:1, 5–8 (pericope 34).
 
-[^661]: Heirmos of Tone 4, Ode 1: "Having traversed the red deep of the sea..." (Мо́рѧ чермнꙋ́ю пꙋчи́нꙋ...).
+[^661]: Irmos of Tone 4, Ode 1: "Having traversed the red deep of the sea..." (Мо́рѧ чермнꙋ́ю пꙋчи́нꙋ...).
 
-[^662]: Heirmos of Tone 4, Ode 3: "Thy Church rejoices in Thee, O Christ..." (Весели́тсѧ ѡ҆ тебѣ̀ цр҃ковь твоѧ̀...).
+[^662]: Irmos of Tone 4, Ode 3: "Thy Church rejoices in Thee, O Christ..." (Весели́тсѧ ѡ҆ тебѣ̀ цр҃ковь твоѧ̀...).
 
 [^663]: Melodic model *Tone 5, Podoben: "Co-beginningless Word" (Собезначáлное сло́во)*.
 
-[^664]: Heirmos of Tone 4, Ode 4: "Beholding Thee, the Sun of righteousness, lifted up upon the Cross..." (Вознесе́на тѧ̀ ви́дѣвши цр҃ковь на крⷭ҇тѣ̀...).
+[^664]: Irmos of Tone 4, Ode 4: "Beholding Thee, the Sun of righteousness, lifted up upon the Cross..." (Вознесе́на тѧ̀ ви́дѣвши цр҃ковь на крⷭ҇тѣ̀...).
 
-[^665]: Heirmos of Tone 4, Ode 5: "Thou, O my Lord, didst come into the world as Light..." (Ты̀ гдⷭ҇и мо́й свѣ́тъ въ мі́ръ прише́лъ є҆сѝ...).
+[^665]: Irmos of Tone 4, Ode 5: "Thou, O my Lord, didst come into the world as Light..." (Ты̀ гдⷭ҇и мо́й свѣ́тъ въ мі́ръ прише́лъ є҆сѝ...).
 
-[^666]: Heirmos of Tone 4, Ode 6: "I will sacrifice unto Thee with the voice of praise, O Lord..." (Пожрꙋ́ ти со гла́сомъ хвале́нїѧ гдⷭ҇и...).
+[^666]: Irmos of Tone 4, Ode 6: "I will sacrifice unto Thee with the voice of praise, O Lord..." (Пожрꙋ́ ти со гла́сомъ хвале́нїѧ гдⷭ҇и...).
 
 [^667]: Common Dismissal Kontakion for a Fool-for-Christ (Tone 8).
 
-[^668]: Heirmos of Tone 4, Ode 7: "In the Persian furnace the Abrahamite children..." (Въ пещѝ а҆враа́мстїи ѻ҆́троцы...).
+[^668]: Irmos of Tone 4, Ode 7: "In the Persian furnace the Abrahamite children..." (Въ пещѝ а҆враа́мстїи ѻ҆́троцы...).
 
 [^669]: Patristic warning against the heresies of Origen (*ѻ҆рїге́новы бѣ́гати ѕлочести́выѧ*), specifically the doctrine of the pre-existence of souls and universal restoration (*apokatastasis*), formally condemned at the Fifth Ecumenical Council (Constantinople II, 553 AD).
 
-[^670]: Heirmos of Tone 4, Ode 8: "Stretching out his hands, Daniel stopped the mouths of the lions in the pit..." (Рꙋ́цѣ распросте́ръ данїи́лъ...).
+[^670]: Irmos of Tone 4, Ode 8: "Stretching out his hands, Daniel stopped the mouths of the lions in the pit..." (Рꙋ́цѣ распросте́ръ данїи́лъ...).
 
-[^671]: Heirmos of Tone 4, Ode 9: "A cornerstone was cut without hands from the uncut mountain..." (Ка́мень нерꙋкосѣ́чный ѿ несѣко́мыѧ горы̀...).
+[^671]: Irmos of Tone 4, Ode 9: "A cornerstone was cut without hands from the uncut mountain..." (Ка́мень нерꙋкосѣ́чный ѿ несѣко́мыѧ горы̀...).
 
 [^672]: Slavonic liturgical term `Свѣти́ленъ` corresponds to the Greek `Exapostilarion`.
 
@@ -1354,37 +1354,37 @@
 
 [^676]: Psalm 111:6b–7a (LXX).
 
-[^677]: Heirmos of Tone 2, Ode 1: "Traversing the untrodden, unfamiliar, unwetted pathway of the sea..." (Нетрѣ́нꙋ, неѡбы́чнꙋ, немо́креннѡ морскꙋ́ю ше́ствовавъ стезю̀...).
+[^677]: Irmos of Tone 2, Ode 1: "Traversing the untrodden, unfamiliar, unwetted pathway of the sea..." (Нетрѣ́нꙋ, неѡбы́чнꙋ, немо́креннѡ морскꙋ́ю ше́ствовавъ стезю̀...).
 
-[^678]: Heirmos of Tone 2, Ode 3: "The bow of the mighty is broken..." (Лꙋ́къ сокрꙋши́ся си́льныхъ...), citing 1 Samuel (1 Kingdoms LXX) 2:4.
+[^678]: Irmos of Tone 2, Ode 3: "The bow of the mighty is broken..." (Лꙋ́къ сокрꙋши́ся си́льныхъ...), citing 1 Samuel (1 Kingdoms LXX) 2:4.
 
-[^679]: Heirmos of Tone 2, Ode 4: "I heard, O Lord, Thy glorious dispensation..." (Оу҆слы́шахъ Гдⷭ҇и сла́вное твоѐ смотре́нїе...), echoing Habakkuk 3:2 LXX.
+[^679]: Irmos of Tone 2, Ode 4: "I heard, O Lord, Thy glorious dispensation..." (Оу҆слы́шахъ Гдⷭ҇и сла́вное твоѐ смотре́нїе...), echoing Habakkuk 3:2 LXX.
 
-[^680]: Heirmos of Tone 2, Ode 5: "The coal revealed to Isaiah..." (Оу҆́гль И҆са́їи проѧвле́нся...), referencing Isaiah 6:6.
+[^680]: Irmos of Tone 2, Ode 5: "The coal revealed to Isaiah..." (Оу҆́гль И҆са́їи проѧвле́нся...), referencing Isaiah 6:6.
 
-[^681]: Heirmos of Tone 2, Ode 6: "Having heard the voice of supplicatory words..." (Гла́съ глаго́лъ моле́бныхъ...).
+[^681]: Irmos of Tone 2, Ode 6: "Having heard the voice of supplicatory words..." (Гла́съ глаго́лъ моле́бныхъ...).
 
-[^682]: Heirmos of Tone 2, Ode 7: "Luminaries were shown forth of old in the most philosophic youths..." (Свѣти́лища ꙗ҆ви́шася ѻ҆́троцы любомꙋ́дреннѣйшїи дре́вле...).
+[^682]: Irmos of Tone 2, Ode 7: "Luminaries were shown forth of old in the most philosophic youths..." (Свѣти́лища ꙗ҆ви́шася ѻ҆́троцы любомꙋ́дреннѣйшїи дре́вле...).
 
-[^683]: Heirmos of Tone 2, Ode 8: "Disregarding the golden likeness..." (Ѡ҆ подо́бїи зла́тѣ небре́гше требл҃же́ннїи ю҆́ноши...).
+[^683]: Irmos of Tone 2, Ode 8: "Disregarding the golden likeness..." (Ѡ҆ подо́бїи зла́тѣ небре́гше требл҃же́ннїи ю҆́ноши...).
 
-[^684]: Heirmos of Tone 2, Ode 9: "Thou art all desire, Thou art all sweetness..." (Ве́сь є҆сѝ жела́нїе, ве́сь сла́дость...), referencing Song of Songs 5:16.
+[^684]: Irmos of Tone 2, Ode 9: "Thou art all desire, Thou art all sweetness..." (Ве́сь є҆сѝ жела́нїе, ве́сь сла́дость...), referencing Song of Songs 5:16.
 
-[^685]: Heirmos of Tone 8, Ode 1: "Having traversed the water as dry land..." (Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ...), from the famous Supplicatory Canon (Paraklesis) to the Theotokos.
+[^685]: Irmos of Tone 8, Ode 1: "Having traversed the water as dry land..." (Во́дꙋ проше́дъ ꙗ҆́кѡ сꙋ́шꙋ...), from the famous Supplicatory Canon (Paraklesis) to the Theotokos.
 
-[^686]: Heirmos of Tone 8, Ode 3: "O Lord, Supreme Creator of the heavenly vault..." (Нб҃снагѡ крꙋ́га верхотво́рче Гдⷭ҇и...).
+[^686]: Irmos of Tone 8, Ode 3: "O Lord, Supreme Creator of the heavenly vault..." (Нб҃снагѡ крꙋ́га верхотво́рче Гдⷭ҇и...).
 
-[^687]: Heirmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
+[^687]: Irmos of Tone 8, Ode 4: "I have heard, O Lord, the mystery of Thy dispensation..." (Оу҆слы́шахъ Гдⷭ҇и смотре́нїа твоегѡ̀ та́инство...).
 
-[^688]: Heirmos of Tone 8, Ode 5: "Enlighten us by Thy commandments, O Lord..." (Просвѣти́ на́съ повелѣ́нїи твои́ми Гдⷭ҇и...).
+[^688]: Irmos of Tone 8, Ode 5: "Enlighten us by Thy commandments, O Lord..." (Просвѣти́ на́съ повелѣ́нїи твои́ми Гдⷭ҇и...).
 
-[^689]: Heirmos of Tone 8, Ode 6: "I will pour out my prayer unto the Lord..." (Мл҃твꙋ пролїю̀ ко Гдⷭ҇ꙋ...), referencing Jonah 2:2–7.
+[^689]: Irmos of Tone 8, Ode 6: "I will pour out my prayer unto the Lord..." (Мл҃твꙋ пролїю̀ ко Гдⷭ҇ꙋ...), referencing Jonah 2:2–7.
 
-[^690]: Heirmos of Tone 8, Ode 7: "The youths who came from Judea in Babylon of old..." (Ѿ І҆ꙋде́и доше́дше ѻ҆́троцы...).
+[^690]: Irmos of Tone 8, Ode 7: "The youths who came from Judea in Babylon of old..." (Ѿ І҆ꙋде́и доше́дше ѻ҆́троцы...).
 
-[^691]: Heirmos of Tone 8, Ode 8: "Praise the King of heaven..." (Цр҃ѧ̀ нбⷭ҇наго, є҆го́же пою́тъ во́и А҆́гг҃лстїи...).
+[^691]: Irmos of Tone 8, Ode 8: "Praise the King of heaven..." (Цр҃ѧ̀ нбⷭ҇наго, є҆го́же пою́тъ во́и А҆́гг҃лстїи...).
 
-[^692]: Heirmos of Tone 8, Ode 9: "Truly we confess thee as the Mother of God..." (Вои́стиннꙋ Бцⷣꙋ тѧ̀ и҆сповѣ́дꙋемъ...).
+[^692]: Irmos of Tone 8, Ode 9: "Truly we confess thee as the Mother of God..." (Вои́стиннꙋ Бцⷣꙋ тѧ̀ и҆сповѣ́дꙋемъ...).
 
 [^693]: Tone 1 Sunday Dogmatikon Theotokion at "Lord, I Have Cried": "The glory of all the world..." (Всемї́рнꙋю сла́вꙋ...).
 

@@ -29,7 +29,7 @@ Brethren, having therefore boldness to enter into the holies by the blood of Jes
 
 *On Thursday evening, at "Lord, I have cried": Stichera to 10: of the day, 5; and of the Feast, 5. Glory to the Father, and to the Son, and to the Holy Spirit: of the day, Tone 6: "The gathering of the iniquitous..."; Both now and ever, and unto ages of ages. Amen: of the Feast, the same Tone: "The Archangel Gabriel was sent...". Entrance with the Gospel. "O Gladsome Light". Prokeimenon and Readings of the day, and of the Feast, 3 readings. Little Litany. Exclamation, and Trisagion. Prokeimenon, Epistle, Alleluia, and Gospel of the day. And the rest of the Divine Liturgy of Saint Basil the Great, as indicated previously. At the refectory, we partake of oil and wine.*
 
-*At the sixth hour of the night, they strike the great bell and all the heavy bells, and we begin Matins. At "God is the Lord": Troparion of the Feast (twice). Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: "When the glorious disciples...". After this, the Little Litany. And immediately the Priest says: "That we may be accounted worthy to hear the Holy Gospel...", the 1st Gospel. Then the Antiphons and the Gospels of the Holy Passions according to their order. At the conclusion of the Antiphons, the Exclamation: "He Who for our sake was crucified...". Then the appointed Gospel, the 6th. Then the Beatitudes with 6 verses, and the Prokeimenon of the Holy Passions, Tone 4: "They parted My garments among them...". The 7th Gospel, and the Reading of the day. After this, the Polyeleos and the Megalynarion, and the Reading of the Feast. Gradual Hymns: the 1st Antiphon of the 4th Tone. Prokeimenon: "Let every breath praise the Lord". The Gospel of the Feast: from Luke, pericopa 4: "Mary arose...". After this, the 8th Passion Gospel is read immediately in course. Then Psalm 50, and the Sticheron of the Feast. Priest, the Prayer: "Save, O God, Thy people..."; and we: "Lord, have mercy" (12 times). The Priest chants the Exclamation: "Through the mercy and compassions...". Canon of the Feast with the Heirmos to 14; Katavasia of the Feast, both choirs together. Where there is the Triodion, with the Heirmos to 8; afterwards the Katavasia is the Heirmos of the Triodion, both choirs together. After Ode 3, Sessional Hymn: Reading of the Feast, "Again joy...". After Ode 6, Kontakion of the Feast and Ikos, and the Reading of the day. At Ode 9, we chant "More honorable than the Cherubim...". Exapostilarion of the Feast. Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: of the Feast. Then the 9th Passion Gospel. At the Praises, Stichera Idiomela of the Holy Passions. Glory to the Father, and to the Son, and to the Holy Spirit, Tone 8: "A reed is dipped in vinegar..."; Both now and ever, and unto ages of ages. Amen: of the Feast, the same Tone: "Let the heavens rejoice...". Then the 10th Gospel. After this, the Great Doxology. Then the Priest: "Let us complete our morning prayer...", and the Exclamation. After this, the 11th Gospel. At the Aposticha, Stichera Prosomoia, Tone 4. Glory to the Father, and to the Son, and to the Holy Spirit: of the day, Tone 6: "They stripped Me of My garments..."; Both now and ever, and unto ages of ages. Amen: of the Feast: "The Angel, seeing...". Then the 12th Gospel. After this: "It is good to give praise...". After Our Father: Troparion, Tone 4: "Today is the fountainhead of our salvation...". Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: of the Feast. Litany, Wisdom, and the Dismissal. And the First Hour we sing as appointed on Great Friday; there is said at it the Troparion of the Feast and of the day, and the Kontakion of the Feast.*
+*At the sixth hour of the night, they strike the great bell and all the heavy bells, and we begin Matins. At "God is the Lord": Troparion of the Feast (twice). Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: "When the glorious disciples...". After this, the Little Litany. And immediately the Priest says: "That we may be accounted worthy to hear the Holy Gospel...", the 1st Gospel. Then the Antiphons and the Gospels of the Holy Passions according to their order. At the conclusion of the Antiphons, the Exclamation: "He Who for our sake was crucified...". Then the appointed Gospel, the 6th. Then the Beatitudes with 6 verses, and the Prokeimenon of the Holy Passions, Tone 4: "They parted My garments among them...". The 7th Gospel, and the Reading of the day. After this, the Polyeleos and the Megalynarion, and the Reading of the Feast. Gradual Hymns: the 1st Antiphon of the 4th Tone. Prokeimenon: "Let every breath praise the Lord". The Gospel of the Feast: from Luke, pericopa 4: "Mary arose...". After this, the 8th Passion Gospel is read immediately in course. Then Psalm 50, and the Sticheron of the Feast. Priest, the Prayer: "Save, O God, Thy people..."; and we: "Lord, have mercy" (12 times). The Priest chants the Exclamation: "Through the mercy and compassions...". Canon of the Feast with the Irmos to 14; Katavasia of the Feast, both choirs together. Where there is the Triodion, with the Irmos to 8; afterwards the Katavasia is the Irmos of the Triodion, both choirs together. After Ode 3, Sessional Hymn: Reading of the Feast, "Again joy...". After Ode 6, Kontakion of the Feast and Ikos, and the Reading of the day. At Ode 9, we chant "More honorable than the Cherubim...". Exapostilarion of the Feast. Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: of the Feast. Then the 9th Passion Gospel. At the Praises, Stichera Idiomela of the Holy Passions. Glory to the Father, and to the Son, and to the Holy Spirit, Tone 8: "A reed is dipped in vinegar..."; Both now and ever, and unto ages of ages. Amen: of the Feast, the same Tone: "Let the heavens rejoice...". Then the 10th Gospel. After this, the Great Doxology. Then the Priest: "Let us complete our morning prayer...", and the Exclamation. After this, the 11th Gospel. At the Aposticha, Stichera Prosomoia, Tone 4. Glory to the Father, and to the Son, and to the Holy Spirit: of the day, Tone 6: "They stripped Me of My garments..."; Both now and ever, and unto ages of ages. Amen: of the Feast: "The Angel, seeing...". Then the 12th Gospel. After this: "It is good to give praise...". After Our Father: Troparion, Tone 4: "Today is the fountainhead of our salvation...". Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: of the Feast. Litany, Wisdom, and the Dismissal. And the First Hour we sing as appointed on Great Friday; there is said at it the Troparion of the Feast and of the day, and the Kontakion of the Feast.*
 
 *At the 5th hour of the day, they strike the small semantron, and we make a Litiya outside the monastery. And having returned, we sing the Third Hour, the Sixth, and the Ninth, with their Troparia, and with the Paremias, and with the Epistles, with the Gospels, and with the rest of their service. Likewise the Troparia are sung: that of the day and that of the Feast. The Kontakia of the day: "He Who for our sake was crucified...". At the Ninth Hour, after the Trisagion, the Reading of the day; then: "Cast us not off..."; after Our Father, Kontakion of the day: "He Who for our sake was crucified...", "Lord, have mercy" (40 times), and the Prayer: "O Master, Lord Jesus Christ...". Then the Beatitudes: "In Thy Kingdom remember us, O Lord, when Thou comest...". Rapidly all the chants: "Remember us, O Lord...", "The heavenly choir...", "I believe in one God...", "Forgive, remit...". After Our Father:*
 
@@ -47,7 +47,7 @@ Brethren, having therefore boldness to enter into the holies by the blood of Jes
 
 *Chapter 101. If the commemoration of the holy Great-Martyr George coincides with one of the days of Bright Week: If the Superior wishes to sing Great Vespers, let it be sung as appointed in the Order of the Church Assembly, or in the Chapter on the Annunciation of the Most Holy Theotokos. On Bright Monday we sing Small Vespers. Then at Great Vespers, Stichera to 10: Resurrectional, 3; and 1 Eastern; and to the Saint, 6. If not, in the evening at "Lord, I have cried": Resurrectional Stichera, 3; and to the Saint, 3. Glory to the Father, and to the Son, and to the Holy Spirit, Tone 6: "A name worthy of thy deeds..."; Both now and ever, and unto ages of ages. Amen: Theotokion, Tone 1. Entrance. "O Gladsome Light". Prokeimenon of the day, and 3 Readings for the Saint. At the Aposticha, a Resurrectional Sticheron, one from the Octoechos; then the Paschal Stichera with their verses. Glory to the Father, and to the Son, and to the Holy Spirit, Tone 4: "O spiritual adamant..."; Both now and ever, and unto ages of ages. Amen, Tone 5: "This is the day of Resurrection...". "Christ is risen from the dead" (thrice). Glory to the Father, and to the Son, and to the Holy Spirit: Troparion of the Saint; Both now and ever, and unto ages of ages. Amen: Theotokion, Tone 1. Priest: Wisdom. And the Dismissal.*
 
-*AT MATINS. After "Christ is risen from the dead" and the four verses: Glory to the Father, and to the Son, and to the Holy Spirit: Troparion of the Saint; Both now and ever, and unto ages of ages. Amen: Theotokion, Tone 1. Then the usual Litanies, and after these the Polyeleos. Then the Sessional Hymn to the Saint. Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: Theotokion, the Tone, and the Reading of the day. Gradual Hymns: the 1st Antiphon of the 4th Tone. Prokeimenon of the Saint: "Let every breath praise the Lord". The Gospel of the Saint. "Having beheld the Resurrection of Christ" (thrice). Psalm 50 is not said. Glory to the Father, and to the Son, and to the Holy Spirit: "Through the prayers of the Passion-bearer..."; Both now and ever, and unto ages of ages. Amen: "Through the prayers of the Theotokos...". Then the Sticheron of the Saint, Tone 6: "Today the whole universe...". Then the Priest says: "Save, O God, Thy people..."; and we: "Lord, have mercy" (12 times). Exclamation. Canon of Pascha with the Heirmos to 8, and to the Saint to 6; Katavasia: the Heirmos of the day of Resurrection. After Ode 3, Kontakion of Pascha and Ikos, and Sessional Hymn to the Saint. After Ode 6, Kontakion to the Saint and Ikos, and the Reading. At Ode 9, we chant "More honorable than the Cherubim...". Exapostilarion of Pascha. Glory to the Father, and to the Son, and to the Holy Spirit: to the Saint; Both now and ever, and unto ages of ages. Amen: of Pascha. At the Praises, Resurrectional Stichera, 3; and to the Saint, 3. Then the verse: "Let God arise...", and the Paschal Stichera with their verses. Glory to the Father, and to the Son, and to the Holy Spirit: to the Saint, Tone 2: "Let the right hand be raised..."; Both now and ever, and unto ages of ages. Amen, Tone 5: "This is the day of Resurrection...". "Christ is risen from the dead" (thrice). Glory to the Father, and to the Son, and to the Holy Spirit: Troparion of the Saint; Both now and ever, and unto ages of ages. Amen: Theotokion, of the same Tone. Litanies, and Dismissal. The Litiya is outside the monastery. The Hours we sing of Pascha according to custom.*
+*AT MATINS. After "Christ is risen from the dead" and the four verses: Glory to the Father, and to the Son, and to the Holy Spirit: Troparion of the Saint; Both now and ever, and unto ages of ages. Amen: Theotokion, Tone 1. Then the usual Litanies, and after these the Polyeleos. Then the Sessional Hymn to the Saint. Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen: Theotokion, the Tone, and the Reading of the day. Gradual Hymns: the 1st Antiphon of the 4th Tone. Prokeimenon of the Saint: "Let every breath praise the Lord". The Gospel of the Saint. "Having beheld the Resurrection of Christ" (thrice). Psalm 50 is not said. Glory to the Father, and to the Son, and to the Holy Spirit: "Through the prayers of the Passion-bearer..."; Both now and ever, and unto ages of ages. Amen: "Through the prayers of the Theotokos...". Then the Sticheron of the Saint, Tone 6: "Today the whole universe...". Then the Priest says: "Save, O God, Thy people..."; and we: "Lord, have mercy" (12 times). Exclamation. Canon of Pascha with the Irmos to 8, and to the Saint to 6; Katavasia: the Irmos of the day of Resurrection. After Ode 3, Kontakion of Pascha and Ikos, and Sessional Hymn to the Saint. After Ode 6, Kontakion to the Saint and Ikos, and the Reading. At Ode 9, we chant "More honorable than the Cherubim...". Exapostilarion of Pascha. Glory to the Father, and to the Son, and to the Holy Spirit: to the Saint; Both now and ever, and unto ages of ages. Amen: of Pascha. At the Praises, Resurrectional Stichera, 3; and to the Saint, 3. Then the verse: "Let God arise...", and the Paschal Stichera with their verses. Glory to the Father, and to the Son, and to the Holy Spirit: to the Saint, Tone 2: "Let the right hand be raised..."; Both now and ever, and unto ages of ages. Amen, Tone 5: "This is the day of Resurrection...". "Christ is risen from the dead" (thrice). Glory to the Father, and to the Son, and to the Holy Spirit: Troparion of the Saint; Both now and ever, and unto ages of ages. Amen: Theotokion, of the same Tone. Litanies, and Dismissal. The Litiya is outside the monastery. The Hours we sing of Pascha according to custom.*
 
 *AT THE LITURGY. Antiphons of Pascha. After the Entrance: "Christ is risen...". Then Troparion to the Saint. Glory to the Father, and to the Son, and to the Holy Spirit: Kontakion of the Saint; Both now and ever, and unto ages of ages. Amen: Kontakion of Pascha. Instead of the Trisagion: "As many of you as have been baptized into Christ...". Prokeimenon, Epistle, Alleluia, Gospel, and Communion Hymn: first of the day, and then of the Saint.*
 
@@ -159,11 +159,11 @@ The noble Joseph, taking down Thy spotless Body from the Tree, wrapped it in a c
 
 *Then at it we sing also the CANON on the Crucifixion of the Lord, AND ON THE LAMENTATION OF THE THEOTOKOS.*
 
-*Heirmos twice, Troparia to 4; and at the end, the Heirmos by both choirs together.*
+*Irmos twice, Troparia to 4; and at the end, the Irmos by both choirs together.*
 
 *A WORK OF SYMEON LOGOTHETE. Tone 6.*
 
-*Ode 1. Heirmos:*  
+*Ode 1. Irmos:*  
 Traversing the deep on foot as on dry land, Israel, seeing Pharaoh their pursuer drowned, cried aloud: Let us sing unto God a song of victory!
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -188,7 +188,7 @@ a bitter death," said the Virgin, standing by the Cross with the beloved discipl
 *Theotokion:*  
 "Now am I bereft of my expectation, my joy and gladness, my Son and my Lord! Woe is me, my heart is in pain!" cried the Pure One, weeping.
 
-*Ode 3. Heirmos:*  
+*Ode 3. Irmos:*  
 There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy faithful, O Good One, and hast established them upon the rock of Thy confession.
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -209,7 +209,7 @@ There is none holy as Thou, O Lord my God, Who hast exalted the horn of Thy fait
 *Theotokion:*  
 "Lo, my sweet Light, my Hope and good Life, my God is extinguished upon the Cross! Mine inward parts are inflamed!" cried the Virgin, groaning.
 
-*Ode 4. Heirmos:*  
+*Ode 4. Irmos:*  
 Christ is my power, my God and Lord, the venerable Church divinely sings, crying out from a pure conscience, keeping festival in the Lord.
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -230,7 +230,7 @@ Seeing the All-Pure One shedding bitter tears, Joseph was troubled, and weeping,
 *Theotokion:*  
 "Beholding Thee wounded, inglorious, and naked upon the Tree, O my Child, mine inward parts are consumed as I weep," said the Virgin Mother.
 
-*Ode 5. Heirmos:*  
+*Ode 5. Irmos:*  
 With Thy Divine light, O Good One, illuminate, I pray Thee, the souls of those who rise early unto Thee with love, that they may see Thee, O Word of God, the true God, recalling them from the gloom of sin.
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -251,7 +251,7 @@ Receiving Him with tears, the Mother that knew not wedlock laid Him upon her kne
 *Theotokion:*  
 "Pains and sorrows and sighings have overtaken me, woe is me!" cried the Pure One, weeping bitterly, "beholding Thee, my beloved Child, naked and solitary, a dead corpse anointed with sweet spices!"
 
-*Ode 6. Heirmos:*  
+*Ode 6. Irmos:*  
 Beholding the sea of life surging with the storm of temptations, fleeing unto Thy calm haven, I cry unto Thee: Bring up my life from corruption, O Greatly Merciful One!
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -282,7 +282,7 @@ Come, all ye faithful, let us praise Him Who for our sake was crucified; for Mar
 *Ikos:*  
 Beholding her own Lamb led to the slaughter, Mary followed with hair disheveled, together with the other women, crying aloud thus: "Whither goest Thou, O Child? For what cause dost Thou complete this swift course? Is there another marriage again in Cana of Galilee, and dost Thou now hasten thither to make wine for them from water? Shall I go with Thee, O Child, or shall I rather wait for Thee? Give me a word, O WORD, pass me not by in silence, Thou Who didst keep me pure! For Thou art my Son and my God!"
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The Angel made the furnace pour down dew for the Holy Children, and the command of God consumed the Chaldeans, compelling the tyrant to cry aloud: Blessed art Thou, O God of our fathers!
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -303,7 +303,7 @@ With the other Myrrh-bearing women, the Spotless One, weeping bitterly as she sa
 *Theotokion:*  
 Fainting and weeping, the Spotless One said unto the Myrrh-bearing women: "Lament with me and weep bitterly with me, for lo, my sweet Light and your Teacher is delivered unto the Tomb!"
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 From the flame didst Thou pour down dew for the Holy Youths, and didst consume the sacrifice of the righteous man with water: for Thou dost accomplish all things, O Christ, whatsoever Thou willest; Whom we supremely exalt unto all ages!
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -328,7 +328,7 @@ Seeing the Virgin weeping, Joseph was wholly torn with grief, and cried out bitt
 
 shedding tears will Thine handmaid not cease, until I also descend into Hades; for I cannot bear separation from Thee, my Son!"
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 It is not possible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O All-Pure One, was the Incarnate Word manifested unto us; Whom magnifying, with the heavenly hosts, we call thee blessed.
 
 *Refrain:* Glory to Thee, our God, glory to Thee.
@@ -349,7 +349,7 @@ It is not possible for men to see God, upon Whom the ranks of Angels dare not ga
 *Theotokion:*  
 "I will hymn Thy tender mercy, O Lover of mankind, and worship the richness of Thy compassion, O Master! Desiring to save Thine own creation, Thou hast endured death," said the All-Pure One; "but by Thy Resurrection, O Savior, have mercy upon us all!"
 
-*Then, instead of "It is truly meet," the Heirmos: "It is not possible for men to see God...".*
+*Then, instead of "It is truly meet," the Irmos: "It is not possible for men to see God...".*
 
 *Trisagion. After Our Father: Kontakion: "He Who for our sake was crucified...". Lord, have mercy (40 times). Prayer: "At all times and at every hour...". Lord, have mercy (thrice). Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto ages of ages. Amen. More honorable than the Cherubim... In the Name of the Lord, bless, father. Priest: Through the prayers of our holy fathers... Then the Prayer of Saint Basil the Great: Spotless, undefiled, incorrupt, unpolluted, pure Virgin...[^394] And the Dismissal.*
 

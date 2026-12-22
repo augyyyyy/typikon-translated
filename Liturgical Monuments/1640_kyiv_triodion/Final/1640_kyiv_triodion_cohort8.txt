@@ -20,7 +20,7 @@
 
 *Katavasia: He was my Helper and Protector...*
 
-*Ode 3. Heirmos:* Establish, O Lord, upon the immovable rock of Thy commandments my shaken heart; for Thou alone art holy and righteous! (1 Kings 2:2 [LXX 1 Reg. 2:2 / 1 Sam. 2:2]).[^211]
+*Ode 3. Irmos:* Establish, O Lord, upon the immovable rock of Thy commandments my shaken heart; for Thou alone art holy and righteous! (1 Kings 2:2 [LXX 1 Reg. 2:2 / 1 Sam. 2:2]).[^211]
 
 *Troparion:* The Lord comes, and who shall endure His fear? Who shall appear...
 
@@ -62,7 +62,7 @@
 
 *And a reading.*[^214]
 
-*Ode 4. Heirmos:* The Prophet heard of Thy coming, O Lord, and was afraid: that Thou wast to be born of a Virgin and appear unto men; and he said: "I heard report of Thee, and was afraid; glory to Thy power!" (Hab. 3:2 [LXX]).[^215]
+*Ode 4. Irmos:* The Prophet heard of Thy coming, O Lord, and was afraid: that Thou wast to be born of a Virgin and appear unto men; and he said: "I heard report of Thee, and was afraid; glory to Thy power!" (Hab. 3:2 [LXX]).[^215]
 
 *Troparion:* The day has arrived, the judgment is already at the doors! Be vigilant, O my soul, where kings and princes, rich and poor are gathered together, and each one of men shall receive according to the worth of what he has done! (James 5:9; Rev. 20:12).
 
@@ -88,7 +88,7 @@
 
 *Katavasia: The Prophet heard...*
 
-*Ode 5. Heirmos:* Seeking Thee at dawn from early morning out of the night, O Lover of mankind, enlighten me, I pray Thee, and guide me also in Thy commandments, and teach me ever to do Thy will! (Isa. 26:9).[^217]
+*Ode 5. Irmos:* Seeking Thee at dawn from early morning out of the night, O Lover of mankind, enlighten me, I pray Thee, and guide me also in Thy commandments, and teach me ever to do Thy will! (Isa. 26:9).[^217]
 
 *Troparion:* Insuperable trembling and fear are there! For the Lord shall come, and with Him the deed of every man: who then will not weep for himself here in this life? (Wis. 1:9; Rev. 22:12).
 
@@ -112,7 +112,7 @@
 
 *Katavasia: Seeking Thee at dawn from early morning...*
 
-*Ode 6. Heirmos:* I cried with my whole heart unto the compassionate God, and He heard me from the lowest hell, and brought up my life from corruption! (Jonah 2:3, 7 [LXX 2:3, 7]).[^218]
+*Ode 6. Irmos:* I cried with my whole heart unto the compassionate God, and He heard me from the lowest hell, and brought up my life from corruption! (Jonah 2:3, 7 [LXX 2:3, 7]).[^218]
 
 *Troparion:* At Thy dreadful coming, O Christ, when Thou shalt appear from heaven, the thrones shall be set, and the books opened: spare, spare then, O Savior, Thine own creation! (Dan. 7:9–10).
 
@@ -197,7 +197,7 @@ For He shall say unto the righteous six certain things: "For I was hungry, and y
 
 At that hour, then, every tongue shall confess that Jesus Christ is Lord, to the glory of God the Father (Phil. 2:11). The torments, moreover, which the Holy Gospel has handed down, are these: "There shall be weeping and gnashing of teeth" (Matt. 8:12); "Their worm shall not die, and their fire shall not be quenched" (Mark 9:44); and that other: "Cast him into the outer darkness" (Matt. 22:13). Which things all, having received clearly and distinctly, the Church of God understands: that delight and the Kingdom of Heaven is for the Saints a co-dwelling with God, and that for those Saints there is to be continual illumination and exaltation. In like manner also, that torment, and darkness, and the like, is estrangement from God, and the loss and ruin of souls before conscience, as those who for the sake of negligence and temporal luxury have forfeited the Divine radiance. By Thine ineffable love for mankind, O Christ God, make us worthy of Thy longed-for voice, and number us among those standing at Thy right hand, and have mercy upon us! Amen.[^231]
 
-*Ode 7. Heirmos:* We have sinned, we have transgressed, and we have done unjustly before Thee; neither have we kept nor done as Thou hast commanded us: but deliver us not up utterly, O God of our fathers, blessed art Thou! (Dan. 3:29–30; 3:52 [LXX]).[^232]
+*Ode 7. Irmos:* We have sinned, we have transgressed, and we have done unjustly before Thee; neither have we kept nor done as Thou hast commanded us: but deliver us not up utterly, O God of our fathers, blessed art Thou! (Dan. 3:29–30; 3:52 [LXX]).[^232]
 
 === LEAF p80 ===
 

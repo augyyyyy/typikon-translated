@@ -4,7 +4,7 @@
 *Theotokion:*
 Having been delivered by thy childbearing from the condemnation of the ancient fall, O Virgin Mother, we ever glorify thee as the manifest cause of freedom, together with thy Son, Who gave Himself as a ransom for us.
 
-*Another Heirmos:*
+*Another Irmos:*
 *Thou Who in the beginning didst found the earth, and by the Word didst establish the heavens: Blessed art Thou unto the ages, O Lord God of our fathers!*
 
 *Troparia:*
@@ -19,7 +19,7 @@ Being bodiless, He was unchangeably incarnate; being timeless, He was recognized
 
 *Katavasia: The senseless decree...*[^886]
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *The Chaldean tyrant furiously kindled the furnace sevenfold for the godly; but having seen them saved by a higher power, he cried unto the Creator and Deliverer: Ye children, bless; ye priests, sing praises; ye people, supremely exalt Him unto all ages!*
 
 *Troparia:*
@@ -35,7 +35,7 @@ O all-pure Mother of God, the wounds and festerings of my soul, by thy maternal 
 === LEAF p302 ===
 ...cleanse, and raise me up who have fallen! Save me, O all-blameless one, the prodigal, save me! For thou art my protectress and helper, only pure and blessed unto all ages.
 
-*Another Heirmos:*
+*Another Irmos:*
 *Him Who was glorified on the holy mountain, and in the bush by fire revealed to Moses the mystery of the Ever-Virgin: Sing ye to the Lord, and supremely exalt Him unto all ages!*
 
 *Troparia:*
@@ -50,7 +50,7 @@ Wholly on high and wholly below, O Word, in the bosom of the Father and of Thy M
 
 *Katavasia: Bless, ye children...*[^887]
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Every ear was terrified at God's ineffable condescension, that the Most High voluntarily came down even unto the flesh, becoming man from the virginal womb. Therefore, O all-pure Theotokos, we the faithful magnify thee.*
 
 *Troparia:*
@@ -63,7 +63,7 @@ Human passions tremble, and demons flee in fear at the overshadowing of the grac
 *Theotokion:*
 Prosper, and proceed, and reign, O Son of the Mother of God, subduing the Ishmaelite people who fight against us, granting victories unto the Orthodox King over the barbarian enemies, by the supplications of her who bore Thee, O Word of God!
 
-*Another Heirmos:*
+*Another Irmos:*
 *The childbearing...*
 
 === LEAF p303 ===
@@ -167,7 +167,7 @@ The memory of the righteous man is celebrated with praises, but the testimony of
 O God of our fathers, Who dealest ever with us according to Thy meekness: take not Thy mercy away from us, but through their supplications guide our life in peace!
 
 *At Matins: One Canon of the Octoechos; and of the Forerunner to 4, of yesterday; and of the Saints to 4. Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 *Let us sing unto the Lord, Who led His people through the Red Sea; for He alone is gloriously glorified!*
 
 *Troparia:*
@@ -185,7 +185,7 @@ Let us sing...
 === LEAF p308 ===
 *...unto the Lord, Who was well-pleased to be incarnate of the Virgin without seed, for our salvation and deliverance!*
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thou art the firm foundation of those that run unto Thee, O Lord; Thou art the light of the darkened, and my spirit sings of Thee!*
 
 *Troparia:*
@@ -212,7 +212,7 @@ O all-immaculate Virgin, who didst bear the pre-eternal God: together with the b
 *Stavrotheotokion:*
 O all-immaculate Virgin Mother of Christ God, a sword pierced thy most holy soul when thou didst behold crucified voluntarily Thy Son and Thy God: Whom unceasingly beseech, O blessed one, to grant us forgiveness of transgressions!
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I have heard, O Lord, the mystery of Thy dispensation; I considered Thy works, and glorified Thy Divinity!*
 
 *Troparia:*
@@ -227,7 +227,7 @@ On the wings of humility thou didst escape the snares of the enemy; therefore, b
 *Theotokion:*
 Let us hymn the Virgin, who remained a virgin after childbearing, as having born Christ God, Who delivered the world from deceit!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *Early in the morning we cry unto Thee, O Lord: Save us! For Thou art our God, and we know no other besides Thee!*
 
 *Troparia:*
@@ -240,7 +240,7 @@ The grace of thy words strengthens the Church, which knows thee, O John, as a pi
 *Theotokion:*
 We sing of thee as virgin after childbearing, O Theotokos; for thou didst bear in the flesh God the Word unto the world!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Grant me a radiant robe, Thou Who clothest Thyself with light as with a garment, O plenteous in mercy, Christ our God!*
 
 *Troparia:*
@@ -263,7 +263,7 @@ Let us prepare ourselves, brethren, for the divine banquet; for lo, the god-bear
 === LEAF p310 ===
 ...The world indeed rejoices, but Herodias weeps and wails, with Herod and the dancing girl!
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *The youths who went down from Judea in Babylon of old, through faith in the Trinity trampled the flame of the furnace, singing: Blessed art Thou, O God of our fathers!*
 
 *Troparia:*
@@ -276,7 +276,7 @@ An angelic life equal to the divine Paul, who shares thy name, and in the breadt
 *Theotokion:*
 Incarnate of a virginal womb, Thou didst appear for our salvation; therefore, knowing Thy Mother to be the Theotokos, we cry thankfully: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Him Who was glorified on the holy mountain, and in the bush by fire revealed to Moses the mystery of the Ever-Virgin: Sing ye to the Lord, and supremely exalt Him unto all ages!*
 
 *Troparia:*
@@ -289,7 +289,7 @@ By temperance thou wast shown forth as one bodiless, exceedingly so by vigils; i
 *Theotokion:*
 How shall the human choir hymn thy fearful childbearing, O Theotokos? For thou remainest a virgin even after giving birth, truly beyond word and higher than cause, O Mother of God of all mysteries!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *Thee, the unwedded Mother of God the Most High; thee, who beyond understanding didst bear by the Word the true God, higher than the most pure hosts: with unceasing praises we magnify!*
 
 *Troparia:*

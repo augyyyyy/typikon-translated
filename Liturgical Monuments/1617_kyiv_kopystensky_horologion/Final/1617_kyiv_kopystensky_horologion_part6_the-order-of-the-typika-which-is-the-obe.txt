@@ -174,7 +174,7 @@ Great is the name! *And we say:* Of the Holy Trinity. *And again with the bread 
 *And the Deacon reads:* All generations bless thee, O Virgin Birthgiver of God... *Written in the Midnight Office (see fol. 24).[^337] And after this, the clerics chant:*
 All generations bless thee, O Virgin Birthgiver of God, most blessed and most undefiled Mother of our God: thee, O Birthgiver of God, all generations bless, for thou dost pray for us to Christ our God.
 *Then:* It is truly meet... *(see fol. 74).[^338]* And: More honorable than the Cherubim... *(see fol. 22).[^339]*
-*But if it be a Feast of the Lord: we chant the Heirmos of the 9th Ode.*
+*But if it be a Feast of the Lord: we chant the Irmos of the 9th Ode.*
 *Then the Priest says:* (cont. on fol. 106v) *Thanksgiving*
 
 Unto the abundant supplications of our most blessed Lady, the Birthgiver of God and Ever-Virgin Mary.

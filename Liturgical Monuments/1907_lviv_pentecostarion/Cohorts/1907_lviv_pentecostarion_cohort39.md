@@ -28,7 +28,7 @@ Having purified the treasures of our thoughts, and made bright the lamps of our 
 *On Friday after Mid-Pentecost, the Triodion,*[^692]
 *Whose acrostic is: Δόξα σοὶ ὁ Θεός, that is: Glory to Thee, O God:*
 
-*Tone 3. Ode 5. Heirmos:*[^693]
+*Tone 3. Ode 5. Irmos:*[^693]
 When Isaiah saw figuratively upon the throne God lifted up on high, borne in triumph by the Angels of glory, he cried: Woe is me, wretched one! For I foresaw God becoming incarnate, the Unwaning Light, and ruling over peace.
 
 *Troparion 1 (Δ):*
@@ -43,7 +43,7 @@ Heart and hearing marvel, O Savior, at Thy compassion, and dispensation, and con
 *Both now and for ever and unto ages of ages. Amen. Theotokion (Α):*
 O Holy Theotokos, who gavest birth unto the Holy of holies, the Word Who shone forth from the Unoriginate Father: Him do thou entreat unceasingly, that He may sanctify and enlighten our souls and the hearts of them that hymn thee with love.
 
-*Ode 8. Heirmos:*[^696]
+*Ode 8. Irmos:*[^696]
 Joined unto the unbearable fire, the youths championing piety, unhurt by the flame, sang a divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages.
 
 *Troparion 1 (Σ):*
@@ -59,7 +59,7 @@ The Samaritan woman, beholding Thee wearied, O Compassionate One, and asking to 
 *Both now and for ever and unto ages of ages. Amen. Theotokion (Ο):*
 Thou wast shown to be the house of God, O most pure Virgin Theotokos, having lent Him ensouled flesh from thy most pure blood, O Maiden: therefore we honor thee unto all ages.
 
-*Ode 9. Heirmos:*[^700]
+*Ode 9. Irmos:*[^700]
 In the shadow and letter of the Law we the faithful see an image: every male that opens the womb is holy unto God: therefore the Firstborn Word of the Unoriginate Father, the Son Who is made firstborn of a Mother that knew not man, do we magnify.
 
 *Troparion 1 (Θ):*
@@ -136,7 +136,7 @@ When the feast of the Law was halfway through, Thou wast teaching in the sanctua
 *Glory to the Father, and to the Son, and to the Holy Spirit, both now and for ever and unto ages of ages. Amen. The same.*
 
 *Then: "Having beheld the Resurrection of Christ..." Psalm 50.*
-*Canons of the Feast with heirmoi, on 6; and of the holy temple, on 4; and of the Menaion, on 4.*
+*Canons of the Feast with irmoi, on 6; and of the holy temple, on 4; and of the Menaion, on 4.*
 *Kontakion, and the exaposteilarion of the Feast.*
 
 === LEAF p386 ===
@@ -173,7 +173,7 @@ O Lord, before Thy precious Cross, when the feast was halfway through, Thou dids
 *On Saturday after Mid-Pentecost, the Four-Ode Canon,*[^723]
 *Whose acrostic is: Τρίτος ἦχος πέφηνε, that is: The third tone hath appeared:*
 
-*Tone 3. Ode 6. Heirmos:*[^724]
+*Tone 3. Ode 6. Irmos:*[^724]
 The lowest abyss of sins hath encompassed me, and my spirit fails; but stretch forth Thy high arm, O Master, and save me, O Helmsman, even as Peter.
 
 *Troparion 1 (Τ):*
@@ -188,7 +188,7 @@ Thou didst stand before the judgment seat of Pilate like a condemned man, O Lord
 *Both now and for ever and unto ages of ages. Amen. Theotokion (Τ):*
 Without birth-pangs thou gavest birth unto the Son Who was begotten of the Father before the ages, O Pure One; and over Him thou didst grieve, beholding the Prince crucified in the flesh; but when He arose as God, thou didst rejoice radiantly.
 
-*Ode 7. Heirmos:*[^728]
+*Ode 7. Irmos:*[^728]
 Of old the youths did not bow down to the golden image, the Persian idol, singing, the three of them in the midst of the furnace: Blessed art Thou, O God of our Fathers.
 
 *Troparion 1 (Ο):*
@@ -204,7 +204,7 @@ Let the despondency of grief be taken away: hasten, ye Myrrh-Bearers, to reach t
 Adorn thyself, seeing Christ, Whom thou didst bear, O Pure One, risen from the dead on the third day with glory; and as His Mother entreat Him for all the world.
 
 === LEAF p388 ===
-*Ode 8. Heirmos:*[^730]
+*Ode 8. Irmos:*[^730]
 Joined unto the unbearable fire, the youths championing piety, unhurt by the flame, sang a divine hymn: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages.
 
 *Troparion 1 (Ο):*
@@ -219,7 +219,7 @@ Without parting from the Father's bosom, Thou didst take flesh for our sake from
 *Both now and for ever and unto ages of ages. Amen. Theotokion (Ε):*
 Without travail thou gavest birth, O Pure One, unto the Son Who was before the ages with the Father and the Holy Spirit; beholding Him hanging upon the Cross, thou didst indeed suffer grief, but seeing Him arisen from the tomb, thou rejoicest unto the ages.
 
-*Ode 9. Heirmos:*[^732]
+*Ode 9. Irmos:*[^732]
 In the shadow and letter of the Law we the faithful see an image: every male that opens the womb is holy unto God: therefore the Firstborn Word of the Unoriginate Father, the Son Who is made firstborn of a Mother that knew not man, do we magnify.
 
 *Troparion 1 (Φ):*

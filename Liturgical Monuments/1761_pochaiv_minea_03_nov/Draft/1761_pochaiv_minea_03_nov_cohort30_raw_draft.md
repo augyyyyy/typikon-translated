@@ -103,7 +103,7 @@ the troparion of the Resurrection. Glory, Troparion of Clement, Tone 4:
 Most gloriously astonishing the ends of the universe with wonder-workings from God, O holy sufferer: beyond nature having caused a division in the compositions of the waters of the sea on thine honorable memory,[^1071] for those who ever run with fervor unto thy God-built church to thy miraculous relics; and after the procession of all the people, the sea marvelously forming a single passage, O most marvelous Clement, pray thou unto Christ God that our souls may be saved.
 Both now, of the Feast.
 
-*At Matins: At "God is the Lord", the troparion of the Resurrection twice; Glory, of Clement; and now, of the Feast. After the Kathismata: Sessional hymns of the Resurrection with their Theotokia. Polyeleos and the troparia: "The angelic assembly". Hypakoe of the Tone, and the Songs of Degrees. Prokeimenon and the Gospel of the Resurrection. "Having beheld the Resurrection of Christ"; Psalm 50. Sticheron of the Resurrection. Canon of the Resurrection with its Heirmos on 4; and of the Theotokos on 2; and of the Feast of the First Tone on 4; and of Clement on 4. Katavasia: "Christ is born". After Ode 3, Kontakion of the Feast, and Ikos.*
+*At Matins: At "God is the Lord", the troparion of the Resurrection twice; Glory, of Clement; and now, of the Feast. After the Kathismata: Sessional hymns of the Resurrection with their Theotokia. Polyeleos and the troparia: "The angelic assembly". Hypakoe of the Tone, and the Songs of Degrees. Prokeimenon and the Gospel of the Resurrection. "Having beheld the Resurrection of Christ"; Psalm 50. Sticheron of the Resurrection. Canon of the Resurrection with its Irmos on 4; and of the Theotokos on 2; and of the Feast of the First Tone on 4; and of Clement on 4. Katavasia: "Christ is born". After Ode 3, Kontakion of the Feast, and Ikos.*
 
 *And Kontakion of Clement, Tone 2, Podoben: "The steadfast" (Тве́рдыя):*[^1072]
 As a holily-vested vine of the divine vineyard wast thou shown unto all, dripping the sweetness of wisdom through thy prayers, O all-honored one, that we may offer unto thee, like a woven purple robe, a spiritual hymn, O holy Clement: save thy servants.
@@ -125,8 +125,8 @@ The righteous fruit of Joachim and Anna is offered unto God in the holy sanctuar
 Before conception, O pure one, thou wast sanctified unto God, and having been born on earth, thou hast now been offered as a gift unto Him, fulfilling the parental promise; and in the divine temple, as a divine temple in truth, having been given over purely from infancy with bright tapers, thou wast revealed as the receptacle of the unapproachable and divine Light. Truly great is thy procession, O only Bride of God and Ever-Virgin!
 *Glory, and now: The same.*
 
-*Then the Canon of the Feast with its Heirmos on 6; and both Canons of the Saints on 8. Canon of the Feast, Tone 4.*
-*Ode 1. Heirmos:*
+*Then the Canon of the Feast with its Irmos on 6; and both Canons of the Saints on 8. Canon of the Feast, Tone 4.*
+*Ode 1. Irmos:*
 Let us all sing a song of victory unto God, Who has wrought marvelous wonders with a high arm, and has saved Israel, for He has been glorified.
 
 *Troparia:*
@@ -141,7 +141,7 @@ O consubstantial Trinity: Father, and Word, and Holy Spirit! Thee do we faithful
 Having clothed Himself in purple from the crimson of thy blood, O all-pure one, the King and God, coming forth, has renewed all the human race by His tender compassion.
 
 *Another Canon, of Saint Clement. A creation of Theophanes. Tone 8.*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Traversing the water as dry land, and having escaped from the evil of Egypt, the Israelite cried aloud: "Unto our Deliverer and God let us sing!"
 
 *Troparion:*
@@ -158,7 +158,7 @@ Unto all ends in truth has thy proclamation of divine victories gone forth, O wi
 These prophetic proclamations concerning thee have truly received their fulfillment; for having conceived the Word without seed, O Parent of God, thou didst give birth to Him in the flesh.
 
 *Another Canon, of Saint Peter, the acrostic whereof is: "I shall praise thrice-rich Peter."[^1073] A creation of Theophanes. The same Tone [Tone 8].*
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 Let us sing unto the Lord, Who led His people through the Red Sea, for He alone has been gloriously glorified.
 
 *Troparia:*
@@ -173,7 +173,7 @@ O all-pure Theotokos, we sing of thee who beyond nature didst give birth to the 
 
 *Katavasia: "Christ is born."*
 
-*Ode 3 of the Feast. Heirmos:*
+*Ode 3 of the Feast. Irmos:*
 Let my heart be established in Thy will, O Christ God, Who didst establish the second heaven above the waters, and didst found the earth upon the waters, O Almighty.
 
 *Troparia:*
@@ -188,7 +188,7 @@ Light is the Father, Light is His Son, Light is the Comforter Spirit; for as fro
 The prophets proclaimed thee, O pure one, to be the Ark of sanctification, the golden censer, and the lampstand, and the table; and we sing of thee as the tabernacle that held God.
 
 === LEAF p299 ===
-*Ode 3 of the Canon to Saint Clement. Heirmos:*
+*Ode 3 of the Canon to Saint Clement. Irmos:*
 Plant Thy fear, O Lord, in the hearts of Thy servants, and be Thou a confirmation unto us who truly call upon Thee.
 
 *Troparia:*
@@ -201,7 +201,7 @@ Ascending the mountain of divine virtues, and covered with the spiritual gloom, 
 *Theotokion:*
 Ineffably didst thou conceive, O all-pure one, the Savior and Lord Who has delivered from cruel things us who truly call upon thee.
 
-*Ode 3 of the Canon to Saint Peter. Heirmos:*
+*Ode 3 of the Canon to Saint Peter. Irmos:*
 There is none holy as the Lord, and none righteous as our God, of Whom all creation sings: there is none righteous above Thee, O Lord.
 
 *Troparia:*
@@ -229,7 +229,7 @@ as a fierce wolf that had entered among them with godless teachings. Therefore d
 *Both now, of the Feast, Tone 4, Podoben: "Joseph was amazed" (Оу҆диви́сѧ і҆ѡ́сифъ):*
 The undefiled ewe-lamb and spotless bridal chamber, the Theotokos Mary, is gloriously led with gladness into the house of God; whom the angels of God faithfully escort,[^1075] and all the faithful ever call blessed, and thankfully sing unto her unceasingly with a great voice: "Thou art our glory and salvation, O all-undefiled one!"
 
-*Ode 4 of the Feast. Heirmos:*
+*Ode 4 of the Feast. Irmos:*
 Foreseeing in spirit the incarnation of the Word, O Prophet Habakkuk, thou didst preach, crying aloud: "When the years draw near, Thou shalt be known; when the time is come, Thou shalt be shown. Glory to Thy power, O Lord!"
 
 *Troparia:*
@@ -243,7 +243,7 @@ In three Persons, in one Nature, let us piously glorify the true God, of Whom th
 *Theotokion:*
 Pray unceasingly, O all-holy, pure one, unto thy Son and God Whom thou didst bear in the flesh, to deliver all thy servants from the manifold snares of the devil, and from every temptation that befalls them.
 
-*Ode 4 of the Canon to Saint Clement. Heirmos:*
+*Ode 4 of the Canon to Saint Clement. Irmos:*
 Thou art my strength, O Lord, Thou art my power, Thou art my God, Thou art my rejoicing, Who, without leaving the bosom of the Father, hast visited our poverty. Therefore with the Prophet Habakkuk I cry unto Thee: "Glory to Thy power, O Lover of mankind!"
 
 *Troparia:*

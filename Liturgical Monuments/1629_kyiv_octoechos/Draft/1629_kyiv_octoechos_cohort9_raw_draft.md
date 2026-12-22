@@ -20,7 +20,7 @@ Incomprehensible and unapproachable God, Who art alone by nature good and mercif
 
 We thy servants shall never cease, O Virgin, thankfully to hymn thine acts of mercy from the heart, O Sovereign Lady, crying out and saying: O most holy Virgin, anticipate and deliver us from invisible enemies, and from perils and every threat; for thou art our protection.
 
-*Ode 7. Heirmos: In the furnace, the Abrahamic children:*
+*Ode 7. Irmos: In the furnace, the Abrahamic children:*
 
 Imitating the ordered heavenly natures and the noetic ranks in right belief, all we earthborn glorify the one Godhead in three equally-active Persons.
 
@@ -34,7 +34,7 @@ The Word, Who by essence is invisible and all-effecting, was revealed unto men a
 
 **[Left Page — Fol. 79v]**
 
-*Ode 8. Heirmos: Spreading out his hands, Daniel:*
+*Ode 8. Irmos: Spreading out his hands, Daniel:*
 
 O Light unique and thrice-radiant, unoriginate Essence, unfathomable Beauty: take up Thine abode in my soul, and show me forth as a luminous and pure temple of Thy Godhead, as I cry aloud: Bless the Lord, all ye works of the Lord; hymn and exalt Him above all unto all ages![^85]
 
@@ -44,7 +44,7 @@ The super-essential Mind, the Father; and the con-formable Word; and the co-enth
 
 **[Right Page — Fol. 80r]**
 
-*Ode 9. Heirmos: Let every earthborn mortal:*
+*Ode 9. Irmos: Let every earthborn mortal:*
 
 Unto Thee I direct all my heart and mind, and all love of both soul and body, unto my Creator and Deliverer, O Sovereign Three-Sun Light; and I cry unto Thee: Save me Thy servant from tribulations and all afflictions!
 
@@ -132,7 +132,7 @@ By the Holy Spirit is the wealth of divine knowledge, contemplation, and wisdom;
 
 *Prokeimenon, Tone 4:* Arise, O Lord, help us, and redeem us for Thy name's sake. *Verse:* O God, with our ears have we heard. *Let every breath praise the Lord. Verse:* Praise God in His saints. *The Gospel.*
 
-*Canon of the Resurrection, Tone 4. Ode 1. Heirmos:*
+*Canon of the Resurrection, Tone 4. Ode 1. Irmos:*
 
 Traversing the depth of the Red Sea of old with dry feet, Israel, by the cross-wise stretched hands of Moses, overcame the power of Amalek in the wilderness.
 
@@ -148,7 +148,7 @@ In the tomb bodily, in Hades with Thy soul as God, in Paradise with the thief, a
 
 Without seed, by the Father's will, from the divine Spirit of God thou didst conceive the Son, and in the flesh gavest birth unto Him Who from the Father was without mother, and for our sake from thee without father.
 
-*Another Canon, of the Cross and Resurrection, Tone 4. Ode 1. Heirmos: I shall open my mouth:*
+*Another Canon, of the Cross and Resurrection, Tone 4. Ode 1. Irmos: I shall open my mouth:*
 
 Healing the brokenness of mankind, O Lord, by this Thy divine blood Thou didst renew it, and didst shatter the one strong in might who of old had shattered Thy creation.
 
@@ -162,13 +162,13 @@ Resurrection came unto the dead by reason of His putting to death; for power was
 
 Fair and exalted above the heavenly hosts was thy divine ensouled temple, O Virgin, when in thy womb thou didst carry the holy mountain of our God.[^89]
 
-*Another Canon to the Most Holy Mother of God, the same Tone. Heirmos: The captains:*
+*Another Canon to the Most Holy Mother of God, the same Tone. Irmos: The captains:*
 
 The peoples were shaken, the nations were troubled, and mighty kingdoms yielded, O pure one, from awe at thy childbearing; for my King came, cast down the tormentor, and delivered the world from corruption.
 
 Descending unto men, O Christ, Who dwellest on high, Thou didst sanctify Thine abode and showed it forth unshaken; for after childbirth the only Virgin vessel preserved the Creator Whom she bare.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thy church rejoices in Thee, O Christ, crying aloud: Thou art my strength, O Lord, my refuge and my firm support!
 
@@ -184,7 +184,7 @@ How great, how awesome! He cast down the arrogance of Hades, and as incorruptibl
 
 Thou alone upon earth wast made the mediatress of blessings beyond nature, Mother of God; therefore do we cry unto thee: Rejoice!
 
-*Another Canon (of the Cross and Resurrection). Ode 3. Heirmos: Thy singers:*
+*Another Canon (of the Cross and Resurrection). Ode 3. Irmos: Thy singers:*
 
 The serpent plunged his venom-filled fangs into me, O Savior; but Thou, O Almighty Lord, didst shatter them with the nails of Thy hands; for there is none holy among the saints save Thee, O Lord.
 
@@ -198,13 +198,13 @@ Thou wast shown forth as the unplowed furrow, having brought forth the living ea
 
 **[Left Page — Fol. 84v]**
 
-*Another Canon (to the Theotokos). Ode 3. Heirmos: He Who is on high:*
+*Another Canon (to the Theotokos). Ode 3. Irmos: He Who is on high:*
 
 The essence of earthly mortals is purified, having conversed with the unendurable divine fire; for mystically, O all-pure Virgin, within thee was the Bread baked by Him Who preserved thee unharmed.[^90]
 
 Who is this who truly is close unto God, having surpassed the angelic ranks, shining alone through the beauty of maidenhood as the Mother of the Almighty?
 
-*Canon of the Resurrection. Ode 4. Heirmos:*
+*Canon of the Resurrection. Ode 4. Irmos:*
 
 Beholding Thee, the Sun of righteousness, lifted up upon the Cross, the church stood in her order, worthily crying aloud: Glory to Thy power, O Lord!
 
@@ -220,7 +220,7 @@ Thou didst come healing my passions, when Thy most pure flesh, wherein Thou wast
 
 Without knowing wedlock didst thou give birth, O Virgin, and after childbirth wast shown forth still a Virgin; therefore with frail voices, with undoubting faith, we cry unto thee: Rejoice, O Sovereign Lady!
 
-*Another Canon (of the Cross and Resurrection). Ode 4. Heirmos: Unto the inscrutable divine counsel:*
+*Another Canon (of the Cross and Resurrection). Ode 4. Irmos: Unto the inscrutable divine counsel:*
 
 The lawful Israel did not recognize Thee, O Christ, the God Who gave the Law; but as lawless, transgressing the law, unworthy of the legislation, nailed Thee to the Cross.
 
@@ -234,7 +234,7 @@ Thy deified soul, O Savior, despoiled the treasuries of Hades and raised the sou
 
 Thee, the truly ever-virgin, the only Mother of God, do we glorify: whom Moses prefigured in the bush that was mingled with fire unconsumed, O most pure one.[^91]
 
-*Another Canon (to the Theotokos). Ode 4. The same Heirmos:*
+*Another Canon (to the Theotokos). Ode 4. The same Irmos:*
 
 Bearing our corruption, the Invisible One became visible, being in the fullness of invisible Godhead, and taking form from thee, O Virgin, to save from the alien one those who know thee as the pure Mother of God.
 
@@ -244,7 +244,7 @@ He Who took up His abode in thee, a virgin, after childbirth remained Word and G
 
 **[Right Page — Fol. 86r]**
 
-*Canon of the Resurrection. Ode 5. Heirmos:*
+*Canon of the Resurrection. Ode 5. Irmos:*
 
 Thou, my Lord, art a light come into the world: a holy light turning those that hymn Thee in faith from the darkness of ignorance.
 
@@ -262,7 +262,7 @@ Thee we set forth as an invincible weapon against enemies; thee have we acquired
 
 **[Left Page — Fol. 86v]**
 
-*Another Canon (of the Cross and Resurrection). Ode 5. Heirmos: All things were amazed:*
+*Another Canon (of the Cross and Resurrection). Ode 5. Irmos: All things were amazed:*
 
 Senseless Hades received Thee wholly into his mouth; for beholding Thee nailed to the Cross and pierced with a spear, lifeless, the living God, he deemed Thee mere man; yet he recognized Thee when he experienced the might of Thy Godhead.[^92]
 
@@ -272,7 +272,7 @@ The tomb and Hades shared the destroyed temple of Thy body, O Lover of mankind; 
 
 Behold, now is fulfilled the prophetic utterance; for thou, unwedded Virgin, didst receive in thy womb God Who is over all, and gavest birth unto the timeless Son, Who grants peace unto all who hymn thee.
 
-*Another Canon (to the Theotokos). Ode 5. Heirmos: Now will I arise prophetically:*
+*Another Canon (to the Theotokos). Ode 5. Irmos: Now will I arise prophetically:*
 
 A house of glory and a holy mountain of God, O pure one; a bride, a bridal chamber, a temple of sanctification: in thee the Son of God made His dwelling, and made for us an everlasting paradise of delight.
 
@@ -282,7 +282,7 @@ Flesh from virgin blood didst Thou receive, O Christ: seedless, most pure and su
 
 The virginal womb put to shame the understanding of the tyrants; for as an Infant He explored with His hand the soul-destroying hole of the asp, and casting down the proud apostate, made him a footstool for the faithful.
 
-*Canon of the Resurrection. Ode 6. Heirmos:*
+*Canon of the Resurrection. Ode 6. Irmos:*
 
 I will sacrifice unto Thee with the voice of praise, O Lord, the church cries out unto Thee, having been cleansed from the blood of demons by the blood that flowed in mercy from Thy side.
 
@@ -300,7 +300,7 @@ Risen radiant and fair from the tomb, O Christ, Thou didst scatter all enemies b
 
 O wonder newest of all wonders! For the Virgin in her womb received without knowing man Him Who upholds all things by His word, and contained Him without constriction.
 
-*Another Canon (of the Cross and Resurrection). Ode 6. Heirmos: We traversed the depths of the sea:*
+*Another Canon (of the Cross and Resurrection). Ode 6. Irmos: We traversed the depths of the sea:*
 
 Hades opened his gullet and dilated it, senseless one, and swallowed down me and my soul; but Thou, O Christ, descending, didst raise up my life, as the Lover of mankind.
 
@@ -312,12 +312,12 @@ Death perished by death; for He Who died is risen, granting me incorruption; and
 
 A tranquil haven of unendurable Godhead was shown forth in thy pure womb, O Mother of God, which without fear the heavenly hosts cannot behold.
 
-*Another Canon (to the Theotokos). Ode 6. The same Heirmos:*
+*Another Canon (to the Theotokos). Ode 6. The same Irmos:*
 
 Of old the serpent beguiled and slew me because of my foremother Eve; but now, O pure one, He Who created me recalled me from incorruption for thy sake.
 
 The abyss of ineffable loving-kindness, O Maiden, showed thee forth as an abyss chosen for miracles; for from thee, with the lightning of the Godhead, shone forth the pearl, Christ.
 
-*Canon of the Resurrection. Ode 7. Heirmos:*
+*Canon of the Resurrection. Ode 7. Irmos:*
 
 In the Persian furnace, the Abrahamic children, rather burned by love of true piety than by the flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord!

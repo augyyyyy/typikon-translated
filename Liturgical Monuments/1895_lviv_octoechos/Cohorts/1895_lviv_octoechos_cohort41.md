@@ -7,7 +7,7 @@
 
 *Triadikon:* Worshipping Thee as one Lordship, undivided in three radiances, I hymn the tri-hypostatic Nature, crying unto Thee: Blessed art Thou, Who directest all things!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Daniel, stretching forth his hands, stopped the gaping mouths of lions in the pit; and girded with virtue, the youths, lovers of piety, quenched the power of fire, crying aloud: Bless the Lord, all ye works of the Lord.*
 
 *Troparion 1:* Stretching forth Thy hands upon the Cross, Thou didst gather all the nations, and didst show forth one Church, O Master, hymning Thee, earthly and heavenly, as they sing in unison: Bless the Lord, all ye works of the Lord, hymn and supremely exalt Him unto all ages.
@@ -17,7 +17,7 @@
 *Theotokion:*
 Thou alone in all generations, O most pure Virgin, wast shown forth as Mother of God; thou wast the dwelling-place of the Godhead, O all-immaculate one, unconsumed by the fire of unapproachable Light; therefore we all bless thee, O Mary, Bride of God.
 
-*Another [Canon 2], Ode 8. Heirmos:*
+*Another [Canon 2], Ode 8. Irmos:*
 *The birthgiving of the Theotokos saved the pious youths in the furnace: then prefigured, but now actualized, it raises up the whole inhabited earth to sing unto Thee: Hymn the Lord, ye works, and supremely exalt Him unto all ages.*
 
 *Troparion 1:* Seeing Thy unjust slaughter, creation was darkened and wept; as the earth was shaken, the sun was clothed in darkness as in a black garment; but we unceasingly hymn Thee, and supremely exalt Thee, O Christ, unto all ages.
@@ -31,7 +31,7 @@ Thou alone in all generations, O most pure Virgin, wast shown forth as Mother of
 
 ...we glorify, as also the Word co-unoriginate, and the Spirit the Comforter, the one God of all, worshipping the connatural Trinity, and supremely exalting It unto all ages.
 
-*Another [Canon 3], Ode 8. Heirmos:*
+*Another [Canon 3], Ode 8. Irmos:*
 *O all-powerful Deliverer of all, having descended into the midst of the flame, Thou didst dew those who lived piously, and didst teach them to sing: Bless, all ye works, hymn the Lord.*
 
 *Troparion 1:* He Who created thee from Adam's rib was incarnate from thy virginity, He Who is Lord of all; Whom singing, we cry aloud: Bless, all ye works, hymn the Lord, and supremely exalt Him unto all ages.
@@ -40,7 +40,7 @@ Thou alone in all generations, O most pure Virgin, wast shown forth as Mother of
 
 *Troparion 3:* The prefiguration of thy virginity saved the youths equal in number to the Trinity; for in virginal bodies they trampled the flame, O Maiden, crying aloud: Bless, hymn the Lord, and supremely exalt Him unto all ages.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 *A cornerstone was cut out without hands from an uncut mountain, which is thee, O Virgin: Christ, Who joined together divided natures. Therefore, rejoicing, we magnify thee, O Theotokos.*
 
 *Troparion 1:* Thou didst receive me whole, all of me, in unconfused union, granting salvation unto all of me, O my God, through Thy passion, which Thou didst endure bodily upon the Cross by reason of Thy great tender compassion.
@@ -49,7 +49,7 @@ Thou alone in all generations, O most pure Virgin, wast shown forth as Mother of
 
 *Triadikon:* Worshipping the Unity indeed of the Divine Essence, but the Trinity in Hypostases, all we faithful now piously magnify the Trinity in unconfused Hypostases, equal in power and equal in honor.
 
-*Another [Canon 2], Ode 9. Heirmos:*
+*Another [Canon 2], Ode 9. Irmos:*
 *Let every earthborn mortal leap for joy, enlightened by the Spirit; and let the nature of the bodiless minds celebrate, honoring the sacred festival of the Mother of God, and let them cry aloud: Rejoice, O all-blessed Theotokos, pure Ever-Virgin!*
 
 *Troparion 1:* Deceitfully creeping, the serpent led me captive out of Eden; but upon the solid stone of the Place of the Skull the Almighty Lord dashed this one in pieces as an infant, and through the Tree of the Cross opened again the entrance unto delight.
@@ -61,7 +61,7 @@ Thou alone in all generations, O most pure Virgin, wast shown forth as Mother of
 
 *Troparion 3:* Come, visiting the affliction of Thy poor people, and by Thy merciful and mighty hand strengthen our cross-bearing Emperor [Name] against blaspheming enemies, to deliver Thine elect inheritance, O Christ, as the Lover of mankind.
 
-*Another [Canon 3], Ode 9. Heirmos:*
+*Another [Canon 3], Ode 9. Irmos:*
 *The hidden and ineffable divine mystery is clearly accomplished in thee, O most pure Virgin! For God was incarnate of thee out of mercy; therefore we magnify thee as the Theotokos.*
 
 *Troparion 1:* We behold thee as a lily adorned with a robe dyed purple by the Divine Spirit, O Most Pure One, shining in the midst of thorns, and filling with sweet fragrance those who sincerely magnify thee.
@@ -182,7 +182,7 @@ Thou alone in all generations, O most pure Virgin, wast shown forth as Mother of
 *On Sunday at Compline:*
 *Canon to the Most Holy Theotokos.*
 
-*Tone 4, Ode 1. Heirmos:*
+*Tone 4, Ode 1. Irmos:*
 *Having traversed the Red Sea's deep with unwetted feet, ancient Israel of old conquered the power of Amalek in the wilderness by the crosswise-stretched hands of Moses.*
 
 *Refrain: Most Holy Lady Theotokos, save us.*
@@ -195,7 +195,7 @@ Thou alone in all generations, O most pure Virgin, wast shown forth as Mother of
 
 *Both now:* Look with thy compassionate and gentle eye upon thy servant, and hasten to hear me, O Good One, fulfilling the supplication of thy servant, O Most Pure One, and destroying the counsels of the wicked.
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 *Thy Church rejoices in Thee, O Christ, crying: Thou art my strength, O Lord, and my refuge and confirmation!*
 
 *Troparion 1:* Thou art a helper against enemies, and a champion in battles for the faithful, O Sovereign Lady, and a refuge for those who are in sorrows.
@@ -206,7 +206,7 @@ Thou alone in all generations, O most pure Virgin, wast shown forth as Mother of
 
 *Both now:* Saved ever from all sorrows beneath thy shelter, O good Sovereign Lady, we offer praise unto thy Son.
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 *I heard report of Thee and was afraid; I considered Thy works and was in dread, O Lord.*
 
 === LEAF p409 ===
@@ -220,7 +220,7 @@ Thou alone in all generations, O most pure Virgin, wast shown forth as Mother of
 
 *Both now:* I fall down before thee, O Theotokos, and pray from the depth of my heart: turn away the present temptation from me, that having been delivered from grievous ills, I may offer a hymn unto thy brightness.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 *The ungodly shall not behold Thy glory, O Christ, but waking early out of the night, we hymn Thee, O Only-begotten One, Radiance of the Father's glory of the Godhead, O Lover of mankind.*
 
 *Troparion 1:* O hope and protection of earthly dwellers, O Pure One, have compassion on our lowliness, we pray, and free us from the impending wrath.
@@ -231,7 +231,7 @@ Thou alone in all generations, O most pure Virgin, wast shown forth as Mother of
 
 *Both now:* By thy most pure hand, O All-hymned One, disperse the enemies rising up against us, that the wretched ones may know that we have placed our hope in thee.
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 *Prefiguring the three-day burial, the Prophet Jonah cried aloud, praying in the sea monster: Deliver me from corruption, O Jesus, King of powers!*
 
 *Troparion 1:* Cleanse our sins, O Lover of mankind, we pray, through the supplications of her that gave birth to Thee without seed; for for our sake, O Word, Thou didst pour forth Thy precious blood.
@@ -249,7 +249,7 @@ Thou alone in all generations, O most pure Virgin, wast shown forth as Mother of
 *Sessional Hymn, Tone 4:*
 Having darkened my prodigal mind with many transgressions, I cry unto thy strong protection, O Theotokos: Enlighten the pupils of my soul, and cause the radiant dawn of repentance to shine forth upon me, and clothe me in the armor of light, O pure Mother of God.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 *Deliver us not up utterly for Thy name's sake, and break not Thy covenant, and take not Thy mercy away from us, O Lord God of our fathers, all-hymned unto the ages.*
 
 *Troparion 1:* Being in diverse temptations and sorrows, I have now fled unto thee, O Pure One, for my salvation, crying: Let me not turn back put to shame from my expectation, but hear and deliver me from the snares of those who hunt for me.
@@ -260,7 +260,7 @@ Having darkened my prodigal mind with many transgressions, I cry unto thy strong
 
 *Both now:* O Mary unwedded, who beyond comprehension and beyond all nature gavest birth to God, O protectress of the faithful: deliver those who honor thee pure and unharmed from sudden temptations, and from all enemies visible and invisible.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 *Daniel, stretching forth his hands, stopped the gaping mouths of lions in the pit; and girded with virtue, the youths, lovers of piety, quenched the power of fire, crying aloud: Bless the Lord, all ye works of the Lord.*
 
 *Troparion 1:* I dare not lift up my hands unto thy Son, O Pure One! For I am wholly...

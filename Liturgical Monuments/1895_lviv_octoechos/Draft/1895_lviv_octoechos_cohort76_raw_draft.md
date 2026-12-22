@@ -1,7 +1,7 @@
 === LEAF p751 ===
 *Both now:* Variously adorned with fringes, as with golden virtues and with the graces of the Spirit, O Most Pure One, having adorned thyself as the Bride of the Father, thou hast truly been shown forth as the Mother of God.
 
-*Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee.
+*Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee.
 
 *Troparion 1:* Diligently do we offer voices of thanksgiving unto the majesty of divine joy, as unto the cause of our gladness from the beginning, honoring her as our protectress.
 
@@ -11,7 +11,7 @@
 
 *Both now:* She who is the fountain of joy ever pours forth streams of immortality, and herself saves all, as an ever-living thanksgiving unto us, the Mother of Christ God.
 
-*Ode 4. Heirmos:* The virtue of Thine ineffable wisdom, O Christ God, hath covered the heavens by Thy dispensation, O Lover of mankind.
+*Ode 4. Irmos:* The virtue of Thine ineffable wisdom, O Christ God, hath covered the heavens by Thy dispensation, O Lover of mankind.
 
 *Troparion 1:* Rejoicing, we offer unto thee a worthy song of rejoicing, O pure Virgin, having been delivered from distresses by thy prayers.
 
@@ -21,7 +21,7 @@
 
 *Both now:* Blessed truly are they that honor thee, O most pure Mother of God, for through thee have we been delivered from sin and sorrow.
 
-*Ode 5. Heirmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
+*Ode 5. Irmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
 
 *Troparion 1:* Thou didst give birth, O Virgin, unto Christ the consumer of sin, by Whom the world was saved from adversities and sicknesses;...
 
@@ -34,7 +34,7 @@
 
 *Both now:* We thank thee, having been delivered through thee from many sins, and weaknesses and sicknesses, and grievous ailments, O most pure Sovereign Lady; for thou art a steadfast hope unto thy faithful servants.
 
-*Ode 6. Heirmos:* Fallen into the depth of sins, O Good One, as Jonah from the sea monster I cry aloud unto Thee: Lead up my life from corruption, and save me, O Lover of mankind.
+*Ode 6. Irmos:* Fallen into the depth of sins, O Good One, as Jonah from the sea monster I cry aloud unto Thee: Lead up my life from corruption, and save me, O Lover of mankind.
 
 *Troparion 1:* Angelic tongues cannot worthily sing thy praises, O Pure One; yet we now, undertaking as servants, bring Gabriel's greeting unto thee.
 
@@ -48,7 +48,7 @@
 
 *Sessional Hymn, Tone 7:* O Lord, we are Thy people, and the sheep of Thy pasture: as a Shepherd turn us who have gone astray; gather us who have been scattered by corruption; have mercy on Thy flock, O Lover of mankind; have compassion on Thy people, through the prayers of the Mother of God, O Thou Who alone art without sin.
 
-*Ode 7. Heirmos:* Cast into the fiery furnace, the venerable Children turned the fire into dew, crying aloud thus with singing: Blessed art Thou, O Lord God of our fathers.
+*Ode 7. Irmos:* Cast into the fiery furnace, the venerable Children turned the fire into dew, crying aloud thus with singing: Blessed art Thou, O Lord God of our fathers.
 
 === LEAF p753 ===
 *Troparion 1:* A thankful rejoicing do we bring unto thee, O Mother of God, for truly through thee have we been delivered from every evil undertaking; and with one accord we sing unto thee: Blessed art thou.
@@ -59,7 +59,7 @@
 
 *Both now:* The grace of thy prayer, O Pure One, we proclaim with lips and with spirit, O Glorious One: for for thy sake are we all delivered from adversities and tempest and grievous sorrows, and the passions of sin.
 
-*Ode 8. Heirmos:* Him Who is awesome unto the Cherubim, and marvelous unto the Seraphim, and the Creator of the world: ye priests and servants, and spirits of the righteous, sing, bless, and supremely exalt Him unto all ages.
+*Ode 8. Irmos:* Him Who is awesome unto the Cherubim, and marvelous unto the Seraphim, and the Creator of the world: ye priests and servants, and spirits of the righteous, sing, bless, and supremely exalt Him unto all ages.
 
 *Troparion 1:* Having been delivered from the tempest of sin, and from passions, and from adversities by thy prayers, O good Mother of God, with a thankful voice we cry aloud unto thee: "Rejoice!" for through thee have we passed from sorrow into joy.
 
@@ -69,7 +69,7 @@
 
 *Both now:* Thy compassions are ever sent down upon all, O Christ, truly by grace and by the supplications of her that bare Thee; for from Thee, O merciful Savior, do we Christians receive Thy mercy.
 
-*Ode 9. Heirmos:* Her that is a Mother above nature, and a Virgin according to nature, the only blessed one among women, let us the faithful magnify with songs as the Mother of God.
+*Ode 9. Irmos:* Her that is a Mother above nature, and a Virgin according to nature, the only blessed one among women, let us the faithful magnify with songs as the Mother of God.
 
 *Troparion 1:* A worthy rejoicing, with a voice of acclamation, do we now offer unto thee, O Virgin, with the Angel...
 
@@ -86,7 +86,7 @@
 
 *On Sunday Morning at the Midnight Office.*
 *Canon to the Most Holy and Life-Originating Trinity. (The acrostic whereof is: I praise the Trinity, the monarchical nature.) A composition of Metrophanes.*
-*Tone 7. Ode 1. Heirmos:* By Thy nod the watery nature, formerly flowing easily, was transformed into dry land, O Lord. Therefore Israel, having journeyed on foot dry-shod, sings unto Thee a song of victory.
+*Tone 7. Ode 1. Irmos:* By Thy nod the watery nature, formerly flowing easily, was transformed into dry land, O Lord. Therefore Israel, having journeyed on foot dry-shod, sings unto Thee a song of victory.
 
 *Refrain: Most Holy Trinity our God, glory to Thee.*
 
@@ -98,7 +98,7 @@
 
 *Theotokion:* Thou didst appear unto Moses at the bush, O Word of God, as a cleansing fire that consumed not at all, prefiguring Thine incarnation, whereby Thou didst fashion men anew.
 
-*Ode 3. Heirmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee...
+*Ode 3. Irmos:* O Lord and Savior, Who in the beginning didst establish the heavens by Thy all-powerful Word, and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee...
 
 === LEAF p755 ===
 ...and all the host thereof by the all-effecting and Divine Spirit: establish me upon the unshakable rock of the confession of Thee.
@@ -118,7 +118,7 @@ Have mercy on Thy servants who have sinned, O Holy Trinity; and receive those wh
 
 *Glory... both now... Theotokion:* Sweeten our souls embittered by sins, O all-pure Mother of God, and deliver from transgressions those who hymn thee, O Bride of God.
 
-*Ode 4. Heirmos:* Leaving not the Father's bosom, and having descended to earth, O Christ God: I have heard the mystery of Thy dispensation, and I have glorified Thee, O only Lover of mankind.
+*Ode 4. Irmos:* Leaving not the Father's bosom, and having descended to earth, O Christ God: I have heard the mystery of Thy dispensation, and I have glorified Thee, O only Lover of mankind.
 
 *Troparion 1:* O all-holding, thrice-radiant Monad, origin of Godhead, and Savior of all: protect now Thy singers, and save from sorrow and passions, and from every affliction.
 
@@ -131,7 +131,7 @@ Have mercy on Thy servants who have sinned, O Holy Trinity; and receive those wh
 === LEAF p756 ===
 ...willingly, being incarnate, O Super-essential One; and Thou hast raised us up unto divine glory, as Thou art tender-hearted.
 
-*Ode 5. Heirmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
+*Ode 5. Irmos:* Night without light is unto the unbelieving, O Christ, but illumination unto the faithful in the sweetness of Thy words; therefore I rise early at dawn unto Thee, and hymn Thy Divinity.
 
 *Troparion 1:* O Nature source of light, Trinity in hypostatic forms, and Monad in counsel, and glory, and honor: establish us in Thy love. *(Twice)*
 
@@ -139,7 +139,7 @@ Have mercy on Thy servants who have sinned, O Holy Trinity; and receive those wh
 
 *Theotokion:* Having taken form in human nature, O Word of God, from the holy Virgin, Thou didst teach us to sing of the Trinity in Unity, of the same image and co-enthroned.
 
-*Ode 6. Heirmos:* Sailing in the surge of worldly cares, engulfed with my ship by sins, and cast forth unto the soul-corrupting beast, as Jonah, O Christ, I cry aloud unto Thee: From the deadly depth lead me up.
+*Ode 6. Irmos:* Sailing in the surge of worldly cares, engulfed with my ship by sins, and cast forth unto the soul-corrupting beast, as Jonah, O Christ, I cry aloud unto Thee: From the deadly depth lead me up.
 
 *Troparion 1:* The equally-glorious dominion and monarchical Godhead, existing in three Hypostases, we unchangeably glorify one with another, having distinction only by the existence of each property. *(Twice)*
 
@@ -156,7 +156,7 @@ O consubstantial Trinity, tri-hypostatic Monad! Have mercy on those whom Thou ha
 === LEAF p757 ===
 ...thy majesties, O all-blameless Mother of God.
 
-*Ode 7. Heirmos:* Cast into the fiery furnace, the venerable Children turned the fire into dew by singing, crying aloud thus: Blessed art Thou, O Lord God of our fathers.
+*Ode 7. Irmos:* Cast into the fiery furnace, the venerable Children turned the fire into dew by singing, crying aloud thus: Blessed art Thou, O Lord God of our fathers.
 
 *Troparion 1:* Ever shining with light-beaming flashes, O thrice-radiant God, unapproachable and super-essential Monad: save those who piously believe in Thee, O Master, and bow down before Thee.
 
@@ -166,7 +166,7 @@ O consubstantial Trinity, tri-hypostatic Monad! Have mercy on those whom Thou ha
 
 *Theotokion:* That He Who fashioned Adam might refashion him again, O All-pure One, He manifestly became man from thee, deifying men, who cry aloud thus: Blessed, O Most Pure One, is the fruit of thy womb.
 
-*Ode 8. Heirmos:* The bush unconsumed by fire that had communion on Sinai revealed God unto Moses slow of speech and stammering; and zeal for God showed forth the three invincible Children as singers in the fire: All ye works of the Lord, sing the Lord, and supremely exalt Him unto all ages.
+*Ode 8. Irmos:* The bush unconsumed by fire that had communion on Sinai revealed God unto Moses slow of speech and stammering; and zeal for God showed forth the three invincible Children as singers in the fire: All ye works of the Lord, sing the Lord, and supremely exalt Him unto all ages.
 
 *Troparion 1:* Vouchsafe the hearts of Thy singers to be illuminated with light-effecting rays of the thrice-radiant Sun; and grant now ever to behold Thy beauty, O Trinity, O Monad, as is possible, unto all who with fitting faith sing of Thy majesty unto all ages.
 
@@ -179,7 +179,7 @@ O consubstantial Trinity, tri-hypostatic Monad! Have mercy on those whom Thou ha
 
 *Theotokion:* The God-originating Light, having shone forth from thy womb, O all-pure Mother of God, illuminated the whole world with thrice-sunned light, and showed the earth to be as another heaven, singing: All ye works of the Lord, sing the Lord, and supremely exalt Him unto all ages.
 
-*Ode 9. Heirmos:* Mother of God and Virgin, who gavest birth and still remainest virgin: this is not a work of nature, but of God's condescension; therefore, as her who alone wast accounted worthy of God's wonders, we magnify thee ever.
+*Ode 9. Irmos:* Mother of God and Virgin, who gavest birth and still remainest virgin: this is not a work of nature, but of God's condescension; therefore, as her who alone wast accounted worthy of God's wonders, we magnify thee ever.
 
 *Troparion 1:* To speak sublime words and worthily sing of Thee, Whom the Seraphim in the highest unceasingly hymn, we mortals are unable; yet taking courage as before the Master of all and most man-befriending God, we magnify Thee.
 
@@ -259,7 +259,7 @@ Arise, O Lord my God, let Thy hand be lifted up; forget not Thy poor unto the en
 *Verse: Praise God in His Saints [LXX Ps. 150:1]. Resurrectional Gospel. Having beheld the Resurrection of Christ: Psalm 50: and the rest in order.*
 
 *Resurrectional Canon.*
-*Tone 7. Ode 1. Heirmos:* By Thy nod the watery nature, formerly flowing easily, was transformed into dry land, O Lord. Therefore Israel, having journeyed on foot dry-shod, sings unto Thee a song of victory.
+*Tone 7. Ode 1. Irmos:* By Thy nod the watery nature, formerly flowing easily, was transformed into dry land, O Lord. Therefore Israel, having journeyed on foot dry-shod, sings unto Thee a song of victory.
 
 *Refrain: Glory to Thee, O Lord, glory to Thy holy Resurrection.*
 
@@ -270,4 +270,4 @@ Arise, O Lord my God, let Thy hand be lifted up; forget not Thy poor unto the en
 *Theotokion:* The pangs of our first mother Eve have been loosed; for having escaped pangs, without knowing man thou gavest birth: whence, knowing thee manifestly to be the Mother of God, O Most Pure One, we all glorify thee.
 
 *Other Canon, of the Cross and Resurrection.*
-*Tone 7. Ode 1. Heirmos:* He Who crushes battles with a high arm covered Pharaoh with his chariots in the deep sea. Let us sing unto Him, for He hath been glorified.
+*Tone 7. Ode 1. Irmos:* He Who crushes battles with a high arm covered Pharaoh with his chariots in the deep sea. Let us sing unto Him, for He hath been glorified.

@@ -13,7 +13,7 @@ O cloud of the spiritual Sun, golden lampstand of the divine Light: undefiled, u
 *Cross-Theotokion:*
 Beholding the Lamb and Shepherd and Deliverer upon the Cross, the ewe-lamb wept and cried aloud, and bitterly lamenting, exclaimed: The world indeed rejoices, receiving deliverance through Thee, but my womb burns, beholding Thy crucifixion, which Thou endurest for the tender mercy of Thy loving-kindness, O longsuffering One, abyss of mercy and inexhaustible fountain! Show tender compassion, and grant remission of sins unto those who venerate Thy divine sufferings in faith![^761]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 Thou didst come from the Virgin, neither an intercessor nor an angel, but Thyself the Lord incarnate, and didst save all of me, a man. Therefore I cry unto Thee: Glory to Thy power, O Lord![^762]
 
 *Troparia:*
@@ -29,7 +29,7 @@ The grace of the Spirit adorned thee with rich gifts, O all-wise one; therefore 
 *Theotokion:*
 Christ, Who was well-pleased to take upon Himself all of me, a man, in thy womb by His extreme goodness, preserved thee an undefiled, incorrupt Virgin after giving birth, O immaculate one!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 Thou hast become a Mediator between God and men, O Christ God; for through Thee, O Master, we have access from the night of ignorance unto Thy Father, the Source of light.[^764]
 
 *Troparia:*
@@ -42,7 +42,7 @@ Armed with the spiritual weapons of the Spirit, O valiant-minded martyr, thou di
 *Theotokion:*
 Having piously endured the Cross and burial for our sake, the One born of thee, O Lady, made Artemius a most steadfast witness of His sufferings, as the strong One!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Wallowing in the abyss of sins, I call upon the unfathomable abyss of Thy tender mercy: bring me up from corruption, O God![^765]
 
 *Troparia:*
@@ -64,7 +64,7 @@ Let us come together and worthily praise with hymns the pious and crown-bearing 
 *Ikos:*
 Who can declare thy valiant struggles, O passion-bearer, or thy pains which thou didst endure manfully for the faith of the Lord, and the gifts of which thou wast accounted worthy? Human mouths cannot prevail; for adorned with wisdom and courage, having hated wealth and temporary dignity, thou didst show thyself a most faithful soldier, praying unto the Lord for all of us![^767]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The contrary command of the lawless tyrant raised a high flame, but Christ stretched out spiritual dew unto the pious youths: He Who is blessed and supremely glorified![^768]
 
 *Troparia:*
@@ -77,7 +77,7 @@ Pouring forth gifts of healings, thou dost quench the inflammation of the passio
 *Theotokion:*
 O all-immaculate Virgin, thou didst give birth in a manner befitting God unto Him Who poured forth immortality upon the dead: therefore pray Him, O pure one, to put to death our bodily passions, and to account us worthy of eternal life!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The furnace of fire in Babylon once divided its operation by the divine command, scorching the Chaldeans, but bedewing the faithful, who sang: Bless the Lord, all ye works of the Lord![^769]
 
 *Troparia:*
@@ -92,7 +92,7 @@ The earth was sanctified by thy blood, and thy much-suffering body appeared as a
 *Theotokion:*
 Having given birth to the hypostatic Word, the Creator, O pure one, thou didst raise us up who had drained away through the bitter tasting of the tree, and who had fallen through slipping, O all-pure one; unto Whom we cry: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 The Son of the unoriginate Father, God and Lord, having taken flesh of the Virgin, has appeared to us, to enlighten those in darkness, and to gather the scattered. Therefore we magnify the all-praised Birthgiver of God![^771]
 
 *Troparia:*
@@ -162,7 +162,7 @@ By the streams of thy tears thou didst cultivate the barren desert, and by the s
 
 *At Matins, both canons of the Oktoechos, without the martyria, and that of the saint on 6; whose acrostic is: "I sing the splendor of thy wonders, O all-blessed one. Theophanes." Tone 2.*[^787]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 In the deep of old, the overwhelming power laid low the entire host of Pharaoh; but the incarnate Word destroyed all-wicked sin, the most glorious Lord, for He has been gloriously glorified![^788]
 
 *Troparia:*
@@ -175,7 +175,7 @@ Illumined by the bright rays of the unoriginate and uncreated Godhead, O father,
 *Theotokion:*
 The Sun Who shone forth from thee, O Mother, Ever-Virgin, invisible from the Father before the ages, and visibly described in a body in most glorious manner, has enlightened mankind with the light of piety!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 Having established me upon the rock of faith, Thou hast enlarged my mouth against mine enemies; for my spirit has rejoiced in singing: There is none holy as our God, and none righteous above Thee, O Lord![^789]
 
 *Troparia:*
@@ -200,7 +200,7 @@ As the Virgin and only one among women who without seed gavest birth to God in t
 *Cross-Theotokion:*
 Beholding the Lamb and Shepherd and Deliverer upon the Cross, the ewe-lamb wept and cried aloud, and bitterly lamenting, exclaimed: The world indeed rejoices, receiving deliverance through Thee, but my womb burns, beholding Thy crucifixion, which Thou endurest for the tender mercy of Thy loving-kindness, O longsuffering Lord, abyss of mercy and inexhaustible fountain! Show tender compassion, and grant remission of sins unto those who praise Thy divine passions in faith![^793]
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 I sing to Thee, for by hearing I heard of Thee, O Lord, and was afraid; for Thou comest unto me, seeking me who have gone astray. Therefore I glorify Thy great condescension toward me, O most merciful One![^794]
 
 *Troparia:*
@@ -215,7 +215,7 @@ Rightly watered by streams of tears, O father, thou didst show forth the field o
 *Theotokion:*
 We understand thee to be a living temple and bridal chamber, an intellectual table, and a lampstand, O blessed Mother of God, from whom the Light shone forth upon those in darkness, the Radiance of the Father's essence!
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 O Christ, my Savior, Enlightenment of those lying in darkness and Salvation of the despairing: unto Thee do I rise early, O King of peace; enlighten me with Thy brightness, for besides Thee I know no other God![^796]
 
 *Troparia:*
@@ -228,7 +228,7 @@ By the brightness of thy meek correct deeds, O father, thou didst drive away the
 *Theotokion:*
 O only blessed one, thou didst ineffably give birth for us to the one Hypostasis visible in two natures: God the Word, Who took flesh for His ineffable mercy. Pray Him therefore to preserve those who praise thee!
 
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 Wallowing in the abyss of sins, I call upon the unfathomable abyss of Thy tender mercy: bring me up from corruption, O God![^797]
 
 *Troparia:*
@@ -250,7 +250,7 @@ As an unwaning light of the spiritual Sun, we, having assembled today, praise th
 *Ikos:*
 Having loved the divine commandments of Christ, and having hated the enjoyment of the whole world, thou didst come eagerly unto Him, and becamest a beacon, enlightening all ends of the earth with the brilliance of the Spirit. Therefore falling down I pray thee: Enlighten also the eyes of my soul, to hymn thy struggles which thou didst display upon the earth for the sake of the life to come; enjoying which now, remember those who cry unto thee: Rejoice, O father, foundation of all ascetics![^800]
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 The contrary command of the lawless tyrant raised a high flame, but Christ stretched out spiritual dew unto the pious youths: He Who is blessed and supremely glorified![^801]
 
 *Troparia:*
@@ -263,7 +263,7 @@ Like an unshaken pillar, soaring to the heavens, like an immovable wall didst th
 *Theotokion:*
 The cloud, the Virgin, gave birth to Thee, the Sun of righteousness, and remained a Virgin: Who didst partake of the grossness of flesh and becamest man through tender compassion and condescension; Whom we praise as supremely glorified!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 The furnace of fire in Babylon once divided its operation by the divine command, scorching the Chaldeans, but bedewing the faithful, who sang: Bless the Lord, all ye works of the Lord![^802]
 
 *Troparia:*

@@ -15,7 +15,7 @@ Adam put off the deadness of the garments of skin by the Incarnation of Thy Son,
 
 Strongly didst thou arm thy soul with faith, O Irene, manifestly putting the evil one to shame, and hast brought multitudes of ten thousands of people unto Christ, O blessed one; and wearing a purple robe dyed from thy blood, thou rejoicest now with the angels.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The Hebrew children in the furnace boldly trampled upon the flame and changed the fire into dew, crying aloud: Blessed art Thou, O Lord God, unto the ages!
 
@@ -33,7 +33,7 @@ Unto the only Good One ye accounted the beauty of life as a dream, crying aloud:
 
 Put to death, O pure one, the sin that lives within me, and make me worthy to obtain the ageless life, O thou who didst bear the Life and Him Who put the serpent to death.
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 The God-speaking children in the furnace, trampling the flame together with the fire, sang: Bless the Lord, all ye works of the Lord!
 
@@ -54,7 +54,7 @@ Established by the love of the Master, ye cast down all the strongholds of the d
 
 Bearing the prefigurations of thy childbearing of old, O Virgin Mother, the furnace burned not the youths, even as the divine fire burned not thy womb.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Truly we confess thee to be the Mother of God, saved through thee, O pure Virgin, with the bodiless choirs magnifying thee.
 
@@ -106,7 +106,7 @@ O Physician Who didst heal human weakness and deliver all from corruption by Thy
 
 *Canon of Venerable Symeon, the acrostic whereof is: "I crown thee, the blessed Symeon, with songs." The composition of Joseph. Tone 5:*[^57]
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 Horse and rider into the Red Sea Christ shook off, Who crushes battles with a high arm; and He saved Israel, who sang a song of victory.
 
@@ -124,7 +124,7 @@ Thou bearest in thine arms, O Virgin, Him Who bears all things, and dost nourish
 
 *Another Canon, of Saint Acacius, the composition of Joseph. Tone 8:*
 
-*Ode 1. Heirmos:*
+*Ode 1. Irmos:*
 
 The cleft rod divided the indivisible deep, and the sun beheld the earth which it had not seen; the water drowned the fierce enemy, and Israel passed through the impassable, and a song was sung: Let us sing unto the Lord, for He has been gloriously glorified!
 
@@ -143,7 +143,7 @@ O thou who didst give flesh unto the incomprehensible God, and didst reconcile u
 === LEAF p85 === (Fol. 42r)
 O all-hymned pure one, heal the passions of my heart by the Passion of Thy Son, I pray, and save me who ever sing: For He has been gloriously glorified!
 
-*Ode 3. Heirmos:*
+*Ode 3. Irmos:*
 
 Thou Who didst establish the earth upon nothing by Thy command, and didst suspend its weight unrestrained, establish Thy Church upon the immovable rock of Thy commandments, O Christ, Who alone art good and the Lover of mankind!
 
@@ -159,7 +159,7 @@ Having passed thy life in holiness, O all-rich one, thou dwellest now with the s
 
 Thou hast delivered us from the ancestral curse, O pure and ever-blessed one, having given flesh unto the Word Who crowned all with purple: the adornment of passion-bearers, and the cleansing of sinners.
 
-*Another Canon, of Saint Acacius. Ode 3. Heirmos:*
+*Another Canon, of Saint Acacius. Ode 3. Irmos:*
 
 Thou art the establishment of those who flee unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee.
 
@@ -194,7 +194,7 @@ He departed not from the Divine Nature when He became flesh in thy womb, but bei
 
 The undefiled ewe-lamb of the Word, the incorrupt Virgin Mother, seeing Him Who sprouted without sorrow from her suspended upon the Cross, weeping as a mother, cried aloud: "Woe is me, my Child! How dost Thou suffer voluntarily, desiring to deliver man from the passions of dishonor?"
 
-*Ode 4. Heirmos:*
+*Ode 4. Irmos:*
 
 Perceiving Thy divine self-emptying, O Christ, Habbakuk foresightedly cried aloud unto Thee with trembling: For the salvation of Thy people, to save Thine anointed, art Thou come!
 
@@ -210,7 +210,7 @@ Let us form choirs, blessing the God-bearing Symeon, and glorious Ananias, and t
 
 From thee the Sun of Righteousness, having shone forth beyond understanding, enlightened the universe, O maiden full of divine joy, and destroyed the winter of delusion.
 
-*Another Canon, of Saint Acacius. Ode 4. Heirmos:*
+*Another Canon, of Saint Acacius. Ode 4. Irmos:*
 
 I have heard, O Lord, the mystery of Thy dispensation; I have understood Thy works, and I have glorified Thy Divinity.
 
@@ -231,7 +231,7 @@ Thy cheeks were adorned, O venerable one, breathing the fragrance of divine comm
 
 Quicken me who am slain, and turn me back quickly who have strayed, O Sovereign Lady, who art the unerring path and the guide of all.
 
-*Ode 5. Heirmos:*
+*Ode 5. Irmos:*
 
 Thou Who clothest Thyself with light as with a garment, unto Thee I awake early and unto Thee I call: Enlighten my darkened soul, O Christ, for Thou alone art compassionate!
 
@@ -247,7 +247,7 @@ Having become a shepherd by the chrism of divine anointing, thou wast sacrificed
 
 May I find thee, O Sovereign Lady, delivering me in the hour of judgment from condemnation and rescuing me from the torments awaiting me, as I faithfully glorify thee.
 
-*Another Canon, of Saint Acacius. Ode 5. Heirmos:*
+*Another Canon, of Saint Acacius. Ode 5. Irmos:*
 
 Why hast Thou cast me off from Thy face, O Light Unwaning, and alien darkness has covered me, wretched one? But turn me back, and direct my paths unto the light of Thy commandments, I pray Thee!
 
@@ -264,7 +264,7 @@ Sweeter than honey was thy word known unto the people of Melitene, sweetening th
 Not emptying at all the bosom of the Father, the Most High was seen held as an infant in thy bosom, O Virgin, clothing Himself with my great poverty through the richness of His tender mercy, the only Lover of mankind.
 
 === LEAF p88 === (Fol. 43v)
-*Ode 6. Heirmos:*
+*Ode 6. Irmos:*
 
 Raging with a soul-corrupting storm, O Master Christ, calm the sea of passions, and bring me up from corruption, for Thou art compassionate!
 
@@ -280,7 +280,7 @@ Having lived a blessed life, O sufferers, ye received a blessed end from Christ,
 
 From thee, O all-pure one, the Creator shone forth, and with the dawn of divine knowledge enlightened those who were in the night of ignorance.
 
-*Another Canon, of Saint Acacius. Ode 6. Heirmos:*
+*Another Canon, of Saint Acacius. Ode 6. Irmos:*
 
 Cleanse me, O Savior, for many are mine iniquities, and bring me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou give ear unto me, O God of my salvation!
 
@@ -296,7 +296,7 @@ When the emperor saw thee coming humbly like a servant, he fulfilled thy request
 
 Heal the defeats of my mind and the haughtiness of my heart by thy mercy, O pure one, I pray, and deliver me from the sin that holds me fast, as I bless thee in faith.
 
-*Ode 7. Heirmos:*
+*Ode 7. Irmos:*
 
 The exalted Lord of the fathers quenched the flame and dewed the children who sang in unison: Blessed art Thou, O God!
 
@@ -315,7 +315,7 @@ who were divine, and God-bearing monks.
 
 Heal the passions of my heart, O all-immaculate one, calm the confusion that storm-tosses my mind,[^63] and save me who sing: Blessed art Thou, O God!
 
-*Another Canon, of Saint Acacius. Ode 7. Heirmos:*
+*Another Canon, of Saint Acacius. Ode 7. Irmos:*
 
 The children who came from Judea in Babylon of old trampled down the flame of the furnace by their faith in the Trinity, singing: Blessed art Thou, O God of our fathers!
 
@@ -331,7 +331,7 @@ Like a cluster of grapes pressed out, thou didst mingle for us the wine of wisdo
 
 As the cause of our salvation do all of us, thy servants, ever sing of thee, O Virgin full of God's grace, and in faith we call thee blessed, saying: Blessed art Thou, O God of our fathers!
 
-*Ode 8. Heirmos:*
+*Ode 8. Irmos:*
 
 Unto Thee, the Creator, the children in the furnace, forming a universal choir, sang: All ye works of the Lord, praise the Lord and highly exalt Him unto all ages!
 
@@ -347,7 +347,7 @@ Let us sing of the honorable army, the divine assembly of martyrs, numbering a h
 
 The unburnt bush that was seen prefigured thy miraculous conception and childbearing, O all-pure one; for having received the divine fire in thy womb, thou wast not burned at all; therefore we sing of thee.
 
-*Another Canon, of Saint Acacius. Ode 8. Heirmos:*
+*Another Canon, of Saint Acacius. Ode 8. Irmos:*
 
 The God-speaking children in the furnace, trampling the flame together with the fire, sang: Bless the Lord, all ye works of the Lord!
 
@@ -370,7 +370,7 @@ In faith let us cry aloud unto the Trinity with the ranks on high: Holy, Holy, H
 
 Being a fountain of incorruption, O maiden, vouchsafe thy healing unto me who am corrupted by the many drownings of sin.
 
-*Ode 9. Heirmos:*
+*Ode 9. Irmos:*
 
 Rejoice, O Isaiah! A Virgin has conceived in the womb and borne a Son, Emmanuel, God and man, Dayspring is His name: Him magnifying, we call the Virgin blessed!
 
@@ -386,7 +386,7 @@ Thy holy memory has shone forth unto us today like a great sun, O wise Symeon, a
 
 With bright splendors, O all-pure Mother of God, illuminate my mind which is held fast by the darkness of grievous ignorance, that having obtained divine enlightenment, I may ever proclaim thy greatness, O Virgin.
 
-*Another Canon, of Saint Acacius. Ode 9. Heirmos:*
+*Another Canon, of Saint Acacius. Ode 9. Irmos:*
 
 Thou didst transcend the laws of nature, having conceived the Creator and Lord, and becamest the door of salvation unto the world; therefore, O Mother of God, unceasingly we magnify thee!
 

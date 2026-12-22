@@ -1,5 +1,5 @@
 === LEAF p721 ===
-*Canon to the Most Holy Theotokos. Tone and Heirmos the same.*
+*Canon to the Most Holy Theotokos. Tone and Irmos the same.*
 
 *Troparion 1:* With the waters of salvation give drink, O Virgin-Mother Maiden, delivering from darkness and the unquenchable flame of fire thy supplicants, O Most Pure One, who honor thee as the Birthgiver of God and glorify thee in faith.
 
@@ -9,7 +9,7 @@
 
 *Troparion 4:* I know and understand thy tender compassion, O most pure Birthgiver of God! Therefore I flee unto thee and pray: that I may obtain thy help, O Bride of God, so that I may find purification of my evils.
 
-*Ode 4. Heirmos:* Foreseeing Thy divine emptying upon the Cross, Habakkuk cried aloud in terror: Thou didst cut through the dominion of the mighty, O Good One, joining Thyself unto those in hades as all-powerful.
+*Ode 4. Irmos:* Foreseeing Thy divine emptying upon the Cross, Habakkuk cried aloud in terror: Thou didst cut through the dominion of the mighty, O Good One, joining Thyself unto those in hades as all-powerful.
 
 *Troparion 1:* Having stretched forth Thy hands, O Lord, taking away the lack of restraint toward tasting of the tree, Thou wast sacrificed upon the Tree, having willed to save the dead; and from Thy ribs Thou didst drop forth forgiveness unto those described.
 
@@ -21,7 +21,7 @@
 
 *Theotokion:* Without passion I gave birth to Thee; and how do I now behold Thee partaking of passion? How dost Thou endure this, cried aloud the Virgin, O unoriginate Son? I glorify Thy longsuffering.
 
-*Canon to the Most Holy Theotokos. Heirmos the same.*
+*Canon to the Most Holy Theotokos. Irmos the same.*
 
 *Troparion 1:* Having despaired of my salvation, calling aloud I cry unto thee, and stretch forth my hands...
 
@@ -34,7 +34,7 @@
 
 *Troparion 4:* Behold my affliction, behold, O Most Pure One, my sighings; behold my despair, and show forth thy great grace upon me, filling my humble soul with gladness.
 
-*Ode 5. Heirmos:* Unto Thee I rise early, O Word of God, Who for tender mercy's sake didst empty Thyself unchangeably, and dispassionately didst bow down even unto passions: grant peace unto me who am fallen, O Lover of mankind.
+*Ode 5. Irmos:* Unto Thee I rise early, O Word of God, Who for tender mercy's sake didst empty Thyself unchangeably, and dispassionately didst bow down even unto passions: grant peace unto me who am fallen, O Lover of mankind.
 
 *Troparion 1:* Thou wast seen as dead upon the Place of the Skull, Who didst slay hades by the passion of Thy flesh; hanging there, O Christ, Thou hadst neither form nor comeliness, desiring in Thy love for mankind to adorn me.
 
@@ -46,7 +46,7 @@
 
 *Theotokion:* Thou didst sprout forth from the root of Jesse, O Virgin, and as a flower didst bring forth the Planter of the world, Who dried up the sprouts of godlessness by the divine plant of the Cross, which He received in the flesh.
 
-*Canon to the Most Holy Theotokos. Heirmos the same.*
+*Canon to the Most Holy Theotokos. Irmos the same.*
 
 *Troparion 1:* Piously glorifying thee as the true Birthgiver of God, O Pure One, and kissing thine...
 
@@ -59,7 +59,7 @@
 
 *Troparion 4:* Having spent my life in slothfulness, I anger thee, O Virgin; I, the wretched one, am ever in despondency, and neglect thy mercy. Yet I pray thee, O Good One: permit me not to become a cause of rejoicing for demons, and food for Gehenna.
 
-*Ode 6. Heirmos:* Jonah was caught, but not held fast in the belly of the sea monster; for bearing the image of Thee Who didst suffer and wast given over unto burial, he came forth from the beast as from a bridal chamber; and he cried unto the guard: Ye who observe vain and false things have forsaken this mercy.
+*Ode 6. Irmos:* Jonah was caught, but not held fast in the belly of the sea monster; for bearing the image of Thee Who didst suffer and wast given over unto burial, he came forth from the beast as from a bridal chamber; and he cried unto the guard: Ye who observe vain and false things have forsaken this mercy.
 
 *Troparion 1:* Crossing his hands of old, Jacob prefigured the Cross when blessing the children; therefore, O Most High, ascending thereon, Thou dost loose mankind from the ancient curse, and dost now pour forth blessing unto those who bless Thee, O only Blessed and Most Good Creator.
 
@@ -74,7 +74,7 @@
 
 *Theotokion:* Beholding the Chief Shepherd and Master lifted up upon the Tree, the Ewe-lamb wept and cried aloud maternally: What is this new mystery, O Child? How is it that, being immortal by essence, Thou hast received death, desiring to deliver mankind from corruption?
 
-*Canon to the Most Holy Theotokos. Heirmos the same.*
+*Canon to the Most Holy Theotokos. Irmos the same.*
 
 *Troparion 1:* I fall down before thee and pray, O pure Lady of the world! Destroy the passions of my soul, the cruel desires of the flesh, and the defeats of my mind; and cast down utterly by thy power the demonic malice and snares, O Most Pure One, and save me.
 
@@ -84,7 +84,7 @@
 
 *Troparion 4:* Having borne as a young Child Him Who is before all ages, O Pure One: pray Him unceasingly for the world, O all-blessed Virgin Mother; and as a most pure Mother, entreat the remission of my sins, having ever great boldness toward thy Son, O Pure One.
 
-*Ode 7. Heirmos:* Ineffable wonder! He Who delivered the holy youths from the flame in the furnace is laid in the tomb a breathless corpse, for the salvation of us who sing: Blessed art Thou, O God our Deliverer.
+*Ode 7. Irmos:* Ineffable wonder! He Who delivered the holy youths from the flame in the furnace is laid in the tomb a breathless corpse, for the salvation of us who sing: Blessed art Thou, O God our Deliverer.
 
 *Troparion 1:* When the Jewish assembly condemned Thee upon the Cross, beholding it the earth was shaken, the sun hid its light; and those who were in darkness beheld the light, singing: Blessed art Thou, O God our Deliverer.
 
@@ -99,7 +99,7 @@
 
 *Theotokion:* Thou art crucified voluntarily, O unoriginate Son, cried aloud the Birthgiver of God, beholding Thee: I am now engulfed with sorrow of soul; Thou diest, Who grantest life unto those who sing: Blessed art Thou, O God our Deliverer.
 
-*Canon to the Most Holy Theotokos. Heirmos the same.*
+*Canon to the Most Holy Theotokos. Irmos the same.*
 
 *Troparion 1:* Confirm my soul upon the rock of the desires of my Creator, O pure Lady, having stilled by thy prayers the tempest of pleasures and the tumult of passions, and granting me divine tranquility and peace.
 
@@ -109,7 +109,7 @@
 
 *Troparion 4:* The night of my wicked sins holds me fast, and the mist of lawlessness and the depth of evils, lo, covers me; lead me forth from the pit of sin, O Birthgiver of God and intercessor of the faithful.
 
-*Ode 8. Heirmos:* Be astonished in fear, O heaven, and let the foundations of the earth be shaken; for lo, He Who dwells in the highest is numbered among the dead, and is lodged as a stranger in a narrow tomb. Ye youths, bless Him; ye priests, hymn Him; ye people, supremely exalt Him unto all ages.
+*Ode 8. Irmos:* Be astonished in fear, O heaven, and let the foundations of the earth be shaken; for lo, He Who dwells in the highest is numbered among the dead, and is lodged as a stranger in a narrow tomb. Ye youths, bless Him; ye priests, hymn Him; ye people, supremely exalt Him unto all ages.
 
 *Troparion 1:* Thou drinkest the cup which Thou didst desire, O Christ, through the passion of the Cross, pouring forth unto me fountains of forgiveness from Thy life-bearing ribs, unto me who died for the sake of the rib. Hymning Thee...
 
@@ -124,7 +124,7 @@
 
 *Theotokion:* O Most High, unoriginate Son, enduring spitting, reproaches, and the Cross, being beaten mockingly with a reed, the Birthgiver of God cried aloud: I glorify Thy longsuffering, Whom the youths bless, the priests hymn, and the people supremely exalt unto all ages.
 
-*Canon to the Most Holy Theotokos. Heirmos the same.*
+*Canon to the Most Holy Theotokos. Irmos the same.*
 
 *Troparion 1:* Having given birth to Christ the Light, through thy luminous entreaties and prayers, O Virgin, fill with the unwaning Light thy servants who in faith piously hymn thee; for by thy prayer and thine intercession thou art mighty to save whomsoever thou wilt.
 
@@ -137,7 +137,7 @@
 
 *My soul magnifies the Lord.*
 
-*Ode 9. Heirmos:* Weep not for Me, O Mother, beholding in the tomb the Son Whom thou didst conceive in the womb without seed; for I shall arise and be glorified, and as God I shall exalt in glory unceasingly those who magnify thee in faith and love.
+*Ode 9. Irmos:* Weep not for Me, O Mother, beholding in the tomb the Son Whom thou didst conceive in the womb without seed; for I shall arise and be glorified, and as God I shall exalt in glory unceasingly those who magnify thee in faith and love.
 
 *Troparion 1:* That Thou mightest deliver from corruption him who decayed through the sweet tasting of the tree, O only Savior, as Good One Thou didst will to be crucified in the flesh and put to death. We hymn unceasingly, O Jesus, Thy great compassion and Thy power.
 
@@ -149,7 +149,7 @@
 
 *Theotokion:* Thou bearest Him Who bears all things, and holdest as an infant upon thine arm Him Who delivered us from the hand of the adversary enemy, O most pure Lady; and thou seest Him lifted up upon the wood of the Cross, Who delivered us from the pit of malice.
 
-*Canon to the Most Holy Theotokos. Heirmos the same.*
+*Canon to the Most Holy Theotokos. Irmos the same.*
 
 *Troparion 1:* Utterly from the heart I offer myself unto thee, and place all my hope in thee: through thee may I find deliverance from sins; through thee may I appear a partaker of the future kingdom and glory, O pure Birthgiver of God.
 

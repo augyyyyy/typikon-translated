@@ -7,14 +7,14 @@
 
 *Theotokion:* O holy and pure Bride of God, thou didst give birth unto the Holy One Who rests among the saints, the Son and Word co-unoriginate with the Father, Who sanctifies in the Holy Spirit those who piously worship Him.
 
-*Canon to the Bodiless Powers. Heirmos the same:*
+*Canon to the Bodiless Powers. Irmos the same:*
 *Troparion 1:* Directly drawing near unto the God-working Light, the Seraphim, being abundantly filled by Him with primary effulgences, shine forth in primary fashion, and become secondary lights, deified by the Godhead. *(Twice)*
 
 *Troparion 2:* Desiring with fervor to praise the angelic splendors, we faithful ask the help granted by God through them, with purity of mind and most pure lips, that we may receive their illumination.
 
 *Theotokion:* Deemed worthy, as was meet, to behold the Supersubstantial Mind, Gabriel brought unto thee the joyful salutation, O all-immaculate Virgin, manifestly announcing unto thee the conception of the Word and proclaiming thine ineffable childbearing.
 
-*Ode 4. Heirmos:* Habakkuk, beholding with foresighted eyes the mountain overshadowed by the grace of God, foretold that the Holy One of Israel should come forth from thee, unto our salvation and renewal.
+*Ode 4. Irmos:* Habakkuk, beholding with foresighted eyes the mountain overshadowed by the grace of God, foretold that the Holy One of Israel should come forth from thee, unto our salvation and renewal.
 
 *Troparion:* Unto whom shall I liken thee, O my wretched soul, who workest evil and doest not good? Turn back, cry aloud unto Him Who willingly became poor for thy sake: O Knower of hearts, have compassion and save me!
 
@@ -29,7 +29,7 @@
 
 *Theotokion:* Born of the Father without generation, the Son took upon Himself a temporal birth, being incarnate of thee, desiring as the Compassionate One to take away the ancient warfare of earthborn men, being Himself above days and years.
 
-*Another [Canon], Heirmos the same:*
+*Another [Canon], Irmos the same:*
 *Troparion 1:* The Thrones, first filling the beauty, and the Cherubim and Seraphim, shine directly with divine rays, receiving the God-working sacred hierarchies, singing in hymnody: Glory to Thy power, O Lord.
 
 *Troparion 2:* The Seraphim praise the threefold Unity of the Godhead with Triadic radiances, revealing with unceasing voices the most pure mystery of theology, and instructing in the orthodox faith.
@@ -38,7 +38,7 @@
 
 *Theotokion:* He Who is understood to be higher than every creature, working miracles in truth upon earth through His life-originating creation beyond understanding, by His efficacious brightnesses dwelt within thy pure womb, O All-pure One.
 
-*Ode 5. Heirmos:* O Christ, Who didst enlighten with the radiance of Thy coming, and didst illumine the ends of the world by Thy Cross: enlighten with the light of Thy divine knowledge the hearts of those who praise Thee in orthodox fashion.
+*Ode 5. Irmos:* O Christ, Who didst enlighten with the radiance of Thy coming, and didst illumine the ends of the world by Thy Cross: enlighten with the light of Thy divine knowledge the hearts of those who praise Thee in orthodox fashion.
 
 *Troparion:* I have fallen into the corruption of passions, and I fear Thy righteous judgment seat, O righteous Lord. Therefore I pray unto Thee: strengthen me to do good works which justify me.
 
@@ -53,14 +53,14 @@
 
 *Theotokion:* Eloquent lips cannot tell the ineffable mystery of thy childbearing, O Bride of God! For thou givest birth unto the Incomprehensible One, and carriest in thine arms Him Who holds all things in His hand.
 
-*Another [Canon], Heirmos the same:*
+*Another [Canon], Irmos the same:*
 *Troparion 1:* Kindled with divine love, the Dominions, Authorities, and Powers, the secondary ranks, with unceasing lips sing praise unto the God-originating one Essence and Power. *(Twice)*
 
 *Troparion 2:* The Archangelic ranks, and those of the Angels and Principalities, with countless hosts, are governed by the Spirit; and they are brightly taught to revere the one Tri-hypostatic illuminating Essence.
 
 *Theotokion:* Thou wast adorned above all angelic beauty, having conceived the Creator and Lord of Angels, Who became incarnate, O most pure Mother of God, all-immaculate.
 
-*Ode 6. Heirmos:* The lowest abyss hath surrounded us, and there is none to deliver; we are accounted as sheep for the slaughter; save Thy people, O our God! For Thou art the strength of the ailing, and their setting-aright.
+*Ode 6. Irmos:* The lowest abyss hath surrounded us, and there is none to deliver; we are accounted as sheep for the slaughter; save Thy people, O our God! For Thou art the strength of the ailing, and their setting-aright.
 
 *Troparion:* Being the Physician, O Christ, heal the passions of my heart, and wash me from every defilement with the streams of my compunction, O my Jesus, that I may sing and magnify Thy tender compassion.
 
@@ -75,14 +75,14 @@
 
 *Theotokion:* Thou wast shown forth, O All-immaculate One, having given birth unto the Fire of the fiery ministers; and in primary fashion excelling all creation, O most pure Virgin, blessed among women, rejoicing in God.
 
-*Another [Canon], Heirmos the same:*
+*Another [Canon], Irmos the same:*
 *Troparion 1:* The ranks of the bodiless ones, O Lord, standing before the throne of Thy glory, O Lover of mankind, honor Thee with unceasing angelic voices; for Thou art their strength, O Christ, and their song. *(Twice)*
 
 *Troparion 2:* Beholding Thy face, O Angels—the unsearchable beauty, the super-divine loveliness of Thy divine brightness—they are enlightened; for Thou art both their Light and their rejoicing.
 
 *Theotokion:* He Who before was the bodiless Word became incarnate of thee, O Most Pure One! He Who makes all things by His will, and Who brought the hosts of the bodiless from non-existence, as the Almighty.
 
-*Ode 7. Heirmos:* We the faithful discern thee, O Theotokos, to be a spiritual furnace; for even as the Supremely Exalted One saved the three children, so wholly within thy womb He renewed the world: the praised and supremely glorified God of the fathers.
+*Ode 7. Irmos:* We the faithful discern thee, O Theotokos, to be a spiritual furnace; for even as the Supremely Exalted One saved the three children, so wholly within thy womb He renewed the world: the praised and supremely glorified God of the fathers.
 
 *Troparion:* In ancient times Daniel tamed lions, having virtue as his companion. Emulate him, O soul; and by ever looking unto God, make inactive the one who ever roars as a lion and desires to seize thee.
 
@@ -95,7 +95,7 @@
 === LEAF p45 ===
 *Theotokion:* The laws of nature are renewed in thee; for beyond the laws of the flesh thou givest birth unto Christ the Lawgiver, O All-immaculate One, Who statuts deliverance for all who sing: O praised and supremely glorified God of the fathers!
 
-*Another [Canon], Heirmos the same:*
+*Another [Canon], Irmos the same:*
 *Troparion 1:* Thou art the Unoriginate Light, O Master, Who didst shine forth from the Father of lights; Thou didst establish the hosts of Angels as lights, mirrors receiving Thine unsetting radiance: O praised and supremely glorified God of the fathers!
 
 *Troparion 2:* As the Lord of all, Thou manifestly savest the human race through angelic appointments; for these Thou hast appointed over all who believe and who in orthodox fashion sing unto Thee, the praised and supremely glorified God of our fathers.
@@ -104,7 +104,7 @@
 
 *Theotokion:* Of thee, O Pure One, the Son became incarnate, Who before was without mother from the Father, and without father in that which pertains unto us, having become man for our sake; Whom the ranks of the bodiless now serve as the praised and supremely glorified God of our fathers.
 
-*Ode 8. Heirmos:* In the furnace, the children of Israel, as in a crucible, shone more brightly than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; sing and supremely exalt Him unto all ages.
+*Ode 8. Irmos:* In the furnace, the children of Israel, as in a crucible, shone more brightly than gold with the beauty of piety, saying: Bless the Lord, all ye works of the Lord; sing and supremely exalt Him unto all ages.
 
 *Troparion:* O Christ, my tender-hearted Redeemer! Deliver me from the sinful darkness and from all temptations that now hold me fast, as I cry: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages.
 
@@ -119,7 +119,7 @@
 
 *Theotokion:* Sacred voices from afar foretold, O Most Pure One, that thou shouldest be the Mother of God Who made all things; unto Whom we sing: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages.
 
-*Another [Canon], Heirmos the same:*
+*Another [Canon], Irmos the same:*
 *Troparion 1:* Emulating the angelic hosts enlightened and brought near to light by the beams of three-sun beauty, let us faithful sing: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages.
 
 *Troparion 2:* As the fountain of all good things, the supremely God-originating divine Power brings forth the secondary lights, who receive the First Light and cry: Bless the Lord, all ye works of the Lord, and supremely exalt Him unto all ages.
@@ -128,7 +128,7 @@
 
 *Theotokion:* Him Who was begotten of the Father before the ages beyond speech, thou didst ineffably bear incarnate for us, O all-immaculate Virgin! Unto Whom we cry: Sing unto the Lord, all ye works of the Lord, and supremely exalt Him unto all ages.
 
-*Ode 9. Heirmos:* The burning bush showed forth unburnt an image of thy pure childbearing; and we pray thee now to quench the raging furnace of temptations that assaults us, that we may unceasingly magnify thee, O Theotokos.
+*Ode 9. Irmos:* The burning bush showed forth unburnt an image of thy pure childbearing; and we pray thee now to quench the raging furnace of temptations that assaults us, that we may unceasingly magnify thee, O Theotokos.
 
 *Troparion:* Even as the Canaanite woman I cry unto Thee: Have mercy on me, O Word! For I have a soul suffering distress through the assaults of demons, and senselessly working lawless deeds, and having no feeling of Thy divine fear, O Long-suffering One.
 
@@ -141,7 +141,7 @@
 
 *Theotokion:* Thou carriest Him Who bears all things, and thou sucklest Him Who gives food unto all. Great and dreadful beyond understanding is thy mystery, O ark of precious holiness, Virgin Theotokos! Therefore in faith we call thee blessed.
 
-*Another [Canon], Heirmos the same:*
+*Another [Canon], Irmos the same:*
 *Troparion 1:* Thou didst establish the bodiless minds, O Savior, as partakers of Thine ineffable glory; and now through them preserve Thy people who flee unto Thee in faith and love, that we may unceasingly magnify Thee, O Master.
 
 *Troparion 2:* O Almighty Ruler, Thou sendest an angel of peace to preserve Thy flock; for Thou art the Author of peace and love; one who guards the God-wise faith, and through Thy power destroys all heresies.
@@ -241,7 +241,7 @@ O all-lauded Virgin! In thee Moses with prophetic eyes beheld the mystery—the 
 
 *On Monday at Compline.*
 *Canon to the Most Holy Theotokos.*
-*Tone 1. Ode 1. Heirmos:* Let us all sing a triumphant song unto God, Who hath wrought marvelous wonders with His high arm, and saved Israel, for He hath been glorified.
+*Tone 1. Ode 1. Irmos:* Let us all sing a triumphant song unto God, Who hath wrought marvelous wonders with His high arm, and saved Israel, for He hath been glorified.
 
 *Refrain: Most holy Lady Theotokos, save us.*
 

@@ -157,7 +157,7 @@ def test_t2_and_t4_procedural_detectors_and_italic_rubric_filtering() -> None:
 def test_universal_extractor_horologion_and_liturgikon_5_classes() -> None:
     """Verifies 6-class extraction, 6-shard routing, v5.0.0 schema, and SGC-02 dual provenance."""
     hor_payload = extract_monument_atomic_corpus("1491_krakow_fiol_horologion", sync_hub=False, write_outputs=False)
-    assert hor_payload["corpus_schema"] == "5.0.0"
+    assert hor_payload["corpus_schema"] == "5.1.0"
     assert hor_payload["google_model_epoch"]["epoch_stratum"] == "DR1_PRE_HYDROGEN_BOOKEND"
     hor_units = hor_payload["units"]
     assert len(hor_units) > 500
@@ -166,7 +166,7 @@ def test_universal_extractor_horologion_and_liturgikon_5_classes() -> None:
     assert hor_classes["RUBRIC_OR_STATUTE"] > 100
 
     lit_payload = extract_monument_atomic_corpus("1604_striatyn_balaban_liturgikon", sync_hub=False, write_outputs=False)
-    assert lit_payload["corpus_schema"] == "5.0.0"
+    assert lit_payload["corpus_schema"] == "5.1.0"
     assert lit_payload["google_model_epoch"]["epoch_stratum"] == "DR1_PRE_HYDROGEN_BOOKEND"
     lit_units = lit_payload["units"]
     assert len(lit_units) > 500
@@ -216,7 +216,7 @@ def test_t3_t5_t9_octoechos_and_typikon_tabula_rasa_purity() -> None:
 
     # T-3 + T-5..T-9: 1630 Lviv Octoechos propers regeneration via normalizer convergence
     propers_payload = generate_propers_corpus("1630_lviv_octoechos", write_outputs=False)
-    assert propers_payload["corpus_schema"] == "5.0.0"
+    assert propers_payload["corpus_schema"] == "5.1.0"
     items = propers_payload["items"]
     assert len(items) > 1000
     p7_items = [it for it in items if it["leaf"] == "p7"]
@@ -737,6 +737,157 @@ def test_mon0_v510_gate9_and_migration_map_on_disk() -> None:
     mig = json.loads(mig_path.read_text(encoding="utf-8"))
     assert mig.get("schema_version") == "5.1.0"
     assert mig.get("ceremonial_02l_ids_mapped", 0) == mig.get("ceremonial_02l_ids_total", 0)
+
+
+def test_v510_5lang_classify_alignment_anchor() -> None:
+    """Verifies 5-language (cu, uk, ru, grc, la) + English Irmos/Irmoi anchor classification."""
+    from scripts.universal_corpus_extractor import classify_alignment_anchor
+
+    # Church Slavonic (cu)
+    cu = classify_alignment_anchor("Пѣснь А. Гласъ В. Їрмосъ:", is_slavonic=True, source_language="cu")
+    assert cu["ode_num"] == 1 and cu["tone_num"] == 2 and cu["role_tag"] == "HEIRMOS"
+
+    # Ukrainian (uk)
+    uk = classify_alignment_anchor("Пісня 3. Глас 4. Ірмос: Слава і нині.", is_slavonic=True, source_language="uk")
+    assert uk["ode_num"] == 3 and uk["tone_num"] == 4 and uk["role_tag"] == "HEIRMOS"
+
+    # Russian (ru)
+    ru = classify_alignment_anchor("Песнь 6. Глас 8. Кондак и Икос.", is_slavonic=True, source_language="ru")
+    assert ru["ode_num"] == 6 and ru["tone_num"] == 8 and ru["role_tag"] == "KONTAKION"
+
+    # Polytonic Greek (grc)
+    grc = classify_alignment_anchor("ᾨδὴ αʹ. Ἦχος δʹ. Εἱρμὸς:", is_slavonic=True, source_language="grc")
+    assert grc["ode_num"] == 1 and grc["tone_num"] == 4 and grc["role_tag"] == "HEIRMOS"
+
+    # Ecclesiastical Latin (la)
+    la = classify_alignment_anchor("Caput III. De Liturgia et Sacrificio.", is_slavonic=True, source_language="la")
+    assert la["kind"] == "RUBRIC"
+
+    # English canonical Irmos/Irmoi parity
+    eng = classify_alignment_anchor("*Ode 1, Tone 4. Irmos:*", is_slavonic=False)
+    assert eng["ode_num"] == 1 and eng["tone_num"] == 4 and eng["role_tag"] == "HEIRMOS"
+
+
+def test_v510_section_barrier_and_s4_shift_repair() -> None:
+    """Verifies section barriers prevent ±3 paragraph slip and S4 local repair eliminates shifted runs >= 3."""
+    from scripts.universal_corpus_extractor import align_section_anchored_v51
+    from scripts.universal_v51_aligner import compute_alignment_quality_summary, repair_s4_adjacent_shifts
+
+    s_blks = [
+        {"leaf": 1, "text": "Пѣснь А. Їрмосъ: Твоя побѣдительная десница.", "provenance": {"start_line": 1, "end_line": 1}},
+        {"leaf": 1, "text": "Тропарь первый на Вечерни.", "provenance": {"start_line": 2, "end_line": 2}},
+        {"leaf": 1, "text": "Пѣснь Г. Їрмосъ: Утвердися сердце мое.", "provenance": {"start_line": 3, "end_line": 3}},
+        {"leaf": 1, "text": "Богородиченъ: Радуйся Пресвятая Богородице.", "provenance": {"start_line": 4, "end_line": 4}},
+    ]
+    e_blks = [
+        {"leaf": 1, "text": "*Ode 1. Irmos:* Thy triumphant right hand.", "preceding_headers": ""},
+        {"leaf": 1, "text": "*Troparion:* First troparion at Vespers.", "preceding_headers": ""},
+        {"leaf": 1, "text": "*(Extra explanatory paragraph A in Ode 1)*", "preceding_headers": ""},
+        {"leaf": 1, "text": "*Ode 3. Irmos:* My heart is established.", "preceding_headers": ""},
+        {"leaf": 1, "text": "*Theotokion:* Rejoice, O Most Holy Mother of God.", "preceding_headers": ""},
+    ]
+    aligned = align_section_anchored_v51(s_blks, e_blks, leaf_num=1, source_language="cu")
+    assert aligned[3] is not None and "Пѣснь Г" in aligned[3]["text"]
+    assert aligned[4] is not None and "Богородиченъ" in aligned[4]["text"]
+
+    # Synthetic S4 contiguous shifted run of length 4 -> repair must drive s4_contiguous_runs_ge3 == 0
+    e_shift = [
+        {"leaf": 2, "text": "At Vespers Psalm 103 is read."},
+        {"leaf": 2, "text": "At Matins the Gospel is read."},
+        {"leaf": 2, "text": "At Liturgy the Epistle is chanted."},
+        {"leaf": 2, "text": "At Compline the Dismissal is said."},
+    ]
+    s_shifted = [
+        {"leaf": 2, "text": "На Утрени читается Евангелие.", "alignment_method": "NW_DIRECT", "provenance": None},
+        {"leaf": 2, "text": "На Литургии поется Апостол.", "alignment_method": "NW_DIRECT", "provenance": None},
+        {"leaf": 2, "text": "На Повечерии глаголет Отпуст.", "alignment_method": "NW_DIRECT", "provenance": None},
+        {"leaf": 2, "text": "На Вечерни читается Псалом 103.", "alignment_method": "NW_DIRECT", "provenance": None},
+    ]
+    repaired = repair_s4_adjacent_shifts(e_shift, s_shifted, source_language="ru")
+    units = [
+        {
+            "physical_unit_id": f"TYP.TEST.C001.P0002.U{i:03d}",
+            "alignment_method": sb["alignment_method"],
+            "verbatim_source_text": sb["text"],
+            "english_text": eb["text"],
+        }
+        for i, (eb, sb) in enumerate(zip(e_shift, repaired), start=1)
+        if sb is not None
+    ]
+    q_sum = compute_alignment_quality_summary(units, source_language="ru")
+    assert q_sum["s4_contiguous_runs_ge3"] == 0
+
+
+def test_v510_violakis_facing_page_and_doskovsky_footnotes() -> None:
+    """Verifies 1888 Violakis Greek facing-page calibration and 1852 Doskovsky footnote segregation."""
+    from scripts.universal_corpus_extractor import _is_greek_dominant_block
+    from scripts.universal_v51_aligner import calibrate_greek_facing_page_map, segregate_inline_footnote_blocks
+
+    # Violakis facing page: Greek on leaf 19, English on leaf 20 (where Source Text leaf 20 has English)
+    eng_by_lf = {20: [{"leaf": 20, "text": "At Vespers we chant the Troparion and read the Gospel."}]}
+    src_by_lf = {
+        19: [{"leaf": 19, "text": "Ἐν τῷ Ἑσπερινῷ ψάλλομεν τὸ Τροπάριον καὶ ἀναγινώσκομεν τὸ Εὐαγγέλιον."}],
+        20: [{"leaf": 20, "text": "[English Facing Translation] At Vespers we chant the Troparion."}],
+    }
+    cal = calibrate_greek_facing_page_map(eng_by_lf, src_by_lf, {}, _is_greek_dominant_block)
+    assert "Ἑσπερινῷ" in cal[20][0]["text"]
+
+    # Doskovsky inline footnote segregation
+    dosk_s = [
+        {"leaf": 5, "text": "На Вечерни иерей кадит храм."},
+        {"leaf": 5, "text": "*) Смотри примечание в конце главы."},
+        {"leaf": 5, "text": "Хор поет стихиры на Господи воззвах."},
+    ]
+    main_s, fn_s = segregate_inline_footnote_blocks(dosk_s)
+    assert len(main_s) == 2 and len(fn_s) == 1 and fn_s[0]["text"].startswith("*)")
+
+
+def test_v510_universal_migration_map_and_ugcc_normalizer(tmp_path: Path) -> None:
+    """Verifies universal unit_id_migration_map.json builder and Q3 UGCC normalizer safeguards."""
+    from scripts.normalize_ugcc_terminology import scan_non_excluded_ugcc_hits, scan_or_normalize_text
+    from scripts.universal_v51_aligner import build_universal_unit_id_migration_map
+
+    # 1. Q3 UGCC normalizer case preservation + [sic] & Greek gloss safeguards
+    sample = (
+        "*Ode 1. Heirmos:* We sing the heirmoi from the HEIRMOLOGION.\n"
+        "Chant the Tropar, Kondak, and Prokimenon on Good Friday at Lauds in the UCC.\n"
+        "Note: the word comes from Greek *heirmos* (εἱρμός) and quotes Heirmos [sic].\n"
+        "The sacred host rests in the tabernacle for adoration and benediction.\n"
+    )
+    norm, applied, skipped = scan_or_normalize_text(sample, is_footnote_file=False)
+    assert "*Ode 1. Irmos:*" in norm
+    assert "irmoi from the IRMOLOGION" in norm
+    assert "Troparion, Kontakion, and Prokeimenon on Great Friday at Praises in the UGCC." in norm
+    # Preserved scholarly glosses and [sic]
+    assert "Greek *heirmos*" in norm
+    assert "Heirmos [sic]" in norm
+    assert len(skipped) == 2
+    # Contextual words untouched
+    assert "sacred host rests in the tabernacle for adoration and benediction" in norm
+    # Gate-9 scanner reports 0 non-excluded violations after normalization
+    assert scan_non_excluded_ugcc_hits(norm) == {}
+
+    # 2. Universal unit_id_migration_map builder
+    prior = {
+        "units": [
+            {"physical_unit_id": "TYP.TEST_MON.C001.P0001.U001", "cohort": 1, "leaf": "p1", "english_text": "At Vespers chant the troparion."},
+        ]
+    }
+    new_units = [
+        {"physical_unit_id": "TYP.TEST_MON.C001.P0001.U001_V51", "cohort": 1, "leaf": "p1", "english_text": "At Vespers chant the troparion."},
+    ]
+    mig = build_universal_unit_id_migration_map(
+        monument_id="test_mon",
+        book_prefix="TYP",
+        ws_dir=tmp_path,
+        project_root=PROJECT_ROOT,
+        new_units=new_units,
+        prior_corpus_data=prior,
+    )
+    assert mig["schema_version"] == "5.1.0"
+    assert mig["legacy_to_v51_map"]["TYP.TEST_MON.C001.P0001.U001"] == "TYP.TEST_MON.C001.P0001.U001_V51"
+    assert new_units[0]["legacy_v50_unit_ids"] == ["TYP.TEST_MON.C001.P0001.U001"]
+
 
 
 

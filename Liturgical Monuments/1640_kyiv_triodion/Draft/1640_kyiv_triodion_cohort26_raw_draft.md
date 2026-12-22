@@ -93,7 +93,7 @@ Now the Powers of Heaven invisibly serve with us: for, behold, the King of Glory
 *On the same Wednesday of the First Week of the Fast, at Compline:*
 *The beginning as on the preceding days.*
 *Canon of [St.] Andrew. Tone 6. Ode 1.*
-*Heirmos:* He was my helper and protector unto salvation; this is my God, and I will glorify Him; the God of my father, and I will exalt Him: for gloriously has He been glorified! (Exod. 15:2)[^692]
+*Irmos:* He was my helper and protector unto salvation; this is my God, and I will glorify Him; the God of my father, and I will exalt Him: for gloriously has He been glorified! (Exod. 15:2)[^692]
 
 *Troparion 1:* From my youth, O Savior, I have transgressed Thy commandments in all passions; careless and indolent have I passed my life. Therefore do I cry unto Thee, O Savior: at least at the end, save me!
 
@@ -115,7 +115,7 @@ Now the Powers of Heaven invisibly serve with us: for, behold, the King of Glory
 
 ...from me the heavy burden of sin, and as pure Sovereign Lady, receive me who repent!
 
-*Ode 2. Heirmos:* Give ear, O heaven, and I will speak, and hymn Christ Who came in the flesh from the Virgin! (Deut. 32:1)[^693]
+*Ode 2. Irmos:* Give ear, O heaven, and I will speak, and hymn Christ Who came in the flesh from the Virgin! (Deut. 32:1)[^693]
 
 *Troparion 1:* I have stumbled like David in prodigality, and have defiled myself; but wash me also, O Savior, with tears! (2 Kings [2 Sam.] 11:2–4)
 
@@ -133,7 +133,7 @@ Now the Powers of Heaven invisibly serve with us: for, behold, the King of Glory
 *Both now... Theotokion:*
 *Theotokion:* O pure Virgin Mother of God, alone all-hymned: pray fervently that we all may be saved!
 
-*Another Heirmos:* See ye, see ye, that I am God, Who rained down manna and poured forth water from the rock of old in the wilderness for My people, by My sole right hand and by My strength! (Deut. 32:39; Exod. 16:4, 17:6)[^694]
+*Another Irmos:* See ye, see ye, that I am God, Who rained down manna and poured forth water from the rock of old in the wilderness for My people, by My sole right hand and by My strength! (Deut. 32:39; Exod. 16:4, 17:6)[^694]
 
 *Troparion 1:* See ye, see ye, that I am God: give ear, my soul, unto the Lord crying aloud, and depart from former sin, and fear Him as Avenger, and Judge, and God!
 
@@ -153,7 +153,7 @@ Now the Powers of Heaven invisibly serve with us: for, behold, the King of Glory
 *Both now... Theotokion:*
 *Theotokion:* O pure Sovereign Lady, Birthgiver of God, hope of them that flee unto thee, and haven of them that are in the storm: make the merciful Creator, even Thy Son, propitious unto me also by thy prayers!
 
-*Ode 3. Heirmos:* Establish, O Lord, upon the rock of Thy commandments my shaken heart, for Thou alone art holy and Lord![^695] (1 Kings [1 Sam.] 2:2)
+*Ode 3. Irmos:* Establish, O Lord, upon the rock of Thy commandments my shaken heart, for Thou alone art holy and Lord![^695] (1 Kings [1 Sam.] 2:2)
 
 *Troparion 1:* The blessing of Shem hast thou not inherited, O wretched soul, nor a spacious possession like Japhs hast thou obtained in the land of forgiveness! (Gen. 9:26–27)
 
@@ -177,7 +177,7 @@ Now the Powers of Heaven invisibly serve with us: for, behold, the King of Glory
 *Both now... Theotokion:*
 *Theotokion:* Without knowing man, O Mother of God, in time thou didst bear the timeless Son from the Father: a strange wonder, having remained a Virgin while suckling!
 
-*Ode 4. Heirmos:* The Prophet heard of Thy coming, O Lord, and was afraid: that Thou wast about to be born of a Virgin and appear unto men, and he said: "I heard the report of Thee, and was afraid; glory to Thy power, O Lord!" (Hab. 3:1–2)[^696]
+*Ode 4. Irmos:* The Prophet heard of Thy coming, O Lord, and was afraid: that Thou wast about to be born of a Virgin and appear unto men, and he said: "I heard the report of Thee, and was afraid; glory to Thy power, O Lord!" (Hab. 3:1–2)[^696]
 
 *Troparion 1:* Clothed with royal dignity, a crown, and purple, a man of great possessions and righteous, abounding in wealth and herds, suddenly growing destitute, was stripped of wealth and royal glory! (Job 1:1–3, 13–22)
 
@@ -205,7 +205,7 @@ Now the Powers of Heaven invisibly serve with us: for, behold, the King of Glory
 *Both now... Theotokion:*
 *Theotokion:* Both thou bearest and remainest a maiden, and in both continuest a virgin by nature: He Who is born renews the law of nature, and the womb brings forth without having conceived: where God wills, the order of nature is overcome, for He does whatsoever He wills!
 
-*Ode 5. Heirmos:* From the night rising early unto Thee, O Lover of mankind, I pray: enlighten me and guide me in Thy commandments, and teach me, O Savior, to do Thy will! (Isa. 26:9)[^697]
+*Ode 5. Irmos:* From the night rising early unto Thee, O Lover of mankind, I pray: enlighten me and guide me in Thy commandments, and teach me, O Savior, to do Thy will! (Isa. 26:9)[^697]
 
 *Troparion 1:* Like Jannes and Jambres unto bitter Pharaoh, O Master, have I been heavy in character, in soul and body, and submerged in mind: but help me! (2 Tim. 3:8; Exod. 7:11)
 
@@ -227,7 +227,7 @@ Now the Powers of Heaven invisibly serve with us: for, behold, the King of Glory
 *Both now... Theotokion:*
 *Theotokion:* From thee, O incorrupt Virgin Mother who knewest not man, God Who created the ages clothed Himself in my mingled substance, and united human nature unto Himself!
 
-*Ode 6. Heirmos:* I cried with my whole heart unto the merciful God, and He heard me from the lowest Hades, and brought up my life from corruption! (Jonah 2:3, 7)[^698]
+*Ode 6. Irmos:* I cried with my whole heart unto the merciful God, and He heard me from the lowest Hades, and brought up my life from corruption! (Jonah 2:3, 7)[^698]
 
 *Troparion 1:* Resist and conquer the bodily passions, as Joshua conquered Amalek, ever overcoming the deceptive thoughts as the Gibeonites! (Exod. 17:8–13; Josh. 9:3–27)
 

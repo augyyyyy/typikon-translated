@@ -25,7 +25,7 @@ Be it known also that the well-curb of that well, that is, its mouth, Emperor Ju
 
 By the intercessions of Thy martyr Photina, O Christ God, have mercy on us. Amen.
 
-*Ode 7. Heirmos:*  
+*Ode 7. Irmos:*  
 The Chaldean furnace...[^847]
 
 *Troparion:*  
@@ -40,10 +40,10 @@ Eating the Bread of the Lord's Flesh, and receiving the Blood from His pierced S
 *Theotokion:*  
 In thy womb thou didst contain the uncontainable Word, from thy breasts thou didst suckle the Nourisher of the world, in thine embrace thou didst bear our Creator, O pure Mother of God!
 
-*Another. Heirmos:*
+*Another. Irmos:*
 
 === LEAF p402 ===
-*Another. Heirmos:*  
+*Another. Irmos:*  
 Forsake us not utterly for Thy name's sake, neither disannul Thou Thy covenant, and cause not Thy mercy to depart from us, O Lord, the God of our fathers, praised and exalted above all unto the ages![^850]
 
 *Troparion:*  
@@ -64,7 +64,7 @@ We hymn the Father, and the Son, and the divine Spirit: the Trinity indivisible 
 *Both now and for ever and unto ages of ages. Amen. Theotokion:*  
 After thy dread childbirth, O pure Virgin, thou hast remained preserved, O holy Mother of God; therefore all the angelic choirs and all the generations of mankind hymn thee with unceasing voices, O pure dwelling-place of the Incomprehensible One!
 
-*Ode 8. Heirmos:*  
+*Ode 8. Irmos:*  
 Angels and the heavens upon the Throne...[^855]
 
 *Troparion:*  
@@ -79,7 +79,7 @@ When the feast was at Mid-point, as it is written, the Wisdom of God stood in th
 *Theotokion:*  
 How gavest thou birth, speak, unto Him Who shone forth timelessly from the Father, and is hymned with the Holy Spirit? Even as He Who is One of all, Who was well-pleased to be born of thee, O Mother of God!
 
-*Another. Heirmos:*  
+*Another. Irmos:*  
 With Thy majestic hand hast Thou framed all things in wisdom, and again hast Thou established the base of the earth as Thou knowest, setting the foundation upon the boundless waters; therefore we all cry aloud, chanting: Bless the Lord, all ye works of the Lord, unceasingly![^858]
 
 *Troparion:*  
@@ -107,7 +107,7 @@ With a live coal was Isaiah cleansed, prefiguring the spiritual Coal Who is inca
 *and the Katavasia.*  
 *More honorable than the Cherubim is not sung.*
 
-*Ode 9. Heirmos:*  
+*Ode 9. Irmos:*  
 Alien to mothers is virginity...[^864]
 
 *Troparion:*  
@@ -122,7 +122,7 @@ The carnal Jew, understanding the Scriptures according to the flesh, is stumbled
 *Theotokion:*  
 Thou didst contain in thy womb, O Virgin Mother, One of the Trinity, Christ the Giver of life, Whom all creation hymns, and before Whom the heavenly thrones do tremble: entreat Him, O all-blessed Lady, to save our souls!
 
-*Another. Heirmos:*  
+*Another. Irmos:*  
 He hath showed strength with His arm, for He hath put down the mighty from their thrones and exalted the humble, the God of Israel, wherein the Dayspring from on high hath visited us, and hath guided us into the way of peace![^868]
 
 === LEAF p404 ===
@@ -217,7 +217,7 @@ Bend Thy bow, and proceed prosperously, and reign: for the sake of truth and mee
 
 *Gospel from John, Pericope 12 [John 4:5–42]: Jesus comes to a city of Samaria...*
 
-*Instead of "It is truly meet," we chant the Heirmos: Shine, shine, O new Jerusalem...*[^887]  
+*Instead of "It is truly meet," we chant the Irmos: Shine, shine, O new Jerusalem...*[^887]  
 *Kinonikon [Communion Hymn]: Receive the Body of Christ... Another: Praise the Lord from the heavens...*
 
 *The service of the saint of the Menaion is chanted at Compline.*  
@@ -281,7 +281,7 @@ The Wisdom and Word of the Father, Who also gave to the Apostles the divine word
 *Twice.*
 
 *Then: Having beheld the Resurrection of Christ... Psalm 50. Then,*  
-*The Canon of the Feast of Mid-Pentecost with the Heirmos to 8, and of the Menaion to 4.*  
+*The Canon of the Feast of Mid-Pentecost with the Irmos to 8, and of the Menaion to 4.*  
 *Kontakion and Exapostilarion of the Feast of Mid-Pentecost.*
 
 *At the Praises, we set 4 verses, and chant the Resurrection sticheron.*  
@@ -313,7 +313,7 @@ Having cleansed the treasuries of our thoughts, and having brightened the spirit
 *On Monday of the Samaritan Woman, the Three-Ode Canon,*  
 *whose acrostic is: Doxa to Theo hemon [Δόξα τῷ Θεῷ ἡμῶν], that is: Glory to our God.*[^908]
 
-*Tone 4. Ode 1. Heirmos:*  
+*Tone 4. Ode 1. Irmos:*  
 O Thou Who wast born of the Virgin, drown, I pray Thee, the three parts of my soul in the depth of dispassion, even as the mighty captains; that unto Thee, as upon a timbrel, in the mortification of the body, I may chant a song of victory![^909]
 
 *Troparion [Acrostic letter D]:*  

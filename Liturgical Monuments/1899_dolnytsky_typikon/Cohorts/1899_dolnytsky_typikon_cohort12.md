@@ -1,6 +1,6 @@
 === LEAF p221 ===
 
-2. Prokimenon, Alleluia, and Communion Hymn of the day; Apostle and Gospel of the Sunday before Theophany; Communion Hymn: **"Praise the Lord"** (*Хвалите*).
+2. Prokeimenon, Alleluia, and Communion Hymn of the day; Apostle and Gospel of the Sunday before Theophany; Communion Hymn: **"Praise the Lord"** (*Хвалите*).
 
 **The Eve of Theophany**
 All according to the Typikon of the Eve of the Nativity of Christ, here on page 179.
@@ -20,7 +20,7 @@ After the Prayer behind the Ambo, but if it is Saturday or Sunday, then after th
 
 having stood with the Cross between two candle-bearers in the midst of the Temple, and before him the Church Server with the Trikiria, with the Censer and with the incense boat, the Deacon having taken the Holy Gospel from the Holy Table, and the Priest in his right hand the Precious Cross, and having bowed deeply toward the Holy Mysteries, go forth through the Royal Doors, first the Deacon with the Gospel, and after him also the Priest with the Cross, vested in all the sacred vestments of their order, and while the choir sings the Troparia of the Cross of the Lord,[^352] all follow into the Church Narthex; and when they arrive there, the Deacon places the Holy Gospel, and the Priest the Cross on a table covered with a cloth, or with a clean linen, upon which is also a spacious vessel with water, and immediately the Priest censes from the four sides of the table, and the bystanders according to rank.
 
-After the conclusion of the Troparia follow the three Readings of the Prophecy, then the Apostle with its Prokimenon, and Alleluia, during which the Deacons cense the water from the four sides of the Tetrapod, and the Priest and the bystanders according to rank; after this the Priest himself reads the Gospel, the first Deacon having proclaimed beforehand: **"Wisdom! Stand aright!"** and the rest, and the second: **"Let us be attentive!"**
+After the conclusion of the Troparia follow the three Readings of the Prophecy, then the Apostle with its Prokeimenon, and Alleluia, during which the Deacons cense the water from the four sides of the Tetrapod, and the Priest and the bystanders according to rank; after this the Priest himself reads the Gospel, the first Deacon having proclaimed beforehand: **"Wisdom! Stand aright!"** and the rest, and the second: **"Let us be attentive!"**
 
 After the chanting of the Gospel, the Deacon says the Ektenia: **"In peace let us pray to the Lord"**, during the recitation of which the Priest reads secretly the prayer: **"Lord Jesus Christ"**; and after the prayer he does not exclaim, but says to himself: **"Amen"**; and when **"Commemorating our most holy, most pure"** is said, the Priest begins this prayer in a loud voice: **"Great art Thou, O Lord"**,[^353] but the prayer **"O Trinity transcendent in essence"**, since in only certain editions
 
@@ -52,13 +52,13 @@ After the conclusion of this prayer the Choir: **"Amen"**, the Priest: **"Peace 
 All according to the Typikon of December 25, here on page 194.
 
 **January 7: Synaxis of the Holy Prophet, Forerunner and Baptist John**
-This Synaxis can occur either on weekdays, or on Sunday. His service has the form of a Saint on 6 without Polyeleos, however with Great Doxology; Vespers is with an Entrance for the sake of the Great Festal Prokimenon; Matins from the beginning unto the Canon is of the lesser form, but from the Canon unto the end of the greater form. Behold the Typikon for both cases.
+This Synaxis can occur either on weekdays, or on Sunday. His service has the form of a Saint on 6 without Polyeleos, however with Great Doxology; Vespers is with an Entrance for the sake of the Great Festal Prokeimenon; Matins from the beginning unto the Canon is of the lesser form, but from the Canon unto the end of the greater form. Behold the Typikon for both cases.
 
 **1. Synaxis of the Forerunner on Weekdays**
 **At Vespers**
 1. Kathisma is omitted, for the sake of the labor of the past vigil.
 2. At **"Lord, I have cried"**, Stichera on 6: of the Feast 3, and of the Forerunner 3; **"Glory..."**, of the Forerunner; **"Both now..."**, of the Feast.
-3. Entrance, and Great Prokimenon of the Feast, and **"Let us all say"**.
+3. Entrance, and Great Prokeimenon of the Feast, and **"Let us all say"**.
 
 ---
 
@@ -77,7 +77,7 @@ After the 1st Trisagion, Troparion of the Feast; and after the 2nd, Kontakion of
 **At Matins**
 1. At **"God is the Lord"**: Troparion of the Feast twice; **"Glory..."**, of the Forerunner; **"Both now..."**, of the Feast.
 2. Two regular Kathismata with Sessional Hymns of the Feast; and immediately Psalm 50 and the Canon.
-3. 3 Canons on 14: the first of the Feast with the Heirmos on 6, then the other of the Feast with the Heirmos on 4, the Heirmoi of both Canons twice, and of the Forerunner on 4. Katavasia after each Ode: the Heirmoi of both Canons of the Feast. After the 3rd Ode, Kontakion-Ikos of the Feast, and Sessional Hymn of the Feast, together also with that of the Forerunner; after the 6th Ode, Kontakion-Ikos of the Forerunner; at the 9th Ode, in place of **"More honorable than the Cherubim"**, the Refrains of the Feast and of the Forerunner; after the 9th Ode, Exaposteilarion of the Forerunner; **"Glory... Both now..."**, of the Feast.
+3. 3 Canons on 14: the first of the Feast with the Irmos on 6, then the other of the Feast with the Irmos on 4, the Irmoi of both Canons twice, and of the Forerunner on 4. Katavasia after each Ode: the Irmoi of both Canons of the Feast. After the 3rd Ode, Kontakion-Ikos of the Feast, and Sessional Hymn of the Feast, together also with that of the Forerunner; after the 6th Ode, Kontakion-Ikos of the Forerunner; at the 9th Ode, in place of **"More honorable than the Cherubim"**, the Refrains of the Feast and of the Forerunner; after the 9th Ode, Exaposteilarion of the Forerunner; **"Glory... Both now..."**, of the Feast.
 
 ---
 
@@ -92,10 +92,10 @@ At all the Hours, Troparion of the Feast, then **"Glory..."**, of the Synaxis. K
 
 **At the Divine Liturgy**
 1. Troparion of the Feast and of the Forerunner; **"Glory..."**, Kontakion of the Forerunner; **"Both now..."**, of the Feast.
-2. Prokimenon, Apostle, Alleluia, and Gospel of the Forerunner.
+2. Prokeimenon, Apostle, Alleluia, and Gospel of the Forerunner.
 3. Communion Hymn of the Feast and of the Forerunner.
 
-*Note.* If the Synaxis of the Forerunner occurs on Saturday, then the Prokimenon, Alleluia, and Communion Hymn will be of the Feast and of the Forerunner; but the Apostle and Gospel of the Saturday after Theophany, then of the Forerunner.
+*Note.* If the Synaxis of the Forerunner occurs on Saturday, then the Prokeimenon, Alleluia, and Communion Hymn will be of the Feast and of the Forerunner; but the Apostle and Gospel of the Saturday after Theophany, then of the Forerunner.
 
 **2. Synaxis of the Forerunner on Sunday**
 **At Great Vespers**
@@ -117,7 +117,7 @@ Triadicon Canon of the Tone.
 **At Great Matins**
 1. At **"God is the Lord"**, Troparion Sunday twice; **"Glory..."**, of the Forerunner; **"Both now..."**, of the Feast.
 2. All the rest even unto the Canon is Sunday.
-3. 4 Canons on 14: Sunday with the Heirmos on 4, and of the Feast both Canons on 6, and of the Forerunner on 4. Katavasia of the Feast. After the 3rd Ode, Kontakion-Ikos of the Feast, and Sessional Hymn of the Forerunner; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion-Ikos of the Forerunner; at the 9th Ode, **"More honorable than the Cherubim"**; after the 9th Ode, Exaposteilarion Sunday; **"Glory..."**, of the Forerunner; **"Both now..."**, of the Feast.
+3. 4 Canons on 14: Sunday with the Irmos on 4, and of the Feast both Canons on 6, and of the Forerunner on 4. Katavasia of the Feast. After the 3rd Ode, Kontakion-Ikos of the Feast, and Sessional Hymn of the Forerunner; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion-Ikos of the Forerunner; at the 9th Ode, **"More honorable than the Cherubim"**; after the 9th Ode, Exaposteilarion Sunday; **"Glory..."**, of the Forerunner; **"Both now..."**, of the Feast.
 4. At the Praises, Stichera on 8: Sunday 4, and of the Feast 4 with their Refrains, and the Doxastikon of the Forerunner with its proper Refrain; then **"Glory..."**, Gospel Sticheron; **"Both now..."**, **"Most blessed art thou"**.
 5. After the Trisagion, Troparion Sunday, one of the two customary ones.
 
@@ -135,17 +135,17 @@ At all the Hours, Troparion Sunday, then **"Glory..."** at the 1st and 6th Hour 
 **Saturday after Theophany**
 **At the Divine Liturgy**
 **1. Outside the Synaxis of the Forerunner**
-1. Prokimenon, Alleluia, and Communion Hymn of the Feast.
+1. Prokeimenon, Alleluia, and Communion Hymn of the Feast.
 2. Apostle and Gospel of the Saturday after Theophany.
 
 **2. Within the Synaxis of the Forerunner**
-1. Prokimenon, Alleluia, and Communion Hymn of the Feast and of the Forerunner.
+1. Prokeimenon, Alleluia, and Communion Hymn of the Feast and of the Forerunner.
 2. Apostle and Gospel of the Saturday after Theophany and of the Forerunner.
 
 **Sunday after Theophany**
 **At the Divine Liturgy**
 **1. Outside the Synaxis of the Forerunner and Outside the Sunday of the Publican and the Pharisee**
-1. Prokimenon, Apostle, Alleluia, and Gospel only of the Sunday after Theophany.[^363]
+1. Prokeimenon, Apostle, Alleluia, and Gospel only of the Sunday after Theophany.[^363]
 2. Communion Hymn: **"Praise the Lord"** (*Хвалите*) and of the Feast.
 
 ---
@@ -157,7 +157,7 @@ See the Typikon here above on page 227, concerning the Synaxis of the Forerunner
 
 **3. With the Sunday of the Publican and the Pharisee**
 1. Troparion Sunday and of the Feast; **"Glory..."**, Kontakion of the Publican; **"Both now..."**, Kontakion of the Feast.
-2. Prokimenon and Alleluia of the Sunday after Theophany; Apostle and Gospel first of the Sunday after Theophany, then of the Sunday of the Publican.
+2. Prokeimenon and Alleluia of the Sunday after Theophany; Apostle and Gospel first of the Sunday after Theophany, then of the Sunday of the Publican.
 3. Communion Hymn: **"Praise the Lord"** (*Хвалите*) and of the Feast.[^364]
 
 **January 11: Our Venerable Father Theodosius**
@@ -189,7 +189,7 @@ After **"It is truly right"**, Kontakion of the Feast; **"Glory... Both now..."*
 === LEAF p232 ===
 
 at **"Both now..."**: **"Guide me in the paths of salvation"**; at **"Have mercy upon me, O God"**: **"When I ponder the multitude of evil deeds I have done"**.
-3. 4 Canons on 14: Sunday with the Heirmos on 4, and of the Triodion on 4, and of the Feast both Canons on 6. Katavasia of the Feast. After the 3rd Ode, Kontakion-Ikos, and Sessional Hymn of the Triodion; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion-Ikos of the Feast; at the 9th Ode, **"More honorable than the Cherubim"**; after the 9th Ode, Exaposteilarion Sunday; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast.
+3. 4 Canons on 14: Sunday with the Irmos on 4, and of the Triodion on 4, and of the Feast both Canons on 6. Katavasia of the Feast. After the 3rd Ode, Kontakion-Ikos, and Sessional Hymn of the Triodion; **"Glory... Both now..."**, of the Feast; after the 6th Ode, Kontakion-Ikos of the Feast; at the 9th Ode, **"More honorable than the Cherubim"**; after the 9th Ode, Exaposteilarion Sunday; **"Glory..."**, of the Triodion; **"Both now..."**, of the Feast.
 4. At the Praises, Stichera on 8: Sunday 4, and of the Feast with the Doxastikon 4; **"Glory..."**, of the Triodion; **"Both now..."**, **"Most blessed art thou"**.
 5. After the Great Doxology, Troparion Sunday, one of the two customary ones.
 6. After the Dismissal of Matins, **"Glory... Both now..."**, Gospel Sticheron.
@@ -199,7 +199,7 @@ At all the Hours, Troparion Sunday; **"Glory..."**, of the Feast; and the Kontak
 
 **At the Divine Liturgy**
 1. Troparion Sunday and of the Feast; **"Glory..."**, Kontakion of the Triodion; **"Both now..."**, of the Feast.
-2. Prokimenon and Alleluia of the Tone and of the Feast; Apostle and Gospel of the Sunday of the Publican.
+2. Prokeimenon and Alleluia of the Tone and of the Feast; Apostle and Gospel of the Sunday of the Publican.
 3. Communion Hymn: **"Praise the Lord"** (*Хвалите*) and of the Feast.
 
 ---
@@ -268,7 +268,7 @@ All as outside the Triodion.
 
 **At Great Matins**
 1. From the beginning even unto the Canon, all according to the general Typikon of a Saint with Vigil on Sunday, only if it is the Sunday of the Prodigal Son or Meat-fare Sunday, we append to the Polyeleos also Psalm 136: **"By the rivers of Babylon"**, and after Psalm 50 we sing: **"Open unto me the doors of repentance"** and the rest, with the Sticheron: **"When I ponder the multitude of evil deeds I have done"**.[^368]
-2. 4 Canons on 14: Sunday with the Heirmos on 4, and of the Mother of God (which is in the regular Oktoechos) on 2, and of the Triodion on 4,
+2. 4 Canons on 14: Sunday with the Irmos on 4, and of the Mother of God (which is in the regular Oktoechos) on 2, and of the Triodion on 4,
 
 ---
 
@@ -284,7 +284,7 @@ At all the Hours, Troparion Sunday; **"Glory..."**, of the Saints. Kontakia: at 
 
 **At the Divine Liturgy**
 1. Troparion Sunday and of the Saints; then Kontakion Sunday; **"Glory..."**, of the Saints; **"Both now..."**, Kontakion of the Triodion. (Thus the Typika of the Slavic Menaia; but the Greek Typika and those of our Sluzhebniks do not appoint the Sunday Kontakion).
-2. Prokimenon and Alleluia of the Sunday Tone (On Meat-fare and Cheese-fare Sunday it will be the proper one and of the Saints).
+2. Prokeimenon and Alleluia of the Sunday Tone (On Meat-fare and Cheese-fare Sunday it will be the proper one and of the Saints).
 
 ---
 

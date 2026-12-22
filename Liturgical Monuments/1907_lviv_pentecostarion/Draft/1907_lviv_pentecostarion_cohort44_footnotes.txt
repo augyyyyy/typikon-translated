@@ -24,7 +24,7 @@
 
 [^1125]: Four-Ode Canon (Tetraodion) of Saturday of the Samaritan Woman, attributed to St. Joseph the Hymnographer. Physical Leaf p432 (printed fol. 426v). The acrostic in Greek verse is ᾌδω μέλος τέταρτον ("I sing the fourth song"), transcribed in Slavonic as ᾌдѡ ме́лос те́тартон, сі́есть: Пою̀ пѣ́нїе четве́ртое.
 
-[^1126]: Saturday Tetraodion, Tone 4, Ode 6: Heirmos (*Пожрꙋ́ ти со гла́сомъ хвале́нїѧ Гдⷭ҇и*), derived from Jonah 2:10 [LXX 2:10], the Church offering the sacrifice of praise cleansed by the blood from Christ's side. Physical Leaf p432 (printed fol. 426v).
+[^1126]: Saturday Tetraodion, Tone 4, Ode 6: Irmos (*Пожрꙋ́ ти со гла́сомъ хвале́нїѧ Гдⷭ҇и*), derived from Jonah 2:10 [LXX 2:10], the Church offering the sacrifice of praise cleansed by the blood from Christ's side. Physical Leaf p432 (printed fol. 426v).
 
 [^1127]: Saturday Tetraodion, Ode 6: first troparion, bearing Greek acrostic initial ᾌ (Slavonic А). Physical Leaf p432 (printed fol. 426v). Christ stretching forth His palms upon the Cross, crucifying the spiritual Amalek and delivering the world from bondage.
 
@@ -34,7 +34,7 @@
 
 [^1130]: Saturday Tetraodion, Ode 6: Theotokion (preceded by *Both now*), bearing Greek acrostic initial μ (Slavonic М), completing ᾌδω μ-. Physical Leaf p432 (printed fol. 426v). Consolation unto the Virgin Mother that her Son has arisen from the tomb as God.
 
-[^1131]: Saturday Tetraodion, Tone 4, Ode 7: Heirmos (*Спасы́й во ѻ҆гнѝ А҆враа́мскїѧ твоѧ̑ ѻ҆́троки*), from Daniel 3:26–56 [LXX], praising the God of the fathers Who delivered the three Hebrew children in the Babylonian furnace. Physical Leaf p432 (printed fol. 426v).
+[^1131]: Saturday Tetraodion, Tone 4, Ode 7: Irmos (*Спасы́й во ѻ҆гнѝ А҆враа́мскїѧ твоѧ̑ ѻ҆́троки*), from Daniel 3:26–56 [LXX], praising the God of the fathers Who delivered the three Hebrew children in the Babylonian furnace. Physical Leaf p432 (printed fol. 426v).
 
 [^1132]: Saturday Tetraodion, Ode 7: first troparion, bearing Greek acrostic initial έ (Slavonic Є). Physical Leaf p432 (printed fol. 426v). Christ suspended between two thieves at Golgotha, abolishing the dominion of darkness.
 
@@ -44,7 +44,7 @@
 
 [^1135]: Saturday Tetraodion, Ode 7: Theotokion (preceded by *Both now*), bearing Greek acrostic initial ς (Slavonic С), completing -έλος. Physical Leaf p432 (printed fol. 426v). The all-pure Virgin rejoicing to see her Son risen in glory from the tomb.
 
-[^1136]: Saturday Tetraodion, Tone 4, Ode 8: Heirmos (*Рꙋ́цѣ распросте́ръ Данїи́лъ*), from Daniel 6:16–23 and Daniel 3:57–88 [LXX], Daniel shutting the lions' mouths and the youth quenching the fiery furnace. Physical Leaf p432 (printed fol. 426v).
+[^1136]: Saturday Tetraodion, Tone 4, Ode 8: Irmos (*Рꙋ́цѣ распросте́ръ Данїи́лъ*), from Daniel 6:16–23 and Daniel 3:57–88 [LXX], Daniel shutting the lions' mouths and the youth quenching the fiery furnace. Physical Leaf p432 (printed fol. 426v).
 
 [^1137]: Saturday Tetraodion, Ode 8: first troparion, bearing Greek acrostic initial τ (Slavonic Т). Physical Leaf p433 (printed fol. 427r). Christ healing wounded humanity by His own wounds and bestowing immortality through His death.
 
@@ -54,7 +54,7 @@
 
 [^1140]: Saturday Tetraodion, Ode 8: Theotokion (preceded by *Both now*), bearing Greek acrostic initial α (Slavonic А), completing τέτα-. Physical Leaf p433 (printed fol. 427r). The incarnation of the Word from the Virgin Mary to reverse Adam's fall in Eden.
 
-[^1141]: Saturday Tetraodion, Tone 4, Ode 9: Heirmos (*Є҆́ѵа ᲂу҆́бѡ недꙋ́гомъ преслꙋша́нїѧ*), contrasting Eve's disobedience bringing the curse with the Virgin's childbearing blossoming blessing upon the world. Physical Leaf p433 (printed fol. 427r).
+[^1141]: Saturday Tetraodion, Tone 4, Ode 9: Irmos (*Є҆́ѵа ᲂу҆́бѡ недꙋ́гомъ преслꙋша́нїѧ*), contrasting Eve's disobedience bringing the curse with the Virgin's childbearing blossoming blessing upon the world. Physical Leaf p433 (printed fol. 427r).
 
 [^1142]: Saturday Tetraodion, Ode 9: first troparion, bearing Greek acrostic initial ρ (Slavonic Р). Physical Leaf p433 (printed fol. 427r). The cosmic portents at Christ's voluntary crucifixion: the rending of the veil and the darkening of the sun (Mt 27:51).
 
@@ -182,9 +182,9 @@
 
 [^1204]: Paschal Matins rubric prescribing the chanting of "Having beheld the Resurrection of Christ" thrice, followed by Psalm 50 [LXX 50 / MT 51]. Physical Leaf p440 (printed fol. 434v).
 
-[^1205]: Canon distribution rubric for Matins of the Sunday of the Blind Man: Paschal Canon with Heirmoi and Theotokia to 8, and the Canon of the Blind Man to 6. Physical Leaf p440 (printed fol. 434v).
+[^1205]: Canon distribution rubric for Matins of the Sunday of the Blind Man: Paschal Canon with Irmoi and Theotokia to 8, and the Canon of the Blind Man to 6. Physical Leaf p440 (printed fol. 434v).
 
-[^1206]: Canon of the Blind Man, Tone 5, Ode 1: Heirmos (*Зе́млю, на ню́же не возсїѧ̀*), celebrating Israel's passage through the Red Sea and entering the mountain of God's holiness (Ex 14–15). Physical Leaf p440 (printed fol. 434v).
+[^1206]: Canon of the Blind Man, Tone 5, Ode 1: Irmos (*Зе́млю, на ню́же не возсїѧ̀*), celebrating Israel's passage through the Red Sea and entering the mountain of God's holiness (Ex 14–15). Physical Leaf p440 (printed fol. 434v).
 
 [^1207]: Canon of the Blind Man, Ode 1, first troparion: Christ accepting voluntary crucifixion in the flesh and pouring forth blessing and life upon the world. Physical Leaf p440 (printed fol. 434v).
 

@@ -753,7 +753,7 @@ def heal_cohort_and_apparatus_text(text: str, is_footnotes: bool = False) -> Tup
     Universal dual-stage self-healing engine for both cohort body text and scholarly apparatus:
       1. Strips UTF-8 BOMs (\\ufeff) and converts stray <sup>...</sup> HTML tags to Unicode superscripts.
       2. Enforces Father Paul Doxology Standard ('for ever and ever' -> 'unto ages of ages').
-      3. Enforces MTS-1 Master Liturgical Vocabulary (Sedalen -> Sessional Hymn, Irmos -> Heirmos,
+      3. Enforces MTS-1 / UGCC Master Liturgical Vocabulary (Sedalen -> Sessional Hymn, Heirmos -> Irmos,
          Apolytikion -> Troparion, Nekrosimon/Nekrosima -> Hymn(s) for the Departed (Поко́инъ), etc.)
          while respecting (*...*) transliterated incipits.
       4. Remediates AI slop & cliches ('poignant' -> 'penitential', 'beacon of' -> 'light of', etc.)
@@ -855,9 +855,13 @@ def heal_cohort_and_apparatus_text(text: str, is_footnotes: bool = False) -> Tup
                 plural_canonical = entry.get("plural_typikon", "")
                 if not canonical:
                     continue
+                if canonical.lower() == "heirmos":
+                    canonical = "Irmos"
+                if plural_canonical.lower() == "heirmoi":
+                    plural_canonical = "Irmoi"
                 for raw_f in entry.get("forbidden_in_typikon", []) + entry.get("forbidden_variants", []):
                     clean_f = re.sub(r"\(.*?\)", "", raw_f).strip()
-                    if not clean_f:
+                    if not clean_f or clean_f.lower() in ("irmos", "irmoi", "irmologion"):
                         continue
                     cf_low = clean_f.lower()
                     if plural_canonical and (cf_low.endswith("i") or (cf_low.endswith("s") and cf_low not in singular_s_tokens)):
@@ -894,9 +898,13 @@ def heal_cohort_and_apparatus_text(text: str, is_footnotes: bool = False) -> Tup
         except (OSError, json.JSONDecodeError) as e:
             print(f"  [Warning] Could not apply vocabulary healing ({e})", file=sys.stderr)
 
+    # Q3 UGCC Lock: Normalize Heirmos/Heirmoi/Heirmologion -> Irmos/Irmoi/Irmologion (preserving scholarly glosses)
+    from scripts.normalize_ugcc_terminology import scan_or_normalize_text
+    healed, _, _ = scan_or_normalize_text(healed, is_footnote_file=is_footnotes)
+
     # Deduplicate tautological 'X or X' phrases produced by 1-to-1 vocabulary normalization
     healed = re.sub(
-        r"\b(Apodosis|Troparion|Troparia|Kontakion|Kontakia|Heirmos|Heirmoi|Sessional Hymn|Sessional Hymns|Theotokion|Dismissal|Prokeimenon|Litany|Litiya)\s+or\s+\1\b",
+        r"\b(Apodosis|Troparion|Troparia|Kontakion|Kontakia|Irmos|Irmoi|Heirmos|Heirmoi|Sessional Hymn|Sessional Hymns|Theotokion|Dismissal|Prokeimenon|Litany|Litiya)\s+or\s+\1\b",
         r"\1",
         healed,
         flags=re.IGNORECASE,
