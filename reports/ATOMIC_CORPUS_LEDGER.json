@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:57:36.772573+00:00",
+  "generated_at": "2026-12-22T04:51:27.636384+00:00",
   "corpus_schema": "5.0.0",
   "canonical_recension_witness_id": "kyivan_ruthenian_critical",
   "canonical_recension_title": "Kyivan-Galician Ruthenian Critical Recension",
@@ -15,7 +15,7 @@
   ],
   "total_monuments_extracted": 40,
   "propers_bearing_monuments_count": 33,
-  "total_atomic_units_extracted": 216635,
+  "total_atomic_units_extracted": 216430,
   "global_counts_by_unit_class": {
     "PROPER_HYMN": 79304,
     "SACERDOTAL_PRAYER": 802,
@@ -129,18 +129,38 @@
       "has_propers_corpus": false,
       "leaves_covered": 8,
       "cross_leaf_stitched": 0,
-      "total_units": 5829,
+      "total_units": 5624,
       "PROPER_HYMN": 0,
-      "SACERDOTAL_PRAYER": 2,
-      "LITANY_OR_DIALOGUE": 258,
-      "FIXED_ORDINARY_OR_LECTION": 1,
-      "RUBRIC_OR_STATUTE": 4782,
-      "FOOTNOTE_CRITICAL_APPARATUS": 786,
+      "SACERDOTAL_PRAYER": 1,
+      "LITANY_OR_DIALOGUE": 58,
+      "FIXED_ORDINARY_OR_LECTION": 3,
+      "RUBRIC_OR_STATUTE": 4774,
+      "FOOTNOTE_CRITICAL_APPARATUS": 788,
       "euchological_units_count": 261,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_2010_lviv_typikon.ready.json",
       "atomic_corpus_path": "Translation/Liturgical Monuments/2010_lviv_typikon/Final MD/2010_lviv_typikon_atomic_corpus.json",
-      "propers_corpus_path": null
+      "propers_corpus_path": null,
+      "corpus_schema": "5.1.0",
+      "alignment_quality_summary": {
+        "total_units": 5624,
+        "body_units": 4702,
+        "body_unaligned_count": 0,
+        "body_unaligned_pct": 0.0,
+        "editorial_glossary_count": 134,
+        "apparatus_standalone_count": 788,
+        "paired_cyrillic_checked": 4677,
+        "paired_suspicious_misaligned_count": 79,
+        "paired_suspicious_misaligned_pct": 1.689,
+        "s4_adjacent_shift_units": 81,
+        "s4_contiguous_runs_ge3": 0,
+        "alignment_method_counts": {
+          "APPARATUS_STANDALONE": 788,
+          "EDITORIAL_GLOSSARY": 134,
+          "SECTION_ANCHORED_NW": 4683,
+          "SECTION_ANCHORED_TABLE": 19
+        }
+      }
     },
     {
       "monument_id": "1891_lviv_synod",

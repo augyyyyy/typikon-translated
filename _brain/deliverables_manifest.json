@@ -1,17 +1,17 @@
 {
   "schema_version": "4.3.0",
   "spoke": "Translation",
-  "generated_at_utc": "2026-12-21T12:40:27.355108+00:00",
-  "total_deliverables_indexed": 17,
+  "generated_at_utc": "2026-12-22T04:56:08.807002+00:00",
+  "total_deliverables_indexed": 18,
   "audit_reports_md_indexed": 0,
-  "reports_md_indexed": 9,
+  "reports_md_indexed": 10,
   "deliverables": [
     {
       "deliverable_id": "CODEX_REGISTRY",
       "path": "Liturgical Monuments/codex_registry.json",
       "description": "Master 136-Monument Historical Liturgical Translation Registry (Sealed DR1 Monuments + DR2 Queue)",
-      "sha256": "d6c4ed32dd337027effbcdd1aad37af75b90e43713cdc67f35b33338e6501670",
-      "size_bytes": 404843
+      "sha256": "6b72c74af82b9fa95361f13e8f4d6edec188ad56aaff662f9c853dc511336cde",
+      "size_bytes": 405556
     },
     {
       "deliverable_id": "LITURGICAL_PRIMITIVES_REGISTRY",
@@ -52,8 +52,8 @@
       "deliverable_id": "ATOMIC_CORPUS_LEDGER_JSON",
       "path": "reports/ATOMIC_CORPUS_LEDGER.json",
       "description": "Machine-Readable Cross-Monument Stage-1A Atomic Liturgical Corpus Ledger",
-      "sha256": "d1c2a1d0b3c707ea662a88f373b0fd5944f4cfa52f70481ef78a6aff58e19fae",
-      "size_bytes": 60367
+      "sha256": "cce9eff2d0182ad271e1da1564302dab1071b05de5aec01d0adef07d147dbc5f",
+      "size_bytes": 59685
     },
     {
       "deliverable_id": "CROSS_MONUMENT_TELEMETRY_LEDGER_JSON",
@@ -96,6 +96,13 @@
       "description": "3-Phase Bookend Hybrid Routing & Quality Gate Telemetry Ledger",
       "sha256": "e05fa7eb7d19817784957415d40fc2a1813031f25c31fd522f886951640feb1e",
       "size_bytes": 5522
+    },
+    {
+      "deliverable_id": "REPORT_EYE4_2010_LVIV_TYPIKON_V51_DOSSIER",
+      "path": "reports/EYE4_2010_LVIV_TYPIKON_V51_DOSSIER.md",
+      "description": "Eye-4 Sovereign Spot-Check Dossier — `2010_lviv_typikon` Seam-1 Track A (`v5.1.0`)",
+      "sha256": "e401e6759e8f554eb638138dabe512506a1f48f49d93e6c66d75fea72c2e00e4",
+      "size_bytes": 8788
     },
     {
       "deliverable_id": "REPORT_PRIMARY_WITNESS_DOWNLOAD_QUEUE",

@@ -39,12 +39,13 @@
   "remaining_pages": 0,
   "current_cohort": 29,
   "current_cohort_range": "pp. 1-10 (leaves p1-p10)",
-  "routing_phase": "PHASE_2_ARGON_DEEP_AUDIT",
+  "routing_phase": "PHASE_2_PURE_NEON_SEAM1_TRACKA_COMPLETE",
+  "corpus_schema": "5.1.0",
   "active_subagent_model": "inherit",
   "argon_review_queue_count": 0,
   "unresolved_quarantines": 0,
   "cohort_retry_counts": {},
   "small_pause_gate_status": "MONUMENT_SEALED_AND_HANDED_OFF",
   "active_blockers": [],
-  "updated_at": "2026-10-30T21:19:06.628660+00:00"
+  "updated_at": "2026-12-22T04:50:00+00:00"
 }

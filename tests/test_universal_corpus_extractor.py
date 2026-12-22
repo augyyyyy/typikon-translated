@@ -665,6 +665,81 @@ def test_v11b_superscript_folding_and_new_5seg_domains() -> None:
     assert is_valid_v11_dot(d_roz)
 
 
+def test_mon0_v510_section_anchored_aligner_and_irmos_anchor() -> None:
+    """Verifies Monument-0 v5.1.0 section-anchored aligner, irmos anchor, score_unit_alignment, and EDITORIAL_GLOSSARY."""
+    from scripts.universal_corpus_extractor import (
+        _extract_mon0_section_anchor,
+        align_mon0_section_anchored,
+        classify_alignment_anchor,
+        compute_mon0_alignment_quality_summary,
+        score_unit_alignment,
+    )
+
+    # UGCC 'irmos' and Ukrainian 'ірмос' anchor recognition
+    assert classify_alignment_anchor("Irmos: I shall open my mouth", is_slavonic=False)["role_tag"] == "HEIRMOS"
+    assert classify_alignment_anchor("The irmoi of the canon", is_slavonic=False)["role_tag"] == "HEIRMOS"
+    assert classify_alignment_anchor("Ірмос: Відкрию уста мої", is_slavonic=True)["role_tag"] == "HEIRMOS"
+
+    # Hard section anchors for Appendix (leaf 61) & Part 2 (leaf 21)
+    assert _extract_mon0_section_anchor("12. Священик стає перед св. трапезою.", 61, True) == "ORDO_PARA:12"
+    assert _extract_mon0_section_anchor("**§12.** The priest stands before the Holy Table.", 61, False) == "ORDO_PARA:12"
+    assert _extract_mon0_section_anchor("СВЯТИЙ ПОЛІ ЄЛЕЙНИЙ В НЕДІЛЮ", 21, True) == "SEC:2.4"
+    assert _extract_mon0_section_anchor("At Great Vespers", 21, False, "## 2.4 Saint with Polyeleos on a Sunday") == "SEC:2.4"
+
+    # Section-anchored alignment keeps Appendix paragraphs locked 1:1
+    s_blks = [
+        {"leaf": 61, "text": "1. Вівтар мусить бути вищий принаймні на один ступінь.", "provenance": {"start_line": 1, "end_line": 1}},
+        {"leaf": 61, "text": "2. На вечірні співаємо стихири і тропар.", "provenance": {"start_line": 2, "end_line": 2}},
+    ]
+    e_blks = [
+        {"leaf": 61, "text": "**§1.** The sanctuary must be at least one step higher.", "mon0_preceding_headers": ""},
+        {"leaf": 61, "text": "**§2.** At Vespers we sing the stichera and troparion.", "mon0_preceding_headers": ""},
+    ]
+    aligned = align_mon0_section_anchored(s_blks, e_blks, 61)
+    assert len(aligned) == 2
+    assert all(a is not None and a["alignment_method"] == "SECTION_ANCHORED_NW" for a in aligned)
+    assert "Вівтар" in aligned[0]["text"] and "вечірні" in aligned[1]["text"]
+
+    # score_unit_alignment catches mismatched anchors and passes valid pairs
+    good_sc = score_unit_alignment("На вечірні співаємо 6 стихир і тропар.", "At Vespers we sing 6 stichera and the troparion.")
+    assert not good_sc["suspicious"]
+    bad_sc = score_unit_alignment("На утрені співаємо канон і катизму 3.", "At Vespers we sing the troparion and kontakion 9.")
+    assert bad_sc["suspicious"]
+
+    # Quality summary tracks EDITORIAL_GLOSSARY, APPARATUS_STANDALONE, and 0 UNALIGNED
+    q_sum = compute_mon0_alignment_quality_summary([
+        {"cohort": 61, "alignment_method": "SECTION_ANCHORED_NW", "verbatim_source_text": s_blks[1]["text"], "english_text": e_blks[1]["text"]},
+        {"cohort": 71, "alignment_method": "EDITORIAL_GLOSSARY", "verbatim_source_text": "", "english_text": "Glossary entry."},
+        {"cohort": 0, "alignment_method": "APPARATUS_STANDALONE", "verbatim_source_text": "", "english_text": "[^1]: Note."},
+    ])
+    assert q_sum["body_unaligned_count"] == 0
+    assert q_sum["editorial_glossary_count"] == 1
+    assert q_sum["apparatus_standalone_count"] == 1
+    assert q_sum["s4_contiguous_runs_ge3"] == 0
+
+
+def test_mon0_v510_gate9_and_migration_map_on_disk() -> None:
+    """Verifies on-disk Monument-0 v5.1.0 corpus schema, alignment quality, and 02l migration map."""
+    mon0_dir = PROJECT_ROOT / "Liturgical Monuments" / "2010_lviv_typikon" / "Final MD"
+    ac_path = mon0_dir / "2010_lviv_typikon_atomic_corpus.json"
+    mig_path = mon0_dir / "unit_id_migration_map.json"
+    assert ac_path.is_file(), "Missing 2010_lviv_typikon_atomic_corpus.json"
+    assert mig_path.is_file(), "Missing unit_id_migration_map.json"
+
+    ac = json.loads(ac_path.read_text(encoding="utf-8"))
+    assert ac.get("corpus_schema") == "5.1.0"
+    assert ac.get("alignment_engine") == "mon0_section_anchored_v2"
+    q_sum = ac.get("summary", {}).get("alignment_quality_summary", {})
+    assert q_sum.get("body_unaligned_count") == 0
+    assert q_sum.get("paired_suspicious_misaligned_pct", 100.0) < 2.0
+    assert q_sum.get("s4_contiguous_runs_ge3") == 0
+
+    mig = json.loads(mig_path.read_text(encoding="utf-8"))
+    assert mig.get("schema_version") == "5.1.0"
+    assert mig.get("ceremonial_02l_ids_mapped", 0) == mig.get("ceremonial_02l_ids_total", 0)
+
+
+
 
 
 

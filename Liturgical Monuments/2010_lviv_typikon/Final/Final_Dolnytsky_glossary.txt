@@ -1,29 +1,29 @@
 # Glossary and Liturgical Terminology Commentary
-This appendix compiles and organizes the extensive historical, theological, and rubrical commentary from the footnotes and structural notes of the Dolnytsky Typikon translation. It serves as an authoritative reference for scholars and translators studying the Kyivan and Byzantine-Ruthenian liturgical traditions.
+This appendix compiles and organizes the extensive historical, theological, and rubrical commentary from the footnotes and structural notes of the Dolnytsky Typikon translation. It provides an authoritative reference for scholars and translators studying the Kyivan and Byzantine-Ruthenian liturgical traditions.
 
 ## Table of Contents
-- [Ancient Liturgical Gospels (Ostroh, Vatican)](#ancient-liturgical-gospels-ostroh-vatican)
+- [Ancient Liturgical Gospels (Ostromir, Vatican)](#ancient-liturgical-gospels-ostromir-vatican)
 - [Biblical Odes (Odes of Holy Scripture)](#biblical-odes-odes-of-holy-scripture)
 - [Biblical Odes in the *Triodion* Canon](#biblical-odes-in-the-triodion-canon)
 - [Blessing of Water on August 1](#blessing-of-water-on-august-1)
-- [Canon for the Dead and Panikhida](#canon-for-the-dead-and-panikhida)
-- [Canon Structure (Litanies, Hymns, Sessional Hymns, Kontakia, Exaposteilaria)](#canon-structure-litanies-hymns-sessional-hymns-kontakia-exaposteilaria)
-- [Censing at the Litiya (Lytia)](#censing-at-the-litiya-lytia)
+- [Canon for the Dead and Panakhida](#canon-for-the-dead-and-panakhida)
+- [Canon Structure (Litanies, Hymns, Sessional Hymns, Kontakia, Exapostilaria)](#canon-structure-litanies-hymns-sessional-hymns-kontakia-exapostilaria)
+- [Censing at the Litiya](#censing-at-the-litiya)
 - [Compline and Midnight Office on Feasts without Vigil](#compline-and-midnight-office-on-feasts-without-vigil)
 - [Daily Vespers (without Kathisma)](#daily-vespers-without-kathisma)
 - [Dismissals (Feast vs. Day Commemorations)](#dismissals-feast-vs-day-commemorations)
-- [Dogmatikon and Afterfeasts on Fridays](#dogmatikon-and-afterfeasts-on-fridays)
-- [Dogmatikon Refrains on Afterfeasts](#dogmatikon-refrains-on-afterfeasts)
+- [Dogmatikon and Post-feasts on Fridays](#dogmatikon-and-post-feasts-on-fridays)
+- [Dogmatikon Refrains on Post-feasts](#dogmatikon-refrains-on-post-feasts)
 - [Exaltation of the Holy Cross (Flowers and Basil)](#exaltation-of-the-holy-cross-flowers-and-basil)
-- [Exaposteilaria, Kontakia, and Theotokia after Canons](#exaposteilaria-kontakia-and-theotokia-after-canons)
+- [Exapostilaria, Kontakia, and Theotokia after Canons](#exapostilaria-kontakia-and-theotokia-after-canons)
 - [Feast of St. Catherine (Transfer of Feasts)](#feast-of-st-catherine-transfer-of-feasts)
-- [Feast of the Annunciation (Heirmos Rubrics)](#feast-of-the-annunciation-Heirmos-rubrics)
+- [Feast of the Annunciation (Irmos Rubrics)](#feast-of-the-annunciation-irmos-rubrics)
 - [Feasts of Saints (Forefathers and Saints)](#feasts-of-saints-forefathers-and-saints)
 - [Feasts of Saints (Service of St. Anne)](#feasts-of-saints-service-of-st-anne)
 - [Feasts of Saints (St. Peter and Paul stichera)](#feasts-of-saints-st-peter-and-paul-stichera)
 - [Feasts of the Holy Apostles (Vigil and Polyeleos)](#feasts-of-the-holy-apostles-vigil-and-polyeleos)
-- [Forefeast and Afterfeast Rubrics](#forefeast-and-afterfeast-rubrics)
-- [Gospel at Lazarus Saturday Matins](#gospel-at-lazarus-saturday-matins)
+- [Forefeast and Post-feast Rubrics](#forefeast-and-post-feast-rubrics)
+- [Gospel at Great Monday, Tuesday, and Wednesday Matins](#gospel-at-great-monday-tuesday-and-wednesday-matins)
 - [Holy Doors vs. Royal Doors (Historical Usage & Rubrics)](#holy-doors-vs-royal-doors-historical-usage-rubrics)
 - [Holy Doors vs. Royal Doors (Terminology)](#holy-doors-vs-royal-doors-terminology)
 - [Holy Liturgy (Concelebration & Repetition)](#holy-liturgy-concelebration-repetition)
@@ -37,7 +37,7 @@ This appendix compiles and organizes the extensive historical, theological, and 
 - [Liturgical Commemorations (Moscow Typikon vs. Mark's Chapters)](#liturgical-commemorations-moscow-typikon-vs-marks-chapters)
 - [Liturgical Readings (Prokeimena, Alleluias, Apostle-Gospel, Communion Hymns)](#liturgical-readings-prokeimena-alleluias-apostle-gospel-communion-hymns)
 - [Liturgical Readings for Forefathers & Saints](#liturgical-readings-for-forefathers-saints)
-- [Litiya (Lytia) Rubrics](#Litiya-lytia-rubrics)
+- [Litiya Rubrics](#litiya-rubrics)
 - [Midnight Office on Feasts of the Lord and Theotokos](#midnight-office-on-feasts-of-the-lord-and-theotokos)
 - [Paschal Procession and Reception of Light](#paschal-procession-and-reception-of-light)
 - [Polyeleos Feasts (Greek and Slavic Rubrics)](#polyeleos-feasts-greek-and-slavic-rubrics)
@@ -48,19 +48,19 @@ This appendix compiles and organizes the extensive historical, theological, and 
 - [Saints 'on 4' and Alleluia Services](#saints-on-4-and-alleluia-services)
 - [Saints 'on 6' without Polyeleos](#saints-on-6-without-polyeleos)
 - [Saints' Troparia in modern Horologia](#saints-troparia-in-modern-horologia)
-- [Saturday before the Nativity of Christ (Forefathers Saturday)](#saturday-before-the-nativity-of-christ-forefathers-saturday)
+- [Saturday before the Nativity of Christ (Preceding Sunday of the Holy Fathers)](#saturday-before-the-nativity-of-christ-preceding-sunday-of-the-holy-fathers)
 - [Shroud (Epitaphios) Placement and Custom](#shroud-epitaphios-placement-and-custom)
 - [Singing of 'Christ is Risen' from Pascha to Ascension](#singing-of-christ-is-risen-from-pascha-to-ascension)
 - [Small Vespers and Great Vespers on Feasts](#small-vespers-and-great-vespers-on-feasts)
 - [Sunday Troparia and Kontakia at the Liturgical Hours](#sunday-troparia-and-kontakia-at-the-liturgical-hours)
 - [Tomb Canon of Great Saturday](#tomb-canon-of-great-saturday)
-- [Trisagion in Afterfeast and Bright Week](#trisagion-in-afterfeast-and-bright-week)
+- [Trisagion in Post-feast and Bright Week](#trisagion-in-post-feast-and-bright-week)
 - [Trisagion vs. 'As Many as Have Been Baptized into Christ'](#trisagion-vs-as-many-as-have-been-baptized-into-christ)
 - [Troparia and Kontakia of the Saints](#troparia-and-kontakia-of-the-saints)
 - [Troparia of the Day, Temple, and Saints](#troparia-of-the-day-temple-and-saints)
 - [Troparion and Kontakion of Forefeast and Saints](#troparion-and-kontakion-of-forefeast-and-saints)
 - [Troparion of the Saints at Hours](#troparion-of-the-saints-at-hours)
-- [*Tserkovne Oko* (Tserkovne Oko) Authority](#tserkovne-oko-church-eye-authority)
+- [*Tserkovne Oko* Authority](#tserkovne-oko-authority)
 - [Typikons](#typikons)
 - [Vespers and Vigil on the Eves of Nativity and Theophany](#vespers-and-vigil-on-the-eves-of-nativity-and-theophany)
 - [Weekday Commemorations (Moscow Typikon)](#weekday-commemorations-moscow-typikon)
@@ -70,11 +70,11 @@ This appendix compiles and organizes the extensive historical, theological, and 
 
 ## A
 
-**Ancient Liturgical Gospels (Ostroh, Vatican)** <a id="ancient-liturgical-gospels-ostroh-vatican"></a>
+**Ancient Liturgical Gospels (Ostromir, Vatican)** <a id="ancient-liturgical-gospels-ostromir-vatican"></a>
 - **Category:** *Liturgical Readings & Scriptures*
 - **Source Reference:** *Footnote 93, L102*
 
-[93] The most important readings, without doubt, -- are the Sunday and Saturday ones, since in the most ancient Gospels readings are given only for these two days of the week, so in the Ostroh one and in two Vatican ones: one Greek of the 9th century and one Slavonic Glagolitic of the 11th century.
+[93] The most important readings, without doubt, are the Sunday and Saturday ones, since in the most ancient Gospels readings are given only for these two days of the week — thus in the Ostromir Gospel (1056–1057) and in two Vatican manuscripts: one Greek of the 9th century and one Slavonic Glagolitic of the 11th century.
 
 ---
 
@@ -84,7 +84,7 @@ This appendix compiles and organizes the extensive historical, theological, and 
 - **Category:** *Hymnographic Elements & Structures*
 - **Source Reference:** *Part 1 Structure, L174*
 
-Although now we do not use the Odes of Holy Scripture presented at the end of the Psalter, excluding the Forty Days, nevertheless, we leave something from them, that is at the 8th Ode, instead of Glory – the refrain 'Let us bless the Father, and the Son, and the Holy Spirit, the Lord,' and the refrain to the Katavasia of the 8th Ode: 'We praise, we bless, we worship the Lord, praising and magnifying Him unto all ages,' which is sung according to the tone of the Katavasia; also the Song of the Theotokos 'My soul magnifies' before the Heirmos of the 9th Ode of the canon, which we take also in the time of the Forty Days, and outside of it, with the exception of Feasts of the Lord and of the Theotokos, on which, according to ancient typikons, it is not proper to take [it].
+Although now we do not use the Odes of Holy Scripture presented at the end of the Psalter, excluding the Forty Days, nevertheless, we leave something from them, that is at the 8th Ode, instead of Glory – the refrain 'Let us bless the Father, and the Son, and the Holy Spirit, the Lord,' and the refrain to the Katavasia of the 8th Ode: 'We praise, we bless, we worship the Lord, praising and magnifying Him unto all ages,' which is sung according to the tone of the Katavasia; also the Song of the Theotokos 'My soul magnifies' before the Irmos of the 9th Ode of the canon, which we take also in the time of the Forty Days, and outside of it, with the exception of Feasts of the Lord and of the Theotokos, on which, according to ancient typikons, it is not proper to take [it].
 
 ---
 
@@ -92,7 +92,7 @@ Although now we do not use the Odes of Holy Scripture presented at the end of th
 - **Category:** *Hymnographic Elements & Structures*
 - **Source Reference:** *Part 4 *Triodion*, L211*
 
-6. Odes and Canons. The Biblical Odes, given at the end of the Psalter, are intertwined with the odes of the canon, as given: before the ode of the canon the corresponding ode of the Psalter is recited, leaving its last verses for refrains to the troparia of the canon, in such quantity as there will be troparia in the ode of the canon, including the heirmos, except two, for to the penultimate troparion we refrain "Glory", and to the last – "Both now". The 2nd Ode is recited in full before the ode of the canon, and to the troparia of its canon we refrain: "Glory to Thee, our God, glory to Thee". According to our ancient custom, the Odes of the Psalter are recited only in those odes in which the triodion occurs, and in the other odes we refrain the usual refrains to the troparia of the canon. The Greek Typikon prescribes singing the Odes of the Psalter in the tone of the *Menaion* canon, but now we do not even know what their melody was.
+6. Odes and Canons. The Biblical Odes, given at the end of the Psalter, are intertwined with the odes of the canon, as given: before the ode of the canon the corresponding ode of the Psalter is recited, leaving its last verses for refrains to the troparia of the canon, in such quantity as there will be troparia in the ode of the canon, including the irmos, except two, for to the penultimate troparion we refrain "Glory", and to the last – "Both now". The 2nd Ode is recited in full before the ode of the canon, and to the troparia of its canon we refrain: "Glory to Thee, our God, glory to Thee". According to our ancient custom, the Odes of the Psalter are recited only in those odes in which the triodion occurs, and in the other odes we refrain the usual refrains to the troparia of the canon. The Greek Typikon prescribes singing the Odes of the Psalter in the tone of the *Menaion* canon, but now we do not even know what their melody was.
 
 ---
 
@@ -106,31 +106,31 @@ Although now we do not use the Odes of Holy Scripture presented at the end of th
 
 ## C
 
-**Canon for the Dead and Panikhida** <a id="canon-for-the-dead-and-panikhida"></a>
+**Canon for the Dead and Panakhida** <a id="canon-for-the-dead-and-panakhida"></a>
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Footnote 107, L117*
 
-[107] Slavonic typikons, in order not to discard the canon for the dead, transfer it to the Panikhida over the Kolyva, or to Compline (Pochaiv *Octoechos* at the end and Moscow Typikon, chapter 12). The Greek Typikon in chapter 6, instead of the Martyria canon, prescribes the canon for the dead; however, with such a decision the Martyria canon would never be taken: neither on these Saturdays, nor on Souls Saturdays, for even on these Saturdays that same Typikon does not prescribe the Martyria canon. Probably ordinary Octoechoi did not have it.
+[107] Slavonic typikons, in order not to discard the canon for the dead, transfer it to the Panakhida over the Kolyva, or to Compline (Pochaiv *Octoechos* at the end and Moscow Typikon, chapter 12). The Greek Typikon in chapter 6, instead of the Martyria canon, prescribes the canon for the dead; however, with such a decision the Martyria canon would never be taken: neither on these Saturdays, nor on Souls Saturdays, for even on these Saturdays that same Typikon does not prescribe the Martyria canon. Probably ordinary Octoechoi did not have it.
 
 ---
 
-**Canon Structure (Litanies, Hymns, Sessional Hymns, Kontakia, Exaposteilaria)** <a id="canon-structure-litanies-hymns-sessional-hymns-kontakia-exaposteilaria"></a>
+**Canon Structure (Litanies, Hymns, Sessional Hymns, Kontakia, Exapostilaria)** <a id="canon-structure-litanies-hymns-sessional-hymns-kontakia-exapostilaria"></a>
 - **Category:** *Hymnographic Elements & Structures*
 - **Source Reference:** *Part 1 Structure, L176*
 
-After the 3rd, 6th and 9th Ode of the canon, immediately after the Katavasia, the Small Litany is taken (according to the model given at the first Kathisma of Matins), each with its own exclamation, and after the litany at the 3rd Ode the Sessional Hymn is sung, at the 6th – Kontakion and Ikos, and at the 9th – the Exaposteilarion (Hymn of Light) is read. Both the Kontakion and Ikos are taken once each, the Sessional Hymn on Feasts of the Lord and of the Theotokos – twice, that is once – simply the Sessional Hymn, and the second time – with the refrain Glory, Both now. And the Exaposteilarion on Feasts of the Lord and of the Theotokos is taken three times, that is twice – simply, and the third time – with the refrain Glory, Both now. On the Feast of a Polyeleos or non-Polyeleos Saint, which is celebrated, according to the Slavonic Typikon, on 6, the Sessional Hymn and his Exaposteilarion are taken twice , then Both now: his Theotokion. If the Saint has two Sessional Hymns or Exaposteilaria, then they are taken once each, that is the first – simply, the second – with the refrain Glory, then Both now: his Theotokion . When several services coincide, each with its own Sessional Hymn, Kontakion-Ikos and Exaposteilarion, then they are taken one after another, according to the order of services; however, the Kontakion-Ikos of the first service is taken at the 6th Ode in its place, and the Kontakion-Ikos of the second, according to the Slavonic typikons , is transferred to the 3rd Ode and goes immediately before the Sessional Hymn. The sequence of Sessional Hymns and Exaposteilaria in the middle of a Feast of the Lord and of the Theotokos ends with the Sessional Hymn or Exaposteilarion of the Feast. After the Katavasia of the 9th Ode, according to the Slavonic Typikon, 'It is truly meet' is taken, if it is not Sunday. If it is Sunday, 'It is truly meet' is not taken, but then, between the Small Litany and the Exaposteilarion (Exapostolarion) we sing, according to the tone of the Prokeimenon of the Liturgy, the troparion 'Holy is the Lord our God' (3)" .
+After the 3rd, 6th and 9th Ode of the canon, immediately after the Katavasia, the Small Litany is taken (according to the model given at the first Kathisma of Matins), each with its own exclamation, and after the litany at the 3rd Ode the Sessional Hymn is sung, at the 6th – Kontakion and Ikos, and at the 9th – the Exapostilarion (Hymn of Light) is read. Both the Kontakion and Ikos are taken once each, the Sessional Hymn on Feasts of the Lord and of the Theotokos – twice, that is once – simply the Sessional Hymn, and the second time – with the refrain Glory, Both now. And the Exapostilarion on Feasts of the Lord and of the Theotokos is taken three times, that is twice – simply, and the third time – with the refrain Glory, Both now. On the Feast of a Polyeleos or non-Polyeleos Saint, which is celebrated, according to the Slavonic Typikon, on 6, the Sessional Hymn and his Exapostilarion are taken twice, then Both now: his Theotokion. If the Saint has two Sessional Hymns or Exapostilaria, then they are taken once each, that is the first – simply, the second – with the refrain Glory, then Both now: his Theotokion. When several services coincide, each with its own Sessional Hymn, Kontakion-Ikos and Exapostilarion, then they are taken one after another, according to the order of services; however, the Kontakion-Ikos of the first service is taken at the 6th Ode in its place, and the Kontakion-Ikos of the second, according to the Slavonic typikons, is transferred to the 3rd Ode and goes immediately before the Sessional Hymn. The sequence of Sessional Hymns and Exapostilaria in the middle of a Feast of the Lord and of the Theotokos ends with the Sessional Hymn or Exapostilarion of the Feast. After the Katavasia of the 9th Ode, according to the Slavonic Typikon, 'It is truly meet' is taken, if it is not Sunday. If it is Sunday, 'It is truly meet' is not taken, but then, between the Small Litany and the Exapostilarion (Hymn of Light) we sing, according to the tone of the Prokeimenon of the Liturgy, the troparion 'Holy is the Lord our God' (3).
 
 
 > [!NOTE]
-> **Royal Doors 2026 Current Usage Note:** In the 2026 propers, the traditional Greek term **Exaposteilarion** is overwhelmingly replaced with the descriptive translation **Hymn of Light** (occurring 44 times vs. only 6 times for Exapostilarion). Furthermore, the canonical term **Heirmos** (or **Heirmoi**) is never used; instead, Royal Doors exclusively uses the phonetic Slavonic spelling **Heirmos** (561 times) or **Katavasia** (395 times) to designate these canon hymns. Sessional hymns are referred to as **Sessional Hymn** (191 times) or **Kathisma Reading** (136 times).
+> **Royal Doors 2026 Current Usage Note:** In the 2026 propers, the traditional term **Exapostilarion** is overwhelmingly replaced with the descriptive English translation **Hymn of Light** (occurring 44 times vs. only 6 times for Exapostilarion). For canon odes, Royal Doors and canonical UGCC usage exclusively employ **Irmos** / **Irmoi** (561 occurrences) or **Katavasia** (395 occurrences), avoiding non-canonical *h-* spellings. Sessional hymns are referred to as **Sessional Hymn** (191 times) or **Kathisma Reading** (136 times).
 
 ---
 
-**Censing at the Litiya (Lytia)** <a id="censing-at-the-litiya-lytia"></a>
+**Censing at the Litiya** <a id="censing-at-the-litiya"></a>
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Footnote 14, L15*
 
-^[14] Since no Typikon (the Synod testifies) prescribes censing in the temple here, it would be better if the deacons cense from the place of the Litiya when they arrive there. And since this is better, we have placed such a rubric in the text, and we have completely rejected the worse existing local custom of censing the Holy Table and the local icons as at "Lord, I have cried," although the Synod mentions it too. However, if there are icons in the narthex, it is proper to cense them first, for the ancient Typikons prescribe so.
+[14] Since no Typikon (the Synod testifies) prescribes censing in the temple here, it would be better if the deacons cense from the place of the Litiya when they arrive there. And since this is better, we have placed such a rubric in the text, and we have completely rejected the worse existing local custom of censing the Holy Table and the local icons as at "Lord, I have called," although the Synod mentions it too. However, if there are icons in the narthex, it is proper to cense them first, for the ancient Typikons prescribe so.
 
 ---
 
@@ -148,7 +148,7 @@ After the 3rd, 6th and 9th Ode of the canon, immediately after the Katavasia, th
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Part 1 Structure, L92*
 
-This Vespers is celebrated just as Daily [Vespers] , however, without a Kathisma and without litanies, except for the last 'Have mercy on us, O God,' which only the Slavonic Typikons present, but the Greek do not prescribe. The stichera at 'Lord, I have cried' will be only 4. The dismissal, although it can begin from 'Glory to Thee, O Christ God,' yet with us is exclaimed also before that: 'Wisdom!' and 'More honorable' just as at Daily Vespers.
+This Vespers is celebrated just as Daily [Vespers], however, without a Kathisma and without litanies, except for the last 'Have mercy on us, O God,' which only the Slavonic Typikons present, but the Greek do not prescribe. The stichera at 'Lord, I have called' will be only 4. The dismissal, although it can begin from 'Glory to Thee, O Christ God,' yet with us is exclaimed also before that: 'Wisdom!' and 'More honorable' just as at Daily Vespers.
 
 ---
 
@@ -160,15 +160,15 @@ This Vespers is celebrated just as Daily [Vespers] , however, without a Kathisma
 
 ---
 
-**Dogmatikon and Afterfeasts on Fridays** <a id="dogmatikon-and-afterfeasts-on-fridays"></a>
+**Dogmatikon and Post-feasts on Fridays** <a id="dogmatikon-and-post-feasts-on-fridays"></a>
 - **Category:** *Hymnographic Elements & Structures*
 - **Source Reference:** *Footnote 376, L397*
 
-[376] Thus in chapter 43 of Mark, *Tserkovne Oko*, Pochaiv *Menaion* and Moscow Typikon; however, if there is to be uniformity in typikons, then we think that here too the 1st Theotokion of the tone should be according to the general rule of the Afterfeast of the Lord and the Theotokos, given at the end of the Pochaiv and Moscow *Octoechos* under the prescription about the temple of the Resurrection of Christ; and if -- not, then also in the Afterfeast of other feasts there should be a stichera of the Feast, which would be in greater conformity with ancient typikons, in which neither on the Forefeast, nor on the Afterfeast, nor on the Apodosis of the Feast is the Dogmatikon given on Friday evening, but only stichera of the Feast, regardless -- whether it is Saturday or another day of the week. (Our handwritten Typikon, chapter 20 and chapter 11 of Mark in the *Tserkovne Oko*), although general Slavic typikons on the Fore- and Afterfeast and on the Apodosis of the Feast give the Dogmatikon. Moscow Typikon 12 September, 24 March, 14 August; *Tserkovne Oko* 12 September, 21 September; Pochaiv *Menaion* 12 September; Typikon of the Lviv University, p. 87.
+[376] Thus in chapter 43 of Mark, *Tserkovne Oko*, Pochaiv *Menaion* and Moscow Typikon; however, if there is to be uniformity in typikons, then we think that here too the 1st Theotokion of the tone should be according to the general rule of the Post-feast of the Lord and the Theotokos, given at the end of the Pochaiv and Moscow *Octoechos* under the prescription about the temple of the Resurrection of Christ; and if -- not, then also in the Post-feast of other feasts there should be a stichera of the Feast, which would be in greater conformity with ancient typikons, in which neither on the Forefeast, nor on the Post-feast, nor on the Leave-taking of the Feast is the Dogmatikon given on Friday evening, but only stichera of the Feast, regardless -- whether it is Saturday or another day of the week. (Our handwritten Typikon, chapter 20 and chapter 11 of Mark in the *Tserkovne Oko*), although general Slavic typikons on the Forefeast and Post-feast and on the Leave-taking of the Feast give the Dogmatikon. Moscow Typikon 12 September, 24 March, 14 August; *Tserkovne Oko* 12 September, 21 September; Pochaiv *Menaion* 12 September; Typikon of the Lviv University, p. 87.
 
 ---
 
-**Dogmatikon Refrains on Afterfeasts** <a id="dogmatikon-refrains-on-afterfeasts"></a>
+**Dogmatikon Refrains on Post-feasts** <a id="dogmatikon-refrains-on-post-feasts"></a>
 - **Category:** *Hymnographic Elements & Structures*
 - **Source Reference:** *Footnote 184, L201*
 
@@ -186,11 +186,11 @@ This Vespers is celebrated just as Daily [Vespers] , however, without a Kathisma
 
 ---
 
-**Exaposteilaria, Kontakia, and Theotokia after Canons** <a id="exaposteilaria-kontakia-and-theotokia-after-canons"></a>
+**Exapostilaria, Kontakia, and Theotokia after Canons** <a id="exapostilaria-kontakia-and-theotokia-after-canons"></a>
 - **Category:** *Hymnographic Elements & Structures*
 - **Source Reference:** *Footnote 127, L139*
 
-[127] Moscow Typikon, chapter 4, and Peremyshl, page 85. -- Mark in chapters 78 and 79 prescribes after the 3rd Ode the Sessional Hymn of the saint, Glory, Both now: 1st Theotokion of the tone, that is Sunday, after the 6th -- Kontakion of the saint. New Constantinopolitan Typikon after the 3rd Ode: Κοντακιον το αναστασιμον χύμα, είτα ψαλλεται το Κάθισμα του Αγιου, και το θεοτοκιον; μετά δε την εκτην ωδην Κοντακιον και Οίκος του εορταζομενου Αγιου /Kontakion of the resurrection spoken, then is sung the Kathisma of the saint, and the Theotokion; after the 6th Ode Kontakion and Ikos of the celebrated Saint/. Greek Typikon in chapter 2, after the 3rd Ode -- Κάθισμα του Μηναίου /Kathisma of the *Menaion*/, after the 6th -- Κοντακιον του Αγιου /Kontakion of the Saint/, after the 9th -- Εξαποστιλαριον το αναστασιμον και του Αγιου ει εορτάζεται, και το θεοτοκιον /Exaposteilarion of the resurrection and of the Saint if he is celebrated, and the Theotokion/, but does not indicate, which Theotokion; however, Slavonic typikons rightly prescribe the Theotokion of the Sunday Exaposteilarion, for it corresponds to the Sunday Gospel.
+[127] Moscow Typikon, chapter 4, and Peremyshl, page 85. -- Mark in chapters 78 and 79 prescribes after the 3rd Ode the Sessional Hymn of the saint, Glory, Both now: 1st Theotokion of the tone, that is Sunday, after the 6th -- Kontakion of the saint. New Constantinopolitan Typikon after the 3rd Ode: Κοντακιον το αναστασιμον χύμα, είτα ψαλλεται το Κάθισμα του Αγιου, και το θεοτοκιον; μετά δε την εκτην ωδην Κοντακιον και Οίκος του εορταζομενου Αγιου /Kontakion of the resurrection spoken, then is sung the Kathisma of the saint, and the Theotokion; after the 6th Ode Kontakion and Ikos of the celebrated Saint/. Greek Typikon in chapter 2, after the 3rd Ode -- Κάθισμα του Μηναίου /Kathisma of the *Menaion*/, after the 6th -- Κοντακιον του Αγιου /Kontakion of the Saint/, after the 9th -- Εξαποστιλαριον το αναστασιμον και του Αγιου ει εορτάζεται, και το θεοτοκιον /Exapostilarion of the resurrection and of the Saint if he is celebrated, and the Theotokion/, but does not indicate, which Theotokion; however, Slavonic typikons rightly prescribe the Theotokion of the Sunday Exapostilarion, for it corresponds to the Sunday Gospel.
 
 ---
 
@@ -200,15 +200,15 @@ This Vespers is celebrated just as Daily [Vespers] , however, without a Kathisma
 - **Category:** *Liturgical Monastic & Parish Celebrations*
 - **Source Reference:** *Footnote 279, L298*
 
-[279] We find the Service of St. Catherine as having Polyeleos only in our Pochaiv *Menaion* and in the new Greek-Venetian one; but in others -- without Polyeleos. In later Greek typikons we find it given on 25 November with the Apodosis of the Feast of the Entry into the Temple of the Most Holy Theotokos, and in earlier ones -- on the 24th, as it is today among Greek-Slavs. Thus the Greek-Venetian *Menaion* of 1615 gives: Σημειωσαι ουν, ότι ευρομεν εν τισι Τυπικοις των νεωτέρων, ότι εν τιοα των πόλεων ψαλλεται η ακολουθία της αγίας μάρτυρος Αικατερίνης εν τη κε του μηνός, εν η και αποδιδοται η εορτή. Εν ετεροις δε Τυπικοις παλαιοτεροις ευρομεν αυτήν εορτάζεσαι εν τη κδ του αυτού μηνός: εν δε τη κε ψαλλομεν την ακολουθίαν του εν αγιοις Κλημεντος Παπα Ρώμης, και Πέτρου Αλεξανδρείας, εν η και αποδιδοται η εορτή των Εισοδιων /Note, therefore, that we found in some newer typikons, that in some places the service of the holy martyr Catherine is sung on the 25th day of this month, on which the feast is also given up. In other older typikons we found that her memory is celebrated on the 24th of this month, and on the 25th we sing the service of Saints Clement Pope of Rome and Peter of Alexandria, and on this day also the feast of the Entry is given up/. This transfer from the 24th to the 25th day, in the opinion of the Greeks, as explained by the new Greek-Venetian *Menaion* (24 November, p. 158), was done at the wish of the monks of Mount Sinai, so that it would not coincide with the Apodosis of the feast and, so that in this way the memory of the saint would be honored more solemnly. For we know that the body of the holy great martyr was transferred by angelic power to Mount Sinai and buried there.
+[279] We find the Service of St. Catherine as having Polyeleos only in our Pochaiv *Menaion* and in the new Greek-Venetian one; but in others -- without Polyeleos. In later Greek typikons we find it given on 25 November with the Leave-taking of the Feast of the Entry into the Temple of the Most Holy Theotokos, and in earlier ones -- on the 24th, as it is today among Greek-Slavs. Thus the Greek-Venetian *Menaion* of 1615 gives: Σημειωσαι ουν, ότι ευρομεν εν τισι Τυπικοις των νεωτέρων, ότι εν τιοα των πόλεων ψαλλεται η ακολουθία της αγίας μάρτυρος Αικατερίνης εν τη κε του μηνός, εν η και αποδιδοται η εορτή. Εν ετεροις δε Τυπικοις παλαιοτεροις ευρομεν αυτήν εορτάζεσαι εν τη κδ του αυτού μηνός: εν δε τη κε ψαλλομεν την ακολουθίαν του εν αγιοις Κλημεντος Παπα Ρώμης, και Πέτρου Αλεξανδρείας, εν η και αποδιδοται η εορτή των Εισοδιων /Note, therefore, that we found in some newer typikons, that in some places the service of the holy martyr Catherine is sung on the 25th day of this month, on which the feast is also given up. In other older typikons we found that her memory is celebrated on the 24th of this month, and on the 25th we sing the service of Saints Clement Pope of Rome and Peter of Alexandria, and on this day also the feast of the Entry is given up/. This transfer from the 24th to the 25th day, in the opinion of the Greeks, as explained by the new Greek-Venetian *Menaion* (24 November, p. 158), was done at the wish of the monks of Mount Sinai, so that it would not coincide with the Leave-taking of the feast and, so that in this way the memory of the saint would be honored more solemnly. For we know that the body of the holy great martyr was transferred by angelic power to Mount Sinai and buried there.
 
 ---
 
-**Feast of the Annunciation (Heirmos Rubrics)** <a id="feast-of-the-annunciation-heirmos-rubrics"></a>
+**Feast of the Annunciation (Irmos Rubrics)** <a id="feast-of-the-annunciation-irmos-rubrics"></a>
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Footnote 193, L210*
 
-[193] General Slavonic typikons give the Heirmos only on Annunciation and on the Dormition of the Most Holy Theotokos; but our Sluzhebniks and the new Greek Constantinopolitan Typikon -- on all feasts of the Theotokos and of the Lord, until the Apodosis.
+[193] General Slavonic typikons give the Irmos only on Annunciation and on the Dormition of the Most Holy Theotokos; but our Sluzhebniks and the new Greek Constantinopolitan Typikon -- on all feasts of the Theotokos and of the Lord, until the Leave-taking.
 
 ---
 
@@ -224,7 +224,7 @@ This Vespers is celebrated just as Daily [Vespers] , however, without a Kathisma
 - **Category:** *Liturgical Monastic & Parish Celebrations*
 - **Source Reference:** *Part 3 *Menaion*, L2387*
 
-Although even in ancient typikons the Service of St. Anne is given of small type with the service of the *Octoechos* and of the holy women , however, with time it was honored with us with Polyeleos, and by the decision and decree of the Synod of Zamość, even with All-Night Vigil  (although with us there is none, but only Polyeleos); and with the Greeks – Great Vespers with stichera at the Litya, and also Great Matins, from the canon and further .
+Although even in ancient typikons the Service of St. Anne is given of small type with the service of the *Octoechos* and of the holy women, however, with time it was honored with us with Polyeleos, and by the decision and decree of the Synod of Zamość, even with All-Night Vigil (although with us there is none, but only Polyeleos); and with the Greeks – Great Vespers with stichera at the Litiya, and also Great Matins, from the canon and further.
 
 ---
 
@@ -244,21 +244,21 @@ Although even in ancient typikons the Service of St. Anne is given of small type
 
 ---
 
-**Forefeast and Afterfeast Rubrics** <a id="forefeast-and-afterfeast-rubrics"></a>
+**Forefeast and Post-feast Rubrics** <a id="forefeast-and-post-feast-rubrics"></a>
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Footnote 171, L187*
 
-[171] Μαρκ. Καιφ. οε /Mark, chapter 75/, having given this typikon for the Afterfeast, adds: Ωσαύτως γίνεται και εις τα Προεορτια /Likewise it happens also in the Forefeast/. Pochaiv *Anthologion* November 20. In the most ancient Menaia two saints in the Forefeast never have two separate troparia.
+[171] Μαρκ. Καιφ. οε /Mark, chapter 75/, having given this typikon for the Post-feast, adds: Ωσαύτως γίνεται και εις τα Προεορτια /Likewise it happens also in the Forefeast/. Pochaiv *Anthologion* November 20. In the most ancient Menaia two saints in the Forefeast never have two separate troparia.
 
 ---
 
 ## G
 
-**Gospel at Lazarus Saturday Matins** <a id="gospel-at-lazarus-saturday-matins"></a>
+**Gospel at Great Monday, Tuesday, and Wednesday Matins** <a id="gospel-at-great-monday-tuesday-and-wednesday-matins"></a>
 - **Category:** *Liturgical Readings & Scriptures*
-- **Source Reference:** *Footnote 570, L591*
+- **Source Reference:** *Footnote 570, L591 (Part 4 Triodion: Great Monday–Wednesday Matins)*
 
-^[570] Neither our Manuscript Typikon, nor the Typikon of the Lviv University, nor *Tserkovne Oko*, nor the Pochaiv *Triodion* of 1767, nor the Ostromir Gospel prescribe here the Gospel at Matins. Two most ancient Vatican codices prescribe it... also the Greek Typikon of Sabbas, of the new ones -- Pochaiv *Triodion* 1786, Greek Bologna *Triodion* 1724, new Constantinopolitan Typikon and new Athenian *Triodion*.
+[570] Neither our manuscript Typikon, nor the Typikon of Lviv University, nor *Tserkovne Oko*, nor the Pochaiv *Triodion* of 1767, nor the Ostromir Gospel prescribes a Gospel at Matins here (Great Monday, Tuesday, and Wednesday). Two very ancient Vatican codices prescribe it — one Greek of the 9th century, the other Slavonic Glagolitic of the 12th or 13th century (Assemani, *Kalendaria*, vol. 6, p. 563) — as well as the Greek Typikon of St. Sabbas; and among more recent editions, the Pochaiv *Triodion* of 1786, the Greek Bologna ("Βωνον.") *Triodion* of 1724, the new Constantinopolitan Typikon, and the new Athens *Triodion*.
 
 ---
 
@@ -268,7 +268,7 @@ Although even in ancient typikons the Service of St. Anne is given of small type
 - **Category:** *Liturgical Objects & Architecture*
 - **Source Reference:** *Footnote 264, L283*
 
-[264] Ancient Greek typikons mention nothing about a deacon, neither at the bringing out, nor at the exaltation, nor at the laying of the precious Cross, but only about one priest. The Greek typikon, similarly to the Slavic ones, prescribes for the priest to vest in all priestly vestments: αλασσει ο Ιερεύς πασαν την ιερατικην στολην /the priest vests in all priestly vestments/. The Greek *Triodion* (Sunday of the Veneration of the Cross) and the new Constantinopolitan Typikon, similarly to Slavic typikons, prescribes for the priest to enter with the cross from the sanctuary to the temple through the northern doors: εκ του αριστερού Βήματος /from the left side of the sanctuary/. Greek typikons, with the exception of the new Constantinopolitan, and the Slavic of the Lviv University, prescribe for the priest, having exited from the sanctuary to the temple, to head to the entrance doors that lead from the temple to the narthex, which are sometimes called royal, and there await the end of the Doxology and from there exclaim "Wisdom, attend", and then head to the tetrapod, which is before the iconostasis. Although these doors are called royal, βασιλικαι /royal/, one must understand that they were called so in the past. Today we call royal the middle doors of the iconostasis, which according to ancient custom are called holy: αγιαι ΰυραι /holy doors/ (chapter 96, Greek Typikon).
+[264] Ancient Greek typikons mention nothing about a deacon, neither at the bringing out, nor at the exaltation, nor at the laying of the precious Cross, but only about one priest. The Greek typikon, similarly to the Slavic ones, prescribes for the priest to vest in all priestly vestments: αλασσει ο Ιερεύς πασαν την ιερατικην στολην /the priest vests in all priestly vestments/. The Greek *Triodion* (Sunday of the Veneration of the Cross) and the new Constantinopolitan Typikon, similarly to Slavic typikons, prescribes for the priest to enter with the cross from the sanctuary to the temple through the northern doors: εκ του αριστερού Βήματος /from the left side of the sanctuary/. Greek typikons, with the exception of the new Constantinopolitan, and the Slavic of the Lviv University, prescribe for the priest, having exited from the sanctuary to the temple, to head to the entrance doors that lead from the temple to the narthex, which are sometimes called royal, and there await the end of the Doxology and from there exclaim "Wisdom, attend", and then head to the tetrapod, which is before the iconostasis. Although these doors are called royal, βασιλικαι /royal/, one must understand that they were called so in the past. Today we call royal the middle doors of the iconostasis, which according to ancient custom are called holy: αγιαι θυραι /Holy Doors/ (chapter 96, Greek Typikon).
 
 ---
 
@@ -276,7 +276,7 @@ Although even in ancient typikons the Service of St. Anne is given of small type
 - **Category:** *Liturgical Objects & Architecture*
 - **Source Reference:** *Footnote [754], Appendix, L66*
 
-[754] Ed. note. In ancient times, "Royal Doors" referred to those doors that led from the narthex to the temple, for at them the Patriarch met the Emperor. Later this name was applied with improper meaning to the middle doors of the iconostasis. In the rubrics of modern Greek liturgical books, "holy doors" are given (see Akolouthia tou Esperinou kai tou Orthrou, Roma 1950, p. 16), therefore we also consistently correct "Royal Doors" to "Holy Doors" everywhere in this Typikon.
+[754] Ed. note. In ancient times, "Royal Doors" referred to those doors that led from the narthex to the temple, for at them the Patriarch met the Emperor. Later this name was applied with improper meaning to the middle doors of the iconostasis. In the rubrics of modern Greek liturgical books, "Holy Doors" are given (see Akolouthia tou Esperinou kai tou Orthrou, Roma 1950, p. 16), therefore we also consistently correct "Royal Doors" to "Holy Doors" everywhere in this Typikon.
 
 ---
 
@@ -284,7 +284,7 @@ Although even in ancient typikons the Service of St. Anne is given of small type
 - **Category:** *Liturgical Monastic & Parish Celebrations*
 - **Source Reference:** *Point 97, Appendix, L275*
 
-97. According to the ancient custom of the Eastern Church, only one Holy Liturgy may be celebrated at the same holy table. However, one may depart from this rule if the Divine Liturgy must be repeated for the benefit of the faithful. If there is one or several secondary churches in the parish, then the more solemn Liturgy is celebrated in the main sanctuary, and other liturgies should be celebrated rather in the side sanctuaries.
+97. According to the ancient custom of the Eastern Church, only one Holy Liturgy may be celebrated at the same Holy Table. However, one may depart from this rule if the Divine Liturgy must be repeated for the benefit of the faithful. If there is one or several secondary churches in the parish, then the more solemn Liturgy is celebrated in the main sanctuary, and other liturgies should be celebrated rather in the side sanctuaries.
 
 ---
 
@@ -292,7 +292,7 @@ Although even in ancient typikons the Service of St. Anne is given of small type
 - **Category:** *Hymnographic Elements & Structures*
 - **Source Reference:** *Footnote 38, L41*
 
-Regarding the troparion "Holy is the Lord our God," neither the ancient Greek Typikons nor the Euchologia prescribe to take it three times, nor do they adduce its verses. However, the Slavonic rubrics and the new Constantinopolitan Typikon prescribe to take it three times; regarding the verses -- they do not agree. Our Sluzhebnik and the new Constantinopolitan Typikon present only one verse; ours: "Exalt ye the Lord our God, and worship at His footstool, for He is holy" (5th verse of the 98th psalm, from the last verse of which this troparion is taken). Constantinopolitan: Υψουτε Κυριον τον θεον ημών /Exalt ye the Lord our God/. The Tserkovne Oko and following it the Moscow Typikons present two verses, namely: 1. "For holy is the Lord our God"; 2. "Over all people is our God." In our opinion, if the troparion must be taken three times, then one verse is not sufficient; therefore it is possible to divide the verse "Exalt ye" into two parts, of which the second would begin from: "And worship at His footstool" etc.
+Regarding the troparion "Holy is the Lord our God," neither the ancient Greek Typikons nor the Euchologia prescribe to take it three times, nor do they adduce its verses. However, the Slavonic rubrics and the new Constantinopolitan Typikon prescribe to take it three times; regarding the verses -- they do not agree. Our Sluzhebnik and the new Constantinopolitan Typikon present only one verse; ours: "Exalt ye the Lord our God, and worship at His footstool, for He is holy" (5th verse of the 98th psalm, from the last verse of which this troparion is taken). Constantinopolitan: Υψουτε Κυριον τον θεον ημών /Exalt ye the Lord our God/. The *Tserkovne Oko* and following it the Moscow Typikons present two verses, namely: 1. "For holy is the Lord our God"; 2. "Over all people is our God." In our opinion, if the troparion must be taken three times, then one verse is not sufficient; therefore it is possible to divide the verse "Exalt ye" into two parts, of which the second would begin from: "And worship at His footstool" etc.
 
 ---
 
@@ -302,7 +302,7 @@ Regarding the troparion "Holy is the Lord our God," neither the ancient Greek Ty
 - **Category:** *Hymnographic Elements & Structures*
 - **Source Reference:** *Footnote 277, L296*
 
-[277] Some consider, according to the edition of the Peremyshl Typikon of 1870, p. 271, that neither on St. Michael, nor on St. Prophet Elias, should *“Blessed is the man”* be sung and, that then not a single kathisma is taken, for this kathisma, as the publisher writes about it, is found only in the Pochaiv *Anthologion*, and in the most ancient menaia and Anthologia they are not mentioned; the reason for this is considered to be that "Elias did not die, and St. Michael, as bodiless, is not subject to death". However, this is not enough. For regarding the rule, not only the Pochaiv *Anthologion* (*Anthologion*) of 1777 and the Pochaiv *Menaion* of the same year, but also the Lviv *Anthologion* (*Anthologion*) of 1643 and the Great Typikon, under the title *Tserkovne Oko*, printed in Moscow in 1615, that is more than a century and a half before the Pochaiv *Anthologion*, and the manuscript *Anthologion* of 1736, which we have, and the Typikon of the All-Russian Church, printed in Moscow in 1859, by the decision of its Governing Synod, give also on these two feasts the kathisma *“Blessed is the man”*. Although some rules, like the Moscow *Menaion* of 1782, the Greek-Venetian of 1884 do not give *“Blessed is the man”*, it does not follow from this that no kathisma is needed, for even on Saints without Polyeleos in the *Menaion* a kathisma is not given, but the sequential one is meant; so here one can understand the sequential one, which three ancient handwritten Slavic typikons give: one -- of the Lviv University, the second -- of St. Onuphrius in Lviv, and the third -- of the library of the Chapter of St. George; also *Tserkovne Oko* (which gives two rules: one with *“Blessed is the man”*, and the second with the sequential kathisma). The reason that these rules give for these two feasts a sequential kathisma, may lie in the fact that their service initially had neither All-Night Vigil nor Polyeleos, but gradually, with time, grew into All-Night Vigil. About St. Elias it is written in the Pochaiv *Menaion*: "Let it be known that in printed Greek menaia, in handwritten typikons, and also in Slavic handwritten and printed typikons, the service of the Prophet Elias is given on 6, with *Octoechos*". And regarding St. Michael, the above-mentioned Slavic typikons give him a service only of the Polyeleos type, but incomplete, for they partially combine his service with the service of the *Octoechos*, as for a Saint without Polyeleos.
+[277] Some consider, according to the edition of the Peremyshl Typikon of 1870, p. 271, that neither on St. Michael, nor on St. Prophet Elias, should *“Blessed is the man”* be sung and, that then not a single kathisma is taken, for this kathisma, as the publisher writes about it, is found only in the Pochaiv *Anthologion*, and in the most ancient menaia and Anthologia they are not mentioned; the reason for this is considered to be that "Elias did not die, and St. Michael, as bodiless, is not subject to death". However, this is not enough. For regarding the rule, not only the Pochaiv *Anthologion* of 1777 and the Pochaiv *Menaion* of the same year, but also the Lviv *Anthologion* of 1643 and the Great Typikon, under the title *Tserkovne Oko*, printed in Moscow in 1615, that is more than a century and a half before the Pochaiv *Anthologion*, and the manuscript *Anthologion* of 1736, which we have, and the Typikon of the All-Russian Church, printed in Moscow in 1859, by the decision of its Governing Synod, give also on these two feasts the kathisma *“Blessed is the man”*. Although some rules, like the Moscow *Menaion* of 1782, the Greek-Venetian of 1884 do not give *“Blessed is the man”*, it does not follow from this that no kathisma is needed, for even on Saints without Polyeleos in the *Menaion* a kathisma is not given, but the sequential one is meant; so here one can understand the sequential one, which three ancient handwritten Slavic typikons give: one -- of the Lviv University, the second -- of St. Onuphrius in Lviv, and the third -- of the library of the Chapter of St. George; also *Tserkovne Oko* (which gives two rules: one with *“Blessed is the man”*, and the second with the sequential kathisma). The reason that these rules give for these two feasts a sequential kathisma, may lie in the fact that their service initially had neither All-Night Vigil nor Polyeleos, but gradually, with time, grew into All-Night Vigil. About St. Elias it is written in the Pochaiv *Menaion*: "Let it be known that in printed Greek menaia, in handwritten typikons, and also in Slavic handwritten and printed typikons, the service of the Prophet Elias is given on 6, with *Octoechos*". And regarding St. Michael, the above-mentioned Slavic typikons give him a service only of the Polyeleos type, but incomplete, for they partially combine his service with the service of the *Octoechos*, as for a Saint without Polyeleos.
 
 ---
 
@@ -310,7 +310,7 @@ Regarding the troparion "Holy is the Lord our God," neither the ancient Greek Ty
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Footnote 77, L86*
 
-[77] When two kathismata should be read, and when three, we noted in the note to the Order of Daily Matins on page 41. Regarding small litanies which are read between kathismata and sessional hymns, the Lviv Synod, our Horologions and our Sluzhebniks (at the end) give them also at Small Matins, and they are used also by the Greek-Melkites (according to the testimony of their patriarch bl. m. Clement Bahous). Conversely, in the Russian Typikon, approved by their Governing Synod (Moscow edition of 1859), in the Order of Daily Matins it is written that the priest says them only at the Vigil and when the memory of saints having a Polyeleos and Doxology is celebrated; similarly also in the new Wallachian-Bucharest Typikon, in which in the Order of Daily Matins is given: "We take sessional hymns from the *Octoechos* without litanies" (untranslatable); and adds: "In monasteries, usually, between kathismata litanies are taken only on Sunday and when more special saints occur". From the Greek Typikon no conclusion can be made, for in it small litanies are not mentioned neither at Small Matins, nor at Great, nor before the Canon, nor after the Canon. It is assumed in the Typikon that this is known to everyone. From the rubrics of the Greek *Triodion*, given at Matins on Meatfare Saturday, one can conclude that these litanies should be said also at Small Matins. For it gives: η συνηιϊης στιχολογια. Εν δε ταις συναπταις πασαις της στιχολογιας και του Κανόνος, μνημονεύονται πάντες οι προαπελΰοντες Πατέρες και αδελφοί ημων /Ordinary Stichology. In all small litanies of the Stichology and of the Canon, all our fathers and brethren who have passed away before us are commemorated/. Let everyone observe the rubric and custom of his Church. Finally, in our opinion, later typikons reject litanies here only for the sake of greater shortening of the divine service; if the single difference between Small and Great Matins were the rejection or use of litanies, then this difference should have been indicated in some place of ancient liturgical books; however, this is not encountered. What the exclamation of the third litany should be is not indicated in any of the church books. Therefore we are forced to borrow it from Great Matins. At Great Matins in Slavonic books two exclamations are given which are used at the third litany, that is one -- for Sunday "For blessed is" and the second -- for Polyeleos feasts "For holy Art Thou". For the sake of distinguishing the Sunday day from the ordinary day, at Small Matins it is appropriate to use the second "For holy Art Thou", although it would not be bad to use also the first "For blessed is" (Οτι ευλογητοα), for in Greek books we find only this one exclamation, without distinction of day. Regarding Sessional Hymns, they are taken two or three after each stichology, depending on the edition, except the Theotokion. In Lviv editions of the *Octoechos* and in the Greek-Venetian one, only to the Theotokion is sung "Glory, Both now". In the Pochaiv and Moscow ones a separate refrain is also given to every second, or even to the third sessional hymn. This refrain, corresponding to the content of the sessional hymn: on Monday and Tuesday -- Penitential "O Lord, rebuke me not in Thine anger"; on Wednesday and Friday -- of the Cross, and on Thursday -- of the Apostles; to the third sessional hymn, that is the Martyron -- also the Martyron refrain: "Wondrous is God in His saints".
+[77] When two kathismata should be read, and when three, we noted in the note to the Order of Daily Matins on page 41. Regarding small litanies which are read between kathismata and sessional hymns, the Lviv Synod, our Horologions and our Sluzhebniks (at the end) give them also at Small Matins, and they are used also by the Greek-Melkites (according to the testimony of their patriarch bl. m. Clement Bahous). Conversely, in the Russian Typikon, approved by their Governing Synod (Moscow edition of 1859), in the Order of Daily Matins it is written that the priest says them only at the Vigil and when the memory of saints having a Polyeleos and Doxology is celebrated; similarly also in the new Wallachian-Bucharest Typikon, in which in the Order of Daily Matins is given: "We take sessional hymns from the *Octoechos* without litanies" (untranslatable); and adds: "In monasteries, usually, between kathismata litanies are taken only on Sunday and when more special saints occur". From the Greek Typikon no conclusion can be made, for in it small litanies are not mentioned neither at Small Matins, nor at Great, nor before the Canon, nor after the Canon. It is assumed in the Typikon that this is known to everyone. From the rubrics of the Greek *Triodion*, given at Matins on Meatfare Saturday, one can conclude that these litanies should be said also at Small Matins. For it gives: η συνηιϊης στιχολογια. Εν δε ταις συναπταις πασαις της στιχολογιας και του Κανόνος, μνημονεύονται πάντες οι προαπελΰοντες Πατέρες και αδελφοί ημων /Ordinary Stichology. In all small litanies of the Stichology and of the Canon, all our fathers and brethren who have passed away before us are commemorated/. Let everyone observe the rubric and custom of his Church. Finally, in our opinion, later typikons reject litanies here only for the sake of greater shortening of the divine service; if the single difference between Small and Great Matins were the rejection or use of litanies, then this difference should have been indicated in some place of ancient liturgical books; however, this is not encountered. What the exclamation of the third litany should be is not indicated in any of the church books. Therefore we are forced to borrow it from Great Matins. At Great Matins in Slavonic books two exclamations are given which are used at the third litany, that is one -- for Sunday "For blessed is" and the second -- for Polyeleos feasts "For holy art Thou". For the sake of distinguishing the Sunday day from the ordinary day, at Small Matins it is appropriate to use the second "For holy art Thou", although it would not be bad to use also the first "For blessed is" (Οτι ευλογητοα), for in Greek books we find only this one exclamation, without distinction of day. Regarding Sessional Hymns, they are taken two or three after each stichology, depending on the edition, except the Theotokion. In Lviv editions of the *Octoechos* and in the Greek-Venetian one, only to the Theotokion is sung "Glory, Both now". In the Pochaiv and Moscow ones a separate refrain is also given to every second, or even to the third sessional hymn. This refrain, corresponding to the content of the sessional hymn: on Monday and Tuesday -- Penitential "O Lord, rebuke me not in Thine anger"; on Wednesday and Friday -- of the Cross, and on Thursday -- of the Apostles; to the third sessional hymn, that is the Martyron -- also the Martyron refrain: "Wondrous is God in His saints".
 
 ---
 
@@ -318,7 +318,7 @@ Regarding the troparion "Holy is the Lord our God," neither the ancient Greek Ty
 - **Category:** *History & Rite Identification*
 - **Source Reference:** *Intro, L214*
 
-The Rite of the UCC was formed over centuries from the ancient Kyivan rite and today constitutes a rite distinct from others of Byzantine origin, which is often defined by the term "Byzantine-Ukrainian."
+The Rite of the UGCC was formed over centuries from the ancient Kyivan rite and today constitutes a rite distinct from others of Byzantine origin, which is often defined by the term "Byzantine-Ukrainian."
 
 ---
 
@@ -328,7 +328,7 @@ The Rite of the UCC was formed over centuries from the ancient Kyivan rite and t
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Footnote 508, L529*
 
-^[508] Regarding the litany, we do not find unity in the rubrics. For some rubrics are silent about it, others prescribe it, and some exclude it. Those that are silent about it are the manuscript Vatican Typika... Those that prescribe the litany: The Greek Bologna *Triodion* 1724, Kyivan-Pechersk 1640, Lviv 1753 and some manuscripts. Those that exclude it: The Moscow Typikon 1859... *Tserkovne Oko* and the ancient manuscript Typikon... We suppose that the rubrics which do not prescribe the litany are more logical, for at all other Lenten Vespers and Matins this litany is not present...
+[508] Regarding the litany, we do not find uniformity in the rubrics. For some rubrics are silent about it, others prescribe it, and some exclude it. Those that are silent about it are the manuscript Vatican Typika, listed in the Library catalog under nos. 784, 101, 782, and 785; the 1st is from the year 1317, the 2nd from 1373, and the 3rd from an unknown year, though of the 14th or 15th century. Those that prescribe the litany are the Greek Bologna *Triodion* of 1724, the Kyiv-Pechersk *Triodion* of 1640, the Lviv *Triodion* of 1753, and several manuscripts. Those that exclude it are the Moscow Typikon of 1859, in use in the All-Russian Church by decree of the Governing Synod; *Tserkovne Oko*; and an ancient manuscript Typikon that we possess. Although these two Typika are silent about the litany on Cheesefare Sunday, on the First Sunday of the Fast they exclude it, for immediately after the prokeimenon they prescribe: after this, "Vouchsafe, O Lord." We suppose that the rubrics which do not prescribe the litany are more logical, because at all other Lenten Vespers and Matins this litany is not present, but after the troparia, in its place, are prescribed "Lord, have mercy" (40 times) and "He Who is blessed" (or something else) with the prayer "O Heavenly King." Since Vespers of these Sundays are also Lenten, there should be no litany at them, all the more so since the prayer "O Heavenly King" can take the place of the petitions of the litany. Moreover, not every Entrance requires the litany "Let us all say" after it, as shown by the rubric for the Finding of the Precious Head of the Forerunner when it falls on Lenten days and when the Liturgy of the Presanctified Gifts is not celebrated, for then *Tserkovne Oko* in Mark's Chapter 62 prescribes: "Let us all say" is omitted, and "Vouchsafe, O Lord" is said; while our own and Russian rubrics state: "The readings of the day and of the Forerunner, and immediately 'Vouchsafe, O Lord.'"
 
 ---
 
@@ -336,7 +336,7 @@ The Rite of the UCC was formed over centuries from the ancient Kyivan rite and t
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Footnote 311, L331*
 
-[311] Typikons of some Russian monasteries, given by the *Tserkovne Oko*, prescribe for the deacon at each Hour to sing three litanies, that is "In peace let us pray to the Lord" at the end of the tripalm, the Small Litany before the Prokeimenon and "Let us complete" after the singing of the Gospel. This is not enough for Greek length and with unnecessary additions the Greeks distort the form of the Hours, handed down to us from the beginnings; also ancient Lviv typikons add litanies.
+[311] Typikons of some Russian monasteries, cited by *Tserkovne Oko*, prescribe for the deacon at each Hour to sing three litanies, namely "In peace let us pray to the Lord" at the end of the three psalms (trypsalmia), the Small Litany before the Prokeimenon, and "Let us complete" after the singing of the Gospel. This is not enough for Greek lengthiness, and with unnecessary additions the Greeks [sic; 2010 Lviv print inverts 1899 Dolnytsky's criticism of Slavic/Russian monastic additions onto "the Greeks"] distort the form of the Hours, handed down to us from the beginning; ancient Lviv typikons also add litanies.
 
 ---
 
@@ -360,11 +360,11 @@ The Rite of the UCC was formed over centuries from the ancient Kyivan rite and t
 - **Category:** *Liturgical Readings & Scriptures*
 - **Source Reference:** *Part 2 General Rubrics, L123*
 
-7. If there be several Prokeimena, Alleluias, Apostle-Gospels and Communion Hymns, then one must know how to take them. Know first, that in church typikons more than two are not given, with the exception of Apostle-Gospels, of which only in Slavonic typikons three are given, for the Slavs are richer in supplications than the Greeks. For where three readings coincide, the Greek typikons do not give the sequential one, but the Slavonic ones take it under the refrain of the first reading, as if one with it . When this is impossible, on the occasion of some great feast, then they order to take it on the day before under the refrain with the sequential one . However, this rule has been preserved among us perhaps only in cathedral churches, for in others usually only one Apostle-Gospel is taken, as also one service either of the day, or of the saint, or one for need. If, therefore, there be two Prokeimena and two Alleluias, then both are taken under one heading, that is both Prokeimena – before the refrain of the first reading, both Alleluias – after the completion of the second reading. However, the first Prokeimenon is taken twice, namely: once – before and once – after the verse, the second – only once and without a verse, for in this case the Typikon does not give a verse. Similarly also "Alleluia": both of its verses are taken only of the first service, and of the second – only one first verse . The Heading, that is from whom: from Paul, from Matthew or from another, is taken only of the first reading, and the others usually are not taken, although it would be better to announce the headings of other readings as well, for it is not indifferent to the listeners to know the reading of which holy author is being proclaimed; and for this reason only would the rubric make certain sense, which orders to take the sequential reading under the refrain, for taking one reading under the refrain of another means merging it with the previous one because its heading is not announced. If the heading of the following third reading, which is not taken under the refrain, is not named, then it should have been said that this third reading is also taken under the refrain. "Let us be attentive" is announced only at the beginning of the first reading. If there be two Communion Hymns, then "Alleluia" is repeated only upon the completion of the second .
+7. If there be several Prokeimena, Alleluias, Apostle-Gospels and Communion Hymns, then one must know how to take them. Know first, that in church typikons more than two are not given, with the exception of Apostle-Gospels, of which only in Slavonic typikons three are given, for the Slavs are more abundant in supplications than the Greeks. For where three readings coincide, the Greek typikons do not give the sequential one, but the Slavonic ones take it under the refrain of the first reading, as if one with it. When this is impossible, on the occasion of some great feast, then they order to take it on the day before under the refrain with the sequential one. However, this rule has been preserved among us perhaps only in cathedral churches, for in others usually only one Apostle-Gospel is taken, as also one service either of the day, or of the saint, or one for need. If, therefore, there be two Prokeimena and two Alleluias, then both are taken under one heading, that is both Prokeimena – before the refrain of the first reading, both Alleluias – after the completion of the second reading. However, the first Prokeimenon is taken twice, namely: once – before and once – after the verse, the second – only once and without a verse, for in this case the Typikon does not give a verse. Similarly also "Alleluia": both of its verses are taken only of the first service, and of the second – only one first verse. The Heading, that is from whom: from Paul, from Matthew or from another, is taken only of the first reading, and the others usually are not taken, although it would be better to announce the headings of other readings as well, for it is not indifferent to the listeners to know the reading of which holy author is being proclaimed; and for this reason only would the rubric make certain sense, which orders to take the sequential reading under the refrain, for taking one reading under the refrain of another means merging it with the previous one because its heading is not announced. If the heading of the following third reading, which is not taken under the refrain, is not named, then it should have been said that this third reading is also taken under the refrain. "Let us be attentive" is announced only at the beginning of the first reading. If there be two Communion Hymns, then "Alleluia" is repeated only upon the completion of the second.
 
 
 > [!NOTE]
-> **Royal Doors 2026 Current Usage Note:** In 2026, Royal Doors shows full compliance with Dolnytsky terminology for readings: **Prokeimenon** is used exclusively (333 times) instead of "Prokimenon," and **Communion Hymn** is the standard title (126 times), with "Communion Verse" occurring only 3 times.
+> **Royal Doors 2026 Current Usage Note:** In 2026, Royal Doors shows full compliance with Dolnytsky terminology for readings: **Prokeimenon** is used exclusively (333 times) over non-standard phonetic variants, and **Communion Hymn** is the standard title (126 times), with "Communion Verse" occurring only 3 times.
 
 ---
 
@@ -376,15 +376,15 @@ The Rite of the UCC was formed over centuries from the ancient Kyivan rite and t
 
 ---
 
-**Litiya (Lytia) Rubrics** <a id="Litiya-lytia-rubrics"></a>
+**Litiya Rubrics** <a id="litiya-rubrics"></a>
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Part 2 General Rubrics, L225*
 
-4. On the Lytia: according to the Slavonic Typikon, first sticheron – of the temple (which today we usually do not take), also stichera to the saint. Glory: to the saint, Both now: Theotokion from the Sunday Aposticha of Great Vespers, in the tone of the Doxastikon .
+4. At the Litiya: according to the Slavonic Typikon, first sticheron – of the temple (which today we usually do not take), also stichera to the saint. Glory: to the saint, Both now: Theotokion from the Sunday Aposticha of Great Vespers, in the tone of the Doxastikon.
 
 
 > [!NOTE]
-> **Royal Doors 2026 Current Usage Note:** In current Royal Doors rubrics, the spelling **Lytia** is used exclusively (e.g. in the rubrics for "Service Without Lytia"), departing from the Dolnytsky canonical spelling of **Litiya** or the Greek **Litiya**.
+> **Royal Doors 2026 Current Usage Note:** In current Royal Doors rubrics, the spelling **Lytia** is used exclusively (e.g., in the rubrics for "Service Without Lytia"), departing from the canonical Dolnytsky spelling **Litiya** or the Greek **Lite** (*λιτή*).
 
 ---
 
@@ -394,7 +394,7 @@ The Rite of the UCC was formed over centuries from the ancient Kyivan rite and t
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Footnote 22, L23*
 
-^[22] To the aforementioned cases which the Greek and Slavonic Typikons present, the Moscow *Octoechos* of 1782 adds also other Feasts of the Lord and of the Theotokos, presenting at the Midnight Office on the feast day itself, on the first day of Afterfeast, the troparion and kontakion of the feast; however, we do not have this new Typikon.
+[22] To the aforementioned cases which the Greek and Slavonic Typikons present, the Moscow *Octoechos* of 1782 adds also other Feasts of the Lord and of the Theotokos, presenting at the Midnight Office on the feast day itself, on the first day of Post-feast, the troparion and kontakion of the feast; however, we do not have this new Typikon.
 
 ---
 
@@ -404,7 +404,7 @@ The Rite of the UCC was formed over centuries from the ancient Kyivan rite and t
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Footnote 615, L636*
 
-^[615] According to the ancient rubric of community life the procession goes from the temple into the narthex through the northern doors of this narthex and there, before its central doors leading into the temple, the beginning of Matins is sung. Carried are: Gospel -- by the priest and censer -- by the deacon, preceded by candle-bearers, brethren with lit candles, as you have in the Greek *Pentecostarion*. To this the Pochaiv *Triodion* adds the icon of the Resurrection of Christ, and *Tserkovne Oko* -- also the icon of the Most Holy Theotokos and other holy icons, carried by priests and deacons, so that in such a way the procession would be more majestic, than only with candles. According to the custom of the surroundings of Greece, independent of the Patriarch of Constantinople, before this procession the bishop or priest, standing in the holy doors with a lit candlestick in hand, exclaims in a loud voice: "Come ye, take light from the unwaning light, and glorify Christ, who is risen from the dead", that is "Come, receive light from the unwaning light and kiss Christ, risen from the dead". And so all approach one by one, to light their candles from him, forming after this the procession (The Holy Passions. Athens. 1892)
+[615] According to the ancient rubric of community life the procession goes from the temple into the narthex through the northern doors of this narthex and there, before its central doors leading into the temple, the beginning of Matins is sung. Carried are: Gospel -- by the priest and censer -- by the deacon, preceded by candle-bearers, brethren with lit candles, as you have in the Greek *Pentecostarion*. To this the Pochaiv *Triodion* adds the icon of the Resurrection of Christ, and *Tserkovne Oko* -- also the icon of the Most Holy Theotokos and other holy icons, carried by priests and deacons, so that in such a way the procession would be more majestic, than only with candles. According to the custom of the surroundings of Greece, independent of the Patriarch of Constantinople, before this procession the bishop or priest, standing in the Holy Doors with a lit candlestick in hand, exclaims in a loud voice: "Come ye, take light from the unwaning light, and glorify Christ, Who is risen from the dead", that is "Come, receive light from the unwaning light and kiss Christ, risen from the dead". And so all approach one by one, to light their candles from him, forming after this the procession (The Holy Passions. Athens. 1892).
 
 ---
 
@@ -438,7 +438,7 @@ The Rite of the UCC was formed over centuries from the ancient Kyivan rite and t
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Footnote 600, L621*
 
-^[600] The magnificent rite of the Shroud in ancient *Triodia* and Typika is not given, for it was introduced later; however, today it is used among all followers of the Greek rite, and among us -- also with the exposition of the Holy Mysteries, according to the custom of the Latins of the Austrian State and various German dioceses (Nilles, Calend. T. 2, p. 312). It is described in our Sluzhebniks, published in Pochaiv back under Stanislaus Augustus in 1767, then in Russian Typika and in the new Typikon of the Patriarchate of Constantinople. However, in our Sluzhebniks the procession with the Shroud is given only at Vespers, in Russian rubrics -- only at Saturday Matins, after the Great Doxology, and in the Constantinopolitan Typikon the bringing out into the temple to the tomb is prescribed at Vespers, the procession around the temple -- at Matins.
+[600] The magnificent rite of the Shroud in ancient *Triodia* and Typika is not given, for it was introduced later; however, today it is used among all followers of the Greek rite, and among us -- also with the exposition of the Holy Mysteries, according to the custom of the Latins of the Austrian State and various German dioceses (Nilles, Calend. T. 2, p. 312). It is described in our Sluzhebniks, published in Pochaiv back under Stanislaus Augustus in 1767, then in Russian Typika and in the new Typikon of the Patriarchate of Constantinople. However, in our Sluzhebniks the procession with the Shroud is given only at Vespers, in Russian rubrics -- only at Saturday Matins, after the Great Doxology, and in the Constantinopolitan Typikon the bringing out into the temple to the tomb is prescribed at Vespers, the procession around the temple -- at Matins.
 
 ---
 
@@ -476,11 +476,11 @@ The Rite of the UCC was formed over centuries from the ancient Kyivan rite and t
 
 ---
 
-**Saturday before the Nativity of Christ (Forefathers Saturday)** <a id="saturday-before-the-nativity-of-christ-forefathers-saturday"></a>
+**Saturday before the Nativity of Christ (Preceding Sunday of the Holy Fathers)** <a id="saturday-before-the-nativity-of-christ-preceding-sunday-of-the-holy-fathers"></a>
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Footnote 297, L317*
 
-[297] According to the ancient rule the service is taken also to the saint, if he has one, and the Apostle and Gospel -- first to the Saturday before the Nativity of Christ, sequential, according to the Slavic typikon are taken under the Prokeimenon (refrain) of the Saturday before the Nativity of Christ (*Menaion* 18 December and Moscow Typikon).
+[297] According to the ancient rule the service is taken also to the saint, if he has one, and the Apostle and Gospel -- first to the Saturday before the Nativity of Christ (December 18–24, preceding the Sunday of the Holy Fathers; distinct from the Saturday before the Sunday of the Forefathers, December 11–17), while the sequential readings, according to the Slavic typikon, are taken under the Prokeimenon (refrain) of the Saturday before the Nativity of Christ (*Menaion*, December 18, and Moscow Typikon).
 
 ---
 
@@ -488,7 +488,7 @@ The Rite of the UCC was formed over centuries from the ancient Kyivan rite and t
 - **Category:** *Liturgical Objects & Architecture*
 - **Source Reference:** *Part 4 *Triodion*, L729*
 
-Regarding the time and place of the placing of the Shroud we do not find an ancient rubric, for this rite is later and different in different regions. According to the custom of our archcathedral church the Shroud remains hung behind the holy table, over the High Place, from Resurrection Matins to the Apodosis of the Resurrection inclusive, that is until Wednesday before the Ascension. According to the custom of our other churches, the Shroud, taken from the Tomb before Resurrection Matins, is placed on the holy table, where it remains during the whole Bright Week, and from the Sunday of Ap. Thomas to the Apodosis of the Resurrection – behind the holy table. According to others – it remains on the altar, the antimension with the Gospel is placed on it and the Liturgy is celebrated on it. However, it is better to place the Shroud behind the holy table, for lying on the altar, it is often significantly damaged by candles, from which wax drips on it.
+Regarding the time and place of the placing of the Shroud we do not find an ancient rubric, for this rite is later and different in different regions. According to the custom of our archcathedral church the Shroud remains hung behind the Holy Table, over the High Place, from Resurrection Matins to the Leave-taking of the Resurrection inclusive, that is until Wednesday before the Ascension. According to the custom of our other churches, the Shroud, taken from the Tomb before Resurrection Matins, is placed on the Holy Table, where it remains during the whole Bright Week, and from the Sunday of Ap. Thomas to the Leave-taking of the Resurrection – behind the Holy Table. According to others – it remains on the Holy Table, the antimension with the Gospel is placed on it and the Liturgy is celebrated on it. However, it is better to place the Shroud behind the Holy Table, for lying on the Holy Table, it is often significantly damaged by candles, from which wax drips on it.
 
 ---
 
@@ -496,7 +496,7 @@ Regarding the time and place of the placing of the Shroud we do not find an anci
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Footnote 626, L647*
 
-^[626] So about "Christ is risen" in our Sluzhebniks, except "We have seen", and in its place they have "Christ is risen", however, such is our custom and so in the Pochaiv *Triodion* of 1786... and in the Moscow Typikon of 1859... Ancient Greek rubrics prescribe "Christ is risen" only instead of "Blessed be the name" and instead of the psalm "I will bless the Lord", as in the Slavonic Typikon of the Lviv University. A later custom of the Greeks -- to sing "Christ is risen" after "Blessed is the Kingdom" three times and, instead of "We have seen the true light" and instead of "Blessed be the name of the Lord", -- three times. However, some of them, after "Blessed is the Kingdom" sing "Christ is risen" with its verses, as is given at the beginning of Resurrection Matins. The Moscow Typikon follows them, but the new Constantinopolitan Typikon does not go. What we said about the custom of the Greeks, we took from a description which we have from the island of Corfu, in which is written the following: "After 'Blessed is the kingdom' the priest 'Christ is risen', and successively repeat it, first the right followed by the left choir; and this happens on all the days of Pascha until the Ascension. But on the great Sunday, and on those of the New Week we follow to sing it after its verses unchanged; as was said previously at Matins... Is sung successively 'Christ is risen' – as much on the great Sunday as on the remaining days of Pascha at 'With fear' instead of 'We have seen the light', and before the Dismissal three times flowingly instead of 'Blessed be the name', and at the end, at the Dismissal instead of 'Through the prayers' /After 'Blessed is the Kingdom' the priest: 'Christ is risen', successively again repeat it: first -- the right, then -- and the left choir. And so it will be on all days from the Resurrection to the Ascension. But on the Great Sunday and on the days of Bright Week we continue to sing invariable this with its verses, as is taken at Matins ... Successively is sung 'Christ is risen' on the Great Sunday as much as on the rest of the days of the Resurrection: at 'With fear', instead of 'We have seen the light' and before the dismissal three times flowingly, instead of 'Blessed be the name' and at the end, at the dismissal, instead of 'Through the prayers of our holy fathers'/.
+[626] So concerning "Christ is risen" in our Sluzhebniks, except for "We have seen," in place of which they have "Christ is risen"; however, such is our custom, and so it is in the Pochaiv *Triodion* of 1786, fol. 58, and in the Moscow Typikon of 1859, fol. 352. Ancient Greek typika prescribe *Χριστὸς ἀνέστη* ("Christ is risen") only in place of "Blessed be the name" and in place of the psalm "I will bless the Lord," as also in the Slavonic Typikon of Lviv University. The later custom of the Greeks is to sing *Χριστὸς ἀνέστη* ("Christ is risen") three times after "Blessed is the Kingdom," and three times in place of "We have seen the true light" and in place of "Blessed be the name of the Lord." However, some of them sing "Christ is risen" after "Blessed is the Kingdom" with its verses, as given at the beginning of Paschal Matins. The Moscow Typikon follows them, but the new Constantinopolitan Typikon does not. What we have said about the custom of the Greeks we took from the letter that we have from the island of Corfu, in which is written the following: *Μετὰ τό· Εὐλογημένη ἡ βασιλεία, ὁ Ἱερεὺς τό· Χριστὸς ἀνέστη, καὶ ἀκολούθως ἐπαναλαμβάνουσιν αὐτό, πρῶτον ὁ δεξιός, ἀκολούθως ὁ εὐώνυμος χορός· καὶ τοῦτο γίνεται καὶ πάσαις ταῖς ἡμέραις τοῦ Πάσχα ἄχρι τῆς Ἀναλήψεως. Ἀλλὰ ἐν τῇ μεγάλῃ Κυριακῇ, καὶ ἐν ταῖς τῆς Διακαινησίμου ἡμέραις ἀκολουθοῦμεν ψάλλειν αὐτὸ μετὰ τῶν στίχων αὐτοῦ ἀπαραλλάκτως, ὡς προείρηται ἐν τῷ Ὄρθρῳ — Ψάλλεται ἀκολούθως τό· Χριστὸς ἀνέστη, τόσον ἐν τῇ μεγ. Κυριακῇ ὅσον καὶ ἐν ταῖς λοιπαῖς τοῦ Πάσχα ἡμέραις ἐν τῷ· Μετὰ φόβου, ἀντὶ τοῦ· Εἴδομεν τὸ φῶς, καὶ πρὶν τῆς Ἀπολύσεως τρὶς χύμα ἀντὶ τοῦ· Εἴη τὸ ὄνομα, καὶ ἐν τῇ Ἀπολύσει τελευταῖον ἀντὶ τοῦ· Δι' εὐχῶν* ("After 'Blessed is the Kingdom,' the priest [intones] 'Christ is risen,' and successively they repeat it again: first the right choir, then also the left choir. And thus it is done on all days from Pascha until the Ascension. But on the Great Sunday and on the days of Bright Week we continue to sing it unchanged with its verses, as is taken at Matins — Successively 'Christ is risen' is sung on the Great Sunday as well as on the remaining days of Pascha at 'With fear,' in place of 'We have seen the light,' and before the dismissal three times straight through [in recitative] in place of 'Blessed be the name,' and at the end, at the dismissal, in place of 'Through the prayers of our holy fathers'").
 
 ---
 
@@ -504,7 +504,7 @@ Regarding the time and place of the placing of the Shroud we do not find an anci
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Footnote 160, L175*
 
-[160] According to the ancient typikon, on Sunday, in view of the All-Night Vigil, everything was taken on Small Vespers only of the Sunday, as usual. But on Great Vespers at the Lytia: one sticheron of the temple, and also stichera of the Forefeast from the Aposticha of Matins. At the Blessing of Loaves: Troparion "O Virgin Theotokos" twice and of the Forefeast once (*Menaion* September 7), and Mark: "O Virgin Theotokos" thrice without the Afterfeast (Καιφ. ξε /chapter 65/).
+[160] According to the ancient typikon, on Sunday, in view of the All-Night Vigil, everything was taken on Small Vespers only of the Sunday, as usual. But on Great Vespers at the Litiya: one sticheron of the temple, and also stichera of the Forefeast from the Aposticha of Matins. At the Blessing of Loaves: Troparion "O Virgin Theotokos" twice and of the Forefeast once (*Menaion* September 7), and Mark: "O Virgin Theotokos" thrice without the Post-feast (Καιφ. ξε /chapter 65/).
 
 ---
 
@@ -522,15 +522,15 @@ Regarding the time and place of the placing of the Shroud we do not find an anci
 - **Category:** *Liturgical Services & Offices*
 - **Source Reference:** *Part 4 *Triodion*, L723*
 
-2. The Tomb Canon of Matins of Great Saturday "He who in ancient times hid the pursuing tyrant beneath the waves of the sea"; according to the rubric, heirmoi – twice, and troparia – on 12 (today – with heirmos on 4), with the refrain "Glory to Thee, O Lord, for Thy holy burial", after which Katavasia and heirmos – both choirs together.
+2. The Tomb Canon of Matins of Great Saturday "He Who in ancient times hid the pursuing tyrant beneath the waves of the sea"; according to the rubric, irmoi – twice, and troparia – on 12 (today – with irmos on 4), with the refrain "Glory to Thee, O Lord, for Thy holy burial", after which Katavasia and irmos – both choirs together.
 
 ---
 
-**Trisagion in Afterfeast and Bright Week** <a id="trisagion-in-afterfeast-and-bright-week"></a>
+**Trisagion in Post-feast and Bright Week** <a id="trisagion-in-post-feast-and-bright-week"></a>
 - **Category:** *Hymnographic Elements & Structures*
 - **Source Reference:** *Footnote 201, L219*
 
-[201] According to the most general and most ancient typikons in the Afterfeast and on the Apodosis the Trisagion should be taken, and not "As many as have been baptized into Christ" or "Before Thy Cross", for they are taken on the very day of the feast, with the exception of "As many as have been baptized into Christ", which is taken not only on the very day of the Resurrection, but also throughout the whole Bright Week, since throughout the whole Bright Week the divine service takes place as on the very day of the Resurrection. On other days, until the Apodosis of the Resurrection, the Trisagion is taken. So have the general Greek and Slavonic typikons and the most ancient Typikon of the Monastery of St. Nicholas of Casole in the district of Otranto, kept in the Barberini library in Rome, written six hundred or seven hundred years ago. In it on fol. 121 and 124 is given the Typikon, which I gave. With this general and ancient typikon one Greek Typikon does not agree, written by the Reverend Father Bartholomew, a companion of the Reverend Father Nilus and co-founder of the Monastery of Grottaferrata near Rome, kept in that same monastery, which prescribes "As many as have been baptized into Christ" until the Apodosis of the feast. E.g. December 26 gives: Και αντί του Τρισάγιου Οσοι εις Χριστον. Τούτο γαρ λεγομεν έως ου αποδιδοται η εορτή /And instead of the Trisagion As many as have been baptized into Christ. For this we say until the feast is taken leave of/. Does not agree also the new Constantinopolitan Typikon 1851, marked with the seal of the patriarch. See, e.g. on Monday of the Holy Spirit there, where Greek and Slavonic *Triodia* have the Trisagion, this Typikon has "As many as have been baptized into Christ". Regarding Troparia, Mark thus: Sunday, Glory: Troparion to the saint, if he has, Both now: Kontakion of the feast (Καιφ. ξε)/chapter 65/.
+[201] According to the most general and most ancient typikons in the Post-feast and on the Leave-taking the Trisagion should be taken, and not "As many as have been baptized into Christ" or "Before Thy Cross", for they are taken on the very day of the feast, with the exception of "As many as have been baptized into Christ", which is taken not only on the very day of the Resurrection, but also throughout the whole Bright Week, since throughout the whole Bright Week the divine service takes place as on the very day of the Resurrection. On other days, until the Leave-taking of the Resurrection, the Trisagion is taken. So have the general Greek and Slavonic typikons and the most ancient Typikon of the Monastery of St. Nicholas of Casole in the district of Otranto, kept in the Barberini library in Rome, written six hundred or seven hundred years ago. In it on fol. 121 and 124 is given the Typikon, which I gave. With this general and ancient typikon one Greek Typikon does not agree, written by the Reverend Father Bartholomew, a companion of the Reverend Father Nilus and co-founder of the Monastery of Grottaferrata near Rome, kept in that same monastery, which prescribes "As many as have been baptized into Christ" until the Leave-taking of the feast. E.g. December 26 gives: Και αντί του Τρισάγιου Οσοι εις Χριστον. Τούτο γαρ λεγομεν έως ου αποδιδοται η εορτή /And instead of the Trisagion As many as have been baptized into Christ. For this we say until the feast is taken leave of/. Does not agree also the new Constantinopolitan Typikon 1851, marked with the seal of the patriarch. See, e.g. on Monday of the Holy Spirit there, where Greek and Slavonic *Triodia* have the Trisagion, this Typikon has "As many as have been baptized into Christ". Regarding Troparia, Mark thus: Sunday, Glory: Troparion to the saint, if he has, Both now: Kontakion of the feast (Καιφ. ξε)/chapter 65/.
 
 ---
 
@@ -538,7 +538,7 @@ Regarding the time and place of the placing of the Shroud we do not find an anci
 - **Category:** *Hymnographic Elements & Structures*
 - **Source Reference:** *Footnote 183, L199*
 
-[183] 2 Ancient Greek Typikon of the Monastery of St. Nicholas των Κασουλων /of Casole/ (Ed. Note: a place in Puglia, southern Italy, where the Monastery of St. Nicholas was located) in the village of Otranto (Bibliotheca Barberina) prescribes "As many as have been baptized into Christ" also on the Transfiguration. And the Greek Typikon of Grottaferrata, that is of the monastery of the reverend father Nilus, near Rome, gives "As many as have been baptized into Christ" not only on the very day of the feast or in Bright Week, but also on all days of the Afterfeast until the Apodosis of the feast; similarly also the new Constantinopolitan Typikon; however, the Greek Typikon, called of St. Sabbas, and following it also Slavonic typikons do not agree with that, for on Thomas Sunday and on Monday after the Descent of the Holy Spirit they explicitly prescribe the Trisagion. Does not agree also the Typikon, called of St. Nicholas.
+[183] 2 Ancient Greek Typikon of the Monastery of St. Nicholas των Κασουλων /of Casole/ (Ed. Note: a place in Puglia, southern Italy, where the Monastery of St. Nicholas was located) in the village of Otranto (Bibliotheca Barberina) prescribes "As many as have been baptized into Christ" also on the Transfiguration. And the Greek Typikon of Grottaferrata, that is of the monastery of the reverend father Nilus, near Rome, gives "As many as have been baptized into Christ" not only on the very day of the feast or in Bright Week, but also on all days of the Post-feast until the Leave-taking of the feast; similarly also the new Constantinopolitan Typikon; however, the Greek Typikon, called of St. Sabbas, and following it also Slavonic typikons do not agree with that, for on Thomas Sunday and on Monday after the Descent of the Holy Spirit they explicitly prescribe the Trisagion. Does not agree also the Typikon, called of St. Nicholas.
 
 ---
 
@@ -554,7 +554,7 @@ Regarding the time and place of the placing of the Shroud we do not find an anci
 - **Category:** *Hymnographic Elements & Structures*
 - **Source Reference:** *Footnote 20, L21*
 
-^[20] However, it is better presented in the Greek Horologia -- only one troparion, that is of the current Saint, or the four aforementioned: "O God of our Fathers" with the three others, without distinction of day. In the Greek Menaia the Saint does not always have a troparion and, when he does not have one, then the general troparia are taken -- "O God of our Fathers"; when he has one, then to the Saint. With us, because the current Saint in the *Menaion* always has a troparion, then, if it were taken always, the troparia "O God of our Fathers" would be superfluous; so that they not be superfluous, they are taken daily, and to the Saints -- only to the Polyeleos ones. The troparion of the day and of the Temple is given only in the Slavonic Typikons.
+[20] However, it is better presented in the Greek Horologia -- only one troparion, that is of the current Saint, or the four aforementioned: "O God of our Fathers" with the three others, without distinction of day. In the Greek Menaia the Saint does not always have a troparion and, when he does not have one, then the general troparia are taken -- "O God of our Fathers"; when he has one, then to the Saint. With us, because the current Saint in the *Menaion* always has a troparion, then, if it were taken always, the troparia "O God of our Fathers" would be superfluous; so that they not be superfluous, they are taken daily, and to the Saints -- only to the Polyeleos ones. The troparion of the day and of the Temple is given only in the Slavonic Typikons.
 
 ---
 
@@ -574,7 +574,7 @@ Regarding the time and place of the placing of the Shroud we do not find an anci
 
 ---
 
-**Tserkovne Oko (Tserkovne Oko) Authority**
+***Tserkovne Oko* Authority** <a id="tserkovne-oko-authority"></a>
 - **Category:** *History & Rite Identification*
 - **Source Reference:** *Footnote 181, L197*
 

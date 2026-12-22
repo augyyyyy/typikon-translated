@@ -1387,7 +1387,7 @@ def parse_slavonic_blocks_by_leaf(
             cur_lines: List[str] = []
             for l_idx, raw_ln in enumerate(lines, start=1):
                 s = raw_ln.strip()
-                if not s:
+                if not s or s == "---":
                     if cur_lines:
                         joined = "\n".join(l.strip() for l in cur_lines).strip()
                         if joined and joined != "---":
@@ -1410,42 +1410,22 @@ def parse_slavonic_blocks_by_leaf(
                         prev_s = cur_lines[-1].strip()
                         both_table = s.startswith("|") and prev_s.startswith("|")
                         if not both_table:
-                            starts_block = (
-                                s.startswith("===")
-                                or s.startswith("#")
-                                or s.startswith("**")
-                                or s.startswith(">")
-                                or s.startswith("*")
-                                or s.startswith("[")
-                                or s.startswith("|")
-                                or s == "---"
-                            )
-                            prev_complete = (
-                                prev_s.startswith("===")
-                                or prev_s.startswith("#")
-                                or prev_s.startswith("|")
-                                or prev_s == "---"
-                                or (prev_s.startswith("*") and bool(re.search(r"\*(?:\s*\[\^\d+\])*$", prev_s)))
-                                or (prev_s.startswith("[") and bool(re.search(r"\](?:\s*\[\^\d+\])*$", prev_s)))
-                                or bool(re.search(r"[\.!\?:\"\*\u201d\u00bb\]](?:\s*\[\^\d+\])*$", prev_s))
-                            )
-                            if starts_block or prev_complete:
-                                joined = "\n".join(l.strip() for l in cur_lines).strip()
-                                if joined and joined != "---":
-                                    leaf_blks.append({
-                                        "leaf": curr_leaf,
-                                        "text": joined.lstrip("# ").strip() if joined.startswith("#") else joined,
-                                        "is_header": joined.startswith("#"),
-                                        "provenance": {
-                                            "source_file": rel_path,
-                                            "source_sha256": file_sha256,
-                                            "source_format": "TEXT_LINES",
-                                            "start_line": cur_start,
-                                            "end_line": l_idx - 1,
-                                            "verbatim_source": "\n".join(lines[cur_start - 1 : l_idx - 1]).strip()[:1200],
-                                        },
-                                    })
-                                cur_lines = []
+                            joined = "\n".join(l.strip() for l in cur_lines).strip()
+                            if joined and joined != "---":
+                                leaf_blks.append({
+                                    "leaf": curr_leaf,
+                                    "text": joined.lstrip("# ").strip() if joined.startswith("#") else joined,
+                                    "is_header": joined.startswith("#"),
+                                    "provenance": {
+                                        "source_file": rel_path,
+                                        "source_sha256": file_sha256,
+                                        "source_format": "TEXT_LINES",
+                                        "start_line": cur_start,
+                                        "end_line": l_idx - 1,
+                                        "verbatim_source": "\n".join(lines[cur_start - 1 : l_idx - 1]).strip()[:1200],
+                                    },
+                                })
+                            cur_lines = []
                     if not cur_lines:
                         cur_start = l_idx
                     cur_lines.append(raw_ln)
@@ -1546,7 +1526,7 @@ def collect_cohort_blocks(
         cur_lines: List[str] = []
         for l_idx, raw_ln in enumerate(lines, start=1):
             s = raw_ln.strip()
-            if not s:
+            if not s or not s.strip("> \t"):
                 if cur_lines:
                     para_tuples.append((cur_start, l_idx - 1, cur_lines))
                     cur_lines = []
@@ -1983,7 +1963,9 @@ def classify_alignment_anchor(txt: str, is_slavonic: bool) -> Dict[str, Any]:
             role_tag = "KONTAKION"
         elif "икос" in plain or "ікос" in plain:
             role_tag = "IKOS"
-        elif "сѣдал" in plain or "седал" in plain:
+        elif "ірмос" in plain or "ирмос" in plain:
+            role_tag = "HEIRMOS"
+        elif "сѣдал" in plain or "седал" in plain or "сідальн" in plain:
             role_tag = "SESSIONAL"
         elif "свѣтил" in plain or "светил" in plain or "ексапостілар" in plain or "ексапостилар" in plain:
             role_tag = "EXAPOSTILARION"
@@ -2009,7 +1991,7 @@ def classify_alignment_anchor(txt: str, is_slavonic: bool) -> Dict[str, Any]:
             is_stichos = True
         if "podoben:" in plain or "idiomelon" in plain or "automelon" in plain:
             is_podoben = True
-        if "heirmos" in plain:
+        if "heirmos" in plain or "heirmoi" in plain or "irmos" in plain or "irmoi" in plain:
             role_tag = "HEIRMOS"
         elif "theotokion" in plain:
             role_tag = "THEOTOKION"
@@ -2985,6 +2967,982 @@ def resolve_monument_recension_stratum(monument_id: str, mon_info: Optional[Dict
     }
 
 
+MON0_CYR_RE = re.compile(r"[\u0400-\u04FF]")
+MON0_FN_REF_RE = re.compile(r"\[\^(\d+)\](?!:)")
+MON0_ARABIC_NUM_RE = re.compile(r"\b\d+\b")
+
+MON0_BILINGUAL_ANCHORS: List[Tuple[str, re.Pattern[str], re.Pattern[str]]] = [
+    ("vespers", re.compile(r"вечірн|вечерн", re.I), re.compile(r"\bvespers\b", re.I)),
+    ("matins", re.compile(r"утрен", re.I), re.compile(r"\bmatins\b", re.I)),
+    ("compline", re.compile(r"повечір", re.I), re.compile(r"\bcompline\b", re.I)),
+    ("midnight", re.compile(r"північн", re.I), re.compile(r"\bmidnight\b", re.I)),
+    ("liturgy", re.compile(r"літург", re.I), re.compile(r"\bliturgy\b", re.I)),
+    ("presanctified", re.compile(r"напередосвяч", re.I), re.compile(r"\bpresanctified\b", re.I)),
+    ("kathisma", re.compile(r"катизм", re.I), re.compile(r"\bkathism", re.I)),
+    ("stichera", re.compile(r"стихир", re.I), re.compile(r"\bsticher", re.I)),
+    ("aposticha", re.compile(r"стиховн", re.I), re.compile(r"\baposticha\b", re.I)),
+    ("troparion", re.compile(r"тропар", re.I), re.compile(r"\btropar", re.I)),
+    ("kontakion", re.compile(r"кондак", re.I), re.compile(r"\bkontak", re.I)),
+    ("canon", re.compile(r"канон", re.I), re.compile(r"\bcanon\b", re.I)),
+    ("ode", re.compile(r"пісн", re.I), re.compile(r"\bode\b|\bcanticle\b", re.I)),
+    ("katavasia", re.compile(r"катавас", re.I), re.compile(r"\bkatavas", re.I)),
+    ("theotokion", re.compile(r"богородичн", re.I), re.compile(r"\btheotok", re.I)),
+    ("prokimenon", re.compile(r"прокімен", re.I), re.compile(r"\bprok(?:ei|ie|i|e)men", re.I)),
+    ("dismissal", re.compile(r"відпуст", re.I), re.compile(r"\bdismissal\b", re.I)),
+    ("hypakoe", re.compile(r"іпако", re.I), re.compile(r"\bhypakoe\b", re.I)),
+    ("polyeleos", re.compile(r"полієле|полі\s*єле", re.I), re.compile(r"\bpolyeleos\b", re.I)),
+    ("vigil", re.compile(r"всенічн", re.I), re.compile(r"\bvigil\b", re.I)),
+    ("fast", re.compile(r"піст|пост[уі]|загальниц|м['’]яс|набіл", re.I), re.compile(r"\bfast|\babstinen|\bmeat\b|\bdairy\b|\bcompact\b", re.I)),
+    ("litiya", re.compile(r"літі[їяю]", re.I), re.compile(r"\blitiya\b|\blitia\b", re.I)),
+    ("censing", re.compile(r"кади|кадін|кадж", re.I), re.compile(r"\bcens", re.I)),
+    ("doors", re.compile(r"царськ\w*\s+врат|свят\w*\s+двер|св\.?\s+двер", re.I), re.compile(r"\bholy\s+doors\b|\broyal\s+doors\b", re.I)),
+]
+
+MON0_EXTRA_CUES: List[Tuple[str, re.Pattern[str], re.Pattern[str]]] = [
+    ("note", re.compile(r"примітк|увага", re.I), re.compile(r"\bnote\b|\bremark\b", re.I)),
+    ("blessed_man", re.compile(r"блажен\s+муж", re.I), re.compile(r"blessed\s+is\s+the\s+man", re.I)),
+    ("lord_called", re.compile(r"господи,\s*взиваю|господи\s+взиваю", re.I), re.compile(r"lord,\s*i\s+have\s+called", re.I)),
+    ("praise_lord", re.compile(r"хвалитн|хвал\w*\s+стихир", re.I), re.compile(r"\bpraises\b", re.I)),
+    ("gospel", re.compile(r"євангел", re.I), re.compile(r"\bgospel\b", re.I)),
+    ("epistle", re.compile(r"апостол", re.I), re.compile(r"\bepistle\b|\bapostle\b", re.I)),
+    ("antiphon", re.compile(r"антифон", re.I), re.compile(r"\bantiphon", re.I)),
+    ("beatitudes", re.compile(r"блаженн", re.I), re.compile(r"\bbeatitudes\b", re.I)),
+    ("trisagion", re.compile(r"трисвят", re.I), re.compile(r"\btrisagion\b", re.I)),
+    ("exapost", re.compile(r"світильн|ексапост", re.I), re.compile(r"\bexapost|\bsvitilen|\blight\s+hymn", re.I)),
+    ("hours", re.compile(r"\bчас[іиау]\b|часів|годин", re.I), re.compile(r"\bhours?\b", re.I)),
+    ("deacon", re.compile(r"диякон", re.I), re.compile(r"\bdeacon\b", re.I)),
+    ("priest", re.compile(r"священик|ієрей", re.I), re.compile(r"\bpriest\b", re.I)),
+    ("glory", re.compile(r"слава\s*[:,–-]|і\s+нині", re.I), re.compile(r"\bglory\b|\bboth\s+now\b", re.I)),
+    ("sessional", re.compile(r"сідальн", re.I), re.compile(r"\bsessional\b", re.I)),
+    ("irmos", re.compile(r"ірмос", re.I), re.compile(r"\birmos\b|\birmoi\b|\bheirm", re.I)),
+    ("magnificat", re.compile(r"чесніш|величає", re.I), re.compile(r"more\s+honorable|magnificat", re.I)),
+    ("gloria_great", re.compile(r"славослов", re.I), re.compile(r"\bdoxology\b", re.I)),
+    ("entrance", re.compile(r"вхід|вход", re.I), re.compile(r"\bentrance\b", re.I)),
+    ("communion", re.compile(r"причасн|причаст", re.I), re.compile(r"\bcommunion\b", re.I)),
+]
+
+MON0_MONTH_UKR: Dict[str, str] = {
+    "вересн": "09", "вересень": "09", "жовтн": "10", "жовтень": "10",
+    "листопад": "11", "грудн": "12", "грудень": "12",
+    "січн": "01", "січень": "01", "лютог": "02", "лютий": "02",
+    "березн": "03", "березень": "03", "квітн": "04", "квітень": "04",
+    "травн": "05", "травень": "05", "червн": "06", "червень": "06",
+    "липн": "07", "липень": "07", "серпн": "08", "серпень": "08",
+}
+MON0_MONTH_ENG: Dict[str, str] = {
+    "september": "09", "october": "10", "november": "11", "december": "12",
+    "january": "01", "february": "02", "march": "03", "april": "04",
+    "may": "05", "june": "06", "july": "07", "august": "08",
+}
+
+
+def score_unit_alignment(ukr: str, eng: str) -> Dict[str, Any]:
+    """Monument-0 v5.1.0 bilingual alignment scorer (exact 24 anchors + numerals + length ratio)."""
+    # Strip markdown TOC link targets and trailing Ukrainian TOC page numbers before numeral comparison
+    eng_clean = re.sub(r"\]\(#[^)]+\)", "]", MON0_FN_REF_RE.sub("", eng))
+    eng_clean = re.sub(r"<a\s+id=[^>]+></a>", "", eng_clean)
+    is_toc_pair = bool(re.search(r"\t\d+\s*$", ukr)) and bool(re.search(r"\]\(#", eng))
+    ukr_num_src = re.sub(r"\t\d+\s*$", "", ukr) if is_toc_pair else ukr
+    eng_num_src = re.sub(r"^\*\s*\[\d+(?:\.\d+)*\s+", "* [", eng_clean) if is_toc_pair else eng_clean
+
+    u_anchors = {name for name, u_re, _ in MON0_BILINGUAL_ANCHORS if u_re.search(ukr)}
+    e_anchors = {name for name, _, e_re in MON0_BILINGUAL_ANCHORS if e_re.search(eng_clean)}
+    u_nums = set(MON0_ARABIC_NUM_RE.findall(ukr_num_src))
+    e_nums = set(MON0_ARABIC_NUM_RE.findall(eng_num_src))
+
+    anchor_overlap = len(u_anchors & e_anchors)
+    anchor_union = len(u_anchors | e_anchors)
+    anchor_jaccard = (anchor_overlap / anchor_union) if anchor_union else None
+
+    num_overlap = len(u_nums & e_nums)
+    num_union = len(u_nums | e_nums)
+    num_jaccard = (num_overlap / num_union) if num_union else None
+
+    len_ratio = len(eng_clean) / max(len(ukr), 1)
+    suspicious = False
+    reasons: List[str] = []
+    if anchor_union >= 2 and anchor_overlap == 0:
+        suspicious = True
+        reasons.append("ZERO_LITURGICAL_ANCHOR_OVERLAP")
+    if num_union >= 2 and num_overlap == 0 and (len(u_nums) >= 1 and len(e_nums) >= 1):
+        suspicious = True
+        reasons.append("ZERO_NUMERAL_OVERLAP")
+    if len(ukr) >= 40 and not eng.lstrip().startswith("|") and (len_ratio < 0.25 or len_ratio > 4.5):
+        suspicious = True
+        reasons.append(f"EXTREME_LEN_RATIO_{len_ratio:.2f}")
+
+    return {
+        "suspicious": suspicious,
+        "reasons": reasons,
+        "anchor_jaccard": round(anchor_jaccard, 3) if anchor_jaccard is not None else None,
+        "num_jaccard": round(num_jaccard, 3) if num_jaccard is not None else None,
+        "len_ratio": round(len_ratio, 3),
+    }
+
+
+def compute_mon0_alignment_quality_summary(units: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """Computes v5.1.0 Monument-0 alignment telemetry including S4_ADJACENT_SHIFT_PROOF runs >= 3."""
+    body_cohorts = {1, 11, 21, 31, 41, 51, 61}
+    method_counts: Dict[str, int] = {}
+    body_units = 0
+    body_unaligned = 0
+    editorial_glossary = 0
+    apparatus_standalone = 0
+    paired_checked = 0
+    paired_suspicious = 0
+    paired_feats: List[Tuple[Set[str], Set[str], Set[str], Set[str], float]] = []
+
+    def _ov(sa: Set[str], ea: Set[str], sn: Set[str], en: Set[str]) -> float:
+        a_u = len(sa | ea)
+        n_u = len(sn | en)
+        a_s = (len(sa & ea) / a_u) if a_u else 0.0
+        n_s = (len(sn & en) / n_u) if n_u else 0.0
+        if a_u and n_u:
+            return 0.7 * a_s + 0.3 * n_s
+        return a_s if a_u else n_s
+
+    for u in units:
+        am = str(u.get("alignment_method") or "UNKNOWN")
+        method_counts[am] = method_counts.get(am, 0) + 1
+        coh = u.get("cohort")
+        if coh in body_cohorts:
+            body_units += 1
+            if am == "UNALIGNED":
+                body_unaligned += 1
+        if am == "EDITORIAL_GLOSSARY":
+            editorial_glossary += 1
+        elif am == "APPARATUS_STANDALONE":
+            apparatus_standalone += 1
+
+        ukr = str(u.get("verbatim_source_text") or "").strip()
+        eng = str(u.get("english_text") or "").strip()
+        if ukr and eng and MON0_CYR_RE.search(ukr) and am not in ("UNALIGNED", "EDITORIAL_GLOSSARY", "APPARATUS_STANDALONE"):
+            paired_checked += 1
+            sc = score_unit_alignment(ukr, eng)
+            if sc["suspicious"]:
+                paired_suspicious += 1
+            eng_c = re.sub(r"\]\(#[^)]+\)", "]", MON0_FN_REF_RE.sub("", eng))
+            is_toc = bool(re.search(r"\t\d+\s*$", ukr)) and bool(re.search(r"\]\(#", eng))
+            u_n_s = re.sub(r"\t\d+\s*$", "", ukr) if is_toc else ukr
+            e_n_s = re.sub(r"^\*\s*\[\d+(?:\.\d+)*\s+", "* [", eng_c) if is_toc else eng_c
+            ua = {nm for nm, ur, _ in MON0_BILINGUAL_ANCHORS if ur.search(ukr)}
+            ea = {nm for nm, _, er in MON0_BILINGUAL_ANCHORS if er.search(eng_c)}
+            un = set(MON0_ARABIC_NUM_RE.findall(u_n_s))
+            en = set(MON0_ARABIC_NUM_RE.findall(e_n_s))
+            paired_feats.append((ua, ea, un, en, _ov(ua, ea, un, en)))
+
+    n_p = len(paired_feats)
+    best_shifts = [0] * n_p
+    s4_units = 0
+    for i in range(n_p):
+        ua, _, un, _, base = paired_feats[i]
+        best_k = 0
+        best_gain = 0.0
+        for k in (-3, -2, -1, 1, 2, 3):
+            j = i + k
+            if 0 <= j < n_p:
+                _, ea, _, en, _ = paired_feats[j]
+                cand = _ov(ua, ea, un, en)
+                gain = cand - base
+                if gain > best_gain and cand >= 0.35 and gain >= 0.25:
+                    best_gain = gain
+                    best_k = k
+        if best_k != 0:
+            best_shifts[i] = best_k
+            s4_units += 1
+
+    s4_runs_ge3 = 0
+    idx = 0
+    while idx < n_p:
+        k = best_shifts[idx]
+        if k == 0:
+            idx += 1
+            continue
+        end = idx + 1
+        while end < n_p and best_shifts[end] == k:
+            end += 1
+        if end - idx >= 3:
+            s4_runs_ge3 += 1
+        idx = end
+
+    return {
+        "total_units": len(units),
+        "body_units": body_units,
+        "body_unaligned_count": body_unaligned,
+        "body_unaligned_pct": round(100.0 * body_unaligned / max(1, body_units), 3),
+        "editorial_glossary_count": editorial_glossary,
+        "apparatus_standalone_count": apparatus_standalone,
+        "paired_cyrillic_checked": paired_checked,
+        "paired_suspicious_misaligned_count": paired_suspicious,
+        "paired_suspicious_misaligned_pct": round(100.0 * paired_suspicious / max(1, paired_checked), 3),
+        "s4_adjacent_shift_units": s4_units,
+        "s4_contiguous_runs_ge3": s4_runs_ge3,
+        "alignment_method_counts": dict(sorted(method_counts.items())),
+    }
+
+
+def _mon0_extract_features(text: str, is_ukr: bool) -> Dict[str, Any]:
+    clean = re.sub(r"\]\(#[^)]+\)", "]", MON0_FN_REF_RE.sub("", text))
+    clean = re.sub(r"<a\s+id=[^>]+></a>", "", clean).strip()
+    anchors = {nm for nm, ur, er in MON0_BILINGUAL_ANCHORS if (ur if is_ukr else er).search(clean)}
+    cues = {nm for nm, ur, er in MON0_EXTRA_CUES if (ur if is_ukr else er).search(clean)}
+    num_src = re.sub(r"\t\d+\s*$", "", clean) if is_ukr else re.sub(r"^\*\s*\[\d+(?:\.\d+)*\s+", "* [", clean)
+    nums = set(MON0_ARABIC_NUM_RE.findall(num_src))
+    m_lead = re.match(r"^(?:[\*>\s]*)(?:§)?(\d{1,3})\.(?:\s|\*|$)", clean)
+    lead_num = int(m_lead.group(1)) if m_lead else None
+    is_tbl = clean.startswith("|")
+    is_hdr_like = (len(clean) < 95 and not re.search(r"[\.!?]$", clean)) or clean.isupper()
+    is_bold_office_hdr = (not is_ukr) and clean.startswith("**") and clean.endswith("**") and len(clean) < 60
+    return {
+        "anchors": anchors,
+        "cues": cues,
+        "nums": nums,
+        "lead_num": lead_num,
+        "len": len(clean),
+        "is_tbl": is_tbl,
+        "is_hdr_like": is_hdr_like,
+        "is_bold_office_hdr": is_bold_office_hdr,
+    }
+
+
+def _extract_mon0_section_anchor(
+    text: str,
+    part_leaf: int,
+    is_ukr: bool,
+    preceding_headers: str = "",
+) -> Optional[str]:
+    """Extracts hard cross-lingual structural barrier keys for Monument 0 leaves (1,11,21,31,41,51,61)."""
+    comb = (preceding_headers + "\n" + text).strip() if preceding_headers else text.strip()
+    t = text.strip()
+    low = t.lower()
+    comb_low = comb.lower()
+
+    if part_leaf == 61:
+        if is_ukr:
+            m = re.match(r"^(\d{1,3})\.\s+", t)
+            if m and 1 <= int(m.group(1)) <= 261:
+                return f"ORDO_PARA:{int(m.group(1))}"
+        else:
+            m = re.match(r"^\*\*§(\d{1,3})\.\*\*", t)
+            if m and 1 <= int(m.group(1)) <= 261:
+                return f"ORDO_PARA:{int(m.group(1))}"
+        return None
+
+    if part_leaf == 1:
+        if is_ukr:
+            if re.match(r"^ВІД\s+ВИДАВНИЦТВА", t, re.I):
+                return "SEC:PUBLISHER"
+            if re.match(r"^ЧАСТИНА\s+[ІI]\b", t):
+                return "TOC:PART1"
+            if re.match(r"^ЧАСТИНА\s+(?:ІІ|II)\b", t):
+                return "TOC:PART2"
+            if re.match(r"^ЧАСТИНА\s+(?:ІІІ|III)\b", t):
+                return "TOC:PART3"
+            if re.match(r"^ЧАСТИНА\s+(?:ІV|IV)\b", t):
+                return "TOC:PART4"
+            if re.match(r"^ЧАСТИНА\s+V\b", t):
+                return "TOC:PART5"
+            if re.match(r"^ДОДАТОК\b", t):
+                return "TOC:APPENDIX"
+            if re.match(r"^ТИПИК$", t):
+                return "TITLE:TYPIKON"
+        else:
+            if "6.2 from the publisher" in preceding_headers.lower():
+                return "SEC:PUBLISHER"
+            if t.startswith("* **PART I:"):
+                return "TOC:PART1"
+            if t.startswith("* **PART II:"):
+                return "TOC:PART2"
+            if t.startswith("* **PART III:"):
+                return "TOC:PART3"
+            if t.startswith("* **PART IV:"):
+                return "TOC:PART4"
+            if t.startswith("* **PART V:"):
+                return "TOC:PART5"
+            if t.startswith("* **APPENDIX"):
+                return "TOC:APPENDIX"
+            if t.startswith("TYPIKON"):
+                return "TITLE:TYPIKON"
+        return None
+
+    if part_leaf == 11:
+        if is_ukr:
+            if "складові частини" in low and len(t) < 80:
+                return "SEC:1.1"
+            if re.match(r"^вечірня\b", low) and len(t) < 40:
+                return "SEC:1.2"
+            if re.match(r"^повечір", low) and len(t) < 40:
+                return "SEC:1.3"
+            if re.match(r"^північна\b", low) and len(t) < 40:
+                return "SEC:1.4"
+            if re.match(r"^утреня\b", low) and len(t) < 40:
+                return "SEC:1.5"
+            if re.match(r"^часи\b", low) and len(t) < 40:
+                return "SEC:1.6"
+            if "божественна літургія" in low and len(t) < 60:
+                return "SEC:1.7"
+        else:
+            for k, pat in (
+                ("SEC:1.1", r"##\s+1\.1\b"),
+                ("SEC:1.2", r"##\s+1\.2\b"),
+                ("SEC:1.3", r"##\s+1\.3\b"),
+                ("SEC:1.4", r"##\s+1\.4\b"),
+                ("SEC:1.5", r"##\s+1\.5\b"),
+                ("SEC:1.6", r"##\s+1\.6\b"),
+                ("SEC:1.7", r"##\s+1\.7\b"),
+            ):
+                if re.search(pat, preceding_headers):
+                    return k
+        return None
+
+    if part_leaf == 21:
+        if is_ukr:
+            p2_pats = (
+                ("SEC:2.1", r"^святий\s+безполієлейний\s+[ув]\s+неділю"),
+                ("SEC:2.2", r"^святий\s+безполієлейний\s+[ув]\s+дні\s+седмич"),
+                ("SEC:2.3", r"^святий\s+безполієлейний\s+[ув]\s+суботу"),
+                ("SEC:2.4", r"^святий\s+полі\s*єлейний\s+[ув]\s+неділю"),
+                ("SEC:2.5", r"^святий\s+полі\s*єлейний\s+[ув]\s+дні\s+седмич"),
+                ("SEC:2.6", r"^святий\s+зі\s+всенічним\s+[ув]\s+неділю"),
+                ("SEC:2.7", r"^святий\s+зі\s+всенічним\s+[ув]\s+дні\s+седмич"),
+                ("SEC:2.8", r"передсвяття\s+зі\s+святим\s+безполієлейн\w*\s+[ув]\s+неділю"),
+                ("SEC:2.9", r"передсвяття\s+зі\s+святим\s+безполієлейн\w*\s+[ув]\s+дні"),
+                ("SEC:2.10", r"^свято\s+господн"),
+                ("SEC:2.11", r"^свято\s+богородичне\s+[ув]\s+неділю"),
+                ("SEC:2.12", r"^свято\s+богородичне\s+[ув]\s+дні\s+седмич"),
+                ("SEC:2.13", r"^посвяття\s+зі\s+святим\s+безполієлейн\w*\s+[ув]\s+неділю"),
+                ("SEC:2.14", r"^посвяття\s+зі\s+святим\s+безполієлейн\w*\s+[ув]\s+дні"),
+                ("SEC:2.15", r"^посвяття\s+зі\s+святим\s+полі\s*єлейн\w*\s+[ув]\s+неділю"),
+                ("SEC:2.16", r"^посвяття\s+зі\s+святим\s+полі\s*єлейн\w*\s+[ув]\s+дні"),
+                ("SEC:2.17", r"^посвяття\s+зі\s+святим\s+зі\s+всенічним\s+[ув]\s+неділю"),
+                ("SEC:2.18", r"^посвяття\s+зі\s+святим\s+зі\s+всенічним\s+[ув]\s+дні"),
+                ("SEC:2.19", r"^віддання\s+свята\s+[ув]\s+неділю"),
+                ("SEC:2.20", r"^віддання\s+свята\s+[ув]\s+дні\s+седмич"),
+            )
+            if len(t) < 120 and t.isupper():
+                for key, pat in p2_pats:
+                    if re.search(pat, low):
+                        return key
+        else:
+            m = re.search(r"##\s+2\.(\d{1,2})\b", preceding_headers)
+            if m:
+                return f"SEC:2.{int(m.group(1))}"
+        return None
+
+    if part_leaf == 31:
+        if is_ukr:
+            if len(t) < 25 and low in MON0_MONTH_UKR:
+                return f"MONTH:{MON0_MONTH_UKR[low]}"
+            m_d = re.match(
+                r"^(\d{1,2})\s+(вересн\w*|жовтн\w*|листопад\w*|грудн\w*|січн\w*|лютог\w*|березн\w*|квітн\w*|травн\w*|червн\w*|липн\w*|серпн\w*)",
+                low,
+            )
+            if m_d and len(t) < 130:
+                day = int(m_d.group(1))
+                mon_tok = m_d.group(2)
+                for mk, mv in MON0_MONTH_UKR.items():
+                    if mon_tok.startswith(mk):
+                        if "в дні седмич" in low or "у дні седмич" in low or "будн" in low:
+                            return f"DAY:{mv}:{day:02d}:WKDAY"
+                        if "в неділю" in low or "у неділю" in low:
+                            return f"DAY:{mv}:{day:02d}:SUN"
+                        if "в суботу" in low or "у суботу" in low:
+                            return f"DAY:{mv}:{day:02d}:SAT"
+                        return f"DAY:{mv}:{day:02d}"
+        else:
+            m_mh = re.search(
+                r"##\s+3\.\d+\s+(September|October|November|December|January|February|March|April|May|June|July|August)\b",
+                preceding_headers,
+                re.I,
+            )
+            if m_mh:
+                return f"MONTH:{MON0_MONTH_ENG[m_mh.group(1).lower()]}"
+            m_ed = re.search(
+                r"(?:\*\*3\.\d+\.\d+\s+|^\*\*Rubric:\s*|^###\s+)(?:On\s+)?(\d{1,2})\s+(September|October|November|December|January|February|March|April|May|June|July|August)\b",
+                comb,
+                re.I,
+            )
+            if m_ed:
+                day = int(m_ed.group(1))
+                mv = MON0_MONTH_ENG[m_ed.group(2).lower()]
+                if "weekday" in comb_low:
+                    return f"DAY:{mv}:{day:02d}:WKDAY"
+                if "sunday" in comb_low:
+                    return f"DAY:{mv}:{day:02d}:SUN"
+                if "saturday" in comb_low:
+                    return f"DAY:{mv}:{day:02d}:SAT"
+                return f"DAY:{mv}:{day:02d}"
+        return None
+
+    if part_leaf == 41:
+        tri_map = (
+            ("TRI:PUBLICAN", r"неділя\s+митаря\s+і\s+фарисея", r"sunday\s+of\s+the\s+publican\s+and\s+pharisee"),
+            ("TRI:PRODIGAL", r"неділя\s+блудного\s+сина", r"sunday\s+of\s+the\s+prodigal\s+son"),
+            ("TRI:MEATFARE_SAT", r"м['’]ясопусна\s+субота|субота\s+м['’]ясопусна", r"meatfare\s+saturday"),
+            ("TRI:MEATFARE_SUN", r"неділя\s+м['’]ясопусна", r"meatfare\s+sunday"),
+            ("TRI:CHEESEFARE_SUN", r"неділя\s+сиропусна", r"cheesefare\s+sunday"),
+            ("TRI:LENT_W1_MON", r"понеділок\s+першого\s+тижня|в\s+понеділок\s+1", r"monday\s+of\s+the\s+first\s+week"),
+            ("TRI:LENT_SUN1", r"перша\s+неділя\s+посту|неділя\s+православ", r"first\s+sunday\s+of\s+lent|sunday\s+of\s+orthodoxy"),
+            ("TRI:LENT_SUN2", r"друга\s+неділя\s+посту", r"second\s+sunday\s+of\s+lent"),
+            ("TRI:LENT_SUN3", r"третя\s+неділя\s+посту|хрестопоклонна", r"third\s+sunday\s+of\s+lent|veneration\s+of\s+the\s+cross"),
+            ("TRI:LENT_SUN4", r"четверта\s+неділя\s+посту", r"fourth\s+sunday\s+of\s+lent"),
+            ("TRI:LENT_SUN5", r"п['’]ята\s+неділя\s+посту", r"fifth\s+sunday\s+of\s+lent"),
+            ("TRI:LAZARUS", r"лазарева\s+субота|субота\s+лазаря", r"lazarus\s+saturday"),
+            ("TRI:PALM", r"квітна\s+неділя|вербна\s+неділя|вхід\s+господній", r"palm\s+sunday"),
+            ("TRI:GREAT_MON", r"великий\s+понеділок", r"great\s+(?:and\s+holy\s+)?monday"),
+            ("TRI:GREAT_TUE", r"великий\s+вівторок", r"great\s+(?:and\s+holy\s+)?tuesday"),
+            ("TRI:GREAT_WED", r"велика\s+середа", r"great\s+(?:and\s+holy\s+)?wednesday"),
+            ("TRI:GREAT_THU", r"великий\s+четвер", r"great\s+(?:and\s+holy\s+)?thursday"),
+            ("TRI:GREAT_FRI", r"велика\s+п['’]ятниця", r"great\s+(?:and\s+holy\s+)?friday"),
+            ("TRI:GREAT_SAT", r"велика\s+субота", r"great\s+(?:and\s+holy\s+)?saturday"),
+            ("TRI:PASCHA", r"неділя\s+пасхи|світле\s+воскресіння|великдень", r"sunday\s+of\s+pascha|pascha|resurrection\s+of\s+christ"),
+            ("TRI:THOMAS", r"томіна\s+неділя|антипасха|неділя\s+томи", r"thomas\s+sunday|antipascha"),
+            ("TRI:MYRRH", r"неділя\s+мироносиць", r"myrrh[-\s]?bearing"),
+            ("TRI:PARALYTIC", r"неділя\s+розслабленого", r"sunday\s+of\s+the\s+paralytic"),
+            ("TRI:MIDPENT", r"переполовення", r"mid[-\s]?pentecost"),
+            ("TRI:SAMARITAN", r"неділя\s+самарянки", r"samaritan\s+woman"),
+            ("TRI:BLIND", r"неділя\s+сліпородженого|неділя\s+сліпого", r"blind\s+man"),
+            ("TRI:ASCENSION", r"вознесіння\s+господнє", r"ascension\s+of\s+our\s+lord|feast\s+of\s+the\s+ascension"),
+            ("TRI:FATHERS", r"неділя\s+святих\s+отців", r"holy\s+fathers\s+of\s+the\s+first"),
+            ("TRI:PENTECOST", r"неділя\s+п['’]ятидесятниці|зіслання\s+святого\s+духа", r"sunday\s+of\s+pentecost|descent\s+of\s+the\s+holy\s+spirit"),
+            ("TRI:ALL_SAINTS", r"неділя\s+всіх\s+святих", r"sunday\s+of\s+all\s+saints"),
+        )
+        if is_ukr:
+            if len(t) < 110 and (t.isupper() or re.match(r"^(?:НЕДІЛЯ|СУБОТА|ВЕЛИК|П['’]ЯТ|ЧЕТВЕР|СЕРЕДА|ВІВТОРОК|ПОНЕДІЛОК)", t)):
+                for key, upat, _ in tri_map:
+                    if re.search(upat, low):
+                        return key
+        else:
+            if t.startswith("**4.") or preceding_headers:
+                for key, _, epat in tri_map:
+                    if re.search(epat, comb_low):
+                        return key
+        return None
+
+    if part_leaf == 51:
+        if is_ukr:
+            if re.match(r"^розділ\s+[іi]\b", low):
+                return "SEC:5.1"
+            if re.match(r"^розділ\s+(?:іі|ii)\b", low):
+                return "SEC:5.2"
+            if "катавасії сезонні" in low or "катавасії на весь рік" in low:
+                return "SEC:KATAVASIAS"
+            if "литія на воздвиж" in low or "ектенія на воздвиж" in low:
+                return "SEC:EXALT_LITANY"
+            if "устав богослужінь на весь рік" in low:
+                return "SEC:5.3"
+            if len(t) < 20 and low in MON0_MONTH_UKR:
+                return f"MONTH5:{MON0_MONTH_UKR[low]}"
+            if "устав рухомих" in low or "рухомих служб" in low:
+                return "SEC:5.4"
+            if "пасхальна різниця" in low or "римська і грецька" in low:
+                return "TBL:DISCREPANCY"
+            if "вічна таблиця" in low:
+                return "TBL:PERPETUAL_1"
+            if "пояснення таблиці" in low:
+                return "SEC:EXPLANATION"
+            if "про царські врата" in low or "устави про царські" in low:
+                return "SEC:5.5"
+        else:
+            if "## 5.1" in preceding_headers:
+                return "SEC:5.1"
+            if "## 5.2" in preceding_headers:
+                return "SEC:5.2"
+            if "katavasias of the season" in preceding_headers.lower():
+                return "SEC:KATAVASIAS"
+            if "litany on the exaltation" in preceding_headers.lower():
+                return "SEC:EXALT_LITANY"
+            if "## 5.3" in preceding_headers:
+                return "SEC:5.3"
+            m_m5 = re.search(
+                r"\*\*5\.3\.\d+\s+(September|October|November|December|January|February|March|April|May|June|July|August)\b",
+                t,
+                re.I,
+            )
+            if m_m5:
+                return f"MONTH5:{MON0_MONTH_ENG[m_m5.group(1).lower()]}"
+            if "## 5.4" in preceding_headers:
+                return "SEC:5.4"
+            if "paschal roman and greek discrepancies" in preceding_headers.lower():
+                return "TBL:DISCREPANCY"
+            if "iii. perpetual table" in preceding_headers.lower():
+                return "TBL:PERPETUAL_1"
+            if "explanation of the table" in preceding_headers.lower():
+                return "SEC:EXPLANATION"
+            if "## 5.5" in preceding_headers:
+                return "SEC:5.5"
+        return None
+
+    return None
+
+
+def _mon0_merge_slav_blocks(
+    s_blocks: List[Dict[str, Any]],
+    method: str,
+    anchor_key: Optional[str],
+) -> Dict[str, Any]:
+    first = s_blocks[0]
+    last = s_blocks[-1]
+    text = "\n".join(b["text"] for b in s_blocks).strip()
+    prov = dict(first.get("provenance") or {})
+    prov["end_line"] = (last.get("provenance") or {}).get("end_line", prov.get("end_line"))
+    prov["verbatim_source"] = text[:1200]
+    return {
+        "leaf": first["leaf"],
+        "text": text,
+        "is_header": False,
+        "provenance": prov,
+        "alignment_method": method,
+        "alignment_anchor_key": anchor_key,
+    }
+
+
+def _mon0_pair_bilingual_score(sf: Dict[str, Any], ef: Dict[str, Any]) -> float:
+    s_len = max(1, sf["len"])
+    e_len = max(1, ef["len"])
+    ratio = e_len / s_len
+
+    a_ov = len(sf["anchors"] & ef["anchors"])
+    a_un = len(sf["anchors"] | ef["anchors"])
+    c_ov = len(sf["cues"] & ef["cues"])
+    n_ov = len(sf["nums"] & ef["nums"])
+    n_un = len(sf["nums"] | ef["nums"])
+
+    score = 12.0
+    if a_ov > 0:
+        score += 34.0 * a_ov
+    elif a_un >= 2:
+        score -= 36.0
+
+    if c_ov > 0:
+        score += 18.0 * c_ov
+
+    if n_ov > 0:
+        score += 24.0 * min(n_ov, 4)
+    elif n_un >= 2 and sf["nums"] and ef["nums"]:
+        score -= 22.0
+
+    if sf["lead_num"] is not None and ef["lead_num"] is not None:
+        if sf["lead_num"] == ef["lead_num"]:
+            score += 48.0
+        else:
+            score -= 20.0
+
+    if ef["is_tbl"]:
+        score += 18.0 if (s_len >= 60 or "\t" in str(sf.get("raw_text", ""))) else 4.0
+    elif 0.55 <= ratio <= 2.2:
+        score += 22.0
+    elif 0.35 <= ratio <= 3.2:
+        score += 8.0
+    elif s_len >= 40 and (ratio < 0.25 or ratio > 4.5):
+        score -= 45.0
+    else:
+        score -= 10.0
+
+    return score
+
+
+def _mon0_align_bucket(
+    s_sub: List[Dict[str, Any]],
+    e_sub: List[Dict[str, Any]],
+    anchor_key: Optional[str],
+) -> List[Dict[str, Any]]:
+    n_s = len(s_sub)
+    n_e = len(e_sub)
+    if n_e == 0:
+        return []
+    if n_s == 0:
+        return []
+
+    if n_e == 1:
+        meth = "SECTION_ANCHORED_TABLE" if e_sub[0]["text"].lstrip().startswith("|") else "SECTION_ANCHORED_NW"
+        return [_mon0_merge_slav_blocks(s_sub, meth, anchor_key)]
+
+    has_tbl = any(b["text"].lstrip().startswith("|") for b in e_sub)
+    if has_tbl and n_s > n_e * 2 + 25:
+        collapsed_s: List[Dict[str, Any]] = []
+        buf: List[Dict[str, Any]] = []
+        for sb in s_sub:
+            txt_s = sb["text"]
+            is_tbl_ln = ("\t" in txt_s) or (
+                len(txt_s) <= 18 and not re.match(r"^(?:Розділ|ЧАСТИНА|Примітка)", txt_s, re.I)
+            )
+            if is_tbl_ln:
+                buf.append(sb)
+            else:
+                if len(buf) >= 4:
+                    collapsed_s.append(_mon0_merge_slav_blocks(buf, "SECTION_ANCHORED_TABLE", anchor_key))
+                else:
+                    collapsed_s.extend(buf)
+                buf = []
+                collapsed_s.append(sb)
+        if len(buf) >= 4:
+            collapsed_s.append(_mon0_merge_slav_blocks(buf, "SECTION_ANCHORED_TABLE", anchor_key))
+        else:
+            collapsed_s.extend(buf)
+        s_sub = collapsed_s
+        n_s = len(s_sub)
+
+    s_feats = [_mon0_extract_features(b["text"], True) for b in s_sub]
+    e_feats = [_mon0_extract_features(b["text"], False) for b in e_sub]
+
+    band = max(45, abs(n_s - n_e) + 30) if (n_s * n_e > 90000) else max(n_s, n_e) + 5
+    neg_inf = -1e15
+    dp: List[Dict[int, float]] = [{} for _ in range(n_s + 1)]
+    back: List[Dict[int, Tuple[int, int]]] = [{} for _ in range(n_s + 1)]
+    dp[0][0] = 0.0
+
+    def _comb_feat(f1: Dict[str, Any], f2: Dict[str, Any]) -> Dict[str, Any]:
+        return {
+            "anchors": f1["anchors"] | f2["anchors"],
+            "cues": f1["cues"] | f2["cues"],
+            "nums": f1["nums"] | f2["nums"],
+            "lead_num": f1["lead_num"] if f1["lead_num"] is not None else f2["lead_num"],
+            "len": f1["len"] + f2["len"] + 1,
+            "is_tbl": f1["is_tbl"] or f2["is_tbl"],
+            "is_hdr_like": False,
+            "is_bold_office_hdr": False,
+        }
+
+    for i in range(n_s + 1):
+        row = dp[i]
+        if not row:
+            continue
+        expected_j = int(i * n_e / max(1, n_s))
+        for j, cur in list(row.items()):
+            if abs(j - expected_j) > band:
+                continue
+            if i < n_s:
+                skip_cost = -3.0 if s_feats[i]["is_hdr_like"] else -14.0
+                nv = cur + skip_cost
+                if nv > dp[i + 1].get(j, neg_inf):
+                    dp[i + 1][j] = nv
+                    back[i + 1][j] = (i, j)
+            if j < n_e:
+                nv = cur - 38.0
+                if nv > dp[i].get(j + 1, neg_inf):
+                    dp[i][j + 1] = nv
+                    back[i][j + 1] = (i, j)
+            if i < n_s and j < n_e:
+                sc = _mon0_pair_bilingual_score(s_feats[i], e_feats[j])
+                nv = cur + sc
+                if nv > dp[i + 1].get(j + 1, neg_inf):
+                    dp[i + 1][j + 1] = nv
+                    back[i + 1][j + 1] = (i, j)
+            if i + 2 <= n_s and j < n_e:
+                cf2 = _comb_feat(s_feats[i], s_feats[i + 1])
+                sc = _mon0_pair_bilingual_score(cf2, e_feats[j]) - 4.0
+                nv = cur + sc
+                if nv > dp[i + 2].get(j + 1, neg_inf):
+                    dp[i + 2][j + 1] = nv
+                    back[i + 2][j + 1] = (i, j)
+            if i + 3 <= n_s and j < n_e:
+                cf3 = _comb_feat(_comb_feat(s_feats[i], s_feats[i + 1]), s_feats[i + 2])
+                sc = _mon0_pair_bilingual_score(cf3, e_feats[j]) - 10.0
+                nv = cur + sc
+                if nv > dp[i + 3].get(j + 1, neg_inf):
+                    dp[i + 3][j + 1] = nv
+                    back[i + 3][j + 1] = (i, j)
+            if i < n_s and j + 2 <= n_e:
+                ce2 = _comb_feat(e_feats[j], e_feats[j + 1])
+                is_bullet_exp = e_sub[j + 1]["text"].lstrip().startswith("* ")
+                hdr_bonus = (
+                    18.0
+                    if (e_feats[j]["is_bold_office_hdr"] and bool(s_feats[i]["anchors"] & e_feats[j]["anchors"]))
+                    else (14.0 if is_bullet_exp else -8.0)
+                )
+                sc = _mon0_pair_bilingual_score(s_feats[i], ce2) + hdr_bonus
+                nv = cur + sc
+                if nv > dp[i + 1].get(j + 2, neg_inf):
+                    dp[i + 1][j + 2] = nv
+                    back[i + 1][j + 2] = (i, j)
+            # Allow 1:K (K=3..6) expansion when English splits a single Ukrainian rubric into bulleted sub-items (* ...)
+            if i < n_s and j + 3 <= n_e and e_sub[j + 1]["text"].lstrip().startswith("* "):
+                ce_k = _comb_feat(e_feats[j], e_feats[j + 1])
+                for k_span in range(3, min(7, n_e - j + 1)):
+                    if not e_sub[j + k_span - 1]["text"].lstrip().startswith("* "):
+                        break
+                    ce_k = _comb_feat(ce_k, e_feats[j + k_span - 1])
+                    sc = _mon0_pair_bilingual_score(s_feats[i], ce_k) + 12.0
+                    nv = cur + sc
+                    if nv > dp[i + 1].get(j + k_span, neg_inf):
+                        dp[i + 1][j + k_span] = nv
+                        back[i + 1][j + k_span] = (i, j)
+
+    if n_e not in dp[n_s]:
+        best_j = max(dp[n_s].items(), key=lambda kv: kv[1])[0] if dp[n_s] else 0
+        ci, cj = n_s, best_j
+    else:
+        ci, cj = n_s, n_e
+
+    res: List[Optional[Dict[str, Any]]] = [None] * n_e
+    while ci > 0 or cj > 0:
+        if cj not in back[ci]:
+            break
+        pi, pj = back[ci][cj]
+        di, dj = ci - pi, cj - pj
+        if di > 0 and dj == 1:
+            meth = "SECTION_ANCHORED_TABLE" if e_sub[pj]["text"].lstrip().startswith("|") else "SECTION_ANCHORED_NW"
+            res[pj] = _mon0_merge_slav_blocks(s_sub[pi:ci], meth, anchor_key)
+        elif di == 1 and dj >= 2:
+            # Split single Ukrainian line with prefix header if English split header + body
+            s_blk_raw = s_sub[pi]
+            s_txt_raw = s_blk_raw["text"]
+            m_colon = re.match(r"^([А-ЯІЇЄҐ\s’'()-]{4,45}:)\s+(.+)$", s_txt_raw)
+            if dj == 2 and e_feats[pj]["is_bold_office_hdr"] and m_colon:
+                b0 = _mon0_merge_slav_blocks([s_blk_raw], "SECTION_ANCHORED_NW", anchor_key)
+                b0["text"] = m_colon.group(1).strip()
+                b1 = _mon0_merge_slav_blocks([s_blk_raw], "SECTION_ANCHORED_NW", anchor_key)
+                b1["text"] = m_colon.group(2).strip()
+                res[pj] = b0
+                res[pj + 1] = b1
+            else:
+                for off in range(dj):
+                    res[pj + off] = _mon0_merge_slav_blocks(s_sub[pi:ci], "SECTION_ANCHORED_NW", anchor_key)
+        ci, cj = pi, pj
+
+    for j in range(n_e):
+        if res[j] is None:
+            exp_i = min(n_s - 1, max(0, int(j * n_s / max(1, n_e))))
+            lo = max(0, exp_i - 4)
+            hi = min(n_s, exp_i + 5)
+            best_i = max(range(lo, hi), key=lambda k: _mon0_pair_bilingual_score(s_feats[k], e_feats[j]))
+            res[j] = _mon0_merge_slav_blocks([s_sub[best_i]], "SECTION_ANCHORED_NW", anchor_key)
+    return [b for b in res if b is not None]
+
+
+def align_mon0_section_anchored(
+    s_leaf_list: List[Dict[str, Any]],
+    e_leaf_list: List[Dict[str, Any]],
+    part_leaf: int,
+) -> List[Optional[Dict[str, Any]]]:
+    """Monument-0 v5.1.0 section-barrier LCS + bilingual DP aligner (0% UNALIGNED on body leaves)."""
+    if not e_leaf_list:
+        return []
+    if not s_leaf_list:
+        return [None] * len(e_leaf_list)
+
+    s_anc: List[Tuple[int, str]] = []
+    for i, sb in enumerate(s_leaf_list):
+        ak = _extract_mon0_section_anchor(sb["text"], part_leaf, True)
+        if ak:
+            s_anc.append((i, ak))
+
+    e_anc: List[Tuple[int, str]] = []
+    for j, eb in enumerate(e_leaf_list):
+        ak = _extract_mon0_section_anchor(eb["text"], part_leaf, False, eb.get("mon0_preceding_headers", ""))
+        if ak:
+            e_anc.append((j, ak))
+
+    m, n = len(s_anc), len(e_anc)
+    lcs = [[0] * (n + 1) for _ in range(m + 1)]
+    for i in range(m - 1, -1, -1):
+        sk = s_anc[i][1]
+        for j in range(n - 1, -1, -1):
+            if sk == e_anc[j][1]:
+                lcs[i][j] = 1 + lcs[i + 1][j + 1]
+            else:
+                lcs[i][j] = max(lcs[i + 1][j], lcs[i][j + 1])
+
+    barriers: List[Tuple[int, int, str]] = []
+    i = j = 0
+    while i < m and j < n:
+        if s_anc[i][1] == e_anc[j][1]:
+            barriers.append((s_anc[i][0], e_anc[j][0], s_anc[i][1]))
+            i += 1
+            j += 1
+        elif lcs[i + 1][j] >= lcs[i][j + 1]:
+            i += 1
+        else:
+            j += 1
+
+    out: List[Optional[Dict[str, Any]]] = [None] * len(e_leaf_list)
+    pts = [(0, 0, f"LEAF_{part_leaf}_START")] + barriers + [(len(s_leaf_list), len(e_leaf_list), f"LEAF_{part_leaf}_END")]
+    for b_idx in range(len(pts) - 1):
+        s0, e0, ak = pts[b_idx]
+        s1, e1, _ = pts[b_idx + 1]
+        if e1 <= e0:
+            continue
+        s_slice = s_leaf_list[s0:s1]
+        if not s_slice:
+            ref_i = min(len(s_leaf_list) - 1, max(0, s0))
+            s_slice = [s_leaf_list[ref_i]]
+        aligned_b = _mon0_align_bucket(s_slice, e_leaf_list[e0:e1], ak)
+        for k, sb in enumerate(aligned_b):
+            out[e0 + k] = sb
+    return out
+
+
+def _build_mon0_unit_id_migration_map(
+    ws_dir: Path,
+    new_units: List[Dict[str, Any]],
+) -> Dict[str, Any]:
+    """
+    Maps legacy v5.0.0 archive physical_unit_ids and all Typikon Coded 02l_monument_ceremonial_index.json
+    TYP.2010_LVIV_TYPIKON.* IDs to new v5.1.0 physical_unit_ids, attaching legacy_v45_unit_ids to new units.
+    """
+    def _toks(txt: str) -> Set[str]:
+        return {w for w in re.findall(r"[a-z0-9]{3,}", txt.lower()) if w not in ("the", "and", "for", "with", "that", "from", "this", "are")}
+
+    new_by_cohort: Dict[int, List[Tuple[str, Set[str], str]]] = {}
+    new_by_id: Dict[str, Dict[str, Any]] = {}
+    new_fn_by_num: Dict[int, str] = {}
+    for u in new_units:
+        pid = str(u.get("physical_unit_id") or "")
+        new_by_id[pid] = u
+        coh = int(u.get("cohort", 0) or 0)
+        eng = str(u.get("english_text") or "")
+        new_by_cohort.setdefault(coh, []).append((pid, _toks(eng), eng))
+        if coh == 0:
+            m_fn = re.search(r"\.FN\.(\d+)$", pid)
+            if m_fn:
+                new_fn_by_num[int(m_fn.group(1))] = pid
+
+    def _best_match(target_cohort: int, query_text: str, rel_pos: float) -> Tuple[str, float]:
+        pool = new_by_cohort.get(target_cohort) or new_by_cohort.get(1) or []
+        if not pool:
+            return (new_units[0]["physical_unit_id"], 0.0) if new_units else ("", 0.0)
+        q_toks = _toks(query_text)
+        best_pid = pool[min(len(pool) - 1, max(0, int(rel_pos * len(pool))))][0]
+        best_score = -1.0
+        n_pool = max(1, len(pool))
+        for idx, (pid, p_toks, _) in enumerate(pool):
+            pos_bonus = max(0.0, 0.12 - 0.12 * abs((idx / n_pool) - rel_pos))
+            if q_toks and p_toks:
+                ov = len(q_toks & p_toks)
+                if ov == 0 and best_score > 0.2:
+                    continue
+                jac = ov / max(1, len(q_toks | p_toks))
+                sc = jac + pos_bonus
+            else:
+                sc = pos_bonus
+            if sc > best_score:
+                best_score = sc
+                best_pid = pid
+        return best_pid, round(max(0.0, best_score), 4)
+
+    legacy_to_new: Dict[str, str] = {}
+    new_to_legacy: Dict[str, List[str]] = {}
+    matched_02l_ids: Dict[str, Dict[str, Any]] = {}
+
+    # 1. Load immutable archive v5.0.0 corpus if present
+    arch_corpus = ws_dir / "archive" / "pre_rerun_20261221_seam1_trackA" / "Final MD" / "2010_lviv_typikon_atomic_corpus.json"
+    arch_count = 0
+    if arch_corpus.is_file():
+        try:
+            arch_data = json.loads(arch_corpus.read_text(encoding="utf-8"))
+            arch_units = arch_data.get("units", [])
+            arch_count = len(arch_units)
+            coh_counts: Dict[int, int] = {}
+            for au in arch_units:
+                c = int(au.get("cohort", 0) or 0)
+                coh_counts[c] = coh_counts.get(c, 0) + 1
+            coh_seen: Dict[int, int] = {}
+            for au in arch_units:
+                old_pid = str(au.get("physical_unit_id") or "")
+                c = int(au.get("cohort", 0) or 0)
+                idx_c = coh_seen.get(c, 0)
+                coh_seen[c] = idx_c + 1
+                if c == 0:
+                    m_fn = re.search(r"\.FN\.(\d+)$", old_pid)
+                    if m_fn and int(m_fn.group(1)) in new_fn_by_num:
+                        tgt = new_fn_by_num[int(m_fn.group(1))]
+                    else:
+                        tgt, _ = _best_match(0, str(au.get("english_text") or ""), idx_c / max(1, coh_counts[c]))
+                else:
+                    tgt, _ = _best_match(c, str(au.get("english_text") or ""), idx_c / max(1, coh_counts[c]))
+                if old_pid and tgt:
+                    legacy_to_new[old_pid] = tgt
+                    new_to_legacy.setdefault(tgt, []).append(old_pid)
+        except (OSError, json.JSONDecodeError):
+            pass
+
+    # 2. Load Typikon Coded 02l_monument_ceremonial_index.json IDs
+    c02l_path = PROJECT_ROOT.parent / "Typikon Coded" / "json_db" / "02l_monument_ceremonial_index.json"
+    c02l_entries: Dict[str, Dict[str, str]] = {}
+    if c02l_path.is_file():
+        try:
+            c02l_raw = c02l_path.read_text(encoding="utf-8")
+            c02l_data = json.loads(c02l_raw)
+
+            def _collect_02l(obj: Any) -> None:
+                if isinstance(obj, dict):
+                    cid = obj.get("corpus_id")
+                    if isinstance(cid, str) and cid.startswith("TYP.2010_LVIV_TYPIKON."):
+                        if cid not in c02l_entries:
+                            c02l_entries[cid] = {
+                                "rite": str(obj.get("rite") or ""),
+                                "structural_slot": str(obj.get("structural_slot") or ""),
+                                "english_excerpt": str(obj.get("english_excerpt") or ""),
+                            }
+                    for v in obj.values():
+                        _collect_02l(v)
+                elif isinstance(obj, list):
+                    for it in obj:
+                        _collect_02l(it)
+
+            _collect_02l(c02l_data)
+            # Ensure any regex-referenced ID not inside a dict with corpus_id is also captured
+            for rid in sorted(set(re.findall(r"TYP\.2010_LVIV_TYPIKON\.[A-Za-z0-9_.]+", c02l_raw))):
+                c02l_entries.setdefault(rid, {"rite": "", "structural_slot": "", "english_excerpt": ""})
+        except (OSError, json.JSONDecodeError):
+            pass
+
+    def _infer_02l_cohort(cid: str, meta: Dict[str, str]) -> int:
+        rite_low = (meta.get("rite") or "").lower()
+        if "part i:" in rite_low:
+            return 11
+        if "part ii:" in rite_low:
+            return 21
+        if "part iii:" in rite_low:
+            return 31
+        if "part iv:" in rite_low:
+            return 41
+        if "part v:" in rite_low:
+            return 51
+        if "appendix" in rite_low or "ordo celebrationis" in rite_low:
+            return 61
+        if "glossary" in rite_low:
+            return 71
+        m_c = re.search(r"\.C(\d+)\.", cid)
+        if m_c:
+            cn = int(m_c.group(1))
+            return {1: 1, 2: 11, 3: 21, 4: 31, 5: 41, 6: 51, 7: 31, 8: 71, 9: 61}.get(cn, 1)
+        return 1
+
+    for cid, meta in sorted(c02l_entries.items()):
+        if cid in legacy_to_new:
+            tgt = legacy_to_new[cid]
+            matched_02l_ids[cid] = {"v51_unit_id": tgt, "source": "archive_v50_direct"}
+            continue
+        tgt_coh = _infer_02l_cohort(cid, meta)
+        m_u = re.search(r"\.U(\d+)$", cid)
+        u_num = int(m_u.group(1)) if m_u else 1
+        rel_p = min(0.99, u_num / max(1, len(new_by_cohort.get(tgt_coh, [])) or 100))
+        q_txt = f"{meta.get('structural_slot', '')} {meta.get('english_excerpt', '')}".strip()
+        tgt, conf = _best_match(tgt_coh, q_txt, rel_p)
+        legacy_to_new[cid] = tgt
+        new_to_legacy.setdefault(tgt, []).append(cid)
+        matched_02l_ids[cid] = {"v51_unit_id": tgt, "cohort": tgt_coh, "confidence": conf, "source": "02l_excerpt_match"}
+
+    # Attach legacy_v45_unit_ids onto matched v5.1.0 units
+    for pid, old_ids in new_to_legacy.items():
+        if pid in new_by_id:
+            new_by_id[pid]["legacy_v45_unit_ids"] = sorted(set(old_ids))
+
+    return {
+        "schema_version": "5.1.0",
+        "monument_id": "2010_lviv_typikon",
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "total_v51_units": len(new_units),
+        "archive_v50_units_mapped": arch_count,
+        "ceremonial_02l_ids_total": len(c02l_entries),
+        "ceremonial_02l_ids_mapped": len(matched_02l_ids),
+        "legacy_to_v51_map": legacy_to_new,
+        "ceremonial_02l_resolution": matched_02l_ids,
+    }
+
+
 def emit_pipeline_ready_event(
     monument_id: str,
     mon_info: Dict[str, Any],
@@ -2998,6 +3956,8 @@ def emit_pipeline_ready_event(
     total_propers_units: int,
     counts_by_class: Optional[Dict[str, int]] = None,
     dot_alias_parity: Optional[Dict[str, Any]] = None,
+    schema_version: str = "5.0.0",
+    alignment_quality_summary: Optional[Dict[str, Any]] = None,
 ) -> None:
     """
     Updates pipeline_sync_state in codex_registry.json under cross-process lock and writes
@@ -3059,7 +4019,7 @@ def emit_pipeline_ready_event(
 
     sync_state = {
         "stage": "QUARANTINED_UNRESOLVED_ARGON" if has_unresolved_argon else "READY_FOR_COMPARISON",
-        "transformation_schema_version": "5.0.0",
+        "transformation_schema_version": schema_version,
         "verification_tier": verif_tier_ep,
         "canonical_recension_witness_id": stratum_meta["canonical_recension_witness_id"],
         "canonical_recension_title": stratum_meta["canonical_recension_title"],
@@ -3093,6 +4053,8 @@ def emit_pipeline_ready_event(
         "ready_for_typikon_hub_hydration": False,
         "event_file": event_rel,
     }
+    if alignment_quality_summary is not None:
+        sync_state["alignment_quality_summary"] = alignment_quality_summary
 
     def _mutate_reg(reg_data: Dict[str, Any]) -> None:
         m_entry = reg_data.get("monuments", {}).get(monument_id)
@@ -3103,7 +4065,7 @@ def emit_pipeline_ready_event(
 
     event_payload = {
         "event_type": "TRANSLATION_MONUMENT_READY",
-        "schema_version": "5.0.0",
+        "schema_version": schema_version,
         "producer_spoke": "Translation",
         "monument_or_codex_id": monument_id,
         "monument_id": monument_id,
@@ -3149,6 +4111,8 @@ def emit_pipeline_ready_event(
             "counts_by_unit_class": c_map,
         },
     }
+    if alignment_quality_summary is not None:
+        event_payload["alignment_quality_summary"] = alignment_quality_summary
     event_file.write_text(json.dumps(event_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"  [Pipeline Event] Emitted {event_rel}")
 
@@ -3258,15 +4222,32 @@ def extract_monument_atomic_corpus(
 
     # Pre-align unit-emitting English blocks with source blocks on each physical leaf (T-1)
     eng_units_by_leaf: Dict[int, List[Dict[str, Any]]] = {}
+    pending_mon0_hdrs: Dict[int, List[str]] = {}
     for blk in blocks:
-        if not blk["text"].strip().startswith("#"):
-            eng_units_by_leaf.setdefault(blk["leaf"], []).append(blk)
+        lf_b = blk["leaf"]
+        if blk["text"].strip().startswith("#"):
+            if monument_id == "2010_lviv_typikon":
+                pending_mon0_hdrs.setdefault(lf_b, []).append(blk["text"].strip())
+        else:
+            if monument_id == "2010_lviv_typikon":
+                blk["mon0_preceding_headers"] = "\n".join(pending_mon0_hdrs.pop(lf_b, []))
+            eng_units_by_leaf.setdefault(lf_b, []).append(blk)
 
     aligned_s_ids_by_leaf: Dict[int, Set[int]] = {}
     for lf_num, e_leaf_list in eng_units_by_leaf.items():
         s_leaf_list = slavonic_blocks_by_leaf.get(lf_num, [])
-        if len(e_leaf_list) > 60 and len(s_leaf_list) > 30:
-            # Windowed proportional alignment for large synthetic part-leaves (Monument 0)
+        if monument_id == "2010_lviv_typikon":
+            if lf_num == 71:
+                for e_b in e_leaf_list:
+                    e_b["aligned_slavonic_block"] = None
+            else:
+                aligned_mon0 = align_mon0_section_anchored(s_leaf_list, e_leaf_list, lf_num)
+                for e_b, s_b in zip(e_leaf_list, aligned_mon0):
+                    e_b["aligned_slavonic_block"] = s_b
+                    if s_b is not None:
+                        aligned_s_ids_by_leaf.setdefault(lf_num, set()).add(id(s_b))
+        elif len(e_leaf_list) > 60 and len(s_leaf_list) > 30:
+            # Windowed proportional alignment for large synthetic part-leaves
             win_e = 28
             n_e = len(e_leaf_list)
             n_s = len(s_leaf_list)
@@ -4496,12 +5477,18 @@ def extract_monument_atomic_corpus(
             "english_cohort_translation": txt,
             "slavonic_text": slav_text,
             "english_text": txt,
-            "alignment_method": slav_block.get("alignment_method", "NW_DIRECT") if slav_block else "UNALIGNED",
+            "alignment_method": (
+                "EDITORIAL_GLOSSARY"
+                if (monument_id == "2010_lviv_typikon" and c_idx == 71)
+                else (slav_block.get("alignment_method", "NW_DIRECT") if slav_block else "UNALIGNED")
+            ),
             "footnotes_referenced": fn_refs,
             "slavonic_provenance": slav_provenance,
             "cohort_provenance": blk["provenance"],
             "provenance": blk["provenance"],
         }
+        if monument_id == "2010_lviv_typikon" and slav_block and slav_block.get("alignment_anchor_key"):
+            unit_record["alignment_anchor_key"] = slav_block["alignment_anchor_key"]
         if table_metadata is not None:
             unit_record["table_metadata"] = table_metadata
         atomic_units.append(unit_record)
@@ -4518,7 +5505,11 @@ def extract_monument_atomic_corpus(
                 "stratum_witness_id": stratum_meta["stratum_witness_id"],
                 "stratum_primacy_rank": stratum_meta["stratum_primacy_rank"],
                 "attestation_mode": attestation_mode,
-                "alignment_method": slav_block.get("alignment_method", "NW_DIRECT") if slav_block else "UNALIGNED",
+                "alignment_method": (
+                    "EDITORIAL_GLOSSARY"
+                    if (monument_id == "2010_lviv_typikon" and c_idx == 71)
+                    else (slav_block.get("alignment_method", "NW_DIRECT") if slav_block else "UNALIGNED")
+                ),
                 "verbatim_book_heading": f"{part_h1} :: {office_h2}",
                 "verbatim_section_rubric": current_section_rubric_verbatim,
                 "internal_coordinates": internal_coordinates,
@@ -4698,6 +5689,19 @@ def extract_monument_atomic_corpus(
         except (OSError, json.JSONDecodeError):
             pass
 
+    is_mon0_v51 = monument_id == "2010_lviv_typikon"
+    corpus_schema_ver = "5.1.0" if is_mon0_v51 else "5.0.0"
+    mon0_quality_summary: Optional[Dict[str, Any]] = None
+    mon0_migration_map: Optional[Dict[str, Any]] = None
+    if is_mon0_v51:
+        model_epoch_meta = {
+            "epoch_stratum": "PURE_NEON_SEAM1_REMEDIATION",
+            "model_family": "Gemini 4 Neon",
+            "remediation_track": "SEAM1_TRACK_A",
+        }
+        mon0_quality_summary = compute_mon0_alignment_quality_summary(atomic_units)
+        mon0_migration_map = _build_mon0_unit_id_migration_map(ws_dir, atomic_units)
+
     atomic_payload = {
         "monument_id": monument_id,
         "monument_title": mon_info.get("title", monument_id),
@@ -4716,7 +5720,7 @@ def extract_monument_atomic_corpus(
         "google_model_epoch": model_epoch_meta,
         "verification_tier": verification_tier,
         "ready_for_ingest": not has_unresolved_argon,
-        "corpus_schema": "5.0.0",
+        "corpus_schema": corpus_schema_ver,
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "source_provenance": {
             "workspace_dir": ws_rel,
@@ -4733,6 +5737,15 @@ def extract_monument_atomic_corpus(
         },
         "units": atomic_units,
     }
+    if is_mon0_v51:
+        atomic_payload["alignment_engine"] = "mon0_section_anchored_v2"
+        atomic_payload["summary"]["alignment_quality_summary"] = mon0_quality_summary
+        if mon0_migration_map is not None:
+            atomic_payload["summary"]["unit_id_migration_summary"] = {
+                "archive_v50_units_mapped": mon0_migration_map["archive_v50_units_mapped"],
+                "ceremonial_02l_ids_total": mon0_migration_map["ceremonial_02l_ids_total"],
+                "ceremonial_02l_ids_mapped": mon0_migration_map["ceremonial_02l_ids_mapped"],
+            }
 
     propers_payload: Optional[Dict[str, Any]] = None
     if propers_items:
@@ -4752,7 +5765,7 @@ def extract_monument_atomic_corpus(
             "google_model_epoch": model_epoch_meta,
             "verification_tier": verification_tier,
             "ready_for_ingest": not has_unresolved_argon,
-            "corpus_schema": "5.0.0",
+            "corpus_schema": corpus_schema_ver,
             "corpus_type": f"{mon_type.upper()}_PROPERS_BILINGUAL_COMPLETE",
             "source_provenance": {
                 "source_dir": f"{ws_rel}/Source Text",
@@ -4806,6 +5819,13 @@ def extract_monument_atomic_corpus(
 
     atomic_path = final_md_dir / f"{monument_id}_atomic_corpus.json"
     _atomic_json_write(atomic_path, atomic_payload)
+    if is_mon0_v51 and mon0_migration_map is not None:
+        mig_path = final_md_dir / "unit_id_migration_map.json"
+        _atomic_json_write(mig_path, mon0_migration_map)
+        print(
+            f"  [Migration Map] Emitted {mig_path.relative_to(PROJECT_ROOT)} "
+            f"(02l mapped: {mon0_migration_map['ceremonial_02l_ids_mapped']}/{mon0_migration_map['ceremonial_02l_ids_total']})"
+        )
     print(
         f"  [Atomic Corpus] Emitted {atomic_path.relative_to(PROJECT_ROOT)} "
         f"({len(atomic_units):,} total units: {counts_by_class['PROPER_HYMN']:,} propers, "
@@ -4853,6 +5873,16 @@ def extract_monument_atomic_corpus(
                     synced += 1
                 elif (target_inbox / comp_name).exists() and comp_name.endswith("_propers_corpus.json"):
                     (target_inbox / comp_name).unlink()
+            if is_mon0_v51:
+                for extra_f in sorted(final_md_dir.glob("Final_Dolnytsky_*.md")) + [
+                    final_md_dir / "Final_footnotes.md",
+                    final_md_dir / "2010_lviv_typikon_complete.md",
+                    final_md_dir / "footnote_id_migration_map.json",
+                    final_md_dir / "unit_id_migration_map.json",
+                ]:
+                    if extra_f.is_file():
+                        shutil.copy2(extra_f, target_inbox / extra_f.name)
+                        synced += 1
             print(f"  [Hub Sync] Synced {synced} atomic/podoben deliverables to Typikon Coded/Data/Inbox/{hub_folder}")
 
     if emit_event:
@@ -4869,7 +5899,49 @@ def extract_monument_atomic_corpus(
             total_propers_units=len(propers_items),
             counts_by_class=counts_by_class,
             dot_alias_parity=dot_parity,
+            schema_version=corpus_schema_ver,
+            alignment_quality_summary=mon0_quality_summary,
         )
+        if is_mon0_v51:
+            # Update 2010_lviv_typikon entry in ATOMIC_CORPUS_LEDGER.json and translation_corpus_manifest.ready.json without re-extracting Monuments 1-40
+            new_row_updates = {
+                "corpus_schema": corpus_schema_ver,
+                "leaves_covered": len(leaves_covered),
+                "cross_leaf_stitched": stitched_count,
+                "total_units": len(atomic_units),
+                "PROPER_HYMN": counts_by_class.get("PROPER_HYMN", 0),
+                "SACERDOTAL_PRAYER": counts_by_class.get("SACERDOTAL_PRAYER", 0),
+                "LITANY_OR_DIALOGUE": counts_by_class.get("LITANY_OR_DIALOGUE", 0),
+                "FIXED_ORDINARY_OR_LECTION": counts_by_class.get("FIXED_ORDINARY_OR_LECTION", 0),
+                "RUBRIC_OR_STATUTE": counts_by_class.get("RUBRIC_OR_STATUTE", 0),
+                "FOOTNOTE_CRITICAL_APPARATUS": counts_by_class.get("FOOTNOTE_CRITICAL_APPARATUS", 0),
+                "alignment_quality_summary": mon0_quality_summary,
+            }
+            for target_manifest in (
+                PROJECT_ROOT / "reports" / "ATOMIC_CORPUS_LEDGER.json",
+                PROJECT_ROOT.parent / "Typikon Coded" / "Data" / "Inbox" / "pipeline_events" / "translation_corpus_manifest.ready.json",
+            ):
+                if target_manifest.is_file():
+                    try:
+                        m_obj = json.loads(target_manifest.read_text(encoding="utf-8"))
+                        mons = m_obj.get("monuments")
+                        if isinstance(mons, list):
+                            old_total = None
+                            for row in mons:
+                                if isinstance(row, dict) and row.get("monument_id") == monument_id:
+                                    old_total = int(row.get("total_units", 0) or 0)
+                                    row.update(new_row_updates)
+                                    break
+                            if old_total is not None:
+                                delta = len(atomic_units) - old_total
+                                if "total_atomic_units_extracted" in m_obj:
+                                    m_obj["total_atomic_units_extracted"] = int(m_obj["total_atomic_units_extracted"]) + delta
+                                if "total_atomic_units" in m_obj:
+                                    m_obj["total_atomic_units"] = int(m_obj["total_atomic_units"]) + delta
+                                m_obj["generated_at"] = datetime.now(timezone.utc).isoformat()
+                                _atomic_json_write(target_manifest, m_obj)
+                    except (OSError, json.JSONDecodeError):
+                        pass
 
     return atomic_payload
 
