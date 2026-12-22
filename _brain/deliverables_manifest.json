@@ -1,7 +1,7 @@
 {
   "schema_version": "4.3.0",
   "spoke": "Translation",
-  "generated_at_utc": "2026-12-22T04:59:28.773329+00:00",
+  "generated_at_utc": "2026-12-22T15:00:26.286694+00:00",
   "total_deliverables_indexed": 18,
   "audit_reports_md_indexed": 0,
   "reports_md_indexed": 10,
@@ -10,8 +10,8 @@
       "deliverable_id": "CODEX_REGISTRY",
       "path": "Liturgical Monuments/codex_registry.json",
       "description": "Master 136-Monument Historical Liturgical Translation Registry (Sealed DR1 Monuments + DR2 Queue)",
-      "sha256": "6b72c74af82b9fa95361f13e8f4d6edec188ad56aaff662f9c853dc511336cde",
-      "size_bytes": 405556
+      "sha256": "2e4a5c23ba6ef9f1c212584035f996a10140bb160094c3ad77228f4e62de48c4",
+      "size_bytes": 445438
     },
     {
       "deliverable_id": "LITURGICAL_PRIMITIVES_REGISTRY",
@@ -52,8 +52,8 @@
       "deliverable_id": "ATOMIC_CORPUS_LEDGER_JSON",
       "path": "reports/ATOMIC_CORPUS_LEDGER.json",
       "description": "Machine-Readable Cross-Monument Stage-1A Atomic Liturgical Corpus Ledger",
-      "sha256": "cce9eff2d0182ad271e1da1564302dab1071b05de5aec01d0adef07d147dbc5f",
-      "size_bytes": 59685
+      "sha256": "254aea433edb8d4970eb9ce6847fbe2040df4a6540709400ca6066ed385089cc",
+      "size_bytes": 101029
     },
     {
       "deliverable_id": "CROSS_MONUMENT_TELEMETRY_LEDGER_JSON",
@@ -80,8 +80,8 @@
       "deliverable_id": "ATOMIC_CORPUS_LEDGER",
       "path": "reports/ATOMIC_CORPUS_LEDGER.md",
       "description": "Cross-Monument Stage-1A Atomic Liturgical Corpus Ledger (0 EXT_*/SAME Orphans)",
-      "sha256": "b7936b7a49e60c284fb22d0c5489595b4f8a35c01da3cde4da68f826cc4278c6",
-      "size_bytes": 6418
+      "sha256": "ae5fb3538130ee84316f80fec88fb991b1cf8d98fab45c2724580e951a3d4091",
+      "size_bytes": 6858
     },
     {
       "deliverable_id": "REPORT_CHRONICLE_INDEX",

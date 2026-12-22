@@ -6,6 +6,8 @@ Audits English translation drafts to ensure unbroken statutory numbering,
 rubrical sequence integrity, and correct genre-scoped markdown heading levels.
 
 Usage:
+    python scripts/structural_audit.py
+    python scripts/structural_audit.py --all-completed
     python scripts/structural_audit.py --target draft.md
     python scripts/structural_audit.py --monument 1891_lviv_synod --cohort 3
 """
@@ -337,12 +339,179 @@ def audit_structure(
     }
 
 
+def audit_all_completed_monuments(monument_filter: Optional[str] = None) -> Dict[str, Any]:
+    """
+    Corpus-wide structural, UTF-8, and v5.1.0 ledger integrity audit across all
+    completed monuments in codex_registry.json (default CLI mode when no --target
+    or --cohort is specified, used by Parent Hub post-settle gates).
+    """
+    anomalies: List[str] = []
+    if not REGISTRY_FILE.exists():
+        return {
+            "mode": "all_completed",
+            "passed": False,
+            "can_fail": SGC13_OCR_HYGIENE_CAN_FAIL,
+            "gate_id": SGC13_GATE_ID,
+            "completed_monuments_checked": 0,
+            "v51_monuments_verified": 0,
+            "final_md_files_utf8_verified": 0,
+            "anomalies": [f"Registry file not found: {REGISTRY_FILE}"],
+        }
+
+    try:
+        registry = json.loads(REGISTRY_FILE.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+        return {
+            "mode": "all_completed",
+            "passed": False,
+            "can_fail": SGC13_OCR_HYGIENE_CAN_FAIL,
+            "gate_id": SGC13_GATE_ID,
+            "completed_monuments_checked": 0,
+            "v51_monuments_verified": 0,
+            "final_md_files_utf8_verified": 0,
+            "anomalies": [f"Failed to parse codex_registry.json: {exc}"],
+        }
+
+    ledger_path = PROJECT_ROOT / "reports" / "ATOMIC_CORPUS_LEDGER.json"
+    ledger_by_id: Dict[str, Dict[str, Any]] = {}
+    if ledger_path.exists():
+        try:
+            ledger_data = json.loads(ledger_path.read_text(encoding="utf-8"))
+            for item in ledger_data.get("monuments", []):
+                mid_item = item.get("monument_id")
+                if mid_item:
+                    ledger_by_id[mid_item] = item
+        except (OSError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+            anomalies.append(f"ATOMIC_CORPUS_LEDGER_PARSE_ERROR: {exc}")
+    else:
+        anomalies.append(f"MISSING_ATOMIC_CORPUS_LEDGER: {ledger_path}")
+
+    monuments_dict = registry.get("monuments", {})
+    if monument_filter:
+        if monument_filter not in monuments_dict:
+            anomalies.append(f"UNKNOWN_MONUMENT_ID: {monument_filter}")
+            targets = []
+        else:
+            targets = [(monument_filter, monuments_dict[monument_filter])]
+    else:
+        targets = sorted(
+            (mid, info)
+            for mid, info in monuments_dict.items()
+            if info.get("status") == "completed"
+        )
+
+    completed_checked = 0
+    v51_verified = 0
+    md_files_verified = 0
+
+    for mid, mon_info in targets:
+        completed_checked += 1
+        ws = PROJECT_ROOT / mon_info.get("workspace_dir", f"Liturgical Monuments/{mid}")
+        final_md_dir = ws / "Final MD"
+        if not final_md_dir.exists():
+            anomalies.append(f"MISSING_FINAL_MD_DIR ({mid}): {final_md_dir}")
+            continue
+
+        atomic_corpus_path = final_md_dir / f"{mid}_atomic_corpus.json"
+        if not atomic_corpus_path.exists() or atomic_corpus_path.stat().st_size == 0:
+            anomalies.append(f"MISSING_OR_EMPTY_ATOMIC_CORPUS ({mid}): {atomic_corpus_path.name}")
+        else:
+            head_bytes = atomic_corpus_path.read_bytes()[:4]
+            if head_bytes.startswith((b"\xff\xfe", b"\xfe\xff")):
+                anomalies.append(f"UTF16_BOM_IN_ATOMIC_CORPUS ({mid}): {atomic_corpus_path.name}")
+
+        md_files = sorted(final_md_dir.glob("*.md"))
+        if not md_files:
+            anomalies.append(f"NO_FINAL_MD_FILES ({mid}): {final_md_dir}")
+        for md_path in md_files:
+            try:
+                raw = md_path.read_bytes()
+            except OSError as exc:
+                anomalies.append(f"READ_ERROR ({mid}/{md_path.name}): {exc}")
+                continue
+            if raw.startswith((b"\xff\xfe", b"\xfe\xff")):
+                anomalies.append(f"SGC13_UTF16_BOM ({mid}/{md_path.name})")
+                continue
+            try:
+                decoded = raw.decode("utf-8")
+            except UnicodeDecodeError as exc:
+                anomalies.append(f"SGC13_INVALID_UTF8 ({mid}/{md_path.name}): {exc}")
+                continue
+            if "\ufffd" in decoded:
+                anomalies.append(f"SGC13_REPLACEMENT_CHAR ({mid}/{md_path.name})")
+                continue
+            md_files_verified += 1
+
+        ledger_entry = ledger_by_id.get(mid)
+        if ledger_entry is None and not monument_filter:
+            anomalies.append(f"MISSING_FROM_ATOMIC_CORPUS_LEDGER ({mid})")
+        elif ledger_entry and ledger_entry.get("corpus_schema") == "5.1.0":
+            mig_path = final_md_dir / "unit_id_migration_map.json"
+            if not mig_path.exists() or mig_path.stat().st_size == 0:
+                anomalies.append(f"MISSING_V51_MIGRATION_MAP ({mid}): {mig_path.name}")
+            else:
+                try:
+                    json.loads(mig_path.read_text(encoding="utf-8"))
+                except (OSError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+                    anomalies.append(f"INVALID_V51_MIGRATION_MAP ({mid}): {exc}")
+
+            aqs = ledger_entry.get("alignment_quality_summary") or {}
+            s4_runs = aqs.get("s4_contiguous_runs_ge3")
+            if isinstance(s4_runs, int) and s4_runs > 0:
+                anomalies.append(f"GATE9_S4_RUNS_NONZERO ({mid}): s4_contiguous_runs_ge3={s4_runs}")
+
+            dot_pct = ledger_entry.get("dot_alias_parity_pct")
+            if isinstance(dot_pct, (int, float)) and dot_pct < 100.0:
+                anomalies.append(f"SGC10_DOT_ALIAS_PARITY_DROP ({mid}): {dot_pct}%")
+
+            v51_verified += 1
+
+    if not monument_filter:
+        manifest_path = (
+            PROJECT_ROOT.parent
+            / "Typikon Coded"
+            / "Data"
+            / "Inbox"
+            / "pipeline_events"
+            / "translation_corpus_manifest.ready.json"
+        )
+        if manifest_path.parent.exists():
+            if not manifest_path.exists():
+                anomalies.append(f"MISSING_CORPUS_MANIFEST_EVENT: {manifest_path.name}")
+            else:
+                try:
+                    m_data = json.loads(manifest_path.read_text(encoding="utf-8"))
+                    m_total = m_data.get(
+                        "total_monuments_ready",
+                        m_data.get("total_monuments_extracted", len(m_data.get("monuments", []))),
+                    )
+                    if m_total < completed_checked:
+                        anomalies.append(
+                            f"CORPUS_MANIFEST_COUNT_MISMATCH: manifest={m_total} < completed={completed_checked}"
+                        )
+                except (OSError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+                    anomalies.append(f"INVALID_CORPUS_MANIFEST_EVENT: {exc}")
+
+    passed = len(anomalies) == 0 and completed_checked > 0
+    return {
+        "mode": "single_monument" if monument_filter else "all_completed",
+        "passed": passed,
+        "can_fail": SGC13_OCR_HYGIENE_CAN_FAIL,
+        "gate_id": SGC13_GATE_ID,
+        "completed_monuments_checked": completed_checked,
+        "v51_monuments_verified": v51_verified,
+        "final_md_files_utf8_verified": md_files_verified,
+        "anomalies": anomalies,
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(description="Universal Structural & Rubrical Sequence Auditor")
     parser.add_argument("--target", help="Path to text or markdown file")
     parser.add_argument("--prev-target", help="Path to previous cohort text or markdown file")
     parser.add_argument("--monument", help="Monument ID")
     parser.add_argument("--cohort", type=int, help="Cohort number")
+    parser.add_argument("--all-completed", action="store_true", help="Audit all completed monuments in codex_registry.json")
     parser.add_argument("--json", action="store_true", help="Output JSON results")
 
     args = parser.parse_args()
@@ -375,8 +544,21 @@ def main():
                 prev_path = prev_draft
 
     if not target_path:
-        print("ERROR: Specify --target or (--monument and --cohort)", file=sys.stderr)
-        sys.exit(1)
+        res = audit_all_completed_monuments(monument_filter=args.monument if not args.all_completed else None)
+        if args.json:
+            print(json.dumps(res, indent=2, ensure_ascii=False))
+        else:
+            print(f"Corpus Structural Audit ({res['mode']})")
+            print(
+                f"Completed Monuments Checked: {res['completed_monuments_checked']} | "
+                f"v5.1.0 Verified: {res['v51_monuments_verified']} | "
+                f"Final MD UTF-8 Verified: {res['final_md_files_utf8_verified']}"
+            )
+            print(f"Status: {'PASSED' if res['passed'] else 'FAILED'}")
+            if res["anomalies"]:
+                for anom in res["anomalies"]:
+                    print(f"  - {anom}")
+        sys.exit(0 if res["passed"] else 1)
 
     res = audit_structure(target_path, prev_filepath=prev_path, cohort_num=args.cohort, monument_id=args.monument)
     if args.json:
