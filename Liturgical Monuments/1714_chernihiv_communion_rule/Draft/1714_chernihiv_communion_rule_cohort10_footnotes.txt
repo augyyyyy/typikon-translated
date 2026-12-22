@@ -1,0 +1,16 @@
+[^9101]: Minor ink wear affects the ending of `пребога[тый?]` (Ode 8, Troparion 2), the initial syllable of `[по]кланяющеся` (Ode 8, Glory), and the medial letter of `требога[т]ное` (Ode 9, Glory) on leaf p91.
+[^9102]: Allusion to Psalm 105:2 LXX (MT Ps. 106:2): "Who shall speak of the mighty acts of the Lord, and make all His praises to be heard?"
+[^9201]: Allusion to Luke 6:19: "And all the multitude sought to touch Him, for power went out from Him and healed them all."
+[^9202]: Allusion to Luke 10:42 ("one thing is needful") and 1 John 5:8 ("the Spirit, the water, and the blood").
+[^9301]: Contemporary cursive ink marginalia repeats the word `Правило` ("Rule") above and to the right of the printed title on fol. 102r.
+[^9401]: Psalm 67:36 LXX (MT Ps. 68:35).
+[^9402]: Psalm 15:3 LXX (MT Ps. 16:3).
+[^9403]: Printed incipit (`Еже отъ вѣка утаеное`) with internal cross-reference to folio 77 (`Листъ, о҃з.`) of the 1714 Chernihiv edition; retained unexpanded per epigraphic fidelity.
+[^9501]: Printed incipit (`Ты еси утвержденіе`) with internal cross-reference to folio 52 verso (`Листъ, н҃в на оборотѣ`) of the 1714 Chernihiv edition; retained unexpanded per epigraphic fidelity.
+[^9502]: Printed incipit (`Услышахъ Господи смотрѣнія Твоего`) with internal cross-reference to folio 53 (`Листъ, н҃г.`) of the 1714 Chernihiv edition; retained unexpanded per epigraphic fidelity.
+[^9601]: On f. 104v, a dark smudge obscures the word between *зрѧтъ* and *добрѣ*; standard Slavonic recensions of the Canon to All Saints read *вси* ("all").
+[^9701]: Printed as *ликꙋете* (2nd person plural) on f. 105v for standard *ликꙋютъ* (3rd person plural).
+[^9801]: On f. 106v, the final word of this sticheron after *помилꙋй* is heavily rubbed and nearly illegible; standard Slavonic recensions read *насъ* ("us").
+[^9901]: Psalm 90 (LXX) / Psalm 91 (MT).
+[^9902]: Psalm 50 (LXX) / Psalm 51 (MT). Printed as an incipit only.
+[^10001]: The top right corner of f. 109r is misnumbered *р҃д* (104) in the original print instead of *р҃ѳ* (109).

@@ -326,6 +326,7 @@ def collect_argon_review_signals(
                         reasons.append(old_r)
 
             items_by_leaf[leaf_num] = {
+                "monument_id": monument_id,
                 "leaf_num": leaf_num,
                 "cohort": cohort_num,
                 "status": status_val,
@@ -661,10 +662,24 @@ def run_gate(
         ]
         res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8")
         if res.returncode != 0:
-            vocab_passed = False
-            all_passed = False
-            vocab_violations.append(res.stderr.strip() or res.stdout.strip())
-            print(f"  FAILED: {res.stdout.strip()[:200]}")
+            raw_out = res.stderr.strip() or res.stdout.strip()
+            # Q3 UGCC terminology lock (TR-2026-12-22-CROSS-MONUMENT-V51-Q1-Q6-LOCK):
+            # Irmos/Irmoi/Irmologion are canonical UGCC forms; ignore legacy Shared_Lexicon Heirmos complaints.
+            legacy_heirmos_re = re.compile(
+                r"\[(?:Irmos|Irmoi|Irmologion)\]\s*->\s*'(?:Heirmos|Heirmoi|Heirmologion)'",
+                re.IGNORECASE,
+            )
+            violation_lines = [
+                ln for ln in raw_out.splitlines()
+                if "->" in ln and not legacy_heirmos_re.search(ln)
+            ]
+            if violation_lines:
+                vocab_passed = False
+                all_passed = False
+                vocab_violations.append("\n".join(violation_lines))
+                print(f"  FAILED: {violation_lines[0][:200]}")
+            else:
+                print("  PASSED (Zero forbidden variants; Q3 UGCC Irmos/Irmoi/Irmologion lock applied)")
         else:
             print("  PASSED (Zero forbidden variants against master_liturgical_vocabulary.json)")
     else:

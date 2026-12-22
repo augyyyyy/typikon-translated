@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "policy_ref": "TR-2026-12-22-CROSS-MONUMENT-V51-Q1-Q6-LOCK (Q3)",
+  "generated_at_utc": "2026-12-22T18:10:29.100997+00:00",
+  "mode": "APPLY",
+  "monuments_count": 1,
+  "total_files_scanned": 40,
+  "total_files_modified": 0,
+  "total_replacements": 0,
+  "total_skipped": 0,
+  "replacements_by_rule": {},
+  "monuments": [
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "mode": "APPLY",
+      "files_scanned": 40,
+      "files_modified": 0,
+      "total_replacements": 0,
+      "replacements_by_rule": {},
+      "skipped_count": 0,
+      "skipped_sample": [],
+      "modified_files": []
+    }
+  ]
+}

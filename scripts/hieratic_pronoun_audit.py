@@ -139,7 +139,7 @@ def audit_file(filepath: Path) -> Dict[str, Any]:
     ]
 
     vocative_deity_re = re.compile(
-        r'\bO\s+(?:my\s+|our\s+)?(?:Lord|God|Christ|Jesus|Savior|Saviour|Holy\s+Spirit|Comforter|Trinity|Holy\s+Trinity|Creator|Redeemer|Master|Word|Almighty)\b(?!-)',
+        r'\bO\s+(?:my\s+|our\s+|most\s+|all-)?(?:Lord|God|Christ|Jesus|Savior|Saviour|Holy\s+Spirit|Comforter|Trinity|Holy\s+Trinity|Creator|Redeemer|Master|Word|Almighty|Good\s+One|Merciful\s+One|Immortal\s+One|Compassionate\s+God|Champion\s+Leader\s+and\s+Lord)\b(?!-)',
         re.IGNORECASE,
     )
     second_person_human_re = re.compile(
@@ -147,7 +147,7 @@ def audit_file(filepath: Path) -> Dict[str, Any]:
         re.IGNORECASE,
     )
     non_deity_vocative_re = re.compile(
-        r'\b(?:O\s+)?(?:Theotokos|Mother of God|Birthgiver of God|Virgin Mary|Ever-Virgin|Most Pure Mother|All-holy Lady|Queen of all|serpent|devil|Satan|adversary|enemy|Hades|Death)\b',
+        r'(?<!\bof\s)(?<!\bof\sThe\s)(?<!\bof\sthe\s)(?<!\bThy\s)(?<!\bthy\s)(?<!\bfrom\s)(?<!\bby\s)(?<!\bthan\s)(?<!\bdown\s)(?<!\bfor\s)(?<!\bto\s)(?<!\bthe\s)\b(?:O\s+(?:Most\s+Holy\s+|All-Holy\s+|Pure\s+)?)(?:Theotokos|Mother of God|Birthgiver of God|Virgin Mary|Ever-Virgin|Most Pure Mother|All-holy Lady|Queen of all|serpent|devil|Satan|adversary|enemy|Hades|Death)\b',
         re.IGNORECASE,
     )
 
@@ -192,7 +192,7 @@ def audit_file(filepath: Path) -> Dict[str, Any]:
                     )
                     if is_sentence_or_quote_start:
                         continue
-                    if is_2p and non_deity_vocative_re.search(speech_subclause) and not vocative_deity_re.search(speech_subclause):
+                    if is_2p and non_deity_vocative_re.search(speech_subclause) and not vocative_deity_re.search(local_sent):
                         violations.append({
                             "line": line_num,
                             "pronoun": matched_str,
@@ -200,7 +200,7 @@ def audit_file(filepath: Path) -> Dict[str, Any]:
                             "context": local_sent.strip(),
                             "position": start,
                         })
-                    elif p_name in ("he", "him", "his", "himself") and not DEITY_KEYWORDS.search(immediate_subclause_before) and HUMAN_INDICATORS.search(speech_subclause):
+                    elif p_name in ("he", "him", "his", "himself") and not DEITY_KEYWORDS.search(speech_subclause) and not re.search(r'\bthy\s+Son\b', speech_subclause) and HUMAN_INDICATORS.search(speech_subclause):
                         if re.search(r'\b(?:serpent|devil|satan|adversary|enemy|priest|deacon|bishop|reader|cantor|saint|martyr)\b', speech_subclause, re.IGNORECASE):
                             violations.append({
                                 "line": line_num,
@@ -257,13 +257,22 @@ def audit_file(filepath: Path) -> Dict[str, Any]:
                         scrubbed_local_before,
                         re.IGNORECASE,
                     ):
-                        violations.append({
-                            "line": line_num,
-                            "pronoun": matched_str,
-                            "violation_type": "lowercase_deity_pronoun",
-                            "context": local_sent.strip(),
-                            "position": start,
-                        })
+                        # Skip parenthetical vocatives after human nouns ('Thy servants, O Christ, who...'),
+                        # genitive phrases ('Forerunner of the Lord, who...', 'faithful of God who...'),
+                        # Psalm 129 interrogative ('O Lord, who will stand'), and 'pleased the Lord, whose souls'
+                        is_human_rel_fp = bool(
+                            re.search(r'\b(?:servants?|ones?|faithful|Forerunner|Baptist|saints?|martyrs?|priests?|deacons?)\b', scrubbed_local_before, re.IGNORECASE)
+                            or re.search(r'\bof\s+(?:the\s+)?(?:Lord|God|Christ)\s*,?\s+$', scrubbed_local_before, re.IGNORECASE)
+                            or re.search(r'\bwho\s+will\s+stand\b', local_sent, re.IGNORECASE)
+                        )
+                        if not is_human_rel_fp:
+                            violations.append({
+                                "line": line_num,
+                                "pronoun": matched_str,
+                                "violation_type": "lowercase_deity_pronoun",
+                                "context": local_sent.strip(),
+                                "position": start,
+                            })
                     continue
 
                 # 3rd-person pronoun ('he', 'him', 'his', 'himself')
@@ -278,7 +287,7 @@ def audit_file(filepath: Path) -> Dict[str, Any]:
                 else:
                     clause_ctx = local_sent
 
-                if HUMAN_INDICATORS.search(clause_ctx):
+                if HUMAN_INDICATORS.search(clause_ctx) or re.search(r'\b(?:let\s+him|days\s+of\s+his\s+life)\b', clause_ctx, re.IGNORECASE):
                     continue
 
                 unquoted_clause_ctx = (

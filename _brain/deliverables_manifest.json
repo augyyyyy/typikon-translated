@@ -1,7 +1,7 @@
 {
   "schema_version": "4.3.0",
   "spoke": "Translation",
-  "generated_at_utc": "2026-12-22T15:00:26.286694+00:00",
+  "generated_at_utc": "2026-12-22T18:25:55.662655+00:00",
   "total_deliverables_indexed": 18,
   "audit_reports_md_indexed": 0,
   "reports_md_indexed": 10,
@@ -10,8 +10,8 @@
       "deliverable_id": "CODEX_REGISTRY",
       "path": "Liturgical Monuments/codex_registry.json",
       "description": "Master 136-Monument Historical Liturgical Translation Registry (Sealed DR1 Monuments + DR2 Queue)",
-      "sha256": "2e4a5c23ba6ef9f1c212584035f996a10140bb160094c3ad77228f4e62de48c4",
-      "size_bytes": 445438
+      "sha256": "92ad1736d521ae2887db1595a7ad33bc1ca0e3585e98f1a7b6702461de34883c",
+      "size_bytes": 447088
     },
     {
       "deliverable_id": "LITURGICAL_PRIMITIVES_REGISTRY",
@@ -24,8 +24,8 @@
       "deliverable_id": "EPOCH_PIN",
       "path": "_brain/EPOCH_PIN.json",
       "description": "SME-01..05 Sovereign Model Epoch Pin (Pure Gemini 4 Neon High -> Medium, 2x5 warm sub-batch, Model=inherit)",
-      "sha256": "5c304b09a6ba29257a573cf0a9c47647b1f60bee8e6fdd5a57ff28647b3d3767",
-      "size_bytes": 1672
+      "sha256": "6d5e021eaa1ec967bec5fec3def15e7e82b4a0392c822bc1300799d79e034a2b",
+      "size_bytes": 1671
     },
     {
       "deliverable_id": "RUNTIME_HOOKS",
@@ -45,8 +45,8 @@
       "deliverable_id": "LAB_CHRONICLE",
       "path": "CHRONICLE.md",
       "description": "Byzantine-Ruthenian Typikon Translation Lab Chronicle & Ledger of Intent (Markers 1.0-4.0)",
-      "sha256": "0ab674687e42201022c9112aeb831d42a8c2fd12aa6bf27a0af348c830a07243",
-      "size_bytes": 13226
+      "sha256": "757df0f53cd04e94152e286577d3351f05d7f70ed698583f7d1e352060afd05d",
+      "size_bytes": 12492
     },
     {
       "deliverable_id": "ATOMIC_CORPUS_LEDGER_JSON",

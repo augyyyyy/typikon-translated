@@ -1,0 +1,12 @@
+{
+  "schema_version": "5.1.0",
+  "monument_id": "1714_chernihiv_communion_rule",
+  "book_prefix": "TRE",
+  "generated_at": "2026-12-22T18:22:38.377616+00:00",
+  "total_v51_units": 2282,
+  "prior_v50_units_mapped": 0,
+  "ceremonial_02l_ids_total": 0,
+  "ceremonial_02l_ids_mapped": 0,
+  "legacy_to_v51_map": {},
+  "ceremonial_02l_resolution": {}
+}

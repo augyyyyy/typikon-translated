@@ -1,0 +1,81 @@
+{
+  "monument_id": "1714_chernihiv_communion_rule",
+  "cohorts": {
+    "1": {
+      "timestamp": "2026-12-22T16:41:46.269429+00:00",
+      "repairs_applied": [
+        "vocabulary_and_slop_body",
+        "epigraphic_headings"
+      ],
+      "any_modified": true
+    },
+    "2": {
+      "timestamp": "2026-12-22T16:47:14.546093+00:00",
+      "repairs_applied": [
+        "vocabulary_and_slop_body",
+        "hieratic_pronouns",
+        "epigraphic_headings"
+      ],
+      "any_modified": true
+    },
+    "3": {
+      "timestamp": "2026-12-22T16:52:28.200594+00:00",
+      "repairs_applied": [
+        "vocabulary_and_slop_body",
+        "epigraphic_headings"
+      ],
+      "any_modified": true
+    },
+    "4": {
+      "timestamp": "2026-12-22T16:57:50.921877+00:00",
+      "repairs_applied": [
+        "vocabulary_and_slop_body",
+        "vocabulary_and_slop_footnotes",
+        "epigraphic_headings"
+      ],
+      "any_modified": true
+    },
+    "5": {
+      "timestamp": "2026-12-22T18:19:38.281721+00:00",
+      "repairs_applied": [
+        "hieratic_pronouns"
+      ],
+      "any_modified": true
+    },
+    "6": {
+      "timestamp": "2026-12-22T17:08:05.646676+00:00",
+      "repairs_applied": [
+        "vocabulary_and_slop_body",
+        "vocabulary_and_slop_footnotes",
+        "hieratic_pronouns",
+        "epigraphic_headings"
+      ],
+      "any_modified": true
+    },
+    "7": {
+      "timestamp": "2026-12-22T17:14:32.453696+00:00",
+      "repairs_applied": [
+        "vocabulary_and_slop_body",
+        "hieratic_pronouns",
+        "epigraphic_headings"
+      ],
+      "any_modified": true
+    },
+    "8": {
+      "timestamp": "2026-12-22T17:18:16.011490+00:00",
+      "repairs_applied": [
+        "vocabulary_and_slop_body"
+      ],
+      "any_modified": true
+    },
+    "13": {
+      "timestamp": "2026-12-22T18:21:05.745747+00:00",
+      "repairs_applied": [
+        "vocabulary_and_slop_body",
+        "vocabulary_and_slop_footnotes"
+      ],
+      "any_modified": true
+    }
+  },
+  "updated_at": "2026-12-22T18:21:05.745764+00:00"
+}

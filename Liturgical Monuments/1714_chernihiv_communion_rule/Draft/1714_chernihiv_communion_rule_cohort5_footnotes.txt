@@ -1,0 +1,16 @@
+[^4101]: In the 1714 Chernihiv print, a second Kontakion (*We have no other help*) is rubricated to the *Podoben* "Unlooked-for" (*Ненача́емаѧ*) immediately following *O unashamed Protectress of Christians*.
+[^4102]: Ps. 44:18 LXX (MT 45:17).
+[^4103]: Ps. 44:11 LXX (MT 45:10).
+[^4104]: Ps. 150:6.
+[^4105]: Ps. 150:1.
+[^4106]: Luke 1:39–49, 56.
+[^4207]: Ps. 50:3 LXX (MT 51:1), printed as an incipit only.
+[^4208]: The 1714 Chernihiv print reads *соверше́ннѡ сотворѝ* ("bring it to fulfillment" / "accomplish it completely"), a recensional variant for the standard *поле́знѡ сотворѝ* ("do what is profitable").
+[^4309]: Ps. 44:18 LXX (MT 45:17).
+[^4310]: Ps. 44:11 LXX (MT 45:10).
+[^4411]: Codicological lacuna in the physical exemplar: folios 34 (*лд.*) and 35 (*ле.*) are missing between folio 33 verso (ending mid-sentence in Ode 1 *Glory*) and folio 36 recto (beginning at Ode 5 *Irmos*).
+[^4701]: Codicological/binding anomaly: the recto page on this physical scan is numbered fol. `НЅ` (56) and is printed in a different typeface and layout (inverted-triangle colophon with a floral woodcut tailpiece and catchword `ПРА́ВИЛО`), immediately following fol. 36v of the Rule to St. John the Forerunner. It repeats the conclusion of the Prayer to the Holy Guardian Angel already printed on fol. 36r (leaf p46), with minor textual variants: `застꙋ́пникъ, и҆ помо́щникъ` ("defender and helper" instead of "helper and defender") and the shorter ending `во вѣ́ки, а҆ми́нь.` ("unto the ages. Amen.") instead of `всегда̀ и҆ нн҃ѣ и҆ прⷭ҇но, и҆ въ вѣ́ки вѣкѡ́въ, А҆ми́нь.`
+[^4801]: Continuation of the composite/inserted gathering (fols. `НЅ`v–`НЗ`r [56v–57r]) in a different typeface and decorative program, presenting a full-page woodcut of St. John the Forerunner and repeating the opening of the Rule to St. John the Forerunner already printed on fol. 36r–v (leaves p46–p47), with minor orthographic variants (`свѣ́щниче` "lampstand" for `Свѣ́тниче`, `рожде́нныхъ` for `роже́ныхъ`, and `хода́таю` / `хода́тайствы` for `ходота́ю` / `ходота́йствы`).
+[^4901]: The composite gathering (fol. `НЗ`v [57v]) reads `гдⷭ҇нь прⷪ҇ро́че` ("Prophet of the Lord") where the earlier printing on fol. 36v (leaf p47) reads `Гдⷭ҇нь Прⷣтче` ("Forerunner of the Lord").
+[^5001]: The recto folio number is misprinted `НД.` (54) for `НѲ.` (59); the gathering signature at the foot of the page correctly reads `Н ҃Г` (third leaf of gathering `Н`, following fols. `НЗ` [57] and `НИ` [58]).
+[^5002]: The physical print reads `главꙋ̀ приклони́лъ є҆сѝ, десни́цею твое́ю` ("thou didst bow the head with thy right hand"), a scribal/typographical variant for the standard reading `главѣ̀ прикоснꙋ́лсѧ є҆сѝ` ("thou didst touch the head").

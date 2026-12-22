@@ -1,0 +1,130 @@
+{
+  "timestamp": "2026-12-22T18:21:44.464720+00:00",
+  "monument_id": "1714_chernihiv_communion_rule",
+  "monument_type": "trebnyk_euchologion",
+  "cohort": 17,
+  "target_file": "1714_chernihiv_communion_rule_cohort17_raw_draft.md",
+  "google_model_epoch": {
+    "epoch_stratum": "DR3_NEON_PINNED",
+    "model_id": "gemini-4-neon-medium",
+    "coordinator_model_id": "gemini-4-neon-high",
+    "thinking_tier": "medium",
+    "routing_mode": "pure_neon_warm_subbatch_pipeline",
+    "sub_batch_units": 5,
+    "parallel_leaf_workers": 2,
+    "subagent_model_parameter": "inherit",
+    "calibration_bench_id": "BENCH_B_1895_DMITRIEVSKY_VOL1_COHORT_15",
+    "pinned_at_utc": "2026-12-15T20:54:00Z",
+    "extracted_at_utc": "2026-12-22T18:21:44.180665+00:00"
+  },
+  "overall_status": "PASSED",
+  "cohort_telemetry": {
+    "prepared_at_iso": null,
+    "first_verified_at_iso": "2026-12-22T18:12:58.510861+00:00",
+    "verified_at_iso": "2026-12-22T18:21:44.452974+00:00",
+    "initial_duration_sec": null,
+    "duration_sec": null,
+    "source_words": 1799,
+    "draft_words": 2475,
+    "footnote_count": 1,
+    "footnote_words": 35,
+    "sgc02_ratio": 1.0383
+  },
+  "gates": {
+    "vocabulary_linter": {
+      "passed": true,
+      "violations": []
+    },
+    "slop_linter": {
+      "file": "1714_chernihiv_communion_rule_cohort17_raw_draft.md",
+      "passed": true,
+      "can_fail": true,
+      "gate_id": "SGC-13/Sub-Gate-6I",
+      "violation_count": 0,
+      "violations": [],
+      "ocr_hygiene_defects": [],
+      "ocr_hygiene_defect_count": 0
+    },
+    "chromatic_verifier": {
+      "passed": true,
+      "leaves_checked": 10
+    },
+    "hieratic_pronouns": {
+      "file": "1714_chernihiv_communion_rule_cohort17_raw_draft.md",
+      "verification_tier": "schema_valid",
+      "audit_scope": "heuristic_pronoun_capitalization_lint",
+      "passed": true,
+      "violations": [],
+      "violation_count": 0
+    },
+    "footnote_symmetry": {
+      "text_file": "1714_chernihiv_communion_rule_cohort17_raw_draft.md",
+      "footnotes_file": "1714_chernihiv_communion_rule_cohort17_footnotes.txt",
+      "passed": true,
+      "text_markers_count": 1,
+      "definition_markers_count": 1,
+      "text_markers": [
+        "[^16601]"
+      ],
+      "definition_markers": [
+        "[^16601]"
+      ],
+      "missing_definitions": [],
+      "orphaned_definitions": []
+    },
+    "structural_sequence": {
+      "file": "1714_chernihiv_communion_rule_cohort17_raw_draft.md",
+      "passed": true,
+      "can_fail": true,
+      "gate_id": "SGC-13/Sub-Gate-6I",
+      "paragraphs": 26,
+      "headings_count": 0,
+      "headings": [],
+      "numbered_items_count": 0,
+      "number_breaks": [],
+      "leaf_stats": {
+        "leaves_count": 10,
+        "min_leaf": 161,
+        "max_leaf": 170
+      },
+      "ocr_hygiene_defects": [],
+      "anomalies": []
+    },
+    "monument_type_policy": {
+      "passed": true,
+      "monument_type": "trebnyk_euchologion",
+      "violation_count": 0,
+      "violations": []
+    },
+    "orthographic_authenticity_v5c": {
+      "passed": true,
+      "violation_count": 0,
+      "violations": [],
+      "status": "PASSED"
+    },
+    "subagent_trajectory": {
+      "status": "SKIPPED_NO_TRANSCRIPT",
+      "passed": true,
+      "transcript_found": false,
+      "conversation_id": null,
+      "expected_leaves_count": 10,
+      "viewed_leaves": [],
+      "unviewed_leaves": [],
+      "view_timestamps": {},
+      "total_tool_calls": 0,
+      "tool_call_waste_pct": 0.0,
+      "violations": [],
+      "contaminated_leaves": []
+    }
+  },
+  "argon_review_queue": {
+    "queue_path": "data\\redo_queue.json",
+    "cohort_queued_leaves": [
+      167
+    ],
+    "cohort_info_telemetry_leaves": [],
+    "total_queued_leaves": 30,
+    "info_telemetry_leaves": 0,
+    "unresolved_quarantines": 0
+  }
+}

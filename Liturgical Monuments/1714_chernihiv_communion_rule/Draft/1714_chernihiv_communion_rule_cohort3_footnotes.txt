@@ -1,0 +1,4 @@
+[^2101]: The 1714 Chernihiv print reads живо́ный, an apparent typographical omission for живо́тный ("living" / "life-giving").
+[^2102]: The 1714 Chernihiv print repeats сло́ве ("Word") in both invocations (Іс҃е, сло́ве неѡбыме́нный. Іс҃е, сло́ве несоглѧда́емый.), whereas other recensions read ви́де ("Sight / Vision") or свѣ́те ("Light") in the second invocation.
+[^2203]: The 1714 Chernihiv print reads неису́етный (lit. "not subject to vanity / free from vanity"), likely a variant or typographical form for неисче́тный ("incalculable") or несу́етный, where other recensions of the Akatyst read неѡпи́санный ("Uncircumscribed").
+[^2701]: On leaf p27, the verso catchword prints `Творца` ("Creator"), but the compositor omitted the word at the top of fol. 17r (`всѣхъ и Избавителя...`). It is supplied in brackets from the printed catchword for syntactic continuity.

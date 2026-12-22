@@ -7389,7 +7389,39 @@
       "recension_family": "kyivan_prenikonian_critical",
       "witness_composition_century": "18th c.",
       "edition_imprint_year": 1714,
-      "opening_geometry": "2-up"
+      "opening_geometry": "2-up",
+      "publication_spec": {
+        "mode": "universal_dynamic_h1",
+        "hub_inbox_folder": "1714_Chernihiv_Rule_for_Holy_Communion",
+        "master_title": "1714 Chernihiv Rule for Holy Communion (Правило к Божественному Причащенію, Чернігів: Друкарня Троїцько-Іллінського монастиря, 1714)",
+        "parts": [
+          {
+            "id": "part0",
+            "filename": "1714_chernihiv_communion_rule_part0_front_matter.md",
+            "title": "Front Matter, Title Page, and Introductory Apparatus",
+            "start_landmark": null
+          },
+          {
+            "id": "part1",
+            "filename": "1714_chernihiv_communion_rule_part1_table-of-contents-of-the-matters-found-i.md",
+            "title": "TABLE OF CONTENTS OF THE MATTERS FOUND IN THIS LITTLE BOOK",
+            "start_landmark": "^#\\s+TABLE\\ OF\\ CONTENTS\\ OF\\ THE\\ MATTERS\\ FOUND\\ IN\\ THIS\\ LITTLE\\ BOOK(?:\\s*\\[\\^\\d+\\])*$"
+          },
+          {
+            "id": "part2",
+            "filename": "1714_chernihiv_communion_rule_part2_prayers-before-sleep.md",
+            "title": "PRAYERS BEFORE SLEEP",
+            "start_landmark": "^#\\s+PRAYERS\\ BEFORE\\ SLEEP(?:\\s*\\[\\^\\d+\\])*$"
+          },
+          {
+            "id": "part3",
+            "filename": "1714_chernihiv_communion_rule_part3_order-of-the-typika.md",
+            "title": "ORDER OF THE TYPIKA",
+            "start_landmark": "^#\\s+ORDER\\ OF\\ THE\\ TYPIKA(?:\\s*\\[\\^\\d+\\])*$"
+          }
+        ],
+        "footnotes_filename": "1714_chernihiv_communion_rule_footnotes.md"
+      }
     },
     "1720_lviv_brotherhood_trebnyk": {
       "monument_id": "1720_lviv_brotherhood_trebnyk",

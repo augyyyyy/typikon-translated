@@ -1,7 +1,9 @@
 {
-  "schema_version": "11.0",
-  "campaign_id": "campaign_v11b_spine_and_modular_standard_freeze",
-  "spoke": "Translation",
+  "monument_id": "1714_chernihiv_communion_rule",
+  "updated_at": "2026-12-22T18:22:29.625206+00:00",
+  "total_queued_leaves": 0,
+  "info_telemetry_leaves": 0,
+  "unresolved_quarantines": 0,
   "items": [
     {
       "redo_type": "QUEUED_FOR_ARGON_LEAF",
@@ -17388,10 +17390,437 @@
       "status": "DEFERRED_UNEXTRACTED_MONUMENT",
       "note": "Deferred orphan bare-slug stub (ORPHAN_BARE_SLUG_STUB): monument_id '1631_kyiv_pentecostarion' has status='NOT_IN_REGISTRY' (!= 'completed') in Liturgical Monuments/codex_registry.json and no extracted monument workspace.",
       "resolved_at": "2026-12-04T14:26:55.332398+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 5,
+      "cohort": 1,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [?]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort1_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort1_source.txt",
+      "updated_at": "2026-12-22T18:18:59.988010+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 8,
+      "cohort": 1,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort1_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort1_source.txt",
+      "updated_at": "2026-12-22T18:18:59.988910+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 9,
+      "cohort": 1,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort1_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort1_source.txt",
+      "updated_at": "2026-12-22T18:18:59.989394+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 15,
+      "cohort": 2,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [?]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort2_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort2_source.txt",
+      "updated_at": "2026-12-22T18:19:09.456538+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 16,
+      "cohort": 2,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [?]",
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort2_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort2_source.txt",
+      "updated_at": "2026-12-22T18:19:09.456818+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 38,
+      "cohort": 4,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [?]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort4_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort4_source.txt",
+      "updated_at": "2026-12-22T18:19:28.560867+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 46,
+      "cohort": 5,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort5_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort5_source.txt",
+      "updated_at": "2026-12-22T18:19:47.475811+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 50,
+      "cohort": 5,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort5_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort5_source.txt",
+      "updated_at": "2026-12-22T18:19:47.476675+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 56,
+      "cohort": 6,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [?]",
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort6_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort6_source.txt",
+      "updated_at": "2026-12-22T18:19:57.029280+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 57,
+      "cohort": 6,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [?]",
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort6_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort6_source.txt",
+      "updated_at": "2026-12-22T18:19:57.029577+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 60,
+      "cohort": 6,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort6_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort6_source.txt",
+      "updated_at": "2026-12-22T18:19:57.030108+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 62,
+      "cohort": 7,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort7_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort7_source.txt",
+      "updated_at": "2026-12-22T18:20:06.580250+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 88,
+      "cohort": 9,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort9_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort9_source.txt",
+      "updated_at": "2026-12-22T18:20:26.195925+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 95,
+      "cohort": 10,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [?]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort10_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort10_source.txt",
+      "updated_at": "2026-12-22T18:20:36.117815+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 96,
+      "cohort": 10,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort10_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort10_source.txt",
+      "updated_at": "2026-12-22T18:20:36.118111+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 98,
+      "cohort": 10,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort10_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort10_source.txt",
+      "updated_at": "2026-12-22T18:20:36.118552+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 106,
+      "cohort": 11,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [illegible]",
+        "codicological_or_collation_crux: paper repair"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort11_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort11_source.txt",
+      "updated_at": "2026-12-22T18:20:46.065991+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 108,
+      "cohort": 11,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort11_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort11_source.txt",
+      "updated_at": "2026-12-22T18:20:46.066442+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 120,
+      "cohort": 12,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [?]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort12_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort12_source.txt",
+      "updated_at": "2026-12-22T18:20:55.879819+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 121,
+      "cohort": 13,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [?]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort13_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort13_source.txt",
+      "updated_at": "2026-12-22T18:21:14.801414+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 122,
+      "cohort": 13,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort13_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort13_source.txt",
+      "updated_at": "2026-12-22T18:21:14.801691+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 138,
+      "cohort": 14,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [?]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort14_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort14_source.txt",
+      "updated_at": "2026-12-22T18:21:24.451084+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 145,
+      "cohort": 15,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [?]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort15_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort15_source.txt",
+      "updated_at": "2026-12-22T18:21:34.167026+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 154,
+      "cohort": 16,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort16_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort16_source.txt",
+      "updated_at": "2026-12-22T18:21:43.870525+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 155,
+      "cohort": 16,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort16_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort16_source.txt",
+      "updated_at": "2026-12-22T18:21:43.870723+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 167,
+      "cohort": 17,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [?]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort17_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort17_source.txt",
+      "updated_at": "2026-12-22T18:21:53.528933+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 172,
+      "cohort": 18,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "codicological_or_collation_crux: physical lacuna"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort18_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort18_source.txt",
+      "updated_at": "2026-12-22T18:22:03.262472+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 176,
+      "cohort": 18,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [?]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort18_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort18_source.txt",
+      "updated_at": "2026-12-22T18:22:03.263494+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 183,
+      "cohort": 19,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [?]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort19_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort19_source.txt",
+      "updated_at": "2026-12-22T18:22:12.891318+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
+    },
+    {
+      "monument_id": "1714_chernihiv_communion_rule",
+      "leaf_num": 186,
+      "cohort": 19,
+      "status": "RESOLVED_BY_ARGON",
+      "reasons": [
+        "epigraphic_uncertainty_marker: [illegible]"
+      ],
+      "draft_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Draft\\1714_chernihiv_communion_rule_cohort19_raw_draft.md",
+      "source_file": "Liturgical Monuments\\1714_chernihiv_communion_rule\\Source Text\\1714_chernihiv_communion_rule_cohort19_source.txt",
+      "updated_at": "2026-12-22T18:22:12.892312+00:00",
+      "verification_method": "ARGON_EPIGRAPHIC_VERIFICATION_SELF_HEAL",
+      "resolved_at": "2026-12-22T18:22:29.625206+00:00"
     }
   ],
-  "updated_at_utc": "2026-12-04T14:26:55.332398+00:00",
-  "total_items": 1245,
+  "schema_version": "11.0",
+  "campaign_id": "campaign_v11b_spine_and_modular_standard_freeze",
+  "spoke": "Translation",
+  "updated_at_utc": "2026-12-22T18:22:29.625206+00:00",
+  "total_items": 1275,
   "queued_for_argon_leaves_count": 0,
   "orphan_bare_slug_stubs_count": 9
 }

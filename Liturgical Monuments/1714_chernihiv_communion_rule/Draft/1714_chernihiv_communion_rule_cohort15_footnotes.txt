@@ -1,0 +1,11 @@
+[^14101]: Running header across the verso and recto (*Чинъ Обѣ́дницы*, Order of the Typika / Obednytsia).
+[^14102]: LXX Psalm 33 (MT Psalm 34).
+[^14201]: Woodcut inscription arcing above Christ's nimbus, quoting John 6:56.
+[^14202]: LXX Psalm 21 (MT Psalm 22). Note the recensional variant: this 1714 Chernihiv edition begins the Order for Holy Communion with Psalm 21 (LXX), whereas later standard editions begin with Psalm 22 (LXX).
+[^14301]: LXX Psalm 22 (MT Psalm 23).
+[^14401]: LXX Psalm 23 (MT Psalm 24).
+[^14402]: LXX Psalm 115 (MT Psalm 116:10-19). Note: minor ink smudges obscure letters in *те[бѐ]*, *гла́[съ]*, and *к[ъ тебѣ̀]* on the recto.
+[^14501]: LXX Psalm 50 (MT Psalm 51).
+[^14502]: Recensional witness: this 1714 Chernihiv edition prints Psalm 50 verses as refrains in Ode 1 and includes variant troparia (*Кро́вь твою̀ пречи́стую вл҇ко...* in Ode 1 and *Сподо́би мя̀ гд҇и...* in Ode 3) alongside the standard text of the Canon for Holy Communion. Minor ink wear affects *[тѣ́л]о*, *[зя́б]шая* on the verso, and the final word on the bottom-right margin of the recto.
+[^14601]: The 1714 Chernihiv print transposes the opening two words as *Бж҃їе бж҃е сло́во ст҃о́е* (for standard *Бж҃е, Бж҃їе Сло́во ст҃о́е*, "O God, holy Word of God").
+[^14701]: The 1714 Chernihiv print reads *Хлѣ́бъ хрⷭ҇тѐ взѧ́ти не пре́зри мѧ* ("to take"), a Ruthenian recensional variant of standard *прїѧ́ти* ("to receive").

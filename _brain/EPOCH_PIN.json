@@ -13,7 +13,7 @@
     "flash_lite"
   ],
   "zero_ui_dropdown_switching": true,
-  "enforce_pre_invocation_pin": false,
+  "enforce_pre_invocation_pin": true,
   "sub_batch_units": 5,
   "parallel_leaf_workers": 2,
   "max_warm_worker_context_tokens": 80000,
